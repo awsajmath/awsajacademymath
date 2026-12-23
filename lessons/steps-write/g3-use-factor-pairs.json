@@ -1,0 +1,417 @@
+{
+ "warm-1": {
+  "goal": "We find: a factor pair of 12.",
+  "steps": [
+   "A factor pair multiplies to make 12.",
+   "Think of the times tables: 3 × 4 = 12.",
+   "So 3 × 4 = 12 is a factor pair of 12."
+  ],
+  "why": "3 × 4 = 12. 2 × 6 and 1 × 12 are right too.",
+  "say": [
+   "A factor pair multiplies",
+   "to make the number.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 is a factor pair of 12."
+ },
+ "pre-0": {
+  "goal": "We find: a factor pair of 18.",
+  "steps": [
+   "A factor pair multiplies to make 18.",
+   "Think of the 2 times table: 2 × 9 = 18.",
+   "So 18 = 2 × 9."
+  ],
+  "why": "2 × 9 = 18. 3 × 6 and 1 × 18 are right too.",
+  "say": [
+   "A factor pair multiplies",
+   "to make the number.",
+   "18 = 2 × 9."
+  ],
+  "answer": "18 = 2 × 9."
+ },
+ "ido-0": {
+  "goal": "We find: 7 × 6, splitting 6 into 3 × 2.",
+  "steps": [
+   "Split 6 into 3 × 2.",
+   "7 × 6 is 7 × 3 × 2.",
+   "Do 7 × 3 first: 21.",
+   "Then 21 × 2.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 × 3 = 21 and 21 × 2 = 42. Check: 6 × 7 = 42.",
+  "say": [
+   "I split 6 into 3 × 2.",
+   "7 × 3 = 21.",
+   "21 × 2 = 42."
+  ],
+  "answer": "7 × 3 = 21 and 21 × 2 = 42, so 7 × 6 = 42."
+ },
+ "ido-1": {
+  "goal": "We find: 16 × 3, using a factor pair of 16.",
+  "steps": [
+   "Pick a factor pair of 16: 8 × 2 = 16.",
+   "Write 8 × 2 for 16. Now it is 8 × 2 × 3.",
+   "Multiply the small numbers first: 2 × 3 = 6.",
+   "So 8 × 6 = 48. 16 × 3 = 48."
+  ],
+  "why": "16 is 8 × 2. We can multiply 3 numbers in any order, so we start with the easy part.",
+  "say": [
+   "16 is 8 times 2.",
+   "2 times 3 is 6.",
+   "8 times 6 is 48."
+  ],
+  "answer": "16 × 3 = 8 × 2 × 3 = 8 × 6 = 48.",
+  "note": "Other factor pairs work too: 4 × 4 × 3 = 4 × 12 = 48.",
+  "pic": {
+   "fp": "retsdi",
+   "make": [
+    ["Make 2 rows of 8 cubes. This is 8 × 2 = 16.", {"k": "arr", "r": 2, "c": 8, "as": "cube", "side": "2 rows", "top": "8"}],
+    ["Make 3 of these groups. This is 16 × 3.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "rcuts": [2, 4], "top": "8"}],
+    ["Push the groups together. How many rows of 8? 2 × 3 = ?", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "? rows", "top": "8"}],
+    ["2 × 3 = 6. There are 6 rows of 8. Now find all the cubes.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "6 rows", "top": "8"}]
+   ],
+   "see": [
+    ["Look at the factor rainbow for 16. The numbers on 1 curve multiply to 16.", {"k": "own", "crop": [-4, -4, 336, 164]}],
+    ["Pick 8 and 2. 8 × 2 = 16, so 16 × 3 is 8 × 2 × 3.", [{"k": "own", "marks": [["ring", 82, 110, 36, 42], ["ring", 210, 110, 36, 42]], "crop": [-4, -4, 336, 164], "h": 170}, {"k": "eq", "rows": ["16 × 3 = 8 × 2 × 3"]}]],
+    ["Draw 3 groups. Each group has 2 rows of 8 dots.", [{"k": "own", "marks": [["ring", 82, 110, 36, 42], ["ring", 210, 110, 36, 42]], "crop": [-4, -4, 336, 164], "h": 140}, {"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8"}]],
+    ["First multiply 2 × 3. How many rows of 8 are there? 2 × 3 = ?", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "? rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × ?"]}]],
+    ["2 × 3 = 6. There are 6 rows of 8.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × 6"]}]],
+    ["So multiply 8 × 6. Write the answer to 16 × 3.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["16 × 3 = 8 × 6 = ?"]}]]
+   ]
+  },
+  "fill": ["48"]
+ },
+ "ido-2": {
+  "goal": "We find: 14 × 6. We split 14 and change the order.",
+  "steps": [
+   "Split 14 into 7 × 2.",
+   "14 × 6 is 7 × 2 × 6.",
+   "Do 2 × 6 first: 12.",
+   "Then 7 × 12.",
+   "So 14 × 6 = 84."
+  ],
+  "why": "We can multiply in any order. 2 × 6 = 12 and 7 × 12 = 84.",
+  "say": [
+   "I split 14 into 7 × 2.",
+   "2 × 6 = 12.",
+   "7 × 12 = 84."
+  ],
+  "answer": "14 × 6 is 7 × 2 × 6, and 7 × 12 = 84."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 × 6, using 6 = 3 × 2.",
+  "steps": [
+   "Split 6 into 3 × 2.",
+   "4 × 6 is 4 × 3 × 2.",
+   "Do 4 × 3 first: 12.",
+   "Then 12 × 2.",
+   "So 4 × 6 = 24."
+  ],
+  "why": "4 × 3 = 12 and 12 × 2 = 24. Check: 4 rows of 6 is 24.",
+  "say": [
+   "I split 6 into 3 × 2.",
+   "4 × 3 = 12.",
+   "12 × 2 = 24."
+  ],
+  "answer": "4 × 3 = 12 and 12 × 2 = 24, so 4 × 6 = 24."
+ },
+ "wedo-1": {
+  "goal": "We find: 13 × 6, using 6 = 3 × 2.",
+  "steps": [
+   "Split 6 into 3 × 2.",
+   "13 × 6 is 13 × 3 × 2.",
+   "Do 13 × 3 first: 39.",
+   "Then 39 × 2.",
+   "So 13 × 6 = 78."
+  ],
+  "why": "13 × 3 = 39 and 39 × 2 = 78.",
+  "say": [
+   "I split 6 into 3 × 2.",
+   "13 × 3 = 39.",
+   "39 × 2 = 78."
+  ],
+  "answer": "13 × 3 = 39 and 39 × 2 = 78, so 13 × 6 = 78.",
+  "keep": [[{"k": "arr", "r": 2, "c": 3, "as": "dot"}, {"k": "eq", "rows": ["6 = 3 × 2"]}], [{"k": "bar", "rows": [{"parts": [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]], "top": "13 × 3"}, {"parts": [[13, "13", "b"], [13, "13", "b"], [13, "13", "b"]], "top": "13 × 3"}]}, {"k": "eq", "rows": ["13 × 6 = 13 × 3 × 2"]}], [{"k": "bar", "rows": [{"parts": [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]], "top": "39"}]}, {"k": "eq", "rows": ["13 × 3 = 39"]}], [{"k": "bar", "rows": [{"parts": [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]], "top": "39"}, {"parts": [[13, "13", "b"], [13, "13", "b"], [13, "13", "b"]], "top": "39"}]}, {"k": "eq", "rows": ["39 × 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]], "top": "39"}, {"parts": [[13, "13", "b"], [13, "13", "b"], [13, "13", "b"]], "top": "39"}]}, {"k": "eq", "rows": ["13 × 6 = 78"]}]]
+ },
+ "wedo-2": {
+  "goal": "We decide: is Bilal right that 18 × 7 = 10 × 8 × 7?",
+  "steps": [
+   "A factor pair multiplies to make 18.",
+   "10 + 8 = 18, but 10 × 8 = 80.",
+   "10 and 8 are not a factor pair of 18.",
+   "A real pair: 18 = 9 × 2.",
+   "18 × 7 is 9 × 2 × 7. That is 9 × 14.",
+   "So circle False. 18 = 9 × 2, and 18 × 7 = 126."
+  ],
+  "why": "10 × 8 × 7 = 560, not 18 × 7. 9 × 2 × 7 = 126 is right.",
+  "say": [
+   "A factor pair multiplies.",
+   "10 × 8 = 80, not 18.",
+   "18 = 9 × 2.",
+   "18 × 7 = 126."
+  ],
+  "answer": "False. 18 = 9 × 2, so 18 × 7 = 126."
+ },
+ "wedo-3": {
+  "goal": "We decide: what is 2 × 6 × 4, without working it out?",
+  "steps": [
+   "6 × 4 × 2 = 48.",
+   "2 × 6 × 4 has the same factors: 2, 6 and 4.",
+   "We can multiply in any order.",
+   "So circle b) 48."
+  ],
+  "why": "The same factors in a different order give the same answer.",
+  "say": [
+   "Same factors, any order.",
+   "Same answer.",
+   "2 × 6 × 4 = 48."
+  ],
+  "answer": "b) 48 is 2 × 6 × 4."
+ },
+ "youdo-0": {
+  "goal": "We find: 7 × 9, using 9 = 3 × 3.",
+  "steps": [
+   "Split 9 into 3 × 3.",
+   "7 × 9 is 7 × 3 × 3.",
+   "Do 7 × 3 first: 21.",
+   "Then 21 × 3.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 × 3 = 21 and 21 × 3 = 63.",
+  "say": [
+   "I split 9 into 3 × 3.",
+   "7 × 3 = 21.",
+   "21 × 3 = 63."
+  ],
+  "answer": "7 × 3 = 21 and 21 × 3 = 63, so 7 × 9 = 63."
+ },
+ "youdo-3": {
+  "goal": "We find: 16 × 5, splitting 16 into 8 × 2.",
+  "steps": [
+   "Split 16 into 8 × 2.",
+   "16 × 5 is 8 × 2 × 5.",
+   "Do 2 × 5 first: 10.",
+   "Then 8 × 10.",
+   "So 16 × 5 = 80."
+  ],
+  "why": "2 × 5 = 10 and 8 × 10 = 80.",
+  "say": [
+   "I split 16 into 8 × 2.",
+   "2 × 5 = 10.",
+   "8 × 10 = 80."
+  ],
+  "answer": "2 × 5 = 10 and 8 × 10 = 80, so 16 × 5 = 80."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways Mo could work out 6 × 2 × 3.",
+  "steps": [
+   "We can multiply in any order.",
+   "Way 1: do 6 × 2 first. That gives 12 × 3.",
+   "Way 2: do 2 × 3 first. That gives 6 × 6.",
+   "Both are 36.",
+   "So Mo could do 12 × 3 or 6 × 6."
+  ],
+  "why": "12 × 3 = 36 and 6 × 6 = 36. 2 × 18 works too.",
+  "say": [
+   "I multiply in any order.",
+   "12 × 3 = 36.",
+   "6 × 6 = 36."
+  ],
+  "answer": "Mo could do 12 × 3 or 6 × 6."
+ },
+ "exit-0": {
+  "goal": "We find: 8 × 6, splitting 6 into 3 × 2.",
+  "steps": [
+   "Split 6 into 3 × 2.",
+   "8 × 6 is 8 × 3 × 2.",
+   "Do 8 × 3 first: 24.",
+   "Then 24 × 2.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 × 3 = 24 and 24 × 2 = 48.",
+  "say": [
+   "I split 6 into 3 × 2.",
+   "8 × 3 = 24.",
+   "24 × 2 = 48."
+  ],
+  "answer": "8 × 3 = 24 and 24 × 2 = 48, so 8 × 6 = 48.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "arr", "r": 8, "c": 6, "top": "6", "side": "8", "h": 210}, {"k": "eq", "rows": ["6 = 3 × 2"]}], [{"k": "arr", "r": 8, "c": 6, "cuts": [3], "h": 210}, {"k": "eq", "rows": ["8 × 6 = 8 × 3 × 2"]}], [{"k": "arr", "r": 8, "c": 3, "h": 210}, {"k": "eq", "rows": ["8 × 3 = 24"]}], [{"k": "arr", "r": 8, "c": 6, "cuts": [3], "h": 210}, {"k": "eq", "rows": ["24 × 2 = ?"]}], [{"k": "arr", "r": 8, "c": 6, "cuts": [3], "h": 210}, {"k": "eq", "rows": ["24 × 2 = 48", "8 × 6 = 48"], "size": 32}]]
+ },
+ "exit-1": {
+  "goal": "We find: the missing numbers in 3 × ☐ = 21 and ☐ ÷ 6 = 4.",
+  "steps": [
+   "3 × ☐ = 21: count in 3s to 21.",
+   "3, 6, 9, 12, 15, 18, 21. That is 7 jumps.",
+   "☐ ÷ 6 = 4: multiply undoes divide. Think 4 × 6.",
+   "So 3 × 7 = 21 and 24 ÷ 6 = 4."
+  ],
+  "why": "7 jumps of 3 land on 21. 4 groups of 6 is 24.",
+  "say": [
+   "Divide undoes multiply.",
+   "3 × 7 = 21.",
+   "24 ÷ 6 = 4."
+  ],
+  "answer": "The missing numbers are 7 and 24.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 21, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"]]}, {"k": "line", "lo": 0, "hi": 21, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [0, 3, "1", "b"], [3, 6, "2", "b"], [6, 9, "3", "b"], [9, 12, "4", "b"], [12, 15, "5", "b"], [15, 18, "6", "b"], [18, 21, "7", "b"]]}, {"k": "arr", "r": 4, "c": 6, "as": "dot", "top": "4 rows of 6"}, {"k": "eq", "rows": ["3 × 7 = 21", "24 ÷ 6 = 4"]}]
+ },
+ "youdo-1": {
+  "goal": "We find: 12 × 7, splitting 12 into 2 × 6.",
+  "steps": [
+   "Split 12 into 2 × 6.",
+   "12 × 7 is 2 × 6 × 7.",
+   "Do 6 × 7 first: 42.",
+   "Then 2 × 42.",
+   "So 12 × 7 = 84."
+  ],
+  "why": "6 × 7 = 42 and 2 × 42 = 84.",
+  "say": [
+   "I split 12 into 2 × 6.",
+   "6 × 7 = 42.",
+   "2 × 42 = 84."
+  ],
+  "answer": "6 × 7 = 42 and 2 × 42 = 84, so 12 × 7 = 84."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers in 3 × ☐ = 18 and ☐ ÷ 9 = 5.",
+  "steps": [
+   "3 × ☐ = 18: count in 3s to 18.",
+   "3, 6, 9, 12, 15, 18. That is 6 jumps.",
+   "☐ ÷ 9 = 5: divide undoes multiply. Think 5 × 9.",
+   "So 3 × 6 = 18 and 45 ÷ 9 = 5."
+  ],
+  "why": "6 jumps of 3 land on 18. 5 groups of 9 is 45.",
+  "say": [
+   "Divide undoes multiply.",
+   "3 × 6 = 18.",
+   "45 ÷ 9 = 5."
+  ],
+  "answer": "The missing numbers are 6 and 45."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers in ☐ ÷ 7 = 10 and 4 × ☐ = 32.",
+  "steps": [
+   "☐ ÷ 7 = 10: divide undoes multiply. Think 10 × 7.",
+   "4 × ☐ = 32: count in 4s to 32.",
+   "4, 8, 12, 16, 20, 24, 28, 32. Count the jumps.",
+   "So 70 ÷ 7 = 10 and 4 × 8 = 32."
+  ],
+  "why": "10 groups of 7 is 70. 8 jumps of 4 land on 32.",
+  "say": [
+   "Divide undoes multiply.",
+   "70 ÷ 7 = 10.",
+   "4 × 8 = 32."
+  ],
+  "answer": "The missing numbers are 70 and 8.",
+  "keep": [0, [{"k": "line", "lo": 0, "hi": 32, "step": 4, "lab": [0, 32]}, {"k": "eq", "rows": ["4 × ? = 32"]}], [{"k": "line", "lo": 0, "hi": 32, "step": 4, "lab": 4, "jumps": [[0, 4, ""], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""]]}, {"k": "eq", "rows": ["? jumps of 4 make 32"], "size": 30}], [{"k": "line", "lo": 0, "hi": 32, "step": 4, "lab": 4, "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"], [24, 28, "7"], [28, 32, "8"]]}, {"k": "eq", "rows": ["70 ÷ 7 = 10", "4 × 8 = 32"], "size": 30}]]
+ },
+ "youdo-5": {
+  "goal": "We find: how many crayons are in 8 boxes of 15.",
+  "steps": [
+   "8 boxes of 15 is 15 × 8.",
+   "Split 8 into 2 × 4.",
+   "15 × 8 is 15 × 2 × 4.",
+   "Do 15 × 2 first: 30. Then 30 × 4.",
+   "So there are 120 crayons."
+  ],
+  "why": "15 × 2 = 30 and 30 × 4 = 120, so 15 × 8 = 120.",
+  "say": [
+   "8 boxes of 15.",
+   "I split 8 into 2 × 4.",
+   "There are 120 crayons."
+  ],
+  "answer": "15 × 2 = 30 and 30 × 4 = 120, so there are 120 crayons."
+ },
+ "youdo-7": {
+  "goal": "We find: b in (3 × 6) × 8 = b × (6 × 8), without working it out.",
+  "steps": [
+   "The left side has the factors 3, 6 and 8.",
+   "The right side has b, 6 and 8.",
+   "Both sides need the same factors.",
+   "So b = 3."
+  ],
+  "why": "We can multiply in any order, so both sides are 3 × 6 × 8.",
+  "say": [
+   "Same factors on both sides.",
+   "3, 6 and 8.",
+   "b is 3."
+  ],
+  "answer": "b = 3."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 9 = ?",
+  "steps": [
+   "Count in 9s, 4 times: 9, 18, 27, 36.",
+   "That is 4 jumps.",
+   "So 4 × 9 = 36."
+  ],
+  "why": "4 jumps of 9 land on 36.",
+  "say": [
+   "Count in 9s, 4 times.",
+   "9, 18, 27, 36.",
+   "4 × 9 = 36."
+  ],
+  "answer": "4 × 9 = 36."
+ },
+ "pre-2": {
+  "goal": "We find: 9 × 3 = ?",
+  "steps": [
+   "Turn it: 9 × 3 = 3 × 9.",
+   "Count in 9s, 3 times: 9, 18, 27.",
+   "That is 3 jumps.",
+   "So 9 × 3 = 27."
+  ],
+  "why": "3 jumps of 9 land on 27.",
+  "say": [
+   "Count in 9s, 3 times.",
+   "9, 18, 27.",
+   "9 × 3 = 27."
+  ],
+  "answer": "9 × 3 = 27."
+ },
+ "pre-1": {
+  "goal": "We find: the missing number. 7 × 2 = 2 × ?",
+  "steps": [
+   "7 rows of 2 and 2 rows of 7 are the same counters.",
+   "Turn the array: the numbers change places.",
+   "So 7 × 2 = 2 × 7. The missing number is 7."
+  ],
+  "why": "Both make 14.",
+  "say": [
+   "Turn the array.",
+   "7 × 2 = 2 × 7."
+  ],
+  "answer": "7 × 2 = 2 × 7."
+ },
+ "warm-2": {
+  "goal": "We find: 2 × 3 × 4 = ?",
+  "steps": [
+   "Multiply 2 numbers first: 2 × 3 = 6.",
+   "Then 6 × 4: count in 6s, 4 times: 6, 12, 18, 24.",
+   "So 2 × 3 × 4 = 24."
+  ],
+  "why": "2 × 3 = 6 and 6 × 4 = 24.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 4 = 24."
+  ],
+  "answer": "2 × 3 × 4 = 24."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 38 = .",
+  "steps": [
+   "Write 46 over 38, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 46 + 38 = 84."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "46 + 38 = 84."
+  ],
+  "answer": "46 + 38 = 84."
+ }
+}

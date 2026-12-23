@@ -99,283 +99,259 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 46,
+    "warn": 42,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: You Do 9 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Volume_counting_cubes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Volume_counting_cubes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Volume_counting_cubes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Volume_counting_cubes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Volume_of_a_cuboid as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Volume_of_a_cuboid as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 11",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Volume_of_composite_solids as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Volume_of_composite_solids as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 12",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Volume_of_composite_solids as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Volume_of_composite_solids as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 13",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: You Do 7 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step pre 14",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Volume_counting_cubes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Volume_counting_cubes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Volume_counting_cubes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Volume_counting_cubes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 9",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Volume_of_a_cuboid as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Volume_of_a_cuboid as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Volume_of_composite_solids as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Volume_of_composite_solids as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Volume_of_composite_solids as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Volume_of_composite_solids as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 13",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step post 14",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Convert_customary_units_of_length as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G5 Step postb 4",
-      "rule": "ccss",
-      "msg": "4.MD.A.1 is below G5 (the lesson has no G5 code)"
+      "msg": "no number to change: You Do 4 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Volume_counting_cubes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Volume_counting_cubes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Volume_counting_cubes as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Volume_counting_cubes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Volume_of_a_cuboid as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Volume_of_a_cuboid as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Volume_of_composite_solids as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Volume_of_composite_solids as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Volume_of_composite_solids as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G5 Step postb 13",
-      "rule": "ccss",
-      "msg": "4.MD.B.4 is below G5 (the lesson has no G5 code)"
+      "msg": "no number to change: You Do 2 of G5_Volume_of_composite_solids as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 13",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Fraction_line_plots as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G5 Step postb 14",
-      "rule": "ccss",
-      "msg": "2.MD.D.9 is below G5 (the lesson has no G5 code)"
+      "msg": "no number to change: You Do 5 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G5 Step postb 14",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Fraction_line_plots as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G5 Step postb",
-      "rule": "coverage",
-      "msg": "5.MD.B.2: the other form tests it; this form tests the same lessons"
+      "msg": "no number to change: You Do 6 of G5_Fraction_line_plots as the lesson has it"
      }
     ]
    },
@@ -395,1184 +371,15 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Which is greater: 15 cm or 1.5 m? Show how you know.",
-       "form_prompt": "Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "150; . 1.5 m",
-       "accept": [
-        "150; . 1.5 m",
-        "150, . 1.5 m"
-       ],
-       "paper_answer": "1.5 m = 150 cm",
-       "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
-       "points": 1,
-       "help": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1.5 m = ___ cm ___ is greater.",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-convert-metric-measures"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2,000; 700",
-       "accept": [
-        "2,000; 700",
-        "2000; 700",
-        "2,000, 700"
-       ],
-       "paper_answer": "700 cm",
-       "answer_full": "2,000 m. 700 cm.",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2 km = ___ m 7 m = ___ cm",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-convert-metric-measures"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert feet to inches.",
-       "form_prompt": "Convert feet to inches. 8 feet = ___ inches",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "96",
-       "accept": [
-        "96"
-       ],
-       "paper_answer": "96",
-       "answer_full": "96",
-       "points": 1,
-       "help": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "8 feet = ___ inches",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_length",
-        "title": "Convert customary units of length (inches, feet, yards, miles)",
-        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert feet to yards.",
-       "form_prompt": "Convert feet to yards. 24 feet = ___ yards",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "24 feet = ___ yards",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-4.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_length",
-        "title": "Convert customary units of length (inches, feet, yards, miles)",
-        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert 4 pounds to ounces.",
-       "form_prompt": "Convert 4 pounds to ounces. 4 pounds = ___ ounces",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "64",
-       "accept": [
-        "64"
-       ],
-       "paper_answer": "64",
-       "answer_full": "64",
-       "points": 1,
-       "help": "Say: \"Convert 4 pounds to ounces.\" Point to the picture. Read the answer line: \"4 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 4 pounds to ounces.\" Point to the picture. Read the answer line: \"4 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 pounds = ___ ounces",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_weight_and_capacity",
-        "title": "Convert customary units of weight and capacity",
-        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "conv_table"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-convert-customary-units-of-weight-and-capacity"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert 2 gallons to quarts.",
-       "form_prompt": "Convert 2 gallons to quarts. 2 gallons = ___ quarts",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Convert 2 gallons to quarts.\" Point to the picture. Read the answer line: \"2 gallons = blank quarts\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 2 gallons to quarts.\" Point to the picture. Read the answer line: \"2 gallons = blank quarts\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2 gallons = ___ quarts",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_weight_and_capacity",
-        "title": "Convert customary units of weight and capacity",
-        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "conv_table"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-convert-customary-units-of-weight-and-capacity"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.C.3",
-        "5.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
-       "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
-       "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7 cm³",
-       "answer_full": "7 cm³",
-       "points": 1,
-       "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ cm³",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-7.png",
-       "source_lesson": {
-        "id": "G5_Volume_counting_cubes",
-        "title": "Volume - counting cubes",
-        "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g5-volume-counting-cubes"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-8",
-       "n": 8,
-       "ccss": [
-        "5.MD.C.3",
-        "5.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
-       "prompt": "Each cube is 1 cm³. Find the volume.",
-       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8 cm³",
-       "answer_full": "8 cm³",
-       "points": 1,
-       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ cm³",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-8.png",
-       "source_lesson": {
-        "id": "G5_Volume_counting_cubes",
-        "title": "Volume - counting cubes",
-        "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "cuboid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g5-volume-counting-cubes"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-9",
-       "n": 9,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.A"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
-       "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 2; 5; 30",
-       "accept": [
-        "3; 2; 5; 30",
-        "3, 2, 5, 30"
-       ],
-       "paper_answer": "3 × 2 × 5 = 30 cm³",
-       "answer_full": "3 × 2 × 5 = 30 cm³",
-       "points": 1,
-       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ × ___ × ___ = ___ cm³",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-9.png",
-       "source_lesson": {
-        "id": "G5_Volume_of_a_cuboid",
-        "title": "Volume of a cuboid",
-        "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "box"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-volume-of-a-cuboid"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-10",
-       "n": 10,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.A"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
-       "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "10; 4; 2; 80",
-       "accept": [
-        "10; 4; 2; 80",
-        "10, 4, 2, 80"
-       ],
-       "paper_answer": "10 × 4 × 2 = 80 cm³",
-       "answer_full": "10 × 4 × 2 = 80 cm³",
-       "points": 1,
-       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ × ___ × ___ = ___ cm³",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-10.png",
-       "source_lesson": {
-        "id": "G5_Volume_of_a_cuboid",
-        "title": "Volume of a cuboid",
-        "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "box"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-volume-of-a-cuboid"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-11",
-       "n": 11,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.C"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
-       "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
-       "accept": [
-        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
-        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
-        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
-       ],
-       "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
-       "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
-       "points": 1,
-       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-11.png",
-       "source_lesson": {
-        "id": "G5_Volume_of_composite_solids",
-        "title": "Volume of composite solids",
-        "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "with_col"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g5-volume-of-composite-solids"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-12",
-       "n": 12,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.C"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
-       "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-       "accept": [
-        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
-        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
-       ],
-       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-       "points": 1,
-       "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-12.png",
-       "source_lesson": {
-        "id": "G5_Volume_of_composite_solids",
-        "title": "Volume of composite solids",
-        "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "with_col"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g5-volume-of-composite-solids"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-13",
-       "n": 13,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Find the difference between the longest lace and the shortest lace.",
-       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1¾ − ¼ = 1½",
-       "accept": [
-        "1¾ − ¼ = 1½"
-       ],
-       "paper_answer": "1¾ − ¼ = 1½ feet",
-       "answer_full": "1¾ − ¼ = 1½ feet",
-       "points": 1,
-       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ feet",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-13.png",
-       "source_lesson": {
-        "id": "G5_Fraction_line_plots",
-        "title": "Fraction line plots",
-        "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "fplot"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g5-fraction-line-plots"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-pre-14",
-       "n": 14,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Draw an X for each pencil length.",
-       "form_prompt": "Draw an X for each pencil length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "½: 2 X; 1: 1 X; 1½: 3 X",
-       "answer_full": "½: 2 X; 1: 1 X; 1½: 3 X",
-       "points": 1,
-       "help": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-14.png",
-       "source_lesson": {
-        "id": "G5_Fraction_line_plots",
-        "title": "Fraction line plots",
-        "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "make"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g5-fraction-line-plots"
-      }
-     ]
-    },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-measurement-g5/rung-post.pdf",
-     "key": "rung-measurement-g5/rung-post-key.pdf",
-     "pages": 4,
-     "minutes": 14,
-     "items": [
-      {
-       "id": "RUNG_measurement_G5-rung-post-1",
-       "n": 1,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 6,000 g = (a) ___ kg 80 mm = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 8",
-       "accept": [
-        "6; 8",
-        "6, 8"
-       ],
-       "paper_answer": "8 cm",
-       "answer_full": "6 kg. 8 cm.",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "6,000 g = ___ kg 80 mm = ___ cm",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-1.png",
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-convert-metric-measures"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 2.5 kg = (a) ___ g 0.5 L = (b) ___ mL 1.25 m = (c) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2,500; 500; 125",
-       "accept": [
-        "2,500; 500; 125",
-        "2500; 500; 125",
-        "2,500, 500, 125"
-       ],
-       "paper_answer": "125 cm",
-       "answer_full": "2,500 g. 500 mL. 125 cm.",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2.5 kg = ___ g 0.5 L = ___ mL 1.25 m = ___ cm",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-2.png",
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-convert-metric-measures"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert inches to feet.",
-       "form_prompt": "Convert inches to feet. 72 inches = ___ feet",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"Convert inches to feet.\" Read the answer line: \"72 inches = blank feet\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert inches to feet.\" Read the answer line: \"72 inches = blank feet\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "72 inches = ___ feet",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-3.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_length",
-        "title": "Convert customary units of length (inches, feet, yards, miles)",
-        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert feet to yards.",
-       "form_prompt": "Convert feet to yards. 15 feet = ___ yards",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"15 feet = blank yards\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"15 feet = blank yards\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "15 feet = ___ yards",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-4.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_length",
-        "title": "Convert customary units of length (inches, feet, yards, miles)",
-        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "1 pound = 16 ounces. Convert 5 pounds to ounces.",
-       "form_prompt": "1 pound = 16 ounces. Convert 5 pounds to ounces. 5 × 16 = (a) ___ 5 pounds = (b) ___ ounces Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "80",
-       "accept": [
-        "80"
-       ],
-       "paper_answer": "80",
-       "answer_full": "80",
-       "points": 1,
-       "help": "Say: \"1 pound = 16 ounces. Convert 5 pounds to ounces.\" Read the answer line: \"5 × 16 = blank 5 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 pound = 16 ounces. Convert 5 pounds to ounces.\" Read the answer line: \"5 × 16 = blank 5 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "5 × 16 = ___ 5 pounds = ___ ounces",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-5.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_weight_and_capacity",
-        "title": "Convert customary units of weight and capacity",
-        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-convert-customary-units-of-weight-and-capacity"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "2 pints = 1 quart. Convert 8 pints to quarts.",
-       "form_prompt": "2 pints = 1 quart. Convert 8 pints to quarts. 8 ÷ 2 = (a) ___ 8 pints = (b) ___ quarts Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"2 pints = 1 quart. Convert 8 pints to quarts.\" Read the answer line: \"8 ÷ 2 = blank 8 pints = blank quarts\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"2 pints = 1 quart. Convert 8 pints to quarts.\" Read the answer line: \"8 ÷ 2 = blank 8 pints = blank quarts\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "8 ÷ 2 = ___ 8 pints = ___ quarts",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-6.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_weight_and_capacity",
-        "title": "Convert customary units of weight and capacity",
-        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-convert-customary-units-of-weight-and-capacity"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.C.3",
-        "5.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
-       "prompt": "Each cube is 1 cm³. Find the volume.",
-       "form_prompt": "Each cube is 1 cm³. Find the volume. (a) ___ × (b) ___ = (c) ___ cm³ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 3; 12",
-       "accept": [
-        "4; 3; 12",
-        "4, 3, 12"
-       ],
-       "paper_answer": "4 × 3 = 12 cm³",
-       "answer_full": "4 × 3 = 12 cm³",
-       "points": 1,
-       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ × ___ = ___ cm³",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-7.png",
-       "source_lesson": {
-        "id": "G5_Volume_counting_cubes",
-        "title": "Volume - counting cubes",
-        "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "cuboid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g5-volume-counting-cubes"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-8",
-       "n": 8,
-       "ccss": [
-        "5.MD.C.3",
-        "5.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
-       "prompt": "Circle the shape with a volume of 12 cm³.",
-       "form_prompt": "Circle the shape with a volume of 12 cm³. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "A",
-       "answer_full": "A (3 × 2 × 2 = 12). B is 8, C is 6.",
-       "points": 1,
-       "help": "Say: \"Circle the shape with a volume of 12 cm³.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the shape with a volume of 12 cm³.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-8.png",
-       "source_lesson": {
-        "id": "G5_Volume_counting_cubes",
-        "title": "Volume - counting cubes",
-        "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "lettered"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g5-volume-counting-cubes"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-9",
-       "n": 9,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.A"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
-       "prompt": "A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.",
-       "form_prompt": "A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume. ___ m³",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "9 × 8 × 7 = 504",
-       "accept": [
-        "9 × 8 × 7 = 504"
-       ],
-       "paper_answer": "9 × 8 × 7 = 504 m³",
-       "answer_full": "9 × 8 × 7 = 504 m³",
-       "points": 1,
-       "help": "Say: \"A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.\" Read the answer line: \"blank m³\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.\" Read the answer line: \"blank m³\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ m³",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-9.png",
-       "source_lesson": {
-        "id": "G5_Volume_of_a_cuboid",
-        "title": "Volume of a cuboid",
-        "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-volume-of-a-cuboid"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-10",
-       "n": 10,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.A"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
-       "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ m³ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "7; 5; 3; 105",
-       "accept": [
-        "7; 5; 3; 105",
-        "7, 5, 3, 105"
-       ],
-       "paper_answer": "7 × 5 × 3 = 105 m³",
-       "answer_full": "7 × 5 × 3 = 105 m³",
-       "points": 1,
-       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank m³\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank m³\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ × ___ × ___ = ___ m³",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-10.png",
-       "source_lesson": {
-        "id": "G5_Volume_of_a_cuboid",
-        "title": "Volume of a cuboid",
-        "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "box"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-volume-of-a-cuboid"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-11",
-       "n": 11,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.C"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
-       "prompt": "Count the cubes in A and B. Find the total.",
-       "form_prompt": "Count the cubes in A and B. Find the total.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
-       "accept": [
-        "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
-        "A: 8 cubes, B: 4 cubes, Total: 12 cubes",
-        "a: 8 cubes; b: 4 cubes; total: 12 cubes"
-       ],
-       "paper_answer": "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
-       "answer_full": "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
-       "points": 1,
-       "help": "Say: \"Count the cubes in A and B. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the cubes in A and B. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-11.png",
-       "source_lesson": {
-        "id": "G5_Volume_of_composite_solids",
-        "title": "Volume of composite solids",
-        "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "with_sum"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g5-volume-of-composite-solids"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-12",
-       "n": 12,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.C"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
-       "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
-       "accept": [
-        "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
-        "A: 2 × 2 × 3 = 12 cm³, B: 3 × 2 × 1 = 6 cm³, Total: 18 cm³",
-        "a: 2 × 2 × 3 = 12 cm³; b: 3 × 2 × 1 = 6 cm³; total: 18 cm³"
-       ],
-       "paper_answer": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
-       "answer_full": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
-       "points": 1,
-       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-12.png",
-       "source_lesson": {
-        "id": "G5_Volume_of_composite_solids",
-        "title": "Volume of composite solids",
-        "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "with_sum"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g5-volume-of-composite-solids"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-13",
-       "n": 13,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Find the total flour in the ½-kg bags.",
-       "form_prompt": "Find the total flour in the ½-kg bags. ___ kg",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "4 × ½ = 2",
-       "accept": [
-        "4 × ½ = 2"
-       ],
-       "paper_answer": "4 × ½ = 2 kg",
-       "answer_full": "4 × ½ = 2 kg",
-       "points": 1,
-       "help": "Say: \"Find the total flour in the ½-kg bags.\" Point to the picture. Read the answer line: \"blank kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total flour in the ½-kg bags.\" Point to the picture. Read the answer line: \"blank kg\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ kg",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-13.png",
-       "source_lesson": {
-        "id": "G5_Fraction_line_plots",
-        "title": "Fraction line plots",
-        "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "fplot"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g5-fraction-line-plots"
-      },
-      {
-       "id": "RUNG_measurement_G5-rung-post-14",
-       "n": 14,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Find how many more ribbons are ⅜ inch than ⅛ inch.",
-       "form_prompt": "Find how many more ribbons are ⅜ inch than ⅛ inch. ___ more",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "4 − 2 = 2",
-       "accept": [
-        "4 − 2 = 2"
-       ],
-       "paper_answer": "4 − 2 = 2 more",
-       "answer_full": "4 − 2 = 2 more",
-       "points": 1,
-       "help": "Say: \"Find how many more ribbons are ⅜ inch than ⅛ inch.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more ribbons are ⅜ inch than ⅛ inch.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ more",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-14.png",
-       "source_lesson": {
-        "id": "G5_Fraction_line_plots",
-        "title": "Fraction line plots",
-        "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "fplot"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g5-fraction-line-plots"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-measurement-g5/rung-postb.pdf",
-     "key": "rung-measurement-g5/rung-postb-key.pdf",
-     "pages": 4,
-     "minutes": 14,
-     "items": [
-      {
-       "id": "RUNG_measurement_G5-rung-postb-1",
-       "n": 1,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
        "prompt": "Write <, > or = in each box.",
        "form_prompt": "Write <, > or = in each box. 300 m (a) ___ 1 km 4,200 g (b) ___ 4.2 kg 60 mm (c) ___ 5 cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "300; 4,200; 60",
+       "answer": "<; =; >",
        "accept": [
-        "300; 4,200; 60",
-        "300; 4200; 60",
-        "300, 4,200, 60"
+        "<; =; >",
+        "<, =, >"
        ],
        "paper_answer": "300 m  50 mm",
        "answer_full": "300 m < 1,000 m. 4,200 g = 4,200 g. 60 mm > 50 mm.",
@@ -1583,7 +390,7 @@
        "answer_line": "300 m ___ 1 km 4,200 g ___ 4.2 kg 60 mm ___ 5 cm",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-1.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1598,7 +405,7 @@
        "step": "g5-convert-metric-measures"
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-2",
+       "id": "RUNG_measurement_G5-rung-pre-2",
        "n": 2,
        "ccss": [
         "5.MD.A.1"
@@ -1615,10 +422,10 @@
         "15 cm",
         "0.15 km"
        ],
-       "answer": "150 cm and 1,500 mm",
+       "answer": "1,500 mm; 150 cm",
        "accept": [
-        "150 cm and 1,500 mm",
-        "150 cm and 1500 mm"
+        "1,500 mm",
+        "150 cm"
        ],
        "paper_answer": "150 cm and 1,500 mm",
        "answer_full": "150 cm and 1,500 mm (0.15 km = 150 m).",
@@ -1629,7 +436,7 @@
        "answer_line": "1,500 mm 150 cm 15 cm 0.15 km",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-2.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1641,10 +448,11 @@
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-convert-metric-measures"
+       "step": "g5-convert-metric-measures",
+       "multi": true
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-3",
+       "id": "RUNG_measurement_G5-rung-pre-3",
        "n": 3,
        "ccss": [
         "5.MD.A.1"
@@ -1673,7 +481,7 @@
        "answer_line": "4 feet ○ 50 inches > = <",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-3.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -1688,39 +496,39 @@
        "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-4",
+       "id": "RUNG_measurement_G5-rung-pre-4",
        "n": 4,
        "ccss": [
-        "4.MD.A.1"
+        "5.MD.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.MD.A.1",
-       "prompt": "Convert feet to inches.",
-       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "A track is 440 yards long. 1 mile = 1,760 yards. Find the laps in 1 mile.",
+       "form_prompt": "A track is 440 yards long. 1 mile = 1,760 yards. Find the laps in 1 mile. ___ laps",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "4",
        "accept": [
-        "24"
+        "4"
        ],
-       "paper_answer": "24",
-       "answer_full": "24",
+       "paper_answer": "4 laps",
+       "answer_full": "4 laps (1,760 ÷ 440 = 4)",
        "points": 1,
-       "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A track is 440 yards long. 1 mile = 1,760 yards. Find the laps in 1 mile.\" Read the answer line: \"blank laps\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A track is 440 yards long. 1 mile = 1,760 yards. Find the laps in 1 mile.\" Read the answer line: \"blank laps\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 feet = ___ inches",
+       "answer_line": "___ laps",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-4.png",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "conv_table"
+        "problem": "You Do 9",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1728,7 +536,7 @@
        "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-5",
+       "id": "RUNG_measurement_G5-rung-pre-5",
        "n": 5,
        "ccss": [
         "5.MD.A.1"
@@ -1754,7 +562,7 @@
        "answer_line": "12 ÷ 4 = ___ 12 quarts = ___ gallons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-5.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
@@ -1769,7 +577,7 @@
        "step": "g5-convert-customary-units-of-weight-and-capacity"
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-6",
+       "id": "RUNG_measurement_G5-rung-pre-6",
        "n": 6,
        "ccss": [
         "5.MD.A.1"
@@ -1794,7 +602,7 @@
        "answer_line": "48 ounces = ___ pounds",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-6.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
@@ -1809,7 +617,7 @@
        "step": "g5-convert-customary-units-of-weight-and-capacity"
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-7",
+       "id": "RUNG_measurement_G5-rung-pre-7",
        "n": 7,
        "ccss": [
         "5.MD.C.3",
@@ -1822,9 +630,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 2 = 18",
+       "answer": "18",
        "accept": [
-        "9 × 2 = 18"
+        "18"
        ],
        "paper_answer": "9 × 2 = 18 cm³",
        "answer_full": "9 × 2 = 18 cm³",
@@ -1835,7 +643,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-7.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1850,7 +658,7 @@
        "step": "g5-volume-counting-cubes"
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-8",
+       "id": "RUNG_measurement_G5-rung-pre-8",
        "n": 8,
        "ccss": [
         "5.MD.C.3",
@@ -1876,7 +684,7 @@
        "answer_line": "___ cubic in.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-8.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1891,7 +699,7 @@
        "step": "g5-volume-counting-cubes"
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-9",
+       "id": "RUNG_measurement_G5-rung-pre-9",
        "n": 9,
        "ccss": [
         "5.MD.C.5",
@@ -1900,14 +708,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "A box is 6 cm long, 5 cm wide and 2 cm tall. Find the volume.",
-       "form_prompt": "A box is 6 cm long, 5 cm wide and 2 cm tall. Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "A box is 6 cm long, 5 cm wide and 2 cm tall. Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "6; 5; 2; 60",
        "accept": [
         "6; 5; 2; 60",
-        "6, 5, 2, 60"
+        "6; 2; 5; 60",
+        "5; 6; 2; 60",
+        "5; 2; 6; 60",
+        "2; 6; 5; 60",
+        "2; 5; 6; 60",
+        "6, 5, 2, 60",
+        "6, 2, 5, 60",
+        "5, 6, 2, 60",
+        "5, 2, 6, 60",
+        "2, 6, 5, 60",
+        "2, 5, 6, 60"
        ],
        "paper_answer": "6 × 5 × 2 = 60 cm³",
        "answer_full": "6 × 5 × 2 = 60 cm³",
@@ -1918,7 +736,7 @@
        "answer_line": "___ × ___ × ___ = ___ cm³",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-9.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-9.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -1933,7 +751,7 @@
        "step": "g5-volume-of-a-cuboid"
       },
       {
-       "id": "RUNG_measurement_G5-rung-postb-10",
+       "id": "RUNG_measurement_G5-rung-pre-10",
        "n": 10,
        "ccss": [
         "5.MD.C.5",
@@ -1960,7 +778,7 @@
        "answer_line": "___ × ___ × ___ = 48",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-10.png",
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-10.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -1968,6 +786,1217 @@
         "week": "W00",
         "problem": "You Do 5",
         "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-volume-of-a-cuboid"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-pre-11",
+       "n": 11,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.C"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
+       "prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 8; 16",
+       "accept": [
+        "8; 8; 16",
+        "8, 8, 16"
+       ],
+       "paper_answer": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
+       "answer_full": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
+       "points": 1,
+       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-11.png",
+       "source_lesson": {
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "with_sum"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g5-volume-of-composite-solids"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-pre-12",
+       "n": 12,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.C"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
+       "prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "100",
+       "accept": [
+        "100"
+       ],
+       "paper_answer": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³. Or A: 70 and B: 30. A and B can swap.",
+       "answer_full": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³. Or A: 70 and B: 30. A and B can swap.",
+       "points": 1,
+       "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-12.png",
+       "source_lesson": {
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "with_sum"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g5-volume-of-composite-solids"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-pre-13",
+       "n": 13,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
+       "prompt": "Find the total water in all 6 cups.",
+       "form_prompt": "Find the total water in all 6 cups. ___ liters",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "¼ + ¼ + ½ + ½ + ½ + 1 = 3 liters",
+       "answer_full": "¼ + ¼ + ½ + ½ + ½ + 1 = 3 liters",
+       "points": 1,
+       "help": "Say: \"Find the total water in all 6 cups.\" Point to the picture. Read the answer line: \"blank liters\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total water in all 6 cups.\" Point to the picture. Read the answer line: \"blank liters\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ liters",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-13.png",
+       "source_lesson": {
+        "id": "G5_Fraction_line_plots",
+        "title": "Fraction line plots",
+        "url": "/lessons/g5-fraction-line-plots/",
+        "week": "W00",
+        "problem": "You Do 7",
+        "helper": "fplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g5-fraction-line-plots"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-pre-14",
+       "n": 14,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
+       "prompt": "1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker.",
+       "form_prompt": "1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker. ___ liter Type the fraction.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/2",
+       "accept": [
+        "1/2",
+        "½",
+        "0.5",
+        "4/8"
+       ],
+       "paper_answer": "Total: ½ + 2 + 1½ = 4 liters",
+       "answer_full": "Total: ½ + 2 + 1½ = 4 liters. 4 ÷ 8 = ½ liter in each beaker.",
+       "points": 1,
+       "help": "Say: \"1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker.\" Point to the picture. Read the answer line: \"blank liter\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker.\" Point to the picture. Read the answer line: \"blank liter\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ liter",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-14.png",
+       "source_lesson": {
+        "id": "G5_Fraction_line_plots",
+        "title": "Fraction line plots",
+        "url": "/lessons/g5-fraction-line-plots/",
+        "week": "W00",
+        "problem": "You Do 8",
+        "helper": "fplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g5-fraction-line-plots"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-measurement-g5/rung-post.pdf",
+     "key": "rung-measurement-g5/rung-post-key.pdf",
+     "pages": 4,
+     "minutes": 14,
+     "items": [
+      {
+       "id": "RUNG_measurement_G5-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Which is greater: 15 cm or 1.5 m? Show how you know.",
+       "form_prompt": "Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "150; 1.5 m",
+       "accept": [
+        "150; 1.5 m",
+        "150, 1.5 m"
+       ],
+       "paper_answer": "1.5 m = 150 cm",
+       "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
+       "points": 1,
+       "help": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1.5 m = ___ cm ___ is greater.",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-1.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g5-convert-metric-measures"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,000; 700",
+       "accept": [
+        "2,000; 700",
+        "2000; 700",
+        "2,000, 700"
+       ],
+       "paper_answer": "700 cm",
+       "answer_full": "2,000 m. 700 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 km = ___ m 7 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-2.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g5-convert-metric-measures"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert feet to inches.",
+       "form_prompt": "Convert feet to inches. 8 feet = ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "96",
+       "accept": [
+        "96"
+       ],
+       "paper_answer": "96",
+       "answer_full": "96",
+       "points": 1,
+       "help": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 feet = ___ inches",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-3.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert feet to yards.",
+       "form_prompt": "Convert feet to yards. 24 feet = ___ yards",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 feet = ___ yards",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-4.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert 4 pounds to ounces.",
+       "form_prompt": "Convert 4 pounds to ounces. 4 pounds = ___ ounces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Convert 4 pounds to ounces.\" Point to the picture. Read the answer line: \"4 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 4 pounds to ounces.\" Point to the picture. Read the answer line: \"4 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 pounds = ___ ounces",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-5.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_weight_and_capacity",
+        "title": "Convert customary units of weight and capacity",
+        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-convert-customary-units-of-weight-and-capacity"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert 2 gallons to quarts.",
+       "form_prompt": "Convert 2 gallons to quarts. 2 gallons = ___ quarts",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Convert 2 gallons to quarts.\" Point to the picture. Read the answer line: \"2 gallons = blank quarts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 2 gallons to quarts.\" Point to the picture. Read the answer line: \"2 gallons = blank quarts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 gallons = ___ quarts",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-6.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_weight_and_capacity",
+        "title": "Convert customary units of weight and capacity",
+        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-convert-customary-units-of-weight-and-capacity"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 cm³",
+       "answer_full": "7 cm³",
+       "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-7.png",
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-volume-counting-cubes"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Each cube is 1 cm³. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8 cm³",
+       "answer_full": "8 cm³",
+       "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-8.png",
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "cuboid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-volume-counting-cubes"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-9",
+       "n": 9,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
+       "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2; 5; 30",
+       "accept": [
+        "3; 2; 5; 30",
+        "3; 5; 2; 30",
+        "2; 3; 5; 30",
+        "2; 5; 3; 30",
+        "5; 3; 2; 30",
+        "5; 2; 3; 30",
+        "3, 2, 5, 30",
+        "3, 5, 2, 30",
+        "2, 3, 5, 30",
+        "2, 5, 3, 30",
+        "5, 3, 2, 30",
+        "5, 2, 3, 30"
+       ],
+       "paper_answer": "3 × 2 × 5 = 30 cm³",
+       "answer_full": "3 × 2 × 5 = 30 cm³",
+       "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-9.png",
+       "source_lesson": {
+        "id": "G5_Volume_of_a_cuboid",
+        "title": "Volume of a cuboid",
+        "url": "/lessons/g5-volume-of-a-cuboid/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "box"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-volume-of-a-cuboid"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-10",
+       "n": 10,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
+       "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 4; 2; 80",
+       "accept": [
+        "10; 4; 2; 80",
+        "10; 2; 4; 80",
+        "4; 10; 2; 80",
+        "4; 2; 10; 80",
+        "2; 10; 4; 80",
+        "2; 4; 10; 80",
+        "10, 4, 2, 80",
+        "10, 2, 4, 80",
+        "4, 10, 2, 80",
+        "4, 2, 10, 80",
+        "2, 10, 4, 80",
+        "2, 4, 10, 80"
+       ],
+       "paper_answer": "10 × 4 × 2 = 80 cm³",
+       "answer_full": "10 × 4 × 2 = 80 cm³",
+       "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-10.png",
+       "source_lesson": {
+        "id": "G5_Volume_of_a_cuboid",
+        "title": "Volume of a cuboid",
+        "url": "/lessons/g5-volume-of-a-cuboid/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "box"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-volume-of-a-cuboid"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-11",
+       "n": 11,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.C"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
+       "prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 8; 32",
+       "accept": [
+        "24; 8; 32",
+        "24, 8, 32"
+       ],
+       "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "points": 1,
+       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-11.png",
+       "source_lesson": {
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "with_col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g5-volume-of-composite-solids"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-12",
+       "n": 12,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.C"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
+       "prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "48",
+       "accept": [
+        "48"
+       ],
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
+       "points": 1,
+       "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-12.png",
+       "source_lesson": {
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "with_col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g5-volume-of-composite-solids"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-13",
+       "n": 13,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
+       "prompt": "Find the difference between the longest lace and the shortest lace.",
+       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 1/2",
+       "accept": [
+        "1 1/2",
+        "1 2/4",
+        "3/2",
+        "6/4",
+        "1.5",
+        "1½"
+       ],
+       "paper_answer": "1¾ − ¼ = 1½ feet",
+       "answer_full": "1¾ − ¼ = 1½ feet",
+       "points": 1,
+       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ feet",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-13.png",
+       "source_lesson": {
+        "id": "G5_Fraction_line_plots",
+        "title": "Fraction line plots",
+        "url": "/lessons/g5-fraction-line-plots/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "fplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g5-fraction-line-plots"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-post-14",
+       "n": 14,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
+       "prompt": "Draw an X for each pencil length.",
+       "form_prompt": "Draw an X for each pencil length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "½: 2 X; 1: 1 X; 1½: 3 X",
+       "answer_full": "½: 2 X; 1: 1 X; 1½: 3 X",
+       "points": 1,
+       "help": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-14.png",
+       "source_lesson": {
+        "id": "G5_Fraction_line_plots",
+        "title": "Fraction line plots",
+        "url": "/lessons/g5-fraction-line-plots/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "make"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g5-fraction-line-plots"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-measurement-g5/rung-postb.pdf",
+     "key": "rung-measurement-g5/rung-postb-key.pdf",
+     "pages": 4,
+     "minutes": 14,
+     "items": [
+      {
+       "id": "RUNG_measurement_G5-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 6,000 g = (a) ___ kg 80 mm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 8",
+       "accept": [
+        "6; 8",
+        "6, 8"
+       ],
+       "paper_answer": "8 cm",
+       "answer_full": "6 kg. 8 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6,000 g = ___ kg 80 mm = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g5-convert-metric-measures"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 2.5 kg = (a) ___ g 0.5 L = (b) ___ mL 1.25 m = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,500; 500; 125",
+       "accept": [
+        "2,500; 500; 125",
+        "2500; 500; 125",
+        "2,500, 500, 125"
+       ],
+       "paper_answer": "125 cm",
+       "answer_full": "2,500 g. 500 mL. 125 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2.5 kg = ___ g 0.5 L = ___ mL 1.25 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g5-convert-metric-measures"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert inches to feet.",
+       "form_prompt": "Convert inches to feet. 72 inches = ___ feet",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Convert inches to feet.\" Read the answer line: \"72 inches = blank feet\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert inches to feet.\" Read the answer line: \"72 inches = blank feet\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "72 inches = ___ feet",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert feet to yards.",
+       "form_prompt": "Convert feet to yards. 15 feet = ___ yards",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"15 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"15 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "15 feet = ___ yards",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "1 pound = 16 ounces. Convert 5 pounds to ounces.",
+       "form_prompt": "1 pound = 16 ounces. Convert 5 pounds to ounces. 5 × 16 = (a) ___ 5 pounds = (b) ___ ounces Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "80; 80",
+       "accept": [
+        "80; 80",
+        "80, 80",
+        "80 and 80"
+       ],
+       "paper_answer": "80",
+       "answer_full": "80",
+       "points": 1,
+       "help": "Say: \"1 pound = 16 ounces. Convert 5 pounds to ounces.\" Read the answer line: \"5 × 16 = blank 5 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 pound = 16 ounces. Convert 5 pounds to ounces.\" Read the answer line: \"5 × 16 = blank 5 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 × 16 = ___ 5 pounds = ___ ounces",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_weight_and_capacity",
+        "title": "Convert customary units of weight and capacity",
+        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-convert-customary-units-of-weight-and-capacity"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "2 pints = 1 quart. Convert 8 pints to quarts.",
+       "form_prompt": "2 pints = 1 quart. Convert 8 pints to quarts. 8 ÷ 2 = (a) ___ 8 pints = (b) ___ quarts Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 4",
+       "accept": [
+        "4; 4",
+        "4, 4",
+        "4 and 4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"2 pints = 1 quart. Convert 8 pints to quarts.\" Read the answer line: \"8 ÷ 2 = blank 8 pints = blank quarts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"2 pints = 1 quart. Convert 8 pints to quarts.\" Read the answer line: \"8 ÷ 2 = blank 8 pints = blank quarts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 ÷ 2 = ___ 8 pints = ___ quarts",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_weight_and_capacity",
+        "title": "Convert customary units of weight and capacity",
+        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-convert-customary-units-of-weight-and-capacity"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Each cube is 1 cm³. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. (a) ___ × (b) ___ = (c) ___ cm³. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 3; 12",
+       "accept": [
+        "4; 3; 12",
+        "3; 4; 12",
+        "6; 2; 12",
+        "2; 6; 12",
+        "4, 3, 12",
+        "3, 4, 12",
+        "6, 2, 12",
+        "2, 6, 12"
+       ],
+       "paper_answer": "4 × 3 = 12 cm³",
+       "answer_full": "4 × 3 = 12 cm³",
+       "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-7.png",
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "cuboid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-volume-counting-cubes"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
+       "prompt": "Circle the shape with a volume of 12 cm³.",
+       "form_prompt": "Circle the shape with a volume of 12 cm³. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A (3 × 2 × 2 = 12). B is 8, C is 6.",
+       "points": 1,
+       "help": "Say: \"Circle the shape with a volume of 12 cm³.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape with a volume of 12 cm³.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-8.png",
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "lettered"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-volume-counting-cubes"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-9",
+       "n": 9,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
+       "prompt": "A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.",
+       "form_prompt": "A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume. ___ m³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "504",
+       "accept": [
+        "504",
+        "9 × 8 × 7 = 504"
+       ],
+       "paper_answer": "9 × 8 × 7 = 504 m³",
+       "answer_full": "9 × 8 × 7 = 504 m³",
+       "points": 1,
+       "help": "Say: \"A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.\" Read the answer line: \"blank m³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.\" Read the answer line: \"blank m³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ m³",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-9.png",
+       "source_lesson": {
+        "id": "G5_Volume_of_a_cuboid",
+        "title": "Volume of a cuboid",
+        "url": "/lessons/g5-volume-of-a-cuboid/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-volume-of-a-cuboid"
+      },
+      {
+       "id": "RUNG_measurement_G5-rung-postb-10",
+       "n": 10,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
+       "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ m³. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 5; 3; 105",
+       "accept": [
+        "7; 5; 3; 105",
+        "7; 3; 5; 105",
+        "5; 7; 3; 105",
+        "5; 3; 7; 105",
+        "3; 7; 5; 105",
+        "3; 5; 7; 105",
+        "7, 5, 3, 105",
+        "7, 3, 5, 105",
+        "5, 7, 3, 105",
+        "5, 3, 7, 105",
+        "3, 7, 5, 105",
+        "3, 5, 7, 105"
+       ],
+       "paper_answer": "7 × 5 × 3 = 105 m³",
+       "answer_full": "7 × 5 × 3 = 105 m³",
+       "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank m³\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank m³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ m³",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-10.png",
+       "source_lesson": {
+        "id": "G5_Volume_of_a_cuboid",
+        "title": "Volume of a cuboid",
+        "url": "/lessons/g5-volume-of-a-cuboid/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "box"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1983,22 +2012,21 @@
        ],
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
-       "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
+       "prompt": "Count the cubes in A and B. Find the total.",
+       "form_prompt": "Count the cubes in A (blue) and B (orange). Find the total. A: (a) ___ B: (b) ___ Total: (c) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
+       "answer": "8; 4; 12",
        "accept": [
-        "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
-        "A: 4 × 2 × 1 = 8 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 16 cm³",
-        "a: 4 × 2 × 1 = 8 cm³; b: 2 × 2 × 2 = 8 cm³; total: 16 cm³"
+        "8; 4; 12",
+        "8, 4, 12"
        ],
-       "paper_answer": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
-       "answer_full": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
+       "paper_answer": "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
+       "answer_full": "A: 8 cubes; B: 4 cubes; Total: 12 cubes",
        "points": 1,
-       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes in A and B. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes in A and B. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2009,7 +2037,7 @@
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "with_sum"
        },
        "how": "as in the lesson, no number to change",
@@ -2026,22 +2054,21 @@
        ],
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
-       "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
+       "answer": "12; 6; 18",
        "accept": [
-        "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
-        "A: 3 × 5 × 4 = 60 cm³, B: 4 × 5 × 2 = 40 cm³, Total: 100 cm³",
-        "a: 3 × 5 × 4 = 60 cm³; b: 4 × 5 × 2 = 40 cm³; total: 100 cm³"
+        "12; 6; 18",
+        "12, 6, 18"
        ],
-       "paper_answer": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
-       "answer_full": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
+       "paper_answer": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
+       "answer_full": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
        "points": 1,
-       "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2052,7 +2079,7 @@
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
         "week": "W00",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "with_sum"
        },
        "how": "as in the lesson, no number to change",
@@ -2064,26 +2091,26 @@
        "id": "RUNG_measurement_G5-rung-postb-13",
        "n": 13,
        "ccss": [
-        "4.MD.B.4"
+        "5.MD.B.2"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.MD.B.4",
-       "prompt": "Count the bead strings that are ¾ inch long.",
-       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
+       "review": false,
+       "ccss_label": "5.MD.B.2",
+       "prompt": "Find the total flour in the ½-kg bags.",
+       "form_prompt": "Find the total flour in the ½-kg bags. ___ kg",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "3 strings",
-       "answer_full": "3 strings",
+       "paper_answer": "4 × ½ = 2 kg",
+       "answer_full": "4 × ½ = 2 kg",
        "points": 1,
-       "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total flour in the ½-kg bags.\" Point to the picture. Read the answer line: \"blank kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total flour in the ½-kg bags.\" Point to the picture. Read the answer line: \"blank kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ strings",
+       "answer_line": "___ kg",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-13.png",
@@ -2092,7 +2119,7 @@
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
         "week": "W00",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
@@ -2104,26 +2131,26 @@
        "id": "RUNG_measurement_G5-rung-postb-14",
        "n": 14,
        "ccss": [
-        "2.MD.D.9"
+        "5.MD.B.2"
        ],
-       "review": true,
-       "ccss_label": "Review · 2.MD.D.9",
-       "prompt": "Count the paper strips that are 1 inch long.",
-       "form_prompt": "Count the paper strips that are 1 inch long. ___ strips",
+       "review": false,
+       "ccss_label": "5.MD.B.2",
+       "prompt": "Find how many more ribbons are ⅜ inch than ⅛ inch.",
+       "form_prompt": "Find how many more ribbons are ⅜ inch than ⅛ inch. ___ more",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "3 strips",
-       "answer_full": "3 strips",
+       "paper_answer": "4 − 2 = 2 more",
+       "answer_full": "4 − 2 = 2 more",
        "points": 1,
-       "help": "Say: \"Count the paper strips that are 1 inch long.\" Point to the picture. Read the answer line: \"blank strips\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the paper strips that are 1 inch long.\" Point to the picture. Read the answer line: \"blank strips\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more ribbons are ⅜ inch than ⅛ inch.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more ribbons are ⅜ inch than ⅛ inch.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ strips",
+       "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-postb-14.png",
@@ -2132,7 +2159,7 @@
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 6",
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",

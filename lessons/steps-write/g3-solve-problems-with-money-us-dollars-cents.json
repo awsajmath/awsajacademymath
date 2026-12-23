@@ -1,0 +1,434 @@
+{
+ "warm-2": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 9 = ?",
+  "steps": [
+   "Count in 9s, 4 times: 9, 18, 27, 36.",
+   "That is 4 jumps.",
+   "So 4 × 9 = 36."
+  ],
+  "why": "4 jumps of 9 land on 36.",
+  "say": [
+   "Count in 9s, 4 times.",
+   "9, 18, 27, 36.",
+   "4 × 9 = 36."
+  ],
+  "answer": "4 × 9 = 36."
+ },
+ "warm-3": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
+ },
+ "exit-0": {
+  "goal": "We find: the difference between QR 3 and 70 dh and QR 8 and 45 dh.",
+  "steps": [
+   "Draw a number line from QR 3 and 70 dh to QR 8 and 45 dh.",
+   "Jump from QR 3 and 70 dh to QR 4: 30 dh.",
+   "Jump from QR 4 to QR 8: QR 4.",
+   "Jump from QR 8 to QR 8 and 45 dh: 45 dh.",
+   "So 30 dh + 45 dh = 75 dh. The difference is QR 4 and 75 dh."
+  ],
+  "why": "The difference is the gap from the smaller amount up to the bigger one.",
+  "say": [
+   "Count up from the smaller.",
+   "Add the jumps.",
+   "QR 4 and 75 dh."
+  ],
+  "answer": "QR 4 and 75 dh",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "open", "stops": ["QR 3, 70 dh", "QR 4", "QR 8", "QR 8, 45 dh"], "jumps": [], "at": [0, 30, 68, 100]}, {"k": "open", "stops": ["QR 3, 70 dh", "QR 4", "QR 8", "QR 8, 45 dh"], "jumps": [[0, 1, "30 dh"]], "at": [0, 30, 68, 100]}, {"k": "open", "stops": ["QR 3, 70 dh", "QR 4", "QR 8", "QR 8, 45 dh"], "jumps": [[0, 1, "30 dh"], [1, 2, "QR 4"]], "at": [0, 30, 68, 100]}, {"k": "open", "stops": ["QR 3, 70 dh", "QR 4", "QR 8", "QR 8, 45 dh"], "jumps": [[0, 1, "30 dh"], [1, 2, "QR 4"], [2, 3, "45 dh"]], "at": [0, 30, 68, 100]}, [{"k": "open", "stops": ["QR 3, 70 dh", "QR 4", "QR 8", "QR 8, 45 dh"], "jumps": [[0, 1, "30 dh"], [1, 2, "QR 4"], [2, 3, "45 dh"]], "at": [0, 30, 68, 100], "h": 150}, {"k": "eq", "rows": ["30 dh + 45 dh = 75 dh"], "h": 70}]]
+ },
+ "ido-2": {
+  "goal": "We find: the difference between QR 3 and 70 dh and QR 8 and 45 dh.",
+  "steps": [
+   "Draw a number line from QR 3 and 70 dh to QR 8 and 45 dh.",
+   "Jump from QR 3 and 70 dh to QR 4: 30 dh.",
+   "Jump from QR 4 to QR 8: QR 4.",
+   "Jump from QR 8 to QR 8 and 45 dh: 45 dh.",
+   "So 30 dh + 45 dh = 75 dh. The difference is QR 4 and 75 dh."
+  ],
+  "why": "The difference is the gap from the smaller amount up to the bigger one.",
+  "say": [
+   "Count up from the smaller.",
+   "Add the jumps.",
+   "QR 4 and 75 dh."
+  ],
+  "answer": "QR 4 and 75 dh",
+  "keep": [{"k": "open", "stops": ["QR 3 and 70 dh", "QR 8 and 45 dh"], "jumps": []}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "30 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 70 dh", "22": "QR 4", "29": "QR 8", "43": "QR 8 and 45 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "30 dh", 1], [22, 29, "QR 4", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 70 dh", "22": "QR 4", "29": "QR 8", "43": "QR 8 and 45 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "30 dh", 1], [22, 29, "QR 4", 1], [29, 43, "45 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 70 dh", "22": "QR 4", "29": "QR 8", "43": "QR 8 and 45 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "30 dh", 1], [22, 29, "QR 4", 1], [29, 43, "45 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 70 dh", "22": "QR 4", "29": "QR 8", "43": "QR 8 and 45 dh"}, "l": [8]}], ["t", "The jumps together: QR 4 and 75 dh", "k", 26]]}],
+  "seePics": [-1, -1, -1, -1, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "?", 1], [22, 29, "?", 1], [29, 43, "?", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 3 and 70 dh", "22": "QR 4", "29": "QR 8", "43": "QR 8 and 45 dh"}, "l": [8]}], ["t", "The jumps together: ?", "r", 26]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 3 and 70 dh", "QR 8 and 45 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c25", "c5"], {}], ["t", "QR 3 and 70 dh → QR 4", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "c5", "n1", "n1", "n1", "n1"], {}], ["t", "QR 3 and 70 dh → QR 8", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "c5", "n1", "n1", "n1", "n1", "c25", "c10", "c10"], {}], ["t", "QR 3 and 70 dh → QR 8 and 45 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "c5", "n1", "n1", "n1", "n1", "c25", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: the difference between QR 8 and 20 dh and QR 15 and 50 dh.",
+  "steps": [
+   "Draw a number line from QR 8 and 20 dh to QR 15 and 50 dh.",
+   "Jump from QR 8 and 20 dh to QR 9: 80 dh.",
+   "Jump from QR 9 to QR 15: QR 6.",
+   "Jump from QR 15 to QR 15 and 50 dh: 50 dh.",
+   "Dirham jumps: 80 dh + 50 dh = 130 dh. Exchange 100 dh for QR 1.",
+   "So QR 6 + QR 1 = QR 7. The difference is QR 7 and 30 dh."
+  ],
+  "why": "The difference is the gap from the smaller amount up to the bigger one. 100 dh make QR 1.",
+  "say": [
+   "Count up from the smaller.",
+   "Exchange 100 dh for QR 1.",
+   "QR 7 and 30 dh."
+  ],
+  "answer": "QR 7 and 30 dh",
+  "keep": [{"k": "open", "stops": ["QR 8 and 20 dh", "QR 15 and 50 dh"], "jumps": []}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "80 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 8 and 20 dh", "22": "QR 9", "29": "QR 15", "43": "QR 15 and 50 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "80 dh", 1], [22, 29, "QR 6", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 8 and 20 dh", "22": "QR 9", "29": "QR 15", "43": "QR 15 and 50 dh"}, "l": [8]}]]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "80 dh", 1], [22, 29, "QR 6", 1], [29, 43, "50 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 8 and 20 dh", "22": "QR 9", "29": "QR 15", "43": "QR 15 and 50 dh"}, "l": [8]}]]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "r"], [50, "50 dh", "b"]], "top": "130 dh"}, {"parts": [[100, "100 dh", "g"], [30, "30 dh", "b"]], "under": [[0, 0, "= QR 1"]]}]}, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "80 dh", 1], [22, 29, "QR 6", 1], [29, 43, "50 dh", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 8 and 20 dh", "22": "QR 9", "29": "QR 15", "43": "QR 15 and 50 dh"}, "l": [8]}], ["t", "The jumps together: QR 7 and 30 dh", "k", 26]]}],
+  "seePics": [-1, -1, -1, -1, {"k": "gk", "p": [["nl", 1, 50, 7, {"j": [[8, 22, "?", 1], [22, 29, "?", 1], [29, 43, "?", 1]], "m": {"8": "r", "22": "k", "29": "k", "43": "b"}, "n": {"8": "QR 8 and 20 dh", "22": "QR 9", "29": "QR 15", "43": "QR 15 and 50 dh"}, "l": [8]}], ["t", "The jumps together: ?", "r", 26]]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "r"], [50, "50 dh", "b"]], "top": "130 dh"}, {"parts": [[100, "100 dh", "g"], [30, "?", "y", "d"]], "under": [[0, 0, "= QR 1"]]}]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 8 and 20 dh", "QR 15 and 50 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50", "c25", "c5"], {}], ["t", "QR 8 and 20 dh → QR 9", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c25", "c5", "n5", "n1"], {}], ["t", "QR 8 and 20 dh → QR 15", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c25", "c5", "n5", "n1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "QR 8 and 20 dh → QR 15 and 50 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "c25", "c5"], {}], ["t", "100 dh → QR 1", "g", 30]]}, {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "c25", "c5"], {}], ["t", "?", "r", 40]]}]
+ },
+ "pre-0": {
+  "goal": "We find: QR 1 − 50 dh = ?",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Count up from 50 dh to 100 dh in jumps of 10 dh. Count the jumps.",
+   "So 5 jumps of 10 dh make 50 dh. QR 1 − 50 dh = 50 dh."
+  ],
+  "why": "QR 1 is 100 dh. We count up to 100 dh.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "Count up from 50.",
+   "50 dh."
+  ],
+  "answer": "50 dh"
+ },
+ "warm-1": {
+  "goal": "We find: 345 dh + 230 dh = ?",
+  "steps": [
+   "Add the hundreds: 300 dh + 200 dh = 500 dh.",
+   "Add the tens: 40 dh + 30 dh = 70 dh.",
+   "Add the ones: 5 dh + 0 dh = 5 dh.",
+   "So 500 dh + 70 dh + 5 dh = 575 dh."
+  ],
+  "why": "We add each place: hundreds, tens, then ones. No place makes 10.",
+  "say": [
+   "Hundreds first.",
+   "Then tens, then ones.",
+   "575 dh."
+  ],
+  "answer": "575 dh"
+ },
+ "youdo-0": {
+  "goal": "We find: QR 2 and 25 dh + QR 3 and 50 dh = ?",
+  "steps": [
+   "Draw a bar model. One part is QR 2 and 25 dh.",
+   "The other part is QR 3 and 50 dh. The whole is the total.",
+   "Add the riyals: QR 2 + QR 3 = QR 5.",
+   "Add the dirhams: 25 dh + 50 dh = 75 dh.",
+   "So the total is QR 5 and 75 dh."
+  ],
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 5 and 75 dh."
+  ],
+  "answer": "QR 5 and 75 dh"
+ },
+ "youdo-1": {
+  "goal": "We find: QR 10 − QR 6 and 40 dh = ?",
+  "steps": [
+   "Draw a number line from QR 6 and 40 dh to QR 10.",
+   "Jump from QR 6 and 40 dh to QR 7: 60 dh.",
+   "Jump from QR 7 to QR 10: QR 3.",
+   "So the jumps make QR 3 and 60 dh. That is the money left."
+  ],
+  "why": "What is left is the gap from the money spent up to the money at the start.",
+  "say": [
+   "Coins to the next riyal.",
+   "Then notes to QR 10.",
+   "QR 3 and 60 dh is left."
+  ],
+  "answer": "QR 3 and 60 dh",
+  "keep": [{"k": "open", "stops": ["QR 6 and 40 dh", "QR 10"], "jumps": []}, {"k": "open", "stops": ["QR 6 and 40 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "60 dh"]]}, {"k": "open", "stops": ["QR 6 and 40 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "60 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 6 and 40 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "60 dh"], [1, 2, "QR 3"], [0, 2, "QR 3 and 60 dh", "b"]]}],
+  "seePics": [-1, -1, -1, {"k": "open", "stops": ["QR 6 and 40 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 6 and 40 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50", "c10"], {}], ["t", "QR 6 and 40 dh → QR 7", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c10", "n1", "n1", "n1"], {}], ["t", "QR 6 and 40 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c10", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
+ },
+ "ido-1": {
+  "goal": "We find: 3 × QR 3 and 60 dh = ?",
+  "steps": [
+   "Draw a bar model with 3 equal parts. Each part is QR 3 and 60 dh.",
+   "Multiply the riyals: 3 × QR 3 = QR 9.",
+   "Multiply the dirhams: 3 × 60 dh = 180 dh.",
+   "180 dh is QR 1 and 80 dh. Exchange 100 dh for QR 1.",
+   "So QR 9 + QR 1 = QR 10. 3 caps cost QR 10 and 80 dh."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "3 equal parts.",
+   "Multiply riyals, then dirhams.",
+   "QR 10 and 80 dh."
+  ],
+  "answer": "QR 10 and 80 dh",
+  "keep": [0, 1, 2, 3, {"k": "bar", "rows": [{"parts": [[9, "QR 9", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "QR 10"}, {"parts": [[100, "100 dh", "g"], [80, "80 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [3, "QR 3", "r"], [3, "QR 3", "r"]], "lab": "riyals", "top": "?"}, {"parts": [[60, "60 dh", "r"], [60, "60 dh", "r"], [60, "60 dh", "r"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [3, "QR 3", "r"], [3, "QR 3", "r"]], "lab": "riyals", "top": "QR 9"}, {"parts": [[60, "60 dh", "r"], [60, "60 dh", "r"], [60, "60 dh", "r"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[9, "QR 9", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[100, "100 dh", "g"], [80, "80 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}],
+  "makePics": [-1, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["c50", "c10"], {}], ["mon", ["c50", "c10"], {}], ["mon", ["c50", "c10"], {}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "c50", "c25", "c5"], {}], ["t", "100 dh → QR 1", "g", 30]]}]
+ },
+ "wedo-0": {
+  "goal": "We find: QR 1 and 50 dh + QR 1 and 50 dh + QR 4 and 25 dh = ?",
+  "steps": [
+   "Draw a bar model. The parts are the 3 amounts.",
+   "Add the riyals: QR 1 + QR 1 + QR 4 = QR 6.",
+   "Add the dirhams: 50 dh + 50 dh + 25 dh = 125 dh.",
+   "125 dh is QR 1 and 25 dh. Exchange 100 dh for QR 1.",
+   "So QR 6 + QR 1 = QR 7. Reem spends QR 7 and 25 dh."
+  ],
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "Reem spends QR 7 and 25 dh."
+  ],
+  "answer": "QR 7 and 25 dh",
+  "keep": [0, 1, 2, 3, {"k": "bar", "rows": [{"parts": [[6, "QR 6", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "QR 7"}, {"parts": [[100, "100 dh", "g"], [25, "25 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [1, "QR 1", "b"], [4, "QR 4", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[50, "50 dh", "r"], [50, "50 dh", "b"], [25, "25 dh", "g"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [1, "QR 1", "b"], [4, "QR 4", "g"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[50, "50 dh", "r"], [50, "50 dh", "b"], [25, "25 dh", "g"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[6, "QR 6", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[100, "100 dh", "g"], [25, "25 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}]
+ },
+ "wedo-1": {
+  "goal": "We find: QR 15 and 50 dh ÷ 5 = ?",
+  "steps": [
+   "Draw a bar model: QR 15 and 50 dh in 5 equal parts.",
+   "Share the riyals: QR 15 ÷ 5 = QR 3. Count in 5s: 5, 10, 15.",
+   "Share the dirhams: 50 dh ÷ 5 = 10 dh.",
+   "So each friend gets QR 3 and 10 dh."
+  ],
+  "why": "Share equally means each part is the same. We share the riyals, then the dirhams.",
+  "say": [
+   "5 equal parts.",
+   "Share riyals, then dirhams.",
+   "QR 3 and 10 dh each."
+  ],
+  "answer": "QR 3 and 10 dh",
+  "keep": [0, 1, 2, {"k": "bar", "rows": [{"parts": [[1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"]], "lab": "riyals", "top": "QR 15"}, {"parts": [[1, "10 dh", "b"], [1, "10 dh", "b"], [1, "10 dh", "b"], [1, "10 dh", "b"], [1, "10 dh", "b"]], "lab": "dirhams", "top": "50 dh"}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"]], "lab": "riyals", "top": "QR 15"}, {"parts": [[1, "", "y", "d"], [1, "", "y", "d"], [1, "", "y", "d"], [1, "", "y", "d"], [1, "", "y", "d"]], "lab": "dirhams", "top": "50 dh"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"], [1, "QR 3", "r"]], "lab": "riyals", "top": "QR 15"}, {"parts": [[1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"], [1, "?", "y", "d"]], "lab": "dirhams", "top": "50 dh"}], "fit": true}],
+  "makePics": [-1, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "t": " ", "lab": ["pile 1", "pile 2", "pile 3", "pile 4", "pile 5"]}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["row", ["t", "pile 1", "k", 26], ["mon", ["n1", "n1", "n1"], {}]], ["row", ["t", "pile 2", "k", 26], ["mon", ["n1", "n1", "n1"], {}]], ["row", ["t", "pile 3", "k", 26], ["mon", ["n1", "n1", "n1"], {}]], ["row", ["t", "pile 4", "k", 26], ["mon", ["n1", "n1", "n1"], {}]], ["row", ["t", "pile 5", "k", 26], ["mon", ["n1", "n1", "n1"], {}]]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {}]]}, {"k": "gk", "p": [["row", ["t", "pile 1", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]], ["row", ["t", "pile 2", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]], ["row", ["t", "pile 3", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]], ["row", ["t", "pile 4", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]], ["row", ["t", "pile 5", "k", 26], ["mon", ["n1", "n1", "n1", "c10"], {}]]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c10"], {}], ["t", "?", "r", 40]]}]
+ },
+ "exit-1": {
+  "goal": "We find: QR 1 and 50 dh + QR 1 and 50 dh + QR 4 and 25 dh = ?",
+  "steps": [
+   "Draw a bar model. The parts are the 3 amounts.",
+   "Add the riyals: QR 1 + QR 1 + QR 4 = QR 6.",
+   "Add the dirhams: 50 dh + 50 dh + 25 dh = 125 dh.",
+   "125 dh is QR 1 and 25 dh. Exchange 100 dh for QR 1.",
+   "So QR 6 + QR 1 = QR 7. Reem spends QR 7 and 25 dh."
+  ],
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "Reem spends QR 7 and 25 dh."
+  ],
+  "answer": "QR 7 and 25 dh",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[150, "QR 1, 50 dh", "b"], [150, "QR 1, 50 dh", "b"], [425, "QR 4 and 25 dh", "o"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["drink", "1", "50"], ["drink", "1", "50"], ["sandwich", "4", "25"], ["Total", "6", "?"]], "hc": [1]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["drink", "1", "50"], ["drink", "1", "50"], ["sandwich", "4", "25"], ["Total", "6", "125"]], "hc": [2]}, [{"k": "bar", "rows": [{"parts": [[100, "100 dh = QR 1", "g"], [25, "25", "y"]], "top": "125 dh"}]}, {"k": "gk", "p": [["eq", "125 dh = QR 1 and 25 dh", 30]]}], [{"k": "bar", "rows": [{"parts": [[150, "QR 1, 50 dh", "b"], [150, "QR 1, 50 dh", "b"], [425, "QR 4 and 25 dh", "o"]], "top": "QR 7 and 25 dh"}]}, {"k": "gk", "p": [["eq", "6 + 1 = 7", 32], ["eq", "{b:QR 7 and 25 dh}", 32]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: 4 × QR 1 and 25 dh = ?",
+  "steps": [
+   "Draw a bar model with 4 equal parts. Each part is QR 1 and 25 dh.",
+   "Multiply the riyals: 4 × QR 1 = QR 4.",
+   "Multiply the dirhams: 4 × 25 dh = 100 dh.",
+   "Exchange 100 dh for QR 1. Add it to the riyals.",
+   "So QR 4 + QR 1 = QR 5. 4 pencils cost QR 5 and 0 dh."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "4 equal parts.",
+   "100 dh make QR 1.",
+   "4 pencils cost QR 5."
+  ],
+  "answer": "QR 5 (QR 5 and 0 dh)",
+  "keep": [0, 1, 2, 3, {"k": "bar", "rows": [{"parts": [[4, "QR 4", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "QR 5"}, {"parts": [[100, "100 dh", "g"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [1, "QR 1", "r"], [1, "QR 1", "r"], [1, "QR 1", "r"]], "lab": "riyals", "top": "?"}, {"parts": [[25, "25 dh", "r"], [25, "25 dh", "r"], [25, "25 dh", "r"], [25, "25 dh", "r"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [1, "QR 1", "r"], [1, "QR 1", "r"], [1, "QR 1", "r"]], "lab": "riyals", "top": "QR 4"}, {"parts": [[25, "25 dh", "r"], [25, "25 dh", "r"], [25, "25 dh", "r"], [25, "25 dh", "r"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[4, "QR 4", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[100, "100 dh", "g"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}]
+ },
+ "pre-1": {
+  "goal": "We find: 35 + ? = 100",
+  "steps": [
+   "Jump to the next ten: 35 + 5 = 40.",
+   "Jump to 100: 40 + 60 = 100.",
+   "Add the jumps: 5 + 60 = 65.",
+   "So 35 + 65 = 100."
+  ],
+  "why": "35 and 65 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 65.",
+   "35 + 65 = 100."
+  ],
+  "answer": "35 + 65 = 100.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["nl", 30, 100, 10, {"l": [50, 60, 70, 80, 90], "j": [[35, 40, "+5", 0], [40, 100, "+60", 0]], "m": {"35": "r", "100": "b"}, "n": {"40": ""}}], ["eq", "5 + 60 = 65", 34], ["eq", "35 + {b:65} = 100", 38]]}]
+ },
+ "pre-2": {
+  "goal": "We find: 3 × QR 2 = ?",
+  "steps": [
+   "3 × QR 2 is 3 groups of QR 2.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "So 3 × QR 2 = QR 6."
+  ],
+  "why": "3 groups of 2 make 6. The unit is riyals.",
+  "say": [
+   "3 groups of 2.",
+   "3 × 2 = 6. 6 riyals."
+  ],
+  "answer": "3 × QR 2 = QR 6."
+ },
+ "wedo-2": {
+  "goal": "We find: which calculation gives the change, and how much it is.",
+  "steps": [
+   "QR 10 = 1,000 dh. QR 6 and 75 dh = 675 dh.",
+   "The change is what is left: 1,000 − 675.",
+   "1,000 − 600 = 400. 400 − 75 = 325 dh.",
+   "300 dh is QR 3. 25 dh is left over.",
+   "So circle b). The change is QR 3 and 25 dh."
+  ],
+  "why": "675 + 325 = 1,000, so the change is 325 dh.",
+  "say": [
+   "Take the price from the money.",
+   "1,000 − 675 = 325.",
+   "QR 3 and 25 dh."
+  ],
+  "answer": "b) 1,000 dh − 675 dh. Her change is QR 3 and 25 dh.",
+  "keep": [1, 3, -1, -1, {"k": "gk", "p": [["bar", [["", [[675, "675 dh", "r"], [325, "325 dh", "b"]]]], {"top": "1,000 dh"}], ["opt", [["a) 1,000 dh + 675 dh", "dim"], ["b) 1,000 dh − 675 dh", "now"], ["c) 675 dh − 1,000 dh", "dim"]], {"z": 24, "per": 1}], ["eq", "QR {b:3} and {b:25} dh", 34]]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: is the book QR 3 and 45 dh cheaper?",
+  "steps": [
+   "Find the gap between the 2 prices.",
+   "Riyals: 7 − 4 = 3.",
+   "Dirhams: 95 − 50 = 45.",
+   "The gap is QR 3 and 45 dh, the same as Hamad's.",
+   "So circle yes. Hamad is right."
+  ],
+  "why": "QR 4 and 50 dh + QR 3 and 45 dh = QR 7 and 95 dh.",
+  "say": [
+   "7 − 4 = 3 riyals.",
+   "95 − 50 = 45 dirhams.",
+   "Hamad is right."
+  ],
+  "answer": "Yes. The book is QR 3 and 45 dh cheaper.",
+  "keep": [2, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["toy", "7", "95"], ["book", "4", "50"], ["gap", "3", "?"]], {"hl": [[3, 1], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["toy", "7", "95"], ["book", "4", "50"], ["gap", "3", "45"]], {"hl": [[3, 1], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["toy", "7", "95"], ["book", "4", "50"], ["gap", "3", "45"]], {"hl": [[3, 1], [3, 2]]}], ["t", "Hamad: QR 3 and 45 dh"]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["toy", "7", "95"], ["book", "4", "50"], ["gap", "3", "45"]], {"hl": [[3, 1], [3, 2]]}], ["opt", [["yes", "now"], ["no", "dim"]]]]}]
+ },
+ "youdo-4": {
+  "goal": "We decide: does the pen cost QR 3 and 50 dh?",
+  "steps": [
+   "The pen is half of QR 6 and 50 dh.",
+   "Riyals: 6 ÷ 2 = 3.",
+   "Dirhams: 50 ÷ 2 = 25.",
+   "The pen costs QR 3 and 25 dh, not QR 3 and 50 dh.",
+   "So circle False. Ali did not halve the dirhams."
+  ],
+  "why": "QR 3 and 25 dh, 2 times, is QR 6 and 50 dh.",
+  "say": [
+   "Half of 6 is 3.",
+   "Half of 50 is 25.",
+   "QR 3 and 25 dh."
+  ],
+  "answer": "False. The pen costs QR 3 and 25 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: which totals are less than QR 10 (1,000 dh).",
+  "steps": [
+   "2 × 480 dh = 960 dh. Less than 1,000 dh. Yes.",
+   "650 dh + 375 dh = 1,025 dh. More than 1,000 dh. No.",
+   "3 × 320 dh = 960 dh. Less than 1,000 dh. Yes.",
+   "So circle 2 × QR 4 and 80 dh, and 3 × QR 3 and 20 dh."
+  ],
+  "why": "960 dh is less than 1,000 dh, and 1,025 dh is more.",
+  "say": [
+   "QR 10 is 1,000 dh.",
+   "960 is less than 1,000.",
+   "1,025 is more than 1,000."
+  ],
+  "answer": "2 × QR 4 and 80 dh, and 3 × QR 3 and 20 dh, are less than QR 10."
+ },
+ "youdo-6": {
+  "goal": "We find: how much Ali pays for 3 caps with QR 5 off.",
+  "steps": [
+   "QR 3 and 60 dh = 360 dh.",
+   "3 caps: 3 × 360 = 1,080 dh.",
+   "Take off QR 5, which is 500 dh: 1,080 − 500 = 580 dh.",
+   "580 dh is QR 5 and 80 dh.",
+   "So Ali pays QR 5 and 80 dh."
+  ],
+  "why": "580 + 500 = 1,080, the price of 3 caps.",
+  "say": [
+   "3 × 360 = 1,080.",
+   "1,080 − 500 = 580.",
+   "QR 5 and 80 dh."
+  ],
+  "answer": "Ali pays QR 5 and 80 dh."
+ },
+ "youdo-7": {
+  "goal": "We find: how much Sara and her brother each get.",
+  "steps": [
+   "2 books: 2 × 475 dh = 950 dh.",
+   "QR 15 = 1,500 dh.",
+   "Money left: 1,500 − 950 = 550 dh.",
+   "2 people share: 550 ÷ 2 = 275 dh.",
+   "So each gets QR 2 and 75 dh."
+  ],
+  "why": "275 + 275 = 550, and 550 + 950 = 1,500.",
+  "say": [
+   "2 × 475 = 950.",
+   "1,500 − 950 = 550.",
+   "550 ÷ 2 = 275."
+  ],
+  "answer": "Each gets QR 2 and 75 dh.",
+  "keep": [{"k": "bar", "rows": [{"n": [2, 475, "475 dh", "r"], "top": "950 dh"}]}, {"k": "bar", "rows": [{"parts": [[950, "2 books: 950 dh", "r"], [550, "?", "y", "d"]], "top": "QR 15 = 1,500 dh"}]}, {"k": "bar", "rows": [{"parts": [[950, "2 books: 950 dh", "r"], [550, "550 dh", "g"]], "top": "1,500 dh"}]}, {"k": "bar", "rows": [{"n": [2, 275, "275 dh", "g"], "top": "550 dh"}]}, {"k": "gk", "p": [["eq", "275 dh = 200 dh + 75 dh", 32], ["eq", "{r:QR 2 and 75 dh}"]]}]
+ },
+ "ido-0": {
+  "goal": "We find: how much the book costs.",
+  "steps": [
+   "The book costs QR 3 more than the pen. Add QR 3.",
+   "Add the riyals: 2 + 3 = 5.",
+   "No more dirhams come. The dirhams stay the same.",
+   "So the book costs QR 5 and 40 dh."
+  ],
+  "why": "The book is the pen's price and QR 3 more.",
+  "say": [
+   "QR 3 more: we add.",
+   "2 and 3 is 5 riyals.",
+   "QR 5 and 40 dh."
+  ],
+  "answer": "The book costs QR 5 and 40 dh.",
+  "pic": {
+   "fp": "qc8r50",
+   "make": [
+    ["Make the price of the pen: QR 2 and 40 dh.", {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}],
+    ["The book costs the same as the pen, and QR 3 more. Make the pen's price again.", [{"k": "gk", "p": [["bar", [["Pen", [[240, "QR 2 and 40 dh", "g"]]], ["Book", [[240, "QR 2 and 40 dh", "g"], [300, "QR 3 more", "y"]]]]]]}, {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}]],
+    ["Now put QR 3 more with it. Count the riyals first, then the dirhams.", [{"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 2 and 40 dh, and QR 3 more. The ? is the book.", {"k": "own", "marks": [["t", 234, 33, "?", "r", 24]]}],
+    ["This part is the same as the pen: QR 2 and 40 dh.", [{"k": "own", "marks": [["path", "M4 62 h322 v58 h-322 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}]],
+    ["This part is QR 3 more. The book is both parts. Do we add or subtract?", [{"k": "own", "marks": [["path", "M326 62 h138 v58 h-138 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh", "QR 1", "QR 1", "QR 1"]}]],
+    ["We add. Count the riyals: 2 + 3 = ?", [{"k": "own", "marks": [["path", "M4 62 h322 v58 h-322 Z", "r"], ["path", "M326 62 h138 v58 h-138 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}]],
+    ["So write the riyals. Then look at the coins. Are there more dirhams? Write the price.", [{"k": "own", "marks": [["path", "M4 62 h322 v58 h-322 Z", "r"], ["path", "M326 62 h138 v58 h-138 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "eq", "rows": ["QR 2 and 40 dh + QR 3", "= QR ? and ? dh"]}]]
+   ]
+  },
+  "fill": ["QR 5.40", "5", "40"]
+ }
+}

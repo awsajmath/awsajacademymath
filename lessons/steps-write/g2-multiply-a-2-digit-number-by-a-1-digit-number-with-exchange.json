@@ -1,0 +1,454 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 80 dh.",
+   "So the total is 80 dirhams."
+  ],
+  "why": "50 + 25 + 5 = 80 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 80.",
+   "It is 80 dirhams."
+  ],
+  "answer": "The total is 80 dirhams."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 4 hundreds, 0 tens, 6 ones.",
+  "steps": [
+   "Hundreds: 4. Tens: 0. Ones: 6.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 406."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 6 ones is 406.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 406."
+  ],
+  "answer": "The number is 406."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 × 15.",
+  "steps": [
+   "15 is 10 and 5.",
+   "Ones: 4 × 5 = 20. 20 ones exchange for 2 tens.",
+   "Tens: 4 × 10 = 40.",
+   "Add: 40 + 20 = 60.",
+   "So 4 × 15 = 60."
+  ],
+  "why": "4 × 5 = 20 and 4 × 10 = 40 make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "4 × 10 = 40.",
+   "40 + 20 = 60."
+  ],
+  "answer": "4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60."
+ },
+ "warm-3": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 2 and 3. It has gone past 2.",
+   "Half past 2: yes.",
+   "2 o’clock: no. The long hand is not on 12.",
+   "So the time is half past 2."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 2.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 2."
+  ],
+  "answer": "The time is half past 2."
+ },
+ "exit-0": {
+  "goal": "We find: 7 × 3, 20 × 3 and 27 × 3.",
+  "steps": [
+   "Partition 27: 20 + 7.",
+   "7 × 3 = 21.",
+   "20 × 3 = 60.",
+   "Add the parts: 60 + 21.",
+   "So 60 + 21 = 81, and 27 × 3 = 81."
+  ],
+  "why": "27 is 20 and 7, so 3 groups of 27 are 3 groups of 20 and 3 groups of 7.",
+  "say": [
+   "Partition 27 into 20 and 7.",
+   "Multiply each part by 3.",
+   "60 + 21 = 81."
+  ],
+  "answer": "7 × 3 = 21, 20 × 3 = 60, 27 × 3 = 81.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 7, {"lab": "27"}], ["eq", "27 = {b:20} + {r:7}", 34]]}, [{"k": "gk", "p": [["col", ["b10", 0, 2, 7], ["b10", 0, 2, 7], ["b10", 0, 2, 7]]]}, {"k": "gk", "p": [["eq", "{r:7} × 3 = 21", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 7], ["b10", 0, 2, 7], ["b10", 0, 2, 7]]]}, {"k": "gk", "p": [["eq", "{r:7} × 3 = 21", 30], ["eq", "{b:20} × 3 = 60", 30]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 7], ["b10", 0, 2, 7], ["b10", 0, 2, 7]]]}, {"k": "gk", "p": [["eq", "60 + 21 = ?", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 7], ["b10", 0, 2, 7], ["b10", 0, 2, 7]]]}, {"k": "gk", "p": [["eq", "60 + 21 = {b:81}", 32], ["eq", "27 × 3 = {b:81}", 32]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 45 × 3 = .",
+  "steps": [
+   "Partition 45: 40 + 5.",
+   "5 × 3 = 15.",
+   "40 × 3 = 120.",
+   "Add the parts: 120 + 15.",
+   "So 120 + 15 = 135, and 45 × 3 = 135."
+  ],
+  "why": "45 is 40 and 5, so 3 groups of 45 are 3 groups of 40 and 3 groups of 5.",
+  "say": [
+   "Partition 45 into 40 and 5.",
+   "Multiply each part by 3.",
+   "120 + 15 = 135."
+  ],
+  "answer": "45 × 3 = 135.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}], ["eq", "45 = {b:40} + {r:5}", 34]]}, [{"k": "gk", "p": [["col", ["b10", 0, 4, 5], ["b10", 0, 4, 5], ["b10", 0, 4, 5]]]}, {"k": "gk", "p": [["eq", "{r:5} × 3 = 15", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 4, 5], ["b10", 0, 4, 5], ["b10", 0, 4, 5]]]}, {"k": "gk", "p": [["eq", "{r:5} × 3 = 15", 30], ["eq", "{b:40} × 3 = 120", 30]]}], [{"k": "gk", "p": [["col", ["b10", 0, 4, 5], ["b10", 0, 4, 5], ["b10", 0, 4, 5]]]}, {"k": "gk", "p": [["eq", "120 + 15 = ?", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 4, 5], ["b10", 0, 4, 5], ["b10", 0, 4, 5]]]}, {"k": "gk", "p": [["eq", "120 + 15 = {b:135}", 32], ["eq", "45 × 3 = {b:135}", 32]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many rolls are on 4 shelves of 24.",
+  "steps": [
+   "The story is 24 × 4.",
+   "Partition 24: 20 + 4.",
+   "4 × 4 = 16.",
+   "20 × 4 = 80.",
+   "Add the parts: 80 + 16 = 96.",
+   "So there are 96 rolls."
+  ],
+  "why": "24 is 20 and 4, so 4 groups of 24 are 4 groups of 20 and 4 groups of 4.",
+  "say": [
+   "Partition 24 into 20 and 4.",
+   "Multiply each part by 4.",
+   "80 + 16 = 96."
+  ],
+  "answer": "4 × 4 = 16, 20 × 4 = 80, 80 + 16 = 96. There are 96 rolls."
+ },
+ "ido-1": {
+  "goal": "We find: 26 × 3 = .",
+  "steps": [
+   "Partition 26: 20 + 6.",
+   "6 × 3 = 18.",
+   "20 × 3 = 60.",
+   "Add the parts: 60 + 18 = 78.",
+   "So 26 × 3 = 78."
+  ],
+  "why": "26 is 20 and 6, so 3 groups of 26 are 3 groups of 20 and 3 groups of 6.",
+  "say": [
+   "Partition 26 into 20 and 6.",
+   "Multiply each part by 3.",
+   "60 + 18 = 78."
+  ],
+  "answer": "6 × 3 = 18, 20 × 3 = 60, 60 + 18 = 78. So 26 × 3 = 78."
+ },
+ "pre-2": {
+  "goal": "We find: 23 × 2 = .",
+  "steps": [
+   "Partition 23: 20 + 3.",
+   "3 × 2 = 6.",
+   "20 × 2 = 40.",
+   "Add the parts: 40 + 6 = 46.",
+   "So 23 × 2 = 46."
+  ],
+  "why": "23 is 20 and 3, so 2 groups of 23 are 2 groups of 20 and 2 groups of 3.",
+  "say": [
+   "Partition 23 into 20 and 3.",
+   "Multiply each part by 2.",
+   "40 + 6 = 46."
+  ],
+  "answer": "23 × 2 = 46."
+ },
+ "wedo-2": {
+  "goal": "We find: 10 × 4, 4 × 4 and 14 × 4.",
+  "steps": [
+   "Partition 14: 10 + 4.",
+   "10 × 4 = 40.",
+   "4 × 4 = 16.",
+   "Add the parts: 40 + 16 = 56.",
+   "So 14 × 4 = 56."
+  ],
+  "why": "14 is 10 and 4, so 4 groups of 14 are 4 groups of 10 and 4 groups of 4.",
+  "say": [
+   "Partition 14 into 10 and 4.",
+   "Multiply each part by 4.",
+   "40 + 16 = 56."
+  ],
+  "answer": "10 × 4 = 40, 4 × 4 = 16, 14 × 4 = 56."
+ },
+ "youdo-0": {
+  "goal": "We find: how many marbles are in 5 jars of 23.",
+  "steps": [
+   "The story is 23 × 5.",
+   "Partition 23: 20 + 3.",
+   "5 × 3 = 15.",
+   "5 × 20 = 100.",
+   "Add the parts: 100 + 15 = 115.",
+   "So there are 115 marbles."
+  ],
+  "why": "23 is 20 and 3, so 5 groups of 23 are 5 groups of 20 and 5 groups of 3.",
+  "say": [
+   "Partition 23 into 20 and 3.",
+   "Multiply each part by 5.",
+   "100 + 15 = 115."
+  ],
+  "answer": "5 × 3 = 15, 5 × 20 = 100, 100 + 15 = 115. There are 115 marbles."
+ },
+ "youdo-1": {
+  "goal": "We find: 3 × 4, 3 × 20 and 3 × 24.",
+  "steps": [
+   "Partition 24: 20 + 4.",
+   "3 × 4 = 12.",
+   "3 × 20 = 60.",
+   "Add the parts: 60 + 12 = 72.",
+   "So 3 × 24 = 72."
+  ],
+  "why": "24 is 20 and 4, so 3 groups of 24 are 3 groups of 20 and 3 groups of 4.",
+  "say": [
+   "Partition 24 into 20 and 4.",
+   "Multiply each part by 3.",
+   "60 + 12 = 72."
+  ],
+  "answer": "3 × 4 = 12, 3 × 20 = 60, 3 × 24 = 72."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 × 5, 4 × 30 and 35 × 4.",
+  "steps": [
+   "Partition 35: 30 + 5.",
+   "4 × 5 = 20.",
+   "4 × 30 = 120.",
+   "Add the parts: 120 + 20 = 140.",
+   "So 35 × 4 = 140."
+  ],
+  "why": "35 is 30 and 5, so 4 groups of 35 are 4 groups of 30 and 4 groups of 5.",
+  "say": [
+   "Partition 35 into 30 and 5.",
+   "Multiply each part by 4.",
+   "120 + 20 = 140."
+  ],
+  "answer": "4 × 5 = 20, 4 × 30 = 120, 35 × 4 = 140."
+ },
+ "youdo-3": {
+  "goal": "We find: 3 × 17 = .",
+  "steps": [
+   "Partition 17: 10 + 7.",
+   "7 × 3 = 21.",
+   "10 × 3 = 30.",
+   "Add the parts: 30 + 21 = 51.",
+   "So 3 × 17 = 51."
+  ],
+  "why": "17 is 10 and 7, so 3 groups of 17 are 3 groups of 10 and 3 groups of 7.",
+  "say": [
+   "Partition 17 into 10 and 7.",
+   "Multiply each part by 3.",
+   "30 + 21 = 51."
+  ],
+  "answer": "3 × 17 = 51."
+ },
+ "youdo-4": {
+  "goal": "We find: 34 × 4 = .",
+  "steps": [
+   "Partition 34: 30 + 4.",
+   "4 × 4 = 16.",
+   "30 × 4 = 120.",
+   "Add the parts: 120 + 16 = 136.",
+   "So 34 × 4 = 136."
+  ],
+  "why": "34 is 30 and 4, so 4 groups of 34 are 4 groups of 30 and 4 groups of 4.",
+  "say": [
+   "Partition 34 into 30 and 4.",
+   "Multiply each part by 4.",
+   "120 + 16 = 136."
+  ],
+  "answer": "34 × 4 = 136."
+ },
+ "youdo-5": {
+  "goal": "We find: 25 × 5 = .",
+  "steps": [
+   "Partition 25: 20 + 5.",
+   "5 × 5 = 25.",
+   "20 × 5 = 100.",
+   "Add the parts: 100 + 25 = 125.",
+   "So 25 × 5 = 125."
+  ],
+  "why": "25 is 20 and 5, so 5 groups of 25 are 5 groups of 20 and 5 groups of 5.",
+  "say": [
+   "Partition 25 into 20 and 5.",
+   "Multiply each part by 5.",
+   "100 + 25 = 125."
+  ],
+  "answer": "25 × 5 = 125."
+ },
+ "warm-0": {
+  "goal": "We find: 45 + 8.",
+  "steps": [
+   "45 needs 5 to make 50.",
+   "8 is 5 and 3.",
+   "Start at 45. Jump 5 to 50.",
+   "Then jump 3 more.",
+   "So 45 + 8 = 53."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "45 needs 5 to make 50.",
+   "8 is 5 and 3.",
+   "45 + 8 = 53."
+  ],
+  "answer": "45 + 8 = 53.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 5, 0, {"e": 1}]], ["eq", "{r:45} + [5] = 50", 38]]}, {"k": "gk", "p": [["pw", "8", ["5", "3"]]]}, {"k": "gk", "p": [["nl", 44, 54, 1, {"j": [[45, 50, "+5", 1]], "m": {"45": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 44, 54, 1, {"j": [[45, 50, "+5", 0], [50, 53, "+3", 1]], "m": {"45": "r", "50": "k", "53": "?"}}]]}, {"k": "gk", "p": [["nl", 44, 54, 1, {"j": [[45, 50, "+5", 0], [50, 53, "+3", 1]], "m": {"45": "r", "50": "k", "53": "b"}}], ["eq", "{r:45} + {b:8} = [53]", 40]]}]
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 30 = ?",
+  "steps": [
+   "30 is 3 tens.",
+   "4 × 3 = 12. That is 12 tens.",
+   "So 4 × 30 = 120."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "4 groups of 30.",
+   "4 × 30 = 120."
+  ],
+  "answer": "4 × 30 = 120."
+ },
+ "youdo-6": {
+  "goal": "We find: 22 × ? = 88",
+  "steps": [
+   "22 is in every group. How many groups make 88?",
+   "Count in 22s: 22, 44, 66, 88. That is 4 groups.",
+   "So 22 × 4 = 88."
+  ],
+  "why": "4 groups of 22 make 88.",
+  "say": [
+   "The missing number is 4.",
+   "22 × 4 = 88."
+  ],
+  "answer": "22 × 4 = 88."
+ },
+ "wedo-1": {
+  "goal": "We find: the multiplication that the chart shows.",
+  "steps": [
+   "1 row is 3 tens and 2 ones. That is 32.",
+   "There are 5 rows. We multiply 32 × 5.",
+   "2 × 5 = 10.",
+   "30 × 5 = 150.",
+   "Add the two parts.",
+   "So 150 + 10 = 160. 32 × 5 = 160."
+  ],
+  "why": "Each row is 1 group of 32. The number of rows is how many groups.",
+  "say": [
+   "5 groups of 32.",
+   "150 and 10 make 160.",
+   "32 × 5 = 160."
+  ],
+  "answer": "32 × 5 = 160.",
+  "pic": {
+   "fp": "1xbaofd",
+   "make": [
+    ["Build 32 with counters: 3 tens and 2 ones. Do it 5 times.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}]}],
+    ["Push all the ones together. 2 × 5 = ?", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}], "hl": ["O"]}],
+    ["2 × 5 = 10. Push the tens together too: 3 × 5 = ?", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 10}, {"T": 3}, {"T": 3}, {"T": 3}, {"T": 3}], "hl": ["T"]}],
+    ["3 × 5 = 15. Now you have 15 tens and 10 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 15, "O": 10}]}],
+    ["Exchange 10 ones for 1 ten. How many tens now? What number is it?", {"k": "pv", "cols": "T O", "cnt": [{"T": 15, "O": 10}], "gone": {"O": 10}}]
+   ],
+   "see": [
+    ["Look at the top row: 3 tens and 2 ones. What number is in each row?", {"k": "own", "marks": [["ring", 3, 37, 298, 36]], "crop": [-3, -3, 310, 234], "h": 330}],
+    ["Each row is 32. There are 5 rows. We multiply 32 × 5.", [{"k": "own", "marks": [["ring", 3, 37, 298, 36]], "crop": [-3, -3, 310, 234], "h": 230}, {"k": "eq", "rows": ["32 × 5 = ?"]}]],
+    ["Ones first: 5 rows of 2 ones. 2 × 5 = ?", {"k": "own", "marks": [["path", "M154,38 L300,38 L300,226 L154,226 Z", "o"], ["t", 227, 246, "?", "r", 30]], "crop": [-3, -3, 310, 268], "h": 330}],
+    ["2 × 5 = 10.", {"k": "own", "marks": [["path", "M154,38 L300,38 L300,226 L154,226 Z", "o"], ["t", 227, 246, "10", "r", 30]], "crop": [-3, -3, 310, 268], "h": 330}],
+    ["Now the tens: 5 rows of 30. 30 × 5 = ?", {"k": "own", "marks": [["path", "M4,38 L150,38 L150,226 L4,226 Z", "o"], ["t", 77, 246, "?", "b", 30], ["t", 227, 246, "10", "r", 30]], "crop": [-3, -3, 310, 268], "h": 330}],
+    ["30 × 5 = 150.", {"k": "own", "marks": [["path", "M4,38 L150,38 L150,226 L4,226 Z", "o"], ["t", 77, 246, "150", "b", 30], ["t", 227, 246, "10", "r", 30]], "crop": [-3, -3, 310, 268], "h": 330}],
+    ["So add the tens and the ones. Write the multiplication.", [{"k": "own", "marks": [["t", 77, 246, "150", "b", 24], ["t", 227, 246, "10", "r", 24]], "crop": [-3, -3, 310, 268], "h": 250}, {"k": "eq", "rows": ["150 + 10 = ?", "32 × 5 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Dalal correct?",
+  "steps": [
+   "5 × 3 = 15.",
+   "20 × 3 = 60.",
+   "Dalal wrote 6 and 15 side by side. We must add the parts.",
+   "Exchange 10 of the 15 ones for 1 ten.",
+   "So 60 + 15 = 75. No, Dalal is not correct. 25 × 3 = 75."
+  ],
+  "why": "15 ones is 1 ten and 5 ones. Add the parts. Do not write them side by side.",
+  "say": [
+   "60 and 15 make 75.",
+   "25 × 3 = 75, not 615."
+  ],
+  "answer": "No. 25 × 3 = 75.",
+  "pic": {
+   "fp": "149xs5p",
+   "make": [
+    ["Build 25 with counters: 2 tens and 5 ones. Do it 3 times.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 5}, {"T": 2, "O": 5}, {"T": 2, "O": 5}]}],
+    ["Push all the ones together. 5 × 3 = ?", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 5}, {"T": 2, "O": 5}, {"T": 2, "O": 5}], "hl": ["O"]}],
+    ["5 × 3 = 15. Now push the tens together. 2 × 3 = ?", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 15}, {"T": 2}, {"T": 2}], "hl": ["T"]}],
+    ["2 × 3 = 6. Now you have 6 tens and 15 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 15}]}],
+    ["Exchange 10 ones for 1 ten. How many tens and ones now? Is it 615?", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 15}], "gone": {"O": 10}}]
+   ],
+   "see": [
+    ["Read what Dalal says. We work out 25 × 3 to check.", {"k": "own"}],
+    ["25 is 20 and 5. Ones first: 5 × 3 = ?", [{"k": "own", "h": 120}, {"k": "area", "w": [20, 5], "h": [3], "cells": [["", "?"]], "hi": [[0, 1]]}]],
+    ["5 × 3 = 15.", [{"k": "own", "h": 120}, {"k": "area", "w": [20, 5], "h": [3], "cells": [["", "15"]], "hi": [[0, 1]]}]],
+    ["Now the tens: 20 × 3 = ?", [{"k": "own", "h": 120}, {"k": "area", "w": [20, 5], "h": [3], "cells": [["?", "15"]], "hi": [[0, 0]]}]],
+    ["20 × 3 = 60. The parts are 60 and 15.", [{"k": "own", "h": 120}, {"k": "area", "w": [20, 5], "h": [3], "cells": [["60", "15"]], "hi": [[0, 0]]}]],
+    ["Look at 615. Dalal wrote 6 tens and 15 ones side by side. But 15 ones is 1 ten and 5 ones.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["tbl", [["Tens", "Ones"], ["6", "15"]], {"hl": [[1, 1]]}], ["b10", 0, 1, 5, {"lab": "15 ones = 1 ten and 5 ones"}]]}]],
+    ["So add 60 and 15. Is it 615? Circle Yes or No. Write the right answer.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "60 + 15 = [?]", 40], ["opt", [["Yes"], ["No"]], {"per": 2}]]}]]
+   ]
+  },
+  "fill": ["75"]
+ },
+ "youdo-7": {
+  "goal": "We find: the answer to our own multiplication with the cards 1, 2 and 5.",
+  "steps": [
+   "Example: 12 × 5. Split 12 into 10 and 2.",
+   "2 × 5 = 10.",
+   "10 × 5 = 50.",
+   "Add the two parts.",
+   "So 50 + 10 = 60. 12 × 5 = 60."
+  ],
+  "why": "We can choose the cards in any order. We always multiply the ones and the tens, then add.",
+  "say": [
+   "Multiply the ones.",
+   "Multiply the tens.",
+   "Add the two parts."
+  ],
+  "answer": "Example: 12 × 5 = 60.",
+  "pic": {
+   "fp": "k7ntv2",
+   "make": [
+    ["Pick your 3 digit cards. Make a 2-digit number and a 1-digit number. Example: 12 and 5.", {"k": "cards", "items": [["12", "2-digit number"], ["5", "1-digit number"]]}],
+    ["Build your groups. For 12 × 5, build 5 rows of 1 ten and 2 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 1, "O": 2}, {"T": 1, "O": 2}, {"T": 1, "O": 2}, {"T": 1, "O": 2}, {"T": 1, "O": 2}]}],
+    ["Push the ones together. 2 × 5 = ?", {"k": "pv", "cols": "T O", "cnt": [{"T": 1, "O": 2}, {"T": 1, "O": 2}, {"T": 1, "O": 2}, {"T": 1, "O": 2}, {"T": 1, "O": 2}], "hl": ["O"]}],
+    ["2 × 5 = 10. Exchange 10 ones for 1 ten. Count your tens.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 10}], "gone": {"O": 10}}]
+   ],
+   "see": [
+    ["Look at the 3 cards. 2 cards make a 2-digit number. The last card multiplies it.", {"k": "own"}],
+    ["Example: 1 and 2 make 12. The last card is 5. We work out 12 × 5.", {"k": "own", "marks": [["ring", 0, 0, 110, 66], ["ring", 116, 0, 52, 66]], "crop": [-4, -4, 176, 74]}],
+    ["12 is 10 and 2. Ones first: 2 × 5 = ?", [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["", "?"]], "hi": [[0, 1]]}]],
+    ["2 × 5 = 10.", [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["", "10"]], "hi": [[0, 1]]}]],
+    ["Now the tens: 10 × 5 = ?", [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["?", "10"]], "hi": [[0, 0]]}]],
+    ["10 × 5 = 50.", [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]], "hi": [[0, 0]]}]],
+    ["So add the two parts. Then make your own multiplication with the cards and work it out.", [{"k": "own", "h": 110}, {"k": "eq", "rows": ["50 + 10 = ?"]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["", "?"]], "hi": [[0, 1]]}],
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["", "10"]], "hi": [[0, 1]]}],
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]], "hi": [[0, 0]]}],
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "gk", "p": [["eq", "50 + 10 = [?]", 34]]}],
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "gk", "p": [["eq", "50 + 10 = {b:60}", 34], ["eq", "12 × 5 = {b:60}", 34]]}]
+   ]
+  },
+  "note": "Many answers. All of them: 12 × 5 = 60, 15 × 2 = 30, 21 × 5 = 105, 25 × 1 = 25, 51 × 2 = 102, 52 × 1 = 52."
+ }
+}

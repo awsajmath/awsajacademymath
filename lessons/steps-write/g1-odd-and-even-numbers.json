@@ -1,0 +1,415 @@
+{
+ "warm-3": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 7 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: 4 + 4 = ?",
+  "steps": [
+   "Start at 4.",
+   "Count on 4: 5, 6, 7, 8.",
+   "So 4 + 4 = 8."
+  ],
+  "why": "4 + 4 is a double. 4 and 4 more make 8.",
+  "say": [
+   "Start at 4.",
+   "Count on 4.",
+   "4 + 4 = 8."
+  ],
+  "answer": "4 + 4 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: the ones digit in 47.",
+  "steps": [
+   "Say 47.",
+   "The last digit tells the ones.",
+   "So the ones digit is 7."
+  ],
+  "why": "47 is 4 tens and 7 ones. The 7 is in the ones place.",
+  "say": [
+   "Say 47.",
+   "The last digit tells the ones.",
+   "The ones digit is 7."
+  ],
+  "answer": "The ones digit is 7."
+ },
+ "warm-0": {
+  "goal": "We find: 10 × 3 = ?",
+  "steps": [
+   "Turn it: 10 × 3 = 3 × 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "That is 3 jumps.",
+   "So 10 × 3 = 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Count in 10s, 3 times.",
+   "10, 20, 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "10 × 3 = 30."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 6 and 7. It has gone past 6.",
+   "6 o’clock: no. The long hand is not on 12.",
+   "Half past 6: yes.",
+   "So circle half past 6."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 6.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 6."
+  ],
+  "answer": "The time is half past 6. Circle half past 6."
+ },
+ "exit-0": {
+  "goal": "We decide: is 18 odd or even.",
+  "steps": [
+   "Draw 18 dots in pairs: 2 in each column.",
+   "Draw a loop round each pair.",
+   "Look at the end. No dot is left over.",
+   "So 18 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "18 is even."
+  ],
+  "answer": "18 is even.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "arr", "r": 2, "c": 9, "as": "dot"}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}]
+ },
+ "exit-1": {
+  "goal": "We decide: is a number that ends in 5 odd or even.",
+  "steps": [
+   "The number ends in 5. The ones digit is 5.",
+   "The tens are always in pairs.",
+   "Draw 5 dots in pairs. Draw a loop around each pair.",
+   "1 dot is left over.",
+   "So the number is odd."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "The ones digit is 5.",
+   "5 is odd.",
+   "The number is odd."
+  ],
+  "answer": "The number is odd.",
+  "keep": [-1, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["row", ["grp", 2, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 3}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
+ },
+ "ido-0": {
+  "goal": "We decide: is 12 odd or even.",
+  "steps": [
+   "Draw 12 dots in pairs: 2 in each column.",
+   "Draw a loop around each pair.",
+   "Look at the end. No dot is left over.",
+   "So 12 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "12 is even."
+  ],
+  "answer": "12 is even.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
+ },
+ "ido-1": {
+  "goal": "We decide: is 13 odd or even.",
+  "steps": [
+   "Draw 13 dots in pairs: 2 in each column.",
+   "Draw a loop around each pair.",
+   "Look at the end. 1 dot is left over.",
+   "So 13 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "13 is odd."
+  ],
+  "answer": "13 is odd.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[7, "r"], [6, "b"]], {"per": 7}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
+ },
+ "wedo-0": {
+  "goal": "We decide: is 9 odd or even.",
+  "steps": [
+   "Draw 9 dots in pairs: 2 in each column.",
+   "Draw a loop round each pair.",
+   "Look at the end. 1 dot is left over.",
+   "So 9 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "9 is odd."
+  ],
+  "answer": "9 is odd.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"per": 5}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
+ },
+ "wedo-1": {
+  "goal": "We decide: is 16 odd or even.",
+  "steps": [
+   "Draw 16 dots in pairs: 2 in each column.",
+   "Draw a loop around each pair.",
+   "Look at the end. No dot is left over.",
+   "So 16 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "16 is even."
+  ],
+  "answer": "16 is even.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[8, "r"], [8, "b"]], {"per": 8}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
+ },
+ "youdo-0": {
+  "goal": "We decide: is 8 odd or even.",
+  "steps": [
+   "Draw 8 dots in pairs: 2 in each column.",
+   "Draw a loop around each pair.",
+   "Look at the end. No dot is left over.",
+   "So 8 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "8 is even."
+  ],
+  "answer": "8 is even.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
+ },
+ "youdo-1": {
+  "goal": "We decide: is 11 odd or even.",
+  "steps": [
+   "Draw 11 dots in pairs: 2 in each column.",
+   "Draw a loop around each pair.",
+   "Look at the end. 1 dot is left over.",
+   "So 11 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "11 is odd."
+  ],
+  "answer": "11 is odd.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[6, "r"], [5, "b"]], {"per": 6}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
+ },
+ "youdo-2": {
+  "goal": "We decide: is 10 odd or even.",
+  "steps": [
+   "Draw 10 dots in pairs: 2 in each column.",
+   "Draw a loop round each pair.",
+   "Look at the end. No dot is left over.",
+   "So 10 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "10 is even."
+  ],
+  "answer": "10 is even.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 5}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
+ },
+ "ido-2": {
+  "goal": "We decide: is 38 odd or even.",
+  "steps": [
+   "Look at the ones digit of 38. It is 8.",
+   "The tens are always in pairs.",
+   "Draw 8 dots in pairs. Draw a loop around each pair.",
+   "No dot is left over.",
+   "So 38 is even."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "Look at the ones digit.",
+   "The ones digit is 8.",
+   "38 is even."
+  ],
+  "answer": "38 is even.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["grp", 4, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: the ones digit of 45. We decide: odd or even.",
+  "steps": [
+   "Look at the ones digit of 45. It is 5.",
+   "The tens are always in pairs.",
+   "Draw 5 dots in pairs. Draw a loop around each pair.",
+   "1 dot is left over.",
+   "So the ones digit is 5. 45 is odd."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "Look at the ones digit.",
+   "The ones digit is 5.",
+   "45 is odd."
+  ],
+  "answer": "The ones digit is 5. 45 is odd.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["row", ["grp", 2, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 3}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
+ },
+ "youdo-6": {
+  "goal": "We decide: is the number odd or even?",
+  "steps": [
+   "Look at the ones digit: 6.",
+   "The tens are always in pairs.",
+   "Draw 6 dots in pairs. Draw a loop around each pair.",
+   "No dot is left over.",
+   "So the number is even."
+  ],
+  "why": "The tens are always in pairs. Only the ones digit can leave 1 over.",
+  "say": [
+   "Look at the ones digit.",
+   "The ones digit is 6.",
+   "The number is even."
+  ],
+  "answer": "Even. The ones digit is 6.",
+  "keep": [-1, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", "6"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: the odd numbers.",
+  "steps": [
+   "Look at the ones digit of each number. The tens are always in pairs.",
+   "5 is odd. 10 is even. 13 is odd.",
+   "22 is even. 27 is odd.",
+   "So circle 5, 13 and 27."
+  ],
+  "why": "0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd. The ones digit tells.",
+  "say": [
+   "Look at the ones digit.",
+   "Is it odd?",
+   "I circle the odd numbers."
+  ],
+  "answer": "5, 13 and 27.",
+  "keep": [0, {"k": "cards", "w": 5, "items": [["5", "odd"], ["10", "even"], ["13", "odd"], ["22"], ["27"]], "now": [0, 1, 2]}, {"k": "cards", "w": 5, "items": [["5", "odd"], ["10", "even"], ["13", "odd"], ["22", "even"], ["27", "odd"]], "now": [3, 4]}, {"k": "cards", "w": 5, "items": [["5", "odd"], ["10", "even"], ["13", "odd"], ["22", "even"], ["27", "odd"]], "now": [0, 2, 4]}],
+  "seePics": [-1, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]]]}, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], {"hl": [[2, 0], [2, 1]]}], ["opt", ["5", "10", "13", "22", "27"], {"z": 26}]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: the even numbers.",
+  "steps": [
+   "Look at the ones digit of each number. The tens are always in pairs.",
+   "12 is even. 15 is odd. 26 is even.",
+   "31 is odd. 40 is even.",
+   "So circle 12, 26 and 40."
+  ],
+  "why": "0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd. The ones digit tells.",
+  "say": [
+   "Look at the ones digit.",
+   "Is it even?",
+   "I circle the even numbers."
+  ],
+  "answer": "12, 26 and 40.",
+  "keep": [0, {"k": "cards", "w": 5, "items": [["12", "even"], ["15", "odd"], ["26", "even"], ["31"], ["40"]], "now": [0, 1, 2]}, {"k": "cards", "w": 5, "items": [["12", "even"], ["15", "odd"], ["26", "even"], ["31", "odd"], ["40", "even"]], "now": [3, 4]}, {"k": "cards", "w": 5, "items": [["12", "even"], ["15", "odd"], ["26", "even"], ["31", "odd"], ["40", "even"]], "now": [0, 2, 4]}],
+  "seePics": [-1, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]]]}, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], {"hl": [[1, 0], [1, 1]]}], ["opt", ["12", "15", "26", "31", "40"], {"z": 26}]]}]
+ },
+ "pre-0": {
+  "goal": "We find: 2 + 2 + 2 = ?",
+  "steps": [
+   "There are 3 groups of 2.",
+   "Count in 2s: 2, 4, 6.",
+   "So 2 + 2 + 2 = 6."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "3 groups of 2.",
+   "2, 4, 6."
+  ],
+  "answer": "2 + 2 + 2 = 6."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 70 odd?",
+  "steps": [
+   "The ones digit of 70 is 0.",
+   "Even numbers end in 0, 2, 4, 6 or 8.",
+   "70 ends in 0, and 0 is even.",
+   "So 70 is even. Circle False."
+  ],
+  "why": "Every rod of 10 makes pairs with none left over.",
+  "say": [
+   "Look at the ones digit.",
+   "0 is even.",
+   "70 is even."
+  ],
+  "answer": "False. 70 is even.",
+  "keep": [0, 1, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], {"hl": [[1, 0], [1, 1]]}], ["t", "70 ends in 0", "k"]]}, {"k": "gk", "p": [["eq", "70 is even"], ["opt", [["True", "dim"], ["False", "now"]]]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the next 2 even numbers after 14 and 16.",
+  "steps": [
+   "Even numbers go up in 2s.",
+   "16 + 2 = 18.",
+   "18 + 2 = 20.",
+   "So the next 2 even numbers are 18 and 20."
+  ],
+  "why": "1 more pair is 2 more, and the number stays even.",
+  "say": [
+   "Even numbers go up in 2s.",
+   "14, 16, 18, 20."
+  ],
+  "answer": "The next 2 even numbers are 18 and 20."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 + 5, and is it odd or even?",
+  "steps": [
+   "Start at 3. Count on 5 to 8.",
+   "3 has 1 left over. 5 has 1 left over.",
+   "The 2 left-overs make a pair. Nothing is left over.",
+   "So 3 + 5 = 8, and 8 is even."
+  ],
+  "why": "Two odd left-overs make 1 new pair.",
+  "say": [
+   "3 + 5 = 8.",
+   "8 makes 4 pairs.",
+   "8 is even."
+  ],
+  "answer": "3 + 5 = 8, and 8 is even."
+ },
+ "warm-2": {
+  "goal": "We find: how many dirhams there are.",
+  "steps": [
+   "Start with the greatest coin: 10.",
+   "10 + 10 = 20.",
+   "20 + 5 = 25.",
+   "So 25 + 1 = 26. There are 26 dirhams."
+  ],
+  "why": "We start with the greatest coin and count on.",
+  "say": [
+   "10, 20, 25.",
+   "One more is 26.",
+   "26 dirhams."
+  ],
+  "answer": "There are 26 dirhams.",
+  "pic": {
+   "fp": "10dtd6a",
+   "see": [
+    ["Look at the 4 coins. Read each number.", {"k": "own"}],
+    ["Start with 10. Count on 10 more. 10 + 10 = ?", {"k": "own", "marks": [["t", 34, 88, "10", "n", 26], ["t", 104, 88, "?", "r", 28]], "crop": [-4, -4, 278, 112]}],
+    ["10 + 10 = 20. Now 5 more. 20 + 5 = ?", {"k": "own", "marks": [["t", 34, 88, "10", "n", 26], ["t", 104, 88, "20", "n", 26], ["t", 173, 88, "?", "r", 28]], "crop": [-4, -4, 278, 112]}],
+    ["20 + 5 = 25. Now look at the last coin.", {"k": "own", "marks": [["t", 34, 88, "10", "n", 26], ["t", 104, 88, "20", "n", 26], ["t", 173, 88, "25", "n", 26]], "crop": [-4, -4, 278, 112]}],
+    ["So count on 1 more. Write how many dirhams.", {"k": "own", "marks": [["t", 34, 88, "10", "n", 26], ["t", 104, 88, "20", "n", 26], ["t", 173, 88, "25", "n", 26], ["t", 239, 88, "?", "r", 28]], "crop": [-4, -4, 278, 112]}]
+   ]
+  },
+  "fill": ["26"]
+ }
+}

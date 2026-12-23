@@ -3,7 +3,7 @@
  "scripts": {
   "bc4fadc408": "The last number / tells *how many*. / 5 and 2 more. | There are [7] counters.",
   "e762f4aeab": "A square has / 4 sides, *all the same*. | The [square] / is in the middle.",
-  "38d676cb52": "Both have *1 ten*. / The ones tell. / 9 is more than 4. | [19] is bigger / than 14.",
+  "38d676cb52": "Both have *1 ten*. / The ones tell. / 9 is [more] than 4. | [19] is bigger / than 14.",
   "30c4db8a10": "In *10s*, / each number is 1 more ten. | 10, 20, 30, [40].",
   "e7f0a93381": "*After* is 1 more. | 43, 44, 45, / [46].",
   "d4ffe57f2f": "*Before* is 1 less. | The number before 40 / is [39].",
@@ -15,7 +15,7 @@
   "58eb7003da": "*1 more* each time. / After 59 is 60. | 60, 61, / [62], [63], [64].",
   "20f7e07be3": "After 69, / a *new ten*. / Seven-ty, not seven-teen. | After 69 is [70].",
   "016a32f5f9": "*After* 71 means / bigger than 71. | I circle [76], [80], / [85] and [99].",
-  "dc4f0a3e65": "1 more than 89 / makes a *new ten*. | 87, 88, 89, / [90], 91.",
+  "c1364117e1": "1 more than 89 / makes a *new ten*. | 87, 88, 89, / [90], 91.",
   "5faf6ee044": "*Backwards* is / 1 less each time. | 75, 74, 73, / [72], [71], [70].",
   "a2e1853d62": "*After* is 1 more. | 50, 51, 52, / [53], [54], [55].",
   "ece7f1dd49": "*1 more* each time. / A new ten starts. | 57, 58, [59], / [60], [61], [62], [63].",

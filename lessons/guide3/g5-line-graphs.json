@@ -103,7 +103,7 @@
   {
    "n": 12,
    "say": "Go up from 3 minutes to the line, then across.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Saad right?",
    "look_for": {
     "right": "True. The line is flat at 30 from 2 to 3 minutes.",
     "mistake": "Circles False: reads the line at 4 minutes, which is 20 liters."
@@ -124,7 +124,7 @@
    "ask": "How much did the plant grow?",
    "look_for": {
     "right": "4",
-    "mistake": "Writing 9, the height at week 4."
+    "mistake": "Writing 12, the height at week 4."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How much did the plant grow?",
    "look_for": {
     "right": "14",
-    "mistake": "Writing 9, the height at week 4."
+    "mistake": "Writing 12, the height at week 4."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How much did the plant grow?",
    "look_for": {
     "right": "30",
-    "mistake": "Writing 9, the height at week 4."
+    "mistake": "Writing 12, the height at week 4."
    }
   },
   {
@@ -150,8 +150,8 @@
    "say": "Read the heights at week 1 and week 4 on the graph.",
    "ask": "How much did the plant grow?",
    "look_for": {
-    "right": "9 − 4 = 5 cm",
-    "mistake": "Writes 9, the height at week 4."
+    "right": "12 − 4 = 8 cm",
+    "mistake": "Writes 12, the height at week 4."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How much did the plant grow?",
    "look_for": {
     "right": "Points at 20, 24, 30, 32, 28 joined in order. x axis: Time. y axis: Temperature (°C).",
-    "mistake": "Writing 9, the height at week 4."
+    "mistake": "Writing 12, the height at week 4."
    }
   },
   {
@@ -168,8 +168,8 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much did the plant grow?",
    "look_for": {
-    "right": "1: 4 · 2: 14 · 3: 30 · 4: 9 − 4 = 5 · 5: Points at 20, 24, 30, 32, 28 joined in order",
-    "mistake": "Writing 9, the height at week 4."
+    "right": "1: 4 · 2: 14 · 3: 30 · 4: 12 − 4 = 8 · 5: Points at 20, 24, 30, 32, 28 joined in order",
+    "mistake": "Writing 12, the height at week 4."
    }
   },
   {

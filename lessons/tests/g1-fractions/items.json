@@ -32,7 +32,7 @@
     {
      "id": "G1_Introduction_to_parts_and_whole",
      "title": "Introduction to parts and whole",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G1_Recognise_a_half",
      "title": "Recognize a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G1_Find_a_half",
      "title": "Find a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -95,7 +95,7 @@
     {
      "id": "G1_Unit_fractions",
      "title": "Unit fractions",
-     "week": "W13",
+     "week": "W14",
      "codes": [
       "1.G.A.3",
       "3.NF.A.1"
@@ -222,7 +222,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-fractions/standard-pre.pdf",
      "key": "g1-fractions/standard-pre-key.pdf",
      "pages": 5,
@@ -246,9 +246,11 @@
         "wheel",
         "house"
        ],
-       "answer": "wheel, door, window",
+       "answer": "door; window; wheel",
        "accept": [
-        "wheel, door, window"
+        "door",
+        "window",
+        "wheel"
        ],
        "paper_answer": "wheel, door, window",
        "answer_full": "wheel, door, window",
@@ -264,12 +266,13 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "car_pic"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G1_G_2-standard-pre-2",
@@ -280,13 +283,13 @@
        "review": false,
        "ccss_label": "1.G.A.3",
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -317,20 +320,20 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Split the square in half. Shade 1 part. Write the fraction.",
-       "form_prompt": "Split the square in half. Shade 1 part. Write the fraction.",
-       "form": "as on paper",
-       "kind": "fraction",
+       "prompt": "Draw 1 line. Split the rectangle in half.",
+       "form_prompt": "Draw 1 line. Split the rectangle in half. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1/2",
+       "answer": "1",
        "accept": [
-        "1/2"
+        "1"
        ],
-       "paper_answer": "1/2",
-       "answer_full": "1/2",
+       "paper_answer": "1 line through the middle",
+       "answer_full": "1 line through the middle",
        "points": 1,
-       "help": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw 1 line. Split the rectangle in half.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw 1 line. Split the rectangle in half.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -340,8 +343,8 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W12",
-        "problem": "Exit ticket 1",
+        "week": "W13",
+        "problem": "You Do 6",
         "helper": "blank"
        },
        "how": "as in the lesson, no number to change",
@@ -355,22 +358,22 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.6",
-       "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
+       "prompt": "Half of a number is 6. Find the number.",
+       "form_prompt": "Half of a number is 6. Find the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "12",
        "accept": [
-        "8"
+        "12"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "12",
+       "answer_full": "12",
        "points": 1,
-       "help": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-4.png",
@@ -378,9 +381,9 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
-        "problem": "Exit ticket 1",
-        "helper": "plates"
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -393,22 +396,26 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Color 1 quarter. Write the fraction.",
-       "form_prompt": "Color 1 quarter. Write the fraction. 1/",
+       "prompt": "Is 1 quarter shaded? Circle.",
+       "form_prompt": "Is 1 quarter shaded? Circle.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1 part colored",
-       "accept": [
-        "1 part colored"
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "1 part colored",
-       "answer_full": "1 part colored. 1 quarter.",
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "yes",
+       "answer_full": "yes",
        "points": 1,
-       "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is 1 quarter shaded? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 1 quarter shaded? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/",
+       "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-5.png",
@@ -417,8 +424,8 @@
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
         "week": "W13",
-        "problem": "Exit ticket 1",
-        "helper": "bar_parts"
+        "problem": "You Do 2",
+        "helper": "rect_parts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -475,32 +482,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "3 equal parts. 1 part is shaded. Write the fraction.",
-       "form_prompt": "3 equal parts. 1 part is shaded. Write the fraction. 1 ___",
+       "prompt": "How much is shaded? Circle.",
+       "form_prompt": "How much is shaded? Circle.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "/3",
-       "accept": [
-        "/3"
+       "kind": "choice",
+       "choices": [
+        "A. one whole",
+        "B. one half",
+        "C. one quarter"
        ],
-       "paper_answer": "1/3",
-       "answer_full": "1/3 (3 equal parts, 1 shaded)",
+       "answer": "B. one half",
+       "accept": [
+        "B. one half",
+        "b. one half"
+       ],
+       "paper_answer": "B. one half",
+       "answer_full": "B. one half",
        "points": 1,
-       "help": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one whole\", \"B. one half\", \"C. one quarter\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one whole\", \"B. one half\", \"C. one quarter\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 ___",
+       "answer_line": "A. one whole B. one half C. one quarter",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-7.png",
        "source_lesson": {
-        "id": "G1_Unit_fractions",
-        "title": "Unit fractions",
-        "url": "/lessons/g1-unit-fractions/",
+        "id": "G1_Find_a_half",
+        "title": "Find a half",
+        "url": "/lessons/g1-find-a-half/",
         "week": "W13",
-        "problem": "Exit ticket 1",
-        "helper": "circle_parts"
+        "problem": "You Do 3",
+        "helper": "bar_parts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -554,7 +566,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-fractions/standard-post.pdf",
      "key": "g1-fractions/standard-post-key.pdf",
      "pages": 3,
@@ -569,7 +581,7 @@
        "review": false,
        "ccss_label": "1.G.A.3",
        "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False.",
+       "form_prompt": "True or False? The whole is all of it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -578,8 +590,7 @@
        ],
        "answer": "True",
        "accept": [
-        "True",
-        "true"
+        "True"
        ],
        "paper_answer": "True",
        "answer_full": "True",
@@ -595,7 +606,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -675,7 +686,7 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "kite2"
        },
@@ -713,7 +724,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
@@ -805,23 +816,22 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Write the fraction that is shaded.",
-       "form_prompt": "Write the fraction that is shaded. (a) ___ parts (b) ___ shaded 1 (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 1; 1/2",
+       "answer": "1",
        "accept": [
-        "2; 1; 1/2",
-        "2, 1, 1/2"
+        "1"
        ],
-       "paper_answer": "1/2 is shaded",
-       "answer_full": "2 equal parts. 1 part shaded. 1/2 is shaded.",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "Say: \"Write the fraction that is shaded.\" Point to the picture. Read the answer line: \"blank parts blank shaded 1 blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the fraction that is shaded.\" Point to the picture. Read the answer line: \"blank parts blank shaded 1 blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ parts ___ shaded 1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-7.png",
@@ -829,9 +839,9 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W13",
-        "problem": "You Do 1",
-        "helper": "kite2"
+        "week": "W14",
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -886,7 +896,7 @@
     {
      "id": "G1_Introduction_to_parts_and_whole",
      "title": "Introduction to parts and whole",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -895,7 +905,7 @@
     {
      "id": "G1_Equal_and_unequal_parts",
      "title": "Equal and unequal parts",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -913,7 +923,7 @@
     {
      "id": "G1_Find_a_half",
      "title": "Find a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -922,7 +932,7 @@
     {
      "id": "G1_Recognise_a_quarter",
      "title": "Recognize a quarter",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -1040,7 +1050,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-fractions/priority-pre.pdf",
      "key": "g1-fractions/priority-pre-key.pdf",
      "pages": 5,
@@ -1064,9 +1074,11 @@
         "wheel",
         "house"
        ],
-       "answer": "wheel, door, window",
+       "answer": "door; window; wheel",
        "accept": [
-        "wheel, door, window"
+        "door",
+        "window",
+        "wheel"
        ],
        "paper_answer": "wheel, door, window",
        "answer_full": "wheel, door, window",
@@ -1082,12 +1094,13 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "car_pic"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G1_G_2-priority-pre-2",
@@ -1098,13 +1111,13 @@
        "review": false,
        "ccss_label": "1.G.A.3",
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -1120,7 +1133,7 @@
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
         "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1135,22 +1148,26 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Split the square in half. Shade 1 part. Write the fraction.",
-       "form_prompt": "Split the square in half. Shade 1 part. Write the fraction.",
+       "prompt": "Is one half shaded? Explain.",
+       "form_prompt": "Is one half shaded? Explain.",
        "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "1/2",
-       "accept": [
-        "1/2"
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "1/2",
-       "answer_full": "1/2",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The parts are not equal (unequal).",
        "points": 1,
-       "help": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is one half shaded? Explain.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is one half shaded? Explain.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No The parts are ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-3.png",
@@ -1159,8 +1176,8 @@
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
         "week": "W12",
-        "problem": "Exit ticket 1",
-        "helper": "blank"
+        "problem": "Exit ticket 2",
+        "helper": "rect_parts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1173,22 +1190,22 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.6",
-       "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
+       "prompt": "Half of a number is 6. Find the number.",
+       "form_prompt": "Half of a number is 6. Find the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "12",
        "accept": [
-        "8"
+        "12"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "12",
+       "answer_full": "12",
        "points": 1,
-       "help": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-4.png",
@@ -1196,9 +1213,9 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
-        "problem": "Exit ticket 1",
-        "helper": "plates"
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1211,22 +1228,22 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Color 1 quarter. Write the fraction.",
-       "form_prompt": "Color 1 quarter. Write the fraction. 1/",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Color 1 quarter of the circle.",
+       "form_prompt": "Color 1 quarter of the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1 part colored",
+       "answer": "1",
        "accept": [
-        "1 part colored"
+        "1"
        ],
-       "paper_answer": "1 part colored",
-       "answer_full": "1 part colored. 1 quarter.",
+       "paper_answer": "Color any 1 of the 4 parts",
+       "answer_full": "Color any 1 of the 4 parts.",
        "points": 1,
-       "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Color 1 quarter of the circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Color 1 quarter of the circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-5.png",
@@ -1234,9 +1251,9 @@
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
-        "week": "W12",
-        "problem": "Exit ticket 1",
-        "helper": "bar_parts"
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "pie"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1293,22 +1310,22 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "3 equal parts. 1 part is shaded. Write the fraction.",
-       "form_prompt": "3 equal parts. 1 part is shaded. Write the fraction. 1 ___",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "/3",
+       "answer": "1",
        "accept": [
-        "/3"
+        "1"
        ],
-       "paper_answer": "1/3",
-       "answer_full": "1/3 (3 equal parts, 1 shaded)",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-7.png",
@@ -1317,8 +1334,8 @@
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
         "week": "W13",
-        "problem": "Exit ticket 1",
-        "helper": "circle_parts"
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1328,7 +1345,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-fractions/priority-post.pdf",
      "key": "g1-fractions/priority-post-key.pdf",
      "pages": 3,
@@ -1343,7 +1360,7 @@
        "review": false,
        "ccss_label": "1.G.A.3",
        "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False.",
+       "form_prompt": "True or False? The whole is all of it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -1352,8 +1369,7 @@
        ],
        "answer": "True",
        "accept": [
-        "True",
-        "true"
+        "True"
        ],
        "paper_answer": "True",
        "answer_full": "True",
@@ -1369,7 +1385,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1407,7 +1423,7 @@
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
         "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -1487,7 +1503,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
@@ -1526,7 +1542,7 @@
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -1579,23 +1595,22 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Write the fraction that is shaded.",
-       "form_prompt": "Write the fraction that is shaded. (a) ___ parts (b) ___ shaded 1 (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 1; 1/2",
+       "answer": "1",
        "accept": [
-        "2; 1; 1/2",
-        "2, 1, 1/2"
+        "1"
        ],
-       "paper_answer": "1/2 is shaded",
-       "answer_full": "2 equal parts. 1 part shaded. 1/2 is shaded.",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "Say: \"Write the fraction that is shaded.\" Point to the picture. Read the answer line: \"blank parts blank shaded 1 blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the fraction that is shaded.\" Point to the picture. Read the answer line: \"blank parts blank shaded 1 blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ parts ___ shaded 1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-7.png",
@@ -1604,8 +1619,8 @@
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
         "week": "W13",
-        "problem": "You Do 1",
-        "helper": "kite2"
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1622,7 +1637,7 @@
     {
      "id": "G1_Introduction_to_parts_and_whole",
      "title": "Introduction to parts and whole",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "1.G.A.3"
      ],
@@ -1631,7 +1646,7 @@
     {
      "id": "G1_Equal_and_unequal_parts",
      "title": "Equal and unequal parts",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -1640,7 +1655,7 @@
     {
      "id": "G1_Recognise_a_half",
      "title": "Recognize a half",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -1649,7 +1664,7 @@
     {
      "id": "G1_Find_a_half",
      "title": "Find a half",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -1658,7 +1673,7 @@
     {
      "id": "G1_Recognise_a_quarter",
      "title": "Recognize a quarter",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
@@ -1676,7 +1691,7 @@
     {
      "id": "G1_Unit_fractions",
      "title": "Unit fractions",
-     "week": "W13",
+     "week": "W14",
      "codes": [
       "1.G.A.3",
       "3.NF.A.1"
@@ -1776,7 +1791,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-fractions/essential-pre.pdf",
      "key": "g1-fractions/essential-pre-key.pdf",
      "pages": 5,
@@ -1800,9 +1815,11 @@
         "wheel",
         "house"
        ],
-       "answer": "wheel, door, window",
+       "answer": "door; window; wheel",
        "accept": [
-        "wheel, door, window"
+        "door",
+        "window",
+        "wheel"
        ],
        "paper_answer": "wheel, door, window",
        "answer_full": "wheel, door, window",
@@ -1818,12 +1835,13 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 1",
         "helper": "car_pic"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G1_G_2-essential-pre-2",
@@ -1834,13 +1852,13 @@
        "review": false,
        "ccss_label": "1.G.A.3",
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -1856,7 +1874,7 @@
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
         "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1871,22 +1889,26 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Split the square in half. Shade 1 part. Write the fraction.",
-       "form_prompt": "Split the square in half. Shade 1 part. Write the fraction.",
+       "prompt": "Is one half shaded? Circle yes or no.",
+       "form_prompt": "Is one half shaded? Circle yes or no.",
        "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "1/2",
-       "accept": [
-        "1/2"
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "1/2",
-       "answer_full": "1/2",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. There are 3 parts, not 2 equal parts.",
        "points": 1,
-       "help": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-3.png",
@@ -1894,9 +1916,9 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W11",
-        "problem": "Exit ticket 1",
-        "helper": "blank"
+        "week": "W12",
+        "problem": "You Do 5",
+        "helper": "circle_parts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1909,22 +1931,22 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.6",
-       "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
+       "prompt": "Half of a number is 6. Find the number.",
+       "form_prompt": "Half of a number is 6. Find the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "12",
        "accept": [
-        "8"
+        "12"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "12",
+       "answer_full": "12",
        "points": 1,
-       "help": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-4.png",
@@ -1932,9 +1954,9 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
-        "problem": "Exit ticket 1",
-        "helper": "plates"
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1947,22 +1969,22 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Color 1 quarter. Write the fraction.",
-       "form_prompt": "Color 1 quarter. Write the fraction. 1/",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Draw lines. Make 4 equal parts. Color 1 quarter.",
+       "form_prompt": "Draw lines. Make 4 equal parts. Color 1 quarter. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1 part colored",
+       "answer": "1",
        "accept": [
-        "1 part colored"
+        "1"
        ],
-       "paper_answer": "1 part colored",
-       "answer_full": "1 part colored. 1 quarter.",
+       "paper_answer": "2 lines",
+       "answer_full": "2 lines (or 3 lines down): 4 equal parts, 1 colored.",
        "points": 1,
-       "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw lines. Make 4 equal parts. Color 1 quarter.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw lines. Make 4 equal parts. Color 1 quarter.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-5.png",
@@ -1970,9 +1992,9 @@
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
-        "week": "W12",
-        "problem": "Exit ticket 1",
-        "helper": "bar_parts"
+        "week": "W13",
+        "problem": "You Do 6",
+        "helper": "blank"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2029,22 +2051,22 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "3 equal parts. 1 part is shaded. Write the fraction.",
-       "form_prompt": "3 equal parts. 1 part is shaded. Write the fraction. 1 ___",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "/3",
+       "answer": "1",
        "accept": [
-        "/3"
+        "1"
        ],
-       "paper_answer": "1/3",
-       "answer_full": "1/3 (3 equal parts, 1 shaded)",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-7.png",
@@ -2052,9 +2074,9 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W13",
-        "problem": "Exit ticket 1",
-        "helper": "circle_parts"
+        "week": "W14",
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2064,7 +2086,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-fractions/essential-post.pdf",
      "key": "g1-fractions/essential-post-key.pdf",
      "pages": 3,
@@ -2079,7 +2101,7 @@
        "review": false,
        "ccss_label": "1.G.A.3",
        "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False.",
+       "form_prompt": "True or False? The whole is all of it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -2088,8 +2110,7 @@
        ],
        "answer": "True",
        "accept": [
-        "True",
-        "true"
+        "True"
        ],
        "paper_answer": "True",
        "answer_full": "True",
@@ -2105,7 +2126,7 @@
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2143,7 +2164,7 @@
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
         "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -2185,7 +2206,7 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "kite2"
        },
@@ -2223,7 +2244,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
@@ -2262,7 +2283,7 @@
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
         "url": "/lessons/g1-recognise-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -2315,23 +2336,22 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "Write the fraction that is shaded.",
-       "form_prompt": "Write the fraction that is shaded. (a) ___ parts (b) ___ shaded 1 (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 1; 1/2",
+       "answer": "1",
        "accept": [
-        "2; 1; 1/2",
-        "2, 1, 1/2"
+        "1"
        ],
-       "paper_answer": "1/2 is shaded",
-       "answer_full": "2 equal parts. 1 part shaded. 1/2 is shaded.",
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
        "points": 1,
-       "help": "Say: \"Write the fraction that is shaded.\" Point to the picture. Read the answer line: \"blank parts blank shaded 1 blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the fraction that is shaded.\" Point to the picture. Read the answer line: \"blank parts blank shaded 1 blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ parts ___ shaded 1 ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-7.png",
@@ -2339,9 +2359,9 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W13",
-        "problem": "You Do 1",
-        "helper": "kite2"
+        "week": "W14",
+        "problem": "You Do 4",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2419,16 +2439,21 @@
     "review": false,
     "ccss_label": "K.G.B.6",
     "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-    "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+    "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "the 2 triangles",
+    "answer": "B",
     "accept": [
-     "the 2 triangles"
+     "B",
+     "b",
+     "the 2 triangles",
+     "2 triangles",
+     "triangles",
+     "two triangles"
     ],
-    "paper_answer": "the 2 triangles",
-    "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
+    "paper_answer": "B, the 2 triangles",
+    "answer_full": "B, the 2 triangles",
     "points": 1,
     "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",

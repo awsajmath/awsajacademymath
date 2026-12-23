@@ -1,0 +1,598 @@
+{
+ "pre-0": {
+  "goal": "We find: 39 rounded to the nearest 10.",
+  "steps": [
+   "39 is between 30 and 40.",
+   "Mark halfway: 35.",
+   "39 is after halfway.",
+   "39 is nearer 40 than 30.",
+   "So 39 rounds to 40."
+  ],
+  "why": "39 is after halfway, 35, so it is nearer 40.",
+  "say": [
+   "39 is between 30 and 40.",
+   "It is after halfway.",
+   "39 rounds to 40."
+  ],
+  "answer": "39 rounds to 40."
+ },
+ "wedo-2": {
+  "goal": "We find: an estimate of 680 − 410.",
+  "steps": [
+   "680 is between 600 and 700. It rounds to 700.",
+   "410 is between 400 and 500. It rounds to 400.",
+   "700 − 400 = 300.",
+   "So 680 − 410 ≈ 700 − 400 = 300."
+  ],
+  "why": "680 rounds to 700 and 410 rounds to 400. 700 − 400 = 300.",
+  "say": [
+   "Round each number first.",
+   "700 − 400 = 300.",
+   "The estimate is 300."
+  ],
+  "answer": "680 − 410 ≈ 700 − 400 = 300."
+ },
+ "warm-2": {
+  "goal": "We find: 3 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 3 bars of 60.",
+   "Count in 60s: 3 groups of 60 is 3 × 60.",
+   "So 3 hours = 180 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 3 hours is 3 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "3 × 60 = 180.",
+   "It is 180 minutes."
+  ],
+  "answer": "3 hours = 180 minutes.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 hour", "b"]]}, {"parts": [[1, "60 minutes", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 minutes"}]}]
+ },
+ "warm-1": {
+  "goal": "We decide: is 51 a prime number?",
+  "steps": [
+   "Try 2: 51 is odd. 2 does not work.",
+   "Try 3: 3 × 17 = 51.",
+   "51 has more than 2 factors.",
+   "So circle No. 51 is not a prime number."
+  ],
+  "why": "51 has 4 factors: 1, 3, 17 and 51. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "3 × 17 = 51.",
+   "51 is not prime."
+  ],
+  "answer": "No, 51 is not prime. 3 × 17 = 51."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "youdo-6": {
+  "goal": "We find: 4 × 23 × 5. We choose the best order.",
+  "steps": [
+   "Look for a pair that makes 10, 20 or 100.",
+   "4 × 5 = 20.",
+   "Then 20 × 23: 23 × 2 = 46, and 46 × 10 = 460.",
+   "So 4 × 5 = 20 and 20 × 23 = 460."
+  ],
+  "why": "We can multiply in any order. 4 × 5 first makes it easy.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 × 23 = 460."
+  ],
+  "answer": "4 × 5 = 20. 20 × 23 = 460."
+ },
+ "warm-3": {
+  "goal": "We find: 1/5 + 3/5.",
+  "steps": [
+   "Shade 1 fifth and then 3 fifths more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 1 + 3 = 4: 1/5 + 3/5 = 4/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "4/5"
+ },
+ "pre-1": {
+  "goal": "We find: double 18.",
+  "steps": [
+   "18 is 10 and 8.",
+   "Double 10 is 20. Double 8 is 16.",
+   "Add the two doubles: 20 + 16.",
+   "So double 18 is 36."
+  ],
+  "why": "We double the tens and the ones, then add the parts.",
+  "say": [
+   "18 is 10 and 8.",
+   "Double 10 is 20.",
+   "Double 8 is 16.",
+   "Add the two doubles."
+  ],
+  "answer": "Double 18 is 36."
+ },
+ "youdo-3": {
+  "goal": "We find: QR 10 − QR 5.99 = ?",
+  "steps": [
+   "Draw a number line from QR 5.99 to QR 10.",
+   "Jump from QR 5.99 to QR 6: 1 dh. That is QR 0.01.",
+   "Jump from QR 6 to QR 10: QR 4.",
+   "So QR 0.01 + QR 4 = QR 4.01."
+  ],
+  "why": "QR 5.99 is close to QR 6. Counting up is quicker than taking away.",
+  "say": [
+   "Jump 1 dh to QR 6.",
+   "Then QR 4 to QR 10.",
+   "QR 4.01."
+  ],
+  "answer": "QR 0.01 + QR 4 = QR 4.01",
+  "keep": [{"k": "open", "stops": ["QR 5.99", "QR 10"], "jumps": []}, {"k": "open", "stops": ["QR 5.99", "QR 6", "QR 10"], "jumps": [[0, 1, "1 dh"]]}, {"k": "open", "stops": ["QR 5.99", "QR 6", "QR 10"], "jumps": [[0, 1, "1 dh"], [1, 2, "QR 4"]]}, {"k": "open", "stops": ["QR 5.99", "QR 6", "QR 10"], "jumps": [[0, 1, "1 dh"], [1, 2, "QR 4"], [0, 2, "QR 4.01", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 5.99", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1"], {}], ["t", "QR 5.99 → QR 6", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "n1", "n1", "n1", "n1"], {}], ["t", "QR 5.99 → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "n1", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
+ },
+ "exit-1": {
+  "goal": "We find: about how much 790 − 210 is.",
+  "steps": [
+   "790 is near 800.",
+   "210 is near 200.",
+   "Subtract the easy numbers.",
+   "So 800 − 200 = 600. 790 − 210 is about 600."
+  ],
+  "why": "Round each number to the nearest hundred. Then the subtraction is easy.",
+  "say": [
+   "790 is about 800.",
+   "210 is about 200.",
+   "The answer is about 600."
+  ],
+  "answer": "790 − 210 is about 800 − 200 = 600.",
+  "pic": {
+   "fp": "1avvgzc",
+   "make": [
+    ["Build 790: 7 hundreds and 9 tens. Put 1 more ten. 10 tens make 1 hundred, so 790 is near 800.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 10}], "add": {"T": 1}, "hl": ["T"]}],
+    ["Build 210: 2 hundreds and 1 ten. Take the 1 ten away. 210 is near 200.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 1}], "gone": {"T": 1}, "hl": ["T"]}],
+    ["Now use only hundreds. Put 8 hundreds. Take away 2 hundreds. Count what is left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8}], "gone": {"H": 2}}]
+   ],
+   "see": [
+    ["790 is between 700 and 800. Which hundred is nearer? Jump 10 more to 800.", {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[790, "790"]], "jumps": [[790, 800, "10", "b"]], "half": 750, "ring": [800]}],
+    ["210 is between 200 and 300. Which hundred is nearer? Jump back 10 to 200.", {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 300], "pts": [[210, "210"]], "jumps": [[210, 200, "10", "b"]], "half": 250, "ring": [200]}],
+    ["So start at 800. Jump back 200. Write the estimate.", {"k": "line", "lo": 0, "hi": 900, "step": 100, "ask": [600], "pts": [[800]], "jumps": [[800, 600, "− 200"]]}]
+   ]
+  },
+  "fill": ["600"]
+ },
+ "pre-2": {
+  "goal": "We find: 40 + 13.",
+  "steps": [
+   "13 is 10 and 3.",
+   "40 + 10 = 50.",
+   "So 50 + 3 = 53. 40 + 13 = 53."
+  ],
+  "why": "Add the ten first. Then add the ones.",
+  "say": [
+   "Add the ten first.",
+   "Then add the 3 ones."
+  ],
+  "answer": "40 + 13 = 53.",
+  "pic": {
+   "fp": "yjdkvm",
+   "see": [
+    ["Start at 40. 13 is 10 and 3.", {"k": "line", "lo": 38, "hi": 56, "step": 1, "lab": [40, 50], "pts": [[40]]}],
+    ["Jump 10 more. You land on 50.", {"+": 1, "jumps": [[40, 50, "+ 10"]]}],
+    ["So jump 3 more. Write where you land.", {"+": 1, "jumps": [[40, 50, "+ 10"], [50, 53, "+ 3"]], "ask": [53]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: 38 + 21, with a good strategy.",
+  "steps": [
+   "21 is near 20, and 20 is easy to add.",
+   "38 + 20 = 58.",
+   "21 is 1 more than 20. Add 1 more.",
+   "So 58 + 1 = 59. Circle Round and adjust. 38 + 21 = 59."
+  ],
+  "why": "20 is easy to add. Then we adjust by 1 because 21 is 1 more than 20.",
+  "say": [
+   "21 is near 20.",
+   "Add 20.",
+   "Then add 1 more."
+  ],
+  "answer": "Round and adjust: 38 + 21 = 59.",
+  "pic": {
+   "fp": "1a4heqj",
+   "make": [
+    ["Build 38: 3 tens and 8 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 8}]}],
+    ["Build 21 under it: 2 tens and only 1 one. 21 is very near 20.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 8}, {"T": 2, "O": 1}]}],
+    ["Put the 2 tens with 38 first. 38 + 20 = 58. Then put the 1 more one. How many now?", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 8}, {"O": 1}], "add": {"T": 2}}]
+   ],
+   "see": [
+    ["Look at 21. It is only 1 more than 20. 20 is easy to add.", {"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[21, "21"]], "jumps": [[21, 20, "1", "b"]], "ring": [20]}],
+    ["Start at 38. Add 20, the easy number. You land on 58.", {"k": "line", "lo": 36, "hi": 62, "step": 1, "lab": [38, 58], "pts": [[38]], "jumps": [[38, 58, "+ 20"]]}],
+    ["21 is 1 more than 20. Jump 1 more.", {"+": 1, "jumps": [[38, 58, "+ 20"], [58, 59, "+ 1"]]}],
+    ["So circle the strategy. Write where you land.", [{"k": "cards", "items": ["Partition", "Round and adjust"]}, {"k": "line", "lo": 36, "hi": 62, "step": 1, "lab": [38], "pts": [[38]], "ask": [59], "jumps": [[38, 58, "+ 20"], [58, 59, "+ 1"]]}]]
+   ]
+  },
+  "note": "Partition works too: 30 + 20 = 50, 8 + 1 = 9.",
+  "fill": ["59"]
+ },
+ "wedo-1": {
+  "goal": "We find: 3,001 − 2,999 in our heads.",
+  "steps": [
+   "The numbers are close. Count on from 2,999.",
+   "2,999 to 3,000 is 1.",
+   "3,000 to 3,001 is 1.",
+   "So 1 + 1 = 2. 3,001 − 2,999 = 2."
+  ],
+  "why": "The difference is how far apart the numbers are. When they are close, count on.",
+  "say": [
+   "The numbers are close.",
+   "Count on from 2,999."
+  ],
+  "answer": "3,001 − 2,999 = 2.",
+  "pic": {
+   "fp": "n97pnq",
+   "make": [
+    ["Put number cards in order. Put your finger on 2,999.", {"k": "cards", "items": ["2,998", "2,999", "3,000", "3,001", "3,002"], "now": [1]}],
+    ["Move 1 card to 3,000. That is 1 move.", {"k": "cards", "items": ["2,998", "2,999", "3,000", "3,001", "3,002"], "now": [2]}],
+    ["Move 1 more card to 3,001. Stop. How many moves in all?", {"k": "cards", "items": ["2,998", "2,999", "3,000", "3,001", "3,002"], "now": [3]}]
+   ],
+   "see": [
+    ["Mark 2,999 and 3,001. They are very close. Count on.", {"k": "line", "lo": 2997, "hi": 3003, "step": 1, "pts": [[2999], [3001]]}],
+    ["Jump from 2,999 to 3,000. That is 1.", {"+": 1, "jumps": [[2999, 3000, "1"]]}],
+    ["Jump from 3,000 to 3,001. That is 1 more.", {"+": 1, "jumps": [[2999, 3000, "1"], [3000, 3001, "1"]]}],
+    ["So add the jumps. Write the difference.", {"+": 1, "jumps": [[2999, 3000, "1"], [3000, 3001, "1"], [2999, 3001, "?", "b"]]}]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "wedo-3": {
+  "goal": "We find: 15 × 14. We double and halve.",
+  "steps": [
+   "14 is even. Half of 14 is 7.",
+   "Double 15 is 30.",
+   "15 × 14 = 30 × 7.",
+   "So 30 × 7 = 210. 15 × 14 = 210."
+  ],
+  "why": "Half as many rows, but each row is 2 times as long. The number of squares stays the same.",
+  "say": [
+   "Halve 14.",
+   "Double 15.",
+   "30 × 7 is easy."
+  ],
+  "answer": "15 × 14 = 30 × 7 = 210.",
+  "pic": {
+   "fp": "12emv9a",
+   "make": [
+    ["Cut an array from squared paper: 14 rows of 15 squares.", {"k": "arr", "r": 14, "c": 15, "as": "sq", "top": "15", "side": "14"}],
+    ["Cut it into 2 equal halves. Each half has 7 rows of 15.", {"k": "arr", "r": 14, "c": 15, "as": "sq", "rcuts": [7], "top": "15", "side": "7 + 7"}],
+    ["Move one half next to the other. Now there are 7 rows of 30. No square is lost.", {"k": "arr", "r": 7, "c": 30, "as": "sq", "cuts": [15], "top": "30", "side": "7"}]
+   ],
+   "see": [
+    ["Draw 15 × 14 as a rectangle.", {"k": "shape", "shapes": [{"p": [[0, 0], [15, 0], [15, 14], [0, 14]], "sides": ["15", "", "", "14"], "c": "o"}]}],
+    ["Halve 14. Now there are 2 parts, each 15 × 7.", {"k": "shape", "shapes": [{"p": [[0, 0], [15, 0], [15, 14], [0, 14]], "sides": ["15", "", "", "7 + 7"], "c": "o", "cut": [[0, 7, 15, 7]]}]}],
+    ["Put the 2 parts side by side. 15 + 15 = 30. The rectangle is 30 long.", {"k": "shape", "shapes": [{"p": [[0, 0], [30, 0], [30, 7], [0, 7]], "sides": ["15 + 15", "", "", "7"], "c": "o", "cut": [[15, 0, 15, 7]]}]}],
+    ["So find 30 × 7. Think: 3 × 7, then 10 times bigger.", {"k": "shape", "shapes": [{"p": [[0, 0], [30, 0], [30, 7], [0, 7]], "sides": ["30", "", "", "7"], "c": "o", "in": "?"}]}]
+   ]
+  },
+  "fill": ["210"]
+ },
+ "youdo-0": {
+  "goal": "We find: 25 + 48. We partition.",
+  "steps": [
+   "25 is 20 and 5. 48 is 40 and 8.",
+   "Add the tens: 20 + 40 = 60.",
+   "Add the ones: 5 + 8 = 13.",
+   "So 60 + 13 = 73. 25 + 48 = 73."
+  ],
+  "why": "Tens go with tens and ones go with ones. Then put the 2 parts together.",
+  "say": [
+   "Add the tens.",
+   "Add the ones.",
+   "Put the parts together."
+  ],
+  "answer": "25 + 48 = 73.",
+  "pic": {
+   "fp": "1r22nnd",
+   "make": [
+    ["Build 25: 2 tens and 5 ones. Build 48 under it: 4 tens and 8 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 5}, {"T": 4, "O": 8}]}],
+    ["Put the tens together: 2 tens and 4 tens. How many tens?", {"+": 1, "hl": ["T"]}],
+    ["Put the ones together: 5 ones and 8 ones. How many ones? 10 of them make 1 more ten.", {"+": 1, "hl": ["O"]}]
+   ],
+   "see": [
+    ["Partition each number into tens and ones.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [5, "5", "g"]], "lab": "25"}, {"parts": [[40, "40", "o"], [8, "8", "g"]], "lab": "48"}]}],
+    ["Put the tens together: 20 + 40 = 60.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[0, 1, "60"]]}]}],
+    ["Put the ones together: 5 + 8 = 13.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[0, 1, "60"], [2, 3, "13"]]}]}],
+    ["So add 60 and 13. Write the total.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [13, "13", "g"]], "top": "?"}]}]
+   ]
+  },
+  "fill": ["73"]
+ },
+ "youdo-1": {
+  "goal": "We find: QR 49 + QR 79. We round and adjust.",
+  "steps": [
+   "QR 49 is near QR 50. QR 79 is near QR 80.",
+   "QR 50 + QR 80 = QR 130.",
+   "We added QR 1 two times. That is QR 2 too much.",
+   "So QR 130 − QR 2 = QR 128. The total is QR 128."
+  ],
+  "why": "We rounded both prices up, so we take the extra QR 2 off.",
+  "say": [
+   "Round both prices up.",
+   "Add the easy prices.",
+   "Take QR 2 off."
+  ],
+  "answer": "QR 50 + QR 80 = QR 130. QR 49 + QR 79 = QR 128.",
+  "pic": {
+   "fp": "egymis",
+   "make": [
+    ["Pay QR 50 for the first price, QR 49. That is QR 1 too much.", {"k": "money", "items": ["QR 50"]}],
+    ["Pay QR 80 for the second price, QR 79. That is QR 1 too much again.", {"k": "money", "items": ["QR 50", "QR 50", "QR 10", "QR 10", "QR 10"]}],
+    ["Take QR 1 back for each price: 1 + 1 = 2. How much did you really pay?", [{"k": "money", "items": ["QR 50", "QR 50", "QR 10", "QR 10", "QR 10"]}, {"k": "money", "items": ["QR 1", "QR 1"]}]]
+   ],
+   "see": [
+    ["Round QR 49 up to QR 50. That is 1 more.", {"k": "line", "lo": 45, "hi": 52, "step": 1, "lab": [45, 50], "pts": [[49, "49"]], "jumps": [[49, 50, "+ 1", "b"]]}],
+    ["Round QR 79 up to QR 80. That is 1 more again.", [{"k": "line", "lo": 45, "hi": 52, "step": 1, "lab": [45, 50], "pts": [[49, "49"]], "jumps": [[49, 50, "+ 1", "b"]]}, {"k": "line", "lo": 75, "hi": 82, "step": 1, "lab": [75, 80], "pts": [[79, "79"]], "jumps": [[79, 80, "+ 1", "b"]]}]],
+    ["Add the easy prices: 50 + 80 = 130. This is QR 2 too much.", {"k": "bar", "rows": [{"parts": [[50, "50", "o"], [80, "80", "g"]], "top": "130"}]}],
+    ["So go back 2 from 130. Write the total price.", {"k": "line", "lo": 124, "hi": 132, "step": 1, "lab": [125, 130], "ask": [128], "pts": [[130]], "jumps": [[130, 128, "− 2"]]}]
+   ]
+  },
+  "fill": ["128"]
+ },
+ "youdo-2": {
+  "goal": "We decide: is each strategy correct?",
+  "steps": [
+   "99 × 5: 100 × 5 = 500 is 5 too many. Take 5 off. True.",
+   "39 + 13: 40 is 1 too many. Take 1 off, do not add 1. False.",
+   "34 − 29: both numbers go up 1. The difference stays the same. True.",
+   "So circle True, False, True."
+  ],
+  "why": "When we round up, we take the extra off. When both numbers go up the same, the difference stays the same.",
+  "say": [
+   "Rounded up? Take the extra off.",
+   "Both up 1: same difference."
+  ],
+  "answer": "True. False (it is 40 + 13 − 1). True.",
+  "pic": {
+   "fp": "2cbqjv",
+   "make": [
+    ["99 × 5. Take 5 hundred squares. Leave 1 small square empty in each one. How many are empty?", {"k": "sq100", "n": [99, 99, 99, 99, 99], "names": ["99", "99", "99", "99", "99"]}],
+    ["39 + 13. Put 1 more counter with 39 to make 40. That 1 is extra. Do you give 1 more, or take 1 off?", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 10}, {"T": 1, "O": 3}], "add": {"O": 1}}],
+    ["34 − 29. Compare 2 paper strips. Put 1 more on both strips. Does the gap change?", {"k": "bar", "rows": [{"parts": [[29, "29", "o"], [1, "", "y"]], "lab": ""}, {"parts": [[34, "34", "g"], [1, "", "y"]], "lab": ""}]}]
+   ],
+   "see": [
+    ["99 × 5. Think 100 × 5 = 500. Each group is 1 too big, and there are 5 groups. Jump back 5.", {"k": "line", "lo": 490, "hi": 502, "step": 1, "lab": 5, "pts": [[500]], "jumps": [[500, 495, "− 5"]]}],
+    ["39 + 13. Jump 1 to 40, then 13. You are at 53, but you jumped 1 too many.", {"k": "line", "lo": 37, "hi": 56, "step": 1, "lab": [39, 40, 53], "pts": [[39]], "jumps": [[39, 40, "+ 1", "b"], [40, 53, "+ 13"]]}],
+    ["Look closely at 53. It is 1 too many. Which jump fixes it: + 1 or − 1?", {"k": "line", "lo": 50, "hi": 56, "step": 1, "pts": [[53]], "jumps": [[53, 54, "+ 1"], [53, 52, "− 1", "b"]]}],
+    ["34 − 29. Add 1 to both numbers: 35 and 30. Compare the 2 gaps.", {"k": "line", "lo": 28, "hi": 36, "step": 1, "pts": [[29], [34], [30, null, "b"], [35, null, "b"]], "jumps": [[29, 34, "5"], [30, 35, "5", "b"]]}],
+    ["So circle True or False for each strategy.", {"k": "tab", "head": ["Strategy", "True or False"], "rows": [["99 × 5 = 500 − 5", "?"], ["39 + 13 = 40 + 13 + 1", "?"], ["34 − 29 = 35 − 30", "?"]]}]
+   ]
+  },
+  "fill": ["✓", "✗", "✓"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is 29 × 59 more or less than 1,800?",
+  "steps": [
+   "29 rounds up to 30. 59 rounds up to 60.",
+   "30 × 60 = 1,800.",
+   "29 is smaller than 30, and 59 is smaller than 60.",
+   "So 29 × 59 is less than 1,800."
+  ],
+  "why": "Both numbers went up when we rounded, so the estimate is too big.",
+  "say": [
+   "Both numbers rounded up.",
+   "30 × 60 = 1,800.",
+   "29 × 59 is less."
+  ],
+  "answer": "Less. 30 × 60 = 1,800, and 29 and 59 are both smaller.",
+  "pic": {
+   "fp": "da92t1",
+   "make": [
+    ["Cut a paper rectangle: 60 cm long and 30 cm wide. Its area is 30 × 60 = 1,800.", {"k": "shape", "shapes": [{"p": [[0, 0], [60, 0], [60, 30], [0, 30]], "sides": ["60", "", "", "30"], "c": "o", "cut": []}]}],
+    ["Draw a line 1 cm from the right side and a line 1 cm from the top. Cut these thin strips off.", {"k": "shape", "shapes": [{"p": [[0, 0], [60, 0], [60, 30], [0, 30]], "sides": ["60", "", "", "30"], "c": "o", "cut": [[59, 0, 59, 30], [0, 29, 60, 29]]}]}],
+    ["Now the paper is 59 cm long and 29 cm wide. Put it on the first size. Is it bigger or smaller?", {"k": "shape", "shapes": [{"p": [[0, 0], [59, 0], [59, 29], [0, 29]], "sides": ["59", "", "", "29"], "c": "g"}]}]
+   ],
+   "see": [
+    ["29 is near 30. 59 is near 60. Round them. Which way do they go?", [{"k": "line", "lo": 20, "hi": 31, "step": 1, "lab": [20, 30], "pts": [[29, "29"]], "jumps": [[29, 30, "+ 1", "b"]]}, {"k": "line", "lo": 50, "hi": 61, "step": 1, "lab": [50, 60], "pts": [[59, "59"]], "jumps": [[59, 60, "+ 1", "b"]]}]],
+    ["Draw the easy rectangle: 30 × 60 = 1,800.", {"k": "shape", "shapes": [{"p": [[0, 0], [60, 0], [60, 30], [0, 30]], "sides": ["60", "", "", "30"], "c": "o", "cut": [], "in": "1,800"}]}],
+    ["Draw 29 × 59 inside it. The red lines are 1 in from the edge. Does it fill all of the 1,800?", {"k": "shape", "shapes": [{"p": [[0, 0], [60, 0], [60, 30], [0, 30]], "sides": ["60", "", "", "30"], "c": "o", "cut": [[59, 0, 59, 30], [0, 29, 60, 29]], "in": "29 × 59"}]}],
+    ["So circle more or less. Say why.", {"k": "eq", "rows": ["29 × 59   ?   1,800"]}]
+   ]
+  },
+  "fill": ["<"]
+ },
+ "ido-0": {
+  "goal": "We find: 39 + 13, in 2 ways.",
+  "steps": [
+   "Way 1: 30 + 10 = 40.",
+   "9 + 3 = 12. Then add 40 and 12.",
+   "Way 2: 40 + 13 = 53. We added 1 too many.",
+   "So 53 − 1 = 52, and 40 + 12 = 52. 39 + 13 = 52."
+  ],
+  "why": "40 is easy to add. We added 1 too many, and we take 1 off at the end.",
+  "say": [
+   "39 is nearly 40.",
+   "40 plus 13 is 53.",
+   "Take 1 off."
+  ],
+  "answer": "39 + 13 = 52.",
+  "pic": {
+   "fp": "fpvx28",
+   "make": [
+    ["Show 39 and 13 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 9, {"lab": "39"}], ["b10", 0, 1, 3, {"lab": "13"}]]]}],
+    ["39 is nearly 40. Put 1 extra cube with 39. 39 + 1 = ?", {"k": "gk", "p": [["row", ["b10", 0, 3, 9, {"a": [0, 0, 1], "lab": "39 + 1 = ?"}], ["b10", 0, 1, 3, {"lab": "13"}]]]}],
+    ["39 + 1 = 40. Exchange 10 cubes for 1 rod. Now 40 + 13 = ?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 1, 3, {"lab": "13"}]]]}],
+    ["40 + 13 = 53. Now you take the 1 extra cube away. How many are left?", [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 1, 3, {"lab": "13"}]]]}, {"k": "eq", "rows": ["53 − 1 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the 2 ways. Each way makes 39 + 13 easy.", {"k": "own", "marks": []}],
+    ["Way 1: Partition. Add the tens, then the ones. 30 + 10 = ? and 9 + 3 = ?", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "?"], [2, 3, "?"]]}]}]],
+    ["30 + 10 = 40 and 9 + 3 = 12. Then add 40 + 12.", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "40"], [2, 3, "12"]], "top": "?"}]}]],
+    ["Way 2: Round and adjust. 39 is nearly 40. Start at 40. 40 + 13 = ?", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40], "jumps": [[40, 53, "+ 13"]], "pts": [[53, "?", "r"]]}]],
+    ["40 + 13 = 53. But 40 is 1 more than 39.", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40, 53], "jumps": [[40, 53, "+ 13"]], "pts": [[39, "39", "o"]]}]],
+    ["So jump back 1 from 53. Write the answer. Both ways give the same number.", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40, 53], "jumps": [[40, 53, "+ 13"], [53, 52, "− 1"]], "pts": [[52, "?", "r"]]}]]
+   ]
+  },
+  "fill": ["52"]
+ },
+ "ido-1": {
+  "goal": "We find: 34 − 29.",
+  "steps": [
+   "Add 1 to both numbers.",
+   "34 + 1 = 35.",
+   "29 + 1 = 30.",
+   "So 35 − 30 = 5. 34 − 29 = 5."
+  ],
+  "why": "When both numbers go up by 1, the difference stays the same.",
+  "say": [
+   "Add 1 to both.",
+   "The difference is the same.",
+   "35 minus 30 is easy."
+  ],
+  "answer": "34 − 29 = 5.",
+  "pic": {
+   "fp": "1edlp4",
+   "make": [
+    ["Cut 2 paper strips: 34 and 29. The gap is 34 − 29.", {"k": "bar", "rows": [{"parts": [[34, "34", "r"]]}, {"parts": [[29, "29", "b"], [5, "?", "w", "d"]]}]}],
+    ["Put 1 more on each strip. 34 + 1 = ? and 29 + 1 = ?", {"k": "bar", "rows": [{"parts": [[34, "34", "r"], [1, "", "o"]]}, {"parts": [[29, "29", "b"], [1, "", "o"], [5, "?", "w", "d"]]}]}],
+    ["34 + 1 = 35 and 29 + 1 = 30. Did the gap change? How long is it?", {"k": "bar", "rows": [{"parts": [[35, "35", "r"]]}, {"parts": [[30, "30", "b"], [5, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the box: “Same difference”. 29 is hard to take away. 30 is easy.", {"k": "own", "marks": []}],
+    ["The answer is the jump from 29 to 34.", [{"k": "own", "marks": [["ring", 10, 50, 102, 34]], "h": 110}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[29, 34, "?"]], "pts": [[29, "29", "b"], [34, "34", "r"]]}]],
+    ["Add 1 to both numbers. 34 + 1 = ? and 29 + 1 = ?", [{"k": "eq", "rows": ["34 + 1 = ?", "29 + 1 = ?"]}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[29, 34, "?"]], "pts": [[29, "29", "b"], [34, "34", "r"]]}]],
+    ["34 + 1 = 35 and 29 + 1 = 30. The 2 dots move 1 step. The jump stays the same.", [{"k": "eq", "rows": ["34 + 1 = 35", "29 + 1 = 30"]}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[30, 35, "?"]], "pts": [[30, "30", "b"], [35, "35", "r"]]}]],
+    ["So write 35 − 30. It is the same as 34 − 29.", [{"k": "own", "marks": [["ring", 127, 50, 102, 34]], "h": 110}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[30, 35, "?"]], "pts": [[30, "30", "b"], [35, "35", "r"]]}]]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "ido-2": {
+  "goal": "We find: 36 × 5.",
+  "steps": [
+   "Halve 36: 36 ÷ 2 = 18.",
+   "Double 5: 5 × 2 = 10.",
+   "So 18 × 10 = 180. 36 × 5 = 180."
+  ],
+  "why": "We cut the rectangle in half and move one half. The total does not change.",
+  "say": [
+   "Halve 36.",
+   "Double 5.",
+   "18 times 10 is easy."
+  ],
+  "answer": "36 × 5 = 180.",
+  "pic": {
+   "fp": "1r2pgow",
+   "make": [
+    ["Use squared paper. Cut a rectangle: 5 rows of 36.", {"k": "arr", "r": 5, "c": 36, "as": "sq", "side": "5", "top": "36"}],
+    ["Fold and cut it in half. 36 ÷ 2 = ?", {"k": "arr", "r": 5, "c": 36, "as": "sq", "side": "5", "top": "36", "cuts": [18]}],
+    ["36 ÷ 2 = 18. Put one half under the other. How many rows now?", {"k": "arr", "r": 10, "c": 18, "as": "sq", "side": "?", "top": "18", "rcuts": [5]}],
+    ["There are 10 rows of 18. How many squares?", [{"k": "arr", "r": 10, "c": 18, "as": "sq", "side": "10", "top": "18", "rcuts": [5]}, {"k": "eq", "rows": ["18 × 10 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the box: “Double and halve”. It makes 36 × 5 easy.", {"k": "own", "marks": []}],
+    ["Draw 36 × 5. Halve 36: 36 ÷ 2 = ?", [{"k": "own", "marks": [["ring", 12, 50, 84, 34]], "h": 110}, {"k": "area", "w": [18, 18], "h": [5], "wl": ["?", "?"], "cells": [["", ""]]}]],
+    ["36 ÷ 2 = 18. Move one half under the other. Double 5: 5 × 2 = ?", [{"k": "own", "marks": [["ring", 12, 50, 84, 34]], "h": 110}, {"k": "area", "w": [18], "h": [5, 5], "cells": [[""], [""]]}]],
+    ["5 × 2 = 10. Now it is 18 × 10. No part is lost.", [{"k": "own", "marks": [["ring", 112, 50, 106, 34]], "h": 110}, {"k": "area", "w": [18], "h": [10], "cells": [["18 × 10"]]}]],
+    ["So find 18 × 10. Each digit moves 1 place to the left. Write the answer.", [{"k": "own", "marks": [["ring", 112, 50, 106, 34]], "h": 110}, {"k": "pv", "cols": "H T O", "rows": ["18", "???"], "move": [0, 1]}]]
+   ]
+  },
+  "fill": ["0", "8", "1"]
+ },
+ "youdo-4": {
+  "goal": "We decide: which is the best estimate of 720 − 290?",
+  "steps": [
+   "Round 720 to the nearest 100. It is nearer 700.",
+   "Round 290 to the nearest 100. It is nearer 300.",
+   "So 700 − 300 = 400. Circle b)."
+  ],
+  "why": "Round numbers are easy to use in your head. The exact answer is 430, and 400 is near it.",
+  "say": [
+   "720 is about 700.",
+   "290 is about 300.",
+   "700 minus 300 is 400."
+  ],
+  "answer": "b) 400.",
+  "pic": {
+   "fp": "shpxtr",
+   "make": [
+    ["Show 290 with place value counters. Is it nearer 2 hundreds or 3 hundreds?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 9}]}],
+    ["9 tens are nearly 1 hundred. 290 is nearer 3 hundreds. Use 3 hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3}]}],
+    ["Show 720. Is it nearer 7 hundreds or 8 hundreds?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2}]}],
+    ["2 tens are few. 720 is nearer 7 hundreds. Now take 3 hundreds away.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7}]}, {"k": "eq", "rows": ["7 hundreds − 3 hundreds = ?"]}]]
+   ],
+   "see": [
+    ["Look at 290 on the line. Which hundred is nearer: 200 or 300?", {"k": "own", "marks": []}],
+    ["290 is nearer 300. Use 300.", {"k": "own", "marks": [["ring", 378, 80, 64, 40]]}],
+    ["Now look at 720. Which hundred is nearer: 700 or 800?", [{"k": "own", "marks": [["ring", 378, 80, 64, 40]], "h": 130}, {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[720, "720", "r"]]}]],
+    ["720 is nearer 700. Use 700.", [{"k": "own", "marks": [["ring", 378, 80, 64, 40]], "h": 130}, {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[720, "720", "r"]], "ring": [700]}]],
+    ["So find 700 − 300. Circle the best estimate.", [{"k": "eq", "rows": ["720 − 290", "700 − 300 = ?"]}, {"k": "cards", "items": ["a) 300", "b) 400", "c) 500", "d) 1,000"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: about how much all 4 things cost.",
+  "steps": [
+   "Bike 2,750 rounds to 3,000. Boat 19,500 rounds to 20,000.",
+   "Car 24,999 rounds to 25,000. Truck stays 45,000.",
+   "3,000 + 20,000 = 23,000.",
+   "23,000 + 25,000 = 48,000.",
+   "So 48,000 + 45,000 = 93,000. The total is about QR 93,000."
+  ],
+  "why": "Round prices are easy to add. 5 or more hundreds rounds up to the next thousand.",
+  "say": [
+   "Round each price.",
+   "Then add the round prices.",
+   "It is about 93,000 riyals."
+  ],
+  "answer": "The total is about QR 93,000 (3,000 + 20,000 + 25,000 + 45,000).",
+  "pic": {
+   "fp": "zdp128",
+   "make": [
+    ["Write each price on a card. Which cards are not whole thousands?", {"k": "cards", "items": ["QR 2,750", "QR 19,500", "QR 24,999", "QR 45,000"], "w": 2}],
+    ["Find the nearest QR 1,000 for each card.", {"k": "cards", "items": [["QR 2,750", "nearest: ?"], ["QR 19,500", "nearest: ?"], ["QR 24,999", "nearest: ?"], ["QR 45,000", "nearest: ?"]], "w": 2}],
+    ["Write the round price under each card.", {"k": "cards", "items": [["QR 2,750", "QR 3,000"], ["QR 19,500", "QR 20,000"], ["QR 24,999", "QR 25,000"], ["QR 45,000", "QR 45,000"]], "w": 2}],
+    ["Purple is 10,000. Red is 1,000. Show the 4 round prices. Put them together. How many thousands?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 3}, {"TTh": 2}, {"TTh": 2, "Th": 5}, {"TTh": 4, "Th": 5}]}]
+   ],
+   "see": [
+    ["Look at the 4 prices. Read them.", {"k": "own", "marks": []}],
+    ["Bike: QR 2,750. Which thousand is nearer?", [{"k": "own", "marks": [["ring", 8, 50, 292, 38]], "h": 165}, {"k": "line", "lo": 2000, "hi": 3000, "step": 100, "lab": [2000, 3000], "pts": [[2750, "2,750", "r"]]}]],
+    ["It is nearer 3,000. Boat: QR 19,500 is halfway. Which way do we round?", [{"k": "own", "marks": [["ring", 8, 90, 292, 38]], "h": 165}, {"k": "line", "lo": 19000, "hi": 20000, "step": 100, "lab": [19000, 20000], "pts": [[19500, "19,500", "r"]], "half": 19500}]],
+    ["Halfway rounds up: 20,000. Car: QR 24,999. Which thousand is nearer?", [{"k": "own", "marks": [["ring", 8, 130, 292, 38]], "h": 165}, {"k": "line", "lo": 24000, "hi": 25000, "step": 100, "lab": [24000, 25000], "pts": [[24999, "24,999", "r"]]}]],
+    ["It is nearer 25,000. Truck: QR 45,000. Is it a whole thousand already?", [{"k": "own", "marks": [["ring", 8, 170, 292, 38]], "h": 165}, {"k": "line", "lo": 45000, "hi": 46000, "step": 100, "lab": [45000, 46000], "pts": [[45000, "45,000", "r"]]}]],
+    ["Yes. It stays 45,000. Now we have 4 round prices.", [{"k": "own", "marks": [], "h": 165}, {"k": "cards", "items": [["QR 3,000", "Bike"], ["QR 20,000", "Boat"], ["QR 25,000", "Car"], ["QR 45,000", "Truck"]], "w": 2}]],
+    ["So add the 4 round prices. Write the total.", [{"k": "own", "marks": [], "h": 165}, {"k": "bar", "rows": [{"top": "QR ?", "parts": [[3000, "", "o"], [20000, "20,000", "g"], [25000, "25,000", "b"], [45000, "45,000", "p"]], "under": [[0, 0, "3,000"]]}]}]]
+   ]
+  },
+  "fill": ["93,000"]
+ },
+ "exit-0": {
+  "goal": "We find: 57 + 35 in our head.",
+  "steps": [
+   "Split 35 into 30 and 5.",
+   "Add the tens first: 57 + 30 = 87.",
+   "Add the ones: 87 + 5 = 92.",
+   "So 57 + 35 = 92. I added the tens, then the ones."
+  ],
+  "why": "Adding 30 and then 5 is the same as adding 35.",
+  "say": [
+   "35 is 30 and 5.",
+   "57 + 30 = 87.",
+   "87 + 5 = 92."
+  ],
+  "answer": "57 + 35 = 92. I added the tens, then the ones.",
+  "keep": [[{"k": "eq", "rows": ["35 = 30 + 5"]}, {"k": "open", "stops": ["57", "?", "?"], "jumps": []}], {"k": "open", "stops": ["57", "87", "?"], "jumps": [[0, 1, "+ 30"]]}, {"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, [{"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, {"k": "gk", "p": [["eq", "57 + 35 = {b:92}", 36]]}]]
+ }
+}

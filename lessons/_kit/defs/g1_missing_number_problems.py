@@ -1,7 +1,7 @@
 """G1 · Missing number problems (support block).
 Sources: WRM Y2 Autumn Block 2 Step 21 worksheet, answers, TA pre-teach and its Guide D teaching guide (Curriculum
 Hub). Pictures are redrawn for SPED/ELL: the two sides of = as ten frames side by side (make both sides look the
-same), part-whole models to partition one number, and speech bubbles for Kim and Tiny."""
+same), part-whole models to partition one number, and speech bubbles for Khadija and Amna."""
 import svg
 from lessons import yes_no, coins_svg, _gd
 from defs._yb02 import say, eq, calc, picks, W, guides, tf, sides, BLUE, GRN
@@ -53,10 +53,10 @@ L = dict(
         dict(prompt="Complete the part-whole model. Then find the missing number.", svg=PW(7, 4),
              work=eq("34 − 7 = 30 − {B}"), a="3",
              notes="SAY: '34 is 4 more than 30. 30 has 4 fewer, so we take away 4 less: 7 − 4 = 3.' Check: 27 = 27."),
-        dict(prompt="Find the missing number. Use Kim's way.",
-             svg=say("Kim", "42 is 1 less than 43,|so the missing number|is 1 more than 5.", fs=20),
+        dict(prompt="Find the missing number. Use Khadija's way.",
+             svg=say("Khadija", "42 is 1 less than 43,|so the missing number|is 1 more than 5.", fs=20),
              work=eq("43 + 5 = 42 + {B}"), a="6",
-             notes="Read Kim's words together. ASK: 'Why 1 more?' (The other part is 1 less, so this part must be 1 more.) Check: 48 = 48."),
+             notes="Read Khadija's words together. ASK: 'Why 1 more?' (The other part is 1 less, so this part must be 1 more.) Check: 48 = 48."),
     ],
     youdo=[
         dict(stars=1, prompt="Find the missing number. Make both sides the same.", svg=frames(10, 4, 12),
@@ -68,8 +68,8 @@ L = dict(
         dict(stars=2, prompt="Complete the part-whole model. Then find the missing number.", svg=PW(9, 6),
              work=eq("56 − 9 = 50 − {B}"), a="3"),
         dict(stars=2, prompt="Find the missing number.", work=eq("28 − 6 = 25 − {B}"), a="3"),
-        dict(stars=3, prompt="Tiny says the missing number is 20. Circle Yes or No. Then find the missing number.",
-             svg=say("Tiny", "35 is 3 more than 32,|so I add 3 more: 20.", fs=20),
+        dict(stars=3, prompt="Amna says the missing number is 20. Circle Yes or No. Then find the missing number.",
+             svg=say("Amna", "35 is 3 more than 32,|so I add 3 more: 20.", fs=20),
              work=yes_no() + eq("32 + 17 = 35 + {B}"), a="No. 14 (35 is 3 more than 32, so add 3 less than 17)"),
         dict(stars=3, multistep=True, prompt="An apple (QR 28) and a pineapple (QR 43) cost the same as an orange (QR 41) and a banana. Find the cost of the banana.",
              work=eq("28 + 43 = 41 + {B}") + eq("The banana costs {B} riyals."), a="30 riyals"),
@@ -171,9 +171,9 @@ guides(L, "wedo", [
         tools=[PWT(7, 4), {"k": "numberline", "from": 25, "to": 35}], point="Start with 4 less, so take away 4 less.",
         say="“30 has 4 fewer. Take away 4 less.”", student="“30 is 4 less than 34, so take away 4 less than 7.”", ell="Point down for “less”.",
         tier2="Check both sides on a number line.", watch="Writing 11. Response: “Check: 30 − 11 is 19, not 27.”"),
-    _gd(intro="In this problem we use Kim's way.", steps=["42 is 1 less than 43.", "So the other part is 1 more than 5.", "Write 6.", "Check: 48 = 48."],
+    _gd(intro="In this problem we use Khadija's way.", steps=["42 is 1 less than 43.", "So the other part is 1 more than 5.", "Write 6.", "Check: 48 = 48."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": 48, "parts": [42, "?"]}, {"k": "numberline", "from": 40, "to": 50, "marks": [42, 43], "jumps": [[43, 48, "+5"], [42, 48, "+6"]]}], point="One part is 1 less, so the other part is 1 more.", say="“Why 1 more?”",
-        student="“42 is 1 less than 43, so the missing number is 1 more than 5.”", ell="Read Kim's words together.", tier2="Check by working out both sides.",
+        student="“42 is 1 less than 43, so the missing number is 1 more than 5.”", ell="Read Khadija's words together.", tier2="Check by working out both sides.",
         watch="Writing 4. Response: “The left side is 48. 42 + 4 is 46.”"),
 ])
 guides(L, "youdo", [
@@ -195,10 +195,10 @@ guides(L, "youdo", [
     _gd(intro="In this problem we find the missing number in subtraction.", steps=["1. 25 is 3 less than 28.", "2. Take away 3 less than 6.", "3. Write 3.", "4. Check: 22 = 22."],
         tools=[{"k": "numberline", "from": 20, "to": 28}], point="★★ Start with 3 less, take away 3 less.", tell="“Check both sides at the end.”",
         ell="Frame: “25 is 3 less than 28.”", tier2="Work out 28 − 6 = 22 first.", watch="Writing 9. Response: “25 − 9 is 16. Is that 22?”"),
-    _gd(intro="In this problem we check what Tiny says.", steps=["1. 35 is 3 more than 32.", "2. So add 3 less than 17.", "3. 17 − 3 = 14.", "4. Tiny is wrong."],
+    _gd(intro="In this problem we check what Amna says.", steps=["1. 35 is 3 more than 32.", "2. So add 3 less than 17.", "3. 17 − 3 = 14.", "4. Amna is wrong."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": 49, "parts": [35, "?"]}], point="★★★ With addition, more on one part means less on the other.",
-        tell="“More here means less there.”", ell="Frame: “Tiny is wrong because ___.”", tier2="Work out 32 + 17 = 49 first.",
-        watch="Agreeing with Tiny. Response: “Check: 35 + 20 is 55. Is that 49?”", reveals="Knows the direction. Skip if overloaded."),
+        tell="“More here means less there.”", ell="Frame: “Amna is wrong because ___.”", tier2="Work out 32 + 17 = 49 first.",
+        watch="Agreeing with Amna. Response: “Check: 35 + 20 is 55. Is that 49?”", reveals="Knows the direction. Skip if overloaded."),
     _gd(intro="In this problem we find the cost of a banana.", steps=["1. Read: 28 + 43 = 41 + something.", "2. 41 is 13 more than 28.", "3. So 13 less than 43: 30.", "4. Write 30 dirhams."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": 71, "parts": [41, "?"]}], point="★★★ Matching parts in a money story.",
         tell="“The two totals are equal.”", ell="Point to each fruit and its price.", tier2="Work out 28 + 43 = 71, then 71 − 41.",
@@ -422,7 +422,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Make both sides the same, using counters on the part-whole model.', correct_when='Builds it: 2', tool={'k': 'partwhole', 'whole': 26, 'parts': [14, 12]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'tenframe', 'count': 17}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'partwhole', 'whole': 9, 'parts': [6, '?']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 14 (35 is 3 more than 32, so add 3 less than 17)', tool={'k': 'partwhole', 'whole': 49, 'parts': [35, '?']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Amna right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 14 (35 is 3 more than 32, so add 3 less than 17)', tool={'k': 'partwhole', 'whole': 49, 'parts': [35, '?']}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 20', 'QR 30', 'QR 40'], answer='QR 30', correct_when='Points to or taps QR 30: 30 riyals', tool={'k': 'partwhole', 'whole': 71, 'parts': [41, '?']}),
     ],
     "exit": [

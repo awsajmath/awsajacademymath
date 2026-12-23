@@ -1,0 +1,625 @@
+{
+ "warm-1": {
+  "goal": "We find: 1/4 of 80.",
+  "steps": [
+   "Draw a bar for 80 in 4 equal parts.",
+   "1/4 is 1 part. Find 80 ÷ 4 = 20.",
+   "So 1/4 of 80 is 20."
+  ],
+  "why": "4 equal parts of 20 make 80.",
+  "say": [
+   "1/4 is 1 part.",
+   "80 ÷ 4 = 20.",
+   "1/4 of 80 is 20."
+  ],
+  "answer": "1/4 of 80 is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 48 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 48: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "Count the jumps: 8.",
+   "So 48 ÷ 6 = 8."
+  ],
+  "why": "8 × 6 = 48.",
+  "say": [
+   "How many 6s in 48?",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
+ },
+ "exit-0": {
+  "goal": "We find: how many squares are in the net of a cube.",
+  "steps": [
+   "The net folds up to make a cube. Each square becomes one face.",
+   "Count the squares in the long row: 4.",
+   "Count the square above it and the square below it: 2.",
+   "Add the 2 numbers.",
+   "So 4 + 2 = 6. The net of a cube has 6 squares."
+  ],
+  "why": "Each square in the net becomes one face of the cube.",
+  "say": [
+   "4 in the row.",
+   "1 above, 1 below.",
+   "4 + 2 = 6."
+  ],
+  "answer": "The net of a cube has 6 squares.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["grid", 4, 3, {"f": []}]]}, {"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"]]}]]}, {"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, [{"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, {"k": "eq", "rows": ["4 + 2 = ?"]}], [{"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, {"k": "gk", "p": [["eq", "4 + 2 = {b:6} squares", 36]]}]]
+ },
+ "pre-0": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "pre-2": {
+  "goal": "We find: what shape the faces of a cube are.",
+  "steps": [
+   "Look at one face of the cube.",
+   "Count its sides: 4. Count its corners: 4.",
+   "The sides are the same length. The corners are right angles.",
+   "So the faces of a cube are squares."
+  ],
+  "why": "A shape with 4 equal sides and 4 right angles is a square.",
+  "say": [
+   "4 sides the same length.",
+   "4 right angles.",
+   "Each face is a square."
+  ],
+  "answer": "The faces of a cube are squares."
+ },
+ "youdo-4": {
+  "goal": "We find: how many rectangles and triangles are in the net.",
+  "steps": [
+   "Each shape in the net becomes one face of the prism.",
+   "Tick each rectangle in the net. Count the ticks.",
+   "Tick each triangle in the net. Count the ticks.",
+   "So the net has 3 rectangles and 2 triangles."
+  ],
+  "why": "Each face of a triangular prism is one shape in its net.",
+  "say": [
+   "Each shape is one face.",
+   "3 rectangles and 2 triangles."
+  ],
+  "answer": "3 rectangles and 2 triangles."
+ },
+ "warm-2": {
+  "goal": "We find: the next number after 7, 11, 15, 19.",
+  "steps": [
+   "The rule is add 4. Each number is 4 more than the number before.",
+   "Add 4 to 19.",
+   "So 19 + 4 = 23."
+  ],
+  "why": "The rule says add 4 each time.",
+  "say": [
+   "The rule is add 4.",
+   "Add 4 each time.",
+   "The next number is 23."
+  ],
+  "answer": "The next number is 23."
+ },
+ "warm-3": {
+  "goal": "We find: the mean of 4, 6 and 8.",
+  "steps": [
+   "Add all the numbers: 4 + 6 + 8 = 18.",
+   "There are 3 numbers.",
+   "Share the total equally into 3 parts: 18 ÷ 3.",
+   "So 18 ÷ 3 = 6. The mean is 6."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 18.",
+   "18 ÷ 3 = 6.",
+   "The mean is 6."
+  ],
+  "answer": "The mean is 6."
+ },
+ "youdo-0": {
+  "goal": "We find: how many faces are in the net.",
+  "steps": [
+   "The net folds up to make a cube. Each square becomes one face.",
+   "Count the squares in the long row: 4.",
+   "Count the square above it and the square below it: 2.",
+   "Add the 2 numbers.",
+   "So 4 + 2 = 6. The net has 6 faces."
+  ],
+  "why": "Each square in the net becomes one face of the cube.",
+  "say": [
+   "4 in the row.",
+   "1 above, 1 below.",
+   "4 + 2 = 6."
+  ],
+  "answer": "6 faces."
+ },
+ "wedo-3": {
+  "goal": "We find: the 3D shape that the net makes.",
+  "steps": [
+   "The net has 4 rectangles and 2 squares. That is 6 faces.",
+   "A cube has 6 squares. No.",
+   "A triangular prism has 2 triangles. A square-based pyramid has 4 triangles. No.",
+   "A cuboid has 6 faces, and 2 of them can be squares. Yes.",
+   "So the net makes b) a cuboid."
+  ],
+  "why": "A net shows every face of the shape, flat. We match the faces.",
+  "say": [
+   "Count the faces.",
+   "Look at the shape of each face.",
+   "Match them to a 3D shape."
+  ],
+  "answer": "The net makes b) a cuboid.",
+  "pic": {
+   "fp": "9aq5n7",
+   "make": [
+    ["Cut out 4 rectangles the same size. Tape them side by side in a row.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[2, 2], [4, 2], [4, 6], [2, 6]], "c": "o", "t": "1"}, {"p": [[4, 2], [6, 2], [6, 6], [4, 6]], "c": "o", "t": "2"}, {"p": [[6, 2], [8, 2], [8, 6], [6, 6]], "c": "o", "t": "3"}, {"p": [[8, 2], [10, 2], [10, 6], [8, 6]], "c": "o", "t": "4"}]}],
+    ["Cut out 2 squares. Tape 1 square above and 1 square below the row.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[2, 2], [4, 2], [4, 6], [2, 6]], "c": "o", "t": "1"}, {"p": [[4, 2], [6, 2], [6, 6], [4, 6]], "c": "o", "t": "2"}, {"p": [[6, 2], [8, 2], [8, 6], [6, 6]], "c": "o", "t": "3"}, {"p": [[8, 2], [10, 2], [10, 6], [8, 6]], "c": "o", "t": "4"}, {"p": [[4, 6], [6, 6], [6, 8], [4, 8]], "c": "g", "t": "5"}, {"p": [[4, 0], [6, 0], [6, 2], [4, 2]], "c": "g", "t": "6"}]}],
+    ["Fold the rectangles round into a tube. Close the ends with the squares. Touch every face.", {"+": 1}]
+   ],
+   "see": [
+    ["Draw the net. Count the faces: 4 rectangles and 2 squares. That is 6 faces.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[2, 2], [4, 2], [4, 6], [2, 6]], "c": "o", "t": "1"}, {"p": [[4, 2], [6, 2], [6, 6], [4, 6]], "c": "o", "t": "2"}, {"p": [[6, 2], [8, 2], [8, 6], [6, 6]], "c": "o", "t": "3"}, {"p": [[8, 2], [10, 2], [10, 6], [8, 6]], "c": "o", "t": "4"}, {"p": [[4, 6], [6, 6], [6, 8], [4, 8]], "c": "g", "t": "5"}, {"p": [[4, 0], [6, 0], [6, 2], [4, 2]], "c": "g", "t": "6"}]}],
+    ["Look at a) and d). Top row: the faces of a cube. Under it: the faces of a square-based pyramid.", [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}]}]],
+    ["Look at b) and c). Top row: the faces of a cuboid. Under it: the faces of a triangular prism.", [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}]}]],
+    ["Write the faces of each shape in a table.", {"k": "tab", "head": ["shape", "faces"], "first": true, "rows": [["a) cube", "6 squares"], ["b) cuboid", "6 rectangles (2 can be squares)"], ["c) triangular prism", "3 rectangles, 2 triangles"], ["d) square-based pyramid", "1 square, 4 triangles"]]}],
+    ["So circle the shape with the same faces as the net.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[2, 2], [4, 2], [4, 6], [2, 6]], "c": "o", "t": "1"}, {"p": [[4, 2], [6, 2], [6, 6], [4, 6]], "c": "o", "t": "2"}, {"p": [[6, 2], [8, 2], [8, 6], [6, 6]], "c": "o", "t": "3"}, {"p": [[8, 2], [10, 2], [10, 6], [8, 6]], "c": "o", "t": "4"}, {"p": [[4, 6], [6, 6], [6, 8], [4, 8]], "c": "g", "t": "5"}, {"p": [[4, 0], [6, 0], [6, 2], [4, 2]], "c": "g", "t": "6"}]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a net of a cube that is not a cross.",
+  "steps": [
+   "A cube has 6 faces. Draw 4 squares in a row for the 4 sides.",
+   "Draw 1 square above the first square. It folds to the top.",
+   "Draw 1 square below the last square. It folds to the bottom.",
+   "Check: 4 + 1 + 1 = 6 squares. No two squares fold to the same place.",
+   "So one answer is 4 squares in a row, 1 above the first and 1 below the last."
+  ],
+  "why": "A net works when every face of the cube is covered one time.",
+  "say": [
+   "4 squares go round.",
+   "1 square makes the top.",
+   "1 square makes the bottom."
+  ],
+  "answer": "One answer: 4 squares in a row, with 1 above the first and 1 below the last.",
+  "pic": {
+   "fp": "1qxx598",
+   "make": [
+    ["Take 6 square tiles that join, or cut 6 squares from card.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "o"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o"}, {"p": [[6, 2], [7, 2], [7, 3], [6, 3]], "c": "o"}]}],
+    ["Join 4 tiles in a row. Fold the row round. It makes the 4 sides of the cube.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[6.5, 3.5], [7.5, 3.5], [7.5, 4.5], [6.5, 4.5]], "c": "g"}, {"p": [[6.5, 0.5], [7.5, 0.5], [7.5, 1.5], [6.5, 1.5]], "c": "p"}]}],
+    ["Join 1 tile above the row and 1 tile below the row. You choose the places.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g", "dash": true}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "g", "dash": true}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "g", "dash": true}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "g", "dash": true}, {"p": [[2, 1], [3, 1], [3, 2], [2, 2]], "c": "p", "dash": true}, {"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "p", "dash": true}, {"p": [[4, 1], [5, 1], [5, 2], [4, 2]], "c": "p", "dash": true}, {"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "p", "dash": true}]}],
+    ["Fold it. Is every face of the cube covered one time? If there is a gap, move a tile and try again.", {"+": 1}]
+   ],
+   "see": [
+    ["This net is the cross. Yours must look different.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "g", "t": "5"}, {"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "p", "t": "6"}]}],
+    ["Draw 4 squares in a row. They fold round to make the 4 sides.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}]}],
+    ["The cube needs a top. Look at the 4 places above the row. Each place works.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g", "dash": true}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "g", "dash": true}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "g", "dash": true}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "g", "dash": true}]}],
+    ["It needs a bottom too. Look at the 4 places below the row.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g", "dash": true}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "g", "dash": true}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "g", "dash": true}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "g", "dash": true}, {"p": [[2, 1], [3, 1], [3, 2], [2, 2]], "c": "p", "dash": true}, {"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "p", "dash": true}, {"p": [[4, 1], [5, 1], [5, 2], [4, 2]], "c": "p", "dash": true}, {"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "p", "dash": true}]}],
+    ["So draw 1 square above and 1 square below. Do not make the cross.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}]},
+    {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g", "t": "5"}]},
+    {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g", "t": "5"}, {"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "p", "t": "6"}]},
+    {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g", "t": "5"}, {"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "p", "t": "6"}]},
+    {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "o", "t": "1"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "o", "t": "2"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "o", "t": "3"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "o", "t": "4"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "g", "t": "5"}, {"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "p", "t": "6"}]}
+   ]
+  },
+  "note": "Many answers. A cube has 11 different nets. With 4 squares in a row, the top can go above any square and the bottom below any square. The cross has both on the second (or third) square."
+ },
+ "pre-1": {
+  "goal": "We find: the name of this 3D shape.",
+  "steps": [
+   "Look at the 2 ends. They are the same: 2 triangles.",
+   "The faces between the ends are rectangles.",
+   "A shape with 2 same ends is a prism.",
+   "So this is a triangular prism."
+  ],
+  "why": "A prism gets its name from the shape of its ends.",
+  "say": [
+   "The ends are triangles.",
+   "The other faces are rectangles.",
+   "It is a triangular prism."
+  ],
+  "answer": "It is a triangular prism.",
+  "pic": {
+   "fp": "17nwh4o",
+   "see": [
+    ["Look at the 3D shape. Find the 2 ends.", {"k": "own", "marks": []}],
+    ["Trace the front end in red. How many sides does it have?", {"k": "own", "marks": [["path", "M14,106.1 L82.3,134.8 L48.2,56.7 Z", "r"]]}],
+    ["It has 3 sides. Now trace the back end. Is it the same shape?", {"k": "own", "marks": [["path", "M14,106.1 L82.3,134.8 L48.2,56.7 Z", "r"], ["path", "M85.7,63.4 L154,92.1 L119.8,14 Z", "r"]]}],
+    ["Both ends are the same. A 3D shape with 2 same ends and flat sides is a prism.", {"k": "own", "marks": [["path", "M14,106.1 L82.3,134.8 L48.2,56.7 Z", "r"], ["path", "M85.7,63.4 L154,92.1 L119.8,14 Z", "r"]]}],
+    ["So name the end shape first. Then say “prism”.", [{"k": "own", "marks": [["path", "M14,106.1 L82.3,134.8 L48.2,56.7 Z", "r"], ["path", "M85.7,63.4 L154,92.1 L119.8,14 Z", "r"]], "h": 250}, {"k": "cards", "items": ["?", "prism"]}]]
+   ]
+  },
+  "fill": ["triangular"]
+ },
+ "ido-0": {
+  "goal": "We find: all the nets that make a cube.",
+  "steps": [
+   "A has a row of 4 and 1 square on each side. It closes. Yes.",
+   "B has a row of 5. Square 5 lands on square 1. No.",
+   "C has a row of 4 and 1 square on each side. It closes. Yes.",
+   "D has 4 squares round one corner. It cannot fold. No.",
+   "So circle A and C."
+  ],
+  "why": "A cube has 6 faces. Each square of the net must cover a different face.",
+  "say": [
+   "A cube has 6 faces.",
+   "No 2 squares can overlap.",
+   "A and C make a cube."
+  ],
+  "answer": "A and C make a cube.",
+  "pic": {
+   "fp": "1puk4nu",
+   "make": [
+    ["Copy the nets on squared paper. Cut them out. How many squares are in each net?", {"k": "own", "marks": []}],
+    ["Take net A. Fold the row of 4 squares round, like a ring.", {"k": "own", "crop": [17, -6, 232, 178], "marks": [["fill", 83, 8, 50, 50, "y"], ["fill", 83, 108, 50, 50, "y"], ["t", 58, 83, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 158, 83, "3", "k", 22], ["t", 208, 83, "4", "k", 22]], "h": 230}],
+    ["Fold the last 2 squares in to close the ring. Hold it next to a real cube.", [{"k": "own", "crop": [17, -6, 232, 178], "marks": [["fill", 83, 8, 50, 50, "y"], ["fill", 83, 108, 50, 50, "y"], ["t", 58, 83, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 158, 83, "3", "k", 22], ["t", 208, 83, "4", "k", 22]], "h": 230}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["Fold the other nets the same way. Look for a gap, or 2 squares on the same place.", {"k": "own", "marks": []}]
+   ],
+   "see": [
+    ["A cube has 6 square faces. Look at the 4 nets. Count the squares in each net.", {"k": "own", "marks": []}],
+    ["Net A. The row of 4 goes round the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [17, -6, 232, 178], "marks": [["fill", 83, 8, 50, 50, "y"], ["fill", 83, 108, 50, 50, "y"], ["t", 58, 83, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 158, 83, "3", "k", 22], ["t", 208, 83, "4", "k", 22]], "h": 230}],
+    ["Net B has a row of 5. Squares 1 to 4 go all the way round. Where does square 5 land?", {"k": "own", "crop": [308, 19, 282, 142], "marks": [["fill", 524, 83, 50, 50, "y"], ["t", 349, 108, "1", "k", 22], ["t", 399, 108, "2", "k", 22], ["t", 449, 108, "3", "k", 22], ["t", 499, 108, "4", "k", 22], ["t", 549, 108, "5", "k", 22]], "h": 230}],
+    ["Square 5 lands on square 1. How many squares are left to cover the top and the bottom?", {"k": "own", "crop": [308, 19, 282, 150], "marks": [["fill", 524, 83, 50, 50, "y"], ["t", 349, 108, "1", "k", 22], ["t", 399, 108, "2", "k", 22], ["t", 449, 108, "3", "k", 22], ["t", 499, 108, "4", "k", 22], ["t", 549, 108, "5", "k", 22], ["path", "M549,137 C536,175 366,175 351,143 M342,155 L350,141 L363,151", "r"]], "h": 230}],
+    ["Net C. The row of 4 goes round the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [649, -6, 232, 178], "marks": [["fill", 665, 8, 50, 50, "y"], ["fill", 815, 108, 50, 50, "y"], ["t", 690, 83, "1", "k", 22], ["t", 740, 83, "2", "k", 22], ["t", 790, 83, "3", "k", 22], ["t", 840, 83, "4", "k", 22]], "h": 230}],
+    ["Net D. On a cube, 3 squares meet at each corner. How many squares meet at the red dot?", [{"k": "own", "crop": [990, -6, 182, 178], "marks": [["dot", 1056, 58, "r"]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["So circle the nets where each square covers its own face.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: which 3D shape this net makes.",
+  "steps": [
+   "Count the rectangles: 3.",
+   "Count the triangles: 2.",
+   "The 3 rectangles fold into a tube. The 2 triangles close the ends.",
+   "A cube has only squares. A square-based pyramid has 1 square and 4 triangles.",
+   "So circle triangular prism."
+  ],
+  "why": "A prism has the same shape at both ends. Here the ends are triangles.",
+  "say": [
+   "3 rectangles make a tube.",
+   "2 triangles close the ends.",
+   "It is a triangular prism."
+  ],
+  "answer": "The net makes a triangular prism.",
+  "pic": {
+   "fp": "mwvjr7",
+   "make": [
+    ["Copy the net on card. Cut it out. Color the long faces yellow. How many long faces?", {"k": "own", "marks": [["fill", 77.6, 8, 240, 80, "y"], ["fill", 77.6, 88, 240, 80, "y"], ["fill", 77.6, 168, 240, 80, "y"]]}],
+    ["3 long faces. Fold them up round the middle one to make a tube. What shape is the hole at each end?", {"k": "own", "marks": [["fill", 77.6, 8, 240, 80, "y"], ["fill", 77.6, 88, 240, 80, "y"], ["fill", 77.6, 168, 240, 80, "y"], ["arrow", 197, 30, 197, 75, "r"], ["arrow", 197, 226, 197, 181, "r"]]}],
+    ["The hole has 3 sides. Fold the 2 end faces in. Do they close the tube?", {"k": "own", "marks": [["fill", 77.6, 8, 240, 80, "y"], ["fill", 77.6, 88, 240, 80, "y"], ["fill", 77.6, 168, 240, 80, "y"], ["path", "M77.6,88 L77.6,168 L8,128 Z", "r"], ["path", "M317.6,88 L317.6,168 L387.2,128 Z", "r"]]}],
+    ["Hold your shape next to these. Which one is the same?", [{"k": "own", "marks": [["fill", 77.6, 8, 240, 80, "y"], ["fill", 77.6, 88, 240, 80, "y"], ["fill", 77.6, 168, 240, 80, "y"], ["path", "M77.6,88 L77.6,168 L8,128 Z", "r"], ["path", "M317.6,88 L317.6,168 L387.2,128 Z", "r"]], "h": 170}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["path", "M2041.6666666666665,140 L2111.6666666666665,140 L2076.6666666666665,70 L2041.6666666666665,140", "k"], ["path", "M2076.6666666666665,70 L2136.6666666666665,30 L2171.6666666666665,100 L2111.6666666666665,140", "k"], ["t", 2106.6666666666665, 180, "triangular", "k", 22], ["t", 2106.6666666666665, 207, "prism", "k", 22], ["line", 2295.0, 102, 2385.0, 112, "n"], ["line", 2295.0, 102, 2255.0, 128, "n"], ["line", 2295.0, 102, 2320.0, 14, "n"], ["path", "M2255.0,128 L2345.0,148 L2320.0,14 L2255.0,128", "k"], ["path", "M2345.0,148 L2385.0,112 L2320.0,14", "k"], ["t", 2320.0, 180, "square-based", "k", 22], ["t", 2320.0, 207, "pyramid", "k", 22], ["path", "M2478.3333333333335,60 L2558.3333333333335,60 L2558.3333333333335,140 L2478.3333333333335,140 L2478.3333333333335,60", "k"], ["path", "M2478.3333333333335,60 L2508.3333333333335,30 L2588.3333333333335,30 L2558.3333333333335,60", "k"], ["path", "M2588.3333333333335,30 L2588.3333333333335,110 L2558.3333333333335,140", "k"], ["t", 2533.3333333333335, 180, "cube", "k", 22]]}]]
+   ],
+   "see": [
+    ["Look at the net. It is a 3D shape opened out flat.", {"k": "own", "marks": []}],
+    ["The yellow faces are rectangles. How many are there?", {"k": "own", "marks": [["fill", 77.6, 8, 240, 80, "y"], ["fill", 77.6, 88, 240, 80, "y"], ["fill", 77.6, 168, 240, 80, "y"]]}],
+    ["There are 3 rectangles. Now look at the red faces at the ends. What shape are they? How many?", {"k": "own", "marks": [["fill", 77.6, 8, 240, 80, "y"], ["fill", 77.6, 88, 240, 80, "y"], ["fill", 77.6, 168, 240, 80, "y"], ["path", "M77.6,88 L77.6,168 L8,128 Z", "r"], ["path", "M317.6,88 L317.6,168 L387.2,128 Z", "r"]]}],
+    ["There are 2 triangles. The 3 rectangles fold into a tube. The triangles close the ends.", {"k": "own", "marks": [["fill", 77.6, 8, 240, 80, "y"], ["fill", 77.6, 88, 240, 80, "y"], ["fill", 77.6, 168, 240, 80, "y"], ["path", "M77.6,88 L77.6,168 L8,128 Z", "r"], ["path", "M317.6,88 L317.6,168 L387.2,128 Z", "r"], ["arrow", 197, 30, 197, 75, "r"], ["arrow", 197, 226, 197, 181, "r"]]}],
+    ["So find the shape with 3 rectangles and 2 triangles. Circle it.", [{"k": "own", "marks": [["fill", 77.6, 8, 240, 80, "y"], ["fill", 77.6, 88, 240, 80, "y"], ["fill", 77.6, 168, 240, 80, "y"], ["path", "M77.6,88 L77.6,168 L8,128 Z", "r"], ["path", "M317.6,88 L317.6,168 L387.2,128 Z", "r"]], "h": 170}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["path", "M2041.6666666666665,140 L2111.6666666666665,140 L2076.6666666666665,70 L2041.6666666666665,140", "k"], ["path", "M2076.6666666666665,70 L2136.6666666666665,30 L2171.6666666666665,100 L2111.6666666666665,140", "k"], ["t", 2106.6666666666665, 180, "triangular", "k", 22], ["t", 2106.6666666666665, 207, "prism", "k", 22], ["line", 2295.0, 102, 2385.0, 112, "n"], ["line", 2295.0, 102, 2255.0, 128, "n"], ["line", 2295.0, 102, 2320.0, 14, "n"], ["path", "M2255.0,128 L2345.0,148 L2320.0,14 L2255.0,128", "k"], ["path", "M2345.0,148 L2385.0,112 L2320.0,14", "k"], ["t", 2320.0, 180, "square-based", "k", 22], ["t", 2320.0, 207, "pyramid", "k", 22], ["path", "M2478.3333333333335,60 L2558.3333333333335,60 L2558.3333333333335,140 L2478.3333333333335,140 L2478.3333333333335,60", "k"], ["path", "M2478.3333333333335,60 L2508.3333333333335,30 L2588.3333333333335,30 L2558.3333333333335,60", "k"], ["path", "M2588.3333333333335,30 L2588.3333333333335,110 L2558.3333333333335,140", "k"], ["t", 2533.3333333333335, 180, "cube", "k", 22]]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We decide: does Fatima's net make a cube?",
+  "steps": [
+   "Count the squares in the net: 5.",
+   "A cube has 6 faces.",
+   "6 − 5 = 1. The net needs 1 more square.",
+   "So circle False. A cube has 6 faces, but the net has only 5 squares."
+  ],
+  "why": "A net needs one square for every face of the cube.",
+  "say": [
+   "The net has 5 squares.",
+   "A cube has 6 faces.",
+   "1 face is missing."
+  ],
+  "answer": "False. A cube has 6 faces, but the net has only 5 squares.",
+  "pic": {
+   "fp": "1aafu81",
+   "make": [
+    ["Copy Fatima's net on squared paper. Cut it out. How many squares are there?", {"k": "own", "marks": []}],
+    ["Put the yellow square on the table. Fold up the 4 other squares.", {"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"], ["arrow", 128, 75, 128, 105, "r"], ["arrow", 75, 128, 105, 128, "r"], ["arrow", 181, 128, 151, 128, "r"], ["arrow", 128, 181, 128, 151, "r"]]}],
+    ["Look at your box from above. Hold it next to a real cube. Is a face missing?", [{"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]]
+   ],
+   "see": [
+    ["Look at Fatima's net. Fatima says it makes a cube.", {"k": "own", "marks": []}],
+    ["Count the squares. How many are there?", {"k": "own", "marks": [["dot", 128, 48, "r"], ["dot", 48, 128, "r"], ["dot", 128, 128, "r"], ["dot", 208, 128, "r"], ["dot", 128, 208, "r"]]}],
+    ["There are 5 squares. Now look at a real cube. How many faces does it have? Count the hidden faces too.", [{"k": "own", "marks": [["t", 128, 48, "1", "k", 32], ["t", 48, 128, "2", "k", 32], ["t", 128, 128, "3", "k", 32], ["t", 208, 128, "4", "k", 32], ["t", 128, 208, "5", "k", 32]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["A cube has 6 faces: top, bottom, front, back, left, right. Are there enough squares in the net?", [{"k": "own", "marks": [["t", 128, 48, "1", "k", 32], ["t", 48, 128, "2", "k", 32], ["t", 128, 128, "3", "k", 32], ["t", 208, 128, "4", "k", 32], ["t", 128, 208, "5", "k", 32]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["So circle True or False. Say why.", [{"k": "own", "marks": [["t", 128, 48, "1", "k", 32], ["t", 48, 128, "2", "k", 32], ["t", 128, 128, "3", "k", 32], ["t", 208, 128, "4", "k", 32], ["t", 128, 208, "5", "k", 32]], "h": 250}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: which 3D shape this net makes.",
+  "steps": [
+   "Count the squares: 1. It is the base.",
+   "Count the triangles: 4.",
+   "The triangles fold up and meet at one point.",
+   "So circle b) square-based pyramid."
+  ],
+  "why": "A pyramid has one base. The other faces are triangles that meet at a point.",
+  "say": [
+   "The base is a square.",
+   "4 triangles meet at a point.",
+   "It is a square-based pyramid."
+  ],
+  "answer": "b) The net makes a square-based pyramid.",
+  "pic": {
+   "fp": "4xnbdw",
+   "make": [
+    ["Copy the net on card. Cut it out. Color the square yellow. Put it on the table.", {"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"]]}],
+    ["Fold up the 4 triangles. Do their tips meet?", {"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"], ["path", "M88,88 L168,88 L128,8 Z", "r"], ["path", "M168,88 L168,168 L248,128 Z", "r"], ["path", "M88,168 L168,168 L128,248 Z", "r"], ["path", "M88,88 L88,168 L8,128 Z", "r"], ["arrow", 128, 40, 128, 80, "o"], ["arrow", 216, 128, 176, 128, "o"], ["arrow", 128, 216, 128, 176, "o"], ["arrow", 40, 128, 80, 128, "o"]]}],
+    ["The tips meet at one point. Hold your shape next to these. Which one is the same?", [{"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"], ["path", "M88,88 L168,88 L128,8 Z", "r"], ["path", "M168,88 L168,168 L248,128 Z", "r"], ["path", "M88,168 L168,168 L128,248 Z", "r"], ["path", "M88,88 L88,168 L8,128 Z", "r"]], "h": 190}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["path", "M2051.6666666666665,60 L2131.6666666666665,60 L2131.6666666666665,140 L2051.6666666666665,140 L2051.6666666666665,60", "k"], ["path", "M2051.6666666666665,60 L2081.6666666666665,30 L2161.6666666666665,30 L2131.6666666666665,60", "k"], ["path", "M2161.6666666666665,30 L2161.6666666666665,110 L2131.6666666666665,140", "k"], ["t", 2106.6666666666665, 180, "a) cube", "k", 22], ["line", 2295.0, 102, 2385.0, 112, "n"], ["line", 2295.0, 102, 2255.0, 128, "n"], ["line", 2295.0, 102, 2320.0, 14, "n"], ["path", "M2255.0,128 L2345.0,148 L2320.0,14 L2255.0,128", "k"], ["path", "M2345.0,148 L2385.0,112 L2320.0,14", "k"], ["t", 2320.0, 180, "b) square-based", "k", 22], ["t", 2320.0, 207, "pyramid", "k", 22], ["path", "M2468.3333333333335,140 L2538.3333333333335,140 L2503.3333333333335,70 L2468.3333333333335,140", "k"], ["path", "M2503.3333333333335,70 L2563.3333333333335,30 L2598.3333333333335,100 L2538.3333333333335,140", "k"], ["t", 2533.3333333333335, 180, "c) triangular", "k", 22], ["t", 2533.3333333333335, 207, "prism", "k", 22]]}]]
+   ],
+   "see": [
+    ["Look at the net. It is a 3D shape opened out flat.", {"k": "own", "marks": []}],
+    ["The yellow face is a square. It is the base. What shape are the other faces? How many?", {"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"]]}],
+    ["There are 4 triangles. Fold them up. Where do the 4 tips meet?", {"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"], ["path", "M88,88 L168,88 L128,8 Z", "r"], ["path", "M168,88 L168,168 L248,128 Z", "r"], ["path", "M88,168 L168,168 L128,248 Z", "r"], ["path", "M88,88 L88,168 L8,128 Z", "r"], ["arrow", 128, 40, 128, 80, "o"], ["arrow", 216, 128, 176, 128, "o"], ["arrow", 128, 216, 128, 176, "o"], ["arrow", 40, 128, 80, 128, "o"]]}],
+    ["The tips meet at one point over the square. Look for a shape with a point at the top.", [{"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"], ["path", "M88,88 L168,88 L128,8 Z", "r"], ["path", "M168,88 L168,168 L248,128 Z", "r"], ["path", "M88,168 L168,168 L128,248 Z", "r"], ["path", "M88,88 L88,168 L8,128 Z", "r"]], "h": 190}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["path", "M2051.6666666666665,60 L2131.6666666666665,60 L2131.6666666666665,140 L2051.6666666666665,140 L2051.6666666666665,60", "k"], ["path", "M2051.6666666666665,60 L2081.6666666666665,30 L2161.6666666666665,30 L2131.6666666666665,60", "k"], ["path", "M2161.6666666666665,30 L2161.6666666666665,110 L2131.6666666666665,140", "k"], ["t", 2106.6666666666665, 180, "a) cube", "k", 22], ["line", 2295.0, 102, 2385.0, 112, "n"], ["line", 2295.0, 102, 2255.0, 128, "n"], ["line", 2295.0, 102, 2320.0, 14, "n"], ["path", "M2255.0,128 L2345.0,148 L2320.0,14 L2255.0,128", "k"], ["path", "M2345.0,148 L2385.0,112 L2320.0,14", "k"], ["t", 2320.0, 180, "b) square-based", "k", 22], ["t", 2320.0, 207, "pyramid", "k", 22], ["path", "M2468.3333333333335,140 L2538.3333333333335,140 L2503.3333333333335,70 L2468.3333333333335,140", "k"], ["path", "M2503.3333333333335,70 L2563.3333333333335,30 L2598.3333333333335,100 L2538.3333333333335,140", "k"], ["t", 2533.3333333333335, 180, "c) triangular", "k", 22], ["t", 2533.3333333333335, 207, "prism", "k", 22]]}]],
+    ["So find the shape with 1 square and 4 triangles. Circle it.", [{"k": "own", "marks": [["fill", 88, 88, 80, 80, "y"], ["path", "M88,88 L168,88 L128,8 Z", "r"], ["path", "M168,88 L168,168 L248,128 Z", "r"], ["path", "M88,168 L168,168 L128,248 Z", "r"], ["path", "M88,88 L88,168 L8,128 Z", "r"]], "h": 190}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["path", "M2051.6666666666665,60 L2131.6666666666665,60 L2131.6666666666665,140 L2051.6666666666665,140 L2051.6666666666665,60", "k"], ["path", "M2051.6666666666665,60 L2081.6666666666665,30 L2161.6666666666665,30 L2131.6666666666665,60", "k"], ["path", "M2161.6666666666665,30 L2161.6666666666665,110 L2131.6666666666665,140", "k"], ["t", 2106.6666666666665, 180, "a) cube", "k", 22], ["line", 2295.0, 102, 2385.0, 112, "n"], ["line", 2295.0, 102, 2255.0, 128, "n"], ["line", 2295.0, 102, 2320.0, 14, "n"], ["path", "M2255.0,128 L2345.0,148 L2320.0,14 L2255.0,128", "k"], ["path", "M2345.0,148 L2385.0,112 L2320.0,14", "k"], ["t", 2320.0, 180, "b) square-based", "k", 22], ["t", 2320.0, 207, "pyramid", "k", 22], ["path", "M2468.3333333333335,140 L2538.3333333333335,140 L2503.3333333333335,70 L2468.3333333333335,140", "k"], ["path", "M2503.3333333333335,70 L2563.3333333333335,30 L2598.3333333333335,100 L2538.3333333333335,140", "k"], ["t", 2533.3333333333335, 180, "c) triangular", "k", 22], ["t", 2533.3333333333335, 207, "prism", "k", 22]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many faces, and which shape the net makes.",
+  "steps": [
+   "Count the faces of the net: 6.",
+   "A cube and a cuboid both have 6 faces.",
+   "A cube has only square faces. These faces are rectangles.",
+   "So write 6 faces. Circle cuboid."
+  ],
+  "why": "All 6 faces of a cube are squares. Cuboid faces can be rectangles.",
+  "say": [
+   "The net has 6 faces.",
+   "The faces are not all squares.",
+   "It makes a cuboid."
+  ],
+  "answer": "The net has 6 faces. It makes a cuboid.",
+  "pic": {
+   "fp": "1aucjl6",
+   "make": [
+    ["Copy the net on squared paper. Cut it out. Touch and count each face.", {"k": "own", "marks": []}],
+    ["Fold up the 4 faces round the big middle face. Then fold the last one over the top.", {"k": "own", "marks": [["fill", 68, 68, 120, 90, "y"], ["arrow", 128, 30, 128, 85, "r"], ["arrow", 128, 196, 128, 141, "r"], ["arrow", 30, 113, 85, 113, "r"], ["arrow", 226, 113, 171, 113, "r"]]}],
+    ["Hold your shape next to these. Are its faces all squares? Which one is it like?", [{"k": "own", "marks": [], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]]
+   ],
+   "see": [
+    ["Look at the net. It is a 3D shape opened out flat.", {"k": "own", "marks": []}],
+    ["Point to each dot. Each dot is on one face. Count them.", {"k": "own", "marks": [["dot", 128.0, 38.0, "r"], ["dot", 128.0, 188.0, "r"], ["dot", 38.0, 113.0, "r"], ["dot", 218.0, 113.0, "r"], ["dot", 128.0, 113.0, "r"], ["dot", 308.0, 113.0, "r"]]}],
+    ["Look at the face with the red line. Are its 4 sides all the same length?", {"k": "own", "marks": [["path", "M68,68 H188 V158 H68 Z", "r"]]}],
+    ["No, 2 sides are longer. It is a rectangle, not a square. Now color the faces that are the same size.", {"k": "own", "marks": [["fill", 68, 8, 120, 60, "y"], ["fill", 68, 158, 120, 60, "y"], ["fill", 8, 68, 60, 90, "g"], ["fill", 188, 68, 60, 90, "g"], ["fill", 68, 68, 120, 90, "p"], ["fill", 248, 68, 120, 90, "p"]]}],
+    ["The same color faces are opposite each other in the 3D shape. Which shape has faces like these?", [{"k": "own", "marks": [["fill", 68, 8, 120, 60, "y"], ["fill", 68, 158, 120, 60, "y"], ["fill", 8, 68, 60, 90, "g"], ["fill", 188, 68, 60, 90, "g"], ["fill", 68, 68, 120, 90, "p"], ["fill", 248, 68, 120, 90, "p"]], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]],
+    ["So write how many faces you counted. Circle the shape.", [{"k": "own", "marks": [["fill", 68, 8, 120, 60, "y"], ["fill", 68, 158, 120, 60, "y"], ["fill", 8, 68, 60, 90, "g"], ["fill", 188, 68, 60, 90, "g"], ["fill", 68, 68, 120, 90, "p"], ["fill", 248, 68, 120, 90, "p"]], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "cuboid"]]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: all the nets of a cube.",
+  "steps": [
+   "A has a column of 4 and 1 square on each side. It closes. Yes.",
+   "B has 4 squares round one corner. It cannot fold. No.",
+   "C is like stairs. The 6 squares cover 6 different faces. Yes.",
+   "So circle A and C."
+  ],
+  "why": "A cube has 6 faces. Each square of the net must cover a different face.",
+  "say": [
+   "A cube has 6 faces.",
+   "B has a block of 4.",
+   "A and C make a cube."
+  ],
+  "answer": "A and C are nets of a cube.",
+  "pic": {
+   "fp": "1shqb9y",
+   "make": [
+    ["Copy the nets on squared paper. Cut them out. How many squares are in each net?", {"k": "own", "marks": []}],
+    ["Take net A. Fold the column of 4 squares round, like a ring.", {"k": "own", "crop": [17, -6, 182, 228], "marks": [["fill", 33, 58, 50, 50, "y"], ["fill", 133, 58, 50, 50, "y"], ["t", 108, 33, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 108, 133, "3", "k", 22], ["t", 108, 183, "4", "k", 22]], "h": 230}],
+    ["Fold the 2 side squares in to close the ring. Hold it next to a real cube.", [{"k": "own", "crop": [17, -6, 182, 228], "marks": [["fill", 33, 58, 50, 50, "y"], ["fill", 133, 58, 50, 50, "y"], ["t", 108, 33, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 108, 133, "3", "k", 22], ["t", 108, 183, "4", "k", 22]], "h": 230}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["Fold the other nets the same way. Look for a gap, or 2 squares on the same place.", {"k": "own", "marks": []}]
+   ],
+   "see": [
+    ["A cube has 6 square faces. Look at the 3 nets. Count the squares in each net.", {"k": "own", "marks": []}],
+    ["Net A. The column of 4 goes round the cube. Are the 2 yellow squares on different sides?", {"k": "own", "crop": [17, -6, 182, 228], "marks": [["fill", 33, 58, 50, 50, "y"], ["fill", 133, 58, 50, 50, "y"], ["t", 108, 33, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 108, 133, "3", "k", 22], ["t", 108, 183, "4", "k", 22]], "h": 230}],
+    ["Net B. On a cube, 3 squares meet at each corner. How many squares meet at the red dot?", [{"k": "own", "crop": [283, 19, 182, 178], "marks": [["dot", 349, 83, "r"]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["Net C looks like stairs. The yellow square is the base. The next ones fold up: back, right, left.", {"k": "own", "crop": [524, 19, 232, 178], "marks": [["fill", 590, 83, 50, 50, "y"], ["t", 565, 58, "left", "k", 17], ["t", 615, 58, "back", "k", 17], ["t", 615, 108, "base", "k", 17], ["t", 665, 108, "right", "k", 17], ["t", 665, 158, "?", "k", 30], ["t", 715, 158, "?", "k", 30]], "h": 230}],
+    ["The front and the top are still open. Look at the 2 last squares. Can they cover the front and the top?", [{"k": "own", "crop": [524, 19, 232, 178], "marks": [["fill", 590, 83, 50, 50, "y"], ["t", 565, 58, "left", "k", 17], ["t", 615, 58, "back", "k", 17], ["t", 615, 108, "base", "k", 17], ["t", 665, 108, "right", "k", 17], ["t", 665, 158, "?", "k", 30], ["t", 715, 158, "?", "k", 30]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["So circle the nets where each square covers its own face.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: all the nets of a cube.",
+  "steps": [
+   "A has a row of 5. Square 5 lands on square 1. No.",
+   "B has a row of 4 and 1 square on each side. It closes. Yes.",
+   "C has a column of 4 and 1 square on each side. It closes. Yes.",
+   "D has only 5 squares. A cube has 6 faces. No.",
+   "So circle B and C."
+  ],
+  "why": "A cube needs 6 squares, and each square must cover a different face.",
+  "say": [
+   "A cube has 6 faces.",
+   "D has only 5 squares.",
+   "B and C make a cube."
+  ],
+  "answer": "B and C are nets of a cube.",
+  "pic": {
+   "fp": "1shqb9y",
+   "make": [
+    ["Copy the nets on squared paper. Cut them out. How many squares are in each net?", {"k": "own", "marks": []}],
+    ["Take net B. Fold the row of 4 squares round, like a ring.", {"k": "own", "crop": [333, 19, 232, 178], "marks": [["fill", 349, 33, 50, 50, "y"], ["fill", 499, 133, 50, 50, "y"], ["t", 374, 108, "1", "k", 22], ["t", 424, 108, "2", "k", 22], ["t", 474, 108, "3", "k", 22], ["t", 524, 108, "4", "k", 22]], "h": 230}],
+    ["Fold the last 2 squares in to close the ring. Hold it next to a real cube.", [{"k": "own", "crop": [333, 19, 232, 178], "marks": [["fill", 349, 33, 50, 50, "y"], ["fill", 499, 133, 50, 50, "y"], ["t", 374, 108, "1", "k", 22], ["t", 424, 108, "2", "k", 22], ["t", 474, 108, "3", "k", 22], ["t", 524, 108, "4", "k", 22]], "h": 230}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["Fold the other nets the same way. Look for a gap, or 2 squares on the same place.", {"k": "own", "marks": []}]
+   ],
+   "see": [
+    ["Look at the 4 nets. We look at each one.", {"k": "own", "marks": []}],
+    ["Net A has a row of 5. Squares 1 to 4 go all the way round. Where does square 5 land?", {"k": "own", "crop": [-8, 44, 282, 164], "marks": [["fill", 208, 108, 50, 50, "y"], ["t", 33, 133, "1", "k", 22], ["t", 83, 133, "2", "k", 22], ["t", 133, 133, "3", "k", 22], ["t", 183, 133, "4", "k", 22], ["t", 233, 133, "5", "k", 22]], "h": 230}],
+    ["Square 5 lands on square 1. How many squares are left to cover the top and the bottom?", {"k": "own", "crop": [-8, 44, 282, 164], "marks": [["fill", 208, 108, 50, 50, "y"], ["t", 33, 133, "1", "k", 22], ["t", 83, 133, "2", "k", 22], ["t", 133, 133, "3", "k", 22], ["t", 183, 133, "4", "k", 22], ["t", 233, 133, "5", "k", 22], ["path", "M233,162 C220,200 50,200 35,168 M26,180 L34,166 L47,176", "r"]], "h": 230}],
+    ["Net B. The row of 4 goes round the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [333, 19, 232, 178], "marks": [["fill", 349, 33, 50, 50, "y"], ["fill", 499, 133, 50, 50, "y"], ["t", 374, 108, "1", "k", 22], ["t", 424, 108, "2", "k", 22], ["t", 474, 108, "3", "k", 22], ["t", 524, 108, "4", "k", 22]], "h": 230}],
+    ["Net C. The column of 4 goes round the cube. Are the 2 yellow squares on different sides?", {"k": "own", "crop": [674, -6, 182, 228], "marks": [["fill", 690, 58, 50, 50, "y"], ["fill", 790, 58, 50, 50, "y"], ["t", 765, 33, "1", "k", 22], ["t", 765, 83, "2", "k", 22], ["t", 765, 133, "3", "k", 22], ["t", 765, 183, "4", "k", 22]], "h": 230}],
+    ["Net D. How many squares does it have? How many faces does a cube have?", [{"k": "own", "crop": [990, 19, 182, 178], "marks": [], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["So circle the nets with 6 squares where each square covers its own face.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: does Dhiyab's net make a square-based pyramid?",
+  "steps": [
+   "A square has 4 sides. The pyramid needs 1 triangle on each side: 4 triangles.",
+   "Count the triangles in the net: 3.",
+   "One side has no triangle. The shape stays open.",
+   "So circle False."
+  ],
+  "why": "A square-based pyramid has 1 square and 4 triangles.",
+  "say": [
+   "The net has 3 triangles.",
+   "The pyramid needs 4 triangles.",
+   "1 triangle is missing."
+  ],
+  "answer": "False. The net has only 3 triangles. A square-based pyramid needs 4.",
+  "pic": {
+   "fp": "1jilguy",
+   "make": [
+    ["Copy Dhiyab's net on card. Cut it out. Put the yellow square on the table.", {"k": "own", "crop": [-4, -4, 234, 168], "marks": [["fill", 78, 78, 70, 70, "y"]], "h": 300}],
+    ["Fold up the triangles. Do they close all the sides?", {"k": "own", "crop": [-4, -4, 234, 168], "marks": [["fill", 78, 78, 70, 70, "y"], ["path", "M78,78 L148,78 L113,8 Z", "r"], ["path", "M148,78 L148,148 L218,113 Z", "r"], ["path", "M78,78 L78,148 L8,113 Z", "r"]], "h": 300}],
+    ["Hold it next to a real square-based pyramid. Look at the front edge, in red. Is something missing?", [{"k": "own", "crop": [-4, -4, 234, 168], "marks": [["fill", 78, 78, 70, 70, "y"], ["line", 78, 148, 148, 148, "r"]], "h": 200}, {"k": "gk", "p": [["sol", "pyramid", "square-based pyramid"]]}]]
+   ],
+   "see": [
+    ["Look at Dhiyab's net. Dhiyab says it makes a square-based pyramid.", {"k": "own", "marks": []}],
+    ["The base is a square. It has 4 sides. How many triangles does a square-based pyramid need?", [{"k": "own", "crop": [-4, -4, 234, 168], "marks": [["fill", 78, 78, 70, 70, "y"]], "h": 200}, {"k": "gk", "p": [["sol", "pyramid", "square-based pyramid"]]}]],
+    ["It needs 1 triangle for each side: 4 triangles. Count the triangles in the net.", {"k": "own", "crop": [-4, -4, 234, 168], "marks": [["fill", 78, 78, 70, 70, "y"], ["path", "M78,78 L148,78 L113,8 Z", "r"], ["path", "M148,78 L148,148 L218,113 Z", "r"], ["path", "M78,78 L78,148 L8,113 Z", "r"]], "h": 300}],
+    ["The net has 3 triangles. Look at the red side of the square. Is there a triangle on it?", [{"k": "own", "crop": [-4, -4, 234, 168], "marks": [["fill", 78, 78, 70, 70, "y"], ["path", "M148,78 L148,148 L218,113 Z", "r"], ["path", "M78,78 L78,148 L8,113 Z", "r"], ["line", 78, 148, 148, 148, "r"]], "h": 200}, {"k": "gk", "p": [["sol", "pyramid", "square-based pyramid"]]}]],
+    ["So circle True or False. Say why.", [{"k": "own", "crop": [-4, -4, 234, 168], "marks": [["fill", 78, 78, 70, 70, "y"], ["line", 78, 148, 148, 148, "r"]], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: which 3D shape this net makes.",
+  "steps": [
+   "Count the faces: 4 triangles.",
+   "1 triangle is the base. The 3 others fold up and meet at one point.",
+   "A cube has only squares. A triangular prism has only 2 triangles.",
+   "So circle a) triangular-based pyramid."
+  ],
+  "why": "A pyramid has one base and triangles that meet at a point. Here the base is a triangle too.",
+  "say": [
+   "All 4 faces are triangles.",
+   "3 triangles meet at a point.",
+   "It is a triangular-based pyramid."
+  ],
+  "answer": "a) The net makes a triangular-based pyramid.",
+  "pic": {
+   "fp": "1unqjey",
+   "make": [
+    ["Copy the net on card. Cut it out. Put the middle face on the table. It is the base.", {"k": "own", "marks": [["t", 136, 140, "base", "k", 24]]}],
+    ["Fold up the 3 other faces. Do their tips meet?", {"k": "own", "marks": [["t", 136, 140, "base", "k", 24], ["path", "M8,229.7 L136,229.7 L72,118.8 Z", "r"], ["path", "M136,229.7 L264,229.7 L200,118.8 Z", "r"], ["path", "M72,118.8 L200,118.8 L136,8 Z", "r"], ["arrow", 136, 70, 136, 130, "o"], ["arrow", 56, 212, 120, 172, "o"], ["arrow", 216, 212, 152, 172, "o"]]}],
+    ["The tips meet at one point. Hold your shape next to these. Which one is the same?", [{"k": "own", "marks": [["t", 136, 140, "base", "k", 24]], "h": 180}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["line", 2046.6666666666665, 110, 2166.6666666666665, 100, "n"], ["path", "M2046.6666666666665,110 L2116.6666666666665,150 L2096.6666666666665,14 L2046.6666666666665,110", "k"], ["path", "M2116.6666666666665,150 L2166.6666666666665,100 L2096.6666666666665,14", "k"], ["t", 2120.6666666666665, 180, "a) triangular-based", "k", 22], ["t", 2120.6666666666665, 207, "pyramid", "k", 22], ["path", "M2265.0,60 L2345.0,60 L2345.0,140 L2265.0,140 L2265.0,60", "k"], ["path", "M2265.0,60 L2295.0,30 L2375.0,30 L2345.0,60", "k"], ["path", "M2375.0,30 L2375.0,110 L2345.0,140", "k"], ["t", 2320.0, 180, "b) cube", "k", 22], ["path", "M2468.3333333333335,140 L2538.3333333333335,140 L2503.3333333333335,70 L2468.3333333333335,140", "k"], ["path", "M2503.3333333333335,70 L2563.3333333333335,30 L2598.3333333333335,100 L2538.3333333333335,140", "k"], ["t", 2533.3333333333335, 180, "c) triangular", "k", 22], ["t", 2533.3333333333335, 207, "prism", "k", 22]]}]]
+   ],
+   "see": [
+    ["Look at the net. It is a 3D shape opened out flat.", {"k": "own", "marks": []}],
+    ["Look at each face. What shape is it? How many faces are there?", {"k": "own", "marks": [["dot", 136, 85, "r"], ["dot", 136, 152, "r"], ["dot", 72, 196, "r"], ["dot", 200, 196, "r"]]}],
+    ["There are 4 faces, all triangles. The middle one is the base. Fold up the 3 others. Where do the tips meet?", {"k": "own", "marks": [["t", 136, 140, "base", "k", 24], ["path", "M8,229.7 L136,229.7 L72,118.8 Z", "r"], ["path", "M136,229.7 L264,229.7 L200,118.8 Z", "r"], ["path", "M72,118.8 L200,118.8 L136,8 Z", "r"], ["arrow", 136, 70, 136, 130, "o"], ["arrow", 56, 212, 120, 172, "o"], ["arrow", 216, 212, 152, 172, "o"]]}],
+    ["The tips meet at one point. Does a cube have triangles? How many triangles does a triangular prism have?", [{"k": "own", "marks": [["t", 136, 140, "base", "k", 24]], "h": 180}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["line", 2046.6666666666665, 110, 2166.6666666666665, 100, "n"], ["path", "M2046.6666666666665,110 L2116.6666666666665,150 L2096.6666666666665,14 L2046.6666666666665,110", "k"], ["path", "M2116.6666666666665,150 L2166.6666666666665,100 L2096.6666666666665,14", "k"], ["t", 2120.6666666666665, 180, "a) triangular-based", "k", 22], ["t", 2120.6666666666665, 207, "pyramid", "k", 22], ["path", "M2265.0,60 L2345.0,60 L2345.0,140 L2265.0,140 L2265.0,60", "k"], ["path", "M2265.0,60 L2295.0,30 L2375.0,30 L2345.0,60", "k"], ["path", "M2375.0,30 L2375.0,110 L2345.0,140", "k"], ["t", 2320.0, 180, "b) cube", "k", 22], ["path", "M2468.3333333333335,140 L2538.3333333333335,140 L2503.3333333333335,70 L2468.3333333333335,140", "k"], ["path", "M2503.3333333333335,70 L2563.3333333333335,30 L2598.3333333333335,100 L2538.3333333333335,140", "k"], ["t", 2533.3333333333335, 180, "c) triangular", "k", 22], ["t", 2533.3333333333335, 207, "prism", "k", 22]]}]],
+    ["So find the shape with only triangles. Circle it.", [{"k": "own", "marks": [["t", 136, 140, "base", "k", 24]], "h": 180}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["line", 2046.6666666666665, 110, 2166.6666666666665, 100, "n"], ["path", "M2046.6666666666665,110 L2116.6666666666665,150 L2096.6666666666665,14 L2046.6666666666665,110", "k"], ["path", "M2116.6666666666665,150 L2166.6666666666665,100 L2096.6666666666665,14", "k"], ["t", 2120.6666666666665, 180, "a) triangular-based", "k", 22], ["t", 2120.6666666666665, 207, "pyramid", "k", 22], ["path", "M2265.0,60 L2345.0,60 L2345.0,140 L2265.0,140 L2265.0,60", "k"], ["path", "M2265.0,60 L2295.0,30 L2375.0,30 L2345.0,60", "k"], ["path", "M2375.0,30 L2375.0,110 L2345.0,140", "k"], ["t", 2320.0, 180, "b) cube", "k", 22], ["path", "M2468.3333333333335,140 L2538.3333333333335,140 L2503.3333333333335,70 L2468.3333333333335,140", "k"], ["path", "M2503.3333333333335,70 L2563.3333333333335,30 L2598.3333333333335,100 L2538.3333333333335,140", "k"], ["t", 2533.3333333333335, 180, "c) triangular", "k", 22], ["t", 2533.3333333333335, 207, "prism", "k", 22]]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: which 3D shape this net makes.",
+  "steps": [
+   "Count the faces of the net: 6.",
+   "A square-based pyramid has only 5 faces. It is not c).",
+   "A cube has only square faces. These faces are rectangles.",
+   "So circle b) cuboid."
+  ],
+  "why": "All 6 faces of a cube are squares. Cuboid faces can be rectangles.",
+  "say": [
+   "The net has 6 faces.",
+   "The faces are not all squares.",
+   "It makes a cuboid."
+  ],
+  "answer": "b) The net makes a cuboid.",
+  "pic": {
+   "fp": "e9dsdx",
+   "make": [
+    ["Copy the net on squared paper. Cut it out. Touch and count each face.", {"k": "own", "marks": []}],
+    ["Fold up the 4 faces round the big middle face. Then fold the last one over the top.", {"k": "own", "marks": [["fill", 64, 64, 112, 84, "y"], ["arrow", 120, 28, 120, 80, "r"], ["arrow", 120, 184, 120, 132, "r"], ["arrow", 28, 106, 80, 106, "r"], ["arrow", 212, 106, 160, 106, "r"]]}],
+    ["Hold your shape next to these. Are its faces all squares? Which one is it like?", [{"k": "own", "marks": [], "h": 190}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["path", "M2051.6666666666665,60 L2131.6666666666665,60 L2131.6666666666665,140 L2051.6666666666665,140 L2051.6666666666665,60", "k"], ["path", "M2051.6666666666665,60 L2081.6666666666665,30 L2161.6666666666665,30 L2131.6666666666665,60", "k"], ["path", "M2161.6666666666665,30 L2161.6666666666665,110 L2131.6666666666665,140", "k"], ["t", 2106.6666666666665, 180, "a) cube", "k", 22], ["path", "M2245.0,80 L2365.0,80 L2365.0,140 L2245.0,140 L2245.0,80", "k"], ["path", "M2245.0,80 L2275.0,50 L2395.0,50 L2365.0,80", "k"], ["path", "M2395.0,50 L2395.0,110 L2365.0,140", "k"], ["t", 2320.0, 180, "b) cuboid", "k", 22], ["line", 2508.3333333333335, 102, 2598.3333333333335, 112, "n"], ["line", 2508.3333333333335, 102, 2468.3333333333335, 128, "n"], ["line", 2508.3333333333335, 102, 2533.3333333333335, 14, "n"], ["path", "M2468.3333333333335,128 L2558.3333333333335,148 L2533.3333333333335,14 L2468.3333333333335,128", "k"], ["path", "M2558.3333333333335,148 L2598.3333333333335,112 L2533.3333333333335,14", "k"], ["t", 2533.3333333333335, 180, "c) square-based", "k", 22], ["t", 2533.3333333333335, 207, "pyramid", "k", 22]]}]]
+   ],
+   "see": [
+    ["Look at the net. It is a 3D shape opened out flat.", {"k": "own", "marks": []}],
+    ["Point to each dot. Each dot is on one face. Count them.", {"k": "own", "marks": [["dot", 120.0, 36.0, "r"], ["dot", 120.0, 176.0, "r"], ["dot", 36.0, 106.0, "r"], ["dot", 204.0, 106.0, "r"], ["dot", 120.0, 106.0, "r"], ["dot", 288.0, 106.0, "r"]]}],
+    ["There are 6 faces. Look at the face with the red line. Are its 4 sides all the same length?", {"k": "own", "marks": [["path", "M64,64 H176 V148 H64 Z", "r"]]}],
+    ["No, 2 sides are longer. It is a rectangle, not a square. Now color the faces that are the same size.", {"k": "own", "marks": [["fill", 64, 8, 112, 56, "y"], ["fill", 64, 148, 112, 56, "y"], ["fill", 8, 64, 56, 84, "g"], ["fill", 176, 64, 56, 84, "g"], ["fill", 64, 64, 112, 84, "p"], ["fill", 232, 64, 112, 84, "p"]]}],
+    ["The same color faces are opposite each other in the 3D shape. Which shape has faces like these?", [{"k": "own", "marks": [["fill", 64, 8, 112, 56, "y"], ["fill", 64, 148, 112, 56, "y"], ["fill", 8, 64, 56, 84, "g"], ["fill", 176, 64, 56, 84, "g"], ["fill", 64, 64, 112, 84, "p"], ["fill", 232, 64, 112, 84, "p"]], "h": 190}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["path", "M2051.6666666666665,60 L2131.6666666666665,60 L2131.6666666666665,140 L2051.6666666666665,140 L2051.6666666666665,60", "k"], ["path", "M2051.6666666666665,60 L2081.6666666666665,30 L2161.6666666666665,30 L2131.6666666666665,60", "k"], ["path", "M2161.6666666666665,30 L2161.6666666666665,110 L2131.6666666666665,140", "k"], ["t", 2106.6666666666665, 180, "a) cube", "k", 22], ["path", "M2245.0,80 L2365.0,80 L2365.0,140 L2245.0,140 L2245.0,80", "k"], ["path", "M2245.0,80 L2275.0,50 L2395.0,50 L2365.0,80", "k"], ["path", "M2395.0,50 L2395.0,110 L2365.0,140", "k"], ["t", 2320.0, 180, "b) cuboid", "k", 22], ["line", 2508.3333333333335, 102, 2598.3333333333335, 112, "n"], ["line", 2508.3333333333335, 102, 2468.3333333333335, 128, "n"], ["line", 2508.3333333333335, 102, 2533.3333333333335, 14, "n"], ["path", "M2468.3333333333335,128 L2558.3333333333335,148 L2533.3333333333335,14 L2468.3333333333335,128", "k"], ["path", "M2558.3333333333335,148 L2598.3333333333335,112 L2533.3333333333335,14", "k"], ["t", 2533.3333333333335, 180, "c) square-based", "k", 22], ["t", 2533.3333333333335, 207, "pyramid", "k", 22]]}]],
+    ["So think: are the faces all squares? Are there triangles? Circle the shape.", [{"k": "own", "marks": [["fill", 64, 8, 112, 56, "y"], ["fill", 64, 148, 112, 56, "y"], ["fill", 8, 64, 56, 84, "g"], ["fill", 176, 64, 56, 84, "g"], ["fill", 64, 64, 112, 84, "p"], ["fill", 232, 64, 112, 84, "p"]], "h": 190}, {"k": "own", "crop": [2000, 0, 640, 224], "marks": [["path", "M2051.6666666666665,60 L2131.6666666666665,60 L2131.6666666666665,140 L2051.6666666666665,140 L2051.6666666666665,60", "k"], ["path", "M2051.6666666666665,60 L2081.6666666666665,30 L2161.6666666666665,30 L2131.6666666666665,60", "k"], ["path", "M2161.6666666666665,30 L2161.6666666666665,110 L2131.6666666666665,140", "k"], ["t", 2106.6666666666665, 180, "a) cube", "k", 22], ["path", "M2245.0,80 L2365.0,80 L2365.0,140 L2245.0,140 L2245.0,80", "k"], ["path", "M2245.0,80 L2275.0,50 L2395.0,50 L2365.0,80", "k"], ["path", "M2395.0,50 L2395.0,110 L2365.0,140", "k"], ["t", 2320.0, 180, "b) cuboid", "k", 22], ["line", 2508.3333333333335, 102, 2598.3333333333335, 112, "n"], ["line", 2508.3333333333335, 102, 2468.3333333333335, 128, "n"], ["line", 2508.3333333333335, 102, 2533.3333333333335, 14, "n"], ["path", "M2468.3333333333335,128 L2558.3333333333335,148 L2533.3333333333335,14 L2468.3333333333335,128", "k"], ["path", "M2558.3333333333335,148 L2598.3333333333335,112 L2533.3333333333335,14", "k"], ["t", 2533.3333333333335, 180, "c) square-based", "k", 22], ["t", 2533.3333333333335, 207, "pyramid", "k", 22]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the shape with 1 square and 4 triangles.",
+  "steps": [
+   "A has 6 squares and no triangles. No.",
+   "C has 2 triangles and 3 rectangles. No.",
+   "B has 1 square base and 4 triangles that meet at a point. Yes.",
+   "So circle B. It is a square-based pyramid."
+  ],
+  "why": "Each side of the square base has 1 triangle, so there are 4 triangles.",
+  "say": [
+   "1 square is the base.",
+   "4 triangles meet at a point.",
+   "B is a square-based pyramid."
+  ],
+  "answer": "B, the square-based pyramid.",
+  "pic": {
+   "fp": "303foq",
+   "make": [
+    ["Cut out 1 square and 4 triangles.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}]}],
+    ["Put the square on the table. Tape 1 triangle to each side.", {"k": "own", "crop": [2000, 0, 640, 316], "marks": [["fill", 2270.0, 108, 100, 100, "y"], ["path", "M2270.0,108 L2370.0,108 L2320.0,13.0 Z", "g"], ["path", "M2370.0,108 L2370.0,208 L2465.0,158.0 Z", "g"], ["path", "M2270.0,208 L2370.0,208 L2320.0,303.0 Z", "g"], ["path", "M2270.0,108 L2270.0,208 L2175.0,158.0 Z", "g"], ["path", "M2270.0,108 H2370.0 V208 H2270.0 Z", "k"]]}],
+    ["Fold the triangles up until they meet. Which shape is the same: A, B or C?", [{"k": "own", "crop": [2000, 0, 640, 208], "marks": [["fill", 2288.0, 72, 64, 64, "y"], ["path", "M2288.0,72 L2352.0,72 L2320.0,11.200000000000003 Z", "g"], ["path", "M2352.0,72 L2352.0,136 L2412.8,104.0 Z", "g"], ["path", "M2288.0,136 L2352.0,136 L2320.0,196.8 Z", "g"], ["path", "M2288.0,72 L2288.0,136 L2227.2,104.0 Z", "g"], ["path", "M2288.0,72 H2352.0 V136 H2288.0 Z", "k"]]}, {"k": "own", "marks": [], "h": 180}]]
+   ],
+   "see": [
+    ["Look at the 3 shapes: A, B and C.", {"k": "own", "marks": []}],
+    ["We need these faces: 1 square and 4 triangles.", [{"k": "own", "marks": [], "h": 170}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}]}]],
+    ["Look at A. What shape are its faces?", [{"k": "own", "marks": [["path", "M4,4 H140 V150 H4 Z", "y"]], "h": 170}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}]}]],
+    ["A has only squares, no triangles. Look at C. How many triangles does it have?", [{"k": "own", "marks": [["path", "M384,4 H524 V150 H384 Z", "y"]], "h": 170}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}]}]],
+    ["C has only 2 triangles, one at each end. Look at B. What shape is the base? What are the other faces?", [{"k": "own", "marks": [["path", "M190,4 H332 V150 H190 Z", "y"], ["path", "M393,108.9 L451.6,133.5 L422.3,66.6 Z", "r"], ["path", "M454.4,72.3 L513,96.9 L483.7,30 Z", "r"]], "h": 170}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}]}]],
+    ["So circle the shape that uses all 5 faces.", [{"k": "own", "marks": [], "h": 170}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.9]], "c": "g"}]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: the 3D shape with 4 rectangles and 2 squares.",
+  "steps": [
+   "Count the faces: 4 + 2 = 6 faces.",
+   "A cube has 6 squares. A triangular prism has triangles. Neither fits.",
+   "So circle cuboid. 4 rectangles and 2 squares fold into a cuboid."
+  ],
+  "why": "A cuboid has 6 faces. They can be 4 rectangles and 2 squares.",
+  "say": [
+   "6 faces.",
+   "Not all squares, no triangles.",
+   "A cuboid."
+  ],
+  "answer": "b) cuboid",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "eq", "rows": ["4 + 2 = 6 faces"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "cards", "items": ["cube", "cuboid", "triangular prism"], "dim": [0, 2]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "cards", "items": ["cube", "cuboid", "triangular prism"], "now": [1]}]]
+ }
+}

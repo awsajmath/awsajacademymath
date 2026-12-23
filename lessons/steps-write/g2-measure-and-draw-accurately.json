@@ -1,0 +1,415 @@
+{
+ "warm-2": {
+  "goal": "We find: 100 − 30 = ?",
+  "steps": [
+   "100 is 10 tens. 30 is 3 tens.",
+   "Think 10 − 3 = 7.",
+   "7 tens is 70.",
+   "So 100 − 30 = 70."
+  ],
+  "why": "10 − 3 = 7, so 10 tens − 3 tens = 7 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "30 is 3 tens.",
+   "10 − 3 = 7.",
+   "100 − 30 = 70."
+  ],
+  "answer": "100 − 30 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "warm-0": {
+  "goal": "We find: 10 × 6 = ?",
+  "steps": [
+   "Turn it: 10 × 6 = 6 × 10.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 10 × 6 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "10 × 6 = 60."
+  ],
+  "answer": "10 × 6 = 60."
+ },
+ "exit-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "One end of the line is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 7 jumps. The line is 7 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 7 cm long."
+  ],
+  "answer": "The line is 7 cm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 12, 72, 28, 32], ["dot", 26, 22, "r"]], "crop": [0, -34, 470, 142]}, {"k": "own", "marks": [["path", "M26,18 Q49,-12 72,18", "o"], ["path", "M72,18 Q95,-12 118,18", "o"], ["path", "M118,18 Q141,-12 164,18", "o"], ["path", "M164,18 Q187,-12 210,18", "o"], ["path", "M210,18 Q233,-12 256,18", "o"], ["path", "M256,18 Q279,-12 302,18", "o"], ["path", "M302,18 Q325,-12 348,18", "o"]], "crop": [0, -34, 470, 142]}, {"k": "own", "marks": [["path", "M26,18 Q49,-12 72,18", "o"], ["path", "M72,18 Q95,-12 118,18", "o"], ["path", "M118,18 Q141,-12 164,18", "o"], ["path", "M164,18 Q187,-12 210,18", "o"], ["path", "M210,18 Q233,-12 256,18", "o"], ["path", "M256,18 Q279,-12 302,18", "o"], ["path", "M302,18 Q325,-12 348,18", "o"], ["t", 49.0, -12, "1", "k", 27], ["t", 95.0, -12, "2", "k", 27], ["t", 141.0, -12, "3", "k", 27], ["t", 187.0, -12, "4", "k", 27], ["t", 233.0, -12, "5", "k", 27], ["t", 279.0, -12, "6", "k", 27], ["t", 325.0, -12, "?", "k", 27]], "crop": [0, -34, 470, 142]}, [{"k": "own", "marks": [["path", "M26,18 Q49,-12 72,18", "o"], ["path", "M72,18 Q95,-12 118,18", "o"], ["path", "M118,18 Q141,-12 164,18", "o"], ["path", "M164,18 Q187,-12 210,18", "o"], ["path", "M210,18 Q233,-12 256,18", "o"], ["path", "M256,18 Q279,-12 302,18", "o"], ["path", "M302,18 Q325,-12 348,18", "o"], ["t", 49.0, -12, "1", "b", 27], ["t", 95.0, -12, "2", "b", 27], ["t", 141.0, -12, "3", "b", 27], ["t", 187.0, -12, "4", "b", 27], ["t", 233.0, -12, "5", "b", 27], ["t", 279.0, -12, "6", "b", 27], ["t", 325.0, -12, "7", "b", 27]], "crop": [0, -34, 470, 142]}, {"k": "gk", "p": [["t", "7 jumps of 1 cm = 7 cm", "b", 30]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "One end of the line is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 8 jumps. The line is 8 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 8 cm long."
+  ],
+  "answer": "The line is 8 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "One end of the line is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 9 jumps. The line is 9 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 9 cm long."
+  ],
+  "answer": "The line is 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "One end of the line is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 3 jumps. The line is 3 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 3 cm long."
+  ],
+  "answer": "The line is 3 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line does not start at 0. It starts at 3.",
+   "Jump 1 cm at a time from 3 to the other end. Count the jumps.",
+   "Check: read the number at the other end. Take 3 away.",
+   "So there are 4 jumps. 7 − 3 = 4. The line is 4 cm long."
+  ],
+  "why": "The length is the jumps from the start to the end, not the number at the end.",
+  "say": [
+   "Start at 3, not 0.",
+   "Count the jumps to the end.",
+   "It is 4 cm long."
+  ],
+  "answer": "The line is 4 cm long (from 3 to 7).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 5 jumps. The line is 5 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 5 cm long."
+  ],
+  "answer": "The line is 5 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how long the line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The line starts at 0. The last cm mark is 4 cm.",
+   "4 cm = 40 mm.",
+   "Count the small marks after 4 cm, 1 mm each.",
+   "So 40 + 5 = 45. The line is 45 mm long."
+  ],
+  "why": "1 cm is 10 mm. We add the small marks after the last cm.",
+  "say": [
+   "4 cm is 40 mm.",
+   "Count on the small marks.",
+   "It is 45 mm long."
+  ],
+  "answer": "The line is 45 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how long the line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The line starts at 0. The last cm mark is 6 cm.",
+   "6 cm = 60 mm.",
+   "Count the small marks after 6 cm, 1 mm each.",
+   "So 60 + 3 = 63. The line is 63 mm long."
+  ],
+  "why": "1 cm is 10 mm. We add the small marks after the last cm.",
+  "say": [
+   "6 cm is 60 mm.",
+   "Count on the small marks.",
+   "It is 63 mm long."
+  ],
+  "answer": "The line is 63 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how long the line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The line starts at 0. The last cm mark is 5 cm.",
+   "5 cm = 50 mm.",
+   "Count the small marks after 5 cm, 1 mm each.",
+   "So 50 + 6 = 56. The line is 56 mm long."
+  ],
+  "why": "1 cm is 10 mm. We add the small marks after the last cm.",
+  "say": [
+   "5 cm is 50 mm.",
+   "Count on the small marks.",
+   "It is 56 mm long."
+  ],
+  "answer": "The line is 56 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 15 minutes after 2:30.",
+  "steps": [
+   "Start at 2:30.",
+   "Count on 15 minutes in 5s.",
+   "The minute hand goes from the 6 to the 9.",
+   "So 15 minutes after 2:30 is 2:45."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 2:45."
+  ],
+  "answer": "15 minutes after 2:30 is 2:45."
+ },
+ "pre-2": {
+  "goal": "We find: 40 + 6 = ?",
+  "steps": [
+   "40 is 4 tens. 6 is 6 ones.",
+   "Put the tens and the ones together.",
+   "So 40 + 6 = 46."
+  ],
+  "why": "40 fills the tens. 6 fills the ones.",
+  "say": [
+   "40 is 4 tens.",
+   "40 + 6 = 46."
+  ],
+  "answer": "40 + 6 = 46."
+ },
+ "exit-1": {
+  "goal": "We find: how to draw a line 5 cm long.",
+  "steps": [
+   "Draw a dot. Put 0 on the dot.",
+   "Count 5 cm along the ruler. Draw a dot at 5.",
+   "Hold the ruler still and join the dots.",
+   "So the line goes from 0 to 5. It is 5 cm long."
+  ],
+  "why": "We start at 0, and the end number is the length.",
+  "say": [
+   "Start at 0.",
+   "Stop at 5.",
+   "The line is 5 cm long."
+  ],
+  "answer": "The line is 5 cm long, from 0 to 5.",
+  "keep": [0, 1, {"k": "gk", "p": [["ruler", 10, {"o": [0, 5, ""], "u": "cm"}]]}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 5, "5 cm"], "u": "cm"}]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: how to draw a line 6 cm long.",
+  "steps": [
+   "Draw a dot. Put 0 on the dot.",
+   "Count 6 cm along the ruler. Draw a dot at 6.",
+   "Hold the ruler still and join the dots.",
+   "So the line goes from 0 to 6. It is 6 cm long."
+  ],
+  "why": "We start at 0, and the end number is the length.",
+  "say": [
+   "Start at 0.",
+   "Stop at 6.",
+   "The line is 6 cm long."
+  ],
+  "answer": "The line is 6 cm long, from 0 to 6.",
+  "keep": [0, 1, {"k": "gk", "p": [["ruler", 10, {"o": [0, 6, ""], "u": "cm"}]]}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 6, "6 cm"], "u": "cm"}]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: how to draw a line 7 cm long.",
+  "steps": [
+   "Draw a dot. Put 0 on the dot.",
+   "Count 7 cm along the ruler. Draw a dot at 7.",
+   "Hold the ruler still and join the dots.",
+   "So the line goes from 0 to 7. It is 7 cm long."
+  ],
+  "why": "We start at 0, and the end number is the length.",
+  "say": [
+   "Start at 0.",
+   "Stop at 7.",
+   "The line is 7 cm long."
+  ],
+  "answer": "The line is 7 cm long, from 0 to 7.",
+  "keep": [0, 1, {"k": "gk", "p": [["ruler", 10, {"o": [0, 7, ""], "u": "cm"}]]}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 7, "7 cm"], "u": "cm"}]]}]
+ },
+ "wedo-3": {
+  "goal": "We find: how to draw a line 40 mm long.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s: 10, 20, 30, 40. That is 4 tens.",
+   "40 mm = 4 cm.",
+   "Draw a dot at 0 and a dot at 4.",
+   "So join the dots from 0 to 4: 40 mm = 4 cm."
+  ],
+  "why": "Each cm on the ruler is 10 mm.",
+  "say": [
+   "10 mm is 1 cm.",
+   "40 mm is 4 cm.",
+   "Draw from 0 to 4."
+  ],
+  "answer": "The line is 4 cm long, and 4 cm = 40 mm.",
+  "keep": [{"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "10 mm"], "u": "cm", "mm": 1}]]}, 0, {"k": "gk", "p": [["bar", [["", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]]], {"top": "40 mm", "under": "4 cm"}]]}, 3, {"k": "gk", "p": [["ruler", 10, {"o": [0, 4, "40 mm"], "u": "cm", "mm": 1}]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: how to draw a line 80 mm long.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60, 70, 80. That is 8 tens.",
+   "80 mm = 8 cm.",
+   "Draw a dot at 0 and a dot at 8.",
+   "So join the dots from 0 to 8: 80 mm = 8 cm."
+  ],
+  "why": "Each cm on the ruler is 10 mm.",
+  "say": [
+   "10 mm is 1 cm.",
+   "80 mm is 8 cm.",
+   "Draw from 0 to 8."
+  ],
+  "answer": "The line is 8 cm long, and 8 cm = 80 mm.",
+  "keep": [{"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "10 mm"], "u": "cm", "mm": 1}]]}, 0, {"k": "gk", "p": [["bar", [["", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]]], {"top": "80 mm", "under": "8 cm"}]]}, 3, {"k": "gk", "p": [["ruler", 10, {"o": [0, 8, "80 mm"], "u": "cm", "mm": 1}]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: how to draw a rectangle 6 cm long and 3 cm wide.",
+  "steps": [
+   "Draw a 6 cm line.",
+   "Go up 3 cm from each end. Keep the corners square.",
+   "Join the top. It is 6 cm too.",
+   "So the rectangle has sides 6 cm, 3 cm, 6 cm and 3 cm."
+  ],
+  "why": "Opposite sides of a rectangle are the same length.",
+  "say": [
+   "2 long sides: 6 cm.",
+   "2 short sides: 3 cm.",
+   "4 square corners."
+  ],
+  "answer": "The rectangle is 6 cm long and 3 cm wide."
+ },
+ "youdo-7": {
+  "goal": "We find: which line is longer, and how much longer.",
+  "steps": [
+   "1 cm = 10 mm, and 4 cm = 40 mm.",
+   "Line A is 40 mm. Line B is 30 mm.",
+   "40 is more than 30. The ? is the extra part: 40 − 30.",
+   "So 40 − 30 = 10: line A is 10 mm longer."
+  ],
+  "why": "We can compare only when both lengths use the same unit.",
+  "say": [
+   "4 cm is 40 mm.",
+   "40 − 30 = 10.",
+   "Line A is 10 mm longer."
+  ],
+  "answer": "Line A is longer by 10 mm (1 cm).",
+  "keep": [{"k": "gk", "p": [["bar", [["A", [[10, "10 mm", "r"], [10, "10 mm", "r"], [10, "10 mm", "r"], [10, "10 mm", "r"]]]], {"top": "4 cm", "under": "40 mm"}]]}, {"k": "gk", "p": [["bar", [["A", [[40, "40 mm", "r"]]], ["B", [[30, "30 mm", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["A", [[40, "40 mm", "r"]]], ["B", [[30, "30 mm", "b"], [10, "?", "e"]]]]], ["eq", "40 − 30 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["A", [[40, "40 mm", "r"]]], ["B", [[30, "30 mm", "b"], [10, "10", "e"]]]]], ["eq", "40 − 30 = [10]", 34]]}]
+ },
+ "warm-1": {
+  "goal": "We find: how many the 4 circles show.",
+  "steps": [
+   "Each circle is 2.",
+   "There are 4 circles. Count in 2s: 2, 4, 6, ...",
+   "So 4 × 2 = 8. The 4 circles show 8."
+  ],
+  "why": "One circle does not mean 1 here. The key says it means 2.",
+  "say": [
+   "1 circle is 2.",
+   "2, 4, 6, 8.",
+   "4 circles are 8."
+  ],
+  "answer": "4 circles = 8.",
+  "pic": {
+   "fp": "1pxzkmk",
+   "see": [
+    ["Look at the picture graph. Count the circles.", [{"k": "own"}, {"k": "eq", "rows": ["? circles"]}]],
+    ["There are 4 circles.", [{"k": "own"}, {"k": "eq", "rows": ["4 circles"]}]],
+    ["1 circle = 2. Write 2 in each circle.", {"k": "own", "marks": [["t", 40, 40, "2", "n", 30], ["t", 112, 40, "2", "n", 30], ["t", 184, 40, "2", "n", 30], ["t", 256, 40, "2", "n", 30]]}],
+    ["So count in 2s, one circle at a time. Write the last number.", {"k": "own", "marks": [["t", 40, 40, "2", "n", 30], ["t", 112, 40, "4", "n", 30], ["t", 184, 40, "?", "r", 30], ["t", 256, 40, "?", "r", 30]]}]
+   ]
+  },
+  "fill": ["6", "8"]
+ },
+ "wedo-0": {
+  "goal": "We decide: is the line 8 cm long?",
+  "steps": [
+   "The line starts at 2. It ends at 8.",
+   "Badr read only the end number.",
+   "Count the spaces from 2 to 8.",
+   "So 8 − 2 = 6. Circle No. The line is 6 cm long."
+  ],
+  "why": "The length is the number of spaces from the start to the end. The end number is right only when the start is 0.",
+  "say": [
+   "The start is 2, not 0.",
+   "Count the spaces.",
+   "The line is 6 cm long."
+  ],
+  "answer": "No. The line starts at 2, not 0. It is 6 cm long.",
+  "pic": {
+   "fp": "1dyq80a",
+   "make": [
+    ["Cut a paper strip as long as the line. Lay it over the ruler, from 2 to 8.", {"k": "own", "marks": [["fill", 118, 28, 276, 18, "o"]]}],
+    ["Put a finger on 2. Jump 1 cm at a time to 8. Count the jumps, not the numbers.", {"k": "own", "marks": [["fill", 118, 28, 276, 18, "o"], ["path", "M118,22 Q141.0,-6 164,22", "r"], ["t", 141.0, -6.0, "1", "r", 20], ["path", "M164,22 Q187.0,-6 210,22", "r"], ["t", 187.0, -6.0, "2", "r", 20], ["t", 233, 2, "?", "r", 24]], "crop": [0, -40, 512, 150]}],
+    ["Check: slide the strip so it starts at 0. Which number is at the end now?", {"k": "own", "marks": [["fill", 118, 28, 276, 18, "o"], ["arrow", 118, 0, 30, 0, "r"], ["t", 74, -20, "slide", "r", 20]], "crop": [0, -40, 512, 150]}]
+   ],
+   "see": [
+    ["Look at the line. Find where it starts and where it ends.", {"k": "own", "marks": [["ring", 104, 72, 28, 32], ["ring", 380, 72, 28, 32]]}],
+    ["The start is 2, not 0. The number at the end does not tell the length.", {"k": "own", "marks": [["ring", 104, 72, 28, 32], ["dot", 118, 22, "r"]]}],
+    ["Jump 1 cm at a time from 2. Count the jumps.", {"k": "own", "marks": [["path", "M118,22 Q141.0,-6 164,22", "r"], ["t", 141.0, -6.0, "1", "r", 20], ["path", "M164,22 Q187.0,-6 210,22", "r"], ["t", 187.0, -6.0, "2", "r", 20], ["t", 233, 2, "?", "r", 24]], "crop": [0, -40, 512, 150]}],
+    ["So keep jumping to 8. Write how many jumps. Circle Yes or No.", [{"k": "own", "marks": [["path", "M118,22 Q141.0,-6 164,22", "r"], ["t", 141.0, -6.0, "1", "r", 20], ["path", "M164,22 Q187.0,-6 210,22", "r"], ["t", 187.0, -6.0, "2", "r", 20], ["t", 233, 2, "?", "r", 24]], "crop": [0, -40, 512, 150]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 104, 72, 28, 32], ["ring", 380, 72, 28, 32]]},
+    {"k": "own", "marks": [["ring", 104, 72, 28, 32], ["dot", 118, 22, "r"]]},
+    {"k": "own", "marks": [["path", "M118,22 Q141.0,-6 164,22", "r"], ["t", 141.0, -6.0, "1", "r", 20], ["path", "M164,22 Q187.0,-6 210,22", "r"], ["t", 187.0, -6.0, "2", "r", 20], ["t", 233, 2, "?", "r", 24]], "crop": [0, -40, 512, 150]},
+    [{"k": "own", "marks": [["path", "M118,22 Q141,-6 164,22", "r"], ["t", 141.0, -6, "1", "r", 20], ["path", "M164,22 Q187,-6 210,22", "r"], ["t", 187.0, -6, "2", "r", 20], ["path", "M210,22 Q233,-6 256,22", "r"], ["t", 233.0, -6, "3", "r", 20], ["path", "M256,22 Q279,-6 302,22", "r"], ["t", 279.0, -6, "4", "r", 20], ["path", "M302,22 Q325,-6 348,22", "r"], ["t", 325.0, -6, "5", "r", 20], ["path", "M348,22 Q371,-6 394,22", "r"], ["t", 371.0, -6, "6", "b", 20]], "crop": [0, -40, 512, 150]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
+ }
+}

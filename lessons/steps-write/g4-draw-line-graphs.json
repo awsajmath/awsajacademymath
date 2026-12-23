@@ -1,0 +1,666 @@
+{
+ "warm-1": {
+  "goal": "We find: 3 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "km to m is big to small, so multiply.",
+   "So 3 km = 3 × 1,000 = 3,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Big to small: multiply.",
+   "3 km = 3,000 m."
+  ],
+  "answer": "3 km = 3,000 m."
+ },
+ "warm-3": {
+  "goal": "We find: 734 rounded to the nearest 10.",
+  "steps": [
+   "734 is between 730 and 740.",
+   "Mark halfway: 735.",
+   "734 is before halfway.",
+   "734 is nearer 730 than 740.",
+   "So 734 rounds to 730."
+  ],
+  "why": "734 is before halfway, 735, so it is nearer 730.",
+  "say": [
+   "734 is between 730 and 740.",
+   "It is before halfway.",
+   "734 rounds to 730."
+  ],
+  "answer": "734 rounds to 730."
+ },
+ "warm-0": {
+  "goal": "We find: 31 + 79 = .",
+  "steps": [
+   "Write 31 over 79, ones under ones.",
+   "Ones: 1 + 9 = 10. Exchange 10 ones for 1 ten. 0 ones left.",
+   "Tens: 3 + 7 + the exchanged 1 = 11.",
+   "Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: just the exchanged 1. That is 1 hundred.",
+   "So 31 + 79 = 110."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "31 + 79 = 110."
+  ],
+  "answer": "31 + 79 = 110."
+ },
+ "pre-1": {
+  "goal": "We find: where to plot (3, 4).",
+  "steps": [
+   "Start at 0. Go 3 across on the x-axis.",
+   "From there, go 4 up.",
+   "So mark the point at 3 across, 4 up."
+  ],
+  "why": "The first number tells how far across; the second tells how far up.",
+  "say": [
+   "Across first, then up.",
+   "3 across, 4 up."
+  ],
+  "answer": "3 across, 4 up."
+ },
+ "ido-1": {
+  "goal": "We decide: the best scale for 20, 45, 60 and 90.",
+  "steps": [
+   "The biggest number is 90.",
+   "1s: 90 jumps. That is too many.",
+   "100s: 1 jump goes past 90. That is too big.",
+   "10s: 90 ÷ 10 = 9 jumps. All the data fits.",
+   "So circle b) 10s."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 90.",
+   "Try each scale.",
+   "10s fit."
+  ],
+  "answer": "The best scale is b) 10s.",
+  "pic": {
+   "fp": "1u7x8ok",
+   "make": [
+    ["Put the data cards in order. Find the biggest number.", {"k": "cards", "items": ["20", "45", "60", "90"], "now": [3]}],
+    ["Take a paper strip. Mark it in 100s. The first jump goes past all the data.", {"k": "line", "lo": 0, "hi": 100, "step": 100, "pts": [[20, ""], [45, ""], [60, ""], [90, ""]], "lab": [0, 100]}],
+    ["Mark a new strip in 10s. Put counters on 20, 45, 60 and 90.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[20, ""], [45, ""], [60, ""], [90, ""]], "lab": 10}],
+    ["Mark a strip in 1s. Is it quick to make? Can you read it from far away?", {"k": "line", "lo": 0, "hi": 100, "step": 1, "pts": [[20, ""], [45, ""], [60, ""], [90, ""]], "lab": "ends"}]
+   ],
+   "see": [
+    ["Look at the data. The biggest number is 90. The scale must reach 90.", {"k": "cards", "items": ["20", "45", "60", "90"], "now": [3]}],
+    ["Try 100s. There are only 2 lines, 0 and 100. Can you read 45 and 60?", {"k": "chart", "as": "line", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [20, 45, 60, 90], "max": 100, "step": 100}],
+    ["Try 10s. The lines are 0, 10, 20 and on. Can you read 45 and 60 now?", {"k": "chart", "as": "line", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [20, 45, 60, 90], "max": 100, "step": 10}],
+    ["Try 1s. You need 90 jumps to reach 90. Are the marks easy to count?", {"k": "line", "lo": 0, "hi": 90, "step": 1, "lab": "ends"}],
+    ["So circle the scale that reaches 90 and is easy to read.", [{"k": "cards", "items": ["20", "45", "60", "90"]}, {"k": "cards", "items": ["a) 1s", "b) 10s", "c) 100s"]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the next 2 numbers in 5s.",
+  "steps": [
+   "Each jump is 5.",
+   "Add 5 to 15. Then add 5 again.",
+   "So 15 + 5 = 20 and 20 + 5 = 25. Write 20, 25."
+  ],
+  "why": "A scale goes up in equal jumps. Here each jump is 5.",
+  "say": [
+   "Count in 5s.",
+   "Every jump is the same."
+  ],
+  "answer": "The next numbers are 20 and 25.",
+  "pic": {
+   "fp": "1ieeup4",
+   "see": [
+    ["Draw the numbers on a line: 0, 5, 10, 15. What is each jump?", {"k": "line", "lo": 0, "hi": 30, "step": 5, "ask": [], "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"]], "lab": [0, 5, 10, 15, 30]}],
+    ["Each jump is 5. Jump 5 more, two times.", {"k": "line", "lo": 0, "hi": 30, "step": 5, "ask": [20, 25], "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"], [20, 25, "+ 5"]], "lab": [0, 5, 10, 15, 30]}],
+    ["So add 5, and add 5 again. Write the 2 numbers.", [{"k": "line", "lo": 0, "hi": 30, "step": 5, "ask": [20, 25], "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"], [20, 25, "+ 5"]], "lab": [0, 5, 10, 15, 30]}, {"k": "eq", "rows": ["15 + 5 = ?", "? + 5 = ?"]}]]
+   ]
+  },
+  "fill": ["20", "25", "20", "20", "25"]
+ },
+ "warm-2": {
+  "goal": "We find: 180° − 125°.",
+  "steps": [
+   "Count on from 125: 125 + 5 = 130.",
+   "Then 130 + 50 = 180.",
+   "So 5 + 50 = 55. 180° − 125° = 55°."
+  ],
+  "why": "Count on to find the difference between 125 and 180.",
+  "say": [
+   "Count on from 125.",
+   "5, then 50."
+  ],
+  "answer": "180° − 125° = 55°.",
+  "pic": {
+   "fp": "hsj2ak",
+   "see": [
+    ["180° is a straight line. 125° is one part. The other part is missing.", {"k": "angle", "parts": [[125, "125°", "o"], [55, "?", "g"]], "turn": 180}],
+    ["Count on from 125 to 180. Jump 5 to 130. Then jump 50 to 180.", {"k": "open", "stops": ["125", "130", "180"], "at": [0, 5, 55], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 50"]]}],
+    ["So add the 2 jumps. Write the missing angle.", [{"k": "open", "stops": ["125", "130", "180"], "at": [0, 5, 55], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 50"]]}, {"k": "eq", "rows": ["5 + 50 = ?°"]}]]
+   ]
+  },
+  "fill": ["55"]
+ },
+ "wedo-1": {
+  "goal": "We decide: the best scale for 15, 35, 50 and 75.",
+  "steps": [
+   "The biggest number is 75.",
+   "1s: 75 jumps. That is too many.",
+   "100s and 1,000s: the first jump goes past 75. They are too big.",
+   "10s: 8 jumps reach 80. All the data fits.",
+   "So circle b) 10s."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 75.",
+   "1s are too many.",
+   "100s are too big."
+  ],
+  "answer": "The best scale is b) 10s.",
+  "pic": {
+   "fp": "1c5id1n",
+   "make": [
+    ["Take a paper strip. Mark it in 10s from 0 to 80.", {"k": "line", "lo": 0, "hi": 80, "step": 10, "lab": 10}],
+    ["Put a counter on 15, 35, 50 and 75. They all fit.", {"k": "line", "lo": 0, "hi": 80, "step": 10, "pts": [[15, ""], [35, ""], [50, ""], [75, ""]], "lab": 10}],
+    ["Make a strip in 1s. Count the marks to 75. How long does it take?", {"k": "line", "lo": 0, "hi": 80, "step": 1, "pts": [[15, ""], [35, ""], [50, ""], [75, ""]], "lab": "ends"}],
+    ["Make a strip in 100s. All the counters are inside 1 jump.", {"k": "line", "lo": 0, "hi": 100, "step": 100, "pts": [[15, ""], [35, ""], [50, ""], [75, ""]], "lab": [0, 100]}]
+   ],
+   "see": [
+    ["Find the biggest number: 75. The scale must reach it.", {"k": "cards", "items": ["15", "35", "50", "75"], "now": [3]}],
+    ["Try 1,000s. All the points sit near 0. Can you read them?", {"k": "chart", "as": "line", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [15, 35, 50, 75], "max": 1000, "step": 1000}],
+    ["Try 100s. There are only 2 lines. Can you read 35 and 50?", {"k": "chart", "as": "line", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [15, 35, 50, 75], "max": 100, "step": 100}],
+    ["Try 10s. Count up: 10, 20, 30 ... 80. Can you read the points now?", {"k": "chart", "as": "line", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [15, 35, 50, 75], "max": 80, "step": 10}],
+    ["So circle the scale that is easy to read. Remember: 1s need 75 jumps.", [{"k": "cards", "items": ["15", "35", "50", "75"]}, {"k": "cards", "items": ["a) 1s", "b) 10s", "c) 100s", "d) 1,000s"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "Time goes across, on the horizontal axis. False.",
+   "A scale can go up in 2s, 5s, 10s or 100s. False.",
+   "We join the points with straight lines. We use a ruler. True.",
+   "So circle False, False, True."
+  ],
+  "why": "Time goes across. The scale goes up in equal jumps of any size.",
+  "say": [
+   "Time goes across.",
+   "Jumps can be any size.",
+   "Join with a ruler."
+  ],
+  "answer": "False, False, True.",
+  "pic": {
+   "fp": "gaohtp",
+   "make": [
+    ["Trace the 2 axes with a finger. Horizontal goes across. Vertical goes up.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "arrows": [[0, 0, 6, 0, "horizontal"], [0, 0, 0, 4, "vertical"]]}],
+    ["Lay number cards for a scale: 0, 10, 20, 30. The jumps are equal. Are they 1s?", {"k": "line", "lo": 0, "hi": 30, "step": 10, "jumps": [[0, 10, "+ 10"], [10, 20, "+ 10"], [20, 30, "+ 10"]], "lab": 10}],
+    ["Put a ruler from one point to the next. Draw along it.", {"k": "chart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [4, 8, 6, 10], "max": 10, "step": 2, "xl": "Time (days)", "yl": "Cookies", "as": "line"}]
+   ],
+   "see": [
+    ["Look at a line graph. Find the word Time. Does it go across or up?", {"k": "chart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [4, 8, 6, 10], "max": 10, "step": 2, "xl": "Time (days)", "yl": "Cookies", "as": "line"}],
+    ["Look at 2 scales. One goes up in 2s. One goes up in 10s.", [{"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "+ 2"], [2, 4, "+ 2"], [4, 6, "+ 2"], [6, 8, "+ 2"], [8, 10, "+ 2"]], "lab": 2}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 10, "+ 10"], [10, 20, "+ 10"], [20, 30, "+ 10"], [30, 40, "+ 10"], [40, 50, "+ 10"]], "lab": 10}]],
+    ["Look at the lines from point to point. Are they straight or wavy?", {"k": "chart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [4, 8, 6, 10], "max": 10, "step": 2, "xl": "Time (days)", "yl": "Cookies", "as": "line"}],
+    ["So circle True or False for each sentence.", {"k": "tab", "head": ["Statement", "True or False"], "rows": [["Time is on the vertical axis.", "?"], ["A scale always goes up in 1s.", "?"], ["Join the points with a ruler.", "?"]]}]
+   ]
+  },
+  "fill": ["✗", "✗", "✓"]
+ },
+ "youdo-1": {
+  "goal": "We decide: which axis is for time.",
+  "steps": [
+   "A graph has 2 axes. One goes across and one goes up.",
+   "The amount goes up.",
+   "Time moves along from left to right.",
+   "So circle a) horizontal (across)."
+  ],
+  "why": "We read time from left to right, like words on a page.",
+  "say": [
+   "The amount goes up.",
+   "Time goes across."
+  ],
+  "answer": "Time goes on the a) horizontal axis.",
+  "pic": {
+   "fp": "181aj4f",
+   "make": [
+    ["Lay a ruler flat on the table. It goes across: horizontal.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "arrows": [[0, 0, 6, 0, "a) horizontal"]]}],
+    ["Hold another ruler standing up. It goes up: vertical.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "arrows": [[0, 0, 6, 0, "a) horizontal"], [0, 0, 0, 4, "b) vertical"]]}],
+    ["Put the time cards in order. We read them left to right. Which ruler do they follow?", {"k": "cards", "items": ["1:00", "2:00", "3:00", "4:00"]}]
+   ],
+   "see": [
+    ["Draw 2 axes. One goes across. One goes up.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "arrows": [[0, 0, 6, 0, "a) horizontal"], [0, 0, 0, 4, "b) vertical"]]}],
+    ["Look at a real line graph. Read the numbers going up. They are temperatures.", {"k": "chart", "cats": ["1:00", "2:00", "3:00", "4:00"], "vals": [20, 24, 26, 22], "max": 30, "step": 5, "yl": "°C", "as": "line"}],
+    ["Now read under the graph: 1:00, 2:00, 3:00, 4:00. What do these tell?", {"k": "chart", "cats": ["1:00", "2:00", "3:00", "4:00"], "vals": [20, 24, 26, 22], "max": 30, "step": 5, "yl": "°C", "as": "line", "xl": "?"}],
+    ["So circle the axis where you see the times.", [{"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "arrows": [[0, 0, 6, 0, "a) horizontal"], [0, 0, 0, 4, "b) vertical"]]}, {"k": "cards", "items": ["a) horizontal (across)", "b) vertical (up)"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 missing numbers on the scale.",
+  "steps": [
+   "The jump is 20 − 0 = 20. Check: 40 − 20 = 20.",
+   "Add 20 to 40. Then add 20 again.",
+   "So 40 + 20 = 60 and 60 + 20 = 80. Write 60, 80."
+  ],
+  "why": "A scale goes up in equal jumps. Here each jump is 20.",
+  "say": [
+   "Find the jump.",
+   "Each jump is 20.",
+   "Keep the jumps equal."
+  ],
+  "answer": "The missing numbers are 60 and 80.",
+  "pic": {
+   "fp": "1u7vewq",
+   "make": [
+    ["Lay the number cards in a row. Put 2 empty cards.", {"k": "cards", "items": ["0", "20", "40", "?", "?", "100"], "w": 6}],
+    ["Put a strip of 20 for each jump. 2 strips reach 40.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [20, "20", "o"], [60, "", "w"]], "under": [[0, 1, "40"]]}]}],
+    ["Add more strips of 20 until you reach 100. Count along the ends.", {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "20", "o"], "under": [[0, 1, "40"]]}]}]
+   ],
+   "see": [
+    ["Draw the scale. Leave 2 empty places.", {"k": "line", "lo": 0, "hi": 100, "step": 20, "ask": [60, 80], "jumps": [], "lab": [0, 20, 40, 100]}],
+    ["Find the jump: 0 to 20 is 20. 20 to 40 is 20.", {"k": "line", "lo": 0, "hi": 100, "step": 20, "ask": [60, 80], "jumps": [[0, 20, "+ 20"], [20, 40, "+ 20"]], "lab": [0, 20, 40, 100]}],
+    ["Keep the same jump. Do 5 jumps reach 100? Yes.", {"k": "line", "lo": 0, "hi": 100, "step": 20, "ask": [60, 80], "jumps": [[0, 20, "+ 20"], [20, 40, "+ 20"], [40, 60, "+ 20"], [60, 80, "+ 20"], [80, 100, "+ 20"]], "lab": [0, 20, 40, 100]}],
+    ["So add 20 to 40. Add 20 again. Write the 2 numbers.", [{"k": "line", "lo": 0, "hi": 100, "step": 20, "ask": [60, 80], "jumps": [[0, 20, "+ 20"], [20, 40, "+ 20"], [40, 60, "+ 20"], [60, 80, "+ 20"], [80, 100, "+ 20"]], "lab": [0, 20, 40, 100]}, {"k": "eq", "rows": ["40 + 20 = ?", "? + 20 = ?"]}]]
+   ]
+  },
+  "fill": ["60", "80", "60", "60", "80"]
+ },
+ "youdo-4": {
+  "goal": "We decide: the best scale for 200, 450, 700 and 900.",
+  "steps": [
+   "The biggest number is 900.",
+   "1s: 900 jumps. That is far too many.",
+   "10s: 900 ÷ 10 = 90 jumps. Still too many.",
+   "100s: 900 ÷ 100 = 9 jumps. All the data fits.",
+   "So circle c) 100s."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 900.",
+   "1s and 10s are too many.",
+   "100s fit."
+  ],
+  "answer": "The best scale is c) 100s.",
+  "pic": {
+   "fp": "1hknwf1",
+   "make": [
+    ["Take a paper strip. Mark it in 10s. It is slow. You need 90 marks to get to 900.", {"k": "line", "lo": 0, "hi": 900, "step": 10, "lab": "ends"}],
+    ["Take a new strip. Mark it in 100s. Count: 100, 200, 300 ... 900.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 200, 400, 600, 800, 1000]}],
+    ["Put a counter on 200, 450, 700 and 900. They all fit.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "pts": [[200, ""], [450, ""], [700, ""], [900, ""]], "lab": [0, 200, 400, 600, 800, 1000]}]
+   ],
+   "see": [
+    ["Find the biggest number: 900. The scale must reach it.", {"k": "cards", "items": ["200", "450", "700", "900"], "now": [3]}],
+    ["Try 1s. Each jump is 1. You need 900 jumps to reach 900.", {"k": "tab", "head": ["Scale", "Jumps to 900"], "rows": [["1s", "900"], ["10s", ""], ["100s", ""]], "hr": [0]}],
+    ["Try 10s. 900 ÷ 10 = 90 jumps. Is that easy to draw?", {"k": "tab", "head": ["Scale", "Jumps to 900"], "rows": [["1s", "900"], ["10s", "90"], ["100s", ""]], "hr": [1]}],
+    ["Try 100s. 900 ÷ 100 = 9 jumps. Can you read the points?", [{"k": "tab", "head": ["Scale", "Jumps to 900"], "rows": [["1s", "900"], ["10s", "90"], ["100s", "9"]], "hr": [2]}, {"k": "chart", "as": "line", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [200, 450, 700, 900], "max": 1000, "step": 100}]],
+    ["So circle the scale that reaches 900 in a few jumps.", [{"k": "tab", "head": ["Scale", "Jumps to 900"], "rows": [["1s", "900"], ["10s", "90"], ["100s", "9"]], "hr": []}, {"k": "cards", "items": ["a) 1s", "b) 10s", "c) 100s"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the mistake in Ali's scale.",
+  "steps": [
+   "0 to 10 is 10. 10 to 20 is 10.",
+   "20 to 40 is 20. This jump is too big.",
+   "The number after 20 must be 10 more.",
+   "So 20 + 10 = 30. Ali missed 30. All the jumps must be 10."
+  ],
+  "why": "On a scale, every jump must be the same size.",
+  "say": [
+   "Check each jump.",
+   "The jumps must be equal."
+  ],
+  "answer": "Ali missed 30. The jumps must all be the same: 10s.",
+  "pic": {
+   "fp": "4lh3x0",
+   "make": [
+    ["Lay Ali's number cards in a row.", {"k": "cards", "items": ["0", "10", "20", "40", "50"]}],
+    ["Put a strip of 10 for each jump. Go from 20 to 40. How many strips fit there?", {"k": "bar", "rows": [{"parts": [[10, "10", "o"], [10, "10", "o"], [20, "?", "w"], [10, "10", "o"]], "under": [[0, 1, "20"]]}]}],
+    ["2 strips fit. A number card is missing between them. Put an empty card there.", [{"k": "bar", "rows": [{"parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "g"], [10, "10", "g"], [10, "10", "o"]], "under": [[0, 1, "20"]]}]}, {"k": "cards", "items": ["0", "10", "20", "?", "40", "50"], "w": 6}]]
+   ],
+   "see": [
+    ["Draw Ali's scale. The marks are equally spaced.", {"k": "open", "stops": ["0", "10", "20", "40", "50"], "jumps": []}],
+    ["Write each jump: + 10, + 10, + 20, + 10. Are the jumps all the same?", {"k": "open", "stops": ["0", "10", "20", "40", "50"], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 10"], [2, 3, "+ 20"], [3, 4, "+ 10"]]}],
+    ["Draw a scale with every jump 10. One mark has no number on Ali's scale.", [{"k": "open", "stops": ["0", "10", "20", "40", "50"], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 10"], [2, 3, "+ 20"], [3, 4, "+ 10"]]}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [30], "jumps": [[0, 10, "+ 10"], [10, 20, "+ 10"], [20, 30, "+ 10"], [30, 40, "+ 10"], [40, 50, "+ 10"]], "lab": [0, 10, 20, 40, 50]}]],
+    ["So write the number that Ali missed. Then write what a scale needs.", [{"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [30], "jumps": [[0, 10, "+ 10"], [10, 20, "+ 10"], [20, 30, "+ 10"], [30, 40, "+ 10"], [40, 50, "+ 10"]], "lab": [0, 10, 20, 40, 50]}, {"k": "eq", "rows": ["20 + 10 = ?"]}]]
+   ]
+  },
+  "fill": ["30", "30"]
+ },
+ "youdo-7": {
+  "goal": "We find: the water at hours 1, 2 and 3, and when the tank is empty.",
+  "steps": [
+   "Hour 1: 50 − 10 = 40 liters.",
+   "Hour 2: 40 − 10 = 30 liters.",
+   "Hour 3: 30 − 10 = 20 liters.",
+   "Empty: how many 10s are in 50? Divide.",
+   "So 50 ÷ 10 = 5. The water is 40, 30, 20 liters. The tank is empty at hour 5."
+  ],
+  "why": "The same amount leaks out each hour. We take 10 away again and again.",
+  "say": [
+   "Take away 10 each hour.",
+   "Stop at 0.",
+   "Count the hours."
+  ],
+  "answer": "The water is 40, 30 and 20 liters. The tank is empty at hour 5.",
+  "pic": {
+   "fp": "1d4mexz",
+   "make": [
+    ["Fill a tank with 50 liters. Each mark is 10 liters.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lab": 50, "lev": 50, "t": "start"}]}],
+    ["Hour 1: let 10 liters out. The water goes down 1 mark.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lab": 50, "lev": 50, "t": "start"}, {"max": 50, "step": 10, "lab": 50, "lev": 40, "t": "hour 1"}]}],
+    ["Hours 2 and 3: let 10 out each time. Read the marks.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lab": 50, "lev": 50, "t": "start"}, {"max": 50, "step": 10, "lab": 50, "lev": 40, "t": "hour 1"}, {"max": 50, "step": 10, "lab": 50, "lev": 30, "t": "hour 2"}, {"max": 50, "step": 10, "lab": 50, "lev": 20, "t": "hour 3"}]}],
+    ["Keep going until the tank is empty. Count the hours.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lab": 50, "lev": 20, "t": "hour 3"}, {"max": 50, "step": 10, "lab": 50, "lev": 0, "t": "empty"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 50 liters and 10 liters each hour.", {"k": "story", "nums": ["50 liters", "10 liters each hour"], "q": "How much water at hours 1, 2 and 3? When is it empty?"}],
+    ["Start at 50. Hour 1: jump back 10.", {"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [40], "jumps": [[50, 40, "hour 1"]], "lab": [0, 50]}],
+    ["Hour 2: jump back 10 more. Hour 3: jump back 10 more.", {"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [40, 30, 20], "jumps": [[50, 40, "hour 1"], [40, 30, "hour 2"], [30, 20, "hour 3"]], "lab": [0, 50]}],
+    ["Keep jumping back 10 until 0. The tank is empty at 0. Count all the jumps.", {"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [40, 30, 20], "jumps": [[50, 40, "hour 1"], [40, 30, "hour 2"], [30, 20, "hour 3"], [20, 10, "?"], [10, 0, "?"]], "lab": [0, 50]}],
+    ["So write the water at each hour. Then write the hour when it is empty.", [{"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [40, 30, 20], "jumps": [[50, 40, "hour 1"], [40, 30, "hour 2"], [30, 20, "hour 3"], [20, 10, "?"], [10, 0, "?"]], "lab": [0, 50]}, {"k": "tab", "head": ["Hour", "0", "1", "2", "3", "?"], "rows": [["Liters", "50", "?", "?", "?", "0"]], "first": true}]]
+   ]
+  },
+  "fill": ["20", "30", "40", "hour 4", "hour 5", "5", "40", "30", "20"]
+ },
+ "pre-2": {
+  "goal": "We find: the number of cookies at 10 am.",
+  "steps": [
+   "Find 10 am in the top row.",
+   "Go down to the cookie row.",
+   "So there are 51 cookies at 10 am."
+  ],
+  "why": "Each column shows one time and its number of cookies.",
+  "say": [
+   "Find the time.",
+   "Go down.",
+   "51 cookies."
+  ],
+  "answer": "There are 51 cookies at 10 am.",
+  "pic": {
+   "fp": "13kyh5o",
+   "see": [
+    ["Look at the table. The top row shows the times. The next row shows the cookies.", {"k": "own", "marks": []}],
+    ["Find 10 am in the top row.", {"k": "own", "marks": [["path", "M234,4 L330,4 L330,50 L234,50 Z", "y"]]}],
+    ["So go down from 10 am. Write the number of cookies under it.", {"k": "own", "marks": [["path", "M234,4 L330,4 L330,96 L234,96 Z", "y"]]}]
+   ],
+   "w": [
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the dots for the horse's mass, and we join them.",
+  "steps": [
+   "Weeks go across. Mass goes up.",
+   "Week 3 is 70 kg: go across to 3 and up to 70.",
+   "45, 55 and 95 have no line. They are halfway between 2 lines.",
+   "Weeks 6 and 7 are the same: 100 kg.",
+   "So draw dots at 45, 55, 70, 80, 95, 100, 100 and 120. Join them with a ruler."
+  ],
+  "why": "Each row of the table is one point on the graph.",
+  "say": [
+   "Go across to the week.",
+   "Go up to the mass.",
+   "Join the dots with a ruler."
+  ],
+  "answer": "The points are (1, 45), (2, 55), (3, 70), (4, 80), (5, 95), (6, 100), (7, 100) and (8, 120), joined with a ruler.",
+  "pic": {
+   "fp": "1qz00se",
+   "make": [
+    ["Tape grid paper to the table. Put counters for week 1 (45 kg) and week 2 (55 kg). Join them.", {"k": "chart", "as": "line", "vals": [45, 55, null, null, null, null, null, null], "cats": ["1", "2", "3", "4", "5", "6", "7", "8"], "max": 120, "step": 10, "xl": "week", "yl": "mass (kg)"}],
+    ["Week 3 is 70 kg. Go across to 3. Go up to 70. Put a counter there. Join it with a ruler.", {"k": "chart", "as": "line", "vals": [45, 55, 70, null, null, null, null, null], "cats": ["1", "2", "3", "4", "5", "6", "7", "8"], "max": 120, "step": 10, "xl": "week", "yl": "mass (kg)", "read": [2]}],
+    ["Week 4 is 80 kg. Go across to 4. Go up to 80. Put a counter there. Join it.", {"k": "chart", "as": "line", "vals": [45, 55, 70, 80, null, null, null, null], "cats": ["1", "2", "3", "4", "5", "6", "7", "8"], "max": 120, "step": 10, "xl": "week", "yl": "mass (kg)", "read": [3]}],
+    ["Now do the same for weeks 5, 6, 7 and 8.", {"k": "chart", "as": "line", "vals": [45, 55, 70, 80, null, null, null, null], "cats": ["1", "2", "3", "4", "5", "6", "7", "8"], "max": 120, "step": 10, "xl": "week", "yl": "mass (kg)"}]
+   ],
+   "see": [
+    ["Look at the table and the graph. The weeks go across. The mass goes up.", {"k": "own", "marks": [["ring", 583, 354, 80, 30], ["ring", 274, 106, 30, 130]]}],
+    ["Read week 3 in the table: 70 kg. Go across to 3. Go up to 70. Draw a dot.", {"k": "own", "marks": [["path", "M4,136 L240,136 L240,180 L4,180 Z", "y"], ["line", 563.8, 317.2, 563.8, 154.569, "r"], ["line", 372.1, 154.569, 563.8, 154.569, "r"], ["dot", 563.8, 154.569, "r"]]}],
+    ["Week 5 is 95 kg. There is no line for 95. It is halfway between the 90 line and the 100 line.", {"k": "own", "marks": [["path", "M4,224 L240,224 L240,268 L4,268 Z", "y"], ["line", 691.6, 317.2, 691.6, 108.10299999999998, "r"], ["fill", 627.7, 84.86999999999998, 127.8, 23.2, "y"], ["t", 783.6, 96.48649999999998, "95 is here", "n", 20], ["dot", 563.8, 154.569, "r"], ["line", 499.90000000000003, 189.4185, 563.8, 154.569, "b"]]}],
+    ["Weeks 6 and 7 are both 100 kg. Find the 100 line. Are the 2 dots at the same height?", {"k": "own", "marks": [["path", "M4,268 L240,268 L240,356 L4,356 Z", "y"], ["line", 372.1, 84.86999999999998, 883.3, 84.86999999999998, "r"], ["line", 755.5, 317.2, 755.5, 84.86999999999998, "r"], ["line", 819.4000000000001, 317.2, 819.4000000000001, 84.86999999999998, "r"], ["dot", 563.8, 154.569, "r"], ["line", 499.90000000000003, 189.4185, 563.8, 154.569, "b"]]}],
+    ["So draw a dot for every week. Join the dots with a ruler.", {"k": "own", "marks": [["dot", 563.8, 154.569, "r"], ["line", 499.90000000000003, 189.4185, 563.8, 154.569, "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 583, 354, 80, 30], ["ring", 274, 106, 30, 130]]},
+    {"k": "own", "marks": [["path", "M4,136 L240,136 L240,180 L4,180 Z", "y"], ["line", 563.8, 317.2, 563.8, 154.569, "r"], ["line", 372.1, 154.569, 563.8, 154.569, "r"], ["dot", 563.8, 154.569, "r"]]},
+    {"k": "own", "marks": [["path", "M4,224 L240,224 L240,268 L4,268 Z", "y"], ["line", 691.6, 317.2, 691.6, 108.10299999999998, "r"], ["fill", 627.7, 84.86999999999998, 127.8, 23.2, "y"], ["t", 783.6, 96.48649999999998, "95 is here", "n", 20], ["dot", 563.8, 154.569, "r"], ["line", 499.90000000000003, 189.4185, 563.8, 154.569, "b"]]},
+    {"k": "own", "marks": [["path", "M4,268 L240,268 L240,356 L4,356 Z", "y"], ["line", 372.1, 84.86999999999998, 883.3, 84.86999999999998, "r"], ["line", 755.5, 317.2, 755.5, 84.86999999999998, "r"], ["line", 819.4000000000001, 317.2, 819.4000000000001, 84.86999999999998, "r"], ["dot", 563.8, 154.569, "r"], ["line", 499.90000000000003, 189.4185, 563.8, 154.569, "b"]]},
+    {"k": "own", "marks": [["line", 436.0, 212.6, 499.9, 189.4, "b"], ["line", 499.9, 189.4, 563.8, 154.6, "b"], ["line", 563.8, 154.6, 627.7, 131.3, "b"], ["line", 627.7, 131.3, 691.6, 96.5, "b"], ["line", 691.6, 96.5, 755.5, 84.8, "b"], ["line", 755.5, 84.8, 819.4, 84.8, "b"], ["line", 819.4, 84.8, 883.3, 38.4, "b"], ["dot", 436.0, 212.6, "r"], ["dot", 499.9, 189.4, "r"], ["dot", 563.8, 154.6, "r"], ["dot", 627.7, 131.3, "r"], ["dot", 691.6, 96.5, "r"], ["dot", 755.5, 84.8, "r"], ["dot", 819.4, 84.8, "r"], ["dot", 883.3, 38.4, "r"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the dots for the graph and the title of each axis.",
+  "steps": [
+   "Day 1 is 8 km: go across to 1 and up to 8.",
+   "Day 2 is 6 km. Day 3 is 7 km.",
+   "Day 4 is 9 km. Day 5 is 5 km.",
+   "Join the dots with a ruler.",
+   "So the 5 dots are at 8, 6, 7, 9 and 5. Write “day” across and “distance (km)” up."
+  ],
+  "why": "The titles tell what the numbers on each axis mean.",
+  "say": [
+   "Go across to the day.",
+   "Go up to the distance.",
+   "Write the 2 titles."
+  ],
+  "answer": "The points are (1, 8), (2, 6), (3, 7), (4, 9) and (5, 5), joined. The titles are day (across) and distance in km (up).",
+  "pic": {
+   "fp": "1wqlhht",
+   "make": [
+    ["Take grid paper. Days go across. The distance goes up in ones, from 0 to 10.", {"k": "chart", "as": "line", "vals": [null, null, null, null, null], "cats": ["1", "2", "3", "4", "5"], "max": 10, "step": 1}],
+    ["Day 1 is 8 km. Go across to 1. Go up to 8. Put a counter there.", {"k": "chart", "as": "line", "vals": [8, null, null, null, null], "cats": ["1", "2", "3", "4", "5"], "max": 10, "step": 1, "read": [0]}],
+    ["Day 2 is 6 km. Go across to 2. Go up to 6. Put a counter there. Join them.", {"k": "chart", "as": "line", "vals": [8, 6, null, null, null], "cats": ["1", "2", "3", "4", "5"], "max": 10, "step": 1, "read": [1]}],
+    ["Now do the same for days 3, 4 and 5.", {"k": "chart", "as": "line", "vals": [8, 6, null, null, null], "cats": ["1", "2", "3", "4", "5"], "max": 10, "step": 1}]
+   ],
+   "see": [
+    ["Look at the table. It has 5 days. Each day has a distance in km.", {"k": "own", "marks": []}],
+    ["The 2 table titles are also the axis titles. Which one goes across? Which one goes up?", {"k": "own", "marks": [["path", "M4,30 L75,30 L75,80 L4,80 Z", "y"], ["path", "M75,30 L281,30 L281,80 L75,80 Z", "y"], ["t", 641.85, 350, "?", "n", 18], ["t", 335, 155, "?", "n", 18]], "crop": [-53, 0, 1052, 378]}],
+    ["Day 1 is 8 km. Go across to 1. Go up to 8. Draw a dot.", {"k": "own", "marks": [["path", "M4,80 L281,80 L281,130 L4,130 Z", "y"], ["line", 496.44, 285.2, 496.44, 78.16, "r"], ["line", 399.5, 78.16, 496.44, 78.16, "r"], ["dot", 496.44, 78.16, "r"]]}],
+    ["Day 2 is 6 km. Go across to 2. Go up to 6. Draw a dot. Join the 2 dots.", {"k": "own", "marks": [["path", "M4,130 L281,130 L281,180 L4,180 Z", "y"], ["line", 593.38, 285.2, 593.38, 129.92, "r"], ["line", 399.5, 129.92, 593.38, 129.92, "r"], ["dot", 496.44, 78.16, "r"], ["dot", 593.38, 129.92, "r"], ["line", 496.44, 78.16, 593.38, 129.92, "b"]]}],
+    ["So draw a dot for every day and join the dots. Write a title on each axis.", {"k": "own", "marks": [["t", 641.85, 350, "?", "n", 18], ["t", 335, 155, "?", "n", 18], ["dot", 496.44, 78.16, "r"], ["dot", 593.38, 129.92, "r"], ["line", 496.44, 78.16, 593.38, 129.92, "b"]], "crop": [-53, 0, 1052, 378]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4,80 L281,80 L281,130 L4,130 Z", "y"], ["line", 496.44, 285.2, 496.44, 78.16, "r"], ["line", 399.5, 78.16, 496.44, 78.16, "r"], ["dot", 496.44, 78.16, "r"]]},
+    {"k": "own", "marks": [["path", "M4,130 L281,130 L281,230 L4,230 Z", "y"], ["dot", 496.4, 78.2, "r"], ["dot", 593.4, 129.9, "r"], ["dot", 690.3, 104.0, "r"]]},
+    {"k": "own", "marks": [["path", "M4,230 L281,230 L281,328 L4,328 Z", "y"], ["dot", 496.4, 78.2, "r"], ["dot", 593.4, 129.9, "r"], ["dot", 690.3, 104.0, "r"], ["dot", 787.3, 52.3, "r"], ["dot", 884.2, 155.8, "r"]]},
+    {"k": "own", "marks": [["line", 496.4, 78.2, 593.4, 129.9, "b"], ["line", 593.4, 129.9, 690.3, 104.0, "b"], ["dot", 496.4, 78.2, "r"], ["dot", 593.4, 129.9, "r"], ["dot", 690.3, 104.0, "r"], ["dot", 787.3, 52.3, "r"], ["dot", 884.2, 155.8, "r"]]},
+    {"k": "own", "marks": [["line", 496.4, 78.2, 593.4, 129.9, "b"], ["line", 593.4, 129.9, 690.3, 104.0, "b"], ["line", 690.3, 104.0, 787.3, 52.3, "b"], ["line", 787.3, 52.3, 884.2, 155.8, "b"], ["dot", 496.4, 78.2, "r"], ["dot", 593.4, 129.9, "r"], ["dot", 690.3, 104.0, "r"], ["dot", 787.3, 52.3, "r"], ["dot", 884.2, 155.8, "r"], ["t", 642, 350, "day", "b", 24], ["t", 333, 142, "distance", "b", 19], ["t", 333, 168, "(km)", "b", 19]], "crop": [284, 0, 630, 378]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Dalal right to plot 51 on the 50 line?",
+  "steps": [
+   "Dalal's red dot is on the 50 line.",
+   "From 50 to 60 there are 10 small steps.",
+   "51 is 1 small step after 50.",
+   "So the answer is No. 51 goes a little above the 50 line."
+  ],
+  "why": "A number between 2 lines goes between the lines.",
+  "say": [
+   "51 is 1 more than 50.",
+   "It goes just above the line."
+  ],
+  "answer": "No. 51 is a little above the 50 line.",
+  "pic": {
+   "fp": "1fia53h",
+   "make": [
+    ["Tape a paper strip on the desk. Write 50 at one end and 60 at the other end.", {"k": "line", "lo": 50, "hi": 60, "step": 10, "lab": "ends"}],
+    ["Mark 10 small equal steps from 50 to 60. Each small step is 1.", {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": "ends"}],
+    ["Put your finger on 50. Go to 51. How many small steps do you go?", {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": "ends", "jumps": [[50, 51, "? steps"]]}]
+   ],
+   "see": [
+    ["Look at the graph. The red dot is where Dalal plots 51. Find the 50 line.", {"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"], ["ring", 60, 52, 42, 30]]}],
+    ["Zoom in on the dot. The blue line is the 50 line. Is the middle of the dot on it?", {"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "crop": [158, 30, 82, 50]}],
+    ["From 50 to 60 there are 10 small steps. Where is 51?", [{"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "h": 170}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": "ends", "jumps": [[50, 51, "+ 1"]]}]],
+    ["So does 51 go on the 50 line? Circle Yes or No. Say why.", [{"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2,
+    3
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "crop": [158, 30, 82, 50]},
+    [{"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "h": 170}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": "ends", "jumps": [[50, 51, "+ 1"]]}],
+    [{"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "h": 170}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": "ends", "jumps": [[50, 51, "+ 1"]]}],
+    [{"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": "ends", "vert": true, "pts": [[51, "51 goes here", "b"]]}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the dots for the plant's height, and we join them.",
+  "steps": [
+   "Week 1 is 4 cm: go across to 1 and up to 4.",
+   "The scale goes up in 2s. 7 is halfway between 6 and 8.",
+   "9 is halfway between 8 and 10.",
+   "12 is on a line. 14 is on a line.",
+   "So draw dots at 2, 4, 7, 9, 12 and 14. Join them with a ruler."
+  ],
+  "why": "Each row of the table is one point on the graph.",
+  "say": [
+   "Go across to the week.",
+   "Go up to the height.",
+   "Join the dots with a ruler."
+  ],
+  "answer": "The points are (0, 2), (1, 4), (2, 7), (3, 9), (4, 12) and (5, 14), joined with a ruler.",
+  "pic": {
+   "fp": "17mho11",
+   "make": [
+    ["Take grid paper. Weeks go across. The height goes up in 2s. Put a counter at week 0, 2 cm.", {"k": "chart", "as": "line", "vals": [2, null, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 16, "step": 2, "xl": "week", "yl": "height (cm)", "read": [0]}],
+    ["Week 1 is 4 cm. Go across to 1. Go up to 4. Put a counter there. Join them.", {"k": "chart", "as": "line", "vals": [2, 4, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 16, "step": 2, "xl": "week", "yl": "height (cm)", "read": [1]}],
+    ["Week 2 is 7 cm. Put the counter halfway between the 6 line and the 8 line. Join it.", {"k": "chart", "as": "line", "vals": [2, 4, 7, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 16, "step": 2, "xl": "week", "yl": "height (cm)", "read": [2]}],
+    ["Now do the same for weeks 3, 4 and 5.", {"k": "chart", "as": "line", "vals": [2, 4, 7, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 16, "step": 2, "xl": "week", "yl": "height (cm)"}]
+   ],
+   "see": [
+    ["Look at the table and the graph. Week 0 is 2 cm. This point is done.", {"k": "own", "marks": [["path", "M4,55 L268,55 L268,105 L4,105 Z", "y"], ["ring", 372.5, 238.85, 28, 28]]}],
+    ["Week 1 is 4 cm. Go across to 1. Go up to 4. Draw a dot.", {"k": "own", "marks": [["path", "M4,105 L268,105 L268,155 L4,155 Z", "y"], ["line", 483.44, 285.2, 483.44, 220.5, "r"], ["line", 386.5, 220.5, 483.44, 220.5, "r"], ["dot", 483.44, 220.5, "r"]]}],
+    ["Week 2 is 7 cm. There is no 7 line. 7 is halfway between 6 and 8.", {"k": "own", "marks": [["path", "M4,155 L268,155 L268,205 L4,205 Z", "y"], ["dot", 483.44, 220.5, "r"], ["fill", 510.38, 155.79999999999998, 140, 32.349999999999994, "y"], ["line", 580.38, 285.2, 580.38, 188.14999999999998, "r"], ["line", 386.5, 252.85, 483.44, 220.5, "b"]]}],
+    ["Week 3 is 9 cm. Which 2 lines is 9 between? Go across to 3, then up.", {"k": "own", "marks": [["path", "M4,205 L268,205 L268,255 L4,255 Z", "y"], ["dot", 483.44, 220.5, "r"], ["line", 677.3199999999999, 285.2, 677.3199999999999, 155.79999999999998, "r"], ["t", 677.3199999999999, 139.62499999999997, "?", "n", 26], ["line", 386.5, 252.85, 483.44, 220.5, "b"], ["dot", 580.38, 171.975, "r"], ["line", 483.44, 220.5, 580.38, 171.975, "b"]]}],
+    ["So draw a dot for every week. Join the dots with a ruler.", {"k": "own", "marks": [["dot", 483.44, 220.5, "r"], ["line", 386.5, 252.85, 483.44, 220.5, "b"], ["dot", 580.38, 171.975, "r"], ["line", 483.44, 220.5, 580.38, 171.975, "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4,105 L268,105 L268,155 L4,155 Z", "y"], ["line", 483.44, 285.2, 483.44, 220.5, "r"], ["line", 386.5, 220.5, 483.44, 220.5, "r"], ["dot", 483.44, 220.5, "r"]]},
+    {"k": "own", "marks": [["path", "M4,155 L268,155 L268,205 L4,205 Z", "y"], ["dot", 483.44, 220.5, "r"], ["fill", 510.38, 155.79999999999998, 140, 32.349999999999994, "y"], ["line", 580.38, 285.2, 580.38, 188.14999999999998, "r"], ["line", 386.5, 252.85, 483.44, 220.5, "b"]]},
+    {"k": "own", "marks": [["path", "M4,205 L268,205 L268,255 L4,255 Z", "y"], ["dot", 483.44, 220.5, "r"], ["line", 677.3199999999999, 285.2, 677.3199999999999, 155.79999999999998, "r"], ["t", 677.3199999999999, 139.62499999999997, "?", "n", 26], ["line", 386.5, 252.85, 483.44, 220.5, "b"], ["dot", 580.38, 171.975, "r"], ["line", 483.44, 220.5, 580.38, 171.975, "b"]]},
+    {"k": "own", "marks": [["path", "M4,255 L268,255 L268,305 L4,305 Z", "y"], ["path", "M4,305 L268,305 L268,355 L4,355 Z", "y"], ["line", 386.5, 252.8, 483.4, 220.5, "b"], ["line", 483.4, 220.5, 580.4, 172.0, "b"], ["line", 580.4, 172.0, 677.3, 139.6, "b"], ["dot", 386.5, 252.8, "r"], ["dot", 483.4, 220.5, "r"], ["dot", 580.4, 172.0, "r"], ["dot", 677.3, 139.6, "r"], ["line", 774.3, 285.2, 774.3, 91.1, "r"], ["line", 871.2, 285.2, 871.2, 58.7, "r"], ["t", 774.3, 73.1, "?", "n", 26], ["t", 871.2, 40.7, "?", "n", 26]]},
+    {"k": "own", "marks": [["line", 386.5, 252.8, 483.4, 220.5, "b"], ["line", 483.4, 220.5, 580.4, 172.0, "b"], ["line", 580.4, 172.0, 677.3, 139.6, "b"], ["line", 677.3, 139.6, 774.3, 91.1, "b"], ["line", 774.3, 91.1, 871.2, 58.7, "b"], ["dot", 386.5, 252.8, "r"], ["dot", 483.4, 220.5, "r"], ["dot", 580.4, 172.0, "r"], ["dot", 677.3, 139.6, "r"], ["dot", 774.3, 91.1, "r"], ["dot", 871.2, 58.7, "r"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the dots for the temperature, and we join them.",
+  "steps": [
+   "The scale starts at 20. Each line is 2 degrees.",
+   "8 am is 24. 12 pm is 30. 6 pm is 34. These are on lines.",
+   "10 am is 27. 2 pm is 33. 4 pm is 35. These are halfway between 2 lines.",
+   "So draw dots at 24, 27, 30, 33, 35 and 34. Join them with a ruler."
+  ],
+  "why": "All the temperatures are more than 20, and this scale lets us see the change well.",
+  "say": [
+   "Find the time.",
+   "Go up to the temperature.",
+   "Join the dots with a ruler."
+  ],
+  "answer": "The points are 8 am 24, 10 am 27, 12 pm 30, 2 pm 33, 4 pm 35 and 6 pm 34, joined with a ruler.",
+  "pic": {
+   "fp": "pjl5b7",
+   "make": [
+    ["Make the temperature scale on the floor. Start at 20. Each step is 2 degrees.", {"k": "line", "lo": 20, "hi": 36, "step": 2, "u": "°", "lab": 4, "jumps": [[20, 22, "2"], [22, 24, "2"]]}],
+    ["Find 27. It is halfway between 26 and 28. Put a counter there.", {"k": "line", "lo": 20, "hi": 36, "step": 2, "u": "°", "lab": [20, 26, 28, 36], "jumps": [], "pts": [[27, "27", "r"]]}],
+    ["Find 35 on the scale. Which 2 marks is it between?", {"k": "line", "lo": 20, "hi": 36, "step": 2, "u": "°", "lab": [20, 34, 36], "jumps": [], "pts": [[27, "27", "r"]], "shade": [[34, 36, "y"]]}]
+   ],
+   "see": [
+    ["Look at the graph. The scale starts at 20, not at 0. Each line is 2 degrees.", {"k": "own", "marks": [["ring", 412, 273, 40, 27]]}],
+    ["8 am is 24 degrees. Find 8 am. Go up to 24. Draw a dot.", {"k": "own", "marks": [["path", "M4,55 L338,55 L338,105 L4,105 Z", "y"], ["line", 456.5, 285.2, 456.5, 220.5, "r"], ["dot", 456.5, 220.5, "r"]]}],
+    ["10 am is 27 degrees. There is no 27 line. 27 is halfway between 26 and 28.", {"k": "own", "marks": [["path", "M4,105 L338,105 L338,155 L4,155 Z", "y"], ["dot", 456.5, 220.5, "r"], ["fill", 483.44000000000005, 155.79999999999998, 140, 32.349999999999994, "y"], ["line", 553.44, 285.2, 553.44, 188.14999999999998, "r"]]}],
+    ["4 pm is 35 degrees and 6 pm is 34 degrees. Does the line go up or down at the end?", {"k": "own", "marks": [["path", "M4,255 L338,255 L338,305 L4,305 Z", "y"], ["path", "M4,305 L338,305 L338,355 L4,355 Z", "y"], ["dot", 456.5, 220.5, "r"], ["line", 844.26, 285.2, 844.26, 58.74999999999997, "r"], ["line", 941.2, 285.2, 941.2, 91.09999999999997, "r"], ["t", 844.26, 33, "?", "n", 11], ["t", 941.2, 75, "?", "n", 11], ["dot", 553.44, 171.975, "r"], ["line", 456.5, 220.5, 553.44, 171.975, "b"]], "crop": [-54.5, -10, 1081, 370]}],
+    ["So draw a dot for every time. Join the dots with a ruler.", {"k": "own", "marks": [["dot", 456.5, 220.5, "r"], ["dot", 553.44, 171.975, "r"], ["line", 456.5, 220.5, 553.44, 171.975, "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 412, 273, 40, 27]]},
+    {"k": "own", "marks": [["path", "M4,55 L338,55 L338,105 L4,105 Z", "y"], ["line", 456.5, 285.2, 456.5, 220.5, "r"], ["dot", 456.5, 220.5, "r"]]},
+    {"k": "own", "marks": [["path", "M4,105 L338,105 L338,155 L4,155 Z", "y"], ["dot", 456.5, 220.5, "r"], ["fill", 483.44000000000005, 155.79999999999998, 140, 32.349999999999994, "y"], ["line", 553.44, 285.2, 553.44, 188.14999999999998, "r"]]},
+    {"k": "own", "marks": [["line", 456.5, 220.5, 553.4, 172.0, "b"], ["line", 553.4, 172.0, 650.4, 123.4, "b"], ["line", 650.4, 123.4, 747.3, 74.9, "b"], ["line", 747.3, 74.9, 844.3, 42.6, "b"], ["line", 844.3, 42.6, 941.2, 58.7, "b"], ["dot", 456.5, 220.5, "r"], ["dot", 553.4, 172.0, "r"], ["dot", 650.4, 123.4, "r"], ["dot", 747.3, 74.9, "r"], ["dot", 844.3, 42.6, "r"], ["dot", 941.2, 58.7, "r"]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the numbers, the titles and the dots for the graph.",
+  "steps": [
+   "Number the side in 5s, from 0 to 50.",
+   "Write the titles: hour (across) and water in liters (up).",
+   "Hour 0 is 50. Hour 1 is 45. Hour 2 is 35.",
+   "Hour 3 is 30. Hour 4 is 20. Hour 5 is 10.",
+   "So draw the 6 dots and join them with a ruler. The line goes down."
+  ],
+  "why": "First the scale and the titles, then the points. The tank has less water every hour.",
+  "say": [
+   "Number the side in 5s.",
+   "Write the titles.",
+   "Draw the dots and join them."
+  ],
+  "answer": "The side is 0, 5, 10 ... 50. The titles are hour and water (liters). The points 50, 45, 35, 30, 20, 10 are joined, and the line goes down.",
+  "pic": {
+   "fp": "1b3pyvm",
+   "make": [
+    ["Take grid paper. The hours go across. Number the side in 5s: 0, 5, 10, and so on.", {"k": "chart", "as": "line", "vals": [null, null, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 50, "step": 5}],
+    ["Hour 0 is 50 liters. Go up to 50. Put a counter there.", {"k": "chart", "as": "line", "vals": [50, null, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 50, "step": 5, "read": [0]}],
+    ["Hour 1 is 45 liters. Go across to 1. Go up to 45. Put a counter there. Join them.", {"k": "chart", "as": "line", "vals": [50, 45, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 50, "step": 5, "read": [1]}],
+    ["Now do the same for hours 2, 3, 4 and 5.", {"k": "chart", "as": "line", "vals": [50, 45, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 50, "step": 5}]
+   ],
+   "see": [
+    ["Look at the table and the graph. The side of the graph has no numbers. The most water is 50 liters.", {"k": "own", "marks": [["path", "M4,55 L310,55 L310,105 L4,105 Z", "y"]]}],
+    ["Number the side in 5s. Start at 0 at the bottom. Go up: 0, 5, 10. What comes next?", {"k": "own", "marks": [["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 392, 190.9968, "?", "n", 13]]}],
+    ["The table titles are Hour and Water (liters). Which one goes across? Which one goes up?", {"k": "own", "marks": [["path", "M4,5 L90,5 L90,55 L4,55 Z", "y"], ["path", "M90,5 L310,5 L310,55 L90,55 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 670.85, 350, "?", "n", 18], ["t", 352, 155, "?", "n", 18]], "crop": [-53, 0, 1052, 378]}],
+    ["Hour 0 is 50 liters. The top line is 50. Draw a dot. Then find hour 1: 45 liters.", {"k": "own", "marks": [["path", "M4,55 L310,55 L310,155 L4,155 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 404, 52.27999999999997, "45", "n", 13], ["t", 404, 26.399999999999977, "50", "n", 13], ["dot", 428.5, 26.399999999999977, "r"], ["line", 525.44, 285.2, 525.44, 52.27999999999997, "r"]]}],
+    ["So finish the numbers and the titles. Draw a dot for every hour. Join the dots.", {"k": "own", "marks": [["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 404, 26.399999999999977, "50", "n", 13], ["t", 670.85, 350, "?", "n", 18], ["t", 352, 155, "?", "n", 18], ["dot", 428.5, 26.399999999999977, "r"]], "crop": [-53, 0, 1052, 378]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 392, 190.9968, "?", "n", 13]]},
+    {"k": "own", "marks": [["path", "M4,5 L90,5 L90,55 L4,55 Z", "y"], ["path", "M90,5 L310,5 L310,55 L90,55 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 670.85, 350, "?", "n", 18], ["t", 352, 155, "?", "n", 18]], "crop": [-53, 0, 1052, 378]},
+    {"k": "own", "marks": [["path", "M4,55 L310,55 L310,205 L4,205 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.3, "5", "n", 13], ["t", 404, 233.4, "10", "n", 13], ["t", 404, 207.6, "15", "n", 13], ["t", 404, 181.7, "20", "n", 13], ["t", 404, 155.8, "25", "n", 13], ["t", 404, 129.9, "30", "n", 13], ["t", 404, 104.0, "35", "n", 13], ["t", 404, 78.2, "40", "n", 13], ["t", 404, 52.3, "45", "n", 13], ["t", 404, 26.4, "50", "n", 13], ["dot", 428.5, 26.4, "r"], ["dot", 525.4, 52.3, "r"], ["dot", 622.4, 104.0, "r"]]},
+    {"k": "own", "marks": [["path", "M4,205 L310,205 L310,355 L4,355 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.3, "5", "n", 13], ["t", 404, 233.4, "10", "n", 13], ["t", 404, 207.6, "15", "n", 13], ["t", 404, 181.7, "20", "n", 13], ["t", 404, 155.8, "25", "n", 13], ["t", 404, 129.9, "30", "n", 13], ["t", 404, 104.0, "35", "n", 13], ["t", 404, 78.2, "40", "n", 13], ["t", 404, 52.3, "45", "n", 13], ["t", 404, 26.4, "50", "n", 13], ["dot", 428.5, 26.4, "r"], ["dot", 525.4, 52.3, "r"], ["dot", 622.4, 104.0, "r"], ["dot", 719.3, 129.9, "r"], ["dot", 816.3, 181.7, "r"], ["dot", 913.2, 233.4, "r"]]},
+    {"k": "own", "marks": [["t", 404, 285.2, "0", "b", 18], ["t", 404, 259.3, "5", "b", 18], ["t", 404, 233.4, "10", "b", 18], ["t", 404, 207.6, "15", "b", 18], ["t", 404, 181.7, "20", "b", 18], ["t", 404, 155.8, "25", "b", 18], ["t", 404, 129.9, "30", "b", 18], ["t", 404, 104.0, "35", "b", 18], ["t", 404, 78.2, "40", "b", 18], ["t", 404, 52.3, "45", "b", 18], ["t", 404, 26.4, "50", "b", 18], ["line", 428.5, 26.4, 525.4, 52.3, "b"], ["line", 525.4, 52.3, 622.4, 104.0, "b"], ["line", 622.4, 104.0, 719.3, 129.9, "b"], ["line", 719.3, 129.9, 816.3, 181.7, "b"], ["line", 816.3, 181.7, 913.2, 233.4, "b"], ["dot", 428.5, 26.4, "r"], ["dot", 525.4, 52.3, "r"], ["dot", 622.4, 104.0, "r"], ["dot", 719.3, 129.9, "r"], ["dot", 816.3, 181.7, "r"], ["dot", 913.2, 233.4, "r"], ["t", 671, 350, "hour", "b", 24], ["t", 350, 140, "water", "b", 22], ["t", 350, 170, "(liters)", "b", 22]], "crop": [312, 0, 630, 378]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: the best scale for 4, 7, 9 and 12.",
+  "steps": [
+   "The numbers are 4, 7, 9 and 12. The biggest is 12.",
+   "Try 10s. The numbers fall between the marks. This is hard to read. 100s are even bigger.",
+   "Try 1s. Each number has its own mark.",
+   "So circle a) 1s."
+  ],
+  "why": "The numbers are small, so each one can sit on its own mark.",
+  "say": [
+   "The biggest is 12.",
+   "Count in 1s.",
+   "1s is the best scale."
+  ],
+  "answer": "a) 1s",
+  "keep": [-1, [{"k": "eq", "rows": ["4,  7,  9,  12"]}, {"k": "cards", "items": ["a) 1s", "b) 10s", "c) 100s"]}], {"k": "line", "lo": 0, "hi": 20, "step": 10, "lab": 10, "pts": [[4, "4", "r"], [7, "7", "r"], [9, "9", "r"], [12, "12", "r"]]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "pts": [[4, "", "r"], [7, "", "r"], [9, "", "r"], [12, "", "r"]]}, {"k": "cards", "items": ["a) 1s", "b) 10s", "c) 100s"], "now": [0], "dim": [1, 2]}]
+ },
+ "exit-1": {
+  "goal": "We find: the points for the cars each hour, joined with a ruler.",
+  "steps": [
+   "Read the table: hour 1 has 3 cars. Go across to 1, then up to 3. Plot a point.",
+   "Hour 2 has 5 cars. Go across to 2, then up to 5.",
+   "Plot hour 3 at 4 and hour 4 at 8.",
+   "Join the points in order with a ruler.",
+   "So the points are (1, 3), (2, 5), (3, 4) and (4, 8), joined with straight lines."
+  ],
+  "why": "Each point shows one row of the table: the hour across, the cars up.",
+  "say": [
+   "Across, then up.",
+   "One point for each hour.",
+   "Join them with a ruler."
+  ],
+  "answer": "Points at (1, 3), (2, 5), (3, 4) and (4, 8), joined with straight lines.",
+  "keep": [{"k": "chart", "as": "line", "cats": ["1", "2", "3", "4"], "vals": [3, null, null, null], "max": 10, "step": 1, "xl": "hour", "yl": "cars", "hl": [0]}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4"], "vals": [3, 5, null, null], "max": 10, "step": 1, "xl": "hour", "yl": "cars", "hl": [1]}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4"], "vals": [3, 5, 4, 8], "max": 10, "step": 1, "xl": "hour", "yl": "cars", "hl": [2, 3]}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4"], "vals": [3, 5, 4, 8], "max": 10, "step": 1, "xl": "hour", "yl": "cars"}, [{"k": "chart", "as": "line", "cats": ["1", "2", "3", "4"], "vals": [3, 5, 4, 8], "max": 10, "step": 1, "xl": "hour", "yl": "cars"}, {"k": "gk", "p": [["eq", "{b:(1, 3), (2, 5), (3, 4), (4, 8)}", 28]]}]]
+ }
+}

@@ -68,8 +68,8 @@ L = dict(
         dict(prompt="Complete the model and the sentences.", svg=pwm(None, C(2), C(4)),
              work=pps(), a="2 is a part. 4 is a part. The whole is 6.",
              notes="ASK: 'Which circles are the parts? How many in each? How many in all?' Students draw 6 counters in the whole, then say the stem."),
-        dict(prompt="Tiny says the whole is always on top. Where is the whole?", svg=pwm(C(5), C(4), C(1), orient="left", hl=True, write=False),
-             work=yes_no() + f'<p class="frame">The whole is {BOX}.</p>', a="No, Tiny is wrong. The whole is on the left: 5. 4 is a part. 1 is a part.",
+        dict(prompt="Jassim says the whole is always on top. Where is the whole?", svg=pwm(C(5), C(4), C(1), orient="left", hl=True, write=False),
+             work=yes_no() + f'<p class="frame">The whole is {BOX}.</p>', a="No, Jassim is wrong. The whole is on the left: 5. 4 is a part. 1 is a part.",
              notes="ASK: 'Which circle holds all of them? That is the whole.' Point along the lines: both parts join to it. 'The whole can be on the side.'"),
         dict(prompt="Where is the whole now?", svg=pwm(8, 7, 1, orient="up", hl=True, write=False),
              work=pps(), a="7 is a part. 1 is a part. The whole is 8.",
@@ -93,7 +93,7 @@ L = dict(
              work=pps(), a="4 is a part. 4 is a part. The whole is 8."),
         dict(stars=3, prompt="The whole is 5. Complete it in 3 different ways.", svg=three(pwm(5, None, None, r=40), pwm(5, None, None, r=40), pwm(5, None, None, r=40, orient="left")),
              work=f'<p class="frame">The whole is always 5.</p>', a="Any 3 different, e.g. 1 and 4, 2 and 3, 5 and 0."),
-        dict(stars=3, prompt="Tiny says: 7 is a part. 2 is a part. The whole is 5. Is Tiny right?", svg=pwm(5, 7, 2, write=False),
+        dict(stars=3, prompt="Ebtisam says: 7 is a part. 2 is a part. The whole is 5. Is Ebtisam right?", svg=pwm(5, 7, 2, write=False),
              work=yes_no() + f'<p class="frame">The whole is {BOX}.</p>', a="No. A part cannot be bigger than the whole. The whole is 9."),
     ],
     exit=[
@@ -124,8 +124,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Whole must be on top:</b> “Which circle holds all of them? That is the whole.” Turn the model.</li><li><b>Thinks only one split exists:</b> “Show me a different way.”</li></ul>
 <h4>If stuck</h4><p>Turn a real laminated model so the whole is not on top and ask again: “Where is the whole?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a laminated part-whole model and counters on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: name whole and parts, complete one model, say the stem. Leave the turned models and the “3 ways” / Tiny problems until one model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 5: the whole is 8. Shows: reads the model, says the stem.</li><li>The whole is 6: 2 different models (1 and 5, 4 and 2, 6 and 0...). Shows: finds more than one split.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: name whole and parts, complete one model, say the stem. Leave the turned models and the “3 ways” / find-the-mistake problems until one model is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 5: the whole is 8. Shows: reads the model, says the stem.</li></ul>
 <h4>Show call</h4><p>Show a model with the whole at the bottom (6 and 3 on top, 9 below): “Where is the whole? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.” “___ is the whole.”</p><h4>Support</h4><p>Counters on the tables. Students can put real counters in the printed circles before they draw or write.</p>""",
@@ -156,8 +156,8 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="Draw the whole from the parts.", say="“How many in all?”", ell="Frame: “2 is a part. 4 is a part. The whole is 6.”",
         tier2="Put 2 and 4 real counters in the parts, then slide them all up into the whole.", watch="Drawing 4 in the whole. Response: “The whole holds both parts. Count them all.”"),
-    _gd(point="The whole is not always on top.", say="“Which circle holds all of them?”", student="“Tiny is wrong. The whole is 5.”",
-        ell="Teach “on top” and “on the side” with gestures. Thumbs down for Tiny.", tier2="Forced choice: point to 2 circles: “Is this the whole or a part?”",
+    _gd(point="The whole is not always on top.", say="“Which circle holds all of them?”", student="“Jassim is wrong. The whole is 5.”",
+        ell="Teach “on top” and “on the side” with gestures. Thumbs down for Jassim.", tier2="Forced choice: point to 2 circles: “Is this the whole or a part?”",
         watch="Saying the top circle is the whole. Response: “Where do the lines join? That is the whole.”"),
     _gd(point="The whole can be at the bottom.", say="“Where do the 2 lines join?”", student="“7 is a part. 1 is a part. The whole is 8.”",
         ell="Teach “bottom” by pointing. Frame: “The whole is at the bottom.”", tier2="Turn a real laminated model upside down while they watch.",
@@ -189,9 +189,9 @@ for p, g in zip(L["youdo"], [
         tell="“Each model must be different. Count: is it still 5?”", ell="Frame: “___ is a part. ___ is a part. The whole is 5.”",
         tier2="Move 5 real counters between the 2 part circles.", watch="Parts that do not make 5 (like 3 and 3). Response: “Count both parts. Is it 5?”",
         reveals="Sees many splits of one whole. Skip if overloaded."),
-    _gd(point="★★★ A part is never bigger than the whole.", steps=["Look at the parts: 7 and 2.", "Is 7 bigger than 5? Yes.", "Tiny is wrong.", "Count 7 and 2: the whole is 9."],
-        tell="“The whole is all of it. A part cannot be bigger.”", ell="Thumbs down for wrong. Frame: “Tiny is wrong. The whole is ___.”",
-        tier2="Build 7 and 2 with cubes: can the whole be only 5?", watch="Agreeing with Tiny. Response: “Have you still got 7 in the whole?”",
+    _gd(point="★★★ A part is never bigger than the whole.", steps=["Look at the parts: 7 and 2.", "Is 7 bigger than 5? Yes.", "Ebtisam is wrong.", "Count 7 and 2: the whole is 9."],
+        tell="“The whole is all of it. A part cannot be bigger.”", ell="Thumbs down for wrong. Frame: “Ebtisam is wrong. The whole is ___.”",
+        tier2="Build 7 and 2 with cubes: can the whole be only 5?", watch="Agreeing with Ebtisam. Response: “Have you still got 7 in the whole?”",
         reveals="Knows the whole is the biggest. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -223,7 +223,7 @@ add_intros(L,
     youdo=["In this problem we find the parts and the whole: bees and ants.", "In this problem we draw the whole: 1 and 2.",
            "In this problem we draw the whole: 3 and 3.", "In this problem we find the whole on the side.",
            "In this problem we find the whole at the bottom.", "In this problem we find the whole: 4 and 4.",
-           "In this problem we split 5 in 3 ways.", "In this problem we check Tiny's model."],
+           "In this problem we split 5 in 3 ways.", "In this problem we check Ebtisam's model."],
     exit=["In this problem we find the whole: 3 and 5.", "In this problem we split 6 in 2 ways."])
 PW = lambda w, a, b: {"k": "partwhole", "whole": w, "parts": [a, b]}
 add_tools(L, "prereq", [[{"k": "counters", "n": 6}], [{"k": "counters", "n": 7}], [PW(7, 4, 3)]])
@@ -248,7 +248,7 @@ for k, i, w, a, b in [("wedo", 2, None, 7, 1), ("youdo", 4, None, 5, 4), ("youdo
     L[k][i]["svg"] = pwm(w, a, b, orient="up" if (k, i) in (("wedo", 2), ("youdo", 4)) else "down", write=w is None)
 L["wedo"][2].update(work=f'<p class="frame">Whole: {BOX}</p>', prompt="The whole is at the bottom. Write it.")
 L["youdo"][0]["work"] = f'<p class="frame">{BOX} bees. {BOX} ant.</p>'
-L["wedo"][1].update(work=yes_no(), prompt="Tiny says: “The whole is always on top.” Is Tiny right? Circle Yes or No.")
+L["wedo"][1].update(work=yes_no(), prompt="Jassim says: “The whole is always on top.” Is Jassim right? Circle Yes or No.")
 L["youdo"][7]["work"] = yes_no()
 L["ido"][1].update(prompt="7 cubes. Show 2 ways.", svg=svg.side_by_side(pwm(7, 1, 6, r=40), pwm(7, 5, 2, r=40), gap=40),
                    work=f'<p class="frame">The whole is always {BOX}.</p>', a="1 and 6, 5 and 2. The whole is always 7.")
@@ -307,7 +307,7 @@ add_support(L, {
     "wedo": [
         S(*MAT(6, 2, 4), "“2 and 4 make the whole, 6.”", [PW(6, 2, 4)]),
         S(["Lay a paper mat with the whole on the left side.", "Put 4 and 1 counters in the parts, 5 in the whole.", "Turn the mat around: the whole is still the circle both lines join."],
-          ["Draw the model turned on its side.", "Trace both lines with a finger to where they meet.", "Ring that circle: the whole."], "“The whole is not always on top. Tiny is wrong.”", [PW(5, 4, 1)]),
+          ["Draw the model turned on its side.", "Trace both lines with a finger to where they meet.", "Ring that circle: the whole."], "“The whole is not always on top. Jassim is wrong.”", [PW(5, 4, 1)]),
         S(*MAT(8, 7, 1), "“The lines join at the bottom: that is the whole, 8.”", [PW(8, 7, 1)]),
     ],
     "youdo": [
@@ -316,7 +316,7 @@ add_support(L, {
         S(*MAT(8, 2, 6), "“The whole is on the side: 8.”", [PW(8, 2, 6)]),
         S(*MAT(9, 5, 4), "“5 and 4 make 9. The whole is at the bottom.”", [PW(9, 5, 4), {"k": "tenframe", "count": 9, "frames": 1}]),
         S(["Put 7 counters in one part and 2 in the other.", "Slide them into the whole: 9, not 5.", "A part can not be bigger than the whole."], ["Draw 7 dots and 2 dots in the parts.", "Count all: 9.", "Circle No."],
-          "“Tiny is wrong. The whole is all of it: 9.”", [PW(9, 7, 2)]),
+          "“Ebtisam is wrong. The whole is all of it: 9.”", [PW(9, 7, 2)]),
     ],
     "exit": [
         S(MAT(8, 3, 5)[0] + ["(Reteach after the exit ticket.)"], MAT(8, 3, 5)[1], "“3 and 5 make 8.”", [PW(8, 3, 5)]),
@@ -431,7 +431,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ is a part.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '___ is a part.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'The whole is ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}], correct_when='Says it: 2 is a part. 4 is a part. The whole is 6.', tool={'k': 'partwhole', 'whole': '?', 'parts': [2, 4], 'answer': 6}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No, Tiny is wrong. The whole is on the left: 5. 4 is a part. 1 is a part.', tool={'k': 'partwhole', 'whole': 5, 'parts': [4, 1]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jassim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No, Jassim is wrong. The whole is on the left: 5. 4 is a part. 1 is a part.', tool={'k': 'partwhole', 'whole': 5, 'parts': [4, 1]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ is a part.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}, {'prompt': '___ is a part.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': 'The whole is ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says it: 7 is a part. 1 is a part. The whole is 8.', tool={'k': 'partwhole', 'whole': '?', 'parts': [7, 1], 'answer': 8}),
     ],
     "youdo": [
@@ -439,7 +439,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ is a part.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '___ is a part.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'The whole is ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says it: 1 is a part. 2 is a part. The whole is 3.', tool={'k': 'partwhole', 'whole': '?', 'parts': [1, 2], 'answer': 3}),
         dict(mode='say', prompt='Tell me the parts and the whole.', frame='___ is a part. ___ is a part.', correct_when='Says it: 8 is the whole. 2 is a part. 6 is a part.', tool={'k': 'partwhole', 'whole': '?', 'parts': [2, 6], 'answer': 8}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ is a part.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '___ is a part.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'The whole is ___.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}], correct_when='Says it: 5 is a part. 4 is a part. The whole is 9.', tool={'k': 'partwhole', 'whole': '?', 'parts': [5, 4], 'answer': 9}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. A part cannot be bigger than the whole. The whole is 9.', tool={'k': 'partwhole', 'whole': 9, 'parts': [7, 2]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ebtisam right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. A part cannot be bigger than the whole. The whole is 9.', tool={'k': 'partwhole', 'whole': 9, 'parts': [7, 2]}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ is a part.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '___ is a part.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'The whole is ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says it: 3 is a part. 5 is a part. The whole is 8.', tool={'k': 'partwhole', 'whole': '?', 'parts': [3, 5], 'answer': 8}),

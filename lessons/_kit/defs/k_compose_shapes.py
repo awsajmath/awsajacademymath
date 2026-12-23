@@ -100,13 +100,13 @@ L = dict(
         dict(stars=2, prompt="Draw 1 line. Make 2 rectangles.", svg=tiles([(sq(0, 0), "white")], cell=100, mode="outline", out=SQ), a="a line across the middle (or down the middle)"),
         dict(stars=2, prompt="Count the squares.", svg=tiles([(sq(0, 0), "orange"), (sq(1, 0), "orange"), (sq(2, 0), "orange"), (sq(1, 1), "orange")], cell=C, mode="dash", out=TSHAPE),
              work=fr("{S}"), a="4"),
-        dict(stars=3, prompt="Circle True or False. Tiny joins 2 squares. Tiny says: “It is a triangle.”", svg=tiles([(sq(0, 0), "blue"), (sq(1, 0), "blue")], cell=C),
+        dict(stars=3, prompt="Circle True or False. Badr joins 2 squares. Badr says: “It is a triangle.”", svg=tiles([(sq(0, 0), "blue"), (sq(1, 0), "blue")], cell=C),
              work=TF, a="False. 2 squares make a rectangle."),
         dict(stars=3, prompt="Count the triangles in the rectangle.", svg=tiles([(tri(0, 0, "bl"), "green"), (tri(0, 0, "tr"), "green"), (tri(1, 0, "br"), "green"), (tri(1, 0, "tl"), "green")],
              cell=C, mode="dash", out=rect(0, 0, 2, 1)), work=fr("{S}"), a="4"),
     ],
     exit=[
-        dict(wide=True, prompt="Circle the shape the 2 triangles make.", svg=join(P([(0, 0), (2, 0), (0, 1)], "pink"), P([(2, 0), (2, 1), (0, 1)], "pink")), work=choices(["rectangle", "circle"]), a="rectangle"),
+        dict(wide=True, prompt="Circle the shape the 2 triangles make.", svg=join(P([(0, 0), (2, 0), (0, 1)], "pink"), P([(2, 0), (2, 1), (0, 1)], "pink")), work=choices(["rectangle", "square"]), a="rectangle"),
         dict(wide=True, prompt="Count the squares in the rectangle.", svg=tiles([(sq(i, 0), "green") for i in range(4)], cell=C, mode="dash", out=rect(0, 0, 4, 1)), work=fr("{S}"), a="4"),
     ],
 )
@@ -131,7 +131,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A joins 2 pieces. B names the shape: “___ and ___ make a ___.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>Calls the rectangle a square:</b> “Are all the sides the same?”</li><li><b>Counts a piece twice:</b> “Touch each piece once.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper triangles and squares on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: join 2 pieces and name the shape; count the pieces. Leave Tiny and the 4-triangle rectangle until secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: join 2 pieces and name the shape; count the pieces. Leave Badr and the 4-triangle rectangle until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 triangles make a rectangle. Shows: composes a shape.</li><li>4 squares in a rectangle. Shows: sees the pieces in a larger shape.</li></ul>
 <h4>Show call</h4><p>Show 2 triangles joined at a corner only. “Did they make a square? How do you know?” (No: the long sides must touch.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -192,8 +192,8 @@ for p, g in zip(L["youdo"], [
         point="★★ Decompose a square.", tell="“Go across the middle, not corner to corner.”", ell="Frame: “I made 2 rectangles.”", tier2="Fold a paper square in half.", watch="Corner to corner (triangles). Response: “That makes triangles. Go across.”"),
     _gd(intro="In this problem we count the squares in a new shape.", steps=["Find the dashed lines.", "Touch each square: top row, then bottom.", "Write 4."], tools=[{"k": "grid", "cols": 3, "rows": 2}],
         point="★★ Count pieces in a larger shape.", tell="“Count the top row, then the square under it.”", ell="Choral count.", tier2="Lay real squares on it.", watch="Writing 3. Response: “Look under the top row.”"),
-    _gd(intro="In this problem Tiny joins 2 squares. Is it a triangle?", steps=["Count the sides of the new shape: 4.", "A triangle has 3 sides.", "Circle False."], tools=[SH("square", "rectangle")],
-        point="★★★ Name the larger shape.", tell="“Count the sides first.”", ell="Frame: “Tiny is wrong. It is a rectangle.”", tier2="Join 2 real squares.",
+    _gd(intro="In this problem Badr joins 2 squares. Is it a triangle?", steps=["Count the sides of the new shape: 4.", "A triangle has 3 sides.", "Circle False."], tools=[SH("square", "rectangle")],
+        point="★★★ Name the larger shape.", tell="“Count the sides first.”", ell="Frame: “Badr is wrong. It is a rectangle.”", tier2="Join 2 real squares.",
         watch="Circling True. Response: “How many sides does a triangle have?”", reveals="Names a composed shape. Skip if overloaded."),
     _gd(intro="In this problem we count the triangles in a rectangle.", steps=["Find the dashed lines.", "Count the triangles in the left square: 2.", "Count the right square: 2.", "Write 4."],
         tools=[SH("rectangle", "right triangle")], point="★★★ See 4 pieces.", tell="“Count one square at a time.”", ell="Frame: “I see 4 triangles.”", tier2="Color each piece as you count.",
@@ -201,7 +201,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem 2 triangles make a larger shape.", steps=["Join the long sides.", "Count the sides: 2 long, 2 short.", "Circle rectangle."], tools=[SH("right triangle", "rectangle")],
-        point="Compose a rectangle: the 2 long sides join, and the new shape has 2 long and 2 short sides.", reveals="Rectangle.", ell="Read the prompt aloud.", tier2="Allow 2 paper triangles.", watch="Circling circle. Note it for tomorrow."),
+        point="Compose a rectangle: the 2 long sides join, and the new shape has 2 long and 2 short sides.", reveals="Rectangle.", ell="Read the prompt aloud.", tier2="Allow 2 paper triangles.", watch="Circling square: 2 triangles do not always make a square. Look for 2 long and 2 short sides. Note it for tomorrow."),
     _gd(intro="In this problem we count the squares in a rectangle.", steps=["Touch each square.", "Write 4."], tools=[{"k": "grid", "cols": 4, "rows": 1}],
         point="See the pieces.", reveals="4.", ell="Read the prompt aloud.", tier2="Allow a counter in each square.", watch="Writing 5 (counts lines). Note it for tomorrow."),
 ]): p["guide"] = g
@@ -268,7 +268,7 @@ add_support(L, {
           "“A line across the middle makes 2 rectangles, each long and thin.”", [SH("square", "rectangle"), GR(2, 2)]),
         CNT(4, "square", "shape", [PB(["square"] * 4), GR(3, 2)]),
         S(["Give 2 paper squares.", "Join them. Count the sides: 4."], ["Draw 2 squares side by side.", "Trace round the outside. Count the sides: 4."],
-          "“A triangle has 3 sides. This shape has 4: a rectangle. Tiny is wrong.”", [PB(["square", "square"], "rectangle"), SH("triangle", "rectangle")]),
+          "“A triangle has 3 sides. This shape has 4: a rectangle. Badr is wrong.”", [PB(["square", "square"], "rectangle"), SH("triangle", "rectangle")]),
         CNT(4, "triangle", "rectangle", [GR(2, 1), SH("rectangle", "right triangle")]),
     ],
     "exit": [
@@ -342,7 +342,7 @@ set_best(L, {
         [{"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["rectangle", "right triangle"]}, {"k": "partition", "shape": "rectangle", "parts": 2}],
     ],
     "exit": [
-        [{"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["right triangle", "rectangle"]}, {"k": "partition", "shape": "rectangle", "parts": 2}],
+        [{"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [0, 2]], [[4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["right triangle", "rectangle"]}, {"k": "partition", "shape": "rectangle", "parts": 2}],
         [{"k": "grid", "cols": 4, "rows": 1}, {"k": "areatiles", "cols": 4, "rows": 1}, {"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}],
     ],
 })
@@ -380,7 +380,7 @@ set_support_tools(L, {
         ({"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["rectangle", "right triangle"]}),
     ],
     "exit": [
-        ({"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}),
+        ({"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [0, 2]], [[4, 0], [4, 2], [0, 2]]], "show": ["sides"]}),
         ({"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "grid", "cols": 4, "rows": 1}),
     ],
 })
@@ -418,11 +418,11 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'patternblocks', 'pieces': ['big triangle', 'big triangle 2'], 'outline': 'triangle', 'set': 'tangram'}),
         dict(mode='build', prompt='Use shape blocks to make 2 rectangles from a square.', correct_when='Builds it: a line across the middle (or down the middle)', tool={'k': 'partition', 'shape': 'square', 'parts': 2, 'cut': 'line'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many squares with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'grid', 'cols': 3, 'rows': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 2 squares make a rectangle.', tool={'k': 'patternblocks', 'pieces': ['square'], 'outline': 'rectangle'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Badr right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 2 squares make a rectangle.', tool={'k': 'patternblocks', 'pieces': ['square'], 'outline': 'rectangle'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'patternblocks', 'pieces': ['big triangle', 'big triangle 2'], 'outline': 'square', 'set': 'tangram'}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to the shape the 2 triangles make.', correct_when='Points to rectangle', tool={'k': 'patternblocks', 'pieces': ['big triangle', 'big triangle 2'], 'outline': 'square', 'set': 'tangram'}),
+        dict(mode='point', prompt='Point to the shape the 2 triangles make.', correct_when='Points to rectangle', tool={'k': 'geoboard', 'size': 6, 'shapes': [[[0, 0], [4, 0], [0, 2]], [[4, 0], [4, 2], [0, 2]]], 'show': ['sides']}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'grid', 'cols': 4, 'rows': 1}),
     ],
 })

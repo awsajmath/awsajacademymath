@@ -1,0 +1,444 @@
+{
+ "pre-0": {
+  "goal": "We find: 46 rounded to the nearest 10.",
+  "steps": [
+   "46 is between 40 and 50.",
+   "Mark halfway: 45.",
+   "46 is after halfway.",
+   "46 is nearer 50 than 40.",
+   "So 46 rounds to 50."
+  ],
+  "why": "46 is after halfway, 45, so it is nearer 50.",
+  "say": [
+   "46 is between 40 and 50.",
+   "It is after halfway.",
+   "46 rounds to 50."
+  ],
+  "answer": "46 rounds to 50."
+ },
+ "warm-1": {
+  "goal": "We find: QR 2 and 45 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 2 is 200 dh.",
+   "Write 2 in the hundreds.",
+   "Write the 45 dh in the tens and ones: 4 tens, 5 ones.",
+   "200 + 45 = 245.",
+   "So QR 2 and 45 dh = 245 dh."
+  ],
+  "why": "Riyals are hundreds of dirhams: 200 dh and 45 dh make 245 dh.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 2 is 200 dh.",
+   "It is 245 dh."
+  ],
+  "answer": "QR 2 and 45 dh = 245 dh."
+ },
+ "pre-2": {
+  "goal": "We find: QR 3 and 40 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 3 is 300 dh.",
+   "Write 3 in the hundreds.",
+   "Write the 40 dh in the tens and ones: 4 tens, 0 ones.",
+   "300 + 40 = 340.",
+   "So QR 3 and 40 dh = 340 dh."
+  ],
+  "why": "Riyals are hundreds of dirhams: 300 dh and 40 dh make 340 dh.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 3 is 300 dh.",
+   "It is 340 dh."
+  ],
+  "answer": "QR 3 and 40 dh = 340 dh."
+ },
+ "ido-0": {
+  "goal": "We find: QR 6 and 55 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 6 and 55 dh is between QR 6 and QR 7.",
+   "Mark halfway: QR 6 and 50 dh.",
+   "55 dh is more than 50 dh. It is after halfway.",
+   "QR 6 and 55 dh is closer to QR 7 than QR 6.",
+   "So QR 6 and 55 dh is about QR 7."
+  ],
+  "why": "QR 6 and 55 dh is after halfway, QR 6 and 50 dh, so it is closer to QR 7.",
+  "say": [
+   "Between QR 6 and QR 7.",
+   "It is after halfway.",
+   "It rounds to QR 7."
+  ],
+  "answer": "QR 6 and 55 dh is about QR 7."
+ },
+ "ido-1": {
+  "goal": "We find: 234 dh rounded to the nearest 10 dirhams.",
+  "steps": [
+   "234 dh is between 230 dh and 240 dh.",
+   "Mark halfway: 235 dh.",
+   "234 dh is before halfway.",
+   "234 dh is nearer 230 dh than 240 dh.",
+   "So 234 dh is about 230 dh."
+  ],
+  "why": "234 is before halfway, 235, so it is nearer 230 dh.",
+  "say": [
+   "234 is between 230 and 240.",
+   "It is before halfway.",
+   "It rounds to 230 dh."
+  ],
+  "answer": "234 dh is about 230 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: QR 8 and 49 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 8 and 49 dh is between QR 8 and QR 9.",
+   "Mark halfway: QR 8 and 50 dh.",
+   "49 dh is less than 50 dh. It is before halfway.",
+   "QR 8 and 49 dh is nearer QR 8 than QR 9.",
+   "So QR 8 and 49 dh is about QR 8."
+  ],
+  "why": "QR 8 and 49 dh is before halfway, QR 8 and 50 dh, so it is nearer QR 8.",
+  "say": [
+   "Between QR 8 and QR 9.",
+   "It is before halfway.",
+   "It rounds to QR 8."
+  ],
+  "answer": "QR 8 and 49 dh is about QR 8."
+ },
+ "wedo-1": {
+  "goal": "We find: 395 dh rounded to the nearest 10 dirhams.",
+  "steps": [
+   "395 dh is between 390 dh and 400 dh.",
+   "Mark halfway: 395 dh.",
+   "395 dh is exactly halfway.",
+   "Halfway rounds up to 400 dh.",
+   "So 395 dh is about 400 dh."
+  ],
+  "why": "395 is exactly halfway between 390 and 400, and halfway rounds up.",
+  "say": [
+   "395 is between 390 and 400.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "It rounds to 400 dh."
+  ],
+  "answer": "395 dh is about 400 dh.",
+  "note": "The card's own See it line says 395 is past halfway; 395 dh is exactly halfway between 390 dh and 400 dh, and halfway rounds up. The key (400 dh) is right."
+ },
+ "youdo-0": {
+  "goal": "We find: QR 5 and 20 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 5 and 20 dh is between QR 5 and QR 6.",
+   "Mark halfway: QR 5 and 50 dh.",
+   "20 dh is less than 50 dh. It is before halfway.",
+   "QR 5 and 20 dh is nearer QR 5 than QR 6.",
+   "So QR 5 and 20 dh is about QR 5."
+  ],
+  "why": "QR 5 and 20 dh is before halfway, QR 5 and 50 dh, so it is nearer QR 5.",
+  "say": [
+   "Between QR 5 and QR 6.",
+   "It is before halfway.",
+   "It rounds to QR 5."
+  ],
+  "answer": "QR 5 and 20 dh is about QR 5."
+ },
+ "exit-0": {
+  "goal": "We find: QR 6 and 55 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 6 and 55 dh is between QR 6 and QR 7.",
+   "Mark halfway: QR 6 and 50 dh.",
+   "55 dh is more than 50 dh. It is after halfway.",
+   "QR 6 and 55 dh is nearer QR 7 than QR 6.",
+   "So QR 6 and 55 dh is about QR 7."
+  ],
+  "why": "QR 6 and 55 dh is after halfway, QR 6 and 50 dh, so it is nearer QR 7.",
+  "say": [
+   "Between QR 6 and QR 7.",
+   "It is after halfway.",
+   "It rounds to QR 7."
+  ],
+  "answer": "QR 6 and 55 dh is about QR 7.",
+  "note": "The Exit key is empty in the lesson data; the answer (QR 7) is worked out and agrees with the card's teaching point."
+ },
+ "youdo-1": {
+  "goal": "We find: QR 7 and 80 dh rounded to the nearest riyal.",
+  "steps": [
+   "QR 7 and 80 dh is between QR 7 and QR 8.",
+   "Mark halfway: QR 7 and 50 dh.",
+   "80 dh is more than 50 dh. It is after halfway.",
+   "QR 7 and 80 dh is nearer QR 8 than QR 7.",
+   "So QR 7 and 80 dh is about QR 8."
+  ],
+  "why": "QR 7 and 80 dh is after halfway, QR 7 and 50 dh, so it is nearer QR 8.",
+  "say": [
+   "Between QR 7 and QR 8.",
+   "It is after halfway.",
+   "It rounds to QR 8."
+  ],
+  "answer": "QR 7 and 80 dh is about QR 8."
+ },
+ "youdo-2": {
+  "goal": "We find: 146 dh rounded to the nearest 10 dirhams.",
+  "steps": [
+   "146 dh is between 140 dh and 150 dh.",
+   "Mark halfway: 145 dh.",
+   "146 dh is after halfway.",
+   "146 dh is nearer 150 dh than 140 dh.",
+   "So 146 dh is about 150 dh."
+  ],
+  "why": "146 is after halfway, 145, so it is nearer 150 dh.",
+  "say": [
+   "146 is between 140 and 150.",
+   "It is after halfway.",
+   "It rounds to 150 dh."
+  ],
+  "answer": "146 dh is about 150 dh."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 352 rounded to the nearest 100.",
+  "steps": [
+   "352 is between 300 and 400.",
+   "Mark halfway: 350.",
+   "352 is after halfway.",
+   "352 is nearer 400 than 300.",
+   "So 352 rounds to 400."
+  ],
+  "why": "352 is after halfway, 350, so it is nearer 400.",
+  "say": [
+   "352 is between 300 and 400.",
+   "It is after halfway.",
+   "352 rounds to 400."
+  ],
+  "answer": "352 rounds to 400."
+ },
+ "warm-3": {
+  "goal": "We find: 1,000 − 350 = .",
+  "steps": [
+   "Write 1,000 over 350, ones under ones.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 0 is less than 5. No hundreds: exchange 1 thousand for 10 hundreds.",
+   "Then 1 hundred for 10 tens: 9 hundreds, 10 tens.",
+   "Tens: 10 − 5 = 5. Hundreds: 9 − 3 = 6.",
+   "So 1,000 − 350 = 650."
+  ],
+  "why": "1 thousand is 10 hundreds and 1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No hundreds: I exchange 1 thousand.",
+   "1,000 − 350 = 650."
+  ],
+  "answer": "1,000 − 350 = 650."
+ },
+ "pre-1": {
+  "goal": "We find: what is halfway between QR 6 and QR 7?",
+  "steps": [
+   "QR 6 to QR 7 is 100 dh.",
+   "Half of 100 dh is 50 dh.",
+   "So halfway is QR 6 and 50 dh."
+  ],
+  "why": "50 dh is the same distance from QR 6 and from QR 7.",
+  "say": [
+   "100 dh apart.",
+   "Half is 50 dh.",
+   "QR 6 and 50 dh."
+  ],
+  "answer": "QR 6 and 50 dh is halfway."
+ },
+ "wedo-3": {
+  "goal": "We find: the best estimate of QR 4 and 12 dh + QR 5 and 89 dh.",
+  "steps": [
+   "QR 4 and 12 dh is about QR 4.",
+   "QR 5 and 89 dh is about QR 6.",
+   "4 + 6 = 10.",
+   "So circle b) QR 10."
+  ],
+  "why": "12 dh is less than 50 dh: rest. 89 dh is more than 50 dh: up.",
+  "say": [
+   "Round to QR 4 and QR 6.",
+   "4 + 6 = 10.",
+   "Circle QR 10."
+  ],
+  "answer": "The best estimate is b) QR 10.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[4, "QR 4", "r"], [6, "QR 6", "b"]], "top": "about QR 10"}]}, {"k": "gk", "p": [["opt", ["a) QR 9", ["b) QR 10", "now"], "c) QR 11"], {"per": 4}]]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: about how much is QR 3 and 10 dh + QR 4 and 95 dh?",
+  "steps": [
+   "QR 3 and 10 dh is about QR 3.",
+   "QR 4 and 95 dh is about QR 5.",
+   "So 3 + 5 = 8. The total is about QR 8."
+  ],
+  "why": "10 dh is less than 50 dh: rest. 95 dh is more than 50 dh: up.",
+  "say": [
+   "Round to QR 3 and QR 5.",
+   "3 + 5 = 8.",
+   "About QR 8."
+  ],
+  "answer": "The total is about QR 8.",
+  "keep": [0, 1, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [5, "QR 5", "b"]], "top": "about QR 8"}]}]
+ },
+ "youdo-4": {
+  "goal": "We decide: does QR 6 and 50 dh round to QR 6?",
+  "steps": [
+   "QR 6 and 50 dh is between QR 6 and QR 7.",
+   "It is halfway. Halfway rounds up.",
+   "It rounds to QR 7, not QR 6.",
+   "So circle False."
+  ],
+  "why": "50 dh is halfway, and the rule is: 5 or more, up.",
+  "say": [
+   "50 dh is halfway.",
+   "Halfway rounds up.",
+   "It rounds to QR 7."
+  ],
+  "answer": "False. QR 6 and 50 dh is halfway, and halfway rounds up to QR 7."
+ },
+ "youdo-5": {
+  "goal": "We decide: which amounts round to QR 4?",
+  "steps": [
+   "QR 3 and 60 dh is past halfway: up to QR 4. Yes.",
+   "QR 4 and 45 dh is before halfway: QR 4. Yes.",
+   "QR 4 and 50 dh is halfway: up to QR 5. No.",
+   "QR 3 and 49 dh is before halfway: QR 3. No.",
+   "So circle QR 3 and 60 dh and QR 4 and 45 dh."
+  ],
+  "why": "50 dh or more rounds up. Less than 50 dh rests.",
+  "say": [
+   "50 dh or more: up.",
+   "Less than 50 dh: rest.",
+   "Circle 2 amounts."
+  ],
+  "answer": "QR 3 and 60 dh and QR 4 and 45 dh round to QR 4."
+ },
+ "youdo-6": {
+  "goal": "We decide: is QR 12 enough for the 3 things?",
+  "steps": [
+   "The book is about QR 6.",
+   "The juice is about QR 2. The cap is about QR 4.",
+   "6 + 2 + 4 = 12.",
+   "The exact total is QR 11 and 85 dh. It is less than QR 12.",
+   "So the total is about QR 12. Circle yes."
+  ],
+  "why": "The exact total, QR 11 and 85 dh, is less than QR 12.",
+  "say": [
+   "Round each price.",
+   "6 + 2 + 4 = 12.",
+   "Yes, it is enough."
+  ],
+  "answer": "The total is about QR 12. Yes, QR 12 is enough.",
+  "keep": [1, 2, 3, {"k": "bar", "rows": [{"lab": "Omar has", "parts": [[12, "QR 12", "p"]]}, {"lab": "exact", "parts": [[11.85, "QR 11 and 85 dh", "g"]]}]}, {"k": "gk", "p": [["bar", [["Omar has", [[12, "QR 12", "p"]]], ["prices", [[6, "QR 6", "r"], [2, "QR 2", "b"], [4, "QR 4", "g"]]]]], ["eq", "about QR {b:12}", 36], ["opt", [["yes", "now"], ["no", "dim"]]]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: about how much change does Huda get?",
+  "steps": [
+   "QR 8 and 95 dh is about QR 9.",
+   "Change is the part that is left: 20 − 9.",
+   "So 20 − 9 = 11. Huda gets about QR 11."
+  ],
+  "why": "The bag is about QR 9, and 9 + 11 = 20.",
+  "say": [
+   "The bag is about QR 9.",
+   "20 − 9 = 11.",
+   "About QR 11 change."
+  ],
+  "answer": "Huda gets about QR 11 change.",
+  "keep": [2, {"k": "bar", "rows": [{"parts": [[9, "bag: QR 9", "r"], [11, "change: ?", "y", "d"]], "top": "QR 20"}]}, {"k": "bar", "rows": [{"parts": [[9, "bag: QR 9", "r"], [11, "change: QR 11", "g"]], "top": "QR 20"}]}]
+ },
+ "ido-2": {
+  "goal": "We find: about how much the 2 things cost in all.",
+  "steps": [
+   "QR 4 and 85 dh is nearer to QR 5.",
+   "QR 2 and 70 dh is nearer to QR 3.",
+   "Add the rounded prices.",
+   "So QR 5 + QR 3 = QR 8. The total is about QR 8."
+  ],
+  "why": "50 dh or more rounds up to the next riyal. Whole riyals are easy to add.",
+  "say": [
+   "The juice is about 5 riyals.",
+   "The notebook is about 3 riyals.",
+   "The total is about 8 riyals."
+  ],
+  "answer": "QR 5 + QR 3 = QR 8. The total cost is about QR 8.",
+  "pic": {
+   "fp": "1dr5y56",
+   "make": [
+    ["Make the price of the juice with play money: QR 4 and 85 dh.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"]], ["mon", ["c50", "c25", "c10"], {"lab": "85 dh"}]]}],
+    ["85 dh is more than 50 dh. Put a QR 1 note in place of the coins.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"]], ["mon", ["c50", "c25", "c10"], {"x": [0, 1, 2]}], ["mon", ["n1"], {"lab": "one more QR 1"}]]}],
+    ["Do the same for the notebook, QR 2 and 70 dh.", {"k": "gk", "p": [["mon", ["n1", "n1"]], ["mon", ["c50", "c10", "c10"], {"x": [0, 1, 2]}], ["mon", ["n1"], {"lab": "one more QR 1"}]]}],
+    ["Put the rounded amounts together. About how many riyals is it?", {"k": "gk", "p": [["row", ["mon", ["n5"], {"lab": "juice"}], ["mon", ["n1", "n1", "n1"], {"lab": "notebook"}], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the 2 prices. Read the riyals and the dirhams.", {"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"], ["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189]}],
+    ["The juice is QR 4 and 85 dh. 85 dh is more than half a riyal. It is nearer to QR 5.", [{"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 5], "pts": [[4.85, "juice", "o"]], "half": 4.5}]],
+    ["The notebook is QR 2 and 70 dh. It is nearer to QR 3.", [{"k": "own", "marks": [["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[2.7, "notebook", "b"]], "half": 2.5}]],
+    ["Draw a bar with the 2 rounded prices.", [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "o"], [3, "QR 3", "b"]], "top": "?"}]}]],
+    ["So write the 2 rounded prices. Add them to estimate the total.", [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "eq", "rows": ["QR ? + QR ? = QR ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is QR 10 enough for the 2 things?",
+  "steps": [
+   "QR 6 and 95 dh is about QR 7.",
+   "QR 2 and 80 dh is about QR 3.",
+   "We rounded both prices up. The real cost is a little less than the estimate.",
+   "So QR 7 + QR 3 = QR 10. The real cost is less. Yes, QR 10 is enough."
+  ],
+  "why": "When we round both prices up, the real cost is less than the estimate.",
+  "say": [
+   "About 7 riyals and 3 riyals.",
+   "The estimate is 10 riyals.",
+   "The real cost is less.",
+   "10 riyals is enough."
+  ],
+  "answer": "About QR 7 + QR 3 = QR 10. Yes, QR 10 is enough.",
+  "pic": {
+   "fp": "1shtckw",
+   "make": [
+    ["Make the price of the cap with play money: QR 6 and 95 dh.", {"k": "gk", "p": [["mon", ["n5", "n1"]], ["mon", ["c50", "c25", "c10", "c10"], {"lab": "95 dh"}]]}],
+    ["95 dh is almost 1 riyal. Put a QR 1 note in place of the coins.", {"k": "gk", "p": [["mon", ["n5", "n1"]], ["mon", ["c50", "c25", "c10", "c10"], {"x": [0, 1, 2, 3]}], ["mon", ["n1"], {"lab": "one more QR 1"}]]}],
+    ["Do the same for the pencil, QR 2 and 80 dh.", {"k": "gk", "p": [["mon", ["n1", "n1"]], ["mon", ["c50", "c10", "c10", "c10"], {"x": [0, 1, 2, 3]}], ["mon", ["n1"], {"lab": "one more QR 1"}]]}],
+    ["Put the rounded amounts next to Sara's QR 10. Is it enough?", {"k": "gk", "p": [["mon", ["n10"], {"lab": "Sara"}], ["row", ["mon", ["n5", "n1", "n1"], {"lab": "cap"}], ["mon", ["n1", "n1", "n1"], {"lab": "pencil"}], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the 2 prices. Sara has QR 10. Read the riyals and the dirhams.", {"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"], ["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189]}],
+    ["The cap is QR 6 and 95 dh. It is nearer to QR 7.", [{"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 6, "hi": 7, "step": 0.1, "lab": [6, 7], "pts": [[6.95, "cap", "r"]], "half": 6.5}]],
+    ["The pencil is QR 2 and 80 dh. It is nearer to QR 3.", [{"k": "own", "marks": [["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[2.8, "pencil", "o"]], "half": 2.5}]],
+    ["Put Sara's QR 10 under the estimate. We rounded both prices up. The real cost is a little less.", [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "bar", "rows": [{"lab": "estimate", "parts": [[7, "QR 7", "o"], [3, "QR 3", "b"]]}, {"lab": "Sara", "parts": [[10, "QR 10", "p"]]}]}]],
+    ["So write the 2 rounded prices and add. Then circle yes or no.", [{"k": "eq", "rows": ["QR ? + QR ? = QR ?"]}, {"k": "cards", "items": ["yes", "no"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 6, "hi": 7, "step": 0.1, "lab": [6, 7], "pts": [[6.95, "cap", "r"]], "half": 6.5}],
+    [{"k": "own", "marks": [["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[2.8, "pencil", "o"]], "half": 2.5}],
+    [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "bar", "rows": [{"lab": "estimate", "parts": [[7, "QR 7", "o"], [3, "QR 3", "b"]]}, {"lab": "Sara", "parts": [[10, "QR 10", "p"]]}]}],
+    [{"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"], ["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 190}, {"k": "gk", "p": [["eq", "QR {b:7} + QR {b:3} = QR {b:10}", 36]]}, {"k": "cards", "items": ["yes", "no"], "now": [0]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: an estimate of the total.",
+  "steps": [
+   "QR 4 and 85 dh: 85 dh is after halfway (50 dh). It is about QR 5.",
+   "QR 2 and 70 dh: 70 dh is after halfway. It is about QR 3.",
+   "Add: QR 5 + QR 3.",
+   "So the total is about QR 8."
+  ],
+  "why": "Each amount is nearer the next riyal.",
+  "say": [
+   "85 dh is more than 50 dh.",
+   "QR 5 + QR 3.",
+   "It is about QR 8."
+  ],
+  "answer": "The total is about QR 8.",
+  "keep": [[{"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": "ends", "half": 4.5, "pts": [[4.85, "85 dh", "r"]], "ring": [5]}, {"k": "gk", "p": [["eq", "QR 4 and 85 dh is about QR 5", 32]]}], [{"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": "ends", "half": 2.5, "pts": [[2.7, "70 dh", "r"]], "ring": [3]}, {"k": "gk", "p": [["eq", "QR 2 and 70 dh is about QR 3", 32]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "QR 5", "b"], [3, "QR 3", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "5 + 3 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "QR 5", "b"], [3, "QR 3", "g"]], "top": "QR 8"}]}, {"k": "gk", "p": [["eq", "5 + 3 = {b:8}", 36], ["eq", "about {b:QR 8}", 36]]}]]
+ }
+}

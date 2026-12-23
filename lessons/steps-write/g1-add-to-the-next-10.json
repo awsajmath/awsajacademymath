@@ -1,0 +1,423 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 2 = ?",
+  "steps": [
+   "Start at 8.",
+   "Count on 2: 9, 10.",
+   "So 8 + 2 = 10."
+  ],
+  "why": "8 and 2 make 10. They fill the ten frame.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 + 2 = 10."
+  ],
+  "answer": "8 + 2 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 60 + 30 = ?",
+  "steps": [
+   "60 is 6 tens. 30 is 3 tens.",
+   "Think 6 + 3 = 9.",
+   "9 tens is 90.",
+   "So 60 + 30 = 90."
+  ],
+  "why": "6 + 3 = 9, so 6 tens + 3 tens = 9 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "30 is 3 tens.",
+   "6 + 3 = 9.",
+   "60 + 30 = 90."
+  ],
+  "answer": "60 + 30 = 90."
+ },
+ "warm-1": {
+  "goal": "We find: 4 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 4 tens in 10s. Touch each one.",
+   "So 4 tens is 40."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40.",
+   "4 tens is 40."
+  ],
+  "answer": "4 tens is 40."
+ },
+ "pre-1": {
+  "goal": "We find: how many ones are in 57?",
+  "steps": [
+   "Say 57.",
+   "The last digit tells the ones.",
+   "So 57 has 7 ones."
+  ],
+  "why": "57 is 5 tens and 7 ones. The 7 is in the ones place.",
+  "say": [
+   "Say 57.",
+   "The last digit tells the ones.",
+   "57 has 7 ones."
+  ],
+  "answer": "57 has 7 ones."
+ },
+ "pre-0": {
+  "goal": "We find: 7 + ? = 10",
+  "steps": [
+   "The whole is 10. One part is 7.",
+   "Count on from 7: 8, 9, 10. That is 3.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "The whole is 10.",
+   "One part is 7.",
+   "7 and 3 make 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 58 or 85.",
+  "steps": [
+   "Compare the tens: 5 and 8.",
+   "5 is less than 8.",
+   "So 85 is greater. Circle 85."
+  ],
+  "why": "The first different column decides: 8 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "85 is greater."
+  ],
+  "answer": "85 is the greater number."
+ },
+ "youdo-0": {
+  "goal": "We find: 8 + 2 and 28 + 2.",
+  "steps": [
+   "8 + 2: start at 8. Jump 2 to the next ten.",
+   "28 + 2: start at 28. Jump 2 to the next ten.",
+   "So 8 + 2 = 10 and 28 + 2 = 30."
+  ],
+  "why": "The ones are 8 and 2 each time. They fill a ten.",
+  "say": [
+   "8 and 2 make 10.",
+   "28 and 2 make 30."
+  ],
+  "answer": "8 + 2 = 10. 28 + 2 = 30.",
+  "keep": [0, 1, {"k": "gk", "p": [["col", ["row", ["t", "8 + 2", "k", 28], ["nl", 7, 11, 1, {"j": [[8, 10, "+2", 1]], "m": {"8": "r", "10": "b"}, "w": 500}]], ["row", ["t", "28 + 2", "k", 28], ["nl", 27, 31, 1, {"j": [[28, 30, "+2", 1]], "m": {"28": "r", "30": "b"}, "w": 500}]]]]}]
+ },
+ "ido-0": {
+  "goal": "We find: 6 + 4 and 16 + 4.",
+  "steps": [
+   "6 + 4: start at 6. Jump 4 to the next ten.",
+   "16 + 4: start at 16. Jump 4 to the next ten.",
+   "So 6 + 4 = 10 and 16 + 4 = 20."
+  ],
+  "why": "The ones are 6 and 4 each time. They fill a ten.",
+  "say": [
+   "6 and 4 make 10.",
+   "16 and 4 make 20."
+  ],
+  "answer": "6 + 4 = 10. 16 + 4 = 20.",
+  "keep": [0, 1, {"k": "gk", "p": [["col", ["row", ["t", "6 + 4", "k", 28], ["nl", 5, 11, 1, {"j": [[6, 10, "+4", 1]], "m": {"6": "r", "10": "b"}, "w": 500}]], ["row", ["t", "16 + 4", "k", 28], ["nl", 15, 21, 1, {"j": [[16, 20, "+4", 1]], "m": {"16": "r", "20": "b"}, "w": 500}]]]]}]
+ },
+ "ido-1": {
+  "goal": "We find: 43 + ? = 50.",
+  "steps": [
+   "43 has 3 ones.",
+   "Start at 43. Jump to 50.",
+   "Count the ones in the jump.",
+   "So the jump is 7. 43 + 7 = 50."
+  ],
+  "why": "3 ones and 7 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "3 and 7 make 10.",
+   "43 + 7 = 50."
+  ],
+  "answer": "The bond to 10 for 3 is 7. 43 + 7 = 50.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "43"}]]}, 0, {"k": "gk", "p": [["nl", 42, 51, 1, {"j": [[43, 44, "", 1], [44, 45, "", 1], [45, 46, "", 1], [46, 47, "", 1], [47, 48, "", 1], [48, 49, "", 1], [49, 50, "", 1]], "m": {"43": "r", "50": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 42, 51, 1, {"j": [[43, 50, "+7", 1]], "m": {"43": "r", "50": "k"}}], ["eq", "{r:43} + [7] = 50", 40]]}],
+  "seePics": [-1, {"k": "gk", "p": [["nl", 42, 51, 1, {"j": [[43, 44, "", 1], [44, 45, "", 1], [45, 46, "", 1], [46, 47, "", 1], [47, 48, "", 1], [48, 49, "", 1], [49, 50, "", 1]], "m": {"43": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 42, 51, 1, {"j": [[43, 50, "+?", 1]], "m": {"43": "r", "50": "k"}}], ["eq", "{r:43} + [?] = 50", 40]]}]
+ },
+ "ido-2": {
+  "goal": "We find: 57 + ? = 60.",
+  "steps": [
+   "57 has 7 ones.",
+   "Start at 57. Jump to 60.",
+   "Count the ones in the jump.",
+   "So the jump is 3. 57 + 3 = 60."
+  ],
+  "why": "7 ones and 3 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "7 and 3 make 10.",
+   "57 + 3 = 60."
+  ],
+  "answer": "57 + 3 = 60.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 5, 7, {"lab": "57"}]]}, 0, {"k": "gk", "p": [["nl", 56, 61, 1, {"j": [[57, 58, "", 1], [58, 59, "", 1], [59, 60, "", 1]], "m": {"57": "r", "60": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 56, 61, 1, {"j": [[57, 60, "+3", 1]], "m": {"57": "r", "60": "k"}}], ["eq", "{r:57} + [3] = 60", 40]]}]
+ },
+ "wedo-0": {
+  "goal": "We find: 84 + ? = 90.",
+  "steps": [
+   "84 has 4 ones.",
+   "Start at 84. Jump to 90.",
+   "Count the ones in the jump.",
+   "So the jump is 6. 84 + 6 = 90."
+  ],
+  "why": "4 ones and 6 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "84 + 6 = 90."
+  ],
+  "answer": "84 + 6 = 90.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 8, 4, {"lab": "84"}]]}, 0, {"k": "gk", "p": [["nl", 83, 91, 1, {"j": [[84, 85, "", 1], [85, 86, "", 1], [86, 87, "", 1], [87, 88, "", 1], [88, 89, "", 1], [89, 90, "", 1]], "m": {"84": "r", "90": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 83, 91, 1, {"j": [[84, 90, "+6", 1]], "m": {"84": "r", "90": "k"}}], ["eq", "{r:84} + [6] = 90", 40]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: the next 10 after 37, and how many to add.",
+  "steps": [
+   "37 has 7 ones.",
+   "Start at 37. Jump to the next ten.",
+   "Count the ones in the jump.",
+   "So the next 10 after 37 is 40. 37 + 3 = 40."
+  ],
+  "why": "7 ones and 3 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "7 and 3 make 10.",
+   "The next 10 is 40.",
+   "37 + 3 = 40."
+  ],
+  "answer": "The next 10 after 37 is 40. 37 + 3 = 40.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 7, {"lab": "37"}]]}, 0, {"k": "gk", "p": [["nl", 36, 41, 1, {"j": [[37, 38, "", 1], [38, 39, "", 1], [39, 40, "", 1]], "m": {"37": "r", "40": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 36, 41, 1, {"j": [[37, 40, "+3", 1]], "m": {"37": "r", "40": "k"}}], ["eq", "{r:37} + [3] = 40", 40]]}],
+  "seePics": [-1, {"k": "gk", "p": [["nl", 36, 41, 1, {"j": [[37, 38, "", 1], [38, 39, "", 1], [39, 40, "", 1]], "m": {"37": "r", "40": "k"}}]]}, {"k": "gk", "p": [["nl", 36, 41, 1, {"j": [[37, 40, "+?", 1]], "m": {"37": "r", "40": "k"}}], ["eq", "{r:37} + [?] = 40", 40]]}]
+ },
+ "wedo-3": {
+  "goal": "We find: ? + 26 = 30.",
+  "steps": [
+   "26 has 6 ones.",
+   "Start at 26. Jump to 30.",
+   "Count the ones in the jump.",
+   "So the jump is 4. 4 + 26 = 30."
+  ],
+  "why": "6 ones and 4 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "6 and 4 make 10.",
+   "4 + 26 = 30."
+  ],
+  "answer": "4 + 26 = 30.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 6, {"lab": "26"}]]}, 0, {"k": "gk", "p": [["nl", 25, 31, 1, {"j": [[26, 27, "", 1], [27, 28, "", 1], [28, 29, "", 1], [29, 30, "", 1]], "m": {"26": "r", "30": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 25, 31, 1, {"j": [[26, 30, "+4", 1]], "m": {"26": "r", "30": "k"}}], ["eq", "[4] + {r:26} = 30", 40]]}],
+  "seePics": [-1, {"k": "gk", "p": [["nl", 25, 31, 1, {"j": [[26, 27, "", 1], [27, 28, "", 1], [28, 29, "", 1], [29, 30, "", 1]], "m": {"26": "r", "30": "k"}}]]}, {"k": "gk", "p": [["nl", 25, 31, 1, {"j": [[26, 30, "+?", 1]], "m": {"26": "r", "30": "k"}}], ["eq", "[?] + {r:26} = 30", 40]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: 32 + ? = 40.",
+  "steps": [
+   "32 has 2 ones.",
+   "Start at 32. Jump to 40.",
+   "Count the ones in the jump.",
+   "So the jump is 8. 32 + 8 = 40."
+  ],
+  "why": "2 ones and 8 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "2 and 8 make 10.",
+   "32 + 8 = 40."
+  ],
+  "answer": "32 + 8 = 40.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "32"}]]}, 0, {"k": "gk", "p": [["nl", 31, 41, 1, {"j": [[32, 33, "", 1], [33, 34, "", 1], [34, 35, "", 1], [35, 36, "", 1], [36, 37, "", 1], [37, 38, "", 1], [38, 39, "", 1], [39, 40, "", 1]], "m": {"32": "r", "40": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 31, 41, 1, {"j": [[32, 40, "+8", 1]], "m": {"32": "r", "40": "k"}}], ["eq", "{r:32} + [8] = 40", 40]]}],
+  "seePics": [-1, {"k": "gk", "p": [["nl", 31, 41, 1, {"j": [[32, 33, "", 1], [33, 34, "", 1], [34, 35, "", 1], [35, 36, "", 1], [36, 37, "", 1], [37, 38, "", 1], [38, 39, "", 1], [39, 40, "", 1]], "m": {"32": "r", "40": "k"}}]]}, {"k": "gk", "p": [["nl", 31, 41, 1, {"j": [[32, 40, "+?", 1]], "m": {"32": "r", "40": "k"}}], ["eq", "{r:32} + [?] = 40", 40]]}]
+ },
+ "exit-0": {
+  "goal": "We find: 67 + ? = 70.",
+  "steps": [
+   "67 has 7 ones.",
+   "Start at 67. Jump to 70.",
+   "Count the ones in the jump.",
+   "So the jump is 3. 67 + 3 = 70."
+  ],
+  "why": "7 ones and 3 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "7 and 3 make 10.",
+   "67 + 3 = 70."
+  ],
+  "answer": "67 + 3 = 70.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 7, {"lab": "67"}]]}, {"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70], "jumps": [[67, 70, "+?"]], "ring": [67, 70]}, {"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70], "jumps": [[67, 68, "1"], [68, 69, "2"], [69, 70, "3"]]}, [{"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70], "jumps": [[67, 70, "+3"]], "ring": [70]}, {"k": "gk", "p": [["eq", "67 + {b:3} = 70", 36]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 64 + ? = 70.",
+  "steps": [
+   "64 has 4 ones.",
+   "Start at 64. Jump to 70.",
+   "Count the ones in the jump.",
+   "So the jump is 6. 64 + 6 = 70."
+  ],
+  "why": "4 ones and 6 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "64 + 6 = 70."
+  ],
+  "answer": "64 + 6 = 70.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 4, {"lab": "64"}]]}, 0, {"k": "gk", "p": [["nl", 63, 71, 1, {"j": [[64, 65, "", 1], [65, 66, "", 1], [66, 67, "", 1], [67, 68, "", 1], [68, 69, "", 1], [69, 70, "", 1]], "m": {"64": "r", "70": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 63, 71, 1, {"j": [[64, 70, "+6", 1]], "m": {"64": "r", "70": "k"}}], ["eq", "{r:64} + [6] = 70", 40]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: the 4 missing numbers.",
+  "steps": [
+   "Start at 47. Jump to 50. Count the ones.",
+   "Start at 75. Jump to 80. Count the ones.",
+   "Start at 18. Jump to 20. Count the ones.",
+   "Start at 91. Jump to 100. Count the ones.",
+   "So 47 + 3 = 50, 75 + 5 = 80, 18 + 2 = 20 and 91 + 9 = 100."
+  ],
+  "why": "The ones and the missing number make 10 each time.",
+  "say": [
+   "7 and 3 make 10.",
+   "5 and 5 make 10.",
+   "8 and 2 make 10.",
+   "1 and 9 make 10."
+  ],
+  "answer": "47 + 3 = 50. 75 + 5 = 80. 18 + 2 = 20. 91 + 9 = 100.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["row", ["col", ["eq", "47 + {b:3} = 50", 36], ["nl", 40, 51, 1, {"j": [[47, 50, "+3", 1]], "m": {"47": "r", "50": "k"}, "w": 300, "l": []}]], ["col", ["eq", "75 + {b:5} = 80", 36], ["nl", 70, 81, 1, {"j": [[75, 80, "+5", 1]], "m": {"75": "r", "80": "k"}, "w": 300, "l": []}]], {"gap": 24}], ["row", ["col", ["eq", "18 + {b:2} = 20", 36], ["nl", 10, 21, 1, {"j": [[18, 20, "+2", 1]], "m": {"18": "r", "20": "k"}, "w": 300, "l": []}]], ["col", ["eq", "91 + {b:9} = 100", 36], ["nl", 90, 101, 1, {"j": [[91, 100, "+9", 1]], "m": {"91": "r", "100": "k"}, "w": 300, "l": []}]], {"gap": 24}]]}]
+ },
+ "exit-1": {
+  "goal": "We find: ? + 53 = 60.",
+  "steps": [
+   "53 has 3 ones.",
+   "Start at 53. Jump to 60.",
+   "Count the ones in the jump.",
+   "So the bond to 10 for 3 is 7. 7 + 53 = 60."
+  ],
+  "why": "3 ones and 7 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "3 and 7 make 10.",
+   "7 + 53 = 60."
+  ],
+  "answer": "7 + 53 = 60. The bond to 10 for 3 is 7.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 5, 3, {"lab": "53"}]]}, 0, {"k": "gk", "p": [["nl", 52, 61, 1, {"j": [[53, 54, "", 1], [54, 55, "", 1], [55, 56, "", 1], [56, 57, "", 1], [57, 58, "", 1], [58, 59, "", 1], [59, 60, "", 1]], "m": {"53": "r", "60": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 52, 61, 1, {"j": [[53, 60, "+7", 1]], "m": {"53": "r", "60": "k"}}], ["eq", "[7] + {r:53} = 60", 40]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the next 10 after 43.",
+  "steps": [
+   "43 has 4 tens and 3 ones.",
+   "The next 10 has 1 more ten: 5 tens.",
+   "So the next 10 is 50."
+  ],
+  "why": "The next 10 has 1 more ten and 0 ones.",
+  "say": [
+   "43 has 4 tens.",
+   "The next 10 is 50."
+  ],
+  "answer": "The next 10 after 43 is 50.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "43"}]]}, 1, {"k": "gk", "p": [["row", ["b10", 0, 4, 3, {"lab": "43"}], ["b10", 0, 4, 0, {"a": [0, 1, 0], "lab": "50"}], {"gap": 60}]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the next 10 after 27, 16, 45 and 81.",
+  "steps": [
+   "Find 27. The end of its row is the next 10.",
+   "Find 16. Go to the end of its row.",
+   "Find 45. Go to the end of its row.",
+   "Find 81. Go to the end of its row.",
+   "So 27 → 30, 16 → 20, 45 → 50, 81 → 90."
+  ],
+  "why": "The next 10 always has 1 more ten.",
+  "say": [
+   "Find the number.",
+   "Go to the end of its row.",
+   "30, 20, 50, 90."
+  ],
+  "answer": "The next 10s are 30, 20, 50 and 90.",
+  "keep": [0, 1, 2, 3, {"k": "eq", "rows": ["27 → 30", "16 → 20", "45 → 50", "81 → 90"]}]
+ },
+ "youdo-5": {
+  "goal": "We find: 64 + ? = 70",
+  "steps": [
+   "64 has 4 ones.",
+   "4 and how many more make 10?",
+   "Jump from 64 to 70. Count the spaces.",
+   "So 64 + 6 = 70. Circle b)."
+  ],
+  "why": "4 and 6 fill a ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "64 + 6 = 70."
+  ],
+  "answer": "b) 64 + 6 = 70.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 4, {"lab": "64"}]]}, 0, 1, {"k": "gk", "p": [["nl", 60, 70, 1, {"j": [[64, 70, "+6"]], "m": {"64": "r", "70": "b"}, "l": [60]}], ["eq", "64 + [6] = 70", 32], ["opt", [["a) 4", "dim"], ["b) 6", "now"], ["c) 16", "dim"]]]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: 3 more facts like Majid's.",
+  "steps": [
+   "Majid adds 6 to numbers with 4 ones.",
+   "The next numbers with 4 ones are 34, 44 and 54.",
+   "Add 6 to each one. 4 and 6 make a new ten.",
+   "So 34 + 6 = 40, 44 + 6 = 50 and 54 + 6 = 60."
+  ],
+  "why": "4 + 6 = 10, and each time we go to the next ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "34 + 6 = 40.",
+   "44 + 6 = 50.",
+   "54 + 6 = 60."
+  ],
+  "answer": "For example, 34 + 6 = 40, 44 + 6 = 50 and 54 + 6 = 60.",
+  "keep": [0, {"k": "gk", "p": [["hs", 21, 60, {"m": {"24": "r", "34": "b", "44": "b", "54": "b"}}]]}, {"k": "eq", "rows": ["34 + 6 = ?", "44 + 6 = ?", "54 + 6 = ?"]}, {"k": "eq", "rows": ["34 + 6 = 40", "44 + 6 = 50", "54 + 6 = 60"]}]
+ },
+ "wedo-2": {
+  "goal": "We decide: is Reem right that 72 + 8 = 80?",
+  "steps": [
+   "72 has 2 ones.",
+   "2 + 8 = 10. The ones make a new ten.",
+   "7 tens and 1 new ten is 8 tens.",
+   "So 72 + 8 = 80. Reem is right. Circle Yes."
+  ],
+  "why": "2 and 8 make a ten, so 72 and 8 make the next ten.",
+  "say": [
+   "2 and 8 make 10.",
+   "72 and 8 make 80.",
+   "Reem is right."
+  ],
+  "answer": "Yes. 2 + 8 = 10, so 72 + 8 = 80.",
+  "pic": {
+   "fp": "3y2cr4",
+   "make": [
+    ["Build 72: 7 rods and 2 cubes.", {"k": "gk", "p": [["b10", 0, 7, 2, {"lab": "72"}]]}],
+    ["Add 8 cubes.", {"k": "gk", "p": [["b10", 0, 7, 2, {"lab": "72 + 8", "a": [0, 0, 8]}]]}],
+    ["Put the 2 cubes and 8 cubes on a ten frame. Is it full?", {"k": "gk", "p": [["tf", 2, 8]]}]
+   ],
+   "see": [
+    ["Read what Reem says. Then look at the number line.", [{"k": "own"}, {"k": "eq", "rows": ["2 + 8 = 10", "72 + 8 = 80"]}]],
+    ["Find 72 on the number line. It has 2 ones.", {"k": "own", "marks": [["ring", 80, 104, 36, 32]]}],
+    ["Look at the jump of 8 from 72.", {"k": "own", "marks": [["ring", 80, 104, 36, 32], ["ring", 236, -12, 44, 34]]}],
+    ["Look where the jump ends. Is it the same as Reem's number?", {"k": "own", "marks": [["ring", 400, 104, 36, 32]], "crop": [0, -18, 444, 160]}],
+    ["So circle Yes if Reem is right. Circle No if not.", [{"k": "own", "h": 150, "marks": [["ring", 80, 104, 36, 32], ["ring", 400, 104, 36, 32]], "crop": [0, -18, 444, 160]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Saad right that 56 + 5 = 60?",
+  "steps": [
+   "56 has 6 ones.",
+   "6 + 5 = 11. That is more than 1 ten.",
+   "Find the bond to 10 for 6.",
+   "So 6 + 4 = 10 and 56 + 4 = 60. Circle No. Write 4."
+  ],
+  "why": "6 needs 4 to make a ten, not 5.",
+  "say": [
+   "6 and 4 make 10.",
+   "56 and 4 make 60.",
+   "Saad is not right."
+  ],
+  "answer": "No. 56 + 4 = 60.",
+  "pic": {
+   "fp": "z8ky2x",
+   "make": [
+    ["Build 56: 5 rods and 6 cubes.", {"k": "gk", "p": [["b10", 0, 5, 6, {"lab": "56"}]]}],
+    ["Put the 6 cubes on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
+    ["Add Saad's 5 cubes. Do they make just 1 ten?", {"k": "gk", "p": [["tf", 6, 5]]}],
+    ["Take the 5 cubes off. How many more cubes fill the frame?", {"k": "gk", "p": [["tf", 6, 0, {"e": 1}]]}]
+   ],
+   "see": [
+    ["Read what Saad says. Then look at the number line.", [{"k": "own", "crop": [0, 66, 396, 76]}, {"k": "eq", "rows": ["56 + 5 = 60"]}]],
+    ["Find 56 and 60 on the number line.", {"k": "own", "marks": [["ring", 216, 104, 36, 32], ["ring", 360, 104, 36, 32]], "crop": [0, -14, 436, 156]}],
+    ["Jump 5 from 56. Do you stop at 60?", {"k": "own", "marks": [["line", 388, 92, 428, 92, "n"], ["line", 414, 82, 414, 102, "n"], ["t", 414, 121, "61", "n", 24], ["ring", 216, 104, 36, 32], ["ring", 360, 104, 36, 32], ["path", "M234 86Q324 6 414 86", "r"], ["t", 324, 22, "+5", "r", 26]], "crop": [0, -14, 436, 156]}],
+    ["Now jump from 56 to 60. How big is this jump?", {"k": "own", "marks": [["ring", 216, 104, 36, 32], ["ring", 360, 104, 36, 32], ["path", "M234 86Q306 16 378 86", "b"], ["t", 306, 28, "?", "b", 28]], "crop": [0, -14, 436, 156]}],
+    ["So circle Yes or No. Then write the missing number.", [{"k": "own", "h": 150, "marks": [["ring", 216, 104, 36, 32], ["ring", 360, 104, 36, 32], ["path", "M234 86Q306 16 378 86", "b"], ["t", 306, 28, "?", "b", 28]], "crop": [0, -14, 436, 156]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "56 + [?] = 60", 32]]}]]
+   ]
+  },
+  "fill": ["4", "4"]
+ }
+}

@@ -4,10 +4,10 @@
   "cd12471631": "Divide by 10: / *one place right*. | 60 ÷ 10 = [6].",
   "2732c82042": "3 *groups* of 8. | 3 × 8 = [24].",
   "df3686aea5": "Divide by 10: / *one place right*. | 450 ÷ 10 = [45].",
-  "374417c71a": "Half is *2 equal parts*. | Half of 30 is 15. / Half of 36 = [18].",
+  "374417c71a": "Half is *2 equal parts*. | Half of 30 is [15]. / Half of 36 = [18].",
   "fa20b6b2b5": "Divide by 10: / *one place right*. | 90 ÷ 10 = [9].",
   "1f3e81bf25": "4 *groups* of 7. | 4 × 7 = [28].",
-  "3595a67729": "Divide is *sharing equally*. | 8 tens ÷ 4 = 2 tens. / 80 ÷ 4 = [20].",
+  "3595a67729": "Divide is *sharing equally*. | 8 tens ÷ 4 = [2] tens. / 80 ÷ 4 = [20].",
   "cb01377a41": "100% is *the whole*. / Find 10% first. | 80 ÷ 10 = [8]. / 30% of 80 = [24].",
   "d05b2d6682": "100% is 60. / *10% is ÷ 10*. | 60 ÷ 10 = [6]. / 10% of 60 = [6].",
   "1c24f9fea9": "100% is 50. / *Find 10% first*: [5]. | 40% is 4 parts. / 40% of 50 = [20].",
@@ -26,6 +26,6 @@
   "5703ae9bf5": "100% is 120. / *Find 10% first*: [12]. | 70% is 7 parts. / 70% of 120 = [84].",
   "5b4b723aa2": "100% is 350. / *Find 10% first*: [35]. | 80% is 8 parts. / 80% of 350 = [280].",
   "ea0384a650": "25% is *1 of 4 equal parts*. | 40 ÷ 4 = [10]. / 75% of 40 = [30].",
-  "40f3ba1cb6": "*10% is ÷ 10*. / It is not always 10. | 50 ÷ 10 = [5]. / Tiny is [not right]."
+  "0fb30c2545": "*10% is ÷ 10*. / It is not always 10. | 50 ÷ 10 = [5]. / Asma is [not right]."
  }
 }

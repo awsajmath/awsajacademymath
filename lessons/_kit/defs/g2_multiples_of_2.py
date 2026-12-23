@@ -92,10 +92,10 @@ L = dict(
         dict(stars=2, prompt="Circle the multiples of 2.", svg=cards([38, 23, 102, 249, 636, 47], per_row=3), work="", a="38, 102, 636"),
         dict(stars=2, prompt="Write three multiples of 2 between 80 and 100.", work=frame(f'{BOX}{"&nbsp;" * 4}{BOX}{"&nbsp;" * 4}{BOX}'),
              a="Any three even numbers from 82 to 98, e.g. 82, 84, 86"),
-        dict(stars=2, prompt="Whitney knows 2 × 5 = 10 and 2 × 10 = 20. Use these facts.",
+        dict(stars=2, prompt="Wafa knows 2 × 5 = 10 and 2 × 10 = 20. Use these facts.",
              work=frame(f'2 × 6 = 10 + {BOX} = {BOX}') + frame(f'2 × 15 = 20 + {BOX} = {BOX}'), a="2 × 6 = 10 + 2 = 12 · 2 × 15 = 20 + 10 = 30"),
-        dict(stars=3, prompt="Ron says: when you add two odd numbers, the answer is a multiple of 2. Try it.",
-             work=frame(f'3 + 5 = {BOX}') + frame(f'7 + 9 = {BOX}') + yn("Is Ron correct?"), a="8 · 16 · Yes, both answers are even"),
+        dict(stars=3, prompt="Rashid says: when you add two odd numbers, the answer is a multiple of 2. Try it.",
+             work=frame(f'3 + 5 = {BOX}') + frame(f'7 + 9 = {BOX}') + yn("Is Rashid correct?"), a="8 · 16 · Yes, both answers are even"),
         dict(stars=3, prompt="Three multiples of 2 between 0 and 20 add to 38. Find one way.",
              work=frame(f'{BOX} + {BOX} + {BOX} = 38'), a="e.g. 18 + 14 + 6, 18 + 12 + 8, 16 + 12 + 10"),
     ],
@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Miscounts going back in 2s:</b> point to each box and say the number.</li><li><b>Only checks small numbers:</b> “The ones digit works for any size.”</li></ul>
 <h4>If stuck</h4><p>Start with small multiples (2, 4, 6) and forced choice: “Even or odd?” before bigger numbers.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the number line in 2s visible.</p>
-<h4>Skip if overloaded</h4><p>Protect: count in 2s, find multiples, link to even, the ones-digit rule. Leave Whitney's facts and the ★★★ problems until the core is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count in 2s, find multiples, link to even, the ones-digit rule. Leave Wafa's facts and the ★★★ problems until the core is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>After 30: 32. Before 30: 28. Shows: finds multiples with +2 and -2.</li><li>354 is a multiple of 2: the ones digit is 4. Shows: uses the even ones-digit rule.</li></ul>
 <h4>Show call</h4><p>“Is 68 an even number? How do you know?” (Yes, the ones digit is 8.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -227,10 +227,10 @@ for p, g in zip(L["youdo"], [
         tier2="Build 5 pairs, then add 1 pair. For 15, build 10 pairs and 5 pairs.",
         watch="Adding 1 or 5 instead of 2 or 10. Response: “One more group of 2. How much is that?”",
         reveals="Deriving facts. Skip if overloaded."),
-    _gd(point="★★★ Test a general statement with examples.", student="“Ron is right. 3 + 5 = 8 and 7 + 9 = 16. Both are even.”",
-        steps="1. Add each pair. 2. Check the ones digit of the answer. 3. Even? Then Ron is correct.",
+    _gd(point="★★★ Test a general statement with examples.", student="“Rashid is right. 3 + 5 = 8 and 7 + 9 = 16. Both are even.”",
+        steps="1. Add each pair. 2. Check the ones digit of the answer. 3. Even? Then Rashid is correct.",
         tell="“Try it, then check if each answer is even.”",
-        ell="Pre-teach “odd” and “correct”. Frame: “Ron is correct because ___.”",
+        ell="Pre-teach “odd” and “correct”. Frame: “Rashid is correct because ___.”",
         tier2="Build 3 and 5 as pairs of cubes; the two odd ones pair up.",
         watch="Thinking odd + odd is odd. Response: “Look at 8. Is the ones digit even?”",
         reveals="Reasoning about odd and even. Skip if overloaded."),

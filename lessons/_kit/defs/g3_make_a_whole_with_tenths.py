@@ -63,12 +63,12 @@ L = dict(
              a="3 tenths + 7 tenths = 1 whole (0.3 + 0.7 = 1)",
              notes="ASK: 'How many rows are pushed to the left?' (3.) 'Each row is 1 tenth.' Partners count the rows on the right (7). "
                    "Both say: '3 tenths and 7 tenths make 1 whole.'"),
-        dict(prompt="Tiny says, “0.6 + 0.4 = 0.10.” Is Tiny correct?",
+        dict(prompt="Khawla says, “0.6 + 0.4 = 0.10.” Is Khawla correct?",
              svg=tframe(6, lab="0.1", cell=44, n2=4, lab2="0.1"),
              work=choices(["Yes", "No"]) + frame(f'0.6 + 0.4 = {BOX}'),
              a="No. 6 tenths + 4 tenths = 10 tenths = 1 whole. 0.6 + 0.4 = 1.",
              notes="ASK: 'How many tenths are in the frame?' (10.) 'What do 10 tenths make?' (1 whole.) "
-                   "SAY: 'Tiny wrote 0.10. That is not 1. 0.6 + 0.4 = 1.'"),
+                   "SAY: 'Khawla wrote 0.10. That is not 1. 0.6 + 0.4 = 1.'"),
         dict(wide=True, prompt="Complete. Find 2 ways.", svg=pw("1", ["?", "0.1", "?"], r=38, gap=16, fs=24),
              work=frame(f'{BOX} + 0.1 + {BOX} = 1 &nbsp;&nbsp; {BOX} + 0.1 + {BOX} = 1'),
              a="Any two tenths that make 0.9, e.g. 0.4 + 0.1 + 0.5 = 1, 0.2 + 0.1 + 0.7 = 1.",
@@ -96,7 +96,7 @@ L = dict(
         dict(wide=True, prompt="Complete.", svg=dgrid(1, s=150, tenths=True),
              work=frame(f'0.1 + {BOX} = 1 &nbsp; {FB10} + {FB10} = 1'),
              a="0.9 · 1/10 + 9/10 = 1"),
-        dict(wide=True, prompt="Tiny says, “0.9 + 0.1 = 0.10.” Is Tiny correct?",
+        dict(wide=True, prompt="Tamim says, “0.9 + 0.1 = 0.10.” Is Tamim correct?",
              calc=False, work=choices(["Yes", "No"]) + frame(f'0.9 + 0.1 = {BOX}'), a="No. 10 tenths = 1 whole. 0.9 + 0.1 = 1."),
     ],
 )
@@ -118,11 +118,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Ten frame of ones, then of tenths: 7 + 3 = 10, 0.7 + 0.3 = 1.</li><li>Whole square in 10 columns: shaded and not shaded.</li></ol>
 <h4>Watch for</h4><ul><li><b>0.7 + 0.3 = 0.10:</b> “10 tenths is 1 whole, not 0.10.”</li><li><b>Says “tens” for tenths:</b> “Say tenths: 7 tenths.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the bond to 10, partner B says it in tenths; swap.</p>
-<h4>Watch for</h4><ul><li><b>Counts beads one by one:</b> “Each row is 1 tenth. Count the rows.”</li><li><b>Tiny (0.6 + 0.4 = 0.10):</b> “Fill the ten frame: 10 tenths = 1.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Counts beads one by one:</b> “Each row is 1 tenth. Count the rows.”</li><li><b>Khawla (0.6 + 0.4 = 0.10):</b> “Fill the ten frame: 10 tenths = 1.”</li></ul>
 <h4>If stuck</h4><p>Say the bond to 10 first (6 + 4 = 10), then read it as tenths.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Ten frames with 0.1 counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 10 tenths = 1 whole, find the missing tenths with the ten frame or the square. Leave the ★★★ problems until the bonds with pictures are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.1 + 0.9 = 1; 1/10 + 9/10 = 1. Shows: a tenths bond as a decimal and a fraction.</li><li>0.9 + 0.1 = 1, not 0.10. Shows: 10 tenths = 1 whole.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.1 + 0.9 = 1; 1/10 + 9/10 = 1. Shows: a tenths bond as a decimal and a fraction.</li></ul>
 <h4>Show call</h4><p>Draw a part-whole model: whole 1, parts 0.5 and 0.2. “What is the missing part? Write it two ways.” (0.3, 3/10.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tenths + ___ tenths = 1 whole.” “10 tenths make 1 whole.”</p><h4>Support</h4><p>Ten frames with 0.1 counters, a whole square in 10 columns and a 100-bead rack.</p>""",
@@ -184,13 +184,13 @@ for p, g in zip(L["wedo"], [
         student="“3 tenths and 7 tenths make 1 whole.”",
         ell="Partners count the rows aloud.", tier2="Cover the right side; count the left rows, then uncover.",
         watch="Counting 30 beads and writing 0.30 or 30. Response: “Count rows. Each row is 1 tenth.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says 0.6 + 0.4 = 0.10.",
+    _gd(intro="In this problem we check Khawla. Khawla says 0.6 + 0.4 = 0.10.",
         steps=["Count the tenths in the frame: 10.", "10 tenths is 1 whole.", "Circle No. Write 0.6 + 0.4 = 1."],
         tools=[{"k": "tenframe", "count": 10}, {"k": "decimalgrid", "grid": 10, "shaded": 6, "shaded2": 4}],
         point="10 tenths is 1 whole, not 0.10.",
-        say="“The frame is full. What is 10 tenths?”", student="“Tiny is not correct. 0.6 + 0.4 = 1.”",
-        ell="Thumbs up or down, then the frame: “Tiny is not correct because ___.”", tier2="Fill a real ten frame with 0.1 counters.",
-        watch="Agreeing with Tiny. Response: “Is the frame full? 10 tenths is 1 whole.”"),
+        say="“The frame is full. What is 10 tenths?”", student="“Khawla is not correct. 0.6 + 0.4 = 1.”",
+        ell="Thumbs up or down, then the frame: “Khawla is not correct because ___.”", tier2="Fill a real ten frame with 0.1 counters.",
+        watch="Agreeing with Khawla. Response: “Is the frame full? 10 tenths is 1 whole.”"),
     _gd(intro="In this problem we make 1 whole with 3 parts.",
         steps=["1 whole is 10 tenths.", "0.1 is 1 tenth. 9 tenths are left.", "Split 9 into 2 parts: 4 and 5.", "Write 0.4 + 0.1 + 0.5 = 1."],
         tools=[{"k": "partwhole", "whole": 1, "parts": ["?", 0.1, "?"]}, {"k": "tenframe", "count": 1}],
@@ -265,12 +265,12 @@ for p, g in zip(L["exit"], [
         point="A tenths bond as a decimal and as a fraction: 0.9 and 9/10 are the same 9 tenths.", ell="Read the prompt aloud. Frame: “1 tenth and ___ tenths make 1 whole.”",
         tier2="Allow counting the columns.", watch="Writing 0.9 in the fraction boxes. Response: “The fraction is 9 tenths: 9 on top, 10 below.”",
         reveals="Tenths bonds as a decimal and a fraction."),
-    _gd(intro="In this problem we check Tiny. Tiny says 0.9 + 0.1 = 0.10.",
+    _gd(intro="In this problem we check Tamim. Tamim says 0.9 + 0.1 = 0.10.",
         steps=["9 tenths + 1 tenth = 10 tenths.", "10 tenths is 1 whole.", "Circle No. Write 1."],
         tools=[{"k": "tenframe", "count": 10}],
-        point="10 tenths = 1 whole, not 0.10.", ell="Frame: “Tiny is not correct because ___.”",
+        point="10 tenths = 1 whole, not 0.10.", ell="Frame: “Tamim is not correct because ___.”",
         tier2="Allow a ten frame.", watch="Circling Yes. Response: “Fill the ten frame. What do 10 tenths make?”",
-        reveals="Students who agree with Tiny need the ten frame again tomorrow."),
+        reveals="Students who agree with Tamim need the ten frame again tomorrow."),
 ]): p["guide"] = g
 
 # ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).

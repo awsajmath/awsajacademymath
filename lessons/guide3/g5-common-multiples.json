@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Jack adds on 24 each time to find common multiples.",
+   "say": "Jassim adds on 24 each time to find common multiples.",
    "ask": "Who is right?",
    "look_for": {
-    "right": "Rosie. 12 and 36 are common multiples too.",
-    "mistake": "Circles Jack: thinks 4 × 6 is the first common multiple, so misses 12 and 36."
+    "right": "Reem. 12 and 36 are common multiples too.",
+    "mistake": "Circles Jassim: thinks 4 × 6 is the first common multiple, so misses 12 and 36."
    }
   },
   {
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "When will Nia and Kim next play on the same day?",
+   "ask": "When will Nia and Khadija next play on the same day?",
    "look_for": {
     "right": "1: 8, 16, 24 · 2: 12 days",
     "mistake": "Saying 24 days (4 × 6)."

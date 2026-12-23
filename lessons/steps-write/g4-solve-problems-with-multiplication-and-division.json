@@ -1,0 +1,525 @@
+{
+ "pre-1": {
+  "goal": "We find: 84 ÷ 4 = ?",
+  "steps": [
+   "8 ÷ 4 = 2. 4 ÷ 4 = 1.",
+   "So 84 ÷ 4 = 21."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "84 ÷ 4 = 21."
+  ],
+  "answer": "84 ÷ 4 = 21."
+ },
+ "pre-2": {
+  "goal": "We find: 26 ÷ 4 = ? r ?",
+  "steps": [
+   "Ring groups of 4: 4, 8, 12, 16, 20, 24.",
+   "The dots left cannot make a group of 4.",
+   "So 6 rings, 2 left over. 26 ÷ 4 = 6 r 2."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "26 ÷ 4 = 6 r 2."
+  ],
+  "answer": "26 ÷ 4 = 6 r 2."
+ },
+ "ido-2": {
+  "goal": "We find: how many bags Rashid can fill.",
+  "steps": [
+   "Write 615 under the bar and 4 in front.",
+   "Hundreds: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
+   "Tens: 21 ÷ 4 = 5 r 1. Write 5 above. Exchange: 1 small before the next digit.",
+   "Ones: 15 ÷ 4 = 3 r 3. Write 3 above. 3 is left: write r 3.",
+   "Do the candies left over fill a bag? No. Do not count them.",
+   "So 615 ÷ 4 = 153 r 3. Rashid can fill 153 bags. 3 candies are left over."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "615 ÷ 4 = 153 r 3."
+  ],
+  "answer": "615 ÷ 4 = 153 r 3. Rashid can fill 153 bags. 3 candies are left over."
+ },
+ "wedo-0": {
+  "goal": "We find: how many full boxes and how many pencils are left over.",
+  "steps": [
+   "Write 735 under the bar and 6 in front.",
+   "Hundreds: 7 ÷ 6 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
+   "Tens: 13 ÷ 6 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+   "Ones: 15 ÷ 6 = 2 r 3. Write 2 above. 3 is left: write r 3.",
+   "Do the pencils left over fill a box? No. They are left over.",
+   "So 735 ÷ 6 = 122 r 3. 122 full boxes. 3 pencils are left over."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "735 ÷ 6 = 122 r 3."
+  ],
+  "answer": "735 ÷ 6 = 122 r 3. 122 full boxes. 3 pencils are left over."
+ },
+ "wedo-1": {
+  "goal": "We find: how many tables are needed for 150 people.",
+  "steps": [
+   "Write 150 under the bar and 8 in front.",
+   "Hundreds: 1 is less than 8. Leave its box empty. Start with 15.",
+   "Tens: 15 ÷ 8 = 1 r 7. Write 1 above. Exchange: 7 small before the next digit.",
+   "Ones: 70 ÷ 8 = 8 r 6. Write 8 above. 6 is left: write r 6.",
+   "Do the people left over need a table? Yes. Add 1 more table.",
+   "So 150 ÷ 8 = 18 r 6. 19 tables are needed."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "19 tables are needed."
+  ],
+  "answer": "150 ÷ 8 = 18 r 6. 19 tables are needed."
+ },
+ "youdo-1": {
+  "goal": "We find: how many stickers each child gets.",
+  "steps": [
+   "Write 96 under the division bar and 4 in front.",
+   "Tens: 9 ÷ 4 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+   "Ones: 16 ÷ 4 = 4. Write 4 above.",
+   "So 96 ÷ 4 = 24. Each child gets 24 stickers."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "Each child gets 24 stickers."
+  ],
+  "answer": "96 ÷ 4 = 24. Each child gets 24 stickers."
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars are needed for 30 children.",
+  "steps": [
+   "Draw 30 dots. Ring 4 at a time.",
+   "Count in 4s as you ring: 4, 8, 12, 16, 20, 24, 28.",
+   "The dots left cannot make a group of 4.",
+   "Do the children left over need a car? Yes. Add 1 more car.",
+   "So 30 ÷ 4 = 7 r 2. 8 cars are needed."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "8 cars are needed."
+  ],
+  "answer": "30 ÷ 4 = 7 r 2. 8 cars are needed."
+ },
+ "youdo-2": {
+  "goal": "We find: how many full bags 47 apples make.",
+  "steps": [
+   "Draw 47 dots. Ring 5 at a time.",
+   "Count in 5s as you ring: 5, 10, 15 ... 45.",
+   "The dots left cannot make a group of 5.",
+   "Do the apples left over fill a bag? No. Do not count them.",
+   "So 47 ÷ 5 = 9 r 2. 9 full bags."
+  ],
+  "why": "Each ring is a group of 5. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 5.",
+   "Count the rings.",
+   "Count the dots left.",
+   "9 full bags."
+  ],
+  "answer": "47 ÷ 5 = 9 r 2. 9 full bags."
+ },
+ "youdo-5": {
+  "goal": "We find: how many packs are needed for 243 notebooks.",
+  "steps": [
+   "Write 243 under the bar and 5 in front.",
+   "Hundreds: 2 is less than 5. Leave its box empty. Start with 24.",
+   "Tens: 24 ÷ 5 = 4 r 4. Write 4 above. Exchange: 4 small before the next digit.",
+   "Ones: 43 ÷ 5 = 8 r 3. Write 8 above. 3 is left: write r 3.",
+   "Do the notebooks left over need a pack? Yes. Add 1 more pack.",
+   "So 243 ÷ 5 = 48 r 3. 49 packs are needed."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "49 packs are needed."
+  ],
+  "answer": "243 ÷ 5 = 48 r 3. 49 packs are needed."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "wedo-2": {
+  "goal": "We find: how many bottles in 24 boxes. 6 bottles a pack, 3 packs a box.",
+  "steps": [
+   "Step 1: bottles in 1 box. 6 × 3 = 18. n = 18.",
+   "Step 2: 24 boxes. 18 × 24.",
+   "18 × 20 = 360. 18 × 4 = 72.",
+   "360 + 72 = 432.",
+   "So there are 432 bottles."
+  ],
+  "why": "18 bottles in each of 24 boxes: 18 × 24 = 432.",
+  "say": [
+   "6 × 3 = 18.",
+   "18 × 24 = 432 bottles."
+  ],
+  "answer": "6 × 3 = 18, 18 × 24 = 432 bottles."
+ },
+ "warm-2": {
+  "goal": "We find: 3,482 rounded to the nearest 100.",
+  "steps": [
+   "3,482 is between 3,400 and 3,500.",
+   "Mark halfway: 3,450.",
+   "3,482 is after halfway.",
+   "3,482 is nearer 3,500 than 3,400.",
+   "So 3,482 rounds to 3,500."
+  ],
+  "why": "3,482 is after halfway, 3,450, so it is nearer 3,500.",
+  "say": [
+   "3,482 is between 3,400 and 3,500.",
+   "It is after halfway.",
+   "3,482 rounds to 3,500."
+  ],
+  "answer": "3,482 rounds to 3,500."
+ },
+ "warm-3": {
+  "goal": "We find: 46 × 3 = .",
+  "steps": [
+   "Write 46 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 4 × 3 + 1 = 13. Write 13.",
+   "So 46 × 3 = 138."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "46 × 3 = 138."
+  ],
+  "answer": "46 × 3 = 138."
+ },
+ "youdo-0": {
+  "goal": "We find: how many eggs are in 7 boxes of 24.",
+  "steps": [
+   "The story is 24 × 7. Write 24 with 7 under the ones.",
+   "Ones: 4 × 7 = 28. Write 8, exchange 2 tens.",
+   "Tens: 2 × 7 + 2 = 16. Write 16.",
+   "So there are 168 eggs."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "24 × 7 = 168."
+  ],
+  "answer": "24 × 7 = 168. There are 168 eggs."
+ },
+ "warm-1": {
+  "goal": "We find: the missing number in 47 + 38 = 50 + ?.",
+  "steps": [
+   "50 is 3 more than 47.",
+   "To keep the total the same, the missing number is 3 less than 38.",
+   "So 47 + 38 = 50 + 35. Check: both sides make 85."
+  ],
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
+  "say": [
+   "50 is 3 more than 47.",
+   "The other number changes the same.",
+   "The missing number is 35."
+  ],
+  "answer": "47 + 38 = 50 + 35. The missing number is 35."
+ },
+ "ido-0": {
+  "goal": "We find: how many players there are altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 15 and 32. Draw the bar: 32 equal parts of 15.",
+   "Write 15 with 32 under it. Ones row: 15 × 2 = 30. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 15 × 30 = 450. Exchange when you get 10 or more.",
+   "Add the 2 rows: 30 + 450.",
+   "So 30 + 450 = 480. There are 480 players altogether."
+  ],
+  "why": "32 is 30 and 2. 15 × 32 is 15 × 2 plus 15 × 30.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "15 × 32 = 480. There are 480 players."
+ },
+ "exit-1": {
+  "goal": "We find: how many stickers each person gets.",
+  "steps": [
+   "All the stickers: 6 × 24 = 144. n = 144.",
+   "3 people share them equally.",
+   "Divide 144 by 3. Think: 120 ÷ 3 = 40 and 24 ÷ 3 = 8.",
+   "So 144 ÷ 3 = 48. Each person gets 48 stickers."
+  ],
+  "why": "First find all the stickers. Then share them equally.",
+  "say": [
+   "First find all the stickers.",
+   "6 packs of 24 are 144.",
+   "Then share between 3."
+  ],
+  "answer": "6 × 24 = 144 and 144 ÷ 3 = 48. Each person gets 48 stickers.",
+  "pic": {
+   "fp": "wj9mg3",
+   "make": [
+    ["Make 6 packs of 24 stickers.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "24", "names": "1 pack"}],
+    ["Put them together: 6 × 24 = 144. Show 144 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4, "O": 4}]}],
+    ["Share between 3 people. Exchange the 1 hundred for 10 tens. Now there are 14 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 14, "O": 4}]}],
+    ["Give each person 4 tens. 2 tens and 4 ones are left. Share these 24 ones too.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "40 + ?", "names": "1 person"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 6 packs, 24 stickers and 3 people.", {"k": "story", "nums": ["6 packs", "24 stickers", "3 people"], "q": "How many stickers does each person get?"}],
+    ["Draw 6 packs of 24. The whole bar is n.", {"k": "bar", "rows": [{"lab": "packs", "top": "n", "n": [6, 24, "24", "o"]}]}],
+    ["Find n: 6 × 20 = 120 and 6 × 4 = 24. 120 + 24 = 144.", {"k": "bar", "rows": [{"lab": "packs", "top": "n = 144", "n": [6, 24, "24", "o"]}]}],
+    ["Share the same 144 between 3 people. Draw 3 equal parts under the packs.", {"k": "bar", "rows": [{"lab": "packs", "top": "n = 144", "n": [6, 24, "24", "o"]}, {"lab": "people", "n": [3, 48, "?", "g"]}]}],
+    ["So write how many stickers are in 1 green part: 144 ÷ 3.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "story", "nums": ["6 packs", "24 stickers", "3 people"], "q": "How many stickers does each person get?"},
+    {"k": "story", "nums": ["6 packs", "24 stickers", "3 people"], "q": "How many stickers does each person get?"},
+    {"k": "bar", "rows": [{"lab": "packs", "top": "n = 144", "n": [6, 24, "24", "o"]}]},
+    [{"k": "bar", "rows": [{"lab": "packs", "top": "n = 144", "n": [6, 24, "24", "o"]}, {"lab": "people", "n": [3, 48, "48", "g"]}]}, {"k": "gk", "p": [["eq", "144 ÷ 3 = {b:48}", 34]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We decide: do we multiply or divide?",
+  "steps": [
+   "There are 4 equal groups. Each group has 6.",
+   "We do not know the total.",
+   "So we multiply: 4 × 6 = 24 candies."
+  ],
+  "why": "Equal groups to a total: multiply.",
+  "say": [
+   "4 equal groups of 6.",
+   "We want the total.",
+   "We multiply."
+  ],
+  "answer": "We use ×: 4 × 6 = 24 candies.",
+  "pic": {
+   "fp": "11o0z1",
+   "see": [
+    ["Read the story two times. Circle 4 bags and 6 candies.", {"k": "story", "nums": ["4 bags", "6 candies in each"], "q": "How many candies?"}],
+    ["Draw 4 bags with 6 candies in each. The groups are equal.", {"k": "grp", "n": 4, "each": 6, "names": "1 bag"}],
+    ["So write × or ÷ to find the total of 4 equal groups.", [{"k": "bar", "rows": [{"top": "?", "n": [4, 6, "6", "o"]}]}, {"k": "eq", "rows": ["4 _ 6"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2
+   ],
+   "write": [
+    {"k": "grp", "n": 4, "each": 6, "names": "1 bag"},
+    [{"k": "bar", "rows": [{"top": "?", "n": [4, 6, "6", "o"]}]}, {"k": "eq", "rows": ["4 _ 6"]}],
+    [{"k": "bar", "rows": [{"top": "24 candies", "n": [4, 6, "6", "o"]}]}, {"k": "gk", "p": [["eq", "4 {b:×} 6 = {b:24}", 36]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many pens are left.",
+  "steps": [
+   "All the pens: 8 × 25 = 200. n = 200.",
+   "64 pens are sold.",
+   "Take the sold pens away.",
+   "So 200 − 64 = 136. 136 pens are left."
+  ],
+  "why": "First find all the pens. Then take away the pens that are sold.",
+  "say": [
+   "8 boxes of 25 are 200.",
+   "64 pens are sold.",
+   "Take away 64."
+  ],
+  "answer": "8 × 25 = 200 and 200 − 64 = 136. 136 pens are left.",
+  "pic": {
+   "fp": "6ruyta",
+   "make": [
+    ["Make 8 boxes of 25 pens.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "25", "names": "1 box"}],
+    ["4 boxes make 100. 8 boxes make 2 hundreds. Show 200 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}]}],
+    ["64 are sold. Exchange 1 hundred for 9 tens and 10 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 9, "O": 10}]}],
+    ["Take away 6 tens and 4 ones. Read how many are left.", {"+": 1, "gone": {"T": 6, "O": 4}}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 8 boxes, 25 pens and 64 sold.", {"k": "story", "nums": ["8 boxes", "25 pens", "64 sold"], "q": "How many pens are left?"}],
+    ["Draw 8 boxes of 25. Find n: 8 × 25 = 200.", {"k": "bar", "rows": [{"top": "n = 200", "n": [8, 25, "25", "o"]}]}],
+    ["64 of the 200 pens are sold. Cut off 64. The other part is left.", {"k": "bar", "rows": [{"top": "n = 200", "parts": [[136, "?", "o"], [64, "", "n", "x"]], "under": [[1, 1, "64 sold"]]}]}],
+    ["So start at 200, jump back 64 and write how many are left.", {"k": "line", "lo": 120, "hi": 200, "step": 2, "lab": [120, 160, 180, 200], "ask": [136], "jumps": [[200, 136, "− 64"]]}]
+   ]
+  },
+  "fill": ["136"]
+ },
+ "youdo-7": {
+  "goal": "We find: how much Sara pays.",
+  "steps": [
+   "40 ÷ 6 = 6 r 4. 6 boxes give 36 cakes.",
+   "4 more cakes are needed. Buy 1 more box: 7 boxes.",
+   "Each box costs QR 4.",
+   "So 7 × QR 4 = QR 28. Sara pays QR 28."
+  ],
+  "why": "The 4 cakes that are left need a box too. Round up.",
+  "say": [
+   "6 boxes are not enough.",
+   "Sara needs 7 boxes.",
+   "Each box is QR 4."
+  ],
+  "answer": "Sara needs 7 boxes and pays 7 × QR 4 = QR 28.",
+  "pic": {
+   "fp": "1fnsq4j",
+   "make": [
+    ["Take 40 counters for 40 cakes. Make boxes of 6. 6 boxes are full. 4 cakes are left.", {"k": "grp", "n": 6, "each": 6, "left": 4, "names": "1 box"}],
+    ["Sara needs these 4 cakes too. Buy 1 more box.", {"k": "grp", "n": 7, "each": [6, 6, 6, 6, 6, 6, 4], "names": "1 box", "ring": [6]}],
+    ["Each box costs QR 4. Put QR 4 on each box. Count in 4s.", {"k": "grp", "n": 7, "each": [6, 6, 6, 6, 6, 6, 4], "names": "QR 4"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 6 cakes, QR 4 and 40 cakes.", {"k": "story", "nums": ["6 cakes", "QR 4", "40 cakes"], "q": "How much does Sara pay?"}],
+    ["The yellow part is 40 cakes. Each jump is 1 box. 6 boxes reach 36. 4 more cakes are needed.", {"k": "line", "lo": 0, "hi": 42, "step": 1, "lab": 6, "jumps": [[0, 6, "1 box"], [6, 12, "1 box"], [12, 18, "1 box"], [18, 24, "1 box"], [24, 30, "1 box"], [30, 36, "1 box"]], "shade": [[0, 40, "y"]]}],
+    ["Sara cannot buy a part of a box. 1 more jump goes past 40: 7 boxes.", {"+": 1, "jumps": [[0, 6, "1 box"], [6, 12, "1 box"], [12, 18, "1 box"], [18, 24, "1 box"], [24, 30, "1 box"], [30, 36, "1 box"], [36, 42, "1 box"]]}],
+    ["So count QR 4 for each of the 7 boxes and write the cost.", {"k": "dline", "top": ["boxes", 0, 1, 2, 3, 4, 5, 6, 7], "bot": ["QR", 0, 4, 8, 12, 16, 20, 24, "?"]}]
+   ]
+  },
+  "fill": ["28"]
+ },
+ "ido-1": {
+  "goal": "We find: how many players scored 0 points.",
+  "steps": [
+   "The whole is 480 players. One part is 378 players.",
+   "The other part is missing. Subtract the part we know.",
+   "So 480 − 378 = 102. 102 players scored 0 points."
+  ],
+  "why": "The whole take away one part gives the other part.",
+  "say": [
+   "The whole is 480.",
+   "One part is 378.",
+   "Subtract to find the other part."
+  ],
+  "answer": "480 − 378 = 102 players scored 0 points.",
+  "pic": {
+   "fp": "6r0d8y",
+   "make": [
+    ["Use counters for the 480 players. Take 4 hundreds and 8 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8}]}],
+    ["Take away 378, the players with a point. We need 8 ones. How can you get ones?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8}], "hl": ["O"]}],
+    ["Exchange 1 ten for 10 ones. Now there are 7 tens and 10 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 10}], "add": {"O": 10}}],
+    ["Take away 8 ones. Then you take 7 tens and 3 hundreds. Count the players that are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 10}], "gone": {"O": 8}}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the bar. All the players: 480. Players with a point: 378.", {"k": "own", "marks": []}],
+    ["The orange part is the players with 0 points. A part is missing, so subtract: 480 − 378.", {"k": "own", "marks": [["ring", 264, 42, 268, 58]]}],
+    ["Find the space from 378 to 480. Jump from 378 to 380. How long is this jump?", [{"k": "own", "marks": [["ring", 264, 42, 268, 58]], "h": 110}, {"k": "line", "lo": 370, "hi": 480, "step": 10, "lab": [380, 480], "pts": [[378, "378", "r"]], "jumps": [[378, 380, "?", "b"]]}]],
+    ["This jump is 2. Now jump from 380 to 480. How long is it?", [{"k": "own", "marks": [["ring", 264, 42, 268, 58]], "h": 110}, {"k": "line", "lo": 370, "hi": 480, "step": 10, "lab": [380, 480], "pts": [[378, "378", "r"]], "jumps": [[378, 380, "2", "b"], [380, 480, "?"]]}]],
+    ["So add the 2 jumps. Write how many players scored 0 points.", [{"k": "own", "marks": [["ring", 264, 42, 268, 58]], "h": 110}, {"k": "line", "lo": 370, "hi": 480, "step": 10, "lab": [380, 480], "pts": [[378, "378", "r"]], "jumps": [[378, 380, "2", "b"], [380, 480, "?"]]}]]
+   ]
+  },
+  "fill": ["102", "100"]
+ },
+ "wedo-3": {
+  "goal": "We find: how many pots Mrs Rose needs.",
+  "steps": [
+   "First find all the crayons. 13 × 5 = 65.",
+   "Put 8 crayons in each pot. 65 ÷ 8 = 8 r 1.",
+   "8 pots are full. 1 crayon is left over. It needs a pot too.",
+   "So 8 + 1 = 9. Mrs Rose needs 9 pots."
+  ],
+  "why": "Every crayon needs a pot, so the left over crayon needs 1 more pot.",
+  "say": [
+   "13 packs of 5 is 65.",
+   "65 ÷ 8 is 8, remainder 1.",
+   "The last crayon needs a pot too."
+  ],
+  "answer": "13 × 5 = 65 and 65 ÷ 8 = 8 r 1. Mrs Rose needs 9 pots.",
+  "pic": {
+   "fp": "1bvhxo5",
+   "make": [
+    ["13 packs, 5 crayons in each. Put down 13 groups of 5 counters. How many crayons?", {"k": "grp", "n": 13, "each": 5}],
+    ["13 × 5 = 65 crayons. Now use pots. Put 8 crayons in the first pot. How many crayons are not in a pot yet?", {"k": "grp", "n": 1, "each": 8, "names": "pot", "left": 57}],
+    ["65 − 8 = 57. Put 8 crayons in the next pot. Go on like this.", {"k": "grp", "n": 2, "each": 8, "names": "pot", "left": 49}],
+    ["Stop when you cannot fill a pot. Do the last crayons need a pot too? Count the pots.", {"k": "grp", "n": 3, "each": 8, "names": "pot", "left": 41}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the bar: 13 packs, 5 crayons in each pack.", {"k": "own", "marks": []}],
+    ["How many crayons are there? 13 × 5 = ? Cut 13 into 10 and 3.", [{"k": "own", "marks": [["ring", 226, -4, 84, 42]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "area", "w": [10, 3], "h": [5], "cells": [["?", "?"]]}]],
+    ["10 × 5 = 50 and 3 × 5 = 15. 50 + 15 = ?", [{"k": "own", "marks": [["ring", 226, -4, 84, 42]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "area", "w": [10, 3], "h": [5], "cells": [["50", "15"]]}]],
+    ["There are 65 crayons. Put 8 in each pot. 1 jump is 1 pot. How many full pots can you make?", [{"k": "own", "marks": [["ring", 226, -4, 84, 42]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""]], "lab": [0, 8, 64]}]],
+    ["8 full pots hold 64 crayons. How many crayons are left over?", [{"k": "own", "marks": [], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""]], "lab": [0, 8, 64]}]],
+    ["65 − 64 = 1. 1 crayon is left over. Does it need a pot too?", [{"k": "own", "marks": [], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 65, "1", "b"]], "lab": [0, 8, 64]}]],
+    ["So write how many pots Mrs Rose needs for all 65 crayons.", [{"k": "own", "marks": [], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 65, "1", "b"]], "lab": [0, 8, 64]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [["fill", 232, 0, 72, 34, "w"], ["t", 268, 17, "65", "b", 30]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""]], "lab": [0, 8, 64]}],
+    [{"k": "own", "marks": [["fill", 232, 0, 72, 34, "w"], ["t", 268, 17, "65", "b", 30]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 65, "1", "b"]], "lab": [0, 8, 64]}],
+    [{"k": "own", "marks": [["fill", 232, 0, 72, 34, "w"], ["t", 268, 17, "65", "b", 30]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, "1"], [8, 16, "2"], [16, 24, "3"], [24, 32, "4"], [32, 40, "5"], [40, 48, "6"], [48, 56, "7"], [56, 64, "8"], [64, 72, "9", "b"]], "lab": [0, 8, 64]}, {"k": "gk", "p": [["eq", "8 pots + 1 pot = {b:9} pots", 34]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: why Amir is wrong.",
+  "steps": [
+   "Amir divided by 3. That is only the 3 friends.",
+   "Count Amir too. 1 + 3 = 4 people share.",
+   "So 60 ÷ 4 = 15. Each person gets 15 cards, not 20. Amir forgot to count Amir."
+  ],
+  "why": "Divide by the number of people who share. Amir shares too.",
+  "say": [
+   "Amir and 3 friends is 4.",
+   "Divide by 4, not 3.",
+   "Each person gets 15 cards."
+  ],
+  "answer": "4 people share (Amir and 3 friends), so 60 ÷ 4 = 15 cards each, not 20.",
+  "pic": {
+   "fp": "kjmvd5",
+   "make": [
+    ["Put 1 cup for Amir. Put 1 cup for each friend.", {"k": "grp", "n": 4, "each": 10, "done": 0, "names": ["Amir", "friend 1", "friend 2", "friend 3"]}],
+    ["Share the 60 cards. Give 10 cards to each person. How many cards are left?", {"k": "grp", "n": 4, "each": 10, "names": ["Amir", "friend 1", "friend 2", "friend 3"]}],
+    ["10 + 10 + 10 + 10 = 40. 60 − 40 = 20. Share the 20 cards that are left. How many cards does each person have now?", {"k": "grp", "n": 4, "each": 10, "names": ["Amir", "friend 1", "friend 2", "friend 3"], "left": 20}]
+   ],
+   "see": [
+    ["Read the problem two times. Look at Amir's work: 60 ÷ 3 = 20.", {"k": "own", "marks": []}],
+    ["This is Amir's bar. Amir cut 60 into 3 parts.", [{"k": "own", "marks": [["ring", 14, 62, 262, 58]], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]]}]}]],
+    ["The 3 friends get cards. Who does not get cards here?", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}]}]],
+    ["Amir gets no cards! Amir and 3 friends: how many people is that? 1 + 3 = ?", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}, {"lab": "all people", "parts": [[15, "Amir", "o"], [45, "3 friends", "g"]]}]}]],
+    ["1 + 3 = 4 people. Cut 60 into 4 equal parts. 60 ÷ 4 = ?", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}, {"lab": "all people", "parts": [[15, "?", "o"], [15, "?", "g"], [15, "?", "g"], [15, "?", "g"]], "under": [[0, 0, "Amir"], [1, 1, "friend 1"], [2, 2, "friend 2"], [3, 3, "friend 3"]]}]}]],
+    ["So write why Amir is wrong. Write how many cards each person gets.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}, {"lab": "all people", "parts": [[15, "?", "o"], [15, "?", "g"], [15, "?", "g"], [15, "?", "g"]], "under": [[0, 0, "Amir"], [1, 1, "friend 1"], [2, 2, "friend 2"], [3, 3, "friend 3"]]}]}]]
+   ]
+  },
+  "fill": ["15", "15", "15", "15"]
+ },
+ "exit-0": {
+  "goal": "We find: the number of tables and the empty seats on the last table.",
+  "steps": [
+   "259 people sit at tables of 8. Find 259 ÷ 8.",
+   "32 × 8 = 256. 259 − 256 = 3. There are 32 full tables and 3 people left.",
+   "The 3 people left need 1 more table.",
+   "The last table has 8 seats and 3 people. Find the empty seats: 8 − 3.",
+   "So 259 ÷ 8 = 32 r 3. 33 tables are needed. 5 seats are empty."
+  ],
+  "why": "The 3 people left need a table too, so we add 1 table.",
+  "say": [
+   "259 ÷ 8 = 32 r 3.",
+   "3 people need 1 more table.",
+   "33 tables. 5 empty seats."
+  ],
+  "answer": "259 ÷ 8 = 32 r 3. Tables: 33. Empty seats: 5.",
+  "keep": [{"k": "story", "nums": ["259 people", "8 at each table"], "q": "How many tables? How many empty seats?"}, {"k": "eq", "rows": ["32 × 8 = 256", "259 − 256 = 3", "259 ÷ 8 = 32 r 3"]}, [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 3 people", "32 tables + 1 table = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 8 seats, 3 people", "8 − 3 = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["259 ÷ 8 = 32 r 3", "32 + 1 = 33 tables", "8 − 3 = 5 empty seats"]}]]
+ }
+}

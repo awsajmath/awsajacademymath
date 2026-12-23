@@ -47,8 +47,8 @@
     const A = (att, a, b) => an ? `<animate attributeName="${att}" from="${a}" to="${b}" dur="0.7s" fill="freeze"/>` : '';
     let g = back + `<path d="${body}Z" fill="${o.lit ? C_Y : GLASS}" opacity="${o.lit ? 0.5 : 1}"/><path d="${body}Z" fill="${GLASS}" opacity="${o.lit ? 0.5 : 0}"/>`;
     g += `<clipPath id="${id}"><path d="${body}Z"/></clipPath><g clip-path="url(#${id})">`;
-    if (o.lv > 0 || an) g += `<rect x="${x0}" y="${wy}" width="${w}" height="${y1 - wy + 2}" fill="${WATER}">${A('y', wy0, wy)}${A('height', y1 - wy0 + 2, y1 - wy + 2)}</rect>` +
-      `<rect x="${x0}" y="${wy - 2}" width="${w}" height="4" fill="${SURF}">${A('y', wy0 - 2, wy - 2)}</rect>`;
+    if (o.lv > 0 || an) g += `<g data-w="1"><rect x="${x0}" y="${wy}" width="${w}" height="${y1 - wy + 2}" fill="${WATER}">${A('y', wy0, wy)}${A('height', y1 - wy0 + 2, y1 - wy + 2)}</rect>` +
+      `<rect x="${x0}" y="${wy - 2}" width="${w}" height="4" fill="${SURF}">${A('y', wy0 - 2, wy - 2)}</rect></g>`;
     // the shares already poured: faint lines (each pour raises the water the same)
     (o.marks || []).forEach(f => { const yy = y1 - f * h; g += `<line x1="${x0}" y1="${yy}" x2="${x1}" y2="${yy}" stroke="#fff" stroke-width="2" opacity=".9"/>`; });
     g += '</g>';
@@ -104,6 +104,69 @@
     return R.map((r, i) => ({ cx: i ? 520 : 270, base: 380, w: r.w * k, h: r.h * k, deco: r.deco }));
   }
 
+  /* ---------------- Show me for the problem's own question (Tim, 22 Dec): count the cups, which holds more, 2 or 3 of the
+     same container, cups that are not full, rows of full cups. The plan above taught "half the jug holds" for "the cups are
+     not full" and gave 1 jug's cups for 2 jugs. Null when the set-up cannot give the answer. */
+  const SM = window.AwsajSM;
+  function fitPlan(s0, I) {
+    const Q = SM.lower(I.text.replace(/([a-z])([A-Z])/g, '$1 $2')), all = SM.lower(I.answer + ' ' + I.how.join(' ')), { y, o, g, a } = SM, C = s0.cups, N = esc(s0.name), U = pl(s0, 2), has = v => new RegExp(`(^|[^\\d])${v}($|[^\\d])`).test(all);
+    const T = a => ({ hint: 'Tap the cup to pour it in.', hidden: true, ...a }), hdr = (h, r, u) => d => `<span class="eq-op">${esc(h)}</span>${EQ.a(r, d)}${u ? `<span class="eq-op">${esc(u)}</span>` : ''}`, st = (say, D) => ({ say, D });
+    const cnt = (p, q) => Array.from({ length: q - p + 1 }, (_, k) => p + k).join(', '), col = (x, m) => Object.assign({ name: s0.name, n: C, f: 1, on: 0, from: 1 }, x, m || {});
+    let m;
+    if (/which glass is full/.test(Q)) return null;
+    if (/rows of full cups/.test(Q)) {
+      if (!/\ba and c\b/.test(all)) return null; const R = X => ({ rows: [{ t: 'A', f: 1 }, { t: 'B', f: 0.5 }, { t: 'C', f: 1 }], n: C, ...X });
+      return T({ kind: 'rows', eq: hdr('Full rows:', 'A and C'), steps: [st(`A ${y('full')} cup has juice up to the top.`, R({})), st(`Look at the ${o('top')} of the cups in each row.`, R({ tops: 1 })), st(`Row B has room. It is not full. Rows ${a('A')} and ${a('C')} are full.` + EQ.end('Every cup in the row must be full.', `${B('A and C')} are full.`), R({ tops: 1, win: [0, 2] }))] });
+    }
+    if (/cups are not full/.test(all + ' ' + Q) || s0.half) {
+      if (!/not full|full\? no|circle (?:false|no)/.test(all)) return null; const no = /is \w+ right|yes ?no/.test(Q), r = no ? 'No' : 'False', who = (/([A-Z][a-z]+) says/.exec(I.text.replace(/([a-z])([A-Z])/g, '$1 $2')) || [])[1]; if (!new RegExp(r, 'i').test(all)) return null; m = /is (\d+) cups?/.exec(Q); if (m && +m[1] !== C) return null;
+      const D = X => ({ cols: [col({ f: 0.6 })], ...X });
+      return T({ kind: 'not full', eq: hdr(who && no ? "Right?" : who ? `${who} is right:` : `${C} cups?`, r), steps: [st(`${who ? `${esc(who)} says the ${N} holds` : `Does the ${N} hold`} ${y(`${C} ${pl(s0, C)}`)}${who ? '' : '?'}. Look at the cups.`.replace('?.', '?'), D({})), st(`Look at the ${o('top')} of each cup. There is room.`, D({ tops: 1 })), st(`The cups are ${a('not full')}. So ${no ? `${esc(who || 'it')} is not right: ${a('No')}` : `it is ${a('False')}`}.` + EQ.end('We count full cups to find capacity.', 'Each cup must be full.'), D({ tops: 1, ring: 1 }))] });
+    }
+    if (/is the \w+ full/.test(Q)) {
+      if (!/\byes\b/.test(all) || C !== 1) return null; const D = X => ({ cols: [col({ n: 0, lv: 1 })], ...X });
+      return T({ kind: 'full', eq: hdr('Is it full?', 'Yes'), steps: [st(`Look at the ${o('top')} of the ${N}.`, D({ line: 1 })), st(`The water is at the top. ${a('Yes')}, it is full.` + EQ.end('Full means no room at the top.', `The ${N} is ${B('full')}.`), D({ line: 1, win: 0 }))] });
+    }
+    if (s0.cmp) {
+      const lt = /a ?= ?b|(^| )ab( |$)/.test(Q), H = [C, s0.cmp.cups], w = H[0] > H[1] ? 0 : 1, nm2 = [s0.name, s0.cmp.name], L = lt ? ['A', 'B'] : nm2; if (H[0] === H[1]) return null; if (lt ? !new RegExp(`(^|circle )${'ab'[w]}\\b`).test(SM.lower(I.answer) || all) : !all.includes(nm2[w])) return null; const The = i => lt ? L[i] : `the ${esc(L[i])}`, D = (p, q, X) => ({ cols: [0, 1].map(i => ({ name: nm2[i], t: L[i], n: H[i], f: 1, on: [p, q][i], from: 1 })), ...X });
+      return T({ kind: 'compare', hint: 'Tap a container. Then tap the cup to pour.', eq: hdr(lt ? 'Holds more:' : 'More:', L[w]), steps: [st(`Fill ${The(0)}. Count the ${U}: ${o(H[0])}.`, D(1, 0, { mv: 0 })), st(`Fill ${The(1)}. Count the ${U}: ${g(H[1])}.`, D(1, 1, { mv: 1 })), st(`${H[w]} is more than ${H[1 - w]}. ${cap(The(w)).replace(esc(L[w]), a(L[w]))} holds more.` + EQ.end(`More ${U} fill it.`, `${B(H[w])} is more than ${B(H[1 - w])}.`), D(1, 1, { win: w }))] });
+    }
+    if (s0.rep > 1) {
+      const n = s0.rep, tot = n * C, into = (/fill a (\w+)\. how many \w+ fill the \1/.exec(Q) || [])[1], ns = /s$/.test(s0.name) ? s0.name + 'es' : s0.name + 's'; if (!has(tot)) return null; const D = (k, X) => ({ cols: Array.from({ length: n }, (_, i) => col({ on: i < k ? 1 : 0, hide: i >= k, from: i * C + 1 })), ...X });
+      return T({ kind: 'more than 1', eq: hdr(into ? `${cap(into)}:` : `${n} ${ns}:`, tot, U), steps: Array.from({ length: n }, (_, i) => { const k = i + 1, z = k * C, last = k === n, on = C <= 5 && n < 3 ? cnt(i * C + 1, z) : Array.from({ length: k }, (_, q) => (q + 1) * C).join(', '); return st(i === 0 ? `1 ${N} holds ${y(`${C} ${U}`)}.` : `${last && n > 2 ? 'The last' : '1 more'} ${N}: ${o(`${C} more`)}. ${C <= 5 && n < 3 ? 'Count on' : `Count in ${C}s`}: ${on}.${last ? ` It is ${a(`${z} ${U}`)}.` : ''}` + (last ? EQ.end(into ? `${n} ${ns} fill the ${into}.` : `Each ${N} holds the same.`, `${Array.from({ length: n }, () => C).join(' and ')} make ${B(tot)}.`) : ''), D(k, { mv: i, tot: last ? tot : 0 })); }) });
+    }
+    if (!has(C) || C > 10) return null;
+    const D = (on, X) => ({ cols: [col({ on, ...(X && X.k ? { k: X.k } : {}) })], ...X }), fin = `The ${N} is full. It holds ${a(`${C} ${pl(s0, C)}`)}.` + EQ.end(`Full ${U} tell us how much it holds.`, `${B(C)} ${pl(s0, C)} fill the ${N}.`);
+    return T({ kind: 'count', eq: hdr(`${cap(s0.name)}:`, C, pl(s0, C)), steps: [st(`Look at the ${y(U)}. Each cup is full.`, D(0)), C > 5 ? st(`Pour the top row. Count: ${o(cnt(1, 5))}.`, D(1, { k: 5, mv: 0 })) : null, st(`${C > 5 ? `Count on: ${cnt(6, C)}` : `Pour and count: ${cnt(1, C)}`}. ${fin}`, D(1, { mv: 0, was: C > 5 ? 5 : 0, win: 0 }))].filter(Boolean) });
+  }
+  // the clean picture: containers on top, the cups that fill each one under it, numbered as they go in
+  function dmPic(D) {
+    const T = (t, x, yy, fs, c, an) => `<text x="${x}" y="${yy}" text-anchor="${an || 'middle'}" dominant-baseline="central" font-size="${fs}" font-weight="800" fill="${c || INK}">${esc(t)}</text>`, dash = (x, yy, w) => `<line data-top="1" x1="${x}" y1="${yy}" x2="${x + w}" y2="${yy}" stroke="${C_OB}" stroke-width="6"/>`;
+    let g = '', H = 0;
+    if (D.rows) {
+      const z = 96; H = 372; D.rows.forEach((r, i) => { const yy = 8 + i * 122, on = (D.win || []).includes(i); g += `<g data-row="${i}">${on ? `<rect x="92" y="${yy - 4}" width="${D.n * 120 + 84}" height="114" rx="16" fill="none" stroke="${BLUE}" stroke-width="6"/>` : ''}${T(r.t, 134, yy + 54, 44, on ? BLUE : INK)}`; for (let k = 0; k < D.n; k++) { const x = 176 + k * 120; g += cupIcon(x, yy, z, r.f, null, false) + (D.tops ? dash(x + 2, yy + 11, z - 4) : ''); } g += '</g>'; });
+      return { g, H };
+    }
+    const n = D.cols.length, cw = 640 / n, mx = Math.max(1, ...D.cols.map(c => c.n)), per = n === 1 ? 5 : n === 2 ? (mx > 5 ? 5 : Math.max(2, mx)) : 3, one = n === 1, gap = Math.min(78, (cw - 24) / per), z = gap - 8, rows = Math.ceil(mx / per), hb = mx ? 208 : 300, base = hb + 10, cy0 = base + (D.cols.some(c => c.t) || !one ? 54 : 22);
+    D.cols.forEach((c, i) => {
+      const [, fw, fh, deco] = shp(c.name), k = Math.min((one ? 300 : cw * 0.5) / (170 * fw), hb / (170 * fh) / (1 + (TOPF[deco] || 0))) * (D.cols.length === 2 && c.t && c.n < mx ? Math.max(0.55, Math.sqrt(c.n / mx)) : 1), w = 170 * fw * k, h = 170 * fh * k, cx = cw * i + cw / 2, win = D.win === i, cnt = c.on ? (c.k || c.n) : 0, lv = c.lv != null ? c.lv : c.n ? cnt / c.n : 0;
+      g += `<g data-col="${i}">${cont({ cx, base, w, h, deco, lv, st: win ? BLUE : INK, sw: win ? 8 : 5 })}${c.t ? T(c.t, cx, base + 28, 32, win ? BLUE : INK) : !one ? T(`${i + 1}`, cx, base + 28, 28) : ''}`;
+      if (D.line) g += `<line data-ln="1" x1="${cx - w / 2 - 50}" y1="${base - h}" x2="${cx + w / 2 + 50}" y2="${base - h}" stroke="${C_OB}" stroke-width="7" stroke-dasharray="16 10"/>`;
+      g += '</g>';
+      if (!c.hide) for (let q = 0; q < c.n; q++) { const r = Math.floor(q / per), nr = Math.min(per, c.n - r * per), x = cx - (c.n > per ? per : nr) * gap / 2 + (q % per) * gap + 4, yy = cy0 + r * (gap + 4), num = q < cnt; g += `<g data-cup="${i}" data-q="${q}">${cupIcon(x, yy, z, c.f, num ? c.from + q : null, D.tot && c.from + q === D.tot || win && !c.t && q === c.n - 1)}${D.tops ? dash(x + 1, yy + z * 0.12, z - 2) : ''}</g>`; }
+    });
+    if (D.ring) { const w = D.cols[0].n > per ? per * gap : D.cols[0].n * gap; g += `<rect data-ring="1" x="${320 - w / 2 - 10}" y="${cy0 - 8}" width="${w + 20}" height="${rows * (gap + 4) + 10}" rx="16" fill="none" stroke="${BLUE}" stroke-width="6"/>`; }
+    const top = Math.max(0, Math.min(...D.cols.map(c => { const [, fw, fh, deco] = shp(c.name), k = Math.min((one ? 300 : cw * 0.5) / (170 * fw), hb / (170 * fh) / (1 + (TOPF[deco] || 0))); return base - 170 * fh * k * (1 + (TOPF[deco] || 0)); })) - 10);
+    return { g, y: top, H: mx ? cy0 + rows * (gap + 4) + 8 : base + 12 };
+  }
+  // cups go in one by one while the water rises with them; lines and rings draw; the answer lights up
+  const dmMo = D => (q, svg) => {
+    const F = t => [...svg.querySelectorAll(t)];
+    if (D.rows) return D.win ? q.draw(F('[data-row] > rect'), { ms: 900 }) : D.tops ? q.draw(F('[data-top]'), { gap: 120, ms: 400 }) : q.light(F('[data-row="0"] rect'));
+    if (D.mv != null) { const c = D.cols[D.mv], n = c.k || c.n, w0 = D.was || 0, cu = F(`[data-cup="${D.mv}"]`).filter(e => +e.dataset.q >= w0 && +e.dataset.q < n), wa = F(`[data-col="${D.mv}"] [data-w]`)[0]; q.appear(cu, { gap: 520 }); if (wa) { wa.style.transformBox = 'fill-box'; wa.style.transformOrigin = '50% 100%'; q.to(wa, [{ transform: `scaleY(${w0 / n || 0.02})` }, { transform: 'scaleY(1)' }], { ms: Math.max(900, cu.length * 520), with: true }); } return q; }
+    if (D.ring) return q.draw(F('[data-ring]'), { ms: 900 }); if (D.tops) return q.draw(F('[data-top]'), { gap: 200, ms: 450 }); if (D.win != null) return q.light(F(`[data-col="${D.win}"]`)); if (D.line) return q.draw(F('[data-ln]'), { ms: 900 }); return q.light(F('[data-cup]'));
+  };
+
   const def = {
     key: 'pourfill', title: 'Fill with cups', icon: '🥛', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-pourfill', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.55, 860),
@@ -122,8 +185,9 @@
       return out;
     },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) {
+    demo(ctx, Pb) {
       const s0 = JSON.parse(ctx.start || 'null'); if (!s0) return null;
+      if (SM && SM.demo && Pb && (Pb.text || Pb.answer || Pb.note)) { let p = null; try { p = fitPlan(s0, SM.info(Pb)); } catch (e) { p = null; } return p && SM.demo(ctx, Object.assign(p, { steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: dmMo(x.D) })) })); }
       const ans = ansOf(s0); if (ans == null) return null;
       const C = s0.cups, N = s0.name, U = s0.unit, full = c => Array.from({ length: c }, () => 2), count = c => Array.from({ length: c }, (_, k) => k + 1).join(', ');
       const steps = [];
@@ -154,6 +218,7 @@
       return { eq: d => `<span class="eq-op">The ${esc(N)} holds</span>${EQ.a(C, d)}<span class="eq-op">${esc(pl(s0, C))}.</span>`, steps, hint: s0.rep > 1 ? 'Tap the cup to pour. Full: tap the container to empty it.' : 'Tap the cup to pour it in.', hidden: true };
     },
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show') { const { g, H: H1, y = 0 } = dmPic(ctx.s.dm), H = Math.round(H1 - y); ctx.v.box.innerHTML = `<svg viewBox="0 ${Math.round(y)} 640 ${H}" xmlns="${NS}" role="img" aria-label="Containers and cups">${g}</svg>`; ctx._lv = null; return size(ctx, 640, H); }
       const s = ctx.s, Ls = layout(s), prev = ctx._lv || null, lvNow = [], show = ctx.mode === 'show';
       const ans = ansOf(s), done = !!s.all;
       const rowsMax = s.cmp ? Math.ceil(Math.max(s.cups, s.cmp.cups) / 5) : s.rep;
@@ -228,6 +293,6 @@
     coach: [HELPBTN],
     parse, ansOf,
   };
-  TK.define(def);
+  TK.define(def); if (window.AwsajTask) window.AwsajTask.hook(def);   // the set-up's own task (tk/scale.js)
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { pourfill: ['🥛 Fill with cups', c => TK.open('pourfill', c)] });
 })();

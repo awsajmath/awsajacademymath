@@ -1,0 +1,510 @@
+{
+ "warm-0": {
+  "goal": "We find: the next number after 5, 10, 15.",
+  "steps": [
+   "Each number is 5 more.",
+   "Start at 15. Count on 5.",
+   "So 15 + 5 = 20. The next number is 20."
+  ],
+  "why": "Counting in 5s adds 5 each time.",
+  "say": [
+   "I count in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20.",
+  "pic": {
+   "fp": "5v848r",
+   "see": [
+    ["Read the numbers: 5, 10, 15.", {"k": "own"}],
+    ["Look at the jumps. Each number is 5 more.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+5", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+5", "r", 22]], "crop": [0, -44, 264, 114]}],
+    ["So jump 5 more from 15. Write the number.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+5", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+5", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+5", "r", 22], ["t", 228, 34, "?", "b", 30]], "crop": [0, -44, 264, 114]}]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, 47 or 74.",
+  "steps": [
+   "Look at the tens first.",
+   "47 has 4 tens. 74 has 7 tens.",
+   "7 tens is more than 4 tens.",
+   "So 74 is greater. Circle 74."
+  ],
+  "why": "74 has 7 tens. 47 has only 4 tens.",
+  "say": [
+   "Compare the tens first.",
+   "7 tens is more than 4 tens.",
+   "74 is greater than 47."
+  ],
+  "answer": "74 is the greater number."
+ },
+ "warm-2": {
+  "goal": "We find: how many sides a triangle has.",
+  "steps": [
+   "A side is a straight edge.",
+   "Put a finger on one side.",
+   "Go round and count: 1, 2, 3.",
+   "So a triangle has 3 sides."
+  ],
+  "why": "Going round the triangle once, we pass 3 straight edges.",
+  "say": [
+   "A side is a straight edge.",
+   "A triangle has 3 sides."
+  ],
+  "answer": "A triangle has 3 sides."
+ },
+ "warm-3": {
+  "goal": "We find: 2 tens and 5 ones = ?",
+  "steps": [
+   "Count the tens: 10, 20.",
+   "Count on the ones: 21, 22, 23, 24, 25.",
+   "So 2 tens and 5 ones is 25."
+  ],
+  "why": "The 2 shows the tens. The 5 shows the ones.",
+  "say": [
+   "A rod is 1 ten.",
+   "Count tens, then ones.",
+   "2 tens and 5 ones is 25."
+  ],
+  "answer": "2 tens and 5 ones is 25."
+ },
+ "pre-0": {
+  "goal": "We find: the other part when the whole is 10 and one part is 6.",
+  "steps": [
+   "Show 6 on a ten frame.",
+   "Count the empty boxes: 4.",
+   "So the other part is 4."
+  ],
+  "why": "6 and 4 make 10.",
+  "say": [
+   "The whole is 10.",
+   "One part is 6.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4."
+ },
+ "pre-1": {
+  "goal": "We find: the whole when the parts are 8 and 2.",
+  "steps": [
+   "The parts are 8 and 2.",
+   "Add the parts. Start at 8, count on 2: 9, 10.",
+   "So the whole is 10."
+  ],
+  "why": "8 + 2 = 10. The parts make the whole.",
+  "say": [
+   "The parts make the whole.",
+   "8 + 2 = 10.",
+   "The whole is 10."
+  ],
+  "answer": "The whole is 10."
+ },
+ "pre-2": {
+  "goal": "We find: 10 − 7 = ?",
+  "steps": [
+   "The whole is 10. One part is 7.",
+   "Count on from 7 to 10: 8, 9, 10. That is 3.",
+   "So 10 − 7 = 3."
+  ],
+  "why": "7 and 3 make 10, so 10 take away 7 is 3.",
+  "say": [
+   "Whole take away part.",
+   "That is the other part.",
+   "10 − 7 = 3."
+  ],
+  "answer": "10 − 7 is 3."
+ },
+ "ido-0": {
+  "goal": "We find: the fact family for 8, 6 and 14.",
+  "steps": [
+   "8 red and 6 yellow are the parts.",
+   "Count them all for the whole.",
+   "Add facts: the parts go in either order.",
+   "Subtract facts: start with the whole. Take 1 part away.",
+   "So 8 + 6 = 14, 6 + 8 = 14, 14 − 6 = 8, 14 − 8 = 6."
+  ],
+  "why": "The parts 8 and 6 make the whole 14. Take one part away to get the other.",
+  "say": [
+   "Add in either order.",
+   "Subtract: start with the whole.",
+   "8 + 6 = 14.",
+   "14 − 6 = 8."
+  ],
+  "answer": "The answers are 14, 14, 8 and 6.",
+  "pic": {
+   "fp": "be4iiy",
+   "make": [
+    ["Put 8 red counters on 2 ten frames.", {"k": "own", "marks": [["fill", 109, 41, 28, 28, "w"], ["fill", 143, 41, 28, 28, "w"], ["fill", 191, 7, 28, 28, "w"], ["fill", 225, 7, 28, 28, "w"], ["fill", 259, 7, 28, 28, "w"], ["fill", 293, 7, 28, 28, "w"]]}],
+    ["Put on 6 yellow counters.", {"k": "own"}],
+    ["Take the 6 yellow counters away. Which part is left?", {"k": "own", "marks": [["x", 111, 43, 24, 24], ["x", 145, 43, 24, 24], ["x", 193, 9, 24, 24], ["x", 227, 9, 24, 24], ["x", 261, 9, 24, 24], ["x", 295, 9, 24, 24]]}],
+    ["Put them back. Now take the 8 red away. Which part is left?", {"k": "own", "marks": [["x", 9, 9, 24, 24], ["x", 43, 9, 24, 24], ["x", 77, 9, 24, 24], ["x", 111, 9, 24, 24], ["x", 145, 9, 24, 24], ["x", 9, 43, 24, 24], ["x", 43, 43, 24, 24], ["x", 77, 43, 24, 24]]}]
+   ],
+   "see": [
+    ["Point to the 8 red. Point to the 6 yellow.", {"k": "own"}],
+    ["8 and 6 are the parts. Count all for the whole.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "parts": [[8, "8", "r"], [6, "6", "y"]], "top": "?"}]}]],
+    ["Turn the parts around. The whole stays the same.", [{"k": "own", "h": 110}, {"k": "eq", "rows": ["8 + 6 = ?", "6 + 8 = ?"]}]],
+    ["14 − 6: start with 14. Take the 6 yellow away.", [{"k": "own", "marks": [["x", 111, 43, 24, 24], ["x", 145, 43, 24, 24], ["x", 193, 9, 24, 24], ["x", 227, 9, 24, 24], ["x", 261, 9, 24, 24], ["x", 295, 9, 24, 24]], "h": 110}, {"k": "eq", "rows": ["14 − 6 = ?"]}]],
+    ["So write all 4 facts.", [{"k": "own", "h": 110}, {"k": "eq", "rows": ["8 + 6 = ?", "6 + 8 = ?", "14 − 6 = ?", "14 − 8 = ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: which of Reem's facts are wrong.",
+  "steps": [
+   "The whole is 9. The parts are 3 and 6.",
+   "3 + 6 = 9: the parts make the whole. Right.",
+   "3 + 9 = 6: 3 + 9 is 12. Wrong.",
+   "9 − 3 = 6: starts with the whole. Right.",
+   "6 − 3 = 9: 6 − 3 is 3. Wrong.",
+   "So cross out 3 + 9 = 6 and 6 − 3 = 9."
+  ],
+  "why": "Parts add to the whole, and subtracting starts at the whole, 9.",
+  "say": [
+   "The whole is 9.",
+   "Subtract starts with the whole.",
+   "Cross out 3 + 9 = 6.",
+   "Cross out 6 − 3 = 9."
+  ],
+  "answer": "Cross out 3 + 9 = 6 and 6 − 3 = 9."
+ },
+ "wedo-0": {
+  "goal": "We find: 13 + 7 = ? and 20 − 7 = ?",
+  "steps": [
+   "13 red and 7 yellow are the parts.",
+   "Both ten frames are full. That is 2 tens.",
+   "Subtract: start with the whole. Take the 7 yellow away.",
+   "So 13 + 7 = 20 and 20 − 7 = 13."
+  ],
+  "why": "2 full ten frames show 20. 13 and 7 fill them.",
+  "say": [
+   "2 full ten frames show 20.",
+   "13 + 7 = 20.",
+   "20 − 7 = 13."
+  ],
+  "answer": "The answers are 20 and 13.",
+  "pic": {
+   "fp": "1d56d7q",
+   "make": [
+    ["Put 13 red counters on 2 ten frames.", {"k": "own", "marks": [["fill", 293, 7, 28, 28, "w"], ["fill", 327, 7, 28, 28, "w"], ["fill", 191, 41, 28, 28, "w"], ["fill", 225, 41, 28, 28, "w"], ["fill", 259, 41, 28, 28, "w"], ["fill", 293, 41, 28, 28, "w"], ["fill", 327, 41, 28, 28, "w"]]}],
+    ["Put on 7 yellow counters. Are the frames full?", {"k": "own"}],
+    ["Take the 7 yellow counters away. Which part is left?", {"k": "own", "marks": [["x", 295, 9, 24, 24], ["x", 329, 9, 24, 24], ["x", 193, 43, 24, 24], ["x", 227, 43, 24, 24], ["x", 261, 43, 24, 24], ["x", 295, 43, 24, 24], ["x", 329, 43, 24, 24]]}]
+   ],
+   "see": [
+    ["Point to the 13 red. Point to the 7 yellow.", {"k": "own"}],
+    ["13 and 7 are the parts. Look: 2 full ten frames.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "parts": [[13, "13", "r"], [7, "7", "y"]], "top": "?"}]}]],
+    ["20 − 7: start with 20. Take the 7 yellow away.", [{"k": "own", "marks": [["x", 295, 9, 24, 24], ["x", 329, 9, 24, 24], ["x", 193, 43, 24, 24], ["x", 227, 43, 24, 24], ["x", 261, 43, 24, 24], ["x", 295, 43, 24, 24], ["x", 329, 43, 24, 24]], "h": 110}, {"k": "eq", "rows": ["20 − 7 = ?"]}]],
+    ["So write the 2 facts.", [{"k": "own", "h": 110}, {"k": "eq", "rows": ["13 + 7 = ?", "20 − 7 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: 14 + ? = 20, using 4 + 6 = 10.",
+  "steps": [
+   "4 + 6 = 10.",
+   "Put 10 more with the 4: 14. The whole is 20.",
+   "Look at the blue part and the ? part. They are the same size.",
+   "So 14 + 6 = 20."
+  ],
+  "why": "4 and 6 make 10, so 14 and 6 make 20.",
+  "say": [
+   "4 and 6 make 10.",
+   "So 14 and 6 make 20.",
+   "14 + 6 = 20."
+  ],
+  "answer": "The missing number is 6.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[14, "14", "r"], [6, "6", "b"]]]], {"top": "20"}], ["eq", "14 + [6] = 20"]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: the fact family for 12, 7 and 5.",
+  "steps": [
+   "The whole is 12. The parts are 7 and 5.",
+   "Add facts: one part and the other part make 12.",
+   "Subtract facts: start with 12. Take 1 part away.",
+   "So 7 + 5 = 12, 5 + 7 = 12, 12 − 7 = 5, 12 − 5 = 7."
+  ],
+  "why": "7 and 5 make 12. Take one part away to get the other.",
+  "say": [
+   "3 numbers make 4 facts.",
+   "The whole is 12.",
+   "7 + 5 = 12.",
+   "12 − 7 = 5."
+  ],
+  "answer": "The missing numbers are 5, 7, 5 and 7.",
+  "pic": {
+   "fp": "1iyv30d",
+   "make": [
+    ["Put 7 red counters on ten frames.", {"k": "gk", "p": [["tf", 7, 0, {"f": 2}]]}],
+    ["Put on 5 blue counters. How many now?", {"k": "gk", "p": [["tf", 7, 5, {"f": 2}], ["eq", "7 + 5 = [?]", 40]]}],
+    ["Now there are 12.", {"k": "gk", "p": [["tf", 7, 5, {"f": 2}], ["eq", "7 + 5 = 12", 40]]}],
+    ["Take the 5 blue counters away. Which part is left?", {"k": "gk", "p": [["tf", 7, 5, {"f": 2, "x": 5}]]}]
+   ],
+   "see": [
+    ["Point to 12. It is the whole.", {"k": "own", "marks": [["ring", 9, 9, 162, 42]]}],
+    ["Point to 7 and 5. They are the parts.", {"k": "own", "marks": [["ring", 9, 67, 92, 42], ["ring", 107, 67, 64, 42]]}],
+    ["Point to 7. Which part goes with it to make 12?", [{"k": "own", "marks": [["ring", 9, 67, 92, 42]], "h": 130}, {"k": "eq", "rows": ["7 + ? = 12"]}]],
+    ["Start with 12. Take 7 away. Which part is left?", [{"k": "own", "marks": [["path", "M9 67H101V109H9Z", "r"], ["t", 55.0, 130, "take away", "r", 20]], "crop": [0, 0, 180, 146], "h": 150}, {"k": "eq", "rows": ["12 − 7 = ?"]}]],
+    ["So write all 4 facts.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["7 + ? = 12", "5 + ? = 12", "12 − 7 = ?", "12 − 5 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many children.",
+  "steps": [
+   "The parts are 6 girls and 9 boys.",
+   "The whole is missing. We add the parts.",
+   "Start at 9. Count on 6.",
+   "To subtract, start with the whole. Take the 9 boys away.",
+   "So 6 + 9 = 15. There are 15 children. 15 − 9 = 6."
+  ],
+  "why": "The girls and the boys are the parts. All the children are the whole.",
+  "say": [
+   "The parts make the whole.",
+   "6 + 9 = 15.",
+   "15 − 9 = 6."
+  ],
+  "answer": "There are 15 children. 15 − 9 = 6.",
+  "pic": {
+   "fp": "1yi0mjn",
+   "make": [
+    ["Put 6 red counters for the 6 girls.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11, "lab": "6 girls"}]]}],
+    ["Put 9 blue counters for the 9 boys.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11, "lab": "6 girls"}], ["cu", [[9, "b"]], {"per": 11, "lab": "9 boys"}]]}],
+    ["Push them together. Count all the children.", {"k": "gk", "p": [["cu", [[6, "r"], [9, "b"]], {"per": 16}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the girls and the boys.", {"k": "own", "marks": [["t", 72, 132, "girls", "n", 24], ["t", 237, 132, "boys", "n", 24]], "crop": [0, 0, 342, 150]}],
+    ["Start at 9 boys. Count on 6 girls.", [{"k": "own", "marks": [["t", 72, 132, "girls", "n", 24], ["t", 237, 132, "boys", "n", 24]], "crop": [0, 0, 342, 150], "h": 140}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 9], "jumps": [[0, 9, "9 boys"], [9, 15, "6 girls"]], "ask": [15]}]],
+    ["15 − 9: take the 9 boys away. Who is left?", [{"k": "own", "marks": [["t", 72, 132, "girls", "n", 24], ["path", "M141 67H333V109H141Z", "r"], ["t", 237, 132, "boys: take away", "r", 24]], "crop": [0, 0, 342, 150], "h": 140}, {"k": "eq", "rows": ["15 − 9 = ?"]}]],
+    ["So write how many children. Then write how many girls.", [{"k": "own", "marks": [["t", 72, 132, "girls", "n", 24], ["t", 237, 132, "boys", "n", 24]], "crop": [0, 0, 342, 150], "h": 140}, {"k": "eq", "rows": ["6 + 9 = ?", "15 − 9 = ?"]}]]
+   ]
+  },
+  "fill": ["15", "15", "6"]
+ },
+ "youdo-0": {
+  "goal": "We find: 16 + 4 = ? and 4 + 16 = ?",
+  "steps": [
+   "16 red and 4 yellow are the parts.",
+   "Both ten frames are full. That is 2 tens.",
+   "Turn the parts around. The whole stays the same.",
+   "So 16 + 4 = 20 and 4 + 16 = 20."
+  ],
+  "why": "16 and 4 fill 2 ten frames. The order does not change the whole.",
+  "say": [
+   "The parts change places.",
+   "The whole stays the same.",
+   "16 + 4 = 20."
+  ],
+  "answer": "Both answers are 20.",
+  "pic": {
+   "fp": "1d78cx4",
+   "make": [
+    ["Put 16 red counters on 2 ten frames.", {"k": "own", "marks": [["fill", 225, 41, 28, 28, "w"], ["fill", 259, 41, 28, 28, "w"], ["fill", 293, 41, 28, 28, "w"], ["fill", 327, 41, 28, 28, "w"]]}],
+    ["Put on 4 yellow counters. Are the frames full?", {"k": "own"}],
+    ["Now start with 4 yellow. Then put 16 red. Is it the same?", {"k": "gk", "p": [["cu", [[4, "y"], [16, "r"]], {}]]}]
+   ],
+   "see": [
+    ["Point to the 16 red. Point to the 4 yellow.", {"k": "own"}],
+    ["Draw a bar: 16 and 4. The whole is on top.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "parts": [[16, "16", "r"], [4, "4", "y"]], "top": "?"}]}]],
+    ["Turn the parts around: 4 and 16. Is the bar still as long?", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "parts": [[16, "16", "r"], [4, "4", "y"]], "top": "?"}, {"lab": "", "parts": [[4, "4", "y"], [16, "16", "r"]]}]}]],
+    ["So write the 2 facts.", [{"k": "own", "h": 110}, {"k": "eq", "rows": ["16 + 4 = ?", "4 + 16 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 5 + 6 = ? and 11 − 6 = ?",
+  "steps": [
+   "The whole is 11. The parts are 5 and 6.",
+   "Add fact: the 2 parts make the whole.",
+   "Subtract fact: start with the whole. Take the part 6 away.",
+   "So 5 + 6 = 11 and 11 − 6 = 5."
+  ],
+  "why": "5 and 6 make 11, so 11 take away 6 is 5.",
+  "say": [
+   "The whole is 11.",
+   "The parts are 5 and 6.",
+   "5 + 6 = 11.",
+   "11 − 6 = 5."
+  ],
+  "answer": "The answers are 11 and 5.",
+  "pic": {
+   "fp": "n3dmn7",
+   "make": [
+    ["Put 5 red counters on ten frames.", {"k": "gk", "p": [["tf", 5, 0, {"f": 2}]]}],
+    ["Put on 6 blue counters. Count them all.", {"k": "gk", "p": [["tf", 5, 6, {"f": 2}]]}],
+    ["Take the 6 blue counters away. Which part is left?", {"k": "gk", "p": [["tf", 5, 6, {"f": 2, "x": 6}]]}]
+   ],
+   "see": [
+    ["Point to 11. It is the whole. 5 and 6 are the parts.", {"k": "own", "h": 300}],
+    ["Put the 2 parts together. Which number is the whole?", [{"k": "own", "marks": [["ring", 0, 104, 88, 87], ["ring", 114, 104, 88, 87]], "h": 170, "crop": [-4, 0, 210, 194]}, {"k": "eq", "rows": ["5 + 6 = ?"]}]],
+    ["Start with 11. Take 6 away. Which part is left?", [{"k": "own", "marks": [["path", "M158 106A42 42 0 1 1 157.9 106Z", "r"], ["t", 158, 216, "take away", "r", 22]], "h": 190, "crop": [-24, 0, 250, 230]}, {"k": "eq", "rows": ["11 − 6 = ?"]}]],
+    ["So write the 2 facts.", [{"k": "own", "h": 170, "crop": [-4, 0, 210, 194]}, {"k": "eq", "rows": ["5 + 6 = ?", "11 − 6 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the fact family for 2, 15 and 17.",
+  "steps": [
+   "The biggest number is the whole: 17.",
+   "The parts are 2 and 15. 2 + 15 = 17.",
+   "17 take away 15 is 2. 17 take away 2 is 15.",
+   "So 2 + 15 = 17, 17 − 15 = 2, 17 − 2 = 15."
+  ],
+  "why": "2 and 15 make 17. Take one part away to get the other.",
+  "say": [
+   "Find the whole first.",
+   "The whole is 17.",
+   "2 + 15 = 17.",
+   "17 − 2 = 15."
+  ],
+  "answer": "The answers are 17, 2 and 15."
+ },
+ "youdo-3": {
+  "goal": "We decide: is Faisal right that 2 − 17 = 15 is in the fact family?",
+  "steps": [
+   "The whole is 17. The parts are 2 and 15.",
+   "Subtract starts with the whole.",
+   "2 − 17 starts with a part. That does not work.",
+   "The right fact is 17 − 2 = 15.",
+   "So Faisal is not right. Circle No."
+  ],
+  "why": "We cannot take 17 from 2. The whole comes first: 17 − 2 = 15.",
+  "say": [
+   "Subtract starts with the whole.",
+   "17 − 2 = 15.",
+   "I circle No."
+  ],
+  "answer": "No. The fact is 17 − 2 = 15."
+ },
+ "youdo-4": {
+  "goal": "We decide: which facts are wrong.",
+  "steps": [
+   "The whole is 10. The parts are 3 and 7.",
+   "3 + 7 = 10: the parts make the whole. Right.",
+   "10 = 7 + 3: = means the same as. Right.",
+   "7 − 3 = 10: does not start with 10. Wrong.",
+   "3 − 10 = 7: does not start with 10. Wrong.",
+   "So cross out 7 − 3 = 10 and 3 − 10 = 7."
+  ],
+  "why": "Subtract facts must start with the whole, 10. = means the same as.",
+  "say": [
+   "Equal means the same amount.",
+   "Subtract starts with 10."
+  ],
+  "answer": "Cross out 7 − 3 = 10 and 3 − 10 = 7."
+ },
+ "youdo-5": {
+  "goal": "We find: 13 + 7 = ? and 20 − 7 = ?, using 3 + 7 = 10.",
+  "steps": [
+   "3 + 7 = 10.",
+   "Put 10 more with the 3: 13. The whole is 10 more, too.",
+   "Now 20 − 7. Start with the whole. Take away the 7 part.",
+   "So 13 + 7 = 20 and 20 − 7 = 13."
+  ],
+  "why": "3 and 7 make 10, and 13 and 7 make 20.",
+  "say": [
+   "3 and 7 make 10.",
+   "13 and 7 make 20.",
+   "20 − 7 = 13."
+  ],
+  "answer": "The answers are 20 and 13.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[13, "13", "r"], [7, "7", "b"]]]], {"top": "20"}], ["eq", "13 + 7 = [20]"], ["eq", "20 − 7 = [13]"]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: an add fact from 3 of the cards.",
+  "steps": [
+   "Pick 2 cards for the parts: 5 and 2.",
+   "Add them. Look for the whole on a card.",
+   "So 5 + 2 = 7. 7 is a card. It works."
+  ],
+  "why": "5 and 2 are parts, and their whole, 7, is a card too.",
+  "say": [
+   "2 parts make the whole.",
+   "5 + 2 = 7.",
+   "Or 7 + 6 = 13."
+  ],
+  "answer": "5 + 2 = 7 is an add fact. (7 + 6 = 13 works too.)",
+  "pic": {
+   "fp": "2ywdm4",
+   "make": [
+    ["Make a tower of cubes for each card.", {"k": "bar", "rows": [{"lab": "5", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "2", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "7", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "13", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "6", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Join tower 5 and tower 6. Is another tower as long?", {"k": "bar", "rows": [{"lab": "5 and 6", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "2", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "7", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "13", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["No tower is as long. Join 2 other towers. Look for a match.", {"k": "bar", "rows": [{"lab": "5", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "2", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "7", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "13", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "6", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}]
+   ],
+   "see": [
+    ["Read the 5 number cards.", {"k": "own"}],
+    ["Pick 2 cards for the parts. Try 5 and 6. 5 + 6 = ?", [{"k": "own", "marks": [["ring", -1, -1, 66, 74], ["ring", 279, -1, 66, 74]], "crop": [-4, -4, 352, 80], "h": 130}, {"k": "gk", "p": [["pw", "?", ["5", "6"]]]}]],
+    ["5 + 6 = 11. There is no card 11. Try again.", [{"k": "own", "marks": [["ring", -1, -1, 66, 74], ["ring", 279, -1, 66, 74]], "crop": [-4, -4, 352, 80], "h": 130}, {"k": "gk", "p": [["pw", "11", ["5", "6"]]]}]],
+    ["Pick 2 new cards. Is the whole on a card too?", [{"k": "own", "crop": [-4, -4, 352, 80], "h": 130}, {"k": "gk", "p": [["pw", "?", ["?", "?"]]]}]],
+    ["So write your 3 cards: part + part = whole.", [{"k": "own", "crop": [-4, -4, 352, 80], "h": 130}, {"k": "eq", "rows": ["? + ? = ?"]}]]
+   ]
+  },
+  "note": "Many answers: 5 + 2 = 7, 2 + 5 = 7, 7 + 6 = 13, 6 + 7 = 13."
+ },
+ "youdo-7": {
+  "goal": "We find: the fact family for 18, 11 and 7.",
+  "steps": [
+   "The whole is 18. The parts are 11 and 7.",
+   "Add facts: one part and the other part make 18.",
+   "Subtract facts: start with 18. Take 1 part away.",
+   "So 11 + 7 = 18, 7 + 11 = 18, 18 − 11 = 7, 18 − 7 = 11."
+  ],
+  "why": "11 and 7 make 18. Take one part away to get the other.",
+  "say": [
+   "3 numbers make 4 facts.",
+   "The whole is 18.",
+   "11 + 7 = 18.",
+   "18 − 11 = 7."
+  ],
+  "answer": "The missing numbers are 7, 11, 7 and 11.",
+  "pic": {
+   "fp": "1ysgvmx",
+   "make": [
+    ["Put 11 red counters on ten frames.", {"k": "gk", "p": [["tf", 11, 0, {"f": 2}]]}],
+    ["Put on 7 blue counters. How many now?", {"k": "gk", "p": [["tf", 11, 7, {"f": 2}], ["eq", "11 + 7 = [?]", 40]]}],
+    ["Now there are 18.", {"k": "gk", "p": [["tf", 11, 7, {"f": 2}], ["eq", "11 + 7 = 18", 40]]}],
+    ["Take the 7 blue counters away. Which part is left?", {"k": "gk", "p": [["tf", 11, 7, {"f": 2, "x": 7}]]}]
+   ],
+   "see": [
+    ["Point to 18. It is the whole.", {"k": "own", "marks": [["ring", 9, 9, 174, 42]]}],
+    ["Point to 11 and 7. They are the parts.", {"k": "own", "marks": [["ring", 9, 67, 104, 42], ["ring", 119, 67, 64, 42]]}],
+    ["Point to 11. Which part goes with it to make 18?", [{"k": "own", "marks": [["ring", 9, 67, 104, 42]], "h": 130}, {"k": "eq", "rows": ["11 + ? = 18"]}]],
+    ["Start with 18. Take 11 away. Which part is left?", [{"k": "own", "marks": [["path", "M9 67H113V109H9Z", "r"], ["t", 61.0, 130, "take away", "r", 20]], "crop": [0, 0, 192, 146], "h": 150}, {"k": "eq", "rows": ["18 − 11 = ?"]}]],
+    ["So write all 4 facts.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["11 + ? = 18", "7 + ? = 18", "18 − 11 = ?", "18 − 7 = ?"]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the fact family for 9, 8 and 17.",
+  "steps": [
+   "The whole is 17. The parts are 9 and 8.",
+   "Either order: 9 + 8 = 17, 8 + 9 = 17.",
+   "Subtract from 17: 17 − 9 = 8, 17 − 8 = 9.",
+   "So 9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9."
+  ],
+  "why": "9 and 8 make 17. Take one part away to get the other.",
+  "say": [
+   "3 numbers make 4 facts.",
+   "The whole is 17.",
+   "9 + 8 = 17.",
+   "17 − 9 = 8."
+  ],
+  "answer": "The facts are 9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9.",
+  "keep": [{"k": "gk", "p": [["pw", "17", ["9", "8"]]]}, [{"k": "gk", "p": [["pw", "17", ["9", "8"]]]}, {"k": "eq", "rows": ["9 + 8 = 17", "8 + 9 = 17"]}], [{"k": "gk", "p": [["pw", "17", ["9", "8"]]]}, {"k": "eq", "rows": ["17 − 9 = 8", "17 − 8 = 9"]}], {"k": "eq", "rows": ["9 + 8 = 17", "8 + 9 = 17", "17 − 9 = 8", "17 − 8 = 9"]}]
+ },
+ "exit-1": {
+  "goal": "We find: 13 + ? = 15 and 15 − ? = 13",
+  "steps": [
+   "The whole is 15. One part is 13.",
+   "Count on from 13 to 15: 14, 15. That is 2.",
+   "13 + 2 = 15, so 15 − 2 = 13.",
+   "So both missing numbers are 2."
+  ],
+  "why": "13 and 2 make 15.",
+  "say": [
+   "The whole is 15.",
+   "Find the missing part.",
+   "13 + 2 = 15.",
+   "15 − 2 = 13."
+  ],
+  "answer": "The missing part is 2.",
+  "keep": [2, 0, -1, {"k": "gk", "p": [["eq", "13 + {b:2} = 15", 44], ["eq", "15 − {b:2} = 13", 44]]}]
+ }
+}

@@ -41,7 +41,7 @@ TRI_R = [(0, 0), (2, 0.9), (0.5, 2)]                                  # triangle
 HOUSE = [(1, 0), (2, 0.9), (2, 2.3), (0, 2.3), (0, 0.9)]              # 5 sides
 C_HEX = [(0, 0), (1.5, 0), (0.6, 0.9), (0.6, 1.6), (1.5, 2.3), (0, 2.3)]  # 6 sides
 NOTCH8 = [(0, 0), (1, 0), (1, 1), (0.65, 1), (0.65, 1.6), (1, 1.6), (1, 2.6), (0, 2.6)]  # 8 sides
-CHEVRON = [(0, 1), (1, 0), (2, 1), (1.6, 1.4), (1, 0.8), (0.4, 1.4)]   # Eva's shape, 6 sides
+CHEVRON = [(0, 1), (1, 0), (2, 1), (1.6, 1.4), (1, 0.8), (0.4, 1.4)]   # Eman's shape, 6 sides
 BOW = [(0, 0), (2.4, 0), (2.0, 0.6), (2.4, 1.2), (0, 1.2), (0.4, 0.6)]  # 6 sides
 PLUS = [(1, 0), (2, 0), (2, 1), (3, 1), (3, 2), (2, 2), (2, 3), (1, 3), (1, 2), (0, 2), (0, 1), (1, 1)]  # 12 sides
 TINY6 = [(0, 0.45), (0.75, 0), (0.8, 0.45), (2.6, 0.45), (2.1, 1.8), (0.5, 1.8)]  # 6 sides, one short side easy to miss
@@ -197,18 +197,18 @@ L = dict(
              notes="DO: Put your finger on one corner of the square. SAY: 'This straight line is one side.' Trace and count 1, 2, 3, 4, back to the start. Write 4 in the box. Do the same for the pentagon (5) and the triangle (3). ASK: 'How did you count the sides? Where did you start?' Then the hexagon: mark and count 6. SAY: 'A shape with 6 sides is a hexagon. A hexagon has 6 sides.' Students repeat the stem."),
         dict(prompt="Mark each side. Count the sides.", svg=shape(CHEVRON, 230, "orange"), work=f'<p class="frame">This shape has {BOX} sides.</p>',
              a="6 sides",
-             notes="SAY: 'Eva says: this looks tricky. I will mark each side as I count it.' Draw a small dash on each side as you count: 1 to 6. ASK: 'Why is marking each side helpful?' (You do not count a side twice. You do not miss a side.)"),
+             notes="SAY: 'Eman says: this looks tricky. I will mark each side as I count it.' Draw a small dash on each side as you count: 1 to 6. ASK: 'Why is marking each side helpful?' (You do not count a side twice. You do not miss a side.)"),
     ],
     wedo=[
         dict(prompt="Mark each side. Count the sides.", svg=shape(BOW, 230, "yellow"), work=f'<p class="frame">This shape has {BOX} sides.</p>', a="6 sides",
              notes="ASK: 'Where will you start? Put a dot there.' Partners mark and count together. Check: the two short sides at each end are separate sides, so 6 in all."),
         dict(prompt="Mark each side. Count the sides.", svg=shape(turn(PLUS, 45), 230, "purple"), work=f'<p class="frame">This shape has {BOX} sides.</p>', a="12 sides",
              notes="SAY: 'Lots of sides! Marking really helps here.' Count slowly with the class, one mark per side, back to the start mark. ASK: 'How do you know you have counted all the sides?' (Every side has a mark.)"),
-        dict(prompt="Tiny says it is a pentagon. Circle Yes or No.",
+        dict(prompt="Majid says it is a pentagon. Circle Yes or No.",
              svg=shape(TINY6, 230, "green", marks=[0, 2, 3, 4, 5]),
-             work=YN_SIDES, a="No. Tiny missed a side. It has 6 sides.",
-             notes="ASK: 'Look at Tiny's marks. Is every side marked?' Point to the short side at the top with no mark. SAY: 'Tiny missed this side. It has 6 sides, not 5.' Cold call: 'Do you agree with Tiny? Why not?'"),
-        dict(prompt="Kim says it is a square. Circle Yes or No.",
+             work=YN_SIDES, a="No. Majid missed a side. It has 6 sides.",
+             notes="ASK: 'Look at Majid's marks. Is every side marked?' Point to the short side at the top with no mark. SAY: 'Majid missed this side. It has 6 sides, not 5.' Cold call: 'Do you agree with Majid? Why not?'"),
+        dict(prompt="Khadija says it is a square. Circle Yes or No.",
              svg=shape(KIM5, 190, "grey"),
              work=yes_no() + NAME, a="No. It has 5 sides. It is a pentagon.",
              notes="ASK: 'What do we do before we name a shape?' (count the sides). Mark and count together: 5. SAY: 'It looks like a square, but it has 5 sides. It is a pentagon.' Do not name by look."),
@@ -218,7 +218,7 @@ L = dict(
              work=sides("pentagon") + sides("triangle"), a="A pentagon has 5 sides. A triangle has 3 sides."),
         dict(stars=1, prompt="Count the sides. Write the name.", svg=shape(turn(SQUARE, 45), 160, "green"), work=sides(), a="A square has 4 sides."),
         dict(stars=1, prompt="Count the sides. Write the name.", svg=shape(turn(HEX, 30), 170, "pink"), work=sides(), a="A hexagon has 6 sides."),
-        dict(stars=2, prompt="Tiny says it is a triangle. Circle Yes or No.",
+        dict(stars=2, prompt="Amal says it is a triangle. Circle Yes or No.",
              svg=shape(ARROW, 180, "pink"),
              work=YN_SIDES, a="No. It has 4 sides. A triangle has 3 sides."),
         dict(stars=2, wide=True, prompt="Circle the shapes with 4 sides.",
@@ -236,7 +236,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Mark each side. Count the sides. Write the name.", svg=shape(PENT_IRR, 170, "blue"), work=NAME, a="It has 5 sides. It is a pentagon."),
-        dict(wide=True, prompt="Kim says it is a square. Circle Yes or No.", svg=shape(KIM6, 170, "grey"),
+        dict(wide=True, prompt="Khadija says it is a square. Circle Yes or No.", svg=shape(KIM6, 170, "grey"),
              work=yes_no() + NAME, a="No. It has 6 sides. It is a hexagon."),
     ],
 )
@@ -255,14 +255,14 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = a straight line on the edge</li><li><b>straight</b> = not curved, not bent</li><li><b>2D shape</b> = a flat shape</li></ul>
 <h4>Teacher words</h4><ul><li>“Point to one side. Trace it. Is it straight?”</li><li>“Where will you start? Mark each side as you count.”</li><li>“How many straight sides? So what is it called?”</li><li>“Do not guess from the look. Count to be sure.”</li></ul>
 <h4>Routine</h4><p>Feel it, trace it, mark it, count it, name it. Rehearse the stem: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Show a side: trace one straight edge.</li><li>Pick a start point (a corner).</li><li>Trace round, counting each side once.</li><li>Mark each side as you count (Eva).</li><li>Say the stem: “A ___ has ___ straight sides.”</li><li>Use the count to name the shape, even on wonky shapes.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Show a side: trace one straight edge.</li><li>Pick a start point (a corner).</li><li>Trace round, counting each side once.</li><li>Mark each side as you count (Eman).</li><li>Say the stem: “A ___ has ___ straight sides.”</li><li>Use the count to name the shape, even on wonky shapes.</li></ol>
 <h4>Names</h4><p>3 triangle · 4 square or rectangle · 5 pentagon · 6 hexagon · 8 octagon.</p>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A traces and marks, partner B counts aloud and says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Misses a side or loses the start (Tiny):</b> “Mark each side. Stop when you reach your first mark.”</li><li><b>Names by look (Kim):</b> “Count the sides. 5 sides means pentagon.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Misses a side or loses the start (Majid):</b> “Mark each side. Stop when you reach your first mark.”</li><li><b>Names by look (Khadija):</b> “Count the sides. 5 sides means pentagon.”</li></ul>
 <h4>If stuck</h4><p>Place a counter on each side as it is counted, then count the counters. Go back to a triangle or square, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape tiles and a pencil for marking on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: trace, mark, count, name. Leave the ★★★ sticks problem and the 12-sided shapes until counting on regular shapes is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Mark and count an irregular pentagon: 5 sides. Shows: counts and names with the stem.</li><li>Kim says it is a square but it has 6 sides (a hexagon). Shows: count over look.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Mark and count an irregular pentagon: 5 sides. Shows: counts and names with the stem.</li></ul>
 <h4>Show call</h4><p>Draw a long, thin shape with 7 sides. “Mo says it has 6 sides. Is Mo right? Prove it by marking each side.” (No: it has 7 sides.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“A ___ has ___ straight sides.” “I know this shape is a ___ because it has ___ sides.”</p><h4>Support</h4><p>Shape tiles, counters to place on sides, and a pencil to mark each side.</p>""",
@@ -337,14 +337,14 @@ for p, g in zip(L["wedo"], [
         tier2="Mark with a colored pencil; count the marks.",
         watch="Losing the start and counting round twice. Response: “Put a dot at the start. Stop when you get back to it.”",
         stuck="Go back to a 6-sided shape first, then return."),
-    _gd(intro="In this problem we check Tiny's marks.",
-        steps=["Look at Tiny's orange marks.", "Find the side with no mark.", "Count all the sides: 6.", "Circle No."],
+    _gd(intro="In this problem we check Majid's marks.",
+        steps=["Look at Majid's orange marks.", "Find the side with no mark.", "Count all the sides: 6.", "Circle No."],
         tools=[_SH({"name": "hexagon", "regular": False}, "pentagon")],
-        point="Check that every side has a mark. A missed side gives the wrong name.", say="“Look at Tiny's marks. Is every side marked?”", student="“Tiny is wrong. Tiny missed a side. It has 6 sides.”",
-        ell="Pre-teach “agree” with a nod and “missed” with a pointing finger. Frame: “I do not agree. Tiny missed ___.”",
+        point="Check that every side has a mark. A missed side gives the wrong name.", say="“Look at Majid's marks. Is every side marked?”", student="“Majid is wrong. Majid missed a side. It has 6 sides.”",
+        ell="Pre-teach “agree” with a nod and “missed” with a pointing finger. Frame: “I do not agree. Majid missed ___.”",
         tier2="Trace each side with a finger and say “marked” or “not marked”.",
-        watch="Agreeing with Tiny. Response: point to the short top side: “Is this side marked?”", reveals="Whether students check their own counting."),
-    _gd(intro="In this problem we check Kim's name for a shape.",
+        watch="Agreeing with Majid. Response: point to the short top side: “Is this side marked?”", reveals="Whether students check their own counting."),
+    _gd(intro="In this problem we check Khadija's name for a shape.",
         steps=["Mark and count the sides: 5.", "A square has 4 sides.", "Circle No.", "Write 5 and pentagon."],
         tools=[_SH({"name": "pentagon", "regular": False}, "square")],
         point="Count, do not guess by look. 5 sides makes a pentagon, even when it looks like a square.", say="“Do not guess from the look. Count to be sure.”", student="“I know this shape is a pentagon because it has 5 sides.”",
@@ -377,12 +377,12 @@ for p, g in zip(L["youdo"], [
         ell="Word bank on the board: triangle, square, pentagon, hexagon, octagon.",
         tier2="Place a counter on each side, then count the counters.",
         watch="Calling it a pentagon. Response: “Count again with marks. 6 sides is a hexagon.”"),
-    _gd(intro="In this problem we check if Tiny is right.",
-        point="★★ An arrow shape is not a triangle: it has 4 sides.", student="“Tiny is wrong. It has 4 sides. A triangle has 3 sides.”",
+    _gd(intro="In this problem we check if Amal is right.",
+        point="★★ An arrow shape is not a triangle: it has 4 sides.", student="“Amal is wrong. It has 4 sides. A triangle has 3 sides.”",
         steps=["Mark and count the sides.", "A triangle has 3 sides.", "Compare. Circle Yes or No.", "Write the number of sides."],
         tools=[_SH("kite", "triangle")],
         tell="“It looks a bit like a triangle. Count to be sure.”",
-        ell="Frame: “Tiny is wrong. It has ___ sides. A triangle has 3 sides.”",
+        ell="Frame: “Amal is wrong. It has ___ sides. A triangle has 3 sides.”",
         tier2="Forced choice: “3 sides or 4 sides?” after marking.",
         watch="Agreeing because of the pointy look. Response: “Count the sides. How many does a triangle have?”",
         reveals="Count over look."),
@@ -431,11 +431,11 @@ for p, g in zip(L["exit"], [
         tier2="Allow a counter on each side; read the frame aloud.",
         watch="Naming it by look or missing a side. Note it; do not correct during the exit ticket.",
         reveals="Counts and names with the stem: a pentagon has 5 sides."),
-    _gd(intro="In this problem we check Kim's name for a shape.",
+    _gd(intro="In this problem we check Khadija's name for a shape.",
         steps=["Mark and count the sides: 6.", "A square has 4 sides.", "Circle No. Write 6 and hexagon."],
         tools=[_SH({"name": "hexagon", "regular": False}, "square")],
-        point="Kim names by look; the shape has 6 sides.",
-        ell="Frame: “Kim is wrong. It has ___ sides. It is a ___.”",
+        point="Khadija names by look; the shape has 6 sides.",
+        ell="Frame: “Khadija is wrong. It has ___ sides. It is a ___.”",
         tier2="Read the question aloud; allow counters on the sides.",
         watch="Saying yes because it looks square. Note it for tomorrow.",
         reveals="Count over look. Students who say yes need the trace and mark routine again tomorrow."),
@@ -494,9 +494,9 @@ add_support(L, {
         SD(6, None, IRR("hexagon"), "bow shape"),
         S(["Make the plus shape from 5 squares of paper.", "Put a counter on each outside edge.", "Count the counters: 12."], ["Draw the shape on grid paper.", "Number each side round the edge."],
           "“Every side has a mark. 12 sides.”", [{"k": "counters", "n": 12, "rows": 6}, {"k": "grid", "cols": 6, "rows": 6}]),
-        S(["Make Tiny's shape with 6 straws.", "Put a counter on each straw Tiny marked: 5.", "1 straw has no counter."], ["Draw the shape.", "Color the side Tiny missed."],
+        S(["Make Majid's shape with 6 straws.", "Put a counter on each straw Majid marked: 5.", "1 straw has no counter."], ["Draw the shape.", "Color the side Majid missed."],
           "“6 sides, not 5. It is not a pentagon.”", [IRR("hexagon"), {"k": "counters", "n": 6, "rows": 6}]),
-        S(["Make a square with 4 straws.", "Make Kim's shape with 5 straws.", "Compare: 4 and 5."], ["Draw both shapes.", "Number the sides of each."],
+        S(["Make a square with 4 straws.", "Make Khadija's shape with 5 straws.", "Compare: 4 and 5."], ["Draw both shapes.", "Number the sides of each."],
           "“5 sides makes a pentagon, even when it looks like a square.”", [IRR("pentagon"), _SH("square")]),
     ],
     "youdo": [
@@ -517,7 +517,7 @@ add_support(L, {
     ],
     "exit": [
         SD(5, "pentagon", IRR("pentagon")),
-        S(["Make a square with 4 straws.", "Make Kim's shape with 6 straws.", "Compare: 4 and 6."], ["Draw Kim's shape.", "Number the sides: 6."], "“6 sides: a hexagon, not a square.”",
+        S(["Make a square with 4 straws.", "Make Khadija's shape with 6 straws.", "Compare: 4 and 6."], ["Draw Khadija's shape.", "Number the sides: 6."], "“6 sides: a hexagon, not a square.”",
           [IRR("hexagon"), _SH("square")]),
     ],
 })
@@ -647,14 +647,14 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 sides', tool={'k': 'shapes2d', 'shapes': [{'name': 'hexagon', 'regular': False}], 'show': ['sides']}),
         dict(mode='hold_up', card='number', prompt='Show how many with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12 sides', tool={'k': 'geoboard', 'size': 5, 'shapes': [[[1, 0], [2, 0], [2, 1], [3, 1], [3, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]]], 'show': ['sides']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tiny missed a side. It has 6 sides.', tool={'k': 'shapes2d', 'shapes': [{'name': 'hexagon', 'regular': False}, 'pentagon'], 'show': ['sides']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Kim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It has 5 sides. It is a pentagon.', tool={'k': 'shapes2d', 'shapes': [{'name': 'pentagon', 'regular': False}, 'square'], 'show': ['sides']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Majid missed a side. It has 6 sides.', tool={'k': 'shapes2d', 'shapes': [{'name': 'hexagon', 'regular': False}, 'pentagon'], 'show': ['sides']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It has 5 sides. It is a pentagon.', tool={'k': 'shapes2d', 'shapes': [{'name': 'pentagon', 'regular': False}, 'square'], 'show': ['sides']}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'A pentagon has ___ sides.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'A triangle has ___ sides.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 5 and 3 (or holds up the cards): A pentagon has 5 sides. A triangle has 3 sides.', tool={'k': 'shapes2d', 'shapes': [{'name': 'pentagon', 'rotate': 36}, {'name': 'triangle', 'rotate': 90}], 'show': ['sides']}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): A square has 4 sides.', tool={'k': 'shapes2d', 'shapes': [{'name': 'square', 'rotate': 45}], 'show': ['sides']}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): A hexagon has 6 sides.', tool={'k': 'shapes2d', 'shapes': ['hexagon'], 'show': ['sides']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It has 4 sides. A triangle has 3 sides.', tool={'k': 'shapes2d', 'shapes': ['kite', 'triangle'], 'show': ['sides']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Amal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It has 4 sides. A triangle has 3 sides.', tool={'k': 'shapes2d', 'shapes': ['kite', 'triangle'], 'show': ['sides']}),
         dict(mode='tap', card='word', prompt='Point to the shapes with 4 sides.', choices=['A', 'B', 'C', 'D', 'E', 'F'], answers=['B', 'C', 'F'], correct_when='Points to B, C and F', tool={'k': 'shapes2d', 'shapes': ['triangle', 'rectangle', 'kite', 'square', {'name': 'triangle', 'regular': False}], 'show': ['sides']}),
         dict(mode='tap', card='word', prompt='Point to the shapes with 6 sides.', choices=['A', 'B', 'C', 'D', 'E', 'F'], answers=['A', 'C', 'D'], correct_when='Points to A, C and D', tool={'k': 'shapes2d', 'shapes': ['hexagon', {'name': 'hexagon', 'regular': False}, 'pentagon', 'octagon'], 'show': ['sides']}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: A 6 · B 5 · C 8 · D 3. Order: D, B, A, C', tool={'k': 'shapes2d', 'shapes': ['hexagon', 'pentagon', 'octagon', 'triangle'], 'show': ['sides']}),
@@ -662,6 +662,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): It has 5 sides. It is a pentagon.', tool={'k': 'shapes2d', 'shapes': [{'name': 'pentagon', 'regular': False}], 'show': ['sides']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Kim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It has 6 sides. It is a hexagon.', tool={'k': 'shapes2d', 'shapes': [{'name': 'hexagon', 'regular': False}, 'square'], 'show': ['sides']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It has 6 sides. It is a hexagon.', tool={'k': 'shapes2d', 'shapes': [{'name': 'hexagon', 'regular': False}, 'square'], 'show': ['sides']}),
     ],
 })

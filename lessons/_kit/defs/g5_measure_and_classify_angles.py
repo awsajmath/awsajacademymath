@@ -51,8 +51,8 @@ L = dict(
     wedo=[
         dict(prompt="Measure the angle.", svg=big_pic(protractor(125), 4), work=fr("{B}°"), a="125"),
         dict(prompt="Circle all the obtuse angles.", svg=big_pic(angles_row([100, 45, 160, 90], R=80, fs=34), 4), work=choices(["A", "B", "C", "D"]), a="A and C"),
-        dict(prompt="Tiny says: “This angle is 140°.” Circle True or False.", svg=big_pic(protractor(40), 4), work=TF,
-             a="False. Tiny read the wrong scale. The angle is acute: 40°."),
+        dict(prompt="Faisal says: “This angle is 140°.” Circle True or False.", svg=big_pic(protractor(40), 4), work=TF,
+             a="False. Faisal read the wrong scale. The angle is acute: 40°."),
         dict(prompt="An angle measures 91°. Circle its type.", svg=None, work=KIND, a="obtuse (more than 90°)"),
     ],
     youdo=[
@@ -93,7 +93,7 @@ L["guide"] = guide(
     ido_watch=["<b>Reads 145° for an acute angle:</b> “Acute is less than 90. Which scale starts at 0 on your arm?”",
                "<b>Thinks a longer arm is a bigger angle:</b> “The turn is the same. Arms can be any length.”"],
     talk="Partner A points to the vertex and says “acute / obtuse”; partner B measures and says “It is ___°, that fits”.",
-    wedo_watch=["<b>Agrees with Tiny (140°):</b> “Is the angle bigger or smaller than a right angle?”",
+    wedo_watch=["<b>Agrees with Faisal (140°):</b> “Is the angle bigger or smaller than a right angle?”",
                 "<b>Circles the right angle as obtuse:</b> “90° exactly is a right angle: look for the square mark.”"],
     stuck="Give a paper right angle to hold against the angle; use the angle tool to turn an arm and watch the number.",
     indep="Check every student's first ★ problem within 2 minutes. Protractors on desks. Read each question aloud.",
@@ -135,7 +135,7 @@ attach(L, {
           "Frame: “It is obtuse. It is 125°.”", "Trace the inner scale from 0.", "Reading 55. Response: “Obtuse is more than 90.”", tools=[PR(125)]),
         N("In this problem we circle all the obtuse angles.", "Obtuse is between 90° and 180°: A (100°) and C (160°); D is exactly 90°.", ["Compare each with a right angle.", "Wider but not past straight.", "Circle A and C."],
           "Frame: “A and C are obtuse.”", "Hold a paper right angle on each.", "Circling D. Response: “The square mark means exactly 90°.”", tools=[AN(100), AN(160)]),
-        N("In this problem we check Tiny.", "The angle is acute, so it cannot be 140°: Tiny read the other scale.", ["Acute or obtuse? Acute.", "So less than 90.", "Circle False."],
+        N("In this problem we check Faisal.", "The angle is acute, so it cannot be 140°: Faisal read the other scale.", ["Acute or obtuse? Acute.", "So less than 90.", "Circle False."],
           "Frame: “It is acute, so it is 40°.”", "Classify first, then read.", "Circling True. Response: “Is 140 less than 90?”", tools=[PR(40)]),
         N("In this problem we classify from degrees.", "91° is just more than 90°, so it is obtuse.", ["Compare 91 with 90.", "More than 90.", "Circle obtuse."], "Frame: “91° is obtuse because it is more than 90°.”",
           "Use the angle tool set to 91.", "Circling right. Response: “Right is exactly 90.”", tools=[AN(91)]),

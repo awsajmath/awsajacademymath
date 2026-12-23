@@ -1,0 +1,968 @@
+{
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
+ "unit": "RUNG.operations-algebra.G1",
+ "name": "Operations and Algebra",
+ "grade": "G1",
+ "strand": "Operations and Algebra",
+ "slug": "rung-operations-algebra-g1",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Pathway step check",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "K_Missing_number_problems",
+     "title": "Missing number problems",
+     "week": "W00",
+     "codes": [
+      "K.OA.A.1",
+      "1.OA.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Compare_number_sentences",
+     "title": "Compare number sentences",
+     "week": "W00",
+     "codes": [
+      "1.OA.D.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "week": "W00",
+     "codes": [
+      "1.OA.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 9,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step pre 1",
+      "rule": "alignment",
+      "msg": "K_Missing_number_problems is a K lesson, not G1 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step pre 2",
+      "rule": "alignment",
+      "msg": "K_Missing_number_problems is a K lesson, not G1 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G1_Word_problems_within_20_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step post 1",
+      "rule": "alignment",
+      "msg": "K_Missing_number_problems is a K lesson, not G1 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step post 2",
+      "rule": "alignment",
+      "msg": "K_Missing_number_problems is a K lesson, not G1 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Word_problems_within_20_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step postb 1",
+      "rule": "alignment",
+      "msg": "K_Missing_number_problems is a K lesson, not G1 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step postb 2",
+      "rule": "alignment",
+      "msg": "K_Missing_number_problems is a K lesson, not G1 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G1 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Word_problems_within_20_bar_models as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Before",
+     "paper": "rung-operations-algebra-g1/rung-pre.pdf",
+     "key": "rung-operations-algebra-g1/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G1-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "7 birds. Some fly away. Now there are 5. Find how many flew away.",
+       "form_prompt": "7 birds. Some fly away. Now there are 5. Find how many flew away. 7 − ___ = 5",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2. 7 − 2 = 5",
+       "points": 1,
+       "help": "Say: \"7 birds. Some fly away. Now there are 5. Find how many flew away.\" Point to the picture. Read the answer line: \"7 − blank = 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"7 birds. Some fly away. Now there are 5. Find how many flew away.\" Point to the picture. Read the answer line: \"7 − blank = 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 − ___ = 5",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-pre-1.png",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "plain_row"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "7": "5"
+       },
+       "skill": 1,
+       "step": "k-missing-number-problems"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "Complete the part-whole model and the sentence.",
+       "form_prompt": "Complete the part-whole model and the sentence. 5 + ___ = 7",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2. 5 + 2 = 7",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"5 + blank = 7\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"5 + blank = 7\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 + ___ = 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-pre-2.png",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pwc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "5": "7"
+       },
+       "skill": 1,
+       "step": "k-missing-number-problems"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 5 + 4 ___ 5 + 6",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "5 + 4 < 5 + 6",
+       "answer_full": "5 + 4 < 5 + 6",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"5 + 4 blank 5 + 6\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"5 + 4 blank 5 + 6\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 + 4 ___ 5 + 6",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "two_bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "5": "6"
+       },
+       "skill": 2,
+       "step": "g1-compare-number-sentences"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 6 + 32 ___ 3 + 32",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "6 + 32 > 3 + 32",
+       "answer_full": "6 + 32 > 3 + 32",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"6 + 32 blank 3 + 32\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"6 + 32 blank 3 + 32\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 + 32 ___ 3 + 32",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "7": "6",
+        "22": "32"
+       },
+       "skill": 2,
+       "step": "g1-compare-number-sentences"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
+       "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "9 + 5 = 14 apples",
+       "answer_full": "9 + 5 = 14 apples",
+       "points": 1,
+       "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "7": "9",
+        "13": "14"
+       },
+       "skill": 3,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 17 children. 8 are boys. Find how many are girls.",
+       "form_prompt": "There are 17 children. 8 are boys. Find how many are girls. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "17 − 8 = 9 girls",
+       "answer_full": "17 − 8 = 9 girls",
+       "points": 1,
+       "help": "Say: \"There are 17 children. 8 are boys. Find how many are girls.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 17 children. 8 are boys. Find how many are girls.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-operations-algebra-g1/rung-post.pdf",
+     "key": "rung-operations-algebra-g1/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G1-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "8 birds. Some fly away. Now there are 5. Find how many flew away.",
+       "form_prompt": "8 birds. Some fly away. Now there are 5. Find how many flew away. 8 − ___ = 5",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3. 8 − 3 = 5",
+       "points": 1,
+       "help": "Say: \"8 birds. Some fly away. Now there are 5. Find how many flew away.\" Point to the picture. Read the answer line: \"8 − blank = 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"8 birds. Some fly away. Now there are 5. Find how many flew away.\" Point to the picture. Read the answer line: \"8 − blank = 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 − ___ = 5",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-post-1.png",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "plain_row"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "7": "5",
+        "2": "3"
+       },
+       "skill": 1,
+       "step": "k-missing-number-problems"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "Complete the part-whole model and the sentence.",
+       "form_prompt": "Complete the part-whole model and the sentence. 4 + ___ = 7",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3. 4 + 3 = 7",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"4 + blank = 7\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"4 + blank = 7\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 + ___ = 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-post-2.png",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pwc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "5": "7",
+        "2": "3"
+       },
+       "skill": 1,
+       "step": "k-missing-number-problems"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 6 + 5 ___ 6 + 7",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "6 + 5 < 6 + 7",
+       "answer_full": "6 + 5 < 6 + 7",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 + 5 ___ 6 + 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "two_bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "5": "7"
+       },
+       "skill": 2,
+       "step": "g1-compare-number-sentences"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 6 + 12 ___ 5 + 12",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "6 + 12 > 5 + 12",
+       "answer_full": "6 + 12 > 5 + 12",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"6 + 12 blank 5 + 12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"6 + 12 blank 5 + 12\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 + 12 ___ 5 + 12",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "7": "6",
+        "22": "12"
+       },
+       "skill": 2,
+       "step": "g1-compare-number-sentences"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "8 + 4 = 12 apples",
+       "answer_full": "8 + 4 = 12 apples",
+       "points": 1,
+       "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-post-5.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "7": "8",
+        "13": "12"
+       },
+       "skill": 3,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 16 cups. 7 cups break. Find how many cups are left.",
+       "form_prompt": "There are 16 cups. 7 cups break. Find how many cups are left. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "16 − 7 = 9 cups",
+       "answer_full": "16 − 7 = 9 cups",
+       "points": 1,
+       "help": "Say: \"There are 16 cups. 7 cups break. Find how many cups are left.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 16 cups. 7 cups break. Find how many cups are left.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-post-6.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-operations-algebra-g1/rung-postb.pdf",
+     "key": "rung-operations-algebra-g1/rung-postb-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G1-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "8 birds. Some fly away. Now there are 6. Find how many flew away.",
+       "form_prompt": "8 birds. Some fly away. Now there are 6. Find how many flew away. 8 − ___ = 6",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2. 8 − 2 = 6",
+       "points": 1,
+       "help": "Say: \"8 birds. Some fly away. Now there are 6. Find how many flew away.\" Point to the picture. Read the answer line: \"8 − blank = 6\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"8 birds. Some fly away. Now there are 6. Find how many flew away.\" Point to the picture. Read the answer line: \"8 − blank = 6\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 − ___ = 6",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-postb-1.png",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "plain_row"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "7": "6"
+       },
+       "skill": 1,
+       "step": "k-missing-number-problems"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "Complete the part-whole model and the sentence.",
+       "form_prompt": "Complete the part-whole model and the sentence. 4 + ___ = 6",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2. 4 + 2 = 6",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"4 + blank = 6\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"4 + blank = 6\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 + ___ = 6",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-postb-2.png",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pwc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "5": "6"
+       },
+       "skill": 1,
+       "step": "k-missing-number-problems"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 3 + 2 ___ 3 + 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "3 + 2 < 3 + 4",
+       "answer_full": "3 + 2 < 3 + 4",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 2 ___ 3 + 4",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "two_bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "3",
+        "5": "4"
+       },
+       "skill": 2,
+       "step": "g1-compare-number-sentences"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 5 + 12 ___ 3 + 12",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "5 + 12 > 3 + 12",
+       "answer_full": "5 + 12 > 3 + 12",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"5 + 12 blank 3 + 12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"5 + 12 blank 3 + 12\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 + 12 ___ 3 + 12",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "7": "5",
+        "22": "12"
+       },
+       "skill": 2,
+       "step": "g1-compare-number-sentences"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 8 green apples and 5 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "13",
+       "accept": [
+        "13"
+       ],
+       "paper_answer": "8 + 5 = 13 apples",
+       "answer_full": "8 + 5 = 13 apples",
+       "points": 1,
+       "help": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "7": "8"
+       },
+       "skill": 3,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G1-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 12 birds. 4 fly away. Find how many birds are left.",
+       "form_prompt": "There are 12 birds. 4 fly away. Find how many birds are left. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "12 − 4 = 8 birds",
+       "answer_full": "12 − 4 = 8 birds",
+       "points": 1,
+       "help": "Say: \"There are 12 birds. 4 fly away. Find how many birds are left.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 12 birds. 4 fly away. Find how many birds are left.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g1/img/RUNG_operations-algebra_G1-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "operations-algebra",
+ "rung": "G1",
+ "part": "Operations and Algebra",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
+  {
+   "skill": 1,
+   "step": "k-missing-number-problems",
+   "title": "Missing number problems",
+   "ccss": "K.OA.A.1, 1.OA.D.8",
+   "role": "prerequisite",
+   "lessons": [
+    "K_Missing_number_problems"
+   ]
+  },
+  {
+   "skill": 2,
+   "step": "g1-compare-number-sentences",
+   "title": "Compare number sentences",
+   "ccss": "1.OA.D.7",
+   "role": "core step",
+   "lessons": [
+    "G1_Compare_number_sentences"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+   "title": "Solve one-step word problems within 20 using bar models",
+   "ccss": "1.OA.A.1",
+   "role": "key skill",
+   "lessons": [
+    "G1_Word_problems_within_20_bar_models"
+   ]
+  }
+ ],
+ "not_used": [],
+ "dropped": {}
+}

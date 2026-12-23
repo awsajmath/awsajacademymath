@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W24",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G4_Read_and_interpret_timetables",
      "title": "Read and interpret timetables",
-     "week": "W23",
+     "week": "W29",
      "codes": [
       "4.MD.A.2"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W24",
+     "week": "W29",
      "codes": [
       "4.MD.C.7"
      ],
@@ -92,7 +92,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-statistics/standard-pre.pdf",
      "key": "g4-statistics/standard-pre-key.pdf",
      "pages": 4,
@@ -130,7 +130,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -168,7 +168,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "sbus"
        },
@@ -206,7 +206,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -247,7 +247,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "A"
        },
@@ -259,7 +259,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-statistics/standard-post.pdf",
      "key": "g4-statistics/standard-post-key.pdf",
      "pages": 1,
@@ -303,7 +303,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -341,7 +341,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "sbus"
        },
@@ -379,7 +379,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -420,7 +420,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "A"
        },
@@ -434,12 +434,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W24",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G4_Read_and_interpret_timetables",
      "title": "Read and interpret timetables",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "4.MD.A.2"
      ],
@@ -448,7 +448,7 @@
     {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W24",
+     "week": "W29",
      "codes": [
       "4.MD.C.7"
      ],
@@ -499,7 +499,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-statistics/priority-pre.pdf",
      "key": "g4-statistics/priority-pre-key.pdf",
      "pages": 4,
@@ -537,7 +537,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -575,7 +575,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "sbus"
        },
@@ -613,7 +613,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -654,7 +654,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "A"
        },
@@ -666,7 +666,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-statistics/priority-post.pdf",
      "key": "g4-statistics/priority-post-key.pdf",
      "pages": 1,
@@ -710,7 +710,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -748,7 +748,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "sbus"
        },
@@ -786,7 +786,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -827,7 +827,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "A"
        },
@@ -841,12 +841,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W25",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W24",
+     "week": "W31",
      "codes": [
       "4.MD.C.7"
      ],
@@ -855,7 +855,7 @@
     {
      "id": "G4_Read_and_interpret_timetables",
      "title": "Read and interpret timetables",
-     "week": "W25",
+     "week": "W32",
      "codes": [
       "4.MD.A.2"
      ],
@@ -906,7 +906,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-statistics/essential-pre.pdf",
      "key": "g4-statistics/essential-pre-key.pdf",
      "pages": 4,
@@ -943,7 +943,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -984,7 +984,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "A"
        },
@@ -1023,7 +1023,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W25",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -1061,7 +1061,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W25",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "sbus"
        },
@@ -1073,7 +1073,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-statistics/essential-post.pdf",
      "key": "g4-statistics/essential-post-key.pdf",
      "pages": 1,
@@ -1110,7 +1110,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -1151,7 +1151,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "A"
        },
@@ -1196,7 +1196,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W25",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -1234,7 +1234,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W25",
+        "week": "W32",
         "problem": "You Do 3",
         "helper": "sbus"
        },
@@ -1368,9 +1368,9 @@
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "13 − 7 = 6",
+    "answer": "6",
     "accept": [
-     "13 − 7 = 6"
+     "6"
     ],
     "paper_answer": "13 − 7 = 6 more",
     "answer_full": "13 − 7 = 6 more",
@@ -1405,13 +1405,20 @@
     "review": false,
     "ccss_label": "1.G.A.1",
     "prompt": "Kim says it is a square. Circle Yes or No.",
-    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "6",
+    "answer": "No; 6; hexagon",
     "accept": [
-     "6"
+     "No; 6; hexagon",
+     "No, 6, hexagon",
+     "no; 6; hexagon",
+     "no, 6, hexagon",
+     "No; 6; a hexagon",
+     "No, 6, a hexagon",
+     "no; 6; a hexagon",
+     "no, 6, a hexagon"
     ],
     "paper_answer": "No",
     "answer_full": "No. It has 6 sides. It is a hexagon.",
@@ -1491,9 +1498,14 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "hexagon, 6",
+    "answer": "hexagon; 6",
     "accept": [
-     "hexagon, 6"
+     "hexagon; 6",
+     "Hexagon; 6",
+     "hexagon; six",
+     "hexagon, 6",
+     "Hexagon, 6",
+     "hexagon, six"
     ],
     "paper_answer": "hexagon, 6",
     "answer_full": "hexagon, 6",

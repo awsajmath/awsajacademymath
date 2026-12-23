@@ -58,14 +58,14 @@ L = dict(
              notes="ASK: '59 = 50 + 9. What is 50?' (L). '9?' (IX). So LIX. For XCV: 'XC is 90, V is 5: 95.' Partners say each number aloud."),
         dict(prompt="What will the new number be?", svg=machine("XLI", "+ 2"), work=f'<p class="frame">41 + 2 = {BOX}</p>', a="XLIII (41 + 2 = 43)",
              notes="ASK: 'What is XLI as a number?' (41). '+ 2?' (43). 'Write 43 in Roman numerals: XL and III.' Check: just add two I's."),
-        dict(prompt="Tiny says VI + IV = X. Is Tiny correct?", svg=roman_cards("VI+IV=X", w=50, h=64, gap=6),
+        dict(prompt="Maha says VI + IV = X. Is Maha correct?", svg=roman_cards("VI+IV=X", w=50, h=64, gap=6),
              work=yes_no() + f'<p class="frame">6 + 4 = {BOX}</p>', a="Yes. VI = 6, IV = 4, 6 + 4 = 10 = X.",
-             notes="ASK: 'What is VI? IV?' Students say why they are different: 'In VI the I is after, so add. In IV the I is before, so subtract.' 6 + 4 = 10 = X. Tiny is correct."),
+             notes="ASK: 'What is VI? IV?' Students say why they are different: 'In VI the I is after, so add. In IV the I is before, so subtract.' 6 + 4 = 10 = X. Maha is correct."),
     ],
     youdo=[
         dict(stars=1, prompt="Write each number in Roman numerals.", work=f'<p class="frame">7 = {BOX}</p><p class="frame">12 = {BOX}</p><p class="frame">23 = {BOX}</p>',
              a="VII · XII · XXIII"),
-        dict(stars=1, prompt="Eva lives at this number. What number does Eva live at?", svg=roman_cards("XXIV"), work=f'<p class="frame">Eva lives at number {BOX}</p>', a="24"),
+        dict(stars=1, prompt="Eman lives at this number. What number does Eman live at?", svg=roman_cards("XXIV"), work=f'<p class="frame">Eman lives at number {BOX}</p>', a="24"),
         dict(stars=1, prompt="What number is it?", work=f'<p class="frame">{ROM("LXXI")} = {BOX}</p><p class="frame">{ROM("XVIII")} = {BOX}</p>', a="71 · 18"),
         dict(stars=2, prompt="Write each number in Roman numerals.", work=f'<p class="frame">55 = {BOX}</p><p class="frame">72 = {BOX}</p><p class="frame">41 = {BOX}</p>',
              a="LV · LXXII · XLI"),
@@ -74,7 +74,7 @@ L = dict(
         dict(stars=2, prompt="Complete the table.", svg=trio([(26, "twenty-six", None), (None, None, "XIII")]), work="", a="XXVI · 13, thirteen"),
         dict(stars=3, prompt="XXXXVIIII is 49 in Roman numerals. True or false?", work=yes_no().replace("Yes", "True").replace("No", "False") + f'<p class="frame">49 = {BOX}</p>',
              a="False. 49 = 40 + 9 = XL + IX = XLIX."),
-        dict(stars=3, prompt="Jack rolls V and II. Alex rolls two other numbers with the same total. What could Alex roll?",
+        dict(stars=3, prompt="Jassim rolls V and II. Ahmed rolls two other numbers with the same total. What could Ahmed roll?",
              work=f'<p class="frame">{BOX} and {BOX}</p>', a="e.g. VI and I, or IV and III (the total is 7, VII)"),
     ],
     exit=[
@@ -141,14 +141,14 @@ for p, g in zip(L["wedo"], [
         watch="59 as LVIIII. Response: “9 is IX.”"),
     _gd(point="Function machine: change to a number, do the sum, change back.", say="“XLI is 41. 41 + 2 = 43.”", ell="Frame: “___ + 2 = ___.”", tier2="Write the number under the Roman numeral first.",
         watch="Writing XLI2. Response: “Make the number first.”"),
-    _gd(point="VI and IV use the same letters but different values.", say="“In VI the I is after: add. In IV it is before: subtract.”", student="“VI is 6 and IV is 4. 6 + 4 = 10, so Tiny is right.”",
-        ell="Frame: “Tiny is ___ because ___.”", tier2="Place letter cards and turn them over to show values.", watch="Thinking VI and IV are both 6. Response: “Before or after?”"),
+    _gd(point="VI and IV use the same letters but different values.", say="“In VI the I is after: add. In IV it is before: subtract.”", student="“VI is 6 and IV is 4. 6 + 4 = 10, so Maha is right.”",
+        ell="Frame: “Maha is ___ because ___.”", tier2="Place letter cards and turn them over to show values.", watch="Thinking VI and IV are both 6. Response: “Before or after?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Small numbers to Roman numerals.", steps="1. Partition: 23 = 20 + 3. 2. 20 = XX, 3 = III. 3. Write them together: XXIII.",
         tell="“Tens first, then ones.”", ell="Say the number, then the letters.", tier2="Use the key card.", watch="IIIIIII for 7. Response: “5 is V. 7 = V and II.”"),
     _gd(point="Read a numeral: XXIV = 24.", steps="1. XX = 20. 2. IV = 4 (I before V). 3. 20 + 4 = 24.", tell="“Look for a small letter before a big one.”",
-        ell="Frame: “Eva lives at number ___.”", tier2="Group the cards: XX | IV.", watch="Answering 26. Response: “I is before V, so subtract.”"),
+        ell="Frame: “Eman lives at number ___.”", tier2="Group the cards: XX | IV.", watch="Answering 26. Response: “I is before V, so subtract.”"),
     _gd(point="Read numerals by adding values.", steps="1. Write the value under each letter. 2. All after? Add. 3. Write the number.", tell="“Values that go down: add them.”",
         ell="Point to each letter and say its value.", tier2="Cover all but one letter at a time.", watch="Reading LXXI as 61 (missing an X). Response: “Count the X's: 2.”"),
     _gd(point="★★ Number to numeral, including 40s.", steps="1. Partition. 2. Write the tens: 50 = L, 70 = LXX, 40 = XL. 3. Write the ones. 4. Join.",
@@ -161,7 +161,7 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “It is false because ___.”", tier2="Partition 49 on a whiteboard.", watch="Saying true because the letters add to 49. Response: “Roman numerals use subtract for 4 and 9.”",
         reveals="Uses the subtract rule, not just adding."),
     _gd(point="★★★ Same total: V + II = VII, so 7.", steps="1. V + II = 5 + 2 = 7. 2. Find two different dice numbers that make 7. 3. Write them in Roman numerals.",
-        tell="“Dice only go up to 6 (VI).”", ell="Frame: “Alex rolled ___ and ___.”", tier2="Give a list of I to VI.", watch="Choosing VII and 0. Response: “A dice has 1 to 6.”",
+        tell="“Dice only go up to 6 (VI).”", ell="Frame: “Ahmed rolled ___ and ___.”", tier2="Give a list of I to VI.", watch="Choosing VII and 0. Response: “A dice has 1 to 6.”",
         reveals="Converts both ways and reasons. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -219,7 +219,7 @@ upgrade_all(L, "wedo", [
     ("In this problem we write the value of each letter.", ["Say each letter.", "Say its value: I 1, V 5, X 10, L 50, C 100.", "Write the values."], [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 1, 5, 10, 50, 100]}]),
     ("In this problem we complete the table.", SW, _pv(59) + _pv(95)),
     ("In this problem we use a function machine.", ["Read XLI: 41.", "Add 2: 43.", "Write 43 in Roman numerals: XLIII."], _pv(43)),
-    ("In this problem we check Tiny. Tiny says VI + IV = X.", ["VI is 6. IV is 4.", "6 + 4 = 10.", "X is 10. Tiny is correct."], [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, 6, 10]}]),
+    ("In this problem we check Maha. Maha says VI + IV = X.", ["VI is 6. IV is 4.", "6 + 4 = 10.", "X is 10. Maha is correct."], [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, 6, 10]}]),
 ])
 upgrade_all(L, "youdo", [
     ("In this problem we write 7, 12 and 23 in Roman numerals.", None, _pv(23)),

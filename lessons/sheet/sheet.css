@@ -1,0 +1,75 @@
+/* The practice sheet page (sheet.js): the screen before the sheet opens, and the bar over the open sheet. */
+body.mw-start{margin:0;min-height:100vh;background:#FBF7EF;color:#1A1614;font:400 18px Archivo,'Segoe UI',sans-serif;display:flex;align-items:center;justify-content:center}
+#mwStart{width:min(620px,calc(100vw - 32px));background:#fff;border:1px solid #D6CDBD;border-radius:18px;padding:28px 30px;box-sizing:border-box}
+#mwStart h1{font:italic 500 28px Fraunces,Georgia,serif;margin:0 0 8px}
+#mwStart p{margin:0 0 18px;color:#3B322A;line-height:1.45}
+#mwStart ol{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:14px}
+#mwStart li{display:flex;align-items:center;gap:14px}
+#mwStart .n{flex:none;width:40px;height:40px;border-radius:50%;background:#1F4E8C;color:#fff;font-weight:800;font-size:20px;display:inline-flex;align-items:center;justify-content:center}
+#mwStart .b{min-height:50px;border-radius:12px;padding:0 18px;font:600 17px Archivo,'Segoe UI',sans-serif;border:1px solid #D6CDBD;background:#fff;color:#1A1614;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+#mwStart .b.main{background:#1A1614;border-color:#1A1614;color:#FBF7EF}
+#mwStart .b:focus-visible,#mwBar .b:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
+#mwStart .bad{background:#FFF4DC;border:1px solid #E8D2A8;color:#5A3D00;border-radius:12px;padding:10px 14px}
+#mwStart.drop{outline:3px dashed #1F4E8C;outline-offset:6px}
+
+/* the bar takes the lesson parts' row */
+body.mwsheet #partbar,body.mwsheet .pb-track,body.mwsheet .pb-pills,body.mwsheet #flFin,body.mwsheet #lyUnit{display:none!important}
+/* a sheet has no slides, Number Fluency switch, lesson resources or clock of its own */
+body.mwsheet .ly-view,body.mwsheet #flSw,body.mwsheet .res-btn,body.mwsheet #aphdr .ttl,body.mwsheet #coachChip{display:none!important}
+body.mwsheet .spage .pm,body.mwsheet .sfocus{display:none!important}
+#mwBar{position:fixed;left:0;right:0;z-index:60;background:#fff;display:flex;align-items:center;gap:12px;padding:0 14px;box-sizing:border-box;font:600 15px Archivo,'Segoe UI',sans-serif;color:#1A1614;border-bottom:2px solid #E5DED1}
+#mwBar .b{height:38px;display:inline-flex;align-items:center;gap:7px;border:2px solid #1A1614;border-radius:9px;padding:0 13px;font:700 15px Archivo,'Segoe UI',sans-serif;background:#fff;color:#1A1614;box-sizing:border-box;cursor:pointer;white-space:nowrap;text-decoration:none}
+#mwBar .b.back{box-shadow:3px 3px 0 #1A1614}
+#mwBar .b.all{border-color:#2E7D32;color:#1B5E20}
+#mwBar .lab{font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.12em;line-height:1.3}
+#mwBar .t{font-weight:800;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#mwBar .sp{flex:1}
+#mwBar .pg{display:flex}#mwBar .pg .b{border-radius:0;margin-left:-2px}#mwBar .pg .b:first-child{border-radius:9px 0 0 9px;margin-left:0}#mwBar .pg .b:last-child{border-radius:0 9px 9px 0}#mwBar .pg .b:only-child{border-radius:9px}
+#mwBar .pg .on{background:#F6C96A}
+#mwList{position:fixed;right:14px;width:min(460px,calc(100vw - 28px));max-height:60vh;overflow:auto;z-index:9700;background:#fff;border:2px solid #1A1614;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:10px;box-sizing:border-box;font:600 16px Archivo,'Segoe UI',sans-serif}
+#mwList[hidden]{display:none}
+#mwList a{display:block;padding:12px;border-radius:9px;color:#1A1614;text-decoration:none}#mwList a:hover{background:#F3F1EC}#mwList a.on{background:#F6C96A}
+#mwList small{display:block;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.08em;color:#6B6158;margin:8px 12px 2px}
+#mwPrintMenu{position:fixed;z-index:9700;width:min(360px,calc(100vw - 16px));background:#fff;border:2px solid #1A1614;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:14px;box-sizing:border-box;font:400 15px Archivo,'Segoe UI',sans-serif;color:#1A1614}
+#mwPrintMenu[hidden]{display:none}#mwPrintMenu h2{font:800 19px Archivo,'Segoe UI',sans-serif;margin:0 0 10px}#mwPrintMenu p{margin:8px 0 0;min-height:1.3em}
+#mwPrintMenu button{display:block;width:100%;text-align:left;border:2px solid #1A1614;border-radius:10px;background:#fff;padding:11px 14px;margin:0 0 8px;font:inherit;color:inherit;cursor:pointer}#mwPrintMenu button:hover,#mwPrintMenu button:focus-visible{background:#F6C96A}
+#mwPrintMenu b{display:block;font-size:17px}
+#mwPrint{display:none}
+@page{margin:8mm}
+@media print{
+  html,body.mwsheet{background:#fff!important;height:auto!important;overflow:visible!important;margin:0!important;padding:0!important}
+  body.mwsheet>*:not(#mwPrint){display:none!important}
+  body.mwsheet>#mwPrint{display:block!important}
+  #mwPrint div{height:calc(100vh - 1px);break-after:page;break-inside:avoid;display:flex;justify-content:center;align-items:flex-start;overflow:hidden}
+  #mwPrint div:last-child{break-after:auto}
+  #mwPrint img{max-width:100%;max-height:100%;object-fit:contain}
+}
+
+/* Steps on a sheet (steps.js) */
+body.mwsteps .mw-st #guide,body.mwsteps .mw-st>*:not(#mwSteps):not(#guide){display:none!important}
+.mw-lay{position:absolute;pointer-events:none;z-index:6}
+.mw-n{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;padding:0;border-radius:50%;border:2.5px solid #1565C0;background:#fff;color:#0D47A1;font:800 15px Archivo,'Segoe UI',sans-serif;cursor:pointer;pointer-events:auto;z-index:2}
+.mw-n::after{content:'';position:absolute;inset:-7px}.mw-n.on{background:#1565C0;color:#fff}.mw-n:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
+.mw-fr{position:absolute;border:4px solid #F0B429;border-radius:12px;box-sizing:border-box}.mw-fr[hidden]{display:none}
+#mwSteps{padding:16px 18px 24px;font:400 20px/1.45 Lexend,Archivo,'Segoe UI',sans-serif;color:#1A1614;overflow:auto;height:100%;box-sizing:border-box}
+#mwSteps h3{font:800 21px Archivo,'Segoe UI',sans-serif;margin:0 0 12px}
+#mwSteps button{font:700 17px Archivo,'Segoe UI',sans-serif;cursor:pointer}#mwSteps button:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
+#mwSteps .nums{display:flex;flex-wrap:wrap;gap:8px}#mwSteps .nums button{width:44px;height:44px;border-radius:50%;border:2.5px solid #1565C0;background:#fff;color:#0D47A1;padding:0}#mwSteps .nums .on{background:#1565C0;color:#fff}
+#mwSteps .q{font-size:27px;margin:16px 0 12px;line-height:1.5}#mwSteps .l{display:block;margin-top:8px}
+#mwSteps .bx{display:inline-block;min-width:34px;padding:1px 10px;border:2.5px solid #1A1614;border-radius:8px;text-align:center;font-weight:800;color:#0D47A1;vertical-align:middle}
+#mwSteps .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-weight:700;line-height:1.12;margin:0 4px}#mwSteps .fr span:first-child{border-bottom:2.5px solid currentColor;padding:0 4px 1px}#mwSteps .fr span:last-child{padding:1px 4px 0}
+#mwSteps .u{color:#0D47A1;font-weight:800}
+#mwSteps .pic{margin:0 0 12px}#mwSteps .pic svg{display:block;width:100%;max-width:520px;max-height:270px;margin:0 auto}#mwSteps .pic text{font-family:Lexend,Archivo,'Segoe UI',sans-serif}
+#mwSteps .no{font:700 16px Archivo,'Segoe UI',sans-serif;color:#0D47A1;margin-bottom:6px}
+#mwSteps .old{display:flex;gap:9px;color:#5F6B7A;font-size:17px;margin:5px 0;align-items:flex-start}#mwSteps .old i{flex:none;width:24px;height:24px;border:2px solid #8B95A3;border-radius:50%;font:700 13px/20px Archivo,sans-serif;text-align:center;box-sizing:border-box;margin-top:1px}
+#mwSteps .old .u{color:inherit}#mwSteps .old .bx{color:inherit}#mwSteps .old .l{display:inline;margin:0 8px 0 0}
+#mwSteps .now{background:#EAF3FC;border-left:5px solid #1565C0;border-radius:8px;padding:12px 16px;margin:10px 0 16px;font-size:21px}#mwSteps .now .e{font-size:25px;font-weight:700;margin-top:6px}
+#mwSteps .go{display:flex;gap:12px}#mwSteps .go button{height:50px;border-radius:25px;border:2.5px solid #1565C0;background:#fff;color:#0D47A1;padding:0 22px}#mwSteps .go .m{background:#1565C0;color:#fff}#mwSteps .go button:disabled{opacity:.4;cursor:default}
+#mwSteps .tl{margin-top:20px;border-top:2px solid #E5DED1;padding-top:12px;font-size:17px}#mwSteps .tl div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#mwSteps .tl button{height:46px;border:2px solid #1565C0;border-radius:10px;background:#fff;color:#1A1614;padding:0 14px;font-size:16px}
+/* a problem whose steps are the Show me of its tool: the tool fills the tab */
+#mwSteps.has-tool{display:flex;flex-direction:column;padding:12px 12px 14px;overflow:hidden auto}
+#mwSteps.has-tool .nums{flex:none;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding:2px 2px 6px}#mwSteps.has-tool .nums button{flex:none}
+#mwSteps .tool{flex:1 1 0;min-height:400px;display:flex;flex-direction:column;margin:6px 0 10px}#mwSteps .tool>.wy{flex:1 1 0;min-height:0}
+#mwSteps.has-tool .go{flex:none;justify-content:space-between}#mwSteps.has-tool .go button{height:46px}
+/* a sheet with numbers but no steps: the tools are the main thing in the tab */
+#mwSteps .pn{margin:18px 0 0;font-size:18px}#mwSteps .tl.big{border-top:0;margin:8px 0 22px;font-size:19px}#mwSteps .tl.big div{flex-direction:column;gap:12px;margin-top:12px}#mwSteps .tl.big button{height:56px;font-size:20px;text-align:left;padding:0 20px}

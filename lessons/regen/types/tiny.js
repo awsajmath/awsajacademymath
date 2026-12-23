@@ -52,7 +52,7 @@
       story: base.story || ('Tiny says: \u201c' + claim.charAt(0).toUpperCase() + claim.slice(1) + '.\u201d'),
       prompt: base.askPrompt || (yn ? 'Is Tiny right?' : 'True or False?'), frame: '',
       picture: base.picture || '', focus: '', ans: [it], choices: { items: items.slice(), right: right, why: whys }, steps: steps,
-      mistake: v.truth ? 'Choosing ' + items[1] + ' without checking: ' + rightText + '.' : said(claim, why) + ' Right: ' + rightText + '.',
+      mistake: v.truth ? 'Choosing ' + items[1] + ' without checking: ' + rightText + (/^the count \d/.test(rightText) ? ' is right.' : '.') : said(claim, why) + ' Right: ' + rightText + '.',
       meta: Object.assign({ truth: !!v.truth }, base.meta)
     };
   }
@@ -73,7 +73,7 @@
     return pick(r, opts);
   }
   Regen.register('tiny_moreless', {
-    label: "Tiny's mistake: more or less", grades: T.moreless.grades, defaults: T.moreless.defaults,
+    label: "Find the mistake: more or less", grades: T.moreless.grades, defaults: T.moreless.defaults,
     tiers: function (P) { return T.moreless.tiers(P); },
     defaultTier: function (P, list) { return T.moreless.defaultTier(P, list); },
     pick: function (r, t, P) {
@@ -98,10 +98,10 @@
       };
     },
     demo: [
-      { label: 'K, 1 more (Tiny found 1 less)', params: { grade: 'K', delta: 1, dir: 'more', tier: 1 }, values: { n: 5, m: 6, pic: true, wrong: 4, why: 'found 1 less, not 1 more.' }, src: 'KG · 1 more · We Do 4: "Tiny says: 1 more than 5 is 4." (exact)' },
-      { label: 'K, 1 less (Tiny found 1 more)', params: { grade: 'K', delta: 1, dir: 'less', tier: 1 }, values: { n: 6, m: 5, pic: true, wrong: 7, why: 'found 1 more, not 1 less.' }, src: 'KG · 1 less · We Do 5: "Tiny says: 1 less than 6 is 7." (exact)' },
-      { label: 'G2, 1 more with an exchange', params: { grade: 'G2', delta: 1, dir: 'more' }, values: { n: 459, m: 460, pic: false, wrong: 4510, why: 'wrote 10 in the ones place, no exchange.' }, src: 'Grade 2 · Find 1, 10 or 100 more or less · You Do 8: "Tiny says: 1 more than 459 is 4510." (exact)' },
-      { label: 'G4, 100 less with an exchange', params: { grade: 'G4', delta: 100, dir: 'less' }, values: { n: 2062, m: 1962, pic: false, wrong: 2962, why: 'made 0 hundreds into 9 but did not take 1 thousand.' }, src: 'Grade 4 · 10, 100, 1,000 ... more or less · We Do 4: "Tiny says: 100 less than 2,062 is 2,962." (exact)' }]
+      { label: 'K, 1 more (found 1 less)', params: { grade: 'K', delta: 1, dir: 'more', tier: 1 }, values: { n: 5, m: 6, pic: true, wrong: 4, why: 'found 1 less, not 1 more.' }, src: 'KG · 1 more · We Do 4: "Luay says: 1 more than 5 is 4." (exact)' },
+      { label: 'K, 1 less (found 1 more)', params: { grade: 'K', delta: 1, dir: 'less', tier: 1 }, values: { n: 6, m: 5, pic: true, wrong: 7, why: 'found 1 more, not 1 less.' }, src: 'KG · 1 less · We Do 5: "Jaber says: 1 less than 6 is 7." (exact)' },
+      { label: 'G2, 1 more with an exchange', params: { grade: 'G2', delta: 1, dir: 'more' }, values: { n: 459, m: 460, pic: false, wrong: 4510, why: 'wrote 10 in the ones place, no exchange.' }, src: 'Grade 2 · Find 1, 10 or 100 more or less · You Do 8: "Lulwa says: 1 more than 459 is 4510." (exact)' },
+      { label: 'G4, 100 less with an exchange', params: { grade: 'G4', delta: 100, dir: 'less' }, values: { n: 2062, m: 1962, pic: false, wrong: 2962, why: 'made 0 hundreds into 9 but did not take 1 thousand.' }, src: 'Grade 4 · 10, 100, 1,000 ... more or less · We Do 4: "Faisal says: 100 less than 2,062 is 2,962." (exact)' }]
   });
 
   // ------------------------------------------------------------ 2. tens and ones (the number shown)
@@ -115,7 +115,7 @@
     return opts.length ? pick(r, opts) : null;
   }
   Regen.register('tiny_tensones', {
-    label: "Tiny's mistake: the number shown", grades: T.tensones.grades, defaults: T.tensones.defaults,
+    label: "Find the mistake: the number shown", grades: T.tensones.grades, defaults: T.tensones.defaults,
     tiers: function (P) { return T.tensones.tiers(P); },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 200; tries++) {
@@ -137,16 +137,16 @@
       };
     },
     demo: [
-      { label: 'K, 1 ten and 3 ones', params: { grade: 'K', tier: 0 }, values: { n: 13, wrong: 103, why: 'wrote 10 and then the ones.' }, src: 'KG · Understand 11, 12 and 13 · We Do 5: "Tiny says: 1 ten and 3 ones is 103." (exact)' },
-      { label: 'G1, tens counted as ones', params: { grade: 'G1' }, values: { n: 81, wrong: 9, why: 'counted the tens as ones.' }, src: 'KG · Tens to 100 · You Do 8: "Tiny says there are 9 straws." (8 tens and 1 one, drawn with blocks)' },
-      { label: 'G2, places swapped', params: { grade: 'G2', tier: 2 }, values: { n: 43, wrong: 34, why: 'wrote the places the wrong way around.' }, src: 'Grade 2 · Represent numbers to 100 · We Do 5: "Tiny says: This shows 34." (exact)' },
-      { label: 'G2, the 0 left out', params: { grade: 'G2', tier: 4 }, values: { n: 501, wrong: 51, why: 'left out the 0 that holds the tens place.' }, src: 'Grade 2 · Hundreds, tens and ones · You Do 7: "Tiny says: My number is 51." (exact)' },
-      { label: 'G4, the 0 left out', params: { grade: 'G4', tier: 10 }, values: { n: 403210, wrong: 43210, why: 'left out the 0 that holds the ten thousands place.' }, src: 'Grade 4 · Numbers to 1,000,000 · We Do 2: "Tiny says: The number is 43,210." (exact)' }]
+      { label: 'K, 1 ten and 3 ones', params: { grade: 'K', tier: 0 }, values: { n: 13, wrong: 103, why: 'wrote 10 and then the ones.' }, src: 'KG · Understand 11, 12 and 13 · We Do 5: "Bilal says: 1 ten and 3 ones is 103." (exact)' },
+      { label: 'G1, tens counted as ones', params: { grade: 'G1' }, values: { n: 81, wrong: 9, why: 'counted the tens as ones.' }, src: 'KG · Tens to 100 · You Do 8: "Faisal says there are 9 straws." (8 tens and 1 one, drawn with blocks)' },
+      { label: 'G2, places swapped', params: { grade: 'G2', tier: 2 }, values: { n: 43, wrong: 34, why: 'wrote the places the wrong way around.' }, src: 'Grade 2 · Represent numbers to 100 · We Do 5: "Khadija says: This shows 34." (exact)' },
+      { label: 'G2, the 0 left out', params: { grade: 'G2', tier: 4 }, values: { n: 501, wrong: 51, why: 'left out the 0 that holds the tens place.' }, src: 'Grade 2 · Hundreds, tens and ones · You Do 7: "Hamad says: My number is 51." (exact)' },
+      { label: 'G4, the 0 left out', params: { grade: 'G4', tier: 10 }, values: { n: 403210, wrong: 43210, why: 'left out the 0 that holds the ten thousands place.' }, src: 'Grade 4 · Numbers to 1,000,000 · We Do 2: "Khadija says: The number is 43,210." (exact)' }]
   });
 
   // ------------------------------------------------------------ 3. partition (Tiny writes the digits, not their values)
   Regen.register('tiny_partition', {
-    label: "Tiny's mistake: partition", grades: ['K', 'G1', 'G2', 'G3'],
+    label: "Find the mistake: partition", grades: ['K', 'G1', 'G2', 'G3'],
     defaults: { K: 1, G1: 1, G2: 1, G3: 3 },
     tiers: function () {
       return [{ D: 2, lo: 11, hi: 19, kind: 'digits', simple: 1 }, { D: 2, lo: 21, hi: 99, kind: 'digits', simple: 1 }, { D: 2, lo: 21, hi: 99, kind: 'flex' },
@@ -203,10 +203,10 @@
       };
     },
     demo: [
-      { label: 'K, the parts of 32', params: { grade: 'K' }, values: { n: 32, kind: 'digits', pic: true }, src: 'KG · Partition into tens and ones · We Do 4: "Tiny says: The parts of 32 are 3 and 2." (exact)' },
-      { label: 'G1, 56 = 40 + ?', params: { grade: 'G1', tier: 2 }, values: { n: 56, kind: 'flex', pic: false }, src: 'Grade 1 · Flexibly partition numbers to 100 · We Do 4: "Tiny says: 56 = 40 + 6." (exact)' },
-      { label: 'G2, 43 = 4 + 3', params: { grade: 'G2' }, values: { n: 43, kind: 'digits', pic: true }, src: 'Grade 2 · Partition numbers to 100 · We Do 5: "Tiny says: 43 = 4 + 3." (exact)' },
-      { label: 'G3, 435 = 4 + 3 + 5', params: { grade: 'G3' }, values: { n: 435, kind: 'digits', pic: true }, src: 'Grade 3 · Partition numbers to 1,000 · You Do 8: "Tiny says 435 = 4 + 3 + 5." (exact)' }]
+      { label: 'K, the parts of 32', params: { grade: 'K' }, values: { n: 32, kind: 'digits', pic: true }, src: 'KG · Partition into tens and ones · We Do 4: "Talal says: The parts of 32 are 3 and 2." (exact)' },
+      { label: 'G1, 56 = 40 + ?', params: { grade: 'G1', tier: 2 }, values: { n: 56, kind: 'flex', pic: false }, src: 'Grade 1 · Flexibly partition numbers to 100 · We Do 4: "Bilal says: 56 = 40 + 6." (exact)' },
+      { label: 'G2, 43 = 4 + 3', params: { grade: 'G2' }, values: { n: 43, kind: 'digits', pic: true }, src: 'Grade 2 · Partition numbers to 100 · We Do 5: "Talal says: 43 = 4 + 3." (exact)' },
+      { label: 'G3, 435 = 4 + 3 + 5', params: { grade: 'G3' }, values: { n: 435, kind: 'digits', pic: true }, src: 'Grade 3 · Partition numbers to 1,000 · You Do 8: "Nasser says 435 = 4 + 3 + 5." (exact)' }]
   });
 
   // ------------------------------------------------------------ 4. round
@@ -219,7 +219,7 @@
     return pick(r, opts);
   }
   Regen.register('tiny_round', {
-    label: "Tiny's mistake: round", grades: T.round.grades, defaults: T.round.defaults,
+    label: "Find the mistake: round", grades: T.round.grades, defaults: T.round.defaults,
     tiers: function (P) { return T.round.tiers(P); },
     defaultTier: function (P, list) { return T.round.defaultTier(P, list); },
     pick: function (r, t, P) {
@@ -228,7 +228,7 @@
       return drawTruth(r, P, v);
     },
     build: function (v, P) {
-      var p = P.place || 10, base = T.round.build(v, P);
+      var p = P.place || 10, base = T.round.build(v, Object.assign({}, P, { noline: 1 }));
       if (asks(P)) {
         var q = fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ';
         return askForm(P, v, Object.assign({}, base, { picture: '', focus: fmt(v.n) }), q + fmt(v.truth ? v.ans : v.wrong), base.steps, q + fmt(v.ans), v.why);
@@ -241,9 +241,9 @@
       };
     },
     demo: [
-      { label: 'G3, nearest 100 (Tiny rounded to the nearest 10)', params: { grade: 'G3', place: 100 }, values: { n: 523, ans: 500, wrong: 520, why: 'rounded to the nearest 10, not 100.' }, src: 'Grade 3 · Round to the nearest 100 · We Do 5: "Tiny says 523 rounded to the nearest 100 is 520." (exact)' },
-      { label: 'G4, nearest 1,000 (Tiny kept the other digits)', params: { grade: 'G4', place: 1000 }, values: { n: 4725, ans: 5000, wrong: 5025, why: 'kept the other digits; a multiple of 1,000 ends in 000.' }, src: 'Grade 4 · Round to the nearest 10, 100 or 1,000 · We Do 4: "Tiny says 4,725 rounds to 5,025 (nearest 1,000)." (exact)' },
-      { label: 'G4, nearest 10,000 (Tiny rounded the wrong way)', params: { grade: 'G4', place: 10000 }, values: { n: 24555, ans: 20000, wrong: 30000, why: 'rounded the wrong way.' }, src: 'Grade 4 · Round within 100,000 · You Do 7: "Tiny says: 24,555 rounds to 30,000 (nearest 10,000)." (exact)' }]
+      { label: 'G3, nearest 100 (rounded to the nearest 10)', params: { grade: 'G3', place: 100 }, values: { n: 523, ans: 500, wrong: 520, why: 'rounded to the nearest 10, not 100.' }, src: 'Grade 3 · Round to the nearest 100 · We Do 5: "Dhiyab says 523 rounded to the nearest 100 is 520." (exact)' },
+      { label: 'G4, nearest 1,000 (kept the other digits)', params: { grade: 'G4', place: 1000 }, values: { n: 4725, ans: 5000, wrong: 5025, why: 'kept the other digits; a multiple of 1,000 ends in 000.' }, src: 'Grade 4 · Round to the nearest 10, 100 or 1,000 · We Do 4: "Fatima says 4,725 rounds to 5,025 (nearest 1,000)." (exact)' },
+      { label: 'G4, nearest 10,000 (rounded the wrong way)', params: { grade: 'G4', place: 10000 }, values: { n: 24555, ans: 20000, wrong: 30000, why: 'rounded the wrong way.' }, src: 'Grade 4 · Round within 100,000 · You Do 7: "Esraa says: 24,555 rounds to 30,000 (nearest 10,000)." (exact)' }]
   });
 
   // ------------------------------------------------------------ 5. number line (the number at the arrow)
@@ -254,7 +254,7 @@
     return { w: val - 1, why: 'counted the jumps from 1, not 0.' };
   }
   Regen.register('tiny_numberline', {
-    label: "Tiny's mistake: the number at the arrow", grades: T.numberline.grades, defaults: T.numberline.defaults,
+    label: "Find the mistake: the number at the arrow", grades: T.numberline.grades, defaults: T.numberline.defaults,
     tiers: function (P) { return T.numberline.tiers(P); },
     pick: function (r, t, P) { var v = T.numberline.pick(r, t, P), m = nlWrong(r, v); v.wrong = m.w; v.why = m.why; return drawTruth(r, P, v); },
     build: function (v, P) {
@@ -267,10 +267,10 @@
       };
     },
     demo: [
-      { label: 'K, 0 to 10', params: { grade: 'K', tier: 1 }, values: { a: 0, step: 1, count: 10, labels: [0, 5, 10], at: 9, wrong: 8, why: 'counted the jumps from 1, not 0.' }, src: 'KG · Use a number line to 20 · We Do 5: "Tiny says the arrow points to 7." (modeled: Tiny counted from 1)' },
-      { label: 'G1, the line starts at 40', params: { grade: 'G1', tier: 3 }, values: { a: 40, step: 1, count: 10, labels: [0, 10], at: 3, wrong: 3, why: 'counted from 0, not from 40.' }, src: 'Grade 1 · 10s on the number line to 100 · We Do 4: "Tiny says: The arrow is on 50." (modeled: Tiny did not start at the first number)' },
+      { label: 'K, 0 to 10', params: { grade: 'K', tier: 1 }, values: { a: 0, step: 1, count: 10, labels: [0, 5, 10], at: 9, wrong: 8, why: 'counted the jumps from 1, not 0.' }, src: 'KG · Use a number line to 20 · We Do 5: "Khadija says the arrow points to 7." (modeled: Khadija counted from 1)' },
+      { label: 'G1, the line starts at 40', params: { grade: 'G1', tier: 3 }, values: { a: 40, step: 1, count: 10, labels: [0, 10], at: 3, wrong: 3, why: 'counted from 0, not from 40.' }, src: 'Grade 1 · 10s on the number line to 100 · We Do 4: "Laith says: The arrow is on 50." (modeled: Laith did not start at the first number)' },
       { label: 'G1, jumps of 10 read as 1s', params: { grade: 'G1' }, values: { a: 0, step: 10, count: 10, labels: [0, 10], at: 6, wrong: 6, why: 'counted each jump as 1, not 10.' }, src: 'Grade 1 · 10s and 1s on the number line to 100 · You Do 9 (modeled)' },
-      { label: 'G4, 0 to 1,000,000', params: { grade: 'G4', tier: 14 }, values: { a: 0, step: 100000, count: 10, labels: [0, 10], at: 6, wrong: 6, why: 'counted each jump as 1, not 100,000.' }, src: 'Grade 4 · Number line to 1,000,000 · We Do 4: "Tiny says: The arrow points to 750,000." (modeled: the arrow is at 600,000)' }]
+      { label: 'G4, 0 to 1,000,000', params: { grade: 'G4', tier: 14 }, values: { a: 0, step: 100000, count: 10, labels: [0, 10], at: 6, wrong: 6, why: 'counted each jump as 1, not 100,000.' }, src: 'Grade 4 · Number line to 1,000,000 · We Do 4: "Eman says: The arrow points to 750,000." (modeled: the arrow is at 600,000)' }]
   });
 
   // ------------------------------------------------------------ 6. compare (Tiny looks at the wrong digits)
@@ -283,7 +283,7 @@
       '<text x="' + (4 + wa + g + wb / 2) + '" y="50" text-anchor="middle" font-size="44" font-weight="700" font-family="Andika,sans-serif">' + B + '</text>', 'two numbers to compare');
   }
   Regen.register('tiny_compare', {
-    label: "Tiny's mistake: compare", grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    label: "Find the mistake: compare", grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { K: 1, G1: 1, G2: { D: 3, kind: 'lead' }, G3: { D: 3, kind: 'inner' }, G4: { D: 5, kind: 'digits' }, G5: { D: 6, kind: 'digits' } },
     tiers: function () {
       var list = [{ D: 2, kind: 'digits', simple: 1 }, { D: 2, kind: 'lead' }];
@@ -316,7 +316,7 @@
       else { da = sa[sa.length - 1]; db = sb[sb.length - 1]; why = 'compared the ones, not the biggest place.'; }
       var tiny = fmt(v.a) + ' ' + wrong + ' ' + fmt(v.b);
       steps.push(tinyStep(tiny));
-      if (sa.length !== sb.length) steps.push(lead('Count the digits.', sa.length + ' digits and ' + sb.length + ' digits', 'More digits means a greater number.'));
+      if (sa.length !== sb.length) steps.push(lead('Count the digits.', sa.length + (sa.length === 1 ? ' digit' : ' digits') + ' and ' + sb.length + (sb.length === 1 ? ' digit' : ' digits'), 'More digits means a greater number.'));
       else {
         var j = 0; while (sa[j] === sb[j]) j++;
         var k = sa.length - 1 - j;
@@ -340,20 +340,22 @@
       };
     },
     demo: [
-      { label: 'K, 19 and 20', params: { grade: 'K' }, values: { a: 19, b: 20, kind: 'lead' }, src: 'KG · 20, 30, 40 and 50 · We Do 5: "Tiny says: 19 is greater than 20, because 9 is greater than 0." (exact)' },
-      { label: 'G1, 18 and 81', params: { grade: 'G1' }, values: { a: 18, b: 81, kind: 'lead' }, src: 'Grade 1 · Compare numbers · I Do 2: "Tiny says: 18 is greater than 81, because 8 ones is more than 1 one." (exact)' },
-      { label: 'G4, 8,489 and 74,890', params: { grade: 'G4' }, values: { a: 8489, b: 74890, kind: 'digits' }, src: 'Grade 4 · Compare and order numbers to 1,000,000 · We Do 5: "Tiny says: 7,489 > 74,890 because 7 > 4." (modeled: Tiny compares the first digits)' },
-      { label: 'G5, 73,421 and 132,812', params: { grade: 'G5' }, values: { a: 73421, b: 132812, kind: 'digits' }, src: 'Grade 5 · Compare and order any integers · I Do 1: "Tiny says: 73,421 > 132,812 because 7 > 1." (exact)' }]
+      { label: 'K, 19 and 20', params: { grade: 'K' }, values: { a: 19, b: 20, kind: 'lead' }, src: 'KG · 20, 30, 40 and 50 · We Do 5: "Hamad says: 19 is greater than 20, because 9 is greater than 0." (exact)' },
+      { label: 'G1, 18 and 81', params: { grade: 'G1' }, values: { a: 18, b: 81, kind: 'lead' }, src: 'Grade 1 · Compare numbers · I Do 2: "Wafa says: 18 is greater than 81, because 8 ones is more than 1 one." (exact)' },
+      { label: 'G4, 8,489 and 74,890', params: { grade: 'G4' }, values: { a: 8489, b: 74890, kind: 'digits' }, src: 'Grade 4 · Compare and order numbers to 1,000,000 · We Do 5: "Dana says: 7,489 > 74,890 because 7 > 4." (modeled: Dana compares the first digits)' },
+      { label: 'G5, 73,421 and 132,812', params: { grade: 'G5' }, values: { a: 73421, b: 132812, kind: 'digits' }, src: 'Grade 5 · Compare and order any integers · I Do 1: "Laith says: 73,421 > 132,812 because 7 > 1." (exact)' }]
   });
 
   // ------------------------------------------------------------ 7. count on or back (Tiny misses a number)
   var CAP = { PK: 20, K: 100, G1: 120, G2: 1000 }, OK = {};
   function unitOf(s) { return s < 10 ? 10 : s < 100 ? 100 : 1000; }
   function crossAt(m, s) { return m % unitOf(s) < s; }
-  var COUNT_TIERS = [{ small: true, back: false, cross: false, simple: 1 }, { small: false, back: false, cross: false, simple: 1 },
+  // params.back: the lesson counts back ("Tiny counts back: 6, 5, 3, 2."), so every level does
+  var BACK_TIERS = [{ small: true, back: true, cross: false, simple: 1 }, { small: false, back: true, cross: false, simple: 1 }, { back: true, cross: true }];
+  var FORTH_TIERS = [{ small: true, back: false, cross: false, simple: 1 }, { small: false, back: false, cross: false, simple: 1 },
     { back: false, cross: true }, { back: true, cross: false }, { back: true, cross: true }];
   Regen.register('tiny_count', {
-    label: "Tiny's mistake: the missing number", grades: ['PK', 'K', 'G1', 'G2'],
+    label: "Find the mistake: the missing number", grades: ['PK', 'K', 'G1', 'G2'],
     defaults: { PK: { small: false, back: false, cross: false }, K: { back: false, cross: true }, G1: { back: false, cross: true }, G2: { back: false, cross: true } },
     // counting in 10s or more, a miss at a new hundred has few numbers to choose from, so Same misses inside a hundred
     defaultTier: function (P, list) {
@@ -362,7 +364,7 @@
       return 1;
     },
     tiers: function (P) {
-      var key = P.grade + '|' + (P.step || 1), def = Regen.TYPES.tiny_count;
+      var key = P.grade + '|' + (P.step || 1) + (P.back ? '|back' : ''), def = Regen.TYPES.tiny_count, COUNT_TIERS = P.back ? BACK_TIERS : FORTH_TIERS;
       if (!OK[key]) OK[key] = COUNT_TIERS.map(function (t) { try { def.pick(K.mulberry(7), t, P); return true; } catch (e) { return false; } });
       return COUNT_TIERS.filter(function (t, i) { return OK[key][i]; });
     },
@@ -400,7 +402,7 @@
           lead('Check every jump.', 'all ' + sgn + fmt(s), 'No number is missing.')] : steps.slice(1);
         return askForm(P, v, { story: 'Tiny ' + how + '.', picture: K.track(v.truth ? v.seq : shown), askPrompt: P.ask === 'yesno' ? 'Is Tiny right?' : 'Is Tiny right? True or False?',
           meta: { seq: v.seq, m: m, back: v.back, cross: cross, max: Math.max.apply(null, v.seq) } },
-          (v.truth ? v.seq : shown).map(fmt).join(', '), cw, 'the count is ' + all, 'missed ' + fmt(m) + '.');
+          (v.truth ? v.seq : shown).map(fmt).join(', '), cw, 'the count ' + all, 'missed ' + fmt(m) + '.');
       }
       return {
         story: 'Tiny ' + how + '.', prompt: 'Tiny missed a number. What number did Tiny miss?',
@@ -410,9 +412,9 @@
       };
     },
     demo: [
-      { label: 'PK, 10 to 13', params: { grade: 'PK', step: 1 }, values: { seq: [9, 10, 11, 12, 13, 14], gap: 3, back: false, step: 1 }, src: 'PK4 · Continue patterns beyond 10 · We Do 5: "Tiny counts: 10, 11, 13. Fix it." (modeled)' },
-      { label: 'K, count back', params: { grade: 'K', step: 1, tier: 3 }, values: { seq: [7, 6, 5, 4, 3, 2], gap: 3, back: true, step: 1 }, src: 'KG · Count backwards within 10 · We Do 4: "Tiny counts back: 6, 5, 3, 2." (modeled)' },
-      { label: 'K, 87 to 92', params: { grade: 'K', step: 1 }, values: { seq: [87, 88, 89, 90, 91, 92], gap: 3, back: false, step: 1 }, src: 'KG · Count from 50 to 100 · We Do 4: "Tiny counts from 87 to 92: 87, 88, 89, 91, 92." (exact)' },
+      { label: 'PK, 10 to 13', params: { grade: 'PK', step: 1 }, values: { seq: [9, 10, 11, 12, 13, 14], gap: 3, back: false, step: 1 }, src: 'PK4 · Continue patterns beyond 10 · We Do 5: "Eman counts: 10, 11, 13. Fix it." (modeled)' },
+      { label: 'K, count back', params: { grade: 'K', step: 1, tier: 3 }, values: { seq: [7, 6, 5, 4, 3, 2], gap: 3, back: true, step: 1 }, src: 'KG · Count backwards within 10 · We Do 4: "Majid counts back: 6, 5, 3, 2." (modeled)' },
+      { label: 'K, 87 to 92', params: { grade: 'K', step: 1 }, values: { seq: [87, 88, 89, 90, 91, 92], gap: 3, back: false, step: 1 }, src: 'KG · Count from 50 to 100 · We Do 4: "Wafa counts from 87 to 92: 87, 88, 89, 91, 92." (exact)' },
       { label: 'G2, count in 50s', params: { grade: 'G2', step: 50 }, values: { seq: [800, 850, 900, 950, 1000, 1050], gap: 4, back: false, step: 50 }, src: 'Grade 2 · Count in 50s (modeled)' }]
   });
 })(typeof window !== 'undefined' ? window : this);

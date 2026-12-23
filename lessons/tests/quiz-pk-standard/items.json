@@ -254,13 +254,21 @@
         "K.MD.B.3"
        ],
        "prompt": "My rule is: all red. Circle the one that does not belong.",
-       "form_prompt": "My rule is: all red. Circle the one that does not belong.",
+       "form_prompt": "My rule is: all red. Circle the one that does not belong. What color is it? Type the color.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the blue button",
+       "answer": "blue",
        "accept": [
-        "the blue button"
+        "blue",
+        "the blue one",
+        "blue button",
+        "the blue button",
+        "a blue button",
+        "blue circle",
+        "third",
+        "the third one",
+        "3"
        ],
        "paper_answer": "the blue button",
        "answer_full": "the blue button",
@@ -458,19 +466,21 @@
         "K.MD.A.2"
        ],
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "left",
        "accept": [
-        "left"
+        "left",
+        "the left one",
+        "the left apple"
        ],
        "paper_answer": "the left apple is bigger; the right apple is smaller",
        "answer_full": "the left apple is bigger; the right apple is smaller",
        "points": 1,
-       "help": "Show the bigger one. Show the smaller one. Say: “The is bigger than the.”.",
-       "read_aloud": "Show the bigger one. Show the smaller one. Say: “The is bigger than the.”.",
+       "help": "Show the bigger one. Show the smaller one. Say: “The blank is bigger than the blank.”",
+       "read_aloud": "Show the bigger one. Show the smaller one. Say: “The blank is bigger than the blank.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -565,8 +575,8 @@
        "paper_answer": "the big cup. “The big cup holds more.”",
        "answer_full": "the big cup. “The big cup holds more.”",
        "points": 1,
-       "help": "Show the cup that holds more. Say: “The holds more.”.",
-       "read_aloud": "Show the cup that holds more. Say: “The holds more.”.",
+       "help": "Show the cup that holds more. Say: “The blank holds more.”",
+       "read_aloud": "Show the cup that holds more. Say: “The blank holds more.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -658,13 +668,22 @@
         "K.MD.B.3"
        ],
        "prompt": "My rule is: all round. Circle the one that belongs.",
-       "form_prompt": "My rule is: all round. Circle the one that belongs.",
+       "form_prompt": "My rule is: all round. Circle the one that belongs. Which one? Type left, middle or right.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the round button",
+       "answer": "right",
        "accept": [
-        "the round button"
+        "right",
+        "the right one",
+        "red",
+        "the red one",
+        "red button",
+        "the red button",
+        "round button",
+        "the round button",
+        "circle",
+        "the circle"
        ],
        "paper_answer": "the round button",
        "answer_full": "the round button (right)",
@@ -908,13 +927,22 @@
         "K.MD.B.3"
        ],
        "prompt": "My rule is: all round. Circle the one that belongs.",
-       "form_prompt": "My rule is: all round. Circle the one that belongs.",
+       "form_prompt": "My rule is: all round. Circle the one that belongs. Which one? Type left, middle or right.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the round button",
+       "answer": "right",
        "accept": [
-        "the round button"
+        "right",
+        "the right one",
+        "red",
+        "the red one",
+        "red button",
+        "the red button",
+        "round button",
+        "the round button",
+        "circle",
+        "the circle"
        ],
        "paper_answer": "the round button",
        "answer_full": "the round button (right)",
@@ -1130,12 +1158,19 @@
         "K.CC.B.4"
        ],
        "prompt": "Here are 3 ducks. Circle the group with 1 more.",
-       "form_prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "form_prompt": "Here are 3 ducks. Circle the group with 1 more. Which group? Type left or right.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the group of 4 ducks",
+       "answer": "left",
        "accept": [
+        "left",
+        "the left one",
+        "the left group",
+        "4",
+        "4 ducks",
+        "four",
+        "the group of 4",
         "the group of 4 ducks"
        ],
        "paper_answer": "the group of 4 ducks",
@@ -1464,14 +1499,13 @@
         "K.G.A.2"
        ],
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -1513,14 +1547,13 @@
         "K.G.B.4"
        ],
        "prompt": "Is this a triangle? Say how you know.",
-       "form_prompt": "Is this a triangle? Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Is this a triangle? Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "yes: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "yes: “It has 3 straight sides and 3 corners.”",
-        "yes: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "yes: “It has 3 straight sides and 3 corners.”",
        "answer_full": "yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)",
@@ -1619,13 +1652,21 @@
         "K.MD.B.3"
        ],
        "prompt": "My rule is: all red. Circle the one that does not belong.",
-       "form_prompt": "My rule is: all red. Circle the one that does not belong.",
+       "form_prompt": "My rule is: all red. Circle the one that does not belong. What color is it? Type the color.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the blue button",
+       "answer": "blue",
        "accept": [
-        "the blue button"
+        "blue",
+        "the blue one",
+        "blue button",
+        "the blue button",
+        "a blue button",
+        "blue circle",
+        "third",
+        "the third one",
+        "3"
        ],
        "paper_answer": "the blue button",
        "answer_full": "the blue button",
@@ -1818,20 +1859,34 @@
         "K.G.A.1"
        ],
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
+       "form_prompt": "Where is teddy? Say: Teddy is (a) ___ the (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+       "answer": "under; chair",
        "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+        "under; chair",
+        "under, chair",
+        "below; chair",
+        "below, chair",
+        "underneath; chair",
+        "underneath, chair",
+        "beneath; chair",
+        "beneath, chair",
+        "under; bed",
+        "under, bed",
+        "below; bed",
+        "below, bed",
+        "underneath; bed",
+        "underneath, bed",
+        "beneath; bed",
+        "beneath, bed"
        ],
-       "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-       "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
+       "paper_answer": "“Teddy is under the chair.”",
+       "answer_full": "“Teddy is under the chair.”",
        "points": 1,
-       "help": "Where is teddy? Say: Teddy is the.",
-       "read_aloud": "Where is teddy? Say: Teddy is the.",
+       "help": "Where is teddy? Say: Teddy is blank the blank.",
+       "read_aloud": "Where is teddy? Say: Teddy is blank the blank.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2149,13 +2204,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Color 4 boxes. Leave 1 gap.",
-       "form_prompt": "Color 4 boxes. Leave 1 gap. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color 4 boxes. Leave 1 gap. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "4 boxes colored, 1 box left white",
        "answer_full": "4 boxes colored, 1 box left white",
@@ -2446,13 +2501,15 @@
         "K.OA.A.3"
        ],
        "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “1 is a part and 4 is a part",
+       "answer": "4",
        "accept": [
-        "4. “1 is a part and 4 is a part"
+        "4",
+        "four",
+        "4 beanbags"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
@@ -2542,13 +2599,17 @@
         "K.G.B.6"
        ],
        "prompt": "Fold the square. Circle the shape you make.",
-       "form_prompt": "Fold the square. Circle the shape you make.",
+       "form_prompt": "Fold the square. Circle the shape you make. Type A, B or C.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the rectangle",
+       "answer": "B",
        "accept": [
-        "the rectangle"
+        "B",
+        "rectangle",
+        "the rectangle",
+        "a rectangle",
+        "middle"
        ],
        "paper_answer": "the rectangle",
        "answer_full": "the rectangle (in the middle)",
@@ -2646,12 +2707,19 @@
         "K.CC.B.4"
        ],
        "prompt": "Here are 3 ducks. Circle the group with 1 more.",
-       "form_prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "form_prompt": "Here are 3 ducks. Circle the group with 1 more. Which group? Type left or right.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the group of 4 ducks",
+       "answer": "left",
        "accept": [
+        "left",
+        "the left one",
+        "the left group",
+        "4",
+        "4 ducks",
+        "four",
+        "the group of 4",
         "the group of 4 ducks"
        ],
        "paper_answer": "the group of 4 ducks",
@@ -3067,16 +3135,20 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle how many dots.",
-       "form_prompt": "Circle how many dots. How many do you circle? Type the number.",
+       "form_prompt": "Circle how many dots. First plate: (a) ___ dots. Second plate: (b) ___ dots. Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "5; 0",
        "accept": [
-        "5"
+        "5; 0",
+        "5, 0",
+        "five; zero",
+        "five, zero",
+        "5 and 0"
        ],
-       "paper_answer": "5",
-       "answer_full": "5 (the middle card), then 0 (the first card). Then show it: 5 fingers, then a closed hand",
+       "paper_answer": "5 for the first plate, 0 for the empty plate",
+       "answer_full": "5 for the first plate, 0 for the empty plate",
        "points": 1,
        "help": "Circle how many dots.",
        "read_aloud": "Circle how many dots.",
@@ -3169,13 +3241,20 @@
         "K.CC.B.4"
        ],
        "prompt": "Circle the 0.",
-       "form_prompt": "Circle the 0. How many do you circle? Type the number.",
+       "form_prompt": "Circle the 0. Where is the 0? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "0",
+       "answer": "middle",
        "accept": [
-        "0"
+        "middle",
+        "the middle",
+        "the middle one",
+        "in the middle",
+        "the middle card",
+        "second",
+        "2nd",
+        "the second one"
        ],
        "paper_answer": "0",
        "answer_full": "0 (in the middle)",
@@ -3397,13 +3476,15 @@
         "K.OA.A.3"
        ],
        "prompt": "Circle how many in all.",
-       "form_prompt": "Circle how many in all. How many do you circle? Type the number.",
+       "form_prompt": "Circle how many in all. How many counters in all? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "4",
        "accept": [
-        "4"
+        "4",
+        "four",
+        "4 counters"
        ],
        "paper_answer": "4",
        "answer_full": "4 (2 red and 2 yellow)",
@@ -3747,8 +3828,8 @@
        "accept": [
         "6"
        ],
-       "paper_answer": "6",
-       "answer_full": "6 (points to the 6 card); then counts out 8 cubes from a pile",
+       "paper_answer": "6 (points to the 6 card)",
+       "answer_full": "6 (points to the 6 card)",
        "points": 1,
        "help": "Count the dots. Point to the number.",
        "read_aloud": "Count the dots. Point to the number.",
@@ -3973,13 +4054,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Color 7. Fill the top row first.",
-       "form_prompt": "Color 7. Fill the top row first. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color 7. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "the top row",
        "answer_full": "the top row (5) and 2 in the bottom row colored",
@@ -4025,13 +4106,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -4305,16 +4386,18 @@
         "K.OA.A.1"
        ],
        "prompt": "Make the double. Count all.",
-       "form_prompt": "Make the double. Count all. Which one? Type top or bottom.",
+       "form_prompt": "Make the double. Count all. How many in all? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "8",
        "accept": [
-        "bottom"
+        "8",
+        "eight",
+        "8 counters"
        ],
-       "paper_answer": "4 more in the bottom row: double 4 is 8; then makes double 3 with cubes and says “I have made double 3.”",
-       "answer_full": "4 more in the bottom row: double 4 is 8; then makes double 3 with cubes and says “I have made double 3.”",
+       "paper_answer": "4 more in the bottom row: double 4 is 8",
+       "answer_full": "4 more in the bottom row: double 4 is 8",
        "points": 1,
        "help": "Make the double. Count all.",
        "read_aloud": "Make the double. Count all.",
@@ -4550,13 +4633,15 @@
         "K.OA.A.2"
        ],
        "prompt": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "form_prompt": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "form_prompt": "4 fish here. Draw 1 fish in the box. How many in all? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "1 fish drawn in the box: 5 in all",
+       "answer": "5",
        "accept": [
-        "1 fish drawn in the box: 5 in all"
+        "5",
+        "five",
+        "5 fish"
        ],
        "paper_answer": "1 fish drawn in the box: 5 in all",
        "answer_full": "1 fish drawn in the box: 5 in all",
@@ -4699,14 +4784,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Compare the ends. Circle the longer one.",
-       "form_prompt": "Compare the ends. Circle the longer one.",
+       "form_prompt": "Compare the ends. Which one is longer? Type pencil or ribbon.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer": "ribbon",
        "accept": [
-        "the purple ribbon. “The ribbon is longer than the pencil.”",
-        "the purple ribbon. “the ribbon is longer than the pencil.”"
+        "ribbon",
+        "the ribbon",
+        "purple ribbon",
+        "the purple ribbon"
        ],
        "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
        "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
@@ -4753,13 +4840,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Color 7. Fill the top row first.",
-       "form_prompt": "Color 7. Fill the top row first. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color 7. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "the top row",
        "answer_full": "the top row (5) and 2 in the bottom row colored",
@@ -5049,13 +5136,15 @@
         "K.OA.A.2"
        ],
        "prompt": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "form_prompt": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "form_prompt": "3 fish here. Draw 1 fish in the box. How many in all? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "1 fish drawn in the box: 4 in all",
+       "answer": "4",
        "accept": [
-        "1 fish drawn in the box: 4 in all"
+        "4",
+        "four",
+        "4 fish"
        ],
        "paper_answer": "1 fish drawn in the box: 4 in all",
        "answer_full": "1 fish drawn in the box: 4 in all",
@@ -5386,20 +5475,22 @@
         "K.OA.A.3"
        ],
        "prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
-       "form_prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
+       "form_prompt": "Look at the plate. Say: “I see (a) ___ and (b) ___. There are (c) ___.” Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "“I see 6 and 2",
+       "answer": "6; 2; 8",
        "accept": [
-        "“I see 6 and 2",
-        "“i see 6 and 2"
+        "6; 2; 8",
+        "6, 2, 8",
+        "2; 6; 8",
+        "2, 6, 8"
        ],
        "paper_answer": "“I see 6 and 2",
        "answer_full": "“I see 6 and 2. There are 8 in all.”",
        "points": 1,
-       "help": "Look at the plate. Say: “I see and. There are.”.",
-       "read_aloud": "Look at the plate. Say: “I see and. There are.”.",
+       "help": "Look at the plate. Say: “I see blank and blank. There are blank.”",
+       "read_aloud": "Look at the plate. Say: “I see blank and blank. There are blank.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6040,13 +6131,16 @@
         "K.OA.A.1"
        ],
        "prompt": "Draw the same in the bottom row. Show double 2.",
-       "form_prompt": "Draw the same in the bottom row. Show double 2. Which one? Type top or bottom.",
+       "form_prompt": "Draw the same in the bottom row. Show double 2. How many dots in all? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "4",
        "accept": [
-        "bottom"
+        "4",
+        "four",
+        "4 dots",
+        "4 counters"
        ],
        "paper_answer": "2 dots drawn in the bottom row: double 2 is 4",
        "answer_full": "2 dots drawn in the bottom row: double 2 is 4",
@@ -6392,19 +6486,22 @@
         "K.OA.A.3"
        ],
        "prompt": "1. Explain: “___ and ___. ___ in all.” 2. Count again.",
-       "form_prompt": "1. Explain: “___ and ___. ___ in all.” 2. Count again.",
+       "form_prompt": "Explain: “(a) ___ and (b) ___. (c) ___ in all.” Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "“6 here and 4 here",
+       "answer": "6; 4; 10",
        "accept": [
-        "“6 here and 4 here"
+        "6; 4; 10",
+        "6, 4, 10",
+        "4; 6; 10",
+        "4, 6, 10"
        ],
        "paper_answer": "“6 here and 4 here",
        "answer_full": "“6 here and 4 here. 10 in all.” Still 10 when moved.",
        "points": 1,
-       "help": "1. Explain: “ and. in all.” 2. Count again.",
-       "read_aloud": "1. Explain: “ and. in all.” 2. Count again.",
+       "help": "1. Explain: “blank and blank. blank in all.” 2. Count again.",
+       "read_aloud": "1. Explain: “blank and blank. blank in all.” 2. Count again.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7171,8 +7268,8 @@
        "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
        "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
        "points": 1,
-       "help": "Color 16 cubes. Say: “16 has 10 and.”.",
-       "read_aloud": "Color 16 cubes. Say: “16 has 10 and.”.",
+       "help": "Color 16 cubes. Say: “16 has 10 and blank.”",
+       "read_aloud": "Color 16 cubes. Say: “16 has 10 and blank.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7392,13 +7489,14 @@
         "K.CC.B.4"
        ],
        "prompt": "Circle the number that comes after 19.",
-       "form_prompt": "Circle the number that comes after 19. How many do you circle? Type the number.",
+       "form_prompt": "Which number comes after 19? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "20",
        "accept": [
-        "20"
+        "20",
+        "twenty"
        ],
        "paper_answer": "20",
        "answer_full": "20",
@@ -7440,13 +7538,14 @@
         "K.CC.A.1"
        ],
        "prompt": "Circle what comes after 26.",
-       "form_prompt": "Circle what comes after 26. How many do you circle? Type the number.",
+       "form_prompt": "Circle what comes after 26. Type the number that you circle.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "27",
        "accept": [
-        "27"
+        "27",
+        "twenty-seven"
        ],
        "paper_answer": "27",
        "answer_full": "27",
@@ -7489,7 +7588,7 @@
         "K.CC.A.2"
        ],
        "prompt": "Circle the number that comes before 20.",
-       "form_prompt": "Circle the number that comes before 20. How many do you circle? Type the number.",
+       "form_prompt": "Circle the number that comes before 20. Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -7594,13 +7693,19 @@
         "K.G.A.3"
        ],
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack?",
+       "form_prompt": "1. Find the sphere. 2. Does the sphere roll or stack? Type roll or stack.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the sphere: it rolls",
+       "answer": "roll",
        "accept": [
-        "the sphere: it rolls"
+        "roll",
+        "rolls",
+        "it rolls",
+        "it can roll",
+        "the sphere rolls",
+        "the sphere: it rolls",
+        "rolling"
        ],
        "paper_answer": "the sphere: it rolls",
        "answer_full": "the sphere: it rolls (a curved surface)",
@@ -7745,14 +7850,15 @@
         "K.OA.A.2"
        ],
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
-       "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "7: “First there were 4",
+       "answer": "7",
        "accept": [
-        "7: “First there were 4",
-        "7: “first there were 4"
+        "7",
+        "seven",
+        "7 in all"
        ],
        "paper_answer": "7: “First there were 4",
        "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
@@ -7893,16 +7999,18 @@
         "K.OA.A.2"
        ],
        "prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form_prompt": "First 5. Now 2. How many were taken away? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 were taken away",
+       "answer": "3",
        "accept": [
+        "3",
+        "three",
         "3 were taken away"
        ],
        "paper_answer": "3 were taken away",
-       "answer_full": "3 were taken away. Then: first 8, now 6: 2 were taken away",
+       "answer_full": "3 were taken away",
        "points": 1,
        "help": "First 5. Now 2. Circle how many were taken away.",
        "read_aloud": "First 5. Now 2. Circle how many were taken away.",
@@ -7946,13 +8054,14 @@
         "K.CC.B.4"
        ],
        "prompt": "Circle the number that comes before 20.",
-       "form_prompt": "Circle the number that comes before 20. How many do you circle? Type the number.",
+       "form_prompt": "Which number comes before 20? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "19",
        "accept": [
-        "19"
+        "19",
+        "nineteen"
        ],
        "paper_answer": "19",
        "answer_full": "19 (on the right)",
@@ -7998,19 +8107,37 @@
         "K.G.B.4"
        ],
        "prompt": "Find a shape for a tower. Explain: “I chose it because ___.”",
-       "form_prompt": "Find a shape for a tower. Explain: “I chose it because ___.”",
+       "form_prompt": "Find a shape for a tower. Which shape is good for a tower? Type its name.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the cube or the cuboid: “because it has flat faces”",
+       "answer": "cube",
        "accept": [
-        "the cube or the cuboid: “because it has flat faces”"
+        "cube",
+        "the cube",
+        "a cube",
+        "cuboid",
+        "the cuboid",
+        "a cuboid",
+        "rectangular prism",
+        "the rectangular prism",
+        "a rectangular prism",
+        "cube or cuboid",
+        "the cube or the cuboid",
+        "cube and cuboid",
+        "cuboid and cube",
+        "cuboid or cube",
+        "box",
+        "a box",
+        "the box",
+        "block",
+        "a block"
        ],
        "paper_answer": "the cube or the cuboid: “because it has flat faces”",
        "answer_full": "the cube or the cuboid: “because it has flat faces”",
        "points": 1,
-       "help": "Find a shape for a tower. Explain: “I chose it because.”.",
-       "read_aloud": "Find a shape for a tower. Explain: “I chose it because.”.",
+       "help": "Find a shape for a tower. Explain: “I chose it because blank.”",
+       "read_aloud": "Find a shape for a tower. Explain: “I chose it because blank.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -8459,14 +8586,13 @@
         "K.G.B.6"
        ],
        "prompt": "Find the square. Explain where it is.",
-       "form_prompt": "Find the square. Explain where it is.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the square. Explain where it is. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
+       "answer": "1",
        "accept": [
-        "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
-        "for example: “the square is below the triangle.” and “the square is next to the green rectangle.”"
+        "1"
        ],
        "paper_answer": "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
        "answer_full": "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
@@ -8556,16 +8682,21 @@
         "K.G.B.6"
        ],
        "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+       "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "B",
        "accept": [
-        "the 2 triangles"
+        "B",
+        "b",
+        "the 2 triangles",
+        "2 triangles",
+        "triangles",
+        "two triangles"
        ],
-       "paper_answer": "the 2 triangles",
-       "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
+       "paper_answer": "B, the 2 triangles",
+       "answer_full": "B, the 2 triangles",
        "points": 1,
        "help": "Cut the rectangle on the line. Circle the shapes you make.",
        "read_aloud": "Cut the rectangle on the line. Circle the shapes you make.",
@@ -8789,13 +8920,13 @@
         "K.G.B.6"
        ],
        "prompt": "Color the shapes to match.",
-       "form_prompt": "Color the shapes to match. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the shapes to match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "1",
        "accept": [
-        "bottom"
+        "1"
        ],
        "paper_answer": "the copy colored to match: red bottom, brown mast, yellow sail",
        "answer_full": "the copy colored to match: red bottom, brown mast, yellow sail",
@@ -8894,13 +9025,14 @@
         "K.CC.B.4"
        ],
        "prompt": "Circle the number that comes after 19.",
-       "form_prompt": "Circle the number that comes after 19. How many do you circle? Type the number.",
+       "form_prompt": "Which number comes after 19? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "20",
        "accept": [
-        "20"
+        "20",
+        "twenty"
        ],
        "paper_answer": "20",
        "answer_full": "20",
@@ -9148,8 +9280,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
-       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -9158,10 +9290,10 @@
         "2"
        ],
        "paper_answer": "2",
-       "answer_full": "2 (on the left)",
+       "answer_full": "2 (in the middle)",
        "points": 1,
-       "help": "First 3 cubes. Now 5. Circle how many were added.",
-       "read_aloud": "First 3 cubes. Now 5. Circle how many were added.",
+       "help": "Count the yellow counters. Circle how many were added.",
+       "read_aloud": "Count the yellow counters. Circle how many were added.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -9177,11 +9309,11 @@
         "url": "/lessons/pk-how-many-did-i-add/",
         "slug": "pk-how-many-did-i-add",
         "week": "W29",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -9293,20 +9425,26 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Draw the 4 counters on the 2 plates.",
-       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Share the 4 counters. Draw 2 equal groups.",
+       "form_prompt": "Share the 4 counters. Draw 2 equal groups. How many counters are on each plate? Type the number.",
        "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2",
+        "two",
+        "2 counters",
+        "2 on each plate",
+        "2 counters on each plate",
+        "2 each",
+        "2 and 2"
        ],
        "paper_answer": "2 counters on each plate",
        "answer_full": "2 counters on each plate (4 is even)",
        "points": 1,
-       "help": "Draw the 4 counters on the 2 plates.",
-       "read_aloud": "Draw the 4 counters on the 2 plates.",
+       "help": "Share the 4 counters. Draw 2 equal groups.",
+       "read_aloud": "Share the 4 counters. Draw 2 equal groups.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -9394,13 +9532,13 @@
         "K.G.B.6"
        ],
        "prompt": "Color the shapes to match.",
-       "form_prompt": "Color the shapes to match. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the shapes to match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "1",
        "accept": [
-        "bottom"
+        "1"
        ],
        "paper_answer": "the copy colored to match: red bottom, brown mast, yellow sail",
        "answer_full": "the copy colored to match: red bottom, brown mast, yellow sail",
@@ -9590,13 +9728,13 @@
         "K.G.B.5"
        ],
        "prompt": "Color the tower the same.",
-       "form_prompt": "Color the tower the same. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the tower the same. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "1",
        "accept": [
-        "bottom"
+        "1"
        ],
        "paper_answer": "green at the bottom, red in the middle, blue at the top",
        "answer_full": "green at the bottom, red in the middle, blue at the top",
@@ -9641,20 +9779,26 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Draw the 4 counters on the 2 plates.",
-       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Share the 4 counters. Draw 2 equal groups.",
+       "form_prompt": "Share the 4 counters. Draw 2 equal groups. How many counters are on each plate? Type the number.",
        "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2",
+        "two",
+        "2 counters",
+        "2 on each plate",
+        "2 counters on each plate",
+        "2 each",
+        "2 and 2"
        ],
        "paper_answer": "2 counters on each plate",
        "answer_full": "2 counters on each plate (4 is even)",
        "points": 1,
-       "help": "Draw the 4 counters on the 2 plates.",
-       "read_aloud": "Draw the 4 counters on the 2 plates.",
+       "help": "Share the 4 counters. Draw 2 equal groups.",
+       "read_aloud": "Share the 4 counters. Draw 2 equal groups.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -9694,14 +9838,13 @@
         "K.G.B.6"
        ],
        "prompt": "Find the square. Explain where it is.",
-       "form_prompt": "Find the square. Explain where it is.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the square. Explain where it is. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
+       "answer": "1",
        "accept": [
-        "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
-        "for example: “the square is below the triangle.” and “the square is next to the green rectangle.”"
+        "1"
        ],
        "paper_answer": "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
        "answer_full": "for example: “The square is below the triangle.” and “The square is next to the green rectangle.”",
@@ -9828,16 +9971,19 @@
         "K.G.A.1"
        ],
        "prompt": "Circle the seat where the camel is in front of the log.",
-       "form_prompt": "Circle the seat where the camel is in front of the log. How many do you circle? Type the number.",
+       "form_prompt": "Circle the seat where the camel is in front of the log. Which seat is it?",
        "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
+       "kind": "choice",
+       "choices": [
+        "seat 1",
+        "seat 2"
+       ],
+       "answer": "seat 2",
        "accept": [
-        "2"
+        "seat 2"
        ],
        "paper_answer": "seat 2",
-       "answer_full": "seat 2. Then: seat 1: “The camel is behind the log.” seat 2: “The camel is in front of the log.”",
+       "answer_full": "seat 2",
        "points": 1,
        "help": "Circle the seat where the camel is in front of the log.",
        "read_aloud": "Circle the seat where the camel is in front of the log.",
@@ -9924,19 +10070,19 @@
         "K.G.A.1"
        ],
        "prompt": "1. Say: “Put the sheep ___ the fence.” 2. Draw the hen on top of the hay.",
-       "form_prompt": "1. Say: “Put the sheep ___ the fence.” 2. Draw the hen on top of the hay.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "1. Say: “Put the sheep ___ the fence.” 2. Draw the hen on top of the hay. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a clear instruction with a position word",
+       "answer": "1",
        "accept": [
-        "a clear instruction with a position word"
+        "1"
        ],
        "paper_answer": "a clear instruction with a position word",
        "answer_full": "a clear instruction with a position word (e.g. “Put the sheep inside the fence.”); places the hen on top of the hay",
        "points": 1,
-       "help": "1. Say: “Put the sheep the fence.” 2. Draw the hen on top of the hay.",
-       "read_aloud": "1. Say: “Put the sheep the fence.” 2. Draw the hen on top of the hay.",
+       "help": "1. Say: “Put the sheep blank the fence.” 2. Draw the hen on top of the hay.",
+       "read_aloud": "1. Say: “Put the sheep blank the fence.” 2. Draw the hen on top of the hay.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -9975,20 +10121,26 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Draw the 4 counters on the 2 plates.",
-       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Share the 4 counters. Draw 2 equal groups.",
+       "form_prompt": "Share the 4 counters. Draw 2 equal groups. How many counters are on each plate? Type the number.",
        "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2",
+        "two",
+        "2 counters",
+        "2 on each plate",
+        "2 counters on each plate",
+        "2 each",
+        "2 and 2"
        ],
        "paper_answer": "2 counters on each plate",
        "answer_full": "2 counters on each plate (4 is even)",
        "points": 1,
-       "help": "Draw the 4 counters on the 2 plates.",
-       "read_aloud": "Draw the 4 counters on the 2 plates.",
+       "help": "Share the 4 counters. Draw 2 equal groups.",
+       "read_aloud": "Share the 4 counters. Draw 2 equal groups.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -10028,13 +10180,13 @@
         "K.G.B.6"
        ],
        "prompt": "Color the shapes to match.",
-       "form_prompt": "Color the shapes to match. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the shapes to match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "1",
        "accept": [
-        "bottom"
+        "1"
        ],
        "paper_answer": "the copy colored to match: red bottom, brown mast, yellow sail",
        "answer_full": "the copy colored to match: red bottom, brown mast, yellow sail",
@@ -10256,13 +10408,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a hen on top of the hay.",
-       "form_prompt": "Draw a hen on top of the hay. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a hen on top of the hay. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "a hen drawn on top of the hay",
        "answer_full": "a hen drawn on top of the hay",
@@ -10307,20 +10459,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the groups of 3. Circle the number.",
+       "form_prompt": "Count the groups of 3. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
-       "paper_answer": "3 loops of 2; circle 3",
-       "answer_full": "3 loops of 2; circle 3",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "1. Circle groups of 2. 2. Circle the number of groups.",
-       "read_aloud": "1. Circle groups of 2. 2. Circle the number of groups.",
+       "help": "Count the groups of 3. Circle the number.",
+       "read_aloud": "Count the groups of 3. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -10336,11 +10488,11 @@
         "url": "/lessons/pk-grouping/",
         "slug": "pk-grouping",
         "week": "W33",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "a lesson problem with new numbers",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

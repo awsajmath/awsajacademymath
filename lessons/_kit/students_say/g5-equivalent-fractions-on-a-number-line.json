@@ -1,10 +1,10 @@
 {
  "slug": "g5-equivalent-fractions-on-a-number-line",
  "scripts": {
-  "7029ae8e00": "*Divide undoes multiply*. | 9 × 7 = 63. / So 63 ÷ 9 = [7].",
+  "7029ae8e00": "*Divide undoes multiply*. | 9 × [7] = 63. / So 63 ÷ 9 = [7].",
   "50d848ee80": "1 kilogram is / *1,000 grams*. | 2 × 1,000 = [2,000]. / 2 kg is [2,000] grams.",
-  "adf9a9fe40": "The rule is / *add 3*. | 6 + 3 = [9]. / 9 + 3 = [12].",
-  "0e13a88405": "0.6 is 6 tenths. / 6 tenths is *60 hundredths*. | 60 hundredths is greater / than 58 hundredths. / 0.6 [>] 0.58.",
+  "adf9a9fe40": "The rule is / *add 3*. | 6 + 3 = [9]. / [9] + 3 = [12].",
+  "0e13a88405": "0.6 is 6 tenths. / 6 tenths is *60 hundredths*. | 60 hundredths is [greater] / than 58 hundredths. / 0.6 [>] 0.58.",
   "f1184881fd": "I count the *gaps*, / not the marks. | There are [6] equal parts.",
   "2a2d1f379f": "I multiply top and bottom / by *3*. | 3 × 3 = 9. / 1 third = [3] ninths.",
   "c8707dd641": "2 is a *common factor*. | 4 ÷ 2 = [2]. / 10 ÷ 2 = [5]. / 4 tenths = [2 fifths].",
@@ -15,7 +15,7 @@
   "d4db06c801": "Same point, / same length from 0. / *Equivalent* fractions. | [3 fourths] = [6 eighths].",
   "7028e407ef": "Same point, / same length from 0. / *Equivalent* fractions. | [2 fifths] = [4 tenths].",
   "b36a081792": "Each hop adds *3 fifths*. / 5 fifths make 1 whole. | [3 fifths], / [6 fifths] = [1 and 1 fifth], / [9 fifths] = [1 and 4 fifths].",
-  "f03a22e850": "I count the *gaps*, / not the marks. | There are [5] gaps. / The point is [3 fifths]. / Tiny is [not right].",
+  "06a608366b": "I count the *gaps*, / not the marks. | There are [5] gaps. / The point is [3 fifths]. / Amal is [not right].",
   "e767df6dc5": "Same point, / same length from 0. / *Equivalent* fractions. | [2 fourths] = [1 half].",
   "6da6306ab7": "Same point, / same length from 0. / *Equivalent* fractions. | [2 thirds] = [4 sixths].",
   "d69b3ba7f1": "12 equal parts. / I divide top and bottom / by a *common factor*, 3. | The point is [9 twelfths]. / 9 twelfths = [3 fourths].",

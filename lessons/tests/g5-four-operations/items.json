@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W07",
+   "test_week": "W05",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -60,7 +60,7 @@
     {
      "id": "G5_Division_using_factors",
      "title": "Division using factors",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6",
       "3.OA.B.5"
@@ -70,7 +70,7 @@
     {
      "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
      "title": "Divide by a 2-digit number with an area model",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -97,7 +97,7 @@
     {
      "id": "G5_Solve_problems_with_division",
      "title": "Solve problems with division",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "5.NBT.B.6",
       "4.OA.A.3"
@@ -107,7 +107,7 @@
     {
      "id": "G5_Reason_from_known_facts",
      "title": "Reason from known facts",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "5.NBT.B.5",
       "3.OA.B.5"
@@ -117,7 +117,7 @@
     {
      "id": "G5_Multiply_by_10_100_and_1000",
      "title": "Multiply by 10, 100 and 1,000",
-     "week": "W07",
+     "week": "W05",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -126,7 +126,7 @@
     {
      "id": "G5_Divide_by_10_100_and_1000",
      "title": "Divide by 10, 100 and 1,000",
-     "week": "W07",
+     "week": "W05",
      "codes": [
       "5.NBT.A.2",
       "5.NBT.B.7"
@@ -232,19 +232,19 @@
       "level": "WARN",
       "where": "G5.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Division using factors\" (G5_Division_using_factors, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Division using factors\" (G5_Division_using_factors, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W05) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-four-operations/standard-pre.pdf",
      "key": "g5-four-operations/standard-pre-key.pdf",
      "pages": 6,
@@ -259,15 +259,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -360,7 +360,7 @@
         "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
         "title": "Divide by a 2-digit number with an area model",
         "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -476,7 +476,7 @@
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -514,7 +514,7 @@
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W07",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -556,7 +556,7 @@
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W07",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -571,7 +571,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-four-operations/standard-post.pdf",
      "key": "g5-four-operations/standard-post-key.pdf",
      "pages": 2,
@@ -586,15 +586,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -687,7 +687,7 @@
         "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
         "title": "Divide by a 2-digit number with an area model",
         "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -788,11 +788,11 @@
         "c) 6,001 − 2,001",
         "d) 6,000 − 1,999"
        ],
-       "answer": "a), b) and c)",
+       "answer": "a) 6,000 − 2,000; b) 5,999 − 1,999; c) 6,001 − 2,001",
        "accept": [
-        "a), b) and c)",
-        "a",
-        ", b) and c)"
+        "a) 6,000 − 2,000",
+        "b) 5,999 − 1,999",
+        "c) 6,001 − 2,001"
        ],
        "paper_answer": "a), b) and c)",
        "answer_full": "a), b) and c). 6,000 − 1,999 = 4,001.",
@@ -808,12 +808,13 @@
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G5_NBT_2-standard-post-7",
@@ -846,7 +847,7 @@
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W07",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -888,7 +889,7 @@
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W07",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -905,7 +906,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W07",
+   "test_week": "W06",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -929,7 +930,7 @@
     {
      "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
      "title": "Divide by a 2-digit number with an area model",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -957,7 +958,7 @@
     {
      "id": "G5_Introduction_to_long_division",
      "title": "Introduction to long division",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -1121,13 +1122,13 @@
       "level": "WARN",
       "where": "G5.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Introduction to long division\" (G5_Introduction_to_long_division, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Introduction to long division\" (G5_Introduction_to_long_division, W05) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-four-operations/priority-pre.pdf",
      "key": "g5-four-operations/priority-pre-key.pdf",
      "pages": 6,
@@ -1142,15 +1143,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -1244,7 +1245,7 @@
         "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
         "title": "Divide by a 2-digit number with an area model",
         "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1450,7 +1451,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-four-operations/priority-post.pdf",
      "key": "g5-four-operations/priority-post-key.pdf",
      "pages": 3,
@@ -1465,15 +1466,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -1565,7 +1566,7 @@
         "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
         "title": "Divide by a 2-digit number with an area model",
         "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1744,11 +1745,11 @@
         "c) 6,001 − 2,001",
         "d) 6,000 − 1,999"
        ],
-       "answer": "a), b) and c)",
+       "answer": "a) 6,000 − 2,000; b) 5,999 − 1,999; c) 6,001 − 2,001",
        "accept": [
-        "a), b) and c)",
-        "a",
-        ", b) and c)"
+        "a) 6,000 − 2,000",
+        "b) 5,999 − 1,999",
+        "c) 6,001 − 2,001"
        ],
        "paper_answer": "a), b) and c)",
        "answer_full": "a), b) and c). 6,000 − 1,999 = 4,001.",
@@ -1769,7 +1770,8 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       }
      ]
     }
@@ -1778,7 +1780,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W07",
+   "test_week": "W05",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -1838,7 +1840,7 @@
     {
      "id": "G5_Solve_problems_with_division",
      "title": "Solve problems with division",
-     "week": "W06",
+     "week": "W05",
      "codes": [
       "5.NBT.B.6",
       "4.OA.A.3"
@@ -1962,7 +1964,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-four-operations/essential-pre.pdf",
      "key": "g5-four-operations/essential-pre-key.pdf",
      "pages": 6,
@@ -1977,15 +1979,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -2233,7 +2235,7 @@
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W06",
+        "week": "W05",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -2245,7 +2247,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-four-operations/essential-post.pdf",
      "key": "g5-four-operations/essential-post-key.pdf",
      "pages": 2,
@@ -2260,15 +2262,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -2514,7 +2516,7 @@
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W06",
+        "week": "W05",
         "problem": "You Do 2",
         "helper": "pw"
        },
@@ -2840,13 +2842,13 @@
     "review": false,
     "ccss_label": "3.OA.B.5",
     "prompt": "Partition 63. Then divide by 3.",
-    "form_prompt": "Partition 63. Then divide by 3.",
+    "form_prompt": "Partition 63. Then divide by 3. 63 ÷ 3 = ___",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "60 and 3",
+    "answer": "21",
     "accept": [
-     "60 and 3"
+     "21"
     ],
     "paper_answer": "60 and 3",
     "answer_full": "60 and 3. 20 + 1 = 21",
@@ -2885,10 +2887,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "2; 0. 20; 14",
+    "answer": "20; 20; 14",
     "accept": [
-     "2; 0. 20; 14",
-     "2, 0. 20, 14"
+     "20; 20; 14",
+     "20, 20, 14"
     ],
     "paper_answer": "14 oranges",
     "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
@@ -2923,13 +2925,14 @@
     "review": false,
     "ccss_label": "4.NBT.B.5",
     "prompt": "Work out 23 × 14. Use the column method.",
-    "form_prompt": "Work out 23 × 14. Use the column method.",
+    "form_prompt": "Work out 23 × 14. Use the column method. 23 × 14 = ___",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
+    "answer": "322",
     "accept": [
-     "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
+     "322",
+     "92 + 230 = 322"
     ],
     "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
     "answer_full": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",

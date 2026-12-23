@@ -83,7 +83,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-length-and-height/standard-pre.pdf",
      "key": "k-length-and-height/standard-pre-key.pdf",
      "pages": 3,
@@ -99,13 +99,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 3, bears 2, total 5",
+       "answer": "3; 2; 5",
        "accept": [
-        "balls 3, bears 2, total 5"
+        "3; 2; 5",
+        "3, 2, 5"
        ],
        "paper_answer": "balls 3, bears 2, total 5",
        "answer_full": "balls 3, bears 2, total 5",
@@ -142,13 +143,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 6, cats 2, total 8",
+       "answer": "6; 2; 8",
        "accept": [
-        "frogs 6, cats 2, total 8"
+        "6; 2; 8",
+        "6, 2, 8"
        ],
        "paper_answer": "frogs 6, cats 2, total 8",
        "answer_full": "frogs 6, cats 2, total 8",
@@ -260,7 +262,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-length-and-height/standard-post.pdf",
      "key": "k-length-and-height/standard-post-key.pdf",
      "pages": 2,
@@ -276,13 +278,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 5, bears 2, total 7",
+       "answer": "5; 2; 7",
        "accept": [
-        "balls 5, bears 2, total 7"
+        "5; 2; 7",
+        "5, 2, 7"
        ],
        "paper_answer": "balls 5, bears 2, total 7",
        "answer_full": "balls 5, bears 2, total 7",
@@ -318,13 +321,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 4, cats 2, total 6",
+       "answer": "4; 2; 6",
        "accept": [
-        "frogs 4, cats 2, total 6"
+        "4; 2; 6",
+        "4, 2, 6"
        ],
        "paper_answer": "frogs 4, cats 2, total 6",
        "answer_full": "frogs 4, cats 2, total 6",
@@ -444,12 +448,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W15",
+   "test_week": "W14",
    "lessons": [
     {
      "id": "K_Sort_count_find_total",
      "title": "Sort into categories, count each group and find the total",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "K.MD.B.3",
       "K.CC.B.5"
@@ -459,7 +463,7 @@
     {
      "id": "K_Compare_lengths_and_heights",
      "title": "Compare lengths and heights",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2",
@@ -500,7 +504,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-length-and-height/priority-pre.pdf",
      "key": "k-length-and-height/priority-pre-key.pdf",
      "pages": 3,
@@ -516,13 +520,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 3, bears 2, total 5",
+       "answer": "3; 2; 5",
        "accept": [
-        "balls 3, bears 2, total 5"
+        "3; 2; 5",
+        "3, 2, 5"
        ],
        "paper_answer": "balls 3, bears 2, total 5",
        "answer_full": "balls 3, bears 2, total 5",
@@ -538,7 +543,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -559,13 +564,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 6, cats 2, total 8",
+       "answer": "6; 2; 8",
        "accept": [
-        "frogs 6, cats 2, total 8"
+        "6; 2; 8",
+        "6, 2, 8"
        ],
        "paper_answer": "frogs 6, cats 2, total 8",
        "answer_full": "frogs 6, cats 2, total 8",
@@ -581,7 +587,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -623,7 +629,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -665,7 +671,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "lens"
        },
@@ -677,7 +683,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-length-and-height/priority-post.pdf",
      "key": "k-length-and-height/priority-post-key.pdf",
      "pages": 2,
@@ -693,13 +699,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 5, bears 2, total 7",
+       "answer": "5; 2; 7",
        "accept": [
-        "balls 5, bears 2, total 7"
+        "5; 2; 7",
+        "5, 2, 7"
        ],
        "paper_answer": "balls 5, bears 2, total 7",
        "answer_full": "balls 5, bears 2, total 7",
@@ -715,7 +722,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -735,13 +742,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 4, cats 2, total 6",
+       "answer": "4; 2; 6",
        "accept": [
-        "frogs 4, cats 2, total 6"
+        "4; 2; 6",
+        "4, 2, 6"
        ],
        "paper_answer": "frogs 4, cats 2, total 6",
        "answer_full": "frogs 4, cats 2, total 6",
@@ -757,7 +765,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -804,7 +812,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "tall"
        },
@@ -847,7 +855,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "tall"
        },
@@ -861,12 +869,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W15",
+   "test_week": "W14",
    "lessons": [
     {
      "id": "K_Sort_count_find_total",
      "title": "Sort into categories, count each group and find the total",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "K.MD.B.3",
       "K.CC.B.5"
@@ -876,7 +884,7 @@
     {
      "id": "K_Compare_lengths_and_heights",
      "title": "Compare lengths and heights",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2",
@@ -917,7 +925,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-length-and-height/essential-pre.pdf",
      "key": "k-length-and-height/essential-pre-key.pdf",
      "pages": 3,
@@ -933,13 +941,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 3, bears 2, total 5",
+       "answer": "3; 2; 5",
        "accept": [
-        "balls 3, bears 2, total 5"
+        "3; 2; 5",
+        "3, 2, 5"
        ],
        "paper_answer": "balls 3, bears 2, total 5",
        "answer_full": "balls 3, bears 2, total 5",
@@ -955,7 +964,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -976,13 +985,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 6, cats 2, total 8",
+       "answer": "6; 2; 8",
        "accept": [
-        "frogs 6, cats 2, total 8"
+        "6; 2; 8",
+        "6, 2, 8"
        ],
        "paper_answer": "frogs 6, cats 2, total 8",
        "answer_full": "frogs 6, cats 2, total 8",
@@ -998,7 +1008,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -1040,7 +1050,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -1082,7 +1092,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "lens"
        },
@@ -1094,7 +1104,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-length-and-height/essential-post.pdf",
      "key": "k-length-and-height/essential-post-key.pdf",
      "pages": 2,
@@ -1110,13 +1120,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 5, bears 2, total 7",
+       "answer": "5; 2; 7",
        "accept": [
-        "balls 5, bears 2, total 7"
+        "5; 2; 7",
+        "5, 2, 7"
        ],
        "paper_answer": "balls 5, bears 2, total 7",
        "answer_full": "balls 5, bears 2, total 7",
@@ -1132,7 +1143,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -1152,13 +1163,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 4, cats 2, total 6",
+       "answer": "4; 2; 6",
        "accept": [
-        "frogs 4, cats 2, total 6"
+        "4; 2; 6",
+        "4, 2, 6"
        ],
        "paper_answer": "frogs 4, cats 2, total 6",
        "answer_full": "frogs 4, cats 2, total 6",
@@ -1174,7 +1186,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -1221,7 +1233,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "tall"
        },
@@ -1264,7 +1276,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "tall"
        },

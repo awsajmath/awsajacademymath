@@ -1,0 +1,454 @@
+{
+ "warm-0": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Each number is 2 more.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "In 2s, each number is 2 more.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-3": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So 10, 20, 30, 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "In 10s, each number is 10 more.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "pre-1": {
+  "goal": "We find: 10, 20, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 20. Jump +10.",
+   "20 + 10 = 30.",
+   "So 10, 20, 30."
+  ],
+  "why": "30 is 10 more than 20.",
+  "say": [
+   "In 10s, each jump is 10 more.",
+   "10, 20, 30."
+  ],
+  "answer": "The next number is 30."
+ },
+ "ido-0": {
+  "goal": "We find: the fingers, counting in 5s.",
+  "steps": [
+   "Each hand has 5 fingers.",
+   "Hand 1: 5.",
+   "Each new hand is 5 more.",
+   "So 5 + 5 = 10 and 10 + 5 = 15. Write 10 and 15."
+  ],
+  "why": "Each hand is 5 more: 5, 10, 15.",
+  "say": [
+   "Each hand is 1 group of 5.",
+   "5, 10, 15."
+  ],
+  "answer": "We write 10 and 15. There are 15 fingers.",
+  "pic": {
+   "fp": "aw9fud",
+   "make": [
+    ["Put 5 cubes on 1 mat for 1 hand.", {"k": "grp", "n": 3, "each": 5, "as": "cube", "names": ["5", " ", " "], "done": 1}],
+    ["Put 5 cubes on a mat for each hand.", {"k": "grp", "n": 3, "each": 5, "as": "cube", "names": [" ", " ", " "]}],
+    ["Touch each mat. Count in 5s.", {"k": "grp", "n": 3, "each": 5, "as": "cube", "names": ["5", "?", "?"]}]
+   ],
+   "see": [
+    ["Look at 1 hand. It has 5 fingers.", {"k": "own", "crop": [0, 0, 322.9, 196], "marks": [["path", "M4,4 h95.6 v127.5 h-95.6 Z", "b"]]}],
+    ["Touch each hand. Count in 5s.", {"k": "own", "crop": [0, 0, 322.9, 196], "marks": [["t", 161.4, 163, "?", "b", 30], ["t", 271, 163, "?", "b", 30]]}],
+    ["Jump 5 for each hand.", [{"k": "own", "h": 170, "crop": [0, 0, 322.9, 196]}, {"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]], "lab": [0, 5, 20], "ask": [10, 15]}]],
+    ["So write the numbers in the 2 boxes.", {"k": "own", "crop": [0, 0, 322.9, 196]}]
+   ]
+  },
+  "box": ["10", "15"]
+ },
+ "wedo-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Each row has 5 counters.",
+   "There are 3 rows.",
+   "Count in 5s, 1 number each row: 5, 10, 15.",
+   "So there are 15 counters in all."
+  ],
+  "why": "3 rows of 5: 5, 10, 15.",
+  "say": [
+   "Each row is 5.",
+   "5, 10, 15.",
+   "There are 15 in all."
+  ],
+  "answer": "There are 15 counters in all."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 5. Jump +5 each time.",
+   "5 more than 10 is 15.",
+   "5 more than 15 is 20. It is there.",
+   "5 more than 20 is 25.",
+   "So the missing numbers are 15 and 25."
+  ],
+  "why": "Each jump is 5 more: 10, 15, 20, 25.",
+  "say": [
+   "In 5s, each number is 5 more.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The missing numbers are 15 and 25."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers, counting back in 5s.",
+  "steps": [
+   "Start at 30. Jump back 5 each time.",
+   "The first gap is 5 less than 25.",
+   "Jump back 5 more. We land on 15.",
+   "The last gap is 5 less than 15.",
+   "So 25 − 5 = 20 and 15 − 5 = 10."
+  ],
+  "why": "Each jump back is 5 less: 25, 20, 15, 10.",
+  "say": [
+   "Back in 5s: 5 less each time.",
+   "30, 25, 20, 15, 10."
+  ],
+  "answer": "The missing numbers are 20 and 10.",
+  "pic": {
+   "fp": "llzj2q",
+   "make": [
+    ["Make 6 sticks of 5 cubes. This is 30.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "cuts": [5]}],
+    ["Take 1 stick away. Say 25.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "cuts": [5], "xo": 5}],
+    ["Take 1 more stick away. Say the number.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "cuts": [5], "xo": 10}],
+    ["Take 2 more sticks away, one by one. Say each number.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "cuts": [5], "xo": 20}]
+   ],
+   "see": [
+    ["Point to 30, 25. We count back. It is 5 less.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["path", "M45.0,0 Q74.0,-36 103.0,0 M103.0,0 l-11,-4 M103.0,0 l-2,-12", "b"], ["t", 74.0, -32.4, "−5", "b", 22]]}],
+    ["Jump back 5 from 25.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["path", "M45.0,0 Q74.0,-36 103.0,0 M103.0,0 l-11,-4 M103.0,0 l-2,-12", "b"], ["t", 74.0, -32.4, "−5", "b", 22], ["path", "M115.0,0 Q144.0,-36 173.0,0 M173.0,0 l-11,-4 M173.0,0 l-2,-12", "b"], ["t", 144.0, -32.4, "−5", "b", 22], ["t", 179.0, 35.0, "?", "b", 32]]}],
+    ["Jump back 5 again. We land on 15.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["path", "M45.0,0 Q74.0,-36 103.0,0 M103.0,0 l-11,-4 M103.0,0 l-2,-12", "b"], ["t", 74.0, -32.4, "−5", "b", 22], ["path", "M115.0,0 Q144.0,-36 173.0,0 M173.0,0 l-11,-4 M173.0,0 l-2,-12", "b"], ["t", 144.0, -32.4, "−5", "b", 22], ["path", "M185.0,0 Q214.0,-36 243.0,0 M243.0,0 l-11,-4 M243.0,0 l-2,-12", "b"], ["t", 214.0, -32.4, "−5", "b", 22], ["t", 179.0, 35.0, "?", "b", 32]]}],
+    ["Jump back 5 from 15.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["path", "M45.0,0 Q74.0,-36 103.0,0 M103.0,0 l-11,-4 M103.0,0 l-2,-12", "b"], ["t", 74.0, -32.4, "−5", "b", 22], ["path", "M115.0,0 Q144.0,-36 173.0,0 M173.0,0 l-11,-4 M173.0,0 l-2,-12", "b"], ["t", 144.0, -32.4, "−5", "b", 22], ["path", "M185.0,0 Q214.0,-36 243.0,0 M243.0,0 l-11,-4 M243.0,0 l-2,-12", "b"], ["t", 214.0, -32.4, "−5", "b", 22], ["path", "M255.0,0 Q284.0,-36 313.0,0 M313.0,0 l-11,-4 M313.0,0 l-2,-12", "b"], ["t", 284.0, -32.4, "−5", "b", 22], ["t", 179.0, 35.0, "?", "b", 32], ["t", 319.0, 35.0, "?", "b", 32]]}],
+    ["So write the 2 missing numbers.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["t", 179.0, 35.0, "?", "b", 32], ["t", 319.0, 35.0, "?", "b", 32]]}]
+   ]
+  },
+  "fill": ["20", "10"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Jassim right? True or False.",
+  "steps": [
+   "Count in 5s: 5, 10, 15.",
+   "5 more than 15 is 20.",
+   "Jassim says 21, not 20.",
+   "So Jassim is not right. Circle False."
+  ],
+  "why": "After 15 comes 20. The 5s end in 5 or 0, and 21 ends in 1.",
+  "say": [
+   "The 5s end in 5 or 0.",
+   "After 15 comes 20.",
+   "Jassim is not right."
+  ],
+  "answer": "False. After 15 comes 20."
+ },
+ "youdo-0": {
+  "goal": "We find: the fingers, counting in 5s.",
+  "steps": [
+   "Each hand has 5 fingers.",
+   "Hand 1: 5.",
+   "Each new hand is 5 more.",
+   "So we count 5, 10, 15, 20. Write 10, 15 and 20."
+  ],
+  "why": "4 hands of 5: 5, 10, 15, 20.",
+  "say": [
+   "Each hand is 1 group of 5.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "We write 10, 15 and 20. There are 20 fingers.",
+  "pic": {
+   "fp": "aw9fud",
+   "make": [
+    ["Put 5 cubes on 1 mat for 1 hand.", {"k": "grp", "n": 4, "each": 5, "as": "cube", "names": ["5", " ", " ", " "], "done": 1}],
+    ["Put 5 cubes on a mat for each hand.", {"k": "grp", "n": 4, "each": 5, "as": "cube", "names": [" ", " ", " ", " "]}],
+    ["Touch each mat. Count in 5s.", {"k": "grp", "n": 4, "each": 5, "as": "cube", "names": ["5", "?", "?", "?"]}]
+   ],
+   "see": [
+    ["Look at 1 hand. It has 5 fingers.", {"k": "own", "crop": [0, 0, 387.5, 180], "marks": [["path", "M4,4 h84.4 v112.5 h-84.4 Z", "b"]]}],
+    ["Touch each hand. Count in 5s.", {"k": "own", "crop": [0, 0, 387.5, 180], "marks": [["t", 144.6, 146, "?", "b", 28], ["t", 242.9, 146, "?", "b", 28], ["t", 341.3, 146, "?", "b", 28]]}],
+    ["Jump 5 for each hand.", [{"k": "own", "h": 150, "crop": [0, 0, 387.5, 180]}, {"k": "line", "lo": 0, "hi": 25, "step": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]], "lab": [0, 5, 25], "ask": [10, 15, 20]}]],
+    ["So write the numbers in the 3 boxes.", {"k": "own", "crop": [0, 0, 387.5, 180]}]
+   ]
+  },
+  "box": ["10", "15", "20"]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 5. Jump +5 each time.",
+   "5, 10, 15.",
+   "5 more than 15 is 20.",
+   "5 more than 20 is 25.",
+   "So the missing numbers are 20 and 25."
+  ],
+  "why": "Each jump is 5 more: 15, 20, 25.",
+  "say": [
+   "In 5s, each number is 5 more.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The missing numbers are 20 and 25."
+ },
+ "youdo-3": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Each row has 5 counters.",
+   "There are 5 rows.",
+   "Count in 5s, 1 number each row.",
+   "5, 10, 15, 20, 25.",
+   "So there are 25 counters in all."
+  ],
+  "why": "5 rows of 5: 5, 10, 15, 20, 25.",
+  "say": [
+   "Each row is 5.",
+   "5, 10, 15, 20, 25.",
+   "There are 25 in all."
+  ],
+  "answer": "There are 25 counters in all."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 10. Jump +5 each time.",
+   "5 more than 15 is 20.",
+   "5 more than 20 is 25. It is there.",
+   "5 more than 25 is 30.",
+   "So the missing numbers are 20 and 30."
+  ],
+  "why": "Each jump is 5 more: 15, 20, 25, 30.",
+  "say": [
+   "In 5s, each number is 5 more.",
+   "10, 15, 20, 25, 30."
+  ],
+  "answer": "The missing numbers are 20 and 30."
+ },
+ "youdo-2": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Each ring has 5 apples.",
+   "There are 3 rings.",
+   "Count in 5s, 1 number each ring: 5, 10, 15.",
+   "So there are 15 apples in all."
+  ],
+  "why": "3 rings of 5: 5, 10, 15.",
+  "say": [
+   "Each ring is 1 group of 5.",
+   "5, 10, 15.",
+   "There are 15 apples."
+  ],
+  "answer": "There are 15 apples in all."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers, counting back in 5s.",
+  "steps": [
+   "Start at 50. Jump back 5 each time.",
+   "The first gap is 5 less than 45.",
+   "Then jump back 5 again.",
+   "Check: 5 less again is 30. It is on the track.",
+   "So the missing numbers are 40 and 35."
+  ],
+  "why": "Each jump back is 5 less: 45, 40, 35, 30.",
+  "say": [
+   "Back in 5s: 5 less each time.",
+   "50, 45, 40, 35, 30."
+  ],
+  "answer": "The missing numbers are 40 and 35.",
+  "pic": {
+   "fp": "llzj2q",
+   "make": [
+    ["Make 10 sticks of 5 cubes. This is 50.", {"k": "arr", "r": 5, "c": 10, "as": "cube", "cuts": [5]}],
+    ["Take 1 stick away. Say 45.", {"k": "arr", "r": 5, "c": 10, "as": "cube", "cuts": [5], "xo": 5}],
+    ["Take 1 more stick away. Say the number.", {"k": "arr", "r": 5, "c": 10, "as": "cube", "cuts": [5], "xo": 10}],
+    ["Take 1 more stick away. Say the number.", {"k": "arr", "r": 5, "c": 10, "as": "cube", "cuts": [5], "xo": 15}]
+   ],
+   "see": [
+    ["Point to 50, 45. We count back. It is 5 less.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["path", "M45.0,0 Q74.0,-36 103.0,0 M103.0,0 l-11,-4 M103.0,0 l-2,-12", "b"], ["t", 74.0, -32.4, "−5", "b", 22]]}],
+    ["Jump back 5 from 45.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["path", "M45.0,0 Q74.0,-36 103.0,0 M103.0,0 l-11,-4 M103.0,0 l-2,-12", "b"], ["t", 74.0, -32.4, "−5", "b", 22], ["path", "M115.0,0 Q144.0,-36 173.0,0 M173.0,0 l-11,-4 M173.0,0 l-2,-12", "b"], ["t", 144.0, -32.4, "−5", "b", 22], ["t", 179.0, 35.0, "?", "b", 32]]}],
+    ["Jump back 5 again.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["path", "M45.0,0 Q74.0,-36 103.0,0 M103.0,0 l-11,-4 M103.0,0 l-2,-12", "b"], ["t", 74.0, -32.4, "−5", "b", 22], ["path", "M115.0,0 Q144.0,-36 173.0,0 M173.0,0 l-11,-4 M173.0,0 l-2,-12", "b"], ["t", 144.0, -32.4, "−5", "b", 22], ["path", "M185.0,0 Q214.0,-36 243.0,0 M243.0,0 l-11,-4 M243.0,0 l-2,-12", "b"], ["t", 214.0, -32.4, "−5", "b", 22], ["t", 179.0, 35.0, "?", "b", 32], ["t", 249.0, 35.0, "?", "b", 32]]}],
+    ["Check. Jump back 5 more. We land on 30.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["path", "M45.0,0 Q74.0,-36 103.0,0 M103.0,0 l-11,-4 M103.0,0 l-2,-12", "b"], ["t", 74.0, -32.4, "−5", "b", 22], ["path", "M115.0,0 Q144.0,-36 173.0,0 M173.0,0 l-11,-4 M173.0,0 l-2,-12", "b"], ["t", 144.0, -32.4, "−5", "b", 22], ["path", "M185.0,0 Q214.0,-36 243.0,0 M243.0,0 l-11,-4 M243.0,0 l-2,-12", "b"], ["t", 214.0, -32.4, "−5", "b", 22], ["path", "M255.0,0 Q284.0,-36 313.0,0 M313.0,0 l-11,-4 M313.0,0 l-2,-12", "b"], ["t", 284.0, -32.4, "−5", "b", 22], ["t", 179.0, 35.0, "?", "b", 32], ["t", 249.0, 35.0, "?", "b", 32]]}],
+    ["So write the 2 missing numbers.", {"k": "own", "crop": [-4, -54, 366, 134], "marks": [["t", 179.0, 35.0, "?", "b", 32], ["t", 249.0, 35.0, "?", "b", 32]]}]
+   ]
+  },
+  "fill": ["40", "35"]
+ },
+ "youdo-5": {
+  "goal": "We decide: which number do we say when we count in 5s?",
+  "steps": [
+   "Count in 5s: 5, 10, 15, 20, 25, 30, 35.",
+   "We say 30.",
+   "We do not say 23 or 34.",
+   "So the answer is b) 30. Circle it."
+  ],
+  "why": "30 ends in 0. The 5s end in 5 or 0.",
+  "say": [
+   "The 5s end in 5 or 0.",
+   "30 ends in 0.",
+   "I circle b."
+  ],
+  "answer": "We say 30, so the answer is b) 30."
+ },
+ "youdo-6": {
+  "goal": "We find: the 5s on the 1 to 30 square.",
+  "steps": [
+   "Count 5 numbers. Color the last one: 5.",
+   "Count 5 more. Color the last one.",
+   "Keep going. Stop at 30.",
+   "So we color 5, 10, 15, 20, 25 and 30."
+  ],
+  "why": "Each colored number is 5 more than the one before.",
+  "say": [
+   "I color every 5th number.",
+   "5, 10, 15, 20, 25, 30."
+  ],
+  "answer": "We color 5, 10, 15, 20, 25 and 30.",
+  "pic": {
+   "fp": "193l1ld",
+   "make": [
+    ["Make a stick of 5 cubes. Lay it on 1 to 5.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"1": "r", "2": "r", "3": "r", "4": "r", "5": "r"}}]]}],
+    ["Lay a new stick on the next 5 numbers.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"1": "r", "2": "r", "3": "r", "4": "r", "5": "r", "6": "b", "7": "b", "8": "b", "9": "b", "10": "b"}}]]}],
+    ["Keep laying sticks. Look at the last number under each.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"1": "r", "2": "r", "3": "r", "4": "r", "5": "r", "6": "b", "7": "b", "8": "b", "9": "b", "10": "b", "11": "r", "12": "r", "13": "r", "14": "r", "15": "r"}}]]}]
+   ],
+   "see": [
+    ["Start at 1. Count 5 numbers. Stop.", {"k": "own", "marks": [["path", "M4,4 h230 v46 h-230 Z", "b"]]}],
+    ["Color the last one. Count 5 more. Stop.", {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"], ["path", "M234,4 h230 v46 h-230 Z", "b"]]}],
+    ["Count 5 more each time. Color the last one.", {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["fill", 189, 51, 44, 44, "o"], ["t", 211, 73, "15", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"], ["path", "M234,4 h230 v46 h-230 Z", "b"], ["path", "M4,50 h230 v46 h-230 Z", "b"]]}],
+    ["So color every 5th number. Stop at 30.", {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["fill", 189, 51, 44, 44, "o"], ["t", 211, 73, "15", "k", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"]]},
+    {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"], ["path", "M234,4 h230 v46 h-230 Z", "b"]]},
+    {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["fill", 189, 51, 44, 44, "o"], ["t", 211, 73, "15", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"], ["path", "M234,4 h230 v46 h-230 Z", "b"], ["path", "M4,50 h230 v46 h-230 Z", "b"]]},
+    {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["fill", 189, 51, 44, 44, "o"], ["t", 211, 73, "15", "k", 30], ["fill", 419, 51, 44, 44, "o"], ["t", 441, 73, "20", "k", 30], ["fill", 189, 97, 44, 44, "o"], ["t", 211, 119, "25", "k", 30], ["fill", 419, 97, 44, 44, "o"], ["t", 441, 119, "30", "k", 30]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many fingers on 5 hands?",
+  "steps": [
+   "Each hand has 5 fingers.",
+   "There are 5 hands.",
+   "Count in 5s: 5, 10, 15, 20 ...",
+   "So 5, 10, 15, 20, 25. There are 25 fingers in all."
+  ],
+  "why": "5 hands of 5: 5, 10, 15, 20, 25.",
+  "say": [
+   "Each hand is 1 group of 5.",
+   "5, 10, 15, 20, 25.",
+   "There are 25 fingers."
+  ],
+  "answer": "There are 25 fingers in all.",
+  "pic": {
+   "fp": "1orxpy",
+   "make": [
+    ["Put 5 cubes on 1 mat for 1 hand.", {"k": "grp", "n": 5, "each": 5, "as": "cube", "names": ["5", " ", " ", " ", " "], "done": 1}],
+    ["Put 5 cubes on a mat for each hand.", {"k": "grp", "n": 5, "each": 5, "as": "cube", "names": [" ", " ", " ", " ", " "]}],
+    ["Touch each mat. Count in 5s.", {"k": "grp", "n": 5, "each": 5, "as": "cube", "names": ["5", "10", "15", "20", "?"]}]
+   ],
+   "see": [
+    ["Look at 1 hand. It has 5 fingers.", {"k": "own", "crop": [0, 0, 401.5, 130], "marks": [["path", "M4,4 h67.5 v90 h-67.5 Z", "b"]]}],
+    ["Touch each hand. Count in 5s.", {"k": "own", "crop": [0, 0, 401.5, 130], "marks": [["t", 37.75, 112, "5", "b", 26], ["t", 119.25, 112, "10", "b", 26], ["t", 200.75, 112, "15", "b", 26], ["t", 282.25, 112, "20", "b", 26], ["t", 363.75, 112, "?", "b", 26]]}],
+    ["Jump 5 for each hand.", [{"k": "own", "h": 130, "crop": [0, 0, 401.5, 130]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"]], "ask": [25]}]],
+    ["So write how many fingers in all.", {"k": "own", "crop": [0, 0, 401.5, 130]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Each ring has 5 stars.",
+   "There are 4 rings.",
+   "Count in 5s, 1 number each ring: 5, 10, 15, 20.",
+   "So there are 20 stars in all."
+  ],
+  "why": "4 rings of 5: 5, 10, 15, 20.",
+  "say": [
+   "Each ring is 1 group of 5.",
+   "5, 10, 15, 20.",
+   "There are 20 stars."
+  ],
+  "answer": "There are 20 stars in all."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "pre-2": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So there are 10 dots. The frame is full."
+  ],
+  "why": "A full frame is 10.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 10 dots."
+  ],
+  "answer": "There are 10 dots. The frame is full."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is greater, 17 or 13.",
+  "steps": [
+   "Line up 17 dots and 13 dots, one under the other.",
+   "Match each dot with a partner.",
+   "4 of the 17 dots have no partner.",
+   "17 is more than 13.",
+   "So 17 is the greater number. Circle 17."
+  ],
+  "why": "The row with dots left over has more, so 17 is greater.",
+  "say": [
+   "Match each dot.",
+   "17 has dots left over.",
+   "17 is greater than 13."
+  ],
+  "answer": "17 is greater than 13. Circle 17."
+ },
+ "pre-0": {
+  "goal": "We find: how many fingers are on 1 hand.",
+  "steps": [
+   "Hold up 1 hand.",
+   "Touch each finger. Count 1, 2, 3 ...",
+   "Count the thumb too.",
+   "So 1, 2, 3, 4, 5. There are 5 fingers."
+  ],
+  "why": "1 hand always has 5 fingers.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "1 hand has 5 fingers."
+  ],
+  "answer": "1 hand has 5 fingers.",
+  "pic": {
+   "fp": "1xx2uyb",
+   "see": [
+    ["Hold up 1 hand. Look at the hand here.", {"k": "own", "crop": [-14, -22, 144, 166]}],
+    ["Touch each finger. Count.", {"k": "own", "crop": [-14, -22, 144, 166], "marks": [["t", 4, 18, "1", "b", 20], ["t", 29, 3, "2", "b", 20], ["t", 56, -6, "3", "b", 20], ["t", 86, 3, "4", "b", 20], ["t", 114, 44, "?", "b", 20]]}],
+    ["So write how many fingers.", {"k": "own", "crop": [-14, -22, 144, 166]}]
+   ]
+  }
+ }
+}

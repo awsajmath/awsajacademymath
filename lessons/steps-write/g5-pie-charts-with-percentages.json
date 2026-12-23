@@ -1,0 +1,483 @@
+{
+ "pre-1": {
+  "goal": "We find: 50% of 40.",
+  "steps": [
+   "Draw a bar for 40 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 40 ÷ 2 = 20.",
+   "So 50% of 40 = 20."
+  ],
+  "why": "2 equal parts of 20 make 40.",
+  "say": [
+   "50% is 1 part.",
+   "40 ÷ 2 = 20.",
+   "50% of 40 is 20."
+  ],
+  "answer": "50% of 40 = 20."
+ },
+ "pre-2": {
+  "goal": "We find: 25% of 80.",
+  "steps": [
+   "Draw a bar for 80 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 80 ÷ 4 = 20.",
+   "So 25% of 80 = 20."
+  ],
+  "why": "4 equal parts of 20 make 80.",
+  "say": [
+   "25% is 1 part.",
+   "80 ÷ 4 = 20.",
+   "25% of 80 is 20."
+  ],
+  "answer": "25% of 80 = 20."
+ },
+ "ido-0": {
+  "goal": "We find: how many chose strawberry, 40% of 150.",
+  "steps": [
+   "Draw a bar for 150 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 150 ÷ 10 = 15.",
+   "40% is 4 parts: 4 × 15 = 60.",
+   "So 40% of 150 = 60. 60 children chose strawberry."
+  ],
+  "why": "10% is 15, and 40% is 4 parts: 4 × 15 = 60.",
+  "say": [
+   "10%: 150 ÷ 10 = 15.",
+   "4 parts: 4 × 15 = 60.",
+   "40% of 150 is 60."
+  ],
+  "answer": "40% of 150 = 60. 60 children chose strawberry."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 6 cm.",
+   "4 sides of 6 cm: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The perimeter is 24 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 6 is 4 × 6.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 6s, 4 jumps.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "warm-2": {
+  "goal": "We find: x in x + 7 = 15.",
+  "steps": [
+   "Undo + 7: take 7 away from 15.",
+   "So x = 8."
+  ],
+  "why": "Taking away undoes adding.",
+  "say": [
+   "Take it away from the total.",
+   "Work out what is left.",
+   "x = 8."
+  ],
+  "answer": "x = 8."
+ },
+ "exit-0": {
+  "goal": "We find: how many children chose football.",
+  "steps": [
+   "The whole circle is 100%: all 200 children.",
+   "Football is 20%. Find 10% first: 200 ÷ 10 = 20.",
+   "20% is 2 times 10%. Multiply: 2 × 20.",
+   "So 2 × 20 = 40. 40 children chose football."
+  ],
+  "why": "10% of 200 is 20, and 20% is 2 times 10%.",
+  "say": [
+   "10% of 200 is 20.",
+   "20% is 2 times 10%.",
+   "2 × 20 = 40."
+  ],
+  "answer": "40 children",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children"}]}, [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children"}]}, {"k": "eq", "rows": ["10% of 200 = 200 ÷ 10 = 20"]}], [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children", "ring": [0]}]}, {"k": "eq", "rows": ["20% = 2 × 10%", "2 × 20 = ?"]}], [{"k": "pie", "pies": [{"parts": [[20, "football: 40", "b"], [80, "other activities", "m"]], "t": "200 children", "ring": [0]}]}, {"k": "gk", "p": [["eq", "2 × 20 = {b:40} children", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the total when 10% is 12.",
+  "steps": [
+   "A 10% part is 1 of 10 equal parts.",
+   "10 × 10% = 100%, the whole.",
+   "Each part is worth the same: 12.",
+   "Multiply: 10 × 12.",
+   "So 10 × 12 = 120. The total is 120."
+  ],
+  "why": "10 equal parts of 10% make 100%, the whole.",
+  "say": [
+   "10% is 12.",
+   "10 parts make the whole.",
+   "10 × 12 = 120."
+  ],
+  "answer": "Total = 120",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pie", "pies": [{"parts": [[10, "10% = 12", "b"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"]], "t": "total = ?"}]}, [{"k": "pie", "pies": [{"parts": [[10, "10%", "b"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"]], "t": "total = ?"}]}, {"k": "eq", "rows": ["10 × 10% = 100%"]}], {"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = ?"}]}, [{"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = ?"}]}, {"k": "eq", "rows": ["10 × 12 = ?"]}], [{"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = 120"}]}, {"k": "gk", "p": [["eq", "total = {b:120}", 36]]}]]
+ },
+ "ido-1": {
+  "goal": "We find: how many more chose football than dancing.",
+  "steps": [
+   "The whole circle is 100%: all 200 children.",
+   "Football is 20% and dancing is 5%. Find 10%: 200 ÷ 10 = 20.",
+   "Football: 20% is 2 times 10%. 2 × 20 = 40.",
+   "Dancing: 5% is half of 10%. 20 ÷ 2 = 10.",
+   "Football is the bigger part. Find the extra part: 40 − 10.",
+   "So 40 − 10 = 30. 30 more children chose football than dancing."
+  ],
+  "why": "We find the number of children in each part first. Then we find the extra part.",
+  "say": [
+   "10% of 200 is 20.",
+   "Football 40, dancing 10.",
+   "40 − 10 = 30."
+  ],
+  "answer": "30 more children (football 40, dancing 10).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the total when 25% is 30.",
+  "steps": [
+   "The blue part is 25%: 1 of 4 equal parts.",
+   "4 × 25% = 100%, the whole.",
+   "Each part is worth the same: 30.",
+   "Multiply: 4 × 30.",
+   "So 4 × 30 = 120. The total is 120."
+  ],
+  "why": "4 equal parts of 25% make 100%, the whole.",
+  "say": [
+   "25% is 30.",
+   "4 parts make the whole.",
+   "4 × 30 = 120."
+  ],
+  "answer": "Total = 120",
+  "keep": [{"k": "pie", "pies": [{"parts": [[1, "25%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0]}]}, [{"k": "pie", "pies": [{"parts": [[1, "25%", "b"], [1, "25%", "w"], [1, "25%", "w"], [1, "25%", "w"]]}]}, {"k": "eq", "rows": ["4 × 25% = 100%"]}], {"k": "pie", "pies": [{"parts": [[1, "30", "b"], [1, "30", "w"], [1, "30", "w"], [1, "30", "w"]]}]}, [{"k": "pie", "pies": [{"parts": [[1, "30", "b"], [1, "30", "w"], [1, "30", "w"], [1, "30", "w"]]}]}, {"k": "eq", "rows": ["4 × 30 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "30", "b"], [1, "30", "w"], [1, "30", "w"], [1, "30", "w"]]}]}, {"k": "eq", "rows": ["4 × 30 = 120"]}]],
+  "seePics": [[{"k": "pie", "pies": [{"parts": [[1, "25%", "b"], [1, "25%", "w"], [1, "25%", "w"], [1, "25%", "w"]]}]}, {"k": "eq", "rows": ["4 × 25% = 100%"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "30", "b"], [1, "30", "w"], [1, "30", "w"], [1, "30", "w"]]}]}, {"k": "eq", "rows": ["4 × 30 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "30", "b"], [1, "30", "w"], [1, "30", "w"], [1, "30", "w"]]}]}, {"k": "eq", "rows": ["4 × 30 = ?"]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: how many chose each fruit.",
+  "steps": [
+   "The whole circle is 100%: all 40 children.",
+   "Apple is 50%. Banana is 25%. Orange is 25%.",
+   "Apple: 50% is half. 40 ÷ 2 = 20.",
+   "Banana and orange: 25% is 1 fourth. 40 ÷ 4 = 10.",
+   "So 20 children chose apple, 10 chose banana and 10 chose orange."
+  ],
+  "why": "50% is half of the circle, and 25% is 1 fourth. The children are shared the same way.",
+  "say": [
+   "50% is half.",
+   "Half of 40 is 20.",
+   "25% is 1 fourth.",
+   "1 fourth of 40 is 10."
+  ],
+  "answer": "Apple 20, banana 10, orange 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "own", "h": 290, "marks": []}, {"k": "eq", "rows": ["100% = 40 children"]}], 1, -1, -1, [{"k": "own", "h": 290, "marks": []}, {"k": "eq", "rows": ["apple 20, banana 10, orange 10"], "size": 32}]]
+ },
+ "wedo-1": {
+  "goal": "We find: the total when 10% is 9.",
+  "steps": [
+   "A 10% part is 1 of 10 equal parts.",
+   "10 × 10% = 100%, the whole.",
+   "Each part is worth the same: 9.",
+   "Multiply: 10 × 9.",
+   "So 10 × 9 = 90. The total is 90."
+  ],
+  "why": "10 equal parts of 10% make 100%, the whole.",
+  "say": [
+   "10% is 9.",
+   "10 parts make the whole.",
+   "10 × 9 = 90."
+  ],
+  "answer": "Total = 90 (10 × 9)",
+  "keep": [{"k": "pie", "pies": [{"parts": [[1, "10%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0]}]}, [{"k": "pie", "pies": [{"parts": [[1, "10%", "b"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"]]}]}, {"k": "eq", "rows": ["10 × 10% = 100%"]}], {"k": "pie", "pies": [{"parts": [[1, "9", "b"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"]]}]}, [{"k": "pie", "pies": [{"parts": [[1, "9", "b"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"]]}]}, {"k": "eq", "rows": ["10 × 9 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "9", "b"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"]]}]}, {"k": "eq", "rows": ["10 × 9 = 90"]}]],
+  "seePics": [[{"k": "pie", "pies": [{"parts": [[1, "10%", "b"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"], [1, "10%", "w"]]}]}, {"k": "eq", "rows": ["10 × 10% = 100%"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "9", "b"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"]]}]}, {"k": "eq", "rows": ["10 × 9 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "9", "b"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"], [1, "9", "w"]]}]}, {"k": "eq", "rows": ["10 × 9 = ?"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose chess.",
+  "steps": [
+   "The whole circle is 100%: all 100 children.",
+   "Chess is 40%. Find 10% first: 100 ÷ 10 = 10.",
+   "40% is 4 times 10%. Multiply: 4 × 10.",
+   "So 4 × 10 = 40. 40 children chose chess."
+  ],
+  "why": "The total is 100, so 40% is 40 out of 100.",
+  "say": [
+   "10% of 100 is 10.",
+   "40% is 4 times 10%.",
+   "4 × 10 = 40."
+  ],
+  "answer": "40 children",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "own", "h": 290, "marks": []}, {"k": "eq", "rows": ["100% = 100 children"]}], -1, 3, [{"k": "own", "h": 290, "marks": []}, {"k": "eq", "rows": ["chess: 4 × 10 = 40"], "size": 32}]]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing percent C.",
+  "steps": [
+   "The whole circle is 100%.",
+   "Add the percents we know: 50 + 30 = 80.",
+   "Take that away from 100%: 100 − 80.",
+   "So 100 − 80 = 20. C = 20%."
+  ],
+  "why": "All the parts of a pie chart add to 100%.",
+  "say": [
+   "The parts make 100%.",
+   "50 + 30 = 80.",
+   "100 − 80 = 20."
+  ],
+  "answer": "C = 20%",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many children chose games.",
+  "steps": [
+   "The whole circle is 100%: all 60 children.",
+   "Games is 50%. 50% is half of the circle.",
+   "Find half of 60: 60 ÷ 2.",
+   "So 60 ÷ 2 = 30. 30 children chose games."
+  ],
+  "why": "50% is half of the circle, so it is half of the children.",
+  "say": [
+   "50% is half.",
+   "60 ÷ 2 = 30.",
+   "30 chose games."
+  ],
+  "answer": "30 children"
+ },
+ "youdo-3": {
+  "goal": "We find: how many chose football and basketball.",
+  "steps": [
+   "The whole circle is 100%: all 80 people.",
+   "Football: 25% is 1 fourth. 80 ÷ 4 = 20.",
+   "For basketball, find 10% first: 80 ÷ 10 = 8.",
+   "Basketball: 40% is 4 times 10%. 4 × 8 = 32.",
+   "The part left is tennis: 80 − 20 − 32 = 28.",
+   "So 20 people chose football and 32 chose basketball."
+  ],
+  "why": "25% is 1 fourth of the circle, and 40% is 4 times 10%. Check: 20 + 32 + 28 = 80.",
+  "say": [
+   "Football is 1 fourth: 20.",
+   "10% of 80 is 8.",
+   "Basketball is 4 × 8 = 32."
+  ],
+  "answer": "Football 20, basketball 32 (tennis is 28).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "own", "h": 290, "marks": []}, {"k": "eq", "rows": ["100% = 80 people"]}], -1, -1, -1, -1, [{"k": "own", "h": 290, "marks": []}, {"k": "eq", "rows": ["football 20, basketball 32"], "size": 32}]]
+ },
+ "youdo-4": {
+  "goal": "We find: the total when 20% is 16.",
+  "steps": [
+   "A 20% part is 1 of 5 equal parts.",
+   "5 × 20% = 100%, the whole.",
+   "Each part is worth the same: 16.",
+   "Multiply: 5 × 16.",
+   "So 5 × 16 = 80. The total is 80."
+  ],
+  "why": "5 equal parts of 20% make 100%, the whole.",
+  "say": [
+   "20% is 16.",
+   "5 parts make the whole.",
+   "5 × 16 = 80."
+  ],
+  "answer": "Total = 80 (5 × 16)",
+  "keep": [{"k": "pie", "pies": [{"parts": [[1, "20%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0]}]}, [{"k": "pie", "pies": [{"parts": [[1, "20%", "b"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"]]}]}, {"k": "eq", "rows": ["5 × 20% = 100%"]}], {"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, [{"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, {"k": "eq", "rows": ["5 × 16 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, {"k": "eq", "rows": ["5 × 16 = 80"]}]],
+  "seePics": [[{"k": "pie", "pies": [{"parts": [[1, "20%", "b"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"]]}]}, {"k": "eq", "rows": ["5 × 20% = 100%"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, {"k": "eq", "rows": ["5 × 16 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, {"k": "eq", "rows": ["5 × 16 = ?"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: the number in the 40% part.",
+  "steps": [
+   "The 5% part is worth 4.",
+   "40% is 8 times 5%.",
+   "Each of those 8 parts is worth 4.",
+   "Multiply: 8 × 4.",
+   "So 8 × 4 = 32. The number in the 40% part is 32."
+  ],
+  "why": "40% is made of 8 parts of 5%, and each 5% part is 4.",
+  "say": [
+   "5% is worth 4.",
+   "40% is 8 times 5%.",
+   "8 × 4 = 32."
+  ],
+  "answer": "40% = 32 (8 × 4)",
+  "keep": [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0], "t": "5% is worth 4"}]}, [{"k": "pie", "pies": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 5% = 40%"]}], {"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = 32"]}]],
+  "seePics": [-1, -1, [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}]]
+ },
+ "warm-3": {
+  "goal": "We decide: the type of a 120° angle.",
+  "steps": [
+   "A right angle is 90°. A straight line is 180°.",
+   "120° is more than 90° and less than 180°.",
+   "So 120° is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90° and 180°.",
+   "120 is between them.",
+   "120° is obtuse."
+  ],
+  "answer": "120° is obtuse."
+ },
+ "wedo-3": {
+  "goal": "We find: how many people chose red.",
+  "steps": [
+   "10% of 300: 300 ÷ 10 = 30.",
+   "20% is 2 parts of 10%.",
+   "So 2 × 30 = 60. Circle b) 60."
+  ],
+  "why": "20% means 20 out of every 100 people, not 20 people.",
+  "say": [
+   "10% of 300 is 30.",
+   "20% is 2 parts.",
+   "60 people chose red."
+  ],
+  "answer": "60 people chose red. The answer is b) 60.",
+  "pic": {
+   "fp": "1x83jhn",
+   "make": [
+    ["Take 30 counters. Each counter is 10 people. That is 300 people.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 30}]}],
+    ["Share them into 10 equal groups. Each group is 10% of the people: 30 people.", {"k": "grp", "n": 10, "each": 3, "c": "g", "names": "10%"}],
+    ["Red is 20%. Take 2 groups. Count the people.", {"k": "grp", "n": 10, "each": 3, "c": "g", "names": ["red", "red", "10%", "10%", "10%", "10%", "10%", "10%", "10%", "10%"], "ring": [0, 1]}]
+   ],
+   "see": [
+    ["The pie chart shows 300 people. Red is 20% of the circle.", {"k": "pie", "pies": [{"parts": [[20, "20%", "r"], [80, "", "w"]], "t": "300 people"}]}],
+    ["Draw a bar for 300. Cut it into 10 equal parts. 10% is 300 ÷ 10 = 30.", {"k": "bar", "rows": [{"n": [10, 30, "30", "o"], "top": "300 people", "under": [[0, 0, "10%"]], "shade": 0}]}],
+    ["20% is 2 parts. Color 2 parts red.", {"k": "bar", "rows": [{"n": [10, 30, "30", "r"], "top": "300 people", "under": [[0, 1, "20%"]], "shade": 2}]}],
+    ["So add the 2 red parts. Circle how many chose red.", [{"k": "bar", "rows": [{"n": [10, 30, "30", "r"], "top": "300 people", "under": [[0, 1, "red = ?"]], "shade": 2}]}, {"k": "cards", "items": ["a) 20", "b) 60", "c) 30", "d) 150"]}]]
+   ]
+  },
+  "fill": ["60"]
+ },
+ "youdo-7": {
+  "goal": "We decide: does 25% mean 25 people here?",
+  "steps": [
+   "25% is 1 of 4 equal parts of the total.",
+   "The total is 120 people, not 100 people.",
+   "Divide the total by 4.",
+   "So 120 ÷ 4 = 30. Circle False. 25% of 120 = 30 people."
+  ],
+  "why": "25% means 25 out of every 100. It is a part of the total.",
+  "say": [
+   "25% is a fourth of the total.",
+   "120 ÷ 4 = 30.",
+   "It is false."
+  ],
+  "answer": "False. 25% of 120 = 30 people, not 25.",
+  "pic": {
+   "fp": "1lnkrbf",
+   "make": [
+    ["Make 120 people with 12 counters of 10.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 12}]}],
+    ["Share them into 4 equal groups. Each group is 25%.", {"k": "grp", "n": 4, "each": 3, "c": "g", "names": "25%"}],
+    ["Each counter is 10 people. Count 1 group in tens. Is it 25 people?", {"+": 1, "ring": [0]}]
+   ],
+   "see": [
+    ["The circle is 120 people. 25% is 1 of 4 equal parts.", {"k": "pie", "pies": [{"parts": [[25, "25%", "o"], [25, "", "w"], [25, "", "w"], [25, "", "w"]], "t": "120 people"}]}],
+    ["Draw a bar for 120. Cut it into 4 equal parts. Color 1 part: 25%.", {"k": "bar", "rows": [{"n": [4, 30, "", "o"], "top": "120 people", "under": [[0, 0, "25%"]], "shade": 1}]}],
+    ["Nasser says 25 people. Draw 25 under it. Is it as long as the colored part?", {"k": "bar", "rows": [{"n": [4, 30, "", "o"], "top": "120 people", "under": [[0, 0, "25%"]], "shade": 1}, {"parts": [[25, "25", "g"]], "lab": null}]}],
+    ["So find 120 ÷ 4 for 1 part. Then circle True or False.", {"k": "bar", "rows": [{"parts": [[30, "?", "o"], [30, "", "w"], [30, "", "w"], [30, "", "w"]], "top": "120 people", "under": [[0, 0, "25%"]]}, {"parts": [[25, "25", "g"]]}]}]
+   ]
+  },
+  "fill": ["30"]
+ },
+ "pre-0": {
+  "goal": "We find: the percent for the whole circle.",
+  "steps": [
+   "Cut the circle into 2 equal halves.",
+   "Each half is 50%.",
+   "So 50% + 50% = 100%. The whole circle is 100%."
+  ],
+  "why": "Percent means “out of 100”. The whole is 100 out of 100.",
+  "say": [
+   "1 half is 50%.",
+   "2 halves make the whole.",
+   "The whole is 100%."
+  ],
+  "answer": "The whole circle is 100%.",
+  "pic": {
+   "fp": "1t7ff6g",
+   "see": [
+    ["Look at the whole circle. It shows all the data.", {"k": "own", "marks": []}],
+    ["Cut the circle into 2 equal parts. What percent is 1 half?", {"k": "own", "marks": [["line", 90, 10, 90, 170, "n"], ["t", 50, 90, "?", "r", 26]]}],
+    ["1 half is 50%. The other half is 50% too.", {"k": "own", "marks": [["line", 90, 10, 90, 170, "n"], ["t", 50, 90, "50%", "b", 26], ["t", 130, 90, "50%", "b", 26]]}],
+    ["So add the 2 halves. Write the percent for the whole circle.", [{"k": "own", "marks": [["line", 90, 10, 90, 170, "n"], ["t", 50, 90, "50%", "b", 26], ["t", 130, 90, "50%", "b", 26]], "h": 170}, {"k": "eq", "rows": ["50% + 50% = ?"]}]]
+   ]
+  },
+  "fill": ["100%"]
+ },
+ "wedo-2": {
+  "goal": "We decide: did the same number choose football?",
+  "steps": [
+   "Class A: 50% of 20 is 20 ÷ 2 = 10.",
+   "Class B: 50% of 40 is 40 ÷ 2 = 20.",
+   "Compare 10 and 20.",
+   "So 10 and 20 are not the same. Circle False."
+  ],
+  "why": "The percents are the same, but the totals are different.",
+  "say": [
+   "Half of 20 is 10.",
+   "Half of 40 is 20.",
+   "Same percent, different totals."
+  ],
+  "answer": "False. 50% of 20 is 10 and 50% of 40 is 20. The totals are different.",
+  "pic": {
+   "fp": "1rucd43",
+   "make": [
+    ["Class A: take 20 counters. 50% chose football. Turn half of them to blue. How many are blue?", {"k": "gk", "p": [["cu", [[10, "b"], [10, "y"]], {"per": 10}]]}],
+    ["10 are blue. Class B: take 40 counters. Turn half of them to blue. How many are blue?", {"k": "gk", "p": [["cu", [[20, "b"], [20, "y"]], {"per": 10}]]}],
+    ["20 are blue. Put the blue counters from both classes side by side. Is it the same number?", [{"k": "gk", "p": [["col", ["t", "Class A", "b"], ["cu", [[10, "b"]], {"per": 10}]]]}, {"k": "gk", "p": [["col", ["t", "Class B", "b"], ["cu", [[20, "b"]], {"per": 10}]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 pie charts. Football is blue. It is 50% in both classes.", {"k": "own", "marks": []}],
+    ["Class A has 20 children. 50% is half. 20 ÷ 2 = ?", [{"k": "own", "marks": [["path", "M4,2 H176 V218 H4 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Class A", "n": [2, 10, "?", "b"], "shade": 1, "top": "20 children"}]}]],
+    ["20 ÷ 2 = 10. Class B has 40 children. 40 ÷ 2 = ?", [{"k": "own", "marks": [["path", "M234,2 H406 V218 H234 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Class A", "top": "20 children", "n": [2, 10, "10", "b"], "shade": 1}, {"lab": "Class B", "top": "40 children", "n": [2, 20, "?", "b"], "shade": 1}]}]],
+    ["40 ÷ 2 = 20. The blue parts are both 50%. Are they the same length?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Class A", "top": "20 children", "n": [2, 10, "10", "b"], "shade": 1}, {"lab": "Class B", "top": "40 children", "n": [2, 20, "20", "b"], "shade": 1}]}]],
+    ["So compare the 2 blue parts. Circle True or False. Say why.", [{"k": "bar", "rows": [{"lab": "Class A", "top": "20 children", "n": [2, 10, "10", "b"], "shade": 1}, {"lab": "Class B", "top": "40 children", "n": [2, 20, "20", "b"], "shade": 1}]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the snacks with more than 50 children.",
+  "steps": [
+   "10% of 200: 200 ÷ 10 = 20.",
+   "A is 30%: 3 × 20 = 60. More than 50.",
+   "B is 20%: 2 × 20 = 40. Not more than 50.",
+   "C is 35%: 60 + 10 = 70. More than 50.",
+   "D is 15%: 20 + 10 = 30. Not more than 50.",
+   "So circle A and C."
+  ],
+  "why": "10% is 20 children and 5% is 10 children. We can build all the other percents from these.",
+  "say": [
+   "10% is 20 children.",
+   "5% is 10 children.",
+   "Find each snack, then compare with 50."
+  ],
+  "answer": "A (60) and C (70).",
+  "pic": {
+   "fp": "1o9vp9t",
+   "make": [
+    ["Share 200 counters into 10 equal cups. Each cup is 10%. How many counters are in 1 cup?", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "?", "names": "10%"}],
+    ["1 cup has 20 counters. Snack A is 30%. Lift 3 cups. How many children is that?", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "20", "names": "10%", "ring": [0, 1, 2]}],
+    ["A is 60 children. Snack B is 20%. Lift 2 cups. How many children is that?", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "20", "names": "10%", "ring": [0, 1]}],
+    ["B is 40 children. C is 3 cups and a half cup. D is 1 cup and a half cup. Count each.", [{"k": "cards", "items": [["C: 35%", "20 + 20 + 20 + 10"], ["D: 15%", "20 + 10"]]}, {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "20", "names": "10%"}]]
+   ],
+   "see": [
+    ["Look at the pie chart. The key shows the 4 snacks: A, B, C and D.", {"k": "own", "marks": []}],
+    ["All 200 children are 100%. First find 10%. 200 ÷ 10 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"n": [10, 20, "?"], "top": "200 children", "shade": 1, "under": [[0, 0, "10%"]]}]}]],
+    ["200 ÷ 10 = 20. A is 30%: 3 × 20 = ? B is 20%: 2 × 20 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "?", "?", "", ""]], "hc": [1, 2]}]],
+    ["3 × 20 = 60 and 2 × 20 = 40. D is 15%. That is 10% + 5%: 20 + 10 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "60", "40", "", "?"]], "hc": [4]}]],
+    ["20 + 10 = 30. C is 35%. That is 30% + 5%: 60 + 10 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "60", "40", "?", "30"]], "hc": [3]}]],
+    ["So find C. Then check each number: is it more than 50? Circle those snacks.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "60", "40", "?", "30"]], "hc": []}]]
+   ]
+  },
+  "fill": ["70"]
+ }
+}

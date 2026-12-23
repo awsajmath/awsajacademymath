@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G5.NBT",
  "name": "Number and Operations in Base Ten",
  "grade": "G5",
@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -76,7 +76,7 @@
     {
      "id": "G5_Powers_of_10",
      "title": "Powers of 10",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -104,7 +104,7 @@
     {
      "id": "G4_Multiply_up_to_4digit_by_1digit",
      "title": "Multiply up to a 4-digit number by a 1-digit number",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "5.NBT.B.5"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
      "title": "Multiply a 3-digit number by a 2-digit number",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "5.NBT.B.5"
      ],
@@ -170,23 +170,9 @@
      ]
     },
     {
-     "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-     "title": "Divide by a 2-digit number with an area model",
-     "week": "W03",
-     "codes": [
-      "5.NBT.B.6"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G5_Division_using_factors",
      "title": "Division using factors",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6",
       "3.OA.B.5"
@@ -195,6 +181,20 @@
      "pacings": [
       "S",
       "P"
+     ]
+    },
+    {
+     "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
+     "title": "Divide by a 2-digit number with an area model",
+     "week": "W04",
+     "codes": [
+      "5.NBT.B.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
      ]
     },
     {
@@ -228,7 +228,7 @@
     {
      "id": "G5_Solve_problems_with_division",
      "title": "Solve problems with division",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "5.NBT.B.6",
       "4.OA.A.3"
@@ -243,7 +243,7 @@
     {
      "id": "G5_Reason_from_known_facts",
      "title": "Reason from known facts",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "5.NBT.B.5",
       "3.OA.B.5"
@@ -255,9 +255,34 @@
      ]
     },
     {
+     "id": "G5_Multiply_by_10_100_and_1000",
+     "title": "Multiply by 10, 100 and 1,000",
+     "week": "W05",
+     "codes": [
+      "5.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G5_Divide_by_10_100_and_1000",
+     "title": "Divide by 10, 100 and 1,000",
+     "week": "W05",
+     "codes": [
+      "5.NBT.A.2",
+      "5.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
      "id": "G5_Place_value_within_1",
      "title": "Place value within 1",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "5.NBT.A.1",
       "5.NBT.A.3"
@@ -272,7 +297,7 @@
     {
      "id": "G5_Place_value_integers_and_decimals",
      "title": "Place value - integers and decimals",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "5.NBT.A.1",
       "5.NBT.A.3"
@@ -287,7 +312,7 @@
     {
      "id": "G5_Compare_digit_values",
      "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "5.NBT.A.1"
      ],
@@ -301,7 +326,7 @@
     {
      "id": "G5_Read_write_decimals_thousandths",
      "title": "Read and write decimals to thousandths in word form and expanded form",
-     "week": "W05",
+     "week": "W07",
      "codes": [
       "5.NBT.A.3.A"
      ],
@@ -315,7 +340,7 @@
     {
      "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
      "title": "Order and compare any decimals with up to 3 decimal places",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "4.NF.C.7",
       "5.NBT.A.3"
@@ -330,7 +355,7 @@
     {
      "id": "G5_Round_decimals",
      "title": "Round decimals",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "5.NBT.A.4"
      ],
@@ -344,7 +369,7 @@
     {
      "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
      "title": "Add decimals with the same number of decimal places",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -358,7 +383,7 @@
     {
      "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
      "title": "Subtract decimals with the same number of decimal places",
-     "week": "W06",
+     "week": "W08",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -372,7 +397,7 @@
     {
      "id": "G5_Add_and_subtract_decimals",
      "title": "Add and subtract decimals",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -383,34 +408,9 @@
      ]
     },
     {
-     "id": "G5_Multiply_by_10_100_and_1000",
-     "title": "Multiply by 10, 100 and 1,000",
-     "week": "W07",
-     "codes": [
-      "5.NBT.A.2"
-     ],
-     "tested": false,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
-     "id": "G5_Divide_by_10_100_and_1000",
-     "title": "Divide by 10, 100 and 1,000",
-     "week": "W07",
-     "codes": [
-      "5.NBT.A.2",
-      "5.NBT.B.7"
-     ],
-     "tested": false,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
      "id": "G5_Powers_of_10_with_exponents",
      "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -424,7 +424,7 @@
     {
      "id": "G5_Multiply_decimals_by_integers",
      "title": "Multiply decimals by integers",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -450,7 +450,7 @@
     {
      "id": "G5_Divide_decimals_by_integers",
      "title": "Divide decimals by integers",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -462,7 +462,7 @@
     {
      "id": "G5_Divide_by_a_decimal",
      "title": "Divide by a decimal",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -476,7 +476,7 @@
     {
      "id": "G5_Multiply_and_divide_decimals_in_context",
      "title": "Multiply and divide decimals in context",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -494,7 +494,6 @@
      ],
      "tested": false,
      "pacings": [
-      "S",
       "E"
      ]
     }
@@ -681,13 +680,13 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Multiply up to a 4-digit number by a 1-digit number\" (G4_Multiply_up_to_4digit_by_1digit, W02) has no item: the exam samples the lessons"
+      "msg": "\"Multiply up to a 4-digit number by a 1-digit number\" (G4_Multiply_up_to_4digit_by_1digit, W03) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Multiply a 3-digit number by a 2-digit number\" (G4_Multiply_a_3_digit_number_by_a_2_digit_number, W02) has no item: the exam samples the lessons"
+      "msg": "\"Multiply a 3-digit number by a 2-digit number\" (G4_Multiply_a_3_digit_number_by_a_2_digit_number, W03) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -699,13 +698,13 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Divide by a 2-digit number with an area model\" (G5_Divide_by_a_2digit_number_with_an_area_model, W03) has no item: the exam samples the lessons"
+      "msg": "\"Division using factors\" (G5_Division_using_factors, W04) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Division using factors\" (G5_Division_using_factors, W03) has no item: the exam samples the lessons"
+      "msg": "\"Divide by a 2-digit number with an area model\" (G5_Divide_by_a_2digit_number_with_an_area_model, W04) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -717,37 +716,37 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Place value - integers and decimals\" (G5_Place_value_integers_and_decimals, W05) has no item: the exam samples the lessons"
+      "msg": "\"Multiply by 10, 100 and 1,000\" (G5_Multiply_by_10_100_and_1000, W05) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W05) has no item: the exam samples the lessons"
+      "msg": "\"Divide by 10, 100 and 1,000\" (G5_Divide_by_10_100_and_1000, W05) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W07) has no item: the exam samples the lessons"
+      "msg": "\"Place value - integers and decimals\" (G5_Place_value_integers_and_decimals, W06) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Multiply by 10, 100 and 1,000\" (G5_Multiply_by_10_100_and_1000, W07) has no item: the exam samples the lessons"
+      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W07) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Divide by 10, 100 and 1,000\" (G5_Divide_by_10_100_and_1000, W07) has no item: the exam samples the lessons"
+      "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W08) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Multiply decimals by integers\" (G5_Multiply_decimals_by_integers, W07) has no item: the exam samples the lessons"
+      "msg": "\"Multiply decimals by integers\" (G5_Multiply_decimals_by_integers, W08) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -759,19 +758,19 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W08) has no item: the exam samples the lessons"
+      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W09) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W08) has no item: the exam samples the lessons"
+      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W09) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Multiply and divide decimals in context\" (G5_Multiply_and_divide_decimals_in_context, W08) has no item: the exam samples the lessons"
+      "msg": "\"Multiply and divide decimals in context\" (G5_Multiply_and_divide_decimals_in_context, W09) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -783,7 +782,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g5-nbt/domain-pre.pdf",
      "key": "domain-g5-nbt/domain-pre-key.pdf",
      "pages": 4,
@@ -821,7 +820,7 @@
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
         "url": "/lessons/g5-powers-of-10/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "shift",
         "slug": "g5-powers-of-10"
@@ -839,7 +838,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -852,15 +851,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -891,7 +890,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -943,7 +942,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -993,7 +992,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1015,11 +1014,11 @@
         "c) 4,800 ÷ 60 = 8",
         "d) 90 ÷ 5 = 18"
        ],
-       "answer": "a), b) and d)",
+       "answer": "a) 500 ÷ 200 = 2.5; b) 1,200 ÷ 300 = 4; d) 90 ÷ 5 = 18",
        "accept": [
-        "a), b) and d)",
-        "a",
-        ", b) and d)"
+        "a) 500 ÷ 200 = 2.5",
+        "b) 1,200 ÷ 300 = 4",
+        "d) 90 ÷ 5 = 18"
        ],
        "paper_answer": "a), b) and d)",
        "answer_full": "a), b) and d). 4,800 ÷ 60 = 80.",
@@ -1035,7 +1034,7 @@
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 5",
         "helper": "",
         "slug": "g5-solve-problems-with-division"
@@ -1050,9 +1049,10 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
-       ]
+       ],
+       "multi": true
       },
       {
        "id": "DOMAIN_G5_NBT-domain-pre-6",
@@ -1087,7 +1087,7 @@
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "",
         "slug": "g5-reason-from-known-facts"
@@ -1101,7 +1101,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1137,7 +1137,7 @@
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 6",
         "helper": "",
         "slug": "g5-place-value-within-1"
@@ -1155,7 +1155,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1190,7 +1190,7 @@
         "id": "G5_Compare_digit_values",
         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
         "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 2",
         "helper": "pv",
         "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
@@ -1205,7 +1205,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1222,10 +1222,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.205; 0.35; 0.536; 0",
+       "answer": "0.205; 0.35; 0.536; 0.554",
        "accept": [
-        "0.205; 0.35; 0.536; 0",
-        "0.205, 0.35, 0.536, 0"
+        "0.205; 0.35; 0.536; 0.554",
+        "0.205, 0.35, 0.536, 0.554",
+        "0.205 < 0.35 < 0.536 < 0.554"
        ],
        "paper_answer": "0.205, 0.35, 0.536, 0.554",
        "answer_full": "0.205, 0.35, 0.536, 0.554",
@@ -1241,7 +1242,7 @@
         "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
         "title": "Order and compare any decimals with up to 3 decimal places",
         "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
@@ -1261,7 +1262,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1296,7 +1297,7 @@
         "id": "G5_Round_decimals",
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "line",
         "slug": "g5-round-decimals"
@@ -1311,7 +1312,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1346,7 +1347,7 @@
         "id": "G5_Round_decimals",
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "line",
         "slug": "g5-round-decimals"
@@ -1361,7 +1362,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1396,7 +1397,7 @@
         "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
         "title": "Add decimals with the same number of decimal places",
         "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "col",
         "slug": "g4-add-decimals-with-the-same-number-of-decimal-places"
@@ -1415,7 +1416,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1450,7 +1451,7 @@
         "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
         "title": "Subtract decimals with the same number of decimal places",
         "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
-        "week": "W06",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "colsub",
         "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places"
@@ -1469,7 +1470,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1504,7 +1505,7 @@
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
         "url": "/lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "pv_shift",
         "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
@@ -1519,15 +1520,15 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       }
      ],
-     "week": "W01"
+     "week": "W10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g5-nbt/domain-post.pdf",
      "key": "domain-g5-nbt/domain-post-key.pdf",
      "pages": 4,
@@ -1565,7 +1566,7 @@
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
         "url": "/lessons/g5-powers-of-10/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "shift",
         "slug": "g5-powers-of-10"
@@ -1583,7 +1584,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1596,15 +1597,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -1635,7 +1636,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1685,7 +1686,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1735,7 +1736,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1748,12 +1749,13 @@
        "review": false,
        "ccss_label": "5.NBT.B.6",
        "prompt": "A coach seats 24 people. 768 people travel. How many coaches are needed?",
-       "form_prompt": "A coach seats 24 people. 768 people travel. How many coaches are needed? 768 ÷ 24 = (a) ___ (b) ___ coaches are needed. Type the answers in order, with a ; between them.",
+       "form_prompt": "A coach seats 24 people. 768 people travel. How many coaches are needed? 768 ÷ 24 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "32 coaches",
+       "answer": "32",
        "accept": [
+        "32",
         "32 coaches"
        ],
        "paper_answer": "32 coaches",
@@ -1770,7 +1772,7 @@
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W04",
+        "week": "W05",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g5-solve-problems-with-division"
@@ -1785,7 +1787,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1807,11 +1809,11 @@
         "c) 6,001 − 2,001",
         "d) 6,000 − 1,999"
        ],
-       "answer": "a), b) and c)",
+       "answer": "a) 6,000 − 2,000; b) 5,999 − 1,999; c) 6,001 − 2,001",
        "accept": [
-        "a), b) and c)",
-        "a",
-        ", b) and c)"
+        "a) 6,000 − 2,000",
+        "b) 5,999 − 1,999",
+        "c) 6,001 − 2,001"
        ],
        "paper_answer": "a), b) and c)",
        "answer_full": "a), b) and c). 6,000 − 1,999 = 4,001.",
@@ -1827,7 +1829,7 @@
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 6",
         "helper": "",
         "slug": "g5-reason-from-known-facts"
@@ -1841,9 +1843,10 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
-       ]
+       ],
+       "multi": true
       },
       {
        "id": "DOMAIN_G5_NBT-domain-post-7",
@@ -1877,7 +1880,7 @@
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 6",
         "helper": "",
         "slug": "g5-place-value-within-1"
@@ -1895,7 +1898,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1931,7 +1934,7 @@
         "id": "G5_Compare_digit_values",
         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
         "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 1",
         "helper": "WR",
         "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
@@ -1946,7 +1949,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -1963,10 +1966,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.375; 0.55; 0.646; 0",
+       "answer": "0.375; 0.55; 0.646; 0.954",
        "accept": [
-        "0.375; 0.55; 0.646; 0",
-        "0.375, 0.55, 0.646, 0"
+        "0.375; 0.55; 0.646; 0.954",
+        "0.375, 0.55, 0.646, 0.954",
+        "0.375 < 0.55 < 0.646 < 0.954"
        ],
        "paper_answer": "0.375, 0.55, 0.646, 0.954",
        "answer_full": "0.375, 0.55, 0.646, 0.954",
@@ -1982,7 +1986,7 @@
         "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
         "title": "Order and compare any decimals with up to 3 decimal places",
         "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
@@ -2002,7 +2006,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -2038,7 +2042,7 @@
         "id": "G5_Round_decimals",
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g5-round-decimals"
@@ -2053,7 +2057,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -2088,7 +2092,7 @@
         "id": "G5_Round_decimals",
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g5-round-decimals"
@@ -2103,7 +2107,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -2138,7 +2142,7 @@
         "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
         "title": "Add decimals with the same number of decimal places",
         "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "col",
         "slug": "g4-add-decimals-with-the-same-number-of-decimal-places"
@@ -2157,7 +2161,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -2192,7 +2196,7 @@
         "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
         "title": "Subtract decimals with the same number of decimal places",
         "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
-        "week": "W06",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "colsub",
         "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places"
@@ -2211,7 +2215,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       },
@@ -2246,7 +2250,7 @@
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
         "url": "/lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 3",
         "helper": "pv_shift",
         "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
@@ -2261,12 +2265,12 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W09"
+         "weeks": "W01-W10"
         }
        ]
       }
      ],
-     "week": "W09"
+     "week": "W10"
     }
    }
   }
@@ -2277,11 +2281,11 @@
  "blocks": [
   {
    "id": "1",
-   "weeks": "W01-W09"
+   "weeks": "W01-W10"
   }
  ],
  "pre_week": "W01",
- "post_week": "W09",
+ "post_week": "W10",
  "standards_taught": [
   "5.NBT.A.1",
   "5.NBT.A.2",

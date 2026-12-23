@@ -33,10 +33,8 @@
      "html": "quiz-path-counting-place-value-g3/w01.html",
      "key_html": "quiz-path-counting-place-value-g3/w01-key.html",
      "pages": 2,
-     "minutes": 12,
-     "merged_weeks": [
-      2
-     ],
+     "minutes": 9,
+     "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
@@ -51,26 +49,15 @@
        "title": "Partition numbers to 1,000"
       },
       {
-       "slug": "g3-round-to-the-nearest-10",
-       "id": "G3_Round_to_the_nearest_10",
-       "title": "Round to the nearest 10"
-      },
-      {
-       "slug": "g3-round-to-the-nearest-100",
-       "id": "G3_Round_to_the_nearest_100",
-       "title": "Round to the nearest 100"
+       "slug": "g3-number-line-to-1000",
+       "id": "G3_Number_line_to_1000",
+       "title": "Number line to 1,000"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g3 W01",
-        "rule": "count",
-        "msg": "8 questions (pathway: 6)"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-counting-place-value-g3 W01 1",
@@ -97,19 +84,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g3 W01 7",
+        "where": "quiz-path-counting-place-value-g3 W01 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g3 W01 8",
+        "where": "quiz-path-counting-place-value-g3 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -219,20 +206,23 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Partition 486.",
-       "form_prompt": "Partition 486.",
+       "prompt": "Partition 364.",
+       "form_prompt": "Partition 364. 364 = 300 + (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "486 = 400 + 80 + 6",
+       "answer": "60; 4",
        "accept": [
-        "486 = 400 + 80 + 6"
+        "60; 4",
+        "4; 60",
+        "60, 4",
+        "4, 60"
        ],
-       "paper_answer": "486 = 400 + 80 + 6",
-       "answer_full": "486 = 400 + 80 + 6",
+       "paper_answer": "364 = 300 + 60 + 4",
+       "answer_full": "364 = 300 + 60 + 4",
        "points": 1,
-       "help": "Partition 486.",
-       "read_aloud": "Partition 486.",
+       "help": "Partition 364.",
+       "read_aloud": "Partition 364.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -248,8 +238,8 @@
         "url": "/lessons/g3-partition-numbers-to-1000/",
         "slug": "g3-partition-numbers-to-1000",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "base10_hto"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -268,20 +258,31 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
+       "prompt": "Write the number shown. Partition it.",
+       "form_prompt": "Write the number shown. Partition it. (a) ___ = (b) ___ + (c) ___ + (d) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "50",
+       "answer": "216; 200; 10; 6",
        "accept": [
-        "50"
+        "216; 200; 10; 6",
+        "216; 200; 6; 10",
+        "216; 10; 200; 6",
+        "216; 10; 6; 200",
+        "216; 6; 200; 10",
+        "216; 6; 10; 200",
+        "216, 200, 10, 6",
+        "216, 200, 6, 10",
+        "216, 10, 200, 6",
+        "216, 10, 6, 200",
+        "216, 6, 200, 10",
+        "216, 6, 10, 200"
        ],
-       "paper_answer": "50",
-       "answer_full": "50 · 5",
+       "paper_answer": "216 = 200 + 10 + 6",
+       "answer_full": "216 = 200 + 10 + 6",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "Write the number shown. Partition it.",
+       "read_aloud": "Write the number shown. Partition it.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -297,8 +298,8 @@
         "url": "/lessons/g3-partition-numbers-to-1000/",
         "slug": "g3-partition-numbers-to-1000",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "pv_counters"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -311,6 +312,173 @@
       {
        "id": "quiz-path-counting-place-value-g3-w01-5",
        "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Khadija says each interval is 10. Is Khadija correct?",
+       "form_prompt": "The number line goes from 0 to 200 in 10 equal intervals. Khadija says each interval is 10. Is Khadija correct? Type Yes or No: (a) ___ 200 ÷ 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "No; 20",
+       "accept": [
+        "No; 20",
+        "No;20",
+        "No, 20",
+        "no; 20",
+        "no;20",
+        "no, 20"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 200 ÷ 10 = 20, so each interval is 20.",
+       "points": 1,
+       "help": "Khadija says each interval is 10. Is Khadija correct? What is 200 divided by 10?",
+       "read_aloud": "Khadija says each interval is 10. Is Khadija correct? What is 200 divided by 10?",
+       "model_boxes": false,
+       "answer_line": "Yes No 200 ÷ 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g3/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "slug": "g3-number-line-to-1000",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g3-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the numbers the arrows point to.",
+       "form_prompt": "Write the numbers the 3 arrows point to, from left to right. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "420; 450; 480",
+       "accept": [
+        "420; 450; 480",
+        "420;450;480",
+        "420, 450, 480"
+       ],
+       "paper_answer": "420",
+       "answer_full": "420 · 450 · 480 (100 ÷ 10 = 10 each)",
+       "points": 1,
+       "help": "Write the numbers the arrows point to.",
+       "read_aloud": "Write the numbers the arrows point to.",
+       "model_boxes": true,
+       "answer_line": "___ ÷ ___ = ___ each",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g3/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "slug": "g3-number-line-to-1000",
+        "week": "Week 1",
+        "problem": "You Do 7",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g3/w02.pdf",
+     "key": "quiz-path-counting-place-value-g3/w02-key.pdf",
+     "html": "quiz-path-counting-place-value-g3/w02.html",
+     "key_html": "quiz-path-counting-place-value-g3/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-round-to-the-nearest-10",
+       "id": "G3_Round_to_the_nearest_10",
+       "title": "Round to the nearest 10"
+      },
+      {
+       "slug": "g3-round-to-the-nearest-100",
+       "id": "G3_Round_to_the_nearest_100",
+       "title": "Round to the nearest 100"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g3 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g3 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g3 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g3 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 5
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g3-w02-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -328,9 +496,11 @@
         "385",
         "395"
        ],
-       "answer": "389, 391, 385",
+       "answer": "389; 391; 385",
        "accept": [
-        "389, 391, 385"
+        "389",
+        "391",
+        "385"
        ],
        "paper_answer": "389, 391, 385",
        "answer_full": "389, 391, 385",
@@ -348,7 +518,7 @@
         "title": "Round to the nearest 10",
         "url": "/lessons/g3-round-to-the-nearest-10/",
         "slug": "g3-round-to-the-nearest-10",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -366,11 +536,12 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
-       "id": "quiz-path-counting-place-value-g3-w01-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-g3-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -388,9 +559,11 @@
         "475",
         "485"
        ],
-       "answer": "479, 481, 475",
+       "answer": "479; 481; 475",
        "accept": [
-        "479, 481, 475"
+        "479",
+        "481",
+        "475"
        ],
        "paper_answer": "479, 481, 475",
        "answer_full": "479, 481, 475",
@@ -408,7 +581,7 @@
         "title": "Round to the nearest 10",
         "url": "/lessons/g3-round-to-the-nearest-10/",
         "slug": "g3-round-to-the-nearest-10",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -426,11 +599,60 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
+       },
+       "multi": true
+      },
+      {
+       "id": "quiz-path-counting-place-value-g3-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 45 to the nearest 10.",
+       "form_prompt": "Round 45 to the nearest 10. 45 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "accept": [
+        "50"
+       ],
+       "paper_answer": "50",
+       "answer_full": "50 (a 5 goes to the next ten)",
+       "points": 1,
+       "help": "Round 45 to the nearest 10.",
+       "read_aloud": "Round 45 to the nearest 10.",
+       "model_boxes": false,
+       "answer_line": "45 rounds to ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g3/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "slug": "g3-round-to-the-nearest-10",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "rline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g3-w01-7",
-       "n": 7,
+       "id": "quiz-path-counting-place-value-g3-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -462,7 +684,7 @@
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
         "slug": "g3-round-to-the-nearest-100",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -475,8 +697,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g3-w01-8",
-       "n": 8,
+       "id": "quiz-path-counting-place-value-g3-w02-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -508,8 +730,54 @@
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
         "slug": "g3-round-to-the-nearest-100",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g3-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "A number has 6 tens and 3 ones. Write it. Round it to the nearest 100.",
+       "form_prompt": "A number has 6 tens and 3 ones. Write it. Round it to the nearest 100. The number is (a) ___ It rounds to (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "63; 100",
+       "accept": [
+        "63; 100",
+        "63, 100"
+       ],
+       "paper_answer": "63",
+       "answer_full": "63. 63 rounds to 100.",
+       "points": 1,
+       "help": "A number has 6 tens and 3 ones. Write it. Round it to the nearest 100. What is the number?",
+       "read_aloud": "A number has 6 tens and 3 ones. Write it. Round it to the nearest 100. What is the number?",
+       "model_boxes": false,
+       "answer_line": "The number is ___ It rounds to ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "slug": "g3-round-to-the-nearest-100",
+        "week": "Week 2",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -529,12 +797,7 @@
  "strand_name": "Counting and Place Value",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "g3-number-line-to-1000"
+  "g3-round-to-the-nearest-10-100-or-1000"
  ],
- "left_out": [
-  {
-   "lesson": "g3-round-to-the-nearest-10-100-or-1000",
-   "why": "no problem that makes a quiz item"
-  }
- ]
+ "left_out": []
 }

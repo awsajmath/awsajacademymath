@@ -6,9 +6,15 @@ cross, take x from the vertical line and y from the horizontal line. A missing c
 corner and y from another. Side lengths: count the difference along a line. Reason, do not only count. Test formats:
 circle all that apply, True / False, "Explain why", a multi-step problem with its own working grid. Pictures are our
 own (a grid from −5 to 5). Year build yb60."""
+import re
 from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices, TF, wq, Wm, calc, mc, qgrid, BLU, RED, GRN)
 
 XY = fr("({B}, {B})")
+def low(s):
+    """the letters of points at y = −1 go under the cross, clear of the numbers of the x axis."""
+    return re.sub(r'(<text x="[\d.]+" y=")([\d.]+)("[^>]*>[AB]</text>)', lambda m: f"{m[1]}{float(m[2]) + 52:g}{m[3]}", s)
+
+
 G = lambda **k: qgrid(5, cell=48, fs=30, write=True, **k)   # write=True: sized like a work grid (as a picture it printed about 25 mm)
 GT = {"k": "grid", "cols": 10, "rows": 10}
 
@@ -59,12 +65,12 @@ L = dict(
     wedo=[
         dict(prompt="E and F are on a vertical line. G is on the line too. Its y-coordinate is 1. Find G.",
              svg=G(lines=[((2, -5), (2, 5), RED)], pts={"E": (2, 4), "F": (2, -3)}), work=XY, a="(2, 1)"),
-        dict(prompt="ABCD is a rectangle. B is (4, 3). D is (−2, −4). Find A and C.", svg=G(pts={"B": (4, 3), "D": (-2, -4)}),
+        dict(prompt="ABCD is a rectangle. B is (4, 3). D is (−2, −4). A is the top left vertex. Find A and C.", svg=G(pts={"B": (4, 3), "D": (-2, -4)}),
              work=frs("A = ({B}, {B})", "C = ({B}, {B})"), a="A (−2, 3); C (4, −4)",
              notes="A is level with B (y = 3) and above D (x = −2). C is below B (x = 4) and level with D (y = −4)."),
-        dict(prompt="Tiny says: “On a horizontal line, the x-coordinate stays the same.” Circle True or False.", work=TF,
+        dict(prompt="Dalal says: “On a horizontal line, the x-coordinate stays the same.” Circle True or False.", work=TF,
              a="False. On a horizontal line the y-coordinate stays the same."),
-        dict(prompt="A (−1, 1) and B (3, 1) are 2 vertices of a square. Find the length of 1 side.", svg=G(pts={"A": (-1, 1), "B": (3, 1)}),
+        dict(prompt="A (−1, 1) and B (3, 1) are the bottom vertices of a square. Find the length of 1 side.", svg=G(pts={"A": (-1, 1), "B": (3, 1)}),
              work=fr("{B} units"), multistep=False, a="4 (3 − (−1) = 4)"),
     ],
     youdo=[
@@ -76,7 +82,7 @@ L = dict(
         dict(stars=2, prompt="ABCD is a rectangle. A is (−6, 5). B is (8, 5). C is (8, −2). Find D.", work=XY, a="(−6, −2)"),
         dict(stars=2, prompt="A line goes through (−3, 4) and (5, 4). Circle all the points on the line.", work=choices(["(0, 4)", "(4, 0)", "(−2, 4)", "(4, −3)"]),
              a="(0, 4) and (−2, 4)"),
-        dict(stars=2, prompt="A (−2, −1) and B (3, −1) are 2 vertices of a square. Find the length of 1 side.", svg=G(pts={"A": (-2, -1), "B": (3, -1)}),
+        dict(stars=2, prompt="A (−2, −1) and B (3, −1) are the bottom vertices of a square. Find the length of 1 side.", svg=low(G(pts={"A": (-2, -1), "B": (3, -1)})),
              work=fr("{B} units"), multistep=False, a="5"),
         dict(stars=3, prompt="A (−2, −1) and B (3, −1) are the bottom vertices of a square. Find the other 2 vertices.", work=True, multistep=True,
              a="Side = 3 − (−2) = 5. Go up 5: (3, 4) and (−2, 4)."),
@@ -110,7 +116,7 @@ L["guide"] = guide(
     ido_watch=["<b>Writes (3, 1) for C:</b> “The line is horizontal: which number stays the same?”",
                "<b>Writes D = (4, −2):</b> “D is below A. Whose x does D share?”"],
     talk="Partner A says which coordinate is fixed and why; partner B finds the other and says the point.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Walk along a horizontal line. What changes? What stays?”",
+    wedo_watch=["<b>Agrees with Dalal:</b> “Walk along a horizontal line. What changes? What stays?”",
                 "<b>Says the side is 2 (3 − 1):</b> “From −1 to 0 is 1, then 0 to 3 is 3.”"],
     stuck="Run a ruler along the line and read each point it passes; use the grid tool; give a card: “across line = same y”.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Remind: what stays the same?",
@@ -150,7 +156,7 @@ attach(L, {
           "Ruler down the line.", "Writing (1, 2). Response: “Across first.”", tools=CT([(2, 1), (2, 4), (2, -3)])),
         N("In this problem we find 2 vertices.", "A shares B's y (3) and D's x (−2); C shares B's x (4) and D's y (−4).", ["A: level with B, above D.", "C: below B, level with D.", "Write both."],
           "Frame: “A is level with B, so A has B's y.”", "Sketch the rectangle first.", "Swapping A and C. Response: “Which is top left?”", tools=CT([(-2, 3), (4, -4)])),
-        N("In this problem we check Tiny.", "Along a horizontal line we move across, so x changes and y stays the same.", ["Read 3 points on a horizontal line.", "y repeats.", "Circle False."],
+        N("In this problem we check Dalal.", "Along a horizontal line we move across, so x changes and y stays the same.", ["Read 3 points on a horizontal line.", "y repeats.", "Circle False."],
           "Frame: “False. On a horizontal line the y-coordinate stays the same.”", "Slide a ruler along a line.", "Circling True. Response: “Which number repeats?”", tools=CT([(-2, 3), (0, 3), (4, 3)])),
         N("In this problem we find a side length.", "From −1 to 3 is 1 + 3 = 4 units.", ["−1 to 0: 1.", "0 to 3: 3.", "4 units."], "Frame: “The side is 4 units.”",
           "Count squares on the grid.", "Writing 2 (3 − 1). Response: “Count across 0.”", tools=[{"k": "numberline", "from": -5, "to": 5, "step": 1}]),
@@ -234,7 +240,7 @@ SUP = {
              _S(["Put counters on B (4, 3) and D (−2, −4). Lay rulers across from B and down from D: they meet at A (−2, 3).", "Lay rulers down from B and across from D: they meet at C (4, −4)."],
                 ["Sketch the rectangle with the letters in order."], "“Each corner copies one number from each neighbor.”", CT([(-2, 3), (4, -4)])),
              _S(["Slide a counter along a horizontal ruler: (−2, 3), (0, 3), (4, 3). The y stays 3; the x changes."], ["Write 3 points on a horizontal line. Ring the number that repeats."],
-                "“Horizontal: same y. So Tiny is wrong.”", CT([(-2, 3), (0, 3), (4, 3)])),
+                "“Horizontal: same y. So Dalal is wrong.”", CT([(-2, 3), (0, 3), (4, 3)])),
              _len(-1, 3)],
     "youdo": [_hline(-2, 3), _cross(2, -1), _corner((-4, 2), (1, -3), (-4, -3)),
               _S(["Sketch the rectangle: A top left, B top right, C bottom right.", "D is below A (x = −6) and level with C (y = −2)."], ["Draw dashed sides from A and C."],

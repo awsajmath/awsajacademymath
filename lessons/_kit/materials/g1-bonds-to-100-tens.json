@@ -46,14 +46,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay 10 cubes along a ten rod.",
+   "example": "Build 30 + 7: 3 rods and 7 cubes.",
    "sources": [
     "Warm-up 2",
     "Warm-up 3",
     "Check 6",
     "We Do (slide 13)",
+    "1 · ★",
     "3 · ★★★",
-    "You Do (slide 25)"
+    "Exit 1",
+    "You Do (slide 23)",
+    "... 1 more"
    ]
   },
   {
@@ -66,7 +69,7 @@
    "type": "real",
    "print_instead": "bead strip card with a paper clip marker",
    "used_in": "lesson",
-   "example": "Start with 1 red row and 9 white on the rekenrek.",
+   "example": "Start with 1 red row and 9 white rows on the rekenrek.",
    "sources": [
     "You Do (slide 21)",
     "Support line (Student sheet note)"
@@ -115,7 +118,8 @@
    "used_in": "warm-up or check only",
    "example": "Build 2 towers of 4 cubes.",
    "sources": [
-    "Warm-up 4"
+    "Warm-up 4",
+    "Check 6"
    ]
   },
   {

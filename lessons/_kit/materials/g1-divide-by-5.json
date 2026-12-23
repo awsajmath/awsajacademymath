@@ -5,37 +5,54 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
   "cubes",
   "number_line",
   "mult_chart",
   "plates",
   "coins_notes",
   "stickers",
-  "base10_rods",
   "ten_frames"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "45 counters per student (495 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 45,
-   "class_total": 495,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 15 counters on 3 plates, 5 each.",
+   "example": "Count out 30 counters.",
    "sources": [
     "Warm-up 1",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 13)",
     "You Do (slide 14)",
-    "1 · ★",
+    "You Do (slide 15)",
+    "You Do (slide 18)",
     "... 5 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay down 6 ten rods: 60.",
+   "sources": [
+    "Warm-up 4",
+    "You Do (slide 17)",
+    "4 · ★★"
    ]
   },
   {
@@ -53,9 +70,12 @@
     "Warm-up 2",
     "Check 6",
     "We Do (slide 12)",
-    "You Do (slide 17)",
-    "4 · ★★★",
-    "You Do (slide 21)"
+    "You Do (slide 16)",
+    "3 · ★",
+    "Exit 2",
+    "You Do (slide 21)",
+    "You Do (slide 22)",
+    "... 1 more"
    ]
   },
   {
@@ -98,7 +118,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share 25 stickers (or cubes) onto 5 plates: 5 each.",
+   "example": "Share the rods onto 5 plates, 1 at a time.",
    "sources": [
     "Warm-up 2",
     "Check 7",
@@ -108,7 +128,7 @@
     "You Do (slide 14)",
     "You Do (slide 16)",
     "You Do (slide 17)",
-    "... 7 more"
+    "... 8 more"
    ]
   },
   {
@@ -125,40 +145,24 @@
    "sources": [
     "Warm-up 3",
     "We Do (slide 11)",
-    "You Do (slide 16)",
-    "3 · ★★",
+    "We Do (slide 13)",
     "Support line (Student sheet note)"
    ]
   },
   {
    "id": "stickers",
    "item": "Stickers or sticky notes",
-   "amount": "10 stickers per student (110 for the class with the teacher set)",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 25 stickers (or cubes) onto 5 plates: 5 each.",
+   "example": "Put 25 counters. They are the stickers.",
    "sources": [
-    "You Do (slide 17)",
-    "4 · ★★★"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Lay down 6 ten rods: 60.",
-   "sources": [
-    "Warm-up 4"
+    "You Do (slide 18)",
+    "5 · ★★★"
    ]
   },
   {
@@ -213,5 +217,5 @@
   }
  ],
  "support_line": "Counters, paper plates, 5 dh coins, a 5s number line, a multiplication chart.",
- "problems_scanned": 34
+ "problems_scanned": 35
 }

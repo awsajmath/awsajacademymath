@@ -1,0 +1,498 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "warm-3": {
+  "goal": "We find: 4 + 2 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6.",
+   "So 4 + 2 = 6."
+  ],
+  "why": "4 and 2 more make 6.",
+  "say": [
+   "4 and 2 more.",
+   "I count them all.",
+   "4 + 2 = 6."
+  ],
+  "answer": "4 + 2 = 6."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-1": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top ribbon goes further.",
+   "So circle the top ribbon. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Both start at the same place.",
+   "I look at the ends."
+  ],
+  "answer": "The top ribbon is longer."
+ },
+ "pre-2": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "The tower of 6 reaches higher.",
+   "So circle the tower of 6. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller.",
+  "say": [
+   "Both start on the floor.",
+   "I look at the tops."
+  ],
+  "answer": "The tower of 6 is taller."
+ },
+ "youdo-4": {
+  "goal": "We decide: which is longer, the crayon or the straw?",
+  "steps": [
+   "They start at the same line.",
+   "Count the cubes under the crayon: 3.",
+   "Count the cubes under the straw: 6.",
+   "6 cubes is more than 3.",
+   "So circle the straw. It is longer."
+  ],
+  "why": "Same unit: more cubes is longer.",
+  "say": [
+   "Same unit:",
+   "the greater number is longer."
+  ],
+  "answer": "The straw is longer.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: how many cubes long the pencil is.",
+  "steps": [
+   "The cubes start at one end of the pencil. There are no gaps.",
+   "Touch each cube under the pencil once and count.",
+   "So there are 5 cubes. The pencil is 5 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 5 cubes long."
+  ],
+  "answer": "The pencil is 5 cubes long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["line", 14, 6, 14, 126, "r"], ["arrow", 14, 150, 14, 126, "r"], ["t", 60, 146, "start", "r", 22]], "crop": [0, 0, 314, 162]}, {"k": "own", "marks": [["t", 42, 144, "1", "b", 26], ["t", 98, 144, "2", "b", 26], ["t", 154, 144, "3", "b", 26], ["t", 210, 144, "4", "b", 26], ["t", 266, 144, "?", "b", 26]], "crop": [0, 0, 314, 162]}, {"k": "own", "marks": [["t", 42, 144, "1", "b", 26], ["t", 98, 144, "2", "b", 26], ["t", 154, 144, "3", "b", 26], ["t", 210, 144, "4", "b", 26], ["t", 266, 144, "5", "b", 26], ["t", 150, 178, "5 cubes long", "b", 26]], "crop": [0, 0, 314, 196]}]
+ },
+ "ido-0": {
+  "goal": "We find: how many cubes long the pencil is.",
+  "steps": [
+   "The cubes start at one end of the pencil. There are no gaps.",
+   "Touch each cube under the pencil once and count.",
+   "So there are 6 cubes. The pencil is 6 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 6 cubes long."
+  ],
+  "answer": "The pencil is 6 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many paper clips long the pencil is.",
+  "steps": [
+   "The paper clips start at one end of the pencil. There are no gaps.",
+   "Touch each paper clip under the pencil once and count.",
+   "So there are 3 paper clips. The pencil is 3 paper clips long."
+  ],
+  "why": "The paper clips are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 3 paper clips long."
+  ],
+  "answer": "The pencil is 3 paper clips long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many cubes long the ribbon is.",
+  "steps": [
+   "The cubes start at one end of the ribbon. There are no gaps.",
+   "Touch each cube under the ribbon once and count.",
+   "So there are 4 cubes. The ribbon is 4 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 4 cubes long."
+  ],
+  "answer": "The ribbon is 4 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many cubes long the crayon is.",
+  "steps": [
+   "The cubes start at one end of the crayon. There are no gaps.",
+   "Touch each cube under the crayon once and count.",
+   "So there are 4 cubes. The crayon is 4 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 4 cubes long."
+  ],
+  "answer": "The crayon is 4 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many cubes long the straw is.",
+  "steps": [
+   "The cubes start at one end of the straw. There are no gaps.",
+   "Touch each cube under the straw once and count.",
+   "So there are 7 cubes. The straw is 7 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 7 cubes long."
+  ],
+  "answer": "The straw is 7 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes long the ribbon is.",
+  "steps": [
+   "The cubes start at one end of the ribbon. There are no gaps.",
+   "Touch each cube under the ribbon once and count.",
+   "So there are 5 cubes. The ribbon is 5 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 5 cubes long."
+  ],
+  "answer": "The ribbon is 5 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how many paper clips long the pen is.",
+  "steps": [
+   "The paper clips start at one end of the pen. There are no gaps.",
+   "Touch each paper clip under the pen once and count.",
+   "So there are 2 paper clips. The pen is 2 paper clips long."
+  ],
+  "why": "The paper clips are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 2 paper clips long."
+  ],
+  "answer": "The pen is 2 paper clips long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 1 more than 15.",
+  "steps": [
+   "Start at 15.",
+   "Count on 1.",
+   "So 1 more than 15 is 16."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "Start at 15.",
+   "Count on 1.",
+   "1 more than 15 is 16."
+  ],
+  "answer": "1 more than 15 is 16.",
+  "pic": {
+   "fp": "zbn5n",
+   "see": [
+    ["Point to 15. Say it.", {"k": "own", "marks": [["ring", 4, 4, 92, 60]]}],
+    ["1 more is 1 jump. Jump from 15.", {"k": "own", "crop": [0, -44, 192, 114], "marks": [["path", "M50,0 Q95.0,-26 140,-2 M132,-3 L140,-1.5 L138.5,-10", "g"], ["t", 95.0, -27, "1 more", "g", 20], ["t", 142, 34, "?", "b", 30]]}],
+    ["15 is 10 and 5. Now put 1 more in a gold box.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 5, 0, {"e": 1}]]]}]],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 96, 4, 92, 60]]}]
+   ]
+  },
+  "box": ["16"]
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "Start at the first cube.",
+   "Touch each cube once. Count.",
+   "So there are 6 cubes. Write 6."
+  ],
+  "why": "Count each cube once. The last number tells how many.",
+  "say": [
+   "Touch each cube once.",
+   "1, 2, 3, 4, 5, 6.",
+   "There are 6 cubes."
+  ],
+  "answer": "There are 6 cubes.",
+  "pic": {
+   "fp": "2mpwbi",
+   "see": [
+    ["Point to the first cube. Start here.", {"k": "own", "crop": [-6, -6, 310, 70], "marks": [["ring", 2, 2, 54, 54]]}],
+    ["Touch each cube once. Count.", {"k": "own", "crop": [-6, -6, 310, 70], "marks": [["t", 29, 29, "1", "k", 28], ["t", 77, 29, "2", "k", 28], ["t", 125, 29, "3", "k", 28], ["t", 173, 29, "4", "k", 28], ["t", 221, 29, "5", "k", 28], ["t", 269, 29, "?", "k", 28]]}],
+    ["So write how many cubes.", {"k": "own", "crop": [-6, -6, 310, 70]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Amna right?",
+  "steps": [
+   "Amna used 3 objects.",
+   "The objects are not the same size.",
+   "To measure, use the same object every time.",
+   "So Amna is not right. Circle No."
+  ],
+  "why": "The count tells the length only when all the objects are the same.",
+  "say": [
+   "Look at each object.",
+   "They are not the same.",
+   "Use the same object every time."
+  ],
+  "answer": "No. Amna used different objects. Use the same object every time.",
+  "pic": {
+   "fp": "1lhd1wo",
+   "make": [
+    ["Put a cube, a paper clip and a block under a strip.", {"k": "own", "crop": [0, 0, 300, 142]}],
+    ["Put the cube over the paper clip. Are they the same?", {"k": "own", "crop": [0, 0, 300, 142], "marks": [["fill", 0, 0, 300, 79, "w"], ["fill", 0, 48, 73.2, 90, "w"], ["fill", 181.2, 48, 112, 90, "w"], ["fill", 170, 48, 20, 30, "w"], ["fill", 170, 110.5, 20, 28, "w"], ["fill", 74, 20, 56, 56, "y"], ["fill", 74, 20, 56, 56, "y"], ["path", "M74,20 h56 v56 h-56 Z", "k"], ["line", 74, 8, 74, 124, "k"]]}],
+    ["Now use only cubes. No gaps. Go on to the end.", {"k": "own", "crop": [0, 0, 300, 142], "marks": [["fill", 10, 44, 280, 94, "w"], ["fill", 14, 66, 56, 56, "y"], ["fill", 14, 66, 56, 56, "y"], ["path", "M14,66 h56 v56 h-56 Z", "k"], ["fill", 70, 66, 56, 56, "y"], ["fill", 70, 66, 56, 56, "y"], ["path", "M70,66 h56 v56 h-56 Z", "k"], ["fill", 126, 66, 56, 56, "y"], ["fill", 126, 66, 56, 56, "y"], ["path", "M126,66 h56 v56 h-56 Z", "k"], ["t", 224, 94, "?", "b", 34], ["line", 14, 6, 14, 130, "k"]]}]
+   ],
+   "see": [
+    ["Read what Amna says. Point to the 3 objects.", {"k": "own", "crop": [0, 0, 300, 156]}],
+    ["Are the 3 objects the same size?", {"k": "own", "crop": [0, 0, 300, 156], "marks": [["path", "M16,137 V144 H68 V137", "k"], ["path", "M74,137 V144 H178 V137", "k"], ["path", "M184,137 V144 H264 V137", "k"]]}],
+    ["The paper clip is longer than the cube.", {"k": "own", "crop": [0, 0, 300, 156], "marks": [["path", "M16,137 V144 H68 V137", "r"], ["path", "M74,137 V144 H178 V137", "r"]]}],
+    ["So circle Yes or No.", [{"k": "own", "crop": [0, 0, 300, 156], "h": 190, "marks": [["path", "M16,137 V144 H68 V137", "k"], ["path", "M74,137 V144 H178 V137", "k"], ["path", "M184,137 V144 H264 V137", "k"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Dhiyab right?",
+  "steps": [
+   "Dhiyab counts 4 cubes.",
+   "The cubes do not all touch. There are gaps.",
+   "Push them together. We need 1 more cube.",
+   "So the line is 5 cubes long, not 4. Circle No."
+  ],
+  "why": "Gaps are not counted, and then the number is too small.",
+  "say": [
+   "Look at the gaps.",
+   "The cubes must touch.",
+   "The line is 5 cubes long."
+  ],
+  "answer": "No. There are gaps. With no gaps, the line is 5 cubes long.",
+  "pic": {
+   "fp": "189ua10",
+   "make": [
+    ["Put 4 cubes under a paper strip. Leave gaps.", {"k": "own", "crop": [0, 0, 314, 138]}],
+    ["Push the cubes together. No gaps.", {"k": "own", "crop": [0, 0, 314, 138], "marks": [["fill", 10, 49, 314, 64, "w"], ["fill", 14, 52, 56, 56, "y"], ["fill", 14, 52, 56, 56, "y"], ["path", "M14,52 h56 v56 h-56 Z", "k"], ["fill", 70, 52, 56, 56, "y"], ["fill", 70, 52, 56, 56, "y"], ["path", "M70,52 h56 v56 h-56 Z", "k"], ["fill", 126, 52, 56, 56, "y"], ["fill", 126, 52, 56, 56, "y"], ["path", "M126,52 h56 v56 h-56 Z", "k"], ["fill", 182, 52, 56, 56, "y"], ["fill", 182, 52, 56, 56, "y"], ["path", "M182,52 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 116, "k"]]}],
+    ["Do the cubes reach the end of the strip?", {"k": "own", "crop": [0, 0, 314, 138], "marks": [["fill", 10, 49, 314, 64, "w"], ["fill", 14, 52, 56, 56, "y"], ["fill", 14, 52, 56, 56, "y"], ["path", "M14,52 h56 v56 h-56 Z", "k"], ["fill", 70, 52, 56, 56, "y"], ["fill", 70, 52, 56, 56, "y"], ["path", "M70,52 h56 v56 h-56 Z", "k"], ["fill", 126, 52, 56, 56, "y"], ["fill", 126, 52, 56, 56, "y"], ["path", "M126,52 h56 v56 h-56 Z", "k"], ["fill", 182, 52, 56, 56, "y"], ["fill", 182, 52, 56, 56, "y"], ["path", "M182,52 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 116, "k"], ["arrow", 294, 124, 294, 54, "r"]]}],
+    ["Add cubes to the end. Count all the cubes.", {"k": "own", "crop": [0, 0, 314, 138], "marks": [["fill", 10, 49, 314, 64, "w"], ["fill", 14, 52, 56, 56, "y"], ["fill", 14, 52, 56, 56, "y"], ["path", "M14,52 h56 v56 h-56 Z", "k"], ["fill", 70, 52, 56, 56, "y"], ["fill", 70, 52, 56, 56, "y"], ["path", "M70,52 h56 v56 h-56 Z", "k"], ["fill", 126, 52, 56, 56, "y"], ["fill", 126, 52, 56, 56, "y"], ["path", "M126,52 h56 v56 h-56 Z", "k"], ["fill", 182, 52, 56, 56, "y"], ["fill", 182, 52, 56, 56, "y"], ["path", "M182,52 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 116, "k"], ["path", "M238,52 h56 v56 h-56 Z", "r"], ["t", 266, 80, "?", "b", 32]]}]
+   ],
+   "see": [
+    ["Read what Dhiyab says. Point to the cubes.", {"k": "own", "crop": [0, 0, 314, 138]}],
+    ["Do all the cubes touch?", {"k": "own", "crop": [0, 0, 314, 138], "marks": [["ring", 10, 48, 288, 64]]}],
+    ["The red parts are gaps. We did not count them.", {"k": "own", "crop": [0, 0, 314, 138], "marks": [["fill", 71, 52, 16.700000000000003, 56, "r"], ["fill", 145.7, 52, 16.600000000000023, 56, "r"], ["fill", 220.3, 52, 16.69999999999999, 56, "r"], ["arrow", 79.35, 124, 79.35, 110, "r"], ["arrow", 154.0, 124, 154.0, 110, "r"], ["arrow", 228.65, 124, 228.65, 110, "r"]]}],
+    ["Push the cubes together. Is 4 enough?", {"k": "own", "crop": [0, 0, 314, 138], "marks": [["fill", 10, 49, 314, 64, "w"], ["fill", 14, 52, 56, 56, "y"], ["fill", 14, 52, 56, 56, "y"], ["path", "M14,52 h56 v56 h-56 Z", "k"], ["fill", 70, 52, 56, 56, "y"], ["fill", 70, 52, 56, 56, "y"], ["path", "M70,52 h56 v56 h-56 Z", "k"], ["fill", 126, 52, 56, 56, "y"], ["fill", 126, 52, 56, 56, "y"], ["path", "M126,52 h56 v56 h-56 Z", "k"], ["fill", 182, 52, 56, 56, "y"], ["fill", 182, 52, 56, 56, "y"], ["path", "M182,52 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 116, "k"], ["arrow", 294, 124, 294, 54, "r"]]}],
+    ["The cubes stop before the end. Add more cubes.", {"k": "own", "crop": [0, 0, 314, 138], "marks": [["fill", 10, 49, 314, 64, "w"], ["fill", 14, 52, 56, 56, "y"], ["fill", 14, 52, 56, 56, "y"], ["path", "M14,52 h56 v56 h-56 Z", "k"], ["fill", 70, 52, 56, 56, "y"], ["fill", 70, 52, 56, 56, "y"], ["path", "M70,52 h56 v56 h-56 Z", "k"], ["fill", 126, 52, 56, 56, "y"], ["fill", 126, 52, 56, 56, "y"], ["path", "M126,52 h56 v56 h-56 Z", "k"], ["fill", 182, 52, 56, 56, "y"], ["fill", 182, 52, 56, 56, "y"], ["path", "M182,52 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 116, "k"], ["path", "M238,52 h56 v56 h-56 Z", "r"], ["t", 266, 80, "?", "b", 32]]}],
+    ["So circle Yes or No.", [{"k": "own", "crop": [0, 0, 314, 138], "h": 190, "marks": [["fill", 71, 52, 16.700000000000003, 56, "r"], ["fill", 145.7, 52, 16.600000000000023, 56, "r"], ["fill", 220.3, 52, 16.69999999999999, 56, "r"], ["arrow", 79.35, 124, 79.35, 110, "r"], ["arrow", 154.0, 124, 154.0, 110, "r"], ["arrow", 228.65, 124, 228.65, 110, "r"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is Asma right?",
+  "steps": [
+   "Asma counts 5 cubes.",
+   "The cubes do not all touch. There are gaps.",
+   "Push them together. We need 1 more cube.",
+   "So the ribbon is 6 cubes long, not 5. Circle No."
+  ],
+  "why": "Gaps are not counted, and then the number is too small.",
+  "say": [
+   "Look at the gaps.",
+   "The cubes must touch.",
+   "The ribbon is 6 cubes long."
+  ],
+  "answer": "No. There are gaps. With no gaps, the ribbon is 6 cubes long.",
+  "pic": {
+   "fp": "c8508m",
+   "make": [
+    ["Put 5 cubes under a paper strip. Leave gaps.", {"k": "own", "crop": [0, 0, 370, 148]}],
+    ["Push the cubes together. No gaps.", {"k": "own", "crop": [0, 0, 370, 148], "marks": [["fill", 10, 59, 370, 64, "w"], ["fill", 14, 62, 56, 56, "y"], ["fill", 14, 62, 56, 56, "y"], ["path", "M14,62 h56 v56 h-56 Z", "k"], ["fill", 70, 62, 56, 56, "y"], ["fill", 70, 62, 56, 56, "y"], ["path", "M70,62 h56 v56 h-56 Z", "k"], ["fill", 126, 62, 56, 56, "y"], ["fill", 126, 62, 56, 56, "y"], ["path", "M126,62 h56 v56 h-56 Z", "k"], ["fill", 182, 62, 56, 56, "y"], ["fill", 182, 62, 56, 56, "y"], ["path", "M182,62 h56 v56 h-56 Z", "k"], ["fill", 238, 62, 56, 56, "y"], ["fill", 238, 62, 56, 56, "y"], ["path", "M238,62 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 126, "k"]]}],
+    ["Do the cubes reach the end of the strip?", {"k": "own", "crop": [0, 0, 370, 148], "marks": [["fill", 10, 59, 370, 64, "w"], ["fill", 14, 62, 56, 56, "y"], ["fill", 14, 62, 56, 56, "y"], ["path", "M14,62 h56 v56 h-56 Z", "k"], ["fill", 70, 62, 56, 56, "y"], ["fill", 70, 62, 56, 56, "y"], ["path", "M70,62 h56 v56 h-56 Z", "k"], ["fill", 126, 62, 56, 56, "y"], ["fill", 126, 62, 56, 56, "y"], ["path", "M126,62 h56 v56 h-56 Z", "k"], ["fill", 182, 62, 56, 56, "y"], ["fill", 182, 62, 56, 56, "y"], ["path", "M182,62 h56 v56 h-56 Z", "k"], ["fill", 238, 62, 56, 56, "y"], ["fill", 238, 62, 56, 56, "y"], ["path", "M238,62 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 126, "k"], ["arrow", 350, 134, 350, 64, "r"]]}],
+    ["Add cubes to the end. Count all the cubes.", {"k": "own", "crop": [0, 0, 370, 148], "marks": [["fill", 10, 59, 370, 64, "w"], ["fill", 14, 62, 56, 56, "y"], ["fill", 14, 62, 56, 56, "y"], ["path", "M14,62 h56 v56 h-56 Z", "k"], ["fill", 70, 62, 56, 56, "y"], ["fill", 70, 62, 56, 56, "y"], ["path", "M70,62 h56 v56 h-56 Z", "k"], ["fill", 126, 62, 56, 56, "y"], ["fill", 126, 62, 56, 56, "y"], ["path", "M126,62 h56 v56 h-56 Z", "k"], ["fill", 182, 62, 56, 56, "y"], ["fill", 182, 62, 56, 56, "y"], ["path", "M182,62 h56 v56 h-56 Z", "k"], ["fill", 238, 62, 56, 56, "y"], ["fill", 238, 62, 56, 56, "y"], ["path", "M238,62 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 126, "k"], ["path", "M294,62 h56 v56 h-56 Z", "r"], ["t", 322, 90, "?", "b", 32]]}]
+   ],
+   "see": [
+    ["Read what Asma says. Point to the cubes.", {"k": "own", "crop": [0, 0, 370, 148]}],
+    ["Do all the cubes touch?", {"k": "own", "crop": [0, 0, 370, 148], "marks": [["ring", 10, 58, 344, 64]]}],
+    ["The red parts are gaps. We did not count them.", {"k": "own", "crop": [0, 0, 370, 148], "marks": [["fill", 71, 62, 16.700000000000003, 56, "r"], ["fill", 145.7, 62, 16.600000000000023, 56, "r"], ["fill", 276.3, 62, 16.69999999999999, 56, "r"], ["arrow", 79.35, 134, 79.35, 120, "r"], ["arrow", 154.0, 134, 154.0, 120, "r"], ["arrow", 284.65, 134, 284.65, 120, "r"]]}],
+    ["Push the cubes together. Is 5 enough?", {"k": "own", "crop": [0, 0, 370, 148], "marks": [["fill", 10, 59, 370, 64, "w"], ["fill", 14, 62, 56, 56, "y"], ["fill", 14, 62, 56, 56, "y"], ["path", "M14,62 h56 v56 h-56 Z", "k"], ["fill", 70, 62, 56, 56, "y"], ["fill", 70, 62, 56, 56, "y"], ["path", "M70,62 h56 v56 h-56 Z", "k"], ["fill", 126, 62, 56, 56, "y"], ["fill", 126, 62, 56, 56, "y"], ["path", "M126,62 h56 v56 h-56 Z", "k"], ["fill", 182, 62, 56, 56, "y"], ["fill", 182, 62, 56, 56, "y"], ["path", "M182,62 h56 v56 h-56 Z", "k"], ["fill", 238, 62, 56, 56, "y"], ["fill", 238, 62, 56, 56, "y"], ["path", "M238,62 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 126, "k"], ["arrow", 350, 134, 350, 64, "r"]]}],
+    ["The cubes stop before the end. Add more cubes.", {"k": "own", "crop": [0, 0, 370, 148], "marks": [["fill", 10, 59, 370, 64, "w"], ["fill", 14, 62, 56, 56, "y"], ["fill", 14, 62, 56, 56, "y"], ["path", "M14,62 h56 v56 h-56 Z", "k"], ["fill", 70, 62, 56, 56, "y"], ["fill", 70, 62, 56, 56, "y"], ["path", "M70,62 h56 v56 h-56 Z", "k"], ["fill", 126, 62, 56, 56, "y"], ["fill", 126, 62, 56, 56, "y"], ["path", "M126,62 h56 v56 h-56 Z", "k"], ["fill", 182, 62, 56, 56, "y"], ["fill", 182, 62, 56, 56, "y"], ["path", "M182,62 h56 v56 h-56 Z", "k"], ["fill", 238, 62, 56, 56, "y"], ["fill", 238, 62, 56, 56, "y"], ["path", "M238,62 h56 v56 h-56 Z", "k"], ["line", 14, 6, 14, 126, "k"], ["path", "M294,62 h56 v56 h-56 Z", "r"], ["t", 322, 90, "?", "b", 32]]}],
+    ["So circle Yes or No.", [{"k": "own", "crop": [0, 0, 370, 148], "h": 190, "marks": [["fill", 71, 62, 16.700000000000003, 56, "r"], ["fill", 145.7, 62, 16.600000000000023, 56, "r"], ["fill", 276.3, 62, 16.69999999999999, 56, "r"], ["arrow", 79.35, 134, 79.35, 120, "r"], ["arrow", 154.0, 134, 154.0, 120, "r"], ["arrow", 284.65, 134, 284.65, 120, "r"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Joud right?",
+  "steps": [
+   "Joud counts all 7 cubes.",
+   "The pen does not start level with the cubes.",
+   "2 cubes are not under the pen.",
+   "So the pen is 5 cubes long, not 7. Circle No."
+  ],
+  "why": "Measure from the start of the pen. Count only the cubes under it.",
+  "say": [
+   "Look at the start.",
+   "The pen does not start level.",
+   "The pen is 5 cubes long."
+  ],
+  "answer": "No. The pen does not start level. It is 5 cubes long.",
+  "pic": {
+   "fp": "1jbokyo",
+   "make": [
+    ["Put 7 cubes in a row. Put a pen over them like this.", {"k": "own", "crop": [0, -4, 426, 152]}],
+    ["Point to the start of the cubes. Is the pen there?", {"k": "own", "crop": [0, -4, 426, 152], "marks": [["line", 14, 4, 14, 128, "r"], ["arrow", 26, 35, 120, 35, "r"]]}],
+    ["Move the pen. Now both start at the line.", {"k": "own", "crop": [0, -4, 426, 152], "marks": [["fill", 18, 8, 426, 48, "w"], ["fill", 14, 21, 264, 28, "b"], ["fill", 14, 21, 264, 28, "b"], ["path", "M14,21 h264 v28 h-264 Z", "k"], ["path", "M278,23 L294,35 L278,47 Z", "k"], ["line", 14, 6, 14, 126, "k"]]}],
+    ["Count only the cubes under the pen.", {"k": "own", "crop": [0, -4, 426, 152], "marks": [["fill", 18, 8, 426, 48, "w"], ["fill", 14, 21, 264, 28, "b"], ["fill", 14, 21, 264, 28, "b"], ["path", "M14,21 h264 v28 h-264 Z", "k"], ["path", "M278,23 L294,35 L278,47 Z", "k"], ["line", 14, 6, 14, 126, "k"], ["t", 42, 90, "1", "k", 28], ["t", 98, 90, "2", "k", 28], ["t", 154, 90, "?", "b", 28]]}]
+   ],
+   "see": [
+    ["Read what Joud says. Point to the pen.", {"k": "own", "crop": [0, -4, 426, 152]}],
+    ["Where do the cubes start? Where does the pen start?", {"k": "own", "crop": [0, -4, 426, 152], "marks": [["line", 14, 2, 14, 130, "r"], ["line", 126, 2, 126, 130, "b"]]}],
+    ["The orange cubes are not under the pen.", {"k": "own", "crop": [0, -4, 426, 152], "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"], ["line", 126, 2, 126, 130, "b"]]}],
+    ["Count only the cubes under the pen.", {"k": "own", "crop": [0, -4, 426, 152], "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"], ["t", 154, 90, "1", "k", 28], ["t", 210, 90, "2", "k", 28], ["t", 266, 90, "3", "k", 28], ["t", 322, 90, "4", "k", 28], ["t", 378, 90, "?", "k", 28]]}],
+    ["So circle Yes or No.", [{"k": "own", "crop": [0, -4, 426, 152], "h": 190, "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is Joud right?",
+  "steps": [
+   "Joud counts all 6 cubes.",
+   "The pen does not start level with the cubes.",
+   "2 cubes are not under the pen.",
+   "So the pen is 4 cubes long, not 6. Circle No."
+  ],
+  "why": "Measure from the start of the pen. Count only the cubes under it.",
+  "say": [
+   "Look at the start.",
+   "The pen does not start level.",
+   "The pen is 4 cubes long."
+  ],
+  "answer": "No. The pen does not start level. It is 4 cubes long.",
+  "pic": {
+   "fp": "jgrk9f",
+   "make": [
+    ["Put 6 cubes in a row. Put a pen over them like this.", {"k": "own", "crop": [0, -4, 370, 152]}],
+    ["Point to the start of the cubes. Is the pen there?", {"k": "own", "crop": [0, -4, 370, 152], "marks": [["line", 14, 4, 14, 128, "r"], ["arrow", 26, 35, 120, 35, "r"]]}],
+    ["Move the pen. Now both start at the line.", {"k": "own", "crop": [0, -4, 370, 152], "marks": [["fill", 18, 8, 370, 48, "w"], ["fill", 14, 21, 208, 28, "b"], ["fill", 14, 21, 208, 28, "b"], ["path", "M14,21 h208 v28 h-208 Z", "k"], ["path", "M222,23 L238,35 L222,47 Z", "k"], ["line", 14, 6, 14, 126, "k"]]}],
+    ["Count only the cubes under the pen.", {"k": "own", "crop": [0, -4, 370, 152], "marks": [["fill", 18, 8, 370, 48, "w"], ["fill", 14, 21, 208, 28, "b"], ["fill", 14, 21, 208, 28, "b"], ["path", "M14,21 h208 v28 h-208 Z", "k"], ["path", "M222,23 L238,35 L222,47 Z", "k"], ["line", 14, 6, 14, 126, "k"], ["t", 42, 90, "1", "k", 28], ["t", 98, 90, "2", "k", 28], ["t", 154, 90, "?", "b", 28]]}]
+   ],
+   "see": [
+    ["Read what Joud says. Point to the pen.", {"k": "own", "crop": [0, -4, 370, 152]}],
+    ["Where do the cubes start? Where does the pen start?", {"k": "own", "crop": [0, -4, 370, 152], "marks": [["line", 14, 2, 14, 130, "r"], ["line", 126, 2, 126, 130, "b"]]}],
+    ["The orange cubes are not under the pen.", {"k": "own", "crop": [0, -4, 370, 152], "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"], ["line", 126, 2, 126, 130, "b"]]}],
+    ["Count only the cubes under the pen.", {"k": "own", "crop": [0, -4, 370, 152], "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"], ["t", 154, 90, "1", "k", 28], ["t", 210, 90, "2", "k", 28], ["t", 266, 90, "3", "k", 28], ["t", 322, 90, "?", "k", 28]]}],
+    ["So circle Yes or No.", [{"k": "own", "crop": [0, -4, 370, 152], "h": 190, "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Rashid right?",
+  "steps": [
+   "The car is 3 paper clips long.",
+   "The crayon is 3 cubes long.",
+   "A paper clip is longer than a cube.",
+   "So the car is longer. Rashid is not right. Circle No."
+  ],
+  "why": "The numbers are the same, but the units are not. Use the same unit to compare.",
+  "say": [
+   "The car is 3 clips.",
+   "The crayon is 3 cubes.",
+   "A clip is longer than a cube."
+  ],
+  "answer": "No. A paper clip is longer than a cube, and the car is longer.",
+  "pic": {
+   "fp": "ardnp0",
+   "make": [
+    ["Put 3 paper clips in a row.", {"k": "own", "crop": [100, 0, 390, 146], "marks": [["fill", -10, -20, 490, 104, "w"], ["fill", 0, 84, 126, 60, "w"], ["line", 134, 6, 134, 140, "k"]]}],
+    ["Put 3 cubes over them. Start at the same line.", {"k": "own", "crop": [100, 0, 390, 146], "marks": [["fill", -10, -20, 490, 104, "w"], ["fill", 0, 84, 126, 60, "w"], ["fill", 134, 20, 56, 56, "y"], ["fill", 134, 20, 56, 56, "y"], ["path", "M134,20 h56 v56 h-56 Z", "k"], ["fill", 190, 20, 56, 56, "y"], ["fill", 190, 20, 56, 56, "y"], ["path", "M190,20 h56 v56 h-56 Z", "k"], ["fill", 246, 20, 56, 56, "y"], ["fill", 246, 20, 56, 56, "y"], ["path", "M246,20 h56 v56 h-56 Z", "k"], ["line", 134, 6, 134, 140, "k"]]}],
+    ["Look at the 2 ends. Are the rows the same length?", {"k": "own", "crop": [100, 0, 390, 146], "marks": [["fill", -10, -20, 490, 104, "w"], ["fill", 0, 84, 126, 60, "w"], ["fill", 134, 20, 56, 56, "y"], ["fill", 134, 20, 56, 56, "y"], ["path", "M134,20 h56 v56 h-56 Z", "k"], ["fill", 190, 20, 56, 56, "y"], ["fill", 190, 20, 56, 56, "y"], ["path", "M190,20 h56 v56 h-56 Z", "k"], ["fill", 246, 20, 56, 56, "y"], ["fill", 246, 20, 56, 56, "y"], ["path", "M246,20 h56 v56 h-56 Z", "k"], ["line", 134, 6, 134, 140, "k"], ["line", 302, 6, 302, 130, "r"], ["line", 468, 60, 468, 130, "r"]]}]
+   ],
+   "see": [
+    ["Point to the car. Point to the crayon.", {"k": "own"}],
+    ["How many paper clips are under the car?", {"k": "own", "crop": [0, -4, 490, 150], "marks": [["t", 188, 104, "1", "k", 28], ["t", 300, 104, "2", "k", 28], ["t", 412, 104, "?", "k", 28]]}],
+    ["There are 3 paper clips.", {"k": "own", "crop": [0, -4, 490, 150], "marks": [["t", 188, 104, "1", "k", 28], ["t", 300, 104, "2", "k", 28], ["t", 412, 104, "3", "k", 28]]}],
+    ["How many cubes are under the crayon?", {"k": "own", "crop": [530, -4, 322, 150], "marks": [["t", 692, 90, "1", "k", 28], ["t", 748, 90, "2", "k", 28], ["t", 804, 90, "?", "k", 28]]}],
+    ["There are 3 cubes.", {"k": "own", "crop": [530, -4, 322, 150], "marks": [["t", 692, 90, "1", "k", 28], ["t", 748, 90, "2", "k", 28], ["t", 804, 90, "3", "k", 28]]}],
+    ["Look at 1 clip and 1 cube. Are they the same length?", [{"k": "own", "crop": [0, -4, 490, 150], "h": 190, "marks": [["path", "M136,128 V134 H244 V128", "r"]]}, {"k": "own", "crop": [530, -4, 490, 150], "h": 190, "marks": [["path", "M666,124 V130 H718 V124", "r"]]}]],
+    ["So circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: where a ribbon of 5 cubes stops.",
+  "steps": [
+   "Start at the dashed line.",
+   "Count 5 cubes: 1, 2, 3, 4, 5.",
+   "So draw the ribbon from the line to the end of cube 5."
+  ],
+  "why": "The ribbon starts level with the first cube and stops at the end of cube 5.",
+  "say": [
+   "Start at the line.",
+   "Count 5 cubes.",
+   "Stop at the end of cube 5."
+  ],
+  "answer": "The ribbon goes from the start line to the end of cube 5.",
+  "pic": {
+   "fp": "vqvcna",
+   "make": [
+    ["Put 5 cubes in a row. Start at the line.", {"k": "own", "crop": [0, 0, 482, 140], "marks": [["fill", 291, 66, 190, 66, "w"], ["path", "M294,70 V126", "k"]]}],
+    ["Put a real ribbon at the start line.", {"k": "own", "crop": [0, 0, 482, 140], "marks": [["fill", 291, 66, 190, 66, "w"], ["path", "M294,70 V126", "k"], ["fill", 14, 24, 110, 28, "r"], ["fill", 14, 24, 110, 28, "r"], ["path", "M14,24 h110 v28 h-110 Z", "k"]]}],
+    ["Pull it along the cubes. Where do you cut?", {"k": "own", "crop": [0, 0, 482, 140], "marks": [["fill", 291, 66, 190, 66, "w"], ["path", "M294,70 V126", "k"], ["fill", 14, 24, 166, 28, "r"], ["fill", 14, 24, 166, 28, "r"], ["path", "M14,24 h166 v28 h-166 Z", "k"], ["t", 214, 38, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to the dashed line. The ribbon starts here.", {"k": "own", "crop": [0, 0, 482, 140], "marks": [["line", 14, 6, 14, 134, "r"]]}],
+    ["Touch and count 5 cubes.", {"k": "own", "crop": [0, 0, 482, 140], "marks": [["line", 14, 6, 14, 134, "r"]]}],
+    ["Stop at cube 5. Point to its end.", {"k": "own", "crop": [0, 0, 482, 140], "marks": [["line", 14, 6, 14, 134, "r"], ["t", 42, 98, "1", "k", 28], ["t", 98, 98, "2", "k", 28], ["t", 154, 98, "3", "k", 28], ["t", 210, 98, "4", "k", 28], ["t", 266, 98, "5", "k", 28]]}],
+    ["Start the ribbon at the line. Draw over the cubes.", {"k": "own", "crop": [0, 0, 482, 140], "marks": [["line", 14, 6, 14, 134, "r"], ["t", 42, 98, "1", "k", 28], ["t", 98, 98, "2", "k", 28], ["t", 154, 98, "3", "k", 28], ["t", 210, 98, "4", "k", 28], ["t", 266, 98, "5", "k", 28], ["fill", 14, 24, 84, 28, "r"], ["fill", 14, 24, 84, 28, "r"], ["path", "M14,24 h84 v28 h-84 Z", "k"], ["t", 122, 38, "?", "b", 30]]}],
+    ["So draw your ribbon. Stop at the end of cube 5.", {"k": "own", "crop": [0, 0, 482, 140], "marks": [["line", 14, 6, 14, 134, "r"], ["t", 42, 98, "1", "k", 28], ["t", 98, 98, "2", "k", 28], ["t", 154, 98, "3", "k", 28], ["t", 210, 98, "4", "k", 28], ["t", 266, 98, "5", "k", 28], ["fill", 14, 24, 84, 28, "r"], ["fill", 14, 24, 84, 28, "r"], ["path", "M14,24 h84 v28 h-84 Z", "k"], ["t", 122, 38, "?", "b", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [0, 0, 482, 140], "marks": [["line", 14, 6, 14, 134, "r"]]},
+    {"k": "own", "crop": [0, 0, 482, 140], "marks": [["line", 14, 6, 14, 134, "r"], ["t", 42, 98, "1", "k", 28], ["t", 98, 98, "2", "k", 28], ["t", 154, 98, "3", "k", 28], ["t", 210, 98, "4", "k", 28], ["t", 266, 98, "5", "k", 28]]},
+    {"k": "own", "marks": [["line", 14, 6, 14, 134, "r"], ["t", 42, 98, "1", "k", 28], ["t", 98, 98, "2", "k", 28], ["t", 154, 98, "3", "k", 28], ["t", 210, 98, "4", "k", 28], ["t", 266, 98, "5", "k", 28], ["fill", 14, 24, 280, 28, "r"], ["fill", 14, 24, 280, 28, "r"], ["path", "M14,24 h280 v28 h-280 Z", "k"], ["line", 294, 16, 294, 134, "b"], ["t", 154, 38, "5 cubes long", "k", 28]], "crop": [0, 0, 482, 140]}
+   ]
+  }
+ }
+}

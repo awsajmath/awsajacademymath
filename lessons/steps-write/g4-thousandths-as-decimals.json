@@ -1,0 +1,502 @@
+{
+ "warm-1": {
+  "goal": "We find: 47 hundredths as a decimal.",
+  "steps": [
+   "47 hundredths is 4 tenths and 7 hundredths.",
+   "Place value chart: 0 ones, 4 tenths, 7 hundredths.",
+   "So 47 hundredths = 0.47."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "47 hundredths is 0.47."
+  ],
+  "answer": "47 hundredths = 0.47."
+ },
+ "pre-0": {
+  "goal": "We find: 23 hundredths as a decimal.",
+  "steps": [
+   "10 hundredths make 1 tenth. 23 hundredths is 2 tenths and 3 hundredths.",
+   "Write 2 in the tenths and 3 in the hundredths.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 23 hundredths = 0.23."
+  ],
+  "why": "10 hundredths make 1 tenth, so 23 hundredths is 2 tenths and 3 hundredths.",
+  "say": [
+   "10 hundredths make 1 tenth.",
+   "2 tenths and 3 hundredths.",
+   "It is 0.23."
+  ],
+  "answer": "23 hundredths = 0.23."
+ },
+ "pre-1": {
+  "goal": "We find: what 10 hundredths make.",
+  "steps": [
+   "Take 10 hundredth counters. Ring the 10.",
+   "Exchange the ring for a counter in the tenths column.",
+   "Count the tenths counters.",
+   "So 10 hundredths = 1 tenth."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 hundredths.",
+   "The ring goes to the tenths.",
+   "10 hundredths is 1 tenth."
+  ],
+  "answer": "10 hundredths = 1 tenth."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 4 in 0.34.",
+  "steps": [
+   "Find the 4 in 0.34.",
+   "Its column is the hundredths.",
+   "Write its value: 0, the point, a 0 for the tenths, then the digit.",
+   "So the 4 is worth 0.04."
+  ],
+  "why": "The 4 is in the hundredths column, so it is worth 4 hundredths.",
+  "say": [
+   "Find the 4.",
+   "It is in the hundredths.",
+   "It is worth 0.04."
+  ],
+  "answer": "The 4 in 0.34 is worth 0.04 (4 hundredths)."
+ },
+ "ido-0": {
+  "goal": "We find: the decimal shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Tenths: 4. Hundredths: 3. Thousandths: 4.",
+   "No ones: write 0 in the ones.",
+   "Put the decimal point after the ones.",
+   "So the decimal is 0.434."
+  ],
+  "why": "Each count is the digit in its column: 0 ones, 4 tenths, 3 hundredths and 4 thousandths is 0.434.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Point after the ones.",
+   "The number is 0.434."
+  ],
+  "answer": "4 tenths, 3 hundredths, 4 thousandths. The decimal is 0.434.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing parts in 0.137 = 0.1 + ? + ?.",
+  "steps": [
+   "Write 0.137 in a place value chart.",
+   "One part is 0.1: the 1 in the tenths.",
+   "The 3 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
+   "The 7 is in the thousandths: write 0, the point, two 0s, then the digit.",
+   "So 0.137 = 0.1 + 0.03 + 0.007."
+  ],
+  "why": "Each digit is worth that many of its column: 0.137 = 0.1 + 0.03 + 0.007.",
+  "say": [
+   "Find the part you know.",
+   "Find the digit left.",
+   "0.137 = 0.1 + 0.03 + 0.007."
+  ],
+  "answer": "0.137 = 0.1 + 0.03 + 0.007."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part in 0.137 = 0.1 + 0.02 + ?.",
+  "steps": [
+   "Write 0.137 in a place value chart. Write 0.1 and 0.02 under it.",
+   "Tenths: 1 take away 1 leaves 0.",
+   "Hundredths: 3 take away 2 leaves 1.",
+   "Thousandths: nothing to take away. 7 are left.",
+   "Write what is left as a decimal.",
+   "So 0.137 = 0.1 + 0.02 + 0.017."
+  ],
+  "why": "The parts together make the whole. What is left after we take away 0.1 and 0.02 is the missing part.",
+  "say": [
+   "Take away the parts you know.",
+   "Column by column.",
+   "The missing part is 0.017."
+  ],
+  "answer": "0.137 = 0.1 + 0.02 + 0.017."
+ },
+ "wedo-2": {
+  "goal": "We find: 7/10 + 3/100 + 9/1000 as a decimal.",
+  "steps": [
+   "7/10 is 7 tenths: write 7 in the tenths column.",
+   "3/100 is 3 hundredths: write 3 in the hundredths column.",
+   "9/1000 is 9 thousandths: write 9 in the thousandths column.",
+   "No whole ones: write 0 in the ones.",
+   "Put the decimal point after the ones.",
+   "So 7/10 + 3/100 + 9/1000 = 0.739."
+  ],
+  "why": "Each part is one digit in its column: 7/10 + 3/100 + 9/1000 = 0.739.",
+  "say": [
+   "One digit in each column.",
+   "Point after the ones.",
+   "The number is 0.739."
+  ],
+  "answer": "7/10 + 3/100 + 9/1000 = 0.739."
+ },
+ "youdo-0": {
+  "goal": "We find: the decimal shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Tenths: 2. Hundredths: 1. Thousandths: 6.",
+   "No ones: write 0 in the ones.",
+   "Put the decimal point after the ones.",
+   "So the decimal is 0.216."
+  ],
+  "why": "Each count is the digit in its column: 0 ones, 2 tenths, 1 hundredth and 6 thousandths is 0.216.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Point after the ones.",
+   "The number is 0.216."
+  ],
+  "answer": "The decimal is 0.216.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-1": {
+  "goal": "We decide: which decimal is 1 thousandth?",
+  "steps": [
+   "1 thousandth: 1 in the thousandths, the third place after the point.",
+   "a) 0.1: 1 tenth. No.",
+   "b) 0.01: 1 hundredth. No.",
+   "c) 0.001: 1 thousandth. Yes.",
+   "d) 1,000: one thousand, a whole number. No.",
+   "So circle c) 0.001."
+  ],
+  "why": "Thousandths are the third place after the decimal point.",
+  "say": [
+   "Thousandths: third place after the point.",
+   "0 in each empty place.",
+   "It is 0.001."
+  ],
+  "answer": "c) 0.001"
+ },
+ "youdo-2": {
+  "goal": "We find: each sum as a decimal.",
+  "steps": [
+   "0.5 + 0.06 + 0.008: write 5 in the tenths, 6 in the hundredths, 8 in the thousandths.",
+   "No whole ones: write 0 in the ones. Put the decimal point after the ones.",
+   "0.004 + 0.3: start with the biggest place. Write 3 in the tenths.",
+   "No hundredths: write 0. The 0 holds the place. Write 4 in the thousandths.",
+   "Write 0 in the ones. Put the decimal point after the ones.",
+   "So 0.5 + 0.06 + 0.008 = 0.568 and 0.004 + 0.3 = 0.304."
+  ],
+  "why": "Each part is one digit in its column.",
+  "say": [
+   "One digit in each column.",
+   "Start with the biggest place.",
+   "0.568 and 0.304."
+  ],
+  "answer": "0.568 and 0.304."
+ },
+ "exit-0": {
+  "goal": "We find: 6/10 + 2/100 + 5/1000 as a decimal.",
+  "steps": [
+   "6/10 is 6 tenths: write 6 in the tenths column.",
+   "2/100 is 2 hundredths: write 2 in the hundredths column.",
+   "5/1000 is 5 thousandths: write 5 in the thousandths column.",
+   "Look at the ones column. There are no whole ones.",
+   "So write 0 in the ones: 6/10 + 2/100 + 5/1000 = 0.625."
+  ],
+  "why": "Each part is one digit in its column: 6/10 + 2/100 + 5/1000 = 0.625.",
+  "say": [
+   "One digit in each column.",
+   "Point after the ones.",
+   "The number is 0.625."
+  ],
+  "answer": "6/10 + 2/100 + 5/1000 = 0.625.",
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [[{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.6??"], "hl": ["t"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.62?"], "hl": ["h"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.625"], "hl": ["th"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.625"], "hl": ["O"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.625"], "hl": ["O"], "h": 210}, {"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = 0.625"], "size": 32}]]
+ },
+ "exit-1": {
+  "goal": "We find: the number with 2 ones, 4 tenths and 2 thousandths.",
+  "steps": [
+   "2 ones: write 2 in the ones column.",
+   "4 tenths: write 4 in the tenths column.",
+   "No hundredths: write 0. The 0 holds the place.",
+   "Look at the thousandths column. There are 2 thousandths.",
+   "So write 2 in the thousandths column. The number is 2.402."
+  ],
+  "why": "The 0 keeps the 2 in the thousandths place.",
+  "say": [
+   "2 ones, then the point.",
+   "0 holds the hundredths place.",
+   "The number is 2.402."
+  ],
+  "answer": "The number is 2.402.",
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["2.???"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["2.4??"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["2.40?"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h th", "rows": ["2.40?"], "hl": ["th"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["2.402"], "hl": ["th"], "h": 210}, {"k": "eq", "rows": ["2.402"]}]]
+ },
+ "youdo-4": {
+  "goal": "We find: each sum as a decimal.",
+  "steps": [
+   "2 + 7/100 + 1/1000: 2 is 2 ones, 7/100 is 7 hundredths, 1/1000 is 1 thousandth.",
+   "No tenths: write 0. The 0 holds the place. Put the decimal point after the ones.",
+   "2/10 + 7/1000: 2/10 is 2 tenths, 7/1000 is 7 thousandths.",
+   "No ones and no hundredths: write 0 in each.",
+   "Put the decimal point after the ones.",
+   "So 2 + 7/100 + 1/1000 = 2.071 and 2/10 + 7/1000 = 0.207."
+  ],
+  "why": "Each fraction is one digit in its column. A 0 holds an empty place.",
+  "say": [
+   "One digit in each column.",
+   "0 in an empty place.",
+   "2.071 and 0.207."
+  ],
+  "answer": "2.071 and 0.207."
+ },
+ "youdo-5": {
+  "goal": "We find: the expanded form of 7.462, then 7.462 in words.",
+  "steps": [
+   "Write 7.462 in a place value chart.",
+   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
+   "Write each missing digit in its box.",
+   "Words: say the whole number, then \"and\".",
+   "Say the digits after the point as one number, then \"thousandths\".",
+   "So the boxes are 6 and 2. In words: seven and four hundred sixty-two thousandths."
+  ],
+  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
+  "say": [
+   "Each digit times its place.",
+   "Whole number, then \"and\".",
+   "Then say \"thousandths\"."
+  ],
+  "answer": "7.462 = 7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1000. Seven and four hundred sixty-two thousandths."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 624 + 758.",
+  "steps": [
+   "Write 624 and 758 in columns, ones under ones.",
+   "Ones: 4 + 8 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 2 + 5 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 6 + 7 = 13. Write 3. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: only the exchanged 1. Write 1.",
+   "So 624 + 758 = 1,382."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "624 + 758 = 1,382."
+  ],
+  "answer": "624 + 758 = 1,382."
+ },
+ "warm-2": {
+  "goal": "We find: 1 fourth of 20.",
+  "steps": [
+   "1 fourth means 1 of 4 equal parts.",
+   "Share 20 into 4 equal parts. Take 1 part.",
+   "So 20 ÷ 4 = 5. 1 fourth of 20 is 5."
+  ],
+  "why": "To find 1 fourth, share the whole into 4 equal parts and take 1 part.",
+  "say": [
+   "4 equal parts make the whole.",
+   "20 shared by 4 is 5."
+  ],
+  "answer": "1 fourth of 20 is 5.",
+  "pic": {
+   "fp": "9ivmjk",
+   "see": [
+    ["Draw one bar for 20. Cut it into 4 equal parts. Each part is 1 fourth.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "1/4", "o"], "shade": 0}]}],
+    ["Share 20 into the 4 parts, one at a time. Every part gets the same.", {"k": "grp", "n": 4, "each": 5, "as": "dot", "names": ["1/4", "1/4", "1/4", "1/4"]}],
+    ["So count the dots in 1 part. Write the number.", {"+": 1, "ring": [0]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "0.009: the 9 is in the thousandths. It is 9 thousandths. True.",
+   "0.05: the 5 is in the hundredths. It is 5 hundredths. False.",
+   "0.47 and 0.470: both have 4 tenths and 7 hundredths. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The column of a digit tells its value. A 0 at the end after the point does not change the value.",
+  "say": [
+   "Find the column of the digit.",
+   "0.05 is 5 hundredths.",
+   "0.47 is equal to 0.470."
+  ],
+  "answer": "True. False (0.05 = 5 hundredths). True.",
+  "pic": {
+   "fp": "4zedpd",
+   "make": [
+    ["Make 0.009. Put 9 counters in the thousandths column.", {"k": "pv", "cols": "O . t h th", "cnt": [{"th": 9}], "rows": ["0.009"]}],
+    ["Make 0.05. Put 5 counters in the same column as the digit 5. Read its name.", {"k": "pv", "cols": "O . t h th", "cnt": [{"h": 5}], "rows": ["0.05"]}],
+    ["Make 0.47 and then 0.470. Do you need different counters?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4, "h": 7}], "rows": ["0.47", "0.470"]}]
+   ],
+   "see": [
+    ["Write 0.009 in the chart. Which column is the 9 in?", {"k": "pv", "cols": "O . t h th", "ring": [[0, "th"]], "hl": ["th"], "rows": ["0.009"]}],
+    ["Write 0.05. Which column is the 5 in? Is it thousandths (th)?", {"k": "pv", "cols": "O . t h th", "ring": [[1, "h"]], "hl": ["th"], "rows": ["0.009", "0.05"]}],
+    ["Write 0.47 and 0.470. Look at each column. 0 thousandths add nothing.", {"k": "pv", "cols": "O . t h th", "hl": ["t", "h"], "rows": ["0.47", "0.470"]}],
+    ["So circle True or False for each one.", {"k": "eq", "rows": ["0.009 = 9 thousandths", "0.05 = 5 thousandths", "0.47 = 0.470"], "size": 32}]
+   ],
+   "write": [
+    {"k": "pv", "cols": "O . t h th", "ring": [[0, "th"]], "hl": ["th"], "rows": ["0.009"]},
+    {"k": "pv", "cols": "O . t h th", "ring": [[1, "h"]], "hl": ["th"], "rows": ["0.009", "0.05"]},
+    {"k": "pv", "cols": "O . t h th", "hl": ["t", "h"], "rows": ["0.47", "0.470"]},
+    {"k": "tab", "head": ["Sentence", "We found", "True or False"], "rows": [["0.009 = 9 thousandths", "9 thousandths", "True"], ["0.05 = 5 thousandths", "50 thousandths", "False"], ["0.47 = 0.470", "same value", "True"]], "hc": [2]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: who is right, Amir or Noor?",
+  "steps": [
+   "Amir: 0.5 + 0.004 = 0.504. Yes.",
+   "Noor: 0.4 + 0.104. Tenths: 4 + 1 = 5. Thousandths: 4.",
+   "0.4 + 0.104 = 0.504. Yes.",
+   "So both are right."
+  ],
+  "why": "A number can be split in different ways. Noor moved 1 tenth to the other part.",
+  "say": [
+   "Add the parts.",
+   "4 tenths and 1 tenth make 5.",
+   "Both make 0.504."
+  ],
+  "answer": "Both are right. 0.5 + 0.004 = 0.504 and 0.4 + 0.104 = 0.504.",
+  "pic": {
+   "fp": "o5i9gd",
+   "make": [
+    ["Make 0.504: 5 tenths and 4 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 5, "th": 4}], "rows": ["0.504"]}],
+    ["Amir: split the counters. Put 5 tenths in one row and 4 thousandths in the other.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 5}, {"th": 4}]}],
+    ["Noor: split them again. Put 4 tenths in one row. Put all the rest in the other.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}, {"t": 1, "th": 4}]}],
+    ["Put each pair of rows back together. Do you get 0.504 each time?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 5, "th": 4}]}]
+   ],
+   "see": [
+    ["Write 0.504 in the chart. This is the whole.", {"k": "pv", "cols": "O . t h th", "rows": [["whole", "0.504"]]}],
+    ["Write Amir's parts under it: 0.5 and 0.004. Add each column.", {"k": "pv", "cols": "O . t h th", "hl": ["t"], "rows": [["whole", "0.504"], ["Amir", "0.5"], ["Amir", "0.004"]]}],
+    ["Write Noor's parts: 0.4 and 0.104. Add each column. Look at the tenths: 4 and 1.", {"k": "pv", "cols": "O . t h th", "hl": ["t"], "rows": [["whole", "0.504"], ["Noor", "0.4"], ["Noor", "0.104"]]}],
+    ["So circle who is right. Their parts must make 0.504.", {"k": "cards", "items": ["Amir", "Noor", "both"]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the number at arrow A.",
+  "steps": [
+   "The ends are 0.770 and 0.780.",
+   "There are 10 equal steps. Each step is 0.001.",
+   "A is 3 steps after 0.770.",
+   "So count on: 0.771, 0.772, 0.773. A = 0.773."
+  ],
+  "why": "10 equal steps fill 10 thousandths, so each step is 1 thousandth.",
+  "say": [
+   "Each step is 1 thousandth.",
+   "Count 3 steps from 0.770.",
+   "A is 0.773."
+  ],
+  "answer": "A = 0.773.",
+  "pic": {
+   "fp": "v5bxmt",
+   "make": [
+    ["Make a floor line with 10 equal steps. Put cards 0.770 and 0.780 at the ends.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.770", "b"], [10, "0.780", "b"]]}],
+    ["Stand on 0.770. Take 1 step. Which number is this?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.770", "b"], [10, "0.780", "b"]], "jumps": [[0, 1, "?"]]}],
+    ["1 step is 1 thousandth. You are on 0.771. Now walk on to arrow A.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.770", "b"], [1, "0.771", "r"], [3, "A", "r"], [10, "0.780", "b"]], "jumps": [[0, 1, ""]]}]
+   ],
+   "see": [
+    ["Look at the line. It starts at 0.770 and ends at 0.780. Find arrow A.", {"k": "own", "marks": [["ring", 120, 2, 62, 62]], "crop": [-10, -6, 440, 170]}],
+    ["Count the equal steps from 0.770 to 0.780. How many are there?", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86 M75,86 Q91.0,112 107,86 M109,86 Q125.0,112 141,86 M143,86 Q159.0,112 175,86 M177,86 Q193.0,112 209,86 M211,86 Q227.0,112 243,86 M245,86 Q261.0,112 277,86 M279,86 Q295.0,112 311,86 M313,86 Q329.0,112 345,86 M347,86 Q363.0,112 379,86", "r"], ["t", 210, 136, "? steps", "r", 22]], "crop": [-10, -6, 440, 170]}],
+    ["There are 10 steps. From 770 to 780 thousandths is 10 thousandths. How big is 1 step?", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86 M75,86 Q91.0,112 107,86 M109,86 Q125.0,112 141,86 M143,86 Q159.0,112 175,86 M177,86 Q193.0,112 209,86 M211,86 Q227.0,112 243,86 M245,86 Q261.0,112 277,86 M279,86 Q295.0,112 311,86 M313,86 Q329.0,112 345,86 M347,86 Q363.0,112 379,86", "r"], ["t", 210, 136, "10 steps", "r", 22], ["t", 60, 48, "?", "r", 22]], "crop": [-10, -6, 440, 170]}],
+    ["Each step is 1 thousandth, 0.001.", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86", "r"], ["t", 74, 40, "0.001", "r", 20]], "crop": [-10, -6, 440, 170]}],
+    ["Take 1 step from 0.770. The next number is 0.771.", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86", "r"], ["t", 80, 136, "0.771", "r", 20]], "crop": [-10, -6, 440, 170]}],
+    ["So count on to arrow A. Write the number.", {"k": "own", "marks": [["path", "M41,86 Q57.0,112 73,86 M75,86 Q91.0,112 107,86 M109,86 Q125.0,112 141,86", "r"], ["t", 80, 136, "0.771", "r", 20], ["t", 146, 136, "?", "r", 24]], "crop": [-10, -6, 440, 170]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 120, 2, 62, 62]], "crop": [-10, -6, 440, 170]},
+    {"k": "own", "marks": [["path", "M40,86 Q57.0,112 74,86 M74,86 Q91.0,112 108,86 M108,86 Q125.0,112 142,86 M142,86 Q159.0,112 176,86 M176,86 Q193.0,112 210,86 M210,86 Q227.0,112 244,86 M244,86 Q261.0,112 278,86 M278,86 Q295.0,112 312,86 M312,86 Q329.0,112 346,86 M346,86 Q363.0,112 380,86", "r"], ["t", 210, 136, "10 steps", "r", 22], ["t", 68, 38, "0.001", "r", 20]], "crop": [-10, -6, 440, 170]},
+    {"k": "own", "marks": [["path", "M40,86 Q57.0,112 74,86 M74,86 Q91.0,112 108,86 M108,86 Q125.0,112 142,86", "r"], ["t", 142, 138, "?", "r", 26]], "crop": [-10, -6, 440, 188]},
+    {"k": "own", "marks": [["path", "M40,86 Q57.0,112 74,86 M74,86 Q91.0,112 108,86 M108,86 Q125.0,112 142,86", "r"], ["t", 72, 138, "0.771", "n", 24], ["line", 108, 102, 108, 150, "n"], ["t", 108, 164, "0.772", "n", 24], ["t", 146, 138, "0.773", "b", 26]], "crop": [-10, -6, 440, 188]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is 3 ones, 5 tenths and 1 thousandth the same as 3.51?",
+  "steps": [
+   "Write 3 ones and 5 tenths: 3.5.",
+   "There are no hundredths. Write 0 to hold the place.",
+   "The 1 goes in the thousandths.",
+   "In 3.51 the 1 is in the hundredths.",
+   "So circle No. The number is 3.501."
+  ],
+  "why": "A 0 holds the place when a column has no counters.",
+  "say": [
+   "There are 0 hundredths.",
+   "The 1 is in the thousandths.",
+   "The number is 3.501."
+  ],
+  "answer": "No. There are 0 hundredths. The number is 3.501.",
+  "pic": {
+   "fp": "l6naxp",
+   "make": [
+    ["Put down 3 ones and 5 tenths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 5}]}],
+    ["Put down 1 thousandth in the last column. How many hundredths are there?", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 5, "th": 1}], "hl": ["h"]}],
+    ["There are no hundredths. We need a digit to hold this place. Next, look at Dawood's number.", {"k": "pv", "cols": "O . t h th", "rows": ["3.5?1"], "hl": ["h"]}],
+    ["Build Dawood's 3.51 in counters under yours. Is the last counter in the same place?", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 5, "th": 1}, {"O": 3, "t": 5, "h": 1}], "hl": ["h", "th"]}]
+   ],
+   "see": [
+    ["Read what Dawood says. Point to 3 ones, 5 tenths and 1 thousandth.", {"k": "own", "marks": []}],
+    ["Write 3 ones and 5 tenths in the chart. Where does 1 thousandth go?", [{"k": "own", "marks": [], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["You", "3.5"]]}]],
+    ["1 thousandth goes in the last column. Look at the column with no digit.", [{"k": "own", "marks": [], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["You", "3.5?1"]], "hl": ["th"]}]],
+    ["Write Dawood's 3.51 under it. In which column is Dawood's 1?", [{"k": "own", "marks": [], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["You", "3.5?1"], ["Dawood", "3.51"]]}]],
+    ["Dawood's 1 is in the hundredths. It must be in the thousandths.", [{"k": "own", "marks": [], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["You", "3.5?1"], ["Dawood", "3.51"]], "ring": [[0, "th"], [1, "h"]]}]],
+    ["So circle Yes or No. Then write the digit for the hundredths and read your number.", [{"k": "pv", "cols": "O . t h th", "rows": [["You", "3.5?1"], ["Dawood", "3.51"]], "hl": ["h"]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["0"]
+ },
+ "youdo-3": {
+  "goal": "We find: the places of 0.532, 0.535 and 0.538 on the line.",
+  "steps": [
+   "10 equal steps go from 0.530 to 0.540.",
+   "Each step is 0.001.",
+   "0.532 is 2 steps after 0.530. Mark A.",
+   "0.535 is 5 steps after 0.530. Mark B.",
+   "So 0.538 is 8 steps after 0.530. Mark C there."
+  ],
+  "why": "The last digit is the thousandths. It tells how many steps to count.",
+  "say": [
+   "Each step is 1 thousandth.",
+   "A is 2 steps on.",
+   "B is 5 steps on.",
+   "C is 8 steps on."
+  ],
+  "answer": "A is on mark 2 after 0.530, B is on mark 5 (the middle) and C is on mark 8.",
+  "pic": {
+   "fp": "6f7p5x",
+   "make": [
+    ["Make a floor line with 10 equal steps. Put cards 0.530 and 0.540 at the ends.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.530", "b"], [10, "0.540", "b"]]}],
+    ["Stand on 0.530. Take 1 step. Which number is this?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.530", "b"], [10, "0.540", "b"]], "jumps": [[0, 1, "?"]]}],
+    ["1 step is 1 thousandth. You are on 0.531. Walk on to 0.532 and put card A down.", [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.530", "b"], [1, "0.531", "r"], [10, "0.540", "b"]], "jumps": [[0, 1, ""]]}, {"k": "cards", "items": ["A 0.532", "B 0.535", "C 0.538"], "now": [0]}]],
+    ["Go on with cards B and C. Count each step.", [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [], "pts": [[0, "0.530", "b"], [1, "0.531", "r"], [10, "0.540", "b"]], "jumps": [[0, 1, ""]]}, {"k": "cards", "items": ["A 0.532", "B 0.535", "C 0.538"], "now": [1, 2]}]]
+   ],
+   "see": [
+    ["Look at the line. It starts at 0.530 and ends at 0.540.", {"k": "own", "marks": [["ring", -8, 82, 96, 40], ["ring", 592, 82, 96, 40]], "crop": [-14, -8, 708, 166]}],
+    ["Count the equal steps from 0.530 to 0.540. How many are there?", {"k": "own", "marks": [["path", "M41,40 Q70,4 99,40 M101,40 Q130,4 159,40 M161,40 Q190,4 219,40 M221,40 Q250,4 279,40 M281,40 Q310,4 339,40 M341,40 Q370,4 399,40 M401,40 Q430,4 459,40 M461,40 Q490,4 519,40 M521,40 Q550,4 579,40 M581,40 Q610,4 639,40", "r"], ["t", 340, 136, "? steps", "r", 28]], "crop": [-14, -8, 708, 166]}],
+    ["There are 10 steps. 0.530 to 0.540 is 10 thousandths. How big is 1 step?", {"k": "own", "marks": [["path", "M41,40 Q70,4 99,40", "r"], ["t", 340, 136, "10 steps", "r", 28], ["t", 120, 18, "?", "r", 28]], "crop": [-14, -8, 708, 166]}],
+    ["1 step is 1 thousandth, 0.001. The first mark after 0.530 is 0.531.", {"k": "own", "marks": [["path", "M41,40 Q70,4 99,40", "r"], ["t", 146, 16, "0.001", "r", 26], ["t", 112, 130, "0.531", "r", 24], ["line", 100, 80, 100, 114, "r"]], "crop": [-14, -8, 708, 166]}],
+    ["Look at the last digits: 0.532, 0.535, 0.538. They tell how many steps to count from 0.530.", [{"k": "own", "marks": [["t", 112, 130, "0.531", "r", 24], ["line", 100, 80, 100, 114, "r"]], "crop": [-14, -8, 708, 166]}, {"k": "cards", "items": ["A 0.532", "B 0.535", "C 0.538"]}]],
+    ["So count the steps for each number. Mark A, B and C on the line.", [{"k": "own", "marks": [["t", 112, 130, "0.531", "r", 24], ["line", 100, 80, 100, 114, "r"]], "crop": [-14, -8, 708, 166]}, {"k": "cards", "items": ["A 0.532", "B 0.535", "C 0.538"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M41,40 Q70,4 99,40 M101,40 Q130,4 159,40 M161,40 Q190,4 219,40 M221,40 Q250,4 279,40 M281,40 Q310,4 339,40 M341,40 Q370,4 399,40 M401,40 Q430,4 459,40 M461,40 Q490,4 519,40 M521,40 Q550,4 579,40 M581,40 Q610,4 639,40", "r"], ["t", 340, 136, "10 steps", "r", 28]], "crop": [-14, -8, 708, 166]},
+    {"k": "own", "marks": [["path", "M41,40 Q70,4 99,40", "r"], ["t", 146, 16, "0.001", "r", 26], ["t", 112, 130, "0.531", "r", 24], ["line", 100, 80, 100, 114, "r"]], "crop": [-14, -8, 708, 166]},
+    {"k": "own", "marks": [["dot", 160, 60, "b"], ["t", 160, 26, "A", "b", 30], ["t", 160, 130, "0.532", "b", 26]], "crop": [-14, -8, 708, 166]},
+    {"k": "own", "marks": [["dot", 160, 60, "b"], ["t", 160, 26, "A", "b", 30], ["t", 160, 130, "0.532", "b", 26], ["dot", 340, 60, "b"], ["t", 340, 26, "B", "b", 30], ["t", 340, 130, "0.535", "b", 26]], "crop": [-14, -8, 708, 166]},
+    {"k": "own", "marks": [["dot", 160, 60, "b"], ["t", 160, 26, "A", "b", 30], ["t", 160, 130, "0.532", "b", 26], ["dot", 340, 60, "b"], ["t", 340, 26, "B", "b", 30], ["t", 340, 130, "0.535", "b", 26], ["dot", 520, 60, "b"], ["t", 520, 26, "C", "b", 30], ["t", 520, 130, "0.538", "b", 26]], "crop": [-14, -8, 708, 166]}
+   ]
+  }
+ }
+}

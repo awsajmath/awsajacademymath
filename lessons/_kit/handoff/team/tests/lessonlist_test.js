@@ -47,7 +47,7 @@ async function grade(p, g) {
 const blocksOf = p => p.evaluate(() => [...document.querySelectorAll('#maUnits [data-unit]')].map(e => e.dataset.unit));
 async function pick(p, sel) { await p.click(sel); await p.waitForTimeout(60); }
 // the pacing tabs (Tim, 4 Dec: the old look is back)
-async function setPace(p, pace) { await pick(p, `#maLessonList [data-pace-btn="${pace}"]`); }
+async function setPace(p, pace) { await pick(p, `#maUnits [data-pace-btn="${pace}"]`); }
 
 // everything the checks need from the block on screen
 const read = p => p.evaluate(() => {
@@ -56,10 +56,11 @@ const read = p => p.evaluate(() => {
     title: r.querySelector('.t b').textContent, hrefs: [...r.querySelectorAll('a.ll-b')].map(a => a.getAttribute('href')), hw: !!r.querySelector('[data-hw-lesson]') }));
   const seq = [...L.querySelectorAll('[data-lesson-row], [data-unit-card], [data-unit-stop]')].map(e => e.dataset.unitCard ? 'card:' + e.dataset.unitCard : e.dataset.unitStop ? 'stop:' + e.dataset.unitStop : 'row:' + (e.dataset.lessonUnit || ''));
   const bars = [...L.querySelectorAll('[data-glance-unit]')].map(e => { const r = e.getBoundingClientRect(); return { u: e.dataset.glanceUnit, from: +e.dataset.from, to: +e.dataset.to, l: r.left, r: r.right, t: Math.round(r.top) }; });
-  const counts = Object.fromEntries([...L.querySelectorAll('[data-pace-count]')].map(e => [e.dataset.paceCount, parseInt(e.textContent.replace(/\D+/g, ''), 10)]));
-  const pace = (L.querySelector('[data-pace]') || {}).dataset ? L.querySelector('[data-pace]').dataset.pace : '';
+  const U = document.querySelector('#maUnits');   // the pacing sits in the page header since 20 Dec (wave 2)
+  const counts = Object.fromEntries([...U.querySelectorAll('[data-pace-count]')].map(e => [e.dataset.paceCount, parseInt(e.textContent.replace(/\D+/g, ''), 10)]));
+  const pace = (U.querySelector('[data-pace]') || {}).dataset ? U.querySelector('[data-pace]').dataset.pace : '';
   const colors = [...L.querySelectorAll('[data-ucolor]')].map(e => [e.dataset.unitCard || e.dataset.unitStop || e.dataset.glanceUnit || e.dataset.lessonUnit, e.dataset.ucolor]);
-  return { rows, seq, bars, counts, pace, colors, text: document.querySelector('#maUnits').innerText, enrich: !L.querySelector('[data-pace]') };
+  return { rows, seq, bars, counts, pace, colors, text: document.querySelector('#maUnits').innerText, enrich: L.dataset.kind === 'enrich' };
 });
 // every lesson of a pacing (domain exams and MAP left out), as "week:index" like data-src
 const expected = (p, g, pace) => p.evaluate(([g, tr]) => { const pg = PAC.grades[g], out = [], kind = Object.values(pg.units).some(u => u.kind);
@@ -117,7 +118,9 @@ async function desktop(b) {
         const cards = R.seq.filter(s => s.startsWith('card:')).map(s => s.slice(5)), units = [...new Set(R.rows.filter(r => r.u).map(r => r.u))];
         ok(cards.length === units.length && units.every(u => cards.includes(u)), `${L}: one card per unit (${cards.length} cards, ${units.length} units)`);
         // counts: the tab says what is listed; no exams listed
-        if (!R.enrich) ok(R.counts[pace] === R.rows.length, `${L}: tab count ${R.counts[pace]} = ${R.rows.length} lessons listed`);
+        // re-audit 20 Dec (R01, home/when.js): the count is the domain's LESSONS; a lesson the calendar lists twice counts once
+        const nDist = new Set(R.rows.map(r => String(r.title || '').toLowerCase())).size;
+        if (!R.enrich) ok(R.counts[pace] === nDist, `${L}: tab count ${R.counts[pace]} = ${nDist} different lessons listed (${R.rows.length} rows)`);
         ok(!R.rows.some(r => /domain exam|^MAP\b/i.test(r.title)), `${L}: no domain exam or MAP rows`);
         // links
         const badL = R.rows.flatMap(r => r.hrefs).filter(h => !fileOk(h));
@@ -160,7 +163,7 @@ async function phone(b) {  // (the Group planner below the list is its own compo
     await grade(p, g);
     for (const blk of await blocksOf(p)) {
       await pick(p, `#maUnits [data-unit="${blk}"]`);
-      if (await p.$('#maLessonList [data-pace-btn]')) await setPace(p, 'Standard');
+      if (await p.$('#maUnits [data-pace-btn]')) await setPace(p, 'Standard');
       const r = await p.evaluate(() => {
         const d = document.documentElement.scrollWidth - innerWidth;
         const over = [...document.querySelectorAll('#maUnits *')].filter(e => { const r = e.getBoundingClientRect(); if (!r.width || !r.height) return false;

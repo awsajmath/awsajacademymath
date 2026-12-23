@@ -1,0 +1,458 @@
+{
+ "warm-1": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "Find 1 part: 20 ÷ 4 = 5.",
+   "3/4 is 3 parts: 3 × 5 = 15.",
+   "So 3/4 of 20 = 15."
+  ],
+  "why": "1 part is 5, and 3/4 is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 20 ÷ 4 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "3/4 of 20 is 15."
+  ],
+  "answer": "3/4 of 20 = 15."
+ },
+ "pre-0": {
+  "goal": "We find: 1 foot = ? inches.",
+  "steps": [
+   "Look at a foot ruler.",
+   "Count the inch marks from 0 to the end.",
+   "So 1 foot = 12 inches. Circle 12."
+  ],
+  "why": "12 inches make 1 foot.",
+  "say": [
+   "How many inches in 1 foot?",
+   "1 foot = 12 inches."
+  ],
+  "answer": "1 foot = 12 inches. Circle 12."
+ },
+ "pre-1": {
+  "goal": "We find: 1 yard = ? feet.",
+  "steps": [
+   "Lay foot rulers along a yardstick.",
+   "Count the rulers that fit.",
+   "So 1 yard = 3 feet. Circle 3."
+  ],
+  "why": "3 feet make 1 yard.",
+  "say": [
+   "How many feet in 1 yard?",
+   "1 yard = 3 feet."
+  ],
+  "answer": "1 yard = 3 feet. Circle 3."
+ },
+ "ido-0": {
+  "goal": "We find: 3 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Each row adds 12 inches. Do the same to both sides.",
+   "So 3 feet = 3 × 12 = 36 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 36 ÷ 12 = 3.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "3 feet = 36 inches."
+  ],
+  "answer": "3 feet = 36 inches."
+ },
+ "ido-1": {
+  "goal": "We find: 6 yards = ? feet.",
+  "steps": [
+   "1 yard = 3 feet.",
+   "Yards to feet is big to small, so multiply.",
+   "So 6 yards = 6 × 3 = 18 feet."
+  ],
+  "why": "Each yard is 3 feet. Check: 18 ÷ 3 = 6.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Big to small: multiply.",
+   "6 yards = 18 feet."
+  ],
+  "answer": "6 yards = 18 feet."
+ },
+ "ido-2": {
+  "goal": "We find: 48 inches = ? feet.",
+  "steps": [
+   "12 inches = 1 foot.",
+   "How many groups of 12 inches are in 48 inches?",
+   "Inches to feet is small to big, so divide.",
+   "So 48 inches = 48 ÷ 12 = 4 feet."
+  ],
+  "why": "4 groups of 12 inches make 48 inches. Check: 4 × 12 = 48.",
+  "say": [
+   "12 inches = 1 foot.",
+   "Small to big: divide.",
+   "48 inches = 4 feet."
+  ],
+  "answer": "48 inches = 4 feet."
+ },
+ "wedo-0": {
+  "goal": "We find: 5 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 5 feet = 5 × 12 = 60 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 60 ÷ 12 = 5.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "5 feet = 60 inches."
+  ],
+  "answer": "5 feet = 60 inches."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 yards = ? feet.",
+  "steps": [
+   "1 yard = 3 feet.",
+   "Yards to feet is big to small, so multiply.",
+   "So 4 yards = 4 × 3 = 12 feet."
+  ],
+  "why": "Each yard is 3 feet. Check: 12 ÷ 3 = 4.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Big to small: multiply.",
+   "4 yards = 12 feet."
+  ],
+  "answer": "4 yards = 12 feet."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 miles = ? feet.",
+  "steps": [
+   "1 mile = 5,280 feet.",
+   "Miles to feet is big to small, so multiply.",
+   "So 2 miles = 2 × 5,280 = 10,560 feet."
+  ],
+  "why": "Each mile is 5,280 feet. Check: 10,560 ÷ 5,280 = 2.",
+  "say": [
+   "1 mile = 5,280 feet.",
+   "Big to small: multiply.",
+   "2 miles = 10,560 feet."
+  ],
+  "answer": "2 miles = 10,560 feet."
+ },
+ "wedo-3": {
+  "goal": "We find: 9 feet = ? yards.",
+  "steps": [
+   "3 feet = 1 yard.",
+   "How many groups of 3 feet are in 9 feet?",
+   "Feet to yards is small to big, so divide.",
+   "So 9 feet = 9 ÷ 3 = 3 yards."
+  ],
+  "why": "3 groups of 3 feet make 9 feet. Check: 3 × 3 = 9.",
+  "say": [
+   "3 feet = 1 yard.",
+   "Small to big: divide.",
+   "9 feet = 3 yards."
+  ],
+  "answer": "9 feet = 3 yards."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 2 feet = 2 × 12 = 24 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 24 ÷ 12 = 2.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "2 feet = 24 inches."
+  ],
+  "answer": "2 feet = 24 inches."
+ },
+ "youdo-1": {
+  "goal": "We find: 3 yards = ? feet.",
+  "steps": [
+   "1 yard = 3 feet.",
+   "Yards to feet is big to small, so multiply.",
+   "So 3 yards = 3 × 3 = 9 feet."
+  ],
+  "why": "Each yard is 3 feet. Check: 9 ÷ 3 = 3.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Big to small: multiply.",
+   "3 yards = 9 feet."
+  ],
+  "answer": "3 yards = 9 feet."
+ },
+ "youdo-2": {
+  "goal": "We find: 1 yard = ? inches.",
+  "steps": [
+   "1 yard is 3 feet.",
+   "Each foot is 12 inches.",
+   "So 1 yard = 36 inches."
+  ],
+  "why": "3 groups of 12 make 36.",
+  "say": [
+   "How many inches in 1 yard?",
+   "1 yard = 36 inches."
+  ],
+  "answer": "1 yard = 36 inches."
+ },
+ "youdo-3": {
+  "goal": "We find: 72 inches = ? feet.",
+  "steps": [
+   "12 inches = 1 foot.",
+   "How many groups of 12 inches are in 72 inches?",
+   "Inches to feet is small to big, so divide.",
+   "So 72 inches = 72 ÷ 12 = 6 feet."
+  ],
+  "why": "6 groups of 12 inches make 72 inches. Check: 6 × 12 = 72.",
+  "say": [
+   "12 inches = 1 foot.",
+   "Small to big: divide.",
+   "72 inches = 6 feet."
+  ],
+  "answer": "72 inches = 6 feet."
+ },
+ "youdo-4": {
+  "goal": "We find: 15 feet = ? yards.",
+  "steps": [
+   "3 feet = 1 yard.",
+   "How many groups of 3 feet are in 15 feet?",
+   "Feet to yards is small to big, so divide.",
+   "So 15 feet = 15 ÷ 3 = 5 yards."
+  ],
+  "why": "5 groups of 3 feet make 15 feet. Check: 5 × 3 = 15.",
+  "say": [
+   "3 feet = 1 yard.",
+   "Small to big: divide.",
+   "15 feet = 5 yards."
+  ],
+  "answer": "15 feet = 5 yards."
+ },
+ "exit-0": {
+  "goal": "We find: 8 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 8 feet = 8 × 12 = 96 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 96 ÷ 12 = 8.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "8 feet = 96 inches."
+  ],
+  "answer": "8 feet = 96 inches.",
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "rule", "hi": 12, "unit": "in", "obj": [0, 12, "1 foot"]}, [{"k": "bar", "rows": [{"lab": "", "n": [8, 12, "12", "b"], "top": "8 feet", "under": [[0, 7, "? inches"]]}]}, {"k": "gk", "p": [["eq", "8 × 12 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "n": [8, 12, "12", "b"], "top": "8 feet", "under": [[0, 7, "96 inches"]]}]}, {"k": "gk", "p": [["eq", "8 × 12 = {b:96} inches", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 24 feet = ? yards.",
+  "steps": [
+   "3 feet = 1 yard.",
+   "How many groups of 3 feet are in 24 feet?",
+   "Feet to yards is small to big, so divide.",
+   "So 24 feet = 24 ÷ 3 = 8 yards."
+  ],
+  "why": "8 groups of 3 feet make 24 feet. Check: 8 × 3 = 24.",
+  "say": [
+   "3 feet = 1 yard.",
+   "Small to big: divide.",
+   "24 feet = 8 yards."
+  ],
+  "answer": "24 feet = 8 yards.",
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "n": [3, 1, "1 foot", "b"], "top": "1 yard"}]}, {"k": "bar", "rows": [{"lab": "", "n": [24, 1, "", "b"], "top": "24 feet"}]}, [{"k": "line", "lo": 0, "hi": 24, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""]]}, {"k": "gk", "p": [["eq", "24 ÷ 3 = [?]", 38]]}], [{"k": "line", "lo": 0, "hi": 24, "step": 3, "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"], [21, 24, "8"]]}, {"k": "gk", "p": [["eq", "24 ÷ 3 = {b:8} yards", 38]]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: how many inches they jump in all.",
+  "steps": [
+   "Add in the same unit: 6 feet + 5 feet = 11 feet.",
+   "1 foot = 12 inches. Big to small: multiply.",
+   "10 × 12 = 120. 1 × 12 = 12.",
+   "So 11 feet = 120 + 12 = 132 inches."
+  ],
+  "why": "11 groups of 12 inches make 132 inches. Check: 72 + 60 = 132.",
+  "say": [
+   "Add the feet: 11.",
+   "Multiply by 12.",
+   "They jump 132 inches."
+  ],
+  "answer": "6 feet + 5 feet = 11 feet, and 11 feet = 132 inches.",
+  "pic": {
+   "fp": "yuugu",
+   "make": [
+    ["Lay 6 one-foot rulers for Ali. Lay 5 more for Omar.", {"k": "bar", "rows": [{"parts": [[1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "g"], [1, "1 ft", "g"], [1, "1 ft", "g"], [1, "1 ft", "g"], [1, "1 ft", "g"]], "under": [[0, 5, "Ali"], [6, 10, "Omar"]]}]}],
+    ["Each ruler is 12 inches. Write 12 on each one.", {"k": "bar", "rows": [{"parts": [[1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"]], "under": [[0, 5, "Ali"], [6, 10, "Omar"]]}]}],
+    ["Put 10 rulers together: 10 × 12 = 120 inches. 1 ruler more is 12 inches.", {"k": "bar", "rows": [{"parts": [[1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"]], "under": [[0, 9, "120"], [10, 10, "12"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 6 feet and 5 feet.", {"k": "story", "nums": ["6 feet", "5 feet"], "q": "How many inches do they jump in all?"}],
+    ["Draw the 2 jumps in feet. Put them together: 6 + 5 = 11 feet.", {"k": "bar", "rows": [{"top": "11 feet", "parts": [[6, "Ali 6 feet", "o"], [5, "Omar 5 feet", "g"]]}]}],
+    ["1 foot is 12 inches. Draw 11 groups of 12 inches.", {"k": "bar", "rows": [{"top": "11 feet", "n": [11, 12, "12", "o"]}]}],
+    ["Split 11 into 10 and 1. 10 × 12 = 120 and 1 × 12 = 12.", {"+": 1, "rows": [{"top": "11 feet", "parts": [[12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "g"]], "under": [[0, 9, "120"], [10, 10, "12"]]}]}],
+    ["So add the 2 parts. Write the feet, then the inches.", [{"k": "bar", "rows": [{"top": "11 feet", "parts": [[12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "g"]], "under": [[0, 9, "120"], [10, 10, "12"]]}]}, {"k": "eq", "rows": ["120 + 12 = ? inches"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: >, < or = for 4 feet and 50 inches.",
+  "steps": [
+   "Use the same unit: 1 foot = 12 inches.",
+   "4 feet = 4 × 12 = 48 inches.",
+   "Compare 48 inches and 50 inches.",
+   "So 4 feet < 50 inches. Circle <."
+  ],
+  "why": "48 is less than 50.",
+  "say": [
+   "Same unit first.",
+   "4 feet = 48 inches.",
+   "Circle <."
+  ],
+  "answer": "4 feet < 50 inches. Circle <.",
+  "pic": {
+   "fp": "1fxwvcy",
+   "make": [
+    ["Take a 1-foot ruler. It is 12 inches.", {"k": "rule", "hi": 12, "unit": "in"}],
+    ["Lay 4 rulers in a row for 4 feet.", {"k": "bar", "rows": [{"lab": "4 feet", "n": [4, 12, "12 in", "o"]}]}],
+    ["Lay a tape of 50 inches under them. Start at the same place. Which is longer?", {"k": "bar", "rows": [{"lab": "4 feet", "n": [4, 12, "12 in", "o"]}, {"lab": "tape", "parts": [[50, "50 in", "g"]]}]}]
+   ],
+   "see": [
+    ["Use the same unit. 1 foot is 12 inches: jump 12.", {"k": "line", "lo": 0, "hi": 60, "step": 2, "lab": [0, 12, 60], "jumps": [[0, 12, "+ 12"]]}],
+    ["4 feet is 4 jumps of 12: 12, 24, 36, 48.", {"k": "line", "lo": 0, "hi": 60, "step": 2, "lab": [0, 12, 24, 36, 48, 60], "jumps": [[0, 12, "+ 12"], [12, 24, "+ 12"], [24, 36, "+ 12"], [36, 48, "+ 12"]]}],
+    ["Mark 4 feet at 48 inches. Mark 50 inches.", {"k": "line", "lo": 0, "hi": 60, "step": 2, "lab": [0, 12, 24, 36, 60], "pts": [[48, "48", "o"], [50, "50", "g"]]}],
+    ["So compare 48 and 50. Circle the sign.", [{"k": "line", "lo": 44, "hi": 54, "step": 1, "lab": 2, "pts": [[48, "4 feet", "o"], [50, "50 inches", "g"]]}, {"k": "eq", "rows": ["4 feet ? 50 inches"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many feet of rope are left.",
+  "steps": [
+   "The cut is in feet, so use feet. 1 yard = 3 feet.",
+   "7 yards = 7 × 3 = 21 feet.",
+   "Ali cuts off 5 feet: 21 − 5.",
+   "So 16 feet of rope are left."
+  ],
+  "why": "21 − 5 = 16. Check: 16 + 5 = 21.",
+  "say": [
+   "Change yards to feet.",
+   "21 − 5.",
+   "16 feet are left."
+  ],
+  "answer": "16 feet of rope are left.",
+  "pic": {
+   "fp": "1l3xjpm",
+   "make": [
+    ["Lay 7 strips of 1 yard end to end. This is the rope.", {"k": "bar", "rows": [{"n": [7, 3, "1 yard", "o"]}]}],
+    ["1 yard is 3 feet. Cut each strip into 3 equal parts.", {"k": "bar", "rows": [{"n": [21, 1, "", "o"], "under": [[0, 2, "1 yard"], [3, 5, "1 yard"], [6, 8, "1 yard"], [9, 11, "1 yard"], [12, 14, "1 yard"], [15, 17, "1 yard"], [18, 20, "1 yard"]]}]}],
+    ["Take away 5 feet. Count the feet that are left.", {"k": "bar", "rows": [{"n": [21, 1, "", "o"], "gone": 5, "under": [[0, 15, "?"], [16, 20, "5 feet"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 7 yards and 5 feet.", {"k": "story", "nums": ["7 yards", "5 feet"], "q": "How many feet of rope are left?"}],
+    ["Draw 7 yards. Each yard is 3 feet.", {"k": "bar", "rows": [{"top": "7 yards", "n": [7, 3, "3 feet", "o"]}]}],
+    ["Jump 3 feet for each yard: 7 × 3 = 21 feet.", {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"], [12, 15, "+ 3"], [15, 18, "+ 3"], [18, 21, "+ 3"]]}],
+    ["Ali cuts off 5 feet. Jump back 5 from 21.", {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": 3, "jumps": [[21, 16, "− 5"]], "pts": [[16, "?", "g"]]}],
+    ["So write how many feet are left.", {"k": "bar", "rows": [{"top": "21 feet", "parts": [[16, "?", "w"], [5, "", "o", "x"]], "under": [[1, 1, "5 feet"]]}]}]
+   ]
+  },
+  "fill": ["16"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many laps make 1 mile.",
+  "steps": [
+   "1 mile = 1,760 yards. 1 lap is 440 yards.",
+   "Count in 440s to 1,760: 440, 880, 1,320, 1,760. Count the jumps.",
+   "So 1,760 ÷ 440 = 4 laps."
+  ],
+  "why": "4 × 440 = 1,760 yards, and that is 1 mile.",
+  "say": [
+   "1 mile = 1,760 yards.",
+   "Count in 440s.",
+   "It is 4 laps."
+  ],
+  "answer": "There are 4 laps in 1 mile.",
+  "pic": {
+   "fp": "12ptlme",
+   "make": [
+    ["Cut a long strip for 1 mile. Write 1,760 yards on it.", {"k": "bar", "rows": [{"lab": "1 mile", "parts": [[1760, "1,760 yards", "o"]]}]}],
+    ["Cut a strip for 1 lap: 440 yards. Lay it under the mile.", {"k": "bar", "rows": [{"lab": "1 mile", "parts": [[1760, "1,760 yards", "o"]]}, {"lab": "laps", "parts": [[440, "440", "g"], [1320, "", "w", "d"]]}]}],
+    ["Lay more laps end to end until they reach the end of the mile. Count them.", {"k": "bar", "rows": [{"lab": "1 mile", "parts": [[1760, "1,760 yards", "o"]]}, {"lab": "laps", "parts": [[440, "440", "g"], [440, "440", "g"], [880, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 440 yards and 1,760 yards.", {"k": "story", "nums": ["1 lap: 440 yards", "1 mile: 1,760 yards"], "q": "How many laps are in 1 mile?"}],
+    ["Draw a line from 0 to 1,760 yards. 1 lap is a jump of 440.", {"k": "line", "lo": 0, "hi": 1760, "step": 440, "lab": [0, 440, 1760], "jumps": [[0, 440, "+ 440"]]}],
+    ["Keep jumping 440 to the end: 440, 880, 1,320, 1,760.", {"k": "line", "lo": 0, "hi": 1760, "step": 440, "lab": 440, "jumps": [[0, 440, "+ 440"], [440, 880, "+ 440"], [880, 1320, "+ 440"], [1320, 1760, "+ 440"]]}],
+    ["So count the jumps. Write how many laps.", [{"k": "line", "lo": 0, "hi": 1760, "step": 440, "lab": 440, "jumps": [[0, 440, ""], [440, 880, ""], [880, 1320, ""], [1320, 1760, ""]]}, {"k": "eq", "rows": ["1,760 ÷ 440 = ?"]}]]
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 12 = ?",
+  "steps": [
+   "Count in 12s, 8 times: 12, 24, 36, 48, 60, 72, 84, 96.",
+   "That is 8 jumps.",
+   "So 8 × 12 = 96."
+  ],
+  "why": "8 jumps of 12 land on 96.",
+  "say": [
+   "Count in 12s, 8 times.",
+   "8 × 12 = 96."
+  ],
+  "answer": "8 × 12 = 96."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 12 = ?",
+  "steps": [
+   "Count in 12s, 4 times: 12, 24, 36, 48.",
+   "That is 4 jumps.",
+   "So 4 × 12 = 48."
+  ],
+  "why": "4 jumps of 12 land on 48.",
+  "say": [
+   "Count in 12s, 4 times.",
+   "12, 24, 36, 48.",
+   "4 × 12 = 48."
+  ],
+  "answer": "4 × 12 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 3,508 − 1,276 = .",
+  "steps": [
+   "Write 3,508 over 1,276, ones under ones.",
+   "Ones: 8 − 6 = 2.",
+   "Tens: 0 is less than 7. Exchange 1 hundred: 10 − 7 = 3.",
+   "Hundreds: 4 − 2 = 2.",
+   "Thousands: 3 − 1 = 2.",
+   "So 3,508 − 1,276 = 2,232."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "3,508 − 1,276 = 2,232."
+  ],
+  "answer": "3,508 − 1,276 = 2,232."
+ },
+ "warm-3": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "A right angle is 90°.",
+   "One part is 60°. Take it away from 90°.",
+   "So 90° − 60° = 30°. The missing angle is 30°."
+  ],
+  "why": "The 2 parts fill the right angle. Together they make 90°.",
+  "say": [
+   "A right angle is 90 degrees.",
+   "90 take away 60 is 30.",
+   "The angle is 30 degrees."
+  ],
+  "answer": "The missing angle is 30°, because 60° + 30° = 90°.",
+  "pic": {
+   "fp": "10ey2ac",
+   "see": [
+    ["Look at the small square in the corner. It means a right angle: 90°.", {"k": "own", "marks": [["ring", 14, 144, 28, 28]], "crop": [-4, -4, 190, 182]}],
+    ["The line cuts the 90° into 2 parts. One part is 60°. The other part is ?", [{"k": "own", "marks": [["ring", 78.5, 105, 44, 28], ["ring", 30.1, 59, 28, 30]], "crop": [-4, -4, 190, 182], "h": 210}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [30, "?", "w"]], "top": "90°"}]}]],
+    ["So take 60° away from 90° to find the missing angle.", [{"k": "own", "marks": [["ring", 30.1, 59, 28, 30]], "crop": [-4, -4, 190, 182], "h": 210}, {"k": "eq", "rows": ["90° − 60° = ?"]}]]
+   ]
+  },
+  "fill": ["30", "30"]
+ }
+}

@@ -1,0 +1,58 @@
+/* cpa: Make it, See it, Write it chips and the exit-ticket pill (L6; cpa.js). Colors match the Steps stage tags:
+   Make it green (hands-on), See it purple (picture), Write it blue (numbers). */
+.bar .cpa-chips{display:flex;align-items:center;gap:8px;margin:0 auto 0 28px}
+.bar .cpa-chip{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 18px 0 6px;border:0;border-radius:23px;background:#fff;color:#1d2733;font:700 22px/1 Lexend,sans-serif;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.bar .cpa-chip b{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;color:#fff;font-size:18px}
+.bar .cpa-make b{background:#2E7D32}.bar .cpa-see b{background:#6A1B9A}.bar .cpa-write b{background:#1565C0}
+.bar .cpa-chip:hover,.bar .cpa-chip:focus-visible{outline:3px solid #FFE08A;outline-offset:1px}
+.bar .cpa-sep{font-style:normal;font-size:26px;opacity:.85}
+.cpa-tickrow{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.cpa-pill{display:inline-block;padding:6px 18px;border:3px solid #2E7D32;border-radius:999px;background:#E8F5E9;color:#1B5E20;font:700 20px/1.2 Lexend,sans-serif;white-space:nowrap}
+section > .cpa-pill{position:absolute;right:40px;bottom:24px}
+@media print{.cpa-chips,.cpa-pill{display:none!important}}
+/* the Steps: stage tag on each step, "Make it if you need to" line */
+.cpa-tag{display:flex;align-items:center;gap:.35em;margin:0 0 .3em;width:max-content;font:800 .55em/1 Lexend,sans-serif;letter-spacing:.06em}
+.ps-big .ps-w>.cpa-tag+br{display:none}
+.cpa-tag i{font-style:normal;font-weight:700;letter-spacing:0;color:#fff;padding:.18em .5em;border-radius:999px}
+.cpa-t-make b{color:#2E7D32}.cpa-t-make i{background:#2E7D32}
+.cpa-t-see b{color:#6A1B9A}.cpa-t-see i{background:#6A1B9A}
+.cpa-t-write b{color:#1565C0}.cpa-t-write i{background:#1565C0}
+.ps-layer .cpa-pic{display:flex;justify-content:center;align-items:center;width:100%;height:100%}
+.ps-layer .cpa-pic>.pvis,.ps-layer .cpa-pic>svg{max-width:100%;max-height:100%}
+.ps-layer .cpa-pic svg{max-width:100%;height:auto;max-height:calc(var(--psf, 28px) * 11)}   /* the slide's own picture is never cut at the bottom */
+.cpa-fold{display:block;width:calc(100% - 1em);margin:.3em .5em;padding:.35em .7em;text-align:left;border:2px dashed #2E7D32;border-radius:.4em;background:#F1F8F1;color:#1B5E20;font:600 calc(var(--psf, 28px) * .8)/1.2 Lexend,sans-serif;cursor:pointer}
+.cpa-fold small{font-weight:400;color:#33691E;font-size:.85em}
+.ps-layer.ps-new .ps-big:has(.cpa-fold){flex-direction:column;align-items:stretch;gap:.4em}
+.ps-layer.ps-new .ps-big .cpa-fold{width:100%;margin:0}
+/* a Make it / See it step with no picture: the step in the middle, the whole width (no empty half) */
+.ps-layer.ps-new.cpa-ownpic:not(.ps-all) .ps-cardpic{display:none}
+.ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-parts{display:none}
+.ps-layer.cpa-gaps .ps-tabs{display:none}   /* one picture for the whole problem: no Part 1 / Part 2 */
+.ps-layer.cpa-ownpic .ps-cardpic{display:none}   /* the step has its own picture: the card's does not cover it */
+.ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-stepnav{grid-column:1 / -1;grid-row:2;justify-self:center;width:min(100%,36em)}
+.ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-dots{grid-column:1 / -1}
+/* a type's own Make it / See it picture (cpa_types.js): as big as its half allows */
+.ps-layer .cpa-own svg{width:100%;height:100%;max-height:calc(var(--psf, 28px) * 13)}
+.ps-layer.ps-new.cpa-on .ps-parts:has(.cpa-own){align-self:stretch}
+/* the stage chips inside the Steps' head */
+.ps-head .cpa-stages{display:flex;align-items:center;gap:6px;margin:0 auto 0 12px}
+.ps-head .cpa-chip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px 0 5px;border:2px solid #CBD3DD;border-radius:22px;background:#fff;color:#1d2733;font:700 calc(var(--psf, 28px) * .55)/1 Lexend,sans-serif;cursor:pointer}
+.ps-head .cpa-chip b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;font-size:15px}
+.ps-head .cpa-make b{background:#2E7D32}.ps-head .cpa-see b{background:#6A1B9A}.ps-head .cpa-write b{background:#1565C0}
+.ps-head .cpa-chip.cpa-now{border-color:#C98A00;background:#FFF6D6;box-shadow:0 0 0 2px #FFE08A}
+.ps-head .cpa-sep{font-style:normal;color:#5F6B7A}
+
+/* Know it (4th stage): gold. The class echo in short chunks, then the answer sentence */
+.bar .cpa-know b,.ps-head .cpa-know b{background:#B8860B}
+.cpa-t-know b{color:#8E5B00}.cpa-t-know i{background:#B8860B}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-note.cpa-know{background:#FFF8E1;border:.12em solid #B8860B;border-left-width:.25em;width:100%}
+.ps-note.cpa-know .ps-n{background:#B8860B;border-color:#B8860B;color:#fff}
+.ps-note.cpa-know{max-width:100%;box-sizing:border-box}
+.ps-note.cpa-know .ps-w{display:flex;flex-direction:column;gap:.15em;min-width:0}
+.cpa-echo-h{font-size:.6em;color:#5F6B7A;font-weight:600;margin-top:.1em}
+.cpa-echo{display:block;font-size:1.2em;font-weight:700}
+.ps-note .ps-n.cpa-n2{font-size:.72em}
+.cpa-ans{display:block;margin-top:.35em;font-size:1.1em}
+/* Read and Circle steps (22 Dec): the problem line itself is marked */
+.ps-layer .ps-qt.cpa-readq{outline:.12em solid var(--now,#C98A00);outline-offset:.3em;border-radius:.2em;background:#FFFBF0}
+.ps-layer .cpa-ring{display:inline-block;border:.11em solid #d62828;border-radius:1em;padding:0 .3em;margin:-.11em .06em;line-height:1.25}

@@ -1,0 +1,2550 @@
+{
+ "counting-place-value": {
+  "PK": [
+   {
+    "slug": "pk-match-objects",
+    "why": "entry point: same and different"
+   },
+   {
+    "slug": "pk-sort-objects-to-a-type",
+    "why": "make a set to count"
+   },
+   {
+    "slug": "pk-compare-amounts",
+    "why": "more and fewer by matching"
+   },
+   {
+    "slug": "pk-find-1-2-and-3",
+    "why": "first counting"
+   },
+   {
+    "slug": "pk-represent-1-2-and-3",
+    "why": "show 1, 2, 3"
+   },
+   {
+    "slug": "pk-find-4-and-5",
+    "why": ""
+   },
+   {
+    "slug": "pk-1-more",
+    "why": "needed before 1 less"
+   },
+   {
+    "slug": "pk-introduce-zero",
+    "why": "zero before taking 1 from 1"
+   },
+   {
+    "slug": "pk-1-less",
+    "why": "moved after 1 more and zero"
+   },
+   {
+    "slug": "pk-subitise-0-to-5",
+    "why": "see amounts without counting"
+   },
+   {
+    "slug": "pk-represent-0-to-5",
+    "why": "numerals 0 to 5"
+   },
+   {
+    "slug": "pk-find-6-7-and-8",
+    "why": "fills the 5 to 9 gap"
+   },
+   {
+    "slug": "pk-represent-6-7-and-8",
+    "why": "first ten frame"
+   },
+   {
+    "slug": "pk-find-9-and-10",
+    "why": ""
+   },
+   {
+    "slug": "pk-represent-9-and-10",
+    "why": "show and read 9, 10"
+   },
+   {
+    "slug": "pk-compare-numbers-to-10",
+    "why": ""
+   },
+   {
+    "slug": "pk-build-numbers-beyond-10-10-13",
+    "why": "needed before 14 to 20"
+   },
+   {
+    "slug": "pk-build-numbers-beyond-10-14-20",
+    "why": ""
+   },
+   {
+    "slug": "pk-continue-patterns-beyond-10-14-20",
+    "why": "missing numbers to 20"
+   },
+   {
+    "slug": "pk-verbal-counting-patterns",
+    "why": ""
+   }
+  ],
+  "K": [
+   {
+    "slug": "k-sort-objects",
+    "why": "moved from last to first (not in plan"
+   },
+   {
+    "slug": "k-count-objects",
+    "why": ""
+   },
+   {
+    "slug": "k-count-objects-from-a-larger-group",
+    "why": "KEEP: plan drops it; K.CC.B.5"
+   },
+   {
+    "slug": "k-represent-objects",
+    "why": "ten frame and numeral"
+   },
+   {
+    "slug": "k-recognise-numbers-as-words",
+    "why": "number words, for ELL and G1"
+   },
+   {
+    "slug": "k-count-on-from-any-number",
+    "why": "K.CC.A.2; needed for adding"
+   },
+   {
+    "slug": "k-count-backwards-within-10",
+    "why": "needed for subtracting"
+   },
+   {
+    "slug": "k-fewer-more-same",
+    "why": "words before signs (not in plan"
+   },
+   {
+    "slug": "k-less-than-greater-than-equal-to",
+    "why": ""
+   },
+   {
+    "slug": "k-compare-numbers",
+    "why": ""
+   },
+   {
+    "slug": "k-the-number-line",
+    "why": "first number line, to 10"
+   },
+   {
+    "slug": "k-count-within-20",
+    "why": ""
+   },
+   {
+    "slug": "k-understand-10",
+    "why": "10 ones make 1 ten"
+   },
+   {
+    "slug": "k-understand-11-12-and-13",
+    "why": "needed before 14 to 16"
+   },
+   {
+    "slug": "k-understand-14-15-and-16",
+    "why": "moved before counting to 100"
+   },
+   {
+    "slug": "k-understand-17-18-and-19",
+    "why": "KEEP: plan drops it; K.NBT.A.1"
+   },
+   {
+    "slug": "k-1-more-and-1-less",
+    "why": ""
+   },
+   {
+    "slug": "k-the-number-line-to-20",
+    "why": "line from 10 to 20"
+   },
+   {
+    "slug": "k-count-from-20-to-50",
+    "why": "fills the 20 to 50 gap"
+   },
+   {
+    "slug": "k-20-30-40-and-50",
+    "why": "from 1 ten to many tens"
+   },
+   {
+    "slug": "k-count-from-50-to-100",
+    "why": ""
+   },
+   {
+    "slug": "k-tens-to-100",
+    "why": ""
+   }
+  ],
+  "G1": [
+   {
+    "slug": "g1-numbers-to-20",
+    "why": ""
+   },
+   {
+    "slug": "k-compare-numbers-to-20",
+    "why": "from K: 1.NBT.B.3"
+   },
+   {
+    "slug": "k-groups-of-tens-and-ones",
+    "why": "from K: easy start, 1.NBT.B.2"
+   },
+   {
+    "slug": "k-partition-into-tens-and-ones",
+    "why": "from K: 1.NBT.B.2"
+   },
+   {
+    "slug": "g1-count-objects-to-100-by-making-10s",
+    "why": ""
+   },
+   {
+    "slug": "g1-recognise-tens-and-ones",
+    "why": ""
+   },
+   {
+    "slug": "g1-use-a-place-value-chart",
+    "why": ""
+   },
+   {
+    "slug": "g1-partition-numbers-to-100",
+    "why": ""
+   },
+   {
+    "slug": "g1-flexibly-partition-numbers-to-100",
+    "why": ""
+   },
+   {
+    "slug": "g1-write-numbers-to-100-in-words",
+    "why": "needed for G2 words"
+   },
+   {
+    "slug": "g1-10s-on-the-number-line-to-100",
+    "why": "needed before 10s and 1s"
+   },
+   {
+    "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+    "why": ""
+   },
+   {
+    "slug": "g1-estimate-numbers-on-a-number-line",
+    "why": ""
+   },
+   {
+    "slug": "g1-compare-objects",
+    "why": "KEEP: plan drops the picture start"
+   },
+   {
+    "slug": "g1-compare-numbers",
+    "why": ""
+   },
+   {
+    "slug": "g1-order-objects-and-numbers",
+    "why": "order after compare"
+   },
+   {
+    "slug": "g1-count-on-to-120",
+    "why": ""
+   }
+  ],
+  "G2": [
+   {
+    "slug": "g2-hundreds",
+    "why": ""
+   },
+   {
+    "slug": "g2-represent-numbers-to-1000",
+    "why": ""
+   },
+   {
+    "slug": "g2-hundreds-tens-and-ones",
+    "why": "moved up: chart before partition"
+   },
+   {
+    "slug": "g2-partition-numbers-to-1000",
+    "why": ""
+   },
+   {
+    "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+    "why": "moved after partition"
+   },
+   {
+    "slug": "g2-flexible-partitioning-of-numbers-to-1000",
+    "why": "exchange a hundred (not in plan"
+   },
+   {
+    "slug": "g2-find-1-10-or-100-more-or-less",
+    "why": ""
+   },
+   {
+    "slug": "g1-count-in-2s-5s-and-10s",
+    "why": "from G1: 2.NBT.A.2"
+   },
+   {
+    "slug": "g2-number-line-to-1000",
+    "why": ""
+   },
+   {
+    "slug": "g2-estimate-on-a-number-line-to-1000",
+    "why": ""
+   },
+   {
+    "slug": "g2-compare-numbers-to-1000",
+    "why": ""
+   }
+  ],
+  "G3": [
+   {
+    "slug": "g3-represent-numbers-to-1000",
+    "why": "label Review"
+   },
+   {
+    "slug": "g3-partition-numbers-to-1000",
+    "why": "label Review"
+   },
+   {
+    "slug": "g3-number-line-to-1000",
+    "why": "label Review"
+   },
+   {
+    "slug": "g3-round-to-the-nearest-10",
+    "why": ""
+   },
+   {
+    "slug": "g3-round-to-the-nearest-100",
+    "why": ""
+   }
+  ],
+  "G4": [
+   {
+    "slug": "g3-thousands",
+    "why": "10 hundreds make 1 thousand"
+   },
+   {
+    "slug": "g4-numbers-to-10000",
+    "why": ""
+   },
+   {
+    "slug": "g4-numbers-to-100000",
+    "why": ""
+   },
+   {
+    "slug": "g4-numbers-to-1000000",
+    "why": ""
+   },
+   {
+    "slug": "g4-read-and-write-numbers-to-1000000",
+    "why": ""
+   },
+   {
+    "slug": "g4-partition-numbers-to-1000000",
+    "why": "moved before powers"
+   },
+   {
+    "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+    "why": "moved up from last; easier idea first"
+   },
+   {
+    "slug": "g4-powers-of-10",
+    "why": "note: do g3-multiply-by-10 first"
+   },
+   {
+    "slug": "g4-10-100-1000-10000-100000-more-or-less",
+    "why": ""
+   },
+   {
+    "slug": "g4-number-line-to-1000000",
+    "why": "needed for rounding"
+   },
+   {
+    "slug": "g4-compare-and-order-numbers-to-100000",
+    "why": ""
+   },
+   {
+    "slug": "g4-compare-and-order-numbers-to-1000000",
+    "why": "KEEP: plan drops it; it is tested"
+   },
+   {
+    "slug": "g4-round-to-the-nearest-10-100-or-1000",
+    "why": "4-digit rounding first"
+   },
+   {
+    "slug": "g4-round-within-100000",
+    "why": "KEEP: only nearest 10,000 lesson"
+   },
+   {
+    "slug": "g4-round-within-1000000",
+    "why": ""
+   },
+   {
+    "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+    "why": "last: needs times tables"
+   }
+  ],
+  "G5": [
+   {
+    "slug": "g5-numbers-to-10000000",
+    "why": ""
+   },
+   {
+    "slug": "g5-read-and-write-numbers-to-10000000",
+    "why": ""
+   },
+   {
+    "slug": "g5-powers-of-10",
+    "why": ""
+   },
+   {
+    "slug": "g5-number-line-to-10000000",
+    "why": "needed for rounding"
+   },
+   {
+    "slug": "g5-compare-and-order-any-integers",
+    "why": "compare and order whole numbers"
+   },
+   {
+    "slug": "g5-round-any-integer",
+    "why": "finishes the rounding thread"
+   }
+  ]
+ },
+ "addition-subtraction": {
+  "PK": [
+   {
+    "slug": "pk-composition",
+    "why": "parts and whole to 5"
+   },
+   {
+    "slug": "pk-composition-of-6-7-and-8",
+    "why": "small step before 10"
+   },
+   {
+    "slug": "pk-combine-2-groups",
+    "why": "how many in all, before adding more"
+   },
+   {
+    "slug": "pk-composition-to-10",
+    "why": "2 parts to 10"
+   },
+   {
+    "slug": "pk-bonds-to-10-2-parts",
+    "why": "2 parts that make 10"
+   },
+   {
+    "slug": "pk-add-more",
+    "why": ""
+   },
+   {
+    "slug": "pk-take-away",
+    "why": ""
+   }
+  ],
+  "K": [
+   {
+    "slug": "k-part-whole-model",
+    "why": ""
+   },
+   {
+    "slug": "k-write-number-sentences",
+    "why": "teaches + and = first"
+   },
+   {
+    "slug": "k-number-bonds-within-10",
+    "why": "replaces the systematic lesson"
+   },
+   {
+    "slug": "k-number-bonds-to-10",
+    "why": ""
+   },
+   {
+    "slug": "k-addition-add-together",
+    "why": ""
+   },
+   {
+    "slug": "k-addition-add-more",
+    "why": ""
+   },
+   {
+    "slug": "k-addition-problems",
+    "why": "first add stories"
+   },
+   {
+    "slug": "k-find-a-part",
+    "why": "missing part before subtraction"
+   },
+   {
+    "slug": "k-subtraction-find-a-part",
+    "why": "teaches the − sign"
+   },
+   {
+    "slug": "k-subtraction-take-away-how-many-left",
+    "why": ""
+   },
+   {
+    "slug": "k-doubles",
+    "why": "doubles facts to 10"
+   },
+   {
+    "slug": "k-add-by-counting-on-within-20",
+    "why": "count on, needed for G1"
+   },
+   {
+    "slug": "k-subtraction-counting-back",
+    "why": "replaces the number line lesson"
+   },
+   {
+    "slug": "k-add-or-subtract-1-or-2",
+    "why": "keep: only K.OA.A.5 lesson"
+   }
+  ],
+  "G1": [
+   {
+    "slug": "k-fact-families-the-eight-facts",
+    "why": "moved from K: 1.OA.B.4"
+   },
+   {
+    "slug": "k-missing-number-problems",
+    "why": "moved from K: 1.OA.D.8"
+   },
+   {
+    "slug": "k-subtraction-finding-the-difference",
+    "why": "compare, before word problems"
+   },
+   {
+    "slug": "k-add-ones-using-number-bonds",
+    "why": "15 + 3, within 20"
+   },
+   {
+    "slug": "k-subtract-ones-using-number-bonds",
+    "why": "18 − 3, within 20"
+   },
+   {
+    "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+    "why": ""
+   },
+   {
+    "slug": "g1-add-by-making-10",
+    "why": ""
+   },
+   {
+    "slug": "g1-add-three-1-digit-numbers",
+    "why": "1.OA.A.2 has no other lesson"
+   },
+   {
+    "slug": "g1-subtract-across-10",
+    "why": "now before word problems"
+   },
+   {
+    "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "why": ""
+   },
+   {
+    "slug": "g1-related-facts",
+    "why": "3 + 4, so 30 + 40"
+   },
+   {
+    "slug": "g1-bonds-to-100-tens",
+    "why": "needed for complements to 100"
+   },
+   {
+    "slug": "g1-add-and-subtract-1s",
+    "why": "later: after facts within 20"
+   },
+   {
+    "slug": "g1-add-to-the-next-10",
+    "why": ""
+   },
+   {
+    "slug": "g1-add-across-a-10",
+    "why": ""
+   },
+   {
+    "slug": "g1-10-more-10-less",
+    "why": ""
+   },
+   {
+    "slug": "g1-add-and-subtract-10s",
+    "why": "1.NBT.C.6, before 2-digit adding"
+   },
+   {
+    "slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+    "why": "before the exchange lesson"
+   },
+   {
+    "slug": "g1-add-two-2-digit-numbers-across-a-10",
+    "why": ""
+   },
+   {
+    "slug": "g1-compare-number-sentences",
+    "why": "equal sign, 1.OA.D.7"
+   }
+  ],
+  "G2": [
+   {
+    "slug": "g2-apply-number-bonds-within-10",
+    "why": "facts for tens and hundreds"
+   },
+   {
+    "slug": "g2-add-and-subtract-10s",
+    "why": "2.NBT.B.8"
+   },
+   {
+    "slug": "g2-add-and-subtract-100s",
+    "why": "2.NBT.B.8"
+   },
+   {
+    "slug": "g2-add-1s-across-a-10",
+    "why": "add before subtract"
+   },
+   {
+    "slug": "g1-subtract-from-a-10",
+    "why": "40 − 3, Grade 2 standard"
+   },
+   {
+    "slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+    "why": "42 − 5, Grade 2 standard"
+   },
+   {
+    "slug": "g2-subtract-1s-across-a-10",
+    "why": ""
+   },
+   {
+    "slug": "g2-complements-to-100",
+    "why": "make 100"
+   },
+   {
+    "slug": "g2-add-two-numbers-no-exchange",
+    "why": "first column addition"
+   },
+   {
+    "slug": "g2-add-two-numbers-across-a-10",
+    "why": ""
+   },
+   {
+    "slug": "g2-add-up-to-four-two-digit-numbers",
+    "why": "keep: 2.NBT.B.6; moved up"
+   },
+   {
+    "slug": "g2-add-two-numbers-across-a-100",
+    "why": ""
+   },
+   {
+    "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+    "why": "57 − 25 before 438 − 325"
+   },
+   {
+    "slug": "g2-subtract-two-numbers-no-exchange",
+    "why": "moved after column addition"
+   },
+   {
+    "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+    "why": "first exchange, 2-digit base ten"
+   },
+   {
+    "slug": "g2-subtract-two-numbers-across-a-10",
+    "why": ""
+   },
+   {
+    "slug": "g2-subtract-two-numbers-across-a-100",
+    "why": ""
+   },
+   {
+    "slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+    "why": ""
+   },
+   {
+    "slug": "g2-inverse-operations",
+    "why": ""
+   },
+   {
+    "slug": "g2-make-decisions",
+    "why": ""
+   }
+  ],
+  "G3": [
+   {
+    "slug": "g3-add-two-4-digit-numbers-one-exchange",
+    "why": ""
+   },
+   {
+    "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+    "why": ""
+   },
+   {
+    "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+    "why": ""
+   },
+   {
+    "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+    "why": ""
+   },
+   {
+    "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+    "why": ""
+   }
+  ],
+  "G4": [
+   {
+    "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+    "why": "place value with 4-digit numbers"
+   },
+   {
+    "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+    "why": "bridge from 3 to 5 digits"
+   },
+   {
+    "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+    "why": "bridge from 3 to 5 digits"
+   },
+   {
+    "slug": "g4-mental-strategies",
+    "why": "moved: it uses 4-digit columns"
+   },
+   {
+    "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+    "why": ""
+   },
+   {
+    "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+    "why": ""
+   },
+   {
+    "slug": "g4-round-to-check-answers",
+    "why": "keep: 4.OA.A.3 names it"
+   },
+   {
+    "slug": "g4-multi-step-addition-and-subtraction-problems",
+    "why": ""
+   }
+  ],
+  "G5": []
+ },
+ "multiplication-division-operations": {
+  "PK": [
+   {
+    "slug": "pk-explore-sharing",
+    "why": ""
+   },
+   {
+    "slug": "pk-sharing",
+    "why": ""
+   },
+   {
+    "slug": "pk-explore-grouping",
+    "why": ""
+   },
+   {
+    "slug": "pk-grouping",
+    "why": ""
+   },
+   {
+    "slug": "pk-even-and-odd-sharing",
+    "why": ""
+   },
+   {
+    "slug": "pk-play-with-and-build-doubles",
+    "why": ""
+   }
+  ],
+  "K": [
+   {
+    "slug": "k-count-in-10s",
+    "why": ""
+   },
+   {
+    "slug": "k-make-doubles",
+    "why": ""
+   },
+   {
+    "slug": "k-make-equal-groups-sharing",
+    "why": "Readiness: share with pictures, no signs"
+   }
+  ],
+  "G1": [
+   {
+    "slug": "k-count-in-2s",
+    "why": "Needed to count groups of 2"
+   },
+   {
+    "slug": "k-recognise-equal-groups",
+    "why": "Equal or not equal, with pictures"
+   },
+   {
+    "slug": "k-make-equal-groups-grouping",
+    "why": "Readiness: ring groups, no signs"
+   },
+   {
+    "slug": "g1-doubling-and-halving",
+    "why": "first take out × and ÷"
+   }
+  ],
+  "G2": [
+   {
+    "slug": "k-count-in-5s",
+    "why": "Small first step for 5s"
+   },
+   {
+    "slug": "g1-count-in-2s-5s-and-10s",
+    "why": "Skip count to 100 before facts"
+   },
+   {
+    "slug": "g1-make-equal-groups",
+    "why": "Say \"4 groups of 3\""
+   },
+   {
+    "slug": "k-add-equal-groups",
+    "why": "Repeated addition with pictures"
+   },
+   {
+    "slug": "g1-add-equal-groups",
+    "why": "Write the repeated addition"
+   },
+   {
+    "slug": "g2-multiplication-equal-groups",
+    "why": "no × inside; fits 2.OA.C.4"
+   },
+   {
+    "slug": "k-make-arrays",
+    "why": "Rows and columns without ×"
+   },
+   {
+    "slug": "g2-odd-and-even-numbers",
+    "why": ""
+   }
+  ],
+  "G3": [
+   {
+    "slug": "g1-introduce-the-multiplication-symbol",
+    "why": "First lesson on what × means"
+   },
+   {
+    "slug": "g2-use-arrays",
+    "why": "From G2: writes ×"
+   },
+   {
+    "slug": "g2-multiples-of-2",
+    "why": "From G2: writes ×"
+   },
+   {
+    "slug": "g2-multiples-of-5-and-10",
+    "why": "From G2: writes ×"
+   },
+   {
+    "slug": "g2-multiples-of-10",
+    "why": "From G2: 10s before harder tables"
+   },
+   {
+    "slug": "g1-make-equal-groups-grouping",
+    "why": "First lesson on ÷: how many groups"
+   },
+   {
+    "slug": "g1-make-equal-groups-sharing",
+    "why": "÷ as how many in each"
+   },
+   {
+    "slug": "g2-sharing-and-grouping",
+    "why": "Both meanings side by side"
+   },
+   {
+    "slug": "g1-divide-by-5",
+    "why": "Division facts for 5"
+   },
+   {
+    "slug": "g1-divide-by-10",
+    "why": "Division facts for 10"
+   },
+   {
+    "slug": "g2-multiply-by-3",
+    "why": "Pictures before the 3s table"
+   },
+   {
+    "slug": "g2-the-3-times-table",
+    "why": "From G2: uses × and ÷"
+   },
+   {
+    "slug": "g2-multiply-by-4",
+    "why": "Pictures and doubling before 4s"
+   },
+   {
+    "slug": "g2-the-4-times-table",
+    "why": "From G2: uses × and ÷"
+   },
+   {
+    "slug": "g2-reasoning-about-multiplication",
+    "why": "From G2: compares × and ÷"
+   },
+   {
+    "slug": "g3-multiply-and-divide-by-6",
+    "why": ""
+   },
+   {
+    "slug": "g3-6-times-table-and-division-facts",
+    "why": "Recall day, as 7s and 9s have"
+   },
+   {
+    "slug": "g3-multiply-and-divide-by-9",
+    "why": ""
+   },
+   {
+    "slug": "g3-9-times-table-and-division-facts",
+    "why": ""
+   },
+   {
+    "slug": "g2-multiply-by-8",
+    "why": "Missing table: pictures first"
+   },
+   {
+    "slug": "g2-the-8-times-table",
+    "why": "Missing table: 3.OA.C.7"
+   },
+   {
+    "slug": "g3-multiply-and-divide-by-7",
+    "why": ""
+   },
+   {
+    "slug": "g3-7-times-table-and-division-facts",
+    "why": ""
+   },
+   {
+    "slug": "g3-multiply-by-1-and-0",
+    "why": "Needed before dividing by 1"
+   },
+   {
+    "slug": "g3-divide-a-number-by-1-and-itself",
+    "why": ""
+   },
+   {
+    "slug": "g3-one-step-multiplication-and-division-word-problems",
+    "why": ""
+   },
+   {
+    "slug": "g3-multiply-three-numbers",
+    "why": ""
+   },
+   {
+    "slug": "g3-factor-pairs",
+    "why": ""
+   },
+   {
+    "slug": "g3-multiply-by-10",
+    "why": ""
+   },
+   {
+    "slug": "g2-link-multiplication-and-division",
+    "why": "Uses tens facts, so after × 10"
+   },
+   {
+    "slug": "g3-related-facts-multiplication-and-division",
+    "why": "Needed for 80 ÷ 4"
+   }
+  ],
+  "G4": [
+   {
+    "slug": "g4-multiply-by-10-100-and-1000",
+    "why": ""
+   },
+   {
+    "slug": "g4-divide-by-10-100-and-1000",
+    "why": "Needed for Grade 5 ÷ 10, 100"
+   },
+   {
+    "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "why": "First written × with base ten"
+   },
+   {
+    "slug": "g3-efficient-multiplication",
+    "why": "From G3: after 2-digit × 1-digit"
+   },
+   {
+    "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+    "why": "Small step to 4 digits"
+   },
+   {
+    "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+    "why": ""
+   },
+   {
+    "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+    "why": "30 × 40, for the area model"
+   },
+   {
+    "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+    "why": ""
+   },
+   {
+    "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+    "why": ""
+   },
+   {
+    "slug": "g2-scaling",
+    "why": "Picture start for times as many"
+   },
+   {
+    "slug": "g4-multiplicative-comparison-times-as-many",
+    "why": ""
+   },
+   {
+    "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+    "why": "4.OA.A.2 is missing"
+   },
+   {
+    "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "why": "From G3: share tens, then ones"
+   },
+   {
+    "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+    "why": "What r means, with small numbers"
+   },
+   {
+    "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+    "why": "Divide each part before short division"
+   },
+   {
+    "slug": "g4-divide-with-an-area-model",
+    "why": ""
+   },
+   {
+    "slug": "g4-short-division",
+    "why": ""
+   },
+   {
+    "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+    "why": ""
+   },
+   {
+    "slug": "g4-divide-with-remainders",
+    "why": ""
+   },
+   {
+    "slug": "g4-multiples",
+    "why": ""
+   },
+   {
+    "slug": "g4-factors",
+    "why": ""
+   },
+   {
+    "slug": "g4-prime-numbers",
+    "why": ""
+   },
+   {
+    "slug": "g4-solve-problems-with-multiplication",
+    "why": ""
+   },
+   {
+    "slug": "g4-solve-problems-with-multiplication-and-division",
+    "why": ""
+   }
+  ],
+  "G5": [
+   {
+    "slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+    "why": "Small step to 4-digit × 2-digit"
+   },
+   {
+    "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+    "why": ""
+   },
+   {
+    "slug": "g5-solve-problems-with-multiplication",
+    "why": ""
+   },
+   {
+    "slug": "g5-division-using-factors",
+    "why": ""
+   },
+   {
+    "slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
+    "why": ""
+   },
+   {
+    "slug": "g5-introduction-to-long-division",
+    "why": ""
+   },
+   {
+    "slug": "g5-long-division-with-remainders",
+    "why": ""
+   },
+   {
+    "slug": "g5-solve-problems-with-division",
+    "why": ""
+   },
+   {
+    "slug": "g5-multiply-by-10-100-and-1000",
+    "why": ""
+   },
+   {
+    "slug": "g5-divide-by-10-100-and-1000",
+    "why": ""
+   },
+   {
+    "slug": "g5-reason-from-known-facts",
+    "why": "moved: uses decimals"
+   },
+   {
+    "slug": "g4-common-factors",
+    "why": "Used in ratio language"
+   },
+   {
+    "slug": "g4-common-multiples",
+    "why": "Used for unlike denominators"
+   },
+   {
+    "slug": "g5-add-or-multiply",
+    "why": "First step of ratio"
+   },
+   {
+    "slug": "g5-use-ratio-language",
+    "why": "For every 2 there are 3"
+   },
+   {
+    "slug": "g5-introduction-to-the-ratio-symbol",
+    "why": "Write 2 : 3"
+   },
+   {
+    "slug": "g5-ratio-and-fractions",
+    "why": "Count parts in the whole"
+   },
+   {
+    "slug": "g5-ratio-problems",
+    "why": "Find 1 part, then multiply"
+   },
+   {
+    "slug": "g5-proportion-problems",
+    "why": "After × decimals in fractions strand"
+   }
+  ]
+ },
+ "fractions-decimals-percentages": {
+  "PK": [
+   {
+    "slug": "pk-explore-sharing",
+    "why": "fair shares: first equal parts idea"
+   },
+   {
+    "slug": "pk-sharing",
+    "why": "share equally"
+   },
+   {
+    "slug": "pk-even-and-odd-sharing",
+    "why": "share between 2 = halving"
+   },
+   {
+    "slug": "pk-decompose-shapes",
+    "why": "cut a shape into parts"
+   }
+  ],
+  "K": [
+   {
+    "slug": "k-equal-parts",
+    "why": ""
+   },
+   {
+    "slug": "k-compose-shapes-from-smaller-shapes",
+    "why": "K.G.B.6; fills the K gap"
+   }
+  ],
+  "G1": [
+   {
+    "slug": "g1-introduction-to-parts-and-whole",
+    "why": ""
+   },
+   {
+    "slug": "g1-equal-and-unequal-parts",
+    "why": ""
+   },
+   {
+    "slug": "k-recognise-a-half-of-an-object-or-a-shape",
+    "why": "gentle first half, no fraction writing"
+   },
+   {
+    "slug": "g1-recognise-a-half",
+    "why": ""
+   },
+   {
+    "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "why": "gentle first fourth"
+   },
+   {
+    "slug": "g1-recognise-a-quarter",
+    "why": ""
+   },
+   {
+    "slug": "g1-find-a-half",
+    "why": "after both shapes; groups after shapes"
+   },
+   {
+    "slug": "g1-find-a-quarter",
+    "why": "needed for fraction of amount later"
+   }
+  ],
+  "G2": [
+   {
+    "slug": "g1-recognise-a-third",
+    "why": "thirds are 2.G.A.3; never taught live"
+   },
+   {
+    "slug": "g1-unit-fractions",
+    "why": "write 1 over 2, 3, 4"
+   },
+   {
+    "slug": "g2-understand-the-whole",
+    "why": ""
+   }
+  ],
+  "G3": [
+   {
+    "slug": "g2-understand-the-denominators-of-unit-fractions",
+    "why": "bottom number first"
+   },
+   {
+    "slug": "g2-compare-and-order-unit-fractions",
+    "why": "more parts, smaller parts"
+   },
+   {
+    "slug": "g3-understand-the-numerators-of-non-unit-fractions",
+    "why": ""
+   },
+   {
+    "slug": "g3-understand-the-whole",
+    "why": ""
+   },
+   {
+    "slug": "g3-compare-and-order-non-unit-fractions",
+    "why": ""
+   },
+   {
+    "slug": "g3-fractions-on-a-number-line",
+    "why": ""
+   },
+   {
+    "slug": "g3-count-beyond-1",
+    "why": "needed before improper fractions"
+   },
+   {
+    "slug": "g3-understand-improper-fractions",
+    "why": ""
+   },
+   {
+    "slug": "g2-equivalent-fractions-as-bar-models",
+    "why": "see equal fractions on bars first"
+   },
+   {
+    "slug": "g3-equivalent-fractions-on-a-number-line",
+    "why": ""
+   },
+   {
+    "slug": "g3-equivalent-fraction-families",
+    "why": ""
+   }
+  ],
+  "G4": [
+   {
+    "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-recognise-equivalent-fractions",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-compare-fractions-less-than-1",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g3-add-two-or-more-fractions",
+    "why": "same denominator, starts within 1",
+    "part": "fractions"
+   },
+   {
+    "slug": "g3-subtract-two-fractions",
+    "why": "same denominator, bars",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-convert-improper-fractions-to-mixed-numbers",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-compare-and-order-fractions-greater-than-1",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+    "why": "4.NF.B.3.b; uses mixed numbers",
+    "part": "fractions"
+   },
+   {
+    "slug": "g3-subtract-from-whole-amounts",
+    "why": "break a whole, like parts",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g3-add-fractions-and-mixed-numbers",
+    "why": "4.NF.B.3.c, like denominators",
+    "part": "fractions"
+   },
+   {
+    "slug": "g3-subtract-from-mixed-numbers",
+    "why": "4.NF.B.3.c, like denominators",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g2-unit-fractions-of-a-set-of-objects",
+    "why": "one part of a set first",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-calculate-a-fraction-of-a-quantity",
+    "why": "needed for percents later",
+    "part": "fractions"
+   },
+   {
+    "slug": "g3-tenths-as-fractions",
+    "why": "first step to decimals",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-equivalent-fractions-and-decimals-tenths",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g3-hundredths-as-fractions",
+    "why": "10 hundredths = 1 tenth",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-equivalent-fractions-and-decimals-hundredths",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-decimals-up-to-2-decimal-places",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g3-compare-decimals",
+    "why": "4.NF.C.7, to hundredths",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-equivalent-fractions-and-decimals",
+    "why": "halves, fourths, fifths; needed for percents",
+    "part": "decimals"
+   }
+  ],
+  "G5": [
+   {
+    "slug": "g5-equivalent-fractions-and-simplifying",
+    "why": "\"simplify\" is used in every later lesson",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-compare-and-order-denominator",
+    "why": "common denominators before adding",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-add-and-subtract-simple-fractions",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-add-and-subtract-any-two-fractions",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-add-mixed-numbers",
+    "why": "5.NF.A.1; used in mixed questions",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-subtract-from-a-mixed-number",
+    "why": "from G4; no exchange first",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+    "why": "teaches the hard step alone",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-subtract-mixed-numbers",
+    "why": "5.NF.A.1",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-multiply-fractions-by-integers",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-fraction-of-an-amount",
+    "why": "used again for percents",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-multiply-fractions-by-fractions",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-multiplication-as-scaling",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-divide-a-fraction-by-an-integer",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g5-mixed-questions-with-fractions",
+    "why": "",
+    "part": "fractions"
+   },
+   {
+    "slug": "g4-thousandths-as-decimals",
+    "why": "from G4; first thousandths lesson",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-place-value-within-1",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-place-value-integers-and-decimals",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+    "why": "from G4; easy case first",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+    "why": "5.NBT.A.3.b gap",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-round-to-1-decimal-place",
+    "why": "from G4; one place first",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-round-decimals",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+    "why": "easy columns first",
+    "part": "decimals"
+   },
+   {
+    "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+    "why": "easy columns first",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-add-and-subtract-decimals",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-multiply-by-10-100-and-1000",
+    "why": "borrowed; before exponents",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-divide-by-10-100-and-1000",
+    "why": "borrowed; before exponents",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-multiply-decimals-by-integers",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-multiply-decimals-by-decimals",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-divide-decimals-by-integers",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-divide-by-a-decimal",
+    "why": "5.NBT.B.7 gap",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-decimal-and-fraction-equivalents",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-fractions-as-division",
+    "why": "",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-understand-percentages",
+    "why": "percent = out of 100",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-fractions-to-percentages",
+    "why": "make the denominator 100",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-equivalent-fractions-decimals-and-percentages",
+    "why": "one amount, three ways",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-percentage-of-an-amount-one-step",
+    "why": "50%, 25%, 10%, 1%",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
+    "why": "bar picture before harder percents",
+    "part": "decimals"
+   },
+   {
+    "slug": "g5-percentage-of-an-amount-multi-step",
+    "why": "any percent",
+    "part": "decimals"
+   }
+  ]
+ },
+ "measurement": {
+  "PK": [
+   {
+    "slug": "pk-compare-size",
+    "why": ""
+   },
+   {
+    "slug": "pk-compare-length",
+    "why": ""
+   },
+   {
+    "slug": "pk-compare-height",
+    "why": "taller and shorter; tested in PK"
+   },
+   {
+    "slug": "pk-compare-mass-spring",
+    "why": ""
+   },
+   {
+    "slug": "pk-find-a-balance",
+    "why": "first counting of units"
+   },
+   {
+    "slug": "pk-explore-capacity",
+    "why": "moved up: \"full\" comes first"
+   },
+   {
+    "slug": "pk-compare-capacity-spring",
+    "why": ""
+   },
+   {
+    "slug": "pk-my-day-and-night",
+    "why": "base for a.m. and p.m."
+   },
+   {
+    "slug": "pk-talk-about-time",
+    "why": "yesterday, tomorrow, how long"
+   },
+   {
+    "slug": "pk-order-and-sequence-time",
+    "why": "first, then, finally"
+   }
+  ],
+  "K": [
+   {
+    "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+    "why": "drop only when Statistics takes it"
+   },
+   {
+    "slug": "k-compare-lengths-and-heights",
+    "why": ""
+   },
+   {
+    "slug": "k-heavier-and-lighter",
+    "why": "balance words before measuring"
+   },
+   {
+    "slug": "k-measure-mass",
+    "why": ""
+   },
+   {
+    "slug": "k-compare-mass",
+    "why": ""
+   },
+   {
+    "slug": "k-full-and-empty",
+    "why": "words needed for capacity"
+   },
+   {
+    "slug": "k-measure-capacity",
+    "why": ""
+   },
+   {
+    "slug": "k-compare-capacity",
+    "why": "plan drops it; K.MD.A.2 asks compare"
+   },
+   {
+    "slug": "k-before-and-after",
+    "why": "time words for ELL"
+   },
+   {
+    "slug": "k-days-of-the-week",
+    "why": "no CCSS code; needed for calendar"
+   },
+   {
+    "slug": "k-months-of-the-year",
+    "why": "no CCSS code; needed for calendar"
+   }
+  ],
+  "G1": [
+   {
+    "slug": "k-measure-length-using-objects",
+    "why": "easy first step for 1.MD.A.2"
+   },
+   {
+    "slug": "g1-measure-in-centimetres",
+    "why": ""
+   },
+   {
+    "slug": "g1-order-lengths-and-heights",
+    "why": "change cm and m to cubes"
+   },
+   {
+    "slug": "g1-compare-lengths-with-a-string",
+    "why": "1.MD.A.1 asks to compare 2 things with a third one"
+   },
+   {
+    "slug": "k-tell-the-time-to-the-hour",
+    "why": "o'clock alone; 1.MD.B.3"
+   },
+   {
+    "slug": "g1-o-clock-and-half-past",
+    "why": ""
+   }
+  ],
+  "G2": [
+   {
+    "slug": "k-measure-length-in-centimetres",
+    "why": "first ruler lesson, no mm"
+   },
+   {
+    "slug": "g2-measure-in-metres-and-centimetres",
+    "why": ""
+   },
+   {
+    "slug": "g1-compare-lengths-and-heights",
+    "why": "moved from G1; 2.MD.A.4"
+   },
+   {
+    "slug": "g2-equivalent-lengths-metres-and-centimetres",
+    "why": "1 m = 100 cm; helper, not CCSS G2"
+   },
+   {
+    "slug": "g2-compare-lengths",
+    "why": "change mm questions first"
+   },
+   {
+    "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+    "why": "2.MD.B.6; now just before adding lengths"
+   },
+   {
+    "slug": "g2-add-lengths",
+    "why": "2.MD.B.5; change mm questions"
+   },
+   {
+    "slug": "g2-subtract-lengths",
+    "why": "2.MD.B.5; change mm questions"
+   },
+   {
+    "slug": "g2-solve-longer-by-problems-using-bar-models",
+    "why": "moved after subtract lengths"
+   },
+   {
+    "slug": "g2-measure-and-estimate-in-inches-and-feet",
+    "why": "inches before any inch data"
+   },
+   {
+    "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+    "why": "only lesson for 2.MD.A.2"
+   },
+   {
+    "slug": "g2-record-the-measurement-data-in-a-table",
+    "why": ""
+   },
+   {
+    "slug": "g2-show-measurement-data-on-a-line-plot",
+    "why": ""
+   },
+   {
+    "slug": "k-recognise-coins",
+    "why": "name each coin"
+   },
+   {
+    "slug": "k-count-in-coins",
+    "why": "count in 1s, 5s, 10s"
+   },
+   {
+    "slug": "g1-count-money-pence-us-dollars-cents",
+    "why": "mixed coins, biggest first"
+   },
+   {
+    "slug": "g2-pounds-and-pence-us-dollars-cents",
+    "why": "1 riyal = 100 dirhams"
+   },
+   {
+    "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+    "why": ""
+   },
+   {
+    "slug": "g2-add-money-us-dollars-cents",
+    "why": ""
+   },
+   {
+    "slug": "g2-subtract-money-us-dollars-cents",
+    "why": "needed for change"
+   },
+   {
+    "slug": "g2-find-change-us-dollars-cents",
+    "why": "count up to find change"
+   },
+   {
+    "slug": "g1-quarter-past-and-quarter-to",
+    "why": "fills the clock jump"
+   },
+   {
+    "slug": "g1-minutes-in-an-hour",
+    "why": "moved from G1"
+   },
+   {
+    "slug": "g1-tell-time-past-the-hour",
+    "why": "count in 5s, past only"
+   },
+   {
+    "slug": "g2-tell-the-time-to-5-minutes",
+    "why": ""
+   },
+   {
+    "slug": "g2-read-time-on-a-digital-clock",
+    "why": ""
+   },
+   {
+    "slug": "g2-use-am-and-pm",
+    "why": "named in 2.MD.C.7"
+   }
+  ],
+  "G3": [
+   {
+    "slug": "g3-what-is-area",
+    "why": "now first"
+   },
+   {
+    "slug": "g3-area-as-multiplication",
+    "why": ""
+   },
+   {
+    "slug": "g3-distributive-and-additive-area",
+    "why": ""
+   },
+   {
+    "slug": "g2-what-is-perimeter",
+    "why": "says what perimeter is"
+   },
+   {
+    "slug": "g3-perimeter-on-a-grid",
+    "why": ""
+   },
+   {
+    "slug": "g3-perimeter-of-a-rectangle",
+    "why": ""
+   },
+   {
+    "slug": "g3-perimeter-of-rectilinear-shapes",
+    "why": "add every side once"
+   },
+   {
+    "slug": "g3-perimeter-of-regular-polygons",
+    "why": "plan drops it with no reason"
+   },
+   {
+    "slug": "g1-measure-in-grams",
+    "why": "first gram and first scale"
+   },
+   {
+    "slug": "g1-measure-in-millilitres",
+    "why": "first mL and first beaker"
+   },
+   {
+    "slug": "g2-use-scales",
+    "why": "find what 1 gap is worth"
+   },
+   {
+    "slug": "g2-measure-mass-in-kilograms-and-grams",
+    "why": "kg and g on one dial"
+   },
+   {
+    "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+    "why": "L and mL on one jug"
+   },
+   {
+    "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+    "why": ""
+   },
+   {
+    "slug": "g2-add-and-subtract-mass",
+    "why": "3.MD.A.2 one-step problems"
+   },
+   {
+    "slug": "g2-add-and-subtract-capacity-and-volume",
+    "why": "3.MD.A.2 one-step problems"
+   },
+   {
+    "slug": "g3-measure-to-the-half-and-quarter-inch",
+    "why": ""
+   },
+   {
+    "slug": "g3-build-a-line-plot-from-inch-measurements",
+    "why": ""
+   },
+   {
+    "slug": "g3-calculate-with-money-us-dollars-cents",
+    "why": "add and subtract riyals and dirhams"
+   },
+   {
+    "slug": "g2-tell-the-time-to-the-minute",
+    "why": "named in 3.MD.A.1"
+   },
+   {
+    "slug": "g3-convert-between-analogue-and-digital-times",
+    "why": ""
+   },
+   {
+    "slug": "g2-hours-and-minutes-use-start-and-end-times",
+    "why": "how long; 3.MD.A.1"
+   },
+   {
+    "slug": "g2-hours-and-minutes-use-durations",
+    "why": "find the end time; 3.MD.A.1"
+   }
+  ],
+  "G4": [
+   {
+    "slug": "g4-perimeter-of-rectangles",
+    "why": ""
+   },
+   {
+    "slug": "g4-area-of-rectangles",
+    "why": ""
+   },
+   {
+    "slug": "g4-area-of-compound-shapes",
+    "why": ""
+   },
+   {
+    "slug": "g5-area-and-perimeter",
+    "why": "4.MD.A.3; plan had it in G5"
+   },
+   {
+    "slug": "g4-kilograms-and-kilometres",
+    "why": ""
+   },
+   {
+    "slug": "g4-millimetres-and-millilitres",
+    "why": "L and mL are in 4.MD.A.1"
+   },
+   {
+    "slug": "g4-convert-units-of-length",
+    "why": ""
+   },
+   {
+    "slug": "g3-years-months-weeks-and-days",
+    "why": "moved from G3"
+   },
+   {
+    "slug": "g3-hours-minutes-and-seconds",
+    "why": "moved from G3"
+   },
+   {
+    "slug": "g4-convert-units-of-time",
+    "why": ""
+   },
+   {
+    "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+    "why": "now before cups"
+   },
+   {
+    "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+    "why": "plan drops it; G5 needs it"
+   },
+   {
+    "slug": "g4-line-plots-with-fractions",
+    "why": ""
+   },
+   {
+    "slug": "g3-write-money-using-decimals",
+    "why": "moved from G3, after hundredths"
+   },
+   {
+    "slug": "g3-solve-problems-with-money-us-dollars-cents",
+    "why": "moved from G3"
+   },
+   {
+    "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+    "why": ""
+   }
+  ],
+  "G5": [
+   {
+    "slug": "g5-convert-metric-measures",
+    "why": ""
+   },
+   {
+    "slug": "g5-calculate-with-metric-measures",
+    "why": "multi-step part of 5.MD.A.1"
+   },
+   {
+    "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+    "why": ""
+   },
+   {
+    "slug": "g5-convert-customary-units-of-weight-and-capacity",
+    "why": "plan leaves it out"
+   },
+   {
+    "slug": "g4-cubic-centimetres",
+    "why": "what volume is; 5.MD.C.3"
+   },
+   {
+    "slug": "g5-volume-counting-cubes",
+    "why": ""
+   },
+   {
+    "slug": "g5-volume-of-a-cuboid",
+    "why": ""
+   },
+   {
+    "slug": "g5-volume-of-composite-solids",
+    "why": ""
+   },
+   {
+    "slug": "g5-fraction-line-plots",
+    "why": ""
+   }
+  ]
+ },
+ "geometry": {
+  "PK": [
+   {
+    "slug": "pk-identify-and-name-circles-and-triangles",
+    "why": ""
+   },
+   {
+    "slug": "pk-compare-circles-and-triangles",
+    "why": "same and different, first sorting"
+   },
+   {
+    "slug": "pk-identify-and-name-shapes-with-4-sides",
+    "why": "squares needed for rotate, manipulate"
+   },
+   {
+    "slug": "pk-recognise-and-name-3-d-shapes",
+    "why": ""
+   },
+   {
+    "slug": "pk-find-2-d-shapes-within-3-d-shapes",
+    "why": "first step to faces"
+   },
+   {
+    "slug": "pk-describe-position",
+    "why": ""
+   },
+   {
+    "slug": "pk-rotate-shapes",
+    "why": ""
+   },
+   {
+    "slug": "pk-manipulate-shapes",
+    "why": ""
+   },
+   {
+    "slug": "pk-compose-shapes",
+    "why": ""
+   },
+   {
+    "slug": "pk-describe-positions",
+    "why": "keep, plan drops a tested skill"
+   },
+   {
+    "slug": "pk-copy-and-continue-simple-patterns",
+    "why": "from plan, readiness, no CCSS code"
+   },
+   {
+    "slug": "pk-copy-and-continue-patterns",
+    "why": "from plan, readiness, no CCSS code"
+   },
+   {
+    "slug": "pk-identify-units-of-repeating-patterns",
+    "why": "from plan, readiness, no CCSS code"
+   }
+  ],
+  "K": [
+   {
+    "slug": "k-recognise-and-name-2d-shapes",
+    "why": "name shapes first"
+   },
+   {
+    "slug": "k-sort-2d-shapes",
+    "why": "sort right after naming"
+   },
+   {
+    "slug": "k-recognise-and-name-3d-shapes",
+    "why": ""
+   },
+   {
+    "slug": "k-sort-3d-shapes",
+    "why": "better modeled of the two"
+   },
+   {
+    "slug": "k-build-and-draw-shapes",
+    "why": ""
+   },
+   {
+    "slug": "k-compose-shapes-from-smaller-shapes",
+    "why": ""
+   },
+   {
+    "slug": "k-describe-position-above-and-below",
+    "why": "the K.G.A.1 words"
+   },
+   {
+    "slug": "k-describe-position-left-and-right",
+    "why": "after above and below"
+   },
+   {
+    "slug": "k-describe-position-forwards-and-backwards",
+    "why": "base for movement on a grid"
+   },
+   {
+    "slug": "k-describe-turns",
+    "why": "hardest language, so last"
+   },
+   {
+    "slug": "k-patterns-with-2d-and-3d-shapes",
+    "why": "from plan, readiness, no CCSS code"
+   }
+  ],
+  "G1": [
+   {
+    "slug": "g1-count-sides-on-2d-shapes",
+    "why": ""
+   },
+   {
+    "slug": "g1-count-vertices-on-2d-shapes",
+    "why": ""
+   },
+   {
+    "slug": "g1-draw-2d-shapes",
+    "why": ""
+   },
+   {
+    "slug": "g1-sort-2d-shapes",
+    "why": ""
+   },
+   {
+    "slug": "g1-recognise-2d-and-3d-shapes",
+    "why": "keep after counting sides"
+   },
+   {
+    "slug": "g1-count-faces-on-3d-shapes",
+    "why": "used by the next lessons"
+   },
+   {
+    "slug": "g1-count-edges-on-3d-shapes",
+    "why": "G2 counts edges in first example"
+   },
+   {
+    "slug": "g1-count-vertices-on-3d-shapes",
+    "why": "keep, plan drops it"
+   },
+   {
+    "slug": "g1-sort-3d-shapes",
+    "why": "keep, plan drops a tested skill"
+   },
+   {
+    "slug": "g1-compose-and-recompose-shapes",
+    "why": ""
+   },
+   {
+    "slug": "g1-describe-turns",
+    "why": "bridge from K to G2 turns"
+   },
+   {
+    "slug": "g1-describe-movement",
+    "why": "bridge to coordinates"
+   }
+  ],
+  "G2": [
+   {
+    "slug": "g2-recognise-and-describe-2d-shapes",
+    "why": "the 2.G.A.1 core comes first"
+   },
+   {
+    "slug": "g2-draw-polygons",
+    "why": "draw right after naming"
+   },
+   {
+    "slug": "g2-recognise-and-describe-3d-shapes",
+    "why": ""
+   },
+   {
+    "slug": "g2-turns-and-angles",
+    "why": "turns directly before right angles"
+   },
+   {
+    "slug": "g2-right-angles",
+    "why": ""
+   }
+  ],
+  "G3": [
+   {
+    "slug": "g3-polygons",
+    "why": ""
+   },
+   {
+    "slug": "g3-triangles",
+    "why": "needs a right triangle example added"
+   },
+   {
+    "slug": "g3-quadrilaterals",
+    "why": ""
+   }
+  ],
+  "G4": [
+   {
+    "slug": "g4-points-lines-line-segments-and-rays",
+    "why": ""
+   },
+   {
+    "slug": "g2-parallel-and-perpendicular",
+    "why": "4.G.A.1, needed by quadrilaterals work"
+   },
+   {
+    "slug": "g3-identify-angles",
+    "why": "acute, right, obtuse before degrees"
+   },
+   {
+    "slug": "g4-understand-and-use-degrees",
+    "why": ""
+   },
+   {
+    "slug": "g4-classify-angles",
+    "why": ""
+   },
+   {
+    "slug": "g4-estimate-angles",
+    "why": "before measuring, which asks for estimates"
+   },
+   {
+    "slug": "g4-measure-angles-up-to-180",
+    "why": ""
+   },
+   {
+    "slug": "g4-draw-lines-and-angles-accurately",
+    "why": "\"sketch angles\" in 4.MD.C.6"
+   },
+   {
+    "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+    "why": "finish angles before shapes"
+   },
+   {
+    "slug": "g4-calculate-angles-on-a-straight-line",
+    "why": "next step of 4.MD.C.7"
+   },
+   {
+    "slug": "g4-calculate-angles-around-a-point",
+    "why": "its Check needs straight line"
+   },
+   {
+    "slug": "g4-regular-and-irregular-polygons",
+    "why": ""
+   },
+   {
+    "slug": "g4-sort-shapes-by-lines-and-angles",
+    "why": "4.G.A.2 asks to sort by parallel sides and right angles"
+   },
+   {
+    "slug": "g3-lines-of-symmetry",
+    "why": "first symmetry lesson"
+   },
+   {
+    "slug": "g4-lines-of-symmetry",
+    "why": ""
+   }
+  ],
+  "G5": [
+   {
+    "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+    "why": "follows G4 shape sorting"
+   },
+   {
+    "slug": "g3-describe-position-using-coordinates",
+    "why": "true first coordinates lesson"
+   },
+   {
+    "slug": "g4-read-and-plot-coordinates",
+    "why": "read, then plot"
+   },
+   {
+    "slug": "g5-the-first-quadrant",
+    "why": ""
+   }
+  ]
+ },
+ "statistics-data": {
+  "PK": [
+   {
+    "slug": "pk-sort-objects-to-a-type",
+    "why": "sorting starts data"
+   }
+  ],
+  "K": [
+   {
+    "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+    "why": "K.MD.B.3: sort, count, total"
+   }
+  ],
+  "G1": [
+   {
+    "slug": "g1-make-tally-charts",
+    "why": ""
+   },
+   {
+    "slug": "g1-tables",
+    "why": "block diagrams need it"
+   },
+   {
+    "slug": "g1-block-diagrams",
+    "why": ""
+   },
+   {
+    "slug": "g1-draw-pictograms-1-1",
+    "why": ""
+   },
+   {
+    "slug": "g1-interpret-pictograms-1-1",
+    "why": ""
+   }
+  ],
+  "G2": [
+   {
+    "slug": "g2-collect-and-represent-data",
+    "why": "1:1 picture graph, 2.MD.D.10"
+   },
+   {
+    "slug": "g2-interpret-bar-charts",
+    "why": "after the scale is changed to 1s"
+   },
+   {
+    "slug": "g2-draw-bar-charts",
+    "why": ""
+   }
+  ],
+  "G3": [
+   {
+    "slug": "g2-interpret-pictograms",
+    "why": "first key of 2, 5, 10"
+   },
+   {
+    "slug": "g3-interpret-charts",
+    "why": ""
+   },
+   {
+    "slug": "g3-draw-scaled-picture-and-bar-graphs",
+    "why": "keep: the plan lost it"
+   },
+   {
+    "slug": "g3-comparison-sum-and-difference",
+    "why": ""
+   }
+  ],
+  "G4": [
+   {
+    "slug": "g4-read-and-interpret-tables",
+    "why": ""
+   },
+   {
+    "slug": "g2-two-way-tables",
+    "why": "easy first two-way table"
+   },
+   {
+    "slug": "g4-two-way-tables",
+    "why": ""
+   },
+   {
+    "slug": "g4-read-and-interpret-timetables",
+    "why": "last: hardest, needs 24-hour clock"
+   }
+  ],
+  "G5": [
+   {
+    "slug": "g5-dual-bar-charts",
+    "why": ""
+   },
+   {
+    "slug": "g3-interpret-line-graphs",
+    "why": "first line graph, small numbers"
+   },
+   {
+    "slug": "g4-read-and-interpret-line-graphs",
+    "why": "find differences, bigger scales"
+   },
+   {
+    "slug": "g5-line-graphs",
+    "why": "after Geometry: g5-the-first-quadrant"
+   }
+  ]
+ },
+ "operations-algebra": {
+  "PK": [
+   {
+    "slug": "pk-copy-and-continue-simple-patterns",
+    "why": "start of patterns"
+   },
+   {
+    "slug": "pk-add-more",
+    "why": "start of adding stories"
+   },
+   {
+    "slug": "pk-how-many-did-i-add",
+    "why": "start of the unknown"
+   }
+  ],
+  "K": [
+   {
+    "slug": "k-patterns-with-2d-and-3d-shapes",
+    "why": "find the repeating part"
+   },
+   {
+    "slug": "k-write-number-sentences",
+    "why": "+ and = before stories"
+   },
+   {
+    "slug": "k-addition-problems",
+    "why": "adding stories"
+   },
+   {
+    "slug": "k-subtraction-take-away-how-many-left",
+    "why": "take-away stories, K.OA.A.2"
+   }
+  ],
+  "G1": [
+   {
+    "slug": "k-missing-number-problems",
+    "why": "missing number within 10, 1.OA.D.8"
+   },
+   {
+    "slug": "g1-compare-number-sentences",
+    "why": "= means the same; smaller numbers"
+   },
+   {
+    "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "why": "needed for G2 problems"
+   }
+  ],
+  "G2": [
+   {
+    "slug": "g2-find-1-10-or-100-more-or-less",
+    "why": "use one rule"
+   },
+   {
+    "slug": "g2-spot-the-pattern",
+    "why": "which digit changes"
+   },
+   {
+    "slug": "g2-inverse-operations",
+    "why": "minus undoes plus"
+   },
+   {
+    "slug": "g1-missing-number-problems",
+    "why": "numbers too big for G1"
+   },
+   {
+    "slug": "g2-solve-one-step-word-problems-using-bar-models",
+    "why": ""
+   },
+   {
+    "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+    "why": ""
+   }
+  ],
+  "G3": [
+   {
+    "slug": "g3-find-the-rule-in-an-input-output-table",
+    "why": ""
+   },
+   {
+    "slug": "g3-patterns-on-the-multiplication-table",
+    "why": ""
+   },
+   {
+    "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "why": ""
+   },
+   {
+    "slug": "g3-two-step-word-problems-with-the-four-operations",
+    "why": ""
+   }
+  ],
+  "G4": [
+   {
+    "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+    "why": "first: others need it"
+   },
+   {
+    "slug": "g4-extend-growing-shape-patterns",
+    "why": "keep: shape patterns in standard"
+   },
+   {
+    "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
+    "why": "after following a rule"
+   },
+   {
+    "slug": "g4-inverse-operations-addition-and-subtraction",
+    "why": "needed for machines, equations"
+   },
+   {
+    "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+    "why": ""
+   }
+  ],
+  "G5": [
+   {
+    "slug": "g5-order-of-operations",
+    "why": "first: the next lesson uses it"
+   },
+   {
+    "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+    "why": ""
+   },
+   {
+    "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+    "why": ""
+   },
+   {
+    "slug": "g5-generate-two-sequences-using-two-different-rules",
+    "why": "make patterns before pairs"
+   },
+   {
+    "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+    "why": "after Geometry: g5-the-first-quadrant"
+   },
+   {
+    "slug": "g5-1-step-function-machines",
+    "why": "needed before 2-step"
+   },
+   {
+    "slug": "g5-2-step-function-machines",
+    "why": ""
+   },
+   {
+    "slug": "g5-form-expressions",
+    "why": "a letter for a number"
+   },
+   {
+    "slug": "g5-substitution",
+    "why": "used to check equations"
+   },
+   {
+    "slug": "g5-form-equations",
+    "why": "write before solving"
+   },
+   {
+    "slug": "g5-solve-one-step-equations-with-a-bar-model",
+    "why": "picture first; not in plan"
+   },
+   {
+    "slug": "g5-solve-1-step-equations",
+    "why": "inverse on both sides"
+   },
+   {
+    "slug": "g5-solve-multi-step-problems",
+    "why": "last, after its I Do is fixed"
+   }
+  ]
+ }
+}

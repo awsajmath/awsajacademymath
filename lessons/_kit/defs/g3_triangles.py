@@ -70,7 +70,7 @@ L = dict(
              notes="7 cm, 5 cm and 4 cm: no 2 sides are the same. No equal sides: scalene."),
     ],
     wedo=[
-        dict(prompt="Ron says this is not a triangle because it is upside down. Is Ron right? Name the shape.", svg=tri(EQD, s=60, ticks=[1, 1, 1]),
+        dict(prompt="Rashid says this is not a triangle because it is upside down. Is Rashid right? Name the shape.", svg=tri(EQD, s=60, ticks=[1, 1, 1]),
              work=fr(pick("yes", "no")) + fr("It is {B}"), a="no; equilateral triangle",
              notes="Turning a shape does not change its sides or vertices. 3 equal sides: equilateral."),
         dict(prompt="Name this triangle 2 ways.", svg=tri(RISO, s=55, ticks=[1, 1, 0], right=1), work=fr("{B} and {B}"), a="right-angled and isosceles",
@@ -160,8 +160,8 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem the triangle is turned.", "Turning does not change the sides or vertices: still a triangle, still equilateral.",
-          ["3 straight sides, closed: a triangle.", "3 marks: 3 equal sides.", "Equilateral. Ron is wrong."], "Frame: “It is still a triangle because ___.”",
-          "Turn a paper triangle round.", "Agreeing with Ron. Response: “Turn it back. Did anything change?”", tools=[S2D("equilateral triangle")]),
+          ["3 straight sides, closed: a triangle.", "3 marks: 3 equal sides.", "Equilateral. Rashid is wrong."], "Frame: “It is still a triangle because ___.”",
+          "Turn a paper triangle round.", "Agreeing with Rashid. Response: “Turn it back. Did anything change?”", tools=[S2D("equilateral triangle")]),
         N("In this problem we use 2 names.", "The square mark shows a right angle; the marks show 2 equal sides. A triangle can be both.",
           ["Square mark: right-angled.", "2 marks: isosceles.", "Right-angled and isosceles."], "Frame: “It is ___ and ___.”",
           "Check the corner with a paper square.", "Giving only one name. Response: “Look for the marks too.”", tools=[S2D("right triangle")]),

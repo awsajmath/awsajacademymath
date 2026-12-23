@@ -97,7 +97,7 @@
    "ask": "What is 8 − 2.7?",
    "look_for": {
     "right": "No. 8 − 2 = 6, 6 − 0.7 = 5.3.",
-    "mistake": "Agrees with Tiny: writes 6.3."
+    "mistake": "Agrees with Dhiyab: writes 6.3."
    }
   },
   {

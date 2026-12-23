@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "Try multiplying by 1 or by 0.5.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Bilal right?",
    "look_for": {
     "right": "False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.",
     "mistake": "Agreeing that multiplying always makes it bigger."
@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Let's put 3.4 in a place value chart.",
-   "ask": "Is Kim right?",
+   "ask": "Is Khadija right?",
    "look_for": {
     "right": "False. Each digit moves 1 place to the left: 3.4 × 10 = 34.",
     "mistake": "Circles True: adds a 0 at the end, as with whole numbers."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Try it with 1/2.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Nasser right?",
    "look_for": {
     "right": "False. 1/2 becomes 2/3 , and 2/3 is not equal to 1/2 .",
     "mistake": "Circles True: thinks doing the same to the top and bottom keeps it equal."

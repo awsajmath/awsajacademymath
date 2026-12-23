@@ -124,7 +124,7 @@
    "ask": "What is 5/6 + 1/2?",
    "look_for": {
     "right": "No. 5/6 + 3/6 = 8/6 = 1 2/6.",
-    "mistake": "Agrees with Tiny: counts 2 wholes, not 1."
+    "mistake": "Agrees with Amna: counts 2 wholes, not 1."
    }
   },
   {

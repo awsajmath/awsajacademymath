@@ -1,0 +1,462 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 3 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "So 6 + 3 = 9."
+  ],
+  "why": "Check: 9 − 3 = 6.",
+  "say": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "8 needs 2 to make 10.",
+   "5 is 2 and 3.",
+   "10 + 3 = 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 needs 2 to make 10.",
+   "5 is 2 and 3.",
+   "10 + 3 = 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "warm-2": {
+  "goal": "We find: 15 = 10 + ?",
+  "steps": [
+   "15 is 1 ten and 5 ones.",
+   "The ones are 5.",
+   "So 15 = 10 + 5."
+  ],
+  "why": "The 1 in 15 is the ten. The 5 is the ones.",
+  "say": [
+   "15 is 1 ten and 5 ones.",
+   "The ones are 5.",
+   "15 = 10 + 5."
+  ],
+  "answer": "15 = 10 + 5."
+ },
+ "warm-3": {
+  "goal": "We find: 10 = ? + 7",
+  "steps": [
+   "Show 7 on the ten frame.",
+   "Count the empty boxes: 3.",
+   "So 10 = 3 + 7."
+  ],
+  "why": "7 and 3 fill the ten frame.",
+  "say": [
+   "Show 7 on the ten frame.",
+   "3 boxes are empty.",
+   "10 = 3 + 7."
+  ],
+  "answer": "10 = 3 + 7."
+ },
+ "pre-0": {
+  "goal": "We find: 5 is 4 and ?",
+  "steps": [
+   "The whole is 5. One part is 4.",
+   "Count on from 4 to 5.",
+   "So that is 1 more. 5 is 4 and 1."
+  ],
+  "why": "The 2 parts make the whole: 4 + 1 = 5.",
+  "say": [
+   "The whole is 5.",
+   "One part is 4.",
+   "5 is 4 and 1."
+  ],
+  "answer": "5 is 4 and 1.",
+  "pic": {
+   "fp": "1usr0j0",
+   "see": [
+    ["5 is the whole. 4 is one part.", {"k": "own"}],
+    ["Draw a bar for 5. One part is 4. How big is the other part?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "5", "parts": [[4, "4", "r"], [1, "?", "w"]]}]}]],
+    ["Start at 4. Count on to 5.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[4, 5, "?", 1]], "m": {"4": "r", "5": "b"}}]]}]],
+    ["So how many more make 5? Write it.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["4 + ? = 5"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[4, 5, "?", 1]], "m": {"4": "r", "5": "b"}}]]}],
+    [{"k": "own", "h": 170, "marks": [["t", 112, 112, "1", "b", 36]]}, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[4, 5, "1", 1]], "m": {"4": "r", "5": "b"}}]]}, {"k": "gk", "p": [["eq", "4 + {b:1} = 5", 34]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 10 = ? + 8",
+  "steps": [
+   "Start at 8. We want 10.",
+   "Count on from 8: 9, 10. That is 2.",
+   "So 10 = 2 + 8."
+  ],
+  "why": "2 and 8 are a bond to 10.",
+  "say": [
+   "Start at 8. We want 10.",
+   "Count on: 9, 10.",
+   "That is 2.",
+   "10 = 2 + 8."
+  ],
+  "answer": "10 = 2 + 8."
+ },
+ "pre-2": {
+  "goal": "We find: 14 − 4 = ?",
+  "steps": [
+   "14 is 10 and 4.",
+   "Take away the 4 ones.",
+   "So 14 − 4 = 10."
+  ],
+  "why": "We took away all the ones. The 10 is left.",
+  "say": [
+   "14 is 10 and 4.",
+   "Take away the 4 ones.",
+   "14 − 4 = 10."
+  ],
+  "answer": "14 − 4 = 10."
+ },
+ "ido-0": {
+  "goal": "We find: 18 − 8 = ?",
+  "steps": [
+   "18 is 10 and 8.",
+   "Take away the 8 ones.",
+   "So 18 − 8 = 10. We land on 10."
+  ],
+  "why": "Take away all the ones. 10 is left.",
+  "say": [
+   "18 is 10 and 8.",
+   "Take away the 8 ones.",
+   "18 − 8 = 10."
+  ],
+  "answer": "18 − 8 = 10.",
+  "pic": {
+   "fp": "1mgyfdu",
+   "make": [
+    ["Put 18 counters on 2 ten frames.", {"k": "gk", "p": [["tf", 18, 0]]}],
+    ["Look at the second frame. How many counters are in it?", {"k": "gk", "p": [["tf", 18, 0], ["t", "second frame: ?", "r", 28]]}],
+    ["There are 8 counters in it.", {"k": "gk", "p": [["tf", 10, 8], ["t", "second frame: 8", "b", 28]]}],
+    ["Take these 8 counters away. What is left on the table?", {"k": "gk", "p": [["tf", 10, 8], ["eq", "18 − {b:8} = [?]", 38]]}]
+   ],
+   "see": [
+    ["Look at the counters. Some are crossed out. The first frame is covered.", {"k": "own", "marks": [["fill", 2, 2, 174, 72, "w"], ["path", "M5 5H173V71H5Z", "n"], ["t", 89, 38, "?", "o", 34]]}],
+    ["Count the counters that are crossed out.", {"k": "own", "marks": [["fill", 2, 2, 174, 72, "w"], ["path", "M5 5H173V71H5Z", "n"], ["t", 89, 38, "?", "o", 34], ["path", "M3 85H175V155H3Z", "b"]]}],
+    ["8 counters are crossed out. This is the 8 we take away.", [{"k": "own", "marks": [["fill", 2, 2, 174, 72, "w"], ["path", "M5 5H173V71H5Z", "n"], ["t", 89, 38, "?", "o", 34], ["path", "M3 85H175V155H3Z", "b"]], "h": 260}, {"k": "eq", "rows": ["18 − [8] = ?"]}]],
+    ["Start at 18 on the number line. Jump back 8. Where do you land?", [{"k": "own", "marks": [["fill", 2, 2, 174, 72, "w"], ["path", "M5 5H173V71H5Z", "n"], ["t", 89, 38, "?", "o", 34]], "h": 150}, {"k": "line", "lo": 8, "hi": 20, "step": 1, "lab": [8, 18, 20], "jumps": [[18, 10, "−8"]], "ask": [10], "pts": [[18, "", "r"]]}]],
+    ["So write the answer. What do you notice about it?", [{"k": "own", "marks": [["fill", 2, 2, 174, 72, "w"], ["path", "M5 5H173V71H5Z", "n"], ["t", 89, 38, "?", "o", 34]], "h": 200}, {"k": "eq", "rows": ["18 − 8 = ?"]}]]
+   ]
+  },
+  "fill": ["10", "10"]
+ },
+ "ido-1": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "6 is 4 and 2.",
+   "Start at 14. Jump back 4 to the ten.",
+   "Jump back 2 more.",
+   "So 14 − 4 = 10 and 10 − 2 = 8. 14 − 6 = 8."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "6 is 4 and 2.",
+   "Jump back 4 to 10.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 4 = 10. 10 − 2 = 8. 14 − 6 = 8.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 7, 15, 1, {"j": [[14, 10, "−4", 0], [10, 8, "−2", 1]], "m": {"14": "r", "10": "k", "8": "?"}}]]}, {"k": "gk", "p": [["nl", 7, 15, 1, {"j": [[14, 10, "−4", 0], [10, 8, "−2", 1]], "m": {"14": "r", "10": "k", "8": "b"}}], ["eq", "{r:14} − {b:6} = [8]", 40]]}]
+ },
+ "ido-2": {
+  "goal": "We find: 13 − 7 = ?",
+  "steps": [
+   "7 is 3 and 4.",
+   "Start at 13. Jump back 3 to the ten.",
+   "Jump back 4 more.",
+   "So 13 − 3 = 10 and 10 − 4 = 6. 13 − 7 = 6."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "7 is 3 and 4.",
+   "Jump back 3 to 10.",
+   "13 − 7 = 6."
+  ],
+  "answer": "13 − 3 = 10. 10 − 4 = 6. 13 − 7 = 6."
+ },
+ "wedo-0": {
+  "goal": "We find: 12 − 4 = ?",
+  "steps": [
+   "4 is 2 and the rest.",
+   "Start at 12. Jump back 2 to the ten.",
+   "Jump back the rest.",
+   "So 12 − 2 = 10 and 10 − 2 = 8. 12 − 4 = 8."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "4 is 2 and 2.",
+   "Jump back 2 to 10.",
+   "12 − 4 = 8."
+  ],
+  "answer": "12 − 2 = 10. 10 − 2 = 8. 12 − 4 = 8.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 7, 13, 1, {"j": [[12, 10, "−2", 0], [10, 8, "−?", 1]], "m": {"12": "r", "10": "k", "8": "?"}}]]}, {"k": "gk", "p": [["nl", 7, 13, 1, {"j": [[12, 10, "−2", 0], [10, 8, "−2", 1]], "m": {"12": "r", "10": "k", "8": "b"}}], ["eq", "{r:12} − {b:4} = [8]", 40]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: 12 − 8 = ?",
+  "steps": [
+   "8 is 2 and the rest.",
+   "Start at 12. Jump back 2 to 10.",
+   "Jump back the rest.",
+   "So 10 − 6 = 4. 12 − 8 = 4."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "8 is 2 and 6.",
+   "Jump back 2 to 10.",
+   "12 − 8 = 4."
+  ],
+  "answer": "10 − 6 = 4. 12 − 8 = 4.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 3, 13, 1, {"j": [[12, 10, "−2", 0], [10, 4, "−?", 1]], "m": {"12": "r", "10": "k", "4": "?"}}]]}, {"k": "gk", "p": [["nl", 3, 13, 1, {"j": [[12, 10, "−2", 0], [10, 4, "−6", 1]], "m": {"12": "r", "10": "k", "4": "b"}}], ["eq", "{r:12} − {b:8} = [4]", 40]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: 16 − 7 = ?",
+  "steps": [
+   "7 is 6 and 1.",
+   "Start at 16. Jump back 6 to the ten.",
+   "Jump back 1 more.",
+   "So 16 − 6 = 10 and 10 − 1 = 9. 16 − 7 = 9."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "7 is 6 and 1.",
+   "Jump back 6 to 10.",
+   "16 − 7 = 9."
+  ],
+  "answer": "16 − 6 = 10. 10 − 1 = 9. 16 − 7 = 9.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 8, 17, 1, {"j": [[16, 10, "−6", 0], [10, 9, "−1", 1]], "m": {"16": "r", "10": "k", "9": "?"}}]]}, {"k": "gk", "p": [["nl", 8, 17, 1, {"j": [[16, 10, "−6", 0], [10, 9, "−1", 1]], "m": {"16": "r", "10": "k", "9": "b"}}], ["eq", "{r:16} − {b:7} = [9]", 40]]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Joud right? True or false.",
+  "steps": [
+   "9 is 3 and 6.",
+   "Start at 13. Jump back 3 to 10.",
+   "Jump back 6 more.",
+   "Compare with Joud's work: 10 + 6.",
+   "So it is False. Joud added 6. 13 − 9 = 4, not 16."
+  ],
+  "why": "We take away, so the answer is less than 13.",
+  "say": [
+   "9 is 3 and 6.",
+   "Jump back 3, then 6.",
+   "13 − 9 = 4.",
+   "It is false."
+  ],
+  "answer": "False. Joud added. 13 − 3 = 10 and 10 − 6 = 4. 13 − 9 = 4.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 3, 14, 1, {"j": [[13, 10, "−3", 0], [10, 4, "−6", 1]], "m": {"13": "r", "10": "k", "4": "?"}}], ["eq", "13 − 3 = 10,  10 − 6 = [?]", 30], ["t", "Joud: 13 − 3 = 10,  10 + 6 = 16", "k", 30]]}, {"k": "gk", "p": [["nl", 3, 14, 1, {"j": [[13, 10, "−3", 0], [10, 4, "−6", 1]], "m": {"13": "r", "10": "k", "4": "b"}}], ["eq", "13 − 9 = [4]", 36], ["opt", [["True", "dim"], ["False", "now"]], {"z": 28}]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["nl", 3, 14, 1, {"j": [[13, 10, "−3", 0], [10, 4, "−6", 1]], "m": {"13": "r", "10": "k", "4": "?"}}], ["eq", "13 − 3 = 10,  10 − 6 = [?]", 30], ["t", "Joud: 13 − 3 = 10,  10 + 6 = 16", "k", 30]]}, {"k": "gk", "p": [["nl", 3, 14, 1, {"j": [[13, 10, "−3", 0], [10, 4, "−6", 1]], "m": {"13": "r", "10": "k", "4": "?"}}], ["eq", "13 − 9 = [?]", 36], ["opt", ["True", "False"], {"z": 28}]]}]
+ },
+ "youdo-0": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "7 is 5 and 2.",
+   "Start at 15. Jump back 5 to the ten.",
+   "Jump back 2 more.",
+   "So 15 − 5 = 10 and 10 − 2 = 8. 15 − 7 = 8."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "7 is 5 and 2.",
+   "Jump back 5 to 10.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 5 = 10. 10 − 2 = 8. 15 − 7 = 8.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 7, 16, 1, {"j": [[15, 10, "−5", 0], [10, 8, "−2", 1]], "m": {"15": "r", "10": "k", "8": "?"}}]]}, {"k": "gk", "p": [["nl", 7, 16, 1, {"j": [[15, 10, "−5", 0], [10, 8, "−2", 1]], "m": {"15": "r", "10": "k", "8": "b"}}], ["eq", "{r:15} − {b:7} = [8]", 40]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: 11 − 4 = ?",
+  "steps": [
+   "4 is 1 and the rest.",
+   "Start at 11. Jump back 1 to the ten.",
+   "Jump back the rest.",
+   "So 11 − 1 = 10 and 10 − 3 = 7. 11 − 4 = 7."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "4 is 1 and 3.",
+   "Jump back 1 to 10.",
+   "11 − 4 = 7."
+  ],
+  "answer": "11 − 1 = 10. 10 − 3 = 7. 11 − 4 = 7.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 6, 12, 1, {"j": [[11, 10, "−1", 0], [10, 7, "−?", 1]], "m": {"11": "r", "10": "k", "7": "?"}}]]}, {"k": "gk", "p": [["nl", 6, 12, 1, {"j": [[11, 10, "−1", 0], [10, 7, "−3", 1]], "m": {"11": "r", "10": "k", "7": "b"}}], ["eq", "{r:11} − {b:4} = [7]", 40]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: 14 − 5 = ?",
+  "steps": [
+   "5 is 4 and 1.",
+   "Start at 14. Jump back 4 to 10.",
+   "Jump back 1 more.",
+   "So 14 − 5 = 9."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "5 is 4 and 1.",
+   "Jump back 4 to 10.",
+   "14 − 5 = 9."
+  ],
+  "answer": "14 − 5 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: 11 − 4, 13 − 6 and 15 − 8, and what we notice.",
+  "steps": [
+   "11 − 4: 4 is 1 and 3. Jump back 1 to 10, then 3 more.",
+   "13 − 6: 6 is 3 and 3. Jump back 3 to 10, then 3 more.",
+   "15 − 8: 8 is 5 and 3. Jump back 5 to 10, then 3 more.",
+   "Look at the 3 answers. What do you notice?",
+   "So 11 − 4 = 7, 13 − 6 = 7 and 15 − 8 = 7. The answers are all 7."
+  ],
+  "why": "Both numbers go up by 2 each time. The answer stays the same.",
+  "say": [
+   "Get to 10 first.",
+   "Then 3 more each time.",
+   "The answers are all 7."
+  ],
+  "answer": "11 − 4 = 7, 13 − 6 = 7 and 15 − 8 = 7. The answers are all 7.",
+  "keep": [1, 3, 5, 6, {"k": "gk", "p": [["row", ["eq", "11 − 4 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[11, 10, "−1", 0], [10, 7, "−3", 1]], "m": {"11": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}], ["row", ["eq", "13 − 6 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[13, 10, "−3", 0], [10, 7, "−3", 1]], "m": {"13": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}], ["row", ["eq", "15 − 8 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[15, 10, "−5", 0], [10, 7, "−3", 1]], "m": {"15": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: 14 − 8, 12 − 5 and 16 − 9.",
+  "steps": [
+   "14 − 4 = 10. 8 is 4 and 4. Take 4 more.",
+   "10 − 4 = 6. Write 6 under 14 − 8.",
+   "12 − 2 = 10. 5 is 2 and 3. Take 3 more.",
+   "10 − 3 = 7. Write 7 under 12 − 5.",
+   "16 − 6 = 10. 9 is 6 and 3. Take 3 more.",
+   "So 10 − 3 = 7. The answers are 6, 7 and 7."
+  ],
+  "why": "Each time we get to 10 first. Then we take away the rest.",
+  "say": [
+   "Take away to 10 first.",
+   "14 − 8 = 6.",
+   "12 − 5 = 7.",
+   "16 − 9 = 7."
+  ],
+  "answer": "14 − 8 = 6, 12 − 5 = 7 and 16 − 9 = 7.",
+  "pic": {
+   "fp": "1fe271l",
+   "make": [
+    ["Start with 14 − 8. Put 14 counters on 2 ten frames.", {"k": "gk", "p": [["tf", 14, 0]]}],
+    ["Take away the 4 ones first. How many are left?", {"k": "gk", "p": [["tf", 14, 0, {"x": 4}], ["eq", "14 − 4 = [?]", 36]]}],
+    ["10 are left. 8 is 4 and 4. We need to take 4 more.", {"k": "gk", "p": [["tf", 10, 0], ["eq", "14 − 4 = 10", 36]]}],
+    ["Take 4 more from the full frame. Count what is left.", {"k": "gk", "p": [["tf", 10, 0], ["eq", "10 − 4 = [?]", 36]]}],
+    ["Do 12 − 5 and 16 − 9 the same way. Take the ones first.", {"k": "gk", "p": [["col", ["row", ["eq", "12 − 5", 30], ["tf", 12, 0]], ["row", ["eq", "16 − 9", 30], ["tf", 16, 0]]]]}]
+   ],
+   "see": [
+    ["Look at the 3 subtractions. The top number is the whole.", {"k": "own"}],
+    ["Start with 14 − 8. Jump back 4 first. Where do you land?", [{"k": "own", "marks": [["path", "M4 2H158V150H4Z", "o"]], "crop": [-4, -6, 550, 248], "h": 170}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[14, 10, "−4"]], "ask": [10]}]],
+    ["You land on 10. 8 is 4 and 4, so 4 more to take. Jump again.", [{"k": "own", "marks": [["path", "M4 2H158V150H4Z", "o"]], "crop": [-4, -6, 550, 248], "h": 170}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[14, 10, "−4"], [10, 6, "−4"]], "ask": [6]}]],
+    ["Now 12 − 5. Jump back 2 to 10. How many more to take away?", [{"k": "own", "marks": [["path", "M198 2H352V150H198Z", "o"]], "crop": [-4, -6, 550, 248], "h": 170}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[12, 10, "−2"]], "ask": []}]],
+    ["5 is 2 and 3. Jump back 3 more.", [{"k": "own", "marks": [["path", "M198 2H352V150H198Z", "o"]], "crop": [-4, -6, 550, 248], "h": 170}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[12, 10, "−2"], [10, 7, "−3"]], "ask": [7]}]],
+    ["Now 16 − 9. 9 is 6 and 3. Jump back 6 to 10. Then jump 3 more.", [{"k": "own", "marks": [["path", "M392 2H543V150H392Z", "o"]], "crop": [-4, -6, 550, 248], "h": 170}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[16, 10, "−6"], [10, 7, "−3"]], "ask": [7]}]],
+    ["So write each answer under its line.", {"k": "own", "marks": [["t", 100, 198, "?", "o", 30], ["t", 294, 198, "?", "o", 30], ["t", 488, 198, "?", "o", 30]]}]
+   ]
+  },
+  "fill": ["6", "7", "7"]
+ },
+ "youdo-5": {
+  "goal": "We find: how many birds fly away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 15 and 7.",
+   "Draw a Take away bar. The whole is 15. One part is 7. The ? box is the part that went away.",
+   "Take the part from the whole: 15 − 7.",
+   "So 15 − 7 = 8. 8 birds fly away: 15 − 8 = 7."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 8 = 15.",
+  "say": [
+   "A part is missing.",
+   "8 birds fly away.",
+   "15 − 8 = 7."
+  ],
+  "answer": "8 birds fly away. 15 − 8 = 7.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[8, "8", "g"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − 8 = 7"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds fly away.", "k", 26]}, {"k": "story", "nums": ["15", "7"], "q": "Find how many birds fly away."}, {"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, [{"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − ? = 7"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["cu", [[8, "e"]], {"lab": "?", "per": 5}], ["cu", [[7, "b"]], {"lab": "7 at the end", "per": 5}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["cu", [[8, "r"]], {"lab": "? fly away", "per": 5}], ["cu", [[7, "b"]], {"lab": "7 at the end", "per": 5}], {"gap": 60}]]}]
+ },
+ "youdo-6": {
+  "goal": "We decide: is Amir right? True or false.",
+  "steps": [
+   "Split 8: get to the ten, then the rest.",
+   "Start at 17. Jump back to 10.",
+   "Jump back the rest.",
+   "Compare your 2 jumps with Amir's parts: 7 and 1.",
+   "So it is True. Amir is right. 17 − 8 = 9."
+  ],
+  "why": "7 and 1 make 8. Jumping back 7 from 17 lands on 10.",
+  "say": [
+   "8 is 7 and 1.",
+   "Jump back 7 to 10.",
+   "17 − 8 = 9.",
+   "Amir is right."
+  ],
+  "answer": "True. Amir is right. 17 − 7 = 10 and 10 − 1 = 9. 17 − 8 = 9.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 8, 18, 1, {"j": [[17, 10, "−7", 0], [10, 9, "−?", 1]], "m": {"17": "r", "10": "k", "9": "?"}}]]}, {"k": "gk", "p": [["row", ["t", "Amir’s parts:", "k", 26], ["eq", "[7]  [1]", 36]], ["nl", 8, 18, 1, {"j": [[17, 10, "−7", 0], [10, 9, "−1", 1]], "m": {"17": "r", "10": "k", "9": "?"}}]]}, {"k": "gk", "p": [["nl", 8, 18, 1, {"j": [[17, 10, "−7", 0], [10, 9, "−1", 1]], "m": {"17": "r", "10": "k", "9": "b"}}], ["eq", "{r:17} − {b:8} = [9]", 40], ["opt", [["True", "now"], ["False", "dim"]], {"z": 30}]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: how many stickers are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12, 3 and 5.",
+   "Draw a Take away bar. The whole is 12. 3 and 5 go away. The part that is left is the ? box.",
+   "Step 1: take away 3: 12 − 3 = 9.",
+   "Step 2: take away 5 from 9.",
+   "So 9 − 5 = 4. 4 stickers are left."
+  ],
+  "why": "Each part that goes away comes off the whole, one at a time.",
+  "say": [
+   "Step 1: 12 − 3 = 9.",
+   "Step 2: 9 − 5 = 4.",
+   "4 stickers are left."
+  ],
+  "answer": "4 stickers are left.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[3, "3", "r", "x"], [5, "5", "b"], [4, "?", "o", "d"]], "top": "12", "under": [[1, 2, "9"]]}]}, {"k": "eq", "rows": ["12 − 3 = 9"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r", "x"], [5, "5", "b"], [4, "?", "o", "d"]], "top": "12", "under": [[1, 2, "9"]]}]}, {"k": "eq", "rows": ["9 − 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r", "x"], [5, "5", "b"], [4, "4", "g"]], "top": "12", "under": [[1, 2, "9"]]}]}, {"k": "eq", "rows": ["9 − 5 = 4"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers are left.", "k", 26]}, {"k": "story", "nums": ["12", "3", "5"], "q": "Find how many stickers are left."}, {"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [4, "?", "o", "d"]], "top": "12"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [4, "?", "o", "d"]], "top": "12"}]}, {"k": "eq", "rows": ["12 − 3 = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r", "x"], [5, "5", "b"], [4, "?", "o", "d"]], "top": "12", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ − 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [4, "?", "o", "d"]], "top": "12"}]}, {"k": "eq", "rows": ["12 − 3 = ?", "_ − 5 = ?"]}]]
+ },
+ "exit-0": {
+  "goal": "We find: 13 − 5 = ?",
+  "steps": [
+   "5 is 3 and 2.",
+   "Start at 13. Jump back 3 to 10.",
+   "Jump back 2 more.",
+   "So 13 − 5 = 8."
+  ],
+  "why": "We get to the ten first. Then we take away the rest.",
+  "say": [
+   "5 is 3 and 2.",
+   "Jump back 3 to 10.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["nl", 5, 15, 1, {"j": [], "m": {"13": "r"}, "l": 1}], ["pw", "5", ["3", "2"]]]}, {"k": "gk", "p": [["nl", 5, 15, 1, {"j": [[13, 10, "−3"]], "m": {"13": "r", "10": "y"}, "l": 1}]]}, [{"k": "gk", "p": [["nl", 5, 15, 1, {"j": [[13, 10, "−3", 0], [10, 8, "−2"]], "m": {"13": "r", "10": "y", "8": "?"}, "l": 1}]]}], [{"k": "gk", "p": [["nl", 5, 15, 1, {"j": [[13, 10, "−3", 0], [10, 8, "−2", 0]], "m": {"13": "r", "10": "y", "8": "b"}, "l": 1}]]}, {"k": "gk", "p": [["eq", "13 − 5 = {b:8}", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 6 + 2, 7 − 4 and 17 − 9.",
+  "steps": [
+   "Read each sign first.",
+   "6 + 2 = 8.",
+   "7 − 4 = 3.",
+   "17 − 9: 17 − 7 = 10. 10 − 2 = 8.",
+   "So: 6 + 2 = 8, 7 − 4 = 3, 17 − 9 = 8."
+  ],
+  "why": "+ means add. − means take away. 17 − 9 gets to 10 first.",
+  "say": [
+   "Read each sign first.",
+   "6 + 2 = 8.",
+   "7 − 4 = 3.",
+   "17 − 9 = 8."
+  ],
+  "answer": "6 + 2 = 8, 7 − 4 = 3 and 17 − 9 = 8.",
+  "keep": [{"k": "own", "marks": [["ring", 6, 90, 44, 50], ["ring", 220, 90, 44, 50], ["ring", 434, 90, 44, 50]]}, [{"k": "own", "marks": [["ring", 6, 90, 44, 50], ["t", 100, 198, "8", "b", 30]], "h": 200}, {"k": "gk", "p": [["nl", 4, 10, 1, {"j": [[6, 8, "+2"]], "m": {"6": "r", "8": "b"}, "l": 1}]]}], [{"k": "own", "marks": [["ring", 220, 90, 44, 50], ["t", 100, 198, "8", "b", 30], ["t", 314, 198, "3", "b", 30]], "h": 200}, {"k": "gk", "p": [["nl", 2, 8, 1, {"j": [[7, 3, "−4"]], "m": {"7": "r", "3": "b"}, "l": 1}]]}], [{"k": "own", "marks": [["ring", 434, 90, 44, 50], ["t", 100, 198, "8", "b", 30], ["t", 314, 198, "3", "b", 30], ["t", 528, 198, "?", "k", 30]], "h": 200}, {"k": "gk", "p": [["nl", 7, 18, 1, {"j": [[17, 10, "−7"], [10, 8, "−2"]], "m": {"17": "r", "10": "y", "8": "?"}, "l": 1}]]}], {"k": "own", "marks": [["t", 100, 198, "8", "b", 30], ["t", 314, 198, "3", "b", 30], ["t", 528, 198, "8", "b", 30]]}]
+ }
+}

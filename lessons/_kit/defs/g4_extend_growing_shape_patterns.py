@@ -60,9 +60,9 @@ L = dict(
              notes="ASK: 'Is the same number added every time?' (No: 2, then 3.) SAY: 'This pattern grows by one more each step. Step 4 adds 4: 10.'"),
         dict(prompt="Use the plus pattern. Complete the table.", svg=step_table([5, 9, 13, None, None], cw=64), a="17, 21",
              notes="ASK: 'What is added each step?' (4.) 13 + 4 = 17, 17 + 4 = 21. Partners take turns."),
-        dict(prompt="Tiny says, “Step 10 has 12 squares.” Is Tiny right?", svg=SR("rect2", 3, draw_next=False, s=20),
+        dict(prompt="Faisal says, “Step 10 has 12 squares.” Is Faisal right?", svg=SR("rect2", 3, draw_next=False, s=20),
              work=yes_no() + f'<p class="frame">Step 10 has {BOX} squares.</p>', a="No. Each step adds 2: step 10 has 20 (2 rows of 10).",
-             notes="ASK: 'How did Tiny get 12?' (Added 2 to 10.) SAY: 'Step 10 has 2 rows of 10: 20.' Check with the table: 2, 4, 6, 8 … 20."),
+             notes="ASK: 'How did Faisal get 12?' (Added 2 to 10.) SAY: 'Step 10 has 2 rows of 10: 20.' Check with the table: 2, 4, 6, 8 … 20."),
     ],
     youdo=[
         dict(stars=1, prompt="Draw step 4. How many squares?", svg=SR("line", 3, a=2, b=-1, s=30, gap=24), work=S("Step 4 has □ squares."), a="7 (adds 2)"),
@@ -100,12 +100,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>L shapes: + 2 (one up, one right).</li><li>2-row rectangles: + 2 (a new column).</li><li>Plus shapes: + 4 (one on each arm).</li></ol>
 <h4>Watch for</h4><ul><li><b>Draws a different shape:</b> “Keep the same shape. Only add the new squares.”</li><li><b>Counts the step number, not squares:</b> “Step 4 is the picture. Count its squares.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A draws or builds the next step; partner B counts and writes; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Staircase:</b> not the same amount each time: + 2, + 3, + 4.</li><li><b>Tiny (step 10 = 12):</b> “Step 10 is not 2 more than 10.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Staircase:</b> not the same amount each time: + 2, + 3, + 4.</li><li><b>Faisal (step 10 = 12):</b> “Step 10 is not 2 more than 10.”</li></ul>
 <h4>If stuck</h4><p>Build the steps with square tiles or counters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles and grid paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw the next step and complete a table. Leave the ★★★ problems until + 2 and + 3 patterns are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 8, 11. Shows: finds + 3 and draws the next step.</li><li>3, 5, 7, 9, 11. Shows: uses a rule to predict step 5.</li></ul>
-<h4>Show call</h4><p>Tiny's step 10: “How many squares really?” (20.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 8, 11. Shows: finds + 3 and draws the next step.</li></ul>
+<h4>Show call</h4><p>Faisal's step 10: “How many squares really?” (20.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Each step adds ___ squares. Step ___ has ___ squares.”</p><h4>Support</h4><p>Square tiles, grid paper and colored pencils.</p>""",
 }
@@ -154,9 +154,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="Use a table to extend.", say="“What is added each step?”", student="“17, then 21.”",
         ell="Frame: “13 plus 4 is ___.”", tier2="Hop in 4s on a number line.",
         watch="Writing 15. Response: “Add 4, not 2.”"),
-    _gd(point="A step number is not a square count (Tiny).", say="“How many rows? How many in each row?”", student="“No. Step 10 has 2 rows of 10: 20.”",
+    _gd(point="A step number is not a square count (Faisal).", say="“How many rows? How many in each row?”", student="“No. Step 10 has 2 rows of 10: 20.”",
         ell="Frame: “Step 10 has ___ squares.”", tier2="Extend the table to step 10.",
-        watch="Agreeing with Tiny. Response: “Step 3 has 6. Is that 3 + 2?”"),
+        watch="Agreeing with Faisal. Response: “Step 3 has 6. Is that 3 + 2?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Draw the next step: + 2.",
@@ -238,7 +238,7 @@ upgrade28(L,
         prereq=["In this problem we count the squares.", "In this problem we find the next number.", "In this problem we find the next shape."],
         ido=["In this problem we draw step 4 of the L pattern.", "In this problem we find where the new squares go.", "In this problem we find step 4 of the plus pattern."],
         wedo=["In this problem we draw step 4 and complete the table.", "In this problem we find how many are added each step.",
-              "In this problem we complete the table for the plus pattern.", "In this problem we check Tiny's idea about step 10."],
+              "In this problem we complete the table for the plus pattern.", "In this problem we check Faisal's idea about step 10."],
         youdo=["In this problem we draw step 4 and count.", "", "In this problem we complete the table.", "In this problem we complete the table.",
                "", "In this problem we find step 4 of the T pattern.", "In this problem we find which step has 15 squares.",
                "In this problem we find step 5 of the staircase."],

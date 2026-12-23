@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W09",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G3_Multiples_of_3",
      "title": "Multiples of 3",
-     "week": "W06",
+     "week": "W08",
      "codes": [
       "3.OA.C.7",
       "4.OA.B.4"
@@ -42,27 +42,27 @@
     {
      "id": "G3_Multiply_and_divide_by_6",
      "title": "Multiply and divide by 6",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "3.OA.B.5",
-      "3.OA.C.7"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G3_6_times_table_and_division_facts",
-     "title": "6 times-table and division facts",
-     "week": "W07",
-     "codes": [
-      "3.OA.B.6",
       "3.OA.C.7"
      ],
      "tested": true
     },
     {
+     "id": "G3_6_times_table_and_division_facts",
+     "title": "6 times-table and division facts",
+     "week": "W09",
+     "codes": [
+      "3.OA.B.6",
+      "3.OA.C.7"
+     ],
+     "tested": false
+    },
+    {
      "id": "G3_Multiply_and_divide_by_9",
      "title": "Multiply and divide by 9",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -72,7 +72,7 @@
     {
      "id": "G3_9_times_table_and_division_facts",
      "title": "9 times-table and division facts",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -82,7 +82,7 @@
     {
      "id": "G3_The_3_6_and_9_times_tables",
      "title": "The 3, 6 and 9 times-tables",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.C.7",
       "3.OA.D.9"
@@ -92,7 +92,7 @@
     {
      "id": "G3_Multiply_and_divide_by_7",
      "title": "Multiply and divide by 7",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -102,7 +102,7 @@
     {
      "id": "G3_7_times_table_and_division_facts",
      "title": "7 times-table and division facts",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -110,29 +110,9 @@
      "tested": true
     },
     {
-     "id": "G3_11_times_table_and_division_facts",
-     "title": "11 times-table and division facts",
-     "week": "W08",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G3_12_times_table_and_division_facts",
-     "title": "12 times-table and division facts",
-     "week": "W09",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": false
-    },
-    {
      "id": "G3_Multiply_three_numbers",
      "title": "Multiply three numbers",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.5"
      ],
@@ -141,7 +121,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 17,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -153,7 +133,7 @@
       "level": "WARN",
       "where": "G3.OA.1 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_6_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Multiply_and_divide_by_6 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -195,7 +175,7 @@
       "level": "WARN",
       "where": "G3.OA.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_6_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Multiply_and_divide_by_6 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -231,25 +211,13 @@
       "level": "WARN",
       "where": "G3.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply and divide by 6\" (G3_Multiply_and_divide_by_6, W07) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.1 Standard",
-      "rule": "sampled",
-      "msg": "\"11 times-table and division facts\" (G3_11_times_table_and_division_facts, W08) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.1 Standard",
-      "rule": "sampled",
-      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W09) has no problem that makes an assessment item"
+      "msg": "\"6 times-table and division facts\" (G3_6_times_table_and_division_facts, W09) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-multiplication-and-division-a/standard-pre.pdf",
      "key": "g3-multiplication-and-division-a/standard-pre-key.pdf",
      "pages": 5,
@@ -287,7 +255,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -298,38 +266,37 @@
        "id": "G3_OA_1-standard-pre-2",
        "n": 2,
        "ccss": [
-        "3.OA.B.6",
+        "3.OA.B.5",
         "3.OA.C.7"
        ],
        "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Count in 6s. Complete the track.",
-       "form_prompt": "Count in 6s. Complete the track. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "3.OA.B.5 · 3.OA.C.7",
+       "prompt": "Count the dice. Complete the sentence.",
+       "form_prompt": "Count the dice. Complete the sentence. 5 × 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "18; 24; 36",
+       "answer": "30",
        "accept": [
-        "18; 24; 36",
-        "18, 24, 36"
+        "30"
        ],
-       "paper_answer": "18, 24, 36",
-       "answer_full": "18, 24, 36",
+       "paper_answer": "30",
+       "answer_full": "30",
        "points": 1,
-       "help": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the dice. Complete the sentence.\" Point to the picture. Read the answer line: \"5 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the dice. Complete the sentence.\" Point to the picture. Read the answer line: \"5 × 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "5 × 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-2.png",
        "source_lesson": {
-        "id": "G3_6_times_table_and_division_facts",
-        "title": "6 times-table and division facts",
-        "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W07",
+        "id": "G3_Multiply_and_divide_by_6",
+        "title": "Multiply and divide by 6",
+        "url": "/lessons/g3-multiply-and-divide-by-6/",
+        "week": "W09",
         "problem": "You Do 1",
-        "helper": "track"
+        "helper": "groups"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -366,7 +333,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W07",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -409,7 +376,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -449,7 +416,7 @@
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
         "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "TRIO"
        },
@@ -489,7 +456,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W08",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -528,7 +495,7 @@
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W10",
         "problem": "You Do 2",
         "helper": "num_cards"
        },
@@ -566,7 +533,7 @@
         "id": "G3_Multiply_three_numbers",
         "title": "Multiply three numbers",
         "url": "/lessons/g3-multiply-three-numbers/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "eq"
        },
@@ -578,7 +545,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-multiplication-and-division-a/standard-post.pdf",
      "key": "g3-multiplication-and-division-a/standard-post-key.pdf",
      "pages": 2,
@@ -615,7 +582,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -626,38 +593,37 @@
        "id": "G3_OA_1-standard-post-2",
        "n": 2,
        "ccss": [
-        "3.OA.B.6",
+        "3.OA.B.5",
         "3.OA.C.7"
        ],
        "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "3.OA.B.5 · 3.OA.C.7",
+       "prompt": "30 apples go into bags of 6. How many bags?",
+       "form_prompt": "30 apples go into bags of 6. How many bags? 30 ÷ 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 70",
+       "answer": "5",
        "accept": [
-        "6; 70",
-        "6, 70"
+        "5"
        ],
-       "paper_answer": "70",
-       "answer_full": "6; 70",
+       "paper_answer": "5 bags",
+       "answer_full": "5 bags",
        "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"30 apples go into bags of 6. How many bags?\" Point to the picture. Read the answer line: \"30 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"30 apples go into bags of 6. How many bags?\" Point to the picture. Read the answer line: \"30 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 × ___ = 36 ___ ÷ 7 = 10",
+       "answer_line": "30 ÷ 6 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-post-2.png",
        "source_lesson": {
-        "id": "G3_6_times_table_and_division_facts",
-        "title": "6 times-table and division facts",
-        "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G3_Multiply_and_divide_by_6",
+        "title": "Multiply and divide by 6",
+        "url": "/lessons/g3-multiply-and-divide-by-6/",
+        "week": "W09",
+        "problem": "You Do 2",
+        "helper": "loose"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -694,7 +660,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W07",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -737,7 +703,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -777,7 +743,7 @@
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
         "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -817,7 +783,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -856,7 +822,7 @@
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -898,7 +864,7 @@
         "id": "G3_Multiply_three_numbers",
         "title": "Multiply three numbers",
         "url": "/lessons/g3-multiply-three-numbers/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 2",
         "helper": "eq"
        },
@@ -912,12 +878,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W09",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G3_Multiples_of_3",
      "title": "Multiples of 3",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "3.OA.C.7",
       "4.OA.B.4"
@@ -927,7 +893,7 @@
     {
      "id": "G3_Multiply_and_divide_by_6",
      "title": "Multiply and divide by 6",
-     "week": "W06",
+     "week": "W08",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -937,17 +903,17 @@
     {
      "id": "G3_6_times_table_and_division_facts",
      "title": "6 times-table and division facts",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G3_Multiply_and_divide_by_9",
      "title": "Multiply and divide by 9",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -957,7 +923,7 @@
     {
      "id": "G3_9_times_table_and_division_facts",
      "title": "9 times-table and division facts",
-     "week": "W07",
+     "week": "W09",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -967,7 +933,7 @@
     {
      "id": "G3_The_3_6_and_9_times_tables",
      "title": "The 3, 6 and 9 times-tables",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.C.7",
       "3.OA.D.9"
@@ -977,7 +943,7 @@
     {
      "id": "G3_Multiply_and_divide_by_7",
      "title": "Multiply and divide by 7",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -987,37 +953,17 @@
     {
      "id": "G3_7_times_table_and_division_facts",
      "title": "7 times-table and division facts",
-     "week": "W08",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
      ],
      "tested": true
-    },
-    {
-     "id": "G3_11_times_table_and_division_facts",
-     "title": "11 times-table and division facts",
-     "week": "W09",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_12_times_table_and_division_facts",
-     "title": "12 times-table and division facts",
-     "week": "W09",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
@@ -1033,33 +979,33 @@
      },
      {
       "level": "WARN",
-      "where": "G3.OA.1 Priority pre 4",
+      "where": "G3.OA.1 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_9_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_6_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_The_3_6_and_9_times_tables as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Multiply_and_divide_by_7 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_The_3_6_and_9_times_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority pre 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Multiply_and_divide_by_7 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_11_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1075,51 +1021,39 @@
      },
      {
       "level": "WARN",
-      "where": "G3.OA.1 Priority post 4",
+      "where": "G3.OA.1 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_9_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_6_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_The_3_6_and_9_times_tables as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Multiply_and_divide_by_7 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_The_3_6_and_9_times_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority post 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Multiply_and_divide_by_7 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_11_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.1 Priority",
-      "rule": "sampled",
-      "msg": "\"6 times-table and division facts\" (G3_6_times_table_and_division_facts, W07) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.1 Priority",
-      "rule": "sampled",
-      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W09) has no problem that makes an assessment item"
+      "msg": "no number to change: Exit ticket 1 of G3_7_times_table_and_division_facts as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-multiplication-and-division-a/priority-pre.pdf",
      "key": "g3-multiplication-and-division-a/priority-pre-key.pdf",
      "pages": 5,
@@ -1157,7 +1091,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -1196,7 +1130,7 @@
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "groups"
        },
@@ -1206,6 +1140,46 @@
       {
        "id": "G3_OA_1-priority-pre-3",
        "n": 3,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
+       "prompt": "Count in 6s. Complete the track.",
+       "form_prompt": "Count in 6s. Complete the track. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 24; 36",
+       "accept": [
+        "18; 24; 36",
+        "18, 24, 36"
+       ],
+       "paper_answer": "18, 24, 36",
+       "answer_full": "18, 24, 36",
+       "points": 1,
+       "help": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G3_6_times_table_and_division_facts",
+        "title": "6 times-table and division facts",
+        "url": "/lessons/g3-6-times-table-and-division-facts/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_1-priority-pre-4",
+       "n": 4,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1230,12 +1204,12 @@
        "answer_line": "6 × 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1246,8 +1220,8 @@
        }
       },
       {
-       "id": "G3_OA_1-priority-pre-4",
-       "n": 4,
+       "id": "G3_OA_1-priority-pre-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1273,12 +1247,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W07",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -1286,8 +1260,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_1-priority-pre-5",
-       "n": 5,
+       "id": "G3_OA_1-priority-pre-6",
+       "n": 6,
        "ccss": [
         "3.OA.C.7",
         "3.OA.D.9"
@@ -1313,12 +1287,12 @@
        "answer_line": "10 × 6 = ___ 10 × 9 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
         "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "TRIO"
        },
@@ -1326,8 +1300,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_1-priority-pre-6",
-       "n": 6,
+       "id": "G3_OA_1-priority-pre-7",
+       "n": 7,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1353,12 +1327,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -1366,8 +1340,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_1-priority-pre-7",
-       "n": 7,
+       "id": "G3_OA_1-priority-pre-8",
+       "n": 8,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1392,54 +1366,14 @@
        "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-7.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W10",
         "problem": "You Do 2",
         "helper": "num_cards"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_1-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Count in 11s. Write the missing multiples.",
-       "form_prompt": "Count in 11s. Write the missing multiples.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "22; 44; 66",
-       "accept": [
-        "22; 44; 66",
-        "22, 44, 66"
-       ],
-       "paper_answer": "22; 44; 66",
-       "answer_full": "22; 44; 66",
-       "points": 1,
-       "help": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-8.png",
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "week": "W09",
-        "problem": "You Do 3",
-        "helper": "mtrack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1449,7 +1383,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-multiplication-and-division-a/priority-post.pdf",
      "key": "g3-multiplication-and-division-a/priority-post-key.pdf",
      "pages": 2,
@@ -1486,7 +1420,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1525,7 +1459,7 @@
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "loose"
        },
@@ -1535,6 +1469,46 @@
       {
        "id": "G3_OA_1-priority-post-3",
        "n": 3,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 70",
+       "accept": [
+        "6; 70",
+        "6, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "6; 70",
+       "points": 1,
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 × ___ = 36 ___ ÷ 7 = 10",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "G3_6_times_table_and_division_facts",
+        "title": "6 times-table and division facts",
+        "url": "/lessons/g3-6-times-table-and-division-facts/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_OA_1-priority-post-4",
+       "n": 4,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1559,12 +1533,12 @@
        "answer_line": "8 × 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1575,8 +1549,8 @@
        }
       },
       {
-       "id": "G3_OA_1-priority-post-4",
-       "n": 4,
+       "id": "G3_OA_1-priority-post-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1602,12 +1576,12 @@
        "answer_line": "8 × 9 = ___ 36 ÷ 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W07",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1615,8 +1589,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_1-priority-post-5",
-       "n": 5,
+       "id": "G3_OA_1-priority-post-6",
+       "n": 6,
        "ccss": [
         "3.OA.C.7",
         "3.OA.D.9"
@@ -1642,12 +1616,12 @@
        "answer_line": "9 × 6 = ___ 9 × 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
         "url": "/lessons/g3-the-3-6-and-9-times-tables/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1655,8 +1629,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_1-priority-post-6",
-       "n": 6,
+       "id": "G3_OA_1-priority-post-7",
+       "n": 7,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1682,12 +1656,12 @@
        "answer_line": "5 × 7 = ___ 2 × 7 = ___ 7 × 7 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1695,8 +1669,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_1-priority-post-7",
-       "n": 7,
+       "id": "G3_OA_1-priority-post-8",
+       "n": 8,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1721,52 +1695,12 @@
        "answer_line": "6 × 7 = ___ 7 × 6 = ___ 42 ÷ 7 = ___ 42 ÷ 6 = ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-7.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-8.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W08",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_1-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Use 10 and 1.",
-       "form_prompt": "Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "90; 99",
-       "accept": [
-        "90; 99",
-        "90, 99"
-       ],
-       "paper_answer": "99",
-       "answer_full": "90; 99",
-       "points": 1,
-       "help": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "10 × 9 = ___ 11 × 9 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-8.png",
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1780,12 +1714,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W11",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G3_Multiples_of_3",
      "title": "Multiples of 3",
-     "week": "W06",
+     "week": "W08",
      "codes": [
       "3.OA.C.7",
       "4.OA.B.4"
@@ -1795,7 +1729,7 @@
     {
      "id": "G3_Multiply_and_divide_by_6",
      "title": "Multiply and divide by 6",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -1805,7 +1739,7 @@
     {
      "id": "G3_6_times_table_and_division_facts",
      "title": "6 times-table and division facts",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -1815,7 +1749,7 @@
     {
      "id": "G3_Multiply_and_divide_by_9",
      "title": "Multiply and divide by 9",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -1825,7 +1759,7 @@
     {
      "id": "G3_9_times_table_and_division_facts",
      "title": "9 times-table and division facts",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -1835,7 +1769,7 @@
     {
      "id": "G3_Multiply_and_divide_by_7",
      "title": "Multiply and divide by 7",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "3.OA.B.5",
       "3.OA.C.7"
@@ -1851,31 +1785,11 @@
       "3.OA.C.7"
      ],
      "tested": true
-    },
-    {
-     "id": "G3_11_times_table_and_division_facts",
-     "title": "11 times-table and division facts",
-     "week": "W10",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_12_times_table_and_division_facts",
-     "title": "12 times-table and division facts",
-     "week": "W11",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -1915,12 +1829,6 @@
      },
      {
       "level": "WARN",
-      "where": "G3.OA.1 Essential pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_11_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G3.OA.1 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Multiples_of_3 as the lesson has it"
@@ -1954,28 +1862,16 @@
       "where": "G3.OA.1 Essential post 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_7_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.1 Essential post 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_11_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.1 Essential",
-      "rule": "sampled",
-      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W11) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-multiplication-and-division-a/essential-pre.pdf",
      "key": "g3-multiplication-and-division-a/essential-pre-key.pdf",
-     "pages": 5,
-     "minutes": 8,
+     "pages": 4,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_OA_1-essential-pre-1",
@@ -2009,7 +1905,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -2048,7 +1944,7 @@
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "groups"
        },
@@ -2088,7 +1984,7 @@
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 1",
         "helper": "track"
        },
@@ -2127,7 +2023,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2170,7 +2066,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -2210,7 +2106,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "mtrack"
        },
@@ -2255,57 +2151,17 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_1-essential-pre-8",
-       "n": 8,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Count in 11s. Write the missing multiples.",
-       "form_prompt": "Count in 11s. Write the missing multiples.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "22; 44; 66",
-       "accept": [
-        "22; 44; 66",
-        "22, 44, 66"
-       ],
-       "paper_answer": "22; 44; 66",
-       "answer_full": "22; 44; 66",
-       "points": 1,
-       "help": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-8.png",
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "week": "W10",
-        "problem": "You Do 3",
-        "helper": "mtrack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 13"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-multiplication-and-division-a/essential-post.pdf",
      "key": "g3-multiplication-and-division-a/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_OA_1-essential-post-1",
@@ -2338,7 +2194,7 @@
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
         "url": "/lessons/g3-multiples-of-3/",
-        "week": "W06",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2377,7 +2233,7 @@
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "loose"
        },
@@ -2417,7 +2273,7 @@
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2456,7 +2312,7 @@
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2499,7 +2355,7 @@
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2539,7 +2395,7 @@
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2578,46 +2434,6 @@
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_1-essential-post-8",
-       "n": 8,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Use 10 and 1.",
-       "form_prompt": "Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "90; 99",
-       "accept": [
-        "90; 99",
-        "90, 99"
-       ],
-       "paper_answer": "99",
-       "answer_full": "90; 99",
-       "points": 1,
-       "help": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "10 × 9 = ___ 11 × 9 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-post-8.png",
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
         "week": "W10",
         "problem": "Exit ticket 1",
         "helper": ""
@@ -2780,8 +2596,8 @@
     ],
     "review": false,
     "ccss_label": "K.CC.A.1",
-    "prompt": "6 full ten frames. How many tens? What number?",
-    "form_prompt": "6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+    "prompt": "Count the full ten frames. How many tens? What number?",
+    "form_prompt": "Count the full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
@@ -2793,8 +2609,8 @@
     "paper_answer": "60",
     "answer_full": "6 tens. 60.",
     "points": 1,
-    "help": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count the full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "There are ___ tens. This is equal to ___ .",
     "scoring": "auto",
@@ -2916,10 +2732,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "5 groups of 3. 5; 15",
+    "answer": "5; 15",
     "accept": [
-     "5 groups of 3. 5; 15",
-     "5 groups of 3. 5, 15"
+     "5; 15",
+     "5, 15"
     ],
     "paper_answer": "15",
     "answer_full": "5 groups of 3. 5 × 3 = 15",
@@ -2958,10 +2774,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "5; 2; 0. 5; 20",
+    "answer": "5; 20; 5; 20",
     "accept": [
-     "5; 2; 0. 5; 20",
-     "5, 2, 0. 5, 20"
+     "5; 20; 5; 20",
+     "5, 20, 5, 20"
     ],
     "paper_answer": "20",
     "answer_full": "5 groups of 4 = 20. 5 × 4 = 20",

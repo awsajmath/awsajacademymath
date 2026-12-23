@@ -1,0 +1,499 @@
+{
+ "warm-0": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "5 tens − 2 tens = 3 tens.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "3 tens is 30. Check: 30 + 20 = 50.",
+  "say": [
+   "50 is 5 tens.",
+   "Take away 2 tens.",
+   "3 tens is 30.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 1 hundred, 4 tens, 9 ones.",
+  "steps": [
+   "Hundreds: 1. Tens: 4. Ones: 9.",
+   "Read the digits from the left.",
+   "So the number is 149."
+  ],
+  "why": "Each count is the digit in its column: 1 hundred, 4 tens and 9 ones is 149.",
+  "say": [
+   "Each count in its column.",
+   "The number is 149."
+  ],
+  "answer": "The number is 149."
+ },
+ "warm-2": {
+  "goal": "We find: the money: 25 dh, 10 dh, 10 dh, 10 dh.",
+  "steps": [
+   "Start with the coin worth the most: 25 dh.",
+   "Count on in 10s: 35, 45, 55.",
+   "So the money is 55 dirhams."
+  ],
+  "why": "25 and 3 tens make 55. 25 + 30 = 55.",
+  "say": [
+   "Start with the greatest coin.",
+   "25, 35, 45, 55.",
+   "There are 55 dirhams."
+  ],
+  "answer": "The money is 55 dirhams."
+ },
+ "warm-3": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 5 and 6. It has gone past 5.",
+   "Half past 5: yes.",
+   "5 o’clock: no. The long hand is not on 12.",
+   "So the time is half past 5."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 5.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 5."
+  ],
+  "answer": "The time is half past 5."
+ },
+ "pre-0": {
+  "goal": "We find: count in 3s: 6, 9, ?",
+  "steps": [
+   "Each number is 3 more.",
+   "Check: 6 + 3 = 9.",
+   "9 + 3 = 12.",
+   "So the numbers are 6, 9, 12."
+  ],
+  "why": "One more jump of 3 from 9 lands on 12.",
+  "say": [
+   "Each number is 3 more.",
+   "6, 9, 12."
+  ],
+  "answer": "The numbers are 6, 9, 12."
+ },
+ "pre-1": {
+  "goal": "We find: how many groups of 3?",
+  "steps": [
+   "Each group has 3 counters.",
+   "Count the groups, not the counters.",
+   "So count 1, 2, 3, 4. There are 4 groups of 3."
+  ],
+  "why": "One ring is one group. The number of groups is not the number of counters.",
+  "say": [
+   "Count the groups.",
+   "Not the counters.",
+   "There are 4 groups of 3."
+  ],
+  "answer": "There are 4 groups of 3.",
+  "pic": {
+   "fp": "1fta5h6",
+   "see": [
+    ["Look at the first ring. It has 3 counters. This is 1 group of 3.", {"k": "own", "marks": [["ring", 2, 2, 71.2, 71.2]], "crop": [-6, -6, 331, 88]}],
+    ["Count the groups, not the counters. Touch each ring one time.", {"k": "own", "marks": [["t", 37.6, 87.3, "?", "r", 34], ["t", 118.8, 87.3, "?", "r", 34], ["t", 200, 87.3, "?", "r", 34], ["t", 281.2, 87.3, "?", "r", 34]], "crop": [0, 0, 319, 100.6], "h": 197}],
+    ["So say 1, 2, ... Keep counting to the last ring. Write how many groups.", {"k": "own", "marks": [["t", 37.6, 87.3, "1", "n", 34], ["t", 118.8, 87.3, "2", "n", 34], ["t", 200, 87.3, "?", "r", 34], ["t", 281.2, 87.3, "?", "r", 34]], "crop": [0, 0, 319, 100.6], "h": 197}]
+   ]
+  },
+  "fill": ["3", "4"]
+ },
+ "ido-0": {
+  "goal": "We find: how many altogether in 5 groups of 3?",
+  "steps": [
+   "There are 5 groups of 3.",
+   "Write one 3 for each group: 3 + 3 + 3 + 3 + 3.",
+   "5 groups of 3 is 5 × 3.",
+   "Count in 3s, one time for each group.",
+   "So 3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+  ],
+  "why": "5 × 3 is a short way to write 3 + 3 + 3 + 3 + 3.",
+  "say": [
+   "5 equal groups of 3.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15.",
+  "pic": {
+   "fp": "ufopnr",
+   "make": [
+    ["Take plates and counters. Put 3 counters on 1 plate. This is 1 group of 3.", {"k": "grp", "n": 1, "each": 3}],
+    ["Make 1 plate for each ring on the card.", [{"k": "own", "h": 130}, {"k": "grp", "n": 5, "each": 3}]],
+    ["Count in 3s. Touch 1 plate each time. Start: 3, ...", {"k": "grp", "n": 5, "each": 3, "names": [3, "?", "?", "?", "?"]}],
+    ["Say 3, 6, 9. Then keep counting to the last plate.", {"k": "grp", "n": 5, "each": 3, "names": [3, 6, 9, "?", "?"]}]
+   ],
+   "see": [
+    ["Look at the card. Each ring is 1 group of 3. Count the groups.", {"k": "own", "marks": [["t", 37.6, 90.4, "?", "r", 34], ["t", 118.8, 90.4, "?", "r", 34], ["t", 200, 90.4, "?", "r", 34], ["t", 281.2, 90.4, "?", "r", 34], ["t", 362.4, 90.4, "?", "r", 34]], "crop": [0, 0, 400, 107.1], "h": 167}],
+    ["There are 5 groups. Write one 3 for each group.", [{"k": "own", "marks": [["t", 37.6, 94.1, "1", "n", 28], ["t", 118.8, 94.1, "2", "n", 28], ["t", 200, 94.1, "3", "n", 28], ["t", 281.2, 94.1, "4", "n", 28], ["t", 362.4, 94.1, "5", "n", 28]], "crop": [0, 0, 400, 114.9], "h": 144}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = ?"]}]],
+    ["5 groups of 3 is 5 × 3. This is a short way to write it.", [{"k": "own", "marks": [["t", 37.6, 94.1, "3", "n", 28], ["t", 118.8, 94.1, "3", "n", 28], ["t", 200, 94.1, "3", "n", 28], ["t", 281.2, 94.1, "3", "n", 28], ["t", 362.4, 94.1, "3", "n", 28]], "crop": [0, 0, 400, 114.9], "h": 144}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = ?", "5 × 3 = ?"]}]],
+    ["Jump 3 for each group. Where does each jump land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 3, "lab": [0], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]], "ask": [3, 6, 9, 12, 15]}]],
+    ["The jumps land on 3, 6, 9, 12. There is 1 more jump.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 3, "lab": [0, 3, 6, 9, 12], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]], "ask": [15]}]],
+    ["So add the last 3. Write the total in both sentences.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["12 + 3 = ?", "3 + 3 + 3 + 3 + 3 = ?", "5 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: 8 boxes, 3 counters in each box. How many counters?",
+  "steps": [
+   "8 boxes. 3 counters in each box.",
+   "That is 8 groups of 3: 8 × 3.",
+   "Count in 3s, 8 times: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "So there are 24 counters. 8 × 3 = 24."
+  ],
+  "why": "8 jumps of 3 land on 24.",
+  "say": [
+   "8 groups of 3.",
+   "Count in 3s.",
+   "8 × 3 = 24."
+  ],
+  "answer": "There are 24 counters."
+ },
+ "wedo-1": {
+  "goal": "We find: two multiplication sentences for the array.",
+  "steps": [
+   "The array has 5 rows. Each row has 3. This is 5 × 3.",
+   "It has 3 columns. Each column has 5. This is 3 × 5.",
+   "Count in 3s, one time for each row.",
+   "So 5 × 3 = 15 and 3 × 5 = 15."
+  ],
+  "why": "Rows and columns are the same counters. The total is the same.",
+  "say": [
+   "5 rows of 3.",
+   "3 columns of 5.",
+   "5 × 3 = 3 × 5."
+  ],
+  "answer": "5 × 3 = 15 and 3 × 5 = 15.",
+  "pic": {
+   "fp": "19d2wm8",
+   "make": [
+    ["Take counters. Put 3 in a row.", {"k": "arr", "r": 1, "c": 3}],
+    ["Make the same rows as the card.", [{"k": "own", "h": 140}, {"k": "arr", "r": 5, "c": 3}]],
+    ["Turn your mat to the side. The rows are now columns. Did you add any counters?", {"k": "arr", "r": 3, "c": 5}]
+   ],
+   "see": [
+    ["Look at the array. Count the rows. Count the counters in 1 row.", {"k": "own", "marks": [["path", "M3.0,3.0 H91.0 V31.0 H3.0 Z", "r"], ["t", -17, 17, "?", "r", 30], ["t", -17, 47, "?", "r", 30], ["t", -17, 77, "?", "r", 30], ["t", -17, 107, "?", "r", 30], ["t", -17, 137, "?", "r", 30]], "crop": [-32, -32, 174, 190]}],
+    ["There are 5 rows. Each row has 3. Write 5 × 3.", [{"k": "own", "marks": [["path", "M3.0,3.0 H91.0 V31.0 H3.0 Z", "r"], ["t", -17, 17, "1", "r", 24], ["t", -17, 47, "2", "r", 24], ["t", -17, 77, "3", "r", 24], ["t", -17, 107, "4", "r", 24], ["t", -17, 137, "5", "r", 24]], "crop": [-32, -32, 174, 190], "h": 230}, {"k": "eq", "rows": ["5 × 3 = ?"]}]],
+    ["Now look down. Count the columns. Count the counters in 1 column.", {"k": "own", "marks": [["path", "M3.0,3.0 H31.0 V151.0 H3.0 Z", "g"], ["t", 17, -17, "?", "r", 30], ["t", 47, -17, "?", "r", 30], ["t", 77, -17, "?", "r", 30]], "crop": [-32, -32, 174, 190]}],
+    ["There are 3 columns. Each column has 5. Write 3 × 5.", [{"k": "own", "marks": [["path", "M3.0,3.0 H31.0 V151.0 H3.0 Z", "g"], ["t", 17, -17, "1", "g", 24], ["t", 47, -17, "2", "g", 24], ["t", 77, -17, "3", "g", 24]], "crop": [-32, -32, 174, 190], "h": 230}, {"k": "eq", "rows": ["3 × 5 = ?"]}]],
+    ["Count all the counters. Count the rows in 3s: 3, ...", {"k": "own", "marks": [["path", "M3.0,3.0 H91.0 V31.0 H3.0 Z", "r"], ["t", 114, 17, "3", "b", 30], ["t", 114, 47, "?", "r", 30], ["t", 114, 77, "?", "r", 30], ["t", 114, 107, "?", "r", 30], ["t", 114, 137, "?", "r", 30]], "crop": [-32, -32, 174, 190]}],
+    ["3, 6, 9, 12. There is 1 more row.", {"k": "own", "marks": [["path", "M3.0,3.0 H91.0 V31.0 H3.0 Z", "r"], ["t", 114, 17, "3", "b", 30], ["t", 114, 47, "6", "b", 30], ["t", 114, 77, "9", "b", 30], ["t", 114, 107, "12", "b", 30], ["t", 114, 137, "?", "r", 30]], "crop": [-32, -32, 174, 190]}],
+    ["So add the last row. Write the same total in both sentences.", [{"k": "own", "marks": [["t", 114, 17, "3", "b", 24], ["t", 114, 47, "6", "b", 24], ["t", 114, 77, "9", "b", 24], ["t", 114, 107, "12", "b", 24], ["t", 114, 137, "?", "r", 24]], "crop": [-32, -32, 174, 190], "h": 230}, {"k": "eq", "rows": ["5 × 3 = ?", "3 × 5 = ?"]}]]
+   ]
+  },
+  "fill": ["15", "15", "15"]
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers on the 3s number line, and 9 × 3.",
+  "steps": [
+   "Each jump is + 3. We have 0, 3, 6, 9, 12.",
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "18 + 3 = 21. 21 + 3 = 24.",
+   "24 + 3 = 27.",
+   "Count the jumps: 9. 9 × 3 = 27.",
+   "So the missing numbers are 15, 18, 21, 24, 27. 9 × 3 = 27."
+  ],
+  "why": "9 jumps of 3 land on 27.",
+  "say": [
+   "Each jump is 3.",
+   "15, 18, 21, 24, 27.",
+   "9 × 3 = 27."
+  ],
+  "answer": "The missing numbers are 15, 18, 21, 24, 27, and 9 × 3 = 27."
+ },
+ "wedo-3": {
+  "goal": "We find: Jassim knows 5 × 3 = 15. Use it to find 6 × 3.",
+  "steps": [
+   "Jassim knows 5 × 3 = 15.",
+   "6 × 3 is 1 more group of 3.",
+   "Add 3: 15 + 3 = 18.",
+   "So 6 × 3 = 15 + 3 = 18."
+  ],
+  "why": "6 columns of 3 is 5 columns and 1 more column of 3.",
+  "say": [
+   "5 × 3 = 15.",
+   "Add one more 3.",
+   "15 + 3 = 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "6 × 3 = 18."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups of 3, and the × fact.",
+  "steps": [
+   "Count the groups: 2.",
+   "Count in one group: 3.",
+   "Count in 3s, 2 times: 3, 6.",
+   "So there are 2 groups of 3. 2 × 3 = 6."
+  ],
+  "why": "2 jumps of 3 land on 6.",
+  "say": [
+   "2 groups of 3.",
+   "3, 6.",
+   "2 × 3 = 6."
+  ],
+  "answer": "There are 2 groups of 3, and 2 × 3 = 6."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers when we count in 3s.",
+  "steps": [
+   "Each number is 3 more.",
+   "6 + 3 = 9.",
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "Check: 18 + 3 = 21. It fits.",
+   "21 + 3 = 24.",
+   "So the missing numbers are 9, 15, 18, 24."
+  ],
+  "why": "Each number is 3 more than the one before.",
+  "say": [
+   "Each step adds 3.",
+   "3, 6, 9, 12.",
+   "15, 18, 21, 24."
+  ],
+  "answer": "The missing numbers are 9, 15, 18, 24."
+ },
+ "youdo-2": {
+  "goal": "We find: the addition and the multiplication for the groups of 3.",
+  "steps": [
+   "Count the groups. There are 3 groups. Each group has 3.",
+   "Write one 3 for each group: 3 + 3 + 3.",
+   "3 groups of 3 is 3 × 3.",
+   "Count in 3s, one time for each group.",
+   "So 3 + 3 + 3 = 9 and 3 × 3 = 9."
+  ],
+  "why": "3 × 3 is a short way to write 3 + 3 + 3.",
+  "say": [
+   "3 equal groups of 3.",
+   "3 + 3 + 3 = 9.",
+   "3 × 3 = 9."
+  ],
+  "answer": "3 + 3 + 3 = 9 and 3 × 3 = 9.",
+  "pic": {
+   "fp": "8l6izu",
+   "make": [
+    ["Take plates and counters. Put 3 counters on 1 plate. This is 1 group of 3.", {"k": "grp", "n": 1, "each": 3}],
+    ["Make 1 plate for each ring on the card.", [{"k": "own", "h": 130}, {"k": "grp", "n": 3, "each": 3}]],
+    ["Count in 3s. Touch 1 plate each time. Start: 3, ...", {"k": "grp", "n": 3, "each": 3, "names": [3, "?", "?"]}],
+    ["Say 3, 6. Then keep counting to the last plate.", {"k": "grp", "n": 3, "each": 3, "names": [3, 6, "?"]}]
+   ],
+   "see": [
+    ["Look at the card. Each ring is 1 group of 3. Count the groups.", {"k": "own", "marks": [["t", 35.3, 80.2, "?", "r", 34], ["t", 111.9, 80.2, "?", "r", 34], ["t", 188.5, 80.2, "?", "r", 34]], "crop": [0, 0, 224, 90.2], "h": 235}],
+    ["There are 3 groups. Write one 3 for each group.", [{"k": "own", "marks": [["t", 35.3, 89.1, "1", "n", 28], ["t", 111.9, 89.1, "2", "n", 28], ["t", 188.5, 89.1, "3", "n", 28]], "crop": [0, 0, 224, 108.8], "h": 144}, {"k": "eq", "rows": ["3 + 3 + 3 = ?"]}]],
+    ["3 groups of 3 is 3 × 3. This is a short way to write it.", [{"k": "own", "marks": [["t", 35.3, 89.1, "3", "n", 28], ["t", 111.9, 89.1, "3", "n", 28], ["t", 188.5, 89.1, "3", "n", 28]], "crop": [0, 0, 224, 108.8], "h": 144}, {"k": "eq", "rows": ["3 + 3 + 3 = ?", "3 × 3 = ?"]}]],
+    ["Jump 3 for each group. Where does each jump land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 3, "lab": [0], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]], "ask": [3, 6, 9]}]],
+    ["The jumps land on 3 and 6. There is 1 more jump.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 3, "lab": [0, 3, 6], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]], "ask": [9]}]],
+    ["So add the last 3. Write the total in both sentences.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["6 + 3 = ?", "3 + 3 + 3 = ?", "3 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: two multiplication sentences for the bar model.",
+  "steps": [
+   "Count the parts. There are 7 parts. Each part is 3.",
+   "7 parts of 3 is 7 × 3.",
+   "Turn it around: 3 × 7. The total is the same.",
+   "Count in 3s, one time for each part.",
+   "So 7 × 3 = 21 and 3 × 7 = 21."
+  ],
+  "why": "7 parts of 3 and 3 parts of 7 have the same length.",
+  "say": [
+   "7 parts of 3.",
+   "7 × 3 = 21.",
+   "3 × 7 = 21."
+  ],
+  "answer": "7 × 3 = 21 and 3 × 7 = 21.",
+  "pic": {
+   "fp": "1ecb3tq",
+   "make": [
+    ["Take cubes. Join 3 cubes. This is 1 part of the bar.", {"k": "arr", "r": 1, "c": 3, "as": "cube"}],
+    ["Make 1 stick for each part of the bar. Put the sticks in a line.", [{"k": "own", "h": 130}, {"k": "arr", "r": 1, "c": 21, "as": "cube", "cuts": [3, 6, 9, 12, 15, 18]}]],
+    ["Count in 3s. Touch 1 stick each time. Start: 3, ...", [{"k": "arr", "r": 1, "c": 21, "as": "cube", "cuts": [3, 6, 9, 12, 15, 18]}, {"k": "gk", "p": [["trk", ["3", "?", "?", "?", "?", "?", "?"]]]}]],
+    ["Say 3, 6, 9. Then keep counting to the last stick.", [{"k": "arr", "r": 1, "c": 21, "as": "cube", "cuts": [3, 6, 9, 12, 15, 18]}, {"k": "gk", "p": [["trk", ["3", "6", "9", "?", "?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Look at the bar. Each part is 3. Count the parts.", {"k": "own", "marks": [["t", 186, 19, "?", "r", 28], ["t", 30, 106, "?", "r", 28], ["t", 82, 106, "?", "r", 28], ["t", 134, 106, "?", "r", 28], ["t", 186, 106, "?", "r", 28], ["t", 238, 106, "?", "r", 28], ["t", 290, 106, "?", "r", 28], ["t", 342, 106, "?", "r", 28]], "crop": [0, 0, 372, 122]}],
+    ["There are 7 parts of 3. Write 7 × 3.", [{"k": "own", "marks": [["t", 186, 19, "?", "r", 28], ["t", 30, 106, "1", "b", 28], ["t", 82, 106, "2", "b", 28], ["t", 134, 106, "3", "b", 28], ["t", 186, 106, "4", "b", 28], ["t", 238, 106, "5", "b", 28], ["t", 290, 106, "6", "b", 28], ["t", 342, 106, "7", "b", 28]], "crop": [0, 0, 372, 122], "h": 170}, {"k": "eq", "rows": ["7 × 3 = ?"]}]],
+    ["Now count in 3s along the bar: 3, ...", {"k": "own", "marks": [["t", 186, 19, "?", "r", 28], ["t", 30, 106, "3", "b", 28], ["t", 82, 106, "?", "r", 28], ["t", 134, 106, "?", "r", 28], ["t", 186, 106, "?", "r", 28], ["t", 238, 106, "?", "r", 28], ["t", 290, 106, "?", "r", 28], ["t", 342, 106, "?", "r", 28]], "crop": [0, 0, 372, 122]}],
+    ["3, 6, 9, 12, 15, 18. There is 1 more part.", {"k": "own", "marks": [["t", 186, 19, "?", "r", 28], ["t", 30, 106, "3", "b", 28], ["t", 82, 106, "6", "b", 28], ["t", 134, 106, "9", "b", 28], ["t", 186, 106, "12", "b", 28], ["t", 238, 106, "15", "b", 28], ["t", 290, 106, "18", "b", 28], ["t", 342, 106, "?", "r", 28]], "crop": [0, 0, 372, 122]}],
+    ["Turn it around: 3 parts of 7. The 2 bars are the same length.", {"k": "bar", "rows": [{"lab": "7 × 3", "n": [7, 3, "3", "o"]}, {"lab": "3 × 7", "n": [3, 7, "7", "g"]}]}],
+    ["So add the last 3. Write the same total in both sentences.", [{"k": "own", "marks": [["t", 186, 19, "?", "r", 28], ["t", 30, 106, "3", "b", 28], ["t", 82, 106, "6", "b", 28], ["t", 134, 106, "9", "b", 28], ["t", 186, 106, "12", "b", 28], ["t", 238, 106, "15", "b", 28], ["t", 290, 106, "18", "b", 28], ["t", 342, 106, "?", "r", 28]], "crop": [0, 0, 372, 122], "h": 170}, {"k": "eq", "rows": ["7 × 3 = ?", "3 × 7 = ?"]}]]
+   ]
+  },
+  "fill": ["21", "21", "21", "21"]
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers on the number line, and 10 × 3.",
+  "steps": [
+   "Each jump is + 3. Start at 0.",
+   "6 + 3 = 9.",
+   "12 + 3 = 15.",
+   "18 + 3 = 21.",
+   "27 + 3 = 30. That is 10 jumps.",
+   "So the missing numbers are 9, 15, 21, 30. 10 × 3 = 30."
+  ],
+  "why": "10 jumps of 3 land on 30.",
+  "say": [
+   "Each jump adds 3.",
+   "9, 15, 21, 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "The missing numbers are 9, 15, 21, 30, and 10 × 3 = 30."
+ },
+ "youdo-5": {
+  "goal": "We decide: how to draw and write 6 equal groups of 3.",
+  "steps": [
+   "Draw 6 circles.",
+   "Put 3 dots in each circle.",
+   "Write one 3 for each circle: 3 + 3 + 3 + 3 + 3 + 3.",
+   "Count in 3s to check the total: 3, 6, 9, 12, 15, 18.",
+   "So 3 + 3 + 3 + 3 + 3 + 3 = 18 and 6 × 3 = 18."
+  ],
+  "why": "6 groups of 3 is 3 added 6 times.",
+  "say": [
+   "6 equal groups of 3.",
+   "3 added 6 times.",
+   "6 × 3 = 18."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 + 3 = 18 and 6 × 3 = 18.",
+  "pic": {
+   "fp": "abaniv",
+   "make": [
+    ["Put out 6 plates.", {"k": "grp", "n": 6, "each": 3, "done": 0}],
+    ["Put 3 counters on each plate. Every plate has the same number.", {"k": "grp", "n": 6, "each": 3}],
+    ["Count in 3s: 3, ... Touch 1 plate each time.", {"k": "grp", "n": 6, "each": 3, "names": [3, "?", "?", "?", "?", "?"]}],
+    ["3, 6, 9, 12, 15. Add the last plate. Is it 18?", {"k": "grp", "n": 6, "each": 3, "names": [3, 6, 9, 12, 15, "?"]}]
+   ],
+   "see": [
+    ["Look at the box. It is empty. We draw the groups here.", {"k": "own"}],
+    ["Draw 6 circles. 1 circle is 1 group.", {"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"]]}],
+    ["Put 3 dots in the first circle. Then go to the next circle.", {"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"], ["dot", 55, 49, "r"], ["dot", 66, 30, "r"], ["dot", 77, 49, "r"], ["dot", 162, 49, "r"], ["dot", 173, 30, "r"], ["dot", 184, 49, "r"]]}],
+    ["Write one 3 for each circle.", [{"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"], ["dot", 55, 49, "r"], ["dot", 66, 30, "r"], ["dot", 77, 49, "r"], ["dot", 162, 49, "r"], ["dot", 173, 30, "r"], ["dot", 184, 49, "r"]], "h": 230}, {"k": "eq", "rows": ["3 + 3 + _ + _ + _ + _ = 18"]}]],
+    ["So finish the dots and the addition. Then write how many groups.", [{"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"], ["dot", 55, 49, "r"], ["dot", 66, 30, "r"], ["dot", 77, 49, "r"], ["dot", 162, 49, "r"], ["dot", 173, 30, "r"], ["dot", 184, 49, "r"]], "h": 230}, {"k": "eq", "rows": ["3 + 3 + _ + _ + _ + _ = 18", "? × 3 = 18"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"]]},
+    {"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"], ["dot", 55, 49, "r"], ["dot", 66, 30, "r"], ["dot", 77, 49, "r"], ["dot", 162, 49, "r"], ["dot", 173, 30, "r"], ["dot", 184, 49, "r"], ["dot", 269, 49, "r"], ["dot", 280, 30, "r"], ["dot", 291, 49, "r"], ["dot", 55, 115, "r"], ["dot", 66, 96, "r"], ["dot", 77, 115, "r"], ["dot", 162, 115, "r"], ["dot", 173, 96, "r"], ["dot", 184, 115, "r"], ["dot", 269, 115, "r"], ["dot", 280, 96, "r"], ["dot", 291, 115, "r"]]},
+    [{"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"], ["dot", 55, 49, "r"], ["dot", 66, 30, "r"], ["dot", 77, 49, "r"], ["dot", 162, 49, "r"], ["dot", 173, 30, "r"], ["dot", 184, 49, "r"], ["dot", 269, 49, "r"], ["dot", 280, 30, "r"], ["dot", 291, 49, "r"], ["dot", 55, 115, "r"], ["dot", 66, 96, "r"], ["dot", 77, 115, "r"], ["dot", 162, 115, "r"], ["dot", 173, 96, "r"], ["dot", 184, 115, "r"], ["dot", 269, 115, "r"], ["dot", 280, 96, "r"], ["dot", 291, 115, "r"]], "h": 230}, {"k": "gk", "p": [["eq", "3 + 3 + 3 + 3 + 3 + 3 = 18", 34]]}],
+    [{"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"], ["dot", 55, 49, "r"], ["dot", 66, 30, "r"], ["dot", 77, 49, "r"], ["dot", 162, 49, "r"], ["dot", 173, 30, "r"], ["dot", 184, 49, "r"], ["dot", 269, 49, "r"], ["dot", 280, 30, "r"], ["dot", 291, 49, "r"], ["dot", 55, 115, "r"], ["dot", 66, 96, "r"], ["dot", 77, 115, "r"], ["dot", 162, 115, "r"], ["dot", 173, 96, "r"], ["dot", 184, 115, "r"], ["dot", 269, 115, "r"], ["dot", 280, 96, "r"], ["dot", 291, 115, "r"], ["t", 111, 40, "3", "r", 20], ["t", 218, 40, "6", "r", 20], ["t", 325, 40, "9", "r", 20], ["t", 111, 106, "12", "r", 20], ["t", 218, 106, "15", "r", 20], ["t", 325, 106, "18", "r", 20]], "h": 230}, {"k": "gk", "p": [["eq", "3 + 3 + 3 + 3 + 3 + 3 = 18", 34]]}],
+    [{"k": "own", "marks": [["path", "M37,40 A29,29 0 1 1 95,40 A29,29 0 1 1 37,40 Z", "n"], ["path", "M144,40 A29,29 0 1 1 202,40 A29,29 0 1 1 144,40 Z", "n"], ["path", "M251,40 A29,29 0 1 1 309,40 A29,29 0 1 1 251,40 Z", "n"], ["path", "M37,106 A29,29 0 1 1 95,106 A29,29 0 1 1 37,106 Z", "n"], ["path", "M144,106 A29,29 0 1 1 202,106 A29,29 0 1 1 144,106 Z", "n"], ["path", "M251,106 A29,29 0 1 1 309,106 A29,29 0 1 1 251,106 Z", "n"], ["dot", 55, 49, "r"], ["dot", 66, 30, "r"], ["dot", 77, 49, "r"], ["dot", 162, 49, "r"], ["dot", 173, 30, "r"], ["dot", 184, 49, "r"], ["dot", 269, 49, "r"], ["dot", 280, 30, "r"], ["dot", 291, 49, "r"], ["dot", 55, 115, "r"], ["dot", 66, 96, "r"], ["dot", 77, 115, "r"], ["dot", 162, 115, "r"], ["dot", 173, 96, "r"], ["dot", 184, 115, "r"], ["dot", 269, 115, "r"], ["dot", 280, 96, "r"], ["dot", 291, 115, "r"]], "h": 230}, {"k": "gk", "p": [["eq", "3 + 3 + 3 + 3 + 3 + 3 = 18", 34], ["eq", "{b:6} × 3 = 18", 34]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: Dana says 6 groups of 3 is 6 more than 5 groups of 3. Is Dana correct?",
+  "steps": [
+   "5 × 3 = 15.",
+   "6 groups is 1 more group of 3.",
+   "15 + 3 = 18.",
+   "So circle No. 18 − 15 = 3. It is 3 more, not 6 more."
+  ],
+  "why": "One more group of 3 adds 3, not 6.",
+  "say": [
+   "One more group of 3.",
+   "15, then 18.",
+   "It is 3 more, not 6."
+  ],
+  "answer": "No, Dana is not correct. It is 3 more.",
+  "pic": {
+   "fp": "1anretv",
+   "make": [
+    ["Put out 5 plates. Put 3 counters on each plate.", {"k": "grp", "n": 5, "each": 3}],
+    ["Count in 3s: 3, 6, 9, 12, ...", {"k": "grp", "n": 5, "each": 3, "names": [3, 6, 9, 12, "?"]}],
+    ["There are 15 counters. Now get 1 more plate of 3.", [{"k": "grp", "n": 5, "each": 3, "names": [3, 6, 9, 12, 15]}, {"k": "grp", "n": 1, "each": 3, "names": ["1 more"]}]],
+    ["Look only at the new plate. Did you add 6 counters?", {"k": "grp", "n": 6, "each": 3, "names": ["", "", "", "", "", "new"], "ring": [5]}]
+   ],
+   "see": [
+    ["Read what Dana says. Point to “6 more”.", {"k": "own", "marks": [["line", 128, 46, 181, 46, "r"]]}],
+    ["Draw 5 groups of 3. Count in 3s. 5 × 3 = ?", {"k": "bar", "rows": [{"lab": "5 groups", "n": [5, 3, "3", "o"], "top": "?"}]}],
+    ["5 × 3 = 15.", {"k": "bar", "rows": [{"lab": "5 groups", "n": [5, 3, "3", "o"], "top": "15"}]}],
+    ["Now draw 6 groups. The green group is new. 15 + 3 = ?", {"k": "bar", "rows": [{"lab": "5 groups", "n": [5, 3, "3", "o"], "top": "15"}, {"lab": "6 groups", "parts": [[3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "new", "g"]], "top": "?"}]}],
+    ["15 + 3 = 18. This is 6 × 3.", {"k": "bar", "rows": [{"lab": "5 groups", "n": [5, 3, "3", "o"], "top": "15"}, {"lab": "6 groups", "parts": [[3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "new", "g"]], "top": "18"}]}],
+    ["So look at the green part. Is it 6 more? Circle Yes or No. Write how many more.", [{"k": "bar", "rows": [{"lab": "5 groups", "n": [5, 3, "3", "o"], "top": "15"}, {"lab": "6 groups", "parts": [[3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "?", "g"]], "top": "18"}]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-7": {
+  "goal": "We find: use 10 × 3 = 30 to find 12 × 3.",
+  "steps": [
+   "Start with 10 × 3 = 30.",
+   "12 × 3 is 10 threes and 2 more threes.",
+   "2 more 3s: 3 + 3 = 6.",
+   "Add: 30 + 6 = 36.",
+   "So 12 × 3 = 30 + 6 = 36."
+  ],
+  "why": "10 threes are 30 and 2 threes are 6. 30 + 6 = 36.",
+  "say": [
+   "10 × 3 = 30.",
+   "2 more 3s make 6.",
+   "30 + 6 = 36.",
+   "12 × 3 = 36."
+  ],
+  "answer": "12 × 3 = 36."
+ },
+ "exit-0": {
+  "goal": "We find: the addition and the multiplication for 4 equal groups of 3.",
+  "steps": [
+   "There are 4 groups of 3.",
+   "Write one 3 for each group: 3 + 3 + 3 + 3.",
+   "Count in 3s, 4 times: 3, 6, 9, ...",
+   "So 3 + 3 + 3 + 3 = 12 and 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "4 equal groups of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "3 + 3 + 3 + 3 = 12 and 4 × 3 = 12.",
+  "keep": [{"k": "own", "crop": [-4, -4, 308, 104]}, [{"k": "own", "marks": [["t", 35.3, 86, "3", "k", 45], ["t", 111.9, 86, "3", "k", 45], ["t", 188.5, 86, "3", "k", 45], ["t", 265.1, 86, "3", "k", 45]], "crop": [-4, -4, 308, 104]}, {"k": "eq", "rows": ["3 + 3 + 3 + 3"]}], {"k": "own", "marks": [["t", 35.3, 86, "3", "k", 45], ["t", 111.9, 86, "6", "k", 45], ["t", 188.5, 86, "9", "k", 45], ["t", 265.1, 86, "?", "k", 45]], "crop": [-4, -4, 308, 104]}, [{"k": "own", "marks": [["t", 35.3, 86, "3", "k", 45], ["t", 111.9, 86, "6", "k", 45], ["t", 188.5, 86, "9", "k", 45], ["t", 265.1, 86, "12", "b", 45]], "crop": [-4, -4, 308, 104]}, {"k": "gk", "p": [["eq", "3 + 3 + 3 + 3 = {b:12}", 32]]}, {"k": "gk", "p": [["eq", "4 × 3 = {b:12}", 32]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the missing numbers when we count in 3s, then 6 × 3.",
+  "steps": [
+   "Each jump is + 3. We have 0, 3, 6.",
+   "6 + 3 = 9. 9 + 3 = 12.",
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "Count the jumps: 6. 6 × 3 = 18.",
+   "So the missing numbers are 9, 12, 15, 18. 6 × 3 = 18."
+  ],
+  "why": "6 jumps of 3 land on 18.",
+  "say": [
+   "Each jump adds 3.",
+   "9, 12, 15, 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "The missing numbers are 9, 12, 15, 18, and 6 × 3 = 18."
+ },
+ "ido-1": {
+  "goal": "We find: 3 × 3 three ways.",
+  "steps": [
+   "Array: 3 rows of 3 dots.",
+   "Number line: 3 jumps of 3: 3, 6, 9.",
+   "Bar: 3 equal parts of 3.",
+   "So 3 × 3 = 9."
+  ],
+  "why": "The array, the number line and the bar all show 3 groups of 3.",
+  "say": [
+   "Each jump is 3.",
+   "3, 6, 9.",
+   "3 × 3 = 9."
+  ],
+  "answer": "3 × 3 = 9."
+ },
+ "pre-2": {
+  "goal": "We find: 3 + 3 + 3 = ?",
+  "steps": [
+   "There are 3 groups of 3.",
+   "Count in 3s: 3, 6, 9.",
+   "So 3 + 3 + 3 = 9."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "3 groups of 3.",
+   "3, 6, 9."
+  ],
+  "answer": "3 + 3 + 3 = 9."
+ }
+}

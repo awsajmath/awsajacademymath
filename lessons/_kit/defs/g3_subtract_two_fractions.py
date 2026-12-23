@@ -30,7 +30,7 @@ def DIFF(d, a, b, w=440, h=50, gap=46):
              f'<polygon points="{x1:.1f},{yb} {x1 + 12:.1f},{yb - 7} {x1 + 12:.1f},{yb + 7}" fill="{BLUE}"/>'
              f'<polygon points="{x2:.1f},{yb} {x2 - 12:.1f},{yb - 7} {x2 - 12:.1f},{yb + 7}" fill="{BLUE}"/>'
              f'<line x1="{x2:.1f}" y1="6" x2="{x2:.1f}" y2="{6 + 2 * h + gap}" stroke="{BLUE}" stroke-width="2" stroke-dasharray="6 5"/>'
-             + _t((x1 + x2) / 2, yb - 8, "?", 26, BLUE))
+             + _t((x1 + x2) / 2, yb - 5, "?", 20, BLUE))
     return svg._svg(round(w + 2 * x0), round(12 + 2 * h + gap), body)
 
 
@@ -81,10 +81,10 @@ L = dict(
              a="6 tenths"),
         dict(prompt="Complete the part-whole model. Then subtract.", svg=pic(PW((5, 9), [(1, 9), (None, 9)], fs=32), EQ((5, 9), MINUS, (1, 9), "=", (None, 9), fs=40)),
              work="", a="4 ninths"),
-        dict(prompt="Tiny subtracts. Is Tiny right? Explain why.",
-             svg=side(SAYS("Tiny", [(7, 10), MINUS, (4, 10), "=", (3, 0)]), EQ((7, 10), MINUS, (4, 10), "=", (None, None), fs=40)),
-             work=yes_no() + fr("Tiny is not right because") + lines(1),
-             a="No. The answer is 3 tenths. Tiny subtracted the denominators too. The parts are still tenths."),
+        dict(prompt="Luay subtracts. Is Luay right? Explain why.",
+             svg=side(SAYS("Luay", [(7, 10), MINUS, (4, 10), "=", (3, 0)]), EQ((7, 10), MINUS, (4, 10), "=", (None, None), fs=40)),
+             work=yes_no() + fr("Luay is not right because") + lines(1),
+             a="No. The answer is 3 tenths. Luay subtracted the denominators too. The parts are still tenths."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Take away. Cross out 1 fifth.", svg=side(BARS(5, [4], cross=1, cols=(YEL,), w=380), EQ((4, 5), MINUS, (1, 5), "=", (None, None))), work="",
@@ -140,7 +140,7 @@ L["guide"] = {
 <h4>Assessment formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4 and We Do 4), multiple choice (★★ 5), a 2-step word problem with a working grid (★★★ 7).</p>
 <h4>Skip if overloaded</h4><p>Protect: take away on one bar. Leave counting back past 1, the word problem and missing numerators until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>11 sixths − 5 sixths = 6 sixths = 1. Shows: subtracts from an improper fraction and sees a whole.</li><li>7 ninths − 5 ninths = 2 ninths. Shows: subtracts the numerators, keeps the denominator.</li></ul>
-<h4>Show call</h4><p>Tiny: 5 eighths − 3 eighths = 2 over 0. “What has Tiny done?” (Tiny subtracted the denominators; the parts are still eighths: 2 eighths.)</p>""",
+<h4>Show call</h4><p>Luay: 5 eighths − 3 eighths = 2 over 0. “What has Luay done?” (Luay subtracted the denominators; the parts are still eighths: 2 eighths.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ eighths subtract ___ eighths is ___ eighths.” · “The denominators are the same, so I subtract the numerators.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
@@ -188,10 +188,10 @@ for p, g in zip(L["wedo"], [
     _gd(point="Part-whole: the whole is 5 ninths, one part is 1 ninth, so the other part is 4 ninths. A part-whole model is a subtraction.",
         say="“The whole is 5 ninths. What is the missing part?”", ell="Frame: “The whole is ___. One part is ___. The other part is ___.”",
         tier2="Ninths strip: 5 shaded, cover 1.", watch="Writing 6 ninths (adding). Response: “The parts are smaller than the whole.”"),
-    _gd(point="Explain why: Tiny subtracted the denominators. The parts are still tenths, so 7 tenths − 4 tenths = 3 tenths.",
-        student="“Tiny is not right because the denominator stays the same.”", ell="Frame: “Tiny is not right because ___.”",
+    _gd(point="Explain why: Luay subtracted the denominators. The parts are still tenths, so 7 tenths − 4 tenths = 3 tenths.",
+        student="“Luay is not right because the denominator stays the same.”", ell="Frame: “Luay is not right because ___.”",
         tier2="Tenths strip: 7 shaded, cross out 4: what size are the parts left?",
-        watch="Agreeing with Tiny. Response: “Can a whole have 0 parts? The parts are still tenths.”", reveals="Knows the denominator names the part size."),
+        watch="Agreeing with Luay. Response: “Can a whole have 0 parts? The parts are still tenths.”", reveals="Knows the denominator names the part size."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="★ 4 fifths, cross out 1, 3 fifths left.", steps=["Count the shaded parts: 4.", "Cross out 1 part.", "Count what is left: 3.", "Keep fifths: 3 fifths."],
@@ -240,7 +240,7 @@ add_intros(L,
     prereq=["In this problem we add 2 fractions.", "In this problem we count the parts left.", "In this problem we find the numerator."],
     ido=["In this problem we take away on a bar.", "In this problem we find the difference between 2 bars.", "In this problem we count back on a number line."],
     wedo=["In this problem we take away 2 fifths.", "In this problem we find the difference in tenths.",
-          "In this problem we find a missing part.", "In this problem we check Tiny's answer and explain why."],
+          "In this problem we find a missing part.", "In this problem we check Luay's answer and explain why."],
     youdo=["In this problem we take away 1 fifth.", "In this problem we check if each equation is true.", "In this problem we shade and cross out.",
            "In this problem we check Omar's answer and explain why.", "In this problem we choose the difference.",
            "In this problem we count back 6 eighths.", "In this problem we find the children with no glasses.", "In this problem we find missing numerators."],

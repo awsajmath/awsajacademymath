@@ -57,8 +57,8 @@ L = dict(
              notes="ASK: 'Bond for 5? 5. Split 7 into 5 and 2.' Draw a jump to 30, then 2 more: 32."),
         dict(prompt="Work out 59 + 5.", svg=bridge_line(59, 65, unit=56, write=True), work=two(59, 5), a="59 + 1 = 60, 60 + 4 = 64",
              notes="ASK: 'How many to the next ten?' (1). 'Split 5 into 1 and 4.' 59 + 1 = 60, 60 + 4 = 64."),
-        dict(prompt="Jack works out 78 + 6. Jack says: “8 + 2 = 10, but how many more?”", svg=pw_split(6, 2, None, r=26), work=two(78, 6), a="78 + 2 = 80, 80 + 4 = 84",
-             notes="ASK: 'Jack used 2 of the 6. How many are left?' (4). 'So 80 + 4 = 84.'"),
+        dict(prompt="Jassim works out 78 + 6. Jassim says: “8 + 2 = 10, but how many more?”", svg=pw_split(6, 2, None, r=26), work=two(78, 6), a="78 + 2 = 80, 80 + 4 = 84",
+             notes="ASK: 'Jassim used 2 of the 6. How many are left?' (4). 'So 80 + 4 = 84.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Use the number line.", svg=bridge_line(16, 22, unit=64, write=True), work=eqs("16 + 4 = {S}", "16 + 5 = {S}", "16 + 6 = {S}"), a="20 · 21 · 22"),
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=2, prompt="Complete the additions.", work=eqs("14 + 7 = {B}", "13 + 9 = {B}", "19 + 6 = {B}", "4 + 19 = {B}"), a="21 · 22 · 25 · 23"),
         dict(stars=2, prompt="Work out 47 + 5.", svg=b10(47, s=12, add=5), work=two(47, 5), a="47 + 3 = 50, 50 + 2 = 52"),
         dict(stars=2, prompt="Complete the additions.", work=eqs("25 + 6 = {B}", "38 + 4 = {B}", "54 + 8 = {B}", "9 + 57 = {B}"), a="31 · 42 · 62 · 66"),
-        dict(stars=3, prompt="Max says: “17 + 5 = 21.” Is Max right?", svg=bridge_line(17, 23, unit=50, write=True), work=yes_no() + eq("17 + 5 = {B}"),
+        dict(stars=3, prompt="Majid says: “17 + 5 = 21.” Is Majid right?", svg=bridge_line(17, 23, unit=50, write=True), work=yes_no() + eq("17 + 5 = {B}"),
              a="No. 17 + 3 = 20, 20 + 2 = 22."),
         dict(stars=3, prompt="Work out 76 + 8. Show your jumps.", svg=bridge_line(76, 85, unit=42, write=True), work=two(76, 8) + eq("76 + 8 = {B}"),
              a="76 + 4 = 80, 80 + 4 = 84"),
@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Forgets the rest (78 + 6 = 80):</b> “You used 2 of the 6. How many are left?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and number lines on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1-digit + 1-digit with ten frames, then the number line from 16. Leave 2-digit starts above 40 and the ★★★ until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 + 5: bond 2, then 10 + 3 = 13. Shows: bridges through 10.</li><li>18 + 4 = 22. Shows: bridges to the next ten from a 2-digit start.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 + 5: bond 2, then 10 + 3 = 13. Shows: bridges through 10.</li></ul>
 <h4>Show call</h4><p>Show 47 ___ 39 + 7. “Which is greater? Do not work it out. How does making the ten help?” (39 + 1 = 40, so 39 + 7 is 46: 47 is greater.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The bond to 10 for ___ is ___. Then I need to add ___ more.”</p><h4>Support</h4><p>Ten frames, counters, a bonds to 10 strip and number lines.</p>""",
@@ -133,7 +133,7 @@ for p, g in zip(L["wedo"], [
         tier2="Draw the jumps together.", watch="Writing 31. Response: “7 is 5 and 2, not 5 and 1.”"),
     _gd(point="59 + 5: 1 to the next ten.", say="“How many to the next ten?”", student="“59 + 1 = 60. 60 + 4 = 64.”", ell="Stretch “six-TY”.",
         tier2="Hundred square: 59, then down to the 60 row.", watch="Writing 54 or 514. Response: “59 and 1 is 60.”"),
-    _gd(point="Add the rest after the ten.", say="“Jack used 2 of the 6. How many are left?”", student="“78 + 2 = 80. 80 + 4 = 84.”",
+    _gd(point="Add the rest after the ten.", say="“Jassim used 2 of the 6. How many are left?”", student="“78 + 2 = 80. 80 + 4 = 84.”",
         ell="Teach “left”: what is still there.", tier2="6 cubes: take 2, count the rest.", watch="Stopping at 80. Response: “Did you add all 6?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -149,8 +149,8 @@ for p, g in zip(L["youdo"], [
         tell="“The yellow cubes fill the ten, then 2 more.”", watch="Writing 412. Response: “10 ones make a new ten.”"),
     _gd(point="★★ Bigger numbers, same steps.", ell="Read 9 + 57 as “57 and 9”.", tier2="Cover all but one line.", steps="1. Bond for the ones. 2. Make the ten. 3. Add the rest.",
         tell="“Look out: 9 + 57, start with the big number.”", watch="Writing 61 for 54 + 8. Response: “54 + 6 = 60, then 2 more.”"),
-    _gd(point="★★★ Check a claim.", ell="Frame: “Max is wrong. It is 22.”", tier2="Draw the jumps on the line.", steps="1. 17 needs 3. 2. 5 is 3 and 2. 3. 20 + 2 = 22. 4. Circle No.",
-        tell="“Do the jumps, then check Max.”", watch="Agreeing 21. Response: “Show the jumps.”", reveals="Checks with the method. Skip if overloaded."),
+    _gd(point="★★★ Check a claim.", ell="Frame: “Majid is wrong. It is 22.”", tier2="Draw the jumps on the line.", steps="1. 17 needs 3. 2. 5 is 3 and 2. 3. 20 + 2 = 22. 4. Circle No.",
+        tell="“Do the jumps, then check Majid.”", watch="Agreeing 21. Response: “Show the jumps.”", reveals="Checks with the method. Skip if overloaded."),
     _gd(point="★★★ 76 + 8 with jumps.", ell="Say each jump aloud.", tier2="Give the split 4 and 4.", steps="1. 76 needs 4. 2. 8 is 4 and 4. 3. 76 + 4 = 80. 4. 80 + 4 = 84.",
         tell="“Two jumps: to 80, then on.”", watch="Writing 83. Response: “8 is 4 and 4.”", reveals="Bridges with a 2-digit start. Skip if overloaded."),
 ]): p["guide"] = g
@@ -206,10 +206,10 @@ finish(L, "In this lesson we will add across a 10. We make the ten first, then a
        dict(prereq=["In this problem we find the bond to 10 for 8.", "In this problem we split 5 into 2 parts.", "In this problem we add 10 + 3."],
             ido=["In this problem we find 6 + 5. We make the ten first.", "In this problem we find 18 + 7. We jump to 20 first.", "In this problem we find 28 + 7. What is the same?"],
             wedo=["In this problem we find 8 + 4 on ten frames.", "In this problem we find 25 + 7 on a number line.", "",
-                  "In this problem we find 59 + 5. We jump to 60 first.", "In this problem we help Jack finish 78 + 6."],
+                  "In this problem we find 59 + 5. We jump to 60 first.", "In this problem we help Jassim finish 78 + 6."],
             youdo=["In this problem we jump on the number line from 16.", "In this problem we find 7 + 5 with ten frames.", "In this problem we split 6 to find 9 + 6.",
                    "In this problem we make the ten with no picture.", "", "In this problem we find 47 + 5 with base 10.", "In this problem we add bigger numbers.",
-                   "In this problem we check Max. Is 17 + 5 = 21?", "In this problem we find 76 + 8 with 2 jumps.", ""],
+                   "In this problem we check Majid. Is 17 + 5 = 21?", "In this problem we find 76 + 8 with 2 jumps.", ""],
             exit=["In this problem we find 8 + 5. We make a ten.", "In this problem we find 18 + 4."]),
        dict(prereq=[[{"k": "tenframe", "count": 8}], [{"k": "partwhole", "whole": 5, "parts": [4, "?"]}], [{"k": "tenframe", "count": 10, "count2": 3}]],
             ido=[[{"k": "tenframe", "count": 6, "count2": 5}], [{"k": "numberline", "from": 18, "to": 25, "jumps": [[18, 20, "+2"], [20, 25, "+5"]]}],
@@ -227,7 +227,7 @@ L["ido"] = _ido[:2]
 L["wedo"] = [_wd[0], _wd[2], _wd[1], _wd[4]]
 _col = _yd[9]; _col["stars"] = 2; _col["guide"] = _col["guide"].replace("★★★ ", "★★ ").replace(" Skip if overloaded.", "")
 L["youdo"] = _yd[:3] + [_col, _yd[4], _yd[3], _yd[5], _yd[7], _yd[8]]
-L["youdo"][7]["prompt"] = "Max says: “17 + 5 = 21.” Circle Yes or No."
+L["youdo"][7]["prompt"] = "Majid says: “17 + 5 = 21.” Circle Yes or No."
 
 
 # ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, warm-up guides ----------
@@ -445,7 +445,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Make the ten first, using counters on the ten frame.', correct_when='Builds it: 1 · 5 · 3', tool={'k': 'tenframe', 'count': 5}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '14 + 7 = ___.', 'choices': [20, 21, 22], 'answer': 21, 'card': 'number'}, {'prompt': '13 + 9 = ___.', 'choices': [21, 22, 23], 'answer': 22, 'card': 'number'}, {'prompt': '19 + 6 = ___.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}, {'prompt': '4 + 19 = ___.', 'choices': [22, 23, 24], 'answer': 23, 'card': 'number'}], correct_when='Says 21, 22, 25 and 23 (or holds up the cards): 21 · 22 · 25 · 23', tool={'k': 'numberline', 'from': 14, 'to': 21, 'jumps': [[14, 20, '+6'], [20, 21, '+1']]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '47 + ___ = ...', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '47 + 3 = ___.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': '50 + ___ = ...', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '50 + 2 = ___.', 'choices': [51, 52, 53], 'answer': 52, 'card': 'number'}], correct_when='Says 47 + 3 = 50, 50 + 2 = 52 (or holds up the cards): 47 + 3 = 50, 50 + 2 = 52', tool={'k': 'numberline', 'from': 47, 'to': 52, 'jumps': [[47, 50, '+3'], [50, 52, '+2']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Max right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 17 + 3 = 20, 20 + 2 = 22.', tool={'k': 'numberline', 'from': 17, 'to': 23}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 17 + 3 = 20, 20 + 2 = 22.', tool={'k': 'numberline', 'from': 17, 'to': 23}),
         dict(mode='build', prompt='Show your jumps, using a counter on the number line.', correct_when='Builds it: 76 + 4 = 80, 80 + 4 = 84', tool={'k': 'numberline', 'from': 76, 'to': 84, 'jumps': [[76, 80, '+4'], [80, 84, '+4']]}),
     ],
     "exit": [

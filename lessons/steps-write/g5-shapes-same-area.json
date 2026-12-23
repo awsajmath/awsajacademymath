@@ -1,0 +1,530 @@
+{
+ "warm-1": {
+  "goal": "We find: 1 foot = ? inches.",
+  "steps": [
+   "Look at a foot ruler.",
+   "Count the inch marks from 0 to the end.",
+   "So 1 foot = 12 inches."
+  ],
+  "why": "12 inches make 1 foot.",
+  "say": [
+   "How many inches in 1 foot?",
+   "1 foot = 12 inches."
+  ],
+  "answer": "1 foot = 12 inches."
+ },
+ "warm-2": {
+  "goal": "We find: 0.6 = ? hundredths.",
+  "steps": [
+   "0.6 is 6 tenths.",
+   "1 tenth = 10 hundredths.",
+   "So 0.6 = 60 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.6 is 60 hundredths."
+  ],
+  "answer": "0.6 = 60 hundredths."
+ },
+ "pre-0": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "2 rows of 3: 3 × 2.",
+   "Count in 3s, 2 jumps. The first jump lands on 3.",
+   "So 3 × 2 = 6. There are 6 squares."
+  ],
+  "why": "2 rows of 3 squares is 3 × 2. Area counts every square inside.",
+  "say": [
+   "2 rows of 3.",
+   "Count in 3s, 2 jumps.",
+   "There are 6 squares."
+  ],
+  "answer": "There are 6 squares.",
+  "keep": [[{"k": "arr", "r": 2, "c": 3, "as": "sq", "top": "3", "side": "2"}, {"k": "eq", "rows": ["3 × 2 = ?"], "size": 36}], 0, [{"k": "arr", "r": 2, "c": 3, "as": "sq", "top": "3", "side": "2"}, {"k": "eq", "rows": ["3 × 2 = 6", "6 squares"], "size": 32}]]
+ },
+ "wedo-1": {
+  "goal": "We find: the shapes with an area of 8 cm².",
+  "steps": [
+   "Shape A: 2 rows of 4. Count in 4s: 4, 8 cm². Yes.",
+   "Shape B: 3 rows of 3. Count in 3s: 3, 6, 9 cm². No.",
+   "Shape C: count each row: 2 + 2 + 4 = 8 cm². Yes.",
+   "Shape D: count the squares: 8 cm². Yes.",
+   "So circle A, C and D."
+  ],
+  "why": "We count the squares in each shape and check if it is 8.",
+  "say": [
+   "Count each shape.",
+   "Is it 8?",
+   "I circle A, C and D."
+  ],
+  "answer": "Shape A, Shape C and Shape D have an area of 8 cm²."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 4 cm and 3 cm. That makes 3 rows of 4 squares.",
+   "3 rows of 4: 4 × 3.",
+   "Count in 4s on the number line, 3 jumps: 4, 8.",
+   "So 4 × 3 = 12. The area is 12 cm²."
+  ],
+  "why": "3 rows of 4 squares is 4 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s, 3 jumps.",
+   "The area is 12 cm²."
+  ],
+  "answer": "The area is 12 cm².",
+  "keep": [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, {"k": "eq", "rows": ["4 × 3 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, {"k": "eq", "rows": ["4 × 3 = 12", "Area = 12 cm²"], "size": 32}]]
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 2 cm. That makes 2 rows of 6 squares.",
+   "2 rows of 6: 6 × 2.",
+   "Count in 6s on the number line, 2 jumps. The first jump lands on 6.",
+   "So 6 × 2 = 12. The area is 12 cm²."
+  ],
+  "why": "2 rows of 6 squares is 6 × 2. Area counts every square inside.",
+  "say": [
+   "2 rows of 6.",
+   "Count in 6s, 2 jumps.",
+   "The area is 12 cm²."
+  ],
+  "answer": "The area is 12 cm².",
+  "keep": [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6 cm", "side": "2 cm"}, [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6 cm", "side": "2 cm"}, {"k": "eq", "rows": ["6 × 2 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6 cm", "side": "2 cm"}, {"k": "eq", "rows": ["6 × 2 = 12", "Area = 12 cm²"], "size": 32}]]
+ },
+ "youdo-3": {
+  "goal": "We find: the shapes with an area of 10 cm².",
+  "steps": [
+   "Shape A: 2 rows of 5. Count in 5s: 5, 10 cm². Yes.",
+   "Shape B: count each row: 3 + 3 + 3 + 1 = 10 cm². Yes.",
+   "Shape C: 2 rows of 4. Count in 4s: 4, 8 cm². No.",
+   "Shape D: count each row: 5 + 4 = 9 cm². No.",
+   "So circle A and B."
+  ],
+  "why": "We count the squares in each shape and check if it is 10.",
+  "say": [
+   "Count each shape.",
+   "Is it 10?",
+   "I circle A and B."
+  ],
+  "answer": "Shape A and Shape B have an area of 10 cm²."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 7 cm and 3 cm. That makes 3 rows of 7 squares.",
+   "3 rows of 7: 7 × 3.",
+   "Count in 7s on the number line, 3 jumps: 7, 14.",
+   "So 7 × 3 = 21. The area is 21 cm²."
+  ],
+  "why": "3 rows of 7 squares is 7 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 7.",
+   "Count in 7s, 3 jumps.",
+   "The area is 21 cm²."
+  ],
+  "answer": "The area is 21 cm².",
+  "note": "The answer key is empty. The answer (21 cm²) is worked out from the card's numbers.",
+  "keep": [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 cm", "side": "3 cm"}, {"k": "eq", "rows": ["7 × 3 = ?"]}], {"k": "line", "lo": 0, "hi": 21, "step": 7, "lab": [0, 7, 14], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"]], "ask": [21]}, [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 cm", "side": "3 cm"}, {"k": "eq", "rows": ["7 × 3 = 21"]}]]
+ },
+ "youdo-4": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares in each row: 3, 6, 6.",
+   "Add the rows: 3 + 6 = 9.",
+   "So 9 + 6 = 15. The area is 15 cm²."
+  ],
+  "why": "Area is how many squares cover the shape. We count each row, then add the rows.",
+  "say": [
+   "Count each row.",
+   "Add the rows.",
+   "The area is 15 cm²."
+  ],
+  "answer": "The area is 15 cm²."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Turn it: 6 × 4 = 4 × 6.",
+   "Count in 6s, 4 times: 6, 12, 18, 24.",
+   "That is 4 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "4 jumps of 6 land on 24.",
+  "say": [
+   "Count in 6s, 4 times.",
+   "6, 12, 18, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "ido-0": {
+  "goal": "We find: the area of the rectangle. Each square is 1 cm².",
+  "steps": [
+   "Count the squares in 1 row: 5.",
+   "Count the rows: 4.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "So 5 × 4 = 20. The area is 20 cm²."
+  ],
+  "why": "4 rows of 5 squares make 20 squares.",
+  "say": [
+   "5 × 4 = 20.",
+   "The area is 20 cm²."
+  ],
+  "answer": "The area is 20 cm²."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Huda right that the area is 3 × 8 = 24 cm²?",
+  "steps": [
+   "3 × 8 works only for a full rectangle.",
+   "Look: the shape is not a full 3 by 8 rectangle.",
+   "Count each row: 2 + 2 + 8 = 12.",
+   "So circle False. The area is 12 cm²."
+  ],
+  "why": "Some of the 3 by 8 squares are not in the shape.",
+  "say": [
+   "It is not a rectangle.",
+   "2 + 2 + 8 = 12.",
+   "It is false."
+  ],
+  "answer": "False. The area is 12 cm²."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of a rectangle 7 cm by 2 cm.",
+  "steps": [
+   "Area is length × width.",
+   "Length 7, width 2: 7 × 2.",
+   "Count in 7s, 2 times: 7, 14.",
+   "So 7 × 2 = 14. The area is 14 cm²."
+  ],
+  "why": "2 rows of 7 squares make 14 squares.",
+  "say": [
+   "Length × width.",
+   "7 × 2 = 14 cm²."
+  ],
+  "answer": "The area is 14 cm²."
+ },
+ "warm-3": {
+  "goal": "We find: 3,462 rounded to the nearest 1,000.",
+  "steps": [
+   "3,462 is between 3,000 and 4,000.",
+   "Mark halfway: 3,500.",
+   "3,462 is before halfway.",
+   "3,462 is nearer 3,000 than 4,000.",
+   "So 3,462 rounds to 3,000."
+  ],
+  "why": "3,462 is before halfway, 3,500, so it is nearer 3,000.",
+  "say": [
+   "3,462 is between 3,000 and 4,000.",
+   "It is before halfway.",
+   "3,462 rounds to 3,000."
+  ],
+  "answer": "3,462 rounds to 3,000."
+ },
+ "ido-2": {
+  "goal": "We find: every rectangle with area 12 cm².",
+  "steps": [
+   "1 row: 12 ÷ 1 = 12. The pair is 1 × 12.",
+   "2 rows: 12 ÷ 2 = 6. The pair is 2 × 6.",
+   "3 rows: 12 ÷ 3 = 4. The pair is 3 × 4.",
+   "4 rows is 4 × 3. We have it already. Stop.",
+   "So the rectangles are 1 × 12, 2 × 6 and 3 × 4."
+  ],
+  "why": "Each factor pair of 12 makes a rectangle with 12 squares.",
+  "say": [
+   "Start with 1 row.",
+   "Try 2 rows, then 3 rows.",
+   "Stop when a pair repeats."
+  ],
+  "answer": "1 × 12, 2 × 6 and 3 × 4 (in cm).",
+  "pic": {
+   "fp": "a6bxhz",
+   "make": [
+    ["Take 12 square tiles. Each tile is 1 cm². Put them all in 1 row.", {"k": "arr", "r": 1, "c": 12, "as": "sq"}],
+    ["Push the 12 tiles into 2 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 2, "c": 6, "as": "sq"}],
+    ["Push the 12 tiles into 3 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 3, "c": 4, "as": "sq"}],
+    ["Count all the tiles again. It is still 12. The area is the same each time.", {"+": 1}]
+   ],
+   "see": [
+    ["Draw 12 squares in 1 row. The rectangle is 1 cm tall. How long is it?", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 1], [0, 1]], "grid": true, "sides": ["? cm", "", "", "1 cm"], "t": "12 cm²"}]}],
+    ["Draw 12 squares in 2 rows. It is 2 cm tall. How long is it?", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 2], [0, 2]], "grid": true, "sides": ["? cm", "", "", "2 cm"], "t": "12 cm²", "c": "o"}]}],
+    ["Draw 12 squares in 3 rows. It is 3 cm tall. How long is it?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "sides": ["? cm", "", "", "3 cm"], "t": "12 cm²", "c": "g"}]}],
+    ["Try 4 rows. It is the 3-row rectangle turned. You have it already. Stop here.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "t": "3 rows", "c": "g"}, {"p": [[0, 0], [3, 0], [3, 4], [0, 4]], "grid": true, "t": "4 rows", "c": "n"}]}],
+    ["So count how long each rectangle is. Write the missing numbers.", [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 1], [0, 1]], "grid": true, "t": "1 row"}, {"p": [[0, 0], [6, 0], [6, 2], [0, 2]], "grid": true, "t": "2 rows", "c": "o"}, {"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "t": "3 rows", "c": "g"}]}, {"k": "eq", "rows": ["1 × ? = 12", "2 × ? = 12", "3 × ? = 12"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the factor pairs of 8.",
+  "steps": [
+   "1 × 8 = 8. Yes.",
+   "2 × 4 = 8. Yes.",
+   "3 × 3 = 9. No.",
+   "So the factor pairs of 8 are 1 × 8 and 2 × 4."
+  ],
+  "why": "A factor pair is 2 numbers that multiply to make the number.",
+  "say": [
+   "1 times 8 is 8.",
+   "2 times 4 is 8.",
+   "3 times 3 is 9."
+  ],
+  "answer": "1 × 8 and 2 × 4 are the factor pairs of 8.",
+  "pic": {
+   "fp": "fhiegx",
+   "see": [
+    ["Draw 1 × 8 and 2 × 4 as rows of squares. Count the squares in each one.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 1], [0, 1]], "grid": true, "t": "1 × 8", "c": "o"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "t": "2 × 4", "c": "g"}]}],
+    ["Draw 3 × 3: 3 rows of 3. Count these squares too: 3, 6, 9.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 1], [0, 1]], "grid": true, "t": "1 × 8", "c": "o"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "t": "2 × 4", "c": "g"}, {"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "grid": true, "t": "3 × 3", "c": "p"}]}],
+    ["So circle every pair that makes 8 squares.", {"+": 1}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the factors of 8 and the rectangles they make.",
+  "steps": [
+   "1 × 8 = 8. 1 and 8 are factors.",
+   "2 × 4 = 8. 2 and 4 are factors. 3 is not a factor of 8.",
+   "1 cm by 8 cm has 8 squares. 2 cm by 4 cm has 8 squares.",
+   "So the factors are 1, 2, 4, 8. The answer is True."
+  ],
+  "why": "The 2 factors are the sides. Side × side is the area: 8 cm² each time.",
+  "say": [
+   "Factors come in pairs.",
+   "1 and 8, 2 and 4.",
+   "Each pair makes 8 squares."
+  ],
+  "answer": "1, 2, 4, 8. True (1 × 8 and 2 × 4).",
+  "pic": {
+   "fp": "o2rhrd",
+   "make": [
+    ["Take 8 square tiles. Put them in 1 row. How many tiles are in the row?", {"k": "arr", "r": 1, "c": 8, "as": "sq"}],
+    ["Push them into 2 equal rows. How many are in 1 row?", {"k": "arr", "r": 2, "c": 4, "as": "sq"}],
+    ["Try 3 rows. There is a gap. 3 rows do not make a rectangle with 8 tiles.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "on": 8}]
+   ],
+   "see": [
+    ["Draw 8 squares in 1 row. The 2 side lengths are factors of 8.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 1], [0, 1]], "grid": true, "sides": ["? cm", "", "", "1 cm"], "c": "o"}]}],
+    ["Draw 8 squares in 2 rows. The 2 side lengths are factors of 8 too.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "sides": ["? cm", "", "", "2 cm"], "c": "g"}]}],
+    ["Try 3 rows. One square is missing. 3 is not a factor of 8.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "on": 8}],
+    ["Look at both rectangles. Count the squares inside each one. That is the area.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 1], [0, 1]], "grid": true, "sides": ["? cm", "", "", "1 cm"], "c": "o"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "sides": ["? cm", "", "", "2 cm"], "c": "g"}]}],
+    ["So write the 4 side lengths in order. Then ask: is each area 8 cm²? Circle True or False.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 1], [0, 1]], "grid": true, "sides": ["? cm", "", "", "1 cm"], "c": "o"}]},
+    {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "sides": ["? cm", "", "", "2 cm"], "c": "g"}]},
+    {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 1], [0, 1]], "grid": true, "sides": ["? cm", "", "", "1 cm"], "c": "o"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "sides": ["? cm", "", "", "2 cm"], "c": "g"}]},
+    [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 1], [0, 1]], "grid": true, "sides": ["8 cm", "", "", "1 cm"], "c": "o"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "sides": ["4 cm", "", "", "2 cm"], "c": "g"}]}, {"k": "gk", "p": [["eq", "factors of 8: {b:1}, {b:2}, {b:4}, {b:8}", 30]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: all the rectangles with an area of 24 cm².",
+  "steps": [
+   "1 × 24 = 24 and 2 × 12 = 24.",
+   "3 × 8 = 24 and 4 × 6 = 24.",
+   "5 is not a factor of 24.",
+   "6 × 4 is the same as 4 × 6. Stop.",
+   "So the pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6."
+  ],
+  "why": "Each factor pair of 24 makes a rectangle with 24 squares. We go in order to find them all.",
+  "say": [
+   "Start at 1.",
+   "Try 2, 3, 4, 5.",
+   "Stop when a pair repeats."
+  ],
+  "answer": "1 × 24, 2 × 12, 3 × 8 and 4 × 6 (in cm).",
+  "pic": {
+   "fp": "1i8bkfv",
+   "make": [
+    ["Take 24 square tiles. Put them all in 1 long row.", {"k": "arr", "r": 1, "c": 24, "as": "sq"}],
+    ["Push them into 2 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 2, "c": 12, "as": "sq"}],
+    ["Now try 3 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 3, "c": 8, "as": "sq"}],
+    ["Now try 4 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 4, "c": 6, "as": "sq"}]
+   ],
+   "see": [
+    ["Draw 24 squares in 1 row, then in 2 rows. How long is each rectangle?", [{"k": "shape", "shapes": [{"p": [[0, 0], [24, 0], [24, 1], [0, 1]], "grid": true, "sides": ["? cm", "", "", "1 cm"]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "grid": true, "sides": ["? cm", "", "", "2 cm"], "c": "o"}]}]],
+    ["Draw 24 squares in 3 rows, then in 4 rows. How long is each rectangle?", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 3], [0, 3]], "grid": true, "sides": ["? cm", "", "", "3 cm"], "c": "g"}, {"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "grid": true, "sides": ["? cm", "", "", "4 cm"], "c": "p"}]}],
+    ["Try 5 rows. One square is missing. 5 is not a factor of 24.", {"k": "arr", "r": 5, "c": 5, "as": "sq", "on": 24}],
+    ["Try 6 rows. It is the 4-row rectangle turned. You have it already. Stop here.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "grid": true, "t": "4 rows", "c": "p"}, {"p": [[0, 0], [4, 0], [4, 6], [0, 6]], "grid": true, "t": "6 rows", "c": "n"}]}],
+    ["So write each missing number. Check that each pair makes 24.", {"k": "eq", "rows": ["1 × ? = 24", "2 × ? = 24", "3 × ? = 24", "4 × ? = 24"]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: do A and B have the same area?",
+  "steps": [
+   "Area is the number of squares inside.",
+   "A: 4 × 3 = 12. A is 12 cm².",
+   "B: 2 × 6 = 12. B is 12 cm².",
+   "So the areas are the same. Circle True."
+  ],
+  "why": "Two shapes can look different and cover the same number of squares.",
+  "say": [
+   "4 rows of 3 is 12.",
+   "2 rows of 6 is 12.",
+   "The areas are the same."
+  ],
+  "answer": "True. A is 12 cm² and B is 12 cm².",
+  "pic": {
+   "fp": "o8mdzg",
+   "make": [
+    ["Build A with tiles: 4 rows of 3.", {"k": "arr", "r": 4, "c": 3, "as": "sq", "top": "3", "side": "4"}],
+    ["Cut A in the middle. You have 2 parts: 2 rows of 3 and 2 rows of 3.", {"k": "arr", "r": 4, "c": 3, "as": "sq", "rcuts": [2]}],
+    ["Push the bottom part next to the top part. Now it is B. Did you add or take away tiles?", {"k": "arr", "r": 2, "c": 6, "as": "sq", "cuts": [3], "top": "6", "side": "2"}]
+   ],
+   "see": [
+    ["Look at A and B. They look different. We compare their areas.", {"k": "own", "marks": []}],
+    ["A has 4 rows. Each row has 3 squares. 4 × 3 = ?", {"k": "own", "marks": [["path", "M10,6 H112 V40 H10 Z", "r"], ["t", 61, 74, "?", "r", 30]]}],
+    ["B has 2 rows. Each row has 6 squares. 2 × 6 = ?", {"k": "own", "marks": [["path", "M162,74 H366 V108 H162 Z", "r"], ["t", 264, 108, "?", "r", 30]]}],
+    ["Cut A in the middle. Move the top part to the side. Does it make B?", {"k": "own", "marks": [["fill", 10, 6, 102, 68, "o"], ["line", 4, 74, 118, 74, "r"], ["fill", 264, 74, 102, 68, "o"], ["arrow", 122, 40, 300, 68, "r"]]}],
+    ["So write the 2 areas. Then circle True or False.", [{"k": "own", "marks": [["t", 61, 74, "?", "r", 30], ["t", 264, 108, "?", "r", 30]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["12", "12"]
+ },
+ "wedo-2": {
+  "goal": "We find: a rectangle with an area of 6 cm².",
+  "steps": [
+   "The area is 6 cm². We need 6 squares.",
+   "Find 2 numbers that multiply to 6.",
+   "2 × 3 = 6 and 1 × 6 = 6.",
+   "So draw a rectangle 3 cm long and 2 cm wide, or 6 cm long and 1 cm wide."
+  ],
+  "why": "Area = length × width. The 2 sides are a factor pair of 6.",
+  "say": [
+   "I need 6 squares.",
+   "2 times 3 is 6.",
+   "1 times 6 is 6."
+  ],
+  "answer": "One answer: a rectangle 3 cm by 2 cm. 6 cm by 1 cm is also right.",
+  "note": "Two answers are right: 1 by 6 or 2 by 3, drawn in any direction.",
+  "pic": {
+   "fp": "1gk4rnk",
+   "make": [
+    ["Take 6 square tiles. Each tile is 1 cm².", {"k": "own", "crop": [2000, 0, 640, 170], "marks": [["fill", 2150, 20, 36, 36, "b"], ["path", "M2150,20 H2186 V56 H2150 Z", "k"], ["fill", 2215, 62, 36, 36, "b"], ["path", "M2215,62 H2251 V98 H2215 Z", "k"], ["fill", 2138, 100, 36, 36, "b"], ["path", "M2138,100 H2174 V136 H2138 Z", "k"], ["fill", 2290, 14, 36, 36, "b"], ["path", "M2290,14 H2326 V50 H2290 Z", "k"], ["fill", 2352, 88, 36, 36, "b"], ["path", "M2352,88 H2388 V124 H2352 Z", "k"], ["fill", 2272, 112, 36, 36, "b"], ["path", "M2272,112 H2308 V148 H2272 Z", "k"]]}],
+    ["Try 4 tiles in the first row. 2 tiles go in the next row. Is this a rectangle?", {"k": "arr", "r": 2, "c": 4, "as": "sq", "on": 6}],
+    ["Try a different first row. Every row must be full. Use all 6 tiles.", {"k": "own", "crop": [2000, 0, 640, 170], "marks": [["fill", 2150, 20, 36, 36, "b"], ["path", "M2150,20 H2186 V56 H2150 Z", "k"], ["fill", 2215, 62, 36, 36, "b"], ["path", "M2215,62 H2251 V98 H2215 Z", "k"], ["fill", 2138, 100, 36, 36, "b"], ["path", "M2138,100 H2174 V136 H2138 Z", "k"], ["fill", 2290, 14, 36, 36, "b"], ["path", "M2290,14 H2326 V50 H2290 Z", "k"], ["fill", 2352, 88, 36, 36, "b"], ["path", "M2352,88 H2388 V124 H2352 Z", "k"], ["fill", 2272, 112, 36, 36, "b"], ["path", "M2272,112 H2308 V148 H2272 Z", "k"]]}]
+   ],
+   "see": [
+    ["Look at the grid. 1 small square is 1 cm². We need 6 squares inside.", {"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]]}],
+    ["Area = length × width. Which 2 numbers multiply to make 6?", [{"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]], "h": 170}, {"k": "eq", "rows": ["? × ? = 6"]}]],
+    ["Try a length of 4. Color 6 squares in rows of 4. Is it a rectangle?", {"k": "own", "marks": [["fill", 38, 38, 136, 34, "y"], ["fill", 38, 72, 68, 34, "y"], ["path", "M38,38 H174 V106 H38 Z", "r"]]}],
+    ["No: 2 squares of the second row are empty. 4 does not work. Try another length.", {"k": "own", "marks": [["fill", 38, 38, 136, 34, "y"], ["fill", 38, 72, 68, 34, "y"], ["path", "M38,38 H174 V106 H38 Z", "r"], ["x", 112, 78, 22, 22], ["x", 146, 78, 22, 22]]}],
+    ["So choose your length and width. Draw the rectangle. Count the squares inside.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["? × ? = 6"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]]},
+    [{"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]], "h": 170}, {"k": "eq", "rows": ["? × ? = 6"]}],
+    [{"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]], "h": 170}, {"k": "eq", "rows": ["? × ? = 6"]}],
+    [{"k": "own", "marks": [["fill", 38, 38, 102, 68, "b"], ["path", "M38,38 H140 V106 H38 Z", "b"], ["fill", 208, 38, 204, 34, "g"], ["path", "M208,38 H412 V72 H208 Z", "g"]], "h": 240}, {"k": "gk", "p": [["eq", "{b:3} × {b:2} = 6    or    {b:6} × {b:1} = 6", 30]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the area, and a new shape with the same area.",
+  "steps": [
+   "The rectangle is 6 cm by 4 cm.",
+   "Area = length × width.",
+   "The new shape needs the same number of squares.",
+   "So 6 × 4 = 24. The area is 24 cm². Draw any shape with straight sides and 24 squares."
+  ],
+  "why": "Moving squares does not change the area. The number of squares stays the same.",
+  "say": [
+   "4 rows of 6 squares.",
+   "The area is 24 square centimeters.",
+   "I move squares. The area stays."
+  ],
+  "answer": "The area is 24 cm². The new shape is any rectilinear shape with 24 squares.",
+  "note": "Many answers are right: an L, T or step shape, or a new rectangle, with 24 squares.",
+  "pic": {
+   "fp": "1bifb7v",
+   "make": [
+    ["Build the rectangle with tiles: 4 rows of 6.", {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4"}],
+    ["Take 2 columns off the end. Keep these tiles.", {"k": "arr", "r": 4, "c": 6, "as": "sq", "cuts": [4]}],
+    ["Put the 8 tiles in a new place. Tiles must touch along full sides. Did the number of tiles change?", {"k": "own", "crop": [2000, 0, 640, 190], "marks": [["fill", 2150, 20, 36, 36, "r"], ["path", "M2150,20 H2186 V56 H2150 Z", "k"], ["fill", 2150, 56, 36, 36, "r"], ["path", "M2150,56 H2186 V92 H2150 Z", "k"], ["fill", 2150, 92, 36, 36, "r"], ["path", "M2150,92 H2186 V128 H2150 Z", "k"], ["fill", 2150, 128, 36, 36, "r"], ["path", "M2150,128 H2186 V164 H2150 Z", "k"], ["fill", 2186, 20, 36, 36, "r"], ["path", "M2186,20 H2222 V56 H2186 Z", "k"], ["fill", 2186, 56, 36, 36, "r"], ["path", "M2186,56 H2222 V92 H2186 Z", "k"], ["fill", 2186, 92, 36, 36, "r"], ["path", "M2186,92 H2222 V128 H2186 Z", "k"], ["fill", 2186, 128, 36, 36, "r"], ["path", "M2186,128 H2222 V164 H2186 Z", "k"], ["fill", 2222, 20, 36, 36, "r"], ["path", "M2222,20 H2258 V56 H2222 Z", "k"], ["fill", 2222, 56, 36, 36, "r"], ["path", "M2222,56 H2258 V92 H2222 Z", "k"], ["fill", 2222, 92, 36, 36, "r"], ["path", "M2222,92 H2258 V128 H2222 Z", "k"], ["fill", 2222, 128, 36, 36, "r"], ["path", "M2222,128 H2258 V164 H2222 Z", "k"], ["fill", 2258, 20, 36, 36, "r"], ["path", "M2258,20 H2294 V56 H2258 Z", "k"], ["fill", 2258, 56, 36, 36, "r"], ["path", "M2258,56 H2294 V92 H2258 Z", "k"], ["fill", 2258, 92, 36, 36, "r"], ["path", "M2258,92 H2294 V128 H2258 Z", "k"], ["fill", 2258, 128, 36, 36, "r"], ["path", "M2258,128 H2294 V164 H2258 Z", "k"], ["fill", 2294, 92, 36, 36, "b"], ["path", "M2294,92 H2330 V128 H2294 Z", "k"], ["fill", 2294, 128, 36, 36, "b"], ["path", "M2294,128 H2330 V164 H2294 Z", "k"], ["fill", 2330, 92, 36, 36, "b"], ["path", "M2330,92 H2366 V128 H2330 Z", "k"], ["fill", 2330, 128, 36, 36, "b"], ["path", "M2330,128 H2366 V164 H2330 Z", "k"], ["fill", 2366, 92, 36, 36, "b"], ["path", "M2366,92 H2402 V128 H2366 Z", "k"], ["fill", 2366, 128, 36, 36, "b"], ["path", "M2366,128 H2402 V164 H2366 Z", "k"], ["fill", 2402, 92, 36, 36, "b"], ["path", "M2402,92 H2438 V128 H2402 Z", "k"], ["fill", 2402, 128, 36, 36, "b"], ["path", "M2402,128 H2438 V164 H2402 Z", "k"]]}]
+   ],
+   "see": [
+    ["The rectangle is 6 cm by 4 cm. Draw it on the grid. 1 square is 1 cm².", {"k": "own", "marks": [["path", "M38,38 H242 V174 H38 Z", "r"], ["t", 140, 20, "6 cm", "r", 22], ["t", 278, 106, "4 cm", "r", 22]]}],
+    ["It has 4 rows. Each row has 6 squares. 6 × 4 = ?", [{"k": "own", "marks": [["path", "M38,38 H242 V174 H38 Z", "r"], ["fill", 38, 38, 204, 34, "y"]], "h": 200}, {"k": "eq", "rows": ["6 × 4 = ? cm²"]}]],
+    ["Think of a part you can cut off. Here it is 4 squares.", {"k": "own", "marks": [["path", "M38,38 H242 V174 H38 Z", "r"], ["fill", 38, 38, 204, 136, "b"], ["fill", 174, 38, 68, 68, "o"], ["path", "M174,38 H242 V106 H174 Z", "r"]]}],
+    ["Move the 4 squares to a new place. Is the number of squares the same?", {"k": "own", "marks": [["fill", 38, 38, 136, 136, "b"], ["fill", 174, 106, 68, 68, "b"], ["fill", 242, 106, 68, 68, "o"], ["path", "M38,38 H174 V106 H310 V174 H38 Z", "r"], ["arrow", 208, 72, 276, 102, "r"]]}],
+    ["So write the area. Then move a different part and draw your own shape.", [{"k": "own", "marks": [["path", "M38,38 H242 V174 H38 Z", "r"]], "h": 200}, {"k": "eq", "rows": ["Area = ? cm²"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M38,38 H242 V174 H38 Z", "r"], ["t", 140, 20, "6 cm", "r", 22], ["t", 278, 106, "4 cm", "r", 22]]},
+    [{"k": "own", "marks": [["path", "M38,38 H242 V174 H38 Z", "r"], ["fill", 38, 38, 204, 34, "y"]], "h": 200}, {"k": "eq", "rows": ["6 × 4 = ? cm²"]}],
+    {"k": "own", "marks": [["fill", 38, 38, 136, 136, "b"], ["fill", 174, 106, 68, 68, "b"], ["fill", 242, 106, 68, 68, "o"], ["path", "M38,38 H174 V106 H310 V174 H38 Z", "r"], ["arrow", 208, 72, 276, 102, "r"]]},
+    [{"k": "own", "h": 290, "marks": [["fill", 38, 38, 204, 136, "b"], ["path", "M38,38 H242 V174 H38 Z", "b"], ["fill", 276, 38, 170, 68, "g"], ["fill", 276, 106, 238, 68, "g"], ["path", "M276,38 H446 V106 H514 V174 H276 Z", "b"], ["t", 140, 20, "6 cm", "r", 22], ["t", 212, 106, "4 cm", "r", 22], ["t", 105, 106, "24 squares", "b", 22], ["t", 385, 106, "24 squares", "b", 22], ["t", 385, 194, "new shape", "k", 22]]}, {"k": "eq", "rows": ["6 × 4 = [24] cm²"]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 2 different rectangles with an area of 12 cm².",
+  "steps": [
+   "The area is 12 cm². Each rectangle needs 12 squares.",
+   "Find 2 numbers that multiply to 12.",
+   "The pairs are 3 × 4, 2 × 6 and 1 × 12.",
+   "So draw 2 of these: 3 cm by 4 cm, 2 cm by 6 cm, 1 cm by 12 cm."
+  ],
+  "why": "Different side lengths can make the same area. The 2 sides are a factor pair of 12.",
+  "say": [
+   "I need 12 squares.",
+   "3 times 4 is 12.",
+   "2 times 6 is 12."
+  ],
+  "answer": "One answer: 3 cm by 4 cm and 2 cm by 6 cm. 1 cm by 12 cm is also right.",
+  "note": "Three rectangles are possible: 1 by 12, 2 by 6 and 3 by 4. Students draw any 2.",
+  "pic": {
+   "fp": "1bx26xv",
+   "make": [
+    ["Take 12 square tiles. Each tile is 1 cm².", {"k": "own", "crop": [2000, 0, 640, 170], "marks": [["fill", 2060, 20, 36, 36, "b"], ["path", "M2060,20 H2096 V56 H2060 Z", "k"], ["fill", 2125, 62, 36, 36, "b"], ["path", "M2125,62 H2161 V98 H2125 Z", "k"], ["fill", 2048, 100, 36, 36, "b"], ["path", "M2048,100 H2084 V136 H2048 Z", "k"], ["fill", 2200, 14, 36, 36, "b"], ["path", "M2200,14 H2236 V50 H2200 Z", "k"], ["fill", 2262, 88, 36, 36, "b"], ["path", "M2262,88 H2298 V124 H2262 Z", "k"], ["fill", 2182, 112, 36, 36, "b"], ["path", "M2182,112 H2218 V148 H2182 Z", "k"], ["fill", 2330, 30, 36, 36, "b"], ["path", "M2330,30 H2366 V66 H2330 Z", "k"], ["fill", 2392, 96, 36, 36, "b"], ["path", "M2392,96 H2428 V132 H2392 Z", "k"], ["fill", 2455, 16, 36, 36, "b"], ["path", "M2455,16 H2491 V52 H2455 Z", "k"], ["fill", 2520, 70, 36, 36, "b"], ["path", "M2520,70 H2556 V106 H2520 Z", "k"], ["fill", 2318, 122, 36, 36, "b"], ["path", "M2318,122 H2354 V158 H2318 Z", "k"], ["fill", 2470, 124, 36, 36, "b"], ["path", "M2470,124 H2506 V160 H2470 Z", "k"]]}],
+    ["Try 5 tiles in each row. 2 tiles go in the last row. Is this a rectangle?", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 12}],
+    ["Try a different first row. Every row must be full. Use all 12 tiles. Find 2 ways.", {"k": "own", "crop": [2000, 0, 640, 170], "marks": [["fill", 2060, 20, 36, 36, "b"], ["path", "M2060,20 H2096 V56 H2060 Z", "k"], ["fill", 2125, 62, 36, 36, "b"], ["path", "M2125,62 H2161 V98 H2125 Z", "k"], ["fill", 2048, 100, 36, 36, "b"], ["path", "M2048,100 H2084 V136 H2048 Z", "k"], ["fill", 2200, 14, 36, 36, "b"], ["path", "M2200,14 H2236 V50 H2200 Z", "k"], ["fill", 2262, 88, 36, 36, "b"], ["path", "M2262,88 H2298 V124 H2262 Z", "k"], ["fill", 2182, 112, 36, 36, "b"], ["path", "M2182,112 H2218 V148 H2182 Z", "k"], ["fill", 2330, 30, 36, 36, "b"], ["path", "M2330,30 H2366 V66 H2330 Z", "k"], ["fill", 2392, 96, 36, 36, "b"], ["path", "M2392,96 H2428 V132 H2392 Z", "k"], ["fill", 2455, 16, 36, 36, "b"], ["path", "M2455,16 H2491 V52 H2455 Z", "k"], ["fill", 2520, 70, 36, 36, "b"], ["path", "M2520,70 H2556 V106 H2520 Z", "k"], ["fill", 2318, 122, 36, 36, "b"], ["path", "M2318,122 H2354 V158 H2318 Z", "k"], ["fill", 2470, 124, 36, 36, "b"], ["path", "M2470,124 H2506 V160 H2470 Z", "k"]]}]
+   ],
+   "see": [
+    ["Look at the grid. 1 small square is 1 cm². Each rectangle needs 12 squares.", {"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]]}],
+    ["Area = length × width. Which numbers multiply to make 12? Find 2 pairs.", [{"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]], "h": 200}, {"k": "eq", "rows": ["? × ? = 12", "? × ? = 12"]}]],
+    ["Try a length of 5. Color 12 squares in rows of 5. Is it a rectangle?", {"k": "own", "marks": [["fill", 38, 38, 170, 68, "y"], ["fill", 38, 106, 68, 34, "y"], ["path", "M38,38 H208 V140 H38 Z", "r"]]}],
+    ["No: 3 squares of the last row are empty. 5 does not work. Try other lengths.", {"k": "own", "marks": [["fill", 38, 38, 170, 68, "y"], ["fill", 38, 106, 68, 34, "y"], ["path", "M38,38 H208 V140 H38 Z", "r"], ["x", 112, 112, 22, 22], ["x", 146, 112, 22, 22], ["x", 180, 112, 22, 22]]}],
+    ["So choose 2 pairs. Draw the 2 rectangles. Count the squares in each one.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["? × ? = 12", "? × ? = 12"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]]},
+    [{"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]], "h": 200}, {"k": "eq", "rows": ["? × ? = 12", "? × ? = 12"]}],
+    [{"k": "own", "marks": [["fill", 38, 38, 34, 34, "y"]], "h": 200}, {"k": "eq", "rows": ["? × ? = 12", "? × ? = 12"]}],
+    {"k": "own", "marks": [["fill", 38, 38, 136, 102, "b"], ["path", "M38,38 H174 V140 H38 Z", "b"], ["fill", 242, 38, 204, 68, "g"], ["path", "M242,38 H446 V106 H242 Z", "b"], ["fill", 38, 174, 408, 34, "o"], ["path", "M38,174 H446 V208 H38 Z", "b"], ["t", 106, 20, "4 cm", "r", 22], ["t", 205, 89, "3 cm", "r", 22], ["t", 344, 20, "6 cm", "r", 22], ["t", 478, 72, "2 cm", "r", 22], ["t", 242, 157, "12 cm", "r", 22], ["t", 478, 191, "1 cm", "r", 22], ["t", 106, 89, "3 × 4 = 12", "b", 24], ["t", 344, 72, "2 × 6 = 12", "b", 24], ["t", 242, 191, "1 × 12 = 12", "b", 24]]}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: 2 different rectangles with an area of 12 cm².",
+  "steps": [
+   "Area = length × width. Find 2 numbers that multiply to make 12.",
+   "Use factor pairs of 12: 4 × 3 and 6 × 2.",
+   "Draw the first one: 4 squares long and 3 squares wide. It has 12 squares.",
+   "So draw 4 cm by 3 cm and 6 cm by 2 cm. Both have an area of 12 cm²."
+  ],
+  "why": "4 × 3 and 6 × 2 both make 12 squares.",
+  "say": [
+   "Factor pairs of 12.",
+   "4 by 3 and 6 by 2.",
+   "12 squares in each."
+  ],
+  "answer": "For example: 4 cm by 3 cm and 6 cm by 2 cm.",
+  "keep": [[{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["? × ? = 12"], "size": 36}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": []}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"], "size": 32}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "b", "t": "4 by 3"}]}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "grid", "x": [0, 16], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "b", "t": "4 by 3"}, {"p": [[7, 1], [13, 1], [13, 3], [7, 3]], "c": "g", "t": "6 by 2"}]}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"], "size": 32}]]
+ }
+}

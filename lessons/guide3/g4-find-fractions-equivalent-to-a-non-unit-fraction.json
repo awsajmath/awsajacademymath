@@ -213,17 +213,17 @@
    "say": "Check the top arrow and the bottom arrow.",
    "ask": "Is 2/7 equal to 10/30?",
    "look_for": {
-    "right": "No. 7 × 5 = 35, not 30. 2/7 = 10/35.",
+    "right": "No. The bottom arrow must be × 5 too. 7 × 5 = 35, not 30. 2/7 = 10/35.",
     "mistake": "Says yes: checks only the top."
    }
   },
   {
    "n": 25,
    "say": "We must multiply or divide, not add.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Tamim right?",
    "look_for": {
     "right": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
-    "mistake": "Agrees with Tiny: adds 2 to the top and the bottom."
+    "mistake": "Agrees with Tamim: adds 2 to the top and the bottom."
    }
   }
  ]

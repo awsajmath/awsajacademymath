@@ -1,0 +1,574 @@
+{
+ "pre-1": {
+  "goal": "We find: 3 rows of 4 = ?",
+  "steps": [
+   "3 rows of 4 squares.",
+   "Count in 4s, one row at a time: 4, 8.",
+   "So the last row ends on 12. 3 rows of 4 is 12."
+  ],
+  "why": "3 rows of 4 squares. Counting in 4s, one row at a time, counts every square.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s.",
+   "3 rows of 4 is 12."
+  ],
+  "answer": "3 rows of 4 is 12.",
+  "keep": [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, 0, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, {"k": "eq", "rows": ["4, 8, [12]", "3 rows of 4 = 12"], "size": 32}]]
+ },
+ "ido-1": {
+  "goal": "We find: each area. Are they the same?",
+  "steps": [
+   "Shape A: add the squares in each row: 4 + 2.",
+   "Shape B has 2 rows of 3. Count in 3s. The first row ends on 3.",
+   "So 4 + 2 = 6 and 3 + 3 = 6. A and B are the same. Each area is 6 square units."
+  ],
+  "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
+  "say": [
+   "Count each shape.",
+   "The areas are the same.",
+   "Each is 6 square units."
+  ],
+  "answer": "Each area is 6 square units. The areas are the same.",
+  "keep": [0, 1, [{"k": "gk", "p": [["row", ["col", ["t", "A", "k", 26], ["grid", 4, 2, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [0, 1, "b"], [1, 1, "b"]]}]], ["col", ["t", "B", "k", 26], ["grid", 3, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"], [2, 0, "b"], [2, 1, "b"]]}]], {"gap": 60}]]}, {"k": "eq", "rows": ["A: 4 + 2 = 6      B: 3 + 3 = 6", "Each area = 6 square units"], "size": 30}]]
+ },
+ "wedo-0": {
+  "goal": "We find: how many more squares to shade to make 11.",
+  "steps": [
+   "Count the shaded squares: 5 + 1 = 6.",
+   "The area must be 11. Take the shaded squares away from 11.",
+   "So 11 − 6 = 5. Shade 5 more squares, side to side."
+  ],
+  "why": "6 squares are shaded. 6 + 5 = 11, so the area is 11 square units.",
+  "say": [
+   "6 are shaded.",
+   "I need 11.",
+   "I shade 5 more."
+  ],
+  "answer": "Shade 5 more squares (6 + 5 = 11).",
+  "keep": [[{"k": "grid", "x": [0, 7], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "b"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "b"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "b"}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "b"}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}]}, {"k": "eq", "rows": ["5 + 1 = 6"], "size": 36}], [{"k": "grid", "x": [0, 7], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "b"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "b"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "b"}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "b"}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}]}, {"k": "eq", "rows": ["11 − 6 = ?"], "size": 36}], [{"k": "grid", "x": [0, 7], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "b"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "b"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "b"}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "b"}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "y"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "y"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "y"}, {"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "y"}]}, {"k": "eq", "rows": ["11 − 6 = 5", "5 more squares"], "size": 32}]]
+ },
+ "wedo-2": {
+  "goal": "We find: the shapes with an area of 10 square units.",
+  "steps": [
+   "a: 2 rows of 5. Count in 5s: 5, 10 square units. Yes.",
+   "b: 4 rows of 2. Count in 2s: 2, 4, 6, 8 square units. No.",
+   "c: count each row: 4 + 2 + 4 = 10 square units. Yes.",
+   "d: 3 rows of 3. Count in 3s: 3, 6, 9 square units. No.",
+   "So circle a and c."
+  ],
+  "why": "We count the squares in each shape and check if it is 10.",
+  "say": [
+   "Count each shape.",
+   "Is it 10?",
+   "I circle a and c."
+  ],
+  "answer": "a and c have an area of 10 square units."
+ },
+ "youdo-3": {
+  "goal": "We find: the shape that is not 8 square units.",
+  "steps": [
+   "a: 2 rows of 4. Count in 4s: 4, 8 square units. Yes.",
+   "b: count the squares: 8 square units. Yes.",
+   "c: count each row: 3 + 3 + 1 = 7 square units. No.",
+   "d: count each row: 2 + 4 + 2 = 8 square units. Yes.",
+   "So circle c. It is not 8 square units."
+  ],
+  "why": "We count the squares in each shape and check if it is 8.",
+  "say": [
+   "Count each shape.",
+   "Is it 8?",
+   "I circle c."
+  ],
+  "answer": "c is not 8 square units."
+ },
+ "exit-0": {
+  "goal": "We find: how many more squares to shade to make 8.",
+  "steps": [
+   "Count the shaded squares: 3.",
+   "The area must be 8. Take the shaded squares away from 8.",
+   "So 8 − 3 = 5. Shade 5 more squares, side to side."
+  ],
+  "why": "3 squares are shaded. 3 + 5 = 8, so the area is 8 square units.",
+  "say": [
+   "3 are shaded.",
+   "I need 8.",
+   "I shade 5 more."
+  ],
+  "answer": "Shade 5 more squares (3 + 5 = 8).",
+  "note": "The answer key is empty. The answer (shade 5 more) is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [3, 1, "b"]]}]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "y"]]}, {"parts": [[3, "3", "b"], [5, "?", "g"]]}]}, {"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [4, 1, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"]]}]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: how many more squares to shade to make 9.",
+  "steps": [
+   "Count the shaded squares: 2 + 2 = 4.",
+   "The area must be 9. Take the shaded squares away from 9.",
+   "So 9 − 4 = 5. Shade 5 more squares, side to side."
+  ],
+  "why": "4 squares are shaded. 4 + 5 = 9, so the area is 9 square units.",
+  "say": [
+   "4 are shaded.",
+   "I need 9.",
+   "I shade 5 more."
+  ],
+  "answer": "Shade 5 more squares (4 + 5 = 9).",
+  "keep": [[{"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "b"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "b"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "b"}, {"p": [[2, 1], [3, 1], [3, 2], [2, 2]], "c": "b"}]}, {"k": "eq", "rows": ["2 + 2 = 4"], "size": 36}], [{"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "b"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "b"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "b"}, {"p": [[2, 1], [3, 1], [3, 2], [2, 2]], "c": "b"}]}, {"k": "eq", "rows": ["9 − 4 = ?"], "size": 36}], [{"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "b"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "b"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "b"}, {"p": [[2, 1], [3, 1], [3, 2], [2, 2]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "y"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "y"}, {"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "y"}, {"p": [[4, 1], [5, 1], [5, 2], [4, 2]], "c": "y"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "y"}]}, {"k": "eq", "rows": ["9 − 4 = 5", "5 more squares"], "size": 32}]]
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares in each row: 3, 4, 1.",
+   "Add the rows: 3 + 4 = 7.",
+   "So 7 + 1 = 8. The area is 8 square units."
+  ],
+  "why": "Area is how many squares cover the shape. We count each row, then add the rows.",
+  "say": [
+   "Count each row.",
+   "Add the rows.",
+   "The area is 8 square units."
+  ],
+  "answer": "The area is 8 square units."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 3 = ?",
+  "steps": [
+   "Count in 3s, 9 times: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "That is 9 jumps.",
+   "So 9 × 3 = 27."
+  ],
+  "why": "9 jumps of 3 land on 27.",
+  "say": [
+   "Count in 3s, 9 times.",
+   "9 × 3 = 27."
+  ],
+  "answer": "9 × 3 = 27."
+ },
+ "warm-2": {
+  "goal": "We find: 40 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 40: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "Count the jumps: 8.",
+   "So 40 ÷ 5 = 8."
+  ],
+  "why": "8 × 5 = 40.",
+  "say": [
+   "How many 5s in 40?",
+   "40 ÷ 5 = 8."
+  ],
+  "answer": "40 ÷ 5 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 2 × 6 = ?",
+  "steps": [
+   "Count in 6s, 2 times: 6, 12.",
+   "That is 2 jumps.",
+   "So 2 × 6 = 12."
+  ],
+  "why": "2 jumps of 6 land on 12.",
+  "say": [
+   "Count in 6s, 2 times.",
+   "6, 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "2 × 6 = 12."
+ },
+ "warm-3": {
+  "goal": "We find: 406 − 158 = .",
+  "steps": [
+   "Write 406 over 158, ones under ones.",
+   "Ones: 6 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 3 hundreds, 9 tens, 16 ones. 16 − 8 = 8.",
+   "Tens: 9 − 5 = 4. Hundreds: 3 − 1 = 2.",
+   "So 406 − 158 = 248."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "406 − 158 = 248."
+  ],
+  "answer": "406 − 158 = 248."
+ },
+ "warm-1": {
+  "goal": "We find: 34 × 2 = .",
+  "steps": [
+   "Partition 34: 30 + 4.",
+   "30 × 2 = 60. 4 × 2 = 8.",
+   "60 + 8 = 68.",
+   "So 34 × 2 = 68."
+  ],
+  "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 34.",
+  "say": [
+   "Partition 34: 30 + 4.",
+   "Multiply each part by 2.",
+   "Add the parts: 68."
+  ],
+  "answer": "34 × 2 = 68."
+ },
+ "pre-0": {
+  "goal": "We find: 4 + 4 + 4 = ?",
+  "steps": [
+   "There are 3 groups of 4.",
+   "Count in 4s: 4, 8, 12.",
+   "So 4 + 4 + 4 = 12."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "3 groups of 4.",
+   "4, 8, 12."
+  ],
+  "answer": "4 + 4 + 4 = 12."
+ },
+ "ido-0": {
+  "goal": "We find: a shape with an area of 5 square units.",
+  "steps": [
+   "1 square has an area of 1 square unit.",
+   "The squares join along full sides.",
+   "Count the squares one by one.",
+   "So the shape has 5 squares. The area is 5 square units."
+  ],
+  "why": "The area is the number of squares that cover the shape.",
+  "say": [
+   "Join full sides.",
+   "Count every square."
+  ],
+  "answer": "There are 5 squares. The area is 5 square units.",
+  "pic": {
+   "fp": "ptmg0x",
+   "make": [
+    ["Take square tiles. Put 1 tile on the table. It covers 1 square unit.", {"k": "gk", "p": [["grid", 5, 3, {"f": [[1, 0, "b"]]}]]}],
+    ["Join the next tile along a full side.", {"k": "gk", "p": [["grid", 5, 3, {"f": [[1, 0, "b"], [2, 0, "b"]]}]]}],
+    ["Not like this: these 2 tiles touch only at a corner.", {"k": "gk", "p": [["grid", 5, 3, {"f": [[1, 0, "r"], [2, 1, "r"]]}]]}],
+    ["Join more tiles along full sides. Count each tile. Stop when the area is 5.", {"k": "gk", "p": [["grid", 5, 3, {"f": [[1, 0, "b"], [2, 0, "b"], [3, 0, "b"]]}], ["t", "2 more tiles"], ["row", ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}]]]}]
+   ],
+   "see": [
+    ["Look at the blue shape. Each small square is 1 square unit.", {"k": "own"}],
+    ["Look where the blue squares join. They share full sides.", {"k": "own", "marks": [["line", 88, 46, 88, 88, "r"], ["line", 130, 46, 130, 88, "r"], ["line", 130, 88, 172, 88, "r"], ["line", 172, 88, 172, 130, "r"]]}],
+    ["Count the blue squares one by one. Start with 1, 2.", {"k": "own", "marks": [["t", 67, 67, "1", "n", 22], ["t", 109, 67, "2", "n", 22]]}],
+    ["Now shade your own shape. Start with 1 square. Then shade the next one, side to side.", {"k": "gk", "p": [["grid", 7, 4, {"f": [[1, 1, "b"], [2, 1, "b"]]}]]}],
+    ["So keep shading until the area is 5. Write how many squares and the area.", {"k": "gk", "p": [["grid", 7, 4, {"f": [[1, 1, "b"], [2, 1, "b"]]}], ["eq", "[?] squares   [?] square units", 30]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["line", 88, 46, 88, 88, "r"], ["line", 130, 46, 130, 88, "r"], ["line", 130, 88, 172, 88, "r"], ["line", 172, 88, 172, 130, "r"]]},
+    {"k": "own", "marks": [["t", 67, 67, "1", "n", 22], ["t", 109, 67, "2", "n", 22]]},
+    [{"k": "own", "marks": [["t", 67, 67, "1", "n", 26], ["t", 109, 67, "2", "n", 26], ["t", 151, 67, "3", "n", 26], ["t", 151, 109, "4", "n", 26], ["t", 193, 109, "5", "n", 26]], "h": 260}, {"k": "gk", "p": [["eq", "{b:5} squares   {b:5} square units", 30]]}]
+   ]
+  },
+  "note": "Many shapes are possible. Any 5 whole squares joined along full sides."
+ },
+ "wedo-1": {
+  "goal": "We decide: do Rashid's 4 squares make 1 shape?",
+  "steps": [
+   "In 1 shape, the squares join along full sides.",
+   "Rashid's squares touch only at the corners.",
+   "So Rashid is not right. Circle No."
+  ],
+  "why": "Corners do not join squares into 1 shape. Full sides do.",
+  "say": [
+   "Look where the squares meet.",
+   "They touch only at corners.",
+   "Squares must share full sides."
+  ],
+  "answer": "No. The squares touch only at the corners. Squares must join along a full side.",
+  "pic": {
+   "fp": "1ui4vma",
+   "make": [
+    ["Take 4 tiles. Put them corner to corner, like Rashid.", {"k": "own"}],
+    ["Try to tape 2 tiles together. Is there a full side to tape?", {"k": "own", "marks": [["ring", 40, 40, 24, 24]]}],
+    ["Now slide 4 tiles together so that full sides touch. Tape the sides.", {"k": "gk", "p": [["grid", 4, 4, {"f": [[0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [2, 2, "g"]]}]]}],
+    ["Pick them up. Look at the blue tiles, then the green tiles. Which stay in 1 piece?", [{"k": "own", "h": 180}, {"k": "gk", "p": [["grid", 4, 2, {"f": [[0, 0, "g"], [1, 0, "g"], [2, 0, "g"], [2, 1, "g"]]}]]}]]
+   ],
+   "see": [
+    ["Look at Rashid's 4 squares.", {"k": "own"}],
+    ["Look at the places where 2 squares meet. Do they meet at a side or at a corner?", {"k": "own", "marks": [["ring", 40, 40, 24, 24], ["ring", 88, 88, 24, 24], ["ring", 136, 136, 24, 24]]}],
+    ["They meet only at a corner. No sides touch.", {"k": "own", "marks": [["dot", 52, 52, "r"], ["dot", 100, 100, "r"], ["dot", 148, 148, "r"]]}],
+    ["Look at these 4 green squares. Red lines show where full sides touch.", [{"k": "own", "h": 170}, {"k": "grid", "x": [0, 6], "y": [0, 3], "noax": true, "polys": [{"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "g"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "g"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "g"}, {"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "g"}, {"p": [[2, 2], [2, 3]], "c": "r"}, {"p": [[3, 2], [3, 3]], "c": "r"}, {"p": [[3, 2], [4, 2]], "c": "r"}]}]],
+    ["In 1 shape, squares share full sides. Do Rashid's squares share full sides?", "="],
+    ["So circle Yes or No. Then explain with the words side and corner.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: a shape with an area of 7 square units.",
+  "steps": [
+   "1 square has an area of 1 square unit.",
+   "An area of 7 square units needs 7 squares.",
+   "The squares must join along full sides.",
+   "So shade 7 squares, side to side. Then the area is 7 square units."
+  ],
+  "why": "The area is the number of squares in the shape.",
+  "say": [
+   "Shade side to side.",
+   "Count every square.",
+   "Stop at 7."
+  ],
+  "answer": "Any 7 whole squares joined side to side have an area of 7 square units.",
+  "pic": {
+   "fp": "16inwvq",
+   "make": [
+    ["Take 7 square tiles. Each tile covers 1 square unit.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}]]]}],
+    ["Put 1 tile down. Join the next tile along a full side.", {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 0, "b"], [2, 0, "b"]]}]]}],
+    ["Keep joining tiles along full sides. Count each tile. Use all 7.", {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [1, 1, "b"]]}], ["t", "2 more tiles"], ["row", ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}]]]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Each small square is 1 square unit.", {"k": "own"}],
+    ["Shade 1 square. Write 1 in it.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0]]}],
+    ["Shade the next square, side to side. Write 2 in it.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 68, 4, 32, 32, "b"], ["t", 84.0, 20.0, "2", "n", 16.0]]}],
+    ["Not like the red ones: they touch only at a corner.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 68, 4, 32, 32, "b"], ["t", 84.0, 20.0, "2", "n", 16.0], ["fill", 196, 36, 32, 32, "r"], ["fill", 228, 68, 32, 32, "r"]]}],
+    ["Keep shading, side to side. Write the next number each time.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 68, 4, 32, 32, "b"], ["t", 84.0, 20.0, "2", "n", 16.0], ["fill", 100, 4, 32, 32, "b"], ["t", 116.0, 20.0, "3", "n", 16.0], ["fill", 132, 4, 32, 32, "b"], ["t", 148.0, 20.0, "4", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "5", "n", 16.0]]}],
+    ["So shade more squares until you count 7.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 68, 4, 32, 32, "b"], ["t", 84.0, 20.0, "2", "n", 16.0], ["fill", 100, 4, 32, 32, "b"], ["t", 116.0, 20.0, "3", "n", 16.0], ["fill", 132, 4, 32, 32, "b"], ["t", 148.0, 20.0, "4", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "5", "n", 16.0]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 68, 4, 32, 32, "b"], ["t", 84.0, 20.0, "2", "n", 16.0], ["fill", 100, 4, 32, 32, "b"], ["t", 116.0, 20.0, "3", "n", 16.0], ["fill", 132, 4, 32, 32, "b"], ["t", 148.0, 20.0, "4", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "5", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 68, 4, 32, 32, "b"], ["t", 84.0, 20.0, "2", "n", 16.0], ["fill", 100, 4, 32, 32, "b"], ["t", 116.0, 20.0, "3", "n", 16.0], ["fill", 132, 4, 32, 32, "b"], ["t", 148.0, 20.0, "4", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "5", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16], ["fill", 68, 4, 32, 32, "b"], ["t", 84.0, 20.0, "2", "n", 16], ["fill", 100, 4, 32, 32, "b"], ["t", 116.0, 20.0, "3", "n", 16], ["fill", 132, 4, 32, 32, "b"], ["t", 148.0, 20.0, "4", "n", 16], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "5", "n", 16], ["fill", 68, 36, 32, 32, "b"], ["t", 84.0, 52.0, "6", "n", 16], ["fill", 100, 36, 32, 32, "b"], ["t", 116.0, 52.0, "7", "n", 16]]}
+   ]
+  },
+  "note": "Many shapes are possible. Any 7 whole squares joined along full sides."
+ },
+ "youdo-0": {
+  "goal": "We find: a shape with an area of 6 square units.",
+  "steps": [
+   "1 square has an area of 1 square unit.",
+   "An area of 6 square units needs 6 squares.",
+   "The squares must join along full sides.",
+   "So shade 6 squares, side to side. Then the area is 6 square units."
+  ],
+  "why": "The area is the number of squares in the shape.",
+  "say": [
+   "Shade side to side.",
+   "Count every square.",
+   "Stop at 6."
+  ],
+  "answer": "Any 6 whole squares joined side to side have an area of 6 square units.",
+  "pic": {
+   "fp": "ryofsi",
+   "make": [
+    ["Take 6 square tiles. Each tile covers 1 square unit.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}]]]}],
+    ["Put 1 tile down. Join the next tile along a full side.", {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 1, "b"], [2, 1, "b"]]}]]}],
+    ["Keep joining tiles along full sides. Count each tile. Use all 6.", {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [3, 2, "b"]]}], ["t", "2 more tiles"], ["row", ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}]]]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Each small square is 1 square unit.", {"k": "own"}],
+    ["Shade 1 square. Write 1 in it.", {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16.0]]}],
+    ["Shade the next square, side to side. Write 2 in it.", {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16.0], ["fill", 68, 36, 32, 32, "b"], ["t", 84.0, 52.0, "2", "n", 16.0]]}],
+    ["Not like the red ones: they touch only at a corner.", {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16.0], ["fill", 68, 36, 32, 32, "b"], ["t", 84.0, 52.0, "2", "n", 16.0], ["fill", 196, 4, 32, 32, "r"], ["fill", 228, 36, 32, 32, "r"]]}],
+    ["Keep shading, side to side. Write the next number each time.", {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16.0], ["fill", 68, 36, 32, 32, "b"], ["t", 84.0, 52.0, "2", "n", 16.0], ["fill", 100, 36, 32, 32, "b"], ["t", 116.0, 52.0, "3", "n", 16.0], ["fill", 100, 68, 32, 32, "b"], ["t", 116.0, 84.0, "4", "n", 16.0]]}],
+    ["So shade more squares until you count 6.", {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16.0], ["fill", 68, 36, 32, 32, "b"], ["t", 84.0, 52.0, "2", "n", 16.0], ["fill", 100, 36, 32, 32, "b"], ["t", 116.0, 52.0, "3", "n", 16.0], ["fill", 100, 68, 32, 32, "b"], ["t", 116.0, 84.0, "4", "n", 16.0]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16.0], ["fill", 68, 36, 32, 32, "b"], ["t", 84.0, 52.0, "2", "n", 16.0], ["fill", 100, 36, 32, 32, "b"], ["t", 116.0, 52.0, "3", "n", 16.0], ["fill", 100, 68, 32, 32, "b"], ["t", 116.0, 84.0, "4", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16.0], ["fill", 68, 36, 32, 32, "b"], ["t", 84.0, 52.0, "2", "n", 16.0], ["fill", 100, 36, 32, 32, "b"], ["t", 116.0, 52.0, "3", "n", 16.0], ["fill", 100, 68, 32, 32, "b"], ["t", 116.0, 84.0, "4", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "1", "n", 16], ["fill", 68, 36, 32, 32, "b"], ["t", 84.0, 52.0, "2", "n", 16], ["fill", 100, 36, 32, 32, "b"], ["t", 116.0, 52.0, "3", "n", 16], ["fill", 100, 68, 32, 32, "b"], ["t", 116.0, 84.0, "4", "n", 16], ["fill", 132, 68, 32, 32, "b"], ["t", 148.0, 84.0, "5", "n", 16], ["fill", 164, 68, 32, 32, "b"], ["t", 180.0, 84.0, "6", "n", 16]]}
+   ]
+  },
+  "note": "Many shapes are possible. Any 6 whole squares joined along full sides."
+ },
+ "exit-1": {
+  "goal": "We find: a shape with an area of 5 square units.",
+  "steps": [
+   "1 square has an area of 1 square unit.",
+   "An area of 5 square units needs 5 squares.",
+   "The squares must join along full sides.",
+   "So shade 5 squares, side to side. Then the area is 5 square units."
+  ],
+  "why": "The area is the number of squares in the shape.",
+  "say": [
+   "Shade side to side.",
+   "Count every square.",
+   "Stop at 5."
+  ],
+  "answer": "Any 5 whole squares joined side to side have an area of 5 square units.",
+  "pic": {
+   "fp": "deoypa",
+   "make": [
+    ["Take 5 square tiles. Each tile covers 1 square unit.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}], ["sh", "square", {"c": "b", "z": 60}]]]}],
+    ["Put 1 tile down. Join the next tile along a full side.", {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 0, "b"], [1, 1, "b"]]}]]}],
+    ["Keep joining tiles along full sides. Count each tile. Use all 5.", {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 0, "b"], [1, 1, "b"], [1, 2, "b"]]}], ["t", "2 more tiles"], ["row", ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}]]]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Each small square is 1 square unit.", {"k": "own"}],
+    ["Shade 1 square. Write 1 in it.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0]]}],
+    ["Shade the next square, side to side. Write 2 in it.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "2", "n", 16.0]]}],
+    ["Not like the red ones: they touch only at a corner.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "2", "n", 16.0], ["fill", 196, 36, 32, 32, "r"], ["fill", 228, 4, 32, 32, "r"]]}],
+    ["Keep shading, side to side. Write the next number each time.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "2", "n", 16.0], ["fill", 36, 68, 32, 32, "b"], ["t", 52.0, 84.0, "3", "n", 16.0]]}],
+    ["So shade more squares until you count 5.", {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "2", "n", 16.0], ["fill", 36, 68, 32, 32, "b"], ["t", 52.0, 84.0, "3", "n", 16.0]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "2", "n", 16.0], ["fill", 36, 68, 32, 32, "b"], ["t", 52.0, 84.0, "3", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16.0], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "2", "n", 16.0], ["fill", 36, 68, 32, 32, "b"], ["t", 52.0, 84.0, "3", "n", 16.0]]},
+    {"k": "own", "marks": [["fill", 36, 4, 32, 32, "b"], ["t", 52.0, 20.0, "1", "n", 16], ["fill", 36, 36, 32, 32, "b"], ["t", 52.0, 52.0, "2", "n", 16], ["fill", 36, 68, 32, 32, "b"], ["t", 52.0, 84.0, "3", "n", 16], ["fill", 68, 68, 32, 32, "b"], ["t", 84.0, 84.0, "4", "n", 16], ["fill", 100, 68, 32, 32, "b"], ["t", 116.0, 84.0, "5", "n", 16]]}
+   ]
+  },
+  "note": "Many shapes are possible. Any 5 whole squares joined along full sides."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Tamim right that the shapes are different?",
+  "steps": [
+   "Dana's shape has 6 squares. Tamim's shape has 6 squares.",
+   "The areas are the same.",
+   "Dana's shape fits on Tamim's shape after a quarter turn.",
+   "So it is the same shape, turned. Circle No."
+  ],
+  "why": "A turned shape is still the same shape.",
+  "say": [
+   "Count the squares.",
+   "Turn the shape.",
+   "It fits: the same shape."
+  ],
+  "answer": "No. Both areas are 6 square units, but Tamim's shape is Dana's shape turned.",
+  "pic": {
+   "fp": "1kvj98p",
+   "make": [
+    ["Build Dana's shape with 6 tiles.", {"k": "gk", "p": [["grid", 5, 4, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [0, 1, "b"], [0, 2, "b"]]}]]}],
+    ["Put Tamim's shape beside it. Do they look different?", {"k": "own"}],
+    ["Pick up Dana's shape. Start to turn it to the right.", {"k": "own", "marks": [["fill", 190, 0, 114, 188, "w"], ["path", "M236.0 44.7 L289.7 98.4 L276.3 111.9 L236.0 71.6 L209.1 98.4 L195.7 85.0 Z", "r"], ["arrow", 146, 85, 176, 85, "r"]]}],
+    ["Turn it until the long side goes up and down. Does it look like Tamim's shape?", {"k": "own", "marks": [["fill", 0, 0, 142, 188, "w"], ["path", "M106.0 21.0 L106.0 157.0 L72.0 157.0 L72.0 55.0 L4.0 55.0 L4.0 21.0 Z", "r"], ["t", 60, 170, "Dana, turned", "n", 15]]}]
+   ],
+   "see": [
+    ["Look at the 2 shapes. Tamim says they are different.", {"k": "own"}],
+    ["Count the squares in each shape. Is the area the same?", [{"k": "own", "h": 190}, {"k": "tab", "head": ["Shape", "Area"], "rows": [["Dana", "? square units"], ["Tamim", "? square units"]], "first": true}]],
+    ["Each shape has 6 squares. The area is the same.", [{"k": "own", "h": 190}, {"k": "tab", "head": ["Shape", "Area"], "rows": [["Dana", "6 square units"], ["Tamim", "6 square units"]], "first": true}]],
+    ["Trace Dana's shape on thin paper. Follow the red line.", {"k": "own", "marks": [["path", "M4.0 4.0 L140.0 4.0 L140.0 38.0 L38.0 38.0 L38.0 106.0 L4.0 106.0 Z", "r"]]}],
+    ["Turn the thin paper a quarter turn to the right.", {"k": "own", "marks": [["path", "M4.0 4.0 L140.0 4.0 L140.0 38.0 L38.0 38.0 L38.0 106.0 L4.0 106.0 Z", "r"], ["path", "M112 60 A50 50 0 0 1 80 130", "r"], ["arrow", 86, 124, 76, 132, "r"]]}],
+    ["Put the red shape on Tamim's shape. Does it fit?", {"k": "own", "marks": [["path", "M300.0 4.0 L300.0 140.0 L266.0 140.0 L266.0 38.0 L198.0 38.0 L198.0 4.0 Z", "r"]]}],
+    ["So ask: is Tamim's shape a different shape? Circle Yes or No.", [{"k": "own", "h": 210}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the area of the finished square.",
+  "steps": [
+   "The shape has 5 shaded squares.",
+   "It fits in a square with 3 rows and 3 columns.",
+   "Shade the 4 empty corners.",
+   "So 3 × 3 = 9. The area is 9 square units."
+  ],
+  "why": "A square has the same number of rows and columns.",
+  "say": [
+   "Make 3 rows of 3.",
+   "Shade the empty corners.",
+   "Count all the squares."
+  ],
+  "answer": "Shade 4 more squares. The area is 9 square units.",
+  "pic": {
+   "fp": "ggy0sd",
+   "make": [
+    ["Put a tile on each shaded square.", {"k": "own"}],
+    ["Put string around the tiles to make a square: 3 rows and 3 columns.", {"k": "own", "marks": [["path", "M48 48 h132 v132 h-132 Z", "r"]]}],
+    ["Some corners are empty. Put a tile in 1 empty corner.", {"k": "own", "marks": [["fill", 50, 50, 40, 40, "g"], ["path", "M48 48 h132 v132 h-132 Z", "r"]]}],
+    ["Fill the other empty corners. Count the tiles you add. Then count all the tiles.", {"k": "own", "marks": [["fill", 50, 50, 40, 40, "g"], ["path", "M48 48 h132 v132 h-132 Z", "r"], ["t", 158, 70, "?", "n", 24], ["t", 70, 158, "?", "n", 24], ["t", 158, 158, "?", "n", 24]]}]
+   ],
+   "see": [
+    ["Look at the shape. Count the shaded squares.", {"k": "own"}],
+    ["There are 5 shaded squares. What is the longest row? What is the longest column?", {"k": "own"}],
+    ["Both have 3 squares. Draw a square around the shape: 3 rows and 3 columns.", {"k": "own", "marks": [["path", "M48 48 h132 v132 h-132 Z", "r"]]}],
+    ["Look at the corners of the red square. They are not shaded.", {"k": "own", "marks": [["path", "M48 48 h132 v132 h-132 Z", "r"], ["t", 70, 70, "?", "n", 24], ["t", 158, 70, "?", "n", 24], ["t", 70, 158, "?", "n", 24], ["t", 158, 158, "?", "n", 24]]}],
+    ["The new square has 3 rows of 3. What is its area?", [{"k": "own", "marks": [["path", "M48 48 h132 v132 h-132 Z", "r"]], "h": 210}, {"k": "eq", "rows": ["3 × 3 = ?"]}]],
+    ["So shade the empty corners. Count all the squares. Write the area.", {"k": "own", "marks": [["path", "M48 48 h132 v132 h-132 Z", "r"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["path", "M48 48 h132 v132 h-132 Z", "r"]]},
+    {"k": "own", "marks": [["fill", 50, 50, 40, 40, "g"], ["fill", 50, 138, 40, 40, "g"], ["fill", 138, 50, 40, 40, "g"], ["fill", 138, 138, 40, 40, "g"], ["path", "M48 48 h132 v132 h-132 Z", "r"]]},
+    [{"k": "own", "h": 210, "marks": [["fill", 50, 50, 40, 40, "g"], ["fill", 50, 138, 40, 40, "g"], ["fill", 138, 50, 40, 40, "g"], ["fill", 138, 138, 40, 40, "g"], ["path", "M48 48 h132 v132 h-132 Z", "r"]]}, {"k": "gk", "p": [["eq", "3 × 3 = {b:9}", 34]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Wafa right about odd numbers and squares?",
+  "steps": [
+   "Test 9. Make pairs. 1 is left over, so 9 is odd.",
+   "Shade 2 rows of 3: 3 + 3 = 6.",
+   "Row 3 has 3 more: 6 + 3 = 9.",
+   "The red outline has 3 rows. Each row has 3 squares. It is a square.",
+   "So Wafa is not right. Circle No."
+  ],
+  "why": "One example is enough to show that Wafa is wrong.",
+  "say": [
+   "9 is an odd number.",
+   "3 rows of 3 is 9.",
+   "It is a square."
+  ],
+  "answer": "No. 9 is odd, and 9 squares make a 3 by 3 square.",
+  "pic": {
+   "fp": "1r9mt38",
+   "make": [
+    ["Take 9 tiles. Make pairs to see if 9 is odd.", {"k": "grp", "n": 4, "each": 2, "as": "cube", "left": 1}],
+    ["1 tile has no partner. 9 is an odd number.", "="],
+    ["Now use the 9 tiles. Make 3 equal rows. Start each row with 1 tile.", {"k": "gk", "p": [["grid", 5, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"]]}]]}],
+    ["Put the other 6 tiles in the 3 rows. What shape do you see?", {"k": "gk", "p": [["grid", 5, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"]]}], ["t", "6 more tiles"], ["row", ["sh", "square", {"c": "b", "z": 50}], ["sh", "square", {"c": "b", "z": 50}], ["sh", "square", {"c": "b", "z": 50}], ["sh", "square", {"c": "b", "z": 50}], ["sh", "square", {"c": "b", "z": 50}], ["sh", "square", {"c": "b", "z": 50}]]]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Can an odd number of squares make a square? Let us test it.", {"k": "own"}],
+    ["Try 9 squares. Make pairs. Is 9 odd or even?", {"k": "grp", "n": 4, "each": 2, "as": "dot", "left": 1}],
+    ["1 is left over. That means 9 is odd.", "="],
+    ["Shade the 9 squares in rows of 3. This is row 1.", {"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"]]}],
+    ["Shade row 2. 3 more squares are left for row 3.", {"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"]]}],
+    ["Look at the red outline. Count the rows. Count the squares in a row. Are they the same?", {"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"], ["path", "M4 4 h102 v102 h-102 Z", "r"]]}],
+    ["So ask: is Wafa right? Circle Yes or No. Then write why.", [{"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"], ["path", "M4 4 h102 v102 h-102 Z", "r"]], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    6
+   ],
+   "write": [
+    {"k": "grp", "n": 4, "each": 2, "as": "dot", "left": 1},
+    {"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"]]},
+    {"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"], ["fill", 4, 72, 34, 34, "b"], ["fill", 38, 72, 34, 34, "b"], ["fill", 72, 72, 34, 34, "b"]]},
+    {"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"], ["fill", 4, 72, 34, 34, "b"], ["fill", 38, 72, 34, 34, "b"], ["fill", 72, 72, 34, 34, "b"], ["path", "M4 4 h102 v102 h-102 Z", "r"]]},
+    [{"k": "own", "h": 170, "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"], ["fill", 4, 72, 34, 34, "b"], ["fill", 38, 72, 34, 34, "b"], ["fill", 72, 72, 34, 34, "b"], ["path", "M4 4 h102 v102 h-102 Z", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  },
+  "note": "1 and 25 are also odd numbers that make a square."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 different rectangles with an area of 12 square units.",
+  "steps": [
+   "Rows × squares in a row = area.",
+   "Rectangle 1 has 3 rows: 3 × ? = 12.",
+   "Rectangle 2 has 2 rows: 2 × ? = 12.",
+   "So 3 × 4 = 12 and 2 × 6 = 12. Draw 3 rows of 4 and 2 rows of 6."
+  ],
+  "why": "Different rectangles can have the same area.",
+  "say": [
+   "Choose the number of rows.",
+   "Make the rows equal.",
+   "Count 12 squares."
+  ],
+  "answer": "For example, 3 rows of 4 and 2 rows of 6. Each has an area of 12 square units.",
+  "pic": {
+   "fp": "fodrbs",
+   "make": [
+    ["Take 12 square tiles.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}], ["sh", "square", {"c": "b", "z": 40}]]]}],
+    ["Try 3 rows. Start each row with 1 tile.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"]]}], ["t", "9 more tiles"], ["row", ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}]]]}],
+    ["Share the other tiles between the 3 rows. Keep the rows equal.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [1, 0, "b"], [1, 1, "b"], [1, 2, "b"]]}], ["t", "6 more tiles"], ["row", ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}]]]}],
+    ["Now try 2 rows. Share the 12 tiles between 2 equal rows.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"]]}], ["t", "10 more tiles"], ["row", ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}], ["sh", "square", {"c": "b", "z": 44}]]]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Each small square is 1 square unit.", {"k": "own"}],
+    ["Rectangle 1: choose 3 rows. Shade the first square in each row.", {"k": "own", "marks": [["fill", 4, 4, 30, 30, "b"], ["fill", 4, 34, 30, 30, "b"], ["fill", 4, 64, 30, 30, "b"]]}],
+    ["The area is 12. How many squares go in each row?", [{"k": "own", "marks": [["fill", 4, 4, 30, 30, "b"], ["fill", 4, 34, 30, 30, "b"], ["fill", 4, 64, 30, 30, "b"]], "h": 170}, {"k": "eq", "rows": ["3 rows × ? = 12"]}]],
+    ["Rectangle 2: choose 2 rows. Shade the first square in each row.", {"k": "own", "marks": [["fill", 244, 4, 30, 30, "b"], ["fill", 244, 34, 30, 30, "b"]]}],
+    ["The area is 12 again. How many squares go in each row?", [{"k": "own", "marks": [["fill", 244, 4, 30, 30, "b"], ["fill", 244, 34, 30, 30, "b"]], "h": 170}, {"k": "eq", "rows": ["2 rows × ? = 12"]}]],
+    ["So finish both rectangles. Count 12 squares in each one.", {"k": "own", "marks": [["fill", 4, 4, 30, 30, "b"], ["fill", 4, 34, 30, 30, "b"], ["fill", 4, 64, 30, 30, "b"], ["fill", 244, 4, 30, 30, "b"], ["fill", 244, 34, 30, 30, "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 4, 4, 30, 30, "b"], ["fill", 4, 34, 30, 30, "b"], ["fill", 4, 64, 30, 30, "b"]]},
+    [{"k": "own", "marks": [["fill", 4, 4, 30, 30, "b"], ["fill", 4, 34, 30, 30, "b"], ["fill", 4, 64, 30, 30, "b"]], "h": 170}, {"k": "eq", "rows": ["3 rows × ? = 12"]}],
+    [{"k": "own", "marks": [["fill", 244, 4, 30, 30, "b"], ["fill", 244, 34, 30, 30, "b"]], "h": 170}, {"k": "eq", "rows": ["2 rows × ? = 12"]}],
+    [{"k": "own", "h": 170, "marks": [["fill", 4, 4, 30, 30, "b"], ["fill", 34, 4, 30, 30, "b"], ["fill", 64, 4, 30, 30, "b"], ["fill", 94, 4, 30, 30, "b"], ["fill", 4, 34, 30, 30, "b"], ["fill", 34, 34, 30, 30, "b"], ["fill", 64, 34, 30, 30, "b"], ["fill", 94, 34, 30, 30, "b"], ["fill", 4, 64, 30, 30, "b"], ["fill", 34, 64, 30, 30, "b"], ["fill", 64, 64, 30, 30, "b"], ["fill", 94, 64, 30, 30, "b"], ["fill", 244, 4, 30, 30, "g"], ["fill", 274, 4, 30, 30, "g"], ["fill", 304, 4, 30, 30, "g"], ["fill", 334, 4, 30, 30, "g"], ["fill", 364, 4, 30, 30, "g"], ["fill", 394, 4, 30, 30, "g"], ["fill", 244, 34, 30, 30, "g"], ["fill", 274, 34, 30, 30, "g"], ["fill", 304, 34, 30, 30, "g"], ["fill", 334, 34, 30, 30, "g"], ["fill", 364, 34, 30, 30, "g"], ["fill", 394, 34, 30, 30, "g"]]}, {"k": "gk", "p": [["eq", "3 × {b:4} = 12", 34], ["eq", "2 × {b:6} = 12", 34]]}]
+   ]
+  },
+  "note": "Other right answers: 1 row of 12, and 4 rows of 3."
+ }
+}

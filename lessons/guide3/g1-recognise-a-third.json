@@ -20,6 +20,6 @@
   {"n": 18, "say": "Count the parts first.", "ask": "How many equal parts are there?", "look_for": {"right": "A. one half", "mistake": "Circles one third: does not count the parts first."}},
   {"n": 19, "say": "Count the parts, then name them.", "ask": "How many equal parts are there?", "look_for": {"right": "fourths (4 equal parts)", "mistake": "Circles thirds: skips 1 part when counting the 4 parts."}},
   {"n": 20, "say": "2 lines make 3 parts.", "ask": "How many lines do you draw?", "look_for": {"right": "2 lines down: 3 equal parts, 1 colored.", "mistake": "Draws 3 lines and makes 4 parts."}},
-  {"n": 21, "say": "Look at the size of the parts.", "ask": "Which part is bigger, 1 half or 1 third?", "look_for": {"right": "No. 1 half is bigger. 1 of 2 parts is bigger than 1 of 3.", "mistake": "Agrees with Tiny because 3 is bigger than 2."}},
+  {"n": 21, "say": "Look at the size of the parts.", "ask": "Which part is bigger, 1 half or 1 third?", "look_for": {"right": "No. 1 half is bigger. 1 of 2 parts is bigger than 1 of 3.", "mistake": "Agrees with Amna because 3 is bigger than 2."}},
   {"n": 22, "say": "Look at the size of each part.", "ask": "Are the 3 parts the same size?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Says Yes because there are 3 parts."}}
  ]}

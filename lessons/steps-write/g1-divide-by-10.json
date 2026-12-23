@@ -1,0 +1,397 @@
+{
+ "warm-3": {
+  "goal": "We find: the next 2 numbers in 5s: 5, 10, 15, ?, ?",
+  "steps": [
+   "Read 5, 10, 15.",
+   "Each jump is +5.",
+   "Jump +5 from 15: 20.",
+   "Jump +5 from 20: 25.",
+   "So 5, 10, 15, 20, 25."
+  ],
+  "why": "Each jump adds 5: 15, 20, 25.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The next numbers are 20 and 25."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "pre-2": {
+  "goal": "We find: 60 = ? tens.",
+  "steps": [
+   "Count in 10s to 60: 10, 20, 30, 40, 50, 60.",
+   "Count the 10s you said.",
+   "So 60 = 6 tens."
+  ],
+  "why": "Each 10 is 1 ten. 10, 20, 30, 40, 50, 60 is 6 tens.",
+  "say": [
+   "Count in 10s.",
+   "Count the 10s to 60.",
+   "60 is 6 tens."
+  ],
+  "answer": "60 = 6 tens."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 38 or 83.",
+  "steps": [
+   "Compare the tens: 3 and 8.",
+   "3 is less than 8.",
+   "So 38 is smaller. Circle 38."
+  ],
+  "why": "The first different column decides: 8 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "38 is smaller."
+  ],
+  "answer": "38 is the smaller number."
+ },
+ "exit-0": {
+  "goal": "We find: 50 ÷ 10 = ? We use the tens.",
+  "steps": [
+   "Each rod is 1 ten.",
+   "Count up in 10s to 50: 10, 20, 30, 40, 50.",
+   "Count the rods: 5.",
+   "So 50 ÷ 10 = 5."
+  ],
+  "why": "5 tens make 50.",
+  "say": [
+   "A rod is 1 ten.",
+   "There are 5 tens.",
+   "50 ÷ 10 = 5."
+  ],
+  "answer": "50 ÷ 10 = 5.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many pages Joud fills with 100 stickers.",
+  "steps": [
+   "Joud has 100 stickers. 10 fit on a page.",
+   "10 on each page: make groups of 10.",
+   "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "Count the groups. Each group is 1 page.",
+   "So 100 ÷ 10 = 10. Joud fills 10 pages."
+  ],
+  "why": "10 × 10 = 100.",
+  "say": [
+   "100 is 10 tens.",
+   "100 ÷ 10 = 10.",
+   "There are 10 pages."
+  ],
+  "answer": "100 ÷ 10 = 10 pages.",
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "story", "nums": ["100 stickers", "10 on a page"], "q": "How many pages?"}, {"k": "gk", "p": [["grp", 1, 10, {"k": "box", "lab": "1 page"}]]}, {"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["10", "20", "30", "40", "50", "60", "70", "80", "90", "100"]}]]}, [{"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["page", "page", "page", "page", "page", "page", "page", "page", "page", "page"]}]]}, {"k": "gk", "p": [["eq", "100 ÷ 10 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}]]}, {"k": "gk", "p": [["eq", "100 ÷ 10 = {b:10} pages", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many jars for 40 candies, 10 in each jar.",
+  "steps": [
+   "There are 40 candies. 10 go in each jar.",
+   "Make groups of 10: 10, 20, 30, 40.",
+   "Count the groups: 4.",
+   "So 40 ÷ 10 = 4. There are 4 jars."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "10 in each jar.",
+   "4 groups of 10.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4 jars."
+ },
+ "ido-1": {
+  "goal": "We find: how many cookies on each plate. 30 cookies, 10 plates.",
+  "steps": [
+   "There are 30 cookies and 10 plates.",
+   "Deal 1 to each plate: 10 cookies used.",
+   "Deal again: 20 used. Again: 30 used.",
+   "Count 1 plate: 3 cookies.",
+   "So 30 ÷ 10 = 3. There are 3 on each plate."
+  ],
+  "why": "3 × 10 = 30.",
+  "say": [
+   "30 shared by 10.",
+   "3 on each plate.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "3 on each plate. 30 ÷ 10 = 3."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 10 = ? We circle it.",
+  "steps": [
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 4 × 10 = 40. Circle 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "wedo-0": {
+  "goal": "We find: how many tens in 80?",
+  "steps": [
+   "Each rod is 1 ten.",
+   "Count up in 10s to 80: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "Count the rods: 8.",
+   "So there are 8 tens in 80. 80 ÷ 10 = 8."
+  ],
+  "why": "8 × 10 = 80.",
+  "say": [
+   "A rod is 1 ten.",
+   "There are 8 tens.",
+   "80 ÷ 10 = 8."
+  ],
+  "answer": "8 tens. 80 ÷ 10 = 8."
+ },
+ "wedo-1": {
+  "goal": "We find: how many jumps of 10 from 0 to 90?",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 10s to 90: 10, 20, 30, 40, 50, 60, 70, 80, 90.",
+   "Count the jumps: 9.",
+   "So 90 ÷ 10 = 9."
+  ],
+  "why": "9 jumps of 10 make 90.",
+  "say": [
+   "Each jump is 10.",
+   "9 jumps of 10.",
+   "90 ÷ 10 = 9."
+  ],
+  "answer": "9 jumps. 90 ÷ 10 = 9."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 × 10 and 20 ÷ 10 from the array.",
+  "steps": [
+   "The array has 2 rows of 10.",
+   "Count in 10s, 2 times: 10, 20. 2 × 10 = 20.",
+   "20 in rows of 10 makes 2 rows.",
+   "So 2 × 10 = 20 and 20 ÷ 10 = 2."
+  ],
+  "why": "Divide undoes multiply: 2 rows of 10 is 20.",
+  "say": [
+   "2 × 10 = 20.",
+   "So 20 ÷ 10 = 2."
+  ],
+  "answer": "2 × 10 = 20 and 20 ÷ 10 = 2."
+ },
+ "wedo-3": {
+  "goal": "We find: how many bags for 70 balls, 10 in a bag.",
+  "steps": [
+   "Rashid has 70 balls. 10 fit in a bag.",
+   "10 in each bag: make groups of 10.",
+   "Count up in 10s to 70: 10, 20, 30, 40, 50, 60, 70.",
+   "Count the groups: 7.",
+   "So 70 ÷ 10 = 7. Rashid needs 7 bags."
+  ],
+  "why": "7 × 10 = 70.",
+  "say": [
+   "10 in each bag.",
+   "70 ÷ 10 = 7.",
+   "There are 7 bags."
+  ],
+  "answer": "70 ÷ 10 = 7 bags."
+ },
+ "youdo-0": {
+  "goal": "We find: how many packs for 60 crayons, 10 in a pack.",
+  "steps": [
+   "There are 60 crayons. 10 fit in a pack.",
+   "Make groups of 10: 10, 20, 30, 40, 50, 60.",
+   "Count the groups: 6.",
+   "So 60 ÷ 10 = 6. There are 6 packs."
+  ],
+  "why": "6 × 10 = 60.",
+  "say": [
+   "60 is 6 tens.",
+   "60 ÷ 10 = 6.",
+   "There are 6 packs."
+  ],
+  "answer": "60 ÷ 10 = 6 packs."
+ },
+ "youdo-1": {
+  "goal": "We find: how many counters in each box. 40 counters, 10 boxes.",
+  "steps": [
+   "There are 40 counters and 10 boxes.",
+   "Draw 1 in each box: 10 used.",
+   "Go around again: 20, 30, 40 used.",
+   "Count 1 box: 4 counters.",
+   "So 40 ÷ 10 = 4. There are 4 in each box."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "One in each box.",
+   "4 in each box.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "4 in each box. 40 ÷ 10 = 4."
+ },
+ "youdo-2": {
+  "goal": "We find: 50 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 50: 10, 20, 30, 40, 50.",
+   "Count the jumps: 5.",
+   "So 50 ÷ 10 = 5."
+  ],
+  "why": "5 × 10 = 50.",
+  "say": [
+   "How many 10s in 50?",
+   "10, 20, 30, 40, 50.",
+   "50 ÷ 10 = 5."
+  ],
+  "answer": "50 ÷ 10 = 5."
+ },
+ "youdo-4": {
+  "goal": "We find: 100 ÷ 10 = ? We circle the answer.",
+  "steps": [
+   "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "Count the jumps: 10.",
+   "100 is 10 tens. It is not 1, 90 or 100.",
+   "So 100 ÷ 10 = 10. Circle 10."
+  ],
+  "why": "10 × 10 = 100.",
+  "say": [
+   "100 is 10 tens.",
+   "100 ÷ 10 = 10."
+  ],
+  "answer": "100 ÷ 10 = 10."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 100 ÷ 10 = 20 ÷ 2 true or false?",
+  "steps": [
+   "Work out the left side: 100 ÷ 10 = 10.",
+   "Work out the right side: 20 ÷ 2 = 10.",
+   "Both sides are 10. They are the same.",
+   "So it is true. 100 ÷ 10 = 10 and 20 ÷ 2 = 10."
+  ],
+  "why": "= means the same value. Both sides make 10.",
+  "say": [
+   "100 ÷ 10 is 10.",
+   "20 ÷ 2 is 10.",
+   "It is true."
+  ],
+  "answer": "True. 100 ÷ 10 = 10 and 20 ÷ 2 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: 70 + ? = 100",
+  "steps": [
+   "70 is 7 tens. 100 is 10 tens.",
+   "7 + 3 = 10. We need 3 tens.",
+   "So 70 + 30 = 100."
+  ],
+  "why": "70 and 30 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 30.",
+   "70 + 30 = 100."
+  ],
+  "answer": "70 + 30 = 100."
+ },
+ "youdo-3": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "? ÷ 10 = 2: count in 10s, 2 times: 10, 20.",
+   "? ÷ 10 = 6: count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "So 20 ÷ 10 = 2 and 60 ÷ 10 = 6."
+  ],
+  "why": "6 × 10 = 60. Multiplying undoes dividing.",
+  "say": [
+   "20 ÷ 10 = 2.",
+   "60 ÷ 10 = 6."
+  ],
+  "answer": "20 ÷ 10 = 2, 60 ÷ 10 = 6."
+ },
+ "youdo-6": {
+  "goal": "We find: all that equal 3.",
+  "steps": [
+   "30 ÷ 10 = 3. Yes.",
+   "40 ÷ 10 = 4. No.",
+   "1 + 2 = 3. Yes.",
+   "10 ÷ 10 = 1. No.",
+   "So circle 30 ÷ 10 and 1 + 2."
+  ],
+  "why": "There are 3 tens in 30, and 1 + 2 makes 3.",
+  "say": [
+   "30 has 3 tens.",
+   "1 + 2 is 3.",
+   "I circle 2 answers."
+  ],
+  "answer": "30 ÷ 10 and 1 + 2 equal 3."
+ },
+ "pre-1": {
+  "goal": "We find: the missing number when we count in 10s.",
+  "steps": [
+   "Read 0, 10, 20.",
+   "Each number is 10 more.",
+   "Add 10 to 20. Check that 10 more is 40.",
+   "So the missing number is 30."
+  ],
+  "why": "Counting in 10s adds 10 each time.",
+  "say": [
+   "0, 10, 20, 30, 40.",
+   "Each number is 10 more."
+  ],
+  "answer": "The missing number is 30.",
+  "pic": {
+   "fp": "1ll0la8",
+   "see": [
+    ["Point to each number. Read: 0, 10, 20.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M31.0 0Q50.0 -26 69.0 0", "r"], ["t", 50.0, -25, "+10", "r", 17], ["path", "M79.0 0Q98.0 -26 117.0 0", "r"], ["t", 98.0, -25, "+10", "r", 17]], "crop": [0, -42, 244, 88]}],
+    ["So jump 10 more. Write the missing number.", {"k": "own", "marks": [["path", "M31.0 0Q50.0 -26 69.0 0", "r"], ["t", 50.0, -25, "+10", "r", 17], ["path", "M79.0 0Q98.0 -26 117.0 0", "r"], ["t", 98.0, -25, "+10", "r", 17], ["path", "M127.0 0Q146.0 -26 165.0 0", "r"], ["t", 146.0, -25, "+10", "r", 17], ["t", 170.0, 22, "?", "o", 24]], "crop": [0, -42, 244, 88]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many 10 dh coins Saad has.",
+  "steps": [
+   "Saad has 80 dh. One coin is 50 dh.",
+   "Take the 50 dh coin away: 80 − 50 = 30.",
+   "30 dh is all 10 dh coins. Count the 10s in 30.",
+   "So 30 ÷ 10 = 3. Saad has 3 coins of 10 dh."
+  ],
+  "why": "First take away the 50 dh coin. Then make groups of 10.",
+  "say": [
+   "80 take away 50 is 30.",
+   "30 is 3 tens.",
+   "Saad has 3 coins of 10 dh."
+  ],
+  "answer": "Saad has 3 coins of 10 dh.",
+  "pic": {
+   "fp": "12bq4ez",
+   "make": [
+    ["Put down the 50 dh coin. Say 50.", {"k": "own", "h": 200}],
+    ["Add 10 dh coins. Count on: 60, 70, ...", [{"k": "own", "h": 130}, {"k": "gk", "p": [["mon", ["c10"], {"q": 1}]]}]],
+    ["Keep going. Stop at 80. How many 10 dh coins do you add?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["mon", ["c10"], {"q": 1}], ["eq", "50 dh + [?] = 80 dh", 30]]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 50 dh coin.", {"k": "own", "h": 220}],
+    ["All the money is 80 dh. The 50 dh coin is 1 part.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh"], [30, "?", "w"]]}]}]],
+    ["Take away 50 dh. How much is left?", [{"k": "own", "marks": [["x", 6, 5, 60, 60]], "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [30, "? dh", "g"]]}]}]],
+    ["30 dh is left. It is all 10 dh coins.", [{"k": "own", "marks": [["x", 6, 5, 60, 60]], "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [30, "30 dh", "g"]]}]}]],
+    ["Cut 30 dh into 10s. Each part is one 10 dh coin.", [{"k": "gk", "p": [["mon", ["c10"], {"q": 1}]]}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [10, "10", "g"], [20, "?", "w"]]}]}]],
+    ["So keep cutting 10s from 30. Write how many 10 dh coins.", [{"k": "gk", "p": [["mon", ["c10"], {"q": 1}], ["eq", "30 ÷ 10 = [?]", 34]]}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [10, "10", "g"], [20, "?", "w"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh"], [30, "?", "w"]]}]}],
+    [{"k": "own", "marks": [["x", 6, 5, 60, 60]], "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [30, "30 dh", "g"]]}]}],
+    [{"k": "gk", "p": [["mon", ["c10"], {"q": 1}]]}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [10, "10", "g"], [20, "?", "w"]]}]}],
+    [{"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {}], ["eq", "30 ÷ 10 = {b:3}", 34]]}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}]
+   ]
+  }
+ }
+}

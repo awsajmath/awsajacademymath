@@ -1,0 +1,473 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 5 = ?",
+  "steps": [
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: 8 × 10 = ?",
+  "steps": [
+   "Count in 10s, 8 times: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "That is 8 jumps.",
+   "So 8 × 10 = 80."
+  ],
+  "why": "8 jumps of 10 land on 80. 8 groups of 10 is 8 tens.",
+  "say": [
+   "Count in 10s, 8 times.",
+   "That is 8 jumps.",
+   "8 × 10 = 80."
+  ],
+  "answer": "8 × 10 = 80."
+ },
+ "warm-2": {
+  "goal": "We find: QR 1 + 50 dh + 25 dh = ?",
+  "steps": [
+   "The riyals: one note of QR 1.",
+   "Add the dirhams: 50 dh + 25 dh = 75 dh. That is less than 100 dh.",
+   "So the total is QR 1 and 75 dh."
+  ],
+  "why": "We add the riyals, then the dirhams. 75 dh is less than QR 1.",
+  "say": [
+   "The note is QR 1.",
+   "The coins make 75 dh.",
+   "QR 1 and 75 dh."
+  ],
+  "answer": "QR 1 and 75 dh"
+ },
+ "warm-3": {
+  "goal": "We find: the next number after 6, 12, 18.",
+  "steps": [
+   "Each number is 6 more than the one before.",
+   "The last number we know is 18. Add 6.",
+   "So 18 + 6 = 24. The next number is 24."
+  ],
+  "why": "We count in 6s. Each number is 6 more.",
+  "say": [
+   "Each number is 6 more.",
+   "18 + 6 = 24.",
+   "The next number is 24."
+  ],
+  "answer": "The next number is 24.",
+  "pic": {
+   "fp": "180biv8",
+   "see": [
+    ["Read the numbers: 6, 12, 18. Each number is 6 more.", {"k": "own", "marks": [["ring", 235, 7, 70, 60]]}],
+    ["Draw jumps of 6 on a number line. Start at 0.", [{"k": "own", "h": 100, "marks": [["ring", 235, 7, 70, 60]]}, {"k": "line", "lo": 0, "hi": 24, "step": 6, "ask": [24], "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"]]}]],
+    ["So add 6 to 18. First add 2, then add 4. Write the number in the empty box.", [{"k": "own", "h": 100, "marks": [["ring", 159, 7, 70, 60]]}, {"k": "open", "stops": ["18", "20", "?"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 4"]], "at": [0, 2, 6]}]]
+   ]
+  },
+  "fill": ["24"]
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 10 = ?",
+  "steps": [
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 4 × 10 = 40."
+  ],
+  "why": "4 jumps of 10 land on 40. 4 tens is 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "pre-1": {
+  "goal": "We find: 3 × 9 = ?",
+  "steps": [
+   "Count in 9s, 3 times: 9, 18, 27.",
+   "That is 3 jumps.",
+   "So 3 × 9 = 27."
+  ],
+  "why": "3 jumps of 9 land on 27.",
+  "say": [
+   "Count in 9s, 3 times.",
+   "9, 18, 27.",
+   "3 × 9 = 27."
+  ],
+  "answer": "3 × 9 = 27."
+ },
+ "pre-2": {
+  "goal": "We find: 27 ÷ 9 = ?",
+  "steps": [
+   "Count up in 9s to 27: 9, 18, 27.",
+   "That is 3 jumps.",
+   "So 27 ÷ 9 = 3."
+  ],
+  "why": "3 × 9 = 27, so 27 ÷ 9 = 3.",
+  "say": [
+   "Count up in 9s to 27.",
+   "That is 3 jumps.",
+   "27 ÷ 9 = 3."
+  ],
+  "answer": "27 ÷ 9 = 3."
+ },
+ "ido-0": {
+  "goal": "We find: the next 3 multiples of 9.",
+  "steps": [
+   "Read the shaded numbers: 9, 18, 27.",
+   "Each jump is + 9: tens up 1, ones down 1.",
+   "27 + 9 = 36.",
+   "36 + 9 = 45.",
+   "45 + 9 = 54.",
+   "So the next 3 are 36, 45 and 54."
+  ],
+  "why": "Each one is 9 more: 27, 36, 45, 54.",
+  "say": [
+   "Each jump is 9.",
+   "27 + 9 = 36.",
+   "36 + 9 = 45.",
+   "45 + 9 = 54."
+  ],
+  "answer": "The next 3 are 36, 45 and 54.",
+  "pic": {
+   "fp": "a77nou",
+   "make": [
+    ["Put a counter on 9 on a hundred square.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"9": "r"}, "a": []}]]}],
+    ["Count on 9 squares. Put a counter on 18.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"9": "r", "18": "r"}, "a": [[9, 18]]}]]}],
+    ["Count on 9 more. Put a counter on 27.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"9": "r", "18": "r", "27": "r"}, "a": [[18, 27]]}]]}],
+    ["Now find the next square. Move down 1 row to 37. Then go back 1 square.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"27": "r", "36": "?"}, "a": [[27, 37], [37, 36]]}]]}]
+   ],
+   "see": [
+    ["Look at 9, 18 and 27. Each one is 1 row down and 1 square back.", {"k": "own", "marks": [["ring", 326, 6, 34, 34], ["ring", 286, 46, 34, 34], ["ring", 246, 86, 34, 34], ["arrow", 329, 37, 317, 49, "r"], ["arrow", 289, 77, 277, 89, "r"]], "crop": [0, 0, 406, 124.5]}],
+    ["Look at the digits. The tens go up 1. The ones go down 1.", [{"k": "own", "h": 130, "marks": [["ring", 326, 6, 34, 34], ["ring", 286, 46, 34, 34], ["ring", 246, 86, 34, 34]], "crop": [0, 0, 406, 124.5]}, {"k": "pv", "cols": "T O", "rows": ["09", "18", "27"]}]],
+    ["Add 9 to 27: add 10, then take away 1.", [{"k": "own", "h": 130, "marks": [["ring", 246, 86, 34, 34]], "crop": [0, 0, 406, 124.5]}, {"k": "open", "stops": ["27", "?", "37"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 9, 10]}]],
+    ["Jump on from 27 three times. Each jump is 9.", [{"k": "own", "h": 130, "marks": [["ring", 246, 86, 34, 34]], "crop": [0, 0, 406, 124.5]}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [36, 45, 54], "jumps": [[27, 36, "+ 9"], [36, 45, "+ 9"], [45, 54, "+ 9"]]}]],
+    ["So write the next 3 numbers in the 9s count.", {"k": "cards", "items": ["9", "18", "27", "?", "?", "?"], "w": 6}]
+   ]
+  },
+  "fill": ["36", "45", "54"]
+ },
+ "ido-1": {
+  "goal": "We find: 4 × 9 = ? (use 4 × 10)",
+  "steps": [
+   "4 × 10 = 40.",
+   "4 × 9 is 1 group of 4 less.",
+   "40 − 4 = 36.",
+   "So 4 × 10 = 40 and 4 × 9 = 36."
+  ],
+  "why": "4 groups of 9 is 4 groups of 10, take away 4.",
+  "say": [
+   "4 × 10 = 40.",
+   "Take away 1 group of 4.",
+   "40 − 4 = 36.",
+   "4 × 9 = 36."
+  ],
+  "answer": "4 × 10 = 40 and 4 × 9 = 36."
+ },
+ "ido-2": {
+  "goal": "We find: the fact family for 2, 9 and 18.",
+  "steps": [
+   "The array has 2 rows of 9.",
+   "Count in 9s, 2 times: 9, 18.",
+   "9 × 2 is the same: 18.",
+   "Divide undoes multiply: 18 ÷ 9 = 2, 18 ÷ 2 = 9.",
+   "So 2 × 9 = 18, 9 × 2 = 18, 18 ÷ 9 = 2, 18 ÷ 2 = 9."
+  ],
+  "why": "2 × 9 = 18, so 18 ÷ 9 = 2 and 18 ÷ 2 = 9.",
+  "say": [
+   "2 rows of 9 is 18.",
+   "9 × 2 = 18.",
+   "18 ÷ 9 = 2.",
+   "18 ÷ 2 = 9."
+  ],
+  "answer": "2 × 9 = 18, 9 × 2 = 18, 18 ÷ 9 = 2, 18 ÷ 2 = 9."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing multiples of 9.",
+  "steps": [
+   "Each jump is + 9.",
+   "27 + 9 = 36. Check: 36 + 9 = 45.",
+   "45 + 9 = 54. Check: 54 + 9 = 63.",
+   "So the missing numbers are 36 and 54."
+  ],
+  "why": "Each number is 9 more: 9, 18, 27, 36, 45, 54, 63.",
+  "say": [
+   "Each jump is 9.",
+   "27 + 9 = 36.",
+   "45 + 9 = 54."
+  ],
+  "answer": "The missing numbers are 36 and 54.",
+  "pic": {
+   "fp": "aqxvme",
+   "make": [
+    ["Put 9 counters in each cup. Make 3 cups. That is 27.", {"k": "grp", "n": 3, "each": 9, "names": ["9", "18", "27"]}],
+    ["Get 1 more cup of 9. How many will there be?", {"k": "gk", "p": [["row", ["grp", 3, 9, {"lab": ["9", "18", "27"]}], ["grp", 1, 9, {"t": "9", "c": ["b"], "lab": ["?"]}]], ["eq", "27 + 9 = [?]"]]}],
+    ["Put more cups in the line to get to 63. Say each total.", {"k": "grp", "n": 7, "as": "txt", "each": 1, "t": "9", "names": ["9", "18", "27", "?", "45", "?", "63"]}]
+   ],
+   "see": [
+    ["Look at the track. We count in 9s. 2 boxes are empty.", {"k": "own", "marks": [["ring", 247, 7, 74, 60], ["ring", 407, 7, 74, 60]]}],
+    ["Draw a number line. Jump 9 from 27. Then jump 9 from 45.", [{"k": "own", "h": 120, "marks": [["ring", 247, 7, 74, 60], ["ring", 407, 7, 74, 60]]}, {"k": "line", "lo": 0, "hi": 63, "step": 9, "ask": [36, 54], "jumps": [[27, 36, "+ 9"], [45, 54, "+ 9"]]}]],
+    ["To add 9 to 27, add 10. Then take away 1.", [{"k": "own", "h": 120, "marks": [["ring", 247, 7, 74, 60]]}, {"k": "open", "stops": ["27", "?", "37"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 9, 10]}]],
+    ["Do the same from 45: add 10, then take away 1.", [{"k": "own", "h": 120, "marks": [["ring", 407, 7, 74, 60]]}, {"k": "open", "stops": ["45", "?", "55"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 9, 10]}]],
+    ["So write the 2 missing numbers in the track.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 120}, {"k": "line", "lo": 0, "hi": 63, "step": 9, "ask": [36, 54], "jumps": [[0, 9, "+ 9"]]}],
+    [{"k": "own", "marks": [["t", 284.0, 37.0, "36", "b", 36], ["ring", 247, 7, 74, 60]], "h": 120}, {"k": "line", "lo": 0, "hi": 63, "step": 9, "ask": [54], "jumps": [[27, 36, "+ 9"]]}],
+    [{"k": "own", "marks": [["t", 284.0, 37.0, "36", "b", 36], ["t", 444.0, 37.0, "54", "b", 36], ["ring", 407, 7, 74, 60]], "h": 120}, {"k": "line", "lo": 0, "hi": 63, "step": 9, "jumps": [[45, 54, "+ 9"]]}],
+    [{"k": "own", "marks": [["t", 284.0, 37.0, "36", "b", 36], ["t", 444.0, 37.0, "54", "b", 36]], "h": 120}, {"k": "line", "lo": 0, "hi": 63, "step": 9, "jumps": [[0, 9, "+ 9"], [27, 36, "+ 9"], [45, 54, "+ 9"]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: 7 × 9 = ?, then 63 ÷ 9 = ?",
+  "steps": [
+   "7 × 10 = 70.",
+   "7 × 9 is 1 group of 7 less.",
+   "70 − 7 = 63.",
+   "63 ÷ 9: 7 × 9 = 63, so 7.",
+   "So 7 × 10 = 70, 7 × 9 = 70 − 7 = 63, 63 ÷ 9 = 7."
+  ],
+  "why": "7 × 9 = 63, so 63 shared into 9 groups is 7.",
+  "say": [
+   "7 × 10 = 70.",
+   "Take away 1 group of 7.",
+   "70 − 7 = 63.",
+   "63 ÷ 9 = 7."
+  ],
+  "answer": "7 × 10 = 70, 7 × 9 = 70 − 7 = 63, 63 ÷ 9 = 7."
+ },
+ "wedo-2": {
+  "goal": "We find: 4 × 9 = ? (triple 4 × 3 = 12)",
+  "steps": [
+   "4 × 3 = 12.",
+   "9 is 3 threes, so triple 12.",
+   "12 + 12 + 12 = 36.",
+   "So 4 × 9 = 36."
+  ],
+  "why": "9 is 3 × 3, so 4 × 9 is 3 groups of 12.",
+  "say": [
+   "4 × 3 = 12.",
+   "9 is 3 threes.",
+   "12 + 12 + 12 = 36.",
+   "4 × 9 = 36."
+  ],
+  "answer": "4 × 9 = 36."
+ },
+ "wedo-3": {
+  "goal": "We find: all the multiples of 9.",
+  "steps": [
+   "Count in 9s: 9, 18, 27, 36, 45.",
+   "Keep going: 54, 63, 72.",
+   "27, 36 and 72 are in the count. Circle them.",
+   "49 is between 45 and 54. Not a multiple.",
+   "So we circle a) 27, b) 36 and d) 72."
+  ],
+  "why": "27, 36 and 72 are in the 9s count. 49 is not.",
+  "say": [
+   "Count in 9s to 72.",
+   "27, 36 and 72 are there.",
+   "49 is not."
+  ],
+  "answer": "We circle a) 27, b) 36 and d) 72.",
+  "keep": [-1, {"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"]]}, {"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]]}, [{"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]], "pts": [[27, "27", "b"], [36, "36", "b"], [72, "72", "b"]]}, {"k": "cards", "items": ["27", "36", "49", "72"], "w": 4, "now": [0, 1, 3]}], [{"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]], "pts": [[49, "49", "b"]]}, {"k": "cards", "items": ["27", "36", "49", "72"], "w": 4, "now": [2]}], [{"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]], "pts": [[27, "27", "b"], [36, "36", "b"], [72, "72", "b"]]}, {"k": "cards", "items": ["27", "36", "49", "72"], "w": 4, "now": [0, 1, 3], "dim": [2]}]],
+  "seePics": [{"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]]}, [{"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]]}, {"k": "cards", "items": ["27", "36", "49", "72"], "w": 4}], {"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]], "pts": [[27, "27", "b"], [36, "36", "b"], [49, "49", "b"], [72, "72", "b"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 9, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"]]}], ["t", "9", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"], [0, 6, "b"], [0, 7, "b"], [0, 8, "b"]]}], ["t", "18", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"]]}], ["t", "27", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"], [0, 6, "b"], [0, 7, "b"], [0, 8, "b"]]}], ["t", "36", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"]]}], ["t", "45", "k", 26]], {"gap": 14}]]}, {"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"]]}, [{"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]]}, {"k": "cards", "items": ["27", "36", "49", "72"], "w": 4}]]
+ },
+ "youdo-0": {
+  "goal": "We find: 10 × 9 = ? and 5 × 9 = ?",
+  "steps": [
+   "10 groups of 9 is 9 tens: 90.",
+   "5 × 10 = 50.",
+   "5 × 9 is 1 group of 5 less: 50 − 5 = 45.",
+   "So 10 × 9 = 90 and 5 × 9 = 45."
+  ],
+  "why": "9 tens is 90. 5 nines is 5 tens take away 5.",
+  "say": [
+   "10 × 9 = 90.",
+   "5 × 10 = 50.",
+   "Take away 5: 45.",
+   "5 × 9 = 45."
+  ],
+  "answer": "10 × 9 = 90 and 5 × 9 = 45."
+ },
+ "youdo-1": {
+  "goal": "We find: 18 ÷ 9 = ? and 45 ÷ 9 = ?",
+  "steps": [
+   "Count up in 9s to 18: 9, 18. That is 2 jumps.",
+   "Count up in 9s to 45: 9, 18, 27, 36, 45.",
+   "That is 5 jumps.",
+   "So 18 ÷ 9 = 2 and 45 ÷ 9 = 5."
+  ],
+  "why": "2 × 9 = 18 and 5 × 9 = 45.",
+  "say": [
+   "Count up in 9s.",
+   "To 18 is 2 jumps.",
+   "To 45 is 5 jumps."
+  ],
+  "answer": "18 ÷ 9 = 2 and 45 ÷ 9 = 5."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing multiples of 9.",
+  "steps": [
+   "Each jump is 9.",
+   "Back from 18: 18 − 9 = 9.",
+   "27 + 9 = 36. Check: 36 + 9 = 45.",
+   "45 + 9 = 54.",
+   "So the missing numbers are 9, 36 and 54."
+  ],
+  "why": "Each number is 9 more: 9, 18, 27, 36, 45, 54.",
+  "say": [
+   "Each jump is 9.",
+   "18 − 9 = 9.",
+   "27 + 9 = 36.",
+   "45 + 9 = 54."
+  ],
+  "answer": "The missing numbers are 9, 36 and 54.",
+  "pic": {
+   "fp": "1urouxy",
+   "make": [
+    ["Make 2 cups of 9 counters. That is 18.", {"k": "grp", "n": 2, "each": 9, "names": ["?", "18"]}],
+    ["Take away 1 cup of 9. How many are left?", {"k": "gk", "p": [["grp", 2, 9, {"x": 1}], ["eq", "18 − 9 = [?]"]]}],
+    ["Now make a line of 6 cups. Say the total for each cup.", {"k": "grp", "n": 6, "as": "txt", "each": 1, "t": "9", "names": ["?", "18", "27", "?", "45", "?"]}]
+   ],
+   "see": [
+    ["Look at the track. We know 18, 27 and 45. 3 boxes are empty.", {"k": "own", "marks": [["ring", 7, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}],
+    ["The first box is before 18. Jump back 9 from 18.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [9, 36, 54], "jumps": [[18, 9, "− 9"]]}]],
+    ["The other boxes come after 27 and 45. Jump on 9 from each.", [{"k": "own", "h": 120, "marks": [["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [9, 36, 54], "jumps": [[27, 36, "+ 9"], [45, 54, "+ 9"]]}]],
+    ["To add 9 to 27, add 10. Then take away 1.", [{"k": "own", "h": 120, "marks": [["ring", 271, 7, 82, 60]]}, {"k": "open", "stops": ["27", "?", "37"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 9, 10]}]],
+    ["So write the 3 missing numbers in the track.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 120}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [9, 36, 54], "jumps": [[18, 27, "+ 9"]]}],
+    [{"k": "own", "marks": [["t", 48.0, 37.0, "9", "b", 36], ["ring", 7, 7, 82, 60]], "h": 120}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [36, 54], "jumps": [[18, 9, "− 9"]]}],
+    [{"k": "own", "marks": [["t", 48.0, 37.0, "9", "b", 36], ["t", 312.0, 37.0, "36", "b", 36], ["ring", 271, 7, 82, 60]], "h": 120}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [54], "jumps": [[27, 36, "+ 9"]]}],
+    [{"k": "own", "marks": [["t", 48.0, 37.0, "9", "b", 36], ["t", 312.0, 37.0, "36", "b", 36], ["t", 488.0, 37.0, "54", "b", 36], ["ring", 447, 7, 82, 60]], "h": 120}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "jumps": [[45, 54, "+ 9"]]}],
+    [{"k": "own", "marks": [["t", 48.0, 37.0, "9", "b", 36], ["t", 312.0, 37.0, "36", "b", 36], ["t", 488.0, 37.0, "54", "b", 36]], "h": 120}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "jumps": [[18, 27, "+ 9"], [18, 9, "− 9"], [27, 36, "+ 9"], [45, 54, "+ 9"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 6 × 9 = ? (use 6 × 10)",
+  "steps": [
+   "6 × 10 = 60.",
+   "6 × 9 is 1 group of 6 less.",
+   "60 − 6 = 54.",
+   "So 6 × 10 = 60 and 6 × 9 = 60 − 6 = 54."
+  ],
+  "why": "6 groups of 9 is 6 groups of 10, take away 6.",
+  "say": [
+   "6 × 10 = 60.",
+   "Take away 1 group of 6.",
+   "60 − 6 = 54."
+  ],
+  "answer": "6 × 10 = 60 and 6 × 9 = 60 − 6 = 54."
+ },
+ "youdo-4": {
+  "goal": "We find: ? × 9 = 81 and 72 ÷ ? = 8.",
+  "steps": [
+   "? × 9 = 81. Count in 9s: 9, 18, 27, 36, 45.",
+   "Keep going: 54, 63, 72, 81. That is 9 jumps.",
+   "72 ÷ ? = 8. Think: 8 × ? = 72.",
+   "8 × 9 = 72.",
+   "So 9 × 9 = 81 and 72 ÷ 9 = 8."
+  ],
+  "why": "9 jumps of 9 land on 81, and 8 × 9 = 72.",
+  "say": [
+   "Count in 9s to 81.",
+   "That is 9 jumps.",
+   "8 × 9 = 72.",
+   "72 ÷ 9 = 8."
+  ],
+  "answer": "9 × 9 = 81 and 72 ÷ 9 = 8."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "1 × 9: 1 group of 9 is 9. True.",
+   "9 × 6: count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "9 × 6 = 54, not 56. False.",
+   "63 ÷ 9: 7 × 9 = 63. True.",
+   "So 1 × 9 = 9 is true. 9 × 6 = 56 is false. 63 ÷ 9 = 7 is true."
+  ],
+  "why": "1 × 9 is 9. 9 × 6 is 54, not 56. 7 × 9 = 63.",
+  "say": [
+   "1 × 9 = 9. True.",
+   "9 × 6 = 54. False.",
+   "7 × 9 = 63. True."
+  ],
+  "answer": "1 × 9 = 9 is true, 9 × 6 = 56 is false, and 63 ÷ 9 = 7 is true."
+ },
+ "youdo-6": {
+  "goal": "We find: how many eggs are left?",
+  "steps": [
+   "We know: 6 boxes, 9 eggs in each. Ali uses 10.",
+   "Find all the eggs: 6 × 9.",
+   "6 × 10 = 60. 1 group of 6 less: 54 eggs.",
+   "Take away the eggs he uses: 54 − 10 = 44.",
+   "So there are 44 eggs left."
+  ],
+  "why": "6 boxes of 9 is 54 eggs, and 54 − 10 = 44.",
+  "say": [
+   "6 boxes of 9.",
+   "60 − 6 = 54.",
+   "54 − 10 = 44."
+  ],
+  "answer": "There are 44 eggs left."
+ },
+ "youdo-7": {
+  "goal": "We decide: why is Reem wrong about 9 × 5?",
+  "steps": [
+   "10 × 5 = 50.",
+   "9 × 5 is 1 group of 5 less.",
+   "50 − 5 = 45.",
+   "45 is not 50, so Reem is wrong.",
+   "So 10 × 5 = 50, and 9 × 5 = 50 − 5 = 45."
+  ],
+  "why": "9 × 5 is 1 group of 5 less than 10 × 5, so it is 45, not 50.",
+  "say": [
+   "10 × 5 = 50.",
+   "Take away 1 group of 5.",
+   "50 − 5 = 45.",
+   "Reem is wrong."
+  ],
+  "answer": "10 × 5 = 50, and 9 × 5 = 50 − 5 = 45."
+ },
+ "exit-0": {
+  "goal": "We find: 8 × 9 = ? and 36 ÷ 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "Count up in 9s to 36: 9, 18, 27, 36.",
+   "That is 4 jumps.",
+   "So 8 × 9 = 72 and 36 ÷ 9 = 4."
+  ],
+  "why": "8 jumps of 9 land on 72, and 4 × 9 = 36.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72.",
+   "Count up in 9s to 36.",
+   "36 ÷ 9 = 4."
+  ],
+  "answer": "8 × 9 = 72 and 36 ÷ 9 = 4.",
+  "keep": [{"k": "line", "lo": 0, "hi": 72, "step": 9, "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"]]}, {"k": "line", "lo": 0, "hi": 72, "step": 9, "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"]]}, {"k": "line", "lo": 0, "hi": 72, "step": 9, "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [0, 9, "1", "b"], [9, 18, "2", "b"], [18, 27, "3", "b"], [27, 36, "4", "b"]]}, [{"k": "line", "lo": 0, "hi": 72, "step": 9, "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"], [63, 72, "+9"], [0, 9, "1", "b"], [9, 18, "2", "b"], [18, 27, "3", "b"], [27, 36, "4", "b"], [36, 45, "5", "b"], [45, 54, "6", "b"], [54, 63, "7", "b"], [63, 72, "8", "b"]], "h": 180}, {"k": "eq", "rows": ["8 × 9 = 72", "36 ÷ 9 = 4"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 3 × 9 = ? (use 3 × 10 = 30)",
+  "steps": [
+   "3 × 10 = 30.",
+   "3 × 9 is 1 group of 3 less.",
+   "30 − 3 = 27.",
+   "So 3 × 9 = 30 − 3 = 27."
+  ],
+  "why": "3 groups of 9 is 3 groups of 10, take away 3.",
+  "say": [
+   "3 × 10 = 30.",
+   "Take away 1 group of 3.",
+   "30 − 3 = 27."
+  ],
+  "answer": "3 × 9 = 30 − 3 = 27.",
+  "keep": [[{"k": "arr", "r": 3, "c": 10, "h": 210}, {"k": "eq", "rows": ["3 × 10 = 30"]}], [{"k": "arr", "r": 3, "c": 10, "cuts": [9], "h": 210}, {"k": "eq", "rows": ["3 × 9 = ?"]}], {"k": "line", "lo": 0, "hi": 30, "step": 3, "jumps": [[0, 30, "3 × 10"], [30, 27, "−3", "b"]], "ring": [27]}, [{"k": "line", "lo": 0, "hi": 30, "step": 3, "jumps": [[0, 30, "3 × 10"], [30, 27, "−3", "b"]], "ring": [27], "h": 200}, {"k": "eq", "rows": ["30 − 3 = 27", "3 × 9 = 27"]}]]
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Look at the pentagon.",
+   "Put a dot on one side. It is the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "A pentagon is a shape with 5 straight sides.",
+  "say": [
+   "I count each side once.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ },
+ "warm-0": {
+  "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25, 30 dh.",
+   "So the total is 30 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 5 = 30 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 30.",
+   "It is 30 dirhams."
+  ],
+  "answer": "The total is 30 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: 5 × 6 = ?",
+  "steps": [
+   "Turn it: 5 × 6 = 6 × 5.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
+ "exit-0": {
+  "goal": "We find: the length of the ribbon to the nearest inch.",
+  "steps": [
+   "One end of the ribbon is lined up with 0.",
+   "The other end is between 6 and 7.",
+   "Find the halfway mark: 6 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 6. The ribbon is about 6 inches long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 6 and 7.",
+   "Look at the halfway mark.",
+   "It is about 6 inches."
+  ],
+  "answer": "The ribbon is about 6 inches long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 5, 74, 26, 28]], "crop": [-4, -32, 416, 140]}, {"k": "own", "marks": [["ring", 281, 74, 26, 28], ["ring", 327, 74, 26, 28]], "crop": [-4, -32, 416, 140]}, {"k": "own", "marks": [["ring", 281, 74, 26, 28], ["ring", 327, 74, 26, 28], ["line", 317.0, -12, 317.0, 72, "r"], ["t", 317.0, -20, "6 and a half", "r", 27]], "crop": [-4, -32, 416, 140]}, {"k": "own", "marks": [["ring", 281, 74, 26, 28], ["ring", 327, 74, 26, 28], ["line", 317.0, -12, 317.0, 72, "r"], ["t", 317.0, -20, "6 and a half", "r", 27], ["dot", 303.2, 43, "b"]], "crop": [-4, -32, 416, 140]}, [{"k": "own", "marks": [["ring", 281, 74, 26, 28], ["line", 317.0, -12, 317.0, 72, "r"], ["t", 317.0, -20, "6 and a half", "r", 27], ["dot", 303.2, 43, "b"]], "crop": [-4, -32, 416, 140]}, {"k": "gk", "p": [["t", "about 6 inches", "b", 32]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the length of the crayon to the nearest centimeter.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "The other end is between 8 and 9.",
+   "Find the halfway mark: 8 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 9. The crayon is about 9 cm long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 8 and 9.",
+   "Look at the halfway mark.",
+   "It is about 9 cm."
+  ],
+  "answer": "The crayon is about 9 cm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 5, 74, 26, 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28], ["dot", 299.6, 43, "b"]], "crop": [-4, -32, 400, 140]}, [{"k": "own", "marks": [["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28], ["dot", 299.6, 43, "b"]], "crop": [-4, -32, 400, 140]}, {"k": "gk", "p": [["t", "about 9 cm", "b", 32]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the length of the pencil to the nearest inch.",
+  "steps": [
+   "One end of the pencil is lined up with 0.",
+   "The other end is between 5 and 6.",
+   "Find the halfway mark: 5 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 5. The pencil is about 5 inches long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 5 and 6.",
+   "Look at the halfway mark.",
+   "It is about 5 inches."
+  ],
+  "answer": "The pencil is about 5 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the length of the crayon to the nearest centimeter.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "The other end is between 7 and 8.",
+   "Find the halfway mark: 7 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 8. The crayon is about 8 cm long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 7 and 8.",
+   "Look at the halfway mark.",
+   "It is about 8 cm."
+  ],
+  "answer": "The crayon is about 8 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how long the pencil is in inches.",
+  "steps": [
+   "The pencil starts at 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "So there are 4 jumps. The pencil is 4 inches long."
+  ],
+  "why": "Each jump is 1 inch. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "It is 4 inches long."
+  ],
+  "answer": "The pencil is 4 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 5, "unit": "in", "obj": [0, 4, "pencil"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 5, "unit": "in", "obj": [0, 4, "pencil"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "?"]]}], [{"k": "rule", "hi": 5, "unit": "in", "obj": [0, 4, "pencil"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"]]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: the length of the marker to the nearest inch.",
+  "steps": [
+   "One end of the marker is lined up with 0.",
+   "The other end is between 4 and 5.",
+   "Find the halfway mark: 4 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 5. The marker is about 5 inches long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 4 and 5.",
+   "Look at the halfway mark.",
+   "It is about 5 inches."
+  ],
+  "answer": "The marker is about 5 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the length of the ribbon to the nearest centimeter.",
+  "steps": [
+   "One end of the ribbon is lined up with 0.",
+   "The other end is between 9 and 10.",
+   "Find the halfway mark: 9 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 9. The ribbon is about 9 cm long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 9 and 10.",
+   "Look at the halfway mark.",
+   "It is about 9 cm."
+  ],
+  "answer": "The ribbon is about 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the length of the crayon to the nearest inch.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "The other end is between 3 and 4.",
+   "Find the halfway mark: 3 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 3. The crayon is about 3 inches long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 3 and 4.",
+   "Look at the halfway mark.",
+   "It is about 3 inches."
+  ],
+  "answer": "The crayon is about 3 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the length of the stick to the nearest centimeter.",
+  "steps": [
+   "One end of the stick is lined up with 0.",
+   "The other end is between 6 and 7.",
+   "Find the halfway mark: 6 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 6. The stick is about 6 cm long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 6 and 7.",
+   "Look at the halfway mark.",
+   "It is about 6 cm."
+  ],
+  "answer": "The stick is about 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the length of the straw to the nearest inch.",
+  "steps": [
+   "One end of the straw is lined up with 0.",
+   "The other end is between 4 and 5.",
+   "Find the halfway mark: 4 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 5. The straw is about 5 inches long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 4 and 5.",
+   "Look at the halfway mark.",
+   "It is about 5 inches."
+  ],
+  "answer": "The straw is about 5 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the length of the glue stick to the nearest centimeter.",
+  "steps": [
+   "One end of the glue stick is lined up with 0.",
+   "The other end is between 7 and 8.",
+   "Find the halfway mark: 7 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 7. The glue stick is about 7 cm long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 7 and 8.",
+   "Look at the halfway mark.",
+   "It is about 7 cm."
+  ],
+  "answer": "The glue stick is about 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the length of the pencil to the nearest inch.",
+  "steps": [
+   "The pencil does not start at 0. It starts at 2.",
+   "The other end is between 6 and 7.",
+   "Find the halfway mark: 6 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "Take the start, 2, away from the nearer number.",
+   "So the end is before halfway. It is nearer to 6. 6 − 2 = 4. The pencil is about 4 inches long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "Start at 2, not 0.",
+   "The end is nearer to 6.",
+   "Take 2 away.",
+   "It is about 4 inches."
+  ],
+  "answer": "The pencil is about 4 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}, {"k": "eq", "rows": ["before or past?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2, 6]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"]]}, {"k": "eq", "rows": ["6 − 2 = 4"]}]],
+  "seePics": [-1, -1, -1, [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}, {"k": "eq", "rows": ["before or past?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2, 6]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "?"]]}, {"k": "eq", "rows": ["about ? inches"]}]]
+ },
+ "warm-3": {
+  "goal": "We find: 52 − 28.",
+  "steps": [
+   "Write 52 over 28, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 52 − 28 = 24."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 4 − 2 = 2.",
+   "52 − 28 = 24."
+  ],
+  "answer": "52 − 28 = 24."
+ },
+ "pre-2": {
+  "goal": "We find: which is longer, 5 inches or 8 inches?",
+  "steps": [
+   "Both are in inches.",
+   "Compare 5 and 8. 8 is greater.",
+   "So 8 inches is longer."
+  ],
+  "why": "With the same unit, the greater number is longer.",
+  "say": [
+   "The unit is the same.",
+   "8 is greater than 5.",
+   "8 inches is longer."
+  ],
+  "answer": "8 inches is longer."
+ },
+ "pre-1": {
+  "goal": "We find: which number is closer to the arrow.",
+  "steps": [
+   "The arrow is between 3 and 4.",
+   "It is before halfway.",
+   "It is a short way from 3 and a long way from 4.",
+   "So write 3. It is closer."
+  ],
+  "why": "Before halfway, the smaller number is closer.",
+  "say": [
+   "Between 3 and 4.",
+   "Before halfway.",
+   "3 is closer."
+  ],
+  "answer": "3 is closer.",
+  "pic": {
+   "fp": "1igtz73",
+   "see": [
+    ["Look at the number line. The arrow is between 3 and 4.", {"k": "own", "marks": [["ring", 4, 54, 28, 24], ["ring", 84, 54, 28, 24]], "crop": [0, -6, 196, 86]}],
+    ["This line shows halfway. Is the arrow before or after halfway?", {"k": "own", "marks": [["line", 58, 20, 58, 52, "p"], ["t", 70, 10, "halfway", "p", 24]], "crop": [0, -6, 196, 86]}],
+    ["The arrow is before halfway. Look how far it is to 3 and to 4.", {"k": "own", "marks": [["line", 58, 20, 58, 52, "p"], ["t", 70, 10, "halfway", "p", 24], ["line", 18, 40, 34, 40, "r"], ["line", 34, 40, 98, 40, "b"]], "crop": [0, -6, 196, 86]}],
+    ["So look at the red and blue parts. Write the closer number.", {"k": "own", "marks": [["line", 58, 20, 58, 52, "p"], ["t", 70, 10, "halfway", "p", 24], ["line", 18, 40, 34, 40, "r"], ["line", 34, 40, 98, 40, "b"]], "crop": [0, -6, 196, 86]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the length of each object to the nearest inch.",
+  "steps": [
+   "A is between 3 and 4, before halfway. It is closer to 3.",
+   "B is between 5 and 6, after halfway. It is closer to 6.",
+   "C is between 2 and 3, before halfway. It is closer to 2.",
+   "So A is 3 in, B is 6 in and C is 2 in."
+  ],
+  "why": "The end is not on a mark, so we use the closer whole number.",
+  "say": [
+   "Each object starts at 0.",
+   "Look at the end.",
+   "Before halfway: the smaller number.",
+   "After halfway: the bigger number."
+  ],
+  "answer": "A is 3 in, B is 6 in and C is 2 in.",
+  "pic": {
+   "fp": "1osy77p",
+   "make": [
+    ["Take a pencil and an inch ruler. This is A. Put one end at 0.", {"k": "own", "marks": [["fill", 0, 38, 422, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 186.6, 38, 186.6, 126, "r"]]}],
+    ["Look at the other end of A. Which 2 marks is it between?", {"k": "own", "marks": [["fill", 0, 38, 422, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 186.6, 38, 186.6, 126, "r"], ["t", 210.6, 100, "?", "r", 22]]}],
+    ["It is between 3 and 4. Put a finger on each mark. Which finger is closer to the end?", {"k": "own", "marks": [["fill", 0, 38, 422, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 186.6, 38, 186.6, 126, "r"], ["arrow", 182, 84, 182, 122, "b"], ["arrow", 228, 84, 228, 122, "b"]]}],
+    ["Now do the same with B and C. Start at 0. Find the closer mark for each end.", {"k": "own", "marks": [["ring", 0, 45, 26, 28], ["ring", 0, 85, 26, 28]], "crop": [-8, 0, 430, 178]}]
+   ],
+   "see": [
+    ["Look at the 3 objects. All start at 0. A red line goes down from each end.", {"k": "own", "marks": [["dot", 44, 136, "g"]]}],
+    ["Follow the red line of A down. Which 2 numbers is it between?", {"k": "own", "marks": [["path", "M186.6,19 V126", "r"], ["dot", 186.6, 136, "r"]]}],
+    ["A is between 3 and 4. The purple line is halfway. Is A before or after it?", {"k": "own", "marks": [["ring", 170, 150, 24, 26], ["ring", 216, 150, 24, 26], ["line", 205.0, 122, 205.0, 150, "p"], ["dot", 186.6, 136, "r"]]}],
+    ["B is between 5 and 6. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 262, 150, 24, 26], ["ring", 308, 150, 24, 26], ["line", 297.0, 122, 297.0, 150, "p"], ["dot", 310.8, 136, "r"]]}],
+    ["C is between 2 and 3. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 124, 150, 24, 26], ["ring", 170, 150, 24, 26], ["line", 159.0, 122, 159.0, 150, "p"], ["dot", 145.2, 136, "r"]]}],
+    ["So write the closer number for A, B and C.", {"k": "own", "marks": [["line", 205.0, 122, 205.0, 150, "p"], ["dot", 186.6, 136, "r"], ["line", 297.0, 122, 297.0, 150, "p"], ["dot", 310.8, 136, "r"], ["line", 159.0, 122, 159.0, 150, "p"], ["dot", 145.2, 136, "r"]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the length of each object to the nearest centimeter.",
+  "steps": [
+   "A is between 4 and 5, before halfway. It is closer to 4.",
+   "B is between 6 and 7, after halfway. It is closer to 7.",
+   "C is between 8 and 9, before halfway. It is closer to 8.",
+   "So A is 4 cm, B is 7 cm and C is 8 cm."
+  ],
+  "why": "The end is not on a mark, so we use the closer whole number.",
+  "say": [
+   "Each object starts at 0.",
+   "Look at the end.",
+   "Before halfway: the smaller number.",
+   "After halfway: the bigger number."
+  ],
+  "answer": "A is 4 cm, B is 7 cm and C is 8 cm.",
+  "pic": {
+   "fp": "1bwvrhg",
+   "make": [
+    ["Take an eraser and a centimeter ruler. This is A. Put one end at 0.", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 175.2, 38, 175.2, 126, "r"]]}],
+    ["Look at the other end of A. Which 2 marks is it between?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 175.2, 38, 175.2, 126, "r"], ["t", 199.2, 100, "?", "r", 22]]}],
+    ["It is between 4 and 5. Put a finger on each mark. Which finger is closer to the end?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 175.2, 38, 175.2, 126, "r"], ["arrow", 172, 84, 172, 122, "b"], ["arrow", 204, 84, 204, 122, "b"]]}],
+    ["Now do the same with B and C. Start at 0. Find the closer mark for each end.", {"k": "own", "marks": [["ring", 0, 45, 26, 28], ["ring", 0, 85, 26, 28]], "crop": [-8, 0, 428, 178]}]
+   ],
+   "see": [
+    ["Look at the 3 objects. All start at 0. A red line goes down from each end.", {"k": "own", "marks": [["dot", 44, 136, "g"]]}],
+    ["Follow the red line of A down. Which 2 numbers is it between?", {"k": "own", "marks": [["path", "M175.2,19 V126", "r"], ["dot", 175.2, 136, "r"]]}],
+    ["A is between 4 and 5. The purple line is halfway. Is A before or after it?", {"k": "own", "marks": [["ring", 160, 150, 24, 26], ["ring", 192, 150, 24, 26], ["line", 188.0, 122, 188.0, 150, "p"], ["dot", 175.2, 136, "r"]]}],
+    ["B is between 6 and 7. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 224, 150, 24, 26], ["ring", 256, 150, 24, 26], ["line", 252.0, 122, 252.0, 150, "p"], ["dot", 264.8, 136, "r"]]}],
+    ["C is between 8 and 9. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 288, 150, 24, 26], ["ring", 320, 150, 24, 26], ["line", 316.0, 122, 316.0, 150, "p"], ["dot", 306.4, 136, "r"]]}],
+    ["So write the closer number for A, B and C.", {"k": "own", "marks": [["line", 188.0, 122, 188.0, 150, "p"], ["dot", 175.2, 136, "r"], ["line", 252.0, 122, 252.0, 150, "p"], ["dot", 264.8, 136, "r"], ["line", 316.0, 122, 316.0, 150, "p"], ["dot", 306.4, 136, "r"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the length of each object to the nearest inch.",
+  "steps": [
+   "A is between 2 and 3, after halfway. It is closer to 3.",
+   "B is between 5 and 6, before halfway. It is closer to 5.",
+   "C is between 4 and 5, before halfway. It is closer to 4.",
+   "So A is 3 in, B is 5 in and C is 4 in."
+  ],
+  "why": "The end is not on a mark, so we use the closer whole number.",
+  "say": [
+   "Each object starts at 0.",
+   "Look at the end.",
+   "Before halfway: the smaller number.",
+   "After halfway: the bigger number."
+  ],
+  "answer": "A is 3 in, B is 5 in and C is 4 in.",
+  "pic": {
+   "fp": "1osy77p",
+   "make": [
+    ["Take a crayon and an inch ruler. This is A. Put one end at 0.", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 172.8, 38, 172.8, 126, "r"]]}],
+    ["Look at the other end of A. Which 2 marks is it between?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 172.8, 38, 172.8, 126, "r"], ["t", 196.8, 100, "?", "r", 22]]}],
+    ["It is between 2 and 3. Put a finger on each mark. Which finger is closer to the end?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 172.8, 38, 172.8, 126, "r"], ["arrow", 136, 84, 136, 122, "b"], ["arrow", 182, 84, 182, 122, "b"]]}],
+    ["Now do the same with B and C. Start at 0. Find the closer mark for each end.", {"k": "own", "marks": [["ring", 0, 45, 26, 28], ["ring", 0, 85, 26, 28]], "crop": [-8, 0, 428, 178]}]
+   ],
+   "see": [
+    ["Look at the 3 objects. All start at 0. A red line goes down from each end.", {"k": "own", "marks": [["dot", 44, 136, "g"]]}],
+    ["Follow the red line of A down. Which 2 numbers is it between?", {"k": "own", "marks": [["path", "M172.8,19 V126", "r"], ["dot", 172.8, 136, "r"]]}],
+    ["A is between 2 and 3. The purple line is halfway. Is A before or after it?", {"k": "own", "marks": [["ring", 124, 150, 24, 26], ["ring", 170, 150, 24, 26], ["line", 159.0, 122, 159.0, 150, "p"], ["dot", 172.8, 136, "r"]]}],
+    ["B is between 5 and 6. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 262, 150, 24, 26], ["ring", 308, 150, 24, 26], ["line", 297.0, 122, 297.0, 150, "p"], ["dot", 278.6, 136, "r"]]}],
+    ["C is between 4 and 5. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 216, 150, 24, 26], ["ring", 262, 150, 24, 26], ["line", 251.0, 122, 251.0, 150, "p"], ["dot", 237.2, 136, "r"]]}],
+    ["So write the closer number for A, B and C.", {"k": "own", "marks": [["line", 159.0, 122, 159.0, 150, "p"], ["dot", 172.8, 136, "r"], ["line", 297.0, 122, 297.0, 150, "p"], ["dot", 278.6, 136, "r"], ["line", 251.0, 122, 251.0, 150, "p"], ["dot", 237.2, 136, "r"]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the length of each object to the nearest centimeter.",
+  "steps": [
+   "A is between 3 and 4, before halfway. It is closer to 3.",
+   "B is between 9 and 10, before halfway. It is closer to 9.",
+   "C is between 6 and 7, after halfway. It is closer to 7.",
+   "So A is 3 cm, B is 9 cm and C is 7 cm."
+  ],
+  "why": "The end is not on a mark, so we use the closer whole number.",
+  "say": [
+   "Each object starts at 0.",
+   "Look at the end.",
+   "Before halfway: the smaller number.",
+   "After halfway: the bigger number."
+  ],
+  "answer": "A is 3 cm, B is 9 cm and C is 7 cm.",
+  "pic": {
+   "fp": "1bwvrhg",
+   "make": [
+    ["Take an eraser and a centimeter ruler. This is A. Put one end at 0.", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 146.4, 38, 146.4, 126, "r"]]}],
+    ["Look at the other end of A. Which 2 marks is it between?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 146.4, 38, 146.4, 126, "r"], ["t", 170.4, 100, "?", "r", 22]]}],
+    ["It is between 3 and 4. Put a finger on each mark. Which finger is closer to the end?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 146.4, 38, 146.4, 126, "r"], ["arrow", 140, 84, 140, 122, "b"], ["arrow", 172, 84, 172, 122, "b"]]}],
+    ["Now do the same with B and C. Start at 0. Find the closer mark for each end.", {"k": "own", "marks": [["ring", 0, 45, 26, 28], ["ring", 0, 85, 26, 28]], "crop": [-8, 0, 428, 178]}]
+   ],
+   "see": [
+    ["Look at the 3 objects. All start at 0. A red line goes down from each end.", {"k": "own", "marks": [["dot", 44, 136, "g"]]}],
+    ["Follow the red line of A down. Which 2 numbers is it between?", {"k": "own", "marks": [["path", "M146.4,19 V126", "r"], ["dot", 146.4, 136, "r"]]}],
+    ["A is between 3 and 4. The purple line is halfway. Is A before or after it?", {"k": "own", "marks": [["ring", 128, 150, 24, 26], ["ring", 160, 150, 24, 26], ["line", 156.0, 122, 156.0, 150, "p"], ["dot", 146.4, 136, "r"]]}],
+    ["B is between 9 and 10. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 320, 150, 24, 26], ["ring", 352, 150, 24, 26], ["line", 348.0, 122, 348.0, 150, "p"], ["dot", 335.2, 136, "r"]]}],
+    ["C is between 6 and 7. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 224, 150, 24, 26], ["ring", 256, 150, 24, 26], ["line", 252.0, 122, 252.0, 150, "p"], ["dot", 261.6, 136, "r"]]}],
+    ["So write the closer number for A, B and C.", {"k": "own", "marks": [["line", 156.0, 122, 156.0, 150, "p"], ["dot", 146.4, 136, "r"], ["line", 348.0, 122, 348.0, 150, "p"], ["dot", 335.2, 136, "r"], ["line", 252.0, 122, 252.0, 150, "p"], ["dot", 261.6, 136, "r"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the length of each object to the nearest inch. Then we find the longest.",
+  "steps": [
+   "A is between 4 and 5, before halfway. It is closer to 4.",
+   "B is between 3 and 4, after halfway. It is closer to 4.",
+   "C is between 4 and 5, after halfway. It is closer to 5.",
+   "So A is 4 in, B is 4 in and C is 5 in. C is the longest."
+  ],
+  "why": "The end is not on a mark, so we use the closer whole number. The biggest number is the longest object.",
+  "say": [
+   "Look at each end.",
+   "Write the closer number.",
+   "C is the longest."
+  ],
+  "answer": "A is 4 in, B is 4 in and C is 5 in. C is the longest.",
+  "pic": {
+   "fp": "1mwsul0",
+   "make": [
+    ["Take a string and an inch ruler. This is A. Put one end at 0.", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 237.2, 38, 237.2, 126, "r"]]}],
+    ["Look at the other end of A. Which 2 marks is it between?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 237.2, 38, 237.2, 126, "r"], ["t", 261.2, 100, "?", "r", 22]]}],
+    ["It is between 4 and 5. Put a finger on each mark. Which finger is closer to the end?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 237.2, 38, 237.2, 126, "r"], ["arrow", 228, 84, 228, 122, "b"], ["arrow", 274, 84, 274, 122, "b"]]}],
+    ["Now do the same with B and C. Start at 0. Find the closer mark for each end.", {"k": "own", "marks": [["ring", 0, 45, 26, 28], ["ring", 0, 85, 26, 28]], "crop": [-8, 0, 428, 178]}]
+   ],
+   "see": [
+    ["Look at the 3 objects. All start at 0. A red line goes down from each end.", {"k": "own", "marks": [["dot", 44, 136, "g"]]}],
+    ["Follow the red line of A down. Which 2 numbers is it between?", {"k": "own", "marks": [["path", "M237.2,19 V126", "r"], ["dot", 237.2, 136, "r"]]}],
+    ["A is between 4 and 5. The purple line is halfway. Is A before or after it?", {"k": "own", "marks": [["ring", 216, 150, 24, 26], ["ring", 262, 150, 24, 26], ["line", 251.0, 122, 251.0, 150, "p"], ["dot", 237.2, 136, "r"]]}],
+    ["B is between 3 and 4. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 170, 150, 24, 26], ["ring", 216, 150, 24, 26], ["line", 205.0, 122, 205.0, 150, "p"], ["dot", 223.4, 136, "r"]]}],
+    ["C is between 4 and 5. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 216, 150, 24, 26], ["ring", 262, 150, 24, 26], ["line", 251.0, 122, 251.0, 150, "p"], ["dot", 264.8, 136, "r"]]}],
+    ["So write the closer number for A, B and C. Circle the longest.", {"k": "own", "marks": [["line", 251.0, 122, 251.0, 150, "p"], ["dot", 237.2, 136, "r"], ["line", 205.0, 122, 205.0, 150, "p"], ["dot", 223.4, 136, "r"], ["dot", 264.8, 136, "r"]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is the pencil about 6 inches long?",
+  "steps": [
+   "The pencil starts at 0.",
+   "The tip is between 5 and 6.",
+   "It is before halfway, close to 5.",
+   "So circle No. The pencil is about 5 inches long."
+  ],
+  "why": "Before halfway, the smaller number is closer.",
+  "say": [
+   "Between 5 and 6.",
+   "Before halfway.",
+   "It is about 5 inches."
+  ],
+  "answer": "No. The end is closer to 5, so the pencil is about 5 inches long.",
+  "pic": {
+   "fp": "41ft6g",
+   "make": [
+    ["Lay a pencil on an inch ruler. Put one end at 0.", {"k": "own", "marks": [["dot", 18, 60, "g"]]}],
+    ["Look at the tip. Which 2 marks is it between?", {"k": "own", "marks": [["t", 287.8, 30, "?", "r", 22]]}],
+    ["It is between 5 and 6. Put a finger on each mark. Which finger is closer to the tip?", {"k": "own", "marks": [["fill", 239, 50, 18, 24, "b"], ["fill", 285, 50, 18, 24, "b"]], "crop": [0, 0, 358, 102]}]
+   ],
+   "see": [
+    ["Look at the pencil. It starts at 0. Follow the red line down from the tip.", {"k": "own", "marks": [["ring", 246, 8, 32, 50]]}],
+    ["Which 2 numbers is the red line between?", {"k": "own", "marks": [["dot", 261.8, 60, "r"]]}],
+    ["It is between 5 and 6. The purple line is halfway. Is the tip before or after it?", {"k": "own", "marks": [["dot", 261.8, 60, "r"], ["ring", 235, 73, 26, 26], ["ring", 281, 73, 26, 26], ["line", 271.0, 40, 271.0, 74, "p"]]}],
+    ["The tip is before halfway. Yusuf says 6. Is 6 the closer number?", {"k": "own", "marks": [["dot", 261.8, 60, "r"], ["ring", 281, 73, 26, 26], ["line", 271.0, 40, 271.0, 74, "p"]]}],
+    ["So find the closer number. Is it 6? Circle Yes or No.", [{"k": "own", "marks": [["dot", 261.8, 60, "r"], ["line", 271.0, 40, 271.0, 74, "p"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ }
+}

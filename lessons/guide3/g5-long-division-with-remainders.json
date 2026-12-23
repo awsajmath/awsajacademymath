@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "Look at Tiny's remainder and the divisor.",
-   "ask": "Is Tiny right?",
+   "say": "Look at Reem's remainder and the divisor.",
+   "ask": "Is Reem right?",
    "look_for": {
     "right": "False: 19 is greater than 17, so divide once more. 835 ÷ 17 = 49 r 2.",
     "mistake": "Circles True: does not compare the remainder 19 with 17."
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "How many boxes are needed for 500 cookies?",
+   "say": "Show me what you learned today.",
+   "ask": "How many 18s are in 83?",
    "look_for": {
     "right": "46 r 6",
-    "mistake": "Writing 27 and leaving cookies out."
+    "mistake": "Writes 47: rounds up and loses the remainder."
    }
   },
   {

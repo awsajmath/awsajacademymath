@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "The small 2 means 4 × 4.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Khadija right?",
    "look_for": {
     "right": "False. 4² = 16.",
-    "mistake": "Agrees with Tiny: 4 × 2 = 8."
+    "mistake": "Agrees with Khadija: 4 × 2 = 8."
    }
   },
   {
@@ -186,8 +186,8 @@
    "say": "Work alone and show me what you learned today.",
    "ask": "Is 25 a square number?",
    "look_for": {
-    "right": "1: 5 × 5 = 5². Yes. · 2: 6 × 6 = 36. Tiny did 6 × 2.",
-    "mistake": "Agrees with Tiny: reads 6² as 6 × 2 = 12."
+    "right": "1: 5 × 5 = 5². Yes. · 2: 6 × 6 = 36. No, Nasser did 6 × 2.",
+    "mistake": "Agrees with Nasser: reads 6² as 6 × 2 = 12."
    }
   },
   {

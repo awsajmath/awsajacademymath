@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Let's check Tiny's answer by putting 8 back in for x.",
+   "say": "Let's check Talal's answer by putting 8 back in for x.",
    "ask": "What is the inverse of + 3?",
    "look_for": {
     "right": "False. The inverse of + 3 is − 3: x = 2.",

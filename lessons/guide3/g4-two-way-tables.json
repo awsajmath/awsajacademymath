@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "The grand total counts each child once.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Asma right?",
    "look_for": {
     "right": "False. The grand total is 36.",
     "mistake": "Circles True: adds the totals twice."

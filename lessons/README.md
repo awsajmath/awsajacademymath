@@ -16,7 +16,7 @@ Opening a lesson (Tim, 24 Nov): every ▶ READY badge and ▶ chip on the site o
 Top bar (`player/nav.js` + `nav.css`, loaded after player.js; `_kit/render_site.py` adds both tags, `_kit/patch_player_nav.py` adds them to lessons already rendered): ☰ Contents (C) on the left, 🖨 Print (Shift+P; P alone is the pen) on the right, and where you are (part, problem, slide or page).
 - ☰ Contents: Warm-up, Check, Learn, I Do, We Do, You Do, Exit ticket, Extra Practice, each with its problems. A switch picks Slides (go to the slide and pick the problem) or Student sheet (scroll to that problem on the sheet; Extra Practice opens its PDF).
 - 🖨 Print: Student sheet and Extra Practice (the PDFs, printed through a hidden frame, or Open ↗), the sheet with my writing (sheet view), and Teacher wording for the Lesson, Extra Practice or Both, built from the lesson's Guide D notes in one of two layouts (remembered): Cards (2 per row, A4 portrait) or Table (a row per problem: Problem, Do, Say, Watch for, ELL / Tier 2; A4 landscape). Page numbers in the footer; Extra Practice starts a new page.
-- Guide panel notes for each problem read as a teacher script (Tim's Option B): the student line first, the Do steps numbered, the Say line biggest, "Students say", then chips (Watch for, ELL, Tier 2, Point) that open on a tap; ▾ Expand all opens every chip (remembered in that browser).
+- Guide panel notes for each problem read as a teacher script (Tim's Option B): the student line first, the Do steps numbered, the Say line biggest, "Students say", then chips (Watch for, ELL, Tier 2, The Essential Point) that open on a tap; ▾ Expand all opens every chip (remembered in that browser).
 Arrow keys: all four arrows move through the problems in the same order as the student sheet (→ ↓ next, ← ↑ back), with any tool on, pen included, in the slides, the sheet view and the You Do pop-up alike. On a slide with no problems they move to the next or last slide; on an answer slide, moving onto a problem shows its answer. Space, Page Up and Page Down move a whole slide or page. The slides list problems in the sheet's order (warm-up row by row, ★ then ★★; check A, B, C; You Do 1 to 8; exit 1, 2).
 Picking a problem: on slides with several problems, click one (or press an arrow or ▲ ▼, so the teacher never has to leave the pen to move on) and it gets a glowing yellow edge with an almost clear fill (never blue), with its Guide D note and the matching teacher wording glowing the same way. ⛶ full screen (F) is at the far left of the toolbar.
 You Do pop-up: on the You Do slide, click a problem (or pick it and press ⤢ or Enter) to show it big for the whole class. The pen draws on it (each problem keeps its own marks). ◀ Back and Next ▶ on the pop-up, the toolbar ◀ ▶ and the arrow keys cycle through the You Do problems without closing it (after the last comes the first). ✕ Close or Esc closes it.
@@ -281,7 +281,8 @@ Format: **word**: short meaning. Avoid: words we do not use for it.
 
 #### Every lesson
 - Steps are imperative, one action, about 12 words or fewer: "Count the groups." Not "Now we are going to count...".
-- Name a character by name; Tiny is "they". No em dashes. No pig-related words (pig, hog, ham, pork, lard, sow, bacon).
+- Name a character by name. There is no "Tiny": each find-the-mistake problem has a local first name (one name all
+  through the problem; lessons/_kit/tiny_names.py and tiny_names.json, K.mistakeName in the regenerate engine). No em dashes. No pig-related words (pig, hog, ham, pork, lard, sow, bacon).
 
 ## Add or rebuild a lesson
     cd lessons/_kit
@@ -403,7 +404,7 @@ never shrink.
   You Do notes also have How to do it and Tell students. Key wording in curly quotes, short, specific to that problem.
 - Language: short plain sentences and sentence stems; contexts that fit a school in Qatar; generic money (¢ coins, $ or QR notes); no em dashes;
   no pig-related words (pig, hog, ham, pork, lard, sow, bacon) anywhere in classroom materials; named characters get no guessed
-  pronouns (use the name; Tiny is "they").
+  pronouns (use the name).
 - Teacher conventions: DMSB long division (Divide, Multiply, Subtract, Bring down); the multiplication chart is read down the
   columns; never "add a zero" or "move the decimal point" (the digits move, the point stays).
 - Pictures: drawn, uncluttered, big enough for SPED students, numbers matching the prompt; a picture never gives the answer away;

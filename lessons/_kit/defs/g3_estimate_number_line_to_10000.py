@@ -49,9 +49,9 @@ L = dict(
         dict(wide=True, prompt="Estimate the number the arrow is pointing to.", svg=nline(0, 10000, 10, labels=[0, 5000, 10000], arrows=[(1500, None)], W=W),
              work=ABOUT, a="about 1,500 (halfway between 1,000 and 2,000)",
              notes="ASK: 'What is each interval?' (1,000). Count the jumps: 1,000. 'The arrow is past 1,000 but not at 2,000. It is about halfway.' Half of 1,000 is 500, so about 1,500. SAY: 'We need about, not exactly.'"),
-        dict(wide=True, prompt="Teddy says the arrow is pointing to 6,500. Estimate the number.", svg=nline(0, 10000, 5, labels="all", arrows=[(7000, None)], W=W),
-             work=ABOUT, a="7,000. Each interval is 2,000, not 1,000, so Teddy is wrong.",
-             notes="ASK: 'How many intervals?' (5). '10,000 ÷ 5?' (2,000). The arrow is halfway between 6,000 and 8,000. Half of 2,000 is 1,000: 7,000. SAY: 'Teddy thought each step was 1,000. Check the interval first.'"),
+        dict(wide=True, prompt="Talal says the arrow is pointing to 6,500. Estimate the number.", svg=nline(0, 10000, 5, labels="all", arrows=[(7000, None)], W=W),
+             work=ABOUT, a="7,000. Each interval is 2,000, not 1,000, so Talal is wrong.",
+             notes="ASK: 'How many intervals?' (5). '10,000 ÷ 5?' (2,000). The arrow is halfway between 6,000 and 8,000. Half of 2,000 is 1,000: 7,000. SAY: 'Talal thought each step was 1,000. Check the interval first.'"),
     ],
     wedo=[
         dict(wide=True, prompt="Draw an arrow to estimate 4,500.", svg=write(rline(0, 10000, 4, labels="all")),
@@ -79,8 +79,8 @@ L = dict(
              work="", a="3,450: just left of 3,500 · 3,900: very close to 4,000"),
         dict(stars=2, prompt="Estimate the values of A, B and C.", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(1000, "A"), (7000, "B"), (9900, "C")], **H),
              work=f'<p class="frame">A ≈ {SBOX}</p><p class="frame">B ≈ {SBOX}</p><p class="frame">C ≈ {SBOX}</p>', a="about A = 1,000 · B = 7,000 · C = 9,900 (accept close estimates)"),
-        dict(stars=3, prompt="Sam says the arrow points to about 900. Huan says about 9,000. Who has the better estimate?", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(9000, "")], **H),
-             work=f'<p class="frame"><span class="pick">Sam</span> <span class="pick">Huan</span></p>', a="Huan. The arrow is past the midpoint 5,000 and nearly at 10,000, so it is about 9,000. 900 would be near 0."),
+        dict(stars=3, prompt="Saad says the arrow points to about 900. Hamad says about 9,000. Who has the better estimate?", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(9000, "")], **H),
+             work=f'<p class="frame"><span class="pick">Saad</span> <span class="pick">Hamad</span></p>', a="Hamad. The arrow is past the midpoint 5,000 and nearly at 10,000, so it is about 9,000. 900 would be near 0."),
         dict(stars=3, prompt="3,000 is the midpoint. What is the end point?", svg=nline(0, 6000, 2, labels=[0, 3000], **H),
              work=f'<p class="frame">The end point is {BOX}</p>', a="6,000 (3,000 + 3,000)"),
     ],
@@ -112,9 +112,9 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Assumes the end is 10,000:</b> “If 4,000 is the middle, what is the end?”</li><li><b>No midpoint marked:</b> “Fold it: find 5,000 first.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Nearer 5,000 or nearer 10,000?” before an open estimate.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Accept any sensible estimate.</p>
-<h4>Skip if overloaded</h4><p>Protect: mark the midpoint, left or right of it, estimate an arrow. Leave the ★★★ Sam and Huan and the end point problems until midpoint estimating is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: mark the midpoint, left or right of it, estimate an arrow. Leave the ★★★ Saad and Hamad and the end point problems until midpoint estimating is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Midpoint of 0 to 10,000 is 5,000; 7,500 is halfway between 5,000 and 10,000. Shows: midpoint and quarter point.</li><li>An arrow just past the middle is closer to 5,000: about 6,000. Shows: “closer” reasoning and an estimate.</li></ul>
-<h4>Show call</h4><p>Mo says an arrow is about 10, Teddy says about 1,000. “Who is sensible? Why?”</p>""",
+<h4>Show call</h4><p>Mo says an arrow is about 10, Talal says about 1,000. “Who is sensible? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The midpoint is ___. ___ is closer to ___ than ___.”</p><h4>Support</h4><p>A paper strip 0 to 10,000 to fold for the midpoint and quarters.</p>""",
 }
@@ -137,9 +137,9 @@ for p, g in zip(L["ido"], [
     _gd(point="Estimate between marks: about halfway between 1,000 and 2,000, so about 1,500.", say="“Past 1,000, not yet 2,000. About halfway.”",
         student="“It is about 1,500.”", ell="Teach “about” with a gesture (wobbling hand).", tier2="Cover all but 1,000 to 2,000.",
         watch="Wanting the exact number. Response: “We only need about. 1,400 or 1,600 is fine too.”"),
-    _gd(point="Check the interval first: 10,000 ÷ 5 = 2,000, so the arrow is 7,000, not Teddy's 6,500.", say="“How many intervals? 10,000 ÷ 5.”",
-        ell="Frame: “Each interval is ___. Teddy is wrong because ___.”", tier2="Label every mark in pencil: 2,000, 4,000 …",
-        watch="Agreeing with Teddy (counting in 1,000s). Response: “Count the gaps and divide first.”"),
+    _gd(point="Check the interval first: 10,000 ÷ 5 = 2,000, so the arrow is 7,000, not Talal's 6,500.", say="“How many intervals? 10,000 ÷ 5.”",
+        ell="Frame: “Each interval is ___. Talal is wrong because ___.”", tier2="Label every mark in pencil: 2,000, 4,000 …",
+        watch="Agreeing with Talal (counting in 1,000s). Response: “Count the gaps and divide first.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="4,500 is less than the midpoint, and closer to 5,000 than 2,500.", say="“Left or right of the midpoint? Nearer 5,000 or 2,500?”", student="“4,500 is closer to 5,000 than 2,500.”",
@@ -167,8 +167,8 @@ for p, g in zip(L["youdo"], [
         tell="“Any close answer is good.”", ell="Frame: “A is about ___.”", tier2="Draw the quarter marks lightly first.", watch="Exact-answer anxiety. Response: “About is fine.”",
         reveals="Uses the midpoint and quarters to estimate."),
     _gd(point="★★★ Is the estimate sensible? 900 would be near 0, not near 10,000.", steps="1. Find the midpoint 5,000. 2. Is the arrow left or right of it? 3. Where would 900 be? Where would 9,000 be? 4. Choose and explain.",
-        tell="“Think: is the arrow near 0 or near 10,000?”", student="“Huan is sensible. The arrow is nearly at 10,000.”", ell="Frame: “___ is sensible because ___.”",
-        tier2="Forced choice first: “Is the arrow nearer 0 or nearer 10,000?”", watch="Choosing Sam because 900 and 9,000 look alike. Response: “Is 900 more or less than the midpoint 5,000?”", reveals="Sense of size on the line."),
+        tell="“Think: is the arrow near 0 or near 10,000?”", student="“Hamad is sensible. The arrow is nearly at 10,000.”", ell="Frame: “___ is sensible because ___.”",
+        tier2="Forced choice first: “Is the arrow nearer 0 or nearer 10,000?”", watch="Choosing Saad because 900 and 9,000 look alike. Response: “Is 900 more or less than the midpoint 5,000?”", reveals="Sense of size on the line."),
     _gd(point="★★★ The midpoint tells you the end: 3,000 + 3,000 = 6,000.", steps="1. 3,000 is the midpoint. 2. The end is double: 3,000 + 3,000.",
         tell="“The end is not always 10,000.”", ell="Frame: “The midpoint is ___, so the end is ___.”", tier2="Fold a strip with the fold labeled 3,000.",
         watch="Writing 10,000 or 4,000. Response: “The middle is 3,000. Same again to the end.”", reveals="Reasoning from the midpoint. Skip if overloaded."),
@@ -222,7 +222,7 @@ upgrade_all(L, "prereq", [
 upgrade_all(L, "ido", [
     ("In this problem we find the midpoint of a 0 to 100 line.", ["Fold the line in half.", "The fold is the midpoint.", "100 ÷ 2 = 50."], _nl(0, 100, 10, [50])),
     ("In this problem we estimate where the arrow points.", ["Each interval is 1,000.", "The arrow is between 1,000 and 2,000.", "It is about halfway: about 1,500."], _nl(0, 10000, 1000, [1500])),
-    ("In this problem we check Teddy. Teddy says 6,500.", ["Count the intervals: 5.", "10,000 ÷ 5 = 2,000 each.", "The arrow is halfway between 6,000 and 8,000: 7,000."], _nl(0, 10000, 2000, [7000], labels="all")),
+    ("In this problem we check Talal. Talal says 6,500.", ["Count the intervals: 5.", "10,000 ÷ 5 = 2,000 each.", "The arrow is halfway between 6,000 and 8,000: 7,000."], _nl(0, 10000, 2000, [7000], labels="all")),
 ])
 upgrade_all(L, "wedo", [
     ("In this problem we draw an arrow to about 4,500.", SD, _nl(0, 10000, 2500, [4500], labels="all")),
@@ -237,7 +237,7 @@ upgrade_all(L, "youdo", [
     ("In this problem we estimate on a 6,000 to 7,000 line.", None, _nl(6000, 7000, 100, [6250, 6800])),
     ("In this problem we draw arrows to about 3,450 and 3,900.", None, _nl(3000, 4000, 100, [3450, 3900])),
     ("In this problem we estimate A, B and C.", None, _nl(0, 10000, 1000, [1000, 7000, 9900])),
-    ("In this problem we check Sam and Huan.", None, _nl(0, 10000, 1000, [9000])),
+    ("In this problem we check Saad and Hamad.", None, _nl(0, 10000, 1000, [9000])),
     ("In this problem we find the end point from the midpoint.", None, _nl(0, 6000, 1000, [3000])),
 ])
 upgrade_all(L, "exit", [
@@ -280,7 +280,7 @@ done(L, warm=[
     "ido": [
         est(0, 100, 10, [50], ask="the midpoint", extra="100 ÷ 2 = 50."),
         est(0, 10000, 1000, [1500]),
-        S(["Make a floor line 0 to 10,000. Count the marks: each interval is 2,000.", "The arrow is halfway between 6,000 and 8,000: 7,000."], ["Draw the line. Write each mark: 0, 2,000, 4,000 … 10,000.", "Teddy counted the marks as 1,000s."],
+        S(["Make a floor line 0 to 10,000. Count the marks: each interval is 2,000.", "The arrow is halfway between 6,000 and 8,000: 7,000."], ["Draw the line. Write each mark: 0, 2,000, 4,000 … 10,000.", "Talal counted the marks as 1,000s."],
           "“Find the size of each interval first.”", [NL(0, 10000, 2000, labels="all", marks=[7000])]),
     ],
     "wedo": [

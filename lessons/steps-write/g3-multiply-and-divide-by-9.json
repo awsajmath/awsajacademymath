@@ -1,0 +1,367 @@
+{
+ "warm-0": {
+  "goal": "We find: 4 × 8 = ?",
+  "steps": [
+   "Count in 8s, 4 times: 8, 16, 24, 32.",
+   "That is 4 jumps.",
+   "So 4 × 8 = 32."
+  ],
+  "why": "4 jumps of 8 land on 32.",
+  "say": [
+   "Count in 8s, 4 times.",
+   "8, 16, 24, 32.",
+   "4 × 8 = 32."
+  ],
+  "answer": "4 × 8 = 32."
+ },
+ "warm-1": {
+  "goal": "We find: 500 + 62 = ?",
+  "steps": [
+   "500 is 5 hundreds.",
+   "62 is 6 tens and 2 ones.",
+   "Put each digit in its place: 5, 6, 2.",
+   "So 500 + 62 = 562."
+  ],
+  "why": "5 hundreds, 6 tens and 2 ones make 562.",
+  "say": [
+   "500 is 5 hundreds.",
+   "62 is 6 tens, 2 ones.",
+   "500 + 62 = 562."
+  ],
+  "answer": "500 + 62 = 562."
+ },
+ "warm-2": {
+  "goal": "We find: 75 + 18 = ?",
+  "steps": [
+   "Write 18 under 75. Ones under ones.",
+   "Ones: 5 + 8 = 13.",
+   "Exchange 10 ones for 1 ten. Write 3.",
+   "Tens: 7 + 1 + 1 = 9.",
+   "So 75 + 18 = 93."
+  ],
+  "why": "13 ones is 1 ten and 3 ones, so the tens go up to 9.",
+  "say": [
+   "Ones: 5 + 8 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "Tens make 9.",
+   "75 + 18 = 93."
+  ],
+  "answer": "75 + 18 = 93."
+ },
+ "warm-3": {
+  "goal": "We find: the time 30 minutes after 4:15.",
+  "steps": [
+   "Start at 4:15.",
+   "30 minutes: the minute hand goes half way round.",
+   "15 + 30 = 45 minutes. The hour is still 4.",
+   "So 30 minutes after 4:15 is 4:45."
+  ],
+  "why": "30 minutes is half an hour: 15 + 30 = 45 minutes past 4.",
+  "say": [
+   "Start at 4:15.",
+   "15 + 30 = 45 minutes.",
+   "The time is 4:45."
+  ],
+  "answer": "30 minutes after 4:15 is 4:45."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 10 = ?",
+  "steps": [
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 4 × 10 = 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "pre-1": {
+  "goal": "We find: 40 − 4 = ?",
+  "steps": [
+   "Start at 40.",
+   "Count back 4: 39, 38, 37, 36.",
+   "So 40 − 4 = 36."
+  ],
+  "why": "4 jumps back from 40 land on 36.",
+  "say": [
+   "Start at 40.",
+   "Count back 4: 39, 38, 37, 36.",
+   "40 − 4 = 36."
+  ],
+  "answer": "40 − 4 = 36."
+ },
+ "pre-2": {
+  "goal": "We find: 3 × 3 = ?",
+  "steps": [
+   "Count in 3s, 3 times: 3, 6, 9.",
+   "That is 3 jumps.",
+   "So 3 × 3 = 9."
+  ],
+  "why": "3 jumps of 3 land on 9.",
+  "say": [
+   "Count in 3s, 3 times.",
+   "3, 6, 9.",
+   "3 × 3 = 9."
+  ],
+  "answer": "3 × 3 = 9."
+ },
+ "ido-0": {
+  "goal": "We find: how many groups, and how many counters.",
+  "steps": [
+   "Count the ten frames: 4 groups.",
+   "Each frame has 9. 1 box is empty.",
+   "Count in 9s, 4 times: 9, 18, 27, 36.",
+   "So there are 4 groups. 4 × 9 = 36."
+  ],
+  "why": "4 frames of 9 is 4 jumps of 9: 36.",
+  "say": [
+   "4 groups of 9.",
+   "9, 18, 27, 36.",
+   "4 × 9 = 36."
+  ],
+  "answer": "There are 4 groups, so 4 × 9 = 36."
+ },
+ "ido-1": {
+  "goal": "We find: 6 × 9, using 6 × 10.",
+  "steps": [
+   "9 is 1 less than 10.",
+   "6 × 10 = 60.",
+   "Each of the 6 rows has 1 extra. Take away 6.",
+   "60 − 6 = 54.",
+   "So 6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
+  ],
+  "why": "6 rows of 10, with 1 taken from each row, is 6 rows of 9: 54.",
+  "say": [
+   "9 is 1 less than 10.",
+   "6 × 10 = 60.",
+   "Take away 6.",
+   "60 − 6 = 54."
+  ],
+  "answer": "6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
+ },
+ "wedo-0": {
+  "goal": "We find: how many fish in each tank?",
+  "steps": [
+   "27 fish. 9 tanks.",
+   "Share equally means divide: 27 ÷ 9.",
+   "Deal 1 fish to each tank, round and round.",
+   "All 27 are gone. Each tank has 3.",
+   "So there are 3 fish in each tank."
+  ],
+  "why": "9 × 3 = 27, so 27 shared into 9 is 3.",
+  "say": [
+   "27 fish, 9 tanks.",
+   "Deal 1 to each tank.",
+   "Each tank has 3.",
+   "27 ÷ 9 = 3."
+  ],
+  "answer": "There are 3 fish in each tank."
+ },
+ "wedo-1": {
+  "goal": "We find: the 4 facts in the fact family for the array.",
+  "steps": [
+   "Count the rows: 3. In each row: 9.",
+   "Count in 9s, 3 times: 9, 18, 27.",
+   "3 × 9 = 27. Turn it: 9 × 3 = 27.",
+   "Divide undoes multiply: 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
+   "So 3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
+  ],
+  "why": "3 rows of 9 is 27, so 27 splits back into 3 and 9.",
+  "say": [
+   "3 rows of 9 is 27.",
+   "9 × 3 = 27.",
+   "27 ÷ 3 = 9.",
+   "27 ÷ 9 = 3."
+  ],
+  "answer": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
+ },
+ "wedo-2": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "Check 9 × 3 = 3 × 9. Turn the array: same dots.",
+   "Both are 27. True.",
+   "Check 9 × 4 = 35. 10 × 4 = 40. 40 − 4 = 36.",
+   "36 is not 35. False.",
+   "So 9 × 3 = 3 × 9 is true. 9 × 4 = 35 is false."
+  ],
+  "why": "Turning the array keeps 27. 9 × 4 = 36, not 35.",
+  "say": [
+   "9 × 3 and 3 × 9.",
+   "Both are 27. True.",
+   "9 × 4 = 36.",
+   "36 is not 35. False."
+  ],
+  "answer": "9 × 3 = 3 × 9 is true, and 9 × 4 = 35 is false."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 × 9 = ?",
+  "steps": [
+   "Count 1 frame: 9.",
+   "There are 2 frames. Double 9: 9 + 9 = 18.",
+   "So 2 × 9 = 18."
+  ],
+  "why": "2 frames of 9 is 9 + 9 = 18.",
+  "say": [
+   "1 frame is 9.",
+   "Double 9: 9 + 9 = 18.",
+   "2 × 9 = 18."
+  ],
+  "answer": "2 × 9 = 18."
+ },
+ "youdo-1": {
+  "goal": "We find: how many players are in 7 teams?",
+  "steps": [
+   "9 players in each team. There are 7 teams.",
+   "7 teams of 9: 7 × 9.",
+   "9 is 1 less than 10. 7 × 10 = 70.",
+   "Take 1 from each team: 70 − 7 = 63.",
+   "So there are 63 players in 7 teams."
+  ],
+  "why": "7 × 10 = 70, and 1 less for each of 7 teams is 63.",
+  "say": [
+   "7 teams of 9.",
+   "7 × 10 = 70.",
+   "70 − 7 = 63."
+  ],
+  "answer": "There are 63 players in 7 teams."
+ },
+ "youdo-2": {
+  "goal": "We find: 90 ÷ 9 = ?",
+  "steps": [
+   "Count up in 9s to 90.",
+   "9, 18, 27, 36, 45, 54, 63, 72, 81, 90.",
+   "Count the jumps: 10.",
+   "So 90 ÷ 9 = 10."
+  ],
+  "why": "10 × 9 = 90, so 90 ÷ 9 = 10.",
+  "say": [
+   "Count up in 9s to 90.",
+   "That is 10 jumps.",
+   "90 ÷ 9 = 10."
+  ],
+  "answer": "90 ÷ 9 = 10."
+ },
+ "youdo-3": {
+  "goal": "We find: how many edges do 5 prisms have?",
+  "steps": [
+   "A prism has 9 edges. There are 5 prisms.",
+   "5 groups of 9: 5 × 9.",
+   "5 × 10 = 50. Take away 5: 45.",
+   "So 5 prisms have 45 edges."
+  ],
+  "why": "5 × 10 = 50, and 1 less for each of 5 prisms is 45.",
+  "say": [
+   "5 prisms, 9 edges each.",
+   "5 × 10 = 50.",
+   "50 − 5 = 45."
+  ],
+  "answer": "5 prisms have 45 edges."
+ },
+ "youdo-4": {
+  "goal": "We find: how many teams?",
+  "steps": [
+   "81 players. 9 in each team.",
+   "Make groups of 9: 81 ÷ 9.",
+   "Count up in 9s: 9, 18, 27, 36, 45, 54, 63, 72, 81.",
+   "That is 9 groups.",
+   "So there are 9 teams."
+  ],
+  "why": "9 × 9 = 81, so 81 players make 9 teams of 9.",
+  "say": [
+   "81 players, 9 in each team.",
+   "Count up in 9s to 81.",
+   "That is 9 teams."
+  ],
+  "answer": "There are 9 teams."
+ },
+ "youdo-5": {
+  "goal": "We find: which is 11 × 9? Then we circle it.",
+  "steps": [
+   "9 is 1 less than 10.",
+   "11 × 10 = 110.",
+   "Take away 11: 110 − 11 = 99.",
+   "Look at the choices: c) is 99.",
+   "So 11 × 9 = 99. We circle c) 99."
+  ],
+  "why": "11 × 10 = 110, and 1 less for each of the 11 is 99.",
+  "say": [
+   "11 × 10 = 110.",
+   "110 − 11 = 99.",
+   "We circle c."
+  ],
+  "answer": "11 × 9 = 99, so we circle c) 99."
+ },
+ "youdo-6": {
+  "goal": "We find: how many pens does Sara have now?",
+  "steps": [
+   "4 boxes. 9 pens in each box.",
+   "4 × 9: 4 × 10 = 40. Take away 4: 36.",
+   "Sara gives away 6. Subtract: 36 − 6 = 30.",
+   "So 4 × 9 = 36. Sara has 30 pens now."
+  ],
+  "why": "4 boxes of 9 is 36 pens, and 36 − 6 = 30.",
+  "say": [
+   "4 × 10 = 40.",
+   "40 − 4 = 36.",
+   "36 − 6 = 30."
+  ],
+  "answer": "4 × 9 = 36, so Sara has 30 pens now."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Majid right that 7 × 9 = 70 − 7?",
+  "steps": [
+   "7 × 10 = 70. That is 7 groups of 10.",
+   "9 is 1 less than 10. Take 1 from each group.",
+   "That takes away 7: 70 − 7 = 63.",
+   "7 groups of 9 is 63. True.",
+   "So Majid is right: True. 7 × 9 = 70 − 7 = 63."
+  ],
+  "why": "7 groups of 9 is 7 groups of 10 with 1 less in each: 70 − 7.",
+  "say": [
+   "7 × 10 = 70.",
+   "Take 1 from each group.",
+   "70 − 7 = 63.",
+   "Majid is right."
+  ],
+  "answer": "Majid is right, so it is True: 7 × 9 = 70 − 7 = 63."
+ },
+ "exit-0": {
+  "goal": "We find: how many edges do 8 prisms have?",
+  "steps": [
+   "A prism has 9 edges. There are 8 prisms.",
+   "8 groups of 9: 8 × 9.",
+   "8 × 10 = 80. Take away 8: 72.",
+   "So 8 prisms have 72 edges."
+  ],
+  "why": "8 × 10 = 80, and 1 less for each of 8 prisms is 72.",
+  "say": [
+   "8 prisms, 9 edges each.",
+   "8 × 10 = 80.",
+   "80 − 8 = 72."
+  ],
+  "answer": "8 prisms have 72 edges.",
+  "keep": [{"k": "gk", "p": [["row", ["sol", "prism", "1 prism: 9 edges"], ["t", "8 prisms", "n", 32]]]}, [{"k": "grp", "n": 8, "each": 9, "names": "9 edges"}, {"k": "gk", "p": [["eq", "8 × 9 = ?", 36]]}], [{"k": "arr", "r": 8, "c": 10, "hc": [9], "h": 210}, {"k": "gk", "p": [["eq", "80 − 8 = 72", 36]]}], [{"k": "grp", "n": 8, "each": 9, "names": "9 edges"}, {"k": "gk", "p": [["eq", "8 × 9 = {b:72}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the 4 facts in the fact family.",
+  "steps": [
+   "5 × 9: 5 × 10 = 50. Take away 5: 45.",
+   "Turn it: 9 × 5 = 45.",
+   "Divide undoes multiply: 45 ÷ 5 = 9, 45 ÷ 9 = 5.",
+   "So 5 × 9 = 45, 9 × 5 = 45, 45 ÷ 5 = 9, 45 ÷ 9 = 5."
+  ],
+  "why": "5 groups of 9 is 45, so 45 splits back into 5 and 9.",
+  "say": [
+   "5 × 9 = 45.",
+   "9 × 5 = 45.",
+   "45 ÷ 5 = 9.",
+   "45 ÷ 9 = 5."
+  ],
+  "answer": "5 × 9 = 45, 9 × 5 = 45, 45 ÷ 5 = 9, 45 ÷ 9 = 5.",
+  "keep": [[{"k": "arr", "r": 5, "c": 10, "hc": [9], "h": 200}, {"k": "gk", "p": [["eq", "5 × 10 = 50", 30], ["eq", "50 − 5 = 45", 30]]}], [{"k": "arr", "r": 9, "c": 5, "h": 220}, {"k": "gk", "p": [["eq", "9 × 5 = 45", 36]]}], [{"k": "arr", "r": 5, "c": 9, "h": 180}, {"k": "gk", "p": [["eq", "45 ÷ 5 = 9", 32], ["eq", "45 ÷ 9 = 5", 32]]}], [{"k": "arr", "r": 5, "c": 9, "h": 150}, {"k": "gk", "p": [["eq", "5 × 9 = {b:45}", 28], ["eq", "9 × 5 = {b:45}", 28], ["eq", "45 ÷ 5 = {b:9}", 28], ["eq", "45 ÷ 9 = {b:5}", 28]]}]]
+ }
+}

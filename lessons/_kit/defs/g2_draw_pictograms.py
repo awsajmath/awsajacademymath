@@ -54,7 +54,7 @@ L = dict(
              notes="Same data, key 2: count in 2s. 3 is 2 and 1 more: the 1 is half a circle. Compare with I Do 1: fewer circles to draw."),
     ],
     wedo=[
-        dict(prompt="Eva drew 4 triangles for 8 children. Write the key.", wide=True,
+        dict(prompt="Eman drew 4 triangles for 8 children. Write the key.", wide=True,
              svg=pictogram(["0 pets"], [4], sym="triangle", key_blank=True, key="children", head=("Pets", "Number of children"), given=[8], slots=5),
              a="1 triangle = 2 children", notes="8 shared into 4 symbols: 2 each. Count in 2s to check: 2, 4, 6, 8."),
         dict(prompt="Complete the pictogram. 1 circle = 2 children.", wide=True,
@@ -81,7 +81,7 @@ L = dict(
              a="apple 8, banana 4, grapes 6, melon 3 squares"),
         dict(stars=3, prompt="Use the picture graph. 1. Find how many children voted. 2. Find how many more chose apple than melon.", svg=FRUIT_T, wide=True,
              work=fr("1. {S} children") + fr("2. {S} more"), multistep=False, a="1. 8 + 4 + 6 + 3 = 21 children. 2. 8 − 3 = 5 more"),
-        dict(stars=3, prompt="10 people voted for red. Twice as many voted for blue. Half as many voted for green. Complete the pictogram. 1 circle = 5 people.",
+        dict(stars=3, prompt="10 people voted for red. Twice as many voted for blue. Half as many as red voted for green. Complete the pictogram. 1 circle = 5 people.",
              svg=pictogram(["red", "blue", "green"], [None, None, None], key="5 people", head=("Color", "Pictogram"), slots=5), work=True,
              a="red 10: 2 circles. blue 20: 4 circles. green 5: 1 circle."),
     ],
@@ -388,7 +388,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the picture graph to complete the pictogram.', correct_when='Builds it: apple 3, orange 4, banana 1 and a half, pear 2 and a half circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['apple', 'orange', 'banana', 'pear'], 'vals': [0, 0, 0, 0], 'key': 2, 'unit': 'pieces', 'icon': 'circle', 'answers': [6, 8, 3, 5]}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Eva drew 4 triangles for 8 children, so show how many children 1 triangle stands for.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 1 triangle = 2 children', tool={'k': 'equalgroups', 'groups': 4, 'each': '?', 'total': 8, 'answer': 2}),
+        dict(mode='hold_up', card='fingers', prompt='Eman drew 4 triangles for 8 children, so show how many children 1 triangle stands for.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 1 triangle = 2 children', tool={'k': 'equalgroups', 'groups': 4, 'each': '?', 'total': 8, 'answer': 2}),
         dict(mode='build', prompt='Use the picture graph to complete the pictogram.', correct_when='Builds it: 4, 7, 4 and a half, 2 and a half circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['0 pets', '1 pet', '2 pets', '3 pets'], 'vals': [0, 0, 0, 0], 'key': 2, 'unit': 'children', 'icon': 'circle', 'answers': [8, 14, 9, 5]}),
         dict(mode='build', prompt='Use the tool to make a picture graph.', correct_when='Builds it: blue 6, yellow 7, green 5, red 2 circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['blue', 'yellow', 'green', 'red'], 'vals': [0, 0, 0, 0], 'key': 1, 'unit': 'vote', 'icon': 'circle', 'answers': [6, 7, 5, 2]}),
         dict(mode='hold_up', card='number', prompt='Blue 6, yellow 7, green 5 and red 2 votes: show each answer, one at a time.', steps=[{'prompt': 'How many children voted?', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'How many more chose yellow than red?', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Shows 20, then 5: 1. 6 + 7 + 5 + 2 = 20 children. 2. 7 − 2 = 5 more', tool={'k': 'pictogram', 'cats': ['blue', 'yellow', 'green', 'red'], 'vals': [6, 7, 5, 2], 'key': 1}),

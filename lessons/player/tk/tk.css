@@ -7,12 +7,15 @@
 @font-face { font-family: Andika; src: url(../fonts/andika-700.woff) format('woff'); font-weight: 700; font-display: swap; }
 
 .wy {
-  /* base-ten pieces (Tim, 4 Dec, style A: the slides' look); the same in dark mode, like real blocks */
-  --b10-ten: #ffd21f; --b10-ten-edge: #7a5c00; --b10-one: #e8352e; --b10-one-edge: #6e1210; --b10-hun: #3d8be0; --b10-hun-edge: #123e6e;
+  /* base-ten pieces (Tim, 21 Dec, sheet 46): the old strong colours (style A, 4 Dec) with green hundreds, the green of the
+     place value counters; ones red, tens yellow, thousands blue. The grid in the dark edge colour, as the old blocks.
+     The same in dark mode, like real blocks */
+  --b10-one: #e8352e; --b10-one-gl: #6e1210; --b10-one-edge: #6e1210; --b10-ten: #ffd21f; --b10-ten-gl: #7a5c00; --b10-ten-edge: #7a5c00;
+  --b10-hun: #3f9b3a; --b10-hun-gl: #17461a; --b10-hun-edge: #17461a; --b10-th: #3d8be0; --b10-th-gl: #123e6e; --b10-th-edge: #123e6e;
   --bg: #efece5; --win: #ffffff; --win2: #f7f6f2; --ink: #1f2a37; --muted: #5d6877; --line: #dcdfe4;
   --accent: #2f6fbd; --accent-ink: #ffffff; --accent-soft: #e3edfa; --good: #2e8b57; --bad: #c0392b;
-  /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #b45f0e is 4.2:1 (large bold text) */
-  --q: #b45f0e; --q-soft: #fff3e6;
+  /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #a9560b is 4.8:1 (small "?" too) */
+  --q: #a9560b; --q-soft: #fff3e6;
   --go: #23744a; --go-ink: #ffffff;
   --stick: #e9b96e; --stick-edge: #8a5a1a; --band10: #c0392b; --band100: #1f5fbf;
   --colH: #edf2fb; --colT: #eef5ff; --colO: #fff6e6; --colEdge: #c9d3e0;
@@ -119,12 +122,13 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 .wy-note { flex: none; padding: 2px 18px 4px; color: var(--muted); font-size: calc(16px * var(--z)); min-height: 0; }
 .wy-note:empty { display: none; }
 /* A+ on a picture held by its room's height: the header stands in a column beside the picture (tk.js side, tool audit A8) */
-.wyt.wy-side { display: grid; grid-template-columns: minmax(0, var(--wy-sw, 300px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto minmax(0, 1fr); }
-.wyt.wy-side > .wy-say { grid-column: 1; grid-row: 1; min-width: 0; font-size: calc(21px * var(--z, 1)); overflow-wrap: anywhere; padding: 8px 12px; }
+/* row 1: the switch row (Show me | Try it, the sister tool's button) when it shows; an empty row takes no room */
+.wyt.wy-side { display: grid; grid-template-columns: minmax(0, var(--wy-sw, 300px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto auto minmax(0, 1fr); }
+.wyt.wy-side > .wy-say { grid-column: 1; grid-row: 2; min-width: 0; font-size: calc(21px * var(--z, 1)); overflow-wrap: anywhere; padding: 8px 12px; }
 .wyt.wy-side > .wy-say > * { min-width: 0; }   /* a step's words wrap in the column beside the picture */
-.wyt.wy-side > .wy-note { grid-column: 1; grid-row: 2; padding-right: 10px; }
-.wyt.wy-side > .wy-top { grid-column: 1; grid-row: 3; border-top: 0; padding-right: 10px; }
-.wyt.wy-side > .wy-bar { grid-column: 1; grid-row: 4; align-self: start; border-radius: 0; flex-wrap: wrap; }
+.wyt.wy-side > .wy-note { grid-column: 1; grid-row: 3; padding-right: 10px; }
+.wyt.wy-side > .wy-top { grid-column: 1; grid-row: 4; border-top: 0; padding-right: 10px; }
+.wyt.wy-side > .wy-bar { grid-column: 1; grid-row: 5; align-self: start; border-radius: 0; flex-wrap: wrap; }
 .wyt.wy-side > .wy-main { grid-column: 2; grid-row: 1 / -1; border-left: 1px solid var(--line); }
 .wyt.wy-side .wy-vals { flex-direction: column; align-items: stretch; }
 .wyt.wy-side .wy-right { margin-left: 0; }
@@ -146,7 +150,10 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 
 /* picture */
 .wy-main { flex: 1; min-height: 0; padding: 8px 16px 12px; display: flex; }
-.wy-host { flex: 1; min-width: 0; min-height: 0; position: relative; display: flex; align-items: flex-start; justify-content: center; }
+.wy-host { flex: 1; min-width: 0; min-height: 0; position: relative; display: flex; align-items: center; justify-content: center; }
+/* the picture sits in the middle of its room, up and down too (Tim, 22 Dec: "The number line should be centered"); a tall
+   picture that scrolls keeps its top in view */
+.wyt.wy-tall .wy-host { align-items: flex-start; }
 /* readable drawings (tool_read): a picture kept at its readable size scrolls in its panel rather than shrinking */
 .wyt.wy-tall .wy-main { overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
 /* A+: a slim tool (< 760 px, a band beside the deck): the Show answer button keeps its eye only, so the header fits one row */
@@ -353,6 +360,8 @@ html.aplus .wyt .wy-head.tight .wy-step { width: 44px; height: 44px; }
 /* A+ sets button color to inherit for its own chrome; the kit's accent buttons keep their readable ink (tool audit A7) */
 html.aplus .wyt .wy-eye, html.aplus .wyt .wy-seg button[aria-pressed="true"], html.aplus body .panel.wyp .ph button.wyink[aria-pressed="true"],
 html.aplus body .panel.wyp .ph button.wyhelp:hover, html.aplus .wy-mbar button.wyink[aria-pressed="true"], html.aplus .wy-mbar button.wyhelp:hover { color: var(--accent-ink); }
+/* the pressed Show me | Try it, and the round and long blue step buttons with their icons: white on blue (22 Dec: dark words on blue in A+) */
+html.aplus .wyt .wy-mode button[aria-pressed="true"], html.aplus .wyt .wy-dm .dm-next, html.aplus .wyt .wy-mode button[aria-pressed="true"] .ic, html.aplus .wyt .wy-dm .dm-next .ic { color: #fff; }
 /* the pressed eye (Hide answer) is light grey, so its words are dark ink, not the accent's white (M18: Hide was blank) */
 html.aplus .wyt .wy-eye[aria-pressed="true"] { color: var(--ink); }
 
@@ -378,6 +387,8 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-fb .wy-fbh span { color: var(--muted); font-size: 15px; margin-left: auto; }
 .wy-fb .wy-fbq { font-size: 15px; color: var(--muted); }
 .wy-fb .wy-fbtags { display: flex; flex-wrap: wrap; gap: 6px; }
+.wy-fb .wy-fbg { flex-basis: 100%; font: 700 13px var(--ui); letter-spacing: .06em; text-transform: uppercase; color: #B3261E; }
+.wy-fb .wy-fbg-good { color: #1B5E20; margin-top: 6px; }
 .wy-fb .wy-fbtags button { min-height: 44px; padding: 6px 12px; border-radius: 22px; border: 2px solid var(--line); background: var(--win2); color: var(--ink); font: 15px var(--ui); }
 .wy-fb .wy-fbtags button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .wy-fb .wy-fbctx { font-size: 13px; color: var(--muted); }
@@ -419,7 +430,8 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-b:disabled, .wy-b[aria-disabled="true"] { opacity: .45; }
 .wy-b.wy-load { background: var(--go); color: var(--go-ink); border-color: var(--go); }
 .wy-b.wy-load.done { background: var(--win); color: var(--ink); }
-.wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: inline-flex; visibility: hidden; }
+/* a hidden Steps / Answer button takes no room, so the buttons sit evenly side by side (Tim's screen, 22 Dec: a gap after Load) */
+.wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: none; }
 .wy-bar .wy-eye { min-height: 64px; border-radius: 18px; font-size: calc(19px * min(var(--z, 1), 1.2)); padding: 0 20px 0 16px; }
 .wy-bar .wy-eye svg { width: 28px; height: 28px; }
 .wy-b.wy-play { background: var(--accent-soft); border-color: var(--accent); }
@@ -519,6 +531,8 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 /* the column beside the picture: tight padding, so the controls and the bar fit a tab's height */
 .wyt.wy-side > .wy-top { padding-top: 4px; padding-bottom: 4px; }
 .wyt.wy-side > .wy-bar { padding: 6px 8px; gap: 8px; }
+html .wyt.dmstack.wy-side .wy-sg .wy-sb, html.aplus .wyt.dmstack.wy-side .wy-sg .wy-sb { width: 46px; min-width: 46px; }   /* a stepper fits its column (Jug: + went under the picture) */
+html .wyt.dmstack.wy-side .wy-sg .wy-cv { min-width: 0; }
 .wyt.wy-side .wy-bl { gap: 8px; }
 
 /* Show steps: the part this step is about (Tim, 4 Dec), a thick accent outline and glow; HTML parts get an outline */
@@ -539,6 +553,10 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wy-mrow[hidden] { display: none; }
 .wy-eqn { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 calc(36px * var(--z, 1))/1.1 var(--ui); color: var(--ink); }
 .wy-eqn:empty { visibility: hidden; }
+/* a problem with several parts: big blue circled numbers, the one on show filled */
+.wy-parts { flex: none; display: flex; gap: 8px; }
+.wy-parts button, .wyt .wy-mrow .wy-parts button { width: 48px; height: 48px; min-width: 48px; padding: 0; border: 3px solid var(--dm-blue); border-radius: 50%; background: #fff; color: var(--dm-blue); font: 700 24px/1 var(--ui); display: grid; place-items: center; cursor: pointer; }
+.wy-parts button[aria-pressed="true"], .wyt .wy-mrow .wy-parts button[aria-pressed="true"] { background: var(--dm-blue); color: #fff; }
 .eq-g { background: var(--dm-y); border: 2.5px solid var(--dm-yb); border-radius: 10px; padding: 0 12px; color: #1d2733; }
 .eq-op { padding: 0 2px; }
 .eq-a { color: var(--dm-blue); border: 3px solid var(--dm-blue); border-radius: 10px; padding: 0 12px; background: var(--win); font-weight: 800; white-space: nowrap; }
@@ -547,9 +565,22 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wy-mode button { flex: none; white-space: nowrap; box-shadow: none; display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 6px 18px; border: 0; border-radius: 26px; background: none;
   font: 700 calc(18px * var(--z, 1)) var(--ui); color: var(--muted); cursor: pointer; }
 .wy-mode button .ic { width: 18px; height: 18px; }
-.wy-mode button[aria-pressed="true"] { background: var(--dm-blue); color: #fff; }
+.wy-mode button[aria-pressed="true"], .wyt .wy-mrow .wy-mode button[aria-pressed="true"] { background: var(--dm-blue); color: #fff; }
 .wy-mi { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--line); background: var(--win); color: var(--muted); display: grid; place-items: center; cursor: pointer; }
 .wy-mi .ic { width: 22px; height: 22px; }
+/* the sister tool's button (Base-ten blocks <-> Place value chart, Tim 21 Dec): one small pill in the switch row; with no
+   Show me for the problem the row holds only it, at the right */
+.wy-swap { flex: none; display: inline-flex; align-items: center; gap: 7px; min-height: 56px; padding: 4px 16px 4px 12px; border-radius: 26px; border: 2px solid var(--line);
+  background: var(--win); color: var(--ink); font: 700 calc(17px * var(--z, 1)) var(--ui); cursor: pointer; white-space: nowrap; }
+.wy-swap .ic { width: 22px; height: 22px; color: var(--accent); }
+.wy-swap:hover { border-color: var(--accent); }
+.wy-mrow.wy-mrow-sw { justify-content: flex-end; min-height: 0; padding: 6px 10px 0; }
+/* controls in a column beside the picture (wy-side), Try it: the switch row wraps inside that column (the switch and the
+   sister tool's button ran over the picture) */
+.wy.wyt.wy-side:not(.wy-dmon) > .wy-mrow, .wy.wyt.wy-side.wy-hasdm:not(.wy-dmon) > .wy-mrow { grid-column: 1; grid-row: 1; min-width: 0; min-height: min-content; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 8px; padding: 6px 10px 2px 12px; }
+.wy.wyt.wy-side.wy-hasdm:not(.wy-dmon) > .wy-mrow .wy-eqn { flex: none; min-width: 0; max-width: 100%; justify-content: flex-start; }
+.wy.wyt.wy-side.wy-hasdm:not(.wy-dmon) > .wy-mrow .wy-hint { flex: none; align-self: stretch; }
+.wyt.wy-side > .wy-mrow.wy-mrow-sw { justify-content: flex-start; }
 .wyt.wy-dmon > .wy-main { gap: 14px; }
 .wy-dm { flex: none; width: calc(400px * var(--z, 1)); max-width: 42%; display: flex; flex-direction: column; gap: 12px; padding: 6px 4px 4px 0; }
 .wy-dm[hidden] { display: none; }
@@ -611,7 +642,7 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 /* a tool with Show me, in Try it: the buttons Show me replaced (Load, Show steps, Play) take no room, and in a side panel
    the switch row and the bar take one row each, so the picture keeps its room */
 .wyt.wy-hasdm .wy-bar .wy-b[hidden], .wyt.wy-hasdm .wy-bar .wy-eye[hidden] { display: none; }
-.wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-mrow { flex-wrap: nowrap; padding-top: 6px; min-height: 0; }
+.wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-mrow { flex-wrap: wrap; padding-top: 6px; min-height: 0; }
 .wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-eqn { flex: 1 1 auto; font-size: calc(26px * var(--z, 1)); gap: 6px; }
 .wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-mode button { padding: 6px 12px; }
 .wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-hint { font-size: calc(16px * var(--z, 1)); padding: 5px 10px; }
@@ -691,3 +722,130 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wy-dm .dm-next, .wy-dm .dm-next span { color: #fff; }
 /* a narrow panel: the equation has its own row, the switch and its buttons the row under it */
 .wyt.narrow .wy-eqn { flex-basis: 100%; min-width: 100%; }
+/* side panel, last Show me step: the buttons stay beside the card, as on every other step, so the picture does not shrink
+   when the answer comes (22 Dec; the full-width card with a row under it took half the picture at 1366 x 768) */
+.wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-card { padding: 6px 12px; line-height: 1.25; gap: 10px; }
+.wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-t { font-size: calc(19px * var(--z, 1)); }
+/* side panel, Show me: the equation, the switch, Feedback and More share one row (More used to drop to a row of its own, and
+   the picture lost that height); a long equation is written smaller instead of on two lines (tk.js eqFit) */
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow { flex-wrap: nowrap; gap: 8px; padding: 6px 10px 2px 12px; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn { font-size: calc(32px * var(--z, 1) * var(--eqs, 1)); gap: 8px; flex-wrap: nowrap; white-space: nowrap; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn > * { flex: none; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mode button { padding: 6px 12px; }
+/* with the sister tool's button (Counters / Blocks) in the row too: the equation has the first row, the buttons the second */
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-swap) { flex-wrap: wrap; row-gap: 4px; justify-content: center; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-swap) .wy-eqn { flex-basis: 100%; }
+/* the step dots give way first: Next step is never cut off at the side */
+.wy-dm .dm-dots { flex: 0 1 auto; min-width: 0; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.wy-dm .dm-next { flex: none; }
+.wyt:not(.dmstack) .wy-dm .dm-next { padding: 0 16px 0 10px; }
+.wyt:not(.dmstack) .wy-dm .dm-next .ic { width: 26px; height: 26px; }
+/* the last step: Why and Class echo big enough to read from a seat */
+.wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-t { font-size: calc(21px * var(--z, 1)); }
+.wyt.dmstack .wy-dm .dm-whyl, .wyt.dmstack .wy-dm .dm-echo { font-size: .86em; line-height: 1.25; margin-top: 5px; padding-top: 5px; }
+.wyt.dmstack .wy-dm .dm-whyl + .dm-echo { margin-top: 2px; padding-top: 0; }
+/* a tall picture in a side panel (def.dmBeside): the step card, the buttons and Play steps in a column beside it */
+.wyt.dmstack.wy-dmside.wy-dmon > .wy-main { flex-direction: row; gap: 10px; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm, .wyt.dmstack.wy-dmside.wy-dmon .wy-dm:has(.dm-card) { display: flex; flex-direction: column; align-items: stretch; width: 47%; max-width: 47%; gap: 8px; padding: 4px 8px 6px 0; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card { flex: 0 1 auto; order: 0; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-nav { order: 1; margin-top: auto; flex-direction: row; justify-content: space-between; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-next { flex: 1; justify-content: center; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card .dm-t { font-size: calc(23px * var(--z, 1)); line-height: 1.35; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card { padding: 12px 14px; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-play { order: 2; }
+
+/* ---------- readability (Tim's audit 6, 22 Dec): words that could not be read ---------- */
+/* Dark, Show me: the answer step was pale words on a pale card (the rule above looks for html.dark, which is never set);
+   answers in the light blue of base10's answers. Buttons keep the strong blue under white words */
+html[data-tk-theme="dark"] .dm-card.ans { background: #17301f; }
+html[data-tk-theme="dark"] :is(.dm-whyl, .dm-echo, .dm-rhyme) { color: var(--ink); }
+html[data-tk-theme="dark"] .wyt :is(.eq-a, .dm-a, .dm-echo b, .dm-play:not([aria-pressed="true"]), .dm-allb, .dm-opt[aria-pressed="true"]) { color: #7fb0f0; border-color: #7fb0f0; }
+html[data-tk-theme="dark"] .wyt .fs-pills .fs-pill:not([aria-pressed="true"]) { color: #1565C0; }
+html[data-tk-theme="dark"] .wyt .cu-hint { fill: #7fb0f0; }
+html[data-tk-theme="dark"] .wyt .cu-add { stroke: #7fb0f0; }
+html[data-tk-theme="dark"] .wyt :is(.pw-lab.w, .pw-lab.c1) { fill: #4cc38a; }
+html[data-tk-theme="dark"] .wyt :is(.pw-lab.c0, .cs-qt) { fill: #f29a45; }
+html[data-tk-theme="dark"] :is(#p-shapes3d g[data-lab], #p-barmodel g[data-m="land"]) > text:is([fill="#1857b8"], [fill="var(--dm-blue)"]) { fill: #7fb0f0; }
+html[data-tk-theme="dark"] #p-array svg [stroke="#6B6158"] { stroke: #9eabba; }
+html[data-tk-theme="dark"] .cs-dm :is([stroke="#1857b8"], [stroke="var(--dm-blue, #1857b8)"]) { stroke: #7fb0f0; }
+/* Dark: pictures drawn in fixed dark ink get the same cream card as Compare, Tangram and Time line, with the light tokens inside */
+html[data-tk-theme="dark"] .panel:is(#p-rounding, #p-expr, #p-roman, #p-shapehunt, #p-walkedge, #p-sortc, #p-fracamount, #p-scale:has(.wy-dmon)) .wy-psvg svg { background: #F6F3EC; border-radius: 14px; }
+html[data-tk-theme="dark"] .panel:is(#p-rounding, #p-expr, #p-roman, #p-shapehunt, #p-walkedge, #p-sortc, #p-fracamount, #p-scale:has(.wy-dmon), #p-barbuilder) .wy-psvg svg {
+  --win: #fff; --win2: #f7f6f2; --ink: #1f2a37; --muted: #5d6877; --line: #dcdfe4; --accent: #2f6fbd; --accent-ink: #fff; --accent-soft: #e3edfa; --q: #a9560b; --q-soft: #fff3e6; }
+/* gray, orange and green words on white or cream: the next darker shade of the same color (3:1 before, 4.5:1 now) */
+.wyt .wy-psvg svg text[fill="#8a93a0"] { fill: #5d6877; }
+html[data-tk-theme="dark"] #p-order .wy-psvg svg text[fill="#8a93a0"] { fill: #9eabba; }
+.panel:is(#p-pour, #p-pourfill) .wy-psvg svg text[fill="#e07a1f"] { fill: #b0560d; }
+.wyt .wy-psvg svg text:is(.cp-t, .mf-t)[fill="#C77A1E"] { fill: #9A5B10; }
+.wyt .wy-psvg svg text:is(.cp-t, .mf-t)[fill="#4E8A35"] { fill: #3F742A; }
+.wyt .sh-badge circle[style*="1E88E5"] { fill: #1565C0 !important; }
+.wyt .pv-head .t-muted { fill: var(--ink); }
+#p-expr .wy-psvg svg text[fill="#9aa3ad"] { fill: #67717d; }
+#p-walkedge .wy-psvg svg text[fill="#1e8a4c"] { fill: #1a7a43; }
+/* Plot and join: the unit under the line sat on the last number */
+#p-linegraph .wy-psvg svg text[text-anchor="end"][font-size="24"][font-weight="800"] { transform: translateY(8px); }
+/* Sort circles: the set names sat on the card's top edge */
+#p-sortc .wy-psvg svg > text[y="34"] { transform: translateY(-13px); }
+/* controls beside the picture in a side panel: the - and + ran over the edge of the picture */
+.wyt.wy-side > .wy-top { padding-left: 8px; padding-right: 8px; }
+.wyt.wy-side > .wy-top .wy-sg { padding: 2px; gap: 1px; } .wyt.wy-side > .wy-top .wy-cv { min-width: 52px; padding: 0 2px; }
+.wyt.wy-side > .wy-top .wy-seg button { padding: 0 9px; }
+/* Dark, Try it: the "Not yet" hint was pale words on a cream card, for the same reason */
+html[data-tk-theme="dark"] .tr-card.bad { background: #3a2a14; }
+html[data-tk-theme="dark"] .tr-card.bad .tr-msg b { color: #f29a45; }
+html[data-tk-theme="dark"] .tr-of { color: #b8c4d2; }
+html[data-tk-theme="dark"] .tr-ok { color: #4cc38a; }
+html[data-tk-theme="dark"] .wyt :is(.tr-s, .eq-box.wr) { color: #7fb0f0; }
+html[data-tk-theme="dark"] .wyt .tr-s.bad { color: #f29a45; }
+/* a tool open on the problem: its round "bigger" handle sat on the word More */
+.panel.wyp:not([data-docked="1"]) .wy-bar { padding-right: 48px; }
+
+/* a thin panel (an upright tablet): the step card on its own full row, the buttons in one row under it, the sum on its own row */
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) { grid-template-columns: auto minmax(0, 1fr); }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-card { grid-column: 1 / -1; grid-row: 1; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-nav { grid-column: 1; grid-row: 2; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-play { grid-column: 2; grid-row: 2; min-height: 58px; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-opt { grid-column: 1 / -1; grid-row: 3; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mrow { flex-wrap: wrap; justify-content: center; gap: 6px; padding: 6px 6px 2px; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mrow .wy-eqn { flex: 1 1 100%; justify-content: center; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mode button { padding: 6px 8px; font-size: 15px; }
+/* ---- Try it, one step at a time: the task card, its boxes, the number keys (tk.js tryHTML) */
+.wyt .wy-dm:focus, .wyt .wy-dm:focus-visible { outline: none !important; box-shadow: none; }
+.nl-dot circle { fill: var(--dm-blue); } .nl-dot .halo { fill: rgba(24, 87, 184, .14); stroke: var(--dm-blue); stroke-width: 2.5; stroke-dasharray: 6 5; }
+.tr-of { display: block; font-size: .62em; line-height: 1.3; font-weight: 700; color: #4a5a6c; }
+.tr-ok { color: var(--dm-gb); } .tr-card .dm-n .ic { width: 28px; height: 28px; color: #fff; }
+.tr-msg { display: block; font-weight: 600; } .tr-msg b, .tr-card.bad .tr-msg b { color: #b4530a; }
+.tr-card.bad { border-left-color: var(--dm-ob); background: #fff4e6; }
+.tr-s { display: inline-grid; place-items: center; min-width: 1.9em; min-height: 1.45em; padding: 0 .35em; margin: 1px 2px; border: 2.5px solid var(--ink); border-radius: 10px; background: var(--win); color: var(--dm-blue); font: inherit; font-weight: 800; line-height: 1.2; cursor: pointer; vertical-align: middle; }
+.tr-s.on { border-color: var(--dm-blue); box-shadow: 0 0 0 3px rgba(24, 87, 184, .22); }
+.tr-s.bad { border: 2.5px dashed var(--dm-ob); color: #b4530a; }
+.dm-a:has(.tr-s), .dm-o:has(.tr-s), .dm-g:has(.tr-s), .dm-p:has(.tr-s), .dm-fb:has(.tr-s) { background: none; border: 0; padding: 0; white-space: normal; color: inherit; }
+.fr:has(.tr-s) > span { padding: 2px 0; }
+.tr-pad { display: flex; gap: 6px; }
+.tr-pad button { flex: 1 1 0; min-width: 0; min-height: 50px; display: grid; place-items: center; border: 2px solid var(--line); border-radius: 12px; background: var(--win); color: var(--ink); font: 700 24px var(--ui); cursor: pointer; touch-action: manipulation; }
+.tr-pad button:active { background: var(--accent-soft); border-color: var(--dm-blue); }
+.tr-pad.tr-pick button { font-size: 22px; min-width: max-content; padding: 0 8px; } .tr-pad.tr-pick button[aria-pressed="true"] { background: var(--dm-blue); border-color: var(--dm-blue); color: #fff; }
+.eq-box.wr { display: inline-grid; place-items: center; width: auto; min-width: 1.6em; padding: 0 10px; color: var(--dm-blue); font-weight: 800; line-height: 1; }
+.wyt:not(.dmstack) .tr-pad { flex-wrap: wrap; } .wyt:not(.dmstack) .tr-pad button { flex: 1 0 17%; min-height: 56px; } .wyt:not(.dmstack) .tr-pad.tr-pick button { flex-basis: 40%; }
+.wyt.dmstack .wy-dm:has(.tr-card) .tr-pad { grid-column: 1 / -1; grid-row: 4; }
+.wyt.dmstack .wy-dm:has(.tr-card) .dm-card { padding: 6px 12px; min-height: 84px; }
+.wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .tr-pad { grid-row: 2; flex-wrap: wrap; } .wyt.dmstack.wy-thin .tr-pad button { flex: 1 0 14%; min-height: 46px; }
+.wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-nav { grid-column: 1 / -1; grid-row: 3; } .wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-next { flex: 1; justify-content: center; }
+.wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-play { grid-column: 1 / -1; grid-row: 4; }
+.wyt.dmstack.wy-dmside.wy-dmon .tr-pad { order: 1; flex-wrap: wrap; } .wyt.dmstack.wy-dmside.wy-dmon .tr-pad button { flex: 1 0 17%; min-height: 46px; }
+/* while the keys show, the picture to look at keeps as much room as it can: the sum is in the card already, everything a size smaller */
+.wyt.dmstack:has(.tr-pad) .wy-dm .dm-t { line-height: 1.25; } .wyt.dmstack:has(.tr-pad) .tr-of { line-height: 1.1; }
+@media (max-height: 900px) { .wyt.dmstack.wy-thin:has(.tr-pad) .wy-eqn { display: none; } }
+ .wyt.dmstack.wy-thin:has(.tr-pad) .wy-mrow { padding: 4px 6px 0; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.wy-mode button, .wy-mi) { min-height: 44px; height: 44px; }
+.wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm { gap: 6px; padding-bottom: 6px; } .wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-t { font-size: calc(18px * var(--z, 1)); }
+.wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-card { padding: 5px 10px; min-height: 0; } .wyt.dmstack.wy-thin .tr-pad button { min-height: 44px; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.dm-back, .dm-next) { min-height: 46px; height: 46px; }
+.wyt.dmstack.wy-thin:has(.tr-pad) .tr-s { min-height: 1.35em; margin: 0 2px; }
+html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dark .tr-of, .wyt.dark .tr-of { color: #b8c4d2; }
+/* parts of a problem: the switch goes to the next line rather than off the side */
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-parts) { flex-wrap: wrap; row-gap: 4px; justify-content: center; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-parts) .wy-eqn { flex: 0 1 auto; min-width: 0; padding: 0 12px; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-parts)::before { content: ''; order: 1; flex: 0 0 100%; height: 0; }      /* numbers and sum on line 1, all the buttons together on line 2 */
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-parts) > :is(.wy-mode, .wy-mi) { order: 2; }
+.wyt.wy-dmon:not(.dmstack):not(.narrow) .wy-mrow:has(.wy-parts):not(:has(.wy-parts button:nth-child(5))) { flex-wrap: nowrap; }
+.wyt.wy-dmon:not(.dmstack):not(.narrow) .wy-mrow:has(.wy-parts):not(:has(.wy-parts button:nth-child(5))) .wy-eqn { flex: 1 1 0; min-width: 0; padding: 0 4px; }
+.dm-fin { display: block; margin-top: 4px; }

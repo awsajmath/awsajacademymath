@@ -81,7 +81,7 @@ L = dict(
         dict(stars=2, prompt="Count each picture. Write the smallest number and the greatest number.", svg=__import__("defs._yb18", fromlist=["labeled"]).labeled([b10(23, s=14), b10(45, s=14), b10(55, s=14), b10(18, s=14)], gap=40),
              work=eqs("Smallest: {S} &nbsp; Greatest: {S}"), a="23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C)."),
         dict(stars=2, prompt="Write from smallest to greatest.", svg=__import__("defs._yb18", fromlist=["cards"]).cards([31, 42, 29, 36, 9], w=90, h=80, fs=40, gap=16), work=slots(5), a="9, 29, 31, 36, 42"),
-        dict(stars=3, prompt="Tiny says: “The number with more ones is always the greatest.” Always, sometimes or never?",
+        dict(stars=3, prompt="Dhiyab says: “The number with more ones is always the greatest.” Always, sometimes or never?",
              work='<p class="frame"><span class="pick">Always</span> <span class="pick">Sometimes</span> <span class="pick">Never</span></p>' + lines(1),
              a="Sometimes. 24 &gt; 21 (more ones, same tens), but 19 &lt; 31 (more ones, fewer tens)."),
         dict(stars=3, prompt="Use two cards to make a number. Make 3 different numbers. Write them from smallest to greatest.", svg=cards([4, 9, 2]),
@@ -205,7 +205,7 @@ L["youdo"][7]["svg"] = _bc([4, 9, 2], w=110, h=130, fs=56, gap=26)
 
 WARM4 = [
     _calc("6 + 4 + 3 =", "13", "Addition", "fluency"),
-    _Wm(_wq("How much is shaded?", _rp([1, 1, 1, 1], shaded=(0,), w=240, h=80), "{B}"), "1 quarter", "How much is shaded?", "Fractions", "last week"),   # off-grade audit 27 Nov: was 1 third (thirds are 2.G.A.3; Grade 1 has halves and quarters, 1.G.A.3)
+    _Wm(_wq("How much is shaded?", _rp([1, 1, 1, 1], shaded=(0,), w=240, h=80), "{B} fourth"), "1 fourth", "How much is shaded?", "Fractions", "last week"),   # off-grade audit 27 Nov: was 1 third (thirds are 2.G.A.3; Grade 1 has halves and quarters, 1.G.A.3)
     _Wm(_big("8 + {B} = 10"), "2", "8 + ___ = 10", "Bonds to 10", "last month"),
     _Wm(_wq("What number is the arrow on?", _nl100(40), "{B}"), "40", "What number is the arrow on?", "Number line", "last term"),
 ]
@@ -229,7 +229,7 @@ _up(L, {
               dict(intro="In this problem the tens are the same.", tools=[NL(60, 70, 68, 61, 64)]),
               dict(intro="In this problem we count 4 pictures.", tools=[BU(23), BU(45), BU(55), BU(18)]),
               dict(intro="In this problem we order 5 numbers.", tools=[NL(0, 50, 31, 42, 29, 36, 9)]),
-              dict(intro="In this problem we check Tiny's idea.", tools=[BU(24), BU(21), BU(19), BU(31)]),
+              dict(intro="In this problem we check Dhiyab's idea.", tools=[BU(24), BU(21), BU(19), BU(31)]),
               dict(intro="In this problem we make numbers from cards.", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 49}])],
     "exit": [dict(intro="In this problem we order greatest first.", steps=["Most tens: 73 and 70 (7 tens).", "73 is greater than 70.", "Write 73, 70, 37."]),
              dict(intro="In this problem we order smallest first.", steps=["8 has 0 tens: smallest.", "Then 58, then 85.", "Write 8, 58, 85."])],
@@ -320,7 +320,7 @@ warm_guides(L, [
       "Frame: “The arrow is on ___.”", "Put a finger on the arrow. Go straight down.", "Writing 30 or 50. Response: “Go straight down from the arrow.”", [NL(0, 100, step=10, marks=[40])],
       S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 40."], ["Draw 4 sticks of 10.", "Count in 10s: 10, 20, 30, 40."], "“Count in 10s to the arrow: 40.”", [NL(0, 100, step=10, marks=[40])])),
 ])
-L["warm4"][1]["a"] = "1 quarter"  # no slash fraction on the answer slide
+L["warm4"][1]["a"] = "1 fourth"  # no slash fraction on the answer slide
 
 
 # ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its

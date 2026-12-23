@@ -1,0 +1,461 @@
+{
+ "pre-0": {
+  "goal": "We find: 1 kilogram = ? grams.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kilogram = 1,000 grams."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kilogram = 1,000 grams.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kilogram = 1,000 grams."
+ },
+ "wedo-3": {
+  "goal": "We decide: which is heavier: 900 g or 1 kg?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "1,000 has more digits than 900, so 1,000 is greater.",
+   "So circle 1 kg. It is heavier."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 kg is 1,000 g.",
+   "1,000 is greater than 900."
+  ],
+  "answer": "1 kg is heavier than 900 g."
+ },
+ "exit-1": {
+  "goal": "We find: the heavier mass, 900 g or 1 kg, and 1 kg = ? g.",
+  "steps": [
+   "Use the same unit. Change 1 kg to g.",
+   "1 kg is ten groups of 100 g.",
+   "900 g is nine groups of 100 g.",
+   "Ten groups is more than nine groups.",
+   "So 1 kg = 1,000 g. Circle 1 kg. It is heavier."
+  ],
+  "why": "Use the same unit first. 1,000 g is more than 900 g.",
+  "say": [
+   "1 kg is 1,000 g.",
+   "1,000 is greater than 900.",
+   "1 kg is heavier."
+  ],
+  "answer": "1 kg = 1,000 g, so 1 kg is heavier than 900 g."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 10 = ?",
+  "steps": [
+   "1,000 is 10 hundreds.",
+   "Split 1,000 into 10 equal parts: 100 in each.",
+   "So 1,000 ÷ 10 = 100."
+  ],
+  "why": "10 × 100 = 1,000.",
+  "say": [
+   "10 hundreds make 1,000.",
+   "1,000 ÷ 10 = 100."
+  ],
+  "answer": "1,000 ÷ 10 = 100."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 6 and 7. It has gone past 6. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 6:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 6.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 6.",
+   "It is 6:15."
+  ],
+  "answer": "The time is 6:15."
+ },
+ "exit-0": {
+  "goal": "We find: what 1 interval is worth, then the mass.",
+  "steps": [
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. Share 1,000 g into 10 equal steps.",
+   "Start at 1 kg. Count on 5 steps.",
+   "So 1 interval is 100 g. 5 steps of 100 g make 500 g past 1 kg. The mass is 1 kg 500 g."
+  ],
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
+  "say": [
+   "1 interval is 100 g.",
+   "I start at 1 kg.",
+   "I count on 5 steps.",
+   "The mass is 1 kg 500 g."
+  ],
+  "answer": "Each interval is 100 g. The mass is 1 kg 500 g.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["ring", 8, 118, 76, 42], ["ring", 388, 118, 76, 42]], "crop": [0, 8, 472, 168]}, [{"k": "own", "marks": [["path", "M46,104 Q65,124 84,104", "o"], ["path", "M84,104 Q103,124 122,104", "o"], ["path", "M122,104 Q141,124 160,104", "o"], ["path", "M160,104 Q179,124 198,104", "o"], ["path", "M198,104 Q217,124 236,104", "o"], ["path", "M236,104 Q255,124 274,104", "o"], ["path", "M274,104 Q293,124 312,104", "o"], ["path", "M312,104 Q331,124 350,104", "o"], ["path", "M350,104 Q369,124 388,104", "o"], ["path", "M388,104 Q407,124 426,104", "o"], ["t", 103.0, 128, "?", "k", 24], ["t", 141.0, 128, "?", "k", 24], ["t", 179.0, 128, "?", "k", 24], ["t", 217.0, 128, "?", "k", 24], ["t", 255.0, 128, "?", "k", 24], ["t", 293.0, 128, "?", "k", 24], ["t", 331.0, 128, "?", "k", 24], ["t", 369.0, 128, "?", "k", 24]], "crop": [0, 8, 472, 168]}, {"k": "eq", "rows": ["1,000 ÷ 10 = ?"]}], {"k": "own", "marks": [["dot", 46, 86, "r"], ["path", "M46,104 Q65,124 84,104", "o"], ["path", "M84,104 Q103,124 122,104", "o"], ["path", "M122,104 Q141,124 160,104", "o"], ["path", "M160,104 Q179,124 198,104", "o"], ["path", "M198,104 Q217,124 236,104", "o"], ["t", 65.0, 121, "1", "k", 24], ["t", 103.0, 121, "2", "k", 24], ["t", 141.0, 121, "3", "k", 24], ["t", 179.0, 121, "4", "k", 24], ["t", 217.0, 121, "5", "k", 24]], "crop": [0, 8, 472, 168]}, [{"k": "own", "marks": [["path", "M46,104 Q65,124 84,104", "o"], ["path", "M84,104 Q103,124 122,104", "o"], ["path", "M122,104 Q141,124 160,104", "o"], ["path", "M160,104 Q179,124 198,104", "o"], ["path", "M198,104 Q217,124 236,104", "o"], ["t", 84, 123, "100", "k", 19], ["t", 122, 123, "200", "k", 19], ["t", 160, 123, "300", "k", 19], ["t", 198, 123, "400", "k", 19], ["t", 236, 123, "500", "b", 19]], "crop": [0, 8, 472, 168]}, {"k": "gk", "p": [["eq", "1 kg + 500 g = {b:1 kg 500 g}", 30]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 3 kg."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "The pointer is on a label.",
+   "I read the label.",
+   "The mass is 3 kg."
+  ],
+  "answer": "3 kg"
+ },
+ "ido-1": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. The 10 steps are all the same size.",
+   "So 1,000 ÷ 10 = 100. Each interval is worth 100 g."
+  ],
+  "why": "The 10 equal steps share the jump from 1 kg to 2 kg.",
+  "say": [
+   "I count the steps, not the marks.",
+   "1,000 ÷ 10 = 100."
+  ],
+  "answer": "Each interval is 100 g."
+ },
+ "youdo-4": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 2 kg and 3 kg. There are 5 small steps between them.",
+   "From 2 kg to 3 kg is 1,000 g. The 5 steps are all the same size.",
+   "So 1,000 ÷ 5 = 200. Each interval is worth 200 g."
+  ],
+  "why": "The 5 equal steps share the jump from 2 kg to 3 kg.",
+  "say": [
+   "I count the steps, not the marks.",
+   "1,000 ÷ 5 = 200."
+  ],
+  "answer": "Each interval is 200 g."
+ },
+ "ido-2": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "Find 2 labeled marks: 2 kg and 3 kg. There are 10 small steps between them.",
+   "From 2 kg to 3 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 2 kg. Count on 1 step of 100 g.",
+   "So 1 step of 100 g makes 100 g past 2 kg. The mass is 2 kg 100 g."
+  ],
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
+  "say": [
+   "Each step is 100 g.",
+   "I start at 2 kg.",
+   "I count on 1 step.",
+   "The mass is 2 kg 100 g."
+  ],
+  "answer": "2 kg 100 g"
+ },
+ "wedo-0": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 1 kg. Count on 5 steps of 100 g.",
+   "So 5 steps of 100 g make 500 g past 1 kg. The mass is 1 kg 500 g."
+  ],
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
+  "say": [
+   "Each step is 100 g.",
+   "I start at 1 kg.",
+   "I count on 5 steps.",
+   "The mass is 1 kg 500 g."
+  ],
+  "answer": "1 kg 500 g"
+ },
+ "wedo-1": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 1 kg. Count on 3 steps of 100 g.",
+   "So 3 steps of 100 g make 300 g past 1 kg. The mass is 1 kg 300 g."
+  ],
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
+  "say": [
+   "Each step is 100 g.",
+   "I start at 1 kg.",
+   "I count on 3 steps.",
+   "The mass is 1 kg 300 g."
+  ],
+  "answer": "1 kg 300 g"
+ },
+ "youdo-1": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 1 kg. Count on 7 steps of 100 g.",
+   "So 7 steps of 100 g make 700 g past 1 kg. The mass is 1 kg 700 g."
+  ],
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
+  "say": [
+   "Each step is 100 g.",
+   "I start at 1 kg.",
+   "I count on 7 steps.",
+   "The mass is 1 kg 700 g."
+  ],
+  "answer": "1 kg 700 g"
+ },
+ "youdo-3": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "Find 2 labeled marks: 2 kg and 3 kg. There are 10 small steps between them.",
+   "From 2 kg to 3 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 3 kg. Count on 4 steps of 100 g. The steps after 3 kg are the same size.",
+   "So 4 steps of 100 g make 400 g past 3 kg. The mass is 3 kg 400 g."
+  ],
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
+  "say": [
+   "Each step is 100 g.",
+   "I start at 3 kg.",
+   "I count on 4 steps.",
+   "The mass is 3 kg 400 g."
+  ],
+  "answer": "3 kg 400 g"
+ },
+ "youdo-5": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "Find 2 labeled marks: 2 kg and 3 kg. There are 5 small steps between them.",
+   "From 2 kg to 3 kg is 1,000 g. 5 steps make 1,000 g. Count in 200s up to 1,000. Each step is 200 g.",
+   "Start at 2 kg. Count on 3 steps of 200 g.",
+   "So 3 steps of 200 g make 600 g past 2 kg. The mass is 2 kg 600 g."
+  ],
+  "why": "The 5 equal steps share 1,000 g. We count on from the last label.",
+  "say": [
+   "Each step is 200 g.",
+   "I start at 2 kg.",
+   "I count on 3 steps.",
+   "The mass is 2 kg 600 g."
+  ],
+  "answer": "2 kg 600 g"
+ },
+ "pre-2": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 300 g."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "The pointer is on a label.",
+   "I read the label.",
+   "The mass is 300 g."
+  ],
+  "answer": "300"
+ },
+ "youdo-0": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 2 kg."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "The pointer is on a label.",
+   "I read the label.",
+   "The mass is 2 kg."
+  ],
+  "answer": "2 kg"
+ },
+ "warm-2": {
+  "goal": "We find: 81 − 47.",
+  "steps": [
+   "Write 81 over 47, ones under ones.",
+   "Ones: 1 is less than 7. Exchange 1 ten: 11 − 7 = 4.",
+   "Tens: 8 is now 7. 7 − 4 = 3.",
+   "So 81 − 47 = 34."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "11 − 7 = 4.",
+   "81 − 47 = 34."
+  ],
+  "answer": "81 − 47 = 34."
+ },
+ "youdo-2": {
+  "goal": "We decide: 5 g or 5 kg?",
+  "steps": [
+   "5 g is about 5 paper clips. That is light.",
+   "5 kg is 5 big bags of rice. That is heavy.",
+   "A pencil is light.",
+   "So circle g. A pencil is about 5 g."
+  ],
+  "why": "We use grams for light things and kilograms for heavy things.",
+  "say": [
+   "A pencil is light.",
+   "Light things: grams.",
+   "Circle g."
+  ],
+  "answer": "The unit is g: a pencil has a mass of 5 g."
+ },
+ "warm-3": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "600 + 100 = 700.",
+   "700 + 100 = 800.",
+   "Each number is 100 more. We count in 100s.",
+   "So 800 + 100 = 900. Write 900."
+  ],
+  "why": "We count in 100s, so each number is 1 hundred more.",
+  "say": [
+   "Count in 100s.",
+   "600, 700, 800, 900."
+  ],
+  "answer": "The next number is 900.",
+  "pic": {
+   "fp": "xl3pek",
+   "see": [
+    ["Read the numbers. 600, 700, 800. One box is empty.", {"k": "own", "marks": [["ring", 246, 6, 76, 56]]}],
+    ["Go from 600 to 700. How much more is it?", {"k": "own", "marks": [["path", "M50,4 Q84.0,-24 118,4", "r"], ["t", 84, -26, "?", "r", 20]], "crop": [0, -46, 328, 116]}],
+    ["It is 100 more. Go from 700 to 800. How much more?", {"k": "own", "marks": [["path", "M50,4 Q84.0,-24 118,4", "r"], ["t", 84.0, -24.7, "+100", "r", 21], ["path", "M130,4 Q164.0,-24 198,4", "r"], ["t", 164, -26, "?", "r", 20]], "crop": [0, -46, 328, 116]}],
+    ["It is 100 more again. We count in 100s.", {"k": "own", "marks": [["path", "M50,4 Q84.0,-24 118,4", "r"], ["t", 84.0, -24.7, "+100", "r", 21], ["path", "M130,4 Q164.0,-24 198,4", "r"], ["t", 164.0, -24.7, "+100", "r", 21]], "crop": [0, -46, 328, 116]}],
+    ["So make one more jump of 100. Write the next number.", {"k": "own", "marks": [["path", "M50,4 Q84.0,-24 118,4", "r"], ["t", 84.0, -24.7, "+100", "r", 21], ["path", "M130,4 Q164.0,-24 198,4", "r"], ["t", 164.0, -24.7, "+100", "r", 21], ["path", "M210,4 Q244.0,-24 278,4", "r"], ["t", 244.0, -24.7, "+100", "r", 21], ["t", 284, 34, "?", "r", 26]], "crop": [0, -46, 328, 116]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "fill": ["900"]
+ },
+ "wedo-2": {
+  "goal": "We find: where the arrow for 1 kg 300 g goes.",
+  "steps": [
+   "From 1 kg to 2 kg there are 10 equal spaces.",
+   "1 space is 100 g.",
+   "Start at 1 kg. Count 100, 200, 300.",
+   "So draw the arrow to the 3rd mark after 1 kg."
+  ],
+  "why": "Each space is 100 g, so 300 g is 3 spaces.",
+  "say": [
+   "1 space is 100 g.",
+   "Start at 1 kg.",
+   "Count 100, 200, 300."
+  ],
+  "answer": "The arrow is on the 3rd mark after 1 kg.",
+  "pic": {
+   "fp": "1n1hhmo",
+   "make": [
+    ["Make a paper strip from 1 kg to 2 kg. Fold it into 10 equal spaces. Put a counter on 1 kg.", {"k": "own", "marks": [["dot", 46, 86, "r"]]}],
+    ["Think: 1 kg is 1,000 g. 10 equal weights make 1,000 g. How many g is 1 weight?", {"k": "bar", "rows": [{"top": "1 kg = 1,000 g", "n": [10, 100, "?", "o"]}]}],
+    ["1 weight is 100 g. Move the counter 1 space on the strip for each 100 g.", [{"k": "bar", "rows": [{"top": "1 kg = 1,000 g", "n": [10, 100, "100", "o"]}]}, {"k": "own", "marks": [["dot", 84, 86, "r"], ["arrow", 50, 56, 82, 56, "r"], ["t", 66, 36, "100 g", "r", 20]]}]],
+    ["Keep moving until you have 300 g more than 1 kg. Put the arrow there.", {"k": "own", "marks": [["dot", 84, 86, "r"], ["arrow", 50, 56, 82, 56, "r"], ["t", 66, 36, "100 g", "r", 20], ["arrow", 88, 56, 112, 56, "r"], ["t", 140, 54, "?", "r", 20]]}]
+   ],
+   "see": [
+    ["Look at the line. It starts at 1 kg. It ends at 2 kg.", {"k": "own", "marks": [["ring", 2, 118, 88, 40], ["ring", 382, 118, 88, 40]], "crop": [-6, 0, 484, 164]}],
+    ["There are 10 equal spaces. 1 kg is 1,000 g. How many g is 1 space?", {"k": "own", "marks": [["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65, 34, "?", "r", 20], ["path", "M46,4 V-4 H426 V4", "b"], ["t", 300, 16, "1,000 g", "b", 20]], "crop": [0, -12, 472, 172]}],
+    ["1 space is 100 g. The first mark is 1 kg 100 g.", {"k": "own", "marks": [["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21]]}],
+    ["1 kg 300 g is 300 g more than 1 kg. Count in 100s: 100, 200, ...", {"k": "own", "marks": [["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21], ["path", "M84,64 Q103.0,32 122,64", "r"], ["t", 103.0, 33.3, "200", "r", 21], ["t", 146, 38, "?", "r", 20]]}],
+    ["So count one more space. Draw the arrow to that mark.", {"k": "own", "marks": [["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21], ["path", "M84,64 Q103.0,32 122,64", "r"], ["t", 103.0, 33.3, "200", "r", 21], ["t", 146, 38, "?", "r", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65, 34, "?", "r", 20], ["path", "M46,4 V-4 H426 V4", "b"], ["t", 300, 16, "1,000 g", "b", 20]], "crop": [0, -12, 472, 172]},
+    {"k": "own", "marks": [["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21]]},
+    {"k": "own", "marks": [["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21], ["path", "M84,64 Q103.0,32 122,64", "r"], ["t", 103.0, 33.3, "200", "r", 21], ["t", 146, 38, "?", "r", 20]]},
+    {"k": "own", "marks": [["path", "M46,64 Q65,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 19], ["path", "M84,64 Q103,32 122,64", "r"], ["t", 103.0, 33.3, "200", "r", 19], ["path", "M122,64 Q141,32 160,64", "r"], ["t", 141.0, 33.3, "300", "b", 19], ["arrow", 160, 156, 160, 106, "b"], ["t", 240, 140, "1 kg 300 g", "b", 22]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: where the arrow for 1 kg 800 g goes.",
+  "steps": [
+   "Each space is 100 g.",
+   "The middle mark is 5 spaces. It is 1 kg 500 g.",
+   "Count on from 500: 600, 700, 800.",
+   "So draw the arrow to the 8th mark after 1 kg."
+  ],
+  "why": "Each space is 100 g, so 800 g is 8 spaces.",
+  "say": [
+   "Each space is 100 g.",
+   "The middle is 500 g.",
+   "Count on to 800 g."
+  ],
+  "answer": "The arrow is on the 8th mark after 1 kg.",
+  "pic": {
+   "fp": "1n1lc9x",
+   "make": [
+    ["Make a paper strip from 1 kg to 2 kg. It has 10 spaces of 100 g. Put a counter on 1 kg.", {"k": "own", "marks": [["dot", 46, 86, "r"]]}],
+    ["Fold the strip in half. How many g is the fold after 1 kg?", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["t", 236, 38, "?", "b", 22]]}],
+    ["Half of 1,000 g is 500 g. Move the counter to the fold.", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["t", 236, 38, "500 g", "b", 20], ["dot", 236, 86, "r"]]}],
+    ["Move on in 100s until you have 800 g. Put the arrow there.", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["t", 236, 38, "500 g", "b", 20], ["dot", 236, 86, "r"], ["arrow", 244, 58, 290, 58, "r"], ["t", 316, 56, "?", "r", 20]]}]
+   ],
+   "see": [
+    ["Look at the line. It starts at 1 kg. Each space is 100 g.", {"k": "own", "marks": [["ring", 2, 118, 88, 40], ["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21]], "crop": [-6, 0, 484, 164]}],
+    ["Find the middle mark. It is 5 spaces after 1 kg. How many g is that?", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 30, "?", "b", 22]]}],
+    ["5 spaces of 100 g is 500 g. The middle is 1 kg 500 g.", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20]]}],
+    ["We need 800 g. Go on in 100s: 600, ...", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20], ["path", "M236,64 Q255.0,32 274,64", "r"], ["t", 255.0, 33.3, "600", "r", 21], ["t", 300, 38, "?", "r", 20]]}],
+    ["So count on to 800 g. Draw the arrow to that mark.", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20], ["path", "M236,64 Q255.0,32 274,64", "r"], ["t", 255.0, 33.3, "600", "r", 21], ["t", 300, 38, "?", "r", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 2, 118, 88, 40], ["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21]], "crop": [-6, 0, 484, 164]},
+    {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20]]},
+    {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20], ["path", "M236,64 Q255.0,32 274,64", "r"], ["t", 255.0, 33.3, "600", "r", 21], ["t", 300, 38, "?", "r", 20]]},
+    {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20], ["path", "M236,64 Q255,32 274,64", "r"], ["t", 255.0, 33.3, "600", "r", 19], ["path", "M274,64 Q293,32 312,64", "r"], ["t", 293.0, 33.3, "700", "r", 19], ["path", "M312,64 Q331,32 350,64", "r"], ["t", 331.0, 33.3, "800", "b", 19], ["arrow", 350, 156, 350, 106, "b"], ["t", 270, 140, "1 kg 800 g", "b", 22]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which box is heavier?",
+  "steps": [
+   "A full turn on scale A is 4 kg. The arrow is at 3 kg.",
+   "A full turn on scale B is 10 kg. The arrow is at 5 kg.",
+   "Dana looked at the turn, not at the numbers.",
+   "So A is 3 kg and B is 5 kg. B is heavier."
+  ],
+  "why": "The scales are not the same. We read the numbers to compare.",
+  "say": [
+   "The scales are not the same.",
+   "A is 3 kg.",
+   "B is 5 kg.",
+   "B is heavier."
+  ],
+  "answer": "A is 3 kg. B is 5 kg. B is heavier, so Dana is wrong.",
+  "pic": {
+   "fp": "1uge830",
+   "make": [
+    ["Cut 2 paper strips of the same length. Each strip is 1 full turn of a scale.", {"k": "bar", "fit": true, "rows": [{"lab": "A", "parts": [[4, "1 turn", "o"]]}, {"lab": "B", "parts": [[10, "1 turn", "g"]]}]}],
+    ["Fold strip A into 4 parts, for scale A. Fold strip B into 10 parts, for scale B.", {"k": "bar", "fit": true, "rows": [{"lab": "A", "n": [4, 1, "1 kg", "o"]}, {"lab": "B", "n": [10, 1, "1 kg", "g"]}]}],
+    ["Each part is 1 kg. Are the 1 kg parts the same size on A and B?", {"k": "bar", "fit": true, "rows": [{"lab": "A", "n": [4, 1, "1 kg", "o"], "under": [[0, 0, "?"]]}, {"lab": "B", "n": [10, 1, "1 kg", "g"], "under": [[0, 0, "?"]]}]}],
+    ["No. On scale A, 1 kg is a big part. Look at the numbers, not at the turn.", [{"k": "own", "h": 170}, {"k": "bar", "fit": true, "rows": [{"lab": "A", "n": [4, 1, "1 kg", "o"]}, {"lab": "B", "n": [10, 1, "1 kg", "g"]}]}]]
+   ],
+   "see": [
+    ["Look at the 2 arrows. The arrow on A goes further around.", {"k": "own", "marks": [["ring", 116, 296, 44, 30], ["ring", 414, 296, 44, 30]], "crop": [0, 0, 574, 332]}],
+    ["Look at scale A. Count on from 3 to the top. How many kg is 1 full turn?", {"k": "own", "marks": [["path", "M141,38 A116,116 0 1 1 128,38.4", "r"], ["t", 262, 30, "? kg", "r", 22]], "crop": [0, 0, 574, 326]}],
+    ["A full turn on A is 4 kg. How many kg is a full turn on B?", {"k": "own", "marks": [["path", "M141,38 A116,116 0 1 1 128,38.4", "r"], ["t", 262, 30, "4 kg", "r", 22], ["path", "M439,38 A116,116 0 1 1 426,38.4", "r"], ["t", 552, 30, "? kg", "r", 22]], "crop": [0, 0, 590, 326]}],
+    ["A full turn on B is 10 kg. The 2 scales are not the same.", {"k": "own", "marks": [["path", "M141,38 A116,116 0 1 1 128,38.4", "r"], ["t", 262, 30, "4 kg", "r", 22], ["path", "M439,38 A116,116 0 1 1 426,38.4", "r"], ["t", 556, 30, "10 kg", "r", 22]], "crop": [0, 0, 590, 326]}],
+    ["So read the number at each arrow. Write A and B. Write which box is heavier.", [{"k": "own", "h": 280}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ }
+}

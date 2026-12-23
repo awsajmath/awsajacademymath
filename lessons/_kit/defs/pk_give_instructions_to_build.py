@@ -78,7 +78,7 @@ L = dict(
                    "Lift the screen: 'Same or different?'"),
         dict(prompt="Compare the farms. Explain: same or different?",
              svg=side(F(farm([HAY, ("cow", "under_tree")], W=440, H=250, s=72)), F(farm([HAY, ("cow", "next_tree")], W=440, H=250, s=72)), gap=24),
-             a="Different: the cow is next to the tree, not under the tree. Say it clearly: “The cow is under the tree.”",
+             a="Different: in the second farm the cow is next to the hay, not under the tree. Say it clearly: “The cow is under the tree.”",
              notes="Lift the screen on two finished farms. ASK: 'Are they the same?' Children point to the cow. "
                    "SAY: 'The leader said by the tree. That was not clear. Say it a clearer way.' Chorus: 'The cow is under the tree.'"),
         dict(prompt="Show my tower. Listen to each step.", svg=side(ctower([BLU, RED, YEL], s=70), ctower([BLU, None, None], s=70), gap=80),
@@ -188,7 +188,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we look at 2 farms. Are they the same?",
         steps=["Lift the screen.", "Look at the cow on each farm.", "Say what is different.", "Say a clearer instruction."],
         tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: under or next to"}],
-        point="An unclear word makes a different model: the builder heard “by the tree”, not “under the tree”.", say="“Which instruction was not clear? Why did the farm change?”", student="“They are different. The cow is next to the tree.”",
+        point="An unclear word makes a different model: the builder heard “by the tree”, not “under the tree”.", say="“Which instruction was not clear? Why did the farm change?”", student="“They are different. The cow is next to the hay.”",
         ell="Frame: “They are different because ___.”", tier2="Cover all but the cows; compare one thing.",
         watch="Saying “the same” at a glance. Response: “Point to the cow on this farm. Now this farm. Same place?”"),
     _gd(intro="In this problem we build a tower. Listen to each instruction.",
@@ -375,7 +375,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='build', prompt='Show the sheep inside the fence.', correct_when='Builds it: The sheep goes inside the fence. “Next, you need to put the sheep inside the fence.”'),
         dict(mode='build', prompt='Show the hen on top of the hay.', correct_when='Builds it: The hen goes on top of the hay.'),
-        dict(mode='hold_up', card='samediff', prompt='Show the same card or the different card.', choices=['same', 'different'], answer='different', correct_when='Shows different: Different: the cow is next to the tree, not under the tree. Say it clearly ...'),
+        dict(mode='hold_up', card='samediff', prompt='Show the same card or the different card.', choices=['same', 'different'], answer='different', correct_when='Shows different: in the second farm the cow is next to the hay, not under the tree'),
         dict(mode='build', prompt='Show my tower, then listen to each step.', correct_when='Builds it: blue at the bottom, red on top of the blue, yellow on top of the red', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 1, 'color': 'blue'}, {'kind': 'cube', 'n': 1, 'color': 'red'}, {'kind': 'cube', 'n': 1, 'color': 'yellow'}]}),
     ],
     "youdo": [

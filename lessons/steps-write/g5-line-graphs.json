@@ -1,0 +1,546 @@
+{
+ "warm-1": {
+  "goal": "We find: 180 − 40 = ?",
+  "steps": [
+   "180 is 18 tens. 40 is 4 tens.",
+   "Think 18 − 4 = 14.",
+   "14 tens is 140.",
+   "So 180 − 40 = 140."
+  ],
+  "why": "18 − 4 = 14, so 18 tens − 4 tens = 14 tens.",
+  "say": [
+   "180 is 18 tens.",
+   "40 is 4 tens.",
+   "18 − 4 = 14.",
+   "180 − 40 = 140."
+  ],
+  "answer": "180 − 40 = 140."
+ },
+ "warm-0": {
+  "goal": "We find: 11 × 7 = ?",
+  "steps": [
+   "Count in 7s, 11 times: 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77.",
+   "That is 11 jumps.",
+   "So 11 × 7 = 77."
+  ],
+  "why": "11 jumps of 7 land on 77.",
+  "say": [
+   "Count in 7s, 11 times.",
+   "11 × 7 = 77."
+  ],
+  "answer": "11 × 7 = 77."
+ },
+ "pre-1": {
+  "goal": "We find: 20 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 20: 5, 10, 15, 20.",
+   "Count the jumps: 4.",
+   "So 20 ÷ 5 = 4."
+  ],
+  "why": "4 × 5 = 20.",
+  "say": [
+   "How many 5s in 20?",
+   "5, 10, 15, 20.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "20 ÷ 5 = 4."
+ },
+ "pre-2": {
+  "goal": "We find: 32 − 18.",
+  "steps": [
+   "Write 32 over 18, ones under ones.",
+   "Ones: 2 is less than 8. Exchange 1 ten: 12 − 8 = 4.",
+   "Tens: 3 is now 2. 2 − 1 = 1.",
+   "So 32 − 18 = 14."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 8 = 4.",
+   "32 − 18 = 14."
+  ],
+  "answer": "32 − 18 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 2,476 + 3,859.",
+  "steps": [
+   "Write 2,476 and 3,859 in columns, ones under ones.",
+   "Ones: 6 + 9 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 7 + 5 + the exchanged 1 = 13. Write 3. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 8 + the exchanged 1 = 13. Write 3. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 2 + 3 + the exchanged 1 = 6. Write 6.",
+   "So 2,476 + 3,859 = 6,335."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "2,476 + 3,859 = 6,335."
+  ],
+  "answer": "2,476 + 3,859 = 6,335."
+ },
+ "exit-0": {
+  "goal": "We find: how far the bike has gone after 5 hours.",
+  "steps": [
+   "Find 5 hours at the bottom. Go up to the line.",
+   "Go across to the numbers on the side. The scale goes up in 4s.",
+   "It is right on a number. Read it.",
+   "So after 5 hours the bike has gone 16 km."
+  ],
+  "why": "Up from the time, then across, reads the distance at that time.",
+  "say": [
+   "I go up from 5 hours.",
+   "Then across to the side.",
+   "The distance is 16 km."
+  ],
+  "answer": "After 5 hours the bike has gone 16 km.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "chart", "as": "line", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [0, 4, 8, 8, 12, 16], "max": 20, "step": 4, "xl": "Time (hours)", "yl": "Distance (km)", "hl": [5]}, [{"k": "chart", "as": "line", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [0, 4, 8, 8, 12, 16], "max": 20, "step": 4, "xl": "Time (hours)", "yl": "Distance (km)", "read": [5]}, {"k": "eq", "rows": ["5 hours → ? km"]}], [{"k": "chart", "as": "line", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [0, 4, 8, 8, 12, 16], "max": 20, "step": 4, "xl": "Time (hours)", "yl": "Distance (km)", "read": [5], "hl": [5]}, {"k": "eq", "rows": ["5 hours → 16 km"]}], [{"k": "chart", "as": "line", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [0, 4, 8, 8, 12, 16], "max": 20, "step": 4, "xl": "Time (hours)", "yl": "Distance (km)", "read": [5], "hl": [5]}, {"k": "gk", "p": [["eq", "after 5 hours: {b:16 km}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how much colder London is than Doha in March.",
+  "steps": [
+   "The London line is blue. The Doha line is red.",
+   "Find March. Go up to the London line, then across. It is 10 °C.",
+   "Go up to the Doha line, then across. It is 25 °C.",
+   "The London line is below the Doha line. Find the gap: 25 − 10.",
+   "So 25 − 10 = 15. London is 15 °C colder than Doha in March."
+  ],
+  "why": "The gap between the 2 lines at March shows how much colder London is.",
+  "say": [
+   "London is 10.",
+   "Doha is 25.",
+   "The gap is 25 − 10 = 15.",
+   "London is 15 °C colder."
+  ],
+  "answer": "25 − 10 = 15. London is 15 °C colder than Doha in March.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 330, "marks": [["ring", 264.3, 8.3, 111.6, 32.2], ["ring", 142.7, 8.3, 80.4, 32.2]]}, {"k": "own", "h": 330, "marks": [["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 266.2, "o"], ["arrow", 273.7, 266.2, 102.7, 266.2], ["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25]]}, {"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 165.0, "o"], ["arrow", 273.7, 165.0, 102.7, 165.0], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25]]}, [{"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25], ["line", 273.7, 266.2, 273.7, 165.0, "r"], ["dot", 273.7, 266.2, "r"], ["dot", 273.7, 165.0, "r"], ["t", 317.0, 215.6, "?", "r", 30]]}, {"k": "eq", "rows": ["25 − 10 = ?"]}], [{"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25], ["line", 273.7, 266.2, 273.7, 165.0, "r"], ["dot", 273.7, 266.2, "r"], ["dot", 273.7, 165.0, "r"], ["t", 317.0, 215.6, "15", "r", 30]]}, {"k": "eq", "rows": ["25 − 10 = 15"]}]],
+  "seePics": [{"k": "own", "h": 330, "marks": [["ring", 264.3, 8.3, 111.6, 32.2], ["ring", 142.7, 8.3, 80.4, 32.2]]}, {"k": "own", "h": 330, "marks": [["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 266.2, "o"], ["arrow", 273.7, 266.2, 102.7, 266.2], ["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25]]}, {"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 165.0, "o"], ["arrow", 273.7, 165.0, 102.7, 165.0], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25]]}, [{"k": "own", "h": 330, "marks": [["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 266.2, "o"], ["arrow", 273.7, 266.2, 102.7, 266.2], ["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["ring", 237.0, 336.4, 73.3, 43.0], ["line", 273.7, 333.7, 273.7, 165.0, "o"], ["arrow", 273.7, 165.0, 102.7, 165.0], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25]]}, {"k": "eq", "rows": ["25 − 10"]}], [{"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25], ["line", 273.7, 266.2, 273.7, 165.0, "r"], ["dot", 273.7, 266.2, "r"], ["dot", 273.7, 165.0, "r"], ["t", 317.0, 215.6, "?", "r", 30]]}, {"k": "eq", "rows": ["25 − 10 = ?"]}], [{"k": "own", "h": 330, "marks": [["dot", 273.7, 266.2, "r"], ["t", 240.6, 289.1, "10", "k", 25], ["dot", 273.7, 165.0, "r"], ["t", 278.8, 135.7, "25", "k", 25], ["line", 273.7, 266.2, 273.7, 165.0, "r"], ["dot", 273.7, 266.2, "r"], ["dot", 273.7, 165.0, "r"], ["t", 317.0, 215.6, "?", "r", 30]]}, {"k": "eq", "rows": ["25 − 10 = ?"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how far the bike has gone after 2 hours.",
+  "steps": [
+   "Find 2 hours at the bottom. Go up to the line.",
+   "Go across to the numbers on the side. The scale goes up in 4s.",
+   "It is right on a number. Read it.",
+   "So after 2 hours the bike has gone 8 km."
+  ],
+  "why": "Up from the time, then across, reads the distance at that time.",
+  "say": [
+   "I go up from 2 hours.",
+   "Then across to the side.",
+   "The distance is 8 km."
+  ],
+  "answer": "After 2 hours the bike has gone 8 km.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the height of the plant after 3 weeks.",
+  "steps": [
+   "Find 3 weeks at the bottom. Go up to the line.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 1s. It is right on a number. Read it.",
+   "So after 3 weeks the plant is 9 cm."
+  ],
+  "why": "Up from the time, then across, reads the height at that time.",
+  "say": [
+   "I go up from 3 weeks.",
+   "Then across to the side.",
+   "The plant is 9 cm."
+  ],
+  "answer": "After 3 weeks the plant is 9 cm.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how much water is in the tank after 1 minute.",
+  "steps": [
+   "Find 1 minute at the bottom. Go up to the line.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 10s. It is right on a number. Read it.",
+   "So after 1 minute there are 40 liters in the tank."
+  ],
+  "why": "Up from the time, then across, reads the water at that time.",
+  "say": [
+   "I go up from 1 minute.",
+   "Then across to the side.",
+   "There are 40 liters."
+  ],
+  "answer": "After 1 minute there are 40 liters in the tank.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how far the bike has gone after 1 hour.",
+  "steps": [
+   "Find 1 hour at the bottom. Go up to the line.",
+   "Go across to the numbers on the side. The scale goes up in 4s.",
+   "It is right on a number. Read it.",
+   "So after 1 hour the bike has gone 4 km."
+  ],
+  "why": "Up from the time, then across, reads the distance at that time.",
+  "say": [
+   "I go up from 1 hour.",
+   "Then across to the side.",
+   "The distance is 4 km."
+  ],
+  "answer": "After 1 hour the bike has gone 4 km.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the height of the plant after 5 weeks.",
+  "steps": [
+   "Find 5 weeks at the bottom. Go up to the line.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 1s. It is right on a number. Read it.",
+   "So after 5 weeks the plant is 14 cm."
+  ],
+  "why": "Up from the time, then across, reads the height at that time.",
+  "say": [
+   "I go up from 5 weeks.",
+   "Then across to the side.",
+   "The plant is 14 cm."
+  ],
+  "answer": "After 5 weeks the plant is 14 cm.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the temperature in Doha in April.",
+  "steps": [
+   "Find the Doha line. It is red.",
+   "Find April at the bottom. Go up to the Doha line.",
+   "Go across to the numbers on the side. It is right on a number. Read it.",
+   "So the temperature in Doha in April is 30 °C."
+  ],
+  "why": "The key tells which line to read.",
+  "say": [
+   "Red is Doha.",
+   "Up to the red line, then across.",
+   "In April, Doha is 30 °C."
+  ],
+  "answer": "Doha is 30 °C in April.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how much the plant grew from week 1 to week 4.",
+  "steps": [
+   "Find week 1. Go up to the line, then across. It is 4 cm.",
+   "Do the same for week 4. It is 12 cm.",
+   "The line goes up from 4 to 12. Find how far it goes up.",
+   "Write the bigger number first: 12 − 4.",
+   "So 12 − 4 = 8. The plant grew 8 cm."
+  ],
+  "why": "The line goes up as the plant grows. The gap between the 2 heights is how much it grew.",
+  "say": [
+   "Week 1 is 4.",
+   "Week 4 is 12.",
+   "The gap is 12 − 4 = 8.",
+   "The plant grew 8 cm."
+  ],
+  "answer": "12 − 4 = 8. The plant grew 8 cm.",
+  "note": "The numbers are only in the card's picture; they are read from its graph (week 1 is 4 cm, week 4 is 12 cm).",
+  "keep": [{"k": "own", "h": 390, "marks": [["ring", 162.0, 435.1, 36.6, 38.0], ["line", 180.3, 433.8, 180.3, 338.8, "o"], ["arrow", 180.3, 338.8, 89.3, 338.8], ["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25]]}, {"k": "own", "h": 390, "marks": [["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25], ["ring", 402.0, 435.1, 36.6, 38.0], ["line", 420.3, 433.8, 420.3, 148.8, "o"], ["arrow", 420.3, 148.8, 89.3, 148.8], ["dot", 420.3, 148.8, "r"], ["t", 425.5, 118.8, "12", "k", 25]]}, {"k": "own", "h": 390, "marks": [["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25], ["dot", 420.3, 148.8, "r"], ["t", 425.5, 118.8, "12", "k", 25], ["line", 180.3, 338.8, 420.3, 338.8, "b"], ["line", 420.3, 338.8, 420.3, 148.8, "r"], ["dot", 180.3, 338.8, "r"], ["dot", 420.3, 148.8, "r"], ["t", 464.6, 243.8, "?", "r", 30]]}, [{"k": "own", "h": 390, "marks": [["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25], ["dot", 420.3, 148.8, "r"], ["t", 425.5, 118.8, "12", "k", 25], ["line", 180.3, 338.8, 420.3, 338.8, "b"], ["line", 420.3, 338.8, 420.3, 148.8, "r"], ["dot", 180.3, 338.8, "r"], ["dot", 420.3, 148.8, "r"], ["t", 464.6, 243.8, "?", "r", 30]]}, {"k": "eq", "rows": ["12 − 4 = ?"]}], [{"k": "own", "h": 390, "marks": [["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25], ["dot", 420.3, 148.8, "r"], ["t", 425.5, 118.8, "12", "k", 25], ["line", 180.3, 338.8, 420.3, 338.8, "b"], ["line", 420.3, 338.8, 420.3, 148.8, "r"], ["dot", 180.3, 338.8, "r"], ["dot", 420.3, 148.8, "r"], ["t", 464.6, 243.8, "8", "r", 30]]}, {"k": "eq", "rows": ["12 − 4 = 8"]}]],
+  "seePics": [{"k": "own", "h": 390, "marks": [["ring", 162.0, 435.1, 36.6, 38.0], ["line", 180.3, 433.8, 180.3, 338.8, "o"], ["arrow", 180.3, 338.8, 89.3, 338.8], ["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25]]}, {"k": "own", "h": 390, "marks": [["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25], ["ring", 402.0, 435.1, 36.6, 38.0], ["line", 420.3, 433.8, 420.3, 148.8, "o"], ["arrow", 420.3, 148.8, 89.3, 148.8], ["dot", 420.3, 148.8, "r"], ["t", 425.5, 118.8, "12", "k", 25]]}, [{"k": "own", "h": 390, "marks": [["ring", 162.0, 435.1, 36.6, 38.0], ["line", 180.3, 433.8, 180.3, 338.8, "o"], ["arrow", 180.3, 338.8, 89.3, 338.8], ["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25], ["ring", 402.0, 435.1, 36.6, 38.0], ["line", 420.3, 433.8, 420.3, 148.8, "o"], ["arrow", 420.3, 148.8, 89.3, 148.8], ["dot", 420.3, 148.8, "r"], ["t", 425.5, 118.8, "12", "k", 25]]}, {"k": "eq", "rows": ["12 − 4"]}], [{"k": "own", "h": 390, "marks": [["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25], ["dot", 420.3, 148.8, "r"], ["t", 425.5, 118.8, "12", "k", 25], ["line", 180.3, 338.8, 420.3, 338.8, "b"], ["line", 420.3, 338.8, 420.3, 148.8, "r"], ["dot", 180.3, 338.8, "r"], ["dot", 420.3, 148.8, "r"], ["t", 464.6, 243.8, "?", "r", 30]]}, {"k": "eq", "rows": ["12 − 4 = ?"]}], [{"k": "own", "h": 390, "marks": [["dot", 180.3, 338.8, "r"], ["t", 185.5, 308.8, "4", "k", 25], ["dot", 420.3, 148.8, "r"], ["t", 425.5, 118.8, "12", "k", 25], ["line", 180.3, 338.8, 420.3, 338.8, "b"], ["line", 420.3, 338.8, 420.3, 148.8, "r"], ["dot", 180.3, 338.8, "r"], ["dot", 420.3, 148.8, "r"], ["t", 464.6, 243.8, "?", "r", 30]]}, {"k": "eq", "rows": ["12 − 4 = ?"]}]]
+ },
+ "warm-2": {
+  "goal": "We find: the mean of 10, 20 and 30.",
+  "steps": [
+   "Add the numbers: 10 + 20 + 30 = 60.",
+   "There are 3 numbers. Share 60 into 3 equal parts.",
+   "So 60 ÷ 3 = 20. The mean is 20."
+  ],
+  "why": "The mean shares the total equally between the numbers.",
+  "say": [
+   "Add them all.",
+   "Share equally by 3."
+  ],
+  "answer": "The mean is 20.",
+  "pic": {
+   "fp": "1mf1oal",
+   "see": [
+    ["Draw 10, 20 and 30 with strips of 10.", {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "10", "o"]]}, {"lab": "20", "parts": [[10, "10", "g"], [10, "10", "g"]]}, {"lab": "30", "parts": [[10, "10", "p"], [10, "10", "p"], [10, "10", "p"]]}]}],
+    ["Put all the strips in 1 row. Add: 10 + 20 + 30 = 60.", {"k": "bar", "rows": [{"top": "60", "parts": [[10, "10", "o"], [10, "10", "g"], [10, "10", "g"], [10, "10", "p"], [10, "10", "p"], [10, "10", "p"]]}]}],
+    ["So share 60 into 3 equal parts. Write how much is in 1 part.", [{"k": "bar", "rows": [{"top": "60", "parts": [[10, "10", "o"], [10, "10", "g"], [10, "10", "g"], [10, "10", "p"], [10, "10", "p"], [10, "10", "p"]]}, {"n": [3, 20, "?", "w"]}]}, {"k": "eq", "rows": ["60 ÷ 3 = ?"]}]]
+   ]
+  },
+  "fill": ["20", "20", "20", "20"]
+ },
+ "pre-0": {
+  "goal": "We find: the coordinates of point P.",
+  "steps": [
+   "Start at 0. Go across 2.",
+   "Then go up 5.",
+   "So P = (2, 5)."
+  ],
+  "why": "The first number tells how far across. The second number tells how far up.",
+  "say": [
+   "Go across 2.",
+   "Go up 5.",
+   "P is 2, 5."
+  ],
+  "answer": "P = (2, 5).",
+  "pic": {
+   "fp": "3t3p",
+   "see": [
+    ["Find point P. We start at 0, in the corner.", {"k": "own", "marks": [["ring", 38, 308, 44, 30]]}],
+    ["Go across first. Count the steps to the line under P.", {"k": "own", "marks": [["arrow", 60, 300, 138, 300, "r"]]}],
+    ["Then go up to P. Count the steps up.", {"k": "own", "marks": [["arrow", 60, 300, 138, 300, "r"], ["arrow", 140, 300, 140, 108, "b"]]}],
+    ["So write the across number first. Then write the up number.", [{"k": "own", "marks": [["arrow", 60, 300, 138, 300, "r"], ["arrow", 140, 300, 140, 108, "b"]], "h": 250}, {"k": "eq", "rows": ["P = (? , ?)"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
+   ]
+  },
+  "fill": ["2", "5"]
+ },
+ "ido-1": {
+  "goal": "We decide: what happens between 2 hours and 3 hours?",
+  "steps": [
+   "After 2 hours the distance is 8 km.",
+   "After 3 hours the distance is 8 km.",
+   "8 − 8 = 0. The distance does not change.",
+   "So the bike stops. Circle b)."
+  ],
+  "why": "A flat line means no change. When the distance stays the same, the bike is not moving.",
+  "say": [
+   "The line is flat.",
+   "The distance stays 8 km.",
+   "The bike stops."
+  ],
+  "answer": "b) The bike stops.",
+  "pic": {
+   "fp": "tyd27r",
+   "make": [
+    ["Make a floor line from 0 to 20 km. Put a toy bike on 0.", {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[0, "bike", "r"]], "jumps": [], "u": ""}],
+    ["The graph says 4 km after 1 hour. Move the bike.", [{"k": "own", "marks": [["ring", 184, 184, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[4, "bike", "r"]], "jumps": [[0, 4, "hour 1"]], "u": ""}]],
+    ["It says 8 km after 2 hours. Move the bike again.", [{"k": "own", "marks": [["ring", 264, 150, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[8, "bike", "r"]], "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"]], "u": ""}]],
+    ["Now read the graph at 3 hours. Where does the bike go in hour 3?", [{"k": "own", "marks": [["ring", 344, 150, 28, 28]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "pts": [[8, "bike", "r"]], "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"]], "u": ""}]]
+   ],
+   "see": [
+    ["Look at the graph. The line shows how far the bike has gone.", {"k": "own", "marks": []}],
+    ["Go up from 2 hours to the line. Read across. How many km?", {"k": "own", "marks": [["arrow", 278.2, 232, 278.2, 172, "r"], ["arrow", 270.2, 164, 106, 164, "r"]]}],
+    ["After 2 hours it is 8 km. Now go up from 3 hours. How many km?", {"k": "own", "marks": [["arrow", 358.2, 232, 358.2, 172, "r"], ["arrow", 350.2, 164, 106, 164, "r"]]}],
+    ["After 3 hours it is 8 km too. Trace the line from 2 to 3 hours.", {"k": "own", "marks": [["line", 278.2, 164, 358.2, 164, "b"]]}],
+    ["Look at hour 2 also. There the line goes up from 4 km to 8 km.", {"k": "own", "marks": [["line", 198.2, 198, 278.2, 164, "p"], ["line", 278.2, 164, 358.2, 164, "b"]]}],
+    ["So ask: does the distance change from 2 to 3 hours? Circle a, b or c.", [{"k": "own", "marks": [["line", 278.2, 164, 358.2, 164, "b"]], "h": 170}, {"k": "cards", "items": ["a) The bike goes fast.", "b) The bike stops.", "c) The bike goes back."], "w": 1}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: does the tank have 30 liters after 3 minutes?",
+  "steps": [
+   "Find 3 minutes at the bottom.",
+   "Go up to the line, then across.",
+   "The line is at 30 liters.",
+   "So Saad is right. Circle True."
+  ],
+  "why": "To read a line graph, go up from the time to the line, then across to the number.",
+  "say": [
+   "Up from 3 minutes.",
+   "Across to 30 liters.",
+   "Saad is right."
+  ],
+  "answer": "True. After 3 minutes the tank has 30 liters. The line is flat at 30 from 2 to 3 minutes.",
+  "pic": {
+   "fp": "idbxyt",
+   "make": [
+    ["Use a jug drawing for the tank. At 0 minutes, color it up to 50 liters.", [{"k": "own", "marks": [["ring", 104, 48, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}]}]],
+    ["Read the graph at 1 minute. Color the next jug up to 40 liters.", [{"k": "own", "marks": [["ring", 184, 82, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}]}]],
+    ["Read the graph at 2 minutes. Color the next jug up to 30 liters.", [{"k": "own", "marks": [["ring", 264, 116, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}, {"max": 50, "step": 10, "lev": 30, "unit": "L", "t": "2 min"}]}]],
+    ["Now read the graph at 3 minutes. How high do you color the last jug?", [{"k": "own", "marks": [["ring", 344, 116, 28, 28]], "h": 170}, {"k": "jug", "jugs": [{"max": 50, "step": 10, "lev": 50, "unit": "L", "t": "0 min"}, {"max": 50, "step": 10, "lev": 40, "unit": "L", "t": "1 min"}, {"max": 50, "step": 10, "lev": 30, "unit": "L", "t": "2 min"}, {"max": 50, "step": 10, "lev": 0, "unit": "L", "t": "3 min"}]}]]
+   ],
+   "see": [
+    ["Look at the graph. Saad talks about 3 minutes. Find 3 at the bottom.", {"k": "own", "marks": [["ring", 340, 242, 36, 34]]}],
+    ["Go up from 3 minutes. Stop at the line.", {"k": "own", "marks": [["arrow", 358.2, 232, 358.2, 138, "r"]]}],
+    ["Now go across to the liters. Which number do you meet?", {"k": "own", "marks": [["arrow", 358.2, 232, 358.2, 138, "r"], ["arrow", 350.2, 130, 106, 130, "r"]]}],
+    ["So is it the same as Saad's 30 liters? Circle True or False.", [{"k": "own", "marks": [["arrow", 358.2, 232, 358.2, 138, "r"], ["arrow", 350.2, 130, 106, 130, "r"]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: where each row of the table goes on a line graph.",
+  "steps": [
+   "Draw the axes. Write Day across and Distance (km) up.",
+   "Number the days 1 to 5. Number the km in 2s, from 0 to 10.",
+   "Put points at (1, 8) and (2, 6).",
+   "7, 9 and 5 are halfway between two lines. Put points at (3, 7), (4, 9) and (5, 5).",
+   "So join the 5 points in order with a ruler. The line graph is finished."
+  ],
+  "why": "Each row of the table is 1 point. The line shows how the distance changes from day to day.",
+  "say": [
+   "Across is the day.",
+   "Up is the distance.",
+   "Join the points in order."
+  ],
+  "answer": "Points at (1, 8), (2, 6), (3, 7), (4, 9) and (5, 5), joined in order. The x axis is Day. The y axis is Distance (km).",
+  "pic": {
+   "fp": "hvhqci",
+   "make": [
+    ["Make 1 card for each row of the table: (day, km).", [{"k": "own", "marks": [], "h": 160}, {"k": "cards", "items": ["(1, 8)", "(2, 6)", "(3, 7)", "(4, 9)", "(5, 5)"]}]],
+    ["Take card (1, 8). Go 1 across and 8 up. Put a counter there.", [{"k": "cards", "items": ["(1, 8)", "(2, 6)", "(3, 7)", "(4, 9)", "(5, 5)"], "now": [0]}, {"k": "grid", "x": [0, 6], "y": [0, 10], "step": 1, "pts": [[1, 8, "", "r"]], "arrows": [[0, 0, 1, 0, ""], [1, 0, 1, 8, ""]]}]],
+    ["Take card (2, 6). Put a counter there. Join the 2 counters with string.", [{"k": "cards", "items": ["(1, 8)", "(2, 6)", "(3, 7)", "(4, 9)", "(5, 5)"], "now": [1]}, {"k": "grid", "x": [0, 6], "y": [0, 10], "step": 1, "pts": [[1, 8, "", "r"], [2, 6, "", "r"]], "polys": [{"p": [[1, 8], [2, 6]], "c": "o"}]}]],
+    ["Do the same with the last 3 cards. Keep the order of the days.", [{"k": "cards", "items": ["(1, 8)", "(2, 6)", "(3, 7)", "(4, 9)", "(5, 5)"], "now": [2, 3, 4]}, {"k": "grid", "x": [0, 6], "y": [0, 10], "step": 1, "pts": [[1, 8, "", "r"], [2, 6, "", "r"]], "polys": [{"p": [[1, 8], [2, 6]], "c": "o"}]}]]
+   ],
+   "see": [
+    ["Look at the table. Each row is 1 point: a day and a distance.", {"k": "own", "marks": []}],
+    ["Draw the axes. Write days 1 to 5 across. Write 0 to 10 up, in 2s.", [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "?", "yl": "?"}]],
+    ["Write the axis titles. Which title goes across? Which goes up?", [{"k": "own", "marks": [["ring", 6, 6, 306, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "?", "yl": "?"}]],
+    ["Day goes across. Distance (km) goes up. Where does day 1 go?", [{"k": "own", "marks": [["ring", 6, 63, 306, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]],
+    ["Day 1 is 8 km. Put a point above 1, at 8.", [{"k": "own", "marks": [["ring", 6, 63, 306, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]],
+    ["Day 2 is 6 km. Put a point. Join the 2 points with a ruler.", [{"k": "own", "marks": [["ring", 6, 119, 306, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]],
+    ["So put the points for days 3, 4 and 5. Join them in order.", [{"k": "own", "marks": [["ring", 6, 175, 306, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 6, 6, 306, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["", "", "", "", ""], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
+    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
+    [{"k": "own", "marks": [["ring", 6, 63, 306, 106]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
+    [{"k": "own", "marks": [["ring", 6, 175, 306, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, 7, 9, 5], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
+    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, 7, 9, 5], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: where each row of the table goes on a line graph.",
+  "steps": [
+   "Draw the axes. Write Time across and Temperature (°C) up.",
+   "Number the temperatures in 4s, from 0 to 40.",
+   "At 8:00 put a point at 20. At 10:00 put a point at 24.",
+   "30 is halfway between 28 and 32. At 12:00 put a point at 30.",
+   "At 14:00 put a point at 32. At 16:00 put a point at 28.",
+   "So join the 5 points in order with a ruler. The line graph is finished."
+  ],
+  "why": "Each row of the table is 1 point. The line shows how the temperature goes up and down.",
+  "say": [
+   "Across is the time.",
+   "Up is the temperature.",
+   "Join the points in order."
+  ],
+  "answer": "Points at 20, 24, 30, 32 and 28, joined in order. The x axis is Time. The y axis is Temperature (°C).",
+  "pic": {
+   "fp": "hvhqci",
+   "make": [
+    ["Make 1 card for each row of the table: time and temperature.", [{"k": "own", "marks": [], "h": 160}, {"k": "cards", "items": ["8:00, 20°C", "10:00, 24°C", "12:00, 30°C", "14:00, 32°C", "16:00, 28°C"], "w": 3}]],
+    ["Cut a paper strip for 8:00. Make it 20 high on the grid.", [{"k": "own", "marks": [["ring", 6, 63, 286, 50]], "h": 140}, {"k": "chart", "as": "bar", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, null, null, null, null], "max": 40, "step": 4, "xl": "", "yl": ""}]],
+    ["Cut a strip for 10:00. Make it 24 high.", [{"k": "own", "marks": [["ring", 6, 119, 286, 50]], "h": 140}, {"k": "chart", "as": "bar", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "", "yl": ""}]],
+    ["Cut the last 3 strips. Then put a string over the tops, in order.", [{"k": "own", "marks": [["ring", 6, 175, 286, 166]], "h": 140}, {"k": "chart", "as": "bar", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "", "yl": ""}]]
+   ],
+   "see": [
+    ["Look at the table. Each row is 1 point: a time and a temperature.", {"k": "own", "marks": []}],
+    ["Draw the axes. Write the times across. Write 0 to 40 up, in 4s.", [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "?", "yl": "?"}]],
+    ["Write the axis titles. Which title goes across? Which goes up?", [{"k": "own", "marks": [["ring", 6, 6, 286, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "?", "yl": "?"}]],
+    ["Time goes across. Temperature (°C) goes up. Where does 8:00 go?", [{"k": "own", "marks": [["ring", 6, 63, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]],
+    ["At 8:00 it is 20°C. Put a point above 8:00, at 20.", [{"k": "own", "marks": [["ring", 6, 63, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]],
+    ["At 10:00 it is 24°C. Put a point. Join the 2 points with a ruler.", [{"k": "own", "marks": [["ring", 6, 119, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]],
+    ["So put the points for 12:00, 14:00 and 16:00. Join them in order.", [{"k": "own", "marks": [["ring", 6, 175, 286, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 6, 6, 286, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [["ring", 6, 63, 286, 106]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [["ring", 6, 175, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [["ring", 6, 231, 286, 110]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, 32, 28], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, 32, 28], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]
+   ]
+  },
+  "note": "Other scales are fine too, for example 0 to 40 in 5s."
+ },
+ "youdo-4": {
+  "goal": "We decide: when does the tank stop losing water?",
+  "steps": [
+   "a) 50 − 40 = 10. The tank loses 10 liters.",
+   "c) 20 − 10 = 10. The tank loses 10 liters.",
+   "b) The water is 30 liters at 2 minutes and at 3 minutes. The line is flat.",
+   "So no water is lost from 2 to 3 minutes. Circle b)."
+  ],
+  "why": "A line that goes down means the water goes down. A flat line means the water stays the same.",
+  "say": [
+   "The line goes down: losing water.",
+   "The line is flat: no change."
+  ],
+  "answer": "b) from 2 to 3 minutes.",
+  "pic": {
+   "fp": "xhoc1i",
+   "make": [
+    ["Lay a pencil on the line from 0 to 1 minute. Does it slope or lie flat?", {"k": "own", "marks": [["line", 118.2, 62, 198.2, 96, "r"]]}],
+    ["Move the pencil. Lay it from 4 to 5 minutes. Does it slope or lie flat?", {"k": "own", "marks": [["line", 438.2, 164, 518.2, 198, "r"]]}],
+    ["Move the pencil. Lay it from 2 to 3 minutes. Does it slope or lie flat?", {"k": "own", "marks": [["line", 278.2, 130, 358.2, 130, "r"]]}]
+   ],
+   "see": [
+    ["Look at the graph. The line shows the water in the tank.", {"k": "own", "marks": []}],
+    ["Look at a): 0 to 1 minute. Read both ends. How much water is lost?", {"k": "own", "marks": [["line", 118.2, 62, 198.2, 96, "r"], ["arrow", 190, 96, 106, 96, "r"], ["arrow", 114, 62, 106, 62, "r"]]}],
+    ["It goes from 50 to 40 liters. 10 liters are lost. The tank is losing water.", [{"k": "own", "marks": [["line", 118.2, 62, 198.2, 96, "r"]], "h": 200}, {"k": "eq", "rows": ["0 to 1 minute: 50 − 40 = 10"]}]],
+    ["Look at c): 4 to 5 minutes. Read both ends. How much water is lost?", {"k": "own", "marks": [["line", 438.2, 164, 518.2, 198, "r"], ["arrow", 430, 164, 106, 164, "r"], ["arrow", 510, 198, 106, 198, "r"]]}],
+    ["It goes from 20 to 10 liters. 10 liters are lost again.", [{"k": "own", "marks": [["line", 438.2, 164, 518.2, 198, "r"]], "h": 200}, {"k": "eq", "rows": ["4 to 5 minutes: 20 − 10 = 10"]}]],
+    ["Look at b): 2 to 3 minutes. Read both ends.", {"k": "own", "marks": [["line", 278.2, 130, 358.2, 130, "r"], ["arrow", 270, 130, 106, 130, "r"]]}],
+    ["So find the part where no water is lost. Circle a, b or c.", [{"k": "own", "marks": [["line", 118.2, 62, 198.2, 96, "o"], ["line", 278.2, 130, 358.2, 130, "r"], ["line", 438.2, 164, 518.2, 198, "p"], ["t", 172, 60, "a", "o", 26], ["t", 318, 106, "b", "r", 26], ["t", 494, 162, "c", "p", 26]], "h": 190}, {"k": "cards", "items": ["a) from 0 to 1 minute", "b) from 2 to 3 minutes", "c) from 4 to 5 minutes"], "w": 1}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the month when London is 15°C.",
+  "steps": [
+   "London is the blue line.",
+   "Find 15 on the side. Go across to the blue line.",
+   "Go down from the point to the month.",
+   "So we meet April. Circle b)."
+  ],
+  "why": "We know the temperature and look for the month. We go across first, then down.",
+  "say": [
+   "Across from 15.",
+   "Stop at the blue line.",
+   "Down to April."
+  ],
+  "answer": "b) April. London is 15°C in April.",
+  "pic": {
+   "fp": "8wu5ck",
+   "make": [
+    ["Put your finger on the key. Which color is London?", {"k": "own", "marks": [["ring", 226, 8, 144, 36]]}],
+    ["London is blue. Find 15 on the side. Put a ruler across from 15.", {"k": "own", "marks": [["line", 98.7, 232.8, 528, 232.8, "r"]]}],
+    ["Slide a counter along the ruler. Stop when you touch the blue line.", {"k": "own", "marks": [["line", 98.7, 232.8, 528, 232.8, "r"], ["dot", 150, 232.8, "r"], ["arrow", 165, 232.8, 250, 232.8, "r"]]}]
+   ],
+   "see": [
+    ["Look at the graph. It shows 2 cities: Doha and London.", {"k": "own", "marks": []}],
+    ["Find London in the key. Which line do we read?", {"k": "own", "marks": [["ring", 226, 8, 144, 36]]}],
+    ["London is the blue line. Now find 15 on the side.", {"k": "own", "marks": [["ring", 226, 8, 144, 36], ["ring", 52, 216, 44, 34]]}],
+    ["Go across from 15 to the blue line. Do not use the red line.", {"k": "own", "marks": [["arrow", 100, 232.8, 344, 232.8, "r"]]}],
+    ["So go down from that point. Circle the month you meet.", [{"k": "own", "marks": [["arrow", 100, 232.8, 344, 232.8, "r"], ["arrow", 353.7, 240, 353.7, 300, "r"], ["fill", 334, 342, 40, 24, "w"], ["t", 354, 354, "?", "r", 20]], "h": 300}, {"k": "cards", "items": ["a) February", "b) April", "c) June"]}]]
+   ]
+  },
+  "fill": ["Apr"]
+ },
+ "youdo-7": {
+  "goal": "We find: what 1 square is worth, and the distance after 4 hours.",
+  "steps": [
+   "Mo counted 3 squares and said 3 km.",
+   "Look at the side: 0, 4, 8. One square is worth 4 km.",
+   "Go up from 4 hours. The line is 3 squares up.",
+   "So 3 × 4 = 12. After 4 hours it is 12 km, not 3 km."
+  ],
+  "why": "One square is not always 1. Read the numbers on the side to see what 1 square is worth.",
+  "say": [
+   "One square is 4 km.",
+   "3 squares is 12 km.",
+   "Mo is wrong."
+  ],
+  "answer": "Mo counted squares, not km. One square is worth 4 km. After 4 hours it is 12 km.",
+  "pic": {
+   "fp": "qrxbf3",
+   "make": [
+    ["Put your finger on 4 hours. Go up to the line. Count the squares.", {"k": "own", "marks": [["arrow", 438.2, 232, 438.2, 138, "r"]]}],
+    ["You go up 3 squares. Take 3 paper squares. What is 1 square worth?", [{"k": "own", "marks": [["arrow", 438.2, 232, 438.2, 138, "r"], ["t", 462, 215, "1", "p", 24], ["t", 462, 181, "2", "p", 24], ["t", 462, 147, "3", "p", 24]], "h": 270}, {"k": "cards", "items": ["? km", "? km", "? km"]}]],
+    ["Look at the side: 0, then the next number. Write that number on each square.", [{"k": "own", "marks": [["ring", 72, 184, 28, 60]], "h": 270}, {"k": "cards", "items": ["? km", "? km", "? km"]}]],
+    ["Now count all 3 squares again, with their km.", [{"k": "own", "marks": [["arrow", 438.2, 232, 438.2, 138, "r"], ["t", 462, 215, "1", "p", 24], ["t", 462, 181, "2", "p", 24], ["t", 462, 147, "3", "p", 24]], "h": 270}, {"k": "eq", "rows": ["? + ? + ? = ? km"]}]]
+   ],
+   "see": [
+    ["Look at the graph. Mo says it is 3 km after 4 hours.", {"k": "own", "marks": [["ring", 420, 242, 36, 34]]}],
+    ["Go up from 4 hours to the line. How many squares up is it?", {"k": "own", "marks": [["arrow", 438.2, 232, 438.2, 138, "r"]]}],
+    ["It is 3 squares up. Mo counted squares, not km.", {"k": "own", "marks": [["arrow", 438.2, 232, 438.2, 138, "r"], ["t", 456, 215, "1", "p", 24], ["t", 456, 181, "2", "p", 24], ["t", 456, 147, "3", "p", 24]]}],
+    ["Look at the side numbers. How many km is 1 square?", {"k": "own", "marks": [["ring", 68, 180, 34, 66]]}],
+    ["So write what 1 square is worth. Then read across from the point.", {"k": "own", "marks": [["arrow", 438.2, 232, 438.2, 138, "r"], ["arrow", 430.2, 130, 106, 130, "r"], ["ring", 68, 180, 34, 66]]}]
+   ]
+  }
+ }
+}

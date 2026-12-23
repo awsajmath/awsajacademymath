@@ -1,0 +1,426 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 95 dh.",
+   "So the total is 95 dh."
+  ],
+  "why": "50 + 25 + 10 + 10 = 95 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85, 95.",
+   "It is 95 dh."
+  ],
+  "answer": "The total is 95 dh."
+ },
+ "pre-0": {
+  "goal": "We find: 84 = 80 + ?",
+  "steps": [
+   "The whole is 84. One part is 80.",
+   "80 is the tens part.",
+   "The other part is the ones digit.",
+   "So 84 = 80 + 4."
+  ],
+  "why": "84 is 8 tens and 4 ones. 80 + 4 = 84.",
+  "say": [
+   "The whole is 84.",
+   "One part is 80.",
+   "The other part is 4."
+  ],
+  "answer": "84 = 80 + 4."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 3 hundreds, 4 tens, 2 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 2.",
+   "Read the digits from the left.",
+   "So the number is 342."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 2 ones is 342.",
+  "say": [
+   "Each count in its column.",
+   "The number is 342."
+  ],
+  "answer": "The number is 342."
+ },
+ "pre-1": {
+  "goal": "We find: 80 ÷ 4 = ?",
+  "steps": [
+   "8 tens into 4 rows: 2 tens in each row.",
+   "So 80 ÷ 4 = 20."
+  ],
+  "why": "8 tens shared into 4 rows gives 2 tens in each row.",
+  "say": [
+   "Share the biggest place first.",
+   "Read one row.",
+   "80 ÷ 4 = 20."
+  ],
+  "answer": "80 ÷ 4 = 20."
+ },
+ "ido-0": {
+  "goal": "We find: 84 ÷ 4 = ?",
+  "steps": [
+   "Share the 8 tens into 4 rows: 2 tens in each row.",
+   "Share the 4 ones into 4 rows: 1 one in each row.",
+   "So one row is 2 tens and 1 one. 84 ÷ 4 = 21."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "84 ÷ 4 = 21."
+  ],
+  "answer": "84 ÷ 4 = 21."
+ },
+ "ido-1": {
+  "goal": "We find: 96 ÷ 4 = ?",
+  "steps": [
+   "Share the 9 tens into 4 rows: 2 tens in each row. 1 ten is left.",
+   "Exchange the 1 ten for 10 ones. Now there are 16 ones.",
+   "Share the 16 ones into 4 rows: 4 ones in each row.",
+   "So one row is 2 tens and 4 ones. 96 ÷ 4 = 24."
+  ],
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "96 ÷ 4 = 24."
+  ],
+  "answer": "96 ÷ 4 = 24."
+ },
+ "ido-2": {
+  "goal": "We find: 51 ÷ 3 = ?",
+  "steps": [
+   "51 has 5 tens. Count in 3s up to 5: 3. One part is 30.",
+   "The last part is 51 − 30 = 21.",
+   "30 is 3 tens. Share them into 3 groups.",
+   "21 ÷ 3: count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
+   "So 30 ÷ 3 = 10 and 21 ÷ 3 = 7. 51 ÷ 3 = 10 + 7 = 17."
+  ],
+  "why": "We split 51 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "51 ÷ 3 = 17."
+  ],
+  "answer": "51 ÷ 3 = 17."
+ },
+ "wedo-0": {
+  "goal": "We find: 66 ÷ 3 = ?",
+  "steps": [
+   "Share the 6 tens into 3 rows: 2 tens in each row.",
+   "Share the 6 ones into 3 rows: 2 ones in each row.",
+   "So one row is 2 tens and 2 ones. 66 ÷ 3 = 22."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "66 ÷ 3 = 22."
+  ],
+  "answer": "66 ÷ 3 = 22."
+ },
+ "wedo-2": {
+  "goal": "We find: 57 ÷ 3 = ?",
+  "steps": [
+   "30 is 3 tens. Share them into 3 groups.",
+   "27 ÷ 3: count in 3s to 27: 3, 6, 9 ... 27.",
+   "So 30 ÷ 3 = 10 and 27 ÷ 3 = 9. 57 ÷ 3 = 10 + 9 = 19."
+  ],
+  "why": "We split 57 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "57 ÷ 3 = 19."
+  ],
+  "answer": "57 ÷ 3 = 19."
+ },
+ "wedo-3": {
+  "goal": "We find: 68 ÷ 4 = ?",
+  "steps": [
+   "60 is 6 tens. Share 4 of the tens into 4 groups.",
+   "Exchange the 2 tens left: now 20 ones. Count in 4s to 20.",
+   "8 ÷ 4: count in 4s to 8: 4, 8.",
+   "So 60 ÷ 4 = 15 and 8 ÷ 4 = 2. 68 ÷ 4 = 15 + 2 = 17."
+  ],
+  "why": "We split 68 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "68 ÷ 4 = 17."
+  ],
+  "answer": "68 ÷ 4 = 17."
+ },
+ "youdo-0": {
+  "goal": "We find: 86 ÷ 2 = ?",
+  "steps": [
+   "86 is 80 and 6.",
+   "80 is 8 tens. Count in 2s to 8: 2, 4, 6, 8.",
+   "6 ÷ 2: count in 2s to 6: 2, 4, 6.",
+   "So 80 ÷ 2 = 40 and 6 ÷ 2 = 3. 86 ÷ 2 = 40 + 3 = 43."
+  ],
+  "why": "We split 86 into parts that 2 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 2.",
+   "Add the answers.",
+   "86 ÷ 2 = 43."
+  ],
+  "answer": "86 ÷ 2 = 43."
+ },
+ "youdo-2": {
+  "goal": "We find: 69 ÷ 3 = ?",
+  "steps": [
+   "69 is 60 and 9.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "9 ÷ 3: count in 3s to 9: 3, 6, 9.",
+   "So 60 ÷ 3 = 20 and 9 ÷ 3 = 3. 69 ÷ 3 = 20 + 3 = 23."
+  ],
+  "why": "We split 69 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "69 ÷ 3 = 23."
+  ],
+  "answer": "69 ÷ 3 = 23."
+ },
+ "youdo-3": {
+  "goal": "We find: 72 ÷ 3 = ?",
+  "steps": [
+   "72 has 7 tens. Count in 3s up to 7: 3, 6. One part is 60.",
+   "The last part is 72 − 60 = 12.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "12 ÷ 3: count in 3s to 12: 3, 6, 9, 12.",
+   "So 60 ÷ 3 = 20 and 12 ÷ 3 = 4. 72 ÷ 3 = 20 + 4 = 24."
+  ],
+  "why": "We split 72 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "72 ÷ 3 = 24."
+  ],
+  "answer": "72 ÷ 3 = 24."
+ },
+ "youdo-4": {
+  "goal": "We find: 92 ÷ 4 = ?",
+  "steps": [
+   "Share the 9 tens into 4 rows: 2 tens in each row. 1 ten is left.",
+   "Exchange the 1 ten for 10 ones. Now there are 12 ones.",
+   "Share the 12 ones into 4 rows: 3 ones in each row.",
+   "So one row is 2 tens and 3 ones. 92 ÷ 4 = 23."
+  ],
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "92 ÷ 4 = 23."
+  ],
+  "answer": "92 ÷ 4 = 23."
+ },
+ "exit-0": {
+  "goal": "We find: 63 ÷ 3 = ?",
+  "steps": [
+   "63 is 60 and 3.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "3 ones: share them into 3 groups.",
+   "So 60 ÷ 3 = 20 and 3 ÷ 3 = 1. 63 ÷ 3 = 20 + 1 = 21."
+  ],
+  "why": "We split 63 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "63 ÷ 3 = 21."
+  ],
+  "answer": "63 ÷ 3 = 21.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34]]}, [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["ring", 44, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 2, "as": "txt", "t": "10"}], [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["t", 83, 196, "20", "k", 34], ["ring", 164, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1"}], {"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["t", 83, 196, "20", "k", 34], ["t", 203, 196, "1", "k", 34], ["t", 33, 261, "20", "b", 34], ["t", 125, 261, "1", "b", 34], ["t", 235, 261, "21", "b", 34]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: how many beads each friend gets.",
+  "steps": [
+   "Share the 8 tens into 6 rows: 1 ten in each row. 2 tens are left.",
+   "Exchange the 2 tens for 20 ones. Now there are 24 ones.",
+   "Share the 24 ones into 6 rows: 4 ones in each row.",
+   "So 84 ÷ 6 = 14. Each friend gets 14 beads."
+  ],
+  "why": "We share the tens first. The tens left are exchanged for ones, then we share the ones.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "Each friend gets 14 beads."
+  ],
+  "answer": "84 ÷ 6 = 14. Each friend gets 14 beads."
+ },
+ "exit-1": {
+  "goal": "We find: 54 ÷ 3 = ?",
+  "steps": [
+   "54 has 5 tens. Count in 3s up to 5: 3. One part is 30.",
+   "The last part is 54 − 30 = 24.",
+   "30 is 3 tens. Share them into 3 groups.",
+   "24 ÷ 3: count in 3s to 24: 3, 6, 9 ... 24.",
+   "So 30 ÷ 3 = 10 and 24 ÷ 3 = 8. 54 ÷ 3 = 10 + 8 = 18."
+  ],
+  "why": "We split 54 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "54 ÷ 3 = 18."
+  ],
+  "answer": "54 ÷ 3 = 18."
+ },
+ "youdo-1": {
+  "goal": "We find: 48 ÷ 4 by reading one row.",
+  "steps": [
+   "48 is shared into 4 equal rows. One row is one group.",
+   "Look at the ringed row. Count the tens: 1 ten.",
+   "Count the ones: 2 ones.",
+   "So 48 ÷ 4 = 12."
+  ],
+  "why": "4 rows of 12 make 48: 4 × 12 = 48.",
+  "say": [
+   "1 ten and 2 ones.",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12."
+ },
+ "warm-2": {
+  "goal": "We find: 1/5 + 2/5.",
+  "steps": [
+   "Shade 1 fifth and then 2 fifths more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 1 + 2 = 3: 1/5 + 2/5 = 3/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "3/5"
+ },
+ "warm-0": {
+  "goal": "We find: 46 + 38 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 6 + 8 = 14.",
+   "Put them together: 70 + 14 = 84.",
+   "So 46 + 38 = 84."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "46 + 38 = 84."
+  ],
+  "answer": "46 + 38 = 84."
+ },
+ "youdo-6": {
+  "goal": "We decide: which is more, 90 ÷ 6 or 64 ÷ 4?",
+  "steps": [
+   "90 is 60 and 30. 60 ÷ 6 = 10. 30 ÷ 6 = 5. 10 + 5 = 15.",
+   "64 is 40 and 24. 40 ÷ 4 = 10. 24 ÷ 4 = 6. 10 + 6 = 16.",
+   "15 is less than 16.",
+   "So 90 ÷ 6 < 64 ÷ 4."
+  ],
+  "why": "Work out both sides, then compare 15 and 16.",
+  "say": [
+   "90 ÷ 6 = 15.",
+   "64 ÷ 4 = 16.",
+   "15 is less than 16."
+  ],
+  "answer": "90 ÷ 6 = 15 and 64 ÷ 4 = 16. 90 ÷ 6 < 64 ÷ 4."
+ },
+ "youdo-7": {
+  "goal": "We find: the easier partition, and 78 ÷ 6.",
+  "steps": [
+   "Check 70 and 8. Count in 6s. You do not land on 70.",
+   "Check 60 and 18. Count in 6s. You land on 18 and on 60.",
+   "Divide each part by 6: 60 ÷ 6 = 10 and 18 ÷ 6 = 3.",
+   "Add the 2 answers: 10 + 3.",
+   "So circle 60 and 18. 78 ÷ 6 = 13."
+  ],
+  "why": "Both parts share into 6 with nothing left. Check: 13 × 6 = 78.",
+  "say": [
+   "60 and 18 are easier.",
+   "10 + 3 = 13.",
+   "78 ÷ 6 = 13."
+  ],
+  "answer": "60 and 18 is easier. 78 ÷ 6 = 13.",
+  "keep": [0, 1, {"k": "gk", "p": [["pw", "78", ["60", "18"]], ["eq", "60 ÷ 6 = [10]", 34], ["eq", "18 ÷ 6 = [3]", 34]]}, {"k": "gk", "p": [["eq", "{r:10} + {b:3} = [?]", 44]]}, {"k": "gk", "p": [["opt", ["70 and 8", ["60 and 18", "now"]]], ["eq", "78 ÷ 6 = [13]", 40]]}]
+ },
+ "wedo-1": {
+  "goal": "We decide: can we do 52 ÷ 4?",
+  "steps": [
+   "1 ten and 2 ones are left: 10 + 2 = 12.",
+   "Split 52 into 40 and 12.",
+   "Share 40 into 4 parts: 40 ÷ 4 = 10.",
+   "Share 12 into 4 parts: 12 ÷ 4 = 3. Nothing is left over.",
+   "So 52 ÷ 4 = 10 + 3 = 13. Disagree with Ali."
+  ],
+  "why": "The 12 that is left can be shared too. Then nothing is left over.",
+  "say": [
+   "1 ten and 2 ones is 12.",
+   "Share 40. Then share 12.",
+   "52 ÷ 4 = 13."
+  ],
+  "answer": "Disagree. Share the 12 that is left, too. 52 ÷ 4 = 13.",
+  "pic": {
+   "fp": "r1u6r1",
+   "make": [
+    ["Build 52: 5 tens and 2 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 2}]}],
+    ["Share the tens into 4 rows: 1 ten in each row. 1 ten and 2 ones are left.", {"k": "own"}],
+    ["Exchange the ten for 10 ones. How many ones now?", [{"k": "pv", "cols": "T O", "cnt": [{"O": 12}], "add": {"O": 10}}, {"k": "eq", "rows": ["10 + 2 = ?"]}]],
+    ["Now you have 12 ones.", [{"k": "pv", "cols": "T O", "cnt": [{"O": 12}], "add": {"O": 10}}, {"k": "eq", "rows": ["10 + 2 = 12"]}]],
+    ["Share the 12 ones into the 4 rows. Each row has 1 ten. How many ones go in each row?", [{"k": "pv", "cols": "T O", "cnt": [{"O": 12}]}, {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "10 + ?"}]]
+   ],
+   "see": [
+    ["Look at Ali's counters. 1 ten and 2 ones are left. How much is that?", {"k": "own", "marks": [["ring", 1, 41, 108, 36], ["t", 55, 104, "?", "r", 28]]}],
+    ["1 ten and 2 ones is 12.", {"k": "own", "marks": [["ring", 1, 41, 108, 36], ["t", 55, 104, "12", "r", 28]]}],
+    ["Draw a bar for 52. Split it into 40 and 12.", [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182], ["ring", 1, 41, 108, 36]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}]}]],
+    ["Share 40 into 4 parts first. 40 ÷ 4 = ?", [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "?", "y"], [10, "?", "y"], [10, "?", "y"], [10, "?", "y"], [12, "12", "r"]]}]}]],
+    ["40 ÷ 4 = 10. Each part gets 10.", [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [12, "12", "r"]]}]}]],
+    ["Now share 12 into 4 parts. Nothing is left over.", [{"k": "own", "h": 170, "marks": [["ring", 1, 41, 108, 36]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [3, "?", "r"], [3, "?", "r"], [3, "?", "r"], [3, "?", "r"]]}]}]],
+    ["So add 10 and the ones in one part. Write 52 ÷ 4. Circle Agree or Disagree.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "52", "parts": [[10, "10", "y"], [3, "?", "r"], [10, "10", "y"], [3, "?", "r"], [10, "10", "y"], [3, "?", "r"], [10, "10", "y"], [3, "?", "r"]], "under": [[0, 1, "?"], [2, 3, "?"], [4, 5, "?"], [6, 7, "?"]]}]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    5,
+    6
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 1, 41, 108, 36], ["t", 55, 104, "?", "r", 28]]},
+    [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182], ["ring", 1, 41, 108, 36]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "?", "y"], [10, "?", "y"], [10, "?", "y"], [10, "?", "y"], [12, "12", "r"]]}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 1, 41, 108, 36]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [3, "?", "r"], [3, "?", "r"], [3, "?", "r"], [3, "?", "r"]]}]}],
+    [{"k": "own", "marks": [["x", 1, 41, 108, 36], ["path", "M270 65a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M266 65a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M303 65a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M299 65a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M336 65a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M332 65a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M270 111a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M266 111a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M303 111a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M299 111a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M336 111a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M332 111a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M270 157a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M266 157a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M303 157a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M299 157a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M336 157a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M332 157a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M270 203a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M266 203a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M303 203a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M299 203a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M336 203a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M332 203a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"]], "h": 170}, {"k": "bar", "rows": [{"top": "52", "parts": [[10, "10", "y"], [3, "3", "r"], [10, "10", "y"], [3, "3", "r"], [10, "10", "y"], [3, "3", "r"], [10, "10", "y"], [3, "3", "r"]], "under": [[0, 1, "13"], [2, 3, "13"], [4, 5, "13"], [6, 7, "13"]]}]}]
+   ]
+  }
+ }
+}

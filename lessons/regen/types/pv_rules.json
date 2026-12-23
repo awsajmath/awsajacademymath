@@ -361,6 +361,484 @@
    "grades": "K G1 G2 G3 G4 G5",
    "soft": true,
    "answer": "^\\s*(?:1[1-9]|[2-9]\\d|\\d{1,3}(?:,\\d{3})+|\\d{3,})\\s*$"
+  },
+  {
+   "type": "pv_inwords",
+   "match": "^\\|? ?Write [1-9]0 in words\\. ?\\|?\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "Write ([\\d,]+) in words",
+   "params": {
+    "kind": "dec"
+   }
+  },
+  {
+   "type": "pv_inwords",
+   "match": "^\\|? ?Write ([\\d,]+) in words\\. ?\\|?\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "Write ([\\d,]+) in words",
+   "params": {
+    "kind": "n"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d) × (\\d)0\\. \\| \\1 × \\2 = \\1 × \\2 tens = tens \\1 × (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "= \\| (\\d+)",
+   "params": {
+    "form": "ot"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d)0 × (\\d)\\. \\| \\1 × \\2 = \\1 tens × \\2 = tens (?:\\1)0 × \\2 =\\s*$",
+   "grades": "G4 G5",
+   "number": "= \\| (\\d+)",
+   "params": {
+    "form": "to"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d)0 × (\\d)0\\. \\| \\1 × \\2 = \\1 tens × \\2 tens = hundreds (?:\\1)0 × (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "= \\| (\\d+)",
+   "params": {
+    "form": "tt"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d+)0 ÷ (\\d)\\. \\| \\1 ÷ \\2 = \\1 tens ÷ \\2 = tens (?:\\1)0 ÷ \\2 =\\s*$",
+   "grades": "G4 G5",
+   "number": "\\| (\\d+) ÷",
+   "params": {
+    "form": "td"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d+),?(\\d*)00 ÷ (\\d)\\. \\| \\1\\2 ÷ \\3 = \\1\\2 hundreds ÷ \\3 = hundreds [\\d,]+ ÷ \\3 =\\s*$",
+   "grades": "G4 G5",
+   "number": "\\| (\\d+) ÷",
+   "params": {
+    "form": "hd"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find ([\\d,]+) ÷ (\\d)0\\. \\| (\\d+) ÷ \\2 = \\d+0 tens ÷ \\2 tens = \\1 ÷ (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "\\| (\\d+) ÷",
+   "params": {
+    "form": "dt"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d) × (\\d)0\\. \\| \\1 × \\2 = \\d+ \\1 × \\2 tens = \\d+ tens \\1 × (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "\\| \\d × \\d = (\\d+) ",
+   "params": {
+    "form": "ot",
+    "fill": 1
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d) × (\\d)0\\. \\| \\1 × \\2 tens = tens \\1 × (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "= \\| (\\d+)",
+   "params": {
+    "form": "ot",
+    "short": 1
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) ([a-z]+)\\. 1 more\\. How many now\\? \\|\\s*$",
+   "grades": "PK K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "pk",
+    "dir": "more",
+    "obj": [
+     "^\\d+ ([a-z]+)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) ([a-z]+)\\. 1 more\\. How many now\\? Circle the number\\. \\|\\s*$",
+   "grades": "PK K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "pk",
+    "dir": "more",
+    "form": "circle",
+    "obj": [
+     "^\\d+ ([a-z]+)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) ([a-z]+)\\. 1 is taken away\\. How many now\\?( Circle the number\\.)? \\|\\s*$",
+   "grades": "PK K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "pk",
+    "dir": "less",
+    "obj": [
+     "^\\d+ ([a-z]+)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^There are (\\d+) ([a-z]+)\\. Add 1 more [a-z]+\\. How many now\\? \\| (?:Start at \\d+\\. Count on 1\\. )?1 more than \\1 is \\.\\s*$",
+   "grades": "K",
+   "number": "^There are (\\d+)",
+   "params": {
+    "q": "there",
+    "dir": "more",
+    "obj": [
+     "^There are \\d+ ([a-z]+)\\.",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^Take 1 ([a-z]+) away\\. How many now\\? \\| (?:\\d+ [a-z]+\\. 1 [a-z]+ is off\\. )?1 less than (\\d+) is \\.\\s*$",
+   "grades": "K",
+   "number": "than (\\d+) is",
+   "params": {
+    "q": "take",
+    "dir": "less",
+    "obj": [
+     "^Take 1 ([a-z]+) away",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^Add 1 more\\. How many now\\? \\| 1 more than (\\d+) is \\.\\s*$",
+   "grades": "K",
+   "number": "than (\\d+) is",
+   "params": {
+    "q": "take",
+    "dir": "more"
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) counters\\. Add 1 more\\. How many now\\? \\| (?:\\d+ counters and 1 more\\. )?1 more:\\s*$",
+   "grades": "K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "cnt",
+    "dir": "more",
+    "obj": "counters"
+   }
+  },
+  {
+   "type": "ml_now",
+   "match": "^(\\d+) counters\\. Take 1 away\\. How many now\\? \\| 1 less:\\s*$",
+   "grades": "K",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "cnt",
+    "dir": "less",
+    "obj": "counters"
+   }
+  },
+  {
+   "type": "sequence",
+   "match": "^Count in (\\d+)s\\. (?:Fill in|Complete) the track\\. \\|(?: \\[PIC\\])?\\s*$",
+   "grades": "G1 G2 G3",
+   "number": "^Count in (\\d+)s",
+   "params": {
+    "step": [
+     "^Count in (\\d+)s",
+     1,
+     "int"
+    ],
+    "dir": "on"
+   }
+  },
+  {
+   "type": "sequence",
+   "match": "^\\| Count in (\\d+)s\\. (\\d{1,3}(?:,\\d{3})*), (\\d{1,3}(?:,\\d{3})*),(?: (\\d{1,3}(?:,\\d{3})*),)?\\s*$",
+   "grades": "K G1 G2 G3 G4 G5",
+   "number": "(\\d{1,3}(?:,\\d{3})*),\\s*$",
+   "params": {
+    "step": [
+     "Count in (\\d+)s",
+     1,
+     "int"
+    ],
+    "dir": "on"
+   }
+  },
+  {
+   "type": "sequence",
+   "match": "^Count in (\\d+)s\\. \\| ([\\d,]+), ([\\d,]+), ([\\d,]+), , ,\\s*$",
+   "grades": "G1 G2 G3",
+   "number": "([\\d,]+), , ,",
+   "params": {
+    "step": [
+     "Count in (\\d+)s",
+     1,
+     "int"
+    ],
+    "dir": "on"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Find the value of each interval\\. \\| Each interval is worth \\.?\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "\\| ([\\d,]+)\\s*$",
+   "params": {
+    "q": "find"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Complete\\. \\| Each interval is\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "\\| ([\\d,]+)\\s*$",
+   "params": {
+    "q": "complete"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^This line goes from 0 to [\\d,]+ with \\d+ intervals\\. What is each interval worth\\? \\| Each interval is worth\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "number": "worth \\| ([\\d,]+)",
+   "params": {
+    "q": "words"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^A line from 0 to [\\d,]+ has \\d+ equal parts\\. Find the value of each interval\\. \\| Each interval is worth \\.?\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "number": "\\| ([\\d,]+)\\s*$",
+   "params": {
+    "q": "parts"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^\\| Count the intervals(?: \\((?:gaps|spaces)\\))?(?: from \\d+ to \\d+)?\\. \\[PIC\\](?: intervals)?\\s*$",
+   "grades": "G1 G2 G3",
+   "params": {
+    "ask": "count"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count each group\\. Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "each",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^\\d+ here and \\d+ here\\. Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "here",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "all",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the whole\\. Circle the number\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "whole",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Find the parts\\. Circle the whole\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "parts",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the spots\\. Circle the whole\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "spots",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the (\\w+) in each place\\. Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "place",
+    "groups": 3,
+    "obj": [
+     "Count the (\\w+)",
+     1,
+     "str"
+    ],
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count each tray\\. Circle how many\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "tray",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the (flowers|shells|fish|apples|ducks|stars)\\. Circle how many in all\\. ?\\|?\\s*$",
+   "grades": "PK",
+   "number": "\\|\\s*[“\\\"]?(?:\\d+ and \\d+ make )?(\\d+)(?: \\([^)]*\\))?[.”\\s]",
+   "params": {
+    "q": "things",
+    "obj": [
+     "Count the (\\w+)",
+     1,
+     "str"
+    ],
+    "k": "n"
+   }
+  },
+  {
+   "type": "tensones",
+   "match": "^\\|? ?(?:Write the number\\.|What number\\?)(?: \\|)?(?: ?\\[PIC\\])*\\s*$",
+   "grades": "K G1",
+   "answer": "^\\s*(1[0-5])\\s*$",
+   "params": {
+    "tier": 0
+   },
+   "nparam": "num",
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "tensones",
+   "match": "^\\|? ?(?:Write the number\\.|What number\\?)(?: \\|)?(?: ?\\[PIC\\])*\\s*$",
+   "grades": "K G1",
+   "answer": "^\\s*(1[6-9]|20)\\s*$",
+   "params": {
+    "tier": 1
+   },
+   "nparam": "num",
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "tensones",
+   "match": "^\\|? ?(?:Write the number\\.|What number\\?)(?: \\|)?(?: ?\\[PIC\\])*\\s*$",
+   "grades": "K G1",
+   "answer": "^\\s*[2-9]\\d\\s*$",
+   "number": "\\|\\s*(\\d+)\\s*$",
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_frames",
+   "match": "^How many tens\\? What number\\? \\| (?:\\d+ full ten frames\\. )?(?:\\d+ )?tens =\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "both",
+    "model": "frames"
+   },
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_frames",
+   "match": "^\\d+ full ten frames\\. How many tens\\? What number\\? \\| There are tens\\. This is equal to \\.\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "both",
+    "model": "frames",
+    "q": "there"
+   },
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_frames",
+   "match": "^How many tens\\? What number\\? \\| There are tens\\. This is equal to \\.\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "both",
+    "model": "rods",
+    "q": "there"
+   },
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_frames",
+   "match": "^How many tens\\? \\| tens\\s*$",
+   "grades": "K G1",
+   "params": {
+    "ask": "tens",
+    "model": "rods"
+   },
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "pv_units",
+   "match": "^\\|? ?How many tens make 1 hundred\\?(?: \\|)?(?: tens)?(?: \\[PIC\\])?\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "params": {
+    "ask": "in",
+    "u": 10
+   },
+   "nparam": "num",
+   "note": "regen-80 (CPV): K and G1 picture wordings"
+  },
+  {
+   "type": "tensones",
+   "match": "^(?:\\| Write the number\\. ?(?:\\[PIC\\])+|Write the numeral\\. \\|)\\s*$",
+   "grades": "G2",
+   "answer": "^\\s*[1-9]\\d\\d\\s*$",
+   "number": "\\|\\s*(\\d+)\\s*$",
+   "note": "regen-80 round 5 (CPV): G2 Write the number / the numeral from a place value picture"
   }
  ]
 }

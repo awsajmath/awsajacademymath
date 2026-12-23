@@ -1,0 +1,435 @@
+# expressions-order-ops: problem list for L5 (Write it pass)
+
+55 problems in 11 lessons (by grade: G5 55). Template: lessons/player/cpa_types.js, expressions-order-ops. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules (design check fixes, 21 Dec 2026)
+- From /tmp/review-expressions-order-ops/REPORT.md, all L6 faults. Make it is doable with real materials: up to 4 operations with cubes (pile, new pile, cup you keep); past 60, place value counters in groups.
+- Take away: "Make a new pile of k cubes. Take away 1 cube for each cube you had before." (or "in the cup you keep", "left in the new pile"); last count names the pile ("Count the cubes left in the new pile.", "Count all the counters."). × starts a new pile.
+- Order of operations: pyramid with the card's own label ("( ) first"); times as large: "Look inside the ( ):".
+- Words to expression: "Put step 1 in ( ). Then it comes first." / "So write the expression with ( )."; Make it ends "Say what you did first. Say what you did next."
+- Simplify: cube mode when the card says "cubes" (a cube for the letter, small counters for ones).
+- Substitution: "The formula is P = 4t. 4t means 4 × t." / "t is 6. Write 6 in place of t: 4 × 6."; A = lw: "Make 3 rows of 7 squares." / "Count all the squares."; one Make it line per expression ("x + 4: make ..."); choice cards: "So find the value in the list. Circle it."
+- Stories: Read + Circle steps; bags Make it ("Make 6 bags. Put 5 cubes in each bag." / "Put 1 more cube in each bag." / "Count all the cubes.").
+
+## Claims (21 Dec): 54 to 55 (G5 54 to 55)
+- New: g5-substitution wedo-3 (choice card).
+
+## Left out
+- Form expressions / formula kind (14 problems): needs its own kind.
+- g5-write-and-interpret-numerical-expressions youdo-2, wedo-2 (two-way words cards).
+
+## Card faults (lesson data, for Tim)
+- g5-order-of-operations says "brackets" for ( ) (US cards say parentheses).
+
+## Questions for Tim
+- None (report picks used).
+
+
+## g5-add-and-subtract-simple-fractions
+- **warm-1** (quick): Expressions(5 + 3) × 2 =
+  - S: First work out 5 + 3. It is inside the ( ). Then multiply that answer by 2.
+
+## g5-compare-and-order-denominator
+- **warm-1** (quick): Order of operations(12 − 4) × 3 =
+  - S: First work out 12 − 4. It is inside the ( ). Then multiply that answer by 3.
+
+## g5-consolidation-of-arithmetic
+- **ido-0** (full): Find the value. (8 + 4) × 3 =
+  - M: Make a pile of 8 cubes and a pile of 4 cubes. Push them together.
+  - M: Make more piles just like it, until there are 3 piles.
+  - M: Count all the cubes.
+  - S: Step 1: work out 8 + 4. It is inside the ( ).
+  - S: Step 2: multiply the step 1 answer by 3.
+  - S: So write the answer.
+- **wedo-0** (full): Find the value. 20 − (3 + 5) × 2 =
+  - M: Make a pile of 3 cubes and a pile of 5 cubes. Push them together.
+  - M: Make more piles just like it, until there are 2 piles.
+  - M: Make a new pile of 20 cubes. Take away 1 cube for each cube you had before.
+  - M: Count the cubes left in the new pile.
+  - S: Step 1: work out 3 + 5. It is inside the ( ).
+  - S: Step 2: multiply the step 1 answer by 2. × and ÷ come before + and −.
+  - S: Step 3: take the step 2 answer away from 20.
+  - S: So write the answer.
+- **youdo-0** (line): ★ Find the value of 3 × (5 + 2). 3 × (5 + 2) =
+  - M: Make a pile of 5 cubes and a pile of 2 cubes. Push them together.
+  - M: Make more piles just like it, until there are 3 piles.
+  - M: Count all the cubes.
+  - S: Step 1: work out 5 + 2. It is inside the ( ).
+  - S: Step 2: multiply 3 by the step 1 answer.
+  - S: So write the answer.
+- **exit-0** (pill): Find the value. (6 + 9) ÷ 3 =
+  - M: Make a pile of 6 cubes and a pile of 9 cubes. Push them together.
+  - M: Share all the cubes into 3 equal cups, 1 at a time. Keep 1 cup.
+  - M: Count the cubes in the cup you keep.
+  - S: Step 1: work out 6 + 9. It is inside the ( ).
+  - S: Step 2: divide the step 1 answer by 3.
+  - S: So write the answer.
+
+## g5-evaluate-expressions-with-parentheses-brackets-and-braces
+- **pre-1** (quick): (3 + 4) × 2 =
+  - S: First work out 3 + 4. It is inside the ( ). Then multiply that answer by 2.
+- **ido-0** (full): Work from the inside out. Rewrite the line after each step.
+  - M: Make a pile of 10 cubes. Take 4 away.
+  - M: Put 3 more cubes with them.
+  - M: Make more piles just like it, until there are 2 piles.
+  - M: Count all the cubes.
+  - S: Step 1: work out 10 − 4. It is inside the ( ).
+  - S: Step 2: add 3 and the step 1 answer. It is inside the [ ].
+  - S: Step 3: multiply 2 by the step 2 answer.
+  - S: So rewrite the line after each step.
+- **ido-1** (full): Three layers. Rewrite the line after each step.
+  - M: Make a pile of 3 cubes and a pile of 1 cube. Push them together.
+  - M: Make more piles just like it, until there are 2 piles.
+  - M: Make a new pile of 20 cubes. Take away 1 cube for each cube you had before.
+  - M: Share the cubes in the new pile into 4 equal cups, 1 at a time. Keep 1 cup.
+  - M: Count the cubes in the cup you keep.
+  - S: Step 1: work out 3 + 1. It is inside the ( ).
+  - S: Step 2: multiply 2 by the step 1 answer. It is inside the [ ].
+  - S: Step 3: take the step 2 answer away from 20. It is inside the { }.
+  - S: Step 4: divide the step 3 answer by 4.
+  - S: So rewrite the line after each step.
+- **wedo-0** (full): Work from the inside out. Write the value of each layer.
+  - M: Make a pile of 6 cubes and a pile of 4 cubes. Push them together.
+  - M: Make more piles just like it, until there are 3 piles.
+  - M: Take 5 cubes away.
+  - M: Count all the cubes.
+  - S: Step 1: work out 6 + 4. It is inside the ( ).
+  - S: Step 2: multiply the step 1 answer by 3. It is inside the [ ].
+  - S: Step 3: take 5 away from the step 2 answer.
+  - S: So write the value of each layer. Then write the answer.
+- **wedo-1** (line): Work from the inside out. Write the value of each layer.
+  - M: Make a pile of 7 cubes. Take 2 away.
+  - M: Make more piles just like it, until there are 2 piles.
+  - M: Make a pile of 40 cubes. Share them into equal cups: 1 cup for each cube you had before. Keep 1 cup.
+  - M: Count the cubes in the cup you keep.
+  - S: Step 1: work out 7 − 2. It is inside the ( ).
+  - S: Step 2: multiply 2 by the step 1 answer. It is inside the [ ].
+  - S: Step 3: divide 40 by the step 2 answer.
+  - S: So write the value of each layer. Then write the answer.
+- **youdo-0** (line): ★ Work it out. Write the value of each layer.
+  - M: Make a pile of 5 cubes and a pile of 3 cubes. Push them together.
+  - M: Make more piles just like it, until there are 2 piles.
+  - M: Count all the cubes.
+  - S: Step 1: work out 5 + 3. It is inside the ( ).
+  - S: Step 2: multiply the step 1 answer by 2.
+  - S: So write the value of each layer. Then write the answer.
+- **youdo-1** (line): ★ Work from the inside out.
+  - M: Make a pile of 2 cubes and a pile of 3 cubes. Push them together.
+  - M: Make a new pile of 10 cubes. Take away 1 cube for each cube you had before.
+  - M: Make more piles just like the new pile, until there are 4 piles.
+  - M: Count all the cubes.
+  - S: Step 1: work out 2 + 3. It is inside the ( ).
+  - S: Step 2: take the step 1 answer away from 10. It is inside the [ ].
+  - S: Step 3: multiply the step 2 answer by 4.
+  - S: So write the value of each layer. Then write the answer.
+- **youdo-2** (line): ★ Work from the inside out.
+  - M: Make a pile of 4 cubes and a pile of 5 cubes. Push them together.
+  - M: Make a new pile of 12 cubes. Take away 1 cube for each cube you had before.
+  - M: Make more piles just like the new pile, until there are 2 piles.
+  - M: Count all the cubes.
+  - S: Step 1: work out 4 + 5. It is inside the ( ).
+  - S: Step 2: take the step 1 answer away from 12. It is inside the [ ].
+  - S: Step 3: multiply 2 by the step 2 answer.
+  - S: So write the value of each layer. Then write the answer.
+- **youdo-3** (line): ★★ Work from the inside out.
+  - M: Make a pile of 9 cubes. Take 3 away.
+  - M: Make more piles just like it, until there are 5 piles.
+  - M: Share all the cubes into 3 equal cups, 1 at a time. Keep 1 cup.
+  - M: Count the cubes in the cup you keep.
+  - S: Step 1: work out 9 − 3. It is inside the ( ).
+  - S: Step 2: multiply the step 1 answer by 5. It is inside the [ ].
+  - S: Step 3: divide the step 2 answer by 3.
+  - S: So write the value of each layer. Then write the answer.
+- **youdo-4** (line): ★★ Three layers. Work from the inside out.
+  - M: Make a pile of 2 cubes and a pile of 3 cubes. Push them together.
+  - M: Make more piles just like it, until there are 4 piles.
+  - M: Make a new pile of 50 cubes. Take away 1 cube for each cube you had before.
+  - M: Share the cubes in the new pile into 3 equal cups, 1 at a time. Keep 1 cup.
+  - M: Count the cubes in the cup you keep.
+  - S: Step 1: work out 2 + 3. It is inside the ( ).
+  - S: Step 2: multiply 4 by the step 1 answer. It is inside the [ ].
+  - S: Step 3: take the step 2 answer away from 50. It is inside the { }.
+  - S: Step 4: divide the step 3 answer by 3.
+  - S: So write the value of each layer. Then write the answer.
+- **youdo-6** (line): ★★★ Three layers. Work from the inside out.
+  - M: Make a pile of 3 cubes and a pile of 5 cubes. Push them together.
+  - M: Make more piles just like it, until there are 2 piles.
+  - M: Take 6 cubes away.
+  - M: Make more piles just like it, until there are 5 piles.
+  - M: Count all the cubes.
+  - S: Step 1: work out 3 + 5. It is inside the ( ).
+  - S: Step 2: multiply the step 1 answer by 2. It is inside the [ ].
+  - S: Step 3: take 6 away from the step 2 answer. It is inside the { }.
+  - S: Step 4: multiply the step 3 answer by 5.
+  - S: So write the value of each layer. Then write the answer.
+- **exit-0** (pill): Work from the inside out: [(8 + 2) × 3] − 4
+  - M: Make a pile of 8 cubes and a pile of 2 cubes. Push them together.
+  - M: Make more piles just like it, until there are 3 piles.
+  - M: Take 4 cubes away.
+  - M: Count all the cubes.
+  - S: Step 1: work out 8 + 2. It is inside the ( ).
+  - S: Step 2: multiply the step 1 answer by 3. It is inside the [ ].
+  - S: Step 3: take 4 away from the step 2 answer.
+  - S: So work from the inside out. Write the value of each layer, then the answer.
+- **exit-1** (pill): Work from the inside out: {24 ÷ [2 × (1 + 2)]} + 5
+  - M: Make a pile of 1 cube and a pile of 2 cubes. Push them together.
+  - M: Make more piles just like it, until there are 2 piles.
+  - M: Make a pile of 24 cubes. Share them into equal cups: 1 cup for each cube you had before. Keep 1 cup.
+  - M: Put 5 more cubes in the cup you keep.
+  - M: Count the cubes in the cup you keep.
+  - S: Step 1: work out 1 + 2. It is inside the ( ).
+  - S: Step 2: multiply 2 by the step 1 answer. It is inside the [ ].
+  - S: Step 3: divide 24 by the step 2 answer. It is inside the { }.
+  - S: Step 4: add 5 to the step 3 answer.
+  - S: So work from the inside out. Write the value of each layer, then the answer.
+
+## g5-find-the-area-of-a-rectangle-with-fractional-side-lengths
+- **warm-3** (quick): Expressions(5 + 3) × 2 =
+  - S: First work out 5 + 3. It is inside the ( ). Then multiply that answer by 2.
+
+## g5-form-expressions
+- **wedo-3** (line): Simplify. Put cubes with cubes and ones with ones. 3y + 4 + 2y =
+  - M: Make 3 cubes and 2 cubes. Each cube is y. Put 4 small counters next to them for the ones.
+  - M: Put all the cubes together. Keep the ones apart.
+  - M: Count the cubes. Count the ones.
+  - S: Find the y terms: 3y and 2y. Find the ones: 4.
+  - S: Put the y terms together: add the numbers in front of y. The ones stay apart: y and 1 are not the same.
+  - S: So write the y terms, then + the ones.
+- **youdo-4** (line): ★★ Simplify. Use the cubes to help. 4b + 1 + 2b =
+  - M: Make 4 cubes and 2 cubes. Each cube is b. Put 1 small counter next to them for the ones.
+  - M: Put all the cubes together. Keep the ones apart.
+  - M: Count the cubes. Count the ones.
+  - S: Find the b terms: 4b and 2b. Find the ones: 1.
+  - S: Put the b terms together: add the numbers in front of b. The ones stay apart: b and 1 are not the same.
+  - S: So write the b terms, then + the ones.
+- **exit-1** (pill): Simplify. 3a + 2 + a + a =
+  - M: Make 3 cups, 1 cup and 1 cup. Each cup is a. Put 2 counters next to them for the ones.
+  - M: Put all the cups together. Keep the ones apart.
+  - M: Count the cups. Count the ones.
+  - S: Find the a terms: 3a and a and a. Find the ones: 2.
+  - S: Put the a terms together: add the numbers in front of a. The ones stay apart: a and 1 are not the same.
+  - S: So write the a terms, then + the ones.
+
+## g5-formulae
+- **pre-0** (quick): a = 10 and b = 4. Find 3a + b.
+  - S: a is 10 and b is 4. 3a means 3 × a. Write the number in place of each letter: 3a + b becomes 3 × 10 + 4. Then work it out.
+- **wedo-0** (full): The perimeter of a square is P = 4t. t represents the side length. Find P when t = 6 cm. P = cm
+  - M: Make 4 cups. Each cup is t. Put 6 cubes in each cup.
+  - M: Count all the cubes.
+  - S: The formula is P = 4t. 4t means 4 × t.
+  - S: t is 6. Write 6 in place of t: 4 × 6.
+  - S: Now work out 4 × 6.
+  - S: So write P in cm.
+- **youdo-0** (line): ★ l = 8s. Find l when s = 3. l =
+  - M: Make 8 cups. Each cup is s. Put 3 cubes in each cup.
+  - M: Count all the cubes.
+  - S: The formula is l = 8s. 8s means 8 × s.
+  - S: s is 3. Write 3 in place of s: 8 × 3.
+  - S: Now work out 8 × 3.
+  - S: So write l.
+- **youdo-1** (line): ★ A = lw. A represents area, l length and w width. Find A when l = 7 cm and w = 3 cm. A = cm²
+  - M: Make 3 rows of 7 squares.
+  - M: Count all the squares.
+  - S: The formula is A = lw. lw means l × w.
+  - S: l is 7 and w is 3. Write 7 in place of l and 3 in place of w: 7 × 3.
+  - S: Now work out 7 × 3.
+  - S: So write A in cm².
+- **youdo-8** (line): ★ w = 4c. w represents wheels. c represents cars. Find w when c = 6. w =
+  - M: Make 4 cups. Each cup is c. Put 6 cubes in each cup.
+  - M: Count all the cubes.
+  - S: The formula is w = 4c. 4c means 4 × c.
+  - S: c is 6. Write 6 in place of c: 4 × 6.
+  - S: Now work out 4 × 6.
+  - S: So write w.
+- **youdo-9** (line): ★ The perimeter of a square is P = 4t. t represents the side length. Find P when t = 9 cm. P = cm
+  - M: Make 4 cups. Each cup is t. Put 9 cubes in each cup.
+  - M: Count all the cubes.
+  - S: The formula is P = 4t. 4t means 4 × t.
+  - S: t is 9. Write 9 in place of t: 4 × 9.
+  - S: Now work out 4 × 9.
+  - S: So write P in cm.
+
+## g5-order-of-operations
+- **pre-2** (quick): 8 − 3 + 2 =
+  - S: First work out 8 − 3. They are on the same level: go from left to right. Then add 2 to that answer.
+- **ido-0** (full): Dhiyab has 6 bags of 5 apples. Dhiyab adds 1 more apple to each bag. How many apples? 6 × (5 + 1) =
+  - M: Make 6 bags. Put 5 cubes in each bag.
+  - M: Put 1 more cube in each bag.
+  - M: Count all the cubes.
+  - S: Read the story two times.
+  - S: Circle 6, 5 and 1.
+  - S: The story is 6 × (5 + 1). Step 1: work out 5 + 1. It is inside the ( ).
+  - S: Step 2: multiply 6 by the step 1 answer.
+  - S: So write how many apples.
+- **wedo-0** (full): Number the steps. Then work it out.
+  - M: Make a pile of 2 cubes and a pile of 1 cube. Push them together.
+  - M: Make more piles just like it, until there are 3 piles.
+  - M: Count all the cubes.
+  - S: Find the signs in 3 × (2 + 1): × and +. Find the brackets too.
+  - S: Use the order: brackets first. Then × and ÷. Then + and −. Signs on the same level go from left to right.
+  - S: So number the steps. Then work out each step.
+- **wedo-1** (line): Number the steps. Then work it out.
+  - M: Make a pile of 12 cubes. Share them into 4 equal cups, 1 at a time. Keep 1 cup, put the rest away.
+  - M: Make a new pile of 20 cubes. Take away 1 cube for each cube in the cup you keep.
+  - M: Count the cubes left in the new pile.
+  - S: Find the signs in 20 − 12 ÷ 4: − and ÷. There are no brackets.
+  - S: Use the order: brackets first. Then × and ÷. Then + and −. Signs on the same level go from left to right.
+  - S: So number the steps. Then work out each step.
+- **wedo-3** (line): + and − are on the same level. Work left to right.
+  - M: Make a pile of 10 cubes. Take 3 away.
+  - M: Put 4 more cubes with them.
+  - M: Count all the cubes.
+  - S: Find the signs in 10 − 3 + 4: − and +. There are no brackets.
+  - S: Use the order: brackets first. Then × and ÷. Then + and −. Signs on the same level go from left to right.
+  - S: So number the steps. Then work out each step.
+- **youdo-0** (line): ★ Number the steps. Then work it out.
+  - M: Make 3 cups. Put 5 cubes in each cup.
+  - M: Put 4 more cubes with them.
+  - M: Count all the cubes.
+  - S: Find the signs in 4 + 3 × 5: + and ×. There are no brackets.
+  - S: Use the order: brackets first. Then × and ÷. Then + and −. Signs on the same level go from left to right.
+  - S: So number the steps. Then work out each step.
+- **exit-0** (pill): Work it out: 25 + 9 × 13
+  - M: Make 9 groups of 13 with place value counters.
+  - M: Put 25 more with them. Exchange when you need to.
+  - M: Count all the counters.
+  - S: Step 1: work out 9 × 13. × and ÷ come before + and −.
+  - S: Step 2: add 25 and the step 1 answer.
+  - S: So write the answer.
+- **youdo-1** (line): ★ Number the steps. Then work it out.
+  - M: Make a pile of 17 cubes. Take 8 away.
+  - M: Make a pile of 45 cubes. Share them into equal cups: 1 cup for each cube you had before. Keep 1 cup.
+  - M: Count the cubes in the cup you keep.
+  - S: Find the signs in 45 ÷ (17 − 8): ÷ and −. Find the brackets too.
+  - S: Use the order: brackets first. Then × and ÷. Then + and −. Signs on the same level go from left to right.
+  - S: So number the steps. Then work out each step.
+- **youdo-2** (line): ★ Number the steps. Then work it out.
+  - M: Make a pile of 4 cubes and a pile of 3 cubes. Push them together.
+  - M: Make more piles just like it, until there are 5 piles.
+  - M: Count all the cubes.
+  - S: Find the signs in (4 + 3) × 5: + and ×. Find the brackets too.
+  - S: Use the order: brackets first. Then × and ÷. Then + and −. Signs on the same level go from left to right.
+  - S: So number the steps. Then work out each step.
+
+## g5-solve-2-step-equations
+- **warm-1** (quick): Substitutiona = 5. Find the value of 3a + 2.
+  - S: a is 5. 3a means 3 × a. Write the number in place of each letter: 3a + 2 becomes 3 × 5 + 2. Then work it out.
+
+## g5-substitution
+- **ido-1** (full): x = 10. Find the value of each expression. x + 4 = 2x + 1 =
+  - M: x + 4: make a pile of 10 cubes and a pile of 4 cubes. Push them together.
+  - M: Count all the cubes.
+  - M: 2x + 1: make 2 cups. Each cup is x. Put 10 cubes in each cup.
+  - M: Put 1 more cube with them.
+  - M: Count all the cubes.
+  - S: x is 10.
+  - S: x + 4: write the number in place of each letter: x + 4 becomes 10 + 4.
+  - S: 2x + 1: 2x means 2 × x. Write the number in place of each letter: 2x + 1 becomes 2 × 10 + 1. × first, then +.
+  - S: So write the value of each expression.
+- **wedo-3** (line): m = 6. Circle the value of 20 − 2m. a) 8b) 18c) 12d) 26
+  - M: Make 2 cups. Each cup is m. Put 6 cubes in each cup.
+  - M: Make a new pile of 20 cubes. Take away 1 cube for each cube you had before.
+  - M: Count the cubes left in the new pile.
+  - S: 2m means 2 × m.
+  - S: m is 6. Write 6 in place of m: 20 − 2 × 6.
+  - S: Step 1: work out 2 × 6. × and ÷ come before + and −.
+  - S: Step 2: take the step 1 answer away from 20.
+  - S: So find the value in the list. Circle it.
+- **youdo-0** (line): ★ a = 6. Find the value of a + 9. a + 9 =
+  - M: Make a pile of 6 cubes and a pile of 9 cubes. Push them together.
+  - M: Count all the cubes.
+  - S: a is 6. Write 6 in place of a: 6 + 9.
+  - S: Now work out 6 + 9.
+  - S: So write the value of a + 9.
+- **youdo-1** (line): ★ a = 6. Find the value of 4a. 4a =
+  - M: Make 4 cups. Each cup is a. Put 6 cubes in each cup.
+  - M: Count all the cubes.
+  - S: 4a means 4 × a.
+  - S: a is 6. Write 6 in place of a: 4 × 6.
+  - S: Now work out 4 × 6.
+  - S: So write the value of 4a.
+- **youdo-5** (line): ★★ p = 7 and q = 3. Find the value of 2p + q. 2p + q =
+  - M: Make 2 cups. Each cup is p. Put 7 cubes in each cup.
+  - M: Put 3 more cubes with them.
+  - M: Count all the cubes.
+  - S: 2p means 2 × p.
+  - S: p is 7 and q is 3. Write 7 in place of p and 3 in place of q: 2 × 7 + 3.
+  - S: Step 1: work out 2 × 7. × and ÷ come before + and −.
+  - S: Step 2: add 3 to the step 1 answer.
+  - S: So write the value of 2p + q.
+- **exit-1** (pill): a = 5 and b = 12. Find the value of 2b − a. 2b = 2b − a =
+  - M: Make 2 cups. Each cup is b. Put 12 cubes in each cup.
+  - M: Take 5 cubes away.
+  - M: Count all the cubes.
+  - S: 2b means 2 × b.
+  - S: a is 5 and b is 12. Write 12 in place of b and 5 in place of a: 2 × 12 − 5.
+  - S: Step 1: work out 2 × 12. × and ÷ come before + and −.
+  - S: Step 2: take 5 away from the step 1 answer.
+  - S: So write the value of 2b − a.
+
+## g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words
+- **pre-0** (quick): (5 + 7) × 2 =
+  - S: First work out 5 + 7. It is inside the ( ). Then multiply that answer by 2.
+- **ido-0** (full): Write an expression: add 8 and 7, then multiply by 2. Expression:
+  - M: Make a pile of 8 cubes and a pile of 7 cubes. Push them together.
+  - M: Make more piles just like it, until there are 2 piles.
+  - M: Say what you did first. Say what you did next.
+  - S: Step 1 is add 8 and 7. Step 2 is multiply by 2.
+  - S: Step 1 must come first. But × comes before +. Put step 1 in ( ). Then it comes first.
+  - S: So write the expression with ( ).
+- **ido-1** (full): How does 3 × (18,932 + 921) compare with 18,932 + 921? Do not work it out. It is times as large.
+  - M: Build a tower of 5 cubes. It stands for 18,932 + 921.
+  - M: Build 3 towers just like it. Together they stand for 3 × (18,932 + 921).
+  - M: Put the first tower next to the 3 towers. Compare.
+  - S: Look inside the ( ): 18,932 + 921. It is the same in both. Do not work it out.
+  - S: 3 × (18,932 + 921) means 3 groups of 18,932 + 921.
+  - S: So write how many times as large.
+- **wedo-0** (full): Write an expression: subtract 3 from 10, then multiply by 4. Expression:
+  - M: Make a pile of 10 cubes. Take 3 away.
+  - M: Make more piles just like it, until there are 4 piles.
+  - M: Say what you did first. Say what you did next.
+  - S: Step 1 is subtract 3 from 10. Step 2 is multiply by 4.
+  - S: Step 1 must come first. But × comes before −. Put step 1 in ( ). Then it comes first.
+  - S: So write the expression with ( ).
+- **wedo-1** (line): Write an expression: add 6 and 9, then divide by 3. Expression:
+  - M: Make a pile of 6 cubes and a pile of 9 cubes. Push them together.
+  - M: Share all the cubes into 3 equal cups, 1 at a time. Keep 1 cup.
+  - M: Say what you did first. Say what you did next.
+  - S: Step 1 is add 6 and 9. Step 2 is divide by 3.
+  - S: Step 1 must come first. But ÷ comes before +. Put step 1 in ( ). Then it comes first.
+  - S: So write the expression with ( ).
+- **youdo-0** (line): ★ Write an expression: add 4 and 5, then multiply by 3. Expression:
+  - M: Make a pile of 4 cubes and a pile of 5 cubes. Push them together.
+  - M: Make more piles just like it, until there are 3 piles.
+  - M: Say what you did first. Say what you did next.
+  - S: Step 1 is add 4 and 5. Step 2 is multiply by 3.
+  - S: Step 1 must come first. But × comes before +. Put step 1 in ( ). Then it comes first.
+  - S: So write the expression with ( ).
+- **youdo-1** (line): ★ Write an expression: subtract 2 from 9, then multiply by 6. Expression:
+  - M: Make a pile of 9 cubes. Take 2 away.
+  - M: Make more piles just like it, until there are 6 piles.
+  - M: Say what you did first. Say what you did next.
+  - S: Step 1 is subtract 2 from 9. Step 2 is multiply by 6.
+  - S: Step 1 must come first. But × comes before −. Put step 1 in ( ). Then it comes first.
+  - S: So write the expression with ( ).
+- **youdo-4** (line): ★★ Do not work it out. Complete the sentence. 4 × (2,345 + 678) is times as large as 2,345 + 678.
+  - M: Build a tower of 5 cubes. It stands for 2,345 + 678.
+  - M: Build 4 towers just like it. Together they stand for 4 × (2,345 + 678).
+  - M: Put the first tower next to the 4 towers. Compare.
+  - S: Look inside the ( ): 2,345 + 678. It is the same in both. Do not work it out.
+  - S: 4 × (2,345 + 678) means 4 groups of 2,345 + 678.
+  - S: So write how many times as large.
+- **exit-0** (pill): Write an expression: add 9 and 6, then multiply by 5. Expression:
+  - M: Make 9 and 6 with place value counters. Push them together. Exchange when you need to.
+  - M: Make more groups just like it, until there are 5 groups.
+  - M: Say what you did first. Say what you did next.
+  - S: Step 1 is add 9 and 6. Step 2 is multiply by 5.
+  - S: Step 1 must come first. But × comes before +. Put step 1 in ( ). Then it comes first.
+  - S: So write the expression with ( ).
+- **exit-1** (pill): Do not work it out. How does 2 × (3,456 + 128) compare with 3,456 + 128? It is times as large.
+  - M: Build a tower of 5 cubes. It stands for 3,456 + 128.
+  - M: Build 2 towers just like it. Together they stand for 2 × (3,456 + 128).
+  - M: Put the first tower next to the 2 towers. Compare.
+  - S: Look inside the ( ): 3,456 + 128. It is the same in both. Do not work it out.
+  - S: 2 × (3,456 + 128) means 2 groups of 3,456 + 128.
+  - S: So write how many times as large.

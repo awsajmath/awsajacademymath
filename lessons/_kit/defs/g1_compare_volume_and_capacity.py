@@ -54,7 +54,7 @@ L = dict(
     wedo=[
         dict(prompt="Circle the glass that is nearly empty.", svg=glasses([0.9, 0.1, 0]), work=choices(["A", "B", "C"]), a="B"),
         dict(prompt="Write &lt;, &gt; or =.", svg=glasses([0.3, 0.7], kinds=["tank", "tank"], s=0.8), work=SYM, a="A < B"),
-        dict(prompt="Tiny says: “The tall bottle has more water than the pot.” How can Tiny check? Circle it.",
+        dict(prompt="Dhiyab says: “The tall bottle has more water than the pot.” How can Dhiyab check? Circle it.",
              svg=glasses([0.6, 0.5], kinds=["bottle", "pot"]),
              work=P("pour one into the other", "look again"), a="pour one into the other"),
         dict(prompt="Order the glasses. Start with the least water.", svg=glasses([0.6, 0.2, 0.9]), work=fr("{B} {B} {B}"), a="B, A, C"),
@@ -75,7 +75,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=glasses([0.3, 0.8], kinds=["tank", "tank"], s=0.8), work=SYM, a="A < B"),
-        dict(wide=True, prompt="Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.", svg=glasses([1, 1], kinds=["tall", "wide"]),
+        dict(wide=True, prompt="Asma says the tall glass holds more than the wide glass. How can Asma check? Circle it.", svg=glasses([1, 1], kinds=["tall", "wide"]),
              work=P("pour one into the other", "look at which is taller"), a="pour one into the other"),
     ],
 )
@@ -143,7 +143,7 @@ attach(L, {
         N("In this problem we write a symbol.", "A has less water, so A < B.", ["A has less.", "Write &lt;."], "Frame: “The volume in A is less than the volume in B.”",
           "Hold a cube tower for each tank.", "Writing &gt;. Response: “Open side to the bigger volume.”", tools=[JG(0.3, 0.7)]),
         N("In this problem the containers are different.", "Different shapes: pour one into the other to check.", ["The shapes are different.", "Looking is not enough.", "Circle pour."],
-          "Frame: “Tiny can pour one into the other.”", "Pour real water.", "Circling look again. Response: “Can we be sure by looking?”", tools=[JG(0.6, 0.5)]),
+          "Frame: “Dhiyab can pour one into the other.”", "Pour real water.", "Circling look again. Response: “Can we be sure by looking?”", tools=[JG(0.6, 0.5)]),
         N("In this problem we order 3 glasses.", "Least to most: B, A, C.", ["Find the least: B.", "Then A.", "Then C."],
           "Frame: “B has the least. C has the most.”", "Line up 3 real glasses.", "Starting with the most. Response: “Least first.”", tools=[JG(0.6, 0.2, 0.9)]),
     ],

@@ -26,7 +26,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 70 with 7 rods and 15 with 1 rod and 5 cubes.",
+   "example": "Build 70 with 7 rods.",
    "sources": [
     "Warm-up 3",
     "Check 6",
@@ -38,14 +38,14 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "20 units per student (220 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange the last rod for 10 cubes: 5 each.",
+   "example": "Exchange the last rod for 10 cubes.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -63,14 +63,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 12 cubes (1 cube = 1 L).",
+   "example": "Make a tower of 12 cubes. 1 cube is 1 L.",
    "sources": [
+    "Check 7",
     "I Do (slide 10)",
     "We Do (slide 12)",
+    "You Do (slide 16)",
+    "2 · ★★",
     "Exit 2",
     "You Do (slide 22)",
     "You Do (slide 24)",
-    "You Do (slide 25)"
+    "... 1 more"
    ]
   },
   {
@@ -98,7 +101,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Take 3 ten rods. Share them onto 2 plates: 1 each, 1 left.",
+   "example": "Share 3 ten rods onto 2 plates: 1 each, 1 left.",
    "sources": [
     "Check 7",
     "We Do (slide 14)",
@@ -115,7 +118,7 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Put out 10 bottles. Put 2 cubes by each (1 cube = 1 L).",
+   "example": "Put out 10 bottles.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",

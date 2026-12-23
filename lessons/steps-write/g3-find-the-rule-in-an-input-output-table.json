@@ -1,0 +1,541 @@
+{
+ "pre-1": {
+  "goal": "We find: 7 + 5 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 5 is 3 and 2.",
+   "10 and 2 more is 12.",
+   "So 7 + 5 = 12."
+  ],
+  "why": "We made 10 first. 10 and 2 make 12.",
+  "say": [
+   "7 and 3 make 10.",
+   "5 is 3 and 2.",
+   "10 and 2 is 12."
+  ],
+  "answer": "7 + 5 = 12."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 2 = ?",
+  "steps": [
+   "Count in 2s, 12 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24.",
+   "That is 12 jumps.",
+   "So 12 × 2 = 24."
+  ],
+  "why": "12 jumps of 2 land on 24.",
+  "say": [
+   "Count in 2s, 12 times.",
+   "12 × 2 = 24."
+  ],
+  "answer": "12 × 2 = 24."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:30."
+  ],
+  "answer": "The time is 3:30 (half past 3)."
+ },
+ "warm-3": {
+  "goal": "We find: 73 − 28.",
+  "steps": [
+   "Write 73 over 28, ones under ones.",
+   "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 7 is now 6. 6 − 2 = 4.",
+   "So 73 − 28 = 45."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 8 = 5.",
+   "73 − 28 = 45."
+  ],
+  "answer": "73 − 28 = 45."
+ },
+ "exit-0": {
+  "goal": "We find: the rule and the output for 7.",
+  "steps": [
+   "First pair: 1 goes in, 8 comes out. 8 is more than 1.",
+   "Find how many more: count on from 1 to 8.",
+   "Check the other pairs: 3 and 10, 5 and 12. The same rule must work for every pair.",
+   "Then use the same rule on 7.",
+   "So the rule is add 7: 1 + 7 = 8. 7 + 7 = 14."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is add 7."
+  ],
+  "answer": "The rule is add 7. The missing output is 14.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 92, 6, 74, 120]]}, [{"k": "own", "marks": [["ring", 92, 6, 74, 120]], "h": 230}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"], [7, 8, "+1"]]}], [{"k": "own", "marks": [["ring", 170, 6, 74, 120], ["ring", 248, 6, 74, 120]], "h": 270}, {"k": "eq", "rows": ["3 + ? = 10", "5 + ? = 12"], "size": 36}], [{"k": "own", "marks": [["ring", 326, 6, 74, 120]], "h": 270}, {"k": "gk", "p": [["t", "7 goes in. What comes out?", "k", 28]]}], [{"k": "own", "marks": [["t", 363, 97, "14", "b", 46], ["t", 205, 177, "add 7", "b", 40]], "h": 290}, {"k": "gk", "p": [["eq", "1 + 7 = 8", 36], ["eq", "7 + 7 = {b:14}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the rule and the output for 4.",
+  "steps": [
+   "First pair: 1 goes in, 10 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 1 times what makes 10?",
+   "Check the other pairs: 2 and 20, 3 and 30. The same rule must work for every pair.",
+   "Then use the same rule on 4.",
+   "So the rule is multiply by 10: 1 × 10 = 10. 4 × 10 = 40."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 10."
+  ],
+  "answer": "The rule is multiply by 10. The missing output is 40.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 92, 6, 74, 120]]}, [{"k": "own", "marks": [["ring", 92, 6, 74, 120]], "h": 270}, {"k": "eq", "rows": ["1 × ? = 10"], "size": 36}], [{"k": "own", "marks": [["ring", 170, 6, 74, 120], ["ring", 248, 6, 74, 120]], "h": 270}, {"k": "eq", "rows": ["2 × ? = 20", "3 × ? = 30"], "size": 36}], [{"k": "own", "marks": [["ring", 326, 6, 74, 120]], "h": 270}, {"k": "gk", "p": [["t", "4 goes in. What comes out?", "k", 28]]}], [{"k": "own", "marks": [["t", 363, 97, "40", "b", 46], ["t", 236, 177, "multiply by 10", "b", 30]], "h": 290}, {"k": "gk", "p": [["eq", "1 × 10 = 10", 36], ["eq", "4 × 10 = {b:40}", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the rule for the table.",
+  "steps": [
+   "First pair: 2 goes in, 6 comes out. 6 is more than 2.",
+   "Find how many more: count on from 2 to 6.",
+   "Check the other pairs: 3 and 7, 4 and 8, 5 and 9. The same rule must work for every pair.",
+   "So the rule is add 4: 2 + 4 = 6, 3 + 4 = 7, 4 + 4 = 8, 5 + 4 = 9."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is add 4."
+  ],
+  "answer": "The rule is add 4 (2 + 4 = 6, 3 + 4 = 7, 4 + 4 = 8, 5 + 4 = 9).",
+  "keep": [0, [{"k": "tab", "rows": [["In", "2", "3", "4", "5"], ["Out", "6", "7", "8", "9"]], "first": true, "hc": [1]}, {"k": "line", "lo": 1, "hi": 7, "step": 1, "jumps": [[2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"]]}], 2, [{"k": "tab", "rows": [["In", "2", "3", "4", "5"], ["Out", "6", "7", "8", "9"]], "first": true}, {"k": "eq", "rows": ["Rule: + 4"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "g"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 7, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "ido-1": {
+  "goal": "We find: the rule that works for every pair.",
+  "steps": [
+   "First pair: 1 goes in, 5 comes out. Try add 4: 1 + 4 = 5.",
+   "Check add 4 on 2 and 10: 2 + 4 is not 10. Add 4 fails.",
+   "Try ×: 1 times what makes 5?",
+   "Check the other pairs: 2 and 10, 3 and 15, 4 and 20. The same rule must work for every pair.",
+   "So the rule is multiply by 5: 1 × 5 = 5."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 5."
+  ],
+  "answer": "The rule is multiply by 5. Add 4 works for 1 → 5 only.",
+  "keep": [[{"k": "tab", "rows": [["In", "1", "2", "3", "4"], ["Out", "5", "10", "15", "20"]], "first": true, "hc": [1]}, {"k": "eq", "rows": ["1 + 4 = 5"]}], [{"k": "tab", "rows": [["In", "1", "2", "3", "4"], ["Out", "5", "10", "15", "20"]], "first": true, "hc": [2]}, {"k": "eq", "rows": ["2 + 4 = 6", "6 is not 10"]}], [{"k": "tab", "rows": [["In", "1", "2", "3", "4"], ["Out", "5", "10", "15", "20"]], "first": true, "hc": [1]}, {"k": "eq", "rows": ["1 × ? = 5"]}], 2, [{"k": "tab", "rows": [["In", "1", "2", "3", "4"], ["Out", "5", "10", "15", "20"]], "first": true}, {"k": "eq", "rows": ["Rule: × 5"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 5, 1, {"f": [[0, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 5, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 5, 1, {"f": [[0, 0, "b"], [1, 0, "g"], [2, 0, "o"], [3, 0, "r"], [4, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 5, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 10, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "g"], [3, 0, "g"], [4, 0, "o"], [5, 0, "o"], [6, 0, "r"], [7, 0, "r"], [8, 0, "b"], [9, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 10, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "ido-2": {
+  "goal": "We find: the outputs for 15 and 20.",
+  "steps": [
+   "The rule is subtract 3. Do it to each input.",
+   "Check a pair we know: 10 − 3 = 7.",
+   "Work out 15 − 3 and 20 − 3.",
+   "So 15 − 3 = 12 and 20 − 3 = 17. The missing outputs are 12 and 17."
+  ],
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
+  "say": [
+   "The rule is subtract 3.",
+   "Do it to each input.",
+   "The missing outputs are 12 and 17."
+  ],
+  "answer": "The missing outputs are 12 and 17."
+ },
+ "wedo-0": {
+  "goal": "We find: the rule and the output for 9.",
+  "steps": [
+   "First pair: 3 goes in, 13 comes out. 13 is more than 3.",
+   "Find how many more: count on from 3 to 13.",
+   "Check the other pairs: 5 and 15, 7 and 17. The same rule must work for every pair.",
+   "Then use the same rule on 9.",
+   "So the rule is add 10: 3 + 10 = 13. 9 + 10 = 19."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is add 10."
+  ],
+  "answer": "The rule is add 10. The missing output is 19.",
+  "keep": [0, [{"k": "tab", "rows": [["In", "3", "5", "7", "9"], ["Out", "13", "15", "17", "?"]], "first": true, "hc": [1]}, {"k": "line", "lo": 2, "hi": 14, "step": 1, "jumps": [[3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"], [10, 11, "+1"], [11, 12, "+1"], [12, 13, "+1"]]}], 2, 3, [{"k": "tab", "rows": [["In", "3", "5", "7", "9"], ["Out", "13", "15", "17", "19"]], "first": true}, {"k": "eq", "rows": ["Rule: + 10"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 13, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 13, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"], [10, 0, "r"], [11, 0, "r"], [12, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 13, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"], [9, 0, "g"], [10, 0, "g"], [11, 0, "g"], [12, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 13, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"], [10, 0, "r"], [11, 0, "r"], [12, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 15, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"], [9, 0, "g"], [10, 0, "g"], [11, 0, "g"], [12, 0, "g"], [13, 0, "g"], [14, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 15, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"], [10, 0, "r"], [11, 0, "r"], [12, 0, "r"], [13, 0, "r"], [14, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: the rule and the output for 6.",
+  "steps": [
+   "First pair: 2 goes in, 6 comes out. Try add 4: 2 + 4 = 6.",
+   "Check add 4 on 3 and 9: 3 + 4 is not 9. Add 4 fails.",
+   "Try ×: 2 times what makes 6?",
+   "Check the other pairs: 3 and 9, 4 and 12. The same rule must work for every pair.",
+   "Then use the same rule on 6.",
+   "So the rule is multiply by 3: 2 × 3 = 6. 6 × 3 = 18."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 3."
+  ],
+  "answer": "The rule is multiply by 3. The missing output is 18.",
+  "keep": [[{"k": "tab", "rows": [["In", "2", "3", "4", "6"], ["Out", "6", "9", "12", "?"]], "first": true, "hc": [1]}, {"k": "eq", "rows": ["2 + 4 = 6"]}], [{"k": "tab", "rows": [["In", "2", "3", "4", "6"], ["Out", "6", "9", "12", "?"]], "first": true, "hc": [2]}, {"k": "eq", "rows": ["3 + 4 = 7", "7 is not 9"]}], [{"k": "tab", "rows": [["In", "2", "3", "4", "6"], ["Out", "6", "9", "12", "?"]], "first": true, "hc": [1]}, {"k": "eq", "rows": ["2 × ? = 6"]}], 2, 3, [{"k": "tab", "rows": [["In", "2", "3", "4", "6"], ["Out", "6", "9", "12", "18"]], "first": true}, {"k": "eq", "rows": ["Rule: × 3"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "g"], [3, 0, "g"], [4, 0, "o"], [5, 0, "o"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 9, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"], [6, 0, "o"], [7, 0, "o"], [8, 0, "o"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 9, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "wedo-3": {
+  "goal": "We find: the chairs for 3 tables and 4 tables.",
+  "steps": [
+   "1 table has 4 chairs.",
+   "First pair: 1 goes in, 4 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 1 times what makes 4?",
+   "Check the other pairs: 2 and 8. The same rule must work for every pair.",
+   "Then use the same rule on 3 and 4.",
+   "So the rule is multiply by 4. 3 × 4 = 12 chairs. 4 × 4 = 16 chairs."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "1 table has 4 chairs.",
+   "Check every pair.",
+   "The rule is multiply by 4."
+  ],
+  "answer": "The missing numbers are 12 and 16 (multiply by 4)."
+ },
+ "youdo-0": {
+  "goal": "We find: the rule and the output for 4.",
+  "steps": [
+   "First pair: 1 goes in, 3 comes out. 3 is more than 1.",
+   "Find how many more: count on from 1 to 3.",
+   "Check the other pairs: 2 and 4, 3 and 5. The same rule must work for every pair.",
+   "Then use the same rule on 4.",
+   "So the rule is add 2: 1 + 2 = 3. 4 + 2 = 6."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is add 2."
+  ],
+  "answer": "The rule is add 2. The missing output is 6.",
+  "keep": [0, [{"k": "tab", "rows": [["In", "1", "2", "3", "4"], ["Out", "3", "4", "5", "?"]], "first": true, "hc": [1]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "jumps": [[1, 2, "+1"], [2, 3, "+1"]]}], 2, 3, [{"k": "tab", "rows": [["In", "1", "2", "3", "4"], ["Out", "3", "4", "5", "6"]], "first": true}, {"k": "eq", "rows": ["Rule: + 2"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 3, 1, {"f": [[0, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 3, 1, {"f": [[0, 0, "b"], [1, 0, "g"], [2, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 4, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "g"], [3, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 4, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: the outputs for 6 and 8.",
+  "steps": [
+   "The rule is add 5. Do it to each input.",
+   "Check a pair we know: 2 + 5 = 7.",
+   "Work out 6 + 5 and 8 + 5.",
+   "So 6 + 5 = 11 and 8 + 5 = 13. The missing outputs are 11 and 13."
+  ],
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
+  "say": [
+   "The rule is add 5.",
+   "Do it to each input.",
+   "The missing outputs are 11 and 13."
+  ],
+  "answer": "The missing outputs are 11 and 13."
+ },
+ "youdo-10": {
+  "goal": "We find: the rule and the output for 7.",
+  "steps": [
+   "First pair: 3 goes in, 6 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 3 times what makes 6?",
+   "Check the other pairs: 4 and 8, 5 and 10. The same rule must work for every pair.",
+   "Then use the same rule on 7.",
+   "So the rule is multiply by 2: 3 × 2 = 6. 7 × 2 = 14."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 2."
+  ],
+  "answer": "The rule is multiply by 2. The missing output is 14.",
+  "keep": [0, [{"k": "tab", "rows": [["In", "3", "4", "5", "7"], ["Out", "6", "8", "10", "?"]], "first": true, "hc": [1]}, {"k": "eq", "rows": ["3 × ? = 6"]}], 2, 3, [{"k": "tab", "rows": [["In", "3", "4", "5", "7"], ["Out", "6", "8", "10", "14"]], "first": true}, {"k": "eq", "rows": ["Rule: × 2"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 8, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 8, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "youdo-11": {
+  "goal": "We find: the inputs for 12 and 19.",
+  "steps": [
+   "The rule is add 8. Do it to each input.",
+   "Check a pair we know: 2 + 8 = 10.",
+   "To find an input, go back from the output. Do − 8 to 12 and 19.",
+   "So 12 − 8 = 4 and 19 − 8 = 11. The missing inputs are 4 and 11."
+  ],
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
+  "say": [
+   "The rule is add 8.",
+   "Do it to each input.",
+   "The missing inputs are 4 and 11."
+  ],
+  "answer": "The missing inputs are 4 and 11."
+ },
+ "youdo-12": {
+  "goal": "We find: the eggs in 4 boxes and 5 boxes, and the rule.",
+  "steps": [
+   "1 box has 6 eggs.",
+   "First pair: 1 goes in, 6 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 1 times what makes 6?",
+   "Check the other pairs: 2 and 12. The same rule must work for every pair.",
+   "Then use the same rule on 4 and 5.",
+   "So the rule is multiply by 6. 4 × 6 = 24 eggs. 5 × 6 = 30 eggs."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "1 box has 6 eggs.",
+   "Check every pair.",
+   "The rule is multiply by 6."
+  ],
+  "answer": "The missing numbers are 24 and 30. The rule is multiply by 6."
+ },
+ "youdo-2": {
+  "goal": "We find: the rule and the output for 7.",
+  "steps": [
+   "First pair: 10 goes in, 8 comes out. 8 is less than 10.",
+   "Find how many less: count back from 10 to 8.",
+   "Check the other pairs: 9 and 7, 8 and 6. The same rule must work for every pair.",
+   "Then use the same rule on 7.",
+   "So the rule is subtract 2: 10 − 2 = 8. 7 − 2 = 5."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is subtract 2."
+  ],
+  "answer": "The rule is subtract 2. The missing output is 5.",
+  "keep": [0, [{"k": "tab", "rows": [["In", "10", "9", "8", "7"], ["Out", "8", "7", "6", "?"]], "first": true, "hc": [1]}, {"k": "line", "lo": 7, "hi": 11, "step": 1, "jumps": [[10, 9, "−1"], [9, 8, "−1"]]}], 2, 3, [{"k": "tab", "rows": [["In", "10", "9", "8", "7"], ["Out", "8", "7", "6", "5"]], "first": true}, {"k": "eq", "rows": ["Rule: − 2"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 10, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "b"], [9, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 10, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"]]}], {"gap": 20}]]]}, [{"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 2, "side": "In"}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "on": 8, "side": "Out"}], [{"k": "arr", "r": 1, "c": 9, "as": "cube", "xo": 2, "side": "In"}, {"k": "arr", "r": 1, "c": 9, "as": "cube", "on": 7, "side": "Out"}]]
+ },
+ "youdo-3": {
+  "goal": "We find: the rule and the output for 5.",
+  "steps": [
+   "First pair: 2 goes in, 10 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 2 times what makes 10?",
+   "Check the other pairs: 3 and 15, 4 and 20. The same rule must work for every pair.",
+   "Then use the same rule on 5.",
+   "So the rule is multiply by 5: 2 × 5 = 10. 5 × 5 = 25."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is multiply by 5."
+  ],
+  "answer": "The rule is multiply by 5. The missing output is 25.",
+  "keep": [0, [{"k": "tab", "rows": [["In", "2", "3", "4", "5"], ["Out", "10", "15", "20", "?"]], "first": true, "hc": [1]}, {"k": "eq", "rows": ["2 × ? = 10"]}], 2, 3, [{"k": "tab", "rows": [["In", "2", "3", "4", "5"], ["Out", "10", "15", "20", "25"]], "first": true}, {"k": "eq", "rows": ["Rule: × 5"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 10, 1, {"f": [[0, 0, "b"], [1, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 10, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 10, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "g"], [3, 0, "g"], [4, 0, "o"], [5, 0, "o"], [6, 0, "r"], [7, 0, "r"], [8, 0, "b"], [9, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 10, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 15, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"], [6, 0, "o"], [7, 0, "o"], [8, 0, "o"], [9, 0, "r"], [10, 0, "r"], [11, 0, "r"], [12, 0, "b"], [13, 0, "b"], [14, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 15, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"], [10, 0, "r"], [11, 0, "r"], [12, 0, "r"], [13, 0, "r"], [14, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: the rule and the output for 12.",
+  "steps": [
+   "First pair: 6 goes in, 3 comes out.",
+   "Taking away the same number does not fit every pair. Try ÷: 6 divided by what makes 3?",
+   "Check the other pairs: 8 and 4, 10 and 5. The same rule must work for every pair.",
+   "Then use the same rule on 12.",
+   "So the rule is divide by 2: 6 ÷ 2 = 3. 12 ÷ 2 = 6."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is divide by 2."
+  ],
+  "answer": "The rule is divide by 2. The missing output is 6.",
+  "keep": [0, [{"k": "tab", "rows": [["In", "6", "8", "10", "12"], ["Out", "3", "4", "5", "?"]], "first": true, "hc": [1]}, {"k": "eq", "rows": ["6 ÷ ? = 3"]}], 2, 3, [{"k": "tab", "rows": [["In", "6", "8", "10", "12"], ["Out", "3", "4", "5", "6"]], "first": true}, {"k": "eq", "rows": ["Rule: ÷ 2"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 8, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 8, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the inputs for 13 and 20.",
+  "steps": [
+   "The rule is add 6. Do it to each input.",
+   "Check a pair we know: 4 + 6 = 10.",
+   "To find an input, go back from the output. Do − 6 to 13 and 20.",
+   "So 13 − 6 = 7 and 20 − 6 = 14. The missing inputs are 7 and 14."
+  ],
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
+  "say": [
+   "The rule is add 6.",
+   "Do it to each input.",
+   "The missing inputs are 7 and 14."
+  ],
+  "answer": "The missing inputs are 7 and 14."
+ },
+ "youdo-7": {
+  "goal": "We find: the cost of 4 books and 5 books, and the rule.",
+  "steps": [
+   "1 book costs QR 3.",
+   "First pair: 1 goes in, 3 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 1 times what makes 3?",
+   "Check the other pairs: 2 and 6. The same rule must work for every pair.",
+   "Then use the same rule on 4 and 5.",
+   "So the rule is multiply by 3. 4 books cost QR 12. 5 books cost QR 15."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "1 book costs QR 3.",
+   "Check every pair.",
+   "The rule is multiply by 3."
+  ],
+  "answer": "The missing costs are QR 12 and QR 15. The rule is multiply by 3."
+ },
+ "youdo-8": {
+  "goal": "We find: the rule and the output for 5.",
+  "steps": [
+   "First pair: 2 goes in, 5 comes out. 5 is more than 2.",
+   "Find how many more: count on from 2 to 5.",
+   "Check the other pairs: 3 and 6, 4 and 7. The same rule must work for every pair.",
+   "Then use the same rule on 5.",
+   "So the rule is add 3: 2 + 3 = 5. 5 + 3 = 8."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Go from In to Out.",
+   "Check every pair.",
+   "The rule is add 3."
+  ],
+  "answer": "The rule is add 3. The missing output is 8.",
+  "keep": [0, [{"k": "tab", "rows": [["In", "2", "3", "4", "5"], ["Out", "5", "6", "7", "?"]], "first": true, "hc": [1]}, {"k": "line", "lo": 1, "hi": 6, "step": 1, "jumps": [[2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"]]}], 2, 3, [{"k": "tab", "rows": [["In", "2", "3", "4", "5"], ["Out", "5", "6", "7", "8"]], "first": true}, {"k": "eq", "rows": ["Rule: + 3"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 5, 1, {"f": [[0, 0, "b"], [1, 0, "b"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 5, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 5, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "g"], [3, 0, "g"], [4, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 5, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"]]}], {"gap": 20}]]]}, {"k": "gk", "p": [["col", ["row", ["t", "In", "b", 28], ["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"]]}], {"gap": 38}], ["row", ["t", "Out", "r", 28], ["grid", 6, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"]]}], {"gap": 20}]]]}]
+ },
+ "youdo-9": {
+  "goal": "We find: the outputs for 12 and 15.",
+  "steps": [
+   "The rule is subtract 4. Do it to each input.",
+   "Check a pair we know: 9 − 4 = 5.",
+   "Work out 12 − 4 and 15 − 4.",
+   "So 12 − 4 = 8 and 15 − 4 = 11. The missing outputs are 8 and 11."
+  ],
+  "why": "The rule tells us what to do to each input. The opposite takes an output back to its input.",
+  "say": [
+   "The rule is subtract 4.",
+   "Do it to each input.",
+   "The missing outputs are 8 and 11."
+  ],
+  "answer": "The missing outputs are 8 and 11."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 386.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "8 tens and 1 more is 9 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 386 is 396."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 386 + 10.",
+   "10 more than 386 is 396."
+  ],
+  "answer": "10 more than 386 is 396."
+ },
+ "pre-0": {
+  "goal": "We find: 8 + ? = 12",
+  "steps": [
+   "Start at 8. Count up to 12.",
+   "8, 9, 10, 11, 12. That is 4 jumps.",
+   "So 8 + 4 = 12."
+  ],
+  "why": "8 and 4 are the 2 parts of 12.",
+  "say": [
+   "The missing number is 4.",
+   "8 + 4 = 12."
+  ],
+  "answer": "8 + 4 = 12."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the rule add 2?",
+  "steps": [
+   "Test the first pair: 2 + 2 = 4. It fits.",
+   "Test the second pair: 3 + 2 = 5. The table says 6. It does not fit.",
+   "Try multiply by 2: 2 × 2 = 4, 3 × 2 = 6, 4 × 2 = 8. Every pair fits.",
+   "So Dawood is not right. Circle No. The rule is multiply by 2."
+  ],
+  "why": "A rule must work for every pair in the table.",
+  "say": [
+   "3 + 2 = 5, not 6.",
+   "Add 2 does not fit every pair.",
+   "The rule is multiply by 2."
+  ],
+  "answer": "No, Dawood is not right. 3 + 2 = 5, not 6. The rule is multiply by 2.",
+  "pic": {
+   "fp": "195u9u0",
+   "make": [
+    ["Look at In 2. Take 2 counters. Add 2 more. Do you have the Out number, 4?", [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "h": 150}, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 11}]]}]],
+    ["Look at In 3. Take 3 counters. Add 2 more. Do you have the Out number, 6?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "h": 150}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 11}]]}]],
+    ["Now try groups. Take 6 counters. Make groups of 3. The red group is done. How many groups?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "h": 150}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Look at the table. Dawood says the rule is add 2. Every pair must fit the rule.", {"k": "own", "marks": [["ring", 92, 7, 86, 154], ["ring", 182, 7, 86, 154], ["ring", 272, 7, 86, 154]]}],
+    ["Test In 2. Start at 2 and jump 2. We land on the Out number, 4.", [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "h": 150}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[2, 4, "+ 2"]], "pts": [[4, "Out", "g"]]}]],
+    ["Test In 3. Start at 3 and jump 2. Do we land on the Out number, 6?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "h": 150}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[3, 5, "+ 2"]], "pts": [[6, "Out", "g"]]}]],
+    ["Test In 4. Start at 4 and jump 2. Do we land on the Out number, 8?", [{"k": "own", "marks": [["ring", 272, 7, 86, 154]], "h": 150}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[4, 6, "+ 2"]], "pts": [[8, "Out", "g"]]}]],
+    ["So decide: does add 2 fit every pair? Circle Yes or No. Then finish 3 + 2 = ?", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No", "3 + 2 = ?"]}]]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is the rule add 6?",
+  "steps": [
+   "Test the first pair: 2 + 6 = 8. It fits.",
+   "Test the second pair: 4 + 6 = 10. The table says 16. It does not fit.",
+   "Look for groups: 2 × 4 = 8, 4 × 4 = 16, 5 × 4 = 20. Every pair fits.",
+   "So Amal is not right. Circle No. The rule is multiply by 4."
+  ],
+  "why": "A rule must work for every pair in the table.",
+  "say": [
+   "4 + 6 = 10, not 16.",
+   "Add 6 does not fit every pair.",
+   "The rule is multiply by 4."
+  ],
+  "answer": "No, Amal is not right. 4 + 6 = 10, not 16. The rule is multiply by 4.",
+  "pic": {
+   "fp": "1rwkhqh",
+   "make": [
+    ["Look at In 2. Take 2 counters. Add 6 more. Do you have the Out number, 8?", [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "gk", "p": [["cu", [[2, "r"], [6, "b"]], {"per": 11}]]}]],
+    ["Look at In 4. Take 4 counters. Add 6 more. Do you have the Out number, 16?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"], [6, "b"]], {"per": 11}]]}]],
+    ["Now try groups. Take 16 counters. Make groups of 4. The red group is done. How many groups?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"], [12, "b"]], {"per": 8}]]}]],
+    ["Try In 5. Take 20 counters. Make groups of 5. Is it the same number of groups?", [{"k": "own", "marks": [["ring", 272, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "gk", "p": [["cu", [[5, "r"], [15, "b"]], {"per": 10}]]}]]
+   ],
+   "see": [
+    ["Look at the table. Amal says the rule is add 6. Every pair must fit the rule.", {"k": "own", "marks": [["ring", 92, 7, 86, 154], ["ring", 182, 7, 86, 154], ["ring", 272, 7, 86, 154]]}],
+    ["Test In 2. Start at 2 and jump 6. We land on the Out number, 8.", [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[2, 8, "+ 6"]], "pts": [[8, "Out", "g"]]}]],
+    ["Test In 4. Start at 4 and jump 6. Do we land on the Out number, 16?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[4, 10, "+ 6"]], "pts": [[16, "Out", "g"]]}]],
+    ["Now look for groups. How many 4s make 16? Do the same for 2 and 8, and 5 and 20.", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "bar", "rows": [{"lab": "In", "parts": [[4, "4", "o"]]}, {"lab": "Out", "parts": [[4, "4", "o"], [12, "?", "w", "d"]], "top": "16"}]}]],
+    ["So circle Yes or No. Finish 4 + 6 = ? and write a rule that fits every pair.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Yes", "No", "4 + 6 = ?"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[2, 8, "+ 6"]], "pts": [[8, "Out", "g"]]}],
+    [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[4, 10, "+ 6"]], "pts": [[16, "Out", "g"]]}],
+    [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "bar", "rows": [{"lab": "In", "parts": [[4, "4", "o"]]}, {"lab": "Out", "n": [4, 4, "4", "o"], "top": "16"}]}],
+    [{"k": "own", "marks": [["t", 234, 206, "multiply", "b", 27], ["t", 234, 238, "by 4", "b", 27]], "h": 200}, {"k": "cards", "items": ["Yes", "No", "4 + 6 = 10"]}]
+   ]
+  }
+ }
+}

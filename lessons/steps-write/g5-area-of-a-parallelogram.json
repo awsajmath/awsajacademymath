@@ -1,0 +1,578 @@
+{
+ "warm-1": {
+  "goal": "We find: 3 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 3 feet = 3 × 12 = 36 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 36 ÷ 12 = 3.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "3 feet = 36 inches."
+  ],
+  "answer": "3 feet = 36 inches."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "pre-1": {
+  "goal": "We find: 9 × 4 = ?",
+  "steps": [
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 jumps of 4 land on 36.",
+  "say": [
+   "Count in 4s, 9 times.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Luay right that the area is 9 × 6 = 54 cm²?",
+  "steps": [
+   "The area of a parallelogram is base × perpendicular height.",
+   "Find the right-angle mark. The height is 5 cm.",
+   "6 cm is the slant side, not the height.",
+   "So circle No. The area is 9 × 5 = 45 cm²."
+  ],
+  "why": "The height must meet the base at a right angle.",
+  "say": [
+   "6 cm is the slant.",
+   "9 × 5 = 45 cm².",
+   "Luay is not right."
+  ],
+  "answer": "No. 6 cm is the slant side. 9 × 5 = 45 cm²."
+ },
+ "youdo-2": {
+  "goal": "We decide: which calculation finds the area? We circle it.",
+  "steps": [
+   "Area is base × perpendicular height.",
+   "The base is 10. The dashed height is 6.",
+   "8 is the slant side.",
+   "So circle b) 10 × 6. The area is 60 cm²."
+  ],
+  "why": "The height meets the base at a right angle: 10 × 6 = 60.",
+  "say": [
+   "Base 10, height 6.",
+   "10 × 6 = 60 cm².",
+   "I circle b."
+  ],
+  "answer": "b) 10 × 6 = 60 cm²."
+ },
+ "warm-2": {
+  "goal": "We find: 2,645 + 1,378.",
+  "steps": [
+   "Write 2,645 and 1,378 in columns, ones under ones.",
+   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 6 + 3 + the exchanged 1 = 10. Write 0. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 2 + 1 + the exchanged 1 = 4. Write 4.",
+   "So 2,645 + 1,378 = 4,023."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "2,645 + 1,378 = 4,023."
+  ],
+  "answer": "2,645 + 1,378 = 4,023."
+ },
+ "warm-3": {
+  "goal": "We find: 2 thirds × 6.",
+  "steps": [
+   "2 thirds × 6 is 6 groups of 2/3.",
+   "Multiply the numerator: 2 × 6. The denominator stays 3.",
+   "3 thirds make 1 whole. How many wholes is that many thirds?",
+   "So 2 × 6 = 12 thirds. 12 ÷ 3 = 4. 2 thirds × 6 = 12/3 = 4."
+  ],
+  "why": "Each group is 2 thirds. The parts stay thirds, and only the count of parts changes.",
+  "say": [
+   "6 groups of 2/3.",
+   "Multiply the numerator.",
+   "The denominator stays 3."
+  ],
+  "answer": "2 thirds × 6 is 12/3 = 4."
+ },
+ "pre-2": {
+  "goal": "We find: the missing number in 6 × ? = 24.",
+  "steps": [
+   "6 times a number makes 24.",
+   "Count in 6s to 24: 6, 12, 18, 24.",
+   "So 24 ÷ 6 = 4. The missing number is 4."
+  ],
+  "why": "Division finds a missing factor.",
+  "say": [
+   "How many 6s make 24?",
+   "I count in 6s to 24."
+  ],
+  "answer": "6 × 4 = 24.",
+  "pic": {
+   "fp": "3761c1",
+   "see": [
+    ["6 × ? = 24. How many 6s make 24? Start with 1 row of 6 squares.", {"k": "arr", "r": 1, "c": 6, "as": "sq", "top": "6"}],
+    ["Count in 6s on the number line: 6, 12, 18, 24. Stop at 24.", {"k": "line", "lo": 0, "hi": 24, "lab": 6, "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"], [18, 24, "6"]]}],
+    ["So count the rows of 6. Write that number in the box.", [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "?"}, {"k": "eq", "rows": ["6 × ? = 24"]}]]
+   ]
+  },
+  "fill": ["4", "4"]
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "Sentence 1: 5 × 4 = 20 cm². True.",
+   "Sentence 2: we multiply the base by the perpendicular height, not the slant side. False.",
+   "Sentence 3: 6 × 3 = 18 cm² for both shapes. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The end triangle moves to make a rectangle with the same base and the same height.",
+  "say": [
+   "The triangle moves.",
+   "It makes a rectangle.",
+   "I use the height, not the slant."
+  ],
+  "answer": "1 is True. 2 is False: use the perpendicular height. 3 is True.",
+  "pic": {
+   "fp": "ip5ko",
+   "make": [
+    ["Cut a parallelogram from squared paper. The base is 5 and the height is 4.", {"k": "grid", "noax": true, "x": [0, 8], "y": [0, 5], "polys": [{"p": [[0, 0], [5, 0], [7, 4], [2, 4]], "c": "b"}]}],
+    ["Cut straight down to make a triangle at one end.", {"k": "grid", "noax": true, "x": [0, 8], "y": [0, 5], "polys": [{"p": [[2, 0], [5, 0], [7, 4], [2, 4]], "c": "b"}, {"p": [[0, 0], [2, 0], [2, 4]], "c": "o"}]}],
+    ["Move the triangle to the other end. Count the squares in the rectangle.", {"k": "grid", "noax": true, "x": [0, 8], "y": [0, 5], "polys": [{"p": [[2, 0], [5, 0], [7, 4], [2, 4]], "c": "b"}, {"p": [[5, 0], [7, 0], [7, 4]], "c": "o"}]}],
+    ["Measure the slant side of the first shape. It is longer than the height, 4.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [7, 4], [2, 4]], "c": "b", "trace": [1], "sides": ["5", "slant", "", ""], "cut": [[2, 0, 2, 4, "4"]]}]}]
+   ],
+   "see": [
+    ["Sentence 1: base 5, height 4. Move the end triangle. It makes a rectangle: 5 × 4 = 20 squares.", {"k": "grid", "noax": true, "x": [0, 8], "y": [0, 5], "polys": [{"p": [[2, 0], [5, 0], [7, 4], [2, 4]], "c": "b"}, {"p": [[5, 0], [7, 0], [7, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4]], "c": "r", "dash": true}]}],
+    ["Sentence 2: both have base 6 and slant side 5. 6 × 5 = 30. Now count the squares: 24 and 18.", {"k": "grid", "noax": true, "x": [0, 20], "y": [0, 5], "polys": [{"p": [[0, 0], [6, 0], [9, 4], [3, 4]], "c": "o", "t": "height 4"}, {"p": [[10, 0], [16, 0], [20, 3], [14, 3]], "c": "g", "t": "height 3"}]}],
+    ["Sentence 3: draw a 6 by 3 rectangle. Draw a parallelogram with base 6 and height 3.", {"k": "grid", "noax": true, "x": [0, 16], "y": [0, 4], "polys": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "c": "b"}, {"p": [[7, 0], [13, 0], [15, 3], [9, 3]], "c": "g"}]}],
+    ["Cut the end triangle and move it. What shape does the parallelogram make?", {"k": "grid", "noax": true, "x": [0, 16], "y": [0, 4], "polys": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "c": "b"}, {"p": [[9, 0], [13, 0], [15, 3], [9, 3]], "c": "g"}, {"p": [[13, 0], [15, 0], [15, 3]], "c": "o"}, {"p": [[7, 0], [9, 0], [9, 3]], "c": "r", "dash": true}]}],
+    ["So use the table to check each sentence. Circle True or False.", {"k": "tab", "first": true, "head": ["", "What the picture shows"], "rows": [["1", "5 × 4 = 20 squares"], ["2", "same slant side, but 24 and 18 squares"], ["3", "same base, same height"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: which flag has the greater area, and how much greater.",
+  "steps": [
+   "Parallelogram: 8 × 5 = 40 cm².",
+   "Square: 6 × 6 = 36 cm².",
+   "40 is greater than 36. Take away to find the difference.",
+   "So 40 − 36 = 4. The parallelogram flag is 4 cm² greater."
+  ],
+  "why": "A parallelogram has the same area as a rectangle with the same base and height.",
+  "say": [
+   "Base times height is 40.",
+   "6 times 6 is 36.",
+   "I find the difference."
+  ],
+  "answer": "The parallelogram flag has the greater area. It is 4 cm² greater.",
+  "pic": {
+   "fp": "1f1mpcd",
+   "make": [
+    ["Cut the parallelogram flag from squared paper. Base 8, height 5.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 6], "polys": [{"p": [[0, 0], [8, 0], [11, 5], [3, 5]], "c": "o"}]}],
+    ["Cut the end triangle and move it. Now it is a rectangle: 5 rows of 8 squares, 40.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 6], "polys": [{"p": [[3, 0], [8, 0], [11, 5], [3, 5]], "c": "o"}, {"p": [[8, 0], [11, 0], [11, 5]], "c": "y"}, {"p": [[0, 0], [3, 0], [3, 5]], "c": "r", "dash": true}]}],
+    ["Make the square flag with tiles: 6 rows of 6, 36 tiles.", {"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "6", "side": "6"}],
+    ["Put the 36 tiles on the 40 squares. Count the squares that are still empty.", {"k": "arr", "r": 5, "c": 8, "as": "sq", "on": 36}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 8 cm, 5 cm and 6 cm by 6 cm.", {"k": "story", "nums": ["8 cm", "5 cm", "6 cm by 6 cm"], "q": "Which flag has the greater area? How much greater?"}],
+    ["Draw the parallelogram flag. Base times height: 8 × 5 = 40 cm².", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [11, 5], [3, 5]], "c": "o", "sides": ["8 cm", "", "", ""], "cut": [[3, 0, 3, 5, "5 cm"]]}]}],
+    ["Draw the square flag. 6 × 6 = 36 cm².", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "g", "sides": ["6 cm", "6 cm", "", ""]}]}],
+    ["Draw a bar for each area. Start them at the same place.", {"k": "bar", "rows": [{"lab": "parallelogram", "parts": [[40, "40 cm²", "o"]]}, {"lab": "square", "parts": [[36, "36 cm²", "g"]]}]}],
+    ["So write which flag is greater, and how much is in the gap.", {"k": "bar", "rows": [{"lab": "parallelogram", "parts": [[40, "40 cm²", "o"]]}, {"lab": "square", "parts": [[36, "36 cm²", "g"], [4, "?", "y", "d"]]}]}]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "pre-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The length is 6 cm. One row has 6 squares.",
+   "The width is 4 cm. There are 4 rows.",
+   "So 6 × 4 = 24. The area is 24 cm²."
+  ],
+  "why": "Area is the number of 1 cm squares inside. Rows of equal size mean we can multiply.",
+  "say": [
+   "4 rows of 6.",
+   "6 times 4 is 24.",
+   "The area is 24 square centimeters."
+  ],
+  "answer": "The area is 24 cm².",
+  "pic": {
+   "fp": "19eptrh",
+   "see": [
+    ["The rectangle is 6 cm long. One row holds 6 squares of 1 cm.", {"k": "own", "marks": [["line", 20, 132.5, 260, 132.5, "b"], ["line", 60, 170, 60, 132.5, "b"], ["line", 100, 170, 100, 132.5, "b"], ["line", 140, 170, 140, 132.5, "b"], ["line", 180, 170, 180, 132.5, "b"], ["line", 220, 170, 220, 132.5, "b"], ["ring", 98, 182, 84, 32]]}],
+    ["It is 4 cm wide. 4 rows fit inside.", {"k": "own", "marks": [["line", 20, 132.5, 260, 132.5, "b"], ["line", 60, 170, 60, 132.5, "b"], ["line", 100, 170, 100, 132.5, "b"], ["line", 140, 170, 140, 132.5, "b"], ["line", 180, 170, 180, 132.5, "b"], ["line", 220, 170, 220, 132.5, "b"], ["t", 40, 151.25, "1", "n", 24], ["t", 40, 113.75, "2", "n", 24], ["t", 40, 76.25, "3", "n", 24], ["t", 40, 38.75, "4", "n", 24], ["line", 20, 95.0, 260, 95.0, "b"], ["line", 20, 57.5, 260, 57.5, "b"], ["ring", 264, 80, 76, 34]]}],
+    ["So multiply the squares in a row by the rows. Write the area in cm².", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["6 × 4 = ? cm²"]}]]
+   ]
+  },
+  "fill": ["24"]
+ },
+ "ido-0": {
+  "goal": "We find: the area of the rectangle we made.",
+  "steps": [
+   "Move the yellow triangle. The shape is now a rectangle.",
+   "One row has 5 squares. There are 3 rows.",
+   "So 5 × 3 = 15. The area is 15 cm²."
+  ],
+  "why": "We only move a piece. The area stays the same.",
+  "say": [
+   "Move the triangle.",
+   "Now it is a rectangle.",
+   "5 times 3 is 15."
+  ],
+  "answer": "5 × 3 = 15 cm².",
+  "pic": {
+   "fp": "11c9t13",
+   "make": [
+    ["Cut a parallelogram from 1 cm grid paper: base 5 squares, height 3 squares.", {"k": "grid", "x": [0, 7], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [7, 3], [2, 3]], "c": "b"}], "arrows": [[0, 0, 5, 0], [2, 0, 5, 0, "5 cm"], [2, 0, 2, 3, "3 cm"]]}],
+    ["Cut along the height. Slide the yellow triangle to the other end.", {"k": "grid", "x": [0, 7], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [2, 0], [2, 3]], "c": "y", "dash": true}, {"p": [[2, 0], [5, 0], [7, 3], [2, 3]], "c": "b"}, {"p": [[5, 0], [7, 0], [7, 3]], "c": "y"}], "arrows": [[1.3, 1, 6.3, 1]]}],
+    ["Put 5 paper squares in the bottom row. How many rows fit?", {"k": "grid", "x": [0, 7], "y": [0, 3], "noax": true, "polys": [{"p": [[2, 0], [7, 0], [7, 3], [2, 3]], "c": "b"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}], "arrows": [[2, 0, 2, 3, "? rows"]]}]
+   ],
+   "see": [
+    ["Look at the base and the height. Count the squares along each red line.", {"k": "own", "marks": [["line", 114, 200, 314, 200, "r"], ["line", 194, 200, 194, 80, "r"]]}],
+    ["Move the yellow triangle to the dashed place. No square is lost.", {"k": "own", "marks": [["arrow", 168, 170, 364, 170]]}],
+    ["Now the shape is a rectangle. One row has 5 squares. There are 3 rows.", {"k": "own", "marks": [["path", "M194,200 L394,200 L394,80 L194,80 Z", "r"], ["t", 294, 220, "5", "r"], ["t", 416, 140, "3", "r"]]}],
+    ["So multiply the squares in a row by the rows. Write the area.", [{"k": "own", "marks": [["path", "M194,200 L394,200 L394,80 L194,80 Z", "r"]]}, {"k": "eq", "rows": ["5 × 3 = ? cm²"]}]]
+   ]
+  },
+  "fill": ["15"]
+ },
+ "ido-1": {
+  "goal": "We find: the area of the parallelogram.",
+  "steps": [
+   "The base is 6 cm.",
+   "The height is 5 cm. It makes a square corner with the base.",
+   "The 7 cm side leans. Do not use it.",
+   "So 6 × 5 = 30. The area is 30 cm²."
+  ],
+  "why": "The parallelogram makes a rectangle 6 cm by 5 cm. The slant side is not a side of that rectangle.",
+  "say": [
+   "The base is 6.",
+   "The height is 5.",
+   "6 times 5 is 30."
+  ],
+  "answer": "6 × 5 = 30 cm².",
+  "pic": {
+   "fp": "16i2ibb",
+   "make": [
+    ["Cut a parallelogram from 1 cm grid paper: base 6 cm, height 5 cm.", {"k": "grid", "x": [0, 11], "y": [0, 5], "noax": true, "polys": [{"p": [[0.10102051443364424, 0], [6.101020514433644, 0], [11.0, 5], [5.0, 5]], "c": "b"}], "arrows": [[0.10102051443364424, 0, 6.101020514433644, 0, "6 cm"], [5, 0, 5, 5, "5 cm"]]}],
+    ["Cut along the height. Slide the yellow triangle to the other end.", {"k": "grid", "x": [0, 11], "y": [0, 5], "noax": true, "polys": [{"p": [[0.10102051443364424, 0], [5, 0], [5, 5]], "c": "y", "dash": true}, {"p": [[5, 0], [6.101020514433644, 0], [11, 5], [5, 5]], "c": "b"}, {"p": [[6.101020514433644, 0], [11, 0], [11, 5]], "c": "y"}], "arrows": [[3.2853571800517756, 1.6500000000000001, 9.285357180051776, 1.6500000000000001]]}],
+    ["Now it is a rectangle. Put 1 row of 6 squares on it. How many rows fit?", {"k": "grid", "x": [0, 11], "y": [0, 5], "noax": true, "polys": [{"p": [[5, 0], [11, 0], [11, 5], [5, 5]], "c": "b"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}, {"p": [[8, 0], [9, 0], [9, 1], [8, 1]], "c": "g"}, {"p": [[9, 0], [10, 0], [10, 1], [9, 1]], "c": "g"}, {"p": [[10, 0], [11, 0], [11, 1], [10, 1]], "c": "g"}], "arrows": [[5, 0, 5, 5, "? rows"]]}]
+   ],
+   "see": [
+    ["Find the base. The bottom side is 6 cm.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["ring", 260, 184, 90, 36]]}],
+    ["Find the height. It makes a square corner with the base. It is 5 cm.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"], ["ring", 295, 82, 80, 38]]}],
+    ["The 7 cm side leans. It is not the height. Cross it out.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"], ["x", 112, 86, 58, 30]]}],
+    ["Cut on the dashed line. Move the orange piece to the other end. The red rectangle is 6 cm by 5 cm.", {"k": "own", "crop": [0, 0, 640, 224], "marks": [["path", "M140,176 L290,176 L290,26 L220,26 Z", "o"], ["path", "M470,176 L620,176 L620,26 L550,26 Z", "o"], ["path", "M290,176 L620,176 L620,26 L290,26 Z", "r"], ["arrow", 240, 150, 570, 150, "o"]]}],
+    ["So multiply the base by the height. Write the area in cm².", [{"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["6 × 5 = ? cm²"]}]]
+   ]
+  },
+  "fill": ["30"]
+ },
+ "wedo-1": {
+  "goal": "We find: the area of the parallelogram.",
+  "steps": [
+   "The base is 8 cm.",
+   "The height is 4 cm. It makes a square corner with the base.",
+   "The 5 cm side leans. Do not use it.",
+   "So 8 × 4 = 32. The area is 32 cm²."
+  ],
+  "why": "The parallelogram makes a rectangle 8 cm by 4 cm. The slant side is not a side of that rectangle.",
+  "say": [
+   "The base is 8.",
+   "The height is 4.",
+   "8 times 4 is 32."
+  ],
+  "answer": "8 × 4 = 32 cm².",
+  "pic": {
+   "fp": "jp825l",
+   "make": [
+    ["Cut a parallelogram from 1 cm grid paper: base 8 cm, height 4 cm.", {"k": "grid", "x": [0, 11], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [11, 4], [3, 4]], "c": "b"}], "arrows": [[0, 0, 8, 0, "8 cm"], [3, 0, 3, 4, "4 cm"]]}],
+    ["Cut along the height. Slide the yellow triangle to the other end.", {"k": "grid", "x": [0, 11], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [3, 0], [3, 4]], "c": "y", "dash": true}, {"p": [[3, 0], [8, 0], [11, 4], [3, 4]], "c": "b"}, {"p": [[8, 0], [11, 0], [11, 4]], "c": "y"}], "arrows": [[1.9500000000000002, 1.32, 9.95, 1.32]]}],
+    ["Now it is a rectangle. Put 1 row of 8 squares on it. How many rows fit?", {"k": "grid", "x": [0, 11], "y": [0, 4], "noax": true, "polys": [{"p": [[3, 0], [11, 0], [11, 4], [3, 4]], "c": "b"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}, {"p": [[8, 0], [9, 0], [9, 1], [8, 1]], "c": "g"}, {"p": [[9, 0], [10, 0], [10, 1], [9, 1]], "c": "g"}, {"p": [[10, 0], [11, 0], [11, 1], [10, 1]], "c": "g"}], "arrows": [[3, 0, 3, 4, "? rows"]]}]
+   ],
+   "see": [
+    ["Find the base. The bottom side is 8 cm.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["ring", 260, 184, 90, 36]]}],
+    ["Find the height. It makes a square corner with the base. It is 4 cm.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"], ["ring", 295, 82, 80, 38]]}],
+    ["The 5 cm side leans. It is not the height. Cross it out.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"], ["x", 112, 86, 58, 30]]}],
+    ["Cut on the dashed line. Move the orange piece to the other end. The red rectangle is 8 cm by 4 cm.", {"k": "own", "crop": [0, 0, 640, 224], "marks": [["path", "M140,176 L290,176 L290,26 L220,26 Z", "o"], ["path", "M470,176 L620,176 L620,26 L550,26 Z", "o"], ["path", "M290,176 L620,176 L620,26 L290,26 Z", "r"], ["arrow", 240, 150, 570, 150, "o"]]}],
+    ["So multiply the base by the height. Write the area in cm².", [{"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["8 × 4 = ? cm²"]}]]
+   ]
+  },
+  "fill": ["32"]
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the parallelogram.",
+  "steps": [
+   "The base is 7 cm.",
+   "The height is 4 cm. It makes a square corner with the base.",
+   "So 7 × 4 = 28. The area is 28 cm²."
+  ],
+  "why": "The parallelogram makes a rectangle 7 cm by 4 cm. The area stays the same.",
+  "say": [
+   "The base is 7.",
+   "The height is 4.",
+   "7 times 4 is 28."
+  ],
+  "answer": "7 × 4 = 28 cm².",
+  "pic": {
+   "fp": "jp825l",
+   "make": [
+    ["Cut a parallelogram from 1 cm grid paper: base 7 cm, height 4 cm.", {"k": "grid", "x": [0, 9], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [7, 0], [9, 4], [2, 4]], "c": "b"}], "arrows": [[0, 0, 7, 0, "7 cm"], [2, 0, 2, 4, "4 cm"]]}],
+    ["Cut along the height. Slide the yellow triangle to the other end.", {"k": "grid", "x": [0, 9], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [2, 0], [2, 4]], "c": "y", "dash": true}, {"p": [[2, 0], [7, 0], [9, 4], [2, 4]], "c": "b"}, {"p": [[7, 0], [9, 0], [9, 4]], "c": "y"}], "arrows": [[1.3, 1.32, 8.3, 1.32]]}],
+    ["Now it is a rectangle. Put 1 row of 7 squares on it. How many rows fit?", {"k": "grid", "x": [0, 9], "y": [0, 4], "noax": true, "polys": [{"p": [[2, 0], [9, 0], [9, 4], [2, 4]], "c": "b"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}, {"p": [[8, 0], [9, 0], [9, 1], [8, 1]], "c": "g"}], "arrows": [[2, 0, 2, 4, "? rows"]]}]
+   ],
+   "see": [
+    ["Find the base. The bottom side is 7 cm.", {"k": "own", "marks": [["line", 30, 176, 360, 176, "r"], ["ring", 150, 184, 90, 36]]}],
+    ["Find the height. It makes a square corner with the base. It is 4 cm.", {"k": "own", "marks": [["line", 30, 176, 360, 176, "r"], ["line", 180, 176, 180, 26, "r"], ["ring", 185, 82, 80, 38]]}],
+    ["Cut on the dashed line. Move the orange piece to the other end. The red rectangle is 7 cm by 4 cm.", {"k": "own", "crop": [0, 0, 530, 224], "marks": [["path", "M30,176 L180,176 L180,26 L110,26 Z", "o"], ["path", "M360,176 L510,176 L510,26 L440,26 Z", "o"], ["path", "M180,176 L510,176 L510,26 L180,26 Z", "r"], ["arrow", 130, 150, 460, 150, "o"]]}],
+    ["So multiply the base by the height. Write the area in cm².", [{"k": "own", "marks": [["line", 30, 176, 360, 176, "r"], ["line", 180, 176, 180, 26, "r"]]}, {"k": "eq", "rows": ["7 × 4 = ? cm²"]}]]
+   ]
+  },
+  "fill": ["28"]
+ },
+ "youdo-3": {
+  "goal": "We find: the area of the parallelogram.",
+  "steps": [
+   "The base is 12 m.",
+   "The height is 5 m. It makes a square corner with the base.",
+   "The 7 m side leans. Do not use it.",
+   "So 12 × 5 = 60. The area is 60 m²."
+  ],
+  "why": "The parallelogram makes a rectangle 12 m by 5 m. The slant side is not a side of that rectangle.",
+  "say": [
+   "The base is 12.",
+   "The height is 5.",
+   "12 times 5 is 60."
+  ],
+  "answer": "12 × 5 = 60 m².",
+  "pic": {
+   "fp": "bcxl3h",
+   "make": [
+    ["Cut this from grid paper. 1 square shows 1 square meter. Base 12, height 5.", {"k": "grid", "x": [0, 17], "y": [0, 5], "noax": true, "polys": [{"p": [[0.10102051443364424, 0], [12.101020514433644, 0], [17.0, 5], [5.0, 5]], "c": "b"}], "arrows": [[0.10102051443364424, 0, 12.101020514433644, 0], [5, 0, 12.101020514433644, 0, "12 m"], [5, 0, 5, 5, "5 m"]]}],
+    ["Cut along the height. Slide the yellow triangle to the other end.", {"k": "grid", "x": [0, 17], "y": [0, 5], "noax": true, "polys": [{"p": [[0.10102051443364424, 0], [5, 0], [5, 5]], "c": "y", "dash": true}, {"p": [[5, 0], [12.101020514433644, 0], [17, 5], [5, 5]], "c": "b"}, {"p": [[12.101020514433644, 0], [17, 0], [17, 5]], "c": "y"}], "arrows": [[3.2853571800517756, 1.6500000000000001, 15.285357180051776, 1.6500000000000001]]}],
+    ["Now it is a rectangle. Put 1 row of 12 squares on it. How many rows fit?", {"k": "grid", "x": [0, 17], "y": [0, 5], "noax": true, "polys": [{"p": [[5, 0], [17, 0], [17, 5], [5, 5]], "c": "b"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}, {"p": [[8, 0], [9, 0], [9, 1], [8, 1]], "c": "g"}, {"p": [[9, 0], [10, 0], [10, 1], [9, 1]], "c": "g"}, {"p": [[10, 0], [11, 0], [11, 1], [10, 1]], "c": "g"}, {"p": [[11, 0], [12, 0], [12, 1], [11, 1]], "c": "g"}, {"p": [[12, 0], [13, 0], [13, 1], [12, 1]], "c": "g"}, {"p": [[13, 0], [14, 0], [14, 1], [13, 1]], "c": "g"}, {"p": [[14, 0], [15, 0], [15, 1], [14, 1]], "c": "g"}, {"p": [[15, 0], [16, 0], [16, 1], [15, 1]], "c": "g"}, {"p": [[16, 0], [17, 0], [17, 1], [16, 1]], "c": "g"}], "arrows": [[5, 0, 5, 5, "? rows"]]}]
+   ],
+   "see": [
+    ["Find the base. The bottom side is 12 m.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["ring", 260, 184, 90, 36]]}],
+    ["Find the height. It makes a square corner with the base. It is 5 m.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"], ["ring", 295, 82, 80, 38]]}],
+    ["The 7 m side leans. It is not the height. Cross it out.", {"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"], ["x", 130, 86, 42, 30]]}],
+    ["Cut on the dashed line. Move the orange piece to the other end. The red rectangle is 12 m by 5 m.", {"k": "own", "crop": [0, 0, 640, 224], "marks": [["path", "M140,176 L290,176 L290,26 L220,26 Z", "o"], ["path", "M470,176 L620,176 L620,26 L550,26 Z", "o"], ["path", "M290,176 L620,176 L620,26 L290,26 Z", "r"], ["arrow", 240, 150, 570, 150, "o"]]}],
+    ["So multiply the base by the height. Write the area in m².", [{"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["12 × 5 = ? m²"]}]]
+   ]
+  },
+  "fill": ["60"]
+ },
+ "ido-2": {
+  "goal": "We find: the perpendicular height.",
+  "steps": [
+   "Area = base × height.",
+   "The base is 3 cm and the area is 12 cm². Write 3 × ? = 12.",
+   "Count in 3s to 12: 3, 6, 9, 12.",
+   "So 3 × 4 = 12. The height is 4 cm."
+  ],
+  "why": "Each 1 cm of height gives one row of 3 squares.",
+  "say": [
+   "3 times what is 12?",
+   "3 times 4 is 12.",
+   "The height is 4 centimeters."
+  ],
+  "answer": "The perpendicular height is 4 cm, because 3 × 4 = 12.",
+  "pic": {
+   "fp": "c59s99",
+   "make": [
+    ["Take 12 square tiles. Put 3 tiles in the first row. This is the base.", [{"k": "arr", "r": 1, "c": 3, "as": "cube", "top": "3 cm"}, {"k": "arr", "r": 1, "c": 9, "as": "cube", "top": "9 tiles left"}]],
+    ["Put 3 more tiles in the next row. The tiles make a rectangle.", [{"k": "arr", "r": 2, "c": 3, "as": "cube", "top": "3 cm"}, {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "6 tiles left"}]],
+    ["Make rows of 3 with the tiles that are left. How many rows are there?", [{"k": "arr", "r": 2, "c": 3, "as": "cube", "top": "3 cm", "side": "?"}, {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "6 tiles left"}]]
+   ],
+   "see": [
+    ["Find the base: 3 cm. The dashed line is the height. We do not know it.", {"k": "own", "marks": [["line", 30, 176, 230, 176, "r"], ["ring", 86, 184, 88, 36]]}],
+    ["Cut on the dashed line. Move the orange piece. The red rectangle has the same area, 12 cm².", {"k": "own", "crop": [0, 0, 400, 224], "marks": [["path", "M30,176 L180,176 L180,26 L110,26 Z", "o"], ["path", "M230,176 L380,176 L380,26 L310,26 Z", "o"], ["path", "M180,176 L380,176 L380,26 L180,26 Z", "r"], ["arrow", 130, 150, 330, 150, "o"], ["t", 250, 70, "12 cm²", "r", 26]]}],
+    ["Each 1 cm of height is a row of 3 squares. Count in 3s until you reach 12.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 3, 6, 12], "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12]}]],
+    ["So count the jumps of 3. Write the height.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × ? = 12"]}]]
+   ]
+  },
+  "fill": ["4 cm", "4"]
+ },
+ "wedo-0": {
+  "goal": "We find: the area of the parallelogram.",
+  "steps": [
+   "Count along the base: 4 cm.",
+   "Count up the dashed line. The height is 3 cm.",
+   "So 4 × 3 = 12. The area is 12 cm²."
+  ],
+  "why": "The parallelogram makes a rectangle with 3 rows of 4 squares.",
+  "say": [
+   "The base is 4.",
+   "The height is 3.",
+   "4 times 3 is 12."
+  ],
+  "answer": "4 × 3 = 12 cm².",
+  "pic": {
+   "fp": "jp825l",
+   "make": [
+    ["Cut a parallelogram from 1 cm grid paper: base 4 squares, height 3 squares.", {"k": "grid", "x": [0, 5], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [5, 3], [1, 3]], "c": "b"}], "arrows": [[0, 0, 4, 0, "4 cm"], [1, 0, 1, 3, "3 cm"]]}],
+    ["Cut along the height. Slide the yellow triangle to the other end.", {"k": "grid", "x": [0, 5], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [1, 0], [1, 3]], "c": "y", "dash": true}, {"p": [[1, 0], [4, 0], [5, 3], [1, 3]], "c": "b"}, {"p": [[4, 0], [5, 0], [5, 3]], "c": "y"}], "arrows": [[0.65, 0.99, 4.65, 0.99]]}],
+    ["Now it is a rectangle. Put 1 row of 4 squares on it. How many rows fit?", {"k": "grid", "x": [0, 5], "y": [0, 3], "noax": true, "polys": [{"p": [[1, 0], [5, 0], [5, 3], [1, 3]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}], "arrows": [[1, 0, 1, 3, "? rows"]]}]
+   ],
+   "see": [
+    ["Count the squares along the base. The base is 4 cm.", {"k": "own", "marks": [["line", 114, 200, 274, 200, "r"], ["t", 194, 220, "4 cm", "r"]]}],
+    ["Count the squares up the dashed line. The height is 3 cm.", {"k": "own", "marks": [["line", 114, 200, 274, 200, "r"], ["t", 194, 220, "4 cm", "r"], ["line", 154, 200, 154, 80, "r"], ["t", 196, 140, "3 cm", "r"]]}],
+    ["Move the end triangle to the other side. Now see the rectangle: 4 by 3.", {"k": "own", "marks": [["path", "M154,200 L314,200 L314,80 L154,80 Z", "r"], ["arrow", 142, 180, 300, 180]]}],
+    ["So multiply the base by the height. Write the area.", [{"k": "own", "marks": [["line", 114, 200, 274, 200, "r"], ["line", 154, 200, 154, 80, "r"]]}, {"k": "eq", "rows": ["4 × 3 = ? cm²"]}]]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the parallelogram.",
+  "steps": [
+   "Count along the base: 6 cm.",
+   "Count up the dashed line. The height is 2 cm.",
+   "So 6 × 2 = 12. The area is 12 cm²."
+  ],
+  "why": "The parallelogram makes a rectangle with 2 rows of 6 squares.",
+  "say": [
+   "The base is 6.",
+   "The height is 2.",
+   "6 times 2 is 12."
+  ],
+  "answer": "6 × 2 = 12 cm².",
+  "pic": {
+   "fp": "jp825l",
+   "make": [
+    ["Cut a parallelogram from 1 cm grid paper: base 6 squares, height 2 squares.", {"k": "grid", "x": [0, 8], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [8, 2], [2, 2]], "c": "b"}], "arrows": [[0, 0, 6, 0], [2, 0, 6, 0, "6 cm"], [2, 0, 2, 2, "2 cm"]]}],
+    ["Cut along the height. Slide the yellow triangle to the other end.", {"k": "grid", "x": [0, 8], "y": [0, 2], "noax": true, "polys": [{"p": [[0, 0], [2, 0], [2, 2]], "c": "y", "dash": true}, {"p": [[2, 0], [6, 0], [8, 2], [2, 2]], "c": "b"}, {"p": [[6, 0], [8, 0], [8, 2]], "c": "y"}], "arrows": [[1.3, 0.66, 7.3, 0.66]]}],
+    ["Now it is a rectangle. Put 1 row of 6 squares on it. How many rows fit?", {"k": "grid", "x": [0, 8], "y": [0, 2], "noax": true, "polys": [{"p": [[2, 0], [8, 0], [8, 2], [2, 2]], "c": "b"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[4, 0], [5, 0], [5, 1], [4, 1]], "c": "g"}, {"p": [[5, 0], [6, 0], [6, 1], [5, 1]], "c": "g"}, {"p": [[6, 0], [7, 0], [7, 1], [6, 1]], "c": "g"}, {"p": [[7, 0], [8, 0], [8, 1], [7, 1]], "c": "g"}], "arrows": [[0.3999999999999999, 0, 0.3999999999999999, 2, "? rows"]]}]
+   ],
+   "see": [
+    ["Count the squares along the base. The base is 6 cm.", {"k": "own", "marks": [["line", 110, 148, 326, 148, "r"], ["t", 236, 166, "6 cm", "r"]]}],
+    ["Count the squares up the dashed line. The height is 2 cm.", {"k": "own", "marks": [["line", 110, 148, 326, 148, "r"], ["t", 236, 166, "6 cm", "r"], ["line", 182, 148, 182, 76, "r"], ["t", 218, 112, "2 cm", "r"]]}],
+    ["Move the end triangle to the other side. Now see the rectangle: 6 by 2.", {"k": "own", "marks": [["path", "M182,148 L398,148 L398,76 L182,76 Z", "r"], ["arrow", 160, 134, 376, 134]]}],
+    ["So multiply the base by the height. Write the area.", [{"k": "own", "marks": [["line", 110, 148, 326, 148, "r"], ["line", 182, 148, 182, 76, "r"]]}, {"k": "eq", "rows": ["6 × 2 = ? cm²"]}]]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "youdo-4": {
+  "goal": "We find: the base.",
+  "steps": [
+   "Area = base × height.",
+   "The height is 6 cm and the area is 48 cm². Write ? × 6 = 48.",
+   "Count in 6s to 48: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "So 8 × 6 = 48. The base is 8 cm."
+  ],
+  "why": "Each 1 cm of base gives one column of 6 squares.",
+  "say": [
+   "What times 6 is 48?",
+   "8 times 6 is 48.",
+   "The base is 8 centimeters."
+  ],
+  "answer": "The base is 8 cm, because 8 × 6 = 48.",
+  "pic": {
+   "fp": "17n72ua",
+   "make": [
+    ["Take 48 square tiles. Put 6 tiles in a column. This is the height.", [{"k": "arr", "r": 6, "c": 1, "as": "cube", "side": "6 cm"}, {"k": "arr", "r": 3, "c": 14, "as": "cube", "top": "42 tiles left"}]],
+    ["Put 6 more tiles in the next column. The tiles make a rectangle.", [{"k": "arr", "r": 6, "c": 2, "as": "cube", "side": "6 cm"}, {"k": "arr", "r": 3, "c": 12, "as": "cube", "top": "36 tiles left"}]],
+    ["Make columns of 6 until all 48 tiles are used. How many columns?", [{"k": "arr", "r": 6, "c": 3, "as": "cube", "side": "6 cm", "top": "? columns"}, {"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "30 tiles left"}]]
+   ],
+   "see": [
+    ["Find the height: 6 cm. The bottom side is the base. We do not know it.", {"k": "own", "marks": [["line", 30, 176, 290, 176, "r"], ["line", 180, 176, 180, 26, "r"], ["ring", 185, 82, 80, 38]]}],
+    ["Cut on the dashed line. Move the orange piece. The red rectangle has the same area, 48 cm².", {"k": "own", "crop": [0, 0, 460, 224], "marks": [["path", "M30,176 L180,176 L180,26 L110,26 Z", "o"], ["path", "M290,176 L440,176 L440,26 L370,26 Z", "o"], ["path", "M180,176 L440,176 L440,26 L180,26 Z", "r"], ["arrow", 130, 150, 390, 150, "o"], ["t", 290, 60, "48 cm²", "r", 26]]}],
+    ["Each 1 cm of base is a column of 6 squares. Count in 6s until you reach 48.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 48, "step": 2, "lab": [0, 6, 12, 18, 48], "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"]], "ring": [48]}]],
+    ["So count the jumps of 6. Write the base.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["? × 6 = 48"]}]]
+   ]
+  },
+  "fill": ["8 cm", "8"]
+ },
+ "youdo-6": {
+  "goal": "We find: 2 different parallelograms with an area of 12 cm².",
+  "steps": [
+   "Base × height = 12. Find two pairs of numbers.",
+   "Pair 1: 4 × 3 = 12.",
+   "Pair 2: 6 × 2 = 12.",
+   "For each one, draw the base. Go up the height. Draw the top the same length. Join the ends.",
+   "So draw one with base 4 cm and height 3 cm, and one with base 6 cm and height 2 cm."
+  ],
+  "why": "Different shapes can have the same area. Only base × height must be 12.",
+  "say": [
+   "4 times 3 is 12.",
+   "6 times 2 is 12.",
+   "Both areas are 12."
+  ],
+  "answer": "For example: base 4 cm and height 3 cm, and base 6 cm and height 2 cm.",
+  "pic": {
+   "fp": "180mhgx",
+   "make": [
+    ["Take 12 square tiles. Start a rectangle: 2 tiles in the first column.", [{"k": "arr", "r": 2, "c": 1, "as": "cube"}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "top": "10 tiles left"}]],
+    ["Make more columns of 2 until all the tiles are used. Then try another height.", [{"k": "arr", "r": 2, "c": 2, "as": "cube", "top": "? columns"}, {"k": "arr", "r": 1, "c": 8, "as": "cube", "top": "8 tiles left"}]],
+    ["Practice with a smaller rectangle. Cut one from grid paper, 5 by 2.", {"k": "grid", "x": [0, 7], "y": [0, 2], "noax": true, "polys": [{"p": [[2, 0], [7, 0], [7, 2], [2, 2]], "c": "b"}], "arrows": [[2, 0, 7, 0, "5 cm"], [2, 0, 2, 2, "2 cm"]]}],
+    ["Cut a triangle from one end. Slide it to the other end. It is a parallelogram.", {"k": "grid", "x": [0, 7], "y": [0, 2], "noax": true, "polys": [{"p": [[5, 0], [7, 0], [7, 2]], "c": "y", "dash": true}, {"p": [[2, 0], [5, 0], [7, 2], [2, 2]], "c": "b"}, {"p": [[0, 0], [2, 0], [2, 2]], "c": "y"}], "arrows": [[6.3, 0.6, 1.4, 0.6]]}]
+   ],
+   "see": [
+    ["You will draw on this grid. Area is base × height. Find pairs of numbers that make 12.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["1 × 12 = 12", "2 × ? = 12", "3 × ? = 12"]}]],
+    ["Learn to draw with base 5 and height 2. First draw the base, 5 squares long.", {"k": "own", "marks": [["line", 108, 210, 278, 210, "r"], ["t", 193.0, 227.0, "5 cm", "r"]]}],
+    ["Go up 2 squares and 1 square to the side. Draw the top, 5 squares long too.", {"k": "own", "marks": [["line", 108, 210, 278, 210, "r"], ["t", 193.0, 227.0, "5 cm", "r"], ["line", 142, 142, 312, 142, "r"], ["arrow", 108, 210, 108, 142, "o"], ["arrow", 108, 142, 142, 142, "o"]]}],
+    ["Join the ends. Check the area, base × height: 5 × 2 = ?", [{"k": "own", "marks": [["path", "M108,210 L278,210 L312,142 L142,142 Z", "r"], ["t", 193.0, 227.0, "5 cm", "r"], ["line", 142, 210, 142, 142, "o"], ["t", 172.6, 176, "2 cm", "o"]]}, {"k": "eq", "rows": ["5 × 2 = ?"]}]],
+    ["5 × 2 = 10. The area is 10 square cm. This is not 12.", [{"k": "own", "marks": [["path", "M108,210 L278,210 L312,142 L142,142 Z", "r"], ["t", 193.0, 227.0, "5 cm", "r"], ["line", 142, 210, 142, 142, "o"], ["t", 172.6, 176, "2 cm", "o"]]}, {"k": "eq", "rows": ["5 × 2 = 10"]}]],
+    ["So draw 2 parallelograms with your own pairs of numbers. Each pair makes 12.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["base × height = 12"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["? × ? = 12", "? × ? = 12"]}],
+    [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["4 × 3 = 12", "? × ? = 12"]}],
+    [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"]}],
+    {"k": "own", "marks": [["line", 74, 210, 210, 210, "r"], ["line", 108, 108, 244, 108, "r"], ["t", 142.0, 227, "4 cm", "r", 24], ["line", 108, 210, 108, 108, "o"], ["t", 146, 159, "3 cm", "o", 24], ["line", 244, 210, 448, 210, "b"], ["line", 278, 142, 482, 142, "b"], ["t", 346.0, 227, "6 cm", "b", 24], ["line", 278, 210, 278, 142, "o"], ["t", 316, 176, "2 cm", "o", 24]]},
+    [{"k": "own", "marks": [["path", "M74,210 L210,210 L244,108 L108,108 Z", "r"], ["t", 142.0, 227, "4 cm", "r", 24], ["line", 108, 210, 108, 108, "o"], ["t", 146, 159, "3 cm", "o", 24], ["path", "M244,210 L448,210 L482,142 L278,142 Z", "b"], ["t", 346.0, 227, "6 cm", "b", 24], ["line", 278, 210, 278, 142, "o"], ["t", 316, 176, "2 cm", "o", 24]]}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"]}]
+   ]
+  },
+  "note": "Many answers. Any 2 different parallelograms with base × height = 12 are right, also with the same base and height but a different slant."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the parallelogram.",
+  "steps": [
+   "Find the base. It is 6 cm.",
+   "Find the perpendicular height. It is 5 cm. Do not use 7 cm: that side is slanted.",
+   "Area = base × perpendicular height: 6 × 5.",
+   "So the area is 6 × 5 = 30 cm²."
+  ],
+  "why": "The height goes straight up from the base. The slanted side is not the height.",
+  "say": [
+   "The base is 6 cm.",
+   "The height is 5 cm.",
+   "6 × 5 = 30 cm²."
+  ],
+  "answer": "6 × 5 = 30 cm²",
+  "keep": [{"k": "own", "marks": [["line", 140, 176, 470, 176, "o"], ["ring", 270, 184, 72, 40]]}, {"k": "own", "marks": [["line", 140, 176, 470, 176, "o"], ["line", 290, 176, 290, 26, "r"], ["ring", 298, 81, 68, 40], ["x", 108, 82, 64, 34]]}, [{"k": "own", "h": 230, "marks": [["line", 140, 176, 470, 176, "o"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["6 × 5 = ?"]}], [{"k": "own", "h": 230, "marks": [["line", 140, 176, 470, 176, "o"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["6 × 5 = 30 cm²"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the perpendicular height of the parallelogram.",
+  "steps": [
+   "The area is 12 cm². The base is 3 cm. The dashed line is the height.",
+   "Base × height = area. Write 3 × ? = 12.",
+   "Go back with ÷: find 12 ÷ 3.",
+   "So the height is 4 cm, because 3 × 4 = 12."
+  ],
+  "why": "Area = base × height, so height = area ÷ base.",
+  "say": [
+   "The base is 3 cm.",
+   "3 times what is 12?",
+   "The height is 4 cm."
+  ],
+  "answer": "height = 4 cm",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [4.5, 4], [1.5, 4]], "sides": ["3 cm", "", "", ""], "in": "12 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 4]], "t": "height = ?"}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [4.5, 4], [1.5, 4]], "sides": ["3 cm", "", "", ""], "in": "12 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 4]], "t": "height = ?"}], "h": 210}, {"k": "eq", "rows": ["3 × ? = 12"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [4.5, 4], [1.5, 4]], "sides": ["3 cm", "", "", ""], "in": "12 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 4]], "t": "height = ?"}], "h": 210}, {"k": "eq", "rows": ["12 ÷ 3 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [4.5, 4], [1.5, 4]], "sides": ["3 cm", "", "", ""], "in": "12 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 4]], "t": "height = 4 cm"}], "h": 210}, {"k": "eq", "rows": ["3 × 4 = 12"]}]]
+ }
+}

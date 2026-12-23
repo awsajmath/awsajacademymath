@@ -1,0 +1,528 @@
+{
+ "warm-3": {
+  "goal": "We find: 40, 50, 60, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 60. Jump +10.",
+   "60 + 10 = 70.",
+   "So the next number is 70."
+  ],
+  "why": "70 is 10 more than 60.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "40, 50, 60, 70."
+  ],
+  "answer": "The next number is 70."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers from 80 to 90. Then the number after 85.",
+  "steps": [
+   "The marks go up by 1.",
+   "Start at 83. Count on: 84.",
+   "Start at 85. Count on: 86, 87.",
+   "Check: 87, then 88.",
+   "So the missing numbers are 84, 86 and 87. After 85 is 86."
+  ],
+  "why": "Each mark is 1 more: 83, 84, 85, 86, 87, 88.",
+  "say": [
+   "The marks go up by 1.",
+   "83, 84, 85, 86, 87.",
+   "After 85 is 86."
+  ],
+  "answer": "The missing numbers are 84, 86 and 87. After 85 is 86."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers from 60 to 70. Then the number after 67.",
+  "steps": [
+   "The marks go up by 1.",
+   "63 and 65 are done.",
+   "Finger on 67. The next mark is 1 more.",
+   "Count on: 68. Check: 68, then 69.",
+   "So the missing numbers are 63, 65 and 68. After 67 is 68."
+  ],
+  "why": "67 and 1 more is 68. 68 comes before 69.",
+  "say": [
+   "The marks go up by 1.",
+   "63, 65, 68.",
+   "After 67 is 68."
+  ],
+  "answer": "The missing numbers are 63, 65 and 68. After 67 is 68."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
+  "steps": [
+   "Each mark is 10 more.",
+   "Count in 10s from 0: 10, 20.",
+   "Keep going: 30, 40, 50.",
+   "Keep going: 60, 70, 80, 90, 100.",
+   "So the missing numbers are 20, 40, 60 and 80."
+  ],
+  "why": "Each number is 10 more than the one before. 50 is the middle.",
+  "say": [
+   "It goes up in 10s.",
+   "50 is the middle.",
+   "20, 40, 60, 80."
+  ],
+  "answer": "The missing numbers are 20, 40, 60 and 80."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
+  "steps": [
+   "Each mark is 10 more.",
+   "Count in 10s from 0: 10, 20, 30.",
+   "Keep going: 40, 50, 60.",
+   "Keep going: 70, 80, 90, 100.",
+   "So the missing numbers are 30, 50, 70 and 90."
+  ],
+  "why": "Each number is 10 more than the one before.",
+  "say": [
+   "It goes up in 10s.",
+   "30, 50, 70, 90."
+  ],
+  "answer": "The missing numbers are 30, 50, 70 and 90."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 53: 54, 55, 56, 57, 58.",
+   "Keep going: 59, 60, 61, 62, 63.",
+   "So the missing numbers are 54, 55, 62 and 63."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 53.",
+   "54, 55, 62 and 63."
+  ],
+  "answer": "The missing numbers are 54, 55, 62 and 63."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers. And what the line goes up in.",
+  "steps": [
+   "Count in 10s from 0 to 50: 5 jumps.",
+   "Each jump is 10.",
+   "Count on in 10s from 0: 10, 20, 30, 40.",
+   "So the missing numbers are 10, 20, 30 and 40. It goes up in 10s."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each jump is 10.",
+   "Count on from 0.",
+   "10, 20, 30 and 40."
+  ],
+  "answer": "The missing numbers are 10, 20, 30 and 40. It goes up in 10s."
+ },
+ "wedo-1": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "First arrow: count on from 72: 73.",
+   "Second arrow: 6 marks after 73 is 79.",
+   "Third arrow: count on from 79: 80, 81.",
+   "So the arrows point to 73, 79 and 81."
+  ],
+  "why": "Each mark is 1 more, so count on to each arrow.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on to each arrow.",
+   "73, 79 and 81."
+  ],
+  "answer": "The arrows point to 73, 79 and 81."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 21 left of the midpoint?",
+  "steps": [
+   "The midpoint is 50.",
+   "21 is less than 50.",
+   "Less goes left.",
+   "So circle Yes."
+  ],
+  "why": "Numbers less than 50 sit left of the middle.",
+  "say": [
+   "Less goes left.",
+   "21 is less than 50.",
+   "Circle Yes."
+  ],
+  "answer": "Yes. 21 is less than 50, so it is left of the middle.",
+  "pic": {
+   "fp": "1wx2eql",
+   "make": [
+    ["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}],
+    ["Build 21 and 50. Is 21 less or more?", {"k": "gk", "p": [["row", ["b10", 0, 2, 1, {"lab": "21"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}],
+    ["21 is less than 50. Step to that side.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 20, "less"], [50, 80, "more"]]}]
+   ],
+   "see": [
+    ["Look at the line. 50 is the middle, the midpoint.", {"k": "own", "crop": [-4, -34, 608, 182], "marks": [["path", "M276,70 h48 v66 h-48 Z", "b"]]}],
+    ["Is 21 less or more than 50?", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 2, 1, {"lab": "21"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]],
+    ["21 is less than 50.", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 2, 1, {"lab": "21"}], ["b10", 0, 5, 0, {"lab": "50"}]], ["eq", "21 is less than 50", 34]]}]],
+    ["Less than 50 is on the left side.", {"k": "own", "crop": [-4, -34, 608, 182], "marks": [["fill", 34, 74, 266, 28, "o"], ["t", 167.0, -16, "less than 50", "k", 18], ["t", 433.0, -16, "more than 50", "k", 18]]}],
+    ["So is Asma right? Circle Yes or No.", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 150, "marks": [["t", 167.0, -16, "less than 50", "k", 18], ["t", 433.0, -16, "more than 50", "k", 18]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We decide: which arrow shows 94.",
+  "steps": [
+   "The middle is 50.",
+   "94 is more than 50. Look on the right.",
+   "94 is very close to 100.",
+   "So circle C."
+  ],
+  "why": "94 is only 6 less than 100.",
+  "say": [
+   "94 is more than 50.",
+   "94 is close to 100.",
+   "Arrow C shows 94."
+  ],
+  "answer": "Arrow C shows 94.",
+  "pic": {
+   "fp": "1464jhh",
+   "make": [
+    ["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}],
+    ["Build 94 and 50. Is 94 less or more?", {"k": "gk", "p": [["row", ["b10", 0, 9, 4, {"lab": "94"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}],
+    ["94 is more than 50. It has 9 tens.", {"k": "gk", "p": [["b10", 0, 9, 4, {"lab": "94"}]]}],
+    ["Step 9 tens from 0. Say 10, 20, 30 ...", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]]}]
+   ],
+   "see": [
+    ["Look at the line. Point to arrows A, B and C.", {"k": "own"}],
+    ["50 is the middle. Is 94 less or more than 50?", [{"k": "own", "h": 150, "marks": [["path", "M276,70 h48 v66 h-48 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 9, 4, {"lab": "94"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]],
+    ["94 is more than 50. Look on the right side.", {"k": "own", "marks": [["fill", 300, 74, 266, 28, "o"]]}],
+    ["Is 94 close to 50, or close to 100?", {"k": "own", "marks": [["path", "M280,108 h40 v29 h-40 Z", "b"], ["path", "M541,108 h50 v29 h-50 Z", "b"]]}],
+    ["So circle the arrow for 94: A, B or C.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 1: 2, 3, 4, 5.",
+   "Keep going: 6, 7, 8, 9.",
+   "So the missing numbers are 2, 5 and 9."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 1.",
+   "2, 5 and 9."
+  ],
+  "answer": "The missing numbers are 2, 5 and 9."
+ },
+ "exit-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 70. Count on 1 for each mark: 71, 72, 73, ...",
+   "Stop at the arrow: 5 jumps.",
+   "So the arrow is at 75."
+  ],
+  "why": "75 is 5 marks after 70.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 70. Count on.",
+   "The arrow is at 75."
+  ],
+  "answer": "The arrow is at 75.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "own"}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "pts": [[70, "start", "r"], [75, "?"]], "jumps": [[70, 71, "+1"], [71, 72, "+1"], [72, 73, "+1"]]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "ask": [75], "jumps": [[70, 71, "1"], [71, 72, "2"], [72, 73, "3"], [73, 74, "4"], [74, 75, "5"]]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 71, 72, 73, 74, 75, 80], "ring": [75], "jumps": [[70, 71, "+1"], [71, 72, "+1"], [72, 73, "+1"], [73, 74, "+1"], [74, 75, "+1"]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 51: 52, 53, 54, 55.",
+   "Keep going: 56, 57, 58, 59.",
+   "So the missing numbers are 52, 55 and 59."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 51.",
+   "52, 55 and 59."
+  ],
+  "answer": "The missing numbers are 52, 55 and 59."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 91: 92, 93, 94, 95.",
+   "Keep going: 96, 97, 98, 99.",
+   "So the missing numbers are 92, 93, 95 and 99."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 91.",
+   "92, 93, 95 and 99."
+  ],
+  "answer": "The missing numbers are 92, 93, 95 and 99."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 66: 67, 68, 69, 70, 71, 72.",
+   "So the missing numbers are 67, 70 and 72."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 66.",
+   "67, 70 and 72."
+  ],
+  "answer": "The missing numbers are 67, 70 and 72."
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "First arrow: count on from 70: 71, 72.",
+   "Second arrow: count on from 72: 73, 74, 75, 76, 77.",
+   "So the arrows point to 72 and 77."
+  ],
+  "why": "Each mark is 1 more, so count on to each arrow.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on to each arrow.",
+   "72 and 77."
+  ],
+  "answer": "The arrows point to 72 and 77."
+ },
+ "youdo-6": {
+  "goal": "We decide: which arrow shows each number.",
+  "steps": [
+   "28 is less than 50. It is left: C.",
+   "65 is a bit more than 50: A.",
+   "92 is close to 100: B.",
+   "So 28 is at C, 65 at A, 92 at B."
+  ],
+  "why": "50 is the middle, so less goes left and more goes right.",
+  "say": [
+   "50 is the middle.",
+   "Less left, more right."
+  ],
+  "answer": "28 is at C, 65 at A, 92 at B.",
+  "pic": {
+   "fp": "13nr2gb",
+   "make": [
+    ["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}],
+    ["Build 28, 65 and 92. Which ones are more than 50?", {"k": "gk", "p": [["row", ["b10", 0, 2, 8, {"lab": "28"}], ["b10", 0, 6, 5, {"lab": "65"}], ["b10", 0, 9, 2, {"lab": "92"}]]]}],
+    ["65 and 92 are more. 28 is less. Step to each side.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 20, "less"], [50, 80, "more"]]}],
+    ["Which is closer to 100: 65 or 92? Step in tens.", [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 60, "10"], [60, 70, "10"]]}, {"k": "cards", "items": ["65", "92"]}]]
+   ],
+   "see": [
+    ["Look at the line. Point to arrows C, A and B.", {"k": "own"}],
+    ["50 is the middle. Is 28 less or more than 50?", [{"k": "own", "h": 150, "marks": [["path", "M276,70 h48 v66 h-48 Z", "b"]]}, {"k": "cards", "items": ["28", "65", "92"], "now": [0]}]],
+    ["28 is less than 50. Look on the left side.", [{"k": "own", "h": 150, "marks": [["fill", 34, 74, 266, 28, "o"]]}, {"k": "cards", "items": ["28", "65", "92"], "now": [0]}]],
+    ["65 and 92 are more than 50. Look on the right side.", [{"k": "own", "h": 150, "marks": [["fill", 300, 74, 266, 28, "o"]]}, {"k": "cards", "items": ["28", "65", "92"], "now": [1, 2]}]],
+    ["Count in tens after 50: 60, 70, 80, 90.", [{"k": "own", "h": 150, "marks": [["t", 353.2, 117, "60", "o", 20], ["t", 406.4, 117, "70", "o", 20], ["t", 459.6, 117, "80", "o", 20], ["t", 512.8, 117, "90", "o", 20]]}, {"k": "cards", "items": ["28", "65", "92"], "now": [1, 2]}]],
+    ["So write the letter for each number.", [{"k": "own", "h": 150, "marks": [["t", 353.2, 117, "60", "o", 20], ["t", 406.4, 117, "70", "o", 20], ["t", 459.6, 117, "80", "o", 20], ["t", 512.8, 117, "90", "o", 20]]}, {"k": "tab", "head": ["28", "65", "92"], "rows": [["?", "?", "?"]]}]]
+   ]
+  },
+  "fill": ["C", "A", "B"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is 59 left of 50?",
+  "steps": [
+   "Find 50.",
+   "59 is more than 50.",
+   "More goes right.",
+   "So circle No."
+  ],
+  "why": "Numbers more than 50 sit right of the middle.",
+  "say": [
+   "More goes right.",
+   "59 is more than 50.",
+   "Circle No."
+  ],
+  "answer": "No. 59 is more than 50, so it is to the right.",
+  "pic": {
+   "fp": "7zmjzb",
+   "make": [
+    ["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}],
+    ["Build 59 and 50. Is 59 less or more?", {"k": "gk", "p": [["row", ["b10", 0, 5, 9, {"lab": "59"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}],
+    ["59 is more than 50. Step to that side.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 20, "less"], [50, 80, "more"]]}]
+   ],
+   "see": [
+    ["Look at the line. 50 is the middle.", {"k": "own", "crop": [-4, -34, 448, 112], "marks": [["path", "M200,2 h40 v66 h-40 Z", "b"]]}],
+    ["Is 59 less or more than 50?", [{"k": "own", "crop": [-4, -34, 448, 112], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 5, 9, {"lab": "59"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]],
+    ["59 is more than 50.", [{"k": "own", "crop": [-4, -34, 448, 112], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 5, 9, {"lab": "59"}], ["b10", 0, 5, 0, {"lab": "50"}]], ["eq", "59 is more than 50", 34]]}]],
+    ["More than 50 is on the right side.", {"k": "own", "crop": [-4, -34, 448, 112], "marks": [["fill", 220, 8, 186, 28, "o"], ["t", 127.0, -14, "less than 50", "k", 18], ["t", 313.0, -14, "more than 50", "k", 18]]}],
+    ["So is Dawood right? Circle Yes or No.", [{"k": "own", "crop": [-4, -34, 448, 112], "h": 150, "marks": [["t", 127.0, -14, "less than 50", "k", 18], ["t", 313.0, -14, "more than 50", "k", 18]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 448, 112], "marks": [["path", "M200,2 h40 v66 h-40 Z", "b"]]},
+    [{"k": "own", "crop": [-4, -34, 448, 112], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 5, 9, {"lab": "59"}], ["b10", 0, 5, 0, {"lab": "50"}]], ["eq", "59 is more than 50", 34]]}],
+    {"k": "own", "crop": [-4, -34, 448, 112], "marks": [["fill", 220, 8, 186, 28, "o"], ["t", 127.0, -14, "less than 50", "k", 18], ["t", 313.0, -14, "more than 50", "k", 18]]},
+    [{"k": "own", "crop": [-4, -34, 448, 112], "h": 150, "marks": [["t", 120, -14, "less than 50", "k", 18], ["t", 340, -14, "more than 50", "k", 18], ["dot", 253.5, 22, "b"], ["t", 253.5, -12, "59", "b", 24]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 39 before or after the middle?",
+  "steps": [
+   "The middle is 50.",
+   "39 is less than 50.",
+   "Less goes left.",
+   "So circle before."
+  ],
+  "why": "Numbers less than 50 come before the middle.",
+  "say": [
+   "Less goes left.",
+   "39 is less than 50.",
+   "Circle before."
+  ],
+  "answer": "Before. 39 is less than 50.",
+  "pic": {
+   "fp": "gxekvq",
+   "make": [
+    ["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}],
+    ["Build 39 and 50. Is 39 less or more?", {"k": "gk", "p": [["row", ["b10", 0, 3, 9, {"lab": "39"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}],
+    ["39 is less than 50. Step to that side.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 20, "less"], [50, 80, "more"]]}]
+   ],
+   "see": [
+    ["Look at the line. 50 is the middle.", {"k": "own", "crop": [-4, -34, 608, 118], "marks": [["path", "M276,2 h48 v72 h-48 Z", "b"]]}],
+    ["Is 39 less or more than 50?", [{"k": "own", "crop": [-4, -34, 608, 118], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 3, 9, {"lab": "39"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]],
+    ["39 is less than 50.", [{"k": "own", "crop": [-4, -34, 608, 118], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 3, 9, {"lab": "39"}], ["b10", 0, 5, 0, {"lab": "50"}]], ["eq", "39 is less than 50", 34]]}]],
+    ["Before is the left side. After is the right side.", {"k": "own", "crop": [-4, -34, 608, 118], "marks": [["t", 167, -14, "before", "k", 24], ["t", 433, -14, "after", "k", 24]]}],
+    ["So is 39 before or after the middle? Circle.", [{"k": "own", "crop": [-4, -34, 608, 118], "h": 150, "marks": [["t", 167, -14, "before", "k", 24], ["t", 433, -14, "after", "k", 24]]}, {"k": "gk", "p": [["opt", ["before", "after"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 608, 118], "marks": [["path", "M276,2 h48 v72 h-48 Z", "b"]]},
+    [{"k": "own", "crop": [-4, -34, 608, 118], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 3, 9, {"lab": "39"}], ["b10", 0, 5, 0, {"lab": "50"}]], ["eq", "39 is less than 50", 34]]}],
+    {"k": "own", "crop": [-4, -34, 608, 118], "marks": [["t", 167, -14, "before", "k", 24], ["t", 433, -14, "after", "k", 24]]},
+    [{"k": "own", "crop": [-4, -34, 608, 118], "h": 150, "marks": [["t", 150, -14, "before", "k", 24], ["t", 433, -14, "after", "k", 24], ["dot", 241.5, 22, "b"], ["t", 241.5, -12, "39", "b", 28]]}, {"k": "gk", "p": [["opt", ["before", "after"]]]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many birds there are now.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 2.",
+   "Draw a Put together bar. The parts are 5 and 2. The whole is the ? box.",
+   "Add the parts: 5 + 2.",
+   "So 5 + 2 = 7. There are 7 birds now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 7 − 2 = 5.",
+  "say": [
+   "The whole is missing.",
+   "5 + 2 = 7.",
+   "There are 7 birds now."
+  ],
+  "answer": "5 + 2 = 7 birds.",
+  "keep": [{"k": "gk", "p": ["t", "Find how many birds there are now.", "k", 26]}, {"k": "story", "nums": ["5", "2"], "q": "Find how many birds there are now."}, 0, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["5 + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [2, "2", "b"]], "top": "7"}]}, {"k": "eq", "rows": ["5 + 2 = 7"]}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [2, "2", "b"]], "top": "?"}]}]
+ },
+ "warm-1": {
+  "goal": "We find: the bigger number, 18 or 12.",
+  "steps": [
+   "Line up 18 dots and 12 dots, one under the other.",
+   "Match each dot with a partner.",
+   "6 of the 18 dots have no partner.",
+   "So 18 is bigger. Circle 18."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "6 dots have no partner.",
+   "18 is bigger."
+  ],
+  "answer": "18 is bigger. Circle 18.",
+  "keep": [-1, {"k": "grid", "x": [0, 2100], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-82, -41], [120, -41], [120, -184], [-82, -184]], "c": "r", "t": "18"}, {"p": [[-82, -431], [120, -431], [120, -574], [-82, -574]], "c": "b", "t": "12"}], "cir": [[230, -112, 44, "r"], [330, -112, 44, "r"], [430, -112, 44, "r"], [530, -112, 44, "r"], [630, -112, 44, "r"], [770, -112, 44, "r"], [870, -112, 44, "r"], [970, -112, 44, "r"], [1070, -112, 44, "r"], [1170, -112, 44, "r"], [1310, -112, 44, "r"], [1410, -112, 44, "r"], [1510, -112, 44, "r"], [1610, -112, 44, "r"], [1710, -112, 44, "r"], [1850, -112, 44, "r"], [1950, -112, 44, "r"], [2050, -112, 44, "r"], [230, -502, 44, "b"], [330, -502, 44, "b"], [430, -502, 44, "b"], [530, -502, 44, "b"], [630, -502, 44, "b"], [770, -502, 44, "b"], [870, -502, 44, "b"], [970, -502, 44, "b"], [1070, -502, 44, "b"], [1170, -502, 44, "b"], [1310, -502, 44, "b"], [1410, -502, 44, "b"]]}, {"k": "grid", "x": [0, 2100], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[230, -161], [230, -454]], "c": "k"}, {"p": [[330, -161], [330, -454]], "c": "k"}, {"p": [[430, -161], [430, -454]], "c": "k"}, {"p": [[530, -161], [530, -454]], "c": "k"}, {"p": [[630, -161], [630, -454]], "c": "k"}, {"p": [[770, -161], [770, -454]], "c": "k"}, {"p": [[870, -161], [870, -454]], "c": "k"}, {"p": [[970, -161], [970, -454]], "c": "k"}, {"p": [[1070, -161], [1070, -454]], "c": "k"}, {"p": [[1170, -161], [1170, -454]], "c": "k"}, {"p": [[1310, -161], [1310, -454]], "c": "k"}, {"p": [[1410, -161], [1410, -454]], "c": "k"}, {"p": [[-82, -41], [120, -41], [120, -184], [-82, -184]], "c": "r", "t": "18"}, {"p": [[-82, -431], [120, -431], [120, -574], [-82, -574]], "c": "b", "t": "12"}], "cir": [[230, -112, 44, "r"], [330, -112, 44, "r"], [430, -112, 44, "r"], [530, -112, 44, "r"], [630, -112, 44, "r"], [770, -112, 44, "r"], [870, -112, 44, "r"], [970, -112, 44, "r"], [1070, -112, 44, "r"], [1170, -112, 44, "r"], [1310, -112, 44, "r"], [1410, -112, 44, "r"], [1510, -112, 44, "r"], [1610, -112, 44, "r"], [1710, -112, 44, "r"], [1850, -112, 44, "r"], [1950, -112, 44, "r"], [2050, -112, 44, "r"], [230, -502, 44, "b"], [330, -502, 44, "b"], [430, -502, 44, "b"], [530, -502, 44, "b"], [630, -502, 44, "b"], [770, -502, 44, "b"], [870, -502, 44, "b"], [970, -502, 44, "b"], [1070, -502, 44, "b"], [1170, -502, 44, "b"], [1310, -502, 44, "b"], [1410, -502, 44, "b"]]}, {"k": "grid", "x": [0, 2100], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[2055, -34], [2087, -47], [2100, -79], [2100, -146], [2087, -178], [2055, -191], [1505, -191], [1473, -178], [1460, -146], [1460, -79], [1473, -47], [1505, -34]], "c": "y"}, {"p": [[230, -161], [230, -454]], "c": "k"}, {"p": [[330, -161], [330, -454]], "c": "k"}, {"p": [[430, -161], [430, -454]], "c": "k"}, {"p": [[530, -161], [530, -454]], "c": "k"}, {"p": [[630, -161], [630, -454]], "c": "k"}, {"p": [[770, -161], [770, -454]], "c": "k"}, {"p": [[870, -161], [870, -454]], "c": "k"}, {"p": [[970, -161], [970, -454]], "c": "k"}, {"p": [[1070, -161], [1070, -454]], "c": "k"}, {"p": [[1170, -161], [1170, -454]], "c": "k"}, {"p": [[1310, -161], [1310, -454]], "c": "k"}, {"p": [[1410, -161], [1410, -454]], "c": "k"}, {"p": [[-82, -41], [120, -41], [120, -184], [-82, -184]], "c": "r", "t": "18"}, {"p": [[-82, -431], [120, -431], [120, -574], [-82, -574]], "c": "b", "t": "12"}], "cir": [[230, -112, 44, "r"], [330, -112, 44, "r"], [430, -112, 44, "r"], [530, -112, 44, "r"], [630, -112, 44, "r"], [770, -112, 44, "r"], [870, -112, 44, "r"], [970, -112, 44, "r"], [1070, -112, 44, "r"], [1170, -112, 44, "r"], [1310, -112, 44, "r"], [1410, -112, 44, "r"], [1510, -112, 44, "r"], [1610, -112, 44, "r"], [1710, -112, 44, "r"], [1850, -112, 44, "r"], [1950, -112, 44, "r"], [2050, -112, 44, "r"], [230, -502, 44, "b"], [330, -502, 44, "b"], [430, -502, 44, "b"], [530, -502, 44, "b"], [630, -502, 44, "b"], [770, -502, 44, "b"], [870, -502, 44, "b"], [970, -502, 44, "b"], [1070, -502, 44, "b"], [1170, -502, 44, "b"], [1310, -502, 44, "b"], [1410, -502, 44, "b"]]}, {"k": "grid", "x": [0, 2100], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[-488, 397], [2588, 397], [2588, -3315], [-488, -3315]], "c": "w"}, {"p": [[2055, -34], [2087, -47], [2100, -79], [2100, -146], [2087, -178], [2055, -191], [1505, -191], [1473, -178], [1460, -146], [1460, -79], [1473, -47], [1505, -34]], "c": "y"}, {"p": [[230, -161], [230, -454]], "c": "k"}, {"p": [[330, -161], [330, -454]], "c": "k"}, {"p": [[430, -161], [430, -454]], "c": "k"}, {"p": [[530, -161], [530, -454]], "c": "k"}, {"p": [[630, -161], [630, -454]], "c": "k"}, {"p": [[770, -161], [770, -454]], "c": "k"}, {"p": [[870, -161], [870, -454]], "c": "k"}, {"p": [[970, -161], [970, -454]], "c": "k"}, {"p": [[1070, -161], [1070, -454]], "c": "k"}, {"p": [[1170, -161], [1170, -454]], "c": "k"}, {"p": [[1310, -161], [1310, -454]], "c": "k"}, {"p": [[1410, -161], [1410, -454]], "c": "k"}, {"p": [[98, -15], [129, -28], [142, -60], [142, -165], [129, -197], [98, -210], [-60, -210], [-92, -197], [-105, -165], [-105, -60], [-92, -28], [-60, -15]], "c": "y"}, {"p": [[-82, -41], [120, -41], [120, -184], [-82, -184]], "c": "r", "t": "18"}, {"p": [[-82, -431], [120, -431], [120, -574], [-82, -574]], "c": "b", "t": "12"}], "cir": [[230, -112, 44, "r"], [330, -112, 44, "r"], [430, -112, 44, "r"], [530, -112, 44, "r"], [630, -112, 44, "r"], [770, -112, 44, "r"], [870, -112, 44, "r"], [970, -112, 44, "r"], [1070, -112, 44, "r"], [1170, -112, 44, "r"], [1310, -112, 44, "r"], [1410, -112, 44, "r"], [1510, -112, 44, "r"], [1610, -112, 44, "r"], [1710, -112, 44, "r"], [1850, -112, 44, "r"], [1950, -112, 44, "r"], [2050, -112, 44, "r"], [230, -502, 44, "b"], [330, -502, 44, "b"], [430, -502, 44, "b"], [530, -502, 44, "b"], [630, -502, 44, "b"], [770, -502, 44, "b"], [870, -502, 44, "b"], [970, -502, 44, "b"], [1070, -502, 44, "b"], [1170, -502, 44, "b"], [1310, -502, 44, "b"], [1410, -502, 44, "b"]]}]
+ },
+ "pre-0": {
+  "goal": "We find: 68, 69, ?",
+  "steps": [
+   "68 to 69 is 1 more.",
+   "Every number goes up 1.",
+   "69 and 1 more is 70.",
+   "So the missing number is 70."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "68, 69, 70."
+  ],
+  "answer": "The missing number is 70."
+ },
+ "pre-1": {
+  "goal": "We find: the number after 79.",
+  "steps": [
+   "79 is 7 tens and 9 ones.",
+   "1 more makes 10 ones. That is a new ten.",
+   "7 tens and 1 more ten is 8 tens.",
+   "So 80 comes after 79."
+  ],
+  "why": "9 ones and 1 more make a new ten.",
+  "say": [
+   "79 and 1 more.",
+   "8 tens is 80."
+  ],
+  "answer": "80 comes after 79."
+ },
+ "warm-0": {
+  "goal": "We find: how many more make 10.",
+  "steps": [
+   "A ten frame has 10 boxes.",
+   "7 boxes have a counter.",
+   "Count the empty boxes.",
+   "So 7 + 3 = 10. Write 3."
+  ],
+  "why": "The counters and the empty boxes make 10 together.",
+  "say": [
+   "7 boxes are full.",
+   "3 boxes are empty.",
+   "7 and 3 make 10."
+  ],
+  "answer": "3 more make 10.",
+  "pic": {
+   "fp": "1e33kma",
+   "see": [
+    ["Look at the ten frame. Count the 7 counters.", {"k": "own", "crop": [-4, -4, 176, 80]}],
+    ["Look at the empty boxes. They make 10 with 7.", [{"k": "own", "crop": [-4, -4, 176, 80], "h": 170, "marks": [["path", "M68,36 h96 v32 h-96 Z", "b"]]}, {"k": "gk", "p": [["eq", "{r:7} + [?] = 10", 44]]}]],
+    ["Count the empty boxes: 1 ...", [{"k": "own", "crop": [-4, -4, 176, 80], "h": 170, "marks": [["t", 84, 52, "1", "b", 22], ["t", 116, 52, "?", "b", 22], ["t", 148, 52, "?", "b", 22]]}, {"k": "gk", "p": [["eq", "{r:7} + [?] = 10", 44]]}]],
+    ["So write how many more make 10.", [{"k": "own", "crop": [-4, -4, 176, 80], "h": 170}, {"k": "gk", "p": [["eq", "{r:7} + [?] = 10", 44]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 176, 80]},
+    [{"k": "own", "crop": [-4, -4, 176, 80], "h": 170, "marks": [["path", "M68,36 h96 v32 h-96 Z", "b"]]}, {"k": "gk", "p": [["eq", "{r:7} + [?] = 10", 44]]}],
+    [{"k": "own", "crop": [-4, -4, 176, 80], "h": 170, "marks": [["t", 84, 52, "1", "b", 22], ["t", 116, 52, "?", "b", 22], ["t", 148, 52, "?", "b", 22]]}, {"k": "gk", "p": [["eq", "{r:7} + [?] = 10", 44]]}],
+    [{"k": "own", "marks": [["path", "M83,52 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M82,52 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M81,52 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M80,52 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M79,52 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M78,52 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M77,52 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M76,52 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M75,52 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M74,52 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M73,52 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["t", 84, 52, "1", "w", 18], ["path", "M115,52 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M114,52 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M113,52 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M112,52 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M111,52 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M110,52 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M109,52 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M108,52 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M107,52 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M106,52 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M105,52 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["t", 116, 52, "2", "w", 18], ["path", "M147,52 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M146,52 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M145,52 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M144,52 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M143,52 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M142,52 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M141,52 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M140,52 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M139,52 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M138,52 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M137,52 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["t", 148, 52, "3", "w", 18]], "crop": [-4, -4, 176, 80], "h": 190}, {"k": "gk", "p": [["eq", "{r:7} + {b:3} = 10", 44]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Say 26, 27.",
+   "Each mark is 1 more.",
+   "The missing number is 1 more than 27.",
+   "So write 28."
+  ],
+  "why": "The numbers go up by 1 at each mark.",
+  "say": [
+   "26, 27 ...",
+   "1 more than 27.",
+   "The missing number is 28."
+  ],
+  "answer": "The missing number is 28.",
+  "pic": {
+   "fp": "zmvdzv",
+   "see": [
+    ["Point to 26 and 27. Say them.", {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M12,42 h44 v38 h-44 Z", "b"], ["path", "M83,42 h44 v38 h-44 Z", "b"]]}],
+    ["Each mark is 1 more. What comes after 27?", {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M37,6 Q69.35,-30 101.7,6 M101.7,6 l-11,-4 M101.7,6 l0,-12", "g"], ["t", 69.35, -26, "1 more", "g", 15], ["path", "M107.7,6 Q140.0,-30 172.3,6 M172.3,6 l-11,-4 M172.3,6 l0,-12", "g"], ["t", 140.0, -26, "1 more", "g", 15], ["t", 175.3, 61, "?", "b", 26]]}],
+    ["It is just before 29.", {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M37,6 Q69.35,-30 101.7,6 M101.7,6 l-11,-4 M101.7,6 l0,-12", "g"], ["t", 69.35, -26, "1 more", "g", 15], ["path", "M107.7,6 Q140.0,-30 172.3,6 M172.3,6 l-11,-4 M172.3,6 l0,-12", "g"], ["t", 140.0, -26, "1 more", "g", 15], ["path", "M178.3,6 Q210.65,-30 243,6 M243,6 l-11,-4 M243,6 l0,-12", "g"], ["t", 210.65, -26, "1 more", "g", 15], ["t", 175.3, 61, "?", "b", 26]]}],
+    ["So write the number between 27 and 29.", {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M144.3,42 h62 v38 h-62 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M12,42 h44 v38 h-44 Z", "b"], ["path", "M83,42 h44 v38 h-44 Z", "b"]]},
+    {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M37,6 Q69.35,-30 101.7,6 M101.7,6 l-11,-4 M101.7,6 l0,-12", "g"], ["t", 69.35, -26, "1 more", "g", 28], ["path", "M107.7,6 Q140.0,-30 172.3,6 M172.3,6 l-11,-4 M172.3,6 l0,-12", "g"], ["t", 140.0, -26, "1 more", "g", 28], ["t", 175.3, 61, "?", "b", 26]]},
+    {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M37,6 Q69.35,-30 101.7,6 M101.7,6 l-11,-4 M101.7,6 l0,-12", "g"], ["t", 69.35, -26, "1 more", "g", 28], ["path", "M107.7,6 Q140.0,-30 172.3,6 M172.3,6 l-11,-4 M172.3,6 l0,-12", "g"], ["t", 140.0, -26, "1 more", "g", 28], ["t", 175.3, 61, "?", "b", 26]]},
+    {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M37,6 Q69.35,-30 101.7,6 M101.7,6 l-11,-4 M101.7,6 l0,-12", "g"], ["t", 69.35, -26, "1 more", "g", 28], ["path", "M107.7,6 Q140.0,-30 172.3,6 M172.3,6 l-11,-4 M172.3,6 l0,-12", "g"], ["t", 140.0, -26, "1 more", "g", 28], ["t", 175.3, 61, "28", "b", 52]]}
+   ]
+  }
+ }
+}

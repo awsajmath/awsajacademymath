@@ -1,0 +1,508 @@
+{
+ "warm-3": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Put a dot on one side to mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop at the dot.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "A pentagon is a shape with 5 straight sides.",
+  "say": [
+   "A pentagon has",
+   "5 straight sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ },
+ "exit-0": {
+  "goal": "We find: how many thirds make 1 whole.",
+  "steps": [
+   "Count all the equal parts: 3. They are thirds.",
+   "Count the shaded parts: 3.",
+   "All 3 parts are shaded: that is the whole shape.",
+   "So 3 thirds (3/3) = 1 whole."
+  ],
+  "why": "All 3 equal parts are shaded, so 3 thirds is the whole shape: 1 whole.",
+  "say": [
+   "All the parts shaded",
+   "is 1 whole.",
+   "3 thirds = 1 whole."
+  ],
+  "answer": "3 thirds = 1 whole.",
+  "note": "The answer key is empty; the answer 3 thirds is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"n": [3, 1, "1/3", "b"], "shade": 3}]}, {"k": "bar", "rows": [{"n": [3, 1, ["1", "2", "3"], "b"], "shade": 3}]}, {"k": "bar", "rows": [{"n": [3, 1, "1/3", "b"], "shade": 3, "top": "the whole shape"}]}, [{"k": "bar", "rows": [{"n": [3, 1, "1/3", "b"], "shade": 3, "top": "1 whole"}], "h": 210}, {"k": "eq", "rows": ["3/3 = 1 whole"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how much more makes 1 whole.",
+  "steps": [
+   "Count all the equal parts: 2. They are halves.",
+   "Count the shaded parts: 1.",
+   "Count the parts not shaded: 1.",
+   "So circle 1 half: 1 half more makes 1 whole."
+  ],
+  "why": "2 halves make 1 whole and only 1 half is shaded, so 1 more half is needed.",
+  "say": [
+   "2 halves make 1 whole.",
+   "1 half is shaded.",
+   "1 half more makes 1 whole."
+  ],
+  "answer": "1 half more makes 1 whole.",
+  "note": "The answer key is empty; the answer 1 half is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"n": [2, 1, "1/2", "b"], "shade": 1}]}, {"k": "bar", "rows": [{"n": [2, 1, ["shaded", ""], "b"], "shade": 1}]}, {"k": "bar", "rows": [{"n": [2, 1, ["shaded", "not shaded"], "b"], "shade": 1}]}, [{"k": "bar", "rows": [{"parts": [[1, "1 half", "b"], [1, "1 half more", "g"]], "top": "1 whole"}], "h": 200}, {"k": "gk", "p": [["opt", [["1 half", "now"], "1 third", "2 halves"], {"per": 3}]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many thirds make 1 whole.",
+  "steps": [
+   "The circle is cut into thirds.",
+   "All the parts are shaded. This is the whole circle.",
+   "Touch each shaded third. Count them.",
+   "So 1 third, 2 thirds, 3 thirds. 3 thirds = 1 whole."
+  ],
+  "why": "All the equal parts together make 1 whole.",
+  "say": [
+   "I count the thirds.",
+   "All the parts are shaded.",
+   "3 thirds = 1 whole."
+  ],
+  "answer": "3 thirds = 1 whole.",
+  "pic": {
+   "fp": "1ea7xed",
+   "make": [
+    ["Take a paper circle cut into 3 equal parts. Put down 1 part. It is 1 third.", {"k": "frac", "items": [[1, 3]], "as": "circle"}],
+    ["Put down 1 third more. Is the circle full?", {"k": "frac", "items": [[2, 3]], "as": "circle"}],
+    ["Put down thirds until the circle is full. How many thirds make the whole circle?", [{"k": "frac", "items": [[2, 3]], "as": "circle"}, {"k": "eq", "rows": ["? thirds = 1 whole"]}]]
+   ],
+   "see": [
+    ["Look at the circle. All the parts are shaded. This is 1 whole.", {"k": "own", "h": 260}],
+    ["Look at 1 part. The parts are equal. What is this part called?", {"k": "own", "marks": [["path", "M74,74 L74,10 A64,64 0 0 1 129.4,106 Z", "r"], ["t", 103, 58, "?", "r", 20]], "h": 260}],
+    ["It is 1 third.", {"k": "own", "marks": [["path", "M74,74 L74,10 A64,64 0 0 1 129.4,106 Z", "r"], ["t", 103, 58, "1 third", "n", 16]], "h": 260}],
+    ["Count the thirds: 1 third, 2 thirds, ...", {"k": "own", "marks": [["t", 103, 58, "1 third", "n", 16], ["t", 74, 112, "2 thirds", "n", 16], ["t", 44, 58, "?", "r", 20]], "h": 260}],
+    ["So count to the last part. Write how many thirds make 1 whole.", [{"k": "own", "marks": [["t", 103, 58, "1 third", "n", 16], ["t", 74, 112, "2 thirds", "n", 16], ["t", 44, 58, "?", "r", 20]], "h": 230}, {"k": "eq", "rows": ["? thirds = 1 whole"]}]]
+   ]
+  },
+  "fill": ["3 thirds", "3"]
+ },
+ "ido-1": {
+  "goal": "We find: how many more fourths to shade to make 1 whole.",
+  "steps": [
+   "Count all the equal parts: 4. They are fourths.",
+   "Count the shaded parts: 1.",
+   "Count the parts not shaded: 3.",
+   "Shade those 3 parts. Now all 4 are shaded.",
+   "So shade 3 more: 1 fourth and 3 fourths make 1 whole."
+  ],
+  "why": "4 fourths make 1 whole and 1 is shaded, so 3 more fourths fill the whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "1 is shaded.",
+   "I shade 3 more."
+  ],
+  "answer": "I shade 3 more: 1 fourth and 3 fourths make 1 whole."
+ },
+ "ido-2": {
+  "goal": "We find: all the ones that are 1 whole.",
+  "steps": [
+   "2 halves: 2 of 2 parts. The bar is full.",
+   "1 third: 1 of 3 parts. The bar is not full.",
+   "4 fourths: 4 of 4 parts. The bar is full.",
+   "3 thirds: 3 of 3 parts. The bar is full.",
+   "2 fourths: 2 of 4 parts. The bar is not full.",
+   "So circle 2 halves, 4 fourths and 3 thirds. Each one is 1 whole."
+  ],
+  "why": "2 halves, 4 fourths and 3 thirds have all their equal parts, so each one is 1 whole.",
+  "say": [
+   "It is 1 whole",
+   "when all the parts are there.",
+   "I circle 2 halves,",
+   "4 fourths and 3 thirds."
+  ],
+  "answer": "2 halves, 4 fourths and 3 thirds are 1 whole.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["fr", [[3, 3, "3 thirds"]]]]}, {"k": "gk", "p": [["fr", [[2, 4, "2 fourths"]]]]}, {"k": "gk", "p": [["fr", [[2, 2, "2 halves"], [4, 4, "4 fourths"], [3, 3, "3 thirds"]]], ["t", "full bars: 1 whole", "k", 24]]}]
+ },
+ "pre-1": {
+  "goal": "We find: how many equal parts the bar has.",
+  "steps": [
+   "Touch each part of the bar, not the lines.",
+   "Count the parts: 1, 2, 3, 4.",
+   "So the bar has 4 equal parts."
+  ],
+  "why": "The bar is cut into 4 same-size parts, so it has 4 equal parts (fourths).",
+  "say": [
+   "I count the parts,",
+   "not the lines.",
+   "The bar has 4 equal parts."
+  ],
+  "answer": "The bar has 4 equal parts."
+ },
+ "pre-2": {
+  "goal": "We decide: is it a half or a third?",
+  "steps": [
+   "Count all the equal parts: 2.",
+   "2 equal parts are halves.",
+   "Count the shaded parts: 1.",
+   "So it is a half (1/2)."
+  ],
+  "why": "1 of 2 equal parts is shaded, so it is a half, not a third.",
+  "say": [
+   "1 of 2 equal parts",
+   "is 1 half.",
+   "It is a half."
+  ],
+  "answer": "It is a half."
+ },
+ "wedo-0": {
+  "goal": "We find: how many more fourths to shade to make 1 whole.",
+  "steps": [
+   "Count all the equal parts: 4. They are fourths.",
+   "Count the shaded parts: 2.",
+   "Count the parts not shaded: 2.",
+   "Shade those 2 parts. Now all 4 are shaded.",
+   "So shade 2 more: 2 fourths and 2 fourths make 1 whole."
+  ],
+  "why": "4 fourths make 1 whole and 2 are shaded, so 2 more fourths fill the whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "2 are shaded.",
+   "I shade 2 more."
+  ],
+  "answer": "I shade 2 more: 2 fourths and 2 fourths make 1 whole."
+ },
+ "wedo-1": {
+  "goal": "We find: how many thirds are not shaded.",
+  "steps": [
+   "The circle is cut into 3 thirds. That is the whole.",
+   "1 third is shaded.",
+   "Count the parts not shaded: 2.",
+   "So 2 thirds are not shaded."
+  ],
+  "why": "1 third and 2 thirds make 3 thirds, the whole circle, so 2 thirds are not shaded.",
+  "say": [
+   "The whole is 3 thirds.",
+   "1 third is shaded.",
+   "2 thirds are not shaded."
+  ],
+  "answer": "2 thirds are not shaded."
+ },
+ "wedo-2": {
+  "goal": "We decide: are the shaded parts the same amount, true or false?",
+  "steps": [
+   "Check the wholes: the 2 squares are the same size.",
+   "Count the equal parts in each square: 4 and 4.",
+   "Count the shaded parts: 1 in each. Each is 1 fourth.",
+   "So circle True: both shaded parts are 1 fourth, the same amount."
+  ],
+  "why": "Both squares are the same size and each has 1 of its 4 equal parts shaded, so both show 1 fourth.",
+  "say": [
+   "Same size squares,",
+   "4 equal parts each.",
+   "Each shows 1 fourth.",
+   "It is true."
+  ],
+  "answer": "True: both shaded parts are 1 fourth of the same size square.",
+  "pic": {
+   "fp": "b7q407",
+   "make": [
+    ["Take 2 paper squares, the same size. Fold each one into 4 equal parts in a different way.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[2, 0, 2, 4], [0, 2, 4, 2]]}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[1, 0, 1, 4], [2, 0, 2, 4], [3, 0, 3, 4]]}]}],
+    ["Cut out 1 part of each square. They look different.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "1 part"}, {"p": [[0, 0], [1, 0], [1, 4], [0, 4]], "t": "1 part"}]}],
+    ["Cut the long part in the middle.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]]}, {"p": [[0, 0], [1, 0], [1, 4], [0, 4]], "cut": [[0, 2, 1, 2]]}]}],
+    ["Put its 2 pieces side by side. Look at the small square. Are they the same size?", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]]}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "cut": [[1, 0, 1, 2]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 squares. They are the same size. 1 part is shaded in each.", {"k": "own"}],
+    ["Count the equal parts in each square.", {"k": "own", "marks": [["t", 69, 152, "? parts", "r", 22], ["t", 247, 152, "? parts", "r", 22]], "crop": [0, 0, 316, 172]}],
+    ["There are 4 equal parts in each. What fraction of each square is shaded?", {"k": "own", "marks": [["t", 69, 152, "4 parts: ?", "r", 22], ["t", 247, 152, "4 parts: ?", "r", 22]], "crop": [0, 0, 316, 172]}],
+    ["1 of 4 equal parts is 1 fourth.", {"k": "own", "marks": [["t", 69, 152, "1 fourth", "r", 22], ["t", 247, 152, "1 fourth", "r", 22]], "crop": [0, 0, 316, 172]}],
+    ["So look at the 2 shaded fractions. Are they the same amount? Circle True or False.", [{"k": "own", "marks": [["t", 69, 152, "1 fourth", "r", 22], ["t", 247, 152, "1 fourth", "r", 22]], "crop": [0, 0, 316, 172], "h": 220}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how much of the sandwich is left.",
+  "steps": [
+   "The sandwich is cut into halves. 2 halves make the whole.",
+   "Ali eats 1 half. Take 1 half away.",
+   "So 2 halves − 1 half = 1 half. Circle 1 half."
+  ],
+  "why": "The whole is 2 halves. 1 is eaten and 1 is still there.",
+  "say": [
+   "The whole is 2 halves.",
+   "Ali eats 1 half.",
+   "1 half is left."
+  ],
+  "answer": "1 half of the sandwich is left.",
+  "pic": {
+   "fp": "5rmmc3",
+   "make": [
+    ["Take a paper sandwich. Fold it into 2 equal parts. Cut on the fold.", {"k": "frac", "items": [[0, 2]]}],
+    ["Each part is 1 half. The 2 halves make the whole sandwich.", {"k": "bar", "rows": [{"parts": [[1, "1 half", "y"], [1, "1 half", "y"]], "top": "whole sandwich"}]}],
+    ["Ali eats 1 half. Take it away. Look at what is still there.", {"k": "bar", "rows": [{"parts": [[1, "1 half", "y", "x"], [1, "?", "y"]], "top": "whole sandwich"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the sandwich. It is cut into 2 equal parts.", {"k": "own"}],
+    ["The parts are equal. What is each part called?", {"k": "own", "marks": [["t", 75, 66, "?", "r", 28], ["t", 205, 66, "?", "r", 28]]}],
+    ["Each part is 1 half.", {"k": "own", "marks": [["t", 75, 66, "1 half", "n", 28], ["t", 205, 66, "1 half", "n", 28]]}],
+    ["Ali eats 1 half. Cross it out. Look at the part that is still there.", {"k": "own", "marks": [["x", 14, 14, 122, 104], ["t", 75, 66, "eaten", "n", 24], ["t", 205, 66, "?", "r", 28]]}],
+    ["So how much is left? Circle one card.", [{"k": "own", "marks": [["x", 14, 14, 122, 104], ["t", 75, 66, "eaten", "n", 24], ["t", 205, 66, "?", "r", 28]], "h": 170}, {"k": "cards", "items": ["1 half", "1 third", "1 whole"]}]]
+   ]
+  },
+  "fill": ["1 half"]
+ },
+ "youdo-0": {
+  "goal": "We find: how many halves make 1 whole.",
+  "steps": [
+   "The circle is cut into halves.",
+   "All the parts are shaded. This is the whole circle.",
+   "Touch each shaded half. Count them.",
+   "So 1 half, 2 halves. 2 halves = 1 whole."
+  ],
+  "why": "All the equal parts together make 1 whole.",
+  "say": [
+   "I count the halves.",
+   "All the parts are shaded.",
+   "2 halves = 1 whole."
+  ],
+  "answer": "2 halves = 1 whole.",
+  "pic": {
+   "fp": "ros1ug",
+   "make": [
+    ["Fold a paper circle into 2 equal parts. Cut on the fold.", {"k": "frac", "items": [[0, 2]], "as": "circle"}],
+    ["Put down 1 part. It is 1 half. Is the circle full?", {"k": "frac", "items": [[1, 2]], "as": "circle"}],
+    ["Put down halves until the circle is full. How many halves make the whole circle?", [{"k": "frac", "items": [[1, 2]], "as": "circle"}, {"k": "eq", "rows": ["? halves = 1 whole"]}]]
+   ],
+   "see": [
+    ["Look at the circle. All the parts are shaded. This is 1 whole.", {"k": "own", "h": 260}],
+    ["Look at 1 part. The parts are equal. What is this part called?", {"k": "own", "marks": [["path", "M74,74 L74,10 A64,64 0 0 1 74,138 Z", "r"], ["t", 103, 74, "?", "r", 22]], "h": 260}],
+    ["It is 1 half.", {"k": "own", "marks": [["path", "M74,74 L74,10 A64,64 0 0 1 74,138 Z", "r"], ["t", 104, 74, "1 half", "n", 20]], "h": 260}],
+    ["So count all the halves. Write how many halves make 1 whole.", [{"k": "own", "marks": [["t", 104, 74, "1 half", "n", 20], ["t", 44, 74, "?", "r", 22]], "h": 230}, {"k": "eq", "rows": ["? halves = 1 whole"]}]]
+   ]
+  },
+  "fill": ["2 halves", "2"]
+ },
+ "youdo-1": {
+  "goal": "We find: how many more thirds to shade to make 1 whole.",
+  "steps": [
+   "Count all the equal parts: 3. They are thirds.",
+   "Count the shaded parts: 1.",
+   "Count the parts not shaded: 2.",
+   "Shade those 2 parts. Now all 3 are shaded.",
+   "So shade 2 more: 1 third and 2 thirds make 1 whole."
+  ],
+  "why": "3 thirds make 1 whole and 1 is shaded, so 2 more thirds fill the whole.",
+  "say": [
+   "3 thirds make 1 whole.",
+   "1 is shaded.",
+   "I shade 2 more."
+  ],
+  "answer": "I shade 2 more: 1 third and 2 thirds make 1 whole."
+ },
+ "youdo-2": {
+  "goal": "We find: all the ones that are 1 whole.",
+  "steps": [
+   "3 thirds: 3 of 3 parts. The bar is full.",
+   "1 half: 1 of 2 parts. The bar is not full.",
+   "2 halves: 2 of 2 parts. The bar is full.",
+   "3 fourths: 3 of 4 parts. The bar is not full.",
+   "4 fourths: 4 of 4 parts. The bar is full.",
+   "So circle 3 thirds, 2 halves and 4 fourths. Each one is 1 whole."
+  ],
+  "why": "3 thirds, 2 halves and 4 fourths have all their equal parts, so each one is 1 whole.",
+  "say": [
+   "It is 1 whole",
+   "when all the parts are there.",
+   "I circle 3 thirds,",
+   "2 halves and 4 fourths."
+  ],
+  "answer": "3 thirds, 2 halves and 4 fourths are 1 whole.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["fr", [[3, 4, "3 fourths"]]]]}, {"k": "gk", "p": [["fr", [[4, 4, "4 fourths"]]]]}, {"k": "gk", "p": [["fr", [[3, 3, "3 thirds"], [2, 2, "2 halves"], [4, 4, "4 fourths"]]], ["t", "full bars: 1 whole", "k", 24]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: what completes each one to make 1 whole.",
+  "steps": [
+   "4 fourths make 1 whole.",
+   "3 fourths and 1 fourth make 4 fourths.",
+   "2 halves make 1 whole.",
+   "1 half and 1 half make 2 halves.",
+   "So write 1 fourth and 1 half."
+  ],
+  "why": "3 fourths needs 1 more fourth to make 4 fourths, and 1 half needs 1 more half to make 2 halves.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "2 halves make 1 whole.",
+   "3 fourths and 1 fourth.",
+   "1 half and 1 half."
+  ],
+  "answer": "3 fourths and 1 fourth make 1 whole, and 1 half and 1 half make 1 whole."
+ },
+ "youdo-4": {
+  "goal": "We find: how many equal parts make 1 whole.",
+  "steps": [
+   "Fourths: the whole has 4 equal parts.",
+   "Thirds: the whole has 3 equal parts.",
+   "All the equal parts make 1 whole.",
+   "So 4 fourths = 1 whole, and 3 thirds = 1 whole."
+  ],
+  "why": "A whole cut into fourths has 4 equal parts, and a whole cut into thirds has 3.",
+  "say": [
+   "All the equal parts",
+   "make 1 whole.",
+   "4 fourths make 1 whole.",
+   "3 thirds make 1 whole."
+  ],
+  "answer": "4 fourths = 1 whole, and 3 thirds = 1 whole."
+ },
+ "youdo-5": {
+  "goal": "We decide: are the shaded parts the same amount, true or false?",
+  "steps": [
+   "Check the wholes: the 2 squares are the same size.",
+   "Count the equal parts: 4 in one square, 3 in the other.",
+   "1 part is shaded in each: 1 fourth and 1 third.",
+   "More equal parts means smaller parts: 1 fourth is smaller.",
+   "So circle False: 1 fourth and 1 third are not the same amount."
+  ],
+  "why": "1 fourth and 1 third of the same size square are different sizes, so the shaded amounts are not the same.",
+  "say": [
+   "More equal parts means",
+   "smaller parts.",
+   "1 fourth and 1 third",
+   "are not the same."
+  ],
+  "answer": "False: one shaded part is 1 fourth and the other is 1 third.",
+  "pic": {
+   "fp": "b7q407",
+   "make": [
+    ["Take 2 paper squares, the same size. Fold one into 4 equal parts and one into 3.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[2, 0, 2, 4], [0, 2, 4, 2]]}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[1.3333333333333333, 0, 1.3333333333333333, 4], [2.6666666666666665, 0, 2.6666666666666665, 4]]}]}],
+    ["Cut out 1 part of each square.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "1 part"}, {"p": [[0, 0], [1.3333333333333333, 0], [1.3333333333333333, 4], [0, 4]], "t": "1 part"}]}],
+    ["Cut the long part in the middle.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]]}, {"p": [[0, 0], [1.3333333333333333, 0], [1.3333333333333333, 4], [0, 4]], "cut": [[0, 2, 1.3333333333333333, 2]]}]}],
+    ["Put its 2 pieces side by side. Look at the small square. Are they the same size?", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]]}, {"p": [[0, 0], [2.6666666666666665, 0], [2.6666666666666665, 2], [0, 2]], "cut": [[1.3333333333333333, 0, 1.3333333333333333, 2]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 squares. They are the same size. 1 part is shaded in each.", {"k": "own"}],
+    ["Count the equal parts in each square.", {"k": "own", "marks": [["t", 69, 152, "? parts", "r", 22], ["t", 247, 152, "? parts", "r", 22]], "crop": [0, 0, 316, 172]}],
+    ["There are 4 parts and 3 parts. What fraction of each square is shaded?", {"k": "own", "marks": [["t", 69, 152, "4 parts: ?", "r", 22], ["t", 247, 152, "3 parts: ?", "r", 22]], "crop": [0, 0, 316, 172]}],
+    ["One shows 1 fourth. One shows 1 third.", {"k": "own", "marks": [["t", 69, 152, "1 fourth", "r", 22], ["t", 247, 152, "1 third", "r", 22]], "crop": [0, 0, 316, 172]}],
+    ["Draw 2 bars, the same length. Shade 1 fourth and 1 third. Look where the shaded parts end.", [{"k": "own", "marks": [["t", 69, 152, "1 fourth", "r", 22], ["t", 247, 152, "1 third", "r", 22]], "crop": [0, 0, 316, 172], "h": 170}, {"k": "frac", "items": [[1, 4, "1/4"], [1, 3, "1/3", "g"]]}]],
+    ["So are the shaded parts the same amount? Circle True or False.", [{"k": "own", "marks": [["t", 69, 152, "1 fourth", "r", 22], ["t", 247, 152, "1 third", "r", 22]], "crop": [0, 0, 316, 172], "h": 220}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many thirds have no olives.",
+  "steps": [
+   "The pizza is cut into thirds: 3 thirds make the whole.",
+   "1 third has olives.",
+   "Count the thirds with no olives: 2.",
+   "So 2 thirds have no olives."
+  ],
+  "why": "1 third and 2 thirds make 3 thirds, the whole pizza, so 2 thirds have no olives.",
+  "say": [
+   "The whole is 3 thirds.",
+   "1 third has olives.",
+   "2 thirds have no olives."
+  ],
+  "answer": "2 thirds of the pizza have no olives."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 4 fourths less than 1 whole?",
+  "steps": [
+   "Count the equal parts of the bar: 4.",
+   "Count the shaded parts: 4.",
+   "All the parts are shaded. No part is white.",
+   "So circle No. 4 fourths = 1 whole."
+  ],
+  "why": "4 fourths is all 4 equal parts. It is not less than the whole.",
+  "say": [
+   "All 4 parts are shaded.",
+   "4 fourths make 1 whole.",
+   "Faisal is not right."
+  ],
+  "answer": "Faisal is not right: 4 fourths = 1 whole.",
+  "pic": {
+   "fp": "1q90r4l",
+   "make": [
+    ["Fold a paper strip into 4 equal parts. Each part is 1 fourth.", {"k": "frac", "items": [[0, 4]]}],
+    ["Color 1 fourth, 2 fourths, 3 fourths. Is the whole strip colored?", {"k": "frac", "items": [[3, 4]]}],
+    ["Color the last part. Now you have 4 fourths.", {"k": "frac", "items": [[4, 4, "4 fourths"]]}],
+    ["Put a strip that is not folded under it. Is the 4 fourths strip shorter?", {"k": "frac", "items": [[4, 4, "4 fourths"], [1, 1, "1 whole", "g"]]}]
+   ],
+   "see": [
+    ["Look at the bar. Faisal says 4 fourths is less than 1 whole.", {"k": "own"}],
+    ["Each part is 1 fourth. Count the shaded fourths.", {"k": "own", "marks": [["t", 42.5, 66, "?", "r", 28], ["t", 107.5, 66, "?", "r", 28], ["t", 172.5, 66, "?", "r", 28], ["t", 237.5, 66, "?", "r", 28]]}],
+    ["4 fourths are shaded. Is any part of the bar white?", {"k": "own", "marks": [["t", 42.5, 66, "1", "n", 32], ["t", 107.5, 66, "2", "n", 32], ["t", 172.5, 66, "3", "n", 32], ["t", 237.5, 66, "4", "n", 32]]}],
+    ["Draw 1 whole under the bar. Look where the 2 bars end.", {"k": "own", "marks": [["t", 42.5, 66, "1", "n", 32], ["t", 107.5, 66, "2", "n", 32], ["t", 172.5, 66, "3", "n", 32], ["t", 237.5, 66, "4", "n", 32], ["path", "M10,140 H270 V180 H10 Z", "n"], ["fill", 10, 140, 260, 40, "g"], ["t", 140, 160, "1 whole", "n", 22], ["line", 270, 122, 270, 184, "r"]], "crop": [0, 0, 280, 190]}],
+    ["So is 4 fourths less than 1 whole? Circle Yes or No. Then fill in the box.", [{"k": "own", "marks": [["t", 76, 150, "4 fourths =", "n", 24], ["t", 164, 150, "?", "r", 24], ["t", 222, 150, "whole", "n", 24]], "crop": [0, 0, 280, 170], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dirhams."
+  ],
+  "why": "50 + 25 + 10 = 85 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dirhams."
+  ],
+  "answer": "The total is 85 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: 7 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 7 tens in 10s. Touch each one.",
+   "So 7 tens is 70."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50, 60, 70: 7 tens is 70.",
+  "say": [
+   "Count in 10s.",
+   "Count 7 tens.",
+   "7 tens is 70."
+  ],
+  "answer": "7 tens is 70."
+ },
+ "warm-1": {
+  "goal": "We find: 83 − 35.",
+  "steps": [
+   "Write 83 over 35, ones under ones.",
+   "Ones: 3 is less than 5. Exchange 1 ten: 13 − 5 = 8.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "So 83 − 35 = 48."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 5 = 8.",
+   "83 − 35 = 48."
+  ],
+  "answer": "83 − 35 = 48."
+ },
+ "pre-0": {
+  "goal": "We decide: are the parts of the circle equal?",
+  "steps": [
+   "Equal parts are all the same size.",
+   "Put a copy of part 1 on top of part 2.",
+   "It does not cover all of part 2. Part 2 is bigger.",
+   "So circle No. The parts are not equal."
+  ],
+  "why": "The parts of the circle are different sizes.",
+  "say": [
+   "Equal means the same size.",
+   "These parts are different sizes.",
+   "The parts are not equal."
+  ],
+  "answer": "No. The parts of the circle are not equal.",
+  "pic": {
+   "fp": "1wf22eq",
+   "see": [
+    ["Look at the 3 parts of the circle. Do they look the same size?", {"k": "own", "marks": [["t", 76, 36, "1", "n", 18], ["t", 66, 82, "2", "n", 18], ["t", 27, 48, "3", "n", 18]], "h": 260}],
+    ["Compare part 1 and part 2. Put a copy of part 1 on top of part 2. Does it fit?", [{"k": "own", "marks": [["t", 76, 36, "1", "n", 18], ["t", 66, 82, "2", "n", 18], ["t", 27, 48, "3", "n", 18], ["path", "M54,54 L54,6 A48,48 0 0 1 102,54 Z", "r"], ["arrow", 92, 34, 92, 66, "r"]], "h": 260}]],
+    ["The red copy does not cover all of part 2. Part 2 is bigger.", {"k": "own", "marks": [["t", 76, 36, "1", "n", 18], ["t", 66, 82, "2", "n", 18], ["t", 27, 48, "3", "n", 18], ["path", "M54,54 L102,54 A48,48 0 0 1 54,102 Z", "r"]], "h": 260}],
+    ["So are all the parts equal? Circle Yes or No.", [{"k": "own", "marks": [["t", 76, 36, "1", "n", 18], ["t", 66, 82, "2", "n", 18], ["t", 27, 48, "3", "n", 18]], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ }
+}

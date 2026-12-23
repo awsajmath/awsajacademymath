@@ -8,6 +8,7 @@
   "digit_cards",
   "ruler",
   "string",
+  "nonstandard_units",
   "shapes_2d",
   "geoboard",
   "tiles",
@@ -28,17 +29,17 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 2 hoops (or string circles) on the table: triangles and squares.",
+   "example": "Put 2 hoops on the table: triangles and squares.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 13)",
     "1 · ★",
     "2 · ★★",
     "You Do (slide 17)",
-    "You Do (slide 18)",
-    "... 3 more"
+    "... 4 more"
    ]
   },
   {
@@ -51,10 +52,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count the sides of each. Put a number card under it.",
+   "example": "Put a number card under each tile.",
    "sources": [
-    "We Do (slide 12)",
-    "You Do (slide 19)"
+    "We Do (slide 12)"
    ]
   },
   {
@@ -82,13 +82,24 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 2 hoops (or string circles) on the table: triangles and squares.",
+   "example": "Flat shape tiles, two hoops or circles of string, a feely bag.",
    "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 11)",
-    "1 · ★",
-    "You Do (slide 17)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "nonstandard_units",
+   "item": "Small objects to measure with (paper clips, blocks, hand spans)",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "paper clip strip cards",
+   "used_in": "lesson",
+   "example": "Lay a craft stick along each side of a shape and count.",
+   "sources": [
+    "You Do (slide 22)"
    ]
   },
   {
@@ -116,7 +127,7 @@
    "type": "real",
    "print_instead": "dot paper",
    "used_in": "lesson",
-   "example": "Make 2 shapes on a geoboard (or with 4 sticks each).",
+   "example": "Stretch a band around 4 pegs on a geoboard.",
    "sources": [
     "You Do (slide 20)"
    ]
@@ -141,7 +152,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 10 more"
+    "... 9 more"
    ]
   },
   {

@@ -72,9 +72,9 @@ L = dict(
     ido=[
         dict(prompt=SYM, svg=tabs(65, 25), work=eq("65 {S} 25"), a="65 > 25",
              notes="SAY: 'Look at the tens column only. 6 tens and 2 tens.' THINK ALOUD: '6 tens is more, so 65 is greater. I do not need the ones.' Write &gt;; trace the open side towards 65."),
-        dict(prompt="Tiny says: “18 is greater than 81, because 8 ones is more than 1 one.” Circle True or False.", svg=tabs(18, 81), work=TF + eq("81 {S} 18"),
+        dict(prompt="Wafa says: “18 is greater than 81, because 8 ones is more than 1 one.” Circle True or False.", svg=tabs(18, 81), work=TF + eq("81 {S} 18"),
              a="False. 81 has 8 tens, 18 has 1 ten. 81 > 18.",
-             notes="ASK: 'What did Tiny compare?' (the ones). SAY: 'We compare the tens first. 8 tens is more than 1 ten.' Write 81 &gt; 18."),
+             notes="ASK: 'What did Wafa compare?' (the ones). SAY: 'We compare the tens first. 8 tens is more than 1 ten.' Write 81 &gt; 18."),
     ],
     wedo=[
         dict(prompt="Find 41 and 38 on the number line. Compare them.", svg=nl(35, 45, 10, labels="all", dots=[41, 38], W=520, fs=30), work=ph(41, 38),
@@ -98,7 +98,7 @@ L = dict(
         dict(stars=2, wide=True, prompt=SYM, work=eqs("50 {S} 50 + 7", "40 + 5 {S} 45", "10 + 20 {S} 10 + 16"), a="50 < 57 · 45 = 45 · 30 > 26"),
         dict(stars=3, prompt="“I am greater than 32 and less than 35.” Write the numbers I could be.", svg=nl(30, 40, 10, labels="all", **W),
              work=eq("I could be {S} or {S}."), a="33 or 34"),
-        dict(stars=3, prompt="Tiny says: “2 tens and 13 ones is less than 3 tens.” Circle True or False.", work=TF + lines(1),
+        dict(stars=3, prompt="Faisal says: “2 tens and 13 ones is less than 3 tens.” Circle True or False.", work=TF + lines(1),
              a="False. 2 tens and 13 ones is 33. 33 > 30."),
     ],
     exit=[
@@ -121,7 +121,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = look at which is more</li><li><b>greater than (&gt;)</b> = more</li><li><b>less than (&lt;)</b> = fewer</li></ul>
 <h4>Teacher words</h4><ul><li>“Which number has more tens?”</li><li>“The tens are the same. What do we look at now?”</li><li>“Read it aloud: 65 is greater than 25.”</li></ul>
 <h4>Routine</h4><p>Tens first, then ones. Say the sentence, then write the symbol. Choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Recap on a line: further right is greater.</li><li>65 and 25: the tens decide.</li><li>Tiny compares the ones: why it is wrong.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Recap on a line: further right is greater.</li><li>65 and 25: the tens decide.</li><li>Wafa compares the ones: why it is wrong.</li></ol>
 <h4>Watch for</h4><ul><li><b>Compares the ones first:</b> “Tens first. Cover the ones.”</li><li><b>Reverses the symbol:</b> “The open side faces the greater number.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the sentence, partner B writes the symbol. Swap each time.</p>
 <h4>Watch for</h4><ul><li><b>Same tens, then stops:</b> “The tens are the same. Now look at the ones.”</li><li><b>Compares 60 + 7 with 87 as 60 and 87 only:</b> “Work out 60 + 7 first.”</li></ul>
@@ -129,7 +129,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Write both numbers in a Tens | Ones table.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line and a Tens | Ones table on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: tens first, then ones, say the words, write the symbol. Leave the sums and the tens and ones words (★★) and the reasoning (★★★) until symbols are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>93 &gt; 39 and 62 &lt; 69. Shows: tens first, then ones when tens are the same.</li><li>9 tens is greater. Shows: compares tens and ones words.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>93 &gt; 39 and 62 &lt; 69. Shows: tens first, then ones when tens are the same.</li></ul>
 <h4>Show call</h4><p>Show 74 and 77. “Which is less? How do you know?” (74, because the tens are the same and 4 ones is less than 7 ones.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is greater than ___.” “___ is less than ___.” “___ is equal to ___.”</p><h4>Support</h4><p>A Tens | Ones table, a 0 to 100 line and rods and cubes on the tables.</p>""",
@@ -155,9 +155,9 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we compare 65 and 25. We look at the tens first.", point="The tens decide.", say="“6 tens is more than 2 tens.”", student="“65 is greater than 25.”",
         ell="Frame: “___ is greater than ___.”", tier2="Cover the ones column.",
         watch="Saying equal because both end in 5. Response: “Look at the tens.”"),
-    _gd(intro="In this problem we check Tiny. Tiny compares 18 and 81.", point="Spot the error: comparing the ones first.", say="“What did Tiny compare? What should we compare?”", student="“False. 81 is greater than 18.”",
+    _gd(intro="In this problem we check Wafa. Wafa compares 18 and 81.", point="Spot the error: comparing the ones first.", say="“What did Wafa compare? What should we compare?”", student="“False. 81 is greater than 18.”",
         ell="Teach “true” (thumbs up) and “false” (thumbs down).", tier2="Build 18 and 81 with rods.",
-        watch="Agreeing with Tiny. Response: “How many tens in 81?”"),
+        watch="Agreeing with Wafa. Response: “How many tens in 81?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we compare 41 and 38 on a number line.", point="Compare across a ten on a line.", say="“Which is further along?”", student="“41 is greater than 38.”",
@@ -195,7 +195,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find a number between 32 and 35.", point="★★★ Find numbers between two numbers.", steps="1. Find 32 on the line. 2. Find 35. 3. The numbers between are 33 and 34. 4. Write them.",
         tell="“Greater than 32 means after 32.”", ell="Frame: “I could be ___.”", tier2="Point to each mark.",
         watch="Writing 32 or 35. Response: “Is 35 less than 35?”", reveals="Uses both conditions. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny. Tiny talks about 2 tens and 13 ones.", point="★★★ Reason with extra ones.", steps="1. 13 ones is 1 ten and 3 ones. 2. 2 tens and 1 ten is 3 tens. 3. So it is 33. 4. 33 is greater than 30: false.",
+    _gd(intro="In this problem we check Faisal. Faisal talks about 2 tens and 13 ones.", point="★★★ Reason with extra ones.", steps="1. 13 ones is 1 ten and 3 ones. 2. 2 tens and 1 ten is 3 tens. 3. So it is 33. 4. 33 is greater than 30: false.",
         tell="“10 ones make a ten.”", ell="Frame: “False, because it is ___.”", tier2="Build with rods and cubes; swap 10 cubes for a rod.",
         watch="Saying true because 2 tens &lt; 3 tens. Response: “Make a ten from the 13 ones.”", reveals="Regroups ones into a ten. Skip if overloaded."),
 ]): p["guide"] = g
@@ -262,7 +262,7 @@ _sup(L["prereq"][2], **_c(14, 20))
 _settools(L["ido"][0], [CM(65, 25), PV(65), PV(25)])
 _sup(L["ido"][0], **_c(65, 25))
 _settools(L["ido"][1], [CM(81, 18), B(18), B(81)])
-_sup(L["ido"][1], **_c(81, 18) | dict(say="“81 has 8 tens. 18 has 1 ten. Tiny compared the ones first, so Tiny is wrong.”"))
+_sup(L["ido"][1], **_c(81, 18) | dict(say="“81 has 8 tens. 18 has 1 ten. Wafa compared the ones first, so Wafa is wrong.”"))
 _settools(L["wedo"][0], [{"k": "numberline", "from": 35, "to": 45, "labels": "all", "marks": [38, 41]}, CM(41, 38)])
 _sup(L["wedo"][0], **_c(41, 38))
 _settools(L["wedo"][1], [CM(47, 91), CM(47, 39), CM(47, 45)])

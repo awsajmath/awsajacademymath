@@ -1,0 +1,529 @@
+{
+ "pre-0": {
+  "goal": "We find: 13 ÷ 4 = ? r ?",
+  "steps": [
+   "Ring groups of 4: 4, 8, 12.",
+   "The dots left cannot make a group of 4.",
+   "So 3 rings, 1 left over. 13 ÷ 4 = 3 r 1."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "13 ÷ 4 = 3 r 1."
+  ],
+  "answer": "13 ÷ 4 = 3 r 1."
+ },
+ "ido-0": {
+  "goal": "We find: how many triangles 17 sticks make and how many sticks are left.",
+  "steps": [
+   "Draw 17 dots. Ring 3 at a time.",
+   "Count in 3s as you ring: 3, 6, 9, 12, 15.",
+   "The dots left cannot make a group of 3.",
+   "So 17 ÷ 3 = 5 r 2. 5 triangles, 2 sticks left."
+  ],
+  "why": "Each ring is a group of 3. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 3.",
+   "Count the rings.",
+   "Count the dots left.",
+   "17 ÷ 3 = 5 r 2."
+  ],
+  "answer": "17 ÷ 3 = 5 r 2. 5 triangles, 2 sticks left."
+ },
+ "ido-1": {
+  "goal": "We find: 6,253 ÷ 4 = ? r ?",
+  "steps": [
+   "Write 6,253 under the division bar and 4 in front.",
+   "Thousands: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
+   "Hundreds: 22 ÷ 4 = 5 r 2. Write 5 above. Exchange: 2 small before the next digit.",
+   "Tens: 25 ÷ 4 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
+   "Ones: 13 ÷ 4 = 3 r 1. Write 3 above. 1 is left: write r 1.",
+   "So 6,253 ÷ 4 = 1,563 r 1."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "6,253 ÷ 4 = 1,563 r 1."
+  ],
+  "answer": "6,253 ÷ 4 = 1,563 r 1."
+ },
+ "wedo-0": {
+  "goal": "We find: 2,357 ÷ 3 = ? r ?",
+  "steps": [
+   "Write 2,357 under the division bar and 3 in front.",
+   "Thousands: 2 is less than 3. Leave its box empty. Start with 23.",
+   "Hundreds: 23 ÷ 3 = 7 r 2. Write 7 above. Exchange: 2 small before the next digit.",
+   "Tens: 25 ÷ 3 = 8 r 1. Write 8 above. Exchange: 1 small before the next digit.",
+   "Ones: 17 ÷ 3 = 5 r 2. Write 5 above. 2 is left: write r 2.",
+   "So 2,357 ÷ 3 = 785 r 2."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "2,357 ÷ 3 = 785 r 2."
+  ],
+  "answer": "2,357 ÷ 3 = 785 r 2."
+ },
+ "wedo-1": {
+  "goal": "We find: 9,743 ÷ 6 = ? r ?",
+  "steps": [
+   "Write 9,743 under the division bar and 6 in front.",
+   "Thousands: 9 ÷ 6 = 1 r 3. Write 1 above. Exchange: 3 small before the next digit.",
+   "Hundreds: 37 ÷ 6 = 6 r 1. Write 6 above. Exchange: 1 small before the next digit.",
+   "Tens: 14 ÷ 6 = 2 r 2. Write 2 above. Exchange: 2 small before the next digit.",
+   "Ones: 23 ÷ 6 = 3 r 5. Write 3 above. 5 is left: write r 5.",
+   "So 9,743 ÷ 6 = 1,623 r 5."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "9,743 ÷ 6 = 1,623 r 5."
+  ],
+  "answer": "9,743 ÷ 6 = 1,623 r 5."
+ },
+ "wedo-3": {
+  "goal": "We find: how many minibuses are needed for 254 students.",
+  "steps": [
+   "Write 254 under the bar and 8 in front.",
+   "Hundreds: 2 is less than 8. Leave its box empty. Start with 25.",
+   "Tens: 25 ÷ 8 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+   "Ones: 14 ÷ 8 = 1 r 6. Write 1 above. 6 is left: write r 6.",
+   "Do the students left over need a minibus? Yes. Add 1 more minibus.",
+   "So 254 ÷ 8 = 31 r 6. 32 minibuses are needed."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "32 minibuses are needed."
+  ],
+  "answer": "254 ÷ 8 = 31 r 6. 32 minibuses are needed."
+ },
+ "youdo-0": {
+  "goal": "We find: 27 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw 27 dots. Ring 4 at a time.",
+   "Count in 4s as you ring: 4, 8, 12, 16, 20, 24.",
+   "The dots left cannot make a group of 4.",
+   "So 6 rings, 3 left over. 27 ÷ 4 = 6 r 3."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "27 ÷ 4 = 6 r 3."
+  ],
+  "answer": "27 ÷ 4 = 6 r 3."
+ },
+ "youdo-1": {
+  "goal": "We find: 3,947 ÷ 3 = ? r ?",
+  "steps": [
+   "Write 3,947 under the division bar and 3 in front.",
+   "Thousands: 3 ÷ 3 = 1. Write 1 above.",
+   "Hundreds: 9 ÷ 3 = 3. Write 3 above.",
+   "Tens: 4 ÷ 3 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
+   "Ones: 17 ÷ 3 = 5 r 2. Write 5 above. 2 is left: write r 2.",
+   "So 3,947 ÷ 3 = 1,315 r 2."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "3,947 ÷ 3 = 1,315 r 2."
+  ],
+  "answer": "3,947 ÷ 3 = 1,315 r 2."
+ },
+ "youdo-3": {
+  "goal": "We find: 7,415 ÷ 8 = ? r ?",
+  "steps": [
+   "Write 7,415 under the division bar and 8 in front.",
+   "Thousands: 7 is less than 8. Leave its box empty. Start with 74.",
+   "Hundreds: 74 ÷ 8 = 9 r 2. Write 9 above. Exchange: 2 small before the next digit.",
+   "Tens: 21 ÷ 8 = 2 r 5. Write 2 above. Exchange: 5 small before the next digit.",
+   "Ones: 55 ÷ 8 = 6 r 7. Write 6 above. 7 is left: write r 7.",
+   "So 7,415 ÷ 8 = 926 r 7."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "7,415 ÷ 8 = 926 r 7."
+  ],
+  "answer": "7,415 ÷ 8 = 926 r 7."
+ },
+ "youdo-6": {
+  "goal": "We find: how many full packs and how many bottles are not packed.",
+  "steps": [
+   "Thousands: 6 ÷ 6 = 1. Write 1 above.",
+   "Hundreds: 4 ÷ 6 = 0 r 4. Write 0 above. Exchange: 4 small before the next digit.",
+   "Tens: 48 ÷ 6 = 8. Write 8 above.",
+   "Ones: 5 ÷ 6 = 0 r 5. Write 0 above. 5 is left: write r 5.",
+   "Do the bottles left over fill a pack? No. They are left over.",
+   "So 6,485 ÷ 6 = 1,080 r 5. 1,080 full packs. 5 bottles are not packed."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "6,485 ÷ 6 = 1,080 r 5."
+  ],
+  "answer": "6,485 ÷ 6 = 1,080 r 5. 1,080 full packs. 5 bottles are not packed."
+ },
+ "exit-0": {
+  "goal": "We find: 8,407 ÷ 4 = ? r ?",
+  "steps": [
+   "Write 8,407 under the division bar and 4 in front.",
+   "Thousands: 8 ÷ 4 = 2. Write 2 above.",
+   "Hundreds: 4 ÷ 4 = 1. Write 1 above.",
+   "Tens: 0 ÷ 4 = 0. Write 0 above.",
+   "Ones: 7 ÷ 4 = 1 r 3. Write 1 above. 3 is left: write r 3.",
+   "So 8,407 ÷ 4 = 2,101 r 3."
+  ],
+  "why": "We divide each place from the left. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "8,407 ÷ 4 = 2,101 r 3."
+  ],
+  "answer": "8,407 ÷ 4 = 2,101 r 3.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [-1, -1, -1, -1, -1, -1]
+ },
+ "youdo-2": {
+  "goal": "We find: 5,862 ÷ 5 = ? r ?",
+  "steps": [
+   "Write 5,862 under the division bar and 5 in front.",
+   "Thousands: 5 ÷ 5 = 1. Write 1 above.",
+   "Hundreds: 8 ÷ 5 = 1 r 3. Write 1 above. Exchange: 3 small before the next digit.",
+   "Tens: 36 ÷ 5 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",
+   "Ones: 12 ÷ 5 = 2 r 2. Write 2 above. 2 is left: write r 2.",
+   "So 5,862 ÷ 5 = 1,172 r 2."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "5,862 ÷ 5 = 1,172 r 2."
+  ],
+  "answer": "5,862 ÷ 5 = 1,172 r 2."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 63 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 63: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "Count the jumps: 9.",
+   "So 63 ÷ 7 = 9."
+  ],
+  "why": "9 × 7 = 63.",
+  "say": [
+   "How many 7s in 63?",
+   "63 ÷ 7 = 9."
+  ],
+  "answer": "63 ÷ 7 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 785 rounded to the nearest 100.",
+  "steps": [
+   "785 is between 700 and 800.",
+   "Mark halfway: 750.",
+   "785 is after halfway.",
+   "785 is nearer 800 than 700.",
+   "So 785 rounds to 800."
+  ],
+  "why": "785 is after halfway, 750, so it is nearer 800.",
+  "say": [
+   "785 is between 700 and 800.",
+   "It is after halfway.",
+   "785 rounds to 800."
+  ],
+  "answer": "785 rounds to 800."
+ },
+ "pre-1": {
+  "goal": "We decide: is 848 ÷ 4 = 212 true or false?",
+  "steps": [
+   "8 hundreds ÷ 4 = 2 hundreds.",
+   "4 tens ÷ 4 = 1 ten. 8 ones ÷ 4 = 2 ones.",
+   "That is 212, and 0 is left over.",
+   "So 848 ÷ 4 = 212 is true."
+  ],
+  "why": "Each column shares into 4 equal rows with none left over.",
+  "say": [
+   "Share the hundreds, tens and ones.",
+   "Each row is 212.",
+   "It is true."
+  ],
+  "answer": "True. 848 ÷ 4 = 212.",
+  "pic": {
+   "fp": "1h1hzxe",
+   "see": [
+    ["Make 848 with counters: 8 hundreds, 4 tens, 8 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 4, "O": 8}]}],
+    ["Share each column into 4 equal rows. Start with the hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 1, "O": 2}, {"H": 2, "T": 1, "O": 2}, {"H": 2, "T": 1, "O": 2}, {"H": 2, "T": 1, "O": 2}]}],
+    ["So read one row. Circle True if it is 212 and no counter is left over.", "="]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the divisor in 85 ÷ 5.",
+  "steps": [
+   "85 is the number we share.",
+   "The divisor comes after the ÷ sign. We divide by it.",
+   "So the divisor is 5. Circle 5."
+  ],
+  "why": "The divisor tells how many equal parts we make.",
+  "say": [
+   "We share 85.",
+   "We divide by 5.",
+   "5 is the divisor."
+  ],
+  "answer": "The divisor is 5.",
+  "pic": {
+   "fp": "nke0uv",
+   "see": [
+    ["Draw one bar for all: 85. This is the number we share.", {"k": "bar", "rows": [{"top": "85", "parts": [[85, "", "w"]]}]}],
+    ["The divisor tells how many equal parts to cut. Cut the bar.", {"k": "bar", "rows": [{"top": "85", "n": [5, 17, "", "o"]}]}],
+    ["So circle the number that we divide by.", [{"k": "bar", "rows": [{"top": "85", "n": [5, 17, "", "o"]}]}, {"k": "eq", "rows": ["85 ÷ 5"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the greatest remainder for ÷ 7, ÷ 4 and ÷ 9.",
+  "steps": [
+   "A remainder is always less than the divisor.",
+   "The greatest remainder is 1 less than the divisor.",
+   "Take 1 away from each divisor.",
+   "So 7 − 1 = 6, 4 − 1 = 3 and 9 − 1 = 8. The greatest remainders are 6, 3 and 8."
+  ],
+  "why": "If we have as many left as the divisor, we can make one more group.",
+  "say": [
+   "The remainder is less than the divisor.",
+   "The greatest is 1 less."
+  ],
+  "answer": "The greatest remainders are 6 for ÷ 7, 3 for ÷ 4 and 8 for ÷ 9.",
+  "pic": {
+   "fp": "1fl7k64",
+   "make": [
+    ["Make a group of 7 counters. Put 1 more at the side. 1 is left over.", {"k": "grp", "n": 1, "left": 1, "each": 7}],
+    ["Put more at the side, one at a time. 5 are left over. Is it a full group of 7 yet?", {"+": 1, "left": 5}],
+    ["Stop when 7 are at the side. They make a new group. Now 0 are left over.", {"k": "grp", "n": 2, "each": 7}],
+    ["Do the same with groups of 4 and groups of 9. How many can stay at the side?", [{"k": "grp", "n": 1, "left": 1, "each": 4}, {"k": "grp", "n": 1, "left": 1, "each": 9}]]
+   ],
+   "see": [
+    ["Count in 7s. At the end of each jump, the remainder is 0.", {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"]]}],
+    ["Look from 14 to 21. The remainder grows by 1 each time. Then it is 0 again.", {"k": "line", "lo": 14, "hi": 21, "step": 1, "lab": 1, "pts": [[14, "r 0", "g"], [15, "r 1", "r"], [16, "r 2", "r"], [17, "r 3", "r"], [18, "r 4", "r"], [19, "r 5", "r"], [20, "?", "r"], [21, "r 0", "g"]]}],
+    ["Do the same for ÷ 4. Look from 8 to 12.", {"k": "line", "lo": 8, "hi": 12, "step": 1, "lab": 1, "pts": [[8, "r 0", "g"], [9, "r 1", "r"], [10, "r 2", "r"], [11, "?", "r"], [12, "r 0", "g"]]}],
+    ["Do the same for ÷ 9. Look from 18 to 27.", {"k": "line", "lo": 18, "hi": 27, "step": 1, "lab": 1, "pts": [[18, "r 0", "g"], [19, "r 1", "r"], [20, "r 2", "r"], [21, "r 3", "r"], [22, "r 4", "r"], [23, "r 5", "r"], [24, "r 6", "r"], [25, "r 7", "r"], [26, "?", "r"], [27, "r 0", "g"]]}],
+    ["So write the last remainder before each new group.", {"k": "tab", "head": ["Divide by", "Greatest remainder"], "rows": [["7", "?"], ["4", "?"], ["9", "?"]]}]
+   ]
+  },
+  "fill": ["6", "3", "8"]
+ },
+ "youdo-4": {
+  "goal": "We find: which answer is definitely wrong.",
+  "steps": [
+   "The remainder must be less than the divisor.",
+   "A: ÷ 4, remainder 3. 3 is less than 4. It could be right.",
+   "B: ÷ 3, remainder 5. 5 is more than 3. It is too big.",
+   "C: ÷ 7, remainder 4. 4 is less than 7. It could be right.",
+   "So B is wrong because a remainder of 5 is too big for ÷ 3."
+  ],
+  "why": "With 5 left over, we can still make another group of 3.",
+  "say": [
+   "The remainder is less than the divisor.",
+   "5 is more than 3.",
+   "B is wrong."
+  ],
+  "answer": "B is wrong because a remainder of 5 is too big when we divide by 3.",
+  "pic": {
+   "fp": "d7chfy",
+   "make": [
+    ["A divides by 4 and has 3 left. Put 3 counters on 4 places. Is the group full?", {"k": "arr", "r": 1, "c": 4, "on": 3, "side": "A"}],
+    ["B divides by 3 and has 5 left. Take 5 counters. Can you make a group of 3?", {"k": "arr", "r": 1, "c": 5, "cuts": [3], "side": "B"}],
+    ["C divides by 7 and has 4 left. Put 4 counters on 7 places. Is the group full?", {"k": "arr", "r": 1, "c": 7, "on": 4, "side": "C"}]
+   ],
+   "see": [
+    ["Do not divide. Look only at the divisor and the remainder.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}],
+    ["A: draw a bar for 1 group of 4 and a bar for the 3 left over.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[4, "4", "b"]]}, {"lab": "left over", "parts": [[3, "3", "o"]]}]}],
+    ["B: draw 1 group of 3 and the 5 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[3, "3", "b"]]}, {"lab": "left over", "parts": [[5, "5", "o"]]}]}],
+    ["C: draw 1 group of 7 and the 4 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[7, "7", "b"]]}, {"lab": "left over", "parts": [[4, "4", "o"]]}]}],
+    ["So write the letter where another group still fits. Say why.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers with remainder 1 when we divide by 5.",
+  "steps": [
+   "Numbers in the 5s end in 0 or 5.",
+   "1 more ends in 1 or 6. These have remainder 1.",
+   "4,326 ends in 6. Yes. 6,781 and 3,551 end in 1. Yes.",
+   "2,105 ends in 5: remainder 0. 1,232 ends in 2: remainder 2. No.",
+   "So circle 4,326, 6,781 and 3,551."
+  ],
+  "why": "All the tens divide by 5 exactly. Only the ones can leave a remainder.",
+  "say": [
+   "5s end in 0 or 5.",
+   "1 more ends in 1 or 6.",
+   "Look at the ones digit."
+  ],
+  "answer": "4,326, 6,781 and 3,551 have a remainder of 1.",
+  "pic": {
+   "fp": "1sevwnc",
+   "make": [
+    ["Take 16 cubes. Make groups of 5. 1 cube is left over.", {"k": "grp", "n": 3, "left": 1, "as": "cube", "each": 5}],
+    ["Take 21 cubes. Make groups of 5. 1 cube is left over again.", {"k": "grp", "n": 4, "left": 1, "as": "cube", "each": 5}],
+    ["Put these number cards on the table. All have remainder 1. Look at the ones digits.", {"k": "cards", "items": ["16", "21", "26", "31"]}]
+   ],
+   "see": [
+    ["Shade the numbers in the 5s. They end in 5 or 0.", {"k": "sq100", "nums": true, "upto": 50, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]}],
+    ["Ring the numbers that are 1 more. They have remainder 1. Look at the ones digits.", {"+": 1, "ring": [6, 11, 16, 21, 26, 31, 36, 41, 46]}],
+    ["Look at the numbers on the card. Only the ones digit tells the remainder for ÷ 5.", {"k": "pv", "cols": "Th H T O", "rows": ["4,326", "2,105", "6,781", "1,232", "3,551"], "hl": ["O"]}],
+    ["So circle every number that is 1 more than a number in the 5s.", {"k": "cards", "items": ["4,326", "2,105", "6,781", "1,232", "3,551"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a number from 300 to 330 with remainder 2 when we divide by 7.",
+  "steps": [
+   "Count in 7s near 300: 301, 308, 315, 322.",
+   "301 is 7 × 43. It has remainder 0.",
+   "Remainder 2 means 2 more than a number in the 7s.",
+   "So 301 + 2 = 303. 303 ÷ 7 = 43 r 2."
+  ],
+  "why": "2 more than a number in the 7s leaves 2 over.",
+  "say": [
+   "Count in 7s near 300.",
+   "Add 2.",
+   "303 has remainder 2."
+  ],
+  "answer": "One number is 303: 303 ÷ 7 = 43 r 2.",
+  "pic": {
+   "fp": "1ag28ai",
+   "make": [
+    ["Make 2 groups of 7 counters. Put 2 more at the side. That is remainder 2.", {"k": "grp", "n": 2, "left": 2, "each": 7}],
+    ["Remainder 2 means 2 more than a number in the 7s. Put out the 7s near 300.", {"k": "cards", "items": ["294", "301", "308", "315", "322", "329"]}],
+    ["Pick one card. Put 2 counters next to it. Add them. Is it from 300 to 330?", [{"k": "cards", "items": ["315"]}, {"k": "arr", "r": 1, "c": 2}]]
+   ],
+   "see": [
+    ["Draw a line. Count in 7s near 300. The green part is from 300 to 330.", {"k": "line", "lo": 294, "hi": 336, "step": 7, "lab": 7, "shade": [[300, 330, "g"]]}],
+    ["Zoom in on 301. It is in the 7s. Jump 2 more. This place has remainder 2.", {"k": "line", "lo": 300, "hi": 309, "step": 1, "lab": [301, 308], "shade": [[300, 309, "g"]], "jumps": [[301, 303, "+ 2"]], "pts": [[303, "?", "r"]]}],
+    ["Jump 2 more from other numbers in the 7s too. Stay in the green.", {"k": "line", "lo": 294, "hi": 336, "step": 7, "lab": 7, "shade": [[300, 330, "g"]], "jumps": [[301, 303, null], [308, 310, null], [315, 317, null], [322, 324, null]], "pts": [[303, "?", "r"], [310, "?", "r"], [317, "?", "r"], [324, "?", "r"]]}],
+    ["So choose one ? and write its number.", [{"k": "line", "lo": 294, "hi": 336, "step": 7, "lab": 7, "shade": [[300, 330, "g"]], "jumps": [[301, 303, null], [308, 310, null], [315, 317, null], [322, 324, null]], "pts": [[303, "?", "r"], [310, "?", "r"], [317, "?", "r"], [324, "?", "r"]]}, {"k": "eq", "rows": ["? ÷ 7 = _ r 2"]}]]
+   ],
+   "write": [
+    {"k": "line", "lo": 294, "hi": 336, "step": 7, "lab": 7, "shade": [[300, 330, "g"]]},
+    {"k": "line", "lo": 300, "hi": 309, "step": 1, "lab": [301, 308], "shade": [[300, 309, "g"]], "jumps": [[301, 303, "+ 2"]], "pts": [[303, "?", "r"]]},
+    {"k": "line", "lo": 294, "hi": 336, "step": 7, "lab": 7, "shade": [[300, 330, "g"]], "jumps": [[301, 303, null], [308, 310, null], [315, 317, null], [322, 324, null]], "pts": [[303, "?", "r"], [310, "?", "r"], [317, "?", "r"], [324, "?", "r"]]},
+    [{"k": "line", "lo": 300, "hi": 309, "step": 1, "lab": [301, 308], "shade": [[300, 309, "g"]], "jumps": [[301, 303, "+ 2"]], "pts": [[303, "303", "b"]]}, {"k": "gk", "p": [["eq", "{b:303} ÷ 7 = {b:43} r 2", 36]]}]
+   ]
+  },
+  "note": "Many answers are possible: 303, 310, 317 or 324."
+ },
+ "warm-3": {
+  "goal": "We find: the total of the 5 coins.",
+  "steps": [
+   "0.50 is 50 dirhams. 0.25 is 25 dirhams.",
+   "Add the 2 biggest coins: 50 + 25 = 75 dirhams.",
+   "Add the 3 small coins: 10 + 5 + 5 = 20 dirhams.",
+   "So 75 + 20 = 95 dirhams. The total is QR 0.95."
+  ],
+  "why": "Start with the biggest coins. Then add the small ones.",
+  "say": [
+   "50 and 25 is 75.",
+   "Add 20 more dirhams."
+  ],
+  "answer": "The total is QR 0.95.",
+  "pic": {
+   "fp": "1nm2bo9",
+   "see": [
+    ["Read the value of each coin. 0.50 is 50 dirhams. Start with the biggest coin.", {"k": "own", "marks": []}],
+    ["Add the 2 biggest coins. 50 + 25 = ?", [{"k": "own", "marks": [["path", "M2,1 L148,1 L148,69 L2,69 Z", "y"]], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 100], "u": " dh", "jumps": [[0, 50, "50"], [50, 75, "25"]], "ask": [75]}]],
+    ["50 + 25 = 75 dirhams.", [{"k": "own", "marks": [["path", "M2,1 L148,1 L148,69 L2,69 Z", "y"]], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75, 100], "u": " dh", "jumps": [[0, 50, "50"], [50, 75, "25"]]}]],
+    ["So add the 3 small coins to 75. Then write the total in riyals.", [{"k": "own", "marks": [["path", "M155,1 L354,1 L354,69 L155,69 Z", "y"]], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "u": " dh", "jumps": [[0, 50, "50"], [50, 75, "25"], [75, 85, "10"], [85, 90, "5"], [90, 95, "5"]], "ask": [95]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    3
+   ]
+  },
+  "fill": ["95 dh"]
+ },
+ "ido-2": {
+  "goal": "We decide: is Mo right that 4,628 ÷ 5 = 924 r 8?",
+  "steps": [
+   "The remainder 8 is more than 5. There is 1 more group of 5.",
+   "46 hundreds ÷ 5 = 9 r 1.",
+   "12 tens ÷ 5 = 2 r 2.",
+   "Now there are 28 ones to divide by 5.",
+   "So 28 ÷ 5 = 5 r 3. The answer is No. 4,628 ÷ 5 = 925 r 3."
+  ],
+  "why": "The remainder is always less than the number we divide by.",
+  "say": [
+   "8 is more than 5.",
+   "Make 1 more group.",
+   "The remainder must be less than 5."
+  ],
+  "answer": "No. The remainder 8 is too big. 4,628 ÷ 5 = 925 r 3.",
+  "pic": {
+   "fp": "7hm984",
+   "make": [
+    ["Mo makes 5 groups of 924. There are 8 left over. Look at the 8.", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "924", "left": 8}],
+    ["Take 8 cubes for the 8 left over. Can each of the 5 groups get 1 more?", {"k": "arr", "r": 1, "c": 8, "as": "cube", "top": "8 left over"}],
+    ["Give 1 cube to each group. That uses 5 cubes. How many are left now?", {"k": "bar", "rows": [{"top": "8", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [3, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Read Mo's answer. Look at the remainder. It is 8.", {"k": "own", "marks": [["ring", 207, 62, 30, 33]]}],
+    ["We divide by 5. A remainder must be less than 5. Look at 8 on the line.", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 5, "1 more group of 5"]], "pts": [[8, "8", "r"]]}]],
+    ["Divide again. 4 thousands and 6 hundreds are 46 hundreds. 46 ÷ 5 = ?", {"k": "own", "marks": [["t", 502, 58, "?", "b", 30], ["path", "M425,86 L527,86 L527,134 L425,134 Z", "y"]], "crop": [352, -4, 396, 150]}],
+    ["46 ÷ 5 = 9 r 1. Write 9 on top. Write the small 1.", {"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["path", "M425,86 L527,86 L527,134 L425,134 Z", "y"], ["t", 539, 102, "1", "b", 20]], "crop": [352, -4, 396, 150]}],
+    ["1 hundred and 2 tens are 12 tens. 12 ÷ 5 = ?", {"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["t", 554, 58, "?", "b", 30], ["path", "M529,86 L579,86 L579,134 L529,134 Z", "y"], ["t", 539, 102, "1", "b", 20]], "crop": [352, -4, 396, 150]}],
+    ["12 ÷ 5 = 2 r 2. Write 2 on top and the small 2. Now there are 28 ones.", {"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["t", 554, 58, "2", "b", 30], ["path", "M529,86 L579,86 L579,134 L529,134 Z", "y"], ["t", 539, 102, "1", "b", 20], ["t", 591, 102, "2", "b", 20]], "crop": [352, -4, 396, 150]}],
+    ["So circle Yes or No for Mo. Then divide 28 ones by 5. Write the last digit and the remainder.", [{"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["t", 554, 58, "2", "b", 30], ["t", 606, 58, "?", "b", 30], ["t", 539, 102, "1", "b", 20], ["t", 591, 102, "2", "b", 20]], "crop": [352, -4, 396, 150]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 5, "1 more group of 5"]], "pts": [[8, "8", "r"]]}],
+    {"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["path", "M425,86 L527,86 L527,134 L425,134 Z", "y"], ["t", 539, 102, "1", "b", 20]], "crop": [352, -4, 396, 150]},
+    {"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["t", 554, 58, "2", "b", 30], ["path", "M529,86 L579,86 L579,134 L529,134 Z", "y"], ["t", 539, 102, "1", "b", 20], ["t", 591, 102, "2", "b", 20]], "crop": [352, -4, 396, 150]},
+    {"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["t", 554, 58, "2", "b", 30], ["t", 606, 58, "?", "b", 30], ["t", 539, 102, "1", "b", 20], ["t", 591, 102, "2", "b", 20], ["path", "M581,86 L631,86 L631,134 L581,134 Z", "y"]], "crop": [352, -4, 396, 150]},
+    [{"k": "own", "marks": [["t", 502, 58, "9", "b", 30], ["t", 554, 58, "2", "b", 30], ["t", 539, 102, "1", "b", 20], ["t", 591, 102, "2", "b", 20], ["t", 606, 58, "5", "b", 30], ["t", 710, 58, "3", "b", 30]], "crop": [352, -4, 396, 150]}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: can Saad get a remainder of 9 when he divides by 8?",
+  "steps": [
+   "The remainder is what is left after making groups of 8.",
+   "If 9 are left, one more group of 8 fits. Then 1 is left.",
+   "The remainder must be less than 8.",
+   "So circle No. 9 left means 1 more group of 8."
+  ],
+  "why": "When you divide by 8, the remainder can only be 0 to 7. With 9 left you can make one more group.",
+  "say": [
+   "The remainder is what is left.",
+   "9 is more than 8.",
+   "The remainder must be less than 8."
+  ],
+  "answer": "No. When you divide by 8, the remainder must be less than 8.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}, [{"k": "grp", "n": 2, "each": 8, "left": 9}, {"k": "gk", "p": [["eq", "÷ 8: groups of 8", 34]]}], [{"k": "grp", "n": 3, "each": 8, "left": 1}, {"k": "gk", "p": [["eq", "9 = 8 + 1: one more group", 34]]}], [{"k": "grp", "n": 3, "each": 8, "left": 1}, {"k": "gk", "p": [["eq", "remainder < 8", 34]]}], [{"k": "gk", "p": [["eq", "remainder 9?  No: 9 > 8", 34]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+ }
+}

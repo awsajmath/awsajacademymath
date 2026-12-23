@@ -1,0 +1,483 @@
+{
+ "ido-0": {
+  "goal": "We find: 1/5 of 35.",
+  "steps": [
+   "Draw a bar for 35 in 5 equal parts.",
+   "1/5 is 1 part. Find 35 ÷ 5 = 7.",
+   "So 35 ÷ 5 = 7. 1/5 of 35 = 7."
+  ],
+  "why": "5 equal parts of 7 make 35.",
+  "say": [
+   "1/5 is 1 part.",
+   "35 ÷ 5 = 7.",
+   "1/5 of 35 is 7."
+  ],
+  "answer": "35 ÷ 5 = 7. 1/5 of 35 = 7."
+ },
+ "ido-1": {
+  "goal": "We find: 3/5 of 35.",
+  "steps": [
+   "Draw a bar for 35 in 5 equal parts.",
+   "Find 1 part: 35 ÷ 5 = 7.",
+   "3/5 is 3 parts: 3 × 7 = 21.",
+   "So 7 × 3 = 21. 3/5 of 35 = 21."
+  ],
+  "why": "1 part is 7, and 3/5 is 3 parts: 3 × 7 = 21.",
+  "say": [
+   "1 part: 35 ÷ 5 = 7.",
+   "3 parts: 3 × 7 = 21.",
+   "3/5 of 35 is 21."
+  ],
+  "answer": "7 × 3 = 21. 3/5 of 35 = 21."
+ },
+ "wedo-0": {
+  "goal": "We find: 2/3 of 27.",
+  "steps": [
+   "Draw a bar for 27 in 3 equal parts.",
+   "Find 1 part: 27 ÷ 3 = 9.",
+   "2/3 is 2 parts: 2 × 9 = 18.",
+   "So 27 ÷ 3 = 9. 2/3 of 27 = 18."
+  ],
+  "why": "1 part is 9, and 2/3 is 2 parts: 2 × 9 = 18.",
+  "say": [
+   "1 part: 27 ÷ 3 = 9.",
+   "2 parts: 2 × 9 = 18.",
+   "2/3 of 27 is 18."
+  ],
+  "answer": "27 ÷ 3 = 9. 2/3 of 27 = 18."
+ },
+ "wedo-1": {
+  "goal": "We find: 3/4 of 48.",
+  "steps": [
+   "Draw a bar for 48 in 4 equal parts.",
+   "Find 1 part: 48 ÷ 4 = 12.",
+   "3/4 is 3 parts: 3 × 12 = 36.",
+   "So 48 ÷ 4 = 12. 3/4 of 48 = 36."
+  ],
+  "why": "1 part is 12, and 3/4 is 3 parts: 3 × 12 = 36.",
+  "say": [
+   "1 part: 48 ÷ 4 = 12.",
+   "3 parts: 3 × 12 = 36.",
+   "3/4 of 48 is 36."
+  ],
+  "answer": "48 ÷ 4 = 12. 3/4 of 48 = 36."
+ },
+ "wedo-2": {
+  "goal": "We decide: does Huda find 2/5 of 20 by dividing by 2?",
+  "steps": [
+   "The bottom number, 5, tells how many equal parts.",
+   "Divide by 5 to find 1 part: 20 ÷ 5 = 4.",
+   "2/5 is 2 parts of 4.",
+   "So circle No. Divide by 5: 2 × 4 = 8. 2/5 of 20 is 8."
+  ],
+  "why": "2/5 means 2 of 5 equal parts, so we divide by 5, not by 2.",
+  "say": [
+   "Divide by the bottom number.",
+   "20 ÷ 5 = 4.",
+   "2 × 4 = 8."
+  ],
+  "answer": "No. Divide by 5, then multiply by 2: 2/5 of 20 = 8.",
+  "pic": {
+   "fp": "15xsasm",
+   "make": [
+    ["Take 20 counters.", {"k": "arr", "r": 2, "c": 10}],
+    ["The bottom number is 5. Share the counters into 5 equal groups: 4 in each.", {"k": "grp", "n": 5, "each": 4, "names": "1/5"}],
+    ["2/5 is 2 of the 5 groups. Count the counters in 2 groups.", {"+": 1, "ring": [0, 1]}],
+    ["Now do it as Huda says: share 20 into 2 groups. Is one group the same as 2/5?", {"k": "grp", "n": 2, "each": 10, "names": "1/2"}]
+   ],
+   "see": [
+    ["Huda divides 20 by 2. That makes 2 equal parts. Each part is a half.", {"k": "bar", "rows": [{"lab": "Huda", "top": "20", "n": [2, 10, "1/2", "p"], "shade": 1}]}],
+    ["2/5 needs 5 equal parts. The bottom number tells how many. Color 2 parts.", {"k": "bar", "rows": [{"lab": "Huda", "top": "20", "n": [2, 10, "1/2", "p"], "shade": 1}, {"lab": "2/5", "n": [5, 4, "", "o"], "shade": 2}]}],
+    ["Find 1 part: 20 ÷ 5 = 4.", {"k": "bar", "rows": [{"lab": "Huda", "top": "20", "n": [2, 10, "1/2", "p"], "shade": 1}, {"lab": "2/5", "n": [5, 4, "4", "o"], "shade": 2}]}],
+    ["So circle Yes or No. Write how much the 2 colored parts are.", {"k": "bar", "rows": [{"lab": "Huda", "top": "20", "n": [2, 10, "1/2", "p"], "shade": 1}, {"lab": "2/5", "n": [5, 4, "4", "o"], "shade": 2, "under": [[0, 1, "?"]]}]}]
+   ]
+  },
+  "fill": ["8"]
+ },
+ "wedo-3": {
+  "goal": "We find: how many students walk.",
+  "steps": [
+   "Draw a bar for 24 in 6 equal parts.",
+   "Find 1 part: 24 ÷ 6 = 4.",
+   "5/6 is 5 parts: 5 × 4 = 20.",
+   "So 20 students walk."
+  ],
+  "why": "1 part is 4, and 5/6 is 5 parts: 5 × 4 = 20.",
+  "say": [
+   "1 part: 24 ÷ 6 = 4.",
+   "5 parts: 5 × 4 = 20.",
+   "5/6 of 24 is 20."
+  ],
+  "answer": "20 students walk."
+ },
+ "youdo-0": {
+  "goal": "We find: 1/4 of 28.",
+  "steps": [
+   "Draw a bar for 28 in 4 equal parts.",
+   "1/4 is 1 part. Find 28 ÷ 4 = 7.",
+   "So 1/4 of 28 = 7."
+  ],
+  "why": "4 equal parts of 7 make 28.",
+  "say": [
+   "1/4 is 1 part.",
+   "28 ÷ 4 = 7.",
+   "1/4 of 28 is 7."
+  ],
+  "answer": "1/4 of 28 = 7."
+ },
+ "youdo-3": {
+  "goal": "We find: 5/6 of 48, and circle it.",
+  "steps": [
+   "Draw a bar for 48 in 6 equal parts.",
+   "Find 1 part: 48 ÷ 6 = 8.",
+   "5/6 is 5 parts of 8.",
+   "So 5 × 8 = 40. Circle b) 40."
+  ],
+  "why": "1 part is 8, and we need 5 parts.",
+  "say": [
+   "1 part: 48 ÷ 6 = 8.",
+   "5 parts: 5 × 8 = 40.",
+   "5/6 of 48 is 40."
+  ],
+  "answer": "5/6 of 48 is b) 40.",
+  "pic": {
+   "fp": "dga1pd",
+   "make": [
+    ["Take 48 counters.", {"k": "arr", "r": 4, "c": 12}],
+    ["The bottom number is 6. Share the counters into 6 equal groups: 8 in each.", {"k": "grp", "n": 6, "each": 8, "names": "1/6"}],
+    ["The top number is 5. Take 5 groups. Count the counters in them.", {"+": 1, "ring": [0, 1, 2, 3, 4]}]
+   ],
+   "see": [
+    ["Draw a bar for 48. Cut it into 6 equal parts.", {"k": "bar", "rows": [{"top": "48", "n": [6, 8.0, "", "o"], "shade": 0}]}],
+    ["Find 1 part: 48 ÷ 6 = 8.", {"k": "bar", "rows": [{"top": "48", "n": [6, 8.0, "8", "o"], "shade": 0}]}],
+    ["5/6 is 5 of the parts. Color 5 parts.", {"k": "bar", "rows": [{"top": "48", "n": [6, 8.0, "8", "o"], "shade": 5, "under": [[0, 4, "5/6"]]}]}],
+    ["So find 5 groups of 8. Circle the answer.", [{"k": "bar", "rows": [{"top": "48", "n": [6, 8.0, "8", "o"], "shade": 5, "under": [[0, 4, "?"]]}]}, {"k": "cards", "items": ["a) 8", "b) 40", "c) 30", "d) 288"]}]]
+   ]
+  },
+  "fill": ["40"]
+ },
+ "youdo-6": {
+  "goal": "We decide: which is greater, 2/3 of 30 or 4/5 of 20.",
+  "steps": [
+   "2/3 of 30: 30 ÷ 3 = 10. 2 × 10 = 20.",
+   "4/5 of 20: 20 ÷ 5 = 4. 4 × 4 = 16.",
+   "Compare 20 and 16.",
+   "So 20 is more than 16. Circle 2/3 of 30."
+  ],
+  "why": "20 > 16, so 2/3 of 30 is greater.",
+  "say": [
+   "2/3 of 30 is 20.",
+   "4/5 of 20 is 16.",
+   "2/3 of 30 is greater."
+  ],
+  "answer": "2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater.",
+  "pic": {
+   "fp": "s4zau8",
+   "make": [
+    ["Share 30 counters into 3 equal groups: 10 in each.", {"k": "grp", "n": 3, "each": 10, "names": "1/3"}],
+    ["Take 2 groups. Count the counters: this is 2/3 of 30.", {"+": 1, "ring": [0, 1]}],
+    ["Share 20 counters into 5 equal groups: 4 in each.", {"k": "grp", "n": 5, "each": 4, "names": "1/5"}],
+    ["Take 4 groups. Count the counters: this is 4/5 of 20. Compare the two amounts.", {"+": 1, "ring": [0, 1, 2, 3]}]
+   ],
+   "see": [
+    ["Draw a bar for 30. Cut it into 3 equal parts. Color 2 parts.", {"k": "bar", "rows": [{"lab": "30", "n": [3, 10, "", "o"], "shade": 2, "under": [[0, 1, "2/3"]]}]}],
+    ["Draw a shorter bar for 20. Cut it into 5 equal parts. Color 4 parts.", {"k": "bar", "rows": [{"lab": "30", "n": [3, 10, "", "o"], "shade": 2, "under": [[0, 1, "2/3"]]}, {"lab": "20", "n": [5, 4, "", "g"], "shade": 4, "under": [[0, 3, "4/5"]]}]}],
+    ["Find 1 part of each bar: 30 ÷ 3 = 10 and 20 ÷ 5 = 4.", {"k": "bar", "rows": [{"lab": "30", "n": [3, 10, "10", "o"], "shade": 2, "under": [[0, 1, "2/3"]]}, {"lab": "20", "n": [5, 4, "4", "g"], "shade": 4, "under": [[0, 3, "4/5"]]}]}],
+    ["So write how much is colored in each bar. Circle the greater one.", {"k": "bar", "rows": [{"lab": "30", "n": [3, 10, "10", "o"], "shade": 2, "under": [[0, 1, "?"]]}, {"lab": "20", "n": [5, 4, "4", "g"], "shade": 4, "under": [[0, 3, "?"]]}]}]
+   ]
+  },
+  "fill": ["20", "16"]
+ },
+ "exit-0": {
+  "goal": "We find: 4/5 of 40.",
+  "steps": [
+   "Draw a bar for 40 in 5 equal parts.",
+   "Find 1 part: 40 ÷ 5 = 8.",
+   "4/5 is 4 parts: 4 × 8.",
+   "So 40 ÷ 5 = 8. 4/5 of 40 = 32."
+  ],
+  "why": "1 part is 8, and 4/5 is 4 parts: 4 × 8 = 32.",
+  "say": [
+   "1 part: 40 ÷ 5 = 8.",
+   "4 parts: 4 × 8 = 32.",
+   "4/5 of 40 is 32."
+  ],
+  "answer": "40 ÷ 5 = 8. 4/5 of 40 = 32.",
+  "note": "Exit answer key is empty; 8 and 32 are worked out.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "40"}]}, [{"k": "bar", "rows": [{"parts": [[1, "8", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "40"}]}, {"k": "eq", "rows": ["40 ÷ 5 = 8"]}], [{"k": "bar", "rows": [{"parts": [[1, "8", "r"], [1, "8", "r"], [1, "8", "r"], [1, "8", "r"], [1, "", "w"]], "top": "40"}]}, {"k": "eq", "rows": ["4 × 8 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "8", "r"], [1, "8", "r"], [1, "8", "r"], [1, "8", "r"], [1, "", "w"]], "top": "40"}]}, {"k": "eq", "rows": ["40 ÷ 5 = 8", "4/5 of 40 = 32"]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: is 2/3 of 60 the same as 1/3 of 120?",
+  "steps": [
+   "2/3 of 60: 60 ÷ 3 = 20. 2 × 20 = 40.",
+   "1/3 of 120: 120 ÷ 3 = 40.",
+   "Both are 40.",
+   "So circle True. Both are 40."
+  ],
+  "why": "2/3 of 60 is 40 and 1/3 of 120 is 40.",
+  "say": [
+   "2/3 of 60 is 40.",
+   "1/3 of 120 is 40.",
+   "It is true."
+  ],
+  "answer": "True. Both are 40.",
+  "note": "Exit answer key and guide are empty; True is worked out (both are 40).",
+  "keep": [[{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "60 ÷ 3 = 20", 34], ["eq", "2 × 20 = 40", 34]]}], [{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}, {"lab": "1/3 of 120", "parts": [[40, "40", "g"], [40, "40", "w"], [40, "40", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "120 ÷ 3 = 40", 34]]}], [{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}, {"lab": "1/3 of 120", "parts": [[40, "40", "g"], [40, "40", "w"], [40, "40", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "40 = 40", 34]]}], [{"k": "gk", "p": [["eq", "2/3 of 60 = 1/3 of 120", 34]]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 2}]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 2/3 of 18.",
+  "steps": [
+   "Draw a bar for 18 in 3 equal parts.",
+   "Find 1 part: 18 ÷ 3 = 6.",
+   "2/3 is 2 parts: 2 × 6 = 12.",
+   "So 2/3 of 18 = 12."
+  ],
+  "why": "1 part is 6, and 2/3 is 2 parts: 2 × 6 = 12.",
+  "say": [
+   "1 part: 18 ÷ 3 = 6.",
+   "2 parts: 2 × 6 = 12.",
+   "2/3 of 18 is 12."
+  ],
+  "answer": "2/3 of 18 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: 3/8 of 40.",
+  "steps": [
+   "Draw a bar for 40 in 8 equal parts.",
+   "Find 1 part: 40 ÷ 8 = 5.",
+   "3/8 is 3 parts: 3 × 5 = 15.",
+   "So 3/8 of 40 = 15."
+  ],
+  "why": "1 part is 5, and 3/8 is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 40 ÷ 8 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "3/8 of 40 is 15."
+  ],
+  "answer": "3/8 of 40 = 15."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "1/3 of 33: 33 ÷ 3 = 11. Same: true.",
+   "2/5 of 25: 25 ÷ 5 = 5. 2 × 5 = 10, not 5: false.",
+   "3/4 of 76: 76 ÷ 4 = 19. 3 × 19 = 57. Same: true.",
+   "So True, False, True."
+  ],
+  "why": "1 part times the top number gives 11, 10 and 57.",
+  "say": [
+   "1/3 of 33 is 11: true.",
+   "2/5 of 25 is 10: false.",
+   "3/4 of 76 is 57: true."
+  ],
+  "answer": "True. False (2/5 of 25 = 10). True.",
+  "pic": {
+   "fp": "187kvts",
+   "make": [
+    ["Share 33 counters into 3 equal groups. Count 1 group: 1 third. Is it 11?", {"k": "grp", "n": 3, "each": 11, "ring": [0], "names": "1/3"}],
+    ["Share 25 counters into 5 equal groups: 5 in each. Count 2 groups. Are there 5?", {"k": "grp", "n": 5, "each": 5, "ring": [0, 1], "names": "1/5"}],
+    ["Share 76 into 4 equal groups: 19 in each. Count 3 groups. Are there 57?", {"k": "grp", "n": 4, "each": 19, "ring": [0, 1, 2], "names": "1/4"}]
+   ],
+   "see": [
+    ["1/3 of 33: 1 part is 33 ÷ 3 = 11. We need 1 part.", {"k": "bar", "rows": [{"top": "33", "n": [3, 11.0, "11", "o"], "shade": 1, "under": [[0, 0, "1/3"]]}]}],
+    ["2/5 of 25: 1 part is 25 ÷ 5 = 5. We need 2 parts. Find 2 × 5.", {"k": "bar", "rows": [{"top": "25", "n": [5, 5.0, "5", "o"], "shade": 2, "under": [[0, 1, "2/5"]]}]}],
+    ["3/4 of 76: 1 part is 76 ÷ 4 = 19. We need 3 parts. Find 3 × 19.", {"k": "bar", "rows": [{"top": "76", "n": [4, 19.0, "19", "o"], "shade": 3, "under": [[0, 2, "3/4"]]}]}],
+    ["So find each answer. The same as the card: circle True. Not the same: circle False.", {"k": "tab", "head": ["We find", "Our answer", "Card says"], "rows": [["1/3 of 33", "1 × 11 = ", "11"], ["2/5 of 25", "2 × 5 = ", "5"], ["3/4 of 76", "3 × 19 = ", "57"]]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "33", "n": [3, 11, "11", "o"], "shade": 1, "under": [[0, 0, "1/3"]]}]},
+    {"k": "bar", "rows": [{"top": "25", "n": [5, 5, "5", "o"], "shade": 2, "under": [[0, 1, "2/5"]]}]},
+    {"k": "bar", "rows": [{"top": "76", "n": [4, 19, "19", "o"], "shade": 3, "under": [[0, 2, "3/4"]]}]},
+    {"k": "tab", "head": ["We find", "Our answer", "Card says", "Circle"], "rows": [["1/3 of 33", "1 × 11 = 11", "11", "True"], ["2/5 of 25", "2 × 5 = 10", "5", "False"], ["3/4 of 76", "3 × 19 = 57", "57", "True"]], "ring": [[0, 3], [1, 3], [2, 3]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many adults go on the trip.",
+  "steps": [
+   "Draw a bar for 165 in 3 equal parts.",
+   "2 parts are students.",
+   "The other part is adults: 1/3 of 165.",
+   "So 165 ÷ 3 = 55. 55 adults go on the trip."
+  ],
+  "why": "3 thirds make all the people. 2 thirds are students, 1 third is adults.",
+  "say": [
+   "2 thirds are students.",
+   "1 third is adults.",
+   "165 ÷ 3 = 55."
+  ],
+  "answer": "55 adults go on the trip.",
+  "pic": {
+   "fp": "1kdra8d",
+   "make": [
+    ["Make 165 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 6, "O": 5}]}],
+    ["Exchange the hundred for 10 tens. Then exchange 1 ten for 10 ones. It is still 165.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 15, "O": 15}]}],
+    ["Put out 3 plates. Share the 15 tens: 5 tens on each. Then share the 15 ones.", {"k": "grp", "n": 3, "each": 0, "as": "txt", "t": "5 tens + ?"}],
+    ["2 plates are students. The other plate is adults. Count it.", {"+": 1, "names": ["students", "students", "adults"], "ring": [2]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 165 people and 2/3.", {"k": "story", "nums": ["165 people", "2/3"], "q": "How many adults go on the trip?"}],
+    ["Draw a bar for all 165 people. Cut it into 3 equal parts.", {"k": "bar", "rows": [{"top": "165 people", "parts": [[55, "", "w"], [55, "", "w"], [55, "", "w"]], "under": []}]}],
+    ["2/3 are students. Color 2 parts.", {"k": "bar", "rows": [{"top": "165 people", "parts": [[55, "", "o"], [55, "", "o"], [55, "", "w"]], "under": [[0, 1, "students"]]}]}],
+    ["The rest are adults. That is 1 part: 1/3 of the people.", {"k": "bar", "rows": [{"top": "165 people", "parts": [[55, "", "o"], [55, "", "o"], [55, "1/3", "w"]], "under": [[0, 1, "students"], [2, 2, "adults"]]}]}],
+    ["So find 165 ÷ 3. Write how many adults are in that 1 part.", {"k": "bar", "rows": [{"top": "165 people", "parts": [[55, "", "o"], [55, "", "o"], [55, "?", "w"]], "under": [[0, 1, "students"], [2, 2, "adults"]]}]}]
+   ]
+  },
+  "fill": ["55"]
+ },
+ "youdo-7": {
+  "goal": "We find: how much money Omar has left.",
+  "steps": [
+   "Draw a bar for QR 240 in 8 equal parts.",
+   "Find 1 part: 240 ÷ 8 = 30.",
+   "Books are 3 parts. 5 parts are left.",
+   "So 5 × 30 = 150. Omar has QR 150 left."
+  ],
+  "why": "8 parts make all the money, and 8 − 3 = 5 parts are left.",
+  "say": [
+   "1 part: 240 ÷ 8 = 30.",
+   "5 parts are left.",
+   "Omar has QR 150 left."
+  ],
+  "answer": "Omar has QR 150 left.",
+  "pic": {
+   "fp": "1dfkefz",
+   "make": [
+    ["Take QR 240: 24 notes of QR 10.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
+    ["The bottom number is 8. Share the notes into 8 equal groups: 3 notes in each.", {"k": "grp", "n": 8, "each": 0, "as": "txt", "t": "QR 30", "names": "1/8"}],
+    ["Omar spends 3 groups on books. Move them away. Count the money that is left.", {"+": 1, "names": ["left", "left", "left", "left", "left", "books", "books", "books"], "ring": [0, 1, 2, 3, 4]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 240 and 3/8.", {"k": "story", "nums": ["QR 240", "3/8"], "q": "How much money does Omar have left?"}],
+    ["Draw a bar for QR 240. Cut it into 8 equal parts.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "", "o"], "under": []}]}],
+    ["Find 1 part: 240 ÷ 8 = 30.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "under": []}]}],
+    ["Books cost 3 parts. Cross them out.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "gone": 3, "under": [[5, 7, "books"]]}]}],
+    ["So write how much money is in the 5 parts that are left.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "gone": 3, "under": [[5, 7, "books"], [0, 4, "?"]]}]}]
+   ]
+  },
+  "fill": ["150"]
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 5, 5, 5 and 5 cm.",
+   "Add: 5 + 5 = 10. 10 + 5 = 15.",
+   "So 15 + 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "pre-0": {
+  "goal": "We find: 35 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 35: 5, 10, 15, 20, 25, 30, 35.",
+   "Count the jumps: 7.",
+   "So 35 ÷ 5 = 7."
+  ],
+  "why": "7 × 5 = 35.",
+  "say": [
+   "How many 5s in 35?",
+   "35 ÷ 5 = 7."
+  ],
+  "answer": "35 ÷ 5 = 7."
+ },
+ "pre-1": {
+  "goal": "We find: 7 × 3 = ?",
+  "steps": [
+   "Turn it: 7 × 3 = 3 × 7.",
+   "Count in 7s, 3 times: 7, 14, 21.",
+   "That is 3 jumps.",
+   "So 7 × 3 = 21."
+  ],
+  "why": "3 jumps of 7 land on 21.",
+  "say": [
+   "Count in 7s, 3 times.",
+   "7, 14, 21.",
+   "7 × 3 = 21."
+  ],
+  "answer": "7 × 3 = 21."
+ },
+ "warm-2": {
+  "goal": "We find: 526 − 318 = .",
+  "steps": [
+   "Write 526 over 318, ones under ones.",
+   "Ones: 6 is less than 8. Exchange 1 ten for 10 ones.",
+   "Ones: 16 − 8 = 8. Tens: 1 − 1 = 0.",
+   "Hundreds: 5 − 3 = 2.",
+   "So 526 − 318 = 208."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "526 − 318 = 208."
+  ],
+  "answer": "526 − 318 = 208."
+ },
+ "pre-2": {
+  "goal": "We find: the denominator of 3/4.",
+  "steps": [
+   "The denominator is the bottom number.",
+   "It tells how many equal parts are in the whole.",
+   "So the denominator of 3/4 is 4."
+  ],
+  "why": "The whole has 4 equal parts, and 3 are colored.",
+  "say": [
+   "The denominator is at the bottom.",
+   "4 equal parts."
+  ],
+  "answer": "The denominator is 4.",
+  "pic": {
+   "fp": "10d032f",
+   "see": [
+    ["The bottom number tells how many equal parts are in the whole. Draw the bar.", {"k": "frac", "items": [[0, 4]]}],
+    ["The top number, 3, tells how many parts to color. It is the numerator.", {"k": "frac", "items": [[3, 4]]}],
+    ["So count all the equal parts in the bar. Write the bottom number.", [{"k": "frac", "items": [[3, 4]]}, {"k": "eq", "rows": ["3/?"]}]]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "warm-3": {
+  "goal": "We find: a multiple of 6.",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30 ...",
+   "Keep going until you pass 46.",
+   "26 and 46 are not in the count.",
+   "So 6 × 6 = 36. Circle 36."
+  ],
+  "why": "A multiple of 6 is in the count of 6s.",
+  "say": [
+   "Count in 6s.",
+   "6 × 6 = 36.",
+   "36 is a multiple of 6."
+  ],
+  "answer": "36 is a multiple of 6.",
+  "pic": {
+   "fp": "zbluq2",
+   "see": [
+    ["Count in 6s on the number grid. Shade each number: 6, 12, 18.", {"k": "sq100", "nums": true, "upto": 50, "shade": [6, 12, 18]}],
+    ["Keep counting in 6s until you pass 46.", {"k": "sq100", "nums": true, "upto": 50, "shade": [6, 12, 18, 24, 30, 36, 42, 48]}],
+    ["So look for 26, 36 and 46 on the grid. Circle the one that is shaded.", [{"k": "sq100", "nums": true, "upto": 50, "shade": [6, 12, 18, 24, 30, 36, 42, 48]}, {"k": "cards", "items": ["26", "36", "46"]}]]
+   ]
+  }
+ }
+}

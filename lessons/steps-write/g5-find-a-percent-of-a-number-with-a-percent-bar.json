@@ -1,0 +1,441 @@
+{
+ "warm-3": {
+  "goal": "We find: half of 36.",
+  "steps": [
+   "Draw a bar for 36 in 2 equal parts.",
+   "Half is 1 part. Work out 36 ÷ 2.",
+   "So 36 ÷ 2 = 18. Half of 36 = 18."
+  ],
+  "why": "2 equal parts of 18 make 36.",
+  "say": [
+   "Half is 1 part.",
+   "36 ÷ 2 = 18.",
+   "Half of 36 is 18."
+  ],
+  "answer": "Half of 36 = 18.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[18, "", "w"], [18, "", "w"]], "top": "36"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[18, "?", "b"], [18, "?", "w"]], "top": "36"}]}, {"k": "gk", "p": [["eq", "36 ÷ 2 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[18, "18", "b"], [18, "18", "w"]], "top": "36"}]}, {"k": "gk", "p": [["eq", "36 ÷ 2 = {b:18}", 38]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: 10% of 60.",
+  "steps": [
+   "Draw a bar for 60 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 60 ÷ 10 = 6.",
+   "So 10% of 60 = 6."
+  ],
+  "why": "10 equal parts of 6 make 60.",
+  "say": [
+   "10% is 1 part.",
+   "60 ÷ 10 = 6.",
+   "10% of 60 is 6."
+  ],
+  "answer": "10% of 60 = 6."
+ },
+ "ido-1": {
+  "goal": "We find: 40% of 50.",
+  "steps": [
+   "Draw a bar for 50 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 50 ÷ 10 = 5.",
+   "40% is 4 parts: 4 × 5 = 20.",
+   "So 40% of 50 = 20."
+  ],
+  "why": "10% is 5, and 40% is 4 parts: 4 × 5 = 20.",
+  "say": [
+   "10%: 50 ÷ 10 = 5.",
+   "4 parts: 4 × 5 = 20.",
+   "40% of 50 is 20."
+  ],
+  "answer": "40% of 50 = 20."
+ },
+ "ido-2": {
+  "goal": "We find: 25% of 80.",
+  "steps": [
+   "Draw a bar for 80 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 80 ÷ 4 = 20.",
+   "So 25% of 80 = 20."
+  ],
+  "why": "4 equal parts of 20 make 80.",
+  "say": [
+   "25% is 1 part.",
+   "80 ÷ 4 = 20.",
+   "25% of 80 is 20."
+  ],
+  "answer": "25% of 80 = 20."
+ },
+ "wedo-0": {
+  "goal": "We find: 20% of 70.",
+  "steps": [
+   "Draw a bar for 70 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 70 ÷ 10 = 7.",
+   "20% is 2 parts: 2 × 7 = 14.",
+   "So 20% of 70 = 14."
+  ],
+  "why": "10% is 7, and 20% is 2 parts: 2 × 7 = 14.",
+  "say": [
+   "10%: 70 ÷ 10 = 7.",
+   "2 parts: 2 × 7 = 14.",
+   "20% of 70 is 14."
+  ],
+  "answer": "20% of 70 = 14."
+ },
+ "wedo-1": {
+  "goal": "We find: 60% of 40.",
+  "steps": [
+   "Draw a bar for 40 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 40 ÷ 10 = 4.",
+   "60% is 6 parts: 6 × 4 = 24.",
+   "So 60% of 40 = 24."
+  ],
+  "why": "10% is 4, and 60% is 6 parts: 6 × 4 = 24.",
+  "say": [
+   "10%: 40 ÷ 10 = 4.",
+   "6 parts: 6 × 4 = 24.",
+   "60% of 40 is 24."
+  ],
+  "answer": "60% of 40 = 24."
+ },
+ "wedo-2": {
+  "goal": "We find: 90% of 200.",
+  "steps": [
+   "Draw a bar for 200 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 200 ÷ 10 = 20.",
+   "90% is 9 parts: 9 × 20 = 180.",
+   "So 90% of 200 = 180."
+  ],
+  "why": "10% is 20, and 90% is 9 parts: 9 × 20 = 180.",
+  "say": [
+   "10%: 200 ÷ 10 = 20.",
+   "9 parts: 9 × 20 = 180.",
+   "90% of 200 is 180."
+  ],
+  "answer": "90% of 200 = 180."
+ },
+ "wedo-3": {
+  "goal": "We find: 25% of 36.",
+  "steps": [
+   "Draw a bar for 36 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 36 ÷ 4 = 9.",
+   "So 25% of 36 = 9."
+  ],
+  "why": "4 equal parts of 9 make 36.",
+  "say": [
+   "25% is 1 part.",
+   "36 ÷ 4 = 9.",
+   "25% of 36 is 9."
+  ],
+  "answer": "25% of 36 = 9."
+ },
+ "youdo-0": {
+  "goal": "We find: 10% of 90.",
+  "steps": [
+   "Draw a bar for 90 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 90 ÷ 10 = 9.",
+   "So 10% of 90 = 9."
+  ],
+  "why": "10 equal parts of 9 make 90.",
+  "say": [
+   "10% is 1 part.",
+   "90 ÷ 10 = 9.",
+   "10% of 90 is 9."
+  ],
+  "answer": "10% of 90 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: 75% of 60.",
+  "steps": [
+   "Draw a bar for 60 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 60 ÷ 4 = 15.",
+   "75% is 3 parts: 3 × 15 = 45.",
+   "So 75% of 60 = 45."
+  ],
+  "why": "25% is 15, and 75% is 3 parts: 3 × 15 = 45.",
+  "say": [
+   "25%: 60 ÷ 4 = 15.",
+   "3 parts: 3 × 15 = 45.",
+   "75% of 60 is 45."
+  ],
+  "answer": "75% of 60 = 45."
+ },
+ "youdo-6": {
+  "goal": "We find: how many riyals off, 20% of QR 60.",
+  "steps": [
+   "100% is QR 60. Cut it into 10 equal parts. Each part is 10%.",
+   "Find 10%: 60 ÷ 10 = 6.",
+   "20% is 2 parts of 10%.",
+   "So 2 × 6 = 12. It is QR 12 off."
+  ],
+  "why": "10% is 1 of 10 equal parts. 20% is 2 of these parts.",
+  "say": [
+   "10% is 6 riyals.",
+   "20% is 2 parts.",
+   "It is 12 riyals off."
+  ],
+  "answer": "20% of QR 60 = QR 12.",
+  "pic": {
+   "fp": "ihlntd",
+   "make": [
+    ["Put out QR 60: 10 notes of QR 5 and 10 notes of QR 1.", {"k": "money", "items": ["QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}],
+    ["Share the notes into 10 equal piles. Each pile has QR 5 and QR 1. Each pile is 10%.", {"k": "grp", "n": 10, "each": 0, "as": "txt", "t": "5 + 1", "names": "10%"}],
+    ["Take 2 piles. This is 20%. How many riyals are in the 2 piles?", {"k": "grp", "n": 10, "each": 0, "as": "txt", "t": "5 + 1", "names": "10%", "ring": [0, 1]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole price is 100%. It is QR 60.", {"k": "own", "marks": [["ring", 826, 16, 108, 40], ["ring", 808, 242, 126, 40]]}],
+    ["The bar has 10 equal parts. 60 ÷ 10 = ?", {"k": "own", "marks": [["t", 202, 182, "?", "r", 26]]}],
+    ["60 ÷ 10 = 6. Write 6 in the first part.", {"k": "own", "marks": [["t", 202, 182, "6", "r", 26]]}],
+    ["20% is 2 parts. Write 6 in the second part too.", {"k": "own", "marks": [["t", 202, 182, "6", "r", 26], ["t", 278, 182, "6", "r", 26], ["t", 300, 316, "?", "r", 26]]}],
+    ["So put the 2 parts together. Write how many riyals off.", {"k": "own", "marks": [["t", 202, 182, "6", "r", 26], ["t", 278, 182, "6", "r", 26], ["path", "M164,152 H316 V230 H164 Z", "y"], ["t", 300, 316, "?", "r", 26]]}]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "exit-0": {
+  "goal": "We find: 30% of 90.",
+  "steps": [
+   "The bar is 90. It has 10 equal parts. Each part is 10%.",
+   "Find 10%: 90 ÷ 10 = 9.",
+   "30% is 3 parts. Work out 3 × 9.",
+   "So 3 × 9 = 27. 30% of 90 = 27."
+  ],
+  "why": "10% is 9, and 30% is 3 parts: 3 × 9 = 27.",
+  "say": [
+   "10%: 90 ÷ 10 = 9.",
+   "3 parts: 3 × 9 = 27.",
+   "30% of 90 is 27."
+  ],
+  "answer": "30% of 90 = 27.",
+  "note": "Exit answer key is empty; 27 is from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["t", 202, 190, "9", "b", 30], ["t", 278, 190, "9", "b", 30], ["t", 354, 190, "9", "b", 30], ["t", 430, 190, "9", "b", 30], ["t", 506, 190, "9", "b", 30], ["t", 582, 190, "9", "b", 30], ["t", 658, 190, "9", "b", 30], ["t", 734, 190, "9", "b", 30], ["t", 810, 190, "9", "b", 30], ["t", 886, 190, "9", "b", 30]]}, {"k": "gk", "p": [["eq", "90 ÷ 10 = 9", 38]]}], [{"k": "own", "marks": [["t", 202, 190, "9", "b", 30], ["t", 278, 190, "9", "b", 30], ["t", 354, 190, "9", "b", 30], ["t", 430, 190, "9", "b", 30], ["t", 506, 190, "9", "b", 30], ["t", 582, 190, "9", "b", 30], ["t", 658, 190, "9", "b", 30], ["t", 734, 190, "9", "b", 30], ["t", 810, 190, "9", "b", 30], ["t", 886, 190, "9", "b", 30], ["ring", 162, 150, 232, 82], ["t", 337, 306, "?", "o", 34]]}, {"k": "gk", "p": [["eq", "3 × 9 = [?]", 38]]}], [{"k": "own", "marks": [["t", 202, 190, "9", "b", 30], ["t", 278, 190, "9", "b", 30], ["t", 354, 190, "9", "b", 30], ["t", 430, 190, "9", "b", 30], ["t", 506, 190, "9", "b", 30], ["t", 582, 190, "9", "b", 30], ["t", 658, 190, "9", "b", 30], ["t", 734, 190, "9", "b", 30], ["t", 810, 190, "9", "b", 30], ["t", 886, 190, "9", "b", 30], ["ring", 162, 150, 232, 82], ["t", 337, 306, "27", "b", 36]]}, {"k": "gk", "p": [["eq", "3 × 9 = {b:27}", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 25% of 60.",
+  "steps": [
+   "The bar is 60. It has 4 equal parts. Each part is 25%.",
+   "25% is 1 part. Work out 60 ÷ 4.",
+   "So 60 ÷ 4 = 15. 25% of 60 = 15."
+  ],
+  "why": "4 equal parts of 15 make 60.",
+  "say": [
+   "25% is 1 part.",
+   "60 ÷ 4 = 15.",
+   "25% of 60 is 15."
+  ],
+  "answer": "25% of 60 = 15.",
+  "note": "Exit answer key is empty; 15 is from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["t", 259, 190, "?", "o", 38], ["t", 449, 190, "?", "o", 38], ["t", 639, 190, "?", "o", 38], ["t", 829, 190, "?", "o", 38]]}, {"k": "gk", "p": [["eq", "60 ÷ 4 = [?]", 38]]}], [{"k": "own", "marks": [["t", 259, 190, "15", "b", 38], ["t", 449, 190, "15", "b", 38], ["t", 639, 190, "15", "b", 38], ["t", 829, 190, "15", "b", 38], ["t", 320, 306, "15", "b", 36]]}, {"k": "gk", "p": [["eq", "60 ÷ 4 = {b:15}", 38]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 30% of 50.",
+  "steps": [
+   "Draw a bar for 50 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 50 ÷ 10 = 5.",
+   "30% is 3 parts: 3 × 5 = 15.",
+   "So 30% of 50 = 15."
+  ],
+  "why": "10% is 5, and 30% is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "10%: 50 ÷ 10 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "30% of 50 is 15."
+  ],
+  "answer": "30% of 50 = 15."
+ },
+ "youdo-2": {
+  "goal": "We find: 20% of 120.",
+  "steps": [
+   "Draw a bar for 120 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 120 ÷ 10 = 12.",
+   "20% is 2 parts: 2 × 12 = 24.",
+   "So 20% of 120 = 24."
+  ],
+  "why": "10% is 12, and 20% is 2 parts: 2 × 12 = 24.",
+  "say": [
+   "10%: 120 ÷ 10 = 12.",
+   "2 parts: 2 × 12 = 24.",
+   "20% of 120 is 24."
+  ],
+  "answer": "20% of 120 = 24."
+ },
+ "youdo-4": {
+  "goal": "We find: 70% of 120.",
+  "steps": [
+   "Draw a bar for 120 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 120 ÷ 10 = 12.",
+   "70% is 7 parts: 7 × 12 = 84.",
+   "So 70% of 120 = 84."
+  ],
+  "why": "10% is 12, and 70% is 7 parts: 7 × 12 = 84.",
+  "say": [
+   "10%: 120 ÷ 10 = 12.",
+   "7 parts: 7 × 12 = 84.",
+   "70% of 120 is 84."
+  ],
+  "answer": "70% of 120 = 84."
+ },
+ "youdo-5": {
+  "goal": "We find: 80% of 350.",
+  "steps": [
+   "Draw a bar for 350 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 350 ÷ 10 = 35.",
+   "80% is 8 parts: 8 × 35 = 280.",
+   "So 80% of 350 = 280."
+  ],
+  "why": "10% is 35, and 80% is 8 parts: 8 × 35 = 280.",
+  "say": [
+   "10%: 350 ÷ 10 = 35.",
+   "8 parts: 8 × 35 = 280.",
+   "80% of 350 is 280."
+  ],
+  "answer": "80% of 350 = 280."
+ },
+ "youdo-7": {
+  "goal": "We find: how many students walk, 75% of 40.",
+  "steps": [
+   "Draw a bar for 40 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 40 ÷ 4 = 10.",
+   "75% is 3 parts: 3 × 10 = 30.",
+   "So 75% of 40 = 30. 30 students walk."
+  ],
+  "why": "25% is 10, and 75% is 3 parts: 3 × 10 = 30.",
+  "say": [
+   "25%: 40 ÷ 4 = 10.",
+   "3 parts: 3 × 10 = 30.",
+   "75% of 40 is 30."
+  ],
+  "answer": "75% of 40 = 30. 30 students walk."
+ },
+ "youdo-8": {
+  "goal": "We decide: is 10% of 50 equal to 10?",
+  "steps": [
+   "100% is 50. Cut it into 10 equal parts. Each part is 10%.",
+   "If each part is 10, the whole is 10 × 10 = 100. The whole is 50, not 100.",
+   "Divide the whole, 50, by 10.",
+   "So 50 ÷ 10 = 5. 10% of 50 = 5. Circle False."
+  ],
+  "why": "10% is the whole divided by 10. It is not always 10.",
+  "say": [
+   "10% is 1 of 10 parts.",
+   "50 divided by 10 is 5.",
+   "Asma is not right."
+  ],
+  "answer": "False. 10% of 50 = 5.",
+  "pic": {
+   "fp": "1flmck0",
+   "make": [
+    ["Take 50 counters. This is 100%. Put out 10 cups. Each cup is 10%.", [{"k": "arr", "r": 5, "c": 10, "as": "dot"}, {"k": "grp", "n": 10, "each": 0, "names": "10%"}]],
+    ["Try what Asma says: put 10 counters in each cup. The 50 counters fill only 5 cups!", {"k": "grp", "n": 10, "each": 10, "done": 5}],
+    ["Start again. Share the 50 counters: 1 in each cup, again and again. How many in each cup?", [{"k": "grp", "n": 10, "each": 1}, {"k": "arr", "r": 4, "c": 10, "as": "dot"}]]
+   ],
+   "see": [
+    ["Look at the bar. 100% is 50. The first part is 10%.", {"k": "own", "marks": [["ring", 826, 16, 108, 40], ["ring", 872, 241, 62, 39]]}],
+    ["Try what Asma says. Write 10 in each part. 10 × 10 = 100. Is the whole 100?", {"k": "own", "marks": [["t", 202, 182, "10", "r", 24], ["t", 278, 182, "10", "r", 24], ["t", 354, 182, "10", "r", 24], ["t", 430, 182, "10", "r", 24], ["t", 506, 182, "10", "r", 24], ["t", 582, 182, "10", "r", 24], ["t", 658, 182, "10", "r", 24], ["t", 734, 182, "10", "r", 24], ["t", 810, 182, "10", "r", 24], ["t", 886, 182, "10", "r", 24], ["ring", 872, 241, 62, 39]]}],
+    ["Share 50 into 10 equal parts. How much is in 1 part?", {"k": "own", "marks": [["t", 202, 182, "?", "r", 18], ["ring", 872, 241, 62, 39]]}],
+    ["So write the number for 1 part. Is it 10? Circle True or False.", [{"k": "own", "marks": [["path", "M164,152 H240 V230 H164 Z", "y"]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 826, 16, 108, 40], ["ring", 872, 241, 62, 39]]},
+    {"k": "own", "marks": [["t", 202, 182, "10", "r", 24], ["t", 278, 182, "10", "r", 24], ["t", 354, 182, "10", "r", 24], ["t", 430, 182, "10", "r", 24], ["t", 506, 182, "10", "r", 24], ["t", 582, 182, "10", "r", 24], ["t", 658, 182, "10", "r", 24], ["t", 734, 182, "10", "r", 24], ["t", 810, 182, "10", "r", 24], ["t", 886, 182, "10", "r", 24], ["ring", 872, 241, 62, 39]]},
+    {"k": "own", "marks": [["t", 202, 182, "?", "r", 18], ["ring", 872, 241, 62, 39]]},
+    [{"k": "own", "marks": [["t", 202, 186, "5", "b", 26], ["t", 278, 186, "5", "b", 26], ["t", 354, 186, "5", "b", 26], ["t", 430, 186, "5", "b", 26], ["t", 506, 186, "5", "b", 26], ["t", 582, 186, "5", "b", 26], ["t", 658, 186, "5", "b", 26], ["t", 734, 186, "5", "b", 26], ["t", 810, 186, "5", "b", 26], ["t", 886, 186, "5", "b", 26]], "h": 188}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 450 ÷ 10.",
+  "steps": [
+   "Write 450 in a place value chart: 4 hundreds and 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 5 tens become 5 ones.",
+   "So 450 ÷ 10 = 45."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 45 × 10 = 450.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "450 ÷ 10 = 45."
+  ],
+  "answer": "450 ÷ 10 = 45.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["start", "450"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "H T O", "rows": [["start", "450"], ["÷ 10", "??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "450 ÷ 10 = [?]", 38]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "450"], ["÷ 10", "45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "450 ÷ 10 = [?]", 38]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "450"], ["÷ 10", "45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "450 ÷ 10 = {b:45}", 38]]}]]
+ },
+ "warm-0": {
+  "goal": "We find: 60 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 60: 10, 20, 30, 40, 50, 60.",
+   "Count the jumps: 6.",
+   "So 60 ÷ 10 = 6."
+  ],
+  "why": "6 × 10 = 60.",
+  "say": [
+   "How many 10s in 60?",
+   "10, 20, 30, 40, 50, 60.",
+   "60 ÷ 10 = 6."
+  ],
+  "answer": "60 ÷ 10 = 6."
+ },
+ "warm-1": {
+  "goal": "We find: 3 × 8 = ?",
+  "steps": [
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "That is 3 jumps.",
+   "So 3 × 8 = 24."
+  ],
+  "why": "3 jumps of 8 land on 24.",
+  "say": [
+   "Count in 8s, 3 times.",
+   "8, 16, 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 × 8 = 24."
+ },
+ "pre-0": {
+  "goal": "We find: 90 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 90: 10, 20, 30, 40, 50, 60, 70, 80, 90.",
+   "Count the jumps: 9.",
+   "So 90 ÷ 10 = 9."
+  ],
+  "why": "9 × 10 = 90.",
+  "say": [
+   "How many 10s in 90?",
+   "90 ÷ 10 = 9."
+  ],
+  "answer": "90 ÷ 10 = 9."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 7 = ?",
+  "steps": [
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "That is 4 jumps.",
+   "So 4 × 7 = 28."
+  ],
+  "why": "4 jumps of 7 land on 28.",
+  "say": [
+   "Count in 7s, 4 times.",
+   "7, 14, 21, 28.",
+   "4 × 7 = 28."
+  ],
+  "answer": "4 × 7 = 28."
+ },
+ "pre-2": {
+  "goal": "We find: 80 ÷ 4.",
+  "steps": [
+   "Tens: 8 ÷ 4 = 2.",
+   "Ones: 0 ÷ 4 = 0.",
+   "So 80 ÷ 4 = 20."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "80 ÷ 4 = 20.",
+  "pic": {
+   "fp": "3762yp",
+   "see": [
+    ["Draw one bar for 80. Cut it into 4 equal parts.", {"k": "bar", "rows": [{"top": "80", "n": [4, 20, "", "w"]}]}],
+    ["80 is 8 tens. Share the tens into 4 equal rows, one at a time.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}],
+    ["So look at the tens in 1 row. Write how much 1 part is worth.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 2}]}, {"k": "bar", "rows": [{"top": "80", "parts": [[20, "", "y"], [20, "", "w"], [20, "", "w"], [20, "", "w"]], "under": [[0, 0, "?"]]}]}]]
+   ]
+  },
+  "fill": ["20"]
+ }
+}

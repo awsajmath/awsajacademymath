@@ -29,20 +29,18 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G1_Equal_and_unequal_parts",
-     "title": "Equal and unequal parts",
+     "id": "G1_Recognise_a_third",
+     "title": "Recognize a third",
      "week": "W00",
-     "codes": [
-      "1.G.A.3"
-     ],
+     "codes": [],
      "tested": true
     },
     {
-     "id": "G2_Partition_rectangle_rows_columns_squares",
-     "title": "Partition a rectangle into rows and columns of squares",
+     "id": "G1_Unit_fractions",
+     "title": "Unit fractions",
      "week": "W00",
      "codes": [
-      "2.G.A.2"
+      "1.G.A.3"
      ],
      "tested": true
     },
@@ -58,187 +56,295 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 30,
+    "warn": 48,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 1",
       "rule": "alignment",
-      "msg": "G1_Equal_and_unequal_parts is a G1 lesson, not G2 (placed on this rung by the pathway)"
+      "msg": "G1_Recognise_a_third is a G1 lesson, not G2 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 1",
       "rule": "ccss",
-      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
+      "msg": "2.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step pre 1",
+      "rule": "ccss",
+      "msg": "2.G.A.3: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Equal_and_unequal_parts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Recognise_a_third as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 2",
       "rule": "alignment",
-      "msg": "G1_Equal_and_unequal_parts is a G1 lesson, not G2 (placed on this rung by the pathway)"
+      "msg": "G1_Recognise_a_third is a G1 lesson, not G2 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 2",
       "rule": "ccss",
-      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
+      "msg": "2.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step pre 2",
+      "rule": "ccss",
+      "msg": "2.G.A.3: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Equal_and_unequal_parts as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Recognise_a_third as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step pre 3",
+      "rule": "alignment",
+      "msg": "G1_Unit_fractions is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step pre 3",
+      "rule": "ccss",
+      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: You Do 6 of G1_Unit_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step pre 4",
+      "rule": "alignment",
+      "msg": "G1_Unit_fractions is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step pre 4",
+      "rule": "ccss",
+      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: You Do 7 of G1_Unit_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 1",
       "rule": "alignment",
-      "msg": "G1_Equal_and_unequal_parts is a G1 lesson, not G2 (placed on this rung by the pathway)"
+      "msg": "G1_Recognise_a_third is a G1 lesson, not G2 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 1",
       "rule": "ccss",
-      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
+      "msg": "2.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step post 1",
+      "rule": "ccss",
+      "msg": "2.G.A.3: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Equal_and_unequal_parts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_third as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 2",
       "rule": "alignment",
-      "msg": "G1_Equal_and_unequal_parts is a G1 lesson, not G2 (placed on this rung by the pathway)"
+      "msg": "G1_Recognise_a_third is a G1 lesson, not G2 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 2",
       "rule": "ccss",
-      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
+      "msg": "2.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step post 2",
+      "rule": "ccss",
+      "msg": "2.G.A.3: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Equal_and_unequal_parts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_third as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step post 3",
+      "rule": "alignment",
+      "msg": "G1_Unit_fractions is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step post 3",
+      "rule": "ccss",
+      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Unit_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step post 4",
+      "rule": "alignment",
+      "msg": "G1_Unit_fractions is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step post 4",
+      "rule": "ccss",
+      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Unit_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 1",
       "rule": "alignment",
-      "msg": "G1_Equal_and_unequal_parts is a G1 lesson, not G2 (placed on this rung by the pathway)"
+      "msg": "G1_Recognise_a_third is a G1 lesson, not G2 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 1",
       "rule": "ccss",
-      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
+      "msg": "2.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step postb 1",
+      "rule": "ccss",
+      "msg": "2.G.A.3: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Equal_and_unequal_parts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Recognise_a_third as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 2",
       "rule": "alignment",
-      "msg": "G1_Equal_and_unequal_parts is a G1 lesson, not G2 (placed on this rung by the pathway)"
+      "msg": "G1_Recognise_a_third is a G1 lesson, not G2 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 2",
       "rule": "ccss",
-      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
+      "msg": "2.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step postb 2",
+      "rule": "ccss",
+      "msg": "2.G.A.3: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Equal_and_unequal_parts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Recognise_a_third as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step postb 3",
+      "rule": "alignment",
+      "msg": "G1_Unit_fractions is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step postb 3",
+      "rule": "ccss",
+      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Unit_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step postb 4",
+      "rule": "alignment",
+      "msg": "G1_Unit_fractions is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G2 Step postb 4",
+      "rule": "ccss",
+      "msg": "1.G.A.3 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Unit_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G2 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Understand_the_whole as the lesson has it"
      }
     ]
    },
@@ -254,266 +360,59 @@
        "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-1",
        "n": 1,
        "ccss": [
-        "1.G.A.3"
+        "2.G.A.2",
+        "2.G.A.3"
        ],
-       "review": true,
-       "ccss_label": "Review · 1.G.A.3",
-       "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "middle",
+       "review": false,
+       "ccss_label": "2.G.A.2 · 2.G.A.3",
+       "prompt": "How much is shaded? Circle.",
+       "form_prompt": "How much is shaded? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A. one half",
+        "B. one third",
+        "C. one quarter"
+       ],
+       "answer": "A. one half",
        "accept": [
-        "middle"
+        "A. one half",
+        "a. one half"
        ],
-       "paper_answer": "A line down the middle, across the middle or corner to corner",
-       "answer_full": "A line down the middle, across the middle or corner to corner.",
+       "paper_answer": "A. one half",
+       "answer_full": "A. one half",
        "points": 1,
-       "help": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one half\", \"B. one third\", \"C. one quarter\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one half\", \"B. one third\", \"C. one quarter\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A. one half B. one third C. one quarter",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-1.png",
        "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "id": "G1_Recognise_a_third",
+        "title": "Recognize a third",
+        "url": "/lessons/g1-recognise-a-third/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "blank"
+        "problem": "You Do 3",
+        "helper": "pie"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g1-equal-and-unequal-parts"
+       "step": "g1-recognise-a-third"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-2",
        "n": 2,
        "ccss": [
-        "1.G.A.3"
-       ],
-       "review": true,
-       "ccss_label": "Review · 1.G.A.3",
-       "prompt": "Circle equal or unequal.",
-       "form_prompt": "Circle equal or unequal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Unequal",
-       "answer_full": "Unequal. The parts are different sizes.",
-       "points": 1,
-       "help": "Say: \"Circle equal or unequal.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle equal or unequal.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "equal unequal",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "rect_parts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-equal-and-unequal-parts"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.2",
-       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
-       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 5; 10",
-       "accept": [
-        "2; 5; 10",
-        "2, 5, 10"
-       ],
-       "paper_answer": "2 rows of 5",
-       "answer_full": "2 rows of 5 · 10 squares",
-       "points": 1,
-       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ rows ___ in each row ___ squares",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "rect_grid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.2",
-       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 squares",
-       "answer_full": "4 squares",
-       "points": 1,
-       "help": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ squares",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-4.png",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "rect_grid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-5",
-       "n": 5,
-       "ccss": [
+        "2.G.A.2",
         "2.G.A.3"
        ],
        "review": false,
-       "ccss_label": "2.G.A.3",
-       "prompt": "All 3 parts are shaded. Complete.",
-       "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
-       "points": 1,
-       "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ thirds = 1 whole",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "BAR"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-understand-the-whole"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.3",
-       "prompt": "1 half is shaded. How much more makes 1 whole?",
-       "form_prompt": "1 half is shaded. How much more makes 1 whole?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2 halves",
-        "1 half",
-        "1 third"
-       ],
-       "answer": "1 half",
-       "accept": [
-        "1 half"
-       ],
-       "paper_answer": "1 half",
-       "answer_full": "1 half",
-       "points": 1,
-       "help": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"2 halves\", \"1 half\", \"1 third\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"2 halves\", \"1 half\", \"1 third\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2 halves 1 half 1 third",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "BAR"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-understand-the-whole"
-      }
-     ]
-    },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-fractions-decimals-percentages-g2/rung-post.pdf",
-     "key": "rung-fractions-decimals-percentages-g2/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-1",
-       "n": 1,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": true,
-       "ccss_label": "Review · 1.G.A.3",
-       "prompt": "Circle the shapes with equal parts.",
-       "form_prompt": "Circle the shapes with equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "2.G.A.2 · 2.G.A.3",
+       "prompt": "Circle all the shapes with 1 third shaded.",
+       "form_prompt": "Circle all the shapes with 1 third shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -524,287 +423,76 @@
        "paper_answer": "A and C",
        "answer_full": "A and C",
        "points": 1,
-       "help": "Say: \"Circle the shapes with equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the shapes with equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the shapes with 1 third shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with 1 third shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-2.png",
        "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "id": "G1_Recognise_a_third",
+        "title": "Recognize a third",
+        "url": "/lessons/g1-recognise-a-third/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g1-equal-and-unequal-parts"
+       "step": "g1-recognise-a-third"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": true,
-       "ccss_label": "Review · 1.G.A.3",
-       "prompt": "Count the equal parts.",
-       "form_prompt": "Count the equal parts. ___ parts",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ parts",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-2.png",
-       "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "rect_parts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-equal-and-unequal-parts"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-3",
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-3",
        "n": 3,
        "ccss": [
-        "2.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.2",
-       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
-       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 2; 6",
-       "accept": [
-        "3; 2; 6",
-        "3, 2, 6"
-       ],
-       "paper_answer": "3 rows of 2",
-       "answer_full": "3 rows of 2 · 6 squares",
-       "points": 1,
-       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ rows ___ in each row ___ squares",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-3.png",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "rect_grid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.2",
-       "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8 squares",
-       "answer_full": "8 squares",
-       "points": 1,
-       "help": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ squares",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-4.png",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.3",
-       "prompt": "All the parts are shaded. Complete.",
-       "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2 halves = 1 whole",
-       "answer_full": "2 halves = 1 whole",
-       "points": 1,
-       "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ halves = 1 whole",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-5.png",
-       "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "PIE"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-understand-the-whole"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.3",
-       "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "Shade 2 more",
-       "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
-       "points": 1,
-       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "I shade ___ more thirds.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-6.png",
-       "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "BAR"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-understand-the-whole"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-fractions-decimals-percentages-g2/rung-postb.pdf",
-     "key": "rung-fractions-decimals-percentages-g2/rung-postb-key.pdf",
-     "pages": 3,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-1",
-       "n": 1,
-       "ccss": [
         "1.G.A.3"
        ],
        "review": true,
        "ccss_label": "Review · 1.G.A.3",
-       "prompt": "1. Count the groups. 2. Count the candies in each group.",
-       "form_prompt": "1. Count the groups. 2. Count the candies in each group. (a) ___ groups (b) ___ in each Type the answers in order, with a ; between them.",
+       "prompt": "1 group is circled. How many equal groups are there?",
+       "form_prompt": "1 group is circled. How many equal groups are there? ___ groups",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 2",
+       "answer": "3",
        "accept": [
-        "3; 2",
-        "3, 2"
+        "3"
        ],
        "paper_answer": "3 equal groups",
-       "answer_full": "3 equal groups. Each group has 2.",
+       "answer_full": "3 equal groups",
        "points": 1,
-       "help": "Say: \"1. Count the groups. 2. Count the candies in each group.\" Point to the picture. Read the answer line: \"blank groups blank in each\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1. Count the groups. 2. Count the candies in each group.\" Point to the picture. Read the answer line: \"blank groups blank in each\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1 group is circled. How many equal groups are there?\" Point to the picture. Read the answer line: \"blank groups\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 group is circled. How many equal groups are there?\" Point to the picture. Read the answer line: \"blank groups\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ groups ___ in each",
-       "scoring": "teacher",
+       "answer_line": "___ groups",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-3.png",
        "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "plates"
+        "problem": "You Do 6",
+        "helper": "ring_plates"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-equal-and-unequal-parts"
+       "skill": 2,
+       "step": "g1-unit-fractions"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-2",
-       "n": 2,
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-4",
+       "n": 4,
        "ccss": [
         "1.G.A.3"
        ],
        "review": true,
        "ccss_label": "Review · 1.G.A.3",
-       "prompt": "Circle the shape with equal parts.",
-       "form_prompt": "Circle the shape with equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Split the square into 4 equal parts. Shade 1 part.",
+       "form_prompt": "Split the square into 4 equal parts. Shade 1 part. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -812,112 +500,31 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "4 equal parts, 1 part shaded",
+       "answer_full": "4 equal parts, 1 part shaded",
        "points": 1,
-       "help": "Say: \"Circle the shape with equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the shape with equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Split the square into 4 equal parts. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split the square into 4 equal parts. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-4.png",
        "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "labeled"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-equal-and-unequal-parts"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.2",
-       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
-       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 3; 12",
-       "accept": [
-        "4; 3; 12",
-        "4, 3, 12"
-       ],
-       "paper_answer": "4 rows of 3",
-       "answer_full": "4 rows of 3 · 12 squares",
-       "points": 1,
-       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ rows ___ in each row ___ squares",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-3.png",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 7",
+        "helper": "blank"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+       "step": "g1-unit-fractions"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.2",
-       "prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12 squares",
-       "answer_full": "12 squares (4 + 4 + 4)",
-       "points": 1,
-       "help": "Say: \"1. Draw lines to make 3 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1. Draw lines to make 3 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ squares",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-4.png",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "rect_grid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-5",
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-5",
        "n": 5,
        "ccss": [
         "2.G.A.3"
@@ -946,7 +553,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -961,7 +568,7 @@
        "step": "g2-understand-the-whole"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-6",
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-pre-6",
        "n": 6,
        "ccss": [
         "2.G.A.3"
@@ -979,9 +586,11 @@
         "3 quarters",
         "4 quarters"
        ],
-       "answer": "3 thirds, 2 halves and 4 quarters",
+       "answer": "3 thirds; 2 halves; 4 quarters",
        "accept": [
-        "3 thirds, 2 halves and 4 quarters"
+        "3 thirds",
+        "2 halves",
+        "4 quarters"
        ],
        "paper_answer": "3 thirds, 2 halves and 4 quarters",
        "answer_full": "3 thirds, 2 halves and 4 quarters",
@@ -992,7 +601,7 @@
        "answer_line": "3 thirds 1 half 2 halves 3 quarters 4 quarters",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-6.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -1000,6 +609,519 @@
         "week": "W00",
         "problem": "You Do 3",
         "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-understand-the-whole",
+       "multi": true
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-fractions-decimals-percentages-g2/rung-post.pdf",
+     "key": "rung-fractions-decimals-percentages-g2/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.2",
+        "2.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.2 · 2.G.A.3",
+       "prompt": "Does this show 1 third? Circle.",
+       "form_prompt": "Does this show 1 third? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 3 equal parts, 1 shaded: 1 third.",
+       "points": 1,
+       "help": "Say: \"Does this show 1 third? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Does this show 1 third? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-1.png",
+       "source_lesson": {
+        "id": "G1_Recognise_a_third",
+        "title": "Recognize a third",
+        "url": "/lessons/g1-recognise-a-third/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "rect_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g1-recognise-a-third"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.2",
+        "2.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.2 · 2.G.A.3",
+       "prompt": "Does this show a third? Circle.",
+       "form_prompt": "Does this show a third? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The parts are not equal.",
+       "points": 1,
+       "help": "Say: \"Does this show a third? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Does this show a third? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-2.png",
+       "source_lesson": {
+        "id": "G1_Recognise_a_third",
+        "title": "Recognize a third",
+        "url": "/lessons/g1-recognise-a-third/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "rect_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g1-recognise-a-third"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.G.A.3",
+       "prompt": "1 part is shaded. How many equal parts are there?",
+       "form_prompt": "1 part is shaded. How many equal parts are there? ___ parts",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 equal parts",
+       "answer_full": "3 equal parts",
+       "points": 1,
+       "help": "Say: \"1 part is shaded. How many equal parts are there?\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 part is shaded. How many equal parts are there?\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-3.png",
+       "source_lesson": {
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "circle_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.G.A.3",
+       "prompt": "Count the equal parts. How many are shaded?",
+       "form_prompt": "Count the equal parts: (a) ___ parts How many are shaded? (b) ___ shaded Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 1",
+       "accept": [
+        "2; 1",
+        "2;1",
+        "2, 1"
+       ],
+       "paper_answer": "2 equal parts. 1 part shaded.",
+       "answer_full": "2 equal parts. 1 part shaded.",
+       "points": 1,
+       "help": "Say: \"Count the equal parts. How many are shaded?\" Point to the picture. Read the answer line: \"blank parts blank shaded\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the equal parts. How many are shaded?\" Point to the picture. Read the answer line: \"blank parts blank shaded\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ parts ___ shaded",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-4.png",
+       "source_lesson": {
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "kite2"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
+       "prompt": "All the parts are shaded. Complete.",
+       "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
+       "points": 1,
+       "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-5.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-understand-the-whole"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
+       "prompt": "1 half is shaded. How much more makes 1 whole?",
+       "form_prompt": "1 half is shaded. How much more makes 1 whole?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "2 halves",
+        "1 half",
+        "1 third"
+       ],
+       "answer": "1 half",
+       "accept": [
+        "1 half"
+       ],
+       "paper_answer": "1 half",
+       "answer_full": "1 half",
+       "points": 1,
+       "help": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"2 halves\", \"1 half\", \"1 third\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"2 halves\", \"1 half\", \"1 third\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 halves 1 half 1 third",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-6.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-understand-the-whole"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-fractions-decimals-percentages-g2/rung-postb.pdf",
+     "key": "rung-fractions-decimals-percentages-g2/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.2",
+        "2.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.2 · 2.G.A.3",
+       "prompt": "Color 1 third of the circle.",
+       "form_prompt": "Color 1 third of the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Color any 1 of the 3 parts",
+       "answer_full": "Color any 1 of the 3 parts.",
+       "points": 1,
+       "help": "Say: \"Color 1 third of the circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Color 1 third of the circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G1_Recognise_a_third",
+        "title": "Recognize a third",
+        "url": "/lessons/g1-recognise-a-third/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pie"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g1-recognise-a-third"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.2",
+        "2.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.2 · 2.G.A.3",
+       "prompt": "Is 1 third shaded? Circle.",
+       "form_prompt": "Is 1 third shaded? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "yes",
+       "accept": [
+        "yes"
+       ],
+       "paper_answer": "yes",
+       "answer_full": "yes",
+       "points": 1,
+       "help": "Say: \"Is 1 third shaded? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 1 third shaded? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G1_Recognise_a_third",
+        "title": "Recognize a third",
+        "url": "/lessons/g1-recognise-a-third/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "rect_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g1-recognise-a-third"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.G.A.3",
+       "prompt": "1 part is circled. How many equal parts are there?",
+       "form_prompt": "1 part is circled. How many equal parts are there? ___ parts",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 equal parts",
+       "answer_full": "4 equal parts",
+       "points": 1,
+       "help": "Say: \"1 part is circled. How many equal parts are there?\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 part is circled. How many equal parts are there?\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "ring_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.G.A.3",
+       "prompt": "Circle the shapes with 1 equal part shaded.",
+       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
+       "points": 1,
+       "help": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes with 1 equal part shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "labeled"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
+       "prompt": "All the parts are shaded. Complete.",
+       "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 halves = 1 whole",
+       "answer_full": "2 halves = 1 whole",
+       "points": 1,
+       "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ halves = 1 whole",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "PIE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-understand-the-whole"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G2-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
+       "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "Shade 2 more",
+       "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
+       "points": 1,
+       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "I shade ___ more thirds.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1022,22 +1144,22 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g1-equal-and-unequal-parts",
-   "title": "Equal and unequal parts",
-   "ccss": "1.G.A.3",
-   "role": "earlier step",
+   "step": "g1-recognise-a-third",
+   "title": "Recognise a third",
+   "ccss": "",
+   "role": "core step",
    "lessons": [
-    "G1_Equal_and_unequal_parts"
+    "G1_Recognise_a_third"
    ]
   },
   {
    "skill": 2,
-   "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-   "title": "Partition a rectangle into rows and columns of squares",
-   "ccss": "2.G.A.2",
-   "role": "key skill",
+   "step": "g1-unit-fractions",
+   "title": "Unit fractions",
+   "ccss": "1.G.A.3",
+   "role": "core step",
    "lessons": [
-    "G2_Partition_rectangle_rows_columns_squares"
+    "G1_Unit_fractions"
    ]
   },
   {
@@ -1051,12 +1173,6 @@
    ]
   }
  ],
- "not_used": [
-  {
-   "step": "g1-find-the-whole",
-   "role": "earlier step",
-   "why": "G1_Find_the_whole: no problem makes a parallel item"
-  }
- ],
+ "not_used": [],
  "dropped": {}
 }

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W30",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G5_Order_of_operations",
      "title": "Order of operations",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "5.OA.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Evaluate_expressions_with_brackets",
      "title": "Evaluate expressions with parentheses, brackets and braces",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "5.OA.A.1"
      ],
@@ -95,7 +95,7 @@
     {
      "id": "G5_Solve_one_step_equations_with_a_bar_model",
      "title": "Solve one-step equations with a bar model",
-     "week": "W30",
+     "week": "W31",
      "codes": [
       "6.EE.B.7"
      ],
@@ -182,7 +182,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-operations-and-algebra/standard-pre.pdf",
      "key": "g5-operations-and-algebra/standard-pre-key.pdf",
      "pages": 6,
@@ -197,12 +197,13 @@
        "review": false,
        "ccss_label": "5.OA.A.1",
        "prompt": "Work it out: 25 + 9 × 13",
-       "form_prompt": "Work it out: 25 + 9 × 13",
+       "form_prompt": "Work it out: 25 + 9 × 13 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer": "142",
        "accept": [
+        "142",
         "9 × 13 = 117, 25 + 117 = 142"
        ],
        "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
@@ -219,7 +220,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "Q"
        },
@@ -235,15 +236,16 @@
        "review": false,
        "ccss_label": "5.OA.A.1",
        "prompt": "Work it out. Write the value of each layer.",
-       "form_prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer. (7 + 4) × 3 Value of ( ): (a) ___ Answer: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 11; Answer 33",
+       "answer": "11; 33",
        "accept": [
-        "( ) = 11; Answer 33",
-        "( ) = 11, Answer 33",
-        "( ) = 11; answer 33"
+        "11; 33",
+        "11, 33",
+        "11 and 33",
+        "( ) = 11; Answer 33"
        ],
        "paper_answer": "( ) = 11; Answer 33",
        "answer_full": "( ) = 11; Answer 33",
@@ -259,7 +261,7 @@
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "LAD"
        },
@@ -283,9 +285,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "4 × (8 + 5)",
        "accept": [
-        "4"
+        "4 × (8 + 5)",
+        "4 x (8 + 5)",
+        "(8 + 5) × 4",
+        "(8 + 5) x 4",
+        "4(8 + 5)"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (8 + 5)",
@@ -363,12 +369,13 @@
        "review": false,
        "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first. Input, then − 2, then × 3. The output is 30. The input is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "30 ÷ 3 = 10, 10 + 2 = 12",
+       "answer": "12",
        "accept": [
+        "12",
         "30 ÷ 3 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "30 ÷ 3 = 10, 10 + 2 = 12",
@@ -508,7 +515,7 @@
         "id": "G5_Solve_one_step_equations_with_a_bar_model",
         "title": "Solve one-step equations with a bar model",
         "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W30",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -520,7 +527,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-operations-and-algebra/standard-post.pdf",
      "key": "g5-operations-and-algebra/standard-post-key.pdf",
      "pages": 3,
@@ -535,12 +542,13 @@
        "review": false,
        "ccss_label": "5.OA.A.1",
        "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps on paper. Then work it out. 4 + 3 × 5 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer": "19",
        "accept": [
+        "19",
         "3 × 5 = 15, 4 + 15 = 19"
        ],
        "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
@@ -557,7 +565,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "Q"
        },
@@ -573,15 +581,16 @@
        "review": false,
        "ccss_label": "5.OA.A.1",
        "prompt": "Work it out. Write the value of each layer.",
-       "form_prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer. (9 + 5) × 4 Value of ( ): (a) ___ Answer: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 14; Answer 56",
+       "answer": "14; 56",
        "accept": [
-        "( ) = 14; Answer 56",
-        "( ) = 14, Answer 56",
-        "( ) = 14; answer 56"
+        "14; 56",
+        "14, 56",
+        "14 and 56",
+        "( ) = 14; Answer 56"
        ],
        "paper_answer": "( ) = 14; Answer 56",
        "answer_full": "( ) = 14; Answer 56",
@@ -597,7 +606,7 @@
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "LAD"
        },
@@ -621,9 +630,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "6 × (8 + 7)",
        "accept": [
-        "6"
+        "6 × (8 + 7)",
+        "6 x (8 + 7)",
+        "(8 + 7) × 6",
+        "(8 + 7) x 6",
+        "6(8 + 7)"
        ],
        "paper_answer": "6 ×",
        "answer_full": "6 × (8 + 7)",
@@ -701,12 +714,13 @@
        "review": false,
        "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first. Input, then − 2, then × 5. The output is 50. The input is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "50 ÷ 5 = 10, 10 + 2 = 12",
+       "answer": "12",
        "accept": [
+        "12",
         "50 ÷ 5 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "50 ÷ 5 = 10, 10 + 2 = 12",
@@ -815,38 +829,38 @@
        "id": "G5_OA_2-standard-post-8",
        "n": 8,
        "ccss": [
-        "5.OA.A.1",
-        "5.OA.A.2"
+        "5.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "5.OA.A.1 · 5.OA.A.2",
-       "prompt": "Solve 7 × n = 56. Use the bar model.",
-       "form_prompt": "Solve 7 × n = 56. Use the bar model. n = (a) ___ Check: 7 × (b) ___ = 56 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Work from the inside out.",
+       "form_prompt": "Work from the inside out. [(9 − 3) × 5] ÷ 3 Value of ( ): (a) ___ Value of [ ]: (b) ___ Answer: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8; 8",
+       "answer": "6; 30; 10",
        "accept": [
-        "8; 8",
-        "8, 8"
+        "6; 30; 10",
+        "6, 30, 10",
+        "( ) = 6; [ ] = 30; Answer 10"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 (check: 7 × 8 = 56)",
+       "paper_answer": "( ) = 6; [ ] = 30; Answer 10",
+       "answer_full": "( ) = 6; [ ] = 30; Answer 10",
        "points": 1,
-       "help": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work from the inside out.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work from the inside out.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "n = ___ Check: 7 × ___ = 56",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-standard-post-8.png",
        "source_lesson": {
-        "id": "G5_Solve_one_step_equations_with_a_bar_model",
-        "title": "Solve one-step equations with a bar model",
-        "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W30",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "LAD"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -858,41 +872,32 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W30",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G5_Order_of_operations",
      "title": "Order of operations",
-     "week": "W27",
+     "week": "W25",
      "codes": [
       "5.OA.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Evaluate_expressions_with_brackets",
-     "title": "Evaluate expressions with parentheses, brackets and braces",
-     "week": "W27",
-     "codes": [
-      "5.OA.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Write_and_interpret_numerical_expressions",
-     "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-     "week": "W28",
-     "codes": [
-      "5.OA.A.2"
      ],
      "tested": true
     },
     {
      "id": "G5_1_step_function_machines",
      "title": "1-step function machines",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "5.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Evaluate_expressions_with_brackets",
+     "title": "Evaluate expressions with parentheses, brackets and braces",
+     "week": "W28",
+     "codes": [
+      "5.OA.A.1"
      ],
      "tested": true
     },
@@ -906,9 +911,18 @@
      "tested": true
     },
     {
+     "id": "G5_Write_and_interpret_numerical_expressions",
+     "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+     "week": "W28",
+     "codes": [
+      "5.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Form_ordered_pairs",
      "title": "Form ordered pairs from corresponding terms",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "5.OA.B.3"
      ],
@@ -926,7 +940,7 @@
     {
      "id": "G5_Solve_one_step_equations_with_a_bar_model",
      "title": "Solve one-step equations with a bar model",
-     "week": "W30",
+     "week": "W31",
      "codes": [
       "6.EE.B.7"
      ],
@@ -1013,7 +1027,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-operations-and-algebra/priority-pre.pdf",
      "key": "g5-operations-and-algebra/priority-pre-key.pdf",
      "pages": 6,
@@ -1028,12 +1042,13 @@
        "review": false,
        "ccss_label": "5.OA.A.1",
        "prompt": "Work it out: 25 + 9 × 13",
-       "form_prompt": "Work it out: 25 + 9 × 13",
+       "form_prompt": "Work it out: 25 + 9 × 13 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer": "142",
        "accept": [
+        "142",
         "9 × 13 = 117, 25 + 117 = 142"
        ],
        "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
@@ -1050,7 +1065,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W27",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "Q"
        },
@@ -1060,92 +1075,6 @@
       {
        "id": "G5_OA_2-priority-pre-2",
        "n": 2,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Work it out. Write the value of each layer.",
-       "form_prompt": "Work it out. Write the value of each layer.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "( ) = 11; Answer 33",
-       "accept": [
-        "( ) = 11; Answer 33",
-        "( ) = 11, Answer 33",
-        "( ) = 11; answer 33"
-       ],
-       "paper_answer": "( ) = 11; Answer 33",
-       "answer_full": "( ) = 11; Answer 33",
-       "points": 1,
-       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G5_Evaluate_expressions_with_brackets",
-        "title": "Evaluate expressions with parentheses, brackets and braces",
-        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "LAD"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "3": "4",
-        "5": "7"
-       }
-      },
-      {
-       "id": "G5_OA_2-priority-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
-       "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 ×",
-       "answer_full": "4 × (8 + 5)",
-       "points": 1,
-       "help": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Expression: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Write_and_interpret_numerical_expressions",
-        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "chunks_v"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "6": "5",
-        "9": "8"
-       }
-      },
-      {
-       "id": "G5_OA_2-priority-pre-4",
-       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -1169,12 +1098,12 @@
        "answer_line": "30 − 9 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-4.png",
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
         "url": "/lessons/g5-1-step-function-machines/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "machine"
        },
@@ -1186,20 +1115,66 @@
        }
       },
       {
-       "id": "G5_OA_2-priority-pre-5",
-       "n": 5,
+       "id": "G5_OA_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer. (7 + 4) × 3 Value of ( ): (a) ___ Answer: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "11; 33",
+       "accept": [
+        "11; 33",
+        "11, 33",
+        "11 and 33",
+        "( ) = 11; Answer 33"
+       ],
+       "paper_answer": "( ) = 11; Answer 33",
+       "answer_full": "( ) = 11; Answer 33",
+       "points": 1,
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "LAD"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "3": "4",
+        "5": "7"
+       }
+      },
+      {
+       "id": "G5_OA_2-priority-pre-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first. Input, then − 2, then × 3. The output is 30. The input is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "30 ÷ 3 = 10, 10 + 2 = 12",
+       "answer": "12",
        "accept": [
+        "12",
         "30 ÷ 3 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "30 ÷ 3 = 10, 10 + 2 = 12",
@@ -1211,7 +1186,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-5.png",
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -1226,6 +1201,52 @@
         "4": "3",
         "40": "30",
         "13": "12"
+       }
+      },
+      {
+       "id": "G5_OA_2-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
+       "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4 × (8 + 5)",
+       "accept": [
+        "4 × (8 + 5)",
+        "4 x (8 + 5)",
+        "(8 + 5) × 4",
+        "(8 + 5) x 4",
+        "4(8 + 5)"
+       ],
+       "paper_answer": "4 ×",
+       "answer_full": "4 × (8 + 5)",
+       "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Expression: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "6": "5",
+        "9": "8"
        }
       },
       {
@@ -1260,7 +1281,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "big"
        },
@@ -1339,7 +1360,7 @@
         "id": "G5_Solve_one_step_equations_with_a_bar_model",
         "title": "Solve one-step equations with a bar model",
         "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W30",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1351,7 +1372,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-operations-and-algebra/priority-post.pdf",
      "key": "g5-operations-and-algebra/priority-post-key.pdf",
      "pages": 3,
@@ -1366,12 +1387,13 @@
        "review": false,
        "ccss_label": "5.OA.A.1",
        "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps on paper. Then work it out. 4 + 3 × 5 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer": "19",
        "accept": [
+        "19",
         "3 × 5 = 15, 4 + 15 = 19"
        ],
        "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
@@ -1388,7 +1410,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W27",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "Q"
        },
@@ -1398,92 +1420,6 @@
       {
        "id": "G5_OA_2-priority-post-2",
        "n": 2,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Work it out. Write the value of each layer.",
-       "form_prompt": "Work it out. Write the value of each layer.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "( ) = 14; Answer 56",
-       "accept": [
-        "( ) = 14; Answer 56",
-        "( ) = 14, Answer 56",
-        "( ) = 14; answer 56"
-       ],
-       "paper_answer": "( ) = 14; Answer 56",
-       "answer_full": "( ) = 14; Answer 56",
-       "points": 1,
-       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-2.png",
-       "source_lesson": {
-        "id": "G5_Evaluate_expressions_with_brackets",
-        "title": "Evaluate expressions with parentheses, brackets and braces",
-        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "LAD"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4",
-        "3": "5",
-        "5": "9"
-       }
-      },
-      {
-       "id": "G5_OA_2-priority-post-3",
-       "n": 3,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
-       "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6 ×",
-       "answer_full": "6 × (8 + 7)",
-       "points": 1,
-       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Expression: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-3.png",
-       "source_lesson": {
-        "id": "G5_Write_and_interpret_numerical_expressions",
-        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "chunks_v"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "6": "7",
-        "9": "8"
-       }
-      },
-      {
-       "id": "G5_OA_2-priority-post-4",
-       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -1507,12 +1443,12 @@
        "answer_line": "30 − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-4.png",
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
         "url": "/lessons/g5-1-step-function-machines/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "machine"
        },
@@ -1524,20 +1460,66 @@
        }
       },
       {
-       "id": "G5_OA_2-priority-post-5",
-       "n": 5,
+       "id": "G5_OA_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer. (9 + 5) × 4 Value of ( ): (a) ___ Answer: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "14; 56",
+       "accept": [
+        "14; 56",
+        "14, 56",
+        "14 and 56",
+        "( ) = 14; Answer 56"
+       ],
+       "paper_answer": "( ) = 14; Answer 56",
+       "answer_full": "( ) = 14; Answer 56",
+       "points": 1,
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-3.png",
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "LAD"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "3": "5",
+        "5": "9"
+       }
+      },
+      {
+       "id": "G5_OA_2-priority-post-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first. Input, then − 2, then × 5. The output is 50. The input is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "50 ÷ 5 = 10, 10 + 2 = 12",
+       "answer": "12",
        "accept": [
+        "12",
         "50 ÷ 5 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "50 ÷ 5 = 10, 10 + 2 = 12",
@@ -1549,7 +1531,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-5.png",
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -1564,6 +1546,52 @@
         "4": "5",
         "40": "50",
         "13": "12"
+       }
+      },
+      {
+       "id": "G5_OA_2-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
+       "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6 × (8 + 7)",
+       "accept": [
+        "6 × (8 + 7)",
+        "6 x (8 + 7)",
+        "(8 + 7) × 6",
+        "(8 + 7) x 6",
+        "6(8 + 7)"
+       ],
+       "paper_answer": "6 ×",
+       "answer_full": "6 × (8 + 7)",
+       "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Expression: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-5.png",
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "6": "7",
+        "9": "8"
        }
       },
       {
@@ -1597,7 +1625,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "big"
        },
@@ -1646,41 +1674,45 @@
        "id": "G5_OA_2-priority-post-8",
        "n": 8,
        "ccss": [
-        "5.OA.A.1",
         "5.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "5.OA.A.1 · 5.OA.A.2",
-       "prompt": "Solve 7 × n = 56. Use the bar model.",
-       "form_prompt": "Solve 7 × n = 56. Use the bar model. n = (a) ___ Check: 7 × (b) ___ = 56 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first. Input, then − 4, then × 5. The output is 50. The input is ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 8",
+       "answer": "14",
        "accept": [
-        "8; 8",
-        "8, 8"
+        "14",
+        "50 ÷ 5 = 10, 10 + 4 = 14"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 (check: 7 × 8 = 56)",
+       "paper_answer": "50 ÷ 5 = 10, 10 + 4 = 14",
+       "answer_full": "50 ÷ 5 = 10, 10 + 4 = 14. The input is 14.",
        "points": 1,
-       "help": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "n = ___ Check: 7 × ___ = 56",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-8.png",
        "source_lesson": {
-        "id": "G5_Solve_one_step_equations_with_a_bar_model",
-        "title": "Solve one-step equations with a bar model",
-        "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W30",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "id": "G5_2_step_function_machines",
+        "title": "2-step function machines",
+        "url": "/lessons/g5-2-step-function-machines/",
+        "week": "W28",
+        "problem": "You Do 5",
+        "helper": "machine"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "40": "50",
+        "13": "14"
+       }
       }
      ]
     }
@@ -1689,41 +1721,32 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W30",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G5_Order_of_operations",
      "title": "Order of operations",
-     "week": "W27",
+     "week": "W25",
      "codes": [
       "5.OA.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Evaluate_expressions_with_brackets",
-     "title": "Evaluate expressions with parentheses, brackets and braces",
-     "week": "W27",
-     "codes": [
-      "5.OA.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Write_and_interpret_numerical_expressions",
-     "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-     "week": "W28",
-     "codes": [
-      "5.OA.A.2"
      ],
      "tested": true
     },
     {
      "id": "G5_1_step_function_machines",
      "title": "1-step function machines",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "5.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Evaluate_expressions_with_brackets",
+     "title": "Evaluate expressions with parentheses, brackets and braces",
+     "week": "W28",
+     "codes": [
+      "5.OA.A.1"
      ],
      "tested": true
     },
@@ -1737,9 +1760,18 @@
      "tested": true
     },
     {
+     "id": "G5_Write_and_interpret_numerical_expressions",
+     "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+     "week": "W28",
+     "codes": [
+      "5.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Form_ordered_pairs",
      "title": "Form ordered pairs from corresponding terms",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "5.OA.B.3"
      ],
@@ -1753,20 +1785,11 @@
       "5.OA.B.3"
      ],
      "tested": true
-    },
-    {
-     "id": "G5_Solve_one_step_equations_with_a_bar_model",
-     "title": "Solve one-step equations with a bar model",
-     "week": "W30",
-     "codes": [
-      "6.EE.B.7"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -1788,24 +1811,6 @@
      },
      {
       "level": "WARN",
-      "where": "G5.OA.2 Essential pre 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Essential pre 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Essential pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Solve_one_step_equations_with_a_bar_model as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G5.OA.2 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Order_of_operations as the lesson has it"
@@ -1821,34 +1826,16 @@
       "where": "G5.OA.2 Essential post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Generate_two_sequences as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Essential post 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Essential post 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Essential post 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Solve_one_step_equations_with_a_bar_model as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-operations-and-algebra/essential-pre.pdf",
      "key": "g5-operations-and-algebra/essential-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_OA_2-essential-pre-1",
@@ -1859,12 +1846,13 @@
        "review": false,
        "ccss_label": "5.OA.A.1",
        "prompt": "Work it out: 25 + 9 × 13",
-       "form_prompt": "Work it out: 25 + 9 × 13",
+       "form_prompt": "Work it out: 25 + 9 × 13 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer": "142",
        "accept": [
+        "142",
         "9 × 13 = 117, 25 + 117 = 142"
        ],
        "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
@@ -1881,7 +1869,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W27",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "Q"
        },
@@ -1891,92 +1879,6 @@
       {
        "id": "G5_OA_2-essential-pre-2",
        "n": 2,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Work it out. Write the value of each layer.",
-       "form_prompt": "Work it out. Write the value of each layer.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "( ) = 11; Answer 33",
-       "accept": [
-        "( ) = 11; Answer 33",
-        "( ) = 11, Answer 33",
-        "( ) = 11; answer 33"
-       ],
-       "paper_answer": "( ) = 11; Answer 33",
-       "answer_full": "( ) = 11; Answer 33",
-       "points": 1,
-       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-2.png",
-       "source_lesson": {
-        "id": "G5_Evaluate_expressions_with_brackets",
-        "title": "Evaluate expressions with parentheses, brackets and braces",
-        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "LAD"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "3": "4",
-        "5": "7"
-       }
-      },
-      {
-       "id": "G5_OA_2-essential-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
-       "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 ×",
-       "answer_full": "4 × (8 + 5)",
-       "points": 1,
-       "help": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Expression: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Write_and_interpret_numerical_expressions",
-        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "chunks_v"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "6": "5",
-        "9": "8"
-       }
-      },
-      {
-       "id": "G5_OA_2-essential-pre-4",
-       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -2000,12 +1902,12 @@
        "answer_line": "30 − 9 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-4.png",
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
         "url": "/lessons/g5-1-step-function-machines/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "machine"
        },
@@ -2017,20 +1919,66 @@
        }
       },
       {
-       "id": "G5_OA_2-essential-pre-5",
-       "n": 5,
+       "id": "G5_OA_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer. (7 + 4) × 3 Value of ( ): (a) ___ Answer: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "11; 33",
+       "accept": [
+        "11; 33",
+        "11, 33",
+        "11 and 33",
+        "( ) = 11; Answer 33"
+       ],
+       "paper_answer": "( ) = 11; Answer 33",
+       "answer_full": "( ) = 11; Answer 33",
+       "points": 1,
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "LAD"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "3": "4",
+        "5": "7"
+       }
+      },
+      {
+       "id": "G5_OA_2-essential-pre-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first. Input, then − 2, then × 3. The output is 30. The input is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "30 ÷ 3 = 10, 10 + 2 = 12",
+       "answer": "12",
        "accept": [
+        "12",
         "30 ÷ 3 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "30 ÷ 3 = 10, 10 + 2 = 12",
@@ -2042,7 +1990,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-5.png",
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -2057,6 +2005,52 @@
         "4": "3",
         "40": "30",
         "13": "12"
+       }
+      },
+      {
+       "id": "G5_OA_2-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
+       "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4 × (8 + 5)",
+       "accept": [
+        "4 × (8 + 5)",
+        "4 x (8 + 5)",
+        "(8 + 5) × 4",
+        "(8 + 5) x 4",
+        "4(8 + 5)"
+       ],
+       "paper_answer": "4 ×",
+       "answer_full": "4 × (8 + 5)",
+       "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Expression: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "6": "5",
+        "9": "8"
        }
       },
       {
@@ -2091,7 +2085,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "big"
        },
@@ -2136,57 +2130,17 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G5_OA_2-essential-pre-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.1",
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1 · 5.OA.A.2",
-       "prompt": "Solve n + 9 = 20. Use the bar model.",
-       "form_prompt": "Solve n + 9 = 20. Use the bar model. n = (a) ___ Check: (b) ___ + 9 = 20 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "11; 11",
-       "accept": [
-        "11; 11",
-        "11, 11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11 (check: 11 + 9 = 20)",
-       "points": 1,
-       "help": "Say: \"Solve n + 9 = 20. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: blank + 9 = 20\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Solve n + 9 = 20. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: blank + 9 = 20\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "n = ___ Check: ___ + 9 = 20",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-pre-8.png",
-       "source_lesson": {
-        "id": "G5_Solve_one_step_equations_with_a_bar_model",
-        "title": "Solve one-step equations with a bar model",
-        "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W30",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ],
      "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-operations-and-algebra/essential-post.pdf",
      "key": "g5-operations-and-algebra/essential-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_OA_2-essential-post-1",
@@ -2197,12 +2151,13 @@
        "review": false,
        "ccss_label": "5.OA.A.1",
        "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps on paper. Then work it out. 4 + 3 × 5 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer": "19",
        "accept": [
+        "19",
         "3 × 5 = 15, 4 + 15 = 19"
        ],
        "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
@@ -2219,7 +2174,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W27",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "Q"
        },
@@ -2229,92 +2184,6 @@
       {
        "id": "G5_OA_2-essential-post-2",
        "n": 2,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Work it out. Write the value of each layer.",
-       "form_prompt": "Work it out. Write the value of each layer.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "( ) = 14; Answer 56",
-       "accept": [
-        "( ) = 14; Answer 56",
-        "( ) = 14, Answer 56",
-        "( ) = 14; answer 56"
-       ],
-       "paper_answer": "( ) = 14; Answer 56",
-       "answer_full": "( ) = 14; Answer 56",
-       "points": 1,
-       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-2.png",
-       "source_lesson": {
-        "id": "G5_Evaluate_expressions_with_brackets",
-        "title": "Evaluate expressions with parentheses, brackets and braces",
-        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "LAD"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4",
-        "3": "5",
-        "5": "9"
-       }
-      },
-      {
-       "id": "G5_OA_2-essential-post-3",
-       "n": 3,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
-       "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6 ×",
-       "answer_full": "6 × (8 + 7)",
-       "points": 1,
-       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Expression: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-3.png",
-       "source_lesson": {
-        "id": "G5_Write_and_interpret_numerical_expressions",
-        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "chunks_v"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "6": "7",
-        "9": "8"
-       }
-      },
-      {
-       "id": "G5_OA_2-essential-post-4",
-       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -2338,12 +2207,12 @@
        "answer_line": "30 − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-4.png",
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
         "url": "/lessons/g5-1-step-function-machines/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "machine"
        },
@@ -2355,20 +2224,66 @@
        }
       },
       {
-       "id": "G5_OA_2-essential-post-5",
-       "n": 5,
+       "id": "G5_OA_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer. (9 + 5) × 4 Value of ( ): (a) ___ Answer: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "14; 56",
+       "accept": [
+        "14; 56",
+        "14, 56",
+        "14 and 56",
+        "( ) = 14; Answer 56"
+       ],
+       "paper_answer": "( ) = 14; Answer 56",
+       "answer_full": "( ) = 14; Answer 56",
+       "points": 1,
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "LAD"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "3": "5",
+        "5": "9"
+       }
+      },
+      {
+       "id": "G5_OA_2-essential-post-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
        "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first. Input, then − 2, then × 5. The output is 50. The input is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "50 ÷ 5 = 10, 10 + 2 = 12",
+       "answer": "12",
        "accept": [
+        "12",
         "50 ÷ 5 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "50 ÷ 5 = 10, 10 + 2 = 12",
@@ -2380,7 +2295,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-5.png",
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -2395,6 +2310,52 @@
         "4": "5",
         "40": "50",
         "13": "12"
+       }
+      },
+      {
+       "id": "G5_OA_2-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
+       "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6 × (8 + 7)",
+       "accept": [
+        "6 × (8 + 7)",
+        "6 x (8 + 7)",
+        "(8 + 7) × 6",
+        "(8 + 7) x 6",
+        "6(8 + 7)"
+       ],
+       "paper_answer": "6 ×",
+       "answer_full": "6 × (8 + 7)",
+       "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Expression: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-5.png",
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "6": "7",
+        "9": "8"
        }
       },
       {
@@ -2428,7 +2389,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "big"
        },
@@ -2469,46 +2430,6 @@
         "week": "W29",
         "problem": "You Do 2",
         "helper": "T"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_OA_2-essential-post-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.1",
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1 · 5.OA.A.2",
-       "prompt": "Solve 7 × n = 56. Use the bar model.",
-       "form_prompt": "Solve 7 × n = 56. Use the bar model. n = (a) ___ Check: 7 × (b) ___ = 56 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 8",
-       "accept": [
-        "8; 8",
-        "8, 8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8 (check: 7 × 8 = 56)",
-       "points": 1,
-       "help": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "n = ___ Check: 7 × ___ = 56",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-essential-post-8.png",
-       "source_lesson": {
-        "id": "G5_Solve_one_step_equations_with_a_bar_model",
-        "title": "Solve one-step equations with a bar model",
-        "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W30",
-        "problem": "Exit ticket 2",
-        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2648,9 +2569,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "25",
+    "answer": "35; 35; 25",
     "accept": [
-     "25"
+     "35; 35; 25",
+     "35, 35, 25"
     ],
     "paper_answer": "25",
     "answer_full": "35 · 25",
@@ -2689,10 +2611,12 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "5 columns of 4. 5; 4; 20",
+    "answer": "5; 4; 20",
     "accept": [
-     "5 columns of 4. 5; 4; 20",
-     "5 columns of 4. 5, 4, 20"
+     "5; 4; 20",
+     "4; 5; 20",
+     "5, 4, 20",
+     "4, 5, 20"
     ],
     "paper_answer": "20",
     "answer_full": "5 columns of 4. 5 × 4 = 20",
@@ -2823,11 +2747,13 @@
     "prompt": "A school has 415 books. It buys 228 more. Find how many books it has now.",
     "form_prompt": "A school has 415 books. It buys 228 more. Find how many books it has now. ___ books",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "415 + 228 = 643",
+    "answer": "643",
     "accept": [
-     "415 + 228 = 643"
+     "643",
+     "415 + 228 = 643",
+     "228 + 415 = 643"
     ],
     "paper_answer": "415 + 228 = 643 books",
     "answer_full": "415 + 228 = 643 books",
@@ -2867,12 +2793,13 @@
     "review": false,
     "ccss_label": "3.OA.D.9 · 3.OA.C.7",
     "prompt": "Write the missing numbers in the 4 column.",
-    "form_prompt": "Write the missing numbers in the 4 column.",
+    "form_prompt": "Write the missing numbers in the 4 column, from top to bottom. (a) ___ (b) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "16, 20",
+    "answer": "16; 20",
     "accept": [
+     "16; 20",
      "16, 20"
     ],
     "paper_answer": "16, 20",
@@ -2909,13 +2836,14 @@
     "review": false,
     "ccss_label": "4.NBT.B.4 · 4.OA.A.3",
     "prompt": "Find the missing part. Then find the difference between the parts.",
-    "form_prompt": "Find the missing part. Then find the difference between the parts. Difference = ___",
+    "form_prompt": "The whole is 900. One part is 350. Find the missing part. Then find the difference between the parts. Missing part = (a) ___ Difference = (b) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "550",
+    "answer": "550; 200",
     "accept": [
-     "550"
+     "550; 200",
+     "550, 200"
     ],
     "paper_answer": "550",
     "answer_full": "550. Difference 200.",
@@ -2996,13 +2924,44 @@
     "review": false,
     "ccss_label": "4.OA.C.5",
     "prompt": "Find the rule. Write the next number.",
-    "form_prompt": "Find the rule. Write the next number. The rule is ___",
+    "form_prompt": "Find the rule. Write the next number. 30, 26, 22, 18, (a) ___ The rule is (b) ___ Type the rule like this: add 10 or subtract 10. Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "14",
+    "answer": "14; subtract 4",
     "accept": [
-     "14"
+     "14; subtract 4",
+     "14, subtract 4",
+     "14; subtract 4 each time",
+     "14, subtract 4 each time",
+     "14; subtracting 4",
+     "14, subtracting 4",
+     "14; − 4",
+     "14, − 4",
+     "14; −4",
+     "14, −4",
+     "14; -4",
+     "14, -4",
+     "14; - 4",
+     "14, - 4",
+     "14; take away 4",
+     "14, take away 4",
+     "14; minus 4",
+     "14, minus 4",
+     "14; 4 less",
+     "14, 4 less",
+     "14; count back 4",
+     "14, count back 4",
+     "14; count back in 4s",
+     "14, count back in 4s",
+     "14; count back by 4s",
+     "14, count back by 4s",
+     "14; go down by 4",
+     "14, go down by 4",
+     "14; goes down by 4",
+     "14, goes down by 4",
+     "14; it goes down by 4",
+     "14, it goes down by 4"
     ],
     "paper_answer": "Subtract 4",
     "answer_full": "Subtract 4. 14",

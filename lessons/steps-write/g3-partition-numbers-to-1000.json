@@ -1,0 +1,495 @@
+{
+ "warm-1": {
+  "goal": "We find: half of 16.",
+  "steps": [
+   "Draw a bar for 16 in 2 equal parts.",
+   "Half is 1 part. Find 16 ÷ 2 = 8.",
+   "So half of 16 = 8."
+  ],
+  "why": "2 equal parts of 8 make 16.",
+  "say": [
+   "Half is 1 part.",
+   "16 ÷ 2 = 8.",
+   "Half of 16 is 8."
+  ],
+  "answer": "Half of 16 = 8."
+ },
+ "warm-3": {
+  "goal": "We decide: which is longer: 45 cm or 1 m?",
+  "steps": [
+   "1 m = 100 cm.",
+   "100 has more digits than 45, so 100 is greater.",
+   "So circle 1 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "Use the same unit.",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m is longer than 45 cm."
+ },
+ "pre-1": {
+  "goal": "We find: 93 = 90 + ?",
+  "steps": [
+   "The whole is 93. One part is 90.",
+   "90 is the tens part.",
+   "The other part is the ones digit.",
+   "So 93 = 90 + 3."
+  ],
+  "why": "93 is 9 tens and 3 ones. 90 + 3 = 93.",
+  "say": [
+   "The whole is 93.",
+   "One part is 90.",
+   "The other part is 3."
+  ],
+  "answer": "93 = 90 + 3."
+ },
+ "ido-0": {
+  "goal": "We find: the parts of 259.",
+  "steps": [
+   "Write 259 in a place value chart.",
+   "Hundreds: 2. Tens: 5. Ones: 9.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 259 = 200 + 50 + 9."
+  ],
+  "why": "Each part is a digit's value: 2 hundreds, 5 tens and 9 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "259 = 200 + 50 + 9."
+  ],
+  "answer": "2 hundreds, 5 tens, 9 ones. 259 = 200 + 50 + 9."
+ },
+ "ido-1": {
+  "goal": "We find: the parts of 182.",
+  "steps": [
+   "Write 182 in a place value chart.",
+   "Hundreds: 1. Tens: 8. Ones: 2.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 100, 80 and 2: 182 = 100 + 80 + 2."
+  ],
+  "why": "Each part is a digit's value: 1 hundred, 8 tens and 2 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "182 = 100 + 80 + 2."
+  ],
+  "answer": "182 = 100 + 80 + 2."
+ },
+ "ido-2": {
+  "goal": "We find: the parts of 609.",
+  "steps": [
+   "Write 609 in a place value chart.",
+   "Hundreds: 6. Tens: 0. Ones: 9.",
+   "The tens digit is 0. There is no tens part.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 609 = 600 + 9."
+  ],
+  "why": "Each part is a digit's value: 6 hundreds and 9 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
+   "609 = 600 + 9."
+  ],
+  "answer": "609 = 600 + 9."
+ },
+ "wedo-0": {
+  "goal": "We find: the parts of 538.",
+  "steps": [
+   "Write 538 in a place value chart.",
+   "Hundreds: 5. Tens: 3. Ones: 8.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 538 = 500 + 30 + 8."
+  ],
+  "why": "Each part is a digit's value: 5 hundreds, 3 tens and 8 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "538 = 500 + 30 + 8."
+  ],
+  "answer": "538 = 500 + 30 + 8."
+ },
+ "wedo-1": {
+  "goal": "We find: the parts of 425.",
+  "steps": [
+   "Put the counters in order: hundreds, tens, ones.",
+   "Write 425 in a place value chart.",
+   "Hundreds: 4. Tens: 2. Ones: 5.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 425 = 400 + 20 + 5."
+  ],
+  "why": "Each part is a digit's value: 4 hundreds, 2 tens and 5 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "425 = 400 + 20 + 5."
+  ],
+  "answer": "425 = 400 + 20 + 5."
+ },
+ "wedo-2": {
+  "goal": "We find: the parts of 735.",
+  "steps": [
+   "Write 735 in a place value chart.",
+   "Hundreds: 7. Tens: 3. Ones: 5.",
+   "700 is given. Find the parts left.",
+   "So the missing parts are 30 and 5: 735 = 700 + 30 + 5."
+  ],
+  "why": "Each part is a digit's value: 7 hundreds, 3 tens and 5 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "735 = 700 + 30 + 5."
+  ],
+  "answer": "The missing parts are 30 and 5. 735 = 700 + 30 + 5."
+ },
+ "wedo-3": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The counters are gray: the column tells their value. Write each count in its box.",
+   "Hundreds: 6. Tens: 3. Ones: 1.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the number is 631. 631 = 600 + 30 + 1."
+  ],
+  "why": "Each count is the digit in its column: 6 hundreds, 3 tens and 1 one is 631.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 631."
+  ],
+  "answer": "6 hundreds, 3 tens and 1 one. The number is 631. 631 = 600 + 30 + 1.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-4": {
+  "goal": "We find: the parts of 283.",
+  "steps": [
+   "Write 283 in a place value chart.",
+   "Hundreds: 2. Tens: 8. Ones: 3.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 283 = 200 + 80 + 3."
+  ],
+  "why": "Each part is a digit's value: 2 hundreds, 8 tens and 3 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "283 = 200 + 80 + 3."
+  ],
+  "answer": "283 = 200 + 80 + 3."
+ },
+ "youdo-0": {
+  "goal": "We find: the parts of 364.",
+  "steps": [
+   "Write 364 in a place value chart.",
+   "Hundreds: 3. Tens: 6. Ones: 4.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 364 = 300 + 60 + 4."
+  ],
+  "why": "Each part is a digit's value: 3 hundreds, 6 tens and 4 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "364 = 300 + 60 + 4."
+  ],
+  "answer": "364 = 300 + 60 + 4."
+ },
+ "youdo-1": {
+  "goal": "We find: the parts of 452.",
+  "steps": [
+   "Write 452 in a place value chart.",
+   "Hundreds: 4. Tens: 5. Ones: 2.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 452 = 400 + 50 + 2."
+  ],
+  "why": "Each part is a digit's value: 4 hundreds, 5 tens and 2 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "452 = 400 + 50 + 2."
+  ],
+  "answer": "452 = 400 + 50 + 2."
+ },
+ "youdo-2": {
+  "goal": "We find: the parts of 173.",
+  "steps": [
+   "Write 173 in a place value chart.",
+   "Hundreds: 1. Tens: 7. Ones: 3.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 173 = 100 + 70 + 3."
+  ],
+  "why": "Each part is a digit's value: 1 hundred, 7 tens and 3 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "173 = 100 + 70 + 3."
+  ],
+  "answer": "173 = 100 + 70 + 3."
+ },
+ "exit-0": {
+  "goal": "We find: the parts of 486.",
+  "steps": [
+   "Write 486 in a place value chart.",
+   "Hundreds: 4. Tens: 8. Ones: 6.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 486 = 400 + 80 + 6."
+  ],
+  "why": "Each part is a digit's value: 4 hundreds, 8 tens and 6 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "486 = 400 + 80 + 6."
+  ],
+  "answer": "486 = 400 + 80 + 6.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["486"]}, {"k": "pv", "cols": "H T O", "rows": ["486"], "hl": ["H", "T", "O"]}, [{"k": "pv", "cols": "H T O", "rows": ["486"]}, {"k": "tab", "head": ["4 hundreds", "8 tens", "6 ones"], "rows": [["400", "80", "6"]]}], {"k": "own", "marks": [["t", 40, 100, "400", "b", 61], ["t", 164.4, 100, "80", "b", 61], ["t", 288.8, 100, "6", "b", 61]]}]
+ },
+ "exit-1": {
+  "goal": "We find: the missing part in 250 = 200 + ? and 405 = 400 + ?",
+  "steps": [
+   "250: Hundreds: 2. Tens: 5. Ones: 0. There is no ones part.",
+   "200 is the hundreds part. The tens part is missing.",
+   "405: Hundreds: 4. Tens: 0. Ones: 5. There is no tens part.",
+   "So 250 = 200 + 50 and 405 = 400 + 5."
+  ],
+  "why": "Each part is a digit's value. A 0 digit gives no part.",
+  "say": [
+   "Find the missing column.",
+   "The digit gives its value.",
+   "A 0 gives no part."
+  ],
+  "answer": "250 = 200 + 50. 405 = 400 + 5.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [[{"k": "own", "h": 140, "marks": []}, {"k": "pv", "cols": "H T O", "rows": ["250"]}], [{"k": "own", "marks": [["ring", 227, 0, 80, 60]], "h": 140}, {"k": "pv", "cols": "H T O", "rows": ["250"], "hl": ["T"]}], [{"k": "own", "marks": [["ring", 227, 70, 80, 60]], "h": 140}, {"k": "pv", "cols": "H T O", "rows": ["405"], "hl": ["O"]}], {"k": "own", "marks": [["t", 267, 30, "50", "b", 65], ["t", 267, 100, "5", "b", 65]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: the parts of 491.",
+  "steps": [
+   "Write 491 in a place value chart.",
+   "Hundreds: 4. Tens: 9. Ones: 1.",
+   "400 is given. Find the parts left.",
+   "So the missing parts are 90 and 1: 491 = 400 + 90 + 1."
+  ],
+  "why": "Each part is a digit's value: 4 hundreds, 9 tens and 1 one.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "491 = 400 + 90 + 1."
+  ],
+  "answer": "The missing parts are 90 and 1. 491 = 400 + 90 + 1."
+ },
+ "youdo-4": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of counter. Write each count in its box.",
+   "Hundreds: 2. Tens: 1. Ones: 6.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the number is 216. 216 = 200 + 10 + 6."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 1 ten and 6 ones is 216.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 216."
+  ],
+  "answer": "The number is 216. 216 = 200 + 10 + 6.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing part in each one.",
+  "steps": [
+   "328 = ? + 20 + 8: the hundreds part is missing. Hundreds: 3.",
+   "249 = 200 + ? + 9: the tens part is missing. Tens: 4.",
+   "804 = ? + 4: the hundreds part is missing. Hundreds: 8.",
+   "So the missing parts are 300, 40 and 800."
+  ],
+  "why": "Each part is a digit's value: the digit, then a 0 for each place after it.",
+  "say": [
+   "Find the missing column.",
+   "The digit gives its value."
+  ],
+  "answer": "328 = 300 + 20 + 8. 249 = 200 + 40 + 9. 804 = 800 + 4."
+ },
+ "youdo-6": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The counters are gray: the column tells their value. Write each count in its box.",
+   "Hundreds: 5. Tens: none, write 0. Ones: 7.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the number is 507. 507 = 500 + 7."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 0 tens and 7 ones is 507.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 507."
+  ],
+  "answer": "The number is 507. 507 = 500 + 7.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-9": {
+  "goal": "We find: the missing whole in each one.",
+  "steps": [
+   "900 + 40: 9 hundreds, 4 tens, no ones. Write 0 for the ones.",
+   "700 + 5: 7 hundreds, no tens, 5 ones. Write 0 for the tens.",
+   "60 + 3 + 200: biggest on the left. 2 hundreds, 6 tens, 3 ones.",
+   "So 940 = 900 + 40, 705 = 700 + 5 and 263 = 60 + 3 + 200."
+  ],
+  "why": "Each part is one column's value. A 0 holds a place with no part.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "Biggest place on the left."
+  ],
+  "answer": "940, 705 and 263."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 435 = 4 + 3 + 5?",
+  "steps": [
+   "4 + 3 + 5 = 12.",
+   "435 is much more than 12.",
+   "The 4 is 4 hundreds, the 3 is 3 tens, the 5 is 5 ones.",
+   "So 435 = 400 + 30 + 5. Nasser is not correct: circle No."
+  ],
+  "why": "The place of a digit tells us its value.",
+  "say": [
+   "Use the value of each digit.",
+   "The 4 is worth 400.",
+   "435 = 400 + 30 + 5."
+  ],
+  "answer": "No. 435 = 400 + 30 + 5.",
+  "pic": {
+   "fp": "dqj6du",
+   "make": [
+    ["Build 435: 4 hundreds, 3 tens and 5 ones.", {"k": "gk", "p": [["b10", 4, 3, 5]]}],
+    ["Now build Nasser's parts with counters: 4, 3 and 5. How many counters?", {"k": "gk", "p": [["cu", [[4, "r"], [3, "b"], [5, "g"]], {"per": 12}]]}],
+    ["4 + 3 + 5 = 12. Put 12 under 435. Are they the same?", {"k": "gk", "p": [["b10", 4, 3, 5], ["b10", 0, 1, 2]]}]
+   ],
+   "see": [
+    ["Read what Nasser says.", {"k": "own"}],
+    ["Add Nasser's parts. 4 + 3 + 5 = ?", [{"k": "own", "marks": [["ring", 56, 29, 66, 19]], "h": 120}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "ask": [12], "jumps": [[0, 4, "4"], [4, 7, "+ 3"], [7, 12, "+ 5"]], "lab": [0, 4, 7]}]],
+    ["4 + 3 + 5 = 12. Is 12 the same as 435?", [{"k": "own", "marks": [["ring", 56, 29, 66, 19]], "h": 120}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 7, "+ 3"], [7, 12, "+ 5"]], "lab": [0, 4, 7, 12]}]],
+    ["Write 435 in a chart. What is each digit worth?", [{"k": "own", "h": 120}, {"k": "pv", "cols": "H T O", "rows": ["435"]}]],
+    ["The 4 is 4 hundreds, the 3 is 3 tens, the 5 is 5 ones.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 3, "O": 5}]}]],
+    ["So circle Yes or No. Then write the value of each digit.", [{"k": "cards", "items": ["Yes", "No"]}, {"k": "eq", "rows": ["435 = ? + ? + ?"]}]]
+   ]
+  },
+  "fill": ["400", "30", "5"]
+ },
+ "youdo-8": {
+  "goal": "We find: a number greater than 500 from the 3 cards, and its parts.",
+  "steps": [
+   "The hundreds digit must be more than 5. Use 6 or 8.",
+   "We choose 6 for the hundreds place.",
+   "Put 3 in the tens place and 8 in the ones place.",
+   "So the number is 638. 638 = 600 + 30 + 8."
+  ],
+  "why": "A 3-digit number is greater than 500 when its hundreds digit is more than 5. 683, 836 and 863 work too.",
+  "say": [
+   "Put 6 or 8 first.",
+   "I make 638.",
+   "638 = 600 + 30 + 8."
+  ],
+  "answer": "e.g. 638 = 600 + 30 + 8 (or 683, 836, 863).",
+  "note": "4 answers work: 638, 683, 836 and 863.",
+  "pic": {
+   "fp": "rita7g",
+   "make": [
+    ["Take the cards 3, 8 and 6. Make 3 places on the table.", {"k": "cards", "items": ["3", "8", "6"]}],
+    ["Try 3 in the hundreds place. Build 3 hundreds. Is it more than 5 hundreds?", [{"k": "cards", "items": ["3", "?", "?"]}, {"k": "gk", "p": [["row", ["b10", 3, 0, 0], ["t", "or"], ["b10", 5, 0, 0]]]}]],
+    ["Take the 3 away. Try 6 in the hundreds place. Is 6 hundreds more than 5 hundreds?", [{"k": "cards", "items": ["6", "?", "?"]}, {"k": "gk", "p": [["row", ["b10", 6, 0, 0], ["t", "or"], ["b10", 5, 0, 0]]]}]],
+    ["Put your last 2 cards in the tens and ones places. Read your number.", [{"k": "cards", "items": [["6", "hundreds"], ["?", "tens"], ["?", "ones"]]}, {"k": "cards", "items": ["3", "8"]}]]
+   ],
+   "see": [
+    ["Look at the 3 cards. Each card is 1 digit of the number.", {"k": "own"}],
+    ["Try each card in the hundreds place: 300, 800, 600. Which are greater than 500?", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "pts": [[300, "300", "p"], [600, "600", "p"], [800, "800", "p"]], "shade": [[500, 1000, "g"]]}]],
+    ["600 and 800 are greater than 500. Choose 6 or 8 for the hundreds.", {"k": "own", "marks": [["ring", 58, 0, 52, 66], ["ring", 116, 0, 52, 66]], "crop": [-3, -4, 174, 74]}],
+    ["Here we choose 6. The cards 3 and 8 are left. Put them in the empty places.", [{"k": "own", "marks": [["ring", 116, 0, 52, 66]], "h": 140, "crop": [-3, -4, 174, 74]}, {"k": "pv", "cols": "H T O", "rows": ["6??"]}]],
+    ["So write your number. Then write its hundreds, tens and ones.", [{"k": "own", "h": 140}, {"k": "eq", "rows": ["? = ? + ? + ?"]}]]
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: 63 − 28.",
+  "steps": [
+   "Write 63 over 28, ones under ones.",
+   "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 28 = 35."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 8 = 5.",
+   "63 − 28 = 35."
+  ],
+  "answer": "63 − 28 = 35."
+ },
+ "pre-2": {
+  "goal": "We find: what the 3 is worth in 38.",
+  "steps": [
+   "The 3 is in the tens column.",
+   "3 tens: 10, 20, 30.",
+   "So the 3 is worth 30."
+  ],
+  "why": "3 tens is 30.",
+  "say": [
+   "The 3 is 3 tens.",
+   "3 tens is 30."
+  ],
+  "answer": "The 3 in 38 is worth 30."
+ },
+ "warm-2": {
+  "goal": "We find: how much money the note and the coin make.",
+  "steps": [
+   "Count riyals and dirhams apart.",
+   "100 dirhams make 1 riyal. The coin is less than 100 dirhams. It stays in dirhams.",
+   "So the total is QR 1 and 25 dh."
+  ],
+  "why": "The note is riyals. The coin is dirhams. We do not add the 2 numbers together.",
+  "say": [
+   "The note is 1 riyal.",
+   "The coin is 25 dirhams.",
+   "Total: QR 1 and 25 dh."
+  ],
+  "answer": "The total is QR 1 and 25 dh.",
+  "pic": {
+   "fp": "1ty4l3s",
+   "see": [
+    ["Look at the note and the coin.", {"k": "own"}],
+    ["Read the note. How many riyals is it?", {"k": "own", "marks": [["path", "M3.0,7.0 L101.0,7.0 L101.0,63.0 L3.0,63.0 Z", "r"]], "crop": [-4, -2, 186, 76]}],
+    ["Read the coin. How many dirhams is it?", {"k": "own", "marks": [["ring", 109, 2, 66, 66]], "crop": [-4, -2, 186, 76]}],
+    ["So write the riyals first. Then write the dirhams.", [{"k": "own"}, {"k": "eq", "rows": ["Total = QR ? and ? dh"]}]]
+   ]
+  },
+  "fill": ["1", "25"]
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 47.",
+  "steps": [
+   "47 is 4 tens and some ones.",
+   "4 tens is 40. We have this part.",
+   "So the ones are the other part. 47 = 7 + 40."
+  ],
+  "why": "We can split a 2-digit number into its tens and its ones.",
+  "say": [
+   "47 is 4 tens and 7 ones.",
+   "4 tens is 40.",
+   "47 = 7 + 40."
+  ],
+  "answer": "The missing part is 7: 47 = 7 + 40.",
+  "pic": {
+   "fp": "yjdqu1",
+   "see": [
+    ["Look at the number sentence. 47 has 2 parts. One part is 40.", {"k": "own", "marks": [["ring", 212, -2, 60, 62]], "crop": [-4, -8, 284, 76]}],
+    ["Draw 40 with rods. How many tens are in 40?", [{"k": "own", "h": 120, "crop": [-4, -8, 276, 76]}, {"k": "gk", "p": [["b10", 0, 4, 0]]}]],
+    ["40 is 4 tens. Write 47 and 40 in a chart. Look at the ones column.", [{"k": "own", "h": 120, "crop": [-4, -8, 276, 76]}, {"k": "pv", "cols": "T O", "rows": ["47", "40"], "hl": ["O"]}]],
+    ["So write how many ones 40 needs to make 47.", [{"k": "own", "h": 120, "crop": [-4, -8, 276, 76]}, {"k": "bar", "rows": [{"top": "47", "parts": [[40, "40", "o"], [7, "?", "w"]]}]}]]
+   ]
+  },
+  "fill": ["7"]
+ }
+}

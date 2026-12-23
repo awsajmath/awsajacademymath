@@ -32,7 +32,7 @@
     {
      "id": "G5_Convert_customary_units_of_length",
      "title": "Convert customary units of length (inches, feet, yards, miles)",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "5.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Convert_customary_units_of_weight_and_capacity",
      "title": "Convert customary units of weight and capacity",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "5.MD.A.1"
      ],
@@ -183,7 +183,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-area-perimeter-and-volume/standard-pre.pdf",
      "key": "g5-area-perimeter-and-volume/standard-pre-key.pdf",
      "pages": 6,
@@ -220,7 +220,7 @@
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -258,7 +258,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -314,14 +314,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 2; 5; 30",
        "accept": [
         "3; 2; 5; 30",
-        "3, 2, 5, 30"
+        "3; 5; 2; 30",
+        "2; 3; 5; 30",
+        "2; 5; 3; 30",
+        "5; 3; 2; 30",
+        "5; 2; 3; 30",
+        "3, 2, 5, 30",
+        "3, 5, 2, 30",
+        "2, 3, 5, 30",
+        "2, 5, 3, 30",
+        "5, 3, 2, 30",
+        "5, 2, 3, 30"
        ],
        "paper_answer": "3 × 2 × 5 = 30 cm³",
        "answer_full": "3 × 2 × 5 = 30 cm³",
@@ -354,15 +364,14 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "answer": "24; 8; 32",
        "accept": [
-        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
-        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
-        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
+        "24; 8; 32",
+        "24, 8, 32"
        ],
        "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
@@ -398,9 +407,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2",
+        "1 2/4",
+        "3/2",
+        "6/4",
+        "1.5",
+        "1½"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -428,7 +442,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-area-perimeter-and-volume/standard-post.pdf",
      "key": "g5-area-perimeter-and-volume/standard-post-key.pdf",
      "pages": 2,
@@ -465,7 +479,7 @@
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -503,7 +517,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -559,14 +573,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "10; 4; 2; 80",
        "accept": [
         "10; 4; 2; 80",
-        "10, 4, 2, 80"
+        "10; 2; 4; 80",
+        "4; 10; 2; 80",
+        "4; 2; 10; 80",
+        "2; 10; 4; 80",
+        "2; 4; 10; 80",
+        "10, 4, 2, 80",
+        "10, 2, 4, 80",
+        "4, 10, 2, 80",
+        "4, 2, 10, 80",
+        "2, 10, 4, 80",
+        "2, 4, 10, 80"
        ],
        "paper_answer": "10 × 4 × 2 = 80 cm³",
        "answer_full": "10 × 4 × 2 = 80 cm³",
@@ -599,18 +623,16 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ cm³",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "answer": "48",
        "accept": [
-        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
-        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
+        "48"
        ],
-       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
        "points": 1,
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -680,7 +702,7 @@
     {
      "id": "G5_Convert_customary_units_of_length",
      "title": "Convert customary units of length (inches, feet, yards, miles)",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "5.MD.A.1"
      ],
@@ -689,7 +711,7 @@
     {
      "id": "G5_Convert_customary_units_of_weight_and_capacity",
      "title": "Convert customary units of weight and capacity",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "5.MD.A.1"
      ],
@@ -698,7 +720,7 @@
     {
      "id": "G5_Volume_counting_cubes",
      "title": "Volume - counting cubes",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "5.MD.C.3",
       "5.MD.C.4"
@@ -729,7 +751,7 @@
     {
      "id": "G5_The_mean",
      "title": "The mean",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "5.MD.B.2"
      ],
@@ -825,13 +847,13 @@
       "level": "WARN",
       "where": "G5.MD.2 Priority",
       "rule": "sampled",
-      "msg": "\"The mean\" (G5_The_mean, W20) has no problem that makes an assessment item"
+      "msg": "\"The mean\" (G5_The_mean, W19) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-area-perimeter-and-volume/priority-pre.pdf",
      "key": "g5-area-perimeter-and-volume/priority-pre-key.pdf",
      "pages": 6,
@@ -868,7 +890,7 @@
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -906,7 +928,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -945,7 +967,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -962,14 +984,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 2; 5; 30",
        "accept": [
         "3; 2; 5; 30",
-        "3, 2, 5, 30"
+        "3; 5; 2; 30",
+        "2; 3; 5; 30",
+        "2; 5; 3; 30",
+        "5; 3; 2; 30",
+        "5; 2; 3; 30",
+        "3, 2, 5, 30",
+        "3, 5, 2, 30",
+        "2, 3, 5, 30",
+        "2, 5, 3, 30",
+        "5, 3, 2, 30",
+        "5, 2, 3, 30"
        ],
        "paper_answer": "3 × 2 × 5 = 30 cm³",
        "answer_full": "3 × 2 × 5 = 30 cm³",
@@ -1002,15 +1034,14 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "answer": "24; 8; 32",
        "accept": [
-        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
-        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
-        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
+        "24; 8; 32",
+        "24, 8, 32"
        ],
        "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
@@ -1046,9 +1077,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2",
+        "1 2/4",
+        "3/2",
+        "6/4",
+        "1.5",
+        "1½"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -1076,7 +1112,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-area-perimeter-and-volume/priority-post.pdf",
      "key": "g5-area-perimeter-and-volume/priority-post-key.pdf",
      "pages": 2,
@@ -1113,7 +1149,7 @@
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1151,7 +1187,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -1190,7 +1226,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "cuboid"
        },
@@ -1207,14 +1243,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "10; 4; 2; 80",
        "accept": [
         "10; 4; 2; 80",
-        "10, 4, 2, 80"
+        "10; 2; 4; 80",
+        "4; 10; 2; 80",
+        "4; 2; 10; 80",
+        "2; 10; 4; 80",
+        "2; 4; 10; 80",
+        "10, 4, 2, 80",
+        "10, 2, 4, 80",
+        "4, 10, 2, 80",
+        "4, 2, 10, 80",
+        "2, 10, 4, 80",
+        "2, 4, 10, 80"
        ],
        "paper_answer": "10 × 4 × 2 = 80 cm³",
        "answer_full": "10 × 4 × 2 = 80 cm³",
@@ -1247,18 +1293,16 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ cm³",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "answer": "48",
        "accept": [
-        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
-        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
+        "48"
        ],
-       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
        "points": 1,
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1323,12 +1367,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W21",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G5_Convert_customary_units_of_length",
      "title": "Convert customary units of length (inches, feet, yards, miles)",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1337,7 +1381,7 @@
     {
      "id": "G5_Convert_customary_units_of_weight_and_capacity",
      "title": "Convert customary units of weight and capacity",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1356,13 +1400,22 @@
     {
      "id": "G5_Volume_of_a_cuboid",
      "title": "Volume of a cuboid",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "5.MD.C.5",
       "5.MD.C.5.A",
       "5.MD.C.5.B"
      ],
      "tested": true
+    },
+    {
+     "id": "G5_The_mean",
+     "title": "The mean",
+     "week": "W19",
+     "codes": [
+      "5.MD.B.2"
+     ],
+     "tested": false
     },
     {
      "id": "G5_Volume_of_composite_solids",
@@ -1375,18 +1428,9 @@
      "tested": true
     },
     {
-     "id": "G5_The_mean",
-     "title": "The mean",
-     "week": "W20",
-     "codes": [
-      "5.MD.B.2"
-     ],
-     "tested": false
-    },
-    {
      "id": "G5_Fraction_line_plots",
      "title": "Fraction line plots",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "5.MD.B.2"
      ],
@@ -1473,13 +1517,13 @@
       "level": "WARN",
       "where": "G5.MD.2 Essential",
       "rule": "sampled",
-      "msg": "\"The mean\" (G5_The_mean, W20) has no problem that makes an assessment item"
+      "msg": "\"The mean\" (G5_The_mean, W19) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-area-perimeter-and-volume/essential-pre.pdf",
      "key": "g5-area-perimeter-and-volume/essential-pre-key.pdf",
      "pages": 6,
@@ -1516,7 +1560,7 @@
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1554,7 +1598,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -1610,14 +1654,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 2; 5; 30",
        "accept": [
         "3; 2; 5; 30",
-        "3, 2, 5, 30"
+        "3; 5; 2; 30",
+        "2; 3; 5; 30",
+        "2; 5; 3; 30",
+        "5; 3; 2; 30",
+        "5; 2; 3; 30",
+        "3, 2, 5, 30",
+        "3, 5, 2, 30",
+        "2, 3, 5, 30",
+        "2, 5, 3, 30",
+        "5, 3, 2, 30",
+        "5, 2, 3, 30"
        ],
        "paper_answer": "3 × 2 × 5 = 30 cm³",
        "answer_full": "3 × 2 × 5 = 30 cm³",
@@ -1633,7 +1687,7 @@
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W20",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "box"
        },
@@ -1650,15 +1704,14 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
-       "form_prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid. A: (a) ___ B: (b) ___ Total: (c) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "answer": "24; 8; 32",
        "accept": [
-        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
-        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
-        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
+        "24; 8; 32",
+        "24, 8, 32"
        ],
        "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
@@ -1694,9 +1747,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2",
+        "1 2/4",
+        "3/2",
+        "6/4",
+        "1.5",
+        "1½"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -1712,7 +1770,7 @@
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "fplot"
        },
@@ -1724,7 +1782,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-area-perimeter-and-volume/essential-post.pdf",
      "key": "g5-area-perimeter-and-volume/essential-post-key.pdf",
      "pages": 2,
@@ -1761,7 +1819,7 @@
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1799,7 +1857,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -1855,14 +1913,24 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
-       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "10; 4; 2; 80",
        "accept": [
         "10; 4; 2; 80",
-        "10, 4, 2, 80"
+        "10; 2; 4; 80",
+        "4; 10; 2; 80",
+        "4; 2; 10; 80",
+        "2; 10; 4; 80",
+        "2; 4; 10; 80",
+        "10, 4, 2, 80",
+        "10, 2, 4, 80",
+        "4, 10, 2, 80",
+        "4, 2, 10, 80",
+        "2, 10, 4, 80",
+        "2, 4, 10, 80"
        ],
        "paper_answer": "10 × 4 × 2 = 80 cm³",
        "answer_full": "10 × 4 × 2 = 80 cm³",
@@ -1878,7 +1946,7 @@
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W20",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "box"
        },
@@ -1895,18 +1963,16 @@
        "review": false,
        "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ cm³",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "answer": "48",
        "accept": [
-        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
-        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
+        "48"
        ],
-       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³. Or A: 36 and B: 12. A and B can swap.",
        "points": 1,
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1957,7 +2023,7 @@
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "make"
        },
@@ -2492,13 +2558,14 @@
     "review": false,
     "ccss_label": "4.MD.A.1",
     "prompt": "Complete the table.",
-    "form_prompt": "Complete the table. How many do you complete? Type the number.",
+    "form_prompt": "Complete the table. 1 foot = 12 inches. 2 feet = ___ inches",
     "form": "rephrased",
     "kind": "number",
     "choices": [],
     "answer": "24",
     "accept": [
-     "24"
+     "24",
+     "24 inches"
     ],
     "paper_answer": "24",
     "answer_full": "24",
@@ -2582,7 +2649,9 @@
     "answer": "5; 4; 20; 20",
     "accept": [
      "5; 4; 20; 20",
-     "5, 4, 20, 20"
+     "5, 4, 20, 20",
+     "4; 5; 20; 20",
+     "4, 5, 20, 20"
     ],
     "paper_answer": "20 square cm",
     "answer_full": "5 × 4 = 20. 20 square cm.",
@@ -2621,13 +2690,16 @@
     "review": false,
     "ccss_label": "4.MD.B.4",
     "prompt": "Find the difference between the longest and the shortest.",
-    "form_prompt": "Find the difference between the longest and the shortest.",
+    "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "6/8 − 2/8 = 4/8 inch",
+    "answer": "4/8",
     "accept": [
-     "6/8 − 2/8 = 4/8 inch"
+     "4/8",
+     "1/2",
+     "2/4",
+     "6/8 − 2/8 = 4/8"
     ],
     "paper_answer": "6/8 − 2/8 = 4/8 inch",
     "answer_full": "6/8 − 2/8 = 4/8 inch",

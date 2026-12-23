@@ -56,7 +56,7 @@ L = dict(
         dict(wide=True, multistep=True, prompt="4 children share 22 dates equally. 1. How many dates does each child get? 2. Between which 2 whole numbers is the answer?",
              svg=share_items(22, 4), work=frs("Each child gets {B} {F} dates.", "Between {B} and {B}"),
              a="5 2/4 = 5 1/2 dates. Between 5 and 6."),
-        dict(prompt="Tiny says: “3/5 = 5 ÷ 3.” Is Tiny right? Explain.", work=yes_no() + lines(1),
+        dict(prompt="Amna says: “3/5 = 5 ÷ 3.” Is Amna right? Explain.", work=yes_no() + lines(1),
              a="No. The numerator is divided by the denominator: 3/5 = 3 ÷ 5."),
     ],
     youdo=[
@@ -102,7 +102,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>3 pizzas between 4: each child gets 3 slices of 1/4: 3/4. So 3 ÷ 4 = 3/4.</li><li>1 ÷ 2: exchange 1 one for 10 tenths, share: 0.5.</li><li>3 ÷ 4: exchange 3 ones for 30 tenths, then the 2 tenths left for 20 hundredths: 0.75.</li></ol>
 <h4>Watch for</h4><ul><li><b>3 ÷ 4 = 0.7 r 2:</b> “2 tenths are left. Exchange them for 20 hundredths and keep sharing.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A reads the fraction. B says the stem “The fraction ___ is ___ ÷ ___.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>22 dates:</b> “2 dates are left. Share them too: each child gets 2/4 more.”</li><li><b>Tiny's 5 ÷ 3:</b> “Is 3/5 more or less than 1? Is 5 ÷ 3?”</li></ul>
+<h4>Watch for</h4><ul><li><b>22 dates:</b> “2 dates are left. Share them too: each child gets 2/4 more.”</li><li><b>Amna's 5 ÷ 3:</b> “Is 3/5 more or less than 1? Is 5 ÷ 3?”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is the answer more or less than 1?”, then “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters on every desk. The ★★★ problems have grid paper: write both steps.</p>
 <h4>Skip if overloaded</h4><p>Protect: fraction as division and short division to a decimal. Leave the cakes and the pizzas (★★★) until short division is secure.</p>""",
@@ -159,9 +159,9 @@ for p, g in zip(L["wedo"], [
         say="“Can we share the 2 left? Cut each one into 4.”", student="“Each child gets 5 and a half dates. That is between 5 and 6.”",
         ell="Pre-teach “dates” (show a date) and “left”. Frame: “Each child gets ___.”", tier2="22 counters and 4 plates; cut 2 paper dates.",
         watch="Writing 5 r 2. Response: “Can we share the 2 left? Each child gets part of them.”", tools=[SHARE(22, 4)]),
-    _gd(intro="In this problem we check Tiny's division.", point="3/5 = 3 ÷ 5 (less than 1). 5 ÷ 3 is more than 1.", say="“Is 3/5 more or less than 1? Is 5 ÷ 3?”",
-        student="“Tiny is not right because the numerator is divided by the denominator.”", ell="Frame: “Tiny is not right because ___.”",
-        tier2="Share 3 paper pizzas between 5 students.", watch="Agreeing with Tiny. Response: “The top is the amount shared.”", tools=[FB(5, 3)]),
+    _gd(intro="In this problem we check Amna's division.", point="3/5 = 3 ÷ 5 (less than 1). 5 ÷ 3 is more than 1.", say="“Is 3/5 more or less than 1? Is 5 ÷ 3?”",
+        student="“Amna is not right because the numerator is divided by the denominator.”", ell="Frame: “Amna is not right because ___.”",
+        tier2="Share 3 paper pizzas between 5 students.", watch="Agreeing with Amna. Response: “The top is the amount shared.”", tools=[FB(5, 3)]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we write fractions as divisions.", point="★ Numerator ÷ denominator: 1/3 = 1 ÷ 3, 5/8 = 5 ÷ 8.",

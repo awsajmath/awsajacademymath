@@ -1,6 +1,6 @@
 """G1 · Measure in metres (WRM Year 2 · Spring Block 3 · Step 2; CCSS 1.MD.A.2, 2.MD.A.1).
-Sources: the WRM teaching slides (Tiny's table, 1 cm or 1 m, longer or shorter than 1 m, desk 2 m, door, cow and giraffe to
-the nearest metre), the worksheet (sort objects, Tiny's shed with one metre stick, lion, door, choose the unit, Ron and Jo)
+Sources: the WRM teaching slides (Rashid's table, 1 cm or 1 m, longer or shorter than 1 m, desk 2 m, door, cow and giraffe to
+the nearest metre), the worksheet (sort objects, Rashid's shed with one metre stick, lion, door, choose the unit, Rashid and Joud)
 and the Guide D (gate: measure in cm from 0; protect 1 m stick, longer or shorter than 1 m, whole meters).
 Site title keeps WRM spelling; every other word uses US spelling (meter, centimeter).
 Pictures are our own: meter sticks drawn end to end (red and yellow, then blue and white, so each stick shows), a meter
@@ -153,7 +153,7 @@ def tape_pic(kind, length, n, P=84):
 
 
 def iterate_pic(n=3, P=84):
-    """Tiny's ONE meter stick moved along a wall: solid stick first, then dashed outlines where it goes next, chalk marks."""
+    """Rashid's ONE meter stick moved along a wall: solid stick first, then dashed outlines where it goes next, chalk marks."""
     x0 = 18
     yb = 96
     body, oh = _flat("wall", x0, x0 + n * P, yb)
@@ -403,7 +403,7 @@ L = dict(
         dict(stars=2, prompt="Find the height of the date palm.", svg=height_pic("palm", 4, 5, P=60), work=M, a="4 m"),
         dict(stars=2, prompt="Find the length of the whiteboard to the nearest meter.", svg=tape_pic("whiteboard", 2.2, 3), work=M, a="about 2 m"),
         dict(stars=2, wide=True, prompt="Circle 2 things that are longer than 1 m.", svg=things_row(["pencil", "bus", "spoon", "classroom"]), a="a bus, a classroom"),
-        dict(stars=3, prompt="Tiny has only 1 meter stick. Tiny moves it along the wall. Find the length of the wall.", svg=iterate_pic(3), work=M, a="3 m"),
+        dict(stars=3, prompt="Rashid has only 1 meter stick. Rashid moves it along the wall. Find the length of the wall.", svg=iterate_pic(3), work=M, a="3 m"),
         dict(stars=3, wide=True, prompt="1. Is Omar correct? Circle Yes or No. 2. Circle the right length.", svg=speech("Omar", "My foot is 18 m long.", w=300),
              work=choices(["Yes", "No"]) + choices(["18 cm", "18 m"]), a="No. A foot is small: 18 cm."),
     ],
@@ -432,7 +432,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A picks a thing in the room. B says “longer” or “shorter” than 1 m. Check with a real meter stick. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Reads the nearest meter wrong:</b> “Is the end closer to 2 m or to 3 m?”</li><li><b>Chooses m for small things:</b> “Is a pencil longer than a meter stick?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a meter stick in view. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: 1 meter stick, longer or shorter than 1 m, whole meters. Leave nearest meter, Tiny's wall and Omar until secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: 1 meter stick, longer or shorter than 1 m, whole meters. Leave nearest meter, Rashid's wall and Omar until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rope: 4 m. Shows: counts meter sticks end to end.</li><li>Door: m. Shows: chooses the unit for a big thing.</li></ul>
 <h4>Show call</h4><p>Show “The classroom door is 2 cm tall.” “Is that correct? Which unit should we use?” (m: a door is taller than you.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -553,12 +553,12 @@ for p, g in zip(L["youdo"], [
         tools=[{"k": "unitmeasure", "items": [{"name": "pencil", "len": 2, "color": "yellow"}, {"name": "1 m stick", "len": 10, "color": "red"}]}],
         point="★★ Estimate with 1 m as the benchmark.", tell="“Picture a meter stick. Is it longer?”", ell="Read the 4 words aloud. Show a picture of each.",
         tier2="Hold a meter stick: “Is a spoon longer than this?”", watch="Circling a pencil. Response: “Hold a pencil by the meter stick. Which is longer?”"),
-    _gd(intro="In this problem Tiny moves 1 meter stick along a wall.",
-        steps=["Tiny puts the stick down and marks the end.", "Tiny moves the stick to the mark.", "Count the moves: 1 m, 2 m, 3 m.", "Write 3 m."],
+    _gd(intro="In this problem Rashid moves 1 meter stick along a wall.",
+        steps=["Rashid puts the stick down and marks the end.", "Rashid moves the stick to the mark.", "Count the moves: 1 m, 2 m, 3 m.", "Write 3 m."],
         tools=[NL(3)],
         point="★★★ One stick can measure a long thing: mark the end, move it, count.", tell="“Count each place the stick goes.”",
         ell="Frame: “The wall is 3 meters long.”", tier2="Act it out: 1 meter stick, chalk marks, move 3 times.",
-        watch="Writing 1 (only 1 stick). Response: “Tiny moved it. Count the places: 1st, 2nd, 3rd.”", reveals="Understands iterating 1 unit. Skip if overloaded."),
+        watch="Writing 1 (only 1 stick). Response: “Rashid moved it. Count the places: 1st, 2nd, 3rd.”", reveals="Understands iterating 1 unit. Skip if overloaded."),
     _gd(intro="In this problem Omar says his foot is 18 m long.",
         steps=["Think: is a foot longer than a meter stick?", "No: a foot is small.", "Circle No.", "Circle 18 cm."],
         tools=[{"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 18}],

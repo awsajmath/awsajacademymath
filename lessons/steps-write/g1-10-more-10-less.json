@@ -1,0 +1,460 @@
+{
+ "warm-1": {
+  "goal": "We find: 3, 6, 9, ?",
+  "steps": [
+   "Count in 3s. Each jump is +3.",
+   "The last number is 9.",
+   "Count on 3 from 9: 10, 11, 12.",
+   "So 3, 6, 9, 12."
+  ],
+  "why": "12 is 3 more than 9.",
+  "say": [
+   "Each jump is 3 more.",
+   "3, 6, 9, 12."
+  ],
+  "answer": "The next number is 12."
+ },
+ "pre-0": {
+  "goal": "We find: 20, ?, 40",
+  "steps": [
+   "Count in 10s. Each jump is +10.",
+   "Start at 20.",
+   "Jump +10: 20 + 10 = 30.",
+   "Check: 30 + 10 = 40.",
+   "So 20, 30, 40."
+  ],
+  "why": "30 is 10 more than 20. 40 is 10 more than 30.",
+  "say": [
+   "Each count is 1 more ten.",
+   "20, 30, 40."
+  ],
+  "answer": "The missing number is 30."
+ },
+ "pre-2": {
+  "goal": "We find: 1 less than 17.",
+  "steps": [
+   "Find 17 on the track.",
+   "Step back 1.",
+   "So 1 less than 17 is 16."
+  ],
+  "why": "16 comes just before 17.",
+  "say": [
+   "1 less is 1 step back.",
+   "1 less than 17 is 16."
+  ],
+  "answer": "1 less than 17 is 16."
+ },
+ "ido-0": {
+  "goal": "We find: 10 less and 10 more than 32.",
+  "steps": [
+   "Build 32: 3 rods and 2 cubes.",
+   "10 less: take 1 rod away. Count the tens and ones.",
+   "Put the rod back. 10 more: add 1 rod.",
+   "So 10 less than 32 is 22. 10 more than 32 is 42."
+  ],
+  "why": "The tens change by 1 and the ones stay 2.",
+  "say": [
+   "The tens change by 1.",
+   "The ones stay 2.",
+   "10 less is 22.",
+   "10 more is 42."
+  ],
+  "answer": "10 less than 32 is 22, and 10 more than 32 is 42."
+ },
+ "ido-1": {
+  "goal": "We find: 10 less and 10 more than 68.",
+  "steps": [
+   "Find 68 on the hundred square.",
+   "Go up 1 row. That is 10 less.",
+   "Go down 1 row. That is 10 more.",
+   "So 10 less than 68 is 58. 10 more than 68 is 78."
+  ],
+  "why": "Up a row takes 1 ten and down a row adds 1 ten. The ones stay 8.",
+  "say": [
+   "Up a row is 10 less.",
+   "Down a row is 10 more.",
+   "58 and 78."
+  ],
+  "answer": "10 less than 68 is 58, and 10 more than 68 is 78."
+ },
+ "wedo-0": {
+  "goal": "We find: 10 less and 10 more than 29.",
+  "steps": [
+   "Build 29: 2 rods and 9 cubes.",
+   "10 less: take 1 rod away. 1 ten and 9 ones.",
+   "10 more: add 1 rod to 29. 3 tens and 9 ones.",
+   "So 10 less than 29 is 19. 10 more than 29 is 39."
+  ],
+  "why": "Only the tens change by 1. The ones stay 9.",
+  "say": [
+   "The tens change by 1.",
+   "The ones stay 9.",
+   "19 and 39."
+  ],
+  "answer": "10 less than 29 is 19, and 10 more than 29 is 39."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Dana right about 10 more and 10 less than 33?",
+  "steps": [
+   "Dana wrote 34 and 32. Those are 1 more and 1 less.",
+   "10 more: go down 1 row from 33.",
+   "10 less: go up 1 row from 33.",
+   "So circle No. 10 more is 43. 10 less is 23."
+  ],
+  "why": "10 more or less changes the tens digit, not the ones digit.",
+  "say": [
+   "Up and down is 10.",
+   "10 more is 43.",
+   "10 less is 23.",
+   "Dana is not right."
+  ],
+  "answer": "No. 10 more than 33 is 43, and 10 less than 33 is 23."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers in 4 sentences.",
+  "steps": [
+   "10 more than 23: the tens go up 1. That is 33.",
+   "10 less than 23: the tens go down 1. That is 13.",
+   "10 more than what is 43? Think 10 less than 43: 33.",
+   "10 less than what is 73? Think 10 more than 73: 83.",
+   "So 10 more than 23 is 33. 10 less than 23 is 13. The starts are 33 and 83."
+  ],
+  "why": "Each time only the tens change by 1. The ones stay the same.",
+  "say": [
+   "10 more: tens go up 1.",
+   "10 less: tens go down 1.",
+   "The ones stay the same."
+  ],
+  "answer": "10 more than 23 is 33. 10 less than 23 is 13. 10 more than 33 is 43. 10 less than 83 is 73."
+ },
+ "wedo-3": {
+  "goal": "We find: the new prices, each 10 dh less.",
+  "steps": [
+   "10 dh less: take 1 ten away.",
+   "15 dh: 1 ten becomes 0 tens. 5 dh.",
+   "22 dh: 2 tens become 1 ten. 12 dh.",
+   "35 dh becomes 25 dh. 86 dh becomes 76 dh.",
+   "So the new prices are 5 dh, 12 dh, 25 dh and 76 dh."
+  ],
+  "why": "Each tens digit goes down by 1. The ones stay the same.",
+  "say": [
+   "10 dh less takes 1 ten.",
+   "The ones stay the same."
+  ],
+  "answer": "The new prices are 5 dh, 12 dh, 25 dh and 76 dh.",
+  "pic": {
+   "fp": "1l1utky",
+   "make": [
+    ["Make 15 dh with a 10 dh coin and a 5 dh coin.", {"k": "gk", "p": [["mon", ["c10", "c5"]]]}],
+    ["10 dh less: take the 10 dh coin away.", {"k": "gk", "p": [["mon", ["c10", "c5"], {"x": [0]}]]}],
+    ["Make 22 dh. Take 1 ten away.", {"k": "gk", "p": [["mon", ["c10", "c10", "c1", "c1"], {"x": [0]}]]}],
+    ["Make 35 and 86 with rods and cubes. Take 1 rod from each.", {"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "35 dh", "x": [0, 1, 0]}], ["b10", 0, 8, 6, {"lab": "86 dh", "x": [0, 1, 0]}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to each old price.", {"k": "own", "marks": [["ring", 4, 74, 64, 38], ["ring", 102, 74, 64, 38], ["ring", 200, 74, 64, 38], ["ring", 298, 74, 64, 38]]}],
+    ["Draw 15 and 22. Cross out 1 ten in each.", [{"k": "own", "marks": [["ring", 4, 74, 64, 38], ["ring", 102, 74, 64, 38]], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 1, 5, {"lab": "15 dh", "x": [0, 1, 0]}], ["b10", 0, 2, 2, {"lab": "22 dh", "x": [0, 1, 0]}], {"gap": 70}]]}]],
+    ["Draw 35 and 86. Cross out 1 ten in each.", [{"k": "own", "marks": [["ring", 200, 74, 64, 38], ["ring", 298, 74, 64, 38]], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 3, 5, {"lab": "35 dh", "x": [0, 1, 0]}], ["b10", 0, 8, 6, {"lab": "86 dh", "x": [0, 1, 0]}], {"gap": 50}]]}]],
+    ["So write the 4 new prices. Each has 1 ten less.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["Old price", "15 dh", "22 dh", "35 dh", "86 dh"], "rows": [["10 dh less", "?", "?", "?", "?"]], "first": true}]]
+   ]
+  },
+  "fill": ["5", "12", "25", "76"]
+ },
+ "youdo-0": {
+  "goal": "We find: 10 less and 10 more for each number in the table.",
+  "steps": [
+   "Read the first number: 24. Take 1 ten: 14. Add 1 ten: 34.",
+   "Read the next number: 61. Take 1 ten: 51. Add 1 ten: 71.",
+   "Check: the ones are the same in each row.",
+   "So 14 and 34, then 51 and 71."
+  ],
+  "why": "Only the tens change by 1. The ones stay the same.",
+  "say": [
+   "Left is 1 ten less.",
+   "Right is 1 ten more.",
+   "The ones stay the same."
+  ],
+  "answer": "10 less and 10 more: 14 and 34, then 51 and 71.",
+  "note": "Card text shows only 'Complete the table'; the numbers 24 and 61 are worked out from the key.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Build 24. Take 1 rod away. This is 10 less.", {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "10 less than 24", "x": [0, 1, 0]}]]}],
+    ["Build 24 again. Add 1 rod. This is 10 more.", {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "10 more than 24", "a": [0, 1, 0]}]]}],
+    ["Build 61. Take 1 rod away.", {"k": "gk", "p": [["b10", 0, 6, 1, {"lab": "10 less than 61", "x": [0, 1, 0]}]]}],
+    ["Build 61 again. Add 1 rod.", {"k": "gk", "p": [["b10", 0, 6, 1, {"lab": "10 more than 61", "a": [0, 1, 0]}]]}]
+   ],
+   "see": [
+    ["Read the 2 numbers in the middle: 24 and 61.", {"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 124, 94, 114, 46]]}],
+    ["Find 24. Go up 1 row. This is 10 less.", [{"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 6, 44, 114, 46]], "h": 150}, {"k": "gk", "p": [["hs", 11, 40, {"m": {"24": "r", "14": "?", "34": "?"}, "a": [[24, 14]]}]]}]],
+    ["Go down 1 row from 24. This is 10 more.", [{"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 242, 44, 114, 46]], "h": 150}, {"k": "gk", "p": [["hs", 11, 40, {"m": {"24": "r", "14": "?", "34": "?"}, "a": [[24, 34]]}]]}]],
+    ["Do the same for 61. Go up 1 row and down 1 row.", [{"k": "own", "marks": [["ring", 124, 94, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 242, 94, 114, 46]], "h": 150}, {"k": "gk", "p": [["hs", 51, 80, {"m": {"61": "r", "51": "?", "71": "?"}, "a": [[61, 51], [61, 71]]}]]}]],
+    ["So write the 4 numbers in the table.", {"k": "own", "marks": [["ring", 6, 44, 114, 46], ["ring", 242, 44, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 242, 94, 114, 46]]}]
+   ]
+  },
+  "box": ["14", "34", "51", "71"]
+ },
+ "youdo-3": {
+  "goal": "We find: the answers to the two column sums.",
+  "steps": [
+   "Add 10: start with the ones. 5 + 0 = 5.",
+   "Tens: 1 + 1 = 2. The answer is 25.",
+   "Take away 10: ones first. 2 − 0 = 2.",
+   "Tens: 7 − 1 = 6.",
+   "So the answers are 25 and 62."
+  ],
+  "why": "Adding or taking 10 changes only the tens digit by 1.",
+  "say": [
+   "Ones first, then tens.",
+   "Only the tens change.",
+   "25 and 62."
+  ],
+  "answer": "The answers are 25 and 62.",
+  "note": "Card text shows only the instruction; the sums 15 + 10 and 72 − 10 are worked out from the guide.",
+  "pic": {
+   "fp": "qyumns",
+   "make": [
+    ["Build 15 with 1 rod and 5 cubes.", {"k": "gk", "p": [["b10", 0, 1, 5, {"lab": "15"}]]}],
+    ["Add 1 rod. Did the cubes change?", {"k": "gk", "p": [["b10", 0, 1, 5, {"lab": "15 + 10", "a": [0, 1, 0]}]]}],
+    ["Build 72 with 7 rods and 2 cubes.", {"k": "gk", "p": [["b10", 0, 7, 2, {"lab": "72"}]]}],
+    ["Take 1 rod away. Did the cubes change?", {"k": "gk", "p": [["b10", 0, 7, 2, {"lab": "72 − 10", "x": [0, 1, 0]}]]}]
+   ],
+   "see": [
+    ["15 + 10. Start with the ones: 5 + 0. Write 5.", {"k": "own", "marks": [["path", "M108 6h54v219h-54z", "o"], ["t", 135, 196, "5", "b", 40]]}],
+    ["Now look at the tens: 1 ten and 1 ten.", {"k": "own", "marks": [["path", "M50 6h54v219h-54z", "o"], ["t", 135, 196, "5", "b", 40]]}],
+    ["72 − 10. Start with the ones: 2 − 0. Write 2.", {"k": "own", "marks": [["t", 135, 196, "5", "b", 40], ["path", "M332 6h54v219h-54z", "o"], ["t", 359, 196, "2", "b", 40]]}],
+    ["Now look at the tens: 7 tens take away 1 ten.", {"k": "own", "marks": [["t", 135, 196, "5", "b", 40], ["t", 359, 196, "2", "b", 40], ["path", "M274 6h54v219h-54z", "o"]]}],
+    ["So write the tens digits under the lines.", {"k": "own", "marks": [["t", 135, 196, "5", "b", 40], ["t", 359, 196, "2", "b", 40], ["t", 77, 196, "?", "b", 40], ["t", 301, 196, "?", "b", 40]]}]
+   ]
+  },
+  "fill": ["2", "6"]
+ },
+ "youdo-6": {
+  "goal": "We find: how much Khadija and Joud have.",
+  "steps": [
+   "Mo has QR 27.",
+   "Khadija has 10 more. Add 10 to 27.",
+   "Joud has 10 less. Take 10 from 27.",
+   "So Khadija has QR 37. Joud has QR 17."
+  ],
+  "why": "10 more and 10 less change only the tens digit of 27.",
+  "say": [
+   "10 more than 27 is 37.",
+   "10 less than 27 is 17."
+  ],
+  "answer": "Khadija has QR 37, and Joud has QR 17.",
+  "keep": [{"k": "gk", "p": [["bar", [["Mo", [[27, "QR 27", "r"]]]]]]}, 2, 3, {"k": "bar", "rows": [{"lab": "Mo", "parts": [[27, "QR 27", "r"]]}, {"lab": "Khadija", "parts": [[37, "QR 37", "b"]]}, {"lab": "Joud", "parts": [[17, "QR 17", "g"]]}]}]
+ },
+ "exit-0": {
+  "goal": "We find: 10 more than 13 and 10 less than 81.",
+  "steps": [
+   "10 more than 13: add 1 ten. 1 ten becomes 2 tens.",
+   "10 less than 81: take 1 ten. 8 tens become 7 tens.",
+   "So 10 more than 13 is 23. 10 less than 81 is 71."
+  ],
+  "why": "Only the tens digit changes by 1. The ones stay the same.",
+  "say": [
+   "10 more adds 1 ten.",
+   "10 less takes 1 ten.",
+   "23 and 71."
+  ],
+  "answer": "10 more than 13 is 23, and 10 less than 81 is 71.",
+  "note": "Exit answer key is empty; 23 and 71 are worked out.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 1, 3, {"a": [0, 1, 0]}]]}, {"k": "gk", "p": [["b10", 0, 8, 1, {"x": [0, 1, 0]}]]}, {"k": "eq", "rows": ["13 + 10 = 23", "81 − 10 = 71"]}]
+ },
+ "youdo-1": {
+  "goal": "We find: 10 less and 10 more than 45.",
+  "steps": [
+   "45 is 4 tens and 5 ones.",
+   "10 less: 3 tens and 5 ones.",
+   "10 more: 5 tens and 5 ones.",
+   "So 10 less is 35. 10 more is 55."
+  ],
+  "why": "Only the tens change by 1. The ones stay 5.",
+  "say": [
+   "The tens change by 1.",
+   "The ones stay 5.",
+   "35 and 55."
+  ],
+  "answer": "10 less than 45 is 35, and 10 more than 45 is 55."
+ },
+ "youdo-2": {
+  "goal": "We find: 10 less and 10 more than 47.",
+  "steps": [
+   "Find 47 on the hundred square.",
+   "Go up 1 row for 10 less.",
+   "Go down 1 row for 10 more.",
+   "So 10 less is 37. 10 more is 57."
+  ],
+  "why": "Up a row takes 1 ten and down a row adds 1 ten. The ones stay 7.",
+  "say": [
+   "Up a row is 10 less.",
+   "Down a row is 10 more.",
+   "37 and 57."
+  ],
+  "answer": "10 less than 47 is 37, and 10 more than 47 is 57."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers in the column.",
+  "steps": [
+   "The column goes down 10 each time.",
+   "16, then 10 more is 26.",
+   "36, then 10 more is 46, then 56.",
+   "Look at the ones digit in every number.",
+   "So the missing numbers are 26 and 46. The ones digit is always 6."
+  ],
+  "why": "Adding 10 changes the tens, so the ones digit stays 6.",
+  "say": [
+   "Add 10 each time.",
+   "The tens go up 1.",
+   "The ones digit is always 6."
+  ],
+  "answer": "The missing numbers are 26 and 46. The ones digit is always 6.",
+  "note": "Card text shows only the instruction; the column 16 to 56 is read from the guide.",
+  "pic": {
+   "fp": "uixl6n",
+   "make": [
+    ["Build 16 with 1 rod and 6 cubes.", {"k": "gk", "p": [["b10", 0, 1, 6, {"lab": "16"}]]}],
+    ["Add 1 rod. This is the next number down.", {"k": "gk", "p": [["b10", 0, 1, 6, {"lab": "16 and 10 more", "a": [0, 1, 0]}]]}],
+    ["Build 36. Add 1 rod.", {"k": "gk", "p": [["b10", 0, 3, 6, {"lab": "36 and 10 more", "a": [0, 1, 0]}]]}],
+    ["Look at the cubes. Do they change?", {"k": "gk", "p": [["row", ["b10", 0, 1, 6, {"lab": "16"}], ["b10", 0, 3, 6, {"lab": "36"}], ["b10", 0, 5, 6, {"lab": "56"}], {"gap": 44}]]}]
+   ],
+   "see": [
+    ["Read the numbers in the column: 16, 36, 56.", {"k": "own", "marks": [["ring", 6, 6, 48, 48], ["ring", 6, 110, 48, 48], ["ring", 6, 214, 48, 48]]}],
+    ["Find 16 on the hundred square. Go down 1 row: 10 more.", [{"k": "own", "marks": [["ring", 6, 6, 48, 48], ["ring", 6, 58, 48, 48]], "h": 150, "crop": [-2, 0, 64, 112]}, {"k": "gk", "p": [["hs", 11, 60, {"m": {"16": "r", "26": "?", "36": "r", "46": "?", "56": "r"}, "a": [[16, 26]]}]]}]],
+    ["Go down 1 row from 36: 10 more.", [{"k": "own", "marks": [["ring", 6, 110, 48, 48], ["ring", 6, 162, 48, 48]], "h": 150, "crop": [-2, 104, 64, 112]}, {"k": "gk", "p": [["hs", 11, 60, {"m": {"16": "r", "26": "?", "36": "r", "46": "?", "56": "r"}, "a": [[36, 46]]}]]}]],
+    ["Look at the ones digits in 16, 36 and 56.", {"k": "own", "marks": [["ring", 29.5, 17, 17, 27], ["ring", 29.5, 121, 17, 27], ["ring", 29.5, 225, 17, 27]]}],
+    ["So write the 2 numbers. Then write the ones digit.", {"k": "own", "marks": [["ring", 6, 58, 48, 48], ["ring", 6, 162, 48, 48]]}]
+   ]
+  },
+  "box": ["26", "46"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is 10 more than 36 equal to 40?",
+  "steps": [
+   "36 is 3 tens and 6 ones.",
+   "Add 1 rod: 4 tens and 6 ones.",
+   "40 is only 4 more than 36.",
+   "So circle No. 10 more than 36 is 46."
+  ],
+  "why": "10 more adds 1 ten. The 6 ones stay, so it is 46.",
+  "say": [
+   "10 more adds 1 ten.",
+   "The ones stay 6.",
+   "10 more than 36 is 46."
+  ],
+  "answer": "No. 10 more than 36 is 46."
+ },
+ "exit-1": {
+  "goal": "We decide: for 10 more or 10 less, does the ones digit stay the same?",
+  "steps": [
+   "Try 56. 10 more is 66: 1 more ten.",
+   "10 less is 46: 1 less ten.",
+   "Look at the ones: 6, 6 and 6.",
+   "So circle True. Only the tens change, by 1."
+  ],
+  "why": "We add or take a ten, not ones, so the ones digit does not change.",
+  "say": [
+   "10 more or less changes tens.",
+   "The ones stay the same.",
+   "It is True."
+  ],
+  "answer": "True. Only the tens change, by 1.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "6"], ["6", "6"], ["4", "6"]], {"hl": 1, "names": ["56", "10 more", "10 less"]}], ["opt", [["True", "now"], ["False", "dim"]]]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "Row 1: 38 is 10 less, so the number is 48.",
+   "10 more than 48 is 58.",
+   "Row 2: 90 is 10 more, so the number is 80.",
+   "10 less than 80 is 70.",
+   "So row 1 is 38, 48, 58. Row 2 is 70, 80, 90."
+  ],
+  "why": "Each step left or right is 1 ten. The ones stay the same.",
+  "say": [
+   "Left is 10 less.",
+   "Right is 10 more.",
+   "Only the tens change."
+  ],
+  "answer": "Row 1 is 38, 48, 58, and row 2 is 70, 80, 90.",
+  "note": "Card text shows only 'Complete the table'; the given numbers 38 and 90 are read from the guide.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Row 1: build 38. Add 1 rod.", {"k": "gk", "p": [["b10", 0, 3, 8, {"lab": "38 and 10 more", "a": [0, 1, 0]}]]}],
+    ["Add 1 more rod. This is 10 more again.", {"k": "gk", "p": [["b10", 0, 3, 8, {"lab": "38 and 10 more, and 10 more", "a": [0, 2, 0]}]]}],
+    ["Row 2: build 90. Take 1 rod away.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "10 less than 90", "x": [0, 1, 0]}]]}],
+    ["Take 1 more rod away. This is 10 less again.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "10 less, and 10 less again", "x": [0, 2, 0]}]]}]
+   ],
+   "see": [
+    ["Row 1 starts with 38. Row 2 ends with 90.", {"k": "own", "marks": [["ring", 6, 44, 114, 46], ["ring", 242, 94, 114, 46]]}],
+    ["Row 1: go right. Each box is 10 more.", [{"k": "own", "marks": [["ring", 6, 44, 350, 46]], "h": 150}, {"k": "open", "stops": ["38", "?", "?"], "jumps": [[0, 1, "+10"], [1, 2, "+10"]]}]],
+    ["Row 2: go left from 90. Each box is 10 less.", [{"k": "own", "marks": [["ring", 6, 94, 350, 46]], "h": 150}, {"k": "open", "stops": ["?", "?", "90"], "jumps": [[2, 1, "−10"], [1, 0, "−10"]]}]],
+    ["So write the missing numbers in the table.", {"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 242, 44, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 124, 94, 114, 46]]}]
+   ]
+  },
+  "box": ["48", "58", "70", "80"]
+ },
+ "warm-0": {
+  "goal": "We find: 12 − 5 = ?",
+  "steps": [
+   "Start at 12.",
+   "Jump back 2 to 10. 5 is 2 and 3.",
+   "10 − 3 = 7.",
+   "So 12 − 5 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 5 = 12.",
+  "say": [
+   "Jump back 2 to 10.",
+   "3 more back is 7.",
+   "12 − 5 = 7."
+  ],
+  "answer": "12 − 5 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-2": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "B goes further.",
+   "So circle B. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the starts.",
+   "The one that goes further is longer."
+  ],
+  "answer": "B is longer."
+ },
+ "pre-1": {
+  "goal": "We find: 56 = ? tens and ? ones.",
+  "steps": [
+   "Say 56.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 56 = 5 tens and 6 ones."
+  ],
+  "why": "In 56, the 5 is in the tens place and the 6 is in the ones place.",
+  "say": [
+   "Say 56.",
+   "First digit: tens. Last digit: ones.",
+   "56 is 5 tens, 6 ones."
+  ],
+  "answer": "56 = 5 tens and 6 ones."
+ }
+}

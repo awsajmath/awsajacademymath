@@ -1,0 +1,528 @@
+{
+ "warm-2": {
+  "goal": "We find: 2 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 2 kg = 2 × 1,000 = 2,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 2,000 ÷ 1,000 = 2.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "2 kg = 2,000 g."
+  ],
+  "answer": "2 kg = 2,000 g."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 12 = ?",
+  "steps": [
+   "Count in 12s, 12 times: 12, 24, 36, 48, 60, 72, 84, 96, 108, 120, 132, 144.",
+   "That is 12 jumps.",
+   "So 12 × 12 = 144."
+  ],
+  "why": "12 jumps of 12 land on 144.",
+  "say": [
+   "Count in 12s, 12 times.",
+   "12 × 12 = 144."
+  ],
+  "answer": "12 × 12 = 144."
+ },
+ "pre-0": {
+  "goal": "We find: 18 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 18: 3, 6, 9, 12, 15, 18.",
+   "Count the jumps: 6.",
+   "So 18 ÷ 3 = 6."
+  ],
+  "why": "6 × 3 = 18.",
+  "say": [
+   "How many 3s in 18?",
+   "3, 6, 9, 12, 15, 18.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "18 ÷ 3 = 6."
+ },
+ "wedo-1": {
+  "goal": "We find: the pairs that make ab = 18.",
+  "steps": [
+   "ab means a × b.",
+   "1 × 18 = 18.",
+   "2 × 9 = 18.",
+   "3 × 6 = 18.",
+   "So 1 × 18, 2 × 9, 3 × 6."
+  ],
+  "why": "Each pair is a factor pair of 18.",
+  "say": [
+   "1 × 18 = 18.",
+   "2 × 9 = 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "1 × 18, 2 × 9, 3 × 6."
+ },
+ "youdo-1": {
+  "goal": "We find: the pairs that make m × n = 12.",
+  "steps": [
+   "Use factor pairs of 12.",
+   "1 × 12 = 12.",
+   "2 × 6 = 12.",
+   "3 × 4 = 12.",
+   "So 1 × 12, 2 × 6, 3 × 4."
+  ],
+  "why": "Each pair is a factor pair of 12. 4 × 3, 6 × 2 and 12 × 1 also work.",
+  "say": [
+   "1 × 12 = 12.",
+   "2 × 6 = 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "1 × 12, 2 × 6, 3 × 4."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Ahmed right that a and b must both be odd in ab + b = 18?",
+  "steps": [
+   "Test a = 2, b = 6.",
+   "2 × 6 = 12. 12 + 6 = 18. It works.",
+   "2 and 6 are both even.",
+   "So circle False. 2 × 6 + 6 = 18."
+  ],
+  "why": "One example is enough to show it is false.",
+  "say": [
+   "12 + 6 = 18.",
+   "Both are even.",
+   "Ahmed is not right."
+  ],
+  "answer": "False. 2 × 6 + 6 = 12 + 6 = 18, and 2 and 6 are even."
+ },
+ "warm-1": {
+  "goal": "We find: 7,350 rounded to the nearest thousand.",
+  "steps": [
+   "7,350 is between 7,000 and 8,000.",
+   "Mark halfway: 7,500.",
+   "7,350 is before halfway.",
+   "7,350 is nearer 7,000 than 8,000.",
+   "So 7,350 rounds to 7,000."
+  ],
+  "why": "7,350 is before halfway, 7,500, so it is nearer 7,000.",
+  "say": [
+   "7,350 is between 7,000 and 8,000.",
+   "It is before halfway.",
+   "7,350 rounds to 7,000."
+  ],
+  "answer": "7,350 rounds to 7,000."
+ },
+ "pre-1": {
+  "goal": "We find: a in a + 3 = 10.",
+  "steps": [
+   "Undo + 3: take 3 away from 10.",
+   "So a = 7."
+  ],
+  "why": "Taking away undoes adding.",
+  "say": [
+   "Take it away from the total.",
+   "Work out what is left.",
+   "a = 7."
+  ],
+  "answer": "a = 7."
+ },
+ "pre-2": {
+  "goal": "We decide: which one is a factor pair of 12?",
+  "steps": [
+   "3 × 4 = 12. Yes.",
+   "5 × 2 = 10. No, not 12.",
+   "6 + 6 = 12, but it adds. Factors multiply. No.",
+   "So the factor pair of 12 is 3 × 4."
+  ],
+  "why": "The 2 numbers in a factor pair multiply to make the number.",
+  "say": [
+   "A factor pair multiplies.",
+   "3 × 4 makes 12."
+  ],
+  "answer": "3 × 4 is a factor pair of 12.",
+  "pic": {
+   "fp": "166pzq9",
+   "see": [
+    ["A factor pair of 12 multiplies to make 12. Look at 3 × 4. Count the dots in 3 rows of 4.", {"k": "arr", "r": 3, "c": 4, "side": "3", "top": "4"}],
+    ["Look at 5 × 2. Count the dots in 5 rows of 2. Then look at 6 + 6: it adds, it does not multiply.", [{"k": "arr", "r": 5, "c": 2, "side": "5", "top": "2"}, {"k": "bar", "rows": [{"parts": [[6, "6"], [6, "6"]], "top": "6 + 6"}]}]],
+    ["So circle the pair that multiplies to make 12.", {"k": "cards", "items": ["3 × 4", "5 × 2", "6 + 6"]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the other angle in the right angle.",
+  "steps": [
+   "A right angle is 90°.",
+   "The 2 angles fill the right angle: 35° + ? = 90°.",
+   "Take 35 away from 90.",
+   "So 90 − 35 = 55. The other angle is 55°."
+  ],
+  "why": "The 2 parts add up to the whole right angle.",
+  "say": [
+   "A right angle is 90°.",
+   "Take 35 away from 90."
+  ],
+  "answer": "The other angle is 55°.",
+  "pic": {
+   "fp": "hs7p66",
+   "see": [
+    ["A right angle is 90°. It looks like the corner of a paper.", {"k": "angle", "parts": [[90, "90°", "w"]]}],
+    ["Split it into 2 angles. One is 35°. The other is not known yet.", {"k": "angle", "parts": [[35, "35°"], [55, "?"]]}],
+    ["So take 35 away from 90. Write how many degrees are left.", [{"k": "angle", "parts": [[35, "35°"], [55, "?"]]}, {"k": "bar", "rows": [{"parts": [[35, "35°", "o"], [55, "?", "g"]], "top": "90°"}]}]]
+   ]
+  },
+  "fill": ["55°", "55°"]
+ },
+ "wedo-2": {
+  "goal": "We decide: which pair makes 2a + b = 10?",
+  "steps": [
+   "a) 2 × 2 + 5 = 9. No.",
+   "b) 2 × 3 + 4 = 10. Yes.",
+   "c) 2 × 4 + 3 = 11. No.",
+   "d) 2 × 1 + 7 = 9. No.",
+   "So circle b) a = 3, b = 4."
+  ],
+  "why": "2a means 2 × a. A pair is right when both sides are equal.",
+  "say": [
+   "2a means 2 × a.",
+   "Put in a, then b.",
+   "Is the total 10?"
+  ],
+  "answer": "b) a = 3, b = 4 makes 2a + b = 10.",
+  "pic": {
+   "fp": "1q6n3kv",
+   "make": [
+    ["2a means 2 groups of a. Test a): make 2 groups of 2 and 1 group of 5. Count them all.", {"k": "grp", "n": 3, "each": [2, 2, 5], "names": ["a", "a", "b"]}],
+    ["Test b): make 2 groups of 3 and 1 group of 4. Count them all.", {"k": "grp", "n": 3, "each": [3, 3, 4], "names": ["a", "a", "b"]}],
+    ["Test c): make 2 groups of 4 and 1 group of 3. Count them all.", {"k": "grp", "n": 3, "each": [4, 4, 3], "names": ["a", "a", "b"]}],
+    ["Test d): make 2 groups of 1 and 1 group of 7. Which test has 10 counters?", {"k": "grp", "n": 3, "each": [1, 1, 7], "names": ["a", "a", "b"]}]
+   ],
+   "see": [
+    ["2a + b = 10 means: 2 parts of a and 1 part of b are 10 long.", {"k": "bar", "rows": [{"parts": [[3, "a", "o"], [3, "a", "o"], [4, "b", "g"]], "top": "10"}]}],
+    ["Test a) a = 2, b = 5 and b) a = 3, b = 4. Draw a, a, b under a bar of 10.", {"k": "bar", "rows": [{"parts": [[10, "10", "n"]], "lab": "total"}, {"parts": [[2, "2", "o"], [2, "2", "o"], [5, "5", "g"]], "lab": "a)"}, {"parts": [[3, "3", "o"], [3, "3", "o"], [4, "4", "g"]], "lab": "b)"}]}],
+    ["Test c) a = 4, b = 3 and d) a = 1, b = 7 the same way.", {"k": "bar", "rows": [{"parts": [[10, "10", "n"]], "lab": "total"}, {"parts": [[2, "2", "o"], [2, "2", "o"], [5, "5", "g"]], "lab": "a)"}, {"parts": [[3, "3", "o"], [3, "3", "o"], [4, "4", "g"]], "lab": "b)"}, {"parts": [[4, "4", "o"], [4, "4", "o"], [3, "3", "g"]], "lab": "c)"}, {"parts": [[1, "1", "o"], [1, "1", "o"], [7, "7", "g"]], "lab": "d)"}]}],
+    ["So circle the pair that makes a total of 10.", {"k": "cards", "items": ["a) a = 2, b = 5", "b) a = 3, b = 4", "c) a = 4, b = 3", "d) a = 1, b = 7"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: y when x + y = 10.",
+  "steps": [
+   "x and y make 10. Take x away from 10 to find y.",
+   "First line: x = 3. Take 3 away from 10.",
+   "Second line: x = 7. Take 7 away from 10.",
+   "So 10 − 3 = 7 and 10 − 7 = 3. First y = 7, then y = 3."
+  ],
+  "why": "x and y are 2 parts of 10. Take one part away to find the other.",
+  "say": [
+   "The whole is 10.",
+   "Take x away to find y."
+  ],
+  "answer": "x = 3, y = 7. x = 7, y = 3.",
+  "pic": {
+   "fp": "o6duin",
+   "make": [
+    ["Take 10 counters. Put them in a line. This is x + y.", {"k": "arr", "r": 1, "c": 10}],
+    ["x = 3: slide 3 counters to the left. Count the rest. That is y.", {"k": "arr", "r": 1, "c": 10, "cuts": [3]}],
+    ["Put them back. x = 7: slide 7 counters to the left. Count the rest.", {"k": "arr", "r": 1, "c": 10, "cuts": [7]}]
+   ],
+   "see": [
+    ["x + y = 10. The whole is 10. x and y are the 2 parts.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "y", "g"]], "top": "10"}]}],
+    ["Put 3 in for x. The other part is y. Count on from 3 to 10.", {"k": "bar", "rows": [{"parts": [[3, "x = 3", "o"], [7, "y = ?", "g"]], "top": "10"}]}],
+    ["Now put 7 in for x. The part for x is longer. What happens to y?", {"k": "bar", "rows": [{"parts": [[7, "x = 7", "o"], [3, "y = ?", "g"]], "top": "10"}]}],
+    ["So write y for each line: 10 take away x.", {"k": "tab", "head": ["x", "y", "x + y"], "rows": [["3", "?", "10"], ["7", "?", "10"]]}]
+   ]
+  },
+  "fill": ["7", "3"]
+ },
+ "youdo-3": {
+  "goal": "We decide: which pairs make p − q = 5?",
+  "steps": [
+   "a) 9 − 4 = 5. Yes.",
+   "b) 5 − 0 = 5. Yes.",
+   "c) 4 − 9 is less than 0. No.",
+   "d) 12 − 7 = 5. Yes.",
+   "So circle a), b) and d)."
+  ],
+  "why": "p comes first. Take q away from p, not p from q.",
+  "say": [
+   "Start with p.",
+   "Take q away.",
+   "Is it 5?"
+  ],
+  "answer": "a), b) and d) make p − q = 5.",
+  "pic": {
+   "fp": "11em514",
+   "make": [
+    ["a) Take 9 counters. Take 4 away. Count what is left.", {"k": "arr", "r": 1, "c": 9, "xo": 4}],
+    ["b) Take 5 counters. Take 0 away. Count what is left.", {"k": "arr", "r": 1, "c": 5}],
+    ["c) Take 4 counters. Can you take 9 away and have 5 left?", {"k": "arr", "r": 1, "c": 4}],
+    ["d) Take 12 counters. Take 7 away. Count what is left.", {"k": "arr", "r": 1, "c": 12, "xo": 7}]
+   ],
+   "see": [
+    ["p − q is how far it is from q up to p. a) Start at q = 4. Jump to p = 9. Count the steps.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[4, "q"], [9, "p"]], "jumps": [[4, 9, "? steps"]]}],
+    ["b) Start at q = 0. Jump to p = 5. Count the steps.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[0, "q"], [5, "p"]], "jumps": [[0, 5, "? steps"]]}],
+    ["c) Start at q = 9. p = 4 is behind it. We must go back, not up.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[9, "q"], [4, "p"]], "jumps": [[9, 4, "back"]]}],
+    ["d) Start at q = 7. Jump to p = 12. Count the steps.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[7, "q"], [12, "p"]], "jumps": [[7, 12, "? steps"]]}],
+    ["So circle every pair where p is 5 more than q.", {"k": "cards", "items": ["a) p = 9, q = 4", "b) p = 5, q = 0", "c) p = 4, q = 9", "d) p = 12, q = 7"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is each line true or false?",
+  "steps": [
+   "a + b: 4 + 5 = 9. True.",
+   "ab means a × b: 3 × 3 = 9, not 6. False.",
+   "a ÷ b: 6 ÷ 2 = 3. True.",
+   "So circle True, False, True."
+  ],
+  "why": "ab means a times b. It does not mean a add b.",
+  "say": [
+   "Put the numbers in.",
+   "ab means a × b."
+  ],
+  "answer": "True, False (3 × 3 = 9), True.",
+  "pic": {
+   "fp": "rxza82",
+   "make": [
+    ["a + b with a = 4, b = 5: put 4 counters and 5 counters together. Count them all.", {"k": "arr", "r": 1, "c": 9, "cuts": [4]}],
+    ["ab with a = 3, b = 3: make 3 rows of 3. Count them all. Is it 6?", {"k": "arr", "r": 3, "c": 3}],
+    ["a ÷ b with a = 6, b = 2: share 6 counters into 2 groups. Count 1 group.", {"k": "grp", "n": 2, "each": 3}]
+   ],
+   "see": [
+    ["a = 4, b = 5. Start at 4 and jump 5 on. The card says 9. Where do you land?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4, "a"]], "jumps": [[4, 9, "+ 5"]]}],
+    ["a = 3, b = 3. ab means a × b: 3 rows of 3. The card says 6. Count the squares.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}],
+    ["a = 6, b = 2. a ÷ b: cut 6 into 2 equal parts. The card says 3. Look at 1 part.", {"k": "bar", "rows": [{"top": "6", "n": [6, 1, "1", "o"], "under": [[0, 2, "1 part"], [3, 5, "1 part"]]}]}],
+    ["So check each line. Circle True when it is correct. Circle False when it is not.", {"k": "tab", "head": ["Line", "The card says"], "rows": [["a = 4, b = 5", "a + b = 9"], ["a = 3, b = 3", "ab = 6"], ["a = 6, b = 2", "a ÷ b = 3"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: every pair of whole numbers with a + b = 5.",
+  "steps": [
+   "Start at a = 0: 0 + 5 = 5.",
+   "Then a = 1: 1 + 4 = 5.",
+   "Each time a goes up by 1, b goes down by 1.",
+   "So b is 5, 4, 3, 2, 1, 0. There are 6 pairs."
+  ],
+  "why": "When you go in order, you do not miss a pair.",
+  "say": [
+   "Start at 0. Go in order.",
+   "a goes up. b goes down.",
+   "There are 6 pairs."
+  ],
+  "answer": "b = 5, 4, 3, 2, 1, 0. The pairs (a and b) are 0 and 5, 1 and 4, 2 and 3, 3 and 2, 4 and 1 and 5 and 0.",
+  "pic": {
+   "fp": "1vimczu",
+   "make": [
+    ["Take 5 counters and 2 cups, a and b. Put 0 in cup a. Put all 5 in cup b.", {"k": "grp", "n": 2, "each": [0, 5], "names": ["a", "b"]}],
+    ["Move 1 counter from b to a. Now a has 1. Count cup b. There are still 5 in all.", {"k": "grp", "n": 2, "each": [1, 4], "names": ["a", "b"]}],
+    ["Move 1 counter again and again. Write each pair. Stop when cup b is empty.", [{"k": "own", "marks": [], "h": 130}, {"k": "grp", "n": 2, "each": [1, 4], "names": ["a", "b"]}]]
+   ],
+   "see": [
+    ["Look at the table. a goes 0, 1, 2 and on to 5. a and b make 5 together.", {"k": "own", "marks": []}],
+    ["Start with a = 0. Then b is all of the bar: 0 + 5 = 5.", [{"k": "own", "marks": [["path", "M99,7 H171 V129 H99 Z", "y"], ["t", 135.0, 100, "5", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[5, "b = 5", "g"]], "top": "a + b = 5"}]}]],
+    ["Now a = 1. The bar is still 5. How big is b?", [{"k": "own", "marks": [["path", "M177,7 H249 V129 H177 Z", "y"], ["t", 135.0, 100, "5", "r", 32], ["t", 213.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "a = 1"], [4, "?", "g"]], "top": "a + b = 5"}]}]],
+    ["Now a = 2. a is 1 more. What happens to b?", [{"k": "own", "marks": [["path", "M255,7 H327 V129 H255 Z", "y"], ["t", 135.0, 100, "5", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "a = 2"], [3, "?", "g"]], "top": "a + b = 5"}]}]],
+    ["So go on in order. Write b under every a. Then count the pairs.", {"k": "own", "marks": [["t", 135.0, 100, "5", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32], ["t", 369.0, 100, "?", "r", 32], ["t", 447.0, 100, "?", "r", 32], ["t", 525.0, 100, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["4", "3", "2", "1", "0"]
+ },
+ "youdo-0": {
+  "goal": "We find: every pair of whole numbers with a + b = 4.",
+  "steps": [
+   "Start at a = 0: 0 + 4 = 4.",
+   "Then a = 1: 1 + 3 = 4.",
+   "Each time a goes up by 1, b goes down by 1.",
+   "So b is 4, 3, 2, 1, 0. There are 5 pairs."
+  ],
+  "why": "When you go in order, you do not miss a pair.",
+  "say": [
+   "Start at 0. Go in order.",
+   "a goes up. b goes down.",
+   "There are 5 pairs."
+  ],
+  "answer": "b = 4, 3, 2, 1, 0. The pairs (a and b) are 0 and 4, 1 and 3, 2 and 2, 3 and 1 and 4 and 0.",
+  "pic": {
+   "fp": "hov77m",
+   "make": [
+    ["Take 4 counters and 2 cups, a and b. Put 0 in cup a. Put all 4 in cup b.", {"k": "grp", "n": 2, "each": [0, 4], "names": ["a", "b"]}],
+    ["Move 1 counter from b to a. Now a has 1. Count cup b. There are still 4 in all.", {"k": "grp", "n": 2, "each": [1, 3], "names": ["a", "b"]}],
+    ["Move 1 counter again and again. Write each pair. Stop when cup b is empty.", [{"k": "own", "marks": [], "h": 130}, {"k": "grp", "n": 2, "each": [1, 3], "names": ["a", "b"]}]]
+   ],
+   "see": [
+    ["Look at the table. a goes 0, 1, 2 and on to 4. a and b make 4 together.", {"k": "own", "marks": []}],
+    ["Start with a = 0. Then b is all of the bar: 0 + 4 = 4.", [{"k": "own", "marks": [["path", "M99,7 H171 V129 H99 Z", "y"], ["t", 135.0, 100, "4", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[4, "b = 4", "g"]], "top": "a + b = 4"}]}]],
+    ["Now a = 1. The bar is still 4. How big is b?", [{"k": "own", "marks": [["path", "M177,7 H249 V129 H177 Z", "y"], ["t", 135.0, 100, "4", "r", 32], ["t", 213.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "a = 1"], [3, "?", "g"]], "top": "a + b = 4"}]}]],
+    ["Now a = 2. a is 1 more. What happens to b?", [{"k": "own", "marks": [["path", "M255,7 H327 V129 H255 Z", "y"], ["t", 135.0, 100, "4", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "a = 2"], [2, "?", "g"]], "top": "a + b = 4"}]}]],
+    ["So go on in order. Write b under every a. Then count the pairs.", {"k": "own", "marks": [["t", 135.0, 100, "4", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32], ["t", 369.0, 100, "?", "r", 32], ["t", 447.0, 100, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["3", "2", "1", "0"]
+ },
+ "ido-1": {
+  "goal": "We find: every pair of whole numbers with a × b = 15.",
+  "steps": [
+   "1 × 15 = 15. For a = 1, b is 15.",
+   "3 × 5 = 15. For a = 3, b is 5.",
+   "Turn the pairs around: a = 5 and a = 15.",
+   "So b is 15, 5, 3, 1. The pairs are 1 × 15, 3 × 5, 5 × 3 and 15 × 1."
+  ],
+  "why": "Only the factors of 15 work: 1, 3, 5 and 15. With 2 or 4 rows, some counters are left over.",
+  "say": [
+   "1 times 15 is 15.",
+   "3 times 5 is 15.",
+   "Then turn them around."
+  ],
+  "answer": "b = 15, 5, 3, 1. The pairs are 1 × 15, 3 × 5, 5 × 3 and 15 × 1.",
+  "pic": {
+   "fp": "ogmgt3",
+   "make": [
+    ["Take 15 counters. Make 1 row. How many are in the row?", {"k": "arr", "r": 1, "c": 15, "as": "dot", "side": "1", "top": "?"}],
+    ["Make 3 equal rows. Put 1 counter in each row. Share the other 12. How many in each row?", [{"k": "arr", "r": 3, "c": 1, "as": "dot"}, {"k": "arr", "r": 1, "c": 12, "as": "dot"}]],
+    ["Start again. Make 5 equal rows. Put 1 counter in each row. Share the other 10. How many in each row?", [{"k": "arr", "r": 5, "c": 1, "as": "dot"}, {"k": "arr", "r": 1, "c": 10, "as": "dot"}]]
+   ],
+   "see": [
+    ["Look at the table. a times b must make 15 every time.", {"k": "own", "marks": []}],
+    ["a = 1: 1 row of b makes 15. How big is b?", [{"k": "own", "marks": [["path", "M99,7 H171 V129 H99 Z", "y"], ["t", 135.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"top": "15", "n": [1, 15, "?"]}]}]],
+    ["a = 3: cut 15 into 3 equal parts. How big is 1 part?", [{"k": "own", "marks": [["path", "M177,7 H249 V129 H177 Z", "y"], ["t", 135.0, 100, "?", "r", 32], ["t", 213.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"top": "15", "n": [3, 5, "?"]}]}]],
+    ["a = 5: cut 15 into 5 equal parts. Then do the same for a = 15.", [{"k": "own", "marks": [["path", "M255,7 H327 V129 H255 Z", "y"], ["path", "M333,7 H405 V129 H333 Z", "y"], ["t", 135.0, 100, "?", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32], ["t", 369.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"top": "15", "n": [5, 3, "?"]}]}]],
+    ["So write b under every a. Check: a × b = 15.", {"k": "own", "marks": [["t", 135.0, 100, "?", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32], ["t", 369.0, 100, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["15", "5", "3", "1"]
+ },
+ "wedo-0": {
+  "goal": "We find: every pair with e − f = 6 when e is 10 or less.",
+  "steps": [
+   "e = 6: 6 − 0 = 6. f is 0.",
+   "e = 7: 7 − 1 = 6. f is 1.",
+   "Each time e goes up by 1, f goes up by 1 too.",
+   "So f is 0, 1, 2, 3, 4 for e = 6, 7, 8, 9, 10. There are 5 pairs."
+  ],
+  "why": "The difference is always 6. When e grows by 1, f must grow by 1.",
+  "say": [
+   "f is 6 less than e.",
+   "Both go up by 1.",
+   "There are 5 pairs."
+  ],
+  "answer": "f = 0, 1, 2, 3, 4 for e = 6, 7, 8, 9, 10.",
+  "pic": {
+   "fp": "1ccrnhq",
+   "make": [
+    ["e = 6. Take 6 counters. Take 6 away. 0 are left. f = 0.", {"k": "arr", "r": 1, "c": 6, "as": "dot", "xo": 6}],
+    ["e = 7. Take 7 counters. Take 6 away. How many are left?", {"k": "arr", "r": 1, "c": 7, "as": "dot", "xo": 6}],
+    ["e = 8. Take 8 counters. Take 6 away. Do the same for 9 and 10.", [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 1, "c": 8, "as": "dot"}]]
+   ],
+   "see": [
+    ["Look at the table. e goes from 6 to 10. f is always 6 less than e.", {"k": "own", "marks": []}],
+    ["e = 6: start at 6 and jump back 6. You land on 0. Write 0.", [{"k": "own", "marks": [["path", "M99,7 H171 V129 H99 Z", "y"], ["t", 135.0, 100, "0", "r", 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[6, 0, "− 6"]]}]],
+    ["e = 7: start at 7 and jump back 6. Where do you land?", [{"k": "own", "marks": [["path", "M177,7 H249 V129 H177 Z", "y"], ["t", 135.0, 100, "0", "r", 32], ["t", 213.0, 100, "?", "r", 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[7, 1, "− 6"]], "ask": [1], "ring": [7]}]],
+    ["e = 8: start at 8 and jump back 6. e is 1 more. What happens to f?", [{"k": "own", "marks": [["path", "M255,7 H327 V129 H255 Z", "y"], ["t", 135.0, 100, "0", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[8, 2, "− 6"]], "ask": [2], "ring": [8]}]],
+    ["So jump back 6 from 9 and from 10 too. Write f under every e.", {"k": "own", "marks": [["t", 135.0, 100, "0", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32], ["t", 369.0, 100, "?", "r", 32], ["t", 447.0, 100, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["1", "2", "3", "4"]
+ },
+ "youdo-5": {
+  "goal": "We find: every pair of whole numbers with 3a + b = 12.",
+  "steps": [
+   "a = 0: 3 × 0 = 0. b is 12.",
+   "a = 1: 3 × 1 = 3 and 12 − 3 = 9. b is 9.",
+   "Each time a goes up by 1, b goes down by 3.",
+   "So b is 12, 9, 6, 3, 0 for a = 0, 1, 2, 3, 4. There are 5 pairs."
+  ],
+  "why": "One more in a makes 3 more in 3a. b must be 3 less.",
+  "say": [
+   "Work out 3 times a first.",
+   "Take it from 12.",
+   "b goes down by 3."
+  ],
+  "answer": "b = 12, 9, 6, 3, 0 for a = 0, 1, 2, 3, 4.",
+  "pic": {
+   "fp": "ytl4kq",
+   "make": [
+    ["Take 12 counters. If a = 0, no counters are in the 3 cups. All 12 are b.", {"k": "grp", "n": 4, "each": [0, 0, 0, 12], "names": ["a", "a", "a", "b"], "ring": [3]}],
+    ["Now a = 1. Put 1 counter in each of the 3 a cups. The other counters are b.", {"k": "grp", "n": 4, "each": [1, 1, 1, 9], "names": ["a", "a", "a", "b"], "ring": [3]}],
+    ["Move 3 more counters each time: 1 to each a cup. Stop when b is empty.", [{"k": "own", "marks": [], "h": 130}, {"k": "grp", "n": 4, "each": [2, 2, 2, 6], "names": ["a", "a", "a", "b"], "ring": [3]}]]
+   ],
+   "see": [
+    ["Look at the table. 3a means 3 × a. 3 × a and b make 12 together.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["3 × a + b = 12"]}]],
+    ["a = 0: 3 × 0 = ? How big is b?", [{"k": "own", "marks": [["path", "M99,7 H171 V129 H99 Z", "y"], ["t", 135.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[12, "b = ?", "g"]], "top": "12"}]}]],
+    ["3 × 0 = 0. All of the bar is b. Write 12.", [{"k": "own", "marks": [["path", "M99,7 H171 V129 H99 Z", "y"], ["t", 135.0, 100, "12", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[12, "b = 12", "g"]], "top": "12"}]}]],
+    ["a = 1: 3 × 1 = ?", [{"k": "own", "marks": [["path", "M177,7 H249 V129 H177 Z", "y"], ["t", 135.0, 100, "12", "r", 32], ["t", 213.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1"], [1, "1"], [1, "1"], [9, "?", "g"]], "top": "12", "under": [[0, 2, "3 × 1 = ?"], [3, 3, "b"]]}]}]],
+    ["3 × 1 = 3. Take 3 from 12. How big is b?", [{"k": "own", "marks": [["path", "M177,7 H249 V129 H177 Z", "y"], ["t", 135.0, 100, "12", "r", 32], ["t", 213.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1"], [1, "1"], [1, "1"], [9, "?", "g"]], "top": "12", "under": [[0, 2, "3 × 1 = 3"], [3, 3, "b"]]}]}]],
+    ["a = 2: 3 × 2 = ?", [{"k": "own", "marks": [["path", "M255,7 H327 V129 H255 Z", "y"], ["t", 135.0, 100, "12", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "2"], [2, "2"], [2, "2"], [6, "?", "g"]], "top": "12", "under": [[0, 2, "3 × 2 = ?"], [3, 3, "b"]]}]}]],
+    ["3 × 2 = 6. Take 6 from 12. How big is b?", [{"k": "own", "marks": [["path", "M255,7 H327 V129 H255 Z", "y"], ["t", 135.0, 100, "12", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "2"], [2, "2"], [2, "2"], [6, "?", "g"]], "top": "12", "under": [[0, 2, "3 × 2 = 6"], [3, 3, "b"]]}]}]],
+    ["So do the same for a = 3 and a = 4. Write b under every a.", {"k": "own", "marks": [["t", 135.0, 100, "12", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32], ["t", 369.0, 100, "?", "r", 32], ["t", 447.0, 100, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["9", "6", "3", "0"]
+ },
+ "youdo-6": {
+  "goal": "We find: every pair of pens and pencils that costs QR 7.",
+  "steps": [
+   "1 pen: QR 2. 7 − 2 = 5. Sara buys 5 pencils.",
+   "2 pens: QR 4. 7 − 4 = 3. Sara buys 3 pencils.",
+   "3 pens: QR 6. Find the money that is left.",
+   "So 7 − 6 = 1. The pencils are 5, 3 and 1 for 1, 2 and 3 pens."
+  ],
+  "why": "Pens and pencils together cost QR 7. 4 pens cost QR 8. That is too much.",
+  "say": [
+   "1 pen and 5 pencils.",
+   "2 pens and 3 pencils.",
+   "3 pens and 1 pencil."
+  ],
+  "answer": "1 pen and 5 pencils, 2 pens and 3 pencils, or 3 pens and 1 pencil.",
+  "pic": {
+   "fp": "1pykwq6",
+   "make": [
+    ["Take 7 notes of QR 1. This is Sara's money.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}],
+    ["Buy 1 pen: pay 2 notes. Each note that is left buys 1 pencil. How many pencils?", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"], "x": 2}],
+    ["Start again with QR 7. Buy 2 pens: pay 4 notes. Then try 3 pens.", [{"k": "own", "marks": [], "h": 130}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"], "x": 4}]]
+   ],
+   "see": [
+    ["Read the story two times. Look at the table: 1, 2 or 3 pens. Sara has QR 7.", [{"k": "own", "marks": [], "h": 170}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}]],
+    ["1 pen is QR 2. The other money is for pencils. Each pencil is QR 1.", [{"k": "own", "marks": [["path", "M175.2,7 H247.2 V129 H175.2 Z", "y"], ["t", 211.2, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "pen QR 2"], [5, "pencils ?", "g"]], "top": "QR 7"}]}]],
+    ["2 pens are QR 4. How much money is for pencils now?", [{"k": "own", "marks": [["path", "M253.2,7 H325.2 V129 H253.2 Z", "y"], ["t", 211.2, 100, "?", "r", 32], ["t", 289.2, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "pen QR 2"], [2, "pen QR 2"], [3, "pencils ?", "g"]], "top": "QR 7"}]}]],
+    ["3 pens are QR 6. How much money is for pencils now?", [{"k": "own", "marks": [["path", "M331.2,7 H403.2 V129 H331.2 Z", "y"], ["t", 211.2, 100, "?", "r", 32], ["t", 289.2, 100, "?", "r", 32], ["t", 367.2, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "pen QR 2"], [2, "pen QR 2"], [2, "pen QR 2"], [1, "?", "g"]], "top": "QR 7"}]}]],
+    ["So write the pencils under every number of pens. Check: the total is QR 7.", {"k": "own", "marks": [["t", 211.2, 100, "?", "r", 32], ["t", 289.2, 100, "?", "r", 32], ["t", 367.2, 100, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["5", "3", "1"]
+ },
+ "exit-0": {
+  "goal": "We find: every pair for a + b = 8.",
+  "steps": [
+   "Go in order. Start at a = 0. What adds to 0 to make 8?",
+   "When a = 0, b = 8. Next, a = 1. What adds to 1 to make 8?",
+   "When a goes up 1, b goes down 1. Fill in the table in order.",
+   "So b is 8, 7, 6, 5, 4, 3, 2, 1, 0. There are 9 pairs."
+  ],
+  "why": "Each pair adds to 8. We go in order, so we do not miss a pair.",
+  "say": [
+   "I go in order from 0.",
+   "a goes up 1, b goes down 1.",
+   "There are 9 pairs."
+  ],
+  "answer": "b = 8, 7, 6, 5, 4, 3, 2, 1, 0 (9 pairs)",
+  "keep": [[{"k": "own", "marks": [["ring", 96, 4, 66, 128], ["t", 129, 102, "?", "o", 30]]}, {"k": "gk", "p": [["eq", "0 + [?] = 8", 38]]}], [{"k": "own", "marks": [["t", 129, 102, "8", "b", 30], ["ring", 162, 4, 66, 128], ["t", 195, 102, "?", "o", 30]]}, {"k": "gk", "p": [["eq", "0 + 8 = 8", 38], ["eq", "1 + [?] = 8", 38]]}], [{"k": "own", "marks": [["t", 129, 102, "8", "b", 30], ["t", 195, 102, "7", "b", 30], ["t", 261, 102, "6", "b", 30], ["t", 327, 102, "5", "b", 30]]}, {"k": "gk", "p": [["t", "a goes up 1, b goes down 1", "k", 28]]}], {"k": "own", "marks": [["t", 129, 102, "8", "b", 30], ["t", 195, 102, "7", "b", 30], ["t", 261, 102, "6", "b", 30], ["t", 327, 102, "5", "b", 30], ["t", 393, 102, "4", "b", 30], ["t", 459, 102, "3", "b", 30], ["t", 525, 102, "2", "b", 30], ["t", 591, 102, "1", "b", 30], ["t", 657, 102, "0", "b", 30]]}]
+ },
+ "exit-1": {
+  "goal": "We find: 3 pairs for ab = 24.",
+  "steps": [
+   "ab means a × b. Find 2 numbers that multiply to make 24.",
+   "Go in order. Start at 1: 1 × 24 = 24.",
+   "Try 2. Count the squares in each row.",
+   "Try 3. Count the squares in each row.",
+   "So 3 pairs are 1 × 24, 2 × 12 and 3 × 8. (4 × 6 works too.)"
+  ],
+  "why": "Each pair multiplies to 24.",
+  "say": [
+   "ab means a times b.",
+   "I go in order from 1.",
+   "1 × 24, 2 × 12, 3 × 8."
+  ],
+  "answer": "1 × 24, 2 × 12 and 3 × 8 (4 × 6 works too).",
+  "keep": [{"k": "gk", "p": [["eq", "ab = 24", 46], ["eq", "a × b = 24", 46]]}, [{"k": "arr", "r": 1, "c": 24, "as": "sq"}, {"k": "gk", "p": [["eq", "1 × 24 = 24", 38]]}], [{"k": "arr", "r": 2, "c": 12, "as": "sq"}, {"k": "gk", "p": [["eq", "2 × [?] = 24", 38]]}], [{"k": "arr", "r": 3, "c": 8, "as": "sq"}, {"k": "gk", "p": [["eq", "3 × [?] = 24", 38]]}], {"k": "gk", "p": [["eq", "{b:1 × 24}", 42], ["eq", "{b:2 × 12}", 42], ["eq", "{b:3 × 8}", 42]]}]
+ }
+}

@@ -1,0 +1,435 @@
+{
+ "exit-0": {
+  "goal": "We decide: are all rhombuses squares? True or False.",
+  "steps": [
+   "What makes a rhombus? 4 equal sides.",
+   "What makes a square? 4 equal sides and 4 right angles.",
+   "Look at the corners of the rhombus. They are not right angles.",
+   "So a rhombus is not always a square. Circle False.",
+   "So write the missing word: a square must have 4 right angles."
+  ],
+  "why": "Both shapes have 4 equal sides. Only the square must have 4 right angles.",
+  "say": [
+   "Both have 4 equal sides.",
+   "A square must have 4 right angles.",
+   "All rhombuses are squares: false."
+  ],
+  "answer": "False. A square must have 4 right angles.",
+  "pic": {
+   "fp": "483ui2",
+   "first": true,
+   "make": [
+    ["Make a rhombus with 4 equal straws. Push it so it leans.", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}],
+    ["Now push the straws until the corners are right angles. Which shape is it now?", {"k": "own", "marks": [["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]
+   ],
+   "see": [
+    ["Look at the rhombus. Trace its 4 sides. Are they equal?", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}],
+    ["Look at the square. Trace its 4 sides. Then look at its corners.", {"k": "own", "marks": [["path", "M241,20 h110 v110 h-110 Z", "b"], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}],
+    ["Look at the corners of the rhombus. Are they right angles?", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30]]}],
+    ["The sides are equal in both. The corners are different. So circle True or False. Then write the missing word.", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    1
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: are all squares rhombuses? True or False.",
+  "steps": [
+   "What makes a rhombus? 4 equal sides.",
+   "Does every square have 4 equal sides? Yes.",
+   "So circle True: every square is a rhombus."
+  ],
+  "why": "A rhombus needs only 4 equal sides, and every square has 4 equal sides.",
+  "say": [
+   "A rhombus needs 4 equal sides.",
+   "Every square has them.",
+   "All squares are rhombuses: true."
+  ],
+  "answer": "True: a square has 4 equal sides, so it is a rhombus."
+ },
+ "ido-0": {
+  "goal": "We find: every name for this square.",
+  "steps": [
+   "4 sides: quadrilateral. Yes.",
+   "2 pairs of parallel sides: parallelogram. Yes.",
+   "4 right angles: rectangle. Yes.",
+   "4 equal sides: rhombus. Yes.",
+   "4 right angles and 4 equal sides: square. Yes.",
+   "So circle all 5: quadrilateral, parallelogram, rectangle, rhombus, square."
+  ],
+  "why": "A square has every property in the tree: 4 sides, 2 pairs of parallel sides, 4 right angles and 4 equal sides.",
+  "say": [
+   "A square has all",
+   "the properties above it.",
+   "It has 5 names."
+  ],
+  "answer": "The square is a quadrilateral, a parallelogram, a rectangle, a rhombus and a square."
+ },
+ "ido-1": {
+  "goal": "We find: where rectangle and rhombus go in the family tree.",
+  "steps": [
+   "The top boxes are quadrilateral, then parallelogram.",
+   "One branch adds 4 right angles: rectangle.",
+   "The other branch adds 4 equal sides: rhombus.",
+   "Both branches meet at square: right angles and equal sides.",
+   "So write rectangle and rhombus in the 2 middle boxes."
+  ],
+  "why": "Rectangles and rhombuses are both parallelograms, and a square is both, so they sit between parallelogram and square.",
+  "say": [
+   "Right angles: rectangle.",
+   "Equal sides: rhombus.",
+   "Both meet at square."
+  ],
+  "answer": "Rectangle and rhombus go in the 2 middle boxes, under parallelogram and above square."
+ },
+ "pre-1": {
+  "goal": "We find: the shape with 2 pairs of parallel sides, A or B.",
+  "steps": [
+   "Arrows show parallel sides.",
+   "A: 1 pair of arrows, so 1 pair of parallel sides.",
+   "B: 2 pairs of arrows, so 2 pairs of parallel sides.",
+   "So A no, B yes. Circle B."
+  ],
+  "why": "B has 2 pairs of arrows, so it has 2 pairs of parallel sides; A has only 1 pair.",
+  "say": [
+   "Arrows show parallel sides.",
+   "A has 1 pair.",
+   "B has 2 pairs."
+  ],
+  "answer": "B has 2 pairs of parallel sides."
+ },
+ "pre-2": {
+  "goal": "We find: how many equal sides the rhombus has.",
+  "steps": [
+   "Ticks show equal sides.",
+   "Put a finger on one side with a tick. Mark it.",
+   "Count each side with a tick once: 1, 2, 3, 4.",
+   "So the rhombus has 4 equal sides."
+  ],
+  "why": "All 4 sides have the same tick, so all 4 sides are equal.",
+  "say": [
+   "Ticks show equal sides.",
+   "A rhombus has 4 equal sides."
+  ],
+  "answer": "The rhombus has 4 equal sides."
+ },
+ "wedo-0": {
+  "goal": "We find: every name for this rectangle.",
+  "steps": [
+   "4 sides: quadrilateral. Yes.",
+   "2 pairs of parallel sides: parallelogram. Yes.",
+   "4 right angles: rectangle. Yes.",
+   "4 equal sides? No, so not a rhombus.",
+   "Not 4 equal sides, so not a square.",
+   "So circle quadrilateral, parallelogram, rectangle. Not rhombus, not square."
+  ],
+  "why": "This rectangle has 4 right angles, but its sides are not all equal.",
+  "say": [
+   "A rectangle has 4 right angles,",
+   "not always 4 equal sides.",
+   "It is a quadrilateral,",
+   "a parallelogram and a rectangle."
+  ],
+  "answer": "The rectangle is a quadrilateral, a parallelogram and a rectangle."
+ },
+ "wedo-1": {
+  "goal": "We decide: are all squares rectangles? True or False.",
+  "steps": [
+   "What makes a rectangle? 4 right angles.",
+   "Does every square have 4 right angles? Yes.",
+   "So circle True: every square is a rectangle."
+  ],
+  "why": "A rectangle needs 4 right angles, and every square has 4 right angles.",
+  "say": [
+   "A rectangle needs 4 right angles.",
+   "Every square has them.",
+   "All squares are rectangles: true."
+  ],
+  "answer": "True: a square has 4 right angles, so it is a rectangle."
+ },
+ "wedo-2": {
+  "goal": "We decide: are all rectangles squares? True or False.",
+  "steps": [
+   "What makes a square? 4 right angles and 4 equal sides.",
+   "Does every rectangle have 4 equal sides? No.",
+   "A long rectangle has 2 long sides and 2 short sides.",
+   "So circle False: not every rectangle is a square."
+  ],
+  "why": "A long rectangle does not have 4 equal sides, so it is not a square.",
+  "say": [
+   "A square needs 4 right angles",
+   "and 4 equal sides.",
+   "All rectangles are squares: false."
+  ],
+  "answer": "False: a rectangle does not always have 4 equal sides."
+ },
+ "wedo-3": {
+  "goal": "We find: the property that all parallelograms have.",
+  "steps": [
+   "4 right angles: a slanted parallelogram has none. No.",
+   "2 pairs of parallel sides: every parallelogram has them. Yes.",
+   "4 equal sides: most parallelograms do not. No.",
+   "So circle 2 pairs of parallel sides. The other 2: no."
+  ],
+  "why": "Every parallelogram has 2 pairs of parallel sides, but not all have right angles or equal sides.",
+  "say": [
+   "A parallelogram has",
+   "2 pairs of parallel sides.",
+   "I circle 2 pairs of parallel sides."
+  ],
+  "answer": "All parallelograms have 2 pairs of parallel sides."
+ },
+ "youdo-0": {
+  "goal": "We find: every name for this rhombus.",
+  "steps": [
+   "4 sides: quadrilateral. Yes.",
+   "2 pairs of parallel sides: parallelogram. Yes.",
+   "4 right angles? No, so not a rectangle.",
+   "4 equal sides: rhombus. Yes.",
+   "No right angles, so not a square.",
+   "So circle quadrilateral, parallelogram, rhombus. Not rectangle, not square."
+  ],
+  "why": "This rhombus has 4 equal sides and 2 pairs of parallel sides, but no right angles.",
+  "say": [
+   "A rhombus has 4 equal sides,",
+   "but no right angles.",
+   "It is a quadrilateral,",
+   "a parallelogram and a rhombus."
+  ],
+  "answer": "The rhombus is a quadrilateral, a parallelogram and a rhombus."
+ },
+ "youdo-1": {
+  "goal": "We decide: are all rhombuses parallelograms? True or False.",
+  "steps": [
+   "What makes a parallelogram? 2 pairs of parallel sides.",
+   "Does every rhombus have 2 pairs of parallel sides? Yes.",
+   "So circle True: every rhombus is a parallelogram."
+  ],
+  "why": "A parallelogram needs 2 pairs of parallel sides, and every rhombus has them.",
+  "say": [
+   "A parallelogram needs",
+   "2 pairs of parallel sides.",
+   "Every rhombus has them.",
+   "All rhombuses are parallelograms: true."
+  ],
+  "answer": "True: a rhombus has 2 pairs of parallel sides, so it is a parallelogram."
+ },
+ "youdo-2": {
+  "goal": "We find: how many right angles are in the rectangle.",
+  "steps": [
+   "Put the paper corner in one corner of the rectangle. It fits: a right angle.",
+   "Check each corner, one at a time.",
+   "Count the corners where it fits.",
+   "So it fits 4 times. The rectangle has 4 right angles."
+  ],
+  "why": "Every rectangle has 4 right angles, even when it is turned.",
+  "say": [
+   "Check every corner.",
+   "The paper corner fits 4 times.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "The rectangle has 4 right angles."
+ },
+ "youdo-3": {
+  "goal": "We decide: are all parallelograms rectangles? True or False.",
+  "steps": [
+   "What makes a rectangle? 4 right angles.",
+   "Does every parallelogram have 4 right angles? No.",
+   "A slanted parallelogram has no right angles.",
+   "So circle False: not every parallelogram is a rectangle."
+  ],
+  "why": "A slanted parallelogram has no right angles, so it is not a rectangle.",
+  "say": [
+   "A rectangle needs 4 right angles.",
+   "Not all parallelograms have them.",
+   "All parallelograms are rectangles: false."
+  ],
+  "answer": "False: a parallelogram does not always have right angles."
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes that are parallelograms.",
+  "steps": [
+   "A parallelogram has 2 pairs of parallel sides.",
+   "A: square, 2 pairs of parallel sides. Yes.",
+   "C: rhombus, 2 pairs of parallel sides. Yes.",
+   "E: rectangle, 2 pairs of parallel sides. Yes.",
+   "B and D: not 2 pairs of parallel sides. No.",
+   "So circle A, C and E. B and D: no."
+  ],
+  "why": "The square, the rhombus and the rectangle each have 2 pairs of parallel sides.",
+  "say": [
+   "A parallelogram has",
+   "2 pairs of parallel sides,",
+   "even with another name.",
+   "I circle A, C and E."
+  ],
+  "answer": "A, C and E are parallelograms.",
+  "note": "Card and guide do not name shapes B and D; steps give them one shared verdict from the key."
+ },
+ "youdo-5": {
+  "goal": "We decide: a square is a rhombus because it has which property?",
+  "steps": [
+   "What makes a rhombus? 4 equal sides.",
+   "4 equal sides: the square has them. Yes.",
+   "4 right angles: that makes a rectangle, not a rhombus. No.",
+   "So circle 4 equal sides."
+  ],
+  "why": "A rhombus needs 4 equal sides, and the square has 4 equal sides.",
+  "say": [
+   "A rhombus needs 4 equal sides.",
+   "Every square has them."
+  ],
+  "answer": "A square is a rhombus because it has 4 equal sides."
+ },
+ "youdo-6": {
+  "goal": "We find: every name for this parallelogram.",
+  "steps": [
+   "4 sides: quadrilateral. Yes.",
+   "2 pairs of parallel sides: parallelogram. Yes.",
+   "4 right angles? No, so not a rectangle.",
+   "4 equal sides? No, so not a rhombus.",
+   "No right angles and sides not equal, so not a square.",
+   "So circle quadrilateral, parallelogram. Not rectangle, rhombus or square."
+  ],
+  "why": "This parallelogram has 2 pairs of parallel sides, but no right angles and its sides are not all equal.",
+  "say": [
+   "This parallelogram has",
+   "no right angles.",
+   "Its sides are not all equal.",
+   "It is a quadrilateral and a parallelogram."
+  ],
+  "answer": "The parallelogram is a quadrilateral and a parallelogram."
+ },
+ "youdo-7": {
+  "goal": "We decide: why is Sara wrong that a square is not a rectangle?",
+  "steps": [
+   "What makes a rectangle? 4 right angles.",
+   "Does a square have 4 right angles? Yes.",
+   "So Sara is not right. A square has 4 right angles."
+  ],
+  "why": "A rectangle only needs 4 right angles, and every square has 4 right angles.",
+  "say": [
+   "A rectangle needs 4 right angles.",
+   "A square has them.",
+   "A square is a rectangle."
+  ],
+  "answer": "A square is a rectangle because it has 4 right angles, so Sara is not right."
+ },
+ "youdo-8": {
+  "goal": "We find: my best name, with 4 equal sides and no right angles.",
+  "steps": [
+   "Clue 1: 4 equal sides. Rhombus or square.",
+   "Clue 2: no right angles. Not a square, not a rectangle.",
+   "Parallelogram fits too, but rhombus is lower in the tree.",
+   "So square no, rectangle no, parallelogram not best. Circle rhombus."
+  ],
+  "why": "4 equal sides makes it a rhombus, and no right angles means it is not a square.",
+  "say": [
+   "4 equal sides:",
+   "rhombus or square.",
+   "No right angles: not a square.",
+   "My best name is rhombus."
+  ],
+  "answer": "My best name is rhombus."
+ },
+ "warm-3": {
+  "goal": "We find: 2/5 of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "Find 1 part: 30 ÷ 5 = 6.",
+   "2/5 is 2 parts: 2 × 6 = 12.",
+   "So 2/5 of 30 = 12."
+  ],
+  "why": "1 part is 6, and 2/5 is 2 parts: 2 × 6 = 12.",
+  "say": [
+   "1 part: 30 ÷ 5 = 6.",
+   "2 parts: 2 × 6 = 12.",
+   "2/5 of 30 is 12."
+  ],
+  "answer": "2/5 of 30 = 12."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "pre-0": {
+  "goal": "We find: how many right angles the rectangle has.",
+  "steps": [
+   "Put a paper corner in each corner of the rectangle.",
+   "Count the corners where it fits.",
+   "So it fits 4 times. A rectangle has 4 right angles."
+  ],
+  "why": "Every corner of a rectangle is a square corner.",
+  "say": [
+   "Check every corner.",
+   "The paper corner fits 4 times.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "4 right angles."
+ },
+ "warm-1": {
+  "goal": "We find: how many cubes are in the shape.",
+  "steps": [
+   "Blue part: 2 layers of 4 cubes. 2 × 4 = 8.",
+   "Yellow part: 1 layer of 4 cubes.",
+   "So 8 + 4 = 12. There are 12 cubes."
+  ],
+  "why": "We cut the shape into 2 boxes and add them. No cube is counted twice.",
+  "say": [
+   "Blue: 8 cubes.",
+   "Yellow: 4 cubes.",
+   "8 plus 4 is 12."
+  ],
+  "answer": "There are 12 cubes.",
+  "pic": {
+   "fp": "bgtexg",
+   "see": [
+    ["Look at the blue part. 1 layer has 4 cubes. There are 2 layers. 2 × 4 = ?", {"k": "own", "marks": [["path", "M44,14 L104,14 L74,39.2 L14,39.2 Z", "r"], ["t", 150, 20, "2 × 4 = ?", "b", 28]]}],
+    ["2 × 4 = 8. The blue part has 8 cubes.", {"k": "own", "marks": [["path", "M44,14 L104,14 L74,39.2 L14,39.2 Z", "r"], ["t", 150, 20, "2 × 4 = 8", "b", 28]]}],
+    ["Look at the yellow part. 1 layer has 4 cubes. There is only 1 layer.", {"k": "own", "marks": [["path", "M104,44 L164,44 L134,69.2 L74,69.2 Z", "r"]]}],
+    ["So add the blue cubes and the yellow cubes. Write how many cubes.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["8 + 4 = ? cubes"]}]]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "warm-2": {
+  "goal": "We find: the missing angle in the triangle.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "60 + 70 = 130.",
+   "So 180 − 130 = 50. The missing angle is 50°."
+  ],
+  "why": "60 + 70 + 50 = 180.",
+  "say": [
+   "The 3 angles make 180 degrees.",
+   "60 plus 70 is 130.",
+   "180 minus 130 is 50."
+  ],
+  "answer": "The missing angle is 50°.",
+  "pic": {
+   "fp": "1176c4t",
+   "see": [
+    ["Look at the triangle. Two angles are 60° and 70°. The ? angle is missing.", {"k": "own", "marks": [["ring", 51, 118, 42, 27], ["ring", 164, 118, 48, 27]]}],
+    ["The 3 angles of a triangle add to 180°. Draw a bar for 180°. Mark 60° and 70°.", [{"k": "own", "marks": [], "h": 165}, {"k": "bar", "rows": [{"top": "180°", "parts": [[60, "60°", "o"], [70, "70°", "g"], [50, "?", "y"]]}]}]],
+    ["So take 60° and 70° away from 180°. Write the missing angle.", [{"k": "own", "marks": [], "h": 165}, {"k": "eq", "rows": ["180 − 60 − 70 = ?"]}]]
+   ]
+  },
+  "fill": ["50°", "50"]
+ }
+}

@@ -405,6 +405,9 @@ html.aplus .panel.wyp{border-radius:14px}
 html.aplus .ap-host>.panel.wyp{container-type:inline-size;overflow:hidden;border-width:2px}
 html.aplus .ap-host>.panel.wyp .wyrz{display:none}
 html.aplus .panel.wyp .wyrz{right:2px;bottom:2px;width:44px;height:44px}   /* inside the window: never under the bottom bar */
+/* the resize handle stands in the window's corner: the last button there ends before it (More, Play steps, 22 Dec) */
+html.aplus .panel.wyp:not(.ap-host>*) .wyt .wy-bar{padding-right:52px}
+html.aplus .panel.wyp:not(.ap-host>*) .wyt .wy-dm .dm-play{margin-right:38px}
 html.aplus .panel.wyp .ph{min-height:52px;padding:2px 4px 2px 10px;border-radius:13px 13px 0 0;background:var(--win);color:var(--ink)}
 html.aplus body .panel.wyp .ph button{min-width:44px;height:44px;border-radius:12px;padding:0 6px;font-size:17px;color:var(--muted)}
 html.aplus body .panel.wyp .ph button.wyhelp{width:44px;font-size:22px;border-width:2px;color:var(--accent)}
@@ -567,6 +570,7 @@ html.aplus[data-theme=dark] .gbnp{background:#18301E;color:#8FE3B0;border-color:
 /* the pen rail (Tim, 6 Dec, layout C): one thin 48 px column at the left (aplus.js camW reserves it): Pointer, Pen and Magic
    pen (each with its colour dot; tapped again, its own flyout), Zoom + −, Focus, Undo, Redo */
 html.aplus #apPen.ap-rail{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:48px;z-index:47;background:var(--c-panel);border-right:1px solid var(--c-line);display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0;box-sizing:border-box;overflow-y:auto;scrollbar-width:none}
+html.aplus #apPen .ap-rg{display:none}
 html.aplus #apPen hr{width:28px;border:0;border-top:1px solid var(--c-line);margin:3px 0;flex:none}
 html.aplus .ap-rb{position:relative;width:44px;height:44px;flex:none;padding:0;border-radius:11px;color:var(--c-ink)}
 html.aplus .ap-rb .ap-ic{width:21px;height:21px}
@@ -632,3 +636,5 @@ html.aplus #apTszPop input[type=range]{display:block;flex:none;height:28px;margi
 /* short screens: the rail keeps every button, Slides | Sheet and Full screen in view (no scrolling) */
 @media (max-height:800px){html.aplus #apPen .ap-rb{height:41px}html.aplus #apPen hr{margin:1px 0}}
 @media (max-height:740px){html.aplus #apPen .ap-rb{height:38px}html.aplus #apPen .ap-rviews button{height:36px}}
+/* a tool's Show me / Try it: the chosen one keeps its white words on blue (the .ap-ui button rule above made them dark) */
+html.aplus .ap-ui .wy-mode button[aria-pressed="true"]{color:#fff}

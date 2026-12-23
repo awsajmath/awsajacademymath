@@ -32,7 +32,7 @@
     {
      "id": "G5_Add_and_subtract_simple_fractions",
      "title": "Add and subtract simple fractions",
-     "week": "W09",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Add_and_subtract_any_two_fractions",
      "title": "Add and subtract any two fractions",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G5_Add_mixed_numbers",
      "title": "Add mixed numbers",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -143,7 +143,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-a/standard-pre.pdf",
      "key": "g5-fractions-a/standard-pre-key.pdf",
      "pages": 4,
@@ -158,12 +158,13 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form_prompt": "Find 1/2 − 3/16 − 1/4. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "1/16",
        "accept": [
+        "1/16",
         "8/16 − 3/16 − 4/16 = 1/16"
        ],
        "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
@@ -180,7 +181,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W09",
+        "week": "W11",
         "problem": "You Do 7",
         "helper": "col"
        },
@@ -222,7 +223,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -264,7 +265,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -322,13 +323,14 @@
        "review": false,
        "ccss_label": "5.NF.A.2",
        "prompt": "How much more water than milk does Noor drink?",
-       "form_prompt": "How much more water than milk does Noor drink? ___ cup",
+       "form_prompt": "Milk: 1/5 cup. Water: 3/4 cup. How much more water than milk does Noor drink? ___ cup",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20",
+       "answer": "11/20",
        "accept": [
-        "3/4 − 1/5 = 15/20 − 4/20 = 11/20"
+        "11/20",
+        "22/40"
        ],
        "paper_answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
        "answer_full": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
@@ -356,7 +358,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-a/standard-post.pdf",
      "key": "g5-fractions-a/standard-post-key.pdf",
      "pages": 2,
@@ -371,12 +373,16 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "Find 2/3 − 1/12 − 1/4.",
-       "form_prompt": "Find 2/3 − 1/12 − 1/4.",
+       "form_prompt": "Find 2/3 − 1/12 − 1/4. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
+       "answer": "4/12",
        "accept": [
+        "4/12",
+        "1/3",
+        "2/6",
+        "4/12 = 1/3",
         "8/12 − 1/12 − 3/12 = 4/12 = 1/3"
        ],
        "paper_answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
@@ -393,7 +399,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W09",
+        "week": "W11",
         "problem": "You Do 7 (post)",
         "helper": "col"
        },
@@ -435,7 +441,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3 (post)",
         "helper": "E"
        },
@@ -473,7 +479,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -501,8 +507,8 @@
         "False",
         "false"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6.",
+       "paper_answer": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
+       "answer_full": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
        "points": 1,
        "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
@@ -531,13 +537,16 @@
        "review": false,
        "ccss_label": "5.NF.A.2",
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 3/4 + 1 1/3 − 1/2 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
+       "answer": "1 7/12",
        "accept": [
-        "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12"
+        "1 7/12",
+        "19/12",
+        "1 14/24",
+        "38/24"
        ],
        "paper_answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
        "answer_full": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
@@ -572,7 +581,7 @@
     {
      "id": "G5_Add_and_subtract_simple_fractions",
      "title": "Add and subtract simple fractions",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -581,7 +590,7 @@
     {
      "id": "G5_Add_and_subtract_any_two_fractions",
      "title": "Add and subtract any two fractions",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -590,7 +599,7 @@
     {
      "id": "G5_Add_mixed_numbers",
      "title": "Add mixed numbers",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -674,7 +683,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-a/priority-pre.pdf",
      "key": "g5-fractions-a/priority-pre-key.pdf",
      "pages": 4,
@@ -689,12 +698,13 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form_prompt": "Find 1/2 − 3/16 − 1/4. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "1/16",
        "accept": [
+        "1/16",
         "8/16 − 3/16 − 4/16 = 1/16"
        ],
        "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
@@ -711,7 +721,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 7",
         "helper": "col"
        },
@@ -727,12 +737,15 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
-       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "1/2",
        "accept": [
+        "1/2",
+        "5/10",
+        "5/10 = 1/2",
         "9/10 − 4/10 = 5/10 = 1/2"
        ],
        "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
@@ -749,7 +762,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "stack"
        },
@@ -791,7 +804,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -833,7 +846,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -887,7 +900,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-a/priority-post.pdf",
      "key": "g5-fractions-a/priority-post-key.pdf",
      "pages": 2,
@@ -902,12 +915,16 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "Find 2/3 − 1/12 − 1/4.",
-       "form_prompt": "Find 2/3 − 1/12 − 1/4.",
+       "form_prompt": "Find 2/3 − 1/12 − 1/4. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
+       "answer": "4/12",
        "accept": [
+        "4/12",
+        "1/3",
+        "2/6",
+        "4/12 = 1/3",
         "8/12 − 1/12 − 3/12 = 4/12 = 1/3"
        ],
        "paper_answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
@@ -924,7 +941,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 7 (post)",
         "helper": "col"
        },
@@ -940,12 +957,13 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
-       "form_prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
+       "form_prompt": "The whole is 7/8. One part is 1/4. Find the other part. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "7/8 − 2/8 = 5/8",
+       "answer": "5/8",
        "accept": [
+        "5/8",
         "7/8 − 2/8 = 5/8"
        ],
        "paper_answer": "7/8 − 2/8 = 5/8",
@@ -962,7 +980,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 8 (post)",
         "helper": "stack"
        },
@@ -1004,7 +1022,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3 (post)",
         "helper": "E"
        },
@@ -1042,7 +1060,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -1070,8 +1088,8 @@
         "False",
         "false"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6.",
+       "paper_answer": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
+       "answer_full": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
        "points": 1,
        "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
@@ -1098,7 +1116,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W12",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",
@@ -1112,7 +1130,7 @@
     {
      "id": "G5_Add_and_subtract_any_two_fractions",
      "title": "Add and subtract any two fractions",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -1121,7 +1139,7 @@
     {
      "id": "G5_Add_mixed_numbers",
      "title": "Add mixed numbers",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -1130,7 +1148,7 @@
     {
      "id": "G5_Subtract_mixed_numbers",
      "title": "Subtract mixed numbers",
-     "week": "W12",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -1205,7 +1223,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-a/essential-pre.pdf",
      "key": "g5-fractions-a/essential-pre-key.pdf",
      "pages": 4,
@@ -1220,12 +1238,13 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form_prompt": "Find 1/2 − 3/16 − 1/4. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "1/16",
        "accept": [
+        "1/16",
         "8/16 − 3/16 − 4/16 = 1/16"
        ],
        "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
@@ -1258,12 +1277,15 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
-       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "1/2",
        "accept": [
+        "1/2",
+        "5/10",
+        "5/10 = 1/2",
         "9/10 − 4/10 = 5/10 = 1/2"
        ],
        "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
@@ -1322,7 +1344,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1364,7 +1386,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1406,7 +1428,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W12",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1418,7 +1440,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-a/essential-post.pdf",
      "key": "g5-fractions-a/essential-post-key.pdf",
      "pages": 2,
@@ -1433,12 +1455,16 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "Find 2/3 − 1/12 − 1/4.",
-       "form_prompt": "Find 2/3 − 1/12 − 1/4.",
+       "form_prompt": "Find 2/3 − 1/12 − 1/4. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
+       "answer": "4/12",
        "accept": [
+        "4/12",
+        "1/3",
+        "2/6",
+        "4/12 = 1/3",
         "8/12 − 1/12 − 3/12 = 4/12 = 1/3"
        ],
        "paper_answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
@@ -1471,12 +1497,13 @@
        "review": false,
        "ccss_label": "5.NF.A.1",
        "prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
-       "form_prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
+       "form_prompt": "The whole is 7/8. One part is 1/4. Find the other part. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "7/8 − 2/8 = 5/8",
+       "answer": "5/8",
        "accept": [
+        "5/8",
         "7/8 − 2/8 = 5/8"
        ],
        "paper_answer": "7/8 − 2/8 = 5/8",
@@ -1535,7 +1562,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3 (post)",
         "helper": "E"
        },
@@ -1573,7 +1600,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -1601,8 +1628,8 @@
         "False",
         "false"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6.",
+       "paper_answer": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
+       "answer_full": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
        "points": 1,
        "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
@@ -1615,7 +1642,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W12",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -1738,20 +1765,19 @@
     ],
     "review": false,
     "ccss_label": "2.G.A.3",
-    "prompt": "All 3 parts are shaded. Complete.",
-    "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "prompt": "All the parts are shaded. Complete.",
+    "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "3",
     "accept": [
-     "1"
+     "3"
     ],
     "paper_answer": "3 thirds = 1 whole",
     "answer_full": "3 thirds = 1 whole",
     "points": 1,
-    "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "___ thirds = 1 whole",
     "scoring": "auto",
@@ -1822,13 +1848,16 @@
     "review": false,
     "ccss_label": "3.NF.A.3.B",
     "prompt": "Use the fraction wall to complete the family.",
-    "form_prompt": "Use the fraction wall to complete the family.",
+    "form_prompt": "Use the fraction wall to complete the family. 1/2 = (a) ___/4 = (b) ___/8 Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "1/2 = 2/4 = 4/8",
+    "answer": "2; 4",
     "accept": [
-     "1/2 = 2/4 = 4/8"
+     "2; 4",
+     "2/4; 4/8",
+     "2, 4",
+     "2/4, 4/8"
     ],
     "paper_answer": "1/2 = 2/4 = 4/8",
     "answer_full": "1/2 = 2/4 = 4/8",
@@ -1864,12 +1893,13 @@
     "review": false,
     "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
     "prompt": "Find how many wholes.",
-    "form_prompt": "Find how many wholes.",
+    "form_prompt": "Find how many wholes. 12/2 = (a) ___ wholes, 12/4 = (b) ___ wholes, 12/6 = (c) ___ wholes. Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "6, 3, 2",
+    "answer": "6; 3; 2",
     "accept": [
+     "6; 3; 2",
      "6, 3, 2"
     ],
     "paper_answer": "6, 3, 2",
@@ -1904,20 +1934,24 @@
     ],
     "review": false,
     "ccss_label": "4.NF.A.1",
-    "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
-    "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+    "prompt": "Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.",
+    "form_prompt": "Divide. Write the missing numbers. 5 ÷ (a) ___ = 1. 30 ÷ (b) ___ = 6. Are 5/30 and 1/6 equivalent, Yes or No? (c) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "÷ 5 and ÷ 5",
+    "answer": "5; 5; Yes",
     "accept": [
-     "÷ 5 and ÷ 5"
+     "5; 5; Yes",
+     "5; 5; yes",
+     "5, 5, Yes",
+     "5, 5, yes",
+     "÷ 5; ÷ 5; Yes"
     ],
     "paper_answer": "÷ 5 and ÷ 5",
     "answer_full": "÷ 5 and ÷ 5. Yes.",
     "points": 1,
-    "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
@@ -1950,14 +1984,17 @@
     "review": false,
     "ccss_label": "4.NF.B.3",
     "prompt": "Find the missing mixed number.",
-    "form_prompt": "Find the missing mixed number. Type the 2 answers in order, with a ; between them.",
+    "form_prompt": "Find the missing mixed number. 1 2/5 + ___ = 4 4/5. Type it like this: 5 1/2.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "4; 4/5",
+    "answer": "3 2/5",
     "accept": [
-     "4; 4/5",
-     "4, 4/5"
+     "3 2/5",
+     "3; 2/5",
+     "3, 2/5",
+     "3 and 2/5",
+     "3 + 2/5"
     ],
     "paper_answer": "3 2/5",
     "answer_full": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",

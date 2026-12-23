@@ -1546,13 +1546,15 @@
   },
   "252": {
    "l": [
-    "g1-compare-lengths-and-heights"
+    "g1-compare-lengths-and-heights",
+    "g1-compare-lengths-with-a-string"
    ],
    "fit": "close"
   },
   "253": {
    "l": [
-    "g1-order-lengths-and-heights"
+    "g1-order-lengths-and-heights",
+    "g1-compare-lengths-with-a-string"
    ],
    "fit": "close"
   },
@@ -2514,6 +2516,10 @@
   "g1-write-numbers-to-100-in-words": [
    19,
    20
+  ],
+  "g1-compare-lengths-with-a-string": [
+   252,
+   253
   ]
  }
 }

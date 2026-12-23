@@ -1,3 +1,4 @@
+// After this, run `python3 lessons/_kit/hands_clip.py`: without it the hands print with the wrong finger count.
 // Builds hands_data.json from the APPROVED hand drawings (Tim, 4 Dec): handoff/mockups/hands/hands.js.
 // Original drawings only (never the K5 Learning reference art). Run: node lessons/_kit/hands_build.js
 const path = require('path'), fs = require('fs');

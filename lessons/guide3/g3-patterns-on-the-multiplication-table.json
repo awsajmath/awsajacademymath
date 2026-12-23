@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's count up by 3 down the 3 column.", "ask": "What comes after 15?", "look_for": {"right": "18, 21, 24", "mistake": "Writes 16, 17, 18: counts by 1."}},
   {"n": 12, "say": "Let's look at the factors in 6 × 7.", "ask": "Is 6 even or odd?", "look_for": {"right": "even (6 × 7 = 42)", "mistake": "Circles odd because 7 is odd."}},
   {"n": 13, "say": "Let's find every 12 on this chart.", "ask": "Which facts make 12?", "look_for": {"right": "3: 6 × 2, 4 × 3, 3 × 4", "mistake": "Finds only one 12 and stops looking."}},
-  {"n": 14, "say": "Tiny says the 10 column is double the 5 column.", "ask": "What is 10 × 4?", "look_for": {"right": "Yes: 5 × 4 = 20, 10 × 4 = 40, double.", "mistake": "Says no: thinks the 10 column is 5 more."}},
+  {"n": 14, "say": "Khawla says the 10 column is double the 5 column.", "ask": "What is 10 × 4?", "look_for": {"right": "Yes: 5 × 4 = 20, 10 × 4 = 40, double.", "mistake": "Says no: thinks the 10 column is 5 more."}},
   {"n": 15, "say": "We fill the 2 column.", "ask": "What do you do first?", "look_for": {"right": "6, 8", "mistake": "Writes 7, 8."}},
   {"n": 16, "say": "We look at the 10 column.", "ask": "What do you do first?", "look_for": {"right": "0", "mistake": "Writes 10."}},
   {"n": 17, "say": "We fill the 9 column.", "ask": "What do you do first?", "look_for": {"right": "45, 54, 63. down", "mistake": "Writes 46 (added 10)."}},

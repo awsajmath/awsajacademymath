@@ -1,9 +1,9 @@
 {
  "slug": "g5-divide-by-10-100-and-1000",
  "scripts": {
-  "09dd61a87e": "*Divide* undoes multiply. | 7 × 8 = 56, / so 56 ÷ 7 = [8].",
+  "09dd61a87e": "*Divide* undoes multiply. | 7 × [8] = 56, / so 56 ÷ 7 = [8].",
   "ebe877a924": "× 100: each digit is / *100 times* as much. / Digits move 2 places left. | 34 × 100 = [3,400].",
-  "be6343bbd5": "I *count on* / from 368 to 1,000. | 2 + 30 + 600 = [632]. / 1,000 − 368 = [632].",
+  "be6343bbd5": "I *count on* / from 368 to 1,000. | [2] + [30] + [600] = [632]. / 1,000 − 368 = [632].",
   "0649a5677b": "A *right angle* / is a square corner. | It has a right angle. / It is a [right] triangle.",
   "357cea5019": "× 100: digits move / 2 places *left*. | 3.2 × 100 = [320].",
   "72169261ad": "The digit's place / gives its *value*. / 6 is in the hundredths. | The 6 is worth [0.06], / [6 hundredths].",
@@ -22,9 +22,10 @@
   "176e89b6d9": "I count the *places*. / 10 is 1, 100 is 2, / 1,000 is 3. | 29 ÷ 10 = [2.9]. / 614 ÷ 1,000 = [0.614]. / 7.5 ÷ 100 = [0.075].",
   "830eee3259": "I count the *places*, / then check. | [True], [false], [true]. / 5,400 ÷ 100 = [54].",
   "0e1d7ba579": "÷ 100: digits move / 2 places *right*. | 506 ÷ 100 = [5.06]. / 2.4 ÷ 100 = [0.024].",
-  "777434e607": "Every digit moves / 2 places *right*. / 63.00 is still 63. | 63 ÷ 100 = [0.63]. / Jo is [not correct].",
+  "801bbf6837": "Every digit moves / 2 places *right*. / 63.00 is still 63. | 63 ÷ 100 = [0.63]. / Joud is [not correct].",
   "93a6ee2040": "I count how many places / the digits *moved*. | 332 ÷ [1,000] = 0.332. / [50.9] ÷ 10 = 5.09. / 20.7 ÷ 100 = [0.207].",
   "eeb94f487d": "÷ 10 three times / is the same as *÷ 1,000*. | [58.6], [5.86], [0.586]. / 586 ÷ 1,000 = [0.586].",
-  "1f719884a4": "*Every* digit moves / 2 places right, the 0s too. | 3,006 ÷ 100 = [30.06]. / Tiny is [not correct]."
+  "edb2057a61": "*Every* digit moves / 2 places right, the 0s too. | 3,006 ÷ 100 = [30.06]. / Dhiyab is [not correct].",
+  "3889ec8bcf": "÷ 20 is ÷ 2, / then *÷ 10*. | 40.8 ÷ 2 = [20.4]. / [20.4] ÷ 10 = [2.04]."
  }
 }

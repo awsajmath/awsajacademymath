@@ -62,7 +62,7 @@ L = dict(
         dict(wide=True, prompt="The arrow is close to 40. What number could it be?", svg=nl(30, 40, 2, labels=[30, 40], arrows=[(39, "")], W=W, fs=26),
              work=fr("It could be {B}."), a="about 39 (accept 38 or 39)",
              notes="ASK: 'What are the ends? Which end is it closer to?' (40). SAY: 'Just a little less than 40: about 39.' Accept 38 or 39."),
-        dict(wide=True, prompt="Tiny puts 28 here. Tiny is wrong. Where does 28 go? Circle.", svg=labels_only(nl(20, 30, 2, labels=[20, 25, 30], red=[25], arrows=[(23, "28")], W=W, fs=26)),
+        dict(wide=True, prompt="Reem puts 28 here. Reem is wrong. Where does 28 go? Circle.", svg=labels_only(nl(20, 30, 2, labels=[20, 25, 30], red=[25], arrows=[(23, "28")], W=W, fs=26)),
              work=choices(["left of 25", "right of 25"]), a="right of 25 (28 is greater than 25)",
              notes="ASK: 'Halfway is 25. Is 28 more or less than 25?' SAY: 'More than halfway goes right.' Draw the better arrow near 30."),
     ],
@@ -79,8 +79,8 @@ L = dict(
              a="about 31 (accept 31 or 32) · about 37 (accept 36, 37 or 38)"),
         dict(wide=True, stars=2, prompt="Which arrow shows 46? Circle it.", svg=labels_only(nl(40, 50, 2, labels=[40, 50], arrows=[(42, "A"), (46, "B"), (49, "C")], W=W, fs=26)),
              work=choices(["A", "B", "C"]), a="B"),
-        dict(wide=True, stars=3, prompt="Tiny puts 31 here. Tiny is wrong. Where does 31 go? Circle.", svg=labels_only(nl(20, 40, 2, labels=[20, 40], arrows=[(21, "31")], W=W, fs=26)),
-             work=choices(["near 20", "just past 30", "near 40"]), a="just past 30. Tiny read the line as 30 to 40. Halfway is 30, so 31 goes just past halfway."),
+        dict(wide=True, stars=3, prompt="Saad puts 31 here. Saad is wrong. Where does 31 go? Circle.", svg=labels_only(nl(20, 40, 2, labels=[20, 40], arrows=[(21, "31")], W=W, fs=26)),
+             work=choices(["near 20", "just past 30", "near 40"]), a="just past 30. Saad read the line as 30 to 40. Halfway is 30, so 31 goes just past halfway."),
         dict(wide=True, stars=3, prompt="What number could each arrow show?", svg=labels_only(nl(30, 50, 2, labels=[30, 50], arrows=[(34, "A"), (40, "B"), (47, "C")], W=W, fs=26)),
              work=frs("A is about {S}.", "B is about {S}.", "C is about {S}."), a="A about 34 (accept 33, 34 or 35) · B 40 (halfway) · C about 47 (accept 46, 47 or 48)"),
     ],
@@ -111,10 +111,10 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A finds halfway. B says left or right and places the number. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Says a partner is wrong for 42 when they said 43:</b> “Both are close. It is an estimate.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 50 number line on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: find halfway, decide left or right, place and say why. Leave Tiny's 20 to 40 line and the three arrows (★★★) until placing with halfway is secure.</p>
+<h4>Skip if overloaded</h4><p>Protect: find halfway, decide left or right, place and say why. Leave Saad's 20 to 40 line and the three arrows (★★★) until placing with halfway is secure.</p>
 <h4>Accept close estimates</h4><p>Each answer gives the range to accept (for example, about 37: accept 36, 37 or 38).</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>38 goes right of 35: uses halfway.</li><li>About 41, closer to 40: estimates an arrow and says why (accept 41 or 42).</li></ul>
-<h4>Show call</h4><p>Show a 20 to 30 line with an arrow a little left of halfway. “Tiny says the arrow could be 26. True or false?” (False: halfway is 25 and the arrow is left of it, so it is less than 25.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>38 goes right of 35: uses halfway.</li></ul>
+<h4>Show call</h4><p>Show a 20 to 30 line with an arrow a little left of halfway. “Reem says the arrow could be 26. True or false?” (False: halfway is 25 and the arrow is left of it, so it is less than 25.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Halfway is ___.” “___ is to the left / right of halfway.” “___ is closer to ___, so it goes here.”</p><h4>Support</h4><p>A 0 to 10 line, a 0 to 50 line and number cards on the tables. Accept close estimates.</p>""",
 }
@@ -146,8 +146,8 @@ for p, g in zip(L["wedo"], [
         tier2="Count the marks: 30, 35, 40, 45, 50.", watch="Writing 45 or 48. Response: “Is the arrow past the 45 mark?”"),
     _gd(point="Closer to an end: estimate near that end.", say="“Which end is it closer to?”", student="“It is closer to 40, so it could be 39.”", ell="Teach “closer to” with a hand near the other hand.",
         tier2="Forced choice: near 30 or near 40?", watch="Writing 40 or 31. Response: “It is not on 40. Just a little less. Accept 38 or 39.”"),
-    _gd(point="Spot a halfway mistake.", say="“Is 28 more or less than 25?”", student="“28 is greater than 25, so it goes right.”", ell="Frame: “Tiny is wrong because ___.”",
-        tier2="Count on from 25 to 28 along the line.", watch="Agreeing with Tiny. Response: “Which side of 25 are bigger numbers?”"),
+    _gd(point="Spot a halfway mistake.", say="“Is 28 more or less than 25?”", student="“28 is greater than 25, so it goes right.”", ell="Frame: “Reem is wrong because ___.”",
+        tier2="Count on from 25 to 28 along the line.", watch="Agreeing with Reem. Response: “Which side of 25 are bigger numbers?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Find halfway between 20 and 40.", ell="Frame: “Halfway is 30.”", tier2="Fold a 20 to 40 paper strip in half.",
@@ -190,11 +190,11 @@ add_intros(L,
     prereq=["In this problem we find the missing number.", "In this problem we find halfway between 0 and 10.", "In this problem we find where 7 is."],
     ido=["In this problem we use 4 and 9 to place 24 and 29.", "In this problem we draw an arrow to 32."],
     wedo=["In this problem we find the arrow for 24.", "In this problem we find Mariam's number.",
-          "In this problem the arrow is close to 40. We estimate.", "In this problem we check Tiny. Where does 28 go?"],
+          "In this problem the arrow is close to 40. We estimate.", "In this problem we check Reem. Where does 28 go?"],
     youdo=["In this problem we write the number at halfway: 20 to 40.", "In this problem we write a number between 30 and 35.",
            "In this problem we find where 43 goes.", "In this problem we draw arrows to 22 and 27.",
            "In this problem we estimate the numbers at 2 arrows.", "In this problem we find the arrow for 46.",
-           "In this problem we check Tiny. Where does 31 go?", "In this problem we estimate the numbers at 3 arrows."],
+           "In this problem we check Saad. Where does 31 go?", "In this problem we estimate the numbers at 3 arrows."],
     exit=["In this problem we find where 38 goes.", "In this problem we estimate the number at the arrow."])
 add_tools(L, "prereq", [[{"k": "numberline", "from": 41, "to": 46, "labels": [41, 42, 43, 45, 46], "marks": [{"at": 44, "show": "?"}]}],
                         [{"k": "numberline", "from": 0, "to": 10, "labels": "ends", "marks": [{"at": 5, "show": "?"}]}],
@@ -409,7 +409,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[21, 22, 23], answer=22, correct_when='Points to or taps 22: 22 a little left of halfway (between 20 and 25) · 27 a little right of halfway (between ...', tool={'k': 'numberline', 'from': 20, 'to': 30, 'step': 1, 'labels': [20, 25, 30], 'marks': [22, 27]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[30, 31, 32], answer=31, correct_when='Shows the 31 card: about 31 (accept 31 or 32) · about 37 (accept 36, 37 or 38)', tool={'k': 'numberline', 'from': 30, 'to': 40, 'step': 1, 'labels': [30, 35, 40], 'marks': [31, 37]}),
         dict(mode='point', prompt='Point to the arrow that shows 46.', at=2, correct_when='Points to B', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'labels': [40, 45, 50], 'marks': [46]}),
-        dict(mode='say', prompt='Tell me: where does 31 go?', frame='just past ___.', correct_when='Says it (or points while the adult says it): just past 30. Tiny read the line as 30 to 40. Halfway is 30, so 31 goes just past halfway.', tool={'k': 'numberline', 'from': 20, 'to': 40, 'step': 1, 'labels': [20, 30, 40], 'marks': [31]}),
+        dict(mode='say', prompt='Tell me: where does 31 go?', frame='just past ___.', correct_when='Says it (or points while the adult says it): just past 30. Saad read the line as 30 to 40. Halfway is 30, so 31 goes just past halfway.', tool={'k': 'numberline', 'from': 20, 'to': 40, 'step': 1, 'labels': [20, 30, 40], 'marks': [31]}),
         dict(mode='say', prompt='Tell me: what number could each arrow show?', frame='A about 34 · B 40 · C about ___', correct_when='Says it (or points while the adult says it): A about 34 (accept 33, 34 or 35) · B 40 (halfway) · C about 47 (accept 46, 47 or 48)', tool={'k': 'numberline', 'from': 30, 'to': 50, 'step': 1, 'labels': [30, 40, 50], 'marks': [34, 40, 47]}),
     ],
     "exit": [

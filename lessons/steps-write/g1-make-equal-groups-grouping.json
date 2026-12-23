@@ -1,0 +1,415 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 8 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 8 is 2 and 6.",
+   "10 and 6 more is 16.",
+   "So 8 + 8 = 16."
+  ],
+  "why": "8 + 8 is a double. We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 is 2 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "8 + 8 = 16."
+ },
+ "warm-3": {
+  "goal": "We find: 40 − 20 = ?",
+  "steps": [
+   "40 is 4 tens. 20 is 2 tens.",
+   "Think 4 − 2 = 2.",
+   "2 tens is 20.",
+   "So 40 − 20 = 20."
+  ],
+  "why": "4 − 2 = 2, so 4 tens − 2 tens = 2 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "20 is 2 tens.",
+   "4 − 2 = 2.",
+   "40 − 20 = 20."
+  ],
+  "answer": "40 − 20 = 20."
+ },
+ "warm-2": {
+  "goal": "We find: 3 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 6 ones from 30.",
+   "So 3 tens is 30. 6 more ones: 36."
+  ],
+  "why": "3 tens is 30. 6 more ones make 36.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "3 tens and 6 ones is 36."
+ },
+ "exit-0": {
+  "goal": "We find: how many plates for 12 apples, 2 on each plate.",
+  "steps": [
+   "There are 12 apples. 2 go on each plate.",
+   "Circle groups of 2: 2, 4, 6, 8, 10, 12.",
+   "Count the groups. Each group is 1 plate.",
+   "So 12 ÷ 2 = 6. There are 6 plates."
+  ],
+  "why": "6 × 2 = 12.",
+  "say": [
+   "2 on each plate.",
+   "There are 6 plates.",
+   "12 ÷ 2 = 6."
+  ],
+  "answer": "There are 6 plates. 12 ÷ 2 = 6.",
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "own", "crop": [0, 0, 256, 122]}, {"k": "own", "crop": [0, 0, 256, 122], "marks": [["ring", 10, 6, 36, 84], ["ring", 50, 6, 36, 84], ["ring", 90, 6, 36, 84], ["ring", 130, 6, 36, 84], ["ring", 170, 6, 36, 84], ["ring", 210, 6, 36, 84], ["t", 28, 107, "2", "k", 30], ["t", 68, 107, "4", "k", 30], ["t", 108, 107, "6", "k", 30], ["t", 148, 107, "8", "k", 30], ["t", 188, 107, "10", "k", 30], ["t", 228, 107, "12", "k", 30]]}, [{"k": "own", "crop": [0, 0, 256, 122], "marks": [["ring", 10, 6, 36, 84], ["ring", 50, 6, 36, 84], ["ring", 90, 6, 36, 84], ["ring", 130, 6, 36, 84], ["ring", 170, 6, 36, 84], ["ring", 210, 6, 36, 84]]}, {"k": "gk", "p": [["eq", "12 ÷ 2 = [?]", 36]]}], [{"k": "own", "crop": [0, 0, 256, 122], "marks": [["ring", 10, 6, 36, 84], ["ring", 50, 6, 36, 84], ["ring", 90, 6, 36, 84], ["ring", 130, 6, 36, 84], ["ring", 170, 6, 36, 84], ["ring", 210, 6, 36, 84], ["t", 28, 107, "1", "b", 30], ["t", 68, 107, "2", "b", 30], ["t", 108, 107, "3", "b", 30], ["t", 148, 107, "4", "b", 30], ["t", 188, 107, "5", "b", 30], ["t", 228, 107, "6", "b", 30]]}, {"k": "gk", "p": [["eq", "12 ÷ 2 = {b:6}", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many plates for 10 apples, 2 on each plate.",
+  "steps": [
+   "There are 10 apples. 2 go on each plate.",
+   "Make groups of 2: 2, 4, 6, 8, 10.",
+   "Count the groups: 5.",
+   "So 10 ÷ 2 = 5. There are 5 plates."
+  ],
+  "why": "5 × 2 = 10.",
+  "say": [
+   "2 on each plate.",
+   "5 plates.",
+   "10 ÷ 2 = 5."
+  ],
+  "answer": "There are 5 plates. 10 ÷ 2 = 5."
+ },
+ "ido-1": {
+  "goal": "We find: 30 ÷ 10 on the number line.",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 10s to 30: 10, 20, 30.",
+   "Count the jumps: 3.",
+   "So 30 ÷ 10 = 3."
+  ],
+  "why": "3 jumps of 10 reach 30: 3 × 10 = 30.",
+  "say": [
+   "10, 20, 30.",
+   "3 jumps.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "30 ÷ 10 = 3."
+ },
+ "wedo-0": {
+  "goal": "We find: how many groups of 3 in 15 counters.",
+  "steps": [
+   "There are 15 counters.",
+   "Circle groups of 3: 3, 6, 9, 12, 15.",
+   "Count the groups: 5.",
+   "So there are 5 groups. 15 ÷ 3 = 5."
+  ],
+  "why": "5 × 3 = 15.",
+  "say": [
+   "3, 6, 9, 12, 15.",
+   "5 groups.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "There are 5 groups. 15 ÷ 3 = 5."
+ },
+ "wedo-1": {
+  "goal": "We find: how many groups of 5 in 20.",
+  "steps": [
+   "There are 20 counters.",
+   "Circle groups of 5: 5, 10, 15, 20.",
+   "Count the groups: 4.",
+   "So there are 4 groups. 20 ÷ 5 = 4."
+  ],
+  "why": "4 × 5 = 20.",
+  "say": [
+   "5, 10, 15, 20.",
+   "4 groups.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "There are 4 groups. 20 ÷ 5 = 4."
+ },
+ "wedo-2": {
+  "goal": "We find: 30 ÷ 5 on the number line.",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 5s to 30: 5, 10, 15, 20, 25, 30.",
+   "Count the jumps: 6.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "why": "6 × 5 = 30.",
+  "say": [
+   "6 jumps reach 30.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "youdo-1": {
+  "goal": "We find: how many groups of 4 in 12?",
+  "steps": [
+   "Look at the rings. Each ring has 4.",
+   "Count in 4s: 4, 8, 12.",
+   "Count the rings: 3.",
+   "So 12 ÷ 4 = 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "youdo-2": {
+  "goal": "We find: how many groups of 3 in 18 counters.",
+  "steps": [
+   "There are 18 counters.",
+   "Circle groups of 3: 3, 6, 9, 12, 15, 18.",
+   "Count the groups: 6.",
+   "So there are 6 groups. 18 ÷ 3 = 6."
+  ],
+  "why": "6 × 3 = 18.",
+  "say": [
+   "18 in groups of 3.",
+   "6 groups.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "There are 6 groups. 18 ÷ 3 = 6."
+ },
+ "youdo-3": {
+  "goal": "We find: 20 ÷ 2 on the number line.",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 2s to 20: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "Count the jumps: 10.",
+   "So 20 ÷ 2 = 10."
+  ],
+  "why": "10 × 2 = 20.",
+  "say": [
+   "1 jump is 1 group.",
+   "10 jumps reach 20.",
+   "20 ÷ 2 = 10."
+  ],
+  "answer": "20 ÷ 2 = 10."
+ },
+ "youdo-4": {
+  "goal": "We find: how many pots for 24 pencils, 2 in each pot.",
+  "steps": [
+   "There are 24 pencils. 2 go in each pot.",
+   "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24.",
+   "Count the groups: 12.",
+   "So 24 ÷ 2 = 12. There are 12 pots."
+  ],
+  "why": "12 × 2 = 24.",
+  "say": [
+   "2 in each pot.",
+   "There are 12 pots.",
+   "24 ÷ 2 = 12."
+  ],
+  "answer": "There are 12 pots. 24 ÷ 2 = 12."
+ },
+ "youdo-6": {
+  "goal": "We decide: is 50 ÷ 10 = 5 true or false?",
+  "steps": [
+   "Count up in 10s to 50: 10, 20, 30, 40, 50.",
+   "Count the jumps: 5.",
+   "5 groups of 10 make 50.",
+   "So it is true. Circle True."
+  ],
+  "why": "5 × 10 = 50, so 50 ÷ 10 = 5.",
+  "say": [
+   "10, 20, 30, 40, 50.",
+   "5 groups of 10.",
+   "It is true."
+  ],
+  "answer": "True. 50 ÷ 10 = 5."
+ },
+ "exit-1": {
+  "goal": "We find: how many groups of 4 in 20.",
+  "steps": [
+   "Draw 20 dots.",
+   "Circle 4 dots. Then circle 4 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So there are 5 groups of 4: 20 ÷ 4 = 5."
+  ],
+  "why": "Each ring holds 4. The rings are the groups.",
+  "say": [
+   "Each ring has 4.",
+   "Count the rings.",
+   "5 groups of 4."
+  ],
+  "answer": "5 groups (20 ÷ 4 = 5).",
+  "keep": [{"k": "arr", "r": 5, "c": 4, "hr": []}, {"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, [{"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["? groups of 4"]}], [{"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["5 groups of 4", "20 ÷ 4 = 5"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 5, "c": 4, "hr": [0]}, {"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, [{"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["? groups of 4"]}], [{"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["20 ÷ 4 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 5, "c": 4, "hr": [0]}, {"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}]
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups of 2 in 12.",
+  "steps": [
+   "Draw 12 dots.",
+   "Circle 2 dots. Then circle 2 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So there are 6 groups of 2."
+  ],
+  "why": "Each ring holds 2. The rings are the groups.",
+  "say": [
+   "Each ring has 2.",
+   "Count the rings.",
+   "6 groups of 2."
+  ],
+  "answer": "There are 6 groups.",
+  "keep": [{"k": "arr", "r": 2, "c": 6, "hc": []}, {"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, [{"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["? groups of 2"]}], [{"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["6 groups of 2", "12 ÷ 2 = 6"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 2, "c": 6, "hc": [0]}, {"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, [{"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["? groups of 2"]}], [{"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["12 ÷ 2 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 2, "c": 6, "hc": [0]}, {"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}]
+ },
+ "youdo-5": {
+  "goal": "We find: how many groups of 5 in 35, then circle it.",
+  "steps": [
+   "Draw 35 dots.",
+   "Circle 5 dots. Then circle 5 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So 35 dots make 7 groups of 5. Circle b)."
+  ],
+  "why": "Each ring holds 5. The rings are the groups.",
+  "say": [
+   "Each ring has 5.",
+   "Count the rings.",
+   "7 groups of 5."
+  ],
+  "answer": "b) 7",
+  "keep": [-1, {"k": "arr", "r": 7, "c": 5, "hr": []}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "cards", "items": ["a) 5", "b) 7", "c) 30"], "now": [1]}]],
+  "seePics": [{"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "cards", "items": ["a) 5", "b) 7", "c) 30"]}]],
+  "makePics": [-1, {"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: do 40 counters only make groups of 4 and 10?",
+  "steps": [
+   "Test groups of 5: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "We land on 40. None are left. Groups of 5 work.",
+   "Groups of 2 work too.",
+   "So Saad is not right. Circle No."
+  ],
+  "why": "40 also makes equal groups of 2, 5, 8 and 20.",
+  "say": [
+   "Count in 5s to 40.",
+   "None are left.",
+   "Groups of 5 work too."
+  ],
+  "answer": "No. 40 also makes groups of 2, 5, 8 and 20."
+ },
+ "youdo-7": {
+  "goal": "We find: how many towers of 5.",
+  "steps": [
+   "Step 1: 10 + 10 = 20 cubes.",
+   "Step 2: Count in 5s to 20: 5, 10, 15, 20.",
+   "That is 4 groups of 5.",
+   "So Ali makes 4 towers."
+  ],
+  "why": "20 cubes make 4 equal groups of 5.",
+  "say": [
+   "10 + 10 = 20.",
+   "5, 10, 15, 20.",
+   "4 towers of 5."
+  ],
+  "answer": "Ali makes 4 towers."
+ },
+ "warm-1": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "Count in 5s. Each number is 5 more.",
+   "15 + 5 = 20.",
+   "So 20 + 5 = 25. Write 20 and 25."
+  ],
+  "why": "When we count in 5s, each number is 5 more.",
+  "say": [
+   "5, 10, 15.",
+   "Then 20, 25."
+  ],
+  "answer": "20, 25.",
+  "pic": {
+   "fp": "1dbtw7d",
+   "see": [
+    ["Read the numbers. Point to each box.", {"k": "own"}],
+    ["Jump from 5 to 10. How many more?", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["t", 62.0, -38, "?", "r", 22]], "crop": [-2, -58, 302, 122]}],
+    ["It is 5 more. Each jump is +5.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["t", 62.0, -38, "+5", "r", 22], ["t", 120.0, -38, "+5", "r", 22]], "crop": [-2, -58, 302, 122]}],
+    ["Now jump 5 more from 15.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["path", "M149 2Q178.0 -42 207 2", "r"], ["t", 62.0, -38, "+5", "r", 22], ["t", 120.0, -38, "+5", "r", 22], ["t", 178.0, -38, "+5", "r", 22], ["t", 207, 32, "?", "r", 30]], "crop": [-2, -58, 302, 122]}],
+    ["So write the missing numbers.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["path", "M149 2Q178.0 -42 207 2", "r"], ["path", "M207 2Q236.0 -42 265 2", "r"], ["t", 62.0, -38, "+5", "r", 22], ["t", 120.0, -38, "+5", "r", 22], ["t", 178.0, -38, "+5", "r", 22], ["t", 236.0, -38, "+5", "r", 22], ["t", 207, 32, "?", "r", 30], ["t", 265, 32, "?", "r", 30]], "crop": [-2, -58, 302, 122]}]
+   ]
+  },
+  "fill": ["20", "25"]
+ },
+ "pre-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "The first plate has 3.",
+   "The next plate has 2.",
+   "The last plate has 3.",
+   "So the numbers are not the same. The groups are not equal. Circle no."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "3, 2 and 3.",
+   "Not the same.",
+   "The groups are not equal."
+  ],
+  "answer": "No. One plate has 2. The groups are not equal.",
+  "pic": {
+   "fp": "1frajds",
+   "see": [
+    ["Look at the 3 plates. Each plate is a group.", {"k": "own"}],
+    ["Count the counters on the first plate. How many?", {"k": "own", "marks": [["t", 52, 120, "?", "r", 26]], "crop": [0, 0, 324, 138]}],
+    ["The first plate has 3. Now count the next 2 plates.", {"k": "own", "marks": [["t", 52, 120, "3", "b", 26], ["t", 162, 120, "?", "r", 26], ["t", 272, 120, "?", "r", 26]], "crop": [0, 0, 324, 138]}],
+    ["The next plates have 2 and 3.", {"k": "own", "marks": [["t", 52, 120, "3", "b", 26], ["t", 162, 120, "2", "b", 26], ["t", 272, 120, "3", "b", 26]], "crop": [0, 0, 324, 138]}],
+    ["So are all the numbers the same? Circle yes or no.", [{"k": "own", "marks": [["t", 52, 120, "3", "b", 26], ["t", 162, 120, "2", "b", 26], ["t", 272, 120, "3", "b", 26]], "crop": [0, 0, 324, 138]}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "Count in 2s: 2, 4, 6.",
+   "Each number is 2 more.",
+   "So 6 + 2 = 8. Write 8."
+  ],
+  "why": "When we count in 2s, each number is 2 more.",
+  "say": [
+   "2, 4, 6.",
+   "2 more is 8."
+  ],
+  "answer": "8.",
+  "pic": {
+   "fp": "1dzy5n8",
+   "see": [
+    ["Read the numbers. Point to each box.", {"k": "own"}],
+    ["Jump from 2 to 4. How many more?", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["t", 62.0, -38, "?", "r", 22]], "crop": [-2, -58, 244, 122]}],
+    ["It is 2 more. Each jump is +2.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["t", 62.0, -38, "+2", "r", 22], ["t", 120.0, -38, "+2", "r", 22]], "crop": [-2, -58, 244, 122]}],
+    ["So jump 2 more from 6. Write the next number.", {"k": "own", "marks": [["path", "M33 2Q62.0 -42 91 2", "r"], ["path", "M91 2Q120.0 -42 149 2", "r"], ["path", "M149 2Q178.0 -42 207 2", "r"], ["t", 62.0, -38, "+2", "r", 22], ["t", 120.0, -38, "+2", "r", 22], ["t", 178.0, -38, "+2", "r", 22], ["t", 207, 32, "?", "r", 30]], "crop": [-2, -58, 244, 122]}]
+   ]
+  },
+  "fill": ["8"]
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 2.",
+  "steps": [
+   "Each ring has 2 counters.",
+   "Touch each ring and count: 1, 2 ...",
+   "So there are 3 rings. There are 3 groups of 2."
+  ],
+  "why": "1 ring is 1 group, so we count the rings.",
+  "say": [
+   "2 in each ring.",
+   "Count the rings.",
+   "3 groups of 2."
+  ],
+  "answer": "3 groups of 2.",
+  "pic": {
+   "fp": "1fta5h5",
+   "see": [
+    ["Look at the counters. Each ring is a group.", {"k": "own"}],
+    ["Look at the first ring. How many counters?", {"k": "own", "marks": [["arrow", 46, -28, 46, -2, "r"], ["t", 46, 72, "?", "r", 22]], "crop": [0, -34, 292, 122]}],
+    ["There are 2 counters. This is 1 group of 2.", {"k": "own", "marks": [["arrow", 46, -28, 46, -2, "r"], ["t", 46, 72, "1 group of 2", "b", 22]], "crop": [0, -34, 292, 122]}],
+    ["So touch each ring and count. Write how many groups of 2.", {"k": "own", "marks": [["t", 46, 72, "1 group", "b", 20], ["t", 196, 72, "? groups", "r", 20]], "crop": [0, -34, 292, 122]}]
+   ]
+  },
+  "fill": ["3"]
+ }
+}

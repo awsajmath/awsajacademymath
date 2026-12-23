@@ -38,11 +38,13 @@ def _plate(cx, cy, n, R=62, name=None):
     return b
 
 
-def plates(a, b_, names=None, R=62, gap=50, write=False):
-    """2 plates side by side with a and b_ dates."""
+def plates(a, b_, names=None, R=62, gap=50, write=False, fruit="date"):
+    """2 plates side by side with a and b_ dates (or fruit="grape")."""
     W = 4 * R + gap + 16
     Hh = 2 * R + 16 + (40 if names else 0)
     body = _plate(8 + R, 8 + R, a, R, names and names[0]) + _plate(8 + 3 * R + gap, 8 + R, b_, R, names and names[1])
+    if fruit == "grape":                          # round and purple, so they are not dates
+        body = body.replace('rx="10" ry="15" fill="#7b3f12"', 'rx="12" ry="12" fill="#7d4bb0"')
     s = svg._svg(W, Hh, body)
     return s.replace('<svg ', '<svg data-write="1" ', 1) if write else s
 
@@ -134,7 +136,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Sara and Omar share 8 dates. Are the groups equal?", svg=msw(5, 3), work=EQ, a="5 and 3. not equal."),
         dict(prompt="Circle the shape with equal parts.", svg=row([dict(shape="rect", cut=(V, 0), fill="#fff0a8"), dict(shape="rect", cut=(V, 0.9), fill="#fff0a8")], size=150), a="A"),
-        dict(prompt="Ali and Noor share 6 grapes. Are the groups equal?", svg=plates(3, 3, names=("Ali", "Noor")), work=EQ, a="equal. 3 and 3 are the same number."),
+        dict(prompt="Ali and Noor share 6 grapes. Are the groups equal?", svg=plates(3, 3, names=("Ali", "Noor"), fruit="grape"), work=EQ, a="equal. 3 and 3 are the same number."),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the shape with equal parts.", svg=row([dict(shape="circle", cut=(V, 0.5), fill="#cdeac0"), dict(shape="circle", cut=(V, 0), fill="#cdeac0")], size=150), a="B"),
@@ -177,7 +179,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Real paper shapes to fold and cut; real counters on 2 paper plates.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Paper shapes, counters and 2 plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: one shape and one pair of plates. Drawing the line and sharing 10 (★★★) are the Harder level.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The second square has equal parts. Shows: same size.</li><li>4 and 4: yes, equal. Shows: same number.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The second square has equal parts. Shows: same size.</li></ul>
 <h4>Show call</h4><p>Cut a paper strip off the middle: “2 parts. Equal?” (No: one is bigger.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The parts are equal. They are the same size.” “The groups are not equal. 4 and 2.”</p><h4>Support</h4><p>Paper shapes and scissors, counters, 2 paper plates per pair.</p>""",

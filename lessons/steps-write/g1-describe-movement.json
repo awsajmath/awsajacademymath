@@ -1,0 +1,418 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 4 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 3 ones from 40.",
+   "So 4 tens is 40. 3 more ones: 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "4 tens and 3 ones is 43."
+ },
+ "warm-1": {
+  "goal": "We decide: which shape has 2 equal parts?",
+  "steps": [
+   "Number the parts of each shape.",
+   "A: the parts are not the same size.",
+   "B: the 2 parts are the same size.",
+   "So B has 2 equal parts. Circle B."
+  ],
+  "why": "Equal parts are the same size, and only the parts of B are the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "B has 2 equal parts."
+  ],
+  "answer": "B has 2 equal parts."
+ },
+ "warm-3": {
+  "goal": "We decide: which shape has 3 of 4 equal parts shaded?",
+  "steps": [
+   "Each shape has 4 equal parts.",
+   "Count the shaded parts of A. It is not 3.",
+   "Count the shaded parts of B: 1, 2, 3.",
+   "So B has 3 of 4 equal parts shaded. Circle B."
+  ],
+  "why": "B has 4 equal parts and 3 are shaded. That is 3 fourths.",
+  "say": [
+   "4 equal parts are fourths.",
+   "3 shaded parts are 3 fourths.",
+   "B shows 3 fourths."
+  ],
+  "answer": "B has 3 of 4 equal parts shaded (3 fourths)."
+ },
+ "exit-0": {
+  "goal": "We find: where the counter stops after 2 moves.",
+  "steps": [
+   "Put your finger on the counter.",
+   "Move 2 squares left: 1, 2.",
+   "Then move 1 square up: 1.",
+   "So draw a dot 2 squares left and 1 square up."
+  ],
+  "why": "We do 1 move at a time and count only the squares we move into.",
+  "say": [
+   "I do 1 move at a time.",
+   "Left: 1, 2. Up: 1.",
+   "The dot is 2 left, 1 up."
+  ],
+  "answer": "A dot 2 squares to the left and 1 square up from the counter.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["grid", 6, 4, {"d": [[3.5, 2.5, "r"]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[3.5, 2.5, "r"]], "a": [[3.5, 2.5, 2.5, 2.5], [2.5, 2.5, 1.5, 2.5]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[3.5, 2.5, "r"]], "a": [[3.5, 2.5, 2.5, 2.5], [2.5, 2.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[3.5, 2.5, "r"], [1.5, 1.5, "b"]], "a": [[3.5, 2.5, 2.5, 2.5], [2.5, 2.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5]]}]]}]
+ },
+ "ido-0": {
+  "goal": "We find: how many squares, and which direction.",
+  "steps": [
+   "Put your finger on the counter. Find the star.",
+   "The star is to the right of the counter.",
+   "Move right to the star: 1, 2, 3.",
+   "So write 3 and circle right: 3 squares right."
+  ],
+  "why": "We count the squares the counter moves into, not the start square.",
+  "say": [
+   "I count the squares it moves into.",
+   "3 squares to the right."
+  ],
+  "answer": "3 squares right.",
+  "keep": [{"k": "own", "marks": [["ring", 6, 70, 60, 60], ["ring", 198, 70, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["ring", 6, 70, 60, 60], ["ring", 198, 70, 60, 60], ["arrow", 70, 100, 194, 100], ["t", 132.0, 76.0, "right", "b", 28]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,78.0 Q68.0,34.0 96.0,78.0 M95.8,69.0 L96.0,78.0 L87.9,74.1", "o"], ["t", 79.0, 45.0, "1", "k", 24], ["path", "M104.0,78.0 Q132.0,34.0 160.0,78.0 M159.8,69.0 L160.0,78.0 L151.9,74.1", "o"], ["t", 143.0, 45.0, "2", "k", 24], ["path", "M168.0,78.0 Q196.0,34.0 224.0,78.0 M223.8,69.0 L224.0,78.0 L215.9,74.1", "o"], ["t", 207.0, 45.0, "3", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,78.0 Q68.0,34.0 96.0,78.0 M95.8,69.0 L96.0,78.0 L87.9,74.1", "o"], ["t", 79.0, 45.0, "1", "k", 24], ["path", "M104.0,78.0 Q132.0,34.0 160.0,78.0 M159.8,69.0 L160.0,78.0 L151.9,74.1", "o"], ["t", 143.0, 45.0, "2", "k", 24], ["path", "M168.0,78.0 Q196.0,34.0 224.0,78.0 M223.8,69.0 L224.0,78.0 L215.9,74.1", "o"], ["t", 207.0, 45.0, "3", "k", 24], ["t", 196.0, 280.7, "3 squares right", "b", 30]], "crop": [0, 0, 392, 297.3]}],
+  "seePics": [{"k": "own", "marks": [["ring", 6, 70, 60, 60], ["ring", 198, 70, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["ring", 6, 70, 60, 60], ["ring", 198, 70, 60, 60], ["arrow", 70, 100, 194, 100], ["t", 132.0, 76.0, "?", "r", 32]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,78.0 Q68.0,34.0 96.0,78.0 M95.8,69.0 L96.0,78.0 L87.9,74.1", "o"], ["t", 79.0, 45.0, "1", "k", 24], ["path", "M104.0,78.0 Q132.0,34.0 160.0,78.0 M159.8,69.0 L160.0,78.0 L151.9,74.1", "o"], ["t", 143.0, 45.0, "2", "k", 24], ["path", "M168.0,78.0 Q196.0,34.0 224.0,78.0 M223.8,69.0 L224.0,78.0 L215.9,74.1", "o"], ["t", 207.0, 45.0, "?", "r", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,78.0 Q68.0,34.0 96.0,78.0 M95.8,69.0 L96.0,78.0 L87.9,74.1", "o"], ["t", 79.0, 45.0, "1", "k", 24], ["path", "M104.0,78.0 Q132.0,34.0 160.0,78.0 M159.8,69.0 L160.0,78.0 L151.9,74.1", "o"], ["t", 143.0, 45.0, "2", "k", 24], ["path", "M168.0,78.0 Q196.0,34.0 224.0,78.0 M223.8,69.0 L224.0,78.0 L215.9,74.1", "o"], ["t", 207.0, 45.0, "?", "r", 24], ["t", 196.0, 280.7, "? squares, which way?", "r", 30]], "crop": [0, 0, 392, 297.3]}],
+  "makePics": [{"k": "own", "marks": [], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,78.0 Q68.0,34.0 96.0,78.0 M95.8,69.0 L96.0,78.0 L87.9,74.1", "o"], ["t", 79.0, 45.0, "1", "k", 24], ["path", "M104.0,78.0 Q132.0,34.0 160.0,78.0 M159.8,69.0 L160.0,78.0 L151.9,74.1", "o"], ["t", 143.0, 45.0, "2", "k", 24], ["path", "M168.0,78.0 Q196.0,34.0 224.0,78.0 M223.8,69.0 L224.0,78.0 L215.9,74.1", "o"], ["t", 207.0, 45.0, "?", "r", 24]], "crop": [0, 0, 392, 264]}]
+ },
+ "ido-1": {
+  "goal": "We find: where the counter stops after 2 squares forward.",
+  "steps": [
+   "The counter faces up. Forward is the way it faces: up.",
+   "Put your finger on the counter.",
+   "Move 2 squares up: 1, 2.",
+   "So draw a dot 2 squares above the counter."
+  ],
+  "why": "Forward is the way the counter faces, so forward is up.",
+  "say": [
+   "Forward is the way it faces.",
+   "It faces up.",
+   "2 squares forward is 2 up."
+  ],
+  "answer": "A dot 2 squares above the counter.",
+  "keep": [{"k": "own", "marks": [["arrow", 164, 194, 164, 140], ["t", 226, 166, "forward", "b", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["ring", 134, 198, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M186.0,224.0 Q230.0,196.0 186.0,168.0 M189.9,176.1 L186.0,168.0 L195.0,168.2", "o"], ["t", 225.0, 183.0, "1", "k", 24], ["path", "M186.0,160.0 Q230.0,132.0 186.0,104.0 M189.9,112.1 L186.0,104.0 L195.0,104.2", "o"], ["t", 225.0, 119.0, "2", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M186.0,224.0 Q230.0,196.0 186.0,168.0 M189.9,176.1 L186.0,168.0 L195.0,168.2", "o"], ["t", 225.0, 183.0, "1", "k", 24], ["path", "M186.0,160.0 Q230.0,132.0 186.0,104.0 M189.9,112.1 L186.0,104.0 L195.0,104.2", "o"], ["t", 225.0, 119.0, "2", "k", 24], ["dot", 164, 100, "b"]], "crop": [0, 0, 392, 264]}]
+ },
+ "pre-0": {
+  "goal": "We decide: is the circle to the left or right of the square.",
+  "steps": [
+   "Find the square. Then look at the circle.",
+   "Left is the side of your left hand.",
+   "The circle is on the left side of the square.",
+   "So the circle is to the left of the square."
+  ],
+  "why": "The circle is on the same side as our left hand.",
+  "say": [
+   "Left is my left hand side.",
+   "The circle is on the left."
+  ],
+  "answer": "Left."
+ },
+ "pre-2": {
+  "goal": "We decide: does the arrow point up or down.",
+  "steps": [
+   "Look at the tip of the arrow.",
+   "Up is to the top of the page. Down is to the bottom.",
+   "The tip is at the bottom.",
+   "So the arrow points down."
+  ],
+  "why": "The tip of an arrow shows the way it points.",
+  "say": [
+   "The tip shows the way.",
+   "It points down."
+  ],
+  "answer": "Down."
+ },
+ "wedo-0": {
+  "goal": "We find: how many squares, and which direction.",
+  "steps": [
+   "Put your finger on the counter. Find the star.",
+   "The star is up from the counter.",
+   "Move up to the star: 1, 2, 3.",
+   "So write 3 and circle up: 3 squares up."
+  ],
+  "why": "We count the squares the counter moves into, not the start square.",
+  "say": [
+   "I count the squares it moves into.",
+   "3 squares up."
+  ],
+  "answer": "3 squares up.",
+  "keep": [{"k": "own", "marks": [["ring", 198, 198, 60, 60], ["ring", 198, 6, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["ring", 198, 198, 60, 60], ["ring", 198, 6, 60, 60], ["arrow", 228, 194, 228, 70], ["t", 272.0, 132.0, "up", "b", 28]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "2", "k", 24], ["path", "M250.0,96.0 Q294.0,68.0 250.0,40.0 M253.9,48.1 L250.0,40.0 L259.0,40.2", "o"], ["t", 289.0, 55.0, "3", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "2", "k", 24], ["path", "M250.0,96.0 Q294.0,68.0 250.0,40.0 M253.9,48.1 L250.0,40.0 L259.0,40.2", "o"], ["t", 289.0, 55.0, "3", "k", 24], ["t", 196.0, 280.7, "3 squares up", "b", 30]], "crop": [0, 0, 392, 297.3]}],
+  "seePics": [{"k": "own", "marks": [["ring", 198, 198, 60, 60], ["ring", 198, 6, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["ring", 198, 198, 60, 60], ["ring", 198, 6, 60, 60], ["arrow", 228, 194, 228, 70], ["t", 272.0, 132.0, "?", "r", 32]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "2", "k", 24], ["path", "M250.0,96.0 Q294.0,68.0 250.0,40.0 M253.9,48.1 L250.0,40.0 L259.0,40.2", "o"], ["t", 289.0, 55.0, "?", "r", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "2", "k", 24], ["path", "M250.0,96.0 Q294.0,68.0 250.0,40.0 M253.9,48.1 L250.0,40.0 L259.0,40.2", "o"], ["t", 289.0, 55.0, "?", "r", 24], ["t", 196.0, 280.7, "? squares, which way?", "r", 30]], "crop": [0, 0, 392, 297.3]}],
+  "makePics": [{"k": "own", "marks": [], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "2", "k", 24], ["path", "M250.0,96.0 Q294.0,68.0 250.0,40.0 M253.9,48.1 L250.0,40.0 L259.0,40.2", "o"], ["t", 289.0, 55.0, "?", "r", 24]], "crop": [0, 0, 392, 264]}]
+ },
+ "wedo-1": {
+  "goal": "We find: where the counter stops after 3 squares forward.",
+  "steps": [
+   "The counter faces left. Forward is the way it faces: left.",
+   "Put your finger on the counter.",
+   "Move 3 squares left: 1, 2, 3.",
+   "So draw a dot 3 squares to the left of the counter."
+  ],
+  "why": "Forward is the way the counter faces, so forward is left.",
+  "say": [
+   "Forward is the way it faces.",
+   "It faces left.",
+   "3 squares forward is 3 left."
+  ],
+  "answer": "A dot 3 squares to the left of the counter.",
+  "keep": [{"k": "own", "marks": [["arrow", 258, 100, 204, 100], ["t", 226, 76, "forward", "b", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["ring", 262, 70, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M288.0,78.0 Q260.0,34.0 232.0,78.0 M240.1,74.1 L232.0,78.0 L232.2,69.0", "o"], ["t", 271.0, 45.0, "1", "k", 24], ["path", "M224.0,78.0 Q196.0,34.0 168.0,78.0 M176.1,74.1 L168.0,78.0 L168.2,69.0", "o"], ["t", 207.0, 45.0, "2", "k", 24], ["path", "M160.0,78.0 Q132.0,34.0 104.0,78.0 M112.1,74.1 L104.0,78.0 L104.2,69.0", "o"], ["t", 143.0, 45.0, "3", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M288.0,78.0 Q260.0,34.0 232.0,78.0 M240.1,74.1 L232.0,78.0 L232.2,69.0", "o"], ["t", 271.0, 45.0, "1", "k", 24], ["path", "M224.0,78.0 Q196.0,34.0 168.0,78.0 M176.1,74.1 L168.0,78.0 L168.2,69.0", "o"], ["t", 207.0, 45.0, "2", "k", 24], ["path", "M160.0,78.0 Q132.0,34.0 104.0,78.0 M112.1,74.1 L104.0,78.0 L104.2,69.0", "o"], ["t", 143.0, 45.0, "3", "k", 24], ["dot", 100, 100, "b"]], "crop": [0, 0, 392, 264]}]
+ },
+ "wedo-3": {
+  "goal": "We find: the 2 moves from the counter to the star.",
+  "steps": [
+   "Put your finger on the counter. Find the star.",
+   "Move right first: 1, 2, 3.",
+   "Then move up: 1, 2.",
+   "So write 3 squares right, then 2 squares up."
+  ],
+  "why": "A route can have 2 moves. We count the squares in each move.",
+  "say": [
+   "A route can have 2 moves.",
+   "3 squares right,",
+   "then 2 squares up."
+  ],
+  "answer": "3 squares right; 2 squares up.",
+  "keep": [{"k": "own", "marks": [["ring", 6, 198, 60, 60], ["ring", 198, 70, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,206.0 Q68.0,162.0 96.0,206.0 M95.8,197.0 L96.0,206.0 L87.9,202.1", "o"], ["t", 79.0, 173.0, "1", "k", 24], ["path", "M104.0,206.0 Q132.0,162.0 160.0,206.0 M159.8,197.0 L160.0,206.0 L151.9,202.1", "o"], ["t", 143.0, 173.0, "2", "k", 24], ["path", "M168.0,206.0 Q196.0,162.0 224.0,206.0 M223.8,197.0 L224.0,206.0 L215.9,202.1", "o"], ["t", 207.0, 173.0, "3", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,206.0 Q68.0,162.0 96.0,206.0 M95.8,197.0 L96.0,206.0 L87.9,202.1", "o"], ["t", 79.0, 173.0, "1", "k", 24], ["path", "M104.0,206.0 Q132.0,162.0 160.0,206.0 M159.8,197.0 L160.0,206.0 L151.9,202.1", "o"], ["t", 143.0, 173.0, "2", "k", 24], ["path", "M168.0,206.0 Q196.0,162.0 224.0,206.0 M223.8,197.0 L224.0,206.0 L215.9,202.1", "o"], ["t", 207.0, 173.0, "3", "k", 24], ["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "2", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,206.0 Q68.0,162.0 96.0,206.0 M95.8,197.0 L96.0,206.0 L87.9,202.1", "o"], ["t", 79.0, 173.0, "1", "k", 24], ["path", "M104.0,206.0 Q132.0,162.0 160.0,206.0 M159.8,197.0 L160.0,206.0 L151.9,202.1", "o"], ["t", 143.0, 173.0, "2", "k", 24], ["path", "M168.0,206.0 Q196.0,162.0 224.0,206.0 M223.8,197.0 L224.0,206.0 L215.9,202.1", "o"], ["t", 207.0, 173.0, "3", "k", 24], ["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "2", "k", 24], ["t", 196.0, 280.7, "3 squares right, 2 squares up", "b", 30]], "crop": [-8.0, 0, 408.0, 297.3]}],
+  "seePics": [{"k": "own", "marks": [["ring", 6, 198, 60, 60], ["ring", 198, 70, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,206.0 Q68.0,162.0 96.0,206.0 M95.8,197.0 L96.0,206.0 L87.9,202.1", "o"], ["t", 79.0, 173.0, "1", "k", 24], ["path", "M104.0,206.0 Q132.0,162.0 160.0,206.0 M159.8,197.0 L160.0,206.0 L151.9,202.1", "o"], ["t", 143.0, 173.0, "2", "k", 24], ["path", "M168.0,206.0 Q196.0,162.0 224.0,206.0 M223.8,197.0 L224.0,206.0 L215.9,202.1", "o"], ["t", 207.0, 173.0, "?", "r", 24], ["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "?", "r", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M40.0,206.0 Q68.0,162.0 96.0,206.0 M95.8,197.0 L96.0,206.0 L87.9,202.1", "o"], ["t", 79.0, 173.0, "1", "k", 24], ["path", "M104.0,206.0 Q132.0,162.0 160.0,206.0 M159.8,197.0 L160.0,206.0 L151.9,202.1", "o"], ["t", 143.0, 173.0, "2", "k", 24], ["path", "M168.0,206.0 Q196.0,162.0 224.0,206.0 M223.8,197.0 L224.0,206.0 L215.9,202.1", "o"], ["t", 207.0, 173.0, "?", "r", 24], ["path", "M250.0,224.0 Q294.0,196.0 250.0,168.0 M253.9,176.1 L250.0,168.0 L259.0,168.2", "o"], ["t", 289.0, 183.0, "1", "k", 24], ["path", "M250.0,160.0 Q294.0,132.0 250.0,104.0 M253.9,112.1 L250.0,104.0 L259.0,104.2", "o"], ["t", 289.0, 119.0, "?", "r", 24], ["t", 196.0, 280.7, "? squares right, ? squares up", "r", 30]], "crop": [-8.0, 0, 408.0, 297.3]}]
+ },
+ "youdo-0": {
+  "goal": "We find: which direction the counter moves to the star.",
+  "steps": [
+   "Put your finger on the counter. Find the star.",
+   "Is the star left, right, up or down from the counter?",
+   "The star is on the right side of the counter.",
+   "So circle right."
+  ],
+  "why": "The counter moves the way the star is: to the right.",
+  "say": [
+   "I look at the way it goes.",
+   "It moves to the right."
+  ],
+  "answer": "Right.",
+  "keep": [0, {"k": "grid", "x": [0, 5], "y": [0, 3], "noax": true, "polys": [{"p": [[3.5, 1.86], [3.589, 1.622], [3.842, 1.611], [3.644, 1.453], [3.712, 1.209], [3.5, 1.349], [3.288, 1.209], [3.356, 1.453], [3.158, 1.611], [3.411, 1.622]], "c": "y"}, {"p": [[0.8, 1.5], [0.79, 1.578], [0.76, 1.65], [0.712, 1.712], [0.65, 1.76], [0.578, 1.79], [0.5, 1.8], [0.422, 1.79], [0.35, 1.76], [0.288, 1.712], [0.24, 1.65], [0.21, 1.578], [0.2, 1.5], [0.21, 1.422], [0.24, 1.35], [0.288, 1.288], [0.35, 1.24], [0.422, 1.21], [0.5, 1.2], [0.578, 1.21], [0.65, 1.24], [0.712, 1.288], [0.76, 1.35], [0.79, 1.422]], "c": "r"}], "arrows": [[0.85, 1.5, 3.05, 1.5, "?"]]}, {"k": "grid", "x": [0, 5], "y": [0, 3], "noax": true, "polys": [{"p": [[3.5, 1.86], [3.589, 1.622], [3.842, 1.611], [3.644, 1.453], [3.712, 1.209], [3.5, 1.349], [3.288, 1.209], [3.356, 1.453], [3.158, 1.611], [3.411, 1.622]], "c": "y"}, {"p": [[0.8, 1.5], [0.79, 1.578], [0.76, 1.65], [0.712, 1.712], [0.65, 1.76], [0.578, 1.79], [0.5, 1.8], [0.422, 1.79], [0.35, 1.76], [0.288, 1.712], [0.24, 1.65], [0.21, 1.578], [0.2, 1.5], [0.21, 1.422], [0.24, 1.35], [0.288, 1.288], [0.35, 1.24], [0.422, 1.21], [0.5, 1.2], [0.578, 1.21], [0.65, 1.24], [0.712, 1.288], [0.76, 1.35], [0.79, 1.422]], "c": "r"}], "arrows": [[0.85, 1.5, 3.05, 1.5, "right"]]}, [{"k": "grid", "x": [0, 5], "y": [0, 3], "noax": true, "polys": [{"p": [[3.5, 1.86], [3.589, 1.622], [3.842, 1.611], [3.644, 1.453], [3.712, 1.209], [3.5, 1.349], [3.288, 1.209], [3.356, 1.453], [3.158, 1.611], [3.411, 1.622]], "c": "y"}, {"p": [[0.8, 1.5], [0.79, 1.578], [0.76, 1.65], [0.712, 1.712], [0.65, 1.76], [0.578, 1.79], [0.5, 1.8], [0.422, 1.79], [0.35, 1.76], [0.288, 1.712], [0.24, 1.65], [0.21, 1.578], [0.2, 1.5], [0.21, 1.422], [0.24, 1.35], [0.288, 1.288], [0.35, 1.24], [0.422, 1.21], [0.5, 1.2], [0.578, 1.21], [0.65, 1.24], [0.712, 1.288], [0.76, 1.35], [0.79, 1.422]], "c": "r"}], "arrows": [[0.85, 1.5, 3.05, 1.5, "right"]]}, {"k": "gk", "p": [["opt", ["left", ["right", "now"]], {"per": 2}]]}]],
+  "seePics": [-1, {"k": "grid", "x": [0, 5], "y": [0, 3], "noax": true, "polys": [{"p": [[3.5, 1.86], [3.589, 1.622], [3.842, 1.611], [3.644, 1.453], [3.712, 1.209], [3.5, 1.349], [3.288, 1.209], [3.356, 1.453], [3.158, 1.611], [3.411, 1.622]], "c": "y"}, {"p": [[0.8, 1.5], [0.79, 1.578], [0.76, 1.65], [0.712, 1.712], [0.65, 1.76], [0.578, 1.79], [0.5, 1.8], [0.422, 1.79], [0.35, 1.76], [0.288, 1.712], [0.24, 1.65], [0.21, 1.578], [0.2, 1.5], [0.21, 1.422], [0.24, 1.35], [0.288, 1.288], [0.35, 1.24], [0.422, 1.21], [0.5, 1.2], [0.578, 1.21], [0.65, 1.24], [0.712, 1.288], [0.76, 1.35], [0.79, 1.422]], "c": "r"}], "arrows": [[0.85, 1.5, 3.05, 1.5, "?"]]}, [{"k": "grid", "x": [0, 5], "y": [0, 3], "noax": true, "polys": [{"p": [[3.5, 1.86], [3.589, 1.622], [3.842, 1.611], [3.644, 1.453], [3.712, 1.209], [3.5, 1.349], [3.288, 1.209], [3.356, 1.453], [3.158, 1.611], [3.411, 1.622]], "c": "y"}, {"p": [[0.8, 1.5], [0.79, 1.578], [0.76, 1.65], [0.712, 1.712], [0.65, 1.76], [0.578, 1.79], [0.5, 1.8], [0.422, 1.79], [0.35, 1.76], [0.288, 1.712], [0.24, 1.65], [0.21, 1.578], [0.2, 1.5], [0.21, 1.422], [0.24, 1.35], [0.288, 1.288], [0.35, 1.24], [0.422, 1.21], [0.5, 1.2], [0.578, 1.21], [0.65, 1.24], [0.712, 1.288], [0.76, 1.35], [0.79, 1.422]], "c": "r"}], "arrows": [[0.85, 1.5, 3.05, 1.5, "?"]]}, {"k": "gk", "p": [["opt", ["left", "right"], {"per": 2}]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: how many squares down to the star.",
+  "steps": [
+   "Put your finger on the counter. Find the star.",
+   "Move down to the star: 1, 2, 3.",
+   "Do not count the square you start on.",
+   "So the counter moves 3 squares down."
+  ],
+  "why": "We count the squares the counter moves into, not the start square.",
+  "say": [
+   "I count the squares it moves into.",
+   "3 squares down."
+  ],
+  "answer": "3 squares down."
+ },
+ "youdo-2": {
+  "goal": "We find: where the counter stops after 2 squares left.",
+  "steps": [
+   "Put your finger on the counter.",
+   "Move 2 squares left: 1, 2.",
+   "Do not count the square you start on.",
+   "So draw a dot 2 squares to the left of the counter."
+  ],
+  "why": "We count the squares the counter moves into, not the start square.",
+  "say": [
+   "I count the squares it moves into.",
+   "Left: 1, 2.",
+   "The dot is 2 squares left."
+  ],
+  "answer": "A dot 2 squares to the left of the counter."
+ },
+ "youdo-3": {
+  "goal": "We find: where the counter stops after 3 squares forward.",
+  "steps": [
+   "The counter faces right. Forward is the way it faces: right.",
+   "Put your finger on the counter.",
+   "Move 3 squares right: 1, 2, 3.",
+   "So draw a dot 3 squares to the right of the counter."
+  ],
+  "why": "Forward is the way the counter faces, so forward is right.",
+  "say": [
+   "Forward is the way it faces.",
+   "It faces right.",
+   "The dot is 3 squares right."
+  ],
+  "answer": "A dot 3 squares to the right of the counter."
+ },
+ "youdo-4": {
+  "goal": "We find: where the counter stops after 2 squares backward.",
+  "steps": [
+   "The counter faces left. Backward is the other way: right.",
+   "Put your finger on the counter.",
+   "Move 2 squares right: 1, 2.",
+   "So draw a dot 2 squares to the right of the counter."
+  ],
+  "why": "Backward is the other way from where the counter faces, so it is right.",
+  "say": [
+   "Backward is the other way.",
+   "It faces left.",
+   "2 squares backward is 2 right."
+  ],
+  "answer": "A dot 2 squares to the right of the counter (backward is right).",
+  "keep": [{"k": "own", "marks": [["arrow", 194, 164, 140, 164, "k"], ["t", 162, 140, "forward", "k", 24], ["arrow", 262, 164, 316, 164], ["t", 294, 140, "backward", "b", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["ring", 198, 134, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M232.0,142.0 Q260.0,98.0 288.0,142.0 M287.8,133.0 L288.0,142.0 L279.9,138.1", "o"], ["t", 271.0, 109.0, "1", "k", 24], ["path", "M296.0,142.0 Q324.0,98.0 352.0,142.0 M351.8,133.0 L352.0,142.0 L343.9,138.1", "o"], ["t", 335.0, 109.0, "2", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M232.0,142.0 Q260.0,98.0 288.0,142.0 M287.8,133.0 L288.0,142.0 L279.9,138.1", "o"], ["t", 271.0, 109.0, "1", "k", 24], ["path", "M296.0,142.0 Q324.0,98.0 352.0,142.0 M351.8,133.0 L352.0,142.0 L343.9,138.1", "o"], ["t", 335.0, 109.0, "2", "k", 24], ["dot", 356, 164, "b"]], "crop": [0, 0, 392, 264]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the 2 moves from the counter to the star.",
+  "steps": [
+   "Put your finger on the counter. Find the star.",
+   "Move up first: 1, 2, 3.",
+   "Then move right: 1, 2.",
+   "So write 3 squares up, then 2 squares right."
+  ],
+  "why": "A route can have 2 moves. We count the squares in each move.",
+  "say": [
+   "A route can have 2 moves.",
+   "3 squares up,",
+   "then 2 squares right."
+  ],
+  "answer": "3 squares up; 2 squares right.",
+  "keep": [{"k": "own", "marks": [["ring", 6, 198, 60, 60], ["ring", 134, 6, 60, 60]], "crop": [0, -34, 392, 298]}, {"k": "own", "marks": [["path", "M58.0,224.0 Q102.0,196.0 58.0,168.0 M61.9,176.1 L58.0,168.0 L67.0,168.2", "o"], ["t", 97.0, 183.0, "1", "k", 24], ["path", "M58.0,160.0 Q102.0,132.0 58.0,104.0 M61.9,112.1 L58.0,104.0 L67.0,104.2", "o"], ["t", 97.0, 119.0, "2", "k", 24], ["path", "M58.0,96.0 Q102.0,68.0 58.0,40.0 M61.9,48.1 L58.0,40.0 L67.0,40.2", "o"], ["t", 97.0, 55.0, "3", "k", 24]], "crop": [0, -34, 392, 298]}, {"k": "own", "marks": [["path", "M58.0,224.0 Q102.0,196.0 58.0,168.0 M61.9,176.1 L58.0,168.0 L67.0,168.2", "o"], ["t", 97.0, 183.0, "1", "k", 24], ["path", "M58.0,160.0 Q102.0,132.0 58.0,104.0 M61.9,112.1 L58.0,104.0 L67.0,104.2", "o"], ["t", 97.0, 119.0, "2", "k", 24], ["path", "M58.0,96.0 Q102.0,68.0 58.0,40.0 M61.9,48.1 L58.0,40.0 L67.0,40.2", "o"], ["t", 97.0, 55.0, "3", "k", 24], ["path", "M40.0,14.0 Q68.0,-30.0 96.0,14.0 M95.8,5.0 L96.0,14.0 L87.9,10.1", "o"], ["t", 79.0, -19.0, "1", "k", 24], ["path", "M104.0,14.0 Q132.0,-30.0 160.0,14.0 M159.8,5.0 L160.0,14.0 L151.9,10.1", "o"], ["t", 143.0, -19.0, "2", "k", 24]], "crop": [0, -34, 392, 298]}, {"k": "own", "marks": [["path", "M58.0,224.0 Q102.0,196.0 58.0,168.0 M61.9,176.1 L58.0,168.0 L67.0,168.2", "o"], ["t", 97.0, 183.0, "1", "k", 24], ["path", "M58.0,160.0 Q102.0,132.0 58.0,104.0 M61.9,112.1 L58.0,104.0 L67.0,104.2", "o"], ["t", 97.0, 119.0, "2", "k", 24], ["path", "M58.0,96.0 Q102.0,68.0 58.0,40.0 M61.9,48.1 L58.0,40.0 L67.0,40.2", "o"], ["t", 97.0, 55.0, "3", "k", 24], ["path", "M40.0,14.0 Q68.0,-30.0 96.0,14.0 M95.8,5.0 L96.0,14.0 L87.9,10.1", "o"], ["t", 79.0, -19.0, "1", "k", 24], ["path", "M104.0,14.0 Q132.0,-30.0 160.0,14.0 M159.8,5.0 L160.0,14.0 L151.9,10.1", "o"], ["t", 143.0, -19.0, "2", "k", 24], ["t", 196.0, 282.8, "3 squares up, 2 squares right", "b", 30]], "crop": [-34.3, -34, 460.6, 335.6]}],
+  "seePics": [{"k": "own", "marks": [["ring", 6, 198, 60, 60], ["ring", 134, 6, 60, 60]], "crop": [0, -34, 392, 298]}, {"k": "own", "marks": [["path", "M58.0,224.0 Q102.0,196.0 58.0,168.0 M61.9,176.1 L58.0,168.0 L67.0,168.2", "o"], ["t", 97.0, 183.0, "1", "k", 24], ["path", "M58.0,160.0 Q102.0,132.0 58.0,104.0 M61.9,112.1 L58.0,104.0 L67.0,104.2", "o"], ["t", 97.0, 119.0, "2", "k", 24], ["path", "M58.0,96.0 Q102.0,68.0 58.0,40.0 M61.9,48.1 L58.0,40.0 L67.0,40.2", "o"], ["t", 97.0, 55.0, "?", "r", 24], ["path", "M40.0,14.0 Q68.0,-30.0 96.0,14.0 M95.8,5.0 L96.0,14.0 L87.9,10.1", "o"], ["t", 79.0, -19.0, "1", "k", 24], ["path", "M104.0,14.0 Q132.0,-30.0 160.0,14.0 M159.8,5.0 L160.0,14.0 L151.9,10.1", "o"], ["t", 143.0, -19.0, "?", "r", 24]], "crop": [0, -34, 392, 298]}, {"k": "own", "marks": [["path", "M58.0,224.0 Q102.0,196.0 58.0,168.0 M61.9,176.1 L58.0,168.0 L67.0,168.2", "o"], ["t", 97.0, 183.0, "1", "k", 24], ["path", "M58.0,160.0 Q102.0,132.0 58.0,104.0 M61.9,112.1 L58.0,104.0 L67.0,104.2", "o"], ["t", 97.0, 119.0, "2", "k", 24], ["path", "M58.0,96.0 Q102.0,68.0 58.0,40.0 M61.9,48.1 L58.0,40.0 L67.0,40.2", "o"], ["t", 97.0, 55.0, "?", "r", 24], ["path", "M40.0,14.0 Q68.0,-30.0 96.0,14.0 M95.8,5.0 L96.0,14.0 L87.9,10.1", "o"], ["t", 79.0, -19.0, "1", "k", 24], ["path", "M104.0,14.0 Q132.0,-30.0 160.0,14.0 M159.8,5.0 L160.0,14.0 L151.9,10.1", "o"], ["t", 143.0, -19.0, "?", "r", 24], ["t", 196.0, 282.8, "? squares up, ? squares right", "r", 30]], "crop": [-34.3, -34, 460.6, 335.6]}]
+ },
+ "youdo-7": {
+  "goal": "We find: where the counter stops after 2 moves.",
+  "steps": [
+   "Put your finger on the counter.",
+   "Move 1 square up: 1.",
+   "Then move 3 squares right: 1, 2, 3.",
+   "So draw a dot 1 square up and 3 squares right of the start."
+  ],
+  "why": "We do 1 move at a time and count only the squares we move into.",
+  "say": [
+   "I do 1 move at a time.",
+   "Up: 1. Right: 1, 2, 3.",
+   "The dot is 1 up, 3 right."
+  ],
+  "answer": "A dot 1 square up and 3 squares to the right of the start.",
+  "keep": [{"k": "own", "marks": [["ring", 6, 198, 60, 60]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M58.0,224.0 Q102.0,196.0 58.0,168.0 M61.9,176.1 L58.0,168.0 L67.0,168.2", "o"], ["t", 97.0, 183.0, "1", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M58.0,224.0 Q102.0,196.0 58.0,168.0 M61.9,176.1 L58.0,168.0 L67.0,168.2", "o"], ["t", 97.0, 183.0, "1", "k", 24], ["path", "M40.0,142.0 Q68.0,98.0 96.0,142.0 M95.8,133.0 L96.0,142.0 L87.9,138.1", "o"], ["t", 79.0, 109.0, "1", "k", 24], ["path", "M104.0,142.0 Q132.0,98.0 160.0,142.0 M159.8,133.0 L160.0,142.0 L151.9,138.1", "o"], ["t", 143.0, 109.0, "2", "k", 24], ["path", "M168.0,142.0 Q196.0,98.0 224.0,142.0 M223.8,133.0 L224.0,142.0 L215.9,138.1", "o"], ["t", 207.0, 109.0, "3", "k", 24]], "crop": [0, 0, 392, 264]}, {"k": "own", "marks": [["path", "M58.0,224.0 Q102.0,196.0 58.0,168.0 M61.9,176.1 L58.0,168.0 L67.0,168.2", "o"], ["t", 97.0, 183.0, "1", "k", 24], ["path", "M40.0,142.0 Q68.0,98.0 96.0,142.0 M95.8,133.0 L96.0,142.0 L87.9,138.1", "o"], ["t", 79.0, 109.0, "1", "k", 24], ["path", "M104.0,142.0 Q132.0,98.0 160.0,142.0 M159.8,133.0 L160.0,142.0 L151.9,138.1", "o"], ["t", 143.0, 109.0, "2", "k", 24], ["path", "M168.0,142.0 Q196.0,98.0 224.0,142.0 M223.8,133.0 L224.0,142.0 L215.9,138.1", "o"], ["t", 207.0, 109.0, "3", "k", 24], ["dot", 228, 164, "b"]], "crop": [0, 0, 392, 264]}]
+ },
+ "youdo-6": {
+  "goal": "We decide: who is right, Saad or Rashid?",
+  "steps": [
+   "The counter moves 2 squares.",
+   "It moves to the top of the grid. That is up.",
+   "It faces up. Forwards is the way it faces.",
+   "Up and forwards are the same way here.",
+   "So circle c) both."
+  ],
+  "why": "The counter faces up, and it moves up. That is forwards, too.",
+  "say": [
+   "It moves 2 squares up.",
+   "It faces up.",
+   "Forwards is up here.",
+   "Both are right."
+  ],
+  "answer": "c) both. The counter faces up, so 2 squares up is 2 squares forwards.",
+  "keep": [1, 2, 3, 4, {"k": "gk", "p": [["grid", 4, 4, {"d": [[1.5, 1.5, "k"]], "a": [[1.5, 3.1, 1.5, 2.5], [1.5, 2.5, 1.5, 1.6]], "p": [[[[1.5, 3.1], [1.75, 3.45], [1.6, 3.45], [1.6, 3.9], [1.4, 3.9], [1.4, 3.45], [1.25, 3.45]], "r"]]}], ["opt", [["a) Saad", "dim"], ["b) Rashid", "dim"], ["c) both", "now"]]]]}]
+ },
+ "pre-1": {
+  "goal": "We find: how many squares are on the track.",
+  "steps": [
+   "Start at the first square.",
+   "Touch each square one time and count.",
+   "So 1, 2, 3, 4, 5, 6. There are 6 squares."
+  ],
+  "why": "We count each square once.",
+  "say": [
+   "I touch each square once.",
+   "1, 2, 3, 4, 5, 6.",
+   "There are 6 squares."
+  ],
+  "answer": "There are 6 squares on the track.",
+  "pic": {
+   "fp": "unubto",
+   "see": [
+    ["Look at the track. Point to the first square.", {"k": "own", "marks": [["arrow", 29, -26, 29, 0, "r"]], "crop": [-4, -30, 316, 92]}],
+    ["Touch each square one time. Count: 1, 2, ...", {"k": "own", "marks": [["t", 29, 29, "1", "b", 36], ["t", 79, 29, "2", "b", 36]], "crop": [-4, -30, 316, 92]}],
+    ["So count to the last square. Write how many squares.", [{"k": "own", "marks": [["t", 29, 29, "1", "b", 36], ["t", 79, 29, "2", "b", 36]], "crop": [-4, -30, 316, 92]}, {"k": "eq", "rows": ["? squares"], "size": 34}]]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is forwards always up?",
+  "steps": [
+   "Forwards is the way the counter faces.",
+   "Look at the arrow. This counter faces down.",
+   "So forwards is down here, not up. Circle False."
+  ],
+  "why": "Forwards changes when the counter turns.",
+  "say": [
+   "The arrow points down.",
+   "Forwards is down here.",
+   "Majid is not right."
+  ],
+  "answer": "False. This counter faces down, so forwards is down.",
+  "pic": {
+   "fp": "7ji0mv",
+   "make": [
+    ["Put a counter on a grid. Its arrow shows the way it faces.", {"k": "own"}],
+    ["Turn it to face up. Forwards is the way the arrow points.", {"k": "own", "marks": [["fill", 71, 71, 58, 58, "w"], ["path", "M74.4 100A25.6 25.6 0 1 1 125.6 100A25.6 25.6 0 1 1 74.4 100Z", "n"], ["arrow", 100, 118, 100, 80, "r"], ["t", 100, 36, "forwards", "b", 19]]}],
+    ["Turn it to face right. Forwards is a new way now.", {"k": "own", "marks": [["fill", 71, 71, 58, 58, "w"], ["path", "M74.4 100A25.6 25.6 0 1 1 125.6 100A25.6 25.6 0 1 1 74.4 100Z", "n"], ["arrow", 82, 100, 120, 100, "r"], ["t", 166, 100, "forwards", "b", 19]]}],
+    ["Turn it back like the card. Which way is forwards now?", {"k": "own", "marks": [["t", 100, 36, "?", "b", 40], ["t", 100, 164, "?", "b", 40], ["t", 36, 100, "?", "b", 40], ["t", 164, 100, "?", "b", 40]]}]
+   ],
+   "see": [
+    ["Look at the counter. Find its arrow.", {"k": "own", "marks": [["ring", 70, 70, 60, 60]]}],
+    ["Majid says forwards is always up. Point to the square above.", {"k": "own", "marks": [["t", 100, 36, "up", "b", 36]]}],
+    ["Follow the arrow with a finger. Which square do you touch?", {"k": "own", "marks": [["t", 100, 36, "up", "b", 36], ["t", 100, 164, "?", "r", 40], ["t", 36, 100, "?", "r", 40], ["t", 164, 100, "?", "r", 40]]}],
+    ["So is forwards up for this counter? Circle True or False.", [{"k": "own", "marks": [["t", 100, 36, "up", "b", 28]], "h": 280}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: which way the counter goes.",
+  "steps": [
+   "Look at the arrow. It shows the way the counter faces.",
+   "Forwards means the way it faces.",
+   "So it moves 1 square down on the page. Circle b)."
+  ],
+  "why": "Forwards is the way the counter faces.",
+  "say": [
+   "The counter faces down.",
+   "Forwards is down.",
+   "It moves 1 square down."
+  ],
+  "answer": "b) down",
+  "pic": {
+   "fp": "6o8ewd",
+   "make": [
+    ["Put a counter on a grid. Its arrow shows the way it faces.", {"k": "own"}],
+    ["Practice: turn it to face right. Forwards is this way.", {"k": "own", "marks": [["fill", 135, 71, 58, 58, "w"], ["path", "M138.4 100A25.6 25.6 0 1 1 189.6 100A25.6 25.6 0 1 1 138.4 100Z", "n"], ["arrow", 146, 100, 184, 100, "r"], ["arrow", 200, 100, 250, 100, "b"]]}],
+    ["Turn it back like the card. Move it 1 square forwards.", {"k": "own", "marks": [["ring", 134, 70, 60, 60]]}]
+   ],
+   "see": [
+    ["Look at the counter. Find its arrow.", {"k": "own", "marks": [["ring", 134, 70, 60, 60]]}],
+    ["Read the 4 squares around it: up, down, left, right.", {"k": "own", "marks": [["t", 164, 36, "a) up", "b", 24], ["t", 164, 164, "b) down", "b", 24], ["t", 100, 100, "c) left", "b", 24], ["t", 228, 100, "d) right", "b", 24]]}],
+    ["Forwards means the way the arrow points. Put a finger on the arrow.", {"k": "own", "marks": [["t", 164, 36, "a) up", "b", 24], ["t", 164, 164, "b) down", "b", 24], ["t", 100, 100, "c) left", "b", 24], ["t", 228, 100, "d) right", "b", 24], ["ring", 134, 70, 60, 60]]}],
+    ["So slide your finger 1 square. Circle the word you touch.", {"k": "own", "marks": [["t", 164, 36, "a) up", "b", 24], ["t", 164, 164, "b) down", "b", 24], ["t", 100, 100, "c) left", "b", 24], ["t", 228, 100, "d) right", "b", 24]]}]
+   ]
+  }
+ }
+}

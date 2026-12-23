@@ -1,0 +1,556 @@
+# fraction-number-line: problem list for L5 (Write it pass)
+
+76 problems in 10 lessons (by grade: G1 4, G2 21, G3 51). Template: lessons/player/cpa_types.js, fraction-number-line. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules (design check fixes, 21 Dec 2026)
+- From /tmp/review-fraction-number-line/REPORT.md, all L6 faults. Strips in tool colors (orange and green pieces).
+- Lessons about tenths, partitioning and improper fractions (g3-equivalent-fractions-on-a-number-line, g3-partition-a-mixed-number, g3-tenths-as-fractions, g3-tenths-as-decimals, g3-understand-improper-fractions) claim only "Complete the number line" / "Count on in" cards.
+- Each card keeps its own form: tenths as decimals only in the decimal lessons; tenths-as-fractions stays fractions.
+- Sevenths, ninths, elevenths (no fraction set): "Cut a 1 whole strip into D equal parts ..."; "Make the same jump each time."; "Put a 1 whole strip under it." at 1 whole.
+- Decimal jumps not in tenths: "1 whole is 10 tenths. Share 10 tenths into that many equal parts. That is each interval."
+- Fill cards: "So write each interval and the number in the box(es)."; "How many marks do you draw" cards kept.
+
+## Claims (21 Dec): 72 to 76 (G1 4, G2 21, G3 47 to 51)
+- New: g3-equivalent-fractions-on-a-number-line pre-2, g3-fractions-on-a-number-line exit-1, g3-tenths-as-decimals youdo-6, g3-tenths-as-fractions ido-2.
+
+## Left out
+- g3-tenths youdo-3, g3-partition-a-mixed-number pre-1, g3-equivalent-fractions pre-0, g3-understand-improper-fractions youdo-4: the card picture cannot be read. Choice cards (circle the point) not built.
+
+## Card faults (lesson data, for Tim)
+- None found.
+
+## Questions for Tim
+- None (report picks used).
+
+
+## g1-count-in-fractions-up-to-a-whole
+- **ido-1** (full): Complete the number line.
+  - M: Make a paper number line from 0 to 4/4. Put a 1 whole strip under it.
+  - M: Lay fourth strips end to end under the line: 4 of them make 1 whole.
+  - M: Start at 1/4. Move along the strips, 1 fourth at a time. Say each number as you go.
+  - S: 0 to 4/4 has 4 equal intervals. Each interval is 1 fourth.
+  - S: Start at 1/4. Count on 1 fourth at a time to each box.
+  - S: So write the number in each box.
+- **wedo-1** (line): Write the missing fraction.
+  - M: Make a paper number line from 0 to 4/4 in fourths. Lay fourth strips under it, end to end.
+  - M: Put a counter on 1/4. Move it on 1 strip at a time. Say each number.
+  - S: Draw a number line from 0 to 4/4 in fourths. Mark the numbers you know.
+  - S: Count on 1 fourth each jump.
+  - S: So write the missing fraction.
+- **youdo-2** (line): ★ Write the missing fraction.
+  - M: Make a paper number line from 0 to 5/5 in fifths. Lay fifth strips under it, end to end.
+  - M: Put a counter on 1/5. Move it on 1 strip at a time. Say each number.
+  - S: Draw a number line from 0 to 5/5 in fifths. Mark the numbers you know.
+  - S: Count on 1 fifth each jump.
+  - S: So write the missing fraction.
+- **youdo-3** (line): ★★ Complete the number line.
+  - M: Make a paper number line from 0 to 3/3. Put a 1 whole strip under it.
+  - M: Lay third strips end to end under the line: 3 of them make 1 whole.
+  - M: Start at 0. Move along the strips, 1 third at a time. Say each number as you go.
+  - S: 0 to 3/3 has 3 equal intervals. Each interval is 1 third.
+  - S: Start at 0. Count on 1 third at a time to each box.
+  - S: So write the number in each box.
+
+## g2-count-in-fractions-on-a-number-line
+- **ido-0** (full): Count on in fourths. Write the missing fractions.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay fourth strips end to end under the line: 4 of them make 1 whole.
+  - M: Start at 0. Move along the strips, 1 fourth at a time. Say each fraction as you go.
+  - S: 0 to 1 has 4 equal intervals. Each interval is 1 fourth.
+  - S: Start at 0. Count on 1 fourth at a time to each box.
+  - S: So write the fraction in each box.
+- **ido-1** (full): Write the fraction the arrow points to.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay fifth strips end to end under the line: 5 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: 0 to 1 has 5 equal intervals. Each interval is 1 fifth.
+  - S: Start at 0. Count on 1 fifth at a time to the arrow. Touch each mark.
+  - S: So write the fraction at the arrow.
+- **wedo-0** (full): Count on in sixths. Write the missing fractions.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay sixth strips end to end under the line: 6 of them make 1 whole.
+  - M: Start at 2/6. Move along the strips, 1 sixth at a time. Say each fraction as you go.
+  - S: 0 to 1 has 6 equal intervals. Each interval is 1 sixth.
+  - S: Start at 2/6. Count on 1 sixth at a time to each box.
+  - S: So write the fraction in each box.
+- **wedo-1** (line): Count back in sevenths. Write the missing fractions.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Cut a 1 whole strip into 7 equal parts. Lay them end to end under the line.
+  - M: Start at 5/7. Move back along the strips, 1 seventh at a time. Say each fraction as you go.
+  - S: 0 to 1 has 7 equal intervals. Each interval is 1 seventh.
+  - S: Start at 5/7. Count back 1 seventh at a time to each box.
+  - S: So write the fraction in each box.
+- **wedo-2** (line): Write the fraction the arrow points to.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: 0 to 1 has 10 equal intervals. Each interval is 1 tenth.
+  - S: Start at 0. Count on 1 tenth at a time to the arrow. Touch each mark.
+  - S: So write the fraction at the arrow.
+- **youdo-0** (line): ★ Count on in fifths. Write the missing fractions.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay fifth strips end to end under the line: 5 of them make 1 whole.
+  - M: Start at 2/5. Move along the strips, 1 fifth at a time. Say each fraction as you go.
+  - S: 0 to 1 has 5 equal intervals. Each interval is 1 fifth.
+  - S: Start at 2/5. Count on 1 fifth at a time to each box.
+  - S: So write the fraction in each box.
+- **exit-0** (pill): Count on in fifths. Write the missing fractions.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay fifth strips end to end under the line: 5 of them make 1 whole.
+  - M: Start at 2/5. Move along the strips, 1 fifth at a time. Say each fraction as you go.
+  - S: 0 to 1 has 5 equal intervals. Each interval is 1 fifth.
+  - S: Start at 2/5. Count on 1 fifth at a time to each box.
+  - S: So write the fraction in each box.
+- **youdo-1** (line): ★ Write the fraction the arrow points to.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay fourth strips end to end under the line: 4 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: 0 to 1 has 4 equal intervals. Each interval is 1 fourth.
+  - S: Start at 0. Count on 1 fourth at a time to the arrow. Touch each mark.
+  - S: So write the fraction at the arrow.
+- **youdo-2** (line): ★ Count back in eighths. Write the missing fractions.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay eighth strips end to end under the line: 8 of them make 1 whole.
+  - M: Start at 6/8. Move back along the strips, 1 eighth at a time. Say each fraction as you go.
+  - S: 0 to 1 has 8 equal intervals. Each interval is 1 eighth.
+  - S: Start at 6/8. Count back 1 eighth at a time to each box.
+  - S: So write the fraction in each box.
+- **youdo-4** (line): ★★ Write the fraction the arrow points to.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Cut a 1 whole strip into 9 equal parts. Lay them end to end under the line.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: 0 to 1 has 9 equal intervals. Each interval is 1 ninth.
+  - S: Start at 0. Count on 1 ninth at a time to the arrow. Touch each mark.
+  - S: So write the fraction at the arrow.
+- **youdo-7** (line): ★★★ Count on in tenths. Write the next 2 fractions.
+  - M: Make a paper number line from 0 to 1 in tenths. Lay tenth strips under it, end to end.
+  - M: Put a counter on 3/10. Move it on 1 strip at a time. Say each number.
+  - S: Draw a number line from 0 to 1 in tenths. Mark the numbers you know.
+  - S: Count on 1 tenth each jump.
+  - S: So write the next 2 fractions.
+- **exit-1** (line): Write the fraction the arrow points to.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay sixth strips end to end under the line: 6 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: 0 to 1 has 6 equal intervals. Each interval is 1 sixth.
+  - S: Start at 0. Count on 1 sixth at a time to the arrow. Touch each mark.
+  - S: So write the fraction at the arrow.
+
+## g2-fractions-on-a-number-line
+- **ido-0** (full): What is each interval?
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 0 to 1. Each one is 1 out of that many.
+  - S: So write the fraction for each interval.
+- **ido-1** (full): What is each interval?
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 0 to 1. Each one is 1 out of that many.
+  - S: So write the fraction for each interval.
+- **wedo-0** (full): Write the fraction over each interval.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. Each strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals from 0 to 1. Touch each one.
+  - S: The intervals are equal and make 1 whole. Each one is 1 out of that many.
+  - S: So write that fraction over each interval.
+- **wedo-1** (line): What is each interval?
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 0 to 1. Each one is 1 out of that many.
+  - S: So write the fraction for each interval.
+- **youdo-0** (line): ★ What is each interval?
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 0 to 1. Each one is 1 out of that many.
+  - S: So write the fraction for each interval.
+- **youdo-1** (line): ★ Write the fraction over each interval.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. Each strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals from 0 to 1. Touch each one.
+  - S: The intervals are equal and make 1 whole. Each one is 1 out of that many.
+  - S: So write that fraction over each interval.
+- **exit-0** (pill): What is each interval?
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 0 to 1. Each one is 1 out of that many.
+  - S: So write the fraction for each interval.
+- **exit-1** (pill): To make 5 equal parts, how many lines go inside 0 and 1? lines
+  - M: Fold a paper strip into 5 equal parts. Open it and write 0 and 1 at the ends.
+  - M: Draw a line on each fold. Count them. Do not count the ends.
+  - S: Draw a line from 0 to 1 with 5 equal intervals.
+  - S: Count the lines inside, between 0 and 1. The lines at 0 and 1 are the ends, not inside.
+  - S: So write how many lines.
+- **youdo-2** (line): ★ What is each interval?
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 0 to 1. Each one is 1 out of that many.
+  - S: So write the fraction for each interval.
+
+## g3-count-beyond-1
+- **pre-0** (quick): Count in fifths: 1 fifth, 2 fifths,
+  - S: Count on 1 fifth each jump.
+- **ido-0** (full): What number is the arrow pointing to?
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay fifth strips end to end under the line: 5 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: 0 to 1 has 5 equal intervals. Each interval is 1 fifth.
+  - S: Start at 0. Count on 1 fifth at a time to the arrow. Touch each mark.
+  - S: So write the number at the arrow.
+- **ido-1** (full): Count on in fourths. Complete the number line.
+  - M: Make a paper number line from 0 to 2. Put a 1 whole strip under each whole.
+  - M: Lay fourth strips end to end under the line: 4 of them make 1 whole.
+  - M: Start at 1. Move along the strips, 1 fourth at a time. Say each number as you go.
+  - S: 0 to 1 has 4 equal intervals. Each interval is 1 fourth.
+  - S: Start at 1. Count on 1 fourth at a time to each box.
+  - S: 4 fourths make 1 whole. Past a whole, write the whole number, then the fourths.
+  - S: So write the number in each box.
+- **ido-2** (full): Count on in 2/6 . Write the next 2 numbers.
+  - M: Make a paper number line from 0 in sixths. Lay sixth strips under it, end to end.
+  - M: Put a counter on 2/6. Move it on 2 strips at a time. Say each number.
+  - S: Draw a number line from 0 in sixths. Mark the numbers you know.
+  - S: Count on 2/6 each jump.
+  - S: 6 sixths make 1 whole. Past a whole, write the whole number, then the sixths.
+  - S: So write the next 2 numbers.
+- **wedo-0** (full): Count on in thirds. Complete the number line.
+  - M: Make a paper number line from 0 to 2. Put a 1 whole strip under each whole.
+  - M: Lay third strips end to end under the line: 3 of them make 1 whole.
+  - M: Start at 1. Move along the strips, 1 third at a time. Say each number as you go.
+  - S: 0 to 1 has 3 equal intervals. Each interval is 1 third.
+  - S: Start at 1. Count on 1 third at a time to each box.
+  - S: 3 thirds make 1 whole. Past a whole, write the whole number, then the thirds.
+  - S: So write the number in each box.
+- **wedo-1** (line): What number is the arrow pointing to?
+  - M: Make a paper number line from 0 to 2. Put a 1 whole strip under each whole.
+  - M: Lay fifth strips end to end under the line: 5 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 1 to the counter.
+  - S: 0 to 1 has 5 equal intervals. Each interval is 1 fifth.
+  - S: Start at 1. Count on 1 fifth at a time to the arrow. Touch each mark.
+  - S: So write the number at the arrow.
+- **wedo-3** (line): Count back in fourths. Write the next 2 numbers.
+  - M: Make a paper number line up to 2 in fourths. Lay fourth strips under it, end to end.
+  - M: Put a counter on 2. Move it back 1 strip at a time. Say each number.
+  - S: Draw a number line up to 2 in fourths. Mark the numbers you know.
+  - S: Count back 1 fourth each jump.
+  - S: 4 fourths make 1 whole. Past a whole, write the whole number, then the fourths.
+  - S: So write the next 2 numbers.
+- **youdo-0** (line): ★ Count on in fifths. Complete the number line.
+  - M: Make a paper number line from 0 to 2. Put a 1 whole strip under each whole.
+  - M: Lay fifth strips end to end under the line: 5 of them make 1 whole.
+  - M: Start at 1. Move along the strips, 1 fifth at a time. Say each number as you go.
+  - S: 0 to 1 has 5 equal intervals. Each interval is 1 fifth.
+  - S: Start at 1. Count on 1 fifth at a time to each box.
+  - S: 5 fifths make 1 whole. Past a whole, write the whole number, then the fifths.
+  - S: So write the number in each box.
+- **youdo-3** (line): ★★ Count on in fifths. Write the missing numbers.
+  - M: Make a paper number line from 1 to 3 in fifths. Lay fifth strips under it, end to end.
+  - M: Put a counter on 1 2/5. Move it on 1 strip at a time. Say each number.
+  - S: Draw a number line from 1 to 3 in fifths. Mark the numbers you know.
+  - S: Count on 1 fifth each jump.
+  - S: 5 fifths make 1 whole. Past a whole, write the whole number, then the fifths.
+  - S: So write the missing numbers.
+- **youdo-6** (line): ★★★ What is each jump? Write the next 2 numbers.
+  - M: Make a paper number line from 1 to 3 in eighths. Lay eighth strips under it, end to end.
+  - M: Put a counter on 1 2/8. Move it to 1 4/8. How many strips did it pass?
+  - S: Draw a number line from 1 to 3 in eighths. Mark the numbers you know.
+  - S: How many eighths from 1 2/8 to 1 4/8? That is each jump. Make the same jump each time.
+  - S: 8 eighths make 1 whole. Past a whole, write the whole number, then the eighths.
+  - S: So write each jump and the next 2 numbers.
+- **exit-0** (pill): Count on in eighths. Write the next 3 numbers.
+  - M: Make a paper number line from 0 to 2 in eighths. Lay eighth strips under it, end to end.
+  - M: Put a counter on 6/8. Move it on 1 strip at a time. Say each number.
+  - S: Draw a number line from 0 to 2 in eighths. Mark the numbers you know.
+  - S: Count on 1 eighth each jump.
+  - S: 8 eighths make 1 whole. Past a whole, write the whole number, then the eighths.
+  - S: So write the next 3 numbers.
+- **exit-1** (pill): Count on in 3/7 . Write the next 2 numbers.
+  - M: Make a paper number line from 1 to 3 in sevenths. Cut 1 whole strips into 7 equal parts. Lay them under it, end to end.
+  - M: Put a counter on 1 1/7. Move it on 3 strips at a time. Say each number.
+  - S: Draw a number line from 1 to 3 in sevenths. Mark the numbers you know.
+  - S: Count on 3/7 each jump.
+  - S: 7 sevenths make 1 whole. Past a whole, write the whole number, then the sevenths.
+  - S: So write the next 2 numbers.
+- **youdo-1** (line): ★ Count on in tenths. Write the next 2 numbers.
+  - M: Make a paper number line from 0 to 2 in tenths. Lay tenth strips under it, end to end.
+  - M: Put a counter on 8/10. Move it on 1 strip at a time. Say each number.
+  - S: Draw a number line from 0 to 2 in tenths. Mark the numbers you know.
+  - S: Count on 1 tenth each jump.
+  - S: 10 tenths make 1 whole. Past a whole, write the whole number, then the tenths.
+  - S: So write the next 2 numbers.
+- **youdo-2** (line): ★ What number is the arrow pointing to?
+  - M: Make a paper number line from 0 to 2. Put a 1 whole strip under each whole.
+  - M: Lay sixth strips end to end under the line: 6 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 1 to the counter.
+  - S: 0 to 1 has 6 equal intervals. Each interval is 1 sixth.
+  - S: Start at 1. Count on 1 sixth at a time to the arrow. Touch each mark.
+  - S: So write the number at the arrow.
+- **youdo-5** (line): ★★ Count back in eighths. Write the next 2 numbers.
+  - M: Make a paper number line from 1 to 3 in eighths. Lay eighth strips under it, end to end.
+  - M: Put a counter on 2 1/8. Move it back 1 strip at a time. Say each number.
+  - S: Draw a number line from 1 to 3 in eighths. Mark the numbers you know.
+  - S: Count back 1 eighth each jump.
+  - S: 8 eighths make 1 whole. Past a whole, write the whole number, then the eighths.
+  - S: So write the next 2 numbers.
+- **youdo-7** (line): ★★★ Saad counts back in 2/5 from 2. Write the missing numbers.
+  - M: Make a paper number line up to 2 in fifths. Lay fifth strips under it, end to end.
+  - M: Put a counter on 2. Move it back 2 strips at a time. Say each number.
+  - S: Draw a number line up to 2 in fifths. Mark the numbers you know.
+  - S: Count back 2/5 each jump.
+  - S: 5 fifths make 1 whole. Past a whole, write the whole number, then the fifths.
+  - S: So write the missing numbers.
+
+## g3-equivalent-fractions-on-a-number-line
+- **pre-2** (quick): Complete the number line from 1 to 2 in fourths (quarters).
+  - S: Start at 1. Count on 1 fourth at a time to each box.
+
+## g3-fractions-on-a-number-line
+- **ido-0** (full): How many equal intervals from 0 to 1? What is each interval? There are equal intervals.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 0 to 1. Each one is 1 out of that many.
+  - S: So write how many intervals and the fraction for each interval.
+- **ido-1** (full): Count the marks between 0 and 1. Then count the intervals. Marks: Intervals:
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. Then count the marks between them.
+  - S: Count the marks between 0 and 1. Do not count the marks at 0 and 1.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: So write how many marks and how many intervals.
+- **ido-2** (full): Jump 3 intervals from 0. Write the fraction at the arrow.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay fourth strips end to end under the line: 4 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: 0 to 1 has 4 equal intervals. Each interval is 1 fourth.
+  - S: Start at 0. Count on 1 fourth at a time to the arrow. Touch each mark.
+  - S: So write the fraction at the arrow.
+- **wedo-0** (full): Write the fraction over each interval.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. Each strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals from 0 to 1. Touch each one.
+  - S: The intervals are equal and make 1 whole. Each one is 1 out of that many.
+  - S: So write that fraction over each interval.
+- **youdo-0** (line): ★ How many equal intervals from 0 to 1? What is each interval? There are equal intervals.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 0 to 1. Each one is 1 out of that many.
+  - S: So write how many intervals and the fraction for each interval.
+- **exit-0** (pill): A line from 0 to 1 has 7 equal intervals. What is each interval?
+  - M: Write 0 and 1 at the ends of a paper strip. Fold it into 7 equal parts.
+  - M: Each part is one of the 7 equal parts of 1 whole. Put 1 small strip on one part.
+  - S: Draw a line from 0 to 1 with 7 equal intervals.
+  - S: The 7 intervals are equal. Together they make 1 whole. What fraction is 1 of them?
+  - S: So write the fraction for each interval.
+- **youdo-1** (line): ★ Write the fraction over each interval.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. Each strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals from 0 to 1. Touch each one.
+  - S: The intervals are equal and make 1 whole. Each one is 1 out of that many.
+  - S: So write that fraction over each interval.
+- **youdo-2** (line): ★ Write the fraction at the arrow.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay fifth strips end to end under the line: 5 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: 0 to 1 has 5 equal intervals. Each interval is 1 fifth.
+  - S: Start at 0. Count on 1 fifth at a time to the arrow. Touch each mark.
+  - S: So write the fraction at the arrow.
+- **exit-1** (line): You want 5 equal intervals from 0 to 1. How many marks do you draw between 0 and 1? marks
+  - M: Fold a paper strip into 5 equal parts. Open it and write 0 and 1 at the ends.
+  - M: Draw a mark on each fold. Count them. Do not count the ends.
+  - S: Draw a line from 0 to 1 with 5 equal intervals.
+  - S: Count the marks inside, between 0 and 1. The marks at 0 and 1 are the ends, not inside.
+  - S: So write how many marks.
+
+## g3-number-lines-with-mixed-numbers
+- **warm-2** (quick): FractionsA line from 0 to 1 has 6 equal intervals. What fraction is each interval?
+  - S: 6 equal intervals make 1 whole. What fraction is 1 of them?
+- **pre-1** (quick): Count on in fifths: 1, 1 1/5 ,
+  - S: Count on 1 fifth each jump.
+- **pre-2** (quick): What fraction is each interval?
+  - S: Count the intervals from 0 to 1. Each one is 1 out of that many.
+- **ido-0** (full): The line goes from 3 to 4. How many equal intervals? What is each interval worth? There are equal intervals. Each interval is 1/ .
+  - M: Make a paper number line from 3 to 4. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Count the strips. 1 strip is 1 out of that many equal parts of the whole.
+  - S: Count the intervals: the gaps from one mark to the next. Touch each one.
+  - S: The intervals are equal and fill 1 whole, from 3 to 4. Each one is 1 out of that many.
+  - S: So write how many intervals and the fraction for each interval.
+- **ido-1** (full): What number is the arrow pointing to? The arrow points to .
+  - M: Make a paper number line from 2 to 4. Put a 1 whole strip under each whole.
+  - M: Lay fourth strips end to end under the line: 4 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 3 to the counter.
+  - S: 2 to 3 has 4 equal intervals. Each interval is 1 fourth.
+  - S: Start at 3. Count on 1 fourth at a time to the arrow. Touch each mark.
+  - S: So write the number at the arrow.
+- **wedo-0** (full): Complete the number line.
+  - M: Make a paper number line from 1 to 3. Put a 1 whole strip under each whole.
+  - M: Lay third strips end to end under the line: 3 of them make 1 whole.
+  - M: Start at 1. Move along the strips, 1 third at a time. Say each number as you go.
+  - S: 1 to 2 has 3 equal intervals. Each interval is 1 third.
+  - S: Start at 1. Count on 1 third at a time to each box.
+  - S: 3 thirds make 1 whole. Past a whole, write the whole number, then the thirds.
+  - S: So write the number in each box.
+- **wedo-1** (line): What numbers are the arrows pointing to?
+  - M: Make a paper number line from 6 to 8. Put a 1 whole strip under each whole.
+  - M: Lay sixth strips end to end under the line: 6 of them make 1 whole.
+  - M: Put a counter on the first arrow's mark. Count the strips from 6 to the counter.
+  - S: 6 to 7 has 6 equal intervals. Each interval is 1 sixth.
+  - S: The first arrow: start at 6. Count on 1 sixth at a time to the first arrow. Touch each mark.
+  - S: The second arrow: start at 7. Count on 1 sixth at a time to the second arrow. Touch each mark.
+  - S: So write the numbers at the arrows.
+- **youdo-0** (line): ★ Complete the number line.
+  - M: Make a paper number line from 5 to 6. Put a 1 whole strip under it.
+  - M: Lay fifth strips end to end under the line: 5 of them make 1 whole.
+  - M: Start at 5. Move along the strips, 1 fifth at a time. Say each number as you go.
+  - S: 5 to 6 has 5 equal intervals. Each interval is 1 fifth.
+  - S: Start at 5. Count on 1 fifth at a time to each box.
+  - S: 5 fifths make 1 whole. Past a whole, write the whole number, then the fifths.
+  - S: So write the number in each box.
+- **youdo-3** (line): ★★ What numbers are the arrows pointing to?
+  - M: Make a paper number line from 2 to 3. Put a 1 whole strip under it.
+  - M: Lay eighth strips end to end under the line: 8 of them make 1 whole.
+  - M: Put a counter on the first arrow's mark. Count the strips from 2 to the counter.
+  - S: 2 to 3 has 8 equal intervals. Each interval is 1 eighth.
+  - S: The first arrow: start at 2. Count on 1 eighth at a time to the first arrow. Touch each mark.
+  - S: The second arrow: start at 2. Count on 1 eighth at a time to the second arrow. Touch each mark.
+  - S: So write the numbers at the arrows.
+- **exit-0** (pill): A line from 2 to 3 has 6 equal intervals. The arrow is 4 intervals after 2. What number is it?
+  - M: Make a paper number line from 2 to 3. Lay sixth strips under it: 6 make 1 whole.
+  - M: Count 4 strips from 2. Put a counter at the end of the last one.
+  - S: Draw a line from 2 to 3 with 6 equal intervals. Each interval is 1 sixth.
+  - S: Start at 2. Jump 4 intervals. Put the arrow there.
+  - S: So write the number at the arrow.
+- **youdo-1** (line): ★ Complete the number line.
+  - M: Make a paper number line from 3 to 5. Put a 1 whole strip under each whole.
+  - M: Lay fourth strips end to end under the line: 4 of them make 1 whole.
+  - M: Start at 3. Move along the strips, 1 fourth at a time. Say each number as you go.
+  - S: 3 to 4 has 4 equal intervals. Each interval is 1 fourth.
+  - S: Start at 3. Count on 1 fourth at a time to each box.
+  - S: 4 fourths make 1 whole. Past a whole, write the whole number, then the fourths.
+  - S: So write the number in each box.
+- **youdo-2** (line): ★ What numbers are the arrows pointing to?
+  - M: Make a paper number line from 7 to 9. Put a 1 whole strip under each whole.
+  - M: Lay third strips end to end under the line: 3 of them make 1 whole.
+  - M: Put a counter on the first arrow's mark. Count the strips from 7 to the counter.
+  - S: 7 to 8 has 3 equal intervals. Each interval is 1 third.
+  - S: The first arrow: start at 7. Count on 1 third at a time to the first arrow. Touch each mark.
+  - S: The second arrow: start at 8. Count on 1 third at a time to the second arrow. Touch each mark.
+  - S: So write the numbers at the arrows.
+
+## g3-tenths-as-decimals
+- **youdo-6** (line): ★★★ Complete the number line.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Start at 0. Move along the strips, 0.1 (1 tenth) at a time. Say each number as you go.
+  - S: 0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 0. Count on 0.1 (1 tenth) at a time to each box.
+  - S: So write the number in each box.
+
+## g3-tenths-as-fractions
+- **ido-2** (full): Count in tenths. Complete the number line.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Start at 2/10. Move along the strips, 1 tenth at a time. Say each number as you go.
+  - S: 0 to 1 has 10 equal intervals. Each interval is 1 tenth.
+  - S: Start at 2/10. Count on 1 tenth at a time to each box.
+  - S: So write the number in each box.
+
+## g3-tenths-on-a-number-line
+- **ido-0** (full): Complete the number line.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Start at 0.2. Move along the strips, 0.1 (1 tenth) at a time. Say each number as you go.
+  - S: 0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 0.2. Count on 0.1 (1 tenth) at a time to each box.
+  - S: So write the number in each box.
+- **ido-1** (full): Complete the number line.
+  - M: Make a paper number line from 4 to 5. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Start at 4.2. Move along the strips, 0.1 (1 tenth) at a time. Say each number as you go.
+  - S: 4 to 5 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 4.2. Count on 0.1 (1 tenth) at a time to each box.
+  - S: So write the number in each box.
+- **ido-2** (full): Find what each interval is worth. Then write the number at the arrow. Each interval is .
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Put a counter on the arrow's mark. Count the strips from 0 to the counter.
+  - S: Count the intervals from 0 to 1. They are equal and make 1 whole.
+  - S: 1 whole is 10 tenths. Share 10 tenths into that many equal parts. That is each interval.
+  - S: Start at 0. Count on 1 interval at a time to the arrow. Touch each mark.
+  - S: So write each interval and the number at the arrow.
+- **wedo-0** (full): Write the number at the arrow.
+  - M: Make a paper number line from 2 to 3. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 2 to the counter.
+  - S: 2 to 3 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 2. Count on 0.1 (1 tenth) at a time to the arrow. Touch each mark.
+  - S: So write the number at the arrow.
+- **wedo-1** (line): Complete the number line.
+  - M: Make a paper number line from 1.5 to 2.5.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Start at 1.8. Move along the strips, 0.1 (1 tenth) at a time. Say each number as you go.
+  - S: Each interval is 0.1 (1 tenth). 10 intervals make 1 whole.
+  - S: Start at 1.8. Count on 0.1 (1 tenth) at a time to each box.
+  - S: 10 tenths make 1 whole. Keep counting on past the whole number.
+  - S: So write the number in each box.
+- **youdo-0** (line): ★ Complete the number line.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Start at 0.1. Move along the strips, 0.1 (1 tenth) at a time. Say each number as you go.
+  - S: 0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 0.1. Count on 0.1 (1 tenth) at a time to each box.
+  - S: So write the number in each box.
+- **youdo-1** (line): ★ Write the number at the arrow.
+  - M: Make a paper number line from 0 to 1. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 0.5 to the counter.
+  - S: 0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 0.5. Count on 0.1 (1 tenth) at a time to the arrow. Touch each mark.
+  - S: So write the number at the arrow.
+- **youdo-6** (line): ★★★ The red mark is the midpoint. Write the number at the arrow.
+  - M: Make a paper number line from 2 to 3. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Put a counter on the arrow's mark. Count the strips from 2 to the counter.
+  - S: 2 to 3 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 2. Count on 0.1 (1 tenth) at a time to the arrow. Touch each mark.
+  - S: So write the number at the arrow.
+- **exit-0** (pill): Complete the number line.
+  - M: Make a paper number line from 1 to 2. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Start at 1.2. Move along the strips, 0.1 (1 tenth) at a time. Say each number as you go.
+  - S: 1 to 2 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 1.2. Count on 0.1 (1 tenth) at a time to each box.
+  - S: So write the number in each box.
+- **youdo-2** (line): ★ Complete the number line.
+  - M: Make a paper number line from 6 to 7. Put a 1 whole strip under it.
+  - M: Lay tenth strips end to end under the line: 10 of them make 1 whole.
+  - M: Start at 6.3. Move along the strips, 0.1 (1 tenth) at a time. Say each number as you go.
+  - S: 6 to 7 has 10 equal intervals. Each interval is 0.1 (1 tenth).
+  - S: Start at 6.3. Count on 0.1 (1 tenth) at a time to each box.
+  - S: So write the number in each box.
+- **exit-1** (line): The line goes from 4 to 5 in 5 equal intervals. Find what each interval is worth. Then complete the box. Each interval is .
+  - M: Make a paper number line from 4 to 5. Put a 1 whole strip under it.
+  - M: Lay small equal strips end to end under the line. They fill each whole with no gaps.
+  - M: Start at 4. Move along the strips, 1 interval at a time. Say each number as you go.
+  - S: Count the intervals from 4 to 5. They are equal and make 1 whole.
+  - S: 1 whole is 10 tenths. Share 10 tenths into that many equal parts. That is each interval.
+  - S: Start at 4. Count on 1 interval at a time to each box.
+  - S: So write each interval and the number in the box.

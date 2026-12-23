@@ -74,9 +74,9 @@ L = dict(
         dict(stars=2, prompt="Draw over the dashed lines. Count the sides.", svg=dotgrid(6, 5, 38, dashed=[BOXT]), work=fr("{S} sides"), a="a rectangle · 4 sides"),
         dict(stars=2, prompt="Count the sides.", svg=sticks(PENT, 130), work=fr("{S} sides"), a="5 sticks (a pentagon)"),
         dict(stars=2, prompt="Draw a triangle. Use the dots.", svg=dotgrid(5, 4, 40), a="any triangle: 3 straight sides, 3 corners"),
-        dict(stars=3, prompt="Circle True or False. Tiny says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("{S} sticks"),
+        dict(stars=3, prompt="Circle True or False. Joud says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("A square needs") + fr("{S} sticks."),
              a="False. A square needs 4 sticks."),
-        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 4, 38), a="for example a rectangle 3 dots by 1 dot"),
+        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 4, 38), a="for example a rectangle 3 dots by 2 dots"),
     ],
     exit=[
         dict(wide=True, prompt="1. Count the sides. 2. Circle the shape.", svg=sticks(SQ, 120), work=fr("{S} sides") + choices(["triangle", "square"]), a="4 sticks · square"),
@@ -104,8 +104,8 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A gives B some sticks. B builds a shape and says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Calls a rectangle a square:</b> “Are all 4 sides the same?”</li><li><b>Counts a stick twice:</b> “Start at the red stick. Go around once.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep sticks and play dough on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: count the sticks, finish a shape, draw over dashed lines. Leave Tiny and the “not a square” drawing until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 sticks, square. Shows: links sticks to sides and names the shape.</li><li>Draws a rectangle. Shows: draws 4 straight sides that meet.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: count the sticks, finish a shape, draw over dashed lines. Leave Joud and the “not a square” drawing until secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 sticks, square. Shows: links sticks to sides and names the shape.</li></ul>
 <h4>Show call</h4><p>Show a drawn triangle with a gap at one corner. “Is it a triangle? How do you know?” (Not yet: the sides must meet.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I used ___ sticks and ___ balls. I made a ___.”</p><h4>Support</h4><p>Real sticks or straws and play dough; dot paper; a shape card to copy.</p>""",
@@ -164,8 +164,8 @@ for p, g in zip(L["youdo"], [
         point="★★ Count 5 sides.", tell="“Go around once.”", ell="Teach “pentagon”: 5 sides.", tier2="Mark the first stick with a counter.", watch="Writing 6. Response: “Stop when you get back to the start.”"),
     _gd(intro="In this problem we draw a triangle.", steps=["Choose 3 dots.", "Draw a straight line between each pair.", "Check: 3 sides, 3 corners."], tools=[DOTS, sh("tri")],
         point="★★ Draw a triangle.", tell="“3 straight sides. They must meet.”", ell="Frame: “My triangle has 3 sides.”", tier2="Give 3 dots circled to join.", watch="A gap at a corner. Response: “Join the sides at a dot.”"),
-    _gd(intro="In this problem Tiny says a square needs 3 sticks. Is Tiny right?", steps=["A square has 4 sides.", "Each side is 1 stick.", "Circle False.", "Write 4: a square needs 4 sticks."], tools=[sh("sq")],
-        point="★★★ Sides of a square.", tell="“How many sides does a square have?”", ell="Frame: “Tiny is wrong. A square needs 4 sticks.”", tier2="Try it: build with 3 real sticks.",
+    _gd(intro="In this problem Joud says a square needs 3 sticks. Is Joud right?", steps=["A square has 4 sides.", "Each side is 1 stick.", "Circle False.", "Write 4: a square needs 4 sticks."], tools=[sh("sq")],
+        point="★★★ Sides of a square.", tell="“How many sides does a square have?”", ell="Frame: “Joud is wrong. A square needs 4 sticks.”", tier2="Try it: build with 3 real sticks.",
         watch="Circling True. Response: “Count the sides of a square.”", reveals="Knows a square has 4 sides. Skip if overloaded."),
     _gd(intro="In this problem we draw 4 sides, not a square.", steps=["Draw 2 long sides.", "Draw 2 short sides.", "Check: 4 sides, not all the same."], tools=[DOTS, sh("rect")],
         point="★★★ Draw a rectangle (or any 4-sided shape).", tell="“Make 2 sides long and 2 sides short.”", ell="Frame: “My shape has 4 sides. It is not a square.”", tier2="Give a rectangle card to copy.",
@@ -237,7 +237,7 @@ add_support(L, {
         S(["Put 3 counters on a geoboard or dot paper.", "Stretch a band round all 3."], ["Choose 3 dots that are not in a line.", "Join them with 3 straight lines."],
           "“3 straight sides that meet at 3 corners make a triangle.”", [{"k": "dots"}, GRID(5, 4), sh("tri")]),
         S(["Give 3 straws. Try to build a square.", "There is a gap: 1 more straw is needed."], ["Draw a square.", "Number its sides: 4."],
-          "“A square has 4 sides, so it needs 4 sticks. Tiny is wrong.”", [sh("sq")]),
+          "“A square has 4 sides, so it needs 4 sticks. Joud is wrong.”", [sh("sq")]),
         S(["Give 2 long and 2 short straws.", "Build a 4-sided shape."], ["Draw 2 long sides and 2 short sides.", "Check: 4 sides, not all the same."],
           "“4 sides that are not all the same is not a square: it is a rectangle.”", [GRID(6, 4), sh("rect")]),
     ],
@@ -388,7 +388,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Count out loud.', frame='a rectangle · ___ sides', correct_when='Says it (or points while the adult says it): a rectangle · 4 sides', tool={'k': 'dots'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many sides with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 sticks (a pentagon)', tool={'k': 'shapes2d', 'shape': 'pentagon', 'show': ['sides', 'vertices']}),
         dict(mode='build', prompt='Use the geoboard bands to make a triangle.', correct_when='Builds it: any triangle', tool={'k': 'geoboard'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A square needs 4 sticks.', tool={'k': 'shapes2d', 'shape': 'square', 'show': ['sides', 'vertices']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A square needs 4 sticks.', tool={'k': 'shapes2d', 'shape': 'square', 'show': ['sides', 'vertices']}),
         dict(mode='build', prompt='Use the geoboard bands to make a shape with 4 sides that is not a square.', correct_when='Builds it: for example a rectangle', tool={'k': 'geoboard'}),
     ],
     "exit": [

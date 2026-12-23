@@ -85,10 +85,10 @@
   {
    "n": 10,
    "say": "We can exchange 1 tenth for 10 hundredths.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Jassim right?",
    "look_for": {
     "right": "False. 7.20 − 2.27 = 4.93",
-    "mistake": "Agrees with Tiny: thinks it cannot be done."
+    "mistake": "Agrees with Jassim: thinks it cannot be done."
    }
   },
   {
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Write 4.9 as 4.90 first.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Reem right?",
    "look_for": {
     "right": "False. 4.9 = 4.90, so the answer is 1.06.",
     "mistake": "Says True: takes 0 from 4."

@@ -1,7 +1,7 @@
 """PK4 · Continue patterns beyond 10 (14-20) (WRM Reception Summer Block 1 Step 4).
 Sources: the teaching slides (a staircase of cube towers 10 to 20; the kangaroo steals a tower: which one is
 missing? 15, then 18; 16 comes after 15 and before 17; 12 comes after 11 and before 13; a puppet removes a tower from a
-jumbled set), the step page (notes and guidance, key questions, sentence stems; adult-led learning: Jack the Builder
+jumbled set), the step page (notes and guidance, key questions, sentence stems; adult-led learning: Jassim the Builder
 cityscapes, a missing tower, 20 Big Trucks, a birthday card number line with a missing card) and its Guide D teaching
 guide. Towers show the ten in yellow and the extra cubes in blue, as on the slides. All pictures are redrawn."""
 from defs._pk_a import side, stack, caption, numcard, pos, frame
@@ -55,7 +55,7 @@ L = dict(
              a="14, 15, 16, 17 (shortest first)",
              notes="Jumble 4 towers. Children put them in order, shortest first. Count each tower: '14 has 10 and 4.' "
                    "ASK: 'Is each one 1 more?' Point along: '14, 15, 16, 17.'"),
-        dict(prompt="Which birthday card is missing?", svg=ntrack(14, 18, s=96, hide=(16,)),
+        dict(prompt="Which birthday card is missing? Say it.", svg=ntrack(14, 18, s=96, hide=(16,)),
              a="16 is missing: 15, 16, 17",
              notes="Peg birthday cards 14 to 18 on a washing line. Take one away. ASK: 'Which card is missing? How do you know?' "
                    "Count along to the gap. Frame: '16 comes after 15 and before 17.'"),

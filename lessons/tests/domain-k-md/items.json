@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.K.MD",
  "name": "Measurement and Data",
  "grade": "K",
@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -45,7 +45,7 @@
     {
      "id": "K_Sort_count_find_total",
      "title": "Sort into categories, count each group and find the total",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "K.MD.B.3",
       "K.CC.B.5"
@@ -90,7 +90,7 @@
     {
      "id": "K_Measure_mass",
      "title": "Measure mass",
-     "week": "W14",
+     "week": "W15",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2"
@@ -168,11 +168,25 @@
       "P",
       "E"
      ]
+    },
+    {
+     "id": "K_Describe_turns",
+     "title": "Describe turns",
+     "week": "W17",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -197,6 +211,12 @@
       "where": "DOMAIN.K.MD Domain pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Compare_volume as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain",
+      "rule": "coverage",
+      "msg": "K.G.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -233,12 +253,18 @@
       "where": "DOMAIN.K.MD Domain",
       "rule": "sampled",
       "msg": "\"Compare capacity\" (K_Compare_capacity, W16) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Describe turns\" (K_Describe_turns, W17) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-k-md/domain-pre.pdf",
      "key": "domain-k-md/domain-pre-key.pdf",
      "pages": 3,
@@ -304,13 +330,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 3, bears 2, total 5",
+       "answer": "3; 2; 5",
        "accept": [
-        "balls 3, bears 2, total 5"
+        "3; 2; 5",
+        "3, 2, 5"
        ],
        "paper_answer": "balls 3, bears 2, total 5",
        "answer_full": "balls 3, bears 2, total 5",
@@ -326,7 +353,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "MT",
         "slug": "k-sort-into-categories-count-each-group-and-find-the-total"
@@ -431,7 +458,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W14",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "lv",
         "slug": "k-measure-mass"
@@ -658,10 +685,10 @@
        ]
       }
      ],
-     "week": "W13"
+     "week": "W17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-k-md/domain-post.pdf",
      "key": "domain-k-md/domain-post-key.pdf",
      "pages": 3,
@@ -727,13 +754,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 5, bears 2, total 7",
+       "answer": "5; 2; 7",
        "accept": [
-        "balls 5, bears 2, total 7"
+        "5; 2; 7",
+        "5, 2, 7"
        ],
        "paper_answer": "balls 5, bears 2, total 7",
        "answer_full": "balls 5, bears 2, total 7",
@@ -749,7 +777,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "MT",
         "slug": "k-sort-into-categories-count-each-group-and-find-the-total"
@@ -853,7 +881,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W14",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "lv",
         "slug": "k-measure-mass"

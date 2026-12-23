@@ -1,0 +1,430 @@
+{
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "warm-3": {
+  "goal": "We find: the other part when the whole is 9 and one part is 5.",
+  "steps": [
+   "Point to the whole: 9. Point to the part: 5.",
+   "Start at 5. Count on to 9: 6, 7, 8, 9.",
+   "That is 4.",
+   "So the other part is 4."
+  ],
+  "why": "5 and 4 make 9.",
+  "say": [
+   "The whole is 9.",
+   "One part is 5.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4."
+ },
+ "ido-0": {
+  "goal": "We find: how many birds are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 3.",
+   "Draw a Take away bar. The whole is 5. 3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 5 − 3.",
+   "So 5 − 3 = 2. 2 birds are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 3 + 2 = 5.",
+  "say": [
+   "A part is missing.",
+   "5 − 3 = 2.",
+   "2 birds are left."
+  ],
+  "answer": "5 − 3 = 2. 2 birds are left.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "g"]], "top": "5"}]}, {"k": "eq", "rows": ["5 − 3 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds are left.", "k", 26]}, {"k": "story", "nums": ["5", "3"], "q": "Find how many birds are left."}, {"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "?", "o", "d"]], "top": "5"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "?", "o", "d"]], "top": "5"}]}, {"k": "eq", "rows": ["5 − 3 = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "?", "o", "d"]], "top": "5"}]}, {"k": "eq", "rows": ["5 − 3 = ?"]}]]
+ },
+ "ido-1": {
+  "goal": "We find: the subtraction for 7 counters with 2 taken away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 2.",
+   "Draw a Take away bar. The whole is 7. 2 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 7 − 2.",
+   "So the subtraction is 7 − 2 = 5."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 2 + 5 = 7.",
+  "say": [
+   "A part is missing.",
+   "7 − 2 = 5."
+  ],
+  "answer": "7 − 2 = 5"
+ },
+ "wedo-0": {
+  "goal": "We find: the subtraction for 10 counters with 3 taken away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10 and 3.",
+   "Draw a Take away bar. The whole is 10. 3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 10 − 3.",
+   "So the subtraction is 10 − 3 = 7."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 3 + 7 = 10.",
+  "say": [
+   "A part is missing.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7"
+ },
+ "wedo-1": {
+  "goal": "We find: how many counters are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 4.",
+   "Draw a Take away bar. The whole is 6. 4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 6 − 4.",
+   "So 2 counters are left: 2 = 6 − 4."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 2 = 6.",
+  "say": [
+   "A part is missing.",
+   "6 − 4 = 2."
+  ],
+  "answer": "2 = 6 − 4"
+ },
+ "wedo-2": {
+  "goal": "We find: how many children are left in the pool.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 3.",
+   "Draw a Take away bar. The whole is 8. 3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 8 − 3.",
+   "So 8 − 3 = 5. 5 children are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 3 + 5 = 8.",
+  "say": [
+   "A part is missing.",
+   "8 − 3 = 5.",
+   "5 children are left."
+  ],
+  "answer": "8 − 3 = 5. 5 children are left.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "g"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 3 = 5"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children are left in the pool.", "k", 26]}, {"k": "story", "nums": ["8", "3"], "q": "Find how many children are left in the pool."}, {"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "?", "o", "d"]], "top": "8"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "?", "o", "d"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 3 = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "?", "o", "d"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 3 = ?"]}]]
+ },
+ "wedo-3": {
+  "goal": "We find: how many cookies are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7, 3 and 2.",
+   "Draw a Take away bar. The whole is 7. 3 and 2 go away. The part that is left is the ? box.",
+   "Step 1: add the 2 parts that go away: 3 + 2 = 5.",
+   "Step 2: take 5 from 7.",
+   "So 7 − 5 = 2. 2 cookies are left."
+  ],
+  "why": "The parts that go away make one part. We take it from the whole.",
+  "say": [
+   "Step 1: 3 + 2 = 5.",
+   "Step 2: 7 − 5 = 2.",
+   "2 cookies are left."
+  ],
+  "answer": "7 − 5 = 2. 2 cookies are left.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["3 + 2 = 5"]}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [2, "2", "g"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 5 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cookies are left.", "k", 26]}, {"k": "story", "nums": ["7", "3", "2"], "q": "Find how many cookies are left."}, {"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"], [2, "?", "o", "d"]], "top": "7"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["3 + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[5, "Step 1", "y"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − _ = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["3 + 2 = ?", "7 − _ = ?"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: the subtraction for 9 counters with 4 taken away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 4.",
+   "Draw a Take away bar. The whole is 9. 4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 9 − 4.",
+   "So the subtraction is 9 − 4 = 5."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 5 = 9.",
+  "say": [
+   "A part is missing.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5"
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10 and 4.",
+   "Draw a Take away bar. The whole is 10. 4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 10 − 4.",
+   "So 10 − 4 = 6. 6 cars are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 6 = 10.",
+  "say": [
+   "A part is missing.",
+   "10 − 4 = 6.",
+   "6 cars are left."
+  ],
+  "answer": "10 − 4 = 6. 6 cars are left."
+ },
+ "youdo-5": {
+  "goal": "We find: how many apples are left on the tree.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 2.",
+   "Draw a Take away bar. The whole is 9. 2 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 9 − 2.",
+   "So 9 − 2 = 7. 7 apples are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 2 + 7 = 9.",
+  "say": [
+   "A part is missing.",
+   "9 − 2 = 7.",
+   "7 apples are left."
+  ],
+  "answer": "9 − 2 = 7. 7 apples are left.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [7, "7", "g"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 2 = 7"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many apples are left on the tree.", "k", 26]}, {"k": "story", "nums": ["9", "2"], "q": "Find how many apples are left on the tree."}, {"k": "bar", "rows": [{"parts": [[2, "2", "r"], [7, "?", "o", "d"]], "top": "9"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [7, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [7, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 2 = ?"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: how many balloons are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9, 2 and 1.",
+   "Draw a Take away bar. The whole is 9. 2 and 1 go away. The part that is left is the ? box.",
+   "Step 1: add the 2 parts that go away: 2 + 1 = 3.",
+   "Step 2: take 3 from 9.",
+   "So 9 − 3 = 6. 6 balloons are left."
+  ],
+  "why": "The parts that go away make one part. We take it from the whole.",
+  "say": [
+   "Step 1: 2 + 1 = 3.",
+   "Step 2: 9 − 3 = 6.",
+   "6 balloons are left."
+  ],
+  "answer": "9 − 3 = 6. 6 balloons are left.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[3, "3", "y"], [6, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["2 + 1 = 3"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "y"], [6, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "y"], [6, "6", "g"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 3 = 6"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many balloons are left.", "k", 26]}, {"k": "story", "nums": ["9", "2", "1"], "q": "Find how many balloons are left."}, {"k": "bar", "rows": [{"parts": [[2, "2", "r"], [1, "1", "b"], [6, "?", "o", "d"]], "top": "9"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [1, "1", "b"], [6, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["2 + 1 = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "Step 1", "y"], [6, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − _ = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [1, "1", "b"], [6, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["2 + 1 = ?", "9 − _ = ?"]}]]
+ },
+ "warm-1": {
+  "goal": "We find: the smaller number, 16 or 13.",
+  "steps": [
+   "Line up 16 dots and 13 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 16 dots have no partner.",
+   "Which row runs out first? Look at its number.",
+   "So 13 is smaller. Circle 13."
+  ],
+  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "say": [
+   "Match each dot.",
+   "16 has dots left over.",
+   "13 is smaller."
+  ],
+  "answer": "13 is smaller than 16. Circle 13.",
+  "keep": [-1, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "13"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -31], [1888, -42], [1900, -71], [1900, -132], [1888, -161], [1859, -173], [1601, -173], [1572, -161], [1560, -132], [1560, -71], [1572, -42], [1601, -31]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[1510, -146], [1510, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "13"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -31], [1888, -42], [1900, -71], [1900, -132], [1888, -161], [1859, -173], [1601, -173], [1572, -161], [1560, -132], [1560, -71], [1572, -42], [1601, -31]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[1510, -146], [1510, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "13"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -31], [1888, -42], [1900, -71], [1900, -132], [1888, -161], [1859, -173], [1601, -173], [1572, -161], [1560, -132], [1560, -71], [1572, -42], [1601, -31]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[1510, -146], [1510, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[105, -366], [134, -378], [146, -407], [146, -502], [134, -531], [105, -543], [-37, -543], [-66, -531], [-78, -502], [-78, -407], [-66, -378], [-37, -366]], "c": "y"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "13"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"]]}]
+ },
+ "exit-0": {
+  "goal": "We find: the subtraction for 8 counters, cross out 2.",
+  "steps": [
+   "Draw 8 dots.",
+   "Cross out 2 dots.",
+   "Count the dots that are not crossed out.",
+   "So 6 are left. 8 − 2 = 6."
+  ],
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
+  "say": [
+   "Start with 8.",
+   "Cross out 2.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 2 = 6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0]]}, {"k": "gk", "p": [["tf", 8, 0, {"x": 2}]]}, {"k": "gk", "p": [["tf", 8, 0, {"x": 2}], ["eq", "8 − 2 = [?]", 38]]}, {"k": "gk", "p": [["tf", 8, 0, {"x": 2}], ["eq", "8 − 2 = {b:6}", 38]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: 5 − 4.",
+  "steps": [
+   "Draw 5 cubes.",
+   "Cross out 4 cubes.",
+   "Count the cubes that are not crossed out.",
+   "So 5 − 4 = 1."
+  ],
+  "why": "The crossed out cubes are taken away. We count only the cubes that stay.",
+  "say": [
+   "Start with 5.",
+   "Cross out 4.",
+   "5 − 4 = 1."
+  ],
+  "answer": "5 − 4 = 1."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 − 4.",
+  "steps": [
+   "Draw 4 dots.",
+   "Cross out 4 dots.",
+   "Count the dots that are not crossed out.",
+   "So no dots are left. 4 − 4 = 0."
+  ],
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
+  "say": [
+   "Start with 4.",
+   "Cross out 4.",
+   "4 − 4 = 0."
+  ],
+  "answer": "4 − 4 = 0."
+ },
+ "youdo-4": {
+  "goal": "We find: ? = 7 − 4.",
+  "steps": [
+   "Draw 7 dots.",
+   "Cross out 4 dots.",
+   "Count the dots that are not crossed out.",
+   "So 3 = 7 − 4. Write 3 before the =."
+  ],
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
+  "say": [
+   "Start with 7.",
+   "Cross out 4.",
+   "3 = 7 − 4."
+  ],
+  "answer": "3 = 7 − 4."
+ },
+ "pre-0": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Look at the counters on the card. 2 are crossed out.",
+   "How many are not crossed out?",
+   "So write 4."
+  ],
+  "why": "The crossed out counters are taken away. We count only the counters that stay.",
+  "say": [
+   "2 are crossed out.",
+   "Count the others.",
+   "4 are left."
+  ],
+  "answer": "4 are left.",
+  "note": "The number of counters is only in the card's picture; it is taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the take away sign.",
+  "steps": [
+   "+ means add.",
+   "= means the same as.",
+   "− means take away.",
+   "So circle −."
+  ],
+  "why": "The − sign tells us to take some away.",
+  "say": [
+   "− is take away."
+  ],
+  "answer": "The take away sign is −."
+ },
+ "warm-2": {
+  "goal": "We find: the missing number on the track.",
+  "steps": [
+   "39 is 3 tens and 9 ones.",
+   "1 more makes 10 ones.",
+   "10 ones make a new ten.",
+   "So the number after 39 is 40. Write 40."
+  ],
+  "why": "After 9 ones, we make a new ten.",
+  "say": [
+   "39 is 3 tens and 9 ones.",
+   "1 more makes a new ten.",
+   "After 39 comes 40."
+  ],
+  "answer": "The missing number is 40. It comes after 39 and before 41.",
+  "pic": {
+   "fp": "1pndweg",
+   "see": [
+    ["Point to 38 and 39. Say them.", {"k": "own", "crop": [0, -44, 296, 124], "marks": [["path", "M4,4 h144 v70 h-144 Z", "b"]]}],
+    ["Each jump is 1 more. Jump from 39.", {"k": "own", "crop": [0, -44, 296, 124], "marks": [["path", "M43.0,0 Q76.0,-28 108.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 76.0, -28, "1 more", "g", 16], ["path", "M115.0,0 Q148.0,-28 180.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 148.0, -28, "1 more", "g", 16], ["t", 184.0, 39.0, "?", "b", 30]]}],
+    ["39 is 3 tens and 9 ones. Add 1 one. How many ones?", [{"k": "own", "h": 100, "marks": [["t", 184.0, 39.0, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1]}]]}]],
+    ["10 ones. That makes 1 new ten.", [{"k": "own", "h": 100, "marks": [["t", 184.0, 39.0, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1]}], ["t", "10 ones = 1 ten", "k", 30]]}]],
+    ["So write the number between 39 and 41.", {"k": "own", "crop": [0, -44, 296, 124], "marks": [["path", "M43.0,0 Q76.0,-28 108.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 76.0, -28, "1 more", "g", 16], ["path", "M115.0,0 Q148.0,-28 180.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 148.0, -28, "1 more", "g", 16], ["t", 184.0, 39.0, "?", "b", 30]]}]
+   ]
+  },
+  "fill": ["40"]
+ },
+ "youdo-7": {
+  "goal": "We decide: Is Tariq right?",
+  "steps": [
+   "First there were 8. That is the whole.",
+   "3 are taken away.",
+   "The whole goes first in a subtraction.",
+   "So Tariq is wrong. Circle No. Write 8 − 3 = 5."
+  ],
+  "why": "We take away from the whole, so the whole goes first.",
+  "say": [
+   "The whole goes first.",
+   "Tariq started with 3.",
+   "8 − 3 = 5."
+  ],
+  "answer": "No. The whole goes first: 8 − 3 = 5.",
+  "pic": {
+   "fp": "yptyg8",
+   "make": [
+    ["Take 3 counters. Can you take 8 away?", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["t", "Take away 8?", "k", 30]]}],
+    ["No. 3 is not enough. Take 8 counters.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}],
+    ["Take 3 away. 5 are left. Which number did you start with?", {"k": "gk", "p": [["cu", [[8, "r"]], {"x": 3, "lab": "5 left", "per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the ten frame. 3 counters are crossed out.", {"k": "own", "crop": [-6, -6, 226, 84]}],
+    ["Look at all the counters, crossed out too. How many first?", {"k": "own", "crop": [-6, -6, 226, 84], "marks": [["path", "M1,1 H167 V38 H103 V71 H1 Z", "b"]]}],
+    ["There were 8 first. 8 is the whole.", {"k": "own", "crop": [-6, -6, 226, 84], "marks": [["path", "M1,1 H167 V38 H103 V71 H1 Z", "b"], ["t", 184, 36.0, "8", "b", 30]]}],
+    ["Tariq starts with 3. Is 3 the whole?", [{"k": "own", "crop": [-6, -6, 226, 84], "h": 165, "marks": [["path", "M1,1 H167 V38 H103 V71 H1 Z", "b"], ["t", 184, 36.0, "8", "b", 30]]}, {"k": "gk", "p": [["eq", "{r:3} − 8 = 5", 44]]}]],
+    ["So circle Yes or No. Write it with the whole first.", [{"k": "own", "crop": [-6, -6, 226, 84], "h": 140}, {"k": "gk", "p": [["eq", "3 − 8 = 5", 38], ["eq", "[ ] − [ ] = [ ]", 38], ["opt", ["Yes", "No"]]]}]]
+   ]
+  },
+  "box": ["8", "3", "5"]
+ },
+ "exit-1": {
+  "goal": "We decide: Rashid writes 3 − 7 = 4. True or False?",
+  "steps": [
+   "First there were 7. That is the whole.",
+   "Rashid eats 3.",
+   "The whole goes first in a subtraction.",
+   "So Rashid is wrong. Circle False. Write 7 − 3 = 4."
+  ],
+  "why": "We take away from the whole, so the whole goes first.",
+  "say": [
+   "The whole goes first.",
+   "Rashid started with 3.",
+   "7 − 3 = 4."
+  ],
+  "answer": "It is False. The whole goes first: 7 − 3 = 4.",
+  "pic": {
+   "fp": "1ieq8gf",
+   "make": [
+    ["Take 3 counters. Can you take 7 away?", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["t", "Take away 7?", "k", 30]]}],
+    ["No. 3 is not enough. Take 7 counters.", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}],
+    ["Take 3 away. 4 are left. Which number did you start with?", {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 3, "lab": "4 left", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 3 crosses.", {"k": "own", "crop": [-6, -6, 296, 106]}],
+    ["Look at all the candies, crossed out too. How many first?", {"k": "own", "crop": [-6, -6, 296, 106], "marks": [["path", "M2,2 H230 V47 H92 V92 H2 Z", "b"]]}],
+    ["There were 7 first. 7 is the whole.", {"k": "own", "crop": [-6, -6, 296, 106], "marks": [["path", "M2,2 H230 V47 H92 V92 H2 Z", "b"], ["t", 254, 47.0, "7", "b", 30]]}],
+    ["Rashid starts with 3. Is 3 the whole?", [{"k": "own", "crop": [-6, -6, 296, 106], "h": 165, "marks": [["path", "M2,2 H230 V47 H92 V92 H2 Z", "b"], ["t", 254, 47.0, "7", "b", 30]]}, {"k": "gk", "p": [["eq", "{r:3} − 7 = 4", 44]]}]],
+    ["So circle True or False. Write it with the whole first.", [{"k": "own", "crop": [-6, -6, 296, 106], "h": 140}, {"k": "gk", "p": [["eq", "3 − 7 = 4", 38], ["eq", "[ ] − [ ] = [ ]", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  },
+  "box": ["7", "3", "4"]
+ }
+}

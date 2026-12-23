@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W02",
+   "test_week": "W03",
    "lessons": [
     {
      "id": "G3_Add_two_4digit_numbers_one_exchange",
      "title": "Add two 3-digit numbers - one exchange",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "3.NBT.A.2",
       "4.NBT.B.4"
@@ -42,7 +42,7 @@
     {
      "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
      "title": "Add two 3-digit numbers - more than one exchange",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "3.NBT.A.2",
       "4.NBT.B.4"
@@ -52,7 +52,7 @@
     {
      "id": "G3_Subtract_two_4digit_numbers_one_exchange",
      "title": "Subtract two 3-digit numbers - one exchange",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "3.NBT.A.2",
       "4.NBT.B.4"
@@ -62,7 +62,7 @@
     {
      "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
      "title": "Subtract two 3-digit numbers - more than one exchange",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "3.NBT.A.2",
       "4.NBT.B.4"
@@ -72,7 +72,7 @@
     {
      "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
      "title": "Solve addition and subtraction word problems within 1,000 using bar models",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "3.NBT.A.2",
       "3.OA.D.8"
@@ -136,7 +136,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-addition-and-subtraction/standard-pre.pdf",
      "key": "g3-addition-and-subtraction/standard-pre-key.pdf",
      "pages": 4,
@@ -151,7 +151,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 427 + 355 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -173,7 +173,7 @@
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "colm"
        },
@@ -189,7 +189,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 457 + 365 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -211,7 +211,7 @@
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "colm"
        },
@@ -227,7 +227,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. 476 − 158 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -249,7 +249,7 @@
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "colm"
        },
@@ -287,7 +287,7 @@
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "colm"
        },
@@ -306,11 +306,13 @@
        "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763",
+        "625 + 138 = 763",
+        "138 + 625 = 763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -326,7 +328,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "PW"
        },
@@ -342,7 +344,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-addition-and-subtraction/standard-post.pdf",
      "key": "g3-addition-and-subtraction/standard-post-key.pdf",
      "pages": 1,
@@ -357,7 +359,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 264 + 173 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -379,7 +381,7 @@
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 2",
         "helper": "colm"
        },
@@ -395,7 +397,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 679 + 248 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -417,7 +419,7 @@
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 2",
         "helper": "colm"
        },
@@ -433,7 +435,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. 629 − 472 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -455,7 +457,7 @@
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 2",
         "helper": "colm"
        },
@@ -493,7 +495,7 @@
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "colm"
        },
@@ -512,11 +514,13 @@
        "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863",
+        "725 + 138 = 863",
+        "138 + 725 = 863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",
@@ -532,7 +536,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "PW"
        },
@@ -550,7 +554,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W02",
+   "test_week": "W03",
    "lessons": [
     {
      "id": "G3_Add_two_4digit_numbers_one_exchange",
@@ -565,7 +569,7 @@
     {
      "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
      "title": "Solve addition and subtraction word problems within 1,000 using bar models",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "3.NBT.A.2",
       "3.OA.D.8"
@@ -605,7 +609,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-addition-and-subtraction/priority-pre.pdf",
      "key": "g3-addition-and-subtraction/priority-pre-key.pdf",
      "pages": 4,
@@ -620,7 +624,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 427 + 355 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -658,7 +662,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 264 + 173 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -699,11 +703,13 @@
        "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763",
+        "625 + 138 = 763",
+        "138 + 625 = 763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -719,7 +725,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "PW"
        },
@@ -742,10 +748,11 @@
        "prompt": "740 people are at a show. 375 are adults. Find how many are children.",
        "form_prompt": "740 people are at a show. 375 are adults. Find how many are children. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "740 − 375 = 365",
+       "answer": "365",
        "accept": [
+        "365",
         "740 − 375 = 365"
        ],
        "paper_answer": "740 − 375 = 365 children",
@@ -762,7 +769,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "PW"
        },
@@ -778,7 +785,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-addition-and-subtraction/priority-post.pdf",
      "key": "g3-addition-and-subtraction/priority-post-key.pdf",
      "pages": 2,
@@ -876,11 +883,13 @@
        "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863",
+        "725 + 138 = 863",
+        "138 + 725 = 863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",
@@ -896,7 +905,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "PW"
        },
@@ -919,10 +928,11 @@
        "prompt": "960 people are at a show. 485 are adults. Find how many are children.",
        "form_prompt": "960 people are at a show. 485 are adults. Find how many are children. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "960 − 485 = 475",
+       "answer": "475",
        "accept": [
+        "475",
         "960 − 485 = 475"
        ],
        "paper_answer": "960 − 485 = 475 children",
@@ -939,7 +949,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "PW"
        },
@@ -957,7 +967,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W02",
+   "test_week": "W03",
    "lessons": [
     {
      "id": "G3_Add_two_4digit_numbers_one_exchange",
@@ -972,7 +982,7 @@
     {
      "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
      "title": "Solve addition and subtraction word problems within 1,000 using bar models",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "3.NBT.A.2",
       "3.OA.D.8"
@@ -1012,7 +1022,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-addition-and-subtraction/essential-pre.pdf",
      "key": "g3-addition-and-subtraction/essential-pre-key.pdf",
      "pages": 4,
@@ -1027,7 +1037,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 427 + 355 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1065,7 +1075,7 @@
        "review": false,
        "ccss_label": "3.NBT.A.2",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 264 + 173 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1106,11 +1116,13 @@
        "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763",
+        "625 + 138 = 763",
+        "138 + 625 = 763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -1126,7 +1138,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "PW"
        },
@@ -1149,10 +1161,11 @@
        "prompt": "740 people are at a show. 375 are adults. Find how many are children.",
        "form_prompt": "740 people are at a show. 375 are adults. Find how many are children. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "740 − 375 = 365",
+       "answer": "365",
        "accept": [
+        "365",
         "740 − 375 = 365"
        ],
        "paper_answer": "740 − 375 = 365 children",
@@ -1169,7 +1182,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "PW"
        },
@@ -1185,7 +1198,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-addition-and-subtraction/essential-post.pdf",
      "key": "g3-addition-and-subtraction/essential-post-key.pdf",
      "pages": 2,
@@ -1283,11 +1296,13 @@
        "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
        "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863",
+        "725 + 138 = 863",
+        "138 + 725 = 863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",
@@ -1303,7 +1318,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "PW"
        },
@@ -1326,10 +1341,11 @@
        "prompt": "960 people are at a show. 485 are adults. Find how many are children.",
        "form_prompt": "960 people are at a show. 485 are adults. Find how many are children. ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "960 − 485 = 475",
+       "answer": "475",
        "accept": [
+        "475",
         "960 − 485 = 475"
        ],
        "paper_answer": "960 − 485 = 475 children",
@@ -1346,7 +1362,7 @@
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
         "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "PW"
        },
@@ -1456,14 +1472,13 @@
     "review": false,
     "ccss_label": "K.OA.A.4",
     "prompt": "The whole is 10. One part is 2. Find the other part.",
-    "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+    "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10",
     "form": "rephrased",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "8; 10",
+    "answer": "8",
     "accept": [
-     "8; 10",
-     "8, 10"
+     "8"
     ],
     "paper_answer": "8",
     "answer_full": "8. 2 + 8 = 10",
@@ -1549,10 +1564,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "1; and 2",
+    "answer": "1; 2",
     "accept": [
-     "1; and 2",
-     "1, and 2"
+     "1; 2",
+     "1, 2"
     ],
     "paper_answer": "1 ten and 2 ones",
     "answer_full": "1 ten and 2 ones",
@@ -1591,10 +1606,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "31; 31:",
+    "answer": "31; 31",
     "accept": [
-     "31; 31:",
-     "31, 31:"
+     "31; 31",
+     "31, 31"
     ],
     "paper_answer": "31 and 31: the same number",
     "answer_full": "31 and 31: the same number. 1 ten was exchanged for 10 ones.",
@@ -1603,7 +1618,7 @@
     "read_aloud": "Say: \"What numbers are shown? What do you notice?\" Point to the picture. Read the answer line: \"blank and blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "___ and ___",
-    "scoring": "teacher",
+    "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-part1-G1-2.png",
     "source_lesson": {
@@ -1629,7 +1644,7 @@
     "review": false,
     "ccss_label": "2.NBT.B.7",
     "prompt": "Complete the column addition.",
-    "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+    "form_prompt": "Complete the column addition. 181 + 426 = ___",
     "form": "rephrased",
     "kind": "number",
     "choices": [],
@@ -1674,17 +1689,14 @@
     "review": false,
     "ccss_label": "2.NBT.B.7",
     "prompt": "Circle how many exchanges 421 − 145 needs. Then find the answer.",
-    "form_prompt": "Circle how many exchanges 421 − 145 needs. Then find the answer.",
+    "form_prompt": "How many exchanges does 421 − 145 need: 0, 1 or 2? Then find the answer. Exchanges: (a) ___ 421 − 145 = (b) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "choice",
-    "choices": [
-     "0",
-     "1",
-     "2"
-    ],
-    "answer": "2 exchanges",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 276",
     "accept": [
-     "2 exchanges"
+     "2; 276",
+     "2, 276"
     ],
     "paper_answer": "2 exchanges",
     "answer_full": "2 exchanges · 276",

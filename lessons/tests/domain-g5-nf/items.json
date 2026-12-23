@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G5.NF",
  "name": "Number and Operations: Fractions",
  "grade": "G5",
@@ -25,13 +25,13 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",
      "title": "Add and subtract simple fractions",
-     "week": "W09",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G5_Add_and_subtract_any_two_fractions",
      "title": "Add and subtract any two fractions",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G5_Add_mixed_numbers",
      "title": "Add mixed numbers",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -99,7 +99,7 @@
     {
      "id": "G5_Multiply_fractions_by_integers",
      "title": "Multiply fractions by integers",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "5.NF.B.4"
      ],
@@ -157,7 +157,7 @@
     {
      "id": "G5_Divide_a_fraction_by_an_integer",
      "title": "Divide a fraction by an integer",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "5.NF.B.7"
      ],
@@ -169,21 +169,9 @@
      ]
     },
     {
-     "id": "G5_Divide_any_fraction_by_an_integer",
-     "title": "Divide any fraction by an integer",
-     "week": "W14",
-     "codes": [
-      "5.NF.B.7"
-     ],
-     "tested": false,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
      "id": "G5_Mixed_questions_with_fractions",
      "title": "Mixed questions with fractions",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "5.NF.B.6"
      ],
@@ -208,11 +196,11 @@
      ]
     },
     {
-     "id": "G5_Fraction_of_an_amount_find_the_whole",
-     "title": "Fraction of an amount - find the whole",
+     "id": "G5_Divide_any_fraction_by_an_integer",
+     "title": "Divide any fraction by an integer",
      "week": "W14",
      "codes": [
-      "5.NF.B.4"
+      "5.NF.B.7"
      ],
      "tested": false,
      "pacings": [
@@ -220,25 +208,9 @@
      ]
     },
     {
-     "id": "G5_Divide_whole_by_unit_fraction",
-     "title": "Divide a whole number by a unit fraction",
-     "week": "W15",
-     "codes": [
-      "5.NF.B.7",
-      "5.NF.B.7.B",
-      "5.NF.B.7.C"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G5_Decimal_and_fraction_equivalents",
      "title": "Decimal and fraction equivalents",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "5.NF.B.3",
       "4.NF.C.6"
@@ -253,7 +225,7 @@
     {
      "id": "G5_Fractions_as_division",
      "title": "Fractions as division",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "5.NF.B.3"
      ],
@@ -265,16 +237,31 @@
      ]
     },
     {
-     "id": "G5_Add_or_multiply",
-     "title": "Add or multiply?",
-     "week": "W16",
+     "id": "G5_Fraction_of_an_amount_find_the_whole",
+     "title": "Fraction of an amount - find the whole",
+     "week": "W14",
      "codes": [
-      "5.NF.B.5",
-      "4.OA.A.2"
+      "5.NF.B.4"
      ],
      "tested": false,
      "pacings": [
       "S"
+     ]
+    },
+    {
+     "id": "G5_Divide_whole_by_unit_fraction",
+     "title": "Divide a whole number by a unit fraction",
+     "week": "W14",
+     "codes": [
+      "5.NF.B.7",
+      "5.NF.B.7.B",
+      "5.NF.B.7.C"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
      ]
     },
     {
@@ -286,7 +273,6 @@
      ],
      "tested": false,
      "pacings": [
-      "S",
       "P"
      ]
     },
@@ -302,6 +288,19 @@
      "pacings": [
       "P",
       "E"
+     ]
+    },
+    {
+     "id": "G5_Add_or_multiply",
+     "title": "Add or multiply?",
+     "week": "W16",
+     "codes": [
+      "5.NF.B.5",
+      "4.OA.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
      ]
     }
    ],
@@ -371,7 +370,7 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.NF Domain pre 13",
+      "where": "DOMAIN.G5.NF Domain pre 12",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
      },
@@ -443,7 +442,7 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.NF Domain post 13",
+      "where": "DOMAIN.G5.NF Domain post 12",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
      },
@@ -451,19 +450,19 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain",
       "rule": "sampled",
-      "msg": "\"Add and subtract simple fractions\" (G5_Add_and_subtract_simple_fractions, W09) has no item: the exam samples the lessons"
+      "msg": "\"Add and subtract simple fractions\" (G5_Add_and_subtract_simple_fractions, W11) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain",
       "rule": "sampled",
-      "msg": "\"Add and subtract any two fractions\" (G5_Add_and_subtract_any_two_fractions, W10) has no item: the exam samples the lessons"
+      "msg": "\"Add and subtract any two fractions\" (G5_Add_and_subtract_any_two_fractions, W11) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain",
       "rule": "sampled",
-      "msg": "\"Multiply fractions by integers\" (G5_Multiply_fractions_by_integers, W11) has no item: the exam samples the lessons"
+      "msg": "\"Multiply fractions by integers\" (G5_Multiply_fractions_by_integers, W12) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -481,12 +480,6 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain",
       "rule": "sampled",
-      "msg": "\"Add or multiply?\" (G5_Add_or_multiply, W16) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.NF Domain",
-      "rule": "sampled",
       "msg": "\"Metric measures\" (G5_Metric_measures, W16) has no problem that makes an assessment item"
      },
      {
@@ -494,12 +487,18 @@
       "where": "DOMAIN.G5.NF Domain",
       "rule": "sampled",
       "msg": "\"Convert metric measures\" (G5_Convert_metric_measures, W16) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Add or multiply?\" (G5_Add_or_multiply, W16) has no item: the exam samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g5-nf/domain-pre.pdf",
      "key": "domain-g5-nf/domain-pre-key.pdf",
      "pages": 5,
@@ -540,7 +539,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E",
         "slug": "g5-add-mixed-numbers"
@@ -555,7 +554,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -609,7 +608,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -622,13 +621,14 @@
        "review": false,
        "ccss_label": "5.NF.A.2",
        "prompt": "How much more water than milk does Noor drink?",
-       "form_prompt": "How much more water than milk does Noor drink? ___ cup",
+       "form_prompt": "Milk: 1/5 cup. Water: 3/4 cup. How much more water than milk does Noor drink? ___ cup",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20",
+       "answer": "11/20",
        "accept": [
-        "3/4 − 1/5 = 15/20 − 4/20 = 11/20"
+        "11/20",
+        "22/40"
        ],
        "paper_answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
        "answer_full": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
@@ -657,7 +657,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -670,13 +670,16 @@
        "review": false,
        "ccss_label": "5.NF.A.2",
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 3/4 + 1 1/3 − 1/2 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
+       "answer": "1 7/12",
        "accept": [
-        "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12"
+        "1 7/12",
+        "19/12",
+        "1 14/24",
+        "38/24"
        ],
        "paper_answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
        "answer_full": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
@@ -705,7 +708,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -763,7 +766,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -813,7 +816,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -828,11 +831,16 @@
        "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
        "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 3/4 = ___ square units",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6/12 square units",
+       "answer": "6/12",
        "accept": [
-        "6/12 square units"
+        "6/12",
+        "1/2",
+        "2/4",
+        "3/6",
+        "6/12 square units",
+        "1/2 square units"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
@@ -863,7 +871,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -898,7 +906,7 @@
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g5-divide-a-fraction-by-an-integer"
@@ -913,7 +921,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -932,7 +940,10 @@
        "choices": [],
        "answer": "2 2/3",
        "accept": [
-        "2 2/3"
+        "2 2/3",
+        "8/3",
+        "2 6/9",
+        "24/9"
        ],
        "paper_answer": "2 2/3",
        "answer_full": "2 2/3",
@@ -948,7 +959,7 @@
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W14",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g5-mixed-questions-with-fractions"
@@ -962,7 +973,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -979,9 +990,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5 = 1 1/5",
+       "answer": "1 1/5",
        "accept": [
-        "6/5 = 1 1/5"
+        "1 1/5",
+        "6/5"
        ],
        "paper_answer": "6/5 = 1 1/5",
        "answer_full": "6/5 = 1 1/5",
@@ -997,7 +1009,7 @@
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "",
         "slug": "g5-mixed-questions-with-fractions"
@@ -1011,7 +1023,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1061,13 +1073,131 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
       {
        "id": "DOMAIN_G5_NF-domain-pre-12",
        "n": 12,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.3",
+       "prompt": "Write 137/500 as a decimal.",
+       "form_prompt": "Write 137/500 as a decimal. 137/500 = (a) ___ /1,000 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "274; 0.274",
+       "accept": [
+        "274; 0.274",
+        "274, 0.274",
+        "274; .274",
+        "274, .274",
+        "274/1000; 0.274",
+        "274/1000, 0.274",
+        "274 and 0.274",
+        "274 and .274",
+        "274/1000 and 0.274",
+        "274/1000 = 0.274"
+       ],
+       "paper_answer": "274/1000 = 0.274",
+       "answer_full": "274/1000 = 0.274",
+       "points": 1,
+       "help": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137/500 = blank /1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137/500 = blank /1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "137/500 = ___ /1,000 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g5-decimal-and-fraction-equivalents"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.3",
+       "prompt": "Write each division as a fraction.",
+       "form_prompt": "Write each division as a fraction. 3 ÷ 8 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3/8; 5/10",
+       "accept": [
+        "3/8; 5/10",
+        "3/8, 5/10",
+        "3/8; 1/2",
+        "3/8, 1/2",
+        "3/8 and 5/10",
+        "3/8 and 1/2"
+       ],
+       "paper_answer": "3/8",
+       "answer_full": "3/8. 5/10.",
+       "points": 1,
+       "help": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 8 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 8 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 ÷ 8 = ___ / 5 ÷ 10 = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W14",
+        "problem": "You Do 2",
+        "helper": "",
+        "slug": "g5-fractions-as-division"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "7": "5",
+        "9": "8"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-pre-14",
+       "n": 14,
        "ccss": [
         "5.NF.B.7",
         "5.NF.B.7.B"
@@ -1092,12 +1222,12 @@
        "answer_line": "6 ÷ 1/5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-12.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-14.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": "num_line_frac",
         "slug": "g5-divide-a-whole-number-by-a-unit-fraction"
@@ -1116,119 +1246,15 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NF-domain-pre-13",
-       "n": 13,
-       "ccss": [
-        "5.NF.B.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.3",
-       "prompt": "Write 137/500 as a decimal.",
-       "form_prompt": "Write 137/500 as a decimal. 137/500 = (a) ___ /1,000 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "274/1000 = 0.274",
-       "accept": [
-        "274/1000 = 0.274"
-       ],
-       "paper_answer": "274/1000 = 0.274",
-       "answer_full": "274/1000 = 0.274",
-       "points": 1,
-       "help": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137/500 = blank /1,000 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137/500 = blank /1,000 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "137/500 = ___ /1,000 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-13.png",
-       "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
-        "problem": "Exit ticket 2",
-        "helper": "",
-        "slug": "g5-decimal-and-fraction-equivalents"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W16"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NF-domain-pre-14",
-       "n": 14,
-       "ccss": [
-        "5.NF.B.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.3",
-       "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 3 ÷ 8 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3/8",
-       "accept": [
-        "3/8"
-       ],
-       "paper_answer": "3/8",
-       "answer_full": "3/8. 5/10.",
-       "points": 1,
-       "help": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 8 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 8 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 ÷ 8 = ___ / 5 ÷ 10 = ___ /",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-14.png",
-       "source_lesson": {
-        "id": "G5_Fractions_as_division",
-        "title": "Fractions as division",
-        "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
-        "problem": "You Do 2",
-        "helper": "",
-        "slug": "g5-fractions-as-division"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "7": "5",
-        "9": "8"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       }
      ],
-     "week": "W09"
+     "week": "W16"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g5-nf/domain-post.pdf",
      "key": "domain-g5-nf/domain-post-key.pdf",
      "pages": 5,
@@ -1265,7 +1291,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "E",
         "slug": "g5-add-mixed-numbers"
@@ -1280,7 +1306,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1305,8 +1331,8 @@
         "False",
         "false"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6.",
+       "paper_answer": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
+       "answer_full": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
        "points": 1,
        "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
@@ -1334,7 +1360,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1347,13 +1373,15 @@
        "review": false,
        "ccss_label": "5.NF.A.2",
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 2/3 + 1/6 + 1/12 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/12 + 2/12 + 1/12 = 11/12",
+       "answer": "11/12",
        "accept": [
-        "8/12 + 2/12 + 1/12 = 11/12"
+        "11/12",
+        "22/24",
+        "33/36"
        ],
        "paper_answer": "8/12 + 2/12 + 1/12 = 11/12",
        "answer_full": "8/12 + 2/12 + 1/12 = 11/12",
@@ -1382,7 +1410,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1430,7 +1458,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1488,7 +1516,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1501,13 +1529,14 @@
        "review": false,
        "ccss_label": "5.NF.B.4",
        "prompt": "Use the grid. Find the product.",
-       "form_prompt": "Use the grid. Find the product.",
+       "form_prompt": "Use the grid. Find the product. 2/3 × 1/2 = ___",
        "form": "as on paper",
        "kind": "fraction",
        "choices": [],
        "answer": "2/6",
        "accept": [
-        "2/6"
+        "2/6",
+        "1/3"
        ],
        "paper_answer": "2/6",
        "answer_full": "2/6",
@@ -1538,7 +1567,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1588,7 +1617,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1601,13 +1630,15 @@
        "review": false,
        "ccss_label": "5.NF.B.7",
        "prompt": "Split every part. Find the answers.",
-       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ / 1/9 ÷ 3 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ 1/9 ÷ 3 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1/27",
+       "answer": "1/10; 1/27",
        "accept": [
-        "1/27"
+        "1/10; 1/27",
+        "1/10, 1/27",
+        "1/10 and 1/27"
        ],
        "paper_answer": "1/27",
        "answer_full": "1/10. 1/27.",
@@ -1623,7 +1654,7 @@
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 4",
         "helper": "split_bar",
         "slug": "g5-divide-a-fraction-by-an-integer"
@@ -1638,7 +1669,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1673,7 +1704,7 @@
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 3",
         "helper": "",
         "slug": "g5-mixed-questions-with-fractions"
@@ -1687,7 +1718,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1729,7 +1760,7 @@
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "",
         "slug": "g5-mixed-questions-with-fractions"
@@ -1743,7 +1774,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
@@ -1793,68 +1824,13 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
       {
        "id": "DOMAIN_G5_NF-domain-post-12",
        "n": 12,
-       "ccss": [
-        "5.NF.B.7",
-        "5.NF.B.7.B"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
-       "prompt": "Count the jumps of 1/4 from 0 to 5.",
-       "form_prompt": "Count the jumps of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "20",
-       "accept": [
-        "20"
-       ],
-       "paper_answer": "20",
-       "answer_full": "20",
-       "points": 1,
-       "help": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "5 ÷ 1/4 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-12.png",
-       "source_lesson": {
-        "id": "G5_Divide_whole_by_unit_fraction",
-        "title": "Divide a whole number by a unit fraction",
-        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W15",
-        "problem": "You Do 4",
-        "helper": "num_line_frac",
-        "slug": "g5-divide-a-whole-number-by-a-unit-fraction"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "12": "20"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W16"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NF-domain-post-13",
-       "n": 13,
        "ccss": [
         "5.NF.B.3"
        ],
@@ -1879,12 +1855,12 @@
        "answer_line": "3/10 = ___ 9/100 = ___ 41/100 = ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-13.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-12.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "",
         "slug": "g5-decimal-and-fraction-equivalents"
@@ -1899,26 +1875,31 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_NF-domain-post-14",
-       "n": 14,
+       "id": "DOMAIN_G5_NF-domain-post-13",
+       "n": 13,
        "ccss": [
         "5.NF.B.3"
        ],
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/9",
+       "answer": "4/9; 5/10",
        "accept": [
-        "4/9"
+        "4/9; 5/10",
+        "4/9, 5/10",
+        "4/9; 1/2",
+        "4/9, 1/2",
+        "4/9 and 5/10",
+        "4/9 and 1/2"
        ],
        "paper_answer": "4/9",
        "answer_full": "4/9. 5/10.",
@@ -1927,14 +1908,14 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-14.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-13.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "",
         "slug": "g5-fractions-as-division"
@@ -1952,7 +1933,62 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W09-W16"
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-post-14",
+       "n": 14,
+       "ccss": [
+        "5.NF.B.7",
+        "5.NF.B.7.B"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Count the jumps of 1/4 from 0 to 5.",
+       "form_prompt": "Count the jumps of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 ÷ 1/4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-14.png",
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W14",
+        "problem": "You Do 4",
+        "helper": "num_line_frac",
+        "slug": "g5-divide-a-whole-number-by-a-unit-fraction"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
         }
        ]
       }
@@ -1968,10 +2004,10 @@
  "blocks": [
   {
    "id": "3",
-   "weeks": "W09-W16"
+   "weeks": "W11-W16"
   }
  ],
- "pre_week": "W09",
+ "pre_week": "W11",
  "post_week": "W16",
  "standards_taught": [
   "5.NF.A.1",

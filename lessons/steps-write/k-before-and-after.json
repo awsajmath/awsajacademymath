@@ -1,0 +1,654 @@
+{
+ "pre-1": {
+  "goal": "We find: what number comes after 6: 5 or 7?",
+  "steps": [
+   "Count 5, 6.",
+   "Jump +1 from 6.",
+   "6 + 1 = 7.",
+   "So 7 comes after 6. Circle 7."
+  ],
+  "why": "After means the next number. 5 comes before 6.",
+  "say": [
+   "After means the next number.",
+   "After 6 comes 7."
+  ],
+  "answer": "7 comes after 6."
+ },
+ "pre-2": {
+  "goal": "We find: what number comes before 9: 8 or 10?",
+  "steps": [
+   "Count 7, 8, 9.",
+   "Jump −1 from 9.",
+   "9 − 1 = 8.",
+   "So 8 comes before 9. Circle 8."
+  ],
+  "why": "Before means the number just behind. 10 comes after 9.",
+  "say": [
+   "Before means the number just behind.",
+   "Before 9 comes 8."
+  ],
+  "answer": "8 comes before 9."
+ },
+ "warm-3": {
+  "goal": "We find: 6 + 3 = ?",
+  "steps": [
+   "Count the red counters: 6.",
+   "Keep counting the blue: 7, 8, 9.",
+   "So 6 + 3 = 9."
+  ],
+  "why": "6 and 3 more make 9.",
+  "say": [
+   "6 and 3 more.",
+   "I count them all.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 8 stars."
+  ],
+  "answer": "There are 8 stars."
+ },
+ "warm-1": {
+  "goal": "We find: how many cups fill the jug.",
+  "steps": [
+   "The jug is full of water.",
+   "Touch each cup: 1, 2 ...",
+   "Count the last cup too.",
+   "So 3 cups fill the jug."
+  ],
+  "why": "We can use a small cup to measure a big jug.",
+  "say": [
+   "The jug is full.",
+   "Count the cups.",
+   "3 cups fill the jug."
+  ],
+  "answer": "3 cups fill the jug.",
+  "pic": {
+   "fp": "45as35",
+   "see": [
+    ["The jug is full. Point to it.", {"k": "own", "marks": [["ring", 4, 6, 110, 102]]}],
+    ["This water fills the cups. Touch and count them.", {"k": "own", "marks": [["t", 222, 80, "1", "b", 30], ["t", 306, 80, "2", "b", 30], ["t", 390, 80, "?", "b", 30]]}],
+    ["So write how many cups fill the jug.", {"k": "own"}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the number after 29.",
+  "steps": [
+   "Say 27, 28, 29.",
+   "29 is 2 tens and 9 ones.",
+   "1 more one makes a new ten. Now there are 3 tens.",
+   "So the next number is 30."
+  ],
+  "why": "10 ones make 1 new ten.",
+  "say": [
+   "27, 28, 29 ...",
+   "1 more makes a new ten.",
+   "The next number is 30."
+  ],
+  "answer": "The next number is 30.",
+  "pic": {
+   "fp": "iys9c1",
+   "see": [
+    ["Point to 27, 28, 29. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
+    ["29 is 2 tens and 9 ones. Add 1 more.", [{"k": "own", "h": 120, "marks": [["ring", 133, 5, 62, 58]]}, {"k": "gk", "p": [["b10", 0, 2, 9, {"a": [0, 0, 1], "lab": "?"}]]}]],
+    ["So say the number after 29. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+   ]
+  },
+  "box": ["30"]
+ },
+ "pre-0": {
+  "goal": "We decide: what do we do first in the morning?",
+  "steps": [
+   "Look at bed: the sky is dark. It is night.",
+   "Look at wake up: the sun is up.",
+   "The morning starts when the sun is up.",
+   "So we wake up first. Circle wake up."
+  ],
+  "why": "First means before the other things.",
+  "say": [
+   "The sun is up.",
+   "First I wake up.",
+   "Later I go to bed."
+  ],
+  "answer": "We wake up first.",
+  "pic": {
+   "fp": "urxwp5",
+   "see": [
+    ["Point to each card. Say what you see.", {"k": "own", "marks": [["path", "M2,2 h128 v146 h-128 Z", "b"], ["path", "M139,2 h133 v146 h-133 Z", "b"]]}],
+    ["Morning: the sun is up. Night: the sky is dark. Look at each sky.", {"k": "own", "marks": [["ring", 86, 8, 34, 34], ["ring", 228, 5, 38, 38]]}],
+    ["So circle what we do first in the morning.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: what happens before school.",
+  "steps": [
+   "Before means earlier.",
+   "We eat breakfast at home.",
+   "Then we go to school.",
+   "So breakfast is before school. Circle breakfast."
+  ],
+  "why": "Before means it happens first.",
+  "say": [
+   "First I eat breakfast.",
+   "Then I go to school.",
+   "Breakfast is before school."
+  ],
+  "answer": "Breakfast is before school.",
+  "pic": {
+   "fp": "ogqt6f",
+   "make": [
+    ["Act out this card: eat breakfast.", {"k": "own", "crop": [0, 0, 180, 192]}],
+    ["Act out this card: go to school.", {"k": "own", "crop": [192, 0, 180, 192]}],
+    ["Put the cards in day order. Which is first?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}],
+    ["Find school on the day line. Before is on this side.", [{"k": "own", "h": 170, "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 0}]]}]],
+    ["Look at both cards. Which one is earlier?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["?", "school", "after"], {"now": 0}]]}]],
+    ["So circle what happens before school.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the order of the 3 pictures.",
+  "steps": [
+   "The day starts when we wake up.",
+   "We eat breakfast at home.",
+   "Then we go to school.",
+   "So write 1 for wake up, 2 for breakfast, 3 for school."
+  ],
+  "why": "First, next and last tell the order.",
+  "say": [
+   "First I wake up.",
+   "Next I eat breakfast.",
+   "Last I go to school."
+  ],
+  "answer": "Wake up is 1, breakfast is 2, school is 3.",
+  "pic": {
+   "fp": "22m0h9",
+   "make": [
+    ["Cut out the 3 cards. Act out each one.", {"k": "own"}],
+    ["Which one starts the day? Put it first.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 0}]]}]],
+    ["Which one is last? Put it at the end.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 2}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own"}],
+    ["Look at school and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M172,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["Look at wake up and breakfast. Which is first in the day?", {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["Look at school and breakfast. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M342,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"], ["t", 79, 203.5, "3", "b", 46], ["t", 249, 203.5, "1", "b", 46], ["t", 419, 203.5, "2", "b", 46]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: what we do after breakfast.",
+  "steps": [
+   "After means later.",
+   "We wake up. Then we eat breakfast.",
+   "We leave home when breakfast is finished.",
+   "So school is after breakfast. Circle school."
+  ],
+  "why": "After means it happens later.",
+  "say": [
+   "First I wake up.",
+   "Next I eat breakfast.",
+   "School is after breakfast."
+  ],
+  "answer": "School is after breakfast.",
+  "pic": {
+   "fp": "1t1xriu",
+   "make": [
+    ["Act out this card: wake up.", {"k": "own", "crop": [0, 0, 180, 192]}],
+    ["Act out this card: go to school.", {"k": "own", "crop": [192, 0, 180, 192]}],
+    ["Now act out: eat breakfast. What do you do next?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["before", "breakfast", "?"], {"now": 2}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}],
+    ["Find breakfast on the day line. After is on this side.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["before", "breakfast", "after"], {"now": 2}]]}]],
+    ["Look at both cards. Which one is later?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["before", "breakfast", "?"], {"now": 2}]]}]],
+    ["So circle what you do after breakfast.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Rashid's order right?",
+  "steps": [
+   "Bed has a dark sky. It is night.",
+   "Breakfast and school have the sun.",
+   "Breakfast is first. School is next. Bed is last.",
+   "So Rashid is not right. Circle False."
+  ],
+  "why": "The day starts with the sun and ends with bed.",
+  "say": [
+   "First breakfast.",
+   "Next school.",
+   "Last bed."
+  ],
+  "answer": "False. The right order is breakfast, school, then bed.",
+  "pic": {
+   "fp": "ieq326",
+   "make": [
+    ["Cut out the 3 cards. Act out each one.", {"k": "own"}],
+    ["Look at the sky on each card. Sun or moon?", {"k": "own", "marks": [["ring", 110, 10, 36, 36], ["ring", 280, 10, 40, 40], ["ring", 452, 10, 40, 40]]}],
+    ["Put your cards in day order. Which is last?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 2}]]}]]
+   ],
+   "see": [
+    ["This is Rashid's order. Read it: bed, breakfast, school.", {"k": "own", "crop": [0, 0, 506, 220], "marks": [["t", 79, 198, "1", "b", 34], ["t", 251, 198, "2", "b", 34], ["t", 423, 198, "3", "b", 34]]}],
+    ["Look at bed. Is the sky light or dark?", {"k": "own", "marks": [["path", "M2,2 h156 v171 h-156 Z", "b"]]}],
+    ["Look at breakfast and school. Light or dark?", {"k": "own", "marks": [["path", "M174,2 h156 v171 h-156 Z", "b"], ["path", "M346,2 h156 v171 h-156 Z", "b"]]}],
+    ["Rashid puts bed first. Does the day start with bed?", [{"k": "own", "marks": [["path", "M2,2 h156 v171 h-156 Z", "b"]]}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 0}]]}]],
+    ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: when we go to bed.",
+  "steps": [
+   "Look at the picture. The sky is dark.",
+   "We see the moon and stars.",
+   "In the morning and afternoon the sky is light.",
+   "So we go to bed in the evening. Circle evening."
+  ],
+  "why": "The sky helps us tell the time of day.",
+  "say": [
+   "The sky is dark.",
+   "I see the moon.",
+   "I go to bed in the evening."
+  ],
+  "answer": "We go to bed in the evening.",
+  "pic": {
+   "fp": "15go54y",
+   "make": [
+    ["Act out: go to bed.", {"k": "own"}],
+    ["What do you see in the sky then?", {"k": "own", "marks": [["ring", 112, 8, 46, 42]]}],
+    ["Put the picture by one of these words.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["morning", "afternoon", "evening"], {}]]}]]
+   ],
+   "see": [
+    ["Point to the picture. Say its name.", {"k": "own"}],
+    ["Look at the sky. Is it light or dark?", {"k": "own", "marks": [["ring", 112, 8, 46, 42]]}],
+    ["Read the 3 words. Which sky is the same?", [{"k": "own", "marks": [["ring", 112, 8, 46, 42]]}, {"k": "gk", "p": [["tbl", [["morning", "The sun comes up."], ["afternoon", "The sun is high."], ["evening", "The sky gets dark."]]]]}]],
+    ["So circle the word for bed.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["morning", "afternoon", "evening"]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: do we brush our teeth before or after bed?",
+  "steps": [
+   "Think about night time.",
+   "First we brush our teeth.",
+   "Then we go to bed.",
+   "So I brush my teeth before bed. Circle before."
+  ],
+  "why": "Before means it happens first.",
+  "say": [
+   "First I brush my teeth.",
+   "Then I go to bed.",
+   "I brush my teeth before bed."
+  ],
+  "answer": "I brush my teeth before bed.",
+  "pic": {
+   "fp": "1qi480j",
+   "make": [
+    ["Act out this card: brush your teeth.", {"k": "own", "crop": [0, 0, 180, 192]}],
+    ["Act out this card: go to bed.", {"k": "own", "crop": [192, 0, 180, 192]}],
+    ["It is night. Put the cards in order. Which is first?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}],
+    ["Read the day line: before bed, bed, after bed.", [{"k": "own", "h": 170, "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["before", "bed", "after"], {"now": 1}]]}]],
+    ["It is night. Which is first: brush your teeth or sleep?", [{"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]],
+    ["So circle the word: before or after.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "I brush my teeth ? bed.", "k", 30], ["opt", ["before", "after"]]]}]]
+   ]
+  },
+  "fill": ["before"]
+ },
+ "youdo-0": {
+  "goal": "We find: what happens first.",
+  "steps": [
+   "Look at both pictures.",
+   "We are in bed when the day starts.",
+   "We cannot go to school asleep.",
+   "So wake up happens first. Circle wake up."
+  ],
+  "why": "First means before the other thing.",
+  "say": [
+   "First I wake up.",
+   "Then I go to school.",
+   "Wake up is first."
+  ],
+  "answer": "Wake up happens first.",
+  "pic": {
+   "fp": "1kmat6l",
+   "make": [
+    ["Act out this card: go to school.", {"k": "own", "crop": [0, 0, 180, 192]}],
+    ["Act out this card: wake up.", {"k": "own", "crop": [192, 0, 180, 192]}],
+    ["Put the cards in day order. Which is first?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}],
+    ["Look at wake up. Where are you?", {"k": "own", "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]}],
+    ["Look at school. Can you go there asleep?", {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"]]}],
+    ["So circle what happens first.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"]]},
+    [{"k": "own", "marks": [["ring", 193, 1, 177, 191]], "h": 260}, {"k": "gk", "p": [["trk", ["first: wake up", "next: school"], {}]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the order of the 3 pictures.",
+  "steps": [
+   "The day starts when we wake up.",
+   "We eat breakfast at home.",
+   "Then we go to school.",
+   "So write 1 for wake up, 2 for breakfast, 3 for school."
+  ],
+  "why": "First, next and last tell the order.",
+  "say": [
+   "First I wake up.",
+   "Next I eat breakfast.",
+   "Last I go to school."
+  ],
+  "answer": "Breakfast is 2, school is 3, wake up is 1.",
+  "pic": {
+   "fp": "22m0h9",
+   "make": [
+    ["Cut out the 3 cards. Act out each one.", {"k": "own"}],
+    ["Which one starts the day? Put it first.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 0}]]}]],
+    ["Which one is last? Put it at the end.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 2}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own"}],
+    ["Look at breakfast and school. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M172,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["Look at school and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["Look at breakfast and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M342,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"], ["t", 79, 203.5, "2", "b", 46], ["t", 249, 203.5, "3", "b", 46], ["t", 419, 203.5, "1", "b", 46]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: do we eat breakfast before or after school?",
+  "steps": [
+   "Think about the morning.",
+   "First we eat breakfast.",
+   "Then we go to school.",
+   "So I eat breakfast before school. Circle before."
+  ],
+  "why": "Before means it happens first.",
+  "say": [
+   "First I eat breakfast.",
+   "Then I go to school.",
+   "I eat breakfast before school."
+  ],
+  "answer": "I eat breakfast before school.",
+  "pic": {
+   "fp": "2uyn2w",
+   "make": [
+    ["Act out this card: eat breakfast.", {"k": "own", "crop": [0, 0, 180, 192]}],
+    ["Act out this card: go to school.", {"k": "own", "crop": [192, 0, 180, 192]}],
+    ["Put the cards in day order. Which is first?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}],
+    ["Read the day line: before school, school, after school.", [{"k": "own", "h": 170, "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 1}]]}]],
+    ["Which one happens first in the day?", [{"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]],
+    ["So circle the word: before or after.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "I eat breakfast ? school.", "k", 30], ["opt", ["before", "after"]]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    2,
+    3
+   ]
+  },
+  "fill": ["before"]
+ },
+ "youdo-2": {
+  "goal": "We find: when we eat breakfast.",
+  "steps": [
+   "Look at the picture. The sun is up.",
+   "Breakfast is the first food of the day.",
+   "The day starts when the sun comes up.",
+   "So we eat breakfast in the morning. Circle morning."
+  ],
+  "why": "The morning is the start of the day.",
+  "say": [
+   "The sun comes up.",
+   "The day starts.",
+   "I eat breakfast in the morning."
+  ],
+  "answer": "We eat breakfast in the morning.",
+  "pic": {
+   "fp": "101r74i",
+   "make": [
+    ["Act out: eat breakfast.", {"k": "own"}],
+    ["What do you see in the sky then?", {"k": "own", "marks": [["ring", 114, 8, 46, 42]]}],
+    ["Put the picture by one of these words.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["morning", "afternoon", "evening"], {}]]}]]
+   ],
+   "see": [
+    ["Point to the picture. Say its name.", {"k": "own"}],
+    ["You just woke up. What is the sun doing?", {"k": "own", "marks": [["ring", 114, 8, 46, 42]]}],
+    ["Read the 3 words. Which sky is the same?", [{"k": "own", "marks": [["ring", 114, 8, 46, 42]]}, {"k": "gk", "p": [["tbl", [["morning", "The sun comes up."], ["afternoon", "The sun is high."], ["evening", "The sky gets dark."]]]]}]],
+    ["So circle the word for breakfast.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["morning", "afternoon", "evening"]]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is Khawla right?",
+  "steps": [
+   "Khawla puts school first and wake up next.",
+   "We are in bed when the day starts.",
+   "First we wake up. Then we go to school.",
+   "So Khawla is not right. Circle False."
+  ],
+  "why": "Before means it happens first.",
+  "say": [
+   "First I wake up.",
+   "Then I go to school.",
+   "Khawla is not right."
+  ],
+  "answer": "False. I wake up before I go to school.",
+  "pic": {
+   "fp": "1yby0r2",
+   "make": [
+    ["Act out this card: go to school.", {"k": "own", "crop": [0, 0, 148, 167]}],
+    ["Act out this card: wake up.", {"k": "own", "crop": [162, 0, 148, 167]}],
+    ["Put the cards in day order. Which is first?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]]
+   ],
+   "see": [
+    ["Read what Khawla says. Khawla puts school first.", [{"k": "own", "marks": [["path", "M2,2 h146 v163 h-146 Z", "b"]]}, {"k": "gk", "p": [["t", "I go to school before I wake up.", "k", 28]]}]],
+    ["Look at wake up. Where are you?", {"k": "own", "marks": [["path", "M162,2 h150 v163 h-150 Z", "b"]]}],
+    ["Look at school. Can you go there asleep?", {"k": "own", "marks": [["path", "M2,2 h146 v163 h-146 Z", "b"]]}],
+    ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the things we do in the morning.",
+  "steps": [
+   "A is wake up. The sun is up: morning.",
+   "B is bed. The sky is dark: evening.",
+   "C is breakfast: morning.",
+   "D is go to school: morning.",
+   "So circle A, C and D."
+  ],
+  "why": "The morning is the start of the day. The sun is up.",
+  "say": [
+   "I wake up in the morning.",
+   "I eat breakfast. I go to school.",
+   "I go to bed in the evening."
+  ],
+  "answer": "A, C and D: wake up, breakfast and school.",
+  "pic": {
+   "fp": "13sd0rz",
+   "make": [
+    ["Cut out the 4 cards. Act out each one.", {"k": "own", "crop": [-2, -2, 642.0, 180.0]}],
+    ["Look at the sky on each card. Sun or moon?", {"k": "own", "marks": [["ring", 102, 5, 40, 40], ["ring", 264, 5, 40, 40], ["ring", 426, 5, 40, 40], ["ring", 588, 5, 40, 40]], "crop": [-2, -2, 642.0, 180.0]}],
+    ["Make 2 piles: morning and evening.", [{"k": "own", "crop": [-2, -2, 642.0, 180.0]}, {"k": "gk", "p": [["tbl", [["morning", "evening"], ["?", "?"]]]]}]]
+   ],
+   "see": [
+    ["Look at A: wake up. Morning or evening?", {"k": "own", "marks": [["path", "M1,2 h146 v172 h-146 Z", "b"]], "crop": [-2, -2, 642.0, 180.0]}],
+    ["Look at B: bed. Morning or evening?", {"k": "own", "marks": [["path", "M163,2 h146 v172 h-146 Z", "b"]], "crop": [-2, -2, 642.0, 180.0]}],
+    ["Look at C: breakfast. Morning or evening?", {"k": "own", "marks": [["path", "M325,2 h146 v172 h-146 Z", "b"]], "crop": [-2, -2, 642.0, 180.0]}],
+    ["Look at D: school. Morning or evening?", {"k": "own", "marks": [["path", "M487,2 h146 v172 h-146 Z", "b"]], "crop": [-2, -2, 642.0, 180.0]}],
+    ["So circle all the morning cards.", {"k": "own", "crop": [-2, -2, 642.0, 180.0]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the order of the 3 pictures.",
+  "steps": [
+   "The day starts when we wake up.",
+   "We play in the day.",
+   "The sky is dark when we go to bed.",
+   "So write 1 for wake up, 2 for play, 3 for bed."
+  ],
+  "why": "The day starts with the sun and ends with bed.",
+  "say": [
+   "First I wake up.",
+   "Next I play.",
+   "Last I go to bed."
+  ],
+  "answer": "Bed is 3, play is 2, wake up is 1.",
+  "pic": {
+   "fp": "22m0h9",
+   "make": [
+    ["Cut out the 3 cards. Act out each one.", {"k": "own"}],
+    ["Which one starts the day? Put it first.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 0}]]}]],
+    ["Which one is last? Put it at the end.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 2}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own"}],
+    ["Look at bed and play. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M172,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["Look at play and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["Look at bed and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
+    ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M342,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"], ["t", 79, 203.5, "3", "b", 46], ["t", 249, 203.5, "2", "b", 46], ["t", 419, 203.5, "1", "b", 46]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: what do I do after school?",
+  "steps": [
+   "After means later.",
+   "School is finished. We go home.",
+   "Think of one thing you do next.",
+   "So draw it. One answer is: After school, I play."
+  ],
+  "why": "After means it happens later.",
+  "say": [
+   "School is finished.",
+   "After school, I play.",
+   "After school, I read."
+  ],
+  "answer": "Many answers: play, read or eat dinner.",
+  "pic": {
+   "fp": "1qtmvkg",
+   "make": [
+    ["Act out: school is finished. Go home.", {"k": "gk", "p": [["row", ["em", "🏫", "school"], ["em", "🏠", "home"]]]}],
+    ["Act out one thing you do next.", [{"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 2}]]}, {"k": "gk", "p": [["t", "After school, I ?", "k", 30]]}]]
+   ],
+   "see": [
+    ["Look at the empty box. Your picture is for after school. After means later.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 2}]]}]],
+    ["Think of ideas. What do you do after school?", {"k": "gk", "p": [["row", ["em", "⚽", "play", 70], ["em", "📖", "read", 70], ["em", "🍽️", "eat dinner", 70], ["em", "❓", "your idea", 70]]]}],
+    ["Choose one. Say the sentence.", {"k": "gk", "p": [["row", ["em", "⚽", "play", 70], ["em", "📖", "read", 70], ["em", "🍽️", "eat dinner", 70], ["em", "❓", "your idea", 70]], ["t", "After school, I ?", "k", 30]]}],
+    ["So draw your picture in the box.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 2}]]}],
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 2}]]}],
+    {"k": "gk", "p": [["row", ["em", "⚽", "play", 70], ["em", "📖", "read", 70], ["em", "🍽️", "eat dinner", 70], ["em", "❓", "your idea", 70]]]},
+    [{"k": "own", "marks": [["t", 150, 120, "🌳", "k", 130], ["t", 290, 130, "🏃", "k", 130], ["t", 420, 170, "⚽", "k", 64], ["t", 505, 60, "☀️", "k", 64]]}, {"k": "gk", "p": [["t", "After school, I play.", "b", 32]]}]
+   ]
+  },
+  "note": "Any activity that comes after school is right."
+ },
+ "exit-1": {
+  "goal": "We find: the order of the 3 pictures.",
+  "steps": [
+   "The day starts when we wake up.",
+   "We eat breakfast in the morning.",
+   "The sky is dark when we go to bed.",
+   "So write 1 for wake up, 2 for breakfast, 3 for bed."
+  ],
+  "why": "The day starts with the sun and ends with bed.",
+  "say": [
+   "First I wake up.",
+   "Next I eat breakfast.",
+   "Last I go to bed."
+  ],
+  "answer": "Bed is 3, breakfast is 2, wake up is 1.",
+  "pic": {
+   "fp": "22m0h9",
+   "make": [
+    ["Cut out the 3 cards. Act out each one.", {"k": "own"}],
+    ["Which one starts the day? Put it first.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 0}]]}]],
+    ["Which one is last? Put it at the end.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?", "last ?"], {"now": 2}]]}]]
+   ],
+   "see": [
+    ["Point to each card. Say its name.", {"k": "own"}],
+    ["Look at bed and breakfast. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h137 v149.5 h-137 Z", "b"], ["path", "M152,2 h137 v149.5 h-137 Z", "b"]]}],
+    ["Look at breakfast and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M152,2 h137 v149.5 h-137 Z", "b"], ["path", "M302,2 h137 v149.5 h-137 Z", "b"]]}],
+    ["Look at bed and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h137 v149.5 h-137 Z", "b"], ["path", "M302,2 h137 v149.5 h-137 Z", "b"]]}],
+    ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M35,156.5 h68 v60 h-68 Z", "b"], ["path", "M185,156.5 h68 v60 h-68 Z", "b"], ["path", "M335,156.5 h68 v60 h-68 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M302,2 h137 v149.5 h-137 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M152,2 h137 v149.5 h-137 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h137 v149.5 h-137 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M35,156.5 h68 v60 h-68 Z", "b"], ["path", "M185,156.5 h68 v60 h-68 Z", "b"], ["path", "M335,156.5 h68 v60 h-68 Z", "b"], ["t", 69, 186.5, "3", "b", 46], ["t", 219, 186.5, "2", "b", 46], ["t", 369, 186.5, "1", "b", 46]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: what I do before school.",
+  "steps": [
+   "Look at the 2 pictures: wake up and go to bed.",
+   "Think: what do I do before school?",
+   "The sun comes up in the morning. School comes after that.",
+   "So circle wake up. I wake up before school."
+  ],
+  "why": "I wake up in the morning, then I go to school. I go to bed at night, after school.",
+  "say": [
+   "First I wake up.",
+   "Then I go to school.",
+   "I wake up before school."
+  ],
+  "answer": "wake up",
+  "keep": [{"k": "own", "marks": []}, {"k": "gk", "p": [["trk", ["?", "school"], {}], ["t", "What comes before school?", "n", 30]]}, {"k": "own", "marks": [["ring", 94, 6, 38, 38]]}, [{"k": "own", "marks": [["ring", -4, -4, 142, 164]], "h": 220, "crop": [-8, -8, 310, 174]}, {"k": "gk", "p": [["trk", ["wake up", "school"], {}]]}]]
+ }
+}

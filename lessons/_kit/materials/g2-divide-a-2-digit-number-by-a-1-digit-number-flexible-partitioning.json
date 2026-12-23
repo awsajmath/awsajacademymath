@@ -62,18 +62,24 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "20 cubes leave 2 over: not a multiple.",
+   "example": "Make towers of 3 from 12 cubes.",
    "sources": [
     "Warm-up 3",
     "Check 5",
-    "You Do (slide 25)"
+    "Check 7",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "1 · ★",
+    "... 9 more"
    ]
   },
   {

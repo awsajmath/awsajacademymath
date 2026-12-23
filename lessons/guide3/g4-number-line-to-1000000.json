@@ -111,20 +111,20 @@
   },
   {
    "n": 13,
-   "say": "Find the midpoint, then see if the arrow is near it.",
+   "say": "Find the midpoint. Is the arrow to the left or the right of it?",
    "ask": "About what number is at the arrow?",
    "look_for": {
-    "right": "about 35,000",
+    "right": "about 35,500",
     "mistake": "Writes 30,000: reads the mark, not the space."
    }
   },
   {
    "n": 14,
    "say": "Count the spaces with your finger.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Eman right?",
    "look_for": {
     "right": "False. 1,000,000 ÷ 5 = 200,000. The arrow is at 600,000.",
-    "mistake": "Agrees with Tiny: counts the marks."
+    "mistake": "Agrees with Eman: counts the marks."
    }
   },
   {
@@ -183,10 +183,10 @@
   },
   {
    "n": 21,
-   "say": "Find the midpoint, then see if the arrow is near it.",
+   "say": "Find the midpoint. Is the arrow to the left or the right of it?",
    "ask": "About what number is at the arrow?",
    "look_for": {
-    "right": "about 35,000",
+    "right": "about 35,500",
     "mistake": "Writes 30,000: reads the mark, not the space."
    }
   },
@@ -265,10 +265,10 @@
   {
    "n": 30,
    "say": "Count the spaces with your finger.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Eman right?",
    "look_for": {
     "right": "False. 1,000,000 ÷ 5 = 200,000. The arrow is at 600,000.",
-    "mistake": "Agrees with Tiny: counts the marks."
+    "mistake": "Agrees with Eman: counts the marks."
    }
   }
  ]

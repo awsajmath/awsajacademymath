@@ -1,0 +1,476 @@
+{
+ "pre-2": {
+  "goal": "We find: 3 + 4 = ?",
+  "steps": [
+   "Start at 4, the bigger number.",
+   "Count on 3: 5, 6, 7.",
+   "So 3 + 4 = 7."
+  ],
+  "why": "4 and 3 more make 7.",
+  "say": [
+   "Start at 4.",
+   "Count on 3.",
+   "3 + 4 = 7."
+  ],
+  "answer": "3 + 4 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 7 cm.",
+   "4 sides of 7 cm: 4 × 7.",
+   "Count in 7s, 4 jumps: 7, 14, 21.",
+   "So 4 × 7 = 28. The perimeter is 28 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 7 is 4 × 7.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 7s, 4 jumps.",
+   "The perimeter is 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 486 rounded to the nearest 10.",
+  "steps": [
+   "486 is between 480 and 490.",
+   "Mark halfway: 485.",
+   "486 is after halfway.",
+   "486 is nearer 490 than 480.",
+   "So 486 rounds to 490."
+  ],
+  "why": "486 is after halfway, 485, so it is nearer 490.",
+  "say": [
+   "486 is between 480 and 490.",
+   "It is after halfway.",
+   "486 rounds to 490."
+  ],
+  "answer": "486 rounds to 490."
+ },
+ "exit-0": {
+  "goal": "We find: the difference between 5 and −4.",
+  "steps": [
+   "Mark 5 and −4 on the number line.",
+   "Jump to 0. From −4 to 0 is 4.",
+   "From 0 to 5 is 5.",
+   "Write the 2 counts in the boxes. Add them: 4 + 5.",
+   "So 4 + 5 = 9. The difference is 9."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "4 + 5 = 9."
+  ],
+  "answer": "4 + 5 = 9. The difference is 9.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]]}, {"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"]]}, {"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, {"k": "gk", "p": [["eq", "4 + 5 = [?]", 34]]}], [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, {"k": "gk", "p": [["eq", "4 + 5 = {b:9}", 34], ["eq", "difference = {b:9}", 34]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the difference between −11 and −7.",
+  "steps": [
+   "Mark −11 and −7 on the number line.",
+   "Both are below 0. Do not cross 0.",
+   "Count the jumps from −11 to −7, 1 at a time.",
+   "So −10, −9, −8, −7: 4 jumps. The difference is 4."
+  ],
+  "why": "Both numbers are on the same side of 0. We count the jumps between them.",
+  "say": [
+   "Both are below 0.",
+   "I count the jumps.",
+   "The difference is 4."
+  ],
+  "answer": "The difference is 4."
+ },
+ "ido-0": {
+  "goal": "We find: the difference between 3 and −2.",
+  "steps": [
+   "Mark 3 and −2 on the number line.",
+   "Jump to 0. Count the jumps from −2 to 0: 2 jumps.",
+   "Count the jumps from 0 to 3: 3 jumps.",
+   "Add the 2 counts: 2 + 3.",
+   "So 2 + 3 = 5. It is 5 jumps. The difference is 5."
+  ],
+  "why": "The difference is how many jumps apart the 2 numbers are.",
+  "say": [
+   "I count the jumps.",
+   "To 0, then from 0.",
+   "The difference is 5."
+  ],
+  "answer": "5 jumps. The difference is 5."
+ },
+ "ido-1": {
+  "goal": "We find: the difference between 9 and −8.",
+  "steps": [
+   "Mark 9 and −8 on the number line.",
+   "Jump to 0. From −8 to 0 is 8.",
+   "From 0 to 9 is 9.",
+   "Add the 2 parts: 8 + 9.",
+   "So 8 + 9 = 17. The difference is 17."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "8 + 9 = 17."
+  ],
+  "answer": "8 + 9 = 17. The difference is 17."
+ },
+ "ido-2": {
+  "goal": "We find: how many degrees warmer London is than Moscow.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 8 and −7.",
+   "Mark 8 and −7 on the thermometer.",
+   "Jump to 0. From −7 to 0 is 7 degrees. From 0 to 8 is 8 degrees.",
+   "Add the 2 parts: 7 + 8.",
+   "So 7 + 8 = 15. London is 15 °C warmer."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "7 + 8 = 15."
+  ],
+  "answer": "London is 15 °C warmer (7 + 8 = 15)."
+ },
+ "pre-0": {
+  "goal": "We find: the missing number between −4 and −2.",
+  "steps": [
+   "−5, −4, ?, −2, −1, 0: the numbers go up 1 for each box.",
+   "Count up 1 from −4.",
+   "So −5, −4, −3, −2. The missing number is −3."
+  ],
+  "why": "Each number is 1 more than the one before, even past 0.",
+  "say": [
+   "I count 1 at a time.",
+   "Left of 0 is negative.",
+   "The number is −3."
+  ],
+  "answer": "−3"
+ },
+ "wedo-0": {
+  "goal": "We find: the difference between −1 and 2.",
+  "steps": [
+   "Mark −1 and 2 on the number line.",
+   "Jump to 0. From −1 to 0 is 1.",
+   "From 0 to 2 is 2.",
+   "Add the 2 parts: 1 + 2.",
+   "So 1 + 2 = 3. The difference is 3."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "1 + 2 = 3."
+  ],
+  "answer": "The difference is 3."
+ },
+ "wedo-1": {
+  "goal": "We find: the difference between −5 and 7.",
+  "steps": [
+   "Mark −5 and 7 on the number line.",
+   "Jump to 0. From −5 to 0 is 5.",
+   "From 0 to 7 is 7.",
+   "Add the 2 parts: 5 + 7.",
+   "So 5 + 7 = 12. The difference is 12."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "5 + 7 = 12."
+  ],
+  "answer": "5 + 7 = 12. The difference is 12.",
+  "keep": [{"k": "line", "lo": -6, "hi": 8, "pts": [[-5, "", "r"], [7, "", "b"]], "jumps": []}, {"k": "line", "lo": -6, "hi": 8, "pts": [[-5, "", "r"], [7, "", "b"]], "jumps": [[-5, 0, "5"]]}, {"k": "line", "lo": -6, "hi": 8, "pts": [[-5, "", "r"], [7, "", "b"]], "jumps": [[-5, 0, "5"], [0, 7, "7"]]}, [{"k": "line", "lo": -6, "hi": 8, "pts": [[-5, "", "r"], [7, "", "b"]], "jumps": [[-5, 0, "5"], [0, 7, "7"]]}, {"k": "eq", "rows": ["5 + 7 = ?"]}], [{"k": "line", "lo": -6, "hi": 8, "pts": [[-5, "", "r"], [7, "", "b"]], "jumps": [[-5, 0, "5"], [0, 7, "7"]]}, {"k": "eq", "rows": ["5 + 7 = 12"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: the difference between 2 and −3.",
+  "steps": [
+   "Mark 2 and −3 on the number line.",
+   "Jump to 0. From −3 to 0 is 3.",
+   "From 0 to 2 is 2.",
+   "Add the 2 parts: 3 + 2.",
+   "So 3 + 2 = 5. The difference is 5."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "3 + 2 = 5."
+  ],
+  "answer": "The difference is 5."
+ },
+ "youdo-1": {
+  "goal": "We find: the difference between −2 and 5.",
+  "steps": [
+   "Mark −2 and 5 on the number line.",
+   "Jump to 0. From −2 to 0 is 2.",
+   "From 0 to 5 is 5.",
+   "Add the 2 parts: 2 + 5.",
+   "So 2 + 5 = 7. The difference is 7."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "2 + 5 = 7."
+  ],
+  "answer": "The difference is 7."
+ },
+ "youdo-2": {
+  "goal": "We find: the difference between 3 and −3.",
+  "steps": [
+   "Mark 3 and −3 on the number line.",
+   "Jump to 0. From −3 to 0 is 3.",
+   "From 0 to 3 is 3.",
+   "Add the 2 parts: 3 + 3.",
+   "So 3 + 3 = 6. The difference is 6."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "3 + 3 = 6."
+  ],
+  "answer": "The difference is 6."
+ },
+ "youdo-3": {
+  "goal": "We find: the difference between 8 and −4.",
+  "steps": [
+   "Mark 8 and −4 on the number line.",
+   "Jump to 0. From −4 to 0 is 4.",
+   "From 0 to 8 is 8.",
+   "Add the 2 parts: 4 + 8.",
+   "So 4 + 8 = 12. The difference is 12."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "4 + 8 = 12."
+  ],
+  "answer": "4 + 8 = 12. The difference is 12."
+ },
+ "youdo-4": {
+  "goal": "We find: how many floors up from floor −3 to floor 18.",
+  "steps": [
+   "Read the story two times.",
+   "Circle −3 and 18.",
+   "Mark −3 and 18 on the number line.",
+   "Jump to 0. From −3 to 0 is 3 floors. From 0 to 18 is 18 floors.",
+   "Add the 2 parts: 3 + 18.",
+   "So 3 + 18 = 21. It is 21 floors up."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "3 + 18 = 21."
+  ],
+  "answer": "21 floors up (3 + 18 = 21).",
+  "keep": [{"k": "story", "nums": ["car park", "flat"], "q": "How many floors up is it?"}, {"k": "story", "nums": ["floor −3", "floor 18"], "q": "How many floors up is it?"}, {"k": "line", "lo": -4, "hi": 19, "pts": [[-3, "", "r"], [18, "", "b"]], "jumps": [], "vert": true, "lab": [-3, 0, 5, 10, 15, 18]}, {"k": "line", "lo": -4, "hi": 19, "pts": [[-3, "", "r"], [18, "", "b"]], "jumps": [[-3, 0, "3"], [0, 18, "18"]], "vert": true, "lab": [-3, 0, 5, 10, 15, 18]}, [{"k": "line", "lo": -4, "hi": 19, "pts": [[-3, "", "r"], [18, "", "b"]], "jumps": [[-3, 0, "3"], [0, 18, "18"]], "vert": true, "lab": [-3, 0, 5, 10, 15, 18]}, {"k": "eq", "rows": ["3 + 18 = ?"]}], [{"k": "line", "lo": -4, "hi": 19, "pts": [[-3, "", "r"], [18, "", "b"]], "jumps": [[-3, 0, "3"], [0, 18, "18"]], "vert": true, "lab": [-3, 0, 5, 10, 15, 18]}, {"k": "eq", "rows": ["3 + 18 = 21"]}]],
+  "seePics": [-1, -1, -1, -1, [{"k": "line", "lo": -4, "hi": 19, "pts": [[-3, "", "r"], [18, "", "b"]], "jumps": [[-3, 0, "3"], [0, 18, "18"]], "vert": true, "lab": [-3, 0, 5, 10, 15, 18]}, {"k": "eq", "rows": ["3 + 18 = ?"]}], {"k": "eq", "rows": ["floors up: ?"]}]
+ },
+ "youdo-6": {
+  "goal": "We find: the difference between −32 and 65.",
+  "steps": [
+   "Mark −32 and 65 on the number line.",
+   "Jump to 0. From −32 to 0 is 32.",
+   "From 0 to 65 is 65.",
+   "Add the 2 parts: 32 + 65.",
+   "So 32 + 65 = 97. The difference is 97."
+  ],
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "say": [
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "32 + 65 = 97."
+  ],
+  "answer": "32 + 65 = 97. The difference is 97.",
+  "keep": [{"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"], [0, 65, "65"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, [{"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"], [0, 65, "65"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "eq", "rows": ["32 + 65 = ?"]}], [{"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"], [0, 65, "65"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "eq", "rows": ["32 + 65 = 97"]}]],
+  "seePics": [-1, -1, [{"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"], [0, 65, "65"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "eq", "rows": ["32 + 65 = ?"]}], {"k": "eq", "rows": ["difference: ?"]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: which choice is the difference between −11 and −7.",
+  "steps": [
+   "Mark −11 and −7 on the number line.",
+   "Both are below 0. Do not cross 0.",
+   "Count the jumps from −11 to −7, 1 at a time.",
+   "Find your answer in the list.",
+   "So −10, −9, −8, −7: 4 jumps. Circle a) 4."
+  ],
+  "why": "Both numbers are on the same side of 0. We count the jumps between them.",
+  "say": [
+   "Both are below 0.",
+   "I count the jumps.",
+   "Circle a) 4."
+  ],
+  "answer": "a) 4",
+  "keep": [{"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4}, {"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": []}, {"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [], "shade": [[-12, 0, "b"]]}, {"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [[-11, -10, "1"], [-10, -9, "2"], [-9, -8, "3"], [-8, -7, "?"]]}, [{"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [[-11, -10, "1"], [-10, -9, "2"], [-9, -8, "3"], [-8, -7, "?"]]}, {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4}], [{"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [[-11, -10, "1"], [-10, -9, "2"], [-9, -8, "3"], [-8, -7, "4"]]}, {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4, "now": [0]}]],
+  "seePics": [-1, -1, [{"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [[-11, -10, "1"], [-10, -9, "2"], [-9, -8, "3"], [-8, -7, "?"]]}, {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4}], {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4}]
+ },
+ "warm-1": {
+  "goal": "We find: which fraction is bigger, 3/8 or 5/8.",
+  "steps": [
+   "Both fractions are eighths. The parts are the same size.",
+   "3/8 has 3 parts. 5/8 has 5 parts.",
+   "5 parts are more than 3 parts.",
+   "So 5/8 is bigger. Circle 5/8."
+  ],
+  "why": "When the parts are the same size, more parts make a bigger fraction.",
+  "say": [
+   "The parts are the same size.",
+   "5 parts are more than 3."
+  ],
+  "answer": "5/8 is bigger.",
+  "pic": {
+   "fp": "1szb0so",
+   "see": [
+    ["Draw 2 bars of the same size. Cut each bar into 8 equal parts.", {"k": "frac", "items": [[0, 8, "3/8"], [0, 8, "5/8"]]}],
+    ["Shade 3 parts for 3/8 and 5 parts for 5/8.", {"k": "frac", "items": [[3, 8, "3/8"], [5, 8, "5/8", "g"]]}],
+    ["So circle the fraction with the longer shaded part.", {"k": "frac", "items": [[3, 8, "3/8"], [5, 8, "5/8", "g"]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the pair with a difference of 10.",
+  "steps": [
+   "b) −4 to 0 is 4. 0 to 10 is 10. 4 + 10 = 14. No.",
+   "c) 4 to 6 is 2. No.",
+   "d) −5 to 0 is 5. 0 to 4 is 4. 5 + 4 = 9. No.",
+   "a) −4 to 0 is 4. 0 to 6 is 6. Add the 2 jumps.",
+   "So 4 + 6 = 10. Circle a) −4 and 6."
+  ],
+  "why": "The difference is how far apart the numbers are. Jump to 0, then jump on.",
+  "say": [
+   "Jump to 0 first.",
+   "Then jump on.",
+   "Add the 2 jumps."
+  ],
+  "answer": "a) −4 and 6.",
+  "pic": {
+   "fp": "1nunvt1",
+   "make": [
+    ["Make a floor number line. Stand on −4. Walk to 0. Count your steps.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-4], [0]], "jumps": [[-4, 0, "4"]]}],
+    ["Now walk from 0 to 6. Count your steps. Add the 2 walks.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-4], [6]], "jumps": [[-4, 0, "4"], [0, 6, "6"]]}],
+    ["Try 4 and 6. Both are on the same side of 0. One walk is enough.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[4], [6]], "jumps": [[4, 6, "2"]]}],
+    ["Walk the other pairs the same way. Which pair needs 10 steps?", {"k": "cards", "items": ["−4 and 6", "−4 and 10", "4 and 6", "−5 and 4"], "w": 2}]
+   ],
+   "see": [
+    ["a) −4 and 6. Jump to 0, then jump on. Add the 2 jumps.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-4], [6]], "jumps": [[-4, 0, "4"], [0, 6, "6"]]}],
+    ["b) −4 and 10. The jumps are 4 and 10. Add them.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-4], [10]], "jumps": [[-4, 0, "4"], [0, 10, "10"]]}],
+    ["c) 4 and 6. Both are more than 0. The difference is only 1 small jump.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[4], [6]], "jumps": [[4, 6, "2"]]}],
+    ["d) −5 and 4. The jumps are 5 and 4. Add them.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-5], [4]], "jumps": [[-5, 0, "5"], [0, 4, "4"]]}],
+    ["So add the 2 jumps in each row, or read the 1 jump. Circle the pair that makes 10.", {"k": "tab", "head": ["pair", "jumps"], "rows": [["−4 and 6", "4 + 6"], ["−4 and 10", "4 + 10"], ["4 and 6", "2"], ["−5 and 4", "5 + 4"]]}]
+   ],
+   "write": [
+    {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-4], [10]], "jumps": [[-4, 0, "4"], [0, 10, "10"]]},
+    {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[4], [6]], "jumps": [[4, 6, "2"]]},
+    {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-5], [4]], "jumps": [[-5, 0, "5"], [0, 4, "4"]]},
+    {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-4], [6]], "jumps": [[-4, 0, "4"], [0, 6, "6"]]},
+    {"k": "tab", "head": ["Pair", "Add the jumps"], "rows": [["a) −4 and 6", "4 + 6 = 10"], ["b) −4 and 10", "4 + 10 = 14"], ["c) 4 and 6", "2"], ["d) −5 and 4", "5 + 4 = 9"]], "hr": [0], "ring": [[0, 0]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a faster way to find the difference between 54 and −47.",
+  "steps": [
+   "Jump from 54 to 0. That is 54.",
+   "Jump from 0 to −47. That is 47.",
+   "2 big jumps are faster than many jumps of 1. Add them.",
+   "So 54 + 47 = 101. The difference is 101."
+  ],
+  "why": "0 is between the numbers. The distance to 0 and the distance from 0 make the whole difference.",
+  "say": [
+   "Jump to 0.",
+   "Jump from 0.",
+   "Add the 2 jumps."
+  ],
+  "answer": "Jump to 0 and from 0: 54 + 47 = 101.",
+  "pic": {
+   "fp": "o150h3",
+   "make": [
+    ["Try a small one: 3 to −2. Walk back in 1s on a floor line. Count: 5 steps.", {"k": "line", "lo": -3, "hi": 4, "step": 1, "pts": [[3], [-2]], "jumps": [[3, 2, "1"], [2, 1, "1"], [1, 0, "1"], [0, -1, "1"], [-1, -2, "1"]]}],
+    ["Now use only 2 jumps. Jump 3 to 0. Jump 2 more to −2.", {"k": "line", "lo": -3, "hi": 4, "step": 1, "pts": [[3], [-2]], "jumps": [[3, 0, "3"], [0, -2, "2"]]}],
+    ["Which way is faster? Count the jumps. Do you land in the same place?", [{"k": "line", "lo": -3, "hi": 4, "step": 1, "pts": [[3], [-2]], "jumps": [[3, 2, "1"], [2, 1, "1"], [1, 0, "1"], [0, -1, "1"], [-1, -2, "1"]]}, {"k": "line", "lo": -3, "hi": 4, "step": 1, "pts": [[3], [-2]], "jumps": [[3, 0, "3"], [0, -2, "2"]]}]]
+   ],
+   "see": [
+    ["Mark 54 and −47. They are on different sides of 0.", {"k": "line", "lo": -60, "hi": 60, "step": 10, "lab": 20, "pts": [[54, "54"], [-47, "−47", "b"]]}],
+    ["Counting in 1s is slow. Jump from 54 to 0. That is 54.", {"k": "line", "lo": -60, "hi": 60, "step": 10, "lab": 20, "pts": [[54, "54"], [-47, "−47", "b"]], "jumps": [[54, 0, "54", "b"]]}],
+    ["Jump from 0 to −47. That is 47.", {"k": "line", "lo": -60, "hi": 60, "step": 10, "lab": 20, "pts": [[54, "54"], [-47, "−47", "b"]], "jumps": [[54, 0, "54", "b"], [0, -47, "47", "b"]]}],
+    ["So put the 2 jumps together. Find 54 + 47.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [54, "54", "g"]], "top": "?"}]}]
+   ]
+  },
+  "fill": ["101"]
+ },
+ "pre-1": {
+  "goal": "We find: how many jumps from 2 to 6.",
+  "steps": [
+   "Start at 2. Do not count it.",
+   "2 to 3 is jump 1. 3 to 4 is jump 2. 4 to 5 is jump 3.",
+   "So 5 to 6 is jump 4. There are 4 jumps."
+  ],
+  "why": "We count the jumps, not the numbers.",
+  "say": [
+   "Start at 2.",
+   "1, 2, 3, 4.",
+   "4 jumps."
+  ],
+  "answer": "There are 4 jumps from 2 to 6.",
+  "pic": {
+   "fp": "wdz65a",
+   "see": [
+    ["Find 2 and 6 on the number line. The jumps go from 2 to 6.", {"k": "own", "marks": [["ring", 104, 90, 36, 38], ["ring", 280, 90, 36, 38]], "crop": [0, -14, 420, 150]}],
+    ["Start at 2. Do not count 2. The jump from 2 to 3 is jump 1.", {"k": "own", "marks": [["ring", 104, 90, 36, 38], ["t", 144.0, 14, "1", "b", 24]], "crop": [0, -14, 420, 150]}],
+    ["So count each jump until you land on 6. Write how many jumps.", {"k": "own", "marks": [["t", 144.0, 14, "1", "b", 24], ["t", 188.0, 14, "2", "b", 24], ["t", 232.0, 14, "?", "r", 24], ["t", 276.0, 14, "?", "r", 24]], "crop": [0, -14, 420, 150]}]
+   ]
+  },
+  "fill": ["3", "4"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is the difference between −3 and 1 equal to 5?",
+  "steps": [
+   "Khadija counted the numbers −3, −2, −1, 0, 1. That is 5 numbers.",
+   "The difference is the number of jumps.",
+   "From −3 to 0 is 3 jumps. From 0 to 1 is 1 jump.",
+   "So 3 + 1 = 4 jumps. The difference is 4, not 5. Circle False."
+  ],
+  "why": "Count the jumps between the numbers. Do not count the start number.",
+  "say": [
+   "3 jumps to 0.",
+   "1 more jump to 1.",
+   "The difference is 4."
+  ],
+  "answer": "False. Khadija counted the numbers, not the jumps. The difference is 4.",
+  "pic": {
+   "fp": "sj2j8g",
+   "make": [
+    ["Make a floor number line from −5 to 5. Stand on −3.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "jumps": [], "pts": [[-3, "you", "g"]]}],
+    ["Step to −2. This is step 1. Step on to 0. You have made 3 steps.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "jumps": [[-3, -2, "1"], [-2, -1, "2"], [-1, 0, "3"]], "pts": [[0, "you", "g"]]}],
+    ["Now go from 0 to 1. Count your steps again. Do not count the start number.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "jumps": [[-3, 0, "3 steps"], [0, 1, "?"]], "pts": [[1, "", "g"]]}]
+   ],
+   "see": [
+    ["Look at the number line. Find −3 and 1.", {"k": "own", "marks": [["ring", 129.39999999999998, 122, 54, 36], ["ring", 374.2, 122, 54, 36]]}],
+    ["Khadija counted the numbers: −3, −2, −1, 0, 1. That is 5 numbers.", {"k": "own", "marks": [["t", 156.39999999999998, 62, "1", "b", 32], ["t", 217.6, 62, "2", "b", 32], ["t", 278.8, 62, "3", "b", 32], ["t", 340.0, 62, "4", "b", 32], ["t", 401.2, 62, "5", "b", 32]]}],
+    ["The difference is the number of jumps. −3 to −2 is jump 1. −2 to −1 is jump 2.", {"k": "own", "marks": [["path", "M156.4,78 Q187.0,22 217.6,78", "r"], ["path", "M217.6,78 Q248.2,22 278.8,78", "r"], ["t", 187.0, 26, "1", "b", 30], ["t", 248.2, 26, "2", "b", 30]]}],
+    ["So count all the jumps from −3 to 1. Is the difference 5? Circle.", [{"k": "own", "marks": [["path", "M156.4,78 Q187.0,22 217.6,78", "r"], ["path", "M217.6,78 Q248.2,22 278.8,78", "r"], ["path", "M278.8,78 Q309.4,22 340.0,78", "r"], ["path", "M340.0,78 Q370.6,22 401.2,78", "r"], ["t", 187.0, 24, "1", "b", 30], ["t", 248.2, 24, "2", "b", 30], ["t", 309.4, 24, "?", "r", 30], ["t", 370.6, 24, "?", "r", 30]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["3", "4"]
+ }
+}

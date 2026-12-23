@@ -47,7 +47,7 @@ L = dict(
     ido=[
         dict(prompt="What is each interval?", svg=NL(4), work=EACH(), a="1/4 (4 equal parts)"),
         dict(wide=True, prompt="What is each interval?", svg=NL(5), work=EACH(), a="1/5 (5 equal parts)"),
-        dict(prompt="Tiny wants 4 equal parts. How many lines go inside 0 and 1?", svg=NL(4, blank=True, guides=4),
+        dict(prompt="Jaber wants 4 equal parts. How many lines go inside 0 and 1?", svg=NL(4, blank=True, guides=4),
              work=choices(["3 lines", "4 lines", "5 lines"]), a="3 lines"),
     ],
     wedo=[
@@ -67,8 +67,8 @@ L = dict(
              work=choices(["A", "B", "C"]), a="B"),
         dict(stars=3, prompt="1. Split the line into 6 equal parts. 2. Mark 5/6 as point A.", svg=NL(6, blank=True, guides=6), work="",
              a="5 lines at the dots. A on the 5th line from 0."),
-        dict(wide=True, stars=3, prompt="Tom says each interval is 1/6. Is Tom right?", svg=NL(5),
-             work=choices(["Yes", "No"]) + choices(["Tom counted the marks.", "Tom counted the gaps."]), a="No. 5 equal gaps, so 1/5. Tom counted the 6 marks."),
+        dict(wide=True, stars=3, prompt="Tariq says each interval is 1/6. Is Tariq right?", svg=NL(5),
+             work=choices(["Yes", "No"]) + choices(["Tariq counted the marks.", "Tariq counted the gaps."]), a="No. 5 equal gaps, so 1/5. Tariq counted the 6 marks."),
     ],
     exit=[
         dict(prompt="What is each interval?", svg=NL(4), work=EACH(), a="1/4 (4 equal parts)"),
@@ -89,7 +89,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>number line</b> = numbers at points on a line</li><li><b>equal parts</b> = the same size</li></ul>
 <h4>Teacher words</h4><ul><li>“What is an interval? Are all the intervals equal?”</li><li>“Why can we not just count the marks?”</li><li>“To make 5 parts, how many lines do we draw?”</li></ul>
 <h4>Routine</h4><p>Mark 0 and 1, jump the gaps, say “___ equal parts”, write 1/n over each interval.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Quarters: 4 gaps, each 1/4.</li><li>Fifths: 5 gaps, each 1/5.</li><li>Tiny: 4 parts need 3 lines inside.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Quarters: 4 gaps, each 1/4.</li><li>Fifths: 5 gaps, each 1/5.</li><li>Jaber: 4 parts need 3 lines inside.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the marks:</b> “Jump each gap. Count the jumps.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A jumps the gaps with a finger, B says “Split into ___ equal parts. Each interval is 1/___.”</p>
 <h4>Watch for</h4><ul><li><b>Writes the fraction on a mark:</b> “The fraction goes over the gap.”</li><li><b>Names unequal parts:</b> “Only equal parts can be quarters.”</li></ul>
@@ -97,7 +97,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers and paper strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the gaps, name each interval. Leave the ★★★ problems until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 equal parts, each 1/4. Shows: counts intervals.</li><li>5 parts need 4 lines. Shows: parts vs inner lines.</li></ul>
-<h4>Show call</h4><p>A line with 5 gaps. “Tom says each gap is 1/6. Is he right?” (No: 6 marks but 5 gaps, so 1/5.)</p>""",
+<h4>Show call</h4><p>A line with 5 gaps. “Tariq says each gap is 1/6. Is he right?” (No: 6 marks but 5 gaps, so 1/5.)</p>""",
     "Sheet": sheet_guide("“The number line is split into ___ equal parts. Each interval is 1/___.” “To make ___ parts I draw ___ lines inside.”",
                          "A big 0 to 1 number line on the floor or board, paper strips to fold, rulers, counters to jump."),
 }
@@ -132,7 +132,7 @@ finish(L, {
              say="“How many equal intervals? What is each one worth?”", student="“Each interval is 1/5.”",
              ell="Frame: “Each interval is 1/___.”", tier2="Put a counter in each gap, then count the counters.",
              watch="Writing 1/6. Response: “6 marks, but how many gaps?”", tools=TL(5)),
-        dict(intro="In this problem we check Tiny's plan.", point="4 equal parts need only 3 lines inside: the 0 and the 1 already make the ends.",
+        dict(intro="In this problem we check Jaber's plan.", point="4 equal parts need only 3 lines inside: the 0 and the 1 already make the ends.",
              steps=["Look at the dots: they show where the lines go.", "Count the dots: 3.", "3 lines make 4 parts."],
              say="“To make 4 parts, how many lines do we draw?”", student="“To make 4 parts I draw 3 lines inside.”",
              ell="Frame: “I draw ___ lines.”", tier2="Draw 3 lines on a strip; count the parts: 4.",
@@ -186,10 +186,10 @@ finish(L, {
              tell="“5/6 is 5 jumps from 0, 1 jump before 1.”", ell="Frame: “A is ___ jumps from 0.”",
              tier2="Jump a counter and count aloud.", watch="Marking A on the 6th mark (1). Response: “6 jumps is the whole. Go back 1.”",
              reveals="Places a non-unit fraction on a line.", tools=TL(6, [5])),
-        dict(intro="Decide if Tom is right.", point="The line has 6 marks but 5 equal gaps, so each interval is 1/5.",
-             steps=["1. Count the gaps: 5.", "2. Each interval is 1/5.", "3. Circle No.", "4. Circle what Tom counted."],
-             tell="“Gaps or marks?”", ell="Frame: “Tom counted the ___.”",
-             tier2="Jump the gaps with a counter.", watch="Agreeing with Tom. Response: “Jump the gaps. 6 or 5?”",
+        dict(intro="Decide if Tariq is right.", point="The line has 6 marks but 5 equal gaps, so each interval is 1/5.",
+             steps=["1. Count the gaps: 5.", "2. Each interval is 1/5.", "3. Circle No.", "4. Circle what Tariq counted."],
+             tell="“Gaps or marks?”", ell="Frame: “Tariq counted the ___.”",
+             tier2="Jump the gaps with a counter.", watch="Agreeing with Tariq. Response: “Jump the gaps. 6 or 5?”",
              reveals="Explains why we count intervals.", tools=TL(5)),
     ],
     "exit": [
@@ -293,7 +293,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the tool to make lines to split the line into 4 equal parts.', correct_when='Builds it: 3 lines at the dots', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 4, 'labels': 'ends', 'marks': []}),
         dict(mode='point', prompt='Point to the one: which letter shows 1 fifth?', correct_when='Points to B', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 5, 'labels': 'ends', 'marks': [0.2]}),
         dict(mode='build', prompt='Use the number line to show 5 sixths as point A.', correct_when='Builds it: 5 lines at the dots. A on the 5th line from 0.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 6, 'labels': 'ends', 'marks': [0.8333]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tom right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 5 equal gaps, so 1 fifth. Tom counted the 6 marks.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 5, 'labels': 'ends', 'marks': []}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tariq right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 5 equal gaps, so 1 fifth. Tariq counted the 6 marks.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 5, 'labels': 'ends', 'marks': []}),
     ],
     "exit": [
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 quarter', '2 quarters', '3 quarters'], answer='1 quarter', correct_when='Points to or taps 1 quarter: 1 quarter (4 equal parts)'),

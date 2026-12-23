@@ -12,7 +12,7 @@
   {"n": 10, "say": "I add the length and the width, then double.", "ask": "What is 2 × 12?", "look_for": {"right": "12 cm, 24 cm", "mistake": "Stops at 12 cm: forgets to double."}},
   {"n": 11, "say": "Let's double each side, then add.", "ask": "What is 2 × 7 + 2 × 5?", "look_for": {"right": "24 cm", "mistake": "Writes 12 cm: adds 7 + 5 only."}},
   {"n": 12, "say": "Let's add 9 and 2, then double.", "ask": "What is 2 × 11?", "look_for": {"right": "22 cm", "mistake": "Writes 13 cm: doubles only the 2."}},
-  {"n": 13, "say": "Tiny says 1 side is not enough to find the perimeter.", "ask": "Is Tiny right?", "look_for": {"right": "False: all 4 sides are 6 m, so the perimeter is 24 m.", "mistake": "Says true: does not see the shape is a square."}},
+  {"n": 13, "say": "Amna says 1 side is not enough to find the perimeter.", "ask": "Is Amna right?", "look_for": {"right": "False: all 4 sides are 6 m, so the perimeter is 24 m.", "mistake": "Says true: does not see the shape is a square."}},
   {"n": 14, "say": "Let's find the calculation that adds all 4 sides.", "ask": "Which calculation is the perimeter?", "look_for": {"right": "c) 2 × (10 + 3) = 26 cm", "mistake": "Picks d) 10 × 3: finds the area."}},
   {"n": 15, "say": "In this problem we add all 4 sides.", "ask": "What is 6 + 2 + 6 + 2?", "look_for": {"right": "16 cm", "mistake": "Writes 8."}},
   {"n": 16, "say": "In this problem the rectangle is a garden.", "ask": "What do you do first?", "look_for": {"right": "42 m", "mistake": "Writes 21 m."}},
@@ -26,5 +26,5 @@
   {"n": 24, "say": "Find the perimeter of A and B.", "ask": "What is 2 × (8 + 2)?", "look_for": {"right": "A: 20 cm, B: 20 cm; the perimeters are the same.", "mistake": "Says they differ because the sides are different."}},
   {"n": 25, "say": "Take away the 2 lengths, then halve.", "ask": "What is 30 − 22?", "look_for": {"right": "4 cm", "mistake": "Writes 8 cm: forgets to halve."}},
   {"n": 26, "say": "Let's find the calculation that adds all 4 sides.", "ask": "Which calculation is the perimeter?", "look_for": {"right": "c) 2 × (10 + 3) = 26 cm", "mistake": "Picks d) 10 × 3: finds the area."}},
-  {"n": 27, "say": "Tiny says 1 side is not enough to find the perimeter.", "ask": "Is Tiny right?", "look_for": {"right": "False: all 4 sides are 6 m, so the perimeter is 24 m.", "mistake": "Says true: does not see the shape is a square."}}
+  {"n": 27, "say": "Amna says 1 side is not enough to find the perimeter.", "ask": "Is Amna right?", "look_for": {"right": "False: all 4 sides are 6 m, so the perimeter is 24 m.", "mistake": "Says true: does not see the shape is a square."}}
  ]}

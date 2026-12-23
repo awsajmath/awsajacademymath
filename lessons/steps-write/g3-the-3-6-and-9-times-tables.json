@@ -1,0 +1,389 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 10 = ?",
+  "steps": [
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "That is 7 jumps.",
+   "So 7 × 10 = 70."
+  ],
+  "why": "7 jumps of 10 land on 70. 7 tens is 70.",
+  "say": [
+   "Count in 10s, 7 times.",
+   "That is 7 jumps.",
+   "7 × 10 = 70."
+  ],
+  "answer": "7 × 10 = 70."
+ },
+ "warm-1": {
+  "goal": "We find: 62 − 28 = ?",
+  "steps": [
+   "Line up the digits. Ones under ones.",
+   "Ones: 2 − 8. Not enough ones.",
+   "Exchange 1 ten for 10 ones. Now 12 ones.",
+   "Ones: 12 − 8 = 4. Tens: 5 − 2 = 3.",
+   "So 62 − 28 = 34."
+  ],
+  "why": "Check: 34 + 28 = 62.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 8 = 4.",
+   "62 − 28 = 34."
+  ],
+  "answer": "62 − 28 = 34."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 1, 25 dh and 10 dh.",
+  "steps": [
+   "Count the note: QR 1.",
+   "Count the coins: 25 dh + 10 dh = 35 dh.",
+   "35 dh is less than QR 1, so keep them apart.",
+   "So the total is QR 1 and 35 dh."
+  ],
+  "why": "QR 1 is the note. The coins add 35 dh more.",
+  "say": [
+   "The note is QR 1.",
+   "The coins make 35 dh.",
+   "QR 1 and 35 dh."
+  ],
+  "answer": "The total is QR 1 and 35 dh."
+ },
+ "warm-3": {
+  "goal": "We find: 45 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 tens + 3 tens = 7 tens.",
+   "Keep the 5 ones.",
+   "7 tens and 5 ones is 75.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "30 is 3 tens, so only the tens digit changes.",
+  "say": [
+   "Add the tens: 7 tens.",
+   "Keep the 5 ones.",
+   "45 + 30 = 75."
+  ],
+  "answer": "45 + 30 = 75."
+ },
+ "pre-0": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "That is 5 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "5 jumps of 3 land on 15.",
+  "say": [
+   "Count in 3s, 5 times.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 12 × 2 = ?",
+  "steps": [
+   "12 × 2 is the same as 2 × 12.",
+   "Count in 12s, 2 times: 12, 24.",
+   "That is 2 jumps.",
+   "So 12 × 2 = 24."
+  ],
+  "why": "12 + 12 = 24.",
+  "say": [
+   "Same as 2 × 12.",
+   "Count in 12s: 12, 24.",
+   "12 × 2 = 24."
+  ],
+  "answer": "12 × 2 = 24."
+ },
+ "pre-2": {
+  "goal": "We decide: is 18 a multiple of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18.",
+   "18 is in the count.",
+   "So yes, 18 is a multiple of 3."
+  ],
+  "why": "6 jumps of 3 land on 18: 6 × 3 = 18.",
+  "say": [
+   "Count in 3s to 18.",
+   "18 is in the count.",
+   "18 is a multiple of 3."
+  ],
+  "answer": "Yes, 18 is a multiple of 3."
+ },
+ "ido-0": {
+  "goal": "We find: 4 × 3, 4 × 6 and 4 × 9 (use the tracks)",
+  "steps": [
+   "Read the 3s track: 4 × 3 = 12.",
+   "6 is double 3, so double 12: 24.",
+   "9 is 3 threes, so triple 12: 36.",
+   "So 4 × 3 = 12, 4 × 6 = 24, 4 × 9 = 36."
+  ],
+  "why": "Each 6s box is double the 3s box. Each 9s box is triple.",
+  "say": [
+   "4 × 3 = 12.",
+   "Double 12 is 24.",
+   "Triple 12 is 36."
+  ],
+  "answer": "4 × 3 = 12, 4 × 6 = 24, 4 × 9 = 36."
+ },
+ "ido-1": {
+  "goal": "We find: 9 × 4 = ? (split 9 into 6 + 3)",
+  "steps": [
+   "Split the array: 9 = 6 + 3.",
+   "Red part: 6 × 4 = 24.",
+   "Blue part: 3 × 4 = 12.",
+   "24 + 12 = 36.",
+   "So 6 × 4 = 24, 3 × 4 = 12, 9 × 4 = 36."
+  ],
+  "why": "9 groups of 4 is 6 groups of 4 and 3 groups of 4: 24 + 12.",
+  "say": [
+   "Split 9 into 6 + 3.",
+   "6 × 4 = 24.",
+   "3 × 4 = 12.",
+   "24 + 12 = 36."
+  ],
+  "answer": "6 × 4 = 24, 3 × 4 = 12, 9 × 4 = 36."
+ },
+ "wedo-0": {
+  "goal": "We find: 5 × 6 = ? and 5 × 9 = ?",
+  "steps": [
+   "Read the table: 5 × 3 = 15.",
+   "6 is double 3, so double 15: 30.",
+   "9 is 3 threes, so triple 15: 45.",
+   "So 5 × 6 = 30 and 5 × 9 = 45."
+  ],
+  "why": "5 × 6 is double 15, and 5 × 9 is 15 + 15 + 15.",
+  "say": [
+   "5 × 3 = 15.",
+   "Double 15 is 30.",
+   "Triple 15 is 45."
+  ],
+  "answer": "5 × 6 = 30 and 5 × 9 = 45."
+ },
+ "wedo-1": {
+  "goal": "We find: 8 × 6 = ?, then 48 ÷ 6 = ?",
+  "steps": [
+   "8 × 3 = 24.",
+   "6 is double 3, so double 24: 48.",
+   "48 ÷ 6: 8 × 6 = 48, so 8.",
+   "So 8 × 6 = 48 and 48 ÷ 6 = 8."
+  ],
+  "why": "8 × 6 = 48, so 48 shared into 6 groups is 8.",
+  "say": [
+   "8 × 3 = 24.",
+   "Double 24 is 48.",
+   "8 × 6 = 48.",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "8 × 6 = 48 and 48 ÷ 6 = 8."
+ },
+ "wedo-2": {
+  "goal": "We find: all the multiples of 6.",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30.",
+   "12 and 24 are in the count. Circle them.",
+   "15 is between 12 and 18. Not a multiple.",
+   "27 is between 24 and 30. Not a multiple.",
+   "So we circle a) 12 and c) 24."
+  ],
+  "why": "12 and 24 are in the 6s count. 15 and 27 are only in the 3s.",
+  "say": [
+   "Count in 6s to 30.",
+   "12 and 24 are there.",
+   "Circle 12 and 24."
+  ],
+  "answer": "We circle a) 12 and c) 24.",
+  "keep": [-1, {"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]]}, [{"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]], "pts": [[12, "12", "b"], [24, "24", "b"]]}, {"k": "cards", "items": ["12", "15", "24", "27"], "w": 4, "now": [0, 2]}], [{"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]], "pts": [[15, "15", "b"]]}, {"k": "cards", "items": ["12", "15", "24", "27"], "w": 4, "now": [1]}], [{"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]], "pts": [[27, "27", "b"]]}, {"k": "cards", "items": ["12", "15", "24", "27"], "w": 4, "now": [3]}], [{"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]], "pts": [[12, "12", "b"], [24, "24", "b"]]}, {"k": "cards", "items": ["12", "15", "24", "27"], "w": 4, "now": [0, 2], "dim": [1, 3]}]],
+  "seePics": [{"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]]}, [{"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]]}, {"k": "cards", "items": ["12", "15", "24", "27"], "w": 4}], {"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]], "pts": [[12, "12", "b"], [15, "15", "b"], [24, "24", "b"], [27, "27", "b"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 6, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"]]}], ["t", "6", "k", 26]], ["col", ["grid", 1, 6, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 6, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"]]}], ["t", "18", "k", 26]], ["col", ["grid", 1, 6, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"]]}], ["t", "24", "k", 26]], ["col", ["grid", 1, 6, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"]]}], ["t", "30", "k", 26]], {"gap": 14}]]}, [{"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]]}, {"k": "cards", "items": ["12", "15", "24", "27"], "w": 4}]]
+ },
+ "wedo-3": {
+  "goal": "We decide: are all multiples of 3 multiples of 6?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12.",
+   "Count in 6s: 6, 12, 18.",
+   "9 is in the 3s but not in the 6s.",
+   "One number that breaks it makes it false.",
+   "So Tamim is wrong. Circle False."
+  ],
+  "why": "9 is a multiple of 3 but not a multiple of 6.",
+  "say": [
+   "9 is in the 3s.",
+   "9 is not in the 6s.",
+   "Tamim is wrong."
+  ],
+  "answer": "Tamim is wrong, so we circle False.",
+  "keep": [-1, 0, 1, {"k": "gk", "p": [["hs", 1, 30, {"m": {"3": "b", "6": "g", "9": "y", "12": "g", "15": "b", "18": "g", "21": "b", "24": "g", "27": "b", "30": "g"}}]]}, [{"k": "gk", "p": [["hs", 1, 30, {"m": {"3": "b", "6": "g", "9": "y", "12": "g", "15": "b", "18": "g", "21": "b", "24": "g", "27": "b", "30": "g"}}]]}, {"k": "eq", "rows": ["9 is in the 3s, not in the 6s"], "size": 30}], {"k": "cards", "items": ["True", "False"], "now": [1]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["hs", 1, 30, {"m": {"3": "b", "6": "g", "9": "y", "12": "g", "15": "b", "18": "g", "21": "b", "24": "g", "27": "b", "30": "g"}}]]}, [{"k": "gk", "p": [["hs", 1, 30, {"m": {"3": "b", "6": "g", "9": "y", "12": "g", "15": "b", "18": "g", "21": "b", "24": "g", "27": "b", "30": "g"}}]]}, {"k": "cards", "items": ["True", "False"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: 2 × 6 = ? and 2 × 9 = ? (use 2 × 3 = 6)",
+  "steps": [
+   "2 × 3 = 6.",
+   "6 is double 3, so double 6: 12.",
+   "9 is 3 threes, so triple 6: 18.",
+   "So 2 × 6 = 12 and 2 × 9 = 18."
+  ],
+  "why": "2 × 6 is double 6, and 2 × 9 is 6 + 6 + 6.",
+  "say": [
+   "2 × 3 = 6.",
+   "Double 6 is 12.",
+   "Triple 6 is 18."
+  ],
+  "answer": "2 × 6 = 12 and 2 × 9 = 18."
+ },
+ "youdo-1": {
+  "goal": "We find: 7 × 6 = ? and 3 × 9 = ?",
+  "steps": [
+   "7 × 3 = 21. Double it: 21 + 21 = 42.",
+   "3 × 3 = 9. Triple it: 9 + 9 + 9 = 27.",
+   "So 7 × 6 = 42 and 3 × 9 = 27."
+  ],
+  "why": "The 6s are double the 3s. The 9s are triple the 3s.",
+  "say": [
+   "7 × 3 = 21.",
+   "Double 21 is 42.",
+   "3 × 3 = 9.",
+   "Triple 9 is 27."
+  ],
+  "answer": "7 × 6 = 42 and 3 × 9 = 27."
+ },
+ "youdo-2": {
+  "goal": "We find: 10 × 6 = ? and 10 × 9 = ?",
+  "steps": [
+   "Read the table: 10 × 3 = 30.",
+   "6 is double 3, so double 30: 60.",
+   "9 is 3 threes, so triple 30: 90.",
+   "So 10 × 6 = 60 and 10 × 9 = 90."
+  ],
+  "why": "10 × 6 is double 30, and 10 × 9 is 30 + 30 + 30.",
+  "say": [
+   "10 × 3 = 30.",
+   "Double 30 is 60.",
+   "Triple 30 is 90."
+  ],
+  "answer": "10 × 6 = 60 and 10 × 9 = 90."
+ },
+ "youdo-3": {
+  "goal": "We find: 36 ÷ 6 = ? and 63 ÷ 9 = ?",
+  "steps": [
+   "Count up in 6s to 36: 6, 12, 18, 24, 30, 36.",
+   "That is 6 jumps.",
+   "Count up in 9s to 63: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 36 ÷ 6 = 6 and 63 ÷ 9 = 7."
+  ],
+  "why": "6 × 6 = 36 and 7 × 9 = 63.",
+  "say": [
+   "Count up in 6s.",
+   "To 36 is 6 jumps.",
+   "Count up in 9s.",
+   "To 63 is 7 jumps."
+  ],
+  "answer": "36 ÷ 6 = 6 and 63 ÷ 9 = 7."
+ },
+ "youdo-4": {
+  "goal": "We find: which fact is double 6 × 3?",
+  "steps": [
+   "6 × 3 = 18. Double 18 is 36.",
+   "Keep the 6. Double the 3 to get 6.",
+   "6 × 6 = 36. It matches.",
+   "6 × 9 = 54, 12 × 6 = 72, 3 × 3 = 9. No.",
+   "So b) 6 × 6 is double 6 × 3. Circle b."
+  ],
+  "why": "6 × 6 is 36, which is double 18.",
+  "say": [
+   "6 × 3 = 18.",
+   "Double 18 is 36.",
+   "6 × 6 = 36. Circle b."
+  ],
+  "answer": "6 × 6 is double 6 × 3, so we circle b."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "6 × 6: 6, 12, 18, 24, 30, 36. True.",
+   "4 × 9: count in 9s: 9, 18, 27, 36.",
+   "4 × 9 = 36, not 32. False.",
+   "27 is 9 × 3 and 3 × 9. True.",
+   "So 6 × 6 = 36 is true. 4 × 9 = 32 is false. 27 is a multiple of 3 and 9 is true."
+  ],
+  "why": "6 × 6 is 36. 4 × 9 is 36, not 32. 27 is in the 3s and the 9s.",
+  "say": [
+   "6 × 6 = 36. True.",
+   "4 × 9 = 36. False.",
+   "27 is 3 × 9. True."
+  ],
+  "answer": "6 × 6 = 36 is true, 4 × 9 = 32 is false, and 27 is a multiple of 3 and 9 is true."
+ },
+ "youdo-6": {
+  "goal": "We find: how many muffins are left?",
+  "steps": [
+   "We know: 7 boxes, 6 muffins in each. 12 given away.",
+   "Find all the muffins: 7 × 6.",
+   "7 × 3 = 21. Double it: 42 muffins.",
+   "Take away the ones given: 42 − 12 = 30.",
+   "So there are 30 muffins left."
+  ],
+  "why": "7 boxes of 6 is 42 muffins, and 42 − 12 = 30.",
+  "say": [
+   "7 boxes of 6.",
+   "7 × 3 = 21.",
+   "Double 21 is 42.",
+   "42 − 12 = 30."
+  ],
+  "answer": "There are 30 muffins left."
+ },
+ "youdo-7": {
+  "goal": "We decide: why is Esraa wrong about 6 × 8?",
+  "steps": [
+   "3 × 8 = 24.",
+   "6 is double 3, so double 24.",
+   "24 + 24 = 48.",
+   "Esraa halved 24. The 6s are double, not half.",
+   "So Esraa is wrong. 6 × 8 = 48, not 12."
+  ],
+  "why": "The 6s are double the 3s, so 6 × 8 is double 24, which is 48.",
+  "say": [
+   "3 × 8 = 24.",
+   "Double 24 is 48.",
+   "The 6s are double, not half."
+  ],
+  "answer": "Esraa is wrong, because 6 × 8 = 48, not 12."
+ },
+ "exit-0": {
+  "goal": "We find: 9 × 6 = ? and 9 × 9 = ? (use 9 × 3 = 27)",
+  "steps": [
+   "9 × 3 = 27.",
+   "6 is double 3, so double 27: 54.",
+   "9 is 3 threes, so triple 27: 27 + 27 + 27 = 81.",
+   "So 9 × 6 = 54 and 9 × 9 = 81."
+  ],
+  "why": "9 × 6 is double 27, and 9 × 9 is triple 27.",
+  "say": [
+   "9 × 3 = 27.",
+   "Double 27 is 54.",
+   "Triple 27 is 81."
+  ],
+  "answer": "9 × 6 = 54 and 9 × 9 = 81.",
+  "keep": [[{"k": "arr", "r": 9, "c": 3, "h": 210}, {"k": "eq", "rows": ["9 × 3 = 27"]}], [{"k": "arr", "r": 9, "c": 6, "cuts": [3], "h": 210}, {"k": "eq", "rows": ["27 + 27 = 54"]}], [{"k": "arr", "r": 9, "c": 9, "cuts": [3, 6], "h": 210}, {"k": "eq", "rows": ["27 + 27 + 27 = 81"]}], [{"k": "arr", "r": 9, "c": 9, "cuts": [3, 6], "h": 230}, {"k": "eq", "rows": ["9 × 6 = 54", "9 × 9 = 81"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 18 ÷ 6 = ? and 72 ÷ 9 = ?",
+  "steps": [
+   "Count up in 6s to 18: 6, 12, 18. That is 3 jumps.",
+   "Count up in 9s to 72: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "Count the jumps of 9.",
+   "So 18 ÷ 6 = 3 and 72 ÷ 9 = 8."
+  ],
+  "why": "3 × 6 = 18 and 8 × 9 = 72.",
+  "say": [
+   "Count up in 6s.",
+   "To 18 is 3 jumps.",
+   "Count up in 9s.",
+   "To 72 is 8 jumps."
+  ],
+  "answer": "18 ÷ 6 = 3 and 72 ÷ 9 = 8.",
+  "keep": [{"k": "line", "lo": 0, "hi": 18, "step": 6, "lab": [0, 6, 12, 18], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [0, 6, "1", "b"], [6, 12, "2", "b"], [12, 18, "3", "b"]]}, {"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"], [45, 54, "9"], [54, 63, "9"], [63, 72, "9"]]}, {"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"], [45, 54, "9"], [54, 63, "9"], [63, 72, "9"], [0, 9, "1", "b"]]}, [{"k": "line", "lo": 0, "hi": 72, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72], "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"], [45, 54, "9"], [54, 63, "9"], [63, 72, "9"], [0, 9, "1", "b"], [9, 18, "2", "b"], [18, 27, "3", "b"], [27, 36, "4", "b"], [36, 45, "5", "b"], [45, 54, "6", "b"], [54, 63, "7", "b"], [63, 72, "8", "b"]], "h": 120}, {"k": "eq", "rows": ["18 ÷ 6 = 3", "72 ÷ 9 = 8"], "h": 90}]]
+ }
+}

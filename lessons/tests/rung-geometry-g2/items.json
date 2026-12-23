@@ -38,8 +38,8 @@
      "tested": true
     },
     {
-     "id": "G2_Recognise_and_describe_3D_shapes",
-     "title": "Recognize and describe 3D shapes",
+     "id": "G2_Draw_polygons",
+     "title": "Draw polygons",
      "week": "W00",
      "codes": [
       "2.G.A.1"
@@ -47,8 +47,8 @@
      "tested": true
     },
     {
-     "id": "G2_Draw_polygons",
-     "title": "Draw polygons",
+     "id": "G2_Recognise_and_describe_3D_shapes",
+     "title": "Recognize and describe 3D shapes",
      "week": "W00",
      "codes": [
       "2.G.A.1"
@@ -64,109 +64,109 @@
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 5 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Draw_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Draw_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
+      "msg": "no number to change: You Do 5 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Draw_polygons as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Draw_polygons as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Draw_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Draw_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Draw_polygons as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G2 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Draw_polygons as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      }
     ]
    },
@@ -175,520 +175,11 @@
      "name": "Before",
      "paper": "rung-geometry-g2/rung-pre.pdf",
      "key": "rung-geometry-g2/rung-pre-key.pdf",
-     "pages": 3,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "RUNG_geometry_G2-rung-pre-1",
-       "n": 1,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Name the shape. How do you know?",
-       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "hexagon, 6",
-       "accept": [
-        "hexagon, 6"
-       ],
-       "paper_answer": "hexagon, 6",
-       "answer_full": "hexagon, 6",
-       "points": 1,
-       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ . It has ___ straight sides.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "pshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-recognise-and-describe-2d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "triangle",
-       "accept": [
-        "triangle"
-       ],
-       "paper_answer": "triangle",
-       "answer_full": "triangle",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "pshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-recognise-and-describe-2d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Count the faces, edges and vertices.",
-       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 12; 8",
-       "accept": [
-        "6; 12; 8",
-        "6, 12, 8"
-       ],
-       "paper_answer": "6 faces, 12 edges, 8 vertices",
-       "answer_full": "6 faces, 12 edges, 8 vertices",
-       "points": 1,
-       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ faces ___ edges ___ vertices",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-recognise-and-describe-3d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Count the flat faces of the cylinder.",
-       "form_prompt": "Count the flat faces of the cylinder. ___ flat faces",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ flat faces",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-4.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-recognise-and-describe-3d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Draw a rectangle that is not a square.",
-       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Any rectangle with 2 long and 2 short sides",
-       "answer_full": "Any rectangle with 2 long and 2 short sides.",
-       "points": 1,
-       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "dotpaper"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-draw-polygons"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "hexagon",
-       "accept": [
-        "hexagon"
-       ],
-       "paper_answer": "hexagon",
-       "answer_full": "hexagon",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "shape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-draw-polygons"
-      }
-     ]
-    },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-geometry-g2/rung-post.pdf",
-     "key": "rung-geometry-g2/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "RUNG_geometry_G2-rung-post-1",
-       "n": 1,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Count the sides and vertices.",
-       "form_prompt": "Count the sides and vertices. (a) ___ sides (b) ___ vertices Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 5",
-       "accept": [
-        "5; 5",
-        "5, 5"
-       ],
-       "paper_answer": "5 sides, 5 vertices",
-       "answer_full": "5 sides, 5 vertices",
-       "points": 1,
-       "help": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ sides ___ vertices",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-1.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "pshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-recognise-and-describe-2d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of each shape.",
-       "form_prompt": "Write the name of each shape. A is a (a) ___ . B is a (b) ___ . C is a (c) ___ . Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "A square, B pentagon, C hexagon",
-       "accept": [
-        "A square, B pentagon, C hexagon",
-        "a square, b pentagon, c hexagon"
-       ],
-       "paper_answer": "A square, B pentagon, C hexagon",
-       "answer_full": "A square, B pentagon, C hexagon",
-       "points": 1,
-       "help": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "A is a ___ . B is a ___ . C is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-2.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "shape_row"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-recognise-and-describe-2d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Circle the cylinder.",
-       "form_prompt": "Circle the cylinder.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) A",
-        "b) B",
-        "c) C"
-       ],
-       "answer": "b) B",
-       "accept": [
-        "b) B",
-        "b",
-        "B",
-        "b) b"
-       ],
-       "paper_answer": "b) B",
-       "answer_full": "b) B",
-       "points": 1,
-       "help": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) A b) B c) C",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-3.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "solids"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-recognise-and-describe-3d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Count the faces, edges and vertices.",
-       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 9; 6",
-       "accept": [
-        "5; 9; 6",
-        "5, 9, 6"
-       ],
-       "paper_answer": "5 faces, 9 edges, 6 vertices",
-       "answer_full": "5 faces, 9 edges, 6 vertices",
-       "points": 1,
-       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ faces ___ edges ___ vertices",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-4.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-recognise-and-describe-3d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Draw the last side. Make a triangle.",
-       "form_prompt": "Draw the last side. Make a triangle. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "top",
-       "accept": [
-        "top"
-       ],
-       "paper_answer": "Join the top vertex to the bottom left vertex",
-       "answer_full": "Join the top vertex to the bottom left vertex.",
-       "points": 1,
-       "help": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "dotpaper"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-draw-polygons"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "rectangle",
-       "accept": [
-        "rectangle"
-       ],
-       "paper_answer": "rectangle",
-       "answer_full": "rectangle",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-6.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "shape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-draw-polygons"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-geometry-g2/rung-postb.pdf",
-     "key": "rung-geometry-g2/rung-postb-key.pdf",
      "pages": 2,
      "minutes": 6,
      "items": [
       {
-       "id": "RUNG_geometry_G2-rung-postb-1",
+       "id": "RUNG_geometry_G2-rung-pre-1",
        "n": 1,
        "ccss": [
         "2.G.A.1"
@@ -713,7 +204,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-1.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
@@ -728,7 +219,7 @@
        "step": "g2-recognise-and-describe-2d-shapes"
       },
       {
-       "id": "RUNG_geometry_G2-rung-postb-2",
+       "id": "RUNG_geometry_G2-rung-pre-2",
        "n": 2,
        "ccss": [
         "2.G.A.1"
@@ -759,7 +250,7 @@
        "answer_line": "a) pentagon b) hexagon c) triangle",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-2.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
@@ -774,88 +265,8 @@
        "step": "g2-recognise-and-describe-2d-shapes"
       },
       {
-       "id": "RUNG_geometry_G2-rung-postb-3",
+       "id": "RUNG_geometry_G2-rung-pre-3",
        "n": 3,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Rectangular prism 6, 12, 8",
-       "answer_full": "Rectangular prism 6, 12, 8. Pyramid 5, 8, 5.",
-       "points": 1,
-       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-3.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "dtable"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-recognise-and-describe-3d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Circle all the shapes with only flat faces.",
-       "form_prompt": "Circle all the shapes with only flat faces. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "A, C and E",
-       "answer_full": "A, C and E",
-       "points": 1,
-       "help": "Say: \"Circle all the shapes with only flat faces.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the shapes with only flat faces.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-4.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "solids"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-recognise-and-describe-3d-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-postb-5",
-       "n": 5,
        "ccss": [
         "2.G.A.1"
        ],
@@ -879,7 +290,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-5.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -890,12 +301,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 2,
        "step": "g2-draw-polygons"
       },
       {
-       "id": "RUNG_geometry_G2-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_geometry_G2-rung-pre-4",
+       "n": 4,
        "ccss": [
         "2.G.A.1"
        ],
@@ -919,7 +330,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-6.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -930,8 +341,605 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 2,
        "step": "g2-draw-polygons"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. Rectangular prism: (a) ___ faces, (b) ___ edges, (c) ___ vertices. Square pyramid: (d) ___ faces, (e) ___ edges, (f) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 12; 8; 5; 8; 5",
+       "accept": [
+        "6; 12; 8; 5; 8; 5",
+        "6, 12, 8, 5, 8, 5"
+       ],
+       "paper_answer": "Rectangular prism 6, 12, 8. Square pyramid 5, 8, 5.",
+       "answer_full": "Rectangular prism 6, 12, 8. Square pyramid 5, 8, 5.",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "dtable"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Circle all the shapes with only flat faces.",
+       "form_prompt": "Circle all the shapes with only flat faces. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A, C and E",
+       "answer_full": "A, C and E",
+       "points": 1,
+       "help": "Say: \"Circle all the shapes with only flat faces.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with only flat faces.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "solids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-geometry-g2/rung-post.pdf",
+     "key": "rung-geometry-g2/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_geometry_G2-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Name the shape. How do you know?",
+       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "hexagon; 6",
+       "accept": [
+        "hexagon; 6",
+        "Hexagon; 6",
+        "hexagon; six",
+        "hexagon, 6",
+        "Hexagon, 6",
+        "hexagon, six"
+       ],
+       "paper_answer": "hexagon, 6",
+       "answer_full": "hexagon, 6",
+       "points": 1,
+       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ . It has ___ straight sides.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-1.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "triangle",
+       "accept": [
+        "triangle"
+       ],
+       "paper_answer": "triangle",
+       "answer_full": "triangle",
+       "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-2.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Draw a rectangle that is not a square.",
+       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Any rectangle with 2 long and 2 short sides",
+       "answer_full": "Any rectangle with 2 long and 2 short sides.",
+       "points": 1,
+       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-3.png",
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-draw-polygons"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "hexagon",
+       "accept": [
+        "hexagon"
+       ],
+       "paper_answer": "hexagon",
+       "answer_full": "hexagon",
+       "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-4.png",
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-draw-polygons"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 12; 8",
+       "accept": [
+        "6; 12; 8",
+        "6, 12, 8"
+       ],
+       "paper_answer": "6 faces, 12 edges, 8 vertices",
+       "answer_full": "6 faces, 12 edges, 8 vertices",
+       "points": 1,
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ faces ___ edges ___ vertices",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-5.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Count the flat faces of the cylinder.",
+       "form_prompt": "Count the flat faces of the cylinder. ___ flat faces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ flat faces",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-6.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-geometry-g2/rung-postb.pdf",
+     "key": "rung-geometry-g2/rung-postb-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_geometry_G2-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Count the sides and vertices.",
+       "form_prompt": "Count the sides and vertices. (a) ___ sides (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 5",
+       "accept": [
+        "5; 5",
+        "5, 5"
+       ],
+       "paper_answer": "5 sides, 5 vertices",
+       "answer_full": "5 sides, 5 vertices",
+       "points": 1,
+       "help": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ sides ___ vertices",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Write the name of each shape.",
+       "form_prompt": "Write the name of each shape. A is a (a) ___ . B is a (b) ___ . C is a (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "square; pentagon; hexagon",
+       "accept": [
+        "square; pentagon; hexagon",
+        "Square; Pentagon; Hexagon",
+        "square, pentagon, hexagon",
+        "Square, Pentagon, Hexagon"
+       ],
+       "paper_answer": "A square, B pentagon, C hexagon",
+       "answer_full": "A square, B pentagon, C hexagon",
+       "points": 1,
+       "help": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A is a ___ . B is a ___ . C is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "shape_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Draw the last side. Make a triangle.",
+       "form_prompt": "Draw the last side. Make a triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Join the top vertex to the bottom left vertex",
+       "answer_full": "Join the top vertex to the bottom left vertex.",
+       "points": 1,
+       "help": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-draw-polygons"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
+       "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-draw-polygons"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) A",
+        "b) B",
+        "c) C"
+       ],
+       "answer": "b) B",
+       "accept": [
+        "b) B",
+        "b",
+        "B",
+        "b) b"
+       ],
+       "paper_answer": "b) B",
+       "answer_full": "b) B",
+       "points": 1,
+       "help": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) A b) B c) C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "solids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 9; 6",
+       "accept": [
+        "5; 9; 6",
+        "5, 9, 6"
+       ],
+       "paper_answer": "5 faces, 9 edges, 6 vertices",
+       "answer_full": "5 faces, 9 edges, 6 vertices",
+       "points": 1,
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ faces ___ edges ___ vertices",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-3d-shapes"
       }
      ]
     }
@@ -959,22 +967,22 @@
   },
   {
    "skill": 2,
-   "step": "g2-recognise-and-describe-3d-shapes",
-   "title": "Recognize and describe 3D shapes",
-   "ccss": "2.G.A.1",
-   "role": "key skill",
-   "lessons": [
-    "G2_Recognise_and_describe_3D_shapes"
-   ]
-  },
-  {
-   "skill": 3,
    "step": "g2-draw-polygons",
    "title": "Draw polygons",
    "ccss": "2.G.A.1",
    "role": "key skill",
    "lessons": [
     "G2_Draw_polygons"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "g2-recognise-and-describe-3d-shapes",
+   "title": "Recognize and describe 3D shapes",
+   "ccss": "2.G.A.1",
+   "role": "key skill",
+   "lessons": [
+    "G2_Recognise_and_describe_3D_shapes"
    ]
   }
  ],

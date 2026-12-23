@@ -1,0 +1,629 @@
+{
+ "warm-1": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Count in 5s. Each number is 5 more.",
+   "Start at 15. Jump +5.",
+   "15 + 5 = 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "I count in 5s.",
+   "Each time is 5 more.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-3": {
+  "goal": "We find: 68 − 23 = .",
+  "steps": [
+   "Write 68 and 23 in columns, ones under ones.",
+   "Ones: 8 − 3 = 5.",
+   "Tens: 6 − 2 = 4. That is 40.",
+   "So 68 − 23 = 45."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "68 − 23 = 45."
+  ],
+  "answer": "68 − 23 = 45."
+ },
+ "pre-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 5. There are 5 small steps between them.",
+   "5 steps make 5. Each step is 1.",
+   "Start at 0. Count on 3 steps of 1.",
+   "So 1, 2, 3. The arrow points to 3."
+  ],
+  "why": "The 5 equal steps share 5. We count on from the last label.",
+  "say": [
+   "Each step is 1.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The arrow points to 3."
+  ],
+  "answer": "3"
+ },
+ "warm-2": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts: 4. This is the bottom number.",
+   "Count the shaded part: 1. This is the top number.",
+   "So the shaded fraction is 1/4."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the shaded parts.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is shaded."
+  ],
+  "answer": "1/4 is shaded.",
+  "pic": {
+   "fp": "m1h8rh",
+   "see": [
+    ["Look at the bar. All the parts are equal. Find the blue part.", {"k": "own"}],
+    ["Count all the parts: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26], ["t", 166.5, 39, "3", "g", 26], ["t", 231.5, 39, "4", "g", 26]]}, {"k": "cards", "items": ["?/4"]}]],
+    ["So count the blue part. Write this number at the top.", [{"k": "own", "marks": [["path", "M5,5 H68 V73 H5 Z", "r"]]}, {"k": "cards", "items": ["?/4"]}]]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "pre-0": {
+  "goal": "We find: how many equal parts are in the bar.",
+  "steps": [
+   "All the parts are the same size.",
+   "Touch each part and count to the end: 1, 2, 3, and 1 more.",
+   "So there are 4 equal parts."
+  ],
+  "why": "Equal parts are all the same size. We count every part one time.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 equal parts."
+  ],
+  "answer": "The bar has 4 equal parts.",
+  "pic": {
+   "fp": "522epi",
+   "see": [
+    ["Look at the bar. The lines cut it into equal parts.", {"k": "own"}],
+    ["Touch each part and count. Start at the left: 1, 2.", {"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26]]}],
+    ["So keep counting to the end of the bar. Write how many equal parts.", {"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26], ["t", 231.5, 39, "?", "r", 26]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26], ["t", 166.5, 39, "3", "g", 26], ["t", 231.5, 39, "?", "r", 26]]},
+    {"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26], ["t", 166.5, 39, "3", "g", 26], ["t", 231.5, 39, "4", "b", 26]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts: 3. This is the bottom number.",
+   "Count the shaded parts: 2. This is the top number.",
+   "So the shaded fraction is 2/3."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the shaded parts.",
+  "say": [
+   "3 equal parts.",
+   "2 parts are shaded.",
+   "2 thirds are shaded."
+  ],
+  "answer": "2/3 is shaded.",
+  "pic": {
+   "fp": "1bp7f2m",
+   "see": [
+    ["Look at the bar. All the parts are equal. Some parts are blue.", {"k": "own"}],
+    ["Count all the parts: 1, 2, 3. Write 3 at the bottom.", [{"k": "own", "marks": [["t", 47.4, 39, "1", "g", 26], ["t", 134.1, 39, "2", "g", 26], ["t", 220.8, 39, "3", "g", 26]]}, {"k": "cards", "items": ["?/3"]}]],
+    ["So count only the blue parts. Write this number at the top.", [{"k": "own", "marks": [["path", "M5,5 H176 V73 H5 Z", "r"]]}, {"k": "cards", "items": ["?/3"]}]]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "ido-0": {
+  "goal": "We find: the fraction at the arrow.",
+  "steps": [
+   "Count all the equal parts: 4. This is the bottom number.",
+   "Count the parts from 0 to the arrow: 3. This is the top number.",
+   "So write 3/4. The arrow is at 3/4."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
+  "say": [
+   "4 equal parts.",
+   "3 parts from 0 to the arrow.",
+   "It is 3 fourths."
+  ],
+  "answer": "The arrow is at 3/4.",
+  "pic": {
+   "fp": "1jvxbwj",
+   "make": [
+    ["Take a paper strip. The whole strip is 1.", {"k": "frac", "items": [[0, 1, "1"]]}],
+    ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
+    ["Put the strip under the line. Start at 0. Color the first part.", {"k": "own", "marks": [["fill", 50, 196, 100.0, 32, "o"], ["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 150.0, 196, 150.0, 228, "n"], ["line", 250.0, 196, 250.0, 228, "n"], ["line", 350.0, 196, 350.0, 228, "n"]], "crop": [0, 0, 500, 236]}],
+    ["Color from 0 to the arrow. Now count: how many parts do you color?", {"k": "own", "marks": [["fill", 50, 196, 100.0, 32, "o"], ["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 150.0, 196, 150.0, 228, "n"], ["line", 250.0, 196, 250.0, 228, "n"], ["line", 350.0, 196, 350.0, 228, "n"], ["t", 300.0, 212, "?", "r", 26]], "crop": [0, 0, 500, 236]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1. Find the red arrow.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 100.0, 152, "1", "g", 26], ["t", 200.0, 152, "2", "g", 26], ["t", 300.0, 152, "3", "g", 26], ["t", 400.0, 152, "4", "g", 26]]}, {"k": "cards", "items": ["?/4"]}]],
+    ["Start at 0. The first part is 1 fourth.", [{"k": "own", "marks": [["fill", 50, 92, 100.0, 36, "g"], ["t", 100.0, 152, "1", "g", 26]]}, {"k": "cards", "items": ["?/4"]}]],
+    ["So count the parts from 0 to the arrow. Write the top number.", [{"k": "own", "marks": [["fill", 50, 92, 100.0, 36, "g"], ["t", 100.0, 152, "1", "g", 26], ["t", 300.0, 152, "?", "r", 26]]}, {"k": "cards", "items": ["?/4"]}]]
+   ]
+  },
+  "fill": ["3", "3"]
+ },
+ "wedo-0": {
+  "goal": "We find: the fraction at the arrow.",
+  "steps": [
+   "Count all the equal parts: 3. This is the bottom number.",
+   "Count the parts from 0 to the arrow: 1. This is the top number.",
+   "So write 1/3. The arrow is at 1/3."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
+  "say": [
+   "3 equal parts.",
+   "1 part from 0 to the arrow.",
+   "It is 1 third."
+  ],
+  "answer": "The arrow is at 1/3.",
+  "pic": {
+   "fp": "1jvxbwj",
+   "make": [
+    ["Take a paper strip. The whole strip is 1.", {"k": "frac", "items": [[0, 1, "1"]]}],
+    ["Fold it into 3 equal parts. Open it.", {"k": "frac", "items": [[0, 3]]}],
+    ["Put the strip under the line. Start at 0. Do the folds match the marks?", {"k": "own", "marks": [["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 183.3, 196, 183.3, 228, "n"], ["line", 316.7, 196, 316.7, 228, "n"]], "crop": [0, 0, 500, 236]}],
+    ["Color from 0 to the arrow. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 183.3, 196, 183.3, 228, "n"], ["line", 316.7, 196, 316.7, 228, "n"], ["t", 116.7, 212, "?", "r", 26]], "crop": [0, 0, 500, 236]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1. Find the red arrow.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1: 1, 2, 3. Write 3 at the bottom.", [{"k": "own", "marks": [["t", 116.7, 152, "1", "g", 26], ["t", 250.0, 152, "2", "g", 26], ["t", 383.3, 152, "3", "g", 26]]}, {"k": "cards", "items": ["?/3"]}]],
+    ["So count the parts from 0 to the arrow. Write the top number.", [{"k": "own", "marks": [["t", 116.7, 152, "?", "r", 26]]}, {"k": "cards", "items": ["?/3"]}]]
+   ]
+  },
+  "fill": ["1", "1"]
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction at the arrow.",
+  "steps": [
+   "Count all the equal parts: 2. This is the bottom number.",
+   "Count the parts from 0 to the arrow: 1. This is the top number.",
+   "So write 1/2. The arrow is at 1/2."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
+  "say": [
+   "2 equal parts.",
+   "1 part from 0 to the arrow.",
+   "It is 1 half."
+  ],
+  "answer": "The arrow is at 1/2.",
+  "pic": {
+   "fp": "1jvxbwj",
+   "make": [
+    ["Take a paper strip. The whole strip is 1.", {"k": "frac", "items": [[0, 1, "1"]]}],
+    ["Fold it into 2 equal parts. Open it.", {"k": "frac", "items": [[0, 2]]}],
+    ["Put the strip under the line. Start at 0. Do the folds match the marks?", {"k": "own", "marks": [["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 250.0, 196, 250.0, 228, "n"]], "crop": [0, 0, 500, 236]}],
+    ["Color from 0 to the arrow. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 250.0, 196, 250.0, 228, "n"], ["t", 150.0, 212, "?", "r", 26]], "crop": [0, 0, 500, 236]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1. Find the red arrow.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1: 1, 2. Write 2 at the bottom.", [{"k": "own", "marks": [["t", 150.0, 152, "1", "g", 26], ["t", 350.0, 152, "2", "g", 26]]}, {"k": "cards", "items": ["?/2"]}]],
+    ["So count the parts from 0 to the arrow. Write the top number.", [{"k": "own", "marks": [["t", 150.0, 152, "?", "r", 26]]}, {"k": "cards", "items": ["?/2"]}]]
+   ]
+  },
+  "fill": ["1", "1"]
+ },
+ "youdo-4": {
+  "goal": "We decide: which fraction is at the arrow?",
+  "steps": [
+   "Count all the equal parts: 3. This is the bottom number.",
+   "Count the parts from 0 to the arrow: 2. This is the top number.",
+   "So circle b) 2/3. The arrow is at 2/3."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
+  "say": [
+   "3 equal parts.",
+   "2 parts from 0 to the arrow.",
+   "It is 2 thirds."
+  ],
+  "answer": "The arrow is at 2/3.",
+  "pic": {
+   "fp": "cs6vx7",
+   "make": [
+    ["Take a paper strip. The whole strip is 1.", {"k": "frac", "items": [[0, 1, "1"]]}],
+    ["Fold it into 3 equal parts. Open it.", {"k": "frac", "items": [[0, 3]]}],
+    ["Put the strip under the line. Start at 0. Color the first part.", {"k": "own", "marks": [["fill", 50, 196, 133.33333333333334, 32, "o"], ["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 183.3, 196, 183.3, 228, "n"], ["line", 316.7, 196, 316.7, 228, "n"]], "crop": [0, 0, 500, 236]}],
+    ["Color from 0 to the arrow. Now count: how many parts do you color?", {"k": "own", "marks": [["fill", 50, 196, 133.33333333333334, 32, "o"], ["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 183.3, 196, 183.3, 228, "n"], ["line", 316.7, 196, 316.7, 228, "n"], ["t", 250.0, 212, "?", "r", 26]], "crop": [0, 0, 500, 236]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1. Find the red arrow.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1: 1, 2, 3. Write 3 at the bottom.", [{"k": "own", "marks": [["t", 116.7, 152, "1", "g", 26], ["t", 250.0, 152, "2", "g", 26], ["t", 383.3, 152, "3", "g", 26]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}]],
+    ["Start at 0. The first part is 1 third.", [{"k": "own", "marks": [["fill", 50, 92, 133.33333333333334, 36, "g"], ["t", 116.7, 152, "1", "g", 26]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}]],
+    ["So count the parts from 0 to the arrow. Circle the right fraction.", [{"k": "own", "marks": [["fill", 50, 92, 133.33333333333334, 36, "g"], ["t", 116.7, 152, "1", "g", 26], ["t", 250.0, 152, "?", "r", 26]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 116.7, 152, "1", "g", 26], ["t", 250.0, 152, "2", "g", 26], ["t", 383.3, 152, "3", "g", 26]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}],
+    [{"k": "own", "marks": [["fill", 50, 92, 133.3, 36, "g"], ["fill", 183.3, 92, 133.3, 36, "g"], ["t", 116.7, 152, "1", "g", 28], ["t", 250, 152, "2", "g", 28]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}],
+    [{"k": "own", "marks": [["fill", 50, 92, 133.3, 36, "g"], ["fill", 183.3, 92, 133.3, 36, "g"], ["t", 116.7, 152, "1", "g", 28], ["t", 250, 152, "2", "b", 30]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"], "now": [1]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how long the ribbon is.",
+  "steps": [
+   "Count all the equal parts: 2. This is the bottom number.",
+   "Count the parts next to the ribbon: 1. This is the top number.",
+   "So write 1/2. The ribbon is 1/2 m."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
+  "say": [
+   "2 equal parts.",
+   "1 part next to the ribbon.",
+   "It is 1 half of a meter."
+  ],
+  "answer": "The ribbon is 1/2 m.",
+  "pic": {
+   "fp": "27xvuf",
+   "make": [
+    ["Take a paper strip. The whole strip is 1 meter.", {"k": "frac", "items": [[0, 1, "1 meter"]]}],
+    ["Fold it into 2 equal parts. Open it.", {"k": "frac", "items": [[0, 2]]}],
+    ["Put the strip under the meter stick. Start at 0. Do the folds match the marks?", {"k": "own", "marks": [["path", "M50,176 H450 V208 H50 Z", "n"], ["line", 250.0, 176, 250.0, 208, "n"]], "crop": [0, 0, 500, 216]}],
+    ["Color from 0 to the end of the ribbon. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M50,176 H450 V208 H50 Z", "n"], ["line", 250.0, 176, 250.0, 208, "n"], ["t", 150.0, 192, "?", "r", 26]], "crop": [0, 0, 500, 216]}]
+   ],
+   "see": [
+    ["Look at the pink ribbon and the meter stick. The stick is 1 meter long.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1: 1, 2. Write 2 at the bottom.", [{"k": "own", "marks": [["t", 150.0, 115, "1", "g", 26], ["t", 350.0, 115, "2", "g", 26]]}, {"k": "cards", "items": ["?/2 m"]}]],
+    ["So count the parts next to the ribbon. Write the top number.", [{"k": "own", "marks": [["t", 150.0, 115, "?", "r", 26]]}, {"k": "cards", "items": ["?/2 m"]}]]
+   ]
+  },
+  "fill": ["1", "1"]
+ },
+ "youdo-1": {
+  "goal": "We find: how long the ribbon is.",
+  "steps": [
+   "Count all the equal parts: 4. This is the bottom number.",
+   "Count the parts next to the ribbon: 1. This is the top number.",
+   "So write 1/4. The ribbon is 1/4 m."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
+  "say": [
+   "4 equal parts.",
+   "1 part next to the ribbon.",
+   "It is 1 fourth of a meter."
+  ],
+  "answer": "The ribbon is 1/4 m.",
+  "pic": {
+   "fp": "1sbnc4d",
+   "make": [
+    ["Take a paper strip. The whole strip is 1 meter.", {"k": "frac", "items": [[0, 1, "1 meter"]]}],
+    ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
+    ["Put the strip under the meter stick. Start at 0. Do the folds match the marks?", {"k": "own", "marks": [["path", "M50,176 H450 V208 H50 Z", "n"], ["line", 150.0, 176, 150.0, 208, "n"], ["line", 250.0, 176, 250.0, 208, "n"], ["line", 350.0, 176, 350.0, 208, "n"]], "crop": [0, 0, 500, 216]}],
+    ["Color from 0 to the end of the ribbon. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M50,176 H450 V208 H50 Z", "n"], ["line", 150.0, 176, 150.0, 208, "n"], ["line", 250.0, 176, 250.0, 208, "n"], ["line", 350.0, 176, 350.0, 208, "n"], ["t", 100.0, 192, "?", "r", 26]], "crop": [0, 0, 500, 216]}]
+   ],
+   "see": [
+    ["Look at the pink ribbon and the meter stick. The stick is 1 meter long.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 100.0, 115, "1", "g", 26], ["t", 200.0, 115, "2", "g", 26], ["t", 300.0, 115, "3", "g", 26], ["t", 400.0, 115, "4", "g", 26]]}, {"k": "cards", "items": ["?/4 m"]}]],
+    ["So count the parts next to the ribbon. Write the top number.", [{"k": "own", "marks": [["t", 100.0, 115, "?", "r", 26]]}, {"k": "cards", "items": ["?/4 m"]}]]
+   ]
+  },
+  "fill": ["1", "1"]
+ },
+ "wedo-1": {
+  "goal": "We find: how much water is in the jug.",
+  "steps": [
+   "Count all the equal parts: 4. This is the bottom number.",
+   "Count the parts with water: 3. This is the top number.",
+   "So write 3/4. The jug has 3/4 liter."
+  ],
+  "why": "The jug is cut into equal parts from the bottom to 1 liter. We count the parts with water.",
+  "say": [
+   "4 equal parts.",
+   "3 parts with water.",
+   "It is 3 fourths of a liter."
+  ],
+  "answer": "The jug has 3/4 liter.",
+  "pic": {
+   "fp": "zk0xv7",
+   "make": [
+    ["Take a paper strip. The whole strip is 1 liter.", {"k": "frac", "items": [[0, 1, "1 liter"]]}],
+    ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
+    ["Stand the strip next to the jug. Start at the bottom. Color the first part.", {"k": "own", "marks": [["fill", -50, 265.0, 34, 65.0, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 265.0, -16, 265.0, "n"], ["line", -50, 200.0, -16, 200.0, "n"], ["line", -50, 135.0, -16, 135.0, "n"]], "crop": [-70, 0, 350, 344]}],
+    ["Color from the bottom up to the water line. Now count: how many parts do you color?", {"k": "own", "marks": [["fill", -50, 265.0, 34, 65.0, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 265.0, -16, 265.0, "n"], ["line", -50, 200.0, -16, 200.0, "n"], ["line", -50, 135.0, -16, 135.0, "n"], ["t", -33, 167.5, "?", "r", 26]], "crop": [-70, 0, 350, 344]}]
+   ],
+   "see": [
+    ["Look at the jug. The top line is 1 liter. The blue part is water.", {"k": "own", "h": 300}],
+    ["Count all the equal parts up to 1 liter: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 140, 297.5, "1", "n", 26], ["t", 140, 232.5, "2", "n", 26], ["t", 140, 167.5, "3", "n", 26], ["t", 140, 102.5, "4", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/4 liter"]}]],
+    ["Start at the bottom. The first part is 1 fourth of a liter.", [{"k": "own", "marks": [["fill", 30, 265.0, 170, 65.0, "g"], ["t", 140, 297.5, "1", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/4 liter"]}]],
+    ["So count the parts with water. Write the top number.", [{"k": "own", "marks": [["fill", 30, 265.0, 170, 65.0, "g"], ["t", 140, 297.5, "1", "n", 26], ["t", 140, 167.5, "?", "r", 26]], "h": 260}, {"k": "cards", "items": ["?/4 liter"]}]]
+   ]
+  },
+  "fill": ["3", "3"]
+ },
+ "youdo-2": {
+  "goal": "We find: how much water is in the jug.",
+  "steps": [
+   "Count all the equal parts: 3. This is the bottom number.",
+   "Count the parts with water: 2. This is the top number.",
+   "So write 2/3. The jug has 2/3 liter."
+  ],
+  "why": "The jug is cut into equal parts from the bottom to 1 liter. We count the parts with water.",
+  "say": [
+   "3 equal parts.",
+   "2 parts with water.",
+   "It is 2 thirds of a liter."
+  ],
+  "answer": "The jug has 2/3 liter.",
+  "pic": {
+   "fp": "zk0xv7",
+   "make": [
+    ["Take a paper strip. The whole strip is 1 liter.", {"k": "frac", "items": [[0, 1, "1 liter"]]}],
+    ["Fold it into 3 equal parts. Open it.", {"k": "frac", "items": [[0, 3]]}],
+    ["Stand the strip next to the jug. Start at the bottom. Color the first part.", {"k": "own", "marks": [["fill", -50, 243.33333333333331, 34, 86.66666666666667, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 243.3, -16, 243.3, "n"], ["line", -50, 156.7, -16, 156.7, "n"]], "crop": [-70, 0, 350, 344]}],
+    ["Color from the bottom up to the water line. Now count: how many parts do you color?", {"k": "own", "marks": [["fill", -50, 243.33333333333331, 34, 86.66666666666667, "o"], ["path", "M-50,70 H-16 V330 H-50 Z", "n"], ["line", -50, 243.3, -16, 243.3, "n"], ["line", -50, 156.7, -16, 156.7, "n"], ["t", -33, 200.0, "?", "r", 26]], "crop": [-70, 0, 350, 344]}]
+   ],
+   "see": [
+    ["Look at the jug. The top line is 1 liter. The blue part is water.", {"k": "own", "h": 300}],
+    ["Count all the equal parts up to 1 liter: 1, 2, 3. Write 3 at the bottom.", [{"k": "own", "marks": [["t", 140, 286.7, "1", "n", 26], ["t", 140, 200.0, "2", "n", 26], ["t", 140, 113.3, "3", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/3 liter"]}]],
+    ["Start at the bottom. The first part is 1 third of a liter.", [{"k": "own", "marks": [["fill", 30, 243.3, 170, 86.7, "g"], ["t", 140, 286.7, "1", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/3 liter"]}]],
+    ["So count the parts with water. Write the top number.", [{"k": "own", "marks": [["fill", 30, 243.3, 170, 86.7, "g"], ["t", 140, 286.7, "1", "n", 26], ["t", 140, 200.0, "?", "r", 26]], "h": 260}, {"k": "cards", "items": ["?/3 liter"]}]]
+   ]
+  },
+  "fill": ["2", "2"]
+ },
+ "wedo-2": {
+  "goal": "We find: how heavy the bag is.",
+  "steps": [
+   "Count all the equal parts: 4. This is the bottom number.",
+   "Count the parts from 0 to the needle: 1. This is the top number.",
+   "So write 1/4. The bag is 1/4 kg."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
+  "say": [
+   "4 equal parts.",
+   "1 part from 0 to the needle.",
+   "It is 1 fourth of a kilogram."
+  ],
+  "answer": "The bag is 1/4 kg.",
+  "pic": {
+   "fp": "je55yv",
+   "make": [
+    ["Take a paper strip. The whole strip is 1 kg.", {"k": "frac", "items": [[0, 1, "1 kg"]]}],
+    ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
+    ["Bend the strip around the scale, from 0 to 1 kg. The folds match the marks.", {"k": "own", "marks": [["path", "M37.0,180.0 L15.0,180.0 A175,175 0 0 1 66.3,56.3 L81.8,71.8 A153,153 0 0 0 37.0,180.0 Z", "n"], ["path", "M81.8,71.8 L66.3,56.3 A175,175 0 0 1 190.0,5.0 L190.0,27.0 A153,153 0 0 0 81.8,71.8 Z", "n"], ["path", "M190.0,27.0 L190.0,5.0 A175,175 0 0 1 313.7,56.3 L298.2,71.8 A153,153 0 0 0 190.0,27.0 Z", "n"], ["path", "M298.2,71.8 L313.7,56.3 A175,175 0 0 1 365.0,180.0 L343.0,180.0 A153,153 0 0 0 298.2,71.8 Z", "n"]], "crop": [0, -8, 380, 262]}],
+    ["Color from 0 to the red needle. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M37.0,180.0 L15.0,180.0 A175,175 0 0 1 66.3,56.3 L81.8,71.8 A153,153 0 0 0 37.0,180.0 Z", "n"], ["path", "M81.8,71.8 L66.3,56.3 A175,175 0 0 1 190.0,5.0 L190.0,27.0 A153,153 0 0 0 81.8,71.8 Z", "n"], ["path", "M190.0,27.0 L190.0,5.0 A175,175 0 0 1 313.7,56.3 L298.2,71.8 A153,153 0 0 0 190.0,27.0 Z", "n"], ["path", "M298.2,71.8 L313.7,56.3 A175,175 0 0 1 365.0,180.0 L343.0,180.0 A153,153 0 0 0 298.2,71.8 Z", "n"], ["t", 86.5, 137.1, "?", "r", 26]], "crop": [0, -8, 380, 262]}]
+   ],
+   "see": [
+    ["Look at the scale. It goes from 0 to 1 kg. Find the red needle.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1 kg: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 86.5, 137.1, "1", "g", 26], ["t", 147.1, 76.5, "2", "g", 26], ["t", 232.9, 76.5, "3", "g", 26], ["t", 293.5, 137.1, "4", "g", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]],
+    ["So count the parts from 0 to the needle. Write the top number.", [{"k": "own", "marks": [["t", 86.5, 137.1, "?", "r", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]]
+   ]
+  },
+  "fill": ["1", "1"]
+ },
+ "youdo-3": {
+  "goal": "We find: how heavy the box is.",
+  "steps": [
+   "Count all the equal parts: 4. This is the bottom number.",
+   "Count the parts from 0 to the needle: 3. This is the top number.",
+   "So write 3/4. The box is 3/4 kg."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
+  "say": [
+   "4 equal parts.",
+   "3 parts from 0 to the needle.",
+   "It is 3 fourths of a kilogram."
+  ],
+  "answer": "The box is 3/4 kg.",
+  "pic": {
+   "fp": "jegcgm",
+   "make": [
+    ["Take a paper strip. The whole strip is 1 kg.", {"k": "frac", "items": [[0, 1, "1 kg"]]}],
+    ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
+    ["Bend the strip around the scale, from 0 to 1 kg. The folds match the marks.", {"k": "own", "marks": [["path", "M37.0,180.0 L15.0,180.0 A175,175 0 0 1 66.3,56.3 L81.8,71.8 A153,153 0 0 0 37.0,180.0 Z", "n"], ["path", "M81.8,71.8 L66.3,56.3 A175,175 0 0 1 190.0,5.0 L190.0,27.0 A153,153 0 0 0 81.8,71.8 Z", "n"], ["path", "M190.0,27.0 L190.0,5.0 A175,175 0 0 1 313.7,56.3 L298.2,71.8 A153,153 0 0 0 190.0,27.0 Z", "n"], ["path", "M298.2,71.8 L313.7,56.3 A175,175 0 0 1 365.0,180.0 L343.0,180.0 A153,153 0 0 0 298.2,71.8 Z", "n"]], "crop": [0, -8, 380, 262]}],
+    ["Color from 0 to the red needle. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M81.8,71.8 L66.3,56.3 A175,175 0 0 1 190.0,5.0 L190.0,27.0 A153,153 0 0 0 81.8,71.8 Z", "n"], ["path", "M190.0,27.0 L190.0,5.0 A175,175 0 0 1 313.7,56.3 L298.2,71.8 A153,153 0 0 0 190.0,27.0 Z", "n"], ["path", "M298.2,71.8 L313.7,56.3 A175,175 0 0 1 365.0,180.0 L343.0,180.0 A153,153 0 0 0 298.2,71.8 Z", "n"], ["path", "M37.0,180.0 L15.0,180.0 A175,175 0 0 1 66.3,56.3 L81.8,71.8 A153,153 0 0 0 37.0,180.0 Z", "o"], ["t", 86.5, 137.1, "1", "o", 26], ["t", 232.9, 76.5, "?", "r", 26]], "crop": [0, -8, 380, 262]}]
+   ],
+   "see": [
+    ["Look at the scale. It goes from 0 to 1 kg. Find the red needle.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1 kg: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 86.5, 137.1, "1", "g", 26], ["t", 147.1, 76.5, "2", "g", 26], ["t", 232.9, 76.5, "3", "g", 26], ["t", 293.5, 137.1, "4", "g", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]],
+    ["Start at 0. The first part is 1 fourth of a kilogram.", [{"k": "own", "marks": [["path", "M130.0,180.0 L44.0,180.0 A146,146 0 0 1 86.8,76.8 L147.6,137.6 A60,60 0 0 0 130.0,180.0 Z", "g"], ["t", 86.5, 137.1, "1", "g", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]],
+    ["So count the parts from 0 to the needle. Write the top number.", [{"k": "own", "marks": [["path", "M130.0,180.0 L44.0,180.0 A146,146 0 0 1 86.8,76.8 L147.6,137.6 A60,60 0 0 0 130.0,180.0 Z", "g"], ["t", 86.5, 137.1, "1", "g", 26], ["t", 232.9, 76.5, "?", "r", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]]
+   ]
+  },
+  "fill": ["3", "3"]
+ },
+ "wedo-3": {
+  "goal": "We find: the fraction at each mark.",
+  "steps": [
+   "There are 4 equal parts from 0 to 1. The bottom number is 4 each time.",
+   "The first mark is 1 part from 0.",
+   "Each next mark is 1 part more.",
+   "So the fractions are 1/4, 2/4 and 3/4."
+  ],
+  "why": "The parts are the same, so the bottom number stays 4. The top number counts the parts from 0.",
+  "say": [
+   "4 equal parts.",
+   "1 fourth, 2 fourths, 3 fourths."
+  ],
+  "answer": "The missing fractions are 1/4, 2/4 and 3/4.",
+  "pic": {
+   "fp": "14pvpfi",
+   "make": [
+    ["Take a paper strip. The whole strip is 1.", {"k": "frac", "items": [[0, 1, "1"]]}],
+    ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
+    ["Put the strip under the line. Start at 0. The folds match the marks.", {"k": "own", "marks": [["path", "M50,258 H450 V290 H50 Z", "n"], ["line", 150.0, 258, 150.0, 290, "n"], ["line", 250.0, 258, 250.0, 290, "n"], ["line", 350.0, 258, 350.0, 290, "n"]], "crop": [0, 0, 500, 300]}],
+    ["Color 1 part. Say the fraction. Then color 1 more part each time. Say each fraction.", {"k": "own", "marks": [["fill", 50, 258, 100.0, 32, "o"], ["path", "M50,258 H450 V290 H50 Z", "n"], ["line", 150.0, 258, 150.0, 290, "n"], ["line", 250.0, 258, 250.0, 290, "n"], ["line", 350.0, 258, 350.0, 290, "n"]], "crop": [0, 0, 500, 300]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. There are 3 marks with empty boxes.", {"k": "own"}],
+    ["Count all the equal parts from 0 to 1: 1, 2, 3, 4.", {"k": "own", "marks": [["t", 100, 150, "1", "g", 26], ["t", 200, 150, "2", "g", 26], ["t", 300, 150, "3", "g", 26], ["t", 400, 150, "4", "g", 26]]}],
+    ["There are 4 equal parts. Write 4 in every bottom box.", {"k": "own", "marks": [["t", 150, 223, "4", "n", 30], ["t", 250, 223, "4", "n", 30], ["t", 350, 223, "4", "n", 30]]}],
+    ["So count the parts from 0 to each mark. Write the top numbers.", {"k": "own", "marks": [["fill", 50, 92, 100, 36, "g"], ["t", 150, 223, "4", "n", 30], ["t", 250, 223, "4", "n", 30], ["t", 350, 223, "4", "n", 30], ["t", 150, 165, "?", "r", 24], ["t", 250, 165, "?", "r", 24], ["t", 350, 165, "?", "r", 24]]}]
+   ]
+  },
+  "fill": ["1", "2", "3"]
+ },
+ "youdo-5": {
+  "goal": "We find: where 1 fourth is on the line.",
+  "steps": [
+   "There are 4 equal parts from 0 to 1. Each part is 1 fourth.",
+   "Start at 0. Count 1 part.",
+   "So draw the arrow at the first mark after 0."
+  ],
+  "why": "1 fourth is 1 of 4 equal parts, and we count from 0.",
+  "say": [
+   "4 equal parts.",
+   "Start at 0.",
+   "1 part is 1 fourth."
+  ],
+  "answer": "The arrow is at the first mark after 0.",
+  "pic": {
+   "fp": "13ulpf2",
+   "make": [
+    ["Take a paper strip. The whole strip is 1.", {"k": "frac", "items": [[0, 1, "1"]]}],
+    ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
+    ["Color 1 part of the strip. This part is 1 fourth.", {"k": "frac", "items": [[1, 4]]}],
+    ["Put the strip under the line. Start at 0. Put your finger where the first part ends.", {"k": "own", "marks": [["fill", 50, 196, 100.0, 32, "o"], ["path", "M50,196 H450 V228 H50 Z", "n"], ["line", 150.0, 196, 150.0, 228, "n"], ["line", 250.0, 196, 250.0, 228, "n"], ["line", 350.0, 196, 350.0, 228, "n"]], "crop": [0, 0, 500, 236]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1. It has marks, but no arrow.", {"k": "own"}],
+    ["Count the equal parts from 0 to 1: 1, 2, 3, 4. Each part is 1 fourth.", {"k": "own", "marks": [["t", 100, 152, "1", "g", 26], ["t", 200, 152, "2", "g", 26], ["t", 300, 152, "3", "g", 26], ["t", 400, 152, "4", "g", 26]]}],
+    ["1/4 means 1 of the 4 equal parts.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["1/4", "1 of 4 equal parts"]]}]],
+    ["So put your finger on 0. Move along 1 part. Draw the arrow there.", {"k": "own", "marks": [["dot", 50, 110, "r"], ["t", 50, 60, "start", "r", 24]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 100, 152, "1", "g", 26], ["t", 200, 152, "2", "g", 26], ["t", 300, 152, "3", "g", 26], ["t", 400, 152, "4", "g", 26]]},
+    {"k": "own", "marks": [["fill", 50, 92, 100, 36, "g"], ["t", 100, 152, "1", "g", 28], ["dot", 50, 110, "r"], ["t", 50, 60, "start", "r", 24]]},
+    {"k": "own", "marks": [["fill", 50, 92, 100, 36, "g"], ["t", 100, 152, "1", "g", 28], ["arrow", 150, 44, 150, 92, "b"], ["t", 150, 24, "1/4", "b", 30]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: does jug A have more water than jug B?",
+  "steps": [
+   "Both jugs hold 1 liter. Each jug has 2 equal parts.",
+   "Jug A: the water fills 1 of 2 parts.",
+   "Jug B: the water fills 1 of 2 parts.",
+   "So circle False. Both jugs have 1/2 liter."
+  ],
+  "why": "The jugs have different shapes, but both hold 1 liter and both are half full.",
+  "say": [
+   "Both hold 1 liter.",
+   "Both are half full.",
+   "Circle False."
+  ],
+  "answer": "False. Both jugs have 1/2 liter.",
+  "pic": {
+   "fp": "18l0vk8",
+   "make": [
+    ["Take 2 different jugs, A and B. Each one holds 1 liter. Fill each to its middle line.", {"k": "own"}],
+    ["Take 2 jugs that are the same. They are empty.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}],
+    ["Pour the water from jug A into the first one.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}],
+    ["Now pour the water from jug B into the second one. Where does the water stop?", [{"k": "own", "crop": [300, 150, 308, 278], "h": 170}, {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}]]
+   ],
+   "see": [
+    ["Lulwa says: jug A has more water. Each jug holds 1 liter. Look at the blue water.", {"k": "own"}],
+    ["Jug A has 2 equal parts. The water fills 1 part. This is 1/2 liter.", {"k": "own", "marks": [["t", 89, 295.0, "1", "n", 26], ["t", 89, 145.0, "2", "n", 26]]}],
+    ["Jug B has 2 equal parts too. How many parts have water?", {"k": "own", "marks": [["t", 419, 332.5, "1", "n", 26], ["t", 419, 257.5, "2", "n", 26]]}],
+    ["So compare the 2 jugs. Is Lulwa right? Circle True or False. Then circle liter or meter.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["True", "False", "liter", "meter"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: which jug has more water?",
+  "steps": [
+   "Both jugs hold 1 liter. Each jug has 2 equal parts.",
+   "Jug A: the water fills 1 of 2 parts.",
+   "Jug B: the water fills 1 of 2 parts.",
+   "So circle the same. Both jugs have 1/2 liter."
+  ],
+  "why": "The jugs have different shapes, but both hold 1 liter and both are half full.",
+  "say": [
+   "Both hold 1 liter.",
+   "Both are half full.",
+   "Circle the same."
+  ],
+  "answer": "The jugs have the same amount of water: 1/2 liter each.",
+  "pic": {
+   "fp": "ak4fax",
+   "make": [
+    ["Take 2 different jugs, A and B. Each one holds 1 liter. Fill each to its middle line.", {"k": "own"}],
+    ["Take 2 jugs that are the same. They are empty.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}],
+    ["Pour the water from jug A into the first one.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}],
+    ["Now pour the water from jug B into the second one. Where does the water stop?", [{"k": "own", "crop": [400, 0, 208, 428], "h": 200}, {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "liter", "t": "from jug A", "lab": 1}, {"max": 1, "step": 0.5, "lev": 0, "unit": "liter", "t": "from jug B", "lab": 1}]}]]
+   ],
+   "see": [
+    ["Look at jug A and jug B. Each jug holds 1 liter. Look at the blue water.", {"k": "own"}],
+    ["Jug A has 2 equal parts. The water fills 1 part. This is 1/2 liter.", {"k": "own", "marks": [["t", 149, 332.5, "1", "n", 26], ["t", 149, 257.5, "2", "n", 26]]}],
+    ["Jug B has 2 equal parts too. How many parts have water?", {"k": "own", "marks": [["t", 479, 295.0, "1", "n", 26], ["t", 479, 145.0, "2", "n", 26]]}],
+    ["So compare the 2 jugs. Which has more water? Circle A, B or the same.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["A", "B", "the same"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which bag is the heaviest?",
+  "steps": [
+   "Bag A is 1/4 kg.",
+   "Bag B is 3/4 kg.",
+   "Bag C is 2/4 kg.",
+   "So 3 fourths is the most. Circle b) B."
+  ],
+  "why": "All the scales have 4 equal parts, so more parts means heavier.",
+  "say": [
+   "1 fourth, 3 fourths, 2 fourths.",
+   "3 fourths is the most.",
+   "B is the heaviest."
+  ],
+  "answer": "Bag B is the heaviest. It is 3/4 kg.",
+  "pic": {
+   "fp": "1vvx4yo",
+   "make": [
+    ["Take 3 paper strips, A, B and C. Each strip is 1 kg. Fold each one into 4 equal parts.", {"k": "frac", "items": [[0, 4, "A"], [0, 4, "B"], [0, 4, "C"]]}],
+    ["Look at scale A. The needle is 1 part from 0. Color 1 part of strip A.", [{"k": "own", "marks": [["path", "M8,3 H280 V202 H8 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [0, 4, "C"]]}]],
+    ["Scale C: the needle is 2 parts from 0. Color 2 parts of strip C.", [{"k": "own", "marks": [["path", "M628,3 H900 V202 H628 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [2, 4, "C"]]}]],
+    ["Now look at scale B. How many parts do you color? Which strip has the most?", [{"k": "own", "marks": [["path", "M318,3 H590 V202 H318 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [2, 4, "C"]]}]]
+   ],
+   "see": [
+    ["Look at the 3 scales. Each one goes from 0 to 1 kg, in 4 equal parts.", {"k": "own"}],
+    ["Scale A: count from 0 to the needle. It is 1 part. Bag A is 1/4 kg.", [{"k": "own", "marks": [["path", "M8,3 H280 V202 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B", "parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "C", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Scale C: count from 0 to the needle. It is 2 parts. Bag C is 2/4 kg.", [{"k": "own", "marks": [["path", "M628,3 H900 V202 H628 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B", "parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "C", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["So count the parts on scale B. Then circle the heaviest bag.", [{"k": "own", "marks": [["path", "M318,3 H590 V202 H318 Z", "r"]], "h": 150}, {"k": "cards", "items": [["a) A", "1/4 kg"], ["b) B", "?/4 kg"], ["c) C", "2/4 kg"]]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "exit-0": {
+  "goal": "We find: how heavy the bag is.",
+  "steps": [
+   "Count the equal parts from 0 to 1 kg. There are 4.",
+   "4 equal parts make 1 kg. Each part is 1/4 kg.",
+   "Count the parts from 0 to the needle: 1/4, 2/4, 3/4.",
+   "So the bag is 3/4 kg."
+  ],
+  "why": "The scale splits 1 kg into 4 equal parts. The needle is at the end of part 3.",
+  "say": [
+   "4 equal parts.",
+   "Each part is 1/4 kg.",
+   "Count to the needle: 3 parts."
+  ],
+  "answer": "3/4 kg.",
+  "keep": [{"k": "own", "marks": [["t", 97.6, 141.7, "1", "b", 30], ["t", 151.7, 87.6, "2", "b", 30], ["t", 228.3, 87.6, "3", "b", 30], ["t", 282.4, 141.7, "4", "b", 30]]}, {"k": "own", "marks": [["path", "M190,180 L42.0,180.0 A148,148 0 0 1 85.3,75.3 Z", "g"], ["t", 97.6, 141.7, "1/4", "b", 30]]}, {"k": "own", "marks": [["path", "M190,180 L42.0,180.0 A148,148 0 0 1 85.3,75.3 Z", "g"], ["path", "M190,180 L85.3,75.3 A148,148 0 0 1 190.0,32.0 Z", "g"], ["path", "M190,180 L190.0,32.0 A148,148 0 0 1 294.7,75.3 Z", "g"], ["t", 97.6, 141.7, "1/4", "b", 30], ["t", 151.7, 87.6, "2/4", "b", 30], ["t", 228.3, 87.6, "3/4", "b", 30], ["line", 190, 180, 274.9, 95.1, "r"]]}, [{"k": "own", "marks": [["path", "M190,180 L42.0,180.0 A148,148 0 0 1 85.3,75.3 Z", "g"], ["path", "M190,180 L85.3,75.3 A148,148 0 0 1 190.0,32.0 Z", "g"], ["path", "M190,180 L190.0,32.0 A148,148 0 0 1 294.7,75.3 Z", "g"], ["line", 190, 180, 274.9, 95.1, "r"]], "h": 300}, {"k": "eq", "rows": ["3/4 kg"]}]]
+ }
+}

@@ -1,0 +1,605 @@
+{
+ "pre-1": {
+  "goal": "We find: all the factors of 9.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 9 = 9.",
+   "2 does not work. Try 3: 3 × 3 = 9.",
+   "3 pairs with itself. Write 3 once.",
+   "So the factors of 9 are 1, 3 and 9."
+  ],
+  "why": "1 × 9 and 3 × 3 each make 9. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "9 has 3 factors."
+  ],
+  "answer": "The factors of 9 are 1, 3 and 9."
+ },
+ "pre-2": {
+  "goal": "We find: all the factors of 17.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 17 = 17.",
+   "Try 2 up to 16. None divides 17 exactly.",
+   "So the factors of 17 are 1 and 17."
+  ],
+  "why": "Only 1 × 17 makes 17. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "No other number works.",
+   "17 has 2 factors."
+  ],
+  "answer": "The factors of 17 are 1 and 17."
+ },
+ "ido-0": {
+  "goal": "We find: the factors of 5. We decide: is 5 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 5 = 5.",
+   "Try 2 up to 4. None divides 5 exactly.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1 and 5. Yes, 5 is prime."
+  ],
+  "why": "5 has exactly 2 factors: 1 and 5.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "5 has 1 and 5.",
+   "5 is prime."
+  ],
+  "answer": "The factors of 5 are 1 and 5. Yes, 5 is prime."
+ },
+ "ido-1": {
+  "goal": "We find: the factors of 6. We decide: is 6 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 6 = 6.",
+   "Try 2: 2 × 3 = 6.",
+   "3 is in a pair already. Stop.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1, 2, 3 and 6. No, 6 is not prime."
+  ],
+  "why": "6 has 4 factors: 1, 2, 3 and 6. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "6 has 1, 2, 3 and 6.",
+   "6 is not prime."
+  ],
+  "answer": "The factors of 6 are 1, 2, 3 and 6. No, 6 is not prime."
+ },
+ "ido-2": {
+  "goal": "We decide: is 1 a prime number?",
+  "steps": [
+   "A prime has exactly 2 factors.",
+   "1 × 1 = 1. The only factor of 1 is 1.",
+   "1 has 1 factor, not 2.",
+   "So circle No. 1 is not prime."
+  ],
+  "why": "A prime needs exactly 2 factors. 1 has only 1 factor.",
+  "say": [
+   "A prime needs exactly 2 factors.",
+   "1 has only 1 factor.",
+   "1 is not prime."
+  ],
+  "answer": "No. 1 has only 1 factor, so 1 is not prime."
+ },
+ "wedo-0": {
+  "goal": "We find: the factors of 9, 11 and 14, and which are prime.",
+  "steps": [
+   "Prime means exactly 2 factors.",
+   "9: 1 × 9 and 3 × 3. Factors 1, 3, 9. No.",
+   "11: only 1 × 11. Factors 1, 11. Yes.",
+   "14: 1 × 14 and 2 × 7. Factors 1, 2, 7, 14. No.",
+   "So 9: 1, 3, 9 (No). 11: 1, 11 (Yes). 14: 1, 2, 7, 14 (No)."
+  ],
+  "why": "Only 11 has exactly 2 factors. 9 has 3 and 14 has 4.",
+  "say": [
+   "Prime: exactly 2 factors.",
+   "9: No. 11: Yes.",
+   "14: No."
+  ],
+  "answer": "9: 1, 3, 9, not prime. 11: 1, 11, prime. 14: 1, 2, 7, 14, not prime.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Take 9 counters. Make 1 row of 9. Then make 3 equal rows.", {"k": "gk", "p": [["row", ["arr", 1, 9], ["arr", 3, 3]]]}],
+    ["Take 11 counters. Make 1 row of 11.", {"k": "arr", "r": 1, "c": 11, "on": 11}],
+    ["Try 2 rows of 6 with the 11 counters. Is every place full?", {"k": "arr", "r": 2, "c": 6, "on": 11}],
+    ["Take 14 counters. Make 1 row of 14. Then make 2 equal rows.", {"k": "gk", "p": [["row", ["arr", 1, 14], ["arr", 2, 7]]]}]
+   ],
+   "see": [
+    ["Look at the table. Start with 9. Try 2 rows. Is every place full?", [{"k": "own", "marks": [["ring", 6, 62, 396, 52]], "crop": [-4, -2, 416, 238], "h": 240}, {"k": "arr", "r": 2, "c": 5, "on": 9}]],
+    ["2 rows do not work. 9 makes 1 × 9 and 3 × 3. Write each number once.", [{"k": "own", "marks": [["ring", 6, 62, 396, 52]], "crop": [-4, -2, 416, 238], "h": 150}, {"k": "gk", "p": [["row", ["arr", 1, 9], ["arr", 3, 3]]]}]],
+    ["Now 11. Try 2 rows. Is every place full?", [{"k": "own", "marks": [["ring", 6, 118, 396, 52]], "crop": [-4, -2, 416, 238], "h": 150}, {"k": "arr", "r": 2, "c": 6, "on": 11}]],
+    ["2 rows do not work. 11 makes only 1 × 11.", [{"k": "own", "marks": [["ring", 6, 118, 396, 52]], "crop": [-4, -2, 416, 238], "h": 150}, {"k": "arr", "r": 1, "c": 11, "on": 11}]],
+    ["Now 14. Try 3 rows. Is every place full?", [{"k": "own", "marks": [["ring", 6, 174, 396, 52]], "crop": [-4, -2, 416, 238], "h": 150}, {"k": "arr", "r": 3, "c": 5, "on": 14}]],
+    ["3 rows do not work. 14 makes 1 × 14 and 2 × 7.", [{"k": "own", "marks": [["ring", 6, 174, 396, 52]], "crop": [-4, -2, 416, 238], "h": 150}, {"k": "gk", "p": [["row", ["arr", 1, 14], ["arr", 2, 7]]]}]],
+    ["So write the factors. Count them. Exactly 2 factors: write Yes. If not: write No.", {"k": "own", "marks": [["ring", 306, 62, 96, 164]], "crop": [-4, -2, 416, 238]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 6, 62, 396, 52]], "crop": [-4, -2, 416, 238], "h": 240}, {"k": "arr", "r": 2, "c": 5, "on": 9}],
+    [{"k": "own", "marks": [["ring", 6, 62, 396, 52]], "crop": [-4, -2, 416, 238], "h": 150}, {"k": "gk", "p": [["row", ["arr", 1, 9], ["arr", 3, 3]]]}],
+    [{"k": "own", "marks": [["ring", 6, 118, 396, 52]], "crop": [-4, -2, 416, 238], "h": 150}, {"k": "arr", "r": 1, "c": 11, "on": 11}],
+    [{"k": "own", "marks": [["ring", 6, 174, 396, 52]], "crop": [-4, -2, 416, 238], "h": 150}, {"k": "gk", "p": [["row", ["arr", 1, 14], ["arr", 2, 7]]]}],
+    {"k": "own", "marks": [["t", 204, 88, "1, 3, 9", "b", 36], ["t", 204, 144, "1, 11", "b", 36], ["t", 204, 200, "1, 2, 7, 14", "b", 36], ["t", 354, 88, "No", "b", 36], ["t", 354, 144, "Yes", "b", 36], ["t", 354, 200, "No", "b", 36]], "crop": [-4, -2, 416, 238]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the prime numbers up to 20.",
+  "steps": [
+   "Cross out 1. It has only 1 factor.",
+   "Circle 2. Cross out the other even numbers.",
+   "Circle 3. Cross out 9 and 15.",
+   "Circle each number left: each has only 1 and itself.",
+   "So the primes up to 20 are 2, 3, 5, 7, 11, 13, 17 and 19."
+  ],
+  "why": "Each of these has exactly 2 factors. Every other number up to 20 has more, or only 1.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "Primes: 2, 3, 5, 7.",
+   "Then 11, 13, 17, 19."
+  ],
+  "answer": "The primes up to 20 are 2, 3, 5, 7, 11, 13, 17 and 19.",
+  "pic": {
+   "fp": "1e7w28e",
+   "make": [
+    ["Take 1 counter. It makes only 1 row of 1. How many factors does 1 have?", {"k": "arr", "r": 1, "c": 1}],
+    ["Take 8 counters. They make 2 equal rows. The other even numbers after 2 do this too.", {"k": "arr", "r": 2, "c": 4}],
+    ["Make 9 and 15 in 3 equal rows.", {"k": "gk", "p": [["row", ["arr", 3, 3], ["arr", 3, 5]]]}],
+    ["Test the other numbers. This is 7. Try 2 rows, then 3 rows. Is a place empty?", [{"k": "arr", "r": 2, "c": 4, "on": 7}, {"k": "arr", "r": 3, "c": 3, "on": 7}]]
+   ],
+   "see": [
+    ["Look at the numbers 1 to 20. A prime has exactly 2 factors: 1 and itself.", {"k": "own"}],
+    ["Look at 1. How many factors does it have?", {"k": "own", "marks": [["ring", 8, 8, 48, 48]]}],
+    ["1 has only 1 factor. Cross it out.", {"k": "own", "marks": [["x", 18, 18, 28, 28]]}],
+    ["Keep 2. Which other numbers have 2 as a factor?", {"k": "own", "marks": [["x", 18, 18, 28, 28], ["ring", 64, 8, 48, 48]]}],
+    ["All the other even numbers have 2 as a factor. Cross them out.", {"k": "own", "marks": [["x", 18, 18, 28, 28], ["x", 186, 18, 28, 28], ["x", 18, 74, 28, 28], ["x", 130, 74, 28, 28], ["x", 242, 74, 28, 28], ["x", 74, 130, 28, 28], ["x", 186, 130, 28, 28], ["x", 18, 186, 28, 28], ["x", 130, 186, 28, 28], ["x", 242, 186, 28, 28]]}],
+    ["Keep 3. Which numbers left are in the 3 times table: 6, 9, 12, 15, 18?", {"k": "own", "marks": [["x", 18, 18, 28, 28], ["x", 186, 18, 28, 28], ["x", 18, 74, 28, 28], ["x", 130, 74, 28, 28], ["x", 242, 74, 28, 28], ["x", 74, 130, 28, 28], ["x", 186, 130, 28, 28], ["x", 18, 186, 28, 28], ["x", 130, 186, 28, 28], ["x", 242, 186, 28, 28], ["ring", 120, 8, 48, 48]]}],
+    ["So cross those out too. Circle every number that is left.", {"k": "own", "marks": [["x", 18, 18, 28, 28], ["x", 186, 18, 28, 28], ["x", 18, 74, 28, 28], ["x", 130, 74, 28, 28], ["x", 242, 74, 28, 28], ["x", 74, 130, 28, 28], ["x", 186, 130, 28, 28], ["x", 18, 186, 28, 28], ["x", 130, 186, 28, 28], ["x", 242, 186, 28, 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["x", 18, 18, 28, 28]]},
+    {"k": "own", "marks": [["x", 18, 18, 28, 28], ["x", 186, 18, 28, 28], ["x", 18, 74, 28, 28], ["x", 130, 74, 28, 28], ["x", 242, 74, 28, 28], ["x", 74, 130, 28, 28], ["x", 186, 130, 28, 28], ["x", 18, 186, 28, 28], ["x", 130, 186, 28, 28], ["x", 242, 186, 28, 28], ["path", "M65 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"]]},
+    {"k": "own", "marks": [["x", 18, 18, 28, 28], ["x", 186, 18, 28, 28], ["x", 18, 74, 28, 28], ["x", 130, 74, 28, 28], ["x", 242, 74, 28, 28], ["x", 74, 130, 28, 28], ["x", 186, 130, 28, 28], ["x", 18, 186, 28, 28], ["x", 130, 186, 28, 28], ["x", 242, 186, 28, 28], ["x", 186, 74, 28, 28], ["x", 242, 130, 28, 28], ["path", "M65 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M121 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"]]},
+    {"k": "own", "marks": [["x", 18, 18, 28, 28], ["x", 186, 18, 28, 28], ["x", 18, 74, 28, 28], ["x", 130, 74, 28, 28], ["x", 242, 74, 28, 28], ["x", 74, 130, 28, 28], ["x", 186, 130, 28, 28], ["x", 18, 186, 28, 28], ["x", 130, 186, 28, 28], ["x", 242, 186, 28, 28], ["x", 186, 74, 28, 28], ["x", 242, 130, 28, 28], ["path", "M65 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M121 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M233 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M65 88a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"]]},
+    {"k": "own", "marks": [["x", 18, 18, 28, 28], ["x", 186, 18, 28, 28], ["x", 18, 74, 28, 28], ["x", 130, 74, 28, 28], ["x", 242, 74, 28, 28], ["x", 74, 130, 28, 28], ["x", 186, 130, 28, 28], ["x", 18, 186, 28, 28], ["x", 130, 186, 28, 28], ["x", 242, 186, 28, 28], ["x", 186, 74, 28, 28], ["x", 242, 130, 28, 28], ["path", "M65 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M121 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M233 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M65 88a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M9 144a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M121 144a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M65 200a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["path", "M177 200a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: why 126, 2,378, 175 and 777 are not prime.",
+  "steps": [
+   "One more factor means not prime.",
+   "126 and 2,378 end in 6 and 8. They are even: 2 is a factor.",
+   "175 ends in 5: 5 is a factor.",
+   "777: 7 + 7 + 7 = 21. 21 is in the 3s.",
+   "So 126 and 2,378 are even, 175 ends in 5, and 777 is a multiple of 3."
+  ],
+  "why": "Each number has a factor other than 1 and itself, so none is prime. 777 = 7 × 111 too.",
+  "say": [
+   "One more factor means not prime.",
+   "126 and 2,378 are even.",
+   "175 ends in 5.",
+   "777 is a multiple of 3."
+  ],
+  "answer": "126 and 2,378 are even. 175 ends in 5. 777 is a multiple of 3.",
+  "pic": {
+   "fp": "1jbuqkk",
+   "make": [
+    ["126 ends in 6. 2,378 ends in 8. Put 6 counters and 8 counters in 2 rows. Are any left over?", {"k": "gk", "p": [["row", ["arr", 2, 3], ["arr", 2, 4]]]}],
+    ["175 ends in 5. Make rows of 5 counters: 5, 10, 15. Look at the last digits.", {"k": "arr", "r": 3, "c": 5}],
+    ["777: put down 7, 7 and 7 counters. How many counters?", {"k": "arr", "r": 3, "c": 7}],
+    ["There are 21 counters. Which times tables have 21?", {"k": "arr", "r": 3, "c": 7}]
+   ],
+   "see": [
+    ["Look at the 4 cards. A number with one more factor is not prime.", {"k": "own", "crop": [-4, -4, 460, 80]}],
+    ["126 and 2,378: look at the last digits, 6 and 8. Are they odd or even?", [{"k": "own", "marks": [["ring", 5, 5, 88, 62], ["ring", 217, 5, 124, 62]], "crop": [-4, -4, 460, 80]}, {"k": "cards", "items": ["odd: 1, 3, 5, 7, 9", "even: 0, 2, 4, 6, 8"]}]],
+    ["175: look at the last digit. In which times table do numbers end in 0 or 5?", [{"k": "own", "marks": [["ring", 111, 5, 88, 62]], "crop": [-4, -4, 460, 80]}, {"k": "cards", "items": ["2 times table", "3 times table", "5 times table"]}]],
+    ["777: add the digits. 7 + 7 + 7 = ?", [{"k": "own", "marks": [["ring", 360, 5, 88, 62]], "crop": [-4, -4, 460, 80]}, {"k": "eq", "rows": ["7 + 7 + 7 = ?"]}]],
+    ["7 + 7 + 7 = 21. Which times table has 21: the 2s, the 3s or the 5s?", [{"k": "own", "marks": [["ring", 360, 5, 88, 62]], "crop": [-4, -4, 460, 80]}, {"k": "cards", "items": [["2s", "18, 20, 22"], ["3s", "15, 18, 21"], ["5s", "15, 20, 25"]]}]],
+    ["So finish each sentence: even or odd, the last digit, and the times table.", [{"k": "own", "crop": [-4, -4, 460, 80]}, {"k": "eq", "rows": ["126 and 2,378 are ?", "175 ends in ?", "777 is a multiple of ?"], "size": 30}]]
+   ]
+  },
+  "fill": ["even", "5", "3"]
+ },
+ "wedo-3": {
+  "goal": "We decide: do we agree that prime numbers are always odd?",
+  "steps": [
+   "A prime number has exactly 2 factors.",
+   "The factors of 2 are 1 and 2. 2 has exactly 2 factors.",
+   "2 is an even number.",
+   "So circle Disagree. 2 is prime and even."
+  ],
+  "why": "One number that does not fit is enough: 2 is prime and it is even.",
+  "say": [
+   "2 has exactly 2 factors.",
+   "2 is an even number."
+  ],
+  "answer": "Disagree. 2 is prime and even.",
+  "pic": {
+   "fp": "4pkdup",
+   "make": [
+    ["Take 2 counters. Make 1 row of 2.", {"k": "arr", "r": 1, "c": 2}],
+    ["Try 2 rows. You get 2 rows of 1. The same 2 numbers: 1 and 2.", {"k": "gk", "p": [["row", ["arr", 1, 2], ["arr", 2, 1]]]}],
+    ["Can 2 counters make any other equal rows? How many factors does 2 have?", {"k": "gk", "p": [["row", ["arr", 1, 2], ["arr", 2, 1]]]}]
+   ],
+   "see": [
+    ["Mo says prime numbers are always odd. Look at 2 dots: 1 row of 2.", {"k": "own"}],
+    ["What are the factors of 2? How many factors?", [{"k": "own", "crop": [-60, 2, 206, 72], "h": 150}, {"k": "eq", "rows": ["factors of 2: ?"]}]],
+    ["The factors are 1 and 2. That is exactly 2 factors.", [{"k": "own", "crop": [-60, 2, 206, 72], "h": 150}, {"k": "eq", "rows": ["factors of 2: 1, 2"]}]],
+    ["Now find 2. Is it odd or even?", [{"k": "own", "crop": [-60, 2, 206, 72], "h": 150}, {"k": "cards", "items": ["odd: 1, 3, 5, 7, 9", "even: 2, 4, 6, 8, 10"]}]],
+    ["So does 2 fit what Mo says? Circle Agree or Disagree. Write the number that shows why.", [{"k": "own", "crop": [-60, 2, 206, 72], "h": 150}, {"k": "cards", "items": ["Agree", "Disagree"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the factors of 7. We decide: is 7 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 7 = 7.",
+   "Try 2 up to 6. None divides 7 exactly.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1 and 7. Yes, 7 is prime."
+  ],
+  "why": "7 has exactly 2 factors: 1 and 7.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "7 has 1 and 7.",
+   "7 is prime."
+  ],
+  "answer": "The factors of 7 are 1 and 7. Yes, 7 is prime."
+ },
+ "youdo-3": {
+  "goal": "We find: the factors of 25. We decide: is 25 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 25 = 25.",
+   "2 to 4 do not work. Try 5: 5 × 5 = 25.",
+   "5 pairs with itself. Write 5 once.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1, 5 and 25. No, 25 is not prime."
+  ],
+  "why": "25 has 3 factors: 1, 5 and 25. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "25 has 1, 5 and 25.",
+   "25 is not prime."
+  ],
+  "answer": "The factors of 25 are 1, 5 and 25. No, 25 is not prime.",
+  "keep": [{"k": "tab", "rows": [["1 × 25 = 25", "yes"], ["2 × ? = 25", ""], ["3 × ? = 25", ""], ["4 × ? = 25", ""], ["5 × ? = 25", ""]], "head": ["pair", "works?"], "hr": [0]}, {"k": "tab", "rows": [["1 × 25 = 25", "yes"], ["2 × ☐ = 25", "no"], ["3 × ☐ = 25", "no"], ["4 × ☐ = 25", "no"], ["5 × 5 = 25", "yes"]], "head": ["pair", "works?"], "hr": [4]}, [{"k": "arr", "r": 5, "c": 5}, {"k": "eq", "rows": ["5 × 5 = 25"]}], [{"k": "cards", "items": ["1", "5", "25"]}, {"k": "eq", "rows": ["factors: ?"]}], [{"k": "cards", "items": ["1", "5", "25"]}, {"k": "eq", "rows": ["3 factors: 25 is not prime"]}]],
+  "makePics": [-1, {"k": "arr", "r": 1, "c": 25}, -1, [{"k": "arr", "r": 1, "c": 25}, {"k": "arr", "r": 5, "c": 5}], [{"k": "arr", "r": 1, "c": 25}, {"k": "arr", "r": 5, "c": 5}, {"k": "eq", "rows": ["factors: ?"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: Talal's prime number from the clues.",
+  "steps": [
+   "3 less than a multiple of 10: 17, 27 or 37.",
+   "27 = 3 × 9. It is not prime.",
+   "17 = 16 + 1. 16 is not a multiple of 6. No.",
+   "Test the last number: 36 is a multiple of 6.",
+   "So 36 + 1 = 37 and 40 − 3 = 37. Talal's number is 37."
+  ],
+  "why": "37 is prime, and it fits every clue.",
+  "say": [
+   "I use each clue.",
+   "36 + 1 = 37.",
+   "40 − 3 = 37."
+  ],
+  "answer": "Talal's number is 37.",
+  "pic": {
+   "fp": "1yu764h",
+   "make": [
+    ["Stand on 20, 30 and 40. Step back 3 each time. You land on 17, 27 and 37.", {"k": "line", "lo": 10, "hi": 40, "step": 1, "lab": 10, "jumps": [[20, 17, "− 3"], [30, 27, "− 3"], [40, 37, "− 3"]], "pts": [[17, null], [27, null], [37, null]]}],
+    ["Test 27 with counters. 3 rows of 9 work. 27 is not prime. Put it away.", {"k": "arr", "r": 3, "c": 9}],
+    ["Take 1 away from 17: 16. Try to make rows of 6. There are gaps.", {"k": "arr", "r": 3, "c": 6, "on": 16}],
+    ["Take 1 away from 37: 36. Try to make rows of 6. Are there gaps?", {"k": "arr", "r": 6, "c": 6}]
+   ],
+   "see": [
+    ["Shade the prime numbers between 10 and 39.", {"k": "sq100", "nums": true, "upto": 40, "shade": [11, 13, 17, 19, 23, 29, 31, 37]}],
+    ["Ring the numbers that are 1 more than a multiple of 6: 12 + 1, 18 + 1, 24 + 1 ...", {"k": "sq100", "nums": true, "upto": 40, "shade": [11, 13, 17, 19, 23, 29, 31, 37], "ring": [13, 19, 25, 31, 37]}],
+    ["13, 19, 31 and 37 pass both tests. Add 3 to each one.", {"k": "tab", "rows": [["number", "13", "19", "31", "37"], ["+ 3", "16", "22", "34", "40"]], "first": true}],
+    ["So find the number where + 3 makes a multiple of 10. Write Talal's number.", [{"k": "tab", "rows": [["number", "13", "19", "31", "37"], ["+ 3", "16", "22", "34", "40"]], "first": true}, {"k": "eq", "rows": ["Talal's number = ?"]}]]
+   ]
+  },
+  "fill": ["37"]
+ },
+ "exit-0": {
+  "goal": "We find: the factors of 15. We decide: is 15 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 15 = 15.",
+   "2 does not work. Try 3: 3 × 5 = 15.",
+   "4 does not work. 5 is in a pair already. Stop.",
+   "Count the factors: 1, 3, 5 and 15. A prime has exactly 2 factors.",
+   "So the factors are 1, 3, 5 and 15. No, 15 is not prime."
+  ],
+  "why": "15 has 4 factors: 1, 3, 5 and 15. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "15 has 1, 3, 5 and 15.",
+   "15 is not prime."
+  ],
+  "answer": "The factors of 15 are 1, 3, 5 and 15. No, 15 is not prime.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "arr", "r": 1, "c": 15, "as": "sq"}, {"k": "eq", "rows": ["1 × 15 = 15"]}], [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, {"k": "eq", "rows": ["3 × 5 = 15"]}], {"k": "tab", "head": ["Try", "Pair"], "rows": [["1", "1 × 15"], ["2", "no"], ["3", "3 × 5"], ["4", "no"], ["5", "in a pair already"]], "hr": [3, 4]}, [{"k": "cards", "items": ["1", "3", "5", "15"], "now": [0, 1, 2, 3]}, {"k": "cards", "items": ["Yes", "No"]}], [{"k": "cards", "items": ["1", "3", "5", "15"]}, {"k": "cards", "items": ["Yes", "No"], "now": [1], "dim": [0]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: the factors of 14. We decide: is 14 prime?",
+  "steps": [
+   "Go in order. Start at 1: 1 × 14 = 14.",
+   "Try 2: 2 × 7 = 14.",
+   "3 to 6 do not work. 7 is in a pair already. Stop.",
+   "Count the factors. Exactly 2 is prime.",
+   "So the factors are 1, 2, 7 and 14. No, 14 is not prime."
+  ],
+  "why": "14 has 4 factors: 1, 2, 7 and 14. A prime has exactly 2.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "14 has 1, 2, 7 and 14.",
+   "14 is not prime."
+  ],
+  "answer": "The factors of 14 are 1, 2, 7 and 14. No, 14 is not prime."
+ },
+ "youdo-2": {
+  "goal": "We decide: true or false for each prime claim.",
+  "steps": [
+   "A prime has exactly 2 factors: 1 and itself.",
+   "13: only 1 × 13. 2 factors. True.",
+   "21 = 3 × 7. 4 factors: 1, 3, 7, 21. False.",
+   "2: only 1 × 2. 2 factors. True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "13 and 2 have exactly 2 factors. 21 has 4.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "13: true. 21: false.",
+   "2: true."
+  ],
+  "answer": "True, False, True.",
+  "pic": {
+   "fp": "qkrena",
+   "make": [
+    ["Take 13 counters. 1 row of 13 works.", {"k": "arr", "r": 1, "c": 13}],
+    ["Try 13 in 2 rows, then in 3 rows. There are gaps. The rows are not equal.", [{"k": "arr", "r": 2, "c": 7, "on": 13}, {"k": "arr", "r": 3, "c": 5, "on": 13}]],
+    ["Take 21 counters. 3 rows of 7 work. No gaps.", {"k": "arr", "r": 3, "c": 7}],
+    ["Take 2 counters. 1 row of 2 works. The only factors are 1 and 2.", {"k": "arr", "r": 1, "c": 2}]
+   ],
+   "see": [
+    ["A prime has exactly 2 factors: 1 and itself. List the factors of 13.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["13", "1 × 13", "1, 13"], ["21", "", ""], ["2", "", ""]], "hr": [0]}],
+    ["List the factors of 21.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["13", "1 × 13", "1, 13"], ["21", "1 × 21, 3 × 7", "1, 3, 7, 21"], ["2", "", ""]], "hr": [1]}],
+    ["List the factors of 2.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["13", "1 × 13", "1, 13"], ["21", "1 × 21, 3 × 7", "1, 3, 7, 21"], ["2", "1 × 2", "1, 2"]], "hr": [2]}],
+    ["So count the factors of each number. Exactly 2: circle True. More than 2: circle False.", {"k": "tab", "head": ["number", "factors", "how many?"], "rows": [["13", "1, 13", "?"], ["21", "1, 3, 7, 21", "?"], ["2", "1, 2", "?"]]}]
+   ]
+  },
+  "fill": [null, "2", "4", "2"]
+ },
+ "youdo-4": {
+  "goal": "We find: the missing primes in the two rows.",
+  "steps": [
+   "Row 1: count on from 13. 14 and 16 are even. 15 = 3 × 5.",
+   "Row 2: count back from 29. 28, 26 and 24 are even. 27 = 3 × 9 and 25 = 5 × 5.",
+   "The next number in each row has only 2 factors: 1 and itself.",
+   "So the missing primes are 17 and 23."
+  ],
+  "why": "A prime has exactly 2 factors. We test each number in order.",
+  "say": [
+   "I test each number in order.",
+   "Even numbers have 2 as a factor.",
+   "A prime has exactly 2 factors."
+  ],
+  "answer": "The missing primes are 17 and 23.",
+  "pic": {
+   "fp": "c6vq7k",
+   "make": [
+    ["After 13: take 14 counters. They make 2 equal rows. 14 is not prime.", {"k": "arr", "r": 2, "c": 7}],
+    ["Take 15 counters. They make 3 equal rows. 15 is not prime. Test the next numbers.", {"k": "arr", "r": 3, "c": 5}],
+    ["Before 29: take 27 counters. They make 3 equal rows. 27 is not prime.", {"k": "arr", "r": 3, "c": 9}],
+    ["Take 25 counters. They make 5 equal rows. 25 is not prime. Test the next numbers.", {"k": "arr", "r": 5, "c": 5}]
+   ],
+   "see": [
+    ["Look at the 2 rows of primes. Row 1 goes up. Row 2 goes down.", {"k": "own", "crop": [-2, -4, 436, 168]}],
+    ["Row 1: these numbers come after 13. Which of 14, 15 and 16 have a factor 2 or 3?", [{"k": "own", "marks": [["ring", 266, 2, 63, 68]], "crop": [-2, -4, 436, 168], "h": 165}, {"k": "cards", "items": ["14", "15", "16", "17", "18"], "dim": [], "w": 9}]],
+    ["14 and 16 are even. 15 = 3 × 5. They are not prime.", [{"k": "own", "marks": [["ring", 266, 2, 63, 68]], "crop": [-2, -4, 436, 168], "h": 165}, {"k": "cards", "items": ["14", "15", "16", "17", "18"], "dim": [0, 1, 2], "w": 9}]],
+    ["Row 2: these numbers come before 29. Look at 28 to 24. Which have a factor 2, 3 or 5?", [{"k": "own", "marks": [["ring", 276, 90, 64, 68]], "crop": [-2, -4, 436, 168], "h": 165}, {"k": "cards", "items": ["28", "27", "26", "25", "24", "23", "22", "21", "20"], "dim": [], "w": 9}]],
+    ["28, 26 and 24 are even. 27 = 3 × 9. 25 = 5 × 5. They are not prime.", [{"k": "own", "marks": [["ring", 276, 90, 64, 68]], "crop": [-2, -4, 436, 168], "h": 165}, {"k": "cards", "items": ["28", "27", "26", "25", "24", "23", "22", "21", "20"], "dim": [0, 1, 2, 3, 4], "w": 9}]],
+    ["So test the numbers that are left. Write the first prime you find for each row.", [{"k": "own", "marks": [["ring", 266, 2, 63, 68], ["ring", 276, 90, 64, 68]], "crop": [-2, -4, 436, 168], "h": 165}, {"k": "cards", "items": [["17", "row 1"], ["18", "row 1"], ["23", "row 2"], ["22", "row 2"], ["21", "row 2"], ["20", "row 2"]], "w": 6}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 266, 2, 63, 68]], "crop": [-2, -4, 436, 168], "h": 165}, {"k": "cards", "items": ["14", "15", "16", "17", "18"], "dim": [], "w": 9}],
+    [{"k": "own", "marks": [["ring", 276, 90, 64, 68]], "crop": [-2, -4, 436, 168], "h": 165}, {"k": "cards", "items": ["28", "27", "26", "25", "24", "23", "22", "21", "20"], "dim": [0, 1, 2, 3, 4], "w": 9}],
+    [{"k": "own", "marks": [["ring", 266, 2, 63, 68], ["ring", 276, 90, 64, 68]], "crop": [-2, -4, 436, 168], "h": 165}, {"k": "cards", "items": [["17", "row 1"], ["18", "row 1"], ["23", "row 2"], ["22", "row 2"], ["21", "row 2"], ["20", "row 2"]], "w": 6}],
+    [{"k": "own", "marks": [["fill", 279, 14, 36, 44, "w"], ["fill", 290, 102, 36, 44, "w"], ["t", 297, 37, "17", "b", 42], ["t", 308, 125, "23", "b", 42], ["path", "M269.5 4h55v64h-55z", "b"], ["path", "M280.5 92h55v64h-55z", "b"]], "crop": [-2, -4, 436, 168], "h": 200}, {"k": "cards", "items": [["17", "only 1 × 17"], ["23", "only 1 × 23"]], "w": 2}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the prime numbers from 51 to 80.",
+  "steps": [
+   "Cross out the even numbers.",
+   "Cross out the numbers that end in 5.",
+   "Digit sum in the 3s means ÷ 3: cross out 51, 57, 63, 69.",
+   "Check the 7s: cross out 77 = 7 × 11.",
+   "So the primes are 53, 59, 61, 67, 71, 73 and 79."
+  ],
+  "why": "Each of these has no factor but 1 and itself. The rest are even, end in 5 or are in the 3s or 7s.",
+  "say": [
+   "Even or ends in 5: not prime.",
+   "I check 3 and 7.",
+   "53, 59, 61, 67, 71, 73, 79."
+  ],
+  "answer": "The primes are 53, 59, 61, 67, 71, 73 and 79.",
+  "note": "The number grid (51 to 80) is only in the picture; the range follows the guide.",
+  "pic": {
+   "fp": "175jd05",
+   "make": [
+    ["Even numbers make 2 equal rows. This is 52: 2 rows of 26.", {"k": "arr", "r": 2, "c": 26}],
+    ["Numbers that end in 5 make 5 equal rows. This is 55: 5 rows of 11.", {"k": "arr", "r": 5, "c": 11}],
+    ["Some numbers make 3 equal rows. This is 51: 3 rows of 17.", {"k": "arr", "r": 3, "c": 17}],
+    ["77 makes 7 equal rows of 11. Which numbers make only 1 row? Those are prime.", {"k": "arr", "r": 7, "c": 11}]
+   ],
+   "see": [
+    ["Look at the numbers 51 to 80. Which numbers have 2 as a factor?", {"k": "own"}],
+    ["The even numbers have 2 as a factor. Cross them out. Now which numbers end in 5?", {"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28]]}],
+    ["55, 65 and 75 have 5 as a factor. Cross them out. Now test 51 for 3: add the digits. 5 + 1 = ?", [{"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28], ["ring", 7, 7, 42, 42]], "h": 190}, {"k": "eq", "rows": ["5 + 1 = ?"]}]],
+    ["5 + 1 = 6. 6 is in the 3 times table, and 51 is too. Cross out 51.", [{"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28], ["x", 14, 14, 28, 28]], "h": 190}, {"k": "eq", "rows": ["5 + 1 = 6"]}]],
+    ["Now test 77 for 7. 7 × 11 = ?", [{"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28], ["x", 14, 14, 28, 28], ["ring", 295, 103, 42, 42]], "h": 190}, {"k": "eq", "rows": ["7 × 11 = ?"]}]],
+    ["7 × 11 = 77. 7 is a factor of 77. Cross it out.", [{"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28], ["x", 14, 14, 28, 28], ["x", 302, 110, 28, 28]], "h": 190}, {"k": "eq", "rows": ["7 × 11 = 77"]}]],
+    ["So test the other numbers for 3: add the digits. Cross out those in the 3s. Circle the numbers that are left.", {"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28], ["x", 14, 14, 28, 28], ["x", 302, 110, 28, 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28]]},
+    {"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28]]},
+    [{"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28], ["x", 14, 14, 28, 28], ["x", 302, 14, 28, 28], ["x", 110, 62, 28, 28], ["x", 398, 62, 28, 28]], "h": 190}, {"k": "eq", "rows": [["5 + 1 = 6", "51"], ["5 + 7 = 12", "57"], ["6 + 3 = 9", "63"], ["6 + 9 = 15", "69"]], "size": 26}],
+    [{"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28], ["x", 14, 14, 28, 28], ["x", 302, 14, 28, 28], ["x", 110, 62, 28, 28], ["x", 398, 62, 28, 28], ["x", 302, 110, 28, 28]], "h": 190}, {"k": "eq", "rows": ["7 × 11 = 77"]}],
+    {"k": "own", "marks": [["x", 62, 14, 28, 28], ["x", 158, 14, 28, 28], ["x", 254, 14, 28, 28], ["x", 350, 14, 28, 28], ["x", 446, 14, 28, 28], ["x", 62, 62, 28, 28], ["x", 158, 62, 28, 28], ["x", 254, 62, 28, 28], ["x", 350, 62, 28, 28], ["x", 446, 62, 28, 28], ["x", 62, 110, 28, 28], ["x", 158, 110, 28, 28], ["x", 254, 110, 28, 28], ["x", 350, 110, 28, 28], ["x", 446, 110, 28, 28], ["x", 206, 14, 28, 28], ["x", 206, 62, 28, 28], ["x", 206, 110, 28, 28], ["x", 14, 14, 28, 28], ["x", 302, 14, 28, 28], ["x", 110, 62, 28, 28], ["x", 398, 62, 28, 28], ["x", 302, 110, 28, 28], ["path", "M104 28a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "b"], ["path", "M392 28a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "b"], ["path", "M8 76a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "b"], ["path", "M296 76a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "b"], ["path", "M8 124a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "b"], ["path", "M104 124a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "b"], ["path", "M392 124a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "b"]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: Khadija's prime number from the clues.",
+  "steps": [
+   "Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
+   "Take away 1 from each: 0, 1, 2, 3, 5, 7, 11, 15, 23, 47.",
+   "1 more than a multiple of 11: 12, 23, 34, 45.",
+   "Find the number in both lists. Check that it is prime.",
+   "So 24 − 1 = 23 and 22 + 1 = 23. Khadija's number is 23."
+  ],
+  "why": "23 is prime, and it fits both clues.",
+  "say": [
+   "I use each clue.",
+   "22 + 1 = 23.",
+   "24 − 1 = 23."
+  ],
+  "answer": "Khadija's number is 23.",
+  "pic": {
+   "fp": "eh1os8",
+   "make": [
+    ["Make equal rows with 48 counters. 6 rows of 8 work. 6 and 8 are factors of 48.", {"k": "arr", "r": 6, "c": 8}],
+    ["Find every way. Write each factor of 48 on a card.", {"k": "cards", "items": ["1", "2", "3", "4", "6", "8", "12", "16", "24", "48"], "w": 5}],
+    ["Khadija's number is 1 less than a factor. Take 1 away from each card.", {"k": "cards", "items": [["0", "1 − 1"], ["1", "2 − 1"], ["2", "3 − 1"], ["3", "4 − 1"], ["5", "6 − 1"], ["7", "8 − 1"], ["11", "12 − 1"], ["15", "16 − 1"], ["23", "24 − 1"], ["47", "48 − 1"]], "w": 5}]
+   ],
+   "see": [
+    ["List the factors of 48 in pairs.", {"k": "tab", "head": ["pairs that make 48"], "rows": [["1 × 48"], ["2 × 24"], ["3 × 16"], ["4 × 12"], ["6 × 8"]]}],
+    ["Write 1 less than each factor. Khadija's number is in this row.", {"k": "tab", "rows": [["factor", "1", "2", "3", "4", "6", "8", "12", "16", "24", "48"], ["1 less", "0", "1", "2", "3", "5", "7", "11", "15", "23", "47"]], "first": true, "hr": [1]}],
+    ["Mark 1 more than each multiple of 11: 11 + 1, 22 + 1, 33 + 1, 44 + 1.", {"k": "line", "lo": 0, "hi": 55, "step": 1, "lab": 11, "pts": [[12, "12"], [23, "23"], [34, "34"], [45, "45"]]}],
+    ["So find the prime number that is in both pictures. Write it.", [{"k": "tab", "rows": [["factor", "1", "2", "3", "4", "6", "8", "12", "16", "24", "48"], ["1 less", "0", "1", "2", "3", "5", "7", "11", "15", "23", "47"]], "first": true, "hr": [1]}, {"k": "line", "lo": 0, "hi": 55, "step": 1, "lab": 11, "pts": [[12, "12"], [23, "23"], [34, "34"], [45, "45"]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: which number is the only even prime?",
+  "steps": [
+   "A prime has exactly 2 factors.",
+   "2: only 1 × 2. 2 factors. Prime.",
+   "4 = 2 × 2. 10 = 2 × 5. Not prime.",
+   "So circle 2."
+  ],
+  "why": "2 has exactly 2 factors: 1 and 2. Every other even number has 2 as a factor too.",
+  "say": [
+   "2 has 2 factors: 1 and 2.",
+   "2 is the only even prime.",
+   "I circle 2."
+  ],
+  "answer": "2 is the only even prime number.",
+  "note": "The card's choice list runs together in the lesson text (2410). The numbers 2, 4, 10 are read from the guide and key.",
+  "pic": {
+   "fp": "1usm77v",
+   "make": [
+    ["Take 2 counters. Put them in equal rows. Only 1 row works: 1 × 2.", {"k": "arr", "r": 1, "c": 2}],
+    ["Take 4 counters. 1 row of 4 works. 2 rows of 2 work too.", {"k": "arr", "r": 2, "c": 2}],
+    ["Take 10 counters. 1 row of 10 works. 2 rows of 5 work too.", {"k": "arr", "r": 2, "c": 5}]
+   ],
+   "see": [
+    ["A prime has exactly 2 factors. Write the ways to make 2, then its factors.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["2", "1 × 2", "1, 2"], ["4", "", ""], ["10", "", ""]], "hr": [0]}],
+    ["Do the same for 4. Write 2 only one time.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["2", "1 × 2", "1, 2"], ["4", "1 × 4, 2 × 2", "1, 2, 4"], ["10", "", ""]], "hr": [1]}],
+    ["Do the same for 10.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["2", "1 × 2", "1, 2"], ["4", "1 × 4, 2 × 2", "1, 2, 4"], ["10", "1 × 10, 2 × 5", "1, 2, 5, 10"]], "hr": [2]}],
+    ["So circle the number with exactly 2 factors.", [{"k": "tab", "head": ["number", "ways", "factors"], "rows": [["2", "1 × 2", "1, 2"], ["4", "1 × 4, 2 × 2", "1, 2, 4"], ["10", "1 × 10, 2 × 5", "1, 2, 5, 10"]]}, {"k": "cards", "items": ["2", "4", "10"]}]]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 527 + 346 = .",
+  "steps": [
+   "Write 527 over 346, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 2 + 4 + the exchanged 1 = 7.",
+   "Hundreds: 5 + 3 = 8.",
+   "So 527 + 346 = 873."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "527 + 346 = 873."
+  ],
+  "answer": "527 + 346 = 873."
+ },
+ "pre-0": {
+  "goal": "We find: how many factors 1 has.",
+  "steps": [
+   "The only way to make 1 is 1 × 1.",
+   "Both numbers are the same, 1.",
+   "So 1 has 1 factor: just 1."
+  ],
+  "why": "1 is not a prime number, because a prime has exactly 2 factors.",
+  "say": [
+   "1 × 1 makes 1.",
+   "1 has only 1 factor."
+  ],
+  "answer": "1 has 1 factor: just 1.",
+  "pic": {
+   "fp": "hxusrl",
+   "see": [
+    ["Draw 1 dot. It makes only 1 row: 1 × 1.", {"k": "arr", "r": 1, "c": 1, "top": "1", "side": "1"}],
+    ["Both numbers in 1 × 1 are the same. Count that factor one time.", [{"k": "arr", "r": 1, "c": 1, "top": "1", "side": "1"}, {"k": "eq", "rows": ["1 = 1 × 1"]}]],
+    ["So write how many factors 1 has.", [{"k": "arr", "r": 1, "c": 1, "top": "1", "side": "1"}, {"k": "eq", "rows": ["number of factors = ?"]}]]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "warm-1": {
+  "goal": "We find: how many hundreds are in 3,600.",
+  "steps": [
+   "1 thousand = 10 hundreds.",
+   "3 thousands = 30 hundreds.",
+   "Put the 6 hundreds with them.",
+   "So 30 + 6 = 36. 3,600 = 36 hundreds."
+  ],
+  "why": "Each thousand is made of 10 hundreds.",
+  "say": [
+   "1 thousand is 10 hundreds.",
+   "3 thousands is 30 hundreds.",
+   "3,600 is 36 hundreds."
+  ],
+  "answer": "3,600 = 36 hundreds.",
+  "pic": {
+   "fp": "1cm9jxv",
+   "see": [
+    ["Write 3,600 in the chart. It has 3 thousands and 6 hundreds.", {"k": "pv", "cols": "Th H T O", "rows": ["3,600"], "hl": ["Th", "H"]}],
+    ["1 thousand is 10 hundreds. Draw 3 thousands and 6 hundreds.", {"k": "bar", "rows": [{"top": "3,600", "parts": [[1000, "10 hundreds", "r"], [1000, "10 hundreds", "r"], [1000, "10 hundreds", "r"], [600, "6 hundreds", "b"]]}]}],
+    ["So count all the hundreds. Write how many.", [{"k": "bar", "rows": [{"top": "3,600", "parts": [[1000, "10 hundreds", "r"], [1000, "10 hundreds", "r"], [1000, "10 hundreds", "r"], [600, "6 hundreds", "b"]]}]}, {"k": "eq", "rows": ["10 + 10 + 10 + 6 = ?"]}]]
+   ]
+  }
+ }
+}

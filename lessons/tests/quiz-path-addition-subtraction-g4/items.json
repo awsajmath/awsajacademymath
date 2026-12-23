@@ -39,6 +39,369 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+       "id": "G3_Add_and_subtract_1s_10s_100s_and_1000s",
+       "title": "Add and subtract 1s, 10s, 100s and 1,000s"
+      },
+      {
+       "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+       "id": "G3_Add_up_to_two_4_digit_numbers_no_exchange",
+       "title": "Add up to two 4-digit numbers - no exchange"
+      },
+      {
+       "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+       "id": "G3_Subtract_two_4_digit_numbers_no_exchange",
+       "title": "Subtract two 4-digit numbers - no exchange"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g4 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g4 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g4 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g4 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-path-addition-subtraction-g4-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 1,825 + 500 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2,325",
+       "accept": [
+        "2,325",
+        "2325"
+       ],
+       "paper_answer": "2,325",
+       "answer_full": "2,325",
+       "points": 1,
+       "help": "Find the answer. What is 1,825 plus 500?",
+       "read_aloud": "Find the answer. What is 1,825 plus 500?",
+       "model_boxes": false,
+       "answer_line": "1,825 + 500 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Add_and_subtract_1s_10s_100s_and_1000s",
+        "title": "Add and subtract 1s, 10s, 100s and 1,000s",
+        "url": "/lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/",
+        "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "400": "500",
+        "3825": "1825",
+        "4225": "2325"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g4-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 3,805 − 40 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,765",
+       "accept": [
+        "3,765",
+        "3765"
+       ],
+       "paper_answer": "3,765",
+       "answer_full": "3,765",
+       "points": 1,
+       "help": "Find the answer. What is 3,805 minus 40?",
+       "read_aloud": "Find the answer. What is 3,805 minus 40?",
+       "model_boxes": false,
+       "answer_line": "3,805 − 40 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Add_and_subtract_1s_10s_100s_and_1000s",
+        "title": "Add and subtract 1s, 10s, 100s and 1,000s",
+        "url": "/lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/",
+        "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "50": "40",
+        "3825": "3805",
+        "3775": "3765"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g4-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Add 4,135 + 2,614.",
+       "form_prompt": "Add 4,135 + 2,614.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6,749",
+       "accept": [
+        "6,749",
+        "6749"
+       ],
+       "paper_answer": "6,749",
+       "answer_full": "6,749",
+       "points": 1,
+       "help": "Add 4,135 + 2,614.",
+       "read_aloud": "Add 4,135 + 2,614.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g4/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Add_up_to_two_4_digit_numbers_no_exchange",
+        "title": "Add up to two 4-digit numbers - no exchange",
+        "url": "/lessons/g3-add-up-to-two-4-digit-numbers-no-exchange/",
+        "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "colsum"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g4-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Add 6,214 + 573. Line up the digits.",
+       "form_prompt": "Add 6,214 + 573. Line up the digits.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6,787",
+       "accept": [
+        "6,787",
+        "6787"
+       ],
+       "paper_answer": "6,787",
+       "answer_full": "6,787",
+       "points": 1,
+       "help": "Add 6,214 + 573. Line up the digits.",
+       "read_aloud": "Add 6,214 + 573. Line up the digits.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g4/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Add_up_to_two_4_digit_numbers_no_exchange",
+        "title": "Add up to two 4-digit numbers - no exchange",
+        "url": "/lessons/g3-add-up-to-two-4-digit-numbers-no-exchange/",
+        "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "colsum"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g4-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Subtract 5,624 − 2,301.",
+       "form_prompt": "Subtract 5,624 − 2,301.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,323",
+       "accept": [
+        "3,323",
+        "3323"
+       ],
+       "paper_answer": "3,323",
+       "answer_full": "3,323",
+       "points": 1,
+       "help": "Subtract 5,624 − 2,301.",
+       "read_aloud": "Subtract 5,624 − 2,301.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g4/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_no_exchange",
+        "title": "Subtract two 4-digit numbers - no exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-no-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g4-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Subtract 7,405 − 404. Line up the digits.",
+       "form_prompt": "Subtract 7,405 − 404. Line up the digits.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7,001",
+       "accept": [
+        "7,001",
+        "7001"
+       ],
+       "paper_answer": "7,001",
+       "answer_full": "7,001",
+       "points": 1,
+       "help": "Subtract 7,405 − 404. Line up the digits.",
+       "read_aloud": "Subtract 7,405 − 404. Line up the digits.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g4/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_no_exchange",
+        "title": "Subtract two 4-digit numbers - no exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-no-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Addition and subtraction pathway · review day",
+     "paper": "quiz-path-addition-subtraction-g4/w02.pdf",
+     "key": "quiz-path-addition-subtraction-g4/w02-key.pdf",
+     "html": "quiz-path-addition-subtraction-g4/w02.html",
+     "key_html": "quiz-path-addition-subtraction-g4/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
        "slug": "g4-mental-strategies",
        "id": "G4_Mental_strategies",
        "title": "Mental strategies"
@@ -56,117 +419,40 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W01 3",
+        "where": "quiz-path-addition-subtraction-g4 W02 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W01 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W01 4",
+        "where": "quiz-path-addition-subtraction-g4 W02 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W01 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W01 5",
+        "where": "quiz-path-addition-subtraction-g4 W02 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W01 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W01 6",
+        "where": "quiz-path-addition-subtraction-g4 W02 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 5
      },
      "items": [
       {
-       "id": "quiz-path-addition-subtraction-g4-w01-1",
+       "id": "quiz-path-addition-subtraction-g4-w02-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "prompt": "Find 6,264 − 1,138. Use the column method.",
-       "form_prompt": "Find 6,264 − 1,138. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5,126",
-       "accept": [
-        "5,126",
-        "5126"
-       ],
-       "paper_answer": "5,126",
-       "answer_full": "5,126",
-       "points": 1,
-       "help": "Find 6,264 − 1,138. Use the column method.",
-       "read_aloud": "Find 6,264 − 1,138. Use the column method.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g4/w01.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "slug": "g4-mental-strategies",
-        "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2138": "1138",
-        "6254": "6264",
-        "4116": "5126"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-g4-w01-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -199,7 +485,7 @@
         "title": "Mental strategies",
         "url": "/lessons/g4-mental-strategies/",
         "slug": "g4-mental-strategies",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -216,84 +502,144 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-g4-w01-3",
-       "n": 3,
+       "id": "quiz-path-addition-subtraction-g4-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Add. Use the columns.",
-       "form_prompt": "Add. Use the columns.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers. Jump 100.",
+       "form_prompt": "Find the answers. Jump 100. 4,170 + 100 = (a) ___ 4,170 − 100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "36,813",
+       "answer": "4,270; 4,070",
        "accept": [
-        "36,813",
-        "36813"
+        "4,270; 4,070",
+        "4270; 4070",
+        "4,270, 4,070"
        ],
-       "paper_answer": "36,813",
-       "answer_full": "36,813",
+       "paper_answer": "4,070",
+       "answer_full": "4,270. 4,070.",
        "points": 1,
-       "help": "Add. Use the columns.",
-       "read_aloud": "Add. Use the columns.",
+       "help": "Find the answers. Jump 100. What is 4,170 plus 100? What is 4,170 minus 100?",
+       "read_aloud": "Find the answers. Jump 100. What is 4,170 plus 100? What is 4,170 minus 100?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "4,170 + 100 = ___ 4,170 − 100 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g4/w01.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Add_whole_numbers_more_than_four_digits",
-        "title": "Add whole numbers with more than four digits",
-        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
-        "slug": "g4-add-whole-numbers-with-more-than-four-digits",
-        "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": "colpic"
+        "id": "G4_Mental_strategies",
+        "title": "Mental strategies",
+        "url": "/lessons/g4-mental-strategies/",
+        "slug": "g4-mental-strategies",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4150": "4170",
+        "4050": "4070",
+        "4250": "4270"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-g4-w01-4",
+       "id": "quiz-path-addition-subtraction-g4-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Circle all the sums that are greater than 50,000.",
+       "form_prompt": "Circle all the sums that are greater than 50,000.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 23,000 + 26,500",
+        "b) 31,250 + 19,800",
+        "c) 40,009 + 9,991",
+        "d) 28,600 + 22,500"
+       ],
+       "answer": "b) 31,250 + 19,800; d) 28,600 + 22,500",
+       "accept": [
+        "b) 31,250 + 19,800",
+        "d) 28,600 + 22,500"
+       ],
+       "paper_answer": "b) 51,050 and d) 51,100",
+       "answer_full": "b) 51,050 and d) 51,100",
+       "points": 1,
+       "help": "Circle all the sums that are greater than 50,000.",
+       "read_aloud": "Circle all the sums that are greater than 50,000.",
+       "model_boxes": false,
+       "answer_line": "a) 23,000 + 26,500 b) 31,250 + 19,800 c) 40,009 + 9,991 d) 28,600 + 22,500",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Add_whole_numbers_more_than_four_digits",
+        "title": "Add whole numbers with more than four digits",
+        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
+        "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       },
+       "multi": true
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g4-w02-4",
        "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Add. Use the columns.",
-       "form_prompt": "Add. Use the columns.",
+       "prompt": "Add. Is there an exchange?",
+       "form_prompt": "Add. Is there an exchange? 36,458 + 21,327 = (a) ___ Is there an exchange? Type Yes or No. (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "68,647",
+       "answer": "57,785; Yes",
        "accept": [
-        "68,647",
-        "68647"
+        "57,785; Yes",
+        "57,785, Yes",
+        "57,785; yes",
+        "57,785, yes",
+        "57785; Yes",
+        "57785, Yes",
+        "57785; yes",
+        "57785, yes"
        ],
-       "paper_answer": "68,647",
-       "answer_full": "68,647",
+       "paper_answer": "57,785. Yes, there is an exchange: 8 + 7 = 15, so 10 ones become 1 ten.",
+       "answer_full": "57,785. Yes, there is an exchange: 8 + 7 = 15, so 10 ones become 1 ten.",
        "points": 1,
-       "help": "Add. Use the columns.",
-       "read_aloud": "Add. Use the columns.",
+       "help": "Add. Is there an exchange?",
+       "read_aloud": "Add. Is there an exchange?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g4/w01.html",
+        "html": "quiz-path-addition-subtraction-g4/w02.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -301,12 +647,12 @@
         "title": "Add whole numbers with more than four digits",
         "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
         "slug": "g4-add-whole-numbers-with-more-than-four-digits",
-        "week": "Week 1",
-        "problem": "You Do 1",
+        "week": "Week 2",
+        "problem": "You Do 2",
         "helper": "colpic"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -314,35 +660,41 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-g4-w01-5",
+       "id": "quiz-path-addition-subtraction-g4-w02-5",
        "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Subtract. Use the columns.",
-       "form_prompt": "Subtract. Use the columns.",
+       "prompt": "Subtract. Is there an exchange?",
+       "form_prompt": "Subtract. 46,832 − 19,024 = (a) ___ Is there an exchange, Yes or No? (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "34,148",
+       "answer": "27,808; Yes",
        "accept": [
-        "34,148",
-        "34148"
+        "27,808; Yes",
+        "27,808; yes",
+        "27808; Yes",
+        "27808; yes",
+        "27,808, Yes",
+        "27,808, yes",
+        "27808, Yes",
+        "27808, yes"
        ],
-       "paper_answer": "34,148",
-       "answer_full": "34,148",
+       "paper_answer": "27,808. Yes, there is an exchange (in the ones and in the thousands).",
+       "answer_full": "27,808. Yes, there is an exchange (in the ones and in the thousands).",
        "points": 1,
-       "help": "Subtract. Use the columns.",
-       "read_aloud": "Subtract. Use the columns.",
+       "help": "Subtract. Is there an exchange?",
+       "read_aloud": "Subtract. Is there an exchange?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g4/w01.html",
+        "html": "quiz-path-addition-subtraction-g4/w02.html",
         "cell": "youdo-4"
        },
        "source_lesson": {
@@ -350,12 +702,12 @@
         "title": "Subtract whole numbers with more than four digits",
         "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
         "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
-        "week": "Week 1",
-        "problem": "Exit ticket 1",
+        "week": "Week 2",
+        "problem": "You Do 2",
         "helper": "S"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -363,7 +715,7 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-g4-w01-6",
+       "id": "quiz-path-addition-subtraction-g4-w02-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -375,13 +727,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35,211",
+       "answer": "117,215",
        "accept": [
-        "35,211",
-        "35211"
+        "117,215",
+        "117215"
        ],
-       "paper_answer": "35,211",
-       "answer_full": "35,211",
+       "paper_answer": "117,215",
+       "answer_full": "117,215",
        "points": 1,
        "help": "Subtract. Use the columns.",
        "read_aloud": "Subtract. Use the columns.",
@@ -391,7 +743,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g4/w01.html",
+        "html": "quiz-path-addition-subtraction-g4/w02.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -399,12 +751,12 @@
         "title": "Subtract whole numbers with more than four digits",
         "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
         "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
-        "week": "Week 1",
-        "problem": "You Do 1",
+        "week": "Week 2",
+        "problem": "You Do 4",
         "helper": "S"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -413,16 +765,16 @@
       }
      ]
     },
-    "w02": {
-     "name": "Week 2 quiz",
-     "week": 2,
-     "unit_week": 2,
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
      "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
-     "paper": "quiz-path-addition-subtraction-g4/w02.pdf",
-     "key": "quiz-path-addition-subtraction-g4/w02-key.pdf",
-     "html": "quiz-path-addition-subtraction-g4/w02.html",
-     "key_html": "quiz-path-addition-subtraction-g4/w02-key.html",
+     "paper": "quiz-path-addition-subtraction-g4/w03.pdf",
+     "key": "quiz-path-addition-subtraction-g4/w03-key.pdf",
+     "html": "quiz-path-addition-subtraction-g4/w03.html",
+     "key_html": "quiz-path-addition-subtraction-g4/w03-key.html",
      "pages": 2,
      "minutes": 8,
      "merged_weeks": [],
@@ -446,49 +798,49 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W02",
+        "where": "quiz-path-addition-subtraction-g4 W03",
         "rule": "count",
         "msg": "5 questions (pathway: 6)"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W02 1",
+        "where": "quiz-path-addition-subtraction-g4 W03 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W02 2",
+        "where": "quiz-path-addition-subtraction-g4 W03 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W02 3",
+        "where": "quiz-path-addition-subtraction-g4 W03 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W02 4",
+        "where": "quiz-path-addition-subtraction-g4 W03 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W02 4",
+        "where": "quiz-path-addition-subtraction-g4 W03 4",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W02 5",
+        "where": "quiz-path-addition-subtraction-g4 W03 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-g4 W02 5",
+        "where": "quiz-path-addition-subtraction-g4 W03 5",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
@@ -498,7 +850,7 @@
      },
      "items": [
       {
-       "id": "quiz-path-addition-subtraction-g4-w02-1",
+       "id": "quiz-path-addition-subtraction-g4-w03-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -507,15 +859,20 @@
         "4.NBT.B.4"
        ],
        "prompt": "Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable?",
-       "form_prompt": "Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "Estimate 6,789 + 2,870. Round to the nearest 1,000. (a) ___ + (b) ___ = (c) ___ The actual answer is 9,659. Is it reasonable, Yes or No? (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7,000; 3,000; 10,000",
+       "answer": "7,000; 3,000; 10,000; Yes",
        "accept": [
-        "7,000; 3,000; 10,000",
-        "7000; 3000; 10000",
-        "7,000, 3,000, 10,000"
+        "7,000; 3,000; 10,000; Yes",
+        "7000; 3000; 10000; Yes",
+        "7,000, 3,000, 10,000, Yes",
+        "7000, 3000, 10000, Yes",
+        "7,000; 3,000; 10,000; yes",
+        "7000; 3000; 10000; yes",
+        "7,000, 3,000, 10,000, yes",
+        "7000, 3000, 10000, yes"
        ],
        "paper_answer": "7,000 + 3,000 = 10,000",
        "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,659 is close to 10,000.",
@@ -524,7 +881,7 @@
        "read_aloud": "Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": "___ + ___ = ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -533,7 +890,7 @@
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "slug": "g4-round-to-check-answers",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -546,7 +903,7 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-g4-w02-2",
+       "id": "quiz-path-addition-subtraction-g4-w03-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -554,25 +911,30 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Mo says 5,312 + 3,875 = 4,187. Estimate. Circle Yes or No.",
-       "form_prompt": "Mo says 5,312 + 3,875 = 4,187. Estimate. Circle Yes or No. (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "prompt": "Mo says 5,312 + 3,875 = 4,187. Estimate. Is Mo's answer reasonable? Circle Yes or No.",
+       "form_prompt": "Mo says 5,312 + 3,875 = 4,187. Estimate. Round to the nearest 1,000. (a) ___ + (b) ___ = (c) ___ Is Mo's answer reasonable, Yes or No? (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5,000; 4,000; 9,000",
+       "answer": "5,000; 4,000; 9,000; No",
        "accept": [
-        "5,000; 4,000; 9,000",
-        "5000; 4000; 9000",
-        "5,000, 4,000, 9,000"
+        "5,000; 4,000; 9,000; No",
+        "5000; 4000; 9000; No",
+        "5,000, 4,000, 9,000, No",
+        "5000, 4000, 9000, No",
+        "5,000; 4,000; 9,000; no",
+        "5000; 4000; 9000; no",
+        "5,000, 4,000, 9,000, no",
+        "5000, 4000, 9000, no"
        ],
        "paper_answer": "5,000 + 4,000 = 9,000",
        "answer_full": "5,000 + 4,000 = 9,000. No. (Actual 9,187.)",
        "points": 1,
-       "help": "Mo says 5,312 + 3,875 = 4,187. Estimate. Circle Yes or No. What numbers are missing in the number sentence?",
-       "read_aloud": "Mo says 5,312 + 3,875 = 4,187. Estimate. Circle Yes or No. What numbers are missing in the number sentence?",
+       "help": "Mo says 5,312 + 3,875 = 4,187. Estimate. Is Mo's answer reasonable? Circle Yes or No. What numbers are missing in the number sentence?",
+       "read_aloud": "Mo says 5,312 + 3,875 = 4,187. Estimate. Is Mo's answer reasonable? Circle Yes or No. What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": "___ + ___ = ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -581,7 +943,7 @@
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "slug": "g4-round-to-check-answers",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -594,7 +956,7 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-g4-w02-3",
+       "id": "quiz-path-addition-subtraction-g4-w03-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -629,7 +991,7 @@
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "slug": "g4-round-to-check-answers",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -642,7 +1004,7 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-g4-w02-4",
+       "id": "quiz-path-addition-subtraction-g4-w03-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -651,13 +1013,14 @@
         "4.OA.A.3"
        ],
        "prompt": "Find the missing part. Then find the difference between the parts.",
-       "form_prompt": "Find the missing part. Then find the difference between the parts. Difference = ___",
+       "form_prompt": "The whole is 900. One part is 350. Find the missing part. Then find the difference between the parts. Missing part = (a) ___ Difference = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "550",
+       "answer": "550; 200",
        "accept": [
-        "550"
+        "550; 200",
+        "550, 200"
        ],
        "paper_answer": "550",
        "answer_full": "550. Difference 200.",
@@ -670,7 +1033,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g4/w02.html",
+        "html": "quiz-path-addition-subtraction-g4/w03.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -678,7 +1041,7 @@
         "title": "Multi-step addition and subtraction problems",
         "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
         "slug": "g4-multi-step-addition-and-subtraction-problems",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 3",
         "helper": "bars"
        },
@@ -691,7 +1054,7 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-g4-w02-5",
+       "id": "quiz-path-addition-subtraction-g4-w03-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -720,7 +1083,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g4/w02.html",
+        "html": "quiz-path-addition-subtraction-g4/w03.html",
         "cell": "youdo-4"
        },
        "source_lesson": {
@@ -728,7 +1091,7 @@
         "title": "Multi-step addition and subtraction problems",
         "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
         "slug": "g4-multi-step-addition-and-subtraction-problems",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": "bars"
        },

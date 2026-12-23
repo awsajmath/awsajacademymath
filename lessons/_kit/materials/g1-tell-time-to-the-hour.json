@@ -4,28 +4,13 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
-  "number_line",
   "clock",
   "counters",
   "cubes",
-  "ten_frames"
+  "ten_frames",
+  "number_line"
  ],
  "materials": [
-  {
-   "id": "number_line",
-   "item": "Number line",
-   "amount": "1 line per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Teaching clocks, a paper clock with the past and to halves shaded, a number line from 0 to 60.",
-   "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
   {
    "id": "clock",
    "item": "Geared or paper clock",
@@ -61,7 +46,8 @@
    "used_in": "warm-up or check only",
    "example": "Put 10 counters on a ten frame.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 1",
+    "Warm-up 3"
    ]
   },
   {
@@ -74,9 +60,8 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 12 towers of 5 cubes: 60.",
+   "example": "Make 4 towers of 5 cubes: 20.",
    "sources": [
-    "Warm-up 3",
     "Check 7"
    ]
   },
@@ -93,6 +78,22 @@
    "example": "Put 10 counters on a ten frame.",
    "sources": [
     "Warm-up 1"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 60 on a printed number line, 40 to 60.",
+   "sources": [
+    "Warm-up 3",
+    "Support line (Student sheet note)"
    ]
   }
  ],

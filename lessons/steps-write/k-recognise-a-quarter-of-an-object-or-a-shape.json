@@ -1,0 +1,410 @@
+{
+ "warm-3": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So the next number is 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "exit-0": {
+  "goal": "We find: the shape split into fourths.",
+  "steps": [
+   "Count the parts in each shape.",
+   "Check A: are the parts the same size? No.",
+   "Check B: 4 parts. Are they the same size? Yes.",
+   "So B is split into fourths. Circle B."
+  ],
+  "why": "B has 4 equal parts, and the parts in A are not equal.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "B is split into fourths."
+  ],
+  "answer": "B is the shape split into fourths.",
+  "note": "Answer key is empty; answer B taken from the teacher guide.",
+  "keep": [{"k": "own", "marks": [["t", 42, 66, "1", "b", 24], ["t", 107, 66, "2", "b", 24], ["t", 42, 131, "3", "b", 24], ["t", 107, 131, "4", "b", 24], ["t", 231, 78, "1", "b", 24], ["t", 296, 78, "2", "b", 24], ["t", 231, 143, "3", "b", 24], ["t", 296, 143, "4", "b", 24]]}, {"k": "own", "marks": [["ring", 14, 38, 148, 146], ["t", 88, 204, "not equal", "r", 24]], "crop": [0, 0, 352, 220]}, {"k": "own", "marks": [["ring", 190, 38, 148, 146], ["t", 88, 204, "not equal", "r", 24], ["t", 264, 204, "equal", "g", 24]], "crop": [0, 0, 352, 220]}, {"k": "own", "marks": [["ring", 190, 4, 148, 180], ["t", 88, 204, "not equal", "r", 24], ["t", 264, 204, "4 equal parts", "b", 24]], "crop": [0, 0, 352, 220]}]
+ },
+ "exit-1": {
+  "goal": "We find: how many equal parts are in fourths.",
+  "steps": [
+   "One fourth is 1 of how many equal parts?",
+   "Fold a square in half, then in half again. Count the parts.",
+   "So fourths have 4 equal parts. Circle 4."
+  ],
+  "why": "A whole cut into fourths has 4 equal parts, and 2 parts make halves.",
+  "say": [
+   "A fourth: 1 of 4 equal parts.",
+   "Fourths have 4 equal parts."
+  ],
+  "answer": "Fourths have 4 equal parts.",
+  "note": "Answer key is empty; answer 4 taken from the teacher guide.",
+  "keep": [{"k": "gk", "p": [["t", "1 fourth is 1 of ? equal parts", "k", 28], ["opt", [["2", ""], ["4", ""]]]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[2, 0, 2, 4]], "t": "fold in half", "c": "y"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[2, 0, 2, 4], [0, 2, 4, 2]], "t": "in half again", "c": "y"}]}, [{"k": "arr", "r": 2, "c": 2, "as": "sq"}, {"k": "gk", "p": [["t", "4 equal parts are fourths", "b", 28], ["opt", [["2", "dim"], ["4", "now"]]]]}]]
+ },
+ "ido-0": {
+  "goal": "We decide: is the orange split into fourths?",
+  "steps": [
+   "Look at the whole orange.",
+   "Count the parts: 1, 2, 3, 4.",
+   "Check: are the parts the same size? Yes.",
+   "So yes, the orange is split into fourths. Circle Yes."
+  ],
+  "why": "The orange has 4 parts and they are all the same size, so they are fourths.",
+  "say": [
+   "4 equal parts.",
+   "Each part is one fourth.",
+   "Yes, the orange is in fourths."
+  ],
+  "answer": "Yes, the orange is split into fourths."
+ },
+ "ido-1": {
+  "goal": "We decide: is Ahmed right that the cake is cut into fourths? Are the parts equal?",
+  "steps": [
+   "Count the parts of the cake: 4.",
+   "Check: are the parts the same size?",
+   "No. One part is bigger, so the parts are not equal.",
+   "Not equal parts are not fourths.",
+   "So Ahmed is not right: circle No. Circle not equal."
+  ],
+  "why": "The cake has 4 parts, but one is bigger, so the parts are not fourths.",
+  "say": [
+   "Fourths must be equal parts.",
+   "4 parts, but not equal.",
+   "Ahmed is not right."
+  ],
+  "answer": "Ahmed is not right, because the 4 parts are not equal."
+ },
+ "pre-2": {
+  "goal": "We decide: is the circle cut in half?",
+  "steps": [
+   "Count the parts of the circle: 2.",
+   "Check: are the 2 parts the same size? Yes.",
+   "So yes, the circle is cut in half. Circle Yes."
+  ],
+  "why": "The circle has 2 equal parts, so each part is one half.",
+  "say": [
+   "A half: 1 of 2 equal parts.",
+   "2 equal parts.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, the circle is cut in half.",
+  "note": "Guide's Visual line says 'Not 4 equal parts: not fourths', which does not fit this half problem; draft follows the key (Yes)."
+ },
+ "wedo-0": {
+  "goal": "We find: the squares split into fourths.",
+  "steps": [
+   "Count the parts in each square.",
+   "Check A: 4 parts, all the same size. Fourths.",
+   "Check B: only 2 parts. That is halves, not fourths.",
+   "Check C: 4 parts, all the same size. Fourths.",
+   "So A: fourths, B: not, C: fourths. Circle A and C."
+  ],
+  "why": "A and C each have 4 equal parts; B has only 2 parts.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "A and C show fourths."
+  ],
+  "answer": "A and C are split into fourths."
+ },
+ "wedo-1": {
+  "goal": "We find: the circles split into fourths.",
+  "steps": [
+   "Count the parts in each circle.",
+   "Check A: 4 parts, but one is bigger. Not fourths.",
+   "Check B: 4 parts, all the same size. Fourths.",
+   "Check C: only 2 parts. Not fourths.",
+   "So A: not, B: fourths, C: not. Circle B."
+  ],
+  "why": "Only B has 4 equal parts; A's parts are not equal and C has 2 parts.",
+  "say": [
+   "Look for 4 equal parts.",
+   "The parts are equal.",
+   "B shows fourths."
+  ],
+  "answer": "Circle B is split into fourths."
+ },
+ "wedo-2": {
+  "goal": "We decide: is one fourth shaded?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check: are the parts the same size? Yes.",
+   "Count the shaded parts: 1.",
+   "1 of 4 equal parts is one fourth.",
+   "So yes, one fourth is shaded. Circle Yes."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so one fourth is shaded.",
+  "say": [
+   "1 of 4 equal parts",
+   "is one fourth.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, one fourth is shaded."
+ },
+ "youdo-0": {
+  "goal": "We find: the cake cut into 4 equal parts.",
+  "steps": [
+   "Count the parts in each cake.",
+   "Check A: 4 parts, all the same size.",
+   "Check B: the parts are not the same size.",
+   "So cake A is cut into 4 equal parts. Circle A."
+  ],
+  "why": "Cake A has 4 parts that are all the same size; B's parts are not equal.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "Cake A has 4 equal parts."
+  ],
+  "answer": "Cake A is cut into 4 equal parts."
+ },
+ "youdo-1": {
+  "goal": "We decide: is Majid right that 4 parts show fourths?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check: are the parts the same size?",
+   "No. A thin part and a wide part are not equal.",
+   "Not equal parts are not fourths.",
+   "So Majid is not right: circle No."
+  ],
+  "why": "The shape has 4 parts, but they are not equal, so they are not fourths.",
+  "say": [
+   "Fourths must be 4 equal parts.",
+   "4 parts, but not equal.",
+   "Majid is not right."
+  ],
+  "answer": "Majid is not right, because the 4 parts are not equal."
+ },
+ "youdo-2": {
+  "goal": "We find: the bar split into fourths.",
+  "steps": [
+   "Count the parts in each bar: 4.",
+   "Check A: the strips are not the same size.",
+   "Check B: the 4 strips are the same size.",
+   "So bar B is split into fourths. Circle B."
+  ],
+  "why": "Both bars have 4 strips, but only B's strips are all the same size.",
+  "say": [
+   "Strips can be fourths if equal.",
+   "Bar B has 4 equal parts."
+  ],
+  "answer": "Bar B is split into fourths."
+ },
+ "youdo-3": {
+  "goal": "We find: the shapes with one fourth shaded.",
+  "steps": [
+   "For each shape, count the equal parts and the shaded parts.",
+   "Check A: 4 equal parts, 1 shaded. One fourth.",
+   "Check B: 2 parts shaded. Not one fourth.",
+   "Check C: it shows a half. Not one fourth.",
+   "So A: yes, B: no, C: no. Circle A."
+  ],
+  "why": "A has 1 of 4 equal parts shaded; B has 2 shaded and C shows a half.",
+  "say": [
+   "One fourth: 1 of 4 equal parts.",
+   "2 of 4 is a half.",
+   "A shows one fourth shaded."
+  ],
+  "answer": "Shape A has one fourth shaded."
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes with one fourth shaded.",
+  "steps": [
+   "For each square, count the parts and check they are equal.",
+   "Check A: 4 equal parts, 1 shaded. One fourth.",
+   "Check B: 4 equal parts, 1 shaded. One fourth.",
+   "Check C: the strips are not equal. Not one fourth.",
+   "So A: yes, B: yes, C: no. Circle A and B."
+  ],
+  "why": "A and B each have 1 of 4 equal parts shaded; C's strips are not equal.",
+  "say": [
+   "Fourths can be triangles or strips.",
+   "The parts must be equal.",
+   "A and B show one fourth."
+  ],
+  "answer": "Shapes A and B have one fourth shaded."
+ },
+ "youdo-5": {
+  "goal": "We find: how many fourths are in the whole.",
+  "steps": [
+   "The parts are the same size. Each part is a fourth.",
+   "Touch each part once.",
+   "So count 1, 2, 3, 4. There are 4 fourths. Write 4."
+  ],
+  "why": "The whole has 4 equal parts, and each part is one fourth.",
+  "say": [
+   "Each equal part is a fourth.",
+   "There are 4 fourths.",
+   "4 fourths make 1 whole."
+  ],
+  "answer": "There are 4 fourths.",
+  "pic": {
+   "fp": "lp7jo2",
+   "make": [
+    ["Fold a paper circle in half.", {"k": "shape", "shapes": [{"p": [[75.0, -0.0], [74.4, -9.8], [72.4, -19.4], [69.3, -28.7], [65.0, -37.5], [59.5, -45.7], [53.0, -53.0], [45.7, -59.5], [37.5, -65.0], [28.7, -69.3], [19.4, -72.4], [9.8, -74.4], [0.0, -75.0], [-9.8, -74.4], [-19.4, -72.4], [-28.7, -69.3], [-37.5, -65.0], [-45.7, -59.5], [-53.0, -53.0], [-59.5, -45.7], [-65.0, -37.5], [-69.3, -28.7], [-72.4, -19.4], [-74.4, -9.8], [-75.0, -0.0], [-74.4, 9.8], [-72.4, 19.4], [-69.3, 28.7], [-65.0, 37.5], [-59.5, 45.7], [-53.0, 53.0], [-45.7, 59.5], [-37.5, 65.0], [-28.7, 69.3], [-19.4, 72.4], [-9.8, 74.4], [-0.0, 75.0], [9.8, 74.4], [19.4, 72.4], [28.7, 69.3], [37.5, 65.0], [45.7, 59.5], [53.0, 53.0], [59.5, 45.7], [65.0, 37.5], [69.3, 28.7], [72.4, 19.4], [74.4, 9.8], [75.0, 0.0]], "c": "y", "cut": [[-75, 0, 75, 0]], "t": "open"}, {"p": [[75.0, -0.0], [74.8, -4.9], [74.4, -9.8], [73.6, -14.6], [72.4, -19.4], [71.0, -24.1], [69.3, -28.7], [67.3, -33.2], [65.0, -37.5], [62.4, -41.7], [59.5, -45.7], [56.4, -49.5], [53.0, -53.0], [49.5, -56.4], [45.7, -59.5], [41.7, -62.4], [37.5, -65.0], [33.2, -67.3], [28.7, -69.3], [24.1, -71.0], [19.4, -72.4], [14.6, -73.6], [9.8, -74.4], [4.9, -74.8], [0.0, -75.0], [-4.9, -74.8], [-9.8, -74.4], [-14.6, -73.6], [-19.4, -72.4], [-24.1, -71.0], [-28.7, -69.3], [-33.2, -67.3], [-37.5, -65.0], [-41.7, -62.4], [-45.7, -59.5], [-49.5, -56.4], [-53.0, -53.0], [-56.4, -49.5], [-59.5, -45.7], [-62.4, -41.7], [-65.0, -37.5], [-67.3, -33.2], [-69.3, -28.7], [-71.0, -24.1], [-72.4, -19.4], [-73.6, -14.6], [-74.4, -9.8], [-74.8, -4.9], [-75.0, -0.0]], "c": "y", "t": "1 fold"}]}],
+    ["Fold it in half again.", {"k": "shape", "shapes": [{"p": [[75.0, -0.0], [74.8, -4.9], [74.4, -9.8], [73.6, -14.6], [72.4, -19.4], [71.0, -24.1], [69.3, -28.7], [67.3, -33.2], [65.0, -37.5], [62.4, -41.7], [59.5, -45.7], [56.4, -49.5], [53.0, -53.0], [49.5, -56.4], [45.7, -59.5], [41.7, -62.4], [37.5, -65.0], [33.2, -67.3], [28.7, -69.3], [24.1, -71.0], [19.4, -72.4], [14.6, -73.6], [9.8, -74.4], [4.9, -74.8], [0.0, -75.0], [-4.9, -74.8], [-9.8, -74.4], [-14.6, -73.6], [-19.4, -72.4], [-24.1, -71.0], [-28.7, -69.3], [-33.2, -67.3], [-37.5, -65.0], [-41.7, -62.4], [-45.7, -59.5], [-49.5, -56.4], [-53.0, -53.0], [-56.4, -49.5], [-59.5, -45.7], [-62.4, -41.7], [-65.0, -37.5], [-67.3, -33.2], [-69.3, -28.7], [-71.0, -24.1], [-72.4, -19.4], [-73.6, -14.6], [-74.4, -9.8], [-74.8, -4.9], [-75.0, -0.0]], "c": "y", "cut": [[0, 0, 0, -75]], "t": "1 fold"}, {"p": [[0, 0], [75.0, -0.0], [74.8, -4.9], [74.4, -9.8], [73.6, -14.6], [72.4, -19.4], [71.0, -24.1], [69.3, -28.7], [67.3, -33.2], [65.0, -37.5], [62.4, -41.7], [59.5, -45.7], [56.4, -49.5], [53.0, -53.0], [49.5, -56.4], [45.7, -59.5], [41.7, -62.4], [37.5, -65.0], [33.2, -67.3], [28.7, -69.3], [24.1, -71.0], [19.4, -72.4], [14.6, -73.6], [9.8, -74.4], [4.9, -74.8], [0.0, -75.0]], "c": "y", "t": "2 folds"}]}],
+    ["Open it. Cut on the folds.", {"k": "shape", "shapes": [{"p": [[75.0, -0.0], [74.4, -9.8], [72.4, -19.4], [69.3, -28.7], [65.0, -37.5], [59.5, -45.7], [53.0, -53.0], [45.7, -59.5], [37.5, -65.0], [28.7, -69.3], [19.4, -72.4], [9.8, -74.4], [0.0, -75.0], [-9.8, -74.4], [-19.4, -72.4], [-28.7, -69.3], [-37.5, -65.0], [-45.7, -59.5], [-53.0, -53.0], [-59.5, -45.7], [-65.0, -37.5], [-69.3, -28.7], [-72.4, -19.4], [-74.4, -9.8], [-75.0, -0.0], [-74.4, 9.8], [-72.4, 19.4], [-69.3, 28.7], [-65.0, 37.5], [-59.5, 45.7], [-53.0, 53.0], [-45.7, 59.5], [-37.5, 65.0], [-28.7, 69.3], [-19.4, 72.4], [-9.8, 74.4], [-0.0, 75.0], [9.8, 74.4], [19.4, 72.4], [28.7, 69.3], [37.5, 65.0], [45.7, 59.5], [53.0, 53.0], [59.5, 45.7], [65.0, 37.5], [69.3, 28.7], [72.4, 19.4], [74.4, 9.8], [75.0, 0.0]], "c": "y", "cut": [[-75, 0, 75, 0], [0, -75, 0, 75]]}]}],
+    ["Touch each piece and count. What is the last number?", {"k": "shape", "shapes": [{"p": [[0, 0], [-75.0, -0.0], [-74.8, 4.9], [-74.4, 9.8], [-73.6, 14.6], [-72.4, 19.4], [-71.0, 24.1], [-69.3, 28.7], [-67.3, 33.2], [-65.0, 37.5], [-62.4, 41.7], [-59.5, 45.7], [-56.4, 49.5], [-53.0, 53.0], [-49.5, 56.4], [-45.7, 59.5], [-41.7, 62.4], [-37.5, 65.0], [-33.2, 67.3], [-28.7, 69.3], [-24.1, 71.0], [-19.4, 72.4], [-14.6, 73.6], [-9.8, 74.4], [-4.9, 74.8], [-0.0, 75.0]], "c": "y", "t": "1"}, {"p": [[0, 0], [-0.0, 75.0], [4.9, 74.8], [9.8, 74.4], [14.6, 73.6], [19.4, 72.4], [24.1, 71.0], [28.7, 69.3], [33.2, 67.3], [37.5, 65.0], [41.7, 62.4], [45.7, 59.5], [49.5, 56.4], [53.0, 53.0], [56.4, 49.5], [59.5, 45.7], [62.4, 41.7], [65.0, 37.5], [67.3, 33.2], [69.3, 28.7], [71.0, 24.1], [72.4, 19.4], [73.6, 14.6], [74.4, 9.8], [74.8, 4.9], [75.0, 0.0]], "c": "y", "t": "2"}, {"p": [[0, 0], [0.0, -75.0], [-4.9, -74.8], [-9.8, -74.4], [-14.6, -73.6], [-19.4, -72.4], [-24.1, -71.0], [-28.7, -69.3], [-33.2, -67.3], [-37.5, -65.0], [-41.7, -62.4], [-45.7, -59.5], [-49.5, -56.4], [-53.0, -53.0], [-56.4, -49.5], [-59.5, -45.7], [-62.4, -41.7], [-65.0, -37.5], [-67.3, -33.2], [-69.3, -28.7], [-71.0, -24.1], [-72.4, -19.4], [-73.6, -14.6], [-74.4, -9.8], [-74.8, -4.9], [-75.0, -0.0]], "c": "y", "t": "3"}, {"p": [[0, 0], [75.0, -0.0], [74.8, -4.9], [74.4, -9.8], [73.6, -14.6], [72.4, -19.4], [71.0, -24.1], [69.3, -28.7], [67.3, -33.2], [65.0, -37.5], [62.4, -41.7], [59.5, -45.7], [56.4, -49.5], [53.0, -53.0], [49.5, -56.4], [45.7, -59.5], [41.7, -62.4], [37.5, -65.0], [33.2, -67.3], [28.7, -69.3], [24.1, -71.0], [19.4, -72.4], [14.6, -73.6], [9.8, -74.4], [4.9, -74.8], [0.0, -75.0]], "c": "y", "t": "?"}]}]
+   ],
+   "see": [
+    ["Look at the circle. The parts are the same size.", {"k": "own", "crop": [4, 4, 170, 170]}],
+    ["Each equal part is a fourth. Touch 1 fourth.", {"k": "own", "crop": [4, 4, 170, 170], "marks": [["path", "M89,89 L14.0,89.0 L14.2,84.1 L14.6,79.2 L15.4,74.4 L16.6,69.6 L18.0,64.9 L19.7,60.3 L21.7,55.8 L24.0,51.5 L26.6,47.3 L29.5,43.3 L32.6,39.5 L36.0,36.0 L39.5,32.6 L43.3,29.5 L47.3,26.6 L51.5,24.0 L55.8,21.7 L60.3,19.7 L64.9,18.0 L69.6,16.6 L74.4,15.4 L79.2,14.6 L84.1,14.2 L89.0,14.0 Z", "b"], ["t", 55, 55, "1", "b", 40]]}],
+    ["Touch the other fourths. What is the last number?", {"k": "own", "crop": [4, 4, 170, 170], "marks": [["t", 55, 55, "1", "b", 40], ["t", 123, 55, "2", "b", 40], ["t", 55, 123, "3", "b", 40], ["t", 123, 123, "?", "k", 30]]}],
+    ["So write how many fourths.", {"k": "own", "crop": [4, 4, 170, 170], "marks": [["t", 55, 55, "1", "b", 40], ["t", 123, 55, "2", "b", 40], ["t", 55, 123, "3", "b", 40], ["t", 123, 123, "?", "k", 30]]}]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is Wafa right that the triangle is not cut into fourths?",
+  "steps": [
+   "Count the small triangles: 4.",
+   "Turn the middle one in your mind. Is it the same?",
+   "Yes. All 4 small triangles are the same size.",
+   "4 equal parts are fourths.",
+   "So Wafa is not right: circle No."
+  ],
+  "why": "The 4 small triangles are all equal, even the upside-down one, so they are fourths.",
+  "say": [
+   "4 equal small triangles are fourths.",
+   "Wafa is not right.",
+   "I circle No."
+  ],
+  "answer": "Wafa is not right, because the triangle is cut into 4 equal parts."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false, the triangle is cut into fourths.",
+  "steps": [
+   "Count the parts: 4.",
+   "Compare the top parts and the bottom parts.",
+   "The bottom parts are bigger. The parts are not equal.",
+   "Not equal parts are not fourths.",
+   "So it is false. Circle False."
+  ],
+  "why": "The triangle has 4 parts, but the bottom parts are bigger, so they are not fourths.",
+  "say": [
+   "Fourths must be 4 equal parts.",
+   "The bottom parts are bigger.",
+   "It is false."
+  ],
+  "answer": "False, the triangle is not cut into fourths.",
+  "pic": {
+   "fp": "1btfgvw",
+   "make": [
+    ["Take a paper copy of the triangle. Cut on the lines.", {"k": "own", "marks": [["line", 87, 12, 87, 142.5, "r"], ["line", 45.8, 83.8, 128.2, 83.8, "r"]]}],
+    ["Put a top part on a bottom part. Does it cover it?", {"k": "own", "marks": [["path", "M45.8,83.8 L12,142.5 L87,142.5 L87,83.8 Z", "r"], ["path", "M80.9,104.8 H87.0 M68.7,111.8 H87.0 M56.5,118.8 H87.0 M44.3,125.8 H87.0 M32.1,132.8 H87.0 M19.9,139.8 H87.0", "b"], ["path", "M87,142.5 L15.2,142.5 L87,101.3 Z", "b"], ["arrow", 76, 66, 62, 112]]}],
+    ["Some of the bottom part is not covered.", {"k": "own", "marks": [["path", "M45.8,83.8 L12,142.5 L87,142.5 L87,83.8 Z", "r"], ["path", "M80.9,104.8 H87.0 M68.7,111.8 H87.0 M56.5,118.8 H87.0 M44.3,125.8 H87.0 M32.1,132.8 H87.0 M19.9,139.8 H87.0", "b"], ["path", "M87,142.5 L15.2,142.5 L87,101.3 Z", "b"], ["t", 65, 92, "not", "k", 18], ["t", 62, 102, "covered", "k", 18]]}],
+    ["Look at all the parts. Are they the same size?", {"k": "own", "marks": [["path", "M87,12 L45.8,83.8 L87,83.8 Z", "b"], ["path", "M45.8,83.8 L12,142.5 L87,142.5 L87,83.8 Z", "r"]]}]
+   ],
+   "see": [
+    ["Look at the triangle. How many parts?", {"k": "own"}],
+    ["There are 4 parts. Fourths must be the same size.", {"k": "own", "marks": [["t", 72, 62, "1", "b", 30], ["t", 102, 62, "2", "b", 30], ["t", 55, 115, "3", "b", 30], ["t", 119, 115, "4", "b", 30]]}],
+    ["Look at blue and red. Which part is bigger?", {"k": "own", "marks": [["path", "M45.8,83.8 L12,142.5 L87,142.5 L87,83.8 Z", "r"], ["path", "M87,12 L45.8,83.8 L87,83.8 Z", "b"]]}],
+    ["The red part is bigger.", {"k": "own", "marks": [["path", "M45.8,83.8 L12,142.5 L87,142.5 L87,83.8 Z", "r"], ["path", "M87,12 L45.8,83.8 L87,83.8 Z", "b"], ["t", 55, 115, "bigger", "r", 24]]}],
+    ["So circle True or False.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Look for straight sides and corners.",
+   "The 3rd shape is round. It has no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "A circle has no straight sides and no corners, and the 3rd shape is round.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is smaller, 16 or 12.",
+  "steps": [
+   "Line up 16 dots and 12 dots, one under the other.",
+   "Match each dot with a partner.",
+   "4 of the 16 dots have no partner.",
+   "Which row runs out first? Look at its number.",
+   "So 12 is the smaller number. Circle 12."
+  ],
+  "why": "The row that runs out first has fewer dots, so 12 is less.",
+  "say": [
+   "Match each dot.",
+   "12 runs out first.",
+   "12 is smaller than 16."
+  ],
+  "answer": "12 is smaller than 16. Circle 12.",
+  "keep": [-1, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "12"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "12"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -31], [1888, -42], [1900, -71], [1900, -132], [1888, -161], [1859, -173], [1501, -173], [1472, -161], [1460, -132], [1460, -71], [1472, -42], [1501, -31]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "12"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -31], [1888, -42], [1900, -71], [1900, -132], [1888, -161], [1859, -173], [1501, -173], [1472, -161], [1460, -132], [1460, -71], [1472, -42], [1501, -31]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "12"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -31], [1888, -42], [1900, -71], [1900, -132], [1888, -161], [1859, -173], [1501, -173], [1472, -161], [1460, -132], [1460, -71], [1472, -42], [1501, -31]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "16"}, {"p": [[105, -366], [134, -378], [146, -407], [146, -502], [134, -531], [105, -543], [-37, -543], [-66, -531], [-78, -502], [-78, -407], [-66, -378], [-37, -366]], "c": "y"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "12"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [1610, -102, 40, "r"], [1710, -102, 40, "r"], [1850, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"]]}]
+ },
+ "pre-0": {
+  "goal": "We find: how many parts.",
+  "steps": [
+   "The lines cut the rectangle into parts.",
+   "Touch each part once. Do not count the lines.",
+   "So count 1, 2, 3, 4. There are 4 parts. Write 4."
+  ],
+  "why": "Lines cut a whole into parts. We count each part once.",
+  "say": [
+   "I touch each part.",
+   "I count 1, 2, 3, 4.",
+   "There are 4 parts."
+  ],
+  "answer": "There are 4 parts.",
+  "pic": {
+   "fp": "2vhbdi",
+   "see": [
+    ["Look at the lines. They cut the rectangle.", {"k": "own", "crop": [12, -2, 172, 96], "marks": [["line", 60.5, 6, 60.5, 85.4, "r"], ["line", 98, 6, 98, 85.4, "r"], ["line", 135.5, 6, 135.5, 85.4, "r"]]}],
+    ["Touch 2 parts. Say 1, 2.", {"k": "own", "crop": [12, -2, 172, 96], "marks": [["t", 41.7, 46, "1", "b", 44], ["t", 79.2, 46, "2", "b", 44]]}],
+    ["Touch the other parts. What is the last number?", {"k": "own", "crop": [12, -2, 172, 96], "marks": [["t", 41.7, 46, "1", "b", 44], ["t", 79.2, 46, "2", "b", 44], ["t", 116.7, 46, "3", "b", 44], ["t", 154.2, 46, "?", "k", 30]]}],
+    ["So write how many parts.", {"k": "own", "crop": [12, -2, 172, 96], "marks": [["t", 41.7, 46, "1", "b", 44], ["t", 79.2, 46, "2", "b", 44], ["t", 116.7, 46, "3", "b", 44], ["t", 154.2, 46, "?", "k", 30]]}]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "pre-1": {
+  "goal": "We decide: are the 4 parts the same size?",
+  "steps": [
+   "Look at the 4 parts.",
+   "Put the small part on the big part.",
+   "The big part is not covered. It is bigger.",
+   "So circle No. The 4 parts are not the same size."
+  ],
+  "why": "Equal parts are the same size. They match when we put one on the other.",
+  "say": [
+   "One part is small.",
+   "One part is big.",
+   "They are not the same size."
+  ],
+  "answer": "No, the 4 parts are not the same size.",
+  "pic": {
+   "fp": "1jefvcb",
+   "see": [
+    ["Look at the 4 parts. Touch blue, then red.", {"k": "own", "marks": [["path", "M48.8,51.2 L134.0,51.2 L134.0,134.0 L48.8,134.0 Z", "r"], ["path", "M14,14 L48.8,14 L48.8,51.2 L14,51.2 Z", "b"]]}],
+    ["Put the blue part on the red part. Does it cover it?", {"k": "own", "marks": [["fill", 8, 8, 38, 41, "w"], ["path", "M48.8,51.2 L134.0,51.2 L134.0,134.0 L48.8,134.0 Z", "r"], ["fill", 48.8, 51.2, 34.8, 37.2, "b"], ["path", "M48.8,51.2 L83.6,51.2 L83.6,88.4 L48.8,88.4 Z", "b"]]}],
+    ["This part is not covered.", {"k": "own", "marks": [["fill", 8, 8, 38, 41, "w"], ["path", "M48.8,51.2 L134.0,51.2 L134.0,134.0 L48.8,134.0 Z", "r"], ["fill", 48.8, 51.2, 34.8, 37.2, "b"], ["path", "M48.8,51.2 L83.6,51.2 L83.6,88.4 L48.8,88.4 Z", "b"], ["t", 91, 112, "not covered", "k", 26]]}],
+    ["So are the 4 parts the same size? Circle Yes or No.", [{"k": "own", "h": 170, "marks": [["path", "M48.8,51.2 L134.0,51.2 L134.0,134.0 L48.8,134.0 Z", "r"], ["path", "M14,14 L48.8,14 L48.8,51.2 L14,51.2 Z", "b"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ }
+}

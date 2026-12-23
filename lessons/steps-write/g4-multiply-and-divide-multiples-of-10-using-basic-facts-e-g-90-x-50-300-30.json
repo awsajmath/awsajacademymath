@@ -1,0 +1,706 @@
+{
+ "pre-1": {
+  "goal": "We find: 10 × 45.",
+  "steps": [
+   "10 × 45 is the same as 45 × 10.",
+   "Write 45 in a place value chart: 4 tens and 5 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 tens become 4 hundreds. 5 ones become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 10 × 45 = 450."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 450 ÷ 10 = 45.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 45 = 450."
+  ],
+  "answer": "10 × 45 = 450."
+ },
+ "warm-1": {
+  "goal": "We find: <, > or = for 45,099 and 45,909.",
+  "steps": [
+   "The ten thousands and thousands are the same. Compare the hundreds: 0 and 9.",
+   "0 is less than 9.",
+   "So write <: 45,099 < 45,909."
+  ],
+  "why": "The first different column decides: 9 hundreds is more than 0 hundreds.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundreds.",
+   "45,909 is greater than 45,099."
+  ],
+  "answer": "45,099 < 45,909.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 56: 8, 16, 24, 32, 40, 48, 56.",
+   "Count the jumps: 7.",
+   "So 56 ÷ 8 = 7."
+  ],
+  "why": "7 × 8 = 56.",
+  "say": [
+   "How many 8s in 56?",
+   "56 ÷ 8 = 7."
+  ],
+  "answer": "56 ÷ 8 = 7."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Turn it: 6 × 7 = 7 × 6.",
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-2": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 604 − 278 = .",
+  "steps": [
+   "Write 604 over 278, ones under ones.",
+   "Ones: 4 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 5 hundreds, 9 tens, 14 ones. 14 − 8 = 6.",
+   "Tens: 9 − 7 = 2. Hundreds: 5 − 2 = 3.",
+   "So 604 − 278 = 326."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "604 − 278 = 326."
+  ],
+  "answer": "604 − 278 = 326."
+ },
+ "warm-3": {
+  "goal": "We find: 3/8 + 4/8.",
+  "steps": [
+   "Shade 3 eighths and then 4 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 4 = 7: 3/8 + 4/8 = 7/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "7/8"
+ },
+ "exit-1": {
+  "goal": "We find: 5,400 ÷ 90.",
+  "steps": [
+   "Basic fact: 54 ÷ 9 = 6.",
+   "5,400 is 540 tens. 90 is 9 tens.",
+   "540 is 10 times as big as 54. The answer is 10 times as big too.",
+   "So 540 tens ÷ 9 tens = 60 and 5,400 ÷ 90 = 60. The 3 answers are 6, 60 and 60."
+  ],
+  "why": "Tens ÷ tens tells how many groups. Check: 60 × 90 = 5,400.",
+  "say": [
+   "54 divided by 9 is 6.",
+   "540 tens divided by 9 tens.",
+   "60 groups of 90."
+  ],
+  "answer": "5,400 ÷ 90 = 60. (54 ÷ 9 = 6 and 540 tens ÷ 9 tens = 60.)",
+  "pic": {
+   "fp": "fpkl0g",
+   "make": [
+    ["Take 54 hundred counters. That is 5,400. Make 6 rows of 9.", {"k": "arr", "r": 6, "c": 9, "c1": "b"}],
+    ["Look at one row: 9 hundreds, 900. Exchange it for 90 tens. That makes 10 groups of 90.", {"+": 1, "hr": [0]}],
+    ["Every row makes 10 groups of 90. Count the groups in all 6 rows.", {"k": "grp", "n": 6, "as": "txt", "t": "10 groups", "names": "900"}]
+   ],
+   "see": [
+    ["Start with the basic fact 54 ÷ 9. Count the jumps of 9 to 54.", {"k": "line", "lo": 0, "hi": 54, "step": 9, "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"], [45, 54, "9"]]}],
+    ["Write both numbers in tens. 5,400 is 540 tens. 90 is 9 tens.", {"k": "tab", "head": ["Number", "In tens"], "rows": [["5,400", "540 tens"], ["90", "9 tens"]]}],
+    ["Draw a line to 5,400. Make 1 jump of 900. That is 10 groups of 90.", {"k": "line", "lo": 0, "hi": 5400, "step": 900, "jumps": [[0, 900, "10 groups"]]}],
+    ["Keep jumping to 5,400. Each jump is 10 more groups of 90.", {"+": 1, "jumps": [[0, 900, "10 groups"], [900, 1800, "10 groups"], [1800, 2700, "10 groups"], [2700, 3600, "10 groups"], [3600, 4500, "10 groups"], [4500, 5400, "10 groups"]]}],
+    ["So count all the groups of 90. Write 5,400 ÷ 90.", [{"k": "line", "lo": 0, "hi": 5400, "step": 900, "jumps": [[0, 900, "10 groups"], [900, 1800, "10 groups"], [1800, 2700, "10 groups"], [2700, 3600, "10 groups"], [3600, 4500, "10 groups"], [4500, 5400, "10 groups"]]}, {"k": "eq", "rows": ["540 tens ÷ 9 tens = ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 90 × 50.",
+  "steps": [
+   "Basic fact: 9 × 5 = 45.",
+   "90 is 9 tens. 50 is 5 tens.",
+   "Tens × tens = hundreds: 9 tens × 5 tens = 45 hundreds.",
+   "So 9 × 5 = 45, 9 tens × 5 tens = 45 hundreds and 90 × 50 = 4,500."
+  ],
+  "why": "10 × 10 = 100. That is why tens × tens gives hundreds.",
+  "say": [
+   "9 times 5 is 45.",
+   "Tens times tens is hundreds.",
+   "45 hundreds is 4,500."
+  ],
+  "answer": "90 × 50 = 4,500. (9 × 5 = 45, 45 hundreds.)",
+  "pic": {
+   "fp": "ekr8ud",
+   "make": [
+    ["Take a hundred square. It has 10 rows of 10. Ten × ten is 100.", {"k": "sq100", "n": 0, "names": ["10 × 10 = 100"]}],
+    ["Lay hundred squares on the floor for 90 × 50: 9 rows with 5 in each row.", {"k": "arr", "r": 9, "c": 5, "as": "sq", "side": "90", "top": "50"}],
+    ["Count the hundred squares by rows: 5, 10, 15, and go on to the last row.", {"+": 1, "hr": [8]}],
+    ["Use hundred counters for the squares. Exchange every 10 hundreds for 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 5}]}]
+   ],
+   "see": [
+    ["Write both numbers in tens. 90 is 9 tens. 50 is 5 tens.", {"k": "tab", "head": ["Number", "In tens"], "rows": [["90", "9 tens"], ["50", "5 tens"]]}],
+    ["Draw a rectangle, 90 by 50. Cut it into squares of 10 by 10.", {"k": "arr", "r": 9, "c": 5, "as": "sq", "side": "90", "top": "50"}],
+    ["One square is 10 × 10 = 100. There are 9 rows of 5 squares: 9 × 5 = 45 squares.", [{"k": "arr", "r": 9, "c": 5, "as": "sq", "side": "90", "top": "50"}, {"k": "eq", "rows": ["1 square = 100"]}]],
+    ["45 squares of 100 is 45 hundreds. For × 100, digits move 2 places left.", {"k": "pv", "cols": "Th H T O", "rows": ["45", "????"], "move": [0, 1]}],
+    ["So write 45 hundreds as a number.", [{"k": "pv", "cols": "Th H T O", "rows": ["45", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["90 × 50 = ?"]}]]
+   ]
+  },
+  "fill": ["0", "0", "5", "4", "4,500"]
+ },
+ "ido-2": {
+  "goal": "We find: 300 ÷ 30.",
+  "steps": [
+   "300 is 30 tens.",
+   "30 is 3 tens.",
+   "Find how many groups of 3 tens are in 30 tens.",
+   "So 30 tens ÷ 3 tens = 10 and 300 ÷ 30 = 10."
+  ],
+  "why": "Count in tens for both numbers. It is the same as 30 ÷ 3. Check: 10 × 30 = 300.",
+  "say": [
+   "300 is 30 tens.",
+   "30 is 3 tens.",
+   "10 groups of 3 tens."
+  ],
+  "answer": "300 ÷ 30 = 10. (30 tens ÷ 3 tens = 10.)",
+  "pic": {
+   "fp": "1t3zmi3",
+   "make": [
+    ["Take 30 ten counters. That is 300. Put them in 3 rows.", {"k": "arr", "r": 3, "c": 10, "c1": "g"}],
+    ["30 is 3 tens. Ring the first 3 ten counters. This is 1 group of 30.", {"+": 1, "hc": [0]}],
+    ["Move all the groups apart. Each group is 3 tens. Count the groups.", {"k": "arr", "r": 3, "c": 10, "cuts": [1, 2, 3, 4, 5, 6, 7, 8, 9]}]
+   ],
+   "see": [
+    ["Write both numbers in tens. 300 is 30 tens. 30 is 3 tens.", {"k": "tab", "head": ["Number", "In tens"], "rows": [["300", "30 tens"], ["30", "3 tens"]]}],
+    ["Draw a line from 0 to 300. Jump 30. This is 1 group of 3 tens.", {"k": "line", "lo": 0, "hi": 300, "step": 30, "jumps": [[0, 30, "30"]]}],
+    ["Keep jumping 30 until you land on 300.", {"+": 1, "jumps": [[0, 30, "30"], [30, 60, "30"], [60, 90, "30"], [90, 120, "30"], [120, 150, "30"], [150, 180, "30"], [180, 210, "30"], [210, 240, "30"], [240, 270, "30"], [270, 300, "30"]]}],
+    ["So count the jumps. Write how many groups of 30 are in 300.", [{"k": "line", "lo": 0, "hi": 300, "step": 30, "jumps": [[0, 30, "30"], [30, 60, "30"], [60, 90, "30"], [90, 120, "30"], [120, 150, "30"], [150, 180, "30"], [180, 210, "30"], [210, 240, "30"], [240, 270, "30"], [270, 300, "30"]]}, {"k": "eq", "rows": ["30 tens ÷ 3 tens = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 70 × 80.",
+  "steps": [
+   "Basic fact: 7 × 8 = 56.",
+   "70 is 7 tens. 80 is 8 tens.",
+   "Tens × tens = hundreds: 7 tens × 8 tens = 56 hundreds.",
+   "So 7 × 8 = 56, 7 tens × 8 tens = 56 hundreds and 70 × 80 = 5,600."
+  ],
+  "why": "One ten × one ten is 100. 7 tens × 8 tens makes 56 hundreds.",
+  "say": [
+   "7 times 8 is 56.",
+   "Tens times tens is hundreds.",
+   "56 hundreds is 5,600."
+  ],
+  "answer": "70 × 80 = 5,600. (7 × 8 = 56, 56 hundreds.)",
+  "pic": {
+   "fp": "11snmj8",
+   "make": [
+    ["Take hundred counters. One counter is 1 ten × 1 ten.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1}]}],
+    ["Make 7 rows of 8 hundred counters for 7 tens × 8 tens.", {"k": "arr", "r": 7, "c": 8, "c1": "b"}],
+    ["Count by rows: 8, 16, 24, 32, 40, 48, 56. You have 56 hundreds.", {"+": 1, "side": "7", "top": "8"}],
+    ["Exchange every 10 hundreds for 1 thousand. Look at what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 6}]}]
+   ],
+   "see": [
+    ["Write both numbers in tens. 70 is 7 tens. 80 is 8 tens.", {"k": "tab", "head": ["Number", "In tens"], "rows": [["70", "7 tens"], ["80", "8 tens"]]}],
+    ["Draw a rectangle, 70 by 80. Cut it into squares of 10 by 10.", {"k": "arr", "r": 7, "c": 8, "as": "sq", "side": "70", "top": "80"}],
+    ["One square is 100. There are 7 rows of 8 squares: 7 × 8 = 56 squares.", [{"k": "arr", "r": 7, "c": 8, "as": "sq", "side": "70", "top": "80"}, {"k": "eq", "rows": ["1 square = 100"]}]],
+    ["So write 56 hundreds as a number. The digits move 2 places left.", [{"k": "pv", "cols": "Th H T O", "rows": ["56", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["70 × 80 = ?"]}]]
+   ]
+  },
+  "fill": ["0", "0", "6", "5", "5,600"]
+ },
+ "wedo-3": {
+  "goal": "We find: 2,400 ÷ 6.",
+  "steps": [
+   "Basic fact: 24 ÷ 6 = 4.",
+   "2,400 is 24 hundreds.",
+   "24 hundreds ÷ 6 = 4 hundreds.",
+   "So the answers are 4, 4 hundreds and 400."
+  ],
+  "why": "Sharing 24 hundreds is like sharing 24 ones. Each part is 4, and it counts hundreds. Check: 6 × 400 = 2,400.",
+  "say": [
+   "24 divided by 6 is 4.",
+   "We share 24 hundreds.",
+   "4 hundreds is 400."
+  ],
+  "answer": "2,400 ÷ 6 = 400. (24 ÷ 6 = 4, 4 hundreds.)",
+  "pic": {
+   "fp": "1a3kdb1",
+   "make": [
+    ["Take 24 hundred counters. That is 2,400.", {"k": "arr", "r": 4, "c": 6, "c1": "b"}],
+    ["Make 6 groups. Give 1 counter to each group. Go round again.", {"k": "grp", "n": 6, "each": 1, "c": "b"}],
+    ["Stop when all the counters are used. Count the hundreds in 1 group.", {"k": "grp", "n": 6, "each": 4, "c": "b", "ring": [0]}]
+   ],
+   "see": [
+    ["Start with the basic fact. Cut a bar of 24 into 6 equal parts: 24 ÷ 6 = 4.", {"k": "bar", "rows": [{"top": "24", "n": [6, 4, "4", "o"]}]}],
+    ["Now the bar is 24 hundreds. Cut it into 6 equal parts again.", {"k": "bar", "rows": [{"top": "24 hundreds", "n": [6, 4, "", "w"]}]}],
+    ["Each part gets 4 hundreds.", {"k": "bar", "rows": [{"top": "24 hundreds", "n": [6, 4, "4 H", "o"]}]}],
+    ["So write 4 hundreds as a number. That is 2,400 ÷ 6.", {"k": "bar", "rows": [{"top": "2,400", "n": [6, 4, "", "w"], "under": [[0, 0, "?"]]}]}]
+   ]
+  },
+  "fill": ["400"]
+ },
+ "youdo-5": {
+  "goal": "We find: 3,500 ÷ 7.",
+  "steps": [
+   "Basic fact: 35 ÷ 7 = 5.",
+   "3,500 is 35 hundreds.",
+   "35 hundreds ÷ 7 = 5 hundreds.",
+   "So the answers are 5, 5 hundreds and 500."
+  ],
+  "why": "Sharing 35 hundreds is like sharing 35 ones. Each part is 5, and it counts hundreds. Check: 7 × 500 = 3,500.",
+  "say": [
+   "35 divided by 7 is 5.",
+   "We share 35 hundreds.",
+   "5 hundreds is 500."
+  ],
+  "answer": "3,500 ÷ 7 = 500. (35 ÷ 7 = 5, 5 hundreds.)",
+  "pic": {
+   "fp": "1fca239",
+   "make": [
+    ["Take 35 hundred counters. That is 3,500.", {"k": "arr", "r": 5, "c": 7, "c1": "b"}],
+    ["Make 7 groups. Give 1 counter to each group. Go round again.", {"k": "grp", "n": 7, "each": 1, "c": "b"}],
+    ["Stop when all the counters are used. Count the hundreds in 1 group.", {"k": "grp", "n": 7, "each": 5, "c": "b", "ring": [0]}]
+   ],
+   "see": [
+    ["Start with the basic fact. Cut a bar of 35 into 7 equal parts: 35 ÷ 7 = 5.", {"k": "bar", "rows": [{"top": "35", "n": [7, 5, "5", "o"]}]}],
+    ["Now the bar is 35 hundreds. Cut it into 7 equal parts again.", {"k": "bar", "rows": [{"top": "35 hundreds", "n": [7, 5, "", "w"]}]}],
+    ["Each part gets 5 hundreds.", {"k": "bar", "rows": [{"top": "35 hundreds", "n": [7, 5, "5 H", "o"]}]}],
+    ["So write 5 hundreds as a number. That is 3,500 ÷ 7.", {"k": "bar", "rows": [{"top": "3,500", "n": [7, 5, "", "w"], "under": [[0, 0, "?"]]}]}]
+   ]
+  },
+  "fill": ["500"]
+ },
+ "wedo-4": {
+  "goal": "We decide: is 50 × 40 = 200?",
+  "steps": [
+   "Basic fact: 5 × 4 = 20.",
+   "Tens × tens = hundreds: 5 tens × 4 tens = 20 hundreds.",
+   "Ebtisam's 200 is only 2 hundreds.",
+   "So circle No. 5 tens × 4 tens = 20 hundreds, and 50 × 40 = 2,000."
+  ],
+  "why": "200 is only 2 hundreds. 5 tens × 4 tens makes 20 hundreds.",
+  "say": [
+   "5 times 4 is 20.",
+   "Tens times tens is hundreds.",
+   "20 hundreds is 2,000."
+  ],
+  "answer": "No. 5 tens × 4 tens = 20 hundreds, and 50 × 40 = 2,000.",
+  "pic": {
+   "fp": "1spim90",
+   "make": [
+    ["Make 5 rows of 4 hundred counters for 5 tens × 4 tens.", {"k": "arr", "r": 5, "c": 4, "c1": "b"}],
+    ["Count by rows: 4, 8, 12, 16, 20. You have 20 hundreds.", {"+": 1, "side": "5", "top": "4"}],
+    ["Exchange every 10 hundreds for 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2}]}],
+    ["Under it, make 200, the number Ebtisam said. Compare the 2 rows.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2}, {"H": 2}]}]
+   ],
+   "see": [
+    ["Write both numbers in tens. 50 is 5 tens. 40 is 4 tens.", {"k": "tab", "head": ["Number", "In tens"], "rows": [["50", "5 tens"], ["40", "4 tens"]]}],
+    ["Draw a rectangle, 50 by 40. Cut it into squares of 10 by 10. One square is 100.", {"k": "arr", "r": 5, "c": 4, "as": "sq", "side": "50", "top": "40", "on": 0}],
+    ["Ebtisam says 200. Shade 2 squares: 100, 200.", {"+": 1, "on": 2}],
+    ["Now shade all 5 rows of 4 squares. That is 20 squares of 100.", {"+": 1, "on": 20}],
+    ["So circle Yes or No. Then write 20 hundreds as a number.", [{"k": "pv", "cols": "Th H T O", "rows": ["20", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["50 × 40 = ?"]}]]
+   ]
+  },
+  "fill": ["0", "0", "0", "2", "2,000"]
+ },
+ "youdo-1": {
+  "goal": "We find: 60 × 4.",
+  "steps": [
+   "Basic fact: 6 × 4 = 24.",
+   "60 is 6 tens.",
+   "6 tens × 4 = 24 tens.",
+   "So 6 × 4 = 24, 6 tens × 4 = 24 tens and 60 × 4 = 240."
+  ],
+  "why": "6 tens × 4 is like 6 × 4, but it counts tens.",
+  "say": [
+   "6 times 4 is 24.",
+   "6 tens times 4 is 24 tens.",
+   "24 tens is 240."
+  ],
+  "answer": "60 × 4 = 240. (6 × 4 = 24, 24 tens.)",
+  "pic": {
+   "fp": "8t3kz2",
+   "make": [
+    ["60 is 6 tens. Take 6 ten counters.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 6}]}],
+    ["Make 4 groups of 6 ten counters.", {"k": "grp", "n": 4, "each": 6, "c": "g", "names": "60"}],
+    ["Count the tens: 6, 12, 18, 24. Exchange 20 tens for 2 hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4}]}]
+   ],
+   "see": [
+    ["Start with the basic fact 6 × 4. Draw 4 equal parts of 6: 6, 12, 18, 24.", {"k": "bar", "rows": [{"top": "24", "n": [4, 6, "6", "o"]}]}],
+    ["Now each part is 6 tens. There are still 4 equal parts.", {"k": "bar", "rows": [{"top": "24 tens", "n": [4, 6, "6 tens", "o"]}]}],
+    ["24 tens is 24 × 10. Every digit moves 1 place left.", {"k": "pv", "cols": "H T O", "rows": ["24", "???"], "move": [0, 1]}],
+    ["So write 24 tens as a number.", [{"k": "pv", "cols": "H T O", "rows": ["24", "???"], "move": [0, 1]}, {"k": "eq", "rows": ["60 × 4 = ?"]}]]
+   ]
+  },
+  "fill": ["0", "4", "2", "240"]
+ },
+ "youdo-2": {
+  "goal": "We find: 4 × 70.",
+  "steps": [
+   "Basic fact: 4 × 7 = 28.",
+   "70 is 7 tens.",
+   "4 × 7 tens = 28 tens.",
+   "So 4 × 7 = 28, 4 × 7 tens = 28 tens and 4 × 70 = 280."
+  ],
+  "why": "4 × 7 tens is like 4 × 7, but it counts tens.",
+  "say": [
+   "4 times 7 is 28.",
+   "4 times 7 tens is 28 tens.",
+   "28 tens is 280."
+  ],
+  "answer": "4 × 70 = 280. (4 × 7 = 28, 28 tens.)",
+  "pic": {
+   "fp": "oyvayr",
+   "make": [
+    ["70 is 7 tens. Put 7 ten counters in a row.", {"k": "arr", "r": 1, "c": 7, "c1": "g", "side": "70"}],
+    ["Make 4 rows. Each row is 70.", {"k": "arr", "r": 4, "c": 7, "c1": "g", "side": "4 rows"}],
+    ["Count the tens by rows: 7, 14, 21, 28. Exchange 20 tens for 2 hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 8}]}]
+   ],
+   "see": [
+    ["Start with the basic fact 4 × 7. Make 4 jumps of 7: 7, 14, 21, 28.", {"k": "line", "lo": 0, "hi": 28, "step": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]]}],
+    ["Now each jump is 7 tens, 70. Make 1 jump.", {"k": "line", "lo": 0, "hi": 280, "step": 70, "hide": [140, 210], "ask": [280], "jumps": [[0, 70, "7 tens"]]}],
+    ["Make 4 jumps of 70. Count: 7 tens, 14 tens, 21 tens, 28 tens.", {"k": "line", "lo": 0, "hi": 280, "step": 70, "ask": [280], "jumps": [[0, 70, "7 tens"], [70, 140, "7 tens"], [140, 210, "7 tens"], [210, 280, "7 tens"]]}],
+    ["So write 28 tens as a number. It is where the last jump lands.", [{"k": "line", "lo": 0, "hi": 280, "step": 70, "ask": [280], "jumps": [[0, 70, "7 tens"], [70, 140, "7 tens"], [140, 210, "7 tens"], [210, 280, "7 tens"]]}, {"k": "eq", "rows": ["28 tens = ?"]}]]
+   ]
+  },
+  "fill": ["280", "280"]
+ },
+ "youdo-3": {
+  "goal": "We find: 80 ÷ 4.",
+  "steps": [
+   "Basic fact: 8 ÷ 4 = 2.",
+   "80 is 8 tens.",
+   "8 tens ÷ 4 = 2 tens.",
+   "So 8 ÷ 4 = 2, 8 tens ÷ 4 = 2 tens and 80 ÷ 4 = 20."
+  ],
+  "why": "Sharing 8 tens is like sharing 8 ones. Each part is 2, and it counts tens. Check: 4 × 20 = 80.",
+  "say": [
+   "8 divided by 4 is 2.",
+   "We share 8 tens.",
+   "2 tens is 20."
+  ],
+  "answer": "80 ÷ 4 = 20. (8 ÷ 4 = 2, 2 tens.)",
+  "pic": {
+   "fp": "1zcmxv",
+   "make": [
+    ["Take 8 notes of QR 10. That is QR 80, or 8 tens.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
+    ["Make 4 groups. Put 1 note in each group.", {"k": "grp", "n": 4, "as": "txt", "t": "QR 10"}],
+    ["Go round again until all 8 notes are used. Look at 1 group.", {"k": "grp", "n": 4, "as": "txt", "t": "10 + 10", "ring": [0]}]
+   ],
+   "see": [
+    ["Start with the basic fact. Cut a bar of 8 into 4 equal parts: 8 ÷ 4 = 2.", {"k": "bar", "rows": [{"top": "8", "n": [4, 2, "2", "o"]}]}],
+    ["Now the bar is 8 tens. Cut it into 4 equal parts again.", {"k": "bar", "rows": [{"top": "8 tens", "n": [4, 2, "", "w"]}]}],
+    ["Each part gets 2 tens.", {"k": "bar", "rows": [{"top": "8 tens", "n": [4, 2, "2 tens", "o"]}]}],
+    ["So write 2 tens as a number. That is 80 ÷ 4.", {"k": "bar", "rows": [{"top": "80", "n": [4, 2, "", "w"], "under": [[0, 0, "?"]]}]}]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "youdo-4": {
+  "goal": "We find: 40 × 30.",
+  "steps": [
+   "Basic fact: 4 × 3 = 12.",
+   "40 is 4 tens. 30 is 3 tens.",
+   "Tens × tens = hundreds: 4 tens × 3 tens = 12 hundreds.",
+   "So 4 × 3 = 12, 4 tens × 3 tens = 12 hundreds and 40 × 30 = 1,200."
+  ],
+  "why": "Each part of the rectangle is 10 × 10 = 100. There are 12 parts.",
+  "say": [
+   "4 times 3 is 12.",
+   "Tens times tens is hundreds.",
+   "12 hundreds is 1,200."
+  ],
+  "answer": "40 × 30 = 1,200. (4 × 3 = 12, 12 hundreds.)",
+  "pic": {
+   "fp": "exti0p",
+   "make": [
+    ["Take hundred counters. One counter is 1 ten × 1 ten.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1}]}],
+    ["Make 4 rows of 3 hundred counters for 4 tens × 3 tens.", {"k": "arr", "r": 4, "c": 3, "c1": "b", "side": "4", "top": "3"}],
+    ["Count: 3, 6, 9, 12. Exchange 10 hundreds for 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2}]}]
+   ],
+   "see": [
+    ["Draw a rectangle, 40 by 30. Cut the 40 into 4 tens and the 30 into 3 tens.", {"k": "area", "w": [10, 10, 10], "h": [10, 10, 10, 10]}],
+    ["Each part is 10 × 10 = 100. Write 100 in the first row.", {"k": "area", "w": [10, 10, 10], "h": [10, 10, 10, 10], "cells": [["100", "100", "100"], ["", "", ""], ["", "", ""], ["", "", ""]]}],
+    ["Fill all 4 rows. There are 4 × 3 = 12 parts of 100.", {"+": 1, "cells": [["100", "100", "100"], ["100", "100", "100"], ["100", "100", "100"], ["100", "100", "100"]]}],
+    ["So write 12 hundreds as a number. The digits move 2 places left.", [{"k": "pv", "cols": "Th H T O", "rows": ["12", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["40 × 30 = ?"]}]]
+   ]
+  },
+  "fill": ["0", "0", "2", "1", "1,200"]
+ },
+ "youdo-6": {
+  "goal": "We find: 50 × 60.",
+  "steps": [
+   "Basic fact: 5 × 6 = 30.",
+   "50 is 5 tens. 60 is 6 tens.",
+   "Tens × tens = hundreds: 5 tens × 6 tens = 30 hundreds.",
+   "So 5 × 6 = 30, 5 tens × 6 tens = 30 hundreds and 50 × 60 = 3,000."
+  ],
+  "why": "30 already has a 0. For × 100, the 3 and the 0 both move 2 places left.",
+  "say": [
+   "5 times 6 is 30.",
+   "Tens times tens is hundreds.",
+   "30 hundreds is 3,000."
+  ],
+  "answer": "50 × 60 = 3,000. (5 × 6 = 30, 30 hundreds.)",
+  "pic": {
+   "fp": "15vbfrt",
+   "make": [
+    ["Make 5 rows of 6 hundred counters for 5 tens × 6 tens.", {"k": "arr", "r": 5, "c": 6, "c1": "b", "side": "5", "top": "6"}],
+    ["Count by rows: 6, 12, 18, 24, 30. You have 30 hundreds.", "="],
+    ["Exchange every 10 hundreds for 1 thousand. Look at your counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3}]}]
+   ],
+   "see": [
+    ["Write both numbers in tens. 50 is 5 tens. 60 is 6 tens.", {"k": "tab", "head": ["Number", "In tens"], "rows": [["50", "5 tens"], ["60", "6 tens"]]}],
+    ["Draw a rectangle, 50 by 60. Cut it into squares of 10 by 10. One square is 100.", {"k": "arr", "r": 5, "c": 6, "as": "sq", "side": "50", "top": "60"}],
+    ["Count the squares. 5 rows of 6 squares is 30 squares of 100.", {"+": 1, "hr": [0]}],
+    ["The fact 5 × 6 = 30 has a 0 already. Now move 30 two places left.", {"k": "pv", "cols": "Th H T O", "rows": ["30", "????"], "move": [0, 1]}],
+    ["So write 30 hundreds as a number. Fill the 2 empty places.", [{"k": "pv", "cols": "Th H T O", "rows": ["30", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["50 × 60 = ?"]}]]
+   ]
+  },
+  "fill": ["0", "0", "0", "3", "3,000"]
+ },
+ "youdo-7": {
+  "goal": "We find: 4,800 ÷ 80.",
+  "steps": [
+   "Basic fact: 48 ÷ 8 = 6.",
+   "4,800 is 480 tens. 80 is 8 tens.",
+   "480 is 10 times as big as 48. The answer is 10 times as big too.",
+   "So 480 tens ÷ 8 tens = 60 and 4,800 ÷ 80 = 60. The 3 answers are 6, 60 and 60."
+  ],
+  "why": "Tens ÷ tens tells how many groups. Check: 60 × 80 = 4,800.",
+  "say": [
+   "48 divided by 8 is 6.",
+   "480 tens divided by 8 tens.",
+   "60 groups of 80."
+  ],
+  "answer": "4,800 ÷ 80 = 60. (48 ÷ 8 = 6 and 480 tens ÷ 8 tens = 60.)",
+  "pic": {
+   "fp": "1idjgyg",
+   "make": [
+    ["Take 48 hundred counters. That is 4,800. Make 6 rows of 8.", {"k": "arr", "r": 6, "c": 8, "c1": "b"}],
+    ["Look at one row: 8 hundreds, 800. Exchange it for 80 tens. That makes 10 groups of 80.", {"+": 1, "hr": [0]}],
+    ["Every row makes 10 groups of 80. Count the groups in all 6 rows.", {"k": "grp", "n": 6, "as": "txt", "t": "10 groups", "names": "800"}]
+   ],
+   "see": [
+    ["Start with the basic fact 48 ÷ 8. Cut 48 into parts of 8. Count the parts.", {"k": "bar", "rows": [{"top": "48", "n": [6, 8, "8", "o"]}]}],
+    ["Write both numbers in tens. 4,800 is 480 tens. 80 is 8 tens.", {"k": "tab", "head": ["Number", "In tens"], "rows": [["4,800", "480 tens"], ["80", "8 tens"]]}],
+    ["Cut 4,800 into parts of 800.", {"k": "bar", "rows": [{"top": "4,800", "n": [6, 800, "800", "w"]}]}],
+    ["Each 800 is 10 groups of 80. Write 10 groups under each part.", {"k": "bar", "rows": [{"top": "4,800", "n": [6, 800, "800", "g"], "under": [[0, 0, "10"], [1, 1, "10"], [2, 2, "10"], [3, 3, "10"], [4, 4, "10"], [5, 5, "10"]]}]}],
+    ["So count all the groups of 80. Write 4,800 ÷ 80.", [{"k": "bar", "rows": [{"top": "4,800", "n": [6, 800, "800", "g"], "under": [[0, 0, "10"], [1, 1, "10"], [2, 2, "10"], [3, 3, "10"], [4, 4, "10"], [5, 5, "10"]]}]}, {"k": "eq", "rows": ["480 tens ÷ 8 tens = ?"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how many pens there are in all.",
+  "steps": [
+   "30 boxes of 40 pens: 30 × 40.",
+   "Basic fact: 3 × 4 = 12.",
+   "3 tens × 4 tens = 12 hundreds.",
+   "So 3 × 4 = 12, and there are 30 × 40 = 1,200 pens."
+  ],
+  "why": "30 equal groups of 40 is a multiplication. Tens × tens gives hundreds.",
+  "say": [
+   "30 groups of 40.",
+   "3 times 4 is 12.",
+   "12 hundreds is 1,200."
+  ],
+  "answer": "There are 1,200 pens in all. (3 × 4 = 12.)",
+  "pic": {
+   "fp": "15qyyd7",
+   "make": [
+    ["One box has 40 pens. Take 4 ten counters for 1 box.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4}]}],
+    ["10 boxes have 10 times as many pens. Exchange each ten for 1 hundred.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4}]}],
+    ["30 boxes is 3 times 10 boxes. Make 3 rows of 4 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4}, {"H": 4}, {"H": 4}]}],
+    ["Put the rows together. Exchange 10 hundreds for 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 30 boxes and 40 pens.", {"k": "story", "nums": ["30 boxes", "40 pens"], "q": "How many pens in all?"}],
+    ["Each box has the same number of pens. Draw 30 equal parts. Each part is 40.", {"k": "bar", "rows": [{"top": "? pens", "n": [30, 40, "", "o"], "under": [[0, 0, "40"]]}]}],
+    ["30 equal groups of 40 is 30 × 40. Draw a rectangle and cut it into 100s.", {"k": "arr", "r": 3, "c": 4, "as": "sq", "side": "30", "top": "40"}],
+    ["Count the squares of 100. 3 rows of 4 is 12 hundreds.", {"+": 1, "hr": [0]}],
+    ["So write 12 hundreds as a number. That is all the pens.", [{"k": "pv", "cols": "Th H T O", "rows": ["12", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["30 × 40 = ?"]}]]
+   ]
+  },
+  "fill": ["0", "0", "2", "1", "1,200"]
+ },
+ "ido-0": {
+  "goal": "We find: 3 × 40.",
+  "steps": [
+   "40 is 4 tens.",
+   "The basic fact: 3 × 4 = 12.",
+   "3 × 4 tens = 12 tens.",
+   "So 3 × 40 = 120."
+  ],
+  "why": "3 groups of 4 tens make 12 tens. 10 tens are 1 hundred, and 2 tens are left.",
+  "say": [
+   "3 times 4 is 12.",
+   "3 times 4 tens is 12 tens.",
+   "12 tens is 120."
+  ],
+  "answer": "3 × 4 = 12, 3 × 4 tens = 12 tens, 3 × 40 = 120.",
+  "pic": {
+   "fp": "frzg2v",
+   "make": [
+    ["Take ten counters. Make 1 group of 4 tens.", {"k": "own", "marks": [["fill", 166, 10, 120, 120, "w"], ["fill", 322, 10, 120, 120, "w"]]}],
+    ["Make 3 groups of 4 tens. How many tens are there?", {"k": "own", "marks": []}],
+    ["There are 12 tens. Take 10 of them. Exchange them for 1 hundred.", {"k": "pv", "cols": "H T", "cnt": [{"T": 12}], "gone": {"T": 10}}],
+    ["Look at your 1 hundred and the tens that are left. What number is it?", {"k": "pv", "cols": "H T", "cnt": [{"H": 1, "T": 12}], "gone": {"T": 10}, "add": {"H": 1}}]
+   ],
+   "see": [
+    ["Look at the picture. There are 3 groups. Each group has 4 tens.", {"k": "own", "marks": [["ring", 2, 2, 136, 136]]}],
+    ["Start with the basic fact. 3 × 4 = ?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × 4 = ?"]}]],
+    ["3 × 4 = 12. Now use tens. 3 × 4 tens = ? tens", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × 4 = 12", "3 × 4 tens = ? tens"]}]],
+    ["3 × 4 tens = 12 tens. Look at the 10 tens in the red line. What do 10 tens make?", {"k": "own", "marks": [["path", "M4,4 L292,4 L316,4 L448,4 L448,70 L316,70 L294,70 L294,136 L4,136 Z", "r"]]}],
+    ["10 tens make 1 hundred. How many tens are outside the line?", {"k": "own", "marks": [["path", "M4,4 L292,4 L316,4 L448,4 L448,70 L316,70 L294,70 L294,136 L4,136 Z", "r"], ["t", 150, 70, "100", "r", 30]]}],
+    ["So write 12 tens as a number.", [{"k": "own", "marks": [["path", "M4,4 L292,4 L316,4 L448,4 L448,70 L316,70 L294,70 L294,136 L4,136 Z", "r"], ["t", 150, 70, "100", "r", 30]]}, {"k": "eq", "rows": ["12 tens = ?", "3 × 40 = ?"]}]]
+   ]
+  },
+  "fill": ["120", "120"]
+ },
+ "wedo-0": {
+  "goal": "We find: 3 × 50.",
+  "steps": [
+   "The basic fact is done: 3 × 5 = 15.",
+   "3 × 5 tens = 15 tens.",
+   "10 tens make 1 hundred. 5 tens are left.",
+   "So 3 × 50 = 150."
+  ],
+  "why": "50 is 5 tens. 3 groups of 5 tens make 15 tens.",
+  "say": [
+   "3 times 5 is 15.",
+   "15 tens.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "3 × 50 = 150.",
+  "pic": {
+   "fp": "kr82fd",
+   "make": [
+    ["Make 3 groups of 5 tens with counters.", {"k": "own", "marks": []}],
+    ["Push all the tens together. 3 × 5 tens = 15 tens.", {"k": "pv", "cols": "H T", "cnt": [{"T": 15}]}],
+    ["Take 10 tens. Exchange them for 1 hundred.", {"k": "pv", "cols": "H T", "cnt": [{"T": 15}], "gone": {"T": 10}}],
+    ["Look at your 1 hundred and the tens that are left. What number is it?", {"k": "pv", "cols": "H T", "cnt": [{"H": 1, "T": 15}], "gone": {"T": 10}, "add": {"H": 1}}]
+   ],
+   "see": [
+    ["Look at the picture. There are 3 groups of 5 tens. That is 15 tens.", {"k": "own", "marks": []}],
+    ["Look at 1 group. 5 tens = ?", [{"k": "own", "marks": [["ring", 2, 2, 180, 128]]}, {"k": "line", "lo": 0, "hi": 200, "step": 10, "lab": [0, 200], "jumps": [[0, 50, "5 tens"]], "ask": [50]}]],
+    ["5 tens = 50. Jump 50 on the line.", [{"k": "own", "marks": [["ring", 2, 2, 180, 128]]}, {"k": "line", "lo": 0, "hi": 200, "step": 10, "lab": [0, 50, 200], "jumps": [[0, 50, "5 tens"]]}]],
+    ["Look at group 2. Jump 50 more. Where do you land?", [{"k": "own", "marks": [["ring", 202, 2, 180, 128]]}, {"k": "line", "lo": 0, "hi": 200, "step": 10, "lab": [0, 50, 200], "jumps": [[0, 50, "5 tens"], [50, 100, "5 tens"]], "ask": [100]}]],
+    ["We land on 100. That is 10 tens.", [{"k": "own", "marks": [["ring", 202, 2, 180, 128]]}, {"k": "line", "lo": 0, "hi": 200, "step": 10, "lab": [0, 50, 100, 200], "jumps": [[0, 50, "5 tens"], [50, 100, "5 tens"]]}]],
+    ["So jump 50 for group 3. Write 3 × 50.", [{"k": "own", "marks": [["ring", 402, 2, 180, 128]]}, {"k": "line", "lo": 0, "hi": 200, "step": 10, "lab": [0, 50, 100, 200], "jumps": [[0, 50, "5 tens"], [50, 100, "5 tens"], [100, 150, "5 tens"]], "ask": [150]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: 4 × 60.",
+  "steps": [
+   "60 is 6 tens.",
+   "The basic fact: 4 × 6 = 24.",
+   "4 × 6 tens = 24 tens.",
+   "So 4 × 60 = 240."
+  ],
+  "why": "4 groups of 6 tens make 24 tens. 20 tens are 200, and 4 tens are left.",
+  "say": [
+   "4 times 6 is 24.",
+   "4 times 6 tens is 24 tens.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "4 × 6 = 24, 4 × 6 tens = 24 tens, 4 × 60 = 240.",
+  "pic": {
+   "fp": "wlsvbr",
+   "make": [
+    ["Make 4 groups of 6 tens with counters. How many tens are there?", {"k": "own", "marks": []}],
+    ["There are 24 tens. Take 10 tens. Exchange them for 1 hundred.", {"k": "pv", "cols": "H T", "cnt": [{"T": 24}], "gone": {"T": 10}}],
+    ["Now there are 14 tens. Can you take 10 tens again?", {"k": "pv", "cols": "H T", "cnt": [{"H": 1, "T": 14}], "add": {"H": 1}}],
+    ["Yes. Exchange 10 more tens for 1 hundred. What number do you have?", {"k": "pv", "cols": "H T", "cnt": [{"H": 1, "T": 14}], "gone": {"T": 10}}]
+   ],
+   "see": [
+    ["Look at the picture. There are 4 groups. Each group has 6 tens.", {"k": "own", "marks": [["ring", 2, 2, 128, 180]]}],
+    ["Start with the basic fact. 4 × 6 = ?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["4 × 6 = ?"]}]],
+    ["4 × 6 = 24. Now use tens. 4 × 6 tens = ? tens", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["4 × 6 = 24", "4 × 6 tens = ? tens"]}]],
+    ["4 × 6 tens = 24 tens. Ring 10 tens. What do they make?", {"k": "own", "marks": [["path", "M3,3 L276,3 L276,117 L130,117 L130,181 L3,181 Z", "r"]]}],
+    ["10 tens make 100. Ring 10 more tens. How much is it now?", {"k": "own", "marks": [["path", "M3,3 L276,3 L276,117 L130,117 L130,181 L3,181 Z", "r"], ["path", "M151,121 L299,121 L299,3 L573,3 L573,61 L425,61 L425,181 L151,181 Z", "g"]]}],
+    ["2 rings make 200. How many tens are outside the rings?", {"k": "own", "marks": [["path", "M3,3 L276,3 L276,117 L130,117 L130,181 L3,181 Z", "r"], ["path", "M151,121 L299,121 L299,3 L573,3 L573,61 L425,61 L425,181 L151,181 Z", "g"]]}],
+    ["So write 24 tens as a number.", [{"k": "own", "marks": [["path", "M3,3 L276,3 L276,117 L130,117 L130,181 L3,181 Z", "r"], ["path", "M151,121 L299,121 L299,3 L573,3 L573,61 L425,61 L425,181 L151,181 Z", "g"]]}, {"k": "eq", "rows": ["24 tens = ?", "4 × 60 = ?"]}]]
+   ]
+  },
+  "fill": ["240", "240"]
+ },
+ "youdo-0": {
+  "goal": "We find: 3 × 20.",
+  "steps": [
+   "20 is 2 tens.",
+   "3 × 2 = 6.",
+   "3 × 2 tens = 6 tens.",
+   "So 3 × 20 = 60."
+  ],
+  "why": "3 groups of 2 tens make 6 tens.",
+  "say": [
+   "20 is 2 tens.",
+   "3 groups of 2 tens.",
+   "Count the tens."
+  ],
+  "answer": "3 × 2 tens = 6 tens, 3 × 20 = 60.",
+  "pic": {
+   "fp": "15e7emn",
+   "make": [
+    ["Take ten counters. Make 1 group of 2 tens.", {"k": "own", "marks": [["fill", 174, 10, 128, 68, "w"], ["fill", 338, 10, 128, 68, "w"]]}],
+    ["Make 3 groups of 2 tens. Count the ten counters. How many tens?", {"k": "own", "marks": []}],
+    ["There are 6 tens. Count in tens: 10, 20, 30 ... What number is it?", {"k": "pv", "cols": "H T O", "cnt": [{"T": 6}]}]
+   ],
+   "see": [
+    ["Look at the picture. There are 3 groups. Each group has 2 tens.", {"k": "own", "marks": [["ring", 2, 2, 144, 84]]}],
+    ["Count the ten counters. 3 × 2 tens = ? tens", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × 2 tens = ? tens"]}]],
+    ["3 × 2 tens = 6 tens. Now count on a number line. 2 tens = ?", [{"k": "own", "marks": [["ring", 2, 2, 144, 84]]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "lab": [0, 80], "jumps": [[0, 20, "2 tens"]], "ask": [20]}]],
+    ["2 tens = 20. Jump 2 more tens. Where do you land?", [{"k": "own", "marks": [["ring", 166, 2, 144, 84]]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "lab": [0, 20, 80], "jumps": [[0, 20, "2 tens"], [20, 40, "2 tens"]], "ask": [40]}]],
+    ["We land on 40. One group is left.", [{"k": "own", "marks": [["ring", 166, 2, 144, 84]]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "lab": [0, 20, 40, 80], "jumps": [[0, 20, "2 tens"], [20, 40, "2 tens"]]}]],
+    ["So jump 2 more tens. Write 3 × 20.", [{"k": "own", "marks": [["ring", 330, 2, 144, 84]]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "lab": [0, 20, 40, 80], "jumps": [[0, 20, "2 tens"], [20, 40, "2 tens"], [40, 60, "2 tens"]], "ask": [60]}]]
+   ]
+  },
+  "fill": ["60"]
+ },
+ "exit-0": {
+  "goal": "We find: 70 × 60.",
+  "steps": [
+   "Say the fact: 7 × 6 = 42.",
+   "70 is 7 tens. 60 is 6 tens. Each small square is now 1 ten × 1 ten.",
+   "1 ten × 1 ten = 1 hundred. Each square is 1 hundred: 42 hundreds.",
+   "So 42 hundreds = 4,200. 70 × 60 = 4,200."
+  ],
+  "why": "Tens times tens make hundreds.",
+  "say": [
+   "7 × 6 = 42.",
+   "Tens × tens = hundreds.",
+   "42 hundreds is 4,200."
+  ],
+  "answer": "70 × 60 = 4,200.",
+  "keep": [[{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6", "side": "7"}, {"k": "eq", "rows": ["7 × 6 = 42"]}], [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["70 × 60 = ?"]}], [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["7 tens × 6 tens = 42 hundreds"], "size": 30}], [{"k": "pv", "cols": "Th H T O", "rows": ["4200"]}, {"k": "eq", "rows": ["70 × 60 = 4,200"]}]]
+ }
+}

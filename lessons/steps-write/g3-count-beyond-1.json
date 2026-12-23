@@ -1,0 +1,454 @@
+{
+ "warm-3": {
+  "goal": "We decide: the name of a shape with 4 sides.",
+  "steps": [
+   "A triangle has 3 sides.",
+   "A pentagon has 5 sides.",
+   "A shape with 4 straight sides is a quadrilateral.",
+   "So it is a quadrilateral."
+  ],
+  "why": "It has 4 straight sides, so it is a quadrilateral.",
+  "say": [
+   "4 straight sides",
+   "is a quadrilateral.",
+   "It is a quadrilateral."
+  ],
+  "answer": "It is a quadrilateral."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 1, QR 1 and 50 dh.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2.",
+   "Then the coin: 50 dh.",
+   "So the total is QR 2 and 50 dh."
+  ],
+  "why": "The notes make QR 2 and the coins make 50 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 2.",
+   "The coins make 50 dh.",
+   "It is QR 2 and 50 dh."
+  ],
+  "answer": "The total is QR 2 and 50 dh."
+ },
+ "pre-2": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 3. That is the denominator.",
+   "Count the shaded parts: 2. That is the numerator.",
+   "So 2/3 is shaded."
+  ],
+  "why": "2 of the 3 equal parts are shaded, so it is 2/3.",
+  "say": [
+   "Denominator: all the equal parts.",
+   "Numerator: the shaded parts.",
+   "It is 2 thirds."
+  ],
+  "answer": "2/3 is shaded."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 4 = ?",
+  "steps": [
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "7 jumps of 4 land on 28.",
+  "say": [
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
+ },
+ "warm-1": {
+  "goal": "We find: 703 − 256 = .",
+  "steps": [
+   "Write 703 over 256, ones under ones.",
+   "Ones: 3 − 6? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 13 ones. Ones: 13 − 6 = 7.",
+   "Tens: 9 − 5 = 4. Hundreds: 6 − 2 = 4.",
+   "So 703 − 256 = 447."
+  ],
+  "why": "Exchanging keeps the number the same: 703 is also 6 hundreds, 9 tens, 13 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "703 − 256 = 447."
+  ],
+  "answer": "703 − 256 = 447."
+ },
+ "exit-0": {
+  "goal": "We find: the next 3 numbers, counting on in eighths.",
+  "steps": [
+   "Draw a number line in eighths. Mark the numbers you know.",
+   "Each jump is 1/8. 8 eighths make 1 whole.",
+   "Count on 1 eighth for each jump. Past 1, write the 1, then the eighths.",
+   "So 6/8, 7/8, 8/8 = 1, then 1 1/8, 1 2/8, 1 3/8. The next 3 numbers are 1 1/8, 1 2/8 and 1 3/8."
+  ],
+  "why": "8 eighths make 1 whole. After 1 we keep the 1 and count eighths again.",
+  "say": [
+   "After 1, keep the 1.",
+   "Count on 1 eighth each jump.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "The next 3 numbers are 1 1/8, 1 2/8 and 1 3/8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0.5, "hi": 1.5, "step": 0.125, "lab": [0.75, 0.875, 1], "fmt": "f8"}, {"k": "line", "lo": 0, "hi": 2, "step": 0.125, "lab": [0, 1, 2], "fmt": "f8", "shade": [[0, 1, "b"]], "jumps": [[0.75, 0.875, "1/8"], [0.875, 1, "1/8"]]}, {"k": "line", "lo": 0.5, "hi": 1.5, "step": 0.125, "lab": [0.75, 0.875, 1], "fmt": "f8", "jumps": [[0.75, 0.875, "1/8"], [0.875, 1.0, "1/8"], [1.0, 1.125, "1/8"], [1.125, 1.25, "1/8"], [1.25, 1.375, "1/8"]], "pts": [[1.125, "?"], [1.25, "?"], [1.375, "?"]]}, {"k": "line", "lo": 0.5, "hi": 1.5, "step": 0.125, "lab": [0.75, 0.875, 1, 1.125, 1.25, 1.375], "fmt": "f8", "jumps": [[0.75, 0.875, "1/8"], [0.875, 1.0, "1/8"], [1.0, 1.125, "1/8"], [1.125, 1.25, "1/8"], [1.25, 1.375, "1/8"]]}]
+ },
+ "exit-1": {
+  "goal": "We find: the next 2 numbers, counting on in 3/7.",
+  "steps": [
+   "Draw a number line from 1 to 3 in sevenths. Mark the numbers you know.",
+   "Each jump is 3/7. 7 sevenths make 1 whole.",
+   "Start at 1 1/7. Jump 3/7: 1 4/7.",
+   "Jump 3/7 two more times. Past a whole, write the whole number, then the sevenths.",
+   "So 1 7/7 = 2, then 2 3/7. The next 2 numbers are 2 and 2 3/7."
+  ],
+  "why": "7 sevenths make 1 whole. 1 and 7 sevenths is 2.",
+  "say": [
+   "Each jump is 3 sevenths.",
+   "7 sevenths make 1.",
+   "Write the whole, then the sevenths."
+  ],
+  "answer": "The next 2 numbers are 2 and 2 3/7.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 1, "hi": 3, "step": 0.14285714285714285, "lab": [1.1428571428571428, 1.5714285714285714, 3], "fmt": "f7"}, {"k": "line", "lo": 1, "hi": 3, "step": 0.14285714285714285, "lab": [1, 2, 3], "fmt": "f7", "shade": [[1, 2, "b"]]}, {"k": "line", "lo": 1, "hi": 3, "step": 0.14285714285714285, "lab": [1.1428571428571428, 1.5714285714285714, 3], "fmt": "f7", "jumps": [[1.1428571428571428, 1.5714285714285714, "3/7"]]}, {"k": "line", "lo": 1, "hi": 3, "step": 0.14285714285714285, "lab": [1.1428571428571428, 1.5714285714285714, 3], "fmt": "f7", "jumps": [[1.1428571428571428, 1.5714285714285714, "3/7"], [1.5714285714285714, 2.0, "3/7"], [2.0, 2.4285714285714284, "3/7"]], "pts": [[2, "?"], [2.4285714285714284, "?"]]}, {"k": "line", "lo": 1, "hi": 3, "step": 0.14285714285714285, "lab": [1.1428571428571428, 1.5714285714285714, 2, 2.4285714285714284, 3], "fmt": "f7", "jumps": [[1.1428571428571428, 1.5714285714285714, "3/7"], [1.5714285714285714, 2.0, "3/7"], [2.0, 2.4285714285714284, "3/7"]]}]
+ },
+ "ido-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "Start at 0. Count 1 fifth for each jump to the arrow.",
+   "So 1/5, 2/5, 3/5. The arrow points to 3/5."
+  ],
+  "why": "5 equal intervals make 1 whole. Each jump is 1 fifth.",
+  "say": [
+   "5 equal parts: fifths.",
+   "I count the jumps from 0.",
+   "I touch each mark."
+  ],
+  "answer": "The arrow points to 3/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the numbers in the boxes, counting on in fourths.",
+  "steps": [
+   "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
+   "4 fourths make 1 whole. Past 1, write the 1, then the fourths.",
+   "Start at 1. Count on 1 fourth for each jump. Say each number.",
+   "So 1 1/4, 1 2/4, 1 3/4, then 2. The boxes are 1 1/4, 1 2/4 and 1 3/4."
+  ],
+  "why": "After 1 we have 1 whole and some fourths. We keep the 1.",
+  "say": [
+   "After 1, keep the 1.",
+   "Count on 1 fourth each jump.",
+   "Then the next whole is 2."
+  ],
+  "answer": "The boxes are 1 1/4, 1 2/4 and 1 3/4."
+ },
+ "ido-2": {
+  "goal": "We find: the next 2 numbers, counting on in 2/6.",
+  "steps": [
+   "Draw a number line from 0 in sixths. Mark the numbers you know.",
+   "Each jump is 2/6. 6 sixths make 1 whole.",
+   "The last number is 1 2/6. Jump 2/6, two times.",
+   "Past a whole, write the whole number, then the sixths.",
+   "So 1 4/6, then 1 6/6 = 2. The next 2 numbers are 1 4/6 and 2."
+  ],
+  "why": "6 sixths make 1 whole. 1 and 6 sixths is 2.",
+  "say": [
+   "Each jump is 2 sixths.",
+   "6 sixths make 1.",
+   "Jump two times."
+  ],
+  "answer": "The next 2 numbers are 1 4/6 and 2.",
+  "keep": [0, 1, 1, {"k": "line", "lo": 0, "hi": 2, "step": 0.16666667, "lab": [0.0, 0.33333333, 0.66666667, 1.0, 1.33333333], "fmt": "f6", "ask": [1.66666667, 2.0], "pts": [[1.0, "6/6 = 1", "b"]], "shade": [[0.0, 1.0, "o"], [1.0, 2.0, "g"]]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.16666667, "lab": [0.0, 0.33333333, 0.66666667, 1.0, 1.33333333, 1.66666667, 2.0], "fmt": "f6", "jumps": [[0.33333333, 0.66666667, "+2/6"], [0.66666667, 1.0, "+2/6"], [1.0, 1.33333333, "+2/6"], [1.33333333, 1.66666667, "+2/6"], [1.66666667, 2.0, "+2/6"]], "ring": [1.66666667, 2.0]}]
+ },
+ "pre-0": {
+  "goal": "We find: the next number: 1 fifth, 2 fifths, .",
+  "steps": [
+   "Each jump is 1 fifth.",
+   "Start at 2 fifths. Count on 1 more fifth.",
+   "So the next number is 3 fifths (3/5)."
+  ],
+  "why": "Each jump adds 1 fifth.",
+  "say": [
+   "Each jump is 1 fifth.",
+   "1 fifth, 2 fifths.",
+   "Then 1 more fifth."
+  ],
+  "answer": "The next number is 3 fifths (3/5).",
+  "keep": [0, 0, {"k": "line", "lo": 0, "hi": 1, "step": 0.2, "lab": [0.0, 0.2, 0.4, 0.6, 1.0], "fmt": "f5", "jumps": [[0.2, 0.4, "+1/5"], [0.4, 0.6, "+1/5"]], "ring": [0.6]}]
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers in the boxes, counting on in thirds.",
+  "steps": [
+   "0 to 1 has 3 equal intervals. Each interval is 1 third.",
+   "3 thirds make 1 whole. Past 1, write the 1, then the thirds.",
+   "Start at 1. Count on 1 third for each jump. Say each number.",
+   "So 1 1/3, 1 2/3, then 2. The boxes are 1 1/3 and 1 2/3."
+  ],
+  "why": "3 thirds make 1 whole. After 1 we keep the 1 and count thirds again.",
+  "say": [
+   "After 1, keep the 1.",
+   "Count on 1 third each jump.",
+   "Then the next whole is 2."
+  ],
+  "answer": "The boxes are 1 1/3 and 1 2/3."
+ },
+ "wedo-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "The arrow is after 1. Keep the 1.",
+   "Start at 1. Count 1 fifth for each jump to the arrow.",
+   "So 1 1/5, 1 2/5, 1 3/5. The arrow points to 1 3/5."
+  ],
+  "why": "The arrow is past 1. The number is 1 whole and some fifths.",
+  "say": [
+   "5 jumps make 1: fifths.",
+   "The arrow is past 1.",
+   "I start at 1."
+  ],
+  "answer": "The arrow points to 1 3/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the next 2 numbers, counting back in fourths.",
+  "steps": [
+   "Draw a number line up to 2 in fourths. Mark the numbers you know.",
+   "Each jump back is 1/4. 4 fourths make 1 whole.",
+   "The last number is 1 2/4. Count back 1 fourth, two times.",
+   "So 1 1/4, then 1. The next 2 numbers are 1 1/4 and 1."
+  ],
+  "why": "Counting back takes away 1 fourth each time. The fraction part gets smaller.",
+  "say": [
+   "Back means smaller.",
+   "Count back 1 fourth.",
+   "Say each number."
+  ],
+  "answer": "The next 2 numbers are 1 1/4 and 1.",
+  "keep": [0, 1, 1, {"k": "line", "lo": 1, "hi": 2, "step": 0.25, "lab": [1.0, 1.25, 1.5, 1.75, 2.0], "fmt": "f4", "jumps": [[2.0, 1.75, "−1/4"], [1.75, 1.5, "−1/4"], [1.5, 1.25, "−1/4"], [1.25, 1.0, "−1/4"]], "ring": [1.0, 1.25]}]
+ },
+ "youdo-0": {
+  "goal": "We find: the numbers in the boxes, counting on in fifths.",
+  "steps": [
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "5 fifths make 1 whole. Past 1, write the 1, then the fifths.",
+   "Start at 1. Count on 1 fifth for each jump. Say each number.",
+   "So 1 1/5, 1 2/5, 1 3/5, 1 4/5, then 2. The boxes are 1 1/5, 1 2/5, 1 3/5 and 1 4/5."
+  ],
+  "why": "5 fifths make 1 whole. After 1 we keep the 1 and count fifths again.",
+  "say": [
+   "After 1, keep the 1.",
+   "Count on 1 fifth each jump.",
+   "Then the next whole is 2."
+  ],
+  "answer": "The boxes are 1 1/5, 1 2/5, 1 3/5 and 1 4/5."
+ },
+ "youdo-1": {
+  "goal": "We find: the next 2 numbers, counting on in tenths.",
+  "steps": [
+   "Draw a number line from 0 to 2 in tenths. Mark the numbers you know.",
+   "Each jump is 1/10. 10 tenths make 1 whole.",
+   "Count on 1 tenth for each jump. Past 1, write the 1, then the tenths.",
+   "So 9/10, 10/10 = 1, then 1 1/10, 1 2/10. The next 2 numbers are 1 1/10 and 1 2/10."
+  ],
+  "why": "10 tenths make 1 whole. After 1 we keep the 1 and count tenths again.",
+  "say": [
+   "After 9 tenths comes 1.",
+   "Keep the 1.",
+   "Count on 1 tenth each jump."
+  ],
+  "answer": "The next 2 numbers are 1 1/10 and 1 2/10.",
+  "keep": [0, [{"k": "open", "stops": ["8/10", "9/10", "1", "?", "?"], "jumps": [[0, 1], [1, 2], [2, 3], [3, 4]]}, {"k": "eq", "rows": ["10/10 = 1"]}], 1, {"k": "open", "stops": ["8/10", "9/10", "1", "1 1/10", "1 2/10"], "jumps": [[0, 1], [1, 2], [2, 3], [3, 4]]}],
+  "seePics": [-1, {"k": "open", "stops": ["8/10", "9/10", "1", "?", "?"], "jumps": [[0, 1], [1, 2], [2, 3], [3, 4]]}, -1, -1]
+ },
+ "youdo-2": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "0 to 1 has 6 equal intervals. Each interval is 1 sixth.",
+   "The arrow is after 1. Keep the 1.",
+   "Start at 1. Count 1 sixth for each jump to the arrow.",
+   "So 1 1/6, 1 2/6, 1 3/6, 1 4/6, 1 5/6. The arrow points to 1 5/6."
+  ],
+  "why": "The arrow is past 1. The number is 1 whole and some sixths.",
+  "say": [
+   "6 jumps make 1: sixths.",
+   "The arrow is past 1.",
+   "I start at 1."
+  ],
+  "answer": "The arrow points to 1 5/6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers, counting on in fifths.",
+  "steps": [
+   "Draw a number line from 1 to 3 in fifths. Mark the numbers you know.",
+   "Each jump is 1/5. 5 fifths make 1 whole.",
+   "Start at 1 3/5. Count on 1 fifth for each jump. Say each number.",
+   "Past a whole, write the whole number, then the fifths.",
+   "So 1 4/5, then 1 5/5 = 2, then 2 1/5. The missing numbers are 1 4/5 and 2 1/5."
+  ],
+  "why": "5 fifths make 1 whole. 1 and 5 fifths is 2.",
+  "say": [
+   "Count on 1 fifth each jump.",
+   "5 fifths make 1 whole.",
+   "Write the whole, then the fifths."
+  ],
+  "answer": "The missing numbers are 1 4/5 and 2 1/5.",
+  "keep": [0, 1, 1, {"k": "line", "lo": 1, "hi": 3, "step": 0.2, "lab": [1.0, 1.4, 1.6, 2.0, 2.4, 3.0], "fmt": "f5", "ask": [1.8, 2.2], "pts": [[2.0, "1 5/5 = 2", "b"]], "shade": [[1.0, 2.0, "o"], [2.0, 3.0, "g"]]}, {"k": "line", "lo": 1, "hi": 3, "step": 0.2, "lab": [1.0, 1.4, 1.6, 1.8, 2.0, 2.2, 2.4, 3.0], "fmt": "f5", "jumps": [[1.4, 1.6], [1.6, 1.8], [1.8, 2.0], [2.0, 2.2], [2.2, 2.4]], "ring": [1.8, 2.2]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the next 2 numbers, counting back in eighths.",
+  "steps": [
+   "Draw a number line from 1 to 3 in eighths. Mark the numbers you know.",
+   "Each jump back is 1/8. 8 eighths make 1 whole.",
+   "Start at 2 1/8. Back 1/8 is 2. 2 is the same as 1 8/8.",
+   "Count back 1 eighth, two more times.",
+   "So 1 7/8, then 1 6/8. The next 2 numbers are 1 7/8 and 1 6/8."
+  ],
+  "why": "2 is the same as 1 and 8 eighths. 1 eighth back from 2 is 1 and 7 eighths.",
+  "say": [
+   "Back 1 eighth each jump.",
+   "2 is 1 and 8 eighths.",
+   "Say each number."
+  ],
+  "answer": "The next 2 numbers are 1 7/8 and 1 6/8.",
+  "keep": [0, 1, [{"k": "open", "stops": ["?", "?", "2", "2 1/8"], "jumps": [[3, 2]]}, {"k": "eq", "rows": ["2 = 1 8/8"]}], {"k": "open", "stops": ["?", "?", "2", "2 1/8"], "jumps": [[1, 0], [2, 1], [3, 2]]}, {"k": "open", "stops": ["1 6/8", "1 7/8", "2", "2 1/8"], "jumps": [[1, 0], [2, 1], [3, 2]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: the size of each jump and the next 2 numbers.",
+  "steps": [
+   "Draw a number line from 1 to 3 in eighths. Mark the numbers you know.",
+   "Find the jump: how many eighths from 1 2/8 to 1 4/8?",
+   "Make the same jump each time. 8 eighths make 1 whole.",
+   "Past a whole, write the whole number, then the eighths.",
+   "So each jump is 2/8. After 1 6/8 comes 1 8/8 = 2, then 2 2/8. The next 2 numbers are 2 and 2 2/8."
+  ],
+  "why": "8 eighths make 1 whole. 1 and 8 eighths is 2.",
+  "say": [
+   "Find the jump first.",
+   "Make the same jump each time.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "Each jump is 2/8. The next 2 numbers are 2 and 2 2/8.",
+  "keep": [0, {"k": "line", "lo": 1, "hi": 3, "step": 0.125, "lab": [1.0, 1.25, 1.5, 1.75, 3.0], "fmt": "f8", "ask": [2.0, 2.25], "jumps": [[1.25, 1.5, "?"]]}, 1, {"k": "line", "lo": 1, "hi": 3, "step": 0.125, "lab": [1.0, 1.25, 1.5, 1.75, 3.0], "fmt": "f8", "ask": [2.0, 2.25], "pts": [[2.0, "1 8/8 = 2", "b"]], "shade": [[1.0, 2.0, "o"], [2.0, 3.0, "g"]]}, {"k": "line", "lo": 1, "hi": 3, "step": 0.125, "lab": [1.0, 1.25, 1.5, 1.75, 2.0, 2.25, 3.0], "fmt": "f8", "jumps": [[1.25, 1.5, "+2/8"], [1.5, 1.75, "+2/8"], [1.75, 2.0, "+2/8"], [2.0, 2.25, "+2/8"]], "ring": [2.0, 2.25]}]
+ },
+ "youdo-7": {
+  "goal": "We find: the missing numbers, counting back in 2/5 from 2.",
+  "steps": [
+   "Draw a number line up to 2 in fifths. Mark the numbers you know.",
+   "Each jump back is 2/5. 5 fifths make 1 whole.",
+   "Count back 2/5 for each jump: 2, then 1 3/5, then 1 1/5.",
+   "1 1/5 is the same as 6 fifths. Keep counting back 2 fifths.",
+   "So 6 fifths take away 2 fifths is 4 fifths. Then 2/5, then 0. The missing numbers are 4/5, 2/5 and 0."
+  ],
+  "why": "1 and 1 fifth is 6 fifths. 2 fifths back is 4 fifths.",
+  "say": [
+   "1 and 1 fifth is 6 fifths.",
+   "Each jump back is 2 fifths.",
+   "Say each number."
+  ],
+  "answer": "The missing numbers are 4/5, 2/5 and 0.",
+  "keep": [0, 1, {"k": "line", "lo": 0, "hi": 2, "step": 0.2, "lab": [1.2, 1.6, 2.0], "fmt": "f5", "ask": [0.0, 0.4, 0.8], "jumps": [[2.0, 1.6, "−2/5"], [1.6, 1.2, "−2/5"]]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.2, "lab": [1.2, 1.6, 2.0], "fmt": "f5", "ask": [0.0, 0.4, 0.8], "jumps": [[2.0, 1.6, "−2/5"], [1.6, 1.2, "−2/5"], [1.2, 0.8, "−2/5"], [0.8, 0.4, "−2/5"], [0.4, 0.0, "−2/5"]], "pts": [[1.2, "1 1/5 = 6/5", "b"]]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.2, "lab": [0.0, 0.4, 0.8, 1.2, 1.6, 2.0], "fmt": "f5", "jumps": [[2.0, 1.6, "−2/5"], [1.6, 1.2, "−2/5"], [1.2, 0.8, "−2/5"], [0.8, 0.4, "−2/5"], [0.4, 0.0, "−2/5"]], "ring": [0.0, 0.4, 0.8]}]
+ },
+ "pre-1": {
+  "goal": "We find: the whole number for 4 fourths.",
+  "steps": [
+   "The whole has 4 equal parts.",
+   "We have all 4 parts.",
+   "So the whole bar is full. 4 fourths = 1."
+  ],
+  "why": "When we have all the equal parts, we have 1 whole.",
+  "say": [
+   "4 equal parts.",
+   "We have all 4 parts.",
+   "4 fourths is 1 whole."
+  ],
+  "answer": "4 fourths = 1.",
+  "pic": {
+   "fp": "1rhwtt4",
+   "see": [
+    ["Look at 4/4. The bottom 4 means 4 equal parts. The top 4 means we have 4 parts.", {"k": "own"}],
+    ["Draw a bar with 4 equal parts. Color 3 fourths. 1 part is still empty.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"n": [4, 1, "1/4", "o"], "shade": 3}]}]],
+    ["So color the last fourth. How many whole bars are full? Write the number.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"n": [4, 1, "1/4", "o"], "shade": 4, "top": "?"}]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"n": [4, 1, "1/4", "o"], "shade": 4, "top": "?"}]}],
+    [{"k": "own", "marks": [["t", 146, 56, "1", "b", 44]], "h": 150}, {"k": "bar", "rows": [{"n": [4, 1, "1/4", "o"], "shade": 4, "top": "4 fourths = 1"}]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Maha's count in sixths right?",
+  "steps": [
+   "1 4/6 and 1 sixth more is 1 5/6. This is right.",
+   "1 5/6 and 1 sixth more is 1 6/6.",
+   "6 sixths make 1 whole.",
+   "So 1 6/6 = 2. Maha missed 2. Circle No."
+  ],
+  "why": "When the parts fill a whole, say the next whole number.",
+  "say": [
+   "1 and 5 sixths, add 1 sixth.",
+   "6 sixths make 1 whole.",
+   "The next number is 2."
+  ],
+  "answer": "No. Maha missed 2.",
+  "pic": {
+   "fp": "c85dk8",
+   "make": [
+    ["Make Maha's first number, 1 4/6, with strips of sixths.", {"k": "frac", "items": [[10, 6, "1 4/6"]]}],
+    ["Add 1 sixth. How many now?", {"k": "frac", "items": [[11, 6, "?"]]}],
+    ["Now you have 1 5/6. This is Maha's second number.", {"k": "frac", "items": [[11, 6, "1 5/6"]]}],
+    ["Add 1 more sixth. Look at the strips. Is this Maha's next number, 2 1/6?", {"k": "frac", "items": [[12, 6, "?"]]}]
+   ],
+   "see": [
+    ["Read Maha's 3 numbers. Maha counts on in sixths.", {"k": "own"}],
+    ["Find 1 4/6 on the line. Jump 1 sixth to get to 1 5/6.", [{"k": "own", "marks": [["ring", 3, 2, 204, 88]], "crop": [-4, -4, 324, 102], "h": 120}, {"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.6666666666666665, 1.8333333333333333, "1/6"]]}]],
+    ["Now go to 2 1/6. How many jumps of 1 sixth do you need?", [{"k": "own", "marks": [["ring", 109, 2, 206, 88]], "crop": [-4, -4, 324, 102], "h": 120}, {"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.8333333333333333, 2.0, "1/6"], [2.0, 2.1666666666666665, "1/6"]]}]],
+    ["So did Maha make 1 jump each time? Circle Yes or No. Write the missed number.", [{"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.6666666666666665, 1.8333333333333333, "1/6"], [1.8333333333333333, 2.0, "1/6"], [2.0, 2.1666666666666665, "1/6"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 3, 2, 204, 88]], "crop": [-4, -4, 324, 102], "h": 120}, {"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.6666666666666665, 1.8333333333333333, "1/6"]]}],
+    [{"k": "own", "marks": [["ring", 109, 2, 206, 88]], "crop": [-4, -4, 324, 102], "h": 120}, {"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.8333333333333333, 2.0, "1/6"]]}],
+    [{"k": "own", "marks": [["ring", 109, 2, 206, 88]], "crop": [-4, -4, 324, 102], "h": 120}, {"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.8333333333333333, 2.0, "1/6"], [2.0, 2.1666666666666665, "1/6"]]}],
+    [{"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2, 2.1666666666666665], "jumps": [[1.6666666666666665, 1.8333333333333333, "1/6"], [1.8333333333333333, 2.0, "1/6"], [2.0, 2.1666666666666665, "1/6"]], "ring": [2]}, {"k": "cards", "items": ["Yes", "No"]}, {"k": "gk", "p": [["eq", "Maha missed {b:2}", 28]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the number that comes after 1 when we count in fourths.",
+  "steps": [
+   "Jaber adds 1 fourth each time.",
+   "1/4 is less than 1. It comes before 1.",
+   "2 is 4 fourths more than 1. That is too far.",
+   "So add 1 fourth to 1. The next number is 1 1/4."
+  ],
+  "why": "After 1, keep the 1 whole and add 1 fourth.",
+  "say": [
+   "2 fourths, 3 fourths, 1.",
+   "Keep the 1 whole.",
+   "Next is 1 and 1 fourth."
+  ],
+  "answer": "1 1/4 comes after 1.",
+  "pic": {
+   "fp": "roo3qj",
+   "make": [
+    ["Put out 2 fourths, then 3 fourths. Look at the strip.", {"k": "frac", "items": [[2, 4, "2/4"], [3, 4, "3/4"]]}],
+    ["Add 1 more fourth. The strip is full. This is 1.", {"k": "frac", "items": [[4, 4, "1"]]}],
+    ["Take 1 more fourth. Keep the full strip and put the new part under it. Say the number.", {"k": "frac", "items": [[4, 4, "1", "o"], [1, 4, "1/4 more", "g"]]}]
+   ],
+   "see": [
+    ["Look at Jaber's numbers: 2/4, 3/4, 1. We need the next one.", {"k": "own", "marks": [["ring", 296, -4, 106, 100]], "crop": [-4, -8, 412, 110]}],
+    ["Find 2/4, 3/4 and 1 on the line. Each jump is 1 fourth more.", [{"k": "own", "h": 100}, {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 0.5, 0.75, 1, 2], "jumps": [[0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"]], "fmt": "f4"}]],
+    ["Jump 1 fourth more from 1. Do you land before 1 or after 1?", [{"k": "own", "h": 100}, {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 0.5, 0.75, 1, 2], "jumps": [[0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"], [1.0, 1.25, "1/4"]], "ask": [1.25], "fmt": "f4"}]],
+    ["So find the number for this place. Circle it.", [{"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 0.5, 0.75, 1, 2], "jumps": [[0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"], [1.0, 1.25, "1/4"]], "ask": [1.25], "fmt": "f4"}, {"k": "cards", "items": ["1/4", "1 1/4", "2"]}]]
+   ]
+  },
+  "fill": ["1 1/4"]
+ }
+}

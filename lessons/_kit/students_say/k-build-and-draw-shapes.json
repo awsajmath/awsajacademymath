@@ -18,11 +18,11 @@
   "88e011546b": "Each stick / is 1 *side*. | I see [3] sticks.",
   "30c083a810": "A triangle / has *3* sides. | 2 sides are there. / I draw [1] more side.",
   "3f232dbced": "The sticks / are the *sides*. | 3 sticks / make a [triangle].",
-  "b18ce56f4a": "A rectangle / has *4* sides. | My rectangle / has [4] sides.",
-  "f3ceb7b5b5": "A *pentagon* / has 5 sides. | I used [5] sticks.",
-  "b75d48f890": "A triangle has / 3 *sides*, 3 corners. | My triangle has / [3] sides.",
+  "b18ce56f4a": "A rectangle / has [4] sides. | My rectangle / has [4] sides.",
+  "f3ceb7b5b5": "A *pentagon* / has [5] sides. | I used [5] sticks.",
+  "b75d48f890": "A triangle has / [3] *sides*, [3] corners. | My triangle has / [3] sides.",
   "1e6dc1ee52": "Each stick / is 1 *side*. | [4] sticks / make a [square].",
-  "6924d993e1": "A square / has *4* sides. | It is [false]. / A square needs / [4] sticks.",
+  "a0edb66799": "A square / has [4] sides. | It is [false]. / A square needs / [4] sticks.",
   "ae22020562": "4 sides, / not all the *same*. | For example, / a [rectangle] / has 4 sides.",
   "593335b06f": "A rectangle has / 2 *long* sides / and 2 short. | My rectangle has / [4] sides."
  }

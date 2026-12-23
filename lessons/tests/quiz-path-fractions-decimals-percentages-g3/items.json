@@ -33,125 +33,33 @@
      "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g3/w01-key.html",
      "pages": 2,
-     "minutes": 10,
-     "merged_weeks": [
-      2
-     ],
+     "minutes": 9,
+     "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g3-understand-the-whole",
-       "id": "G3_Understand_the_whole",
-       "title": "Understand the whole"
+       "slug": "g2-understand-the-denominators-of-unit-fractions",
+       "id": "G2_Understand_the_denominators_of_unit_fractions",
+       "title": "Understand the denominators of unit fractions"
       },
       {
-       "slug": "g3-understand-improper-fractions",
-       "id": "G3_Understand_improper_fractions",
-       "title": "Understand improper fractions"
+       "slug": "g2-compare-and-order-unit-fractions",
+       "id": "G2_Compare_and_order_unit_fractions",
+       "title": "Compare and order unit fractions"
       },
       {
-       "slug": "g3-equivalent-fractions-on-a-number-line",
-       "id": "G3_Equivalent_fractions_on_a_number_line",
-       "title": "Equivalent fractions on a number line"
-      },
-      {
-       "slug": "g3-equivalent-fraction-families",
-       "id": "G3_Equivalent_fraction_families",
-       "title": "Equivalent fraction families"
+       "slug": "g3-understand-the-numerators-of-non-unit-fractions",
+       "id": "G3_Understand_the_numerators_of_non_unit_fractions",
+       "title": "Understand the numerators of non-unit fractions"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 14,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01",
-        "rule": "count",
-        "msg": "7 questions (pathway: 6)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 7",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 7",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       }
-      ],
+      "warn": 0,
+      "findings": [],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -162,22 +70,22 @@
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "How many equal parts make 1 whole? Write each part.",
-       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
+       "prompt": "Write the denominator.",
+       "form_prompt": "Write the denominator. denominator: ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "4",
        "accept": [
-        "6 equal"
+        "4"
        ],
-       "paper_answer": "6 equal parts",
-       "answer_full": "6 equal parts. Each part is 1/6.",
+       "paper_answer": "Denominator 4",
+       "answer_full": "Denominator 4",
        "points": 1,
-       "help": "How many equal parts make 1 whole? Write each part. How many parts?",
-       "read_aloud": "How many equal parts make 1 whole? Write each part. How many parts?",
+       "help": "Write the denominator.",
+       "read_aloud": "Write the denominator.",
        "model_boxes": false,
-       "answer_line": "___ parts",
+       "answer_line": "denominator: ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -186,17 +94,19 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G3_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g3-understand-the-whole/",
-        "slug": "g3-understand-the-whole",
+        "id": "G2_Understand_the_denominators_of_unit_fractions",
+        "title": "Understand the denominators of unit fractions",
+        "url": "/lessons/g2-understand-the-denominators-of-unit-fractions/",
+        "slug": "g2-understand-the-denominators-of-unit-fractions",
         "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "BAR"
+        "problem": "You Do 2",
+        "helper": "BIG"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "4"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -210,22 +120,22 @@
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Write the denominator.",
+       "form_prompt": "Write the denominator. denominator: ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1",
-       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
+       "paper_answer": "Denominator 3",
+       "answer_full": "Denominator 3",
        "points": 1,
-       "help": "Shade more parts to make 1 whole. What number is missing in 5/8 plus box / equals 1?",
-       "read_aloud": "Shade more parts to make 1 whole. What number is missing in 5/8 plus box / equals 1?",
+       "help": "Write the denominator.",
+       "read_aloud": "Write the denominator.",
        "model_boxes": false,
-       "answer_line": "5/8 + ___ / = 1",
+       "answer_line": "denominator: ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -234,17 +144,19 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G3_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g3-understand-the-whole/",
-        "slug": "g3-understand-the-whole",
+        "id": "G2_Understand_the_denominators_of_unit_fractions",
+        "title": "Understand the denominators of unit fractions",
+        "url": "/lessons/g2-understand-the-denominators-of-unit-fractions/",
+        "slug": "g2-understand-the-denominators-of-unit-fractions",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "BAR"
+        "problem": "You Do 2",
+        "helper": "BIG"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -257,16 +169,814 @@
        "review_of": null,
        "ccss": [
         "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "1/8 < 1/3",
+       "answer_full": "1/8 < 1/3",
+       "points": 1,
+       "help": "Use the bars. Write < or >.",
+       "read_aloud": "Use the bars. Write < or >.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Compare_and_order_unit_fractions",
+        "title": "Compare and order unit fractions",
+        "url": "/lessons/g2-compare-and-order-unit-fractions/",
+        "slug": "g2-compare-and-order-unit-fractions",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "9": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "prompt": "Circle the greater fraction.",
+       "form_prompt": "Circle the greater fraction.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "1/4",
+        "1/3"
+       ],
+       "answer": "1/3",
+       "accept": [
+        "1/3"
+       ],
+       "paper_answer": "1/3",
+       "answer_full": "1/3",
+       "points": 1,
+       "help": "Circle the greater fraction. Is it 1/42 or 1/41?",
+       "read_aloud": "Circle the greater fraction. Is it 1/42 or 1/41?",
+       "model_boxes": false,
+       "answer_line": "1/4 1/3",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Compare_and_order_unit_fractions",
+        "title": "Compare and order unit fractions",
+        "url": "/lessons/g2-compare-and-order-unit-fractions/",
+        "slug": "g2-compare-and-order-unit-fractions",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "11": "41",
+        "12": "42"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. (a) ___ out of (b) ___ equal parts are shaded. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 6",
+       "accept": [
+        "4; 6",
+        "4, 6"
+       ],
+       "paper_answer": "4 out of 6",
+       "answer_full": "4 out of 6",
+       "points": 1,
+       "help": "Complete the sentence.",
+       "read_aloud": "Complete the sentence.",
+       "model_boxes": false,
+       "answer_line": "___ out of ___ equal parts are shaded.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Understand_the_numerators_of_non_unit_fractions",
+        "title": "Understand the numerators of non-unit fractions",
+        "url": "/lessons/g3-understand-the-numerators-of-non-unit-fractions/",
+        "slug": "g3-understand-the-numerators-of-non-unit-fractions",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "BAR"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "4",
+        "8": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "Write the fraction that is shaded.",
+       "form_prompt": "Write the fraction that is shaded.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "4/7",
+       "accept": [
+        "4/7"
+       ],
+       "paper_answer": "4/7",
+       "answer_full": "4/7",
+       "points": 1,
+       "help": "Write the fraction that is shaded.",
+       "read_aloud": "Write the fraction that is shaded.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G3_Understand_the_numerators_of_non_unit_fractions",
+        "title": "Understand the numerators of non-unit fractions",
+        "url": "/lessons/g3-understand-the-numerators-of-non-unit-fractions/",
+        "slug": "g3-understand-the-numerators-of-non-unit-fractions",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "PIE"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "4",
+        "5": "7"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Fractions pathway · review day",
+     "paper": "quiz-path-fractions-decimals-percentages-g3/w02.pdf",
+     "key": "quiz-path-fractions-decimals-percentages-g3/w02-key.pdf",
+     "html": "quiz-path-fractions-decimals-percentages-g3/w02.html",
+     "key_html": "quiz-path-fractions-decimals-percentages-g3/w02-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-understand-the-whole",
+       "id": "G3_Understand_the_whole",
+       "title": "Understand the whole"
+      },
+      {
+       "slug": "g3-compare-and-order-non-unit-fractions",
+       "id": "G3_Compare_and_order_non_unit_fractions",
+       "title": "Compare and order non-unit fractions"
+      },
+      {
+       "slug": "g3-fractions-on-a-number-line",
+       "id": "G3_Fractions_on_a_number_line",
+       "title": "Fractions on a number line"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 9,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W02 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "How many equal parts make 1 whole? Write each part.",
+       "form_prompt": "How many equal parts make 1 whole? Write each part as a fraction. (a) ___ parts. Each part is (b) ___. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 1/6",
+       "accept": [
+        "6; 1/6",
+        "6, 1/6"
+       ],
+       "paper_answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "points": 1,
+       "help": "How many equal parts make 1 whole? Write each part. How many parts?",
+       "read_aloud": "How many equal parts make 1 whole? Write each part. How many parts?",
+       "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "slug": "g3-understand-the-whole",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "What fraction of the bar is shaded?",
+       "form_prompt": "What fraction of the bar is shaded? ___ /",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/8",
+       "accept": [
+        "5/8",
+        "5 / 8"
+       ],
+       "paper_answer": "5/8",
+       "answer_full": "5/8",
+       "points": 1,
+       "help": "What fraction of the bar is shaded? What number is missing in 5/8 plus box / equals 1?",
+       "read_aloud": "What fraction of the bar is shaded? What number is missing in 5/8 plus box / equals 1?",
+       "model_boxes": false,
+       "answer_line": "___ /",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "slug": "g3-understand-the-whole",
+        "week": "Week 2",
+        "problem": "You Do 4",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/9; 2/9; 4/9; 7/9",
+       "accept": [
+        "1/9; 2/9; 4/9; 7/9",
+        "1/9, 2/9, 4/9, 7/9"
+       ],
+       "paper_answer": "1/9, 2/9, 4/9, 7/9",
+       "answer_full": "1/9, 2/9, 4/9, 7/9",
+       "points": 1,
+       "help": "Order from smallest to greatest.",
+       "read_aloud": "Order from smallest to greatest.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Compare_and_order_non_unit_fractions",
+        "title": "Compare and order non-unit fractions",
+        "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
+        "slug": "g3-compare-and-order-non-unit-fractions",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": "ordr"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "prompt": "Which is greater, 4/5 or 4/7? Circle it. Explain why.",
+       "form_prompt": "Which is greater, 4/5 or 4/7? Choose one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "4/7",
+        "4/5"
+       ],
+       "answer": "4/5",
+       "accept": [
+        "4/5"
+       ],
+       "paper_answer": "4/5. Fifths are bigger parts than sevenths.",
+       "answer_full": "4/5. Fifths are bigger parts than sevenths.",
+       "points": 1,
+       "help": "Which is greater, 4/5 or 4/7? Circle it. Explain why. Is it 4/7 or 4/5?",
+       "read_aloud": "Which is greater, 4/5 or 4/7? Circle it. Explain why. Is it 4/7 or 4/5?",
+       "model_boxes": false,
+       "answer_line": "4/7 4/5 because",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Compare_and_order_non_unit_fractions",
+        "title": "Compare and order non-unit fractions",
+        "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
+        "slug": "g3-compare-and-order-non-unit-fractions",
+        "week": "Week 2",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "prompt": "How many marks do you draw between 0 and 1?",
+       "form_prompt": "How many marks do you draw between 0 and 1? 8 equal intervals: (a) ___ marks 10 equal intervals: (b) ___ marks Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 9",
+       "accept": [
+        "7; 9",
+        "7, 9"
+       ],
+       "paper_answer": "7 marks and 9 marks",
+       "answer_full": "7 marks and 9 marks",
+       "points": 1,
+       "help": "How many marks do you draw between 0 and 1?",
+       "read_aloud": "How many marks do you draw between 0 and 1?",
+       "model_boxes": false,
+       "answer_line": "8 equal intervals: ___ marks 10 equal intervals: ___ marks",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "slug": "g3-fractions-on-a-number-line",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "prompt": "Write the fraction at the arrow.",
+       "form_prompt": "Write the fraction at the arrow.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3/5",
+       "accept": [
+        "3/5"
+       ],
+       "paper_answer": "3/5",
+       "answer_full": "3/5",
+       "points": 1,
+       "help": "Write the fraction at the arrow.",
+       "read_aloud": "Write the fraction at the arrow.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "slug": "g3-fractions-on-a-number-line",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "NL"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Fractions pathway · review day",
+     "paper": "quiz-path-fractions-decimals-percentages-g3/w03.pdf",
+     "key": "quiz-path-fractions-decimals-percentages-g3/w03-key.pdf",
+     "html": "quiz-path-fractions-decimals-percentages-g3/w03.html",
+     "key_html": "quiz-path-fractions-decimals-percentages-g3/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-count-beyond-1",
+       "id": "G3_Count_beyond_1",
+       "title": "Count beyond 1"
+      },
+      {
+       "slug": "g3-understand-improper-fractions",
+       "id": "G3_Understand_improper_fractions",
+       "title": "Understand improper fractions"
+      },
+      {
+       "slug": "g2-equivalent-fractions-as-bar-models",
+       "id": "G2_Equivalent_fractions_as_bar_models",
+       "title": "Equivalent fractions as bar models"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W03 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W03 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "Count on in fourths. Complete the number line.",
+       "form_prompt": "Count on in fourths: 0, 1/4, 2/4, 3/4, 1, (a) ___ , (b) ___ , (c) ___ , 2. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 1/4; 1 2/4; 1 3/4",
+       "accept": [
+        "1 1/4; 1 2/4; 1 3/4",
+        "1 1/4;1 2/4;1 3/4",
+        "1 1/4, 1 2/4, 1 3/4",
+        "5/4; 6/4; 7/4",
+        "5/4;6/4;7/4",
+        "5/4, 6/4, 7/4",
+        "1 1/4; 1 1/2; 1 3/4",
+        "1 1/4;1 1/2;1 3/4",
+        "1 1/4, 1 1/2, 1 3/4"
+       ],
+       "paper_answer": "1 1/4, 1 2/4, 1 3/4",
+       "answer_full": "1 1/4, 1 2/4, 1 3/4",
+       "points": 1,
+       "help": "Count on in fourths. Complete the number line.",
+       "read_aloud": "Count on in fourths. Complete the number line.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Count_beyond_1",
+        "title": "Count beyond 1",
+        "url": "/lessons/g3-count-beyond-1/",
+        "slug": "g3-count-beyond-1",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "mline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "Count on in eighths. Write the next 2 numbers.",
+       "form_prompt": "Count on in eighths: 6/8, 7/8, 1, (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 1/8; 1 2/8",
+       "accept": [
+        "1 1/8; 1 2/8",
+        "1 1/8;1 2/8",
+        "1 1/8, 1 2/8",
+        "9/8; 10/8",
+        "9/8;10/8",
+        "9/8, 10/8",
+        "1 1/8; 1 1/4",
+        "1 1/8;1 1/4",
+        "1 1/8, 1 1/4"
+       ],
+       "paper_answer": "1 1/8, 1 2/8",
+       "answer_full": "1 1/8, 1 2/8",
+       "points": 1,
+       "help": "Count on in eighths. Write the next 2 numbers.",
+       "read_aloud": "Count on in eighths. Write the next 2 numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Count_beyond_1",
+        "title": "Count beyond 1",
+        "url": "/lessons/g3-count-beyond-1/",
+        "slug": "g3-count-beyond-1",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.1",
         "3.NF.A.3.C"
        ],
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -279,7 +989,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
+        "html": "quiz-path-fractions-decimals-percentages-g3/w03.html",
         "cell": "youdo-2"
        },
        "source_lesson": {
@@ -287,7 +997,7 @@
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
         "slug": "g3-understand-improper-fractions",
-        "week": "Week 1",
+        "week": "Week 3",
         "problem": "Exit ticket 1",
         "helper": "B"
        },
@@ -300,7 +1010,7 @@
        }
       },
       {
-       "id": "quiz-path-fractions-decimals-percentages-g3-w01-4",
+       "id": "quiz-path-fractions-decimals-percentages-g3-w03-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -328,7 +1038,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
+        "html": "quiz-path-fractions-decimals-percentages-g3/w03.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -336,7 +1046,7 @@
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
         "slug": "g3-understand-improper-fractions",
-        "week": "Week 1",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -349,8 +1059,190 @@
        }
       },
       {
-       "id": "quiz-path-fractions-decimals-percentages-g3-w01-5",
+       "id": "quiz-path-fractions-decimals-percentages-g3-w03-5",
        "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2/4",
+       "answer_full": "2/4",
+       "points": 1,
+       "help": "Shade the bottom bar to show the same amount.",
+       "read_aloud": "Shade the bottom bar to show the same amount.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Equivalent_fractions_as_bar_models",
+        "title": "Equivalent fractions as bar models",
+        "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
+        "slug": "g2-equivalent-fractions-as-bar-models",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2/6",
+       "answer_full": "2/6",
+       "points": 1,
+       "help": "Shade the bottom bar to show the same amount.",
+       "read_aloud": "Shade the bottom bar to show the same amount.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Equivalent_fractions_as_bar_models",
+        "title": "Equivalent fractions as bar models",
+        "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
+        "slug": "g2-equivalent-fractions-as-bar-models",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
+     "block": null,
+     "subtitle": "Fractions pathway · review day",
+     "paper": "quiz-path-fractions-decimals-percentages-g3/w04.pdf",
+     "key": "quiz-path-fractions-decimals-percentages-g3/w04-key.pdf",
+     "html": "quiz-path-fractions-decimals-percentages-g3/w04.html",
+     "key_html": "quiz-path-fractions-decimals-percentages-g3/w04-key.html",
+     "pages": 1,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-equivalent-fractions-on-a-number-line",
+       "id": "G3_Equivalent_fractions_on_a_number_line",
+       "title": "Equivalent fractions on a number line"
+      },
+      {
+       "slug": "g3-equivalent-fraction-families",
+       "id": "G3_Equivalent_fraction_families",
+       "title": "Equivalent fraction families"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W04",
+        "rule": "count",
+        "msg": "4 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W04 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W04 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W04 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W04 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W04 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w04-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -377,15 +1269,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-fractions-decimals-percentages-g3/w04.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
         "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
         "slug": "g3-equivalent-fractions-on-a-number-line",
-        "week": "Week 1",
+        "week": "Week 4",
         "problem": "You Do 1",
         "helper": "nc"
        },
@@ -398,21 +1290,24 @@
        }
       },
       {
-       "id": "quiz-path-fractions-decimals-percentages-g3-w01-6",
-       "n": 6,
+       "id": "quiz-path-fractions-decimals-percentages-g3-w04-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
         "3.NF.A.3.B"
        ],
        "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family.",
+       "form_prompt": "Use the fraction wall to complete the family. 1/5 = (a) ___/10 = (b) ___/15 Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 2/10 = 3/15",
+       "answer": "2; 3",
        "accept": [
-        "1/5 = 2/10 = 3/15"
+        "2; 3",
+        "2/10; 3/15",
+        "2, 3",
+        "2/10, 3/15"
        ],
        "paper_answer": "1/5 = 2/10 = 3/15",
        "answer_full": "1/5 = 2/10 = 3/15",
@@ -425,15 +1320,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-fractions-decimals-percentages-g3/w04.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
         "slug": "g3-equivalent-fraction-families",
-        "week": "Week 1",
+        "week": "Week 4",
         "problem": "You Do 5",
         "helper": "pic"
        },
@@ -446,21 +1341,22 @@
        }
       },
       {
-       "id": "quiz-path-fractions-decimals-percentages-g3-w01-7",
-       "n": 7,
+       "id": "quiz-path-fractions-decimals-percentages-g3-w04-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
         "3.NF.A.3.B"
        ],
        "prompt": "Split each third into 3 equal parts. Complete.",
-       "form_prompt": "Split each third into 3 equal parts. Complete.",
+       "form_prompt": "Split each third into 3 equal parts. Complete. 2/3 = ___/9",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6",
        "accept": [
-        "2/3 = 6/9"
+        "6",
+        "6/9"
        ],
        "paper_answer": "2/3 = 6/9",
        "answer_full": "2/3 = 6/9",
@@ -473,17 +1369,97 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
-        "cell": "youdo-6"
+        "html": "quiz-path-fractions-decimals-percentages-g3/w04.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
         "slug": "g3-equivalent-fraction-families",
-        "week": "Week 1",
+        "week": "Week 4",
         "problem": "Exit ticket 1",
         "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g3-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "prompt": "Write one fraction equal to 4/6.",
+       "form_prompt": "Write one fraction equal to 4/6. Type one fraction with a /.",
+       "form": "rephrased",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2/3",
+       "accept": [
+        "2/3",
+        "6/9",
+        "8/12",
+        "10/15",
+        "12/18",
+        "14/21",
+        "16/24",
+        "18/27",
+        "20/30",
+        "22/33",
+        "24/36",
+        "26/39",
+        "28/42",
+        "30/45",
+        "32/48",
+        "34/51",
+        "36/54",
+        "38/57",
+        "40/60",
+        "42/63",
+        "44/66",
+        "46/69",
+        "48/72",
+        "50/75",
+        "52/78",
+        "54/81",
+        "56/84",
+        "58/87",
+        "60/90",
+        "80/120",
+        "100/150",
+        "200/300",
+        "400/600"
+       ],
+       "paper_answer": "2/3 or 8/12",
+       "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
+       "points": 1,
+       "help": "Write one fraction equal to 4/6.",
+       "read_aloud": "Write one fraction equal to 4/6.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g3/w04.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "slug": "g3-equivalent-fraction-families",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": "E"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -502,16 +1478,11 @@
  "strand_name": "Fractions, Decimals and Percentages",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "g3-understand-the-numerators-of-non-unit-fractions",
-  "g3-compare-and-order-non-unit-fractions",
-  "g3-fractions-on-a-number-line",
-  "g3-tenths-as-fractions",
   "g3-tenths-as-decimals",
   "g3-tenths-on-a-place-value-chart",
   "g3-tenths-on-a-number-line",
   "g3-divide-a-1-digit-number-by-10",
   "g3-divide-a-2-digit-number-by-10",
-  "g3-hundredths-as-fractions",
   "g3-hundredths-as-decimals",
   "g3-hundredths-on-a-place-value-chart",
   "g3-divide-a-1-or-2-digit-number-by-100",
@@ -519,7 +1490,6 @@
   "g3-make-a-whole-with-hundredths",
   "g3-partition-decimals",
   "g3-flexibly-partition-decimals",
-  "g3-compare-decimals",
   "g3-order-decimals",
   "g3-round-to-the-nearest-whole-number",
   "g3-halves-and-quarters-as-decimals"

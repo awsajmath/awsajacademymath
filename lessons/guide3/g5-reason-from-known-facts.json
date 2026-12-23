@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What changed? By how much?",
    "look_for": {
-    "right": "420",
-    "mistake": "Guesses without looking at the picture."
+    "right": "420; 4,200; 4.2",
+    "mistake": "Writes 42 for 0.7 × 6."
    }
   },
   {
@@ -123,8 +123,8 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "90",
-    "mistake": "Guesses without looking at the picture."
+    "right": "90; 40",
+    "mistake": "Writes 9: forgets that they are tens."
    }
   },
   {
@@ -141,17 +141,17 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "48",
+    "right": "48; 432 and 48; 528",
     "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "How much does he pay?",
+   "ask": "What is 8 × QR 1?",
    "look_for": {
-    "right": "QR 8",
-    "mistake": "Guesses without looking at the picture."
+    "right": "QR 8; QR 0.08; QR 7.92",
+    "mistake": "Writes QR 7.99: takes away 1 dirham, not 8 dirhams."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How much does Omar pay for 8 pens?",
    "look_for": {
     "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
-    "mistake": "Writes QR 7.99: takes away 1 cent, not 8 cents."
+    "mistake": "Writes QR 7.99: takes away 1 dirham, not 8 dirhams."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Let's check what Tiny did to each number.",
-   "ask": "Why is Tiny wrong?",
+   "say": "Let's check what Esraa did to each number.",
+   "ask": "Why is Esraa wrong?",
    "look_for": {
-    "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Tiny added 9 to one.",
-    "mistake": "Agrees with Tiny: thinks moving the 9 to the other number keeps the difference."
+    "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Esraa added 9 to one.",
+    "mistake": "Agrees with Esraa: thinks moving the 9 to the other number keeps the difference."
    }
   }
  ]

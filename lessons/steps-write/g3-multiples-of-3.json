@@ -1,0 +1,467 @@
+{
+ "wedo-0": {
+  "goal": "We find: the missing numbers on the 3s number line.",
+  "steps": [
+   "Count in 3s. Each jump is +3.",
+   "12 + 3 = 15.",
+   "Check: 15 + 3 = 18. 18 is on the line.",
+   "18 + 3 = 21.",
+   "21 + 3 = 24.",
+   "So the missing numbers are 15, 21 and 24."
+  ],
+  "why": "Each jump is 1 more group of 3: 5 × 3 = 15, 7 × 3 = 21, 8 × 3 = 24.",
+  "say": [
+   "Each jump is +3.",
+   "1 more group of 3.",
+   "12, 15, 18, 21, 24."
+  ],
+  "answer": "The missing numbers are 15, 21 and 24."
+ },
+ "exit-1": {
+  "goal": "We decide: is 27 a multiple of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "We land on 27. None is left over.",
+   "Count the jumps of 3.",
+   "So yes, 27 is a multiple of 3. 27 = 9 × 3."
+  ],
+  "why": "27 is 9 equal groups of 3, none left over.",
+  "say": [
+   "Count in 3s to 27.",
+   "9 groups of 3.",
+   "27 = 9 × 3."
+  ],
+  "answer": "Yes, 27 is a multiple of 3, because 27 = 9 × 3.",
+  "note": "Empty Exit key; the answer (Yes, 9) is from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 27, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""], [24, 27, ""]]}, {"k": "line", "lo": 0, "hi": 27, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""], [24, 27, ""]], "ring": [27]}, [{"k": "line", "lo": 0, "hi": 27, "step": 3, "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"], [21, 24, "8"], [24, 27, "9"]], "ring": [27]}, {"k": "gk", "p": [["eq", "? × 3 = 27", 36]]}], [{"k": "line", "lo": 0, "hi": 27, "step": 3, "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"], [21, 24, "8"], [24, 27, "9"]], "ring": [27]}, {"k": "gk", "p": [["eq", "27 = {b:9} × 3", 36]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 4}]]}]]
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 468 or 486.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 6 and 8.",
+   "6 is less than 8.",
+   "So 486 is greater. Circle 486."
+  ],
+  "why": "The first different column decides: 8 tens is more than 6 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "486 is greater."
+  ],
+  "answer": "486 is the greater number."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 12 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 12: 3, 6, 9, 12.",
+   "Count the jumps: 4.",
+   "So 12 ÷ 3 = 4."
+  ],
+  "why": "4 × 3 = 12.",
+  "say": [
+   "How many 3s in 12?",
+   "3, 6, 9, 12.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "12 ÷ 3 = 4."
+ },
+ "exit-0": {
+  "goal": "We find: 4 × 3 + 1 × 3.",
+  "steps": [
+   "4 × 3 = 12.",
+   "1 × 3 = 3.",
+   "Add: 12 + 3 = 15.",
+   "So 4 × 3 + 1 × 3 = 15."
+  ],
+  "why": "4 groups of 3 and 1 more group of 3 is 5 groups of 3: 15.",
+  "say": [
+   "12 + 3 = 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "4 × 3 + 1 × 3 = 15.",
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "arr", "r": 5, "c": 3, "rcuts": [4], "on": 12, "h": 200}, {"k": "gk", "p": [["eq", "4 × 3 = 12", 36]]}], [{"k": "arr", "r": 5, "c": 3, "rcuts": [4], "on": 15, "hr": [4], "h": 200}, {"k": "gk", "p": [["eq", "1 × 3 = 3", 36]]}], [{"k": "arr", "r": 5, "c": 3, "rcuts": [4], "on": 15, "h": 200}, {"k": "gk", "p": [["eq", "12 + 3 = 15", 36]]}], [{"k": "arr", "r": 5, "c": 3, "rcuts": [4], "on": 15, "h": 200}, {"k": "gk", "p": [["eq", "4 × 3 + 1 × 3 = {b:15}", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: 4 groups of 3. 4 × 3 = ?",
+  "steps": [
+   "Each group is 3. Count in 3s, not in 1s.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "So 4 groups of 3 = 12. 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Each group is 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 groups of 3 = 12. 4 × 3 = 12."
+ },
+ "wedo-2": {
+  "goal": "We find: Eman's number. Her number × 3 = 33.",
+  "steps": [
+   "The number is missing: ? × 3 = 33.",
+   "Use the inverse: 33 ÷ 3.",
+   "33 is 30 and 3. 30 ÷ 3 = 10. 3 ÷ 3 = 1.",
+   "So 33 ÷ 3 = 11. Eman's number is 11."
+  ],
+  "why": "11 × 3 = 33.",
+  "say": [
+   "33 ÷ 3 = 11.",
+   "11 × 3 = 33.",
+   "Eman's number is 11."
+  ],
+  "answer": "33 ÷ 3 = 11. Eman's number is 11."
+ },
+ "youdo-0": {
+  "goal": "We find: 7 × 3 = ?",
+  "steps": [
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps.",
+   "So 7 × 3 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "Count in 3s, 7 times.",
+   "7 × 3 = 21."
+  ],
+  "answer": "7 × 3 = 21."
+ },
+ "youdo-3": {
+  "goal": "We find: 5 × 3 + 1 × 3. We circle the answer.",
+  "steps": [
+   "5 × 3 = 15.",
+   "1 × 3 = 3, not 1.",
+   "Add: 15 + 3 = 18.",
+   "So the answer is c) 18."
+  ],
+  "why": "5 groups of 3 and 1 more group make 6 groups of 3: 18.",
+  "say": [
+   "15 + 3 = 18.",
+   "I circle c."
+  ],
+  "answer": "c) 18."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "8 × 3: count in 3s, 8 times to 24. True.",
+   "10 × 3 + 2 × 3 is 12 groups of 3: 30 + 6 = 36. True.",
+   "21 × 3: 20 × 3 = 60 and 1 × 3 = 3. 63, not 60. False.",
+   "So 8 × 3: True. 10 × 3 + 2 × 3: True. 21 × 3: False."
+  ],
+  "why": "21 groups of 3 is 63.",
+  "say": [
+   "True, true, false.",
+   "21 × 3 = 63, not 60."
+  ],
+  "answer": "True. True. False (21 × 3 = 63)."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:25."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:25."
+  ],
+  "answer": "The time is 4:25."
+ },
+ "warm-1": {
+  "goal": "We find: 485 − 142 = .",
+  "steps": [
+   "Write 485 and 142 in columns, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 8 − 4 = 4.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 485 − 142 = 343."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "485 − 142 = 343."
+  ],
+  "answer": "485 − 142 = 343."
+ },
+ "youdo-4": {
+  "goal": "We find: 15 × 3 = .",
+  "steps": [
+   "Partition 15: 10 + 5.",
+   "10 × 3 = 30. 5 × 3 = 15.",
+   "30 + 15 = 45.",
+   "So 15 × 3 = 45."
+  ],
+  "why": "Multiplying each part by 3 and adding gives the same as multiplying all of 15.",
+  "say": [
+   "Partition 15: 10 + 5.",
+   "Multiply each part by 3.",
+   "Add the parts: 45."
+  ],
+  "answer": "10 × 3 = 30. 5 × 3 = 15. 30 + 15 = 45. So 15 × 3 = 45."
+ },
+ "warm-0": {
+  "goal": "We find: 62 + 29 = .",
+  "steps": [
+   "Write 62 over 29, ones under ones.",
+   "Ones: 2 + 9 = 11. Exchange 10 ones for 1 ten: 1 one left.",
+   "Tens: 6 + 2 + the exchanged 1 = 9.",
+   "So 62 + 29 = 91."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 11. Exchange 10.",
+   "62 + 29 = 91."
+  ],
+  "answer": "62 + 29 = 91."
+ },
+ "pre-0": {
+  "goal": "We find: 3, 6, 9, ?, 15",
+  "steps": [
+   "3 to 6 is 3 more.",
+   "Every number goes up 3.",
+   "9 and 3 more is 12.",
+   "So the missing number is 12."
+  ],
+  "why": "We count on in 3s. Every jump is the same size.",
+  "say": [
+   "Count on in 3s.",
+   "3, 6, 9, 12, 15."
+  ],
+  "answer": "The missing number is 12."
+ },
+ "youdo-2": {
+  "goal": "We decide: which numbers are multiples of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18, 21.",
+   "9, 15 and 18 are in the count.",
+   "14 and 20 are not in the count.",
+   "So circle 9, 15 and 18."
+  ],
+  "why": "9, 15 and 18 make groups of 3 with none left over.",
+  "say": [
+   "Count in 3s.",
+   "3, 6, 9, 12, 15, 18.",
+   "9, 15 and 18."
+  ],
+  "answer": "9, 15 and 18 are multiples of 3."
+ },
+ "youdo-6": {
+  "goal": "We decide: is 16 a multiple of 3?",
+  "steps": [
+   "Count in 3s: 12, 15, 18. 16 is not there.",
+   "16 is 5 groups of 3 and 1 left over.",
+   "6 and 16 both end in 6. The last digit does not tell us about 3s.",
+   "So circle No. 16 is not a multiple of 3."
+  ],
+  "why": "16 makes 5 groups of 3 and 1 left over.",
+  "say": [
+   "Count in 3s: 12, 15, 18.",
+   "16 is not there.",
+   "1 is left over."
+  ],
+  "answer": "No. 16 is 5 groups of 3 and 1 left over.",
+  "keep": [{"k": "gk", "p": [["nl", 9, 21, 1, {"j": [[9, 12, "", 1], [12, 15, "", 1], [15, 18, "", 1], [18, 21, "", 1]], "l": 3, "m": {"16": "r"}}]]}, {"k": "gk", "p": [["cu", [[15, "b"], [1, "r"]], {"per": 3}], ["t", "5 groups of 3 and 1 left over"]]}, {"k": "tab", "head": ["number", "last digit", "left over in 3s"], "rows": [["6", "6", "0"], ["16", "6", "1"]], "hc": [1]}, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["t", "16 is not a multiple of 3"]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["cu", [[15, "b"], [1, "r"]], {"per": 3}], ["nl", 0, 21, 1, {"j": [[0, 3, "", 0], [3, 6, "", 0], [6, 9, "", 0], [9, 12, "", 0], [12, 15, "", 0], [15, 18, "", 0], [18, 21, "", 0]], "l": 3, "m": {"16": "r"}}]]}, {"k": "gk", "p": [["eq", "Is 16 a multiple of 3?", 30], ["opt", ["Yes", "No"]]]}]
+ },
+ "ido-1": {
+  "goal": "We find: 19 × 3.",
+  "steps": [
+   "19 is 10 and 9.",
+   "10 × 3 = 30.",
+   "9 × 3 = 27.",
+   "So 30 + 27 = 57. 19 × 3 = 57."
+  ],
+  "why": "19 groups of 3 are 10 groups of 3 and 9 groups of 3.",
+  "say": [
+   "10 groups of 3.",
+   "9 groups of 3.",
+   "Add the 2 parts."
+  ],
+  "answer": "19 × 3 = 57.",
+  "pic": {
+   "fp": "1r09nw7",
+   "make": [
+    ["Make 10 towers of 3 cubes. How many cubes is that?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "10 towers", "side": "3"}],
+    ["That is 30 cubes. Now make 9 towers of 3. How many cubes is that?", [{"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "30"}, {"k": "arr", "r": 3, "c": 9, "as": "cube", "top": "9 towers", "side": "3"}]],
+    ["That is 27 cubes.", [{"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "30"}, {"k": "arr", "r": 3, "c": 9, "as": "cube", "top": "27"}]],
+    ["Put all the towers together. There are 19 towers of 3. How many cubes in all?", {"k": "arr", "r": 3, "c": 19, "as": "cube", "cuts": [10], "top": "?"}]
+   ],
+   "see": [
+    ["Look at the picture. 19 is split into 10 and 9.", {"k": "own", "marks": [["fill", 143, 222, 56, 42, "w"], ["t", 170, 241, "?", "n", 28], ["fill", 363, 222, 56, 42, "w"], ["t", 390, 241, "?", "n", 28]]}],
+    ["Draw 19 groups of 3. Each column is 1 group of 3.", [{"k": "own", "marks": [["fill", 143, 222, 56, 42, "w"], ["t", 170, 241, "?", "n", 28], ["fill", 363, 222, 56, 42, "w"], ["t", 390, 241, "?", "n", 28]], "h": 170}, {"k": "arr", "r": 3, "c": 19, "as": "dot", "top": "19", "side": "3"}]],
+    ["Cut after 10 groups. How many red dots are in 10 groups of 3?", [{"k": "own", "marks": [["fill", 143, 222, 56, 42, "w"], ["t", 170, 241, "?", "n", 28], ["fill", 363, 222, 56, 42, "w"], ["t", 390, 241, "?", "n", 28]], "h": 170}, {"k": "arr", "r": 3, "c": 19, "as": "dot", "cuts": [10], "side": "3"}]],
+    ["10 × 3 = 30. Now look at 9 groups of 3. How many blue dots?", [{"k": "own", "marks": [["fill", 363, 222, 56, 42, "w"], ["t", 390, 241, "?", "n", 28]], "h": 170}, {"k": "arr", "r": 3, "c": 19, "as": "dot", "cuts": [10], "side": "3"}]],
+    ["9 × 3 = 27. Both parts are ready.", [{"k": "own", "h": 170}, {"k": "arr", "r": 3, "c": 19, "as": "dot", "cuts": [10], "side": "3"}]],
+    ["So add the 2 parts. Write the total.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["30 + 27 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the multiples of 3 up to 30.",
+  "steps": [
+   "Start at 3.",
+   "Count on 3 each time.",
+   "The first row has 3, 6 and 9.",
+   "So color 3, 6, 9, 12, 15, 18, 21, 24, 27 and 30."
+  ],
+  "why": "Multiples of 3 are the numbers we say when we count in 3s.",
+  "say": [
+   "Start at 3.",
+   "Count on 3 each time.",
+   "Stop at 30."
+  ],
+  "answer": "The multiples of 3 are 3, 6, 9, 12, 15, 18, 21, 24, 27 and 30.",
+  "pic": {
+   "fp": "11h2d8g",
+   "make": [
+    ["Put a counter on 3.", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"]]}],
+    ["Count on 3 squares: 1, 2, 3. Where do you land?", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["t", 142, 10, "1", "r", 13], ["t", 182, 10, "2", "r", 13], ["t", 222, 10, "3", "r", 13]]}],
+    ["You land on 6. Put a counter on 6.", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"]]}],
+    ["Count on 3 again. Put a counter there. Keep going to 30.", "="]
+   ],
+   "see": [
+    ["Look at the numbers 1 to 30. Point to 3.", {"k": "own", "marks": [["ring", 85, 5, 34, 34]]}],
+    ["3 is the first multiple of 3. Color it.", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"]]}],
+    ["Count on 3 from 3. Which number is next?", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["ring", 125, 5, 34, 34], ["ring", 165, 5, 34, 34], ["ring", 205, 5, 34, 34]]}],
+    ["3 + 3 = 6. Color 6. Count on 3 more. Which number is next?", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["ring", 245, 5, 34, 34], ["ring", 285, 5, 34, 34], ["ring", 325, 5, 34, 34]]}],
+    ["6 + 3 = 9. Color 9. See the pattern: skip 2 squares, color 1 square.", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["fill", 322, 2, 40, 40, "g"]]}],
+    ["So keep counting in 3s to 30. Color each number you land on.", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["fill", 322, 2, 40, 40, "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"]]},
+    {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["ring", 125, 5, 34, 34], ["ring", 165, 5, 34, 34], ["ring", 205, 5, 34, 34]]},
+    {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["fill", 322, 2, 40, 40, "g"]]},
+    {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["fill", 322, 2, 40, 40, "g"], ["fill", 42, 42, 40, 40, "g"], ["fill", 162, 42, 40, 40, "g"], ["fill", 282, 42, 40, 40, "g"], ["fill", 2, 82, 40, 40, "g"], ["fill", 122, 82, 40, 40, "g"], ["fill", 242, 82, 40, 40, "g"], ["fill", 362, 82, 40, 40, "g"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how much money Hamad gets in 5 weeks.",
+  "steps": [
+   "Hamad gets QR 3 each week.",
+   "There are 5 weeks. That is 5 groups of 3.",
+   "Write 5 × 3 = ?",
+   "So 5 × 3 = 15. Hamad gets QR 15."
+  ],
+  "why": "5 equal groups of 3 make 5 × 3.",
+  "say": [
+   "5 weeks.",
+   "QR 3 each week.",
+   "5 groups of 3."
+  ],
+  "answer": "Hamad gets QR 15 in 5 weeks.",
+  "pic": {
+   "fp": "g9t1uc",
+   "make": [
+    ["Take three QR 1 notes. This is the money for week 1.", {"k": "gk", "p": [["row", ["mon", ["n1", "n1", "n1"], {"lab": "week 1"}]]]}],
+    ["Put out QR 3 for week 2. How much is there now?", {"k": "gk", "p": [["row", ["mon", ["n1", "n1", "n1"], {"lab": "week 1"}], ["mon", ["n1", "n1", "n1"], {"lab": "week 2"}]]]}],
+    ["There is QR 6. Put out QR 3 for each week, for 5 weeks.", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "QR 3", "names": ["week 1", "week 2", "week 3", "week 4", "week 5"], "done": 2}],
+    ["Count all the money in 3s.", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "QR 3", "names": ["3", "6", "?", "?", "?"]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the bar. Point to QR 3 for each week.", {"k": "own"}],
+    ["Look at the first 2 weeks. How much money is that?", [{"k": "own", "marks": [["path", "M4 46 h172 v52 h-172 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3], "jumps": [[0, 3, "QR 3"], [3, 6, "?"]]}]],
+    ["3 + 3 = 6. That is QR 6. Add week 3. How much now?", [{"k": "own", "marks": [["path", "M4 46 h258 v52 h-258 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "?"]]}]],
+    ["6 + 3 = 9. That is QR 9 for 3 weeks.", [{"k": "own", "marks": [["path", "M4 46 h258 v52 h-258 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"]]}]],
+    ["So keep counting in 3s for 5 weeks. Write the total.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9, 12], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"], [9, 12, "QR 3"], [12, 15, "QR 3"]], "ask": [15]}],
+    [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9, 12], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"], [9, 12, "QR 3"], [12, 15, "QR 3"]], "ask": [15]}],
+    [{"k": "own", "h": 140, "marks": [["t", 219, 20, "15", "b", 26]]}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9, 12, 15], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"], [9, 12, "QR 3"], [12, 15, "QR 3"]], "pts": [[15, "", "b"]]}, {"k": "gk", "p": [["eq", "5 × 3 = {b:15}", 34]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "The track counts in 3s. Each box is 3 more.",
+   "The number before the first empty box is 24. Add 3.",
+   "The number before the next empty box is 30. Add 3.",
+   "So 24 + 3 = 27 and 30 + 3 = 33."
+  ],
+  "why": "Each number in the track is 3 more than the number before it.",
+  "say": [
+   "Count in 3s.",
+   "Add 3 each time."
+  ],
+  "answer": "The missing numbers are 27 and 33.",
+  "pic": {
+   "fp": "52ko71",
+   "make": [
+    ["Make 7 towers of 3 cubes. This is 21.", {"k": "arr", "r": 3, "c": 7, "as": "cube", "top": "21", "side": "3"}],
+    ["Add 1 more tower of 3. How many cubes now?", {"k": "arr", "r": 3, "c": 8, "as": "cube", "cuts": [7], "top": "21 + 3", "side": "3"}],
+    ["21 + 3 = 24. Add 1 more tower. Write the new number.", {"k": "arr", "r": 3, "c": 9, "as": "cube", "cuts": [8], "top": "24 + 3", "side": "3"}],
+    ["Add 1 tower to make 30. Then add 1 more. Write the new number.", {"k": "arr", "r": 3, "c": 11, "as": "cube", "cuts": [10], "top": "30 + 3", "side": "3"}]
+   ],
+   "see": [
+    ["Look at the track. 2 boxes are empty.", {"k": "own", "marks": [["ring", 158, 6, 70, 50], ["ring", 310, 6, 70, 50]]}],
+    ["Look at 21 and 24. How many more is 24?", [{"k": "own", "marks": [["ring", 6, 6, 70, 50], ["ring", 82, 6, 70, 50]]}, {"k": "line", "lo": 21, "hi": 36, "step": 3, "lab": [21, 24, 30, 36], "jumps": [[21, 24, "?"]], "ask": [27, 33]}]],
+    ["24 is 3 more than 21. The track counts in 3s.", [{"k": "own", "marks": [["ring", 6, 6, 70, 50], ["ring", 82, 6, 70, 50]]}, {"k": "line", "lo": 21, "hi": 36, "step": 3, "lab": [21, 24, 30, 36], "jumps": [[21, 24, "+ 3"]], "ask": [27, 33]}]],
+    ["Find the first empty box. Jump 3 from 24.", [{"k": "own", "marks": [["ring", 158, 6, 70, 50]]}, {"k": "line", "lo": 21, "hi": 36, "step": 3, "lab": [21, 24, 30, 36], "jumps": [[21, 24, "+ 3"], [24, 27, "+ 3"]], "ask": [27, 33]}]],
+    ["Find the next empty box. Jump 3 from 30.", [{"k": "own", "marks": [["ring", 310, 6, 70, 50]]}, {"k": "line", "lo": 21, "hi": 36, "step": 3, "lab": [21, 24, 30, 36], "jumps": [[21, 24, "+ 3"], [24, 27, "+ 3"], [30, 33, "+ 3"]], "ask": [27, 33]}]],
+    ["So add 3 to the number before each empty box. Write the 2 numbers.", {"k": "own", "marks": [["ring", 158, 6, 70, 50], ["ring", 310, 6, 70, 50]]}]
+   ]
+  },
+  "box": ["27", "33"]
+ },
+ "youdo-7": {
+  "goal": "We find: how much taller Mariam's tower is.",
+  "steps": [
+   "Omar's tower is 7 cm.",
+   "Mariam's tower is 3 times as tall.",
+   "7 × 3 = 21.",
+   "Take Omar's height away from Mariam's height.",
+   "So 21 − 7 = 14. Mariam's tower is 14 cm taller."
+  ],
+  "why": "First find Mariam's height. Then find the difference.",
+  "say": [
+   "3 times as tall as 7.",
+   "That is 21 cm.",
+   "Then find the difference."
+  ],
+  "answer": "Mariam's tower is 14 cm taller.",
+  "pic": {
+   "fp": "1lju56p",
+   "make": [
+    ["Make a row of 7 cubes for Omar. Each cube is 1 cm.", {"k": "arr", "r": 1, "c": 7, "as": "cube", "top": "Omar: 7 cm"}],
+    ["Make 3 rows of 7 cubes for Mariam. How many cubes is that?", {"k": "arr", "r": 3, "c": 7, "as": "cube", "top": "Mariam: 3 times 7 cm", "side": "3"}],
+    ["7 × 3 = 21. Join the 3 rows into 1 tower. Mariam's tower is 21 cm.", {"k": "arr", "r": 1, "c": 21, "as": "cube", "top": "Mariam: 21 cm"}],
+    ["Put the towers side by side. How many more cubes does Mariam have?", {"k": "bar", "rows": [{"lab": "Omar", "parts": [[7, "7", "g"]]}, {"lab": "Mariam", "parts": [[7, "7", "y"], [14, "?", "n"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the bars. Point to Omar, then Mariam.", {"k": "own"}],
+    ["Mariam's tower is 3 times as tall. How tall is it?", [{"k": "own", "marks": [["path", "M110 70 h294 v50 h-294 Z", "r"]]}, {"k": "eq", "rows": ["7 × 3 = ?"]}]],
+    ["7 × 3 = 21. Mariam's tower is 21 cm.", [{"k": "own", "marks": [["path", "M110 70 h294 v50 h-294 Z", "r"]]}, {"k": "eq", "rows": ["7 × 3 = 21"]}]],
+    ["Omar's tower is as tall as the first part of Mariam's tower.", {"k": "own", "marks": [["path", "M110 6 h98 v114 h-98 Z", "r"]]}],
+    ["The red part shows how much taller Mariam's tower is.", {"k": "own", "marks": [["path", "M208 70 h196 v50 h-196 Z", "r"], ["t", 306, 38, "?", "n", 26]]}],
+    ["So take Omar's 7 cm away from 21 cm. Write how much taller.", [{"k": "own", "marks": [["path", "M208 70 h196 v50 h-196 Z", "r"], ["t", 306, 38, "?", "n", 26]]}, {"k": "eq", "rows": ["21 − 7 = ?"]}]]
+   ]
+  },
+  "fill": ["14", "14"]
+ }
+}

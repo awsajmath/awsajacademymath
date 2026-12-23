@@ -69,7 +69,7 @@ L = dict(
              a="20 + 15 = 35 dh. 50 − 35 = 15 dh left.", multistep=True),
         dict(stars=3, prompt="Noor has QR 10. Circle 3 things she could buy.",
              svg=shop([("cap", "QR 5"), ("pencil", "QR 1"), ("book", "QR 4"), ("bag", "QR 6"), ("ball", "QR 3")], s=60, gap=18),
-             a="Any 3 that make QR 10 or less, e.g. pencil, book and ball (QR 8); cap, pencil and book (QR 10); cap, pencil and ball (QR 9)."),
+             a="Any 3 that make QR 10 or less: pencil, book and ball (QR 8); cap, pencil and ball (QR 9); cap, pencil and book (QR 10); pencil, bag and ball (QR 10)."),
     ],
     exit=[
         dict(wide=True, prompt="Find the total cost.", svg=shop([("ball", "QR 4"), ("kite", "QR 5")]), work=fr("QR 4 + QR 5 = QR {B}"), a="QR 9"),
@@ -163,7 +163,7 @@ attach(L, {
         N("In this problem we choose the total.", "6 + 3 = 9. QR 63 joins the digits; QR 3 is a difference.", ["Add 6 and 3.", "9.", "Circle QR 9."],
           "Read each choice aloud.", "Count on 3 from 6 with fingers.", "Circling QR 63. Response: “Do we add or join the digits?”", tell="“Add the 2 prices first. Then look.”",
           tools=[M(bills=[5, 1, 2, 1])]),
-        N("In this problem we check a sum.", "25 and 25 more make 50, so the sum is true.", ["Add 25 + 25.", "20 + 20 = 40, 5 + 5 = 10.", "50. True."],
+        N("In this problem we check a sum.", "25 and 25 more make 50, so the sum is true.", ["Add 25 + 25.", "Ones: 5 + 5 = 10.", "Tens: 20 + 20 = 40.", "40 + 10 = 50. True."],
           "Frame: “It is true because 25 + 25 = 50.”", "Use 2 coins and count: 25, 50.", "Circling false. Response: “Count on 25 from 25.”", tell="“Work it out. Then decide.”",
           tools=[M(coins=[25, 25])]),
         N("In this problem Huda buys 2 things.", "Two steps: add the prices, then take the total from 50.", ["20 + 15 = 35.", "50 − 35.", "Count up 35 to 50: 15.", "15 dh left."],
@@ -291,7 +291,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 3', 'QR 9', 'QR 63'], answer='QR 9', correct_when='Points to or taps QR 9: QR 9', tool={'k': 'coins', 'bills': [5, 1, 2, 1]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. 25 + 25 = 50.', tool={'k': 'coins', 'coins': [25, 25]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '20 dh + 15 dh = ___ dh.', 'choices': [34, 35, 36], 'answer': 35, 'card': 'number'}, {'prompt': '50 dh − ___ dh = ... dh.', 'choices': [34, 35, 36], 'answer': 35, 'card': 'number'}, {'prompt': '50 dh − 35 dh = ___ dh.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 20 + 15 = 35 dh. 50 − 35 = 15 dh left. (or holds up the cards): 20 + 15 = 35 dh. 50 − 35 = 15 dh left.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 50, 'parts': [35, '?'], 'unit': 'dh'}),
-        dict(mode='point', prompt='Point to 3 things she could buy.', correct_when='Points to Any 3 that make QR 10 or less, e.g. pencil, book and ball (QR 8); cap, pencil and book (QR 10) ...', tool={'k': 'coins', 'bills': [5, 1, 4]}),
+        dict(mode='point', prompt='Point to 3 things she could buy.', correct_when='Points to any 3 that make QR 10 or less: pencil, book and ball (QR 8); cap, pencil and ball (QR 9); cap, pencil and book (QR 10); pencil, bag and ball (QR 10)', tool={'k': 'coins', 'bills': [5, 1, 4]}),
     ],
     "exit": [
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 8', 'QR 9', 'QR 10'], answer='QR 9', correct_when='Points to or taps QR 9: QR 9', tool={'k': 'coins', 'bills': [4, 5]}),

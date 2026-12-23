@@ -1,0 +1,493 @@
+{
+ "wedo-0": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "Count the cubes in A: 6 cm³.",
+   "Count the cubes in B: 6 cm³.",
+   "6 and 6 are the same.",
+   "So write =: A = B."
+  ],
+  "why": "Different shapes can have the same volume: 6 cubes each.",
+  "say": [
+   "Different shapes can have the same volume.",
+   "A = B."
+  ],
+  "answer": "A = B: 6 cm³ = 6 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "Count the cubes in A: 8 cm³.",
+   "Count the cubes in B: 12 cm³.",
+   "8 is less than 12.",
+   "So write <: A < B."
+  ],
+  "why": "A is 1 layer of 8. B is 3 layers of 4: 4 × 3 = 12.",
+  "say": [
+   "A is 1 layer of 8.",
+   "B is 3 layers of 4."
+  ],
+  "answer": "A < B: 8 cm³ < 12 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We decide: which shape has the greatest volume?",
+  "steps": [
+   "Count the cubes in A: 4 cm³.",
+   "Count the cubes in B: 7 cm³.",
+   "Count the cubes in C: 6 cm³.",
+   "7 is the greatest.",
+   "So circle b) B. It has the greatest volume."
+  ],
+  "why": "More cubes of the same size means a greater volume.",
+  "say": [
+   "More cubes of the same size",
+   "means a greater volume."
+  ],
+  "answer": "B has the greatest volume: 7 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "Count the cubes in A: 5 cm³.",
+   "Count the cubes in B: 6 cm³.",
+   "5 is less than 6.",
+   "So write <: A < B."
+  ],
+  "why": "A is taller, but B has more cubes. Taller is not always greater.",
+  "say": [
+   "Taller is not always greater.",
+   "A < B."
+  ],
+  "answer": "A < B: 5 cm³ < 6 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We decide: which shape has the greater volume?",
+  "steps": [
+   "Count the cubes in A: 7 cm³.",
+   "Count the cubes in B: 9 cm³.",
+   "9 is greater than 7.",
+   "So circle B. It has the greater volume."
+  ],
+  "why": "More cubes of the same size means a greater volume.",
+  "say": [
+   "More cubes of the same size",
+   "means a greater volume."
+  ],
+  "answer": "B has the greater volume: 9 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "Count the cubes in A. Each cube is 1 cm³.",
+   "Count the cubes in B.",
+   "Compare: 5 cm³ and 6 cm³.",
+   "So write <: A < B."
+  ],
+  "why": "The cubes are the same size, so more cubes is a greater volume.",
+  "say": [
+   "The cubes are the same size.",
+   "More cubes is a greater volume."
+  ],
+  "answer": "A < B: 5 cm³ < 6 cm³.",
+  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [-1, -1, -1, -1]
+ },
+ "youdo-5": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "A has 6 cubes in a layer and 2 layers.",
+   "6 × 2 = 12, so A is 12 cm³.",
+   "B has 4 cubes in a layer and 2 layers.",
+   "4 × 2 = 8, so B is 8 cm³.",
+   "12 is greater than 8.",
+   "So write >: A > B."
+  ],
+  "why": "Find each volume by layers, then compare.",
+  "say": [
+   "I find each volume by layers.",
+   "A > B."
+  ],
+  "answer": "A > B: 12 cm³ > 8 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-0": {
+  "goal": "We find: the volume of A and of B.",
+  "steps": [
+   "Each cube is 1 cm³, so count the cubes.",
+   "Touch and count the cubes in A.",
+   "Touch and count the cubes in B.",
+   "So A = 5 cm³ and B = 7 cm³."
+  ],
+  "why": "The number of 1 cm³ cubes is the volume. 7 is greater than 5, so B has the greater volume.",
+  "say": [
+   "Each cube is 1 cm³.",
+   "I count the cubes."
+  ],
+  "answer": "A = 5 cm³ and B = 7 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "rhkbt0",
+   "make": [
+    ["Each cube is 1 cm³. Build shape A with cubes. Then build shape B.", {"k": "own", "marks": []}],
+    ["Take the cubes off A one by one. Put them in a row. Count each cube.", {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [6, "?", "w", "d"]]}]}],
+    ["Do the same with B. Start at the same edge. Which row is longer?", {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [6, "?", "w", "d"]]}, {"lab": "B", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [6, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at one cube. It is 1 cm³. Count the cubes to find the volume.", {"k": "own", "marks": [["path", "M14,110.8 H54 V150.8 H14 Z", "r"]]}],
+    ["Write a number on each cube in A. Start at the bottom.", {"k": "own", "marks": [["t", 34, 131, "1", "n", 24], ["t", 74, 131, "2", "n", 24], ["t", 114, 131, "3", "n", 24]]}],
+    ["Write a number on each cube in B. Count each cube one time.", {"k": "own", "marks": [["t", 34, 131, "1", "n", 24], ["t", 74, 131, "2", "n", 24], ["t", 114, 131, "3", "n", 24], ["t", 271, 131, "1", "n", 24], ["t", 311, 131, "2", "n", 24], ["t", 350, 131, "3", "n", 24], ["t", 390, 131, "4", "n", 24]]}],
+    ["So go on counting. The last number is the volume. Write it for A and for B.", {"k": "own", "marks": [["t", 34, 131, "1", "n", 24], ["t", 74, 131, "2", "n", 24], ["t", 114, 131, "3", "n", 24], ["t", 271, 131, "1", "n", 24], ["t", 311, 131, "2", "n", 24], ["t", 350, 131, "3", "n", 24], ["t", 390, 131, "4", "n", 24]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M14,110.8 H54 V150.8 H14 Z", "r"]]},
+    {"k": "own", "marks": [["t", 34, 131, "1", "n", 24], ["t", 74, 131, "2", "n", 24], ["t", 114, 131, "3", "n", 24]]},
+    {"k": "own", "marks": [["t", 34, 131, "1", "n", 24], ["t", 74, 131, "2", "n", 24], ["t", 114, 131, "3", "n", 24], ["t", 271, 131, "1", "n", 24], ["t", 311, 131, "2", "n", 24], ["t", 350, 131, "3", "n", 24], ["t", 390, 131, "4", "n", 24]]},
+    {"k": "own", "marks": [["t", 34, 131, "1", "n", 24], ["t", 74, 131, "2", "n", 24], ["t", 114, 131, "3", "n", 24], ["t", 34, 91, "4", "n", 24], ["t", 34, 51, "5", "n", 24], ["t", 272, 131, "1", "n", 24], ["t", 312, 131, "2", "n", 24], ["t", 352, 131, "3", "n", 24], ["t", 392, 131, "4", "n", 24], ["t", 272, 91, "5", "n", 24], ["t", 272, 51, "6", "n", 24], ["t", 392, 91, "7", "n", 24], ["t", 84, 246, "5 cm³", "b", 36], ["t", 342, 246, "7 cm³", "b", 36]], "crop": [0, 0, 446, 270]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: is Amir right that A has the greater volume?",
+  "steps": [
+   "The cubes are the same size. Count them.",
+   "A has 6 cubes: 6 cm³.",
+   "B has 8 cubes: 8 cm³.",
+   "8 is greater than 6.",
+   "So circle False. B has the greater volume."
+  ],
+  "why": "A is taller, but B has more cubes. Taller does not mean a greater volume.",
+  "say": [
+   "Taller does not mean greater volume.",
+   "B has the greater volume."
+  ],
+  "answer": "False. A is 6 cm³ and B is 8 cm³, so B has the greater volume.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "1jjxd82",
+   "make": [
+    ["Build shape A with cubes. Then build shape B. All the cubes are the same size.", {"k": "own", "marks": []}],
+    ["Take the cubes off A one by one. Put them in a row and count.", {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Do the same with B. Start at the same edge. Go on until B has no cubes.", {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "B", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [6, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the heights. Amir is right that A is taller. But volume is not height.", {"k": "own", "marks": [["line", 8, 28, 8, 270, "r"], ["line", 164, 190, 164, 270, "r"]]}],
+    ["Volume is the number of cubes. Count the cubes in A.", {"k": "own", "marks": [["t", 37, 249.0, "1", "n", 24], ["t", 37, 210.1, "2", "n", 24], ["t", 37, 171.2, "3", "n", 24], ["t", 37, 132.3, "4", "n", 24], ["t", 37, 93.4, "5", "n", 24], ["t", 37, 54.5, "?", "n", 24]]}],
+    ["There are 6 cubes in A.", {"k": "own", "marks": [["t", 37, 249.0, "1", "n", 24], ["t", 37, 210.1, "2", "n", 24], ["t", 37, 171.2, "3", "n", 24], ["t", 37, 132.3, "4", "n", 24], ["t", 37, 93.4, "5", "n", 24], ["t", 37, 54.5, "6", "n", 24]]}],
+    ["Count the cubes in B. There are 2 rows.", {"k": "own", "marks": [["t", 37, 249.0, "1", "n", 24], ["t", 37, 210.1, "2", "n", 24], ["t", 37, 171.2, "3", "n", 24], ["t", 37, 132.3, "4", "n", 24], ["t", 37, 93.4, "5", "n", 24], ["t", 37, 54.5, "6", "n", 24], ["t", 191.0, 249, "1", "n", 24], ["t", 229.9, 249, "2", "n", 24], ["t", 268.8, 249, "3", "n", 24], ["t", 307.7, 249, "4", "n", 24], ["t", 191.0, 210, "5", "n", 24], ["t", 229.9, 210, "6", "n", 24], ["t", 268.8, 210, "7", "n", 24], ["t", 307.7, 210, "?", "n", 24]]}],
+    ["There are 8 cubes in B.", {"k": "own", "marks": [["t", 37, 249.0, "1", "n", 24], ["t", 37, 210.1, "2", "n", 24], ["t", 37, 171.2, "3", "n", 24], ["t", 37, 132.3, "4", "n", 24], ["t", 37, 93.4, "5", "n", 24], ["t", 37, 54.5, "6", "n", 24], ["t", 191.0, 249, "1", "n", 24], ["t", 229.9, 249, "2", "n", 24], ["t", 268.8, 249, "3", "n", 24], ["t", 307.7, 249, "4", "n", 24], ["t", 191.0, 210, "5", "n", 24], ["t", 229.9, 210, "6", "n", 24], ["t", 268.8, 210, "7", "n", 24], ["t", 307.7, 210, "8", "n", 24]]}],
+    ["So which shape has more cubes? Is Amir right? Circle True or False.", [{"k": "own", "marks": [["t", 37, 249.0, "1", "n", 24], ["t", 37, 210.1, "2", "n", 24], ["t", 37, 171.2, "3", "n", 24], ["t", 37, 132.3, "4", "n", 24], ["t", 37, 93.4, "5", "n", 24], ["t", 37, 54.5, "6", "n", 24], ["t", 191.0, 249, "1", "n", 24], ["t", 229.9, 249, "2", "n", 24], ["t", 268.8, 249, "3", "n", 24], ["t", 307.7, 249, "4", "n", 24], ["t", 191.0, 210, "5", "n", 24], ["t", 229.9, 210, "6", "n", 24], ["t", 268.8, 210, "7", "n", 24], ["t", 307.7, 210, "8", "n", 24]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the cubes in 1 layer and the volume.",
+  "steps": [
+   "Look at the top layer: 2 rows of 3 cubes.",
+   "1 layer: 3 × 2 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2.",
+   "So 1 layer = 3 × 2 = 6 cubes. The volume is 6 × 2 = 12 cm³."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "6 × 2 = 12 cm³."
+  ],
+  "answer": "1 layer is 6 cubes. The volume is 12 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Joud right that Badr's shape has the greater volume?",
+  "steps": [
+   "Joud has 8 big cubes. Badr has 12 small cubes.",
+   "The cubes are not the same size.",
+   "We can only compare by counting with cubes of the same size.",
+   "So circle False. The cubes are not the same size."
+  ],
+  "why": "Counting cubes only works when the cubes are the same size. Joud's cubes are bigger.",
+  "say": [
+   "I count only when",
+   "the cubes are the same size."
+  ],
+  "answer": "False, because the cubes are not the same size. Joud's cubes are bigger.",
+  "pic": {
+   "fp": "4u4djl",
+   "make": [
+    ["Take 1 big cube and 1 small cube. Put them side by side. Are they the same size?", {"k": "own", "marks": [["fill", -5, -5, 400, 262, "w"], ["path", "M20.0,190 L20.0,78 L76.0,31.0 M20,190.0 L132,190.0 L188.0,143.0 M20.0,78.0 L132.0,78.0 L132.0,190.0 M132.0,190 L132.0,78 L188.0,31.0 M20,78.0 L132,78.0 L188.0,31.0 M76.0,31.0 L188.0,31.0 L188.0,143.0", "b"], ["path", "M255.0,190 L255.0,143 L278.5,123.3 M255,190.0 L302,190.0 L325.5,170.3 M255.0,143.0 L302.0,143.0 L302.0,190.0 M302.0,190 L302.0,143 L325.5,123.3 M255,143.0 L302,143.0 L325.5,123.3 M278.5,123.3 L325.5,123.3 L325.5,170.3", "g"], ["t", 76, 220, "1 big cube", "n", 20], ["t", 290, 220, "1 small cube", "n", 20]]}],
+    ["Put 8 small cubes together to make 1 block. Put it beside the big cube.", {"k": "own", "marks": [["fill", -5, -5, 400, 262, "w"], ["path", "M20.0,190 L20.0,78 L76.0,31.0 M20,190.0 L132,190.0 L188.0,143.0 M20.0,78.0 L132.0,78.0 L132.0,190.0 M132.0,190 L132.0,78 L188.0,31.0 M20,78.0 L132,78.0 L188.0,31.0 M76.0,31.0 L188.0,31.0 L188.0,143.0", "b"], ["path", "M225.0,190 L225.0,96 L272.0,56.5 M225,190.0 L319,190.0 L366.0,150.5 M225.0,96.0 L319.0,96.0 L319.0,190.0 M272.0,190 L272.0,96 L319.0,56.5 M225,143.0 L319,143.0 L366.0,103.5 M248.5,76.3 L342.5,76.3 L342.5,170.3 M319.0,190 L319.0,96 L366.0,56.5 M225,96.0 L319,96.0 L366.0,56.5 M272.0,56.5 L366.0,56.5 L366.0,150.5", "g"], ["t", 76, 220, "1 big cube", "n", 20], ["t", 272, 220, "8 small cubes", "n", 20]]}],
+    ["Does 1 big cube take the same space as 1 small cube? Can we count them as the same?", {"k": "own", "marks": [["fill", -5, -5, 400, 262, "w"], ["path", "M20.0,190 L20.0,78 L76.0,31.0 M20,190.0 L132,190.0 L188.0,143.0 M20.0,78.0 L132.0,78.0 L132.0,190.0 M132.0,190 L132.0,78 L188.0,31.0 M20,78.0 L132,78.0 L188.0,31.0 M76.0,31.0 L188.0,31.0 L188.0,143.0", "b"], ["path", "M255.0,190 L255.0,143 L278.5,123.3 M255,190.0 L302,190.0 L325.5,170.3 M255.0,143.0 L302.0,143.0 L302.0,190.0 M302.0,190 L302.0,143 L325.5,123.3 M255,143.0 L302,143.0 L325.5,123.3 M278.5,123.3 L325.5,123.3 L325.5,170.3", "g"], ["t", 76, 220, "1 big cube", "n", 20], ["t", 290, 220, "1 small cube", "n", 20]]}]
+   ],
+   "see": [
+    ["A is Joud's shape: 8 big cubes. B is Badr's shape: 12 small cubes.", {"k": "own", "marks": []}],
+    ["Look at 1 cube in A and 1 cube in B. Compare the size.", {"k": "own", "marks": [["path", "M14,117 H70 V173 H14 Z", "r"], ["path", "M281,151 H305 V175 H281 Z", "r"]]}],
+    ["Joud compares 8 and 12. Counting works only when all the cubes are the same size.", [{"k": "own", "marks": []}, {"k": "tab", "head": ["shape", "how many", "cube size"], "rows": [["A (Joud)", "8", "big"], ["B (Badr)", "12", "small"]], "hc": [2]}]],
+    ["So can we use 8 and 12 to compare? Circle True or False. Write why.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the volume of the shape.",
+  "steps": [
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 3 cubes in a row.",
+   "Middle layer: 2 cubes. Top layer: 1 cube.",
+   "Add the layers: 3 + 2 + 1.",
+   "So 3 + 2 + 1 = 6. The volume is 6 cm³."
+  ],
+  "why": "Each cube is counted once, layer by layer.",
+  "say": [
+   "I count layer by layer.",
+   "3 + 3 = 6.",
+   "The volume is 6 cm³."
+  ],
+  "answer": "The volume is 6 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [0, 1, 2, {"k": "eq", "rows": ["3 + 2 + 1 = ?"]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 168.0, 165.0], "h": 250}, {"k": "eq", "rows": ["3 + 2 + 1 = 6"]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: the cubes in 1 layer and the volume.",
+  "steps": [
+   "Look at the top layer: 2 rows of 4 cubes.",
+   "1 layer: 4 × 2 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2.",
+   "So 1 layer = 4 × 2 = 8 cubes. The volume is 8 × 2 = 16 cm³."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "8 × 2 = 16 cm³."
+  ],
+  "answer": "1 layer is 8 cubes. The volume is 16 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We find: a volume Tariq's shape could be.",
+  "steps": [
+   "Tariq's shape is greater than B: more than 12 cm³.",
+   "It is less than A: less than 18 cm³.",
+   "12 and 18 do not fit. Look for the numbers between them.",
+   "So it could be 13, 14, 15, 16 or 17 cm³. Write one, for example 15 cm³."
+  ],
+  "why": "The number must be greater than 12 and less than 18 at the same time.",
+  "say": [
+   "Greater than 12.",
+   "Less than 18.",
+   "It could be 15 cm³."
+  ],
+  "answer": "Tariq's shape could be 13, 14, 15, 16 or 17 cm³.",
+  "pic": {
+   "fp": "cu1cyh",
+   "make": [
+    ["Build A with 18 cubes. Build B with 12 cubes. Each cube is 1 cm³.", {"k": "own", "marks": []}],
+    ["Put the cubes of A in a row. Put the cubes of B in a row.", {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 17, "18 cubes"]]}, {"lab": "B", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 11, "12 cubes"]]}]}],
+    ["Make Tariq's row. Start with 12 cubes, the same as B.", {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 17, "18 cubes"]]}, {"lab": "Tariq", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [6, "?", "w", "d"]], "under": [[0, 11, "12 cubes"]]}]}],
+    ["Add some cubes. Stop before the row is as long as A. Count your cubes.", {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 17, "18 cubes"]]}, {"lab": "Tariq", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [6, "?", "w", "d"]], "under": [[0, 11, "12 cubes"]]}]}]
+   ],
+   "see": [
+    ["Look at A and B. A is 18 cm³. B is 12 cm³. Tariq's shape is not in the picture.", {"k": "own"}],
+    ["B is 12 cm³. Tariq's shape is greater than B. Look to the right of 12.", [{"k": "own", "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 12, 18, 20], "pts": [[12, "B", "g"]]}]],
+    ["A is 18 cm³. Tariq's shape is less than A. Look to the left of 18.", [{"k": "own", "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 12, 18, 20], "pts": [[12, "B", "g"], [18, "A", "o"]]}]],
+    ["Color the part between B and A. 12 and 18 are not in it.", [{"k": "own", "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 12, 18, 20], "pts": [[12, "B", "g"], [18, "A", "o"]], "shade": [[12, 18, "y"]]}]],
+    ["So choose one mark between 12 and 18. Write the number with cm³.", [{"k": "own", "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 12, 18, 20], "pts": [[12, "B", "g"], [18, "A", "o"]], "shade": [[12, 18, "y"]]}]]
+   ]
+  },
+  "note": "Many answers are possible: 13, 14, 15, 16 or 17 cm³. A decimal between 12 and 18 is also right."
+ },
+ "exit-1": {
+  "goal": "We find: the volume of 3 layers of 4 cubes.",
+  "steps": [
+   "1 layer is 4 cubes.",
+   "There are 3 layers. Every layer is the same.",
+   "Multiply: 4 × 3.",
+   "So 4 × 3 = 12. The volume is 12 cm³."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "Every layer is the same.",
+   "3 layers of 4 cubes.",
+   "The volume is 12 cm³."
+  ],
+  "answer": "The volume is 12 cm³.",
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "fill": 1, "t": "1 layer: 4 cubes"}, {"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "fill": 3, "t": "3 layers of 4"}, [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "fill": 3}, {"k": "eq", "rows": ["4 × 3 = ?"]}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "fill": 3}, {"k": "eq", "rows": ["4 × 3 = 12"]}]]
+ },
+ "youdo-4": {
+  "goal": "We find: the volume in cubic inches.",
+  "steps": [
+   "Look at the top layer: 3 rows of 4 cubes.",
+   "1 layer: 4 × 3 = 12 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cubic inches."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "12 × 2 = 24 cubic inches."
+  ],
+  "answer": "The volume is 24 cubic inches.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 lengths in cm for a box of 24 cm³.",
+  "steps": [
+   "Volume is length × width × height.",
+   "Pick 2 lengths for the bottom layer: 4 × 3 = 12.",
+   "Find the height: 12 × ? = 24.",
+   "So 4 × 3 × 2 = 24. The lengths can be 4 cm, 3 cm and 2 cm."
+  ],
+  "why": "The bottom layer times the number of layers gives all the cubes.",
+  "say": [
+   "Length times width is 1 layer.",
+   "Then I multiply by the height."
+  ],
+  "answer": "The box can be 4 cm, 3 cm and 2 cm: 4 × 3 × 2 = 24.",
+  "pic": {
+   "fp": "1i1jg1v",
+   "make": [
+    ["Take 24 cubes. Each cube is 1 cm³.", {"k": "arr", "r": 2, "c": 12, "as": "cube"}],
+    ["Make 1 flat layer. Here is a layer of 6 by 2: 12 cubes.", {"k": "box", "l": 6, "w": 2, "h": 1, "cubes": true, "labs": ["6", "2", ""]}],
+    ["Put more layers on top until all 24 cubes are used. How high is your box?", {"k": "box", "l": 6, "w": 2, "h": 2, "cubes": true, "labs": ["6", "2", "?"]}],
+    ["Now start with a new layer of 8 cubes. Make a different box with the 24 cubes.", {"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "labs": ["4", "2", ""]}]
+   ],
+   "see": [
+    ["Draw a box. It needs 3 lengths: length, width and height.", {"k": "box", "l": 4, "w": 3, "h": 2, "labs": ["length", "width", "height"]}],
+    ["Fill the box with cubes of 1 cm³. All 3 lengths multiply to make 24.", {"k": "eq", "rows": ["length × width × height", "? × ? × ? = 24"]}],
+    ["Pick a bottom layer. This one is 4 by 3: 4 × 3 = 12 cubes.", {"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "labs": ["4 cm", "3 cm", ""]}],
+    ["Add layers of 12 until there are 24 cubes. How many layers is that?", {"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "labs": ["4 cm", "3 cm", "?"]}],
+    ["So write your 3 lengths. Multiply them to check that they make 24.", {"k": "eq", "rows": ["? × ? × ? = 24"]}]
+   ]
+  },
+  "note": "Many answers: any 3 lengths that multiply to 24, such as 6 × 2 × 2, 8 × 3 × 1 or 24 × 1 × 1."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 6 × 4.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 6 × 4 = 24. The area is 24 cm²."
+  ],
+  "why": "4 rows of 6 squares is 6 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 cm²."
+  ],
+  "answer": "The area is 24 cm².",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = 24", "Area = 24 cm²"], "size": 32}]]
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Turn it: 4 × 3 = 3 × 4.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s, 3 times.",
+   "4, 8, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "warm-2": {
+  "goal": "We find: 438 + 275 = .",
+  "steps": [
+   "Write 438 over 275, ones under ones.",
+   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten: 3 ones left.",
+   "Tens: 3 + 7 + the exchanged 1 = 11.",
+   "Exchange 10 tens for 1 hundred: 1 ten left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 438 + 275 = 713."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 13. Exchange 10.",
+   "Tens: 11. Exchange 10.",
+   "438 + 275 = 713."
+  ],
+  "answer": "438 + 275 = 713."
+ },
+ "pre-1": {
+  "goal": "We find: how many cubes are in the tower.",
+  "steps": [
+   "Start at the bottom cube. Touch each cube once as you count it.",
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4. There are 4 cubes in the tower."
+  ],
+  "why": "Each cube gets one number. Then every cube is counted one time.",
+  "say": [
+   "I touch each cube once.",
+   "One number for each cube.",
+   "There are 4 cubes in the tower."
+  ],
+  "answer": "4 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, −3 or −7.",
+  "steps": [
+   "Find −3 and −7 on the number line.",
+   "Further right is greater. Point to the number further right.",
+   "So −3 is further right. Circle −3."
+  ],
+  "why": "On the number line, numbers further right are greater, even below 0.",
+  "say": [
+   "Further right is greater.",
+   "−3 is further right.",
+   "Circle −3."
+  ],
+  "answer": "−3",
+  "keep": [-1, 0, [{"k": "line", "lo": -8, "hi": 1, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [-7, "−7", "b"]]}, {"k": "gk", "p": [["t", "further right is greater →", "b", 26]]}], [{"k": "line", "lo": -8, "hi": 1, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [-7, "−7", "b"]], "ring": [-3]}, {"k": "gk", "p": [["opt", [["−3", "now"], "−7"], {"per": 2}]]}]]
+ },
+ "pre-0": {
+  "goal": "We decide: how 8 and 12 compare.",
+  "steps": [
+   "8 is on the left of 12 on the number line.",
+   "The number on the left is less.",
+   "So 8 is less than 12: 8 < 12."
+  ],
+  "why": "The wide side of the sign is next to the greater number.",
+  "say": [
+   "8 is less than 12.",
+   "12 is greater than 8."
+  ],
+  "answer": "8 < 12.",
+  "pic": {
+   "fp": "3762zk",
+   "see": [
+    ["Draw 8 cubes in a row. Draw 12 cubes in a row under them.", {"k": "bar", "rows": [{"lab": "8", "n": [8, 1, "", "o"]}, {"lab": "12", "n": [12, 1, "", "g"]}]}],
+    ["Find 8 and 12 on the number line. The number on the right is greater.", {"k": "line", "lo": 0, "hi": 15, "lab": 1, "pts": [[8, "8", "o"], [12, "12", "g"]]}],
+    ["So write < or >. The wide open side goes next to the greater number.", {"k": "eq", "rows": ["8 ? 12"]}]
+   ]
+  }
+ }
+}

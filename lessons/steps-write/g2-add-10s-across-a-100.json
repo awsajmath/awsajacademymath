@@ -1,0 +1,462 @@
+{
+ "pre-0": {
+  "goal": "We find: 100 − 70.",
+  "steps": [
+   "I know 7 + 3 = 10.",
+   "Then 70 + 30 = 100.",
+   "So 100 − 70 = 30."
+  ],
+  "why": "70 and 30 make 100, so 100 take away 70 is 30.",
+  "say": [
+   "7 + 3 = 10.",
+   "70 + 30 = 100.",
+   "100 − 70 = 30."
+  ],
+  "answer": "100 − 70 = 30."
+ },
+ "ido-0": {
+  "goal": "We find: 270 + 60. Count on 6 tens.",
+  "steps": [
+   "Start at 270.",
+   "Count on 6 tens: 280, 290, 300, 310, 320, 330.",
+   "We went past 300, so the hundreds digit changed too.",
+   "So 270 + 60 = 330."
+  ],
+  "why": "7 tens and 6 tens make 13 tens. 10 tens are 1 hundred, so 3 hundreds 3 tens.",
+  "say": [
+   "I count on 6 tens.",
+   "I go past 300.",
+   "270 + 60 = 330."
+  ],
+  "answer": "270 + 60 = 330."
+ },
+ "ido-1": {
+  "goal": "We find: 583 + 50. Jump past the next hundred.",
+  "steps": [
+   "The next hundred is 600.",
+   "583 needs 20 to get to 603. Split 50 into 20 and 30.",
+   "Jump + 20: 583 + 20 = 603.",
+   "Jump + 30: 603 + 30 = 633.",
+   "So 583 + 50 = 633."
+  ],
+  "why": "20 and 30 make 50, and the jumps go 583, 603, 633.",
+  "say": [
+   "The next hundred is 600.",
+   "Split 50 into 20 and 30.",
+   "583 + 50 = 633."
+  ],
+  "answer": "583 + 50 = 633."
+ },
+ "wedo-0": {
+  "goal": "We find: 380 + 50 with base 10.",
+  "steps": [
+   "Build 380. Add 5 rods.",
+   "8 tens + 5 tens = 13 tens.",
+   "Exchange 10 tens for 1 hundred. Now 4 hundreds and 3 tens.",
+   "So 380 + 50 = 430."
+  ],
+  "why": "13 tens is 1 hundred and 3 tens, so the hundreds digit goes up by 1.",
+  "say": [
+   "10 tens make 1 hundred.",
+   "I exchange 10 tens.",
+   "380 + 50 = 430."
+  ],
+  "answer": "380 + 50 = 430."
+ },
+ "wedo-1": {
+  "goal": "We find: how many tens from 250 to 300.",
+  "steps": [
+   "Start at 250.",
+   "Count on in tens: 260, 270, 280, 290, 300.",
+   "Count each jump of 10.",
+   "So it is 5 tens. 250 + 50 = 300."
+  ],
+  "why": "5 tens and 5 tens make 10 tens, which is 1 hundred.",
+  "say": [
+   "5 tens and 5 tens.",
+   "250 + 50 = 300.",
+   "It is 5 tens."
+  ],
+  "answer": "It is 5 tens from 250 to 300.",
+  "pic": {
+   "fp": "1xrhf6f",
+   "make": [
+    ["Build 250: 2 flats and 5 rods.", {"k": "gk", "p": [["b10", 2, 5, 0, {"lab": "250"}]]}],
+    ["Add 1 rod. How many now?", {"k": "gk", "p": [["b10", 2, 5, 0, {"a": [0, 1, 0], "lab": "?"}]]}],
+    ["Now you have 260.", {"k": "gk", "p": [["b10", 2, 5, 0, {"a": [0, 1, 0], "lab": "260"}]]}],
+    ["Add 1 more rod. How many now?", {"k": "gk", "p": [["b10", 2, 5, 0, {"a": [0, 2, 0], "lab": "?"}]]}],
+    ["Now you have 270. Keep adding rods until you get to 300. Count the rods you added.", {"k": "gk", "p": [["b10", 2, 5, 0, {"a": [0, 2, 0], "lab": "270, ... 300"}]]}]
+   ],
+   "see": [
+    ["Look at the track. Start at 250. Stop at 300.", {"k": "own", "marks": [["ring", 5, 5, 50, 44], ["ring", 275, 5, 50, 44]], "crop": [-6, -62, 342, 120]}],
+    ["Jump from 250 to 260. This is 1 ten.", {"k": "own", "marks": [["path", "M30,0 Q57.0,-48 84,0", "g"], ["path", "M73.0,-9 L84,0 L86.0,-13", "g"], ["t", 57.0, -37, "+10", "g", 20]], "crop": [-6, -62, 342, 120]}],
+    ["Jump again, from 260 to 270. This is 2 tens.", {"k": "own", "marks": [["path", "M30,0 Q57.0,-48 84,0", "g"], ["path", "M73.0,-9 L84,0 L86.0,-13", "g"], ["t", 57.0, -37, "+10", "g", 20], ["path", "M84,0 Q111.0,-48 138,0", "g"], ["path", "M127.0,-9 L138,0 L140.0,-13", "g"], ["t", 111.0, -37, "+10", "g", 20]], "crop": [-6, -62, 342, 120]}],
+    ["So keep jumping to 300. Write how many tens.", {"k": "own", "marks": [["path", "M30,0 Q57.0,-48 84,0", "g"], ["path", "M73.0,-9 L84,0 L86.0,-13", "g"], ["t", 57.0, -37, "+10", "g", 20], ["path", "M84,0 Q111.0,-48 138,0", "g"], ["path", "M127.0,-9 L138,0 L140.0,-13", "g"], ["t", 111.0, -37, "+10", "g", 20], ["t", 246, -30, "?", "r", 30]], "crop": [-6, -62, 342, 120]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 5, 5, 50, 44], ["ring", 275, 5, 50, 44]], "crop": [-6, -62, 342, 156]},
+    {"k": "own", "marks": [["path", "M30,0 Q57.0,-48 84,0", "g"], ["path", "M73.0,-9 L84,0 L86.0,-13", "g"], ["t", 57.0, -37, "+10", "g", 20], ["path", "M84,0 Q111.0,-48 138,0", "g"], ["path", "M127.0,-9 L138,0 L140.0,-13", "g"], ["t", 111.0, -37, "+10", "g", 20]], "crop": [-6, -62, 342, 156]},
+    {"k": "own", "marks": [["path", "M30,0 Q57,-48 84,0", "g"], ["path", "M73,-9 L84,0 L86,-13", "g"], ["t", 57, -37, "+10", "g", 20], ["path", "M84,0 Q111,-48 138,0", "g"], ["path", "M127,-9 L138,0 L140,-13", "g"], ["t", 111, -37, "+10", "g", 20], ["path", "M138,0 Q165,-48 192,0", "g"], ["path", "M181,-9 L192,0 L194,-13", "g"], ["t", 165, -37, "+10", "g", 20], ["path", "M192,0 Q219,-48 246,0", "g"], ["path", "M235,-9 L246,0 L248,-13", "g"], ["t", 219, -37, "+10", "g", 20], ["path", "M246,0 Q273,-48 300,0", "g"], ["path", "M289,-9 L300,0 L302,-13", "g"], ["t", 273, -37, "+10", "g", 20], ["t", 165, 76, "?", "r", 28]], "crop": [-6, -62, 342, 156]},
+    {"k": "own", "marks": [["path", "M30,0 Q57,-48 84,0", "g"], ["path", "M73,-9 L84,0 L86,-13", "g"], ["t", 57, -37, "+10", "g", 20], ["path", "M84,0 Q111,-48 138,0", "g"], ["path", "M127,-9 L138,0 L140,-13", "g"], ["t", 111, -37, "+10", "g", 20], ["path", "M138,0 Q165,-48 192,0", "g"], ["path", "M181,-9 L192,0 L194,-13", "g"], ["t", 165, -37, "+10", "g", 20], ["path", "M192,0 Q219,-48 246,0", "g"], ["path", "M235,-9 L246,0 L248,-13", "g"], ["t", 219, -37, "+10", "g", 20], ["path", "M246,0 Q273,-48 300,0", "g"], ["path", "M289,-9 L300,0 L302,-13", "g"], ["t", 273, -37, "+10", "g", 20], ["t", 165, 76, "5 tens", "b", 28]], "crop": [-6, -62, 342, 156]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the missing number in 465 + ? = 525.",
+  "steps": [
+   "Start at 465. Jump on 40 to 505.",
+   "Jump on 20 to 525.",
+   "Put the two jumps together.",
+   "So 40 + 20 = 60. The missing number is 60."
+  ],
+  "why": "The jumps 40 and 20 take 465 to 525.",
+  "say": [
+   "465 + 40 = 505.",
+   "505 + 20 = 525.",
+   "40 + 20 = 60."
+  ],
+  "answer": "The missing number is 60. 465 + 60 = 525.",
+  "pic": {
+   "fp": "10rnj4c",
+   "make": [
+    ["Build 465: 4 flats, 6 rods and 5 cubes.", {"k": "gk", "p": [["b10", 4, 6, 5, {"lab": "465"}]]}],
+    ["Add 4 rods. How many now?", {"k": "gk", "p": [["b10", 4, 6, 5, {"a": [0, 4, 0], "lab": "?"}]]}],
+    ["Now there are 10 rods. This is 505.", {"k": "gk", "p": [["b10", 4, 6, 5, {"a": [0, 4, 0], "lab": "505"}]]}],
+    ["Exchange 10 rods for 1 flat. The number is still 505.", {"k": "gk", "p": [["b10", 4, 0, 5, {"a": [1, 0, 0], "lab": "505"}]]}],
+    ["Add 2 rods. This is 525. How many rods did you add in all?", {"k": "gk", "p": [["b10", 5, 0, 5, {"a": [0, 2, 0], "lab": "525"}]]}]
+   ],
+   "see": [
+    ["Look at the line. It starts at 465 and stops at 525.", {"k": "own", "marks": [["ring", 8, 96, 64, 36], ["ring", 328, 96, 64, 36]]}],
+    ["The first jump goes from 465 to 505. It is 40.", {"k": "own", "marks": [["ring", 114, -10, 66, 34]], "crop": [0, -14, 400, 152]}],
+    ["The next jump goes from 505 to 525. It is 20.", {"k": "own", "marks": [["ring", 274, -8, 66, 34]], "crop": [0, -14, 400, 152]}],
+    ["So add the two jumps. Write the missing number.", [{"k": "own"}, {"k": "eq", "rows": ["40 + 20 = ?", "465 + ? = 525"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 271 + 50, and if Amir is always correct.",
+  "steps": [
+   "50 is 5 tens. 7 tens + 5 tens = 12 tens.",
+   "Exchange 10 tens for 1 hundred.",
+   "Now 3 hundreds, 2 tens and 1 one.",
+   "The hundreds changed too, so Amir is not always correct.",
+   "So 271 + 50 = 321. Circle No."
+  ],
+  "why": "12 tens is 1 hundred and 2 tens, so the hundreds digit changes too.",
+  "say": [
+   "12 tens: I exchange 10 tens.",
+   "The hundreds change.",
+   "271 + 50 = 321.",
+   "Amir is not right."
+  ],
+  "answer": "271 + 50 = 321. No, Amir is not always correct."
+ },
+ "youdo-0": {
+  "goal": "We find: 261 + 50 with base 10.",
+  "steps": [
+   "Build 261. Add 5 rods.",
+   "6 tens + 5 tens = 11 tens.",
+   "Exchange 10 tens for 1 hundred.",
+   "Now 3 hundreds, 1 ten and 1 one.",
+   "So 261 + 50 = 311."
+  ],
+  "why": "11 tens is 1 hundred and 1 ten, so the hundreds digit goes up by 1.",
+  "say": [
+   "6 tens and 5 tens.",
+   "That makes 11 tens.",
+   "I exchange 10 tens.",
+   "261 + 50 = 311."
+  ],
+  "answer": "261 + 50 = 311."
+ },
+ "youdo-3": {
+  "goal": "We find: 384 + 60 on the number line.",
+  "steps": [
+   "384 needs 2 tens to get past 400: 404.",
+   "60 is 20 and 40.",
+   "Jump + 20: 384 to 404.",
+   "Jump + 40: 404 to 444.",
+   "So 384 + 60 = 444."
+  ],
+  "why": "The jumps 20 and 40 make 60, and they go 384, 404, 444.",
+  "say": [
+   "60 is 20 and 40.",
+   "384 + 20 = 404.",
+   "404 + 40 = 444."
+  ],
+  "answer": "384 + 60 = 444."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing digit in 772 + ?0 = 812.",
+  "steps": [
+   "Mark 772 and 812 on a number line.",
+   "Jump in tens from 772. Stop at 812.",
+   "Count the jumps. How many tens is that?",
+   "So circle 4. 772 + 40 = 812."
+  ],
+  "why": "4 jumps of 10 is 40, so the missing digit is 4.",
+  "say": [
+   "Jump in tens.",
+   "4 jumps of 10 is 40.",
+   "The digit is 4."
+  ],
+  "answer": "The missing digit is 4. 772 + 40 = 812.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 772, 812, 10, {"m": {"772": "r", "812": "b"}, "j": [[772, 782, "+10", 1], [782, 792, "+10", 1], [792, 802, "+10", 1], [802, 812, "+10", 1]]}], ["eq", "772 + [4]0 = 812", 34], ["opt", ["3", ["4", "now"], "5"]]]}]
+ },
+ "exit-0": {
+  "goal": "We find: 376 + 50 on the number line.",
+  "steps": [
+   "Start at 376. It needs 3 tens to get past 400.",
+   "Split 50 into 30 and 20.",
+   "Jump + 30: 376 to 406.",
+   "Jump + 20 from 406. Where do you land?",
+   "So 376 + 50 = 426."
+  ],
+  "why": "The jumps 30 and 20 make 50, and they go 376, 406, 426.",
+  "say": [
+   "50 is 30 and 20.",
+   "376 + 30 = 406.",
+   "406 + 20 = 426."
+  ],
+  "answer": "376 + 50 = 426.",
+  "note": "Exit answer key is empty; 426 is from the guide.",
+  "keep": [{"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"]]}, {"k": "gk", "p": [["pw", "50", ["30", "20"]]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"]], "jumps": [[376, 406, "+30"]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"], [426, "?"]], "jumps": [[376, 406, "+30"], [406, 426, "+20"]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"], [426, "426", "g"]], "jumps": [[376, 406, "+30"], [406, 426, "+20"]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: the next number after 470, 480, 490.",
+  "steps": [
+   "The numbers go up 10 each time.",
+   "Find 10 more than 490.",
+   "9 tens and 1 ten make 10 tens. Exchange 10 tens for 1 hundred.",
+   "Look at 491, 500 and 4100.",
+   "So circle 500."
+  ],
+  "why": "10 more than 490 is 5 hundreds, 0 tens: 500.",
+  "say": [
+   "Count in 10s.",
+   "470, 480, 490, 500.",
+   "The next number is 500."
+  ],
+  "answer": "The next number is 500.",
+  "pic": {
+   "fp": "7hgcv",
+   "make": [
+    ["Build 490: 4 flats and 9 rods.", {"k": "gk", "p": [["b10", 4, 9, 0, {"lab": "490"}]]}],
+    ["Add 1 rod. How many rods now?", {"k": "gk", "p": [["b10", 4, 9, 0, {"a": [0, 1, 0], "lab": "4 flats, ? rods"}]]}],
+    ["Now there are 10 rods.", {"k": "gk", "p": [["b10", 4, 9, 0, {"a": [0, 1, 0], "lab": "4 flats, 10 rods"}]]}],
+    ["Exchange 10 rods for 1 flat. How many flats do you have now?", [{"k": "gk", "p": [["b10", 4, 9, 0, {"a": [0, 1, 0]}]]}, {"k": "eq", "rows": ["10 rods = 1 flat"]}]]
+   ],
+   "see": [
+    ["Read the track: 470, 480, 490. Each number is 10 more.", {"k": "own"}],
+    ["Look at the tens: 7, 8, 9. The next number has 1 more ten.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "H T O", "rows": ["470", "480", "490"], "hl": ["T"]}]],
+    ["Put 1 more ten with the 9 tens. How many tens?", [{"k": "own", "h": 120, "marks": [["ring", 129, 5, 58, 46]]}, {"k": "gk", "p": [["row", ["b10", 4, 9, 0, {"lab": "490"}], ["b10", 0, 1, 0, {"lab": "+10"}]], ["eq", "9 tens + 1 ten = [?] tens", 30]]}]],
+    ["9 tens and 1 ten make 10 tens. 10 tens make 1 hundred.", [{"k": "own", "h": 120, "marks": [["ring", 129, 5, 58, 46]]}, {"k": "gk", "p": [["row", ["b10", 4, 9, 0, {"lab": "490"}], ["b10", 0, 1, 0, {"lab": "+10"}]], ["eq", "9 tens + 1 ten = [10] tens", 30]]}]],
+    ["So look at the choices. Circle the number that is 10 more than 490.", [{"k": "own"}, {"k": "cards", "items": ["491", "500", "4100"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 560 + 90 on the number line.",
+  "steps": [
+   "560 needs 4 tens to get to 600.",
+   "90 is 40 and 50.",
+   "Jump + 40: 560 to 600.",
+   "Jump + 50: 600 to 650.",
+   "So 560 + 90 = 650."
+  ],
+  "why": "The jumps 40 and 50 make 90, and they go 560, 600, 650.",
+  "say": [
+   "90 is 40 and 50.",
+   "560 + 40 = 600.",
+   "600 + 50 = 650."
+  ],
+  "answer": "560 + 90 = 650."
+ },
+ "youdo-4": {
+  "goal": "We find: 452 + 70 with the place value chart.",
+  "steps": [
+   "70 is 7 tens.",
+   "5 tens + 7 tens = 12 tens.",
+   "Exchange 10 tens for 1 hundred.",
+   "Now 5 hundreds, 2 tens and 2 ones.",
+   "So 452 + 70 = 522."
+  ],
+  "why": "12 tens is 1 hundred and 2 tens, so the hundreds digit goes up by 1.",
+  "say": [
+   "5 tens and 7 tens.",
+   "That makes 12 tens.",
+   "I exchange 10 tens.",
+   "452 + 70 = 522."
+  ],
+  "answer": "452 + 70 = 522."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing number in 610 + ? = 700.",
+  "steps": [
+   "Mark 610 and 700 on a number line. Each step is 10.",
+   "Jump in tens from 610 to 700. Count the jumps.",
+   "There are 9 jumps of 10. How much is 9 tens?",
+   "So circle 90. 610 + 90 = 700."
+  ],
+  "why": "9 jumps of 10 is 90.",
+  "say": [
+   "Jump in tens.",
+   "9 jumps of 10 is 90.",
+   "610 + 90 = 700."
+  ],
+  "answer": "The missing number is 90.",
+  "keep": [0, 1, 3, {"k": "gk", "p": [["nl", 610, 700, 10, {"m": {"610": "r", "700": "b"}, "j": [[610, 620, "", 1], [620, 630, "", 1], [630, 640, "", 1], [640, 650, "", 1], [650, 660, "", 1], [660, 670, "", 1], [670, 680, "", 1], [680, 690, "", 1], [690, 700, "", 1]]}], ["eq", "610 + [90] = 700", 34], ["opt", ["9", ["90", "now"], "100"]]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: how many liters are in the tank now.",
+  "steps": [
+   "The tank has 175 liters.",
+   "Ali pours in 40: 175 + 40 = 215.",
+   "Sara pours in 50: 215 + 50 = 265.",
+   "So there are 265 liters now."
+  ],
+  "why": "We add 40, then 50, to 175: 175, 215, 265.",
+  "say": [
+   "175 + 40 = 215.",
+   "215 + 50 = 265.",
+   "There are 265 liters."
+  ],
+  "answer": "There are 265 liters now."
+ },
+ "exit-1": {
+  "goal": "We find: 568 + 70, and which digits changed.",
+  "steps": [
+   "70 is 7 tens. 6 tens + 7 tens = 13 tens.",
+   "Exchange 10 tens for 1 hundred.",
+   "Now 6 hundreds, 3 tens and 8 ones.",
+   "The tens and the hundreds changed.",
+   "So 568 + 70 = 638. Circle the tens and the hundreds."
+  ],
+  "why": "13 tens is 1 hundred and 3 tens, so both the tens and hundreds digits change.",
+  "say": [
+   "6 tens and 7 tens: 13 tens.",
+   "568 + 70 = 638.",
+   "The tens and hundreds change."
+  ],
+  "answer": "568 + 70 = 638. The tens and the hundreds changed."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 9 = ?",
+  "steps": [
+   "Start at 9, the bigger number.",
+   "9 and 1 make 10. 7 is 1 and 6.",
+   "10 and 6 more is 16.",
+   "So 7 + 9 = 16."
+  ],
+  "why": "We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "9 and 1 make 10.",
+   "7 is 1 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "7 + 9 = 16."
+ },
+ "warm-1": {
+  "goal": "We decide: is 1 half or 1 fourth (quarter) shaded?",
+  "steps": [
+   "Count all the equal parts: 2. They are halves.",
+   "Count the shaded parts: 1.",
+   "So 1 half (1/2) is shaded. Circle 1 half."
+  ],
+  "why": "There are 2 equal parts, not 4, and 1 is shaded: 1 half.",
+  "say": [
+   "2 equal parts are halves.",
+   "1 part is shaded.",
+   "It is 1 half."
+  ],
+  "answer": "1 half is shaded."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 9. That is the hour.",
+   "So the time is 9 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 9 o’clock."
+  ],
+  "answer": "The time is 9 o’clock."
+ },
+ "warm-3": {
+  "goal": "We find: the next number when we count in 3s.",
+  "steps": [
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "Each number is 3 more.",
+   "So 18 + 3 = 21. Write 21."
+  ],
+  "why": "When we count in 3s, we add 3 each time.",
+  "say": [
+   "Count in 3s.",
+   "12, 15, 18, 21.",
+   "18 and 3 more is 21."
+  ],
+  "answer": "The next number is 21.",
+  "pic": {
+   "fp": "ztl16r",
+   "see": [
+    ["Read the numbers: 12, 15, 18. One box is empty.", {"k": "own", "marks": [["ring", 215, 5, 66, 56]]}],
+    ["Jump from 12 to 15, then to 18. Each jump is 3 more.", {"k": "own", "marks": [["path", "M38,0 Q73.0,-48 108,0", "g"], ["path", "M97,-9 L108,0 L110,-13", "g"], ["t", 73.0, -37.0, "+3", "g", 18], ["path", "M108,0 Q143.0,-48 178,0", "g"], ["path", "M167,-9 L178,0 L180,-13", "g"], ["t", 143.0, -37.0, "+3", "g", 18]], "crop": [-6, -56, 298, 126]}],
+    ["So draw 1 more jump of 3 from 18. Write the number.", {"k": "own", "marks": [["path", "M38,0 Q73.0,-48 108,0", "g"], ["path", "M97,-9 L108,0 L110,-13", "g"], ["t", 73.0, -37.0, "+3", "g", 18], ["path", "M108,0 Q143.0,-48 178,0", "g"], ["path", "M167,-9 L178,0 L180,-13", "g"], ["t", 143.0, -37.0, "+3", "g", 18], ["ring", 145, 5, 66, 56], ["t", 248, 33, "?", "r", 28]], "crop": [-6, -56, 298, 126]}]
+   ]
+  },
+  "fill": ["21"]
+ },
+ "pre-1": {
+  "goal": "We find: the next two numbers when we count in 10s.",
+  "steps": [
+   "280 + 10 = 290.",
+   "9 tens and 1 ten make 10 tens. That is 1 more hundred.",
+   "Add 10 to 290. Then add 10 again.",
+   "So the numbers are 300 and 310."
+  ],
+  "why": "10 tens make 1 hundred, and we go into the next hundred.",
+  "say": [
+   "Count in 10s.",
+   "280, 290, 300, 310.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "The missing numbers are 300 and 310.",
+  "pic": {
+   "fp": "1golawb",
+   "see": [
+    ["Read 280, 290. Each number is 10 more.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-48 114,0", "g"], ["path", "M103,-9 L114,0 L116,-13", "g"], ["t", 77.0, -37.0, "+10", "g", 18]], "crop": [-6, -56, 314, 126]}],
+    ["290 has 9 tens. Add 1 more ten. Now there are 10 tens. 10 tens make 1 hundred.", [{"k": "own", "h": 120, "marks": [["path", "M40,0 Q77.0,-48 114,0", "g"], ["path", "M103,-9 L114,0 L116,-13", "g"], ["t", 77.0, -37.0, "+10", "g", 18], ["ring", 79, 5, 70, 58]], "crop": [-6, -56, 314, 126]}, {"k": "gk", "p": [["row", ["b10", 2, 9, 0, {"lab": "290"}], ["b10", 0, 1, 0, {"lab": "+10"}]]]}]],
+    ["So write the next number. Then jump 10 more and write the last number.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-48 114,0", "g"], ["path", "M103,-9 L114,0 L116,-13", "g"], ["t", 77.0, -37.0, "+10", "g", 18], ["path", "M114,0 Q151.0,-48 188,0", "g"], ["path", "M177,-9 L188,0 L190,-13", "g"], ["t", 151.0, -37.0, "+10", "g", 18], ["path", "M188,0 Q225.0,-48 262,0", "g"], ["path", "M251,-9 L262,0 L264,-13", "g"], ["t", 225.0, -37.0, "+10", "g", 18], ["t", 188, 34, "?", "r", 28], ["t", 262, 34, "?", "r", 28]], "crop": [-6, -56, 314, 126]}]
+   ]
+  },
+  "fill": ["300", "310"]
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 50.",
+  "steps": [
+   "The whole is 50. One part is 20.",
+   "50 is 5 tens. 20 is 2 tens.",
+   "So 50 − 20 = 30. The other part is 30."
+  ],
+  "why": "The two parts together make the whole: 20 + 30 = 50.",
+  "say": [
+   "The whole is 50.",
+   "One part is 20.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 is 20 and 30.",
+  "pic": {
+   "fp": "4gp0qa",
+   "see": [
+    ["The whole is 50. One part is 20. The other part is empty.", {"k": "own", "marks": [["ring", 80, 80, 64, 64]]}],
+    ["50 is 5 tens. 20 is 2 tens.", [{"k": "own", "h": 150, "marks": [["ring", 41, 2, 64, 64], ["ring", 2, 80, 64, 64]], "crop": [-4, -4, 154, 154]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], {"gap": 60}], ["row", ["b10", 0, 2, 0, {"lab": "20"}], {"gap": 60}]]}]],
+    ["So take 2 tens from 5 tens. Write the other part.", {"k": "own", "marks": [["t", 112, 112, "?", "r", 30]]}]
+   ]
+  },
+  "fill": ["30"]
+ }
+}

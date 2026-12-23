@@ -56,7 +56,7 @@ L = dict(
         stem="The ___ has greater priority, so I do it first.",
     ),
     ido=[
-        dict(prompt="Dexter has 6 bags of 5 apples. Dexter adds 1 more apple to each bag. How many apples?",
+        dict(prompt="Dhiyab has 6 bags of 5 apples. Dhiyab adds 1 more apple to each bag. How many apples?",
              svg=hstack(counters(6, [(5, RED_C), (1, BLUE_C)], r=11, gap=27), expr("6 × (5 + 1)", steps=True), gap=24),
              work=f'<p class="frame">6 × (5 + 1) = {SBOX}</p>', a="36. (Not 6 × 5 + 1 = 31: that adds only 1 apple.)",
              notes="Show the counters: 6 rows, each 5 red and 1 blue. SAY: 'Each bag gets 1 more, so each bag has 5 + 1.' Write 6 × (5 + 1). 'Brackets first: 5 + 1 = 6. Then 6 × 6 = 36.' Contrast: 6 × 5 + 1 = 31 adds only ONE apple. 'The brackets change the answer.'"),
@@ -74,11 +74,11 @@ L = dict(
              notes="Partner A writes 1 and 2 in the circles (brackets first). Partner B works it out: 2 + 1 = 3, then 3 × 3 = 9. Say: 'Brackets come first, so I do 2 + 1.'"),
         dict(prompt="Number the steps. Then work it out.", svg=Q("20 − 12 ÷ 4"), work="", a="Step 1: 12 ÷ 4 = 3. Step 2: 20 − 3 = 17.",
              notes="ASK: '÷ or − first?' (÷ has greater priority). 12 ÷ 4 = 3, then 20 − 3 = 17. Watch for 20 − 12 = 8, 8 ÷ 4 = 2."),
-        dict(prompt="Tiny says 10 + 6 × 2 = 32. Is Tiny correct? Add brackets to make 32.",
+        dict(prompt="Lulwa says 10 + 6 × 2 = 32. Is Lulwa correct? Add brackets to make 32.",
              svg=_w(expr("10 + 6 × 2", step_nums=ops_blank("10 + 6 × 2"))),
              work=f'{choices(["Yes", "No"])}<p class="frame">10 + 6 × 2 = {SBOX}</p><p class="frame">Brackets: 10 + 6 × 2 = 32</p>',
              a="No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
-             notes="ASK: 'Which is higher on the pyramid, + or ×?' Do 6 × 2 first: 12, then 10 + 12 = 22. Tiny worked left to right. 'Where do brackets make 32?' (10 + 6) × 2 = 16 × 2 = 32. Students draw the blue brackets."),
+             notes="ASK: 'Which is higher on the pyramid, + or ×?' Do 6 × 2 first: 12, then 10 + 12 = 22. Lulwa worked left to right. 'Where do brackets make 32?' (10 + 6) × 2 = 16 × 2 = 32. Students draw the blue brackets."),
         dict(prompt="+ and − are on the same level. Work left to right.", svg=Q("10 − 3 + 4"), work="", a="Step 1: 10 − 3 = 7. Step 2: 7 + 4 = 11.",
              notes="SAY: '+ and − share a level. Same level: left to right.' 10 − 3 = 7, then 7 + 4 = 11. Watch for 3 + 4 = 7 first, giving 3 (thinking + always comes before −)."),
     ],
@@ -93,11 +93,11 @@ L = dict(
         dict(stars=2, prompt="Draw brackets to make each one correct.",
              svg=_w(vstack(expr("100 − 100 ÷ 10 = 0", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18)),
              work="", a="(100 − 100) ÷ 10 = 0; (3 + 2) × 4 = 20"),
-        dict(stars=3, prompt="Annie has 35 stickers. Annie gives 3 friends 7 stickers each. Write one calculation. How many are left?",
-             work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Annie has {SBOX} left.</p>',
+        dict(stars=3, prompt="Amna has 35 stickers. Amna gives 3 friends 7 stickers each. Write one calculation. How many are left?",
+             work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Amna has {SBOX} left.</p>',
              a="35 − 3 × 7 = 35 − 21 = 14"),
-        dict(stars=3, prompt="Dora has QR 100. Dora is given QR 25 more. Then Dora buys 7 books for QR 5 each. Write one calculation. How much is left?",
-             work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Dora has ${SBOX} left.</p>',
+        dict(stars=3, prompt="Dana has QR 100. Dana is given QR 25 more. Then Dana buys 7 books for QR 5 each. Write one calculation. How much is left?",
+             work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Dana has ${SBOX} left.</p>',
              a="100 + 25 − 7 × 5 = 125 − 35 = QR 90"),
     ],
     exit=[
@@ -120,15 +120,15 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = a way to work something out (+ − × ÷)</li><li><b>priority</b> = do it first</li><li><b>brackets</b> = do this part first</li></ul>
 <h4>Teacher words</h4><ul><li>“Which operation has greater priority?”</li><li>“Look at the pyramid. What is highest here?”</li><li>“Number the steps under the signs.”</li><li>“Do the brackets change the answer? Prove it.”</li></ul>
 <h4>Routine</h4><p>Read it, number the steps (pyramid), work out step 1, rewrite the shorter calculation, solve, say why.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Dexter's apples: 6 × 5 + 1 does not match “1 more in each bag”.</li><li>Brackets: 6 × (5 + 1) = 36 and 6 × 5 + 1 = 31.</li><li>Teach the priority pyramid as the reference.</li><li>Counters: do the highest-priority part first.</li><li>Contrast: 8 − 2 × 3 and (8 − 2) × 3.</li><li>Then insert brackets and word problems.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Dhiyab's apples: 6 × 5 + 1 does not match “1 more in each bag”.</li><li>Brackets: 6 × (5 + 1) = 36 and 6 × 5 + 1 = 31.</li><li>Teach the priority pyramid as the reference.</li><li>Counters: do the highest-priority part first.</li><li>Contrast: 8 − 2 × 3 and (8 − 2) × 3.</li><li>Then insert brackets and word problems.</li></ol>
 <h4>Watch for</h4><ul><li><b>Left to right every time (2 + 5 × 2 = 14):</b> “Which is higher on the pyramid?”</li><li><b>Ignoring brackets:</b> “Brackets are at the top. Do inside first.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A numbers the steps, partner B works them out; swap. Stem: “The ___ has greater priority, so I do it first.”</p>
-<h4>Watch for</h4><ul><li><b>10 + 6 × 2 = 32 (Tiny):</b> do 6 × 2 first: 22.</li><li><b>10 − 3 + 4 = 3:</b> “+ and − share a level. Left to right: 7, then 11.”</li></ul>
+<h4>Watch for</h4><ul><li><b>10 + 6 × 2 = 32 (Lulwa):</b> do 6 × 2 first: 22.</li><li><b>10 − 3 + 4 = 3:</b> “+ and − share a level. Left to right: 7, then 11.”</li></ul>
 <h4>If stuck</h4><p>Forced choice with the pyramid: “× or + first?” Then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students write 1, 2 (3) in the orange circles before calculating.</p>
 <h4>Skip if overloaded</h4><p>Protect: × ÷ before + −, and brackets first, proven with counters. Reduce or skip: the ★★★ word problems until the core order is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>25 + 9 × 13 = 142 (× first). Shows: applies × before +.</li><li>(5 + 5) × 5 = 50. Shows: uses brackets to control the order.</li></ul>
-<h4>Show call</h4><p>Tiny: 4 + 6 × 3 = 30. “Do you agree? How do you make it correct?” (Add brackets: (4 + 6) × 3 = 30; without them = 22.)</p>""",
+<h4>Show call</h4><p>Lulwa: 4 + 6 × 3 = 30. “Do you agree? How do you make it correct?” (Add brackets: (4 + 6) × 3 = 30; without them = 22.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ has greater priority, so I do it first.” · “Brackets come first, so I do ___.”</p><h4>Support</h4><p>Keep a printed priority pyramid on every table. Brackets are always blue.</p>""",
 }
@@ -153,7 +153,7 @@ L["learn_guide"] = _gd(point="Operations have a priority order: brackets, then �
                        student="“The ___ has greater priority, so I do it first.” Rehearse: choral, partner, on your own.",
                        tier2="Keep the pyramid visible beside every calculation. Contrast, don't just tell: 6 × 5 + 1 = 31 beside 6 × (5 + 1) = 36.")
 for p, g in zip(L["ido"], [
-    _gd(point="Brackets show what to do first: each bag gets 1 more, so 6 × (5 + 1).", say="“Does 6 × 5 + 1 match the story? How many apples did Dexter add?”", student="“Brackets come first, so I do 5 + 1.”",
+    _gd(point="Brackets show what to do first: each bag gets 1 more, so 6 × (5 + 1).", say="“Does 6 × 5 + 1 match the story? How many apples did Dhiyab add?”", student="“Brackets come first, so I do 5 + 1.”",
         ell="Pre-teach “each bag”. Point to every row as you say “each”.",
         tier2="Count the blue counters: one in every row.",
         watch="Writing 6 × 5 + 1 = 31. Say: “That adds 1 apple. How many blue counters are there?”",
@@ -174,9 +174,9 @@ for p, g in zip(L["wedo"], [
         ell="Point to ÷ on the pyramid and say “divide is higher”. Frame: “The ÷ has greater priority.”",
         tier2="Ring 12 ÷ 4 and write 3 under it before the next step.",
         watch="20 − 12 = 8, 8 ÷ 4 = 2."),
-    _gd(point="Spot the left-to-right error and fix it with brackets.", say="“Do you agree with Tiny? How can we make 32?”", student="“Tiny is wrong. 6 × 2 is first, so it is 22.”",
-        ell="Frame: “Tiny is wrong because ___ is first.” Partners rehearse.",
-        watch="Agreeing with Tiny (working left to right too). Say: “Check the pyramid. + or × first?”",
+    _gd(point="Spot the left-to-right error and fix it with brackets.", say="“Do you agree with Lulwa? How can we make 32?”", student="“Lulwa is wrong. 6 × 2 is first, so it is 22.”",
+        ell="Frame: “Lulwa is wrong because ___ is first.” Partners rehearse.",
+        watch="Agreeing with Lulwa (working left to right too). Say: “Check the pyramid. + or × first?”",
         reveals="Uses brackets to control the order.", tier2="Counters: 10 blue and 6 × 2 red, then (10 + 6) × 2."),
     _gd(point="+ and − share a level: left to right.", say="“Same level: left to right.”",
         ell="Gesture: finger sweeps left to right. Frame: “+ and − are on the same level, so I go left to right.”",
@@ -264,9 +264,9 @@ L["youdo"][4] = dict(stars=2, prompt="Number the steps. Then work it out.", svg=
 L["youdo"][5] = dict(stars=2, prompt="Draw brackets to make each one correct.",
                      svg=_w(vstack(expr("35 − 27 ÷ 2 = 4", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18)),
                      work="", a="(35 − 27) ÷ 2 = 4; (3 + 2) × 4 = 20")
-L["youdo"][6].update(prompt="Annie has 35 stickers. Annie gives 3 friends 7 stickers each. "
+L["youdo"][6].update(prompt="Amna has 35 stickers. Amna gives 3 friends 7 stickers each. "
                      "Write one calculation. How many stickers are left?", work=True)
-L["youdo"][7].update(prompt="Dora has QR 100. Dora gets QR 25 more. Dora buys 7 books. Each book costs QR 5. "
+L["youdo"][7].update(prompt="Dana has QR 100. Dana gets QR 25 more. Dana buys 7 books. Each book costs QR 5. "
                      "Write one calculation. How much money is left?", work=True, a="100 + 25 − 7 × 5 = 125 − 35 = QR 90")
 
 WARM4 = [
@@ -285,7 +285,7 @@ upgrade(L, {
              tools=[NL(0, 10)]),
     ],
     "ido": [
-        dict(intro="In this problem Dexter adds 1 apple to each bag.", steps=["Each bag has 5 + 1.", "Brackets first: 5 + 1 = 6.", "Then 6 × 6 = 36."],
+        dict(intro="In this problem Dhiyab adds 1 apple to each bag.", steps=["Each bag has 5 + 1.", "Brackets first: 5 + 1 = 6.", "Then 6 × 6 = 36."],
              tools=[ARR(6, 6)]),
         dict(intro="In this problem × and + are in one calculation.", steps=["× is higher on the pyramid.", "Step 1: 5 × 2 = 10.", "Step 2: 2 + 10 = 12."],
              tools=[ARR(2, 5), CNT(12)]),
@@ -295,7 +295,7 @@ upgrade(L, {
     "wedo": [
         dict(intro="In this problem we number the steps with brackets.", steps=["Brackets first: write 1 under +.", "2 + 1 = 3.", "Then 3 × 3 = 9."], tools=[ARR(3, 3)]),
         dict(intro="In this problem ÷ and − are in one calculation.", steps=["÷ is higher: write 1 under ÷.", "12 ÷ 4 = 3.", "Then 20 − 3 = 17."], tools=[NL(0, 20)]),
-        dict(intro="In this problem we check Tiny's answer.", steps=["× first: 6 × 2 = 12.", "10 + 12 = 22, not 32.", "Brackets: (10 + 6) × 2 = 32."], tools=[ARR(2, 16)]),
+        dict(intro="In this problem we check Lulwa's answer.", steps=["× first: 6 × 2 = 12.", "10 + 12 = 22, not 32.", "Brackets: (10 + 6) × 2 = 32."], tools=[ARR(2, 16)]),
         dict(intro="In this problem + and − are on one level.", steps=["Same level: left to right.", "10 − 3 = 7.", "7 + 4 = 11."], tools=[NL(0, 12)]),
     ],
     "youdo": [
@@ -319,8 +319,8 @@ upgrade(L, {
              tell="“Try, then check. Brackets go round the part you want first.”", ell="Frame: “I put brackets round ___ so it is ___.”",
              tier2="Forced choice: “Brackets round 35 − 27, or round 27 ÷ 2?” Then check.",
              watch="Brackets round 27 ÷ 2 (not a whole number). Response: “Work it out. Is it 4?”"),
-        dict(intro="In this problem Annie gives stickers to friends.", tools=[ARR(3, 7)]),
-        dict(intro="In this problem Dora spends riyals on books.",
+        dict(intro="In this problem Amna gives stickers to friends.", tools=[ARR(3, 7)]),
+        dict(intro="In this problem Dana spends riyals on books.",
              steps="1. Start: QR 100. 2. Gets more: + 25. 3. Books: 7 × 5. 4. One calculation: 100 + 25 − 7 × 5. 5. × first: 35. 6. 125 − 35 = QR 90.",
              tell="“Write the story in order. Then use the pyramid. The books cost 7 × 5.”",
              ell="Pre-teach “gets” (+) and “buys” (−). Underline each in the story.",
@@ -479,8 +479,8 @@ _sb(L, {
         [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [27, "?"], "answer": 8}, {"k": "counters", "n": 20, "rows": 5}],
         [{"k": "expression", "expr": "18 − 2 × 6", "steps": True, "model": True}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}, {"k": "numberline", "from": 0, "to": 18, "step": 1, "labels": "all", "jumps": [[18, 6, "− 12"]]}],
         [{"k": "expression", "expr": "4 × 1 + 2", "steps": True, "model": True}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "counters", "n": 12, "rows": 3}],
-        [{"k": "barbuilder", "story": "Annie has 35 stickers. Annie gives 3 friends 7 stickers each. Write one calculation. How many stickers are left?", "target": {"mode": "partwhole", "whole": 35, "parts": [21, "?"], "answer": 14, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [21, "?"], "answer": 14}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}],
-        [{"k": "barbuilder", "story": "Dora has QR 100. Dora gets QR 25 more. Dora buys 7 books. Each book costs QR 5. Write one calculation. How much money is left?", "target": {"mode": "partwhole", "whole": 125, "parts": [35, "?"], "unit": "QR", "answer": 90, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 125, "parts": [35, "?"], "unit": "QR", "answer": 90}, {"k": "array", "rows": 7, "cols": 5, "showTotal": True}],
+        [{"k": "barbuilder", "story": "Amna has 35 stickers. Amna gives 3 friends 7 stickers each. Write one calculation. How many stickers are left?", "target": {"mode": "partwhole", "whole": 35, "parts": [21, "?"], "answer": 14, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [21, "?"], "answer": 14}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}],
+        [{"k": "barbuilder", "story": "Dana has QR 100. Dana gets QR 25 more. Dana buys 7 books. Each book costs QR 5. Write one calculation. How much money is left?", "target": {"mode": "partwhole", "whole": 125, "parts": [35, "?"], "unit": "QR", "answer": 90, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 125, "parts": [35, "?"], "unit": "QR", "answer": 90}, {"k": "array", "rows": 7, "cols": 5, "showTotal": True}],
     ],
     "exit": [
         [{"k": "expression", "expr": "25 + 9 × 13", "steps": True, "model": True}, {"k": "array", "rows": 9, "cols": 13, "showTotal": True}, {"k": "numberline", "open": True, "from": 25, "to": 34, "jumps": [[25, 34, "+9"]]}],

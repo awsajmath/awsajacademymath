@@ -1,0 +1,389 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 5 = ?",
+  "steps": [
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: the time 15 minutes after 6:30.",
+  "steps": [
+   "Start at 6:30.",
+   "Move the minute hand on 15 minutes.",
+   "30 + 15 = 45 minutes. The hour is still 6.",
+   "So 15 minutes after 6:30 is 6:45."
+  ],
+  "why": "30 minutes and 15 more is 45 minutes past 6.",
+  "say": [
+   "Start at 6:30.",
+   "30 + 15 = 45 minutes.",
+   "The time is 6:45."
+  ],
+  "answer": "15 minutes after 6:30 is 6:45."
+ },
+ "warm-2": {
+  "goal": "We find: half of 18.",
+  "steps": [
+   "Half means 2 equal groups.",
+   "Share 18 into 2 groups. Deal 1 to each, round and round.",
+   "Each group has 9.",
+   "So half of 18 = 9."
+  ],
+  "why": "9 + 9 = 18, so 9 is half of 18.",
+  "say": [
+   "Half means 2 equal groups.",
+   "Share 18 into 2 groups.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 72 − 30 = ?",
+  "steps": [
+   "72 is 7 tens and 2 ones.",
+   "30 is 3 tens.",
+   "7 tens take away 3 tens is 4 tens.",
+   "So 72 − 30 = 42."
+  ],
+  "why": "Only the tens change: 7 − 3 = 4 tens. The 2 ones stay.",
+  "say": [
+   "72 is 7 tens, 2 ones.",
+   "Take away 3 tens.",
+   "72 − 30 = 42."
+  ],
+  "answer": "72 − 30 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 2 = ?",
+  "steps": [
+   "Count in 2s, 4 times: 2, 4, 6, 8.",
+   "That is 4 jumps.",
+   "So 4 × 2 = 8."
+  ],
+  "why": "4 jumps of 2 land on 8.",
+  "say": [
+   "Count in 2s, 4 times.",
+   "2, 4, 6, 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "4 × 2 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 5 + 5 + 5 = ? × 5",
+  "steps": [
+   "Count the 5s: 1, 2, 3.",
+   "3 fives is 3 groups of 5.",
+   "So 5 + 5 + 5 = 3 × 5."
+  ],
+  "why": "There are 3 fives, so it is 3 groups of 5.",
+  "say": [
+   "Count the 5s: 3.",
+   "3 groups of 5.",
+   "That is 3 × 5."
+  ],
+  "answer": "5 + 5 + 5 = 3 × 5."
+ },
+ "ido-0": {
+  "goal": "We find: the total of 4 groups of 7.",
+  "steps": [
+   "There are 4 groups. Each group has 7.",
+   "Add 7 four times: 7, 14, 21, 28.",
+   "Write it as times: 4 groups of 7 is 4 × 7.",
+   "So 7 + 7 + 7 + 7 = 28 and 4 × 7 = 28."
+  ],
+  "why": "Adding 7 four times is 4 groups of 7: 28.",
+  "say": [
+   "4 groups of 7.",
+   "7, 14, 21, 28.",
+   "4 × 7 = 28."
+  ],
+  "answer": "7 + 7 + 7 + 7 = 28 and 4 × 7 = 28."
+ },
+ "ido-1": {
+  "goal": "We find: 7 × 6 by splitting 7 into 5 + 2.",
+  "steps": [
+   "Split 7 groups of 6 into 5 groups and 2 groups.",
+   "Red: 5 × 6 = 30.",
+   "Blue: 2 × 6 = 12.",
+   "7 × 6 is 30 + 12. Add: 42.",
+   "So 5 × 6 = 30, 2 × 6 = 12, and 30 + 12 = 42."
+  ],
+  "why": "5 sixes and 2 sixes make 7 sixes: 30 + 12 = 42.",
+  "say": [
+   "Split 7 into 5 and 2.",
+   "5 × 6 = 30.",
+   "2 × 6 = 12.",
+   "30 + 12 = 42."
+  ],
+  "answer": "5 × 6 = 30, 2 × 6 = 12, and 30 + 12 = 42."
+ },
+ "wedo-0": {
+  "goal": "We find: the days in 3 weeks.",
+  "steps": [
+   "1 week is 7 days.",
+   "3 weeks is 3 groups of 7: 3 × 7.",
+   "Count in 7s, 3 times: 7, 14, 21.",
+   "So there are 21 days in 3 weeks."
+  ],
+  "why": "3 jumps of 7 land on 21.",
+  "say": [
+   "1 week is 7 days.",
+   "3 × 7 = 21.",
+   "21 days in 3 weeks."
+  ],
+  "answer": "There are 21 days in 3 weeks."
+ },
+ "wedo-1": {
+  "goal": "We find: 7 × 3 by splitting 7 into 5 + 2.",
+  "steps": [
+   "Split 7 into 5 + 2.",
+   "5 × 3 = 15.",
+   "2 × 3 = 6.",
+   "Add: 15 + 6 = 21.",
+   "So 5 × 3 = 15, 2 × 3 = 6, 7 × 3 = 21."
+  ],
+  "why": "5 threes and 2 threes make 7 threes: 15 + 6 = 21.",
+  "say": [
+   "Split 7 into 5 + 2.",
+   "5 × 3 = 15.",
+   "2 × 3 = 6.",
+   "15 + 6 = 21."
+  ],
+  "answer": "5 × 3 = 15, 2 × 3 = 6, 7 × 3 = 21."
+ },
+ "wedo-2": {
+  "goal": "We find: 42 ÷ 7, using 35 ÷ 7 = 5.",
+  "steps": [
+   "35 ÷ 7 = 5: 5 rows of 7 is 35.",
+   "Add 1 more row of 7: 35 + 7 = 42.",
+   "Now there are 5 + 1 = 6 rows.",
+   "So 42 ÷ 7 = 6."
+  ],
+  "why": "6 × 7 = 42, so 42 makes 6 rows of 7.",
+  "say": [
+   "35 ÷ 7 = 5.",
+   "Add 1 more row of 7.",
+   "35 + 7 = 42.",
+   "42 ÷ 7 = 6."
+  ],
+  "answer": "42 ÷ 7 = 6."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 7 × 4 = 5 × 4 + 2 = 22 true or false?",
+  "steps": [
+   "Split 7 into 5 + 2. Both parts are groups of 4.",
+   "5 × 4 = 20.",
+   "2 × 4 = 8. Khadija added only 2.",
+   "20 + 8 = 28, not 22. False.",
+   "So Khadija is wrong: False. 7 × 4 = 28."
+  ],
+  "why": "Khadija added 2, not 2 fours. 5 × 4 + 2 × 4 = 20 + 8 = 28.",
+  "say": [
+   "5 × 4 = 20.",
+   "2 × 4 = 8.",
+   "20 + 8 = 28.",
+   "Not 22. Khadija is wrong."
+  ],
+  "answer": "Khadija is wrong, so it is False, because 7 × 4 = 28."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 × 7 = ? and 7 × 5 = ?",
+  "steps": [
+   "There are 5 groups of 7.",
+   "Count in 7s, 5 times: 7, 14, 21, 28, 35.",
+   "5 × 7 = 35. Turn it around: 7 × 5.",
+   "So 5 × 7 = 35 and 7 × 5 = 35."
+  ],
+  "why": "5 jumps of 7 land on 35, and turning it around keeps 35.",
+  "say": [
+   "5 groups of 7.",
+   "7, 14, 21, 28, 35.",
+   "5 × 7 = 35.",
+   "7 × 5 = 35."
+  ],
+  "answer": "5 × 7 = 35 and 7 × 5 = 35."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 × 7 = ? and 10 × 7 = ?",
+  "steps": [
+   "2 × 7: count in 7s, 2 times: 7, 14.",
+   "10 × 7: 10 groups of 7 is 7 tens.",
+   "7 tens is 70.",
+   "So 2 × 7 = 14 and 10 × 7 = 70."
+  ],
+  "why": "2 jumps of 7 land on 14. 10 sevens are 7 tens, 70.",
+  "say": [
+   "2 × 7 = 14.",
+   "10 groups of 7 is 70.",
+   "10 × 7 = 70."
+  ],
+  "answer": "2 × 7 = 14 and 10 × 7 = 70."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers when we count in 7s.",
+  "steps": [
+   "Each jump is 7 more.",
+   "14 + 7 = 21. Write 21.",
+   "21 + 7 = 28. It fits.",
+   "28 + 7 = 35. Write 35.",
+   "35 + 7 = 42. It fits.",
+   "So the missing numbers are 21 and 35."
+  ],
+  "why": "Each jump is 7: 7, 14, 21, 28, 35, 42.",
+  "say": [
+   "Each jump is 7.",
+   "14 + 7 = 21.",
+   "28 + 7 = 35."
+  ],
+  "answer": "The missing numbers are 21 and 35."
+ },
+ "youdo-3": {
+  "goal": "We find: 7 × 8 by splitting 7 into 5 + 2.",
+  "steps": [
+   "Split 7 into 5 + 2.",
+   "5 × 8 = 40.",
+   "2 × 8 = 16.",
+   "Add: 40 + 16 = 56.",
+   "So 5 × 8 = 40, 2 × 8 = 16, 7 × 8 = 56."
+  ],
+  "why": "5 eights and 2 eights make 7 eights: 40 + 16 = 56.",
+  "say": [
+   "Split 7 into 5 + 2.",
+   "5 × 8 = 40.",
+   "2 × 8 = 16.",
+   "40 + 16 = 56."
+  ],
+  "answer": "5 × 8 = 40, 2 × 8 = 16, 7 × 8 = 56."
+ },
+ "youdo-4": {
+  "goal": "We find: 14 ÷ 7 = ? and 63 ÷ 7 = ?",
+  "steps": [
+   "14 ÷ 7: count up in 7s to 14: 7, 14.",
+   "That is 2 jumps.",
+   "63 ÷ 7: count up in 7s to 63.",
+   "7, 14, 21, 28, 35, 42, 49, 56, 63. That is 9 jumps.",
+   "So 14 ÷ 7 = 2 and 63 ÷ 7 = 9."
+  ],
+  "why": "7 × 2 = 14 and 7 × 9 = 63.",
+  "say": [
+   "Count up in 7s.",
+   "To 14 is 2 jumps.",
+   "To 63 is 9 jumps."
+  ],
+  "answer": "14 ÷ 7 = 2 and 63 ÷ 7 = 9."
+ },
+ "youdo-5": {
+  "goal": "We find: which is the same as 7 × 9? Then we circle it.",
+  "steps": [
+   "7 × 9 is 5 nines and 2 nines.",
+   "a) 5 × 9 + 2: only 2, not 2 nines. No.",
+   "b) 5 × 9 + 2 × 9: 5 nines and 2 nines. Yes.",
+   "c) 7 + 9 adds 7 and 9. No.",
+   "d) 5 + 2 × 9 has no 5 nines. No.",
+   "So b) 5 × 9 + 2 × 9 is the same as 7 × 9."
+  ],
+  "why": "7 × 9 = 63, and 5 × 9 + 2 × 9 = 45 + 18 = 63.",
+  "say": [
+   "7 × 9 is 7 nines.",
+   "5 nines and 2 nines.",
+   "That is b."
+  ],
+  "answer": "Choice b) 5 × 9 + 2 × 9 is the same as 7 × 9."
+ },
+ "youdo-6": {
+  "goal": "We find: how many players are left?",
+  "steps": [
+   "6 teams. 7 players in each team.",
+   "Multiply: 6 × 7. Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42. There are 42 players.",
+   "10 players go home. Subtract: 42 − 10 = 32.",
+   "So 32 players are left."
+  ],
+  "why": "6 teams of 7 is 42 players, and 42 − 10 = 32.",
+  "say": [
+   "6 teams of 7.",
+   "6 × 7 = 42.",
+   "42 − 10 = 32."
+  ],
+  "answer": "32 players are left."
+ },
+ "youdo-7": {
+  "goal": "We decide: who is older, Sara or Ali?",
+  "steps": [
+   "Sara is 4 weeks old. 1 week is 7 days.",
+   "Change weeks to days: 4 × 7.",
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "Sara is 28 days. Ali is 30 days. 30 > 28.",
+   "So Ali is older. Sara is 28 days, Ali is 30 days."
+  ],
+  "why": "4 weeks is only 28 days, and 30 days is more than 28.",
+  "say": [
+   "Sara is 4 weeks old.",
+   "4 × 7 = 28 days.",
+   "30 is more than 28.",
+   "Ali is older."
+  ],
+  "answer": "Ali is older: Sara is 28 days and Ali is 30 days."
+ },
+ "exit-0": {
+  "goal": "We find: 7 × 7 by splitting 7 into 5 + 2.",
+  "steps": [
+   "Split 7 into 5 + 2.",
+   "5 × 7 = 35.",
+   "2 × 7 = 14.",
+   "Add: 35 + 14 = 49.",
+   "So 5 × 7 = 35, 2 × 7 = 14, 7 × 7 = 49."
+  ],
+  "why": "5 sevens and 2 sevens make 7 sevens: 35 + 14 = 49.",
+  "say": [
+   "Split 7 into 5 + 2.",
+   "5 × 7 = 35.",
+   "2 × 7 = 14.",
+   "35 + 14 = 49."
+  ],
+  "answer": "5 × 7 = 35, 2 × 7 = 14, 7 × 7 = 49.",
+  "keep": [[{"k": "arr", "r": 7, "c": 7, "rcuts": [5], "on": 49, "h": 210}, {"k": "gk", "p": [["eq", "7 = 5 + 2", 36]]}], [{"k": "arr", "r": 7, "c": 7, "rcuts": [5], "on": 35, "h": 210}, {"k": "gk", "p": [["eq", "5 × 7 = 35", 36]]}], [{"k": "arr", "r": 7, "c": 7, "rcuts": [5], "on": 49, "h": 210, "hr": [5, 6]}, {"k": "gk", "p": [["eq", "2 × 7 = 14", 36]]}], [{"k": "arr", "r": 7, "c": 7, "rcuts": [5], "on": 49, "h": 210}, {"k": "gk", "p": [["eq", "35 + 14 = 49", 36]]}], [{"k": "arr", "r": 7, "c": 7, "rcuts": [5], "on": 49, "h": 210}, {"k": "gk", "p": [["eq", "5 × 7 = {b:35}", 28], ["eq", "2 × 7 = {b:14}", 28], ["eq", "7 × 7 = {b:49}", 28]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 21 ÷ 7 = ? and 56 ÷ 7 = ?",
+  "steps": [
+   "21 ÷ 7: count up in 7s to 21: 7, 14, 21.",
+   "Count the jumps: 3.",
+   "56 ÷ 7: count up in 7s to 56.",
+   "7, 14, 21, 28, 35, 42, 49, 56. Count the jumps.",
+   "So 21 ÷ 7 = 3 and 56 ÷ 7 = 8."
+  ],
+  "why": "7 × 3 = 21 and 7 × 8 = 56.",
+  "say": [
+   "Count up in 7s.",
+   "To 21 is 3 jumps.",
+   "To 56 is 8 jumps."
+  ],
+  "answer": "21 ÷ 7 = 3 and 56 ÷ 7 = 8.",
+  "keep": [{"k": "line", "lo": 0, "hi": 21, "step": 7, "lab": [0, 7, 14, 21], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"]]}, {"k": "line", "lo": 0, "hi": 21, "step": 7, "lab": [0, 7, 14, 21], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [0, 7, "1", "b"], [7, 14, "2", "b"], [14, 21, "3", "b"]]}, {"k": "line", "lo": 0, "hi": 56, "step": 7, "lab": [0, 7, 14, 21, 28, 35, 42, 49, 56], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"], [49, 56, "7"]]}, {"k": "line", "lo": 0, "hi": 56, "step": 7, "lab": [0, 7, 14, 21, 28, 35, 42, 49, 56], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"], [49, 56, "7"], [0, 7, "1", "b"]]}, [{"k": "line", "lo": 0, "hi": 56, "step": 7, "lab": [0, 7, 14, 21, 28, 35, 42, 49, 56], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"], [49, 56, "7"], [0, 7, "1", "b"], [7, 14, "2", "b"], [14, 21, "3", "b"], [21, 28, "4", "b"], [28, 35, "5", "b"], [35, 42, "6", "b"], [42, 49, "7", "b"], [49, 56, "8", "b"]], "h": 120}, {"k": "eq", "rows": ["21 ÷ 7 = 3", "56 ÷ 7 = 8"], "h": 90}]]
+ }
+}

@@ -1,0 +1,711 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "Find the round shape with no corners.",
+   "So the round shape is the circle. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "I circle the circle."
+  ],
+  "answer": "The round shape with no corners is the circle."
+ },
+ "youdo-6": {
+  "goal": "We decide: which shape to draw 1st, 2nd and 3rd.",
+  "steps": [
+   "Find the 1st box. It is next to the flag.",
+   "Draw a circle in the 1st box.",
+   "Draw a square in the 2nd box. Use a ruler.",
+   "Draw a triangle in the 3rd box. Use a ruler.",
+   "So the circle is 1st, the square 2nd, the triangle 3rd."
+  ],
+  "why": "The 1st box is next to the flag, so the circle goes there, then the square, then the triangle.",
+  "say": [
+   "1st is next to the flag.",
+   "Circle 1st, square 2nd,",
+   "triangle 3rd."
+  ],
+  "answer": "I draw a circle 1st, a square 2nd and a triangle 3rd.",
+  "pic": {
+   "fp": "1yve5fl",
+   "make": [
+    ["Draw 3 boxes on paper. Put a flag at the front.", {"k": "own", "crop": [-4, -6, 430, 150]}],
+    ["Take a triangle, a circle and a square tile.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]],
+    ["Read: 1st, a circle. Put it next to the flag.", {"k": "own", "crop": [-4, -6, 430, 150], "marks": [["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "k"]]}],
+    ["Read: 2nd, a square. 3rd, a triangle. Put them in.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "k"], ["t", 236, 54, "?", "r", 36], ["t", 350, 54, "?", "r", 36]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]]
+   ],
+   "see": [
+    ["Find the flag. It shows the front. Read 1st, 2nd, 3rd.", {"k": "own", "crop": [-4, -6, 430, 150]}],
+    ["1st is a circle. Point to the 1st box. Point to the circle.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 70, 2, 104, 104]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]],
+    ["2nd is a square. Point to the 2nd box. Point to the square.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 184, 2, 104, 104]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]],
+    ["3rd is a triangle. Point to the 3rd box. Point to the triangle.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 298, 2, 104, 104]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]],
+    ["So draw each shape in its box. Start at the flag.", {"k": "own", "crop": [-4, -6, 430, 150]}]
+   ],
+   "write": [
+    [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 70, 2, 104, 104]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}],
+    [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 70, 2, 104, 104], ["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "b"]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}],
+    [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 184, 2, 104, 104], ["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "b"], ["path", "M206,24 h60 v60 h-60 Z", "b"]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}],
+    [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 298, 2, 104, 104], ["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "b"], ["path", "M206,24 h60 v60 h-60 Z", "b"], ["path", "M350,22 L384,84 L316,84 Z", "b"]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}],
+    {"k": "own", "crop": [-4, -6, 430, 150], "marks": [["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "b"], ["path", "M206,24 h60 v60 h-60 Z", "b"], ["path", "M350,22 L384,84 L316,84 Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: 3 + 3 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5, 6.",
+   "So 3 + 3 = 6."
+  ],
+  "why": "3 + 3 is a double. 3 and 3 more make 6.",
+  "say": [
+   "3 and 3 is a double.",
+   "I count them all.",
+   "3 + 3 = 6."
+  ],
+  "answer": "3 + 3 = 6."
+ },
+ "warm-3": {
+  "goal": "We find: 9 − 4 = ?",
+  "steps": [
+   "Count the counters: 9.",
+   "Take away 4.",
+   "Count the counters left: 1, 2, 3, 4, 5.",
+   "So 9 − 4 = 5."
+  ],
+  "why": "9 take away 4 leaves 5.",
+  "say": [
+   "9 take away 4.",
+   "Count the counters left.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5."
+ },
+ "warm-2": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The apple side is up.",
+   "So circle the apple. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The heavy side goes down.",
+   "The side that is up is lighter."
+  ],
+  "answer": "The apple is lighter."
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "Touch each cube once.",
+   "Count: 1, 2, 3, 4, 5 ...",
+   "So there are 6 cubes. Write 6."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "I touch each cube.",
+   "I count once each.",
+   "There are 6 cubes."
+  ],
+  "answer": "There are 6 cubes.",
+  "pic": {
+   "fp": "rj3cha",
+   "see": [
+    ["Touch each cube once. Count.", {"k": "own", "crop": [-4, -40, 332, 98]}],
+    ["Say 1, 2, 3. Keep counting to the end.", {"k": "own", "crop": [-4, -40, 332, 98], "marks": [["t", 27, 27, "1", "k", 30], ["t", 81, 27, "2", "k", 30], ["t", 135, 27, "3", "k", 30], ["arrow", 150, -18, 312, -18, "g"]]}],
+    ["So write how many cubes.", {"k": "own", "crop": [-4, -40, 332, 98], "marks": [["t", 27, 27, "1", "k", 30], ["t", 81, 27, "2", "k", 30], ["t", 135, 27, "3", "k", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -40, 332, 98]},
+    {"k": "own", "crop": [-4, -40, 332, 98], "marks": [["t", 27, 27, "1", "k", 30], ["t", 81, 27, "2", "k", 30], ["t", 135, 27, "3", "k", 30], ["arrow", 150, -18, 312, -18, "g"]]},
+    [{"k": "own", "marks": [["t", 27, 27, "1", "k", 34], ["t", 81, 27, "2", "k", 34], ["t", 135, 27, "3", "k", 34], ["t", 189, 27, "4", "k", 34], ["t", 243, 27, "5", "k", 34], ["t", 297, 27, "6", "b", 34]], "crop": [-4, -4, 332, 62]}, {"k": "gk", "p": [["eq", "{b:6} cubes", 36]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the number after 5.",
+  "steps": [
+   "Say 3, 4, 5.",
+   "Each number is 1 more.",
+   "So the next number is 6."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "3, 4, 5 ...",
+   "1 more than 5.",
+   "The next number is 6."
+  ],
+  "answer": "The next number is 6.",
+  "pic": {
+   "fp": "375yv5",
+   "see": [
+    ["Point to 3, 4, 5. Say them.", {"k": "own", "crop": [0, -42, 264, 112]}],
+    ["Go from 3 to 4. How many more?", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M41,0 Q68.0,-26 95,-2 M87,-2.5 L95,-1.5 L93.5,-10", "g"], ["t", 68.0, -27, "?", "r", 20]]}],
+    ["It is 1 more. Each jump is 1 more.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M41,0 Q68.0,-26 95,-2 M87,-2.5 L95,-1.5 L93.5,-10", "g"], ["t", 68.0, -27, "1 more", "g", 20], ["path", "M105,0 Q132.0,-26 159,-2 M151,-2.5 L159,-1.5 L157.5,-10", "g"], ["t", 132.0, -27, "1 more", "g", 20], ["path", "M169,0 Q196.0,-26 223,-2 M215,-2.5 L223,-1.5 L221.5,-10", "g"], ["t", 196.0, -27, "1 more", "g", 20]]}],
+    ["So say the next number. Write it.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M41,0 Q68.0,-26 95,-2 M87,-2.5 L95,-1.5 L93.5,-10", "g"], ["t", 68.0, -27, "1 more", "g", 20], ["path", "M105,0 Q132.0,-26 159,-2 M151,-2.5 L159,-1.5 L157.5,-10", "g"], ["t", 132.0, -27, "1 more", "g", 20], ["path", "M169,0 Q196.0,-26 223,-2 M215,-2.5 L223,-1.5 L221.5,-10", "g"], ["t", 196.0, -27, "1 more", "g", 20], ["t", 228, 34, "?", "r", 36]]}]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "pre-2": {
+  "goal": "We find: the car at the front.",
+  "steps": [
+   "Find the flag. It shows the front.",
+   "Look for the car next to the flag.",
+   "So the red car is at the front. Circle it."
+  ],
+  "why": "The front is where the line starts.",
+  "say": [
+   "The flag is the front.",
+   "Red is next to the flag.",
+   "Red is at the front."
+  ],
+  "answer": "The red car is at the front of the line.",
+  "pic": {
+   "fp": "rl6hxl",
+   "see": [
+    ["Find the flag. The flag shows the front of the line.", {"k": "own", "crop": [-4, -6, 330, 124], "marks": [["ring", 6, -2, 58, 82]]}],
+    ["Look at the green car. Is it next to the flag?", {"k": "own", "crop": [-4, -6, 330, 124], "marks": [["ring", 236, 8, 82, 70], ["t", 277, 100, "?", "r", 34]]}],
+    ["No. Other cars are closer to the flag.", {"k": "own", "crop": [-4, -6, 330, 124], "marks": [["arrow", 238, 96, 78, 96, "g"]]}],
+    ["So circle the car next to the flag.", {"k": "own", "crop": [-4, -6, 330, 124]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the 3rd cube.",
+  "steps": [
+   "Start at the flag. The red cube is 1st.",
+   "The blue cube is 2nd.",
+   "So the yellow cube is 3rd. Circle it."
+  ],
+  "why": "We count positions from the front. 3rd is 1 cube.",
+  "say": [
+   "1st is red.",
+   "2nd is blue.",
+   "3rd is yellow."
+  ],
+  "answer": "The 3rd cube is the yellow cube.",
+  "pic": {
+   "fp": "1u7iq05",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["fill", 62, 0, 538, 122, "w"]]}],
+    ["Line up a red, a blue, a yellow, a green and a purple cube.", {"k": "own", "crop": [-4, -34, 546, 162]}],
+    ["Touch them 1 by 1. Start at the flag.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["arrow", 79, -18, 205, -18, "g"], ["t", 109, 108, "1st", "b", 30]]}],
+    ["Keep going. Say 1st, 2nd, 3rd. Stop at 3rd. Pick it up.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26]]}]
+   ],
+   "see": [
+    ["Find the flag. The flag shows the front.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["ring", 6, -3, 60, 90]]}],
+    ["Point to the cube next to the flag. What position is it?", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "?", "r", 34], ["arrow", 109, -30, 109, -2, "r"]]}],
+    ["It is 1st. Go to the next cube. What position is it?", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]]}],
+    ["It is 2nd. What comes after 2nd?", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26]]}],
+    ["So count on to 3rd. Circle that 1 cube.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]]},
+    {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26]]},
+    {"k": "own", "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 102, "3rd", "b", 26], ["path", "M263,7 h76 v76 h-76 Z", "b"]], "crop": [-4, -34, 546, 162]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the 4th shape.",
+  "steps": [
+   "Start at the flag. The circle is 1st.",
+   "The square is 2nd.",
+   "The triangle is 3rd.",
+   "So the star is 4th. Circle the star."
+  ],
+  "why": "We count positions from the front.",
+  "say": [
+   "Circle, square, triangle, star.",
+   "1st, 2nd, 3rd, 4th.",
+   "The star is 4th."
+  ],
+  "answer": "The 4th shape is the star.",
+  "pic": {
+   "fp": "n2hwrv",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["fill", 62, 0, 538, 122, "w"]]}],
+    ["Line up the shape tiles: circle, square, triangle, star, heart.", {"k": "own", "crop": [-4, -34, 546, 162]}],
+    ["Touch them 1 by 1. Start at the flag.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["arrow", 79, -18, 205, -18, "g"], ["t", 109, 108, "1st", "b", 30]]}],
+    ["Keep going. Say 1st, 2nd, 3rd, 4th. Stop at 4th. Pick it up.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26]]}]
+   ],
+   "see": [
+    ["Find the flag. The flag shows the front.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["ring", 6, -3, 60, 90]]}],
+    ["Point to the shape next to the flag. What position is it?", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "?", "r", 34], ["arrow", 109, -30, 109, -2, "r"]]}],
+    ["It is 1st. Go to the next shape. What position is it?", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]]}],
+    ["It is 2nd. Go to the next shape. What position is it?", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "?", "r", 34], ["arrow", 301, -30, 301, -2, "r"]]}],
+    ["It is 3rd. What comes after 3rd?", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26]]}],
+    ["So count on to 4th. Circle that 1 shape.", {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]]},
+    {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "?", "r", 34], ["arrow", 301, -30, 301, -2, "r"]]},
+    {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26]]},
+    {"k": "own", "crop": [-4, -34, 546, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26], ["t", 397, 100, "4th", "b", 26], ["ring", 352, 0, 90, 82]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the 5th cube.",
+  "steps": [
+   "Start at the flag. The first cube is 1st.",
+   "Point and say: 2nd, 3rd, 4th.",
+   "The next cube after 4th is the one we need.",
+   "So color the 5th cube. Color only 1 cube."
+  ],
+  "why": "5th is 1 cube. It is in place 5 from the front.",
+  "say": [
+   "1st, 2nd, 3rd, 4th, 5th.",
+   "I color 1 cube."
+  ],
+  "answer": "I color the 5th cube from the front.",
+  "pic": {
+   "fp": "1kym25m",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["fill", 62, 0, 634, 122, "w"]]}],
+    ["Line up 6 white cubes.", {"k": "own", "crop": [-4, -34, 642, 162]}],
+    ["Touch them 1 by 1. Start at the flag.", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["arrow", 79, -18, 205, -18, "g"], ["t", 109, 108, "1st", "b", 30]]}],
+    ["Keep going. Say 1st, 2nd, 3rd, 4th, 5th. Stop at 5th. Put a sticker on it.", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 508, -20, "sticker", "k", 20], ["dot", 564, -20, "r"]]}]
+   ],
+   "see": [
+    ["Find the flag. The flag shows the front.", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["ring", 6, -3, 60, 90]]}],
+    ["Point to the cube next to the flag. What position is it?", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "?", "r", 34], ["arrow", 109, -30, 109, -2, "r"]]}],
+    ["It is 1st. Go to the next cube. What position is it?", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]]}],
+    ["It is 2nd. Go to the next cube. What position is it?", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "?", "r", 34], ["arrow", 301, -30, 301, -2, "r"]]}],
+    ["It is 3rd. Go to the next cube. What position is it?", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26], ["t", 397, 100, "?", "r", 34], ["arrow", 397, -30, 397, -2, "r"]]}],
+    ["It is 4th. What comes after 4th?", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26], ["t", 397, 100, "4th", "b", 26]]}],
+    ["So count on to 5th. Color only that 1 cube.", {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26], ["t", 397, 100, "4th", "b", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]]},
+    {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26], ["t", 397, 100, "4th", "b", 26]]},
+    {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26], ["t", 397, 100, "4th", "b", 26], ["arrow", 493, -30, 493, -2, "r"], ["t", 493, 100, "?", "r", 34]]},
+    {"k": "own", "crop": [-4, -34, 642, 162], "marks": [["t", 109, 100, "1st", "b", 26], ["t", 205, 100, "2nd", "b", 26], ["t", 301, 100, "3rd", "b", 26], ["t", 397, 100, "4th", "b", 26], ["t", 493, 100, "5th", "b", 26], ["path", "M460.24,15.33 H525.76 M460.24,19.96 H525.76 M460.24,24.59 H525.76 M460.24,29.22 H525.76 M460.24,33.85 H525.76 M460.24,38.48 H525.76 M460.24,43.11 H525.76 M460.24,47.74 H525.76 M460.24,52.37 H525.76 M460.24,56.99 H525.76 M460.24,61.62 H525.76 M460.24,66.25 H525.76 M460.24,70.88 H525.76 M460.24,75.51 H525.76", "b"], ["path", "M460.24,12.24 L525.76,12.24 L525.76,77.76 L460.24,77.76 Z", "k"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the 2nd apple.",
+  "steps": [
+   "Start at the flag. The apple next to it is 1st.",
+   "Point to the next apple.",
+   "So that apple is 2nd. Circle it."
+  ],
+  "why": "We count positions from the front. 2nd comes after 1st.",
+  "say": [
+   "The flag is the front.",
+   "1st, 2nd.",
+   "I circle the 2nd apple."
+  ],
+  "answer": "I circle the 2nd apple from the front.",
+  "pic": {
+   "fp": "18zyqlu",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["fill", 62, 0, 410, 114, "w"]]}],
+    ["Line up 4 apples.", {"k": "own", "crop": [-4, -34, 418, 154]}],
+    ["Touch them 1 by 1. Start at the flag.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["arrow", 75, -18, 193, -18, "g"], ["t", 105, 100, "1st", "b", 30]]}],
+    ["Keep going. Say 1st, 2nd. Stop at 2nd. Pick it up.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26]]}]
+   ],
+   "see": [
+    ["Find the flag. The flag shows the front.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["ring", 6, -3, 60, 82]]}],
+    ["Point to the apple next to the flag. What position is it?", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "?", "r", 34], ["arrow", 105, -30, 105, -2, "r"]]}],
+    ["It is 1st. What comes after 1st?", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26]]}],
+    ["So count on to 2nd. Circle that 1 apple.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26]]},
+    {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["arrow", 193, -30, 193, -2, "r"], ["t", 193, 94, "?", "r", 34]]},
+    {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "2nd", "b", 26], ["ring", 152, 2, 82, 76]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the 4th cube.",
+  "steps": [
+   "Start at the flag. The first cube is 1st.",
+   "Point and say: 2nd, 3rd.",
+   "The next cube after 3rd is the one we need.",
+   "So color the 4th cube. Color only 1 cube."
+  ],
+  "why": "4th is 1 cube. It is in place 4 from the front.",
+  "say": [
+   "1st, 2nd, 3rd, 4th.",
+   "I color 1 cube."
+  ],
+  "answer": "I color the 4th cube from the front.",
+  "pic": {
+   "fp": "zlpf3d",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["fill", 62, 0, 586, 114, "w"]]}],
+    ["Line up 6 white cubes.", {"k": "own", "crop": [-4, -34, 594, 154]}],
+    ["Touch them 1 by 1. Start at the flag.", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["arrow", 75, -18, 193, -18, "g"], ["t", 105, 100, "1st", "b", 30]]}],
+    ["Keep going. Say 1st, 2nd, 3rd, 4th. Stop at 4th. Put a sticker on it.", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 468, -20, "sticker", "k", 20], ["dot", 524, -20, "r"]]}]
+   ],
+   "see": [
+    ["Find the flag. The flag shows the front.", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["ring", 6, -3, 60, 82]]}],
+    ["Point to the cube next to the flag. What position is it?", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "?", "r", 34], ["arrow", 105, -30, 105, -2, "r"]]}],
+    ["It is 1st. Go to the next cube. What position is it?", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "?", "r", 34], ["arrow", 193, -30, 193, -2, "r"]]}],
+    ["It is 2nd. Go to the next cube. What position is it?", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "2nd", "b", 26], ["t", 281, 94, "?", "r", 34], ["arrow", 281, -30, 281, -2, "r"]]}],
+    ["It is 3rd. What comes after 3rd?", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "2nd", "b", 26], ["t", 281, 94, "3rd", "b", 26]]}],
+    ["So count on to 4th. Color only that 1 cube.", {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "2nd", "b", 26], ["t", 281, 94, "3rd", "b", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "?", "r", 34], ["arrow", 193, -30, 193, -2, "r"]]},
+    {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "2nd", "b", 26], ["t", 281, 94, "3rd", "b", 26]]},
+    {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "2nd", "b", 26], ["t", 281, 94, "3rd", "b", 26], ["arrow", 369, -30, 369, -2, "r"], ["t", 369, 94, "?", "r", 34]]},
+    {"k": "own", "crop": [-4, -34, 594, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "2nd", "b", 26], ["t", 281, 94, "3rd", "b", 26], ["t", 369, 94, "4th", "b", 26], ["path", "M339.6,14.46 H398.4 M339.6,18.74 H398.4 M339.6,23.02 H398.4 M339.6,27.31 H398.4 M339.6,31.59 H398.4 M339.6,35.87 H398.4 M339.6,40.16 H398.4 M339.6,44.44 H398.4 M339.6,48.73 H398.4 M339.6,53.01 H398.4 M339.6,57.29 H398.4 M339.6,61.58 H398.4 M339.6,65.86 H398.4", "b"], ["path", "M339.6,11.6 L398.4,11.6 L398.4,70.4 L339.6,70.4 Z", "k"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the 5th ball.",
+  "steps": [
+   "Start at the flag. The first ball is 1st.",
+   "Point and say: 2nd, 3rd, 4th.",
+   "The next ball after 4th is the one we need.",
+   "So that ball is 5th. Circle it."
+  ],
+  "why": "5th is 1 ball. It is in place 5 from the front.",
+  "say": [
+   "1st, 2nd, 3rd, 4th, 5th.",
+   "I circle 1 ball."
+  ],
+  "answer": "I circle the 5th ball from the front.",
+  "pic": {
+   "fp": "139m09a",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["fill", 62, 0, 538, 106, "w"]]}],
+    ["Line up 6 balls.", {"k": "own", "crop": [-4, -34, 546, 146]}],
+    ["Touch them 1 by 1. Start at the flag.", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["arrow", 71, -18, 181, -18, "g"], ["t", 101, 92, "1st", "b", 30]]}],
+    ["Keep going. Say 1st, 2nd, 3rd, 4th, 5th. Stop at 5th. Pick it up.", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26]]}]
+   ],
+   "see": [
+    ["Find the flag. The flag shows the front.", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["ring", 6, -3, 60, 74]]}],
+    ["Point to the ball next to the flag. What position is it?", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "?", "r", 34], ["arrow", 101, -30, 101, -2, "r"]]}],
+    ["It is 1st. Go to the next ball. What position is it?", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "?", "r", 34], ["arrow", 181, -30, 181, -2, "r"]]}],
+    ["It is 2nd. Go to the next ball. What position is it?", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "2nd", "b", 26], ["t", 261, 86, "?", "r", 34], ["arrow", 261, -30, 261, -2, "r"]]}],
+    ["It is 3rd. Go to the next ball. What position is it?", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "2nd", "b", 26], ["t", 261, 86, "3rd", "b", 26], ["t", 341, 86, "?", "r", 34], ["arrow", 341, -30, 341, -2, "r"]]}],
+    ["It is 4th. What comes after 4th?", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "2nd", "b", 26], ["t", 261, 86, "3rd", "b", 26], ["t", 341, 86, "4th", "b", 26]]}],
+    ["So count on to 5th. Circle that 1 ball.", {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "2nd", "b", 26], ["t", 261, 86, "3rd", "b", 26], ["t", 341, 86, "4th", "b", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "?", "r", 34], ["arrow", 181, -30, 181, -2, "r"]]},
+    {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "2nd", "b", 26], ["t", 261, 86, "3rd", "b", 26], ["t", 341, 86, "4th", "b", 26]]},
+    {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "2nd", "b", 26], ["t", 261, 86, "3rd", "b", 26], ["t", 341, 86, "4th", "b", 26], ["arrow", 421, -30, 421, -2, "r"], ["t", 421, 86, "?", "r", 34]]},
+    {"k": "own", "crop": [-4, -34, 546, 146], "marks": [["t", 101, 86, "1st", "b", 26], ["t", 181, 86, "2nd", "b", 26], ["t", 261, 86, "3rd", "b", 26], ["t", 341, 86, "4th", "b", 26], ["t", 421, 86, "5th", "b", 26], ["ring", 392, 10, 58, 58]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the last car.",
+  "steps": [
+   "The flag shows the front.",
+   "The last one is at the other end.",
+   "Look for the car with nothing after it.",
+   "So the yellow car is last. Circle it."
+  ],
+  "why": "Last means at the end of the line.",
+  "say": [
+   "The flag is the front.",
+   "Last is at the end.",
+   "Yellow is last."
+  ],
+  "answer": "The last car is the yellow car.",
+  "pic": {
+   "fp": "1mja6gm",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["fill", 62, 0, 442, 122, "w"]]}],
+    ["Line up the cars: red, blue, green, yellow.", {"k": "own", "crop": [-4, -34, 450, 162]}],
+    ["Walk your finger from the flag along the line. Keep going to the end.", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["arrow", 79, -18, 205, -18, "g"]]}],
+    ["Which car is at the end? Pick it up.", {"k": "own", "crop": [-4, -34, 450, 162]}]
+   ],
+   "see": [
+    ["Find the flag. The flag shows the front.", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["ring", 6, -2, 58, 90]]}],
+    ["Last means at the end. Nothing comes after it. Look at the blue car. Is it last?", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["ring", 159, 12, 92, 76], ["t", 205, 102, "?", "r", 34]]}],
+    ["No. A green car comes after it. Keep going.", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["arrow", 205, 102, 301, 102, "g"]]}],
+    ["So circle the car with nothing after it.", {"k": "own", "crop": [-4, -34, 450, 162]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the last cube.",
+  "steps": [
+   "The flag shows the front.",
+   "The last one is at the other end.",
+   "Look for the cube with nothing after it.",
+   "So the blue cube is last. Circle it."
+  ],
+  "why": "Last means at the end of the line.",
+  "say": [
+   "The flag is the front.",
+   "Last is at the end.",
+   "Blue is last."
+  ],
+  "answer": "The last cube is the blue cube.",
+  "pic": {
+   "fp": "duawh2",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["fill", 62, 0, 410, 114, "w"]]}],
+    ["Line up the cubes: green, red, yellow, blue.", {"k": "own", "crop": [-4, -34, 418, 154]}],
+    ["Walk your finger from the flag along the line. Keep going to the end.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["arrow", 75, -18, 193, -18, "g"]]}],
+    ["Which cube is at the end? Pick it up.", {"k": "own", "crop": [-4, -34, 418, 154]}]
+   ],
+   "see": [
+    ["Find the flag. The flag shows the front.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["ring", 6, -2, 58, 82]]}],
+    ["Last means at the end. Nothing comes after it. Look at the red cube. Is it last?", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["ring", 157, 4, 72, 72], ["t", 193, 94, "?", "r", 34]]}],
+    ["No. A yellow cube comes after it. Keep going.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["arrow", 193, 94, 281, 94, "g"]]}],
+    ["So circle the cube with nothing after it.", {"k": "own", "crop": [-4, -34, 418, 154]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: which word goes with 1st, 2nd and 3rd.",
+  "steps": [
+   "1st and first both end with st.",
+   "2nd and second both end with nd.",
+   "3rd and third both end with rd.",
+   "So match 1st to first, 2nd to second, 3rd to third."
+  ],
+  "why": "1st is a short way to write first.",
+  "say": [
+   "1st is first.",
+   "2nd is second.",
+   "3rd is third."
+  ],
+  "answer": "1st goes with first. 2nd goes with second. 3rd goes with third.",
+  "pic": {
+   "fp": "1nh0f7c",
+   "make": [
+    ["Line up 3 cubes behind a flag.", {"k": "own", "crop": [0, 40, 452, 160], "marks": [["fill", -20, -20, 520, 300, "w"], ["line", 50, 60, 50, 150, "k"], ["path", "M52,62 L82,74 L52,86 Z", "g"], ["path", "M55,68 L70,74 L55,80 Z", "g"], ["line", 54, 66, 54, 82, "g"], ["line", 58, 69, 58, 79, "g"], ["line", 63, 71, 63, 77, "g"], ["line", 58, 74, 72, 74, "g"], ["t", 50, 170, "front", "k", 22], ["fill", 100, 80, 60, 60, "r"], ["path", "M100,80 h60 v60 h-60 Z", "k"], ["fill", 210, 80, 60, 60, "b"], ["path", "M210,80 h60 v60 h-60 Z", "k"], ["fill", 320, 80, 60, 60, "y"], ["path", "M320,80 h60 v60 h-60 Z", "k"]]}],
+    ["Put the cards 1st, 2nd, 3rd under the cubes.", {"k": "own", "crop": [0, 40, 452, 160], "marks": [["fill", -20, -20, 520, 300, "w"], ["line", 50, 60, 50, 150, "k"], ["path", "M52,62 L82,74 L52,86 Z", "g"], ["path", "M55,68 L70,74 L55,80 Z", "g"], ["line", 54, 66, 54, 82, "g"], ["line", 58, 69, 58, 79, "g"], ["line", 63, 71, 63, 77, "g"], ["line", 58, 74, 72, 74, "g"], ["t", 50, 170, "front", "k", 22], ["fill", 100, 80, 60, 60, "r"], ["path", "M100,80 h60 v60 h-60 Z", "k"], ["t", 130, 172, "1st", "b", 30], ["fill", 210, 80, 60, 60, "b"], ["path", "M210,80 h60 v60 h-60 Z", "k"], ["t", 240, 172, "2nd", "b", 30], ["fill", 320, 80, 60, 60, "y"], ["path", "M320,80 h60 v60 h-60 Z", "k"], ["t", 350, 172, "3rd", "b", 30]]}],
+    ["Now take the word cards. Read each word.", [{"k": "own", "crop": [0, 40, 452, 160], "h": 180, "marks": [["fill", -20, -20, 520, 300, "w"], ["line", 50, 60, 50, 150, "k"], ["path", "M52,62 L82,74 L52,86 Z", "g"], ["path", "M55,68 L70,74 L55,80 Z", "g"], ["line", 54, 66, 54, 82, "g"], ["line", 58, 69, 58, 79, "g"], ["line", 63, 71, 63, 77, "g"], ["line", 58, 74, 72, 74, "g"], ["t", 50, 170, "front", "k", 22], ["fill", 100, 80, 60, 60, "r"], ["path", "M100,80 h60 v60 h-60 Z", "k"], ["t", 130, 172, "1st", "b", 30], ["fill", 210, 80, 60, 60, "b"], ["path", "M210,80 h60 v60 h-60 Z", "k"], ["t", 240, 172, "2nd", "b", 30], ["fill", 320, 80, 60, 60, "y"], ["path", "M320,80 h60 v60 h-60 Z", "k"], ["t", 350, 172, "3rd", "b", 30]]}, {"k": "cards", "items": ["second", "third", "first"]}]],
+    ["Put each word under its cube. Say both cards.", {"k": "own", "crop": [0, 40, 452, 190], "marks": [["fill", -20, -20, 520, 300, "w"], ["line", 50, 60, 50, 150, "k"], ["path", "M52,62 L82,74 L52,86 Z", "g"], ["path", "M55,68 L70,74 L55,80 Z", "g"], ["line", 54, 66, 54, 82, "g"], ["line", 58, 69, 58, 79, "g"], ["line", 63, 71, 63, 77, "g"], ["line", 58, 74, 72, 74, "g"], ["t", 50, 170, "front", "k", 22], ["fill", 100, 80, 60, 60, "r"], ["path", "M100,80 h60 v60 h-60 Z", "k"], ["t", 130, 172, "1st", "b", 30], ["fill", 210, 80, 60, 60, "b"], ["path", "M210,80 h60 v60 h-60 Z", "k"], ["t", 240, 172, "2nd", "b", 30], ["fill", 320, 80, 60, 60, "y"], ["path", "M320,80 h60 v60 h-60 Z", "k"], ["t", 350, 172, "3rd", "b", 30], ["t", 130, 212, "?", "r", 34], ["t", 240, 212, "?", "r", 34], ["t", 350, 212, "?", "r", 34]]}]
+   ],
+   "see": [
+    ["Read the top cards: 1st, 2nd, 3rd. Read the word cards.", {"k": "own", "crop": [-6, -6, 464, 262]}],
+    ["1st ends with st. Which word ends with st?", {"k": "own", "crop": [-6, -6, 464, 262], "marks": [["path", "M6,6 h120 v64 h-120 Z", "y"]]}],
+    ["2nd ends with nd. Which word ends with nd?", {"k": "own", "crop": [-6, -6, 464, 262], "marks": [["path", "M166,6 h120 v64 h-120 Z", "y"]]}],
+    ["3rd ends with rd. Which word ends with rd?", {"k": "own", "crop": [-6, -6, 464, 262], "marks": [["path", "M326,6 h120 v64 h-120 Z", "y"]]}],
+    ["So draw a line from each number card to its word.", {"k": "own", "crop": [-6, -6, 464, 262]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 464, 262], "marks": [["path", "M6,6 h120 v64 h-120 Z", "y"], ["path", "M326,180 h120 v64 h-120 Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 464, 262], "marks": [["path", "M166,6 h120 v64 h-120 Z", "y"], ["path", "M6,180 h120 v64 h-120 Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 464, 262], "marks": [["path", "M326,6 h120 v64 h-120 Z", "y"], ["path", "M166,180 h120 v64 h-120 Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 464, 262], "marks": [["line", 66, 78, 386, 172, "b"], ["line", 226, 78, 66, 172, "b"], ["line", 386, 78, 226, 172, "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the position of the yellow cube now.",
+  "steps": [
+   "Take the red cube away.",
+   "Start at the flag. Now the blue cube is 1st.",
+   "The yellow cube is next.",
+   "So the yellow cube is 2nd. Circle b."
+  ],
+  "why": "When the red cube goes, each cube moves up 1 place.",
+  "say": [
+   "Red is gone.",
+   "Blue is 1st now.",
+   "Yellow is 2nd now."
+  ],
+  "answer": "The yellow cube is 2nd now.",
+  "pic": {
+   "fp": "1styfhl",
+   "make": [
+    ["Line up a red, a blue, a yellow and a green cube.", {"k": "own", "crop": [-4, -34, 450, 162]}],
+    ["Take the red cube away.", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["fill", 70, 6, 78, 78, "w"]]}],
+    ["Which cube is next to the flag now?", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["fill", 70, 6, 78, 78, "w"], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]]}],
+    ["The blue cube. Now it is 1st. Keep counting to yellow.", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["fill", 70, 6, 78, 78, "w"], ["t", 205, 100, "1st", "b", 26]]}]
+   ],
+   "see": [
+    ["Look at the line. Find the yellow cube.", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["ring", 262, 6, 78, 78]]}],
+    ["The red cube is taken away. Cross it out.", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["x", 76, 12, 66, 66]]}],
+    ["Count again from the flag. Which cube is 1st now?", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["x", 76, 12, 66, 66]]}],
+    ["The blue cube is 1st now. What position comes next?", {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "?", "r", 34], ["arrow", 301, -30, 301, -2, "r"]]}],
+    ["So circle the position of the yellow cube.", [{"k": "own", "crop": [-4, -34, 450, 162], "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26]]}, {"k": "gk", "p": [["opt", ["a) 1st", "b) 2nd", "c) 3rd"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["x", 76, 12, 66, 66]]},
+    {"k": "own", "crop": [-4, -34, 450, 162], "marks": [["x", 76, 12, 66, 66]]},
+    [{"k": "own", "crop": [-4, -34, 450, 162], "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26]]}, {"k": "gk", "p": [["opt", ["a) 1st", "b) 2nd", "c) 3rd"]]]}],
+    [{"k": "own", "crop": [-4, -34, 450, 162], "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26]]}, {"k": "gk", "p": [["opt", ["a) 1st", ["b) 2nd", "now"], "c) 3rd"]]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the position of the star.",
+  "steps": [
+   "Start at the flag.",
+   "The circle is 1st.",
+   "The star is next.",
+   "So the star is 2nd. Circle b."
+  ],
+  "why": "We count positions from the front.",
+  "say": [
+   "The circle is 1st.",
+   "The star is 2nd."
+  ],
+  "answer": "The star is 2nd.",
+  "pic": {
+   "fp": "9y4ju1",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["fill", 62, 0, 400, 120, "w"]]}],
+    ["Line up the shape tiles: circle, star, square, heart.", {"k": "own", "crop": [-4, -34, 418, 154]}],
+    ["Touch the tile next to the flag. Say 1st.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["arrow", 105, -30, 105, -2, "g"]]}],
+    ["Go to the star. Say its position.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["t", 193, 94, "?", "r", 34], ["arrow", 193, -30, 193, -2, "r"]]}]
+   ],
+   "see": [
+    ["Find the flag. It shows the front. Find the star.", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["ring", 156, 0, 74, 76]]}],
+    ["Point to the shape next to the flag. What position is it?", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "?", "r", 34], ["arrow", 105, -30, 105, -2, "r"]]}],
+    ["The circle is 1st. What comes after 1st?", {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26]]}],
+    ["So circle the position of the star.", [{"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["ring", 156, 0, 74, 76]]}, {"k": "gk", "p": [["opt", ["a) 1st", "b) 2nd", "c) 3rd"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["ring", 18, -2, 44, 84]]},
+    {"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26]]},
+    [{"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["ring", 156, 0, 74, 76]]}, {"k": "gk", "p": [["opt", ["a) 1st", "b) 2nd", "c) 3rd"]]]}],
+    [{"k": "own", "crop": [-4, -34, 418, 154], "marks": [["t", 105, 94, "1st", "b", 26], ["ring", 156, 0, 74, 76], ["t", 193, 94, "2nd", "b", 26]]}, {"k": "gk", "p": [["opt", ["a) 1st", ["b) 2nd", "now"], "c) 3rd"]]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the position of the green cube.",
+  "steps": [
+   "The front is on the right. Start there.",
+   "Purple is 1st.",
+   "Yellow is 2nd.",
+   "Blue is 3rd.",
+   "So green is 4th. Circle c."
+  ],
+  "why": "We always count from the front, by the flag.",
+  "say": [
+   "The front is on the right.",
+   "Purple, yellow, blue, green.",
+   "Green is 4th."
+  ],
+  "answer": "The green cube is 4th.",
+  "pic": {
+   "fp": "1u5pfhc",
+   "make": [
+    ["Put a flag on the right. This is the front.", {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["fill", -4, 0, 412, 84, "w"]]}],
+    ["Line up the cubes like the picture. Purple is next to the flag.", {"k": "own", "crop": [-4, -34, 486, 150]}],
+    ["Start at the flag. Touch the cubes. Go left.", {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["arrow", 395, -18, 281, -18, "g"]]}],
+    ["Say 1st, 2nd, 3rd ... Stop at the green cube.", {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["ring", 87, 3, 72, 72]]}]
+   ],
+   "see": [
+    ["Find the flag. The front is on the right.", {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["ring", 414, -2, 60, 78]]}],
+    ["Start at the flag. What position is the purple cube?", {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "?", "r", 34], ["arrow", 375, -30, 375, -2, "r"]]}],
+    ["Purple is 1st. Go left. What position is yellow?", {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["t", 291, 92, "?", "r", 34], ["arrow", 291, -30, 291, -2, "r"]]}],
+    ["Yellow is 2nd. What position is blue?", {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["t", 291, 92, "2nd", "b", 26], ["t", 207, 92, "?", "r", 34], ["arrow", 207, -30, 207, -2, "r"]]}],
+    ["Blue is 3rd. Go to the green cube.", {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["t", 291, 92, "2nd", "b", 26], ["t", 207, 92, "3rd", "b", 26], ["ring", 87, 3, 72, 72]]}],
+    ["So circle the position of the green cube.", [{"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["t", 291, 92, "2nd", "b", 26], ["t", 207, 92, "3rd", "b", 26], ["ring", 87, 3, 72, 72]]}, {"k": "gk", "p": [["opt", ["a) 2nd", "b) 3rd", "c) 4th"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["ring", 414, -2, 60, 78]]},
+    {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["t", 291, 92, "?", "r", 34], ["arrow", 291, -30, 291, -2, "r"]]},
+    {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["t", 291, 92, "2nd", "b", 26], ["t", 207, 92, "?", "r", 34], ["arrow", 207, -30, 207, -2, "r"]]},
+    {"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["t", 291, 92, "2nd", "b", 26], ["t", 207, 92, "3rd", "b", 26], ["ring", 87, 3, 72, 72]]},
+    [{"k": "own", "crop": [-4, -34, 486, 150], "marks": [["t", 375, 92, "1st", "b", 26], ["t", 291, 92, "2nd", "b", 26], ["t", 207, 92, "3rd", "b", 26], ["ring", 87, 3, 72, 72], ["t", 123, 92, "4th", "b", 26]]}, {"k": "gk", "p": [["opt", ["a) 2nd", "b) 3rd", ["c) 4th", "now"]]]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: does 3rd mean 3 cubes?",
+  "steps": [
+   "Count from the flag: 1st, 2nd, 3rd.",
+   "The 3rd cube is only 1 cube, the yellow one.",
+   "3 cubes tells how many.",
+   "So circle False. 3rd is 1 cube, in place 3."
+  ],
+  "why": "3rd tells the place in line. 3 tells how many.",
+  "say": [
+   "3rd is a place.",
+   "It is 1 cube.",
+   "3 is how many."
+  ],
+  "answer": "False. 3rd is 1 cube: the one in place 3.",
+  "pic": {
+   "fp": "pg5oeo",
+   "make": [
+    ["Line up a red, a blue, a yellow and a green cube.", {"k": "own", "crop": [-4, -10, 402, 124]}],
+    ["Count from the flag to 3rd. Lift the 3rd cube. How many did you lift?", {"k": "own", "crop": [-4, -10, 402, 124], "marks": [["t", 103, 90, "1st", "b", 26], ["t", 187, 90, "2nd", "b", 26], ["t", 271, 90, "3rd", "b", 26], ["arrow", 271, 8, 271, -9, "r"]]}],
+    ["You lifted 1 cube. Put it back.", {"k": "own", "crop": [-4, -10, 402, 124], "marks": [["t", 103, 90, "1st", "b", 26], ["t", 187, 90, "2nd", "b", 26], ["t", 271, 90, "3rd", "b", 26]]}],
+    ["Now lift 3 cubes. Is it the same as lifting the 3rd cube?", [{"k": "own", "crop": [-4, -10, 402, 124], "marks": [["t", 103, 90, "1st", "b", 26], ["t", 187, 90, "2nd", "b", 26], ["t", 271, 90, "3rd", "b", 26], ["ring", 235, 3, 72, 72]], "h": 170}, {"k": "own", "crop": [-4, -10, 402, 124], "marks": [["path", "M68,5 h238 v68 h-238 Z", "y"], ["t", 187, 90, "3 cubes", "b", 26]], "h": 170}]]
+   ],
+   "see": [
+    ["Look at the line. Point to the flag. This is the front.", {"k": "own", "crop": [-4, -10, 402, 124], "marks": [["ring", 6, -2, 58, 78]]}],
+    ["Count from the flag: 1st, 2nd, 3rd. How many cubes are 3rd?", {"k": "own", "crop": [-4, -10, 402, 124], "marks": [["t", 103, 90, "1st", "b", 26], ["t", 187, 90, "2nd", "b", 26], ["t", 271, 90, "3rd", "b", 26]]}],
+    ["The 3rd cube is only 1 cube.", {"k": "own", "crop": [-4, -10, 402, 124], "marks": [["t", 103, 90, "1st", "b", 26], ["t", 187, 90, "2nd", "b", 26], ["t", 271, 90, "3rd", "b", 26], ["ring", 235, 3, 72, 72]]}],
+    ["Now ring 3 cubes. This tells how many.", {"k": "own", "crop": [-4, -10, 402, 124], "marks": [["path", "M68,5 h238 v68 h-238 Z", "y"], ["t", 187, 90, "3 cubes", "b", 26]]}],
+    ["Look at the 2 rings. Do they show the same thing?", [{"k": "own", "crop": [-4, -10, 402, 124], "marks": [["t", 103, 90, "1st", "b", 26], ["t", 187, 90, "2nd", "b", 26], ["t", 271, 90, "3rd", "b", 26], ["ring", 235, 3, 72, 72]], "h": 170}, {"k": "own", "crop": [-4, -10, 402, 124], "marks": [["path", "M68,5 h238 v68 h-238 Z", "y"], ["t", 187, 90, "3 cubes", "b", 26]], "h": 170}]],
+    ["So circle True or False. Tell why.", [{"k": "own", "crop": [-4, -10, 402, 124], "h": 190, "marks": [["t", 103, 90, "1st", "b", 26], ["t", 187, 90, "2nd", "b", 26], ["t", 271, 90, "3rd", "b", 26], ["ring", 235, 3, 72, 72]]}, {"k": "gk", "p": [["t", "Dalal: 3rd means 3 cubes.", "k", 30], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the 5th star. We decide if it is last.",
+  "steps": [
+   "Start at the flag. Say 1st, 2nd, 3rd, 4th.",
+   "The next star is the one we color.",
+   "Look after that star. No star is there.",
+   "So color the 5th star. It is last. Circle Yes."
+  ],
+  "why": "There are 5 stars, and 5th is the end of the line.",
+  "say": [
+   "1st, 2nd, 3rd, 4th, 5th.",
+   "No star comes after it.",
+   "The 5th star is last."
+  ],
+  "answer": "I color the 5th star. Yes, it is the last one.",
+  "pic": {
+   "fp": "n5ge7y",
+   "make": [
+    ["Put a flag on the table. This is the front.", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["fill", 62, 0, 460, 116, "w"]]}],
+    ["Line up 5 paper stars.", {"k": "own", "crop": [-4, -34, 516, 156]}],
+    ["Touch them 1 by 1. Start at the flag. Say 1st, 2nd ...", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["arrow", 76, -18, 196, -18, "g"]]}],
+    ["Stop at 5th. Is there a star after it?", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26]]}]
+   ],
+   "see": [
+    ["The flag shows the front. What position is the star next to it?", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "?", "r", 34], ["arrow", 106, -30, 106, -2, "r"]]}],
+    ["It is 1st. What position is the next star?", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "?", "r", 34], ["arrow", 196, -30, 196, -2, "r"]]}],
+    ["It is 2nd. What position is the next star?", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "?", "r", 34], ["arrow", 286, -30, 286, -2, "r"]]}],
+    ["It is 3rd. What position is the next star?", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "?", "r", 34], ["arrow", 376, -30, 376, -2, "r"]]}],
+    ["It is 4th. Is the 4th star last? Last means nothing comes after it.", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "4th", "b", 26], ["ring", 336, 0, 80, 80]]}],
+    ["No. 1 more star comes after it. Point to that star.", {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "4th", "b", 26], ["arrow", 376, -18, 452, -18, "g"]]}],
+    ["So color the 5th star. Is it last? Circle Yes or No.", [{"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "4th", "b", 26]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "4th", "b", 26]], "crop": [-4, -34, 516, 156]},
+    {"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "4th", "b", 26], ["arrow", 376, -18, 452, -18, "g"]]},
+    {"k": "own", "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "4th", "b", 26], ["t", 466, 96, "?", "b", 30], ["ring", 426, 0, 80, 80]], "crop": [-4, -34, 516, 156]},
+    [{"k": "own", "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "4th", "b", 26], ["fill", 465.5, 6.0, 1.0, 2.5, "y"], ["fill", 465.5, 6.0, 1.0, 2.5, "y"], ["fill", 464.4, 8.5, 3.1, 2.5, "y"], ["fill", 464.4, 8.5, 3.1, 2.5, "y"], ["fill", 463.4, 11.01, 5.2, 2.5, "y"], ["fill", 463.4, 11.01, 5.2, 2.5, "y"], ["fill", 462.4, 13.51, 7.3, 2.5, "y"], ["fill", 462.4, 13.51, 7.3, 2.5, "y"], ["fill", 461.3, 16.02, 9.3, 2.5, "y"], ["fill", 461.3, 16.02, 9.3, 2.5, "y"], ["fill", 460.3, 18.52, 11.4, 2.5, "y"], ["fill", 460.3, 18.52, 11.4, 2.5, "y"], ["fill", 459.2, 21.02, 13.5, 2.5, "y"], ["fill", 459.2, 21.02, 13.5, 2.5, "y"], ["fill", 458.2, 23.53, 15.6, 2.5, "y"], ["fill", 458.2, 23.53, 15.6, 2.5, "y"], ["fill", 457.2, 26.03, 17.7, 2.5, "y"], ["fill", 457.2, 26.03, 17.7, 2.5, "y"], ["fill", 445.6, 28.53, 40.9, 2.5, "y"], ["fill", 445.6, 28.53, 40.9, 2.5, "y"], ["fill", 433.4, 31.04, 65.2, 2.5, "y"], ["fill", 433.4, 31.04, 65.2, 2.5, "y"], ["fill", 436.3, 33.54, 59.3, 2.5, "y"], ["fill", 436.3, 33.54, 59.3, 2.5, "y"], ["fill", 439.3, 36.05, 53.5, 2.5, "y"], ["fill", 439.3, 36.05, 53.5, 2.5, "y"], ["fill", 442.2, 38.55, 47.6, 2.5, "y"], ["fill", 442.2, 38.55, 47.6, 2.5, "y"], ["fill", 445.1, 41.05, 41.8, 2.5, "y"], ["fill", 445.1, 41.05, 41.8, 2.5, "y"], ["fill", 448.0, 43.56, 35.9, 2.5, "y"], ["fill", 448.0, 43.56, 35.9, 2.5, "y"], ["fill", 450.5, 46.06, 31.0, 2.5, "y"], ["fill", 450.5, 46.06, 31.0, 2.5, "y"], ["fill", 449.9, 48.57, 32.2, 2.5, "y"], ["fill", 449.9, 48.57, 32.2, 2.5, "y"], ["fill", 449.3, 51.07, 33.4, 2.5, "y"], ["fill", 449.3, 51.07, 33.4, 2.5, "y"], ["fill", 448.7, 53.57, 34.6, 2.5, "y"], ["fill", 448.7, 53.57, 34.6, 2.5, "y"], ["fill", 448.1, 56.08, 35.8, 2.5, "y"], ["fill", 448.1, 56.08, 35.8, 2.5, "y"], ["fill", 447.5, 58.58, 15.8, 2.5, "y"], ["fill", 447.5, 58.58, 15.8, 2.5, "y"], ["fill", 468.7, 58.58, 15.8, 2.5, "y"], ["fill", 468.7, 58.58, 15.8, 2.5, "y"], ["fill", 446.9, 61.08, 12.3, 2.5, "y"], ["fill", 446.9, 61.08, 12.3, 2.5, "y"], ["fill", 472.8, 61.08, 12.3, 2.5, "y"], ["fill", 472.8, 61.08, 12.3, 2.5, "y"], ["fill", 446.3, 63.59, 8.8, 2.5, "y"], ["fill", 446.3, 63.59, 8.8, 2.5, "y"], ["fill", 476.9, 63.59, 8.8, 2.5, "y"], ["fill", 476.9, 63.59, 8.8, 2.5, "y"], ["fill", 445.7, 66.09, 5.3, 2.5, "y"], ["fill", 445.7, 66.09, 5.3, 2.5, "y"], ["fill", 481.0, 66.09, 5.3, 2.5, "y"], ["fill", 481.0, 66.09, 5.3, 2.5, "y"], ["fill", 445.1, 68.6, 1.8, 2.5, "y"], ["fill", 445.1, 68.6, 1.8, 2.5, "y"], ["fill", 485.1, 68.6, 1.8, 2.5, "y"], ["fill", 485.1, 68.6, 1.8, 2.5, "y"], ["path", "M466,6 L475.5,28.9 L500.2,30.9 L481.4,47 L487.2,71.1 L466,58.2 L444.8,71.1 L450.6,47 L431.8,30.9 L456.5,28.9 Z", "k"], ["t", 466, 96, "5th", "b", 26]], "crop": [-4, -34, 516, 156]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: which one is 3rd.",
+  "steps": [
+   "Start at the front. The flag shows the front.",
+   "Count from the front: 1st, 2nd, and the next one.",
+   "So the apple is 3rd. Circle the apple."
+  ],
+  "why": "3rd is number 3 when we count from the front.",
+  "say": [
+   "Start at the front.",
+   "1st, 2nd, 3rd.",
+   "The apple is 3rd."
+  ],
+  "answer": "The apple is 3rd.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 62, 120]]}, {"k": "own", "marks": [["t", 110, 108, "1st", "b", 26], ["t", 208, 108, "2nd", "b", 26], ["t", 306, 108, "?", "b", 26]]}, {"k": "own", "marks": [["t", 110, 108, "1st", "b", 26], ["t", 208, 108, "2nd", "b", 26], ["t", 306, 108, "3rd", "b", 26], ["ring", 264, 6, 84, 86]]}]
+ }
+}

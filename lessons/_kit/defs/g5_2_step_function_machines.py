@@ -86,7 +86,7 @@ L = dict(
              work="", a="19 − 4 = 15, 15 ÷ 3 = 5. The input is 5."),
         dict(wide=True, stars=2, prompt="Find the input. Undo the last box first.", svg=machine(None, ["− 3", "× 4"], 40, mids=[None], back=[None, None]),
              work="", a="40 ÷ 4 = 10, 10 + 3 = 13. The input is 13."),
-        dict(wide=True, stars=2, prompt="Teddy says the outputs will be the same. Is Teddy correct?",
+        dict(wide=True, stars=2, prompt="Talal says the outputs will be the same. Is Talal correct?",
              svg=pair(machine(1, ["× 5", "+ 2"], None, mids=[None]), machine(1, ["+ 2", "× 5"], None, mids=[None])),
              work=SAME, a="No. 1 × 5 = 5, 5 + 2 = 7. 1 + 2 = 3, 3 × 5 = 15. 7 and 15 are different."),
         dict(stars=3, prompt="Write one step that gives the same output. Check with an input.",
@@ -126,7 +126,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Cover box 2 while doing box 1. Use small inputs (1, 2, 3) first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students write the middle number in the small box every time.</p>
 <h4>Skip if overloaded</h4><p>Protect: run forwards, run backwards (inverse in reverse order), and “order can matter”. Reduce or skip: the one-step and ticket problems until forwards and backwards are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 → × 5 → + 4 → 19. Shows: runs a 2-step machine forwards.</li><li>× 5 then − 4 gives 51: undo − 4 (51 + 4 = 55), then undo × 5 (55 ÷ 5 = 11). Shows: finds a missing input with the inverse in reverse order.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 → × 5 → + 4 → 19. Shows: runs a 2-step machine forwards.</li></ul>
 <h4>Show call</h4><p>Show × 3 → − 1 and − 1 → × 3 with input 4 (outputs 11 and 9). “Same functions. Why are the outputs different?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I ___, that gives ___, then I ___.” · “To undo it I ___ first, then ___.”</p><h4>Support</h4><p>A times table square on the table. The small box between the steps holds the middle number.</p>""",
@@ -209,12 +209,12 @@ for p, g in zip(L["youdo"], [
         tier2="Forced choice for each red box: “÷ 4 or × 4?”, then “+ 3 or − 3?”",
         watch="40 + 3 first, or 10 − 3 = 7 (the same operation).", stuck="Check forwards: 13 − 3 = 10, 10 × 4 = 40."),
     _gd(point="★★ Order changes the output: 7 and 15.",
-        steps="1. Run the top: 1 × 5 = 5, 5 + 2 = 7. 2. Run the bottom: 1 + 2 = 3, 3 × 5 = 15. 3. Compare: 7 and 15. 4. Decide if Teddy is correct.",
+        steps="1. Run the top: 1 × 5 = 5, 5 + 2 = 7. 2. Run the bottom: 1 + 2 = 3, 3 × 5 = 15. 3. Compare: 7 and 15. 4. Decide if Talal is correct.",
         tell="“Run both machines before you decide. Do not guess from the boxes.”",
-        ell="Frame: “Teddy is ___ because the outputs are ___ and ___.”",
+        ell="Frame: “Talal is ___ because the outputs are ___ and ___.”",
         tier2="Real counters for input 1. Act out each machine.",
-        watch="Agreeing with Teddy because the same boxes are used. Say: “Run them. What did you get?”",
-        student="“Teddy is wrong. The outputs are 7 and 15. The order matters.”", reveals="Over-generalizing “order never matters”."),
+        watch="Agreeing with Talal because the same boxes are used. Say: “Run them. What did you get?”",
+        student="“Talal is wrong. The outputs are 7 and 15. The order matters.”", reveals="Over-generalizing “order never matters”."),
     _gd(point="★★★ Reduce 2 steps to 1 and check with an input.",
         steps="1. Pick an input, like 1. 2. Run both steps. 3. Ask “What one step gets the same output?” 4. Test it on a second input.",
         tell="“Use a small input like 1 or 2 to test. Look out: × then × combine by multiplying.”",
@@ -224,7 +224,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Tickets: 4 × 3 = 12. 2. Add delivery: 12 + 2 = 14. 3. Write QR 14.",
         tell="“Delivery is paid one time. Do the tickets first, then add the delivery.”",
         ell="Pre-teach “ticket”, “delivery”, “each”. Point to the × 3 box: “QR 3 for each ticket”.",
-        student="“First I × 3, that gives 12, then I + 2.”", watch="Forgetting delivery, or adding it to each ticket (4 × 5 = 20). Say: “Delivery is paid one time. Which box is it?”", tier2="Draw 4 tickets with QR 3 on each, then 1 delivery box. Skip if overloaded.", reveals="Stretch: Sam pays QR 20. How many tickets? Backwards: 20 − 2 = 18, 18 ÷ 3 = 6."),
+        student="“First I × 3, that gives 12, then I + 2.”", watch="Forgetting delivery, or adding it to each ticket (4 × 5 = 20). Say: “Delivery is paid one time. Which box is it?”", tier2="Draw 4 tickets with QR 3 on each, then 1 delivery box. Skip if overloaded.", reveals="Stretch: Saad pays QR 20. How many tickets? Backwards: 20 − 2 = 18, 18 ÷ 3 = 6."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Forwards: 3 × 5 = 15, 15 + 4 = 19.",
@@ -249,7 +249,7 @@ add_intros(L,
           "In this problem we find the input. We undo − 3, then + 10.", "In this problem we compare 2 machines that only multiply."],
     youdo=["In this problem we find the output: × 5, then + 2.", "In this problem we find the output: − 3, then ÷ 2.",
            "In this problem we complete a table with a 2-step machine.", "In this problem we find the input. We undo + 4, then × 3.",
-           "In this problem we find the input. We undo × 4, then − 3.", "In this problem we check Teddy. Does the order matter?",
+           "In this problem we find the input. We undo × 4, then − 3.", "In this problem we check Talal. Does the order matter?",
            "In this problem we write 2 steps as 1 step.", "In this problem a 2-step machine finds the cost of tickets."],
     exit=["In this problem we find the output.", "In this problem we find the input."])
 add_tools(L, "prereq", [[FM(5, ["× 3"], "?", answer=15)], [{"k": "multchart", "col": 5}], [FM("?", ["− 8"], 2, answer=10)]])
@@ -339,7 +339,7 @@ _cards("youdo", [
          ["Bar of 40 in 4 parts of 10.", "Number line: 10 forwards 3 to 13."], "“× 4 was last. ÷ 4 undoes it. Then + 3 undoes − 3.”",
          [FM("?", ["− 3", "× 4"], 40, answer=13), {"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": "?", "answer": 10}, NL(0, 15, marks=[10, 13], jumps=[[10, 13, "+ 3"]])]),
     _sup(["Top: 1 cube, × 5 is 5, + 2 is 7.", "Bottom: 1 cube, + 2 is 3, × 5 is 15.", "Put the towers side by side: 7 and 15."],
-         ["Draw both machines. Fill the small boxes: 5 and 3."], "“Teddy guessed. We run both machines and check.”",
+         ["Draw both machines. Fill the small boxes: 5 and 3."], "“Talal guessed. We run both machines and check.”",
          [FM(1, ["× 5", "+ 2"], "?", answer=7), FM(1, ["+ 2", "× 5"], "?", answer=15)]),
     _sup(["Input 1 cube. × 5 then × 2: 10 cubes. One step: × 10.", "Input 1. + 12 then − 2: 11. That is 1 + 10.", "Input 1. × 8 (8) then ÷ 2 (4): × 4."],
          ["Array: 5 groups of 2 make 10 groups of 1.", "Number line: + 12 then back 2 lands 10 to the right."], "“Try input 1. What one step gets the same output?”",
@@ -372,7 +372,7 @@ L["warm4_guides"] = [
         support=dict(concrete=["Make 3 groups of 5 cubes (15).", "Put 4 more cubes next to them.", "Count: 19."],
                      visual=["Bar model: 4, then 3 bars of 5.", "4 + 15 = 19."], say="“3 × 5 is the groups. Then we add the 4 extra.”",
                      tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 15], "answer": 19}])),
-    _gd(intro="In this box we multiply a 4-digit number by 4.", steps=["Write it in columns.", "4 ones × 4 = 24: write 4, carry 2 tens.", "Go on: tens, hundreds, thousands.", "Answer 4,944."],
+    _gd(intro="In this box we multiply a 4-digit number by 4.", steps=["Write it in columns.", "4 ones × 4 = 24: write 4, exchange 20 ones for 2 tens.", "Go on: tens, hundreds, thousands.", "Answer 4,944."],
         point="We multiply each place value: 1,000 × 4, 200 × 4, 30 × 4 and 6 × 4, then add them.", ell="Frame: “___ times 4 is ___.”",
         tier2="Partition first: 4,000 + 800 + 120 + 24.", watch="Forgetting the carried 2 tens (4,924).",
         tools=[{"k": "column", "op": "×", "a": "1,236", "b": 4}],

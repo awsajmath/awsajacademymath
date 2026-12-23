@@ -1,0 +1,706 @@
+{
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "The 3rd shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
+ },
+ "wedo-0": {
+  "goal": "We find: the rule for the hoops.",
+  "steps": [
+   "Read the hoops: all circles, all triangles.",
+   "Check the colors: red, blue, yellow. Not the same.",
+   "Check the shapes: each hoop has 1 shape.",
+   "So the rule is shape. Circle shape."
+  ],
+  "why": "Each hoop has only 1 shape, but the colors are mixed, so the rule is shape.",
+  "say": [
+   "Each hoop has 1 shape.",
+   "The colors are mixed.",
+   "Circles and triangles.",
+   "The rule is shape."
+  ],
+  "answer": "The rule is shape: circles in one hoop, triangles in the other."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "So there are 4 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 4 stars."
+  ],
+  "answer": "There are 4 stars."
+ },
+ "youdo-8": {
+  "goal": "We find: how many in each group.",
+  "steps": [
+   "Count the green leaves: 1, 2, 3, 4.",
+   "Count the orange leaves: 1, 2, 3.",
+   "So there are 4 green leaves and 3 orange leaves."
+  ],
+  "why": "We counted each group by itself, from 1.",
+  "say": [
+   "Count each group.",
+   "Start at 1 each time.",
+   "4 green leaves and 3 orange leaves."
+  ],
+  "answer": "There are 4 green leaves and 3 orange leaves."
+ },
+ "youdo-7": {
+  "goal": "We decide: are the shapes sorted by color? True or False.",
+  "steps": [
+   "Look at the first hoop: all red.",
+   "Look at the second hoop: all blue.",
+   "Each hoop has 1 color.",
+   "So it is True. Circle True."
+  ],
+  "why": "Every shape in the first hoop is red and every shape in the second hoop is blue.",
+  "say": [
+   "Check every hoop.",
+   "Red in one, blue in one.",
+   "It is True."
+  ],
+  "answer": "True. The red shapes are in one hoop and the blue shapes in the other.",
+  "pic": {
+   "fp": "kjeqyf",
+   "make": [
+    ["Make 2 hoops of shape tiles like this.", {"k": "own", "crop": [0, 0, 396, 172]}],
+    ["Take these 2 tiles. What is the same?", {"k": "own", "crop": [0, 0, 396, 172], "marks": [["ring", 21, 49, 46, 42], ["ring", 76, 51, 40, 40], ["t", 96, 155, "?", "b", 22]]}],
+    ["They are both red.", {"k": "own", "crop": [0, 0, 396, 172], "marks": [["ring", 21, 49, 46, 42], ["ring", 76, 51, 40, 40], ["t", 96, 155, "red", "k", 25]]}],
+    ["Take these 2 tiles. What is the same?", {"k": "own", "crop": [0, 0, 396, 172], "marks": [["ring", 228, 51, 40, 40], ["ring", 277, 49, 46, 42], ["t", 96, 155, "red", "k", 25], ["t", 300, 155, "?", "b", 22]]}]
+   ],
+   "see": [
+    ["Look at the 2 hoops of shapes.", {"k": "own", "crop": [0, 0, 396, 172]}],
+    ["Look in this hoop. How many colors?", {"k": "own", "crop": [0, 0, 396, 172], "marks": [["path", "M8,71 a88,63 0 1,0 176,0 a88,63 0 1,0 -176,0", "y"], ["t", 96, 155, "?", "b", 22]]}],
+    ["1 color: red.", {"k": "own", "crop": [0, 0, 396, 172], "marks": [["path", "M8,71 a88,63 0 1,0 176,0 a88,63 0 1,0 -176,0", "y"], ["t", 96, 155, "red", "k", 25]]}],
+    ["Look in this hoop. How many colors?", {"k": "own", "crop": [0, 0, 396, 172], "marks": [["path", "M212,71 a88,63 0 1,0 176,0 a88,63 0 1,0 -176,0", "y"], ["t", 96, 155, "red", "k", 25], ["t", 300, 155, "?", "b", 22]]}],
+    ["So is each hoop 1 color? Circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["t", "The shapes are sorted by color.", "k", 28], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: 6, 7, ?",
+  "steps": [
+   "6 to 7 is 1 more.",
+   "Every number goes up 1.",
+   "7 and 1 more is 8.",
+   "So the missing number is 8."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "6, 7, 8."
+  ],
+  "answer": "The missing number is 8."
+ },
+ "youdo-4": {
+  "goal": "We find: the ball in the wrong group.",
+  "steps": [
+   "The blue hoop has only blue balls. It is right.",
+   "Look in the red hoop. Say each color.",
+   "One ball does not match the other 3.",
+   "So circle the blue ball in the red hoop."
+  ],
+  "why": "Every ball in the red hoop must be red.",
+  "say": [
+   "This hoop is for red.",
+   "One ball is blue.",
+   "Circle the blue ball."
+  ],
+  "answer": "The blue ball is in the wrong group. It is in the red hoop.",
+  "pic": {
+   "fp": "1lilzzz",
+   "make": [
+    ["Make 2 hoops of balls like this.", {"k": "own", "crop": [0, 0, 436, 210]}],
+    ["Pick up this one. Is it red?", {"k": "own", "crop": [0, 0, 436, 210], "marks": [["ring", 30.4, 53.4, 43.199999999999996, 43.199999999999996], ["t", 46, 110, "?", "b", 30]]}],
+    ["Yes. It is red. It stays.", {"k": "own", "crop": [0, 0, 436, 210], "marks": [["ring", 30.4, 53.4, 43.199999999999996, 43.199999999999996], ["t", 46, 110, "red", "k", 24]]}],
+    ["Pick up the others here. Is each one red?", {"k": "own", "crop": [0, 0, 436, 210], "marks": [["ring", 84.4, 53.4, 43.19999999999999, 43.199999999999996], ["ring", 138.4, 53.4, 43.19999999999999, 43.199999999999996], ["ring", 84.4, 107.4, 43.19999999999999, 43.19999999999999], ["t", 106, 192, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Read the name on each hoop.", {"k": "own", "crop": [0, 0, 436, 210], "marks": [["ring", 74, 2, 64, 35], ["ring", 292, 2, 76, 35]]}],
+    ["Look in this hoop. Is each one blue?", {"k": "own", "crop": [0, 0, 436, 210], "marks": [["path", "M232,102 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 330, 192, "?", "b", 30]]}],
+    ["Yes. Each one is blue.", {"k": "own", "crop": [0, 0, 436, 210], "marks": [["path", "M232,102 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 330, 192, "yes", "k", 26]]}],
+    ["Look in this hoop. Is each one red?", {"k": "own", "crop": [0, 0, 436, 210], "marks": [["path", "M8,102 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 330, 192, "yes", "k", 26], ["t", 106, 192, "?", "b", 30]]}],
+    ["So circle the one that is not red.", {"k": "own"}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the group with more apples.",
+  "steps": [
+   "Count the first group: 1, 2.",
+   "Count the other group: 1, 2, 3, 4, 5.",
+   "More means the greater number.",
+   "So 5 is more than 2. Circle the group of 5 apples."
+  ],
+  "why": "More means the greater number. 5 is greater than 2.",
+  "say": [
+   "This group has 2.",
+   "This group has 5.",
+   "5 is more than 2."
+  ],
+  "answer": "The group of 5 apples has more. 5 is more than 2.",
+  "pic": {
+   "fp": "rahmmr",
+   "see": [
+    ["Look at this group. How many apples?", {"k": "own", "crop": [-4, -4, 384, 172], "marks": [["path", "M17,30 h102 a14,14 0 0 1 14,14 v48 a14,14 0 0 1 -14,14 h-102 a14,14 0 0 1 -14,-14 v-48 a14,14 0 0 1 14,-14", "y"], ["t", 68, 152, "?", "b", 30]]}],
+    ["There are 2 apples.", {"k": "own", "crop": [-4, -4, 384, 172], "marks": [["path", "M17,30 h102 a14,14 0 0 1 14,14 v48 a14,14 0 0 1 -14,14 h-102 a14,14 0 0 1 -14,-14 v-48 a14,14 0 0 1 14,-14", "y"], ["t", 68, 152, "2", "b", 30]]}],
+    ["Look at the other group. How many apples?", {"k": "own", "crop": [-4, -4, 384, 172], "marks": [["path", "M203,3 h156 a14,14 0 0 1 14,14 v102 a14,14 0 0 1 -14,14 h-156 a14,14 0 0 1 -14,-14 v-102 a14,14 0 0 1 14,-14", "y"], ["t", 68, 152, "2", "b", 30], ["t", 281, 152, "?", "b", 30]]}],
+    ["There are 5 apples.", {"k": "own", "crop": [-4, -4, 384, 172], "marks": [["path", "M203,3 h156 a14,14 0 0 1 14,14 v102 a14,14 0 0 1 -14,14 h-156 a14,14 0 0 1 -14,-14 v-102 a14,14 0 0 1 14,-14", "y"], ["t", 68, 152, "2", "b", 30], ["t", 281, 152, "5", "b", 30]]}],
+    ["So look at 2 and 5. Circle the group with more.", {"k": "own", "crop": [-4, -4, 384, 172], "marks": [["t", 68, 152, "2", "b", 30], ["t", 281, 152, "5", "b", 30]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the blue ball.",
+  "steps": [
+   "Say each color.",
+   "The first ball is red. The last ball is yellow.",
+   "So the middle ball is blue. Circle it."
+  ],
+  "why": "All 3 are balls. Only the color is different.",
+  "say": [
+   "Red, blue, yellow.",
+   "The middle ball is blue."
+  ],
+  "answer": "The middle ball is the blue ball.",
+  "pic": {
+   "fp": "kfuwpi",
+   "see": [
+    ["Point to each ball. Say its color.", {"k": "own", "crop": [0, 0, 226, 92]}],
+    ["Look at this ball. Is it blue?", {"k": "own", "crop": [0, 0, 226, 92], "marks": [["ring", 4.800000000000001, 4.800000000000001, 56.400000000000006, 56.400000000000006], ["t", 33, 78, "?", "b", 30]]}],
+    ["No. This ball is red.", {"k": "own", "crop": [0, 0, 226, 92], "marks": [["ring", 4.800000000000001, 4.800000000000001, 56.400000000000006, 56.400000000000006], ["t", 33, 78, "red", "k", 26]]}],
+    ["Look at the other 2 balls. Which is blue?", {"k": "own", "crop": [0, 0, 226, 92], "marks": [["ring", 84.8, 4.800000000000001, 56.39999999999999, 56.400000000000006], ["ring", 164.8, 4.800000000000001, 56.39999999999998, 56.400000000000006], ["t", 33, 78, "red", "k", 26], ["t", 113, 78, "?", "b", 30], ["t", 193, 78, "?", "b", 30]]}],
+    ["So circle the blue ball.", {"k": "own", "crop": [0, 0, 226, 92]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the 2 that are the same.",
+  "steps": [
+   "Say each name.",
+   "The star does not match.",
+   "So the 2 apples are the same. Circle the 2 apples."
+  ],
+  "why": "Same means they match.",
+  "say": [
+   "Apple, star, apple.",
+   "The 2 apples are the same."
+  ],
+  "answer": "The 2 apples are the same.",
+  "pic": {
+   "fp": "10psxav",
+   "see": [
+    ["Point to each one. Say its name.", {"k": "own", "crop": [0, -6, 226, 98]}],
+    ["Look at these 2. Are they the same?", {"k": "own", "crop": [0, -6, 226, 98], "marks": [["ring", 5, -1, 57, 64], ["ring", 82, 1, 62, 59], ["t", 33, 78, "?", "b", 30], ["t", 113, 78, "?", "b", 30]]}],
+    ["No. An apple is not a star.", {"k": "own", "crop": [0, -6, 226, 98], "marks": [["ring", 5, -1, 57, 64], ["ring", 82, 1, 62, 59], ["t", 33, 78, "apple", "k", 26], ["t", 113, 78, "star", "k", 26]]}],
+    ["Look at the last one. Which one does it match?", {"k": "own", "crop": [0, -6, 226, 98], "marks": [["ring", 165, -1, 57, 64], ["t", 33, 78, "apple", "k", 26], ["t", 113, 78, "star", "k", 26], ["t", 193, 78, "?", "b", 30]]}],
+    ["So circle the 2 that are the same.", {"k": "own", "crop": [0, -6, 226, 98]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the car that is a different color.",
+  "steps": [
+   "Say each color.",
+   "3 cars are blue.",
+   "So the red car is different. Circle the red car."
+  ],
+  "why": "Different means not the same. They are all cars, but one color is not the same.",
+  "say": [
+   "3 cars are blue.",
+   "1 car is red.",
+   "The red car is different."
+  ],
+  "answer": "The red car is a different color.",
+  "pic": {
+   "fp": "1sua3gz",
+   "see": [
+    ["Point to each car. Say its color.", {"k": "own", "crop": [0, 0, 258, 86]}],
+    ["Look at these 2 cars. Is the color the same?", {"k": "own", "crop": [0, 0, 258, 86], "marks": [["ring", 1, 10, 58, 43], ["ring", 67, 10, 58, 43], ["t", 30, 71, "?", "b", 30], ["t", 96, 71, "?", "b", 30]]}],
+    ["Yes. These 2 cars are blue.", {"k": "own", "crop": [0, 0, 258, 86], "marks": [["ring", 1, 10, 58, 43], ["ring", 67, 10, 58, 43], ["t", 30, 71, "blue", "k", 26], ["t", 96, 71, "blue", "k", 26]]}],
+    ["Look at the other 2. Which one does not match?", {"k": "own", "crop": [0, 0, 258, 86], "marks": [["ring", 133, 10, 58, 43], ["ring", 199, 10, 58, 43], ["t", 30, 71, "blue", "k", 26], ["t", 96, 71, "blue", "k", 26], ["t", 162, 71, "?", "b", 30], ["t", 228, 71, "?", "b", 30]]}],
+    ["So circle the car that is a different color.", {"k": "own", "crop": [0, 0, 258, 86]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the rule for the 2 hoops.",
+  "steps": [
+   "The first hoop has red cubes.",
+   "The second hoop has yellow cubes.",
+   "All of them are cubes. The shape is the same.",
+   "So the rule is color. Circle color."
+  ],
+  "why": "Each hoop has only 1 color.",
+  "say": [
+   "Red cubes here.",
+   "Yellow cubes here.",
+   "I sorted by color."
+  ],
+  "answer": "The rule is color: red cubes and yellow cubes.",
+  "pic": {
+   "fp": "fsy0xz",
+   "make": [
+    ["Put red and yellow cubes on the table. Mix them.", {"k": "own", "crop": [-4, 0, 212, 150]}],
+    ["Take this red cube. Put it in a hoop.", {"k": "own", "crop": [0, 0, 698, 184], "marks": [["fill", 328, 45, 140, 60, "w"], ["fill", 532, 45, 140, 60, "w"], ["fill", 140, 174, 420, 20, "w"], ["ring", 143, 21, 41, 41], ["arrow", 192, 46, 362, 74, "r"], ["fill", 375, 60, 34, 34, "r"], ["path", "M375,60 h34 v34 h-34 Z", "r"]]}],
+    ["Find the cubes that match. Put them with it.", {"k": "own", "crop": [0, 0, 698, 184], "marks": [["fill", 140, 174, 420, 20, "w"], ["fill", 532, 45, 140, 60, "w"], ["path", "M310,76 a88,68 0 1,0 176,0 a88,68 0 1,0 -176,0", "y"]]}],
+    ["Put the other cubes in this hoop. Do they match?", {"k": "own", "crop": [0, 0, 698, 184], "marks": [["path", "M514,76 a88,68 0 1,0 176,0 a88,68 0 1,0 -176,0", "y"], ["fill", 140, 174, 420, 20, "w"], ["t", 602, 163, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Look: mixed cubes. Now they are in 2 hoops.", {"k": "own", "crop": [0, 0, 698, 184], "marks": [["fill", 140, 174, 420, 20, "w"]]}],
+    ["Look in this hoop. What color are the cubes?", {"k": "own", "crop": [0, 0, 698, 184], "marks": [["path", "M310,76 a88,68 0 1,0 176,0 a88,68 0 1,0 -176,0", "y"], ["fill", 140, 174, 420, 20, "w"], ["t", 398, 163, "?", "b", 30]]}],
+    ["They are all red.", {"k": "own", "crop": [0, 0, 698, 184], "marks": [["path", "M310,76 a88,68 0 1,0 176,0 a88,68 0 1,0 -176,0", "y"], ["fill", 140, 174, 420, 20, "w"], ["t", 398, 163, "red", "k", 26]]}],
+    ["Look in this hoop. What color are the cubes?", {"k": "own", "crop": [0, 0, 698, 184], "marks": [["path", "M514,76 a88,68 0 1,0 176,0 a88,68 0 1,0 -176,0", "y"], ["fill", 140, 174, 420, 20, "w"], ["t", 398, 163, "red", "k", 26], ["t", 602, 163, "?", "b", 30]]}],
+    ["So what is different in the 2 hoops? Circle it.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: another way to sort the fruit.",
+  "steps": [
+   "Now the rule is kind: apples and pears.",
+   "The fruit is all about the same size.",
+   "There are 2 colors: red and green.",
+   "So circle color. Red: 2 red apples. Green: 2 green apples and 2 pears."
+  ],
+  "why": "The same things can be sorted in more than 1 way.",
+  "say": [
+   "Before: apples and pears.",
+   "Now: red and green.",
+   "I can sort by color."
+  ],
+  "answer": "Another way is color. Red: 2 red apples. Green: 2 green apples and 2 pears.",
+  "pic": {
+   "fp": "1hfezw",
+   "make": [
+    ["Put the fruit in 2 hoops like this.", {"k": "own", "crop": [0, 50, 460, 215]}],
+    ["Take these 2 apples. What is different?", {"k": "own", "crop": [0, 50, 460, 215], "marks": [["ring", 58, 103, 46, 52], ["ring", 118, 103, 46, 52], ["t", 111, 250, "?", "b", 30]]}],
+    ["One is red. One is green.", {"k": "own", "crop": [0, 50, 460, 215], "marks": [["ring", 58, 103, 46, 52], ["ring", 118, 103, 46, 52], ["t", 111, 250, "red, green", "k", 26]]}],
+    ["Take all the fruit out. Make 2 new groups.", [{"k": "own", "crop": [0, 48, 460, 192], "h": 170}, {"k": "own", "crop": [0, 78, 460, 164], "h": 190, "marks": [["fill", 40, 50, 370, 28, "w"], ["fill", 60, 101, 102, 111, "w"], ["fill", 294, 101, 102, 111, "w"], ["t", 111, 159, "?", "b", 30], ["t", 345, 159, "?", "b", 30]]}]]
+   ],
+   "see": [
+    ["Now the rule is kind: apples and pears.", {"k": "own", "marks": [["ring", 68, 50, 86, 36], ["ring", 304, 50, 82, 36]]}],
+    ["Look in this hoop. What colors do you see?", {"k": "own", "marks": [["path", "M8,159 a103,78 0 1,0 206,0 a103,78 0 1,0 -206,0", "y"], ["t", 111, 262, "?", "b", 30]]}],
+    ["There are red apples and green apples.", {"k": "own", "marks": [["path", "M8,159 a103,78 0 1,0 206,0 a103,78 0 1,0 -206,0", "y"], ["t", 111, 262, "red, green", "k", 25]]}],
+    ["Look at the size. Are there big and small ones?", {"k": "own", "marks": [["path", "M8,159 a103,78 0 1,0 206,0 a103,78 0 1,0 -206,0", "y"], ["path", "M242,159 a103,78 0 1,0 206,0 a103,78 0 1,0 -206,0", "y"], ["t", 111, 262, "red, green", "k", 25], ["t", 345, 262, "?", "b", 30]]}],
+    ["So circle the rule that makes 2 new groups.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: another way to sort the shapes.",
+  "steps": [
+   "Now the rule is shape: circles and squares.",
+   "The shapes are all about the same size.",
+   "There are 2 colors: red and blue.",
+   "So circle color. Red shapes here, blue shapes here."
+  ],
+  "why": "The same shapes can be sorted in more than 1 way.",
+  "say": [
+   "Before: circles and squares.",
+   "Now: red and blue.",
+   "I can sort by color."
+  ],
+  "answer": "Another way is color: red shapes and blue shapes.",
+  "pic": {
+   "fp": "1hfezw",
+   "make": [
+    ["Put the shapes in 2 hoops like this.", {"k": "own"}],
+    ["Take these 2 circles. What is different?", {"k": "own", "marks": [["ring", 29.299999999999997, 79.3, 45.400000000000006, 45.400000000000006], ["ring", 83.3, 79.3, 45.400000000000006, 45.400000000000006], ["t", 106, 150, "?", "b", 22]]}],
+    ["One is red. One is blue.", {"k": "own", "marks": [["ring", 29.299999999999997, 79.3, 45.400000000000006, 45.400000000000006], ["ring", 83.3, 79.3, 45.400000000000006, 45.400000000000006], ["t", 106, 187, "red, blue", "k", 25]]}],
+    ["Take all the shapes out. Make 2 new groups.", [{"k": "own", "crop": [0, 0, 436, 175], "h": 180}, {"k": "own", "crop": [0, 26, 436, 150], "h": 180, "marks": [["fill", 40, 0, 360, 32, "w"], ["fill", 30, 80, 155, 45, "w"], ["fill", 255, 80, 150, 45, "w"], ["t", 106, 102, "?", "b", 30], ["t", 330, 102, "?", "b", 30]]}]]
+   ],
+   "see": [
+    ["Now the rule is shape: circles and squares.", {"k": "own", "marks": [["ring", 56, 2, 100, 35], ["ring", 276, 2, 110, 35]]}],
+    ["Look in this hoop. What colors do you see?", {"k": "own", "marks": [["path", "M232,102 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 330, 150, "?", "b", 22]]}],
+    ["There are blue squares and a red square.", {"k": "own", "marks": [["path", "M232,102 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 330, 187, "blue, red", "k", 25]]}],
+    ["Look at the size. Are there big and small ones?", {"k": "own", "marks": [["path", "M8,102 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["path", "M232,102 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 150, "?", "b", 22], ["t", 330, 187, "blue, red", "k", 25]]}],
+    ["So circle the rule that makes 2 new groups.", {"k": "own"}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: another way to sort the apples.",
+  "steps": [
+   "Now the rule is color: red and green.",
+   "Each one is an apple. The kind is the same.",
+   "There are 2 sizes: big and small.",
+   "So circle size. Big apples here, small apples here."
+  ],
+  "why": "The same things can be sorted in more than 1 way.",
+  "say": [
+   "Before: red and green.",
+   "Now: big and small.",
+   "I can sort by size."
+  ],
+  "answer": "Another way is size: big apples and small apples.",
+  "pic": {
+   "fp": "1hfezw",
+   "make": [
+    ["Put the apples in 2 hoops like this.", {"k": "own"}],
+    ["Take these 2 green apples. Which one is bigger?", {"k": "own", "marks": [["ring", 311, 68, 55, 64], ["ring", 387, 80, 36, 41], ["t", 401, 146, "?", "b", 22]]}],
+    ["This one is bigger.", {"k": "own", "marks": [["ring", 311, 68, 55, 64], ["t", 371, 187, "bigger", "k", 25]]}],
+    ["Take all the apples out. Make 2 new groups.", [{"k": "own", "crop": [0, 0, 498, 176], "h": 180}, {"k": "own", "crop": [0, 26, 498, 152], "h": 180, "marks": [["fill", 60, 0, 380, 32, "w"], ["fill", 65, 70, 125, 65, "w"], ["fill", 305, 70, 125, 65, "w"], ["t", 127, 102, "?", "b", 30], ["t", 371, 102, "?", "b", 30]]}]]
+   ],
+   "see": [
+    ["Now the rule is color: red and green.", {"k": "own", "marks": [["ring", 94, 2, 66, 35], ["ring", 325, 2, 92, 35]]}],
+    ["Look in this hoop. Are the apples the same size?", {"k": "own", "marks": [["path", "M19,102 a108,68 0 1,0 216,0 a108,68 0 1,0 -216,0", "y"], ["t", 157, 146, "?", "b", 22]]}],
+    ["No. One is big and one is small.", {"k": "own", "marks": [["path", "M19,102 a108,68 0 1,0 216,0 a108,68 0 1,0 -216,0", "y"], ["t", 127, 187, "big, small", "k", 25]]}],
+    ["Look at the kind. Is each one an apple?", {"k": "own", "marks": [["path", "M19,102 a108,68 0 1,0 216,0 a108,68 0 1,0 -216,0", "y"], ["path", "M263,102 a108,68 0 1,0 216,0 a108,68 0 1,0 -216,0", "y"], ["t", 127, 187, "big, small", "k", 25], ["t", 401, 146, "?", "b", 22]]}],
+    ["So circle the rule that makes 2 new groups.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the 2 groups.",
+  "steps": [
+   "Say each name: car or ball.",
+   "Things that are the same go in 1 group.",
+   "So draw a ring around the 3 cars and a ring around the 4 balls."
+  ],
+  "why": "One ring goes around one group.",
+  "say": [
+   "Ring the cars.",
+   "Ring the balls.",
+   "There are 2 groups."
+  ],
+  "answer": "There is a ring around the 3 cars and a ring around the 4 balls.",
+  "pic": {
+   "fp": "meh96g",
+   "make": [
+    ["Put cars and balls on the table like this.", {"k": "own", "crop": [-14, -14, 362, 190]}],
+    ["Pick up this one. What is it?", {"k": "own", "crop": [-14, -14, 362, 190], "marks": [["ring", 67, 11, 63, 48], ["t", 158, 36, "?", "b", 30]]}],
+    ["It is a car. Take a string. Go around the cars.", {"k": "own", "crop": [-14, -14, 362, 190], "marks": [["ring", 67, 11, 63, 48], ["t", 158, 36, "car", "k", 25], ["path", "M-6,75 V22 Q-6,-6 22,-6 H70", "b"]]}],
+    ["Take a new string. Go around the balls.", {"k": "own", "crop": [-14, -14, 362, 190], "marks": [["path", "M-6,75 V22 Q-6,-6 22,-6 H70", "b"], ["path", "M190,75 V22 Q190,-6 218,-6 H262", "b"]]}]
+   ],
+   "see": [
+    ["Point to each one. Say car or ball.", {"k": "own", "crop": [-14, -14, 362, 190]}],
+    ["Look at this one. What is it?", {"k": "own", "crop": [-14, -14, 362, 190], "marks": [["ring", 198.3, 9.599999999999998, 54.39999999999998, 54.400000000000006], ["t", 174, 36, "?", "b", 30]]}],
+    ["It is a ball.", {"k": "own", "crop": [-14, -14, 362, 190], "marks": [["ring", 198.3, 9.599999999999998, 54.39999999999998, 54.400000000000006], ["t", 174, 36, "ball", "k", 25]]}],
+    ["Start your ring here. Which ones go in it?", {"k": "own", "crop": [-14, -14, 362, 190], "marks": [["path", "M190,75 V22 Q190,-6 218,-6 H262", "b"]]}],
+    ["So draw 1 ring around each group.", {"k": "own", "crop": [-14, -14, 362, 190]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-14, -14, 362, 190]},
+    {"k": "own", "crop": [-14, -14, 362, 190], "marks": [["path", "M190,75 V22 Q190,-6 218,-6 H262", "b"]]},
+    {"k": "own", "crop": [-14, -14, 362, 190], "marks": [["path", "M12,3 h108 a16,16 0 0 1 16,16 v98 a16,16 0 0 1 -16,16 h-108 a16,16 0 0 1 -16,-16 v-98 a16,16 0 0 1 16,-16 Z", "b"], ["path", "M205,-1 h104 a16,16 0 0 1 16,16 v102 a16,16 0 0 1 -16,16 h-104 a16,16 0 0 1 -16,-16 v-102 a16,16 0 0 1 16,-16 Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 groups.",
+  "steps": [
+   "Say each name: apple or pear.",
+   "Things that are the same go in 1 group.",
+   "So draw a ring around the 3 apples and a ring around the 4 pears."
+  ],
+  "why": "One ring goes around one group.",
+  "say": [
+   "Ring the apples.",
+   "Ring the pears.",
+   "There are 2 groups."
+  ],
+  "answer": "There is a ring around the 3 apples and a ring around the 4 pears.",
+  "pic": {
+   "fp": "meh96g",
+   "make": [
+    ["Put apples and pears on the table like this.", {"k": "own", "crop": [-14, -16, 366, 196]}],
+    ["Pick up this one. What is it?", {"k": "own", "crop": [-14, -16, 366, 196], "marks": [["ring", 74, 0, 55, 64], ["t", 160, 38, "?", "b", 30]]}],
+    ["It is an apple. Take a string. Go around the apples.", {"k": "own", "crop": [-14, -16, 366, 196], "marks": [["ring", 74, 0, 55, 64], ["t", 160, 38, "apple", "k", 25], ["path", "M-6,75 V20 Q-6,-9 22,-9 H70", "b"]]}],
+    ["Take a new string. Go around the pears.", {"k": "own", "crop": [-14, -16, 366, 196], "marks": [["path", "M-6,75 V20 Q-6,-9 22,-9 H70", "b"], ["path", "M190,75 V20 Q190,-9 218,-9 H262", "b"]]}]
+   ],
+   "see": [
+    ["Point to each one. Say apple or pear.", {"k": "own", "crop": [-14, -16, 366, 196]}],
+    ["Look at this one. What is it?", {"k": "own", "crop": [-14, -16, 366, 196], "marks": [["ring", 207, 4, 47, 61], ["t", 180, 38, "?", "b", 30]]}],
+    ["It is a pear.", {"k": "own", "crop": [-14, -16, 366, 196], "marks": [["ring", 207, 4, 47, 61], ["t", 180, 38, "pear", "k", 25]]}],
+    ["Start your ring here. Which ones go in it?", {"k": "own", "crop": [-14, -16, 366, 196], "marks": [["path", "M190,75 V20 Q190,-9 218,-9 H262", "b"]]}],
+    ["So draw 1 ring around each group.", {"k": "own", "crop": [-14, -16, 366, 196]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-14, -16, 366, 196]},
+    {"k": "own", "crop": [-14, -16, 366, 196], "marks": [["path", "M190,75 V20 Q190,-9 218,-9 H262", "b"]]},
+    {"k": "own", "crop": [-14, -16, 366, 196], "marks": [["path", "M12,-4 h108 a16,16 0 0 1 16,16 v112 a16,16 0 0 1 -16,16 h-108 a16,16 0 0 1 -16,-16 v-112 a16,16 0 0 1 16,-16 Z", "b"], ["path", "M212,-4 h100 a16,16 0 0 1 16,16 v112 a16,16 0 0 1 -16,16 h-100 a16,16 0 0 1 -16,-16 v-112 a16,16 0 0 1 16,-16 Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the rule for the 3 hoops.",
+  "steps": [
+   "Look at the colors. Each hoop has 3 colors.",
+   "The first hoop has squares.",
+   "The second hoop has triangles. The third hoop has rectangles.",
+   "So the rule is shape. Circle shape."
+  ],
+  "why": "The rule is what is the same in every hoop.",
+  "say": [
+   "The colors are mixed.",
+   "The shapes are the same.",
+   "The rule is shape."
+  ],
+  "answer": "The rule is shape: squares, triangles and rectangles.",
+  "pic": {
+   "fp": "fsy0xz",
+   "make": [
+    ["Make 3 hoops of shape tiles like this.", {"k": "own"}],
+    ["Take these 2 tiles. Are the colors the same?", {"k": "own", "marks": [["ring", 195, 95, 50, 45], ["ring", 249, 95, 50, 45], ["t", 247, 254, "?", "b", 30]]}],
+    ["No. One is blue and one is red.", {"k": "own", "marks": [["ring", 195, 95, 50, 45], ["ring", 249, 95, 50, 45], ["t", 247, 254, "blue, red", "k", 24]]}],
+    ["Feel the sides. Are the shapes the same?", {"k": "own", "marks": [["ring", 195, 95, 50, 45], ["ring", 249, 95, 50, 45], ["t", 247, 254, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Look at the 3 hoops and the 2 rules.", {"k": "own"}],
+    ["Look in this hoop. Are the colors the same?", {"k": "own", "marks": [["path", "M8,146 a73,83 0 1,0 146,0 a73,83 0 1,0 -146,0", "y"], ["t", 81, 254, "?", "b", 30]]}],
+    ["No. They are yellow, blue and red.", {"k": "own", "marks": [["path", "M8,146 a73,83 0 1,0 146,0 a73,83 0 1,0 -146,0", "y"], ["t", 120, 254, "yellow, blue, red", "k", 24]]}],
+    ["Look in each hoop. Are the shapes the same?", {"k": "own", "marks": [["path", "M8,146 a73,83 0 1,0 146,0 a73,83 0 1,0 -146,0", "y"], ["path", "M174,146 a73,83 0 1,0 146,0 a73,83 0 1,0 -146,0", "y"], ["path", "M340,146 a73,83 0 1,0 146,0 a73,83 0 1,0 -146,0", "y"], ["t", 81, 254, "?", "b", 30], ["t", 247, 254, "?", "b", 30], ["t", 413, 254, "?", "b", 30]]}],
+    ["So what is the same in each hoop? Circle it.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: the rule for the 2 hoops.",
+  "steps": [
+   "Is it color? No. Each hoop has 3 colors.",
+   "Is it shape? No. Each hoop has 3 shapes.",
+   "Look at the holes: 2 holes here, 4 holes here.",
+   "So the rule is holes. Circle holes."
+  ],
+  "why": "Check each rule. The rule must fit every button in the hoop.",
+  "say": [
+   "Not color.",
+   "Not shape.",
+   "2 holes and 4 holes."
+  ],
+  "answer": "The rule is holes: 2 holes and 4 holes.",
+  "pic": {
+   "fp": "fsy0xz",
+   "make": [
+    ["Make 2 hoops of real buttons like this.", {"k": "own"}],
+    ["Count the holes in this button. How many?", {"k": "own", "marks": [["ring", 296.8, 114.3, 70.39999999999998, 70.39999999999999], ["t", 375, 332, "?", "b", 30]]}],
+    ["It has 4 holes.", {"k": "own", "marks": [["ring", 296.8, 114.3, 70.39999999999998, 70.39999999999999], ["t", 375, 332, "4 holes", "k", 24]]}],
+    ["Count the holes in the others here. Do they match?", {"k": "own", "marks": [["ring", 380, 116, 76, 72], ["ring", 341, 202, 68, 67], ["t", 375, 332, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Look at the 2 hoops and the 3 rules.", {"k": "own"}],
+    ["Look in this hoop. Are the colors the same?", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "?", "b", 30]]}],
+    ["No. They are red, blue and green.", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "red, blue, green", "k", 24]]}],
+    ["Are the shapes the same in this hoop?", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "?", "b", 30]]}],
+    ["No. A circle, a heart and a square.", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 128, 332, "circle, heart, square", "k", 22]]}],
+    ["Count the holes in each button here. How many?", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "?", "b", 30]]}],
+    ["So what is the same in each hoop? Circle it.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the rule for the balls.",
+  "steps": [
+   "Is it color? No. Each hoop has 3 colors.",
+   "The first hoop has big balls.",
+   "The second hoop has small balls.",
+   "So the rule is size. Circle size."
+  ],
+  "why": "The rule is what is the same in every hoop.",
+  "say": [
+   "Big balls here.",
+   "Small balls here.",
+   "The rule is size."
+  ],
+  "answer": "The rule is size: big balls and small balls.",
+  "pic": {
+   "fp": "fsy0xz",
+   "make": [
+    ["Make 2 hoops of balls like this.", {"k": "own"}],
+    ["Take 1 ball from each hoop. Same color?", {"k": "own", "marks": [["ring", 32, 57, 48, 48], ["ring", 345, 66, 30, 30], ["t", 116, 130, "?", "b", 22], ["t", 360, 130, "?", "b", 22]]}],
+    ["Yes. The 2 balls are red.", {"k": "own", "marks": [["ring", 32, 57, 48, 48], ["ring", 345, 66, 30, 30], ["t", 116, 171, "red", "k", 25], ["t", 360, 171, "red", "k", 25]]}],
+    ["Hold these 2 balls. What is different?", {"k": "own", "marks": [["ring", 32, 57, 48, 48], ["ring", 345, 66, 30, 30], ["t", 238, 150, "?", "b", 22]]}]
+   ],
+   "see": [
+    ["Look at the 2 hoops and the 2 rules.", {"k": "own"}],
+    ["Look in this hoop. Are the colors the same?", {"k": "own", "marks": [["path", "M8,81 a108,73 0 1,0 216,0 a108,73 0 1,0 -216,0", "y"], ["t", 116, 130, "?", "b", 22]]}],
+    ["No. They are red, blue and yellow.", {"k": "own", "marks": [["path", "M8,81 a108,73 0 1,0 216,0 a108,73 0 1,0 -216,0", "y"], ["t", 116, 171, "red, blue, yellow", "k", 25]]}],
+    ["Look at the balls in each hoop. Same size?", {"k": "own", "marks": [["path", "M8,81 a108,73 0 1,0 216,0 a108,73 0 1,0 -216,0", "y"], ["path", "M252,81 a108,73 0 1,0 216,0 a108,73 0 1,0 -216,0", "y"], ["t", 116, 130, "?", "b", 22], ["t", 360, 130, "?", "b", 22]]}],
+    ["So what is the same in each hoop? Circle it.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the rule for the animals.",
+  "steps": [
+   "Is it color? No. Each hoop has 3 colors.",
+   "The first hoop has dogs.",
+   "The second hoop has cats.",
+   "So the rule is kind. Circle kind."
+  ],
+  "why": "Kind means what it is. A dog is one kind. A cat is another kind.",
+  "say": [
+   "Dogs here.",
+   "Cats here.",
+   "The rule is kind."
+  ],
+  "answer": "The rule is kind: dogs and cats.",
+  "pic": {
+   "fp": "fsy0xz",
+   "make": [
+    ["Make 2 hoops of toy animals like this.", {"k": "own"}],
+    ["Take these 2. Are the colors the same?", {"k": "own", "marks": [["ring", 252, 50, 44, 48], ["ring", 308, 50, 44, 48], ["t", 330, 122, "?", "b", 22]]}],
+    ["No. One is yellow and one is brown.", {"k": "own", "marks": [["ring", 252, 50, 44, 48], ["ring", 308, 50, 44, 48], ["t", 330, 161, "yellow, brown", "k", 25]]}],
+    ["Say the name of these 2. Are they the same?", {"k": "own", "marks": [["ring", 252, 50, 44, 48], ["ring", 308, 50, 44, 48], ["t", 330, 122, "?", "b", 22]]}]
+   ],
+   "see": [
+    ["Look at the 2 hoops and the 2 rules.", {"k": "own"}],
+    ["Look in this hoop. Are the colors the same?", {"k": "own", "marks": [["path", "M8,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 122, "?", "b", 22]]}],
+    ["No. They are brown, gray and yellow.", {"k": "own", "marks": [["path", "M8,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 161, "brown, gray, yellow", "k", 25]]}],
+    ["Say each name in the 2 hoops. What are they?", {"k": "own", "marks": [["path", "M8,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["path", "M232,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 122, "?", "b", 22], ["t", 330, 122, "?", "b", 22]]}],
+    ["So what is the same in each hoop? Circle it.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the rule for the cars.",
+  "steps": [
+   "Is it kind? No. All of them are cars.",
+   "The first hoop has red cars.",
+   "The second hoop has blue cars.",
+   "So the rule is color. Circle color."
+  ],
+  "why": "Each hoop has only 1 color.",
+  "say": [
+   "Red cars here.",
+   "Blue cars here.",
+   "The rule is color."
+  ],
+  "answer": "The rule is color: red cars and blue cars.",
+  "pic": {
+   "fp": "fsy0xz",
+   "make": [
+    ["Make 2 hoops of toy cars like this.", {"k": "own"}],
+    ["Take 1 from each hoop. Is the kind the same?", {"k": "own", "marks": [["ring", 23, 57, 54, 41], ["ring", 247, 57, 54, 41], ["t", 106, 122, "?", "b", 22], ["t", 330, 122, "?", "b", 22]]}],
+    ["Yes. The 2 toys are cars.", {"k": "own", "marks": [["ring", 23, 57, 54, 41], ["ring", 247, 57, 54, 41], ["t", 106, 161, "car", "k", 25], ["t", 330, 161, "car", "k", 25]]}],
+    ["Hold these 2 cars. What is different?", {"k": "own", "marks": [["ring", 23, 57, 54, 41], ["ring", 247, 57, 54, 41], ["t", 218, 142, "?", "b", 22]]}]
+   ],
+   "see": [
+    ["Look at the 2 hoops and the 2 rules.", {"k": "own"}],
+    ["Say each name in the 2 hoops. What are they?", {"k": "own", "marks": [["path", "M8,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["path", "M232,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 122, "?", "b", 22], ["t", 330, 122, "?", "b", 22]]}],
+    ["They are all cars.", {"k": "own", "marks": [["path", "M8,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["path", "M232,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 161, "cars", "k", 25], ["t", 330, 161, "cars", "k", 25]]}],
+    ["Look in each hoop. What color are the cars?", {"k": "own", "marks": [["path", "M8,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["path", "M232,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 122, "?", "b", 22], ["t", 330, 122, "?", "b", 22]]}],
+    ["So what is different in the 2 hoops? Circle it.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the box for each shape.",
+  "steps": [
+   "Look at the color and the shape.",
+   "Draw each blue circle in the first box.",
+   "Draw each blue triangle in the second box.",
+   "Draw each red circle in the last box.",
+   "So there are 3 blue circles, 3 blue triangles and 2 red circles."
+  ],
+  "why": "The color and the shape must both match the box.",
+  "say": [
+   "Say the color.",
+   "Say the shape.",
+   "Draw it in its box."
+  ],
+  "answer": "There are 3 blue circles, 3 blue triangles and 2 red circles.",
+  "pic": {
+   "fp": "4uf9jf",
+   "make": [
+    ["Cut out shapes like these.", {"k": "own"}],
+    ["Take this one. What color? What shape?", {"k": "own", "crop": [0, -40, 558, 300], "marks": [["ring", 395, 4, 48, 46], ["t", 419, -19, "?", "b", 30]]}],
+    ["It is a red circle. Put it in this box.", {"k": "own", "marks": [["ring", 395, 4, 48, 46], ["arrow", 419, 52, 413, 138, "b"], ["path", "M404.0,165 a16.0,16.0 0 1,0 32.0,0 a16.0,16.0 0 1,0 -32.0,0", "r"], ["path", "M408.0,165 a12.0,12.0 0 1,0 24.0,0 a12.0,12.0 0 1,0 -24.0,0", "r"], ["path", "M412.0,165 a8.0,8.0 0 1,0 16.0,0 a8.0,8.0 0 1,0 -16.0,0", "r"], ["path", "M416.0,165 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0", "r"], ["path", "M418.4,165 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0", "r"]]}],
+    ["Take this one. Which box does it go in?", {"k": "own", "marks": [["ring", 451, 4, 48, 46], ["path", "M404.0,165 a16.0,16.0 0 1,0 32.0,0 a16.0,16.0 0 1,0 -32.0,0", "r"], ["path", "M408.0,165 a12.0,12.0 0 1,0 24.0,0 a12.0,12.0 0 1,0 -24.0,0", "r"], ["path", "M412.0,165 a8.0,8.0 0 1,0 16.0,0 a8.0,8.0 0 1,0 -16.0,0", "r"], ["path", "M416.0,165 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0", "r"], ["path", "M418.4,165 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0", "r"], ["t", 91, 194, "?", "b", 30], ["t", 279, 194, "?", "b", 30], ["t", 490, 194, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Look at the 3 boxes. Say each color and shape.", {"k": "own", "marks": [["ring", 68, 81, 46, 46], ["ring", 254, 81, 50, 46], ["ring", 444, 81, 46, 46]]}],
+    ["Look at this shape. What color? What shape?", {"k": "own", "crop": [0, -40, 558, 300], "marks": [["ring", 59, 4, 48, 46], ["t", 83, -19, "?", "b", 30]]}],
+    ["It is a blue circle. Draw it in this box.", {"k": "own", "marks": [["ring", 59, 4, 48, 46], ["arrow", 76, 52, 45, 140, "b"], ["path", "M24.0,165 a16.0,16.0 0 1,0 32.0,0 a16.0,16.0 0 1,0 -32.0,0", "b"], ["path", "M28.0,165 a12.0,12.0 0 1,0 24.0,0 a12.0,12.0 0 1,0 -24.0,0", "b"], ["path", "M32.0,165 a8.0,8.0 0 1,0 16.0,0 a8.0,8.0 0 1,0 -16.0,0", "b"], ["path", "M36.0,165 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0", "b"], ["path", "M38.4,165 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0", "b"]]}],
+    ["Look at the next shape. Which box?", {"k": "own", "marks": [["ring", 115, 4, 48, 46], ["path", "M24.0,165 a16.0,16.0 0 1,0 32.0,0 a16.0,16.0 0 1,0 -32.0,0", "b"], ["path", "M28.0,165 a12.0,12.0 0 1,0 24.0,0 a12.0,12.0 0 1,0 -24.0,0", "b"], ["path", "M32.0,165 a8.0,8.0 0 1,0 16.0,0 a8.0,8.0 0 1,0 -16.0,0", "b"], ["path", "M36.0,165 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0", "b"], ["path", "M38.4,165 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0", "b"], ["t", 110, 194, "?", "b", 30], ["t", 279, 194, "?", "b", 30], ["t", 467, 194, "?", "b", 30]]}],
+    ["So draw every shape in its box.", {"k": "own", "marks": [["path", "M24.0,165 a16.0,16.0 0 1,0 32.0,0 a16.0,16.0 0 1,0 -32.0,0", "b"], ["path", "M28.0,165 a12.0,12.0 0 1,0 24.0,0 a12.0,12.0 0 1,0 -24.0,0", "b"], ["path", "M32.0,165 a8.0,8.0 0 1,0 16.0,0 a8.0,8.0 0 1,0 -16.0,0", "b"], ["path", "M36.0,165 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0", "b"], ["path", "M38.4,165 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 68, 81, 46, 46], ["ring", 254, 81, 50, 46], ["ring", 444, 81, 46, 46]]},
+    {"k": "own", "marks": [["ring", 59, 4, 48, 46], ["ring", 227, 4, 48, 46], ["ring", 339, 4, 48, 46], ["path", "M29,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M31.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M33.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M35.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M38.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M40.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M42.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M44.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M75,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M77.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M79.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M81.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M84.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M86.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M88.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M90.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M121,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M123.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M125.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M127.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M130.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M132.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M134.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M136.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"]]},
+    {"k": "own", "marks": [["ring", 115, 4, 48, 46], ["ring", 283, 4, 48, 46], ["ring", 451, 4, 48, 46], ["path", "M29,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M31.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M33.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M35.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M38.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M40.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M42.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M44.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M75,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M77.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M79.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M81.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M84.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M86.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M88.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M90.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M121,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M123.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M125.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M127.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M130.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M132.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M134.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M136.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M233,154 L251.0,185.5 L215,185.5 Z", "b"], ["path", "M233,156.9 L248.1,183.3 L217.9,183.3 Z", "b"], ["path", "M233,159.8 L245.2,181.2 L220.8,181.2 Z", "b"], ["path", "M233,162.6 L242.4,179.0 L223.6,179.0 Z", "b"], ["path", "M233,165.5 L239.5,176.9 L226.5,176.9 Z", "b"], ["path", "M233,168.4 L236.6,174.7 L229.4,174.7 Z", "b"], ["path", "M233,170.6 L234.4,173.1 L231.6,173.1 Z", "b"], ["path", "M279,154 L297.0,185.5 L261,185.5 Z", "b"], ["path", "M279,156.9 L294.1,183.3 L263.9,183.3 Z", "b"], ["path", "M279,159.8 L291.2,181.2 L266.8,181.2 Z", "b"], ["path", "M279,162.6 L288.4,179.0 L269.6,179.0 Z", "b"], ["path", "M279,165.5 L285.5,176.9 L272.5,176.9 Z", "b"], ["path", "M279,168.4 L282.6,174.7 L275.4,174.7 Z", "b"], ["path", "M279,170.6 L280.4,173.1 L277.6,173.1 Z", "b"], ["path", "M325,154 L343.0,185.5 L307,185.5 Z", "b"], ["path", "M325,156.9 L340.1,183.3 L309.9,183.3 Z", "b"], ["path", "M325,159.8 L337.2,181.2 L312.8,181.2 Z", "b"], ["path", "M325,162.6 L334.4,179.0 L315.6,179.0 Z", "b"], ["path", "M325,165.5 L331.5,176.9 L318.5,176.9 Z", "b"], ["path", "M325,168.4 L328.6,174.7 L321.4,174.7 Z", "b"], ["path", "M325,170.6 L326.4,173.1 L323.6,173.1 Z", "b"]]},
+    {"k": "own", "marks": [["ring", 171, 4, 48, 46], ["ring", 395, 4, 48, 46], ["path", "M29,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M31.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M33.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M35.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M38.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M40.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M42.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M44.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M75,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M77.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M79.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M81.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M84.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M86.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M88.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M90.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M121,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M123.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M125.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M127.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M130.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M132.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M134.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M136.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M233,154 L251.0,185.5 L215,185.5 Z", "b"], ["path", "M233,156.9 L248.1,183.3 L217.9,183.3 Z", "b"], ["path", "M233,159.8 L245.2,181.2 L220.8,181.2 Z", "b"], ["path", "M233,162.6 L242.4,179.0 L223.6,179.0 Z", "b"], ["path", "M233,165.5 L239.5,176.9 L226.5,176.9 Z", "b"], ["path", "M233,168.4 L236.6,174.7 L229.4,174.7 Z", "b"], ["path", "M233,170.6 L234.4,173.1 L231.6,173.1 Z", "b"], ["path", "M279,154 L297.0,185.5 L261,185.5 Z", "b"], ["path", "M279,156.9 L294.1,183.3 L263.9,183.3 Z", "b"], ["path", "M279,159.8 L291.2,181.2 L266.8,181.2 Z", "b"], ["path", "M279,162.6 L288.4,179.0 L269.6,179.0 Z", "b"], ["path", "M279,165.5 L285.5,176.9 L272.5,176.9 Z", "b"], ["path", "M279,168.4 L282.6,174.7 L275.4,174.7 Z", "b"], ["path", "M279,170.6 L280.4,173.1 L277.6,173.1 Z", "b"], ["path", "M325,154 L343.0,185.5 L307,185.5 Z", "b"], ["path", "M325,156.9 L340.1,183.3 L309.9,183.3 Z", "b"], ["path", "M325,159.8 L337.2,181.2 L312.8,181.2 Z", "b"], ["path", "M325,162.6 L334.4,179.0 L315.6,179.0 Z", "b"], ["path", "M325,165.5 L331.5,176.9 L318.5,176.9 Z", "b"], ["path", "M325,168.4 L328.6,174.7 L321.4,174.7 Z", "b"], ["path", "M325,170.6 L326.4,173.1 L323.6,173.1 Z", "b"], ["path", "M424,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "r"], ["path", "M426.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "r"], ["path", "M428.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "r"], ["path", "M430.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "r"], ["path", "M433.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "r"], ["path", "M435.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "r"], ["path", "M437.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "r"], ["path", "M439.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "r"], ["path", "M478,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "r"], ["path", "M480.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "r"], ["path", "M482.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "r"], ["path", "M484.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "r"], ["path", "M487.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "r"], ["path", "M489.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "r"], ["path", "M491.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "r"], ["path", "M493.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "r"]]},
+    {"k": "own", "marks": [["path", "M29,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M31.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M33.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M35.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M38.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M40.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M42.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M44.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M75,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M77.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M79.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M81.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M84.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M86.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M88.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M90.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M121,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M123.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M125.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M127.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M130.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M132.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M134.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M136.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M233,154 L251.0,185.5 L215,185.5 Z", "b"], ["path", "M233,156.9 L248.1,183.3 L217.9,183.3 Z", "b"], ["path", "M233,159.8 L245.2,181.2 L220.8,181.2 Z", "b"], ["path", "M233,162.6 L242.4,179.0 L223.6,179.0 Z", "b"], ["path", "M233,165.5 L239.5,176.9 L226.5,176.9 Z", "b"], ["path", "M233,168.4 L236.6,174.7 L229.4,174.7 Z", "b"], ["path", "M233,170.6 L234.4,173.1 L231.6,173.1 Z", "b"], ["path", "M279,154 L297.0,185.5 L261,185.5 Z", "b"], ["path", "M279,156.9 L294.1,183.3 L263.9,183.3 Z", "b"], ["path", "M279,159.8 L291.2,181.2 L266.8,181.2 Z", "b"], ["path", "M279,162.6 L288.4,179.0 L269.6,179.0 Z", "b"], ["path", "M279,165.5 L285.5,176.9 L272.5,176.9 Z", "b"], ["path", "M279,168.4 L282.6,174.7 L275.4,174.7 Z", "b"], ["path", "M279,170.6 L280.4,173.1 L277.6,173.1 Z", "b"], ["path", "M325,154 L343.0,185.5 L307,185.5 Z", "b"], ["path", "M325,156.9 L340.1,183.3 L309.9,183.3 Z", "b"], ["path", "M325,159.8 L337.2,181.2 L312.8,181.2 Z", "b"], ["path", "M325,162.6 L334.4,179.0 L315.6,179.0 Z", "b"], ["path", "M325,165.5 L331.5,176.9 L318.5,176.9 Z", "b"], ["path", "M325,168.4 L328.6,174.7 L321.4,174.7 Z", "b"], ["path", "M325,170.6 L326.4,173.1 L323.6,173.1 Z", "b"], ["path", "M424,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "r"], ["path", "M426.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "r"], ["path", "M428.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "r"], ["path", "M430.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "r"], ["path", "M433.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "r"], ["path", "M435.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "r"], ["path", "M437.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "r"], ["path", "M439.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "r"], ["path", "M478,170 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "r"], ["path", "M480.2,170 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "r"], ["path", "M482.5,170 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "r"], ["path", "M484.7,170 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "r"], ["path", "M487.0,170 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "r"], ["path", "M489.2,170 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "r"], ["path", "M491.6,170 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "r"], ["path", "M493.2,170 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "r"], ["t", 91, 226, "3", "b", 36], ["t", 279, 226, "3", "b", 36], ["t", 467, 226, "2", "b", 36]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the box for each shape.",
+  "steps": [
+   "Say the name of each shape.",
+   "Draw each triangle in the first box.",
+   "Draw each circle in the second box.",
+   "So there are 2 triangles and 3 circles."
+  ],
+  "why": "Each shape goes in the box with the same shape.",
+  "say": [
+   "Say its name.",
+   "Find the same shape.",
+   "Draw it in its box."
+  ],
+  "answer": "There are 2 triangles and 3 circles.",
+  "pic": {
+   "fp": "4uf9jf",
+   "make": [
+    ["Cut out shapes like these.", {"k": "own"}],
+    ["Take this one. What is its name?", {"k": "own", "crop": [0, -28, 350, 272], "marks": [["ring", 264, 4, 46, 44], ["t", 287, -12, "?", "b", 30]]}],
+    ["It is a circle. Put it in this box.", {"k": "own", "marks": [["ring", 264, 4, 46, 44], ["arrow", 293, 50, 316, 138, "b"], ["path", "M302.5,163 a15.5,15.5 0 1,0 31.0,0 a15.5,15.5 0 1,0 -31.0,0", "b"], ["path", "M305.5,163 a12.5,12.5 0 1,0 25.0,0 a12.5,12.5 0 1,0 -25.0,0", "b"], ["path", "M308.5,163 a9.5,9.5 0 1,0 19.0,0 a9.5,9.5 0 1,0 -19.0,0", "b"], ["path", "M311.5,163 a6.5,6.5 0 1,0 13.0,0 a6.5,6.5 0 1,0 -13.0,0", "b"], ["path", "M314.5,163 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0", "b"], ["path", "M316.8,163 a1.2000000000000002,1.2000000000000002 0 1,0 2.4000000000000004,0 a1.2000000000000002,1.2000000000000002 0 1,0 -2.4000000000000004,0", "b"]]}],
+    ["Take this one. Which box does it go in?", {"k": "own", "marks": [["ring", 152, 4, 46, 44], ["path", "M302.5,163 a15.5,15.5 0 1,0 31.0,0 a15.5,15.5 0 1,0 -31.0,0", "b"], ["path", "M305.5,163 a12.5,12.5 0 1,0 25.0,0 a12.5,12.5 0 1,0 -25.0,0", "b"], ["path", "M308.5,163 a9.5,9.5 0 1,0 19.0,0 a9.5,9.5 0 1,0 -19.0,0", "b"], ["path", "M311.5,163 a6.5,6.5 0 1,0 13.0,0 a6.5,6.5 0 1,0 -13.0,0", "b"], ["path", "M314.5,163 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0", "b"], ["path", "M316.8,163 a1.2000000000000002,1.2000000000000002 0 1,0 2.4000000000000004,0 a1.2000000000000002,1.2000000000000002 0 1,0 -2.4000000000000004,0", "b"], ["t", 86, 186, "?", "b", 30], ["t", 250, 186, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Look at the 2 boxes. Say each shape name.", {"k": "own", "marks": [["ring", 62, 74, 48, 45], ["ring", 241, 75, 46, 46]]}],
+    ["Look at this shape. What is its name?", {"k": "own", "crop": [0, -28, 350, 272], "marks": [["ring", 40, 4, 46, 44], ["t", 63, -12, "?", "b", 30]]}],
+    ["It is a triangle. Draw it in this box.", {"k": "own", "marks": [["ring", 40, 4, 46, 44], ["arrow", 56, 49, 38, 138, "b"], ["path", "M36,142.3 L54,173.8 L18,173.8 Z", "b"], ["path", "M36,146.44 L50.4,171.64 L21.6,171.64 Z", "b"], ["path", "M36,150.58 L46.8,169.48 L25.200000000000003,169.48 Z", "b"], ["path", "M36,154.72 L43.2,167.32 L28.8,167.32 Z", "b"], ["path", "M36,158.86 L39.6,165.16 L32.4,165.16 Z", "b"]]}],
+    ["Look at the next shape. Which box?", {"k": "own", "marks": [["ring", 96, 4, 46, 44], ["path", "M36,142.3 L54,173.8 L18,173.8 Z", "b"], ["path", "M36,146.44 L50.4,171.64 L21.6,171.64 Z", "b"], ["path", "M36,150.58 L46.8,169.48 L25.200000000000003,169.48 Z", "b"], ["path", "M36,154.72 L43.2,167.32 L28.8,167.32 Z", "b"], ["path", "M36,158.86 L39.6,165.16 L32.4,165.16 Z", "b"], ["t", 100, 186, "?", "b", 30], ["t", 264, 186, "?", "b", 30]]}],
+    ["So draw every shape in its box.", {"k": "own", "marks": [["path", "M36,142.3 L54,173.8 L18,173.8 Z", "b"], ["path", "M36,146.44 L50.4,171.64 L21.6,171.64 Z", "b"], ["path", "M36,150.58 L46.8,169.48 L25.200000000000003,169.48 Z", "b"], ["path", "M36,154.72 L43.2,167.32 L28.8,167.32 Z", "b"], ["path", "M36,158.86 L39.6,165.16 L32.4,165.16 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 62, 74, 48, 45], ["ring", 241, 75, 46, 46]]},
+    {"k": "own", "marks": [["ring", 40, 4, 46, 44], ["ring", 152, 4, 46, 44], ["path", "M60,144 L78.0,175.5 L42,175.5 Z", "b"], ["path", "M60,146.9 L75.1,173.3 L44.9,173.3 Z", "b"], ["path", "M60,149.8 L72.2,171.2 L47.8,171.2 Z", "b"], ["path", "M60,152.6 L69.4,169.0 L50.6,169.0 Z", "b"], ["path", "M60,155.5 L66.5,166.9 L53.5,166.9 Z", "b"], ["path", "M60,158.4 L63.6,164.7 L56.4,164.7 Z", "b"], ["path", "M60,160.6 L61.4,163.1 L58.6,163.1 Z", "b"], ["path", "M112,144 L130.0,175.5 L94,175.5 Z", "b"], ["path", "M112,146.9 L127.1,173.3 L96.9,173.3 Z", "b"], ["path", "M112,149.8 L124.2,171.2 L99.8,171.2 Z", "b"], ["path", "M112,152.6 L121.4,169.0 L102.6,169.0 Z", "b"], ["path", "M112,155.5 L118.5,166.9 L105.5,166.9 Z", "b"], ["path", "M112,158.4 L115.6,164.7 L108.4,164.7 Z", "b"], ["path", "M112,160.6 L113.4,163.1 L110.6,163.1 Z", "b"]]},
+    {"k": "own", "marks": [["ring", 96, 4, 46, 44], ["ring", 208, 4, 46, 44], ["ring", 264, 4, 46, 44], ["path", "M60,144 L78.0,175.5 L42,175.5 Z", "b"], ["path", "M60,146.9 L75.1,173.3 L44.9,173.3 Z", "b"], ["path", "M60,149.8 L72.2,171.2 L47.8,171.2 Z", "b"], ["path", "M60,152.6 L69.4,169.0 L50.6,169.0 Z", "b"], ["path", "M60,155.5 L66.5,166.9 L53.5,166.9 Z", "b"], ["path", "M60,158.4 L63.6,164.7 L56.4,164.7 Z", "b"], ["path", "M60,160.6 L61.4,163.1 L58.6,163.1 Z", "b"], ["path", "M112,144 L130.0,175.5 L94,175.5 Z", "b"], ["path", "M112,146.9 L127.1,173.3 L96.9,173.3 Z", "b"], ["path", "M112,149.8 L124.2,171.2 L99.8,171.2 Z", "b"], ["path", "M112,152.6 L121.4,169.0 L102.6,169.0 Z", "b"], ["path", "M112,155.5 L118.5,166.9 L105.5,166.9 Z", "b"], ["path", "M112,158.4 L115.6,164.7 L108.4,164.7 Z", "b"], ["path", "M112,160.6 L113.4,163.1 L110.6,163.1 Z", "b"], ["path", "M203,160 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M205.2,160 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M207.5,160 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M209.7,160 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M212.0,160 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M214.2,160 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M216.6,160 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M218.2,160 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M248,160 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M250.2,160 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M252.5,160 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M254.7,160 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M257.0,160 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M259.2,160 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M261.6,160 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M263.2,160 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M293,160 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M295.2,160 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M297.5,160 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M299.7,160 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M302.0,160 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M304.2,160 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M306.6,160 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M308.2,160 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"]]},
+    {"k": "own", "marks": [["path", "M60,144 L78.0,175.5 L42,175.5 Z", "b"], ["path", "M60,146.9 L75.1,173.3 L44.9,173.3 Z", "b"], ["path", "M60,149.8 L72.2,171.2 L47.8,171.2 Z", "b"], ["path", "M60,152.6 L69.4,169.0 L50.6,169.0 Z", "b"], ["path", "M60,155.5 L66.5,166.9 L53.5,166.9 Z", "b"], ["path", "M60,158.4 L63.6,164.7 L56.4,164.7 Z", "b"], ["path", "M60,160.6 L61.4,163.1 L58.6,163.1 Z", "b"], ["path", "M112,144 L130.0,175.5 L94,175.5 Z", "b"], ["path", "M112,146.9 L127.1,173.3 L96.9,173.3 Z", "b"], ["path", "M112,149.8 L124.2,171.2 L99.8,171.2 Z", "b"], ["path", "M112,152.6 L121.4,169.0 L102.6,169.0 Z", "b"], ["path", "M112,155.5 L118.5,166.9 L105.5,166.9 Z", "b"], ["path", "M112,158.4 L115.6,164.7 L108.4,164.7 Z", "b"], ["path", "M112,160.6 L113.4,163.1 L110.6,163.1 Z", "b"], ["path", "M203,160 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M205.2,160 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M207.5,160 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M209.7,160 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M212.0,160 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M214.2,160 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M216.6,160 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M218.2,160 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M248,160 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M250.2,160 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M252.5,160 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M254.7,160 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M257.0,160 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M259.2,160 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M261.6,160 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M263.2,160 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["path", "M293,160 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M295.2,160 a13.8,13.8 0 1,0 27.5,0 a13.8,13.8 0 1,0 -27.5,0", "b"], ["path", "M297.5,160 a11.5,11.5 0 1,0 23.0,0 a11.5,11.5 0 1,0 -23.0,0", "b"], ["path", "M299.7,160 a9.3,9.3 0 1,0 18.6,0 a9.3,9.3 0 1,0 -18.6,0", "b"], ["path", "M302.0,160 a7.0,7.0 0 1,0 14.1,0 a7.0,7.0 0 1,0 -14.1,0", "b"], ["path", "M304.2,160 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0", "b"], ["path", "M306.6,160 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0", "b"], ["path", "M308.2,160 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0", "b"], ["t", 86, 212, "2", "b", 36], ["t", 264, 212, "3", "b", 36]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the rule for the sort.",
+  "steps": [
+   "Is the rule color? Each group has 3 colors. No.",
+   "Is the rule shape? One group has stars. One group has circles.",
+   "So the rule is shape. Circle shape."
+  ],
+  "why": "In each group, all the shapes are the same.",
+  "say": [
+   "Each group has 3 colors.",
+   "Stars here, circles here.",
+   "The rule is shape."
+  ],
+  "answer": "shape",
+  "keep": [{"k": "own", "marks": [["ring", 4, 4, 224, 144], ["ring", 248, 4, 224, 144], ["x", 45, 178, 180, 130]]}, {"k": "own", "marks": [["t", 116, 124, "stars", "b", 24], ["t", 360, 124, "circles", "b", 24], ["x", 45, 178, 180, 130]]}, {"k": "own", "marks": [["ring", 247, 174, 188, 138], ["t", 116, 124, "stars", "b", 24], ["t", 360, 124, "circles", "b", 24]]}]
+ }
+}

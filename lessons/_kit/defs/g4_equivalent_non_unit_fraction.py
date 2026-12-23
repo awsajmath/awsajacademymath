@@ -83,14 +83,14 @@ L = dict(
         dict(stars=3, prompt="Circle the fractions equivalent to 6/9.", svg=cards([(12, 18), (8, 11), (2, 3), (9, 12)]),
              a="12/18 and 2/3"),
         dict(stars=3, prompt="Is 2/7 = 10/30 correct? Check both arrows.", svg=arrows((2, 7), (10, 30), ("×", 5), ("×", None)),
-             a="No. 7 × 5 = 35, not 30. 2/7 = 10/35."),
+             a="No. The bottom arrow must be × 5 too. 7 × 5 = 35, not 30. 2/7 = 10/35."),
     ],
     exit=[
         dict(wide=True, prompt="Complete the equivalent fractions.",
              svg=col(eqm([(3, 4), "=", (None, 8)], fs=40), eqm([(4, 9), "=", (20, None)], fs=40), gap=14).replace("<svg ", '<svg data-write="1" ', 1),
              work="", a="3/4 = 6/8 and 4/9 = 20/45"),
-        dict(wide=True, prompt="Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
-             svg=says("Tiny", [(8, 12), "=", (10, 14)], w=240, fs=28),
+        dict(wide=True, prompt="Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
+             svg=says("Tamim", [(8, 12), "=", (10, 14)], w=240, fs=28),
              work=yes_no() + lines(1), a="No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7."),
     ],
 )
@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “× 2 or × 3?” using the strips, then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips, a fraction wall and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: align strips, × / ÷ same number top and bottom. Leave the ★★★ problems until the method is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 = 6/8 and 4/9 = 20/45. Shows: applies × same to top and bottom.</li><li>Tiny's 8/12 = 10/14 is wrong: adding does not keep the value. Shows: spots the add error and justifies.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 = 6/8 and 4/9 = 20/45. Shows: applies × same to top and bottom.</li><li>Tamim's 8/12 = 10/14 is wrong: adding does not keep the value. Shows: spots the add error and justifies.</li></ul>
 <h4>Show call</h4><p>Show 4/6 = 16/22 with × 4 arrows: “Is this correct? How do you know?” (6 × 4 = 24, not 22.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The numerator × ___, so the denominator × ___. They are equivalent.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
@@ -226,8 +226,8 @@ for p, g in zip(L["exit"], [
         ell="Read the instruction aloud. Point to “equivalent” on the word wall.",
         tier2="Times table square allowed. No other help: this is the check.",
         watch="Writing 3/8 or 20/9. Note it for tomorrow; no help during the exit."),
-    _gd(point="Tiny added 2 to both: not equivalent.", reveals="Spots the add error and justifies. Students who agree with Tiny need the strips again tomorrow.",
-        ell="Read Tiny's words aloud. Students may use: “Tiny is wrong because ___.”",
+    _gd(point="Tamim added 2 to both: not equivalent.", reveals="Spots the add error and justifies. Students who agree with Tamim need the strips again tomorrow.",
+        ell="Read Tamim's words aloud. Students may use: “Tamim is wrong because ___.”",
         tier2="Read the question aloud. Accept a short reason: “You must times, not add.”",
         watch="Circling Yes because both changed by 2. Note it: re-teach with the strips."),
 ]): p["guide"] = g
@@ -258,7 +258,7 @@ intros(L,
            "In this problem we use a number line to complete 2/5 = ?/15.", "In this problem we find the missing numbers for 4/7.",
            "In this problem we complete equivalent fractions.", "In this problem we write three fractions equal to 4/7.",
            "In this problem we find fractions equal to 6/9.", "In this problem we check both arrows."],
-    exit=["In this problem we complete equivalent fractions.", "In this problem we check what Tiny says."])
+    exit=["In this problem we complete equivalent fractions.", "In this problem we check what Tamim says."])
 fit_boxes(L)
 
 

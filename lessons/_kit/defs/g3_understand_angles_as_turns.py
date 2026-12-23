@@ -52,7 +52,7 @@ L = dict(
     wrm="WRM Year 4 · Summer Block 4 · Step 1",
     prereq=[
         dict(q=wq("Write the way the arrow points.", arrow("right", 120)) + big("{B}"), a="right", slide="up, down, left or right?"),
-        dict(q=wq("Circle the right angle.", angles_row([(50, 10), (90, 0), (140, 0)], R=100)) + fr(pick("A", "B", "C")), a="B",
+        dict(q=wq("Circle the right angle.", angles_row([(50, 10), (90, 0), (140, 0)], R=100, mark=False)) + fr(pick("A", "B", "C")), a="B",
              slide="Which angle is a right angle?"),
         dict(q=wq("How many quarters make 1 whole?", quarters_circle()) + big("{B} quarters"), a="4", slide="___ quarters make 1 whole."),
     ],
@@ -73,7 +73,7 @@ L = dict(
         dict(prompt="Circle the size of the turn.", svg=turn("right", 0.75, True), work=SIZE3, a="three-quarter turn (clockwise)"),
         dict(prompt="Circle the direction of the turn.", svg=turn("left", 0.25, False), work=DIR3, a="counterclockwise (a quarter turn)"),
         dict(prompt="The minute hand turns from 12 to 6. Circle the turn.", svg=clock_turn(0, 6), work=mc(TURNS), a="b) half turn"),
-        dict(prompt="Tiny says: “A half turn clockwise and a half turn counterclockwise end in the same place.” Circle True or False.",
+        dict(prompt="Saad says: “A half turn clockwise and a half turn counterclockwise end in the same place.” Circle True or False.",
              svg=turns_row([0.5], R=80), work=TF, a="True. Both end facing the opposite way."),
     ],
     youdo=[
@@ -89,7 +89,7 @@ L = dict(
              a="c) three-quarter turn"),
         dict(stars=3, prompt="Ali faces north. 1. Ali makes a quarter turn clockwise. 2. Then Ali makes a half turn. Which way does Ali face now?",
              svg=compass4(face="N"), work=frs("After turn 1: {B}", "After turn 2: {B}"), a="east; west", multistep=True),
-        dict(stars=3, prompt="The arrow points up. Tiny says: “A three-quarter turn clockwise ends in the same place as a quarter turn counterclockwise.” Circle True or False. Explain.",
+        dict(stars=3, prompt="The arrow points up. Reem says: “A three-quarter turn clockwise ends in the same place as a quarter turn counterclockwise.” Circle True or False. Explain.",
              work=TF + fr("Both turns end pointing {B}."), a="True. Both end pointing left.", multistep=True),
     ],
     exit=[
@@ -167,7 +167,7 @@ _NOTES = {
           "Frame: “It makes a quarter turn counterclockwise.”", "Turn a clock hand backwards.", "Saying clockwise. Response: “Is that the way a clock turns?”", tools=[TT("left", "quarter", "counterclockwise")]),
         N("In this problem the minute hand turns.", "12 to 6 is half way around: a half turn.", ["Start at 12.", "End at 6.", "Circle half turn."],
           "Frame: “12 to 6 is a half turn.”", "Move a clock hand from 12 to 6.", "Circling quarter. Response: “How far around is 6?”", tools=[{"k": "clock", "time": "12:00", "to": "12:30"}]),
-        N("In this problem we check Tiny's idea.", "A half turn either way ends facing the opposite way: True.", ["Do it clockwise.", "Do it counterclockwise.", "Circle True."],
+        N("In this problem we check Saad's idea.", "A half turn either way ends facing the opposite way: True.", ["Do it clockwise.", "Do it counterclockwise.", "Circle True."],
           "Frame: “Both end in the same place.”", "Turn the arrow card both ways.", "Circling False. Response: “Try it.”", tools=[TT("up", "half", "clockwise"), TT("up", "half", "counterclockwise")]),
     ],
     "youdo": [
@@ -191,7 +191,7 @@ _NOTES = {
         N("In this problem Ali makes 2 turns.", "North, quarter clockwise is east; a half turn from east is west.", ["Turn 1: north to east.", "Turn 2: east to west.", "Write west."],
           "Frame: “After turn 1 Ali faces ___.”", "Stand and do each turn.", "Doing both turns from north. Response: “Start turn 2 where turn 1 ends.”",
           tell="“Do 1 turn at a time.”", reveals="Combines 2 turns. Skip if overloaded.", tools=[TT("up", "quarter", "clockwise", around=NESW)]),
-        N("In this problem we explain why Tiny is right.", "3 quarters clockwise and 1 quarter counterclockwise both end pointing left: together they make a full turn.",
+        N("In this problem we explain why Reem is right.", "3 quarters clockwise and 1 quarter counterclockwise both end pointing left: together they make a full turn.",
           ["Try 3 quarters clockwise: left.", "Try 1 quarter counterclockwise: left.", "Circle True."], "Frame: “Both end pointing left.”",
           "Use an arrow card for each turn.", "Circling False. Response: “Try both turns.”",
           tell="“Try both with your arrow.”", reveals="Links turns that make a full turn. Skip if overloaded.", tools=[TT("up", "three-quarter", "clockwise"), TT("up", "quarter", "counterclockwise")]),

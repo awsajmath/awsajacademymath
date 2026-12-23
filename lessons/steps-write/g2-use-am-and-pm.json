@@ -1,0 +1,474 @@
+{
+ "pre-1": {
+  "goal": "We find: how many hours are in 1 day.",
+  "steps": [
+   "The hour hand goes round 2 times in 1 day.",
+   "Each time round is 12 hours. Add 12 + 12.",
+   "So there are 24 hours in 1 day."
+  ],
+  "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
+  "say": [
+   "The hour hand goes round 2 times.",
+   "12 + 12 = 24.",
+   "1 day is 24 hours."
+  ],
+  "answer": "There are 24 hours in 1 day.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "a.m.: 1 time"}], ["clk", 12, 0, {"a": [0, 60], "lab": "p.m.: 2 times"}]]]}, 0, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[0, 12, "12 hours", 1], [12, 24, "12 hours", 1]], "m": {"0": "r", "12": "k", "24": "b"}, "l": [0]}], ["eq", "12 + 12 = [24]", 36]]}]
+ },
+ "warm-1": {
+  "goal": "We find: 1 foot = ? inches.",
+  "steps": [
+   "Look at a foot ruler.",
+   "Count the inch marks from 0 to the end.",
+   "So 1 foot = 12 inches."
+  ],
+  "why": "12 inches make 1 foot.",
+  "say": [
+   "How many inches in 1 foot?",
+   "1 foot = 12 inches."
+  ],
+  "answer": "1 foot = 12 inches."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:35."
+  ],
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:35."
+  ],
+  "answer": "The time is 4:35."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:10."
+  ],
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:10."
+  ],
+  "answer": "The time is 3:10."
+ },
+ "wedo-3": {
+  "goal": "We find: where the hands go for 7:40 a.m.",
+  "steps": [
+   "7:40 is 40 minutes past 7.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
+   "The short hand has gone more than half way to the next number.",
+   "So draw both hands: the long hand points to 8, and the short hand is between 7 and 8."
+  ],
+  "why": "40 minutes past 7: the long hand counts the minutes, and the short hand has gone past 7.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 7:40 a.m."
+  ],
+  "answer": "The long hand points to 8. The short hand is between 7 and 8."
+ },
+ "youdo-5": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "It is in the morning, so write a.m.",
+   "So the time is 9:25 a.m."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:25 a.m."
+  ],
+  "answer": "The time is 9:25 a.m."
+ },
+ "warm-2": {
+  "goal": "We find: 46 + 37 = .",
+  "steps": [
+   "Write 46 over 37, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 46 + 37 = 83."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "6 + 7 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 3 + 1 = 8.",
+   "46 + 37 = 83."
+  ],
+  "answer": "46 + 37 = 83."
+ },
+ "exit-1": {
+  "goal": "We find: the earlier time.",
+  "steps": [
+   "Earlier means it comes first in the day.",
+   "10:00 a.m. is before noon.",
+   "2:00 p.m. is after noon.",
+   "So 10:00 a.m. is the earlier time."
+  ],
+  "why": "a.m. comes before p.m. in the day.",
+  "say": [
+   "a.m. is before noon.",
+   "p.m. is after noon.",
+   "10:00 a.m. is earlier."
+  ],
+  "answer": "10:00 a.m. is the earlier time."
+ },
+ "ido-1": {
+  "goal": "We find: does school end at 3:10 a.m. or 3:10 p.m.?",
+  "steps": [
+   "3:10 a.m. is in the night. It is dark.",
+   "3:10 p.m. is after noon. It is light.",
+   "School ends in the afternoon.",
+   "So school ends at 3:10 p.m."
+  ],
+  "why": "The afternoon is after noon, and p.m. means after noon.",
+  "say": [
+   "School ends after noon.",
+   "After noon is p.m.",
+   "School ends at 3:10 p.m."
+  ],
+  "answer": "School ends at 3:10 p.m."
+ },
+ "ido-2": {
+  "goal": "We find: the 3 times in order, earliest first.",
+  "steps": [
+   "10:00 a.m. is before noon. It is 10 hours after midnight.",
+   "2:00 p.m. is after noon. It is 2 hours after noon.",
+   "8:00 p.m. is after noon. It is 8 hours after noon.",
+   "So the order is 10:00 a.m., 2:00 p.m., 8:00 p.m."
+  ],
+  "why": "a.m. comes first in the day. Then we compare the p.m. hours.",
+  "say": [
+   "a.m. comes first.",
+   "2:00 p.m. is before 8:00 p.m.",
+   "10:00, 2:00, 8:00."
+  ],
+  "answer": "The order is 10:00 a.m., 2:00 p.m., 8:00 p.m.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["opt", ["10:00 a.m.", "2:00 p.m.", "8:00 p.m."]], ["t", "first  →  last", "k", 24]]}],
+  "makePics": [-1, {"k": "gk", "p": [["tbl", [["a.m.", "p.m."], ["10:00 a.m.", "8:00 p.m."], ["", "2:00 p.m."]]]]}, {"k": "gk", "p": [["tbl", [["a.m.", "p.m."], ["10:00 a.m.", "?"], ["", "?"]]], ["cmp", "2:00 p.m.", "8:00 p.m."]]}]
+ },
+ "pre-2": {
+  "goal": "We find: what do we do in the morning?",
+  "steps": [
+   "The morning is the start of the day.",
+   "We go to bed at night.",
+   "We eat breakfast after we wake up.",
+   "So we eat breakfast in the morning."
+  ],
+  "why": "Breakfast is the first meal of the day.",
+  "say": [
+   "Wake up in the morning.",
+   "Eat breakfast in the morning."
+  ],
+  "answer": "We eat breakfast in the morning."
+ },
+ "wedo-1": {
+  "goal": "We find: the earliest time.",
+  "steps": [
+   "All the times are a.m.",
+   "Compare the hours: 9, 6, 10 and 7.",
+   "6 is the smallest hour.",
+   "So 6:18 a.m. is the earliest time."
+  ],
+  "why": "When all the times are a.m., the smallest hour comes first.",
+  "say": [
+   "All are a.m.",
+   "Compare the hours.",
+   "6:18 a.m. is the earliest."
+  ],
+  "answer": "The earliest time is 6:18 a.m."
+ },
+ "youdo-3": {
+  "goal": "We find: the latest time.",
+  "steps": [
+   "All the times are p.m.",
+   "Compare the hours: 9, 6, 10 and 7.",
+   "10 is the biggest hour.",
+   "So 10:11 p.m. is the latest time."
+  ],
+  "why": "These are all p.m., from 6 to 10. The biggest hour comes last.",
+  "say": [
+   "All are p.m.",
+   "Compare the hours.",
+   "10:11 p.m. is the latest."
+  ],
+  "answer": "The latest time is 10:11 p.m."
+ },
+ "youdo-0": {
+  "goal": "We find: is lunch at 12:30 a.m. or 12:30 p.m.?",
+  "steps": [
+   "12:30 a.m. is just after midnight. It is dark.",
+   "12:30 p.m. is just after noon. It is light.",
+   "Sara eats lunch in the day.",
+   "So Sara eats lunch at 12:30 p.m."
+  ],
+  "why": "12:30 at lunch is after 12 noon.",
+  "say": [
+   "Lunch is after 12 noon.",
+   "After noon is p.m.",
+   "Lunch is at 12:30 p.m."
+  ],
+  "answer": "Sara eats lunch at 12:30 p.m."
+ },
+ "youdo-4": {
+  "goal": "We find: the earliest time.",
+  "steps": [
+   "a.m. comes before p.m. Look at 12:13 a.m. and 7:59 a.m.",
+   "12:13 a.m. is 13 minutes after midnight.",
+   "7:59 a.m. is almost 8 hours after midnight.",
+   "So 12:13 a.m. is the earliest time."
+  ],
+  "why": "The day starts at 12 midnight, and 12:13 a.m. is just after it.",
+  "say": [
+   "The day starts at midnight.",
+   "12:13 a.m. is just after midnight.",
+   "12:13 a.m. is the earliest."
+  ],
+  "answer": "The earliest time is 12:13 a.m."
+ },
+ "youdo-6": {
+  "goal": "We find: the 3 times in order, earliest first.",
+  "steps": [
+   "7:15 a.m. is before noon. It is first.",
+   "12:10 p.m. is 10 minutes after noon. It is next.",
+   "10:04 p.m. is at night. It is last.",
+   "So the order is 7:15 a.m., 12:10 p.m., 10:04 p.m."
+  ],
+  "why": "12:10 p.m. is just after noon, before the other p.m. hours.",
+  "say": [
+   "a.m. comes first.",
+   "12:10 p.m. is just after noon.",
+   "10:04 p.m. is last."
+  ],
+  "answer": "The order is 7:15 a.m., 12:10 p.m., 10:04 p.m."
+ },
+ "youdo-7": {
+  "goal": "We find: why is Mo wrong about 3:00 a.m.?",
+  "steps": [
+   "a.m. is the time before noon.",
+   "3:00 a.m. is 3 hours after midnight.",
+   "It is dark at 3:00 a.m. It is night.",
+   "The afternoon is after noon. It is p.m.",
+   "So a.m. is before noon, and 3:00 a.m. is in the night."
+  ],
+  "why": "The afternoon is p.m. 3:00 a.m. is before noon, in the dark.",
+  "say": [
+   "a.m. is before noon.",
+   "3:00 a.m. is in the night.",
+   "The afternoon is p.m."
+  ],
+  "answer": "a.m. is before noon. It is in the night."
+ },
+ "ido-0": {
+  "goal": "We decide: is this 7:00 a.m. or p.m.?",
+  "steps": [
+   "The sun comes up. It is morning.",
+   "Morning is before 12 noon.",
+   "Before noon is a.m.",
+   "So circle a.m. It is 7:00 a.m."
+  ],
+  "why": "The time from midnight to noon is a.m.",
+  "say": [
+   "The sun is up.",
+   "Morning is before noon.",
+   "It is 7:00 a.m."
+  ],
+  "answer": "It is 7:00 a.m.",
+  "pic": {
+   "fp": "1woci3u",
+   "make": [
+    ["Take a long paper strip. It is 1 day. Fold it in the middle. The fold is 12 noon.", {"k": "own", "marks": [["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16]], "crop": [-133.0, 134, 624, 124]}],
+    ["Before noon is a.m. Color it yellow. After noon is p.m. Color it blue.", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16]], "crop": [-133.0, 134, 624, 124]}],
+    ["Put the sun picture over the strip. The sun is up. What part of the day is it?", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16]], "crop": [-133.0, -4, 624, 272]}],
+    ["Point to its part of the day on the strip. Is it before or after the fold?", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16], ["t", -1.0, 134, "night", "p", 18], ["t", 119.0, 134, "morning", "g", 18], ["t", 239.0, 134, "afternoon", "g", 18], ["t", 359.0, 134, "evening", "p", 18]], "crop": [-133.0, -4, 624, 272]}]
+   ],
+   "see": [
+    ["Look at the picture and the clock. The sun is up. It is 7:00.", {"k": "own", "h": 230}],
+    ["Draw a line for 1 day. The first half, before noon, is a.m. The second half is p.m.", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16]], "crop": [-133.0, -4, 624, 272]}],
+    ["7:00 comes 2 times in 1 day. Mark both on the line.", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16], ["line", 79.0, 165, 79.0, 220, "r"], ["dot", 79.0, 165, "r"], ["t", 79.0, 232, "?", "r", 20], ["line", 319.0, 165, 319.0, 220, "r"], ["dot", 319.0, 165, "r"], ["t", 319.0, 232, "?", "r", 20]], "crop": [-133.0, -4, 624, 272]}],
+    ["Look at the picture: the sun comes up. What part of the day is it: night, morning, afternoon or evening?", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16], ["t", -1.0, 134, "night", "p", 18], ["t", 119.0, 134, "morning", "g", 18], ["t", 239.0, 134, "afternoon", "g", 18], ["t", 359.0, 134, "evening", "p", 18], ["line", 79.0, 165, 79.0, 220, "r"], ["dot", 79.0, 165, "r"], ["t", 79.0, 232, "?", "r", 20], ["line", 319.0, 165, 319.0, 220, "r"], ["dot", 319.0, 165, "r"], ["t", 319.0, 232, "?", "r", 20]], "crop": [-133.0, -4, 624, 272]}],
+    ["So find the 7:00 that fits the picture. Is it before or after noon? Circle.", [{"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16], ["t", -1.0, 134, "night", "p", 18], ["t", 119.0, 134, "morning", "g", 18], ["t", 239.0, 134, "afternoon", "g", 18], ["t", 359.0, 134, "evening", "p", 18], ["line", 79.0, 165, 79.0, 220, "r"], ["dot", 79.0, 165, "r"], ["t", 79.0, 232, "?", "r", 20], ["line", 319.0, 165, 319.0, 220, "r"], ["dot", 319.0, 165, "r"], ["t", 319.0, 232, "?", "r", 20]], "crop": [-133.0, -4, 624, 272], "h": 250}, {"k": "cards", "items": ["a.m.", "p.m."]}]]
+   ]
+  },
+  "fill": ["7:00", "7:00"]
+ },
+ "youdo-2": {
+  "goal": "We decide: is 7:30 a.m. or p.m.?",
+  "steps": [
+   "The clue is “morning”.",
+   "Morning is before 12 noon.",
+   "Before noon is a.m.",
+   "So write a.m. School starts at 7:30 a.m."
+  ],
+  "why": "The time from midnight to noon is a.m.",
+  "say": [
+   "School starts in the morning.",
+   "Morning is before noon.",
+   "It is 7:30 a.m."
+  ],
+  "answer": "School starts at 7:30 a.m.",
+  "pic": {
+   "fp": "ehdjn6",
+   "make": [
+    ["Take a long paper strip. It is 1 day. Fold it in the middle. The fold is 12 noon.", {"k": "own", "marks": [["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16]], "crop": [-133.0, 134, 624, 124]}],
+    ["Before noon is a.m. Color it yellow. After noon is p.m. Color it blue.", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16]], "crop": [-133.0, 134, 624, 124]}],
+    ["Put the school picture over the strip. Read the clue: school starts in the morning.", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16]], "crop": [-133.0, -4, 624, 272]}],
+    ["Point to “morning” on the strip. Is it before or after the fold?", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16], ["t", -1.0, 134, "night", "p", 18], ["t", 119.0, 134, "morning", "g", 18], ["t", 239.0, 134, "afternoon", "g", 18], ["t", 359.0, 134, "evening", "p", 18]], "crop": [-133.0, -4, 624, 272]}]
+   ],
+   "see": [
+    ["Look at the picture and the clock. School starts at 7:30.", {"k": "own", "h": 230}],
+    ["Draw a line for 1 day. The first half, before noon, is a.m. The second half is p.m.", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16]], "crop": [-133.0, -4, 624, 272]}],
+    ["7:30 comes 2 times in 1 day. Mark both on the line.", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16], ["line", 89.0, 165, 89.0, 220, "r"], ["dot", 89.0, 165, "r"], ["t", 89.0, 232, "?", "r", 20], ["line", 329.0, 165, 329.0, 220, "r"], ["dot", 329.0, 165, "r"], ["t", 329.0, 232, "?", "r", 20]], "crop": [-133.0, -4, 624, 272]}],
+    ["Read the clue again: school starts in the morning. Find “morning” on the line.", {"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16], ["t", -1.0, 134, "night", "p", 18], ["t", 119.0, 134, "morning", "g", 18], ["t", 239.0, 134, "afternoon", "g", 18], ["t", 359.0, 134, "evening", "p", 18], ["line", 89.0, 165, 89.0, 220, "r"], ["dot", 89.0, 165, "r"], ["t", 89.0, 232, "?", "r", 20], ["line", 329.0, 165, 329.0, 220, "r"], ["dot", 329.0, 165, "r"], ["t", 329.0, 232, "?", "r", 20]], "crop": [-133.0, -4, 624, 272]}],
+    ["So find the 7:30 in the morning. Is it before or after noon? Write a.m. or p.m.", [{"k": "own", "marks": [["fill", -61.0, 148, 240, 34, "y"], ["fill", 179.0, 148, 240, 34, "b"], ["path", "M-61.0,148 H419.0 V182 H-61.0 Z", "n"], ["line", 179.0, 144, 179.0, 190, "n"], ["t", 19.0, 165, "a.m.", "n", 20], ["t", 259.0, 165, "p.m.", "n", 20], ["t", -77.0, 202, "12 midnight", "n", 16], ["t", 179.0, 202, "12 noon", "n", 16], ["t", 419.0, 202, "12 midnight", "n", 16], ["t", -1.0, 134, "night", "p", 18], ["t", 119.0, 134, "morning", "g", 18], ["t", 239.0, 134, "afternoon", "g", 18], ["t", 359.0, 134, "evening", "p", 18], ["line", 89.0, 165, 89.0, 220, "r"], ["dot", 89.0, 165, "r"], ["t", 89.0, 232, "?", "r", 20], ["line", 329.0, 165, 329.0, 220, "r"], ["dot", 329.0, 165, "r"], ["t", 329.0, 232, "?", "r", 20]], "crop": [-133.0, -4, 624, 272], "h": 250}, {"k": "cards", "items": ["a.m.", "p.m."]}]]
+   ]
+  },
+  "fill": ["7:30", "7:30"]
+ },
+ "youdo-1": {
+  "goal": "We decide: does Noor go to bed at 8:15 a.m. or 8:15 p.m.?",
+  "steps": [
+   "The clue is “goes to bed”. It is evening.",
+   "Evening is after 12 noon.",
+   "After noon is p.m.",
+   "So circle 8:15 p.m."
+  ],
+  "why": "The time from noon to midnight is p.m.",
+  "say": [
+   "Bed time is in the evening.",
+   "Evening is after noon.",
+   "It is 8:15 p.m."
+  ],
+  "answer": "Noor goes to bed at 8:15 p.m.",
+  "pic": {
+   "fp": "xm65g2",
+   "make": [
+    ["Take a long paper strip. It is 1 day. Fold it in the middle. The fold is 12 noon.", {"k": "own", "marks": [["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -197.0, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 16], ["t", 299.0, 208, "12 midnight", "n", 16]], "crop": [-253.0, 140, 624, 124]}],
+    ["Before noon is a.m. Color it yellow. After noon is p.m. Color it blue.", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -197.0, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 16], ["t", 299.0, 208, "12 midnight", "n", 16]], "crop": [-253.0, 140, 624, 124]}],
+    ["Put the bed time picture over the strip. When does Noor go to bed?", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -197.0, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 16], ["t", 299.0, 208, "12 midnight", "n", 16]], "crop": [-253.0, -4, 624, 278]}],
+    ["Point to its part of the day on the strip. Is it before or after the fold?", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -197.0, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 16], ["t", 299.0, 208, "12 midnight", "n", 16], ["t", -121.0, 140, "night", "p", 18], ["t", -1.0, 140, "morning", "g", 18], ["t", 119.0, 140, "afternoon", "g", 18], ["t", 239.0, 140, "evening", "p", 18]], "crop": [-253.0, -4, 624, 278]}]
+   ],
+   "see": [
+    ["Look at the picture. Noor goes to bed. The time is 8:15.", {"k": "own", "h": 230}],
+    ["Draw a line for 1 day. The first half, before noon, is a.m. The second half is p.m.", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -197.0, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 16], ["t", 299.0, 208, "12 midnight", "n", 16]], "crop": [-253.0, -4, 624, 278]}],
+    ["8:15 comes 2 times in 1 day. Mark both on the line.", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -197.0, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 16], ["t", 299.0, 208, "12 midnight", "n", 16], ["line", -16.0, 171, -16.0, 226, "r"], ["dot", -16.0, 171, "r"], ["t", -16.0, 238, "?", "r", 20], ["line", 224.0, 171, 224.0, 226, "r"], ["dot", 224.0, 171, "r"], ["t", 224.0, 238, "?", "r", 20]], "crop": [-253.0, -4, 624, 278]}],
+    ["Think: is bed time in the morning or in the evening? Find it on the line.", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -197.0, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 16], ["t", 299.0, 208, "12 midnight", "n", 16], ["t", -121.0, 140, "night", "p", 18], ["t", -1.0, 140, "morning", "g", 18], ["t", 119.0, 140, "afternoon", "g", 18], ["t", 239.0, 140, "evening", "p", 18], ["line", -16.0, 171, -16.0, 226, "r"], ["dot", -16.0, 171, "r"], ["t", -16.0, 238, "?", "r", 20], ["line", 224.0, 171, 224.0, 226, "r"], ["dot", 224.0, 171, "r"], ["t", 224.0, 238, "?", "r", 20]], "crop": [-253.0, -4, 624, 278]}],
+    ["So find the 8:15 when Noor goes to bed. Circle the time.", [{"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -197.0, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 16], ["t", 299.0, 208, "12 midnight", "n", 16], ["t", -121.0, 140, "night", "p", 18], ["t", -1.0, 140, "morning", "g", 18], ["t", 119.0, 140, "afternoon", "g", 18], ["t", 239.0, 140, "evening", "p", 18], ["line", -16.0, 171, -16.0, 226, "r"], ["dot", -16.0, 171, "r"], ["t", -16.0, 238, "?", "r", 20], ["line", 224.0, 171, 224.0, 226, "r"], ["dot", 224.0, 171, "r"], ["t", 224.0, 238, "?", "r", 20]], "crop": [-253.0, -4, 624, 278], "h": 250}, {"k": "cards", "items": ["8:15 a.m.", "8:15 p.m."]}]]
+   ]
+  },
+  "fill": ["8:15", "8:15"]
+ },
+ "wedo-0": {
+  "goal": "We decide: does Ali wake up at 1:45 a.m. or 1:45 p.m.?",
+  "steps": [
+   "The clue is “dark”.",
+   "1:45 p.m. is just after noon. It is light outside.",
+   "1:45 a.m. is just after midnight. It is dark outside.",
+   "So circle 1:45 a.m."
+  ],
+  "why": "The time from midnight to noon is a.m. It starts in the night.",
+  "say": [
+   "It is dark outside.",
+   "It is after midnight.",
+   "The time is 1:45 a.m."
+  ],
+  "answer": "Ali wakes up at 1:45 a.m.",
+  "pic": {
+   "fp": "1t16d69",
+   "make": [
+    ["Take a long paper strip. It is 1 day. Fold it in the middle. The fold is 12 noon.", {"k": "own", "marks": [["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -207, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 14], ["t", 299.0, 208, "12 midnight", "n", 16]], "crop": [-264, 140, 646, 124]}],
+    ["Before noon is a.m. Color it yellow. After noon is p.m. Color it blue.", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -207, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 14], ["t", 299.0, 208, "12 midnight", "n", 16]], "crop": [-264, 140, 646, 124]}],
+    ["Put the dark night picture over the strip. When is it dark outside?", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -207, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 14], ["t", 299.0, 208, "12 midnight", "n", 16]], "crop": [-264, -4, 646, 278]}],
+    ["Color the dark hours over the strip. Then put a note at each 1:45. Which note is in the dark?", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["line", -181.0, 128, -61.0, 128, "n"], ["line", -181.0, 131, -61.0, 131, "n"], ["line", -181.0, 134, -61.0, 134, "n"], ["line", -181.0, 137, -61.0, 137, "n"], ["line", -181.0, 140, -61.0, 140, "n"], ["line", -181.0, 143, -61.0, 143, "n"], ["line", -181.0, 146, -61.0, 146, "n"], ["line", -181.0, 149, -61.0, 149, "n"], ["t", -121.0, 112, "dark", "n", 20], ["line", 179.0, 128, 299.0, 128, "n"], ["line", 179.0, 131, 299.0, 131, "n"], ["line", 179.0, 134, 299.0, 134, "n"], ["line", 179.0, 137, 299.0, 137, "n"], ["line", 179.0, 140, 299.0, 140, "n"], ["line", 179.0, 143, 299.0, 143, "n"], ["line", 179.0, 146, 299.0, 146, "n"], ["line", 179.0, 149, 299.0, 149, "n"], ["t", 239.0, 112, "dark", "n", 20], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -207, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 14], ["t", 299.0, 208, "12 midnight", "n", 16], ["line", -146.0, 171, -146.0, 226, "r"], ["dot", -146.0, 171, "r"], ["t", -146.0, 238, "1:45", "r", 20], ["line", 94.0, 171, 94.0, 226, "r"], ["dot", 94.0, 171, "r"], ["t", 94.0, 238, "1:45", "r", 20]], "crop": [-264, -4, 646, 278]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the picture. It is dark. The time is 1:45.", {"k": "own", "h": 230}],
+    ["Draw a line for 1 day. The first half, before noon, is a.m. The second half is p.m.", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -207, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 14], ["t", 299.0, 208, "12 midnight", "n", 16]], "crop": [-264, -4, 646, 278]}],
+    ["1:45 comes 2 times in 1 day. Mark both on the line.", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -207, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 14], ["t", 299.0, 208, "12 midnight", "n", 16], ["line", -146.0, 171, -146.0, 226, "r"], ["dot", -146.0, 171, "r"], ["t", -146.0, 238, "1:45", "r", 20], ["line", 94.0, 171, 94.0, 226, "r"], ["dot", 94.0, 171, "r"], ["t", 94.0, 238, "1:45", "r", 20]], "crop": [-264, -4, 646, 278]}],
+    ["When is it dark outside? Color the dark hours over the line.", {"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["line", -181.0, 128, -61.0, 128, "n"], ["line", -181.0, 131, -61.0, 131, "n"], ["line", -181.0, 134, -61.0, 134, "n"], ["line", -181.0, 137, -61.0, 137, "n"], ["line", -181.0, 140, -61.0, 140, "n"], ["line", -181.0, 143, -61.0, 143, "n"], ["line", -181.0, 146, -61.0, 146, "n"], ["line", -181.0, 149, -61.0, 149, "n"], ["t", -121.0, 112, "dark", "n", 20], ["line", 179.0, 128, 299.0, 128, "n"], ["line", 179.0, 131, 299.0, 131, "n"], ["line", 179.0, 134, 299.0, 134, "n"], ["line", 179.0, 137, 299.0, 137, "n"], ["line", 179.0, 140, 299.0, 140, "n"], ["line", 179.0, 143, 299.0, 143, "n"], ["line", 179.0, 146, 299.0, 146, "n"], ["line", 179.0, 149, 299.0, 149, "n"], ["t", 239.0, 112, "dark", "n", 20], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -207, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 14], ["t", 299.0, 208, "12 midnight", "n", 16], ["line", -146.0, 171, -146.0, 226, "r"], ["dot", -146.0, 171, "r"], ["t", -146.0, 238, "1:45", "r", 20], ["line", 94.0, 171, 94.0, 226, "r"], ["dot", 94.0, 171, "r"], ["t", 94.0, 238, "1:45", "r", 20]], "crop": [-264, -4, 646, 278]}],
+    ["So find the 1:45 that is in the dark. Circle the time.", [{"k": "own", "marks": [["fill", -181.0, 154, 240, 34, "y"], ["fill", 59.0, 154, 240, 34, "b"], ["line", -181.0, 128, -61.0, 128, "n"], ["line", -181.0, 131, -61.0, 131, "n"], ["line", -181.0, 134, -61.0, 134, "n"], ["line", -181.0, 137, -61.0, 137, "n"], ["line", -181.0, 140, -61.0, 140, "n"], ["line", -181.0, 143, -61.0, 143, "n"], ["line", -181.0, 146, -61.0, 146, "n"], ["line", -181.0, 149, -61.0, 149, "n"], ["t", -121.0, 112, "dark", "n", 20], ["line", 179.0, 128, 299.0, 128, "n"], ["line", 179.0, 131, 299.0, 131, "n"], ["line", 179.0, 134, 299.0, 134, "n"], ["line", 179.0, 137, 299.0, 137, "n"], ["line", 179.0, 140, 299.0, 140, "n"], ["line", 179.0, 143, 299.0, 143, "n"], ["line", 179.0, 146, 299.0, 146, "n"], ["line", 179.0, 149, 299.0, 149, "n"], ["t", 239.0, 112, "dark", "n", 20], ["path", "M-181.0,154 H299.0 V188 H-181.0 Z", "n"], ["line", 59.0, 150, 59.0, 196, "n"], ["t", -101.0, 171, "a.m.", "n", 20], ["t", 139.0, 171, "p.m.", "n", 20], ["t", -207, 208, "12 midnight", "n", 16], ["t", 59.0, 208, "12 noon", "n", 14], ["t", 299.0, 208, "12 midnight", "n", 16], ["line", -146.0, 171, -146.0, 226, "r"], ["dot", -146.0, 171, "r"], ["t", -146.0, 238, "1:45", "r", 20], ["line", 94.0, 171, 94.0, 226, "r"], ["dot", 94.0, 171, "r"], ["t", 94.0, 238, "1:45", "r", 20]], "crop": [-264, -4, 646, 278], "h": 250}, {"k": "cards", "items": ["1:45 a.m.", "1:45 p.m."]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 12:15 p.m. later than 4:00 p.m.?",
+  "steps": [
+   "12:15 p.m. is 15 minutes after noon.",
+   "4:00 p.m. is 4 hours after noon.",
+   "15 minutes is shorter than 4 hours.",
+   "So circle False. 12:15 p.m. is earlier than 4:00 p.m."
+  ],
+  "why": "After 12 noon the hours start again: 12, 1, 2, 3, 4.",
+  "say": [
+   "12:15 p.m. is just after noon.",
+   "4:00 p.m. comes later.",
+   "Saad is not right."
+  ],
+  "answer": "False. 12:15 p.m. is just after noon. It is earlier than 4:00 p.m.",
+  "pic": {
+   "fp": "1ckqvbl",
+   "make": [
+    ["Take a long paper strip. It is 1 day. Fold it in the middle. The fold is 12 noon.", {"k": "own", "marks": [["fill", -40, -10, 620, 222, "w"], ["path", "M40.0,70 H500.1 V104 H40.0 Z", "n"], ["line", 270.0, 66, 270.0, 112, "n"], ["t", 24.0, 124, "12 midnight", "n", 16], ["t", 270.0, 124, "12 noon", "n", 16], ["t", 500.1, 124, "12 midnight", "n", 16]], "crop": [-30, 24, 600, 120]}],
+    ["Color a.m. yellow and p.m. blue.", {"k": "own", "marks": [["fill", -40, -10, 620, 222, "w"], ["fill", 40.0, 70, 230.04000000000002, 34, "y"], ["fill", 270.0, 70, 230.04000000000002, 34, "b"], ["path", "M40.0,70 H500.1 V104 H40.0 Z", "n"], ["line", 270.0, 66, 270.0, 112, "n"], ["t", 155.0, 87, "a.m.", "n", 20], ["t", 385.1, 87, "p.m.", "n", 20], ["t", 24.0, 124, "12 midnight", "n", 16], ["t", 270.0, 124, "12 noon", "n", 16], ["t", 500.1, 124, "12 midnight", "n", 16]], "crop": [-30, 24, 600, 120]}],
+    ["Put a sticky note at 12:15 p.m. It is just after noon.", {"k": "own", "marks": [["fill", -40, -10, 620, 222, "w"], ["fill", 40.0, 70, 230.04000000000002, 34, "y"], ["fill", 270.0, 70, 230.04000000000002, 34, "b"], ["path", "M40.0,70 H500.1 V104 H40.0 Z", "n"], ["line", 270.0, 66, 270.0, 112, "n"], ["t", 155.0, 87, "a.m.", "n", 20], ["t", 385.1, 87, "p.m.", "n", 20], ["t", 24.0, 124, "12 midnight", "n", 16], ["t", 270.0, 124, "12 noon", "n", 16], ["t", 500.1, 124, "12 midnight", "n", 16], ["line", 274.8, 87, 274.8, 56, "r"], ["dot", 274.8, 87, "r"], ["t", 274.8, 44, "12:15", "r", 20]], "crop": [-30, 24, 600, 120]}],
+    ["Put a sticky note at 4:00 p.m. Walk your finger from noon to midnight. Which note do you touch first?", {"k": "own", "marks": [["fill", -40, -10, 620, 222, "w"], ["fill", 40.0, 70, 230.04000000000002, 34, "y"], ["fill", 270.0, 70, 230.04000000000002, 34, "b"], ["path", "M40.0,70 H500.1 V104 H40.0 Z", "n"], ["line", 270.0, 66, 270.0, 112, "n"], ["t", 155.0, 87, "a.m.", "n", 20], ["t", 385.1, 87, "p.m.", "n", 20], ["t", 24.0, 124, "12 midnight", "n", 16], ["t", 270.0, 124, "12 noon", "n", 16], ["t", 500.1, 124, "12 midnight", "n", 16], ["line", 274.8, 87, 274.8, 56, "r"], ["dot", 274.8, 87, "r"], ["t", 274.8, 44, "12:15", "r", 20], ["line", 346.7, 87, 346.7, 56, "p"], ["dot", 346.7, 87, "p"], ["t", 346.7, 44, "4:00", "p", 20]], "crop": [-30, 24, 600, 120]}]
+   ],
+   "see": [
+    ["Look at the line for 1 day. Both times are in the blue part, p.m.", {"k": "own", "crop": [-30, 0, 600, 202]}],
+    ["Find 12:15 p.m. How long is it after 12 noon?", {"k": "own", "marks": [["ring", 237, 73, 76, 34], ["line", 270, 206, 274.8, 206, "r"], ["t", 292, 228, "?", "r", 20]], "crop": [-30, 0, 600, 248]}],
+    ["It is only 15 minutes after noon.", {"k": "own", "marks": [["ring", 237, 73, 76, 34], ["line", 270, 206, 274.8, 206, "r"], ["t", 292, 224, "15 minutes", "r", 20]], "crop": [-30, 0, 600, 248]}],
+    ["Find 4:00 p.m. Count the hours after noon.", {"k": "own", "marks": [["ring", 316, 39, 62, 34], ["arrow", 270, 206, 346.7, 206, "r"], ["t", 308, 224, "? hours", "r", 20]], "crop": [-30, 0, 600, 248]}],
+    ["It is 4 hours after noon.", {"k": "own", "marks": [["ring", 316, 39, 62, 34], ["arrow", 270, 206, 346.7, 206, "r"], ["t", 308, 224, "4 hours", "r", 20]], "crop": [-30, 0, 600, 248]}],
+    ["On this line, later times are further to the right.", {"k": "own", "marks": [["arrow", 380, 60, 490, 60, "r"], ["t", 435, 44, "later", "r", 20]], "crop": [-30, 0, 600, 202]}],
+    ["So is 12:15 p.m. later than 4:00 p.m.? Circle True or False.", [{"k": "own", "crop": [-30, 0, 600, 202], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: is breakfast at 8:00 a.m. or p.m.?",
+  "steps": [
+   "Find the clue: breakfast. We eat breakfast in the morning.",
+   "a.m. is from midnight to 12 noon. p.m. is after 12 noon.",
+   "Find 8:00 in the morning on the day line. It is before 12 noon.",
+   "So circle a.m. Breakfast is at 8:00 a.m."
+  ],
+  "why": "Breakfast is in the morning. The morning is before 12 noon, so it is a.m.",
+  "say": [
+   "Breakfast is in the morning.",
+   "Morning is a.m.",
+   "8:00 a.m."
+  ],
+  "answer": "8:00 a.m.",
+  "keep": [[{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]]}], {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 12, 24], "shade": [[0, 12, "y"]], "pts": [[8, "8:00", "r"], [12, "noon", "g"]]}, [{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]], "h": 230}, {"k": "gk", "p": [["opt", [["a.m.", "now"], "p.m."], {"per": 2}]]}]]
+ }
+}

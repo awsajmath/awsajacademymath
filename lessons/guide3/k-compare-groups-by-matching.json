@@ -22,7 +22,7 @@
   {"n": 20, "say": "Let's draw 1 for each.", "ask": "Can you draw 1 worm for each bird?", "look_for": {"right": "4 worms, 1 under each bird", "mistake": "Draws more than 4 worms, 2 for one bird."}},
   {"n": 21, "say": "The cookies are spread out.", "ask": "Can each child have a cookie?", "look_for": {"right": "Yes", "mistake": "Says there are more cookies."}},
   {"n": 22, "say": "Let's match each child to a seat.", "ask": "Is there a seat for each child?", "look_for": {"right": "No", "mistake": "Circles Yes: does not see the child left over."}},
-  {"n": 23, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "No. 1 bird has no worm.", "mistake": "Agrees with Tiny: the spread-out worms look like more."}},
+  {"n": 23, "say": "Let's check Joud's idea.", "ask": "Is Joud right?", "look_for": {"right": "No. 1 bird has no worm.", "mistake": "Agrees with Joud: the spread-out worms look like more."}},
   {"n": 24, "say": "Let's draw 1 for each.", "ask": "Can you draw 1 ball for each cat?", "look_for": {"right": "3 balls", "mistake": "Draws 4 balls: gives one cat 2."}},
   {"n": 25, "say": "Let's match frogs and cookies.", "ask": "Can each frog have a cookie?", "look_for": {"right": "Yes", "mistake": "Circles No because one is left."}},
   {"n": 26, "say": "Let's match children to seats.", "ask": "Can each child sit?", "look_for": {"right": "Yes (1 seat is left over)", "mistake": "Circles No because a seat is empty."}}

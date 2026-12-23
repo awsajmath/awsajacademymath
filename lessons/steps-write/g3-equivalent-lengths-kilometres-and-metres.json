@@ -1,0 +1,405 @@
+{
+ "pre-0": {
+  "goal": "We find: 4 × 100.",
+  "steps": [
+   "Write 4 in a place value chart: 4 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "4 ones become 4 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 4 × 100 = 400."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 400 ÷ 100 = 4.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "4 × 100 = 400."
+  ],
+  "answer": "4 × 100 = 400.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "4"], ["× 100", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "4"], ["× 100", "?__"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "4"], ["× 100", "4__"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "4"], ["× 100", "4??"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "4"], ["× 100", "400"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}]
+ },
+ "ido-0": {
+  "goal": "We find: 2 km = ? m and 3 km = ? m.",
+  "steps": [
+   "2 km: 1 km = 1,000 m. 2 × 1,000 = 2,000.",
+   "3 km: 3 × 1,000 = 3,000.",
+   "So 2 km = 2,000 m and 3 km = 3,000 m."
+  ],
+  "why": "Each km is 1,000 m.",
+  "say": [
+   "1 km = 1,000 m.",
+   "2 km = 2,000 m."
+  ],
+  "answer": "2 km = 2,000 m and 3 km = 3,000 m."
+ },
+ "ido-1": {
+  "goal": "We find: 5 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "5 km is 5 groups of 1,000 m.",
+   "So 5 km = 5 × 1,000 = 5,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 5,000 ÷ 1,000 = 5.",
+  "say": [
+   "1 km = 1,000 m.",
+   "5 groups of 1,000.",
+   "5 km = 5,000 m."
+  ],
+  "answer": "5 km = 5,000 m."
+ },
+ "ido-2": {
+  "goal": "We find: 2 km 400 m = ? m.",
+  "steps": [
+   "Split it: 2 km and 400 m.",
+   "1 km = 1,000 m, so 2 km = 2,000 m.",
+   "So 2 km 400 m = 2,000 + 400 = 2,400 m."
+  ],
+  "why": "2 km is 2,000 m, and 400 m more makes 2,400 m.",
+  "say": [
+   "Split it.",
+   "2 km = 2,000 m.",
+   "Join: 2,400 m."
+  ],
+  "answer": "2 km 400 m = 2,400 m."
+ },
+ "wedo-0": {
+  "goal": "We find: 6 km = ? m and 2,000 m = ? km.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "6 km: 1 km = 1,000 m. 6 × 1,000 = 6,000.",
+   "2,000 m: 1,000 m = 1 km. 2,000 ÷ 1,000 = 2.",
+   "So 6 km = 6,000 m and 2,000 m = 2 km."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "6 km = 6,000 m and 2,000 m = 2 km."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 km = ? m and 8,000 m = ? km.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "4 km: 1 km = 1,000 m. 4 × 1,000 = 4,000.",
+   "8,000 m: 1,000 m = 1 km. 8,000 ÷ 1,000 = 8.",
+   "So 4 km = 4,000 m and 8,000 m = 8 km."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "4 km = 4,000 m and 8,000 m = 8 km."
+ },
+ "wedo-2": {
+  "goal": "We find: 3,500 m = ? km ? m.",
+  "steps": [
+   "Split 3,500: 3,000 and 500.",
+   "3,000 m = 3 km. 500 m are left.",
+   "So 3,500 m = 3 km 500 m."
+  ],
+  "why": "3 km is 3,000 m, and 3,000 + 500 = 3,500.",
+  "say": [
+   "Split 3,500.",
+   "3,000 m = 3 km.",
+   "3 km 500 m."
+  ],
+  "answer": "3,500 m = 3 km 500 m."
+ },
+ "youdo-0": {
+  "goal": "We find: 3 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "3 km is 3 groups of 1,000 m.",
+   "So 3 km = 3 × 1,000 = 3,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 km = 1,000 m.",
+   "3 groups of 1,000.",
+   "3 km = 3,000 m."
+  ],
+  "answer": "3 km = 3,000 m."
+ },
+ "youdo-1": {
+  "goal": "We find: 8,000 m = ? km.",
+  "steps": [
+   "1,000 m = 1 km.",
+   "How many groups of 1,000 m are in 8,000 m?",
+   "So 8,000 m = 8,000 ÷ 1,000 = 8 km."
+  ],
+  "why": "8 groups of 1,000 m make 8,000 m. Check: 8 × 1,000 = 8,000.",
+  "say": [
+   "1,000 m = 1 km.",
+   "Small to big: divide.",
+   "8,000 m = 8 km."
+  ],
+  "answer": "8,000 m = 8 km."
+ },
+ "exit-0": {
+  "goal": "We find: 7 km = ? m and 9,000 m = ? km.",
+  "steps": [
+   "7 km: 1 km is 1,000 m. Big unit to small unit: multiply.",
+   "Count in 1,000s, 7 times: 7 × 1,000.",
+   "9,000 m: 1,000 m is 1 km. Small unit to big unit: divide. Work out 9,000 ÷ 1,000.",
+   "So 7 km = 7,000 m and 9,000 m = 9 km."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "7 km = 7,000 m and 9,000 m = 9 km.",
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "cards", "items": [["km to m", "× 1,000"], ["m to km", "÷ 1,000"]]}, [{"k": "dline", "top": ["km", 0, 1, 7], "bot": ["m", 0, "1,000", "?"], "at": [0, 1, 7], "jumps": []}, {"k": "gk", "p": [["eq", "7 × 1,000 = [?]", 36]]}], [{"k": "dline", "top": ["km", 0, 1, "?"], "bot": ["m", 0, "1,000", "9,000"], "at": [0, 1, 9], "jumps": []}, {"k": "gk", "p": [["eq", "9,000 ÷ 1,000 = [?]", 36]]}], {"k": "gk", "p": [["eq", "7 km = {b:7,000} m", 46], ["eq", "9,000 m = {b:9} km", 46]]}]
+ },
+ "exit-1": {
+  "goal": "We find: 6,450 m = ? km ? m.",
+  "steps": [
+   "Split 6,450 m: 6,000 m and 450 m.",
+   "1,000 m is 1 km. Count the 1,000s in 6,000 m. 450 m are left.",
+   "So 6,450 m = 6 km 450 m."
+  ],
+  "why": "6 km is 6,000 m, and 6,000 + 450 = 6,450.",
+  "say": [
+   "Split 6,450.",
+   "6,000 m = 6 km.",
+   "6 km 450 m."
+  ],
+  "answer": "6,450 m = 6 km 450 m.",
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[6000, "6,000", "b"], [1000, "450", "g"]], "top": "6,450 m"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "450 m", "g"]], "top": "6,450 m", "under": [[0, 5, "6,000 m"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "450 m", "g"]], "top": "6,450 m", "under": [[0, 5, "6 km"]]}]}, {"k": "gk", "p": [["eq", "6,450 m = {b:6} km {b:450} m", 36]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: 1 km 600 m = ? m.",
+  "steps": [
+   "Split it: 1 km and 600 m.",
+   "1 km = 1,000 m.",
+   "So 1 km 600 m = 1,000 + 600 = 1,600 m."
+  ],
+  "why": "1 km is 1,000 m, and 600 m more makes 1,600 m.",
+  "say": [
+   "Split it.",
+   "1 km = 1,000 m.",
+   "Join: 1,600 m."
+  ],
+  "answer": "1 km 600 m = 1,600 m."
+ },
+ "wedo-3": {
+  "goal": "We find: 1 part of 1 km split into 4.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "Split 1,000 m into 4 equal parts.",
+   "So 1 part is 1,000 ÷ 4 = 250 m."
+  ],
+  "why": "4 equal parts of 250 m make 1,000 m.",
+  "say": [
+   "1 km = 1,000 m.",
+   "4 equal parts.",
+   "1 part is 250 m."
+  ],
+  "answer": "1 part is 1,000 ÷ 4 = 250 m.",
+  "pic": {
+   "fp": "p9ux9z",
+   "make": [
+    ["1 km is 1,000 m. Make 1,000 with ten 100 counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 10}]}],
+    ["Share the ten 100 counters into 4 cups. Each cup gets 2. There are 2 left over.", [{"k": "grp", "n": 4, "each": 2, "as": "txt", "t": "100 100"}, {"k": "gk", "p": [["pvc", [100], [2]]]}]],
+    ["Exchange the 2 left over for 20 tens. Share the 20 tens into the 4 cups too.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 20}]}, {"k": "grp", "n": 4, "each": 2, "as": "txt", "t": "100 100"}]]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1 km, or 1,000 m. It has 4 equal parts.", {"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]]}],
+    ["First cut 1,000 m into 2 equal parts. Each part is 500 m.", [{"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]], "h": 130}, {"k": "bar", "rows": [{"top": "1,000 m", "n": [2, 500, "500 m", "o"]}]}]],
+    ["Cut each 500 m into 2 equal parts. Now there are 4 equal parts.", [{"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]], "h": 130}, {"k": "bar", "rows": [{"n": [2, 500, "500 m", "o"]}, {"n": [4, 250, "?", "g"]}]}]],
+    ["So find 1,000 ÷ 4. Write the length of 1 part.", [{"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]], "h": 150}, {"k": "eq", "rows": ["1,000 ÷ 4 = ?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 273, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 335, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]]},
+    [{"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 273, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 335, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]], "h": 150}, {"k": "eq", "rows": ["1,000 ÷ 4 = ?"]}],
+    [{"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 273, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "250 m", "b", 26], ["t", 205, 77, "250 m", "b", 26], ["t", 335, 77, "250 m", "b", 26], ["t", 465, 77, "250 m", "b", 26]], "h": 150}, {"k": "gk", "p": [["eq", "1,000 ÷ 4 = {b:250} m", 36]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: True or False for each.",
+  "steps": [
+   "6 km = 6,000 m, not 600 m. False.",
+   "4,000 m is 4 groups of 1,000 m: 4 km. True.",
+   "2 km 50 m: 2,000 + 50 = 2,050 m. True.",
+   "So circle False, True, True."
+  ],
+  "why": "1 km = 1,000 m, so convert each one with 1,000.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Convert each one.",
+   "False, True, True."
+  ],
+  "answer": "Circle False, True, True."
+ },
+ "youdo-6": {
+  "goal": "We find: how much farther Noor runs.",
+  "steps": [
+   "1 km = 1,000 m, so 1 km 200 m = 1,200 m.",
+   "Subtract: 1,200 − 900.",
+   "So 1 km 200 m = 1,200 m. Noor runs 300 m farther."
+  ],
+  "why": "1,200 − 900 = 300. Check: 900 + 300 = 1,200.",
+  "say": [
+   "Change to meters.",
+   "1,200 − 900.",
+   "300 m farther."
+  ],
+  "answer": "1 km 200 m = 1,200 m. Noor runs 300 m farther."
+ },
+ "youdo-4": {
+  "goal": "We find: the length equal to 5,300 m.",
+  "steps": [
+   "Split 5,300: 5,000 and 300.",
+   "5,000 m = 5 km. 300 m are left.",
+   "So circle c) 5 km 300 m."
+  ],
+  "why": "5 km is 5,000 m, and 5,000 + 300 = 5,300.",
+  "say": [
+   "Split 5,300.",
+   "5,000 m = 5 km.",
+   "Circle c)."
+  ],
+  "answer": "Circle c) 5 km 300 m."
+ },
+ "youdo-5": {
+  "goal": "We find: 2 km in meters, and which place is farther.",
+  "steps": [
+   "1 km = 1,000 m. 2 km is 2 groups of 1,000 m.",
+   "The Beach is 2,500 m away.",
+   "Change 2 km to meters. Then compare the 2 distances.",
+   "So 2 × 1,000 = 2,000. 2 km = 2,000 m. 2,500 m is more. Circle Beach."
+  ],
+  "why": "We can compare 2 distances when both are in meters.",
+  "say": [
+   "2 km = 2,000 m.",
+   "2,500 is more than 2,000.",
+   "The Beach is farther."
+  ],
+  "answer": "2 km = 2,000 m. Circle Beach. It is farther.",
+  "pic": {
+   "fp": "17lgde5",
+   "make": [
+    ["Make the way to the Park: 2 strips. Each strip is 1 km.", {"k": "bar", "rows": [{"lab": "Park", "parts": [[1000, "1 km", "o"], [1000, "1 km", "o"]]}]}],
+    ["1 km is the same as 1,000 m. Write 1,000 m on each strip.", {"k": "bar", "rows": [{"lab": "Park", "parts": [[1000, "1,000 m", "o"], [1000, "1,000 m", "o"]]}]}],
+    ["Make 2,500 m for the Beach. Start both rows at the same place. Which row is longer?", {"k": "bar", "rows": [{"lab": "Park", "parts": [[1000, "1,000 m", "o"], [1000, "1,000 m", "o"]]}, {"lab": "Beach", "parts": [[1000, "1,000 m", "g"], [1000, "1,000 m", "g"], [500, "500 m", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the 2 signs. The Park uses km. The Beach uses m.", {"k": "own", "marks": [["ring", 222, 8, 97, 41], ["ring", 176, 65, 143, 41]]}],
+    ["Change the Park to meters. 1 km is 1,000 m. Make 2 jumps of 1 km.", [{"k": "own", "marks": [["ring", 222, 8, 97, 41]], "h": 170}, {"k": "line", "lo": 0, "hi": 3000, "step": 500, "lab": 1000, "jumps": [[0, 1000, "1 km"], [1000, 2000, "1 km"]], "ask": [2000]}]],
+    ["Put the Beach on the same line, at 2,500 m.", [{"k": "own", "marks": [["ring", 176, 65, 143, 41]], "h": 170}, {"k": "line", "lo": 0, "hi": 3000, "step": 500, "lab": 1000, "ask": [2000], "pts": [[2000, "Park", "o"], [2500, "Beach", "g"]]}]],
+    ["So write 2 km in meters. Then compare and circle the place that is farther.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["2 km = ? m"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: why 4 km 70 m = 470 m is wrong.",
+  "steps": [
+   "1 km = 1,000 m, so 4 km = 4,000 m, not 400 m.",
+   "Join: 4,000 m and 70 m.",
+   "So 4 km 70 m = 4,070 m. Badr used 400 m for 4 km."
+  ],
+  "why": "4,000 + 70 = 4,070, with 0 in the hundreds place.",
+  "say": [
+   "4 km = 4,000 m.",
+   "Add 70 m.",
+   "4,070 m."
+  ],
+  "answer": "4 km 70 m = 4,070 m. Badr used 400 m for 4 km."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 3 thousands and 4 hundreds.",
+  "steps": [
+   "Thousands: 3. Hundreds: 4. Tens: 0. Ones: 0.",
+   "No tens and ones: write a 0 in each. The 0s hold the places.",
+   "Read the digits from the left.",
+   "So 3 thousands and 4 hundreds = 3,400."
+  ],
+  "why": "Each count is the digit in its column: 3 thousands, 4 hundreds, 0 tens and 0 ones is 3,400.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 3,400."
+  ],
+  "answer": "3 thousands and 4 hundreds = 3,400."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle. Area = 8 × 3.",
+  "steps": [
+   "The rectangle is 8 cm by 3 cm.",
+   "It has 3 rows of 8 squares.",
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "So the area is 24 square cm."
+  ],
+  "why": "3 rows of 8 squares make 24 squares.",
+  "say": [
+   "3 rows of 8.",
+   "The area is 24 square cm."
+  ],
+  "answer": "Area = 24 square cm."
+ },
+ "warm-3": {
+  "goal": "We find: 450 + 270.",
+  "steps": [
+   "Write 450 and 270 in columns, ones under ones.",
+   "Ones: 0 + 0 = 0. Write 0.",
+   "Tens: 5 + 7 = 12. Write 2. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7. Write 7.",
+   "So 450 + 270 = 720."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "450 + 270 = 720."
+  ],
+  "answer": "450 + 270 = 720."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000, 2,000, 3,000, ?",
+  "steps": [
+   "1,000 to 2,000 is 1,000 more.",
+   "Every number goes up 1,000.",
+   "3,000 and 1,000 more is 4,000.",
+   "So the missing number is 4,000."
+  ],
+  "why": "We count on in 1,000s. Every jump is the same size.",
+  "say": [
+   "Count on in 1,000s.",
+   "1,000, 2,000, 3,000, 4,000."
+  ],
+  "answer": "The missing number is 4,000."
+ }
+}

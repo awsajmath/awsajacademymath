@@ -131,7 +131,7 @@ L = dict(
         dict(stars=2, prompt="Find the tenths in line with 3/5.", svg=pic(lines([5, 10]), E((3, 5), "=", (None, 10))), work='', a="6/10"),
         dict(stars=2, prompt="Find the thirds in line with 4/6.", svg=pic(lines([6, 3]), E((4, 6), "=", (None, 3))), work='', a="2/3"),
         dict(stars=2, prompt="Find the twelfths in line with 5/6.", svg=pic(lines([6, 12]), E((5, 6), "=", (None, 12))), work='', a="10/12"),
-        dict(stars=3, prompt="Tiny draws these lines. What mistake has Tiny made? Circle.", svg=lines([2, 4], lens=[170, 340]),
+        dict(stars=3, prompt="Ebtisam draws these lines. What mistake has Ebtisam made? Circle.", svg=lines([2, 4], lens=[170, 340]),
              work=choices(["The lines are not the same length.", "The lines start at 0."]).replace('<p class="choices">', '<p class="choices" style="display:flex;flex-direction:column;align-items:center;gap:5mm">'), a="The lines are not the same length, so 0 and 1 do not line up."),
         dict(stars=3, prompt="Complete. Use the number lines.", svg=pic(lines([3, 6, 9]), E((2, 3), "=", (None, 6), "=", (None, 9), fs=46)), work='', a="4/6 and 6/9"),
     ],
@@ -163,7 +163,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Lay two equal paper strips on the lines and fold them.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal-length lines, read straight down, state the pair. Leave the ★★★ problems until 1/2 = 2/4 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/2 = 2/4 = 3/6 = 4/8. Shows: reads a family from lined-up lines.</li><li>Same length so 0 and 1 line up. Shows: understands the model.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/2 = 2/4 = 3/6 = 4/8. Shows: reads a family from lined-up lines.</li></ul>
 <h4>Show call</h4><p>Show two lines of different lengths (thirds over fifths). “2/3 is in line with 3/5. Are they equivalent?” (No: the lines are not the same length.)</p>""",
     "Sheet": sheet_guide("“The number lines start at 0 and end at 1.” “I know ___ is equivalent to ___ because they are in line.”",
                          "A ruler to read straight down, paper strips of one length, fraction strips."),
@@ -255,9 +255,9 @@ finish(L, {
              steps=["1. Find 5/6.", "2. Trace down.", "3. Read the twelfth.", "4. Write it."],
              tell="“The marks are close. Go slowly with the ruler.”", ell="Frame: “5/6 is equivalent to ___.”",
              tier2="Count back from 1: 12/12, 11/12, 10/12.", watch="Writing 5/12. Response: “Trace down from 5/6.”", tools=[FL([6,12], ["5/6"])]),
-        dict(intro="Find Tiny's mistake.", point="The lines are not the same length, so 0 and 1 do not line up and the marks cannot be compared.",
+        dict(intro="Find Ebtisam's mistake.", point="The lines are not the same length, so 0 and 1 do not line up and the marks cannot be compared.",
              steps=["1. Look at 0 on each line.", "2. Look at 1 on each line.", "3. Are they in line?", "4. Circle the mistake."],
-             tell="“Check the ends first.”", ell="Frame: “Tiny's mistake is ___.”",
+             tell="“Check the ends first.”", ell="Frame: “Ebtisam's mistake is ___.”",
              tier2="Lay a ruler down from the 1 on the top line.", watch="Circling “start at 0”. Response: “Both start at 0. Do they end in the same place?”",
              reveals="Knows the lines must be the same length."),
         dict(intro="Complete with the 3 number lines.", point="2/3 is in line with 4/6 and 6/9: a family of equivalent fractions.",
@@ -272,7 +272,7 @@ finish(L, {
              watch="Writing 2/4, 2/6, 2/8. Response: note it; reteach “read straight down”.", reveals="Reads a family of equivalents."),
         dict(intro="Say why the lines must be the same length.", point="So 0 and 1 line up and the fractions can be compared.",
              ell="Frame: “The lines must be the same length so ___.”", tier2="Allow a ruler.",
-             watch="Circling “look nice”. Response: note it; reteach with Tiny's lines.", reveals="Understands the model's condition."),
+             watch="Circling “look nice”. Response: note it; reteach with Laith's lines.", reveals="Understands the model's condition."),
     ],
 })
 

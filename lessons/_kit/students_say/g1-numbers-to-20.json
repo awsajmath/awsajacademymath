@@ -15,7 +15,7 @@
   "6061137e05": "The full frame / is *1 ten*. / 5 more ones. | 10 + 5 = [15].",
   "246a35eb81": "A rod is *1 ten*. / A cube is 1 one. | 10 + 7 = [17].",
   "32586db706": "The top row is *10*. / The bottom row is 9. | 10 + 9 = [19]. / I circle [nineteen].",
-  "bc6f97c7b4": "1 bundle is *1 ten*. | 1 ten and 7 ones / is [seventeen]. / Tiny is [not right].",
+  "afdd575581": "1 bundle is *1 ten*. | 1 ten and 7 ones / is [seventeen]. / Maha is [not right].",
   "dd8612bdcb": "Ones under ones, / tens under tens. / Add the *ones* first. | 0 + 4 = [4]. / 10 + 4 = [14].",
   "49e946004e": "The full frame / is *1 ten*. | 1 ten and 3 ones / is [13].",
   "52c58e4296": "The full frame / is *1 ten*. | 1 ten and 6 ones / is [16].",
@@ -24,14 +24,14 @@
   "7d3c8db081": "Each number is / *1 more*. | The answers are / [9], [12], [13] / and [15].",
   "3a03b9a263": "16 is 1 ten, 6 ones. / Take away the ones. / The *ten stays*. | 6 − 6 = [0]. / 16 − 6 = [10].",
   "885ccd7b1d": "A rod is *1 ten*. / 5 ones more. | 10 + 5 = [15].",
-  "5c2f282df4": "14 is 1 ten / and 4 ones. / 41 is *4 tens* and 1 one. | [1 ten and 4 ones], / [fourteen], [10 + 4]. / Not 41.",
+  "5c2f282df4": "14 is 1 ten / and 4 ones. / 41 is *4 tens* and 1 one. | [1 ten and 4 ones], / [fourteen], [10 + 4]. / [Not 41].",
   "0ae267a655": "A full ten frame / is *1 ten*. | 10 and 2 more / is [12].",
-  "deca0e94ce": "Each rod is *1 ten*. / I count in tens. | 10, [20]. / Tiny is [not right].",
+  "2e21bdb327": "Each rod is *1 ten*. / I count in tens. | 10, [20]. / Jaber is [not right].",
   "3882621c74": "I add in *2 steps*. | 10 + 5 = [15]. / 15 + 3 = [18]. / Fatima has [18] dirhams.",
   "39dfbeb914": "A *teen* number / is 1 ten and some ones. | Fifteen is [15]. / Eighteen is [18].",
   "b2eb66251e": "The full frame / is *1 ten*. / I count on the ones. | 10 + 8 = [18].",
   "579ba75092": "A rod is *1 ten*. / 5 ones more. | 10 + 5 = [15].",
   "cc527617c8": "The full frame / is *1 ten*. | 10 + 1 = [11].",
-  "6a77cf0af2": "I add in *2 steps*. | 10 + 5 = [15]. / 15 + 3 = [18]. / Fatima has [18] riyals."
+  "6a77cf0af2": "I add in *2 steps*. | 10 + 5 = [15]. / [15] + 3 = [18]. / Fatima has [18] riyals."
  }
 }

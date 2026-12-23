@@ -1,0 +1,618 @@
+{
+ "warm-2": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "Find 1 part: 20 ÷ 4 = 5.",
+   "3/4 is 3 parts: 3 × 5 = 15.",
+   "So 3/4 of 20 = 15."
+  ],
+  "why": "1 part is 5, and 3/4 is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 20 ÷ 4 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "3/4 of 20 is 15."
+  ],
+  "answer": "3/4 of 20 = 15."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 12 = ?",
+  "steps": [
+   "Count in 12s, 6 times: 12, 24, 36, 48, 60, 72.",
+   "That is 6 jumps.",
+   "So 6 × 12 = 72."
+  ],
+  "why": "6 jumps of 12 land on 72.",
+  "say": [
+   "Count in 12s, 6 times.",
+   "12, 24, 36, 48, 60, 72.",
+   "6 × 12 = 72."
+  ],
+  "answer": "6 × 12 = 72."
+ },
+ "warm-1": {
+  "goal": "We find: 4,678 rounded to the nearest 100.",
+  "steps": [
+   "4,678 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,678 is after halfway.",
+   "4,678 is nearer 4,700 than 4,600.",
+   "So 4,678 rounds to 4,700."
+  ],
+  "why": "4,678 is after halfway, 4,650, so it is nearer 4,700.",
+  "say": [
+   "4,678 is between 4,600 and 4,700.",
+   "It is after halfway.",
+   "4,678 rounds to 4,700."
+  ],
+  "answer": "4,678 rounds to 4,700."
+ },
+ "exit-1": {
+  "goal": "We find: 3a + 2 + a + a in its simplest form.",
+  "steps": [
+   "Find the a terms: 3a, a and a. Find the ones: 2.",
+   "Put the a terms together. a is 1a. Add the numbers in front of a: 3 + 1 + 1.",
+   "The 2 ones stay apart. a and 1 are not the same.",
+   "So 3 + 1 + 1 = 5. 3a + 2 + a + a = 5a + 2."
+  ],
+  "why": "We can only put like terms together: a terms with a terms, ones with ones.",
+  "say": [
+   "Put a terms with a terms.",
+   "a is the same as 1a.",
+   "The ones stay apart."
+  ],
+  "answer": "3a + 2 + a + a = 5a + 2.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "cards", "items": ["3a", ["2", "ones"], "a", "a"], "now": [0, 2, 3]}, [{"k": "bar", "rows": [{"lab": "a terms", "parts": [[1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"]], "top": "3a + a + a"}, {"lab": "ones", "parts": [[1, "1", "y"], [1, "1", "y"]]}]}, {"k": "gk", "p": [["eq", "3 + 1 + 1 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "a terms", "parts": [[1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"]], "top": "?"}, {"lab": "ones", "parts": [[1, "1", "y"], [1, "1", "y"]]}]}, {"k": "gk", "p": [["t", "2 ones stay apart", "k", 28]]}], [{"k": "bar", "rows": [{"lab": "a terms", "parts": [[1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"]], "top": "5a"}, {"lab": "ones", "parts": [[1, "1", "y"], [1, "1", "y"]]}]}, {"k": "gk", "p": [["eq", "3a + 2 + a + a = {b:5a + 2}", 34]]}]]
+ },
+ "wedo-3": {
+  "goal": "We find: 3y + 4 + 2y in its simplest form.",
+  "steps": [
+   "Find the y terms: 3y and 2y. Find the ones: 4.",
+   "Put the y terms together. Add the numbers in front of y: 3 + 2.",
+   "The ones stay apart. y and 1 are not the same.",
+   "So 3 + 2 = 5. 3y + 4 + 2y = 5y + 4."
+  ],
+  "why": "We can only put like terms together: cubes with cubes, ones with ones.",
+  "say": [
+   "Cubes with cubes.",
+   "Ones with ones.",
+   "Add the numbers in front of y."
+  ],
+  "answer": "3y + 4 + 2y = 5y + 4.",
+  "keep": [0, 1, 1, [{"k": "cards", "items": ["y", "y", "y", "y", "y"], "w": 5}, {"k": "cards", "items": ["1", "1", "1", "1"], "w": 5}, {"k": "eq", "rows": ["3y + 4 + 2y = 5y + 4"]}]],
+  "makePics": [-1, [{"k": "cards", "items": ["y", "y", "y", "y", "y"], "w": 5}, {"k": "cards", "items": ["1", "1", "1", "1"], "w": 5}], [{"k": "cards", "items": ["y", "y", "y", "y", "y"], "w": 5}, {"k": "cards", "items": ["1", "1", "1", "1"], "w": 5}, {"k": "tab", "rows": [["?", "?"]], "head": ["cubes", "ones"]}]]
+ },
+ "youdo-4": {
+  "goal": "We find: 4b + 1 + 2b in its simplest form.",
+  "steps": [
+   "Find the b terms: 4b and 2b. Find the ones: 1.",
+   "Put the b terms together. Add the numbers in front of b: 4 + 2.",
+   "The 1 stays apart. b and 1 are not the same.",
+   "So 4 + 2 = 6. 4b + 1 + 2b = 6b + 1."
+  ],
+  "why": "We can only put like terms together: cubes with cubes, ones with ones.",
+  "say": [
+   "Cubes with cubes.",
+   "The 1 stays apart.",
+   "Add the numbers in front of b."
+  ],
+  "answer": "4b + 1 + 2b = 6b + 1.",
+  "keep": [0, 1, 1, [{"k": "cards", "items": ["b", "b", "b", "b", "b", "b"], "w": 6}, {"k": "cards", "items": ["1"], "w": 6}, {"k": "eq", "rows": ["4b + 1 + 2b = 6b + 1"]}]],
+  "makePics": [-1, [{"k": "cards", "items": ["b", "b", "b", "b", "b", "b"], "w": 6}, {"k": "cards", "items": ["1"], "w": 6}], [{"k": "cards", "items": ["b", "b", "b", "b", "b", "b"], "w": 6}, {"k": "cards", "items": ["1"], "w": 6}, {"k": "tab", "rows": [["?", "?"]], "head": ["cubes", "ones"]}]]
+ },
+ "pre-1": {
+  "goal": "We find: 3 more than 10.",
+  "steps": [
+   "Start at 10.",
+   "3 more means add 3.",
+   "Go up 3 steps: 11, 12 and 1 more.",
+   "So 10 + 3 = 13. 3 more than 10 is 13."
+  ],
+  "why": "3 more than a number is the number and 3 extra.",
+  "say": [
+   "Start at 10.",
+   "Go up 3."
+  ],
+  "answer": "3 more than 10 is 13.",
+  "pic": {
+   "fp": "8kz2qu",
+   "see": [
+    ["Find 10 on the number line.", {"k": "line", "lo": 6, "hi": 15, "step": 1, "pts": [[10, "start"]], "hide": [13]}],
+    ["3 more than 10 means go up 3. Make 3 jumps of 1.", {"k": "line", "lo": 6, "hi": 15, "step": 1, "pts": [[10, "start"]], "ask": [13], "jumps": [[10, 11, "1"], [11, 12, "1"], [12, 13, "1"]]}],
+    ["So write the number where you land.", [{"k": "line", "lo": 6, "hi": 15, "step": 1, "pts": [[10, "start"]], "ask": [13], "jumps": [[10, 11, "1"], [11, 12, "1"], [12, 13, "1"]]}, {"k": "eq", "rows": ["10 + 3 = ?"]}]]
+   ]
+  },
+  "fill": ["13", "13"]
+ },
+ "pre-2": {
+  "goal": "We find: the missing number in 4 + 4 + 4 = 3 × ?.",
+  "steps": [
+   "Count the 4s: there are 3 of them.",
+   "That is 3 equal groups. How many are in each group?",
+   "So 3 groups of 4: 4 + 4 + 4 = 3 × 4. The missing number is 4."
+  ],
+  "why": "Adding equal groups is the same as multiplying.",
+  "say": [
+   "There are 3 groups.",
+   "Each group has 4."
+  ],
+  "answer": "4 + 4 + 4 = 3 × 4. The missing number is 4.",
+  "pic": {
+   "fp": "yjdobd",
+   "see": [
+    ["Draw 4 + 4 + 4. Each 4 is one row of dots.", {"k": "arr", "r": 3, "c": 4}],
+    ["Count the rows: there are 3. All the rows are equal.", {"+": 1, "side": "3", "top": "how many?"}],
+    ["So count the dots in one row. Write 3 groups of what?", [{"k": "arr", "r": 3, "c": 4, "side": "3", "top": "how many?"}, {"k": "eq", "rows": ["4 + 4 + 4 = 3 × ?"]}]]
+   ]
+  },
+  "fill": ["=4", "4"]
+ },
+ "warm-3": {
+  "goal": "We find: the other angle on the straight line.",
+  "steps": [
+   "A straight line is 180°.",
+   "The 2 angles fill it: 110° + ? = 180°.",
+   "Take 110 away from 180.",
+   "So 180 − 110 = 70. The other angle is 70°."
+  ],
+  "why": "The 2 parts add up to the whole half turn, 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "Take 110 away from 180."
+  ],
+  "answer": "The other angle is 70°.",
+  "pic": {
+   "fp": "833rng",
+   "see": [
+    ["A straight line makes an angle of 180°. That is a half turn.", {"k": "angle", "parts": [[180, "180°", "y"]], "turn": 180}],
+    ["Split it into 2 angles. One is 110°. The other is not known yet.", {"k": "angle", "parts": [[110, "110°"], [70, "?"]], "turn": 180}],
+    ["So take 110 away from 180. Write how many degrees are left.", [{"k": "angle", "parts": [[110, "110°"], [70, "?"]], "turn": 180}, {"k": "bar", "rows": [{"parts": [[110, "110°", "o"], [70, "?", "g"]], "top": "180°"}]}]]
+   ]
+  },
+  "fill": ["70°", "70°"]
+ },
+ "youdo-3": {
+  "goal": "We find: an expression for each one.",
+  "steps": [
+   "4 more than n: start with n and add 4.",
+   "Double n: 2 groups of n.",
+   "n multiplied by 3: 3 groups of n.",
+   "So we write n + 4, 2n and 3n. The number goes in front of n."
+  ],
+  "why": "More than means put some on. Double and multiplied by mean equal groups.",
+  "say": [
+   "4 more: n + 4.",
+   "Double n is 2n.",
+   "The number goes in front."
+  ],
+  "answer": "n + 4; 2n; 3n.",
+  "pic": {
+   "fp": "7emqs1",
+   "make": [
+    ["4 more than n: put 1 cup for n. Put 4 counters next to it.", [{"k": "cards", "items": ["n"]}, {"k": "arr", "r": 1, "c": 4}]],
+    ["Double n: put 2 cups. Each cup has the same number in it.", {"k": "cards", "items": ["n", "n"]}],
+    ["n multiplied by 3: put 3 cups. Each cup has the same number in it.", {"k": "cards", "items": ["n", "n", "n"]}]
+   ],
+   "see": [
+    ["Draw n. We do not know how long it is. Leave room for longer bars.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"]], "lab": "n"}, {"parts": [[15, "", "w", "d"]], "lab": ""}]}],
+    ["4 more than n: draw n again, and put 4 more at the end.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"]], "lab": "n"}, {"parts": [[5, "n", "o"], [4, "4", "w"]], "lab": "4 more"}, {"parts": [[15, "", "w", "d"]], "lab": ""}]}],
+    ["Double n: draw 2 equal parts of n.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"]], "lab": "n"}, {"parts": [[5, "n", "o"], [4, "4", "w"]], "lab": "4 more"}, {"parts": [[5, "n", "o"], [5, "n", "o"]], "lab": "double"}, {"parts": [[15, "", "w", "d"]], "lab": ""}]}],
+    ["n multiplied by 3: draw 3 equal parts of n.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"]], "lab": "n"}, {"parts": [[5, "n", "o"], [4, "4", "w"]], "lab": "4 more"}, {"parts": [[5, "n", "o"], [5, "n", "o"]], "lab": "double"}, {"parts": [[5, "n", "o"], [5, "n", "o"], [5, "n", "o"]], "lab": "times 3"}]}],
+    ["So write each line the short way, with n and a number.", {"k": "eq", "rows": ["4 more than n = ?", "double n = ?", "n multiplied by 3 = ?"], "size": 32}]
+   ]
+  },
+  "fill": ["n+4", "2n", "3n"]
+ },
+ "pre-0": {
+  "goal": "We find: the number that comes out.",
+  "steps": [
+   "The first box is × 3.",
+   "5 × 3 = 15.",
+   "The next box is + 2.",
+   "So 15 + 2 = 17. The output is 17."
+  ],
+  "why": "A machine works in order. The number that leaves the first box goes into the next box.",
+  "say": [
+   "5 times 3 is 15.",
+   "15 plus 2 is 17.",
+   "The output is 17."
+  ],
+  "answer": "The output is 17.",
+  "pic": {
+   "fp": "3760in",
+   "see": [
+    ["Look at the machine. 5 goes in first. The arrows show the order.", {"k": "own", "marks": [["ring", 1, 19, 62, 62]]}],
+    ["The first box is × 3. Make 3 groups of 5. 5 × 3 = ?", [{"k": "own", "marks": [["ring", 87, 19, 59, 62]], "h": 140}, {"k": "bar", "rows": [{"parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}]}]],
+    ["5 × 3 = 15. Write 15 after the × 3 box.", [{"k": "own", "marks": [["ring", 87, 19, 59, 62], ["t", 158, 14, "15", "r", 20]], "h": 140}, {"k": "bar", "rows": [{"parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "15"}]}]],
+    ["So use the next box on 15: + 2. Write the output.", [{"k": "own", "marks": [["ring", 170, 19, 59, 62], ["t", 158, 14, "15", "r", 20], ["t", 284.4, 50, "?", "r", 30]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15"], [2, "2", "g"]], "top": "?"}]}]]
+   ]
+  },
+  "fill": ["17", "17"]
+ },
+ "ido-0": {
+  "goal": "We find: an expression for Reem's new height.",
+  "steps": [
+   "We do not know the height. We call it h.",
+   "Reem grows 3 cm. The new height is 3 more.",
+   "3 more means we add 3.",
+   "So the new height is h + 3."
+  ],
+  "why": "A letter stands for a number we do not know. We can still show what happens to it.",
+  "say": [
+   "Reem's height is h.",
+   "3 more means plus 3.",
+   "The new height is h plus 3."
+  ],
+  "answer": "The new height is h + 3 (cm).",
+  "pic": {
+   "fp": "1p6gevy",
+   "make": [
+    ["Cut a ribbon as tall as Reem. We do not know the number. Write h on it.", {"k": "bar", "rows": [{"parts": [[20, "h", "g"]]}]}],
+    ["Cut a small piece for 3 cm. This is how much Reem grows.", {"k": "bar", "rows": [{"parts": [[20, "h", "g"]]}, {"parts": [[3, "3", "r"]]}]}],
+    ["Tape the small piece to the end of the ribbon. This is Reem's new height.", {"k": "bar", "rows": [{"parts": [[20, "h", "g"], [3, "3", "r"]], "under": [[0, 1, "new height"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle h and 3. The long green part is Reem's height now.", {"k": "own", "marks": [["ring", 2, 2, 138, 50]]}],
+    ["Reem grows 3 cm. Look at the red part. It is joined to the end.", {"k": "own", "marks": [["ring", 138, 2, 52, 50]]}],
+    ["Try a number. If h is 120, how tall is Reem after 3 cm more? Jump on the line.", [{"k": "own", "marks": [], "h": 150}, {"k": "line", "lo": 116, "hi": 126, "step": 1, "lab": [116, 120, 126], "jumps": [[120, 123, "+ 3"]], "ring": [120], "ask": [123]}]],
+    ["120 and 3 more is 123. Reem is taller now.", [{"k": "own", "marks": [], "h": 150}, {"k": "line", "lo": 116, "hi": 126, "step": 1, "lab": [116, 120, 123, 126], "jumps": [[120, 123, "+ 3"]], "ring": [123]}]],
+    ["So do the same with h. Write h, a sign that means more, and 3.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: an expression for the cubes and ones.",
+  "steps": [
+   "Count the cubes: 2 cubes are x + x. We write 2x.",
+   "Count the red squares: 3 ones.",
+   "So there are 2 cubes and 3 ones. The expression is 2x + 3."
+  ],
+  "why": "The number in front of x tells how many cubes. The ones are not cubes, so we add them on their own.",
+  "say": [
+   "2 cubes are 2x.",
+   "3 ones are 3.",
+   "2x plus 3."
+  ],
+  "answer": "2 cubes and 3 ones. 2x + 3.",
+  "pic": {
+   "fp": "syv0rr",
+   "make": [
+    ["Take 2 green cubes. Each cube is x.", {"k": "own", "marks": [], "crop": [0, 68, 103, 51], "h": 170}],
+    ["Take 3 red squares. Each square is 1. Put them next to the cubes.", {"k": "own", "marks": [], "crop": [0, 68, 208, 51]}],
+    ["Make 2 piles: a pile of cubes and a pile of ones. Say what each thing is worth: x, x, 1, 1, 1.", {"k": "own", "marks": [["ring", 1, 66.5, 99.04, 52], ["ring", 108.9, 86.5, 81.15, 32]], "crop": [0, 66, 208, 53]}]
+   ],
+   "see": [
+    ["Look at the top line. A green cube is x. A red square is 1.", {"k": "own", "marks": [["ring", 1, 1, 90, 49], ["ring", 127, 20, 68, 32]]}],
+    ["Now look under it. Count the green cubes. How many?", {"k": "own", "marks": [["ring", 1, 66.5, 99.04, 52], ["t", 50, 60, "? cubes", "r", 19]]}],
+    ["There are 2 cubes: x + x. Now count the red squares. How many ones?", {"k": "own", "marks": [["ring", 108.9, 86.5, 81.15, 32], ["t", 50, 60, "2 cubes", "r", 19], ["t", 150, 74, "? ones", "r", 19]]}],
+    ["There are 3 ones.", {"k": "own", "marks": [["t", 50, 60, "2 cubes", "r", 19], ["t", 150, 74, "3 ones", "r", 19]]}],
+    ["So fill in the cubes and the ones. Then write x + x the short way and add the ones.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["x + x + 1 + 1 + 1 = ?"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    4
+   ]
+  },
+  "fill": ["2x+3"]
+ },
+ "wedo-0": {
+  "goal": "We find: an expression for all the frogs.",
+  "steps": [
+   "We do not know how many frogs. We call them f.",
+   "Majid catches 2 more. 2 more means we add 2.",
+   "So all the frogs are f + 2."
+  ],
+  "why": "A letter stands for a number we do not know. We add 2 to it, the same as with any number.",
+  "say": [
+   "Some frogs is f.",
+   "2 more means plus 2.",
+   "f plus 2."
+  ],
+  "answer": "f + 2.",
+  "pic": {
+   "fp": "f475t5",
+   "make": [
+    ["Take a card. Write f on it. It stands for Majid's frogs. We do not know how many.", {"k": "cards", "items": ["f"]}],
+    ["Majid catches 2 more. Put 2 counters under the card.", [{"k": "cards", "items": ["f"]}, {"k": "arr", "r": 1, "c": 2, "as": "dot"}]],
+    ["Point to the card, then to the counters. Say: f and 2 more.", "="]
+   ],
+   "see": [
+    ["Read the story two times. Circle f and 2. The yellow part is the frogs Majid has.", {"k": "own", "marks": [["ring", 2, 2, 138, 50]]}],
+    ["Look at the 2 red parts. These are the 2 more frogs.", {"k": "own", "marks": [["ring", 138, 2, 72, 50]]}],
+    ["Try a number. If f is 10, how many frogs does Majid have now?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"parts": [[10, "10", "y"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "?"]]}]}]],
+    ["10 and 2 more is 12 frogs.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"parts": [[10, "10", "y"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "12"]]}]}]],
+    ["So do the same with f. Write f, a sign that means more, and 2.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: an expression for the cubes and ones.",
+  "steps": [
+   "Count the cubes: 3 cubes are x + x + x. We write 3x.",
+   "Count the red squares: 3 ones.",
+   "So there are 3 cubes and 3 ones. The expression is 3x + 3."
+  ],
+  "why": "The first 3 counts cubes. The last 3 counts ones. They do not mean the same thing.",
+  "say": [
+   "3 cubes are 3x.",
+   "3 ones are 3.",
+   "3x plus 3."
+  ],
+  "answer": "3 cubes and 3 ones. 3x + 3.",
+  "pic": {
+   "fp": "syv0rr",
+   "make": [
+    ["Take 3 green cubes. Each cube is x.", {"k": "own", "marks": [], "crop": [0, 68, 151, 51], "h": 170}],
+    ["Take 3 red squares. Each square is 1. Put them next to the cubes.", {"k": "own", "marks": [], "crop": [0, 68, 241, 51]}],
+    ["Are the 6 things worth the same? Touch each one and say: x or 1. Make 2 piles.", {"k": "own", "marks": [["ring", 1, 66.5, 147.56, 52], ["ring", 157.5, 86.5, 81.15, 32]], "crop": [0, 66, 241, 53]}]
+   ],
+   "see": [
+    ["Look at the top line. A green cube is x. A red square is 1.", {"k": "own", "marks": [["ring", 1, 1, 90, 49], ["ring", 127, 20, 68, 32]]}],
+    ["Look under it. Count the green cubes. How many?", {"k": "own", "marks": [["ring", 1, 66.5, 147.56, 52], ["t", 75, 60, "? cubes", "r", 19]]}],
+    ["There are 3 cubes: x + x + x. Now count the red squares. How many ones?", {"k": "own", "marks": [["ring", 157.5, 86.5, 81.15, 32], ["t", 75, 60, "3 cubes", "r", 19], ["t", 200, 74, "? ones", "r", 19]]}],
+    ["There are 3 ones.", {"k": "own", "marks": [["t", 75, 60, "3 cubes", "r", 19], ["t", 200, 74, "3 ones", "r", 19]]}],
+    ["So fill in the cubes and the ones. Then write x + x + x the short way and add the ones.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["x + x + x + 1 + 1 + 1 = ?"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    4
+   ]
+  },
+  "fill": ["3x+3"]
+ },
+ "wedo-2": {
+  "goal": "We decide: do × 2 and + 2 give the same output?",
+  "steps": [
+   "Top machine: x × 2 is 2 groups of x. We write 2x.",
+   "Bottom machine: 2 more than x is x + 2.",
+   "Test with 5: 5 × 2 = 10.",
+   "And 5 + 2 = 7.",
+   "So the outputs are 2x and x + 2. They are not the same."
+  ],
+  "why": "× 2 makes 2 groups of x. + 2 only adds 2 ones to x.",
+  "say": [
+   "Times 2 gives 2x.",
+   "Plus 2 gives x plus 2.",
+   "They are not the same."
+  ],
+  "answer": "2x and x + 2. They are not the same.",
+  "pic": {
+   "fp": "pfrf0d",
+   "make": [
+    ["First machine: × 2. Take 2 paper strips, the same length. Write x on each one.", {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"]], "lab": "× 2"}]}],
+    ["Second machine: + 2. Take only 1 strip x. Add 2 small squares. Each square is 1.", {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"]], "lab": "× 2"}, {"parts": [[3, "x", "g"], [1, "1", "r"], [1, "1", "r"]], "lab": "+ 2"}]}],
+    ["Compare your 2 rows. What is in each row?", "="]
+   ],
+   "see": [
+    ["Look at the 2 machines. The input is the same: x. The boxes are not the same.", {"k": "own", "marks": [["ring", 101, 19, 69, 68], ["ring", 101, 119, 69, 68]]}],
+    ["Top machine: × 2 makes 2 groups of x.", [{"k": "own", "marks": [["ring", 101, 19, 69, 68]], "h": 170}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"]], "lab": "× 2"}]}]],
+    ["Bottom machine: + 2 makes one x and 2 ones.", [{"k": "own", "marks": [["ring", 101, 119, 69, 68]], "h": 170}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"]], "lab": "× 2"}, {"parts": [[3, "x", "g"], [1, "1", "r"], [1, "1", "r"]], "lab": "+ 2"}]}]],
+    ["Try a number. Put 5 in both machines. 5 × 2 = ? and 5 + 2 = ?", {"k": "own", "marks": [["fill", 14, 34, 46, 38, "w"], ["t", 37, 53, "5", "r", 30], ["fill", 14, 134, 46, 38, "w"], ["t", 37, 153, "5", "r", 30], ["t", 233.7, 53, "?", "r", 28], ["t", 233.7, 153, "?", "r", 28]]}],
+    ["5 × 2 = 10 and 5 + 2 = 7. Compare the 2 outputs.", {"k": "own", "marks": [["fill", 14, 34, 46, 38, "w"], ["t", 37, 53, "5", "r", 30], ["fill", 14, 134, 46, 38, "w"], ["t", 37, 153, "5", "r", 30], ["t", 233.7, 53, "10", "r", 28], ["t", 233.7, 153, "7", "r", 28], ["ring", 198, 19, 72, 68], ["ring", 198, 119, 72, 68]]}],
+    ["So put x back. Write each output with x. Then write: the same or not the same.", [{"k": "own", "marks": [["t", 233.7, 53, "?", "r", 28], ["t", 233.7, 153, "?", "r", 28]], "h": 250}, {"k": "cards", "items": ["the same", "not the same"]}]]
+   ]
+  },
+  "fill": ["2x", "x+2"]
+ },
+ "youdo-0": {
+  "goal": "We find: an expression for the cubes and ones.",
+  "steps": [
+   "3 cubes are x + x + x. We write 3x.",
+   "There are 5 red squares. That is 5 ones.",
+   "So there are 3 cubes and 5 ones. The expression is 3x + 5."
+  ],
+  "why": "The number in front of x counts the cubes. The number after + counts the ones.",
+  "say": [
+   "3 cubes are 3x.",
+   "5 ones are 5.",
+   "3x plus 5."
+  ],
+  "answer": "3 cubes and 5 ones. 3x + 5.",
+  "pic": {
+   "fp": "syv0rr",
+   "make": [
+    ["Take 3 green cubes. Each cube is x.", {"k": "own", "marks": [], "crop": [0, 0, 151, 51], "h": 170}],
+    ["Take 5 red squares. Each square is 1. Put them next to the cubes.", {"k": "own", "marks": [], "crop": [-4, -7, 302, 64]}],
+    ["Make 2 piles: a pile of cubes and a pile of ones.", {"k": "own", "marks": [["ring", -1, -5, 151, 60], ["ring", 157.5, 20, 133.25, 34]], "crop": [-4, -7, 302, 64]}]
+   ],
+   "see": [
+    ["Look at the picture. A green cube is x. A red square is 1.", {"k": "own", "marks": [], "crop": [-4, -7, 302, 64]}],
+    ["Count the green cubes. How many?", [{"k": "own", "marks": [["ring", -1, -5, 151, 60]], "crop": [-4, -7, 302, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "? cubes"]]}]}]],
+    ["There are 3 cubes: x + x + x. Now count the red squares. How many ones?", [{"k": "own", "marks": [["ring", 157.5, 20, 133.25, 34]], "crop": [-4, -7, 302, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "3 cubes"], [3, 7, "? ones"]]}]}]],
+    ["There are 5 ones.", [{"k": "own", "marks": [], "crop": [-4, -7, 302, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "3 cubes"], [3, 7, "5 ones"]]}]}]],
+    ["So write the cubes the short way first. Then add the ones.", [{"k": "own", "marks": [], "crop": [-4, -7, 302, 64]}, {"k": "eq", "rows": ["x + x + x + 1 + 1 + 1 + 1 + 1 = ?"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    4
+   ]
+  },
+  "fill": ["3x+5"]
+ },
+ "youdo-1": {
+  "goal": "We find: an expression for the cube and ones.",
+  "steps": [
+   "There is 1 cube. We write x, not 1x.",
+   "There are 3 red squares. That is 3 ones.",
+   "So we add them: x + 3."
+  ],
+  "why": "One x is just x. We do not need to write the 1.",
+  "say": [
+   "1 cube is x.",
+   "3 ones are 3.",
+   "x plus 3."
+  ],
+  "answer": "1 cube and 3 ones. x + 3.",
+  "pic": {
+   "fp": "syv0rr",
+   "make": [
+    ["Take 1 green cube. The cube is x.", {"k": "own", "marks": [], "crop": [0, 0, 52, 51], "h": 170}],
+    ["Take 3 red squares. Each square is 1. Put them next to the cube.", {"k": "own", "marks": [], "h": 200, "crop": [-4, -7, 153, 64]}],
+    ["Touch each thing and say what it is worth: x, 1, 1, 1.", {"k": "own", "marks": [["ring", -1, -5, 54, 60], ["ring", 60.400000000000006, 18.5, 81.15, 32]], "h": 200, "crop": [-4, -7, 153, 64]}]
+   ],
+   "see": [
+    ["Look at the picture. A green cube is x. A red square is 1.", {"k": "own", "marks": [], "h": 220, "crop": [-4, -7, 153, 64]}],
+    ["Look at the cubes. There is only 1 cube. 1 x is just x.", [{"k": "own", "marks": [["ring", -1, -5, 54, 60]], "h": 170, "crop": [-4, -7, 153, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 0, "1 cube"]]}]}]],
+    ["Now count the red squares. How many ones?", [{"k": "own", "marks": [["ring", 60.400000000000006, 18.5, 81.15, 32]], "h": 170, "crop": [-4, -7, 153, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 0, "1 cube"], [1, 3, "? ones"]]}]}]],
+    ["There are 3 ones.", [{"k": "own", "marks": [], "h": 170, "crop": [-4, -7, 153, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 0, "1 cube"], [1, 3, "3 ones"]]}]}]],
+    ["So write the cube first. Then add the ones.", [{"k": "own", "marks": [], "h": 170, "crop": [-4, -7, 153, 64]}, {"k": "eq", "rows": ["cube + ones", "? + ?"]}]]
+   ]
+  },
+  "fill": ["x", "3"]
+ },
+ "youdo-2": {
+  "goal": "We find: an expression for all the stickers.",
+  "steps": [
+   "We do not know how many stickers. We call them s.",
+   "Joud buys 5 more. 5 more means we add 5.",
+   "So all the stickers are s + 5."
+  ],
+  "why": "The letter s can be any number of stickers. Joud always has 5 more than s.",
+  "say": [
+   "Some stickers is s.",
+   "5 more means plus 5.",
+   "s plus 5."
+  ],
+  "answer": "s + 5.",
+  "pic": {
+   "fp": "11tgjis",
+   "make": [
+    ["Take a card. Write s on it. It stands for Joud's stickers. We do not know how many.", {"k": "cards", "items": ["s"]}],
+    ["Joud buys 5 more. Put 5 counters under the card.", [{"k": "cards", "items": ["s"]}, {"k": "arr", "r": 1, "c": 5, "as": "dot"}]],
+    ["Point to the card, then to the counters. Say: s and 5 more.", "="]
+   ],
+   "see": [
+    ["Read the story two times. Circle s and 5. The long part is the stickers Joud has.", {"k": "own", "marks": [["ring", 2, 2, 138, 50]]}],
+    ["Look at the 5 red parts. These are the 5 stickers Joud buys.", {"k": "own", "marks": [["ring", 138, 2, 140, 50]]}],
+    ["Try a number. If s is 20, how many stickers does Joud have now?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 5, "?"]]}]}]],
+    ["20 and 5 more is 25 stickers.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 5, "25"]]}]}]],
+    ["So do the same with s. Write s, a sign that means more, and 5.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the expression that comes out.",
+  "steps": [
+   "The first box is × 3. 3 groups of x is 3x.",
+   "The next box is + 2. It adds 2 ones to 3x.",
+   "So the output is 3x + 2."
+  ],
+  "why": "The machine works in order. First 3 groups of x, then 2 more ones.",
+  "say": [
+   "x times 3 is 3x.",
+   "Then plus 2.",
+   "The output is 3x plus 2."
+  ],
+  "answer": "The output is 3x + 2.",
+  "pic": {
+   "fp": "3ym97l",
+   "make": [
+    ["Take 1 paper strip. Write x on it. This is the input.", {"k": "bar", "rows": [{"parts": [[3, "x", "g"]]}]}],
+    ["The first box is × 3. Put 3 strips x in a row.", {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"]]}]}],
+    ["The next box is + 2. Put 2 small squares at the end. Each square is 1.", {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"]]}]}]
+   ],
+   "see": [
+    ["Look at the machine. x goes in. The arrows show the order of the boxes.", {"k": "own", "marks": [["ring", 1, 19, 76, 68]]}],
+    ["The first box is × 3. How many groups of x do we have now?", [{"k": "own", "marks": [["ring", 117, 19, 73, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"]], "under": [[0, 2, "? x's"]]}]}]],
+    ["We have 3 groups of x.", [{"k": "own", "marks": [["ring", 117, 19, 73, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"]], "under": [[0, 2, "3 x's"]]}]}]],
+    ["The next box is + 2. Put 2 ones after the 3 x's.", [{"k": "own", "marks": [["ring", 229, 19, 73, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "3 x's"], [3, 4, "+ 2"]]}]}]],
+    ["So write the 3 x's the short way. Then add 2. This is the output.", {"k": "own", "marks": [["t", 380, 53, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["3x+2"]
+ },
+ "youdo-5": {
+  "goal": "We decide: is n + 3 the same as 3n?",
+  "steps": [
+   "n + 3 is 1 cube and 3 ones.",
+   "3n is 3 × n. That is 3 cubes and no ones.",
+   "Test with n = 5: 5 + 3 = 8.",
+   "And 3 × 5 = 15. 8 is not 15.",
+   "So circle No. n + 3 is 1 cube and 3 ones."
+  ],
+  "why": "+ 3 adds 3 ones. 3n makes 3 groups of n.",
+  "say": [
+   "n plus 3 adds 3 ones.",
+   "3n is 3 groups of n.",
+   "They are not the same."
+  ],
+  "answer": "No. n + 3 is 1 cube and 3 ones. 3n is 3 cubes.",
+  "pic": {
+   "fp": "6u9d8j",
+   "make": [
+    ["Build n + 3. Take 1 strip n. Add 3 small squares. Each square is 1.", {"k": "bar", "rows": [{"parts": [[5, "n", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "lab": "n + 3"}]}],
+    ["Build 3n. That is 3 groups of n. Take 3 strips n.", {"k": "bar", "rows": [{"parts": [[5, "n", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "lab": "n + 3"}, {"parts": [[5, "n", "g"], [5, "n", "g"], [5, "n", "g"]], "lab": "3n"}]}],
+    ["Compare your 2 rows. Do they have the same things in them?", "="]
+   ],
+   "see": [
+    ["Look at the 2 pictures. One is n + 3. The other is 3n.", {"k": "own", "marks": [], "crop": [-7, -7, 328, 94]}],
+    ["Look at n + 3. The + 3 adds red squares. How many cubes? How many ones?", {"k": "own", "marks": [["ring", -3, -4, 133, 54]], "crop": [-7, -7, 328, 94]}],
+    ["Look at 3n. The 3 is in front of n. It tells how many cubes. Are there any ones?", {"k": "own", "marks": [["ring", 179, -4, 139, 54]], "crop": [-7, -7, 328, 94]}],
+    ["Try a number. If n is 5, 5 + 3 = ? and 3 × 5 = ?", [{"k": "own", "marks": [], "h": 140, "crop": [-7, -7, 328, 94]}, {"k": "bar", "rows": [{"parts": [[5, "5", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "lab": "n + 3", "top": "?"}, {"parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"]], "lab": "3n", "top": "?"}]}]],
+    ["5 + 3 = 8 and 3 × 5 = 15. Compare the 2 numbers.", [{"k": "own", "marks": [], "h": 140, "crop": [-7, -7, 328, 94]}, {"k": "bar", "rows": [{"parts": [[5, "5", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "lab": "n + 3", "top": "8"}, {"parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"]], "lab": "3n", "top": "15"}]}]],
+    ["So circle Yes or No. Then count the cubes and ones in n + 3 for the last line.", [{"k": "own", "marks": [["ring", -3, -4, 133, 54]], "h": 170, "crop": [-7, -7, 328, 94]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeter, first the long way, then the short way.",
+  "steps": [
+   "Write all 4 sides in a line: a, b, a, b.",
+   "Put the a's together: a + a = 2a.",
+   "Put the b's together: b + b = 2b.",
+   "So a + b + a + b = 2a + 2b."
+  ],
+  "why": "We can put the same letters together. a and b can be different lengths, so we keep them apart.",
+  "say": [
+   "2 a's are 2a.",
+   "2 b's are 2b.",
+   "2a plus 2b."
+  ],
+  "answer": "a + b + a + b = 2a + 2b.",
+  "pic": {
+   "fp": "1cxodrf",
+   "make": [
+    ["Take 2 long straws. Call each one a. Take 2 short straws. Call each one b. Make a rectangle.", {"k": "shape", "shapes": [{"p": [[0, 0], [19, 0], [19, 10], [0, 10]], "sides": ["a", "b", "a", "b"]}]}],
+    ["Open the rectangle. Put the straws in one line: a, b, a, b. This line is the perimeter.", {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [100, "b", "g"], [190, "a", "o"], [100, "b", "g"]]}]}],
+    ["Move the straws. Put the a straws together. Put the b straws together. Is the line still as long?", {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [190, "a", "o"], [100, "b", "g"], [100, "b", "g"]]}]}]
+   ],
+   "see": [
+    ["Perimeter is the way all around. Trace the 4 sides with your finger.", {"k": "own", "marks": [["path", "M30,26 H220 V126 H30 Z", "r"]]}],
+    ["Start at the top. Go along a, then down b. Draw them in a line.", [{"k": "own", "marks": [["path", "M30,26 H220 V126", "r"]], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [100, "b", "g"], [190, "?", "w"], [100, "?", "w"]]}]}]],
+    ["Keep going, along the bottom and up the left side. Which letters come next?", [{"k": "own", "marks": [["path", "M220,126 H30 V26", "r"]], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [100, "b", "g"], [190, "?", "w"], [100, "?", "w"]]}]}]],
+    ["The bottom is a. The left side is b.", [{"k": "own", "marks": [["path", "M220,126 H30 V26", "r"]], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [100, "b", "g"], [190, "a", "o"], [100, "b", "g"]]}]}]],
+    ["Put the same letters together. How many a's? How many b's?", [{"k": "own", "marks": [], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [190, "a", "o"], [100, "b", "g"], [100, "b", "g"]], "under": [[0, 1, "? a's"], [2, 3, "? b's"]]}]}]],
+    ["There are 2 a's and 2 b's.", [{"k": "own", "marks": [], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [190, "a", "o"], [100, "b", "g"], [100, "b", "g"]], "under": [[0, 1, "2 a's"], [2, 3, "2 b's"]]}]}]],
+    ["So write all 4 sides with +. Then write the a's and the b's the short way.", [{"k": "own", "marks": [], "h": 180}, {"k": "eq", "rows": ["a + b + ? + ? = ?"]}]]
+   ],
+   "w": [
+    3,
+    5,
+    5,
+    6
+   ]
+  },
+  "fill": ["a", "b", "2a+2b"]
+ },
+ "exit-0": {
+  "goal": "We find: an expression for each one.",
+  "steps": [
+   "y is a number we do not know. Draw a bar for y.",
+   "5 more than y: add 5 to the bar.",
+   "Double y: draw 2 bars of y.",
+   "So 5 more than y = y + 5, and double y = 2y."
+  ],
+  "why": "More than means add. Double means 2 times.",
+  "say": [
+   "5 more: add 5.",
+   "Double: 2 times.",
+   "y + 5 and 2y."
+  ],
+  "answer": "5 more than y = y + 5. Double y = 2y.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[10, "y", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[10, "y", "b"], [5, "5", "r"]]}]}, {"k": "gk", "p": [["eq", "5 more than y = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[10, "y", "b"], [10, "y", "b"]]}]}, {"k": "gk", "p": [["eq", "double y = [?]", 38]]}], {"k": "gk", "p": [["eq", "5 more than y = {b:y + 5}", 42], ["eq", "double y = {b:2y}", 42]]}]
+ }
+}

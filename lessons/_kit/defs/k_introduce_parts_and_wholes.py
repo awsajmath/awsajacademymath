@@ -128,7 +128,7 @@ L = dict(
              work=PF, a="Any 2 groups that make 5, e.g. 2 is a part, 3 is a part, the whole is 5."),
         dict(stars=2, prompt="6 counters. 2 different ways.", svg=svg.stack(crow(1, 5, split=True), crow(3, 3, split=True), gap=20),
              work=PF + PF, a="1 and 5, the whole is 6. 3 and 3, the whole is 6."),
-        dict(stars=3, prompt="Tiny says: the whole is 7. Is Tiny right?", svg=crow(7, 2, split=True),
+        dict(stars=3, prompt="Jaber says: the whole is 7. Is Jaber right?", svg=crow(7, 2, split=True),
              work=yes_no() + f'<p class="frame">Whole: {SBOX}</p>', a="No. 7 is a part. 2 is a part. The whole is 9."),
         dict(stars=3, prompt="All 6 balls went in the hoop! 0 balls are out.", svg=hoops(many("ball", 6, ORG), [], labels=("in the hoop", "out"), per=3),
              work=PF, a="6 is a part. 0 is a part. The whole is 6."),
@@ -169,8 +169,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says 0 cannot be a part:</b> “8 in this hoop, 0 in that hoop. The whole is still 8.”</li><li><b>Miscounts a group:</b> “Point to each one and count.”</li></ul>
 <h4>If stuck</h4><p>Stand 2 students in one hoop and 3 in another, then join them. Say the stem together.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, cubes and 2 hoops (or 2 paper plates) on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: name the whole, split into 2 parts, say the stem. Leave the ★★★ problems (Tiny, zero) until the first split is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Birds: 2 in the sky, 4 in the tree, the whole is 6. Shows: reads parts and whole, says the stem.</li><li>7 apples, 0 pears: yes, 0 can be a part. Shows: reasons about zero as a part.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: name the whole, split into 2 parts, say the stem. Leave the ★★★ problems (Jaber, zero) until the first split is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Birds: 2 in the sky, 4 in the tree, the whole is 6. Shows: reads parts and whole, says the stem.</li></ul>
 <h4>Show call</h4><p>Split 9 counters into 2 groups (4 and 5): “Which are the parts? What is the whole? Now swap them. Same whole?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.”</p><h4>Support</h4><p>Counters, cubes and 2 paper hoops on the tables. Students can put real counters on the hoops before they write.</p>""",
@@ -230,9 +230,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ The same whole splits different ways.", steps=["Count the red in row 1, then the yellow.", "Write the stem.", "Do the same for row 2.", "Is the whole the same?"],
         tell="“Both rows have 6. The parts are different.”", ell="Frame: “1 is a part. 5 is a part. The whole is 6.” Partners take a row each.",
         tier2="Build each row with real counters.", watch="Thinking the wholes are different. Response: “Count both rows. Are they both 6?”"),
-    _gd(point="★★★ The whole is bigger than each part.", steps=["Count the red: 7.", "Count the yellow: 2.", "Count all: 9.", "Tiny is wrong: 7 is only a part."],
-        tell="“The whole is all of them. Is 7 all of them?”", ell="Thumbs up for right, thumbs down for wrong. Frame: “Tiny is wrong. The whole is ___.”",
-        tier2="Count all the counters with a finger, then the red only.", watch="Agreeing with Tiny. Response: “Did you count the yellow too?”",
+    _gd(point="★★★ The whole is bigger than each part.", steps=["Count the red: 7.", "Count the yellow: 2.", "Count all: 9.", "Jaber is wrong: 7 is only a part."],
+        tell="“The whole is all of them. Is 7 all of them?”", ell="Thumbs up for right, thumbs down for wrong. Frame: “Jaber is wrong. The whole is ___.”",
+        tier2="Count all the counters with a finger, then the red only.", watch="Agreeing with Jaber. Response: “Did you count the yellow too?”",
         reveals="Knows the whole includes both parts. Skip if overloaded."),
     _gd(point="★★★ Zero as a part.", steps=["Count the balls in the hoop: 6.", "Count the balls out: 0.", "The whole is 6.", "Write the stem."],
         tell="“No balls outside means 0. 0 is a part.”", ell="Frame: “0 balls are out.” Show an empty hand for zero.",
@@ -265,7 +265,7 @@ add_intros(L,
     youdo=["In this problem we find the parts and the whole.", "In this problem we find the dogs, the cats and all the animals.",
            "In this problem we count frogs on the log and in the pond.", "In this problem we draw 5 counters in 2 groups.",
            "In this problem we split 6 counters 2 ways.",
-           "In this problem we check Tiny. Tiny says the whole is 7.", "In this problem all 6 balls go in the hoop."],
+           "In this problem we check Jaber. Jaber says the whole is 7.", "In this problem all 6 balls go in the hoop."],
     exit=["In this problem we find the birds in the sky and in the tree.", "In this problem we check: can 0 be a part?"])
 # the WHY in the teaching points (concept, not only steps)
 import re as _re
@@ -463,7 +463,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ is a part.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '___ is a part.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'The whole is ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says it: 2 is a part. 6 is a part. The whole is 8.', tool={'k': 'partwhole', 'whole': 8, 'parts': [2, 6]}),
         dict(mode='say', prompt='Put 5 counters into 2 groups.', frame='___ is a part, ___ is a part, the whole is ___.', correct_when='Says it: Any 2 groups that make 5, e.g. 2 is a part, 3 is a part, the whole is 5.', tool={'k': 'counters', 'n': 5}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to 1 and 5, the whole is 6. 3 and 3, the whole is 6.', tool={'k': 'partwhole', 'whole': 6, 'parts': [1, 5]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 7 is a part. 2 is a part. The whole is 9.', tool={'k': 'partwhole', 'whole': 9, 'parts': [7, 2]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jaber right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 7 is a part. 2 is a part. The whole is 9.', tool={'k': 'partwhole', 'whole': 9, 'parts': [7, 2]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ is a part.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '___ is a part.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}, {'prompt': 'The whole is ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}], correct_when='Says it: 6 is a part. 0 is a part. The whole is 6.', tool={'k': 'partwhole', 'whole': 6, 'parts': [6, 0]}),
     ],
     "exit": [

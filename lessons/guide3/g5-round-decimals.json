@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Tiny rounds 2.5 down.",
+   "say": "Tariq rounds 2.5 down.",
    "ask": "Which way does halfway round?",
    "look_for": {
     "right": "False. 2.5 is exactly halfway. Halfway rounds up, so 3.",
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 5.63 to the nearest tenth?",
+   "say": "3.3 is between 3 and 4.",
+   "ask": "Is 3.3 closer to 3 or to 4?",
    "look_for": {
     "right": "3",
-    "mistake": "Writes 0.8 for 4: drops the 9 instead of rounding up."
+    "mistake": "Writes 4: always rounds up."
    }
   },
   {
@@ -210,7 +210,7 @@
   },
   {
    "n": 24,
-   "say": "Tiny writes 4.10.",
+   "say": "Maha writes 4.10.",
    "ask": "What is 4.96 to the nearest tenth?",
    "look_for": {
     "right": "False. 4.96 is between 4.9 and 5.0. It rounds to 5.0.",

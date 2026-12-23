@@ -1,10 +1,10 @@
 {
  "slug": "g2-odd-and-even-numbers",
  "scripts": {
-  "dfb66b2208": "3 × 5 is / *3 equal groups* of 5. | 5, 10, 15. / 3 × 5 = [15].",
-  "8e07178c54": "6 and 4 *make 10*, / so 6 tens and 4 tens / make 100. | 60 + [40] = 100.",
+  "dfb66b2208": "3 × 5 is / *3 equal groups* of 5. | 5, 10, [15]. / 3 × 5 = [15].",
+  "8e07178c54": "6 and 4 *make 10*, / so 6 tens and [4] tens / make 100. | 60 + [40] = 100.",
   "5e8192dd39": "A *vertex* is a corner. / I touch each corner once. | A quadrilateral has [4] vertices.",
-  "4edc659a93": "15 ones: I *exchange* / 10 ones for 1 ten. | 7 + 8 = [15]. / 4 + 3 + 1 = [8]. / 47 + 38 = [85].",
+  "4edc659a93": "[15] ones: I *exchange* / 10 ones for 1 ten. | 7 + 8 = [15]. / 4 + 3 + 1 = [8]. / 47 + 38 = [85].",
   "1cc27569cf": "Each step adds / *2*. | 2, 4, 6, [8].",
   "944d64d6bd": "5 + 5 is / a *double*. | 5 + 5 = [10].",
   "65ef390ddf": "*Equal* means / the same amount. | 3 and 3: / the groups are [equal]. / [Yes].",
@@ -18,7 +18,7 @@
   "4798801988": "I circle *pairs*. / Is one left over? | [3] pairs, [1] left over. / 7 is [odd].",
   "a11f18459f": "A flat end is *even*. / One row gives the double. | 8 is [even]. / 8 = [4] + [4].",
   "249d7ffe3b": "An even number / is 2 *equal* parts. | 4 = [2] + [2]. / 6 = [3] + [3]. / 20 = [10] + [10].",
-  "5c1d1b4d9a": "The 2 parts / must be *equal*. | 6 and 7 are [not equal]. / 13 is [odd]. / Sam is [not right].",
+  "7584e3b4f2": "The 2 parts / must be *equal*. | 6 and 7 are [not equal]. / 13 is [odd]. / Saad is [not right].",
   "2683f5caa9": "I circle *pairs*. / Is one left over? | [7] pairs, [1] left over. / 15 is [odd].",
   "863cbe9a08": "I make *pairs*. / One left over is *odd*. | 4 is [even]. / 9 is [odd]. / 6 is [even].",
   "38dc1c7654": "*Even* numbers end in / 0, 2, 4, 6 or 8. | [12], [20], [8], [14].",

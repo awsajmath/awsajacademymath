@@ -130,7 +130,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`${B}/index.html`); await homeReady(p);
     await p.click('#maTop [data-grade="G2"]'); await p.waitForSelector('#maUnits [data-unit="1"]'); await p.waitForTimeout(500);
-    await p.click('#maUnits [data-unit="1"]'); await p.click('#maLessonList [data-pace-btn=Priority]'); await p.waitForTimeout(500);
+    await p.click('#maUnits [data-unit="1"]'); await p.click('#maUnits [data-pace-btn=Priority]'); await p.waitForTimeout(500);
     await p.evaluate(() => window.scrollTo(0, 400)); await p.waitForTimeout(300);
     const y0 = await p.evaluate(() => Math.round(scrollY));
     await icon(p, 'home');
@@ -140,7 +140,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     ok(!!u && !/awsaj_trk|token/i.test(Buffer.from((new URL(u).searchParams.get('st') || '').replace(/-/g, '+').replace(/_/g, '/'), 'base64').toString()), 'home: no sign-in or token in the URL');
     const { c, n } = await fresh(u); await n.waitForSelector('#maUnits [data-unit="1"]', { timeout: 30000 }); await n.waitForTimeout(1200);
     const s = await n.evaluate(() => ({ g: (document.querySelector('#maTop [aria-current=page]') || {}).dataset.grade, unit: (document.querySelector('#maUnits [aria-pressed=true]') || {}).dataset.unit,
-      pace: (document.querySelector('#maLessonList [data-pace]') || {}).dataset.pace, y: Math.round(scrollY), fs: !!document.getElementById('awFsGo'), url: location.search }));
+      pace: (document.querySelector('#maUnits [data-pace]') || {}).dataset.pace, y: Math.round(scrollY), fs: !!document.getElementById('awFsGo'), url: location.search }));
     ok(s.g === 'G2' && s.unit === '1' && s.pace === 'Priority', `home: the new tab is on G2, unit 1, Priority pacing (${JSON.stringify(s)})`);
     ok(Math.abs(s.y - y0) < 30, `home: the new tab is at the same scroll place (${y0} -> ${s.y})`);
     ok(s.fs && !/st=|fsy=/.test(s.url), `home: the new tab asks for a tap to go full screen, and drops the state from its address (${s.url})`);
@@ -191,7 +191,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
     await p.goto(`${B}/lessons/intervention/counting-place-value/`); await p.waitForSelector('.pw-rung', { timeout: 20000 }); await p.waitForTimeout(500);
     await p.click('[data-view=full]'); const g = await p.evaluate(() => document.querySelectorAll('.pw-rung')[1].dataset.grade);
-    await p.click(`.pw-rung[data-grade="${g}"] .pw-rh`); await p.waitForTimeout(300);
+    await p.click(`[data-pw-step="${g}"]`); await p.waitForTimeout(300); await p.click(`.pw-rung[data-grade="${g}"] .pw-rh`); /* wave 2: the grade step shows that grade, then open its lessons */ await p.waitForTimeout(300);
     await icon(p, 'pathway');
     if (SHOT) await p.screenshot({ path: SHOT + '/pathway.png' });
     const u = await clickLink(p);

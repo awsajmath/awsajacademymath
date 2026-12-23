@@ -14,17 +14,17 @@
   "27ed2de879": "The car faces right. / Left is the *other way*. | The car moves [backwards], / [2] squares.",
   "028a4a677d": "The bus faces left, / so *forwards* is left. | 1, 2, 3. / The dot is in / the [3rd square].",
   "612cd3ea3d": "The car faces right, / so *backwards* is left. | 1, 2. / The dot is in / the [2nd square].",
-  "f300658085": "*Forwards* is the way / it faces. | The bus faces left. / It is [false].",
+  "394fecbe4e": "*Forwards* is the way / it faces. | The bus faces left. / It is [false].",
   "3c2379d3d4": "*Forwards* is the way / it faces. | The car moves [forwards].",
   "3a6b07393f": "*Backwards* is / the other way. | The car moves [backwards].",
   "a690a327bf": "The bus faces right, / so *forwards* is right. | 1, 2. / The dot is in / the [4th square].",
   "5081c6b7a6": "*Forwards* is the way / it faces. | The car moves [forwards].",
   "8534aa5c78": "I count the squares / I *move into*. | 1, 2, 3. / It is [3] squares.",
   "9e0b06735a": "The bus faces left, / so *backwards* is right. | 1, 2, 3. / The dot is in / the [6th square].",
-  "9be3f602a4": "*Backwards* is left. / I count back 4. | 6, then 5, 4, 3, 2. / The car is in / square [2].",
+  "9be3f602a4": "*Backwards* is left. / I count back 4. | 6, then 5, 4, 3, [2]. / The car is in / square [2].",
   "dec610eb20": "4 *forwards*, / then 1 *backwards*. | The dot is / [3] squares / from the start.",
-  "27888bbf68": "*Forwards* is the way / each one faces. | The car faces right, / the bus faces left. / [No], not the same way.",
+  "27888bbf68": "*Forwards* is the way / each one faces. | The car faces [right], / the bus faces [left]. / [No], [not] the same way.",
   "945bf9d5b4": "The bus faces left, / so *forwards* is left. | 1, 2. / The dot is in / the [3rd square].",
-  "56b1944923": "I count the squares / I *move into*. | 1, 2, 3. / It is [3] squares."
+  "56b1944923": "I count the squares / I *move into*. | 1, 2, [3]. / It is [3] squares."
  }
 }

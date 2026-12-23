@@ -49,7 +49,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Find the missing number.", svg=pb(10, top="?", cells=["342"] + [None] * 9, shade=1), work=fr("10% of {B} = 342"),
              a="3,420", notes="10 lots of 10% make 100%: 342 × 10 = 3,420."),
-        dict(prompt="Tiny says: “10% of a number is 200. I divide by 10, so the number is 20.” Circle True or False.",
+        dict(prompt="Maha says: “10% of a number is 200. I divide by 10, so the number is 20.” Circle True or False.",
              work=TF + fr("The number is {B}."), a="False. 200 × 10 = 2,000.",
              notes="200 is only a part. The whole must be bigger: 10 lots of 200 = 2,000."),
         dict(prompt="12% of a number is 36. Find 1%. Then find the number.", work=frs("1% = {B}", "100% = {B}"), a="3; 300",
@@ -96,15 +96,15 @@ L["guide"] = guide(
            "“Is the whole bigger than the part?”"],
     routine="Read which percent we know, draw the bar, find the small unit, multiply up to 100%, sense-check.",
     route=["50% = 250: × 2 = 500.", "25% = 250: × 4 = 1,000.", "30% = 210: 10% = 70, 100% = 700.",
-           "10% = 342: × 10.", "Tiny's mistake: divided instead of multiplied.", "12% = 36: 1% = 3, 100% = 300."],
+           "10% = 342: × 10.", "Maha's mistake: divided instead of multiplied.", "12% = 36: 1% = 3, 100% = 300."],
     ido_watch=["<b>210 × 30:</b> “How many 30% parts make 100%? Find 10% first.”", "<b>Divides the part:</b> “Is the whole bigger or smaller?”"],
     talk="Partner A reads the part and the percent, partner B says “If ___% is ___, then 100% is ___.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Is 20 bigger than 200? The whole is bigger.”", "<b>12% → ÷ 10:</b> “Find 1%: ÷ 12.”"],
+    wedo_watch=["<b>Agrees with Maha:</b> “Is 20 bigger than 200? The whole is bigger.”", "<b>12% → ÷ 10:</b> “Find 1%: ÷ 12.”"],
     stuck="Draw the bar. Write the part in 1 box. Write it in every box. Add them up.",
     indep="Check every student's first ★ bar within 2 minutes. Bar strips and grid paper on the tables.",
     skip="Protect: the whole from 50%, 25% and 10% with a bar (★). Leave the 1% route, the school story and Hamad until the simple routes are secure.",
     exits=["180. Shows: × 4 for 25%.", "6, then 600. Shows: the 1% route."],
-    show="Tiny: 10% of a number is 200, so the number is 20. “Is that the whole? Is it bigger than the part?” (No: 2,000.)",
+    show="Maha: 10% of a number is 200, so the number is 20. “Is that the whole? Is it bigger than the part?” (No: 2,000.)",
     stems="“There are ___ lots of ___% in 100%.” “If ___% is ___, then 1% is ___, so 100% is ___.” “The whole must be bigger than the part.”",
     support="Bar model strips (2, 4 and 10 parts), paper strips to fold, a multiplication chart, grid paper.",
 )
@@ -140,8 +140,8 @@ attach(L, {
     "wedo": [
         N("In this problem we find the whole from 10%.", "10 lots of 10%: 342 × 10 = 3,420.", ["× 10.", "Each digit moves 1 place left."],
           "Frame: “If 10% is 342, then 100% is ___.”", "Place value chart.", "Writing 34.2. Response: “The whole is bigger.”", tools=[BAR_T(3420, 10)]),
-        N("In this problem we check Tiny.", "200 is a part, so the whole is bigger: 200 × 10 = 2,000. Tiny divided.",
-          ["Is 20 bigger than 200? No.", "Circle False.", "× 10: 2,000."], "Frame: “Tiny is wrong because ___.”", "Bar in 10 parts: 200 in each.",
+        N("In this problem we check Maha.", "200 is a part, so the whole is bigger: 200 × 10 = 2,000. Maha divided.",
+          ["Is 20 bigger than 200? No.", "Circle False.", "× 10: 2,000."], "Frame: “Maha is wrong because ___.”", "Bar in 10 parts: 200 in each.",
           "Agreeing. Response: “Is the whole bigger than the part?”", tools=[BAR_T(2000, 10)]),
         N("In this problem we go through 1%.", "36 ÷ 12 = 3 is 1%. 100 lots of 1%: 300.", ["÷ 12: 3.", "× 100: 300."],
           "Frame: “If 12% is 36, then 1% is 3, so 100% is 300.”", "Hundred square: 12 squares make 36.", "× 12. Response: “Find 1% first.”",
@@ -247,7 +247,7 @@ _cards("prereq", [
          "“10 times bigger: each digit is worth 10 times as much.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 70}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 700}]),
 ])
 _cards("ido", [WH(50, 250, 500), WH(25, 250, 1000), WH(30, 210, 700)])
-_cards("wedo", [WH(10, 342, 3420), WH(10, 200, 2000, "Tiny divided, but the whole must be bigger than the part: 200 × 10."), WH(12, 36, 300), WH(25, 35, 140)])
+_cards("wedo", [WH(10, 342, 3420), WH(10, 200, 2000, "Maha divided, but the whole must be bigger than the part: 200 × 10."), WH(12, 36, 300), WH(25, 35, 140)])
 _cards("youdo", [WH(25, 60, 240), WH(50, 342, 684), WH(20, 30, 150),
                  _sup(["20% = 60: 5 towers of 60 make 100%: 300.", "10% = 40: 10 towers of 40 make 100%: 400."], ["Two bars: 5 parts of 60; 10 parts of 40."],
                       "“How many lots of the percent make 100%?”", [SHW(20, 60, 300), SHW(10, 40, 400)]),

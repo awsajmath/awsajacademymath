@@ -40,7 +40,7 @@ def compute(kit, index):
         for w in G['weeks']:
             for tr in ('standard', 'priority', 'essential'):   # Essential pacing (old key 'intervention' still read)
                 for st in (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr)) or {}).get('st', []):
-                    if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg): continue
+                    if st.get('f') in ('exam', 'map', 'test') or (st.get('g') and st.get('g') != gg): continue
                     cal.setdefault(gg, set()).add(norm(st.get('n')))
     out = {g: {} for g in GRADES}
     for L in lessons.LESSONS:

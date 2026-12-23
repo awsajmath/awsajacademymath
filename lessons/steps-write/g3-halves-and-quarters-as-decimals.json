@@ -1,0 +1,387 @@
+{
+ "warm-1": {
+  "goal": "We find: 36 hundredths as a fraction.",
+  "steps": [
+   "Hundredths means 100 equal parts in the whole.",
+   "The bottom number is 100. The top number counts the parts.",
+   "So 36 hundredths = 36/100."
+  ],
+  "why": "36 of 100 equal parts is 36/100.",
+  "say": [
+   "Hundredths: the bottom is 100.",
+   "36 hundredths is 36/100."
+  ],
+  "answer": "36 hundredths = 36/100.",
+  "note": "The key reads \"36 hundredths\"; the fraction is 36/100."
+ },
+ "pre-0": {
+  "goal": "We find: 1 fourth as a fraction.",
+  "steps": [
+   "A fourth is 1 of 4 equal parts.",
+   "The bottom number is 4. The top number is 1.",
+   "So 1 fourth = 1/4."
+  ],
+  "why": "1 part of 4 equal parts is 1/4.",
+  "say": [
+   "4 equal parts.",
+   "1 part is 1/4."
+  ],
+  "answer": "1 fourth = 1/4."
+ },
+ "pre-1": {
+  "goal": "We find: 50 hundredths as a decimal.",
+  "steps": [
+   "50 hundredths fill 5 columns of 10.",
+   "5 columns are 5 tenths.",
+   "So 50 hundredths = 0.5."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "50 hundredths is 0.5."
+  ],
+  "answer": "50 hundredths = 0.5."
+ },
+ "pre-2": {
+  "goal": "We find: 1 half = ? tenths.",
+  "steps": [
+   "Take a bar of 10 equal parts.",
+   "Half of the bar is half of the 10 parts.",
+   "So 1 half = 5 tenths."
+  ],
+  "why": "Half of 10 equal parts is 5 parts.",
+  "say": [
+   "Half of 10 is 5.",
+   "1 half is 5 tenths."
+  ],
+  "answer": "1 half = 5 tenths."
+ },
+ "ido-0": {
+  "goal": "We find: 1/2 and 1/4 as hundredths and decimals.",
+  "steps": [
+   "The hundred square is 1 whole: 100 small squares.",
+   "Half the square is 5 columns of 10. Count in 10s.",
+   "A fourth of the square: share 100 squares into 4 equal parts.",
+   "So 1/2 = 50/100 = 0.5, and 1/4 = 25/100 = 0.25."
+  ],
+  "why": "Half of 100 squares is 50, and a fourth is 25.",
+  "say": [
+   "Half is 50 hundredths.",
+   "A fourth is 25 hundredths."
+  ],
+  "answer": "1/2 = 50/100 = 0.5 and 1/4 = 25/100 = 0.25."
+ },
+ "ido-1": {
+  "goal": "We find: 50/100 + 25/100, and 3/4 as a decimal.",
+  "steps": [
+   "3 fourths is 1 half and 1 fourth.",
+   "1 half is 50 hundredths. 1 fourth is 25 hundredths.",
+   "Add the hundredths: 50 + 25.",
+   "So 50/100 + 25/100 = 75/100, and 3/4 = 0.75."
+  ],
+  "why": "1 half and 1 fourth make 3 fourths: 75 squares are shaded.",
+  "say": [
+   "1 half and 1 fourth.",
+   "50 and 25 is 75.",
+   "3/4 is 0.75."
+  ],
+  "answer": "50/100 + 25/100 = 75/100, so 3/4 = 0.75.",
+  "pic": {
+   "fp": "vjtbu2",
+   "make": [
+    ["Take a hundred square. Color 1 half. This is 50 small squares: 50/100.", {"k": "sq100", "n": [50], "names": ["1 half"]}],
+    ["Color 1 fourth more. This is 25 small squares: 25/100.", {"k": "sq100", "n": [50], "names": ["1 half + 1 fourth"], "n2": 25}],
+    ["Now 3 fourths have color. How many small squares have color?", {"k": "sq100", "n": [50], "names": ["? hundredths"], "n2": 25}]
+   ],
+   "see": [
+    ["Look at the hundred square. Blue is 1 half: 50/100. Yellow is 1 fourth: 25/100.", {"k": "own", "marks": [["t", 222, 70, "50/100", "b", 22], ["t", 222, 116, "25/100", "o", 22]], "crop": [-4, -4, 270, 186]}],
+    ["Look at the full columns first. How many full columns have color?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 89, "?", "r", 30]], "crop": [-4, -4, 270, 186]}],
+    ["7 full columns have color. Each column has 10 squares. 7 × 10 = ?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "7 columns", "r", 22], ["t", 222, 116, "? squares", "r", 22]], "crop": [-4, -4, 270, 186]}],
+    ["7 × 10 = 70. The full columns have 70 squares.", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "7 columns", "r", 22], ["t", 222, 116, "70 squares", "r", 22]], "crop": [-4, -4, 270, 186]}],
+    ["Now look at the last yellow column. It is not full. How many squares have color?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "70 squares", "r", 22], ["path", "M123 4H140V89H123Z", "g"], ["t", 222, 116, "? squares", "g", 22]], "crop": [-4, -4, 270, 186]}],
+    ["So add 70 and 5. Write the hundredths. Then write the decimal for 3/4.", {"k": "own", "marks": [["t", 222, 40, "70 + 5", "r", 22], ["t", 222, 92, "?/100", "r", 26], ["t", 222, 146, "3/4 = ?", "r", 26]], "crop": [-4, -4, 270, 186]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 270, 186], "marks": [["t", 222, 70, "1 half", "b", 22], ["t", 222, 116, "1 fourth", "o", 22]]},
+    {"k": "own", "marks": [["t", 222, 70, "50/100", "b", 22], ["t", 222, 116, "25/100", "o", 22]], "crop": [-4, -4, 270, 186]},
+    {"k": "own", "crop": [-4, -4, 270, 186], "marks": [["t", 222, 60, "50 + 25", "r", 24], ["t", 222, 116, "?/100", "r", 28]]},
+    [{"k": "own", "crop": [-4, -4, 270, 186], "h": 170, "marks": [["t", 222, 70, "50/100", "b", 22], ["t", 222, 116, "25/100", "o", 22]]}, {"k": "gk", "p": [["eq", "50/100 + 25/100 = {b:75/100}", 34], ["eq", "3/4 = {b:0.75}", 34]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the decimal at each arrow, A, B and C.",
+  "steps": [
+   "The line goes from 0 to 1.",
+   "B is halfway from 0 to 1: half of 1 whole.",
+   "A is halfway from 0 to B. C is halfway from B to 1.",
+   "So A = 0.25, B = 0.5 and C = 0.75."
+  ],
+  "why": "The arrows split the line from 0 to 1 into 4 equal parts.",
+  "say": [
+   "Halfway is 0.5.",
+   "Half of a half is 0.25.",
+   "Then 0.75."
+  ],
+  "answer": "A = 0.25, B = 0.5 and C = 0.75.",
+  "note": "The arrows are only in the picture; their places are taken from the guide and key.",
+  "pic": {
+   "fp": "1vqlulr",
+   "make": [
+    ["Take a paper strip. It is 1 whole. It goes from 0 to 1.", {"k": "bar", "rows": [{"parts": [[1, "1 whole", "y"]]}]}],
+    ["Fold it in half. Open it. Write B on the fold.", {"k": "bar", "rows": [{"n": [2, 1, "1/2", "y"], "under": [[0, 0, "from 0 to B"]]}]}],
+    ["Fold it in half two times. Now there are 4 equal parts. Each part is 1/4.", {"k": "bar", "rows": [{"n": [2, 2, "1/2", "y"]}, {"n": [4, 1, "1/4", "y"]}]}],
+    ["Put the strip under the number line. The folds are at A, B and C.", {"k": "own", "marks": [["path", "M34 150H177V208H34Z", "o"], ["path", "M177 150H320V208H177Z", "o"], ["path", "M320 150H463V208H320Z", "o"], ["path", "M463 150H606V208H463Z", "o"], ["t", 105.5, 179, "1/4", "n", 22], ["t", 248.5, 179, "1/4", "n", 22], ["t", 391.5, 179, "1/4", "n", 22], ["t", 534.5, 179, "1/4", "n", 22]], "crop": [0, 0, 640, 216]}]
+   ],
+   "see": [
+    ["Look at the number line. It goes from 0 to 1. Look at arrows A, B and C.", {"k": "own", "crop": [0, 0, 640, 190]}],
+    ["Count the jumps from 0 to 1. How many equal parts are there?", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["path", "M91.2 93Q119.80000000000001 128 148.4 93", "o"], ["path", "M148.4 93Q177.0 128 205.6 93", "o"], ["path", "M205.6 93Q234.2 128 262.8 93", "o"], ["path", "M262.8 93Q291.40000000000003 128 320.0 93", "o"], ["path", "M320.0 93Q348.6 128 377.2 93", "o"], ["path", "M377.2 93Q405.8 128 434.4 93", "o"], ["path", "M434.4 93Q463.0 128 491.6 93", "o"], ["path", "M491.6 93Q520.2 128 548.8 93", "o"], ["path", "M548.8 93Q577.4 128 606.0 93", "o"]], "crop": [0, 0, 640, 190]}],
+    ["There are 10 equal parts. Each part is 1 tenth: 0.1.", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["t", 91.2, 134, "0.1", "o", 26]], "crop": [0, 0, 640, 190]}],
+    ["Look at B. It is halfway from 0 to 1. Count the tenths to B.", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["path", "M91.2 93Q119.80000000000001 128 148.4 93", "o"], ["path", "M148.4 93Q177.0 128 205.6 93", "o"], ["path", "M205.6 93Q234.2 128 262.8 93", "o"], ["path", "M262.8 93Q291.40000000000003 128 320.0 93", "o"], ["t", 320.0, 134, "?", "r", 32]], "crop": [0, 0, 640, 190]}],
+    ["Look at A. It is halfway from 0.2 to 0.3. This is halfway from 20 to 30 hundredths.", {"k": "own", "marks": [["t", 124.4, 130, "0.20", "b", 24], ["t", 229.6, 130, "0.30", "b", 24], ["t", 177, 164, "?", "r", 32], ["line", 177, 86, 177, 144, "r"]], "crop": [0, 0, 640, 190]}],
+    ["Look at C. It is halfway from 0.7 to 0.8. This is halfway from 70 to 80 hundredths.", {"k": "own", "marks": [["t", 410.4, 130, "0.70", "b", 24], ["t", 515.6, 130, "0.80", "b", 24], ["t", 463, 164, "?", "r", 32], ["line", 463, 86, 463, 146, "r"]], "crop": [0, 0, 640, 190]}],
+    ["So write the decimals for A, B and C.", {"k": "own", "marks": [["t", 177, 134, "?", "r", 32], ["t", 320, 134, "?", "r", 32], ["t", 463, 134, "?", "r", 32]], "crop": [0, 0, 640, 190]}]
+   ]
+  },
+  "fill": ["0.25", "0.5", "0.75"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is Jaber right that 1/4 = 0.4?",
+  "steps": [
+   "1/4 is 1 of 4 equal parts.",
+   "Split 100 squares into 4 equal parts: 25 squares each.",
+   "0.4 is 4 tenths: 40 squares. 40 is not 25.",
+   "So circle No. 1/4 = 25/100 = 0.25, not 0.4."
+  ],
+  "why": "A fourth of 100 squares is 25 squares, so 1/4 = 0.25.",
+  "say": [
+   "1/4 is 25 squares.",
+   "1/4 is 0.25."
+  ],
+  "answer": "No. 1/4 is 25 hundredths: 0.25."
+ },
+ "wedo-2": {
+  "goal": "We decide: which decimal is equal to 3/4?",
+  "steps": [
+   "1/4 is 25 hundredths.",
+   "3/4 is 3 groups of 25 hundredths: 75 hundredths.",
+   "0.34 and 0.43 only copy the digits 3 and 4.",
+   "So circle b) 0.75."
+  ],
+  "why": "3 fourths is 75 hundredths.",
+  "say": [
+   "1/4 is 25 hundredths.",
+   "3/4 is 75 hundredths.",
+   "3/4 is 0.75."
+  ],
+  "answer": "b) 0.75 is equal to 3/4."
+ },
+ "youdo-0": {
+  "goal": "We find: 1/4 of the hundred square, as a decimal.",
+  "steps": [
+   "The hundred square has 100 small squares.",
+   "1/4 is 1 of 4 equal parts: 100 ÷ 4 = 25.",
+   "Shade 2 full columns and 5 more squares.",
+   "So shade 25 squares. 1/4 = 0.25."
+  ],
+  "why": "A fourth of 100 squares is 25 squares: 25 hundredths.",
+  "say": [
+   "4 equal parts of 100.",
+   "Each part is 25.",
+   "1/4 is 0.25."
+  ],
+  "answer": "Shade 25 squares: 1/4 = 0.25."
+ },
+ "youdo-1": {
+  "goal": "We find: 1/2 and 3/4 as decimals.",
+  "steps": [
+   "1/2 is half of 100 squares: 50 hundredths.",
+   "1/4 is 25 hundredths, so 3/4 is 3 groups of 25.",
+   "50 hundredths is 5 tenths.",
+   "So 1/2 = 0.5 and 3/4 = 0.75."
+  ],
+  "why": "1 half is 50 hundredths and 3 fourths is 75 hundredths.",
+  "say": [
+   "1/2 is 50 hundredths.",
+   "3/4 is 75 hundredths."
+  ],
+  "answer": "1/2 = 0.5 and 3/4 = 0.75."
+ },
+ "youdo-2": {
+  "goal": "We find: 52/100 as a decimal and 0.39 as a fraction.",
+  "steps": [
+   "52/100 is 52 hundredths: 5 tenths and 2 hundredths.",
+   "0.39 is 3 tenths and 9 hundredths: 39 hundredths.",
+   "Hundredths have 100 as the bottom number.",
+   "So 52/100 = 0.52 and 0.39 = 39/100."
+  ],
+  "why": "Both are hundredths: the digits name the same amount.",
+  "say": [
+   "Hundredths: two places after the point.",
+   "Hundredths: the bottom is 100."
+  ],
+  "answer": "52/100 = 0.52 and 0.39 = 39/100."
+ },
+ "youdo-3": {
+  "goal": "We find: 25/100 and 75/100 in fourths.",
+  "steps": [
+   "Split 100 squares into 4 equal parts: 25 squares each.",
+   "25 squares is 1 part. 75 squares is 3 groups of 25.",
+   "Each part is 1 fourth.",
+   "So 25/100 = 1/4 and 75/100 = 3/4."
+  ],
+  "why": "1 fourth of 100 is 25, so 75 is 3 fourths.",
+  "say": [
+   "1 fourth is 25 hundredths.",
+   "3 fourths is 75 hundredths."
+  ],
+  "answer": "25/100 = 1/4 and 75/100 = 3/4."
+ },
+ "youdo-6": {
+  "goal": "We find: how Amna knows 3/4 from 1/2 and 1/4.",
+  "steps": [
+   "3/4 is 1 half and 1 fourth.",
+   "1/2 = 50/100. 1/4 = 25/100.",
+   "Add the hundredths: 50 + 25.",
+   "So 50/100 + 25/100 = 75/100 = 0.75."
+  ],
+  "why": "1 half and 1 fourth make 3 fourths.",
+  "say": [
+   "1 half and 1 fourth.",
+   "50 and 25 is 75.",
+   "3/4 is 0.75."
+  ],
+  "answer": "3/4 = 1/2 + 1/4 = 50/100 + 25/100 = 75/100 = 0.75."
+ },
+ "exit-0": {
+  "goal": "We find: 1/2, 1/4 and 3/4 as decimals.",
+  "steps": [
+   "1/2 is half of the 100 squares: 50 squares.",
+   "1/4: split 100 squares into 4 equal parts. Each part is 25 squares.",
+   "3/4 is 3 groups of 25 squares.",
+   "So 1/2 = 0.5, 1/4 = 0.25 and 3/4 = 0.75."
+  ],
+  "why": "Half, a fourth and 3 fourths of 100 squares are 50, 25 and 75.",
+  "say": [
+   "1/2 is 0.5.",
+   "1/4 is 0.25.",
+   "3/4 is 0.75."
+  ],
+  "answer": "1/2 = 0.5, 1/4 = 0.25 and 3/4 = 0.75.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 0, "names": ["100 small squares"]}, {"k": "sq100", "n": [50, 25], "names": ["1/2", "1/4"]}, [{"k": "sq100", "n": 75, "names": ["3/4"]}, {"k": "gk", "p": [["eq", "25 + 25 + 25 = 75", 36]]}], {"k": "sq100", "n": [50, 25, 75], "names": ["1/2 = 0.5", "1/4 = 0.25", "3/4 = 0.75"]}]
+ },
+ "exit-1": {
+  "goal": "We find: 0.25 as a fraction.",
+  "steps": [
+   "Shade 0.25 on a hundred square: 2 columns and 5 small squares.",
+   "Count the shaded squares: 10, 20, then 5 more. That is 25 squares.",
+   "4 equal parts of 25 make 100 squares. 25 squares is 1 of the 4 parts.",
+   "So 0.25 = 25/100 = 1/4."
+  ],
+  "why": "25 hundredths is 1 of 4 equal parts of 100.",
+  "say": [
+   "0.25 is 25 hundredths.",
+   "25 hundredths is 1/4."
+  ],
+  "answer": "0.25 = 25/100 = 1/4.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [[{"k": "sq100", "n": 25}, {"k": "gk", "p": [["eq", "25 hundredths", 36]]}], [{"k": "sq100", "n": 25}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25", "w"], [25, "25", "w"], [25, "25", "w"], [25, "25", "w"]], "top": "100 squares"}]}], [{"k": "sq100", "n": 25}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25", "o"], [25, "25", "w"], [25, "25", "w"], [25, "25", "w"]], "top": "100 squares"}]}], [{"k": "sq100", "n": 25}, {"k": "eq", "rows": ["0.25 = 25/100 = 1/4"], "size": 36}]]
+ },
+ "youdo-4": {
+  "goal": "We decide: which are equal to 1/2?",
+  "steps": [
+   "1/2 is 50 hundredths, or 5 tenths.",
+   "0.5: 5 tenths. Yes. 0.2: 2 tenths. No.",
+   "50/100: 50 hundredths. Yes. 5/10: 5 tenths. Yes.",
+   "0.12: 12 hundredths. No.",
+   "So circle 0.5, 50/100 and 5/10."
+  ],
+  "why": "0.5, 50/100 and 5/10 are all half of 1 whole.",
+  "say": [
+   "1 half is 5 tenths.",
+   "1 half is 50 hundredths."
+  ],
+  "answer": "0.5, 50/100 and 5/10 are equal to 1/2.",
+  "note": "The card's choice list runs together in the lesson text (\"0.50.250100 510 0.12\"); read with the guide and key as 0.5, 0.2, 50/100, 5/10, 0.12."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "1/4 is 25 hundredths, not 4 tenths. 1/4 = 0.4: False.",
+   "3/4 is 75 hundredths. 3/4 = 0.75: True.",
+   "0.5 is 5 tenths, half of 1. 0.5 = 1/2: True.",
+   "So circle False, True, True."
+  ],
+  "why": "1/4 is 0.25, 3/4 is 0.75 and 1/2 is 0.5.",
+  "say": [
+   "1/4 is 0.25.",
+   "3/4 is 0.75.",
+   "1/2 is 0.5."
+  ],
+  "answer": "1/4 = 0.4 is false (1/4 = 0.25); 3/4 = 0.75 is true; 0.5 = 1/2 is true."
+ },
+ "youdo-7": {
+  "goal": "We find: how much Omar spends and how much is left.",
+  "steps": [
+   "QR 1 is 100 dirhams.",
+   "1/4 of 100 dirhams: 100 ÷ 4 = 25 dirhams.",
+   "Take the part spent away from QR 1.",
+   "So Omar spends QR 0.25. QR 1 − QR 0.25 = QR 0.75 is left."
+  ],
+  "why": "A fourth of QR 1 is 25 dirhams, and 75 dirhams are left.",
+  "say": [
+   "QR 1 is 100 dirhams.",
+   "1/4 is QR 0.25.",
+   "QR 0.75 is left."
+  ],
+  "answer": "Omar spends QR 0.25, and QR 0.75 is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "r"]], "top": "QR 1"}]}, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [25, "25 dh", "w"], [25, "25 dh", "w"], [25, "25 dh", "w"]], "top": "QR 1 = 100 dh"}]}, {"k": "bar", "rows": [{"parts": [[25, "spent", "r"], [75, "left: ?", "y", "d"]], "top": "QR 1 = 100 dh"}]}, {"k": "bar", "rows": [{"parts": [[25, "QR 0.25", "r"], [75, "left: QR 0.75", "g"]], "top": "QR 1"}]}]
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "warm-3": {
+  "goal": "We find: 48 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 48: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "Count the jumps: 8.",
+   "So 48 ÷ 6 = 8."
+  ],
+  "why": "8 × 6 = 48.",
+  "say": [
+   "How many 6s in 48?",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 503 − 247 = .",
+  "steps": [
+   "Write 503 over 247, ones under ones.",
+   "Ones: 3 is less than 7, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 13 ones. Ones: 13 − 7 = 6.",
+   "Tens: 9 − 4 = 5. Hundreds: 4 − 2 = 2.",
+   "So 503 − 247 = 256."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "503 − 247 = 256."
+  ],
+  "answer": "503 − 247 = 256."
+ }
+}

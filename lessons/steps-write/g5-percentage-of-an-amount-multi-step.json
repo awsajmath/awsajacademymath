@@ -1,0 +1,571 @@
+{
+ "pre-0": {
+  "goal": "We find: 50% of 620.",
+  "steps": [
+   "Draw a bar for 620 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 620 ÷ 2 = 310.",
+   "So 50% of 620 is 310."
+  ],
+  "why": "Half of 600 is 300 and half of 20 is 10: 310.",
+  "say": [
+   "50% is 1 part.",
+   "620 ÷ 2 = 310.",
+   "50% of 620 is 310."
+  ],
+  "answer": "50% of 620 is 310."
+ },
+ "pre-1": {
+  "goal": "We find: 10% of 620.",
+  "steps": [
+   "Draw a bar for 620 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 620 ÷ 10 = 62.",
+   "So 10% of 620 is 62."
+  ],
+  "why": "÷ 10 moves each digit 1 place right: 620 becomes 62.",
+  "say": [
+   "10% is 1 part.",
+   "620 ÷ 10 = 62.",
+   "10% of 620 is 62."
+  ],
+  "answer": "10% of 620 is 62."
+ },
+ "ido-0": {
+  "goal": "We find: 30% of 500.",
+  "steps": [
+   "Draw a bar for 500 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 500 ÷ 10 = 50.",
+   "30% is 3 parts: 3 × 50 = 150.",
+   "So 10% of 500 = 50. 30% of 500 = 150."
+  ],
+  "why": "10% is 50, and 30% is 3 parts: 3 × 50 = 150.",
+  "say": [
+   "10%: 500 ÷ 10 = 50.",
+   "3 parts: 3 × 50 = 150.",
+   "30% of 500 is 150."
+  ],
+  "answer": "10% of 500 = 50. 30% of 500 = 150."
+ },
+ "ido-1": {
+  "goal": "We find: 15% of 80.",
+  "steps": [
+   "15% = 10% + 5%.",
+   "10% of 80: 80 ÷ 10 = 8.",
+   "5% is half of 10%: 8 ÷ 2 = 4.",
+   "So 8 + 4 = 12. 15% of 80 is 12."
+  ],
+  "why": "15% is hard to find in one step. 10% and 5% are easy to find.",
+  "say": [
+   "10% is 8.",
+   "5% is half of that.",
+   "Add 10% and 5%."
+  ],
+  "answer": "10% is 8, 5% is 4 and 15% of 80 is 12.",
+  "pic": {
+   "fp": "11k4eby",
+   "make": [
+    ["Put out 80 cubes in 10 equal columns. 1 column is 10%. How many cubes are in 1 column?", {"k": "arr", "r": 8, "c": 10, "as": "cube", "hc": [0], "top": "80"}],
+    ["1 column has 8 cubes. Break it in half. Half of 10% is 5%. How many cubes?", [{"k": "arr", "r": 1, "c": 8, "as": "cube", "cuts": [4]}, {"k": "eq", "rows": ["5% = 8 ÷ 2 = ?"]}]],
+    ["5% is 4 cubes. Put the cubes for 10% and 5% together. That makes 15%. How many cubes?", {"k": "bar", "rows": [{"lab": "10%", "n": [8, 1, " ", "b"]}, {"lab": "5%", "n": [4, 1, " ", "r"]}]}]
+   ],
+   "see": [
+    ["Look at the chart. 100% is 80. We go down to 10%, then to 5%.", {"k": "own", "marks": []}],
+    ["10% is 1 of 10 equal parts. 80 ÷ 10 = ?", [{"k": "own", "marks": [["ring", 470, 60, 74, 42]], "h": 170}, {"k": "bar", "rows": [{"n": [10, 8, "?"], "top": "80", "shade": 1, "under": [[0, 0, "10%"]]}]}]],
+    ["80 ÷ 10 = 8. 5% is half of 10%. 8 ÷ 2 = ?", [{"k": "own", "marks": [["fill", 236, 98, 158, 48, "w"], ["t", 315, 122, "8", "b", 34], ["ring", 470, 144, 62, 42]], "h": 170}, {"k": "bar", "rows": [{"n": [10, 8, "8"], "top": "80", "shade": 1, "under": [[0, 0, "10%"]]}]}]],
+    ["8 ÷ 2 = 4. Now draw 10% and 5% side by side.", [{"k": "own", "marks": [["fill", 236, 98, 158, 48, "w"], ["t", 315, 122, "8", "b", 34], ["fill", 236, 182, 158, 48, "w"], ["t", 315, 206, "4", "b", 34]], "h": 170}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [4, "4", "g"], [68, " ", "w"]], "top": "80", "under": [[0, 1, "15%"]]}]}]],
+    ["So add the two parts. Write 15% of 80.", [{"k": "own", "marks": [["fill", 236, 98, 158, 48, "w"], ["t", 315, 122, "8", "b", 34], ["fill", 236, 182, 158, 48, "w"], ["t", 315, 206, "4", "b", 34]], "h": 170}, {"k": "eq", "rows": ["15% = 10% + 5%", "? = 8 + 4"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [["fill", 236, 98, 158, 48, "w"], ["t", 315, 122, "8", "b", 34], ["ring", 470, 60, 74, 42]], "h": 170}, {"k": "bar", "rows": [{"n": [10, 8, "8"], "top": "80", "shade": 1, "under": [[0, 0, "10%"]]}]}],
+    [{"k": "own", "marks": [["fill", 236, 98, 158, 48, "w"], ["t", 315, 122, "8", "b", 34], ["fill", 236, 182, 158, 48, "w"], ["t", 315, 206, "4", "b", 34]], "h": 170}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [4, "4", "g"], [68, " ", "w"]], "top": "80", "under": [[0, 1, "15%"]]}]}],
+    [{"k": "own", "marks": [["fill", 236, 98, 158, 48, "w"], ["t", 315, 122, "8", "b", 34], ["fill", 236, 182, 158, 48, "w"], ["t", 315, 206, "4", "b", 34]], "h": 170}, {"k": "gk", "p": [["eq", "8 + 4 = {b:12}", 40]]}, {"k": "gk", "p": [["eq", "15% of 80 = {b:12}", 40]]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: 99% of 8,000.",
+  "steps": [
+   "1% is 1 of 100 parts: 8,000 ÷ 100 = 80.",
+   "99% is the whole without 1%.",
+   "Subtract 80 from 8,000.",
+   "So 8,000 − 80 = 7,920. 99% of 8,000 is 7,920."
+  ],
+  "why": "100% − 1% = 99%. It is quicker to subtract 1% than to add 99 parts.",
+  "say": [
+   "1% is 80.",
+   "99% is 1% less than the whole.",
+   "Subtract 80 from 8,000."
+  ],
+  "answer": "1% of 8,000 = 80. 99% = 8,000 − 80 = 7,920.",
+  "pic": {
+   "fp": "3grl5l",
+   "make": [
+    ["The whole hundred square is 8,000. 1 square is 1%. How much is 1 square?", [{"k": "sq100", "n": 1, "names": ["1% = ?"]}, {"k": "eq", "rows": ["8,000 ÷ 100 = ?"]}]],
+    ["1 square is 80. Shade every square but 1. What percent is shaded?", {"k": "sq100", "n": 99, "names": ["? %"]}],
+    ["99% is shaded. It is the whole without 1 square of 80.", [{"k": "sq100", "n": 99, "names": ["99%"]}, {"k": "eq", "rows": ["8,000 − 80 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 8,000. The thin white strip at the end is 1%.", {"k": "own", "marks": []}],
+    ["1% is 1 of 100 equal parts. 8,000 ÷ 100 = ?", {"k": "own", "marks": [["t", 755, 288, "1% = ?", "r", 36], ["arrow", 890, 290, 886, 208, "r"]], "crop": [-10, 0, 930, 320]}],
+    ["8,000 ÷ 100 = 80. The blue part is all but 1%. What percent is blue?", {"k": "own", "marks": [["t", 755, 288, "1% = 80", "b", 36], ["arrow", 890, 290, 886, 208, "b"], ["path", "M10,90 H881 V200 H10 Z", "g"]], "crop": [-10, 0, 930, 320]}],
+    ["100% − 1% = 99%. The blue part is 99%. Take 80 away from the whole.", {"k": "own", "marks": [["t", 755, 288, "1% = 80", "b", 36], ["arrow", 890, 290, 886, 208, "b"], ["path", "M10,90 H881 V200 H10 Z", "g"], ["t", 400, 280, "99% = ?", "r", 36]], "crop": [-10, 0, 930, 320]}],
+    ["So write 1% of 8,000. Then subtract to find 99%.", [{"k": "own", "marks": [["t", 755, 288, "1% = 80", "b", 36], ["arrow", 890, 290, 886, 208, "b"], ["path", "M10,90 H881 V200 H10 Z", "g"], ["t", 400, 280, "99% = ?", "r", 36]], "crop": [-10, 0, 930, 320]}, {"k": "eq", "rows": ["8,000 − 80 = ?"]}]]
+   ]
+  },
+  "fill": ["7,920", "7,920"]
+ },
+ "wedo-0": {
+  "goal": "We find: 75% of 340.",
+  "steps": [
+   "Draw a bar for 340 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 340 ÷ 4 = 85.",
+   "75% is 3 parts: 3 × 85 = 255.",
+   "So 25% of 340 = 85. 75% of 340 = 255."
+  ],
+  "why": "25% is 85, and 75% is 3 parts: 3 × 85 = 255.",
+  "say": [
+   "25%: 340 ÷ 4 = 85.",
+   "3 parts: 3 × 85 = 255.",
+   "75% of 340 is 255."
+  ],
+  "answer": "25% of 340 = 85. 75% of 340 = 255."
+ },
+ "wedo-1": {
+  "goal": "We find: 50%, 5% and 45% of QR 500.",
+  "steps": [
+   "50% is half: 500 ÷ 2 = 250.",
+   "10% is 500 ÷ 10 = 50. 5% is half of 10%: 50 ÷ 2 = 25.",
+   "45% is 5% less than 50%.",
+   "So 50% = QR 250, 5% = QR 25 and 45% = 250 − 25 = QR 225."
+  ],
+  "why": "50% is easy to find. Take 5% away and 45% is left.",
+  "say": [
+   "50% is QR 250.",
+   "5% is QR 25.",
+   "45% is QR 225."
+  ],
+  "answer": "50% = QR 250. 5% = QR 25. 45% = QR 225.",
+  "pic": {
+   "fp": "1p0ji9s",
+   "make": [
+    ["Take QR 500 as 10 notes of QR 50. Each note is 10%.", {"k": "money", "items": ["QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50"]}],
+    ["Keep 5 notes. That is 50%. Give the other 5 back.", {"k": "money", "items": ["QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50", "QR 50"], "x": 5}],
+    ["Exchange 1 of your notes. Make 2 equal groups. Each group is 5%.", [{"k": "money", "items": ["QR 50", "QR 50", "QR 50", "QR 50"]}, {"k": "grp", "n": 2, "each": 1, "t": "10 + 10 + 5", "as": "txt", "names": "5%"}]],
+    ["Give one 5% group back. Count the money you have now: 45%.", [{"k": "money", "items": ["QR 50", "QR 50", "QR 50", "QR 50"]}, {"k": "grp", "n": 2, "each": 1, "t": "10 + 10 + 5", "ring": [0], "as": "txt", "names": ["keep", "give back"]}]]
+   ],
+   "see": [
+    ["Draw a bar for QR 500. Cut it into 10 equal parts. 10% is 500 ÷ 10 = 50.", {"k": "bar", "rows": [{"n": [10, 50, "50", "o"], "top": "QR 500", "under": [[0, 0, "10%"]], "shade": 0}]}],
+    ["50% is 5 parts. Color them: 5 × 50 = 250.", {"k": "bar", "rows": [{"n": [10, 50, "50", "o"], "top": "QR 500", "under": [[0, 4, "50%"]], "shade": 5}]}],
+    ["Cut the last colored part in half. Each half is 5%: 50 ÷ 2 = 25.", {"k": "bar", "rows": [{"parts": [[50, "50", "o"], [50, "50", "o"], [50, "50", "o"], [50, "50", "o"], [25, "25", "o"], [25, "25", "g"], [50, "50", "w"], [50, "50", "w"], [50, "50", "w"], [50, "50", "w"], [50, "50", "w"]], "top": "QR 500", "under": [[5, 5, "5%"]]}]}],
+    ["So take 5% away from 50%. Write what is left.", {"k": "bar", "rows": [{"parts": [[50, "50", "o"], [50, "50", "o"], [50, "50", "o"], [50, "50", "o"], [25, "25", "o"], [25, "25", "g", "x"], [50, "50", "w"], [50, "50", "w"], [50, "50", "w"], [50, "50", "w"], [50, "50", "w"]], "top": "QR 500", "under": [[0, 4, "45% = ?"]]}]}]
+   ]
+  },
+  "fill": ["225"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is 60% of 80 equal to 80% of 60?",
+  "steps": [
+   "60% of 80: 10% is 80 ÷ 10 = 8. 60% is 6 parts: 6 × 8.",
+   "80% of 60: 10% is 60 ÷ 10 = 6. 80% is 8 parts: 8 × 6.",
+   "Work out both and compare.",
+   "So 6 × 8 = 48 and 8 × 6 = 48. Circle True. Both are 48."
+  ],
+  "why": "6 groups of 8 and 8 groups of 6 are the same amount.",
+  "say": [
+   "60% of 80 is 48.",
+   "80% of 60 is 48.",
+   "It is true."
+  ],
+  "answer": "True. 60% of 80 = 48 and 80% of 60 = 48.",
+  "pic": {
+   "fp": "1fo3jcj",
+   "make": [
+    ["Take 80 cubes. Make 10 equal groups. Each group is 10%: 8 cubes.", {"k": "grp", "n": 10, "each": 8, "as": "cube", "c": "o"}],
+    ["Take 6 groups. That is 60% of 80.", {"+": 1, "ring": [0, 1, 2, 3, 4, 5]}],
+    ["Now take 60 cubes. Make 10 equal groups of 6. Take 8 groups: 80% of 60.", {"k": "grp", "n": 10, "each": 6, "as": "cube", "c": "g", "ring": [0, 1, 2, 3, 4, 5, 6, 7]}],
+    ["Put the 6 groups of 8 in rows. Look from the side. Do you see 8 groups of 6?", {"k": "arr", "r": 6, "c": 8, "as": "cube", "c1": "o", "top": "8", "side": "6"}]
+   ],
+   "see": [
+    ["Draw a bar for 80. Cut it into 10 equal parts. 10% is 80 ÷ 10 = 8.", {"k": "bar", "rows": [{"n": [10, 8, "8", "o"], "lab": "80", "shade": 0}]}],
+    ["60% is 6 parts. Color 6 parts of 8.", {"k": "bar", "rows": [{"n": [10, 8, "8", "o"], "lab": "80", "under": [[0, 5, "60% is 6 × 8"]], "shade": 6}]}],
+    ["Draw a bar for 60 under it. 10% is 60 ÷ 10 = 6. 80% is 8 parts of 6.", {"k": "bar", "rows": [{"n": [10, 8, "8", "o"], "lab": "80", "under": [[0, 5, "60% is 6 × 8"]], "shade": 6}, {"n": [10, 6, "6", "g"], "lab": "60", "under": [[0, 7, "80% is 8 × 6"]], "shade": 8}]}],
+    ["So compare the 2 colored parts. Are they equal? Circle True or False.", {"+": 1}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which ways find 90% of 400.",
+  "steps": [
+   "Find 10%: 400 ÷ 10 = 40. 90% is 9 parts: 9 × 40 = 360.",
+   "100% − 10%: 400 − 40 = 360. Yes.",
+   "9 × 10%: 9 × 40 = 360. Yes.",
+   "50% + 40%: 200 + 160 = 360. Yes. 90 × 400: no.",
+   "So circle 100% − 10%, 9 × 10% and 50% + 40%."
+  ],
+  "why": "Each of the 3 ways makes 360, which is 90% of 400.",
+  "say": [
+   "90% of 400 is 360.",
+   "Three ways make 360.",
+   "90 × 400 does not."
+  ],
+  "answer": "100% − 10%, 9 × 10% and 50% + 40% (all give 360)."
+ },
+ "youdo-0": {
+  "goal": "We find: 20% and 70% of 500.",
+  "steps": [
+   "10% of 500 is 50.",
+   "20% is 2 parts: 2 × 50 = 100.",
+   "70% is 7 parts of 50.",
+   "So 7 × 50 = 350. 20% of 500 is 100. 70% of 500 is 350."
+  ],
+  "why": "All the 10% parts are the same size. We count how many parts we need.",
+  "say": [
+   "10% is 50.",
+   "20% is 2 groups of 50.",
+   "70% is 7 groups of 50."
+  ],
+  "answer": "20% of 500 = 100. 70% of 500 = 350.",
+  "pic": {
+   "fp": "1tf8sjd",
+   "make": [
+    ["Take 10 number cards of 50. They make 500. 1 card is 10%. How many cards are 20%?", {"k": "cards", "items": ["50", "50", "50", "50", "50", "50", "50", "50", "50", "50"], "w": 5, "now": []}],
+    ["20% is 2 cards. Hold up 2 cards and count in 50s.", {"k": "cards", "items": ["50", "50", "50", "50", "50", "50", "50", "50", "50", "50"], "w": 5, "now": [0, 1]}],
+    ["Put them back. 70% is 7 cards. Hold up 7 cards and count in 50s.", {"k": "cards", "items": ["50", "50", "50", "50", "50", "50", "50", "50", "50", "50"], "w": 5, "now": [0, 1, 2, 3, 4, 5, 6]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 500. Each part is 10%, and 10% is 50.", {"k": "own", "marks": []}],
+    ["How many 10% parts make 20%?", {"k": "own", "marks": [["path", "M10,250 V264 H186 V250", "g"], ["t", 98, 298, "20%", "r", 32]], "crop": [0, 0, 900, 326]}],
+    ["2 parts make 20%. Each part is 50. 2 × 50 = ?", {"k": "own", "marks": [["fill", 99, 91, 86, 108, "y"], ["t", 142, 146, "50", "n", 30], ["path", "M10,250 V264 H186 V250", "g"], ["t", 98, 298, "20% = ?", "r", 32]], "crop": [0, 0, 900, 326]}],
+    ["Now find 70%. How many 10% parts make 70%?", {"k": "own", "marks": [["path", "M10,250 V264 H626 V250", "g"], ["t", 318, 298, "70%", "r", 32]], "crop": [0, 0, 900, 326]}],
+    ["7 parts make 70%. Each part is 50. 7 × 50 = ?", {"k": "own", "marks": [["fill", 99, 91, 86, 108, "y"], ["t", 142, 146, "50", "n", 30], ["fill", 187, 91, 86, 108, "y"], ["t", 230, 146, "50", "n", 30], ["fill", 275, 91, 86, 108, "y"], ["t", 318, 146, "50", "n", 30], ["fill", 363, 91, 86, 108, "y"], ["t", 406, 146, "50", "n", 30], ["fill", 451, 91, 86, 108, "y"], ["t", 494, 146, "50", "n", 30], ["fill", 539, 91, 86, 108, "y"], ["t", 582, 146, "50", "n", 30], ["path", "M10,250 V264 H626 V250", "g"], ["t", 318, 298, "70% = ?", "r", 32]], "crop": [0, 0, 900, 326]}],
+    ["So write both answers: 2 parts of 50, and 7 parts of 50.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["20% = 2 × 50 = ?", "70% = 7 × 50 = ?"]}]]
+   ]
+  },
+  "fill": ["100", "350"]
+ },
+ "youdo-3": {
+  "goal": "We find: 10%, 5% and 15% of 300.",
+  "steps": [
+   "10% of 300: 300 ÷ 10 = 30.",
+   "5% is half of 10%: 30 ÷ 2 = 15.",
+   "15% is 10% and 5% together.",
+   "So 10% = 30, 5% = 15 and 15% of 300 = 30 + 15 = 45."
+  ],
+  "why": "10% and 5% are easy to find. Together they make 15%.",
+  "say": [
+   "10% is 30.",
+   "5% is 15.",
+   "15% is 45."
+  ],
+  "answer": "10% of 300 = 30. 5% of 300 = 15. 15% of 300 = 45.",
+  "pic": {
+   "fp": "12467yv",
+   "make": [
+    ["Make 300 with 3 hundreds counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3}]}],
+    ["Exchange them for 30 tens. Share them into 10 equal groups. Each group is 10%.", {"k": "grp", "n": 10, "each": 3, "c": "g", "names": "10%"}],
+    ["Take 1 group of 3 tens: 10%. Then make half of it: 1 ten and 5 ones. That is 5%.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3}, {"T": 1, "O": 5}]}],
+    ["Push the 2 groups together. Count the tens and the ones: 15%.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 3}, {"T": 1, "O": 5}]}, {"k": "eq", "rows": ["15% = ?"]}]]
+   ],
+   "see": [
+    ["Draw a bar for 300. Cut it into 10 equal parts.", {"k": "bar", "rows": [{"n": [10, 30, "30", "o"], "top": "300", "shade": 0}]}],
+    ["Color 1 part. 10% is 300 ÷ 10 = 30.", {"k": "bar", "rows": [{"n": [10, 30, "30", "o"], "top": "300", "under": [[0, 0, "10%"]], "shade": 1}]}],
+    ["Cut the next part in half. 5% is 30 ÷ 2 = 15.", {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [15, "15", "g"], [15, "15", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"]], "top": "300", "under": [[1, 1, "5%"]]}]}],
+    ["So put 10% and 5% together. Write 15% of 300.", {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [15, "15", "g"], [15, "15", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"], [30, "30", "w"]], "top": "300", "under": [[0, 1, "15% = ?"]]}]}]
+   ]
+  },
+  "fill": ["45"]
+ },
+ "youdo-6": {
+  "goal": "We find: how much is left to pay.",
+  "steps": [
+   "10% of QR 1,200: 1,200 ÷ 10 = 120.",
+   "60% is 6 parts: 6 × 120 = 720.",
+   "15% is 10% and 5%: 120 + 60 = 180.",
+   "Paid: 720 + 180 = 900.",
+   "So 60% = QR 720 and 15% = QR 180. Left: 1,200 − 900 = QR 300."
+  ],
+  "why": "60% and 15% make 75% paid. The other 25% is left.",
+  "say": [
+   "60% is QR 720.",
+   "15% is QR 180.",
+   "QR 300 is left."
+  ],
+  "answer": "60% = QR 720. 15% = QR 180. QR 300 is left to pay.",
+  "pic": {
+   "fp": "1ae98i7",
+   "make": [
+    ["Make QR 1,200 in 10 equal piles of QR 120. Each pile is 10%.", {"k": "grp", "n": 10, "each": 1, "t": "120", "as": "txt", "names": "10%"}],
+    ["March: pay 60%. Give 6 piles.", {"k": "grp", "n": 10, "each": 1, "t": "120", "as": "txt", "names": ["March", "March", "March", "March", "March", "March", "10%", "10%", "10%", "10%"]}],
+    ["April: pay 15%. Give 1 pile and half of the next pile: 60.", {"k": "grp", "n": 10, "each": 1, "t": ["120", "120", "120", "120", "120", "120", "120", "60 + 60", "120", "120"], "as": "txt", "names": ["March", "March", "March", "March", "March", "March", "April", "half April", "10%", "10%"]}],
+    ["Look at the money that is not paid. Count it.", {"k": "grp", "n": 10, "each": 1, "t": ["paid", "paid", "paid", "paid", "paid", "paid", "paid", "60", "120", "120"], "ring": [7, 8, 9], "as": "txt", "names": ["March", "March", "March", "March", "March", "March", "April", "left", "left", "left"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 1,200, 60% and 15%.", {"k": "story", "nums": ["QR 1,200", "60%", "15%"], "q": "How much is left to pay?"}],
+    ["Draw a bar for QR 1,200 in 10 equal parts. 10% is 1,200 ÷ 10 = 120.", {"k": "bar", "rows": [{"n": [10, 120, "120", "o"], "top": "QR 1,200", "shade": 0}]}],
+    ["March: 60% is 6 parts. 6 × 120 = 720. Cross them out.", {"k": "bar", "rows": [{"parts": [[120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "w"], [120, "120", "w"], [120, "120", "w"], [120, "120", "w"]], "top": "QR 1,200", "under": [[0, 5, "60% = 720"]]}]}],
+    ["April: 15% is 1 part and half a part. 120 + 60 = 180. Cross them out.", {"k": "bar", "rows": [{"parts": [[120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "g", "x"], [60, "60", "g", "x"], [60, "60", "w"], [120, "120", "w"], [120, "120", "w"]], "top": "QR 1,200", "under": [[0, 5, "60% = 720"], [6, 7, "15% = 180"]]}]}],
+    ["So write how much is in the parts that are left.", {"k": "bar", "rows": [{"parts": [[120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "o", "x"], [120, "120", "g", "x"], [60, "60", "g", "x"], [60, "", "w"], [120, "", "w"], [120, "", "w"]], "top": "QR 1,200", "under": [[0, 7, "paid"], [8, 10, "?"]]}]}]
+   ]
+  },
+  "fill": ["300"]
+ },
+ "exit-0": {
+  "goal": "We find: 30% of 600 and 75% of 320.",
+  "steps": [
+   "10% of 600 is 60. 30% is 3 parts: 3 × 60 = 180.",
+   "25% of 320 is 80. 75% is 3 parts: 3 × 80 = 240.",
+   "So 30% of 600 = 180. 75% of 320 = 240."
+  ],
+  "why": "30% is 3 tens of percent; 75% is 3 quarters.",
+  "say": [
+   "30% of 600 is 180.",
+   "75% of 320 is 240."
+  ],
+  "answer": "30% of 600 = 180. 75% of 320 = 240.",
+  "note": "Exit answer key is empty; 180 and 240 are worked out (the guide: 10% × 3, 25% × 3).",
+  "keep": [[{"k": "bar", "rows": [{"lab": "", "parts": [[1, "60", "b"], [1, "60", "b"], [1, "60", "b"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"]], "top": "600", "under": [[0, 2, "30% = 3 × 60"]]}]}, {"k": "eq", "rows": ["10% of 600 = 60", "3 × 60 = 180"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "80", "b"], [1, "80", "b"], [1, "80", "b"], [1, "80", "w"]], "top": "320", "under": [[0, 2, "75% = 3 × 80"]]}]}, {"k": "eq", "rows": ["25% of 320 = 80", "3 × 80 = 240"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "60", "b"], [1, "60", "b"], [1, "60", "b"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"], [1, "60", "w"]], "top": "600", "under": [[0, 2, "180"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "80", "b"], [1, "80", "b"], [1, "80", "b"], [1, "80", "w"]], "top": "320", "under": [[0, 2, "240"]]}]}, {"k": "gk", "p": [["eq", "30% of 600 = {b:180}", 30], ["eq", "75% of 320 = {b:240}", 30]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 99% of 6,000.",
+  "steps": [
+   "1% is 1 of 100 parts: 6,000 ÷ 100 = 60.",
+   "99% is the whole take away 1%.",
+   "6,000 − 60 = 5,940.",
+   "So 1% = 60. 99% = 5,940."
+  ],
+  "why": "100% − 1% = 99%, so take 60 from 6,000.",
+  "say": [
+   "1% is 60.",
+   "99% is 100% − 1%.",
+   "6,000 − 60 = 5,940."
+  ],
+  "answer": "1% = 60. 99% = 5,940.",
+  "note": "Exit answer key is empty; 60 and 5,940 are worked out (the guide: find 1%, subtract).",
+  "keep": [[{"k": "sq100", "n": 1}, {"k": "gk", "p": [["eq", "1%: 6,000 ÷ 100 = {b:60}", 32]]}], {"k": "bar", "rows": [{"lab": "", "parts": [[84, "?", "b"], [16, "60", "g"]], "top": "100% = 6,000", "under": [[0, 0, "99%"], [1, 1, "1%"]]}]}, {"k": "col", "op": "−", "rows": ["6,000", "60"], "ans": "?"}, [{"k": "bar", "rows": [{"lab": "", "parts": [[84, "5,940", "b"], [16, "60", "g"]], "top": "100% = 6,000", "under": [[0, 0, "99%"], [1, 1, "1%"]]}]}, {"k": "gk", "p": [["eq", "6,000 ÷ 100 = {b:60}", 34], ["eq", "6,000 − 60 = {b:5,940}", 34]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 5% of 400.",
+  "steps": [
+   "10% of 400: 400 ÷ 10 = 40.",
+   "5% is half of 10%.",
+   "So 40 ÷ 2 = 20. 5% of 400 = 20."
+  ],
+  "why": "2 groups of 5% make 10%. That is why we halve 10%.",
+  "say": [
+   "10% is 40.",
+   "5% is half of that.",
+   "5% is 20."
+  ],
+  "answer": "5% of 400 = 20.",
+  "pic": {
+   "fp": "k7cjj5",
+   "make": [
+    ["Take a paper strip. Write 400 on it. That is 100%.", {"k": "bar", "rows": [{"parts": [[400, "400", "w"]], "top": "100%"}]}],
+    ["Fold it into 10 equal parts. Each part is 10%: 40.", {"k": "bar", "rows": [{"n": [10, 40, "40", "o"], "top": "100%", "under": [[0, 0, "10%"]], "shade": 0}]}],
+    ["Fold the first part in half. Each half is 5%. How much is on each half?", {"k": "bar", "rows": [{"parts": [[20, "", "o"], [20, "", "g"], [40, "40", "w"], [40, "40", "w"], [40, "40", "w"], [40, "40", "w"], [40, "40", "w"], [40, "40", "w"], [40, "40", "w"], [40, "40", "w"], [40, "40", "w"]], "top": "100%", "under": [[0, 1, "10%"]]}]}]
+   ],
+   "see": [
+    ["The hundred square is 400. That is 100%.", {"k": "sq100", "n": 0, "names": ["100% = 400"]}],
+    ["10% is 1 column of 10 squares: 400 ÷ 10 = 40.", {"k": "sq100", "n": 10, "names": ["10% = 40"]}],
+    ["5% is 5 squares. That is half of the column.", {"k": "sq100", "n": 5, "names": ["5% is half of 40"], "n2": 5}],
+    ["So find half of 40. Write 5% of 400.", {"k": "sq100", "n": 5, "names": ["5% = ?"]}]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "youdo-2": {
+  "goal": "We find: 30% of 90.",
+  "steps": [
+   "Draw a bar for 90 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 90 ÷ 10 = 9.",
+   "30% is 3 parts: 3 × 9 = 27.",
+   "So 10% of 90 = 9. 30% of 90 = 27."
+  ],
+  "why": "10% is 9, and 30% is 3 parts: 3 × 9 = 27.",
+  "say": [
+   "10%: 90 ÷ 10 = 9.",
+   "3 parts: 3 × 9 = 27.",
+   "30% of 90 is 27."
+  ],
+  "answer": "10% of 90 = 9. 30% of 90 = 27."
+ },
+ "youdo-4": {
+  "goal": "We find: 55% of 1,000, and circle it.",
+  "steps": [
+   "50% is half: 1,000 ÷ 2 = 500.",
+   "10% is 1,000 ÷ 10 = 100. 5% is half of 10%: 100 ÷ 2 = 50.",
+   "55% is 50% and 5% together.",
+   "So 500 + 50 = 550. Circle b) 550."
+  ],
+  "why": "50% and 5% together make 55%.",
+  "say": [
+   "50% is 500.",
+   "5% is 50.",
+   "55% is 550."
+  ],
+  "answer": "55% of 1,000 is b) 550.",
+  "pic": {
+   "fp": "pmvzb8",
+   "make": [
+    ["Take 10 counters of 100. That is 1,000. Each counter is 10%.", {"k": "grp", "n": 10, "each": 1, "t": "100", "as": "txt", "names": "10%"}],
+    ["Take 5 counters. That is 50%.", {"+": 1, "ring": [0, 1, 2, 3, 4]}],
+    ["Exchange the next counter for 10 tens. Half of them is 5%: 5 tens.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 10}], "add": {"T": 5}}, {"k": "eq", "rows": ["5% = 5 tens"]}]],
+    ["Put 5 hundreds and 5 tens in the chart. Read the number.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 5}]}, {"k": "eq", "rows": ["55% = ?"]}]]
+   ],
+   "see": [
+    ["The hundred square is 1,000. Each small square is 1%: 1,000 ÷ 100 = 10.", {"k": "sq100", "n": 0, "names": ["100% = 1,000"]}],
+    ["Color half: 50%. That is 1,000 ÷ 2 = 500.", {"k": "sq100", "n": 50, "names": ["50% = 500"]}],
+    ["Color 5 more squares: 5%. That is 5 × 10 = 50.", {"k": "sq100", "n": 50, "names": ["5% more = 50"], "n2": 5}],
+    ["So add the 2 colored parts. Circle your total.", [{"k": "sq100", "n": 50, "names": ["55% = ?"], "n2": 5}, {"k": "cards", "items": ["a) 55", "b) 550", "c) 5,500", "d) 505"]}]]
+   ]
+  },
+  "fill": ["550"]
+ },
+ "youdo-5": {
+  "goal": "We find: why Dana is right about 5%.",
+  "steps": [
+   "5% + 5% = 10%.",
+   "10% has 2 equal parts of 5%.",
+   "Test it: 10% of 400 is 40, and 40 ÷ 2 = 20 is 5%.",
+   "So 5% is half of 10%. Dana can find 10% and halve it."
+  ],
+  "why": "2 equal parts of 5% make 10%.",
+  "say": [
+   "5% + 5% = 10%.",
+   "5% is half of 10%.",
+   "Dana is right."
+  ],
+  "answer": "5% is half of 10%, so Dana can find 10% and halve it.",
+  "pic": {
+   "fp": "1xfn275",
+   "make": [
+    ["Take a paper strip. Fold it into 10 equal parts. Each part is 10%.", {"k": "bar", "rows": [{"n": [10, 10, "10%", "o"], "top": "100%", "shade": 0}]}],
+    ["Fold every part into 2 equal parts. Each small part is 5%.", {"k": "frac", "items": [[1, 10, null, "o", 2]]}],
+    ["Look at one 10% part. How many 5% parts fit in it?", {"k": "bar", "rows": [{"parts": [[5, "5%", "o"], [5, "5%", "g"], [10, "10%", "w"], [10, "10%", "w"], [10, "10%", "w"], [10, "10%", "w"], [10, "10%", "w"], [10, "10%", "w"], [10, "10%", "w"], [10, "10%", "w"], [10, "10%", "w"]], "top": "100%", "under": [[0, 1, "10%"]]}]}]
+   ],
+   "see": [
+    ["Color 10% of a hundred square. That is 10 squares.", {"k": "sq100", "n": 10, "names": ["10%"]}],
+    ["Use 2 colors: 5% orange and 5% green. The 2 parts are equal.", {"k": "sq100", "n": 5, "names": ["5% and 5%"], "n2": 5}],
+    ["Try it with 400. 10% is 40. Cut it into 2 equal parts: 40 ÷ 2 = 20.", {"k": "bar", "rows": [{"parts": [[40, "40", "o"]], "lab": "10%"}, {"parts": [[20, "20", "o"], [20, "20", "g"]], "lab": "5%, 5%"}]}],
+    ["So write how much of 10% each 5% part is.", {"k": "bar", "rows": [{"parts": [[5, "5%", "o"], [5, "5%", "g"]], "top": "10%", "under": [[0, 0, "? of 10%"]]}]}]
+   ]
+  },
+  "fill": ["half"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is 20% of 10 equal to 10% of 20?",
+  "steps": [
+   "20% of 10: 10% is 10 ÷ 10 = 1. 20% is 2 parts: 2 × 1.",
+   "10% of 20 is 1 of 10 equal parts: 20 ÷ 10.",
+   "Work out both and compare.",
+   "So 2 × 1 = 2 and 20 ÷ 10 = 2. Circle True, because both are 2."
+  ],
+  "why": "2 groups of 1 and 1 group of 2 are the same amount.",
+  "say": [
+   "20% of 10 is 2.",
+   "10% of 20 is 2.",
+   "It is true."
+  ],
+  "answer": "True, because 20% of 10 = 2 and 10% of 20 = 2.",
+  "pic": {
+   "fp": "y58abn",
+   "make": [
+    ["Take 10 cubes. Each cube is 1 of 10 equal parts: 10%.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "c1": "o", "on": 0}],
+    ["Take 2 cubes. That is 20% of 10.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "c1": "o", "on": 2, "hc": [0, 1]}],
+    ["Now take 20 cubes. Make 10 equal groups. Take 1 group: 10% of 20.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "c1": "g", "hc": [0]}],
+    ["Put your 2 groups next to each other. Do they have the same number of cubes?", {"k": "grp", "n": 2, "each": 1, "t": "?", "as": "txt", "names": ["20% of 10", "10% of 20"]}]
+   ],
+   "see": [
+    ["Draw a bar for 10. Cut it into 10 equal parts. Each part is 10%.", {"k": "bar", "rows": [{"n": [10, 1, "", "o"], "lab": "10", "shade": 0}]}],
+    ["20% is 2 parts. Color 2 parts.", {"k": "bar", "rows": [{"n": [10, 1, "", "o"], "lab": "10", "under": [[0, 1, "20%"]], "shade": 2}]}],
+    ["Draw a bar for 20, two times as long. Cut it into 10 equal parts. Color 1 part: 10%.", {"k": "bar", "rows": [{"n": [10, 1, "", "o"], "lab": "10", "under": [[0, 1, "20%"]], "shade": 2}, {"n": [10, 2, "", "g"], "lab": "20", "under": [[0, 0, "10%"]], "shade": 1}]}],
+    ["So compare the 2 colored parts. Are they the same length? Circle True or False.", {"+": 1}]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: 3 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 3 tenths = 0.3."
+  ],
+  "why": "3 tenths is 3 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "3 tenths is 0.3."
+  ],
+  "answer": "3 tenths = 0.3."
+ },
+ "pre-2": {
+  "goal": "We find: 20% of 500.",
+  "steps": [
+   "Draw a bar for 500 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 500 ÷ 10 = 50.",
+   "20% is 2 parts: 2 × 50 = 100.",
+   "So 20% of 500 is 100."
+  ],
+  "why": "20% is 2 groups of 10%, and 10% of 500 is 50.",
+  "say": [
+   "10% of 500 is 50.",
+   "20% is 2 parts.",
+   "2 × 50 = 100."
+  ],
+  "answer": "20% of 500 is 100."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 45 = .",
+  "steps": [
+   "Write 45 with 6 under the ones.",
+   "Ones: 5 × 6 = 30. Write 0, exchange 3 tens.",
+   "Tens: 4 × 6 + 3 = 27. Write 27.",
+   "So 6 × 45 = 270."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "6 × 45 = 270."
+  ],
+  "answer": "6 × 45 = 270."
+ },
+ "warm-2": {
+  "goal": "We find: the blue cubes for 10 red cubes.",
+  "steps": [
+   "Ratio table: 2 red cubes, 3 blue cubes.",
+   "10 red cubes: 10 ÷ 2 = 5 groups. Write × 5.",
+   "Do the same to the blue cubes: × 5.",
+   "So there are 3 × 5 = 15 blue cubes."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 2 red, 3 blue.",
+   "10 red is 5 groups.",
+   "15 blue cubes."
+  ],
+  "answer": "15 blue cubes."
+ },
+ "warm-3": {
+  "goal": "We find: which number is larger, 3.6 or 3.06.",
+  "steps": [
+   "The ones are the same: 3 and 3.",
+   "3.6 has 6 tenths. 3.06 has 0 tenths.",
+   "So circle a) 3.6. It is larger."
+  ],
+  "why": "When the ones are the same, the tenths decide.",
+  "say": [
+   "The ones are the same.",
+   "6 tenths is more than 0 tenths.",
+   "3.6 is larger."
+  ],
+  "answer": "3.6 is larger than 3.06.",
+  "pic": {
+   "fp": "azhrgg",
+   "see": [
+    ["Write 3.6 and 3.06 in the chart. Look at the ones. Both have 3 ones.", {"k": "pv", "cols": "O . t h", "rows": ["3.6", "3.06"], "hl": ["O"]}],
+    ["Now look at the tenths: 6 tenths and 0 tenths.", {"+": 1, "hl": ["t"]}],
+    ["So circle the number that is farther to the right on the number line.", {"k": "line", "lo": 3, "hi": 4, "step": 0.1, "lab": 0.5, "pts": [[3.06, "3.06", "o"], [3.6, "3.6", "g"]]}]
+   ]
+  }
+ }
+}

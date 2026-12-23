@@ -1,0 +1,511 @@
+{
+ "warm-1": {
+  "goal": "We decide: which numbers are factors of 12?",
+  "steps": [
+   "Try each number. Does it divide 12 with no remainder?",
+   "3: 3 × 4 = 12. Yes.",
+   "5: 12 ÷ 5 leaves a remainder. No.",
+   "6: 6 × 2 = 12. Yes.",
+   "8: 12 ÷ 8 leaves a remainder. No.",
+   "So circle 3 and 6."
+  ],
+  "why": "3 × 4 = 12 and 6 × 2 = 12. The others leave a remainder.",
+  "say": [
+   "A factor leaves no remainder.",
+   "Try each number with 12.",
+   "Circle 3 and 6."
+  ],
+  "answer": "3 and 6 are factors of 12.",
+  "pic": {
+   "fp": "nisnj3",
+   "see": [
+    ["Put 12 dots in rows of 3. Then try rows of 5. Is the last row full?", [{"k": "arr", "r": 4, "c": 3, "on": 12, "side": "3s"}, {"k": "arr", "r": 3, "c": 5, "on": 12, "side": "5s"}]],
+    ["Try rows of 6. Then try rows of 8. Is the last row full?", [{"k": "arr", "r": 2, "c": 6, "on": 12, "side": "6s"}, {"k": "arr", "r": 2, "c": 8, "on": 12, "side": "8s"}]],
+    ["So circle the numbers that make full rows.", {"k": "cards", "items": ["3", "5", "6", "8"]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: 2 km 80 m = ? m.",
+  "steps": [
+   "Split it: 2 km and 80 m.",
+   "1 km = 1,000 m, so 2 km = 2,000 m.",
+   "So 2 km 80 m = 2,000 + 80 = 2,080 m."
+  ],
+  "why": "2 km is 2,000 m, and 80 m more makes 2,080 m.",
+  "say": [
+   "Split it.",
+   "2 km = 2,000 m.",
+   "Join: 2,080 m."
+  ],
+  "answer": "2 km 80 m = 2,080 m."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "exit-1": {
+  "goal": "We find: where to draw brackets so 5 + 5 × 5 = 50.",
+  "steps": [
+   "Without brackets: 5 × 5 = 25, then 5 + 25 = 30.",
+   "Try brackets round 5 + 5: (5 + 5) × 5.",
+   "10 × 5 = 50.",
+   "So (5 + 5) × 5 = 50."
+  ],
+  "why": "Brackets tell us to add first.",
+  "say": [
+   "(5 + 5) × 5.",
+   "10 × 5 = 50."
+  ],
+  "answer": "(5 + 5) × 5 = 50.",
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "eq", "rows": ["5 + [5 × 5]", "5 + 25 = 30   ✗ not 50"]}, {"k": "eq", "rows": ["[(5 + 5)] × 5 = ?"]}, {"k": "eq", "rows": ["(5 + 5) × 5", "10 × 5 = 50   ✓"]}, {"k": "gk", "p": [["eq", "{b:(5 + 5)} × 5 = 50", 36]]}]
+ },
+ "ido-1": {
+  "goal": "We find: 2 + 5 × 2. × is higher on the pyramid than +.",
+  "steps": [
+   "× has greater priority than +.",
+   "Step 1: 5 × 2 = 10.",
+   "Step 2: 2 + 10 = 12.",
+   "So 5 × 2 = 10 and 2 + 10 = 12."
+  ],
+  "why": "We multiply first, then add.",
+  "say": [
+   "5 × 2 = 10.",
+   "2 + 10 = 12."
+  ],
+  "answer": "5 × 2 = 10, 2 + 10 = 12."
+ },
+ "pre-0": {
+  "goal": "We decide: which calculation matches 2 rows of 4 counters?",
+  "steps": [
+   "Count the rows: 2.",
+   "Count in each row: 4.",
+   "2 rows of 4 is 2 × 4 = 8.",
+   "So circle 2 × 4."
+  ],
+  "why": "An array is rows × the number in each row.",
+  "say": [
+   "2 rows of 4.",
+   "It is 2 × 4 = 8."
+  ],
+  "answer": "2 × 4 (2 rows of 4 = 8)."
+ },
+ "pre-1": {
+  "goal": "We find: 5 × 4, then add 4 more.",
+  "steps": [
+   "Build 5 rows of 4: count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "5 × 4 = 20.",
+   "Add 4 more: 20 + 4 = 24.",
+   "So there are 24."
+  ],
+  "why": "5 × 4 + 4 = 24. It is the same as 6 × 4.",
+  "say": [
+   "5 × 4 = 20.",
+   "20 + 4 = 24."
+  ],
+  "answer": "24."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Lulwa right that 10 + 6 × 2 = 32? We add brackets to make 32.",
+  "steps": [
+   "× has priority: 6 × 2 = 12.",
+   "Then 10 + 12 = 22, not 32.",
+   "Lulwa added first. Brackets do that: (10 + 6) × 2.",
+   "16 × 2 = 32.",
+   "So circle No. 10 + 6 × 2 = 22, and (10 + 6) × 2 = 32."
+  ],
+  "why": "Brackets change the order, so they change the value.",
+  "say": [
+   "6 × 2 = 12.",
+   "10 + 12 = 22, not 32.",
+   "Lulwa is not right."
+  ],
+  "answer": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 18 − 2 × 6 = 96 true or false?",
+  "steps": [
+   "× comes before −.",
+   "2 × 6 = 12.",
+   "18 − 12 = 6.",
+   "6 is not 96.",
+   "So circle False. 18 − 2 × 6 = 6."
+  ],
+  "why": "Doing 18 − 2 first gives 16 × 6 = 96, the wrong order.",
+  "say": [
+   "2 × 6 = 12.",
+   "18 − 12 = 6, not 96.",
+   "It is false."
+  ],
+  "answer": "False. 2 × 6 = 12, 18 − 12 = 6."
+ },
+ "youdo-5": {
+  "goal": "We decide: which calculation matches the counters? We work it out.",
+  "steps": [
+   "Count the rows: 4.",
+   "Look at one row: 1 yellow and 2 blue. That is 1 + 2 = 3.",
+   "4 rows of (1 + 2): 4 × (1 + 2).",
+   "Work it out: 4 × 3 = 12.",
+   "So circle b) 4 × (1 + 2) = 12."
+  ],
+  "why": "The brackets keep each row together: 4 rows of 3.",
+  "say": [
+   "4 rows of 3.",
+   "4 × (1 + 2) = 12.",
+   "I circle b."
+  ],
+  "answer": "b) 4 × (1 + 2) = 12."
+ },
+ "warm-2": {
+  "goal": "We find: 3,000 − 1,275 = .",
+  "steps": [
+   "Write 3,000 over 1,275. Ones: 0 is less than 5.",
+   "There are no tens or hundreds. Exchange 1 thousand for 10 hundreds.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 7 = 2.",
+   "Hundreds: 9 − 2 = 7. Thousands: 2 − 1 = 1.",
+   "So 3,000 − 1,275 = 1,725."
+  ],
+  "why": "There are no tens or hundreds, so we exchange 1 thousand first. The number keeps its value.",
+  "say": [
+   "No tens or hundreds? Exchange first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "3,000 − 1,275 = 1,725."
+  ],
+  "answer": "3,000 − 1,275 = 1,725."
+ },
+ "exit-0": {
+  "goal": "We find: 25 + 9 × 13.",
+  "steps": [
+   "× comes before +. Multiply first.",
+   "9 × 13 = 117.",
+   "Then add 25 and 117.",
+   "So 25 + 117 = 142. 25 + 9 × 13 = 142."
+  ],
+  "why": "× and ÷ come before + and −. We multiply 9 × 13 first.",
+  "say": [
+   "Multiply before you add.",
+   "9 × 13 = 117.",
+   "25 + 117 = 142."
+  ],
+  "answer": "25 + 9 × 13 = 142.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["25 + [9 × 13] = ?"]}, {"k": "eq", "rows": ["25 + [9 × 13]", "9 × 13 = 117"]}, {"k": "eq", "rows": ["25 + 117 = ?"]}, [{"k": "eq", "rows": ["25 + 117 = 142"]}, {"k": "gk", "p": [["eq", "25 + 9 × 13 = {b:142}", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many apples Dhiyab has.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 6, 5 and 1.",
+   "Each bag has 5 + 1 apples. The story is 6 × (5 + 1).",
+   "Work out 5 + 1 first. It is inside the ( ): 6.",
+   "Then multiply 6 by 6.",
+   "So 6 × 6 = 36. There are 36 apples."
+  ],
+  "why": "Each of the 6 bags gets 1 more apple. 6 × 5 + 1 would add only 1 apple.",
+  "say": [
+   "Each bag gets 1 more.",
+   "Brackets come first.",
+   "5 + 1 = 6.",
+   "6 × 6 = 36."
+  ],
+  "answer": "6 × (5 + 1) = 36. There are 36 apples."
+ },
+ "pre-2": {
+  "goal": "We find: 8 − 3 + 2.",
+  "steps": [
+   "− and + are on the same level. Go from left to right.",
+   "Start on the left: 8 − 3 = 5.",
+   "Then add 5 and 2.",
+   "So 5 + 2 = 7. 8 − 3 + 2 = 7."
+  ],
+  "why": "+ and − are on the same level. We work from left to right.",
+  "say": [
+   "Same level: left to right.",
+   "8 − 3 = 5.",
+   "5 + 2 = 7."
+  ],
+  "answer": "8 − 3 + 2 = 7."
+ },
+ "wedo-0": {
+  "goal": "We find: 3 × (2 + 1).",
+  "steps": [
+   "The signs are × and +. There are brackets.",
+   "Brackets first: step 1 is 2 + 1.",
+   "Step 1: 2 + 1 = 3.",
+   "Step 2: multiply 3 by 3.",
+   "So step 2: 3 × 3 = 9. 3 × (2 + 1) = 9."
+  ],
+  "why": "Brackets come first in the order, then × and ÷, then + and −.",
+  "say": [
+   "Brackets come first.",
+   "2 + 1 = 3.",
+   "3 × 3 = 9."
+  ],
+  "answer": "Step 1: 2 + 1 = 3. Step 2: 3 × 3 = 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, [{"k": "eq", "rows": ["3 × [(2 + 1)]"]}, {"k": "eq", "rows": [["step 1: 2 + 1"]], "size": 32}], {"k": "eq", "rows": ["3 × [(2 + 1)]", "2 + 1 = 3"]}, {"k": "eq", "rows": ["3 × (2 + 1)", "3 × 3 = ?"]}, {"k": "eq", "rows": ["3 × 3 = 9", "3 × (2 + 1) = 9"]}],
+  "makePics": [{"k": "gk", "p": [["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "b"]]}]]}, {"k": "gk", "p": [["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "b"]]}], ["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "b"]]}], ["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "b"]]}]]}, [{"k": "gk", "p": [["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "b"]]}], ["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "b"]]}], ["grid", 3, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "b"]]}]]}, {"k": "eq", "rows": ["? cubes"]}]]
+ },
+ "wedo-1": {
+  "goal": "We find: 20 − 12 ÷ 4.",
+  "steps": [
+   "The signs are − and ÷. There are no brackets.",
+   "÷ comes before −: step 1 is 12 ÷ 4.",
+   "Step 1: 12 ÷ 4 = 3.",
+   "Step 2: take 3 away from 20.",
+   "So step 2: 20 − 3 = 17. 20 − 12 ÷ 4 = 17."
+  ],
+  "why": "× and ÷ come before + and −. We divide first.",
+  "say": [
+   "÷ comes before −.",
+   "12 ÷ 4 = 3.",
+   "20 − 3 = 17."
+  ],
+  "answer": "Step 1: 12 ÷ 4 = 3. Step 2: 20 − 3 = 17.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, [{"k": "eq", "rows": ["20 − [12 ÷ 4]"]}, {"k": "eq", "rows": [["step 1: 12 ÷ 4"]], "size": 32}], {"k": "eq", "rows": ["20 − [12 ÷ 4]", "12 ÷ 4 = 3"]}, {"k": "eq", "rows": ["20 − 12 ÷ 4", "20 − 3 = ?"]}, {"k": "eq", "rows": ["20 − 3 = 17", "20 − 12 ÷ 4 = 17"]}],
+  "makePics": [{"k": "grp", "n": 4, "each": 3, "as": "cube", "ring": [0]}, {"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 3}, [{"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 3}, {"k": "eq", "rows": ["? cubes"]}]]
+ },
+ "wedo-3": {
+  "goal": "We find: 10 − 3 + 4.",
+  "steps": [
+   "The signs are − and +. There are no brackets.",
+   "− and + are on the same level. Go from left to right.",
+   "Step 1: 10 − 3 = 7.",
+   "Step 2: add 7 and 4.",
+   "So step 2: 7 + 4 = 11. 10 − 3 + 4 = 11."
+  ],
+  "why": "+ and − are on the same level. We work from left to right.",
+  "say": [
+   "Same level: left to right.",
+   "10 − 3 = 7.",
+   "7 + 4 = 11."
+  ],
+  "answer": "Step 1: 10 − 3 = 7. Step 2: 7 + 4 = 11.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, [{"k": "eq", "rows": ["[10 − 3] + 4"]}, {"k": "eq", "rows": [["step 1: 10 − 3"]], "size": 32}], {"k": "eq", "rows": ["[10 − 3] + 4", "10 − 3 = 7"]}, {"k": "eq", "rows": ["10 − 3 + 4", "7 + 4 = ?"]}, {"k": "eq", "rows": ["7 + 4 = 11", "10 − 3 + 4 = 11"]}],
+  "makePics": [{"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, {"k": "gk", "p": [["grid", 11, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"], [10, 0, "r"]]}]]}, [{"k": "gk", "p": [["grid", 11, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"], [10, 0, "r"]]}]]}, {"k": "eq", "rows": ["? cubes"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: 4 + 3 × 5.",
+  "steps": [
+   "The signs are + and ×. There are no brackets.",
+   "× comes before +: step 1 is 3 × 5.",
+   "Step 1: 3 × 5 = 15.",
+   "Step 2: add 4 and 15.",
+   "So step 2: 4 + 15 = 19. 4 + 3 × 5 = 19."
+  ],
+  "why": "× comes before +. Here we do not go left to right.",
+  "say": [
+   "× comes before +.",
+   "3 × 5 = 15.",
+   "4 + 15 = 19."
+  ],
+  "answer": "Step 1: 3 × 5 = 15. Step 2: 4 + 15 = 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, [{"k": "eq", "rows": ["4 + [3 × 5]"]}, {"k": "eq", "rows": [["step 1: 3 × 5"]], "size": 32}], {"k": "eq", "rows": ["4 + [3 × 5]", "3 × 5 = 15"]}, {"k": "eq", "rows": ["4 + 3 × 5", "4 + 15 = ?"]}, {"k": "eq", "rows": ["4 + 15 = 19", "4 + 3 × 5 = 19"]}],
+  "makePics": [{"k": "grp", "n": 3, "each": 5, "as": "cube"}, [{"k": "grp", "n": 3, "each": 5, "as": "cube"}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "c1": "r"}], [{"k": "grp", "n": 3, "each": 5, "as": "cube"}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "c1": "r"}, {"k": "eq", "rows": ["? cubes"]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 45 ÷ (17 − 8).",
+  "steps": [
+   "The signs are ÷ and −. There are brackets.",
+   "Brackets first: step 1 is 17 − 8.",
+   "Step 1: 17 − 8 = 9.",
+   "Step 2: divide 45 by 9.",
+   "So step 2: 45 ÷ 9 = 5. 45 ÷ (17 − 8) = 5."
+  ],
+  "why": "Brackets come first. The ÷ waits until 17 − 8 is one number.",
+  "say": [
+   "Brackets come first.",
+   "17 − 8 = 9.",
+   "45 ÷ 9 = 5."
+  ],
+  "answer": "Step 1: 17 − 8 = 9. Step 2: 45 ÷ 9 = 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, [{"k": "eq", "rows": ["45 ÷ [(17 − 8)]"]}, {"k": "eq", "rows": [["step 1: 17 − 8"]], "size": 32}], {"k": "eq", "rows": ["45 ÷ [(17 − 8)]", "17 − 8 = 9"]}, {"k": "eq", "rows": ["45 ÷ (17 − 8)", "45 ÷ 9 = ?"]}, {"k": "eq", "rows": ["45 ÷ 9 = 5", "45 ÷ (17 − 8) = 5"]}],
+  "makePics": [{"k": "arr", "r": 1, "c": 17, "as": "cube", "xo": 8}, {"k": "grp", "n": 9, "each": 5, "as": "cube", "ring": [0]}, [{"k": "grp", "n": 9, "each": 5, "as": "cube", "ring": [0]}, {"k": "eq", "rows": ["? cubes in 1 cup"]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: (4 + 3) × 5.",
+  "steps": [
+   "The signs are + and ×. There are brackets.",
+   "Brackets first: step 1 is 4 + 3.",
+   "Step 1: 4 + 3 = 7.",
+   "Step 2: multiply 7 by 5.",
+   "So step 2: 7 × 5 = 35. (4 + 3) × 5 = 35."
+  ],
+  "why": "Brackets come first. We add 4 + 3 before we multiply.",
+  "say": [
+   "Brackets come first.",
+   "4 + 3 = 7.",
+   "7 × 5 = 35."
+  ],
+  "answer": "Step 1: 4 + 3 = 7. Step 2: 7 × 5 = 35.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, [{"k": "eq", "rows": ["[(4 + 3)] × 5"]}, {"k": "eq", "rows": [["step 1: 4 + 3"]], "size": 32}], {"k": "eq", "rows": ["[(4 + 3)] × 5", "4 + 3 = 7"]}, {"k": "eq", "rows": ["(4 + 3) × 5", "7 × 5 = ?"]}, {"k": "eq", "rows": ["7 × 5 = 35", "(4 + 3) × 5 = 35"]}],
+  "makePics": [{"k": "gk", "p": [["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}]]}, {"k": "gk", "p": [["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}]]}, [{"k": "gk", "p": [["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}]]}, {"k": "eq", "rows": ["? cubes"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: how many stickers are left, with one calculation.",
+  "steps": [
+   "Start with 35. 3 friends get 7 each: 3 × 7.",
+   "One calculation: 35 − 3 × 7.",
+   "Multiply first: 3 × 7 = 21.",
+   "So 35 − 21 = 14. Amna has 14 stickers left."
+  ],
+  "why": "We multiply before we subtract. No brackets are needed.",
+  "say": [
+   "3 groups of 7 is 21.",
+   "Multiply first, then subtract."
+  ],
+  "answer": "35 − 3 × 7 = 14. Amna has 14 stickers left.",
+  "pic": {
+   "fp": "cn0bob",
+   "make": [
+    ["Take 35 counters for the stickers. Put them in rows of 7.", {"k": "arr", "r": 5, "c": 7, "as": "dot"}],
+    ["Each friend gets 7. Give away 3 rows, one for each friend.", {"k": "arr", "r": 5, "c": 7, "as": "dot", "xo": 21}],
+    ["Count the counters that are left.", {"k": "arr", "r": 5, "c": 7, "xo": 21}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 35, 3 and 7.", {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"}],
+    ["Draw a bar for 35 stickers. Cut off 7 for each of the 3 friends.", {"k": "bar", "rows": [{"top": "35", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"], [14, "?", "w"]], "under": [[0, 2, "3 friends"]]}]}],
+    ["The friends get 3 groups of 7. Write 3 × 7. It is worked out first: 21.", {"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o"], [14, "?", "w"]]}]}],
+    ["So write one calculation: the start, take away the groups. Then find how many are left.", [{"k": "bar", "rows": [{"top": "35", "parts": [[21, "21", "o", "x"], [14, "?", "w"]]}]}, {"k": "eq", "rows": ["_ − _ × _ = ?"]}]]
+   ],
+   "write": [
+    {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"},
+    {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"},
+    {"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o"], [14, "?", "w"]]}]},
+    [{"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o", "x"], [14, "14 left", "w"]]}]}, {"k": "eq", "rows": ["35 − 3 × 7 = [14]"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how much money is left, with one calculation.",
+  "steps": [
+   "Start with 100. Add 25. Take away 7 books at QR 5 each.",
+   "One calculation: 100 + 25 − 7 × 5.",
+   "Multiply first: 7 × 5 = 35.",
+   "Then go left to right: 100 + 25 = 125.",
+   "So 125 − 35 = 90. Dana has QR 90 left."
+  ],
+  "why": "We multiply first. Then we add and subtract from left to right.",
+  "say": [
+   "7 books cost 35 riyals.",
+   "Multiply first.",
+   "Then add and subtract."
+  ],
+  "answer": "100 + 25 − 7 × 5 = 90. Dana has QR 90 left.",
+  "pic": {
+   "fp": "97c7sl",
+   "make": [
+    ["Make QR 100 with notes. Put QR 25 more next to it.", {"k": "money", "items": ["QR 50", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5"]}],
+    ["Exchange one QR 10 note for two QR 5 notes. The total is the same.", {"k": "money", "items": ["QR 50", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5"]}],
+    ["Pay QR 5 for each of the 7 books. Count what is left.", {"+": 1, "x": 7}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 100, QR 25, 7 and QR 5.", {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"}],
+    ["Draw a bar for all the money: 100 + 25 = 125.", {"k": "bar", "rows": [{"top": "125", "parts": [[100, "100", "o"], [25, "25", "g"]]}]}],
+    ["Draw the 7 books under it. Each book costs QR 5: 7 × 5 = 35.", {"k": "bar", "rows": [{"lab": "money", "parts": [[100, "100", "o"], [25, "25", "g"]]}, {"lab": "books", "parts": [[35, "7 × 5", "p"], [90, "?", "w", "d"]]}]}],
+    ["So write one calculation: the start, the money added, take away the books. Then find what is left.", [{"k": "bar", "rows": [{"top": "125", "parts": [[35, "35", "p", "x"], [90, "?", "w"]]}]}, {"k": "eq", "rows": ["_ + _ − _ × _ = ?"]}]]
+   ],
+   "write": [
+    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
+    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
+    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
+    {"k": "bar", "rows": [{"top": "125", "parts": [[100, "100", "o"], [25, "25", "g"]]}]},
+    [{"k": "bar", "rows": [{"top": "125", "parts": [[35, "35", "p", "x"], [90, "90 left", "w"]]}]}, {"k": "eq", "rows": ["100 + 25 − 7 × 5 = [90]"]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: both answers, and why they are different.",
+  "steps": [
+   "Top: × is first. 2 × 3 = 6.",
+   "Then subtract. 8 − 6 = 2.",
+   "Bottom: the brackets are first. 8 − 2 = 6.",
+   "So 6 × 3 = 18. The answers are 2 and 18, because the brackets change the order."
+  ],
+  "why": "We do × before −. Brackets tell us to do − first.",
+  "say": [
+   "No brackets: multiply first.",
+   "Brackets: do them first.",
+   "The order changes the answer."
+  ],
+  "answer": "8 − 2 × 3 = 2 and (8 − 2) × 3 = 18. The brackets change the order.",
+  "pic": {
+   "fp": "1jz31bh",
+   "make": [
+    ["Top: 2 × 3 is 2 rows of 3 cubes. How many cubes?", {"k": "arr", "r": 2, "c": 3, "as": "cube"}],
+    ["2 × 3 = 6. Now take 8 cubes. You must take 6 away from the 8. What will be left?", [{"k": "arr", "r": 1, "c": 8, "as": "cube"}, {"k": "eq", "rows": ["8 − 6 = ?"]}]],
+    ["Bottom: take 8 cubes. This time take 2 away first. How many are left?", {"k": "arr", "r": 1, "c": 8, "as": "cube", "xo": 2}],
+    ["8 − 2 = 6. Now make 3 groups of 6. Is it the same as the top answer?", [{"k": "grp", "n": 3, "each": 6, "as": "cube", "done": 1}, {"k": "eq", "rows": ["6 × 3 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the two rows. The numbers are the same. Circles 1 and 2 show the order.", {"k": "own", "marks": []}],
+    ["Top row: there are no brackets, so × is first. 2 × 3 = ?", {"k": "own", "marks": [["path", "M98,14 H206 V64 H98 Z", "r"]]}],
+    ["2 × 3 = 6. Then take the 6 away from 8.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M98,14 H206 V64 H98 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "?", "w"], [6, "6", "n", "x"]], "top": "8"}]}]],
+    ["Bottom row: the brackets are first. 8 − 2 = ?", {"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]]}],
+    ["8 − 2 = 6. Then make 3 groups of 6.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"n": [3, 6, "6"], "top": "?"}]}]],
+    ["So write both answers. Say what the brackets change.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["8 − 6 = ?", "6 × 3 = ?"]}]]
+   ]
+  },
+  "fill": ["2", "18", "2", "18"]
+ },
+ "youdo-3": {
+  "goal": "We find: where the brackets go.",
+  "steps": [
+   "Top: try − first. 35 − 27 = 8.",
+   "Check: 8 ÷ 2 = 4. This is true.",
+   "Bottom: try + first. 3 + 2 = 5.",
+   "Check: 5 × 4 = 20. This is true.",
+   "So (35 − 27) ÷ 2 = 4 and (3 + 2) × 4 = 20."
+  ],
+  "why": "We do the part in brackets first. The brackets change the order.",
+  "say": [
+   "Do the brackets first.",
+   "Then do the other step.",
+   "Check the answer."
+  ],
+  "answer": "(35 − 27) ÷ 2 = 4 and (3 + 2) × 4 = 20.",
+  "pic": {
+   "fp": "jniwaj",
+   "make": [
+    ["Take 35 cubes. Try − first: take 27 away. How many are left?", {"k": "arr", "r": 5, "c": 7, "as": "cube", "xo": 27}],
+    ["35 − 27 = 8. Share the 8 cubes into 2 equal groups. How many are in each group?", [{"k": "arr", "r": 2, "c": 4, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 2 = ?"]}]],
+    ["Now the bottom row. Try + first: put 3 cubes and 2 cubes together. How many?", {"k": "arr", "r": 1, "c": 5, "as": "cube", "cuts": [3]}],
+    ["3 + 2 = 5. Make 4 groups of 5. Do you get 20?", {"k": "grp", "n": 4, "each": 5, "as": "cube", "done": 2}]
+   ],
+   "see": [
+    ["Look at the two rows. They are not true yet. In the top row, ÷ is first. 27 ÷ 2 = ?", {"k": "own", "marks": [["path", "M100,16 H212 V64 H100 Z", "r"]]}],
+    ["27 ÷ 2 = 13.5. Then 35 − 13.5 = ?", [{"k": "own", "marks": [["path", "M100,16 H212 V64 H100 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[13.5, "13.5", "n", "x"], [21.5, "?", "o"]], "top": "35"}]}]],
+    ["35 − 13.5 = 21.5. That is not 4. Try − first. 35 − 27 = ?", [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[27, "27", "n", "x"], [8, "?", "o"]], "top": "35"}]}]],
+    ["35 − 27 = 8. Then 8 ÷ 2 = ? Is it 4?", [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 4, "?"], "top": "8"}]}]],
+    ["8 ÷ 2 = 4. Yes. Now the bottom row. × is first. 2 × 4 = ?", [{"k": "own", "marks": [["path", "M80,102 H180 V150 H80 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [4, "4", "o"], [4, "4", "o"]], "under": [[1, 2, "?"]]}]}]],
+    ["2 × 4 = 8. Then 3 + 8 = ? Is it 20?", [{"k": "own", "marks": [["path", "M80,102 H180 V150 H80 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [8, "8", "o"]], "top": "?"}]}]],
+    ["So 3 + 8 = 11 is not 20. Try + first. Then draw brackets in both rows and check.", [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["3 + 2 = ?", "? × 4 = 20"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[27, "27", "n", "x"], [8, "8", "o"]], "top": "35"}]}],
+    [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 4, "4"], "top": "8"}]}],
+    [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [2, "2", "o"]], "top": "5"}]}],
+    [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [4, 5, "5"], "top": "20"}]}],
+    {"k": "gk", "p": [["eq", "{b:(}35 − 27{b:)} ÷ 2 = 4", 46], ["t", "8 ÷ 2 = 4", "k", 28], ["eq", "{b:(}3 + 2{b:)} × 4 = 20", 46], ["t", "5 × 4 = 20", "k", 28]]}
+   ]
+  }
+ }
+}

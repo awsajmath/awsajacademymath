@@ -82,7 +82,7 @@ L = dict(
         dict(prompt="Subtract from 1 whole.", svg=col(subbar(5, 5, 3, unit=220, h=46), xeq(["1", "−", (3, 5), "=", (None, None)], fs=36), gap=10),
              a="1 − 3/5 = 2/5",
              notes="ASK: '1 whole is how many fifths?' (5/5.) 'So 5/5 − 3/5 = 2/5.' Choral: '1 is 5 fifths.'"),
-        dict(prompt="Tiny adds 2 fractions. Circle Yes or No.", svg=col(bubble("Tiny", [(3, 4), "+", (3, 4), "=", (6, 8)], fs=38), addbar(4, [3, 3], unit=220, h=44), gap=8),
+        dict(prompt="Majid adds 2 fractions. Is Majid right? Circle Yes or No.", svg=col(bubble("Majid", [(3, 4), "+", (3, 4), "=", (6, 8)], fs=38), addbar(4, [3, 3], unit=220, h=44), gap=8),
              work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 3/4 + 3/4 = 6/4 = 1 2/4. The denominator stays 4. 6/8 is less than 1 whole.",
              notes="Cold call: 'Prove it on the bars.' 'The parts are still quarters. The size of the part did not change, so the bottom stays 4.' 6/8 is less than 1 whole bar, but more than 1 whole bar is shaded."),
     ],
@@ -175,9 +175,9 @@ for p, g in zip(L["wedo"], [
         tier2="Cross out on real quarter strips.", watch="Adding: 8/4. “Finger on the sign: add or subtract?”"),
     _gd(intro="We subtract from 1 whole.", point="Whole minus a fraction: 1 = 5/5, so 1 − 3/5 = 2/5.", say="“1 whole is how many fifths?”", ell="Choral: “1 is 5 fifths.”",
         tier2="Shade a whole bar, then cross out 3.", watch="Writing 1 − 3/5 = 3/5 or 2. “Write 1 as 5/5 first.”"),
-    _gd(intro="We check what Tiny says.", point="Reject adding denominators: 3/4 + 3/4 = 6/4 = 1 2/4.", say="“True or false? Prove it on the bars.”", student="“False. The denominator stays 4.”",
-        ell="Frame: “Tiny is wrong because ___.”", tier2="Count the shaded quarters on the bars.",
-        watch="Saying true because 4 + 4 = 8. “Are the parts eighths? Count them.”", reveals="Whether students see the denominator as the part size."),
+    _gd(intro="We check what Majid says.", point="Reject adding denominators: 3/4 + 3/4 = 6/4 = 1 2/4.", say="“Is Majid right? Prove it on the bars.”", student="“No. The denominator stays 4.”",
+        ell="Frame: “Majid is wrong because ___.”", tier2="Count the shaded quarters on the bars.",
+        watch="Saying yes because 4 + 4 = 8. “Are the parts eighths? Count them.”", reveals="Whether students see the denominator as the part size."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Use the bars. Add.", point="Add on bars: 3/5 + 4/5 = 7/5 = 1 2/5.", steps="1. Count the blue and the orange fifths. 2. Add the numerators: 3 + 4. 3. Keep the 5. 4. 5 fifths = 1 whole, so write the mixed number.",

@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Dora shares 3/5 of a cake equally with 4 children.",
+   "say": "Dana shares 3/5 of a cake equally between 4 children.",
    "ask": "What is 3/5 ÷ 4?",
    "look_for": {
     "right": "3/20",
@@ -210,8 +210,8 @@
   },
   {
    "n": 24,
-   "say": "Let's check Eva's reason with the size of the parts.",
-   "ask": "Is Eva right?",
+   "say": "Let's check Eman's reason with the size of the parts.",
+   "ask": "Is Eman right?",
    "look_for": {
     "right": "No. 3/7 ÷ 2 = 3/14 . The parts are smaller, so the answer is smaller.",
     "mistake": "Agreeing because 14 > 7."

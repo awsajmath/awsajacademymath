@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Put the points under each other.",
-   "ask": "Is Tiny's answer true or false, and why?",
+   "ask": "Is Rania's answer true or false, and why?",
    "look_for": {
-    "right": "False. Tiny lined up the last digits. Points under points: 13.80 + 1.95 = 15.75.",
-    "mistake": "Agrees with Tiny: lines up the last digits."
+    "right": "False. Rania lined up the last digits. Points under points: 13.80 + 1.95 = 15.75.",
+    "mistake": "Agrees with Rania: lines up the last digits."
    }
   },
   {

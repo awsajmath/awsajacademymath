@@ -86,21 +86,21 @@ L = dict(
              notes="Fold each paper shape on a vertical line. The right-angled triangle: the halves do not match. The cross and the triangle: they match. ASK: 'What happens if you turn A around?' (It still has no vertical line of symmetry.)"),
     ],
     wedo=[
-        dict(prompt="Tiny drew this line. Is it a line of symmetry? Circle Yes or No.", svg=pic(PARA, 175, "green", vline=1.3, write=False),
+        dict(prompt="Faisal drew this line. Is it a line of symmetry? Circle Yes or No.", svg=pic(PARA, 175, "green", vline=1.3, write=False),
              work=yes_no(), a="No. The two sides are not the same.",
-             notes="SAY: 'Tiny says: I started in the middle, so it is right.' ASK: 'Fold on the line. Do the halves match?' (No: the slanted sides lean the same way, so the halves do not land on top of each other.) SAY: 'A middle line is not always a line of symmetry. Fold to check.'"),
+             notes="SAY: 'Faisal says: I started in the middle, so it is right.' ASK: 'Fold on the line. Do the halves match?' (No: the slanted sides lean the same way, so the halves do not land on top of each other.) SAY: 'A middle line is not always a line of symmetry. Fold to check.'"),
         dict(prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(HOUSE, 120, "pink", write=False), pic(DIAMOND, 120, "yellow", write=False), gap=50)),
              a="a line straight down the middle of each shape, from the top vertex to the bottom",
              notes="ASK: 'Where is the middle? Put your finger on the top vertex.' Draw with a ruler, straight up and down, from top to bottom. ASK: 'Is it vertical? Is it in the middle? Fold: do the halves match?'"),
-        dict(prompt="Dora and Mo drew these lines. Are both right? Circle Yes or No.",
+        dict(prompt="Dana and Mo drew these lines. Are both right? Circle Yes or No.",
              svg=svg.side_by_side(paper(6, 6, 26, draw=[dict(p=[(3, 0.5), (5.5, 3), (3, 5.5), (0.5, 3)], fill="yellow")], vline=3, write=False),
                                   paper(6, 6, 26, draw=[dict(p=[(1, 1), (5, 1), (5, 5), (1, 5)], fill="blue")], vline=3, write=False), gap=30),
              work=yes_no(), a="Yes. Both lines are vertical and both sides are equal.",
              notes="ASK: 'Each child drew a shape with 4 sides and a vertical line of symmetry. Are they both correct?' Count squares on each side of the line: the same. SAY: 'Both sides are equal, so both are correct.'"),
-        dict(prompt="Ron says this picture is symmetrical. Is Ron right? Circle Yes or No.",
+        dict(prompt="Rashid says this picture is symmetrical. Is Rashid right? Circle Yes or No.",
              svg=pic(PENT, 210, "grey", dots=[(-0.38, -0.05, RED), (0.38, -0.05, "#f2c418"), (-0.3, 0.45, "#f2c418"), (0.3, 0.45, RED)], vline=0, write=False),
              work=yes_no() + frame(f'The dots do not {GAPS}'), a="No. The pentagon shape is symmetrical, but the dots do not match, so the picture is not.",
-             notes="SAY: 'Ron knows a pentagon is symmetrical.' ASK: 'Fold on the line. Does red land on red?' (No, red lands on yellow.) SAY: 'The outline matches, but the picture does not.' ASK: 'How could we make it symmetrical?' (Swap two dots.)"),
+             notes="SAY: 'Rashid knows a pentagon is symmetrical.' ASK: 'Fold on the line. Does red land on red?' (No, red lands on yellow.) SAY: 'The outline matches, but the picture does not.' ASK: 'How could we make it symmetrical?' (Swap two dots.)"),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Find the shapes with a vertical line of symmetry. Color the box.",
@@ -110,7 +110,7 @@ L = dict(
              a="a vertical line down the middle of each shape"),
         dict(stars=1, prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(HEX, 120, "pink", write=False), pic(PENT, 120, "yellow", write=False), gap=50)),
              a="a vertical line down the middle of each shape"),
-        dict(stars=2, wide=True, prompt="Jo drew these lines. Find the correct ones. Color the box.",
+        dict(stars=2, wide=True, prompt="Joud drew these lines. Find the correct ones. Color the box.",
              svg=pics([dict(p=RECT, fill="purple", vline=1.2), dict(p=ISO, fill="blue", vline=1), dict(p=HOUSE, fill="green", vline=0.55),
                        dict(p="circle", fill="green", vline=0.45), dict(p=TRAP, fill="pink", vline=1.3), dict(p=RIGHT_TRI, fill="yellow", vline=1)], size=120, per=6, box="side"),
              a="A, B and E. C and D are not in the middle; F has no vertical line of symmetry."),
@@ -141,12 +141,12 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>symmetrical</b> = the same on both sides</li><li><b>vertical</b> = straight up and down</li><li><b>line of symmetry</b> = the fold line where the halves match</li></ul>
 <h4>Teacher words</h4><ul><li>“Is the line vertical, straight up and down?”</li><li>“Fold on the line. Do both halves match?”</li><li>“Is the shape the same on both sides?”</li><li>“Is the line exactly in the middle?”</li></ul>
 <h4>Routine</h4><p>See it, fold it, say it, draw it.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Fix vertical (up and down) versus horizontal.</li><li>Butterflies: the same on both sides = symmetrical.</li><li>Fold a cut-out shape on the line to test it.</li><li>Look at shapes with the line drawn: does it split into a mirror match?</li><li>Draw the vertical line yourself, exactly in the middle.</li><li>Reason: is the line correct (Tiny)? Can looks fool us (Ron)?</li></ol>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Fix vertical (up and down) versus horizontal.</li><li>Butterflies: the same on both sides = symmetrical.</li><li>Fold a cut-out shape on the line to test it.</li><li>Look at shapes with the line drawn: does it split into a mirror match?</li><li>Draw the vertical line yourself, exactly in the middle.</li><li>Reason: is the line correct (Faisal)? Can looks fool us (Rashid)?</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A folds or holds the mirror, partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>“Middle line = symmetrical” (Tiny):</b> “Fold on it: do the halves match?”</li><li><b>“It looks the same” (Ron):</b> “Fold it: is everything on top a match?” The dots do not match.</li><li><b>Line not vertical:</b> “Is it straight up and down? Today only vertical counts.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>“Middle line = symmetrical” (Faisal):</b> “Fold on it: do the halves match?”</li><li><b>“It looks the same” (Rashid):</b> “Fold it: is everything on top a match?” The dots do not match.</li><li><b>Line not vertical:</b> “Is it straight up and down? Today only vertical counts.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers, mirrors and cut-out shapes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fold to test, identify, draw a vertical line. Leave the ★★★ complete-the-shape and the 6-sided drawing until the vertical line is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw the vertical line on a rectangle and a triangle. Shows: accurate, central, top-to-bottom line.</li><li>A right-angled triangle: no vertical line of symmetry. Shows: identifies and justifies by folding.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw the vertical line on a rectangle and a triangle. Shows: accurate, central, top-to-bottom line.</li></ul>
 <h4>Show call</h4><p>A square (correct line) and an off-center line on a triangle: “Which has a correct vertical line of symmetry? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“This shape is symmetrical because both sides are the same.” “I know this is a line of symmetry because it folds onto itself.”</p><h4>Support</h4><p>Cut-out shapes to fold, small mirrors, rulers.</p>""",
@@ -177,18 +177,18 @@ for p, g in zip(L["ido"], [
         watch="Marking the right-angled triangle because it is a triangle. Response: “Fold it. Do the halves match?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we check Tiny's line.", point="A line in the middle is not always a line of symmetry.", say="“Fold on Tiny's line. Do the halves match?”", student="“Tiny is wrong. Both sides are not the same.”",
-        ell="Frame: “The two sides are not the same.”", tier2="Cut out the shape and fold on Tiny's line.",
+    _gd(intro="In this problem we check Faisal's line.", point="A line in the middle is not always a line of symmetry.", say="“Fold on Faisal's line. Do the halves match?”", student="“Faisal is wrong. Both sides are not the same.”",
+        ell="Frame: “The two sides are not the same.”", tier2="Cut out the shape and fold on Faisal's line.",
         watch="Agreeing because the line is in the middle. Response: “Middle is not enough. The halves must match.”", reveals="Whether students test by folding."),
     _gd(intro="In this problem we draw a vertical line of symmetry.", point="Draw the line from the top vertex straight down the middle.", steps="1. Find the top middle. 2. Ruler straight down. 3. Fold to check.", say="“Is it vertical? Is it in the middle?”",
         ell="Students say “up and down, in the middle” as they draw.", tier2="Mark the top and bottom middle points with dots first, then join with a ruler.",
         watch="A line off to one side. Response: “Count the space on each side. Is it the same?”"),
-    _gd(intro="In this problem we check the lines Dora and Mo drew.", point="Different shapes can both have a vertical line of symmetry; count the squares on each side.", say="“Are both children correct? How do you know?”", student="“Both sides are equal, so both are correct.”",
+    _gd(intro="In this problem we check the lines Dana and Mo drew.", point="Different shapes can both have a vertical line of symmetry; count the squares on each side.", say="“Are both children correct? How do you know?”", student="“Both sides are equal, so both are correct.”",
         ell="Frame: “Both sides have ___ squares.”", tier2="Count the squares to the left and right of the line.",
         watch="Thinking the diamond is wrong because it is tilted. Response: “Count each side. Equal?”"),
-    _gd(intro="In this problem we check if Ron is right.", point="The outline can be symmetrical but the picture not: the dots must match too.", say="“Fold on the line. Does red land on red?”", student="“It is not symmetrical because the dots do not match.”",
+    _gd(intro="In this problem we check if Rashid is right.", point="The outline can be symmetrical but the picture not: the dots must match too.", say="“Fold on the line. Does red land on red?”", student="“It is not symmetrical because the dots do not match.”",
         ell="Teach “match”: the same color in the same place.", tier2="Use a mirror on the line and look at the dots.",
-        watch="“It is a pentagon so it is symmetrical” (Ron). Response: “Check everything, not only the outline.”", reveals="Checks the whole image, not only the outline."),
+        watch="“It is a pentagon so it is symmetrical” (Rashid). Response: “Check everything, not only the outline.”", reveals="Checks the whole image, not only the outline."),
 ]): p["guide"] = g
 _fold = "1. Find the middle at the top. 2. Draw straight down with a ruler. 3. Fold or use a mirror. 4. Do both halves match?"
 _comp = "1. Look at the half. 2. Count squares from the line to each vertex. 3. Draw the same on the other side. 4. Count sides and vertices."
@@ -202,7 +202,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we draw a line of symmetry on a hexagon and a pentagon.", point="Draw a vertical line on a hexagon and a pentagon.", steps=_fold, tell="“The line goes through the middle of the top.”",
         ell="Partner says “vertical, middle” before drawing.", tier2="Give a mirror to check after drawing.",
         watch="A line from vertex to vertex that is not vertical. Response: “Is it straight up and down?”"),
-    _gd(intro="In this problem we check the lines Jo drew.", point="★★ Check Jo's lines: vertical, in the middle, and the halves match.", steps="1. Is the line vertical? 2. Is it in the middle? 3. Do the halves match? 4. Color the box only if all three are yes.", tell="“Look out for lines that are not in the middle.”",
+    _gd(intro="In this problem we check the lines Joud drew.", point="★★ Check Joud's lines: vertical, in the middle, and the halves match.", steps="1. Is the line vertical? 2. Is it in the middle? 3. Do the halves match? 4. Color the box only if all three are yes.", tell="“Look out for lines that are not in the middle.”",
         ell="Forced choice per shape: “right or wrong?”", tier2="Count squares or use a ruler to measure each side of the line.",
         watch="Marking C and D because they have a line. Response: “Is it exactly in the middle?”", reveals="Judges a line, not just its presence."),
     _gd(intro="In this problem we complete a shape from its half.", point="★★ Complete a triangle from its half.", steps=_comp, tell="“The other half is a mirror. Same distance from the line.”",
@@ -297,7 +297,7 @@ add_support_tools(L, {
     ],
     "ido": [(FOLD(["oval"], "Yes."), [SH("oval")]), (FOLD(["right triangle", "isosceles triangle"], "The triangle B side: yes; A: no."), [SH("right triangle", "isosceles triangle"), GR])],
     "wedo": [
-        (SUP(["Cut out a parallelogram.", "Fold it on Tiny's line.", "The slanted sides do not land on each other: no."], ["Draw the shape again on the other side of the line as a mirror.", "It does not match the real shape."],
+        (SUP(["Cut out a parallelogram.", "Fold it on Faisal's line.", "The slanted sides do not land on each other: no."], ["Draw the shape again on the other side of the line as a mirror.", "It does not match the real shape."],
              "“A middle line is not always a line of symmetry. Fold to check.”", [SH("parallelogram")]), [SH("parallelogram")]),
         (DRAW(["house", "rhombus"]), [SH("pentagon", "rhombus")]),
         (SUP(["Copy both shapes on squared paper.", "Count the squares left of the line and right of the line.", "The same on each side: both right."],
@@ -311,7 +311,7 @@ add_support_tools(L, {
          [SH("rectangle", "circle", "right triangle", "square", "isosceles triangle", {"name": "pentagon", "rotate": 90})]),
         (DRAW(["trapezoid", "kite"]), [SH("trapezoid", "kite")]),
         (DRAW(["hexagon", "pentagon"]), [SH("hexagon", "pentagon")]),
-        (SUP(["Cut out the 6 shapes.", "Fold each one on Jo's line.", "Halves match: correct (A, B, E)."], ["Measure each side of each line with a ruler.", "Same both sides AND the halves match: correct."],
+        (SUP(["Cut out the 6 shapes.", "Fold each one on Joud's line.", "Halves match: correct (A, B, E)."], ["Measure each side of each line with a ruler.", "Same both sides AND the halves match: correct."],
              "“A correct line is vertical, in the middle, and the halves match.”", [SH("rectangle", "isosceles triangle", "pentagon", "circle", "trapezoid", "right triangle")]),
          [SH("rectangle", "isosceles triangle", "pentagon", "circle", "trapezoid", "right triangle")]),
         (COMP(3, "triangle"), [GR, SH("isosceles triangle")]),
@@ -374,7 +374,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it a line of symmetry?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The two sides are not the same.', tool={'k': 'shapes2d', 'shapes': ['parallelogram'], 'show': ['symmetry']}),
         dict(mode='build', prompt='Fold the shape in half to find the line of symmetry, then run your finger along it.', correct_when='Shows it: a line straight down the middle of each shape, from the top vertex to the bottom', tool={'k': 'shapes2d', 'shapes': ['pentagon', 'rhombus'], 'show': ['symmetry']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are both right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. Both lines are vertical and both sides are equal.', tool={'k': 'shapes2d', 'shapes': ['rhombus', 'square'], 'show': ['symmetry']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ron right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The pentagon shape is symmetrical, but the dots do not match, so the picture is not.', tool={'k': 'shapes2d', 'shapes': ['pentagon'], 'show': ['symmetry']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rashid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The pentagon shape is symmetrical, but the dots do not match, so the picture is not.', tool={'k': 'shapes2d', 'shapes': ['pentagon'], 'show': ['symmetry']}),
     ],
     "youdo": [
         dict(mode='tap', card='word', prompt='Point to the shapes with a vertical line of symmetry.', choices=['A', 'B', 'C', 'D', 'E', 'F'], answers=['A', 'B', 'D', 'E'], correct_when='Points to A, B, D and E. C and F have no vertical line of symmetry.', tool={'k': 'shapes2d', 'shapes': ['rectangle', 'circle', 'right triangle', 'square', 'isosceles triangle', {'name': 'pentagon', 'rotate': 90}], 'show': ['symmetry']}),

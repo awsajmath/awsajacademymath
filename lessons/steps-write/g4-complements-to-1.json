@@ -1,0 +1,486 @@
+{
+ "warm-1": {
+  "goal": "We find: 3 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 3 bars of 60.",
+   "Add: 60 + 60 + 60.",
+   "So 3 hours = 180 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 3 hours is 3 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 60 + 60 = 180.",
+   "It is 180 minutes."
+  ],
+  "answer": "3 hours = 180 minutes.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 hour", "b"]]}, {"parts": [[1, "60 minutes", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 minutes"}]}]
+ },
+ "warm-3": {
+  "goal": "We find: 3 fourths as a decimal.",
+  "steps": [
+   "Split 100 squares into 4 equal parts: 25 squares each.",
+   "1 fourth is 25 hundredths.",
+   "3 fourths is 3 groups of 25 hundredths.",
+   "So 3 fourths = 75 hundredths = 0.75."
+  ],
+  "why": "A fourth of 1 whole is 25 hundredths, so 3 fourths is 75 hundredths.",
+  "say": [
+   "1 fourth is 25 hundredths.",
+   "3 fourths is 75 hundredths.",
+   "That is 0.75."
+  ],
+  "answer": "3 fourths = 0.75."
+ },
+ "pre-2": {
+  "goal": "We find: 0.2 = ? hundredths.",
+  "steps": [
+   "0.2 is 2 tenths.",
+   "1 tenth = 10 hundredths.",
+   "So 0.2 = 20 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.2 is 20 hundredths."
+  ],
+  "answer": "0.2 = 20 hundredths."
+ },
+ "ido-0": {
+  "goal": "We find: the complement of 0.3 to 1.",
+  "steps": [
+   "0.3 is 3 tenths.",
+   "1 whole is 10 tenths.",
+   "Count on from 3 tenths to 10 tenths.",
+   "So 0.3 + 0.7 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.3 and 0.7 make 1."
+  ],
+  "answer": "0.3 + 0.7 = 1."
+ },
+ "ido-1": {
+  "goal": "We find: 43 + ? = 100 and 0.43 + ? = 1.",
+  "steps": [
+   "Count on from 43 to the next 10, then in 10s to 100.",
+   "0.43 is 43 hundredths. 1 whole is 100 hundredths.",
+   "The same bond: count on the same way.",
+   "So 43 + 57 = 100 and 0.43 + 0.57 = 1."
+  ],
+  "why": "43 hundredths + 57 hundredths = 100 hundredths = 1 whole.",
+  "say": [
+   "43 and 57 make 100.",
+   "0.43 and 0.57 make 1."
+  ],
+  "answer": "43 + 57 = 100, so 0.43 + 0.57 = 1."
+ },
+ "ido-2": {
+  "goal": "We find: 744 + ? = 1,000 and 0.744 + ? = 1.",
+  "steps": [
+   "Count on from 744 to 750, then to 800.",
+   "Then count on in 100s from 800 to 1,000.",
+   "0.744 is 744 thousandths. 1 whole is 1,000 thousandths.",
+   "So 744 + 256 = 1,000 and 0.744 + 0.256 = 1."
+  ],
+  "why": "Thousandths work like hundredths: the bond to 1,000 gives the bond to 1.",
+  "say": [
+   "744 and 256 make 1,000.",
+   "0.744 and 0.256 make 1."
+  ],
+  "answer": "744 + 256 = 1,000, so 0.744 + 0.256 = 1.",
+  "pic": {
+   "fp": "1ic13pe",
+   "make": [
+    ["Build 0.744: 7 tenths, 4 hundredths, 4 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 7, "h": 4, "th": 4}]}],
+    ["Add thousandths until there are 10. That is 6 more. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 7, "h": 4, "th": 10}], "add": {"th": 6}}],
+    ["Now there are 5 hundredths. Add 5 more to make 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 7, "h": 10}], "add": {"h": 5}}],
+    ["Now there are 8 tenths. Add 2 more to make 1 whole. Count all the counters you added.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 10}], "add": {"t": 2}}]
+   ],
+   "see": [
+    ["Draw a line from 744 to 1,000. Under it write the same numbers as decimals.", {"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": []}],
+    ["Jump 6 to get to 750.", {"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": [[0, 1, "6"]]}],
+    ["Jump 50 to get to 800.", {"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": [[0, 1, "6"], [1, 2, "50"]]}],
+    ["Jump 200 to get to 1,000. On the bottom line this is 1.", {"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": [[0, 1, "6"], [1, 2, "50"], [2, 3, "200"]]}],
+    ["So add the 3 jumps. Write the whole number. Then write the decimal.", [{"k": "dline", "top": ["whole", "744", "750", "800", "1,000"], "bot": ["decimal", "0.744", "0.75", "0.8", "1"], "jumps": [[0, 1, "6"], [1, 2, "50"], [2, 3, "200"]]}, {"k": "eq", "rows": ["744 + ? = 1,000", "0.744 + ? = 1"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the complement of 0.35 to 1.",
+  "steps": [
+   "0.35 is 35 hundredths.",
+   "1 whole is 100 hundredths.",
+   "Count on from 35 to the next 10, then in 10s to 100.",
+   "So 0.35 + 0.65 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.35 and 0.65 make 1."
+  ],
+  "answer": "0.35 + 0.65 = 1."
+ },
+ "wedo-1": {
+  "goal": "We find: 0.49 + ? = 1 in the bar model.",
+  "steps": [
+   "0.49 is 49 hundredths.",
+   "1 whole is 100 hundredths.",
+   "Count on from 49 to the next 10, then in 10s to 100.",
+   "So 0.49 + 0.51 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.49 and 0.51 make 1."
+  ],
+  "answer": "0.49 + 0.51 = 1."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Fatima right that 0.22 + 0.88 = 1?",
+  "steps": [
+   "0.22 is 22 hundredths. 0.88 is 88 hundredths.",
+   "22 + 88 = 110 hundredths: more than 1 whole.",
+   "Count on from 22 to 30, then in 10s to 100.",
+   "So circle False. 0.22 + 0.78 = 1."
+  ],
+  "why": "22 + 78 = 100, so 0.22 + 0.78 = 1, not 0.88.",
+  "say": [
+   "22 and 88 make 110.",
+   "22 and 78 make 100."
+  ],
+  "answer": "False. 22 + 88 = 110 hundredths, more than 1; 0.22 + 0.78 = 1."
+ },
+ "wedo-3": {
+  "goal": "We decide: which is the complement of 0.6 to 1?",
+  "steps": [
+   "0.6 is 6 tenths. 1 whole is 10 tenths.",
+   "Count on from 6 tenths to 10 tenths.",
+   "0.04 is 4 hundredths, 4 is 4 ones, and 0.6 + 0.5 is 11 tenths.",
+   "So circle a) 0.4."
+  ],
+  "why": "6 tenths + 4 tenths = 10 tenths = 1.",
+  "say": [
+   "6 tenths and 4 tenths.",
+   "They make 1 whole."
+  ],
+  "answer": "a) 0.4 is the complement of 0.6 to 1."
+ },
+ "youdo-0": {
+  "goal": "We find: the complement of 0.7 to 1.",
+  "steps": [
+   "0.7 is 7 tenths.",
+   "1 whole is 10 tenths.",
+   "Count on from 7 tenths to 10 tenths.",
+   "So 0.7 + 0.3 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.7 and 0.3 make 1."
+  ],
+  "answer": "0.7 + 0.3 = 1."
+ },
+ "youdo-3": {
+  "goal": "We decide: which pairs make 1?",
+  "steps": [
+   "0.12 + 0.88: 12 + 88 = 100 hundredths. Yes.",
+   "0.3 + 0.8: 3 + 8 = 11 tenths. No.",
+   "0.21 + 0.79: 21 + 79 = 100 hundredths. Yes.",
+   "0.45 + 0.65: 45 + 65 = 110 hundredths. No.",
+   "So circle 0.12 + 0.88 and 0.21 + 0.79."
+  ],
+  "why": "Only 0.12 + 0.88 and 0.21 + 0.79 make 100 hundredths.",
+  "say": [
+   "Make 100 hundredths.",
+   "That is 1 whole."
+  ],
+  "answer": "0.12 + 0.88 and 0.21 + 0.79 make 1.",
+  "note": "The card's choice list runs together in the lesson text (\"0.12 + 0.880.3 + 0.8...\"); read with the guide and key.",
+  "pic": {
+   "fp": "1igbtes",
+   "make": [
+    ["Shade 12 squares for 0.12. Then shade 88 squares for 0.88. Is the square full?", {"k": "sq100", "n": 12, "n2": 88, "names": ["0.12 and 0.88"]}],
+    ["Shade 30 squares for 0.3. Count the empty squares. Is there room for 80?", {"k": "sq100", "n": 30, "names": ["0.3"]}],
+    ["Shade 21 squares, then 79 squares. Is the square full?", {"k": "sq100", "n": 21, "n2": 79, "names": ["0.21 and 0.79"]}],
+    ["Shade 45 squares. Count the empty squares. Is there room for 65?", {"k": "sq100", "n": 45, "names": ["0.45"]}]
+   ],
+   "see": [
+    ["0.12 + 0.88: make 2 jumps from 0. Do you land on 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.12, "0.12"], [0.12, 1.0, "0.88"]], "ring": [1]}],
+    ["0.3 + 0.8: 3 tenths and 8 tenths. Do you land on 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.3, "0.3"], [0.3, 1.1, "0.8"]], "ring": [1]}],
+    ["0.21 + 0.79: 21 hundredths and 79 hundredths.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.21, "0.21"], [0.21, 1.0, "0.79"]], "ring": [1]}],
+    ["0.45 + 0.65: 45 hundredths and 65 hundredths.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.45, "0.45"], [0.45, 1.1, "0.65"]], "ring": [1]}],
+    ["So circle every pair that makes 1.", {"k": "cards", "items": ["0.12 + 0.88", "0.3 + 0.8", "0.21 + 0.79", "0.45 + 0.65"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: A + B + C, and the length of piece D.",
+  "steps": [
+   "Add A, B and C: 0.4 + 0.04 + 0.004.",
+   "That is 4 tenths, 4 hundredths and 4 thousandths: 0.444 m.",
+   "1 m is 1,000 thousandths. Count on from 444 to 1,000.",
+   "So A + B + C = 0.444 m and D = 0.556 m."
+  ],
+  "why": "0.444 + 0.556 = 1, so D is the rest of the 1 m ribbon.",
+  "say": [
+   "Add the 3 pieces.",
+   "D makes 1 m."
+  ],
+  "answer": "A + B + C = 0.444 m, and D = 0.556 m.",
+  "pic": {
+   "fp": "6ysv8l",
+   "make": [
+    ["Build the 3 pieces: 0.4, 0.04 and 0.004.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}, {"h": 4}, {"th": 4}]}],
+    ["Put them together. Add thousandths until there are 10. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4, "h": 4, "th": 10}], "add": {"th": 6}}],
+    ["Now there are 5 hundredths. Add more until there are 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4, "h": 10}], "add": {"h": 5}}],
+    ["Now there are 5 tenths. Add more until you have 1 whole. The counters you added are piece D.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 10}], "add": {"t": 5}}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 1 m, 0.4 m, 0.04 m and 0.004 m.", {"k": "story", "nums": ["1 m", "A 0.4 m", "B 0.04 m", "C 0.004 m"], "q": "Find the length of piece D."}],
+    ["Draw the ribbon. A is orange, B is green, C is very small. The rest is D.", {"k": "bar", "rows": [{"top": "1 m", "parts": [[0.4, "A 0.4", "o"], [0.04, "", "g"], [0.004, "", "p"], [0.556, "D", "w"]], "under": []}]}],
+    ["Write A, B and C in the chart. Each digit is in its own place. Put them together.", {"k": "pv", "cols": "O . t h th", "rows": [["A", "0.4"], ["B", "0.04"], ["C", "0.004"]]}],
+    ["Count on from A + B + C to 1,000 thousandths. Jump to 450, 500, then 1,000.", {"k": "open", "stops": ["A + B + C", "450", "500", "1,000"], "jumps": [[0, 1, "6"], [1, 2, "50"], [2, 3, "500"]]}],
+    ["So write A + B + C. Then add the jumps to find D.", [{"k": "bar", "rows": [{"top": "1 m", "parts": [[0.4, "A 0.4", "o"], [0.04, "", "g"], [0.004, "", "p"], [0.556, "D", "w"]], "under": [[0, 2, "?"], [3, 3, "?"]]}]}, {"k": "eq", "rows": ["A + B + C = ?", "D = ?"]}]]
+   ]
+  },
+  "fill": ["0.444", "0.556", "0.444", "0.556"]
+ },
+ "exit-0": {
+  "goal": "We find: 0.58 + ? = 1 and 58 + ? = 100.",
+  "steps": [
+   "1 whole is 100 hundredths.",
+   "0.58 is 58 hundredths.",
+   "Count on from 58 to 60, then in 10s to 100.",
+   "So 0.58 + 0.42 = 1 and 58 + 42 = 100."
+  ],
+  "why": "The bond 58 + 42 = 100 gives 0.58 + 0.42 = 1.",
+  "say": [
+   "58 and 42 make 100.",
+   "0.58 and 0.42 make 1."
+  ],
+  "answer": "0.58 + 0.42 = 1 and 58 + 42 = 100.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
+ },
+ "exit-1": {
+  "goal": "We find: how long the rest of the ribbon is.",
+  "steps": [
+   "1 m is 1,000 thousandths of a meter.",
+   "0.385 m is 385 thousandths.",
+   "Count on from 385 to 400, then in 100s to 1,000.",
+   "So the rest is 0.615 m: 385 + 615 = 1,000."
+  ],
+  "why": "385 + 615 = 1,000, so 0.385 + 0.615 = 1.",
+  "say": [
+   "1 m is 1,000 thousandths.",
+   "385 and 615 make 1,000."
+  ],
+  "answer": "The rest is 0.615 m.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "1 m", "parts": [[1000, "1,000 thousandths", "w"]]}]}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[385, "385", "b"], [615, "?", "w", "d"]], "top": "1,000"}]}, [{"k": "open", "stops": ["385", "400", "1,000"], "jumps": [[0, 1, "+ 15"], [1, 2, "+ 600"]]}, {"k": "gk", "p": [["eq", "15 + 600 = [?]", 34]]}], [{"k": "bar", "rows": [{"lab": "1 m", "parts": [[385, "0.385 m", "b"], [615, "0.615 m", "g"]], "top": "1 m"}]}, {"k": "gk", "p": [["eq", "385 + {b:615} = 1,000", 34], ["eq", "the rest: {b:0.615 m}", 34]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: the complement of 0.25 to 1.",
+  "steps": [
+   "0.25 is 25 hundredths.",
+   "1 whole is 100 hundredths.",
+   "Count on from 25 to the next 10, then in 10s to 100.",
+   "So 0.25 + 0.75 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.25 and 0.75 make 1."
+  ],
+  "answer": "0.25 + 0.75 = 1."
+ },
+ "youdo-2": {
+  "goal": "We find: 64 + ? = 100 and 0.64 + ? = 1.",
+  "steps": [
+   "Count on from 64 to the next 10, then in 10s to 100.",
+   "0.64 is 64 hundredths. 1 whole is 100 hundredths.",
+   "The same bond: count on the same way.",
+   "So 64 + 36 = 100 and 0.64 + 0.36 = 1."
+  ],
+  "why": "64 hundredths + 36 hundredths = 1 whole.",
+  "say": [
+   "64 and 36 make 100.",
+   "0.64 and 0.36 make 1."
+  ],
+  "answer": "64 + 36 = 100, so 0.64 + 0.36 = 1."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 = 0.01 + ? and 1 = 0.999 + ?.",
+  "steps": [
+   "0.01 is 1 hundredth. 1 whole is 100 hundredths.",
+   "Count on from 1 hundredth to 100 hundredths.",
+   "0.999 is 999 thousandths. 1 whole is 1,000 thousandths.",
+   "So 1 = 0.01 + 0.99 and 1 = 0.999 + 0.001."
+  ],
+  "why": "1 + 99 = 100 and 999 + 1 = 1,000.",
+  "say": [
+   "1 and 99 make 100.",
+   "999 and 1 make 1,000."
+  ],
+  "answer": "1 = 0.01 + 0.99 and 1 = 0.999 + 0.001.",
+  "pic": {
+   "fp": "8p2ybd",
+   "make": [
+    ["A hundred square is 1. Shade 1 square. That is 0.01. How many squares are empty?", {"k": "sq100", "n": 1, "names": ["0.01"]}],
+    ["Build 0.999: 9 tenths, 9 hundredths, 9 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 9, "h": 9, "th": 9}]}],
+    ["Add thousandths until there are 10. Exchange 10 each time. You get 1 whole.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 9, "h": 9, "th": 10}], "add": {"th": 1}}]
+   ],
+   "see": [
+    ["Draw 1 whole as 100 hundredths. 0.01 is a very small part.", {"k": "bar", "rows": [{"top": "1 = 100 hundredths", "parts": [[1, "", "o"], [99, "?", "w"]]}]}],
+    ["Count on in hundredths from 1. Jump 9 to 10, then 90 to 100.", {"k": "open", "stops": ["1", "10", "100"], "jumps": [[0, 1, "9"], [1, 2, "90"]]}],
+    ["Now 0.999. Look at the line from 0.995 to 1. Each jump to the next mark is 1 thousandth.", {"k": "line", "lo": 0.995, "hi": 1, "step": 0.001, "lab": [0.995, 1], "pts": [[0.999, "0.999"]]}],
+    ["Jump from 0.999 to 1. How many marks do you go?", {"k": "line", "lo": 0.995, "hi": 1, "step": 0.001, "lab": [0.995, 1], "pts": [[0.999, "0.999"]], "jumps": [[0.999, 1, "?"]]}],
+    ["So write the 2 missing decimals.", {"k": "eq", "rows": ["1 = 0.01 + ?", "1 = 0.999 + ?"]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 0.236 + ? = 1 in the bar model.",
+  "steps": [
+   "The whole is 1. One part is 0.236.",
+   "Jump to the next hundredth: 0.236 + 0.004 = 0.24.",
+   "Jump to the next tenth: 0.24 + 0.06 = 0.3.",
+   "Jump to 1: 1 − 0.3 = 0.7.",
+   "So 0.004 + 0.06 + 0.7 = 0.764, and 0.236 + 0.764 = 1."
+  ],
+  "why": "The 3 jumps from 0.236 to 1 make the missing part.",
+  "say": [
+   "I jump from 0.236 to 1.",
+   "I add the 3 jumps.",
+   "0.236 and 0.764 make 1."
+  ],
+  "answer": "0.236 + 0.764 = 1.",
+  "pic": {
+   "fp": "1pix2qc",
+   "make": [
+    ["Build 0.236 with counters: 2 tenths, 3 hundredths, 6 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 6}]}],
+    ["Add 4 thousandths. How many thousandths now?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 10}], "add": {"th": 4}}],
+    ["Now there are 10. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 10}], "gone": {"th": 10}}],
+    ["Put the new hundredth in. Add 6 hundredths. How many hundredths now?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 10}], "add": {"h": 6}}],
+    ["Now there are 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 10}], "gone": {"h": 10}}],
+    ["Now there are 3 tenths. Add tenths until you have 10. Look at all you added.", [{"k": "pv", "cols": "O . t h th", "cnt": [{"t": 3}]}, {"k": "tab", "head": ["", "tenths", "hundredths", "thousandths"], "rows": [["we added", "?", "6", "4"]], "first": true}]]
+   ],
+   "see": [
+    ["The top bar is 1. The bottom bar is 0.236 and a missing part.", {"k": "own", "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}],
+    ["Start at 0.236. Jump to the next hundredth, 0.24. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "?"]]}]],
+    ["The jump is 0.004.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"]]}]],
+    ["Now jump to the next tenth, 0.3. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "?"]]}]],
+    ["The jump is 0.06.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"]]}]],
+    ["So find the jump from 0.3 to 1. Add the 3 jumps. Write the missing part.", [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "?"]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5,
+    5
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]},
+    [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"]]}],
+    [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"]]}],
+    [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "0.7"]]}],
+    [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"], ["t", 376.8, 127, "0.764", "b", 30]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "0.7"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: QR 1 − QR 0.65 = ?",
+  "steps": [
+   "QR 0.65 is 65 dh. QR 1 is 100 dh.",
+   "Draw a number line from QR 0.65 to QR 1.",
+   "Jump from QR 0.65 to QR 0.70: 5 dh.",
+   "Jump from QR 0.70 to QR 1: 30 dh.",
+   "So 5 dh + 30 dh = 35 dh. Sara has QR 0.35 left."
+  ],
+  "why": "QR 1 is the whole: 100 dh. We count up from the price.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "65 and 35 make 100.",
+   "QR 0.35 is left."
+  ],
+  "answer": "QR 0.35",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["c50", "c10", "c5"], {}], ["t", "QR 0.65 = 65 dh", "k", 26]], ["row", ["mon", ["n1"], {}], ["t", "QR 1 = 100 dh", "k", 26]]]}, {"k": "open", "stops": ["QR 0.65", "QR 1"], "jumps": []}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"], [0, 2, "35 dh", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 0.65", "QR 1"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "QR 0.65 → QR 0.70", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10"], {}], ["t", "QR 0.65 → QR 1", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: how many lines of symmetry a square has.",
+  "steps": [
+   "Picture a square. Fold it straight down, then straight across. Do the halves fit?",
+   "Fold it corner to corner, both ways. Do the halves fit?",
+   "Count each fold that fits.",
+   "So a square has 4 lines of symmetry."
+  ],
+  "why": "Each fold where the 2 halves fit exactly is a line of symmetry.",
+  "say": [
+   "I fold straight down and across.",
+   "I fold corner to corner.",
+   "A square has 4 lines."
+  ],
+  "answer": "A square has 4 lines of symmetry."
+ },
+ "pre-0": {
+  "goal": "We find: 7 + ? = 10.",
+  "steps": [
+   "Start at 7. Count on to 10: 8, 9, 10.",
+   "So we count 3 more. 7 + 3 = 10."
+  ],
+  "why": "A full ten frame has 10. 7 are full and 3 are empty.",
+  "say": [
+   "Start at 7.",
+   "7 and 3 make 10."
+  ],
+  "answer": "7 + 3 = 10.",
+  "pic": {
+   "fp": "376259",
+   "see": [
+    ["Draw a ten frame. It has room for 10 dots.", {"k": "arr", "r": 2, "c": 5, "on": 0, "as": "dot", "top": "10"}],
+    ["Color 7 dots.", {"k": "arr", "r": 2, "c": 5, "on": 7, "as": "dot", "top": "10"}],
+    ["So count the empty spaces. Write how many more make 10.", [{"k": "arr", "r": 2, "c": 5, "on": 7, "as": "dot", "top": "10"}, {"k": "eq", "rows": ["7 + ? = 10"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 21 + ? = 100.",
+  "steps": [
+   "Jump from 21 to 30: 9.",
+   "Jump from 30 to 100: 70.",
+   "So 9 + 70 = 79. 21 + 79 = 100."
+  ],
+  "why": "Go to the next ten first. Then count in tens to 100.",
+  "say": [
+   "9 more makes 30.",
+   "70 more makes 100."
+  ],
+  "answer": "21 + 79 = 100.",
+  "pic": {
+   "fp": "3896zy",
+   "see": [
+    ["Mark 21 on a number line. We go to 100.", {"k": "line", "lo": 20, "hi": 100, "step": 10, "pts": [[21, "21"]]}],
+    ["Jump 9 to get to 30.", {"+": 1, "jumps": [[21, 30, "9"]]}],
+    ["So jump from 30 to 100. Add the 2 jumps and write the total.", [{"k": "line", "lo": 20, "hi": 100, "step": 10, "pts": [[21, "21"]], "jumps": [[21, 30, "9"], [30, 100, "70"]]}, {"k": "eq", "rows": ["21 + ? = 100"]}]]
+   ]
+  }
+ }
+}

@@ -10,7 +10,7 @@
   {"n": 8, "say": "I know 5 + 2 = 7, so let's use it for 125 + 2.", "ask": "What is 125 + 2?", "look_for": {"right": "27 · 127", "mistake": "Writes 145: adds 2 tens, not 2 ones."}},
   {"n": 9, "say": "Let's add 3 ones to the ones column.", "ask": "What is 421 + 3?", "look_for": {"right": "424 · the ones column changes", "mistake": "Writes 451: adds 3 tens, not 3 ones."}},
   {"n": 10, "say": "Let's take 2 ones away from the ones column.", "ask": "What is 344 − 2?", "look_for": {"right": "342 · the ones column changes", "mistake": "Writes 324: takes away 2 tens, not 2 ones."}},
-  {"n": 11, "say": "Let's take away 2 ones, then check what Tiny wrote.", "ask": "Is Tiny right that 532 − 2 = 53?", "look_for": {"right": "False · 532 − 2 = 530 (0 ones still fills the ones column)", "mistake": "Circles True: thinks 0 ones means no digit, so writes 53."}},
+  {"n": 11, "say": "Let's take away 2 ones, then check what Nasser wrote.", "ask": "Is Nasser right that 532 − 2 = 53?", "look_for": {"right": "False · 532 − 2 = 530 (0 ones still fills the ones column)", "mistake": "Circles True: thinks 0 ones means no digit, so writes 53."}},
   {"n": 12, "say": "Start at 475 and count on 4 jumps.", "ask": "Where do you end?", "look_for": {"right": "479", "mistake": "Counting 475 as 1 and ending on 478."}},
   {"n": 13, "say": "Add the ones in the ones column.", "ask": "What is 243 + 5?", "look_for": {"right": "248", "mistake": "Writes 743: puts the 5 under the hundreds, not the ones."}},
   {"n": 14, "say": "Look at the ones digit to see what changed.", "ask": "What is the missing number in 645 − ___ = 641?", "look_for": {"right": "4 · 5", "mistake": "Writes 641 in the box: copies the answer, not the change."}},

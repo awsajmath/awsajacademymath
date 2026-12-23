@@ -3,7 +3,7 @@ Sources: WRM Year 4 Summer Block 2 (Money) Step 1 teaching slides, worksheet, an
 its Guide D teaching guide (Curriculum Hub). Money is Qatari, not UK or US (Tim, 24 Nov): plain QR notes and plain
 coins labeled with the riyal decimal (0.50, 0.25, 0.10, 0.05, 0.01). QR 1 = 100 dirhams, so 1 dirham is one hundredth
 of a riyal (4.NF.C.6: 45 dh = 45 hundredths of QR 1 = QR 0.45) and dirhams always fill the 2 places after the decimal
-point. This W37 lesson revisits the step (the site also lists it in W22 as "Pounds, tens, ones and pence") with new
+point. This W37 lesson revisits the step (the site also lists it in W22 as "Riyals, tens, ones and dirhams") with new
 numbers, the hundredths-as-a-fraction link, a 0 to QR 1 number line and short money word problems (4.MD.A.2).
 Pictures: money in rows, a money place value chart (QR 10 · QR 1 · 0.10 · 0.01), a hundred square (QR 1), a number
 line. Test formats practised: 4-option multiple choice, circle all that apply, True / False with "Explain why",
@@ -78,7 +78,7 @@ L = dict(
              a="For example: QR 5 + QR 1 + 0.25 + 0.10 + 0.10 + 0.01 (= 46 dh)."),
         dict(stars=3, prompt="Ahmed has a QR 5 note and 3 coins of 0.25. Then he gets a 0.50 coin. How much money does he have now?",
              work=frs("He has QR {B}.", "Now he has QR {B}."), a="QR 5.75; QR 5.75 + QR 0.50 = QR 6.25", multistep=True),
-        dict(stars=3, prompt="Tiny says: “I can make exactly QR 1.50 with 3 coins.” Circle True or False. Explain why.",
+        dict(stars=3, prompt="Talal says: “I can make exactly QR 1.50 with 3 coins.” Circle True or False. Explain why.",
              work=TF + fr("because") + lines(1), a="True: 0.50 + 0.50 + 0.50 = QR 1.50."),
     ],
     exit=[
@@ -181,7 +181,7 @@ attach(L, {
           ["Step 1: QR 5 and 75 dh = QR 5.75.", "Step 2: add 50 dh.", "75 + 50 = 125 dh = QR 1 and 25 dh.", "QR 6.25."],
           "Pre-teach “gets”. Frame: “Now he has QR ___.”", "Real coins: swap 4 coins of 0.25 for QR 1.", "Writing QR 5.125. Response: “100 dh make QR 1.”",
           tell="“2 steps: count, then add.”", reveals="Money as a decimal in a 2-step story. Skip if overloaded.", tools=[COINS((5,), (25, 25, 25, 50))]),
-        N("In this problem we check Tiny.", "0.50 + 0.50 + 0.50 = 150 dh = QR 1.50. True.", ["Try 3 coins of 0.50.", "50 + 50 + 50 = 150 dh.", "150 dh = QR 1.50."],
+        N("In this problem we check Talal.", "0.50 + 0.50 + 0.50 = 150 dh = QR 1.50. True.", ["Try 3 coins of 0.50.", "50 + 50 + 50 = 150 dh.", "150 dh = QR 1.50."],
           "Frame: “It is true because ___.”", "Real 0.50 coins.", "Saying False (“no QR 1 coin”). Response: “Try three 0.50 coins.”", tell="“Try the biggest coins first.”",
           reveals="Reasons about coin values. Skip if overloaded.", tools=[COINS((), (50, 50, 50))]),
     ],

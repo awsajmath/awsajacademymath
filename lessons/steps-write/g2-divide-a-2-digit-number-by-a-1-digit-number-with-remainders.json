@@ -1,0 +1,415 @@
+{
+ "warm-1": {
+  "goal": "We find: half of 16.",
+  "steps": [
+   "Draw a bar for 16 in 2 equal parts.",
+   "Share 16 into 2 equal parts. 8 in each part.",
+   "So half of 16 = 8."
+  ],
+  "why": "2 equal parts of 8 make 16.",
+  "say": [
+   "Share 16 into 2 parts.",
+   "8 in each part.",
+   "Half of 16 is 8."
+  ],
+  "answer": "Half of 16 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: <, > or = for 345 and 354.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 345 < 354."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "354 is greater than 345."
+  ],
+  "answer": "345 < 354."
+ },
+ "ido-0": {
+  "goal": "We find: 9 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw 9 dots. Ring 4 at a time.",
+   "Count in 4s as you ring: 4, 8.",
+   "The dots left cannot make a group of 4.",
+   "So 2 rings, 1 left over. 9 ÷ 4 = 2 r 1."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "9 ÷ 4 = 2 r 1."
+  ],
+  "answer": "9 ÷ 4 = 2 r 1."
+ },
+ "ido-1": {
+  "goal": "We find: 25 ÷ 3 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 25.",
+   "Jump 3 at a time: 3, 6, 9 ... 24.",
+   "The next jump, 27, passes 25. The gap from 24 to 25 is left over.",
+   "So 8 jumps, 1 left over. 25 ÷ 3 = 8 r 1."
+  ],
+  "why": "Each jump is a group of 3. The gap at the end is the remainder.",
+  "say": [
+   "Jump 3 at a time.",
+   "Stop before you pass 25.",
+   "Count the jumps.",
+   "25 ÷ 3 = 8 r 1."
+  ],
+  "answer": "25 ÷ 3 = 8 r 1."
+ },
+ "ido-2": {
+  "goal": "We find: 47 ÷ 4 = ? r ?",
+  "steps": [
+   "Share the 4 tens into 4 rows: 1 ten in each row.",
+   "Share the 7 ones into 4 rows: 1 one each. 3 ones are left over.",
+   "So one row is 1 ten and 1 one, with 3 left over. 47 ÷ 4 = 11 r 3."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go round is the remainder.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "47 ÷ 4 = 11 r 3."
+  ],
+  "answer": "47 ÷ 4 = 11 r 3."
+ },
+ "wedo-0": {
+  "goal": "We find: 17 ÷ 5 = ? r ?",
+  "steps": [
+   "Draw 17 dots. Ring 5 at a time.",
+   "Count in 5s as you ring: 5, 10, 15.",
+   "The dots left cannot make a group of 5.",
+   "So 3 rings, 2 left over. 17 ÷ 5 = 3 r 2."
+  ],
+  "why": "Each ring is a group of 5. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 5.",
+   "Count the rings.",
+   "Count the dots left.",
+   "17 ÷ 5 = 3 r 2."
+  ],
+  "answer": "17 ÷ 5 = 3 r 2."
+ },
+ "wedo-1": {
+  "goal": "We find: 22 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 22.",
+   "Jump 4 at a time: 4, 8, 12, 16, 20.",
+   "The next jump, 24, passes 22. The gap from 20 to 22 is left over.",
+   "So 5 jumps, 2 left over. 22 ÷ 4 = 5 r 2."
+  ],
+  "why": "Each jump is a group of 4. The gap at the end is the remainder.",
+  "say": [
+   "Jump 4 at a time.",
+   "Stop before you pass 22.",
+   "Count the jumps.",
+   "22 ÷ 4 = 5 r 2."
+  ],
+  "answer": "22 ÷ 4 = 5 r 2."
+ },
+ "youdo-0": {
+  "goal": "We find: 14 ÷ 3 = ? r ?",
+  "steps": [
+   "Draw 14 dots. Ring 3 at a time.",
+   "Count in 3s as you ring: 3, 6, 9, 12.",
+   "The dots left cannot make a group of 3.",
+   "So 4 rings, 2 left over. 14 ÷ 3 = 4 r 2."
+  ],
+  "why": "Each ring is a group of 3. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 3.",
+   "Count the rings.",
+   "Count the dots left.",
+   "14 ÷ 3 = 4 r 2."
+  ],
+  "answer": "14 ÷ 3 = 4 r 2."
+ },
+ "youdo-3": {
+  "goal": "We find: 26 ÷ 5 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 26.",
+   "Jump 5 at a time: 5, 10, 15, 20, 25.",
+   "The next jump, 30, passes 26. The gap from 25 to 26 is left over.",
+   "So 5 jumps, 1 left over. 26 ÷ 5 = 5 r 1."
+  ],
+  "why": "Each jump is a group of 5. The gap at the end is the remainder.",
+  "say": [
+   "Jump 5 at a time.",
+   "Stop before you pass 26.",
+   "Count the jumps.",
+   "26 ÷ 5 = 5 r 1."
+  ],
+  "answer": "26 ÷ 5 = 5 r 1."
+ },
+ "exit-0": {
+  "goal": "We find: 26 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 26.",
+   "Jump 4 at a time: 4, 8, 12, 16, 20, 24.",
+   "The next jump, 28, passes 26. The gap from 24 to 26 is left over.",
+   "So 6 jumps, 2 left over. 26 ÷ 4 = 6 r 2."
+  ],
+  "why": "Each jump is a group of 4. The gap at the end is the remainder.",
+  "say": [
+   "Jump 4 at a time.",
+   "Stop before you pass 26.",
+   "Count the jumps.",
+   "26 ÷ 4 = 6 r 2."
+  ],
+  "answer": "26 ÷ 4 = 6 r 2.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 26], "jumps": []}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"]]}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 26, 28], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"]], "shade": [[24, 26, "y"]], "pts": [[26, "26", "r"]]}, [{"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 26], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"]], "shade": [[24, 26, "y"]], "pts": [[26, "26", "r"]]}, {"k": "eq", "rows": ["26 ÷ 4 = 6 r 2"]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 19 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw 19 dots. Ring 4 at a time.",
+   "Count in 4s as you ring: 4, 8, 12, 16.",
+   "The dots left cannot make a group of 4.",
+   "So 4 rings, 3 left over. 19 ÷ 4 = 4 r 3."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "19 ÷ 4 = 4 r 3."
+  ],
+  "answer": "19 ÷ 4 = 4 r 3."
+ },
+ "youdo-2": {
+  "goal": "We find: 20 ÷ 3 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 20.",
+   "Jump 3 at a time: 3, 6, 9, 12, 15, 18.",
+   "The next jump, 21, passes 20. The gap from 18 to 20 is left over.",
+   "So 6 jumps, 2 left over. 20 ÷ 3 = 6 r 2."
+  ],
+  "why": "Each jump is a group of 3. The gap at the end is the remainder.",
+  "say": [
+   "Jump 3 at a time.",
+   "Stop before you pass 20.",
+   "Count the jumps.",
+   "20 ÷ 3 = 6 r 2."
+  ],
+  "answer": "20 ÷ 3 = 6 r 2."
+ },
+ "youdo-5": {
+  "goal": "We find: how many bags Sara fills and how many dates are left.",
+  "steps": [
+   "Draw a number line from 0 to 29.",
+   "Jump 3 at a time: 3, 6, 9 ... 27.",
+   "The next jump, 30, passes 29. The gap from 27 to 29 is left over.",
+   "So 29 ÷ 3 = 9 r 2. Sara fills 9 bags. 2 dates are left."
+  ],
+  "why": "Each jump is a group of 3. The gap at the end is the remainder.",
+  "say": [
+   "Jump 3 at a time.",
+   "Stop before you pass 29.",
+   "Count the jumps.",
+   "29 ÷ 3 = 9 r 2."
+  ],
+  "answer": "29 ÷ 3 = 9 r 2. Sara fills 9 bags. 2 dates are left."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "pre-1": {
+  "goal": "We find: 18 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 18: 3, 6, 9, 12, 15, 18.",
+   "Count the jumps: 6.",
+   "So 18 ÷ 3 = 6."
+  ],
+  "why": "6 × 3 = 18.",
+  "say": [
+   "How many 3s in 18?",
+   "3, 6, 9, 12, 15, 18.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "18 ÷ 3 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: 35 + 24 = .",
+  "steps": [
+   "Write 35 and 24 in columns, ones under ones.",
+   "Ones: 5 + 4 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 35 + 24 = 59."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "5 + 4 = 9 ones.",
+   "3 + 2 = 5 tens.",
+   "35 + 24 = 59."
+  ],
+  "answer": "35 + 24 = 59."
+ },
+ "pre-2": {
+  "goal": "We find: the multiple of 3 just below 25.",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "27 is past 25. Go back to the number before it.",
+   "So the multiple of 3 just below 25 is 24."
+  ],
+  "why": "8 × 3 = 24, and 1 more is 25.",
+  "say": [
+   "Count in 3s.",
+   "27 is too big.",
+   "24 is just below 25."
+  ],
+  "answer": "The multiple of 3 just below 25 is 24."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 23 ÷ 5 = 3 r 8 true?",
+  "steps": [
+   "The remainder must be less than 5. 8 is more than 5.",
+   "8 can make 1 more group of 5.",
+   "Now 4 groups of 5 is 20. Count the dots left.",
+   "So circle False. 23 ÷ 5 = 4 r 3."
+  ],
+  "why": "4 × 5 = 20 and 20 + 3 = 23.",
+  "say": [
+   "8 is more than 5.",
+   "Make 1 more group.",
+   "4 groups, 3 left."
+  ],
+  "answer": "False. 23 ÷ 5 = 4 r 3.",
+  "keep": [0, 1, {"k": "gk", "p": [["grp", 4, 5, {"k": "ring"}], ["cu", [[3, "b"]], {"per": 11}], ["eq", "4 × 5 = 20", 28]]}, {"k": "gk", "p": [["grp", 4, 5, {"k": "ring"}], ["cu", [[3, "b"]], {"per": 11}], ["eq", "23 ÷ 5 = [4] r [3]", 28], ["opt", ["True", ["False", "now"]]]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["grp", 4, 5, {"k": "ring"}], ["row", ["cu", [[3, "b"]], {"per": 11}], ["t", "less than 5?"]]]}, -1]
+ },
+ "youdo-6": {
+  "goal": "We decide: is 34 ÷ 4 = 7 r 6 true?",
+  "steps": [
+   "The remainder must be less than 4. 6 is more than 4.",
+   "6 can make 1 more group of 4.",
+   "Now 8 groups of 4 is 32. Count the dots left.",
+   "So circle False. 34 ÷ 4 = 8 r 2."
+  ],
+  "why": "8 × 4 = 32 and 32 + 2 = 34.",
+  "say": [
+   "6 is more than 4.",
+   "Make 1 more group.",
+   "8 groups, 2 left."
+  ],
+  "answer": "False. 34 ÷ 4 = 8 r 2.",
+  "keep": [0, 1, {"k": "gk", "p": [["grp", 8, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 11}], ["eq", "8 × 4 = 32", 28]]}, {"k": "gk", "p": [["grp", 8, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 11}], ["eq", "34 ÷ 4 = [8] r [2]", 28], ["opt", ["True", ["False", "now"]]]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["grp", 8, 4, {"k": "ring"}], ["row", ["cu", [[2, "b"]], {"per": 11}], ["t", "less than 4?"]]]}, -1]
+ },
+ "wedo-3": {
+  "goal": "We find: the remainder that is not possible when we divide by 4.",
+  "steps": [
+   "A remainder must be less than 4.",
+   "a) 1 is less than 4. Possible.",
+   "b) 3 is less than 4. Possible.",
+   "c) 5 is more than 4. It makes 1 more group.",
+   "So circle c) 5."
+  ],
+  "why": "5 left makes 1 more group of 4, with 1 left.",
+  "say": [
+   "Left over: less than 4.",
+   "1 and 3 are possible.",
+   "5 is not possible."
+  ],
+  "answer": "c) 5 is not possible.",
+  "keep": [-1, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 1", "b) 3", ["c) 5", "now"]]], ["cu", [[4, "r"]], {"per": 4}], ["cu", [[1, "r"], [3, "e"]], {"per": 4}]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: all the remainders that are possible when we divide by 4.",
+  "steps": [
+   "A remainder must be less than 4.",
+   "1 is less than 4. 3 is less than 4. Both are possible.",
+   "4 makes 1 more group. Not possible.",
+   "5 makes 1 more group too. Not possible.",
+   "So circle a) 1 and b) 3."
+  ],
+  "why": "4 or more left always makes 1 more group.",
+  "say": [
+   "Left over: less than 4.",
+   "1 and 3 are possible.",
+   "4 and 5 are not."
+  ],
+  "answer": "a) 1 and b) 3."
+ },
+ "youdo-7": {
+  "goal": "We find: ? ÷ 5 = 6 r 2.",
+  "steps": [
+   "6 groups of 5 is 6 × 5 = 30.",
+   "2 more are left over: 30 + 2 = 32.",
+   "So 32 ÷ 5 = 6 r 2."
+  ],
+  "why": "We put the groups and the left over back together.",
+  "say": [
+   "6 groups of 5 is 30.",
+   "2 more is 32.",
+   "The number is 32."
+  ],
+  "answer": "The missing number is 32."
+ },
+ "pre-0": {
+  "goal": "We find: how many groups of 4 there are.",
+  "steps": [
+   "Each loop has 4 dots. A loop is 1 group.",
+   "Count the loops, not the dots.",
+   "There are 4 loops in the top row and 1 loop under them.",
+   "So 4 + 1 = 5. There are 5 groups of 4."
+  ],
+  "why": "We count groups. The dots tell the size of each group.",
+  "say": [
+   "Each loop is a group of 4.",
+   "1, 2, 3, 4, 5 groups.",
+   "There are 5 groups of 4."
+  ],
+  "answer": "There are 5 groups of 4.",
+  "pic": {
+   "fp": "vg4l4s",
+   "see": [
+    ["Look at 1 loop. Count the dots in it: 1, 2, 3, 4. Each loop is a group of 4.", {"k": "own", "marks": [["fill", 4, 4, 156, 48, "y"]], "crop": [-2, -30, 730, 156]}],
+    ["Count the loops, not the dots. 1 group, 2 groups.", {"k": "own", "marks": [["t", 82, -13, "1", "b", 26], ["t", 260, -13, "2", "b", 26]], "crop": [-2, -30, 730, 156]}],
+    ["So keep counting the loops. Do not forget the last one. Write how many groups.", {"k": "own", "marks": [["t", 82, -13, "1", "b", 26], ["t", 260, -13, "2", "b", 26], ["t", 204, 98, "?", "r", 28]], "crop": [-2, -30, 730, 156]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 4, 4, 156, 48, "y"]], "crop": [-2, -30, 730, 156]},
+    {"k": "own", "marks": [["t", 82, -13, "1", "b", 26], ["t", 260, -13, "2", "b", 26]], "crop": [-2, -30, 730, 156]},
+    {"k": "own", "marks": [["t", 82, -13, "1", "b", 26], ["t", 260, -13, "2", "b", 26], ["t", 438, -13, "3", "b", 26], ["t", 616, -13, "4", "b", 26], ["t", 204, 98, "?", "r", 28]], "crop": [-2, -30, 730, 156]},
+    {"k": "own", "marks": [["t", 82, -13, "1", "b", 26], ["t", 260, -13, "2", "b", 26], ["t", 438, -13, "3", "b", 26], ["t", 616, -13, "4", "b", 26], ["t", 204, 98, "5", "b", 28]], "crop": [-2, -30, 730, 156]}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: can the remainder be 5? Then we find 23 ÷ 5.",
+  "steps": [
+   "Start with 23. Make groups of 5.",
+   "4 groups of 5 make 20. There are 3 left over.",
+   "5 left over would make 1 more group. So the remainder must be less than 5.",
+   "So circle No. 23 ÷ 5 = 4 r 3."
+  ],
+  "why": "When we divide by 5, we can have 0, 1, 2, 3 or 4 left over. 5 left over make a new group.",
+  "say": [
+   "Make groups of 5.",
+   "4 groups, 3 left over.",
+   "5 left over make 1 more group.",
+   "23 ÷ 5 = 4 r 3."
+  ],
+  "answer": "No. 23 ÷ 5 = 4 r 3.",
+  "keep": [{"k": "gk", "p": [["cu", [[23, "r"]], {"per": 10}]]}, {"k": "grp", "n": 4, "each": 5, "left": 3}, [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["3 is less than 5"]}], [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["23 ÷ 5 = 4 r 3"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+ }
+}

@@ -1,0 +1,446 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 6 = ?",
+  "steps": [
+   "Turn it: 5 × 6 = 6 × 5.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: 40 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 40: 10, 20, 30, 40.",
+   "Count the jumps: 4.",
+   "So 40 ÷ 10 = 4."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "How many 10s in 40?",
+   "10, 20, 30, 40.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4."
+ },
+ "youdo-4": {
+  "goal": "We find: how many circles Huda needs.",
+  "steps": [
+   "The key says 1 circle = 5 shells.",
+   "Count in 5s up to 45.",
+   "Draw 1 circle for each 5 you say.",
+   "Count the circles.",
+   "So 45 ÷ 5 = 9. Huda needs 9 circles."
+  ],
+  "why": "Each circle shows 5 shells, so we count in 5s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 5 shells.",
+   "Count in 5s to 45.",
+   "Huda needs 9 circles."
+  ],
+  "answer": "Huda needs 9 circles."
+ },
+ "warm-3": {
+  "goal": "We find: 246 + 138.",
+  "steps": [
+   "Write 246 and 138 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 2 + 1 = 3. Write 3.",
+   "So 246 + 138 = 384."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "246 + 138 = 384."
+  ],
+  "answer": "246 + 138 = 384."
+ },
+ "exit-1": {
+  "goal": "We find: where the Red bar stops.",
+  "steps": [
+   "Find Red along the bottom.",
+   "The scale goes up in 10s.",
+   "Find 30 on the scale.",
+   "Go across from 30 to the Red bar. The top of the bar goes there.",
+   "So draw the Red bar from 0 up to 30. It stops at 30."
+  ],
+  "why": "The scale counts in 10s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale goes up in 10s.",
+   "I find 30 on the scale.",
+   "The bar stops at 30."
+  ],
+  "answer": "The Red bar stops at 30."
+ },
+ "ido-1": {
+  "goal": "We find: where the dates bar stops.",
+  "steps": [
+   "Find dates along the bottom.",
+   "The scale goes up in 5s.",
+   "Find 20 on the scale.",
+   "Go across from 20 to the dates bar. The top of the bar goes there.",
+   "So draw the dates bar from 0 up to 20. It stops at 20."
+  ],
+  "why": "The scale counts in 5s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale goes up in 5s.",
+   "I find 20 on the scale.",
+   "The bar stops at 20."
+  ],
+  "answer": "The dates bar stops at 20."
+ },
+ "youdo-1": {
+  "goal": "We find: where the red bar stops.",
+  "steps": [
+   "Find red along the bottom.",
+   "The scale goes up in 2s.",
+   "Find 8 on the scale.",
+   "Go across from 8 to the red bar. The top of the bar goes there.",
+   "So draw the red bar from 0 up to 8. It stops at 8."
+  ],
+  "why": "The scale counts in 2s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale goes up in 2s.",
+   "I find 8 on the scale.",
+   "The bar stops at 8."
+  ],
+  "answer": "The red bar stops at 8."
+ },
+ "wedo-0": {
+  "goal": "We find: where the dates bar and the orange bar stop.",
+  "steps": [
+   "Read the table: dates 20 and orange 10.",
+   "The scale goes up in 5s.",
+   "Dates: find 20 on the scale. Go across to the dates bar.",
+   "Orange: find 10 on the scale. Go across to the orange bar.",
+   "So draw the bars. Dates stops at 20 and orange stops at 10."
+  ],
+  "why": "The scale counts in 5s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale goes up in 5s.",
+   "Dates stops at 20.",
+   "Orange stops at 10."
+  ],
+  "answer": "Dates: the bar stops at 20. Orange: the bar stops at 10."
+ },
+ "wedo-2": {
+  "goal": "We find: where each bar stops.",
+  "steps": [
+   "Read the table: red 30, blue 50 and white 40.",
+   "The scale goes up in 10s.",
+   "Find each number on the scale.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw each bar from 0 up to its number. Red stops at 30, blue stops at 50 and white stops at 40."
+  ],
+  "why": "The scale counts in 10s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale goes up in 10s.",
+   "Red 30, blue 50, white 40."
+  ],
+  "answer": "Blue: the bar stops at 50. Red stops at 30, white at 40."
+ },
+ "youdo-3": {
+  "goal": "We find: where the Monday and Tuesday bars stop.",
+  "steps": [
+   "Read the table: Monday 25 and Tuesday 35.",
+   "The scale goes up in 5s.",
+   "Monday: find 25 on the scale. Go across to the Monday bar.",
+   "Tuesday: find 35 on the scale. Go across to the Tuesday bar.",
+   "So draw the bars. Monday stops at 25 and Tuesday stops at 35."
+  ],
+  "why": "The scale counts in 5s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale goes up in 5s.",
+   "Monday stops at 25.",
+   "Tuesday stops at 35."
+  ],
+  "answer": "Tuesday: the bar stops at 35. Monday stops at 25."
+ },
+ "warm-2": {
+  "goal": "We find: how many chose pears.",
+  "steps": [
+   "Find the Pears row. The key: 1 circle = 2.",
+   "The Pears row has 3 circles.",
+   "Count in 2s, 1 count for each circle.",
+   "So 2, 4, 6. 6 children chose pears."
+  ],
+  "why": "Each circle is 2, so we count in 2s.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "6 children chose pears."
+  ],
+  "answer": "6 children chose pears."
+ },
+ "pre-2": {
+  "goal": "We find: how many riyals Ali has.",
+  "steps": [
+   "Find the Ali row. The key: 1 circle = 10.",
+   "The Ali row has 3 circles.",
+   "Count in 10s, 1 count for each circle.",
+   "So 10, 20, 30. Ali has 30 riyals."
+  ],
+  "why": "Each circle is 10 riyals, so we count in 10s.",
+  "say": [
+   "1 circle is 10 riyals.",
+   "I count in 10s.",
+   "Ali has 30 riyals."
+  ],
+  "answer": "Ali has 30 riyals."
+ },
+ "pre-0": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "15 and 5 more is 20.",
+   "So the missing number is 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: 2, 4, 6, 8, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
+ },
+ "youdo-6": {
+  "goal": "We find: the key that gives whole circles for 40, 25 and 50.",
+  "steps": [
+   "Key of 2: 24, 26. It misses 25.",
+   "Key of 10: 20, 30. It misses 25.",
+   "Key of 5: 8 circles make 40, 5 make 25, 10 make 50.",
+   "So circle the key of 5."
+  ],
+  "why": "40, 25 and 50 are all in the 5s count.",
+  "say": [
+   "Count in 5s.",
+   "It lands on 25, 40, 50.",
+   "Circle the key of 5."
+  ],
+  "answer": "The key of 5 gives whole circles for every row."
+ },
+ "ido-0": {
+  "goal": "We find: how many circles Sara has.",
+  "steps": [
+   "The key: 1 circle = 2 books. We divide each number by 2.",
+   "Omar: 6 ÷ 2 = 3 circles.",
+   "Mariam: 10 ÷ 2 = 5 circles.",
+   "So Sara has 8 ÷ 2 = 4 circles."
+  ],
+  "why": "Each circle is a group of 2 books. Count in 2s to check: 2, 4, 6, 8.",
+  "say": [
+   "1 circle is 2 books.",
+   "I count in 2s.",
+   "8 books is 4 circles."
+  ],
+  "answer": "Sara 4 circles, Omar 3 circles, Mariam 5 circles.",
+  "pic": {
+   "fp": "3i9akw",
+   "make": [
+    ["Sara read 8 books. Count out 8 cubes. 1 cube is 1 book.", {"k": "arr", "r": 1, "c": 8, "as": "cube"}],
+    ["Put the cubes in groups of 2. 1 circle stands for 2 books.", {"k": "grp", "n": 4, "each": 2, "as": "cube"}],
+    ["Put down 1 paper circle for each group. Start like this. Keep going. Count the circles.", [{"k": "grp", "n": 4, "each": 2, "as": "cube"}, {"k": "gk", "p": [["cu", [[2, "o"]]]]}]]
+   ],
+   "see": [
+    ["Read the table. Sara read 8 books. The key says 1 circle = 2 books.", [{"k": "own", "crop": [145, 0, 336, 206], "marks": [["ring", 153, 53, 320, 48]]}, {"k": "own", "crop": [736, 300, 552, 80], "marks": [["ring", 742, 304, 540, 70]]}]],
+    ["Now Sara: 8 books. Draw 1 circle: that is 2. Draw 1 more: that is 4.", {"k": "own", "crop": [666, 0, 626, 380], "marks": [["fill", 838, 60, 446, 76, "w"], ["fill", 838, 140, 446, 76, "w"], ["fill", 838, 220, 446, 76, "w"], ["path", "M851 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 98, "2", "b", 24], ["path", "M923 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 952, 98, "4", "b", 24]]}],
+    ["Keep counting in 2s to 8. Each jump is 1 circle.", [{"k": "own", "h": 170, "crop": [666, 0, 626, 380], "marks": [["fill", 838, 60, 446, 76, "w"], ["fill", 838, 140, 446, 76, "w"], ["fill", 838, 220, 446, 76, "w"], ["path", "M851 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["path", "M923 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"]]}]],
+    ["Now Omar: 6 books. Count in 2s to 6. Then count in 2s to 10 for Mariam.", [{"k": "own", "crop": [145, 0, 336, 206], "h": 150, "marks": [["ring", 153, 103, 320, 48], ["ring", 153, 153, 320, 48]]}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"]], "ring": [6, 10]}]],
+    ["So draw 1 circle for every 2 books, for each name. Write how many circles Sara has.", {"k": "own", "crop": [666, 0, 626, 380], "marks": [["fill", 838, 60, 446, 76, "w"], ["fill", 838, 140, 446, 76, "w"], ["fill", 838, 220, 446, 76, "w"], ["path", "M851 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 98, "2", "b", 24], ["path", "M923 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 952, 98, "4", "b", 24], ["path", "M851 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 178, "2", "b", 24]]}]
+   ],
+   "write": [
+    [{"k": "own", "crop": [145, 0, 336, 206], "marks": [["ring", 153, 53, 320, 48]]}, {"k": "own", "crop": [736, 300, 552, 80], "marks": [["ring", 742, 304, 540, 70]]}],
+    {"k": "own", "marks": [["fill", 838, 60, 446, 76, "w"], ["fill", 838, 140, 446, 76, "w"], ["fill", 838, 220, 446, 76, "w"], ["path", "M851 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 178, "2", "b", 24], ["path", "M923 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 952, 178, "4", "b", 24], ["path", "M995 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1024, 178, "6", "b", 24]], "crop": [666, 0, 626, 380]},
+    {"k": "own", "marks": [["fill", 838, 60, 446, 76, "w"], ["fill", 838, 140, 446, 76, "w"], ["fill", 838, 220, 446, 76, "w"], ["path", "M851 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 178, "2", "b", 24], ["path", "M923 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 952, 178, "4", "b", 24], ["path", "M995 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1024, 178, "6", "b", 24], ["path", "M851 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 258, "2", "b", 24], ["path", "M923 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 952, 258, "4", "b", 24], ["path", "M995 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1024, 258, "6", "b", 24], ["path", "M1067 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1096, 258, "8", "b", 24], ["path", "M1139 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1168, 258, "10", "b", 24]], "crop": [666, 0, 626, 380]},
+    {"k": "own", "marks": [["fill", 838, 60, 446, 76, "w"], ["fill", 838, 140, 446, 76, "w"], ["fill", 838, 220, 446, 76, "w"], ["path", "M851 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 178, "2", "b", 24], ["path", "M923 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 952, 178, "4", "b", 24], ["path", "M995 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1024, 178, "6", "b", 24], ["path", "M851 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 258, "2", "b", 24], ["path", "M923 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 952, 258, "4", "b", 24], ["path", "M995 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1024, 258, "6", "b", 24], ["path", "M1067 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1096, 258, "8", "b", 24], ["path", "M1139 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1168, 258, "10", "b", 24], ["path", "M851 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 880, 98, "2", "b", 24], ["path", "M923 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 952, 98, "4", "b", 24], ["path", "M995 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1024, 98, "6", "b", 24], ["path", "M1067 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1096, 98, "8", "b", 24]], "crop": [666, 0, 626, 380]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many circles for Football.",
+  "steps": [
+   "The key: 1 circle = 5 children. We divide each number by 5.",
+   "Swimming: 15 ÷ 5 = 3 circles.",
+   "Running: 10 ÷ 5 = 2 circles.",
+   "So Football has 20 ÷ 5 = 4 circles."
+  ],
+  "why": "Each circle is a group of 5 children. Count in 5s to check: 5, 10, 15, 20.",
+  "say": [
+   "1 circle is 5 children.",
+   "I count in 5s.",
+   "20 children is 4 circles."
+  ],
+  "answer": "Football 4 circles, Swimming 3 circles, Running 2 circles.",
+  "pic": {
+   "fp": "tbf1pc",
+   "make": [
+    ["Football is 20 children. Count out 20 cubes. 1 cube is 1 child.", {"k": "arr", "r": 2, "c": 10, "as": "cube"}],
+    ["Put the cubes in groups of 5. 1 circle stands for 5 children.", {"k": "grp", "n": 4, "each": 5, "as": "cube"}],
+    ["Put down 1 paper circle for each group. Start like this. Keep going. Count the circles.", [{"k": "grp", "n": 4, "each": 5, "as": "cube"}, {"k": "gk", "p": [["cu", [[2, "g"]]]]}]]
+   ],
+   "see": [
+    ["Read the table. Football is 20 children. The key says 1 circle = 5 children.", [{"k": "own", "crop": [125, 0, 322, 206], "marks": [["ring", 131, 53, 310, 48]]}, {"k": "own", "crop": [680, 249.5, 504, 78.5], "marks": [["ring", 686, 252, 494, 70]]}]],
+    ["Start with Running: 10 children. Count in 5s: 5, 10. Draw 1 circle each time.", {"k": "own", "crop": [610, 0, 574, 328], "marks": [["path", "M815 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 206, "5", "b", 24], ["path", "M887 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 206, "10", "b", 24]]}],
+    ["Now Football: 20 children. Draw 2 circles: 5, 10. Is that 20 yet?", {"k": "own", "crop": [610, 0, 574, 328], "marks": [["path", "M815 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 206, "5", "b", 24], ["path", "M887 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 206, "10", "b", 24], ["path", "M815 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 46, "5", "b", 24], ["path", "M887 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 46, "10", "b", 24]]}],
+    ["Count in 5s to 20. Each jump is 1 circle.", [{"k": "own", "crop": [610, 0, 574, 328], "marks": [["path", "M815 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["path", "M887 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["path", "M815 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["path", "M887 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"]], "h": 170}, {"k": "line", "lo": 0, "hi": 25, "step": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}]],
+    ["So draw all the circles for Football. Write how many. Then draw Swimming: count to 15.", {"k": "own", "crop": [610, 0, 574, 328], "marks": [["path", "M815 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 206, "5", "b", 24], ["path", "M887 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 206, "10", "b", 24], ["path", "M815 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 46, "5", "b", 24], ["path", "M887 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 46, "10", "b", 24]]}]
+   ],
+   "write": [
+    [{"k": "own", "crop": [125, 0, 322, 206], "marks": [["ring", 131, 53, 310, 48]]}, {"k": "own", "crop": [680, 249.5, 504, 78.5], "marks": [["ring", 686, 252, 494, 70]]}],
+    {"k": "own", "marks": [["path", "M815 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 126, "5", "b", 24], ["path", "M887 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 126, "10", "b", 24], ["path", "M959 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 988, 126, "15", "b", 24]], "crop": [610, 0, 574, 328]},
+    {"k": "own", "marks": [["path", "M815 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 126, "5", "b", 24], ["path", "M887 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 126, "10", "b", 24], ["path", "M959 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 988, 126, "15", "b", 24], ["path", "M815 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 206, "5", "b", 24], ["path", "M887 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 206, "10", "b", 24]], "crop": [610, 0, 574, 328]},
+    {"k": "own", "marks": [["path", "M815 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 126, "5", "b", 24], ["path", "M887 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 126, "10", "b", 24], ["path", "M959 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 988, 126, "15", "b", 24], ["path", "M815 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 206, "5", "b", 24], ["path", "M887 206 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 206, "10", "b", 24], ["path", "M815 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 844, 46, "5", "b", 24], ["path", "M887 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 916, 46, "10", "b", 24], ["path", "M959 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 988, 46, "15", "b", 24], ["path", "M1031 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "g"], ["t", 1060, 46, "20", "b", 24]], "crop": [610, 0, 574, 328]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many circles Ali has.",
+  "steps": [
+   "The key: 1 circle = 2 stickers. We divide each number by 2.",
+   "Noor: 4 ÷ 2 = 2 circles.",
+   "So Ali has 6 ÷ 2 = 3 circles."
+  ],
+  "why": "Each circle is a group of 2 stickers. Count in 2s to check: 2, 4, 6.",
+  "say": [
+   "1 circle is 2 stickers.",
+   "I count in 2s.",
+   "6 stickers is 3 circles."
+  ],
+  "answer": "Ali 3 circles, Noor 2 circles.",
+  "pic": {
+   "fp": "1rft43j",
+   "make": [
+    ["Ali has 6 stickers. Count out 6 cubes. 1 cube is 1 sticker.", {"k": "arr", "r": 1, "c": 6, "as": "cube"}],
+    ["Put the cubes in groups of 2. 1 circle stands for 2 stickers.", {"k": "grp", "n": 3, "each": 2, "as": "cube"}],
+    ["Put down 1 paper circle for each group. Start like this. Keep going. Count the circles.", [{"k": "grp", "n": 3, "each": 2, "as": "cube"}, {"k": "gk", "p": [["cu", [[1, "p"]]]]}]]
+   ],
+   "see": [
+    ["Read the table. Ali has 6 stickers. The key says 1 circle = 2 stickers.", [{"k": "own", "crop": [94, 0, 292, 158], "marks": [["ring", 100, 53, 280, 48]]}, {"k": "own", "crop": [588, 169.5, 412, 78.5], "marks": [["ring", 594, 172, 402, 70]]}]],
+    ["Start with Noor: 4 stickers. Count in 2s: 2, 4. Draw 1 circle each time.", {"k": "own", "crop": [518, 0, 482, 248], "marks": [["path", "M703 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 732, 126, "2", "b", 24], ["path", "M775 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 804, 126, "4", "b", 24]]}],
+    ["Now Ali: 6 stickers. Count in 2s to 6. Each jump is 1 circle.", [{"k": "own", "crop": [518, 0, 482, 248], "marks": [["path", "M703 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["path", "M775 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"]], "h": 170}, {"k": "line", "lo": 0, "hi": 8, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"]]}]],
+    ["So draw the circles for Ali. Keep counting to 6. Write how many circles.", {"k": "own", "crop": [518, 0, 482, 248], "marks": [["path", "M703 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 732, 126, "2", "b", 24], ["path", "M775 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 804, 126, "4", "b", 24], ["path", "M703 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 732, 46, "2", "b", 24]]}]
+   ],
+   "write": [
+    [{"k": "own", "crop": [94, 0, 292, 158], "marks": [["ring", 100, 53, 280, 48]]}, {"k": "own", "crop": [588, 169.5, 412, 78.5], "marks": [["ring", 594, 172, 402, 70]]}],
+    {"k": "own", "marks": [["path", "M703 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 732, 126, "2", "b", 24], ["path", "M775 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 804, 126, "4", "b", 24]], "crop": [518, 0, 482, 248]},
+    {"k": "own", "marks": [["path", "M703 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 732, 126, "2", "b", 24], ["path", "M775 126 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 804, 126, "4", "b", 24], ["path", "M703 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 732, 46, "2", "b", 24], ["path", "M775 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 804, 46, "4", "b", 24], ["path", "M847 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "p"], ["t", 876, 46, "6", "b", 24]], "crop": [518, 0, 482, 248]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many circles for Class B.",
+  "steps": [
+   "The key: 1 circle = 10 riyals. We divide each number by 10.",
+   "Class A: 30 ÷ 10 = 3 circles.",
+   "Class C: 40 ÷ 10 = 4 circles.",
+   "So Class B needs 50 ÷ 10 = 5 circles."
+  ],
+  "why": "Each circle is a group of 10 riyals. Count in 10s to check: 10, 20, 30, 40, 50.",
+  "say": [
+   "1 circle is 10 riyals.",
+   "I count in 10s.",
+   "QR 50 is 5 circles."
+  ],
+  "answer": "Class B needs 5 circles. Class A 3 circles, Class C 4 circles.",
+  "pic": {
+   "fp": "1n6q6tc",
+   "make": [
+    ["Class B has QR 50. Take a QR 50 note.", {"k": "gk", "p": [["mon", ["n50"]]]}],
+    ["Exchange the QR 50 note for QR 10 notes.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10"]]]}],
+    ["1 circle stands for 10 riyals. Put down 1 paper circle for each note. Keep going. Count the circles.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10"]], ["cu", [[2, "o"]]]]}]
+   ],
+   "see": [
+    ["Read the table. Class B has QR 50. The key says 1 circle = 10 riyals.", [{"k": "own", "crop": [105, 0, 342, 206], "marks": [["ring", 111, 103, 330, 48]]}, {"k": "own", "crop": [660, 301.5, 484, 78.5], "marks": [["ring", 666, 304, 474, 70]]}]],
+    ["Start with Class A: QR 30. Count in 10s: 10, 20, 30. Draw 1 circle each time.", {"k": "own", "crop": [590, 0, 554, 380], "marks": [["path", "M775 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 98, "10", "b", 24], ["path", "M847 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 98, "20", "b", 24], ["path", "M919 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 98, "30", "b", 24]]}],
+    ["Now Class B: QR 50. Draw 2 circles: 10, 20. Is that 50 yet?", {"k": "own", "crop": [590, 0, 554, 380], "marks": [["path", "M775 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 98, "10", "b", 24], ["path", "M847 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 98, "20", "b", 24], ["path", "M919 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 98, "30", "b", 24], ["path", "M775 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 178, "10", "b", 24], ["path", "M847 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 178, "20", "b", 24]]}],
+    ["Count in 10s to 50. Each jump is 1 circle.", [{"k": "own", "crop": [590, 0, 554, 380], "marks": [["path", "M775 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["path", "M847 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["path", "M919 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["path", "M775 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["path", "M847 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"]], "h": 170}, {"k": "line", "lo": 0, "hi": 60, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]]}]],
+    ["So draw all the circles for Class B. Write how many. Then draw Class C: count to 40.", {"k": "own", "crop": [590, 0, 554, 380], "marks": [["path", "M775 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 98, "10", "b", 24], ["path", "M847 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 98, "20", "b", 24], ["path", "M919 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 98, "30", "b", 24], ["path", "M775 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 178, "10", "b", 24], ["path", "M847 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 178, "20", "b", 24]]}]
+   ],
+   "write": [
+    [{"k": "own", "crop": [105, 0, 342, 206], "marks": [["ring", 111, 103, 330, 48]]}, {"k": "own", "crop": [660, 301.5, 484, 78.5], "marks": [["ring", 666, 304, 474, 70]]}],
+    {"k": "own", "marks": [["path", "M775 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 98, "10", "b", 24], ["path", "M847 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 98, "20", "b", 24], ["path", "M919 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 98, "30", "b", 24]], "crop": [590, 0, 554, 380]},
+    {"k": "own", "marks": [["path", "M775 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 98, "10", "b", 24], ["path", "M847 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 98, "20", "b", 24], ["path", "M919 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 98, "30", "b", 24], ["path", "M775 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 258, "10", "b", 24], ["path", "M847 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 258, "20", "b", 24], ["path", "M919 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 258, "30", "b", 24], ["path", "M991 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1020, 258, "40", "b", 24]], "crop": [590, 0, 554, 380]},
+    {"k": "own", "marks": [["path", "M775 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 98, "10", "b", 24], ["path", "M847 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 98, "20", "b", 24], ["path", "M919 98 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 98, "30", "b", 24], ["path", "M775 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 258, "10", "b", 24], ["path", "M847 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 258, "20", "b", 24], ["path", "M919 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 258, "30", "b", 24], ["path", "M991 258 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1020, 258, "40", "b", 24], ["path", "M775 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 804, 178, "10", "b", 24], ["path", "M847 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 876, 178, "20", "b", 24], ["path", "M919 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 948, 178, "30", "b", 24], ["path", "M991 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1020, 178, "40", "b", 24], ["path", "M1063 178 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 1092, 178, "50", "b", 24]], "crop": [590, 0, 554, 380]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many circles for QR 35.",
+  "steps": [
+   "1 circle = 10 riyals. 3 circles = 30 riyals.",
+   "35 − 30 = 5. QR 5 is left.",
+   "5 is half of 10. Draw half a circle.",
+   "So Class D has 3 and a half circles."
+  ],
+  "why": "Half a circle stands for half of 10 riyals. That is 5 riyals.",
+  "say": [
+   "3 circles make 30.",
+   "5 is half of 10.",
+   "Draw 3 and a half circles."
+  ],
+  "answer": "3 and a half circles. 3 circles = 30 and half a circle = 5.",
+  "pic": {
+   "fp": "138hlxx",
+   "make": [
+    ["Make QR 35. Use QR 10 notes first, then a QR 5 note.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n5"]]]}],
+    ["1 circle stands for 10 riyals. Put down 1 paper circle for each QR 10 note.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n5"]], ["cu", [[3, "o"]]]]}],
+    ["QR 5 is left. QR 5 is half of QR 10. Fold a paper circle in half.", {"k": "frac", "as": "circle", "items": [[1, 2, "QR 5"]]}]
+   ],
+   "see": [
+    ["Read the key. 1 circle stands for 10 riyals. Class D has QR 35.", {"k": "own", "marks": [["ring", 76, 92, 474, 70], ["ring", 8, 30, 154, 40]]}],
+    ["Draw 1 circle: 10. Draw 1 more: 20. Is that 35 yet?", {"k": "own", "marks": [["path", "M185 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 214, 46, "10", "b", 24], ["path", "M257 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 286, 46, "20", "b", 24]]}],
+    ["Count in 10s on a number line. After 30, only 5 more. A whole jump goes too far.", [{"k": "own", "marks": [["path", "M185 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["path", "M257 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"]], "h": 170}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 35, "5"]], "ring": [35]}]],
+    ["A whole circle is QR 10. How much is half a circle?", {"k": "frac", "as": "circle", "items": [[2, 2, "QR 10"], [1, 2, "QR ?"]]}],
+    ["So draw whole circles to 30. Then draw a part of a circle for the last 5. Write how many.", {"k": "own", "marks": [["path", "M185 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 214, 46, "10", "b", 24], ["path", "M257 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 286, 46, "20", "b", 24]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M185 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 214, 46, "10", "b", 24], ["path", "M257 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 286, 46, "20", "b", 24], ["path", "M329 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 358, 46, "30", "b", 24]]},
+    [{"k": "own", "marks": [["path", "M185 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["path", "M257 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["path", "M329 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"]], "h": 170}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 35, "5"]], "ring": [35]}],
+    {"k": "frac", "as": "circle", "items": [[2, 2, "QR 10"], [1, 2, "QR 5"]]},
+    {"k": "own", "marks": [["path", "M185 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 214, 46, "10", "b", 24], ["path", "M257 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 286, 46, "20", "b", 24], ["path", "M329 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 358, 46, "30", "b", 24], ["path", "M430 17A29 29 0 0 0 430 75Z", "o"], ["t", 418, 46, "5", "b", 20]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many circles show 20 books.",
+  "steps": [
+   "Read the key: 1 circle = 5 books.",
+   "Count in 5s. Draw 1 circle for each count: 5, 10.",
+   "Go on to 20: 15, 20. Then count the circles.",
+   "So 20 books = 4 circles."
+  ],
+  "why": "4 groups of 5 is 20.",
+  "say": [
+   "1 circle is 5 books.",
+   "I count in 5s to 20.",
+   "I draw 4 circles."
+  ],
+  "answer": "20 books = 4 circles.",
+  "keep": [{"k": "own", "marks": [["ring", 180, 92, 250, 68]]}, {"k": "own", "marks": [["path", "M184,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M256,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["t", 214, 46, "5", "b", 30], ["t", 286, 46, "10", "b", 30]]}, {"k": "own", "marks": [["path", "M184,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M256,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M328,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M400,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["t", 214, 46, "5", "b", 30], ["t", 286, 46, "10", "b", 30], ["t", 358, 46, "15", "b", 30], ["t", 430, 46, "20", "b", 30]]}, [{"k": "own", "marks": [["path", "M184,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M256,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M328,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M400,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["t", 214, 46, "5", "b", 30], ["t", 286, 46, "10", "b", 30], ["t", 358, 46, "15", "b", 30], ["t", 430, 46, "20", "b", 30]]}, {"k": "gk", "p": [["eq", "20 books = {b:4} circles", 36]]}]]
+ }
+}

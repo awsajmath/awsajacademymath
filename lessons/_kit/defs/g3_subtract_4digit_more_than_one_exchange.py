@@ -54,8 +54,8 @@ L = dict(
         dict(prompt="Subtract 461 − 278.", svg=colm("461", "278", "−"), a="183"),
         dict(prompt="Which subtraction needs 2 exchanges? Circle it.",
              work=mc(["435 − 124", "435 − 136", "435 − 416"]), a="b) 435 − 136 (ones and tens)"),
-        dict(prompt="Tiny says: 413 − 234 = 221. Is Tiny right?", svg=colm("413", "234", "−", ans="221"),
-             work=yes_no() + fr("413 − 234 = {B}"), a="No. Tiny took the smaller digit from the bigger one. 413 − 234 = 179."),
+        dict(prompt="Tamim says: 413 − 234 = 221. Is Tamim right?", svg=colm("413", "234", "−", ans="221"),
+             work=yes_no() + fr("413 − 234 = {B}"), a="No. Tamim took the smaller digit from the bigger one. 413 − 234 = 179."),
         dict(prompt="Find the missing digit.", svg=colm("?32", "417", "−", ans="415"), a="8 (832 − 417 = 415)"),
     ],
     youdo=[
@@ -93,7 +93,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>435 − 268: counters and the column side by side; exchange in the ones and in the tens.</li><li>402 − 119: across the 0 in the tens.</li><li>500 − 174: across two zeros.</li></ol>
 <h4>Watch for</h4><ul><li><b>Smaller from bigger (2 − 8 → 6):</b> “The top number is the whole. Is there enough?”</li><li><b>Stops at a 0:</b> “No tens. Go next door: 1 hundred = 10 tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to a column and asks “Enough?”. Partner B says the stem and does the exchange. Swap each column.</p>
-<h4>Watch for</h4><ul><li><b>Forgets the digit is 1 less:</b> “You took one from here. Use the new number.”</li><li><b>Agrees with Tiny:</b> “Can we take 4 ones from 3 ones?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Forgets the digit is 1 less:</b> “You took one from here. Use the new number.”</li><li><b>Agrees with Tamim:</b> “Can we take 4 ones from 3 ones?”</li></ul>
 <h4>If stuck</h4><p>2-digit numbers first (52 − 18), then back to 3 digits.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and a Th H T O chart on every table.</p>
 <h4>Skip if overloaded</h4><p>Protect: two exchanges with counters and the column method. Leave the jug problem and true or false until the method is secure.</p>""",
@@ -155,13 +155,13 @@ finish(L, {
              ell="Partners: A asks “Enough?”, B says the stem.", tier2="Counters on a printed chart.",
              watch="Forgetting the tens is now 5. Response: “You took 1 ten. Use the new digit.”", tools=[PV("461"), COLT("461", "278")]),
         dict(intro="In this problem we find the subtraction with 2 exchanges.", point="Check each column: is the top digit smaller? Count those columns.",
-             steps=["a) 5 − 4, 3 − 2, 4 − 1: 0 exchanges.", "b) 5 − 6 and 3 − 3 after the exchange: 2 exchanges.", "c) only 5 − 6: 1 exchange.", "Circle b."],
+             steps=["a) 5 − 4, 3 − 2, 4 − 1: 0 exchanges.", "b) 5 − 6, then 2 − 3 after the exchange: 2 exchanges.", "c) only 5 − 6: 1 exchange.", "Circle b."],
              ell="Read each subtraction aloud. Frame: “This needs ___ exchanges.”", tier2="Write each one in a column grid first.",
              watch="Counting only the ones. Response: “After the exchange, the tens has 2. Is 2 enough to take 3?”", tools=[COLT("435", "136")]),
-        dict(intro="In this problem we check Tiny's answer.", point="Tiny took the smaller digit from the bigger one in each column. The top number is the whole.",
+        dict(intro="In this problem we check Tamim's answer.", point="Tamim took the smaller digit from the bigger one in each column. The top number is the whole.",
              steps=["Ones: 3 − 4. Not enough: exchange.", "Do the subtraction again with exchanges: 179.", "Circle No."],
-             say="“Can we take 4 ones from 3 ones?”", student="“Tiny is not right. Tiny did 4 − 3, not 3 − 4.”",
-             ell="Frame: “Tiny is not right because ___.”", tier2="Make 413 with counters and try to take 4 ones.",
+             say="“Can we take 4 ones from 3 ones?”", student="“Tamim is not right. Tamim did 4 − 3, not 3 − 4.”",
+             ell="Frame: “Tamim is not right because ___.”", tier2="Make 413 with counters and try to take 4 ones.",
              watch="Agreeing because each column looks right. Response: “Check: 221 + 234. Is it 413?”", tools=[COLT("413", "234")],
              reveals="Whether the student reads the top number as the whole."),
         dict(intro="In this problem we find the missing digit.", point="Work column by column: ones and tens are done, so the hundreds: ? − 4 = 4.",
@@ -258,7 +258,7 @@ _SUP = {
         S(MAKE("461", "278"), VIS, "“You took 1 ten. Use the new tens digit.”", "Check: 183 + 278 = 461.", [PV("461"), COLT("461", "278")]),
         S(["Make 435 with counters.", "For each choice, look at each column: is the top digit smaller?", "Put a sticky note on each column that needs an exchange."], ["Write each subtraction in a grid.", "Circle the columns where the top digit is smaller."],
           "“Count the columns that need an exchange.”", "Check b) column by column with counters.", [COLT("435", "136"), COLT("435", "416")]),
-        S(["Make 413 with counters.", "Try to take 4 ones from 3 ones: not enough.", "Exchange and finish: 179."], ["Write Tiny's answer.", "Add 221 + 234: is it 413?"], "“The top number is the whole. Take from the top.”", "Check by adding.", [PV("413"), COLT("413", "234")]),
+        S(["Make 413 with counters.", "Try to take 4 ones from 3 ones: not enough.", "Exchange and finish: 179."], ["Write Tamim's answer.", "Add 221 + 234: is it 413?"], "“The top number is the whole. Take from the top.”", "Check by adding.", [PV("413"), COLT("413", "234")]),
         S(["Make the bottom number, 417, and the answer, 415, with counters.", "Put them together: 832.", "The hundreds: 8."], ["Write ? − 4 = 4 for the hundreds.", "Count on from 4 to find ?."], "“What do we take 4 from to leave 4?”", "Use addition: 415 + 417.", [COLT("832", "417"), {"k": "column", "op": "+", "a": 415, "b": 417}]),
     ],
     "youdo": [

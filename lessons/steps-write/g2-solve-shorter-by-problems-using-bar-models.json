@@ -1,0 +1,675 @@
+{
+ "pre-0": {
+  "goal": "We find: 50 − 30 = ?",
+  "steps": [
+   "50 is 5 tens. 30 is 3 tens.",
+   "Think 5 − 3 = 2.",
+   "2 tens is 20.",
+   "So 50 − 30 = 20."
+  ],
+  "why": "5 − 3 = 2, so 5 tens − 3 tens = 2 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "30 is 3 tens.",
+   "5 − 3 = 2.",
+   "50 − 30 = 20."
+  ],
+  "answer": "50 − 30 = 20."
+ },
+ "warm-0": {
+  "goal": "We find: the total of 50 dh and 25 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "50 + 25 = 75 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
+ },
+ "pre-1": {
+  "goal": "We decide: which is shorter: 14 cm or 19 cm?",
+  "steps": [
+   "14 is less than 19.",
+   "So circle 14 cm. It is shorter."
+  ],
+  "why": "Same unit: compare the numbers.",
+  "say": [
+   "Same unit:",
+   "the number that is less is shorter."
+  ],
+  "answer": "14 cm is shorter than 19 cm."
+ },
+ "warm-1": {
+  "goal": "We find: 10 × 6 = ?",
+  "steps": [
+   "Turn it: 10 × 6 = 6 × 10.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 10 × 6 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "10 × 6 = 60."
+  ],
+  "answer": "10 × 6 = 60."
+ },
+ "warm-3": {
+  "goal": "We find: 85 − 37.",
+  "steps": [
+   "Write 85 over 37, ones under ones.",
+   "Ones: 5 is less than 7. Exchange 1 ten: 15 − 7 = 8.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "So 85 − 37 = 48."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "15 − 7 = 8.",
+   "85 − 37 = 48."
+  ],
+  "answer": "85 − 37 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "There are 10 equal gaps from 0 to 1,000.",
+   "Each gap is 100. Count in 100s.",
+   "100, 200, 300, 400, 500.",
+   "So the next mark is 600. The arrow is at 600."
+  ],
+  "why": "10 hundreds make 1,000, and each gap is 100.",
+  "say": [
+   "Each gap is 100.",
+   "Count in 100s.",
+   "The arrow is at 600."
+  ],
+  "answer": "The arrow is at 600.",
+  "pic": {
+   "fp": "lue1sj",
+   "see": [
+    ["Look at the number line. It goes from 0 to 1,000. Find the red arrow.", {"k": "own", "crop": [0, 0, 402, 84]}],
+    ["Point to each gap from 0 to 1,000. How many gaps are there?", {"k": "own", "marks": [["path", "M18,31 Q35.0,3 52,31", "g"], ["path", "M52,31 Q69.0,3 86,31", "g"]], "crop": [0, -2, 402, 86]}],
+    ["There are 10 gaps. 10 equal gaps make 1,000. How big is 1 gap?", {"k": "own", "marks": [["path", "M18,31 Q35.0,3 52,31", "g"], ["t", 35, 1, "?", "r", 20]], "crop": [0, -16, 402, 100]}],
+    ["1 gap is 100. Write 100, then 200 under the marks.", {"k": "own", "marks": [["path", "M18,31 Q35.0,3 52,31", "g"], ["t", 35, 4, "100", "g", 18], ["t", 52, 67, "100", "n", 19], ["t", 86, 67, "200", "n", 19]], "crop": [0, -16, 402, 100]}],
+    ["So keep counting in 100s until you reach the arrow. Write that number.", {"k": "own", "marks": [["t", 52, 67, "100", "n", 19], ["t", 86, 67, "200", "n", 19], ["path", "M222,52 V76", "r"], ["t", 222, 92, "?", "r", 20]], "crop": [0, 0, 402, 110]}]
+   ]
+  },
+  "fill": ["600"]
+ },
+ "pre-2": {
+  "goal": "We find: the gap between bar A and bar B.",
+  "steps": [
+   "Both bars start at the same place.",
+   "The gap is the long bar take away the short bar.",
+   "So 10 − 6 = 4. The gap is 4."
+  ],
+  "why": "The gap is the part of bar B that bar A does not have. Check: 6 + 4 = 10.",
+  "say": [
+   "Count from 6 to 10.",
+   "10 − 6 = 4.",
+   "The gap is 4."
+  ],
+  "answer": "The gap is 4.",
+  "pic": {
+   "fp": "txhe81",
+   "see": [
+    ["Look at the bars. Bar A is 6. Bar B is 10. They start at the same place.", {"k": "own"}],
+    ["The dashed box is the gap. We count from 6 to 10.", {"k": "own", "marks": [["ring", 146, 8, 60, 32]]}],
+    ["Start at 6. Jump 1. Where are you now?", [{"k": "own", "marks": [["ring", 146, 8, 60, 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 10], "jumps": [[6, 7, "+1"]], "ask": [7]}]],
+    ["We are at 7. We are not at 10 yet.", [{"k": "own", "marks": [["ring", 146, 8, 60, 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 7, 10], "jumps": [[6, 7, "+1"]]}]],
+    ["So keep jumping to 10. Count all the jumps. Write the gap.", [{"k": "own", "marks": [["ring", 146, 8, 60, 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 7, 10], "jumps": [[6, 7, "+1"]], "ring": [10]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 146, 8, 60, 32]]},
+    [{"k": "own", "h": 150, "marks": [["ring", 146, 8, 60, 32], ["fill", 160, 12, 32, 24, "w"], ["t", 176, 24, "4", "b", 32]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 7, 8, 9, 10], "jumps": [[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "ring": [10]}, {"k": "gk", "p": [["eq", "10 − 6 = {b:4}", 30]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how much shorter the crayon is.",
+  "steps": [
+   "The gap is the long bar take away the short bar: 18 − 11.",
+   "18 − 8 = 10.",
+   "Take away 3 more.",
+   "So 10 − 3 = 7. The crayon is 7 cm shorter."
+  ],
+  "why": "The gap is the part of the long bar that the short bar does not have. Check: 11 + 7 = 18.",
+  "say": [
+   "The long bar is 18.",
+   "Take away 11.",
+   "The gap is 7."
+  ],
+  "answer": "18 − 11 = 7. The crayon is 7 cm shorter.",
+  "pic": {
+   "fp": "1ll7wnw",
+   "make": [
+    ["Cut 2 paper strips: 11 cm for the crayon, 18 cm for the pencil. Start both at 0.", {"k": "gk", "p": [["ruler", 19, {"o": [[0, 11, "crayon 11 cm"]], "u": "cm"}], ["ruler", 19, {"o": [[0, 18, "pencil 18 cm"]], "u": "cm"}]]}],
+    ["Put the crayon strip on the pencil strip. Draw a line where the crayon stops.", {"k": "bar", "rows": [{"lab": "pencil", "parts": [[11, "11", "b"], [7, "?", "w"]]}]}],
+    ["Cut the pencil strip on the line. Measure the extra piece with a ruler.", {"k": "gk", "p": [["ruler", 19, {"o": [[0, 11, "same as crayon"], [11, 18, "extra: ?"]], "u": "cm"}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 18 and 11. Find them in the bars.", {"k": "own", "marks": [["ring", 146.4, 14, 52, 38], ["ring", 195, 90, 52, 38]]}],
+    ["Both bars start at the same place. The dashed box is how much shorter the crayon is.", {"k": "own", "marks": [["ring", 253.8, 10, 87.2, 46]]}],
+    ["Long bar take away short bar: 18 − 11. First take away 8. 18 − 8 = ?", [{"k": "own", "marks": [["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["0", "?", "18", "20"], "at": [0, 10, 18, 20], "jumps": [[2, 1, "−8"]]}]],
+    ["18 − 8 = 10. We need to take away 3 more.", [{"k": "own", "marks": [["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["0", "10", "18", "20"], "at": [0, 10, 18, 20], "jumps": [[2, 1, "−8"]]}]],
+    ["So take away 3 more. Write how much shorter the crayon is.", [{"k": "own", "marks": [["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["0", "?", "10", "18", "20"], "at": [0, 7, 10, 18, 20], "jumps": [[3, 2, "−8"], [2, 1, "−3"]]}]]
+   ]
+  },
+  "fill": ["7", "7"]
+ },
+ "wedo-0": {
+  "goal": "We find: how much shorter Hamad's ribbon is.",
+  "steps": [
+   "The gap is the long bar take away the short bar: 43 − 27.",
+   "43 − 20 = 23.",
+   "Take away 7 more.",
+   "So 23 − 7 = 16. Hamad's ribbon is 16 cm shorter."
+  ],
+  "why": "The gap is the part of the long bar that the short bar does not have. Check: 27 + 16 = 43.",
+  "say": [
+   "The long bar is 43.",
+   "Take away 27.",
+   "The gap is 16."
+  ],
+  "answer": "43 − 27 = 16. Hamad's ribbon is 16 cm shorter.",
+  "pic": {
+   "fp": "1v485qc",
+   "make": [
+    ["Use 1 cube for 1 cm. Make a train of 27 for Hamad and a train of 43 for Mariam.", {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[10, "10", "b"], [10, "10", "b"], [7, "7", "b"]]}, {"lab": "Mariam", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [3, "3", "g"]]}]}],
+    ["Add cubes to the short train to make a full ten. 27 + ? = 30", {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[10, "10", "b"], [10, "10", "b"], [7, "7", "b"], [3, "?", "o", "d"]]}, {"lab": "Mariam", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [3, "3", "g"]]}]}],
+    ["27 + 3 = 30. The short train is still shorter.", {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[10, "10", "b"], [10, "10", "b"], [7, "7", "b"], [3, "3", "o"]]}, {"lab": "Mariam", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [3, "3", "g"]]}]}],
+    ["Keep adding cubes until the trains are the same length. Count all the orange cubes.", {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[10, "10", "b"], [10, "10", "b"], [7, "7", "b"], [3, "3", "o"], [13, "?", "o", "d"]]}, {"lab": "Mariam", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [3, "3", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 43 and 27. Find them in the bars.", {"k": "own", "marks": [["ring", 148.5, 14, 52, 38], ["ring", 195, 90, 52, 38]]}],
+    ["Both bars start at the same place. The dashed box is how much shorter Hamad's ribbon is.", {"k": "own", "marks": [["ring", 258, 10, 83, 46]]}],
+    ["Do we add or take away to find the gap?", [{"k": "own", "marks": [["ring", 258, 10, 83, 46]], "h": 150}, {"k": "gk", "p": [["opt", ["43 + 27", "43 − 27"]]]}]],
+    ["Long bar take away short bar: 43 − 27. First take away 20. 43 − 20 = ?", [{"k": "own", "marks": [["ring", 258, 10, 83, 46]], "h": 150}, {"k": "open", "stops": ["10", "?", "43", "50"], "at": [10, 23, 43, 50], "jumps": [[2, 1, "−20"]]}]],
+    ["43 − 20 = 23. We need to take away 7 more.", [{"k": "own", "marks": [["ring", 258, 10, 83, 46]], "h": 150}, {"k": "open", "stops": ["10", "23", "43", "50"], "at": [10, 23, 43, 50], "jumps": [[2, 1, "−20"]]}]],
+    ["So take away 7 more. Write how much shorter Hamad's ribbon is.", [{"k": "own", "marks": [["ring", 258, 10, 83, 46]], "h": 150}, {"k": "open", "stops": ["10", "?", "23", "43", "50"], "at": [10, 16, 23, 43, 50], "jumps": [[3, 2, "−20"], [2, 1, "−7"]]}]]
+   ]
+  },
+  "fill": ["16", "16"]
+ },
+ "youdo-3": {
+  "goal": "We find: how much shorter Sara's rope is.",
+  "steps": [
+   "The gap is the long bar take away the short bar: 83 − 46.",
+   "83 − 40 = 43.",
+   "Take away 6 more.",
+   "So 43 − 6 = 37. Sara's rope is 37 inches shorter."
+  ],
+  "why": "The gap is the part of the long bar that the short bar does not have. Check: 46 + 37 = 83.",
+  "say": [
+   "The long bar is 83.",
+   "Take away 46.",
+   "The gap is 37."
+  ],
+  "answer": "83 − 46 = 37. Sara's rope is 37 inches shorter.",
+  "pic": {
+   "fp": "1oncx7s",
+   "make": [
+    ["Use 1 cube for 1 inch. Make a train of 46 for Sara and a train of 83 for Ali.", {"k": "bar", "rows": [{"lab": "Sara", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [6, "6", "b"]]}, {"lab": "Ali", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [3, "3", "g"]]}]}],
+    ["Add cubes to the short train to make a full ten. 46 + ? = 50", {"k": "bar", "rows": [{"lab": "Sara", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [6, "6", "b"], [4, "?", "o", "d"]]}, {"lab": "Ali", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [3, "3", "g"]]}]}],
+    ["46 + 4 = 50. The short train is still shorter.", {"k": "bar", "rows": [{"lab": "Sara", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [6, "6", "b"], [4, "4", "o"]]}, {"lab": "Ali", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [3, "3", "g"]]}]}],
+    ["Keep adding cubes until the trains are the same length. Count all the orange cubes.", {"k": "bar", "rows": [{"lab": "Sara", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [6, "6", "b"], [4, "4", "o"], [33, "?", "o", "d"]]}, {"lab": "Ali", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [3, "3", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 83 and 46. Find them in the bars.", {"k": "own", "marks": [["ring", 139.3, 14, 52, 38], ["ring", 195, 90, 52, 38]]}],
+    ["Both bars start at the same place. The dashed box is how much shorter Sara's rope is.", {"k": "own", "marks": [["ring", 239.6, 10, 101.4, 46]]}],
+    ["Do we add or take away to find the gap?", [{"k": "own", "marks": [["ring", 239.6, 10, 101.4, 46]], "h": 150}, {"k": "gk", "p": [["opt", ["83 + 46", "83 − 46"]]]}]],
+    ["Long bar take away short bar: 83 − 46. First take away 40. 83 − 40 = ?", [{"k": "own", "marks": [["ring", 239.6, 10, 101.4, 46]], "h": 150}, {"k": "open", "stops": ["30", "?", "83", "90"], "at": [30, 43, 83, 90], "jumps": [[2, 1, "−40"]]}]],
+    ["83 − 40 = 43. We need to take away 6 more.", [{"k": "own", "marks": [["ring", 239.6, 10, 101.4, 46]], "h": 150}, {"k": "open", "stops": ["30", "43", "83", "90"], "at": [30, 43, 83, 90], "jumps": [[2, 1, "−40"]]}]],
+    ["So take away 6 more. Write how much shorter Sara's rope is.", [{"k": "own", "marks": [["ring", 239.6, 10, 101.4, 46]], "h": 150}, {"k": "open", "stops": ["30", "?", "43", "83", "90"], "at": [30, 37, 43, 83, 90], "jumps": [[3, 2, "−40"], [2, 1, "−6"]]}]]
+   ]
+  },
+  "fill": ["37", "37"]
+ },
+ "youdo-0": {
+  "goal": "We find: how much shorter the eraser is.",
+  "steps": [
+   "The gap is the long bar take away the short bar: 12 − 5.",
+   "12 − 2 = 10.",
+   "Take away 3 more.",
+   "So 10 − 3 = 7. The eraser is 7 cm shorter."
+  ],
+  "why": "The gap is the part of the long bar that the short bar does not have. Check: 5 + 7 = 12.",
+  "say": [
+   "The long bar is 12.",
+   "Take away 5.",
+   "The gap is 7."
+  ],
+  "answer": "12 − 5 = 7. The eraser is 7 cm shorter.",
+  "pic": {
+   "fp": "1sfb0iw",
+   "make": [
+    ["Cut 2 paper strips: 5 cm for the eraser, 12 cm for the ruler. Start both at 0.", {"k": "gk", "p": [["ruler", 13, {"o": [[0, 5, "eraser 5 cm"]], "u": "cm"}], ["ruler", 13, {"o": [[0, 12, "ruler 12 cm"]], "u": "cm"}]]}],
+    ["Put cubes after the eraser strip to make 10. 5 + ? = 10", {"k": "bar", "rows": [{"lab": "eraser", "parts": [[5, "5", "b"], [5, "?", "o", "d"]]}, {"lab": "ruler", "parts": [[12, "12", "g"]]}]}],
+    ["5 + 5 = 10. The ruler is still longer.", {"k": "bar", "rows": [{"lab": "eraser", "parts": [[5, "5", "b"], [5, "5", "o"]]}, {"lab": "ruler", "parts": [[12, "12", "g"]]}]}],
+    ["Add cubes until both are the same length. Count all the orange cubes.", {"k": "bar", "rows": [{"lab": "eraser", "parts": [[5, "5", "b"], [5, "5", "o"], [2, "?", "o", "d"]]}, {"lab": "ruler", "parts": [[12, "12", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 12 and 5. Find them in the bars.", {"k": "own", "marks": [["ring", 122.1, 14, 52, 38], ["ring", 195, 90, 52, 38]]}],
+    ["Both bars start at the same place. The dashed box is how much shorter the eraser is.", {"k": "own", "marks": [["ring", 205.2, 10, 135.8, 46]]}],
+    ["Do we add or take away to find the gap?", [{"k": "own", "marks": [["ring", 205.2, 10, 135.8, 46]], "h": 150}, {"k": "gk", "p": [["opt", ["12 + 5", "12 − 5"]]]}]],
+    ["Long bar take away short bar: 12 − 5. First take away 2. 12 − 2 = ?", [{"k": "own", "marks": [["ring", 205.2, 10, 135.8, 46]], "h": 150}, {"k": "open", "stops": ["0", "?", "12"], "at": [0, 10, 12], "jumps": [[2, 1, "−2"]]}]],
+    ["12 − 2 = 10. We need to take away 3 more.", [{"k": "own", "marks": [["ring", 205.2, 10, 135.8, 46]], "h": 150}, {"k": "open", "stops": ["0", "10", "12"], "at": [0, 10, 12], "jumps": [[2, 1, "−2"]]}]],
+    ["So take away 3 more. Write how much shorter the eraser is.", [{"k": "own", "marks": [["ring", 205.2, 10, 135.8, 46]], "h": 150}, {"k": "open", "stops": ["0", "?", "10", "12"], "at": [0, 7, 10, 12], "jumps": [[3, 2, "−2"], [2, 1, "−3"]]}]]
+   ]
+  },
+  "fill": ["7", "7"]
+ },
+ "youdo-2": {
+  "goal": "We find: how much shorter the blue ribbon is.",
+  "steps": [
+   "The gap is the long bar take away the short bar: 70 − 40.",
+   "70 is 7 tens. 40 is 4 tens.",
+   "7 tens take away 4 tens is 3 tens.",
+   "So 70 − 40 = 30. The blue ribbon is 30 cm shorter."
+  ],
+  "why": "The gap is the part of the green bar that the blue bar does not have. Check: 40 + 30 = 70.",
+  "say": [
+   "Green is 7 tens.",
+   "Blue is 4 tens.",
+   "The gap is 3 tens."
+  ],
+  "answer": "70 − 40 = 30. The blue ribbon is 30 cm shorter.",
+  "pic": {
+   "fp": "1d0ht4c",
+   "make": [
+    ["Use rods. 1 rod is 10 cm. Make a blue row of 40 and a green row of 70.", {"k": "bar", "rows": [{"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["Add 1 rod to the blue row. 40 + 10 = ?", {"k": "bar", "rows": [{"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "o", "d"]]}, {"lab": "green", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["40 + 10 = 50. The blue row is still shorter.", {"k": "bar", "rows": [{"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "o"]]}, {"lab": "green", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["Keep adding rods until the rows are the same length. Count the orange rods.", {"k": "bar", "rows": [{"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "o"], [20, "?", "o", "d"]]}, {"lab": "green", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 70 and 40. Find them in the bars.", {"k": "own", "marks": [["ring", 141.4, 14, 52, 38], ["ring", 195, 90, 52, 38]]}],
+    ["Both bars start at the same place. The dashed box is how much shorter blue is.", {"k": "own", "marks": [["ring", 243.9, 10, 97, 46]]}],
+    ["Do we add or take away to find the gap?", [{"k": "own", "marks": [["ring", 243.9, 10, 97, 46]], "h": 150}, {"k": "gk", "p": [["opt", ["70 + 40", "70 − 40"]]]}]],
+    ["Long bar take away short bar: 70 − 40. How many tens are in 70 and in 40?", [{"k": "own", "marks": [["ring", 243.9, 10, 97, 46]], "h": 150}, {"k": "gk", "p": [["col", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 4, 0, {"lab": "40"}]]]}]],
+    ["70 is 7 tens. 40 is 4 tens.", [{"k": "own", "marks": [["ring", 243.9, 10, 97, 46]], "h": 150}, {"k": "gk", "p": [["col", ["b10", 0, 7, 0, {"lab": "7 tens"}], ["b10", 0, 4, 0, {"lab": "4 tens"}]]]}]],
+    ["So take 4 tens from 7 tens. Write how much shorter the blue ribbon is.", [{"k": "own", "marks": [["ring", 243.9, 10, 97, 46]], "h": 150}, {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "7 tens − 4 tens = ? tens"}]]}]]
+   ]
+  },
+  "fill": ["30", "3"]
+ },
+ "ido-1": {
+  "goal": "We find: the length of the string.",
+  "steps": [
+   "The string is 12 shorter. Take the gap from the long bar: 40 − 12.",
+   "40 − 10 = 30.",
+   "Take away 2 more.",
+   "So 30 − 2 = 28. The string is 28 inches."
+  ],
+  "why": "The short bar and the gap make the long bar. Check: 28 + 12 = 40.",
+  "say": [
+   "The long bar is 40.",
+   "The gap is 12.",
+   "40 − 12 = 28."
+  ],
+  "answer": "40 − 12 = 28. The string is 28 inches.",
+  "pic": {
+   "fp": "1fzvv3x",
+   "make": [
+    ["Use 1 cube for 1 inch. Make a train of 40 for the rope.", {"k": "bar", "rows": [{"lab": "rope", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["The string is 12 shorter. Take off 10 first. 40 − 10 = ?", {"k": "bar", "rows": [{"lab": "rope", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g", "x"]], "under": [[0, 2, "?"]]}]}],
+    ["40 − 10 = 30. We need to take off 2 more.", {"k": "bar", "rows": [{"lab": "rope", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g", "x"]], "under": [[0, 2, "30"]]}]}],
+    ["Now you take off 2 more cubes. Count the train that is left. It is as long as the string.", {"k": "bar", "rows": [{"lab": "string", "top": "30 − 2 = ?", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 40 and 12. Find them in the bars.", {"k": "own", "marks": [["ring", 195, 90, 52, 38], ["ring", 282.5, 14, 52, 38]]}],
+    ["The dashed box is 12. The string is the short bar with the ?.", {"k": "own", "marks": [["ring", 157.5, 14, 52, 38]]}],
+    ["Long bar take away the gap: 40 − 12. First take away 10. 40 − 10 = ?", [{"k": "own", "marks": [["ring", 157.5, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["?", "40"], "at": [30, 40], "jumps": [[1, 0, "−10"]]}]],
+    ["40 − 10 = 30. We need to take away 2 more.", [{"k": "own", "marks": [["ring", 157.5, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["30", "40"], "at": [30, 40], "jumps": [[1, 0, "−10"]]}]],
+    ["So take away 2 more. Write the length of the string.", [{"k": "own", "marks": [["ring", 157.5, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["?", "30", "40"], "at": [28, 30, 40], "jumps": [[2, 1, "−10"], [1, 0, "−2"]]}]]
+   ]
+  },
+  "fill": ["28", "28"]
+ },
+ "wedo-2": {
+  "goal": "We find: the length of the straw.",
+  "steps": [
+   "The straw is 14 shorter. Take the gap from the long bar: 35 − 14.",
+   "35 − 10 = 25.",
+   "Take away 4 more.",
+   "So 25 − 4 = 21. The straw is 21 cm."
+  ],
+  "why": "The short bar and the gap make the long bar. Check: 21 + 14 = 35.",
+  "say": [
+   "The long bar is 35.",
+   "The gap is 14.",
+   "35 − 14 = 21."
+  ],
+  "answer": "35 − 14 = 21. The straw is 21 cm.",
+  "pic": {
+   "fp": "sve3nr",
+   "make": [
+    ["Use 1 cube for 1 cm. Make a train of 35 for the stick.", {"k": "bar", "rows": [{"lab": "stick", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [5, "5", "g"]]}]}],
+    ["The straw is 14 shorter. Take off 10 first. 35 − 10 = ?", {"k": "bar", "rows": [{"lab": "stick", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "g"], [10, "10", "g", "x"]], "under": [[0, 2, "?"]]}]}],
+    ["35 − 10 = 25. We need to take off 4 more.", {"k": "bar", "rows": [{"lab": "stick", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "g"], [10, "10", "g", "x"]], "under": [[0, 2, "25"]]}]}],
+    ["Now you take off 4 more cubes. Count the train that is left. It is as long as the straw.", {"k": "bar", "rows": [{"lab": "straw", "top": "25 − 4 = ?", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 35 and 14. Find them in the bars.", {"k": "own", "marks": [["ring", 195, 90, 52, 38], ["ring", 270.0, 14, 52, 38]]}],
+    ["The dashed box is 14. The straw is the short bar with the ?.", {"k": "own", "marks": [["ring", 145, 14, 52, 38]]}],
+    ["The straw is shorter than 35. Do we add or take away 14?", [{"k": "own", "marks": [["ring", 145, 14, 52, 38]], "h": 150}, {"k": "gk", "p": [["opt", ["35 + 14", "35 − 14"]]]}]],
+    ["Long bar take away the gap: 35 − 14. First take away 10. 35 − 10 = ?", [{"k": "own", "marks": [["ring", 145, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["10", "?", "35", "40"], "at": [10, 25, 35, 40], "jumps": [[2, 1, "−10"]]}]],
+    ["35 − 10 = 25. We need to take away 4 more.", [{"k": "own", "marks": [["ring", 145, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["10", "25", "35", "40"], "at": [10, 25, 35, 40], "jumps": [[2, 1, "−10"]]}]],
+    ["So take away 4 more. Write the length of the straw.", [{"k": "own", "marks": [["ring", 145, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["10", "?", "25", "35", "40"], "at": [10, 21, 25, 35, 40], "jumps": [[3, 2, "−10"], [2, 1, "−4"]]}]]
+   ]
+  },
+  "fill": ["21", "21"]
+ },
+ "youdo-4": {
+  "goal": "We find: the length of the bench.",
+  "steps": [
+   "The bench is 25 shorter. Take the gap from the long bar: 64 − 25.",
+   "64 − 20 = 44.",
+   "Take away 5 more.",
+   "So 44 − 5 = 39. The bench is 39 inches."
+  ],
+  "why": "The short bar and the gap make the long bar. Check: 39 + 25 = 64.",
+  "say": [
+   "The long bar is 64.",
+   "The gap is 25.",
+   "64 − 25 = 39."
+  ],
+  "answer": "64 − 25 = 39. The bench is 39 inches.",
+  "pic": {
+   "fp": "5i2u4w",
+   "make": [
+    ["Use 1 cube for 1 inch. Make a train of 64 for the table.", {"k": "bar", "rows": [{"lab": "table", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [4, "4", "g"]]}]}],
+    ["The bench is 25 shorter. Take off 20 first. 64 − 20 = ?", {"k": "bar", "rows": [{"lab": "table", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [4, "4", "g"], [10, "10", "g", "x"], [10, "10", "g", "x"]], "under": [[0, 4, "?"]]}]}],
+    ["64 − 20 = 44. We need to take off 5 more.", {"k": "bar", "rows": [{"lab": "table", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [4, "4", "g"], [10, "10", "g", "x"], [10, "10", "g", "x"]], "under": [[0, 4, "44"]]}]}],
+    ["Now you take off 5 more cubes. Count the train that is left. It is as long as the bench.", {"k": "bar", "rows": [{"lab": "bench", "top": "44 − 5 = ?", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [4, "4", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 64 and 25. Find them in the bars.", {"k": "own", "marks": [["ring", 195, 90, 52, 38], ["ring", 271.15000000000003, 14, 52, 38]]}],
+    ["The dashed box is 25. The bench is the short bar with the ?.", {"k": "own", "marks": [["ring", 146.2, 14, 52, 38]]}],
+    ["The bench is shorter than 64. Do we add or take away 25?", [{"k": "own", "marks": [["ring", 146.2, 14, 52, 38]], "h": 150}, {"k": "gk", "p": [["opt", ["64 + 25", "64 − 25"]]]}]],
+    ["Long bar take away the gap: 64 − 25. First take away 20. 64 − 20 = ?", [{"k": "own", "marks": [["ring", 146.2, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["30", "?", "64", "70"], "at": [30, 44, 64, 70], "jumps": [[2, 1, "−20"]]}]],
+    ["64 − 20 = 44. We need to take away 5 more.", [{"k": "own", "marks": [["ring", 146.2, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["30", "44", "64", "70"], "at": [30, 44, 64, 70], "jumps": [[2, 1, "−20"]]}]],
+    ["So take away 5 more. Write the length of the bench.", [{"k": "own", "marks": [["ring", 146.2, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["30", "?", "44", "64", "70"], "at": [30, 39, 44, 64, 70], "jumps": [[3, 2, "−20"], [2, 1, "−5"]]}]]
+   ]
+  },
+  "fill": ["39", "39"]
+ },
+ "youdo-6": {
+  "goal": "We find: the length of the blue ribbon.",
+  "steps": [
+   "Red is shorter. Blue is the long bar: red and the gap, 52 + 16.",
+   "52 + 10 = 62.",
+   "Add 6 more.",
+   "So 62 + 6 = 68. The blue ribbon is 68 cm."
+  ],
+  "why": "Red is 16 cm shorter than blue. That means blue is 16 cm longer than red.",
+  "say": [
+   "Red is shorter.",
+   "Blue is red and 16 more.",
+   "52 + 16 = 68."
+  ],
+  "answer": "52 + 16 = 68. The blue ribbon is 68 cm.",
+  "pic": {
+   "fp": "kubsnm",
+   "make": [
+    ["Use 1 cube for 1 cm. Make a train of 52 for the red ribbon.", {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [2, "2", "r"]]}]}],
+    ["Blue is 16 cm longer. Copy the 52. Then add 1 ten. 52 + 10 = ?", {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [2, "2", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [2, "2", "b"], [10, "10", "o"]]}]}],
+    ["52 + 10 = 62. We need 6 more cubes to make 16 more.", {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [2, "2", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [2, "2", "b"], [10, "10", "o"]], "top": "62"}]}],
+    ["Add 6 more cubes. Count the whole blue train.", {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [2, "2", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [2, "2", "b"], [10, "10", "o"], [6, "6", "o"]], "top": "?"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 52 and 16. Find them in the bars.", {"k": "own", "marks": [["ring", 165.6, 14, 52, 38], ["ring", 290.6, 14, 52, 38]]}],
+    ["Red is 16 cm shorter. Which ribbon is longer, red or blue? Look at the bars.", {"k": "own"}],
+    ["Blue is the long bar with the ?. Do we add or take away 16?", [{"k": "own", "marks": [["ring", 195, 90, 52, 38]], "h": 150}, {"k": "gk", "p": [["opt", ["52 + 16", "52 − 16"]]]}]],
+    ["Blue is red and the gap together: 52 + 16. First add 10. 52 + 10 = ?", [{"k": "own", "marks": [["ring", 195, 90, 52, 38]], "h": 150}, {"k": "open", "stops": ["40", "52", "?", "80"], "at": [40, 52, 62, 80], "jumps": [[1, 2, "+10"]]}]],
+    ["52 + 10 = 62. We need to add 6 more.", [{"k": "own", "marks": [["ring", 195, 90, 52, 38]], "h": 150}, {"k": "open", "stops": ["40", "52", "62", "80"], "at": [40, 52, 62, 80], "jumps": [[1, 2, "+10"]]}]],
+    ["So add 6 more. Write the length of the blue ribbon.", [{"k": "own", "marks": [["ring", 195, 90, 52, 38]], "h": 150}, {"k": "open", "stops": ["40", "52", "62", "?", "80"], "at": [40, 52, 62, 68, 80], "jumps": [[1, 2, "+10"], [2, 3, "+6"]]}]]
+   ]
+  },
+  "fill": ["68", "68"]
+ },
+ "wedo-3": {
+  "goal": "We find: how much shorter the strip is.",
+  "steps": [
+   "Write 55 in the strip bar and 90 in the board bar. The gap is 90 − 55.",
+   "90 − 50 = 40.",
+   "Take away 5 more.",
+   "So 40 − 5 = 35. The strip is 35 cm shorter."
+  ],
+  "why": "The gap is the part of the long bar that the short bar does not have. Check: 55 + 35 = 90.",
+  "say": [
+   "The long bar is 90.",
+   "Take away 55.",
+   "The gap is 35."
+  ],
+  "answer": "The bars are strip 55 and board 90. 90 − 55 = 35. The strip is 35 cm shorter.",
+  "pic": {
+   "fp": "bjb6ht",
+   "make": [
+    ["Use 1 cube for 1 cm. Make a train of 55 for the strip and a train of 90 for the board.", {"k": "bar", "rows": [{"lab": "strip", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [5, "5", "b"]]}, {"lab": "board", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["Add cubes to the short train to make a full ten. 55 + ? = 60", {"k": "bar", "rows": [{"lab": "strip", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [5, "5", "b"], [5, "?", "o", "d"]]}, {"lab": "board", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["55 + 5 = 60. The short train is still shorter.", {"k": "bar", "rows": [{"lab": "strip", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [5, "5", "b"], [5, "5", "o"]]}, {"lab": "board", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["Keep adding cubes until the trains are the same length. Count all the orange cubes.", {"k": "bar", "rows": [{"lab": "strip", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [5, "5", "b"], [5, "5", "o"], [30, "?", "o", "d"]]}, {"lab": "board", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 90 and 55. Look at the empty bars.", {"k": "own"}],
+    ["Point to the strip bar. It is the short bar. Which number goes in it?", {"k": "own", "marks": [["t", 172.4, 33, "?", "r", 30]]}],
+    ["55 goes in the short bar. 90 goes in the long bar.", {"k": "own", "marks": [["t", 172.4, 33, "55", "n", 30], ["t", 221, 109, "90", "n", 30]]}],
+    ["The gap is the long bar take away the short bar. First take away 50. 90 − 50 = ?", [{"k": "own", "marks": [["t", 172.4, 33, "55", "n", 30], ["t", 221, 109, "90", "n", 30], ["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["?", "90"], "at": [40, 90], "jumps": [[1, 0, "−50"]]}]],
+    ["90 − 50 = 40. We need to take away 5 more.", [{"k": "own", "marks": [["t", 172.4, 33, "55", "n", 30], ["t", 221, 109, "90", "n", 30], ["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["40", "90"], "at": [40, 90], "jumps": [[1, 0, "−50"]]}]],
+    ["So take away 5 more. Write how much shorter the strip is.", [{"k": "own", "marks": [["t", 172.4, 33, "55", "n", 30], ["t", 221, 109, "90", "n", 30], ["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["?", "40", "90"], "at": [35, 40, 90], "jumps": [[2, 1, "−50"], [1, 0, "−5"]]}]]
+   ]
+  },
+  "fill": ["35", "35"]
+ },
+ "youdo-5": {
+  "goal": "We find: how much shorter the card is.",
+  "steps": [
+   "Write 38 in the card bar and 75 in the poster bar. The gap is 75 − 38.",
+   "75 − 30 = 45.",
+   "Take away 8 more.",
+   "So 45 − 8 = 37. The card is 37 cm shorter."
+  ],
+  "why": "The gap is the part of the long bar that the short bar does not have. Check: 38 + 37 = 75.",
+  "say": [
+   "The long bar is 75.",
+   "Take away 38.",
+   "The gap is 37."
+  ],
+  "answer": "The bars are card 38 and poster 75. 75 − 38 = 37. The card is 37 cm shorter.",
+  "pic": {
+   "fp": "8lh0ee",
+   "make": [
+    ["Use 1 cube for 1 cm. Make a train of 38 for the card and a train of 75 for the poster.", {"k": "bar", "rows": [{"lab": "card", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [8, "8", "b"]]}, {"lab": "poster", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [5, "5", "g"]]}]}],
+    ["Add cubes to the short train to make a full ten. 38 + ? = 40", {"k": "bar", "rows": [{"lab": "card", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [8, "8", "b"], [2, "", "o", "d"]], "under": [[4, 4, "?"]]}, {"lab": "poster", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [5, "5", "g"]]}]}],
+    ["38 + 2 = 40. The short train is still shorter.", {"k": "bar", "rows": [{"lab": "card", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [8, "8", "b"], [2, "", "o"]], "under": [[4, 4, "2"]]}, {"lab": "poster", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [5, "5", "g"]]}]}],
+    ["Keep adding cubes until the trains are the same length. Count all the orange cubes.", {"k": "bar", "rows": [{"lab": "card", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [8, "8", "b"], [2, "", "o"], [35, "?", "o", "d"]], "under": [[4, 4, "2"]]}, {"lab": "poster", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [5, "5", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 75 and 38. Look at the empty bars.", {"k": "own"}],
+    ["Point to the card bar. It is the short bar. Which number goes in it?", {"k": "own", "marks": [["t", 159.35, 33, "?", "r", 30]]}],
+    ["38 goes in the short bar. 75 goes in the long bar.", {"k": "own", "marks": [["t", 159.35, 33, "38", "n", 30], ["t", 221, 109, "75", "n", 30]]}],
+    ["The gap is the long bar take away the short bar. First take away 30. 75 − 30 = ?", [{"k": "own", "marks": [["t", 159.35, 33, "38", "n", 30], ["t", 221, 109, "75", "n", 30], ["ring", 227.7, 10, 113.3, 46]], "h": 150}, {"k": "open", "stops": ["30", "?", "75", "80"], "at": [30, 45, 75, 80], "jumps": [[2, 1, "−30"]]}]],
+    ["75 − 30 = 45. We need to take away 8 more.", [{"k": "own", "marks": [["t", 159.35, 33, "38", "n", 30], ["t", 221, 109, "75", "n", 30], ["ring", 227.7, 10, 113.3, 46]], "h": 150}, {"k": "open", "stops": ["30", "45", "75", "80"], "at": [30, 45, 75, 80], "jumps": [[2, 1, "−30"]]}]],
+    ["So take away 8 more. Write how much shorter the card is.", [{"k": "own", "marks": [["t", 159.35, 33, "38", "n", 30], ["t", 221, 109, "75", "n", 30], ["ring", 227.7, 10, 113.3, 46]], "h": 150}, {"k": "open", "stops": ["30", "?", "45", "75", "80"], "at": [30, 37, 45, 75, 80], "jumps": [[3, 2, "−30"], [2, 1, "−8"]]}]]
+   ]
+  },
+  "fill": ["37", "37"]
+ },
+ "youdo-7": {
+  "goal": "We find: how much shorter the crayon is than the pencil.",
+  "steps": [
+   "We need the crayon, 9, and the pencil, 19. We do not need the marker.",
+   "The gap is the long bar take away the short bar: 19 − 9.",
+   "19 is 1 ten and 9 ones. Take away the 9 ones.",
+   "So 19 − 9 = 10. The crayon is 10 cm shorter."
+  ],
+  "why": "The question asks only about the crayon and the pencil. Check: 9 + 10 = 19.",
+  "say": [
+   "We do not need the marker.",
+   "The gap is 19 take away 9.",
+   "The crayon is 10 cm shorter."
+  ],
+  "answer": "The bars are crayon 9 and pencil 19. 19 − 9 = 10. The crayon is 10 cm shorter.",
+  "pic": {
+   "fp": "l9kdj6",
+   "make": [
+    ["Cut 3 paper strips: crayon 9 cm, pencil 19 cm, marker 14 cm. Start them all at 0.", {"k": "gk", "p": [["ruler", 20, {"o": [[0, 9, "crayon 9 cm"]], "u": "cm"}], ["ruler", 20, {"o": [[0, 19, "pencil 19 cm"]], "u": "cm"}], ["ruler", 20, {"o": [[0, 14, "marker 14 cm"]], "u": "cm"}]]}],
+    ["The question asks about the crayon and the pencil. Put the marker strip away.", {"k": "gk", "p": [["ruler", 20, {"o": [[0, 9, "crayon 9 cm"]], "u": "cm"}], ["ruler", 20, {"o": [[0, 19, "pencil 19 cm"]], "u": "cm"}]]}],
+    ["Cut 9 cm off the pencil strip. Measure the piece that is left.", {"k": "gk", "p": [["ruler", 20, {"o": [[0, 9, "same as crayon"], [9, 19, "left: ?"]], "u": "cm"}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 9, 19 and 14. Look at the names on the bars.", {"k": "own"}],
+    ["We compare the crayon and the pencil. Which number do we not need?", [{"k": "own", "h": 150}, {"k": "cards", "items": ["crayon 9", "pencil 19", "marker 14"]}]],
+    ["We do not need the marker. Write 9 in the crayon bar and 19 in the pencil bar.", [{"k": "own", "marks": [["t", 155.2, 33, "9", "n", 30], ["t", 221, 109, "19", "n", 30]], "h": 150}, {"k": "cards", "items": ["crayon 9", "pencil 19", "marker 14"], "dim": [2]}]],
+    ["The gap is 19 take away 9. How many tens and ones are in 19?", [{"k": "own", "marks": [["t", 155.2, 33, "9", "n", 30], ["t", 221, 109, "19", "n", 30], ["ring", 219.4, 10, 121.6, 46]], "h": 150}, {"k": "gk", "p": [["b10", 0, 1, 9, {"lab": "? ten and ? ones"}]]}]],
+    ["19 is 1 ten and 9 ones.", [{"k": "own", "marks": [["t", 155.2, 33, "9", "n", 30], ["t", 221, 109, "19", "n", 30], ["ring", 219.4, 10, 121.6, 46]], "h": 150}, {"k": "gk", "p": [["b10", 0, 1, 9, {"lab": "1 ten and 9 ones"}]]}]],
+    ["So take away 9 ones. Write how much shorter the crayon is.", [{"k": "own", "marks": [["t", 155.2, 33, "9", "n", 30], ["t", 221, 109, "19", "n", 30], ["ring", 219.4, 10, 121.6, 46]], "h": 150}, {"k": "gk", "p": [["b10", 0, 1, 9, {"lab": "19 − 9 = ?"}]]}]]
+   ]
+  },
+  "fill": ["10", "10"]
+ },
+ "ido-2": {
+  "goal": "We find: how much shorter the crayon is.",
+  "steps": [
+   "The straw ends at 8. It is 8 inches.",
+   "The crayon ends at 3. It is 3 inches.",
+   "The gap is the long one take away the short one.",
+   "So 8 − 3 = 5. The crayon is 5 inches shorter."
+  ],
+  "why": "Both start at 0, and the gap between the ends is how much shorter. Check: 3 + 5 = 8.",
+  "say": [
+   "The straw is 8 inches.",
+   "The crayon is 3 inches.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5. The crayon is 5 inches shorter.",
+  "pic": {
+   "fp": "l5oa5i",
+   "make": [
+    ["Cut 2 paper strips as long as the straw and the crayon. Put them at 0. Where does each end?", {"k": "gk", "p": [["ruler", 9, {"o": [[0, 8, "straw"]], "u": "in"}], ["ruler", 9, {"o": [[0, 3, "crayon"]], "u": "in"}]]}],
+    ["The straw strip is 8 inches. The crayon strip is 3 inches.", {"k": "gk", "p": [["ruler", 9, {"o": [[0, 8, "8 inches"]], "u": "in"}], ["ruler", 9, {"o": [[0, 3, "3 inches"]], "u": "in"}]]}],
+    ["Cut 3 inches off the straw strip. Measure the piece that is left.", {"k": "gk", "p": [["ruler", 9, {"o": [[0, 3, "same as crayon"], [3, 8, "left: ?"]], "u": "in"}]]}]
+   ],
+   "see": [
+    ["A is the straw. B is the crayon. Both start at 0 on the ruler.", {"k": "own"}],
+    ["Follow the red lines down to the ruler. Where does each one end?", {"k": "own", "marks": [["arrow", 364, 88, 364, 108, "r"], ["arrow", 164, 88, 164, 108, "r"]]}],
+    ["The straw is 8 inches. The crayon is 3 inches.", {"k": "own", "marks": [["ring", 349, 107, 30, 28], ["ring", 149, 107, 30, 28]]}],
+    ["The gap is 8 − 3. Start at the end of the crayon, at 3.", {"k": "own", "marks": [["dot", 164, 83, "r"], ["path", "M167,40 H361 V84 H167 Z", "o"]]}],
+    ["So count the inches from 3 to 8. Write how much shorter the crayon is.", {"k": "own", "marks": [["path", "M164,83 Q184.0,67 204,83", "g"], ["path", "M167,40 H361 V84 H167 Z", "o"], ["dot", 164, 83, "r"], ["t", 284.0, 60.0, "?", "r", 24]]}]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "wedo-1": {
+  "goal": "We find: how much shorter the eraser is.",
+  "steps": [
+   "The pencil ends at 7. It is 7 inches.",
+   "The eraser ends at 3. It is 3 inches.",
+   "The gap is the long one take away the short one.",
+   "So 7 − 3 = 4. The eraser is 4 inches shorter."
+  ],
+  "why": "Both start at 0, and the gap between the ends is how much shorter. Check: 3 + 4 = 7.",
+  "say": [
+   "The pencil is 7 inches.",
+   "The eraser is 3 inches.",
+   "7 − 3 = 4."
+  ],
+  "answer": "7 − 3 = 4. The eraser is 4 inches shorter.",
+  "pic": {
+   "fp": "1n3ijhb",
+   "make": [
+    ["Cut 2 paper strips as long as the pencil and the eraser. Put them at 0. Where does each end?", {"k": "gk", "p": [["ruler", 8, {"o": [[0, 7, "pencil"]], "u": "in"}], ["ruler", 8, {"o": [[0, 3, "eraser"]], "u": "in"}]]}],
+    ["The pencil strip is 7 inches. The eraser strip is 3 inches.", {"k": "gk", "p": [["ruler", 8, {"o": [[0, 7, "7 inches"]], "u": "in"}], ["ruler", 8, {"o": [[0, 3, "3 inches"]], "u": "in"}]]}],
+    ["Cut 3 inches off the pencil strip. Measure the piece that is left.", {"k": "gk", "p": [["ruler", 8, {"o": [[0, 3, "same as eraser"], [3, 7, "left: ?"]], "u": "in"}]]}]
+   ],
+   "see": [
+    ["A is the pencil. B is the eraser. Both start at 0 on the ruler.", {"k": "own"}],
+    ["Follow the red lines down to the ruler. Where does each one end?", {"k": "own", "marks": [["arrow", 324, 88, 324, 108, "r"], ["arrow", 164, 88, 164, 108, "r"]]}],
+    ["The pencil is 7 inches. The eraser is 3 inches.", {"k": "own", "marks": [["ring", 309, 107, 30, 28], ["ring", 149, 107, 30, 28]]}],
+    ["How much shorter is the eraser? Do we add or take away?", [{"k": "own", "marks": [["ring", 309, 107, 30, 28], ["ring", 149, 107, 30, 28]], "h": 170}, {"k": "gk", "p": [["opt", ["7 + 3", "7 − 3"]]]}]],
+    ["The gap is 7 − 3. Start at the end of the eraser, at 3.", {"k": "own", "marks": [["dot", 164, 83, "r"], ["path", "M167,46 H321 V84 H167 Z", "o"]]}],
+    ["So count the inches from 3 to 7. Write how much shorter the eraser is.", {"k": "own", "marks": [["path", "M164,83 Q184.0,67 204,83", "g"], ["path", "M167,46 H321 V84 H167 Z", "o"], ["dot", 164, 83, "r"], ["t", 264.0, 63.0, "?", "r", 24]]}]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "youdo-1": {
+  "goal": "We find: how much shorter the crayon is.",
+  "steps": [
+   "The ribbon ends at 6. It is 6 inches.",
+   "The crayon ends at 4. It is 4 inches.",
+   "The gap is the long one take away the short one.",
+   "So 6 − 4 = 2. The crayon is 2 inches shorter."
+  ],
+  "why": "Both start at 0, and the gap between the ends is how much shorter. Check: 4 + 2 = 6.",
+  "say": [
+   "The ribbon is 6 inches.",
+   "The crayon is 4 inches.",
+   "6 − 4 = 2."
+  ],
+  "answer": "6 − 4 = 2. The crayon is 2 inches shorter.",
+  "pic": {
+   "fp": "k93w8v",
+   "make": [
+    ["Cut 2 paper strips as long as the ribbon and the crayon. Put them at 0. Where does each end?", {"k": "gk", "p": [["ruler", 7, {"o": [[0, 6, "ribbon"]], "u": "in"}], ["ruler", 7, {"o": [[0, 4, "crayon"]], "u": "in"}]]}],
+    ["The ribbon strip is 6 inches. The crayon strip is 4 inches.", {"k": "gk", "p": [["ruler", 7, {"o": [[0, 6, "6 inches"]], "u": "in"}], ["ruler", 7, {"o": [[0, 4, "4 inches"]], "u": "in"}]]}],
+    ["Cut 4 inches off the ribbon strip. Measure the piece that is left.", {"k": "gk", "p": [["ruler", 7, {"o": [[0, 4, "same as crayon"], [4, 6, "left: ?"]], "u": "in"}]]}]
+   ],
+   "see": [
+    ["A is the ribbon. B is the crayon. Both start at 0 on the ruler.", {"k": "own"}],
+    ["Follow the red lines down to the ruler. Where does each one end?", {"k": "own", "marks": [["arrow", 284, 88, 284, 108, "r"], ["arrow", 204, 88, 204, 108, "r"]]}],
+    ["The ribbon is 6 inches. The crayon is 4 inches.", {"k": "own", "marks": [["ring", 269, 107, 30, 28], ["ring", 189, 107, 30, 28]]}],
+    ["How much shorter is the crayon? Do we add or take away?", [{"k": "own", "marks": [["ring", 269, 107, 30, 28], ["ring", 189, 107, 30, 28]], "h": 170}, {"k": "gk", "p": [["opt", ["6 + 4", "6 − 4"]]]}]],
+    ["The gap is 6 − 4. Start at the end of the crayon, at 4.", {"k": "own", "marks": [["dot", 204, 83, "r"], ["path", "M207,46 H281 V84 H207 Z", "o"]]}],
+    ["So count the inches from 4 to 6. Write how much shorter the crayon is.", {"k": "own", "marks": [["path", "M207,46 H281 V84 H207 Z", "o"], ["dot", 204, 83, "r"], ["t", 244.0, 63.0, "?", "r", 24]]}]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "exit-0": {
+  "goal": "We find: how much shorter the black rope is.",
+  "steps": [
+   "Read the story two times. Circle 71 and 36.",
+   "Draw a bar for each rope: white 71, black 36.",
+   "The gap is how much shorter black is. It is the ? box.",
+   "Take away: 71 − 36.",
+   "So 71 − 36 = 35. The black rope is 35 inches shorter."
+  ],
+  "why": "The gap between the 2 bars is the difference. Check: 36 + 35 = 71.",
+  "say": [
+   "The gap is the difference.",
+   "71 − 36 = 35.",
+   "Black is 35 inches shorter."
+  ],
+  "answer": "71 − 36 = 35. The black rope is 35 inches shorter.",
+  "keep": [{"k": "story", "nums": ["white: 71 inches", "black: 36 inches"], "q": "How much shorter is the black rope?"}, {"k": "own", "marks": [["fill", 224.5, 0, 127, 63, "w"]]}, {"k": "own", "marks": [["ring", 226, 2, 120, 62]]}, [{"k": "own", "marks": []}, {"k": "gk", "p": [["eq", "71 − 36 = [?]", 36]]}], [{"k": "own", "marks": [["fill", 226, 7, 117, 52, "w"], ["t", 284.4, 33, "35", "b", 48]]}, {"k": "gk", "p": [["eq", "71 − 36 = {b:35}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how long the straw is.",
+  "steps": [
+   "Read it two times. Circle 58 and 24.",
+   "Draw a Compare bar. The straw is the ? box.",
+   "The straw is 24 cm shorter. Take away: 58 − 24.",
+   "Start at 58. Jump back 20 to 38. Then jump back 4.",
+   "So 58 − 24 = 34. The straw is 34 cm long."
+  ],
+  "why": "Shorter means less, so we take away. Check: 34 + 24 = 58.",
+  "say": [
+   "The straw is 24 cm shorter.",
+   "58 − 24 = 34.",
+   "The straw is 34 cm long."
+  ],
+  "answer": "58 − 24 = 34. The straw is 34 cm long.",
+  "keep": [{"k": "story", "nums": ["58 cm", "24 cm shorter"], "q": "How long is the straw?"}, {"k": "bar", "rows": [{"lab": "straw", "parts": [[34, "?", "b", "d"], [24, "24", "w"]]}, {"lab": "stick", "parts": [[58, "58", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "straw", "parts": [[34, "?", "b", "d"], [24, "24", "w"]]}, {"lab": "stick", "parts": [[58, "58", "g"]]}]}, {"k": "gk", "p": [["eq", "58 − 24 = [?]", 36]]}], {"k": "gk", "p": [["nl", 30, 60, 1, {"j": [[58, 38, "−20", 1], [38, 34, "−4", 1]], "m": {"58": "g", "38": "k", "34": "?"}, "w": 600, "l": [30, 40, 50, 60]}]]}, [{"k": "bar", "rows": [{"lab": "straw", "parts": [[34, "34", "b"], [24, "24", "w"]]}, {"lab": "stick", "parts": [[58, "58", "g"]]}]}, {"k": "gk", "p": [["eq", "58 − 24 = {b:34} cm", 36]]}]]
+ }
+}

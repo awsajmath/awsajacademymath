@@ -1,4 +1,12 @@
 {"rules": [
+  {"type": "sort_count", "match": "^Circle the numbers you say when you count in (2|3|5|10)s from 0\\. \\|$", "grades": "G1", "params": {"kind": "step", "who": "you", "step": ["count in (\\d+)s", 1, "int"]}, "number": "(\\d[\\d,]*)\\D*$", "nparam": "top", "note": "regen-80 round 6: circle-all with a fixed set"},
+  {"type": "sort_count", "match": "^Color the numbers you say when you count in (2|5|10)s\\. \\|$", "grades": "G1", "params": {"kind": "step", "who": "you", "step": ["count in (\\d+)s", 1, "int"]}, "number": "(\\d[\\d,]*)\\D*$", "nparam": "top"},
+  {"type": "sort_count", "match": "^We count in (50|100)s from 0\\. Circle the numbers we say\\. \\| [\\d, ]+$", "grades": "G2", "params": {"kind": "step", "who": "we", "step": ["count in (\\d+)s", 1, "int"]}, "number": "(\\d[\\d,]*)\\D*$", "nparam": "top"},
+  {"type": "sort_count", "match": "^[A-Z][a-z]+ counts in (50|100)s from 0\\. Circle the numbers [A-Z][a-z]+ says\\. \\| [\\d, ]+$", "grades": "G2", "params": {"kind": "step", "who": "name", "step": ["counts in (\\d+)s", 1, "int"]}, "number": "(\\d[\\d,]*)\\D*$", "nparam": "top"},
+  {"type": "sort_count", "match": "^\\|? ?Circle the multiples of 10\\.(?: \\|)? [\\d ]+$", "grades": "K G3", "params": {"kind": "step", "q": "mult", "step": 10}, "number": "(\\d[\\d,]*)\\D*$", "nparam": "top"},
+  {"type": "sort_count", "match": "^[A-Z][a-z]+ counts forwards from (\\d+)\\. Circle the numbers [A-Z][a-z]+ says\\. \\| [\\d ]+$", "grades": "K", "params": {"kind": "from", "who": "name"}, "number": "forwards from (\\d+)", "nparam": "top"},
+  {"type": "sort_count", "match": "^[A-Z][a-z]+ counts up from (\\d+) to (\\d+)\\. Circle the numbers [A-Z][a-z]+ says\\. \\| [\\d ]+$", "grades": "K", "params": {"kind": "range", "who": "name"}, "number": "up from \\d+ to (\\d+)", "nparam": "top"},
+  {"type": "sort_count", "match": "^[A-Z][a-z]+ counts back from (\\d+) to (\\d+)\\. Circle all the numbers [A-Z][a-z]+ says\\. \\| [\\d ]+$", "grades": "K", "params": {"kind": "range", "dir": "back", "who": "name"}, "number": "back from (\\d+)", "nparam": "top"},
   {"type": "sort_compare", "match": "Circle all the numbers (that are )?(greater|less) than", "grades": "K G1 G2 G3 G4 G5",
    "number": "(?:greater|less) than ([\\d,]+)", "params": {"dir": ["(greater|less) than", 1, "str"]}},
   {"type": "sort_compare", "match": "^\\d+ is greater than my number\\. Circle the numbers it could be", "grades": "K",
@@ -7,5 +15,7 @@
    "number": "\\| (\\d+) < ", "params": {"dir": "greater"}},
   {"type": "sort_round", "match": "Circle all the numbers that round to [\\d,]+ \\(nearest [\\d,]+\\)", "grades": "G4 G5",
    "number": "round to ([\\d,]+)", "params": {"place": ["nearest ([\\d,]+)", 1, "int"]}},
+  {"type": "sort_round", "match": "^Circle the numbers that round to (\\d{3})\\. \\|", "grades": "G3",
+   "number": "round to ([\\d,]+)", "params": {"place": 10}, "note": "regen-80 round 5: G3 nearest 10 (3-digit numbers)"},
   {"type": "sort_place", "match": "Circle all the numbers with an? \\d (in the [a-z ]+ place|worth [\\d,]+)", "grades": "G1 G2 G3 G4 G5"}
 ]}

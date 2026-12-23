@@ -4,15 +4,31 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "pv_counters",
   "base10_flats",
   "hundred_chart",
-  "counters",
+  "pv_chart",
   "base10_rods",
   "base10_units",
   "paper_to_fold",
   "clock"
  ],
  "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hundred squares and 0.1 / 0.01 counters.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
@@ -53,19 +69,18 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 9 rows of 7 counters.",
+   "used_in": "lesson",
+   "example": "Copy the counters onto a place value mat.",
    "sources": [
-    "Warm-up 1",
-    "Support line (Student sheet note)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -110,9 +125,7 @@
    "used_in": "warm-up or check only",
    "example": "Fold a strip into 8 parts. Shade 5.",
    "sources": [
-    "Warm-up 3",
-    "Check 6",
-    "Check 7"
+    "Warm-up 3"
    ]
   },
   {

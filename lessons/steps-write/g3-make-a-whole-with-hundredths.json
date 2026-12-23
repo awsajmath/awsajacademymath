@@ -1,0 +1,369 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 65 dh.",
+   "So the total is 65 dh."
+  ],
+  "why": "25 + 25 + 10 + 5 = 65 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 65.",
+   "It is 65 dh."
+  ],
+  "answer": "The total is 65 dh."
+ },
+ "pre-1": {
+  "goal": "We find: 0.7 + ? = 1.",
+  "steps": [
+   "0.7 is 7 tenths.",
+   "1 whole is 10 tenths.",
+   "Count on from 7 tenths to 10 tenths.",
+   "So 0.7 + 0.3 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.7 and 0.3 make 1."
+  ],
+  "answer": "0.7 + 0.3 = 1."
+ },
+ "ido-0": {
+  "goal": "We find: how much is shaded and how much more fills the whole.",
+  "steps": [
+   "The square is 1 whole: 100 small squares.",
+   "Count the shaded columns in 10s, then the squares in 1s.",
+   "Count on the white squares to 100.",
+   "So shaded 0.91, not shaded 0.09. 0.91 + 0.09 = 1."
+  ],
+  "why": "91 hundredths and 9 hundredths make 100 hundredths, 1 whole.",
+  "say": [
+   "The whole is 100 hundredths.",
+   "91 and 9 make 100.",
+   "0.91 and 0.09 make 1."
+  ],
+  "answer": "Shaded 0.91, not shaded 0.09: 0.91 + 0.09 = 1.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: how much is shaded and how much more fills the whole.",
+  "steps": [
+   "The square is 1 whole: 100 small squares.",
+   "Count the shaded columns in 10s, then the squares in 1s.",
+   "Count on the white squares to 100.",
+   "So shaded 0.23, not shaded 0.77. 0.23 + 0.77 = 1."
+  ],
+  "why": "23 hundredths and 77 hundredths make 100 hundredths, 1 whole.",
+  "say": [
+   "The whole is 100 hundredths.",
+   "23 and 77 make 100.",
+   "0.23 and 0.77 make 1."
+  ],
+  "answer": "Shaded 0.23, not shaded 0.77: 0.23 + 0.77 = 1.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: the hundredths on the left and on the right.",
+  "steps": [
+   "100 beads are 1 whole: each bead is 1 hundredth.",
+   "Count the left beads: full rows in 10s, then beads in 1s.",
+   "Count on from the left beads to 100.",
+   "So 34 hundredths + 66 hundredths = 1 whole."
+  ],
+  "why": "34 and 66 make 100 hundredths, so 0.34 + 0.66 = 1.",
+  "say": [
+   "Each bead is 1 hundredth.",
+   "34 and 66 make 100."
+  ],
+  "answer": "34 hundredths + 66 hundredths = 1 whole (0.34 + 0.66 = 1).",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: 0.85 + ? = 1.",
+  "steps": [
+   "0.85 is 85 hundredths.",
+   "1 whole is 100 hundredths.",
+   "Count on from 85 to the next 10, then in 10s to 100.",
+   "So 0.85 + 0.15 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.85 and 0.15 make 1."
+  ],
+  "answer": "0.85 + 0.15 = 1."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Nasser right that 0.6 + 0.94 = 1?",
+  "steps": [
+   "0.6 is 6 tenths: 60 hundredths.",
+   "60 + 94 is more than 100, so it is more than 1.",
+   "Count on from 60 hundredths in 10s to 100.",
+   "So circle No. 0.6 + 0.4 = 1."
+  ],
+  "why": "0.6 is 60 hundredths, and 60 + 40 = 100.",
+  "say": [
+   "0.6 is 60 hundredths.",
+   "60 and 40 make 100.",
+   "0.6 and 0.4 make 1."
+  ],
+  "answer": "No. 0.6 is 60 hundredths, so 0.6 + 0.4 = 1."
+ },
+ "wedo-3": {
+  "goal": "We find: how much string is left, in cm and m.",
+  "steps": [
+   "1 m is 100 cm. 1 cm is 1 hundredth of 1 m.",
+   "Joud cuts 36 cm and 22 cm: 36 + 22 = 58 cm.",
+   "Count on from 58 cm to 100 cm.",
+   "So 42 cm is left: 0.42 m."
+  ],
+  "why": "58 cm and 42 cm make 100 cm, 1 m.",
+  "say": [
+   "1 m is 100 cm.",
+   "58 and 42 make 100.",
+   "42 cm is 0.42 m."
+  ],
+  "answer": "42 cm is left: 0.42 m."
+ },
+ "youdo-0": {
+  "goal": "We find: the shaded part and the white part as decimals.",
+  "steps": [
+   "The square is 1 whole: 100 small squares.",
+   "Count the shaded squares: columns in 10s, then 1s.",
+   "Count on the white squares to 100.",
+   "So shaded 0.45 and not shaded 0.55."
+  ],
+  "why": "Shaded and not shaded make 1 whole: 45 + 55 = 100.",
+  "say": [
+   "Shaded and white make 1.",
+   "0.45 and 0.55."
+  ],
+  "answer": "Shaded 0.45 and not shaded 0.55.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: 75 + ? = 100 and 0.75 + ? = 1.",
+  "steps": [
+   "Count on from 75 to the next 10, then in 10s to 100.",
+   "0.75 is 75 hundredths. 1 whole is 100 hundredths.",
+   "The same bond: count on the same way.",
+   "So 75 + 25 = 100 and 0.75 + 0.25 = 1."
+  ],
+  "why": "75 hundredths and 25 hundredths make 100 hundredths.",
+  "say": [
+   "75 and 25 make 100.",
+   "0.75 and 0.25 make 1."
+  ],
+  "answer": "75 + 25 = 100 and 0.75 + 0.25 = 1."
+ },
+ "youdo-3": {
+  "goal": "We find: ? + 0.19 = 1 and ? + 0.01 = 1.",
+  "steps": [
+   "0.19 is 19 hundredths. 1 whole is 100 hundredths.",
+   "Count on from 19 to 20, then in 10s to 100.",
+   "0.01 is 1 hundredth. Count on from 1 to 100.",
+   "So 0.81 + 0.19 = 1 and 0.99 + 0.01 = 1."
+  ],
+  "why": "81 + 19 = 100 and 99 + 1 = 100.",
+  "say": [
+   "Count on to 100.",
+   "0.81 and 0.19 make 1.",
+   "0.99 and 0.01 make 1."
+  ],
+  "answer": "0.81 + 0.19 = 1 and 0.99 + 0.01 = 1."
+ },
+ "youdo-6": {
+  "goal": "We find: QR 1 − QR 0.45 = ?",
+  "steps": [
+   "QR 0.45 is 45 dh. QR 1 is 100 dh.",
+   "Draw a number line from QR 0.45 to QR 1.",
+   "Jump from QR 0.45 to QR 0.50: 5 dh.",
+   "Jump from QR 0.50 to QR 1: 50 dh.",
+   "So 5 dh + 50 dh = 55 dh. Joud has QR 0.55 left."
+  ],
+  "why": "QR 1 is 100 dh. Money bonds to QR 1 are bonds to 100.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "45 and 55 make 100.",
+   "QR 0.55 is left."
+  ],
+  "answer": "QR 0.55",
+  "keep": [{"k": "eq", "rows": ["QR 0.45 = 45 dh", "QR 1 = 100 dh"]}, {"k": "open", "stops": ["QR 0.45", "QR 1"], "jumps": []}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"]]}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"], [0, 2, "55 dh", "b"]]}],
+  "seePics": [{"k": "eq", "rows": ["QR 0.45 = 45 dh"]}, -1, -1, -1, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 0.45", "QR 1"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "QR 0.45 → QR 0.50", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "QR 0.45 → QR 1", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
+ },
+ "exit-0": {
+  "goal": "We find: 0.34 + ? = 1, as a decimal and as fractions.",
+  "steps": [
+   "0.34 is 34 hundredths.",
+   "1 whole is 100 hundredths.",
+   "Count on from 34 to the next 10, then in 10s to 100.",
+   "So 0.34 + 0.66 = 1 and 34/100 + 66/100 = 1."
+  ],
+  "why": "34 hundredths and 66 hundredths make 100 hundredths.",
+  "say": [
+   "34 and 66 make 100.",
+   "0.34 and 0.66 make 1."
+  ],
+  "answer": "0.34 + 0.66 = 1, and 34/100 + 66/100 = 1.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 34, "names": ["0.34"]}, {"k": "sq100", "n": 34, "names": ["100 squares"]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[34, "34", "r"]], "jumps": [[34, 40, "+6"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}, [{"k": "sq100", "n": 34, "n2": 66}, {"k": "eq", "rows": ["0.34 + 0.66 = 1", "34/100 + 66/100 = 1"], "size": 30}]]
+ },
+ "youdo-2": {
+  "goal": "We find: 40/100 + ?/100 = 1.",
+  "steps": [
+   "1 whole is 100/100.",
+   "40/100 is 40 hundredths.",
+   "Count on in 10s from 40 to 100.",
+   "So 40/100 + 60/100 = 1."
+  ],
+  "why": "40 hundredths and 60 hundredths make 100 hundredths.",
+  "say": [
+   "1 whole is 100 hundredths.",
+   "40 and 60 make 100."
+  ],
+  "answer": "40/100 + 60/100 = 1."
+ },
+ "youdo-4": {
+  "goal": "We find: the beads on each side as decimals that make 1.",
+  "steps": [
+   "100 beads are 1 whole: each bead is 1 hundredth.",
+   "Count the left beads: full rows in 10s, then 1s.",
+   "Count on from the left beads to 100.",
+   "So 0.52 + 0.48 = 1."
+  ],
+  "why": "52 hundredths and 48 hundredths make 100 hundredths.",
+  "say": [
+   "Each bead is 1 hundredth.",
+   "52 and 48 make 100."
+  ],
+  "answer": "0.52 + 0.48 = 1.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which 2 bonds make 1 whole?",
+  "steps": [
+   "0.4 + 0.6: 4 tenths + 6 tenths = 10 tenths. Yes.",
+   "0.04 + 0.6: 4 + 60 = 64 hundredths. No.",
+   "0.37 + 0.63: 37 + 63 = 100 hundredths. Yes.",
+   "0.5 + 0.05: 50 + 5 = 55 hundredths. No.",
+   "So circle 0.4 + 0.6 and 0.37 + 0.63."
+  ],
+  "why": "Only 0.4 + 0.6 and 0.37 + 0.63 make 100 hundredths.",
+  "say": [
+   "Make 100 hundredths.",
+   "Do not mix tenths and hundredths."
+  ],
+  "answer": "0.4 + 0.6 and 0.37 + 0.63 make 1 whole.",
+  "note": "The card's choice list runs together in the lesson text (\"0.4 + 0.60.04 + 0.6...\"); read with the guide and key.",
+  "keep": [0, 1, 2, 3, {"k": "cards", "items": ["0.4 + 0.6", "0.04 + 0.6", "0.37 + 0.63", "0.5 + 0.05"], "now": [0, 2], "dim": [1, 3], "w": 2}]
+ },
+ "youdo-7": {
+  "goal": "We find: 0.25 + 0.25 + ? = 1.",
+  "steps": [
+   "Add the parts we know: 0.25 + 0.25 = 0.5.",
+   "0.5 is 5 tenths. 1 whole is 10 tenths.",
+   "Count on from 5 tenths to 10 tenths.",
+   "So 0.25 + 0.25 + 0.5 = 1."
+  ],
+  "why": "0.25 + 0.25 = 0.5, and 0.5 + 0.5 = 1.",
+  "say": [
+   "Add the known parts.",
+   "Then count on to 1."
+  ],
+  "answer": "0.25 + 0.25 + 0.5 = 1."
+ },
+ "exit-1": {
+  "goal": "We decide: is Maha right that 0.8 + 0.92 = 1?",
+  "steps": [
+   "0.8 is 8 tenths: 80 hundredths.",
+   "80 + 92 is more than 100, so it is more than 1.",
+   "Count on from 80 hundredths in 10s to 100.",
+   "So circle No. 0.8 + 0.2 = 1."
+  ],
+  "why": "0.8 is 80 hundredths, and 80 + 20 = 100.",
+  "say": [
+   "0.8 is 80 hundredths.",
+   "80 and 20 make 100.",
+   "0.8 and 0.2 make 1."
+  ],
+  "answer": "No. 0.8 is 80 hundredths, so 0.8 + 0.2 = 1."
+ },
+ "pre-2": {
+  "goal": "We find: how many hundredths make 1 whole.",
+  "steps": [
+   "The hundred square is 1 whole.",
+   "Each small square is 1 hundredth.",
+   "Count the columns in 10s.",
+   "So 100 hundredths make 1 whole."
+  ],
+  "why": "The square has 10 columns of 10 small squares, and each one is 1 hundredth.",
+  "say": [
+   "Each small square is 1 hundredth.",
+   "Count the columns in 10s.",
+   "100 hundredths make 1 whole."
+  ],
+  "answer": "100 hundredths make 1 whole."
+ },
+ "warm-3": {
+  "goal": "We find: 15 dots in 3 equal rows. 15 ÷ 3 = ?",
+  "steps": [
+   "15 dots are shared into 3 equal rows.",
+   "Count one row: 5.",
+   "Check: 5, 10, 15.",
+   "So 15 ÷ 3 = 5."
+  ],
+  "why": "3 rows of 5 make 15: 3 × 5 = 15.",
+  "say": [
+   "1 row is 5.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "15 ÷ 3 = 5."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 8 and 9. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:15."
+  ],
+  "answer": "The time is 8:15 (quarter past 8)."
+ },
+ "warm-0": {
+  "goal": "We find: 45 + 38 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 5 + 8 = 13.",
+   "Put them together: 70 + 13 = 83.",
+   "So 45 + 38 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "45 + 38 = 83."
+  ],
+  "answer": "45 + 38 = 83."
+ },
+ "pre-0": {
+  "goal": "We find: 60 + ? = 100",
+  "steps": [
+   "60 is 6 tens. 100 is 10 tens.",
+   "6 + 4 = 10. We need 4 tens.",
+   "So 60 + 40 = 100."
+  ],
+  "why": "60 and 40 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 40.",
+   "60 + 40 = 100."
+  ],
+  "answer": "60 + 40 = 100."
+ }
+}

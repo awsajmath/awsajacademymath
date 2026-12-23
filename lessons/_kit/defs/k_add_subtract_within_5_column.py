@@ -79,7 +79,7 @@ L = dict(
         dict(stars=2, prompt="Write the answer.", svg=col(5, M, 1), a="4"),
         dict(stars=2, prompt="Write the answer.", svg=col(0, "+", 4), a="4"),
         dict(stars=3, prompt="Write the missing number.", svg=col(2, "+", None, 5, blank="b"), a="3 (2 + 3 = 5)"),
-        dict(stars=3, prompt=f"Circle True or False. Tiny writes 4 {M} 1 = 5.", svg=col(4, M, 1, 5), work=TF + big("4 take away 1 is {B}").replace('class="big"', 'class="big" style="font-size:40pt"'),
+        dict(stars=3, prompt=f"Circle True or False. Dalal writes 4 {M} 1 = 5.", svg=col(4, M, 1, 5), work=TF + big("4 take away 1 is {B}").replace('class="big"', 'class="big" style="font-size:40pt"'),
              a="False. 4 take away 1 is 3."),
     ],
     exit=[
@@ -109,7 +109,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A says a sum to 5 (“3 add 2”). B shows it with fingers and writes it down. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Writes the answer beside the line:</b> “The answer goes under the line.”</li><li><b>Counts the crossed-out objects:</b> “Count only the ones left.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep 5 counters and a ten frame on each table. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: the three picture sums. Leave the missing number and Tiny until the column is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the three picture sums. Leave the missing number and Dalal until the column is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>3 + 1 = 4 with cookies. Shows: adds in a column.</li><li>5 − 3 = 2 with marbles. Shows: takes away in a column.</li></ul>
 <h4>Show call</h4><p>Show 2 on top, + 2 under it, and 4 under the line. “Is it right? How do you know?” (2 add 2 is 4: count 2 fingers and 2 fingers.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -200,10 +200,10 @@ for p, g in zip(L["youdo"], [
         steps=["Show 2 fingers.", "Count on to 5: 3, 4, 5.", "Count the new fingers: 3.", "Write 3 in the box."], tools=[{"k": "tenframe", "count": 2}, {"k": "counters", "n": 5}],
         point="★★★ Missing number in a column.", tell="“Start at 2. Count on to 5.”", ell="Frame: “2 add 3 is 5.”", tier2="EE access: make 5 with cubes: 2 red, then add blue to make 5.",
         watch="Writing 7 (adds 2 and 5). Response: “The answer is 5. What do we add to 2?”", reveals="Knows the parts of 5. Skip if overloaded."),
-    _gd(intro=f"In this problem Tiny writes 4 {M} 1 = 5. Is Tiny right?",
+    _gd(intro=f"In this problem Dalal writes 4 {M} 1 = 5. Is Dalal right?",
         steps=["Look at the sign: take away.", "Show 4 fingers. Put 1 down.", "Count the fingers up: 3.", "Circle False. Write 3."], tools=[{"k": "counters", "n": 4}],
-        point="★★★ Spot Tiny's mistake.", tell="“Take away makes it fewer. Is 5 fewer than 4?”", ell="Frame: “Tiny is wrong. 4 take away 1 is 3.”", tier2="Use 4 cubes.",
-        watch="Circling True. Response: “Look at the sign. Tiny added.”", reveals="Reads the sign. Skip if overloaded."),
+        point="★★★ Spot Dalal's mistake.", tell="“Take away makes it fewer. Is 5 fewer than 4?”", ell="Frame: “Dalal is wrong. 4 take away 1 is 3.”", tier2="Use 4 cubes.",
+        watch="Circling True. Response: “Look at the sign. Dalal added.”", reveals="Reads the sign. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we add 3 cookies and 1 cookie.", steps=["Count 3 cookies.", "Count on 1.", "Write 4."], tools=[{"k": "counters", "n": 4}],
@@ -282,7 +282,7 @@ add_support(L, {
           "“0 is none. Adding none does not change 4.”", [COL("+", 0, 4), TFR(4)]),
         S(["Put 2 red cubes on a ten frame.", "Add blue cubes until there are 5.", "Count the blue cubes: 3."], ["Draw 2 dots and 3 empty boxes to make 5.", "Fill the boxes. Count them: 3."],
           "“2 and how many more make 5? Count on: 3, 4, 5. That is 3 more.”", [TFR(2), NT(marker=2, hide=[3, 4, 5])]),
-        S(["Put 4 cubes in a row.", "Take 1 off. Count: 3, not 5."], ["Draw 4 dots. Cross out 1.", "Count the rest: 3."], "“Take away makes fewer. 5 is more than 4, so Tiny is wrong.”",
+        S(["Put 4 cubes in a row.", "Take 1 off. Count: 3, not 5."], ["Draw 4 dots. Cross out 1.", "Count the rest: 3."], "“Take away makes fewer. 5 is more than 4, so Dalal is wrong.”",
           [COL("-", 4, 1), TFR(4)]),
     ],
     "exit": [

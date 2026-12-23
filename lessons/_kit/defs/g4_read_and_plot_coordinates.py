@@ -57,8 +57,8 @@ L = dict(
         dict(wide=True, prompt="3 points are vertices of a rectangle. Plot the 4th vertex. Write it.", svg=hstack(plotgrid(10, 10, cell=30, pts=[(2, 3, "A"), (7, 3, "B"), (7, 7, "C")]),
                                                                                                       pbox("D"), gap=30),
              a="D (2, 7)"),
-        dict(wide=True, prompt="Tiny reads point P. Is Tiny right? Write Yes or No.", svg=hstack(grid_plus(10, 10, cell=30, pts=[(5, 4, "P")], dash=[(5, 4)]),
-                                                                     vstack(bubble("Tiny", "P is (4, 5)."), wline(["Yes or No:", None]), gap=20, center=False), gap=30),
+        dict(wide=True, prompt="Khawla reads point P. Is Khawla right? Write Yes or No.", svg=hstack(grid_plus(10, 10, cell=30, pts=[(5, 4, "P")], dash=[(5, 4)]),
+                                                                     vstack(bubble("Khawla", "P is (4, 5)."), wline(["Yes or No:", None]), gap=20, center=False), gap=30),
              a="No. P is (5, 4): 5 across, 4 up."),
     ],
     youdo=[
@@ -106,7 +106,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Lay a ruler along the side of the rectangle to find the line the vertex is on.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Grids and rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read 3 points, plot 3 points, the square vertex. Leave the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A (6, 3). Shows: reads across, then up.</li><li>B (0, 7). Shows: plots on an axis.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A (6, 3). Shows: reads across, then up.</li></ul>
 <h4>Show call</h4><p>Show (3, 6) plotted for (6, 3). “What went wrong?”</p>""",
     "Sheet": sheet_guide("“The x-coordinate is ___. The y-coordinate is ___.” “Points on a horizontal line have the same y-coordinate.”", "Grids with colored axes, rulers, sharp pencils."),
 }
@@ -150,9 +150,9 @@ finish(L, {
         dict(intro="We find the 4th vertex of a rectangle.", point="D is across from A and below C: x of A (2), y of C (7). D (2, 7).", steps=["D is above A: same x, 2.", "D is level with C: same y, 7.", "Plot and write (2, 7)."],
              say="“Which vertex has the same x? Which has the same y?”", ell="Frame: “D has the same x as ___.”", tier2="Lay rulers along the 2 sides to find where they meet.",
              watch="Writing (7, 2). Response: “Check: is D above A?”", tools=[{"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "items": [[2, 3, "A"], [7, 3, "B"], [7, 7, "C"]], "char": "none"}]),
-        dict(intro="We check Tiny's reading.", point="P is 5 across, 4 up: (5, 4). Tiny wrote up first.", steps=["Follow the blue dashed line down: 5.", "Follow the red dashed line across: 4.", "Write No."],
-             ell="Frame: “Tiny is not right because ___.”", tier2="Forced choice: “Is 5 across or up?”",
-             watch="Agreeing with Tiny. Response: “Which axis first?”", tools=[{"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "items": [[5, 4, "P"]], "start": [0, 0]}]),
+        dict(intro="We check Khawla's reading.", point="P is 5 across, 4 up: (5, 4). Khawla wrote up first.", steps=["Follow the blue dashed line down: 5.", "Follow the red dashed line across: 4.", "Write No."],
+             ell="Frame: “Khawla is not right because ___.”", tier2="Forced choice: “Is 5 across or up?”",
+             watch="Agreeing with Khawla. Response: “Which axis first?”", tools=[{"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "items": [[5, 4, "P"]], "start": [0, 0]}]),
     ],
     "youdo": [
         dict(intro="Write the coordinates of A, B and C.", point="A (1, 7), B (6, 9), C (8, 2).", steps=["1. One point at a time.", "2. Across, then up.", "3. Write (x, y)."],

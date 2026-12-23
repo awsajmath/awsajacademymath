@@ -1,0 +1,508 @@
+{
+ "warm-2": {
+  "goal": "We find: 2/5 of 35.",
+  "steps": [
+   "Draw a bar for 35 in 5 equal parts.",
+   "Find 1 part: 35 ÷ 5 = 7.",
+   "2/5 is 2 parts: 2 × 7 = 14.",
+   "So 2/5 of 35 = 14."
+  ],
+  "why": "1 part is 7, and 2/5 is 2 parts: 2 × 7 = 14.",
+  "say": [
+   "1 part: 35 ÷ 5 = 7.",
+   "2 parts: 2 × 7 = 14.",
+   "2/5 of 35 is 14."
+  ],
+  "answer": "2/5 of 35 = 14."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "warm-1": {
+  "goal": "We find: 5,349 rounded to the nearest hundred.",
+  "steps": [
+   "5,349 is between 5,300 and 5,400.",
+   "Mark halfway: 5,350.",
+   "5,349 is before halfway.",
+   "5,349 is nearer 5,300 than 5,400.",
+   "So 5,349 rounds to 5,300."
+  ],
+  "why": "5,349 is before halfway, 5,350, so it is nearer 5,300.",
+  "say": [
+   "5,349 is between 5,300 and 5,400.",
+   "It is before halfway.",
+   "5,349 rounds to 5,300."
+  ],
+  "answer": "5,349 rounds to 5,300."
+ },
+ "warm-3": {
+  "goal": "We find: 4,750 + 3,080.",
+  "steps": [
+   "Write 4,750 and 3,080 in columns, ones under ones.",
+   "Ones: 0 + 0 = 0. Write 0.",
+   "Tens: 5 + 8 = 13. Write 3. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 7 + 0 + the exchanged 1 = 8. Write 8.",
+   "Thousands: 4 + 3 = 7. Write 7.",
+   "So 4,750 + 3,080 = 7,830."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "4,750 + 3,080 = 7,830."
+  ],
+  "answer": "4,750 + 3,080 = 7,830."
+ },
+ "exit-0": {
+  "goal": "We find: the first 4 terms of each pattern.",
+  "steps": [
+   "Pattern A starts at 0. The rule is add 4: each term is 4 more than the term before.",
+   "Pattern B starts at 0 too. The rule is add 8: each term is 8 more than the term before.",
+   "So A: 0, 4, 8, 12. B: 0, 8, 16, 24."
+  ],
+  "why": "Each pattern adds the same number each time. In every column the B term is the same number of A terms.",
+  "say": [
+   "Add the same each time.",
+   "Fill A, then B.",
+   "Compare the two patterns."
+  ],
+  "answer": "Add 4: 0, 4, 8, 12. Add 8: 0, 8, 16, 24.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "?", "?", "?"], ["Add 8", "0", "", "", ""]], "first": true, "hr": [0], "top": [[1, 2, "+ 4"], [2, 3, "+ 4"], [3, 4, "+ 4"]]}, {"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "?", "?", "?"]], "first": true, "hr": [1], "top": [[1, 2, "+ 8"], [2, 3, "+ 8"], [3, 4, "+ 8"]]}, [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, {"k": "gk", "p": [["eq", "A: 0, 4, 8, {b:12}", 36], ["eq", "B: 0, 8, 16, {b:24}", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the next terms after 0 with the rule add 3.",
+  "steps": [
+   "Start at 0. It is the first number.",
+   "The rule is add 3. Each number is 3 more than the number before.",
+   "Jump + 3 from 0. Then jump + 3 again from the new number, and again.",
+   "So 0, 3, 6, 9, 12."
+  ],
+  "why": "The rule says add 3 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 0.",
+   "Add 3 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "0, 3, 6, 9, 12",
+  "keep": [0, 1, 2, {"k": "open", "stops": ["0", "3", "6", "9", "12"], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 3"], [2, 3, "+ 3"], [3, 4, "+ 3"]]}],
+  "makePics": [{"k": "gk", "p": [["t", "0 cubes", "k", 30]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 3, {"f": []}], ["t", "0", "k", 26]], ["col", ["grid", 1, 3, {"f": [[0, 2, "b"], [0, 1, "b"], [0, 0, "b"]]}], ["t", "3", "k", 26]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 9, {"f": []}], ["t", "0", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 8, "b"], [0, 7, "b"], [0, 6, "b"]]}], ["t", "3", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 8, "b"], [0, 7, "b"], [0, 6, "b"], [0, 5, "b"], [0, 4, "b"], [0, 3, "b"]]}], ["t", "6", "k", 26]], ["col", ["grid", 1, 9, {"f": [[0, 8, "b"], [0, 7, "b"], [0, 6, "b"], [0, 5, "b"], [0, 4, "b"], [0, 3, "b"], [0, 2, "b"], [0, 1, "b"], [0, 0, "b"]]}], ["t", "?", "k", 26]], {"gap": 30}]]}]
+ },
+ "ido-1": {
+  "goal": "We find: both patterns.",
+  "steps": [
+   "Pattern A starts at 0. The rule is add 3: each term is 3 more than the term before.",
+   "Pattern B starts at 0 too. The rule is add 6: each term is 6 more than the term before.",
+   "So A: 0, 3, 6, 9, 12. B: 0, 6, 12, 18, 24."
+  ],
+  "why": "Each pattern adds the same number each time. In every column the B term is the same number of A terms.",
+  "say": [
+   "Add the same each time.",
+   "Fill A, then B.",
+   "Compare the two patterns."
+  ],
+  "answer": "Add 3: 0, 3, 6, 9, 12. Add 6: 0, 6, 12, 18, 24."
+ },
+ "ido-2": {
+  "goal": "We find: how many times the A term each B term is.",
+  "steps": [
+   "Look at one column: the A term is 3 and the B term is 6. How many 3s make 6?",
+   "Check another column: 6 and 12. It must be the same for every column.",
+   "So 2 threes make 6, and 2 sixes make 12. Each B term is 2 times the A term."
+  ],
+  "why": "Add 6 is two jumps of 3. Each B term is the A term two times.",
+  "say": [
+   "Look at one column.",
+   "Check another column.",
+   "B is 2 times A."
+  ],
+  "answer": "Each Add 6 term is 2 times the Add 3 term (3 → 6, 6 → 12, 9 → 18)."
+ },
+ "pre-0": {
+  "goal": "We find: the next number after 4, 8, 12.",
+  "steps": [
+   "Look at 4 and 8. Find the jump from 4 to 8.",
+   "Make the same jump from 12.",
+   "So 12 + 4 = 16."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Make the same jump.",
+   "The next term is 16."
+  ],
+  "answer": "The next number is 16."
+ },
+ "pre-1": {
+  "goal": "We find: the rule for 5, 10, 15, 20.",
+  "steps": [
+   "Look at 5 and 10. Find the jump from 5 to 10.",
+   "Check it on 10 to 15 and 15 to 20.",
+   "So the jump is 5 every time. The rule is add 5."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 5."
+  ],
+  "answer": "The rule is add 5."
+ },
+ "wedo-0": {
+  "goal": "We find: both patterns and how many times.",
+  "steps": [
+   "Pattern A starts at 0. The rule is add 2: each term is 2 more than the term before.",
+   "Pattern B starts at 0 too. The rule is add 4: each term is 4 more than the term before.",
+   "Compare one column: how many A terms make the B term? Check another column.",
+   "So A: 0, 2, 4, 6, 8. B: 0, 4, 8, 12, 16. Each B term is 2 times the A term."
+  ],
+  "why": "Each pattern adds the same number each time. In every column the B term is the same number of A terms.",
+  "say": [
+   "Add the same each time.",
+   "Fill A, then B.",
+   "B is 2 times A."
+  ],
+  "answer": "A: 0, 2, 4, 6, 8. B: 0, 4, 8, 12, 16. Each B term is 2 times the A term."
+ },
+ "wedo-1": {
+  "goal": "We find: both patterns and how many times.",
+  "steps": [
+   "Pattern A starts at 0. The rule is add 1: each term is 1 more than the term before.",
+   "Pattern B starts at 0 too. The rule is add 5: each term is 5 more than the term before.",
+   "Compare one column: how many A terms make the B term? Check another column.",
+   "So A: 0, 1, 2, 3, 4. B: 0, 5, 10, 15, 20. Each B term is 5 times the A term."
+  ],
+  "why": "Each pattern adds the same number each time. In every column the B term is the same number of A terms.",
+  "say": [
+   "Add the same each time.",
+   "Fill A, then B.",
+   "B is 5 times A."
+  ],
+  "answer": "A: 0, 1, 2, 3, 4. B: 0, 5, 10, 15, 20. Each B term is 5 times the A term."
+ },
+ "youdo-0": {
+  "goal": "We find: the next terms after 0 with the rule add 5.",
+  "steps": [
+   "Start at 0. It is the first number.",
+   "The rule is add 5. Each number is 5 more than the number before.",
+   "Jump + 5 from 0. Then jump + 5 again from the new number, and again.",
+   "So 0, 5, 10, 15, 20. The next terms are 15 and 20."
+  ],
+  "why": "The rule says add 5 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 0.",
+   "Add 5 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "The next terms are 15 and 20.",
+  "keep": [0, 1, 2, {"k": "open", "stops": ["0", "5", "10", "15", "20"], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 5"], [2, 3, "+ 5"], [3, 4, "+ 5"]]}],
+  "makePics": [{"k": "gk", "p": [["t", "0 cubes", "k", 30]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 5, {"f": []}], ["t", "0", "k", 26]], ["col", ["grid", 1, 5, {"f": [[0, 4, "b"], [0, 3, "b"], [0, 2, "b"], [0, 1, "b"], [0, 0, "b"]]}], ["t", "5", "k", 26]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 15, {"f": []}], ["t", "0", "k", 26]], ["col", ["grid", 1, 15, {"f": [[0, 14, "b"], [0, 13, "b"], [0, 12, "b"], [0, 11, "b"], [0, 10, "b"]]}], ["t", "5", "k", 26]], ["col", ["grid", 1, 15, {"f": [[0, 14, "b"], [0, 13, "b"], [0, 12, "b"], [0, 11, "b"], [0, 10, "b"], [0, 9, "b"], [0, 8, "b"], [0, 7, "b"], [0, 6, "b"], [0, 5, "b"]]}], ["t", "10", "k", 26]], ["col", ["grid", 1, 15, {"f": [[0, 14, "b"], [0, 13, "b"], [0, 12, "b"], [0, 11, "b"], [0, 10, "b"], [0, 9, "b"], [0, 8, "b"], [0, 7, "b"], [0, 6, "b"], [0, 5, "b"], [0, 4, "b"], [0, 3, "b"], [0, 2, "b"], [0, 1, "b"], [0, 0, "b"]]}], ["t", "?", "k", 26]], {"gap": 30}]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: both patterns and how many times.",
+  "steps": [
+   "Pattern A starts at 0. The rule is add 4: each term is 4 more than the term before.",
+   "Pattern B starts at 0 too. The rule is add 12: each term is 12 more than the term before.",
+   "Compare one column: how many A terms make the B term? Check another column.",
+   "So A: 0, 4, 8, 12, 16. B: 0, 12, 24, 36, 48. Each B term is 3 times the A term."
+  ],
+  "why": "Each pattern adds the same number each time. In every column the B term is the same number of A terms.",
+  "say": [
+   "Add the same each time.",
+   "Fill A, then B.",
+   "B is 3 times A."
+  ],
+  "answer": "A: 0, 4, 8, 12, 16. B: 0, 12, 24, 36, 48. Each B term is 3 times the A term."
+ },
+ "youdo-2": {
+  "goal": "We find: how many times the A term each B term is.",
+  "steps": [
+   "Look at one column: the A term is 5 and the B term is 10. How many 5s make 10?",
+   "Check another column: 10 and 20. It must be the same for every column.",
+   "So 2 fives make 10, and 2 tens make 20. Each B term is 2 times the A term."
+  ],
+  "why": "In every column the B term is the same number of A terms.",
+  "say": [
+   "Look at one column.",
+   "Check another column.",
+   "B is 2 times A."
+  ],
+  "answer": "Each B term is 2 times the A term."
+ },
+ "youdo-3": {
+  "goal": "We find: each rule, then how the columns compare.",
+  "steps": [
+   "Pattern A: 0, 6, 12. Find the jump from 6 to 12.",
+   "Pattern B: 0, 12, 24. Find the jump from 12 to 24.",
+   "Compare one column: 6 in A and 12 in B. How many 6s make 12?",
+   "So A is add 6. B is add 12. Each B term is 2 times the A term."
+  ],
+  "why": "Add 12 is two jumps of 6. Each B term is the A term two times.",
+  "say": [
+   "Find each jump.",
+   "Compare one column.",
+   "B is 2 times A."
+  ],
+  "answer": "Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term."
+ },
+ "pre-2": {
+  "goal": "We find: the missing number in 4 × ? = 12.",
+  "steps": [
+   "Ask: how many 4s make 12?",
+   "Count in 4s: 4, 8, 12.",
+   "Count the 4s you said.",
+   "So 12 ÷ 4 = 3, and 4 × 3 = 12. The missing number is 3."
+  ],
+  "why": "The missing number tells how many 4s are in 12.",
+  "say": [
+   "How many 4s make 12?",
+   "Count in 4s to 12."
+  ],
+  "answer": "The missing number is 3.",
+  "pic": {
+   "fp": "375zmk",
+   "see": [
+    ["4 × ? = 12 asks: how many 4s make 12? Draw a line from 0 to 12.", {"k": "line", "lo": 0, "hi": 12, "step": 1}],
+    ["Count in 4s. Draw one jump for each 4 until you land on 12.", {"+": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]]}],
+    ["So count the jumps. Write how many 4s make 12.", [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]]}, {"k": "eq", "rows": ["4 × ? = 12"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how the A terms and the B terms go together.",
+  "steps": [
+   "Term 2: A is 4 and B is 2. 2 + 2 = 4.",
+   "Term 3: A is 8 and B is 4. 4 + 4 = 8.",
+   "Term 5: A is 16 and B is 8. 8 + 8 = 16.",
+   "So each A term is 2 times the B term. Each B term is half the A term. Circle half."
+  ],
+  "why": "A adds 4 each time and B adds 2. One jump of A is two jumps of B.",
+  "say": [
+   "Two B terms make one A term.",
+   "A is 2 times B.",
+   "B is half of A."
+  ],
+  "answer": "Each A term is 2 times the B term. Each B term is half the A term.",
+  "pic": {
+   "fp": "gw5ji",
+   "make": [
+    ["Look at term 2. Put 4 cubes in a line for A and 2 cubes for B.", {"k": "bar", "rows": [{"lab": "A: 4", "n": [4, 1, "", "o"]}, {"lab": "B: 2", "n": [2, 1, "", "g"]}]}],
+    ["Put B under A again and again. How many times does B fit in A?", {"k": "bar", "rows": [{"lab": "A: 4", "n": [4, 1, "", "o"]}, {"lab": "B: 2", "parts": [[2, "2", "g"], [2, "2", "g", "d"]]}]}],
+    ["Do term 3: 8 cubes for A and 4 cubes for B. Is it the same?", {"k": "bar", "rows": [{"lab": "A: 8", "n": [8, 1, "", "o"]}, {"lab": "B: 4", "parts": [[4, "4", "g"], [4, "4", "g", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the column for term 2. A is 4 and B is 2.", {"k": "own", "marks": [["ring", 183, 55, 58, 114]]}],
+    ["Look at term 3 and term 4. A is 8 and B is 4. A is 12 and B is 6.", {"k": "own", "marks": [["ring", 239, 55, 58, 114], ["ring", 295, 55, 58, 114]]}],
+    ["Draw bars for term 5. How many B bars make the A bar?", [{"k": "own", "h": 170, "marks": [["ring", 351, 55, 58, 114]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[16, "16", "o"]]}, {"lab": "B", "parts": [[8, "8", "g"], [8, "8", "g", "d"]]}]}]],
+    ["So write the times number. Is B bigger or smaller than A? Circle double or half.", {"k": "own", "marks": [["ring", 183, 55, 58, 114], ["ring", 239, 55, 58, 114], ["ring", 295, 55, 58, 114], ["ring", 351, 55, 58, 114]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the money each week, and how many times as much Khadija has.",
+  "steps": [
+   "Saad adds 2 each week: 0, 2, 4, 6, 8.",
+   "Khadija adds 6 each week: 0, 6, 12, 18, 24.",
+   "Compare a week. Week 2: 4 and 12. Week 4: 8 and 24.",
+   "So 12 ÷ 4 = 3 and 24 ÷ 8 = 3. Khadija always has 3 times as much as Saad."
+  ],
+  "why": "One jump of QR 6 is three jumps of QR 2.",
+  "say": [
+   "Saad adds 2 each week.",
+   "Khadija adds 6 each week.",
+   "Khadija has 3 times as much."
+  ],
+  "answer": "Saad: QR 0, 2, 4, 6, 8. Khadija: QR 0, 6, 12, 18, 24. Khadija has 3 times as much.",
+  "pic": {
+   "fp": "18oou1o",
+   "make": [
+    ["Week 1: Saad puts down 2 notes of QR 1. Khadija puts down 6 notes.", {"k": "bar", "rows": [{"lab": "Saad", "n": [2, 1, "QR 1", "o"]}, {"lab": "Khadija", "n": [6, 1, "QR 1", "g"]}]}],
+    ["Put Khadija's notes in piles like Saad's pile. How many piles are there?", {"k": "bar", "rows": [{"lab": "Saad", "parts": [[2, "QR 2", "o"]]}, {"lab": "Khadija", "parts": [[2, "QR 2", "g"], [2, "QR 2", "g"], [2, "QR 2", "g"]]}]}],
+    ["Week 2: put down the same again. How much does each one have now?", {"k": "bar", "rows": [{"lab": "Saad", "parts": [[2, "week 1", "o"], [2, "week 2", "o"]], "under": [[0, 1, "QR ?"]]}, {"lab": "Khadija", "parts": [[6, "week 1", "g"], [6, "week 2", "g"]], "under": [[0, 1, "QR ?"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the table. Both start with QR 0 in week 0.", {"k": "own", "marks": [["ring", 173, 55, 58, 114]]}],
+    ["Fill in week 1. Saad: 0 + 2 = ? Khadija: 0 + 6 = ?", {"k": "own", "marks": [["ring", 229, 55, 58, 114], ["t", 258, 85, "?", "r", 24], ["t", 258, 141, "?", "r", 24], ["t", 314, 85, "?", "r", 24], ["t", 314, 141, "?", "r", 24], ["t", 370, 85, "?", "r", 24], ["t", 370, 141, "?", "r", 24], ["t", 426, 85, "?", "r", 24], ["t", 426, 141, "?", "r", 24]]}],
+    ["0 + 2 = 2 and 0 + 6 = 6. Write 2 and 6 in week 1.", {"k": "own", "marks": [["ring", 229, 55, 58, 114], ["t", 258, 85, "2", "b", 24], ["t", 258, 141, "6", "b", 24], ["t", 314, 85, "?", "r", 24], ["t", 314, 141, "?", "r", 24], ["t", 370, 85, "?", "r", 24], ["t", 370, 141, "?", "r", 24], ["t", 426, 85, "?", "r", 24], ["t", 426, 141, "?", "r", 24]]}],
+    ["Fill in week 2. Saad: 2 + 2 = ? Khadija: 6 + 6 = ?", {"k": "own", "marks": [["ring", 285, 55, 58, 114], ["t", 258, 85, "2", "b", 24], ["t", 258, 141, "6", "b", 24], ["t", 314, 85, "?", "r", 24], ["t", 314, 141, "?", "r", 24], ["t", 370, 85, "?", "r", 24], ["t", 370, 141, "?", "r", 24], ["t", 426, 85, "?", "r", 24], ["t", 426, 141, "?", "r", 24]]}],
+    ["2 + 2 = 4 and 6 + 6 = 12. Write 4 and 12 in week 2.", {"k": "own", "marks": [["ring", 285, 55, 58, 114], ["t", 258, 85, "2", "b", 24], ["t", 258, 141, "6", "b", 24], ["t", 314, 85, "4", "b", 24], ["t", 314, 141, "12", "b", 24], ["t", 370, 85, "?", "r", 24], ["t", 370, 141, "?", "r", 24], ["t", 426, 85, "?", "r", 24], ["t", 426, 141, "?", "r", 24]]}],
+    ["Compare the money in week 2. How many bars of 4 make 12?", [{"k": "own", "marks": [["ring", 285, 55, 58, 114], ["t", 258, 85, "2", "b", 24], ["t", 258, 141, "6", "b", 24], ["t", 314, 85, "4", "b", 24], ["t", 314, 141, "12", "b", 24], ["t", 370, 85, "?", "r", 24], ["t", 370, 141, "?", "r", 24], ["t", 426, 85, "?", "r", 24], ["t", 426, 141, "?", "r", 24]], "h": 170}, {"k": "bar", "rows": [{"lab": "Saad", "parts": [[4, "4", "o"]]}, {"lab": "Khadija", "parts": [[4, "4", "g"], [4, "4", "g"], [4, "4", "g"]], "under": [[0, 2, "12"]]}]}]],
+    ["So fill in weeks 3 and 4. Then write the times number.", {"k": "own", "marks": [["t", 258, 85, "2", "b", 24], ["t", 258, 141, "6", "b", 24], ["t", 314, 85, "4", "b", 24], ["t", 314, 141, "12", "b", 24], ["t", 370, 85, "?", "r", 24], ["t", 370, 141, "?", "r", 24], ["t", 426, 85, "?", "r", 24], ["t", 426, 141, "?", "r", 24]]}]
+   ]
+  },
+  "fill": ["6", "18", "8", "24"]
+ },
+ "youdo-6": {
+  "goal": "We find: the B term when the A term is 35.",
+  "steps": [
+   "Term 2: 7 and 14. 14 ÷ 7 = 2.",
+   "Term 3: 14 and 28. 28 ÷ 14 = 2.",
+   "The times number is the same in every column.",
+   "So 2 × 35 = 70. The B term is 70."
+  ],
+  "why": "Each jump of 14 is two jumps of 7. B is always 2 times A.",
+  "say": [
+   "B is 2 times A.",
+   "2 times 35 is 70.",
+   "The B term is 70."
+  ],
+  "answer": "The B term is 2 × 35 = 70.",
+  "pic": {
+   "fp": "1u6vlxx",
+   "make": [
+    ["Term 2: put 7 cubes in a line for A and 14 cubes for B.", {"k": "bar", "rows": [{"lab": "A: 7", "n": [7, 1, "", "o"]}, {"lab": "B: 14", "n": [14, 1, "", "g"]}]}],
+    ["How many lines of 7 fit in 14?", {"k": "bar", "rows": [{"lab": "A: 7", "parts": [[7, "7", "o"]]}, {"lab": "B: 14", "parts": [[7, "7", "g"], [7, "7", "g"]]}]}],
+    ["Now make a paper strip of 35 for A. Lay strips of 35 for B.", {"k": "bar", "rows": [{"lab": "A: 35", "parts": [[35, "35", "o"]]}, {"lab": "B: ?", "parts": [[35, "35", "g"], [35, "35", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at term 2. A is 7 and B is 14. Think: 7 times what is 14?", {"k": "own", "marks": [["ring", 183, 3, 58, 114]]}],
+    ["Check term 3. A is 14 and B is 28. Is it the same times number?", {"k": "own", "marks": [["ring", 239, 3, 58, 114]]}],
+    ["Go to the column with 35. Use the same times number.", {"k": "own", "marks": [["ring", 351, 3, 58, 114], ["t", 380, 89, "?", "r", 26]]}],
+    ["Draw the bars. A is 35. B is 35 and 35.", [{"k": "own", "marks": [["ring", 351, 3, 58, 114], ["t", 380, 89, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[35, "35", "o"]]}, {"lab": "B", "top": "?", "parts": [[35, "35", "g"], [35, "35", "g"]]}]}]],
+    ["So write the times number. Then multiply it by 35 and write the B term.", [{"k": "own", "marks": [["ring", 351, 3, 58, 114], ["t", 380, 89, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[35, "35", "o"]]}, {"lab": "B", "top": "?", "parts": [[35, "35", "g"], [35, "35", "g"]]}]}]]
+   ]
+  },
+  "fill": ["70", "70"]
+ },
+ "youdo-4": {
+  "goal": "We decide: is Amal right that each Add 9 term is 3 more?",
+  "steps": [
+   "Term 2: 3 + 3 = 6, but B is 9. Not the same.",
+   "Term 3: 6 + 3 = 9, but B is 18. Not the same.",
+   "Now try groups. How many 3s make 9? How many 6s make 18?",
+   "So 9 ÷ 3 = 3 and 18 ÷ 6 = 3. Circle No. Each B term is 3 times the A term."
+  ],
+  "why": "3 more means add 3. 3 times means 3 equal groups.",
+  "say": [
+   "3 more than 6 is 9.",
+   "B is 18, not 9.",
+   "B is 3 times A."
+  ],
+  "answer": "No. Each Add 9 term is 3 times the Add 3 term.",
+  "pic": {
+   "fp": "15qjzje",
+   "make": [
+    ["Term 3: put 6 cubes in a line for A and 18 cubes for B.", {"k": "bar", "rows": [{"lab": "A: 6", "n": [6, 1, "", "o"]}, {"lab": "B: 18", "n": [18, 1, "", "g"]}]}],
+    ["Test Amal's idea. Put 3 more cubes on the A line. Is it as long as B?", {"k": "bar", "rows": [{"lab": "A + 3", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "B: 18", "n": [18, 1, "", "g"]}]}],
+    ["Break the B line into lines of 6. How many lines of 6 make 18?", {"k": "bar", "rows": [{"lab": "A: 6", "parts": [[6, "6", "o"]]}, {"lab": "B: 18", "parts": [[6, "6", "g"], [6, "6", "g"], [6, "6", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at term 2. A is 3 and B is 9.", {"k": "own", "marks": [["ring", 183, 55, 58, 114]]}],
+    ["Test Amal's idea: 3 more than 3 is 6. Compare it with 9.", [{"k": "own", "h": 170, "marks": [["ring", 183, 55, 58, 114]]}, {"k": "bar", "rows": [{"lab": "A: 3", "parts": [[3, "3", "o"]]}, {"lab": "3 more", "parts": [[3, "3", "o"], [3, "3", "p"]]}, {"lab": "B: 9", "parts": [[9, "9", "g"]]}]}]],
+    ["Test term 3: 3 more than 6 is 9. Compare it with 18.", [{"k": "own", "h": 170, "marks": [["ring", 239, 55, 58, 114]]}, {"k": "bar", "rows": [{"lab": "A: 6", "parts": [[6, "6", "o"]]}, {"lab": "3 more", "parts": [[6, "6", "o"], [3, "3", "p"]]}, {"lab": "B: 18", "parts": [[18, "18", "g"]]}]}]],
+    ["Now try groups. How many bars of 6 make 18?", [{"k": "own", "h": 170, "marks": [["ring", 239, 55, 58, 114]]}, {"k": "bar", "rows": [{"lab": "A: 6", "parts": [[6, "6", "o"]]}, {"lab": "B: 18", "parts": [[6, "6", "g"], [6, "6", "g"], [6, "6", "g"]]}]}]],
+    ["So circle Yes or No for Amal. Then write the times number.", {"k": "own", "marks": [["ring", 183, 55, 58, 114], ["ring", 239, 55, 58, 114]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the wheels for each number of cars, and the rule.",
+  "steps": [
+   "Cars: add 1 each time. 0, 1, 2, 3, 4.",
+   "Wheels: add 4 each time. 0, 4, 8.",
+   "2 cars have 8 wheels. 4 bars of 2 make 8.",
+   "So 8 + 4 = 12 and 12 + 4 = 16. Wheels = 4 × cars."
+  ],
+  "why": "Each car has 4 wheels, and 1 more car is 4 more wheels.",
+  "say": [
+   "1 more car, 4 more wheels.",
+   "4 cars have 16 wheels.",
+   "Wheels is 4 times cars."
+  ],
+  "answer": "Cars: 0, 1, 2, 3, 4. Wheels: 0, 4, 8, 12, 16. Wheels = 4 × cars.",
+  "pic": {
+   "fp": "36cpnq",
+   "make": [
+    ["Draw 4 paper cars. Put 4 counters on car 1 for its wheels.", {"k": "grp", "n": 4, "each": 4, "names": ["car 1", "car 2", "car 3", "car 4"], "done": 1}],
+    ["Put 4 counters on car 2. Count the wheels on 2 cars: 8.", {"+": 1, "done": 2}],
+    ["Put 4 counters on car 3. Then do car 4. How many wheels each time?", {"+": 1, "done": 3}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the table. 1 car has 4 wheels.", {"k": "own", "marks": [["ring", 209, 55, 58, 114]]}],
+    ["Fill in the Cars row. Add 1 each time.", {"k": "own", "marks": [["ring", 153, 55, 282, 58], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24]]}],
+    ["Fill in the Wheels row. Add 4 each time: 0, 4, 8.", {"k": "own", "marks": [["ring", 153, 111, 282, 58], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "?", "r", 24], ["t", 406, 141, "?", "r", 24]]}],
+    ["Compare 2 cars and 8 wheels. How many bars of 2 make 8?", [{"k": "own", "h": 170, "marks": [["ring", 265, 55, 58, 114], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "?", "r", 24], ["t", 406, 141, "?", "r", 24]]}, {"k": "bar", "rows": [{"lab": "cars", "parts": [[2, "2", "o"]]}, {"lab": "wheels", "parts": [[2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"]], "under": [[0, 3, "8"]]}]}]],
+    ["So finish the Wheels row. Then write the times number.", {"k": "own", "marks": [["ring", 265, 55, 58, 114], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "?", "r", 24], ["t", 406, 141, "?", "r", 24]]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 153, 55, 282, 58], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24]]},
+    {"k": "own", "marks": [["ring", 153, 111, 282, 58], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "?", "r", 24], ["t", 406, 141, "?", "r", 24]]},
+    [{"k": "own", "h": 170, "marks": [["ring", 265, 55, 58, 114], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "?", "r", 24], ["t", 406, 141, "?", "r", 24]]}, {"k": "bar", "rows": [{"lab": "cars", "parts": [[2, "2", "o"]]}, {"lab": "wheels", "parts": [[2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"]], "under": [[0, 3, "8"]]}]}],
+    {"k": "own", "marks": [["ring", 265, 55, 58, 114], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "12", "b", 24], ["t", 406, 141, "16", "b", 24], ["t", 530, 113, "4", "b", 26]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a rule for pattern B.",
+  "steps": [
+   "B must be 4 times A. The first term is 4 × 0 = 0.",
+   "Find the next terms: 4 × 2 and 4 × 4.",
+   "A jumps by 2 each time. B must jump by 4 times 2.",
+   "So 4 × 2 = 8. The rule for B is Add 8: 0, 8, 16, 24, 32."
+  ],
+  "why": "If each jump of B is 4 times the jump of A, each B term is 4 times the A term.",
+  "say": [
+   "B is 4 times A.",
+   "4 times 2 is 8.",
+   "The rule is Add 8."
+  ],
+  "answer": "Pattern B: Add 8 from 0. 0, 8, 16, 24, 32.",
+  "pic": {
+   "fp": "l55yd7",
+   "make": [
+    ["Term 2 of A is 2. Take 2 cubes.", {"k": "bar", "rows": [{"lab": "A", "n": [2, 1, "", "o"]}]}],
+    ["B must be 4 times A. Make 4 groups of 2 cubes. How many cubes?", {"k": "bar", "rows": [{"lab": "A", "n": [2, 1, "", "o"]}, {"lab": "B", "parts": [[2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"]]}]}],
+    ["Term 3 of A is 4. Make 4 groups of 4 for B. How many more cubes than before?", {"k": "bar", "rows": [{"lab": "A", "n": [4, 1, "", "o"]}, {"lab": "B", "parts": [[4, "4", "g"], [4, "4", "g"], [4, "4", "g"], [4, "4", "g"]]}]}]
+   ],
+   "see": [
+    ["Term 2: A is 2. B must be 4 times 2. Write 4 × 2 in B.", {"k": "own", "marks": [["ring", 183, 55, 58, 114], ["t", 212, 141, "4 × 2", "b", 19]]}],
+    ["Term 3: A is 4. Write 4 × 4 in B.", {"k": "own", "marks": [["ring", 239, 55, 58, 114], ["t", 212, 141, "4 × 2", "b", 19], ["t", 268, 141, "4 × 4", "b", 19]]}],
+    ["Do the same for terms 4 and 5: 4 × 6 and 4 × 8.", {"k": "own", "marks": [["ring", 295, 55, 58, 114], ["ring", 351, 55, 58, 114], ["t", 212, 141, "4 × 2", "b", 19], ["t", 268, 141, "4 × 4", "b", 19], ["t", 324, 141, "4 × 6", "b", 19], ["t", 380, 141, "4 × 8", "b", 19]]}],
+    ["A jumps by 2. Each B jump is 4 of these jumps.", [{"k": "own", "marks": [["t", 212, 141, "4 × 2", "b", 19], ["t", 268, 141, "4 × 4", "b", 19], ["t", 324, 141, "4 × 6", "b", 19], ["t", 380, 141, "4 × 8", "b", 19]], "h": 170}, {"k": "bar", "rows": [{"lab": "A jump", "parts": [[2, "+ 2", "o"]]}, {"lab": "B jump", "top": "+ ?", "parts": [[2, "+ 2", "g"], [2, "+ 2", "g"], [2, "+ 2", "g"], [2, "+ 2", "g"]]}]}]],
+    ["So work out each B term. Then write the rule in the empty box: Add ?", {"k": "own", "marks": [["t", 79, 141, "Add ?", "r", 20], ["t", 212, 141, "4 × 2", "b", 19], ["t", 268, 141, "4 × 4", "b", 19], ["t", 324, 141, "4 × 6", "b", 19], ["t", 380, 141, "4 × 8", "b", 19]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 183, 55, 58, 114], ["t", 212, 141, "4 × 2", "b", 19]]},
+    [{"k": "own", "marks": [["t", 212, 141, "4 × 2", "b", 19], ["t", 268, 141, "4 × 4", "b", 19], ["t", 324, 141, "4 × 6", "b", 19], ["t", 380, 141, "4 × 8", "b", 19]], "h": 170}, {"k": "bar", "rows": [{"lab": "A jump", "parts": [[2, "+ 2", "o"]]}, {"lab": "B jump", "top": "+ ?", "parts": [[2, "+ 2", "g"], [2, "+ 2", "g"], [2, "+ 2", "g"], [2, "+ 2", "g"]]}]}],
+    [{"k": "own", "marks": [["t", 212, 141, "4 × 2", "b", 19], ["t", 268, 141, "4 × 4", "b", 19], ["t", 324, 141, "4 × 6", "b", 19], ["t", 380, 141, "4 × 8", "b", 19]], "h": 170}, {"k": "bar", "rows": [{"lab": "A jump", "parts": [[2, "+ 2", "o"]]}, {"lab": "B jump", "top": "+ ?", "parts": [[2, "+ 2", "g"], [2, "+ 2", "g"], [2, "+ 2", "g"], [2, "+ 2", "g"]]}]}],
+    {"k": "own", "marks": [["t", 79, 141, "Add 8", "b", 20], ["t", 212, 141, "8", "b", 24], ["t", 268, 141, "16", "b", 24], ["t", 324, 141, "24", "b", 24], ["t", 380, 141, "32", "b", 24]]}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how many times the Add 4 term each Add 8 term is.",
+  "steps": [
+   "Look at each column of the table: the Add 4 term and the Add 8 term.",
+   "Term 2: 4 and 8. 4 × ? = 8.",
+   "4 × 2 = 8. Check the other columns: 8 × 2 = 16 and 12 × 2 = 24.",
+   "So each Add 8 term is 2 times the Add 4 term."
+  ],
+  "why": "8 is 2 times 4, so each Add 8 term is 2 times the Add 4 term.",
+  "say": [
+   "Look at each column.",
+   "4 × 2 = 8.",
+   "2 times."
+  ],
+  "answer": "Each Add 8 term is 2 times the Add 4 term.",
+  "keep": [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true, "hc": [2]}, {"k": "eq", "rows": ["4 × ? = 8"]}], [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true, "hc": [3, 4]}, {"k": "eq", "rows": ["8 × 2 = 16", "12 × 2 = 24"]}], [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, {"k": "gk", "p": [["eq", "Add 8 term = {b:2} × Add 4 term", 36]]}]]
+ }
+}

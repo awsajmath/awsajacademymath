@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W29",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G3_Polygons",
      "title": "Polygons",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "3.G.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G3_Triangles",
      "title": "Triangles",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.G.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G3_Quadrilaterals",
      "title": "Quadrilaterals",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.G.A.1",
       "5.G.B.3"
@@ -144,7 +144,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-shape/standard-pre.pdf",
      "key": "g3-shape/standard-pre-key.pdf",
      "pages": 4,
@@ -182,7 +182,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -220,7 +220,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "pshape"
        },
@@ -259,7 +259,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -298,7 +298,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 4",
         "helper": "curvy"
        },
@@ -336,7 +336,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "qgrid"
        },
@@ -374,7 +374,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "qshape"
        },
@@ -386,7 +386,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-shape/standard-post.pdf",
      "key": "g3-shape/standard-post-key.pdf",
      "pages": 2,
@@ -424,7 +424,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "pshape"
        },
@@ -440,13 +440,15 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form_prompt": "Count the sides. Write the name. It is a ___.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon",
        "accept": [
-        "6"
+        "hexagon",
+        "Hexagon",
+        "a hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",
@@ -462,7 +464,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "pshape"
        },
@@ -478,14 +480,13 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Explain why this is not a triangle.",
-       "form_prompt": "Explain why this is not a triangle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Explain why this is not a triangle. It is not a triangle because ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "It is not closed",
+       "answer": "1",
        "accept": [
-        "It is not closed",
-        "it is not closed"
+        "1"
        ],
        "paper_answer": "It is not closed",
        "answer_full": "It is not closed.",
@@ -501,7 +502,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 6",
         "helper": "opened"
        },
@@ -541,7 +542,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "row"
        },
@@ -556,20 +557,24 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Circle the name of the shape.",
-       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "rhombus",
+        "parallelogram",
+        "trapezoid"
+       ],
+       "answer": "parallelogram",
        "accept": [
-        "1"
+        "parallelogram"
        ],
        "paper_answer": "parallelogram",
        "answer_full": "parallelogram",
        "points": 1,
-       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "rhombus parallelogram trapezoid",
        "scoring": "auto",
@@ -579,7 +584,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "qshape"
        },
@@ -617,7 +622,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 3",
         "helper": "qshape"
        },
@@ -631,12 +636,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W30",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G3_Polygons",
      "title": "Polygons",
-     "week": "W29",
+     "week": "W30",
      "codes": [
       "3.G.A.1"
      ],
@@ -645,7 +650,7 @@
     {
      "id": "G3_Triangles",
      "title": "Triangles",
-     "week": "W29",
+     "week": "W30",
      "codes": [
       "3.G.A.1"
      ],
@@ -654,7 +659,7 @@
     {
      "id": "G3_Quadrilaterals",
      "title": "Quadrilaterals",
-     "week": "W30",
+     "week": "W32",
      "codes": [
       "3.G.A.1",
       "5.G.B.3"
@@ -748,7 +753,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-shape/priority-pre.pdf",
      "key": "g3-shape/priority-pre-key.pdf",
      "pages": 4,
@@ -786,7 +791,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -824,7 +829,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "pshape"
        },
@@ -863,7 +868,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -902,7 +907,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 4",
         "helper": "curvy"
        },
@@ -940,7 +945,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W30",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "qgrid"
        },
@@ -978,7 +983,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W30",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "qshape"
        },
@@ -990,7 +995,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-shape/priority-post.pdf",
      "key": "g3-shape/priority-post-key.pdf",
      "pages": 2,
@@ -1028,7 +1033,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "pshape"
        },
@@ -1044,13 +1049,15 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form_prompt": "Count the sides. Write the name. It is a ___.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon",
        "accept": [
-        "6"
+        "hexagon",
+        "Hexagon",
+        "a hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",
@@ -1066,7 +1073,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "pshape"
        },
@@ -1082,14 +1089,13 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Explain why this is not a triangle.",
-       "form_prompt": "Explain why this is not a triangle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Explain why this is not a triangle. It is not a triangle because ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "It is not closed",
+       "answer": "1",
        "accept": [
-        "It is not closed",
-        "it is not closed"
+        "1"
        ],
        "paper_answer": "It is not closed",
        "answer_full": "It is not closed.",
@@ -1105,7 +1111,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 6",
         "helper": "opened"
        },
@@ -1145,7 +1151,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "row"
        },
@@ -1160,20 +1166,24 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Circle the name of the shape.",
-       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "rhombus",
+        "parallelogram",
+        "trapezoid"
+       ],
+       "answer": "parallelogram",
        "accept": [
-        "1"
+        "parallelogram"
        ],
        "paper_answer": "parallelogram",
        "answer_full": "parallelogram",
        "points": 1,
-       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "rhombus parallelogram trapezoid",
        "scoring": "auto",
@@ -1183,7 +1193,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W30",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "qshape"
        },
@@ -1221,7 +1231,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W30",
+        "week": "W32",
         "problem": "You Do 3",
         "helper": "qshape"
        },
@@ -1235,12 +1245,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W30",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G3_Polygons",
      "title": "Polygons",
-     "week": "W29",
+     "week": "W30",
      "codes": [
       "3.G.A.1"
      ],
@@ -1249,7 +1259,7 @@
     {
      "id": "G3_Triangles",
      "title": "Triangles",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.G.A.1"
      ],
@@ -1258,7 +1268,7 @@
     {
      "id": "G3_Quadrilaterals",
      "title": "Quadrilaterals",
-     "week": "W30",
+     "week": "W32",
      "codes": [
       "3.G.A.1",
       "5.G.B.3"
@@ -1352,7 +1362,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-shape/essential-pre.pdf",
      "key": "g3-shape/essential-pre-key.pdf",
      "pages": 4,
@@ -1390,7 +1400,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -1428,7 +1438,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "pshape"
        },
@@ -1467,7 +1477,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1506,7 +1516,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 4",
         "helper": "curvy"
        },
@@ -1544,7 +1554,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W30",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "qgrid"
        },
@@ -1582,7 +1592,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W30",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "qshape"
        },
@@ -1594,7 +1604,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-shape/essential-post.pdf",
      "key": "g3-shape/essential-post-key.pdf",
      "pages": 2,
@@ -1632,7 +1642,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "pshape"
        },
@@ -1648,13 +1658,15 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form_prompt": "Count the sides. Write the name. It is a ___.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon",
        "accept": [
-        "6"
+        "hexagon",
+        "Hexagon",
+        "a hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",
@@ -1670,7 +1682,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "pshape"
        },
@@ -1686,14 +1698,13 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Explain why this is not a triangle.",
-       "form_prompt": "Explain why this is not a triangle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Explain why this is not a triangle. It is not a triangle because ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "It is not closed",
+       "answer": "1",
        "accept": [
-        "It is not closed",
-        "it is not closed"
+        "1"
        ],
        "paper_answer": "It is not closed",
        "answer_full": "It is not closed.",
@@ -1709,7 +1720,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 6",
         "helper": "opened"
        },
@@ -1749,7 +1760,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "row"
        },
@@ -1764,20 +1775,24 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Circle the name of the shape.",
-       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "rhombus",
+        "parallelogram",
+        "trapezoid"
+       ],
+       "answer": "parallelogram",
        "accept": [
-        "1"
+        "parallelogram"
        ],
        "paper_answer": "parallelogram",
        "answer_full": "parallelogram",
        "points": 1,
-       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "rhombus parallelogram trapezoid",
        "scoring": "auto",
@@ -1787,7 +1802,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W30",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "qshape"
        },
@@ -1825,7 +1840,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W30",
+        "week": "W32",
         "problem": "You Do 3",
         "helper": "qshape"
        },
@@ -2039,13 +2054,20 @@
     "review": false,
     "ccss_label": "1.G.A.1",
     "prompt": "Kim says it is a square. Circle Yes or No.",
-    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "6",
+    "answer": "No; 6; hexagon",
     "accept": [
-     "6"
+     "No; 6; hexagon",
+     "No, 6, hexagon",
+     "no; 6; hexagon",
+     "no, 6, hexagon",
+     "No; 6; a hexagon",
+     "No, 6, a hexagon",
+     "no; 6; a hexagon",
+     "no, 6, a hexagon"
     ],
     "paper_answer": "No",
     "answer_full": "No. It has 6 sides. It is a hexagon.",
@@ -2126,9 +2148,14 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "hexagon, 6",
+    "answer": "hexagon; 6",
     "accept": [
-     "hexagon, 6"
+     "hexagon; 6",
+     "Hexagon; 6",
+     "hexagon; six",
+     "hexagon, 6",
+     "Hexagon, 6",
+     "hexagon, six"
     ],
     "paper_answer": "hexagon, 6",
     "answer_full": "hexagon, 6",

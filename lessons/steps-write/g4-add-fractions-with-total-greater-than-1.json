@@ -1,0 +1,465 @@
+{
+ "warm-0": {
+  "goal": "We find: 54 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 54: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "Count the jumps: 9.",
+   "So 54 ÷ 6 = 9."
+  ],
+  "why": "9 × 6 = 54.",
+  "say": [
+   "How many 6s in 54?",
+   "54 ÷ 6 = 9."
+  ],
+  "answer": "54 ÷ 6 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: 4,682 rounded to the nearest 100.",
+  "steps": [
+   "4,682 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,682 is after halfway.",
+   "4,682 is nearer 4,700 than 4,600.",
+   "So 4,682 rounds to 4,700."
+  ],
+  "why": "4,682 is after halfway, 4,650, so it is nearer 4,700.",
+  "say": [
+   "4,682 is between 4,600 and 4,700.",
+   "It is after halfway.",
+   "4,682 rounds to 4,700."
+  ],
+  "answer": "4,682 rounds to 4,700."
+ },
+ "exit-0": {
+  "goal": "We find: 3/4 + 5/12.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 3/4 in orange and 5/12 in green.",
+   "The parts are not the same size. Split each fourth into 3.",
+   "3/4 = 9/12. Now both are twelfths.",
+   "Add the numerators. The denominator stays 12.",
+   "12 twelfths make 1 whole. Ring the full bar.",
+   "So 9/12 + 5/12 = 14/12 = 1 2/12."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fourth into 3.",
+   "Then add the numerators."
+  ],
+  "answer": "14/12 = 1 2/12",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[3, 4, "3/4", "o"], [5, 12, "5/12", "g"]]}, {"k": "frac", "items": [[3, 4, "3/4", "o", 3], [5, 12, "5/12", "g"]]}, {"k": "frac", "items": [[9, 12, "9/12", "o"], [5, 12, "5/12", "g"]]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["9/12 + 5/12 = ?/12"]}], {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "top": "12/12 = 1 whole"}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["9/12 + 5/12 = 14/12 = 1 2/12"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 4/5 + 7/20.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 4/5 in orange and 7/20 in green.",
+   "The parts are not the same size. Split each fifth into 4.",
+   "4/5 = 16/20. Now both are twentieths.",
+   "Add the numerators. The denominator stays 20.",
+   "20 twentieths make 1 whole. Ring the full bar.",
+   "So 16/20 + 7/20 = 23/20 = 1 3/20."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fifth into 4.",
+   "Then add the numerators."
+  ],
+  "answer": "23/20 = 1 3/20",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[4, 5, "4/5", "o"], [7, 20, "7/20", "g"]]}, {"k": "frac", "items": [[4, 5, "4/5", "o", 4], [7, 20, "7/20", "g"]]}, {"k": "frac", "items": [[16, 20, "16/20", "o"], [7, 20, "7/20", "g"]]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["16/20 + 7/20 = ?/20"]}], {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "top": "20/20 = 1 whole"}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["16/20 + 7/20 = 23/20 = 1 3/20"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: 2/3 + 5/6.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 2/3 in orange and 5/6 in green.",
+   "The parts are not the same size. Split each third into 2.",
+   "2/3 = 4/6. Now both are sixths.",
+   "Add the numerators. The denominator stays 6.",
+   "6 sixths make 1 whole. Ring the full bar.",
+   "So 4/6 + 5/6 = 9/6 = 1 3/6."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each third into 2.",
+   "Then add the numerators."
+  ],
+  "answer": "9/6 = 1 3/6"
+ },
+ "ido-1": {
+  "goal": "We find: 3/4 + 7/12.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 3/4 in orange and 7/12 in green.",
+   "The parts are not the same size. Split each fourth into 3.",
+   "3/4 = 9/12. Now both are twelfths.",
+   "Add the numerators. The denominator stays 12.",
+   "12 twelfths make 1 whole. Ring the full bar.",
+   "So 9/12 + 7/12 = 16/12 = 1 4/12."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fourth into 3.",
+   "Then add the numerators."
+  ],
+  "answer": "16/12 = 1 4/12"
+ },
+ "ido-2": {
+  "goal": "We find: 11/20 + 4/5.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 11/20 in orange and 4/5 in green.",
+   "The parts are not the same size. Split each fifth into 4.",
+   "4/5 = 16/20. Now both are twentieths.",
+   "Add the numerators. The denominator stays 20.",
+   "20 twentieths make 1 whole. Ring the full bar.",
+   "So 11/20 + 16/20 = 27/20 = 1 7/20."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fifth into 4.",
+   "Then add the numerators."
+  ],
+  "answer": "27/20 = 1 7/20"
+ },
+ "wedo-0": {
+  "goal": "We find: 1/2 + 3/4.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 1/2 in orange and 3/4 in green.",
+   "The parts are not the same size. Split each half into 2.",
+   "1/2 = 2/4. Now both are fourths.",
+   "Add the numerators. The denominator stays 4.",
+   "4 fourths make 1 whole. Ring the full bar.",
+   "So 2/4 + 3/4 = 5/4 = 1 1/4."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each half into 2.",
+   "Then add the numerators."
+  ],
+  "answer": "5/4 = 1 1/4"
+ },
+ "wedo-1": {
+  "goal": "We find: 4/5 + 7/10.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 4/5 in orange and 7/10 in green.",
+   "The parts are not the same size. Split each fifth into 2.",
+   "4/5 = 8/10. Now both are tenths.",
+   "Add the numerators. The denominator stays 10.",
+   "10 tenths make 1 whole. Ring the full bar.",
+   "So 8/10 + 7/10 = 15/10 = 1 5/10."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fifth into 2.",
+   "Then add the numerators."
+  ],
+  "answer": "15/10 = 1 5/10"
+ },
+ "wedo-2": {
+  "goal": "We find: 7/8 + 1/2.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 7/8 in orange and 1/2 in green.",
+   "The parts are not the same size. Split each half into 4.",
+   "1/2 = 4/8. Now both are eighths.",
+   "Add the numerators. The denominator stays 8.",
+   "8 eighths make 1 whole. Ring the full bar.",
+   "So 7/8 + 4/8 = 11/8 = 1 3/8."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each half into 4.",
+   "Then add the numerators."
+  ],
+  "answer": "11/8 = 1 3/8"
+ },
+ "youdo-0": {
+  "goal": "We find: 1/2 + 5/8.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 1/2 in orange and 5/8 in green.",
+   "The parts are not the same size. Split each half into 4.",
+   "1/2 = 4/8. Now both are eighths.",
+   "Add the numerators. The denominator stays 8.",
+   "8 eighths make 1 whole. Ring the full bar.",
+   "So 4/8 + 5/8 = 9/8 = 1 1/8."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each half into 4.",
+   "Then add the numerators."
+  ],
+  "answer": "9/8 = 1 1/8"
+ },
+ "youdo-1": {
+  "goal": "We find: 5/6 + 1/3.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 5/6 in orange and 1/3 in green.",
+   "The parts are not the same size. Split each third into 2.",
+   "1/3 = 2/6. Now both are sixths.",
+   "Add the numerators. The denominator stays 6.",
+   "6 sixths make 1 whole. Ring the full bar.",
+   "So 5/6 + 2/6 = 7/6 = 1 1/6."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each third into 2.",
+   "Then add the numerators."
+  ],
+  "answer": "7/6 = 1 1/6"
+ },
+ "youdo-2": {
+  "goal": "We find: 3/5 + 7/10.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 3/5 in orange and 7/10 in green.",
+   "The parts are not the same size. Split each fifth into 2.",
+   "3/5 = 6/10. Now both are tenths.",
+   "Add the numerators. The denominator stays 10.",
+   "10 tenths make 1 whole. Ring the full bar.",
+   "So 6/10 + 7/10 = 13/10 = 1 3/10."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fifth into 2.",
+   "Then add the numerators."
+  ],
+  "answer": "13/10 = 1 3/10"
+ },
+ "youdo-3": {
+  "goal": "We find: 5/6 + 5/12.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 5/6 in orange and 5/12 in green.",
+   "The parts are not the same size. Split each sixth into 2.",
+   "5/6 = 10/12. Now both are twelfths.",
+   "Add the numerators. The denominator stays 12.",
+   "12 twelfths make 1 whole. Ring the full bar.",
+   "So 10/12 + 5/12 = 15/12 = 1 3/12."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each sixth into 2.",
+   "Then add the numerators."
+  ],
+  "answer": "15/12 = 1 3/12"
+ },
+ "youdo-4": {
+  "goal": "We find: 7/9 + 2/3.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 7/9 in orange and 2/3 in green.",
+   "The parts are not the same size. Split each third into 3.",
+   "2/3 = 6/9. Now both are ninths.",
+   "Add the numerators. The denominator stays 9.",
+   "9 ninths make 1 whole. Ring the full bar.",
+   "So 7/9 + 6/9 = 13/9 = 1 4/9."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each third into 3.",
+   "Then add the numerators."
+  ],
+  "answer": "13/9 = 1 4/9"
+ },
+ "pre-0": {
+  "goal": "We find: 3/4 + 1/12.",
+  "steps": [
+   "Change to twelfths: 3/4 = 9/12.",
+   "Add the numerators. The denominator stays 12.",
+   "So 9/12 + 1/12 = 10/12."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fourth into 3.",
+   "Then add the numerators."
+  ],
+  "answer": "10/12"
+ },
+ "youdo-6": {
+  "goal": "We find: 3/5 + 1/2 + 6/10.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 3/5 in orange, 1/2 in green and 6/10 in purple.",
+   "The parts are not the same size. Split each half into 5 and each fifth into 2.",
+   "3/5 = 6/10 and 1/2 = 5/10. Now all are tenths.",
+   "Add the numerators. The denominator stays 10.",
+   "10 tenths make 1 whole. Ring the full bar.",
+   "So 6/10 + 5/10 + 6/10 = 17/10 = 1 7/10."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each half into 5.",
+   "Then add the numerators."
+  ],
+  "answer": "17/10 = 1 7/10"
+ },
+ "warm-3": {
+  "goal": "We find: 23 × 4 = .",
+  "steps": [
+   "Write 23 with 4 under the ones.",
+   "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",
+   "Tens: 2 × 4 = 8. 8 + 1 = 9.",
+   "So 23 × 4 = 92."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "23 × 4 = 92."
+  ],
+  "answer": "23 × 4 = 92."
+ },
+ "pre-1": {
+  "goal": "We find: 9/6 as a mixed number.",
+  "steps": [
+   "9/6 is 9 sixths. 6 sixths make 1 whole.",
+   "Shade 9 sixths on bars of 6 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the sixths left over.",
+   "So 1 full bar and 3 sixths left over. 9/6 = 1 3/6."
+  ],
+  "why": "6 sixths make 1 whole. The full bars are the wholes. The sixths left over are the fraction.",
+  "say": [
+   "6 sixths make 1 whole.",
+   "Ring the wholes, count the rest.",
+   "9/6 = 1 3/6."
+  ],
+  "answer": "9/6 = 1 3/6."
+ },
+ "warm-2": {
+  "goal": "We find: how many pens Sara has.",
+  "steps": [
+   "Draw a bar for Ali: 4 pens.",
+   "Draw 3 bars the same size for Sara.",
+   "3 bars of 4 is 3 × 4.",
+   "So 3 × 4 = 12. Sara has 12 pens."
+  ],
+  "why": "3 times as many means 3 equal bars of 4 pens.",
+  "say": [
+   "3 times as many is 3 bars.",
+   "3 × 4 = 12.",
+   "Sara has 12 pens."
+  ],
+  "answer": "3 × 4 = 12. Sara has 12 pens.",
+  "keep": [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[4, "4", "r"]]}, {"lab": "Sara", "parts": [[12, "", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[4, "4", "r"]]}, {"lab": "Sara", "n": [3, 4, "4", "b"], "under": [[0, 2, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[4, "4", "r"]]}, {"lab": "Sara", "n": [3, 4, "4", "b"], "under": [[0, 2, "?"]]}]}, {"k": "eq", "rows": ["3 × 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[4, "4", "r"]]}, {"lab": "Sara", "n": [3, 4, "4", "b"], "under": [[0, 2, "12"]]}]}, {"k": "eq", "rows": ["3 × 4 = 12"]}]]
+ },
+ "youdo-5": {
+  "goal": "We find: how far Ali walks.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 3/4 in orange and 5/8 in green.",
+   "The parts are not the same size. Split each fourth into 2.",
+   "3/4 = 6/8. Now both are eighths.",
+   "Add the numerators. The denominator stays 8.",
+   "8 eighths make 1 whole. Ring the full bar.",
+   "So 6/8 + 5/8 = 11/8 = 1 3/8. Ali walks 1 3/8 km."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then add the numerators."
+  ],
+  "answer": "6/8 + 5/8 = 11/8 = 1 3/8 km"
+ },
+ "pre-2": {
+  "goal": "We find: how many sixths are the same as 2/3.",
+  "steps": [
+   "3 × 2 = 6. Each third is cut into 2 sixths.",
+   "2 thirds are colored. Multiply the numerator by 2 too.",
+   "So 2 × 2 = 4. 2/3 = 4/6."
+  ],
+  "why": "We cut every part in the same way. The colored part stays the same size.",
+  "say": [
+   "Each third is 2 sixths.",
+   "2 thirds is 4 sixths."
+  ],
+  "answer": "2/3 = 4/6.",
+  "pic": {
+   "fp": "1y1yefs",
+   "see": [
+    ["Read it. The denominator is 6. We need sixths.", {"k": "own"}],
+    ["Draw 2/3. Cut the first third into 2 equal parts. Each new part is 1 sixth.", {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [2, "1/3", "o"], [2, "", "w"]], "under": [[0, 3, "1 whole"]]}]}],
+    ["So cut every third in the same way. Write how many sixths are colored.", [{"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [2, "1/3", "o"], [2, "", "w"]], "under": [[0, 3, "1 whole"]]}]}, {"k": "eq", "rows": ["2/3 = ?/6"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [2, "1/3", "o"], [2, "", "w"]], "under": [[0, 3, "1 whole"]]}]},
+    [{"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 5, "1 whole"]]}]}, {"k": "gk", "p": [["eq", "2/3 = {b:4/6}", 34]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Amna right?",
+  "steps": [
+   "Change 1/2 to sixths: 1/2 = 3/6.",
+   "Add the sixths: 5 + 3 = 8. That is 8/6.",
+   "6 sixths make 1 whole. Only 2 sixths are left over, not enough for 2 wholes.",
+   "So circle No. 5/6 + 1/2 = 8/6 = 1 2/6."
+  ],
+  "why": "8 sixths fill 1 whole, not 2. We need 12 sixths for 2 wholes.",
+  "say": [
+   "1/2 is 3 sixths.",
+   "5 and 3 make 8 sixths.",
+   "8 sixths is 1 and 2 sixths."
+  ],
+  "answer": "No, Amna is not right. 5/6 + 1/2 = 5/6 + 3/6 = 8/6 = 1 2/6.",
+  "pic": {
+   "fp": "mbs7am",
+   "make": [
+    ["Lay 5/6 of a circle and 1/2 of a circle.", {"k": "frac", "items": [[5, 6, "5/6", "o"], [1, 2, "1/2", "g"]], "as": "circle"}],
+    ["Lay sixths on the half. 3 sixths fit on 1/2.", {"k": "frac", "items": [[5, 6, "5/6", "o"], [3, 6, "1/2 = 3/6", "g"]], "as": "circle"}],
+    ["Put the sixths together. Fill 1 circle first. Count the full circles.", {"k": "frac", "items": [[8, 6, "5/6 + 3/6"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Look at the first 2 bars. Blue is 5/6. Orange is 1/2. The parts are not the same size.", {"k": "own", "crop": [-4, 0, 440, 269], "marks": [["ring", 65, 15, 180, 57], ["ring", 65, 106, 180, 57]]}],
+    ["Cut the half into sixths. 1/2 is 3 sixths.", {"k": "own", "crop": [-4, 0, 440, 269], "marks": [["line", 98.3, 111.5, 98.3, 157.5, "r"], ["line", 126.7, 111.5, 126.7, 157.5, "r"]]}],
+    ["Look at the last bars. The 5 sixths and the 3 sixths are together.", {"k": "own", "crop": [-4, 0, 440, 269], "marks": [["line", 98.3, 111.5, 98.3, 157.5, "r"], ["line", 126.7, 111.5, 126.7, 157.5, "r"], ["ring", 65, 197, 362, 57]]}],
+    ["Now draw Amna's answer, 2 2/6: 2 wholes and 2 sixths.", {"k": "bar", "rows": [{"parts": [[1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}, {"parts": [[1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]], "lab": ""}]}],
+    ["So count the full wholes in each bar. Circle Yes or No.", [{"k": "bar", "rows": [{"parts": [[1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}, {"parts": [[1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]], "lab": ""}]}, {"k": "cards", "items": ["Yes", "No"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the missing numerator.",
+  "steps": [
+   "Change 2/3 to ninths: 2/3 = 6/9.",
+   "Change 1 2/9 to ninths: 9 + 2 = 11. That is 11/9.",
+   "Now find the missing part: 6 + ? = 11.",
+   "So 11 − 6 = 5. The missing numerator is 5."
+  ],
+  "why": "When all the parts are ninths, we can find the missing number of parts.",
+  "say": [
+   "2/3 is 6 ninths.",
+   "The total is 11 ninths.",
+   "5 ninths are missing."
+  ],
+  "answer": "The missing numerator is 5: 2/3 + 5/9 = 1 2/9.",
+  "pic": {
+   "fp": "106hqwr",
+   "make": [
+    ["Make 1 2/9 with ninths: 1 whole circle and 2 ninths. 9 + 2 = ?", {"k": "frac", "items": [[11, 9, "1 2/9 = ?/9"]], "as": "circle"}],
+    ["9 + 2 = 11. 1 2/9 is 11 ninths.", {"k": "frac", "items": [[11, 9, "1 2/9 = 11/9"]], "as": "circle"}],
+    ["Make 2/3. Lay ninths on it. 3 ninths fit on each third. 2 × 3 = ?", {"k": "frac", "items": [[6, 9, "2/3 = ?/9", "g"]], "as": "circle"}],
+    ["2 × 3 = 6. 2/3 is 6 ninths.", {"k": "frac", "items": [[6, 9, "2/3 = 6/9", "g"]], "as": "circle"}],
+    ["Add ninths to the 6 ninths. 3 more fill 1 whole. Keep going to 11. How many do you add?", {"k": "bar", "rows": [{"parts": [[1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}]}]
+   ],
+   "see": [
+    ["Read it. A numerator is missing. The total is 1 2/9.", {"k": "own", "marks": [["ring", 126, 5, 72, 62]]}],
+    ["Draw the total, 1 2/9, in ninths. How many ninths? 9 + 2 = ?", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}]}, {"k": "eq", "rows": ["9 + 2 = ?"]}]],
+    ["9 + 2 = 11. The total is 11 ninths.", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}]}, {"k": "eq", "rows": ["9 + 2 = 11"]}]],
+    ["Draw 2/3 under it. Each third is as long as 3 ninths. 2 × 3 = ?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}, {"parts": [[3, "1/3", "g"], [3, "1/3", "g"]], "under": [[0, 1, "? ninths"]]}]}],
+    ["2 × 3 = 6. Cut the thirds into 6 ninths. The rest of the total is missing.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [5, "", "w"]], "under": [[0, 5, "6 ninths"], [6, 6, "?"]]}]}],
+    ["So find how many ninths fill the ? part. Write the numerator.", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 8, "1 whole"], [9, 17, "1 whole"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [5, "", "w"]], "under": [[0, 5, "2/3"], [6, 6, "?"]]}]}, {"k": "eq", "rows": ["2/3 + ?/9 = 1 2/9"]}]]
+   ]
+  },
+  "fill": ["5/9", "5"]
+ }
+}

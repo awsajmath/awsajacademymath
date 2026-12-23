@@ -32,7 +32,7 @@
     {
      "id": "G3_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "3.NF.A.1"
      ],
@@ -161,7 +161,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-fractions/standard-pre.pdf",
      "key": "g3-fractions/standard-pre-key.pdf",
      "pages": 4,
@@ -176,13 +176,14 @@
        "review": false,
        "ccss_label": "3.NF.A.1",
        "prompt": "How many equal parts make 1 whole? Write each part.",
-       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
+       "form_prompt": "How many equal parts make 1 whole? Write each part as a fraction. (a) ___ parts. Each part is (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6; 1/6",
        "accept": [
-        "6 equal"
+        "6; 1/6",
+        "6, 1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -198,7 +199,7 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "BAR"
        },
@@ -213,22 +214,23 @@
        ],
        "review": false,
        "ccss_label": "3.NF.A.1",
-       "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "How many equal parts make 1 whole? Write 1 part as a fraction.",
+       "form_prompt": "How many equal parts make 1 whole? (a) ___ parts. Write 1 part as a fraction: (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "4; 1/4",
        "accept": [
-        "1"
+        "4; 1/4",
+        "4, 1/4"
        ],
-       "paper_answer": "1",
-       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
+       "paper_answer": "4; 1/4",
+       "answer_full": "4 equal parts. Each part is 1/4.",
        "points": 1,
-       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many equal parts make 1 whole? Write 1 part as a fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many equal parts make 1 whole? Write 1 part as a fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5/8 + ___ / = 1",
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-2.png",
@@ -236,11 +238,11 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
-        "problem": "You Do 4",
+        "week": "W17",
+        "problem": "You Do 1",
         "helper": "BAR"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {}
       },
       {
@@ -255,11 +257,11 @@
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -369,13 +371,14 @@
        "review": false,
        "ccss_label": "3.NF.A.3.B",
        "prompt": "Split each third into 3 equal parts. Complete.",
-       "form_prompt": "Split each third into 3 equal parts. Complete.",
+       "form_prompt": "Split each third into 3 equal parts. Complete. 2/3 = ___/9",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6",
        "accept": [
-        "2/3 = 6/9"
+        "6",
+        "6/9"
        ],
        "paper_answer": "2/3 = 6/9",
        "answer_full": "2/3 = 6/9",
@@ -407,14 +410,45 @@
        "review": false,
        "ccss_label": "3.NF.A.3.B",
        "prompt": "Write one fraction equal to 4/6.",
-       "form_prompt": "Write one fraction equal to 4/6. Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Write one fraction equal to 4/6. Type one fraction with a /.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "2/3; 6/9",
+       "answer": "2/3",
        "accept": [
-        "2/3; 6/9",
-        "2/3, 6/9"
+        "2/3",
+        "6/9",
+        "8/12",
+        "10/15",
+        "12/18",
+        "14/21",
+        "16/24",
+        "18/27",
+        "20/30",
+        "22/33",
+        "24/36",
+        "26/39",
+        "28/42",
+        "30/45",
+        "32/48",
+        "34/51",
+        "36/54",
+        "38/57",
+        "40/60",
+        "42/63",
+        "44/66",
+        "46/69",
+        "48/72",
+        "50/75",
+        "52/78",
+        "54/81",
+        "56/84",
+        "58/87",
+        "60/90",
+        "80/120",
+        "100/150",
+        "200/300",
+        "400/600"
        ],
        "paper_answer": "2/3 or 8/12",
        "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
@@ -442,7 +476,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-fractions/standard-post.pdf",
      "key": "g3-fractions/standard-post-key.pdf",
      "pages": 2,
@@ -456,22 +490,25 @@
        ],
        "review": false,
        "ccss_label": "3.NF.A.1",
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "How much of the bar is shaded? Write the fraction.",
+       "form_prompt": "How much of the bar is shaded? Write the fraction.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "6/6",
        "accept": [
-        "1"
+        "6/6",
+        "1",
+        "1 whole",
+        "6/6 = 1"
        ],
-       "paper_answer": "5/10",
-       "answer_full": "5/10",
+       "paper_answer": "6/6",
+       "answer_full": "6/6 = 1 whole",
        "points": 1,
-       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much of the bar is shaded? Write the fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much of the bar is shaded? Write the fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-1.png",
@@ -479,11 +516,11 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
-        "problem": "You Do 6",
-        "helper": "pw"
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "BAR"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {}
       },
       {
@@ -494,34 +531,35 @@
        ],
        "review": false,
        "ccss_label": "3.NF.A.1",
-       "prompt": "Complete to make 1 whole.",
-       "form_prompt": "Complete to make 1 whole. 2/7 + (a) ___ / = 1 1 = 7/12 + (b) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "How many equal parts make 1 whole? Write 1 part as a fraction.",
+       "form_prompt": "How many equal parts make 1 whole? (a) ___ parts. Write 1 part as a fraction: (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/7 and 5/12",
+       "answer": "3; 1/3",
        "accept": [
-        "5/7 and 5/12"
+        "3; 1/3",
+        "3, 1/3"
        ],
-       "paper_answer": "5/7 and 5/12",
-       "answer_full": "5/7 and 5/12",
+       "paper_answer": "3; 1/3",
+       "answer_full": "3 equal parts. Each part is 1/3.",
        "points": 1,
-       "help": "Say: \"Complete to make 1 whole.\" Read the answer line: \"2/7 + blank / = 1 1 = 7/12 + blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete to make 1 whole.\" Read the answer line: \"2/7 + blank / = 1 1 = 7/12 + blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many equal parts make 1 whole? Write 1 part as a fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many equal parts make 1 whole? Write 1 part as a fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/7 + ___ / = 1 1 = 7/12 + ___ /",
+       "answer_line": "___ parts",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
-        "problem": "You Do 5",
-        "helper": "Constant"
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "BAR"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {}
       },
       {
@@ -534,12 +572,13 @@
        "review": false,
        "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Find how many wholes.",
-       "form_prompt": "Find how many wholes.",
+       "form_prompt": "Find how many wholes. 12/2 = (a) ___ wholes, 12/4 = (b) ___ wholes, 12/6 = (c) ___ wholes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6, 3, 2",
+       "answer": "6; 3; 2",
        "accept": [
+        "6; 3; 2",
         "6, 3, 2"
        ],
        "paper_answer": "6, 3, 2",
@@ -612,14 +651,15 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Split each quarter into 2 equal parts. Complete.",
-       "form_prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form_prompt": "Split each quarter into 2 equal parts. Complete. 4 3/4 = 4 ___/8",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "Each quarter splits into 2 eighths",
+       "answer": "6",
        "accept": [
-        "Each quarter splits into 2 eighths",
-        "each quarter splits into 2 eighths"
+        "6",
+        "6/8",
+        "4 6/8"
        ],
        "paper_answer": "Each quarter splits into 2 eighths",
        "answer_full": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8",
@@ -826,7 +866,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-fractions/priority-pre.pdf",
      "key": "g3-fractions/priority-pre-key.pdf",
      "pages": 3,
@@ -844,11 +884,11 @@
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -958,13 +998,14 @@
        "review": false,
        "ccss_label": "3.NF.A.3.B",
        "prompt": "Split each third into 3 equal parts. Complete.",
-       "form_prompt": "Split each third into 3 equal parts. Complete.",
+       "form_prompt": "Split each third into 3 equal parts. Complete. 2/3 = ___/9",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6",
        "accept": [
-        "2/3 = 6/9"
+        "6",
+        "6/9"
        ],
        "paper_answer": "2/3 = 6/9",
        "answer_full": "2/3 = 6/9",
@@ -996,14 +1037,45 @@
        "review": false,
        "ccss_label": "3.NF.A.3.B",
        "prompt": "Write one fraction equal to 4/6.",
-       "form_prompt": "Write one fraction equal to 4/6. Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Write one fraction equal to 4/6. Type one fraction with a /.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "2/3; 6/9",
+       "answer": "2/3",
        "accept": [
-        "2/3; 6/9",
-        "2/3, 6/9"
+        "2/3",
+        "6/9",
+        "8/12",
+        "10/15",
+        "12/18",
+        "14/21",
+        "16/24",
+        "18/27",
+        "20/30",
+        "22/33",
+        "24/36",
+        "26/39",
+        "28/42",
+        "30/45",
+        "32/48",
+        "34/51",
+        "36/54",
+        "38/57",
+        "40/60",
+        "42/63",
+        "44/66",
+        "46/69",
+        "48/72",
+        "50/75",
+        "52/78",
+        "54/81",
+        "56/84",
+        "58/87",
+        "60/90",
+        "80/120",
+        "100/150",
+        "200/300",
+        "400/600"
        ],
        "paper_answer": "2/3 or 8/12",
        "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
@@ -1031,7 +1103,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 8"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-fractions/priority-post.pdf",
      "key": "g3-fractions/priority-post-key.pdf",
      "pages": 2,
@@ -1047,12 +1119,13 @@
        "review": false,
        "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Find how many wholes.",
-       "form_prompt": "Find how many wholes.",
+       "form_prompt": "Find how many wholes. 12/2 = (a) ___ wholes, 12/4 = (b) ___ wholes, 12/6 = (c) ___ wholes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6, 3, 2",
+       "answer": "6; 3; 2",
        "accept": [
+        "6; 3; 2",
         "6, 3, 2"
        ],
        "paper_answer": "6, 3, 2",
@@ -1125,14 +1198,15 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Split each quarter into 2 equal parts. Complete.",
-       "form_prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form_prompt": "Split each quarter into 2 equal parts. Complete. 4 3/4 = 4 ___/8",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "Each quarter splits into 2 eighths",
+       "answer": "6",
        "accept": [
-        "Each quarter splits into 2 eighths",
-        "each quarter splits into 2 eighths"
+        "6",
+        "6/8",
+        "4 6/8"
        ],
        "paper_answer": "Each quarter splits into 2 eighths",
        "answer_full": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8",
@@ -1238,7 +1312,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W18",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "G3_Understand_improper_fractions",
@@ -1249,11 +1323,31 @@
       "3.NF.A.3.C"
      ],
      "tested": true
+    },
+    {
+     "id": "G3_Equivalent_fractions_on_a_number_line",
+     "title": "Equivalent fractions on a number line",
+     "week": "W18",
+     "codes": [
+      "3.NF.A.2",
+      "3.NF.A.3.A"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Equivalent_fraction_families",
+     "title": "Equivalent fraction families",
+     "week": "W19",
+     "codes": [
+      "3.NF.A.3.B",
+      "4.NF.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -1271,35 +1365,59 @@
       "level": "WARN",
       "where": "G3.NF.1 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Equivalent_fraction_families as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 8 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Equivalent_fraction_families as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-fractions/essential-pre.pdf",
      "key": "g3-fractions/essential-pre-key.pdf",
-     "pages": 2,
-     "minutes": 3,
+     "pages": 3,
+     "minutes": 5,
      "items": [
       {
        "id": "G3_NF_1-essential-pre-1",
@@ -1313,11 +1431,11 @@
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -1383,18 +1501,178 @@
        "id": "G3_NF_1-essential-pre-3",
        "n": 3,
        "ccss": [
+        "3.NF.A.2",
+        "3.NF.A.3.A"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
+       "prompt": "Complete the equivalent fractions.",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
+       "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
+       "points": 1,
+       "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Split each third into 3 equal parts. Complete.",
+       "form_prompt": "Split each third into 3 equal parts. Complete. 2/3 = ___/9",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "6/9"
+       ],
+       "paper_answer": "2/3 = 6/9",
+       "answer_full": "2/3 = 6/9",
+       "points": 1,
+       "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Write one fraction equal to 4/6.",
+       "form_prompt": "Write one fraction equal to 4/6. Type one fraction with a /.",
+       "form": "rephrased",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2/3",
+       "accept": [
+        "2/3",
+        "6/9",
+        "8/12",
+        "10/15",
+        "12/18",
+        "14/21",
+        "16/24",
+        "18/27",
+        "20/30",
+        "22/33",
+        "24/36",
+        "26/39",
+        "28/42",
+        "30/45",
+        "32/48",
+        "34/51",
+        "36/54",
+        "38/57",
+        "40/60",
+        "42/63",
+        "44/66",
+        "46/69",
+        "48/72",
+        "50/75",
+        "52/78",
+        "54/81",
+        "56/84",
+        "58/87",
+        "60/90",
+        "80/120",
+        "100/150",
+        "200/300",
+        "400/600"
+       ],
+       "paper_answer": "2/3 or 8/12",
+       "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
+       "points": 1,
+       "help": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 8"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "g3-fractions/essential-post.pdf",
+     "key": "g3-fractions/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NF_1-essential-post-1",
+       "n": 1,
+       "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
        "review": false,
        "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Find how many wholes.",
-       "form_prompt": "Find how many wholes.",
+       "form_prompt": "Find how many wholes. 12/2 = (a) ___ wholes, 12/4 = (b) ___ wholes, 12/6 = (c) ___ wholes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6, 3, 2",
+       "answer": "6; 3; 2",
        "accept": [
+        "6; 3; 2",
         "6, 3, 2"
        ],
        "paper_answer": "6, 3, 2",
@@ -1406,7 +1684,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1417,21 +1695,10 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      }
-     ],
-     "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g3-fractions/essential-post.pdf",
-     "key": "g3-fractions/essential-post-key.pdf",
-     "pages": 1,
-     "minutes": 3,
-     "items": [
+      },
       {
-       "id": "G3_NF_1-essential-post-1",
-       "n": 1,
+       "id": "G3_NF_1-essential-post-2",
+       "n": 2,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
@@ -1456,7 +1723,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1469,16 +1736,56 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-essential-post-2",
-       "n": 2,
+       "id": "G3_NF_1-essential-post-3",
+       "n": 3,
        "ccss": [
-        "3.NF.A.1",
-        "3.NF.A.3.C"
+        "3.NF.A.2",
+        "3.NF.A.3.A"
        ],
        "review": false,
-       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
+       "prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form_prompt": "Split each quarter into 2 equal parts. Complete. 4 3/4 = 4 ___/8",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "6/8",
+        "4 6/8"
+       ],
+       "paper_answer": "Each quarter splits into 2 eighths",
+       "answer_full": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8",
+       "points": 1,
+       "help": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+        "week": "W18",
+        "problem": "You Do 8",
+        "helper": "P"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1486,62 +1793,61 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3/3, 4/3, 6/3, 9/3",
-       "answer_full": "3/3, 4/3, 6/3, 9/3",
+       "paper_answer": "3/6",
+       "answer_full": "3/6",
        "points": 1,
-       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-4.png",
        "source_lesson": {
-        "id": "G3_Understand_improper_fractions",
-        "title": "Understand improper fractions",
-        "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W18",
-        "problem": "You Do 5",
-        "helper": "nl"
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-essential-post-3",
-       "n": 3,
+       "id": "G3_NF_1-essential-post-5",
+       "n": 5,
        "ccss": [
-        "3.NF.A.1",
-        "3.NF.A.3.C"
+        "3.NF.A.3.B"
        ],
        "review": false,
-       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
-       "prompt": "Find how many wholes.",
-       "form_prompt": "Find how many wholes.",
-       "form": "as on paper",
-       "kind": "text",
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5, 3, 2",
+       "answer": "1",
        "accept": [
-        "5, 3, 2"
+        "1"
        ],
-       "paper_answer": "5, 3, 2",
-       "answer_full": "5, 3, 2",
+       "paper_answer": "4/8",
+       "answer_full": "4/8",
        "points": 1,
-       "help": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-5.png",
        "source_lesson": {
-        "id": "G3_Understand_improper_fractions",
-        "title": "Understand improper fractions",
-        "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W18",
-        "problem": "You Do 6",
-        "helper": "col"
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1675,13 +1981,13 @@
     "review": false,
     "ccss_label": "1.G.A.3",
     "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-    "form": "rephrased",
-    "kind": "text",
+    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "middle",
+    "answer": "1",
     "accept": [
-     "middle"
+     "1"
     ],
     "paper_answer": "A line down the middle, across the middle or corner to corner",
     "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -1715,20 +2021,19 @@
     ],
     "review": false,
     "ccss_label": "2.G.A.3",
-    "prompt": "All 3 parts are shaded. Complete.",
-    "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "prompt": "All the parts are shaded. Complete.",
+    "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "3",
     "accept": [
-     "1"
+     "3"
     ],
     "paper_answer": "3 thirds = 1 whole",
     "answer_full": "3 thirds = 1 whole",
     "points": 1,
-    "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "___ thirds = 1 whole",
     "scoring": "auto",

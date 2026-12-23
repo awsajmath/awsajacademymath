@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W30",
+   "test_week": "W34",
    "lessons": [
     {
      "id": "G4_Multiply_by_10_100_and_1000",
      "title": "Multiply by 10, 100 and 1,000",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.2"
@@ -42,7 +42,7 @@
     {
      "id": "G4_Divide_by_10_100_and_1000",
      "title": "Divide by 10, 100 and 1,000",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.2"
@@ -52,7 +52,7 @@
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -61,7 +61,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -70,7 +70,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -79,7 +79,7 @@
     {
      "id": "G4_Multiples_of_10_100_and_1000",
      "title": "Multiples of 10, 100 and 1,000",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "4.OA.B.4"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "4.OA.A.1"
      ],
@@ -97,7 +97,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.A.2"
      ],
@@ -154,13 +154,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W28) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W33) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-a/standard-pre.pdf",
      "key": "g4-multiplication-and-division-a/standard-pre-key.pdf",
      "pages": 6,
@@ -198,7 +198,7 @@
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -239,7 +239,7 @@
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g4-divide-by-10-100-and-1000/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -265,7 +265,13 @@
        "answer": "3; 5; 3; 5",
        "accept": [
         "3; 5; 3; 5",
-        "3, 5, 3, 5"
+        "3, 5, 3, 5",
+        "5; 3; 5; 3",
+        "5, 3, 5, 3",
+        "3; 5; 5; 3",
+        "3, 5, 5, 3",
+        "5; 3; 3; 5",
+        "5, 3, 3, 5"
        ],
        "paper_answer": "3 × 5 = 15, so 3 and 5 are factors of 15",
        "answer_full": "3 × 5 = 15, so 3 and 5 are factors of 15",
@@ -281,7 +287,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -297,14 +303,18 @@
        "review": false,
        "ccss_label": "4.OA.B.4",
        "prompt": "Is 14 a prime number?",
-       "form_prompt": "Is 14 a prime number? Factors: (a) ___ (b) ___ (c) ___ (d) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 14 a prime number? Write the factors of 14. Factors, smallest first: (a) ___ (b) ___ (c) ___ (d) ___ Prime, Yes or No? (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 2; 7; 14",
+       "answer": "1; 2; 7; 14; No",
        "accept": [
-        "1; 2; 7; 14",
-        "1, 2, 7, 14"
+        "1; 2; 7; 14; No",
+        "1; 2; 7; 14; no",
+        "1, 2, 7, 14, No",
+        "1, 2, 7, 14, no",
+        "1; 14; 2; 7; No",
+        "1; 14; 2; 7; no"
        ],
        "paper_answer": "1, 2, 7, 14",
        "answer_full": "1, 2, 7, 14. No, 14 is composite.",
@@ -313,14 +323,14 @@
        "read_aloud": "Say: \"Is 14 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank blank blank blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Factors: ___ ___ ___ ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -336,15 +346,14 @@
        "review": false,
        "ccss_label": "4.NBT.B.5",
        "prompt": "Show the 2 steps for 13 × 300.",
-       "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Show the 2 steps for 13 × 300. 13 × 100 = (a) ___ Then × 3 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "paper",
        "kind": "text",
        "choices": [],
        "answer": "1,300; 3,900",
        "accept": [
         "1,300; 3,900",
-        "1300; 3900",
-        "1,300, 3,900"
+        "1300, 3900"
        ],
        "paper_answer": "1,300, then 3,900",
        "answer_full": "1,300, then 3,900",
@@ -360,7 +369,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W29",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": "C"
        },
@@ -399,7 +408,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -442,7 +451,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -458,7 +467,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-a/standard-post.pdf",
      "key": "g4-multiplication-and-division-a/standard-post-key.pdf",
      "pages": 2,
@@ -496,7 +505,7 @@
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -537,7 +546,7 @@
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g4-divide-by-10-100-and-1000/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -578,7 +587,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -594,12 +603,14 @@
        "review": false,
        "ccss_label": "4.OA.B.4",
        "prompt": "These are prime numbers in order. Complete them.",
-       "form_prompt": "These are prime numbers in order. Complete them.",
+       "form_prompt": "These are prime numbers in order. Complete them. 7, 11, 13, (a) ___, 19. 37, 31, 29, (b) ___, 19. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "17 and 23",
+       "answer": "17; 23",
        "accept": [
+        "17; 23",
+        "17, 23",
         "17 and 23"
        ],
        "paper_answer": "17 and 23",
@@ -616,7 +627,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -654,7 +665,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": "row"
        },
@@ -693,7 +704,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -736,7 +747,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -754,12 +765,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W31",
+   "test_week": "W35",
    "lessons": [
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -768,7 +779,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -777,7 +788,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.B.4"
      ],
@@ -786,7 +797,7 @@
     {
      "id": "G4_Multiples_of_10_100_and_1000",
      "title": "Multiples of 10, 100 and 1,000",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.B.4"
      ],
@@ -795,7 +806,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.A.1"
      ],
@@ -804,7 +815,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "4.OA.A.2"
      ],
@@ -861,13 +872,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W29) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W33) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-a/priority-pre.pdf",
      "key": "g4-multiplication-and-division-a/priority-pre-key.pdf",
      "pages": 5,
@@ -889,7 +900,13 @@
        "answer": "3; 5; 3; 5",
        "accept": [
         "3; 5; 3; 5",
-        "3, 5, 3, 5"
+        "3, 5, 3, 5",
+        "5; 3; 5; 3",
+        "5, 3, 5, 3",
+        "3; 5; 5; 3",
+        "3, 5, 5, 3",
+        "5; 3; 3; 5",
+        "5, 3, 3, 5"
        ],
        "paper_answer": "3 × 5 = 15, so 3 and 5 are factors of 15",
        "answer_full": "3 × 5 = 15, so 3 and 5 are factors of 15",
@@ -905,7 +922,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -921,14 +938,18 @@
        "review": false,
        "ccss_label": "4.OA.B.4",
        "prompt": "Is 14 a prime number?",
-       "form_prompt": "Is 14 a prime number? Factors: (a) ___ (b) ___ (c) ___ (d) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 14 a prime number? Write the factors of 14. Factors, smallest first: (a) ___ (b) ___ (c) ___ (d) ___ Prime, Yes or No? (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 2; 7; 14",
+       "answer": "1; 2; 7; 14; No",
        "accept": [
-        "1; 2; 7; 14",
-        "1, 2, 7, 14"
+        "1; 2; 7; 14; No",
+        "1; 2; 7; 14; no",
+        "1, 2, 7, 14, No",
+        "1, 2, 7, 14, no",
+        "1; 14; 2; 7; No",
+        "1; 14; 2; 7; no"
        ],
        "paper_answer": "1, 2, 7, 14",
        "answer_full": "1, 2, 7, 14. No, 14 is composite.",
@@ -937,14 +958,14 @@
        "read_aloud": "Say: \"Is 14 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank blank blank blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Factors: ___ ___ ___ ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -960,15 +981,14 @@
        "review": false,
        "ccss_label": "4.NBT.B.5",
        "prompt": "Show the 2 steps for 13 × 300.",
-       "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Show the 2 steps for 13 × 300. 13 × 100 = (a) ___ Then × 3 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "paper",
        "kind": "text",
        "choices": [],
        "answer": "1,300; 3,900",
        "accept": [
         "1,300; 3,900",
-        "1300; 3900",
-        "1,300, 3,900"
+        "1300, 3900"
        ],
        "paper_answer": "1,300, then 3,900",
        "answer_full": "1,300, then 3,900",
@@ -984,7 +1004,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": "C"
        },
@@ -1023,7 +1043,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1066,7 +1086,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1082,7 +1102,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-a/priority-post.pdf",
      "key": "g4-multiplication-and-division-a/priority-post-key.pdf",
      "pages": 2,
@@ -1119,7 +1139,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -1135,12 +1155,14 @@
        "review": false,
        "ccss_label": "4.OA.B.4",
        "prompt": "These are prime numbers in order. Complete them.",
-       "form_prompt": "These are prime numbers in order. Complete them.",
+       "form_prompt": "These are prime numbers in order. Complete them. 7, 11, 13, (a) ___, 19. 37, 31, 29, (b) ___, 19. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "17 and 23",
+       "answer": "17; 23",
        "accept": [
+        "17; 23",
+        "17, 23",
         "17 and 23"
        ],
        "paper_answer": "17 and 23",
@@ -1157,7 +1179,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -1195,7 +1217,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": "row"
        },
@@ -1234,7 +1256,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1277,7 +1299,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1295,12 +1317,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W31",
+   "test_week": "W35",
    "lessons": [
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W28",
+     "week": "W32",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1309,7 +1331,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1318,7 +1340,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1327,7 +1349,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.A.1"
      ],
@@ -1336,7 +1358,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "4.OA.A.2"
      ],
@@ -1429,13 +1451,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W28) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W32) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-a/essential-pre.pdf",
      "key": "g4-multiplication-and-division-a/essential-pre-key.pdf",
      "pages": 6,
@@ -1457,7 +1479,13 @@
        "answer": "3; 5; 3; 5",
        "accept": [
         "3; 5; 3; 5",
-        "3, 5, 3, 5"
+        "3, 5, 3, 5",
+        "5; 3; 5; 3",
+        "5, 3, 5, 3",
+        "3; 5; 5; 3",
+        "3, 5, 5, 3",
+        "5; 3; 3; 5",
+        "5, 3, 3, 5"
        ],
        "paper_answer": "3 × 5 = 15, so 3 and 5 are factors of 15",
        "answer_full": "3 × 5 = 15, so 3 and 5 are factors of 15",
@@ -1473,7 +1501,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -1511,7 +1539,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -1527,14 +1555,18 @@
        "review": false,
        "ccss_label": "4.OA.B.4",
        "prompt": "Is 14 a prime number?",
-       "form_prompt": "Is 14 a prime number? Factors: (a) ___ (b) ___ (c) ___ (d) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 14 a prime number? Write the factors of 14. Factors, smallest first: (a) ___ (b) ___ (c) ___ (d) ___ Prime, Yes or No? (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 2; 7; 14",
+       "answer": "1; 2; 7; 14; No",
        "accept": [
-        "1; 2; 7; 14",
-        "1, 2, 7, 14"
+        "1; 2; 7; 14; No",
+        "1; 2; 7; 14; no",
+        "1, 2, 7, 14, No",
+        "1, 2, 7, 14, no",
+        "1; 14; 2; 7; No",
+        "1; 14; 2; 7; no"
        ],
        "paper_answer": "1, 2, 7, 14",
        "answer_full": "1, 2, 7, 14. No, 14 is composite.",
@@ -1543,14 +1575,14 @@
        "read_aloud": "Say: \"Is 14 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank blank blank blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Factors: ___ ___ ___ ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -1566,14 +1598,18 @@
        "review": false,
        "ccss_label": "4.OA.B.4",
        "prompt": "Write the factors of 15. Is 15 prime?",
-       "form_prompt": "Write the factors of 15. Is 15 prime? Factors: (a) ___ (b) ___ (c) ___ (d) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the factors of 15. Is 15 prime? Factors, smallest first: (a) ___ (b) ___ (c) ___ (d) ___ Prime, Yes or No? (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 3; 5; 15",
+       "answer": "1; 3; 5; 15; No",
        "accept": [
-        "1; 3; 5; 15",
-        "1, 3, 5, 15"
+        "1; 3; 5; 15; No",
+        "1; 3; 5; 15; no",
+        "1, 3, 5, 15, No",
+        "1, 3, 5, 15, no",
+        "1; 15; 3; 5; No",
+        "1; 15; 3; 5; no"
        ],
        "paper_answer": "No",
        "answer_full": "No. 1, 3, 5, 15: four factors, so composite.",
@@ -1582,14 +1618,14 @@
        "read_aloud": "Say: \"Write the factors of 15. Is 15 prime?\" Read the answer line: \"Factors: blank blank blank blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Factors: ___ ___ ___ ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1628,7 +1664,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1670,7 +1706,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "times_bars"
        },
@@ -1709,7 +1745,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1733,8 +1769,12 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "n = 27 ÷ 9 = 3",
+       "answer": "3",
        "accept": [
+        "3",
+        "n = 3",
+        "3 times",
+        "27 ÷ 9 = 3",
         "n = 27 ÷ 9 = 3"
        ],
        "paper_answer": "n = 27 ÷ 9 = 3",
@@ -1751,7 +1791,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 2",
         "helper": "U"
        },
@@ -1763,7 +1803,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-a/essential-post.pdf",
      "key": "g4-multiplication-and-division-a/essential-post-key.pdf",
      "pages": 2,
@@ -1800,7 +1840,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1828,9 +1868,12 @@
         "5",
         "70"
        ],
-       "answer": "1, 5, 7 and 35",
+       "answer": "1; 7; 35; 5",
        "accept": [
-        "1, 5, 7 and 35"
+        "1",
+        "7",
+        "35",
+        "5"
        ],
        "paper_answer": "1, 5, 7 and 35",
        "answer_full": "1, 5, 7 and 35",
@@ -1846,12 +1889,13 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G4_OA_1-essential-post-3",
@@ -1862,12 +1906,14 @@
        "review": false,
        "ccss_label": "4.OA.B.4",
        "prompt": "These are prime numbers in order. Complete them.",
-       "form_prompt": "These are prime numbers in order. Complete them.",
+       "form_prompt": "These are prime numbers in order. Complete them. 7, 11, 13, (a) ___, 19. 37, 31, 29, (b) ___, 19. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "17 and 23",
+       "answer": "17; 23",
        "accept": [
+        "17; 23",
+        "17, 23",
         "17 and 23"
        ],
        "paper_answer": "17 and 23",
@@ -1884,7 +1930,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -1926,7 +1972,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1965,7 +2011,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2008,7 +2054,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2047,7 +2093,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -2071,10 +2117,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 0",
+       "answer": "10; 10",
        "accept": [
-        "1; 0",
-        "1, 0"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "15 − 5 = 10 more cards",
        "answer_full": "15 − 5 = 10 more cards.",
@@ -2090,7 +2136,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 3",
         "helper": "M"
        },
@@ -2401,8 +2447,8 @@
     ],
     "review": false,
     "ccss_label": "1.NBT.B.2",
-    "prompt": "Tiny says: “84 = 20 + 60.” Circle True or False.",
-    "form_prompt": "Tiny says: “84 = 20 + 60.” Circle True or False.",
+    "prompt": "Luay says: “84 = 20 + 60.” Circle True or False.",
+    "form_prompt": "Luay says: “84 = 20 + 60.” Circle True or False.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
@@ -2414,8 +2460,8 @@
     "paper_answer": "False",
     "answer_full": "False. 20 + 60 = 80, not 84.",
     "points": 1,
-    "help": "Say: \"Tiny says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Tiny says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Luay says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Luay says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "True False",
     "scoring": "auto",
@@ -2538,10 +2584,12 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "5 columns of 4. 5; 4; 20",
+    "answer": "5; 4; 20",
     "accept": [
-     "5 columns of 4. 5; 4; 20",
-     "5 columns of 4. 5, 4, 20"
+     "5; 4; 20",
+     "4; 5; 20",
+     "5, 4, 20",
+     "4, 5, 20"
     ],
     "paper_answer": "20",
     "answer_full": "5 columns of 4. 5 × 4 = 20",
@@ -2756,10 +2804,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "2; 0. 20; 14",
+    "answer": "20; 20; 14",
     "accept": [
-     "2; 0. 20; 14",
-     "2, 0. 20, 14"
+     "20; 20; 14",
+     "20, 20, 14"
     ],
     "paper_answer": "14 oranges",
     "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",

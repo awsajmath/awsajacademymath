@@ -1,5 +1,5 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "about": "Strand assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Measurement",
  "slug": "measurement",
  "pass_mark": 2,
@@ -199,9 +199,9 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "How long is the crayon?",
-       "form_prompt": "How long is the crayon?",
-       "help": "Look at the ruler. How long is the crayon in centimeters?",
+       "prompt": "How long is the pencil?",
+       "form_prompt": "How long is the pencil? ___ cm",
+       "help": "Look at the ruler. How long is the pencil in centimeters?",
        "kind": "measure",
        "choices": [],
        "answer": "9 cm",
@@ -213,10 +213,11 @@
         "nine",
         "nine centimeters"
        ],
-       "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
+       "read_aloud": "Look at the ruler. How long is the pencil in centimeters?",
        "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 9",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G1-A1.png",
-       "source_lesson": "g1-compare-lengths-and-heights"
+       "source_lesson": "g1-compare-lengths-and-heights",
+       "scoring": "auto"
       },
       {
        "id": "MEA-G1-A2",
@@ -804,9 +805,9 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "How long is the crayon?",
-       "form_prompt": "How long is the crayon?",
-       "help": "Look at the ruler. How long is the crayon in centimeters?",
+       "prompt": "How long is the pencil?",
+       "form_prompt": "How long is the pencil? ___ cm",
+       "help": "Look at the ruler. How long is the pencil in centimeters?",
        "kind": "measure",
        "choices": [],
        "answer": "8 cm",
@@ -818,10 +819,11 @@
         "eight",
         "eight centimeters"
        ],
-       "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
+       "read_aloud": "Look at the ruler. How long is the pencil in centimeters?",
        "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 8",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G1-B1.png",
-       "source_lesson": "g1-compare-lengths-and-heights"
+       "source_lesson": "g1-compare-lengths-and-heights",
+       "scoring": "auto"
       },
       {
        "id": "MEA-G1-B2",

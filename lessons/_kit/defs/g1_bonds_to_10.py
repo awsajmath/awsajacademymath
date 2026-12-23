@@ -67,12 +67,12 @@ L = dict(
     wedo=[
         dict(prompt="Complete the number bonds.", work=frs("8 + {S} = 10", "{S} + 9 = 10", "10 = 5 + {S}"), a="2, 1, 5",
              notes="Think of the ten frame. 8 red, how many empty? 2. The = can be at the start: 10 = 5 + 5."),
-        dict(prompt="Tiny writes 1 + 0 = 10. Find the missing number.", svg=tf2(1),
+        dict(prompt="Dalal writes 1 + 0 = 10. Find the missing number.", svg=tf2(1),
              work=fr("1 + {S} = 10"), a="9. 1 + 0 is 1, not 10.",
-             notes="Tiny joined the digits 1 and 0 to read 10. Count the empty squares: 9."),
-        dict(prompt="Kim needs 8 more counters to make 10. Find how many counters Kim has.", svg=tfw(0),
+             notes="Dalal joined the digits 1 and 0 to read 10. Count the empty squares: 9."),
+        dict(prompt="Khadija needs 8 more counters to make 10. Find how many counters Khadija has.", svg=tfw(0),
              work=fr("{S} + 8 = 10"), a="2",
-             notes="Draw 8 counters. Count the empty squares: 2. Kim has 2."),
+             notes="Draw 8 counters. Count the empty squares: 2. Khadija has 2."),
         dict(prompt="Add or subtract. Write the answer under the line.", svg=cols((6, "+", 4), (10, "−", 3), gap=90),
              a="10, 7", notes="Line up the digits. 6 + 4: a bond to 10. 10 − 3: 3 and 7 make 10, so 7."),
     ],
@@ -124,7 +124,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep ten frames and counters on the tables. Read each question aloud.",
     skip="Protect: fill the frame, count the parts, say the bond. Leave the ★★★ problems until bonds in a row are secure.",
     exits=["7 and 6: finds the missing part in any position.", "10 and 4: uses bonds in column form."],
-    show="Show Tiny's “1 + 0 = 10”. “What mistake did Tiny make? What is the missing number?” (9.)",
+    show="Show Dalal's “1 + 0 = 10”. “What mistake did Dalal make? What is the missing number?” (9.)",
     stems="“___ and ___ make 10.” “I need to add ___ to ___ to make 10.” “It is True because ___.”",
     support="Ten frames, red and yellow counters, and a 0 to 20 number line on the tables.",
 )
@@ -162,11 +162,11 @@ attach(L, {
         N("In this problem we complete 3 bonds.", "Each bond is a full ten frame. The = can be at the start or the end.",
           ["8: 2 empty squares, write 2.", "9: 1 more, write 1.", "10 = 5 + 5: write 5."], "Partner A says the bond, partner B writes.",
           "A ten frame for each bond.", "Writing 18 for 8 + __ = 10 (adding). Response: “8 and what make 10?”", tools=[TF_(8), TF_(9), TF_(5)]),
-        N("In this problem Tiny writes 1 + 0 = 10.", "1 + 0 is 1. Tiny read the digits 1 and 0 as 10. 1 and 9 make 10.",
-          ["1 counter on the frame.", "Count the empty squares: 9.", "Write 9."], "Frame: “Tiny is wrong because 1 + 0 = 1.”",
-          "Put 1 counter on a frame; count the empty squares.", "Agreeing with Tiny. Response: “Show 1 + 0 with counters. How many?”", tools=[TF_(1)]),
-        N("In this problem Kim needs 8 more to make 10.", "8 is one part, 10 is the whole. The other part is 2.",
-          ["Draw 8 counters.", "Count the empty squares: 2.", "Write 2."], "Frame: “Kim has 2. 2 and 8 make 10.”",
+        N("In this problem Dalal writes 1 + 0 = 10.", "1 + 0 is 1. Dalal read the digits 1 and 0 as 10. 1 and 9 make 10.",
+          ["1 counter on the frame.", "Count the empty squares: 9.", "Write 9."], "Frame: “Dalal is wrong because 1 + 0 = 1.”",
+          "Put 1 counter on a frame; count the empty squares.", "Agreeing with Dalal. Response: “Show 1 + 0 with counters. How many?”", tools=[TF_(1)]),
+        N("In this problem Khadija needs 8 more to make 10.", "8 is one part, 10 is the whole. The other part is 2.",
+          ["Draw 8 counters.", "Count the empty squares: 2.", "Write 2."], "Frame: “Khadija has 2. 2 and 8 make 10.”",
           "Use real counters on the frame.", "Writing 18 (adding). Response: “Is 10 the whole or a part?”", tools=[TF_(0, 8), PW(2, 8)]),
         N("In this problem the sums are in columns.", "A column sum is the same bond, written up and down.",
           ["Read the top number, then the bottom.", "6 + 4 = 10: write 10 under the line.", "10 − 3: 3 and 7 make 10, so 7."],
@@ -255,7 +255,7 @@ _sup(L["ido"][1], concrete=["Fill a ten frame with 10 red counters.", "Swap 1 re
 _sup(L["wedo"][0], concrete=["Show 8 on a ten frame: 2 empty.", "Show 9: 1 empty.", "Show 5 and 5."], visual=["Draw a part-whole model for each.", "10 on top, the 2 parts below."],
      say="“The = can be first: 10 = 5 + 5 means 10 is the same as 5 and 5.”", tools=[TF_(8), TF_(9), PW(5, 5)])
 _sup(L["wedo"][1], **_b10(1) | dict(say="“1 + 0 is 1. 1 and 9 make 10.”"))
-_sup(L["wedo"][2], **_b10(8) | dict(say="“8 is one part. 10 is the whole. Kim has 2.”"))
+_sup(L["wedo"][2], **_b10(8) | dict(say="“8 is one part. 10 is the whole. Khadija has 2.”"))
 _sup(L["wedo"][3], concrete=["Put 6 and 4 counters on a ten frame: full, 10.", "Put 10 counters. Take away 3: 7 left."],
      visual=["Write each sum in a column: ones under ones.", "Draw the ten frame next to it."], say="“The column is the same bond, written up and down.”",
      tools=[COL("+", 6, 4), COL("-", 10, 3), TF_(6, 4)])

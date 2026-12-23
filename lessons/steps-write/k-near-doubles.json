@@ -1,0 +1,439 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The 1st shape is round. It has no corners.",
+   "So the circle is the 1st shape. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is the 1st shape."
+  ],
+  "answer": "The circle is the 1st shape."
+ },
+ "pre-1": {
+  "goal": "We find: 1 more than 6.",
+  "steps": [
+   "Find 6 on the number track.",
+   "Move 1 step on.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "7 comes just after 6.",
+  "say": [
+   "1 more is 1 step on.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "pre-2": {
+  "goal": "We find: 1 less than 9.",
+  "steps": [
+   "Find 9 on the number track.",
+   "Move 1 step back.",
+   "So 1 less than 9 is 8."
+  ],
+  "why": "8 comes just before 9.",
+  "say": [
+   "1 less is 1 step back.",
+   "1 less than 9 is 8."
+  ],
+  "answer": "1 less than 9 is 8."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "warm-3": {
+  "goal": "We find: the bigger number, 15 or 51.",
+  "steps": [
+   "Count the tens: 1 ten and 5 tens.",
+   "1 ten is less than 5 tens.",
+   "So circle 51."
+  ],
+  "why": "The tens decide: 5 tens is more than 1 ten, so 51 is greater.",
+  "say": [
+   "Compare the tens first.",
+   "The first different place decides.",
+   "51 is the bigger."
+  ],
+  "answer": "51 is the bigger number."
+ },
+ "pre-0": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 is 4 + 4.",
+   "Count 4 dots. Count on 4 more: 5, 6, 7, 8.",
+   "So double 4 is 8."
+  ],
+  "why": "Double means the same again: 4 and 4 more.",
+  "say": [
+   "Double 4 is 4 + 4.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ },
+ "exit-0": {
+  "goal": "We find: 7 + 7 and 7 + 8.",
+  "steps": [
+   "Draw 2 ten frames, one under the other. Draw 7 dots in each.",
+   "7 + 7 = 14. That is double 7.",
+   "7 + 8 is double 7 and 1 more. Draw 1 more dot.",
+   "Start at 14. Count on 1 more.",
+   "So 7 + 7 = 14 and 7 + 8 = 15."
+  ],
+  "why": "7 + 8 has just 1 more than double 7, so it is 1 more than 14.",
+  "say": [
+   "Double 7 is 14.",
+   "7 + 8 is 1 more.",
+   "7 + 8 = 15."
+  ],
+  "answer": "7 + 7 = 14. 7 + 8 = 15.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 0]]}, {"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 0], ["eq", "7 + 7 = {b:14}", 38]]}, {"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 1], ["eq", "7 + 8 = 7 + 7 + 1", 38]]}, {"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 1], ["eq", "14 + 1 = [?]", 38]]}, {"k": "gk", "p": [["tf", 7, 0], ["tf", 7, 1], ["eq", "7 + 7 = {b:14}", 34], ["eq", "7 + 8 = {b:15}", 34]]}]
+ },
+ "ido-0": {
+  "goal": "We find: 3 + 3 and 3 + 4.",
+  "steps": [
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "3 + 3 = 6. That is double 3.",
+   "3 + 4 is double 3 and 1 more. Draw 1 more dot.",
+   "6 and 1 more is 7.",
+   "So 3 + 3 = 6 and 3 + 4 = 7."
+  ],
+  "why": "3 + 4 has just 1 more than double 3, so it is 1 more than 6.",
+  "say": [
+   "Double 3 is 6.",
+   "3 + 4 is 1 more.",
+   "3 + 4 = 7."
+  ],
+  "answer": "3 + 3 = 6. 3 + 4 = 7."
+ },
+ "ido-1": {
+  "goal": "We find: 5 + 5 and 5 + 6.",
+  "steps": [
+   "Draw 2 ten frames, one under the other. Draw 5 dots in each.",
+   "5 + 5 = 10. That is double 5.",
+   "5 + 6 is double 5 and 1 more. Draw 1 more dot.",
+   "10 and 1 more is 11.",
+   "So 5 + 5 = 10 and 5 + 6 = 11."
+  ],
+  "why": "5 + 6 has just 1 more than double 5, so it is 1 more than 10.",
+  "say": [
+   "Double 5 is 10.",
+   "5 + 6 is 1 more.",
+   "5 + 6 = 11."
+  ],
+  "answer": "5 + 5 = 10. 5 + 6 = 11."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 + 2 and 2 + 3.",
+  "steps": [
+   "Draw a ten frame. Draw 2 dots on top and 2 below.",
+   "2 + 2 = 4. That is double 2.",
+   "2 + 3 is double 2 and 1 more. Draw 1 more dot.",
+   "4 and 1 more is 5.",
+   "So 2 + 2 = 4 and 2 + 3 = 5."
+  ],
+  "why": "2 + 3 has just 1 more than double 2, so it is 1 more than 4.",
+  "say": [
+   "Double 2 is 4.",
+   "2 + 3 is 1 more.",
+   "2 + 3 = 5."
+  ],
+  "answer": "2 + 2 = 4. 2 + 3 = 5."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 + 4 and 4 + 5.",
+  "steps": [
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "4 + 4 = 8. That is double 4.",
+   "4 + 5 is double 4 and 1 more. Draw 1 more dot.",
+   "8 and 1 more is 9.",
+   "So 4 + 4 = 8 and 4 + 5 = 9."
+  ],
+  "why": "4 + 5 has just 1 more than double 4, so it is 1 more than 8.",
+  "say": [
+   "Double 4 is 8.",
+   "4 + 5 is 1 more.",
+   "4 + 5 = 9."
+  ],
+  "answer": "4 + 4 = 8. 4 + 5 = 9."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 + 1 and 1 + 2.",
+  "steps": [
+   "Draw a ten frame. Draw 1 dot on top and 1 below.",
+   "1 + 1 = 2. That is double 1.",
+   "1 + 2 is double 1 and 1 more. Draw 1 more dot.",
+   "2 and 1 more is 3.",
+   "So 1 + 1 = 2 and 1 + 2 = 3."
+  ],
+  "why": "1 + 2 has just 1 more than double 1, so it is 1 more than 2.",
+  "say": [
+   "Double 1 is 2.",
+   "1 + 2 is 1 more.",
+   "1 + 2 = 3."
+  ],
+  "answer": "1 + 1 = 2. 1 + 2 = 3."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 + 2 and 3 + 2.",
+  "steps": [
+   "Draw a ten frame. Draw 2 dots on top and 2 below.",
+   "2 + 2 = 4. That is double 2.",
+   "3 + 2 is double 2 and 1 more. Draw 1 more dot.",
+   "Count on 1 more from 4.",
+   "So 2 + 2 = 4 and 3 + 2 = 5."
+  ],
+  "why": "3 + 2 has just 1 more than double 2, so it is 1 more than 4.",
+  "say": [
+   "Double 2 is 4.",
+   "3 + 2 is 1 more.",
+   "3 + 2 = 5."
+  ],
+  "answer": "2 + 2 = 4. 3 + 2 = 5.",
+  "keep": [0, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2} = [4]", 44]]}, 1, 2, {"k": "gk", "p": [["eq", "{r:2} + {b:2} = [4]", 50], ["eq", "{r:3} + {b:2} = [5]", 50]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: 4 + 4 and 5 + 4.",
+  "steps": [
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "4 + 4 = 8. That is double 4.",
+   "5 + 4 is double 4 and 1 more. Draw 1 more dot.",
+   "8 and 1 more is 9.",
+   "So 4 + 4 = 8 and 5 + 4 = 9."
+  ],
+  "why": "5 + 4 has just 1 more than double 4, so it is 1 more than 8.",
+  "say": [
+   "Double 4 is 8.",
+   "5 + 4 is 1 more.",
+   "5 + 4 = 9."
+  ],
+  "answer": "4 + 4 = 8. 5 + 4 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: 8 + 8 and 8 + 9.",
+  "steps": [
+   "Draw 2 ten frames, one under the other. Draw 8 dots in each.",
+   "8 + 8 = 16. That is double 8.",
+   "8 + 9 is double 8 and 1 more. Draw 1 more dot.",
+   "16 and 1 more is 17.",
+   "So 8 + 8 = 16 and 8 + 9 = 17."
+  ],
+  "why": "8 + 9 has just 1 more than double 8, so it is 1 more than 16.",
+  "say": [
+   "Double 8 is 16.",
+   "8 + 9 is 1 more.",
+   "8 + 9 = 17."
+  ],
+  "answer": "8 + 8 = 16. 8 + 9 = 17."
+ },
+ "youdo-5": {
+  "goal": "We find: 6 + 6 and 7 + 6.",
+  "steps": [
+   "Draw 2 ten frames, one under the other. Draw 6 dots in each.",
+   "6 + 6 = 12. That is double 6.",
+   "7 + 6 is double 6 and 1 more. Draw 1 more dot.",
+   "12 and 1 more is 13.",
+   "So 6 + 6 = 12 and 7 + 6 = 13."
+  ],
+  "why": "7 + 6 has just 1 more than double 6, so it is 1 more than 12.",
+  "say": [
+   "Double 6 is 12.",
+   "7 + 6 is 1 more.",
+   "7 + 6 = 13."
+  ],
+  "answer": "6 + 6 = 12. 7 + 6 = 13."
+ },
+ "youdo-6": {
+  "goal": "We find: 9 + 9 and 9 + 10.",
+  "steps": [
+   "Draw 2 ten frames, one under the other. Draw 9 dots in each.",
+   "9 + 9 = 18. That is double 9.",
+   "9 + 10 is double 9 and 1 more. Draw 1 more dot.",
+   "18 and 1 more is 19.",
+   "So 9 + 9 = 18 and 9 + 10 = 19."
+  ],
+  "why": "9 + 10 has just 1 more than double 9, so it is 1 more than 18.",
+  "say": [
+   "Double 9 is 18.",
+   "9 + 10 is 1 more.",
+   "9 + 10 = 19."
+  ],
+  "answer": "9 + 9 = 18. 9 + 10 = 19."
+ },
+ "wedo-3": {
+  "goal": "We find: the near double. 3 + 3, 3 + 4, 3 + 8",
+  "steps": [
+   "A near double has 2 numbers that are 1 apart.",
+   "3 and 3 are the same. It is a double.",
+   "3 and 4 are 1 apart. Yes.",
+   "3 and 8 are 5 apart. No.",
+   "So 3 + 4 is the near double. Circle it."
+  ],
+  "why": "4 is just 1 more than 3.",
+  "say": [
+   "A double has the same numbers.",
+   "A near double is 1 apart.",
+   "3 and 4 are 1 apart."
+  ],
+  "answer": "The near double is 3 + 4."
+ },
+ "youdo-4": {
+  "goal": "We find: all the near doubles. 2 + 3, 5 + 5, 6 + 7, 1 + 4",
+  "steps": [
+   "2 and 3 are 1 apart. Yes.",
+   "5 and 5 are the same. It is a double. No.",
+   "6 and 7 are 1 apart. Yes.",
+   "1 and 4 are 3 apart. No.",
+   "So circle 2 + 3 and 6 + 7."
+  ],
+  "why": "Near doubles are 2 numbers that are 1 apart.",
+  "say": [
+   "Near doubles are 1 apart.",
+   "2 and 3 are 1 apart.",
+   "6 and 7 are 1 apart."
+  ],
+  "answer": "The near doubles are 2 + 3 and 6 + 7."
+ },
+ "warm-2": {
+  "goal": "We find: the number after 89.",
+  "steps": [
+   "Say 87, 88, 89.",
+   "89 is 8 tens and 9 ones.",
+   "1 more one makes a new ten: 9 tens.",
+   "So the next number is 90."
+  ],
+  "why": "After 9 ones, 1 more makes a new ten.",
+  "say": [
+   "87, 88, 89 ...",
+   "1 more than 89.",
+   "The next number is 90."
+  ],
+  "answer": "The next number is 90.",
+  "pic": {
+   "fp": "1gzvku5",
+   "see": [
+    ["Point to 87, 88, 89. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
+    ["Look at 89. How many tens? How many ones?", [{"k": "own", "h": 110, "marks": [["ring", 128, 4, 62, 58]]}, {"k": "gk", "p": [["b10", 0, 8, 9, {}]]}]],
+    ["89 is 8 tens and 9 ones. Put 1 more one.", [{"k": "own", "crop": [0, -42, 256, 110], "h": 140, "marks": [["path", "M38,0 Q66.0,-26 93,-2 M85,-2.5 L93,-1.5 L91.5,-10", "g"], ["t", 66.0, -26, "1 more", "g", 20], ["path", "M100,0 Q128.0,-26 155,-2 M147,-2.5 L155,-1.5 L153.5,-10", "g"], ["t", 128.0, -26, "1 more", "g", 20], ["path", "M162,0 Q190.0,-26 217,-2 M209,-2.5 L217,-1.5 L215.5,-10", "g"], ["t", 190.0, -26, "1 more", "g", 20], ["t", 221, 33, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 8, 9, {"a": [0, 0, 1]}]]}]],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
+   ]
+  },
+  "box": ["90"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is 6 + 7 = 12 true or false?",
+  "steps": [
+   "Double 6 is 6 + 6 = 12.",
+   "7 is 1 more than 6.",
+   "6 + 7 is double 6 and 1 more.",
+   "Count on 1 from 12.",
+   "So 6 + 7 = 13, not 12. Circle False."
+  ],
+  "why": "Joud found double 6 but did not count 1 more.",
+  "say": [
+   "Double 6 is 12.",
+   "1 more is 13.",
+   "Joud is not right."
+  ],
+  "answer": "False. 6 + 7 = 13.",
+  "pic": {
+   "fp": "5b3myz",
+   "make": [
+    ["Put 6 red counters in a row.", {"k": "own", "crop": [-6, -6, 418, 148], "marks": [["fill", -20, 54, 466, 136, "w"]]}],
+    ["Put 6 yellow counters under them. How many in all?", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["fill", 333.4, 58.6, 79.2, 74.8, "w"], ["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "?", "b", 30]]}],
+    ["Double 6 is 12. Put 1 more yellow counter.", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30]]}],
+    ["Now count all. Is it still 12?", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30], ["t", 366, 138, "1 more", "g", 26]]}]
+   ],
+   "see": [
+    ["Read what Joud says. Point to the 6 red dots and the 7 yellow dots.", [{"k": "own"}, {"k": "gk", "p": [["t", "Joud: 6 + 7 = 12", "k", 30]]}]],
+    ["Match red and yellow. This is double 6. 6 + 6 = ?", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["line", 30, 52, 30, 74, "k"], ["line", 86, 52, 86, 74, "k"], ["line", 142, 52, 142, 74, "k"], ["line", 198, 52, 198, 74, "k"], ["line", 254, 52, 254, 74, "k"], ["line", 310, 52, 310, 74, "k"], ["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "?", "b", 30]]}],
+    ["6 + 6 = 12. Now look at the dot in the ring. It is 1 more.", {"k": "own", "crop": [-10, -10, 426, 180], "marks": [["line", 30, 52, 30, 74, "k"], ["line", 86, 52, 86, 74, "k"], ["line", 142, 52, 142, 74, "k"], ["line", 198, 52, 198, 74, "k"], ["line", 254, 52, 254, 74, "k"], ["line", 310, 52, 310, 74, "k"], ["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30], ["t", 366, 138, "1 more", "g", 26]]}],
+    ["Start at 12. Count on 1. Is it the same as Joud says?", [{"k": "own", "crop": [-10, -10, 426, 180], "h": 200, "marks": [["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30], ["t", 366, 138, "?", "b", 30]]}, {"k": "gk", "p": [["t", "Joud: 6 + 7 = 12", "k", 30]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "Joud: 6 + 7 = 12", "k", 30], ["opt", ["True", "False"]], ["eq", "6 + 7 = [?]", 40]]}]]
+   ]
+  },
+  "fill": ["13"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is 15 double 7 and 1 more?",
+  "steps": [
+   "Double 7 is 7 + 7 = 14.",
+   "Start at 14. Count on 1.",
+   "So 14 + 1 = 15. Circle True."
+  ],
+  "why": "Double 7 is 14, and 1 more is 15.",
+  "say": [
+   "Double 7 is 14.",
+   "1 more is 15.",
+   "It is true."
+  ],
+  "answer": "True. 7 + 7 = 14 and 1 more is 15.",
+  "pic": {
+   "fp": "1gt170b",
+   "make": [
+    ["Put 7 red counters in a row.", {"k": "own", "crop": [-6, -6, 382, 132], "marks": [["fill", -20, 46, 430, 120, "w"]]}],
+    ["Put 7 yellow counters under them. How many in all?", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["fill", 309.4, 53.4, 64.8, 61.2, "w"], ["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "?", "b", 30]]}],
+    ["Double 7 is 14. Put 1 more yellow counter.", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "14", "b", 30]]}],
+    ["Start at 14. Count on 1. Is it 15?", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "14", "b", 30], ["t", 334, 122, "1 more", "g", 26]]}]
+   ],
+   "see": [
+    ["Read the sentence. Point to the red dots and the yellow dots.", [{"k": "own"}, {"k": "gk", "p": [["t", "15 is double 7 and 1 more.", "k", 30]]}]],
+    ["Match red and yellow. This is double 7. 7 + 7 = ?", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["line", 26, 44, 26, 66, "k"], ["line", 70, 44, 70, 66, "k"], ["line", 114, 44, 114, 66, "k"], ["line", 158, 44, 158, 66, "k"], ["line", 202, 44, 202, 66, "k"], ["line", 246, 44, 246, 66, "k"], ["line", 290, 44, 290, 66, "k"], ["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "?", "b", 30]]}],
+    ["7 + 7 = 14. Now look at the dot in the ring. It is 1 more.", {"k": "own", "crop": [-10, -10, 390, 164], "marks": [["line", 26, 44, 26, 66, "k"], ["line", 70, 44, 70, 66, "k"], ["line", 114, 44, 114, 66, "k"], ["line", 158, 44, 158, 66, "k"], ["line", 202, 44, 202, 66, "k"], ["line", 246, 44, 246, 66, "k"], ["line", 290, 44, 290, 66, "k"], ["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "14", "b", 30], ["t", 334, 122, "1 more", "g", 26]]}],
+    ["Start at 14. Count on 1. Do you get 15?", [{"k": "own", "crop": [-10, -10, 390, 164], "h": 200, "marks": [["path", "M4.0,4.0 h308.0 v102.0 h-308.0 Z", "b"], ["t", 158.0, 122, "14", "b", 30], ["t", 334, 122, "?", "b", 30]]}, {"k": "gk", "p": [["t", "15 is double 7 and 1 more.", "k", 30]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "15 is double 7 and 1 more.", "k", 30], ["opt", ["True", "False"]], ["eq", "7 + 7 = [?]", 40]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 10 double 4 and 1 more?",
+  "steps": [
+   "Double 4 is 4 + 4 = 8.",
+   "Start at 8. Count on 1.",
+   "So 8 + 1 = 9, not 10. Circle False."
+  ],
+  "why": "Double 4 is 8, and 1 more is 9, not 10.",
+  "say": [
+   "Double 4 is 8.",
+   "1 more is 9, not 10.",
+   "It is false."
+  ],
+  "answer": "False. 4 + 4 = 8 and 1 more is 9.",
+  "pic": {
+   "fp": "qeahxp",
+   "make": [
+    ["Put 4 red counters in a row.", {"k": "own", "crop": [-6, -6, 278, 140], "marks": [["fill", -20, 50, 326, 128, "w"]]}],
+    ["Put 4 yellow counters under them. How many in all?", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["fill", 199.4, 56.0, 72.0, 68.0, "w"], ["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "?", "b", 30]]}],
+    ["Double 4 is 8. Put 1 more yellow counter.", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30]]}],
+    ["Start at 8. Count on 1. Is it 10?", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30], ["t", 228, 130, "1 more", "g", 26]]}]
+   ],
+   "see": [
+    ["Read the sentence. Point to the red dots and the yellow dots.", [{"k": "own"}, {"k": "gk", "p": [["t", "10 is double 4 and 1 more.", "k", 30]]}]],
+    ["Match red and yellow. This is double 4. 4 + 4 = ?", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["line", 28, 48, 28, 70, "k"], ["line", 78, 48, 78, 70, "k"], ["line", 128, 48, 128, 70, "k"], ["line", 178, 48, 178, 70, "k"], ["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "?", "b", 30]]}],
+    ["4 + 4 = 8. Now look at the dot in the ring. It is 1 more.", {"k": "own", "crop": [-10, -10, 286, 172], "marks": [["line", 28, 48, 28, 70, "k"], ["line", 78, 48, 78, 70, "k"], ["line", 128, 48, 128, 70, "k"], ["line", 178, 48, 178, 70, "k"], ["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30], ["t", 228, 130, "1 more", "g", 26]]}],
+    ["Start at 8. Count on 1. Do you get 10?", [{"k": "own", "crop": [-10, -10, 286, 172], "h": 200, "marks": [["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30], ["t", 228, 130, "?", "b", 30]]}, {"k": "gk", "p": [["t", "10 is double 4 and 1 more.", "k", 30]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "10 is double 4 and 1 more.", "k", 30], ["opt", ["True", "False"]], ["eq", "4 + 4 = [?]", 40]]}]]
+   ]
+  },
+  "fill": ["8"]
+ }
+}

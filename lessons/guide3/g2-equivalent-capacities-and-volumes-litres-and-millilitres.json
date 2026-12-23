@@ -13,7 +13,7 @@
   {"n": 11, "say": "Count on from what is in the bottle to 1,000 mL.", "ask": "How many more mL make 1 L?", "look_for": {"right": "650 mL", "mistake": "Writing 350: the amount in the bottle."}},
   {"n": 12, "say": "1 L splits into 4 equal parts of 250 mL.", "ask": "How many mL is 1 fourth of a liter?", "look_for": {"right": "250", "mistake": "Writes 25: splits 100, not 1,000, into 4 parts."}},
   {"n": 13, "say": "Add each pair and check if it makes 1,000 mL.", "ask": "Which pairs make 1 L?", "look_for": {"right": "a) and c)", "mistake": "Circles d): thinks 450 + 450 makes 1,000."}},
-  {"n": 14, "say": "1 L is 1,000 mL.", "ask": "Is Tiny right?", "look_for": {"right": "False; 1,000", "mistake": "Circles True: thinks 100 mL makes 1 L."}},
+  {"n": 14, "say": "1 L is 1,000 mL.", "ask": "Is Tariq right?", "look_for": {"right": "False; 1,000", "mistake": "Circles True: thinks 100 mL makes 1 L."}},
   {"n": 15, "say": "Start at the first star and go as far as you can.", "ask": "What goes with 500 mL to make 1 L?", "look_for": {"right": "500", "mistake": "Writing 1,500: adding instead."}},
   {"n": 16, "say": "Count on from 600 mL to 1,000 mL.", "ask": "What goes with 600 mL to make 1 L?", "look_for": {"right": "400", "mistake": "Writes 4: forgets that 1 L is 1,000 mL, not 10."}},
   {"n": 17, "say": "Add the two pours, then take them from 1,000 mL.", "ask": "How much water is left in the bottle?", "look_for": {"right": "500 mL (200 + 300 = 500; 1,000 − 500 = 500)", "mistake": "Writes 800 mL: takes away only the first pour."}},
@@ -25,5 +25,5 @@
   {"n": 23, "say": "Count on from what is in the jug to 1,000 mL.", "ask": "How many more mL make 1 L?", "look_for": {"right": "550 mL", "mistake": "Writing 450: the amount in the jug."}},
   {"n": 24, "say": "Add each one and check if it makes 1,000 mL.", "ask": "Which make 1 L?", "look_for": {"right": "a), c) and d)", "mistake": "Missing 1,000 mL on its own."}},
   {"n": 25, "say": "Split 1,000 mL into 4 equal parts.", "ask": "Is 1 fourth of a liter the same as 250 mL?", "look_for": {"right": "True; 250", "mistake": "Circles False: splits 100, not 1,000, into 4 and gets 25."}},
-  {"n": 26, "say": "1 L is 1,000 mL.", "ask": "Is Tiny right?", "look_for": {"right": "False; 1,000", "mistake": "Circles True: thinks 100 mL makes 1 L."}}
+  {"n": 26, "say": "1 L is 1,000 mL.", "ask": "Is Tariq right?", "look_for": {"right": "False; 1,000", "mistake": "Circles True: thinks 100 mL makes 1 L."}}
  ]}

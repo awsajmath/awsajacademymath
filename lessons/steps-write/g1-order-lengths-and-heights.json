@@ -1,0 +1,408 @@
+{
+ "warm-2": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the start.",
+   "So the shape has 6 sides."
+  ],
+  "why": "It has 6 straight sides, so it is a hexagon.",
+  "say": [
+   "A side is a straight line.",
+   "I count each side once.",
+   "It has 6 sides."
+  ],
+  "answer": "The shape has 6 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 6 + 7 = ?",
+  "steps": [
+   "Start at 7, the bigger number.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 6 + 7 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "6 + 7 = 13."
+ },
+ "pre-1": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "A reaches higher.",
+   "So circle A. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller.",
+  "say": [
+   "They stand on the same line.",
+   "The higher top is taller."
+  ],
+  "answer": "A is taller."
+ },
+ "ido-0": {
+  "goal": "We find: the bars in order, shortest first.",
+  "steps": [
+   "Each bar is measured from 0 in cm.",
+   "A is 8 cm, B is 5 cm, C is 7 cm.",
+   "Order the numbers: 5, 7, 8.",
+   "So the order is B, C, A."
+  ],
+  "why": "Same unit: the least number is the shortest.",
+  "say": [
+   "Same unit: cm.",
+   "The least number is the shortest."
+  ],
+  "answer": "The order is B, C, A.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: the lines in order, shortest to longest.",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on each line from the start.",
+   "B ends first. Then C. A goes furthest.",
+   "So the order is B, C, A."
+  ],
+  "why": "From the same start, the one that ends first is the shortest.",
+  "say": [
+   "Same start line.",
+   "The one that ends first",
+   "is the shortest."
+  ],
+  "answer": "The order is B, C, A."
+ },
+ "ido-2": {
+  "goal": "We find: the towers in order, tallest first.",
+  "steps": [
+   "They stand on the same floor.",
+   "Count the cubes: A 6, B 8, C 5.",
+   "Order the numbers, greatest first: 8, 6, 5.",
+   "So the order is B, A, C."
+  ],
+  "why": "The most cubes is the tallest.",
+  "say": [
+   "The most cubes is the tallest.",
+   "The order is B, A, C."
+  ],
+  "answer": "The order is B, A, C.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: the bars in order, shortest to longest.",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each bar.",
+   "C ends first. B goes furthest.",
+   "So the order is C, A, B."
+  ],
+  "why": "From the same start, the one that ends first is the shortest.",
+  "say": [
+   "Same start line.",
+   "The one that ends first",
+   "is the shortest."
+  ],
+  "answer": "The order is C, A, B."
+ },
+ "wedo-2": {
+  "goal": "We find: the lengths in order, shortest first.",
+  "steps": [
+   "All the lengths are in cm.",
+   "Order the numbers, shortest first: 9, 12, 15.",
+   "So the order is 9 cm, 12 cm, 15 cm."
+  ],
+  "why": "Use the same unit. Then order the numbers.",
+  "say": [
+   "Same unit, so I order the numbers.",
+   "9, 12, 15."
+  ],
+  "answer": "The order is 9 cm, 12 cm, 15 cm."
+ },
+ "wedo-3": {
+  "goal": "We decide: which is the longest: 9 cm, 12 cm or 2 m?",
+  "steps": [
+   "1 m = 100 cm.",
+   "9 cm and 12 cm are both less than 1 m.",
+   "2 m is more than 1 m.",
+   "So circle 2 m. It is the longest."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 meter is",
+   "much longer than 1 cm."
+  ],
+  "answer": "2 m is the longest."
+ },
+ "youdo-0": {
+  "goal": "We find: the lines in order, shortest to longest.",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each line.",
+   "A ends first. B goes furthest.",
+   "So the order is A, C, B."
+  ],
+  "why": "From the same start, the one that ends first is the shortest.",
+  "say": [
+   "Same start line.",
+   "The one that ends first",
+   "is the shortest."
+  ],
+  "answer": "The order is A, C, B."
+ },
+ "youdo-1": {
+  "goal": "We decide: which tower is the tallest?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "B reaches highest.",
+   "So circle B. It is the tallest."
+  ],
+  "why": "On the same floor, the one that reaches highest is the tallest. B has the most cubes: 7.",
+  "say": [
+   "The most cubes is the tallest.",
+   "B is the tallest."
+  ],
+  "answer": "B is the tallest."
+ },
+ "youdo-3": {
+  "goal": "We find: the lengths in order, shortest first.",
+  "steps": [
+   "All the lengths are in cm.",
+   "The lengths are 18 cm, 25 cm and 31 cm.",
+   "Compare the tens: 1, 2 and 3.",
+   "So the order is 18 cm, 25 cm, 31 cm."
+  ],
+  "why": "Same unit: order the numbers from least to greatest.",
+  "say": [
+   "Same unit, so I order the numbers.",
+   "18, 25, 31."
+  ],
+  "answer": "The order is 18 cm, 25 cm, 31 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: the lines in order, longest to shortest.",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each line.",
+   "B goes furthest. C ends first.",
+   "So the order is B, A, C."
+  ],
+  "why": "From the same start, the one that goes furthest is the longest.",
+  "say": [
+   "Same start line.",
+   "The longest goes furthest."
+  ],
+  "answer": "The order is B, A, C.",
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["line", 44, 2, 44, 182, "r"]]}, {"k": "own", "marks": [["dot", 308, 16, "r"], ["dot", 440, 72, "r"], ["dot", 220, 128, "r"]]}, {"k": "own", "marks": [["dot", 440, 72, "r"], ["dot", 220, 128, "r"], ["t", 390, 102, "goes furthest", "r", 24], ["t", 290, 128, "ends first", "r", 24]]}, [{"k": "own", "marks": [["t", 340, 16, "2nd", "b", 26], ["t", 405, 100, "1st: longest", "b", 26], ["t", 310, 128, "3rd: shortest", "b", 26]]}, {"k": "gk", "p": [["eq", "{b:B, A, C}", 38]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: the bars in order, longest to shortest.",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each bar.",
+   "C goes furthest. B ends first.",
+   "So the order is C, A, B."
+  ],
+  "why": "From the same start, the one that goes furthest is the longest.",
+  "say": [
+   "Same start line.",
+   "The longest goes furthest."
+  ],
+  "answer": "The order is C, A, B."
+ },
+ "youdo-5": {
+  "goal": "We decide: which lengths are longer than 10 cm?",
+  "steps": [
+   "8 cm: 8 is less than 10. No.",
+   "12 cm: 12 is more than 10. Yes.",
+   "1 m is 100 cm. 100 is more than 10. Yes.",
+   "9 cm: 9 is less than 10. No.",
+   "So circle 12 cm and 1 m."
+  ],
+  "why": "1 m = 100 cm. 12 cm and 100 cm are longer than 10 cm.",
+  "say": [
+   "1 m is 100 cm.",
+   "12 cm and 1 m."
+  ],
+  "answer": "12 cm and 1 m are longer than 10 cm."
+ },
+ "exit-1": {
+  "goal": "We find: the heights in order, shortest first.",
+  "steps": [
+   "All the heights are in cm.",
+   "Order the numbers, shortest first: 4, 6, 9.",
+   "So the order is 4 cm, 6 cm, 9 cm."
+  ],
+  "why": "Use the same unit. Then order the numbers.",
+  "say": [
+   "Same unit, so I order the numbers.",
+   "4, 6, 9."
+  ],
+  "answer": "The order is 4 cm, 6 cm, 9 cm."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Dawood right that the crayon is longest?",
+  "steps": [
+   "We measure from 0.",
+   "The crayon starts at 3 and ends at 9.",
+   "Count from 3 to 9: 6 cm.",
+   "The pencil is 7 cm. 6 is less than 7.",
+   "So circle No. The crayon is 6 cm. The pencil is 7 cm."
+  ],
+  "why": "Measure from 0. The crayon starts at 3, so 9 − 3 = 6 cm.",
+  "say": [
+   "I measure from 0.",
+   "The crayon starts at 3."
+  ],
+  "answer": "No. The crayon is 6 cm, and the pencil is 7 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "lfhrj",
+   "make": [
+    ["Put a paper crayon on the ruler, from 3 to 9.", {"k": "rule", "hi": 10, "unit": "cm", "obj": [3, 9, "crayon"]}],
+    ["Move it to start at 0. Where will it end?", {"k": "rule", "hi": 10, "unit": "cm", "obj": [3, 9, "crayon"], "mark": [[0, "start"]]}],
+    ["It ends at 6. The crayon is 6 cm.", {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 6, "crayon"], "mark": [[6, "6 cm"]]}],
+    ["Put the pencil at 0 too. Which is longer?", [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 7, "pencil"]}]]
+   ],
+   "see": [
+    ["Read what Dawood says. Look at the crayon and the pencil.", {"k": "own"}],
+    ["Look at the start of the crayon. Is it at 0?", {"k": "own", "marks": [["ring", 182, 68, 36, 34]], "crop": [-14, -52, 650, 282]}],
+    ["It starts at 3. Count the jumps from 3 to 9.", {"k": "own", "marks": [["ring", 182, 68, 36, 34], ["ring", 530, 68, 36, 34], ["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"]], "crop": [-14, -52, 650, 282]}],
+    ["There are 6 jumps. The crayon is 6 cm.", {"k": "own", "marks": [["ring", 182, 68, 36, 34], ["ring", 530, 68, 36, 34], ["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"], ["t", 374, -34, "6 cm", "b", 26]], "crop": [-14, -52, 650, 282]}],
+    ["The pencil starts at 0. How long is it?", {"k": "own", "marks": [["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"], ["t", 374, -34, "6 cm", "b", 26], ["ring", 8, 176, 36, 36]], "crop": [-14, -52, 650, 282]}],
+    ["It ends at 7. The pencil is 7 cm.", {"k": "own", "marks": [["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"], ["t", 374, -34, "6 cm", "b", 26], ["ring", 8, 176, 36, 36], ["ring", 414, 176, 36, 36], ["t", 520, 136, "7 cm", "b", 26]], "crop": [-14, -52, 650, 282]}],
+    ["So is the crayon the longest? Circle Yes or No.", [{"k": "own", "marks": [["path", "M200 4Q229.0 -30 258 4", "b"], ["path", "M258 4Q287.0 -30 316 4", "b"], ["path", "M316 4Q345.0 -30 374 4", "b"], ["path", "M374 4Q403.0 -30 432 4", "b"], ["path", "M432 4Q461.0 -30 490 4", "b"], ["path", "M490 4Q519.0 -30 548 4", "b"], ["t", 374, -34, "6 cm", "b", 26], ["t", 520, 136, "7 cm", "b", 26]], "crop": [-14, -52, 650, 282], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the buildings in order, tallest first.",
+  "steps": [
+   "A is 22 m. C is 14 m.",
+   "B is half as tall as A.",
+   "Half of 22 is 11, so B is 11 m.",
+   "Compare: 22, 14 and 11.",
+   "So the order is A, C, B."
+  ],
+  "why": "Half of 22 is 11. Then order 22, 14 and 11 from greatest.",
+  "say": [
+   "B is half of A.",
+   "Half of 22 is 11."
+  ],
+  "answer": "B is 11 m. The order is A (22 m), C (14 m), B (11 m).",
+  "keep": [1, 2, {"k": "bar", "rows": [{"lab": "A", "parts": [[11, "11 m", "r"], [11, "11 m", "r"]], "top": "22 m"}, {"lab": "B", "parts": [[11, "11 m", "b"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[22, "22 m", "r"]]}, {"lab": "B", "parts": [[11, "11 m", "b"]]}, {"lab": "C", "parts": [[14, "14 m", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[22, "22 m", "r"]]}, {"lab": "C", "parts": [[14, "14 m", "g"]]}, {"lab": "B", "parts": [[11, "11 m", "b"]]}]}, {"k": "gk", "p": [["eq", "A, C, B", 40]]}]]
+ },
+ "youdo-4": {
+  "goal": "We decide: is 15 cm longer than 1 m?",
+  "steps": [
+   "1 m = 100 cm.",
+   "Compare 15 cm and 100 cm.",
+   "15 is less than 100.",
+   "So circle False. 15 cm is shorter than 1 m."
+  ],
+  "why": "1 m = 100 cm, and 15 cm is less than 100 cm.",
+  "say": [
+   "1 m is 100 cm.",
+   "15 cm is shorter."
+  ],
+  "answer": "False. 1 m is 100 cm, so 15 cm is shorter.",
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"]]]}, 1, 2, {"k": "gk", "p": [["bar", [["15 cm", [[15, "", "r"]]], ["1 m", [[100, "100 cm", "b"]]]]], ["eq", "{r:15} < {b:100}", 34]]}, {"k": "gk", "p": [["bar", [["15 cm", [[15, "", "r"]]], ["1 m", [[100, "100 cm", "b"]]]]], ["opt", ["True", ["False", "now"]]]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: why Nouf is wrong.",
+  "steps": [
+   "Nouf compares 9 and 1, but the units are not the same.",
+   "1 m = 100 cm.",
+   "Compare 9 cm and 100 cm. 9 is less than 100.",
+   "So 1 m is longer. 9 cm is less than 100 cm."
+  ],
+  "why": "The units must be the same first: 1 m is 100 cm.",
+  "say": [
+   "The units must be the same.",
+   "1 m is 100 cm."
+  ],
+  "answer": "1 m is 100 cm, and 9 cm is less than 100 cm, so 1 m is longer."
+ },
+ "pre-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 6 jumps. The line is 6 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 6 cm long."
+  ],
+  "answer": "The line is 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We decide: which number is greatest: 8, 5 or 7.",
+  "steps": [
+   "Make a row of 8 dots, 5 dots and 7 dots.",
+   "Line the rows up at the left.",
+   "The 8 row is the longest.",
+   "8 is more than 5. 8 is more than 7.",
+   "So 8 is the greatest number. Circle 8."
+  ],
+  "why": "The longest row has the most dots, so 8 is greatest.",
+  "say": [
+   "Line up the rows.",
+   "The 8 row is longest.",
+   "8 is the greatest."
+  ],
+  "answer": "8 is the greatest number. Circle 8.",
+  "keep": [0, 0, 0, 0, {"k": "cards", "items": ["8", "5", "7"], "now": [0]}]
+ },
+ "warm-1": {
+  "goal": "We find: 2, 4, 6, 8, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
+ },
+ "warm-3": {
+  "goal": "We decide: is 1 half shaded?",
+  "steps": [
+   "There are 2 equal parts.",
+   "2 equal parts are halves.",
+   "1 part is shaded.",
+   "So 1 half is shaded. Circle yes."
+  ],
+  "why": "1 of the 2 equal parts is shaded. That is one half.",
+  "say": [
+   "2 equal parts.",
+   "1 part is shaded.",
+   "One half is shaded."
+  ],
+  "answer": "Yes, 1 half is shaded.",
+  "pic": {
+   "fp": "1pacnc0",
+   "see": [
+    ["Look at the circle. How many equal parts?", {"k": "own"}],
+    ["2 equal parts. They are halves.", {"k": "own", "marks": [["t", 82, 56, "1", "n", 40], ["t", 30, 56, "2", "n", 40]]}],
+    ["How many parts are shaded?", {"k": "own", "marks": [["path", "M56 56L56 4A52 52 0 0 1 56 108Z", "r"]]}],
+    ["1 part is shaded.", {"k": "own", "marks": [["path", "M56 56L56 4A52 52 0 0 1 56 108Z", "r"], ["t", 82, 56, "1", "n", 40]]}],
+    ["So circle yes or no.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
+ }
+}

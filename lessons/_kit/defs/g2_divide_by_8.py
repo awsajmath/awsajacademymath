@@ -240,7 +240,7 @@ L["warm4_guides"] = [
         tools=[{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}],
         support=_S(["Put 8 counters in pairs.", "Count the pairs: 4."], ["Draw 8 dots.", "Ring 2 at a time: 4 rings."], "“Count the groups, not the dots.”",
                    [{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}])),
-    _gd(intro="Box 4: we add 65 and 27.", steps=["Tens: 60 + 20 = 80.", "Ones: 5 + 7 = 12.", "80 + 12 = 92."], point="Tens with tens, ones with ones; 12 ones make 1 ten and 2 ones.",
+    _gd(intro="Box 4: we add 65 and 27.", steps=["Ones: 5 + 7 = 12.", "Tens: 60 + 20 = 80.", "80 + 12 = 92."], point="Tens with tens, ones with ones; 12 ones make 1 ten and 2 ones.",
         ell="Frame: “65 + 27 = ___.”", tier2="Use base 10.", watch="Writing 812. Response: “12 ones: make a ten.”",
         tools=[{"k": "column", "op": "+", "a": 65, "b": 27}],
         support=_S(["Make 65 and 27 with base 10.", "12 ones: swap 10 for a rod.", "9 tens, 2 ones: 92."], ["Number line: 65, jump 20 to 85, jump 7 to 92."], "“10 ones make 1 ten.”",

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W17",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "G4_Equivalent_to_a_unit_fraction",
      "title": "Find fractions equivalent to a unit fraction",
-     "week": "W09",
+     "week": "W11",
      "codes": [
       "4.NF.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Equivalent_to_a_non_unit_fraction",
      "title": "Find fractions equivalent to a non-unit fraction",
-     "week": "W09",
+     "week": "W11",
      "codes": [
       "4.NF.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Recognise_equivalent_fractions",
      "title": "Recognize equivalent fractions",
-     "week": "W09",
+     "week": "W11",
      "codes": [
       "4.NF.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Convert_improper_fractions_to_mixed_numbers",
      "title": "Convert improper fractions to mixed numbers",
-     "week": "W09",
+     "week": "W12",
      "codes": [
       "4.NF.B.3"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G4_Convert_mixed_numbers_to_improper_fractions",
      "title": "Convert mixed numbers to improper fractions",
-     "week": "W10",
+     "week": "W12",
      "codes": [
       "4.NF.B.3"
      ],
@@ -77,7 +77,7 @@
     {
      "id": "G4_Compare_fractions_less_than_1",
      "title": "Compare fractions less than 1",
-     "week": "W10",
+     "week": "W12",
      "codes": [
       "4.NF.A.2"
      ],
@@ -86,7 +86,7 @@
     {
      "id": "G4_Order_fractions_less_than_1",
      "title": "Order fractions less than 1",
-     "week": "W10",
+     "week": "W12",
      "codes": [
       "4.NF.A.2"
      ],
@@ -95,7 +95,7 @@
     {
      "id": "G4_Compare_and_order_fractions_greater_than_1",
      "title": "Compare and order fractions greater than 1",
-     "week": "W10",
+     "week": "W13",
      "codes": [
       "4.NF.A.2"
      ],
@@ -104,7 +104,7 @@
     {
      "id": "G4_Decompose_a_fraction",
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.B.3.b",
       "4.NF.B.3"
@@ -114,7 +114,7 @@
     {
      "id": "G4_Add_subtract_fractions_same_denominator",
      "title": "Add and subtract fractions with the same denominator",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.B.3"
      ],
@@ -123,7 +123,7 @@
     {
      "id": "G4_Add_fractions_within_1",
      "title": "Add fractions within 1",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.B.3"
      ],
@@ -132,7 +132,7 @@
     {
      "id": "G4_Add_fractions_with_total_greater_than_1",
      "title": "Add fractions with total greater than 1",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.B.3"
      ],
@@ -141,7 +141,7 @@
     {
      "id": "G4_Add_to_a_mixed_number",
      "title": "Add to a mixed number",
-     "week": "W11",
+     "week": "W14",
      "codes": [
       "4.NF.B.3"
      ],
@@ -150,7 +150,7 @@
     {
      "id": "G4_Add_two_mixed_numbers",
      "title": "Add two mixed numbers",
-     "week": "W12",
+     "week": "W14",
      "codes": [
       "4.NF.B.3"
      ],
@@ -159,7 +159,7 @@
     {
      "id": "G4_Subtract_fractions",
      "title": "Subtract fractions",
-     "week": "W12",
+     "week": "W14",
      "codes": [
       "4.NF.B.3"
      ],
@@ -168,7 +168,7 @@
     {
      "id": "G4_Subtract_two_mixed_numbers",
      "title": "Subtract two mixed numbers",
-     "week": "W13",
+     "week": "W15",
      "codes": [
       "4.NF.B.3"
      ],
@@ -177,7 +177,7 @@
     {
      "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
      "title": "Subtract from a mixed number - breaking the whole",
-     "week": "W13",
+     "week": "W15",
      "codes": [
       "4.NF.B.3"
      ],
@@ -186,7 +186,7 @@
     {
      "id": "G4_Subtract_from_a_mixed_number",
      "title": "Subtract from a mixed number",
-     "week": "W13",
+     "week": "W15",
      "codes": [
       "4.NF.B.3"
      ],
@@ -195,7 +195,7 @@
     {
      "id": "G4_Add_tenths_and_hundredths",
      "title": "Add tenths and hundredths (rename tenths as hundredths)",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "4.NF.C.5"
      ],
@@ -282,73 +282,73 @@
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W11) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Convert improper fractions to mixed numbers\" (G4_Convert_improper_fractions_to_mixed_numbers, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert improper fractions to mixed numbers\" (G4_Convert_improper_fractions_to_mixed_numbers, W12) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Convert mixed numbers to improper fractions\" (G4_Convert_mixed_numbers_to_improper_fractions, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert mixed numbers to improper fractions\" (G4_Convert_mixed_numbers_to_improper_fractions, W12) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W12) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W11) has no problem that makes an assessment item"
+      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W13) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Add fractions with total greater than 1\" (G4_Add_fractions_with_total_greater_than_1, W11) has no problem that makes an assessment item"
+      "msg": "\"Add fractions with total greater than 1\" (G4_Add_fractions_with_total_greater_than_1, W13) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Add to a mixed number\" (G4_Add_to_a_mixed_number, W11) has no problem that makes an assessment item"
+      "msg": "\"Add to a mixed number\" (G4_Add_to_a_mixed_number, W14) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Add two mixed numbers\" (G4_Add_two_mixed_numbers, W12) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two mixed numbers\" (G4_Add_two_mixed_numbers, W14) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract fractions\" (G4_Subtract_fractions, W12) has no problem that makes an assessment item"
+      "msg": "\"Subtract fractions\" (G4_Subtract_fractions, W14) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract two mixed numbers\" (G4_Subtract_two_mixed_numbers, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two mixed numbers\" (G4_Subtract_two_mixed_numbers, W15) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract from a mixed number\" (G4_Subtract_from_a_mixed_number, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract from a mixed number\" (G4_Subtract_from_a_mixed_number, W15) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-a/standard-pre.pdf",
      "key": "g4-fractions-a/standard-pre-key.pdf",
      "pages": 6,
@@ -363,12 +363,14 @@
        "review": false,
        "ccss_label": "4.NF.A.1",
        "prompt": "Use the bars. Complete 2/3 = ?/9.",
-       "form_prompt": "Use the bars. Complete 2/3 = ?/9.",
+       "form_prompt": "Use the bars. Complete. 2/3 = ___ /9",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6",
        "accept": [
+        "6",
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -385,7 +387,7 @@
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
         "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
-        "week": "W09",
+        "week": "W11",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -400,20 +402,24 @@
        ],
        "review": false,
        "ccss_label": "4.NF.A.1",
-       "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
-       "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "prompt": "Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.",
+       "form_prompt": "Divide. Write the missing numbers. 4 ÷ (a) ___ = 1. 20 ÷ (b) ___ = 5. Are 4/20 and 1/5 equivalent, Yes or No? (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 4 and ÷ 4",
+       "answer": "4; 4; Yes",
        "accept": [
-        "÷ 4 and ÷ 4"
+        "4; 4; Yes",
+        "4; 4; yes",
+        "4, 4, Yes",
+        "4, 4, yes",
+        "÷ 4; ÷ 4; Yes"
        ],
        "paper_answer": "÷ 4 and ÷ 4",
        "answer_full": "÷ 4 and ÷ 4. Yes.",
        "points": 1,
-       "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -423,7 +429,7 @@
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
         "url": "/lessons/g4-recognise-equivalent-fractions/",
-        "week": "W09",
+        "week": "W11",
         "problem": "You Do 5",
         "helper": "arrows"
        },
@@ -465,7 +471,7 @@
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
         "url": "/lessons/g4-compare-fractions-less-than-1/",
-        "week": "W10",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -503,7 +509,7 @@
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
         "url": "/lessons/g4-compare-and-order-fractions-greater-than-1/",
-        "week": "W10",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -520,14 +526,13 @@
        "review": false,
        "ccss_label": "4.NF.B.3.b · 4.NF.B.3",
        "prompt": "Write 4/6 as a sum in two different ways.",
-       "form_prompt": "Write 4/6 as a sum in two different ways.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Write 4/6 as a sum in two different ways. 4/6 = ___ + ___ and 4/6 = ___ + ___ + ___ (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+       "answer": "1",
        "accept": [
-        "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
-        "for example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6"
+        "1"
        ],
        "paper_answer": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
        "answer_full": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
@@ -543,7 +548,7 @@
         "id": "G4_Decompose_a_fraction",
         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
         "url": "/lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "col"
        },
@@ -563,9 +568,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "15/9 = 1 6/9",
+       "answer": "1 6/9",
        "accept": [
-        "15/9 = 1 6/9"
+        "1 6/9",
+        "1 2/3",
+        "15/9 = 1 6/9",
+        "15/9 = 1 2/3",
+        "1 and 6/9",
+        "1 and 2/3"
        ],
        "paper_answer": "15/9 = 1 6/9",
        "answer_full": "15/9 = 1 6/9",
@@ -581,7 +591,7 @@
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
         "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "xeq"
        },
@@ -623,7 +633,7 @@
         "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
         "title": "Subtract from a mixed number - breaking the whole",
         "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
-        "week": "W13",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -639,12 +649,15 @@
        "review": false,
        "ccss_label": "4.NF.C.5",
        "prompt": "Find 1/10 + 8/100.",
-       "form_prompt": "Find 1/10 + 8/100.",
+       "form_prompt": "Find 1/10 + 8/100. 1/10 + 8/100 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "10/100 + 8/100 = 18/100",
+       "answer": "18/100",
        "accept": [
+        "18/100",
+        "9/50",
+        "0.18",
         "10/100 + 8/100 = 18/100"
        ],
        "paper_answer": "10/100 + 8/100 = 18/100",
@@ -661,7 +674,7 @@
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
         "url": "/lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "pic"
        },
@@ -676,7 +689,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-a/standard-post.pdf",
      "key": "g4-fractions-a/standard-post-key.pdf",
      "pages": 3,
@@ -691,12 +704,14 @@
        "review": false,
        "ccss_label": "4.NF.A.1",
        "prompt": "Use the bars. Complete 4/5 = ?/10.",
-       "form_prompt": "Use the bars. Complete 4/5 = ?/10.",
+       "form_prompt": "Use the bars. Complete. 4/5 = ___ /10",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4/5 = 8/10",
+       "answer": "8",
        "accept": [
+        "8",
+        "8/10",
         "4/5 = 8/10"
        ],
        "paper_answer": "4/5 = 8/10",
@@ -713,7 +728,7 @@
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
         "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
-        "week": "W09",
+        "week": "W11",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -728,20 +743,24 @@
        ],
        "review": false,
        "ccss_label": "4.NF.A.1",
-       "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
-       "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "prompt": "Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.",
+       "form_prompt": "Divide. Write the missing numbers. 2 ÷ (a) ___ = 1. 10 ÷ (b) ___ = 5. Are 2/10 and 1/5 equivalent, Yes or No? (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 2 and ÷ 2",
+       "answer": "2; 2; Yes",
        "accept": [
-        "÷ 2 and ÷ 2"
+        "2; 2; Yes",
+        "2; 2; yes",
+        "2, 2, Yes",
+        "2, 2, yes",
+        "÷ 2; ÷ 2; Yes"
        ],
        "paper_answer": "÷ 2 and ÷ 2",
        "answer_full": "÷ 2 and ÷ 2. Yes.",
        "points": 1,
-       "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -751,7 +770,7 @@
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
         "url": "/lessons/g4-recognise-equivalent-fractions/",
-        "week": "W09",
+        "week": "W11",
         "problem": "You Do 5",
         "helper": "arrows"
        },
@@ -793,7 +812,7 @@
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
         "url": "/lessons/g4-compare-fractions-less-than-1/",
-        "week": "W10",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -831,7 +850,7 @@
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
         "url": "/lessons/g4-compare-and-order-fractions-greater-than-1/",
-        "week": "W10",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -848,13 +867,15 @@
        "review": false,
        "ccss_label": "4.NF.B.3.b · 4.NF.B.3",
        "prompt": "Complete the sum.",
-       "form_prompt": "Complete the sum. How many do you complete? Type the number.",
+       "form_prompt": "Complete the sum. 1 2/5 = ___ /5 + 2/5",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5",
+        "5/5",
+        "1 2/5 = 5/5 + 2/5"
        ],
        "paper_answer": "1 2/5 = 5/5 + 2/5",
        "answer_full": "1 2/5 = 5/5 + 2/5",
@@ -870,7 +891,7 @@
         "id": "G4_Decompose_a_fraction",
         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
         "url": "/lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -886,12 +907,15 @@
        "review": false,
        "ccss_label": "4.NF.B.3",
        "prompt": "Find 3 − 5/7. Use the bars.",
-       "form_prompt": "Find 3 − 5/7. Use the bars.",
+       "form_prompt": "Find 3 − 5/7. Use the bars. 3 − 5/7 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 − 5/7 = 2 2/7",
+       "answer": "2 2/7",
        "accept": [
+        "2 2/7",
+        "16/7",
+        "2 and 2/7",
         "3 − 5/7 = 2 2/7"
        ],
        "paper_answer": "3 − 5/7 = 2 2/7",
@@ -908,7 +932,7 @@
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
         "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -950,7 +974,7 @@
         "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
         "title": "Subtract from a mixed number - breaking the whole",
         "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
-        "week": "W13",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -966,12 +990,15 @@
        "review": false,
        "ccss_label": "4.NF.C.5",
        "prompt": "Find 1/10 + 5/100.",
-       "form_prompt": "Find 1/10 + 5/100.",
+       "form_prompt": "Find 1/10 + 5/100. 1/10 + 5/100 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "10/100 + 5/100 = 15/100",
+       "answer": "15/100",
        "accept": [
+        "15/100",
+        "3/20",
+        "0.15",
         "10/100 + 5/100 = 15/100"
        ],
        "paper_answer": "10/100 + 5/100 = 15/100",
@@ -988,7 +1015,7 @@
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
         "url": "/lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "pic"
        },
@@ -1010,7 +1037,7 @@
     {
      "id": "G4_Equivalent_to_a_unit_fraction",
      "title": "Find fractions equivalent to a unit fraction",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "4.NF.A.1"
      ],
@@ -1019,7 +1046,7 @@
     {
      "id": "G4_Equivalent_to_a_non_unit_fraction",
      "title": "Find fractions equivalent to a non-unit fraction",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "4.NF.A.1"
      ],
@@ -1028,7 +1055,7 @@
     {
      "id": "G4_Recognise_equivalent_fractions",
      "title": "Recognize equivalent fractions",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "4.NF.A.1"
      ],
@@ -1037,7 +1064,7 @@
     {
      "id": "G4_Convert_improper_fractions_to_mixed_numbers",
      "title": "Convert improper fractions to mixed numbers",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1046,7 +1073,7 @@
     {
      "id": "G4_Convert_mixed_numbers_to_improper_fractions",
      "title": "Convert mixed numbers to improper fractions",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1055,7 +1082,7 @@
     {
      "id": "G4_Compare_fractions_less_than_1",
      "title": "Compare fractions less than 1",
-     "week": "W10",
+     "week": "W12",
      "codes": [
       "4.NF.A.2"
      ],
@@ -1064,7 +1091,7 @@
     {
      "id": "G4_Order_fractions_less_than_1",
      "title": "Order fractions less than 1",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "4.NF.A.2"
      ],
@@ -1073,7 +1100,7 @@
     {
      "id": "G4_Compare_and_order_fractions_greater_than_1",
      "title": "Compare and order fractions greater than 1",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "4.NF.A.2"
      ],
@@ -1082,7 +1109,7 @@
     {
      "id": "G4_Add_subtract_fractions_same_denominator",
      "title": "Add and subtract fractions with the same denominator",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1091,7 +1118,7 @@
     {
      "id": "G4_Decompose_a_fraction",
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.B.3.b",
       "4.NF.B.3"
@@ -1101,7 +1128,7 @@
     {
      "id": "G4_Add_fractions_within_1",
      "title": "Add fractions within 1",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1110,7 +1137,7 @@
     {
      "id": "G4_Add_fractions_with_total_greater_than_1",
      "title": "Add fractions with total greater than 1",
-     "week": "W12",
+     "week": "W14",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1119,7 +1146,7 @@
     {
      "id": "G4_Add_to_a_mixed_number",
      "title": "Add to a mixed number",
-     "week": "W12",
+     "week": "W14",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1128,7 +1155,7 @@
     {
      "id": "G4_Add_two_mixed_numbers",
      "title": "Add two mixed numbers",
-     "week": "W13",
+     "week": "W15",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1137,7 +1164,7 @@
     {
      "id": "G4_Subtract_fractions",
      "title": "Subtract fractions",
-     "week": "W14",
+     "week": "W15",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1146,7 +1173,7 @@
     {
      "id": "G4_Subtract_two_mixed_numbers",
      "title": "Subtract two mixed numbers",
-     "week": "W14",
+     "week": "W16",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1155,7 +1182,7 @@
     {
      "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
      "title": "Subtract from a mixed number - breaking the whole",
-     "week": "W14",
+     "week": "W16",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1164,7 +1191,7 @@
     {
      "id": "G4_Subtract_from_a_mixed_number",
      "title": "Subtract from a mixed number",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "4.NF.B.3"
      ],
@@ -1173,7 +1200,7 @@
     {
      "id": "G4_Add_tenths_and_hundredths",
      "title": "Add tenths and hundredths (rename tenths as hundredths)",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "4.NF.C.5"
      ],
@@ -1260,73 +1287,73 @@
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W10) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Convert improper fractions to mixed numbers\" (G4_Convert_improper_fractions_to_mixed_numbers, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert improper fractions to mixed numbers\" (G4_Convert_improper_fractions_to_mixed_numbers, W11) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Convert mixed numbers to improper fractions\" (G4_Convert_mixed_numbers_to_improper_fractions, W10) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Convert mixed numbers to improper fractions\" (G4_Convert_mixed_numbers_to_improper_fractions, W11) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W12) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W12) has no problem that makes an assessment item"
+      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W13) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Add fractions with total greater than 1\" (G4_Add_fractions_with_total_greater_than_1, W12) has no problem that makes an assessment item"
+      "msg": "\"Add fractions with total greater than 1\" (G4_Add_fractions_with_total_greater_than_1, W14) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Add to a mixed number\" (G4_Add_to_a_mixed_number, W12) has no problem that makes an assessment item"
+      "msg": "\"Add to a mixed number\" (G4_Add_to_a_mixed_number, W14) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Add two mixed numbers\" (G4_Add_two_mixed_numbers, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two mixed numbers\" (G4_Add_two_mixed_numbers, W15) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Subtract fractions\" (G4_Subtract_fractions, W14) has no problem that makes an assessment item"
+      "msg": "\"Subtract fractions\" (G4_Subtract_fractions, W15) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Subtract two mixed numbers\" (G4_Subtract_two_mixed_numbers, W14) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two mixed numbers\" (G4_Subtract_two_mixed_numbers, W16) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Priority",
       "rule": "sampled",
-      "msg": "\"Subtract from a mixed number\" (G4_Subtract_from_a_mixed_number, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract from a mixed number\" (G4_Subtract_from_a_mixed_number, W16) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-a/priority-pre.pdf",
      "key": "g4-fractions-a/priority-pre-key.pdf",
      "pages": 6,
@@ -1341,12 +1368,14 @@
        "review": false,
        "ccss_label": "4.NF.A.1",
        "prompt": "Use the bars. Complete 2/3 = ?/9.",
-       "form_prompt": "Use the bars. Complete 2/3 = ?/9.",
+       "form_prompt": "Use the bars. Complete. 2/3 = ___ /9",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6",
        "accept": [
+        "6",
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -1363,7 +1392,7 @@
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
         "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -1378,20 +1407,24 @@
        ],
        "review": false,
        "ccss_label": "4.NF.A.1",
-       "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
-       "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "prompt": "Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.",
+       "form_prompt": "Divide. Write the missing numbers. 4 ÷ (a) ___ = 1. 20 ÷ (b) ___ = 5. Are 4/20 and 1/5 equivalent, Yes or No? (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 4 and ÷ 4",
+       "answer": "4; 4; Yes",
        "accept": [
-        "÷ 4 and ÷ 4"
+        "4; 4; Yes",
+        "4; 4; yes",
+        "4, 4, Yes",
+        "4, 4, yes",
+        "÷ 4; ÷ 4; Yes"
        ],
        "paper_answer": "÷ 4 and ÷ 4",
        "answer_full": "÷ 4 and ÷ 4. Yes.",
        "points": 1,
-       "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1401,7 +1434,7 @@
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
         "url": "/lessons/g4-recognise-equivalent-fractions/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 5",
         "helper": "arrows"
        },
@@ -1443,7 +1476,7 @@
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
         "url": "/lessons/g4-compare-fractions-less-than-1/",
-        "week": "W10",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -1481,7 +1514,7 @@
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
         "url": "/lessons/g4-compare-and-order-fractions-greater-than-1/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -1501,9 +1534,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "15/9 = 1 6/9",
+       "answer": "1 6/9",
        "accept": [
-        "15/9 = 1 6/9"
+        "1 6/9",
+        "1 2/3",
+        "15/9 = 1 6/9",
+        "15/9 = 1 2/3",
+        "1 and 6/9",
+        "1 and 2/3"
        ],
        "paper_answer": "15/9 = 1 6/9",
        "answer_full": "15/9 = 1 6/9",
@@ -1519,7 +1557,7 @@
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
         "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "xeq"
        },
@@ -1536,14 +1574,13 @@
        "review": false,
        "ccss_label": "4.NF.B.3.b · 4.NF.B.3",
        "prompt": "Write 4/6 as a sum in two different ways.",
-       "form_prompt": "Write 4/6 as a sum in two different ways.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Write 4/6 as a sum in two different ways. 4/6 = ___ + ___ and 4/6 = ___ + ___ + ___ (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+       "answer": "1",
        "accept": [
-        "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
-        "for example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6"
+        "1"
        ],
        "paper_answer": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
        "answer_full": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
@@ -1559,7 +1596,7 @@
         "id": "G4_Decompose_a_fraction",
         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
         "url": "/lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "col"
        },
@@ -1601,7 +1638,7 @@
         "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
         "title": "Subtract from a mixed number - breaking the whole",
         "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1617,12 +1654,15 @@
        "review": false,
        "ccss_label": "4.NF.C.5",
        "prompt": "Find 1/10 + 8/100.",
-       "form_prompt": "Find 1/10 + 8/100.",
+       "form_prompt": "Find 1/10 + 8/100. 1/10 + 8/100 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "10/100 + 8/100 = 18/100",
+       "answer": "18/100",
        "accept": [
+        "18/100",
+        "9/50",
+        "0.18",
         "10/100 + 8/100 = 18/100"
        ],
        "paper_answer": "10/100 + 8/100 = 18/100",
@@ -1639,7 +1679,7 @@
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
         "url": "/lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "pic"
        },
@@ -1654,7 +1694,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-a/priority-post.pdf",
      "key": "g4-fractions-a/priority-post-key.pdf",
      "pages": 3,
@@ -1669,12 +1709,14 @@
        "review": false,
        "ccss_label": "4.NF.A.1",
        "prompt": "Use the bars. Complete 4/5 = ?/10.",
-       "form_prompt": "Use the bars. Complete 4/5 = ?/10.",
+       "form_prompt": "Use the bars. Complete. 4/5 = ___ /10",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4/5 = 8/10",
+       "answer": "8",
        "accept": [
+        "8",
+        "8/10",
         "4/5 = 8/10"
        ],
        "paper_answer": "4/5 = 8/10",
@@ -1691,7 +1733,7 @@
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
         "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -1706,20 +1748,24 @@
        ],
        "review": false,
        "ccss_label": "4.NF.A.1",
-       "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
-       "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "prompt": "Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.",
+       "form_prompt": "Divide. Write the missing numbers. 2 ÷ (a) ___ = 1. 10 ÷ (b) ___ = 5. Are 2/10 and 1/5 equivalent, Yes or No? (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 2 and ÷ 2",
+       "answer": "2; 2; Yes",
        "accept": [
-        "÷ 2 and ÷ 2"
+        "2; 2; Yes",
+        "2; 2; yes",
+        "2, 2, Yes",
+        "2, 2, yes",
+        "÷ 2; ÷ 2; Yes"
        ],
        "paper_answer": "÷ 2 and ÷ 2",
        "answer_full": "÷ 2 and ÷ 2. Yes.",
        "points": 1,
-       "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1729,7 +1775,7 @@
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
         "url": "/lessons/g4-recognise-equivalent-fractions/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 5",
         "helper": "arrows"
        },
@@ -1771,7 +1817,7 @@
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
         "url": "/lessons/g4-compare-fractions-less-than-1/",
-        "week": "W10",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -1809,7 +1855,7 @@
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
         "url": "/lessons/g4-compare-and-order-fractions-greater-than-1/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -1825,12 +1871,15 @@
        "review": false,
        "ccss_label": "4.NF.B.3",
        "prompt": "Find 3 − 5/7. Use the bars.",
-       "form_prompt": "Find 3 − 5/7. Use the bars.",
+       "form_prompt": "Find 3 − 5/7. Use the bars. 3 − 5/7 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 − 5/7 = 2 2/7",
+       "answer": "2 2/7",
        "accept": [
+        "2 2/7",
+        "16/7",
+        "2 and 2/7",
         "3 − 5/7 = 2 2/7"
        ],
        "paper_answer": "3 − 5/7 = 2 2/7",
@@ -1847,7 +1896,7 @@
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
         "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -1864,13 +1913,15 @@
        "review": false,
        "ccss_label": "4.NF.B.3.b · 4.NF.B.3",
        "prompt": "Complete the sum.",
-       "form_prompt": "Complete the sum. How many do you complete? Type the number.",
+       "form_prompt": "Complete the sum. 1 2/5 = ___ /5 + 2/5",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5",
+        "5/5",
+        "1 2/5 = 5/5 + 2/5"
        ],
        "paper_answer": "1 2/5 = 5/5 + 2/5",
        "answer_full": "1 2/5 = 5/5 + 2/5",
@@ -1886,7 +1937,7 @@
         "id": "G4_Decompose_a_fraction",
         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
         "url": "/lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -1928,7 +1979,7 @@
         "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
         "title": "Subtract from a mixed number - breaking the whole",
         "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1944,12 +1995,15 @@
        "review": false,
        "ccss_label": "4.NF.C.5",
        "prompt": "Find 1/10 + 5/100.",
-       "form_prompt": "Find 1/10 + 5/100.",
+       "form_prompt": "Find 1/10 + 5/100. 1/10 + 5/100 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "10/100 + 5/100 = 15/100",
+       "answer": "15/100",
        "accept": [
+        "15/100",
+        "3/20",
+        "0.15",
         "10/100 + 5/100 = 15/100"
        ],
        "paper_answer": "10/100 + 5/100 = 15/100",
@@ -1966,7 +2020,7 @@
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
         "url": "/lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "pic"
        },
@@ -1983,12 +2037,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W17",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G4_Equivalent_to_a_unit_fraction",
      "title": "Find fractions equivalent to a unit fraction",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "4.NF.A.1"
      ],
@@ -1997,7 +2051,7 @@
     {
      "id": "G4_Equivalent_to_a_non_unit_fraction",
      "title": "Find fractions equivalent to a non-unit fraction",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "4.NF.A.1"
      ],
@@ -2006,7 +2060,7 @@
     {
      "id": "G4_Recognise_equivalent_fractions",
      "title": "Recognize equivalent fractions",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "4.NF.A.1"
      ],
@@ -2015,7 +2069,7 @@
     {
      "id": "G4_Convert_improper_fractions_to_mixed_numbers",
      "title": "Convert improper fractions to mixed numbers",
-     "week": "W10",
+     "week": "W12",
      "codes": [
       "4.NF.B.3"
      ],
@@ -2024,7 +2078,7 @@
     {
      "id": "G4_Convert_mixed_numbers_to_improper_fractions",
      "title": "Convert mixed numbers to improper fractions",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.B.3"
      ],
@@ -2033,7 +2087,7 @@
     {
      "id": "G4_Compare_fractions_less_than_1",
      "title": "Compare fractions less than 1",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.A.2"
      ],
@@ -2042,7 +2096,7 @@
     {
      "id": "G4_Decompose_a_fraction",
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
-     "week": "W11",
+     "week": "W13",
      "codes": [
       "4.NF.B.3.b",
       "4.NF.B.3"
@@ -2052,7 +2106,7 @@
     {
      "id": "G4_Order_fractions_less_than_1",
      "title": "Order fractions less than 1",
-     "week": "W12",
+     "week": "W14",
      "codes": [
       "4.NF.A.2"
      ],
@@ -2061,7 +2115,7 @@
     {
      "id": "G4_Add_subtract_fractions_same_denominator",
      "title": "Add and subtract fractions with the same denominator",
-     "week": "W12",
+     "week": "W14",
      "codes": [
       "4.NF.B.3"
      ],
@@ -2070,7 +2124,7 @@
     {
      "id": "G4_Add_fractions_within_1",
      "title": "Add fractions within 1",
-     "week": "W13",
+     "week": "W15",
      "codes": [
       "4.NF.B.3"
      ],
@@ -2166,25 +2220,25 @@
       "level": "WARN",
       "where": "G4.NF.1 Essential",
       "rule": "sampled",
-      "msg": "\"Find fractions equivalent to a non-unit fraction\" (G4_Equivalent_to_a_non_unit_fraction, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find fractions equivalent to a non-unit fraction\" (G4_Equivalent_to_a_non_unit_fraction, W10) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Essential",
       "rule": "sampled",
-      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W12) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W14) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NF.1 Essential",
       "rule": "sampled",
-      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W13) has no problem that makes an assessment item"
+      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W15) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-a/essential-pre.pdf",
      "key": "g4-fractions-a/essential-pre-key.pdf",
      "pages": 6,
@@ -2199,13 +2253,28 @@
        "review": false,
        "ccss_label": "4.NF.A.1",
        "prompt": "Complete. Show the × arrows.",
-       "form_prompt": "Complete. Show the × arrows. How many do you complete? Type the number.",
+       "form_prompt": "Complete. Show the × arrows. Top arrow: × (a) ___ Bottom arrow: × (b) ___ 1/4 = (c) ___ /12 Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "3; 3; 3",
        "accept": [
-        "3"
+        "3; 3; 3",
+        "3, 3, 3",
+        "3; 3; 3/12",
+        "3, 3, 3/12",
+        "3; × 3; 3",
+        "3, × 3, 3",
+        "3; × 3; 3/12",
+        "3, × 3, 3/12",
+        "× 3; 3; 3",
+        "× 3, 3, 3",
+        "× 3; 3; 3/12",
+        "× 3, 3, 3/12",
+        "× 3; × 3; 3",
+        "× 3, × 3, 3",
+        "× 3; × 3; 3/12",
+        "× 3, × 3, 3/12"
        ],
        "paper_answer": "× 3: 1/4 = 3/12",
        "answer_full": "× 3: 1/4 = 3/12",
@@ -2221,7 +2290,7 @@
         "id": "G4_Equivalent_to_a_unit_fraction",
         "title": "Find fractions equivalent to a unit fraction",
         "url": "/lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "arrows"
        },
@@ -2236,20 +2305,24 @@
        ],
        "review": false,
        "ccss_label": "4.NF.A.1",
-       "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
-       "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "prompt": "Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.",
+       "form_prompt": "Divide. Write the missing numbers. 4 ÷ (a) ___ = 1. 20 ÷ (b) ___ = 5. Are 4/20 and 1/5 equivalent, Yes or No? (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 4 and ÷ 4",
+       "answer": "4; 4; Yes",
        "accept": [
-        "÷ 4 and ÷ 4"
+        "4; 4; Yes",
+        "4; 4; yes",
+        "4, 4, Yes",
+        "4, 4, yes",
+        "÷ 4; ÷ 4; Yes"
        ],
        "paper_answer": "÷ 4 and ÷ 4",
        "answer_full": "÷ 4 and ÷ 4. Yes.",
        "points": 1,
-       "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2259,7 +2332,7 @@
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
         "url": "/lessons/g4-recognise-equivalent-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 5",
         "helper": "arrows"
        },
@@ -2279,13 +2352,16 @@
        "review": false,
        "ccss_label": "4.NF.B.3",
        "prompt": "Convert 31/8 by dividing. Did the denominator change?",
-       "form_prompt": "Convert 31/8 by dividing. Did the denominator change?",
+       "form_prompt": "Convert 31/8 by dividing. Write a mixed number. 31/8 = (a) ___ Did the denominator change? Type Yes or No. (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8",
+       "answer": "3 7/8; No",
        "accept": [
-        "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8"
+        "3 7/8; No",
+        "3 7/8, No",
+        "3 7/8; no",
+        "3 7/8, no"
        ],
        "paper_answer": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8",
        "answer_full": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",
@@ -2301,7 +2377,7 @@
         "id": "G4_Convert_improper_fractions_to_mixed_numbers",
         "title": "Convert improper fractions to mixed numbers",
         "url": "/lessons/g4-convert-improper-fractions-to-mixed-numbers/",
-        "week": "W10",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "by_dividing"
        },
@@ -2339,7 +2415,7 @@
         "id": "G4_Convert_mixed_numbers_to_improper_fractions",
         "title": "Convert mixed numbers to improper fractions",
         "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -2377,7 +2453,7 @@
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
         "url": "/lessons/g4-compare-fractions-less-than-1/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -2394,14 +2470,13 @@
        "review": false,
        "ccss_label": "4.NF.B.3.b · 4.NF.B.3",
        "prompt": "Write 4/6 as a sum in two different ways.",
-       "form_prompt": "Write 4/6 as a sum in two different ways.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Write 4/6 as a sum in two different ways. 4/6 = ___ + ___ and 4/6 = ___ + ___ + ___ (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+       "answer": "1",
        "accept": [
-        "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
-        "for example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6"
+        "1"
        ],
        "paper_answer": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
        "answer_full": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
@@ -2417,7 +2492,7 @@
         "id": "G4_Decompose_a_fraction",
         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
         "url": "/lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "col"
        },
@@ -2437,9 +2512,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "15/9 = 1 6/9",
+       "answer": "1 6/9",
        "accept": [
-        "15/9 = 1 6/9"
+        "1 6/9",
+        "1 2/3",
+        "15/9 = 1 6/9",
+        "15/9 = 1 2/3",
+        "1 and 6/9",
+        "1 and 2/3"
        ],
        "paper_answer": "15/9 = 1 6/9",
        "answer_full": "15/9 = 1 6/9",
@@ -2455,7 +2535,7 @@
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
         "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "week": "W12",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "xeq"
        },
@@ -2471,12 +2551,15 @@
        "review": false,
        "ccss_label": "4.NF.C.5",
        "prompt": "Find 1/10 + 8/100.",
-       "form_prompt": "Find 1/10 + 8/100.",
+       "form_prompt": "Find 1/10 + 8/100. 1/10 + 8/100 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "10/100 + 8/100 = 18/100",
+       "answer": "18/100",
        "accept": [
+        "18/100",
+        "9/50",
+        "0.18",
         "10/100 + 8/100 = 18/100"
        ],
        "paper_answer": "10/100 + 8/100 = 18/100",
@@ -2508,7 +2591,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-a/essential-post.pdf",
      "key": "g4-fractions-a/essential-post-key.pdf",
      "pages": 2,
@@ -2523,13 +2606,24 @@
        "review": false,
        "ccss_label": "4.NF.A.1",
        "prompt": "Use the bars. Write a fraction equivalent to 1/3.",
-       "form_prompt": "Use the bars. Write a fraction equivalent to 1/3.",
+       "form_prompt": "Use the bars. Write a fraction equivalent to 1/3. 1/3 = ___ Type the fraction.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/3 = 4/12",
+       "answer": "4/12",
        "accept": [
-        "1/3 = 4/12"
+        "4/12",
+        "2/6",
+        "3/9",
+        "5/15",
+        "6/18",
+        "7/21",
+        "8/24",
+        "9/27",
+        "10/30",
+        "1/3 = 4/12",
+        "1/3 = 2/6",
+        "1/3 = 3/9"
        ],
        "paper_answer": "1/3 = 4/12",
        "answer_full": "1/3 = 4/12 (accept any equivalent, such as 2/6 or 3/9)",
@@ -2545,7 +2639,7 @@
         "id": "G4_Equivalent_to_a_unit_fraction",
         "title": "Find fractions equivalent to a unit fraction",
         "url": "/lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -2560,20 +2654,24 @@
        ],
        "review": false,
        "ccss_label": "4.NF.A.1",
-       "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
-       "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "prompt": "Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.",
+       "form_prompt": "Divide. Write the missing numbers. 2 ÷ (a) ___ = 1. 10 ÷ (b) ___ = 5. Are 2/10 and 1/5 equivalent, Yes or No? (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 2 and ÷ 2",
+       "answer": "2; 2; Yes",
        "accept": [
-        "÷ 2 and ÷ 2"
+        "2; 2; Yes",
+        "2; 2; yes",
+        "2, 2, Yes",
+        "2, 2, yes",
+        "÷ 2; ÷ 2; Yes"
        ],
        "paper_answer": "÷ 2 and ÷ 2",
        "answer_full": "÷ 2 and ÷ 2. Yes.",
        "points": 1,
-       "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide. Write the missing numbers. Are the fractions equivalent? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2583,7 +2681,7 @@
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
         "url": "/lessons/g4-recognise-equivalent-fractions/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 5",
         "helper": "arrows"
        },
@@ -2625,7 +2723,7 @@
         "id": "G4_Convert_improper_fractions_to_mixed_numbers",
         "title": "Convert improper fractions to mixed numbers",
         "url": "/lessons/g4-convert-improper-fractions-to-mixed-numbers/",
-        "week": "W10",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -2663,7 +2761,7 @@
         "id": "G4_Convert_mixed_numbers_to_improper_fractions",
         "title": "Convert mixed numbers to improper fractions",
         "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
-        "week": "W11",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -2701,7 +2799,7 @@
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
         "url": "/lessons/g4-compare-fractions-less-than-1/",
-        "week": "W11",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -2718,13 +2816,15 @@
        "review": false,
        "ccss_label": "4.NF.B.3.b · 4.NF.B.3",
        "prompt": "Complete the sum.",
-       "form_prompt": "Complete the sum. How many do you complete? Type the number.",
+       "form_prompt": "Complete the sum. 1 2/5 = ___ /5 + 2/5",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5",
+        "5/5",
+        "1 2/5 = 5/5 + 2/5"
        ],
        "paper_answer": "1 2/5 = 5/5 + 2/5",
        "answer_full": "1 2/5 = 5/5 + 2/5",
@@ -2740,7 +2840,7 @@
         "id": "G4_Decompose_a_fraction",
         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
         "url": "/lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
-        "week": "W11",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -2756,12 +2856,15 @@
        "review": false,
        "ccss_label": "4.NF.B.3",
        "prompt": "Find 3 − 5/7. Use the bars.",
-       "form_prompt": "Find 3 − 5/7. Use the bars.",
+       "form_prompt": "Find 3 − 5/7. Use the bars. 3 − 5/7 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 − 5/7 = 2 2/7",
+       "answer": "2 2/7",
        "accept": [
+        "2 2/7",
+        "16/7",
+        "2 and 2/7",
         "3 − 5/7 = 2 2/7"
        ],
        "paper_answer": "3 − 5/7 = 2 2/7",
@@ -2778,7 +2881,7 @@
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
         "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "week": "W12",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "col"
        },
@@ -2794,12 +2897,15 @@
        "review": false,
        "ccss_label": "4.NF.C.5",
        "prompt": "Find 1/10 + 5/100.",
-       "form_prompt": "Find 1/10 + 5/100.",
+       "form_prompt": "Find 1/10 + 5/100. 1/10 + 5/100 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "10/100 + 5/100 = 15/100",
+       "answer": "15/100",
        "accept": [
+        "15/100",
+        "3/20",
+        "0.15",
         "10/100 + 5/100 = 15/100"
        ],
        "paper_answer": "10/100 + 5/100 = 15/100",
@@ -3017,13 +3123,13 @@
     "review": false,
     "ccss_label": "1.G.A.3",
     "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-    "form": "rephrased",
-    "kind": "text",
+    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "middle",
+    "answer": "1",
     "accept": [
-     "middle"
+     "1"
     ],
     "paper_answer": "A line down the middle, across the middle or corner to corner",
     "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -3142,20 +3248,19 @@
     ],
     "review": false,
     "ccss_label": "2.G.A.3",
-    "prompt": "All 3 parts are shaded. Complete.",
-    "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "prompt": "All the parts are shaded. Complete.",
+    "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "3",
     "accept": [
-     "1"
+     "3"
     ],
     "paper_answer": "3 thirds = 1 whole",
     "answer_full": "3 thirds = 1 whole",
     "points": 1,
-    "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "___ thirds = 1 whole",
     "scoring": "auto",
@@ -3226,13 +3331,16 @@
     "review": false,
     "ccss_label": "3.NF.A.3.B",
     "prompt": "Use the fraction wall to complete the family.",
-    "form_prompt": "Use the fraction wall to complete the family.",
+    "form_prompt": "Use the fraction wall to complete the family. 1/2 = (a) ___/4 = (b) ___/8 Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "1/2 = 2/4 = 4/8",
+    "answer": "2; 4",
     "accept": [
-     "1/2 = 2/4 = 4/8"
+     "2; 4",
+     "2/4; 4/8",
+     "2, 4",
+     "2/4, 4/8"
     ],
     "paper_answer": "1/2 = 2/4 = 4/8",
     "answer_full": "1/2 = 2/4 = 4/8",
@@ -3268,12 +3376,13 @@
     "review": false,
     "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
     "prompt": "Find how many wholes.",
-    "form_prompt": "Find how many wholes.",
+    "form_prompt": "Find how many wholes. 12/2 = (a) ___ wholes, 12/4 = (b) ___ wholes, 12/6 = (c) ___ wholes. Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "6, 3, 2",
+    "answer": "6; 3; 2",
     "accept": [
+     "6; 3; 2",
      "6, 3, 2"
     ],
     "paper_answer": "6, 3, 2",
@@ -3355,13 +3464,14 @@
     "review": false,
     "ccss_label": "3.NF.A.2",
     "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-    "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
+    "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are (a) ___ equal intervals. Each interval is (b) ___ (type a fraction with a /). Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "4 equal intervals",
+    "answer": "4; 1/4",
     "accept": [
-     "4 equal intervals"
+     "4; 1/4",
+     "4, 1/4"
     ],
     "paper_answer": "4 equal intervals",
     "answer_full": "4 equal intervals. Each interval is 1/4.",

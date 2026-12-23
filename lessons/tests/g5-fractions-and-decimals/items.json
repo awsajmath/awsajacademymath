@@ -93,7 +93,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-and-decimals/standard-pre.pdf",
      "key": "g5-fractions-and-decimals/standard-pre-key.pdf",
      "pages": 4,
@@ -112,8 +112,17 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "274/1000 = 0.274",
+       "answer": "274; 0.274",
        "accept": [
+        "274; 0.274",
+        "274, 0.274",
+        "274; .274",
+        "274, .274",
+        "274/1000; 0.274",
+        "274/1000, 0.274",
+        "274 and 0.274",
+        "274 and .274",
+        "274/1000 and 0.274",
         "274/1000 = 0.274"
        ],
        "paper_answer": "274/1000 = 0.274",
@@ -185,13 +194,24 @@
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 3 ÷ 9 = (a) ___ 6 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3/9",
+       "answer": "3/9; 6/10",
        "accept": [
-        "3/9"
+        "3/9; 6/10",
+        "3/9, 6/10",
+        "1/3; 6/10",
+        "1/3, 6/10",
+        "3/9; 3/5",
+        "3/9, 3/5",
+        "1/3; 3/5",
+        "1/3, 3/5",
+        "3/9 and 6/10",
+        "1/3 and 6/10",
+        "3/9 and 3/5",
+        "1/3 and 3/5"
        ],
        "paper_answer": "3/9",
        "answer_full": "3/9. 6/10.",
@@ -200,7 +220,7 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank / 6 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "3 ÷ 9 = ___ / 6 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-pre-3.png",
        "source_lesson": {
@@ -260,7 +280,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-and-decimals/standard-post.pdf",
      "key": "g5-fractions-and-decimals/standard-post-key.pdf",
      "pages": 2,
@@ -279,9 +299,24 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.44",
+       "answer": "60; 0.6; 44; 0.44",
        "accept": [
-        "0.44"
+        "60; 0.6; 44; 0.44",
+        "60, 0.6, 44, 0.44",
+        "60; 0.60; 44; 0.44",
+        "60, 0.60, 44, 0.44",
+        "60; .6; 44; .44",
+        "60, .6, 44, .44",
+        "60; .60; 44; .44",
+        "60, .60, 44, .44",
+        "60/100; 0.6; 44/100; 0.44",
+        "60/100, 0.6, 44/100, 0.44",
+        "60/100; 0.60; 44/100; 0.44",
+        "60/100, 0.60, 44/100, 0.44",
+        "60/100; .6; 44/100; .44",
+        "60/100, .6, 44/100, .44",
+        "60/100; .60; 44/100; .44",
+        "60/100, .60, 44/100, .44"
        ],
        "paper_answer": "0.44",
        "answer_full": "60/100 = 0.6. 44/100 = 0.44.",
@@ -322,11 +357,10 @@
         "c) 7/5",
         "d) 75/10"
        ],
-       "answer": "a) 3/4 and b) 75/100",
+       "answer": "a) 3/4; b) 75/100",
        "accept": [
-        "a) 3/4 and b) 75/100",
-        "a",
-        "3/4 and b) 75/100"
+        "a) 3/4",
+        "b) 75/100"
        ],
        "paper_answer": "a) 3/4 and b) 75/100",
        "answer_full": "a) 3/4 and b) 75/100",
@@ -347,7 +381,8 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G5_NF_3-standard-post-3",
@@ -358,13 +393,18 @@
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/9",
+       "answer": "4/9; 5/10",
        "accept": [
-        "4/9"
+        "4/9; 5/10",
+        "4/9, 5/10",
+        "4/9; 1/2",
+        "4/9, 1/2",
+        "4/9 and 5/10",
+        "4/9 and 1/2"
        ],
        "paper_answer": "4/9",
        "answer_full": "4/9. 5/10.",
@@ -373,7 +413,7 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-post-3.png",
        "source_lesson": {
@@ -440,7 +480,7 @@
     {
      "id": "G5_Decimal_and_fraction_equivalents",
      "title": "Decimal and fraction equivalents",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "5.NF.B.3",
       "4.NF.C.6"
@@ -450,7 +490,7 @@
     {
      "id": "G5_Fractions_as_division",
      "title": "Fractions as division",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "5.NF.B.3"
      ],
@@ -501,7 +541,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-and-decimals/priority-pre.pdf",
      "key": "g5-fractions-and-decimals/priority-pre-key.pdf",
      "pages": 4,
@@ -520,8 +560,17 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "274/1000 = 0.274",
+       "answer": "274; 0.274",
        "accept": [
+        "274; 0.274",
+        "274, 0.274",
+        "274; .274",
+        "274, .274",
+        "274/1000; 0.274",
+        "274/1000, 0.274",
+        "274 and 0.274",
+        "274 and .274",
+        "274/1000 and 0.274",
         "274/1000 = 0.274"
        ],
        "paper_answer": "274/1000 = 0.274",
@@ -538,7 +587,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -577,7 +626,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -593,13 +642,24 @@
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 3 ÷ 9 = (a) ___ 6 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3/9",
+       "answer": "3/9; 6/10",
        "accept": [
-        "3/9"
+        "3/9; 6/10",
+        "3/9, 6/10",
+        "1/3; 6/10",
+        "1/3, 6/10",
+        "3/9; 3/5",
+        "3/9, 3/5",
+        "1/3; 3/5",
+        "1/3, 3/5",
+        "3/9 and 6/10",
+        "1/3 and 6/10",
+        "3/9 and 3/5",
+        "1/3 and 3/5"
        ],
        "paper_answer": "3/9",
        "answer_full": "3/9. 6/10.",
@@ -608,14 +668,14 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank / 6 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "3 ÷ 9 = ___ / 6 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -656,7 +716,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 3",
         "helper": "sdiv"
        },
@@ -668,7 +728,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-and-decimals/priority-post.pdf",
      "key": "g5-fractions-and-decimals/priority-post-key.pdf",
      "pages": 2,
@@ -687,9 +747,24 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.44",
+       "answer": "60; 0.6; 44; 0.44",
        "accept": [
-        "0.44"
+        "60; 0.6; 44; 0.44",
+        "60, 0.6, 44, 0.44",
+        "60; 0.60; 44; 0.44",
+        "60, 0.60, 44, 0.44",
+        "60; .6; 44; .44",
+        "60, .6, 44, .44",
+        "60; .60; 44; .44",
+        "60, .60, 44, .44",
+        "60/100; 0.6; 44/100; 0.44",
+        "60/100, 0.6, 44/100, 0.44",
+        "60/100; 0.60; 44/100; 0.44",
+        "60/100, 0.60, 44/100, 0.44",
+        "60/100; .6; 44/100; .44",
+        "60/100, .6, 44/100, .44",
+        "60/100; .60; 44/100; .44",
+        "60/100, .60, 44/100, .44"
        ],
        "paper_answer": "0.44",
        "answer_full": "60/100 = 0.6. 44/100 = 0.44.",
@@ -705,7 +780,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -730,11 +805,10 @@
         "c) 7/5",
         "d) 75/10"
        ],
-       "answer": "a) 3/4 and b) 75/100",
+       "answer": "a) 3/4; b) 75/100",
        "accept": [
-        "a) 3/4 and b) 75/100",
-        "a",
-        "3/4 and b) 75/100"
+        "a) 3/4",
+        "b) 75/100"
        ],
        "paper_answer": "a) 3/4 and b) 75/100",
        "answer_full": "a) 3/4 and b) 75/100",
@@ -750,12 +824,13 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G5_NF_3-priority-post-3",
@@ -766,13 +841,18 @@
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/9",
+       "answer": "4/9; 5/10",
        "accept": [
-        "4/9"
+        "4/9; 5/10",
+        "4/9, 5/10",
+        "4/9; 1/2",
+        "4/9, 1/2",
+        "4/9 and 5/10",
+        "4/9 and 1/2"
        ],
        "paper_answer": "4/9",
        "answer_full": "4/9. 5/10.",
@@ -781,14 +861,14 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -829,7 +909,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": "sdiv"
        },
@@ -843,12 +923,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W16",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "G5_Decimal_and_fraction_equivalents",
      "title": "Decimal and fraction equivalents",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "5.NF.B.3",
       "4.NF.C.6"
@@ -858,7 +938,7 @@
     {
      "id": "G5_Fractions_as_division",
      "title": "Fractions as division",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "5.NF.B.3"
      ],
@@ -909,7 +989,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-and-decimals/essential-pre.pdf",
      "key": "g5-fractions-and-decimals/essential-pre-key.pdf",
      "pages": 4,
@@ -928,8 +1008,17 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "274/1000 = 0.274",
+       "answer": "274; 0.274",
        "accept": [
+        "274; 0.274",
+        "274, 0.274",
+        "274; .274",
+        "274, .274",
+        "274/1000; 0.274",
+        "274/1000, 0.274",
+        "274 and 0.274",
+        "274 and .274",
+        "274/1000 and 0.274",
         "274/1000 = 0.274"
        ],
        "paper_answer": "274/1000 = 0.274",
@@ -946,7 +1035,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -985,7 +1074,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1001,13 +1090,24 @@
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 3 ÷ 9 = (a) ___ 6 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3/9",
+       "answer": "3/9; 6/10",
        "accept": [
-        "3/9"
+        "3/9; 6/10",
+        "3/9, 6/10",
+        "1/3; 6/10",
+        "1/3, 6/10",
+        "3/9; 3/5",
+        "3/9, 3/5",
+        "1/3; 3/5",
+        "1/3, 3/5",
+        "3/9 and 6/10",
+        "1/3 and 6/10",
+        "3/9 and 3/5",
+        "1/3 and 3/5"
        ],
        "paper_answer": "3/9",
        "answer_full": "3/9. 6/10.",
@@ -1016,14 +1116,14 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank / 6 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "3 ÷ 9 = ___ / 6 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1064,7 +1164,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "sdiv"
        },
@@ -1076,7 +1176,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-and-decimals/essential-post.pdf",
      "key": "g5-fractions-and-decimals/essential-post-key.pdf",
      "pages": 2,
@@ -1095,9 +1195,24 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.44",
+       "answer": "60; 0.6; 44; 0.44",
        "accept": [
-        "0.44"
+        "60; 0.6; 44; 0.44",
+        "60, 0.6, 44, 0.44",
+        "60; 0.60; 44; 0.44",
+        "60, 0.60, 44, 0.44",
+        "60; .6; 44; .44",
+        "60, .6, 44, .44",
+        "60; .60; 44; .44",
+        "60, .60, 44, .44",
+        "60/100; 0.6; 44/100; 0.44",
+        "60/100, 0.6, 44/100, 0.44",
+        "60/100; 0.60; 44/100; 0.44",
+        "60/100, 0.60, 44/100, 0.44",
+        "60/100; .6; 44/100; .44",
+        "60/100, .6, 44/100, .44",
+        "60/100; .60; 44/100; .44",
+        "60/100, .60, 44/100, .44"
        ],
        "paper_answer": "0.44",
        "answer_full": "60/100 = 0.6. 44/100 = 0.44.",
@@ -1113,7 +1228,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1138,11 +1253,10 @@
         "c) 7/5",
         "d) 75/10"
        ],
-       "answer": "a) 3/4 and b) 75/100",
+       "answer": "a) 3/4; b) 75/100",
        "accept": [
-        "a) 3/4 and b) 75/100",
-        "a",
-        "3/4 and b) 75/100"
+        "a) 3/4",
+        "b) 75/100"
        ],
        "paper_answer": "a) 3/4 and b) 75/100",
        "answer_full": "a) 3/4 and b) 75/100",
@@ -1158,12 +1272,13 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G5_NF_3-essential-post-3",
@@ -1174,13 +1289,18 @@
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/9",
+       "answer": "4/9; 5/10",
        "accept": [
-        "4/9"
+        "4/9; 5/10",
+        "4/9, 5/10",
+        "4/9; 1/2",
+        "4/9, 1/2",
+        "4/9 and 5/10",
+        "4/9 and 1/2"
        ],
        "paper_answer": "4/9",
        "answer_full": "4/9. 5/10.",
@@ -1189,14 +1309,14 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1237,7 +1357,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 4",
         "helper": "sdiv"
        },
@@ -1366,20 +1486,19 @@
     ],
     "review": false,
     "ccss_label": "2.G.A.3",
-    "prompt": "All 3 parts are shaded. Complete.",
-    "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "prompt": "All the parts are shaded. Complete.",
+    "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "3",
     "accept": [
-     "1"
+     "3"
     ],
     "paper_answer": "3 thirds = 1 whole",
     "answer_full": "3 thirds = 1 whole",
     "points": 1,
-    "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "___ thirds = 1 whole",
     "scoring": "auto",
@@ -1450,13 +1569,16 @@
     "review": false,
     "ccss_label": "3.NF.A.3.B",
     "prompt": "Use the fraction wall to complete the family.",
-    "form_prompt": "Use the fraction wall to complete the family.",
+    "form_prompt": "Use the fraction wall to complete the family. 1/2 = (a) ___/4 = (b) ___/8 Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "1/2 = 2/4 = 4/8",
+    "answer": "2; 4",
     "accept": [
-     "1/2 = 2/4 = 4/8"
+     "2; 4",
+     "2/4; 4/8",
+     "2, 4",
+     "2/4, 4/8"
     ],
     "paper_answer": "1/2 = 2/4 = 4/8",
     "answer_full": "1/2 = 2/4 = 4/8",
@@ -1492,12 +1614,13 @@
     "review": false,
     "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
     "prompt": "Find how many wholes.",
-    "form_prompt": "Find how many wholes.",
+    "form_prompt": "Find how many wholes. 12/2 = (a) ___ wholes, 12/4 = (b) ___ wholes, 12/6 = (c) ___ wholes. Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "6, 3, 2",
+    "answer": "6; 3; 2",
     "accept": [
+     "6; 3; 2",
      "6, 3, 2"
     ],
     "paper_answer": "6, 3, 2",
@@ -1574,13 +1697,16 @@
     "review": false,
     "ccss_label": "4.NF.B.3",
     "prompt": "Convert 31/8 by dividing. Did the denominator change?",
-    "form_prompt": "Convert 31/8 by dividing. Did the denominator change?",
+    "form_prompt": "Convert 31/8 by dividing. Write a mixed number. 31/8 = (a) ___ Did the denominator change? Type Yes or No. (b) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8",
+    "answer": "3 7/8; No",
     "accept": [
-     "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8"
+     "3 7/8; No",
+     "3 7/8, No",
+     "3 7/8; no",
+     "3 7/8, no"
     ],
     "paper_answer": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8",
     "answer_full": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",

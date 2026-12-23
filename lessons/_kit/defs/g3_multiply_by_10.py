@@ -34,7 +34,7 @@ L = dict(
              slide="What time does the clock show?", strand="Time", when="last term"),
     ],
     prereq=[
-        dict(q=f'Count the tens.<div class="vis">{tens_rods(5, s=12)}</div>{big(BOX)}', a="50", slide="5 tens = ___"),
+        dict(q=f'Count in 10s.<div class="vis">{tens_rods(5, s=12)}</div>{big("5 tens = " + BOX)}', a="50", slide="5 tens = ___"),
         dict(q=f'Count in 10s.<div class="vis">{track(["40", "50", None], fs=30, ch=84, minw=84)}</div>', a="60", slide="Count in 10s: 40, 50, ___", calc=False),
         dict(q=f'What is the 4 worth in 142? Circle.{choices(["4", "40", "400"])}', a="40", slide="What is the 4 worth in 142?"),
     ],
@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="Complete.", svg=strip([10] * 7), work=big(f"7 × 10 = {BOX}"), a="70", calc=False),
         dict(prompt="Draw the counters after × 10. Complete.", svg=pvx(35, 10, after=False), work=big(f"35 × 10 = {BOX}"), a="350", calc=False),
         dict(prompt="Multiply. Use 7 × 6 = 42.", svg=vcol("70", "6", heads="HTO"), work="", a="420 (7 tens × 6 = 42 tens)"),
-        dict(prompt="Tiny says, “45 × 10 = 4,500.” Is Tiny right?", svg="", work=choices(["Yes", "No"]) + big(f"45 × 10 = {BOX}"), a="No. 45 × 10 = 450."),
+        dict(prompt="Dalal says, “45 × 10 = 4,500.” Is Dalal right?", svg="", work=choices(["Yes", "No"]) + big(f"45 × 10 = {BOX}"), a="No. 45 × 10 = 450."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete.", svg="", work=big(f"4 × 10 = {BOX}") + big(f"10 × 6 = {BOX}") + big(f"9 × 10 = {BOX}"), a="40, 60, 90"),
@@ -63,7 +63,7 @@ L = dict(
         dict(stars=2, prompt="Write the missing numbers.", svg="", work=big(f"{BOX} × 10 = 140") + big(f"10 × {BOX} = 670"), a="14, 67"),
         dict(stars=2, multistep=False, prompt="Omar reads 7 books. Each book has 40 pages. How many pages does Omar read?", svg="", work=big(f"{BOX} pages"), a="280 pages"),
         dict(stars=3, prompt="Sara runs 30 m. She runs it 6 times. How many meters does she run?", svg="", work=big(f"{BOX} m"), a="180 m"),
-        dict(stars=3, multistep=True, work="", prompt="Eva walks 60 m to school. Ben walks 10 times as far. How much farther does Ben walk than Eva?",
+        dict(stars=3, multistep=True, work="", prompt="Eman walks 60 m to school. Bilal walks 10 times as far. How much farther does Bilal walk than Eman?",
              svg="", a="600 − 60 = 540 m"),
     ],
     exit=[
@@ -135,8 +135,8 @@ SUP = {
                 "“To undo × 10, move each digit 1 place right.”", "Check: 14 × 10 = 140?", PV(140)),
               S(["Make 6 groups of 3 ten rods: 18 tens.", "18 tens = 180."], ["Draw 6 bars of 30.", "Write 6 × 3 = 18, so 6 × 30 = 180."], "“6 times 3 tens is 18 tens.”",
                 "Count in 30s: 30, 60, 90 ...", COL(30, 6)),
-              S(["Make Eva's 60 with 6 rods.", "Ben walks 10 times as far: swap each rod for a hundred flat: 600.", "Take 60 from 600: 540."], ["Draw 1 bar for Eva (60) and a long bar for Ben (600).", "Find the difference."],
-                "“Step 1: × 10. Step 2: how much farther: subtract.”", "Use a number line from 60 to 600.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}])],
+              S(["Make Eman's 60 with 6 rods.", "Bilal walks 10 times as far: swap each rod for a hundred flat: 600.", "Take 60 from 600: 540."], ["Draw 1 bar for Eman (60) and a long bar for Bilal (600).", "Find the difference."],
+                "“Step 1: × 10. Step 2: how much farther: subtract.”", "Use a number line from 60 to 600.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Bilal", "value": 600}, {"label": "Eman", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}])],
     "exit": [X10(26), TF_(50, 4)],
 }
 
@@ -179,10 +179,10 @@ _NOTES = {
              steps=["Ones: 0 × 6 = 0.", "Tens: 7 × 6 = 42 tens.", "Write 420."],
              ell="Frame: “7 × 6 = 42, so 70 × 6 = ___.”", tier2="Multiplication chart: read down the 6s column to 42.",
              watch="Writing 42. Response: “42 TENS.”", tools=COL(70, 6)),
-        dict(intro="In this problem we check Tiny's answer.", point="× 10 moves each digit 1 place, not 2: 45 × 10 = 450.",
+        dict(intro="In this problem we check Dalal's answer.", point="× 10 moves each digit 1 place, not 2: 45 × 10 = 450.",
              steps=["Put 45 in a chart.", "Move each digit 1 place left.", "Read 450. Circle No."],
-             ell="Frame: “Tiny is wrong. 45 × 10 = ___.”", tier2="Build 45 with counters and swap.",
-             watch="Agreeing with Tiny. Response: “4,500 is 45 × 100. How many places for × 10?”", tools=PV(45)),
+             ell="Frame: “Dalal is wrong. 45 × 10 = ___.”", tier2="Build 45 with counters and swap.",
+             watch="Agreeing with Dalal. Response: “4,500 is 45 × 100. How many places for × 10?”", tools=PV(45)),
     ],
     "youdo": [
         dict(intro="Multiply by 10.", point="A 1-digit number × 10 is that many tens.",
@@ -213,11 +213,11 @@ _NOTES = {
              steps=["6 groups of 30.", "6 × 3 = 18.", "18 tens = 180 m."],
              tell="“Write the unit: m.”", ell="Frame: “Sara runs ___ m.”",
              tier2="Draw 6 bars of 30.", watch="Writing 36. Response: “6 GROUPS of 30.”", reveals="Uses tens facts in context.", tools=COL(30, 6)),
-        dict(intro="Solve the two-step problem.", point="Ben walks 60 × 10 = 600 m. Then compare: 600 − 60 = 540 m farther.",
-             steps=["Ben: 60 × 10 = 600 m.", "Compare: 600 − 60.", "540 m farther."],
+        dict(intro="Solve the two-step problem.", point="Bilal walks 60 × 10 = 600 m. Then compare: 600 − 60 = 540 m farther.",
+             steps=["Bilal: 60 × 10 = 600 m.", "Compare: 600 − 60.", "540 m farther."],
              tell="“Two steps: multiply, then subtract.”", ell="Pre-teach “10 times as far” and “farther”.",
-             tier2="Draw a bar for Eva and 10 bars for Ben.", watch="Stopping at 600. Response: “How much FARTHER? Subtract.”",
-             reveals="Solves a two-step problem with × 10.", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}]),
+             tier2="Draw a bar for Eman and 10 bars for Bilal.", watch="Stopping at 600. Response: “How much FARTHER? Subtract.”",
+             reveals="Solves a two-step problem with × 10.", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Bilal", "value": 600}, {"label": "Eman", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}]),
     ],
     "exit": [
         dict(intro="In this problem we multiply 26 by 10.", point="Every digit moves 1 place to the left: 2 tens become 2 hundreds, 6 ones become 6 tens, 0 holds the ones: 260.",
@@ -299,7 +299,7 @@ set_best(L, {
         [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "31"}, {"k": "pvslide", "n": 31, "op": "×", "by": 10}, {"k": "base10", "a": 31, "op": "show", "cols": ["T", "O"]}],
         [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "140"}, {"k": "base10", "a": 140, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 140, "split": True}],
         [{"k": "equalgroups", "groups": 6, "each": 30, "total": "?", "answer": 180}, {"k": "column", "op": "x", "a": "30", "b": "6", "mode": "steps"}, {"k": "areamodel", "a": 30, "b": 6, "split": "place"}],
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}, {"k": "barbuilder", "story": "Eva walks 60 m to school. Ben walks 10 times as far. How much farther does Ben walk than Eva?", "target": {"mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}}, {"k": "column", "op": "-", "a": 600, "b": 60, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Bilal", "value": 600}, {"label": "Eman", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}, {"k": "barbuilder", "story": "Eman walks 60 m to school. Bilal walks 10 times as far. How much farther does Bilal walk than Eman?", "target": {"mode": "compare", "bars": [{"label": "Bilal", "value": 600}, {"label": "Eman", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}}, {"k": "column", "op": "-", "a": 600, "b": 60, "mode": "steps"}],
     ],
     "exit": [
         [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "26"}, {"k": "pvslide", "n": 26, "op": "×", "by": 10}, {"k": "base10", "a": 26, "op": "show", "cols": ["T", "O"]}],
@@ -337,7 +337,7 @@ set_support_tools(L, {
         ({"k": "base10", "a": 31, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "31"}),
         ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "140"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "140"}),
         ({"k": "equalgroups", "groups": 6, "each": 30, "total": "?", "answer": 180}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 6, "each": 30, "answer": 180}),
-        ({"k": "base10", "a": 600, "b": 60, "op": "-", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}),
+        ({"k": "base10", "a": 600, "b": 60, "op": "-", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Bilal", "value": 600}, {"label": "Eman", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}),
     ],
     "exit": [
         ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "26"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "26"}),
@@ -352,4 +352,4 @@ _clocks(L)
 # ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve; a Times as many bar for step 1 ----------
 import defs._wordprob as WP  # noqa: E402
 WP.rcdws(L, {}, {("youdo", 7): dict(steps=WP.two("g3", "60 m and 10 times", "Times as many", "60 × 10 = 600", "Compare", "600 − 60 = 540", "Point to the gap."))})
-WP.put_pic(L["youdo"][7], WP.bar_svg("Times as many", 10, 60, "?", ("Eva", "Ben")))
+WP.put_pic(L["youdo"][7], WP.bar_svg("Times as many", 10, 60, "?", ("Eman", "Bilal")))

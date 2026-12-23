@@ -47,10 +47,10 @@ L = dict(
              work=eq("Estimate: {S} + {S} = {S}") + eqn("Exact: 119 + 486 = {B}"),
              a="119 is close to 100, 486 is close to 500 · 100 + 500 = 600 · Exact: 605 · 605 is close to 600, so it is sensible",
              notes="SAY: '119. Is it closer to 100 or 200?' Point to the red halfway mark. '100.' '486 is past halfway: 500.' '100 + 500 = 600. The answer is about 600.' Then column: 15 ones, exchange; 10 tens, exchange; 6 hundreds. 605. ASK: 'Is 605 close to 600? So is it sensible?'"),
-        dict(prompt="Tiny says 547 − 22 = 327. Use an estimate to check.", svg=speech("Tiny", "547 − 22 = 327", 260),
+        dict(prompt="Reem says 547 − 22 = 327. Use an estimate to check.", svg=speech("Reem", "547 − 22 = 327", 260),
              work=eq("Estimate: {S} − {S} = {S}") + frame("Is 327 sensible? " + pick("Yes", "No")) + eqn("Exact: 547 − 22 = {B}"),
-             a="550 − 20 = 530 · 327 is far from 530, so it is not sensible · Tiny took away 220 · Exact: 525",
-             notes="SAY: '547 is close to 550. 22 is close to 20. 550 − 20 = 530.' '327 is a long way from 530. Something is wrong.' ASK: 'What did Tiny do?' (wrote 22 under the hundreds and tens). Column: 7 − 2 = 5, 4 − 2 = 2, 5: 525. 'Close to 530: sensible.'"),
+             a="550 − 20 = 530 · 327 is far from 530, so it is not sensible · Reem took away 220 · Exact: 525",
+             notes="SAY: '547 is close to 550. 22 is close to 20. 550 − 20 = 530.' '327 is a long way from 530. Something is wrong.' ASK: 'What did Reem do?' (wrote 22 under the hundreds and tens). Column: 7 − 2 = 5, 4 − 2 = 2, 5: 525. 'Close to 530: sensible.'"),
     ],
     wedo=[
         dict(prompt="Estimate 604 + 38.", work=eq("604 is close to {S}. 38 is close to {S}.") + eq("Estimate: {S} + {S} = {S}"),
@@ -108,14 +108,14 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>estimate</b> = a number close to the answer</li><li><b>closer to</b> = nearer on the number line</li><li><b>about</b> = close to, not exact</li></ul>
 <h4>Teacher words</h4><ul><li>“Which hundred is it closer to?”</li><li>“What is your estimate?”</li><li>“Is your answer close to your estimate? Is it sensible?”</li></ul>
 <h4>Routine</h4><p>Find the close number for each, work out the estimate, work out the exact answer, compare the two.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>119 + 486: two number lines, estimate 600, exact 605.</li><li>Tiny's answer 327: the estimate 530 shows it is not sensible.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>119 + 486: two number lines, estimate 600, exact 605.</li><li>Reem's answer 327: the estimate 530 shows it is not sensible.</li></ol>
 <h4>Watch for</h4><ul><li><b>Rounding by the first digit only (486 to 400):</b> “Look at the line. Is 486 past halfway?”</li><li><b>Changing 22 to 0:</b> “22 is close to 20. Keep the tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A gives the close number for the first number, B for the second, both say the estimate; swap.</p>
 <h4>Watch for</h4><ul><li><b>38 to 0 in 604 + 38:</b> “38 is close to 40. Keep the tens.”</li><li><b>Bus problem: “Yes, 60 fits”:</b> “The estimate is right at the limit. Work it out exactly.”</li></ul>
 <h4>If stuck</h4><p>Draw a number line for each number with the hundreds at the ends and the halfway mark in red.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep number lines on the tables. Exact calculations have grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the close hundred, estimate, compare. Leave the ★★★ juice and money problems until estimates are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>806 − 291: about 500. Shows: finds the close hundreds.</li><li>492 + 39: 500 + 40 = 540 (accept 490 + 40 = 530); exact 531. Shows: keeps the 2-digit number (39 is close to 40, not 0), then checks.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>806 − 291: about 500. Shows: finds the close hundreds.</li></ul>
 <h4>Show call</h4><p>Show a student's 286 + 315 = 501. “Estimate: 300 + 300 = 600. Is 501 sensible?” (No; exact 601: the last exchange was lost.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is close to ___, so the answer is about ___.” “My answer is / is not close to my estimate, so it is / is not sensible.”</p><h4>Support</h4><p>Number lines with hundreds marked, a hundred square and place value charts.</p>""",
@@ -146,7 +146,7 @@ for p, g in zip(L["ido"], [
         ell="Point on the number line; students echo “closer to”.",
         tier2="Students put a finger on 119 and 486 on printed lines.",
         watch="Estimating 400 + 100 = 500 (first digits). Response: “Is 486 past halfway? Which hundred is nearer?”"),
-    _gd(point="Use an estimate to spot a mistake.", say="“About 530. Tiny said 327. Far away.”",
+    _gd(point="Use an estimate to spot a mistake.", say="“About 530. Reem said 327. Far away.”",
         student="“327 is not close to 530, so it is not sensible.”",
         ell="Frame: “___ is / is not close to my estimate.”",
         tier2="Mark 327 and 530 on a 300 to 600 line.",
@@ -265,7 +265,7 @@ L["ido"][1]["svg"] = ""   # the claim is in the question (a small speech box lef
 _set("ido", 0, prompt="Estimate 119 + 486.", svg=side(nl100(100, 200, 119, Wd=420), nl100(400, 500, 486, Wd=420)), work=ES("+"),
      a="119 is close to 100, 486 is close to 500 · 100 + 500 = 600 · (exact 605: close to 600, so sensible)")
 _set("ido", 1, work=ES("−") + frame("Is 327 sensible? " + pick("Yes", "No")),
-     a="550 − 20 = 530 · 327 is far from 530, so it is not sensible · Tiny took away 220 · Exact: 525")
+     a="550 − 20 = 530 · 327 is far from 530, so it is not sensible · Reem took away 220 · Exact: 525")
 _set("wedo", 0, work=ES("+"), a="600 + 40 = 640 (exact 642)")
 _set("wedo", 1, work=ES("−"), a="300 − 100 = 200 (exact 214)")
 _set("wedo", 2, svg="", multistep=True, work=ES("+") + EX, a="300 + 50 = 350 · Exact: 344 · close to 350, so sensible")
@@ -299,7 +299,7 @@ _up(L, {
                dict(intro="In this problem we subtract hundreds.", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 700}])],
     "ido": [dict(intro="In this problem we estimate 119 + 486.", steps=["119 is closer to 100.", "486 is closer to 500.", "100 + 500 = 600.", "The answer is about 600."],
                  tools=[NL(100, 200, 119), NL(400, 500, 486), COL("+", 119, 486)]),
-            dict(intro="In this problem we check Tiny's answer.", steps=["547 is close to 550. 22 is close to 20.", "550 − 20 = 530.", "327 is far from 530: not sensible.", "Exact: 525."],
+            dict(intro="In this problem we check Reem's answer.", steps=["547 is close to 550. 22 is close to 20.", "550 − 20 = 530.", "327 is far from 530: not sensible.", "Exact: 525."],
                  tools=[COL("-", 547, 22)])],
     "wedo": [dict(intro="In this problem we estimate 604 + 38.", steps=["604 is close to 600.", "38 is close to 40.", "600 + 40 = 640."], tools=[NL(30, 40, 38)]),
              dict(intro="In this problem we estimate 307 − 93.", steps=["307 is close to 300.", "93 is close to 100.", "300 − 100 = 200."], tools=[NL(0, 100, 93)]),
@@ -324,10 +324,10 @@ _up(L, {
 # The renderer left 4 problems on the slides only (We Do 3 and 4, You Do 3 and 6: the Extra Practice PDF was full).
 # Taken out instead: We Do 307 − 93 (the same estimate-only type as We Do 604 + 38), You Do ★ 412 + 279 (the same type
 # as 195 + 308 and 705 − 194) and You Do ★★ school trip 511 − 97 (the same skill as 705 − 194), and the
-# ★★ Yousef check (the same type as I Do Tiny). The bus problem's exact
+# ★★ Yousef check (the same type as I Do Reem). The bus problem's exact
 # sum (32 + 31) is a box, no grid.
 L["wedo"][3].update(multistep=False, work=ES("+") + eqn("Exact: 32 + 31 = {S}") + frame(pick("Yes", "No")))
-L["youdo"].pop(5)   # Yousef 195 + 412 = 5107: the same "is it sensible?" type as I Do Tiny 547 − 22
+L["youdo"].pop(5)   # Yousef 195 + 412 = 5107: the same "is it sensible?" type as I Do Reem 547 − 22
 L["youdo"].pop(4)
 L["youdo"].pop(1)
 L["wedo"].pop(1)
@@ -368,7 +368,7 @@ _add_support(L, {
         _S(["Make 119 and 486 with base 10.", "119 is 1 flat and a bit: about 1 flat (100).", "486 is nearly 5 flats (500).", "Count the flats: 6. About 600."],
            ["Draw 2 lines: 100 to 200 and 400 to 500.", "Mark 119 and 486 and the red halfway marks.", "100 + 500 = 600."],
            "“Use the closer hundreds. 100 + 500 is easy.”", [NL(100, 200, 119), NL(400, 500, 486), COL("+", 119, 486)]),
-        _S(["Make 547 with base 10.", "Take away 2 tens and 2 ones.", "Still about 5 flats: about 530, not 327."], ["Draw a line 300 to 600.", "Mark 530 (estimate) and 327 (Tiny).", "They are far apart: not sensible."],
+        _S(["Make 547 with base 10.", "Take away 2 tens and 2 ones.", "Still about 5 flats: about 530, not 327."], ["Draw a line 300 to 600.", "Mark 530 (estimate) and 327 (Reem).", "They are far apart: not sensible."],
            "“Taking away 22 is a small change. The answer stays near 550.”", [{"k": "numberline", "from": 300, "to": 600, "step": 10, "labels": [300, 400, 500, 600], "marks": [327, 525, 530]}, COL("-", 547, 22)]),
     ],
     "wedo": [
@@ -518,7 +518,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 119 + 486 with your number cards.', choices=[604, 605, 606], answer=605, correct_when='Shows 605 (number cards, arrow cards or base ten): 119 is close to 100, 486 is close to 500 · 100 + 500 = 600 · (exact 605: close to 600, so ...', tool={'k': 'numberline', 'from': 100, 'to': 200, 'step': 10, 'labels': [100, 150, 200], 'marks': [119]}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 547 − 22 with your number cards.', choices=[524, 525, 526], answer=525, correct_when='Shows 525 (number cards, arrow cards or base ten): 550 − 20 = 530 · 327 is far from 530, so it is not sensible · Tiny took away 220 · Exact ...', tool={'k': 'numberline', 'from': 300, 'to': 600, 'step': 10, 'labels': [300, 400, 500, 600], 'marks': [327, 525, 530]}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 547 − 22 with your number cards.', choices=[524, 525, 526], answer=525, correct_when='Shows 525 (number cards, arrow cards or base ten): 550 − 20 = 530 · 327 is far from 530, so it is not sensible · Reem took away 220 · Exact ...', tool={'k': 'numberline', 'from': 300, 'to': 600, 'step': 10, 'labels': [300, 400, 500, 600], 'marks': [327, 525, 530]}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 604 + 38 with your number cards.', choices=[641, 642, 643], answer=642, correct_when='Shows 642 (number cards, arrow cards or base ten): 600 + 40 = 640 (exact 642)', tool={'k': 'numberline', 'from': 30, 'to': 40, 'step': 10, 'labels': [30, 35, 40], 'marks': [38]}),

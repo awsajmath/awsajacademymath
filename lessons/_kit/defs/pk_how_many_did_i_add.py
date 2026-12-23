@@ -79,7 +79,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Add yellow counters to make 7. Say how many you added.", svg=side(tf(4, s=84, write=True), NOW(7), gap=50), work="",
-             a="3 were added. Then: “I had 6, now I have 6”: 0 were added"),
+             a="3 were added"),
     ],
 )
 
@@ -109,7 +109,7 @@ L["guide"] = gdict(
     wedo_watch=("Adds too many yellow counters", "“Stop at the total. Check the card each time.”"),
     youdo="Read each prompt aloud. Ten frames with red and yellow counters on the tables. Children fill with yellow first, then circle or draw.",
     skip="Protect: count the yellow and first 3, now 5. Leave coloring to 8 (★★) and the ducks (★★★) until the added part is secure.",
-    exit_items=["First 4 red, now 7: child adds yellow and says “3 were added.”", "“I had 6, now I have 6. How many were added?” (0)"],
+    exit_items=["First 4 red, now 7: child adds yellow and says “3 were added.”", "If time, out loud: “I had 6, now I have 6. How many were added?” (0)"],
     showcall="Show 5 red on a ten frame and a total of 8. “First there were? Now there are? How many were added?”",
     stems=["“First there were ___.”", "“Now there are ___.”", "“___ were added.”", "“I added ___.”"],
     support="Add just 1 yellow first (5 to 6), then bigger gaps.",
@@ -201,7 +201,7 @@ attach(L,
         _gd(intro="In this problem we find how many were added to make 7.",
             steps=["Count the red: 4.", "Add yellow: 5, 6, 7.", "Say: “3 were added.”"],
             tools=[TF(4, 3), NT(4)],
-            point="Find the added part by filling to the total; adding none leaves it the same.", reveals="Fills to 7 and says 3 were added; says 0 for 6 to 6. Note who says the total.",
+            point="Find the added part by filling to the total.", reveals="Fills to 7 and says 3 were added. Note who says the total.",
             ell="Frame: “___ were added.”", tier2="Allow real counters.",
             watch="Saying 7. Note it; do not correct during the exit ticket."),
     ],
@@ -343,6 +343,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use counters on the ten frame to show more ducks to make 7.', correct_when='Builds it: 3 ducks drawn: 3 were added', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many you added.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (the 3 card): 3 were added. Then: “I had 6, now I have 6”: 0 were added', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many you added.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (the 3 card): 3 were added', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
     ],
 })

@@ -78,7 +78,7 @@
    "say": "Count in 3s and in 5s, then ring the numbers in both lists.",
    "ask": "What are the common multiples of 3 and 5?",
    "look_for": {
-    "right": "3s: 3 to 30. 5s: 5 to 50. Common multiples: 15 and 30",
+    "right": "3s: 3 to 30. 5s: 5 to 50. In both lists: 15 and 30. (45 is a common multiple too: 3 × 15.)",
     "mistake": "Writes 8: adds 3 + 5."
    }
   },
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Check Tiny's idea: list the multiples of 6 and 10.",
-   "ask": "Is Tiny right, and what is the first common multiple?",
+   "say": "Check Joud's idea: list the multiples of 6 and 10.",
+   "ask": "Is Joud right, and what is the first common multiple?",
    "look_for": {
     "right": "No. 60 is a common multiple, but 30 comes first (6 × 5 and 10 × 3)",
-    "mistake": "Agrees with Tiny: multiplies 6 × 10."
+    "mistake": "Agrees with Joud: multiplies 6 × 10."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Keep the same step each time.",
    "ask": "What are the common multiples of 3 and 9?",
    "look_for": {
-    "right": "3s: 3 to 30. 9s: 9 to 90. Common multiples: 9, 18 and 27",
+    "right": "3s: 3 to 30. 9s: 9 to 90. In both lists: 9, 18 and 27. (The other 9s, 36 to 90, are common multiples too.)",
     "mistake": "Writes 27 only: misses 9 and 18."
    }
   },

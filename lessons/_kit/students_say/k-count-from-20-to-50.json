@@ -12,7 +12,7 @@
   "bab58e4732": "10 ones make / a *new ten*. / Then the ones start again. | 19, 20, / [21], [22], [23].",
   "597d887a4a": "*Backwards* is / 1 less each time. / 30 is 3 tens. | 32, 31, [30], / [29], [28], [27].",
   "e9da2a02eb": "*1 more* each time. / After 39, / a new ten. | 40, 41, / [42].",
-  "b8b46ac64b": "Tiny says the numbers / *between* 24 and 40. | Tiny says / [29] and [39].",
+  "e1587ae2a0": "Dawood says the numbers / *between* 24 and 40. | Dawood says / [29] and [39].",
   "8cc3e9c706": "*Forty-one* is / 4 tens and 1 one. | I circle [41], / not 14.",
   "419eeddf49": "I start from / the numbers I *know*. | [15], [16], [17], [18], / 19, 20, 21, / [22], [23], [24].",
   "63b124585f": "I keep going / the *same way* / past a ten. | 43, 42, 41, 40, / then [39]. / Rami [turns around] at 40.",
@@ -26,7 +26,7 @@
   "6f1c211c04": "*Before* is 1 less. / After is 1 more. | Before 31 is [30]. / After 47 is [48]. / After 39 is [40].",
   "1fea6932cd": "The track counts *back*. / Left is 1 more. / Right is 1 less. | [27], [26], [25], / 24, 23, / [22], [21], [20].",
   "d059b6030d": "*Before* is 1 less. / After is 1 more. | Before 44 is [43]. / After 32 is [33].",
-  "720b4693ab": "Forwards or backwards, / the numbers are the *same*. | 29 is between / 21 and 36. / Both say 29: [yes] and [yes].",
+  "720b4693ab": "Forwards or backwards, / the numbers are the *same*. | 29 is [between] / 21 and 36. / Both say 29: [yes] and [yes].",
   "48e38a85b7": "I count *forwards* / past 30. | 27, [28], [29], / [30], [31].",
   "cf3dadd09a": "The track counts *back*. / Left is 1 more. / Right is 1 less. | [27], [26], [25], / 24, 23, / [22], [21], [20]."
  }

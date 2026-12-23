@@ -3,7 +3,7 @@ Sources: WRM Y2 Spring Block 1 (Money) Step 4 teaching slides, worksheet, TA pre
 guide (Curriculum Hub). Choose coins or notes whose values add to a target amount: read each value, choose the biggest
 that fits first, keep a running total, stop at the amount. There is more than one right way. Choose by value, not by
 the number or the size of the coins. Plain dirham coins (1, 5, 10, 25, 50 dh) and riyal notes (QR 1, 5, 10, 50); no
-mixed riyal-and-dirham targets and no exchanging. Test formats practised: "circle all the sets", True / False (Tiny
+mixed riyal-and-dirham targets and no exchanging. Test formats practised: "circle all the sets", True / False (Rania
 counts coins, not values), find 2 ways, a 2-step word problem with its own working grid (multistep=True).
 Year build yb58."""
 from defs._yb58 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, choices)
@@ -61,7 +61,7 @@ L = dict(
     wedo=[
         dict(prompt="Circle coins that make 30 dh.", svg=C(25, 10, 10, 10, 5, 1, per=2), a="25 + 5, or 10 + 10 + 10"),
         dict(prompt="Circle notes that make QR 20.", svg=C(1000, 1000, 500, 100, per=2), work=big("QR 10 + QR {B} = QR 20"), a="QR 10 and QR 10"),
-        dict(prompt="Tiny says: “3 coins make 3 dh.” Circle True or False.", svg=C(1, 5, 10), work=TF + fr("The coins make {B} dh."),
+        dict(prompt="Rania says: “3 coins make 3 dh.” Circle True or False.", svg=C(1, 5, 10), work=TF + fr("The coins make {B} dh."),
              a="False. The values make 1 + 5 + 10 = 16 dh."),
         dict(wide=True, prompt="Circle all the sets that make 60 dh.", svg=sets((50, 10), (25, 25, 10), (10, 10, 10, 10, 10)), a="A and B (C makes 50 dh)"),
     ],
@@ -72,7 +72,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Circle all the sets that make 75 dh.", svg=sets((50, 25), (25, 25, 25), (50, 10, 10)), a="A and B (C makes 70 dh)"),
         dict(stars=2, prompt="Find 2 ways to make 20 dh.", svg=C(10, 10, 5, 5, 5, 5, per=6, k=2.4), work=WAYS,
              a="10 + 10; 10 + 5 + 5; 5 + 5 + 5 + 5 (any 2)"),
-        dict(stars=2, prompt="Tiny says: “These 3 coins make 3 dh.” Circle True or False.", svg=C(25, 5, 1), work=TF + fr("The coins make {B} dh."),
+        dict(stars=2, prompt="Jassim says: “These 3 coins make 3 dh.” Circle True or False.", svg=C(25, 5, 1), work=TF + fr("The coins make {B} dh."),
              a="False. 25 + 5 + 1 = 31 dh."),
         dict(stars=3, prompt="A pen costs 60 dh. Pay with 2 coins. Write the 2 coins.", work=fr("{B} dh and {B} dh"), a="50 dh and 10 dh"),
         dict(stars=3, prompt="Sara has QR 10 and QR 5. Sara needs QR 20. Find the note Sara still needs.", svg=C(1000, 500, per=2),
@@ -102,13 +102,13 @@ L["guide"] = guide(
            "“Can you make it a different way?”"],
     routine="Read the amount, read each value, choose the biggest that fits, count on, stop at the amount, say the stem.",
     route=["Recap: count a mixed set of coins.", "Choose notes: QR 15.", "Choose coins: 35 dh, biggest first.", "Find 2 ways to make 40 dh.",
-           "Practice: circle a set; circle all the sets.", "Then: Tiny counts coins, not values."],
+           "Practice: circle a set; circle all the sets.", "Then: Rania counts coins, not values."],
     ido_watch=["<b>Counts coins, not values (3 coins = 3 dh):</b> “Read each value. Add the values.”", "<b>Goes past the amount:</b> “Count on. Stop at 35.”"],
     talk="Partner A names the amount; partner B chooses real coins and says the stem. Then find another way.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Read each coin: 1, 5, 10. Add them.”", "<b>Circles only one set:</b> “Circle all. Check each set.”"],
+    wedo_watch=["<b>Agrees with Rania:</b> “Read each coin: 1, 5, 10. Add them.”", "<b>Circles only one set:</b> “Circle all. Check each set.”"],
     stuck="Give real coins sorted by value. Forced choice: “10 dh or 1 dh to help make 30?”",
     indep="Real coins and notes on every table. Read each problem aloud. Check every child's first ★ problem within 2 minutes.",
-    skip="Protect: choose coins to make an amount and say why. Leave the Tiny items and the word problems until it is secure.",
+    skip="Protect: choose coins to make an amount and say why. Leave the find-the-mistake items and the word problems until it is secure.",
     exits=["25 + 10 (or 25 + 5 + 5).", "QR 10; QR 5 + QR 5."],
     show="Write “40 dh”. “Mona uses 4 coins. Ali uses 3 coins. Both are right. How?”",
     stems="“I choose ___ because it has a value of ___.” “Another way is ___.” “The coins make ___ dh.”",
@@ -146,7 +146,7 @@ attach(L, {
           "Frame: “I choose ___.”", "Real coins.", "Choosing 25 + 10. Response: “Is that 30? Count on.”", tools=M([25, 10, 10, 10, 5, 1], price="30 dh")),
         N("In this problem we choose notes for QR 20.", "QR 10 + QR 10 = QR 20.", ["Choose QR 10.", "Count on 10: 20."],
           "Frame: “I choose 2 QR 10 notes.”", "Real notes.", "Choosing QR 10 + QR 5 + QR 1. Response: “That is 16.”", tools=M(notes=[10, 10, 5, 1], price="QR 20")),
-        N("In this problem we check Tiny.", "Tiny counted the coins. The values make 1 + 5 + 10 = 16 dh.", ["Read each value.", "Add: 16.", "Circle False."],
+        N("In this problem we check Rania.", "Rania counted the coins. The values make 1 + 5 + 10 = 16 dh.", ["Read each value.", "Add: 16.", "Circle False."],
           "Frame: “The coins make 16 dh.”", "Real coins: read each one aloud.", "Circling True. Response: “Read each value.”", tools=M([1, 5, 10])),
         N("In this problem we circle all the sets.", "A: 50 + 10 = 60. B: 25 + 25 + 10 = 60. C: 50. So A and B.", ["Count A.", "Count B.", "Count C."],
           "Frame: “___ makes 60 dh.”", "One set at a time; cover the others.", "Circling only A. Response: “Check every set.”", tools=M([50, 10], price="60 dh")),
@@ -164,7 +164,7 @@ attach(L, {
         N("In this problem we find 2 ways to make 20 dh.", "10 + 10, 10 + 5 + 5, or 5 + 5 + 5 + 5.", ["Find one way.", "Find a different way."],
           "Frame: “Another way is ___.”", "Real coins.", "Writing the same way twice. Response: “Use different coins.”",
           tell="“2 different ways.”", tools=M([10, 10, 5, 5, 5, 5], price="20 dh")),
-        N("In this problem we check Tiny.", "25 + 5 + 1 = 31 dh, not 3.", ["Read each value.", "Add: 31.", "Circle False."],
+        N("In this problem we check Jassim.", "25 + 5 + 1 = 31 dh, not 3.", ["Read each value.", "Add: 31.", "Circle False."],
           "Frame: “The coins make 31 dh.”", "Read each coin aloud.", "Circling True. Response: “Is it the number of coins?”",
           tell="“Add the values, not the coins.”", tools=M([25, 5, 1])),
         N("In this problem we pay with 2 coins.", "50 + 10 = 60.", ["Biggest that fits: 50.", "What makes 60? 10."], "Frame: “I pay with ___ and ___.”",
@@ -296,7 +296,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='build', prompt='Put coins that make 30 dh together.', correct_when='Builds it: 25 + 5, or 10 + 10 + 10', tool={'k': 'coins', 'coins': [25, 10, 10, 10, 5, 1]}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 9', 'QR 10', 'QR 11'], answer='QR 10', correct_when='Points to or taps QR 10: QR 10 and QR 10', tool={'k': 'coins', 'notes': [10, 10, 5, 1], 'price': 'QR 20'}),
-        dict(mode='hold_up', card='word', prompt='Tiny says 3 coins (1 dh, 5 dh, 10 dh) make 3 dh: show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. The values make 1 + 5 + 10 = 16 dh.', tool={'k': 'coins', 'coins': [1, 5, 10]}),
+        dict(mode='hold_up', card='word', prompt='Rania says 3 coins (1 dh, 5 dh, 10 dh) make 3 dh: show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. The values make 1 + 5 + 10 = 16 dh.', tool={'k': 'coins', 'coins': [1, 5, 10]}),
         dict(mode='point', prompt='Point to all the sets that make 60 dh.', correct_when='Points to A and B (C makes 50 dh)', tool={'k': 'coins', 'coins': [50, 10], 'price': '60 dh'}),
     ],
     "youdo": [
@@ -305,7 +305,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put coins that make 50 dh together.', correct_when='Builds it: 25 + 25', tool={'k': 'coins', 'coins': [25, 25, 10, 5]}),
         dict(mode='point', prompt='Point to all the sets that make 75 dh.', correct_when='Points to A and B (C makes 70 dh)', tool={'k': 'coins', 'coins': [50, 25], 'price': '75 dh'}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Way 1: ___ + ___ + ___ + ___, Way 2: ___ + ___ + ___ + ___', correct_when='Says 10 + 10; 10 + 5 + 5; 5 + 5 + 5 + 5 (any 2) (or holds up the cards): 10 + 10; 10 + 5 + 5; 5 + 5 + 5 + 5 ...', tool={'k': 'coins', 'coins': [10, 10, 5, 5, 5, 5], 'price': '20 dh'}),
-        dict(mode='hold_up', card='word', prompt='Tiny says 3 coins (25 dh, 5 dh, 1 dh) make 3 dh: show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 25 + 5 + 1 = 31 dh.', tool={'k': 'coins', 'coins': [25, 5, 1]}),
+        dict(mode='hold_up', card='word', prompt='Jassim says 3 coins (25 dh, 5 dh, 1 dh) make 3 dh: show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 25 + 5 + 1 = 31 dh.', tool={'k': 'coins', 'coins': [25, 5, 1]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ dh and ... dh.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': '50 dh and ___ dh.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says 50 and 10 (or holds up the cards): 50 dh and 10 dh', tool={'k': 'coins', 'coins': [50, 25, 10, 5], 'price': '60 dh'}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Sara needs QR ___ more.', correct_when='Says 10 + 5 = 15; 20 − 15 = 5: a QR 5 note (or holds up the cards): 10 + 5 = 15; 20 − 15 = 5: a QR 5 note', tool={'k': 'coins', 'notes': [10, 5], 'price': 'QR 20'}),
     ],

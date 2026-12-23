@@ -1,0 +1,437 @@
+{
+ "exit-0": {
+  "goal": "We find: three fourths of the circle, and we write the fraction.",
+  "steps": [
+   "Count the equal parts of the circle: 4.",
+   "Color 3 parts.",
+   "Count the colored parts: 3.",
+   "Write 3 on top and 4 on the bottom.",
+   "So three fourths is colored: 3/4."
+  ],
+  "why": "3 of the 4 equal parts are colored, so it is three fourths, 3/4.",
+  "say": [
+   "3 fourths is",
+   "3 of 4 equal parts.",
+   "I color 3 parts.",
+   "It is 3 over 4."
+  ],
+  "answer": "Color 3 of the 4 parts; the fraction is 3/4.",
+  "note": "Answer key is empty; the answer (color 3, write 3 over 4) is taken from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 112, 56, "1", "k", 25], ["t", 112, 112, "2", "k", 25], ["t", 56, 112, "3", "k", 25], ["t", 56, 56, "4", "k", 25]], "h": 300}, {"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "own", "marks": [["t", 112, 56, "1", "k", 25], ["t", 112, 112, "2", "k", 25], ["t", 56, 112, "3", "k", 25], ["t", 56, 56, "4", "k", 25]], "h": 300}, [{"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "gk", "p": [["eq", "?/4", 60]]}], [{"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "gk", "p": [["eq", "{b:3/4}", 60]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how much is not shaded.",
+  "steps": [
+   "Count all the equal parts: 4.",
+   "3 parts are shaded.",
+   "Count the parts not shaded: 1.",
+   "So 1 of 4 equal parts is one fourth. Circle a."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so 1 part is left: one fourth.",
+  "say": [
+   "3 fourths and 1 fourth",
+   "make the whole.",
+   "1 fourth is not shaded.",
+   "I circle a."
+  ],
+  "answer": "a) One fourth is not shaded.",
+  "pic": {
+   "fp": "pdl096",
+   "make": [
+    ["Fold a paper circle into 4 equal parts. Color 3 parts.", {"k": "frac", "items": [[3, 4]], "as": "circle"}],
+    ["Point to the part with no color. What part of the circle is it?", [{"k": "frac", "items": [[3, 4]], "as": "circle"}, {"k": "cards", "items": ["a) one fourth", "b) three fourths", "c) one whole"]}]]
+   ],
+   "see": [
+    ["Look at the circle. How many equal parts?", {"k": "own", "marks": [["t", 100, 48, "?", "b", 30], ["t", 100, 100, "?", "b", 30], ["t", 48, 100, "?", "b", 30], ["t", 48, 48, "?", "b", 30]]}],
+    ["There are 4 equal parts.", {"k": "own", "marks": [["t", 100, 48, "1", "b", 30], ["t", 100, 100, "2", "b", 30], ["t", 48, 100, "3", "b", 30], ["t", 48, 48, "4", "b", 30]]}],
+    ["3 parts are shaded. How many parts are not shaded?", [{"k": "own", "marks": [["t", 48, 48, "?", "b", 30]], "h": 230}, {"k": "eq", "rows": ["? of 4 parts not shaded"]}]],
+    ["1 part is not shaded.", [{"k": "own", "marks": [["t", 48, 48, "1", "b", 30]], "h": 230}, {"k": "eq", "rows": ["1 of 4 parts not shaded"]}]],
+    ["So how much is not shaded? Circle a, b or c.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["a) one fourth", "b) three fourths", "c) one whole"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many equal parts the whole has, and how many are shaded.",
+  "steps": [
+   "Count all the parts: 4.",
+   "Check: the 4 parts are the same size.",
+   "Count the shaded parts: 3.",
+   "So the whole has 4 equal parts, and 3 parts are shaded: three fourths (quarters)."
+  ],
+  "why": "The whole has 4 equal parts and 3 are shaded, so three fourths is shaded.",
+  "say": [
+   "Count the equal parts.",
+   "Then count the shaded parts.",
+   "4 equal parts, 3 shaded.",
+   "It is 3 fourths."
+  ],
+  "answer": "The whole has 4 equal parts, and 3 parts are shaded."
+ },
+ "ido-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Write 4 on the bottom.",
+   "Count the shaded parts: 3.",
+   "Write 3 on the top.",
+   "So 3/4 is shaded."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3/4.",
+  "say": [
+   "The bottom number counts",
+   "the equal parts.",
+   "The top counts the shaded parts.",
+   "It is 3 over 4."
+  ],
+  "answer": "3/4 is shaded."
+ },
+ "ido-2": {
+  "goal": "We decide: does this show three fourths?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check: are the 4 parts the same size? No.",
+   "Fourths must be equal parts.",
+   "So circle no. The parts are not equal."
+  ],
+  "why": "3 of 4 parts are shaded, but the parts are not equal, so they are not fourths.",
+  "say": [
+   "Fourths must be equal parts.",
+   "The parts are not equal.",
+   "I circle no."
+  ],
+  "answer": "No, it does not show three fourths, because the parts are not equal."
+ },
+ "pre-0": {
+  "goal": "We find: the shape that has 4 equal parts.",
+  "steps": [
+   "Look at A: are the parts the same size? Yes.",
+   "Look at B: are the parts the same size? No.",
+   "So A has 4 equal parts. Circle A."
+  ],
+  "why": "The 4 parts of A are the same size, and the parts of B are not.",
+  "say": [
+   "Equal parts are the same size.",
+   "I circle A."
+  ],
+  "answer": "A has 4 equal parts."
+ },
+ "pre-1": {
+  "goal": "We find: the circle that has 1 fourth shaded.",
+  "steps": [
+   "Look at A: count the parts: 4.",
+   "A has 1 part shaded.",
+   "1 of 4 equal parts is one fourth.",
+   "Look at B: it shows one half, not one fourth.",
+   "So circle A."
+  ],
+  "why": "A has 4 equal parts with 1 shaded, so A shows one fourth.",
+  "say": [
+   "1 of 4 equal parts",
+   "is 1 fourth.",
+   "I circle A."
+  ],
+  "answer": "Circle A."
+ },
+ "pre-2": {
+  "goal": "We find: how many fourths are shaded.",
+  "steps": [
+   "Count the equal parts: 4. They are fourths.",
+   "Touch each shaded part: 1, 2.",
+   "So 2 fourths are shaded."
+  ],
+  "why": "2 of the 4 equal parts are shaded, so 2 fourths are shaded.",
+  "say": [
+   "I count the shaded fourths.",
+   "2 fourths are shaded."
+  ],
+  "answer": "2 fourths are shaded."
+ },
+ "wedo-0": {
+  "goal": "We decide: is it one fourth or three fourths?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 3.",
+   "So 3 of 4 equal parts is three fourths. Circle three fourths."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is three fourths, not one fourth.",
+  "say": [
+   "3 of 4 equal parts",
+   "are shaded.",
+   "I circle 3 fourths."
+  ],
+  "answer": "Three fourths is shaded.",
+  "pic": {
+   "fp": "j3t4g4",
+   "make": [
+    ["Fold a paper square in half, then in half again. Open it.", {"k": "frac", "items": [[0, 4]], "as": "square"}],
+    ["How many equal parts? Lay the parts on top to check.", [{"k": "frac", "items": [[0, 4]], "as": "square"}, {"k": "eq", "rows": ["? equal parts"]}]],
+    ["There are 4 equal parts. Color 1: one fourth.", [{"k": "frac", "items": [[1, 4]], "as": "square"}, {"k": "eq", "rows": ["4 equal parts"]}]],
+    ["Color more until it matches the card. How many fourths?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["one fourth", "three fourths"]}]]
+   ],
+   "see": [
+    ["Look at the square. How many equal parts?", {"k": "own", "marks": [["t", 46, 46, "?", "b", 30], ["t", 131, 46, "?", "b", 30], ["t", 131, 131, "?", "b", 30], ["t", 46, 131, "?", "b", 30]]}],
+    ["There are 4 equal parts.", {"k": "own", "marks": [["t", 46, 46, "1", "b", 30], ["t", 131, 46, "2", "b", 30], ["t", 131, 131, "3", "b", 30], ["t", 46, 131, "4", "b", 30]]}],
+    ["Now count only the shaded parts. How many?", [{"k": "own", "h": 250}, {"k": "eq", "rows": ["? of 4 equal parts"]}]],
+    ["3 parts are shaded.", [{"k": "own", "marks": [["t", 46, 46, "1", "b", 30], ["t", 131, 46, "2", "b", 30], ["t", 131, 131, "3", "b", 30]], "h": 250}, {"k": "eq", "rows": ["3 of 4 equal parts"]}]],
+    ["So which words fit? Circle them.", [{"k": "own", "h": 250}, {"k": "cards", "items": ["one fourth", "three fourths"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: three fourths of the bar, and color it.",
+  "steps": [
+   "Count the equal parts of the bar: 4.",
+   "Color 1 part: one fourth.",
+   "Color 2 more: two fourths, three fourths.",
+   "Stop at 3.",
+   "So 3 of the 4 parts are colored: three fourths."
+  ],
+  "why": "Three fourths means 3 of the 4 equal parts, so 3 parts are colored.",
+  "say": [
+   "3 fourths is",
+   "3 of 4 equal parts.",
+   "I color any 3 parts."
+  ],
+  "answer": "Color any 3 of the 4 parts of the bar."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Khawla right that this is three fourths?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 2.",
+   "2 of 4 is two fourths, not three fourths.",
+   "So circle False. It is two fourths."
+  ],
+  "why": "Only 2 of the 4 parts are shaded, so it is two fourths.",
+  "say": [
+   "I count the shaded parts.",
+   "2 are shaded: 2 fourths.",
+   "I circle False."
+  ],
+  "answer": "False: two fourths is shaded, not three fourths."
+ },
+ "wedo-3": {
+  "goal": "We find: how many of the 4 cubes are red.",
+  "steps": [
+   "Count all the cubes: 4.",
+   "1 cube is blue. The others are red.",
+   "Count the red cubes.",
+   "So 3 of the 4 cubes are red: three fourths."
+  ],
+  "why": "3 of the 4 cubes are red, so three fourths of the cubes are red.",
+  "say": [
+   "3 of 4 cubes are red.",
+   "That is 3 fourths."
+  ],
+  "answer": "3 of the 4 cubes are red.",
+  "pic": {
+   "fp": "12yebxs",
+   "make": [
+    ["Take red and blue cubes. Make this row.", {"k": "own"}],
+    ["Touch each cube. How many cubes in all?", [{"k": "own"}, {"k": "eq", "rows": ["? cubes in all"]}]],
+    ["There are 4 cubes in all.", [{"k": "own"}, {"k": "eq", "rows": ["4 cubes in all"]}]],
+    ["Now touch only the red cubes. How many are red?", [{"k": "own", "marks": [["path", "M0 0H248V88H0Z", "o"]], "crop": [-8, -8, 344, 104]}, {"k": "eq", "rows": ["? red cubes"]}]]
+   ],
+   "see": [
+    ["Look at the row of cubes.", {"k": "own"}],
+    ["Read the sentence. It says 4 cubes. Point to all 4.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 124, 44, "2", "w", 34], ["t", 204, 44, "3", "w", 34], ["t", 284, 44, "4", "w", 34]]}],
+    ["Now point to the red cubes only. Count them.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 124, 44, "?", "w", 34], ["t", 204, 44, "?", "w", 34]]}],
+    ["So write how many are red.", [{"k": "own"}, {"k": "eq", "rows": ["? of the 4 cubes are red"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-0": {
+  "goal": "We find: how many fourths are shaded.",
+  "steps": [
+   "Count the equal parts: 4. They are fourths.",
+   "Count only the shaded parts: 1, 2, 3.",
+   "So 3 fourths are shaded."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3 fourths.",
+  "say": [
+   "3 of 4 equal parts",
+   "are shaded.",
+   "It is 3 fourths."
+  ],
+  "answer": "3 fourths are shaded."
+ },
+ "youdo-1": {
+  "goal": "We find: three fourths of the square, and color it.",
+  "steps": [
+   "Count the equal parts of the square: 4.",
+   "Color 3 parts.",
+   "Stop at 3: do not color all 4.",
+   "So 3 of the 4 parts are colored: three fourths."
+  ],
+  "why": "Three fourths means 3 of the 4 equal parts, so 3 parts are colored.",
+  "say": [
+   "3 fourths is",
+   "3 of 4 equal parts.",
+   "I color any 3 parts."
+  ],
+  "answer": "Color any 3 of the 4 parts of the square."
+ },
+ "youdo-2": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 4.",
+   "4 fourths make 1 whole.",
+   "So circle d), one whole."
+  ],
+  "why": "All 4 of the 4 equal parts are shaded, so it is one whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "All 4 are shaded.",
+   "I circle d, 1 whole."
+  ],
+  "answer": "One whole is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: all the shapes that show three fourths.",
+  "steps": [
+   "A: 4 equal parts, 3 shaded. Circle A.",
+   "B: the parts are not equal. Do not circle B.",
+   "C: 4 equal parts, 3 shaded. Circle C.",
+   "D: 2 of 4 shaded, two fourths (quarters). Do not circle D.",
+   "So A: yes, B: no, C: yes, D: no."
+  ],
+  "why": "A and C have 3 of 4 equal parts shaded; B's parts are not equal and D shows two fourths.",
+  "say": [
+   "Fourths must be equal parts.",
+   "Then count 3 shaded.",
+   "I circle A and C."
+  ],
+  "answer": "Circle A and C."
+ },
+ "youdo-4": {
+  "goal": "We find: how much of the triangle is shaded.",
+  "steps": [
+   "Count the equal parts of the triangle: 4.",
+   "Count the shaded parts: 3.",
+   "3 of 4 equal parts is three fourths.",
+   "So circle c), three fourths."
+  ],
+  "why": "3 of the 4 equal parts of the triangle are shaded, so it is three fourths.",
+  "say": [
+   "3 of the 4 equal parts",
+   "are shaded.",
+   "I circle c, 3 fourths."
+  ],
+  "answer": "Three fourths is shaded."
+ },
+ "youdo-5": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Write 4 on the bottom.",
+   "Count the shaded parts: 3.",
+   "Write 3 on the top.",
+   "So 3/4 is shaded."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so the fraction is 3/4.",
+  "say": [
+   "Bottom: equal parts.",
+   "Top: shaded parts.",
+   "It is 3 over 4."
+  ],
+  "answer": "3/4 is shaded."
+ },
+ "youdo-6": {
+  "goal": "We find: how much is not shaded when 3 fourths are shaded.",
+  "steps": [
+   "Count all the equal parts: 4.",
+   "Count the white parts: 1.",
+   "1 of 4 equal parts is one fourth.",
+   "So circle a), one fourth."
+  ],
+  "why": "3 fourths are shaded, so 1 of the 4 parts is left: one fourth.",
+  "say": [
+   "3 fourths and 1 fourth",
+   "make the whole.",
+   "1 fourth is not shaded.",
+   "I circle a."
+  ],
+  "answer": "One fourth is not shaded."
+ },
+ "youdo-7": {
+  "goal": "We find: the word that says why Ahmed is wrong.",
+  "steps": [
+   "Look at the parts of Ahmed's shape.",
+   "Check: are the parts the same size? No.",
+   "Fourths must be equal parts.",
+   "So write equal: the parts are not equal. Ahmed is not right."
+  ],
+  "why": "3 parts are shaded, but the parts are not the same size, so they are not fourths.",
+  "say": [
+   "Fourths must be equal parts.",
+   "The parts are not equal.",
+   "Ahmed is not right."
+  ],
+  "answer": "The parts are not equal, so it is not three fourths."
+ },
+ "warm-0": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "warm-3": {
+  "goal": "We find: 2, 4, 6, 8, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 34.",
+  "steps": [
+   "34 is 3 tens and 4 ones.",
+   "10 more is 1 more ten: 4 tens.",
+   "The ones stay the same: 4.",
+   "So 10 more than 34 is 44."
+  ],
+  "why": "10 more changes only the tens digit.",
+  "say": [
+   "10 more is 1 more ten.",
+   "34, 44."
+  ],
+  "answer": "10 more than 34 is 44."
+ }
+}

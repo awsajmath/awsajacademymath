@@ -167,7 +167,7 @@ L = dict(
              notes="THINK ALOUD: 'How many groups? 3. How many in each group? 4. Count them all: 12. There are 3 equal groups. There are 4 in each group. There are 12 altogether.'"),
     ],
     wedo=[
-        dict(prompt="The groups look different. Circle equal or unequal.", svg=grp([2, 2, 2, 2, 2], r=13, color=GRN, styles=["dice", "line", "spread", "dice", "line"]),
+        dict(prompt="The groups look different. Circle equal or unequal.", svg=grp([2, 2, 2, 2, 2], r=13, color=GRN, styles=["dice", "line", "spread", "dice", "line"], S=90),
              work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 2 in each group.",
              notes="ASK: 'Do they look the same? No. Count each group: 2, 2, 2, 2, 2.' SAY: 'The look does not matter. The number matters. Equal.'"),
         dict(prompt="Draw the missing group. Make the groups equal.", svg=grp([3, 3, 3, None], r=13, color=YEL),
@@ -176,9 +176,9 @@ L = dict(
         dict(prompt="Which group is <b>not</b> equal to the others? Circle the letter.", svg=sets([[5], [5], [4], [5]], r=10),
              work=picks("A", "B", "C", "D"), a="C (4, the others have 5)",
              notes="Count each plate with the class: 5, 5, 4, 5. ASK: 'Which one is different?' C. 'How do you know?'"),
-        dict(prompt="Tiny says: “I see 5 equal groups of 2.” Circle true or false.", svg=grp([5, 5], r=14, color=RED),
+        dict(prompt="Jassim says: “I see 5 equal groups of 2.” Circle true or false.", svg=grp([5, 5], r=14, color=RED),
              work=TF + eq("{B} equal groups of {B}"), a="False. There are 2 equal groups of 5.",
-             notes="ASK: 'How many plates? 2. How many on each? 5.' SAY: 'Tiny swapped them. It is 2 equal groups of 5.'"),
+             notes="ASK: 'How many plates? 2. How many on each? 5.' SAY: 'Jassim swapped them. It is 2 equal groups of 5.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the sentences.", svg=grp([2, 2, 2, 2], r=14), work=STEM2, a="4 equal groups · 2 in each group"),
@@ -198,7 +198,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Draw 3 equal groups of 2. Complete the sentences.", work=DRAW + STEM3, a="3 circles with 2 in each · 3 · 2 · 6"),
-        dict(wide=True, prompt="One group is joined. One is spread out. Circle equal or unequal.", svg=grp([3, 3], r=15, color=GRN, styles=["line", "spread"]),
+        dict(wide=True, prompt="One group is joined. One is spread out. Circle equal or unequal.", svg=grp([3, 3], r=15, color=GRN, styles=["line", "spread"], S=112),
              work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 3 in each group."),
     ],
 )
@@ -231,11 +231,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Equal or unequal: count every group.</li><li>How many groups, how many in each, how many altogether.</li></ol>
 <h4>Watch for</h4><ul><li><b>Judging by the look:</b> “Count each group.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A counts each group aloud; B says “equal” or “unequal” and why. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Says spread-out groups are unequal:</b> count them: 2 each, equal.</li><li><b>Swaps groups and in each (Tiny):</b> “How many plates? Now how many on ONE plate?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Says spread-out groups are unequal:</b> count them: 2 each, equal.</li><li><b>Swaps groups and in each (Jassim):</b> “How many plates? Now how many on ONE plate?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: recognize, complete and describe equal groups. Leave the ★★★ “same total” and “explain why” problems until counting each group is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 3 equal groups of 2: 3, 2, 6. Shows: makes and describes equal groups.</li><li>Joined and spread groups of 3: equal. Shows: beats the look distractor.</li></ul>
-<h4>Show call</h4><p>Tiny: “I see 5 equal groups of 2” beside 2 plates of 5. “Is Tiny correct? How do you know?” (No: 2 equal groups of 5.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 3 equal groups of 2: 3, 2, 6. Shows: makes and describes equal groups.</li></ul>
+<h4>Show call</h4><p>Jassim: “I see 5 equal groups of 2” beside 2 plates of 5. “Is Jassim correct? How do you know?” (No: 2 equal groups of 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ equal groups. There are ___ in each group. There are ___ altogether.”</p><h4>Support</h4><p>Counters, cubes, paper plates or hoops.</p>""",
 }
@@ -289,9 +289,9 @@ guides(L, "wedo", [
         say="“Which one is different? How do you know?”", student="“C is not equal because it has 4, not 5.”",
         ell="Read the letters aloud together: A, B, C, D.", tier2="Cover all but one picture at a time.",
         watch="Choosing the first one that looks odd. Response: “Count all 4 first.”"),
-    _gd(intro="In this problem we check Tiny's words.", steps=["Count the plates: 2.", "Count one plate: 5.", "2 equal groups of 5: False."],
+    _gd(intro="In this problem we check Jassim's words.", steps=["Count the plates: 2.", "Count one plate: 5.", "2 equal groups of 5: False."],
         tools=[EG(2, 5)], point="The first number is how many groups; the second is how many in each.",
-        say="“How many plates? How many on each plate?”", student="“Tiny is wrong. There are 2 equal groups of 5.”",
+        say="“How many plates? How many on each plate?”", student="“Jassim is wrong. There are 2 equal groups of 5.”",
         ell="Teach “true” and “false” with thumbs. Frame: “There are ___ equal groups of ___.”", tier2="Build it with 2 plates and 10 cubes.",
         watch="Circling True. Response: “Count the plates. Are there 5 plates?”"),
 ])

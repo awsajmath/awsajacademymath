@@ -21,7 +21,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 4 paper plates out. Count 16 counters.",
+   "example": "Count out 16 counters.",
    "sources": [
     "Warm-up 3",
     "Check 7",
@@ -67,7 +67,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 4 paper plates out. Count 12 counters.",
+   "example": "Put 4 paper plates out.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",

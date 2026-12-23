@@ -22,7 +22,7 @@
   {"n": 20, "say": "Count in 4s for each fact.", "ask": "What is 10 × 4?", "look_for": {"right": "8 · 20 · 40", "mistake": "Writes 14 for 10 × 4: adds."}},
   {"n": 21, "say": "Find 9 × 2 first, then double it.", "ask": "What is 9 × 4?", "look_for": {"right": "9 × 2 = 18, so 9 × 4 = 36", "mistake": "Stops at 18: doubles only once."}},
   {"n": 22, "say": "Ask how many 4s make each number.", "ask": "What number times 4 makes 48?", "look_for": {"right": "7 · 12 · 6", "mistake": "Writes 44 for 4 × ___ = 48: subtracts."}},
-  {"n": 23, "say": "Let's check Teddy's doubling.", "ask": "Is Teddy correct?", "look_for": {"right": "No. 3 × 4 = 12", "mistake": "Says Yes: sees 3 × 2 = 6 is right and does not double again."}},
+  {"n": 23, "say": "Let's check Talal's doubling.", "ask": "Is Talal correct?", "look_for": {"right": "No. 3 × 4 = 12", "mistake": "Says Yes: sees 3 × 2 = 6 is right and does not double again."}},
   {"n": 24, "say": "Find 8 × 2 first, then double it.", "ask": "What is 8 × 4?", "look_for": {"right": "8 × 2 = 16, so 8 × 4 = 32", "mistake": "Writes 16 for 8 × 4: doubles only once."}},
   {"n": 25, "say": "Find 11 × 2 first, then double it.", "ask": "What is 11 × 4?", "look_for": {"right": "11 × 2 = 22, so 11 × 4 = 44", "mistake": "Writes 33: adds 11 again."}},
   {"n": 26, "say": "Let's count the rows and the counters in each row.", "ask": "What 4 facts match the array?", "look_for": {"right": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4", "mistake": "Writes 4 ÷ 24: does not start with the total."}}

@@ -35,7 +35,7 @@ L = dict(
     intro=dict(
         vocab=[("tens", "groups of 10: 20 is 2 tens"), ("increase", "go up: 342 + 20 = 362"), ("decrease", "go down: 275 − 30 = 245")],
         svg=pvs(3, 4, 2, kind="b", add=(0, 2, 0)),
-        rule="Add or subtract 10s: only the tens digit changes. The hundreds and the ones stay the same.",
+        rule="Add or subtract 10s: the tens digit changes. The ones digit stays the same.",
         stem="___ tens plus ___ tens is ___ tens.",
     ),
     ido=[
@@ -47,9 +47,9 @@ L = dict(
              notes="THINK ALOUD: “30 is 3 tens. I take away 3 rods.” Cross out 3 rods. “7 tens minus 3 tens is 4 tens. 275 − 30 = 245.” Point: the 2 hundreds and 5 ones did not move."),
     ],
     wedo=[
-        dict(prompt="Tiny says 153 − 50 = 13. Is Tiny correct?", svg=roomy(pvs(1, 5, 3, kind="b", cross=(0, 5, 0))),
+        dict(prompt="Tariq says 153 − 50 = 13. Is Tariq correct?", svg=roomy(pvs(1, 5, 3, kind="b", cross=(0, 5, 0))),
              work=yes_no() + fr("153 − 50 = {B}"), a="No · 0 tens · 153 − 50 = 103",
-             notes="ASK: “What is left in the hundreds?” (1 flat). “In the tens?” (0). “In the ones?” (3). SAY: “1 hundred, 0 tens, 3 ones is 103. The 0 holds the tens place. Tiny took away the hundred too.”"),
+             notes="ASK: “What is left in the hundreds?” (1 flat). “In the tens?” (0). “In the ones?” (3). SAY: “1 hundred, 0 tens, 3 ones is 103. The 0 holds the tens place. Tariq took away the hundred too.”"),
         dict(prompt="1. Work out 687 − 60. 2. Circle: do the tens increase or decrease?", svg=roomy(pvs(6, 8, 7)),
              work=fr("687 − 60 = {B}") + choices(["increase", "decrease"]), a="627 · decrease (by 6 tens)",
              notes="ASK: “Subtract: will the tens go up or down?” (down). “60 is how many tens?” (6). Partners say: “The tens digit will decrease by 6.” Then 8 tens minus 6 tens is 2 tens: 627."),
@@ -63,9 +63,9 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Use base 10. Complete.", svg=plus_rods(1, 4, 6, 3, s=8), work=fr("146 + 30 = {B}"), a="176"),
         dict(stars=1, prompt="Use the place value chart. Complete.", svg=roomy(pvs(4, 1, 2)), work=frs("412 + 40 = {B}", "412 − 10 = {B}"), a="452 · 402"),
-        dict(stars=1, prompt="Eva makes this number. Eva takes away 4 tens. Complete.", svg=roomy(pvs(4, 6, 3, kind="b")),
+        dict(stars=1, prompt="Eman makes this number. Eman takes away 4 tens. Complete.", svg=roomy(pvs(4, 6, 3, kind="b")),
              work=fr("{B} − 40 = {B}"), a="463 · 463 − 40 = 423"),
-        dict(stars=2, prompt="Tiny says 487 − 50 = 482. Is Tiny correct?", svg=speech("Tiny", "487 − 50 = 482", 230),
+        dict(stars=2, prompt="Khawla says 487 − 50 = 482. Is Khawla correct?", svg=speech("Khawla", "487 − 50 = 482", 230),
              work=yes_no() + fr("487 − 50 = {B}"), a="No · 437 (50 is 5 tens, not 5 ones)"),
         dict(stars=2, wide=True, prompt="Find the missing numbers.", work=frs("{B} − 40 = 255", "487 − {B} = 417"), a="295 · 70"),
         dict(stars=2, prompt="Circle the answer to 282 − 30.", work=big("282 − 30") + choices(["279", "252", "182"]),
@@ -96,15 +96,15 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = groups of 10: 20 is 2 tens</li><li><b>increase</b> = go up</li><li><b>decrease</b> = go down</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens are you adding or subtracting?”</li><li>“Show me on the chart. Change the tens.”</li><li>“Which digits stayed the same? Which changed?”</li></ul>
 <h4>Routine</h4><p>Read it, build it, change the tens, say the stem, check which digits stayed. Choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Read the amount as tens: “20 is 2 tens.”</li><li>Build the number with base 10 on the chart.</li><li>Add or take away rods in the tens only.</li><li>Say the stem: “___ tens plus ___ tens is ___ tens.”</li><li>Check: which digits stayed the same?</li><li>We Do starts with Tiny's 13: a 0 holds the tens place (103).</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Read the amount as tens: “20 is 2 tens.”</li><li>Build the number with base 10 on the chart.</li><li>Add or take away rods in the tens only.</li><li>Say the stem: “___ tens plus ___ tens is ___ tens.”</li><li>Check: which digits stayed the same?</li><li>We Do starts with Tariq's 13: a 0 holds the tens place (103).</li></ol>
 <h4>Watch for</h4><ul><li><b>Takes away the hundred too (153 − 50 = 13):</b> “Hundreds stay. What is left in each place?”</li><li><b>Adds 2, not 20:</b> “Say it as tens first: 20 is 2 tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says “increase” or “decrease” and by how many tens. Partner B moves the 10 counters and writes. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Changes the hundreds or ones (230 + 20 = 430 or 232):</b> “Only the tens change. Point to them.”</li><li><b>0 tens (504 + 90):</b> “0 tens plus 9 tens is 9 tens.”</li></ul>
 <h4>If stuck</h4><p>Drop to 2 digits on the chart (45 + 20), then go back to the 3-digit number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a place value chart on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: add and subtract 10s with base 10 (★ and ★★ Tiny). Leave the missing numbers, 0 tens and the two-step money problem until the model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>523 + 40 = 563 and 368 − 50 = 318. Shows: adds and subtracts 10s; only the tens change.</li><li>694 − 70 = 624; the hundreds and ones stay the same. Shows: names the place that changes.</li></ul>
-<h4>Show call</h4><p>Show 153 − 50 with Tiny's “13”. “Is Tiny right? Show me on the chart. What did Tiny do wrong?”</p>""",
+<h4>Skip if overloaded</h4><p>Protect: add and subtract 10s with base 10 (★ and ★★ Khawla). Leave the missing numbers, 0 tens and the two-step money problem until the model is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>523 + 40 = 563 and 368 − 50 = 318. Shows: adds and subtracts 10s; only the tens change.</li></ul>
+<h4>Show call</h4><p>Show 153 − 50 with Tariq's “13”. “Is Tariq right? Show me on the chart. What did Tariq do wrong?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tens plus ___ tens is ___ tens.” “The tens digit will increase / decrease by ___.” “The hundreds and ones stay the same.”</p><h4>Support</h4><p>Base 10, 100 / 10 / 1 counters and a place value chart on the tables.</p>""",
 }
@@ -155,12 +155,12 @@ for p, g in zip(L["ido"], [
         watch="Writing 272 (takes 3 ones). Response: “30 is 3 tens. Take rods, not cubes.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we check Tiny's answer to 153 − 50.",
-        steps=["Build 153.", "Take away 5 rods: 0 tens left.", "Read each place: 1 hundred, 0 tens, 3 ones.", "Write 103. Tiny is not correct."],
+    _gd(intro="In this problem we check Tariq's answer to 153 − 50.",
+        steps=["Build 153.", "Take away 5 rods: 0 tens left.", "Read each place: 1 hundred, 0 tens, 3 ones.", "Write 103. Tariq is not correct."],
         tools=[PV(153)],
-        point="The hundreds stay. 0 tens is written as 0: it holds the tens place.", say="“Is Tiny right? What is left in each place?”",
+        point="The hundreds stay. 0 tens is written as 0: it holds the tens place.", say="“Is Tariq right? What is left in each place?”",
         student="“5 tens minus 5 tens is 0 tens. The answer is 103.”",
-        ell="Frame: “Tiny is not correct because ___.” Point to each place as you read it.",
+        ell="Frame: “Tariq is not correct because ___.” Point to each place as you read it.",
         tier2="Build it and count: 1 flat, 0 rods, 3 cubes. Forced choice: “Is it 13 or 103?”",
         watch="Agreeing with 13 (drops the hundred). Response: “Is the flat still there? Then the hundreds digit is 1.”"),
     _gd(intro="In this problem we subtract 60 from 687. We say how the tens change.",
@@ -201,18 +201,18 @@ for p, g in zip(L["youdo"], [
         point="Add or subtract tens; the other digits stay.", tell="“Look at the sign. Plus: the tens go up. Minus: the tens go down.”",
         ell="Read each sentence aloud first. Frame: “___ tens plus ___ tens is ___ tens.”", tier2="One sentence at a time. Move the 10 counters on a real chart.",
         watch="412 − 10 = 42 (drops the 0). Response: “4 hundreds are still there. 0 tens holds the place: 402.”"),
-    _gd(intro="In this problem we read Eva's number and take away 4 tens.",
+    _gd(intro="In this problem we read Eman's number and take away 4 tens.",
         steps=["Count: 4 hundreds, 6 tens, 3 ones. Write 463.", "Write 463 − 40.", "6 tens minus 4 tens is 2 tens.", "Write 423."],
         tools=[PV(463)],
         point="Read the model, then subtract tens.", tell="“4 tens is 40. Write 40 in the subtraction.”",
-        ell="Pre-teach “takes away”. Frame: “Eva has ___. 4 tens is ___.”", tier2="Cross out 4 rods on the picture first.",
+        ell="Pre-teach “takes away”. Frame: “Eman has ___. 4 tens is ___.”", tier2="Cross out 4 rods on the picture first.",
         watch="Writing 463 − 4. Response: “4 tens is 40.”"),
-    _gd(intro="In this problem we check Tiny's answer to 487 − 50.",
-        steps=["50 is 5 tens.", "8 tens minus 5 tens is 3 tens.", "Write 437.", "Circle No: Tiny took 5 ones."],
+    _gd(intro="In this problem we check Khawla's answer to 487 − 50.",
+        steps=["50 is 5 tens.", "8 tens minus 5 tens is 3 tens.", "Write 437.", "Circle No: Khawla took 5 ones."],
         tools=[PV(487)],
-        point="★★ 50 is 5 tens, not 5 ones.", tell="“Say the amount as tens first. Then find Tiny's mistake.”",
-        ell="Frame: “Tiny is not correct. 50 is ___ tens.”", tier2="Build 487 and take 5 rods.",
-        watch="Agreeing with 482. Response: “Did Tiny take rods or cubes?”",
+        point="★★ 50 is 5 tens, not 5 ones.", tell="“Say the amount as tens first. Then find Khawla's mistake.”",
+        ell="Frame: “Khawla is not correct. 50 is ___ tens.”", tier2="Build 487 and take 5 rods.",
+        watch="Agreeing with 482. Response: “Did Khawla take rods or cubes?”",
         reveals="Whether the student isolates the tens place."),
     _gd(intro="In this problem we find the missing numbers.",
         steps=["___ − 40 = 255: add back 4 tens. 295.", "Check: 295 − 40 = 255.", "487 − ___ = 417: the tens went from 8 to 1. 70."],
@@ -434,7 +434,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 275 − 30 with your number cards.', choices=[244, 245, 246], answer=245, correct_when='Shows 245 (number cards, arrow cards or base ten): 7 tens minus 3 tens is 4 tens · 275 − 30 = 245', tool={'k': 'base10', 'a': 275, 'b': 30, 'op': '-'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · 0 tens · 153 − 50 = 103', tool={'k': 'base10', 'a': 153, 'b': 50, 'op': '-'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tariq correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · 0 tens · 153 − 50 = 103', tool={'k': 'base10', 'a': 153, 'b': 50, 'op': '-'}),
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[626, 627, 628], answer=627, correct_when='Points to or taps 627: 627 · decrease (by 6 tens)', tool={'k': 'base10', 'a': 687, 'b': 60, 'op': '-'}),
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[593, 594, 595], answer=594, correct_when='Points to or taps 594: 594 · increase (by 9 tens)', tool={'k': 'base10', 'a': 504, 'b': 90, 'op': '+'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 742 + 30 with your number cards.', choices=[771, 772, 773], answer=772, correct_when='Shows 772 (number cards, arrow cards or base ten): 772 · 722', tool={'k': 'pvchart', 'digits': 742, 'show': 'hidden'}),
@@ -443,7 +443,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 146 + 30 with your number cards.', choices=[175, 176, 177], answer=176, correct_when='Shows 176 (number cards, arrow cards or base ten): 176', tool={'k': 'base10', 'a': 146, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 412 + 40 with your number cards.', choices=[451, 452, 453], answer=452, correct_when='Shows 452 (number cards, arrow cards or base ten): 452 · 402', tool={'k': 'pvchart', 'digits': 412, 'show': 'hidden'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[422, 423, 424], answer=423, correct_when='Shows 423 after the steps: 463 · 463 − 40 = 423', tool={'k': 'base10', 'a': 463, 'op': 'show'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · 437 (50 is 5 tens, not 5 ones)', tool={'k': 'base10', 'a': 487, 'b': 50, 'op': '-'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khawla correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · 437 (50 is 5 tens, not 5 ones)', tool={'k': 'base10', 'a': 487, 'b': 50, 'op': '-'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [294, 295, 296], 'answer': 295, 'card': 'number'}, {'prompt': '295 and ___.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 295 · 70', tool={'k': 'base10', 'a': 255, 'op': 'show'}),
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[251, 252, 253], answer=252, correct_when='Points to or taps 252: 252', tool={'k': 'base10', 'a': 282, 'b': 30, 'op': '-'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 736 − 30 with your number cards.', choices=[705, 706, 707], answer=706, correct_when='Shows 706 (number cards, arrow cards or base ten): 706 · 987', tool={'k': 'base10', 'a': 736, 'op': 'show'}),

@@ -33,15 +33,15 @@
      "html": "quiz-path-multiplication-division-operations-g5/w01.html",
      "key_html": "quiz-path-multiplication-division-operations-g5/w01-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g5-add-and-subtract-integers",
-       "id": "G5_Add_and_subtract_integers",
-       "title": "Add and subtract integers"
+       "slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+       "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+       "title": "Multiply a 3-digit number by a 2-digit number"
       },
       {
        "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
@@ -60,12 +60,6 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g5 W01",
-        "rule": "count",
-        "msg": "5 questions (pathway: 6)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-g5 W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -75,12 +69,6 @@
         "where": "quiz-path-multiplication-division-operations-g5 W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g5 W01 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -102,13 +90,25 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-g5 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 3
      },
      "items": [
       {
@@ -117,43 +117,42 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.B.4"
+        "5.NBT.B.5"
        ],
-       "prompt": "Find 625,300 − 199,999. Circle the quick way.",
-       "form_prompt": "Find 625,300 − 199,999. Circle the quick way.",
+       "prompt": "Find 231 × 13. Complete the column method.",
+       "form_prompt": "Find 231 × 13. Complete the column method. 231 × 3 = (a) ___ 231 × 10 = (b) ___ 231 × 13 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) − 200,000, then + 1",
-        "b) − 200,000, then − 1",
-        "c) − 100,000, then + 1"
-       ],
-       "answer": "a) − 200,000, then + 1",
+       "kind": "text",
+       "choices": [],
+       "answer": "693; 2,310; 3,003",
        "accept": [
-        "a) − 200,000, then + 1",
-        "a) − 200000, then + 1",
-        "a",
-        "− 200,000, then + 1"
+        "693; 2,310; 3,003",
+        "693; 2310; 3003",
+        "693, 2,310, 3,003",
+        "693, 2310, 3003"
        ],
-       "paper_answer": "a) − 200,000, then + 1",
-       "answer_full": "a) − 200,000, then + 1. 425,301.",
+       "paper_answer": "693; 2,310; 3,003",
+       "answer_full": "693; 2,310; 3,003",
        "points": 1,
-       "help": "Find 625,300 − 199,999. Circle the quick way. What is the answer?",
-       "read_aloud": "Find 625,300 − 199,999. Circle the quick way. What is the answer?",
+       "help": "Find 231 × 13. Complete the column method.",
+       "read_aloud": "Find 231 × 13. Complete the column method.",
        "model_boxes": false,
-       "answer_line": "a) − 200,000, then + 1 b) − 200,000, then − 1 c) − 100,000, then + 1 The answer is ___ .",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g5/w01.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
-        "id": "G5_Add_and_subtract_integers",
-        "title": "Add and subtract integers",
-        "url": "/lessons/g5-add-and-subtract-integers/",
-        "slug": "g5-add-and-subtract-integers",
+        "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+        "title": "Multiply a 3-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+        "slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "LM"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -171,16 +170,67 @@
        "ccss": [
         "5.NBT.B.5"
        ],
-       "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "prompt": "Find 112 × 23. Complete the column method.",
+       "form_prompt": "Find 112 × 23. Complete the column method. 112 × 3 = (a) ___ 112 × 20 = (b) ___ 112 × 23 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "336; 2,240; 2,576",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "336; 2,240; 2,576",
+        "336; 2240; 2576",
+        "336, 2,240, 2,576",
+        "336, 2240, 2576"
+       ],
+       "paper_answer": "336; 2,240; 2,576",
+       "answer_full": "336; 2,240; 2,576",
+       "points": 1,
+       "help": "Find 112 × 23. Complete the column method.",
+       "read_aloud": "Find 112 × 23. Complete the column method.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g5/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+        "title": "Multiply a 3-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+        "slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "LM"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7176",
+       "accept": [
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -194,7 +244,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-g5/w01.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -214,23 +264,23 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g5-w01-3",
-       "n": 3,
+       "id": "quiz-path-multiplication-division-operations-g5-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "5.NBT.B.5"
        ],
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -244,7 +294,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-g5/w01.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -264,8 +314,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g5-w01-4",
-       "n": 4,
+       "id": "quiz-path-multiplication-division-operations-g5-w01-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -317,17 +367,17 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g5-w01-5",
-       "n": 5,
+       "id": "quiz-path-multiplication-division-operations-g5-w01-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
         "4.NBT.B.5"
        ],
        "prompt": "Find 86 × 5. Multiply by 10, then halve.",
-       "form_prompt": "Find 86 × 5. Multiply by 10, then halve. 86 × 10 = (a) ___ (b) ___ ÷ 2 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find 86 × 5. Multiply by 10, then halve. 86 × 5 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
        "answer": "430",
        "accept": [
@@ -380,9 +430,9 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g5-short-division",
-       "id": "G5_Short_division",
-       "title": "Short division"
+       "slug": "g5-division-using-factors",
+       "id": "G5_Division_using_factors",
+       "title": "Division using factors"
       },
       {
        "slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
@@ -455,7 +505,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
@@ -464,25 +514,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.B.6"
+        "5.NBT.B.6"
        ],
-       "prompt": "Find 7,085 ÷ 5. Use short division.",
-       "form_prompt": "Find 7,085 ÷ 5. Use short division.",
+       "prompt": "Complete. 60 = 10 × 6.",
+       "form_prompt": "Complete. 60 = 10 × 6. 240 ÷ 60 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1,417",
+       "answer": "4",
        "accept": [
-        "1,417",
-        "1417"
+        "4"
        ],
-       "paper_answer": "1,417",
-       "answer_full": "1,417",
+       "paper_answer": "24, 4",
+       "answer_full": "24, 4. 240 ÷ 60 = 4",
        "points": 1,
-       "help": "Find 7,085 ÷ 5. Use short division.",
-       "read_aloud": "Find 7,085 ÷ 5. Use short division.",
+       "help": "Complete. 60 = 10 × 6. What is 240 divided by 60?",
+       "read_aloud": "Complete. 60 = 10 × 6. What is 240 divided by 60?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "240 ÷ 60 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -491,13 +540,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G5_Short_division",
-        "title": "Short division",
-        "url": "/lessons/g5-short-division/",
-        "slug": "g5-short-division",
+        "id": "G5_Division_using_factors",
+        "title": "Division using factors",
+        "url": "/lessons/g5-division-using-factors/",
+        "slug": "g5-division-using-factors",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "B"
+        "problem": "You Do 3",
+        "helper": "chain"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -513,35 +562,41 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.B.6"
+        "5.NBT.B.6"
        ],
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "prompt": "Tamim says: “To find 4,320 ÷ 15, I divide by 5, then by 10.” Is Tamim correct? Circle it.",
+       "form_prompt": "Tamim says: “To find 4,320 ÷ 15, I divide by 5, then by 10.” Is Tamim correct? Circle it.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "127 r 2",
-       "accept": [
-        "127 r 2"
+       "kind": "choice",
+       "choices": [
+        "a) Yes: 5 + 10 = 15",
+        "b) No: 15 = 3 × 5, so divide by 3, then by 5",
+        "c) No: divide by 15, then by 1"
        ],
-       "paper_answer": "127 r 2",
-       "answer_full": "127 r 2",
+       "answer": "b) No: 15 = 3 × 5, so divide by 3, then by 5",
+       "accept": [
+        "b) No: 15 = 3 × 5, so divide by 3, then by 5",
+        "b",
+        "B"
+       ],
+       "paper_answer": "b) 15 = 3 × 5",
+       "answer_full": "b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288",
        "points": 1,
-       "help": "Find the answer.",
-       "read_aloud": "Find the answer.",
+       "help": "Tamim says: “To find 4,320 ÷ 15, I divide by 5, then by 10.” Is Tamim correct? Circle it.",
+       "read_aloud": "Tamim says: “To find 4,320 ÷ 15, I divide by 5, then by 10.” Is Tamim correct? Circle it.",
        "model_boxes": false,
-       "answer_line": "637 ÷ 5 =",
+       "answer_line": "a) Yes: 5 + 10 = 15 b) No: 15 = 3 × 5, so divide by 3, then by 5 c) No: divide by 15, then by 1",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Short_division",
-        "title": "Short division",
-        "url": "/lessons/g5-short-division/",
-        "slug": "g5-short-division",
+        "id": "G5_Division_using_factors",
+        "title": "Division using factors",
+        "url": "/lessons/g5-division-using-factors/",
+        "slug": "g5-division-using-factors",
         "week": "Week 2",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -656,8 +711,8 @@
        "ccss": [
         "5.NBT.B.6"
        ],
-       "prompt": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain.",
-       "form_prompt": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain.",
+       "form_prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -668,8 +723,8 @@
        "paper_answer": "True: 16 × 52 = 832",
        "answer_full": "True: 16 × 52 = 832",
        "points": 1,
-       "help": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
-       "read_aloud": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "help": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "read_aloud": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
        "model_boxes": false,
        "answer_line": "True False 16 × 52 = ___",
        "scoring": "auto",
@@ -777,7 +832,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -796,12 +851,6 @@
         "where": "quiz-path-multiplication-division-operations-g5 W03 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g5 W03 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -877,13 +926,19 @@
         "5.NBT.B.6"
        ],
        "prompt": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340.",
-       "form_prompt": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340.",
+       "form_prompt": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340. 2,924 ÷ 68 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "43 r 0",
+       "answer": "43",
        "accept": [
-        "43 r 0"
+        "43",
+        "43 r 0",
+        "43 r0",
+        "43r0",
+        "43 R 0",
+        "43 R0",
+        "43 remainder 0"
        ],
        "paper_answer": "43 r 0",
        "answer_full": "43 r 0 (it divides exactly)",
@@ -924,23 +979,22 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Use a part-whole model: 868 ÷ 4.",
-       "form_prompt": "Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use a part-whole model: 952 ÷ 7.",
+       "form_prompt": "Use a part-whole model on paper: 952 ÷ 7. 952 ÷ 7 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "200; 17; 217",
+       "answer": "136",
        "accept": [
-        "200; 17; 217",
-        "200, 17, 217"
+        "136"
        ],
-       "paper_answer": "217",
-       "answer_full": "200; 17; 217",
+       "paper_answer": "700 ÷ 7 = 100; 252 ÷ 7 = 36; 952 ÷ 7 = 136. Other right splits also count, such as 770 and 182.",
+       "answer_full": "700 ÷ 7 = 100; 252 ÷ 7 = 36; 952 ÷ 7 = 136. Other right splits also count, such as 770 and 182.",
        "points": 1,
-       "help": "Use a part-whole model: 868 ÷ 4. What is 800 divided by 4? What is 68 divided by 4?",
-       "read_aloud": "Use a part-whole model: 868 ÷ 4. What is 800 divided by 4? What is 68 divided by 4?",
+       "help": "Use a part-whole model: 952 ÷ 7. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Use a part-whole model: 952 ÷ 7. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "800 ÷ 4 = ___ 68 ÷ 4 = ___ 868 ÷ 4 = ___",
+       "answer_line": "___ ÷ 7 = ___ ___ ÷ 7 = ___ 952 ÷ 7 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -954,11 +1008,11 @@
         "url": "/lessons/g5-solve-problems-with-division/",
         "slug": "g5-solve-problems-with-division",
         "week": "Week 3",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": "pw"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -973,38 +1027,35 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Use a part-whole model: 636 ÷ 6.",
-       "form_prompt": "Use a part-whole model: 636 ÷ 6. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Divide by factors: 480 ÷ 6.",
+       "form_prompt": "Divide by factors: 480 ÷ 6. 480 ÷ 2 = (a) ___ (b) ___ ÷ 3 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "100; 6; 106",
+       "answer": "240; 240; 80",
        "accept": [
-        "100; 6; 106",
-        "100, 6, 106"
+        "240; 240; 80",
+        "240, 240, 80"
        ],
-       "paper_answer": "106",
-       "answer_full": "100; 6; 106",
+       "paper_answer": "80",
+       "answer_full": "240; 240 ÷ 3 = 80",
        "points": 1,
-       "help": "Use a part-whole model: 636 ÷ 6. What is 600 divided by 6? What is 36 divided by 6?",
-       "read_aloud": "Use a part-whole model: 636 ÷ 6. What is 600 divided by 6? What is 36 divided by 6?",
+       "help": "Divide by factors: 480 ÷ 6. What is 480 divided by 2? What numbers are missing in the number sentence?",
+       "read_aloud": "Divide by factors: 480 ÷ 6. What is 480 divided by 2? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "600 ÷ 6 = ___ 36 ÷ 6 = ___ 636 ÷ 6 = ___",
+       "answer_line": "480 ÷ 2 = ___ ___ ÷ 3 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g5/w03.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
         "slug": "g5-solve-problems-with-division",
         "week": "Week 3",
-        "problem": "You Do 2",
-        "helper": "pw"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -1023,15 +1074,14 @@
         "5.NBT.A.2"
        ],
        "prompt": "Complete the chain. Then work out 6.088 × 1,000.",
-       "form_prompt": "Complete the chain. Then work out 6.088 × 1,000. 6.088 × 1,000 = ___",
+       "form_prompt": "Complete the chain on paper: 6.088, then × 10, × 10, × 10. Then work out 6.088 × 1,000. 6.088 × 1,000 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "60.88; 608.8; 6,088; 6.088; 1,000; 6,088; 10; 10; 10; 1,000",
+       "answer": "6088",
        "accept": [
-        "60.88; 608.8; 6,088; 6.088; 1,000; 6,088; 10; 10; 10; 1,000",
-        "60.88; 608.8; 6088; 6.088; 1000; 6088; 10; 10; 10; 1000",
-        "60.88, 608.8, 6,088, 6.088, 1,000, 6,088, 10, 10, 10, 1,000"
+        "6088",
+        "6,088"
        ],
        "paper_answer": "60.88, 608.8, 6,088",
        "answer_full": "60.88, 608.8, 6,088. 6.088 × 1,000 = 6,088 (× 10 × 10 × 10 = × 1,000).",
@@ -1146,15 +1196,38 @@
        "title": "Divide by 10, 100 and 1,000"
       },
       {
-       "slug": "g5-primes-to-100",
-       "id": "G5_Primes_to_100",
-       "title": "Primes to 100"
+       "slug": "g5-reason-from-known-facts",
+       "id": "G5_Reason_from_known_facts",
+       "title": "Reason from known facts"
+      },
+      {
+       "slug": "g4-common-factors",
+       "id": "G4_Common_factors",
+       "title": "Common factors"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 1,
+      "warn": 4,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
        {
         "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-g5 W04 6",
@@ -1278,50 +1351,43 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "5.NBT.A.2",
-        "5.NBT.B.7"
+        "4.NBT.B.5"
        ],
-       "prompt": "Find the missing numbers.",
-       "form_prompt": "Find the missing numbers. 342 ÷ (a) ___ = 0.342 (b) ___ ÷ 10 = 7.09 30.7 ÷ 100 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6.",
+       "form_prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6. 85 × 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1,000; 70.9; 0.307",
+       "answer": "510",
        "accept": [
-        "1,000; 70.9; 0.307",
-        "1000; 70.9; 0.307",
-        "1,000, 70.9, 0.307"
+        "510"
        ],
-       "paper_answer": "0.307",
-       "answer_full": "1,000. 70.9. 0.307.",
+       "paper_answer": "510",
+       "answer_full": "510",
        "points": 1,
-       "help": "Find the missing numbers. What number is missing in 342 divided by box equals 0.342? What number is missing in box divided by 10 equals 7.09?",
-       "read_aloud": "Find the missing numbers. What number is missing in 342 divided by box equals 0.342? What number is missing in box divided by 10 equals 7.09?",
+       "help": "The bar shows 85 × 5 = 425. Work out 85 × 6. What is 85 times 6?",
+       "read_aloud": "The bar shows 85 × 5 = 425. Work out 85 × 6. What is 85 times 6?",
        "model_boxes": false,
-       "answer_line": "342 ÷ ___ = 0.342 ___ ÷ 10 = 7.09 30.7 ÷ 100 = ___",
+       "answer_line": "85 × 6 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g5/w04.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G5_Divide_by_10_100_and_1000",
-        "title": "Divide by 10, 100 and 1,000",
-        "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "slug": "g5-divide-by-10-100-and-1000",
+        "id": "G5_Reason_from_known_facts",
+        "title": "Reason from known facts",
+        "url": "/lessons/g5-reason-from-known-facts/",
+        "slug": "g5-reason-from-known-facts",
         "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "bar_more"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "0.332": "0.342",
-        "5.09": "7.09",
-        "20.7": "30.7",
-        "332": "342",
-        "50.9": "70.9",
-        "0.207": "0.307"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1333,26 +1399,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
-       "prompt": "List the factors of 43. Is 43 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5.",
+       "form_prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5. 25 × 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1; 43",
+       "answer": "125",
        "accept": [
-        "1; 43",
-        "1, 43"
+        "125"
        ],
-       "paper_answer": "1, 43",
-       "answer_full": "1, 43. Yes, 43 is prime.",
+       "paper_answer": "125",
+       "answer_full": "125",
        "points": 1,
-       "help": "List the factors of 43. Is 43 prime? Circle Yes or No.",
-       "read_aloud": "List the factors of 43. Is 43 prime? Circle Yes or No.",
+       "help": "The bar shows 25 × 4 = 100. Work out 25 × 5. What is 25 times 5?",
+       "read_aloud": "The bar shows 25 × 4 = 100. Work out 25 × 5. What is 25 times 5?",
        "model_boxes": false,
-       "answer_line": "Factors: ___ ___ Yes No",
-       "scoring": "teacher",
+       "answer_line": "25 × 5 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1360,19 +1425,17 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G5_Primes_to_100",
-        "title": "Primes to 100",
-        "url": "/lessons/g5-primes-to-100/",
-        "slug": "g5-primes-to-100",
+        "id": "G5_Reason_from_known_facts",
+        "title": "Reason from known facts",
+        "url": "/lessons/g5-reason-from-known-facts/",
+        "slug": "g5-reason-from-known-facts",
         "week": "Week 4",
         "problem": "You Do 3",
-        "helper": "arrays"
+        "helper": "bar_more"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "13": "43"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1386,24 +1449,27 @@
        "ccss": [
         "4.OA.B.4"
        ],
-       "prompt": "List the factors of 23. Is 23 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "prompt": "List the factors. Ring the common factors of 6 and 15.",
+       "form_prompt": "List the factors of 6 and 15 on paper. Type the common factors in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 23",
+       "answer": "1; 3",
        "accept": [
-        "1; 23",
-        "1, 23"
+        "1; 3",
+        "1;3",
+        "1, 3",
+        "1 and 3",
+        "1,3"
        ],
-       "paper_answer": "1, 23",
-       "answer_full": "1, 23. Yes, 23 is prime.",
+       "paper_answer": "6: 1, 2, 3, 6",
+       "answer_full": "6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3",
        "points": 1,
-       "help": "List the factors of 23. Is 23 prime? Circle Yes or No.",
-       "read_aloud": "List the factors of 23. Is 23 prime? Circle Yes or No.",
+       "help": "List the factors. Ring the common factors of 6 and 15.",
+       "read_aloud": "List the factors. Ring the common factors of 6 and 15.",
        "model_boxes": false,
-       "answer_line": "Factors: ___ ___ Yes No",
-       "scoring": "teacher",
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1411,19 +1477,17 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G5_Primes_to_100",
-        "title": "Primes to 100",
-        "url": "/lessons/g5-primes-to-100/",
-        "slug": "g5-primes-to-100",
+        "id": "G4_Common_factors",
+        "title": "Common factors",
+        "url": "/lessons/g4-common-factors/",
+        "slug": "g4-common-factors",
         "week": "Week 4",
-        "problem": "You Do 3",
-        "helper": "arrays"
+        "problem": "You Do 1",
+        "helper": "FL"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "13": "23"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1437,38 +1501,396 @@
        "ccss": [
         "4.OA.B.4"
        ],
-       "prompt": "Write the prime factors of 30. Use a factor tree.",
-       "form_prompt": "Write the prime factors of 30. Use a factor tree. 30 = (a) ___ × (b) ___ × (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find the common factors of 20 and 32.",
+       "form_prompt": "Find the common factors of 20 and 32. Type them in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 3; 5",
+       "answer": "1; 2; 4",
        "accept": [
-        "2; 3; 5",
-        "2, 3, 5"
+        "1; 2; 4",
+        "1;2;4",
+        "1, 2, 4",
+        "1, 2 and 4",
+        "1,2,4"
        ],
-       "paper_answer": "30 = 2 × 3 × 5",
-       "answer_full": "30 = 2 × 3 × 5",
+       "paper_answer": "1, 2 and 4",
+       "answer_full": "1, 2 and 4",
        "points": 1,
-       "help": "Write the prime factors of 30. Use a factor tree. What numbers are missing in the number sentence?",
-       "read_aloud": "Write the prime factors of 30. Use a factor tree. What numbers are missing in the number sentence?",
+       "help": "Find the common factors of 20 and 32.",
+       "read_aloud": "Find the common factors of 20 and 32.",
        "model_boxes": false,
-       "answer_line": "30 = ___ × ___ × ___",
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Common_factors",
+        "title": "Common factors",
+        "url": "/lessons/g4-common-factors/",
+        "slug": "g4-common-factors",
+        "week": "Week 4",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w05": {
+     "name": "Week 5 quiz",
+     "week": 5,
+     "unit_week": 5,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g5/w05.pdf",
+     "key": "quiz-path-multiplication-division-operations-g5/w05-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g5/w05.html",
+     "key_html": "quiz-path-multiplication-division-operations-g5/w05-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-common-multiples",
+       "id": "G4_Common_multiples",
+       "title": "Common multiples"
+      },
+      {
+       "slug": "g5-add-or-multiply",
+       "id": "G5_Add_or_multiply",
+       "title": "Add or multiply?"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W05 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W05 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W05 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g5 W05 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w05-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.B.4"
+       ],
+       "prompt": "Complete the lists. Ring the common multiples.",
+       "form_prompt": "Complete the lists. Ring the common multiples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3s: 3 to 30",
+       "answer_full": "3s: 3 to 30. 9s: 9 to 90. In both lists: 9, 18 and 27. (The other 9s, 36 to 90, are common multiples too.)",
+       "points": 1,
+       "help": "Complete the lists. Ring the common multiples.",
+       "read_aloud": "Complete the lists. Ring the common multiples.",
+       "model_boxes": false,
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g5/w04.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-multiplication-division-operations-g5/w05.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G5_Primes_to_100",
-        "title": "Primes to 100",
-        "url": "/lessons/g5-primes-to-100/",
-        "slug": "g5-primes-to-100",
-        "week": "Week 4",
+        "id": "G4_Common_multiples",
+        "title": "Common multiples",
+        "url": "/lessons/g4-common-multiples/",
+        "slug": "g4-common-multiples",
+        "week": "Week 5",
+        "problem": "You Do 2",
+        "helper": "mult_rows"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.B.4"
+       ],
+       "prompt": "Write the first three common multiples of 3 and 6.",
+       "form_prompt": "Write the first three common multiples of 3 and 6. Type them in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 12; 18",
+       "accept": [
+        "6; 12; 18",
+        "6;12;18",
+        "6, 12, 18",
+        "6, 12 and 18",
+        "6,12,18"
+       ],
+       "paper_answer": "6, 12, 18",
+       "answer_full": "6, 12, 18",
+       "points": 1,
+       "help": "Write the first three common multiples of 3 and 6.",
+       "read_aloud": "Write the first three common multiples of 3 and 6.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Common_multiples",
+        "title": "Common multiples",
+        "url": "/lessons/g4-common-multiples/",
+        "slug": "g4-common-multiples",
+        "week": "Week 5",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w05-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.B.4"
+       ],
+       "prompt": "Shade the multiples of 6. Ring the multiples of 9. Write the common multiples.",
+       "form_prompt": "Shade the multiples of 6. Ring the multiples of 9. Write the common multiples. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 36; 54",
+       "accept": [
+        "18; 36; 54",
+        "18, 36, 54"
+       ],
+       "paper_answer": "18, 36 and 54",
+       "answer_full": "18, 36 and 54",
+       "points": 1,
+       "help": "Shade the multiples of 6. Ring the multiples of 9. Write the common multiples. What numbers are missing in the number sentence?",
+       "read_aloud": "Shade the multiples of 6. Ring the multiples of 9. Write the common multiples. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g5/w05.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Common_multiples",
+        "title": "Common multiples",
+        "url": "/lessons/g4-common-multiples/",
+        "slug": "g4-common-multiples",
+        "week": "Week 5",
+        "problem": "You Do 5",
+        "helper": "grid100"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w05-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. B is ___ times the size of A.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Complete.",
+       "read_aloud": "Complete.",
+       "model_boxes": false,
+       "answer_line": "B is ___ times the size of A.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g5/w05.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Add_or_multiply",
+        "title": "Add or multiply?",
+        "url": "/lessons/g5-add-or-multiply/",
+        "slug": "g5-add-or-multiply",
+        "week": "Week 5",
+        "problem": "You Do 3",
+        "helper": "cbars"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w05-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. B is ___ times the size of A.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Complete.",
+       "read_aloud": "Complete.",
+       "model_boxes": false,
+       "answer_line": "B is ___ times the size of A.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g5/w05.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Add_or_multiply",
+        "title": "Add or multiply?",
+        "url": "/lessons/g5-add-or-multiply/",
+        "slug": "g5-add-or-multiply",
+        "week": "Week 5",
+        "problem": "You Do 3",
+        "helper": "cbars"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "12": "30"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w05-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "form_prompt": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "35; 63",
+       "accept": [
+        "35; 63",
+        "35, 63"
+       ],
+       "paper_answer": "35 and 63",
+       "answer_full": "35 and 63",
+       "points": 1,
+       "help": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "read_aloud": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "model_boxes": false,
+       "answer_line": "Add 14: ___ Multiply by 3: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Add_or_multiply",
+        "title": "Add or multiply?",
+        "url": "/lessons/g5-add-or-multiply/",
+        "slug": "g5-add-or-multiply",
+        "week": "Week 5",
         "problem": "Exit ticket 2",
-        "helper": "factor_tree"
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1487,13 +1909,35 @@
  "strand_name": "Multiplication and Division",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "g5-division-using-factors",
-  "g5-reason-from-known-facts",
+  "g5-add-and-subtract-integers",
+  "g5-short-division",
   "g5-common-factors",
   "g5-common-multiples",
   "g5-mental-calculations-and-estimation",
   "g5-rules-of-divisibility",
+  "g5-primes-to-100",
   "g5-factors"
  ],
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "g5-use-ratio-language",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "g5-introduction-to-the-ratio-symbol",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "g5-ratio-and-fractions",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "g5-ratio-problems",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "g5-proportion-problems",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
 }

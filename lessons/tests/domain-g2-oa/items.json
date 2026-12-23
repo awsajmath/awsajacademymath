@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G2.OA",
  "name": "Operations and Algebraic Thinking",
  "grade": "G2",
@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -45,7 +45,7 @@
     {
      "id": "G2_Apply_number_bonds_within_10",
      "title": "Apply number bonds within 10",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "2.OA.B.2"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Multiplication_equal_groups",
      "title": "Multiplication - equal groups",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "2.OA.C.4",
       "3.OA.A.1"
@@ -74,7 +74,7 @@
     {
      "id": "G1_Make_equal_groups",
      "title": "Make equal groups",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G1_Add_equal_groups",
      "title": "Add equal groups",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
@@ -102,7 +102,7 @@
     {
      "id": "K_Make_arrays",
      "title": "Make arrays",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "G2_Odd_and_even_numbers",
      "title": "Odd and even numbers",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.3"
      ],
@@ -130,7 +130,7 @@
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W29",
+     "week": "W30",
      "codes": [
       "2.OA.A.1"
      ],
@@ -144,7 +144,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "2.OA.A.1"
      ],
@@ -248,19 +248,19 @@
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain",
       "rule": "sampled",
-      "msg": "\"Apply number bonds within 10\" (G2_Apply_number_bonds_within_10, W27) has no problem that makes an assessment item"
+      "msg": "\"Apply number bonds within 10\" (G2_Apply_number_bonds_within_10, W28) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain",
       "rule": "sampled",
-      "msg": "\"Multiplication - equal groups\" (G2_Multiplication_equal_groups, W27) has no item: the exam samples the lessons"
+      "msg": "\"Multiplication - equal groups\" (G2_Multiplication_equal_groups, W28) has no item: the exam samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g2-oa/domain-pre.pdf",
      "key": "domain-g2-oa/domain-pre-key.pdf",
      "pages": 3,
@@ -275,13 +275,13 @@
        "review": false,
        "ccss_label": "2.OA.B.2",
        "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Write the fact family. 14, 8, 6. Write 2 sentences with + and 2 sentences with −. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8 + 6 = 14",
+       "answer": "1",
        "accept": [
-        "8 + 6 = 14"
+        "1"
        ],
        "paper_answer": "8 + 6 = 14",
        "answer_full": "8 + 6 = 14 · 6 + 8 = 14 · 14 − 8 = 6 · 14 − 6 = 8",
@@ -316,7 +316,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -351,7 +351,7 @@
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -369,7 +369,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -405,7 +405,7 @@
         "id": "G1_Add_equal_groups",
         "title": "Add equal groups",
         "url": "/lessons/g1-add-equal-groups/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "grp",
         "slug": "g1-add-equal-groups"
@@ -420,7 +420,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -455,7 +455,7 @@
         "id": "K_Make_arrays",
         "title": "Make arrays",
         "url": "/lessons/k-make-arrays/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "objarr",
         "slug": "k-make-arrays"
@@ -473,7 +473,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -486,14 +486,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. (a) ___ pairs. (b) ___ left over. Is 15 odd or even? 15 is (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1",
+       "answer": "7; 1; odd",
        "accept": [
-        "7; 1",
-        "7, 1"
+        "7; 1; odd",
+        "7; 1; Odd",
+        "7, 1, odd",
+        "7, 1, Odd"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -509,7 +511,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -524,7 +526,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -537,14 +539,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. (a) ___ pairs. (b) ___ left over. Is 7 odd or even? 7 is (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1",
+       "answer": "3; 1; odd",
        "accept": [
-        "3; 1",
-        "3, 1"
+        "3; 1; odd",
+        "3; 1; Odd",
+        "3, 1, odd",
+        "3, 1, Odd"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
@@ -560,7 +564,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -575,7 +579,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -610,7 +614,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm",
         "slug": "g2-solve-one-step-word-problems-using-bar-models"
@@ -629,7 +633,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -646,9 +650,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -664,7 +669,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "steps2",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
@@ -679,15 +684,15 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       }
      ],
-     "week": "W27"
+     "week": "W31"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g2-oa/domain-post.pdf",
      "key": "domain-g2-oa/domain-post-key.pdf",
      "pages": 3,
@@ -702,13 +707,13 @@
        "review": false,
        "ccss_label": "2.OA.B.2",
        "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Write the fact family. 15, 8, 7. Write 2 sentences with + and 2 sentences with −. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8 + 7 = 15",
+       "answer": "1",
        "accept": [
-        "8 + 7 = 15"
+        "1"
        ],
        "paper_answer": "8 + 7 = 15",
        "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
@@ -743,7 +748,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -778,7 +783,7 @@
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -796,7 +801,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -832,7 +837,7 @@
         "id": "G1_Add_equal_groups",
         "title": "Add equal groups",
         "url": "/lessons/g1-add-equal-groups/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "grp",
         "slug": "g1-add-equal-groups"
@@ -847,7 +852,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -882,7 +887,7 @@
         "id": "K_Make_arrays",
         "title": "Make arrays",
         "url": "/lessons/k-make-arrays/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "objarr",
         "slug": "k-make-arrays"
@@ -900,7 +905,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -913,14 +918,16 @@
        "review": false,
        "ccss_label": "2.OA.C.3",
        "prompt": "Is 8 odd or even? Write the doubles fact.",
-       "form_prompt": "Is 8 odd or even? Write the doubles fact. 8 is odd even 8 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 8 odd or even? Write the doubles fact. 8 is (a) ___ 8 = (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 4",
+       "answer": "even; 4; 4",
        "accept": [
-        "4; 4",
-        "4, 4"
+        "even; 4; 4",
+        "Even; 4; 4",
+        "even, 4, 4",
+        "Even, 4, 4"
        ],
        "paper_answer": "Even",
        "answer_full": "Even. 8 = 4 + 4",
@@ -929,14 +936,14 @@
        "read_aloud": "Say: \"Is 8 odd or even? Write the doubles fact.\" Point to the picture. Read the answer line: \"8 is odd even 8 = blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "8 is odd even 8 = ___ + ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-5.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "tower",
         "slug": "g2-odd-and-even-numbers"
@@ -951,7 +958,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -987,7 +994,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g2-odd-and-even-numbers"
@@ -1002,7 +1009,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -1037,7 +1044,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm",
         "slug": "g2-solve-one-step-word-problems-using-bar-models"
@@ -1055,7 +1062,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -1068,13 +1075,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
-       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -1090,7 +1104,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "cmp",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
@@ -1105,12 +1119,12 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       }
      ],
-     "week": "W30"
+     "week": "W31"
     }
    }
   }
@@ -1121,11 +1135,11 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W27-W30"
+   "weeks": "W28-W31"
   }
  ],
- "pre_week": "W27",
- "post_week": "W30",
+ "pre_week": "W28",
+ "post_week": "W31",
  "standards_taught": [
   "2.OA.A.1",
   "2.OA.B.2",

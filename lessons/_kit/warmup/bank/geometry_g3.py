@@ -413,7 +413,7 @@ def turnangle(grade, level, rng):
                   calc=dict(start=start, q=q, cw=cw), min_h=COMPASS_MM,
                   steps=[S(f'Start facing {WORD[start]}.', start), S(f'Turn {way}, {q} quarter{"s" if q > 1 else ""}.',
                                                                     ' → '.join(D.DIRS[(i0 + (j if cw else -j)) % 4] for j in range(q + 1))),
-                         S(f'{nm} faces {WORD[right]} now.', right)])
+                         S(f'You face {WORD[right]} now.', right)])
     h0 = rng.choice([12, 12, 3, 6, 9])
     q = rng.choice([1, 2, 3])
     h1 = (h0 + 3 * q - 1) % 12 + 1
@@ -599,7 +599,7 @@ def quads(grade, level, rng):
     names = shuffled(rng, [want] + QCONF[want])
     pic = mshape(QUAD[k], 270, 200, fill=rng.choice(D.FILLS), rot=0 if sup else rng.choice([0, 0, 15, -20]),
                  par=want in ('parallelogram', 'trapezoid'))
-    return mk('quads', grade, level, 'Circle the name of the shape.', choice(names, names.index(want)), pic,
+    return mk('quads', grade, level, 'Circle the best name for the shape.', choice(names, names.index(want)), pic,
               mistakes={'square': 'rectangle or rhombus: a square is both, but it has 4 equal sides AND 4 right angles.',
                         'rectangle': 'square: the sides are not all equal.', 'rhombus': 'square: a rhombus has no right angles.',
                         'parallelogram': 'rectangle: there are no right angles.', 'trapezoid': 'parallelogram: only 1 pair of sides is parallel.',
@@ -876,7 +876,7 @@ def gridshape(grade, level, rng):
         w, h = rng.choice([(4, 2), (2, 3), (4, 3), (3, 1)]); P = [(x0, y0), (x0 + w, y0), (x0 + w, y0 + h), (x0, y0 + h)]
     txt = ', '.join(f'{"ABCD"[i]} {xy(p)}' for i, p in enumerate(P))
     names = ['triangle', 'square', 'rectangle']
-    return mk('gridshape', grade, level, f'Join {txt} in order. Name the shape.', choice(names, names.index(k)),
+    return mk('gridshape', grade, level, f'Join {txt} in order. What is the best name for the shape?', choice(names, names.index(k)),
               mistakes='square: 4 vertices, but the sides are not all the same length.' if k == 'rectangle'
               else 'rectangle: count the squares along each side. All 4 are equal.' if k == 'square' else 'Counted the numbers, not the vertices.',
               say='Plot each vertex: across, then up. Join them in order. Count the vertices and the squares along each side.',

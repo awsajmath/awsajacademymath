@@ -1,0 +1,525 @@
+{
+ "pre-1": {
+  "goal": "We find: 12 + 8 = ?",
+  "steps": [
+   "12 is 10 and 2.",
+   "Think 2 + 8 = 10.",
+   "10 and 10 make 20.",
+   "So 12 + 8 = 20."
+  ],
+  "why": "2 and 8 make a new ten. 2 tens make 20.",
+  "say": [
+   "12 is 10 and 2.",
+   "2 + 8 = 10.",
+   "12 + 8 = 20."
+  ],
+  "answer": "12 + 8 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: 3 minutes in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 3 bars of 60.",
+   "Count in 60s: 60, 120. Then 60 more.",
+   "So 3 minutes = 180 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 3 minutes is 3 groups of 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "60 + 60 + 60 = 180.",
+   "It is 180 seconds."
+  ],
+  "answer": "3 minutes = 180 seconds.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "60"], [1, 2, "60"], [2, 3, "60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 seconds"}]}]
+ },
+ "ido-0": {
+  "goal": "We find: 8:45 a.m. on the 24-hour clock.",
+  "steps": [
+   "Find 8:45 a.m. on the day line. It is before 12 noon.",
+   "It is a.m. The hour stays 8. Use 2 digits: 08.",
+   "The minutes stay 45.",
+   "So 8:45 a.m. is 08:45."
+  ],
+  "why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour.",
+  "say": [
+   "It is a.m.",
+   "The hour stays 8.",
+   "It is 08:45."
+  ],
+  "answer": "8:45 a.m. is 08:45."
+ },
+ "ido-1": {
+  "goal": "We find: 8:45 p.m. on the 24-hour clock.",
+  "steps": [
+   "Find 8:45 p.m. on the day line. It is after 12 noon.",
+   "It is p.m. Count on 12 hours: 8 + 12 = 20.",
+   "The minutes stay 45.",
+   "So 8:45 p.m. is 20:45."
+  ],
+  "why": "p.m. hours come after the 12 morning hours: 8 + 12 = 20.",
+  "say": [
+   "It is p.m.",
+   "8 + 12 = 20.",
+   "It is 20:45."
+  ],
+  "answer": "8:45 p.m. is 20:45."
+ },
+ "ido-2": {
+  "goal": "We find: 12:41 a.m. on the 24-hour clock.",
+  "steps": [
+   "Find 12:41 a.m. on the day line. It is just after midnight.",
+   "Midnight is 00 on the 24-hour clock.",
+   "The minutes stay 41.",
+   "So 12:41 a.m. is 00:41."
+  ],
+  "why": "The day starts at midnight, 00:00 on the 24-hour clock.",
+  "say": [
+   "12 a.m. is midnight.",
+   "Midnight is 00.",
+   "It is 00:41."
+  ],
+  "answer": "12:41 a.m. is 00:41."
+ },
+ "wedo-0": {
+  "goal": "We find: 3:15 p.m. on the 24-hour clock.",
+  "steps": [
+   "Find 3:15 p.m. on the day line. It is after 12 noon.",
+   "It is p.m. Count on 12 hours: 3 + 12 = 15.",
+   "The minutes stay 15.",
+   "So 3:15 p.m. is 15:15."
+  ],
+  "why": "p.m. hours come after the 12 morning hours: 3 + 12 = 15.",
+  "say": [
+   "It is p.m.",
+   "3 + 12 = 15.",
+   "It is 15:15."
+  ],
+  "answer": "3:15 p.m. is 15:15."
+ },
+ "wedo-1": {
+  "goal": "We find: 7:05 a.m. on the 24-hour clock.",
+  "steps": [
+   "Find 7:05 a.m. on the day line. It is before 12 noon.",
+   "It is a.m. The hour stays 7. Use 2 digits: 07.",
+   "The minutes stay 05.",
+   "So 7:05 a.m. is 07:05."
+  ],
+  "why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour.",
+  "say": [
+   "It is a.m.",
+   "The hour stays 7.",
+   "It is 07:05."
+  ],
+  "answer": "7:05 a.m. is 07:05."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 10:22 a.m. the same as 22:10?",
+  "steps": [
+   "Hours come first, then minutes.",
+   "10:22 a.m. is 10 hours and 22 minutes.",
+   "It is a.m. The hour stays 10: 10:22.",
+   "22:10 has the hours and minutes the wrong way round.",
+   "So circle False. 10:22 a.m. is 10:22."
+  ],
+  "why": "In the morning the hour stays the same, and the hour is written first.",
+  "say": [
+   "Hours first, then minutes.",
+   "It is a.m., so keep 10.",
+   "10:22 a.m. is 10:22."
+  ],
+  "answer": "False. 10:22 a.m. is 10:22.",
+  "pic": {
+   "fp": "t2gczn",
+   "make": [
+    ["Make 10:22 with number cards. The hours come first.", {"k": "cards", "items": [["10", "hours"], ["22", "minutes"]]}],
+    ["Make Wafa's time under it: 22:10. Look at the hours in each time.", [{"k": "cards", "items": [["10", "hours"], ["22", "minutes"]]}, {"k": "cards", "items": [["22", "hours"], ["10", "minutes"]]}]],
+    ["Set a clock to 10:22. It is a.m., the morning. Is it 22 hours after midnight?", {"k": "clock", "times": ["10:22"], "names": ["10:22 a.m."]}]
+   ],
+   "see": [
+    ["Read the clock. Wafa says 22:10. The hours come first: 22.", {"k": "own", "marks": [["line", 62, 82, 116, 82, "o"]]}],
+    ["10:22 a.m. is in the morning. Find it on the day line.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "pts": [[622, "10:22 a.m.", "g"]]}]],
+    ["Now find 22:10 on the day line. Is it in the morning or at night?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "pts": [[622, "10:22 a.m.", "g"], [1330, "22:10", "r"]]}]],
+    ["So are the 2 times the same? Circle True or False.", [{"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "pts": [[622, "10:22 a.m.", "g"], [1330, "22:10", "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the time 1 hour 15 minutes after 11:30 p.m., on the 24-hour clock.",
+  "steps": [
+   "Start at 11:30 p.m.",
+   "Jump on 1 hour to 12:30 a.m.",
+   "Jump on 15 minutes to 12:45 a.m.",
+   "It is just after midnight. On the 24-hour clock, the hour is 00.",
+   "So 1 hour 15 minutes later it is 00:45."
+  ],
+  "why": "From 11:30 p.m. to 12:45 a.m. is 1 hour and 15 minutes.",
+  "say": [
+   "Start at 11:30 p.m.",
+   "Jump the hours first.",
+   "It ends at 12:45 a.m."
+  ],
+  "answer": "1 hour 15 minutes later it is 00:45.",
+  "keep": [{"k": "open", "stops": ["11:30", "", "?"], "at": [0.0, 76.9, 100.0]}, {"k": "open", "stops": ["11:30", "12:30", "?"], "at": [0.0, 76.9, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["11:30", "12:30", "12:45"], "at": [0.0, 76.9, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "12", "45", "a.m."], ["24-hour", "00", "?", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "12", "45", "a.m."], ["24-hour", "00", "45", ""]], "first": true}]
+ },
+ "youdo-0": {
+  "goal": "We find: 4:00 p.m. on the 24-hour clock.",
+  "steps": [
+   "Find 4:00 p.m. on the day line. It is after 12 noon.",
+   "It is p.m. Count on 12 hours: 4 + 12 = 16.",
+   "The minutes stay 00.",
+   "So 4:00 p.m. is 16:00."
+  ],
+  "why": "p.m. hours come after the 12 morning hours: 4 + 12 = 16.",
+  "say": [
+   "It is p.m.",
+   "4 + 12 = 16.",
+   "It is 16:00."
+  ],
+  "answer": "4:00 p.m. is 16:00."
+ },
+ "youdo-1": {
+  "goal": "We find: 9:30 a.m. on the 24-hour clock.",
+  "steps": [
+   "Find 9:30 a.m. on the day line. It is before 12 noon.",
+   "It is a.m. The hour stays 9. Use 2 digits: 09.",
+   "The minutes stay 30.",
+   "So 9:30 a.m. is 09:30."
+  ],
+  "why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour.",
+  "say": [
+   "It is a.m.",
+   "The hour stays 9.",
+   "It is 09:30."
+  ],
+  "answer": "9:30 a.m. is 09:30."
+ },
+ "youdo-2": {
+  "goal": "We find: the evening time on the 24-hour clock.",
+  "steps": [
+   "Read the clock: 6:20.",
+   "It is evening, so it is p.m.",
+   "Count on 12 hours: 6 + 12 = 18.",
+   "The minutes stay 20.",
+   "So the time is 18:20."
+  ],
+  "why": "6:20 in the evening is 6:20 p.m., and 6 + 12 = 18.",
+  "say": [
+   "It is evening: p.m.",
+   "6 + 12 = 18.",
+   "6:20 p.m. is 18:20."
+  ],
+  "answer": "The time is 18:20.",
+  "note": "Card text has no time (it is on the clock); 6:20 is from the guide.",
+  "pic": {
+   "fp": "peew6y",
+   "make": [
+    ["Set a clock to match the picture. The time is 6:20.", {"k": "clock", "times": ["6:20"]}],
+    ["It is evening. Put the p.m. card next to the clock.", [{"k": "clock", "times": ["6:20"]}, {"k": "cards", "items": [["a.m.", "morning"], ["p.m.", "after 12 noon"]], "now": [1]}]],
+    ["Put out number cards from 12. Take 1 step for each hour. 6 p.m. is 6 steps after 12.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "16", "17", "?"], {"j": "+1"}]]}]
+   ],
+   "see": [
+    ["Read the clock. The blue hand is past 6. The red hand is on 4: 20 minutes.", {"k": "own", "crop": [-4, -4, 400, 212]}],
+    ["Look at the moon. It is evening, after 12 noon: p.m.", {"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212]}],
+    ["Find 6 p.m. on the day line. Start at 12:00. Count on 6 hours.", [{"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212], "h": 150}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "jumps": [[720, 1080, "+ 6 hours"]], "ask": [1080]}]],
+    ["So write the new hour first. The minutes stay the same.", [{"k": "own", "crop": [-4, -4, 400, 212], "h": 170}, {"k": "eq", "rows": ["6:20 p.m. = [?] : 20"]}]]
+   ]
+  },
+  "fill": ["18"]
+ },
+ "youdo-3": {
+  "goal": "We decide: which time is 2:35 p.m.",
+  "steps": [
+   "It is p.m. Count on 12 hours: 2 + 12 = 14.",
+   "The minutes stay 35.",
+   "a) 02:35 is a.m. b) 12:35 and d) 20:35 do not match.",
+   "So circle c) 14:35."
+  ],
+  "why": "2:35 p.m. is after noon: 2 + 12 = 14.",
+  "say": [
+   "It is p.m.",
+   "2 + 12 = 14.",
+   "2:35 p.m. is 14:35."
+  ],
+  "answer": "2:35 p.m. is c) 14:35.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 6, 9, 18, 21], "j": [[2, 14, "+12", 0]], "m": {"2": "r", "14": "b"}}], ["eq", "2 + 12 = {b:14}", 36], ["opt", ["a) 02:35", "b) 12:35", ["c) 14:35", "now"], "d) 20:35"], {"per": 4}]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: 12:15 p.m. on the 24-hour clock.",
+  "steps": [
+   "Find 12:15 p.m. on the day line. It is just after 12 noon.",
+   "12 noon is 12 on the 24-hour clock.",
+   "The minutes stay 15.",
+   "So 12:15 p.m. is 12:15."
+  ],
+  "why": "12 noon is 12:00 on the 24-hour clock, so the hour stays 12.",
+  "say": [
+   "12 noon is 12:00.",
+   "The hour stays 12.",
+   "It is 12:15."
+  ],
+  "answer": "12:15 p.m. is 12:15."
+ },
+ "youdo-5": {
+  "goal": "We decide: is midnight 24:00?",
+  "steps": [
+   "Find midnight on the day line.",
+   "A new day starts at midnight.",
+   "The 24-hour clock starts the day at 00:00.",
+   "So circle False. Midnight is 00:00."
+  ],
+  "why": "The day line goes from 00 at midnight to 23:59, then starts again at 00:00.",
+  "say": [
+   "A new day starts at midnight.",
+   "Midnight is 00:00.",
+   "Mo is not right."
+  ],
+  "answer": "False. Midnight is 00:00."
+ },
+ "youdo-6": {
+  "goal": "We find: the end time of school on the 24-hour clock.",
+  "steps": [
+   "Start at 7:30 a.m.",
+   "Jump on 6 hours to 1:30 p.m.",
+   "Jump on 30 minutes to 2:00 p.m.",
+   "It is p.m. Count on 12 hours: 2 + 12.",
+   "So school ends at 14:00."
+  ],
+  "why": "From 7:30 a.m. to 2:00 p.m. is 6 hours and 30 minutes.",
+  "say": [
+   "Start at 7:30 a.m.",
+   "Jump the hours first.",
+   "It ends at 2:00 p.m."
+  ],
+  "answer": "School ends at 14:00.",
+  "keep": [{"k": "open", "stops": ["7:30", "", "?"], "at": [0.0, 79.4, 100.0]}, {"k": "open", "stops": ["7:30", "1:30", "?"], "at": [0.0, 79.4, 100.0], "jumps": [[0, 1, "+6 h"]]}, {"k": "open", "stops": ["7:30", "1:30", "2:00"], "at": [0.0, 79.4, 100.0], "jumps": [[0, 1, "+6 h"], [1, 2, "+30 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "00", "p.m."], ["24-hour", "?", "00", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "00", "p.m."], ["24-hour", "14", "00", ""]], "first": true}]
+ },
+ "youdo-7": {
+  "goal": "We decide: why ‘always add 12’ is wrong.",
+  "steps": [
+   "Try 8:00 a.m. It is before 12 noon.",
+   "In the a.m. the hour stays: 08:00.",
+   "Adding 12 would give 20:00, which is 8 p.m.",
+   "So 8:00 a.m. = 08:00. We add 12 only for p.m. times."
+  ],
+  "why": "Morning hours stay the same; only afternoon and evening hours get 12 more.",
+  "say": [
+   "8:00 a.m. is 08:00.",
+   "Add 12 only for p.m."
+  ],
+  "answer": "8:00 a.m. = 08:00. We add 12 only for p.m. times."
+ },
+ "exit-0": {
+  "goal": "We find: 5:50 p.m. on the 24-hour clock.",
+  "steps": [
+   "Find 5:50 p.m. on the day line. It is after 12 noon.",
+   "It is p.m. Count on 12 hours: 5 + 12 = 17.",
+   "The minutes stay 50.",
+   "So 5:50 p.m. is 17:50."
+  ],
+  "why": "p.m. hours come after the 12 morning hours: 5 + 12 = 17.",
+  "say": [
+   "It is p.m.",
+   "5 + 12 = 17.",
+   "It is 17:50."
+  ],
+  "answer": "5:50 p.m. is 17:50.",
+  "note": "Exit answer key is empty; 17:50 is worked out (p.m.: add 12).",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [17.833333333333332, "5:50 p.m.", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 5, 12, 17, 24], "pts": [[12, "noon", "g"]], "jumps": [[5, 17, "+12"]]}, {"k": "gk", "p": [["row", ["dig", "5:50"], ["t", "→", "k", 40], ["dig", "?:50"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["clk", 5, 50, {"lab": "5:50 p.m."}], ["t", "=", "k", 40], ["dig", "17:50"], {"gap": 30}]]}]
+ },
+ "exit-1": {
+  "goal": "We find: 6:10 a.m. on the 24-hour clock.",
+  "steps": [
+   "Find 6:10 a.m. on the day line. It is before 12 noon.",
+   "It is a.m. The hour stays 6. Use 2 digits: 06.",
+   "The minutes stay 10.",
+   "So 6:10 a.m. is 06:10."
+  ],
+  "why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour.",
+  "say": [
+   "It is a.m.",
+   "The hour stays 6.",
+   "It is 06:10."
+  ],
+  "answer": "6:10 a.m. is 06:10.",
+  "note": "Exit answer key is empty; 06:10 is worked out (a.m.: keep the hour).",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [6.166666666666667, "6:10 a.m.", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 24], "pts": [[12, "noon", "g"], [6, "6 → 06", "r"]], "jumps": []}, {"k": "gk", "p": [["row", ["dig", "6:10"], ["t", "→", "k", 40], ["dig", "?:10"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["clk", 6, 10, {"lab": "6:10 a.m."}], ["t", "=", "k", 40], ["dig", "06:10"], {"gap": 30}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 7:40 p.m. on the 24-hour clock.",
+  "steps": [
+   "Find 7:40 p.m. on the day line. It is after 12 noon.",
+   "It is p.m. Count on 12 hours: 7 + 12 = 19.",
+   "The minutes stay 40.",
+   "So 7:40 p.m. is 19:40."
+  ],
+  "why": "p.m. hours come after the 12 morning hours: 7 + 12 = 19.",
+  "say": [
+   "It is p.m.",
+   "7 + 12 = 19.",
+   "It is 19:40."
+  ],
+  "answer": "7:40 p.m. is 19:40."
+ },
+ "youdo-9": {
+  "goal": "We find: the morning time on the 24-hour clock.",
+  "steps": [
+   "Read the clock: 10:25.",
+   "It is morning, so it is a.m.",
+   "In the a.m. the hour stays 10.",
+   "The minutes stay 25.",
+   "So the time is 10:25."
+  ],
+  "why": "10:25 in the morning is a.m., so the hour stays 10.",
+  "say": [
+   "It is morning: a.m.",
+   "The hour stays 10.",
+   "10:25 a.m. is 10:25."
+  ],
+  "answer": "The time is 10:25.",
+  "note": "Card text has no time (it is on the clock); 10:25 is from the guide.",
+  "pic": {
+   "fp": "qvkldd",
+   "make": [
+    ["Set a clock to match the picture. Read the time.", {"k": "clock", "times": ["10:25"]}],
+    ["It is morning. Put the a.m. card next to the clock.", [{"k": "clock", "times": ["10:25"]}, {"k": "cards", "items": [["a.m.", "morning"], ["p.m.", "after 12 noon"]], "now": [0]}]],
+    ["Look at the 24-hour rule for a.m. and for p.m. Which one do we use now?", {"k": "cards", "items": [["a.m.", "the hour stays"], ["p.m.", "add 12 hours"]]}]
+   ],
+   "see": [
+    ["Read the clock. The blue hand is past 10. The red hand is on 5.", {"k": "own", "crop": [-4, -4, 400, 212]}],
+    ["Look at the sun. It is morning, before 12 noon: a.m.", {"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212]}],
+    ["Find 10 a.m. on the day line. Count 10 hours from 0:00. It is before 12:00.", [{"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212], "h": 150}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "jumps": [[0, 600, "10 hours"]]}]],
+    ["So does the hour stay the same in the morning? Write the hour, then the minutes.", [{"k": "own", "crop": [-4, -4, 400, 212], "h": 170}, {"k": "eq", "rows": ["[?] : [?]"]}]]
+   ]
+  },
+  "fill": ["10", "25"]
+ },
+ "youdo-10": {
+  "goal": "We decide: which time is 9:10 p.m.",
+  "steps": [
+   "It is p.m. Count on 12 hours: 9 + 12 = 21.",
+   "The minutes stay 10.",
+   "a) 09:10 is a.m. b) 19:10 and d) 22:10 do not match.",
+   "So circle c) 21:10."
+  ],
+  "why": "9:10 p.m. is after noon: 9 + 12 = 21.",
+  "say": [
+   "It is p.m.",
+   "9 + 12 = 21.",
+   "9:10 p.m. is 21:10."
+  ],
+  "answer": "9:10 p.m. is c) 21:10.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["row", ["dig", "9:10 p.m."], ["eq", "=", 44], ["dig", "21:10"]], ["eq", "{r:9} + 12 = {b:21}", 34], ["opt", [["a) 09:10", "dim"], ["b) 19:10", "dim"], ["c) 21:10", "now"], ["d) 22:10", "dim"]]]]}]
+ },
+ "youdo-11": {
+  "goal": "We decide: is 3:45 p.m. the same as 03:45?",
+  "steps": [
+   "It is p.m. Count on 12 hours: 3 + 12 = 15.",
+   "3:45 p.m. is 15:45.",
+   "03:45 is 3:45 a.m., in the night.",
+   "So circle False. 3:45 p.m. is 15:45."
+  ],
+  "why": "p.m. times get 12 more hours: 3 + 12 = 15.",
+  "say": [
+   "It is p.m.",
+   "3 + 12 = 15.",
+   "Noor is not right."
+  ],
+  "answer": "False. 3:45 p.m. is 15:45."
+ },
+ "youdo-12": {
+  "goal": "We find: the end time of the trip on the 24-hour clock.",
+  "steps": [
+   "Start at 10:30 a.m.",
+   "Jump on 4 hours to 2:30 p.m.",
+   "Jump on 15 minutes to 2:45 p.m.",
+   "It is p.m. Count on 12 hours: 2 + 12.",
+   "So the trip ends at 14:45."
+  ],
+  "why": "From 10:30 a.m. to 2:45 p.m. is 4 hours and 15 minutes.",
+  "say": [
+   "Start at 10:30 a.m.",
+   "Jump the hours first.",
+   "It ends at 2:45 p.m."
+  ],
+  "answer": "The trip ends at 14:45.",
+  "keep": [{"k": "open", "stops": ["10:30", "", "?"], "at": [0.0, 79.7, 100.0]}, {"k": "open", "stops": ["10:30", "2:30", "?"], "at": [0.0, 79.7, 100.0], "jumps": [[0, 1, "+4 h"]]}, {"k": "open", "stops": ["10:30", "2:30", "2:45"], "at": [0.0, 79.7, 100.0], "jumps": [[0, 1, "+4 h"], [1, 2, "+15 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "45", "p.m."], ["24-hour", "?", "45", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "45", "p.m."], ["24-hour", "14", "45", ""]], "first": true}]
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:15."
+  ],
+  "answer": "The time is 4:15."
+ },
+ "warm-2": {
+  "goal": "We find: 350 g + 400 g = ? g",
+  "steps": [
+   "Draw a bar model. The parts are 350 g and 400 g.",
+   "Add the hundreds: 300 + 400 = 700.",
+   "Add the 50: 700 + 50 = 750.",
+   "So 350 g + 400 g = 750 g."
+  ],
+  "why": "Masses in the same unit add like numbers.",
+  "say": [
+   "Same unit, add like numbers.",
+   "300 + 400 = 700.",
+   "700 + 50 = 750 g."
+  ],
+  "answer": "350 g + 400 g = 750 g."
+ },
+ "warm-3": {
+  "goal": "We find: 425 + 138 = .",
+  "steps": [
+   "Write 425 over 138, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 2 + 3 + the exchanged 1 = 6.",
+   "Hundreds: 4 + 1 = 5.",
+   "So 425 + 138 = 563."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 5 + 8 = 13.",
+   "2 + 3 + 1 = 6.",
+   "4 + 1 = 5.",
+   "425 + 138 = 563."
+  ],
+  "answer": "425 + 138 = 563."
+ },
+ "pre-0": {
+  "goal": "We decide: a.m. or p.m. for 2:30, when school ends?",
+  "steps": [
+   "School ends after lunch.",
+   "After 12 noon is p.m.",
+   "So school ends at 2:30 p.m."
+  ],
+  "why": "2:30 a.m. is in the night, when we sleep.",
+  "say": [
+   "After noon is p.m.",
+   "School ends at 2:30 p.m."
+  ],
+  "answer": "School ends at 2:30 p.m."
+ }
+}

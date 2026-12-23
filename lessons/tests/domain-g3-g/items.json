@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G3.G",
  "name": "Geometry",
  "grade": "G3",
@@ -25,13 +25,13 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "3.G.A.2"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G3_Polygons",
      "title": "Polygons",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "3.G.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G3_Triangles",
      "title": "Triangles",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.G.A.1"
      ],
@@ -73,7 +73,7 @@
     {
      "id": "G3_Quadrilaterals",
      "title": "Quadrilaterals",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.G.A.1",
       "5.G.B.3"
@@ -184,7 +184,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g3-g/domain-pre.pdf",
      "key": "domain-g3-g/domain-pre-key.pdf",
      "pages": 3,
@@ -199,13 +199,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6 equal parts",
+       "answer": "1/6",
        "accept": [
-        "6 equal parts"
+        "1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
@@ -221,7 +221,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "rparts",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -236,7 +236,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -249,13 +249,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8 equal parts",
+       "answer": "1/8",
        "accept": [
-        "8 equal parts"
+        "1/8"
        ],
        "paper_answer": "8 equal parts",
        "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
@@ -271,7 +271,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "cparts",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -286,7 +286,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -322,7 +322,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -337,7 +337,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -372,7 +372,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -387,7 +387,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -423,7 +423,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g3-triangles"
@@ -438,7 +438,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -474,7 +474,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 4",
         "helper": "curvy",
         "slug": "g3-triangles"
@@ -489,7 +489,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -524,7 +524,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "qgrid",
         "slug": "g3-quadrilaterals"
@@ -539,7 +539,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -574,7 +574,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -589,15 +589,15 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       }
      ],
-     "week": "W29"
+     "week": "W33"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g3-g/domain-post.pdf",
      "key": "domain-g3-g/domain-post-key.pdf",
      "pages": 2,
@@ -612,7 +612,7 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "Which shapes are split into equal parts?",
-       "form_prompt": "Which shapes are split into equal parts?",
+       "form_prompt": "Which shapes are split into equal parts? Choose all.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -621,10 +621,10 @@
         "C",
         "D"
        ],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C",
@@ -640,7 +640,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "row",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -655,9 +655,10 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
-       ]
+       ],
+       "multi": true
       },
       {
        "id": "DOMAIN_G3_G-domain-post-2",
@@ -668,14 +669,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "Split the rectangle into 4 equal parts. Shade 1/4.",
-       "form_prompt": "Split the rectangle into 4 equal parts. Shade 1/4.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Split the rectangle into 4 equal parts. Shade 1/4. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Each part has 4 squares",
+       "answer": "1",
        "accept": [
-        "Each part has 4 squares",
-        "each part has 4 squares"
+        "1"
        ],
        "paper_answer": "Each part has 4 squares",
        "answer_full": "Each part has 4 squares (e.g. 4 squares of 2 by 2). Shade 1 part.",
@@ -691,7 +691,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 5",
         "helper": "gshape",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -706,7 +706,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -742,7 +742,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -757,7 +757,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -770,13 +770,15 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form_prompt": "Count the sides. Write the name. It is a ___.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon",
        "accept": [
-        "6"
+        "hexagon",
+        "Hexagon",
+        "a hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",
@@ -792,7 +794,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -807,7 +809,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -820,14 +822,13 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Explain why this is not a triangle.",
-       "form_prompt": "Explain why this is not a triangle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Explain why this is not a triangle. It is not a triangle because ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "It is not closed",
+       "answer": "1",
        "accept": [
-        "It is not closed",
-        "it is not closed"
+        "1"
        ],
        "paper_answer": "It is not closed",
        "answer_full": "It is not closed.",
@@ -843,7 +844,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 6",
         "helper": "opened",
         "slug": "g3-triangles"
@@ -858,7 +859,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -870,22 +871,23 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Draw 3 different right triangles on the grid.",
-       "form_prompt": "Draw 3 different right triangles on the grid. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "False",
        "accept": [
-        "1"
+        "False",
+        "false"
        ],
-       "paper_answer": "3 triangles, each with one right angle, different sizes or sides",
-       "answer_full": "3 triangles, each with one right angle, different sizes or sides",
+       "paper_answer": "False",
+       "answer_full": "False. Sides must be straight.",
        "points": 1,
-       "help": "Say: \"Draw 3 different right triangles on the grid.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 3 different right triangles on the grid.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -893,15 +895,13 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W29",
-        "problem": "You Do 7",
+        "week": "W32",
+        "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g3-triangles"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -910,7 +910,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -922,20 +922,24 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Circle the name of the shape.",
-       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "rhombus",
+        "parallelogram",
+        "trapezoid"
+       ],
+       "answer": "parallelogram",
        "accept": [
-        "1"
+        "parallelogram"
        ],
        "paper_answer": "parallelogram",
        "answer_full": "parallelogram",
        "points": 1,
-       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "rhombus parallelogram trapezoid",
        "scoring": "auto",
@@ -945,7 +949,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -960,7 +964,7 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       },
@@ -995,7 +999,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 3",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -1010,12 +1014,12 @@
        "blocks": [
         {
          "id": "5",
-         "weeks": "W29-W30"
+         "weeks": "W31-W33"
         }
        ]
       }
      ],
-     "week": "W30"
+     "week": "W33"
     }
    }
   }
@@ -1026,11 +1030,11 @@
  "blocks": [
   {
    "id": "5",
-   "weeks": "W29-W30"
+   "weeks": "W31-W33"
   }
  ],
- "pre_week": "W29",
- "post_week": "W30",
+ "pre_week": "W31",
+ "post_week": "W33",
  "standards_taught": [
   "3.G.A.1",
   "3.G.A.2"

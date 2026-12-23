@@ -17,6 +17,16 @@ WARM4 = [
     Wm(f'Circle the larger decimal.{mc(["3.6", "3.06"])}', "a) 3.6", "Which is larger: 3.6 or 3.06?", "Compare decimals", "last term"),
 ]
 
+def _pb99():
+    """99% shaded: a thin strip of 1% at the end of the bar is not shaded, with its label."""
+    s = pb(10, top="8,000", shade=10)
+    b = ('<rect x="881.2" y="90" width="8.8" height="110" fill="#ffffff" stroke="#c0392b" stroke-width="2.6" data-cell="0"/>'
+         '<text x="840" y="156" font-family="Andika, sans-serif" font-size="32" font-weight="700" fill="#c0392b" text-anchor="middle">1%</text>')
+    return s[:s.rindex("</svg>")] + b + s[s.rindex("</svg>"):]
+
+
+PB99 = _pb99()
+
 L = dict(
     id="G5_Percentage_of_an_amount_multi_step", warm_h=30, check_h=46,
     tools=["barmodel", "decimalgrid", "column", "multchart"],
@@ -44,7 +54,7 @@ L = dict(
         dict(prompt="Find 15% of 80.", svg=ladder([("100%", "80"), ("10%", "?"), ("5%", "?")], ["÷ 10", "÷ 2"]),
              work=fr("15% = 10% + 5% = {B}"), a="10% = 8, 5% = 4, 15% = 12",
              notes="10% is 8. 5% is half of 10%: 4. 15% is made up of 10% and 5%: 8 + 4 = 12."),
-        dict(wide=True, prompt="Find 99% of 8,000.", svg=pb(10, top="8,000", shade=10), work=frs("1% of 8,000 = {B}", "99% = 8,000 − {B} = {B}"),
+        dict(wide=True, prompt="Find 99% of 8,000.", svg=PB99, work=frs("1% of 8,000 = {B}", "99% = 8,000 − {B} = {B}"),
              a="80; 8,000 − 80 = 7,920", notes="99% is 1% less than the whole. 1% is 80, so 8,000 − 80 = 7,920."),
     ],
     wedo=[
@@ -65,13 +75,13 @@ L = dict(
         dict(stars=1, prompt="Find 30% of 90.", work=frs("10% of 90 = {B}", "30% of 90 = {B}"), a="9; 27"),
         dict(stars=2, prompt="Find 15% of 300.", work=frs("10% of 300 = {B}", "5% of 300 = {B}", "15% of 300 = {B}"), a="30; 15; 45"),
         dict(stars=2, prompt="What is 55% of 1,000? Circle one.", work=mc(["55", "550", "5,500", "505"]), a="b) 550"),
-        dict(stars=2, prompt="Dora says: “To find 5%, I find 10% and halve it.” Explain why Dora is right.",
-             work=fr("5% is {B} of 10%, so") + lines(1), a="5% is half of 10%: 2 lots of 5% make 10%."),
+        dict(stars=2, prompt="Dana says: “To find 5%, I find 10% and halve it.” Explain why Dana is right.",
+             work=fr("5% is {B} of 10%, so") + lines(1), a="5% is half of 10%: 2 groups of 5% make 10%."),
         dict(stars=3, prompt="A school buys a tablet for QR 1,200. It pays 60% in March. It pays 15% in April. How much is left to pay?",
              work=frs("60% = QR {B}", "15% = QR {B}", "Left: QR {B}"), a="QR 720; QR 180; QR 300", multistep=True),
-        dict(stars=3, prompt="Ron says: “20% of 10 = 10% of 20.” Circle True or False. Explain why.",
+        dict(stars=3, prompt="Rashid says: “20% of 10 = 10% of 20.” Circle True or False. Explain why.",
              work=TF + fr("20% of 10 = {B}&nbsp;&nbsp; 10% of 20 = {B}") + fr("because") + lines(1),
-             a="True. Both are 2. 20% of 10 is 2 lots of 1; 10% of 20 is 2.", multistep=True),
+             a="True. Both are 2. 20% of 10 is 2 groups of 1; 10% of 20 is 2.", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Find 30% of 600 and 75% of 320.", work=fr("30% of 600 = {B}&nbsp;&nbsp;&nbsp; 75% of 320 = {B}"), a="180; 240"),
@@ -102,7 +112,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Says 90 × 400:</b> “Would 90% of 400 be bigger than 400?”", "<b>60% → ÷ 60:</b> “60% is 6 lots of 10%.”"],
     stuck="Draw the bar in 10 parts. Write 10% in each part. Shade the parts you need and add them.",
     indep="Check every student's first ★ problem within 2 minutes. Bar strips and grid paper on the tables.",
-    skip="Protect: multiples of 10% and 15% (★, ★★). Leave the tablet story and Ron until combining is secure.",
+    skip="Protect: multiples of 10% and 15% (★, ★★). Leave the tablet story and Rashid until combining is secure.",
     exits=["180 and 240. Shows: 10% × 3 and 25% × 3.", "60, then 5,940. Shows: 100% − 1%."],
     show="Show 90% of 400 found 3 ways (100% − 10%, 9 × 10%, 50% + 40%). “Which is the most efficient? Why?”",
     stems="“___% is made up of ___% and ___%.” “___% is ___ lots of ___%.” “To find 5%, I halve 10%.” “99% = 100% − 1%.”",
@@ -163,7 +173,7 @@ attach(L, {
         N("In this problem we choose an answer.", "55% = 50% + 5% = 500 + 50 = 550.", ["50% = 500.", "5% = 50.", "Add: circle b)."],
           "Frame: “55% is made up of ___.”", "Forced choice between 550 and 5,500.", "Circling 5,500. Response: “55% is about half of 1,000.”",
           tell="“Is it about half?”", tools=[BAR_T(1000, 10)]),
-        N("In this problem we explain Dora's idea.", "2 lots of 5% make 10%, so 5% is half of 10%.", ["10% is 2 lots of 5%.", "Write half."],
+        N("In this problem we explain Dana's idea.", "2 groups of 5% make 10%, so 5% is half of 10%.", ["10% is 2 lots of 5%.", "Write half."],
           "Frame: “5% is half of 10%, so ___.”", "Bar: split 1 part in 2.", "Writing double. Response: “Is 5% bigger or smaller than 10%?”",
           tell="“Use the word half.”", tools=[BAR_T(100, 10)]),
         N("In this problem we solve a money story.", "60% = QR 720, 15% = QR 180. Paid QR 900. Left: QR 1,200 − QR 900 = QR 300.",
@@ -171,7 +181,7 @@ attach(L, {
           "Pre-teach “pays”, “left to pay”. Frame: “QR ___ is left to pay.”", "Bar in 10 parts: shade 6, then 1 and a half.",
           "Stopping at QR 900. Response: “How much is left?”", tell="“Find each part. Then subtract.”",
           reveals="Combines percents in a 2-step story. Note: 25% is left, QR 300. Skip if overloaded.", tools=[BAR_T(1200, 10, unit="QR")]),
-        N("In this problem we check Ron.", "20% of 10 = 2 and 10% of 20 = 2. True: the percent and the number can swap.",
+        N("In this problem we check Rashid.", "20% of 10 = 2 and 10% of 20 = 2. True: the percent and the number can swap.",
           ["Find 20% of 10.", "Find 10% of 20.", "Compare."], "Frame: “Both are ___, so it is true.”", "2 bars in 10 parts.",
           "Circling False. Response: “Work out both.”", tell="“Work out both first.”", reveals="Sees that a% of b = b% of a."),
     ],
@@ -230,7 +240,7 @@ _support(L, {
               _pc(90, ["10% = 9.", "30% = 3 × 9 = 27."], "27", "“30% is 3 lots of 10%.”", shade=30),
               _pc(300, ["10% = 30. 5% = 15.", "15% = 30 + 15 = 45."], "45", "“15% is 10% and 5%.”", shade=15),
               _pc(1000, ["50% = 500. 5% = 50.", "55% = 500 + 50 = 550."], "550", "“55% is 50% and 5%.”", shade=55),
-              _pc(200, ["10% of 200 = 20.", "Fold the 10% part in half: 10. That is 5%."], "5% = half of 10%", "“2 lots of 5% make 10%, so 5% is half.”", shade=5),
+              _pc(200, ["10% of 200 = 20.", "Fold the 10% part in half: 10. That is 5%."], "5% = half of 10%", "“2 groups of 5% make 10%, so 5% is half.”", shade=5),
               _pc(1200, ["10% = 120. 60% = 720. 5% = 60, so 15% = 180.", "Paid 720 + 180 = 900. Left: 1,200 − 900 = 300."], "QR 300", "“Find each part, then what is left.”", shade=75),
               _pc(10, ["20% of 10: 10% = 1, so 2.", "10% of 20: 2."], "both 2", "“Both are 2: the numbers just swap.”", shade=20)],
     "exit": [_pc(600, ["10% = 60; 30% = 180.", "75% of 320: 25% = 80; × 3 = 240."], "180 and 240", "“Build each percent from one you know.”", shade=30),

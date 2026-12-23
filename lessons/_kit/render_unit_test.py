@@ -727,6 +727,10 @@ def result_of_prompt(prompt, a_full):
 def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     from tests import lesson_items as LI
     d = verb_prompt(dict(d, work=frame_giveaway(d.get('work'))))
+    import name_fit                                # a long name beside its bar or stars, small enough to fit (23 Dec)
+    d.update({k: name_fit.fit(d[k]) for k in ('svg', 'work') if d.get(k)})
+    if not any('<svg' in str(d.get(k) or '') for k in ('svg', 'work', 'prompt')) and not d.get('img') and not d.get('calc'):
+        d['prompt'] = re.sub(r' on the (?:dot )?grid\b', '', str(d.get('prompt') or ''))      # no grid is printed (23 Dec)
     a_full = plain(d.get('a'))
     ans = LI.main_answer(d.get('a'))
     ch = choices_of(d)
@@ -1905,8 +1909,8 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
             f'<li>Every question is a problem from the lesson named in the table, drawn the same way, with new numbers. When a question is '
             f'wrong, that lesson teaches the skill.</li></ul>')
     if u.get('kind') == 'rung':
-        lead = (f'<p class="lead"><b>Intervention pathway rung assessment</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the critical '
-                f'path of the rung: its {n_l} critical and connection lessons (power standard steps and the steps they need), and nothing '
+        lead = (f'<p class="lead"><b>Intervention pathway rung assessment</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the Short '
+                f'path of the rung: its {n_l} lessons, and nothing '
                 f'else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
                 f'{"Give it before the rung lessons start." if form == "pre" else "Give it after the last rung lesson."} No timer, no calculator.</p>'
                 + lead[lead.index('<ul class="rules">'):])
@@ -2172,6 +2176,7 @@ def run_unit(uid, check_only, fc, report):
                 p = os.path.join(d, old + ext)
                 if os.path.isfile(p): os.remove(p)
         json.dump(forms_json(uid, plans, P1 if not n1 else None), open(os.path.join(d, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        import fix_test_keys as TK; TK.fix_built(d)     # corrections found when every question was solved fresh (22 Dec)
     return dict(unit=uid, test=True, fail=nfail, plans=plans, part1=P1)
 
 
@@ -2382,6 +2387,7 @@ def items_only(uids, args):
                               answer=m['form_answer'], accept=m['form_accept'], help=m['read_aloud'], read_aloud=m['read_aloud'], choices=m['choices'])
                     n += 1
         json.dump(data, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        import fix_test_keys as TK; TK.fix_built(os.path.dirname(p))
         print(f'{uid}: {n} items rewritten', flush=True)
     print('mismatches:', bad)
     write_form_list()

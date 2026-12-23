@@ -1,0 +1,424 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 7 = ?",
+  "steps": [
+   "Start at 7, the bigger number.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 6 + 7 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "6 + 7 = 13."
+ },
+ "pre-0": {
+  "goal": "We find: 100 − 30 = ?",
+  "steps": [
+   "100 is 10 tens. 30 is 3 tens.",
+   "Think 10 − 3 = 7.",
+   "7 tens is 70.",
+   "So 100 − 30 = 70."
+  ],
+  "why": "10 − 3 = 7, so 10 tens − 3 tens = 7 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "30 is 3 tens.",
+   "10 − 3 = 7.",
+   "100 − 30 = 70."
+  ],
+  "answer": "100 − 30 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 1 liter = ? milliliters.",
+  "steps": [
+   "Think of 1 L as 10 equal parts of 100 mL.",
+   "Count the parts in 100s.",
+   "So 1 liter = 1,000 milliliters."
+  ],
+  "why": "Milli means one thousandth: 1,000 mL fill 1 L.",
+  "say": [
+   "How many milliliters in 1 liter?",
+   "1 liter = 1,000 milliliters."
+  ],
+  "answer": "1 liter = 1,000 milliliters."
+ },
+ "ido-1": {
+  "goal": "We find: 750 mL + ? mL = 1 L.",
+  "steps": [
+   "1 L = 1,000 mL. That is the whole.",
+   "Jump from 750 to 800: 50.",
+   "Jump from 800 to 1,000: 200.",
+   "So 750 mL + 250 mL = 1 L."
+  ],
+  "why": "50 + 200 = 250, and 750 + 250 = 1,000.",
+  "say": [
+   "The whole is 1,000 mL.",
+   "Count on from 750.",
+   "The missing part is 250 mL."
+  ],
+  "answer": "750 mL + 250 mL = 1 L."
+ },
+ "wedo-1": {
+  "goal": "We find: 1/4 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Split 1,000 mL into 4 equal parts.",
+   "So 1/4 L = 1,000 ÷ 4 = 250 mL."
+  ],
+  "why": "4 equal parts of 250 mL make 1,000 mL.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "4 equal parts.",
+   "1/4 L = 250 mL."
+  ],
+  "answer": "1/4 L = 250 mL."
+ },
+ "youdo-0": {
+  "goal": "We find: 500 mL + ? mL = 1 L.",
+  "steps": [
+   "1 L = 1,000 mL. That is the whole.",
+   "Count on from 500 to 1,000 in 100s.",
+   "So 500 mL + 500 mL = 1 L."
+  ],
+  "why": "500 + 500 = 1,000.",
+  "say": [
+   "The whole is 1,000 mL.",
+   "Count on from 500.",
+   "The missing part is 500 mL."
+  ],
+  "answer": "500 mL + 500 mL = 1 L."
+ },
+ "youdo-3": {
+  "goal": "We find: 600 mL + ? mL = 1 L.",
+  "steps": [
+   "1 L = 1,000 mL. That is the whole.",
+   "Count on from 600 to 1,000 in 100s.",
+   "So 600 mL + 400 mL = 1 L."
+  ],
+  "why": "600 + 400 = 1,000.",
+  "say": [
+   "The whole is 1,000 mL.",
+   "Count on from 600.",
+   "The missing part is 400 mL."
+  ],
+  "answer": "600 mL + 400 mL = 1 L."
+ },
+ "youdo-1": {
+  "goal": "We find: 1/2 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Split 1,000 mL into 2 equal parts.",
+   "So 1/2 L = 1,000 ÷ 2 = 500 mL."
+  ],
+  "why": "2 equal parts of 500 mL make 1,000 mL.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "2 equal parts.",
+   "1/2 L = 500 mL."
+  ],
+  "answer": "1/2 L = 500 mL."
+ },
+ "ido-0": {
+  "goal": "We find: 5 × 200 mL = ? mL.",
+  "steps": [
+   "5 × 200 mL is 5 bottles of 200 mL.",
+   "Count in 200s, 1 for each bottle.",
+   "So 5 × 200 mL = 1,000 mL."
+  ],
+  "why": "5 jumps of 200 land on 1,000. That is 1 L.",
+  "say": [
+   "5 bottles of 200 mL.",
+   "Count in 200s.",
+   "It is 1,000 mL."
+  ],
+  "answer": "5 × 200 mL = 1,000 mL."
+ },
+ "ido-2": {
+  "goal": "We find: 300 + ? = 1,000.",
+  "steps": [
+   "Use the bond: 30 + 70 = 100.",
+   "Make each number 10 times bigger: 300 and 1,000.",
+   "So 300 + 700 = 1,000."
+  ],
+  "why": "3 + 7 = 10, so 300 + 700 = 1,000.",
+  "say": [
+   "30 + 70 = 100.",
+   "10 times bigger.",
+   "300 + 700 = 1,000."
+  ],
+  "answer": "300 + 700 = 1,000."
+ },
+ "wedo-0": {
+  "goal": "We find: how many more mL make 1 L.",
+  "steps": [
+   "Read the jug: 350 mL.",
+   "1 L = 1,000 mL. Count on from 350.",
+   "Jump 50 to 400. Jump 600 to 1,000.",
+   "So 650 mL more make 1 L."
+  ],
+  "why": "350 + 650 = 1,000 mL, and 1,000 mL = 1 L.",
+  "say": [
+   "The jug has 350 mL.",
+   "Count on to 1,000.",
+   "650 mL more."
+  ],
+  "answer": "650 mL more make 1 L.",
+  "note": "The numbers are only in the picture; taken from the guide and key.",
+  "pic": {
+   "fp": "1lch5ha",
+   "make": [
+    ["Take a 1 L jug. Pour in 350 mL of water.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 350, "unit": "mL", "t": "350 mL"}]}],
+    ["Add 50 mL. Now the water is at 400 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 400, "unit": "mL", "t": "400 mL"}]}],
+    ["Add 100 mL cups. Stop at 1,000 mL. That is 1 L. How many mL did you add?", [{"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 400, "unit": "mL", "t": "400 mL"}]}, {"k": "cards", "items": [["100 mL", "1 cup"], ["100 mL", "1 more cup"], ["?", "more cups"]]}]]
+   ],
+   "see": [
+    ["Look at the jug. The water is halfway from 300 to 400. It is 350 mL.", {"k": "own", "marks": [["ring", 134, 375.1, 196, 44]]}],
+    ["1 L is 1,000 mL. Jump from 350 mL to 400 mL. It is 50 mL.", [{"k": "own", "marks": [["ring", 134, 375.1, 196, 44]], "h": 170}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "50"]]}]],
+    ["Jump from 400 mL to 1,000 mL. It is 600 mL.", [{"k": "own", "marks": [["ring", 134, 28, 196, 44]], "h": 170}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "50"], [400, 1000, "600"]]}]],
+    ["So add the 2 jumps. Write how many more mL.", [{"k": "own", "marks": [["path", "M340,397.1 L352,397.1 L352,50 L340,50", "r"]], "h": 170}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "50"], [400, 1000, "600"], [350, 1000, "?", "b"]]}]]
+   ]
+  },
+  "fill": ["650"]
+ },
+ "wedo-2": {
+  "goal": "We decide: which make 1 L?",
+  "steps": [
+   "1 L = 1,000 mL. a) 500 + 500 = 1,000. Yes.",
+   "b) 600 + 300 = 900. No.",
+   "c) 200 + 800 = 1,000. Yes.",
+   "d) 450 + 450 = 900. No.",
+   "So circle a) and c)."
+  ],
+  "why": "Only a) and c) make 1,000 mL, and 1,000 mL = 1 L.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Add each pair.",
+   "Circle a) and c)."
+  ],
+  "answer": "Circle a) and c). They make 1,000 mL.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 500, "+500", 0], [500, 1000, "+500", 1]]}], ["eq", "500 + 500 = 1,000", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 600, "+600", 0], [600, 900, "+300", 1]]}], ["eq", "600 + 300 = 900", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 200, "+200", 0], [200, 1000, "+800", 1]]}], ["eq", "200 + 800 = 1,000", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 450, "+450", 0], [450, 900, "+450", 1]]}], ["eq", "450 + 450 = 900", 34]]}, {"k": "gk", "p": [["opt", [["a) 500 mL + 500 mL", "now"], "b) 600 mL + 300 mL", ["c) 200 mL + 800 mL", "now"], "d) 450 mL + 450 mL"], {"per": 2}]]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: is 100 mL = 1 L true?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Compare 100 mL and 1,000 mL.",
+   "So circle False. 1 L = 1,000 mL."
+  ],
+  "why": "1,000 mL fill 1 L. 100 mL is only part of it.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "100 mL is not 1 L.",
+   "Circle False."
+  ],
+  "answer": "Circle False. 1 L = 1,000 mL.",
+  "keep": [-1, 0, 1, {"k": "gk", "p": [["row", ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}], ["jug", 1000, 200, 100, {"u": "mL", "l": 1, "lab": "100 mL"}]], ["opt", ["True", ["False", "now"]]]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["row", ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}], ["t", "=", "k", 50], ["jug", 1000, 200, 100, {"u": "mL", "l": 1, "lab": "100 mL"}]], ["t", "Tariq: equal"]]}, -1]
+ },
+ "youdo-6": {
+  "goal": "We find: how much water is left.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Sara pours out 200 + 300 = 500 mL.",
+   "Take it away: 1,000 − 500.",
+   "So 500 mL of water is left."
+  ],
+  "why": "1,000 − 500 = 500 mL. Check: 500 + 500 = 1,000.",
+  "say": [
+   "1 L is 1,000 mL.",
+   "Take away 500 mL.",
+   "500 mL is left."
+  ],
+  "answer": "500 mL of water is left.",
+  "keep": [0, {"k": "eq", "rows": ["200 mL + 300 mL = ? mL"]}, {"k": "bar", "rows": [{"parts": [[500, "500 mL", "b", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "r"], [300, "300 mL", "b"], [500, "500 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]], "lab": "L"}, {"parts": [[1, "1,000 mL", "g"]], "lab": "mL"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "r"], [300, "300 mL", "b"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 mL − 200 mL = ? mL", "? mL − 300 mL = ? mL"]}, {"k": "eq", "rows": ["1,000 mL − 200 mL − 300 mL = ? mL"]}]
+ },
+ "exit-0": {
+  "goal": "We find: how many more mL make 1 L.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Count on from 350. Jump 50 to 400.",
+   "Jump 600 from 400 to 1,000.",
+   "So 650 mL more make 1 L."
+  ],
+  "why": "50 + 600 = 650, and 350 + 650 = 1,000.",
+  "say": [
+   "The bottle has 350 mL.",
+   "Count on to 1,000.",
+   "650 mL more."
+  ],
+  "answer": "650 mL more make 1 L.",
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 350, "unit": "mL", "t": "1 L = 1,000 mL", "lab": 500}]}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "+50"]]}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "+50"], [400, 1000, "+600"]]}, [{"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "+50"], [400, 1000, "+600"]], "h": 150}, {"k": "eq", "rows": ["50 + 600 = 650"], "h": 60}]]
+ },
+ "exit-1": {
+  "goal": "We decide: which make 1 L?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "a) 300 + 700 = 1,000. Yes.",
+   "b) 550 + 550 = 1,100. No.",
+   "c) 100 + 900 = 1,000. Yes.",
+   "So circle a) and c)."
+  ],
+  "why": "Only a) and c) make 1,000 mL.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Add each pair.",
+   "Circle a) and c)."
+  ],
+  "answer": "Circle a) and c). They make 1,000 mL.",
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "1 L = 1,000 mL", "lab": 500}]}, {"k": "bar", "rows": [{"lab": "1 L", "parts": [[1000, "1,000 mL", "g"]]}, {"lab": "a)", "parts": [[300, "300", "b"], [700, "700", "r"]], "under": [[0, 1, "1,000 mL"]]}]}, {"k": "bar", "rows": [{"lab": "1 L", "parts": [[1000, "1,000 mL", "g"]]}, {"lab": "b)", "parts": [[550, "550", "b"], [550, "550", "r"]], "under": [[0, 1, "1,100 mL"]]}]}, {"k": "bar", "rows": [{"lab": "1 L", "parts": [[1000, "1,000 mL", "g"]]}, {"lab": "c)", "parts": [[100, "100", "b"], [900, "900", "r"]], "under": [[0, 1, "1,000 mL"]]}]}, {"k": "gk", "p": [["opt", [["a) 300 + 700", "now"], ["b) 550 + 550", "dim"], ["c) 100 + 900", "now"]], {"per": 1}]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: 2 × 500 mL = ? mL.",
+  "steps": [
+   "2 × 500 mL is 2 groups of 500 mL.",
+   "Add them: 500 + 500.",
+   "So 2 × 500 mL = 1,000 mL."
+  ],
+  "why": "500 + 500 = 1,000 mL. That is 1 L.",
+  "say": [
+   "2 groups of 500.",
+   "500 + 500.",
+   "It is 1,000 mL."
+  ],
+  "answer": "2 × 500 mL = 1,000 mL."
+ },
+ "youdo-4": {
+  "goal": "We find: how many more mL make 1 L.",
+  "steps": [
+   "Read the jug: 450 mL.",
+   "1 L = 1,000 mL. Jump 50 from 450 to 500.",
+   "Jump 500 from 500 to 1,000.",
+   "So 550 mL more make 1 L."
+  ],
+  "why": "50 + 500 = 550, and 450 + 550 = 1,000.",
+  "say": [
+   "The jug has 450 mL.",
+   "Count on to 1,000.",
+   "550 mL more."
+  ],
+  "answer": "550 mL more make 1 L.",
+  "note": "The numbers are only in the picture; taken from the guide and key.",
+  "pic": {
+   "fp": "1lch5ha",
+   "make": [
+    ["Take a 1 L jug. Pour in 450 mL of water.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 450, "unit": "mL", "t": "450 mL"}]}],
+    ["Add 50 mL. Now the water is at 500 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 500, "unit": "mL", "t": "500 mL"}]}],
+    ["Add 100 mL cups. Stop at 1,000 mL. That is 1 L. How many mL did you add?", [{"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "lev": 500, "unit": "mL", "t": "500 mL"}]}, {"k": "cards", "items": [["100 mL", "1 cup"], ["100 mL", "1 more cup"], ["?", "more cups"]]}]]
+   ],
+   "see": [
+    ["Look at the jug. The water is halfway from 400 to 500. It is 450 mL.", {"k": "own", "marks": [["ring", 134, 321.7, 196, 44]]}],
+    ["1 L is 1,000 mL. Jump from 450 mL to 500 mL. It is 50 mL.", [{"k": "own", "marks": [["ring", 134, 321.7, 196, 44]], "h": 170}, {"k": "line", "lo": 400, "hi": 1000, "step": 50, "lab": [450, 500, 1000], "jumps": [[450, 500, "50"]]}]],
+    ["Jump from 500 mL to 1,000 mL. It is 500 mL.", [{"k": "own", "marks": [["ring", 134, 28, 196, 44]], "h": 170}, {"k": "line", "lo": 400, "hi": 1000, "step": 50, "lab": [450, 500, 1000], "jumps": [[450, 500, "50"], [500, 1000, "500"]]}]],
+    ["So add the 2 jumps. Write how many more mL.", [{"k": "own", "marks": [["path", "M340,343.7 L352,343.7 L352,50 L340,50", "r"]], "h": 170}, {"k": "line", "lo": 400, "hi": 1000, "step": 50, "lab": [450, 500, 1000], "jumps": [[450, 500, "50"], [500, 1000, "500"], [450, 1000, "?", "b"]]}]]
+   ]
+  },
+  "fill": ["550"]
+ },
+ "youdo-5": {
+  "goal": "We decide: which make 1 L?",
+  "steps": [
+   "1 L = 1,000 mL. a) 250 + 750 = 1,000. Yes.",
+   "b) 400 + 500 = 900. No.",
+   "c) 800 + 200 = 1,000. Yes.",
+   "d) 1,000 mL fills 1 L. Yes.",
+   "So circle a), c) and d)."
+  ],
+  "why": "a), c) and d) each make 1,000 mL.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Check each one.",
+   "Circle a), c) and d)."
+  ],
+  "answer": "Circle a), c) and d). They make 1,000 mL.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 250, "+250", 0], [250, 1000, "+750", 1]]}], ["eq", "250 + 750 = 1,000", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 400, "+400", 0], [400, 900, "+500", 1]]}], ["eq", "400 + 500 = 900", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 800, "+800", 0], [800, 1000, "+200", 1]]}], ["eq", "800 + 200 = 1,000", 34]]}, 3, {"k": "gk", "p": [["opt", [["a) 250 mL + 750 mL", "now"], "b) 400 mL + 500 mL", ["c) 800 mL + 200 mL", "now"], ["d) 1,000 mL", "now"]], {"per": 2}]]}]
+ },
+ "youdo-7": {
+  "goal": "We decide: is 1/4 L the same as 250 mL?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "1/4 L is 1 of 4 equal parts: 1,000 ÷ 4.",
+   "So circle True. 1,000 ÷ 4 = 250."
+  ],
+  "why": "4 equal parts of 250 mL make 1,000 mL, and 1,000 mL = 1 L.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "4 equal parts.",
+   "Circle True."
+  ],
+  "answer": "Circle True. 1,000 ÷ 4 = 250.",
+  "keep": [0, 4, [{"k": "bar", "rows": [{"lab": "", "parts": [[250, "250", "b"], [250, "250", "b"], [250, "250", "b"], [250, "250", "b"]], "top": "1,000 mL", "under": [[0, 0, "1/4 L"]]}]}, {"k": "gk", "p": [["eq", "1,000 ÷ 4 = {b:250}", 38], ["opt", [["True", "now"], "False"], {"per": 4}]]}]]
+ },
+ "pre-2": {
+  "goal": "We find: 1,000 ÷ 4 = ?",
+  "steps": [
+   "÷ 4 is half, then half again.",
+   "Half of 1,000 is 500.",
+   "Half of 500 is 250.",
+   "So 1,000 ÷ 4 = 250."
+  ],
+  "why": "4 × 250 = 1,000.",
+  "say": [
+   "Half of 1,000 is 500.",
+   "Half of 500 is 250.",
+   "1,000 ÷ 4 = 250."
+  ],
+  "answer": "1,000 ÷ 4 = 250."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 1 and 2. It has gone past 1. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 1:35."
+  ],
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 1.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 1.",
+   "It is 1:35."
+  ],
+  "answer": "The time is 1:35."
+ },
+ "warm-1": {
+  "goal": "We find: the mass in kilograms and grams.",
+  "steps": [
+   "Find 2 labeled marks: 1 kg and 2 kg. There are 10 small steps between them.",
+   "From 1 kg to 2 kg is 1,000 g. 10 steps make 1,000 g. Count in 100s up to 1,000. Each step is 100 g.",
+   "Start at 1 kg. Count on 4 steps of 100 g.",
+   "So 4 steps of 100 g make 400 g past 1 kg. The mass is 1 kg 400 g."
+  ],
+  "why": "The 10 equal steps share 1,000 g. We count on from the last label.",
+  "say": [
+   "Each step is 100 g.",
+   "I start at 1 kg.",
+   "I count on 4 steps.",
+   "The mass is 1 kg 400 g."
+  ],
+  "answer": "1 kg 400 g"
+ },
+ "warm-2": {
+  "goal": "We find: 93 − 48.",
+  "steps": [
+   "Write 93 over 48, ones under ones. Ones: 3 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 8 = 5.",
+   "Tens: 9 is now 8. 8 − 4 = 4.",
+   "So 93 − 48 = 45."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 8 = 5.",
+   "Tens: 8 − 4 = 4.",
+   "93 − 48 = 45."
+  ],
+  "answer": "93 − 48 = 45."
+ }
+}

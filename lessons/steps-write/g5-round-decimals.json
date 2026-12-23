@@ -1,0 +1,488 @@
+{
+ "pre-0": {
+  "goal": "We find: 4,372 rounded to the nearest 100.",
+  "steps": [
+   "4,372 is between 4,300 and 4,400.",
+   "Mark halfway: 4,350.",
+   "4,372 is after halfway.",
+   "4,372 is nearer 4,400 than 4,300.",
+   "So 4,372 rounds to 4,400."
+  ],
+  "why": "4,372 is after halfway, 4,350, so it is nearer 4,400.",
+  "say": [
+   "4,372 is between 4,300 and 4,400.",
+   "It is after halfway.",
+   "4,372 rounds to 4,400."
+  ],
+  "answer": "4,372 rounds to 4,400."
+ },
+ "ido-0": {
+  "goal": "We find: 6.7 rounded to the nearest whole number.",
+  "steps": [
+   "6.7 is between 6 and 7.",
+   "Mark halfway: 6.5.",
+   "6.7 is after halfway.",
+   "6.7 is nearer 7 than 6.",
+   "So 6.7 rounds to 7."
+  ],
+  "why": "6.7 is after halfway, 6.5, so it is nearer 7.",
+  "say": [
+   "6.7 is between 6 and 7.",
+   "It is after halfway.",
+   "6.7 rounds to 7."
+  ],
+  "answer": "6.7 rounds to 7."
+ },
+ "ido-2": {
+  "goal": "We find: 3.821 rounded to the nearest hundredth.",
+  "steps": [
+   "Count in hundredths: 3.821 is between 3.82 and 3.83.",
+   "Mark halfway: 3.825.",
+   "3.821 is before halfway.",
+   "3.821 is nearer 3.82 than 3.83.",
+   "So 3.821 rounds to 3.82."
+  ],
+  "why": "3.821 is before halfway, 3.825, so it is nearer 3.82.",
+  "say": [
+   "3.821 is between 3.82 and 3.83.",
+   "It is before halfway.",
+   "3.821 rounds to 3.82."
+  ],
+  "answer": "3.821 rounds to 3.82."
+ },
+ "wedo-0": {
+  "goal": "We find: 2.8 rounded to the nearest whole number.",
+  "steps": [
+   "2.8 is between 2 and 3.",
+   "Mark halfway: 2.5.",
+   "2.8 is after halfway.",
+   "2.8 is closer to 3 than 2.",
+   "So 2.8 rounds to 3."
+  ],
+  "why": "2.8 is after halfway, 2.5, so it is closer to 3.",
+  "say": [
+   "2.8 is between 2 and 3.",
+   "It is after halfway.",
+   "2.8 rounds to 3."
+  ],
+  "answer": "2.8 rounds to 3."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tariq right that 2.5 rounds to 2?",
+  "steps": [
+   "2.5 is between 2 and 3.",
+   "Mark halfway: 2.5.",
+   "2.5 is exactly halfway. Halfway rounds up.",
+   "So circle False. 2.5 rounds to 3."
+  ],
+  "why": "2.5 is exactly halfway, and halfway rounds up to 3.",
+  "say": [
+   "2.5 is exactly halfway.",
+   "Halfway rounds up.",
+   "2.5 rounds to 3."
+  ],
+  "answer": "False. 2.5 rounds to 3.",
+  "pic": {
+   "fp": "58kt4k",
+   "make": [
+    ["Put tape on the floor from 2 to 3. Mark 10 equal steps.", {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3]}],
+    ["Stand on 2.5. Count the steps to 2. Count the steps to 3.", {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 2.5, 3], "jumps": [[2.5, 2, "? steps"], [2.5, 3, "? steps"]]}],
+    ["5 steps to 2 and 5 steps to 3. Put a cone here: 2.5 is exactly halfway.", {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 2.5, 3], "jumps": [[2.5, 2, "5 steps"], [2.5, 3, "5 steps"]], "half": 2.5}]
+   ],
+   "see": [
+    ["Look at the line. The red arrow is at 2.5.", {"k": "own", "marks": []}],
+    ["Count the small steps from 2 to the arrow. Then count from the arrow to 3.", {"k": "own", "marks": [["line", 34, 140, 206, 140, "g"], ["line", 214, 140, 386, 140, "p"], ["t", 120, 158, "? steps", "g", 24], ["t", 300, 158, "? steps", "p", 24]]}],
+    ["There are 5 steps on each side. 2.5 is exactly halfway.", {"k": "own", "marks": [["line", 34, 140, 206, 140, "g"], ["line", 214, 140, 386, 140, "p"], ["t", 120, 158, "5 steps", "g", 24], ["t", 300, 158, "5 steps", "p", 24]]}],
+    ["Look at the tenths digit of 2.5. Find it in the rounding rule.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": [["0  1  2  3  4", "stays"], ["5  6  7  8  9", "rounds up"]]}]],
+    ["So circle True or False. Write what 2.5 rounds to.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 7.349 rounded to the nearest whole number, tenth and hundredth.",
+  "steps": [
+   "Whole number: 7.349 is between 7 and 8, before 7.5. It is nearer 7.",
+   "Nearest tenth: 7.349 is between 7.3 and 7.4, before 7.35. It is nearer 7.3.",
+   "Nearest hundredth: 7.349 is between 7.34 and 7.35, after 7.345. It is nearer 7.35.",
+   "So 7.349 rounds to 7 (nearest whole number), 7.3 (nearest tenth) and 7.35 (nearest hundredth)."
+  ],
+  "why": "7.349 is before halfway for the nearest whole number and tenth; after halfway for the nearest hundredth.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "7.349 rounds to 7 (nearest whole number), 7.3 (nearest tenth) and 7.35 (nearest hundredth)."
+ },
+ "wedo-3": {
+  "goal": "We find: 3,086.157 rounded to the nearest whole number, tenth and hundredth.",
+  "steps": [
+   "Whole number: 3,086.157 is between 3,086 and 3,087, before 3,086.5. It is nearer 3,086.",
+   "Nearest tenth: 3,086.157 is between 3,086.1 and 3,086.2, after 3,086.15. It is nearer 3,086.2.",
+   "Nearest hundredth: 3,086.157 is between 3,086.15 and 3,086.16, after 3,086.155. It is nearer 3,086.16.",
+   "So 3,086.157 rounds to 3,086 (nearest whole number), 3,086.2 (nearest tenth) and 3,086.16 (nearest hundredth)."
+  ],
+  "why": "3,086.157 is before halfway for the nearest whole number; after halfway for the nearest tenth and hundredth.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "3,086.157 rounds to 3,086 (nearest whole number), 3,086.2 (nearest tenth) and 3,086.16 (nearest hundredth)."
+ },
+ "youdo-0": {
+  "goal": "We find: 3.3 rounded to the nearest whole number.",
+  "steps": [
+   "3.3 is between 3 and 4.",
+   "Mark halfway: 3.5.",
+   "3.3 is before halfway.",
+   "3.3 is nearer 3 than 4.",
+   "So 3.3 rounds to 3."
+  ],
+  "why": "3.3 is before halfway, 3.5, so it is nearer 3.",
+  "say": [
+   "3.3 is between 3 and 4.",
+   "It is before halfway.",
+   "3.3 rounds to 3."
+  ],
+  "answer": "3.3 rounds to 3."
+ },
+ "youdo-1": {
+  "goal": "We find: 5.63 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 5.63 is between 5.6 and 5.7.",
+   "Mark halfway: 5.65.",
+   "5.63 is before halfway.",
+   "5.63 is nearer 5.6 than 5.7.",
+   "So 5.63 rounds to 5.6."
+  ],
+  "why": "5.63 is before halfway, 5.65, so it is nearer 5.6.",
+  "say": [
+   "5.63 is between 5.6 and 5.7.",
+   "It is before halfway.",
+   "5.63 rounds to 5.6."
+  ],
+  "answer": "5.63 rounds to 5.6."
+ },
+ "youdo-3": {
+  "goal": "We find: 0.89 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 0.89 is between 0.8 and 0.9.",
+   "Mark halfway: 0.85.",
+   "0.89 is after halfway.",
+   "0.89 is nearer 0.9 than 0.8.",
+   "So 0.89 rounds to 0.9."
+  ],
+  "why": "0.89 is after halfway, 0.85, so it is nearer 0.9.",
+  "say": [
+   "0.89 is between 0.8 and 0.9.",
+   "It is after halfway.",
+   "0.89 rounds to 0.9."
+  ],
+  "answer": "0.89 rounds to 0.9."
+ },
+ "youdo-6": {
+  "goal": "We find: the total mass, rounded to the nearest tenth.",
+  "steps": [
+   "Add: 2.46 + 1.38 = 3.84 kg.",
+   "Count in tenths: 3.84 is between 3.8 and 3.9.",
+   "Mark halfway: 3.85. 3.84 is before halfway.",
+   "So the total is about 3.8 kg."
+  ],
+  "why": "3.84 is before 3.85, so it is nearer 3.8.",
+  "say": [
+   "2.46 + 1.38 = 3.84.",
+   "It is before halfway.",
+   "It rounds to 3.8 kg."
+  ],
+  "answer": "The total mass is about 3.8 kg.",
+  "pic": {
+   "fp": "1y6ani7",
+   "make": [
+    ["Make 2.46 for the rice and 1.38 for the flour with counters.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 4, "h": 6}, {"O": 1, "t": 3, "h": 8}]}],
+    ["Put them together. There are 14 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "t": 7, "h": 14}]}],
+    ["Exchange 10 hundredths for 1 tenth. Read the total: 3.84.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "t": 8, "h": 4}], "add": {"t": 1}, "rows": ["3.84"]}],
+    ["Make a paper strip from 3.8 to 3.9. Put a counter on 3.84. Which end is nearer?", {"k": "line", "lo": 3.8, "hi": 3.9, "step": 0.01, "lab": "ends", "fmt": "d2", "pts": [[3.84, "3.84"]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2.46 kg and 1.38 kg.", {"k": "story", "nums": ["2.46 kg", "1.38 kg"], "q": "Find the total mass. Round it to the nearest tenth."}],
+    ["Draw one bar for the rice and one for the flour. The whole bar is the total.", {"k": "bar", "rows": [{"top": "?", "parts": [[2.46, "2.46 kg", "o"], [1.38, "1.38 kg", "g"]], "under": [[0, 0, "rice"], [1, 1, "flour"]]}]}],
+    ["Add the parts. Line up the points. 2.46 + 1.38 = 3.84.", {"k": "col", "op": "+", "rows": ["2.46", "1.38"], "ans": "3.84", "carry": {"-1": "1"}}],
+    ["3.84 is between 3.80 and 3.90. Mark halfway: 3.85.", {"k": "line", "lo": 3.8, "hi": 3.9, "step": 0.01, "lab": [3.8, 3.85, 3.9], "half": 3.85, "fmt": "d2", "pts": [[3.84, "3.84"]]}],
+    ["So look where 3.84 is, before or after halfway. Write the nearer tenth, with kg.", "="]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 6.84 rounded to the nearest whole number and tenth.",
+  "steps": [
+   "Whole number: 6.84 is between 6 and 7. It is after halfway (6.5).",
+   "Nearest tenth: 6.84 is between 6.8 and 6.9. It is before halfway (6.85).",
+   "So 6.84 rounds to 7 (nearest whole number) and 6.8 (nearest tenth)."
+  ],
+  "why": "6.84 is after halfway for the nearest whole number; before halfway for the nearest tenth.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "6.84 rounds to 7 (nearest whole number) and 6.8 (nearest tenth).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [{"k": "line", "lo": 6, "hi": 7, "step": 0.1, "lab": "ends", "pts": [[6.84, "6.84", "o"]], "half": 6.5}, {"k": "line", "lo": 6.8, "hi": 6.9, "step": 0.01, "lab": "ends", "pts": [[6.84, "6.84", "o"]], "half": 6.85}, [{"k": "gk", "p": [["t", "nearest whole number: 7", "k", 26]]}, {"k": "line", "lo": 6, "hi": 7, "step": 0.1, "lab": "ends", "pts": [[6.84, "6.84", "o"]], "half": 6.5, "ring": [7]}, {"k": "gk", "p": [["t", "nearest tenth: 6.8", "k", 26]]}, {"k": "line", "lo": 6.8, "hi": 6.9, "step": 0.01, "lab": "ends", "pts": [[6.84, "6.84", "o"]], "half": 6.85, "ring": [6.8]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 22.745 rounded to the nearest hundredth.",
+  "steps": [
+   "Count in hundredths: 22.745 is between 22.74 and 22.75.",
+   "Mark halfway: 22.745. Our number is exactly halfway.",
+   "A number that is exactly halfway rounds up.",
+   "So 22.745 rounds to 22.75."
+  ],
+  "why": "22.745 is exactly halfway between 22.74 and 22.75, and halfway rounds up.",
+  "say": [
+   "22.745 is between 22.74 and 22.75.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "22.745 rounds to 22.75."
+  ],
+  "answer": "22.745 rounds to 22.75.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [{"k": "line", "lo": 22.74, "hi": 22.75, "step": 0.001, "lab": "ends", "pts": [[22.745, "22.745", "o"]]}, {"k": "line", "lo": 22.74, "hi": 22.75, "step": 0.001, "lab": "ends", "pts": [[22.745, "22.745", "o"]], "half": 22.745}, [{"k": "line", "lo": 22.74, "hi": 22.75, "step": 0.001, "lab": "ends", "pts": [[22.745, "22.745", "o"]], "half": 22.745, "h": 200}, {"k": "gk", "p": [["t", "halfway: round up", "k", 30]]}], {"k": "line", "lo": 22.74, "hi": 22.75, "step": 0.001, "lab": "ends", "pts": [[22.745, "22.745", "o"]], "half": 22.745, "jumps": [[22.745, 22.75, ""]], "ring": [22.75]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the numbers that round to 8.",
+  "steps": [
+   "Round each number to the nearest whole number.",
+   "7.5 rounds to 8. Yes.",
+   "8.49 rounds to 8. Yes.",
+   "8.5 rounds to 9. No.",
+   "7.09 rounds to 7. No.",
+   "So circle a) 7.5 and b) 8.49."
+  ],
+  "why": "Only the numbers whose nearer whole number is 8 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 8?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 8: a) 7.5, b) 8.49.",
+  "pic": {
+   "fp": "l5tjuw",
+   "make": [
+    ["Put tape on the floor. Mark 7, 8 and 9. Make 10 equal steps between them.", {"k": "line", "lo": 7, "hi": 9, "step": 0.1, "lab": 1, "fmt": "d0"}],
+    ["Put a cone halfway from 7 to 8. Put a cone halfway from 8 to 9.", {"+": 1, "pts": [[7.5, "cone", "o"], [8.5, "cone", "o"]]}],
+    ["Stand on a) 7.5, c) 8.5 and d) 7.09. Walk to the nearest whole number. From halfway, walk up.", {"+": 1, "pts": [[7.5, "a", "r"], [8.5, "c", "p"], [7.09, "d", "b"]]}],
+    ["Zoom in for b) 8.49. It is 1 small step before the cone. Which way do you walk?", {"k": "line", "lo": 8.4, "hi": 8.6, "step": 0.01, "lab": [8.4, 8.5, 8.6], "fmt": "d2", "pts": [[8.49, "b", "g"], [8.5, "cone", "o"]]}]
+   ],
+   "see": [
+    ["Draw a line from 7 to 9. The whole numbers are 7, 8 and 9.", {"k": "line", "lo": 7, "hi": 9, "step": 0.1, "lab": 1, "fmt": "d0"}],
+    ["Mark a) 7.5 and c) 8.5. Each one is exactly halfway. Halfway rounds up.", {"+": 1, "pts": [[7.5, "a) 7.5"], [8.5, "c) 8.5"]], "jumps": [[7.5, 8, "up", "b"], [8.5, 9, "up", "b"]]}],
+    ["Look closely at b) 8.49. It is 1 hundredth before halfway.", {"k": "line", "lo": 8.4, "hi": 8.6, "step": 0.01, "lab": [8.4, 8.5, 8.6], "half": 8.5, "fmt": "d2", "pts": [[8.49, "b)"]]}],
+    ["Mark d) 7.09. It is just after 7. It is a long way before 7.5.", {"k": "line", "lo": 7, "hi": 9, "step": 0.1, "lab": 1, "half": 7.5, "fmt": "d0", "pts": [[7.09, "d) 7.09"]]}],
+    ["So circle every number that rounds to 8.", {"k": "cards", "items": ["a) 7.5", "b) 8.49", "c) 8.5", "d) 7.09"], "w": 4}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 2.094 rounded to the nearest hundredth.",
+  "steps": [
+   "Count in hundredths: 2.094 is between 2.09 and 2.10.",
+   "Mark halfway: 2.095.",
+   "2.094 is before halfway.",
+   "2.094 is nearer 2.09 than 2.10.",
+   "So 2.094 rounds to 2.09."
+  ],
+  "why": "2.094 is before halfway, 2.095, so it is nearer 2.09.",
+  "say": [
+   "2.094 is between 2.09 and 2.10.",
+   "It is before halfway.",
+   "2.094 rounds to 2.09."
+  ],
+  "answer": "2.094 rounds to 2.09."
+ },
+ "youdo-5": {
+  "goal": "We find: 12.209 rounded to the nearest whole number, tenth and hundredth.",
+  "steps": [
+   "Whole number: 12.209 is between 12 and 13, before 12.5. It is nearer 12.",
+   "Nearest tenth: 12.209 is between 12.2 and 12.3, before 12.25. It is nearer 12.2.",
+   "Nearest hundredth: 12.209 is between 12.20 and 12.21, after 12.205. It is nearer 12.21.",
+   "So 12.209 rounds to 12 (nearest whole number), 12.2 (nearest tenth) and 12.21 (nearest hundredth)."
+  ],
+  "why": "12.209 is before halfway for the nearest whole number and tenth; after halfway for the nearest hundredth.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "12.209 rounds to 12 (nearest whole number), 12.2 (nearest tenth) and 12.21 (nearest hundredth)."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Maha right that 4.96 rounds to 4.10?",
+  "steps": [
+   "Count in tenths: 4.96 is between 4.9 and 5.0.",
+   "Mark halfway: 4.95.",
+   "4.96 is after halfway. Find the nearer end.",
+   "So circle False. 4.96 rounds to 5.0."
+  ],
+  "why": "4.96 is after 4.95, so it rounds up to 5.0; 9 tenths and 1 more tenth make 1 whole.",
+  "say": [
+   "4.96 is after halfway.",
+   "It is nearer 5.0.",
+   "It rounds to 5.0."
+  ],
+  "answer": "False. 4.96 rounds to 5.0.",
+  "pic": {
+   "fp": "kdxpoz",
+   "make": [
+    ["Put a paper strip on the table from 4.90 to 5.00. Make 10 equal steps.", {"k": "line", "lo": 4.9, "hi": 5.0, "step": 0.01, "lab": "ends", "fmt": "d2"}],
+    ["Put a counter on 4.96. Put a pencil halfway.", {"+": 1, "pts": [[4.96, "4.96"]], "half": 4.95}],
+    ["Count the steps from the counter to each end. Which end is nearer?", {"+": 1, "jumps": [[4.96, 4.9, "6 steps", "b"], [4.96, 5.0, "4 steps", "b"]]}]
+   ],
+   "see": [
+    ["Mark 4.96 and Maha's number, 4.10. 4.10 is just after 4. It is far from 4.96.", {"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 5], "fmt": "d1", "pts": [[4.96, "4.96"], [4.1, "Maha: 4.10"]]}],
+    ["Count on in tenths: 4.7, 4.8, 4.9. 9 tenths and 1 more tenth make 1 whole.", {"k": "open", "stops": ["4.7", "4.8", "4.9", "5.0"], "jumps": [[0, 1, "+ 0.1"], [1, 2, "+ 0.1"], [2, 3, "+ 0.1"]]}],
+    ["4.96 is between 4.90 and 5.00. Mark halfway: 4.95.", {"k": "line", "lo": 4.9, "hi": 5.0, "step": 0.01, "lab": [4.9, 4.95, 5.0], "half": 4.95, "fmt": "d2", "pts": [[4.96, "4.96"]]}],
+    ["So circle True or False. Write which end 4.96 is nearer to.", "="]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: <, > or = for 289.68 and 289.7.",
+  "steps": [
+   "Write 0 in the empty places: 289.70. Now both have 2 decimal places.",
+   "The hundreds, tens and ones are the same. Compare the tenths: 6 and 7.",
+   "6 is less than 7.",
+   "So write <: 289.68 < 289.7."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 7 tenths is more than 6 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "289.7 is greater than 289.68."
+  ],
+  "answer": "289.68 < 289.7."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "ido-1": {
+  "goal": "We find: 5.47 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 5.47 is between 5.4 and 5.5.",
+   "Mark halfway: 5.45.",
+   "5.47 is after halfway.",
+   "5.47 is nearer 5.5 than 5.4.",
+   "So 5.47 rounds to 5.5."
+  ],
+  "why": "5.47 is after halfway, 5.45, so it is nearer 5.5.",
+  "say": [
+   "5.47 is between 5.4 and 5.5.",
+   "It is after halfway.",
+   "5.47 rounds to 5.5."
+  ],
+  "answer": "5.47 rounds to 5.5."
+ },
+ "warm-3": {
+  "goal": "We find: 56 × 47.",
+  "steps": [
+   "Write 56 with 47 under it. Line up the ones.",
+   "Ones row: 56 × 7 = 392. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 56 × 40 = 2,240. Exchange when you get 10 or more.",
+   "Add the 2 rows: 392 + 2,240.",
+   "So 392 + 2,240 = 2,632. 56 × 47 = 2,632."
+  ],
+  "why": "47 is 40 and 7. 56 × 47 is 56 × 7 plus 56 × 40.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "56 × 47 = 2,632."
+ },
+ "pre-2": {
+  "goal": "We find: how many decimal places 5.213 has.",
+  "steps": [
+   "Find the decimal point.",
+   "The digits after it are 2, 1 and 3.",
+   "So 5.213 has 3 decimal places."
+  ],
+  "why": "Decimal places are the digits after the decimal point.",
+  "say": [
+   "Find the decimal point.",
+   "Count the digits after it.",
+   "3 decimal places."
+  ],
+  "answer": "5.213 has 3 decimal places.",
+  "pic": {
+   "fp": "1ep4r6s",
+   "see": [
+    ["Write 5.213 in the chart. Find the decimal point.", {"k": "pv", "cols": "O . t h th", "rows": ["5.213"]}],
+    ["The digits after the point are the decimal places.", {"k": "pv", "cols": "O . t h th", "rows": ["5.213"], "hl": ["t", "h", "th"]}],
+    ["So count the digits in the gold columns.", {"k": "pv", "cols": "O . t h th", "rows": ["5.213"], "hl": ["t", "h", "th"], "ring": [[0, "t"], [0, "h"], [0, "th"]]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 3 fourths of 24.",
+  "steps": [
+   "Share 24 into 4 equal parts. 24 ÷ 4 = 6.",
+   "1 fourth is 6.",
+   "3 fourths is 3 groups of 6.",
+   "So 3 × 6 = 18. 3 fourths of 24 is 18."
+  ],
+  "why": "Divide to find 1 fourth. Multiply to find 3 fourths.",
+  "say": [
+   "1 fourth of 24 is 6.",
+   "3 fourths is 3 groups of 6.",
+   "3 fourths of 24 is 18."
+  ],
+  "answer": "3 fourths of 24 is 18.",
+  "pic": {
+   "fp": "x3zodn",
+   "see": [
+    ["Draw a bar for 24. Cut it into 4 equal parts. Each part is 24 ÷ 4 = 6.", {"k": "bar", "rows": [{"n": [4, 6, "6", "o"], "shade": 0, "top": "24"}]}],
+    ["3 fourths is 3 parts. Shade 3 parts.", {"k": "bar", "rows": [{"n": [4, 6, "6", "o"], "shade": 3, "top": "24", "under": [[0, 2, "?"]]}]}],
+    ["So multiply 1 part by 3. Write how much is shaded.", [{"k": "bar", "rows": [{"n": [4, 6, "6", "o"], "shade": 3, "top": "24", "under": [[0, 2, "?"]]}]}, {"k": "eq", "rows": ["3 × 6 = ?"]}]]
+   ]
+  },
+  "fill": ["18", "18"]
+ },
+ "pre-1": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "From 2 to 3 there are 10 equal steps.",
+   "1 ÷ 10 = 0.1. Each step is 0.1.",
+   "Count the steps from 2 to the arrow: 7 steps.",
+   "So 7 steps is 0.7. 2 + 0.7 = 2.7."
+  ],
+  "why": "1 whole in 10 equal steps makes tenths. We start at 2 and count the tenths.",
+  "say": [
+   "10 equal steps.",
+   "Each step is 1 tenth.",
+   "The arrow is at 2 point 7."
+  ],
+  "answer": "The arrow points to 2.7.",
+  "pic": {
+   "fp": "tomq1f",
+   "see": [
+    ["Look at the line. It goes from 2 to 3. The arrow is between them.", {"k": "own", "marks": [["ring", 10, 82, 48, 54], ["ring", 342, 82, 48, 54]]}],
+    ["Count the equal steps from 2 to 3. How many steps?", {"k": "own", "marks": [["path", "M34.0,52 Q50.6,22 67.2,52", "p"], ["path", "M67.2,52 Q83.80000000000001,22 100.4,52", "p"], ["path", "M100.4,52 Q117.0,22 133.60000000000002,52", "p"], ["path", "M133.60000000000002,52 Q150.20000000000002,22 166.8,52", "p"], ["path", "M166.8,52 Q183.4,22 200.0,52", "p"], ["path", "M200.0,52 Q216.6,22 233.20000000000002,52", "p"], ["path", "M233.20000000000002,52 Q249.8,22 266.40000000000003,52", "p"], ["path", "M266.40000000000003,52 Q283.00000000000006,22 299.6,52", "p"], ["path", "M299.6,52 Q316.20000000000005,22 332.8,52", "p"], ["path", "M332.8,52 Q349.40000000000003,22 366.0,52", "p"]], "crop": [0, -10, 400, 150]}],
+    ["There are 10 equal steps. 1 step is 1 tenth, 0.1.", {"k": "own", "marks": [["path", "M34.0,52 Q50.6,22 67.2,52", "p"], ["t", 50, 20, "0.1", "p", 24]], "crop": [0, -10, 400, 150]}],
+    ["Start at 2. Count on in tenths: 2.1, 2.2. Keep going to the arrow.", {"k": "own", "marks": [["path", "M34.0,52 Q50.6,22 67.2,52", "p"], ["path", "M67.2,52 Q83.80000000000001,22 100.4,52", "p"], ["t", 67, 94, "2.1", "p", 17], ["t", 102, 94, "2.2", "p", 17]], "crop": [0, -10, 400, 150]}],
+    ["So write the number at the arrow.", {"k": "own", "marks": [["t", 300, 26, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["2.7"]
+ }
+}

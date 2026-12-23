@@ -94,10 +94,10 @@
   {
    "n": 11,
    "say": "Change each one to hundredths.",
-   "ask": "Is Dora right?",
+   "ask": "Is Dana right?",
    "look_for": {
     "right": "No. 11% = 11 hundredths, 2 fifths = 40 hundredths, 0.6 = 60 hundredths. 0.6 is the greatest.",
-    "mistake": "Agrees with Dora: compares 11 with 6 and 2 without changing to hundredths."
+    "mistake": "Agrees with Dana: compares 11 with 6 and 2 without changing to hundredths."
    }
   },
   {

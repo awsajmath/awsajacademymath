@@ -40,6 +40,15 @@ WARM4 = [
        "the sphere (in the middle)", "Circle the sphere.", "3D shapes", "last term"),
 ]
 
+
+def _room(s, more=8):
+    """room under the letters A, B, C: the slide draws a choice box round each one."""
+    import re
+    w, h = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', s).groups()
+    n = round(float(h) + more, 1)
+    return s.replace(f'viewBox="0 0 {w} {h}"', f'viewBox="0 0 {w} {n}"', 1).replace(f'height="{h}"', f'height="{n}"', 1)
+
+
 L = dict(
     id="K_Patterns_with_2D_and_3D_shapes", warm_h=30, check_h=46,
     tools=["patternmaker", "shapes2d", "shapes3d", "cube"],
@@ -79,9 +88,9 @@ L = dict(
         dict(prompt="Draw the next shape.", svg=prow([("circle", "red"), ("circle", "red"), ("square", "blue"), ("circle", "red")], blanks=1, s=56),
              a="circle (circle, circle, square repeats)",
              notes="ASK: “What repeats?” circle, circle, square. Ring each unit. After one circle comes another circle."),
-        dict(prompt="Tiny says: “This is a repeating pattern.” Is Tiny correct?",
+        dict(prompt="Fatima says: “This is a repeating pattern.” Is Fatima correct?",
              svg=prow([CU, PY, SP, SP, PY, CU], s=56), work=yes_no(), a="No. cube, pyramid, sphere does not repeat in the same order.",
-             notes="Say it: cube, pyramid, sphere ... then sphere, pyramid, cube. “The order changed. It does not repeat. Tiny is not correct.”"),
+             notes="Say it: cube, pyramid, sphere ... then sphere, pyramid, cube. “The order changed. It does not repeat. Fatima is not correct.”"),
         dict(prompt="Draw a pattern: rectangle, square, triangle. Then it repeats.", svg=prow([], blanks=6, s=52, gap=10),
              a="rectangle, square, triangle, rectangle, square, triangle",
              notes="Partner A draws the first 3 shapes. Partner B draws the next 3: the same shapes in the same order."),
@@ -90,13 +99,13 @@ L = dict(
         dict(stars=1, prompt="Draw the next 2 shapes.", svg=prow([("circle", "blue"), ("circle", "yellow")] * 2, blanks=2, s=54),
              a="blue circle, yellow circle"),
         dict(stars=1, prompt="Draw the next shape.", svg=prow([RE, ("square", "green"), RE], blanks=1, s=56), a="square"),
-        dict(stars=1, prompt="Circle the next shape.", svg=prow([("tri", "red"), ("square", "blue")] * 2 + [("tri", "red")], s=56),
-             work=vis(opts([("tri", "red")], [("square", "blue")], [("circle", "green")], s=60)) + choices(["A", "B", "C"]), a="B (square)"),
+        dict(stars=1, prompt="Circle the next shape.", svg=nc(__import__("svg").stack(prow([("tri", "red"), ("square", "blue")] * 2 + [("tri", "red")], s=56),
+                                                  _room(opts([("tri", "red")], [("square", "blue")], [("circle", "green")], s=60)), gap=34)), work=choices(["A", "B", "C"]), a="B (square)"),
         dict(stars=2, prompt="Which 2 shapes fit the gap? Circle A, B or C.",
-             svg=prow([TR, CI, TR, CI], blanks=2, s=54),
-             work=vis(opts([TR, CI], [CI, TR], [TR, TR], s=50)) + choices(["A", "B", "C"]), a="A (triangle, circle)"),
+             svg=nc(__import__("svg").stack(prow([TR, CI, TR, CI], blanks=2, s=54), _room(opts([TR, CI], [CI, TR], [TR, TR], s=50)), gap=34)),
+             work=choices(["A", "B", "C"]), a="A (triangle, circle)"),
         dict(stars=2, prompt="Circle the next shape.", svg=prow([CU, CY, CU, CY, CU], s=56), work=choices(["cube", "cylinder"]), a="cylinder"),
-        dict(stars=2, prompt="Jo's pattern is circle, circle, square. Then it repeats. Draw the first 6 shapes.",
+        dict(stars=2, prompt="Joud's pattern is circle, circle, square. Then it repeats. Draw the first 6 shapes.",
              svg=prow([], blanks=6, s=52, gap=10), a="circle, circle, square, circle, circle, square"),
         dict(stars=3, prompt="Is this a repeating pattern?", svg=prow([TR, SQ, TR, SQ, SQ, TR], s=56), work=yes_no(),
              a="No. triangle, square repeats, then square, square breaks it."),
@@ -132,12 +141,12 @@ L["guide"] = guide(
     ido_watch=["<b>Copies the last shape:</b> “Say the whole pattern. What comes after a triangle?”",
                "<b>Names 3D shapes as 2D (cube as square):</b> “Is it flat or solid? A solid square shape is a cube.”"],
     talk="Partner A says the pattern aloud and rings the unit. Partner B draws or circles what comes next. Swap.",
-    wedo_watch=["<b>ABB read as AB:</b> “Ring circle, circle, square. Is it the same every time?”", "<b>Thinks any 3 shapes repeat (Tiny):</b> “Is the order the same?”"],
+    wedo_watch=["<b>ABB read as AB:</b> “Ring circle, circle, square. Is it the same every time?”", "<b>Thinks any 3 shapes repeat (Fatima):</b> “Is the order the same?”"],
     stuck="Build the pattern with real shapes or cubes. Say it aloud and clap on each shape.",
     indep="Check every child's first ★ problem within 2 minutes. Real 2D and 3D shapes on the tables. Read each problem aloud.",
     skip="Protect: say the pattern, find the repeating part, the next shape. Leave the ★★★ problems (not a pattern, make your own) for later.",
     exits=["circle, circle, square: draws circle, circle: finds the unit and continues it.", "square, triangle: names the repeating part."],
-    show="Show Tiny's row: cube, pyramid, sphere, sphere, pyramid, cube. “Is this a repeating pattern? How do you know?” (No: the order is not the same.)",
+    show="Show Fatima's row: cube, pyramid, sphere, sphere, pyramid, cube. “Is this a repeating pattern? How do you know?” (No: the order is not the same.)",
     stems="“The repeating pattern is ___, ___.” “The next shape is a ___.” “It is not a pattern because ___.”",
     support="Real 2D shapes and 3D shapes, colored cubes, a pattern strip with dashed boxes.",
 )
@@ -181,10 +190,10 @@ attach(L, {
         N("In this problem 2 circles and a square repeat.", "The unit is circle, circle, square, so after one circle comes another circle.",
           ["Ring circle, circle, square.", "Ring it again.", "Next: circle.", "Draw a circle."], "Clap twice for circle, circle; stamp for square.",
           "Real shapes; ring each unit with string.", "Drawing a square. Response: “How many circles before each square?”", tools=[PM("AAB")]),
-        N("In this problem we check Tiny's pattern.", "The order changed, so it does not repeat: it is not a pattern.",
-          ["Say: cube, pyramid, sphere.", "Then: sphere, pyramid, cube.", "The order changed.", "Tiny is not correct."],
+        N("In this problem we check Fatima's pattern.", "The order changed, so it does not repeat: it is not a pattern.",
+          ["Say: cube, pyramid, sphere.", "Then: sphere, pyramid, cube.", "The order changed.", "Fatima is not correct."],
           "Frame: “It is not a pattern because ___.”", "Real shapes; compare the two halves.",
-          "Agreeing with Tiny. Response: “Is the order the same both times?”", tools=[S3("cube", "square pyramid", "sphere")]),
+          "Agreeing with Fatima. Response: “Is the order the same both times?”", tools=[S3("cube", "square pyramid", "sphere")]),
         N("In this problem we draw a pattern.", "rectangle, square, triangle is the unit; we draw it 2 times.",
           ["Draw rectangle, square, triangle.", "Draw them again in the same order."], "Partners say each shape as they draw.", "Shape cards to copy.",
           "Changing the order. Response: “Say the pattern. What comes first?”", tools=[PM("ABC"), S2("rectangle", "square", "triangle")]),
@@ -205,7 +214,7 @@ attach(L, {
         N("In this problem cube and cylinder repeat.", "★★ cube, cylinder repeats: next is a cylinder.",
           "1. Say: cube, cylinder, cube, cylinder, cube. 2. Next: cylinder. 3. Circle it.", "Name each 3D shape.", "Real cube and cylinder.",
           "Circling cube. Response: “What comes after a cube?”", tell="“Name each shape.”", tools=[PM("AB"), S3("cube", "cylinder")]),
-        N("In this problem we draw Jo's pattern.", "★★ The unit is circle, circle, square; 6 shapes is the unit 2 times.",
+        N("In this problem we draw Joud's pattern.", "★★ The unit is circle, circle, square; 6 shapes is the unit 2 times.",
           "1. Draw circle, circle, square. 2. Draw them again. 3. Check: 6 shapes.", "Frame: “circle, circle, square.”", "Shape cards to copy.",
           "Drawing circle, square, circle, square. Response: “How many circles before the square?”", tell="“Say the unit each time.”", tools=[PM("AAB")]),
         N("In this problem we check a row of shapes.", "★★★ triangle, square repeats, then square, square: it breaks the pattern.",
@@ -275,7 +284,7 @@ add_support(L, {
         NEXT("cylinder, cone, cylinder, cone, cylinder", "cylinder, cone", "a cone", "AB", [PM("AB", blanks=1), S3("cylinder", "cone")]),
         NEXT("circle, circle, square, circle", "circle, circle, square", "a circle", "AAB", [PM("AAB", blanks=1), S2("circle", "square")]),
         S(["Lay real shapes: cube, pyramid, sphere, sphere, pyramid, cube.", "Put the first 3 in a hoop.", "Put the last 3 under them. The order is not the same."],
-          ["Draw the 2 groups of 3, one under the other.", "Draw lines to match. They do not match in order."], "“The order changed, so it does not repeat. Tiny is not correct.”",
+          ["Draw the 2 groups of 3, one under the other.", "Draw lines to match. They do not match in order."], "“The order changed, so it does not repeat. Fatima is not correct.”",
           [S3("cube", "square pyramid", "sphere")]),
         S(["Lay a rectangle, a square and a triangle card.", "Lay the same 3 cards again in the same order."], ["Draw the 3 shapes.", "Draw them again in the same order."],
           "“A pattern repeats the same shapes in the same order.”", [PM("ABC", blanks=3), S2("rectangle", "square", "triangle")]),
@@ -405,7 +414,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the next shape.', correct_when='Points to cone', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'blanks': 1}),
         dict(mode='build', prompt='Use shape blocks to show the next shape.', correct_when='Builds it: circle (circle, circle, square repeats)', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'shapes', 'blanks': 1}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. cube, pyramid, sphere does not repeat in the same order.', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes', 'blanks': 0, 'mistake': 4}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Fatima correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. cube, pyramid, sphere does not repeat in the same order.', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes', 'blanks': 0, 'mistake': 4}),
         dict(mode='build', prompt='Use shape blocks to make the pattern rectangle, square, triangle, then repeat it.', correct_when='Builds it: rectangle, square, triangle, rectangle, square, triangle', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes', 'blanks': 3}),
     ],
     "youdo": [

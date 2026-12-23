@@ -1,0 +1,412 @@
+{
+ "pre-0": {
+  "goal": "We find: 627 + 30.",
+  "steps": [
+   "Find the tens digit: 2.",
+   "30 is 3 tens. 2 tens + 3 tens = 5 tens.",
+   "So 627 + 30 = 657."
+  ],
+  "why": "Only the tens digit changes: 2 tens become 5 tens.",
+  "say": [
+   "I add 3 tens.",
+   "The tens digit goes up 3.",
+   "627 + 30 = 657."
+  ],
+  "answer": "627 + 30 = 657."
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 5,830 = 5,000 + 800 + ?",
+  "steps": [
+   "5,000 is the thousands.",
+   "800 is the hundreds.",
+   "The 3 is in the tens place: 3 tens.",
+   "So 5,830 = 5,000 + 800 + 30."
+  ],
+  "why": "The 3 is in the tens place, so it is worth 30.",
+  "say": [
+   "The 3 is in the tens.",
+   "It is worth 30."
+  ],
+  "answer": "5,830 = 5,000 + 800 + 30."
+ },
+ "ido-0": {
+  "goal": "We find: 6,347 + 2,000.",
+  "steps": [
+   "Point to the thousands: 6.",
+   "2,000 is 2 thousands. Add 2 thousand counters.",
+   "6 thousands + 2 thousands = 8 thousands.",
+   "The other digits stay the same.",
+   "So 6,347 + 2,000 = 8,347."
+  ],
+  "why": "Only the thousands digit changes: it goes up by 2.",
+  "say": [
+   "I add 2 thousands.",
+   "The thousands digit goes up 2.",
+   "6,347 + 2,000 = 8,347."
+  ],
+  "answer": "6,347 + 2,000 = 8,347."
+ },
+ "ido-1": {
+  "goal": "We find: 4,745 + 500. Split the jump.",
+  "steps": [
+   "The jump passes 5,000. Split 500 into 300 and 200.",
+   "Jump + 300: 4,745 + 300 = 5,045.",
+   "Jump + 200: 5,045 + 200 = 5,245.",
+   "So 4,745 + 500 = 5,245."
+  ],
+  "why": "300 and 200 make 500, and the jumps go 4,745, 5,045, 5,245.",
+  "say": [
+   "I split 500.",
+   "300 and 200.",
+   "4,745 + 500 = 5,245."
+  ],
+  "answer": "4,745 + 500 = 5,245."
+ },
+ "ido-2": {
+  "goal": "We find: 8,039 − 30.",
+  "steps": [
+   "Point to the tens: 3.",
+   "30 is 3 tens. Take away 3 tens.",
+   "3 tens − 3 tens = 0 tens. Write 0.",
+   "The other digits stay the same.",
+   "So 8,039 − 30 = 8,009."
+  ],
+  "why": "Only the tens digit changes: it goes down by 3 to 0.",
+  "say": [
+   "I take away 3 tens.",
+   "The tens digit goes down 3.",
+   "8,039 − 30 = 8,009."
+  ],
+  "answer": "8,039 − 30 = 8,009."
+ },
+ "wedo-0": {
+  "goal": "We find: 5,378 + 200.",
+  "steps": [
+   "Find the hundreds: 3.",
+   "200 is 2 hundreds. 3 + 2 = 5 hundreds.",
+   "The other digits stay the same.",
+   "So 5,378 + 200 = 5,578."
+  ],
+  "why": "Only the hundreds digit changes: 3 hundreds become 5 hundreds.",
+  "say": [
+   "I add 2 hundreds.",
+   "Only the hundreds change.",
+   "5,378 + 200 = 5,578."
+  ],
+  "answer": "5,378 + 200 = 5,578."
+ },
+ "wedo-1": {
+  "goal": "We find: 6,058 + 30 and 6,058 + 50.",
+  "steps": [
+   "6,058 + 30: tens 5 + 3 = 8 tens.",
+   "6,058 + 50: tens 5 + 5 = 10 tens.",
+   "Exchange 10 tens for 1 hundred. Now 1 hundred, 0 tens.",
+   "So 6,058 + 30 = 6,088 and 6,058 + 50 = 6,108."
+  ],
+  "why": "8 tens fit in the tens place, but 10 tens are exchanged for 1 hundred.",
+  "say": [
+   "10 tens make 1 hundred.",
+   "6,058 + 30 = 6,088.",
+   "6,058 + 50 = 6,108."
+  ],
+  "answer": "6,058 + 30 = 6,088 and 6,058 + 50 = 6,108."
+ },
+ "wedo-2": {
+  "goal": "We find: 4,745 − 70. Split the jump.",
+  "steps": [
+   "4,745 has 4 tens. Split 70 into 40 and 30.",
+   "Jump − 40: 4,745 − 40 = 4,705.",
+   "Jump − 30: 4,705 − 30 = 4,675.",
+   "So 4,745 − 70 = 4,675."
+  ],
+  "why": "40 and 30 make 70, and the jumps go 4,745, 4,705, 4,675.",
+  "say": [
+   "I split 70.",
+   "40 and 30.",
+   "4,745 − 70 = 4,675."
+  ],
+  "answer": "4,745 − 70 = 4,675."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Noor correct that only the tens digit changes?",
+  "steps": [
+   "Take 10 away again and again from 2,562.",
+   "2,562 − 60 = 2,502. Only the tens changed.",
+   "2,502 − 10: 0 tens, so exchange 1 hundred for 10 tens.",
+   "2,502 − 10 = 2,492. The hundreds changed too.",
+   "So circle No. 2,562 − 70 = 2,492."
+  ],
+  "why": "After 6 tens are gone we must exchange a hundred, so the hundreds digit changes.",
+  "say": [
+   "Taking tens can change hundreds.",
+   "2,562 − 70 = 2,492.",
+   "Noor is not correct."
+  ],
+  "answer": "No. 2,562 − 70 = 2,492. The hundreds digit changes too."
+ },
+ "youdo-0": {
+  "goal": "We find: 3,425 + 3.",
+  "steps": [
+   "Find the ones: 5.",
+   "Add 3 ones: 5 + 3 = 8.",
+   "The other digits stay the same.",
+   "So 3,425 + 3 = 3,428."
+  ],
+  "why": "Only the ones digit changes: 5 ones become 8 ones.",
+  "say": [
+   "I add 3 ones.",
+   "Only the ones digit changes.",
+   "3,425 + 3 = 3,428."
+  ],
+  "answer": "3,425 + 3 = 3,428."
+ },
+ "youdo-2": {
+  "goal": "We decide: which numbers have a new thousands digit when we add 100.",
+  "steps": [
+   "Look at each hundreds digit.",
+   "If it is 9, 10 hundreds make 1 thousand.",
+   "2,450: 4 hundreds. No. 4,180: 1 hundred. No.",
+   "3,928, 5,905 and 972 have 9 hundreds: 4,028, 6,005, 1,072.",
+   "So circle 3,928, 5,905 and 972."
+  ],
+  "why": "Only a hundreds digit of 9 makes 10 hundreds, which we exchange for 1 thousand.",
+  "say": [
+   "10 hundreds make 1 thousand.",
+   "I look for a 9.",
+   "3,928, 5,905 and 972."
+  ],
+  "answer": "Circle 3,928, 5,905 and 972."
+ },
+ "youdo-5": {
+  "goal": "We find: 3,812 + 1,400. Add 1,000, then 400.",
+  "steps": [
+   "1,400 is 1,000 and 400.",
+   "3,812 + 1,000 = 4,812.",
+   "Now add 400: 8 hundreds + 4 hundreds = 12 hundreds.",
+   "12 hundreds is 1 thousand and 2 hundreds.",
+   "So 4,812 + 400 = 5,212. 3,812 + 1,400 = 5,212."
+  ],
+  "why": "We can add 1,400 in 2 parts. 10 hundreds make 1 thousand.",
+  "say": [
+   "1,400 is 1,000 and 400.",
+   "3,812 + 1,000 = 4,812.",
+   "4,812 + 400 = 5,212."
+  ],
+  "answer": "3,812 + 1,400 = 5,212.",
+  "pic": {
+   "fp": "r672ui",
+   "make": [
+    ["Make 3,812 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 1, "O": 2}]}],
+    ["Add 1,000: put 1 more thousand. What number is it now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 1, "O": 2}], "add": {"Th": 1}}, {"k": "eq", "rows": ["3,812 + 1,000 = ?"]}]],
+    ["Now we have 4,812.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 1, "O": 2}], "add": {"Th": 1}}, {"k": "eq", "rows": ["3,812 + 1,000 = 4,812"]}]],
+    ["Add 400: put 4 more hundreds. How many hundreds now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "add": {"H": 4}}, {"k": "eq", "rows": ["8 hundreds + 4 hundreds = ? hundreds"]}]],
+    ["Now there are 12 hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "add": {"H": 4}}, {"k": "eq", "rows": ["8 hundreds + 4 hundreds = 12 hundreds"]}]],
+    ["Exchange 10 hundreds for 1 new thousand. What number will you have?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "gone": {"H": 10}}, {"k": "gk", "p": [["row", ["t", "new:"], ["pvc", [1000], [1]]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 jumps on the line: 1,000 and 400. Together they make 1,400.", {"k": "own", "marks": [["ring", 196, 6, 106, 36], ["ring", 455, 6, 84, 36]]}],
+    ["Jump 1,000. Only the thousands digit changes. 3,812 + 1,000 = ?", {"k": "own", "marks": [["t", 426, 112, "?", "g", 28]]}],
+    ["3,812 + 1,000 = 4,812. Write 4,812 on the line.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}],
+    ["Now add 400 to 4,812. First jump 200. 4,812 + 200 = ?", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "?", ""], "jumps": [[0, 1, "+ 200"]]}]],
+    ["4,812 + 200 = 5,012.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", ""], "jumps": [[0, 1, "+ 200"]]}]],
+    ["Jump 200 more. The 2 jumps of 200 make 400.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", "?"], "jumps": [[0, 1, "+ 200"], [1, 2, "+ 200"]]}]],
+    ["So write the last number on the line. Then write the total.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}]
+   ]
+  },
+  "box": ["5,212"]
+ },
+ "exit-0": {
+  "goal": "We find: 3,825 + 400.",
+  "steps": [
+   "400 is 4 hundreds.",
+   "8 hundreds + 4 hundreds = 12 hundreds.",
+   "Exchange 10 hundreds for 1 thousand.",
+   "Now 4 thousands and 2 hundreds. The tens and ones stay.",
+   "So 3,825 + 400 = 4,225."
+  ],
+  "why": "12 hundreds is 1 thousand and 2 hundreds, so the thousands go up by 1.",
+  "say": [
+   "8 + 4 = 12 hundreds.",
+   "I exchange 10 hundreds.",
+   "3,825 + 400 = 4,225."
+  ],
+  "answer": "3,825 + 400 = 4,225.",
+  "note": "Exit answer key is empty; 4,225 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 3,825 − 50.",
+  "steps": [
+   "50 is 5 tens. There are only 2 tens.",
+   "Exchange 1 hundred for 10 tens: 7 hundreds, 12 tens.",
+   "12 tens − 5 tens = 7 tens.",
+   "The thousands and ones stay.",
+   "So 3,825 − 50 = 3,775."
+  ],
+  "why": "We exchange 1 hundred for 10 tens, so the hundreds and tens both change.",
+  "say": [
+   "Not enough tens.",
+   "I exchange 1 hundred.",
+   "3,825 − 50 = 3,775."
+  ],
+  "answer": "3,825 − 50 = 3,775.",
+  "note": "Exit answer key is empty; 3,775 is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 5,378 + 20, + 2,000, − 60 and − 300.",
+  "steps": [
+   "+ 20 is 2 tens: 7 + 2 = 9 tens. 5,398.",
+   "+ 2,000 is 2 thousands: 5 + 2 = 7 thousands. 7,378.",
+   "− 60 is 6 tens: 7 − 6 = 1 ten. 5,318.",
+   "− 300 is 3 hundreds: 3 − 3 = 0 hundreds. 5,078.",
+   "So 5,398, 7,378, 5,318 and 5,078."
+  ],
+  "why": "Each time only the place of the number we add or take changes.",
+  "say": [
+   "Find the place first.",
+   "Change only that digit.",
+   "5,398, 7,378, 5,318, 5,078."
+  ],
+  "answer": "5,378 + 20 = 5,398, 5,378 + 2,000 = 7,378, 5,378 − 60 = 5,318, 5,378 − 300 = 5,078."
+ },
+ "youdo-3": {
+  "goal": "We find: how much money Ali has now.",
+  "steps": [
+   "Ali has QR 1,342. He gets QR 500 more. Put the 2 parts together.",
+   "500 is 5 hundreds. Look at the hundreds.",
+   "Add the hundreds: 3 + 5 = 8. The other digits stay the same.",
+   "So 1,342 + 500 = 1,842. Ali has QR 1,842."
+  ],
+  "why": "Only the hundreds digit changes: 3 hundreds become 8 hundreds.",
+  "say": [
+   "500 is 5 hundreds.",
+   "1,342 + 500 = 1,842.",
+   "Ali has QR 1,842."
+  ],
+  "answer": "Ali has QR 1,842.",
+  "keep": [2, 3, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "3", "4", "2"], ["", "5", "0", "0"], ["?", "8", "?", "?"]], {"names": ["has", "gets", "now"], "hl": 1}], ["eq", "3 + 5 = [8]", 34]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "3", "4", "2"], ["", "5", "0", "0"], ["1", "8", "4", "2"]], {"names": ["has", "gets", "now"], "hl": 1}], ["eq", "1,342 + 500 = [1,842]", 34]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers in 6,951 − ? = 6,921 and 1,706 + ? = 1,766.",
+  "steps": [
+   "6,951 is the whole. 6,921 is 1 part. Find the other part.",
+   "Only the tens change. Take 2 tens from 5 tens.",
+   "1,766 is the whole. 1,706 is 1 part. Find the other part.",
+   "Only the tens change. Take 0 tens from 6 tens.",
+   "So 6,951 − 30 = 6,921 and 1,706 + 60 = 1,766."
+  ],
+  "why": "Only the tens digit changes, so the missing numbers are tens.",
+  "say": [
+   "Find the digit that changes.",
+   "6,951 − 30 = 6,921.",
+   "1,706 + 60 = 1,766."
+  ],
+  "answer": "The missing numbers are 30 and 60.",
+  "keep": [0, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["6", "9", "5", "1"], ["6", "9", "2", "1"]], {"hl": 2}], ["eq", "5 tens − 2 tens = [?] tens", 34]]}, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "7", "6", "6"], ["1", "7", "0", "6"]], {"hl": 2}], ["eq", "6 tens − 0 tens = [?] tens", 34]]}, {"k": "gk", "p": [["eq", "6,951 − [30] = 6,921", 38], ["eq", "1,706 + [60] = 1,766", 38]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: 4,958 + 50, and the places that change.",
+  "steps": [
+   "Tens: 5 + 5 = 10 tens.",
+   "Exchange 10 tens for 1 hundred: now 10 hundreds.",
+   "Exchange 10 hundreds for 1 thousand.",
+   "Now 5 thousands, 0 hundreds, 0 tens, 8 ones.",
+   "So 4,958 + 50 = 5,008. Circle thousands, hundreds and tens."
+  ],
+  "why": "We exchange twice, so the tens, hundreds and thousands all change. The ones stay 8.",
+  "say": [
+   "10 tens make 1 hundred.",
+   "10 hundreds make 1 thousand.",
+   "4,958 + 50 = 5,008."
+  ],
+  "answer": "4,958 + 50 = 5,008. The thousands, hundreds and tens change."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 3 = ?",
+  "steps": [
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps.",
+   "So 7 × 3 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "Count in 3s, 7 times.",
+   "7 × 3 = 21."
+  ],
+  "answer": "7 × 3 = 21."
+ },
+ "warm-1": {
+  "goal": "We find: 36 ÷ 9 = ?",
+  "steps": [
+   "Count up in 9s to 36: 9, 18, 27, 36.",
+   "Count the jumps: 4.",
+   "So 36 ÷ 9 = 4."
+  ],
+  "why": "4 × 9 = 36.",
+  "say": [
+   "How many 9s in 36?",
+   "9, 18, 27, 36.",
+   "36 ÷ 9 = 4."
+  ],
+  "answer": "36 ÷ 9 = 4."
+ },
+ "warm-3": {
+  "goal": "We find: 462 rounded to the nearest 100.",
+  "steps": [
+   "462 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "462 is after halfway.",
+   "462 is nearer 500 than 400.",
+   "So 462 rounds to 500."
+  ],
+  "why": "462 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "462 is between 400 and 500.",
+   "It is after halfway.",
+   "462 rounds to 500."
+  ],
+  "answer": "462 rounds to 500."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 3/5 or 3/8.",
+  "steps": [
+   "Draw 2 bars the same length, in 5 and 8 equal parts.",
+   "Shade 3 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fifths are bigger parts than eighths.",
+   "So 3/5 is greater. Circle 3/5."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 3 parts.",
+   "More parts, smaller parts.",
+   "3/5 is greater."
+  ],
+  "answer": "3/5 is greater."
+ },
+ "pre-1": {
+  "goal": "We find: the number on the chart.",
+  "steps": [
+   "There is 1 thousand: 1,000.",
+   "There are 3 hundreds: 300.",
+   "There are 4 tens: 40.",
+   "There are 0 ones. Write 0 in the ones place.",
+   "So 1,000 + 300 + 40 = 1,340."
+  ],
+  "why": "Each column has its own digit. The 0 shows that there are no ones.",
+  "say": [
+   "1 thousand, 3 hundreds.",
+   "4 tens, 0 ones.",
+   "The number is 1,340."
+  ],
+  "answer": "The number on the chart is 1,340.",
+  "pic": {
+   "fp": "1xkjoc9",
+   "see": [
+    ["Count the thousands counters. Count the hundreds counters.", {"k": "own", "marks": [["ring", 5, 37, 78, 44], ["ring", 89, 37, 78, 114]], "crop": [-4, -4, 348, 162]}],
+    ["Count the tens counters. Look at the ones column. It is empty.", {"k": "own", "marks": [["ring", 173, 37, 78, 114], ["ring", 257, 37, 78, 114]], "crop": [-4, -4, 348, 162]}],
+    ["So write 1 digit for each column. An empty column gets a 0.", [{"k": "own", "crop": [-4, -4, 348, 162]}, {"k": "pv", "cols": "Th H T O", "rows": ["????"]}]]
+   ]
+  },
+  "fill": ["0", "4", "3", "1"]
+ }
+}

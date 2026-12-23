@@ -1,0 +1,457 @@
+{
+ "warm-0": {
+  "goal": "We find: 12 × 4 = ?",
+  "steps": [
+   "Count in 4s, 12 times: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48.",
+   "That is 12 jumps.",
+   "So 12 × 4 = 48."
+  ],
+  "why": "12 jumps of 4 land on 48.",
+  "say": [
+   "Count in 4s, 12 times.",
+   "12 × 4 = 48."
+  ],
+  "answer": "12 × 4 = 48."
+ },
+ "ido-2": {
+  "goal": "We find: the height. The volume is 60 m³. The base is 5 m by 3 m.",
+  "steps": [
+   "The base is 5 m by 3 m. 1 layer: 5 × 3 = 15 cubes.",
+   "How many layers make 60? Divide: 60 ÷ 15.",
+   "Count in 15s up to 60. Count the jumps.",
+   "So 15, 30, 45, 60. 60 ÷ 15 = 4. The height is 4 m."
+  ],
+  "why": "Each layer is 1 m tall. The number of layers is the height.",
+  "say": [
+   "1 layer is 15 cubes.",
+   "60 ÷ 15 = 4.",
+   "The height is 4 m."
+  ],
+  "answer": "1 layer: 5 × 3 = 15. 15 × 4 = 60. The height is 4 m.",
+  "keep": [[{"k": "box", "l": 5, "w": 3, "h": 1, "labs": ["5 m", "3 m"], "cubes": true}, {"k": "eq", "rows": ["5 × 3 = 15"]}], [{"k": "box", "l": 5, "w": 3, "h": 2.4, "labs": ["5 m", "3 m", "?"], "fill": 1, "t": "volume 60 m³"}, {"k": "eq", "rows": ["60 ÷ 15 = ?"]}], [{"k": "line", "lo": 0, "hi": 60, "step": 15, "lab": 15, "jumps": [[0, 15, "+15"], [15, 30, "+15"], [30, 45, "+15"], [45, 60, "+15"]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "line", "lo": 0, "hi": 60, "step": 15, "lab": 15, "jumps": [[0, 15, "1"], [15, 30, "2"], [30, 45, "3"], [45, 60, "4"]]}, {"k": "eq", "rows": ["60 ÷ 15 = 4", "height = 4 m"], "size": 34}]],
+  "seePics": [-1, [{"k": "box", "l": 5, "w": 3, "h": 2.4, "labs": ["5 m", "3 m", "?"], "fill": 1, "t": "volume 60 m³"}, {"k": "eq", "rows": ["60 ÷ (5 × 3) = ?"]}], [{"k": "box", "l": 5, "w": 3, "h": 2.4, "labs": ["5 m", "3 m", "?"], "fill": 1, "t": "volume 60 m³"}, {"k": "eq", "rows": ["height = ? m"]}]],
+  "makePics": [-1, {"k": "box", "l": 5, "w": 3, "h": 4, "cubes": true}]
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 5 × 3 = ?",
+  "steps": [
+   "Multiply 2 numbers first: 4 × 5 = 20.",
+   "Then multiply by the third: 20 × 3 = 60.",
+   "So 4 × 5 × 3 = 60."
+  ],
+  "why": "3 layers of 20 cubes make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 × 3 = 60."
+  ],
+  "answer": "4 × 5 × 3 = 60."
+ },
+ "youdo-5": {
+  "goal": "We find: the height. The volume is 72 cm³. The base is 6 cm by 3 cm.",
+  "steps": [
+   "The base is 6 cm by 3 cm. 1 layer: 6 × 3 = 18 cubes.",
+   "How many layers make 72? Divide: 72 ÷ 18.",
+   "Count in 18s up to 72. Count the jumps.",
+   "So 18, 36, 54, 72. 72 ÷ 18 = 4. The height is 4 cm."
+  ],
+  "why": "Each layer is 1 cm tall. The number of layers is the height.",
+  "say": [
+   "1 layer is 18 cubes.",
+   "72 ÷ 18 = 4.",
+   "The height is 4 cm."
+  ],
+  "answer": "6 × 3 = 18. 18 × 4 = 72. The height is 4 cm.",
+  "keep": [[{"k": "box", "l": 6, "w": 3, "h": 1, "labs": ["6 cm", "3 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 3 = 18"]}], [{"k": "box", "l": 6, "w": 3, "h": 2.4, "labs": ["6 cm", "3 cm", "?"], "fill": 1, "t": "volume 72 cm³"}, {"k": "eq", "rows": ["72 ÷ 18 = ?"]}], [{"k": "line", "lo": 0, "hi": 72, "step": 18, "lab": 18, "jumps": [[0, 18, "+18"], [18, 36, "+18"], [36, 54, "+18"], [54, 72, "+18"]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "line", "lo": 0, "hi": 72, "step": 18, "lab": 18, "jumps": [[0, 18, "1"], [18, 36, "2"], [36, 54, "3"], [54, 72, "4"]]}, {"k": "eq", "rows": ["72 ÷ 18 = 4", "height = 4 cm"], "size": 34}]],
+  "seePics": [-1, [{"k": "box", "l": 6, "w": 3, "h": 2.4, "labs": ["6 cm", "3 cm", "?"], "fill": 1, "t": "volume 72 cm³"}, {"k": "eq", "rows": ["72 ÷ (6 × 3) = ?"]}], [{"k": "box", "l": 6, "w": 3, "h": 2.4, "labs": ["6 cm", "3 cm", "?"], "fill": 1, "t": "volume 72 cm³"}, {"k": "eq", "rows": ["height = ? cm"]}]],
+  "makePics": [-1, {"k": "box", "l": 6, "w": 3, "h": 4, "cubes": true}]
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "2 × 3 × 4 = 24 and 4 × 3 × 2 = 24. The order does not matter. True.",
+   "Volume multiplies length, width and height. It does not add them. False.",
+   "A cube 5 m on each edge: 5 × 5 × 5 = 25 × 5 = 125 m³. True.",
+   "So the first is True, the second False, the third True."
+  ],
+  "why": "Volume = length × width × height.",
+  "say": [
+   "True, false, true.",
+   "5 × 5 × 5 = 125."
+  ],
+  "answer": "True. False (multiply). True (5 × 5 × 5 = 125)."
+ },
+ "warm-1": {
+  "goal": "We find: 3,462 rounded to the nearest 100.",
+  "steps": [
+   "3,462 is between 3,400 and 3,500.",
+   "Mark halfway: 3,450.",
+   "3,462 is after halfway.",
+   "3,462 is nearer 3,500 than 3,400.",
+   "So 3,462 rounds to 3,500."
+  ],
+  "why": "3,462 is after halfway, 3,450, so it is nearer 3,500.",
+  "say": [
+   "3,462 is between 3,400 and 3,500.",
+   "It is after halfway.",
+   "3,462 rounds to 3,500."
+  ],
+  "answer": "3,462 rounds to 3,500."
+ },
+ "pre-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The rectangle is 6 cm long and 4 cm wide.",
+   "1 row has 6 square centimeters.",
+   "There are 4 rows.",
+   "So 6 × 4 = 24. The area is 24 cm²."
+  ],
+  "why": "Each row has 6 squares and there are 4 rows, so multiply.",
+  "say": [
+   "6 squares in a row.",
+   "4 rows.",
+   "6 times 4 is 24."
+  ],
+  "answer": "The area is 24 cm².",
+  "pic": {
+   "fp": "19eptrh",
+   "see": [
+    ["Look at the rectangle. It is 6 cm long and 4 cm wide.", {"k": "own", "marks": [["ring", 96, 166, 72, 38], ["ring", 246, 68, 74, 40]]}],
+    ["Draw 1 row of square centimeters along the 6 cm side. There are 6 squares.", {"k": "own", "marks": [["path", "M56.7,20V55M93.3,20V55M130.0,20V55M166.7,20V55M203.3,20V55M20,20H240V55H20Z", "b"]]}],
+    ["Draw rows down the 4 cm side. There are 4 rows of 6 squares.", {"k": "own", "marks": [["path", "M56.7,20V160M93.3,20V160M130.0,20V160M166.7,20V160M203.3,20V160M20,55H240M20,90H240M20,125H240", "b"], ["path", "M20,20H240V160H20Z", "b"]]}],
+    ["So work out 4 rows of 6. Write the area in cm².", [{"k": "own", "h": 260, "marks": [["path", "M56.7,20V160M93.3,20V160M130.0,20V160M166.7,20V160M203.3,20V160M20,55H240M20,90H240M20,125H240", "b"], ["path", "M20,20H240V160H20Z", "b"]]}, {"k": "eq", "rows": ["6 × 4 = ?"]}]]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: 3.25 − 1.1.",
+  "steps": [
+   "Write 3.25 over 1.1. Line up the decimal points.",
+   "1.1 has no hundredths. Write 0 there.",
+   "Take away in each column, from the hundredths.",
+   "So 3.25 − 1.1 = 2.15."
+  ],
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
+  "say": [
+   "Points under points.",
+   "1.1 is the same as 1.10.",
+   "3.25 − 1.1 = 2.15."
+  ],
+  "answer": "3.25 − 1.1 = 2.15."
+ },
+ "exit-0": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The bottom layer is 5 cm by 4 cm: 5 × 4 = 20 cubes.",
+   "The solid is 6 cm tall. That makes 6 layers.",
+   "Multiply the cubes in 1 layer by 6: 20 × 6.",
+   "So 20 × 6 = 120. 5 × 4 × 6 = 120 cm³."
+  ],
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "say": [
+   "Volume = length × width × height.",
+   "5 × 4 = 20.",
+   "20 × 6 = 120 cm³."
+  ],
+  "answer": "5 × 4 × 6 = 120 cm³.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "own", "h": 230}, {"k": "box", "l": 5, "w": 4, "h": 1, "cubes": true, "t": "1 layer: 5 × 4 = 20 cubes"}], {"k": "box", "l": 5, "w": 4, "h": 6, "cubes": true, "labs": ["5 cm", "4 cm", "6 cm"], "t": "6 layers of 20 cubes"}, [{"k": "box", "l": 5, "w": 4, "h": 6, "cubes": true, "labs": ["5 cm", "4 cm", "6 cm"]}, {"k": "eq", "rows": ["20 × 6 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 4, "h": 6, "cubes": true, "labs": ["5 cm", "4 cm", "6 cm"]}, {"k": "gk", "p": [["eq", "5 × 4 × 6 = {b:120} cm³", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the volume of the classroom.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 7, 8 and 9.",
+   "1 layer is 9 by 8: 9 × 8 = 72 cubes.",
+   "There are 7 layers.",
+   "Multiply the cubes in 1 layer by 7: 72 × 7. Think 70 × 7 and 2 × 7.",
+   "So 72 × 7 = 504. 9 × 8 × 7 = 504 m³."
+  ],
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "say": [
+   "Volume = length × width × height.",
+   "9 × 8 = 72.",
+   "72 × 7 = 504 m³."
+  ],
+  "answer": "The volume is 504 m³ (9 × 8 × 7 = 504).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "box", "l": 9, "w": 8, "h": 7, "labs": ["9 m", "8 m", "7 m"]}, {"k": "story", "nums": ["7 m tall", "8 m wide", "9 m long"], "q": "What is the volume?"}, {"k": "box", "l": 9, "w": 8, "h": 1, "cubes": true, "labs": ["9 m", "8 m"], "t": "1 layer: 9 × 8 = 72 cubes"}, {"k": "box", "l": 9, "w": 8, "h": 7, "cubes": true, "labs": ["9 m", "8 m", "7 m"], "t": "7 layers of 72 cubes"}, [{"k": "area", "w": [70, 20], "wl": ["70", "2"], "h": [7], "cells": [["490", "14"]]}, {"k": "eq", "rows": ["490 + 14 = ?"], "size": 36}], [{"k": "box", "l": 9, "w": 8, "h": 7, "cubes": true, "labs": ["9 m", "8 m", "7 m"]}, {"k": "gk", "p": [["eq", "9 × 8 × 7 = {b:504} m³", 36]]}]]
+ },
+ "ido-1": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The bottom layer is 6 cm by 4 cm: 6 × 4 = 24 cubes.",
+   "The solid is 8 cm tall. That makes 8 layers.",
+   "Multiply the cubes in 1 layer by 8: 24 × 8. Think 20 × 8 and 4 × 8.",
+   "So 24 × 8 = 192. 6 × 4 × 8 = 192 cm³."
+  ],
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "say": [
+   "Volume = length × width × height.",
+   "6 × 4 = 24.",
+   "24 × 8 = 192 cm³."
+  ],
+  "answer": "6 × 4 × 8 = 192 cm³.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the volume of the shape.",
+  "steps": [
+   "1 layer has 2 rows of 3 cubes: 3 × 2 = 6.",
+   "Count the layers: 2. Multiply: 6 × 2.",
+   "So 6 × 2 = 12. The volume is 12 cm³."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube. The hidden cubes count too.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "6 × 2 = 12."
+  ],
+  "answer": "The volume is 12 cm³.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The bottom layer is 5 cm by 3 cm: 5 × 3 = 15 cubes.",
+   "The solid is 4 cm tall. That makes 4 layers.",
+   "Multiply the cubes in 1 layer by 4: 15 × 4.",
+   "So 15 × 4 = 60. 5 × 3 × 4 = 60 cm³."
+  ],
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "say": [
+   "Volume = length × width × height.",
+   "5 × 3 = 15.",
+   "15 × 4 = 60 cm³."
+  ],
+  "answer": "5 × 3 × 4 = 60 cm³.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The bottom layer is 3 cm by 2 cm: 3 × 2 = 6 cubes.",
+   "The solid is 5 cm tall. That makes 5 layers.",
+   "Multiply the cubes in 1 layer by 5: 6 × 5.",
+   "So 6 × 5 = 30. 3 × 2 × 5 = 30 cm³."
+  ],
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "say": [
+   "Volume = length × width × height.",
+   "3 × 2 = 6.",
+   "6 × 5 = 30 cm³."
+  ],
+  "answer": "3 × 2 × 5 = 30 cm³.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The bottom layer is 10 cm by 4 cm: 10 × 4 = 40 cubes.",
+   "The solid is 2 cm tall. That makes 2 layers.",
+   "Multiply the cubes in 1 layer by 2: 40 × 2.",
+   "So 40 × 2 = 80. 10 × 4 × 2 = 80 cm³."
+  ],
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "say": [
+   "Volume = length × width × height.",
+   "10 × 4 = 40.",
+   "40 × 2 = 80 cm³."
+  ],
+  "answer": "10 × 4 × 2 = 80 cm³.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the volume of the box.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 6, 5 and 2.",
+   "1 layer is 6 by 5: 6 × 5 = 30 cubes.",
+   "There are 2 layers.",
+   "Multiply the cubes in 1 layer by 2: 30 × 2.",
+   "So 30 × 2 = 60. 6 × 5 × 2 = 60 cm³."
+  ],
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "say": [
+   "Volume = length × width × height.",
+   "6 × 5 = 30.",
+   "30 × 2 = 60 cm³."
+  ],
+  "answer": "6 × 5 × 2 = 60 cm³.",
+  "keep": [{"k": "eq", "rows": ["6 cm long", "5 cm wide", "2 cm tall"], "size": 32}, {"k": "story", "nums": ["6", "5", "2"], "q": "What is the volume?"}, [{"k": "box", "l": 6, "w": 5, "h": 1, "labs": ["6 cm", "5 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 5 = 30"]}], {"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, [{"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, {"k": "eq", "rows": ["30 × 2 = ?"]}], [{"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 5 × 2 = 60 cm³"]}]],
+  "seePics": [{"k": "eq", "rows": ["6 cm long", "5 cm wide", "2 cm tall"], "size": 32}, {"k": "story", "nums": ["6", "5", "2"], "q": "What is the volume?"}, -1, -1, [{"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 5 × 2 = ? cm³"]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The bottom layer is 7 m by 5 m: 7 × 5 = 35 cubes.",
+   "The solid is 3 m tall. That makes 3 layers.",
+   "Multiply the cubes in 1 layer by 3: 35 × 3. Think 30 × 3 and 5 × 3.",
+   "So 35 × 3 = 105. 7 × 5 × 3 = 105 m³."
+  ],
+  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "say": [
+   "Volume = length × width × height.",
+   "7 × 5 = 35.",
+   "35 × 3 = 105 m³."
+  ],
+  "answer": "7 × 5 × 3 = 105 m³.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 1 fourth + 2 fourths.",
+  "steps": [
+   "Shade 1 fourth and then 2 fourths more on a bar of 4 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 4.",
+   "So 1 + 2 = 3: 3 fourths."
+  ],
+  "why": "The parts are all fourths. We count them, and the denominator stays 4.",
+  "say": [
+   "Fourths stay fourths.",
+   "I add the numerators.",
+   "The denominator stays 4."
+  ],
+  "answer": "3"
+ },
+ "ido-0": {
+  "goal": "We find: the volume of the cuboid. We multiply the 3 lengths.",
+  "steps": [
+   "Look at the top layer: 3 rows of 4 cubes.",
+   "1 layer: 4 × 3 = 12 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 12 × 2.",
+   "So 12 × 2 = 24. 4 × 3 × 2 = 24 cm³."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "12 × 2 = 24 cm³."
+  ],
+  "answer": "4 × 3 × 2 = 24 cm³ (1 layer is 12, 2 layers)."
+ },
+ "wedo-2": {
+  "goal": "We find: all the cuboids with a volume of 24 cm³.",
+  "steps": [
+   "2 × 3 × 4: 6 × 4 = 24. Yes.",
+   "6 × 2 × 2: 12 × 2 = 24. Yes.",
+   "3 × 3 × 3: 9 × 3 = 27. No.",
+   "8 × 3 × 1: 24 × 1 = 24. Yes.",
+   "So circle 2 × 3 × 4, 6 × 2 × 2 and 8 × 3 × 1."
+  ],
+  "why": "Volume is the cubes in 1 layer × the number of layers. Different cuboids can have the same volume.",
+  "say": [
+   "Find 1 layer.",
+   "Multiply by the number of layers."
+  ],
+  "answer": "2 × 3 × 4, 6 × 2 × 2 and 8 × 3 × 1 have a volume of 24 cm³.",
+  "pic": {
+   "fp": "n26jz1",
+   "make": [
+    ["Take 24 cubes. Start with 2 × 3 × 4. Build 1 layer: 2 × 3 = 6 cubes.", {"k": "box", "l": 2, "w": 3, "h": 4, "cubes": true, "fill": 1, "labs": ["2", "3", "4"]}],
+    ["Build 4 layers. Count in 6s: 6, 12, 18, 24. Did you use all the cubes?", {"k": "box", "l": 2, "w": 3, "h": 4, "cubes": true, "labs": ["2", "3", "4"]}],
+    ["Build the other cuboids the same way. Here is 3 × 3 × 3. Do you need more cubes, or are some left?", {"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "labs": ["3", "3", "3"]}]
+   ],
+   "see": [
+    ["2 × 3 × 4: 1 layer is 2 × 3 = 6. There are 4 layers: 6 × 4 = 24.", {"k": "box", "l": 2, "w": 3, "h": 4, "cubes": true, "labs": ["2", "3", "4"]}],
+    ["6 × 2 × 2: 1 layer is 6 × 2 = 12. There are 2 layers: 12 × 2 = 24.", {"k": "box", "l": 6, "w": 2, "h": 2, "cubes": true, "labs": ["6", "2", "2"]}],
+    ["3 × 3 × 3: 1 layer is 3 × 3 = 9. There are 3 layers: 9 × 3 = 27.", {"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "labs": ["3", "3", "3"]}],
+    ["8 × 3 × 1: 1 layer is 8 × 3 = 24. There is only 1 layer.", {"k": "box", "l": 8, "w": 3, "h": 1, "cubes": true, "labs": ["8", "3", "1"]}],
+    ["So look at the 4 volumes. Circle every cuboid that has 24 cubes.", {"k": "cards", "items": ["2 × 3 × 4", "6 × 2 × 2", "3 × 3 × 3", "8 × 3 × 1"]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 3 lengths that multiply to 48.",
+  "steps": [
+   "Choose a bottom layer: 4 × 3 = 12 cubes.",
+   "Count the layers: 48 ÷ 12 gives the height.",
+   "So 48 ÷ 12 = 4. One set of lengths is 4 × 3 × 4 = 48."
+  ],
+  "why": "Volume is length × width × height. Many boxes have the same volume.",
+  "say": [
+   "Choose a layer.",
+   "Find how many layers make 48."
+  ],
+  "answer": "One set of lengths is 4 × 3 × 4 = 48 (inches).",
+  "pic": {
+   "fp": "1dn52eq",
+   "make": [
+    ["Take 48 cubes. Each cube is 1 cubic inch.", {"k": "arr", "r": 4, "c": 12, "as": "cube"}],
+    ["Choose a bottom layer. Here it is 6 by 4. That is 24 cubes.", {"k": "box", "l": 6, "w": 4, "h": 1, "cubes": true, "labs": ["6", "4", "1"]}],
+    ["Put more layers on top until all 48 cubes are used. Count your layers.", {"k": "box", "l": 6, "w": 4, "h": 2, "cubes": true, "labs": ["6", "4", "?"]}]
+   ],
+   "see": [
+    ["Volume is 1 layer × the number of layers. It must be 48.", {"k": "eq", "rows": ["cubes in 1 layer × layers = 48"]}],
+    ["Choose a bottom layer. Here it is 4 by 3. 4 × 3 = 12 cubes in 1 layer.", {"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "labs": ["4 in", "3 in", "1 in"]}],
+    ["How many 12s make 48? Jump in 12s and count the jumps.", {"k": "line", "lo": 0, "hi": 48, "step": 12, "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [36, 48, "12"]]}],
+    ["So write 3 lengths: your layer (2 numbers) and your number of layers.", {"k": "box", "l": 4, "w": 3, "h": 4, "cubes": true, "labs": ["4 in", "3 in", "?"]}]
+   ]
+  },
+  "note": "Many answers are right: any 3 numbers that multiply to 48, for example 6 × 4 × 2, 8 × 3 × 2 or 12 × 2 × 2.",
+  "fill": ["4 in"]
+ },
+ "youdo-7": {
+  "goal": "We find: the volume of the water.",
+  "steps": [
+   "The water is 10 cm long, 6 cm wide and 4 cm deep.",
+   "1 layer: 10 × 6 = 60.",
+   "There are 4 layers of water, not 5.",
+   "So 60 × 4 = 240. The volume of the water is 240 cm³."
+  ],
+  "why": "The water fills only 4 cm of the 5 cm tank. Use the height of the water.",
+  "say": [
+   "Use the water height: 4 cm.",
+   "1 layer is 60 cubes.",
+   "Multiply by the layers."
+  ],
+  "answer": "The volume of the water is 240 cm³.",
+  "pic": {
+   "fp": "1tser65",
+   "make": [
+    ["Use 1 cm cubes. Build the bottom layer of the water: 10 by 6.", {"k": "box", "l": 10, "w": 6, "h": 1, "cubes": true, "labs": ["10 cm", "6 cm", "1 cm"]}],
+    ["Count the layer: 6 rows of 10. 10 × 6 = 60 cubes.", {"k": "arr", "r": 6, "c": 10, "as": "cube", "top": "10", "side": "6"}],
+    ["Put on more layers until the water is 4 cm deep. The tank is taller: the top stays empty.", {"k": "box", "l": 10, "w": 6, "h": 5, "cubes": true, "fill": 4, "labs": ["10 cm", "6 cm", "5 cm"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 10 cm, 6 cm, 5 cm and 4 cm.", {"k": "story", "nums": ["10 cm", "6 cm", "5 cm", "4 cm"], "q": "What is the volume of the water?"}],
+    ["Draw the tank: 10 cm long, 6 cm wide, 5 cm tall. It is empty.", {"k": "box", "l": 10, "w": 6, "h": 5, "fill": 0, "labs": ["10 cm", "6 cm", "5 cm"]}],
+    ["Draw the water. It is 4 cm deep. It does not fill the tank.", {"k": "box", "l": 10, "w": 6, "h": 5, "fill": 4, "t": "water: 4 cm deep", "labs": ["10 cm", "6 cm", "5 cm"]}],
+    ["Now look at the water only. Its layers are 1 cm high. 1 layer is 10 × 6 = 60.", {"k": "box", "l": 10, "w": 6, "h": 4, "cubes": true, "fill": 1, "labs": ["10 cm", "6 cm", "4 cm"]}],
+    ["So multiply 60 by the number of water layers. Write the volume in cm³.", {"k": "box", "l": 10, "w": 6, "h": 4, "cubes": true, "labs": ["10 cm", "6 cm", "4 cm"]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tariq right that the volume is 15 cm³?",
+  "steps": [
+   "Tariq added the 3 lengths. Volume is the number of cubes.",
+   "1 layer: 10 × 2 = 20.",
+   "The box is 3 cm tall. There are 3 layers.",
+   "So 20 × 3 = 60. The volume is 60 cm³. Circle No."
+  ],
+  "why": "Each layer has 20 cubes, so we multiply. We do not add the lengths.",
+  "say": [
+   "20 cubes in a layer.",
+   "3 layers.",
+   "20 times 3 is 60.",
+   "Tariq is not right."
+  ],
+  "answer": "No. The volume is 10 × 2 × 3 = 60 cm³.",
+  "pic": {
+   "fp": "1obf4c3",
+   "make": [
+    ["Take cubes. Make 1 layer: 10 cubes long and 2 cubes wide. Count the cubes.", {"k": "box", "l": 10, "w": 2, "h": 1, "cubes": true}],
+    ["There are 20 cubes in 1 layer. Tariq says 15 for the whole box. Is 1 layer more than 15?", {"k": "box", "l": 10, "w": 2, "h": 1, "cubes": true, "t": "1 layer = 20 cubes"}],
+    ["The box is 3 cm tall. Build 3 layers. How many cubes now?", {"k": "box", "l": 10, "w": 2, "h": 3, "cubes": true}]
+   ],
+   "see": [
+    ["Look at the box. It is 10 cm long, 2 cm wide and 3 cm tall.", {"k": "own"}],
+    ["Tariq adds 10 + 2 + 3. This is 3 edges in a line. It does not fill the box.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[10, "10 cm", "o"], [2, "2", "g"], [3, "3", "p"]], "top": "15 cm"}]}]],
+    ["Volume is cubes. Look at 1 layer of cubes. It is 10 long and 2 wide. 10 × 2 = ?", [{"k": "own", "h": 140}, {"k": "box", "l": 10, "w": 2, "h": 1, "cubes": true, "t": "1 layer = ? cubes"}]],
+    ["10 × 2 = 20. There are 20 cubes in 1 layer.", [{"k": "own", "h": 140}, {"k": "box", "l": 10, "w": 2, "h": 1, "cubes": true, "t": "1 layer = 20 cubes"}]],
+    ["The box is 3 cm tall. There are 3 layers of 20 cubes.", [{"k": "own", "h": 170, "marks": [["fill", -22, 80, 59, 36, "w"], ["path", "M40,60.2H280L304,40v24L280,84.2H40Z", "r"], ["path", "M40,84.2H280L304,64v24L280,108.2H40Z", "g"], ["path", "M40,108.2H280L304,88v24L280,132.2H40Z", "p"], ["t", 24, 72.2, "1", "r", 24], ["t", 24, 96.2, "2", "g", 24], ["t", 24, 120.2, "3", "p", 24]]}, {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [20, "20", "g"], [20, "20", "p"]], "top": "?"}]}]],
+    ["So is the volume 15 cm³? Circle Yes or No. Then write the right volume.", [{"k": "own", "h": 180}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ }
+}

@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Check which column the 1 is in.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dawood right?",
    "look_for": {
     "right": "No. 3.501",
-    "mistake": "Agrees with Tiny: forgets the 0 hundredths."
+    "mistake": "Agrees with Dawood: forgets the 0 hundredths."
    }
   },
   {

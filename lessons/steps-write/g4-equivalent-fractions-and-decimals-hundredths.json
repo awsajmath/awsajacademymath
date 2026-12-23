@@ -1,0 +1,472 @@
+{
+ "warm-1": {
+  "goal": "We decide: is 7 a factor of 42?",
+  "steps": [
+   "Count in 7s: 7, 14, 21, 28, 35, 42.",
+   "We land on 42 after 6 jumps.",
+   "So yes, 7 × 6 = 42. 7 is a factor of 42."
+  ],
+  "why": "42 ÷ 7 = 6 with no remainder.",
+  "say": [
+   "Count in 7s to 42.",
+   "No remainder.",
+   "7 is a factor of 42."
+  ],
+  "answer": "Yes, 7 is a factor of 42. 7 × 6 = 42."
+ },
+ "pre-0": {
+  "goal": "We decide: is 4/10 0.4, 4.10 or 0.04?",
+  "steps": [
+   "4/10 is 4 tenths.",
+   "Tenths go in the first place after the decimal point.",
+   "4.10 and 0.04 put the 4 in the wrong place.",
+   "So 4/10 = 0.4."
+  ],
+  "why": "4 tenths: the 4 goes in the tenths place.",
+  "say": [
+   "4 tenths.",
+   "Tenths come first after the point."
+  ],
+  "answer": "4/10 = 0.4."
+ },
+ "ido-0": {
+  "goal": "We find: the shaded fraction and decimal.",
+  "steps": [
+   "There are no full columns: no tenths.",
+   "Count the small squares in 1s.",
+   "The 0 holds the tenths place.",
+   "So 9/100 = 0.09."
+  ],
+  "why": "9 of 100 squares is 9 hundredths, in the hundredths place.",
+  "say": [
+   "No full columns.",
+   "9 hundredths is 0.09."
+  ],
+  "answer": "9/100 = 0.09.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: the shaded fraction and decimal.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20, 30, 40.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So 41/100 = 0.41."
+  ],
+  "why": "4 columns are 4 tenths and 1 more square is 1 hundredth.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "41/100 is 0.41."
+  ],
+  "answer": "41/100 = 0.41 (4 tenths and 1 hundredth).",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-2": {
+  "goal": "We find: 1 51/100 as a decimal.",
+  "steps": [
+   "Each hundred square is 1 whole.",
+   "The full square is 1 whole: 1 in the ones place.",
+   "51/100 is 5 tenths and 1 hundredth.",
+   "So 1 51/100 = 1.51."
+  ],
+  "why": "1 whole and 51 hundredths more is 1.51.",
+  "say": [
+   "1 whole.",
+   "51 hundredths more.",
+   "It is 1.51."
+  ],
+  "answer": "1 51/100 = 1.51.",
+  "pic": {
+   "fp": "ukdft6",
+   "make": [
+    ["1 full square is 1 whole. Put 1 counter in the ones.", [{"k": "own", "marks": [["path", "M4,4 H204 V204 H4 Z", "y"]], "h": 150}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 1}]}]],
+    ["5 full columns are 5 tenths. Put 5 counters in the tenths.", [{"k": "own", "marks": [["path", "M238,4 H338 V204 H238 Z", "y"]], "h": 150}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 1, "t": 5}]}]],
+    ["1 small square is left. Which column does its counter go in?", [{"k": "own", "marks": [["path", "M338,4 H358 V24 H338 Z", "r"]], "h": 150}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 1, "t": 5}]}]]
+   ],
+   "see": [
+    ["Look at the 2 hundred squares. Each one is 1 whole.", {"k": "own", "marks": []}],
+    ["The first square is full. It is 1 whole. Write 1 in the ones.", [{"k": "own", "marks": [["path", "M4,4 H204 V204 H4 Z", "y"]], "h": 150}, {"k": "pv", "cols": "O . t h", "rows": ["1.??"], "hl": ["O"]}]],
+    ["Look at the second square. 5 columns are full. Each column is 1 tenth.", [{"k": "own", "marks": [["path", "M238,4 H338 V204 H238 Z", "y"]], "h": 150}, {"k": "pv", "cols": "O . t h", "rows": ["1.5?"], "hl": ["t"]}]],
+    ["So look at the last small square. Write the hundredths. Then write the decimal.", [{"k": "own", "marks": [["path", "M338,4 H358 V24 H338 Z", "r"]], "h": 150}, {"k": "pv", "cols": "O . t h", "rows": ["1.5?"], "hl": ["h"]}]]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "wedo-0": {
+  "goal": "We find: the fraction and the decimal.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So 27/100 = 0.27."
+  ],
+  "why": "2 columns and 7 squares are 27 hundredths.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "27/100 is 0.27."
+  ],
+  "answer": "27/100 = 0.27.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 7 shaded squares 0.7 or 0.07?",
+  "steps": [
+   "Each small square is 1 hundredth.",
+   "7 squares are 7 hundredths: no full column, no tenths.",
+   "0.7 would be 7 full columns.",
+   "So circle 0.07."
+  ],
+  "why": "7 squares is 7 hundredths; 0.7 would be 7 columns.",
+  "say": [
+   "Each square is 1 hundredth.",
+   "7 hundredths is 0.07."
+  ],
+  "answer": "7 squares show 0.07.",
+  "pic": {
+   "fp": "xckmxz",
+   "make": [
+    ["7 tenths: put 7 counters in the tenths. Each tenth is a full column of 10 squares.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 7}]}],
+    ["7 hundredths: put 7 counters in the hundredths. Each hundredth is 1 small square.", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}]}],
+    ["Look at the card. Which row of counters goes with it?", [{"k": "own", "marks": [], "h": 170}, {"k": "pv", "cols": "O . t h", "cnt": [{"t": 7}, {"h": 7}]}]]
+   ],
+   "see": [
+    ["Look at the hundred square. It is 1 whole. Count the shaded squares: 7.", {"k": "own", "marks": []}],
+    ["Look at 1 column. It has 10 squares. Is the column full?", {"k": "own", "marks": [["path", "M4,4 H28 V244 H4 Z", "y"]]}],
+    ["This is 0.7: 7 full columns. Is it the same as the card?", [{"k": "own", "marks": [["path", "M4,4 H28 V244 H4 Z", "y"]], "h": 170}, {"k": "sq100", "n": 70, "names": ["0.7"]}]],
+    ["So decide: 7 tenths or 7 hundredths? Circle the decimal.", [{"k": "own", "marks": [["path", "M4,4 H28 V244 H4 Z", "y"]], "h": 220}, {"k": "cards", "items": ["0.7", "0.07"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the decimal at the arrow.",
+  "steps": [
+   "The arrow is between 0.3 and 0.4.",
+   "There are 10 hundredths between 0.3 and 0.4.",
+   "The arrow is halfway: 5 hundredths after 0.3.",
+   "So the arrow points to 0.35."
+  ],
+  "why": "0.3 is 30 hundredths. 5 hundredths more is 35 hundredths.",
+  "say": [
+   "It is between 0.3 and 0.4.",
+   "Halfway is 5 hundredths more."
+  ],
+  "answer": "The arrow points to 0.35.",
+  "pic": {
+   "fp": "1nsopn4",
+   "make": [
+    ["Make a floor line from 0 to 1 in tenths. Stand between 0.3 and 0.4.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": 0.1, "shade": [[0.3, 0.4, "y"]]}],
+    ["Make a paper strip for this gap. Fold it into 10 equal parts. Each part is 1 hundredth.", {"k": "bar", "rows": [{"n": [10, 1, "", "w"], "top": "from 0.3 to 0.4"}]}],
+    ["The arrow is in the middle. Color the parts up to the middle. How many hundredths?", {"k": "bar", "rows": [{"n": [10, 1, "", "o"], "shade": 5, "top": "from 0.3 to 0.4", "under": [[0, 4, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Find the arrow.", {"k": "own", "marks": []}],
+    ["Read the marks beside the arrow. It is between 0.3 and 0.4.", {"k": "own", "marks": [["ring", 222, 74, 78, 44], ["ring", 202, 134, 56, 46], ["ring", 264, 134, 56, 46]]}],
+    ["Make this gap bigger. Cut it into 10 parts. Each part is 1 hundredth.", [{"k": "own", "marks": [["ring", 222, 74, 78, 44]], "h": 140}, {"k": "line", "lo": 0.3, "hi": 0.4, "step": 0.01, "fmt": "d2", "lab": [0.3, 0.4]}]],
+    ["So count the hundredths from 0.3 to the arrow. Write the decimal.", [{"k": "own", "marks": [["ring", 222, 74, 78, 44]], "h": 140}, {"k": "line", "lo": 0.3, "hi": 0.4, "step": 0.01, "fmt": "d2", "lab": [0.3, 0.4], "pts": [[0.35, "?", "o"]], "jumps": [[0.3, 0.31, ""], [0.31, 0.32, ""]]}]]
+   ]
+  },
+  "fill": ["0.35"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is 40/100 = 0.40 = 0.4 true?",
+  "steps": [
+   "40/100 is 40 hundredths.",
+   "40 hundredths fill 4 columns: 4 tenths.",
+   "0.40 and 0.4 are both 4 tenths.",
+   "So circle True. They are the same amount."
+  ],
+  "why": "40 hundredths fill 4 columns, which are 4 tenths.",
+  "say": [
+   "40 hundredths is 4 tenths.",
+   "All three are the same."
+  ],
+  "answer": "True. 40/100 = 0.40 = 0.4."
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction and the decimal.",
+  "steps": [
+   "Count the full columns in 10s: 10 to 60.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So 63/100 = 0.63."
+  ],
+  "why": "6 columns and 3 squares are 63 hundredths.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "63/100 is 0.63."
+  ],
+  "answer": "63/100 = 0.63.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction and the decimal.",
+  "steps": [
+   "There are no full columns: no tenths.",
+   "Count the small squares in 1s.",
+   "The 0 holds the tenths place.",
+   "So 5/100 = 0.05."
+  ],
+  "why": "5 squares and no columns are 5 hundredths.",
+  "say": [
+   "No full columns.",
+   "5 hundredths is 0.05."
+  ],
+  "answer": "5/100 = 0.05.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: 0.39 and 0.04 as fractions.",
+  "steps": [
+   "0.39 is 3 tenths and 9 hundredths: 39 hundredths.",
+   "0.04 is 0 tenths and 4 hundredths: 4 hundredths.",
+   "Hundredths have 100 as the bottom number.",
+   "So 0.39 = 39/100 and 0.04 = 4/100."
+  ],
+  "why": "Both decimals have two places, so both are hundredths.",
+  "say": [
+   "Two places: hundredths.",
+   "The bottom is 100."
+  ],
+  "answer": "0.39 = 39/100 and 0.04 = 4/100."
+ },
+ "youdo-6": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "0.6 is 6 tenths: 6 columns, 60 hundredths. 0.6 = 60/100: True.",
+   "0.06 is 6 hundredths, not 6 tenths. 0.06 = 6/10: False.",
+   "So circle True, then False."
+  ],
+  "why": "0.6 is 60 hundredths, and 0.06 is 6 hundredths.",
+  "say": [
+   "0.6 is 60 hundredths.",
+   "0.06 is 6 hundredths."
+  ],
+  "answer": "0.6 = 60/100 is true; 0.06 = 6/10 is false (0.06 = 6/100)."
+ },
+ "exit-0": {
+  "goal": "We find: 3/100 as a decimal and 0.06 as a fraction.",
+  "steps": [
+   "3/100 is 3 hundredths: no tenths.",
+   "Write 0 in the ones and the tenths, then 3.",
+   "0.06 is 0 tenths and 6 hundredths: 6 hundredths.",
+   "So 3/100 = 0.03 and 0.06 = 6/100."
+  ],
+  "why": "Hundredths fill 2 places after the point.",
+  "say": [
+   "Hundredths fill 2 places.",
+   "3 hundredths is 0.03.",
+   "0.06 is 6/100."
+  ],
+  "answer": "3/100 = 0.03 and 0.06 = 6/100.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": [["3/100", "?.?3"]]}, {"k": "pv", "cols": "O . t h", "rows": [["3/100", "0.03"]]}, [{"k": "pv", "cols": "O . t h", "rows": ["0.06"], "hl": ["h"]}, {"k": "eq", "rows": ["0.06 = 6 hundredths"]}], [{"k": "pv", "cols": "O . t h", "rows": ["0.03", "0.06"]}, {"k": "eq", "rows": ["3/100 = 0.03", "0.06 = 6/100"]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: 52/100 and 7/10 as decimals.",
+  "steps": [
+   "52/100 is 5 tenths and 2 hundredths.",
+   "7/10 is 7 tenths: one place after the point.",
+   "Write 0 in the ones place for each one.",
+   "So 52/100 = 0.52 and 7/10 = 0.7."
+  ],
+  "why": "Hundredths take 2 places and tenths take 1 place after the point.",
+  "say": [
+   "Hundredths: 2 places.",
+   "Tenths: 1 place."
+  ],
+  "answer": "52/100 = 0.52 and 7/10 = 0.7."
+ },
+ "youdo-4": {
+  "goal": "We find: the decimal the hundred squares show.",
+  "steps": [
+   "Each hundred square is 1 whole.",
+   "Count the full squares: they are the ones.",
+   "Count the shaded part of the last square in hundredths.",
+   "So the squares show 2.23."
+  ],
+  "why": "2 full squares and 23 hundredths make 2.23.",
+  "say": [
+   "Full squares are wholes.",
+   "Then the hundredths.",
+   "It is 2.23."
+  ],
+  "answer": "The squares show 2.23.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "x3tff5",
+   "make": [
+    ["2 squares are full. Put 2 counters in the ones.", [{"k": "own", "marks": [["path", "M4,4 H164 V164 H4 Z", "y"], ["path", "M198,4 H358 V164 H198 Z", "y"]], "h": 140}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2}]}]],
+    ["Look at the third square. 2 columns are full. Put 2 counters in the tenths.", [{"k": "own", "marks": [["path", "M392,4 H424 V164 H392 Z", "y"]], "h": 140}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 2}]}]],
+    ["Some small squares are left. Count them. Which column do their counters go in?", [{"k": "own", "marks": [["path", "M424,4 H440 V52 H424 Z", "r"]], "h": 140}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 2}]}]]
+   ],
+   "see": [
+    ["Look at the 3 hundred squares. Each one is 1 whole.", {"k": "own", "marks": []}],
+    ["Count the full squares: 2 wholes. Write 2 in the ones.", [{"k": "own", "marks": [["path", "M4,4 H164 V164 H4 Z", "y"], ["path", "M198,4 H358 V164 H198 Z", "y"]], "h": 140}, {"k": "pv", "cols": "O . t h", "rows": ["2.??"], "hl": ["O"]}]],
+    ["In the third square, 2 columns are full. Each column is 1 tenth.", [{"k": "own", "marks": [["path", "M392,4 H424 V164 H392 Z", "y"]], "h": 140}, {"k": "pv", "cols": "O . t h", "rows": ["2.2?"], "hl": ["t"]}]],
+    ["So count the small squares that are left. Write the hundredths and the decimal.", [{"k": "own", "marks": [["path", "M424,4 H440 V52 H424 Z", "r"]], "h": 140}, {"k": "pv", "cols": "O . t h", "rows": ["2.2?"], "hl": ["h"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-5": {
+  "goal": "We decide: which decimal is 7/100?",
+  "steps": [
+   "7/100 is 7 hundredths: no tenths.",
+   "The 7 goes in the second place after the point.",
+   "0.7 is 7 tenths. 7.0 is 7. 0.17 is 17 hundredths.",
+   "So circle b) 0.07."
+  ],
+  "why": "7 hundredths has 0 tenths and 7 hundredths.",
+  "say": [
+   "No tenths.",
+   "7 hundredths is 0.07."
+  ],
+  "answer": "b) 0.07 is 7/100."
+ },
+ "youdo-7": {
+  "goal": "We find: 4.27 in ones, tenths and hundredths.",
+  "steps": [
+   "Put 4.27 in a place value chart.",
+   "The digit before the decimal point is the ones.",
+   "Then tenths, then hundredths.",
+   "So 4.27 is 4 ones, 2 tenths and 7 hundredths."
+  ],
+  "why": "4.27 = 4 + 0.2 + 0.07.",
+  "say": [
+   "Ones, then the point.",
+   "Then tenths and hundredths."
+  ],
+  "answer": "4.27 is 4 ones, 2 tenths and 7 hundredths."
+ },
+ "exit-1": {
+  "goal": "We find: 2 55/100 as a decimal.",
+  "steps": [
+   "2 wholes go in the ones place.",
+   "55/100 is 5 tenths and 5 hundredths.",
+   "Write them after the decimal point.",
+   "So 2 55/100 = 2.55."
+  ],
+  "why": "2 wholes and 55 hundredths make 2.55.",
+  "say": [
+   "2 wholes.",
+   "55 hundredths more.",
+   "It is 2.55."
+  ],
+  "answer": "2 55/100 = 2.55.",
+  "pic": {
+   "fp": "1j6pwzh",
+   "make": [
+    ["Take 2 ones counters for the 2 wholes. Put them in the ones column.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2}]}],
+    ["55 hundredths is 5 tenths and 5 hundredths. Put in 5 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 5}], "add": {"t": 5}}],
+    ["Put in 5 hundredths. Count the counters in each column.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 5, "h": 5}], "add": {"h": 5}}]
+   ],
+   "see": [
+    ["Draw 2 55/100: 2 full hundred squares and 55 small squares.", {"k": "sq100", "n": [100, 100, 55], "names": ["1", "1", "55/100"]}],
+    ["Look at the 55 squares. 5 full columns are 5 tenths. 5 more squares are 5 hundredths.", {"k": "sq100", "n": 55, "names": ["55/100"]}],
+    ["The wholes go before the decimal point. Tenths and hundredths go after it.", {"k": "pv", "cols": "O . t h", "rows": ["?.??"]}],
+    ["So write the wholes, the point, the tenths and the hundredths.", {"k": "eq", "rows": ["2 55/100 = ?"]}]
+   ]
+  },
+  "fill": ["2.55"]
+ },
+ "pre-1": {
+  "goal": "We find: how many hundredths are in 1 whole.",
+  "steps": [
+   "The hundred square is 1 whole.",
+   "Each small square is 1 hundredth.",
+   "Count the columns in 10s.",
+   "So 1 whole = 100 hundredths."
+  ],
+  "why": "The square has 10 columns of 10 small squares, and each one is 1 hundredth.",
+  "say": [
+   "1 whole is 100 equal squares.",
+   "1 whole is 100 hundredths."
+  ],
+  "answer": "1 whole = 100 hundredths."
+ },
+ "pre-2": {
+  "goal": "We decide: which digit of 19.08 is in the hundredths place?",
+  "steps": [
+   "Write 19.08 in a place value chart. The hundredths is the second place after the point.",
+   "0: in the tenths. No.",
+   "8: in the hundredths. Yes.",
+   "9: in the ones. No.",
+   "So circle 8."
+  ],
+  "why": "The hundredths column is the second place after the decimal point.",
+  "say": [
+   "Find the hundredths column.",
+   "Second place after the point.",
+   "The digit is 8."
+  ],
+  "answer": "8"
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "warm-2": {
+  "goal": "We decide: which is bigger, 2/5 or 4/5?",
+  "steps": [
+   "Both are fifths. The parts are the same size.",
+   "4 parts are more than 2 parts.",
+   "So circle 4/5."
+  ],
+  "why": "When the bottom numbers are the same, more parts is bigger.",
+  "say": [
+   "Same size parts.",
+   "4 parts are more than 2.",
+   "4/5 is bigger."
+  ],
+  "answer": "4/5 is bigger.",
+  "pic": {
+   "fp": "1sza6io",
+   "see": [
+    ["Draw 2 bars of the same size. Cut each bar into 5 equal parts.", {"k": "frac", "items": [[0, 5, "2/5"], [0, 5, "4/5"]]}],
+    ["Shade 2 parts on the first bar.", {"k": "frac", "items": [[2, 5, "2/5"], [0, 5, "4/5"]]}],
+    ["So shade 4 parts on the other bar. Circle the fraction with the longer shaded part.", {"k": "frac", "items": [[2, 5, "2/5"], [4, 5, "4/5", "g"]]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Area is how many 1 cm squares fit inside.",
+   "There are 6 rows. Each row has 8 squares.",
+   "So 6 × 8 = 48. The area is 48 cm²."
+  ],
+  "why": "Rows of equal squares fill the rectangle, so we multiply.",
+  "say": [
+   "6 rows of 8.",
+   "Area is in square centimeters."
+  ],
+  "answer": "The area is 48 cm².",
+  "pic": {
+   "fp": "13djb7",
+   "see": [
+    ["Look at the rectangle. It is 8 cm long and 6 cm wide.", {"k": "own", "marks": []}],
+    ["Fill it with 1 cm squares. One row has 8 squares.", [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "6 cm"}]],
+    ["So count the rows. Work out 6 rows of 8. Write the area in cm².", [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 16, "top": "8 cm", "side": "6 cm"}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "6 cm"}],
+    [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "6 cm"}],
+    [{"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 48, "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["6 × 8 = 48", "Area = 48 cm²"], "size": 30}]
+   ]
+  }
+ }
+}

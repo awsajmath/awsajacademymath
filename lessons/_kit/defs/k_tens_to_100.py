@@ -82,7 +82,7 @@ L = dict(
         dict(stars=2, prompt="Fill in the missing numbers.", work=frs("6 tens = {B}", "{B} tens = 80"), a="60 · 8"),
         dict(stars=2, prompt="Each bag has 10 candies. How many candies?", svg=packs10(8, s=40), work=fr("There are {B} candies."), a="80 candies"),
         dict(stars=2, prompt="Circle the multiples of 10.", work=choices([40, 73, 90, 55, 100, 19]), a="40, 90, 100"),
-        dict(stars=3, prompt="Tiny says there are 9 straws. Is Tiny right?", svg=bundles(8, loose=1, s=0.9, per=8), work=yes_no() + fr("There are {B} straws."),
+        dict(stars=3, prompt="Faisal says there are 9 straws. Is Faisal right?", svg=bundles(8, loose=1, s=0.9, per=8), work=yes_no() + fr("There are {B} straws."),
              a="No. 8 tens and 1 one: 81 straws."),
         dict(stars=3, prompt="Rami throws 9 darts. They all land in the middle. Each dart scores 10. What is Rami's score?", svg=dartboard(9, r=74),
              work=fr("Rami scores {B}."), a="90"),
@@ -112,8 +112,8 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A touches each ten, B says the ten and the sentence. Swap.</p>
 <h4>Watch for</h4><ul><li><b>5 tens and 5 is 10:</b> “Each full frame is 10. 50 and 5 more is 55.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and ten frames on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: ___ tens = ___ for 5 to 10 tens. Leave Tiny and the darts until counting in tens is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 full frames: 7 tens = 70. Shows: counts in tens.</li><li>1 ten = 10 ones: True. Shows: sees 10 ones as 1 ten.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: ___ tens = ___ for 5 to 10 tens. Leave Faisal and the darts until counting in tens is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 full frames: 7 tens = 70. Shows: counts in tens.</li></ul>
 <h4>Show call</h4><p>Show 5 bundles and 1 loose straw. “Is this 5 groups of ten and 1 extra one? How many in all?” (True: 50 and 1 more is 51.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens. This is equal to ___.” “1 ten is equal to 10 ones.”</p><h4>Support</h4><p>Base 10, ten frames and bundles of straws on the tables.</p>""",
@@ -159,7 +159,7 @@ for p, g in zip(L["youdo"], [
         tell="“Each bag is 10. Count in tens.”", watch="Writing 8. Response: “8 bags. How many candies?”"),
     _gd(point="★★ Multiples of 10 end in 0.", ell="Teach “multiple of 10”: only whole tens.", tier2="Build each with rods: are there loose cubes?",
         steps="1. Read a number. 2. Only tens, no ones? 3. Circle it.", tell="“Look at the last digit.”", watch="Circling 73 or 55. Response: “Are there extra ones?”"),
-    _gd(point="★★★ Tens and ones: 81, not 9.", ell="Frame: “Tiny is wrong. There are 81.”", tier2="Count bundles in tens, then loose in ones.",
+    _gd(point="★★★ Tens and ones: 81, not 9.", ell="Frame: “Faisal is wrong. There are 81.”", tier2="Count bundles in tens, then loose in ones.",
         steps="1. Count bundles: 10 ... 80. 2. Count on the loose straw: 81. 3. Circle No.", tell="“Bundles are tens. Loose straws are ones.”",
         watch="Agreeing 9. Response: “Is a bundle 1 straw?”", reveals="Unitizes tens with extra ones. Skip if overloaded."),
     _gd(point="★★★ 9 tens = 90.", ell="Teach “score”.", tier2="Give 9 rods to count.", steps="1. Each dart is 10. 2. Count 9 darts in tens. 3. 90.",
@@ -188,7 +188,7 @@ finish(L, "In this lesson we will count in tens to 100. We will say how many ten
                   "In this problem we count 10 tens to 100."],
             youdo=["In this problem we count trays of 10 apples.", "In this problem we count tens rods.", "In this problem we count full ten frames.",
                    "In this problem we write tens and numbers.", "In this problem we count bags of 10 candies.", "In this problem we find the multiples of 10.",
-                   "In this problem we check Tiny's count of the straws.", "In this problem we find Rami's score in tens."],
+                   "In this problem we check Faisal's count of the straws.", "In this problem we find Rami's score in tens."],
             exit=["In this problem we count 7 full ten frames.", "In this problem we decide true or false: 1 ten is 10 ones."]),
        dict(prereq=[[{"k": "hundred", "end": 100, "multiples": 10, "hide": [50]}], [{"k": "tenframe", "count": 10}], [{"k": "bundles", "tens": 1, "ones": 0}]],
             ido=[[{"k": "bundles", "tens": 4, "ones": 0}], [{"k": "bundles", "tens": 7, "ones": 3}, {"k": "hundred", "end": 100, "multiples": 10, "shade": [73]}]],
@@ -375,7 +375,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the multiples of 10.', choices=[40, 73, 90, 55, 100, 19], answers=[40, 90, 100], correct_when='Points to 40, 90, 100', tool={'k': 'hundred', 'end': 100, 'multiples': 10, 'shade': [40, 90, 100]}),
         dict(mode='say', prompt='Say the numbers.', frame='60 · ___', correct_when='Says it (or points while the adult says it): 60 · 8', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many candies.', choices=[79, 80, 81], answer=80, correct_when='Shows the 80 card: 80 candies', tool={'k': 'bundles', 'tens': 8, 'ones': 0}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 8 tens and 1 one: 81 straws.', tool={'k': 'bundles', 'tens': 8, 'ones': 1}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Faisal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 8 tens and 1 one: 81 straws.', tool={'k': 'bundles', 'tens': 8, 'ones': 1}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[89, 90, 91], answer=90, correct_when='Shows the 90 card: 90', tool={'k': 'bundles', 'tens': 9, 'ones': 0}),
     ],
     "exit": [

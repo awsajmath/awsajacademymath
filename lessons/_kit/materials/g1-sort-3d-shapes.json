@@ -8,12 +8,12 @@
   "plates",
   "coins_notes",
   "string",
-  "shapes_2d",
   "shapes_3d",
   "bags_boxes",
   "stickers",
   "counters",
-  "ten_frames"
+  "ten_frames",
+  "number_line"
  ],
  "materials": [
   {
@@ -29,8 +29,7 @@
    "example": "Hold a cube.",
    "sources": [
     "Check 6",
-    "You Do (slide 17)",
-    "You Do (slide 19)",
+    "Exit 1",
     "You Do (slide 20)"
    ]
   },
@@ -67,6 +66,7 @@
    "sources": [
     "Check 6",
     "We Do (slide 12)",
+    "You Do (slide 20)",
     "You Do (slide 23)"
    ]
   },
@@ -86,34 +86,16 @@
    ]
   },
   {
-   "id": "shapes_2d",
-   "item": "2D shapes (pattern blocks, shape cut-outs)",
-   "amount": "6 shapes per student (66 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put out the real shapes.",
-   "sources": [
-    "I Do (slide 9)",
-    "1 · ★",
-    "Exit 1",
-    "You Do (slide 17)"
-   ]
-  },
-  {
    "id": "shapes_3d",
    "item": "3D shapes (solids)",
-   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
+   "amount": "5 per group of 3 or 4 (20 for the class with the teacher set)",
    "per": "group",
-   "per_amount": 6,
-   "class_total": 24,
+   "per_amount": 5,
+   "class_total": 20,
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Hold a cylinder, a cone and a pyramid.",
+   "example": "Put out 5 solid shapes like the slide.",
    "sources": [
     "Check 5",
     "Check 7",
@@ -123,7 +105,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 11 more"
+    "... 7 more"
    ]
   },
   {
@@ -156,7 +138,9 @@
     "Check 6",
     "Check 7",
     "We Do (slide 12)",
-    "You Do (slide 23)"
+    "You Do (slide 20)",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -172,6 +156,7 @@
    "example": "Fill a ten frame with 10 counters.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 3",
     "Warm-up 4"
    ]
   },
@@ -189,6 +174,21 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 30 on a printed number line.",
+   "sources": [
+    "Warm-up 3"
    ]
   }
  ],

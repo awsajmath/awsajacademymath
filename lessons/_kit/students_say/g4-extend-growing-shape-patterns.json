@@ -15,7 +15,7 @@
   "dbbe378c0a": "Each step / *adds 1* square. | 4 + 1 = [5]. / Step 4 has [5] squares.",
   "7aa6058657": "It does not add / the *same* each time. | It adds [2], then [3], / then [4]. / Step 4 has [10].",
   "a8e2f2a75e": "The plus pattern / *adds 4* each step. | 13 + 4 = [17]. / 17 + 4 = [21].",
-  "a6912a9de9": "Each step *adds 2*. / Step 10 is 2 rows of 10. | Step 10 has [20]. / Tiny is [not right].",
+  "a6912a9de9": "Each step *adds 2*. / Step 10 is 2 rows of 10. | Step 10 has [20]. / Faisal is [not right].",
   "abc3328d75": "Each step / *adds 2* squares. | 5 + 2 = [7]. / Step 4 has [7] squares.",
   "99e235b8e2": "Even + 2 / is *even*. | Step 4 has 8: [true]. / Step 5 has 11: [false]. / Every step is even: [true].",
   "714b15677a": "Each step / *adds 4* squares. | 12 + 4 = [16]. / Step 4 has [16] squares.",
@@ -26,6 +26,7 @@
   "9200157596": "Each step / *adds 3* squares. | 10 + 3 = [13]. / Step 4 has [13] squares.",
   "5565e8d12e": "It adds / *1 more* each time: / 2, 3, 4, then 5. | 10 + 5 = [15]. / Step 5 has [15] squares.",
   "d840e17546": "Each step / *adds 2* squares. | 3, 5, 7, 9, [11]. / Step 5 has [11] squares.",
-  "949a0de910": "I *count on* / 25 minutes / in 5s. | 30 + 25 = 55. / The time is [6:55]."
+  "949a0de910": "I *count on* / 25 minutes / in 5s. | 30 + 25 = [55]. / The time is [6:55].",
+  "27c4e5ab26": "The plus pattern / *adds 4* each step. | 13 + 4 = [17]. / [17] + 4 = [21]."
  }
 }

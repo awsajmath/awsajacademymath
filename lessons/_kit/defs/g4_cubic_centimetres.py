@@ -17,7 +17,7 @@ S_i1 = solid((0, 0, 0, 3, 1, 1), (0, 1, 0, 1, 2, 1), (0, 0, 1, 1, 1, 2))        
 S_i2 = lettered([solid((0, 0, 0, 4, 1, 1), s=30), solid((0, 0, 0, 2, 1, 2), s=30), solid((0, 0, 0, 3, 1, 1), (0, 0, 1, 1, 1, 2), s=30)])   # 4 each
 S_i3 = solid((0, 0, 0, 2, 2, 2))                                                                # 8, 1 hidden
 S_w1 = solid((0, 0, 0, 3, 1, 1), (0, 0, 1, 1, 1, 3), col="C")                                   # 5
-S_w2 = solid((0, 0, 0, 3, 2, 1), (0, 0, 1, 2, 2, 2), col="B")                                   # Tiny 8, really 10 (2 hidden)
+S_w2 = solid((0, 0, 0, 3, 2, 1), (0, 0, 1, 2, 2, 2), col="B")                                   # Bilal 8, really 10 (2 hidden)
 S_w3 = lettered([solid((0, 0, 0, 3, 2, 1), s=46), solid((0, 0, 0, 1, 1, 5), s=46)], gap=80)             # 6 and 5
 S_y1 = solid((0, 0, 0, 1, 1, 5), col="B")                                                       # 5
 S_y2 = solid((0, 0, 0, 3, 1, 1), (2, 1, 0, 3, 3, 1), (0, 0, 1, 1, 1, 2), col="C")               # 3 + 2 (back, right) + 1 = 6, all seen
@@ -66,7 +66,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Each cube is 1 cm³. Find the volume.", svg=S_w1, work=fr("{B} cm³"), a="5 cm³"),
-        dict(prompt="Tiny sees 8 cubes. Tiny says the volume is 8 cm³. Is Tiny right? Explain.", svg=S_w2, work=yes_no() + lines(1),
+        dict(prompt="Bilal sees 8 cubes. Bilal says the volume is 8 cm³. Is Bilal right? Explain.", svg=S_w2, work=yes_no() + lines(1),
              a="No. 2 cubes are hidden at the back, under the top layer. Bottom 6 + top 4 = 10 cm³."),
         dict(wide=True, prompt="Circle the shape with the greater volume.", svg=S_w3, work=fr("A {B} cm³&nbsp; B {B} cm³"), a="A 6 cm³, B 5 cm³. A has the greater volume."),
     ],
@@ -81,7 +81,7 @@ L = dict(
              a="True. False (volume is cm³). True."),
         dict(stars=3, prompt="Draw a solid with a volume of 8 cubes.", svg=iso_dots(12, 7, s=34), a="Any solid of 8 cubes, e.g. a 2 by 2 by 2 cube."),
         dict(stars=3, work=True, multistep=True,
-             prompt="Sam builds a tower of 6 cubes. Ali builds a tower of 9 cubes. They join the towers. Find the volume. Each cube is 1 cm³.",
+             prompt="Saad builds a tower of 6 cubes. Ali builds a tower of 9 cubes. They join the towers. Find the volume. Each cube is 1 cm³.",
              a="6 + 9 = 15. The volume is 15 cm³."),
     ],
     exit=[
@@ -110,12 +110,12 @@ L["guide"] = guide(
            "Hidden cubes: count layer by layer.", "Compare volumes."],
     ido_watch=["<b>Counts faces, not cubes:</b> “Touch each cube once, not each face.”", "<b>Misses hidden cubes:</b> “What holds up the top cube?”"],
     talk="Partner A builds a shape with cubes. Partner B counts it and says “The volume is ___ cm³.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Build it. Lift the top layer. What is under it?”", "<b>Picks the taller shape:</b> “Count the cubes, not the height.”"],
+    wedo_watch=["<b>Agrees with Bilal:</b> “Build it. Lift the top layer. What is under it?”", "<b>Picks the taller shape:</b> “Count the cubes, not the height.”"],
     stuck="Build the shape with real cubes, then take it apart and count.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes on every table. Read each question aloud. The ★★★ problems have dot paper and grid paper.",
     skip="Protect: count cubes, use cm³, count hidden cubes. Leave the drawing and the ★★★ problems until counting is secure.",
     exits=["10 cm³: counts cubes in 2 layers and uses cm³.", "Draws a solid of 11 cubes on dot paper: links volume to building."],
-    show="Show the Tiny shape. “Tiny says 8 cm³. Do you agree? How can we check?” (Build it: 10 cubes.)",
+    show="Show Bilal's shape. “Bilal says 8 cm³. Do you agree? How can we check?” (Build it: 10 cubes.)",
     stems="“The volume is ___ cubes.” “Each cube is 1 cm³, so the volume is ___ cm³.” “There is a hidden cube under ___.”",
     support="Centimeter cubes, isometric dot paper, a 2 by 2 by 2 cube to take apart.",
 )
@@ -153,9 +153,9 @@ attach(L, {
     "wedo": [
         N("In this problem we find the volume together.", "Count each cube once: 5 cubes, each 1 cm³, so 5 cm³.", ["Count the bottom row.", "Count the tower.", "Add. Write cm³."],
           "Frame: “The volume is 5 cm³.”", "Build it with cubes.", "Counting the corner cube twice. Response: “Touch each cube once.”", tools=[CU]),
-        N("In this problem we check what Tiny says.", "The bottom layer is 3 by 2 = 6 and the top layer is 2 by 2 = 4: 10. 2 bottom cubes at the back are under the top layer, so Tiny's 8 is too small.",
-          ["Count the top layer: 4.", "Count the bottom layer: 3 in front, 3 at the back: 6.", "6 + 4 = 10.", "Tiny is not right."], "Frame: “Tiny is not right because ___.”",
-          "Build it and lift the top layer.", "Agreeing with Tiny. Response: “Count layer by layer.”", tools=[V(3, 2, 1, "cm³"), V(2, 2, 1, "cm³")]),
+        N("In this problem we check what Bilal says.", "The bottom layer is 3 by 2 = 6 and the top layer is 2 by 2 = 4: 10. 2 bottom cubes at the back are under the top layer, so Bilal's 8 is too small.",
+          ["Count the top layer: 4.", "Count the bottom layer: 3 in front, 3 at the back: 6.", "6 + 4 = 10.", "Bilal is not right."], "Frame: “Bilal is not right because ___.”",
+          "Build it and lift the top layer.", "Agreeing with Bilal. Response: “Count layer by layer.”", tools=[V(3, 2, 1, "cm³"), V(2, 2, 1, "cm³")]),
         N("In this problem we compare 2 volumes.", "A is 6 cubes, B is 5 cubes, so A has the greater volume even though B is taller.",
           ["Count A: 6.", "Count B: 5.", "6 is greater than 5.", "Circle A."], "Frame: “A has the greater volume.”",
           "Build both and put the cubes in 2 rows.", "Circling the tall shape. Response: “Count the cubes, not the height.”", tools=[V(3, 2, 1), V(1, 1, 5)]),
@@ -180,7 +180,7 @@ attach(L, {
         N("In this problem we draw a solid.", "★★★ Join the dots to draw cubes: 8 cubes, e.g. 2 by 2 by 2.", ["Build it with 8 cubes first.", "Draw 1 cube on the dots.", "Add cubes next to it.", "Count: 8."],
           "Frame: “My solid has a volume of 8 cubes.”", "Build first, then draw the front row only.", "Drawing 8 faces, not 8 cubes. Response: “Count cubes.”",
           tell="“Build it first. Then draw it.”", reveals="Links building and drawing. Skip if overloaded.", tools=[V(2, 2, 2), {"k": "dots"}]),
-        N("In this problem we solve a 2-step problem.", "★★★ The towers join, so the cubes add: 6 + 9 = 15 cm³.", ["Sam: 6 cubes.", "Ali: 9 cubes.", "Add: 15.", "Write 15 cm³."],
+        N("In this problem we solve a 2-step problem.", "★★★ The towers join, so the cubes add: 6 + 9 = 15 cm³.", ["Saad: 6 cubes.", "Ali: 9 cubes.", "Add: 15.", "Write 15 cm³."],
           "Frame: “The volume is ___ cm³.”", "Build 2 towers and join them.", "Writing 3 (subtracting). Response: “Join means put together.”",
           tell="“Join the towers. Add the cubes.”", reveals="Volume is additive. Skip if overloaded.", tools=[V(1, 1, 6), V(1, 1, 9)]),
     ],

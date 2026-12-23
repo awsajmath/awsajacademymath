@@ -62,7 +62,7 @@ L = dict(
              notes="Count in 2s together. ASK: “Any left over?” Students say the stem."),
         dict(prompt="Circle the odd numbers.", work=choices([5, 10, 13, 22, 27]), a="5, 13 and 27",
              notes="ASK: “What is the ones digit of 13?” (3.) “Odd numbers end in 1, 3, 5, 7 or 9.”"),
-        dict(prompt="Tiny says 70 is odd. Circle True or False.", work=TF, a="False: 70 is even",
+        dict(prompt="Dalal says 70 is odd. Circle True or False.", work=TF, a="False: 70 is even",
              notes="ASK: “What is the ones digit?” (0.) “Share 70 into 2 equal groups: 35 and 35. None left over: even.”"),
     ],
     youdo=[
@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>70 is odd:</b> “Look at the ones digit: 0. 35 and 35: none left over.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters on the tables for pairing.</p>
 <h4>Skip if overloaded</h4><p>Protect: group in 2s, decide odd or even, then the ones digit. Leave the ★★★ problems until grouping is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>18 is even: 9 groups of 2, none left over. Shows: groups in 2s and decides.</li><li>Ends in 5: odd. Shows: uses the ones digit.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>18 is even: 9 groups of 2, none left over. Shows: groups in 2s and decides.</li></ul>
 <h4>Show call</h4><p>Show 8 counters and 9 counters. “Group each in 2s. Which is odd? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I made groups of 2.” “There is 1 left over, so it is odd.” “None left over, so it is even.”</p><h4>Support</h4><p>Counters, ten frames and a 1 to 30 square.</p>""",
@@ -140,8 +140,8 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find the odd numbers.", steps=["Look at each ones digit.", "1, 3, 5, 7, 9: odd.", "Circle 5, 13 and 27."], tools=[HS()],
         point="Use the ones digit.", say="“What is the ones digit of 13?”", student="“Odd numbers end in 1, 3, 5, 7 or 9.”", ell="Read each number aloud.", tier2="Check one with counters.",
         watch="Circling 22 (2 tens). Response: “Look at the ones digit only.”"),
-    _gd(intro="In this problem Tiny says 70 is odd.", steps=["The ones digit is 0.", "0 is even.", "Circle False."], tools=[{"k": "bundles", "tens": 7, "ones": 0}],
-        point="Numbers ending in 0 are even.", say="“Can we share 70 into 2 equal groups?”", student="“70 is even. 35 and 35.”", ell="Frame: “Tiny is wrong. 70 is even.”",
+    _gd(intro="In this problem Dalal says 70 is odd.", steps=["The ones digit is 0.", "0 is even.", "Circle False."], tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+        point="Numbers ending in 0 are even.", say="“Can we share 70 into 2 equal groups?”", student="“70 is even. 35 and 35.”", ell="Frame: “Dalal is wrong. 70 is even.”",
         tier2="Share 7 rods: exchange 1 rod for 10 cubes.", watch="Circling True (7 is odd). Response: “Look at the ones digit: 0.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [

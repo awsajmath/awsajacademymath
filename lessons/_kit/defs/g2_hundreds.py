@@ -74,7 +74,7 @@ L = dict(
              work=picks("500", "50", "900") + picks("99", "1,000", "10"), a="500, 900, 1,000"),
         dict(stars=3, prompt="Amir needs 700 counters. Amir has 400 counters. Each bag has 100 counters. How many more bags does Amir need?",
              svg=bags(4, color="#cfe6f7"), work=eq("{B} more bags"), a="3 more bags (400 + 300 = 700)"),
-        dict(stars=3, wide=True, prompt="Tiny says: “I have ten hundreds.” Write the number another way.", svg=flats(10, s=6, per_row=5),
+        dict(stars=3, wide=True, prompt="Asma says: “I have ten hundreds.” Write the number another way.", svg=flats(10, s=6, per_row=5),
              work=eq("10 hundreds = {B}"), a="1,000"),
     ],
     exit=[
@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is this one ten or one hundred?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Flats and rods on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 100s, tens in a hundred, ten hundreds is 1,000. Leave Amir's bags until counting in 100s is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 tens in 100, 60 tens in 600. Shows: tens in a hundred.</li><li>10 hundred is 1,000. Shows: 10 hundreds is renamed 1 thousand.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 tens in 100, 60 tens in 600. Shows: tens in a hundred.</li></ul>
 <h4>Show call</h4><p>Show 1 flat beside 10 rods. “Are these equal? How do you know? How many tens in the flat?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens in 100.” “There are ___ hundreds in ___.” “10 hundreds is equal to 1 thousand.”</p><h4>Support</h4><p>Base 10 flats and rods; a place value chart with a Hundreds column.</p>""",

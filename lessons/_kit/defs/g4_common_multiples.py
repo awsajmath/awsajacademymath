@@ -48,7 +48,7 @@ L = dict(
              svg=grid100(shade=range(4, 101, 4), ring=range(10, 101, 10), cell=40), a="20, 40, 60, 80 and 100",
              notes="SAY: 'Shaded means a multiple of 4. Ringed means a multiple of 10. I look for numbers that are shaded AND ringed.' Point: 20, 40, 60, 80, 100. ASK: 'Why is 30 not one?' (30 is not in the 4 times table.)"),
         dict(prompt="List the multiples of 3 and 5. Ring the common multiples.", svg=mult_rows([3, 5], count=10, blank_from=0),
-             a="3s: 3 to 30. 5s: 5 to 50. Common multiples: 15 and 30",
+             a="3s: 3 to 30. 5s: 5 to 50. In both lists: 15 and 30. (45 is a common multiple too: 3 × 15.)",
              notes="THINK ALOUD: 'Count in 3s along the top row, 5s along the bottom row.' Ring 15 and 30 in both rows. SAY: '15 is a common multiple of 3 and 5 because it is in both lists.'"),
         dict(prompt="Find the first common multiple of 8 and 12. List the greater number first.",
              svg=num_rows([("12s", [12, 24, 36, 48]), ("8s", [8, 16, 24, 32, 40, 48])], ring=(24, 48)), a="24 (the next is 48)",
@@ -61,8 +61,8 @@ L = dict(
         dict(wide=True, prompt="Sort the numbers into the Venn diagram.", svg=venn("Multiples of 2", "Multiples of 9", outside=["4, 9, 14, 18, 27, 36, 40, 45"], write=True, gap=0.105),
              a="Multiples of 2 only: 4, 14, 40. Both: 18, 36. Multiples of 9 only: 9, 27, 45",
              notes="ASK for each number: 'Is it even? Is it in the 9 times table?' Both: the middle. SAY: 'The middle holds the common multiples.'"),
-        dict(prompt="Tiny says the first common multiple of 6 and 10 is 60, because 6 × 10 = 60. Is Tiny right?",
-             svg=says_t("Tiny", "6 × 10 = 60, so 60 is the first common multiple.", w=460, fs=22),
+        dict(prompt="Joud says the first common multiple of 6 and 10 is 60, because 6 × 10 = 60. Is Joud right?",
+             svg=says_t("Joud", "6 × 10 = 60, so 60 is the first common multiple.", w=460, fs=22),
              work=yes_no() + f'<p class="frame">The first common multiple is {BOX}</p>', a="No. 60 is a common multiple, but 30 comes first (6 × 5 and 10 × 3)",
              notes="List 10s: 10, 20, 30. ASK: 'Is 30 in the 6 times table?' (Yes.) SAY: 'Multiplying the numbers gives a common multiple, but not always the first one.'"),
         dict(prompt="Bus A leaves school every 10 minutes. Bus B leaves every 15 minutes. Both leave at 8:00. When do they next leave together?",
@@ -71,7 +71,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle the common multiples of 5 and 10.", work=choices(["5", "10", "15", "20", "25", "30"]), a="10, 20 and 30"),
-        dict(stars=1, prompt="Complete the lists. Ring the common multiples.", svg=mult_rows([3, 9], count=10, blank_from=1), a="3s: 3 to 30. 9s: 9 to 90. Common multiples: 9, 18 and 27"),
+        dict(stars=1, prompt="Complete the lists. Ring the common multiples.", svg=mult_rows([3, 9], count=10, blank_from=1), a="3s: 3 to 30. 9s: 9 to 90. In both lists: 9, 18 and 27. (The other 9s, 36 to 90, are common multiples too.)"),
         dict(stars=1, prompt="Is 36 a common multiple of 4 and 9?", work=yes_no() + f'<p class="frame">4 × {SBOX} = 36 and 9 × {SBOX} = 36</p>', a="Yes: 4 × 9 = 36 and 9 × 4 = 36"),
         dict(stars=2, prompt="Find the first three common multiples of 2 and 7.", work=LIST("2s:", 34) + LIST("7s:", 34) + f'<p class="frame">{BOX}, {BOX}, {BOX}</p>', a="14, 28, 42"),
         dict(stars=2, prompt="Shade the multiples of 6. Ring the multiples of 9. Write the common multiples.", svg=grid100(upto=60, write=True, cell=40),
@@ -104,12 +104,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Hundred square: multiples of 4 shaded, multiples of 10 ringed.</li><li>Lists of 3s and 5s: 15 and 30.</li><li>8 and 12: list the greater number first.</li></ol>
 <h4>Watch for</h4><ul><li><b>Rings numbers in one list only:</b> “It must be in both lists.”</li><li><b>Stops the list too early:</b> “Keep counting until you find one.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A lists one number, partner B the other. Both ring and say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Tiny's 60:</b> “Is there a smaller one? List the 10s.”</li><li><b>Venn: 18 in one circle only:</b> “Is 18 even? Is it in the 9 times table?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Joud's 60:</b> “Is there a smaller one? List the 10s.”</li><li><b>Venn: 18 in one circle only:</b> “Is 18 even? Is it in the 9 times table?”</li></ul>
 <h4>If stuck</h4><p>A multiplication chart: read down the two columns and find the same number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares and multiplication charts (read down the columns) on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: listing multiples and ringing common ones. Leave the ★★★ problems until two ★★ problems are correct.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 and 6: 6, 12, 18. Shows: finds common multiples.</li><li>Yusuf's 80 for 8 and 10 is wrong: 40. Shows: finds the first common multiple.</li></ul>
-<h4>Show call</h4><p>“Tiny says every common multiple of 4 and 6 is a multiple of 12. True or false?” (True: 12, 24, 36 ...)</p>""",
+<h4>Show call</h4><p>“Joud says every common multiple of 4 and 6 is a multiple of 12. True or false?” (True: 12, 24, 36 ...)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is a common multiple of ___ and ___ because it is in both lists.”</p><h4>Support</h4><p>Hundred square, multiplication chart, colored pencils.</p>""",
 }
@@ -155,7 +155,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Sort with a Venn diagram.", say="“Is it even? Is it in the 9 times table?”", student="“18 goes in the middle because it is a multiple of 2 and 9.”",
         ell="Frame: “___ goes in the middle because ___.”", tier2="Two yes or no questions for each number.",
         watch="Putting 9 in the 2s circle. Response: “Is 9 even?”"),
-    _gd(point="The first common multiple (Tiny).", say="“Is there a smaller one?”", student="“Tiny is wrong. 30 comes first.”",
+    _gd(point="The first common multiple (Joud).", say="“Is there a smaller one?”", student="“Joud is wrong. 30 comes first.”",
         ell="Frame: “The first common multiple is ___.”", tier2="List 10s: 10, 20, 30.",
         watch="Agreeing with 60. Response: “Is 30 in the 6 times table?”"),
     _gd(point="Common multiple in a time story.", say="“Which time is in both lists?”", student="“They leave together at 8:30.”",
@@ -248,7 +248,7 @@ up(L,
    ido=["In this problem we find common multiples on a hundred square.", "In this problem we ring the common multiples of 3 and 5.",
         "In this problem we find the first common multiple of 8 and 12."],
    wedo=["In this problem we ring the common multiples of 3 and 7.", "In this problem we sort numbers into a Venn diagram.",
-         "In this problem we check what Tiny says.", "In this problem we find when 2 buses leave together."],
+         "In this problem we check what Joud says.", "In this problem we find when 2 buses leave together."],
    youdo=["In this problem we circle the common multiples of 5 and 10.", "In this problem we ring the common multiples of 3 and 9.",
           "In this problem we decide true or false.", "In this problem we find 3 common multiples of 2 and 7.",
           "In this problem we shade and ring multiples on a hundred square.", "In this problem we choose the first common multiple.",

@@ -1,0 +1,598 @@
+{
+ "pre-2": {
+  "goal": "We find: half of 42.",
+  "steps": [
+   "Draw a bar for 42 in 2 equal parts.",
+   "Half is 1 part. Find 42 ÷ 2 = 21.",
+   "So half of 42 = 21."
+  ],
+  "why": "Half of 40 is 20 and half of 2 is 1: 21.",
+  "say": [
+   "Half is 1 part.",
+   "42 ÷ 2 = 21.",
+   "Half of 42 is 21."
+  ],
+  "answer": "Half of 42 = 21."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 7 cm and 4 cm. That makes 4 rows of 7 squares.",
+   "4 rows of 7: 7 × 4.",
+   "Count in 7s, 4 jumps: 7, 14, 21.",
+   "So 7 × 4 = 28. The area is 28 square cm."
+  ],
+  "why": "4 rows of 7 squares is 7 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 7.",
+   "Count in 7s, 4 jumps.",
+   "The area is 28 square cm."
+  ],
+  "answer": "The area is 28 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, {"k": "eq", "rows": ["7 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, {"k": "eq", "rows": ["7 × 4 = 28", "Area = 28 square cm"], "size": 32}]]
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 12 = ?",
+  "steps": [
+   "Count in 12s, 8 times: 12, 24, 36, 48, 60, 72, 84, 96.",
+   "That is 8 jumps.",
+   "So 8 × 12 = 96."
+  ],
+  "why": "8 jumps of 12 land on 96.",
+  "say": [
+   "Count in 12s, 8 times.",
+   "8 × 12 = 96."
+  ],
+  "answer": "8 × 12 = 96."
+ },
+ "ido-1": {
+  "goal": "We decide: is Khadija right that the area is 7 × 6 ÷ 2 = 21 square cm?",
+  "steps": [
+   "The height must meet the base at a right angle.",
+   "Find the right-angle mark: the height is 4 cm. 6 cm is slanted.",
+   "7 × 4 = 28. Half: 28 ÷ 2 = 14.",
+   "So circle No. The area is 14 square cm."
+  ],
+  "why": "Khadija used the slanted side, not the height.",
+  "say": [
+   "6 cm is slanted.",
+   "7 × 4 ÷ 2 = 14.",
+   "Khadija is not right."
+  ],
+  "answer": "No. The area is 14 square cm."
+ },
+ "pre-1": {
+  "goal": "We find: 9 × 4 ÷ 2 = ?",
+  "steps": [
+   "Multiply first: 9 × 4 = 36.",
+   "Then halve: 36 ÷ 2 = 18.",
+   "So 9 × 4 ÷ 2 = 18."
+  ],
+  "why": "36 shared into 2 equal parts is 18.",
+  "say": [
+   "9 × 4 = 36.",
+   "36 ÷ 2 = 18."
+  ],
+  "answer": "9 × 4 ÷ 2 = 18."
+ },
+ "wedo-2": {
+  "goal": "We decide: which calculation finds the area? We circle it.",
+  "steps": [
+   "Area of a triangle is base × height ÷ 2.",
+   "The base is 9 cm. The height is 4 cm. 5 cm is slanted.",
+   "9 × 4 = 36. 36 ÷ 2 = 18.",
+   "So circle a) 9 × 4 ÷ 2. The area is 18 square cm."
+  ],
+  "why": "The height meets the base at a right angle. c) forgets to halve.",
+  "say": [
+   "5 cm is slanted.",
+   "9 × 4 ÷ 2 = 18.",
+   "I circle a."
+  ],
+  "answer": "a) 9 × 4 ÷ 2 = 18 square cm."
+ },
+ "warm-2": {
+  "goal": "We find: 6.2 − 2.5.",
+  "steps": [
+   "Write 6.2 over 2.5. Line up the decimal points.",
+   "Take away in each column, from the tenths. Exchange when you need to.",
+   "So 6.2 − 2.5 = 3.7."
+  ],
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
+  "say": [
+   "Points under points.",
+   "Not enough here: I exchange.",
+   "6.2 − 2.5 = 3.7."
+  ],
+  "answer": "6.2 − 2.5 = 3.7."
+ },
+ "wedo-3": {
+  "goal": "We find: the height of the triangle.",
+  "steps": [
+   "The triangle is half of a rectangle. The rectangle is 2 × 12 = 24 square cm.",
+   "Base times height is the rectangle: 8 × ? = 24.",
+   "So 24 ÷ 8 = 3. The height is 3 cm."
+  ],
+  "why": "Double the triangle to get the rectangle. Then divide by the base to find the other side.",
+  "say": [
+   "The triangle is half.",
+   "The rectangle is 24.",
+   "I divide by 8."
+  ],
+  "answer": "The height is 3 cm.",
+  "pic": {
+   "fp": "fnxtj2",
+   "make": [
+    ["Cut out 2 equal paper triangles. Each one has an area of 12 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [3, 3]], "c": "o", "t": "12 squares"}, {"p": [[0, 0], [8, 0], [3, 3]], "c": "g", "t": "12 squares"}]}],
+    ["Cut the 2nd one down from the top corner. The 2 pieces fill the corners: 2 × 12 = 24 squares.", {"k": "grid", "noax": true, "x": [0, 8], "y": [0, 3], "polys": [{"p": [[0, 0], [8, 0], [3, 3]], "c": "o"}, {"p": [[0, 0], [3, 3], [0, 3]], "c": "g"}, {"p": [[8, 0], [8, 3], [3, 3]], "c": "g"}]}],
+    ["Take 24 square tiles. The base is 8. Put 8 tiles in the first row.", {"k": "arr", "r": 1, "c": 8, "as": "sq", "top": "8"}],
+    ["Make more rows of 8 until all 24 tiles are used. Count the rows.", {"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8", "side": "?"}]
+   ],
+   "see": [
+    ["Draw the triangle. The base is 8 cm. We do not know the height.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [3, 3]], "c": "o", "t": "12 square cm", "sides": ["8 cm", "", ""], "cut": [[3, 0, 3, 3, "?"]]}]}],
+    ["Draw a rectangle around it. The triangle is half, and the rectangle is 2 × 12 = 24.", {"k": "grid", "noax": true, "x": [0, 8], "y": [0, 3], "polys": [{"p": [[0, 0], [8, 0], [8, 3], [0, 3]], "c": "g", "dash": true}, {"p": [[0, 0], [8, 0], [3, 3]], "c": "o", "t": "12"}]}],
+    ["How many rows of 8 make 24? Count in 8s: 8, 16, 24.", {"k": "line", "lo": 0, "hi": 24, "step": 4, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"]]}],
+    ["So count the rows of 8. That is the height in cm.", [{"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8", "side": "?"}, {"k": "eq", "rows": ["8 × ? = 24"]}]]
+   ]
+  },
+  "fill": ["3", "3"]
+ },
+ "youdo-6": {
+  "goal": "We find: the height of the triangle.",
+  "steps": [
+   "The triangle is half of a rectangle. The rectangle is 2 × 24 = 48 square cm.",
+   "Base times height is the rectangle: 12 × ? = 48.",
+   "So 48 ÷ 12 = 4. The height is 4 cm."
+  ],
+  "why": "Double the triangle to get the rectangle. Then divide by the base to find the other side.",
+  "say": [
+   "The triangle is half.",
+   "The rectangle is 48.",
+   "I divide by 12."
+  ],
+  "answer": "The height is 4 cm.",
+  "pic": {
+   "fp": "q4lm4o",
+   "make": [
+    ["Cut out 2 equal paper triangles. Each one has an area of 24 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [5, 4]], "c": "o", "t": "24 squares"}, {"p": [[0, 0], [12, 0], [5, 4]], "c": "g", "t": "24 squares"}]}],
+    ["Cut the 2nd one down from the top corner. The 2 pieces fill the corners: 2 × 24 = 48 squares.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 4], "polys": [{"p": [[0, 0], [12, 0], [5, 4]], "c": "o"}, {"p": [[0, 0], [5, 4], [0, 4]], "c": "g"}, {"p": [[12, 0], [12, 4], [5, 4]], "c": "g"}]}],
+    ["Take 48 square tiles. The base is 12. Put 12 tiles in the first row.", {"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12"}],
+    ["Make more rows of 12 until all 48 tiles are used. Count the rows.", {"k": "arr", "r": 4, "c": 12, "as": "sq", "top": "12", "side": "?"}]
+   ],
+   "see": [
+    ["Draw the triangle. The base is 12 cm. We do not know the height.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [5, 4]], "c": "o", "t": "24 square cm", "sides": ["12 cm", "", ""], "cut": [[5, 0, 5, 4, "?"]]}]}],
+    ["Draw a rectangle around it. The triangle is half, and the rectangle is 2 × 24 = 48.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 4], "polys": [{"p": [[0, 0], [12, 0], [12, 4], [0, 4]], "c": "g", "dash": true}, {"p": [[0, 0], [12, 0], [5, 4]], "c": "o", "t": "24"}]}],
+    ["How many rows of 12 make 48? Count in 12s: 12, 24, 36, 48.", {"k": "line", "lo": 0, "hi": 48, "step": 12, "lab": 12, "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [36, 48, "12"]]}],
+    ["So count the rows of 12. That is the height in cm.", [{"k": "arr", "r": 4, "c": 12, "as": "sq", "top": "12", "side": "?"}, {"k": "eq", "rows": ["12 × ? = 48"]}]]
+   ]
+  },
+  "fill": ["4", "4"]
+ },
+ "warm-3": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Split 20 into 4 equal parts: 20 ÷ 4 = 5.",
+   "Take 3 of the parts.",
+   "So 3 × 5 = 15. 3/4 of 20 is 15."
+  ],
+  "why": "The bottom number tells how many equal parts. The top number tells how many parts we take.",
+  "say": [
+   "One fourth of 20 is 5.",
+   "I take 3 parts."
+  ],
+  "answer": "3 fourths of 20 is 15.",
+  "pic": {
+   "fp": "hvo5qj",
+   "see": [
+    ["Draw a bar for 20. The bottom number is 4. Cut the bar into 4 equal parts.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "", "w"]}]}],
+    ["Share 20 into the 4 parts: 20 ÷ 4 = 5 in each part.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "5", "w"]}]}],
+    ["So shade 3 parts. Write how much is in the 3 parts together.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "5", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
+   ]
+  },
+  "fill": ["15"]
+ },
+ "youdo-5": {
+  "goal": "We decide: is the triangle 24 square cm or 12 square cm?",
+  "steps": [
+   "The rectangle is 6 × 4 = 24 square cm.",
+   "24 is the whole rectangle, not the triangle: False.",
+   "The triangle is half: 24 ÷ 2 = 12 square cm: True.",
+   "So circle False, then True."
+  ],
+  "why": "A triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "Base times height is the rectangle.",
+   "The triangle is half."
+  ],
+  "answer": "24 square cm is False. 12 square cm is True.",
+  "pic": {
+   "fp": "ffr0e",
+   "make": [
+    ["Cut out 2 equal paper triangles. The base is 6 and the height is 4.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [2, 4]], "c": "o"}, {"p": [[0, 0], [6, 0], [2, 4]], "c": "g"}]}],
+    ["Cut the 2nd triangle straight down from its top corner. Now you have 2 pieces.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [2, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4]], "c": "g"}, {"p": [[0, 0], [4, 0], [0, 4]], "c": "g"}]}],
+    ["Turn the 2 pieces. Put them in the corners. They make a 6 by 4 rectangle.", {"k": "grid", "noax": true, "x": [0, 6], "y": [0, 4], "polys": [{"p": [[0, 0], [6, 0], [2, 4]], "c": "o", "t": "half"}, {"p": [[0, 0], [2, 4], [0, 4]], "c": "g"}, {"p": [[6, 0], [6, 4], [2, 4]], "c": "g"}]}],
+    ["Count the squares in the rectangle: 4 rows of 6. How much of it is the first triangle?", {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4"}]
+   ],
+   "see": [
+    ["Draw the triangle. The base is 6 cm. The height goes straight up: 4 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [2, 4]], "c": "o", "sides": ["6 cm", "", ""], "cut": [[2, 0, 2, 4, "4 cm"]]}]}],
+    ["Draw a rectangle around the triangle. 6 × 4 = 24 squares.", {"k": "grid", "noax": true, "x": [0, 6], "y": [0, 4], "polys": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "c": "g", "dash": true}, {"p": [[0, 0], [6, 0], [2, 4]], "c": "o"}]}],
+    ["Color the 2 empty corners. Together they are as big as the triangle.", {"k": "grid", "noax": true, "x": [0, 6], "y": [0, 4], "polys": [{"p": [[0, 0], [6, 0], [2, 4]], "c": "o", "t": "half"}, {"p": [[0, 0], [2, 4], [0, 4]], "c": "g"}, {"p": [[6, 0], [6, 4], [2, 4]], "c": "g"}]}],
+    ["The triangle is half of the 24 squares: 24 ÷ 2 = 12.", {"k": "bar", "rows": [{"top": "24 squares", "parts": [[12, "triangle: 12", "o"], [12, "corners: 12", "g"]]}]}],
+    ["So circle True or False for each sentence. Look at the triangle only.", {"k": "grid", "noax": true, "x": [0, 6], "y": [0, 4], "polys": [{"p": [[0, 0], [6, 0], [2, 4]], "c": "o", "t": "half"}, {"p": [[0, 0], [2, 4], [0, 4]], "c": "g"}, {"p": [[6, 0], [6, 4], [2, 4]], "c": "g"}]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The square corner is between 4 cm and 3 cm.",
+   "The rectangle is 4 × 3 = 12.",
+   "So 12 ÷ 2 = 6. The area is 6 square cm."
+  ],
+  "why": "2 equal triangles make the rectangle. One triangle is half of it.",
+  "say": [
+   "4 times 3 is 12.",
+   "Half of 12 is 6.",
+   "The area is 6 square centimeters."
+  ],
+  "answer": "The area is 6 square cm.",
+  "pic": {
+   "fp": "gkxclt",
+   "see": [
+    ["Find the square corner. The base 4 cm and the height 3 cm meet there.", {"k": "own", "marks": [["line", 78, 144, 214, 144, "r"], ["line", 78, 144, 78, 42, "r"], ["ring", 68, 118, 36, 36]]}],
+    ["Draw a rectangle around the triangle. 4 × 3 = ?", {"k": "own", "marks": [["path", "M78,144 L214,144 L214,42 L78,42 Z", "b"], ["path", "M78,144 L214,144 L78,42 Z", "r"], ["t", 146, 22, "4 × 3 = ?", "b", 24]]}],
+    ["4 × 3 = 12. The triangle is half of the rectangle.", {"k": "own", "marks": [["path", "M78,144 L214,144 L214,42 L78,42 Z", "b"], ["path", "M78,144 L214,144 L78,42 Z", "r"], ["t", 106, 116, "half", "r", 19], ["t", 172, 68, "half", "b", 19], ["t", 146, 22, "4 × 3 = 12", "b", 24]]}],
+    ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": [["path", "M78,144 L214,144 L214,42 L78,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["4 × 3 ÷ 2 = ? square cm"]}]]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "ido-0": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 6 cm. The height is 3 cm.",
+   "The rectangle is 6 × 3 = 18.",
+   "So 18 ÷ 2 = 9. The area of the triangle is 9 square cm."
+  ],
+  "why": "The triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "6 times 3 is 18.",
+   "Half of 18 is 9.",
+   "The area is 9 square centimeters."
+  ],
+  "answer": "6 × 3 ÷ 2 = 9 square cm.",
+  "pic": {
+   "fp": "1rdl5h3",
+   "make": [
+    ["Cut a rectangle from 1 cm grid paper: 6 cm long, 3 cm high.", {"k": "grid", "x": [0, 6], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "c": "w"}], "arrows": [[0, 0, 6, 0, "6 cm"], [0, 0, 0, 3, "3 cm"]]}],
+    ["Put a dot on the top side. Draw lines from the dot to the 2 bottom corners. Cut on the lines.", {"k": "grid", "x": [0, 6], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [0, 3], [2, 3]], "c": "b"}, {"p": [[6, 0], [6, 3], [2, 3]], "c": "g"}, {"p": [[0, 0], [6, 0], [2, 3]], "c": "y"}], "pts": [[2, 3, "", "r"]], "arrows": [[0, 0, 6, 0, "6 cm"]]}],
+    ["Turn the blue piece and the green piece around. Put them on the yellow triangle. They cover it exactly.", {"k": "grid", "x": [0, 6], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [0, 3], [2, 3]], "c": "w", "dash": true}, {"p": [[6, 0], [6, 3], [2, 3]], "c": "w", "dash": true}, {"p": [[0, 0], [2, 0], [2, 3]], "c": "b"}, {"p": [[6, 0], [2, 0], [2, 3]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Find the square corner. The height, 3 cm, meets the base, 6 cm, there.", {"k": "own", "marks": [["line", 78, 150, 294, 150, "r"], ["line", 150, 150, 150, 42, "r"], ["ring", 143, 129, 30, 28]]}],
+    ["Draw a rectangle around the triangle. 6 × 3 = ?", {"k": "own", "marks": [["path", "M78,150 L294,150 L294,42 L78,42 Z", "b"], ["t", 186, 22, "6 × 3 = ?", "b", 24]]}],
+    ["6 × 3 = 18. The rectangle is 18 square cm.", {"k": "own", "marks": [["path", "M78,150 L294,150 L294,42 L78,42 Z", "b"], ["t", 186, 22, "6 × 3 = 18", "b", 24]]}],
+    ["The height cuts the picture into 2 parts. In each part, the triangle fills half.", {"k": "own", "marks": [["path", "M78,150 L294,150 L294,42 L78,42 Z", "b"], ["line", 150, 150, 150, 42, "b"], ["t", 186, 22, "6 × 3 = 18", "b", 24]]}],
+    ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": [["path", "M78,150 L294,150 L294,42 L78,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["6 × 3 ÷ 2 = ? square cm"]}]]
+   ]
+  },
+  "fill": ["9"]
+ },
+ "ido-2": {
+  "goal": "We find: the base, the height and the area of the triangle.",
+  "steps": [
+   "6 cm and 4 cm meet at the square corner. Base 6 cm, height 4 cm.",
+   "The 7 cm side is slanted. Do not use it.",
+   "The rectangle is 6 × 4 = 24.",
+   "So 24 ÷ 2 = 12. Base 6 cm, height 4 cm, area 12 square cm."
+  ],
+  "why": "The triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "6 times 4 is 24.",
+   "Half of 24 is 12.",
+   "The area is 12 square centimeters."
+  ],
+  "answer": "The base is 6 cm, the height is 4 cm, the area is 12 square cm.",
+  "pic": {
+   "fp": "10oxmrk",
+   "make": [
+    ["Cut a rectangle from 1 cm grid paper: 6 cm long, 4 cm high.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "c": "w"}], "arrows": [[0, 0, 6, 0, "6 cm"], [0, 0, 0, 4, "4 cm"]]}],
+    ["Put a dot on the top side. Draw lines from the dot to the 2 bottom corners. Cut on the lines.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [0, 4], [1, 4]], "c": "b"}, {"p": [[6, 0], [6, 4], [1, 4]], "c": "g"}, {"p": [[0, 0], [6, 0], [1, 4]], "c": "y"}], "pts": [[1, 4, "", "r"]], "arrows": [[0, 0, 6, 0, "6 cm"]]}],
+    ["Turn the blue piece and the green piece around. Put them on the yellow triangle. They cover it exactly.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [0, 4], [1, 4]], "c": "w", "dash": true}, {"p": [[6, 0], [6, 4], [1, 4]], "c": "w", "dash": true}, {"p": [[0, 0], [1, 0], [1, 4]], "c": "b"}, {"p": [[6, 0], [1, 0], [1, 4]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Find the square corner. The base and the height meet there.", {"k": "own", "marks": [["line", 78, 170, 270, 170, "r"], ["line", 110, 170, 110, 42, "r"], ["ring", 103, 149, 30, 28]]}],
+    ["The 7 cm side is slanted. It makes no square corner with the base. Cross it out.", {"k": "own", "marks": [["line", 78, 170, 270, 170, "r"], ["line", 110, 170, 110, 42, "r"], ["x", 190, 57, 56, 32]]}],
+    ["Draw a rectangle around the triangle. 6 × 4 = ?", {"k": "own", "marks": [["path", "M78,170 L270,170 L270,42 L78,42 Z", "b"], ["t", 174, 22, "6 × 4 = ?", "b", 24]]}],
+    ["6 × 4 = 24. The rectangle is 24 square cm.", {"k": "own", "marks": [["path", "M78,170 L270,170 L270,42 L78,42 Z", "b"], ["t", 174, 22, "6 × 4 = 24", "b", 24]]}],
+    ["The height cuts the picture into 2 parts. In each part, the triangle fills half.", {"k": "own", "marks": [["path", "M78,170 L270,170 L270,42 L78,42 Z", "b"], ["line", 110, 170, 110, 42, "b"], ["t", 174, 22, "6 × 4 = 24", "b", 24]]}],
+    ["So write the base and the height. Then find half of the rectangle.", [{"k": "own", "marks": [["path", "M78,170 L270,170 L270,42 L78,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["6 × 4 ÷ 2 = ? square cm"]}]]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "wedo-0": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 8 cm. The height is 5 cm.",
+   "The rectangle is 8 × 5 = 40.",
+   "So 40 ÷ 2 = 20. The area of the triangle is 20 square cm."
+  ],
+  "why": "The triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "8 times 5 is 40.",
+   "Half of 40 is 20.",
+   "The area is 20 square centimeters."
+  ],
+  "answer": "8 × 5 ÷ 2 = 20 square cm.",
+  "pic": {
+   "fp": "1rdl5h3",
+   "make": [
+    ["Cut a rectangle from 1 cm grid paper: 8 cm long, 5 cm high.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "c": "w"}], "arrows": [[0, 0, 8, 0, "8 cm"], [0, 0, 0, 5, "5 cm"]]}],
+    ["Put a dot on the top side. Draw lines from the dot to the 2 bottom corners. Cut on the lines.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [0, 5], [5, 5]], "c": "b"}, {"p": [[8, 0], [8, 5], [5, 5]], "c": "g"}, {"p": [[0, 0], [8, 0], [5, 5]], "c": "y"}], "pts": [[5, 5, "", "r"]], "arrows": [[0, 0, 8, 0, "8 cm"]]}],
+    ["Turn the blue piece and the green piece around. Put them on the yellow triangle. They cover it exactly.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [0, 5], [5, 5]], "c": "w", "dash": true}, {"p": [[8, 0], [8, 5], [5, 5]], "c": "w", "dash": true}, {"p": [[0, 0], [5, 0], [5, 5]], "c": "b"}, {"p": [[8, 0], [5, 0], [5, 5]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Find the square corner. The height, 5 cm, meets the base, 8 cm, there.", {"k": "own", "marks": [["line", 78, 192, 318, 192, "r"], ["line", 228, 192, 228, 42, "r"], ["ring", 221, 171, 30, 28]]}],
+    ["Draw a rectangle around the triangle. 8 × 5 = ?", {"k": "own", "marks": [["path", "M78,192 L318,192 L318,42 L78,42 Z", "b"], ["t", 198, 22, "8 × 5 = ?", "b", 24]]}],
+    ["8 × 5 = 40. The rectangle is 40 square cm.", {"k": "own", "marks": [["path", "M78,192 L318,192 L318,42 L78,42 Z", "b"], ["t", 198, 22, "8 × 5 = 40", "b", 24]]}],
+    ["The height cuts the picture into 2 parts. In each part, the triangle fills half.", {"k": "own", "marks": [["path", "M78,192 L318,192 L318,42 L78,42 Z", "b"], ["line", 228, 192, 228, 42, "b"], ["t", 198, 22, "8 × 5 = 40", "b", 24]]}],
+    ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": [["path", "M78,192 L318,192 L318,42 L78,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["8 × 5 ÷ 2 = ? square cm"]}]]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "wedo-1": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 10 m. The height is 6 m.",
+   "The rectangle is 10 × 6 = 60.",
+   "So 60 ÷ 2 = 30. The area of the triangle is 30 square m."
+  ],
+  "why": "The triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "10 times 6 is 60.",
+   "Half of 60 is 30.",
+   "The area is 30 square meters."
+  ],
+  "answer": "10 × 6 ÷ 2 = 30 square m.",
+  "pic": {
+   "fp": "1ffda9t",
+   "make": [
+    ["Cut a rectangle from grid paper. 1 square shows 1 square meter: 10 long, 6 high.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [10, 0], [10, 6], [0, 6]], "c": "w"}], "arrows": [[0, 0, 10, 0, "10 m"], [0, 0, 0, 6, "6 m"]]}],
+    ["Put a dot on the top side. Draw lines from the dot to the 2 bottom corners. Cut on the lines.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [0, 6], [4, 6]], "c": "b"}, {"p": [[10, 0], [10, 6], [4, 6]], "c": "g"}, {"p": [[0, 0], [10, 0], [4, 6]], "c": "y"}], "pts": [[4, 6, "", "r"]], "arrows": [[0, 0, 10, 0, "10 m"]]}],
+    ["Turn the blue piece and the green piece around. Put them on the yellow triangle. They cover it exactly.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [0, 6], [4, 6]], "c": "w", "dash": true}, {"p": [[10, 0], [10, 6], [4, 6]], "c": "w", "dash": true}, {"p": [[0, 0], [4, 0], [4, 6]], "c": "b"}, {"p": [[10, 0], [4, 0], [4, 6]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Find the square corner. The height, 6 m, meets the base, 10 m, there.", {"k": "own", "marks": [["line", 78, 186, 318, 186, "r"], ["line", 174, 186, 174, 42, "r"], ["ring", 167, 165, 30, 28]]}],
+    ["Draw a rectangle around the triangle. 10 × 6 = ?", {"k": "own", "marks": [["path", "M78,186 L318,186 L318,42 L78,42 Z", "b"], ["t", 198, 22, "10 × 6 = ?", "b", 24]]}],
+    ["10 × 6 = 60. The rectangle is 60 square m.", {"k": "own", "marks": [["path", "M78,186 L318,186 L318,42 L78,42 Z", "b"], ["t", 198, 22, "10 × 6 = 60", "b", 24]]}],
+    ["The height cuts the picture into 2 parts. In each part, the triangle fills half.", {"k": "own", "marks": [["path", "M78,186 L318,186 L318,42 L78,42 Z", "b"], ["line", 174, 186, 174, 42, "b"], ["t", 198, 22, "10 × 6 = 60", "b", 24]]}],
+    ["So find half of the rectangle. Write the area in square m.", [{"k": "own", "marks": [["path", "M78,186 L318,186 L318,42 L78,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["10 × 6 ÷ 2 = ? square m"]}]]
+   ]
+  },
+  "fill": ["30"]
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 6 cm. The height is 4 cm.",
+   "The rectangle is 6 × 4 = 24.",
+   "So 24 ÷ 2 = 12. The area of the triangle is 12 square cm."
+  ],
+  "why": "The triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "6 times 4 is 24.",
+   "Half of 24 is 12.",
+   "The area is 12 square centimeters."
+  ],
+  "answer": "6 × 4 ÷ 2 = 12 square cm.",
+  "pic": {
+   "fp": "1rdl5h3",
+   "make": [
+    ["Cut a rectangle from 1 cm grid paper: 6 cm long, 4 cm high.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "c": "w"}], "arrows": [[0, 0, 6, 0, "6 cm"], [0, 0, 0, 4, "4 cm"]]}],
+    ["Put a dot on the top side. Draw lines from the dot to the 2 bottom corners. Cut on the lines.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [0, 4], [3, 4]], "c": "b"}, {"p": [[6, 0], [6, 4], [3, 4]], "c": "g"}, {"p": [[0, 0], [6, 0], [3, 4]], "c": "y"}], "pts": [[3, 4, "", "r"]], "arrows": [[0, 0, 6, 0, "6 cm"]]}],
+    ["Turn the blue piece and the green piece around. Put them on the yellow triangle. They cover it exactly.", {"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [0, 4], [3, 4]], "c": "w", "dash": true}, {"p": [[6, 0], [6, 4], [3, 4]], "c": "w", "dash": true}, {"p": [[0, 0], [3, 0], [3, 4]], "c": "b"}, {"p": [[6, 0], [3, 0], [3, 4]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Find the square corner. The height, 4 cm, meets the base, 6 cm, there.", {"k": "own", "marks": [["line", 78, 170, 270, 170, "r"], ["line", 174, 170, 174, 42, "r"], ["ring", 167, 149, 30, 28]]}],
+    ["Draw a rectangle around the triangle. 6 × 4 = ?", {"k": "own", "marks": [["path", "M78,170 L270,170 L270,42 L78,42 Z", "b"], ["t", 174, 22, "6 × 4 = ?", "b", 24]]}],
+    ["6 × 4 = 24. The rectangle is 24 square cm.", {"k": "own", "marks": [["path", "M78,170 L270,170 L270,42 L78,42 Z", "b"], ["t", 174, 22, "6 × 4 = 24", "b", 24]]}],
+    ["The height cuts the picture into 2 parts. In each part, the triangle fills half.", {"k": "own", "marks": [["path", "M78,170 L270,170 L270,42 L78,42 Z", "b"], ["line", 174, 170, 174, 42, "b"], ["t", 174, 22, "6 × 4 = 24", "b", 24]]}],
+    ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": [["path", "M78,170 L270,170 L270,42 L78,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["6 × 4 ÷ 2 = ? square cm"]}]]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "youdo-3": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 12 cm. The height is 5 cm.",
+   "The 7 cm side is slanted. Do not use it.",
+   "The rectangle is 12 × 5 = 60.",
+   "So 60 ÷ 2 = 30. The area of the triangle is 30 square cm."
+  ],
+  "why": "The triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "12 times 5 is 60.",
+   "Half of 60 is 30.",
+   "The area is 30 square centimeters."
+  ],
+  "answer": "12 × 5 ÷ 2 = 30 square cm.",
+  "pic": {
+   "fp": "1rdl5h3",
+   "make": [
+    ["Cut a rectangle from 1 cm grid paper: 12 cm long, 5 cm high.", {"k": "grid", "x": [0, 12], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [12, 0], [12, 5], [0, 5]], "c": "w"}], "arrows": [[0, 0, 12, 0, "12 cm"], [0, 0, 0, 5, "5 cm"]]}],
+    ["Put a dot on the top side. Draw lines from the dot to the 2 bottom corners. Cut on the lines.", {"k": "grid", "x": [0, 12], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [0, 5], [4, 5]], "c": "b"}, {"p": [[12, 0], [12, 5], [4, 5]], "c": "g"}, {"p": [[0, 0], [12, 0], [4, 5]], "c": "y"}], "pts": [[4, 5, "", "r"]], "arrows": [[0, 0, 12, 0, "12 cm"]]}],
+    ["Turn the blue piece and the green piece around. Put them on the yellow triangle. They cover it exactly.", {"k": "grid", "x": [0, 12], "y": [0, 5], "noax": true, "polys": [{"p": [[0, 0], [0, 5], [4, 5]], "c": "w", "dash": true}, {"p": [[12, 0], [12, 5], [4, 5]], "c": "w", "dash": true}, {"p": [[0, 0], [4, 0], [4, 5]], "c": "b"}, {"p": [[12, 0], [4, 0], [4, 5]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Find the square corner. The height, 5 cm, meets the base, 12 cm, there.", {"k": "own", "marks": [["line", 94.5, 152, 358.5, 152, "r"], ["line", 182.5, 152, 182.5, 42, "r"], ["ring", 175.5, 131, 30, 28]]}],
+    ["The 7 cm side is slanted. It is not the height. Cross it out.", {"k": "own", "marks": [["line", 94.5, 152, 358.5, 152, "r"], ["line", 182.5, 152, 182.5, 42, "r"], ["x", 265, 47, 56, 32]]}],
+    ["Draw a rectangle around the triangle. 12 × 5 = ?", {"k": "own", "marks": [["path", "M94.5,152 L358.5,152 L358.5,42 L94.5,42 Z", "b"], ["t", 226.5, 22, "12 × 5 = ?", "b", 24]]}],
+    ["12 × 5 = 60. The rectangle is 60 square cm.", {"k": "own", "marks": [["path", "M94.5,152 L358.5,152 L358.5,42 L94.5,42 Z", "b"], ["t", 226.5, 22, "12 × 5 = 60", "b", 24]]}],
+    ["The height cuts the picture into 2 parts. In each part, the triangle fills half.", {"k": "own", "marks": [["path", "M94.5,152 L358.5,152 L358.5,42 L94.5,42 Z", "b"], ["line", 182.5, 152, 182.5, 42, "b"], ["t", 226.5, 22, "12 × 5 = 60", "b", 24]]}],
+    ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": [["path", "M94.5,152 L358.5,152 L358.5,42 L94.5,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["12 × 5 ÷ 2 = ? square cm"]}]]
+   ]
+  },
+  "fill": ["30"]
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 10 cm. The height is 3 cm.",
+   "The rectangle is 10 × 3 = 30.",
+   "So 30 ÷ 2 = 15. The area of the triangle is 15 square cm."
+  ],
+  "why": "The triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "10 times 3 is 30.",
+   "Half of 30 is 15.",
+   "The area is 15 square centimeters."
+  ],
+  "answer": "10 × 3 ÷ 2 = 15 square cm.",
+  "pic": {
+   "fp": "1rdl5h3",
+   "make": [
+    ["Cut a rectangle from 1 cm grid paper: 10 cm long, 3 cm high.", {"k": "grid", "x": [0, 10], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [10, 0], [10, 3], [0, 3]], "c": "w"}], "arrows": [[0, 0, 10, 0, "10 cm"], [0, 0, 0, 3, "3 cm"]]}],
+    ["Put a dot on the top side. Draw lines from the dot to the 2 bottom corners. Cut on the lines.", {"k": "grid", "x": [0, 10], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [0, 3], [7, 3]], "c": "b"}, {"p": [[10, 0], [10, 3], [7, 3]], "c": "g"}, {"p": [[0, 0], [10, 0], [7, 3]], "c": "y"}], "pts": [[7, 3, "", "r"]], "arrows": [[0, 0, 10, 0, "10 cm"]]}],
+    ["Turn the blue piece and the green piece around. Put them on the yellow triangle. They cover it exactly.", {"k": "grid", "x": [0, 10], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [0, 3], [7, 3]], "c": "w", "dash": true}, {"p": [[10, 0], [10, 3], [7, 3]], "c": "w", "dash": true}, {"p": [[0, 0], [7, 0], [7, 3]], "c": "b"}, {"p": [[10, 0], [7, 0], [7, 3]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Find the square corner. The height, 3 cm, meets the base, 10 cm, there.", {"k": "own", "marks": [["line", 94.5, 120, 354.5, 120, "r"], ["line", 276.5, 120, 276.5, 42, "r"], ["ring", 269.5, 99, 30, 28]]}],
+    ["Draw a rectangle around the triangle. 10 × 3 = ?", {"k": "own", "marks": [["path", "M94.5,120 L354.5,120 L354.5,42 L94.5,42 Z", "b"], ["t", 224.5, 22, "10 × 3 = ?", "b", 24]]}],
+    ["10 × 3 = 30. The rectangle is 30 square cm.", {"k": "own", "marks": [["path", "M94.5,120 L354.5,120 L354.5,42 L94.5,42 Z", "b"], ["t", 224.5, 22, "10 × 3 = 30", "b", 24]]}],
+    ["The height cuts the picture into 2 parts. In each part, the triangle fills half.", {"k": "own", "marks": [["path", "M94.5,120 L354.5,120 L354.5,42 L94.5,42 Z", "b"], ["line", 276.5, 120, 276.5, 42, "b"], ["t", 224.5, 22, "10 × 3 = 30", "b", 24]]}],
+    ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": [["path", "M94.5,120 L354.5,120 L354.5,42 L94.5,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["10 × 3 ÷ 2 = ? square cm"]}]]
+   ]
+  },
+  "fill": ["15"]
+ },
+ "youdo-4": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 9 m. The height is 8 m.",
+   "The rectangle is 9 × 8 = 72.",
+   "So 72 ÷ 2 = 36. The area of the triangle is 36 square m."
+  ],
+  "why": "The triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "9 times 8 is 72.",
+   "Half of 72 is 36.",
+   "The area is 36 square meters."
+  ],
+  "answer": "9 × 8 ÷ 2 = 36 square m.",
+  "pic": {
+   "fp": "1ffda9t",
+   "make": [
+    ["Cut a rectangle from grid paper. 1 square shows 1 square meter: 9 long, 8 high.", {"k": "grid", "x": [0, 9], "y": [0, 8], "noax": true, "polys": [{"p": [[0, 0], [9, 0], [9, 8], [0, 8]], "c": "w"}], "arrows": [[0, 0, 9, 0, "9 m"], [0, 0, 0, 8, "8 m"]]}],
+    ["Put a dot on the top side. Draw lines from the dot to the 2 bottom corners. Cut on the lines.", {"k": "grid", "x": [0, 9], "y": [0, 8], "noax": true, "polys": [{"p": [[0, 0], [0, 8], [6, 8]], "c": "b"}, {"p": [[9, 0], [9, 8], [6, 8]], "c": "g"}, {"p": [[0, 0], [9, 0], [6, 8]], "c": "y"}], "pts": [[6, 8, "", "r"]], "arrows": [[0, 0, 9, 0, "9 m"]]}],
+    ["Turn the blue piece and the green piece around. Put them on the yellow triangle. They cover it exactly.", {"k": "grid", "x": [0, 9], "y": [0, 8], "noax": true, "polys": [{"p": [[0, 0], [0, 8], [6, 8]], "c": "w", "dash": true}, {"p": [[9, 0], [9, 8], [6, 8]], "c": "w", "dash": true}, {"p": [[0, 0], [6, 0], [6, 8]], "c": "b"}, {"p": [[9, 0], [6, 0], [6, 8]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Find the square corner. The height, 8 m, meets the base, 9 m, there.", {"k": "own", "marks": [["line", 61.5, 202, 241.5, 202, "r"], ["line", 181.5, 202, 181.5, 42, "r"], ["ring", 174.5, 181, 30, 28]]}],
+    ["Draw a rectangle around the triangle. 9 × 8 = ?", {"k": "own", "marks": [["path", "M61.5,202 L241.5,202 L241.5,42 L61.5,42 Z", "b"], ["t", 151.5, 22, "9 × 8 = ?", "b", 24]]}],
+    ["9 × 8 = 72. The rectangle is 72 square m.", {"k": "own", "marks": [["path", "M61.5,202 L241.5,202 L241.5,42 L61.5,42 Z", "b"], ["t", 151.5, 22, "9 × 8 = 72", "b", 24]]}],
+    ["The height cuts the picture into 2 parts. In each part, the triangle fills half.", {"k": "own", "marks": [["path", "M61.5,202 L241.5,202 L241.5,42 L61.5,42 Z", "b"], ["line", 181.5, 202, 181.5, 42, "b"], ["t", 151.5, 22, "9 × 8 = 72", "b", 24]]}],
+    ["So find half of the rectangle. Write the area in square m.", [{"k": "own", "marks": [["path", "M61.5,202 L241.5,202 L241.5,42 L61.5,42 Z", "b"]], "h": 170}, {"k": "eq", "rows": ["9 × 8 ÷ 2 = ? square m"]}]]
+   ]
+  },
+  "fill": ["36"]
+ },
+ "youdo-2": {
+  "goal": "We find: the base and the height of the triangle.",
+  "steps": [
+   "The base and the height meet at a square corner.",
+   "The 5 cm side is slanted. It is not the height.",
+   "So the base is 8 cm and the height is 3 cm."
+  ],
+  "why": "The height goes straight up from the base, not along the slanted side.",
+  "say": [
+   "Find the square corner.",
+   "The base is 8 centimeters.",
+   "The height is 3 centimeters."
+  ],
+  "answer": "The base is 8 cm and the height is 3 cm.",
+  "pic": {
+   "fp": "1tnnfi1",
+   "make": [
+    ["Draw the triangle on 1 cm grid paper. Fold a paper to make a square corner.", {"k": "grid", "x": [0, 12], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [2, 3]], "c": "b"}, {"p": [[9, 0], [11, 0], [11, 1.4], [9, 1.4]], "c": "y"}], "arrows": [[0, 0, 8, 0, "8 cm"]]}],
+    ["Stand the paper corner on the bottom side. Slide it until its edge touches the top point.", {"k": "grid", "x": [0, 8], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [2, 3]], "c": "b"}, {"p": [[2, 0], [4, 0], [4, 1.4], [2, 1.4]], "c": "y"}], "arrows": [[2, 0, 2, 3]]}],
+    ["Try the corner at the slanted side. It leans away. There is no square corner here.", {"k": "grid", "x": [0, 8], "y": [0, 3], "noax": true, "polys": [{"p": [[0, 0], [8, 0], [2, 3]], "c": "b"}, {"p": [[6, 0], [8, 0], [8, 1.4], [6, 1.4]], "c": "y"}], "arrows": [[8, 0, 2, 3]]}]
+   ],
+   "see": [
+    ["Look at the bottom side. The triangle stands on it. This is the base.", {"k": "own", "marks": [["line", 78, 132, 318, 132, "r"]]}],
+    ["The height goes straight up from the base to the top. Find the square corner.", {"k": "own", "marks": [["line", 78, 132, 318, 132, "r"], ["line", 138, 132, 138, 42, "r"], ["ring", 131, 115, 28, 24]]}],
+    ["The 5 cm side is slanted. It is not the height. Cross it out.", {"k": "own", "marks": [["line", 78, 132, 318, 132, "r"], ["line", 138, 132, 138, 42, "r"], ["x", 218, 38, 56, 32]]}],
+    ["So read the numbers on the 2 red lines. Write the base and the height.", {"k": "own", "marks": [["line", 78, 132, 318, 132, "r"], ["line", 138, 132, 138, 42, "r"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 4 cm. The height is 6 cm. It is outside.",
+   "The rectangle is 4 × 6 = 24.",
+   "So 24 ÷ 2 = 12. The area of the triangle is 12 square cm."
+  ],
+  "why": "The height can be outside. It must make a square corner with the line of the base.",
+  "say": [
+   "The height is outside.",
+   "4 times 6 is 24.",
+   "Half of 24 is 12."
+  ],
+  "answer": "4 × 6 ÷ 2 = 12 square cm.",
+  "pic": {
+   "fp": "5ju9f7",
+   "make": [
+    ["Cut 2 equal triangles from 1 cm grid paper. Base 4 squares, top point 6 squares up.", {"k": "grid", "x": [0, 15], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [7, 6]], "c": "y"}, {"p": [[8, 0], [12, 0], [15, 6]], "c": "b"}], "arrows": [[0, 0, 4, 0, "4 cm"], [8, 0, 12, 0, "4 cm"], [7, 0, 7, 6, "6 cm"]]}],
+    ["Turn the second triangle around. Join the 2 long sides.", {"k": "grid", "x": [0, 7], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [7, 6]], "c": "y"}, {"p": [[0, 0], [7, 6], [3, 6]], "c": "b"}], "arrows": [[0, 0, 4, 0, "4 cm"]]}],
+    ["Cut off the green piece, straight down. Slide it to the other side.", {"k": "grid", "x": [0, 7], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [3, 0], [3, 6]], "c": "g", "dash": true}, {"p": [[3, 0], [4, 0], [7, 6], [3, 6]], "c": "w"}, {"p": [[4, 0], [7, 0], [7, 6]], "c": "g"}], "arrows": [[1.8, 1.2, 5.8, 1.2]]}],
+    ["Now it is a rectangle, 4 by 6. The 2 triangles fill it.", {"k": "grid", "x": [0, 7], "y": [0, 6], "noax": true, "polys": [{"p": [[3, 0], [7, 0], [7, 6], [3, 6]], "c": "w"}], "arrows": [[3, 0, 7, 0, "4 cm"], [3, 0, 3, 6, "6 cm"]]}]
+   ],
+   "see": [
+    ["Find the base. The triangle stands on the 4 cm side.", {"k": "own", "marks": [["line", 78, 198, 182, 198, "r"], ["ring", 86, 205, 90, 38], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26]], "crop": [30, 24, 330, 226]}],
+    ["Go on along the base. The dashed height, 6 cm, is outside. It still makes a square corner.", {"k": "own", "marks": [["line", 78, 198, 260, 198, "r"], ["line", 260, 198, 260, 42, "r"], ["ring", 236, 174, 32, 32], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26]], "crop": [30, 24, 330, 226]}],
+    ["Add a second equal triangle. Both triangles together have base 4 cm and height 6 cm.", {"k": "own", "marks": [["path", "M78,198 L182,198 L260,42 L156,42 Z", "b"], ["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26]], "crop": [30, 24, 330, 226]}],
+    ["The blue rectangle has the same base and height. 4 × 6 = ?", {"k": "own", "marks": [["path", "M156,198 L260,198 L260,42 L156,42 Z", "b"], ["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26], ["t", 92, 60, "4 × 6 = ?", "b", 20]], "crop": [30, 24, 330, 226]}],
+    ["4 × 6 = 24. The rectangle is 24 square cm. This is 2 triangles.", {"k": "own", "marks": [["path", "M156,198 L260,198 L260,42 L156,42 Z", "b"], ["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26], ["t", 92, 60, "4 × 6 = 24", "b", 20]], "crop": [30, 24, 330, 226]}],
+    ["So find half of 24. Write the area of 1 triangle.", [{"k": "own", "marks": [["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 320, 144, "6 cm", "n", 26]], "h": 170, "crop": [30, 24, 330, 226]}, {"k": "eq", "rows": ["4 × 6 ÷ 2 = ? square cm"]}]]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "exit-0": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 8 cm. The height is 6 cm. The dashed line is the height.",
+   "Draw the rectangle around it: 8 × 6 = 48.",
+   "The triangle is half of the rectangle: 48 ÷ 2.",
+   "So 8 × 6 ÷ 2 = 24. The area is 24 square cm."
+  ],
+  "why": "A triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "8 × 6 is the rectangle.",
+   "Half of it is the triangle.",
+   "The area is 24 square cm."
+  ],
+  "answer": "8 × 6 ÷ 2 = 24. Area = 24 square cm.",
+  "keep": [{"k": "own"}, [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "", ""], "cut": [[0, 0, 3, 6], [3, 6, 8, 0], [3, 6, 3, 0]], "c": "o"}]}, {"k": "eq", "rows": ["8 × 6 = 48"]}], [{"k": "own"}, {"k": "eq", "rows": ["48 ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 × 6 ÷ 2 = 24"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The triangle has a base of 5 cm and a height of 4 cm.",
+   "Draw a rectangle around it. The rectangle is 5 × 4 = 20 square cm.",
+   "The triangle is half of the rectangle. Work out 20 ÷ 2.",
+   "So 20 ÷ 2 = 10. The area is 10 square cm."
+  ],
+  "why": "A triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "Base times height, then half.",
+   "5 × 4 = 20.",
+   "20 ÷ 2 = 10."
+  ],
+  "answer": "The area is 10 square cm.",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3, 4]], "sides": ["5 cm", "", ""], "cut": [[3, 0, 3, 4]]}]}, {"k": "gk", "p": [["t", "base 5 cm, red line: height 4 cm", "k", 28]]}], [{"k": "grid", "x": [0, 5], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "c": "y"}, {"p": [[0, 0], [5, 0], [3, 4]], "c": "b"}], "arrows": []}, {"k": "gk", "p": [["eq", "5 × 4 = 20 square cm", 38]]}], [{"k": "grid", "x": [0, 5], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "c": "y"}, {"p": [[0, 0], [5, 0], [3, 4]], "c": "b"}], "arrows": []}, {"k": "gk", "p": [["eq", "20 ÷ 2 = [?]", 38]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3, 4]], "sides": ["5 cm", "", ""], "cut": [[3, 0, 3, 4]]}]}, {"k": "gk", "p": [["eq", "20 ÷ 2 = {b:10} square cm", 38]]}]]
+ }
+}

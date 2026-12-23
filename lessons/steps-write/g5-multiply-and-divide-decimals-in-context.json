@@ -1,0 +1,511 @@
+{
+ "warm-3": {
+  "goal": "We find: 2/5 of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "Find 1 part: 30 ÷ 5 = 6.",
+   "2/5 is 2 parts: 2 × 6 = 12.",
+   "So 2/5 of 30 is 12."
+  ],
+  "why": "1 part is 6, and 2/5 is 2 parts: 2 × 6 = 12.",
+  "say": [
+   "1 part: 30 ÷ 5 = 6.",
+   "2 parts: 2 × 6 = 12.",
+   "2/5 of 30 is 12."
+  ],
+  "answer": "2/5 of 30 is 12."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 0.3 × 6 = ?",
+  "steps": [
+   "0.3 is 3 tenths. 0.3 × 6 is 6 groups of 3 tenths.",
+   "3 × 6 = 18. That is 18 tenths.",
+   "Write 18 tenths as a decimal. Exchange 10 tenths for 1 one.",
+   "So 0.3 × 6 = 1.8."
+  ],
+  "why": "3 tenths × 6 is 18 tenths, and 10 tenths make 1 one.",
+  "say": [
+   "0.3 is 3 tenths.",
+   "3 × 6 is 18 tenths.",
+   "0.3 × 6 = 1.8."
+  ],
+  "answer": "0.3 × 6 = 1.8.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["tbl", [["", "", "Answer"], ["3", "× 6", "18"], ["0.3", "× 6", "1.8"]], {"hl": [[2, 2]]}], ["t", "18 ÷ 10 = 1.8", "k", 28], ["eq", "0.3 × 6 = {b:1.8}", 38]]}]
+ },
+ "pre-1": {
+  "goal": "We find: 8.4 ÷ 4 = ?",
+  "steps": [
+   "Write 4 outside and 8.4 inside. Put the decimal point on top, over the point inside.",
+   "Ones: 8 ÷ 4 = 2.",
+   "Tenths: 4 ÷ 4 = 1.",
+   "So 8.4 ÷ 4 = 2.1."
+  ],
+  "why": "Check: 2.1 × 4 = 8.4.",
+  "say": [
+   "I share the ones first.",
+   "Then I share the tenths.",
+   "8.4 ÷ 4 = 2.1."
+  ],
+  "answer": "8.4 ÷ 4 = 2.1.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["8", "4"], ["2", "1"]], {"names": ["8.4", "÷ 4"], "pt": 0}], ["eq", "8.4 ÷ 4 = {b:2.1}", 38]]}]
+ },
+ "wedo-0": {
+  "goal": "We find: the mass of one marble. 3 marbles have a total mass of 12.6 g.",
+  "steps": [
+   "Read the story two times. Circle 3 and 12.6.",
+   "Draw a bar: 12.6 g in 3 equal parts. 1 part is missing: divide.",
+   "Write 3 outside and 12.6 inside. Put the decimal point on top, over the point inside.",
+   "1 ten will not share into 3. Ones: 12 ÷ 3 = 4.",
+   "Tenths: 6 ÷ 3 = 2.",
+   "So 12.6 ÷ 3 = 4.2. One marble has a mass of 4.2 g."
+  ],
+  "why": "We know the whole and one part is missing, so we divide. Check: 4.2 × 3 = 12.6.",
+  "say": [
+   "One part is missing.",
+   "I divide 12.6 by 3.",
+   "One marble is 4.2 g."
+  ],
+  "answer": "12.6 ÷ 3 = 4.2. One marble has a mass of 4.2 g.",
+  "keep": [-1, -1, -1, -1, -1, {"k": "gk", "p": [["bar", [["", [[4.2, "4.2 g", "y"], [4.2, "4.2 g", "y"], [4.2, "4.2 g", "y"]]]], {"top": "12.6 g"}], ["eq", "12.6 ÷ 3 = {b:4.2}", 38]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: the length of 8 tables in a row. Each is 0.7 m.",
+  "steps": [
+   "Read the story two times. Circle 0.7 and 8.",
+   "Draw a bar: 8 equal parts. Each part is 0.7 m. The whole is missing: multiply.",
+   "0.7 is 7 tenths. 0.7 × 8 is 8 groups of 7 tenths.",
+   "7 × 8 = 56. That is 56 tenths.",
+   "Write 56 tenths as a decimal: move each digit 1 place right.",
+   "So 0.7 × 8 = 5.6. The length is 5.6 m."
+  ],
+  "why": "We know one part and the whole is missing, so we multiply. 7 × 8 = 56, and the answer is in tenths.",
+  "say": [
+   "The whole is missing.",
+   "7 tenths × 8 = 56 tenths.",
+   "The length is 5.6 m."
+  ],
+  "answer": "0.7 × 8 = 5.6. The length is 5.6 m.",
+  "keep": [1, 3, 4, {"k": "eq", "rows": [["7 × 8 = 56", "56 tenths"]]}, {"k": "pv", "cols": "T O . t", "rows": ["56", ["÷ 10", "?.?"]], "move": [0, 1]}, [{"k": "bar", "rows": [{"n": [8, 1, "0.7", "b"], "top": "5.6 m"}]}, {"k": "eq", "rows": ["0.7 × 8 = 5.6"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: the mass of 6 cakes. Each cake is 0.3 kg.",
+  "steps": [
+   "Read the story two times. Circle 0.3 and 6.",
+   "Draw a bar: 6 equal parts. Each part is 0.3 kg. The whole is missing: multiply.",
+   "0.3 is 3 tenths. 0.3 × 6 is 6 groups of 3 tenths.",
+   "3 × 6 = 18. That is 18 tenths.",
+   "Write 18 tenths as a decimal: move each digit 1 place right.",
+   "So 0.3 × 6 = 1.8. The mass is 1.8 kg."
+  ],
+  "why": "We know one part and the whole is missing, so we multiply. 3 × 6 = 18, and the answer is in tenths.",
+  "say": [
+   "The whole is missing.",
+   "3 tenths × 6 = 18 tenths.",
+   "The mass is 1.8 kg."
+  ],
+  "answer": "0.3 × 6 = 1.8. The mass is 1.8 kg.",
+  "keep": [1, 3, 4, {"k": "eq", "rows": [["3 × 6 = 18", "18 tenths"]]}, {"k": "pv", "cols": "T O . t", "rows": ["18", ["÷ 10", "?.?"]], "move": [0, 1]}, [{"k": "bar", "rows": [{"n": [6, 1, "0.3", "b"], "top": "1.8 kg"}]}, {"k": "eq", "rows": ["0.3 × 6 = 1.8"]}]]
+ },
+ "youdo-1": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "0.12 × 9: 12 × 9 = 108 hundredths = 1.08. True.",
+   "9.6 ÷ 4: 96 ÷ 4 = 24 tenths = 2.4. True.",
+   "0.7 × 8: 7 × 8 = 56 tenths = 5.6, not 0.56. False.",
+   "So 0.12 × 9: True. 9.6 ÷ 4: True. 0.7 × 8: False."
+  ],
+  "why": "Use the whole-number fact, then keep the place value.",
+  "say": [
+   "Line 1 true. Line 2 true.",
+   "56 tenths is 5.6.",
+   "Line 3 false."
+  ],
+  "answer": "True. True. False (0.7 × 8 = 5.6).",
+  "pic": {
+   "fp": "r1s540",
+   "make": [
+    ["Make 0.12 nine times. That is 9 tenths and 18 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 9, "h": 18}]}],
+    ["Exchange 10 hundredths for 1 tenth. Now there are 10 tenths. Exchange them for 1 one. Read the number.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 1, "h": 8}]}],
+    ["Share 9.6 into 4 rows. 2 ones each. 1 one is left: exchange it for 10 tenths. Share 16 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 4}, {"O": 2, "t": 4}, {"O": 2, "t": 4}, {"O": 2, "t": 4}]}],
+    ["Put 7 tenths in each of 8 rows. Every 10 tenths make 1 one. How many ones?", {"k": "arr", "r": 8, "c": 7, "side": "8", "top": "7 tenths"}]
+   ],
+   "see": [
+    ["9 jumps of 0.12 on the line. Where do we land?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.12, "fmt": "d2", "jumps": [[0.0, 0.12], [0.12, 0.24], [0.24, 0.36], [0.36, 0.48], [0.48, 0.6], [0.6, 0.72], [0.72, 0.84], [0.84, 0.96], [0.96, 1.08]], "ring": [1.08]}],
+    ["9.6 is a bar. Cut it into 4 equal parts. 96 tenths ÷ 4 = 24 tenths.", {"k": "bar", "rows": [{"n": [4, 2.4, "2.4", "w"], "top": "9.6"}]}],
+    ["8 jumps of 0.7. 56 tenths is 5 ones and 6 tenths.", {"k": "line", "lo": 0, "hi": 6.3, "step": 0.7, "jumps": [[0.0, 0.7], [0.7, 1.4], [1.4, 2.1], [2.1, 2.8], [2.8, 3.5], [3.5, 4.2], [4.2, 4.9], [4.9, 5.6]], "ring": [5.6]}],
+    ["So look at each row. Same number: True. Different number: False.", {"k": "tab", "head": ["Card says", "Picture shows", "True or False"], "rows": [["0.12 × 9 = 1.08", "1.08", "?"], ["9.6 ÷ 4 = 2.4", "2.4", "?"], ["0.7 × 8 = 0.56", "5.6", "?"]]}]
+   ]
+  },
+  "fill": ["✓", "✓", "✗"]
+ },
+ "warm-2": {
+  "goal": "We find: 3,456 × 3.",
+  "steps": [
+   "Write 3,456 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 5 × 3 = 15. Add 1: 16. Write 6, exchange 1 hundred.",
+   "Hundreds: 4 × 3 = 12. Add 1: 13. Write 3, exchange 1 thousand.",
+   "Thousands: 3 × 3 = 9. Add 1: 10.",
+   "So 3,456 × 3 = 10,368."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "3,456 × 3 = 10,368."
+ },
+ "ido-0": {
+  "goal": "We find: the mass of 7 bananas.",
+  "steps": [
+   "Read the story two times. Circle 0.18 and 7.",
+   "Draw a bar: 7 equal parts. Each part is 0.18 kg. The whole is missing: multiply.",
+   "Write 0.18. Write 7 under the last digit. Hundredths: 8 × 7 = 56. Write 6. Exchange 50 hundredths for 5 tenths.",
+   "Tenths: 1 × 7 = 7. Add the 5 tenths: 12. Write 2. Exchange 10 tenths for 1 one.",
+   "Ones: 0 × 7 = 0. Add the 1 one. Put the point in the answer, under the other point.",
+   "So 7 bananas have a mass of 1.26 kg."
+  ],
+  "why": "We know one part and the whole is missing, so we multiply.",
+  "say": [
+   "The whole is missing.",
+   "I multiply 0.18 by 7.",
+   "The mass is 1.26 kg."
+  ],
+  "answer": "0.18 kg × 7 = 1.26 kg. The mass of 7 bananas is 1.26 kg.",
+  "keep": [1, 2, {"k": "tab", "head": ["", "O", "t", "h"], "rows": [["", "0 .", "1", "8"], ["×", "", "", "7"], ["small digits", "", "5", ""], ["answer", "?", "?", "6"]], "hc": [3]}, {"k": "tab", "head": ["", "O", "t", "h"], "rows": [["", "0 .", "1", "8"], ["×", "", "", "7"], ["small digits", "1", "5", ""], ["answer", "?", "2", "6"]], "hc": [2]}, {"k": "tab", "head": ["", "O", "t", "h"], "rows": [["", "0 .", "1", "8"], ["×", "", "", "7"], ["small digits", "1", "5", ""], ["answer", "1 .", "2", "6"]], "hc": [1]}, -1]
+ },
+ "ido-1": {
+  "goal": "We find: how much Rashid got each time.",
+  "steps": [
+   "Read the story two times. Circle 7 and 29.40.",
+   "Draw a bar: QR 29.40 in 7 equal parts. 1 part is missing: divide.",
+   "Write 7 outside and 29.40 inside. Put the decimal point on top. 2 tens will not share into 7. Look at 29 ones.",
+   "Ones: 29 ÷ 7 = 4 r 1. Exchange the 1 one left for 10 tenths: 10 + 4 = 14 tenths.",
+   "Tenths: 14 ÷ 7 = 2. There are no hundredths: write 0.",
+   "So Rashid got QR 4.20 each time."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is missing.",
+   "I divide 29.40 by 7.",
+   "Rashid got QR 4.20."
+  ],
+  "answer": "QR 29.40 ÷ 7 = QR 4.20. Rashid got QR 4.20 each time.",
+  "keep": [1, 3, 6, {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "4", ".", "?", "?"], ["7 )", "2", "9", ".", "14", "0"]], "first": true}, {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "4", ".", "2", "0"], ["7 )", "2", "9", ".", "14", "0"]], "first": true}, [{"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "4", ".", "2", "0"], ["7 )", "2", "9", ".", "14", "0"]], "first": true}, {"k": "eq", "rows": ["QR 29.40 ÷ 7 = QR 4.20"]}]]
+ },
+ "exit-0": {
+  "goal": "We find: the length of one rod.",
+  "steps": [
+   "Read the story two times. Circle 7 and 0.84.",
+   "Draw a bar: 0.84 m in 7 equal parts. 1 part is missing: divide.",
+   "Write 7 outside and 0.84 inside. Put the decimal point on top, over the point inside.",
+   "There are no ones: write 0 on top. Tenths: 8 ÷ 7 = 1 r 1.",
+   "Exchange the 1 tenth left for 10 hundredths: 10 + 4 = 14. Hundredths: 14 ÷ 7 = 2.",
+   "So 0.84 ÷ 7 = 0.12. One rod is 0.12 m long."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is missing.",
+   "I divide 0.84 by 7.",
+   "One rod is 0.12 m."
+  ],
+  "answer": "0.84 m ÷ 7 = 0.12 m. One rod is 0.12 m long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["7 rods", "0.84 m"], "q": "How long is one rod?"}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "0.84 m"}]}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "", ".", "", ""], ["7 )", "0", ".", "8", "4"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "0", ".", "1", ""], ["7 )", "0", ".", "8", "¹4"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "0", ".", "1", "2"], ["7 )", "0", ".", "8", "¹4"]], "first": true}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"], [1, "0.12", "b"]], "top": "0.84 m"}]}, {"k": "gk", "p": [["eq", "0.84 ÷ 7 = {b:0.12}", 36], ["eq", "one rod = {b:0.12 m}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 5 × QR 1.09 = ?",
+  "steps": [
+   "Draw a bar model with 5 equal parts. Each part is QR 1.09.",
+   "Multiply the riyals: 5 × QR 1 = QR 5.",
+   "Multiply the dirhams: 5 × 9 dh = 45 dh.",
+   "So 5 bottles cost QR 5 and 45 dh. With a point, that is QR 5.45."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "5 equal parts.",
+   "Multiply riyals, then dirhams.",
+   "QR 5.45."
+  ],
+  "answer": "QR 5.45",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 bottle", "1", "9"], ["5 bottles", "5", "?"]], "first": true, "hc": [1]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 bottle", "1", "9"], ["5 bottles", "5", "45"]], "first": true, "hc": [2]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"], [1, "QR 1.09", "g"]], "top": "QR 5.45"}]}, {"k": "gk", "p": [["eq", "5 × QR 1.09 = {b:QR 5.45}", 36]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: how much Hamad saved each week.",
+  "steps": [
+   "Read the story two times. Circle 5 and 16.65.",
+   "Draw a bar: QR 16.65 in 5 equal parts. 1 part is missing: divide.",
+   "Write 5 outside and 16.65 inside. Put the decimal point on top. 1 ten will not share into 5. Look at 16 ones.",
+   "Ones: 16 ÷ 5 = 3 r 1. Exchange the 1 one left for 10 tenths: 10 + 6 = 16 tenths.",
+   "Tenths: 16 ÷ 5 = 3 r 1. Exchange the 1 tenth left: 10 + 5 = 15 hundredths. Hundredths: 15 ÷ 5 = 3.",
+   "So Hamad saved QR 3.33 each week."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is missing.",
+   "I divide 16.65 by 5.",
+   "Hamad saved QR 3.33."
+  ],
+  "answer": "QR 16.65 ÷ 5 = QR 3.33. Hamad saved QR 3.33 each week.",
+  "keep": [1, 3, 6, {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "3", ".", "?", "?"], ["5 )", "1", "6", ".", "16", "5"]], "first": true}, {"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "3", ".", "3", "3"], ["5 )", "1", "6", ".", "16", "15"]], "first": true}, [{"k": "tab", "head": ["", "T", "O", ".", "t", "h"], "rows": [["answer", "", "3", ".", "3", "3"], ["5 )", "1", "6", ".", "16", "15"]], "first": true}, {"k": "eq", "rows": ["QR 16.65 ÷ 5 = QR 3.33"]}]]
+ },
+ "wedo-2": {
+  "goal": "We find: 5 × QR 3.29, then the change from QR 20.",
+  "steps": [
+   "Draw a bar model. The whole is QR 20, the money paid.",
+   "Riyals: 5 × QR 3 = QR 15. Dirhams: 5 × 29 dh = 145 dh.",
+   "Exchange 100 dh for QR 1. The cost is QR 16.45.",
+   "Count up. Jump from QR 16.45 to QR 17: 55 dh.",
+   "Jump from QR 17 to QR 20: QR 3.",
+   "So the jumps make QR 3 and 55 dh. Saad gets QR 3.55 change."
+  ],
+  "why": "First we find the total cost. Then we count up to the money paid.",
+  "say": [
+   "5 comics cost QR 16.45.",
+   "Count up to QR 20.",
+   "The change is QR 3.55."
+  ],
+  "answer": "QR 16.45; QR 3.55",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"], [1, "QR 3", "b"]], "top": "QR 15"}, {"parts": [[1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"], [1, "29 dh", "g"]], "top": "145 dh"}], "fit": true}, [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "g"], [45, "45 dh", "b"]], "top": "145 dh"}, {"parts": [[100, "QR 1", "y"], [45, "45 dh", "b"]]}]}, {"k": "eq", "rows": ["QR 15 + QR 1 + 45 dh = QR 16.45"]}], {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"]]}, {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 16.45", "QR 17", "QR 20"], "jumps": [[0, 1, "55 dh"], [1, 2, "QR 3"], [0, 2, "QR 3.55", "b"]]}],
+  "makePics": [-1, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "QR 3.29"}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "29 dh"}, {"k": "gk", "p": [["mon", ["n10", "n5", "n1", "c25", "c10", "c10"], {}], ["t", "100 dh → QR 1", "g", 30]]}, {"k": "open", "stops": ["QR 16.45", "QR 20"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50", "c5"], {}], ["t", "QR 16.45 → QR 17", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c5", "n1", "n1", "n1"], {}], ["t", "QR 16.45 → QR 20", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c5", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
+ },
+ "pre-2": {
+  "goal": "We decide: × or ÷.",
+  "steps": [
+   "Each bag is 0.3 kg. There are 5 equal bags.",
+   "The whole is not known.",
+   "So we multiply: 5 × 0.3."
+  ],
+  "why": "We multiply to find the whole of equal parts.",
+  "say": [
+   "5 equal parts of 0.3.",
+   "The whole is not known.",
+   "We multiply."
+  ],
+  "answer": "We use ×, because the whole is not known.",
+  "pic": {
+   "fp": "1dw96np",
+   "see": [
+    ["Read the story two times. Circle 5 bags and 0.3 kg.", {"k": "story", "nums": ["5 bags", "0.3 kg"], "q": "Find the total: × or ÷?"}],
+    ["Draw 5 equal parts of 0.3. The whole is not known.", {"k": "bar", "rows": [{"n": [5, 0.3, "0.3"], "top": "?"}]}],
+    ["So write the sign. We know each part. We put 5 equal parts together.", [{"k": "bar", "rows": [{"n": [5, 0.3, "0.3"], "top": "?"}]}, {"k": "eq", "rows": ["5 ? 0.3 = total"]}]]
+   ]
+  },
+  "fill": ["total", "×"]
+ },
+ "warm-1": {
+  "goal": "We find: the prime numbers.",
+  "steps": [
+   "A prime number has exactly 2 factors: 1 and itself.",
+   "15 = 3 × 5. Not prime.",
+   "21 = 3 × 7. Not prime.",
+   "The other 2 numbers make only 1 row.",
+   "So circle 17 and 23."
+  ],
+  "why": "A prime number makes only 1 row.",
+  "say": [
+   "15 is 3 × 5.",
+   "21 is 3 × 7.",
+   "17 and 23 are prime."
+  ],
+  "answer": "17 and 23 are prime.",
+  "pic": {
+   "fp": "1yepezf",
+   "see": [
+    ["Put 15 dots and 21 dots in equal rows. Each one makes 3 equal rows.", [{"k": "arr", "r": 3, "c": 5}, {"k": "arr", "r": 3, "c": 7, "c1": "b"}]],
+    ["Try 17 dots and 23 dots in rows of 2, 3 and 4. The last row is never full.", [{"k": "arr", "r": 5, "c": 4, "on": 17}, {"k": "arr", "r": 6, "c": 4, "on": 23, "c1": "b"}]],
+    ["So circle the numbers that make only 1 row. They are prime.", {"k": "cards", "items": [["15", "3 rows of 5"], ["17", "?"], ["21", "3 rows of 7"], ["23", "?"]]}]
+   ]
+  },
+  "fill": ["prime", "prime"]
+ },
+ "youdo-5": {
+  "goal": "We find: the price of one can.",
+  "steps": [
+   "Shop A: 23.40 ÷ 5 = 4.68. One can is QR 4.68.",
+   "Shop B: 14.01 ÷ 3 = 4.67. One can is QR 4.67.",
+   "Mark both prices on a number line. The smaller price is on the left.",
+   "So 4.67 < 4.68. Shop B is cheaper for one can."
+  ],
+  "why": "Find the price of one can. Then we can compare.",
+  "say": [
+   "Find one can at each shop.",
+   "Compare QR 4.68 and QR 4.67.",
+   "Shop B is cheaper."
+  ],
+  "answer": "A: one can is QR 4.68. B: one can is QR 4.67. Shop B is cheaper.",
+  "pic": {
+   "fp": "1u68ge",
+   "make": [
+    ["Shop A: take QR 23.40. Make 5 piles, one for each can.", {"k": "money", "items": ["QR 10", "QR 10", "QR 1", "QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}],
+    ["Put QR 4 in each pile. QR 3.40 is left: 340 dirhams. Put 68 dirhams in each pile.", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "4 + 0.68", "names": "1 can"}],
+    ["Shop B: share QR 14.01 into 3 piles. QR 4 each. QR 2.01 is left. 67 dirhams each.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "4 + 0.67", "names": "1 can"}],
+    ["Take one pile from each shop. Which pile is smaller?", {"k": "cards", "items": [["4 + 0.68", "Shop A"], ["4 + 0.67", "Shop B"]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle the cans and the prices.", {"k": "story", "nums": ["5 cans", "QR 23.40", "3 cans", "QR 14.01"], "q": "Which shop is cheaper for one can?"}],
+    ["Draw a bar for each shop. One part is one can.", {"k": "bar", "rows": [{"lab": "A", "n": [5, 4.68, "", "o"], "top": "QR 23.40"}, {"lab": "B", "n": [3, 4.67, "", "g"], "top": "QR 14.01"}]}],
+    ["Shop A: QR 23.40 ÷ 5 = QR 4.68 for one can.", {"k": "bar", "rows": [{"lab": "A", "n": [5, 4.68, "4.68", "o"], "top": "QR 23.40"}, {"lab": "B", "n": [3, 4.67, "", "g"], "top": "QR 14.01"}]}],
+    ["Shop B: QR 14.01 ÷ 3 = QR 4.67 for one can.", {"k": "bar", "rows": [{"lab": "A", "n": [5, 4.68, "4.68", "o"], "top": "QR 23.40"}, {"lab": "B", "n": [3, 4.67, "4.67", "g"], "top": "QR 14.01"}]}],
+    ["So write the shop with the smaller price.", {"k": "line", "lo": 4.64, "hi": 4.7, "step": 0.01, "fmt": "d2", "pts": [[4.68, "Shop A"], [4.67, "Shop B", "g"]]}]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the profit on each key ring.",
+  "steps": [
+   "Cost of 1: 2.32 ÷ 8 = 0.29. It is QR 0.29.",
+   "Price of 1: 3.20 ÷ 5 = 0.64. It is QR 0.64.",
+   "Profit is the price take away the cost.",
+   "So 0.64 − 0.29 = 0.35. The profit is QR 0.35."
+  ],
+  "why": "The price is more than the cost. The extra money is the profit.",
+  "say": [
+   "Find the cost of 1.",
+   "Find the price of 1.",
+   "Subtract to find the profit."
+  ],
+  "answer": "The cost is QR 0.29, the price is QR 0.64 and the profit is QR 0.35.",
+  "pic": {
+   "fp": "pufp50",
+   "make": [
+    ["Cost: share QR 2.32 into 8 piles. Each pile gets 29 dirhams.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "29 dh", "names": "1 key ring"}],
+    ["Price: share QR 3.20 into 5 piles. Each pile gets 64 dirhams.", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "64 dh", "names": "1 key ring"}],
+    ["Take 64 dirhams, the price of 1. Take away 29 dirhams, the cost of 1. Count what is left.", {"k": "money", "items": ["25 dh", "10 dh", "25 dh", "1 dh", "1 dh", "1 dh", "1 dh"], "x": 5}]
+   ],
+   "see": [
+    ["Read the story two times. Circle the 4 numbers.", {"k": "story", "nums": ["QR 2.32", "8 key rings", "boxes of 5", "QR 3.20"], "q": "How much profit is made on each key ring?"}],
+    ["The cost of 8 key rings is QR 2.32. One part is the cost of 1: 2.32 ÷ 8 = 0.29.", {"k": "bar", "rows": [{"lab": "Cost", "n": [8, 0.29, "0.29", "o"], "top": "QR 2.32"}]}],
+    ["The price of 5 key rings is QR 3.20. One part is the price of 1: 3.20 ÷ 5 = 0.64.", {"k": "bar", "rows": [{"lab": "Cost", "n": [8, 0.29, "0.29", "o"], "top": "QR 2.32"}, {"lab": "Price", "n": [5, 0.64, "0.64", "g"], "top": "QR 3.20"}]}],
+    ["Take 1 part from each bar. The gap is the profit.", {"k": "bar", "rows": [{"lab": "Price", "parts": [[0.64, "QR 0.64", "g"]]}, {"lab": "Cost", "parts": [[0.29, "QR 0.29", "o"], [0.35, "?", "w", "d"]]}]}],
+    ["So take the cost of 1 away from the price of 1.", [{"k": "bar", "rows": [{"lab": "Price", "parts": [[0.64, "QR 0.64", "g"]]}, {"lab": "Cost", "parts": [[0.29, "QR 0.29", "o"], [0.35, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["0.64 − 0.29 = ?"]}]]
+   ]
+  },
+  "fill": ["0.35", "0.35"]
+ },
+ "ido-2": {
+  "goal": "We find: how much more the box costs than the bar.",
+  "steps": [
+   "Box and bar: 4 + 1 = 5 equal parts.",
+   "1 part: 7.55 ÷ 5 = 1.51.",
+   "The box has 3 more parts than the bar: 4 − 1 = 3.",
+   "So 3 × 1.51 = 4.53. The box costs QR 4.53 more."
+  ],
+  "why": "All the parts are equal, so we find 1 part first.",
+  "say": [
+   "5 parts are QR 7.55.",
+   "1 part is QR 1.51.",
+   "The box has 3 more parts."
+  ],
+  "answer": "1 part = QR 1.51. The box costs QR 4.53 more than the bar.",
+  "pic": {
+   "fp": "1qs20be",
+   "make": [
+    ["Show QR 7.55 with counters: 7 ones, 5 tenths, 5 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 5, "h": 5}]}],
+    ["Put out 5 cups: 4 for the box, 1 for the bar. Share the 7 ones. How many in each cup? How many are left?", [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 5, "h": 5}]}, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "QR ?", "names": ["box", "box", "box", "box", "bar"]}]],
+    ["1 one is in each cup and 2 are left. Exchange the 2 ones for 20 tenths. 25 tenths ÷ 5 = ?", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 25, "h": 5}], "add": {"t": 20}}],
+    ["5 tenths go in each cup. Share the 5 hundredths too. How much is in each cup?", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "QR 1.5?", "names": ["box", "box", "box", "box", "bar"]}],
+    ["Take 1 box cup and the bar cup away. How many box cups are left? Count that money.", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "?", "names": ["box", "box", "box", "box", "bar"], "ring": [1, 2, 3]}]
+   ],
+   "see": [
+    ["Look at the bars. The box is 4 equal parts. The chocolate bar is 1 part.", {"k": "own", "marks": []}],
+    ["Together they cost QR 7.55. How many equal parts are there in all?", {"k": "own", "marks": [["t", 300, 101, "? parts = QR 7.55", "r", 28]]}],
+    ["There are 5 equal parts. How much is 1 part? 7.55 ÷ 5 = ?", [{"k": "own", "marks": [["t", 300, 101, "5 parts = QR 7.55", "r", 28]], "h": 200}, {"k": "eq", "rows": ["7.55 ÷ 5 = ?"]}]],
+    ["1 part is QR 1.51. Look at the box and the bar. Where does the box have more?", {"k": "own", "marks": [["t", 120, 33, "1.51", "k", 24], ["t", 200, 33, "1.51", "k", 24], ["t", 280, 33, "1.51", "k", 24], ["t", 360, 33, "1.51", "k", 24], ["t", 120, 101, "1.51", "k", 24]]}],
+    ["The red parts are the extra parts of the box. How many are there?", {"k": "own", "marks": [["t", 120, 33, "1.51", "k", 24], ["t", 200, 33, "1.51", "k", 24], ["t", 280, 33, "1.51", "k", 24], ["t", 360, 33, "1.51", "k", 24], ["t", 120, 101, "1.51", "k", 24], ["path", "M160,8 H400 V58 H160 Z", "r"]]}],
+    ["So multiply 1 part by the number of red parts. Write how much more the box costs.", [{"k": "own", "marks": [["t", 120, 33, "1.51", "k", 24], ["t", 200, 33, "1.51", "k", 24], ["t", 280, 33, "1.51", "k", 24], ["t", 360, 33, "1.51", "k", 24], ["t", 120, 101, "1.51", "k", 24], ["path", "M160,8 H400 V58 H160 Z", "r"]], "h": 200}, {"k": "eq", "rows": ["1.51 × ? = ?"]}]]
+   ]
+  },
+  "fill": ["3", "4.53"]
+ },
+ "youdo-3": {
+  "goal": "We decide: which calculation finds the cost of 1 can?",
+  "steps": [
+   "The whole is QR 19.80. It pays for 4 cans.",
+   "The 4 cans cost the same: 4 equal parts.",
+   "We know the whole. We need 1 part.",
+   "To find 1 equal part, we divide the whole.",
+   "So circle b) 19.80 ÷ 4."
+  ],
+  "why": "Dividing shares the whole into equal parts. 19.80 ÷ 4 = 4.95, so 1 can costs QR 4.95.",
+  "say": [
+   "The whole is QR 19.80.",
+   "There are 4 equal parts.",
+   "To find 1 part, divide."
+  ],
+  "answer": "b) 19.80 ÷ 4.",
+  "pic": {
+   "fp": "1jwrqib",
+   "make": [
+    ["Show QR 19.80 with money. This pays for 4 cans.", {"k": "money", "items": ["QR 10", "QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "50 dh", "25 dh", "5 dh"]}],
+    ["Draw 4 cans. All the cans cost the same. Each can needs the same money.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "QR ?", "names": "can"}],
+    ["Put the QR 19.80 on the 4 cans equally. Do you join money or share it?", [{"k": "money", "items": ["QR 10", "QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "50 dh", "25 dh", "5 dh"]}, {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "QR ?", "names": "can"}]]
+   ],
+   "see": [
+    ["Look at the bar. The whole is QR 19.80. Each ? is 1 can.", {"k": "own", "marks": []}],
+    ["Point to 1 can. Does it cost more or less than QR 19.80?", {"k": "own", "marks": [["ring", 10, 48, 101, 46]]}],
+    ["1 can costs less. Look at a) and d). Do they make 19.80 bigger or smaller?", [{"k": "own", "marks": [["ring", 10, 48, 101, 46]], "h": 150}, {"k": "cards", "items": ["a) 19.80 × 4", "b) 19.80 ÷ 4", "c) 19.80 − 4", "d) 19.80 + 4"], "w": 2}]],
+    ["× 4 and + 4 make it bigger. Now test c): take QR 4 away. Is the orange part 1 can?", [{"k": "own", "marks": [["ring", 10, 48, 101, 46]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15.8, "the rest", "o"], [4, "4", "n", "x"]]}]}]],
+    ["The orange part is much more than 1 can. We need 4 equal parts. Which card makes 4 equal parts?", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["a) 19.80 × 4", "b) 19.80 ÷ 4", "c) 19.80 − 4", "d) 19.80 + 4"], "w": 2}]],
+    ["So circle the card that shares QR 19.80 equally between 4 cans.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["a) 19.80 × 4", "b) 19.80 ÷ 4", "c) 19.80 − 4", "d) 19.80 + 4"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how far Jassim jumped.",
+  "steps": [
+   "Eman's jump is 2 equal parts: 4.6 m.",
+   "Jassim's jump is 1 part. We divide 4.6 by 2.",
+   "Share the ones: 4 ÷ 2 = 2.",
+   "Share the tenths: 6 tenths ÷ 2 = 3 tenths.",
+   "So 4.6 ÷ 2 = 2.3. Jassim jumped 2.3 m."
+  ],
+  "why": "Twice as far means Jassim's jump is half of Eman's jump.",
+  "say": [
+   "Eman jumped 2 parts.",
+   "Jassim jumped 1 part.",
+   "Half of 4.6 is 2.3."
+  ],
+  "answer": "Jassim jumped 2.3 m.",
+  "pic": {
+   "fp": "1bic4fu",
+   "make": [
+    ["Cut a paper strip to show 4.6 m for Eman. Use a small ruler: 1 cm for 1 m.", {"k": "rule", "hi": 6, "unit": "cm", "obj": [0, 4.6, "Eman"], "mm": true}],
+    ["Eman jumped twice as far as Jassim. Fold the strip in half. 1 half is Jassim's jump.", {"k": "bar", "rows": [{"parts": [[2.3, "?", "o"], [2.3, "?", "o"]], "lab": "Eman", "top": "4.6 m"}]}],
+    ["Share 4.6 into 2 equal groups. First 4 ones ÷ 2 = ?", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 6}]}, {"k": "eq", "rows": ["4 ones ÷ 2 = ?"]}]],
+    ["2 ones go in each group. Now share the 6 tenths in the last row. 6 tenths ÷ 2 = ?", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 2}, {"O": 2}, {"t": 6}]}, {"k": "eq", "rows": ["6 tenths ÷ 2 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the bars. Eman has 2 parts. Jassim has 1 part.", {"k": "own", "marks": []}],
+    ["“Twice as far” means 2 equal parts. Eman's 2 parts make 4.6 m. How do we find 1 part?", {"k": "own", "marks": [["path", "M86,8 H306 V54 H86 Z", "r"]]}],
+    ["Share 4.6 into 2 equal parts. First the ones: 4 ÷ 2 = ?", [{"k": "own", "marks": [], "h": 170}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 6}]}]],
+    ["2 ones go in each part. Now the tenths: 6 tenths ÷ 2 = ?", [{"k": "own", "marks": [["t", 141, 31, "2 + ?", "k", 30], ["t", 251, 31, "2 + ?", "k", 30]], "h": 170}, {"k": "pv", "cols": "O . t", "cnt": [{"t": 6}]}]],
+    ["So put the 2 ones and the tenths together. Write how far Jassim jumped.", [{"k": "own", "marks": [["t", 141, 31, "2 + ?", "k", 30], ["t", 251, 31, "2 + ?", "k", 30]], "h": 170}, {"k": "eq", "rows": ["4.6 ÷ 2 = 2.?"]}]]
+   ]
+  },
+  "fill": ["2.3", "0.3", "0.3", "3"]
+ }
+}

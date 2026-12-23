@@ -39,6 +39,7 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-multi .ps-part.ps-cur .ps-svg.ps-array{max-height:calc(var(--psf) * 7)}   /* the count-up part (factCheck): big enough to count */
 .ps-multi .ps-part.ps-was .ps-svg{max-height:calc(var(--psf) * 2.8)}
 .ps-svg text{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+.ps-svg .ps-b10pic text:not(.ps-cnt),.ps-svg text:is([fill="#fff"],[fill="#FFF"],[fill="#ffffff"],[fill="#FFFFFF"],[fill="white"]):not(.ps-cnt){stroke:none}   /* white words on a colored counter: a white outline turned them into blobs */
 .ps-svg rect+text{stroke-width:0}
 .ps-carry{font:700 calc(var(--psf) * .7)/1.1 Lexend,Andika,sans-serif;color:var(--res);border-left:.15em dashed var(--res);margin:-.4em 0 0 50%;padding:0 .4em}
 .ps-check .ps-pt{color:var(--res)}
@@ -208,6 +209,10 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-scroll{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;column-gap:1.2em}
 .ps-layer.ps-new:not(.ps-all) .ps-q,.ps-layer.ps-new:not(.ps-all) .ps-cardpic{grid-column:1 / -1}
 .ps-layer.ps-new:not(.ps-all) .ps-parts{grid-column:1;grid-row:2 / span 2;align-self:center}
+/* the card's own picture sits under the model, in the picture's column: never behind the step card */
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic{grid-column:1;grid-row:3;min-width:0;overflow:hidden}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic .ps-qpic{max-width:100%}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic ~ .ps-parts{grid-row:2}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav{grid-column:2;grid-row:2;align-self:center;display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"big big big" "back . next";row-gap:.8em;margin:0}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-back{grid-area:back}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-next{grid-area:next}
@@ -215,6 +220,15 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{font-size:calc(var(--psf) * 1.15);text-align:left;align-items:flex-start;border-left:.2em solid #1565C0;padding:.3em .6em;background:#F2F7FF;border-radius:.3em}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-note .ps-l{display:inline}
 .ps-layer.ps-new:not(.ps-all) .ps-dots{grid-column:2;grid-row:3}
+/* the slide's own picture stays in the picture's column, under the drawing: never under the step card (22 Dec) */
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-scroll:has(> .ps-cardpic){grid-template-rows:auto minmax(0,1fr) auto}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-scroll:has(> .ps-cardpic) .ps-cardpic{grid-column:1;grid-row:3;margin:0;min-width:0}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-scroll:has(> .ps-cardpic) .ps-cardpic .ps-qpic{min-width:0!important;min-height:0!important;max-width:100%;width:auto;height:calc(var(--psf) * 4.6);max-height:calc(var(--psf) * 4.6)}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow):not(.cpa-ownpic) .ps-scroll:has(> .ps-cardpic) .ps-parts{grid-row:2}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-scroll:has(> .ps-cardpic) .ps-stepnav{grid-row:2 / span 2}
+/* L5 (13 Dec): a step column taller than its row never rises over the problem line (multi-part runs, the count-up part):
+   centred while it fits, else from the top of its row */
+.ps-layer.ps-new:not(.ps-all) .ps-stepnav,.ps-layer.ps-new:not(.ps-all) .ps-parts{align-self:safe center}
 /* a narrow or short view: one column again */
 .ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-scroll{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto auto}
 .ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-parts{grid-row:2}
@@ -243,7 +257,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new .ps-bar{display:inline-flex;gap:.3em}
 .ps-layer.ps-new .ps-bar i{display:block;width:2.2em;height:.4em;border-radius:.2em;background:#D5DEF0}
 .ps-layer.ps-new .ps-bar i.ps-on{background:#1565C0}
-.ps-layer.ps-new .ps-prev{grid-area:prev;list-style:none;margin:0;padding:0;color:#7A8494;font-size:calc(var(--psf) * .66);line-height:1.35}
+.ps-layer.ps-new .ps-prev{grid-area:prev;list-style:none;margin:0;padding:0;color:#67717F;font-size:calc(var(--psf) * .66);line-height:1.35}
 .ps-layer.ps-new .ps-prev:empty{display:none}
 .ps-layer.ps-new .ps-prev li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ps-layer.ps-new .ps-pn{display:inline-flex;align-items:center;justify-content:center;width:1.3em;height:1.3em;border-radius:50%;border:2px solid #A9B3C1;font-size:.8em;font-weight:800}
@@ -278,7 +292,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new .ps-prog .ps-bar i{flex:1 1 0;min-width:4px}
 /* round 6: a boxed answer on a wrapped line never touches the box on the line above */
 .ps-note.ps-last .ps-w{line-height:1.6}
-.ps-r-res{display:inline-block;line-height:1.15;white-space:nowrap}
+.ps-r-res{white-space:nowrap}
 /* round 6: the problem's own choices, apart, the answer ringed on the last step */
 .ps-chs{display:inline-flex;flex-wrap:wrap;gap:.45em;margin-left:.5em;vertical-align:middle}
 .ps-ch{display:inline-block;padding:.05em .55em;border:2px solid #9AA3AF;border-radius:999px;font-weight:700;line-height:1.3;white-space:nowrap}
@@ -300,11 +314,25 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
    clean box with no digit cells; the answer in a step is bold blue with no box */
 .ps-layer .ps-r-given{color:inherit;text-decoration:none;font-weight:700}
 .ps-layer .ps-q .ps-r-given.ps-lit{background:none;box-shadow:none;color:var(--given);font-weight:800}
-.ps-layer .ps-r-res{border:0;padding:0;color:var(--res);font-weight:800}
+.ps-layer .ps-r-res{display:inline;border:0;padding:0;color:var(--res);font-weight:800}
 .ps-layer .ps-q .ps-abox{border:3px solid #9AA4B1;border-radius:.3em;background:#fff}
 .ps-layer .ps-q .ps-abox>.jd,.ps-layer .ps-q .ps-abox>.jd+.jd{border-left:0!important}
 .ps-layer .ps-q .ps-abox>.jd{width:.62em}
+.ps-layer .ps-q .ps-abox>.jd.ps-wide{width:auto;min-width:.62em;padding:0 .12em}   /* a word or a long answer (CMLXXIV, 18 m): the box grows with it */
+.ps-layer .ps-q .ps-abox>.jd.ps-wide>.kd{width:auto;height:auto;min-height:var(--js)}
 .ps-layer .ps-q .ps-abox{padding:0 .18em}
+/* the comma and the decimal point have their own room between the digits (they lay on top of them, 22 Dec) */
+.ps-layer .ps-q .ps-abox>.js,.ps-layer .ps-q .ps-abox>.jp{width:.26em}
+.ps-layer .ps-q .ps-abox>.js::after{left:0;bottom:.08em;font-size:1em}
+.ps-layer .ps-q .ps-abox>.jp::after{left:.04em;bottom:.24em;width:.18em;height:.18em;border:0;background:#6B7280}
+/* "shade the decimal point" boxes have a circle after every digit: Steps shows only the true point, once the answer is in, and the thousands comma */
+.ps-layer .ps-q .ps-abox:not(.ps-filled)>.jp,.ps-layer .ps-q .ps-abox>.jp:not(.ps-sep){visibility:hidden;width:.06em}
+.ps-layer .ps-q .ps-abox.ps-filled>.jp:not(.ps-sep):has(+.jd+.jp+.jd+.jp+.jd+.jp.ps-sep){visibility:visible;width:.26em}
+.ps-layer .ps-q .ps-abox.ps-filled>.jp:not(.ps-sep):has(+.jd+.jp+.jd+.jp+.jd+.jp.ps-sep)::after{content:',';width:auto;height:auto;left:0;bottom:.08em;border-radius:0;background:none!important;color:var(--res);font-size:1em}
+.ps-layer .ps-q .ps-abox.ps-filled>.js::after{color:var(--res)}
+.ps-layer .ps-q .ps-abox.ps-filled>.jp::after{background:var(--res)!important}
+.ps-q .ps-abox:has(.ps-fr),.ps-q .ps-abox:has(.ps-fr)>.jd.ps-wide,.ps-q .ps-abox:has(.ps-fr)>.jd.ps-wide>.kd{height:auto;align-items:center}
+.ps-q .ps-abox .ps-fr{font-size:.74em;margin:.08em .1em}
 .ps-layer .ps-q .ps-abox.ps-fill-now{box-shadow:none;border-color:var(--res)}
 .ps-layer .ps-q .ps-abox.ps-filled{border-color:var(--res)}
 /* many steps (6+): one tidy column of short rows, like a checklist (Tim 11 Dec: the two-column cards wrapped and spilled) */
@@ -344,3 +372,10 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-l.ps-so:not(.ps-bm)::before{content:"✓ ";font-weight:800}
 .ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-hasbm > :last-child::after{content:none}
 .ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-hasbm:not(.ps-hasso) .ps-bm::after{content:" ✔";color:#2E7D32;font-weight:800;font-size:.7em}
+
+/* Back and Next step always in view (fitNav in probsteps.js): a long step on a small screen gives up the earlier steps and some room */
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-prev{display:none}
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-stepnav{row-gap:.3em}
+.ps-layer.ps-new.ps-navtight:not(.ps-all) .ps-big{min-height:0}
+.ps-layer.ps-new.ps-navtight .ps-big .cpa-fold{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:.15em .7em}
+.ps-layer.ps-new.ps-navscroll:not(.ps-all) .ps-scroll{overflow-y:auto}

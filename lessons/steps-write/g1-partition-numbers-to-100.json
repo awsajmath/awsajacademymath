@@ -1,0 +1,566 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 are a bond to 10. They fill a ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 is 10."
+ },
+ "warm-1": {
+  "goal": "We find: the next number in 88, 89, ?",
+  "steps": [
+   "Each number is 1 more.",
+   "After 89, the ones go back to 0.",
+   "We get 1 more ten: 9 tens.",
+   "So 88, 89, 90."
+  ],
+  "why": "89 + 1 = 90. 9 ones and 1 more make a new ten.",
+  "say": [
+   "After 89, the ones go to 0.",
+   "We get 1 more ten.",
+   "88, 89, 90."
+  ],
+  "answer": "The next number is 90.",
+  "pic": {
+   "fp": "a1p1nc",
+   "see": [
+    ["Read the numbers. Each number is 1 more.", {"k": "own"}],
+    ["Look at 89. It has 8 tens and 9 ones.", [{"k": "own", "marks": [["path", "M76 6H142V62H76Z", "g"]], "h": 100, "crop": [-2, -2, 222, 72]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "8 tens"}], ["tf", 9, 0], {"gap": 40}]]}]],
+    ["Add 1 more. 9 + 1 = ?", [{"k": "own", "marks": [["path", "M146 6H212V62H146Z", "g"]], "h": 100, "crop": [-2, -2, 222, 72]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "8 tens"}], ["tf", 9, 0, {"e": 1}], {"gap": 40}]]}]],
+    ["9 + 1 = 10. The ten frame is full. It is 1 new ten.", [{"k": "own", "marks": [["path", "M146 6H212V62H146Z", "g"]], "h": 100, "crop": [-2, -2, 222, 72]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "8 tens"}], ["tf", 9, 1], {"gap": 40}]]}]],
+    ["So write the number after 89.", [{"k": "own", "marks": [["path", "M146 6H212V62H146Z", "g"], ["t", 179, 34, "?", "r", 30]], "h": 120, "crop": [-2, -2, 222, 72]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "8 tens"}], ["tf", 9, 1], {"gap": 40}]]}]]
+   ]
+  },
+  "fill": ["90"]
+ },
+ "warm-2": {
+  "goal": "We decide: which line is longer, the top or the bottom.",
+  "steps": [
+   "Look where the lines start. They start together.",
+   "Look where they end.",
+   "The bottom line goes further.",
+   "So the bottom line is longer."
+  ],
+  "why": "Both lines start at the same place. The bottom line ends further on.",
+  "say": [
+   "Same start.",
+   "The one that goes further is longer.",
+   "The bottom line is longer."
+  ],
+  "answer": "The bottom line is longer."
+ },
+ "warm-3": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "5 − 2 = 3.",
+   "5 tens − 2 tens = 3 tens.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "5 − 2 = 3, so 5 tens − 2 tens = 3 tens, which is 30.",
+  "say": [
+   "Subtract tens like ones.",
+   "5 − 2 = 3.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 is 30."
+ },
+ "pre-0": {
+  "goal": "We find: the number shown, 3 tens and 5 ones.",
+  "steps": [
+   "Count the rods in 10s: 10, 20, 30.",
+   "Count on the cubes: 31, 32, 33, 34, 35.",
+   "So the number shown is 35."
+  ],
+  "why": "3 tens is 30. 30 and 5 ones is 35.",
+  "say": [
+   "3 tens is 30.",
+   "5 ones more.",
+   "3 tens and 5 ones is 35."
+  ],
+  "answer": "The number shown is 35."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens are in 67.",
+  "steps": [
+   "Write 67 in a place value chart.",
+   "Look at the tens column.",
+   "So 67 has 6 tens."
+  ],
+  "why": "The tens digit tells how many tens. 67 is 60 and 7.",
+  "say": [
+   "The tens digit tells the tens.",
+   "67 has 6 tens."
+  ],
+  "answer": "There are 6 tens in 67.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 6, 7], ["t", "6 tens and 7 ones"]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the other part when the whole is 17 and one part is 5.",
+  "steps": [
+   "The whole is 17. One part is 5.",
+   "Whole take away part: 17 − 5.",
+   "7 − 5 = 2, so 17 − 5 = 12.",
+   "So the other part is 12."
+  ],
+  "why": "5 + 12 = 17.",
+  "say": [
+   "The whole is 17.",
+   "One part is 5.",
+   "The other part is 12."
+  ],
+  "answer": "The other part is 12."
+ },
+ "ido-0": {
+  "goal": "We find: the parts of 25.",
+  "steps": [
+   "Count the rods: 2 tens is 20.",
+   "Count the cubes: 5 ones is 5.",
+   "Write 20 and 5 in the parts.",
+   "So 25 = 20 + 5."
+  ],
+  "why": "The tens are worth 20 and the ones are worth 5. 20 + 5 = 25.",
+  "say": [
+   "The parts are tens and ones.",
+   "25 = 20 + 5."
+  ],
+  "answer": "The parts are 20 and 5."
+ },
+ "ido-1": {
+  "goal": "We find: 6 tens = ? and 3 ones = ?",
+  "steps": [
+   "Read the parts: 6 tens and 3 ones.",
+   "Count 6 tens: 10, 20, 30, 40, 50 ...",
+   "Write the value of the tens, not the digit 6.",
+   "So 6 tens = 60 and 3 ones = 3. 63 = 60 + 3."
+  ],
+  "why": "The 6 in 63 means 6 tens, not 6 ones.",
+  "say": [
+   "6 tens is worth 60, not 6.",
+   "3 ones is 3.",
+   "63 = 60 + 3."
+  ],
+  "answer": "6 tens = 60 and 3 ones = 3.",
+  "pic": {
+   "fp": "n7kneg",
+   "make": [
+    ["Build 63 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}]]}],
+    ["Put the rods in one part and the cubes in the other.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], {"gap": 80}]]}],
+    ["Touch each rod. Count in tens: 10, 20, 30 ...", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], {"gap": 80}]]}],
+    ["Touch each cube. Count in ones.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones = ?"}], {"gap": 80}]]}]
+   ],
+   "see": [
+    ["Look at the whole, 63. Look at the 2 parts.", {"k": "own"}],
+    ["Look at this part. It is 6 tens. Draw 6 rods.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens"}]]}]],
+    ["Count the rods in tens: 10, 20, 30 ...", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["trk", ["10", "20", "30", "?", "?", "?"]]]}]],
+    ["Look at the other part. It is 3 ones. Draw 3 cubes.", [{"k": "own", "marks": [["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens = ?"}], ["b10", 0, 0, 3, {"lab": "3 ones = ?"}], {"gap": 80}]]}]],
+    ["So write the 2 parts as numbers.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "eq", "rows": ["6 tens = ?", "3 ones = ?"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the ones part of 56.",
+  "steps": [
+   "5 tens is 50. That is one part.",
+   "The cubes are the other part.",
+   "So there are 6 ones. 56 = 50 + 6."
+  ],
+  "why": "50 and 6 put back together make 56.",
+  "say": [
+   "5 tens is 50.",
+   "6 ones is 6.",
+   "56 = 50 + 6."
+  ],
+  "answer": "The other part is 6.",
+  "pic": {
+   "fp": "1il2btp",
+   "make": [
+    ["Build 56 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 6, {"lab": "56"}]]}],
+    ["Put the 5 rods in one part. 5 tens is 50.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 6, {}], {"gap": 80}]]}],
+    ["Put the cubes in the other part. Count them.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 6, {"lab": "?"}], {"gap": 80}]]}]
+   ],
+   "see": [
+    ["Look at the rods and cubes. Look at the whole, 56.", {"k": "own"}],
+    ["Point to the rods. 5 tens is 50. That is one part.", {"k": "own", "marks": [["path", "M1 1H121V177H1Z", "g"], ["ring", 0, 330, 112, 106]]}],
+    ["Point to the cubes. The ones are the other part.", {"k": "own", "marks": [["ring", 129, 106, 50, 72], ["t", 194, 383, "?", "r", 40]]}],
+    ["So count the cubes. Write the other part.", {"k": "own", "marks": [["t", 194, 383, "?", "r", 40]]}]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "wedo-1": {
+  "goal": "We find: the parts of 48.",
+  "steps": [
+   "Count the rods: 4 tens.",
+   "Count the cubes. They are the ones.",
+   "The tens are one part. The ones are the other part.",
+   "So 4 tens is 40, and there are 8 ones. 48 = 40 + 8."
+  ],
+  "why": "48 is made of its tens and its ones.",
+  "say": [
+   "The parts are tens and ones.",
+   "4 tens is 40.",
+   "48 = 40 + 8."
+  ],
+  "answer": "The parts are 40 and 8.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Build 48 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 4, 8, {"lab": "48"}]]}],
+    ["Put the rods in one part. How many rods?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "?"}], ["b10", 0, 0, 8, {}], {"gap": 80}]]}],
+    ["4 rods. Count them in tens: 10, 20 ...", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens = ?"}], ["b10", 0, 0, 8, {}], {"gap": 80}]]}],
+    ["Put the cubes in the other part. Count them.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens = ?"}], ["b10", 0, 0, 8, {"lab": "?"}], {"gap": 80}]]}]
+   ],
+   "see": [
+    ["Look at the rods and cubes. Look at the whole, 48.", {"k": "own"}],
+    ["Point to the rods. How many tens?", {"k": "own", "marks": [["path", "M1 1H96V177H1Z", "g"]]}],
+    ["4 tens. Count them: 10, 20 ... This is one part.", {"k": "own", "marks": [["path", "M1 1H96V177H1Z", "g"], ["t", 48, 200, "4 tens", "n", 22], ["t", 236, 177, "?", "r", 40]]}],
+    ["Point to the cubes. The ones are the other part.", {"k": "own", "marks": [["ring", 105, 83, 50, 95], ["t", 236, 177, "?", "r", 40], ["t", 366, 177, "?", "r", 40]]}],
+    ["So write the 2 parts in the circles.", {"k": "own", "marks": [["t", 236, 177, "?", "r", 40], ["t", 366, 177, "?", "r", 40]]}]
+   ]
+  },
+  "fill": ["40", "8"]
+ },
+ "wedo-2": {
+  "goal": "We find: how many tens and ones 79 has.",
+  "steps": [
+   "The tens digit is 7: 7 tens.",
+   "The ones digit is 9: 9 ones.",
+   "So 79 has 7 tens and 9 ones. 79 = 70 + 9."
+  ],
+  "why": "The digits tell the tens and ones. 7 tens is 70, and 70 + 9 = 79.",
+  "say": [
+   "The digits tell tens and ones.",
+   "79 has 7 tens and 9 ones.",
+   "79 = 70 + 9."
+  ],
+  "answer": "79 has 7 tens and 9 ones."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Faisal right that 32 is 3 and 2?",
+  "steps": [
+   "3 + 2 = 5.",
+   "5 is not 32. The parts must make the whole.",
+   "The 3 in 32 means 3 tens, not 3 ones.",
+   "So circle No. 3 tens is 30, and 32 = 30 + 2."
+  ],
+  "why": "The 3 in 32 is 3 tens. It is worth 30.",
+  "say": [
+   "The parts must add back.",
+   "3 + 2 = 5, not 32.",
+   "32 = 30 + 2."
+  ],
+  "answer": "No. 32 = 30 + 2.",
+  "pic": {
+   "fp": "1005gg4",
+   "make": [
+    ["Build 32 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "32"}]]}],
+    ["Show Faisal’s parts: 3 counters and 2 counters. How many counters?", {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}], ["cu", [[3, "r"], [2, "b"]], {"lab": "3 + 2 = ?"}], {"gap": 70}]]}],
+    ["3 + 2 = 5. Is it the same as 32?", {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}], ["cu", [[3, "r"], [2, "b"]], {"lab": "3 + 2 = 5"}], {"gap": 70}]]}],
+    ["Look at the 3 rods. How much are they?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 0, 2, {"lab": "2"}], {"gap": 80}]]}]
+   ],
+   "see": [
+    ["Read what Faisal does. Look at the 2 parts.", {"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "crop": [-6, -6, 214, 204]}],
+    ["Put Faisal’s parts together. 3 + 2 = ?", [{"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"lab": "3 + 2 = ?"}]]}]],
+    ["3 + 2 = 5. Is 5 the same as the whole, 32?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"lab": "3 + 2 = 5"}]]}]],
+    ["Draw 32. How many rods?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "32"}]]}]],
+    ["3 rods. Count them in tens.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3 tens = ?"}], ["b10", 0, 0, 2, {"lab": "2 ones"}], {"gap": 80}]]}]],
+    ["So circle Yes or No. Then write the missing part.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "32 = [?] + 2", 32]]}]]
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We decide: which one makes 87.",
+  "steps": [
+   "87 has 8 tens: 80.",
+   "87 has 7 ones: 7.",
+   "8 + 7 is 15. 70 + 8 is 78.",
+   "So 80 + 7 makes 87. Circle it."
+  ],
+  "why": "80 + 7 is the tens and the ones of 87.",
+  "say": [
+   "87 is 8 tens and 7 ones.",
+   "87 = 80 + 7."
+  ],
+  "answer": "80 + 7 makes 87."
+ },
+ "youdo-0": {
+  "goal": "We find: the parts of 34.",
+  "steps": [
+   "Count the rods: 10, 20, 30. That is 30.",
+   "Count the cubes: 4.",
+   "So 34 = 30 + 4."
+  ],
+  "why": "3 tens is 30 and 4 ones is 4. 30 + 4 = 34.",
+  "say": [
+   "The parts are tens and ones.",
+   "34 = 30 + 4."
+  ],
+  "answer": "The parts are 30 and 4."
+ },
+ "youdo-1": {
+  "goal": "We find: the parts of 41.",
+  "steps": [
+   "Count the rods: 10, 20, 30, 40. That is 40.",
+   "Count the cubes: 1.",
+   "So 41 = 40 + 1."
+  ],
+  "why": "4 tens is 40 and 1 one is 1. 40 + 1 = 41.",
+  "say": [
+   "The parts are tens and ones.",
+   "41 = 40 + 1."
+  ],
+  "answer": "The parts are 40 and 1."
+ },
+ "youdo-2": {
+  "goal": "We find: the parts of 72.",
+  "steps": [
+   "Count the rods in 10s to 70. That is 7 tens.",
+   "Count the cubes: 2.",
+   "So 72 = 70 + 2."
+  ],
+  "why": "7 tens is 70 and 2 ones is 2. 70 + 2 = 72.",
+  "say": [
+   "The parts are tens and ones.",
+   "72 = 70 + 2."
+  ],
+  "answer": "The parts are 70 and 2."
+ },
+ "youdo-3": {
+  "goal": "We find: the tens, the ones and the number.",
+  "steps": [
+   "Count the rods. They are the tens.",
+   "Count the cubes. They are the ones.",
+   "Put the tens first and the ones next.",
+   "So there are 5 tens and 2 ones. The number is 52."
+  ],
+  "why": "5 tens is 50. 50 and 2 ones is 52.",
+  "say": [
+   "5 tens is 50.",
+   "2 ones more.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "There are 5 tens and 2 ones. The number is 52.",
+  "pic": {
+   "fp": "11rr5rx",
+   "make": [
+    ["Build the picture with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 2, {}]]}],
+    ["Put the rods together. Count the tens.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "? tens"}], ["b10", 0, 0, 2, {}], {"gap": 80}]]}],
+    ["Put the cubes together. Count the ones.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "? tens"}], ["b10", 0, 0, 2, {"lab": "? ones"}], {"gap": 80}]]}]
+   ],
+   "see": [
+    ["Look at the picture. A rod is 10. A cube is 1.", {"k": "own"}],
+    ["Point to each rod. Count the tens.", {"k": "own", "marks": [["path", "M0 0H101V138H0Z", "g"]], "crop": [-4, -4, 164, 146]}],
+    ["Point to each cube. Count the ones.", {"k": "own", "marks": [["ring", 110, 117, 40, 21]], "crop": [-4, -4, 164, 146]}],
+    ["Count all. Rods: 10, 20 ... Then count on the cubes.", {"k": "own", "marks": [["path", "M0 0H101V138H0Z", "g"], ["ring", 110, 117, 40, 21]], "crop": [-4, -4, 164, 146]}],
+    ["So write the tens, the ones and the number.", [{"k": "own", "h": 170, "crop": [-4, -4, 164, 146]}, {"k": "eq", "rows": ["? tens and ? ones", "The number is ?"]}]]
+   ]
+  },
+  "fill": ["5", "2", "52"]
+ },
+ "youdo-4": {
+  "goal": "We find: 86 = 80 + ?",
+  "steps": [
+   "The whole is 86.",
+   "One part is 80. That is the tens.",
+   "The other part is the ones. 86 has 6 ones.",
+   "So 86 = 80 + 6."
+  ],
+  "why": "80 and 6 put back together make 86.",
+  "say": [
+   "86 is 80 and the ones.",
+   "86 = 80 + 6."
+  ],
+  "answer": "The missing part is 6."
+ },
+ "youdo-5": {
+  "goal": "We find: the tens and ones in 93, and the number for 8 tens and 5 ones.",
+  "steps": [
+   "93: the tens digit is 9, the ones digit is 3.",
+   "Then 93 has 9 tens and 3 ones.",
+   "8 tens is 80. 80 + 5 = 85.",
+   "So 93 has 9 tens and 3 ones. 8 tens and 5 ones is 85."
+  ],
+  "why": "The digits tell the tens and ones. 80 and 5 make 85.",
+  "say": [
+   "The digits tell tens and ones.",
+   "93 has 9 tens and 3 ones.",
+   "8 tens and 5 ones is 85."
+  ],
+  "answer": "93 has 9 tens and 3 ones. The number is 85."
+ },
+ "youdo-6": {
+  "goal": "We find: the whole for 50 and 9.",
+  "steps": [
+   "50 is 5 tens.",
+   "9 is 9 ones.",
+   "Put the tens and the ones together.",
+   "So 50 + 9 = 59."
+  ],
+  "why": "We put the tens and the ones back together.",
+  "say": [
+   "5 tens and 9 ones.",
+   "I put the parts together.",
+   "50 + 9 = 59."
+  ],
+  "answer": "The whole is 59.",
+  "pic": {
+   "fp": "ufjidy",
+   "make": [
+    ["The first part is 50. A rod is 10. How many rods?", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod = 10"}]]}],
+    ["5 rods make 50.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}],
+    ["The other part is 9. Take 9 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 9, {"lab": "9"}], {"gap": 80}]]}],
+    ["Put them together. What is the whole?", {"k": "gk", "p": [["b10", 0, 5, 9, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Look at the parts, 50 and 9. Find the empty circle.", {"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "crop": [-6, -6, 214, 204]}],
+    ["Look at 50. Count in tens. How many tens?", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50"]]]}]],
+    ["50 is 5 tens. Draw 5 rods.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}]],
+    ["The other part is 9. Draw 9 cubes.", [{"k": "own", "marks": [["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 9, {"lab": "9"}], {"gap": 80}]]}]],
+    ["So put the parts together. Write the whole.", [{"k": "own", "marks": [["t", 101, 44, "?", "r", 30]], "h": 200, "crop": [-6, -6, 214, 204]}, {"k": "eq", "rows": ["50 + 9 = ?"]}]]
+   ]
+  },
+  "fill": ["59", "59"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Dana right that the whole is 39?",
+  "steps": [
+   "90 is 9 tens. 3 is 3 ones.",
+   "Dana’s 39 has only 3 tens.",
+   "9 tens is not the same as 3 tens.",
+   "So circle No. 90 + 3 = 93. The whole is 93."
+  ],
+  "why": "The 90 part is 9 tens, so the tens digit is 9, not 3.",
+  "say": [
+   "90 is 9 tens.",
+   "3 is 3 ones.",
+   "90 + 3 = 93, not 39."
+  ],
+  "answer": "No. The whole is 93.",
+  "pic": {
+   "fp": "c74q3e",
+   "make": [
+    ["Build Dana’s number, 39.", {"k": "gk", "p": [["b10", 0, 3, 9, {"lab": "39"}]]}],
+    ["Now build the parts, 90 and 3.", {"k": "gk", "p": [["col", ["b10", 0, 3, 9, {"lab": "39"}], ["row", ["b10", 0, 9, 0, {"lab": "90"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 30}]]]}],
+    ["Count the rods. How many in each?", "="],
+    ["39 has 3 rods. 90 has 9 rods. Is it the same number?", {"k": "gk", "p": [["col", ["b10", 0, 3, 9, {"lab": "39: 3 rods"}], ["row", ["b10", 0, 9, 0, {"lab": "90: 9 rods"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 30}]]]}]
+   ],
+   "see": [
+    ["Read what Dana says. Look at the parts, 90 and 3.", {"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "crop": [-6, -6, 214, 204]}],
+    ["Look at 90. Count in tens. How many tens?", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60", "70", "80", "90"], {"per": 9}]]}]],
+    ["90 is 9 tens. Draw 9 rods.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}]],
+    ["The other part is 3. Draw 3 cubes.", [{"k": "own", "marks": [["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "90"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 50}]]}]],
+    ["Now draw Dana’s 39. Is it the same as 90 and 3?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 150, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["row", ["b10", 0, 9, 0, {"lab": "90"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 20}], ["b10", 0, 3, 9, {"lab": "Dana: 39"}], {"gap": 60}]]}]],
+    ["So circle Yes or No. Then write the right whole.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "90 + 3 = [?]", 32]]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: which models show 45.",
+  "steps": [
+   "45 is 4 tens and 5 ones: 40 and 5.",
+   "A: 4 tens and 5 ones. Yes.",
+   "B: 40 and 5. Yes.",
+   "C: 50 and 4. That makes 54. No.",
+   "D: 5 ones and 4 tens. Yes.",
+   "So A, B and D show 45. C does not."
+  ],
+  "why": "Words or numbers, in any order, 4 tens and 5 ones make 45. 50 + 4 is 54.",
+  "say": [
+   "45 is 4 tens and 5 ones.",
+   "The order does not matter.",
+   "I circle A, B and D."
+  ],
+  "answer": "Models A, B and D show 45.",
+  "pic": {
+   "fp": "pahxww",
+   "make": [
+    ["Build 45 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}]]}],
+    ["Put the rods in one part and the cubes in the other. How many?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "? tens"}], ["b10", 0, 0, 5, {"lab": "? ones"}], {"gap": 80}]]}],
+    ["4 tens and 5 ones. Now switch the 2 parts. Is it still 45?", {"k": "gk", "p": [["row", ["b10", 0, 0, 5, {"lab": "5 ones"}], ["b10", 0, 4, 0, {"lab": "4 tens"}], {"gap": 80}]]}],
+    ["Yes. Now build 50 and 4. Is this 45 too?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 4, {"lab": "4"}], {"gap": 80}]]}]
+   ],
+   "see": [
+    ["Look at the 4 models. The whole is 45 in each one.", {"k": "own", "crop": [-6, -6, 950, 258]}],
+    ["Draw 45. How many tens? How many ones?", [{"k": "own", "crop": [-6, -6, 950, 258]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}]]}]],
+    ["4 tens and 5 ones. 4 tens is 40.", [{"k": "own", "crop": [-6, -6, 950, 258]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens, 40"}], ["b10", 0, 0, 5, {"lab": "5 ones, 5"}], {"gap": 70}]]}]],
+    ["Look at A and B. Do the parts match the drawing?", [{"k": "own", "marks": [["path", "M-2 -2H220V248H-2Z", "g"], ["path", "M238 -2H460V248H238Z", "g"]], "crop": [-6, -6, 950, 258]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens, 40"}], ["b10", 0, 0, 5, {"lab": "5 ones, 5"}], {"gap": 70}]]}]],
+    ["Look at C: 50 and 4. Do the parts match?", [{"k": "own", "marks": [["path", "M478 -2H700V248H478Z", "g"]], "crop": [-6, -6, 950, 258]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens, 40"}], ["b10", 0, 0, 5, {"lab": "5 ones, 5"}], {"gap": 70}]]}]],
+    ["Look at D. The ones are first. Is it still 45?", [{"k": "own", "marks": [["path", "M718 -2H940V248H718Z", "g"]], "crop": [-6, -6, 950, 258]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens, 40"}], ["b10", 0, 0, 5, {"lab": "5 ones, 5"}], {"gap": 70}]]}]],
+    ["So circle all the models that match 45.", {"k": "own", "crop": [-6, -6, 950, 258]}]
+   ]
+  }
+ },
+ "youdo-9": {
+  "goal": "We find: a number made from 2 cards, and its parts.",
+  "steps": [
+   "Pick a tens card: 1. Pick a ones card: 5.",
+   "The number is 15.",
+   "1 ten is 10. 5 ones is 5.",
+   "So 15 = 10 + 5."
+  ],
+  "why": "The place of a digit gives its value. The 1 is in the tens place.",
+  "say": [
+   "The place gives the value.",
+   "15 = 10 + 5."
+  ],
+  "answer": "15 = 10 + 5.",
+  "note": "Many answers are possible: 15, 19, 51, 59, 91 or 95. 59 is only an example.",
+  "pic": {
+   "fp": "1ks20t8",
+   "make": [
+    ["Put out the cards 1, 5 and 9.", {"k": "cards", "items": ["1", "5", "9"]}],
+    ["Pick 2 cards. Try 5 and 9. Which card is the tens?", {"k": "cards", "items": ["1", "5", "9"], "now": [1, 2]}],
+    ["5 is the tens and 9 is the ones. Build 59.", [{"k": "cards", "items": [["5", "tens"], ["9", "ones"]]}, {"k": "gk", "p": [["b10", 0, 5, 9, {"lab": "59"}]]}]],
+    ["Put the rods in one part and the cubes in the other.", [{"k": "cards", "items": [["5", "tens"], ["9", "ones"]]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens = ?"}], ["b10", 0, 0, 9, {"lab": "9 ones = ?"}], {"gap": 70}]]}]],
+    ["Now pick your 2 cards. Build your number. Find its parts.", {"k": "cards", "items": ["1", "5", "9"]}]
+   ],
+   "see": [
+    ["Look at the 3 cards.", {"k": "own"}],
+    ["Pick 2 cards. Try 5 in the tens and 9 in the ones.", [{"k": "own", "marks": [["path", "M71 1H133V71H71Z", "g"], ["path", "M141 1H203V71H141Z", "g"]], "h": 110, "crop": [-4, -4, 212, 80]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "9"]], {}]]}]],
+    ["5 tens and 9 ones. How much is 5 tens?", [{"k": "own", "marks": [["path", "M71 1H133V71H71Z", "g"]], "h": 110, "crop": [-4, -4, 212, 80]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens = ?"}], ["b10", 0, 0, 9, {"lab": "9 ones"}], {"gap": 70}]]}]],
+    ["5 tens is 50. The parts of 59 are 50 and 9.", [{"k": "own", "marks": [["path", "M71 1H133V71H71Z", "g"], ["path", "M141 1H203V71H141Z", "g"]], "h": 110, "crop": [-4, -4, 212, 80]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 9, {"lab": "9"}], {"gap": 70}]]}]],
+    ["So pick 2 cards. Write your number and its parts.", [{"k": "own", "h": 130, "crop": [-4, -4, 212, 80]}, {"k": "eq", "rows": ["? = ? + ?"]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the tens and ones in 74.",
+  "steps": [
+   "The tens digit is 7: 7 tens.",
+   "The ones digit is 4: 4 ones.",
+   "7 tens is 70.",
+   "So 74 has 7 tens and 4 ones. 74 = 70 + 4."
+  ],
+  "why": "7 tens is 70 and 4 ones is 4. 70 + 4 = 74.",
+  "say": [
+   "The parts are tens and ones.",
+   "74 has 7 tens and 4 ones.",
+   "74 = 70 + 4."
+  ],
+  "answer": "74 has 7 tens and 4 ones."
+ },
+ "exit-1": {
+  "goal": "We find: the number with 5 tens and 8 ones.",
+  "steps": [
+   "5 tens is 50.",
+   "8 ones is 8.",
+   "Put the parts together: 50 + 8.",
+   "So the number is 58."
+  ],
+  "why": "50 and 8 put back together make 58.",
+  "say": [
+   "I put the parts together.",
+   "5 tens is 50.",
+   "50 + 8 = 58."
+  ],
+  "answer": "The number is 58."
+ }
+}

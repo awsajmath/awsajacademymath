@@ -1,0 +1,432 @@
+{
+ "youdo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2, QR 3, QR 4, QR 5, QR 6.",
+   "Then count on the coins in dirhams: 10, 20, 30 dh.",
+   "So the total is QR 6 and 30 dh."
+  ],
+  "why": "The notes make QR 6 and the coins make 30 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 6.",
+   "The coins make 30 dh.",
+   "It is QR 6 and 30 dh."
+  ],
+  "answer": "The total is QR 6 and 30 dh."
+ },
+ "youdo-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 11.",
+   "Then count on the coins in dirhams: 50, 60, 70 dh.",
+   "So the total is QR 11 and 70 dh."
+  ],
+  "why": "The notes make QR 11 and the coins make 70 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 11.",
+   "The coins make 70 dh.",
+   "It is QR 11 and 70 dh."
+  ],
+  "answer": "The total is QR 11 and 70 dh."
+ },
+ "ido-0": {
+  "goal": "We find: the amount in riyals and dirhams, and in dirhams.",
+  "steps": [
+   "Count the full hundred squares: 2. Each one is QR 1.",
+   "Count the small squares on the last one: 30 and 4 more.",
+   "Each full square is 100 dh. 100 + 100 = 200.",
+   "So it is QR 2 and 34 dh. 200 + 34 = 234. It is 234 dh in all."
+  ],
+  "why": "QR 1 is the same as 100 dh.",
+  "say": [
+   "2 full squares: QR 2.",
+   "34 small squares: 34 dh.",
+   "234 dh in all."
+  ],
+  "answer": "QR 2 and 34 dh = 234 dh in all.",
+  "pic": {
+   "fp": "1yc7s8d",
+   "make": [
+    ["Look at one full hundred square. It is 100 dh. Put a QR 1 note on it.", [{"k": "own", "marks": [["path", "M4 4 L124 4 L124 124 L4 124 Z", "r"]], "crop": [-10, -8, 292, 290], "h": 200}, {"k": "gk", "p": [["mon", ["n1"]]]}]],
+    ["Put a QR 1 note on the other full square too.", [{"k": "own", "marks": [["path", "M4 4 L124 4 L124 124 L4 124 Z", "r"], ["path", "M148 4 L268 4 L268 124 L148 124 Z", "r"]], "crop": [-10, -8, 292, 290], "h": 200}, {"k": "gk", "p": [["mon", ["n1", "n1"]]]}]],
+    ["Look at the last square. Put a 10 dh coin on each full column.", [{"k": "own", "marks": [["path", "M4 148 L40 148 L40 268 L4 268 Z", "r"]], "crop": [-14, 128, 188, 150], "h": 200}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10"]]]}]],
+    ["Put a 1 dh coin on each extra square. How much are all the coins?", [{"k": "own", "marks": [["path", "M40 148 L52 148 L52 196 L40 196 Z", "o"], ["t", 66, 172, "?", "o", 13]], "crop": [-14, 128, 188, 150], "h": 200}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c1", "c1"], {"q": 1}]]}]]
+   ],
+   "see": [
+    ["Look at the 3 big squares. Each full square is QR 1.", {"k": "own", "crop": [-10, -8, 292, 290]}],
+    ["How many big squares are full? This is the riyals.", {"k": "own", "marks": [["path", "M4 4 L124 4 L124 124 L4 124 Z", "r"], ["path", "M148 4 L268 4 L268 124 L148 124 Z", "r"], ["t", 136, 64, "?", "r", 24]], "crop": [-10, -8, 292, 290]}],
+    ["2 big squares are full. This is QR 2.", {"k": "own", "marks": [["path", "M4 4 L124 4 L124 124 L4 124 Z", "r"], ["path", "M148 4 L268 4 L268 124 L148 124 Z", "r"], ["t", 64, 64, "QR 1", "r", 26], ["t", 208, 64, "QR 1", "r", 26]], "crop": [-10, -8, 292, 290]}],
+    ["Now the last square. Count the full columns in tens.", {"k": "own", "marks": [["path", "M4 148 L40 148 L40 268 L4 268 Z", "r"], ["t", 22, 138, "?", "r", 11]], "crop": [-14, 128, 188, 150]}],
+    ["10, 20, 30. The full columns are 30 dh. How many extra squares?", {"k": "own", "marks": [["path", "M4 148 L40 148 L40 268 L4 268 Z", "r"], ["t", 10, 139, "10", "r", 19], ["t", 22, 139, "20", "r", 19], ["t", 34, 139, "30", "r", 19], ["path", "M40 148 L52 148 L52 196 L40 196 Z", "o"], ["t", 66, 172, "?", "o", 13]], "crop": [-14, 128, 188, 150]}],
+    ["Now count all the small squares in dirhams. Start with the full squares.", {"k": "own", "marks": [["t", 64, 64, "100 dh", "r", 26], ["t", 208, 64, "100 dh", "r", 26], ["t", 64, 208, "?", "r", 24]], "crop": [-10, -8, 292, 290]}],
+    ["So write the riyals and the dirhams. Then write the dirhams in all.", {"k": "own", "marks": [["t", 64, 64, "QR 1", "r", 26], ["t", 208, 64, "QR 1", "r", 26], ["t", 64, 208, "? dh", "r", 26], ["t", 210, 208, "? dh in all", "r", 26]], "crop": [-10, -8, 292, 290]}]
+   ]
+  },
+  "fill": ["34", "234"]
+ },
+ "ido-1": {
+  "goal": "We find: the coins in dirhams, then the amount.",
+  "steps": [
+   "The note is QR 5.",
+   "Count the coins, the biggest first: 50, 75, 85, 86, 87 dh.",
+   "The coins make 87 dh.",
+   "So the coins are 87 dh. The amount is QR 5 and 87 dh."
+  ],
+  "why": "50 + 25 + 10 + 1 + 1 = 87 dh, and the note is QR 5.",
+  "say": [
+   "The note is QR 5.",
+   "The coins are 87 dh.",
+   "QR 5 and 87 dh."
+  ],
+  "answer": "87 dh. The amount is QR 5 and 87 dh."
+ },
+ "ido-2": {
+  "goal": "We find: each amount.",
+  "steps": [
+   "Notes are riyals. Coins are dirhams.",
+   "A has a QR 1 note and a 10 dh coin.",
+   "B has a QR 1 note and a 1 dh coin.",
+   "So A is QR 1 and 10 dh. B is QR 1 and 1 dh."
+  ],
+  "why": "The notes make the riyals and the coins make the dirhams.",
+  "say": [
+   "A: QR 1 and 10 dh.",
+   "B: QR 1 and 1 dh.",
+   "10 dh is more."
+  ],
+  "answer": "A: QR 1 and 10 dh. B: QR 1 and 1 dh.",
+  "pic": {
+   "fp": "1r8wryp",
+   "make": [
+    ["Take a QR 1 note and a 10 dh coin. This is amount A.", {"k": "gk", "p": [["mon", ["n1", "c10"]]]}],
+    ["Take a QR 1 note and a 1 dh coin. This is amount B.", {"k": "gk", "p": [["mon", ["n1", "c1"]]]}],
+    ["Look at the coin in A. How many 1 dh coins make 10 dh?", {"k": "gk", "p": [["mon", ["c10"]], ["mon", ["c1", "c1", "c1"], {"q": 1}]]}],
+    ["10 coins of 1 dh make 10 dh. The coin in B is only 1 of them.", {"k": "gk", "p": [["mon", ["c10"]], ["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1"]]]}]
+   ],
+   "see": [
+    ["Look at A and B. Each one has a note and a coin.", {"k": "own", "crop": [-8, -8, 360, 250]}],
+    ["Look at the notes. Notes are riyals. Read each note.", {"k": "own", "marks": [["ring", 10, 47, 134, 80], ["ring", 196, 47, 134, 80]], "crop": [-8, -8, 360, 250]}],
+    ["Look at the coins. Coins are dirhams. Read the number on each coin.", {"k": "own", "marks": [["ring", 11, 133, 84, 84], ["ring", 197, 138, 74, 74]], "crop": [-8, -8, 360, 250]}],
+    ["So write each amount: first the riyals, then the dirhams.", {"k": "own", "crop": [-8, -8, 360, 250]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the amount, from the chart.",
+  "steps": [
+   "Riyals: one QR 10 note is 1 ten. Three QR 1 notes are 3 ones.",
+   "Dirhams: there is no 10 dh coin. Write 0 tens.",
+   "The 5 dh coin is 5 ones.",
+   "So write 1, 3, 0 and 5 in the chart. The amount is QR 13 and 5 dh."
+  ],
+  "why": "Notes go in the riyals boxes. Coins go in the dirhams boxes.",
+  "say": [
+   "1 ten and 3 ones: QR 13.",
+   "0 tens and 5 ones: 5 dh."
+  ],
+  "answer": "Riyals: 1 ten, 3 ones. Dirhams: 0 tens, 5 ones. The amount is QR 13 and 5 dh.",
+  "pic": {
+   "fp": "1vl5t99",
+   "make": [
+    ["Take the money: one QR 10 note, three QR 1 notes and one 5 dh coin.", {"k": "gk", "p": [["mon", ["n10", "n1", "n1", "n1", "c5"]]]}],
+    ["Put the notes in one row. Notes are riyals. Count on from 10.", {"k": "gk", "p": [["row", ["mon", ["n10"]], ["mon", ["n1", "n1", "n1"]]], ["trk", ["10", "11", "12", "?"]]]}],
+    ["Put the coin in another row. Coins are dirhams.", {"k": "gk", "p": [["mon", ["n10", "n1", "n1", "n1"]], ["mon", ["c5"]]]}],
+    ["Exchange the coin for 1 dh coins. How many do you need?", {"k": "gk", "p": [["mon", ["c5"]], ["mon", ["c1", "c1"], {"q": 1}]]}]
+   ],
+   "see": [
+    ["Look at the notes and the coin. Look at the chart under them.", {"k": "own", "crop": [-8, -6, 622, 320]}],
+    ["How many QR 10 notes? They go in the riyals Tens box.", {"k": "own", "marks": [["ring", 1, 6, 128, 78], ["t", 58, 261, "?", "r", 32]], "crop": [-8, -6, 622, 320]}],
+    ["There is 1 ten. Now count the QR 1 notes. They go in riyals Ones.", {"k": "own", "marks": [["path", "M132 7 L526 7 L526 83 L132 83 Z", "g"], ["t", 58, 261, "1", "r", 32], ["t", 168, 261, "?", "r", 32]], "crop": [-8, -6, 622, 320]}],
+    ["There are 3 ones. Now look at the dirhams.", {"k": "own", "marks": [["ring", 528, 5, 78, 80], ["t", 58, 261, "1", "r", 32], ["t", 168, 261, "3", "r", 32]], "crop": [-8, -6, 622, 320]}],
+    ["Is there a 10 dh coin? How many 1 dh coins make the 5 dh coin?", {"k": "own", "marks": [["ring", 528, 5, 78, 80], ["t", 58, 261, "1", "r", 32], ["t", 168, 261, "3", "r", 32], ["t", 296, 261, "?", "r", 32], ["t", 406, 261, "?", "r", 32]], "crop": [-8, -6, 622, 320]}],
+    ["So fill the dirhams boxes. Then write the amount.", {"k": "own", "marks": [["t", 58, 261, "1", "r", 32], ["t", 168, 261, "3", "r", 32], ["t", 296, 261, "?", "r", 32], ["t", 406, 261, "?", "r", 32]], "crop": [-8, -6, 622, 320]}]
+   ]
+  },
+  "fill": ["0", "5"]
+ },
+ "wedo-1": {
+  "goal": "We find: 41 dh split into tens and ones.",
+  "steps": [
+   "Sara has QR 7 and 41 dh. Look at the dirhams: 41.",
+   "41 is 4 tens and 1 one.",
+   "Each ten is a 10 dh coin. The 1 one is a 1 dh coin.",
+   "So 41 dh = 40 dh + 1 dh."
+  ],
+  "why": "40 + 1 = 41.",
+  "say": [
+   "41 is 4 tens, 1 one.",
+   "40 dh and 1 dh.",
+   "40 + 1 = 41."
+  ],
+  "answer": "41 dh = 40 dh + 1 dh.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["pw", "41 dh", ["40 dh", "1 dh"]]]}]
+ },
+ "youdo-0": {
+  "goal": "We find: how many dirhams.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20, 30, 40, 50.",
+   "Count the extra squares in the next column: 9.",
+   "So 50 + 9 = 59. There are 59 dh."
+  ],
+  "why": "5 tens and 9 ones is 59.",
+  "say": [
+   "Count in 10s to 50.",
+   "Add 9 more.",
+   "It is 59 dh."
+  ],
+  "answer": "There are 59 dh.",
+  "pic": {
+   "fp": "i51j0w",
+   "make": [
+    ["Take one 10 dh coin for each full column. How much are they?", [{"k": "own", "marks": [["path", "M4 4 L74 4 L74 144 L4 144 Z", "r"]], "crop": [-30, -20, 208, 172], "h": 190}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"]]]}]],
+    ["Count in tens: 10, 20, 30, 40, 50. The full columns are 50 dh.", [{"k": "own", "marks": [["path", "M4 4 L74 4 L74 144 L4 144 Z", "r"], ["t", 39, -10, "50 dh", "r", 26]], "crop": [-30, -20, 208, 172], "h": 190}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"]]]}]],
+    ["Put one 1 dh coin on each extra square. Count on from 50.", {"k": "own", "marks": [["t", 11, -7, "10", "r", 19], ["t", 25, -7, "20", "r", 19], ["t", 39, -7, "30", "r", 19], ["t", 53, -7, "40", "r", 19], ["t", 67, -7, "50", "r", 19], ["dot", 81, 11, "o"], ["dot", 81, 25, "o"], ["dot", 81, 39, "o"], ["t", 106, 67, "?", "o", 13]], "crop": [-30, -20, 208, 172]}]
+   ],
+   "see": [
+    ["Look at the big square. The red square is 1 dirham.", {"k": "own", "marks": [["path", "M4 4 L18 4 L18 18 L4 18 Z", "r"], ["t", -14, 11, "1 dh", "r", 26]], "crop": [-30, -20, 208, 172]}],
+    ["Each full column is 10 dh. Count the full columns in tens.", {"k": "own", "marks": [["path", "M4 4 L74 4 L74 144 L4 144 Z", "r"], ["t", 39, -8, "?", "r", 13]], "crop": [-30, -20, 208, 172]}],
+    ["10, 20, 30, 40, 50. The full columns are 50 dh.", {"k": "own", "marks": [["path", "M4 4 L74 4 L74 144 L4 144 Z", "r"], ["t", 11, -7, "10", "r", 19], ["t", 25, -7, "20", "r", 19], ["t", 39, -7, "30", "r", 19], ["t", 53, -7, "40", "r", 19], ["t", 67, -7, "50", "r", 19]], "crop": [-30, -20, 208, 172]}],
+    ["Look at the next column. It is not full. How many squares are shaded?", {"k": "own", "marks": [["t", 11, -7, "10", "r", 19], ["t", 25, -7, "20", "r", 19], ["t", 39, -7, "30", "r", 19], ["t", 53, -7, "40", "r", 19], ["t", 67, -7, "50", "r", 19], ["path", "M74 4 L88 4 L88 130 L74 130 Z", "o"], ["t", 104, 67, "?", "o", 13]], "crop": [-30, -20, 208, 172]}],
+    ["So count on from 50. Write how many dirhams.", {"k": "own", "marks": [["t", 11, -7, "10", "r", 19], ["t", 25, -7, "20", "r", 19], ["t", 39, -7, "30", "r", 19], ["t", 53, -7, "40", "r", 19], ["t", 67, -7, "50", "r", 19], ["path", "M74 4 L88 4 L88 130 L74 130 Z", "o"], ["t", 104, 67, "?", "o", 13]], "crop": [-30, -20, 208, 172]}]
+   ]
+  },
+  "fill": ["59"]
+ },
+ "youdo-3": {
+  "goal": "We find: the one that is the same as QR 3 and 7 dh.",
+  "steps": [
+   "Riyals: 3.",
+   "Dirhams: 7 ones, not 7 tens.",
+   "a) has 70 dh. c) is QR 37. d) is QR 7.",
+   "So circle b) QR 3 + 7 dh."
+  ],
+  "why": "QR 3 and 7 dh is 3 riyals and 7 dirhams.",
+  "say": [
+   "3 riyals.",
+   "7 dirhams.",
+   "Circle b."
+  ],
+  "answer": "Circle b) QR 3 + 7 dh."
+ },
+ "youdo-4": {
+  "goal": "We find: all the amounts equal to QR 2 and 50 dh.",
+  "steps": [
+   "QR 2 + 50 dh: yes.",
+   "QR 2 and 5 dh: 5 dh, not 50 dh. No.",
+   "QR 1 + QR 1 + 50 dh: QR 2 and 50 dh. Yes.",
+   "QR 25: no.",
+   "So circle the first and the third."
+  ],
+  "why": "QR 1 + QR 1 is QR 2, so both show QR 2 and 50 dh.",
+  "say": [
+   "QR 2 and 50 dh.",
+   "QR 1 and QR 1: QR 2.",
+   "Two of them match."
+  ],
+  "answer": "Circle QR 2 + 50 dh and QR 1 + QR 1 + 50 dh."
+ },
+ "youdo-6": {
+  "goal": "We find: how much money Huda and Ali have altogether.",
+  "steps": [
+   "Huda: QR 5 and 3 coins of 25 dh: QR 5 and 75 dh.",
+   "Ali: QR 1 and 2 coins of 10 dh: QR 1 and 20 dh.",
+   "Riyals: 5 + 1 = 6. Dirhams: 75 + 20 = 95.",
+   "So they have QR 6 and 95 dh altogether."
+  ],
+  "why": "95 dh is less than 100, so the riyals stay QR 6.",
+  "say": [
+   "Huda: QR 5 and 75 dh.",
+   "Ali: QR 1 and 20 dh.",
+   "QR 6 and 95 dh."
+  ],
+  "answer": "They have QR 6 and 95 dh altogether."
+ },
+ "exit-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2, QR 3.",
+   "Then count on the coins in dirhams: 10, 20 dh.",
+   "So the total is QR 3 and 20 dh."
+  ],
+  "why": "The notes make QR 3 and the coins make 20 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 3.",
+   "The coins make 20 dh.",
+   "It is QR 3 and 20 dh."
+  ],
+  "answer": "The total is QR 3 and 20 dh.",
+  "note": "Exit answer key is empty; the guide says riyals 3, dirhams 20.",
+  "keep": [-1, -1, -1]
+ },
+ "exit-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2, QR 3, QR 4.",
+   "Then the coin: 5 dh.",
+   "So the total is QR 4 and 5 dh."
+  ],
+  "why": "The notes make QR 4 and the coins make 5 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 4.",
+   "The coins make 5 dh.",
+   "It is QR 4 and 5 dh."
+  ],
+  "answer": "The total is QR 4 and 5 dh.",
+  "note": "Exit answer key is empty; the guide says riyals 4, dirhams 5 ones.",
+  "keep": [-1, -1, -1]
+ },
+ "youdo-5": {
+  "goal": "We decide: is QR 1 and 10 dh the same as QR 1 and 1 dh?",
+  "steps": [
+   "The riyals are the same: QR 1.",
+   "10 dh is 1 ten. 1 dh is 1 one.",
+   "10 dh is more than 1 dh.",
+   "So circle False. 10 dh is more than 1 dh."
+  ],
+  "why": "10 dirhams is 9 more than 1 dirham.",
+  "say": [
+   "Both have QR 1.",
+   "10 dh is a ten.",
+   "1 dh is a one."
+  ],
+  "answer": "False. 10 dh is 1 ten of dirhams. 1 dh is 1 one. 10 dh is more."
+ },
+ "youdo-7": {
+  "goal": "We find: 4 coins that make QR 1 and 10 dh.",
+  "steps": [
+   "QR 1 and 10 dh is 110 dh.",
+   "Start with the biggest coin: 50 dh. 60 dh is left for 3 coins.",
+   "25 + 25 + 10 = 60.",
+   "Check: 50, 75, 100, 110. That is 4 coins.",
+   "So draw 50 dh, 25 dh, 25 dh and 10 dh."
+  ],
+  "why": "50 + 25 + 25 + 10 = 110 dh, with 4 coins.",
+  "say": [
+   "It is 110 dh.",
+   "Start with 50.",
+   "50, 75, 100, 110."
+  ],
+  "answer": "Draw 50 dh, 25 dh, 25 dh and 10 dh."
+ },
+ "pre-0": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, 100.",
+   "So 100 dirhams make QR 1."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is 1 riyal.",
+  "say": [
+   "2 coins of 50 dh.",
+   "50, 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "100 dirhams make QR 1."
+ },
+ "warm-1": {
+  "goal": "We find: what fraction is shaded when 3 of 8 equal parts are shaded.",
+  "steps": [
+   "Count all the equal parts: 8. That is the denominator.",
+   "Count the shaded parts: 3. That is the numerator.",
+   "So 3/8 (3 eighths) is shaded."
+  ],
+  "why": "3 of the 8 equal parts are shaded, so it is 3 eighths.",
+  "say": [
+   "Denominator: all the equal parts.",
+   "Numerator: the shaded parts.",
+   "It is 3 eighths."
+  ],
+  "answer": "3 eighths (3/8) is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 7 in 376.",
+  "steps": [
+   "Find the 7 in 376.",
+   "The 7 is in the tens column.",
+   "So the 7 is worth 70."
+  ],
+  "why": "The 7 is in the tens column: 7 tens is 70.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "7 tens is 70."
+  ],
+  "answer": "The 7 is worth 70."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 6, 6, 6 and 6 cm.",
+   "Add: 6 + 6 = 12. 12 + 6 = 18.",
+   "So 18 + 6 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 4,362 rounded to the nearest 100.",
+  "steps": [
+   "4,362 is between 4,300 and 4,400.",
+   "Mark halfway: 4,350.",
+   "4,362 is after halfway.",
+   "4,362 is nearer 4,400 than 4,300.",
+   "So 4,362 rounds to 4,400."
+  ],
+  "why": "4,362 is after halfway, 4,350, so it is nearer 4,400.",
+  "say": [
+   "4,362 is between 4,300 and 4,400.",
+   "It is after halfway.",
+   "4,362 rounds to 4,400."
+  ],
+  "answer": "4,362 rounds to 4,400."
+ },
+ "pre-1": {
+  "goal": "We find: how many dirhams are shaded.",
+  "steps": [
+   "Count the full columns in tens: 10, 20, 30.",
+   "Count the extra squares: 1, 2, 3, 4.",
+   "So 30 + 4 = 34. 34 dh are shaded."
+  ],
+  "why": "Each full column is 10 dh. Each extra square is 1 dh.",
+  "say": [
+   "3 tens is 30.",
+   "4 more is 34.",
+   "34 dh are shaded."
+  ],
+  "answer": "34 dh are shaded.",
+  "pic": {
+   "fp": "1xm97lx",
+   "see": [
+    ["Look at the big square. The red square is 1 dirham.", {"k": "own", "marks": [["path", "M4 4 L16 4 L16 16 L4 16 Z", "r"], ["t", -13, 10, "1 dh", "r", 19]], "crop": [-30, -18, 188, 150]}],
+    ["Look at the 3 full columns. Each column is 10 dh. Count in tens.", {"k": "own", "marks": [["path", "M4 4 L40 4 L40 124 L4 124 Z", "r"], ["t", 22, -7, "?", "r", 11]], "crop": [-30, -18, 188, 150]}],
+    ["10, 20, 30. The 3 full columns are 30 dh.", {"k": "own", "marks": [["path", "M4 4 L40 4 L40 124 L4 124 Z", "r"], ["t", 10, -6, "10", "r", 19], ["t", 22, -6, "20", "r", 19], ["t", 34, -6, "30", "r", 19]], "crop": [-30, -18, 188, 150]}],
+    ["Now look at the next column. How many more squares are shaded?", {"k": "own", "marks": [["t", 10, -6, "10", "r", 19], ["t", 22, -6, "20", "r", 19], ["t", 34, -6, "30", "r", 19], ["path", "M40 4 L52 4 L52 52 L40 52 Z", "o"], ["t", 66, 28, "?", "o", 11]], "crop": [-30, -18, 188, 150]}],
+    ["So count on from 30. Write how many dirhams.", {"k": "own", "marks": [["t", 10, -6, "10", "r", 19], ["t", 22, -6, "20", "r", 19], ["t", 34, -6, "30", "r", 19], ["path", "M40 4 L52 4 L52 52 L40 52 Z", "o"], ["t", 66, 28, "?", "o", 11]], "crop": [-30, -18, 188, 150]}]
+   ]
+  },
+  "fill": ["34"]
+ }
+}

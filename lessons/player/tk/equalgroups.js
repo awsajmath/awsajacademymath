@@ -63,7 +63,6 @@
     return { n, d: FW[w], N: intOf(m[3]), nm: (m[1] ? m[1].toLowerCase() + ' ' : w === 'half' ? '' : 'a ') + w };
   }
   const cap = x => x.charAt(0).toUpperCase() + x.slice(1);
-  const SKW = { 1: 'ones', 2: 'twos', 3: 'threes', 4: 'fours', 5: 'fives', 6: 'sixes', 7: 'sevens', 8: 'eights', 9: 'nines', 10: 'tens', 11: 'elevens', 12: 'twelves' };
   // the problem asks for a ×: "3 × 4 =" (either order) or "4 groups of 3" / "3 rows of 4"; returns [first, second] as written
   function mulOf(P, G, E) {
     const ex = P.ex;
@@ -193,9 +192,9 @@
     },
     // what the model shows (tools_touch_test): the plates and the counters (how many), the readings on show
     // (the counters are there to count: their number is written only once the total is shown)
-    shows(ctx) { const s = ctx.s; if (s.big) return def.read(ctx).filter(it => ctx.shown(it.k)).map(it => it.val); const out = [String(s.G)], e = eachOf(s); if (s.mode === 'group') out.push(String(s.E)); if (e != null && done(s)) out.push(String(e)); def.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); }); return out; },
+    shows(ctx) { const s = ctx.s; if (s.D && ctx.mode === 'show') return window.AwsajArr.words1(ctx).flatMap(t => (t.match(/\d[\d,]*/g) || []).map(x => x.replace(/,/g, ''))); if (s.big) return def.read(ctx).filter(it => ctx.shown(it.k)).map(it => it.val); const out = [String(s.G)], e = eachOf(s); if (s.mode === 'group') out.push(String(s.E)); if (e != null && done(s)) out.push(String(e)); def.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); }); return out; },
     // a total that is the problem's answer (not one it gives) becomes a "?"
-    hideAnswer(cfg, A) { if (cfg.total != null && !isQ(cfg.total) && A.hit(num(cfg.total, NaN)) && cfg.groups != null && cfg.each != null && !isQ(cfg.groups) && !isQ(cfg.each)) cfg.total = '?'; return cfg; },
+    hideAnswer(cfg, A) { if (!cfg.remainder && cfg.total != null && !isQ(cfg.total) && A.hit(num(cfg.total, NaN)) && cfg.groups != null && cfg.each != null && !isQ(cfg.groups) && !isQ(cfg.each)) cfg.total = '?'; return cfg; },
     // a ÷ problem whose set-up misses its numbers (26 ÷ 4 loaded as 6 groups of 4): share a between b plates (TOOLS_HANDOFF job 2)
     fromSum(c, ex) {
       if (ex.op !== '/' || !Number.isInteger(ex.a) || !Number.isInteger(ex.b) || ex.b < 1 || ex.a < 1 || ex.a > 120 || ex.b > 20) return null;
@@ -208,6 +207,22 @@
        "4 × ? = 24" / "? × 4 = 24": share 24 between 4 plates. "Share the dates" with groups and each given: share them.
        A × problem or a count in 2s / 5s / 10s whose total is the answer: the total becomes a "?". */
     fromProb(c, P) {
+      const ARR = window.AwsajArr, r = def.fromWords(c, P), c1 = r || c; if (!ARR || !P || !P.text) return r;
+      const T0 = num(c1.total, NaN), G0 = num(c1.groups, NaN), E0 = num(c1.each, NaN), it = c.item, gv = P.gives || [], inG2 = v => gv.some(x => near(x, v));
+      const Gn = isQ(c1.groups) && T0 && E0 ? Math.floor(T0 / E0) : G0, En = isQ(c1.each) && T0 && G0 ? Math.floor(T0 / G0) : E0; if (!(Gn >= 1 && En >= 1)) return r;
+      const fd = P.text.match(/(?<!\d)(\d+)\/(\d+)\s*÷\s*(\d+)(?!\d|\/)/); if (fd && +fd[1] % +fd[3] === 0 && +fd[1] <= 40) return G0 === +fd[3] && T0 === +fd[1] && isQ(c1.each) ? r : { groups: +fd[3], each: '?', total: +fd[1], answer: +fd[1] / +fd[3], item: it };
+      const NN = isQ(c1.total) || !T0 ? null : T0, at = (x, y) => { try { return ARR.goal(P, x, y, x * y, { N: NN && NN >= x * y && NN < x * y + Math.max(x, y) ? NN : null }); } catch (e) { return null; } };
+      let R = Gn, C = En, g = at(R, C), moved = false;
+      // "Circle groups of 3. 18 ÷ 3 =": make groups of 3 (not 3 plates)
+      if (g && g.kind === 'div' && R !== C && new RegExp(`groups? of ${g.b}(?!\\d)|in ${g.b}s\\b`, 'i').test(P.text) && near(g.b, R)) { const h = at(C, R); if (h && h.kind === 'div' && h.by === 'group') { [R, C] = [C, R]; g = h; } }
+      if (!g && !(inG2(Gn) && inG2(En))) { const b = ARR.fitRC(P, Gn, En); if (b && (!gv.length || [b.rows, b.cols, b.rows * b.cols].some(inG2))) { R = b.rows; C = b.cols; g = at(R, C); moved = true; } }
+      if (!g || R > 60) return r;
+      const T1 = R * C + (g.rem || 0);
+      if (g.kind === 'div' && g.by === 'share' || g.kind === 'frac' && g.by === 'r') return isQ(c1.each) && G0 === R && T0 === T1 ? r : { groups: R, each: '?', total: T1, answer: C, item: it };
+      if (g.kind === 'div') return isQ(c1.groups) && E0 === C && T0 === T1 ? r : { groups: '?', each: C, total: T1, answer: R, item: it };
+      return moved && g.kind !== 'miss' ? { groups: R, each: C, total: '?', answer: R * C, item: it } : r;
+    },
+    fromWords(c, P) {
       if (!P) return null;
       const t = String(P.text || ''), G = num(c.groups, NaN), E = num(c.each, NaN), T0 = num(c.total, NaN), it = c.item;
       const rel = (a, b) => G === a || T0 === b || (fin(G) && fin(E) && G * E === b);
@@ -239,11 +254,46 @@
     },
     /* Show me (tool audit redesign 4, Tim 11 Dec): share one at a time ("put 1 on each plate"), or make groups of the size,
        until you cannot; what stays is left over; the last step lands on the answer (6 r 2), blue under the plates. */
+    /* Every other kind (22 Dec: groups of, stories, a second sum after the first, the missing number, counting in 2s, is it a
+       factor) comes from the shared reader and plans (AwsajArr, array.js), drawn on plates. The share with its pile of counters
+       stays for a plain ÷ and a fraction of an amount. */
     demo(ctx, P) {
+      if (!ctx.start) return null; P = P || {};
+      const ARR = window.AwsajArr, S0 = JSON.parse(ctx.start), T0 = S0.big ? S0.bigT : S0.items.length;
+      const R = S0.mode === 'group' ? Math.floor(T0 / S0.E) : S0.G, C = S0.mode === 'share' ? Math.floor(T0 / S0.G) : S0.E;
+      let G = null; try { G = ARR && R >= 1 && C >= 1 ? ARR.goal(P, R, C, R * C, { N: T0 }) : null; } catch (e) { G = null; }
+      const plain = !G || (!G.pre.length && !G.post.length && !G.verdict && (G.kind === 'div' ? (G.by === 'share') === (S0.mode === 'share') : G.kind === 'frac' ? !G.left && G.by === 'r' : G.kind === 'miss' && G.by === 'r'));
+      const lab = String(P.text || ''), V = !G && ARR ? ARR.vals(P) : [], Q0 = S0.mode === 'group' ? R : C, f0 = fracOf(lab);
+      const odd = /use this to find/i.test(lab) || !G && (/prime|factor|perimeter|average|mean\b|mode\b|%|ratio|\d : \d|fourths \(/i.test(lab) || (!f0 && ARR && ARR.known(P) && !/\d\s*÷\s*\d+ =/.test(lab)) || (!f0 && V.length && !V.some(x => near(x, Q0))));
+      const old = plain && S0.mode !== 'show' && !S0.big && !odd && !(G && G.kind === 'frac' && !(f0 && f0.n === G.n && f0.d === G.d)) ? def.demoShare(ctx, P) : null;
+      if (old) return def.moves(old, P);
+      if (!G && S0.mode === 'show' && ARR && !S0.big) {
+        const e = eachOf(S0), mu = e == null || pileOf(S0).length ? null : mulOf(P, S0.G, e), an = V;
+        if (mu && !ARR.known(P) && !/True.*False|\bprime\b|which/i.test(lab) && (!an.length || an.some(x => near(x, S0.G * e)))) G = { kind: mu.x ? 'mul' : 'rows', word: 'groups', a: mu.a, b: mu.b, R: S0.G, C: e, T: S0.G * e, pre: [], post: [], rem: 0, u: 'r', end: S0.G * e };
+      }
+      return (G && ARR ? ARR.plan(G, { look: G.kind === 'area' || G.kind === 'square' ? 'tiles' : 'plates' }) : null) || (ARR ? ARR.more(P, { look: 'plates', G: S0.G, gs: S0.mode === 'show' && !S0.big && !pileOf(S0).length ? counts(S0) : null }) : null);
+    },
+    // the share's steps with their moves: the counters go from the pile to the plates
+    moves(p, P) {
+      const m = String(P.text || '').match(/(?<!\d)(\d+)\/(\d+)\s*÷\s*(\d+)/), U = { 2: 'halves', 3: 'thirds', 4: 'fourths', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 11: 'elevenths', 12: 'twelfths' };
+      if (m) { if (!U[m[2]] || +m[1] % +m[3]) return null; const q = +m[1] / +m[3], fr = `${q}/${m[2]}`, E = TK.EQ;      // 4/5 ÷ 2: 4 fifths shared by 2 is 2 fifths
+        p = { eq: d => `${E.g(m[1] + '/' + m[2])}${E.op('/')}${E.g(m[3])}<span class="eq-op">=</span>${E.a(fr, d)}`, steps: p.steps.map((x, i) => Object.assign({}, x, i === 0 ? { say: `<span class="dm-y">${m[1]} ${U[m[2]]}</span> to share. <span class="dm-y">${m[3]}</span> plates.<br>Each counter is 1/${m[2]}.` } : i === p.steps.length - 1 ? { say: `<span class="dm-a">${q} ${U[m[2]]}</span> on each plate.<br>${m[0]} = <span class="dm-a">${fr}</span>.` + E.end(`Every counter is 1/${m[2]}, before and after.`, `<b>${m[1]}</b> ${U[m[2]]} shared by <b>${m[3]}</b> is <b>${q}</b> ${U[m[2]]}.`) } : {})) }; }
+      p.steps.forEach((x, i) => { x.anim = ctx => {
+        const M = window.AwsajMotion, svg = ctx.svg(), a = (ctx._egAt || {})[i], b = (ctx._egAt || {})[i + 1]; if (!M || !svg) return null; const q = M.seq(svg);
+        const mv = a && b ? ctx.s.items.filter(it => it.g >= 0 && a.g[it.id] != null && a.g[it.id] !== it.g) : [], nth = {}, L = [];
+        // sharing: one for every plate, then the next one for every plate; grouping: one full group, then the next
+        mv.forEach(it => { nth[it.g] = (nth[it.g] || 0) + 1; L.push([ctx.s.mode === 'group' ? it.g * 1000 + nth[it.g] : nth[it.g] * 1000 + it.g, it]); });
+        L.sort((u, v) => u[0] - v[0]); const gap = Math.min(300, 6000 / Math.max(1, L.length));
+        L.forEach(([, it], k) => { const el = svg.querySelector(`[data-i="${it.id}"]`), A = a.P[it.id], B = b.P[it.id], ms = k * gap + 560, off = { transform: `translate(${(A[0] - B[0]).toFixed(1)}px,${(A[1] - B[1]).toFixed(1)}px)` };
+          q.to(el, [Object.assign({ offset: 0 }, off), Object.assign({ offset: k * gap / ms }, off), { transform: 'translate(0,0)', offset: 1 }], { ms, with: k > 0 }); });
+        const n = [...svg.querySelectorAll('.eg-na, .eg-n')]; if (n.length) q.fade(n); const o = [...svg.querySelectorAll('.eg-out')]; if (o.length) q.draw(o);
+        return q.play(); }; });
+      return p;
+    },
+    demoShare(ctx, P) {
       if (!ctx.start) return null;
       const S0 = JSON.parse(ctx.start); if (S0.big) return null;     // too many to draw: no plan (never cut numbers)
       P = P || {};
-      if (S0.mode === 'show') return def.demoGroups(S0, P);
       if (S0.mode !== 'share' && S0.mode !== 'group') return null;
       const N0 = S0.items.length, w = S0.item ? ' ' + S0.item : '';
       const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
@@ -262,10 +312,11 @@
       const mf = mfOf(P);
       if (mf && !(share && !R && mf.k === D && mf.r === N0 && D <= LIM && Q <= LIM)) return null;
       if (ans.length && !ans.some(x => Math.abs(x - Q) < 1e-9)) return null;
-      const steps = [{ say: share ? `${SP('y', N0)} to share. ${SP('y', D)} plates.` : `${SP('y', N0)}${w}. Make groups of ${SP('y', D)}.`, run: reset }];
-      steps.push({ say: share ? `Share. Put ${SP('o', 1)} on each plate.<br>Keep going until you cannot share.` : `Make a group of ${SP('o', D)}.<br>Keep going until you cannot.`, run: X => { reset(X); one(X); } });
-      if (Q > 1) steps.push({ say: share ? `Keep sharing: ${SP('o', 1)} more on each plate.` : `Keep making groups of ${SP('o', D)}.`, run: X => { reset(X); all(X); } });
-      if (R) steps.push({ say: share ? `${SP('g', R)} left. ${R} is less than ${D}.<br>We cannot share again.` : `${SP('g', R)} left. ${R} is less than ${D}.<br>Not enough for a group.`, run: X => { reset(X); all(X); } });
+      const TY = (window.AwsajArr || {}).try || {}, PD = { look: 'plates', dc: '#e63946', nm: share ? 'plate' : 'group', R: share ? D : Q, C: share ? Q : D, head: share ? null : { t: `${D} in each group`, k: 'y' } }, no = () => false;
+      const steps = [{ try: false, say: share ? `${SP('y', N0)} to share. ${SP('y', D)} plates.` : `${SP('y', N0)}${w}. Make groups of ${SP('y', D)}.`, run: reset }];
+      steps.push({ say: share ? `Share. Put ${SP('o', 1)} on each plate.<br>Keep going until you cannot share.` : `Make a group of ${SP('o', D)}.<br>Keep going until you cannot.`, run: X => { reset(X); one(X); }, try: (share ? TY.deal && TY.deal(PD, `Put ${SP('o', 1)} on each plate.`, N0, { once: true }) : Q === 1 && TY.rows ? null : false) || no });
+      if (Q > 1) steps.push({ say: share ? `Keep sharing: ${SP('o', 1)} more on each plate.` : `Keep making groups of ${SP('o', D)}.`, run: X => { reset(X); all(X); }, try: (share ? TY.deal && TY.deal(PD, R ? `Keep sharing until you can't fill every plate.` : `Keep sharing until all ${SP('y', N0)} are used.`, N0, { from: 1 }) : TY.rows && TY.rows(PD, `Keep making groups of ${SP('y', D)}. Tap + to add a group.`, { from: 1, of: N0 })) || no });
+      if (R) steps.push({ say: share ? `${SP('g', R)} left. ${R} is less than ${D}.<br>We cannot share again.` : `${SP('g', R)} left. ${R} is less than ${D}.<br>Not enough for a group.`, run: X => { reset(X); all(X); }, try: { ask: `[[${R}]] left. That is less than ${D}.<br>${share ? 'We cannot share again.' : 'Not enough for a group.'}`, hint: 'Count what is left over.' } });
       const tail = R ? `<br>${SP('a', R)} left over.` : '', B = TK.EQ.b;
       const fin2 = X => { reset(X); all(X); X.dmHide = !share; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); };
       if (mf) {
@@ -294,49 +345,16 @@
       const rep = (k, x, s) => k <= 6 ? `${Array(k).fill(x).join(' + ')} = ${s}` : `${k} × ${x} = ${s}`;
       const steps = [
         { say: unit ? `${Nm} means ${SP('o', d)} equal groups.` : `For ${nm}, make ${SP('o', d)} equal groups.`, run: h.reset },
-        { say: `Share ${SP('y', fmt(N))}. Put ${SP('o', 1)} on each plate.<br>Keep going.`, run: X => { h.reset(X); h.all(X); } },
+        { say: `Share ${SP('y', fmt(N))}. Put ${SP('o', 1)} on each plate.<br>Keep going.`, run: X => { h.reset(X); h.all(X); }, try: (window.AwsajArr && window.AwsajArr.try.deal({ look: 'plates', dc: '#e63946', nm: 'plate', R: d, C: q }, `Share all ${SP('y', fmt(N))} equally.`, N)) || (() => false) },
       ];
       if (unit) steps.push({ say: `${SP('a', q)} on each plate.<br>${Nm} of ${fmt(N)} is ${SP('a', q)}.${E.end(`${rep(d, q, fmt(N))}.`, `${Nm} of ${fmt(N)} is ${B(q)}.`)}`,
         run: X => { h.reset(X); h.all(X); X.dmHide = false; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
       else {
-        steps.push({ say: `${SP('o', q)} on each plate.<br>1/${d} of ${fmt(N)} is ${SP('o', q)}.`, run: X => { h.reset(X); h.all(X); X.dmHide = false; } });
+        steps.push({ say: `${SP('o', q)} on each plate.<br>1/${d} of ${fmt(N)} is ${SP('o', q)}.`, try: { ask: `Count 1 plate. There are [[${q}]] on each plate.<br>1/${d} of ${fmt(N)} is [[${q}]].` }, run: X => { h.reset(X); h.all(X); X.dmHide = false; } });
         steps.push({ say: `${SP('y', f.n)} plates: ${rep(f.n, q, SP('a', A))}.<br>${Nm} of ${fmt(N)} is ${SP('a', A)}.${E.end(`1/${d} of ${fmt(N)} is ${q}, so ${nm} is ${f.n} × ${q} = ${A}.`, `${Nm} of ${fmt(N)} is ${B(A)}.`)}`,
           run: X => { h.reset(X); h.all(X); X.dmHide = false; X.dmOut = f.n; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
       }
       return { eq: dn => `${E.g(frac)}<span class="eq-w">of</span>${E.g(fmt(N))}<span class="eq-op">=</span>${E.a(A, dn)}`, steps };
-    },
-    /* Groups of (round 2 spec): multiply ("Make 3 groups." / "Put 2 on each plate." / "Count in 2s: 2, 4, 6." /
-       "3 groups of 2 is 6. 3 × 2 = 6.") and count in 2s, 5s, 10s ("5 in each group." / "Count in 5s: 5, 10, 15." /
-       "3 fives are 15."). Only when the words ask for it, up to 12 plates and 12 on a plate, nothing left over. */
-    demoGroups(S0, P) {
-      const G = S0.G, Ec = eachOf(S0); if (Ec == null || pileOf(S0).length || !S0.items.length) return null;
-      if (G < 1 || G > LIM || Ec < 1 || Ec > LIM) return null;
-      const A = G * Ec, ans = P.ans || []; if (ans.length && !ans.some(x => near(x, A))) return null;
-      const sk = G >= 2 && skipOf(P, Ec), mu = sk ? null : mulOf(P, G, Ec); if (!sk && !mu) return null;
-      const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, B = E.b, yg = young();
-      const words = !(mu && mu.x) && yg;          // Pre-K to grade 1: "3 groups of 2 = ▢" (unless the problem writes ×)
-      const a = mu ? mu.a : G, b = mu ? mu.b : Ec;
-      const tot = []; for (let k = 1; k <= G; k++) tot.push(k * Ec);
-      // more than 6 plates: the skip count, not a long sum (design review 12 Dec)
-      const why = G <= 6 ? `${Array(G).fill(Ec).join(' + ')} = ${A}.` : `Count in ${Ec}s ${G} times: ${tot.join(', ')}.`;
-      const count = `Count in ${Ec}s: ${tot.slice(0, -1).concat([SP('a', A)]).join(', ')}.`;
-      const start = X => { X.dmNoPile = true; X.dmHide = true; X.dmRun = false; X.dmA = false; X.rev = {}; };
-      const counting = X => { X.dmRun = true; X.dmA = true; };
-      const fin2 = X => { X.dmRun = true; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); };
-      let steps;
-      if (sk) {
-        const nmw = SKW[Ec];
-        steps = [{ say: `${SP('y', Ec)} in each group.`, run: start }, { say: count, run: counting },
-          { say: `${G} ${nmw} are ${SP('a', A)}.${E.end(why, `${G} ${nmw} are ${B(A)}.`)}`, run: fin2 }];
-      } else {
-        const xs = (!yg || mu.x) ? `<br>${a} × ${b} = ${SP('a', A)}.` : '';
-        steps = [{ say: `Make ${SP('y', G)} group${G === 1 ? '' : 's'}.`, run: X => { start(X); X.items = []; X.nx = 0; } },
-          { say: `Put ${SP('y', Ec)} on each plate.`, run: X => { build(X, G, Ec, true, 0); } },
-          { say: count, run: counting },
-          { say: `${G} group${G === 1 ? '' : 's'} of ${Ec} is ${SP('a', A)}.${xs}${E.end(why, `${G} group${G === 1 ? '' : 's'} of ${Ec} is ${B(A)}.`)}`, run: fin2 }];
-      }
-      const eqW = `${E.g(G)}<span class="eq-w">group${G === 1 ? '' : 's'} of</span>${E.g(Ec)}`;
-      return { eq: dn => `${words ? eqW : `${E.g(a)}${E.op('*')}${E.g(b)}`}<span class="eq-op">=</span>${E.a(A, dn)}`, steps };
     },
     // a loaded problem with no Show me plan: no Show answer / Show steps of our own (as the place value chart)
     hasAnswer: ctx => !ctx.loaded || !!ctx.dplan,
@@ -416,6 +434,7 @@
       s.G--; delete s.col['g' + s.G];
     },
     draw(ctx) {
+      if (window.AwsajArr && window.AwsajArr.draw(ctx, 'Equal groups on plates')) return;
       const { s, v } = ctx, sel = ctx.sel || {}, np = pileOf(s).length;
       // the labels are at least 17 px on screen (aimed at 18.5: the controls under the picture take some of the room) (times A+) however small the room draws the picture (tool audit D15, small text)
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, want = 18.5 * (ctx.z || 1), k0 = rm.w > 0 ? rm.w / W : 0;
@@ -423,6 +442,7 @@
       LBL = 22; const H0 = lay(s).H, kPx = k0 > 0 ? Math.min(k0, rm.h > 40 ? rm.h / H0 : k0) : 0;
       LBL = kPx > 0 ? Math.round(clamp(want * 1.08 / kPx, 22, 60)) : 22;
       const L = lay(s), P = posOf(s, L), nfs = kPx > 0 ? clamp(want / kPx, 20, 64) : 20;
+      if (s.dmA && !s.dmHide) L.H += nfs;      // the big answer under the last plates
       const Q = L.pile;
       if (s.big) return def.drawBig(ctx, lay(Object.assign({}, s, { E: 1 })), nfs);   // plates sized for the room, not for 43 counters
       let g = L.noPile ? '' : `<rect class="eg-pile${sel.pile ? ' hi' : ''}" data-pile="1" x="${Q.x}" y="${Q.y}" width="${Q.w}" height="${Q.h}" rx="22"/>`;
@@ -441,6 +461,7 @@
         g += `<g class="eg-it${sel.i === it.id ? ' sel' : ''}" data-i="${it.id}"><circle class="eg-c" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" style="fill:${esc(c)}"/>` +
           `<circle class="eg-shine" cx="${(x - r * 0.32).toFixed(1)}" cy="${(y - r * 0.32).toFixed(1)}" r="${(r * 0.3).toFixed(1)}"/></g>`;
       });
+      if (ctx.stp && ctx.stp.demo) (ctx._egAt = ctx._egAt || {})[ctx.stp.i] = { P, g: s.items.reduce((o, it) => { o[it.id] = it.g; return o; }, {}) };      // where the counters are at this step: the next one moves them from there
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${L.H}" xmlns="${NS}" role="img" aria-label="Share and group: ${s.G} plates">${g}</svg>`;
       size(ctx, W, L.H);
     },

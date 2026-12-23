@@ -361,6 +361,18 @@
     });
     return out.join('\n');
   }
+  // a page the browser lays out taller than its paper is made smaller to fit (as in sheetkey.js), or its last problem would be cut
+  async function fitPages(d) {
+    await new Promise(r => setTimeout(r, 50)); if (d.body) d.body.getBoundingClientRect();   // the fonts are listed after the first layout
+    if (d.fonts) await Promise.all([...d.fonts].map(f => f.load().catch(() => {})));
+    // a teacher card longer than one page would leave its last lines alone on the next: a little smaller, so it stays whole
+    d.querySelectorAll('.twgrid').forEach(g => [...g.querySelectorAll('.card')].forEach((c, i) => { const room = (i < 2 ? 254 : 268) * 96 / 25.4;
+      g.style.alignItems = 'start'; for (let z = .97; z > .78 && c.getBoundingClientRect().height > room; z -= .03) c.style.zoom = z; g.style.alignItems = ''; }));
+    d.querySelectorAll('.pbody').forEach(pb => { const bl = [...pb.querySelectorAll('.blk')], hs = bl.map(b => Math.min(parseFloat(b.style.height) || 0, pb.clientHeight));
+      const tall = () => pb.scrollHeight > pb.clientHeight + 2;
+      const over = () => tall() || [...pb.querySelectorAll('.row')].some(r => { const e = r.getBoundingClientRect().bottom + 3; return [...r.children].some(c => c.getBoundingClientRect().bottom > e || (!c.matches('.calcA') && Math.max(...[...c.children].map(x => x.getBoundingClientRect().bottom)) > c.getBoundingClientRect().bottom - 6)); });
+      if (tall()) for (let z = .97; z > .6 && over(); z -= .03) bl.forEach((b, i) => { b.style.zoom = z; if (hs[i]) b.style.height = hs[i] / z + 'px'; }); });
+  }
   async function openCombined(sel, layout) {
     const w = window.open('', '_blank');
     if (!w) { toast('Allow pop-ups for this site to open the print document.'); return; }
@@ -411,7 +423,7 @@
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${esc(lessonBase())}"><title>${esc(head)} · Print</title>
 <style>${css}</style>
 <style>
-@page twport{size:A4 portrait;margin:12mm 12mm 14mm}@page twland{size:A4 landscape;margin:10mm 10mm 12mm}
+@page{size:A4;margin:0}@page twport{size:A4 portrait;margin:12mm 12mm 14mm}@page twland{size:A4 landscape;margin:10mm 10mm 12mm}
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-400.woff) format('woff');font-weight:400}
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-700.woff) format('woff');font-weight:700}
 .imgpage{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden}.imgpage img{width:100%;height:100%;object-fit:contain;display:block}
@@ -424,7 +436,7 @@
 @media print{#ppbar{display:none}body{background:#fff}}
 </style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">${LU('printer').replace('class="lu"', 'class="lu" width="20" height="20" style="vertical-align:-4px;margin-right:6px"')}Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
 ${main}${tw}</body></html>`;
-    try { w.document.open(); w.document.write(html); w.document.close(); }
+    try { w.document.open(); w.document.write(html); w.document.close(); fitPages(w.document).catch(() => {}); }
     catch (e) { toast('The print document could not open: ' + e.message); }
   }
   // a PDF prints through a hidden frame (Chrome and Edge print the PDF itself); if that is blocked, it opens in a new tab
@@ -448,7 +460,7 @@ ${main}${tw}</body></html>`;
   // ELL access, Tier 2 access, Watch for ...). The player shapes them into colored blocks (.gblk.k-*); parts() reads either.
   const GKIND = [
     ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
-    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'The Essential Point'],
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
@@ -510,7 +522,7 @@ ${main}${tw}</body></html>`;
   }
   // the parts of one shaped note: { stu, point, steps, say, student, watch, ell, tier2, other: [{label, html}], tools }
   function parts(host) {
-    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null, best: null };
+    const P = { stu: [], point: [], steps: [], say: [], student: [], tell: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null, best: null };
     const inner = gbl => { const c = gbl.cloneNode(true); const s = c.querySelector('.gsub'); const sub = s ? s.textContent.replace(/:\s*$/, '').trim() : '';
       if (s) s.remove(); let h = c.innerHTML.trim(); const m = h.match(/^<p>([\s\S]*)<\/p>$/); if (m && !/<p>/.test(m[1])) h = m[1].trim(); return { sub, h }; };
     const stepsOf = h => { const box = document.createElement('div'); box.innerHTML = h;
@@ -535,7 +547,7 @@ ${main}${tw}</body></html>`;
         if (kind === 'stu') P.stu.push(h);
         else if (kind === 'pt') P.point.push(sub ? `<b>${esc(sub)}:</b> ${h}` : h);
         else if (kind === 'do') { if (sub) P.other.push({ label: sub, html: h }); else P.steps.push(...stepsOf(h)); }
-        else if (kind === 'say') { if (/students/i.test(sub)) P.student.push(h); else P.say.push(h); }
+        else if (kind === 'say') { if (/^tell students/i.test(sub)) P.tell.push(h); else if (/students/i.test(sub)) P.student.push(h); else P.say.push(h); }
         else if (kind === 'watch') P.watch.push(h);
         else if (kind === 'acc') { if (/tier|sped/i.test(sub)) P.tier2.push(/sped/i.test(sub) ? `<b>SPED:</b> ${h}` : h); else P.ell.push(h); }
         else P.other.push({ label: sub || label, html: h });
@@ -543,7 +555,7 @@ ${main}${tw}</body></html>`;
     });
     return P;
   }
-  const hasParts = P => P.stu.length + P.steps.length + P.say.length + P.student.length + P.watch.length + P.ell.length + P.tier2.length + P.point.length > 0;
+  const hasParts = P => P.stu.length + P.steps.length + P.say.length + P.student.length + P.tell.length + P.watch.length + P.ell.length + P.tier2.length + P.point.length > 0;
   const unq = h => h.replace(/<b class="kw">“([\s\S]*?)”<\/b>/g, '“$1”');   // the Say line is bold already
   const watchHtml = h => h.replace(/\s*Response:\s*/i, '<br><b class="rs">Say:</b> ');
 
@@ -563,8 +575,10 @@ ${main}${tw}</body></html>`;
   const STEPS_SHOWN = 3;
   function scriptHtml(P) {
     let h = '';
-    if (P.point.length) h += `<div class="tws-pt"><b class="tws-pl">Point:</b> ${P.point.join(' ')}</div>`;
+    if (P.point.length) h += `<div class="tws-pt"><b class="tws-pl">The Essential Point:</b> ${P.point.join(' ')}</div>`;
     P.say.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-say">${unq(s)}</span></div>`; });
+    // Tell students = the teacher's words to the class (final audit, 23 Dec: "Use a ruler." was shown as what students say)
+    P.tell.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-st tws-tell">Tell students: <b>${unq(s)}</b></span></div>`; });
     P.student.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-stic">🙋</span><span class="tws-st">Students say: <b>${unq(s)}</b></span></div>`; });
     const fold = P.steps.length > STEPS_SHOWN + 1;
     P.steps.forEach((s, i) => {
@@ -756,10 +770,10 @@ ${main}${tw}</body></html>`;
     P.stu.forEach(s => { h += `<div class="stu">${s}</div>`; });
     if (e.learn) h += keyWordsHtml();
     if (e.same) return h + `<div class="same">Same notes as ${esc(e.same)}.</div></div>`;
-    if (P.point.length) h += `<h5 class="pt">Point</h5><p>${P.point.join(' ')}</p>`;
+    if (P.point.length) h += `<h5 class="pt">The Essential Point</h5><p>${P.point.join(' ')}</p>`;
     if (P.steps.length) h += `<h5 class="do">Do</h5>${li(P.steps)}`;
     twOther(P).forEach(o => { h += (o.nw ? '<div class="tw-nowrite">' : '') + `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>` + (o.nw ? '</div>' : ''); });
-    if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
+    if (P.say.length || P.tell.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.concat(P.tell).map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length || P.tell.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
     const acc = twAcc(P); if (acc.length) h += `<h5 class="ell">Additional supports: ELL access / Tier 2-3 access</h5><p>${acc.join('<br>')}</p>`;
     const bt = twOn('toolnotes') && bestText(P); if (bt) h += `<div class="tl bt tw-toolnotes"><b>Best tools:</b> ${bt}</div>`;
@@ -771,11 +785,11 @@ ${main}${tw}</body></html>`;
     const P = e.P;
     let c1 = `<b class="t">${esc(e.label)}</b>` + (e.q ? `<span class="q">${esc(e.q)}</span>` : '') + P.stu.map(s => `<div class="stu">${s}</div>`).join('');
     if (e.learn) c1 += keyWordsHtml();
-    if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">Point:</b> ${P.point.join(' ')}</div>`;
+    if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">The Essential Point:</b> ${P.point.join(' ')}</div>`;
     if (e.same) return `<tr><td>${c1}</td><td colspan="4" class="same">Same notes as ${esc(e.same)}.</td></tr>`;
     const tn = twOn('toolnotes');
     const c2 = li(P.steps) + twOther(P).map(o => `<p${o.nw ? ' class="tw-nowrite"' : ''}><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (tn && bestText(P) ? `<p class="tl bt tw-toolnotes"><b>Best tools:</b> ${bestText(P)}</p>` : '') + (tn && toolsText(P) ? `<p class="tl tw-toolnotes"><b>Tools:</b> ${toolsText(P)}</p>` : '');
-    const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
+    const c3 = P.say.concat(P.tell).map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
     const c4 = P.watch.map(watchHtml).join('<br>');
     const c5 = twAcc(P).join('<br>');
     const s = supportHtml(P);
@@ -835,7 +849,7 @@ td{vertical-align:top;padding:2mm;border-bottom:1px solid #ccc}tr{break-inside:a
 .sup p,.sup ol{margin:0 0 1mm}.sup ol{padding-left:5mm}.sup b.sh{color:#1f6b4a}tr.suprow td{border-bottom:1px solid #ccc}td.suph{font:700 9pt Lexend,sans-serif;color:#1f6b4a;text-align:right}td.sup{border-radius:0;margin:0}
 td:first-child{width:23%}td b.t{font:700 10.5pt Lexend,sans-serif;color:#1f4e8c;display:block}
 td .q{font-style:italic;color:#444;font-size:9pt;font-family:Andika,Lexend,sans-serif}.ptl{font-size:9pt;margin-top:1mm}
-tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
+tr.sec{break-after:avoid}tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
 .none{font:11pt Lexend,sans-serif;color:#666;margin-top:20px}
 `;
     const bodyHtml = `<div class="hd"><h1>${esc(L.title || '')}</h1><span>${esc([L.gradeName || L.grade, 'Teacher wording', what].filter(Boolean).join(' · '))}${L.ccss ? ' · ' + esc(L.ccss) : ''}</span></div>
@@ -860,6 +874,8 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   window.AwsajNav.closeAll = closeAll;
   // Resources (M20, Tim 11 Dec): a button next to Print with this lesson's paperclip items (resbtn.js)
   if (!window.AwsajRes) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'resbtn.js'; document.body.appendChild(sc); }
+  // Number Fluency (M2, Tim 13-17 Dec): a button by Resources with quick facts for the class, one student or paper (numfluency.js)
+  if (!window.AwsajNF) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'numfluency.js'; document.body.appendChild(sc); }
   // the class Progress store (progress_store.js, Tim 13 Dec): a Taught button beside Resources; it asks once at the last slide
   if (!(window.AwsajProgress && window.AwsajProgress.real)) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'progress_store.js'; document.body.appendChild(sc); }
   // the Board (M21, Tim 11 Dec): a blank whiteboard on the pen rail (board.js)

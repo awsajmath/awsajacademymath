@@ -7,6 +7,8 @@ label and check (the 3rd angle = 180 − the 2 angles). Test formats: 3-option m
 why", multi-step problems with their own working grid. Pictures are our own. Year build yb60."""
 from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices, TF, wq, Wm, calc, mc, tri, space, sqgrid, protractor)
 from defs._yb48 import ruler_mm
+from defs._yb60 import fig
+import math
 
 PR = lambda d: {"k": "protractor", "deg": d, "protractor": True}
 RU = lambda n: {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": n}
@@ -21,6 +23,11 @@ GP = '<div class="gridpad" style="--gc:9;--gr:6;--grs:6;--sqx:8mm"></div>'
 
 
 def sketch(A, B, base, fs=46):
+    if A < 33 or B > 62:                 # the real angles (tri() keeps every base angle between 33° and 62°)
+        a, b = math.radians(A), math.radians(B)
+        ls = 320 * math.sin(b) / math.sin(a + b)
+        return fig([(0, 0), (320, 0), (ls * math.cos(a), -ls * math.sin(a))], angs={0: f"{A}°", 1: f"{B}°"},
+                   sides={0: f"{base} cm"}, fs=fs, ar=36, afs=40, afit=True)
     return tri(A, B, labels=(f"{A}°", f"{B}°", ""), sides={0: f"{base} cm"}, fs=fs)
 
 
@@ -63,7 +70,7 @@ L = dict(
         dict(prompt="You draw this triangle. What do you draw first? Circle.", svg=sketch(50, 60, 6), work=mc(["the 50° angle", "the 6 cm base", "the 3rd side"]),
              a="b) the 6 cm base"),
         dict(wide=True, prompt="Draw a triangle. The base is 6 cm. The angles at the base are 50° and 60°.", svg=None, work=DB + fr("The 3rd angle is {B}°."), a="70"),
-        dict(prompt="Tiny says: “I can draw a triangle with angles of 100° and 90°.” Circle True or False.", work=TF,
+        dict(prompt="Khawla says: “I can draw a triangle with angles of 100° and 90°.” Circle True or False.", work=TF,
              a="False. 100 + 90 = 190. The angles in a triangle sum to 180°."),
     ],
     youdo=[
@@ -107,7 +114,7 @@ L["guide"] = guide(
     ido_watch=["<b>Starts the ruler at 1, not 0:</b> “Where is 0 on your ruler? Put 0 at the end of the line.”",
                "<b>Marks 150° for 30°:</b> “Is the angle acute? Which scale starts at 0 on your line?”"],
     talk="Partner A reads out the facts and the order; partner B draws, then they swap and measure each other's 3rd angle.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Add 100 and 90. Can a triangle have more than 180°?”",
+    wedo_watch=["<b>Agrees with Khawla:</b> “Add 100 and 90. Can a triangle have more than 180°?”",
                 "<b>Draws the angle at the wrong end:</b> “Which end does the 60° belong to? Label it first.”"],
     stuck="Use the protractor tool on the board first; give a line already drawn with a dot at each end; trace a sketch with the facts labeled.",
     indep="Check every student's first ★ drawing within 2 minutes. Rulers and protractors on desks. Read each question aloud.",
@@ -149,7 +156,7 @@ attach(L, {
           "Point to each angle: which line does it touch?", "Circling the angle. Response: “Where do you put the protractor?”", tools=[RU(6)]),
         N("In this problem we draw and check.", "Base 6 cm, 50° and 60° at its ends; the 3rd angle is 180 − 110 = 70°.", ["Draw 6 cm.", "Mark 50° and 60°.", "Join; 180 − 50 − 60 = 70."],
           "Frame: “The 3rd angle is 70°.”", "Base line ready for Tier 2.", "Writing 110. Response: “That is 50 + 60. Take it from 180.”", tools=[PR(50), PR(60)]),
-        N("In this problem we check Tiny.", "100 + 90 = 190, more than 180°, so the arms never meet: the triangle is impossible.", ["Add: 190.", "More than 180.", "Circle False."],
+        N("In this problem we check Khawla.", "100 + 90 = 190, more than 180°, so the arms never meet: the triangle is impossible.", ["Add: 190.", "More than 180.", "Circle False."],
           "Frame: “False. 190° is more than 180°.”", "Try it with the angle tool: the arms do not meet.", "Circling True. Response: “Add the angles first.”",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [100, 90]}]),
     ],

@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="A bus leaves at 8:45. The trip takes 1 hour 25 minutes. When does the bus arrive?", work=fr("{B}"),
              a="10:10 (8:45 + 1 hour = 9:45; + 25 minutes = 10:10)", multistep=True),
         dict(prompt="A box is 5 cm long, 4 cm wide and 3 cm tall. Circle its volume.", work=mc(["12 cm³", "60 cm³", "47 cm³", "20 cm³"]), a="b) 60 cm³"),
-        dict(prompt="Tiny says: “Half of 30 is more than 2/5 of 30.” Circle True or False. Explain.", work=TF + lines(1),
+        dict(prompt="Rashid says: “Half of 30 is more than 2/5 of 30.” Circle True or False. Explain.", work=TF + lines(1),
              a="True. Half of 30 is 15. 2/5 of 30 is 12. 15 > 12."),
     ],
     youdo=[
@@ -145,7 +145,7 @@ attach(L, {
         N("In this problem we find a volume.", "Volume = length × width × height: 5 × 4 × 3 = 60 cm³.", ["5 × 4 = 20.", "20 × 3 = 60.", "Circle b)."],
           "Frame: “5 × 4 × 3 = 60.”", "Build 1 layer of 20 cubes; 3 layers.", "Circling 12 (5 + 4 + 3). Response: “Volume: multiply the 3 lengths.”",
           tools=[{"k": "volume", "l": 5, "w": 4, "h": 3}]),
-        N("In this problem we check Tiny.", "Half of 30 = 15. 1/5 of 30 = 6, so 2/5 of 30 = 12. 15 > 12, so Tiny is right.", ["Half of 30 = 15.", "1/5 of 30 = 6, so 2/5 = 12.", "Circle True."],
+        N("In this problem we check Rashid.", "Half of 30 = 15. 1/5 of 30 = 6, so 2/5 of 30 = 12. 15 > 12, so Rashid is right.", ["Half of 30 = 15.", "1/5 of 30 = 6, so 2/5 = 12.", "Circle True."],
           "Frame: “15 is more than 12.”", "Bar of 30 in 5 parts of 6.", "Circling False. Response: “Find both numbers.”", tools=[BM(mode="equal", groups=5, each=6, total=30)]),
     ],
     "youdo": [

@@ -1,6 +1,6 @@
 /* Tool kit wave 3 shared helpers: the measures, shapes and fractions tools (convert, fractionlines, shapes3d, ruler,
    mixedfrac (+ fractioncircles), angle (+ protractor), jug, numcards, unitmeasure, datatable, scale (+ balance),
-   gridmap (+ coordgrid), patternblocks (+ tangram), rekenrek, patternmaker).
+   gridmap (+ coordgrid), patternblocks (its tangram set; the key tangram is tk/tangram.js now), rekenrek, patternmaker).
    Loaded by tools.js after tk/tk.js, tk/w1a.js and tk/w2.js, before those tool files; adds tk/w3.css.
    Additive: the shell (tk.js) is not changed. Gives the wave-3 tools: a live drag (the part follows the finger, one undo
    step per drag, a tap still opens the part's bubble), stacked fractions in SVG and in the header (never a slash), a

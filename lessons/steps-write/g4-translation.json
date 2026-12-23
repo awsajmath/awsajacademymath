@@ -1,0 +1,478 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of a regular hexagon. 6 × 4 cm = ?",
+  "steps": [
+   "A regular hexagon has 6 equal sides of 4 cm.",
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "So 6 × 4 cm = 24 cm."
+  ],
+  "why": "6 sides of 4 cm make 24 cm.",
+  "say": [
+   "6 sides of 4 cm.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "6 × 4 cm = 24 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the shape after it moves 5 squares right and 3 squares down.",
+  "steps": [
+   "Put a dot on each vertex of the shape.",
+   "Move one vertex: count 5 squares right, then 3 squares down. Mark it.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new shape is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the shape does not change.",
+  "say": [
+   "Every vertex moves the same.",
+   "5 squares right,",
+   "then 3 squares down."
+  ],
+  "answer": "The same shape, with every vertex moved 5 squares right and 3 squares down.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["grid", 9, 7, {"p": [[[[1, 1], [2, 1], [2, 2], [3, 2], [3, 3], [1, 3]], "b"]], "d": [[1, 1, "r"], [2, 1, "r"], [2, 2, "r"], [3, 2, "r"], [3, 3, "r"], [1, 3, "r"]]}]]}, {"k": "gk", "p": [["grid", 9, 7, {"p": [[[[1, 1], [2, 1], [2, 2], [3, 2], [3, 3], [1, 3]], "b"]], "d": [[1, 1, "r"], [6, 4, "g"]], "a": [[1, 1, 6, 1], [6, 1, 6, 4]]}]]}, {"k": "gk", "p": [["grid", 9, 7, {"p": [[[[1, 1], [2, 1], [2, 2], [3, 2], [3, 3], [1, 3]], "b"]], "d": [[1, 1, "r"], [2, 1, "r"], [2, 2, "r"], [3, 2, "r"], [3, 3, "r"], [1, 3, "r"], [6, 4, "g"], [7, 4, "g"], [7, 5, "g"], [8, 5, "g"], [8, 6, "g"], [6, 6, "g"]], "a": [[3, 3, 8, 3], [8, 3, 8, 6]]}]]}, {"k": "gk", "p": [["grid", 9, 7, {"p": [[[[1, 1], [2, 1], [2, 2], [3, 2], [3, 3], [1, 3]], "b"], [[[6, 4], [7, 4], [7, 5], [8, 5], [8, 6], [6, 6]], "g"]], "d": [[6, 4, "g"], [7, 4, "g"], [7, 5, "g"], [8, 5, "g"], [8, 6, "g"], [6, 6, "g"]]}]]}]
+ },
+ "exit-1": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right or left: 3 squares right.",
+   "Then count the squares up or down: 4 squares down.",
+   "So A to B is 3 squares right and 4 squares down."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "3 squares right,",
+   "4 squares down."
+  ],
+  "answer": "3 squares right; 4 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the square after it moves 3 squares right.",
+  "steps": [
+   "Put a dot on each vertex of the square.",
+   "Move one vertex: count 3 squares right. Mark the new vertex.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new square is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the square does not change.",
+  "say": [
+   "Every vertex moves 3 right.",
+   "Same size.",
+   "The square moves 3 right."
+  ],
+  "answer": "The same square, 3 squares to the right.",
+  "keep": [{"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"], ["path", "M54.0,54.0 Q74.0,22.0 94.0,54.0 M93.9,46.0 L94.0,54.0 L86.8,50.4", "o"], ["t", 74.0, 25.0, "1", "r", 24], ["path", "M94.0,54.0 Q114.0,22.0 134.0,54.0 M133.9,46.0 L134.0,54.0 L126.8,50.4", "o"], ["t", 114.0, 25.0, "2", "r", 24], ["path", "M134.0,54.0 Q154.0,22.0 174.0,54.0 M173.9,46.0 L174.0,54.0 L166.8,50.4", "o"], ["t", 154.0, 25.0, "3", "r", 24], ["dot", 174, 54, "b"]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"], ["arrow", 54, 54, 174, 54, "o"], ["arrow", 134, 54, 254, 54, "o"], ["arrow", 134, 134, 254, 134, "o"], ["arrow", 54, 134, 174, 134, "o"], ["dot", 174, 54, "b"], ["dot", 254, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"], ["dot", 174, 54, "b"], ["dot", 254, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"], ["path", "M174.0,54.0 L254.0,54.0 L254.0,134.0 L174.0,134.0 Z", "b"]], "crop": [0, 0, 348.0, 188.0]}],
+  "seePics": [{"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"], ["path", "M54.0,54.0 Q74.0,22.0 94.0,54.0 M93.9,46.0 L94.0,54.0 L86.8,50.4", "o"], ["t", 74.0, 25.0, "1", "r", 24], ["path", "M94.0,54.0 Q114.0,22.0 134.0,54.0 M133.9,46.0 L134.0,54.0 L126.8,50.4", "o"], ["t", 114.0, 25.0, "2", "r", 24], ["path", "M134.0,54.0 Q154.0,22.0 174.0,54.0 M173.9,46.0 L174.0,54.0 L166.8,50.4", "o"], ["t", 154.0, 25.0, "3", "r", 24], ["dot", 174, 54, "b"]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"], ["arrow", 54, 54, 174, 54, "o"], ["arrow", 134, 54, 254, 54, "o"], ["arrow", 134, 134, 254, 134, "o"], ["arrow", 54, 134, 174, 134, "o"], ["dot", 174, 54, "b"], ["dot", 254, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"], ["dot", 174, 54, "b"], ["dot", 254, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"], ["path", "M174.0,54.0 L254.0,54.0", "b"]], "crop": [0, 0, 348.0, 188.0]}],
+  "makePics": [{"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"], ["arrow", 54, 54, 174, 54, "o"], ["arrow", 134, 54, 254, 54, "o"], ["arrow", 134, 134, 254, 134, "o"], ["arrow", 54, 134, 174, 134, "o"], ["dot", 174, 54, "b"], ["dot", 254, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"]], "crop": [0, 0, 348.0, 188.0]}]
+ },
+ "ido-2": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right: 4 squares right.",
+   "Then count the squares down: 2 squares down.",
+   "So A to B is 4 squares right and 2 squares down."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "4 squares right,",
+   "2 squares down."
+  ],
+  "answer": "4 squares right and 2 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many squares it is from A to B.",
+  "steps": [
+   "Start at A. Count the squares until you reach B.",
+   "Count the jumps, not the dots: 1, 2, 3, 4, 5.",
+   "So B is 5 squares from A."
+  ],
+  "why": "Each jump across the grid line is 1 square.",
+  "say": [
+   "I count the jumps,",
+   "not the dots.",
+   "B is 5 squares from A."
+  ],
+  "answer": "5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["ring", 36, 76, 36, 36], ["path", "M54.0,94.0 Q74.0,126.0 94.0,94.0 M86.8,97.6 L94.0,94.0 L93.9,102.0", "o"], ["t", 74.0, 124.0, "1", "r", 24]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["path", "M54.0,94.0 Q74.0,126.0 94.0,94.0 M86.8,97.6 L94.0,94.0 L93.9,102.0", "o"], ["t", 74.0, 124.0, "1", "r", 24], ["path", "M94.0,94.0 Q114.0,126.0 134.0,94.0 M126.8,97.6 L134.0,94.0 L133.9,102.0", "o"], ["t", 114.0, 124.0, "2", "r", 24], ["path", "M134.0,94.0 Q154.0,126.0 174.0,94.0 M166.8,97.6 L174.0,94.0 L173.9,102.0", "o"], ["t", 154.0, 124.0, "3", "r", 24], ["path", "M174.0,94.0 Q194.0,126.0 214.0,94.0 M206.8,97.6 L214.0,94.0 L213.9,102.0", "o"], ["t", 194.0, 124.0, "4", "r", 24], ["path", "M214.0,94.0 Q234.0,126.0 254.0,94.0 M246.8,97.6 L254.0,94.0 L253.9,102.0", "o"], ["t", 234.0, 124.0, "?", "r", 24]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["path", "M54.0,94.0 Q74.0,126.0 94.0,94.0 M86.8,97.6 L94.0,94.0 L93.9,102.0", "o"], ["t", 74.0, 124.0, "1", "r", 24], ["path", "M94.0,94.0 Q114.0,126.0 134.0,94.0 M126.8,97.6 L134.0,94.0 L133.9,102.0", "o"], ["t", 114.0, 124.0, "2", "r", 24], ["path", "M134.0,94.0 Q154.0,126.0 174.0,94.0 M166.8,97.6 L174.0,94.0 L173.9,102.0", "o"], ["t", 154.0, 124.0, "3", "r", 24], ["path", "M174.0,94.0 Q194.0,126.0 214.0,94.0 M206.8,97.6 L214.0,94.0 L213.9,102.0", "o"], ["t", 194.0, 124.0, "4", "r", 24], ["path", "M214.0,94.0 Q234.0,126.0 254.0,94.0 M246.8,97.6 L254.0,94.0 L253.9,102.0", "o"], ["t", 234.0, 124.0, "5", "r", 24], ["t", 174.0, 201.4, "5 squares", "b", 30]], "crop": [0, 0, 348.0, 214.8]}]
+ },
+ "pre-2": {
+  "goal": "We find: where A is after it moves 3 squares down.",
+  "steps": [
+   "Start at A. Count 3 squares down, along the dashed line.",
+   "Count the jumps: 1, 2, 3.",
+   "So mark the new point 3 squares below A."
+  ],
+  "why": "Each jump down the grid line is 1 square.",
+  "say": [
+   "I count 3 jumps down.",
+   "A moves 3 squares down."
+  ],
+  "answer": "The point 3 squares below A.",
+  "keep": [{"k": "own", "marks": [["ring", 96, 46, 36, 36]], "crop": [0, 0, 228.0, 278.0]}, {"k": "own", "marks": [["path", "M114.0,64.0 Q154.0,89.0 114.0,114.0 M122.0,113.9 L114.0,114.0 L117.6,106.8", "o"], ["t", 150.0, 89.0, "1", "r", 24], ["path", "M114.0,114.0 Q154.0,139.0 114.0,164.0 M122.0,163.9 L114.0,164.0 L117.6,156.8", "o"], ["t", 150.0, 139.0, "2", "r", 24], ["path", "M114.0,164.0 Q154.0,189.0 114.0,214.0 M122.0,213.9 L114.0,214.0 L117.6,206.8", "o"], ["t", 150.0, 189.0, "3", "r", 24]], "crop": [0, 0, 228.0, 278.0]}, {"k": "own", "marks": [["path", "M114.0,64.0 Q154.0,89.0 114.0,114.0 M122.0,113.9 L114.0,114.0 L117.6,106.8", "o"], ["t", 150.0, 89.0, "1", "r", 24], ["path", "M114.0,114.0 Q154.0,139.0 114.0,164.0 M122.0,163.9 L114.0,164.0 L117.6,156.8", "o"], ["t", 150.0, 139.0, "2", "r", 24], ["path", "M114.0,164.0 Q154.0,189.0 114.0,214.0 M122.0,213.9 L114.0,214.0 L117.6,206.8", "o"], ["t", 150.0, 189.0, "3", "r", 24], ["dot", 114, 214, "r"]], "crop": [0, 0, 228.0, 278.0]}]
+ },
+ "wedo-0": {
+  "goal": "We find: the triangle after it moves 5 squares left.",
+  "steps": [
+   "Put a dot on each vertex of the triangle.",
+   "Move one vertex: count 5 squares left. Mark the new vertex.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new triangle is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the triangle does not change.",
+  "say": [
+   "Every vertex moves 5 left.",
+   "Same size, same way."
+  ],
+  "answer": "Each vertex moves 5 squares left.",
+  "keep": [{"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["path", "M254.0,54.0 Q234.0,22.0 214.0,54.0 M221.2,50.4 L214.0,54.0 L214.1,46.0", "o"], ["t", 234.0, 25.0, "1", "r", 24], ["path", "M214.0,54.0 Q194.0,22.0 174.0,54.0 M181.2,50.4 L174.0,54.0 L174.1,46.0", "o"], ["t", 194.0, 25.0, "2", "r", 24], ["path", "M174.0,54.0 Q154.0,22.0 134.0,54.0 M141.2,50.4 L134.0,54.0 L134.1,46.0", "o"], ["t", 154.0, 25.0, "3", "r", 24], ["path", "M134.0,54.0 Q114.0,22.0 94.0,54.0 M101.2,50.4 L94.0,54.0 L94.1,46.0", "o"], ["t", 114.0, 25.0, "4", "r", 24], ["path", "M94.0,54.0 Q74.0,22.0 54.0,54.0 M61.2,50.4 L54.0,54.0 L54.1,46.0", "o"], ["t", 74.0, 25.0, "5", "r", 24], ["dot", 54, 54, "b"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["arrow", 254, 54, 54, 54, "o"], ["arrow", 334, 134, 134, 134, "o"], ["arrow", 254, 134, 54, 134, "o"], ["dot", 54, 54, "b"], ["dot", 134, 134, "b"], ["dot", 54, 134, "b"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["dot", 54, 54, "b"], ["dot", 134, 134, "b"], ["dot", 54, 134, "b"], ["path", "M54.0,54.0 L134.0,134.0 L54.0,134.0 Z", "b"]], "crop": [0, 0, 388.0, 188.0]}],
+  "seePics": [{"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["path", "M254.0,54.0 Q234.0,22.0 214.0,54.0 M221.2,50.4 L214.0,54.0 L214.1,46.0", "o"], ["t", 234.0, 25.0, "1", "r", 24], ["path", "M214.0,54.0 Q194.0,22.0 174.0,54.0 M181.2,50.4 L174.0,54.0 L174.1,46.0", "o"], ["t", 194.0, 25.0, "2", "r", 24], ["path", "M174.0,54.0 Q154.0,22.0 134.0,54.0 M141.2,50.4 L134.0,54.0 L134.1,46.0", "o"], ["t", 154.0, 25.0, "3", "r", 24], ["path", "M134.0,54.0 Q114.0,22.0 94.0,54.0 M101.2,50.4 L94.0,54.0 L94.1,46.0", "o"], ["t", 114.0, 25.0, "4", "r", 24], ["path", "M94.0,54.0 Q74.0,22.0 54.0,54.0 M61.2,50.4 L54.0,54.0 L54.1,46.0", "o"], ["t", 74.0, 25.0, "5", "r", 24], ["dot", 54, 54, "b"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["arrow", 254, 54, 54, 54, "o"], ["arrow", 334, 134, 134, 134, "o"], ["arrow", 254, 134, 54, 134, "o"], ["dot", 54, 54, "b"], ["dot", 134, 134, "b"], ["dot", 54, 134, "b"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["dot", 54, 54, "b"], ["dot", 134, 134, "b"], ["dot", 54, 134, "b"], ["path", "M54.0,54.0 L134.0,134.0", "b"]], "crop": [0, 0, 388.0, 188.0]}],
+  "makePics": [{"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["arrow", 254, 54, 54, 54, "o"], ["arrow", 334, 134, 134, 134, "o"], ["arrow", 254, 134, 54, 134, "o"], ["dot", 54, 54, "b"], ["dot", 134, 134, "b"], ["dot", 54, 134, "b"]], "crop": [0, 0, 388.0, 188.0]}]
+ },
+ "wedo-1": {
+  "goal": "We find: the rectangle after it moves 2 squares right and 3 squares down.",
+  "steps": [
+   "Put a dot on each vertex of the rectangle.",
+   "Move one vertex: count 2 squares right, then 3 squares down. Mark it.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new rectangle is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the rectangle does not change.",
+  "say": [
+   "Every vertex moves the same.",
+   "2 squares right,",
+   "then 3 squares down."
+  ],
+  "answer": "The same rectangle, 2 squares right and 3 squares down.",
+  "keep": [{"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"]], "crop": [0, 0, 348.0, 308.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"], ["path", "M54.0,54.0 Q74.0,22.0 94.0,54.0 M93.9,46.0 L94.0,54.0 L86.8,50.4", "o"], ["t", 74.0, 25.0, "1", "r", 24], ["path", "M94.0,54.0 Q114.0,22.0 134.0,54.0 M133.9,46.0 L134.0,54.0 L126.8,50.4", "o"], ["t", 114.0, 25.0, "2", "r", 24], ["path", "M134.0,54.0 Q166.0,74.0 134.0,94.0 M142.0,93.9 L134.0,94.0 L137.6,86.8", "o"], ["t", 166.0, 74.0, "1", "r", 24], ["path", "M134.0,94.0 Q166.0,114.0 134.0,134.0 M142.0,133.9 L134.0,134.0 L137.6,126.8", "o"], ["t", 166.0, 114.0, "2", "r", 24], ["path", "M134.0,134.0 Q166.0,154.0 134.0,174.0 M142.0,173.9 L134.0,174.0 L137.6,166.8", "o"], ["t", 166.0, 154.0, "3", "r", 24], ["dot", 134, 174, "b"]], "crop": [0, 0, 348.0, 308.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"], ["line", 54, 54, 134, 54, "o"], ["arrow", 134, 54, 134, 174, "o"], ["line", 174, 54, 254, 54, "o"], ["arrow", 254, 54, 254, 174, "o"], ["line", 174, 134, 254, 134, "o"], ["arrow", 254, 134, 254, 254, "o"], ["line", 54, 134, 134, 134, "o"], ["arrow", 134, 134, 134, 254, "o"], ["dot", 134, 174, "b"], ["dot", 254, 174, "b"], ["dot", 254, 254, "b"], ["dot", 134, 254, "b"]], "crop": [0, 0, 348.0, 308.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"], ["dot", 134, 174, "b"], ["dot", 254, 174, "b"], ["dot", 254, 254, "b"], ["dot", 134, 254, "b"], ["path", "M134.0,174.0 L254.0,174.0 L254.0,254.0 L134.0,254.0 Z", "b"]], "crop": [0, 0, 348.0, 308.0]}],
+  "seePics": [{"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"]], "crop": [0, 0, 348.0, 308.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"], ["path", "M54.0,54.0 Q74.0,22.0 94.0,54.0 M93.9,46.0 L94.0,54.0 L86.8,50.4", "o"], ["t", 74.0, 25.0, "1", "r", 24], ["path", "M94.0,54.0 Q114.0,22.0 134.0,54.0 M133.9,46.0 L134.0,54.0 L126.8,50.4", "o"], ["t", 114.0, 25.0, "2", "r", 24], ["path", "M134.0,54.0 Q166.0,74.0 134.0,94.0 M142.0,93.9 L134.0,94.0 L137.6,86.8", "o"], ["t", 166.0, 74.0, "1", "r", 24], ["path", "M134.0,94.0 Q166.0,114.0 134.0,134.0 M142.0,133.9 L134.0,134.0 L137.6,126.8", "o"], ["t", 166.0, 114.0, "2", "r", 24], ["path", "M134.0,134.0 Q166.0,154.0 134.0,174.0 M142.0,173.9 L134.0,174.0 L137.6,166.8", "o"], ["t", 166.0, 154.0, "3", "r", 24], ["dot", 134, 174, "b"]], "crop": [0, 0, 348.0, 308.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"], ["line", 54, 54, 134, 54, "o"], ["arrow", 134, 54, 134, 174, "o"], ["line", 174, 54, 254, 54, "o"], ["arrow", 254, 54, 254, 174, "o"], ["line", 174, 134, 254, 134, "o"], ["arrow", 254, 134, 254, 254, "o"], ["line", 54, 134, 134, 134, "o"], ["arrow", 134, 134, 134, 254, "o"], ["dot", 134, 174, "b"], ["dot", 254, 174, "b"], ["dot", 254, 254, "b"], ["dot", 134, 254, "b"]], "crop": [0, 0, 348.0, 308.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"], ["dot", 134, 174, "b"], ["dot", 254, 174, "b"], ["dot", 254, 254, "b"], ["dot", 134, 254, "b"], ["path", "M134.0,174.0 L254.0,174.0", "b"]], "crop": [0, 0, 348.0, 308.0]}],
+  "makePics": [{"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"]], "crop": [0, 0, 348.0, 308.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"], ["line", 54, 54, 134, 54, "o"], ["arrow", 134, 54, 134, 174, "o"], ["line", 174, 54, 254, 54, "o"], ["arrow", 254, 54, 254, 174, "o"], ["line", 174, 134, 254, 134, "o"], ["arrow", 254, 134, 254, 254, "o"], ["line", 54, 134, 134, 134, "o"], ["arrow", 134, 134, 134, 254, "o"], ["dot", 134, 174, "b"], ["dot", 254, 174, "b"], ["dot", 254, 254, "b"], ["dot", 134, 254, "b"]], "crop": [0, 0, 348.0, 308.0]}]
+ },
+ "wedo-2": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right or left: 3 squares left.",
+   "Then count the squares up or down: 1 square up.",
+   "So A to B is 3 squares left and 1 square up."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "3 squares left,",
+   "1 square up."
+  ],
+  "answer": "3 squares left; 1 square up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: where the point is after 3 squares right and 1 square down.",
+  "steps": [
+   "Start at A. Count 3 squares right, along the dashed line.",
+   "From there, count 1 square down.",
+   "So mark the new point: 3 right and 1 down from A."
+  ],
+  "why": "We go across first, then down, from the same start.",
+  "say": [
+   "Across first, then down.",
+   "3 right, 1 down."
+  ],
+  "answer": "The point 3 squares right and 1 square down from A."
+ },
+ "youdo-1": {
+  "goal": "We find: the square after it moves 4 squares left.",
+  "steps": [
+   "Put a dot on each vertex of the square.",
+   "Move one vertex: count 4 squares left. Mark the new vertex.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new square is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the square does not change.",
+  "say": [
+   "Every vertex moves 4 left.",
+   "Tick each vertex."
+  ],
+  "answer": "Each vertex moves 4 squares left.",
+  "keep": [{"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["path", "M254.0,54.0 Q234.0,22.0 214.0,54.0 M221.2,50.4 L214.0,54.0 L214.1,46.0", "o"], ["t", 234.0, 25.0, "1", "r", 24], ["path", "M214.0,54.0 Q194.0,22.0 174.0,54.0 M181.2,50.4 L174.0,54.0 L174.1,46.0", "o"], ["t", 194.0, 25.0, "2", "r", 24], ["path", "M174.0,54.0 Q154.0,22.0 134.0,54.0 M141.2,50.4 L134.0,54.0 L134.1,46.0", "o"], ["t", 154.0, 25.0, "3", "r", 24], ["path", "M134.0,54.0 Q114.0,22.0 94.0,54.0 M101.2,50.4 L94.0,54.0 L94.1,46.0", "o"], ["t", 114.0, 25.0, "4", "r", 24], ["dot", 94, 54, "b"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["arrow", 254, 54, 94, 54, "o"], ["arrow", 334, 54, 174, 54, "o"], ["arrow", 334, 134, 174, 134, "o"], ["arrow", 254, 134, 94, 134, "o"], ["dot", 94, 54, "b"], ["dot", 174, 54, "b"], ["dot", 174, 134, "b"], ["dot", 94, 134, "b"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["dot", 94, 54, "b"], ["dot", 174, 54, "b"], ["dot", 174, 134, "b"], ["dot", 94, 134, "b"], ["path", "M94.0,54.0 L174.0,54.0 L174.0,134.0 L94.0,134.0 Z", "b"]], "crop": [0, 0, 388.0, 188.0]}],
+  "seePics": [{"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["path", "M254.0,54.0 Q234.0,22.0 214.0,54.0 M221.2,50.4 L214.0,54.0 L214.1,46.0", "o"], ["t", 234.0, 25.0, "1", "r", 24], ["path", "M214.0,54.0 Q194.0,22.0 174.0,54.0 M181.2,50.4 L174.0,54.0 L174.1,46.0", "o"], ["t", 194.0, 25.0, "2", "r", 24], ["path", "M174.0,54.0 Q154.0,22.0 134.0,54.0 M141.2,50.4 L134.0,54.0 L134.1,46.0", "o"], ["t", 154.0, 25.0, "3", "r", 24], ["path", "M134.0,54.0 Q114.0,22.0 94.0,54.0 M101.2,50.4 L94.0,54.0 L94.1,46.0", "o"], ["t", 114.0, 25.0, "4", "r", 24], ["dot", 94, 54, "b"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["arrow", 254, 54, 94, 54, "o"], ["arrow", 334, 54, 174, 54, "o"], ["arrow", 334, 134, 174, 134, "o"], ["arrow", 254, 134, 94, 134, "o"], ["dot", 94, 54, "b"], ["dot", 174, 54, "b"], ["dot", 174, 134, "b"], ["dot", 94, 134, "b"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["dot", 94, 54, "b"], ["dot", 174, 54, "b"], ["dot", 174, 134, "b"], ["dot", 94, 134, "b"], ["path", "M94.0,54.0 L174.0,54.0", "b"]], "crop": [0, 0, 388.0, 188.0]}],
+  "makePics": [{"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["arrow", 254, 54, 94, 54, "o"], ["arrow", 334, 54, 174, 54, "o"], ["arrow", 334, 134, 174, 134, "o"], ["arrow", 254, 134, 94, 134, "o"], ["dot", 94, 54, "b"], ["dot", 174, 54, "b"], ["dot", 174, 134, "b"], ["dot", 94, 134, "b"]], "crop": [0, 0, 388.0, 188.0]}]
+ },
+ "youdo-2": {
+  "goal": "We find: how many squares A moves right to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right until you reach that vertex: 5.",
+   "So A moves 5 squares right to B."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "Count from the same vertex.",
+   "5 squares right."
+  ],
+  "answer": "5 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the triangle after it moves 3 squares right and 2 squares up.",
+  "steps": [
+   "Put a dot on each vertex of the triangle.",
+   "Move one vertex: count 3 squares right, then 2 squares up. Mark it.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new triangle is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the triangle does not change.",
+  "say": [
+   "Same move for every vertex.",
+   "3 squares right,",
+   "then 2 squares up."
+  ],
+  "answer": "Each vertex moves 3 squares right and 2 squares up.",
+  "keep": [{"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"]], "crop": [0, 0, 308.0, 268.0]}, {"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"], ["path", "M54.0,134.0 Q74.0,102.0 94.0,134.0 M93.9,126.0 L94.0,134.0 L86.8,130.4", "o"], ["t", 74.0, 105.0, "1", "r", 24], ["path", "M94.0,134.0 Q114.0,102.0 134.0,134.0 M133.9,126.0 L134.0,134.0 L126.8,130.4", "o"], ["t", 114.0, 105.0, "2", "r", 24], ["path", "M134.0,134.0 Q154.0,102.0 174.0,134.0 M173.9,126.0 L174.0,134.0 L166.8,130.4", "o"], ["t", 154.0, 105.0, "3", "r", 24], ["path", "M174.0,134.0 Q206.0,114.0 174.0,94.0 M177.6,101.2 L174.0,94.0 L182.0,94.1", "o"], ["t", 206.0, 114.0, "1", "r", 24], ["path", "M174.0,94.0 Q206.0,74.0 174.0,54.0 M177.6,61.2 L174.0,54.0 L182.0,54.1", "o"], ["t", 206.0, 74.0, "2", "r", 24], ["dot", 174, 54, "b"]], "crop": [0, 0, 308.0, 268.0]}, {"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"], ["line", 54, 134, 174, 134, "o"], ["arrow", 174, 134, 174, 54, "o"], ["line", 134, 214, 254, 214, "o"], ["arrow", 254, 214, 254, 134, "o"], ["line", 54, 214, 174, 214, "o"], ["arrow", 174, 214, 174, 134, "o"], ["dot", 174, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"]], "crop": [0, 0, 308.0, 268.0]}, {"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"], ["dot", 174, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"], ["path", "M174.0,54.0 L254.0,134.0 L174.0,134.0 Z", "b"]], "crop": [0, 0, 308.0, 268.0]}],
+  "seePics": [{"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"]], "crop": [0, 0, 308.0, 268.0]}, {"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"], ["path", "M54.0,134.0 Q74.0,102.0 94.0,134.0 M93.9,126.0 L94.0,134.0 L86.8,130.4", "o"], ["t", 74.0, 105.0, "1", "r", 24], ["path", "M94.0,134.0 Q114.0,102.0 134.0,134.0 M133.9,126.0 L134.0,134.0 L126.8,130.4", "o"], ["t", 114.0, 105.0, "2", "r", 24], ["path", "M134.0,134.0 Q154.0,102.0 174.0,134.0 M173.9,126.0 L174.0,134.0 L166.8,130.4", "o"], ["t", 154.0, 105.0, "3", "r", 24], ["path", "M174.0,134.0 Q206.0,114.0 174.0,94.0 M177.6,101.2 L174.0,94.0 L182.0,94.1", "o"], ["t", 206.0, 114.0, "1", "r", 24], ["path", "M174.0,94.0 Q206.0,74.0 174.0,54.0 M177.6,61.2 L174.0,54.0 L182.0,54.1", "o"], ["t", 206.0, 74.0, "2", "r", 24], ["dot", 174, 54, "b"]], "crop": [0, 0, 308.0, 268.0]}, {"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"], ["line", 54, 134, 174, 134, "o"], ["arrow", 174, 134, 174, 54, "o"], ["line", 134, 214, 254, 214, "o"], ["arrow", 254, 214, 254, 134, "o"], ["line", 54, 214, 174, 214, "o"], ["arrow", 174, 214, 174, 134, "o"], ["dot", 174, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"]], "crop": [0, 0, 308.0, 268.0]}, {"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"], ["dot", 174, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"], ["path", "M174.0,54.0 L254.0,134.0", "b"]], "crop": [0, 0, 308.0, 268.0]}],
+  "makePics": [{"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"]], "crop": [0, 0, 308.0, 268.0]}, {"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"], ["line", 54, 134, 174, 134, "o"], ["arrow", 174, 134, 174, 54, "o"], ["line", 134, 214, 254, 214, "o"], ["arrow", 254, 214, 254, 134, "o"], ["line", 54, 214, 174, 214, "o"], ["arrow", 174, 214, 174, 134, "o"], ["dot", 174, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"]], "crop": [0, 0, 308.0, 268.0]}]
+ },
+ "youdo-4": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right or left: 2 squares left.",
+   "Then count the squares up or down: 3 squares down.",
+   "So A to B is 2 squares left and 3 squares down."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "2 squares left,",
+   "3 squares down."
+  ],
+  "answer": "2 squares left; 3 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 378 = .",
+  "steps": [
+   "Write 456 over 378, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 456 + 378 = 834."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "Tens: 13. Exchange 10.",
+   "456 + 378 = 834."
+  ],
+  "answer": "456 + 378 = 834."
+ },
+ "ido-0": {
+  "goal": "We find: where the point lands after the move.",
+  "steps": [
+   "Start at A. Count 4 squares right, along the dashed line.",
+   "From there, count 2 squares up.",
+   "So mark the new point: 4 right and 2 up from A."
+  ],
+  "why": "A translation slides the point: we count the squares right, then up.",
+  "say": [
+   "4 squares right.",
+   "Then 2 squares up.",
+   "Mark the point."
+  ],
+  "answer": "the point at 4 right, 2 up from A"
+ },
+ "warm-2": {
+  "goal": "We find: 0.35 as a fraction.",
+  "steps": [
+   "0.35 has 3 tenths and 5 hundredths.",
+   "3 tenths is the same as 30 hundredths. There are 5 more hundredths.",
+   "So 30 + 5 = 35 hundredths. 0.35 = 35/100."
+  ],
+  "why": "Hundredths are parts of a whole cut into 100 equal parts.",
+  "say": [
+   "The last digit is in the hundredths.",
+   "Count the hundredths."
+  ],
+  "answer": "0.35 = 35/100.",
+  "pic": {
+   "fp": "kuuku",
+   "see": [
+    ["Write 0.35 in the chart. The last digit, 5, is in the hundredths.", {"k": "pv", "cols": "O . t h", "rows": ["0.35"], "hl": ["h"]}],
+    ["Shade 0.35 of a hundred square: 3 full columns and 5 more squares.", {"k": "sq100", "n": 35, "names": ["0.35"]}],
+    ["So count the shaded squares out of 100. Write the fraction.", [{"k": "sq100", "n": 35, "names": ["0.35"]}, {"k": "eq", "rows": ["0.35 = ?/?"]}]]
+   ]
+  },
+  "fill": ["35", "100"]
+ },
+ "pre-1": {
+  "goal": "We find: the way the arrow points.",
+  "steps": [
+   "Find the arrow head.",
+   "It shows which way the arrow points.",
+   "So the arrow points left. Circle left."
+  ],
+  "why": "The arrow head shows the direction.",
+  "say": [
+   "Look at the arrow head.",
+   "It points left."
+  ],
+  "answer": "The arrow points left.",
+  "pic": {
+   "fp": "lzy2wo",
+   "see": [
+    ["Look at the red arrow. Find the arrow head, the point.", {"k": "own", "marks": [["ring", 44, 74, 36, 40]], "crop": [-50, -4, 368, 196]}],
+    ["The arrow starts at the red dot. Move your finger from the dot to the arrow head.", {"k": "own", "marks": [["dot", 214, 94, "r"], ["ring", 44, 74, 36, 40]], "crop": [-50, -4, 368, 196]}],
+    ["Look at the words at the 2 sides. Which side does the arrow head point to?", {"k": "own", "marks": [["dot", 214, 94, "r"], ["t", -20, 94, "left", "b", 22], ["t", 288, 94, "right", "b", 22]], "crop": [-50, -4, 368, 196]}],
+    ["So circle the word for this way.", [{"k": "own", "marks": [["dot", 214, 94, "r"]], "crop": [-50, -4, 368, 196], "h": 230}, {"k": "cards", "items": ["left", "right", "up", "down"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: did Dana translate A 3 squares right?",
+  "steps": [
+   "The left vertices moved 3 squares right.",
+   "The right vertices moved 4 squares right.",
+   "B is bigger than A. The shape changed.",
+   "So circle No. Every vertex must move 3 squares."
+  ],
+  "why": "In a translation every vertex moves the same way, and the size stays the same.",
+  "say": [
+   "Count each vertex move.",
+   "B is bigger than A.",
+   "Every vertex must move 3 squares."
+  ],
+  "answer": "No. B is bigger than A: the vertices moved different amounts. Every vertex must move 3 squares.",
+  "pic": {
+   "fp": "zlw90t",
+   "make": [
+    ["Trace shape A on paper. Cut it out.", {"k": "own", "marks": [["path", "M54,54 h80 v80 h-80 Z", "r"]]}],
+    ["Slide the paper 3 squares right. Do not turn it.", {"k": "own", "marks": [["path", "M174,54 h80 v80 h-80 Z", "r"], ["arrow", 54, 34, 172, 34, "r"], ["t", 114, 14, "3 squares", "r", 22]], "crop": [0, -12, 468, 320]}],
+    ["Does your paper cover all of B? Look at the right side.", {"k": "own", "marks": [["path", "M174,54 h80 v80 h-80 Z", "r"], ["t", 274, 94, "?", "r", 30]]}]
+   ],
+   "see": [
+    ["Look at A and B. Dana says A moved 3 squares right.", {"k": "own", "marks": []}],
+    ["Start at the top left vertex of A. Count the squares to the same vertex of B.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["arrow", 54, 34, 172, 34, "r"], ["t", 114, 18, "?", "r", 26]], "crop": [0, -12, 468, 320]}],
+    ["It moved 3 squares. Now count for the top right vertex.", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 294, 54, "r"], ["arrow", 134, 34, 292, 34, "r"], ["t", 214, 18, "?", "r", 26], ["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["arrow", 54, 154, 172, 154, "r"], ["t", 114, 180, "3", "r", 26]], "crop": [0, -12, 468, 320]}],
+    ["It moved 4 squares. Did the 2 vertices move the same number of squares?", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 294, 54, "r"], ["arrow", 134, 34, 292, 34, "r"], ["t", 214, 14, "4", "r", 26], ["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["arrow", 54, 154, 172, 154, "r"], ["t", 114, 180, "3", "r", 26]], "crop": [0, -12, 468, 320]}],
+    ["So circle Yes or No. Write how many squares every vertex must move for Dana to be right.", [{"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 294, 54, "r"], ["arrow", 134, 34, 292, 34, "r"], ["t", 214, 14, "4", "r", 26], ["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["arrow", 54, 154, 172, 154, "r"], ["t", 114, 180, "3", "r", 26]], "crop": [0, -12, 468, 320], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the shapes that are translations of A.",
+  "steps": [
+   "B: the 1 square is on top at the left. The same as A. Yes.",
+   "C: the 1 square is under the 2 squares. C is flipped. No.",
+   "D: the 1 square is on top at the left. The same as A. Yes.",
+   "So circle B and D."
+  ],
+  "why": "A translation only slides. The shape is the same size and the same way up.",
+  "say": [
+   "Slide, do not flip.",
+   "B and D fit.",
+   "C is flipped."
+  ],
+  "answer": "B and D are translations of A. C is flipped.",
+  "pic": {
+   "fp": "16iuihv",
+   "make": [
+    ["Trace shape A on thin paper.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26]]}],
+    ["Slide the paper onto B. Do not turn it or flip it. Does it fit?", {"k": "own", "marks": [["path", "M194,122 L230,122 L230,158 L266,158 L266,194 L194,194 Z", "r"], ["arrow", 126, 104, 186, 150, "r"], ["t", 230, 158, "B", "n", 26]]}],
+    ["Slide the paper onto C. Does it fit?", {"k": "own", "marks": [["path", "M338,50 L374,50 L374,86 L410,86 L410,122 L338,122 Z", "r"], ["arrow", 126, 68, 328, 68, "r"], ["t", 374, 86, "C", "n", 26]]}],
+    ["Slide the paper onto D. Does it fit?", {"k": "own", "marks": [["path", "M482,122 L518,122 L518,158 L554,158 L554,194 L482,194 Z", "r"], ["arrow", 126, 104, 474, 150, "r"], ["t", 518, 158, "D", "n", 26]]}]
+   ],
+   "see": [
+    ["Look at A. It has 2 squares at the bottom and 1 red square on top, at the left.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["fill", 50, 50, 36, 36, "r"], ["t", 86, 86, "A", "n", 26]]}],
+    ["Look at B. Is it the same way up as A? Look where the 1 red square is.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26], ["path", "M194,122 L230,122 L230,158 L266,158 L266,194 L194,194 Z", "r"], ["fill", 50, 50, 36, 36, "r"], ["fill", 194, 122, 36, 36, "r"], ["t", 230, 158, "B", "n", 26]]}],
+    ["Look at C. Is it the same way up as A? Look where the 1 red square is.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26], ["path", "M338,50 L410,50 L410,86 L374,86 L374,122 L338,122 Z", "r"], ["fill", 50, 50, 36, 36, "r"], ["fill", 338, 86, 36, 36, "r"], ["t", 374, 86, "C", "n", 26]]}],
+    ["Look at D. Is it the same way up as A? Look where the 1 red square is.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26], ["path", "M482,122 L518,122 L518,158 L554,158 L554,194 L482,194 Z", "r"], ["fill", 50, 50, 36, 36, "r"], ["fill", 482, 122, 36, 36, "r"], ["t", 518, 158, "D", "n", 26]]}],
+    ["So circle every shape that A can slide onto without a turn or a flip.", {"k": "own", "marks": [["path", "M50,50 L86,50 L86,86 L122,86 L122,122 L50,122 Z", "r"], ["t", 86, 86, "A", "n", 26]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: one translation that does the same as the 2 moves.",
+  "steps": [
+   "Right and left: 4 right, then 2 left.",
+   "4 − 2 = 2. That is 2 right.",
+   "Up and down: 1 up, then 3 down.",
+   "So 3 − 1 = 2. A moves 2 squares right and 2 squares down."
+  ],
+  "why": "Right and left undo each other. Up and down undo each other.",
+  "say": [
+   "4 right and 2 left.",
+   "1 up and 3 down.",
+   "It is 2 right and 2 down."
+  ],
+  "answer": "A moves 2 squares right and 2 squares down.",
+  "pic": {
+   "fp": "19gsbwp",
+   "make": [
+    ["Put a counter on the top left vertex of A.", {"k": "own", "marks": [["dot", 94, 94, "r"]]}],
+    ["Move it 4 squares right and 1 square up.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["arrow", 94, 94, 250, 94, "r"], ["arrow", 254, 94, 254, 58, "r"], ["dot", 254, 54, "r"]]}],
+    ["Now move it 2 squares left and 3 squares down.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["dot", 254, 54, "r"], ["arrow", 254, 54, 178, 54, "r"], ["arrow", 174, 54, 174, 170, "r"], ["dot", 174, 174, "r"]]}],
+    ["Compare the start and the end. Is the end right or left of the start? Up or down?", {"k": "own", "marks": [["dot", 94, 94, "r"], ["dot", 174, 174, "r"], ["t", 74, 78, "start", "r", 22], ["t", 200, 194, "end", "r", 22]]}]
+   ],
+   "see": [
+    ["Look at A. We follow one vertex, the red dot.", {"k": "own", "marks": [["dot", 94, 94, "r"]]}],
+    ["First move: 4 squares right and 1 square up. Draw it.", {"k": "own", "marks": [["path", "M254,54 h80 v80 h-80 Z", "p"], ["dot", 94, 94, "r"], ["arrow", 94, 94, 250, 94, "r"], ["arrow", 254, 94, 254, 62, "r"], ["dot", 254, 54, "r"]]}],
+    ["Second move: 2 squares left and 3 squares down. Draw it.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M254,54 h80 v80 h-80 Z", "p"], ["arrow", 254, 54, 178, 54, "r"], ["arrow", 174, 54, 174, 170, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"]]}],
+    ["Look at the first shape and the last shape only. Find the same vertex on both.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"], ["dot", 174, 174, "r"]]}],
+    ["So count from A to the end shape: how many squares right or left, and how many up or down?", [{"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"], ["dot", 174, 174, "r"], ["line", 94, 94, 174, 94, "r"], ["line", 174, 94, 174, 174, "r"], ["t", 134, 78, "?", "r", 26], ["t", 196, 134, "?", "r", 26]], "h": 290}, {"k": "cards", "items": ["left or right?", "up or down?"]}]]
+   ]
+  },
+  "fill": ["2", "2", "=right", "=down"]
+ },
+ "youdo-7": {
+  "goal": "We find: the translation from B back to A.",
+  "steps": [
+   "From A to B is 3 right and 2 down.",
+   "The way back has the same number of squares.",
+   "The opposite of right is left. The opposite of down is up.",
+   "So B moves 3 squares left and 2 squares up."
+  ],
+  "why": "To go back, move the same number of squares the opposite way.",
+  "say": [
+   "The same number of squares.",
+   "The opposite way.",
+   "3 left and 2 up."
+  ],
+  "answer": "B moves 3 squares left and 2 squares up. It is the same number of squares, the opposite way.",
+  "pic": {
+   "fp": "92ktff",
+   "make": [
+    ["Put a counter on the top left vertex of A. Move it 3 right and 2 down, to B.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["arrow", 54, 54, 170, 54, "r"], ["arrow", 174, 54, 174, 130, "r"]]}],
+    ["Now the counter is on B. This is the new start.", {"k": "own", "marks": [["dot", 174, 134, "r"], ["t", 212, 120, "start", "r", 22]]}],
+    ["Slide the counter back to the same vertex of A. Count the squares each way.", {"k": "own", "marks": [["dot", 174, 134, "r"], ["ring", 40, 40, 28, 28], ["t", 212, 120, "start", "r", 22], ["t", 82, 36, "end", "r", 22]]}]
+   ],
+   "see": [
+    ["Look at A and B. A moved 3 squares right and 2 squares down.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["arrow", 54, 54, 170, 54, "r"], ["arrow", 174, 54, 174, 130, "r"]]}],
+    ["Now we go back. Start at B. Find the same vertex on A.", {"k": "own", "marks": [["dot", 174, 134, "r"], ["dot", 54, 54, "r"], ["t", 212, 120, "start", "r", 22], ["t", 82, 36, "end", "r", 22]]}],
+    ["First go across, back to A. Which way is it, and how many squares?", {"k": "own", "marks": [["dot", 174, 134, "r"], ["line", 174, 134, 54, 134, "r"], ["t", 114, 152, "?", "r", 26]]}],
+    ["Then go to the vertex. Is it up or down, and how many squares?", {"k": "own", "marks": [["dot", 174, 134, "r"], ["line", 174, 134, 54, 134, "r"], ["line", 54, 134, 54, 54, "r"], ["dot", 54, 54, "r"], ["t", 114, 152, "?", "r", 26], ["t", 34, 94, "?", "r", 26]]}],
+    ["So write the 2 numbers. Circle left or right, and up or down.", [{"k": "own", "marks": [["dot", 174, 134, "r"], ["line", 174, 134, 54, 134, "r"], ["line", 54, 134, 54, 54, "r"], ["dot", 54, 54, "r"], ["t", 114, 152, "?", "r", 26], ["t", 34, 94, "?", "r", 26]], "h": 270}, {"k": "cards", "items": ["left", "right", "up", "down"]}]]
+   ]
+  },
+  "fill": ["3", "2"]
+ }
+}

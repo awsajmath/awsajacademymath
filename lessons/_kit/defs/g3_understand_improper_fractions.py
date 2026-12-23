@@ -13,7 +13,7 @@ import svg
 
 def dnl(d=4, hi=2, w=560, fs=30, hit=5, gap=130):
     """A double number line: two separate lines, the same length, one above the other, lined up at every point.
-    Top line: wholes and mixed numbers (0, 1, 1 1/4, 2). Bottom line: the fractions in d-ths (0/4 ... 8/4).
+    Top line: wholes (0, 1, 2) and a ? at the point to find. Bottom line: the fractions in d-ths (0/4 ... 8/4).
     Dashed links join the points that are equal (each whole, and the point `hit`, drawn in orange)."""
     n, x0 = hi * d, 40
     X = lambda i: x0 + w * i / n
@@ -33,8 +33,7 @@ def dnl(d=4, hi=2, w=560, fs=30, hit=5, gap=130):
         if big:
             b += _t(X(i), y1 - 26, i // d, fs + 4)
         elif i == hit:
-            tk = M(i // d, i % d, d)
-            b += _tok(X(i) - _tok_w(tk, fs) / 2, y1 - 22 - fs * 1.15, tk, fs)
+            b += _t(X(i), y1 - 26, "?", fs + 4, ORANGE)          # the mixed number is the answer
         # bottom: every point in d-ths
         tk = (i, d)
         b += _tok(X(i) - _tok_w(tk, fs * .8) / 2, y2 + 22 + fs * .92, tk, fs * .8)
@@ -98,10 +97,10 @@ L = dict(
         dict(prompt="Write the improper fraction shown.", svg=B([R(2, 5, nb=3, lab="box"), R(4, 9, nb=3, fill=C2, lab="box")], unit=110, h=48, write=True),
              a="5/2 and 9/4",
              notes="ASK: 'How many parts in 1 whole?' That is the denominator. 'Count all the shaded parts.' That is the numerator. Halves: 5/2. Quarters: 9/4."),
-        dict(wide=True, prompt="Jack says, “If 6/6 is 1, then 7/6 is 2.” Do you agree?", svg=nl(6, 0, 2, w=660, fs=24, marks={i: (i, 6) for i in range(1, 13) if i != 6}),
+        dict(wide=True, prompt="Jassim says, “If 6/6 is 1, then 7/6 is 2.” Do you agree?", svg=nl(6, 0, 2, w=660, fs=24, marks={i: (i, 6) for i in range(1, 13) if i != 6}),
              work=choices(["Agree", "Disagree"]) + f'<p class="frame">7/6 = 1 and {BOX}</p>', a="Disagree. 7/6 is 1 and 1/6, not 2.",
              notes="Point to 6/6 (= 1), then 1 more jump: 7/6. ASK: 'Is that 2?' (No.) SAY: 'One more part is not one more whole.' 12/6 = 2."),
-        dict(prompt="Tiny says, “There are 2 improper fractions.” Is Tiny right?", svg=cards2([(8, 13), (7, 4), (1, 7), (26, 9), (5, 5)], fs=34, write=False, ch=100),
+        dict(prompt="Jaber says, “There are 2 improper fractions.” Is Jaber right?", svg=cards2([(8, 13), (7, 4), (1, 7), (26, 9), (5, 5)], fs=34, write=False, ch=100),
              work=choices(["Yes", "No"]) + f'<p class="frame">There are {BOX} improper fractions.</p>', a="No. There are 3: 7/4, 26/9 and 5/5.",
              notes="ASK for each card: 'Is the numerator the same as or greater than the denominator?' Stop at 5/5: 'Same as counts. 5/5 is 1 whole: improper.'"),
     ],
@@ -115,8 +114,8 @@ L = dict(
         dict(stars=2, wide=True, prompt="Complete the number line.", svg=nl(3, 0, 3, w=600, fs=30, top={3: "1", 6: "2", 9: "3"}, marks={1: (1, 3), 2: (2, 3), 5: (5, 3)}, boxes={3, 4, 6, 9}),
              a="3/3, 4/3, 6/3, 9/3"),
         dict(stars=2, prompt="Find how many wholes.", svg=col(row(W(15, 3), W(15, 5), gap=30), W(20, 10), gap=10), a="5, 3, 2"),
-        dict(stars=3, prompt="Dexter says the bars show 3 2/3. Kim says they show 11/3. Circle who is right.", svg=B([R(3, 11, nb=4, lab=None)], unit=90, h=50),
-             work=choices(["Dexter", "Kim", "Both"]), a="Both. 11/3 = 3 2/3."),
+        dict(stars=3, prompt="Dhiyab says the bars show 3 2/3. Khadija says they show 11/3. Circle who is right.", svg=B([R(3, 11, nb=4, lab=None)], unit=90, h=50),
+             work=choices(["Dhiyab", "Khadija", "Both"]), a="Both. 11/3 = 3 2/3."),
         dict(stars=3, prompt="Circle the 2 fractions that make this true.", svg=col(xeq(["1", "&lt;", "box", "&lt;", "3"], fs=40, write=False), cards2([(5, 6), (13, 6), (20, 6), (17, 6)], fs=40, write=True, ch=110), gap=12),
              work="", a="13/6 and 17/6 (between 6/6 and 18/6)"),
     ],
@@ -146,7 +145,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>4/4 = 1, 8/4 = 2, 12/4 = 3.</li><li>Same wholes, different parts: 9/3, 15/5, 30/10.</li><li>Between wholes: the double number line (two lines lined up), 5/4 = 1 1/4.</li></ol>
 <h4>Watch for</h4><ul><li><b>“Fractions can't be bigger than 1”:</b> shade 2 wholes in thirds: “6/3 is more than 1.”</li><li><b>Denominator = number of wholes:</b> “Denominator = parts in ONE whole.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the parts in 1 whole, partner B counts all the shaded parts; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Jack (7/6 = 2):</b> “One more part is not one more whole. Count on the line.”</li><li><b>Tiny (misses 5/5):</b> “Same as counts too.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Jassim (7/6 = 2):</b> “One more part is not one more whole. Count on the line.”</li><li><b>Jaber (misses 5/5):</b> “Same as counts too.”</li></ul>
 <h4>If stuck</h4><p>Thirds only. Forced choice: “improper or not?” before “how do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts across wholes, name the improper fraction, n/n = 1 whole. Leave the ★★★ problems until thirds and quarters are secure.</p>""",
@@ -220,13 +219,13 @@ for p, g in zip(L["wedo"], [
         point="The denominator is the parts in 1 whole bar. The numerator counts every shaded part, in all the bars.", say="“Denominator: parts in 1 whole. Numerator: all shaded parts.”", student="“5 halves: 5/2.”",
         ell="Frame: “There are ___ shaded parts. Each whole has ___.”", tier2="Number the shaded parts as you count.",
         watch="Writing 5/6 (all parts as the denominator). Response: “The denominator is parts in ONE whole.”"),
-    _gd(intro="In this problem we check Jack. Jack says 7/6 is 2.",
+    _gd(intro="In this problem we check Jassim. Jassim says 7/6 is 2.",
         steps=["Find 6/6 on the number line: 1 whole.", "Count on 1 more sixth: 7/6.", "7/6 is 1 and 1/6, not 2.", "Circle Disagree."],
         tools=[{"k": "fractionbar", "den": 6, "shaded": 7, "bars": 2}, {"k": "numberline", "from": 0, "to": 2, "den": 6}],
         point="6/6 is 1 whole. 7/6 is only 1 more sixth, not 1 more whole. 2 wholes is 12/6.", say="“Is 7/6 at 2?”", student="“I disagree. 7/6 is 1 and 1/6.”",
         ell="Thumbs up or down. Frame: “I disagree because ___.”", tier2="Hop on the line from 6/6 one jump.",
-        watch="Agreeing with Jack. Response: “Count on the line: 7/6 is only 1 jump past 1.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says there are 2 improper fractions.",
+        watch="Agreeing with Jassim. Response: “Count on the line: 7/6 is only 1 jump past 1.”"),
+    _gd(intro="In this problem we check Jaber. Jaber says there are 2 improper fractions.",
         steps=["Read each fraction.", "Is the numerator the same as or greater than the denominator?", "Yes: it is an improper fraction.", "Count them: 3. Circle No."],
         tools=[{"k": "fractionbar", "den": 4, "shaded": 7, "bars": 2, "label": "7/4"}, {"k": "fractionbar", "den": 5, "shaded": 5, "bars": 1, "label": "5/5"}],
         point="Improper means the numerator is the same as or greater than the denominator, so the fraction is 1 whole or more. 5/5 is 1 whole, so it is improper too.", say="“Is the numerator the same as or greater than the denominator?”", student="“There are 3: 7/4, 26/9 and 5/5.”",
@@ -270,7 +269,7 @@ for p, g in zip(L["youdo"], [
         point="Count groups the size of the denominator: 15 thirds is 5 groups of 3, so 5 wholes.",
         tell="“15/3: how many 3s in 15?”", ell="Frame: “There are ___ fifths in 1 whole, so ___.”",
         tier2="Count in 3s, 5s, 10s on fingers.", watch="Writing 15/5 = 5. Response: “Count in 5s to 15: 3.”"),
-    _gd(intro="In this problem we check Dexter and Kim. Dexter says 3 2/3. Kim says 11/3.",
+    _gd(intro="In this problem we check Dhiyab and Khadija. Dhiyab says 3 2/3. Khadija says 11/3.",
         steps=["Count all the thirds: 11/3.", "Count the full bars: 3 wholes.", "Count the thirds left: 2/3.", "Both are right: 11/3 = 3 2/3."],
         tools=[{"k": "fractionbar", "den": 3, "shaded": 11, "bars": 4}, {"k": "numberline", "from": 0, "to": 4, "den": 3}],
         point="3 full bars and 2 thirds is 3 2/3. Counting every third gives 11/3. Same parts, 2 names.", student="“Both. 11/3 = 3 2/3.”",

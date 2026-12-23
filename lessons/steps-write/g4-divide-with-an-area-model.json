@@ -1,0 +1,429 @@
+{
+ "ido-0": {
+  "goal": "We find: 96 ÷ 4 = ?",
+  "steps": [
+   "Write 4 on the side and 96 inside.",
+   "Tens of 4: count in 40s: 40, 80. Take 80 away. 16 is left.",
+   "Count in 4s to 16: 4, 8, 12, 16. Nothing is left.",
+   "So 20 + 4 = 24. 96 ÷ 4 = 24."
+  ],
+  "why": "We take away the biggest groups of 4 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 4.",
+   "Add the parts on top.",
+   "96 ÷ 4 = 24."
+  ],
+  "answer": "96 ÷ 4 = 24."
+ },
+ "ido-1": {
+  "goal": "We find: 75 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 75 inside.",
+   "Tens of 5: count in 50s: 50. Take 50 away. 25 is left.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25. Nothing is left.",
+   "So 10 + 5 = 15. 75 ÷ 5 = 15."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "75 ÷ 5 = 15."
+  ],
+  "answer": "75 ÷ 5 = 15."
+ },
+ "ido-2": {
+  "goal": "We find: 248 ÷ 2 = ?",
+  "steps": [
+   "Write 2 on the side and 248 inside.",
+   "Hundreds of 2: count in 200s: 200. Take 200 away. 48 is left.",
+   "Tens of 2: count in 20s: 20, 40. Take 40 away. 8 is left.",
+   "Count in 2s to 8: 2, 4, 6, 8. Nothing is left.",
+   "So 100 + 20 + 4 = 124. 248 ÷ 2 = 124."
+  ],
+  "why": "We take away the biggest groups of 2 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 2.",
+   "Add the parts on top.",
+   "248 ÷ 2 = 124."
+  ],
+  "answer": "248 ÷ 2 = 124."
+ },
+ "wedo-0": {
+  "goal": "We find: 156 ÷ 6 = ?",
+  "steps": [
+   "Write 6 on the side and 156 inside.",
+   "Tens of 6: count in 60s: 60, 120. Take 120 away. 36 is left.",
+   "Count in 6s to 36: 6, 12, 18, 24, 30, 36. Nothing is left.",
+   "So 20 + 6 = 26. 156 ÷ 6 = 26."
+  ],
+  "why": "We take away the biggest groups of 6 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 6.",
+   "Add the parts on top.",
+   "156 ÷ 6 = 26."
+  ],
+  "answer": "156 ÷ 6 = 26."
+ },
+ "wedo-1": {
+  "goal": "We find: 91 ÷ 7 = ?",
+  "steps": [
+   "Write 7 on the side and 91 inside.",
+   "Tens of 7: count in 70s: 70. Take 70 away. 21 is left.",
+   "Count in 7s to 21: 7, 14, 21. Nothing is left.",
+   "So 10 + 3 = 13. 91 ÷ 7 = 13."
+  ],
+  "why": "We take away the biggest groups of 7 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 7.",
+   "Add the parts on top.",
+   "91 ÷ 7 = 13."
+  ],
+  "answer": "91 ÷ 7 = 13."
+ },
+ "wedo-2": {
+  "goal": "We find: 432 ÷ 3 = ?",
+  "steps": [
+   "Write 3 on the side and 432 inside.",
+   "Hundreds of 3: count in 300s: 300. Take 300 away. 132 is left.",
+   "Tens of 3: count in 30s: 30, 60, 90, 120. Take 120 away. 12 is left.",
+   "Count in 3s to 12: 3, 6, 9, 12. Nothing is left.",
+   "So 100 + 40 + 4 = 144. 432 ÷ 3 = 144."
+  ],
+  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 3.",
+   "Add the parts on top.",
+   "432 ÷ 3 = 144."
+  ],
+  "answer": "432 ÷ 3 = 144."
+ },
+ "wedo-3": {
+  "goal": "We find: 85 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 85 inside.",
+   "Tens of 5: count in 50s: 50. Take 50 away. 35 is left.",
+   "Count in 5s to 35: 5, 10, 15, 20, 25, 30, 35. Nothing is left.",
+   "So 10 + 7 = 17. 85 ÷ 5 = 17."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "85 ÷ 5 = 17."
+  ],
+  "answer": "85 ÷ 5 = 17."
+ },
+ "youdo-3": {
+  "goal": "We find: 584 ÷ 4 = ?",
+  "steps": [
+   "Write 4 on the side and 584 inside.",
+   "Hundreds of 4: count in 400s: 400. Take 400 away. 184 is left.",
+   "Tens of 4: count in 40s: 40, 80, 120, 160. Take 160 away. 24 is left.",
+   "Count in 4s to 24: 4, 8, 12, 16, 20, 24. Nothing is left.",
+   "So 100 + 40 + 6 = 146. 584 ÷ 4 = 146."
+  ],
+  "why": "We take away the biggest groups of 4 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 4.",
+   "Add the parts on top.",
+   "584 ÷ 4 = 146."
+  ],
+  "answer": "584 ÷ 4 = 146."
+ },
+ "youdo-6": {
+  "goal": "We find: 158 ÷ 6 = ? r ?",
+  "steps": [
+   "Write 6 on the side and 158 inside.",
+   "Tens of 6: count in 60s: 60, 120. Take 120 away. 38 is left.",
+   "Count in 6s up to 38: 6, 12, 18, 24, 30, 36. 2 is left.",
+   "So 20 + 6 = 26. 158 ÷ 6 = 26 r 2."
+  ],
+  "why": "We take away the biggest groups of 6 first. The parts on top add to the answer. What is left at the end is the remainder.",
+  "say": [
+   "Take away big groups of 6.",
+   "Add the parts on top.",
+   "158 ÷ 6 = 26 r 2."
+  ],
+  "answer": "158 ÷ 6 = 26 r 2."
+ },
+ "exit-0": {
+  "goal": "We find: 72 ÷ 3 = ?",
+  "steps": [
+   "Write 3 on the side and 72 inside.",
+   "Tens of 3: count in 30s: 30, 60. Take 60 away. 12 is left.",
+   "Count in 3s to 12: 3, 6, 9, 12. Nothing is left.",
+   "So 20 + 4 = 24. 72 ÷ 3 = 24."
+  ],
+  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 3.",
+   "Add the parts on top.",
+   "72 ÷ 3 = 24."
+  ],
+  "answer": "72 ÷ 3 = 24.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "area", "w": [24], "h": [3], "wl": ["?"], "cells": [["72"]]}, [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "?"], "cells": [["60", "?"]]}, {"k": "gk", "p": [["eq", "72 − 60 = 12", 34]]}], [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "4"], "cells": [["60", "12"]]}, {"k": "gk", "p": [["eq", "72 − 60 = 12", 34], ["eq", "12 − 12 = 0", 34]]}], [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "4"], "cells": [["60", "12"]]}, {"k": "gk", "p": [["eq", "20 + 4 = {b:24}", 36], ["eq", "72 ÷ 3 = {b:24}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 345 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 345 inside.",
+   "Tens of 5: count in 50s to 300. Take it away. 45 is left.",
+   "Count in 5s to 45: 5, 10, 15 ... 45. Nothing is left.",
+   "So 60 + 9 = 69. 345 ÷ 5 = 69."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "345 ÷ 5 = 69."
+  ],
+  "answer": "345 ÷ 5 = 69.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [-1, -1, -1, [{"k": "area", "w": [60, 9], "h": [5], "cells": [["300", "45"]]}, {"k": "eq", "rows": ["60 + 9 = 69", "345 ÷ 5 = 69"]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 65 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 65 inside.",
+   "Tens of 5: count in 50s: 50. Take 50 away. 15 is left.",
+   "Count in 5s to 15: 5, 10, 15. Nothing is left.",
+   "So 10 + 3 = 13. 65 ÷ 5 = 13."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "65 ÷ 5 = 13."
+  ],
+  "answer": "65 ÷ 5 = 13."
+ },
+ "youdo-4": {
+  "goal": "We find: 135 ÷ 3 = ?",
+  "steps": [
+   "Write 3 on the side and 135 inside.",
+   "Tens of 3: count in 30s: 30, 60, 90, 120. Take 120 away. 15 is left.",
+   "Count in 3s to 15: 3, 6, 9, 12, 15. Nothing is left.",
+   "So 40 + 5 = 45. 135 ÷ 3 = 45."
+  ],
+  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 3.",
+   "Add the parts on top.",
+   "135 ÷ 3 = 45."
+  ],
+  "answer": "135 ÷ 3 = 45."
+ },
+ "youdo-5": {
+  "goal": "We find: 738 ÷ 6 = ?",
+  "steps": [
+   "Write 6 on the side and 738 inside.",
+   "Hundreds of 6: count in 600s: 600. Take 600 away. 138 is left.",
+   "Tens of 6: count in 60s: 60, 120. Take 120 away. 18 is left.",
+   "Count in 6s to 18: 6, 12, 18. Nothing is left.",
+   "So 100 + 20 + 3 = 123. 738 ÷ 6 = 123."
+  ],
+  "why": "We take away the biggest groups of 6 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 6.",
+   "Add the parts on top.",
+   "738 ÷ 6 = 123."
+  ],
+  "answer": "738 ÷ 6 = 123."
+ },
+ "youdo-8": {
+  "goal": "We find: 525 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 525 inside.",
+   "Hundreds of 5: count in 500s: 500. Take 500 away. 25 is left.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25. Nothing is left.",
+   "So 100 + 5 = 105. 525 ÷ 5 = 105. Check: 5 × 105 = 525."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "525 ÷ 5 = 105."
+  ],
+  "answer": "525 ÷ 5 = 105."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "warm-3": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "youdo-0": {
+  "goal": "We find: 48 ÷ 4 with the area model.",
+  "steps": [
+   "Write 4 on the side and 48 for the area.",
+   "4 × 10 = 40. Take it away: 48 − 40 = 8 left.",
+   "4 × 2 = 8. Take it away: 0 left.",
+   "Add the parts on top: 10 + 2 = 12.",
+   "So 48 ÷ 4 = 12."
+  ],
+  "why": "4 × 12 = 48.",
+  "say": [
+   "10 + 2 = 12.",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: 72 ÷ 6 with the area model.",
+  "steps": [
+   "Write 6 on the side and 72 for the area.",
+   "6 × 10 = 60. Take it away: 72 − 60 = 12 left.",
+   "6 × 2 = 12. Take it away: 0 left.",
+   "Add the parts on top: 10 + 2 = 12.",
+   "So 72 ÷ 6 = 12."
+  ],
+  "why": "6 × 12 = 72.",
+  "say": [
+   "10 + 2 = 12.",
+   "72 ÷ 6 = 12."
+  ],
+  "answer": "72 ÷ 6 = 12."
+ },
+ "youdo-7": {
+  "goal": "We find: how many stickers each child gets. 8 children share 96 stickers equally.",
+  "steps": [
+   "Share equally: divide. 96 ÷ 8.",
+   "Area model: 8 on the side, 96 for the area. 8 × 10 = 80. 16 left.",
+   "8 × 2 = 16. 0 left.",
+   "Add the parts on top: 10 + 2 = 12.",
+   "So 96 ÷ 8 = 12. Each child gets 12 stickers."
+  ],
+  "why": "8 × 12 = 96.",
+  "say": [
+   "10 + 2 = 12.",
+   "96 ÷ 8 = 12.",
+   "Each child gets 12."
+  ],
+  "answer": "96 ÷ 8 = 12. Each child gets 12 stickers."
+ },
+ "warm-2": {
+  "goal": "We find: 3,605 − 1,248 = .",
+  "steps": [
+   "Write 3,605 over 1,248, ones under ones.",
+   "Ones: 5 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 5 hundreds, 9 tens, 15 ones.",
+   "Ones: 15 − 8 = 7. Tens: 9 − 4 = 5.",
+   "Hundreds: 5 − 2 = 3. Thousands: 3 − 1 = 2.",
+   "So 3,605 − 1,248 = 2,357."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "3,605 − 1,248 = 2,357."
+  ],
+  "answer": "3,605 − 1,248 = 2,357."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 20.",
+  "steps": [
+   "20 is 2 tens.",
+   "4 × 2 tens = 8 tens.",
+   "So 4 × 20 = 80."
+  ],
+  "why": "We use 4 × 2 = 8, and we count tens.",
+  "say": [
+   "4 times 2 tens is 8 tens.",
+   "8 tens is 80."
+  ],
+  "answer": "4 × 20 = 80.",
+  "pic": {
+   "fp": "375znf",
+   "see": [
+    ["Draw 4 rows of 20. Each row is 2 tens.", {"k": "arr", "r": 4, "c": 20, "as": "cube", "cuts": [10], "top": "20", "side": "4"}],
+    ["Show it with tens counters. 4 rows of 2 tens make 8 tens.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}],
+    ["So write how much 8 tens are worth.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}, {"k": "eq", "rows": ["8 tens = ?"]}]]
+   ]
+  },
+  "fill": ["80"]
+ },
+ "pre-1": {
+  "goal": "We find: 96 − 80.",
+  "steps": [
+   "96 is 9 tens and 6 ones.",
+   "Take away 8 tens. 1 ten and 6 ones are left.",
+   "So 96 − 80 = 16."
+  ],
+  "why": "80 is only tens, and the 6 ones stay.",
+  "say": [
+   "9 tens take away 8 tens.",
+   "1 ten and 6 ones are left."
+  ],
+  "answer": "96 − 80 = 16.",
+  "pic": {
+   "fp": "yjhkqp",
+   "see": [
+    ["Make 96: 9 tens and 6 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 9, "O": 6}]}],
+    ["80 is 8 tens. Cross out 8 tens.", {"+": 1, "gone": {"T": 8}}],
+    ["So write how much is not crossed out.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 9, "O": 6}], "gone": {"T": 8}}, {"k": "eq", "rows": ["96 − 80 = ?"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: which fact is not more than 96?",
+  "steps": [
+   "4 × 20 = 80. 80 is less than 96. It fits.",
+   "4 × 30 = 120. 120 is more than 96. It is too big.",
+   "So circle 4 × 20 = 80."
+  ],
+  "why": "A part must fit inside the number we divide.",
+  "say": [
+   "80 is less than 96.",
+   "120 is too big.",
+   "Circle 4 × 20."
+  ],
+  "answer": "4 × 20 = 80 is not more than 96.",
+  "pic": {
+   "fp": "1152orz",
+   "see": [
+    ["Mark 96 on a number line. The part must stop in the green, at 96 or before.", {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 20, "shade": [[0, 96, "g"]], "pts": [[96, "96", "g"]]}],
+    ["Draw 4 jumps of 20 over the line. Draw 4 jumps of 30 under the line.", {"+": 1, "jumps": [[0, 20, "20"], [20, 40, "20"], [40, 60, "20"], [60, 80, "20"], [0, 30, "30", "b"], [30, 60, "30", "b"], [60, 90, "30", "b"], [90, 120, "30", "b"]]}],
+    ["So circle the fact whose jumps stop in the green.", "="]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: 4 × 30.",
+  "steps": [
+   "30 is 3 tens.",
+   "4 × 3 tens = 12 tens.",
+   "So 12 tens is 120. 4 × 30 = 120."
+  ],
+  "why": "Multiply the tens like small numbers: 4 × 3. The answer is in tens.",
+  "say": [
+   "30 is 3 tens.",
+   "4 times 3 tens is 12 tens."
+  ],
+  "answer": "4 × 30 = 120.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["t", "3 tens", "n", 28]]}, {"k": "gk", "p": [["b10", 0, 3, 0], ["b10", 0, 3, 0], ["b10", 0, 3, 0], ["b10", 0, 3, 0], ["eq", "4 × 3 tens = ? tens", 34]]}, [{"k": "pv", "cols": "H T O", "rows": [["4 × 3", "12"], ["4 × 30", "120"]], "move": [0, 1]}, {"k": "eq", "rows": ["4 × 30 = 120"]}]]
+ }
+}

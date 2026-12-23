@@ -44,14 +44,14 @@
        "title": "Numbers to 20"
       },
       {
-       "slug": "g1-count-objects-to-100-by-making-10s",
-       "id": "G1_Count_objects_to_100_by_making_10s",
-       "title": "Count objects to 100 by making 10s"
+       "slug": "k-compare-numbers-to-20",
+       "id": "K_Compare_numbers_to_20",
+       "title": "Compare numbers to 20"
       },
       {
-       "slug": "g1-recognise-tens-and-ones",
-       "id": "G1_Recognise_tens_and_ones",
-       "title": "Recognize tens and ones"
+       "slug": "k-groups-of-tens-and-ones",
+       "id": "K_Groups_of_tens_and_ones",
+       "title": "Groups of tens and ones"
       }
      ],
      "gate": {
@@ -83,7 +83,7 @@
         "msg": "no number to change: as the lesson has it"
        }
       ],
-      "layout_fail": 0,
+      "layout_fail": 1,
       "layout_warn": 1
      },
      "items": [
@@ -195,6 +195,387 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Circle the greater number. Use the number line.",
+       "form_prompt": "Circle the greater number. Use the number line.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "12",
+        "19"
+       ],
+       "answer": "19",
+       "accept": [
+        "19"
+       ],
+       "paper_answer": "19",
+       "answer_full": "19",
+       "points": 1,
+       "help": "Circle the greater number. Use the number line. Is it 12 or 19?",
+       "read_aloud": "Circle the greater number. Use the number line. Is it 12 or 19?",
+       "model_boxes": false,
+       "answer_line": "12 19",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "slug": "k-compare-numbers-to-20",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "line20"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Circle the smaller number.",
+       "form_prompt": "Circle the smaller number.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "16",
+        "8"
+       ],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Circle the smaller number. Is it 16 or 8?",
+       "read_aloud": "Circle the smaller number. Is it 16 or 8?",
+       "model_boxes": false,
+       "answer_line": "16 8",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "slug": "k-compare-numbers-to-20",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Draw tens and ones to show 32.",
+       "form_prompt": "Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2",
+       "accept": [
+        "3; 2",
+        "3, 2"
+       ],
+       "paper_answer": "3 tens",
+       "answer_full": "3 tens (rods) and 2 ones (cubes).",
+       "points": 1,
+       "help": "Draw tens and ones to show 32. How many tens and how many ones?",
+       "read_aloud": "Draw tens and ones to show 32. How many tens and how many ones?",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "slug": "k-groups-of-tens-and-ones",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Complete. The ones come first.",
+       "form_prompt": "Complete. The ones come first. 4 ones and 2 tens = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Complete. The ones come first.",
+       "read_aloud": "Complete. The ones come first.",
+       "model_boxes": false,
+       "answer_line": "4 ones and 2 tens = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "slug": "k-groups-of-tens-and-ones",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g1/w02.pdf",
+     "key": "quiz-path-counting-place-value-g1/w02-key.pdf",
+     "html": "quiz-path-counting-place-value-g1/w02.html",
+     "key_html": "quiz-path-counting-place-value-g1/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-partition-into-tens-and-ones",
+       "id": "K_Partition_into_tens_and_ones",
+       "title": "Partition into tens and ones"
+      },
+      {
+       "slug": "g1-count-objects-to-100-by-making-10s",
+       "id": "G1_Count_objects_to_100_by_making_10s",
+       "title": "Count objects to 100 by making 10s"
+      },
+      {
+       "slug": "g1-recognise-tens-and-ones",
+       "id": "G1_Recognise_tens_and_ones",
+       "title": "Recognize tens and ones"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g1-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Circle the parts of 36.",
+       "form_prompt": "Circle the parts of 36.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 3 and 6",
+        "b) 30 and 6",
+        "c) 60 and 3"
+       ],
+       "answer": "b) 30 and 6",
+       "accept": [
+        "b) 30 and 6",
+        "b",
+        "30 and 6"
+       ],
+       "paper_answer": "b) 30 and 6",
+       "answer_full": "b) 30 and 6",
+       "points": 1,
+       "help": "Circle the parts of 36. Is it a) 3 and 6, b) 30 and 6 or c) 60 and 3?",
+       "read_aloud": "Circle the parts of 36. Is it a) 3 and 6, b) 30 and 6 or c) 60 and 3?",
+       "model_boxes": false,
+       "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "slug": "k-partition-into-tens-and-ones",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 4",
+       "accept": [
+        "1; 4",
+        "1, 4"
+       ],
+       "paper_answer": "1 ten 4 ones",
+       "answer_full": "1 ten 4 ones (14)",
+       "points": 1,
+       "help": "How many tens? How many ones?",
+       "read_aloud": "How many tens? How many ones?",
+       "model_boxes": false,
+       "answer_line": "___ ten ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "slug": "k-partition-into-tens-and-ones",
+        "week": "Week 2",
+        "problem": "You Do 4",
+        "helper": "TO"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
@@ -219,7 +600,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w01.html",
+        "html": "quiz-path-counting-place-value-g1/w02.html",
         "cell": "youdo-2"
        },
        "source_lesson": {
@@ -227,7 +608,7 @@
         "title": "Count objects to 100 by making 10s",
         "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "slug": "g1-count-objects-to-100-by-making-10s",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "Exit ticket 1",
         "helper": "straws"
        },
@@ -240,7 +621,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w01-4",
+       "id": "quiz-path-counting-place-value-g1-w02-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -269,7 +650,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w01.html",
+        "html": "quiz-path-counting-place-value-g1/w02.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -277,7 +658,7 @@
         "title": "Count objects to 100 by making 10s",
         "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "slug": "g1-count-objects-to-100-by-making-10s",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 1",
         "helper": "straws"
        },
@@ -290,7 +671,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w01-5",
+       "id": "quiz-path-counting-place-value-g1-w02-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -317,7 +698,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w01.html",
+        "html": "quiz-path-counting-place-value-g1/w02.html",
         "cell": "youdo-4"
        },
        "source_lesson": {
@@ -325,7 +706,7 @@
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "slug": "g1-recognise-tens-and-ones",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 6",
         "helper": "bundles"
        },
@@ -338,7 +719,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w01-6",
+       "id": "quiz-path-counting-place-value-g1-w02-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -370,7 +751,7 @@
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "slug": "g1-recognise-tens-and-ones",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 7",
         "helper": ""
        },
@@ -384,16 +765,16 @@
       }
      ]
     },
-    "w02": {
-     "name": "Week 2 quiz",
-     "week": 2,
-     "unit_week": 2,
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
      "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-g1/w02.pdf",
-     "key": "quiz-path-counting-place-value-g1/w02-key.pdf",
-     "html": "quiz-path-counting-place-value-g1/w02.html",
-     "key_html": "quiz-path-counting-place-value-g1/w02-key.html",
+     "paper": "quiz-path-counting-place-value-g1/w03.pdf",
+     "key": "quiz-path-counting-place-value-g1/w03-key.pdf",
+     "html": "quiz-path-counting-place-value-g1/w03.html",
+     "key_html": "quiz-path-counting-place-value-g1/w03-key.html",
      "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
@@ -422,37 +803,37 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W02 1",
+        "where": "quiz-path-counting-place-value-g1 W03 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W02 2",
+        "where": "quiz-path-counting-place-value-g1 W03 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W02 3",
+        "where": "quiz-path-counting-place-value-g1 W03 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W02 4",
+        "where": "quiz-path-counting-place-value-g1 W03 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W02 5",
+        "where": "quiz-path-counting-place-value-g1 W03 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W02 6",
+        "where": "quiz-path-counting-place-value-g1 W03 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -462,7 +843,7 @@
      },
      "items": [
       {
-       "id": "quiz-path-counting-place-value-g1-w02-1",
+       "id": "quiz-path-counting-place-value-g1-w03-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -490,7 +871,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w02.html",
+        "html": "quiz-path-counting-place-value-g1/w03.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -498,7 +879,7 @@
         "title": "Use a place value chart",
         "url": "/lessons/g1-use-a-place-value-chart/",
         "slug": "g1-use-a-place-value-chart",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -511,7 +892,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w02-2",
+       "id": "quiz-path-counting-place-value-g1-w03-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -519,14 +900,14 @@
         "1.NBT.B.2"
        ],
        "prompt": "Write 60 in the chart.",
-       "form_prompt": "Write 60 in the chart.",
+       "form_prompt": "Write 60 in the chart. Tens: (a) ___, Ones: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 in Tens, 0 in Ones",
+       "answer": "6; 0",
        "accept": [
-        "6 in Tens, 0 in Ones",
-        "6 in tens, 0 in ones"
+        "6; 0",
+        "6, 0"
        ],
        "paper_answer": "6 in Tens, 0 in Ones",
        "answer_full": "6 in Tens, 0 in Ones.",
@@ -539,7 +920,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w02.html",
+        "html": "quiz-path-counting-place-value-g1/w03.html",
         "cell": "youdo-1"
        },
        "source_lesson": {
@@ -547,7 +928,7 @@
         "title": "Use a place value chart",
         "url": "/lessons/g1-use-a-place-value-chart/",
         "slug": "g1-use-a-place-value-chart",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "Exit ticket 2",
         "helper": "pvc"
        },
@@ -560,7 +941,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w02-3",
+       "id": "quiz-path-counting-place-value-g1-w03-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -568,13 +949,18 @@
         "1.NBT.B.2"
        ],
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The whole is 34. The parts are (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "30",
+       "answer": "30; 4",
        "accept": [
-        "30"
+        "30; 4",
+        "30, 4",
+        "4; 30",
+        "4, 30",
+        "30 and 4",
+        "4 and 30"
        ],
        "paper_answer": "30",
        "answer_full": "30 · 4",
@@ -587,7 +973,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w02.html",
+        "html": "quiz-path-counting-place-value-g1/w03.html",
         "cell": "youdo-2"
        },
        "source_lesson": {
@@ -595,7 +981,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "slug": "g1-partition-numbers-to-100",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": "BPW"
        },
@@ -608,7 +994,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w02-4",
+       "id": "quiz-path-counting-place-value-g1-w03-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -636,7 +1022,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w02.html",
+        "html": "quiz-path-counting-place-value-g1/w03.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -644,7 +1030,7 @@
         "title": "Partition numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "slug": "g1-partition-numbers-to-100",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 4",
         "helper": "base10"
        },
@@ -657,7 +1043,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w02-5",
+       "id": "quiz-path-counting-place-value-g1-w03-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -684,7 +1070,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w02.html",
+        "html": "quiz-path-counting-place-value-g1/w03.html",
         "cell": "youdo-4"
        },
        "source_lesson": {
@@ -692,7 +1078,7 @@
         "title": "Flexibly partition numbers to 100",
         "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
         "slug": "g1-flexibly-partition-numbers-to-100",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": "TO"
        },
@@ -705,7 +1091,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w02-6",
+       "id": "quiz-path-counting-place-value-g1-w03-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -732,7 +1118,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w02.html",
+        "html": "quiz-path-counting-place-value-g1/w03.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -740,7 +1126,7 @@
         "title": "Flexibly partition numbers to 100",
         "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
         "slug": "g1-flexibly-partition-numbers-to-100",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 3",
         "helper": "PW"
        },
@@ -754,22 +1140,27 @@
       }
      ]
     },
-    "w03": {
-     "name": "Week 3 quiz",
-     "week": 3,
-     "unit_week": 3,
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
      "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-g1/w03.pdf",
-     "key": "quiz-path-counting-place-value-g1/w03-key.pdf",
-     "html": "quiz-path-counting-place-value-g1/w03.html",
-     "key_html": "quiz-path-counting-place-value-g1/w03-key.html",
+     "paper": "quiz-path-counting-place-value-g1/w04.pdf",
+     "key": "quiz-path-counting-place-value-g1/w04-key.pdf",
+     "html": "quiz-path-counting-place-value-g1/w04.html",
+     "key_html": "quiz-path-counting-place-value-g1/w04-key.html",
      "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g1-write-numbers-to-100-in-words",
+       "id": "G1_Write_numbers_to_100_in_words",
+       "title": "Write numbers to 100 in words"
+      },
       {
        "slug": "g1-10s-on-the-number-line-to-100",
        "id": "G1_10s_on_the_number_line_to_100",
@@ -779,11 +1170,6 @@
        "slug": "g1-10s-and-1s-on-the-number-line-to-100",
        "id": "G1_10s_and_1s_on_the_number_line_to_100",
        "title": "10s and 1s on the number line to 100"
-      },
-      {
-       "slug": "g1-compare-numbers",
-       "id": "G1_Compare_numbers",
-       "title": "Compare numbers"
       }
      ],
      "gate": {
@@ -792,24 +1178,124 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W03 5",
+        "where": "quiz-path-counting-place-value-g1 W04 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W03 6",
+        "where": "quiz-path-counting-place-value-g1 W04 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
-       "id": "quiz-path-counting-place-value-g1-w03-1",
+       "id": "quiz-path-counting-place-value-g1-w04-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "26",
+       "accept": [
+        "26"
+       ],
+       "paper_answer": "26 cubes",
+       "answer_full": "26 cubes",
+       "points": 1,
+       "help": "Count the cubes. Write how many.",
+       "read_aloud": "Count the cubes. Write how many.",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Write_numbers_to_100_in_words",
+        "title": "Write numbers to 100 in words",
+        "url": "/lessons/g1-write-numbers-to-100-in-words/",
+        "slug": "g1-write-numbers-to-100-in-words",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "36": "26"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16 cubes",
+       "answer_full": "16 cubes",
+       "points": 1,
+       "help": "Count the cubes. Write how many.",
+       "read_aloud": "Count the cubes. Write how many.",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w04.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Write_numbers_to_100_in_words",
+        "title": "Write numbers to 100 in words",
+        "url": "/lessons/g1-write-numbers-to-100-in-words/",
+        "slug": "g1-write-numbers-to-100-in-words",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "36": "16"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w04-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -835,15 +1321,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w03.html",
-        "cell": "youdo-0"
+        "html": "quiz-path-counting-place-value-g1/w04.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
         "url": "/lessons/g1-10s-on-the-number-line-to-100/",
         "slug": "g1-10s-on-the-number-line-to-100",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 4",
         "helper": "NL"
        },
@@ -858,8 +1344,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w03-2",
-       "n": 2,
+       "id": "quiz-path-counting-place-value-g1-w04-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -885,15 +1371,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w03.html",
-        "cell": "youdo-1"
+        "html": "quiz-path-counting-place-value-g1/w04.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
         "url": "/lessons/g1-10s-on-the-number-line-to-100/",
         "slug": "g1-10s-on-the-number-line-to-100",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 7",
         "helper": "NL"
        },
@@ -908,8 +1394,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w03-3",
-       "n": 3,
+       "id": "quiz-path-counting-place-value-g1-w04-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -935,15 +1421,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w03.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-counting-place-value-g1/w04.html",
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_10s_and_1s_on_the_number_line_to_100",
         "title": "10s and 1s on the number line to 100",
         "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
         "slug": "g1-10s-and-1s-on-the-number-line-to-100",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -968,8 +1454,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w03-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-g1-w04-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -995,15 +1481,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w03.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-counting-place-value-g1/w04.html",
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G1_10s_and_1s_on_the_number_line_to_100",
         "title": "10s and 1s on the number line to 100",
         "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
         "slug": "g1-10s-and-1s-on-the-number-line-to-100",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -1026,9 +1512,273 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      }
+     ]
+    },
+    "w05": {
+     "name": "Week 5 quiz",
+     "week": 5,
+     "unit_week": 5,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g1/w05.pdf",
+     "key": "quiz-path-counting-place-value-g1/w05-key.pdf",
+     "html": "quiz-path-counting-place-value-g1/w05.html",
+     "key_html": "quiz-path-counting-place-value-g1/w05-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-estimate-numbers-on-a-number-line",
+       "id": "G1_Estimate_numbers_on_a_number_line",
+       "title": "Estimate numbers on a number line"
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w03-5",
+       "slug": "g1-compare-objects",
+       "id": "G1_Compare_objects",
+       "title": "Compare objects"
+      },
+      {
+       "slug": "g1-compare-numbers",
+       "id": "G1_Compare_numbers",
+       "title": "Compare numbers"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 2,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W05 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W05 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 7
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g1-w05-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "The letters show 46, 53 and 64. Match them.",
+       "form_prompt": "The letters show 46, 53 and 64. Match them. 46 is (a) ___ 53 is (b) ___ 64 is (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "C; A; B",
+       "accept": [
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
+       ],
+       "paper_answer": "46 is C",
+       "answer_full": "46 is C · 53 is A · 64 is B",
+       "points": 1,
+       "help": "The letters show 46, 53 and 64. Match them.",
+       "read_aloud": "The letters show 46, 53 and 64. Match them.",
+       "model_boxes": false,
+       "answer_line": "46 is ___ 53 is ___ 64 is ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w05.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Estimate_numbers_on_a_number_line",
+        "title": "Estimate numbers on a number line",
+        "url": "/lessons/g1-estimate-numbers-on-a-number-line/",
+        "slug": "g1-estimate-numbers-on-a-number-line",
+        "week": "Week 5",
+        "problem": "You Do 7",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "36": "46",
+        "63": "53",
+        "84": "64"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "The letters show 46, 53 and 74. Match them.",
+       "form_prompt": "The letters show 46, 53 and 74. Match them. 46 is (a) ___ 53 is (b) ___ 74 is (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "C; A; B",
+       "accept": [
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
+       ],
+       "paper_answer": "46 is C",
+       "answer_full": "46 is C · 53 is A · 74 is B",
+       "points": 1,
+       "help": "The letters show 46, 53 and 74. Match them.",
+       "read_aloud": "The letters show 46, 53 and 74. Match them.",
+       "model_boxes": false,
+       "answer_line": "46 is ___ 53 is ___ 74 is ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w05.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Estimate_numbers_on_a_number_line",
+        "title": "Estimate numbers on a number line",
+        "url": "/lessons/g1-estimate-numbers-on-a-number-line/",
+        "slug": "g1-estimate-numbers-on-a-number-line",
+        "week": "Week 5",
+        "problem": "You Do 7",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "36": "46",
+        "63": "53",
+        "84": "74"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w05-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 10 ___ 8",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "10 > 8",
+       "answer_full": "10 > 8",
+       "points": 1,
+       "help": "Write <, > or =. Which sign goes between 10 and 8: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 10 and 8: greater than, less than or equal to?",
+       "model_boxes": false,
+       "answer_line": "10 ___ 8",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w05.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Compare_objects",
+        "title": "Compare objects",
+        "url": "/lessons/g1-compare-objects/",
+        "slug": "g1-compare-objects",
+        "week": "Week 5",
+        "problem": "You Do 1",
+        "helper": "row_lab"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w05-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 16 ___ 41",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "16 < 41",
+       "answer_full": "16 < 41",
+       "points": 1,
+       "help": "Write <, > or =. Which sign goes between 16 and 41: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 16 and 41: greater than, less than or equal to?",
+       "model_boxes": false,
+       "answer_line": "16 ___ 41",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w05.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G1_Compare_objects",
+        "title": "Compare objects",
+        "url": "/lessons/g1-compare-objects/",
+        "slug": "g1-compare-objects",
+        "week": "Week 5",
+        "problem": "You Do 2",
+        "helper": "row_lab"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "26": "16",
+        "31": "41"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w05-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -1060,7 +1810,7 @@
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
         "slug": "g1-compare-numbers",
-        "week": "Week 3",
+        "week": "Week 5",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1073,7 +1823,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w03-6",
+       "id": "quiz-path-counting-place-value-g1-w05-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -1085,10 +1835,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "19; 80; 30",
+       "answer": "<; >; =",
        "accept": [
-        "19; 80; 30",
-        "19, 80, 30"
+        "<; >; =",
+        "<, >, ="
        ],
        "paper_answer": "30",
        "answer_full": "19 < 90 · 80 > 9 · 30 = 30",
@@ -1106,7 +1856,7 @@
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
         "slug": "g1-compare-numbers",
-        "week": "Week 3",
+        "week": "Week 5",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1120,16 +1870,16 @@
       }
      ]
     },
-    "w04": {
-     "name": "Week 4 quiz",
-     "week": 4,
-     "unit_week": 4,
+    "w06": {
+     "name": "Week 6 quiz",
+     "week": 6,
+     "unit_week": 6,
      "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-g1/w04.pdf",
-     "key": "quiz-path-counting-place-value-g1/w04-key.pdf",
-     "html": "quiz-path-counting-place-value-g1/w04.html",
-     "key_html": "quiz-path-counting-place-value-g1/w04-key.html",
+     "paper": "quiz-path-counting-place-value-g1/w06.pdf",
+     "key": "quiz-path-counting-place-value-g1/w06-key.pdf",
+     "html": "quiz-path-counting-place-value-g1/w06.html",
+     "key_html": "quiz-path-counting-place-value-g1/w06-key.html",
      "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
@@ -1137,170 +1887,76 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g1-count-on-to-120",
-       "id": "G1_Count_on_to_120",
-       "title": "Count on to 120"
-      },
-      {
        "slug": "g1-order-objects-and-numbers",
        "id": "G1_Order_objects_and_numbers",
        "title": "Order objects and numbers"
       },
       {
-       "slug": "g1-count-in-2s-5s-and-10s",
-       "id": "G1_Count_in_2s_5s_and_10s",
-       "title": "Count in 2s, 5s and 10s"
+       "slug": "g1-count-on-to-120",
+       "id": "G1_Count_on_to_120",
+       "title": "Count on to 120"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W04 1",
+        "where": "quiz-path-counting-place-value-g1 W06 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W04 2",
+        "where": "quiz-path-counting-place-value-g1 W06 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W04 2",
+        "where": "quiz-path-counting-place-value-g1 W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W06 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W06 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W06 5",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W04 3",
+        "where": "quiz-path-counting-place-value-g1 W06 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W04 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W04 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W04 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-path-counting-place-value-g1 W06 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
-       "id": "quiz-path-counting-place-value-g1-w04-1",
+       "id": "quiz-path-counting-place-value-g1-w06-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.NBT.A.1"
-       ],
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. one hundred twelve: (a) ___ one hundred twenty: (b) ___ one hundred five: (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "112; 120; 105",
-       "accept": [
-        "112; 120; 105",
-        "112, 120, 105"
-       ],
-       "paper_answer": "105",
-       "answer_full": "112 · 120 · 105",
-       "points": 1,
-       "help": "Write the number.",
-       "read_aloud": "Write the number.",
-       "model_boxes": false,
-       "answer_line": "one hundred twelve: ___ one hundred twenty: ___ one hundred five: ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Count_on_to_120",
-        "title": "Count on to 120",
-        "url": "/lessons/g1-count-on-to-120/",
-        "slug": "g1-count-on-to-120",
-        "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g1-w04-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.NBT.A.1"
-       ],
-       "prompt": "Count on from 96.",
-       "form_prompt": "Count on from 96. Type the 4 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "98; 99; 100; 101",
-       "accept": [
-        "98; 99; 100; 101",
-        "98, 99, 100, 101"
-       ],
-       "paper_answer": "98, 99, 100, 101",
-       "answer_full": "98, 99, 100, 101",
-       "points": 1,
-       "help": "Count on from 96.",
-       "read_aloud": "Count on from 96.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w04.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G1_Count_on_to_120",
-        "title": "Count on to 120",
-        "url": "/lessons/g1-count-on-to-120/",
-        "slug": "g1-count-on-to-120",
-        "week": "Week 4",
-        "problem": "Exit ticket 1",
-        "helper": "trk"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g1-w04-3",
-       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1332,7 +1988,7 @@
         "title": "Order objects and numbers",
         "url": "/lessons/g1-order-objects-and-numbers/",
         "slug": "g1-order-objects-and-numbers",
-        "week": "Week 4",
+        "week": "Week 6",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1345,8 +2001,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w04-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-g1-w06-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1373,15 +2029,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w04.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-counting-place-value-g1/w06.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
         "url": "/lessons/g1-order-objects-and-numbers/",
         "slug": "g1-order-objects-and-numbers",
-        "week": "Week 4",
+        "week": "Week 6",
         "problem": "You Do 7",
         "helper": "labeled"
        },
@@ -1394,45 +2050,45 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w04-5",
-       "n": 5,
+       "id": "quiz-path-counting-place-value-g1-w06-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.NBT.A.1"
+        "1.NBT.B.3"
        ],
-       "prompt": "Count the counters in 2s.",
-       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
+       "prompt": "Write from smallest to greatest.",
+       "form_prompt": "Write from smallest to greatest. Type the 5 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 8; 10; 12; 14",
+       "answer": "9; 29; 31; 36; 42",
        "accept": [
-        "6; 8; 10; 12; 14",
-        "6, 8, 10, 12, 14"
+        "9; 29; 31; 36; 42",
+        "9, 29, 31, 36, 42"
        ],
-       "paper_answer": "6, 8, 10, 12, 14",
-       "answer_full": "6, 8, 10, 12, 14",
+       "paper_answer": "9, 29, 31, 36, 42",
+       "answer_full": "9, 29, 31, 36, 42",
        "points": 1,
-       "help": "Count the counters in 2s.",
-       "read_aloud": "Count the counters in 2s.",
+       "help": "Write from smallest to greatest.",
+       "read_aloud": "Write from smallest to greatest.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w04.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-counting-place-value-g1/w06.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "slug": "g1-count-in-2s-5s-and-10s",
-        "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "groups"
+        "id": "G1_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/g1-order-objects-and-numbers/",
+        "slug": "g1-order-objects-and-numbers",
+        "week": "Week 6",
+        "problem": "You Do 8",
+        "helper": "cards"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1443,48 +2099,142 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g1-w04-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-g1-w06-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count in 2s. Fill in the missing numbers.",
-       "form_prompt": "Count in 2s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. one hundred twelve: (a) ___ one hundred twenty: (b) ___ one hundred five: (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 6; 10",
+       "answer": "112; 120; 105",
        "accept": [
-        "4; 6; 10",
-        "4, 6, 10"
+        "112; 120; 105",
+        "112, 120, 105"
        ],
-       "paper_answer": "4, 6, 10",
-       "answer_full": "4, 6, 10",
+       "paper_answer": "105",
+       "answer_full": "112 · 120 · 105",
        "points": 1,
-       "help": "Count in 2s. Fill in the missing numbers.",
-       "read_aloud": "Count in 2s. Fill in the missing numbers.",
+       "help": "Write the number.",
+       "read_aloud": "Write the number.",
+       "model_boxes": false,
+       "answer_line": "one hundred twelve: ___ one hundred twenty: ___ one hundred five: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "slug": "g1-count-on-to-120",
+        "week": "Week 6",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w06-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count on from 96.",
+       "form_prompt": "Count on from 96. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "98; 99; 100; 101",
+       "accept": [
+        "98; 99; 100; 101",
+        "98, 99, 100, 101"
+       ],
+       "paper_answer": "98, 99, 100, 101",
+       "answer_full": "98, 99, 100, 101",
+       "points": 1,
+       "help": "Count on from 96.",
+       "read_aloud": "Count on from 96.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w04.html",
+        "html": "quiz-path-counting-place-value-g1/w06.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "slug": "g1-count-on-to-120",
+        "week": "Week 6",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g1-w06-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "113",
+       "accept": [
+        "113"
+       ],
+       "paper_answer": "113",
+       "answer_full": "113",
+       "points": 1,
+       "help": "Count the straws. Write the number. What is the number?",
+       "read_aloud": "Count the straws. Write the number. What is the number?",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g1/w06.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "slug": "g1-count-in-2s-5s-and-10s",
-        "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": ""
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "slug": "g1-count-on-to-120",
+        "week": "Week 6",
+        "problem": "Exit ticket 2",
+        "helper": "bundles"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1500,10 +2250,7 @@
  "strand_name": "Counting and Place Value",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "g1-write-numbers-to-100-in-words",
   "g1-write-numbers-to-100-in-expanded-form",
-  "g1-estimate-numbers-on-a-number-line",
-  "g1-compare-objects",
   "g1-count-in-3s"
  ],
  "left_out": []

@@ -1,0 +1,572 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 9 = ?",
+  "steps": [
+   "Start at 9, the bigger number.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 6 + 9 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "6 + 9 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 50 dh − 20 dh = ?",
+  "steps": [
+   "Start at 50 dh. That is 5 tens.",
+   "Take away 20 dh. That is 2 tens.",
+   "So 5 tens − 2 tens = 3 tens. 50 dh − 20 dh = 30 dh."
+  ],
+  "why": "5 − 2 = 3. 5 tens − 2 tens = 3 tens.",
+  "say": [
+   "5 tens take 2 tens.",
+   "3 tens.",
+   "30 dh."
+  ],
+  "answer": "30 dh",
+  "keep": [{"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "5 tens"}]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4], "lab": "take away 2 tens"}]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4], "lab": "5 tens − 2 tens = 3 tens"}]]}]
+ },
+ "exit-0": {
+  "goal": "We find: how many straws and clay balls make a square-based pyramid.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: 4 around the bottom, 4 going up.",
+   "Clay balls: 4 around the bottom, 1 at the top.",
+   "Add the numbers for each one.",
+   "So 4 + 4 = 8 straws and 4 + 1 = 5 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "8 straws and 5 clay balls."
+  ],
+  "answer": "8 straws and 5 clay balls.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["line", 14, 103.7, 92.3, 112.4, "r"], ["dot", 14, 103.7, "o"], ["t", 66, 121, "straw", "r", 24], ["t", 16, 118, "ball", "k", 24]], "crop": [0, 4, 138, 122]}, {"k": "own", "marks": [["line", 14, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124, 90.8, "r"], ["line", 124, 90.8, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 14, 103.7, "r"], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"]]}, {"k": "own", "marks": [["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["dot", 69, 14, "b"]]}, [{"k": "own", "marks": [["line", 14, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124, 90.8, "r"], ["line", 124, 90.8, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 14, 103.7, "r"], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"], ["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["dot", 69, 14, "b"]], "h": 280}, {"k": "eq", "rows": ["straws: 4 + 4 = ?", "clay balls: 4 + 1 = ?"]}], [{"k": "own", "marks": [["line", 14, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124, 90.8, "r"], ["line", 124, 90.8, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 14, 103.7, "r"], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"], ["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["dot", 69, 14, "b"]], "h": 280}, {"k": "eq", "rows": ["4 + 4 = 8 straws", "4 + 1 = 5 clay balls"]}]]
+ },
+ "pre-1": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "warm-3": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 + 5 = 9.",
+   "3 + 2 = 5 tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
+ },
+ "ido-0": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: top 4, bottom 4, sides 4.",
+   "Clay balls: top 4, bottom 4.",
+   "Add the numbers for each one.",
+   "So 4 + 4 + 4 = 12 straws and 4 + 4 = 8 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "12 straws and 8 clay balls."
+  ],
+  "answer": "12 straws and 8 clay balls."
+ },
+ "ido-2": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: 4 around the bottom, 4 going up.",
+   "Clay balls: 4 around the bottom, 1 at the top.",
+   "Add the numbers for each one.",
+   "So 4 + 4 = 8 straws and 4 + 1 = 5 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "8 straws and 5 clay balls."
+  ],
+  "answer": "8 straws and 5 clay balls."
+ },
+ "wedo-0": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: top 4, bottom 4, sides 4.",
+   "Clay balls: top 4, bottom 4.",
+   "Add the numbers for each one.",
+   "So 4 + 4 + 4 = 12 straws and 4 + 4 = 8 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "12 straws and 8 clay balls."
+  ],
+  "answer": "12 straws and 8 clay balls."
+ },
+ "youdo-0": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: 3 around the bottom, 3 going up.",
+   "Clay balls: 3 around the bottom, 1 at the top.",
+   "Add the numbers for each one.",
+   "So 3 + 3 = 6 straws and 3 + 1 = 4 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "6 straws and 4 clay balls."
+  ],
+  "answer": "6 straws and 4 clay balls."
+ },
+ "youdo-3": {
+  "goal": "We find: how many straws and clay balls are in the frame.",
+  "steps": [
+   "Each straw is an edge. Each clay ball is a vertex.",
+   "Straws: front 3, back 3, joining 3.",
+   "Clay balls: front 3, back 3.",
+   "Add the numbers for each one.",
+   "So 3 + 3 + 3 = 9 straws and 3 + 3 = 6 clay balls."
+  ],
+  "why": "Straws are the edges and clay balls are the vertices, so we count each part once.",
+  "say": [
+   "Straws are edges.",
+   "Clay balls are vertices.",
+   "9 straws and 6 clay balls."
+  ],
+  "answer": "9 straws and 6 clay balls."
+ },
+ "warm-1": {
+  "goal": "We find: the number in the Dog row.",
+  "steps": [
+   "1 circle is 1 child.",
+   "Point to each circle once. Count 1, 2, 3, and go on.",
+   "So the Dog row shows 5."
+  ],
+  "why": "Each circle is 1 child, so we count the circles.",
+  "say": [
+   "1 circle is 1 child.",
+   "Count the Dog row.",
+   "There are 5."
+  ],
+  "answer": "The Dog row shows 5 children.",
+  "pic": {
+   "fp": "oiyys9",
+   "see": [
+    ["Look at the picture graph. Find the Dog row.", {"k": "own", "marks": [["path", "M6,66 H422 V120 H6 Z", "r"]]}],
+    ["Read the key. 1 circle is 1 child.", {"k": "own", "marks": [["path", "M46,125 H306 V169 H46 Z", "g"]]}],
+    ["So point to each circle in the Dog row. Count: 1, 2, and go on. Write the number.", {"k": "own", "marks": [["path", "M6,66 H422 V120 H6 Z", "r"], ["t", 152, 93, "1", "n", 20], ["t", 200, 93, "2", "n", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M46,125 H306 V169 H46 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M6,66 H422 V120 H6 Z", "r"], ["t", 152, 93, "1", "n", 20], ["t", 200, 93, "2", "n", 20]]},
+    {"k": "own", "marks": [["path", "M6,66 H422 V120 H6 Z", "r"], ["t", 152, 93, "1", "b", 30], ["t", 200, 93, "2", "b", 30], ["t", 248, 93, "3", "b", 30], ["t", 296, 93, "4", "b", 30], ["t", 344, 93, "5", "b", 30]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "The shape has 6 flat faces.",
+   "All 6 faces are squares of the same size.",
+   "So the shape is a cube."
+  ],
+  "why": "A shape with 6 equal square faces is a cube.",
+  "say": [
+   "It has 6 faces.",
+   "All the faces are squares.",
+   "It is a cube."
+  ],
+  "answer": "The shape is a cube.",
+  "pic": {
+   "fp": "5593pn",
+   "see": [
+    ["Look at the shape. The faces are flat. The edges are straight.", {"k": "own"}],
+    ["Look at one face. It is a square. All the edges are the same length.", {"k": "own", "marks": [["path", "M14,117.5 L84.5,134 L84.5,56.9 L14,40.4 Z", "r"]]}],
+    ["So choose the name for a shape with 6 square faces. Say it.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["cube", "rectangular prism", "pyramid", "cone"], "w": 2}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "The shape has 6 flat faces.",
+   "The faces are rectangles.",
+   "So the shape is a rectangular prism."
+  ],
+  "why": "A box shape with 6 rectangle faces is a rectangular prism.",
+  "say": [
+   "It has 6 faces.",
+   "The faces are rectangles.",
+   "It is a rectangular prism."
+  ],
+  "answer": "The shape is a rectangular prism.",
+  "pic": {
+   "fp": "5593pn",
+   "see": [
+    ["Look at the shape. The faces are flat. The edges are straight.", {"k": "own"}],
+    ["Look at the front face. It is a long rectangle. It is not a square.", {"k": "own", "marks": [["path", "M14,79.1 L106.5,97.5 L106.5,51.8 L14,33.4 Z", "r"]]}],
+    ["So choose the name for a box shape with 6 rectangle faces. Say it.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["cube", "rectangular prism", "pyramid", "cone"], "w": 2}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many cubes make the shape.",
+  "steps": [
+   "The top layer has 4 cubes.",
+   "The bottom layer has 4 cubes too. 1 cube is hidden.",
+   "So 4 + 4 = 8. There are 8 cubes."
+  ],
+  "why": "We count every layer, so we count the hidden cube too.",
+  "say": [
+   "Count each layer.",
+   "4 and 4 is 8.",
+   "There are 8 cubes."
+  ],
+  "answer": "8 cubes make this shape.",
+  "pic": {
+   "fp": "1v55bmy",
+   "make": [
+    ["Take cubes. Build the bottom layer: 2 rows of 2 cubes.", {"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}],
+    ["Put the top layer on it: 2 rows of 2 cubes. Now it is the same shape.", {"k": "own"}],
+    ["Lift the top layer off. Now you see all the cubes. Count both layers.", [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "bottom layer"}]]
+   ],
+   "see": [
+    ["Look at the shape. It has 2 layers. You can not see every cube.", {"k": "own"}],
+    ["Count the top layer: 1, 2, 3, 4. The top layer has 4 cubes.", {"k": "own", "marks": [["path", "M14,56 L64,14 L164,14 L164,64 L114,106 L14,106 Z", "r"], ["t", 76.5, 24.5, "1", "n", 22], ["t", 126.5, 24.5, "2", "n", 22], ["t", 51.5, 45.5, "3", "n", 22], ["t", 101.5, 45.5, "4", "n", 22]]}],
+    ["Look at the bottom layer. It is the same as the top. 1 cube is hidden at the back.", {"k": "own", "marks": [["path", "M14,106 L114,106 L164,64 L164,114 L114,156 L14,156 Z", "g"]]}],
+    ["So add the two layers. Write how many cubes.", [{"k": "own", "marks": [["path", "M14,56 L64,14 L164,14 L164,64 L114,106 L14,106 Z", "r"], ["path", "M14,106 L114,106 L164,64 L164,114 L114,156 L14,156 Z", "g"]], "h": 210}, {"k": "eq", "rows": ["4 + 4 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many cubes make the shape.",
+  "steps": [
+   "The top layer has 3 cubes.",
+   "The bottom layer has 3 cubes.",
+   "So 3 + 3 = 6. There are 6 cubes."
+  ],
+  "why": "We count each layer. Then we add.",
+  "say": [
+   "Count each layer.",
+   "3 and 3 is 6.",
+   "There are 6 cubes."
+  ],
+  "answer": "6 cubes make this shape.",
+  "pic": {
+   "fp": "1v55bmy",
+   "make": [
+    ["Take cubes. Put 3 cubes in a row. This is the bottom layer.", {"k": "box", "l": 3, "w": 1, "h": 1, "cubes": true}],
+    ["Put 3 more cubes on top. Now it is the same shape.", {"k": "own"}],
+    ["Lift the top layer off. Count the cubes in both layers.", [{"k": "box", "l": 3, "w": 1, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 3, "w": 1, "h": 1, "cubes": true, "t": "bottom layer"}]]
+   ],
+   "see": [
+    ["Look at the shape. It has 2 layers. No cube is hidden.", {"k": "own"}],
+    ["Count the top layer: 1, 2, 3.", {"k": "own", "marks": [["path", "M14,35 L39,14 L189,14 L189,64 L164,85 L14,85 Z", "r"], ["t", 39, 60, "1", "n", 22], ["t", 89, 60, "2", "n", 22], ["t", 139, 60, "3", "n", 22]]}],
+    ["Look at the bottom layer. It is the same as the top layer.", {"k": "own", "marks": [["path", "M14,85 L164,85 L189,64 L189,114 L164,135 L14,135 Z", "g"], ["t", 39, 60, "1", "n", 22], ["t", 89, 60, "2", "n", 22], ["t", 139, 60, "3", "n", 22]]}],
+    ["So add the two layers. Write how many cubes.", [{"k": "own", "marks": [["path", "M14,35 L39,14 L189,14 L189,64 L164,85 L14,85 Z", "r"], ["path", "M14,85 L164,85 L189,64 L189,114 L164,135 L14,135 Z", "g"]], "h": 190}, {"k": "eq", "rows": ["3 + 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many cubes make the shape.",
+  "steps": [
+   "The top layer has 2 cubes.",
+   "The bottom layer has 2 cubes.",
+   "So 2 + 2 = 4. There are 4 cubes."
+  ],
+  "why": "We count each layer. Then we add.",
+  "say": [
+   "Count each layer.",
+   "2 and 2 is 4.",
+   "There are 4 cubes."
+  ],
+  "answer": "4 cubes make this shape.",
+  "pic": {
+   "fp": "1v55bmy",
+   "make": [
+    ["Take cubes. Put 2 cubes in a row. This is the bottom layer.", {"k": "box", "l": 2, "w": 1, "h": 1, "cubes": true}],
+    ["Put 2 more cubes on top. Now it is the same shape.", {"k": "own"}],
+    ["Lift the top layer off. Count the cubes in both layers.", [{"k": "box", "l": 2, "w": 1, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 2, "w": 1, "h": 1, "cubes": true, "t": "bottom layer"}]]
+   ],
+   "see": [
+    ["Look at the shape. It has 2 layers. No cube is hidden.", {"k": "own"}],
+    ["Count the top layer: 1, 2.", {"k": "own", "marks": [["path", "M14,37.5 L42,14 L154,14 L154,70 L126,93.5 L14,93.5 Z", "r"], ["t", 42, 65, "1", "n", 22], ["t", 98, 65, "2", "n", 22]]}],
+    ["Look at the bottom layer. It is the same as the top layer.", {"k": "own", "marks": [["path", "M14,93.5 L126,93.5 L154,70 L154,126 L126,149.5 L14,149.5 Z", "g"], ["t", 42, 65, "1", "n", 22], ["t", 98, 65, "2", "n", 22]]}],
+    ["So add the two layers. Write how many cubes.", [{"k": "own", "marks": [["path", "M14,37.5 L42,14 L154,14 L154,70 L126,93.5 L14,93.5 Z", "r"], ["path", "M14,93.5 L126,93.5 L154,70 L154,126 L126,149.5 L14,149.5 Z", "g"]], "h": 210}, {"k": "eq", "rows": ["2 + 2 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many cubes make the shape.",
+  "steps": [
+   "The bottom row has 4 cubes.",
+   "The top has 1 cube.",
+   "So 4 + 1 = 5. There are 5 cubes."
+  ],
+  "why": "We count each layer. Then we add.",
+  "say": [
+   "4 cubes in the bottom row.",
+   "1 cube on top.",
+   "4 and 1 is 5."
+  ],
+  "answer": "5 cubes make this shape.",
+  "pic": {
+   "fp": "1v55bmy",
+   "make": [
+    ["Take 4 cubes. Put them in a row.", {"k": "box", "l": 4, "w": 1, "h": 1, "cubes": true}],
+    ["Put 1 cube on top of the first cube. Now it is the same shape.", {"k": "own"}],
+    ["Take the top cube off. Count all the cubes.", [{"k": "gk", "p": [["row", ["sol", "cube", "top"], {"gap": 90}]]}, {"k": "box", "l": 4, "w": 1, "h": 1, "cubes": true, "t": "bottom row"}]]
+   ],
+   "see": [
+    ["Look at the shape. It has a long bottom row and a top.", {"k": "own"}],
+    ["Count the bottom row: 1, 2, 3, 4.", {"k": "own", "marks": [["path", "M14,85 L64,85 L89,64 L239,64 L239,114 L214,135 L14,135 Z", "g"], ["t", 39, 110, "1", "n", 22], ["t", 89, 110, "2", "n", 22], ["t", 139, 110, "3", "n", 22], ["t", 189, 110, "4", "n", 22]]}],
+    ["Look at the top. There is 1 yellow cube.", {"k": "own", "marks": [["path", "M14,35 L39,14 L89,14 L89,64 L64,85 L14,85 Z", "r"], ["t", 39, 110, "1", "n", 22], ["t", 89, 110, "2", "n", 22], ["t", 139, 110, "3", "n", 22], ["t", 189, 110, "4", "n", 22]]}],
+    ["So add the top to the bottom row. Write how many cubes.", [{"k": "own", "marks": [["path", "M14,35 L39,14 L89,14 L89,64 L64,85 L14,85 Z", "r"], ["path", "M14,85 L64,85 L89,64 L239,64 L239,114 L214,135 L14,135 Z", "g"]], "h": 170}, {"k": "eq", "rows": ["4 + 1 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: must we build the shape to know how many straws?",
+  "steps": [
+   "Each edge is 1 straw.",
+   "The pyramid has 4 edges at the bottom and 4 edges that go up.",
+   "4 + 4 = 8 edges. It needs 8 straws.",
+   "So we can count the edges first. Circle False."
+  ],
+  "why": "The number of straws is the same as the number of edges.",
+  "say": [
+   "1 edge is 1 straw.",
+   "Count the edges first.",
+   "We do not need to build."
+  ],
+  "answer": "False. Count the edges: the number of straws is the number of edges.",
+  "pic": {
+   "fp": "1i7hu6k",
+   "make": [
+    ["Hold a pyramid. Do not build it. Touch the 4 edges at the bottom.", {"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"]], "crop": [-14, -2, 176, 150]}],
+    ["Put 1 straw on the table for each bottom edge.", [{"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"]], "crop": [-14, -2, 176, 150], "h": 200}, {"k": "own", "marks": [["fill", -40, -40, 400, 300, "w"], ["line", 62, 10, 62, 80, "r"], ["line", 88, 10, 88, 80, "r"], ["line", 114, 10, 114, 80, "r"], ["line", 140, 10, 140, 80, "r"]], "crop": [0, 0, 200, 90], "h": 130}]],
+    ["Now touch the edges that go up. Put down 1 straw for each edge. Did you build the shape?", [{"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"], ["line", 14, 111.8, 74, 14, "g"], ["line", 99.5, 121.4, 74, 14, "g"], ["line", 134, 97.8, 74, 14, "g"], ["line", 48.5, 88.3, 74, 14, "g"]], "crop": [-14, -2, 176, 150], "h": 200}, {"k": "own", "marks": [["fill", -40, -40, 400, 300, "w"], ["line", 22, 10, 22, 80, "r"], ["line", 48, 10, 48, 80, "r"], ["line", 74, 10, 74, 80, "r"], ["line", 100, 10, 100, 80, "r"], ["line", 136, 10, 136, 80, "g"], ["t", 170, 45, "?", "n", 26]], "crop": [0, 0, 200, 90], "h": 130}]]
+   ],
+   "see": [
+    ["Look at the picture of the pyramid. An edge is a straight line where 2 faces meet.", {"k": "own", "crop": [-14, -2, 176, 150]}],
+    ["Each edge is 1 straw. Count the edges at the bottom: 1, 2, 3, 4.", {"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"], ["t", 127, 120, "1", "r", 22], ["t", 55, 130, "2", "r", 22], ["t", 42, 103, "3", "r", 22], ["t", 80, 101, "4", "r", 22]], "crop": [-14, -2, 176, 150]}],
+    ["Now count the edges that go up to the top. Go on from 4.", {"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"], ["t", 127, 120, "1", "r", 22], ["t", 55, 130, "2", "r", 22], ["t", 42, 103, "3", "r", 22], ["t", 80, 101, "4", "r", 22], ["line", 14, 111.8, 74, 14, "g"], ["line", 99.5, 121.4, 74, 14, "g"], ["line", 134, 97.8, 74, 14, "g"], ["line", 48.5, 88.3, 74, 14, "g"]], "crop": [-14, -2, 176, 150]}],
+    ["So can we know the number of straws from the edges? Circle True or False for Tariq.", [{"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"], ["line", 14, 111.8, 74, 14, "g"], ["line", 99.5, 121.4, 74, 14, "g"], ["line", 134, 97.8, 74, 14, "g"], ["line", 48.5, 88.3, 74, 14, "g"]], "crop": [-14, -2, 176, 150], "h": 210}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: can we make a cone from cubes?",
+  "steps": [
+   "The cone has 1 point and a round bottom.",
+   "The cone has a curved surface.",
+   "A cube has only flat faces.",
+   "So we can not make a cone from cubes. Circle False."
+  ],
+  "why": "Flat faces do not make a curved surface.",
+  "say": [
+   "Cubes have flat faces.",
+   "A cone has a curved surface.",
+   "Circle False."
+  ],
+  "answer": "False. Cubes have flat faces, but a cone has a curved surface.",
+  "pic": {
+   "fp": "1qd4w1d",
+   "make": [
+    ["Take 1 cube. Touch the faces. They are flat. The edges are straight.", {"k": "gk", "p": [["sol", "cube", "cube"]]}],
+    ["Hold a cone. Move your hand around it. Does your hand turn?", {"k": "own", "marks": [["path", "M30,85 C45,98 84,98 98,86", "r"], ["path", "M87,84 L99,85 L93,95", "r"]]}],
+    ["Try to build a cone with cubes. Look at the side. Is it smooth, or does it make steps?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["grid", 7, 4, {"f": [[3, 0, "y"], [2, 1, "y"], [3, 1, "y"], [4, 1, "y"], [1, 2, "y"], [2, 2, "y"], [3, 2, "y"], [4, 2, "y"], [5, 2, "y"], [0, 3, "y"], [1, 3, "y"], [2, 3, "y"], [3, 3, "y"], [4, 3, "y"], [5, 3, "y"], [6, 3, "y"]]}]]}]]
+   ],
+   "see": [
+    ["Look at the cone. It has 1 point at the top and a round bottom.", {"k": "own"}],
+    ["The red line goes round the cone. This is a curved surface.", {"k": "own", "marks": [["path", "M30,85 C45,98 84,98 99,85", "r"]]}],
+    ["Look at a cube. All its faces are flat. No face is curved.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
+    ["So can flat faces make the curved surface? Circle True or False.", [{"k": "own", "marks": [["path", "M30,85 C45,98 84,98 99,85", "r"]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: can Ali make a square-based pyramid?",
+  "steps": [
+   "Edges: 4 at the bottom and 4 going up. It needs 8 straws.",
+   "Corners: 4 at the bottom and 1 at the top. It needs 5 balls.",
+   "10 straws is more than 8. 6 balls is more than 5.",
+   "So Ali has enough. Circle Yes."
+  ],
+  "why": "Each edge needs 1 straw. Each corner needs 1 ball.",
+  "say": [
+   "It needs 8 straws.",
+   "It needs 5 clay balls.",
+   "Ali has enough."
+  ],
+  "answer": "Yes. A pyramid needs 8 straws and 5 clay balls. Ali has 10 and 6.",
+  "pic": {
+   "fp": "ozzcs",
+   "make": [
+    ["Put Ali's kit on the table: 10 straws and 6 clay balls.", {"k": "own", "marks": [["fill", -40, -40, 500, 300, "w"], ["t", 42, 30, "straws", "n", 24], ["line", 90, 8, 90, 52, "b"], ["line", 108, 8, 108, 52, "b"], ["line", 126, 8, 126, 52, "b"], ["line", 144, 8, 144, 52, "b"], ["line", 162, 8, 162, 52, "b"], ["line", 180, 8, 180, 52, "b"], ["line", 198, 8, 198, 52, "b"], ["line", 216, 8, 216, 52, "b"], ["line", 234, 8, 234, 52, "b"], ["line", 252, 8, 252, 52, "b"], ["t", 42, 82, "balls", "n", 24], ["dot", 92, 82, "o"], ["dot", 122, 82, "o"], ["dot", 152, 82, "o"], ["dot", 182, 82, "o"], ["dot", 212, 82, "o"], ["dot", 242, 82, "o"]], "crop": [0, 0, 280, 104], "h": 170}],
+    ["Build the bottom. It takes 4 straws and 4 balls. Now 6 straws and 2 balls are left.", [{"k": "own", "marks": [["fill", -60, -60, 500, 400, "w"], ["line", 124, 90.8, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 14, 103.7, "r"], ["line", 14, 103.7, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 124, 90.8, "r"], ["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"]], "crop": [-14, -2, 166, 140], "h": 200}, {"k": "own", "marks": [["fill", -40, -40, 500, 300, "w"], ["t", 42, 30, "straws", "n", 24], ["line", 90, 8, 90, 52, "b"], ["line", 108, 8, 108, 52, "b"], ["line", 126, 8, 126, 52, "b"], ["line", 144, 8, 144, 52, "b"], ["line", 162, 8, 162, 52, "b"], ["line", 180, 8, 180, 52, "b"], ["t", 42, 82, "balls", "n", 24], ["dot", 92, 82, "o"], ["dot", 122, 82, "o"]], "crop": [0, 0, 280, 104], "h": 170}]],
+    ["Put on the top ball and 1 straw. Go on with the other straws. Do you have enough?", [{"k": "own", "marks": [["fill", -60, -60, 500, 400, "w"], ["line", 124, 90.8, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 14, 103.7, "r"], ["line", 14, 103.7, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 124, 90.8, "r"], ["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["line", 14, 103.7, 69, 14, "g"], ["dot", 69, 14, "o"]], "crop": [-14, -2, 166, 140], "h": 200}, {"k": "own", "marks": [["fill", -40, -40, 500, 300, "w"], ["t", 42, 30, "straws", "n", 24], ["line", 90, 8, 90, 52, "b"], ["line", 108, 8, 108, 52, "b"], ["line", 126, 8, 126, 52, "b"], ["line", 144, 8, 144, 52, "b"], ["line", 162, 8, 162, 52, "b"], ["t", 42, 82, "balls", "n", 24], ["dot", 92, 82, "o"]], "crop": [0, 0, 280, 104], "h": 170}]]
+   ],
+   "see": [
+    ["Look at the pyramid. Each edge is 1 straw. Each corner is 1 ball.", {"k": "own", "crop": [-14, -2, 166, 140]}],
+    ["Count the edges at the bottom: 1, 2, 3, 4. Then count the edges that go up.", {"k": "own", "marks": [["line", 124, 90.8, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 14, 103.7, "r"], ["line", 14, 103.7, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 124, 90.8, "r"], ["t", 118, 112, "1", "r", 22], ["t", 50, 121, "2", "r", 22], ["t", 40, 96, "3", "r", 22], ["t", 74, 93, "4", "r", 22], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"]], "crop": [-14, -2, 166, 140]}],
+    ["Count the corners. 4 are at the bottom. Then count the top.", {"k": "own", "marks": [["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["dot", 69, 14, "o"], ["t", 0, 103, "1", "n", 22], ["t", 97, 127, "2", "n", 22], ["t", 137, 91, "3", "n", 22], ["t", 57, 74, "4", "n", 22], ["t", 90, 10, "?", "n", 18]], "crop": [-14, -2, 166, 140]}],
+    ["Write the numbers in a table. Ali has 10 straws and 6 balls.", [{"k": "own", "crop": [-14, -2, 166, 140], "h": 170}, {"k": "tab", "head": ["", "straws", "balls"], "rows": [["Ali has", "10", "6"], ["The pyramid needs", "?", "?"]], "first": true}]],
+    ["So does Ali have enough straws and enough balls? Circle Yes or No.", [{"k": "own", "marks": [["line", 124, 90.8, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 14, 103.7, "r"], ["line", 14, 103.7, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 124, 90.8, "r"], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"], ["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["dot", 69, 14, "o"]], "crop": [-14, -2, 166, 140], "h": 200}, {"k": "gk", "p": [["tbl", [["", "straws", "balls"], ["Ali has", "10", "6"], ["It needs", "?", "?"]]], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  },
+  "fill": ["8", "5"]
+ },
+ "youdo-2": {
+  "goal": "We find: the kit for a cube.",
+  "steps": [
+   "Edges: 4 at the bottom, 4 at the top, 4 that stand up.",
+   "Corners: 4 at the bottom and 4 at the top.",
+   "Add the edges for straws. Add the corners for balls.",
+   "So we need 12 straws and 8 balls. Circle b)."
+  ],
+  "why": "Each edge is 1 straw. Each corner is 1 ball.",
+  "say": [
+   "A cube has 12 edges.",
+   "A cube has 8 corners.",
+   "Circle kit b."
+  ],
+  "answer": "b) 12 straws, 8 balls.",
+  "pic": {
+   "fp": "1e20ylb",
+   "make": [
+    ["Build a cube with straws and balls. Make the bottom: 4 straws and 4 balls.", {"k": "own", "marks": [["fill", -40, -40, 300, 300, "w"], ["line", 14, 108.9, 78.6, 124, "r"], ["line", 78.6, 124, 119, 99.8, "r"], ["line", 119, 99.8, 54.4, 84.7, "r"], ["line", 54.4, 84.7, 14, 108.9, "r"], ["dot", 14, 108.9, "o"], ["dot", 78.6, 124, "o"], ["dot", 119, 99.8, "o"], ["dot", 54.4, 84.7, "o"]], "crop": [-14, -6, 160, 152]}],
+    ["Put a straw up from each ball. This is 4 more straws.", {"k": "own", "marks": [["fill", -40, -40, 300, 300, "w"], ["line", 14, 108.9, 78.6, 124, "r"], ["line", 78.6, 124, 119, 99.8, "r"], ["line", 119, 99.8, 54.4, 84.7, "r"], ["line", 54.4, 84.7, 14, 108.9, "r"], ["line", 14, 108.9, 14, 38.2, "g"], ["line", 78.6, 124, 78.6, 53.3, "g"], ["line", 119, 99.8, 119, 29.1, "g"], ["line", 54.4, 84.7, 54.4, 14, "g"], ["dot", 14, 108.9, "o"], ["dot", 78.6, 124, "o"], ["dot", 119, 99.8, "o"], ["dot", 54.4, 84.7, "o"]], "crop": [-14, -6, 160, 152]}],
+    ["Put a ball on each straw. Join the balls with straws. Now count all the straws and all the balls.", {"k": "own", "marks": [["fill", -40, -40, 300, 300, "w"], ["line", 14, 108.9, 78.6, 124, "r"], ["line", 78.6, 124, 119, 99.8, "r"], ["line", 119, 99.8, 54.4, 84.7, "r"], ["line", 54.4, 84.7, 14, 108.9, "r"], ["line", 14, 108.9, 14, 38.2, "g"], ["line", 78.6, 124, 78.6, 53.3, "g"], ["line", 119, 99.8, 119, 29.1, "g"], ["line", 54.4, 84.7, 54.4, 14, "g"], ["line", 14, 38.2, 78.6, 53.3, "r"], ["line", 78.6, 53.3, 119, 29.1, "r"], ["line", 119, 29.1, 54.4, 14, "r"], ["line", 54.4, 14, 14, 38.2, "r"], ["dot", 14, 108.9, "o"], ["dot", 78.6, 124, "o"], ["dot", 119, 99.8, "o"], ["dot", 54.4, 84.7, "o"], ["dot", 14, 38.2, "o"], ["dot", 78.6, 53.3, "o"], ["dot", 119, 29.1, "o"], ["dot", 54.4, 14, "o"]], "crop": [-14, -6, 160, 152]}]
+   ],
+   "see": [
+    ["Look at the cube. Each edge is 1 straw. Each corner is 1 ball.", {"k": "own", "crop": [-14, -6, 160, 152]}],
+    ["Count the edges at the bottom: 1, 2, 3, 4.", {"k": "own", "marks": [["line", 14, 108.9, 78.6, 124, "r"], ["line", 78.6, 124, 119, 99.8, "r"], ["line", 119, 99.8, 54.4, 84.7, "r"], ["line", 54.4, 84.7, 14, 108.9, "r"], ["t", 45, 131, "1", "r", 22], ["t", 107, 124, "2", "r", 22], ["t", 93, 104, "3", "r", 22], ["t", 44, 103, "4", "r", 22]], "crop": [-14, -6, 160, 152]}],
+    ["Count on. There are 4 edges at the top, and 4 edges that stand up.", {"k": "own", "marks": [["line", 14, 108.9, 78.6, 124, "r"], ["line", 78.6, 124, 119, 99.8, "r"], ["line", 119, 99.8, 54.4, 84.7, "r"], ["line", 54.4, 84.7, 14, 108.9, "r"], ["line", 14, 38.2, 78.6, 53.3, "r"], ["line", 78.6, 53.3, 119, 29.1, "r"], ["line", 119, 29.1, 54.4, 14, "r"], ["line", 54.4, 14, 14, 38.2, "r"], ["line", 14, 108.9, 14, 38.2, "g"], ["line", 78.6, 124, 78.6, 53.3, "g"], ["line", 119, 99.8, 119, 29.1, "g"], ["line", 54.4, 84.7, 54.4, 14, "g"]], "crop": [-14, -6, 160, 152]}],
+    ["Count the corners. 4 are at the bottom. 4 are at the top.", {"k": "own", "marks": [["dot", 14, 108.9, "o"], ["dot", 78.6, 124, "o"], ["dot", 119, 99.8, "o"], ["dot", 54.4, 84.7, "o"], ["dot", 14, 38.2, "o"], ["dot", 78.6, 53.3, "o"], ["dot", 119, 29.1, "o"], ["dot", 54.4, 14, "o"]], "crop": [-14, -6, 160, 152]}],
+    ["So add the edges. Add the corners. Circle the kit with these numbers.", [{"k": "own", "crop": [-14, -6, 160, 152], "h": 170}, {"k": "gk", "p": [["opt", ["a) 8 straws, 5 balls", "b) 12 straws, 8 balls", "c) 6 straws, 4 balls"], {"per": 1}]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the edges of 1 prism and the straws for 2 prisms.",
+  "steps": [
+   "Edges: 4 long, 4 short and 4 that stand up.",
+   "4 + 4 + 4 = 12. 1 prism has 12 edges.",
+   "1 edge is 1 straw. 2 prisms need 12 and 12.",
+   "So 12 + 12 = 24. 2 prisms need 24 straws."
+  ],
+  "why": "Each edge is 1 straw, so we add the edges of both prisms.",
+  "say": [
+   "1 prism has 12 edges.",
+   "12 and 12 is 24.",
+   "We need 24 straws."
+  ],
+  "answer": "1. A rectangular prism has 12 edges. 2. We need 24 straws for 2 prisms.",
+  "pic": {
+   "fp": "r5k08y",
+   "make": [
+    ["Make a rectangular prism with straws and balls. First take 4 long straws.", {"k": "own", "marks": [["fill", -60, -40, 400, 300, "w"], ["line", 56.4, 79.1, 172, 102.2, "r"], ["line", 22, 103.4, 137.6, 126.4, "r"], ["line", 56.4, 22, 172, 45, "r"], ["line", 22, 46.2, 137.6, 69.2, "r"]], "crop": [-4, 0, 202, 148]}],
+    ["Then take 4 short straws, and 4 straws that stand up. Join them with balls. Count all the straws.", {"k": "own", "marks": [["fill", -60, -40, 400, 300, "w"], ["line", 56.4, 79.1, 172, 102.2, "r"], ["line", 22, 103.4, 137.6, 126.4, "r"], ["line", 56.4, 22, 172, 45, "r"], ["line", 22, 46.2, 137.6, 69.2, "r"], ["line", 56.4, 79.1, 22, 103.4, "g"], ["line", 172, 102.2, 137.6, 126.4, "g"], ["line", 56.4, 22, 22, 46.2, "g"], ["line", 172, 45, 137.6, 69.2, "g"], ["line", 56.4, 79.1, 56.4, 22, "p"], ["line", 22, 103.4, 22, 46.2, "p"], ["line", 172, 102.2, 172, 45, "p"], ["line", 137.6, 126.4, 137.6, 69.2, "p"], ["dot", 56.4, 79.1, "b"], ["dot", 22, 103.4, "b"], ["dot", 56.4, 22, "b"], ["dot", 22, 46.2, "b"], ["dot", 172, 102.2, "b"], ["dot", 137.6, 126.4, "b"], ["dot", 172, 45, "b"], ["dot", 137.6, 69.2, "b"]], "crop": [-4, 0, 202, 148]}],
+    ["Build one more prism. How many straws do you need for both?", [{"k": "own", "marks": [["fill", -60, -40, 400, 300, "w"], ["line", 56.4, 79.1, 172, 102.2, "r"], ["line", 22, 103.4, 137.6, 126.4, "r"], ["line", 56.4, 22, 172, 45, "r"], ["line", 22, 46.2, 137.6, 69.2, "r"], ["line", 56.4, 79.1, 22, 103.4, "g"], ["line", 172, 102.2, 137.6, 126.4, "g"], ["line", 56.4, 22, 22, 46.2, "g"], ["line", 172, 45, 137.6, 69.2, "g"], ["line", 56.4, 79.1, 56.4, 22, "p"], ["line", 22, 103.4, 22, 46.2, "p"], ["line", 172, 102.2, 172, 45, "p"], ["line", 137.6, 126.4, 137.6, 69.2, "p"], ["dot", 56.4, 79.1, "b"], ["dot", 22, 103.4, "b"], ["dot", 56.4, 22, "b"], ["dot", 22, 46.2, "b"], ["dot", 172, 102.2, "b"], ["dot", 137.6, 126.4, "b"], ["dot", 172, 45, "b"], ["dot", 137.6, 69.2, "b"]], "crop": [-4, 0, 202, 148], "h": 190}, {"k": "own", "marks": [["fill", -60, -40, 400, 300, "w"], ["line", 56.4, 79.1, 172, 102.2, "r"], ["line", 22, 103.4, 137.6, 126.4, "r"], ["line", 56.4, 22, 172, 45, "r"], ["line", 22, 46.2, 137.6, 69.2, "r"], ["line", 56.4, 79.1, 22, 103.4, "g"], ["line", 172, 102.2, 137.6, 126.4, "g"], ["line", 56.4, 22, 22, 46.2, "g"], ["line", 172, 45, 137.6, 69.2, "g"], ["line", 56.4, 79.1, 56.4, 22, "p"], ["line", 22, 103.4, 22, 46.2, "p"], ["line", 172, 102.2, 172, 45, "p"], ["line", 137.6, 126.4, 137.6, 69.2, "p"], ["dot", 56.4, 79.1, "b"], ["dot", 22, 103.4, "b"], ["dot", 56.4, 22, "b"], ["dot", 22, 46.2, "b"], ["dot", 172, 102.2, "b"], ["dot", 137.6, 126.4, "b"], ["dot", 172, 45, "b"], ["dot", 137.6, 69.2, "b"]], "crop": [-4, 0, 202, 148], "h": 190}]]
+   ],
+   "see": [
+    ["Look at the prism. Each straw is 1 edge. Each ball is a corner.", {"k": "own"}],
+    ["Count the long edges in red.", [{"k": "own", "marks": [["fill", -60, -40, 400, 300, "w"], ["line", 56.4, 79.1, 172, 102.2, "r"], ["line", 22, 103.4, 137.6, 126.4, "r"], ["line", 56.4, 22, 172, 45, "r"], ["line", 22, 46.2, 137.6, 69.2, "r"], ["line", 56.4, 79.1, 22, 103.4, "n"], ["line", 172, 102.2, 137.6, 126.4, "n"], ["line", 56.4, 22, 22, 46.2, "n"], ["line", 172, 45, 137.6, 69.2, "n"], ["line", 56.4, 79.1, 56.4, 22, "n"], ["line", 22, 103.4, 22, 46.2, "n"], ["line", 172, 102.2, 172, 45, "n"], ["line", 137.6, 126.4, 137.6, 69.2, "n"], ["dot", 56.4, 79.1, "b"], ["dot", 22, 103.4, "b"], ["dot", 56.4, 22, "b"], ["dot", 22, 46.2, "b"], ["dot", 172, 102.2, "b"], ["dot", 137.6, 126.4, "b"], ["dot", 172, 45, "b"], ["dot", 137.6, 69.2, "b"]], "crop": [-4, 0, 202, 148], "h": 240}, {"k": "eq", "rows": ["long edges: ?"]}]],
+    ["There are 4 long edges.", [{"k": "own", "marks": [["fill", -60, -40, 400, 300, "w"], ["line", 56.4, 79.1, 172, 102.2, "r"], ["line", 22, 103.4, 137.6, 126.4, "r"], ["line", 56.4, 22, 172, 45, "r"], ["line", 22, 46.2, 137.6, 69.2, "r"], ["line", 56.4, 79.1, 22, 103.4, "n"], ["line", 172, 102.2, 137.6, 126.4, "n"], ["line", 56.4, 22, 22, 46.2, "n"], ["line", 172, 45, 137.6, 69.2, "n"], ["line", 56.4, 79.1, 56.4, 22, "n"], ["line", 22, 103.4, 22, 46.2, "n"], ["line", 172, 102.2, 172, 45, "n"], ["line", 137.6, 126.4, 137.6, 69.2, "n"], ["dot", 56.4, 79.1, "b"], ["dot", 22, 103.4, "b"], ["dot", 56.4, 22, "b"], ["dot", 22, 46.2, "b"], ["dot", 172, 102.2, "b"], ["dot", 137.6, 126.4, "b"], ["dot", 172, 45, "b"], ["dot", 137.6, 69.2, "b"]], "crop": [-4, 0, 202, 148], "h": 240}, {"k": "eq", "rows": ["long edges: 4"]}]],
+    ["Count the short green edges. Then count the purple edges that stand up.", [{"k": "own", "marks": [["fill", -60, -40, 400, 300, "w"], ["line", 56.4, 79.1, 172, 102.2, "r"], ["line", 22, 103.4, 137.6, 126.4, "r"], ["line", 56.4, 22, 172, 45, "r"], ["line", 22, 46.2, 137.6, 69.2, "r"], ["line", 56.4, 79.1, 22, 103.4, "g"], ["line", 172, 102.2, 137.6, 126.4, "g"], ["line", 56.4, 22, 22, 46.2, "g"], ["line", 172, 45, 137.6, 69.2, "g"], ["line", 56.4, 79.1, 56.4, 22, "p"], ["line", 22, 103.4, 22, 46.2, "p"], ["line", 172, 102.2, 172, 45, "p"], ["line", 137.6, 126.4, 137.6, 69.2, "p"], ["dot", 56.4, 79.1, "b"], ["dot", 22, 103.4, "b"], ["dot", 56.4, 22, "b"], ["dot", 22, 46.2, "b"], ["dot", 172, 102.2, "b"], ["dot", 137.6, 126.4, "b"], ["dot", 172, 45, "b"], ["dot", 137.6, 69.2, "b"]], "crop": [-4, 0, 202, 148], "h": 240}, {"k": "eq", "rows": ["4 + ? + ?"]}]],
+    ["There are 4 green edges and 4 purple edges. Add the three 4s.", [{"k": "own", "marks": [["fill", -60, -40, 400, 300, "w"], ["line", 56.4, 79.1, 172, 102.2, "r"], ["line", 22, 103.4, 137.6, 126.4, "r"], ["line", 56.4, 22, 172, 45, "r"], ["line", 22, 46.2, 137.6, 69.2, "r"], ["line", 56.4, 79.1, 22, 103.4, "g"], ["line", 172, 102.2, 137.6, 126.4, "g"], ["line", 56.4, 22, 22, 46.2, "g"], ["line", 172, 45, 137.6, 69.2, "g"], ["line", 56.4, 79.1, 56.4, 22, "p"], ["line", 22, 103.4, 22, 46.2, "p"], ["line", 172, 102.2, 172, 45, "p"], ["line", 137.6, 126.4, 137.6, 69.2, "p"], ["dot", 56.4, 79.1, "b"], ["dot", 22, 103.4, "b"], ["dot", 56.4, 22, "b"], ["dot", 22, 46.2, "b"], ["dot", 172, 102.2, "b"], ["dot", 137.6, 126.4, "b"], ["dot", 172, 45, "b"], ["dot", 137.6, 69.2, "b"]], "crop": [-4, 0, 202, 148], "h": 240}, {"k": "eq", "rows": ["4 + 4 + 4 = ?"]}]],
+    ["Now there are 2 prisms. Each prism has the same number of edges.", [{"k": "own", "h": 170}, {"k": "own", "h": 170}]],
+    ["So write the edges of 1 prism. Then add the same number again for 2 prisms.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "? straws", "parts": [[1, "prism 1: ?", "b"], [1, "prism 2: ?", "o"]]}]}]]
+   ]
+  },
+  "fill": ["24", "12", "12"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is it a new shape?",
+  "steps": [
+   "Amna turns the box. Nothing is cut and nothing is added.",
+   "The edges keep the same lengths.",
+   "It has the same 6 faces and 12 edges.",
+   "So it is the same shape, turned. Circle No."
+  ],
+  "why": "Turning moves a shape. It does not change the edges.",
+  "say": [
+   "The box only turns.",
+   "The edges are the same lengths.",
+   "It is the same shape."
+  ],
+  "answer": "No. It is the same shape, turned: the edges are the same lengths.",
+  "pic": {
+   "fp": "1ijv4wq",
+   "make": [
+    ["Take a box. Put it on the table, on its long side.", {"k": "own", "crop": [0, 30, 146, 162]}],
+    ["Cut a straw as long as the red edge.", {"k": "own", "marks": [["path", "M18,115.1 L110.5,133.5", "r"]], "crop": [0, 30, 146, 162]}],
+    ["Stand the box up. Hold the same straw on the red edge. Does it still fit?", {"k": "own", "marks": [["path", "M18,115.1 L110.5,133.5", "r"], ["path", "M247.5,34.8 L247.5,134", "r"]]}]
+   ],
+   "see": [
+    ["Look at A and B. Amna turns A. Now it looks like B.", {"k": "own"}],
+    ["Find the longest edge on A. Find it on B. It is red on both.", {"k": "own", "marks": [["path", "M18,115.1 L110.5,133.5", "r"], ["path", "M247.5,34.8 L247.5,134", "r"]]}],
+    ["Look at the green edges and the purple edges. Compare the lengths on A and B.", {"k": "own", "marks": [["path", "M18,115.1 L110.5,133.5", "r"], ["path", "M247.5,34.8 L247.5,134", "r"], ["path", "M110.5,87.8 L110.5,133.5", "g"], ["path", "M206,126 L247.5,134", "g"], ["path", "M110.5,133.5 L138,114.1", "p"], ["path", "M247.5,134 L273.4,121.2", "p"]]}],
+    ["So is it a new shape, or did the box only turn? Circle Yes or No. Then explain.", [{"k": "own", "marks": [["path", "M18,115.1 L110.5,133.5", "r"], ["path", "M247.5,34.8 L247.5,134", "r"], ["path", "M110.5,87.8 L110.5,133.5", "g"], ["path", "M206,126 L247.5,134", "g"], ["path", "M110.5,133.5 L138,114.1", "p"], ["path", "M247.5,134 L273.4,121.2", "p"]], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: does a rectangular prism need 12 straws?",
+  "steps": [
+   "Think of a frame for a rectangular prism. Each straw is an edge.",
+   "Count the edges: 4 around the top, 4 around the bottom, 4 going up.",
+   "Add them: 4 + 4 + 4.",
+   "So circle True: 4 + 4 + 4 = 12 straws."
+  ],
+  "why": "A rectangular prism has 12 edges. Each edge is 1 straw.",
+  "say": [
+   "Each straw is an edge.",
+   "4 top, 4 bottom, 4 going up.",
+   "12 straws."
+  ],
+  "answer": "True. 4 + 4 + 4 = 12.",
+  "keep": [{"k": "grid", "x": [0, 9], "y": [0, 6], "noax": 1, "polys": [{"p": [[1, 4], [6, 4]], "c": "k"}, {"p": [[6, 4], [7.6, 5.2]], "c": "k"}, {"p": [[7.6, 5.2], [2.6, 5.2]], "c": "k"}, {"p": [[2.6, 5.2], [1, 4]], "c": "k"}, {"p": [[1, 1], [6, 1]], "c": "k"}, {"p": [[6, 1], [7.6, 2.2]], "c": "k"}, {"p": [[7.6, 2.2], [2.6, 2.2]], "c": "k"}, {"p": [[2.6, 2.2], [1, 1]], "c": "k"}, {"p": [[1, 1], [1, 4]], "c": "k"}, {"p": [[6, 1], [6, 4]], "c": "k"}, {"p": [[7.6, 2.2], [7.6, 5.2]], "c": "k"}, {"p": [[2.6, 2.2], [2.6, 5.2]], "c": "k"}]}, {"k": "grid", "x": [0, 9], "y": [0, 6], "noax": 1, "polys": [{"p": [[1, 4], [6, 4]], "c": "r"}, {"p": [[6, 4], [7.6, 5.2]], "c": "r"}, {"p": [[7.6, 5.2], [2.6, 5.2]], "c": "r"}, {"p": [[2.6, 5.2], [1, 4]], "c": "r"}, {"p": [[1, 1], [6, 1]], "c": "b"}, {"p": [[6, 1], [7.6, 2.2]], "c": "b"}, {"p": [[7.6, 2.2], [2.6, 2.2]], "c": "b"}, {"p": [[2.6, 2.2], [1, 1]], "c": "b"}, {"p": [[1, 1], [1, 4]], "c": "g"}, {"p": [[6, 1], [6, 4]], "c": "g"}, {"p": [[7.6, 2.2], [7.6, 5.2]], "c": "g"}, {"p": [[2.6, 2.2], [2.6, 5.2]], "c": "g"}]}, [{"k": "grid", "x": [0, 9], "y": [0, 6], "noax": 1, "polys": [{"p": [[1, 4], [6, 4]], "c": "r"}, {"p": [[6, 4], [7.6, 5.2]], "c": "r"}, {"p": [[7.6, 5.2], [2.6, 5.2]], "c": "r"}, {"p": [[2.6, 5.2], [1, 4]], "c": "r"}, {"p": [[1, 1], [6, 1]], "c": "b"}, {"p": [[6, 1], [7.6, 2.2]], "c": "b"}, {"p": [[7.6, 2.2], [2.6, 2.2]], "c": "b"}, {"p": [[2.6, 2.2], [1, 1]], "c": "b"}, {"p": [[1, 1], [1, 4]], "c": "g"}, {"p": [[6, 1], [6, 4]], "c": "g"}, {"p": [[7.6, 2.2], [7.6, 5.2]], "c": "g"}, {"p": [[2.6, 2.2], [2.6, 5.2]], "c": "g"}]}, {"k": "eq", "rows": ["4 + 4 + 4 = ?"]}], [{"k": "grid", "x": [0, 9], "y": [0, 6], "noax": 1, "polys": [{"p": [[1, 4], [6, 4]], "c": "r"}, {"p": [[6, 4], [7.6, 5.2]], "c": "r"}, {"p": [[7.6, 5.2], [2.6, 5.2]], "c": "r"}, {"p": [[2.6, 5.2], [1, 4]], "c": "r"}, {"p": [[1, 1], [6, 1]], "c": "b"}, {"p": [[6, 1], [7.6, 2.2]], "c": "b"}, {"p": [[7.6, 2.2], [2.6, 2.2]], "c": "b"}, {"p": [[2.6, 2.2], [1, 1]], "c": "b"}, {"p": [[1, 1], [1, 4]], "c": "g"}, {"p": [[6, 1], [6, 4]], "c": "g"}, {"p": [[7.6, 2.2], [7.6, 5.2]], "c": "g"}, {"p": [[2.6, 2.2], [2.6, 5.2]], "c": "g"}]}, {"k": "eq", "rows": ["4 + 4 + 4 = 12"]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
+ }
+}

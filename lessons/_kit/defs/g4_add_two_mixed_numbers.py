@@ -1,6 +1,6 @@
 """G4 · Add two mixed numbers. WRM Y5 Autumn Block 4 (Fractions A) Step 13.
 Sources: the step's Guide D teaching guide, teaching slides (2 1/5 + 3 3/5 two ways, partition method on bars,
-1 2/3 + 2 7/9 crossing a whole) and worksheet (Teddy and Mo, Ron's error 2 3/5 + 1 7/10 = 3 13/10, ribbons, totals).
+1 2/3 + 2 7/9 crossing a whole) and worksheet (Talal and Mo, Rashid's error 2 3/5 + 1 7/10 = 3 13/10, ribbons, totals).
 We teach the partition method (wholes, then parts, then put back together); the improper-fraction method is mentioned in
 the guide only. Pictures are our own: whole bars and part bars for each mixed number."""
 from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,
@@ -50,7 +50,7 @@ L = dict(
         pmix(M(1, 1, 4), M(2, 2, 4), a="1 + 2 = 3; 1/4 + 2/4 = 3/4; 3 3/4"),
         pmix(M(3, 1, 6), M(1, 1, 3), bars=False, a="3 + 1 = 4; 1/6 + 2/6 = 3/6; 4 3/6"),
         pmix(M(2, 3, 4), M(1, 3, 4), a="2 + 1 = 3; 3/4 + 3/4 = 6/4 = 1 2/4; 4 2/4"),
-        dict(prompt="Ron says 2 3/5 + 1 7/10 = 3 13/10. Is Ron finished?", svg=E(M(3, 13, 10), "=", ("m", None, None, 10), fs=44),
+        dict(prompt="Rashid says 2 3/5 + 1 7/10 = 3 13/10. Is Rashid finished?", svg=E(M(3, 13, 10), "=", ("m", None, None, 10), fs=44),
              work=choices(["Yes", "No"]), a="No. 13/10 = 1 3/10, so 3 13/10 = 4 3/10."),
     ],
     youdo=[
@@ -91,7 +91,7 @@ L["guide"] = guide(
            "1 4/5 + 2 3/10: 11/10 = 1 1/10; total 4 1/10."],
     ido_watch=["<b>Leaving 3 13/9</b>: “13/9 is more than 1. Make a new whole.”", "<b>Adding the denominators</b>: “The denominator names the parts. It stays.”"],
     talk="Partner A adds the wholes, partner B adds the parts; then put them together. Stem: “I add the wholes: ___. I add the parts: ___.”",
-    wedo_watch=["<b>Forgetting to change</b> the thirds: “Are the parts the same size?”", "<b>Agreeing with Ron</b>: “Is 13/10 less than 1?”"],
+    wedo_watch=["<b>Forgetting to change</b> the thirds: “Are the parts the same size?”", "<b>Agreeing with Rashid</b>: “Is 13/10 less than 1?”"],
     stuck="Forced choice: “Are the parts less than 1 or more than 1?” Then ask what to do next.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and the Mixed numbers tool ready.",
     skip="Protect: the partition method with the same denominator and parts under 1. Leave crossing a whole and the missing number for later.",
@@ -131,8 +131,8 @@ finish(L, {
         n_mix(M(1, 1, 4), M(2, 2, 4), you=False),
         n_mix(M(3, 1, 6), M(1, 1, 3), you=False),
         n_mix(M(2, 3, 4), M(1, 3, 4), you=False),
-        n_gen("We check Ron's answer.", "13/10 is more than 1: 13/10 = 1 3/10. 3 + 1 3/10 = 4 3/10. Ron is not finished.",
-              ["Look at 13/10: is it more than 1?", "13/10 = 1 3/10.", "3 + 1 = 4: write 4 3/10.", "Circle No."], "Frame: “Ron is not finished because ___.”",
+        n_gen("We check Rashid's answer.", "13/10 is more than 1: 13/10 = 1 3/10. 3 + 1 3/10 = 4 3/10. Rashid is not finished.",
+              ["Look at 13/10: is it more than 1?", "13/10 = 1 3/10.", "3 + 1 = 4: write 4 3/10.", "Circle No."], "Frame: “Rashid is not finished because ___.”",
               "Mixed numbers tool: 13 tenths, ring 10.", "Saying Yes because the sum is right. Response: “Is 13/10 less than 1 whole?”",
               [tools_imp(13, 10), tools_mx(4, 3, 10)], you=False),
     ],
@@ -229,7 +229,7 @@ _add_sup(L, {
     "wedo": [_sm(M(1, 1, 4), M(2, 2, 4)), _sm(M(3, 1, 6), M(1, 1, 3)), _sm(M(2, 3, 4), M(1, 3, 4)),
              _sup(["Take 3 whole strips and 13 tenth strips.", "Lay 10 tenths on a whole strip: 1 more whole.", "Now 4 whole strips and 3 tenths: 4 3/10."],
                   ["Draw 3 full bars, then 2 bars of 10 with 13 tenths shaded.", "The first bar of 10 is full: 1 more whole.", "Total 4 3/10."],
-                  "“13/10 is more than 1 whole, so Ron must make a new whole.”", [tools_imp(13, 10), tools_mx(4, 3, 10)])],
+                  "“13/10 is more than 1 whole, so Rashid must make a new whole.”", [tools_imp(13, 10), tools_mx(4, 3, 10)])],
     "youdo": [_sm(M(1, 1, 3), M(2, 1, 3)), _sm(M(2, 2, 5), M(1, 1, 5)), _sm(M(3, 1, 8), M(1, 4, 8)), _sm(M(2, 1, 4), M(1, 3, 8)),
               _sm(M(4, 1, 2), M(2, 3, 10)), _sm(M(1, 3, 4), M(2, 1, 8), "“Total length means add. 3/4 m is 6/8 m.”"), _sm(M(2, 5, 6), M(1, 2, 3)),
               _sup(["Build 1 2/5 with strips.", "Add whole strips until there are 4: 3 added.", "Add fifths until there are 4 fifths: 2 added. Missing: 3 2/5."],

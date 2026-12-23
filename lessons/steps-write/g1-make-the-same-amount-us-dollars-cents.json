@@ -1,0 +1,526 @@
+{
+ "warm-2": {
+  "goal": "We find: the next 2 numbers in 2s: 12, 14, 16, ?, ?",
+  "steps": [
+   "Read 12, 14, 16.",
+   "Each jump is +2.",
+   "Jump +2 from 16: 18.",
+   "Jump +2 from 18: 20.",
+   "So 12, 14, 16, 18, 20."
+  ],
+  "why": "Each jump adds 2: 16, 18, 20.",
+  "say": [
+   "Count in 2s: 2 more each time.",
+   "12, 14, 16, 18, 20."
+  ],
+  "answer": "The next numbers are 18 and 20."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 8 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 8 is 2 and 6.",
+   "10 and 6 more is 16.",
+   "So 8 + 8 = 16."
+  ],
+  "why": "8 + 8 is a double. We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 is 2 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "8 + 8 = 16."
+ },
+ "warm-1": {
+  "goal": "We find: the total of QR 10 and QR 5.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15.",
+   "So the total is QR 15."
+  ],
+  "why": "QR 10 + QR 5 = QR 15.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 15.",
+   "It is QR 15."
+  ],
+  "answer": "The total is QR 15."
+ },
+ "pre-1": {
+  "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25 dh.",
+   "So the total is 25 dh."
+  ],
+  "why": "10 + 10 + 5 = 25 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25.",
+   "It is 25 dh."
+  ],
+  "answer": "The total is 25 dh."
+ },
+ "ido-0": {
+  "goal": "We decide: are A and B the same amount?",
+  "steps": [
+   "Count A in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count B, the big coin first: 50, 60.",
+   "Look at the last number in each count.",
+   "So A is 60 dh and B is 60 dh. Circle same."
+  ],
+  "why": "Different coins can make the same amount.",
+  "say": [
+   "A is 60 dh.",
+   "B is 60 dh.",
+   "They are the same."
+  ],
+  "answer": "A is 60 dh and B is 60 dh: the same.",
+  "pic": {
+   "fp": "zdhu63",
+   "make": [
+    ["Make set A: 6 coins of 10 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10"], {"lab": "A"}]]}],
+    ["Put 1 rod under each coin. 1 rod is 10.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10"], {"lab": "A"}], ["b10", 0, 6, 0, {}]]}],
+    ["Make set B: a 50 dh coin and a 10 dh coin.", {"k": "gk", "p": [["mon", ["c50", "c10"], {"lab": "B"}]]}],
+    ["Put 5 rods for 50. Put 1 rod for 10.", {"k": "gk", "p": [["mon", ["c50", "c10"], {"lab": "B"}], ["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 1, 0, {"lab": "10"}], {"gap": 40}]]}],
+    ["Look at the rods. Do A and B have the same rods?", {"k": "gk", "p": [["col", ["row", ["t", "A", "n", 26], ["b10", 0, 6, 0, {}], {"gap": 30}], ["row", ["t", "B", "n", 26], ["b10", 0, 5, 0, {}], ["b10", 0, 1, 0, {}], {"gap": 30}]]]}]
+   ],
+   "see": [
+    ["Point to set A. Then point to set B.", {"k": "own", "crop": [-6, -6, 566, 244]}],
+    ["Look at A. Each coin is 10. How many coins?", {"k": "own", "marks": [["ring", 1, 0, 300, 196]], "crop": [-6, -6, 566, 244]}],
+    ["There are 6 coins. Jump 6 times. Where do you stop?", [{"k": "own", "marks": [["ring", 1, 0, 300, 196]], "h": 150, "crop": [-6, -6, 566, 244]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"]], "ask": [60]}]],
+    ["Now B. Start with the big coin: 50.", [{"k": "own", "marks": [["ring", 346, 86, 206, 110]], "h": 150, "crop": [-6, -6, 566, 244]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "jumps": [[0, 50, "50"]]}]],
+    ["Jump 10 more. Where do you stop?", [{"k": "own", "marks": [["ring", 346, 86, 206, 110]], "h": 150, "crop": [-6, -6, 566, 244]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "jumps": [[0, 50, "50"], [50, 60, "10"]], "ask": [60]}]],
+    ["So write A and B. Circle same or not the same.", [{"k": "own", "h": 150, "crop": [-6, -6, 566, 244]}, {"k": "cards", "items": ["same", "not the same"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many 5 dh coins are worth one 25 dh coin.",
+  "steps": [
+   "Each small coin is 5 dh.",
+   "Count in 5s and stop at 25: 5, 10, 15, 20, 25.",
+   "Count the numbers you said.",
+   "So one 25 dh coin is worth 5 coins of 5 dh."
+  ],
+  "why": "Many small coins can be worth the same as 1 big coin.",
+  "say": [
+   "Count in 5s.",
+   "Stop at 25.",
+   "It is 5 coins."
+  ],
+  "answer": "One 25 dh coin is worth the same as 5 coins of 5 dh.",
+  "pic": {
+   "fp": "m9mzx1",
+   "make": [
+    ["Put one 25 dh coin on the table.", {"k": "gk", "p": [["mon", ["c25"]]]}],
+    ["Put a 5 dh coin under it. Say 5.", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5"], {"q": 1}]]}],
+    ["Put 1 more coin. 5 + 5 = ?", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5"], {"q": 1}]]}],
+    ["5 + 5 = 10. Say 10. Put 1 more coin each time.", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5"], {"q": 1, "lab": "10 dh"}]]}],
+    ["Stop when you say 25. How many coins did you put?", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5", "c5"], {"q": 1, "lab": "5, 10, 15 ..."}]]}]
+   ],
+   "see": [
+    ["Look at the 25 dh coin. We need 25.", {"k": "own", "crop": [0, 85, 115, 115]}],
+    ["Find 25 on the line. Each 5 dh coin is a jump of 5.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"]]}]],
+    ["Jump 5 more. Where are you now?", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]], "ask": [10]}]],
+    ["You are at 10. Keep jumping. Stop at 25.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]]}]],
+    ["So count all your jumps to 25. Write how many coins.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"]]}],
+    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}],
+    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}, {"k": "gk", "p": [["eq", "? coins", 32]]}],
+    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}, {"k": "gk", "p": [["eq", "25 dh = {b:5} coins of 5 dh", 32]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the set worth 30 dh.",
+  "steps": [
+   "Count A: 25, 30. A is 30 dh.",
+   "Count B: 10, 20, 25. B is 25 dh.",
+   "Count C: 10, 20, 21. C is 21 dh.",
+   "So circle A."
+  ],
+  "why": "Only A counts on to 30 dh.",
+  "say": [
+   "A is 30.",
+   "B is 25. C is 21.",
+   "Circle A."
+  ],
+  "answer": "Circle A.",
+  "note": "The coins are only in the picture; the guide gives the counts.",
+  "pic": {
+   "fp": "m1305s",
+   "make": [
+    ["Put 3 rods. This is 30 dh.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 dh"}]]}],
+    ["Make set A: 25 and 5. Is it the same as 30?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 dh"}], ["mon", ["c25", "c5"], {"lab": "A"}], ["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 26}]]}],
+    ["Make set B: 10, 10 and 5. Is it the same as 30?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 dh"}], ["mon", ["c10", "c10", "c5"], {"lab": "B"}], ["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 26}]]}],
+    ["Make set C: 10, 10 and 1. Is it the same as 30?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 dh"}], ["mon", ["c10", "c10", "c1"], {"lab": "C"}], ["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 0, 1, {"lab": "1"}], {"gap": 26}]]}],
+    ["10 cubes make 1 rod. Which set can make the same rods?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 dh"}], ["col", ["row", ["t", "A", "n", 26], ["b10", 0, 2, 5, {}], ["b10", 0, 0, 5, {}], {"gap": 24}], ["row", ["t", "B", "n", 26], ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], ["b10", 0, 0, 5, {}], {"gap": 24}], ["row", ["t", "C", "n", 26], ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], ["b10", 0, 0, 1, {}], {"gap": 24}]]]}]
+   ],
+   "see": [
+    ["Point to sets A, B and C. We need 30 dh.", {"k": "own", "crop": [-6, -6, 632, 226]}],
+    ["Count set B: 10, 20. Then 5 more. Where do you stop?", [{"k": "own", "marks": [["ring", 219, 0, 184, 178]], "h": 140, "crop": [-6, -6, 632, 226]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 5, "ring": [30], "jumps": [[0, 10, "10"], [10, 20, "10"]]}]],
+    ["20 + 5 = 25. Set B is 25 dh.", [{"k": "own", "marks": [["ring", 219, 0, 184, 178]], "h": 140, "crop": [-6, -6, 632, 226]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 5, 10, 15, 20, 25, 30], "ring": [30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 25, "5"]], "pts": [[25, "", "r"]]}]],
+    ["Count set C: 10, 20. Then 1 more. Where do you stop?", [{"k": "own", "marks": [["ring", 434, 2, 184, 176]], "h": 140, "crop": [-6, -6, 632, 226]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 5, "ring": [30], "jumps": [[0, 10, "10"], [10, 20, "10"]]}]],
+    ["20 + 1 = 21. Set C is 21 dh.", [{"k": "own", "marks": [["ring", 434, 2, 184, 176]], "h": 140, "crop": [-6, -6, 632, 226]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 5, 10, 15, 21, 25, 30], "ring": [30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 21, "1"]], "pts": [[21, "", "r"]]}]],
+    ["Count set A: 25. Then 5 more. Where do you stop?", [{"k": "own", "marks": [["ring", 1, 82, 182, 96]], "h": 140, "crop": [-6, -6, 632, 226]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 5, "ring": [30], "jumps": [[0, 25, "25"]]}]],
+    ["So circle the set that is worth 30 dh.", {"k": "own", "crop": [-6, -6, 632, 226]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many QR 5 notes are worth QR 10.",
+  "steps": [
+   "Count in 5s to 10: 5, 10.",
+   "That is 2 jumps of 5.",
+   "So QR 10 is worth the same as 2 notes of QR 5."
+  ],
+  "why": "2 × 5 = 10.",
+  "say": [
+   "Count in 5s.",
+   "2 jumps make 10.",
+   "It is 2 notes."
+  ],
+  "answer": "QR 10 is worth the same as 2 notes of QR 5."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing coin.",
+  "steps": [
+   "The whole is 75 dh.",
+   "The part we have is 50 dh.",
+   "Count on from 50 to 75.",
+   "So 50 + 25 = 75. The missing coin is 25 dh."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "The whole is 75.",
+   "50 and 25 make 75.",
+   "The coin is 25 dh."
+  ],
+  "answer": "The missing coin is 25 dh.",
+  "pic": {
+   "fp": "2qw7on",
+   "make": [
+    ["Put a 50 dh coin on the table. We need 75 dh.", {"k": "gk", "p": [["mon", ["c50"], {"q": 1, "lab": "We need 75 dh"}]]}],
+    ["Look at 3 more coins: 10, 25 and 50.", {"k": "gk", "p": [["mon", ["c50"], {"q": 1, "lab": "We need 75 dh"}], ["mon", ["c10", "c25", "c50"], {"lab": "Try these"}]]}],
+    ["Try 10 dh. 50 + 10 = ?", {"k": "gk", "p": [["mon", ["c50", "c10"], {"lab": "? dh"}], ["mon", ["c25", "c50"], {"lab": "Try these"}]]}],
+    ["50 + 10 = 60. It is too small. Try the next coin.", {"k": "gk", "p": [["mon", ["c50", "c10"], {"lab": "60 dh"}], ["mon", ["c25", "c50"], {"lab": "Try these"}]]}]
+   ],
+   "see": [
+    ["The whole is 75 dh. One part is 50 dh.", {"k": "own", "marks": [["ring", 78, 0, 124, 124], ["ring", 0, 151, 124, 124]], "crop": [-6, -6, 292, 288]}],
+    ["Start at 50. Jump 10, then 10. Where are you now?", [{"k": "own", "marks": [["ring", 0, 151, 124, 124]], "h": 170, "crop": [-6, -6, 292, 288]}, {"k": "line", "lo": 50, "hi": 80, "step": 5, "jumps": [[50, 60, "10"], [60, 70, "10"]], "ring": [75], "ask": [70]}]],
+    ["You are at 70.", [{"k": "own", "marks": [["ring", 0, 151, 124, 124]], "h": 170, "crop": [-6, -6, 292, 288]}, {"k": "line", "lo": 50, "hi": 80, "step": 5, "jumps": [[50, 60, "10"], [60, 70, "10"]], "ring": [75]}]],
+    ["Now jump to 75. How big is this jump?", [{"k": "own", "marks": [["ring", 156, 151, 124, 124]], "h": 170, "crop": [-6, -6, 292, 288]}, {"k": "line", "lo": 50, "hi": 80, "step": 5, "jumps": [[50, 60, "10"], [60, 70, "10"], [70, 75, "?"]], "ring": [75]}]],
+    ["So add the 3 jumps. Write the missing coin.", [{"k": "own", "marks": [["t", 218, 213, "?", "b", 40]], "h": 170, "crop": [-6, -6, 292, 288]}, {"k": "eq", "rows": ["50 dh + ? dh = 75 dh"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 78, 0, 124, 124]], "crop": [-6, -6, 292, 288]},
+    {"k": "own", "marks": [["ring", 0, 151, 124, 124]], "crop": [-6, -6, 292, 288]},
+    [{"k": "own", "marks": [["ring", 156, 151, 124, 124]], "h": 170, "crop": [-6, -6, 292, 288]}, {"k": "line", "lo": 50, "hi": 80, "step": 5, "jumps": [[50, 60, "10"], [60, 70, "10"], [70, 75, "?"]], "ring": [75]}],
+    [{"k": "own", "marks": [["t", 218, 213, "25 dh", "b", 24]], "crop": [-6, -6, 292, 288], "h": 360}, {"k": "gk", "p": [["eq", "50 dh + {b:25 dh} = 75 dh", 34]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: are 5 coins always more money than 2 coins?",
+  "steps": [
+   "A has 5 coins. Add their values: 5 dh.",
+   "B has 2 coins. Add their values: 50 dh.",
+   "50 dh is more than 5 dh.",
+   "So circle False. 2 coins can be worth more."
+  ],
+  "why": "We add the values, not count the coins: A is 5 dh and B is 50 dh.",
+  "say": [
+   "A is 5 dh.",
+   "B is 50 dh.",
+   "It is false."
+  ],
+  "answer": "False. A is 5 dh, B is 50 dh. 2 coins can be worth more.",
+  "note": "The coins are only in the picture; the key says A is 5 dh and B is 50 dh.",
+  "pic": {
+   "fp": "7hkrpz",
+   "make": [
+    ["Make A: 5 coins of 1 dh. Make B: 2 coins of 25 dh.", {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {"lab": "A"}], ["mon", ["c25", "c25"], {"lab": "B"}]]}],
+    ["Put 1 cube for each 1 dh coin in A.", {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {"lab": "A"}], ["b10", 0, 0, 5, {}]]}],
+    ["Put rods and cubes for each 25 dh coin in B.", {"k": "gk", "p": [["mon", ["c25", "c25"], {"lab": "B"}], ["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 2, 5, {"lab": "25"}], {"gap": 40}]]}],
+    ["Look at A and B. Which one is more?", {"k": "gk", "p": [["col", ["row", ["t", "A", "n", 26], ["b10", 0, 0, 5, {}], {"gap": 30}], ["row", ["t", "B", "n", 26], ["b10", 0, 2, 5, {}], ["b10", 0, 2, 5, {}], {"gap": 30}]]]}]
+   ],
+   "see": [
+    ["Point to A: 5 coins. Point to B: 2 coins.", {"k": "own", "crop": [-6, -6, 549, 226]}],
+    ["Add the coins in A. 1 + 1 + 1 + 1 + 1 = ?", [{"k": "own", "marks": [["ring", 1, -1, 274, 182]], "h": 150, "crop": [-6, -6, 549, 226]}, {"k": "eq", "rows": ["1 + 1 + 1 + 1 + 1 = ?"]}]],
+    ["A is 5 dh. Draw a small bar.", [{"k": "own", "marks": [["ring", 1, -1, 274, 182]], "h": 150, "crop": [-6, -6, 549, 226]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "B", "parts": [[50, "?", "w"]]}]}]],
+    ["Now add the coins in B. 25 + 25 = ?", [{"k": "own", "marks": [["ring", 330, 76, 206, 104]], "h": 150, "crop": [-6, -6, 549, 226]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "B", "parts": [[25, "25", "b"], [25, "25", "b"]], "top": "?"}]}]],
+    ["25 + 25 = 50. B is 50 dh. Which bar is longer?", [{"k": "own", "marks": [["ring", 330, 76, 206, 104]], "h": 150, "crop": [-6, -6, 549, 226]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "B", "parts": [[25, "25", "b"], [25, "25", "b"]], "top": "50"}]}]],
+    ["So are 5 coins always more money? Circle True or False.", [{"k": "own", "h": 150, "crop": [-6, -6, 549, 226]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many 5 dh coins are worth one 10 dh coin.",
+  "steps": [
+   "Count in 5s to 10: 5, 10.",
+   "That is 2 jumps of 5.",
+   "So one 10 dh coin is worth the same as 2 coins of 5 dh."
+  ],
+  "why": "2 × 5 = 10 dh.",
+  "say": [
+   "Count in 5s.",
+   "2 jumps make 10.",
+   "It is 2 coins."
+  ],
+  "answer": "One 10 dh coin is worth the same as 2 coins of 5 dh."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing coin.",
+  "steps": [
+   "The whole is 60 dh. The part we have is 50 dh.",
+   "Count on from 50 to 60: 10.",
+   "So the missing coin is 10 dh."
+  ],
+  "why": "50 + 10 = 60.",
+  "say": [
+   "The whole is 60.",
+   "50 and 10 make 60.",
+   "The coin is 10 dh."
+  ],
+  "answer": "The missing coin is 10 dh.",
+  "note": "The coins are only in the picture; the guide gives the whole 60 dh and the part 50 dh."
+ },
+ "youdo-6": {
+  "goal": "We find: how much money Mo has, then 3 coins for it.",
+  "steps": [
+   "Count the 25s: 25, 50. Count on the 10s: 60, 70, 80.",
+   "Mo has 80 dh.",
+   "3 coins: start with 50 dh. 30 dh more: 25 dh and 5 dh.",
+   "Check: 50, 75, 80.",
+   "So Mo has 80 dh. 50, 25 and 5 dh make 80 dh too."
+  ],
+  "why": "50 + 25 + 5 = 80, the same as 25 + 25 + 10 + 10 + 10.",
+  "say": [
+   "Mo has 80 dh.",
+   "50, 75, 80.",
+   "Three coins make 80."
+  ],
+  "answer": "Mo has 80 dh. 50 dh, 25 dh and 5 dh make the same amount."
+ },
+ "exit-0": {
+  "goal": "We find: another way to make 70 dh.",
+  "steps": [
+   "50 + 10 + 10 = 70 dh.",
+   "Try 25 dh coins: 25, 50. 20 dh more: 10 and 10.",
+   "Check: 25, 50, 60, 70.",
+   "So 25 dh, 25 dh, 10 dh and 10 dh also make 70 dh."
+  ],
+  "why": "25 + 25 + 10 + 10 = 70, a different set of coins.",
+  "say": [
+   "Count to 70.",
+   "25, 50, 60, 70.",
+   "That is 70 dh."
+  ],
+  "answer": "25 dh, 25 dh, 10 dh and 10 dh make 70 dh.",
+  "note": "Exit answer key is empty; any other set that makes 70 dh is right (for example 25 + 25 + 10 + 10).",
+  "keep": [{"k": "gk", "p": [["mon", ["c50", "c10", "c10"], {}], ["eq", "50 + 10 + 10 = 70 dh", 34]]}, {"k": "gk", "p": [["mon", ["c25", "c25", "c10", "c10"], {}], ["eq", "25 + 25 + 10 + 10 = ?", 34]]}, {"k": "gk", "p": [["mon", ["c25", "c25", "c10", "c10"], {}], ["trk", ["25", "50", "60", "70"], {}]]}, {"k": "gk", "p": [["mon", ["c50", "c10", "c10"], {}], ["eq", "50 + 10 + 10 = 70 dh", 30], ["mon", ["c25", "c25", "c10", "c10"], {}], ["eq", "25 + 25 + 10 + 10 = {b:70} dh", 30]]}],
+  "pic": {
+   "fp": "1h68724",
+   "first": true,
+   "see": []
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the set worth 20 dh.",
+  "steps": [
+   "Count set A, the biggest coin first. It makes 20 dh.",
+   "Count sets B and C the same way. They do not make 20 dh.",
+   "So circle A."
+  ],
+  "why": "Only A counts on to 20 dh.",
+  "say": [
+   "Count each set.",
+   "A makes 20.",
+   "Circle A."
+  ],
+  "answer": "Circle A.",
+  "note": "The coins are only in the picture; the key says A.",
+  "pic": {
+   "fp": "o6d3j",
+   "make": [
+    ["Put 2 rods. This is 20 dh.", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20 dh"}]]}],
+    ["Make set A: 10, 5 and 5. Is it the same as 20?", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20 dh"}], ["mon", ["c10", "c5", "c5"], {"lab": "A"}], ["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 26}]]}],
+    ["Make set B: 10, 5 and 1. Is it the same as 20?", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20 dh"}], ["mon", ["c10", "c5", "c1"], {"lab": "B"}], ["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 1, {"lab": "1"}], {"gap": 26}]]}],
+    ["Make set C: 5, 5 and 5. Is it the same as 20?", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20 dh"}], ["mon", ["c5", "c5", "c5"], {"lab": "C"}], ["row", ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 26}]]}],
+    ["10 cubes make 1 rod. Which set can make the same rods?", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20 dh"}], ["col", ["row", ["t", "A", "n", 26], ["b10", 0, 1, 0, {}], ["b10", 0, 0, 5, {}], ["b10", 0, 0, 5, {}], {"gap": 24}], ["row", ["t", "B", "n", 26], ["b10", 0, 1, 0, {}], ["b10", 0, 0, 5, {}], ["b10", 0, 0, 1, {}], {"gap": 24}], ["row", ["t", "C", "n", 26], ["b10", 0, 0, 5, {}], ["b10", 0, 0, 5, {}], ["b10", 0, 0, 5, {}], {"gap": 24}]]]}]
+   ],
+   "see": [
+    ["Point to sets A, B and C. We need 20 dh.", {"k": "own", "crop": [-6, -6, 616, 226]}],
+    ["Count set B: 10, 15. Then 1 more. Where do you stop?", [{"k": "own", "marks": [["ring", 213, 2, 178, 178]], "h": 140, "crop": [-6, -6, 616, 226]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": 5, "ring": [20], "jumps": [[0, 10, "10"], [10, 15, "5"]]}]],
+    ["15 + 1 = 16. Set B is 16 dh.", [{"k": "own", "marks": [["ring", 213, 2, 178, 178]], "h": 140, "crop": [-6, -6, 616, 226]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 5, 10, 16, 20, 25], "ring": [20], "jumps": [[0, 10, "10"], [10, 15, "5"], [15, 16, "1"]], "pts": [[16, "", "r"]]}]],
+    ["Count set C: 5, 10. Then 5 more. Where do you stop?", [{"k": "own", "marks": [["ring", 426, 0, 176, 180]], "h": 140, "crop": [-6, -6, 616, 226]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": 5, "ring": [20], "jumps": [[0, 5, "5"], [5, 10, "5"]]}]],
+    ["10 + 5 = 15. Set C is 15 dh.", [{"k": "own", "marks": [["ring", 426, 0, 176, 180]], "h": 140, "crop": [-6, -6, 616, 226]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 5, 10, 15, 20, 25], "ring": [20], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]], "pts": [[15, "", "r"]]}]],
+    ["Count set A: 10, 15. Then 5 more. Where do you stop?", [{"k": "own", "marks": [["ring", 1, 0, 178, 178]], "h": 140, "crop": [-6, -6, 616, 226]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": 5, "ring": [20], "jumps": [[0, 10, "10"], [10, 15, "5"]]}]],
+    ["So circle the set that is worth 20 dh.", {"k": "own", "crop": [-6, -6, 616, 226]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many QR 10 notes are worth QR 50.",
+  "steps": [
+   "Count in 10s to 50: 10, 20, 30, 40, 50.",
+   "That is 5 jumps of 10.",
+   "So QR 50 is worth the same as 5 notes of QR 10."
+  ],
+  "why": "5 × 10 = 50.",
+  "say": [
+   "Count in 10s.",
+   "5 jumps make 50.",
+   "It is 5 notes."
+  ],
+  "answer": "QR 50 is worth the same as 5 notes of QR 10."
+ },
+ "youdo-4": {
+  "goal": "We find: the one that is NOT 40 dh.",
+  "steps": [
+   "a) 25 + 10 + 5 = 40.",
+   "b) 10 + 10 + 10 + 10 = 40.",
+   "c) 25 + 5 + 5 + 5 = 40.",
+   "d) 25 + 10 + 1 = 36. Not 40.",
+   "So circle d) 25 + 10 + 1."
+  ],
+  "why": "a, b and c each make 40, but d makes 36.",
+  "say": [
+   "a, b, c make 40.",
+   "d makes 36.",
+   "Circle d."
+  ],
+  "answer": "Circle d) 25 + 10 + 1. It is 36 dh.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["mon", ["c25", "c10", "c1"]], ["opt", [["a) 25 + 10 + 5 = 40", "dim"], ["b) 10 + 10 + 10 + 10 = 40", "dim"], ["c) 25 + 5 + 5 + 5 = 40", "dim"], ["d) 25 + 10 + 1 = 36", "now"]], {"per": 1}]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: 2 ways to make QR 15.",
+  "steps": [
+   "Way 1: start with QR 10. 5 more: a QR 5 note.",
+   "Way 1 is QR 10 + QR 5.",
+   "Way 2: use QR 5 notes. Count in 5s: 5, 10, 15.",
+   "So Way 2 is QR 5 + QR 5 + QR 5."
+  ],
+  "why": "10 + 5 = 15 and 3 × 5 = 15.",
+  "say": [
+   "10 and 5.",
+   "5, 10, 15.",
+   "Both make QR 15."
+  ],
+  "answer": "Way 1: QR 10 + QR 5. Way 2: QR 5 + QR 5 + QR 5."
+ },
+ "youdo-7": {
+  "goal": "We find: how 5 coins and 2 coins can be the same amount.",
+  "steps": [
+   "Pick a total: 50 dh.",
+   "Ali: 5 coins of 10 dh. 10, 20, 30, 40, 50.",
+   "Sara: 2 coins of 25 dh. 25, 50.",
+   "So Ali's 5 coins and Sara's 2 coins are both 50 dh."
+  ],
+  "why": "Coins have different values, so fewer coins can make the same amount.",
+  "say": [
+   "Ali: five 10s.",
+   "Sara: two 25s.",
+   "Both are 50 dh."
+  ],
+  "answer": "Ali: 10, 10, 10, 10, 10 dh. Sara: 25, 25 dh. Both are 50 dh."
+ },
+ "exit-1": {
+  "goal": "We find: the set worth the same as 50 dh.",
+  "steps": [
+   "Count set A, the biggest coin first. It makes 50 dh.",
+   "Count sets B and C. They do not make 50 dh.",
+   "So circle A."
+  ],
+  "why": "Only A counts on to 50 dh.",
+  "say": [
+   "Count each set.",
+   "A makes 50.",
+   "Circle A."
+  ],
+  "answer": "Circle A.",
+  "note": "The coins are only in the picture; the key says A.",
+  "pic": {
+   "fp": "a0dwfx",
+   "make": [
+    ["Put 5 rods. This is 50 dh.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50 dh"}]]}],
+    ["Make set A: 25 and 25. Is it the same as 50?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50 dh"}], ["mon", ["c25", "c25"], {"lab": "A"}], ["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 2, 5, {"lab": "25"}], {"gap": 26}]]}],
+    ["Make set B: 25, 10 and 10. Is it the same as 50?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50 dh"}], ["mon", ["c25", "c10", "c10"], {"lab": "B"}], ["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], {"gap": 26}]]}],
+    ["Make set C: 10, 10, 10, 10 and 5. Is it the same as 50?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50 dh"}], ["mon", ["c10", "c10", "c10", "c10", "c5"], {"lab": "C"}], ["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 26}]]}],
+    ["10 cubes make 1 rod. Which set can make the same rods?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50 dh"}], ["col", ["row", ["t", "A", "n", 26], ["b10", 0, 2, 5, {}], ["b10", 0, 2, 5, {}], {"gap": 24}], ["row", ["t", "B", "n", 26], ["b10", 0, 2, 5, {}], ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], {"gap": 24}], ["row", ["t", "C", "n", 26], ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], ["b10", 0, 0, 5, {}], {"gap": 24}]]]}]
+   ],
+   "see": [
+    ["Point to sets A, B and C. We need 50 dh.", {"k": "own", "crop": [-6, -10, 644, 324]}],
+    ["Count set B: 25, 35. Then 10 more. Where do you stop?", [{"k": "own", "marks": [["ring", 227, 82, 186, 188]], "h": 160, "crop": [-6, -10, 644, 324]}, {"k": "line", "lo": 0, "hi": 55, "step": 5, "lab": 10, "ring": [50], "jumps": [[0, 25, "25"], [25, 35, "10"]]}]],
+    ["35 + 10 = 45. Set B is 45 dh.", [{"k": "own", "marks": [["ring", 227, 82, 186, 188]], "h": 160, "crop": [-6, -10, 644, 324]}, {"k": "line", "lo": 0, "hi": 55, "step": 5, "lab": [0, 10, 20, 30, 40, 45, 50], "ring": [50], "jumps": [[0, 25, "25"], [25, 35, "10"], [35, 45, "10"]], "pts": [[45, "", "r"]]}]],
+    ["Count set C: 10, 20, 30, 40. Then 5 more. Where do you stop?", [{"k": "own", "marks": [["ring", 446, -2, 184, 272]], "h": 160, "crop": [-6, -10, 644, 324]}, {"k": "line", "lo": 0, "hi": 55, "step": 5, "lab": 10, "ring": [50], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}]],
+    ["40 + 5 = 45. Set C is 45 dh.", [{"k": "own", "marks": [["ring", 446, -2, 184, 272]], "h": 160, "crop": [-6, -10, 644, 324]}, {"k": "line", "lo": 0, "hi": 55, "step": 5, "lab": [0, 10, 20, 30, 40, 45, 50], "ring": [50], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 45, "5"]], "pts": [[45, "", "r"]]}]],
+    ["Count set A: 25. Then 25 more. Where do you stop?", [{"k": "own", "marks": [["ring", 1, 174, 194, 96]], "h": 160, "crop": [-6, -10, 644, 324]}, {"k": "line", "lo": 0, "hi": 55, "step": 5, "lab": 10, "ring": [50], "jumps": [[0, 25, "25"]]}]],
+    ["So circle the set that is worth 50 dh.", {"k": "own", "crop": [-6, -10, 644, 324]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 45 or 54.",
+  "steps": [
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So 54 is greater. Circle 54."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "54 is greater."
+  ],
+  "answer": "54 is the greater number."
+ },
+ "pre-0": {
+  "goal": "We find: what this coin is worth.",
+  "steps": [
+   "Look at the number on the coin.",
+   "Read dh after the number.",
+   "So the coin is worth 25 dh. Circle 25 dh."
+  ],
+  "why": "The number on a coin tells how much it is worth.",
+  "say": [
+   "Read the number.",
+   "The coin is 25 dh."
+  ],
+  "answer": "The coin is worth 25 dh.",
+  "pic": {
+   "fp": "t4c98",
+   "see": [
+    ["Look at the coin. Find the big number.", {"k": "own", "marks": [["ring", 26, 40, 58, 29]]}],
+    ["Under the number is dh. This means dirhams.", {"k": "own", "marks": [["ring", 36, 68, 38, 22]]}],
+    ["So read the coin. Circle the words that match.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["25 dh", "1 dh"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 20.",
+  "steps": [
+   "The whole is 20.",
+   "One part is 10.",
+   "So 10 + 10 = 20. The missing part is 10."
+  ],
+  "why": "10 and 10 make 20.",
+  "say": [
+   "The whole is 20.",
+   "10 and 10 make 20."
+  ],
+  "answer": "20 is 10 and 10.",
+  "pic": {
+   "fp": "1djkiez",
+   "see": [
+    ["The whole is 20. One part is 10.", {"k": "own", "marks": [["ring", 64, -2, 104, 104], ["ring", -2, 118, 104, 104]], "crop": [-8, -8, 248, 236]}],
+    ["Jump 10 on the line. This is the part we know.", [{"k": "own", "marks": [["ring", -2, 118, 104, 104]], "h": 170, "crop": [-8, -8, 248, 236]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 10, "jumps": [[0, 10, "10"]]}]],
+    ["Now jump from 10 to 20. How big is this jump?", [{"k": "own", "marks": [["ring", 130, 118, 104, 104]], "h": 170, "crop": [-8, -8, 248, 236]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "?"]]}]],
+    ["So write the missing part.", {"k": "own", "marks": [["t", 182, 170, "?", "b", 40]], "crop": [-8, -8, 248, 236]}]
+   ]
+  },
+  "fill": ["10"]
+ }
+}

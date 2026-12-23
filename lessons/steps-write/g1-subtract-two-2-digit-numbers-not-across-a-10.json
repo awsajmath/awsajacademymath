@@ -1,0 +1,466 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 60 − 20 = ?",
+  "steps": [
+   "60 is 6 tens. 20 is 2 tens.",
+   "Think 6 − 2 = 4.",
+   "4 tens is 40.",
+   "So 60 − 20 = 40."
+  ],
+  "why": "6 − 2 = 4, so 6 tens − 2 tens = 4 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "20 is 2 tens.",
+   "6 − 2 = 4.",
+   "60 − 20 = 40."
+  ],
+  "answer": "60 − 20 = 40."
+ },
+ "pre-0": {
+  "goal": "We find: 8 − 7 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 7.",
+   "Count what is left: 1.",
+   "So 8 − 7 = 1."
+  ],
+  "why": "8 take away 7 leaves 1. Check: 1 + 7 = 8.",
+  "say": [
+   "8 take away 7.",
+   "Count what is left.",
+   "8 − 7 = 1."
+  ],
+  "answer": "8 − 7 = 1."
+ },
+ "wedo-3": {
+  "goal": "We find: how many stickers Tamim has now.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 47 and 16.",
+   "Draw a Take away bar. The whole is 47. 16 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 47 − 16.",
+   "Take away the ones. Then take away the tens.",
+   "So 47 − 16 = 31. Tamim has 31 stickers now."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 16 + 31 = 47.",
+  "say": [
+   "A part is missing.",
+   "47 − 16 = 31.",
+   "Tamim has 31 stickers now."
+  ],
+  "answer": "47 − 16 = 31. Tamim has 31 stickers.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "31", "g"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = 31"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Tamim has now.", "k", 26]}, {"k": "story", "nums": ["47", "16"], "q": "Find how many stickers Tamim has now."}, {"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = ?"]}], {"k": "col", "op": "−", "rows": ["47", "16"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[16, "16", "r"], [31, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 16 = ?"]}]]
+ },
+ "exit-0": {
+  "goal": "We find: 47 − 12 = .",
+  "steps": [
+   "Write 47 and 12 in a place value chart, ones under ones.",
+   "Ones: 7 − 2 = 5.",
+   "Tens: 4 − 1 = 3. That is 30.",
+   "So 47 − 12 = 35."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "7 − 2 = 5.",
+   "4 − 1 = 3 tens.",
+   "47 − 12 = 35."
+  ],
+  "answer": "47 − 12 = 35.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "−", "rows": ["47", "12"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["47", "12"], "ans": "35", "heads": true}]
+ },
+ "ido-0": {
+  "goal": "We find: 57 − 25 = .",
+  "steps": [
+   "Write 57 and 25 in a place value chart, ones under ones.",
+   "Ones: 7 − 5 = 2.",
+   "Tens: 5 − 2 = 3. That is 30.",
+   "So 57 − 25 = 32."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "7 − 5 = 2.",
+   "5 − 2 = 3 tens.",
+   "57 − 25 = 32."
+  ],
+  "answer": "7 − 5 = 2 ones. 5 − 2 = 3 tens. 57 − 25 = 32.",
+  "keep": [{"k": "col", "op": "−", "rows": ["57", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "?2", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "?2", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["57", "25"], "ans": "32", "heads": true}]
+ },
+ "wedo-0": {
+  "goal": "We find: 76 − 43 = .",
+  "steps": [
+   "Write 76 and 43 in a place value chart, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 7 − 4 = 3. That is 30.",
+   "So 76 − 43 = 33."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "6 − 3 = 3.",
+   "7 − 4 = 3 tens.",
+   "76 − 43 = 33."
+  ],
+  "answer": "3 ones and 3 tens are left. 76 − 43 = 33.",
+  "keep": [{"k": "col", "op": "−", "rows": ["76", "43"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "?3", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "?3", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["76", "43"], "ans": "33", "heads": true}]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part, 68 − 47 = .",
+  "steps": [
+   "68 is the whole. 47 is a part. Subtract.",
+   "Write 68 and 47 in a place value chart, ones under ones.",
+   "Ones: 8 − 7 = 1.",
+   "Tens: 6 − 4 = 2. That is 20.",
+   "So 68 − 47 = 21."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "A part is missing.",
+   "8 − 7 = 1.",
+   "6 − 4 = 2 tens.",
+   "68 − 47 = 21."
+  ],
+  "answer": "68 − 47 = 21."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing part, 97 − 62 = .",
+  "steps": [
+   "97 is the whole. 62 is a part. Subtract.",
+   "Write 97 and 62 in a place value chart, ones under ones.",
+   "Ones: 7 − 2 = 5.",
+   "Tens: 9 − 6 = 3. That is 30.",
+   "So 97 − 62 = 35."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "A part is missing.",
+   "7 − 2 = 5.",
+   "9 − 6 = 3 tens.",
+   "97 − 62 = 35."
+  ],
+  "answer": "97 − 62 = 35."
+ },
+ "youdo-2": {
+  "goal": "We find: 48 − 11 = .",
+  "steps": [
+   "Write 48 and 11 in a place value chart, ones under ones.",
+   "Ones: 8 − 1 = 7.",
+   "Tens: 4 − 1 = 3. That is 30.",
+   "So 48 − 11 = 37."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "8 − 1 = 7.",
+   "4 − 1 = 3 tens.",
+   "48 − 11 = 37."
+  ],
+  "answer": "48 − 11 = 37.",
+  "keep": [{"k": "col", "op": "−", "rows": ["48", "11"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["48", "11"], "ans": "37", "heads": true}]
+ },
+ "youdo-3": {
+  "goal": "We find: the whole, 43 + 25 = .",
+  "steps": [
+   "The whole is missing, so add the parts.",
+   "Write 43 and 25 in a place value chart, ones under ones.",
+   "Ones: 3 + 5 = 8.",
+   "Tens: 4 + 2 = 6. That is 60.",
+   "So 43 + 25 = 68."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "The whole is missing.",
+   "3 + 5 = 8.",
+   "4 + 2 = 6 tens.",
+   "43 + 25 = 68."
+  ],
+  "answer": "43 + 25 = 68."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing part, 87 − 53 = .",
+  "steps": [
+   "87 is the whole. 53 is a part. Subtract.",
+   "Write 87 and 53 in a place value chart, ones under ones.",
+   "Ones: 7 − 3 = 4.",
+   "Tens: 8 − 5 = 3. That is 30.",
+   "So 87 − 53 = 34."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "A part is missing.",
+   "7 − 3 = 4.",
+   "8 − 5 = 3 tens.",
+   "87 − 53 = 34."
+  ],
+  "answer": "87 − 53 = 34."
+ },
+ "youdo-7": {
+  "goal": "We find: the difference between 59 and 33.",
+  "steps": [
+   "Difference means subtract the smaller from the bigger.",
+   "Write 59 and 33 in a place value chart, ones under ones.",
+   "Ones: 9 − 3 = 6.",
+   "Tens: 5 − 3 = 2. That is 20.",
+   "So 59 − 33 = 26."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Difference means subtract.",
+   "9 − 3 = 6.",
+   "5 − 3 = 2 tens.",
+   "59 − 33 = 26."
+  ],
+  "answer": "59 − 33 = 26."
+ },
+ "warm-2": {
+  "goal": "We find: 10 dh + 10 dh + 5 dh = ?",
+  "steps": [
+   "Start at 10 dh. Count on 10 dh: 20 dh.",
+   "So 20 dh + 5 dh = 25 dh. That is 25 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Count the 10s.",
+   "10, 20.",
+   "25 dirhams."
+  ],
+  "answer": "25 dirhams"
+ },
+ "youdo-5": {
+  "goal": "We find: how many balloons Tariq has, then how many altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 25 and 11.",
+   "Draw a Compare bar. Joud’s bar is 25. Tariq’s bar is 11 shorter. Find Tariq’s bar first. Both bars together are the ? box.",
+   "Step 1: Tariq has 11 fewer than Joud: 25 − 11 = 14.",
+   "Step 2: add Joud’s 25 and 14.",
+   "So 25 + 14 = 39. Tariq has 14 balloons. They have 39 balloons altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 25 − 11 = 14.",
+   "Step 2: 25 + 14 = 39."
+  ],
+  "answer": "Tariq has 14. Altogether 39.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = 14"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 + 14 = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "14", "b"]]]], {"right": "39"}]]}, {"k": "eq", "rows": ["25 + 14 = 39"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many balloons Tariq has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["25", "11"], "q": "Find how many balloons Tariq has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "col", "op": "−", "rows": ["25", "11"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Joud", [[25, "25", "r"]]], ["Tariq", [[14, "?", "e"], [11, "11 fewer", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["25 − 11 = ?", "25 + _ = ?"]}]]
+ },
+ "pre-1": {
+  "goal": "We find: 48 − 7 = ?",
+  "steps": [
+   "Take away the ones: 8 − 7 = 1.",
+   "The tens stay the same: 4 tens.",
+   "So 48 − 7 = 41."
+  ],
+  "why": "We only take away ones.",
+  "say": [
+   "Start at 48.",
+   "48 − 7 = 41."
+  ],
+  "answer": "48 − 7 = 41."
+ },
+ "pre-2": {
+  "goal": "We find: 58 − 20 = ?",
+  "steps": [
+   "Start at 58 on the number line.",
+   "Jump back 2 tens. The ones digit stays 8.",
+   "So 58 − 20 = 38."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Jump back 2 tens.",
+   "The ones stay the same.",
+   "58 − 20 = 38."
+  ],
+  "answer": "58 − 20 = 38.",
+  "keep": [{"k": "gk", "p": [["nl", 28, 68, 10, {"m": {"58": "r"}}], ["eq", "58 − 20 = [?]", 34]]}, 0, {"k": "gk", "p": [["nl", 28, 68, 10, {"m": {"58": "r", "38": "b"}, "j": [[58, 48, "−10", 1], [48, 38, "−10", 1]]}], ["eq", "58 − 20 = [38]", 34]]}]
+ },
+ "warm-1": {
+  "goal": "We find: the number after 69.",
+  "steps": [
+   "69 is 6 tens and 9 ones.",
+   "1 more makes 10 ones. That is a new ten.",
+   "So 7 tens is 70. 70 comes after 69."
+  ],
+  "why": "9 ones and 1 more make a new ten.",
+  "say": [
+   "67, 68, 69, 70.",
+   "70 comes after 69."
+  ],
+  "answer": "70 comes after 69.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 9, {"lab": "69"}]]}, 1, {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70"}]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: digits that make 4? − 2? = 23.",
+  "steps": [
+   "Tens: 4 − 2 = 2. The tens are right.",
+   "The ones must leave 3.",
+   "Pick 2 for the bottom: 2 + 3 = 5 on top.",
+   "Check: 45 − 22 = 23.",
+   "So one answer is 45 − 22. Others: 43 − 20, 44 − 21, up to 49 − 26."
+  ],
+  "why": "The top ones digit is always 3 more.",
+  "say": [
+   "The ones are 3 apart.",
+   "45 − 22 = 23."
+  ],
+  "answer": "One answer is 45 − 22 = 23. Any ones digits 3 apart work, from 43 − 20 to 49 − 26."
+ },
+ "ido-1": {
+  "goal": "We find: Bilal's mistake, and 45 − 13.",
+  "steps": [
+   "Bilal made 45 and 13. That is too many.",
+   "Make only 45. 13 is a part of it.",
+   "Ones: 5 − 3 = 2.",
+   "Tens: take 1 ten from 4 tens.",
+   "So 3 tens and 2 ones are left. 45 − 13 = 32."
+  ],
+  "why": "The part we take away is inside the whole. We build the whole only.",
+  "say": [
+   "Make only 45.",
+   "Take away 13.",
+   "32 is left."
+  ],
+  "answer": "Bilal made both numbers. Make only 45, then take away 13. 45 − 13 = 32.",
+  "pic": {
+   "fp": "15l3g82",
+   "make": [
+    ["Bilal built 45 and 13. Look: there are too many.", {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 1, 3, {"lab": "13"}], {"gap": 60}]]}],
+    ["Put the 13 away. Build the whole only.", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}]]}],
+    ["Take away 3 cubes. How many cubes stay?", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45", "x": [0, 0, 3]}]]}],
+    ["2 cubes stay. Now find 1 rod to take away. How many are left?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 rods"}], ["b10", 0, 0, 2, {"lab": "2 cubes"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at what Bilal made.", {"k": "own"}],
+    ["Look at the 13. It is the part we take away. It is inside 45.", {"k": "own", "marks": [["path", "M29 106H304V159H29Z", "o"]]}],
+    ["Make the whole only. Here is 45.", {"k": "own", "crop": [27, 0, 279, 111]}],
+    ["Take away 13. First the ones: 5 − 3 = ?", {"k": "own", "marks": [["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19]], "crop": [27, 0, 279, 111]}],
+    ["5 − 3 = 2. There are 2 ones.", {"k": "own", "marks": [["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19], ["t", 240, 82, "2 ones", "b", 28]], "crop": [27, 0, 279, 111]}],
+    ["So take away 1 ten too. Write how many are left.", {"k": "own", "marks": [["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19], ["t", 240, 82, "2 ones", "b", 28], ["path", "M38 86H164V102H38Z", "r"]], "crop": [27, 0, 279, 111]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["path", "M29 106H304V159H29Z", "o"]]},
+    {"k": "own", "marks": [["fill", 25, 109.5, 285, 60, "w"], ["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19], ["t", 237.5, 126, "2 ones", "b", 28]], "crop": [27, 0, 279, 142]},
+    {"k": "own", "marks": [["fill", 25, 109.5, 285, 60, "w"], ["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19], ["t", 237.5, 126, "2 ones", "b", 28], ["x", 42, 88, 118, 12]], "crop": [27, 0, 279, 142]},
+    [{"k": "own", "marks": [["fill", 25, 109.5, 285, 60, "w"], ["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19], ["t", 237.5, 126, "2 ones", "b", 28], ["x", 42, 88, 118, 12], ["t", 101, 126, "3 tens", "b", 28]], "crop": [27, 0, 279, 142], "h": 290}, {"k": "gk", "p": [["eq", "45 − 13 = {b:32}", 38]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the subtraction in the picture.",
+  "steps": [
+   "All: 3 tens and 8 ones is 38.",
+   "Crossed out: 1 ten and 5 ones is 15.",
+   "Ones: 8 − 5 = 3.",
+   "So 38 − 15 = 23."
+  ],
+  "why": "The whole comes first. The crossed out part is taken away.",
+  "say": [
+   "The whole is 38.",
+   "Take away 15.",
+   "23 is left."
+  ],
+  "answer": "38 − 15 = 23.",
+  "pic": {
+   "fp": "1luwa8l",
+   "make": [
+    ["Build the picture: 3 rods and 8 cubes. This is the whole.", {"k": "gk", "p": [["b10", 0, 3, 8, {}]]}],
+    ["Look at the card. Find what is crossed out.", {"k": "own"}],
+    ["Move 5 cubes away. Then move 1 rod away.", {"k": "gk", "p": [["b10", 0, 3, 8, {"x": [0, 1, 5]}]]}],
+    ["Say it: the whole take away the part. How many are left?", [{"k": "gk", "p": [["b10", 0, 3, 8, {"x": [0, 1, 5]}]]}, {"k": "eq", "rows": ["? − ? = ?"]}]]
+   ],
+   "see": [
+    ["Look at the rods and cubes. Some are crossed out.", {"k": "own"}],
+    ["Count them all, crossed out too. How many tens and ones?", {"k": "own", "marks": [["path", "M8 32H308V94H8Z", "o"]]}],
+    ["3 tens and 8 ones. This is the whole. Write it first.", [{"k": "own", "marks": [["path", "M8 32H308V94H8Z", "o"]]}, {"k": "eq", "rows": ["3 tens 8 ones − ?"]}]],
+    ["Now count only the crossed out ones and tens. How many?", [{"k": "own", "marks": [["path", "M251 33H309V88H171V61H251Z", "o"], ["path", "M10 71H160V93H10Z", "o"]]}, {"k": "eq", "rows": ["3 tens 8 ones − ?"]}]],
+    ["1 ten and 5 ones. This is the part we take away.", [{"k": "own", "marks": [["path", "M251 33H309V88H171V61H251Z", "o"], ["path", "M10 71H160V93H10Z", "o"]]}, {"k": "eq", "rows": ["3 tens 8 ones − 1 ten 5 ones"]}]],
+    ["So write the subtraction. Count what is not crossed out.", [{"k": "own"}, {"k": "eq", "rows": ["? − ? = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: what we take away from 45, and what is left.",
+  "steps": [
+   "We cross out 3 tens and 4 ones. That is 34.",
+   "Ones: 5 − 4 = 1.",
+   "Tens: take 3 tens from 4 tens.",
+   "So 45 − 34 = 11."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "3 tens 4 ones is 34.",
+   "45 take away 34.",
+   "11 is left."
+  ],
+  "answer": "45 − 34 = 11.",
+  "pic": {
+   "fp": "bv25yh",
+   "make": [
+    ["Build 45: 4 rods and 5 cubes.", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}]]}],
+    ["Take away 4 cubes. How many cubes stay?", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45", "x": [0, 0, 4]}]]}],
+    ["1 cube stays. Now find 3 rods to take away. How many are left?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 rods"}], ["b10", 0, 0, 1, {"lab": "1 cube"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Here is 45. Count the tens and the ones.", {"k": "own"}],
+    ["Cross out 4 ones. 5 − 4 = ?", {"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22]]}],
+    ["5 − 4 = 1. There is 1 one.", {"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22], ["t", 239, 90, "1 one", "b", 28]]}],
+    ["Now find 3 tens to cross out.", {"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22], ["path", "M10 53H160V112H10Z", "r"]]}],
+    ["3 tens and 4 ones: what number do we take away?", [{"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22], ["path", "M10 53H160V112H10Z", "r"]]}, {"k": "eq", "rows": ["45 − ? = ?"]}]],
+    ["So write the number we take away. Then write how many are left.", [{"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22], ["path", "M10 53H160V112H10Z", "r"]]}, {"k": "eq", "rows": ["45 − ? = ?"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the missing part of 54.",
+  "steps": [
+   "Ones: 4 − 4 = 0.",
+   "Tens: take 2 tens from 5 tens. 3 tens stay.",
+   "Check: the 2 parts must make 54.",
+   "So 54 − 24 = 30, and 24 + 30 = 54."
+  ],
+  "why": "Whole take away one part gives the other part. We add the parts to check.",
+  "say": [
+   "54 take away 24.",
+   "The other part is 30.",
+   "24 and 30 make 54."
+  ],
+  "answer": "54 − 24 = 30. Check: 24 + 30 = 54.",
+  "pic": {
+   "fp": "oxpk6u",
+   "make": [
+    ["Build the whole, 54: 5 rods and 4 cubes.", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}],
+    ["The part is 24. First take away 4 cubes. How many cubes stay?", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54", "x": [0, 0, 4]}]]}],
+    ["No cubes stay. Now find 2 rods to take away. How many rods stay?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "5 rods"}]]}]
+   ],
+   "see": [
+    ["The whole is 54. One part is 24. Point to the empty part.", {"k": "own", "marks": [["t", 112, 112, "?", "b", 24]]}],
+    ["Take 24 from 54. First the ones: 4 − 4 = ?", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 24]], "h": 160}, {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54", "x": [0, 0, 4]}]]}]],
+    ["4 − 4 = 0. There are 0 ones.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 24]], "h": 160}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens"}], ["b10", 0, 0, 4, {"lab": "0 ones", "x": [0, 0, 4]}], {"gap": 50}]]}]],
+    ["Now the tens. Take 2 tens from 5 tens. How many tens stay?", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 24]], "h": 160}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens"}], ["t", "take away 2 tens", "b", 26], {"gap": 30}]]}]],
+    ["So write the missing part. Then add the 2 parts to check.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 24]], "h": 160}, {"k": "eq", "rows": ["54 − 24 = ?", "24 + ? = 54"]}]]
+   ]
+  },
+  "fill": ["30", "30", "30"]
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "warm-1": {
+  "goal": "We find: 3/4 of 60.",
+  "steps": [
+   "Draw a bar for 60 in 4 equal parts.",
+   "Find 1 part: 60 ÷ 4 = 15.",
+   "3/4 is 3 parts: 3 × 15 = 45.",
+   "So 3/4 of 60 = 45."
+  ],
+  "why": "1 part is 15, and 3/4 is 3 parts: 3 × 15 = 45.",
+  "say": [
+   "1 part: 60 ÷ 4 = 15.",
+   "3 parts: 3 × 15 = 45.",
+   "3/4 of 60 is 45."
+  ],
+  "answer": "3/4 of 60 = 45."
+ },
+ "warm-3": {
+  "goal": "We find: the mean of 4, 6 and 11.",
+  "steps": [
+   "Add all the numbers: 4 + 6 + 11 = 21.",
+   "There are 3 numbers.",
+   "Share the total equally into 3 parts: 21 ÷ 3.",
+   "So 21 ÷ 3 = 7. The mean is 7."
+  ],
+  "why": "The mean shares the total equally between all the numbers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 21.",
+   "21 ÷ 3 = 7.",
+   "The mean is 7."
+  ],
+  "answer": "The mean is 7."
+ },
+ "exit-0": {
+  "goal": "We find: the degrees for each color.",
+  "steps": [
+   "A full turn is 360°. There are 24 children. Each child gets the same angle.",
+   "Find the angle for 1 child: 360 ÷ 24 = 15. That is 15°.",
+   "Red: 8 × 15 = 120°. Blue: 10 × 15 = 150°.",
+   "Green: 6 × 15 = 90°.",
+   "Check: 120 + 150 + 90 = 360.",
+   "So 1 child is 15°: red 120°, blue 150°, green 90°."
+  ],
+  "why": "24 children share the full turn, so each child gets 360° ÷ 24 = 15°.",
+  "say": [
+   "360 ÷ 24 = 15.",
+   "Red 120, blue 150.",
+   "Green 90 degrees."
+  ],
+  "answer": "360° ÷ 24 = 15°. Red 120°, blue 150°, green 90°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 124, 244, 316, 60]]}, [{"k": "own", "h": 240}, {"k": "gk", "p": [["eq", "360 ÷ 24 = {b:15}", 38], ["eq", "1 child = 15°", 38]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "8 × 15 = 120", 34], ["eq", "10 × 15 = 150", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "6 × 15 = 90", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "120 + 150 + 90 = 360", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 230}, {"k": "pie", "pies": [{"parts": [[8, "120°", "r"], [10, "150°", "b"], [6, "90°", "g"]]}], "h": 230}]]
+ },
+ "ido-0": {
+  "goal": "We find: the degrees for each fruit.",
+  "steps": [
+   "A full turn is 360°. There are 36 children. Each child gets the same angle.",
+   "Find the angle for 1 child: 360 ÷ 36 = 10. That is 10°.",
+   "Apple is done: 100°. Banana: 5 × 10 = 50°.",
+   "Grapes: 3 × 10 = 30°. Orange: 18 × 10 = 180°.",
+   "Check: 100 + 50 + 30 + 180 = 360.",
+   "So 1 child is 10°: banana 50°, grapes 30°, orange 180°."
+  ],
+  "why": "36 children share the full turn, so each child gets 360° ÷ 36 = 10°.",
+  "say": [
+   "360 ÷ 36 = 10.",
+   "Banana 50, grapes 30.",
+   "Orange 180 degrees."
+  ],
+  "answer": "360° ÷ 36 = 10° for 1 child. Banana 50°, grapes 30°, orange 180°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 300, "marks": [["ring", 140.0, 307.0, 160.0, 54.0], ["ring", 306.0, 307.0, 259.0, 54.0]]}, [{"k": "own", "h": 300, "marks": [["ring", 140.0, 307.0, 160.0, 54.0], ["ring", 306.0, 307.0, 259.0, 54.0]]}, {"k": "eq", "rows": ["360 ÷ 36 = 10"]}], {"k": "own", "h": 300, "marks": [["ring", 6.0, 66.0, 560.0, 56.0], ["ring", 6.0, 126.0, 560.0, 56.0], ["t", 435.5, 154.0, "5 × 10 = 50°", "b", 26]]}, {"k": "own", "h": 300, "marks": [["ring", 6.0, 186.0, 560.0, 56.0], ["ring", 6.0, 246.0, 560.0, 56.0], ["t", 435.5, 154.0, "5 × 10 = 50°", "b", 26], ["t", 435.5, 214.0, "3 × 10 = 30°", "b", 26], ["t", 435.5, 274.0, "18 × 10 = 180°", "b", 26]]}, [{"k": "own", "h": 300, "marks": [["path", "M306.0 67.0L565.0 67.0L565.0 361.0L306.0 361.0z", "o"], ["t", 435.5, 154.0, "5 × 10 = 50°", "b", 26], ["t", 435.5, 214.0, "3 × 10 = 30°", "b", 26], ["t", 435.5, 274.0, "18 × 10 = 180°", "b", 26]]}, {"k": "eq", "rows": ["100 + 50 + 30 + 180 = 360"]}], {"k": "own", "h": 300, "marks": [["t", 435.5, 154.0, "5 × 10 = 50°", "b", 26], ["t", 435.5, 214.0, "3 × 10 = 30°", "b", 26], ["t", 435.5, 274.0, "18 × 10 = 180°", "b", 26], ["ring", 306.0, 127.0, 259.0, 54.0], ["ring", 306.0, 187.0, 259.0, 54.0], ["ring", 306.0, 247.0, 259.0, 54.0]]}],
+  "seePics": [{"k": "own", "h": 300, "marks": [["ring", 140.0, 307.0, 160.0, 54.0], ["ring", 306.0, 307.0, 259.0, 54.0]]}, [{"k": "own", "h": 300, "marks": [["ring", 140.0, 307.0, 160.0, 54.0], ["ring", 306.0, 307.0, 259.0, 54.0]]}, {"k": "eq", "rows": ["360° ÷ 36 = ?"]}], {"k": "own", "h": 300, "marks": [["ring", 6.0, 66.0, 560.0, 56.0], ["t", 435.5, 154.0, "5 × 10° = ?", "b", 26], ["t", 435.5, 214.0, "3 × 10° = ?", "b", 26], ["t", 435.5, 274.0, "18 × 10° = ?", "b", 26]]}, [{"k": "own", "h": 300, "marks": [["path", "M306.0 67.0L565.0 67.0L565.0 361.0L306.0 361.0z", "o"], ["t", 435.5, 154.0, "5 × 10° = ?", "b", 26], ["t", 435.5, 214.0, "3 × 10° = ?", "b", 26], ["t", 435.5, 274.0, "18 × 10° = ?", "b", 26]]}, {"k": "eq", "rows": ["100° + ? + ? + ? = 360°"]}], {"k": "own", "h": 300, "marks": [["t", 435.5, 154.0, "5 × 10° = ?", "b", 26], ["t", 435.5, 214.0, "3 × 10° = ?", "b", 26], ["t", 435.5, 274.0, "18 × 10° = ?", "b", 26], ["ring", 306.0, 127.0, 259.0, 54.0], ["ring", 306.0, 187.0, 259.0, 54.0], ["ring", 306.0, 247.0, 259.0, 54.0]]}]
+ },
+ "ido-1": {
+  "goal": "We find: how to draw the 4 sectors.",
+  "steps": [
+   "Check: 100 + 50 + 30 + 180 = 360, a full turn.",
+   "Put the center of the protractor on the dot. Put 0 on the line.",
+   "Mark 100°. Draw a line from the center. This is the apple sector.",
+   "Turn the protractor to the new line. Measure 50° for banana.",
+   "Turn it again. Measure 30° for grapes. The part left is orange.",
+   "So draw and label each sector: apple 100°, banana 50°, grapes 30°, orange 180°."
+  ],
+  "why": "Each sector starts where the last one ends, so the 4 angles fill the 360° circle.",
+  "say": [
+   "Start from the last line.",
+   "Apple 100, banana 50.",
+   "Grapes 30, orange 180."
+  ],
+  "answer": "A pie chart with 4 labeled sectors: apple 100°, banana 50°, grapes 30°, orange 180° (half the circle)."
+ },
+ "warm-2": {
+  "goal": "We find: 1/4 of 40.",
+  "steps": [
+   "The colored part is 1 of 4 equal parts.",
+   "Share 40 into 4 equal parts: 40 ÷ 4.",
+   "So 40 ÷ 4 = 10. 1/4 of 40 = 10."
+  ],
+  "why": "4 equal parts of 10 make 40.",
+  "say": [
+   "It is 1 of 4 parts.",
+   "40 ÷ 4 = 10.",
+   "1/4 of 40 is 10."
+  ],
+  "answer": "1/4 of 40 = 10."
+ },
+ "wedo-0": {
+  "goal": "We find: the parts and angle for each sport.",
+  "steps": [
+   "The circle has 8 equal parts. Each part is 1/8.",
+   "Write each fraction in eighths: 1/2 = 4/8 and 1/4 = 2/8.",
+   "Start at the line to the top. Color 4 parts running, 1 swimming, 2 cycling and 1 rowing.",
+   "1 part is 360 ÷ 8. That is 45°.",
+   "Running: 4 × 45 = 180°. Cycling: 2 × 45 = 90°. Swimming and rowing: 1 part each, 45°.",
+   "So running is 180°, swimming is 45°, cycling is 90° and rowing is 45°."
+  ],
+  "why": "The 8 equal parts share the full turn of 360°, so each part is 45°.",
+  "say": [
+   "1 part is 45 degrees.",
+   "Running 180, swimming 45.",
+   "Cycling 90, rowing 45."
+  ],
+  "answer": "Running 4 parts = 180° (20 children), swimming 1 part = 45° (5 children), cycling 2 parts = 90° (10 children), rowing 1 part = 45° (5 children).",
+  "keep": [{"k": "pie", "pies": [{"parts": [[1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"], [1, "1/8", "w"]]}]}, {"k": "frac", "as": "circle", "items": [[1, 2, "1/2 = 4/8", "b", 4], [1, 4, "1/4 = 2/8", "g", 2]]}, [{"k": "pie", "pies": [{"parts": [[4, "4", "b"], [1, "1", "y"], [2, "2", "g"], [1, "1", "p"]]}]}, {"k": "eq", "rows": ["running 4, swimming 1, cycling 2, rowing 1"], "size": 26}], [{"k": "pie", "pies": [{"parts": [[1, "45°", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "p"]], "ring": [0]}]}, {"k": "eq", "rows": ["360° ÷ 8 = 45°"]}], [{"k": "pie", "pies": [{"parts": [[1, "45°", "b"], [1, "45°", "b"], [1, "45°", "b"], [1, "45°", "b"], [1, "45°", "y"], [1, "45°", "g"], [1, "45°", "g"], [1, "45°", "p"]]}]}, {"k": "eq", "rows": ["4 × 45 = 180", "2 × 45 = 90"], "size": 28}], [{"k": "pie", "pies": [{"parts": [[4, "180°", "b"], [1, "45°", "y"], [2, "90°", "g"], [1, "45°", "p"]]}]}, {"k": "eq", "rows": ["running 180°, swimming 45°, cycling 90°, rowing 45°"], "size": 24}]],
+  "seePics": [-1, {"k": "frac", "as": "circle", "items": [[1, 2, "1/2 = ?/8", "b", 4], [1, 4, "1/4 = ?/8", "g", 2]]}, {"k": "pie", "pies": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "pie", "pies": [{"parts": [[1, "?", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0]}]}, {"k": "eq", "rows": ["360° ÷ 8 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "45°", "b"], [1, "45°", "b"], [1, "45°", "b"], [1, "45°", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["running: 4 × 45° = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "45°", "b"], [1, "45°", "b"], [1, "45°", "b"], [1, "45°", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["running: 4 × 45° = ?"]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: how many parts to color for each fruit.",
+  "steps": [
+   "The circle has 8 equal parts. Each part is 1/8.",
+   "Apple 1/4 = 2/8: 2 parts. Banana 1/8: 1 part.",
+   "Orange 3/8: 3 parts. Pear 1/4 = 2/8: 2 parts.",
+   "Check: 2 + 1 + 3 + 2 = 8.",
+   "Start at the line to the top. Color one fruit at a time.",
+   "So color apple 2 parts, banana 1, orange 3 and pear 2. Write the key."
+  ],
+  "why": "1/4 is the same as 2/8, so a fourth of the circle is 2 of the 8 parts.",
+  "say": [
+   "1 fourth is 2 parts.",
+   "Apple 2, banana 1.",
+   "Orange 3, pear 2."
+  ],
+  "answer": "Apple 2 parts, banana 1 part, orange 3 parts, pear 2 parts, with a key for each color."
+ },
+ "youdo-3": {
+  "goal": "We find: the degrees for each sport.",
+  "steps": [
+   "A full turn is 360°. There are 36 children. Each child gets the same angle.",
+   "Find the angle for 1 child: 360 ÷ 36 = 10. That is 10°.",
+   "Football is done: 120°. Swimming: 9 × 10 = 90°.",
+   "Running: 8 × 10 = 80°. Basketball: 7 × 10 = 70°.",
+   "Check: 120 + 90 + 80 + 70 = 360.",
+   "So swimming is 90°, running is 80° and basketball is 70°."
+  ],
+  "why": "36 children share the full turn, so each child gets 360° ÷ 36 = 10°.",
+  "say": [
+   "1 child is 10 degrees.",
+   "Swimming 90, running 80.",
+   "Basketball 70 degrees."
+  ],
+  "answer": "Swimming 90°, running 80°, basketball 70°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 300, "marks": [["ring", 206.0, 307.0, 160.0, 54.0], ["ring", 372.0, 307.0, 259.0, 54.0]]}, [{"k": "own", "h": 300, "marks": [["ring", 206.0, 307.0, 160.0, 54.0], ["ring", 372.0, 307.0, 259.0, 54.0]]}, {"k": "eq", "rows": ["360 ÷ 36 = 10"]}], {"k": "own", "h": 300, "marks": [["ring", 6.0, 66.0, 626.0, 56.0], ["ring", 6.0, 126.0, 626.0, 56.0], ["t", 501.5, 154.0, "9 × 10 = 90°", "b", 26]]}, {"k": "own", "h": 300, "marks": [["ring", 6.0, 186.0, 626.0, 56.0], ["ring", 6.0, 246.0, 626.0, 56.0], ["t", 501.5, 154.0, "9 × 10 = 90°", "b", 26], ["t", 501.5, 214.0, "8 × 10 = 80°", "b", 26], ["t", 501.5, 274.0, "7 × 10 = 70°", "b", 26]]}, [{"k": "own", "h": 300, "marks": [["path", "M372.0 67.0L631.0 67.0L631.0 361.0L372.0 361.0z", "o"], ["t", 501.5, 154.0, "9 × 10 = 90°", "b", 26], ["t", 501.5, 214.0, "8 × 10 = 80°", "b", 26], ["t", 501.5, 274.0, "7 × 10 = 70°", "b", 26]]}, {"k": "eq", "rows": ["120 + 90 + 80 + 70 = 360"]}], {"k": "own", "h": 300, "marks": [["t", 501.5, 154.0, "9 × 10 = 90°", "b", 26], ["t", 501.5, 214.0, "8 × 10 = 80°", "b", 26], ["t", 501.5, 274.0, "7 × 10 = 70°", "b", 26], ["ring", 372.0, 127.0, 259.0, 54.0], ["ring", 372.0, 187.0, 259.0, 54.0], ["ring", 372.0, 247.0, 259.0, 54.0]]}],
+  "seePics": [{"k": "own", "h": 300, "marks": [["ring", 206.0, 307.0, 160.0, 54.0], ["ring", 372.0, 307.0, 259.0, 54.0]]}, [{"k": "own", "h": 300, "marks": [["ring", 206.0, 307.0, 160.0, 54.0], ["ring", 372.0, 307.0, 259.0, 54.0]]}, {"k": "eq", "rows": ["360° ÷ 36 = ?"]}], {"k": "own", "h": 300, "marks": [["ring", 6.0, 66.0, 626.0, 56.0], ["t", 501.5, 154.0, "9 × 10° = ?", "b", 26], ["t", 501.5, 214.0, "8 × 10° = ?", "b", 26], ["t", 501.5, 274.0, "7 × 10° = ?", "b", 26]]}, [{"k": "own", "h": 300, "marks": [["path", "M372.0 67.0L631.0 67.0L631.0 361.0L372.0 361.0z", "o"], ["t", 501.5, 154.0, "9 × 10° = ?", "b", 26], ["t", 501.5, 214.0, "8 × 10° = ?", "b", 26], ["t", 501.5, 274.0, "7 × 10° = ?", "b", 26]]}, {"k": "eq", "rows": ["120° + ? + ? + ? = 360°"]}], {"k": "own", "h": 300, "marks": [["t", 501.5, 154.0, "9 × 10° = ?", "b", 26], ["t", 501.5, 214.0, "8 × 10° = ?", "b", 26], ["t", 501.5, 274.0, "7 × 10° = ?", "b", 26], ["ring", 372.0, 127.0, 259.0, 54.0], ["ring", 372.0, 187.0, 259.0, 54.0], ["ring", 372.0, 247.0, 259.0, 54.0]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: how to draw the 4 sectors.",
+  "steps": [
+   "Check: 120 + 90 + 80 + 70 = 360, a full turn.",
+   "Put the center of the protractor on the dot. Put 0 on the line.",
+   "Mark 120°. Draw a line from the center. This is the football sector.",
+   "Turn the protractor to the new line. Measure 90° for swimming.",
+   "Turn it again. Measure 80° for running. The part left is basketball.",
+   "So draw and label each sector: football 120°, swimming 90°, running 80°, basketball 70°."
+  ],
+  "why": "Each sector starts where the last one ends, so the 4 angles fill the 360° circle.",
+  "say": [
+   "Start from the last line.",
+   "Football 120, swimming 90.",
+   "Running 80, basketball 70."
+  ],
+  "answer": "4 labeled sectors: football 120°, swimming 90°, running 80°, basketball 70° (they add to 360°)."
+ },
+ "pre-0": {
+  "goal": "We find: the degrees in a full turn.",
+  "steps": [
+   "1 right angle is 90°.",
+   "A full turn is 4 right angles.",
+   "So 4 × 90 = 360. A full turn is 360°."
+  ],
+  "why": "4 right angles fit round a point with no gap.",
+  "say": [
+   "A right angle is 90°.",
+   "4 right angles, 1 full turn."
+  ],
+  "answer": "There are 360 degrees in a full turn.",
+  "pic": {
+   "fp": "1frt9bl",
+   "see": [
+    ["Start with 1 right angle. It is 90°.", {"k": "angle", "parts": [[90, "90°", "o"]], "turn": 360}],
+    ["Turn again: 2 right angles. 90 + 90 = 180°.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"]], "turn": 360}],
+    ["So turn 2 more times, all the way round. Write how many degrees 4 right angles are.", [{"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [90, "90°", "y"]], "turn": 360}, {"k": "eq", "rows": ["4 × 90 = ?"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 360 ÷ 36.",
+  "steps": [
+   "360 is 36 tens.",
+   "Share the 36 tens into 36 equal groups.",
+   "So each group gets 1 ten. 360 ÷ 36 = 10."
+  ],
+  "why": "36 tens shared into 36 groups is 1 ten each.",
+  "say": [
+   "360 is 36 tens.",
+   "1 ten in each group."
+  ],
+  "answer": "360 ÷ 36 = 10.",
+  "pic": {
+   "fp": "392fy4",
+   "see": [
+    ["360 is 36 tens. Draw 36 dots. Each dot is 1 ten.", {"k": "arr", "r": 6, "c": 6, "as": "dot", "top": "36 tens"}],
+    ["Share the 36 tens into 36 equal groups. Color what 1 group gets.", {"k": "arr", "r": 6, "c": 6, "as": "dot", "on": 1, "top": "36 tens"}],
+    ["So write how much is in 1 group.", [{"k": "arr", "r": 6, "c": 6, "as": "dot", "on": 1, "top": "36 tens"}, {"k": "eq", "rows": ["360 ÷ 36 = ?"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 5 out of 20 as a simple fraction.",
+  "steps": [
+   "5 out of 20 is 5/20.",
+   "5 goes into 5 and into 20. Divide the top and the bottom by 5.",
+   "So 5 ÷ 5 = 1 and 20 ÷ 5 = 4. 5/20 = 1/4."
+  ],
+  "why": "20 makes 4 equal groups of 5. We have 1 of the 4 groups.",
+  "say": [
+   "5 out of 20.",
+   "1 group out of 4."
+  ],
+  "answer": "5 out of 20 = 1/4.",
+  "pic": {
+   "fp": "1q2oj2w",
+   "see": [
+    ["Draw 20 dots in rows of 5. Color 5 dots.", {"k": "arr", "r": 4, "c": 5, "on": 5, "as": "dot"}],
+    ["The 5 dots are 1 row. Count the equal rows.", {"k": "arr", "r": 4, "c": 5, "on": 5, "hr": [0], "side": "? rows", "as": "dot"}],
+    ["So write 5/20. Then write 1 row out of all the rows.", [{"k": "arr", "r": 4, "c": 5, "on": 5, "hr": [0], "side": "? rows", "as": "dot"}, {"k": "eq", "rows": ["5/20 = ?/?"]}]]
+   ]
+  },
+  "fill": ["4", "1", "4"]
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 40.",
+  "steps": [
+   "40 is 4 tens.",
+   "9 × 4 tens = 36 tens.",
+   "So 9 × 40 = 360."
+  ],
+  "why": "40 is 10 times as much as 4. The answer is 10 times as much too.",
+  "say": [
+   "40 is 4 tens.",
+   "9 times 4 tens is 36 tens."
+  ],
+  "answer": "9 × 40 = 360.",
+  "pic": {
+   "fp": "9rtwq7",
+   "see": [
+    ["40 is 4 tens. Draw a row of 4 squares. Each square is 1 ten.", {"k": "arr", "r": 9, "c": 4, "top": "4 tens", "as": "sq", "on": 4}],
+    ["Draw 9 rows. 9 × 4 = 36 squares. That is 36 tens.", {"k": "arr", "r": 9, "c": 4, "top": "4 tens", "as": "sq", "side": "9 rows"}],
+    ["So write 36 tens as a number.", [{"k": "arr", "r": 9, "c": 4, "top": "4 tens", "as": "sq", "side": "9 rows"}, {"k": "eq", "rows": ["9 × 40 = 36 tens", "36 tens = ?"]}]]
+   ]
+  },
+  "fill": ["360"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is the football sector 170°?",
+  "steps": [
+   "1 child: 360 ÷ 30 = 12°.",
+   "10 children: 10 × 12 = 120°. 7 children: 7 × 12 = 84°.",
+   "Add the 2 parts. Compare with Bilal's 170°.",
+   "So 17 × 12 = 204. The sector is 204°. Circle False."
+  ],
+  "why": "The full turn is shared by 30 children. Each child gets 12°, not 10°.",
+  "say": [
+   "30 children share 360°.",
+   "1 child is 12°.",
+   "17 groups of 12."
+  ],
+  "answer": "False. 360 ÷ 30 = 12° and 17 × 12° = 204°.",
+  "pic": {
+   "fp": "wwiz8t",
+   "make": [
+    ["Cut a paper circle into 30 equal parts. Each part is 1 child.", {"k": "pie", "pies": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "t": "30 children"}]}],
+    ["Color 15 parts. 15 is half of 30. Half a circle is 180°.", {"k": "pie", "pies": [{"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "t": "30 children"}]}],
+    ["Color 2 more parts: 17 children. Is this more or less than 180°? Can it be 170°?", {"k": "pie", "pies": [{"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "t": "30 children"}]}]
+   ],
+   "see": [
+    ["Draw a bar for the full turn: 360°. Cut it into 30 equal parts, 1 for each child.", {"k": "bar", "rows": [{"lab": "full turn", "n": [30, 12, "", "o"], "top": "360°", "shade": 0}]}],
+    ["1 child is 360 ÷ 30 = 12°.", {"k": "bar", "rows": [{"lab": "full turn", "n": [30, 12, "", "o"], "top": "360°", "shade": 1, "under": [[0, 0, "12°"]]}]}],
+    ["Color 17 children. 10 children are 120°. 7 children are 7 × 12 = 84°.", {"k": "bar", "rows": [{"lab": "full turn", "n": [30, 12, "", "o"], "top": "360°", "shade": 17, "under": [[0, 9, "120°"], [10, 16, "84°"]]}]}],
+    ["Draw Bilal's 170° under it. Is it the same length?", {"k": "bar", "rows": [{"lab": "17 children", "n": [30, 12, "", "o"], "shade": 17, "under": [[0, 9, "120°"], [10, 16, "84°"]]}, {"lab": "Bilal", "parts": [[170, "170°", "p"], [190, "", "w"]]}]}],
+    ["So add the 2 parts. Compare with 170°. Circle True or False.", [{"k": "bar", "rows": [{"lab": "17 children", "n": [30, 12, "", "o"], "shade": 17, "under": [[0, 9, "120°"], [10, 16, "84°"]]}]}, {"k": "eq", "rows": ["120 + 84 = ?"]}]]
+   ]
+  },
+  "fill": ["204"]
+ },
+ "youdo-1": {
+  "goal": "We find: the degrees in a full turn, a half and a fourth.",
+  "steps": [
+   "A full turn is 4 right angles: 4 × 90 = 360°.",
+   "Half of the circle: 360 ÷ 2 = 180°.",
+   "A fourth of the circle: 360 ÷ 4 = 90°.",
+   "So write 360, 180 and 90."
+  ],
+  "why": "A full turn is 360°. Equal parts of the circle share it equally.",
+  "say": [
+   "A full turn is 360°.",
+   "Half is 360 ÷ 2.",
+   "A fourth is 360 ÷ 4."
+  ],
+  "answer": "A full turn is 360°. Half is 180°. A fourth is 90°.",
+  "pic": {
+   "fp": "19e5j92",
+   "make": [
+    ["Cut out a paper circle. Fold it in half.", {"k": "frac", "items": [[2, 2]], "as": "circle"}],
+    ["Fold it in half again. Open it. You see 4 equal parts.", {"k": "frac", "items": [[4, 4]], "as": "circle"}],
+    ["Put the corner of a sheet of paper on 1 part. It fits: 1 right angle.", {"k": "angle", "parts": [[90, "right angle", "o"]], "turn": 360}],
+    ["Count the corners in half the circle. Count the corners in the full circle.", {"k": "angle", "parts": [[90, "", "o"], [90, "", "g"], [90, "", "p"], [90, "", "y"]], "turn": 360}]
+   ],
+   "see": [
+    ["Draw a full turn. It has 4 right angles.", [{"k": "angle", "parts": [[90, "", "o"], [90, "", "g"], [90, "", "p"], [90, "", "y"]], "turn": 360}, {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "", "?"], ["a fourth", "", "?"]]}]],
+    ["Draw half. It has 2 right angles.", [{"k": "angle", "parts": [[90, "", "o"], [90, "", "g"]], "turn": 360}, {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "", "?"]]}]],
+    ["Draw a fourth. It has 1 right angle. How many degrees is a right angle?", [{"k": "angle", "parts": [[90, "", "o"]], "turn": 360}, {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "1", "?"]]}]],
+    ["So multiply each number of right angles by 90. Write the degrees.", {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "1", "?"]]}]
+   ]
+  },
+  "fill": ["360", "180", "90"]
+ },
+ "youdo-4": {
+  "goal": "We find: the angle of the fish sector.",
+  "steps": [
+   "60 people share 360°.",
+   "1 person: 360 ÷ 60 = 6°.",
+   "15 people chose fish. Multiply 6° by 15.",
+   "So 15 × 6 = 90. The angle is 90°. Circle c)."
+  ],
+  "why": "15 is a fourth of 60, and a fourth of a full turn is a right angle.",
+  "say": [
+   "60 people share 360°.",
+   "1 person is 6°.",
+   "15 groups of 6°."
+  ],
+  "answer": "The angle of the fish sector is c) 90°.",
+  "pic": {
+   "fp": "6c3zab",
+   "make": [
+    ["Take 60 counters. They are the 60 people. Take 15 for fish.", {"k": "arr", "r": 4, "c": 15, "on": 15, "as": "dot"}],
+    ["Make rows of 15. How many equal rows? Fish is 1 row out of 4.", {"k": "arr", "r": 4, "c": 15, "rcuts": [1, 2, 3], "hr": [0], "as": "dot"}],
+    ["Fold a paper circle into 4 equal parts. Color 1 part for fish. Look at its corner.", {"k": "pie", "pies": [{"parts": [[15, "fish", "o"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"]], "t": "60 people"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 60 people and 15.", {"k": "story", "nums": ["60 people", "15 chose fish"], "q": "What is the angle of the fish sector?"}],
+    ["All 60 people share the full turn: 360°.", {"k": "tab", "head": ["People", "Degrees"], "rows": [["60", "360°"]]}],
+    ["Find 1 person. Divide by 60: 360 ÷ 60 = 6°.", {"k": "tab", "head": ["People", "Degrees"], "rows": [["60", "360°"], ["1", "6°"]], "side": [[0, 1, "÷ 60"]]}],
+    ["15 people chose fish. Multiply 6° by 15.", {"k": "tab", "head": ["People", "Degrees"], "rows": [["60", "360°"], ["1", "6°"], ["15", "?"]], "side": [[0, 1, "÷ 60"], [1, 2, "× 15"]]}],
+    ["So find 15 × 6. Circle the angle.", [{"k": "eq", "rows": ["15 × 6 = ?"]}, {"k": "cards", "items": ["a) 15°", "b) 60°", "c) 90°", "d) 150°"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the chicken angle and the number of people for fish.",
+  "steps": [
+   "1 person: 360 ÷ 60 = 6°.",
+   "Chicken: 20 people. 20 × 6 = 120°.",
+   "Fish: 96°. Find how many 6s are in 96.",
+   "So 96 ÷ 6 = 16. Chicken is 120°. 16 people chose fish."
+  ],
+  "why": "Each person is 6°. People to degrees: multiply. Degrees to people: divide.",
+  "say": [
+   "1 person is 6°.",
+   "People to degrees: multiply.",
+   "Degrees to people: divide."
+  ],
+  "answer": "Chicken is 120°. Fish is 16 people.",
+  "pic": {
+   "fp": "1o2luu5",
+   "make": [
+    ["Cut a paper circle into 6 equal slices. 60 people: 10 people in each slice.", {"k": "pie", "pies": [{"parts": [[10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"]], "t": "60 people"}]}],
+    ["6 slices make 360°. 1 slice is 360 ÷ 6 = 60°.", {"k": "pie", "pies": [{"parts": [[10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"]], "t": "60 people"}]}],
+    ["Chicken is 20 people. Color 2 slices. Add their degrees.", {"k": "pie", "pies": [{"parts": [[10, "60°", "o"], [10, "60°", "o"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"]], "t": "60 people"}]}],
+    ["Make the fish angle: 96°. 1 slice of 60° fits. 36° is left. Each 6° is 1 person.", {"k": "angle", "parts": [[60, "60°", "o"], [36, "36°", "g"]], "prot": true}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 60 people, 20 and 96°.", {"k": "story", "nums": ["60 people", "20 chose chicken", "fish is 96°"], "q": "What is the chicken angle? How many people chose fish?"}],
+    ["60 people share 360°. 1 person is 360 ÷ 60 = 6°.", {"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"]], "first": true, "side": [[0, 1, "÷ 60"]]}],
+    ["Chicken: 20 people. We know the people. Multiply 6° by 20.", {"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"]], "first": true, "side": [[0, 1, "÷ 60"], [1, 2, "× 20"]]}],
+    ["Fish: 96°. We know the degrees. How many 6s are in 96? 60 is 10 sixes. Then 36 more.", [{"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"], ["Fish", "?", "96°"]], "first": true, "hr": [3]}, {"k": "bar", "rows": [{"top": "96°", "parts": [[60, "60° = 10 people", "o"], [36, "36° = ? people", "g"]]}]}]],
+    ["So multiply for chicken and divide for fish. Write both answers.", [{"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"], ["Fish", "?", "96°"]], "first": true}, {"k": "eq", "rows": ["20 × 6 = ?", "96 ÷ 6 = ?"]}]]
+   ]
+  },
+  "fill": ["120", "16", "120", "16"]
+ },
+ "youdo-7": {
+  "goal": "We find: why Omar's pie chart is wrong.",
+  "steps": [
+   "A full pie chart is 360°.",
+   "Add 3 angles: 100 + 50 + 30 = 180.",
+   "Add the last angle, 170. Compare with 360.",
+   "So 180 + 170 = 350. It is wrong because the angles must add to 360°. 10° is missing."
+  ],
+  "why": "The sectors must fill the full turn with no gap.",
+  "say": [
+   "Add all the angles.",
+   "A full turn is 360°.",
+   "There is a gap."
+  ],
+  "answer": "The angles add to 350°. They must add to 360°.",
+  "pic": {
+   "fp": "1e96kcu",
+   "make": [
+    ["Cut Omar's 4 sectors from paper. Put down 100° first.", {"k": "angle", "parts": [[100, "100°", "o"]], "turn": 360}],
+    ["Put the 50° and 30° sectors next to it.", {"k": "angle", "parts": [[100, "100°", "o"], [50, "50°", "g"], [30, "30°", "p"]], "turn": 360}],
+    ["Put the 170° sector next. Do the sectors fill the circle? Look for a gap.", {"k": "angle", "parts": [[100, "100°", "o"], [50, "50°", "g"], [30, "30°", "p"], [170, "170°", "y"]], "turn": 360}]
+   ],
+   "see": [
+    ["A full pie chart is a full turn: 360°. Draw a bar for it.", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "w"]]}]}],
+    ["Draw Omar's first 3 angles under it: 100 + 50 + 30 = 180°.", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "w"]]}, {"lab": "Omar", "parts": [[100, "100°", "o"], [50, "50°", "g"], [30, "30°", "p"]], "under": [[0, 2, "180°"]]}]}],
+    ["Add the last angle: 170°. Look at the ends. Is there a gap?", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "w"]]}, {"lab": "Omar", "parts": [[100, "100°", "o"], [50, "50°", "g"], [30, "30°", "p"], [170, "170°", "y"]], "under": [[0, 2, "180°"]]}]}],
+    ["So add Omar's angles. Compare with 360°. Write why the chart is wrong.", [{"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "w"]]}, {"lab": "Omar", "parts": [[100, "100°", "o"], [50, "50°", "g"], [30, "30°", "p"], [170, "170°", "y"]], "under": [[0, 2, "180°"]]}]}, {"k": "eq", "rows": ["180 + 170 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction of the 40 children for each fruit.",
+  "steps": [
+   "The whole is 40 children.",
+   "Apple: 10/40. Divide the top and the bottom by 10: 1/4.",
+   "Orange: 15/40. Divide the top and the bottom by 5: 3/8.",
+   "Pear has 10 children too, the same as apple.",
+   "So apple is 10/40 = 1/4, orange is 15/40 = 3/8 and pear is 10/40 = 1/4."
+  ],
+  "why": "Each fraction is the number for one fruit out of all the children.",
+  "say": [
+   "The whole is 40 children.",
+   "Apple is 10 out of 40.",
+   "That is 1 fourth."
+  ],
+  "answer": "Apple 10/40 = 1/4, orange 15/40 = 3/8, pear 10/40 = 1/4.",
+  "pic": {
+   "fp": "1v54sf3",
+   "make": [
+    ["Take 40 cubes, one for each child. Make a train for each fruit: 10, 5, 15 and 10.", {"k": "bar", "rows": [{"lab": "apple", "n": [10, 1, "", "r"]}, {"lab": "banana", "n": [5, 1, "", "y"]}, {"lab": "orange", "n": [15, 1, "", "o"]}, {"lab": "pear", "n": [10, 1, "", "g"]}]}],
+    ["Break the trains into fives. You have 8 equal pieces. Banana is 1 of the 8 pieces: 1/8.", {"k": "bar", "rows": [{"lab": "apple", "n": [2, 5, "5", "r"]}, {"lab": "banana", "n": [1, 5, "5", "y"]}, {"lab": "orange", "n": [3, 5, "5", "o"]}, {"lab": "pear", "n": [2, 5, "5", "g"]}]}],
+    ["Count the pieces for apple, orange and pear. Write each one out of 8 pieces.", {"k": "bar", "rows": [{"lab": "apple", "n": [2, 5, "5", "r"], "under": [[0, 1, "? out of 8"]]}, {"lab": "banana", "n": [1, 5, "5", "y"], "under": [[0, 0, "1 out of 8"]]}, {"lab": "orange", "n": [3, 5, "5", "o"], "under": [[0, 2, "? out of 8"]]}, {"lab": "pear", "n": [2, 5, "5", "g"], "under": [[0, 1, "? out of 8"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. 40 children chose a fruit. The whole is 40.", {"k": "own", "marks": [["ring", 8, 307, 457, 54]]}],
+    ["Look at banana. 5 children out of 40 chose it. Its fraction is 5/40.", {"k": "own", "marks": [["ring", 8, 127, 457, 54]]}],
+    ["Do the same for apple, orange and pear. The bottom number is 40 each time.", {"k": "own", "marks": [["ring", 8, 67, 457, 54], ["ring", 8, 187, 457, 54], ["ring", 8, 247, 457, 54], ["t", 386, 94, "?/40", "r", 22], ["t", 386, 214, "?/40", "r", 22], ["t", 386, 274, "?/40", "r", 22]]}],
+    ["Make the fractions simple. Cut the 40 children into 8 groups of 5. Count groups for each fruit.", [{"k": "own", "marks": [["t", 386, 94, "?/40", "r", 22], ["t", 386, 214, "?/40", "r", 22], ["t", 386, 274, "?/40", "r", 22]], "crop": [0, 60, 473, 248], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "apple", "r"], [5, "banana", "y"], [15, "orange", "o"], [10, "pear", "g"]], "top": "40 children"}, {"parts": [[5, "5", "r"], [5, "5", "r"], [5, "5", "y"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "g"], [5, "5", "g"]], "lab": ""}]}]],
+    ["So write the 3 fractions in the table. Make each one simple.", {"k": "own", "marks": [["t", 386, 94, "?/40", "r", 22], ["t", 386, 214, "?/40", "r", 22], ["t", 386, 274, "?/40", "r", 22]]}]
+   ]
+  },
+  "fill": ["10", "15", "10"]
+ }
+}

@@ -1,0 +1,530 @@
+{
+ "warm-0": {
+  "goal": "We find: 2 + 2 = ?",
+  "steps": [
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "say": [
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: 6 − 1 = ?",
+  "steps": [
+   "Count the balls: 6.",
+   "Cross out 1.",
+   "Count the balls left: 1, 2, 3, 4, 5.",
+   "So 6 − 1 = 5."
+  ],
+  "why": "6 take away 1 leaves 5.",
+  "say": [
+   "6 take away 1.",
+   "Count the balls left.",
+   "6 − 1 = 5."
+  ],
+  "answer": "6 − 1 = 5."
+ },
+ "pre-0": {
+  "goal": "We decide: which one is heavy?",
+  "steps": [
+   "Think: which one is hard to lift?",
+   "A melon is hard to lift. A paper clip is easy.",
+   "So circle A, the melon. It is heavy."
+  ],
+  "why": "Heavy is hard to lift.",
+  "say": [
+   "Heavy is hard to lift.",
+   "A, the melon, is heavy."
+  ],
+  "answer": "A, the melon, is heavy."
+ },
+ "pre-2": {
+  "goal": "We decide: which one is light?",
+  "steps": [
+   "Think: which one is easy to lift?",
+   "A pencil is easy to lift.",
+   "So circle B, the pencil. It is light."
+  ],
+  "why": "Light is easy to lift.",
+  "say": [
+   "Light is easy to lift.",
+   "B, the pencil, is light."
+  ],
+  "answer": "B, the pencil, is light."
+ },
+ "ido-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The apple side is down.",
+   "The sweet side is up.",
+   "So circle the apple. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The apple is heavier."
+  ],
+  "answer": "The apple is heavier."
+ },
+ "ido-1": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The pencil side is up.",
+   "The book side is down.",
+   "So circle the pencil. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The side that goes up is lighter.",
+   "The pencil is lighter."
+  ],
+  "answer": "The pencil is lighter."
+ },
+ "wedo-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "The can side is up.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "youdo-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The book side is down.",
+   "The clip side is up.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier."
+ },
+ "youdo-1": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The spoon side is up.",
+   "The bucket side is down.",
+   "So circle the spoon. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The side that goes up is lighter.",
+   "The spoon is lighter."
+  ],
+  "answer": "The spoon is lighter."
+ },
+ "youdo-3": {
+  "goal": "We decide: is the car heavier or lighter than the ball?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The car side is down.",
+   "The ball side is up.",
+   "So circle heavier. The car is heavier than the ball."
+  ],
+  "why": "Down is heavier. Up is lighter.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The car is heavier than the ball."
+  ],
+  "answer": "The car is heavier than the ball."
+ },
+ "exit-0": {
+  "goal": "We decide: is the bucket heavier or lighter than the ball?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The bucket side is down.",
+   "The ball side is up.",
+   "So circle heavier. The bucket is heavier than the ball."
+  ],
+  "why": "Down is heavier. Up is lighter.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The bucket is heavier than the ball."
+  ],
+  "answer": "The bucket is heavier than the ball.",
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [-1, -1, -1, -1]
+ },
+ "ido-2": {
+  "goal": "We decide: are the two sides the same or not the same?",
+  "steps": [
+   "Look at the scale. Is a side down? No.",
+   "The scale is level.",
+   "Level means both sides have the same mass.",
+   "So circle the same."
+  ],
+  "why": "Level means the same mass.",
+  "say": [
+   "Level means the same mass.",
+   "The two sides are the same."
+  ],
+  "answer": "The two sides are the same.",
+  "pic": {
+   "fp": "pquoyh",
+   "make": [
+    ["Put 2 cubes on one side of a real scale. It goes down.", {"k": "own", "crop": [-4, 70, 368, 184], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M146,245 H214 L189,153 H171 Z", "k"], ["line", 75, 175, 285, 131, "k"], ["line", 4, 188, 147, 188, "k"], ["line", 213, 144, 356, 144, "k"], ["line", 75, 175, 75, 188, "k"], ["line", 285, 131, 285, 144, "k"], ["fill", 44.10000000000001, 155, 31.3, 31, "w"], ["fill", 44.10000000000001, 155, 31.3, 31, "r"], ["fill", 44.10000000000001, 155, 31.3, 31, "r"], ["path", "M44.10000000000001,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 75.4, 155, 31.3, 31, "w"], ["fill", 75.4, 155, 31.3, 31, "r"], ["fill", 75.4, 155, 31.3, 31, "r"], ["path", "M75.4,155 h31.3 v31 h-31.3 Z", "k"]]}],
+    ["Put 2 cubes on the other side. Look at the sides now.", {"k": "own"}],
+    ["Add 1 more cube to one side. Is it still level?", {"k": "own", "crop": [-4, 70, 368, 184], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M146,245 H214 L189,153 H171 Z", "k"], ["line", 75, 175, 285, 131, "k"], ["line", 4, 188, 147, 188, "k"], ["line", 213, 144, 356, 144, "k"], ["line", 75, 175, 75, 188, "k"], ["line", 285, 131, 285, 144, "k"], ["fill", 28.450000000000003, 155, 31.3, 31, "w"], ["fill", 28.450000000000003, 155, 31.3, 31, "r"], ["fill", 28.450000000000003, 155, 31.3, 31, "r"], ["path", "M28.450000000000003,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 59.75, 155, 31.3, 31, "w"], ["fill", 59.75, 155, 31.3, 31, "r"], ["fill", 59.75, 155, 31.3, 31, "r"], ["path", "M59.75,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 91.05000000000001, 155, 31.3, 31, "w"], ["fill", 91.05000000000001, 155, 31.3, 31, "r"], ["fill", 91.05000000000001, 155, 31.3, 31, "r"], ["path", "M91.05000000000001,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 253.3, 111, 31.3, 31, "w"], ["fill", 253.3, 111, 31.3, 31, "r"], ["fill", 253.3, 111, 31.3, 31, "r"], ["path", "M253.3,111 h31.3 v31 h-31.3 Z", "k"], ["fill", 284.6, 111, 31.3, 31, "w"], ["fill", 284.6, 111, 31.3, 31, "r"], ["fill", 284.6, 111, 31.3, 31, "r"], ["path", "M284.6,111 h31.3 v31 h-31.3 Z", "k"]]}],
+    ["Take that cube off. Look again. Is a side down?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the scale. Point to the 2 cubes on each side.", {"k": "own"}],
+    ["Put your finger on the line. Is one side lower?", {"k": "own", "marks": [["line", -2, 184, 362, 184, "b"]]}],
+    ["This other scale is not level. Is our scale like this?", [{"k": "own", "h": 170}, {"k": "own", "crop": [-4, 70, 368, 184], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M146,245 H214 L189,153 H171 Z", "k"], ["line", 75, 175, 285, 131, "k"], ["line", 4, 188, 147, 188, "k"], ["line", 213, 144, 356, 144, "k"], ["line", 75, 175, 75, 188, "k"], ["line", 285, 131, 285, 144, "k"], ["fill", 28.450000000000003, 155, 31.3, 31, "w"], ["fill", 28.450000000000003, 155, 31.3, 31, "r"], ["fill", 28.450000000000003, 155, 31.3, 31, "r"], ["path", "M28.450000000000003,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 59.75, 155, 31.3, 31, "w"], ["fill", 59.75, 155, 31.3, 31, "r"], ["fill", 59.75, 155, 31.3, 31, "r"], ["path", "M59.75,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 91.05000000000001, 155, 31.3, 31, "w"], ["fill", 91.05000000000001, 155, 31.3, 31, "r"], ["fill", 91.05000000000001, 155, 31.3, 31, "r"], ["path", "M91.05000000000001,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 253.3, 111, 31.3, 31, "w"], ["fill", 253.3, 111, 31.3, 31, "r"], ["fill", 253.3, 111, 31.3, 31, "r"], ["path", "M253.3,111 h31.3 v31 h-31.3 Z", "k"], ["fill", 284.6, 111, 31.3, 31, "w"], ["fill", 284.6, 111, 31.3, 31, "r"], ["fill", 284.6, 111, 31.3, 31, "r"], ["path", "M284.6,111 h31.3 v31 h-31.3 Z", "k"], ["t", 150, 100, "not level", "k", 26]]}]],
+    ["So circle the words for our scale.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["the same", "not the same"]]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Majid right that the balloon is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The can side went down.",
+   "The balloon side is up.",
+   "So circle False. The can is heavier, even though the balloon is bigger."
+  ],
+  "why": "Bigger is not always heavier. The can side went down.",
+  "say": [
+   "Bigger is not always heavier.",
+   "The can side went down."
+  ],
+  "answer": "False. The can side went down, so the can is heavier.",
+  "pic": {
+   "fp": "1051o8u",
+   "make": [
+    ["Hold a balloon in one hand. Hold a full can in the other.", {"k": "own", "marks": [["fill", 102, 60, 161, 190, "w"], ["fill", -5, 139.5, 175, 120, "w"], ["fill", 200, 183.5, 165, 110, "w"], ["fill", 82, 124, 24, 18, "w"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 144, "k"], ["line", 180, 150, 272.6, 188, "k"], ["line", 53.400000000000006, 144, 97.4, 144, "k"], ["line", 262.6, 188, 306.6, 188, "k"]]}],
+    ["Which hand feels pulled down?", {"k": "own", "marks": [["fill", 102, 60, 161, 190, "w"], ["fill", -5, 139.5, 175, 120, "w"], ["fill", 200, 183.5, 165, 110, "w"], ["fill", 82, 124, 24, 18, "w"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 144, "k"], ["line", 180, 150, 272.6, 188, "k"], ["line", 53.400000000000006, 144, 97.4, 144, "k"], ["line", 262.6, 188, 306.6, 188, "k"]]}],
+    ["Put both on a real scale. Which side goes down?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the scale. Point to the balloon. Point to the can.", {"k": "own"}],
+    ["Majid says the balloon is heavier. Look at its side. Is it down?", [{"k": "own", "marks": [["ring", 38, 60, 76, 92]]}, {"k": "gk", "p": [["t", "Majid: the balloon is heavier.", "k", 30]]}]],
+    ["The can side is down. The balloon side is up.", {"k": "own", "crop": [-30, 40, 420, 240], "marks": [["arrow", 18, 203, 18, 165, "g"], ["t", 18, 219, "up", "g", 22], ["arrow", 342, 205, 342, 243, "r"], ["t", 342, 259, "down", "r", 22]]}],
+    ["Down means heavier. Up means lighter.", [{"k": "own", "crop": [-30, 40, 420, 240], "h": 190, "marks": [["arrow", 18, 203, 18, 165, "g"], ["t", 18, 219, "up", "g", 22], ["arrow", 342, 205, 342, 243, "r"], ["t", 342, 259, "down", "r", 22]]}, {"k": "own", "crop": [0, 8, 350, 74], "marks": [["fill", -50, -50, 800, 500, "w"], ["arrow", 40, 70, 40, 20, "g"], ["t", 110, 45, "lighter", "g", 28], ["arrow", 200, 20, 200, 70, "r"], ["t", 275, 45, "heavier", "r", 28]]}]],
+    ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "Majid: the balloon is heavier.", "k", 30], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Majid right that the ball is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The ball is higher. Its side is up.",
+   "Up is lighter.",
+   "So circle False. The ball is lighter."
+  ],
+  "why": "The side that goes up is lighter.",
+  "say": [
+   "The side that goes up is lighter.",
+   "The ball is lighter."
+  ],
+  "answer": "False. The ball is higher, so it is lighter.",
+  "pic": {
+   "fp": "ij7te2",
+   "make": [
+    ["Hold a bottle of water in one hand. Hold a ball in the other.", {"k": "own", "marks": [["fill", 100, 60, 149, 190, "w"], ["fill", -5, 183.5, 175, 120, "w"], ["fill", 200, 139.5, 165, 110, "w"], ["fill", 98, 140, 12, 46, "w"], ["fill", 240, 134.6, 80, 8, "w"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 188, "k"], ["line", 180, 150, 272.6, 144, "k"], ["line", 53.400000000000006, 188, 97.4, 188, "k"], ["line", 262.6, 144, 306.6, 144, "k"]]}],
+    ["Which hand feels pulled down?", {"k": "own", "marks": [["fill", 100, 60, 149, 190, "w"], ["fill", -5, 183.5, 175, 120, "w"], ["fill", 200, 139.5, 165, 110, "w"], ["fill", 98, 140, 12, 46, "w"], ["fill", 240, 134.6, 80, 8, "w"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 188, "k"], ["line", 180, 150, 272.6, 144, "k"], ["line", 53.400000000000006, 188, 97.4, 188, "k"], ["line", 262.6, 144, 306.6, 144, "k"]]}],
+    ["Put both on a real scale. Which side goes down?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the scale. Point to the ball. Point to the bottle.", {"k": "own"}],
+    ["Majid says the ball is heavier. Look at its side. Is it down?", [{"k": "own", "marks": [["ring", 246, 60, 77, 78]]}, {"k": "gk", "p": [["t", "Majid: the ball is heavier.", "k", 30]]}]],
+    ["The bottle side is down. The ball side is up.", {"k": "own", "crop": [-30, 40, 420, 240], "marks": [["arrow", 14, 205, 14, 243, "r"], ["t", 14, 259, "down", "r", 22], ["arrow", 342, 203, 342, 165, "g"], ["t", 342, 219, "up", "g", 22]]}],
+    ["Down means heavier. Up means lighter.", [{"k": "own", "crop": [-30, 40, 420, 240], "h": 190, "marks": [["arrow", 14, 205, 14, 243, "r"], ["t", 14, 259, "down", "r", 22], ["arrow", 342, 203, 342, 165, "g"], ["t", 342, 219, "up", "g", 22]]}, {"k": "own", "crop": [0, 8, 350, 74], "marks": [["fill", -50, -50, 800, 500, "w"], ["arrow", 40, 70, 40, 20, "g"], ["t", 110, 45, "lighter", "g", 28], ["arrow", 200, 20, 200, 70, "r"], ["t", 275, 45, "heavier", "r", 28]]}]],
+    ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "Majid: the ball is heavier.", "k", 30], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: all the words for the car.",
+  "steps": [
+   "Think of a real car.",
+   "Is it heavy? Yes.",
+   "Is it large? Yes.",
+   "So circle heavy and large."
+  ],
+  "why": "A real car is heavy and large. We can circle 2 words.",
+  "say": [
+   "I can circle 2 words.",
+   "The car is heavy and large."
+  ],
+  "answer": "The car is heavy and large.",
+  "pic": {
+   "fp": "1mzjlot",
+   "make": [
+    ["Look at a toy car. Think of a real car.", {"k": "own"}],
+    ["Stand next to a real car. Could you lift it?", {"k": "own", "crop": [0, 50, 220, 116], "marks": [["path", "M178,90 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 186, 98, 186, 120, "k"], ["line", 186, 120, 179, 138, "k"], ["line", 186, 120, 193, 138, "k"], ["line", 186, 104, 175, 113, "k"], ["line", 186, 104, 197, 113, "k"], ["t", 186, 151, "you", "k", 24]]}],
+    ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]
+   ],
+   "see": [
+    ["Look at the car. Think of a real car.", {"k": "own"}],
+    ["Think: a real car and you on a big scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "car", "you", -1], ["opt", ["heavy", "light"]]]}]],
+    ["Look at you next to a real car. Is the car large or small?", [{"k": "own", "crop": [0, 50, 220, 116], "marks": [["path", "M178,90 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 186, 98, 186, 120, "k"], ["line", 186, 120, 179, 138, "k"], ["line", 186, 120, 193, 138, "k"], ["line", 186, 104, 175, 113, "k"], ["line", 186, 104, 197, 113, "k"], ["t", 186, 151, "you", "k", 24]]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
+    ["So circle all the words for the car.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: are the two sides the same or not the same?",
+  "steps": [
+   "Look at the scale. Is a side down? No.",
+   "The scale is level.",
+   "Level means both sides have the same mass.",
+   "So circle the same."
+  ],
+  "why": "Level means the same mass.",
+  "say": [
+   "Level means the same mass.",
+   "The two sides are the same."
+  ],
+  "answer": "The two sides are the same.",
+  "pic": {
+   "fp": "pquoyh",
+   "make": [
+    ["Put 3 cubes on one side of a real scale. It goes down.", {"k": "own", "crop": [-4, 70, 368, 184], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M146,245 H214 L189,153 H171 Z", "k"], ["line", 75, 175, 285, 131, "k"], ["line", 4, 188, 147, 188, "k"], ["line", 213, 144, 356, 144, "k"], ["line", 75, 175, 75, 188, "k"], ["line", 285, 131, 285, 144, "k"], ["fill", 28.450000000000003, 155, 31.3, 31, "w"], ["fill", 28.450000000000003, 155, 31.3, 31, "r"], ["fill", 28.450000000000003, 155, 31.3, 31, "r"], ["path", "M28.450000000000003,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 59.75, 155, 31.3, 31, "w"], ["fill", 59.75, 155, 31.3, 31, "r"], ["fill", 59.75, 155, 31.3, 31, "r"], ["path", "M59.75,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 91.05000000000001, 155, 31.3, 31, "w"], ["fill", 91.05000000000001, 155, 31.3, 31, "r"], ["fill", 91.05000000000001, 155, 31.3, 31, "r"], ["path", "M91.05000000000001,155 h31.3 v31 h-31.3 Z", "k"]]}],
+    ["Put 3 cubes on the other side. Look at the sides now.", {"k": "own"}],
+    ["Add 1 more cube to one side. Is it still level?", {"k": "own", "crop": [-4, 70, 368, 184], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M146,245 H214 L189,153 H171 Z", "k"], ["line", 75, 175, 285, 131, "k"], ["line", 4, 188, 147, 188, "k"], ["line", 213, 144, 356, 144, "k"], ["line", 75, 175, 75, 188, "k"], ["line", 285, 131, 285, 144, "k"], ["fill", 12.800000000000004, 155, 31.3, 31, "w"], ["fill", 12.800000000000004, 155, 31.3, 31, "r"], ["fill", 12.800000000000004, 155, 31.3, 31, "r"], ["path", "M12.800000000000004,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 44.10000000000001, 155, 31.3, 31, "w"], ["fill", 44.10000000000001, 155, 31.3, 31, "r"], ["fill", 44.10000000000001, 155, 31.3, 31, "r"], ["path", "M44.10000000000001,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 75.4, 155, 31.3, 31, "w"], ["fill", 75.4, 155, 31.3, 31, "r"], ["fill", 75.4, 155, 31.3, 31, "r"], ["path", "M75.4,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 106.70000000000002, 155, 31.3, 31, "w"], ["fill", 106.70000000000002, 155, 31.3, 31, "r"], ["fill", 106.70000000000002, 155, 31.3, 31, "r"], ["path", "M106.70000000000002,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 237.65000000000003, 111, 31.3, 31, "w"], ["fill", 237.65000000000003, 111, 31.3, 31, "r"], ["fill", 237.65000000000003, 111, 31.3, 31, "r"], ["path", "M237.65000000000003,111 h31.3 v31 h-31.3 Z", "k"], ["fill", 268.95000000000005, 111, 31.3, 31, "w"], ["fill", 268.95000000000005, 111, 31.3, 31, "r"], ["fill", 268.95000000000005, 111, 31.3, 31, "r"], ["path", "M268.95000000000005,111 h31.3 v31 h-31.3 Z", "k"], ["fill", 300.25000000000006, 111, 31.3, 31, "w"], ["fill", 300.25000000000006, 111, 31.3, 31, "r"], ["fill", 300.25000000000006, 111, 31.3, 31, "r"], ["path", "M300.25000000000006,111 h31.3 v31 h-31.3 Z", "k"]]}],
+    ["Take that cube off. Look again. Is a side down?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the scale. Point to the 3 cubes on each side.", {"k": "own"}],
+    ["Put your finger on the line. Is one side lower?", {"k": "own", "marks": [["line", -2, 184, 362, 184, "b"]]}],
+    ["This other scale is not level. Is our scale like this?", [{"k": "own", "h": 170}, {"k": "own", "crop": [-4, 70, 368, 184], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M146,245 H214 L189,153 H171 Z", "k"], ["line", 75, 175, 285, 131, "k"], ["line", 4, 188, 147, 188, "k"], ["line", 213, 144, 356, 144, "k"], ["line", 75, 175, 75, 188, "k"], ["line", 285, 131, 285, 144, "k"], ["fill", 12.800000000000004, 155, 31.3, 31, "w"], ["fill", 12.800000000000004, 155, 31.3, 31, "r"], ["fill", 12.800000000000004, 155, 31.3, 31, "r"], ["path", "M12.800000000000004,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 44.10000000000001, 155, 31.3, 31, "w"], ["fill", 44.10000000000001, 155, 31.3, 31, "r"], ["fill", 44.10000000000001, 155, 31.3, 31, "r"], ["path", "M44.10000000000001,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 75.4, 155, 31.3, 31, "w"], ["fill", 75.4, 155, 31.3, 31, "r"], ["fill", 75.4, 155, 31.3, 31, "r"], ["path", "M75.4,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 106.70000000000002, 155, 31.3, 31, "w"], ["fill", 106.70000000000002, 155, 31.3, 31, "r"], ["fill", 106.70000000000002, 155, 31.3, 31, "r"], ["path", "M106.70000000000002,155 h31.3 v31 h-31.3 Z", "k"], ["fill", 237.65000000000003, 111, 31.3, 31, "w"], ["fill", 237.65000000000003, 111, 31.3, 31, "r"], ["fill", 237.65000000000003, 111, 31.3, 31, "r"], ["path", "M237.65000000000003,111 h31.3 v31 h-31.3 Z", "k"], ["fill", 268.95000000000005, 111, 31.3, 31, "w"], ["fill", 268.95000000000005, 111, 31.3, 31, "r"], ["fill", 268.95000000000005, 111, 31.3, 31, "r"], ["path", "M268.95000000000005,111 h31.3 v31 h-31.3 Z", "k"], ["fill", 300.25000000000006, 111, 31.3, 31, "w"], ["fill", 300.25000000000006, 111, 31.3, 31, "r"], ["fill", 300.25000000000006, 111, 31.3, 31, "r"], ["path", "M300.25000000000006,111 h31.3 v31 h-31.3 Z", "k"], ["t", 150, 100, "not level", "k", 26]]}]],
+    ["So circle the words for our scale.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["the same", "not the same"]]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which picture shows the ball lighter than the bottle?",
+  "steps": [
+   "The lighter side goes up.",
+   "The ball is lighter, so its side must be up.",
+   "In A, the ball side is up.",
+   "So circle A."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "Circle A."
+  ],
+  "answer": "A shows this: the ball side is up.",
+  "pic": {
+   "fp": "fzoetm",
+   "make": [
+    ["Hold a ball in one hand. Hold a bottle of water in the other.", {"k": "own", "crop": [0, 55, 360, 190], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M49,118 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0", "o"], ["path", "M49,118 Q75,102 101,118", "o"], ["path", "M277,72 h16 v12 h-16 Z M277,84 v8 c-12,4 -12,10 -12,16 v36 h40 v-36 c0,-6 0,-12 -12,-16 v-8", "b"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 146, "k"], ["line", 180, 150, 272.6, 146, "k"], ["line", 53.400000000000006, 146, 97.4, 146, "k"], ["line", 262.6, 146, 306.6, 146, "k"]]}],
+    ["Heavier goes down. Lighter goes up. Move your arms to show it.", [{"k": "own", "crop": [0, 55, 360, 190], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M49,118 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0", "o"], ["path", "M49,118 Q75,102 101,118", "o"], ["path", "M277,72 h16 v12 h-16 Z M277,84 v8 c-12,4 -12,10 -12,16 v36 h40 v-36 c0,-6 0,-12 -12,-16 v-8", "b"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 146, "k"], ["line", 180, 150, 272.6, 146, "k"], ["line", 53.400000000000006, 146, 97.4, 146, "k"], ["line", 262.6, 146, 306.6, 146, "k"]]}, {"k": "own", "crop": [0, 8, 350, 74], "marks": [["fill", -50, -50, 800, 500, "w"], ["arrow", 40, 70, 40, 20, "g"], ["t", 110, 45, "lighter", "g", 28], ["arrow", 200, 20, 200, 70, "r"], ["t", 275, 45, "heavier", "r", 28]]}]],
+    ["Stay like this. Do you look like A or B?", {"k": "own", "crop": [-6, 30, 610, 242]}]
+   ],
+   "see": [
+    ["Look at A and B. Point to the ball in each picture.", {"k": "own", "crop": [-6, 30, 610, 242]}],
+    ["The ball is lighter. Lighter goes up.", [{"k": "own", "crop": [-6, 30, 610, 242], "h": 190}, {"k": "own", "crop": [0, 8, 350, 74], "marks": [["fill", -50, -50, 800, 500, "w"], ["arrow", 40, 70, 40, 20, "g"], ["t", 110, 45, "lighter", "g", 28], ["arrow", 200, 20, 200, 70, "r"], ["t", 275, 45, "heavier", "r", 28]]}]],
+    ["Look at A. Is the ball side up or down?", {"k": "own", "crop": [-6, 30, 610, 242], "marks": [["path", "M0,38 H290 V272 H0 Z", "b"]]}],
+    ["Look at B. Is the ball side up or down?", {"k": "own", "crop": [-6, 30, 610, 242], "marks": [["path", "M310,38 H600 V272 H310 Z", "b"]]}],
+    ["So circle the picture that shows a lighter ball.", {"k": "own", "crop": [-6, 30, 610, 242]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is Majid right that the bag is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The can side went down.",
+   "The bag side is up.",
+   "So circle False. The can is heavier, even though the bag is bigger."
+  ],
+  "why": "Bigger is not always heavier. The can side went down.",
+  "say": [
+   "Bigger is not always heavier.",
+   "The can side went down."
+  ],
+  "answer": "False. The can side went down, so the can is heavier.",
+  "pic": {
+   "fp": "1mkbo6y",
+   "make": [
+    ["Hold a big, empty bag in one hand. Hold a full can in the other.", {"k": "own", "marks": [["fill", 108, 60, 155, 190, "w"], ["fill", -5, 143, 175, 120, "w"], ["fill", 200, 183.5, 165, 110, "w"], ["fill", -5, 137, 49, 12, "w"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 144, "k"], ["line", 180, 150, 272.6, 188, "k"], ["line", 53.400000000000006, 144, 97.4, 144, "k"], ["line", 262.6, 188, 306.6, 188, "k"]]}],
+    ["Which hand feels pulled down?", {"k": "own", "marks": [["fill", 108, 60, 155, 190, "w"], ["fill", -5, 143, 175, 120, "w"], ["fill", 200, 183.5, 165, 110, "w"], ["fill", -5, 137, 49, 12, "w"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 144, "k"], ["line", 180, 150, 272.6, 188, "k"], ["line", 53.400000000000006, 144, 97.4, 144, "k"], ["line", 262.6, 188, 306.6, 188, "k"]]}],
+    ["Put both on a real scale. Which side goes down?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the scale. Point to the bag. Point to the can.", {"k": "own"}],
+    ["Majid says the bag is heavier. Look at its side. Is it down?", [{"k": "own", "marks": [["ring", 36, 56, 80, 90]]}, {"k": "gk", "p": [["t", "Majid: the bag is heavier.", "k", 30]]}]],
+    ["The can side is down. The bag side is up.", {"k": "own", "crop": [-30, 40, 420, 240], "marks": [["arrow", 18, 203, 18, 165, "g"], ["t", 18, 219, "up", "g", 22], ["arrow", 342, 205, 342, 243, "r"], ["t", 342, 259, "down", "r", 22]]}],
+    ["Down means heavier. Up means lighter.", [{"k": "own", "crop": [-30, 40, 420, 240], "h": 190, "marks": [["arrow", 18, 203, 18, 165, "g"], ["t", 18, 219, "up", "g", 22], ["arrow", 342, 205, 342, 243, "r"], ["t", 342, 259, "down", "r", 22]]}, {"k": "own", "crop": [0, 8, 350, 74], "marks": [["fill", -50, -50, 800, 500, "w"], ["arrow", 40, 70, 40, 20, "g"], ["t", 110, 45, "lighter", "g", 28], ["arrow", 200, 20, 200, 70, "r"], ["t", 275, 45, "heavier", "r", 28]]}]],
+    ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "Majid: the bag is heavier.", "k", 30], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: all the words for the paper clip.",
+  "steps": [
+   "Think of a real paper clip.",
+   "Is it light? Yes.",
+   "Is it small? Yes.",
+   "So circle light and small."
+  ],
+  "why": "A paper clip is light and small. We can circle 2 words.",
+  "say": [
+   "I can circle 2 words.",
+   "The paper clip is light and small."
+  ],
+  "answer": "The paper clip is light and small.",
+  "pic": {
+   "fp": "jg36wn",
+   "make": [
+    ["Lift a real paper clip with 1 finger. Is it easy?", {"k": "own"}],
+    ["Put a pencil next to the clip.", {"k": "own", "crop": [0, 24, 470, 146], "marks": [["path", "M30,138 H420 L450,150 L420,162 H30 Z M420,138 V162 M50,138 V162", "o"], ["t", 235, 151, "pencil", "k", 30]]}],
+    ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]
+   ],
+   "see": [
+    ["Look at the paper clip. Think of a real one.", {"k": "own"}],
+    ["Think: a paper clip and a pencil on a scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "paper clip", "pencil", 1], ["opt", ["heavy", "light"]]]}]],
+    ["Look at the clip next to a pencil. Is the clip large or small?", [{"k": "own", "crop": [0, 24, 470, 146], "marks": [["path", "M30,138 H420 L450,150 L420,162 H30 Z M420,138 V162 M50,138 V162", "o"], ["t", 235, 151, "pencil", "k", 30]]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
+    ["So circle all the words for the paper clip.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which picture is right for a book and a pencil?",
+  "steps": [
+   "A book is heavier than a pencil.",
+   "The heavier side goes down.",
+   "In A, the book side is down.",
+   "So circle A."
+  ],
+  "why": "A book is heavier than a pencil, so the book side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "Circle A."
+  ],
+  "answer": "A is right: the heavier book goes down.",
+  "pic": {
+   "fp": "1lv5wox",
+   "make": [
+    ["Hold a real book in one hand. Hold a pencil in the other.", {"k": "own", "crop": [0, 55, 360, 190], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M50,82 h50 v62 h-50 Z M60,82 v62 M70,96 h22 v10 h-22 Z", "b"], ["path", "M252,128 h52 l18,8 l-18,8 h-52 Z M304,128 v16", "o"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 146, "k"], ["line", 180, 150, 272.6, 146, "k"], ["line", 53.400000000000006, 146, 97.4, 146, "k"], ["line", 262.6, 146, 306.6, 146, "k"]]}],
+    ["Which hand feels pulled down? Show it with your arms.", [{"k": "own", "crop": [0, 55, 360, 190], "marks": [["fill", -50, -50, 800, 500, "w"], ["path", "M50,82 h50 v62 h-50 Z M60,82 v62 M70,96 h22 v10 h-22 Z", "b"], ["path", "M252,128 h52 l18,8 l-18,8 h-52 Z M304,128 v16", "o"], ["path", "M163,116 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0", "k"], ["line", 180, 133, 180, 195, "k"], ["line", 180, 195, 160, 238, "k"], ["line", 180, 195, 200, 238, "k"], ["line", 180, 150, 87.4, 146, "k"], ["line", 180, 150, 272.6, 146, "k"], ["line", 53.400000000000006, 146, 97.4, 146, "k"], ["line", 262.6, 146, 306.6, 146, "k"]]}, {"k": "own", "crop": [0, 8, 350, 74], "marks": [["fill", -50, -50, 800, 500, "w"], ["arrow", 40, 70, 40, 20, "g"], ["t", 110, 45, "lighter", "g", 28], ["arrow", 200, 20, 200, 70, "r"], ["t", 275, 45, "heavier", "r", 28]]}]],
+    ["Put both on a real scale. Does it look like A or B?", {"k": "own", "crop": [-6, 30, 610, 242]}]
+   ],
+   "see": [
+    ["Look at A and B. Point to the book. Point to the pencil.", {"k": "own", "crop": [-6, 30, 610, 242]}],
+    ["Think: which is heavier? The heavier side goes down.", [{"k": "own", "crop": [-6, 30, 610, 242], "h": 190}, {"k": "own", "crop": [0, 8, 350, 74], "marks": [["fill", -50, -50, 800, 500, "w"], ["arrow", 40, 70, 40, 20, "g"], ["t", 110, 45, "lighter", "g", 28], ["arrow", 200, 20, 200, 70, "r"], ["t", 275, 45, "heavier", "r", 28]]}]],
+    ["Look at A. Which side is down?", {"k": "own", "crop": [-6, 30, 610, 242], "marks": [["path", "M0,38 H290 V272 H0 Z", "b"]]}],
+    ["Look at B. Which side is down?", {"k": "own", "crop": [-6, 30, 610, 242], "marks": [["path", "M310,38 H600 V272 H310 Z", "b"]]}],
+    ["So circle the picture that is right.", {"k": "own", "crop": [-6, 30, 610, 242]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: all the words for the melon.",
+  "steps": [
+   "Think of a real melon.",
+   "Is it heavy? Yes.",
+   "Is it large? Yes.",
+   "So circle heavy and large."
+  ],
+  "why": "A melon is heavy and large. We can circle 2 words.",
+  "say": [
+   "I can circle 2 words.",
+   "The melon is heavy and large."
+  ],
+  "answer": "The melon is heavy and large.",
+  "pic": {
+   "fp": "lj42w7",
+   "make": [
+    ["Lift a real melon with 2 hands. Is it easy?", {"k": "own"}],
+    ["Put an apple next to the melon.", {"k": "own", "crop": [-4, 0, 220, 132], "marks": [["path", "M158,86 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "r"], ["path", "M176,68 q0,-8 6,-11", "k"], ["t", 176, 122, "apple", "k", 24]]}],
+    ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]
+   ],
+   "see": [
+    ["Look at the melon. Think of a real one.", {"k": "own"}],
+    ["Think: a melon and an apple on a scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "melon", "apple", -1], ["opt", ["heavy", "light"]]]}]],
+    ["Look at the melon next to an apple. Is the melon large or small?", [{"k": "own", "crop": [-4, 0, 220, 132], "marks": [["path", "M158,86 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "r"], ["path", "M176,68 q0,-8 6,-11", "k"], ["t", 176, 122, "apple", "k", 24]]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
+    ["So circle all the words for the melon.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the difference between 7 and 4.",
+  "steps": [
+   "Draw a row of 7 cubes. Draw a row of 4 cubes under it.",
+   "Match them 1 to 1.",
+   "How many have no match?",
+   "So the difference is 3."
+  ],
+  "why": "The cubes with no match show how many more 7 is than 4.",
+  "say": [
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference is 3."
+ },
+ "warm-1": {
+  "goal": "We find: the number after 49.",
+  "steps": [
+   "Say 47, 48, 49.",
+   "49 is 4 tens and 9 ones.",
+   "1 more one makes a new ten: 5 tens.",
+   "So the next number is 50."
+  ],
+  "why": "After 9 ones, 1 more makes a new ten.",
+  "say": [
+   "47, 48, 49 ...",
+   "1 more than 49.",
+   "The next number is 50."
+  ],
+  "answer": "The next number is 50.",
+  "pic": {
+   "fp": "k9feyv",
+   "see": [
+    ["Point to 47, 48, 49. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
+    ["49 is 4 tens and 9 ones. Put 1 more.", [{"k": "own", "crop": [0, -42, 264, 112], "h": 150, "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1]}]]}]],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+   ]
+  },
+  "box": ["50"]
+ },
+ "pre-1": {
+  "goal": "We find: which row has more.",
+  "steps": [
+   "Look at the red row and the blue row.",
+   "Match each blue counter to a red counter.",
+   "2 red counters have no match.",
+   "So the red row has more. Circle red."
+  ],
+  "why": "The row with counters left over has more.",
+  "say": [
+   "Match blue to red.",
+   "Red has 2 left over.",
+   "Red has more."
+  ],
+  "answer": "The red row has more.",
+  "pic": {
+   "fp": "1n640xg",
+   "see": [
+    ["Point to the red row. Point to the blue row.", {"k": "own", "crop": [-4, -4, 212, 100]}],
+    ["Match each blue counter to a red counter.", {"k": "own", "crop": [-4, -4, 212, 100], "marks": [["line", 22, 40, 22, 52, "k"], ["line", 62, 40, 62, 52, "k"], ["line", 102, 40, 102, 52, "k"]]}],
+    ["So circle the row with counters left over.", {"k": "own", "crop": [-4, -4, 212, 100], "marks": [["line", 22, 40, 22, 52, "k"], ["line", 62, 40, 62, 52, "k"], ["line", 102, 40, 102, 52, "k"]]}]
+   ]
+  }
+ }
+}

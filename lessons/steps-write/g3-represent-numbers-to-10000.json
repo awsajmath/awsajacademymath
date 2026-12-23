@@ -1,0 +1,467 @@
+{
+ "warm-1": {
+  "goal": "We find: half of 16.",
+  "steps": [
+   "Draw a bar for 16 in 2 equal parts.",
+   "Half is 1 part. Find 16 ÷ 2 = 8.",
+   "So half of 16 = 8."
+  ],
+  "why": "2 equal parts of 8 make 16.",
+  "say": [
+   "Half is 1 part.",
+   "16 ÷ 2 = 8.",
+   "Half of 16 is 8."
+  ],
+  "answer": "Half of 16 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: how many hundreds make 1,000.",
+  "steps": [
+   "Split 1 thousand into hundreds. Each strip is 1 hundred.",
+   "Count the strips.",
+   "So 10 hundreds make 1,000."
+  ],
+  "why": "1 thousand is the same as 10 hundreds. We can exchange 1 thousand for 10 hundreds.",
+  "say": [
+   "Split 1 thousand into hundreds.",
+   "10 hundreds make 1,000."
+  ],
+  "answer": "10 hundreds make 1,000."
+ },
+ "pre-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Hundreds: 4. Tens: 1. Ones: 3.",
+   "Read the digits from the left.",
+   "So the number is 413."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 1 ten and 3 ones is 413.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 413."
+  ],
+  "answer": "The number is 413.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "pre-2": {
+  "goal": "We find: the digit in the tens place of 807.",
+  "steps": [
+   "Say 807. Find the tens digit.",
+   "So the tens digit is 0. The 0 holds the place."
+  ],
+  "why": "807 has 8 hundreds, no tens and 7 ones.",
+  "say": [
+   "Find the tens digit.",
+   "The 0 holds the place."
+  ],
+  "answer": "The digit in the tens place is 0."
+ },
+ "ido-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Thousands: 3. Hundreds: 2. Tens: 3. Ones: 5.",
+   "Read the digits from the left.",
+   "So the number is 3,235."
+  ],
+  "why": "Each count is the digit in its column: 3 thousands, 2 hundreds, 3 tens and 5 ones is 3,235.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 3,235."
+  ],
+  "answer": "3 thousands, 2 hundreds, 3 tens and 5 ones. The number is 3,235.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Thousands: 2. Hundreds: 0. Tens: 6. Ones: 4.",
+   "No hundreds: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 2,064."
+  ],
+  "why": "Each count is the digit in its column: 2 thousands, 0 hundreds, 6 tens and 4 ones is 2,064.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 2,064."
+  ],
+  "answer": "2 thousands, 0 hundreds, 6 tens and 4 ones. The number is 2,064.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-0": {
+  "goal": "We find: how to draw 1,025.",
+  "steps": [
+   "Write 1,025 in a place value chart.",
+   "Thousands: 1. Hundreds: 0. Tens: 2. Ones: 5.",
+   "Draw that many counters in each column. Write the value on each.",
+   "The hundreds digit is 0. Draw nothing in that column.",
+   "So draw 1 thousand counter, 2 ten counters and 5 one counters."
+  ],
+  "why": "1,025 is 1 thousand, 0 hundreds, 2 tens and 5 ones.",
+  "say": [
+   "The digit tells how many.",
+   "Draw them in its column.",
+   "A 0 column stays empty."
+  ],
+  "answer": "Draw 1 thousand counter, 2 ten counters and 5 one counters: 1 thousand, 0 hundreds, 2 tens and 5 ones."
+ },
+ "wedo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The counters are gray: the column tells their value. Write each count in its box.",
+   "Thousands: 5. Hundreds: 7. Tens: 4. Ones: 0.",
+   "No ones: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 5,740."
+  ],
+  "why": "Each count is the digit in its column: 5 thousands, 7 hundreds, 4 tens and 0 ones is 5,740.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 5,740."
+  ],
+  "answer": "The number is 5,740.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-2": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The counters are gray: the column tells their value. Write each count in its box.",
+   "Thousands: 2. Hundreds: 3. Tens: 0. Ones: 4.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 2,304."
+  ],
+  "why": "Each count is the digit in its column: 2 thousands, 3 hundreds, 0 tens and 4 ones is 2,304.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 2,304."
+  ],
+  "answer": "The number is 2,304.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-3": {
+  "goal": "We find: the number for each set of counts.",
+  "steps": [
+   "4 thousands, 2 hundreds, 7 tens, 1 one: write 4, 2, 7, 1.",
+   "Check with the parts: 4,000 + 200 + 70 + 1.",
+   "6 thousands, 9 hundreds, 5 tens, 2 ones: write 6, 9, 5, 2.",
+   "So the numbers are 4,271 and 6,952."
+  ],
+  "why": "Each count is the digit in its column. Read the digits from the left.",
+  "say": [
+   "Each count in its column.",
+   "Read the digits from the left."
+  ],
+  "answer": "4,271 and 6,952."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Thousands: 1. Hundreds: 6. Tens: 5. Ones: 2.",
+   "Read the digits from the left.",
+   "So the number is 1,652."
+  ],
+  "why": "Each count is the digit in its column: 1 thousand, 6 hundreds, 5 tens and 2 ones is 1,652.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 1,652."
+  ],
+  "answer": "The number is 1,652.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-3": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Thousands: 5. Hundreds: 0. Tens: 1. Ones: 6.",
+   "No hundreds: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 5,016."
+  ],
+  "why": "Each count is the digit in its column: 5 thousands, 0 hundreds, 1 ten and 6 ones is 5,016.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 5,016."
+  ],
+  "answer": "The number is 5,016.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "exit-0": {
+  "goal": "We find: the number for 3 thousands, 0 hundreds, 4 tens and 2 ones.",
+  "steps": [
+   "Write each count in its column.",
+   "Thousands: 3. Hundreds: 0. Tens: 4. Ones: 2.",
+   "No hundreds: write 0. The 0 holds the place.",
+   "Read the digits from the left. Check: 3,000 + 40 + 2.",
+   "So the number is 3,042."
+  ],
+  "why": "Each count is the digit in its column: 3 thousands, 0 hundreds, 4 tens and 2 ones is 3,042.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 3,042."
+  ],
+  "answer": "The number is 3,042.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the value of the 6 in 4,672.",
+  "steps": [
+   "Write 4,672 in a place value chart. Find the 6.",
+   "The 6 is in the hundreds column.",
+   "A digit there is worth that many hundreds.",
+   "So the 6 is worth 600."
+  ],
+  "why": "The 6 is in the hundreds column: 6 hundreds is 600.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "6 hundreds is 600."
+  ],
+  "answer": "The 6 is worth 600.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Thousands: 2. Hundreds: 3. Tens: 6. Ones: 5.",
+   "Read the digits from the left.",
+   "So the number is 2,365."
+  ],
+  "why": "Each count is the digit in its column: 2 thousands, 3 hundreds, 6 tens and 5 ones is 2,365.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 2,365."
+  ],
+  "answer": "The number is 2,365.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-2": {
+  "goal": "We find: how to draw 3,142.",
+  "steps": [
+   "Write 3,142 in a place value chart.",
+   "Thousands: 3. Hundreds: 1. Tens: 4. Ones: 2.",
+   "Draw that many counters in each column. Write the value on each.",
+   "So draw 3 thousand counters, 1 hundred counter, 4 ten counters and 2 one counters."
+  ],
+  "why": "3,142 is 3 thousands, 1 hundred, 4 tens and 2 ones.",
+  "say": [
+   "The digit tells how many.",
+   "Draw them in its column."
+  ],
+  "answer": "Draw 3 thousand counters, 1 hundred counter, 4 ten counters and 2 one counters: 3 thousands, 1 hundred, 4 tens and 2 ones."
+ },
+ "youdo-5": {
+  "goal": "We find: the number for each set of counts.",
+  "steps": [
+   "6 thousands, 0 hundreds, 3 tens, 7 ones: write 6, 0, 3, 7.",
+   "The 0 holds the hundreds place. Check: 6,000 + 30 + 7.",
+   "9 thousands, 5 tens: no hundreds, no ones. Write 9, 0, 5, 0.",
+   "So the numbers are 6,037 and 9,050."
+  ],
+  "why": "Each count is the digit in its column. A 0 holds a place with nothing in it.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place."
+  ],
+  "answer": "6,037 and 9,050."
+ },
+ "warm-2": {
+  "goal": "We find: 6 × 3 = ?",
+  "steps": [
+   "Count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
+   "That is 6 jumps.",
+   "So 6 × 3 = 18."
+  ],
+  "why": "6 jumps of 3 land on 18.",
+  "say": [
+   "Count in 3s, 6 times.",
+   "3, 6, 9, 12, 15, 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "6 × 3 = 18."
+ },
+ "ido-2": {
+  "goal": "We find: the number shown, which Badr reads as 134.",
+  "steps": [
+   "Count the places: 4.",
+   "Thousands 1, hundreds 3, tens 4.",
+   "Ones: empty, write 0.",
+   "So the number is 1,340, not 134."
+  ],
+  "why": "The 0 holds the ones place, so each digit stays in its place.",
+  "say": [
+   "Count the places.",
+   "Empty ones: write 0.",
+   "The number is 1,340."
+  ],
+  "answer": "1 thousand, 3 hundreds, 4 tens, 0 ones. The number is 1,340.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "8irsru",
+   "make": [
+    ["Look at the chart. Build the same number with counters on a mat.", [{"k": "own", "h": 150}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 3, "T": 4}]}]],
+    ["Count the counters in each column. Which number card goes under it?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 3, "T": 4}]}, {"k": "cards", "items": ["?", "?", "?", "?"]}]],
+    ["The first 3 cards are 1, 3 and 4. The ones column is empty. Which card goes there?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 3, "T": 4}], "hl": ["O"]}, {"k": "cards", "items": ["1", "3", "4", "?"], "now": [3]}]]
+   ],
+   "see": [
+    ["Look at the chart. It has 4 places. Badr says the number is 134.", {"k": "own"}],
+    ["How many counters are in each place?", {"k": "own", "marks": [["t", 56, 170, "?", "r", 26], ["t", 164, 170, "?", "r", 26], ["t", 272, 170, "?", "r", 26], ["t", 380, 170, "?", "r", 26]], "crop": [-3, -3, 442, 196]}],
+    ["There is 1 thousand, 3 hundreds and 4 tens.", {"k": "own", "marks": [["t", 56, 170, "1", "r", 26], ["t", 164, 170, "3", "r", 26], ["t", 272, 170, "4", "r", 26], ["t", 380, 170, "?", "r", 26]], "crop": [-3, -3, 442, 196]}],
+    ["Now put Badr's 134 in a chart. In which place is the 1?", [{"k": "own", "marks": [["t", 56, 170, "1", "r", 26], ["t", 164, 170, "3", "r", 26], ["t", 272, 170, "4", "r", 26], ["t", 380, 170, "?", "r", 26]], "crop": [-3, -3, 442, 196], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": [["Badr", "134"]]}]],
+    ["In Badr's number the 1 is 1 hundred. In the counters the 1 is 1 thousand.", [{"k": "own", "marks": [["t", 56, 170, "1", "r", 26], ["t", 164, 170, "3", "r", 26], ["t", 272, 170, "4", "r", 26], ["t", 380, 170, "?", "r", 26], ["path", "M3 3 h106 v142 h-106 Z", "r"]], "crop": [-3, -3, 442, 196], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": [["Badr", "134"]], "ring": [[0, "H"]]}]],
+    ["So look at the empty ones place. Which digit goes there? Write the number.", {"k": "own", "marks": [["t", 56, 170, "1", "r", 26], ["t", 164, 170, "3", "r", 26], ["t", 272, 170, "4", "r", 26], ["t", 380, 170, "?", "r", 26], ["path", "M327 3 h106 v142 h-106 Z", "r"]], "crop": [-3, -3, 442, 196]}]
+   ]
+  },
+  "fill": ["0"]
+ },
+ "youdo-4": {
+  "goal": "We decide: did Mo make 3,250?",
+  "steps": [
+   "Read Mo’s chart: 3 thousands, 2 hundreds, 0 tens, 5 ones.",
+   "Mo made 3,205.",
+   "3,250 has 5 tens and 0 ones.",
+   "So Mo is not correct: the 5 should be in the tens."
+  ],
+  "why": "Each counter must sit in the place it stands for.",
+  "say": [
+   "Read Mo’s chart.",
+   "Mo made 3,205.",
+   "The 5 goes in tens."
+  ],
+  "answer": "No. Mo made 3,205. The 5 should be in the tens place.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "f5bd31",
+   "make": [
+    ["Build Mo's counters on a mat.", [{"k": "own", "h": 150}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "O": 5}]}]],
+    ["Build 3,250 on a second mat: 3 thousands, 2 hundreds, 5 tens.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "O": 5}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 5}]}]],
+    ["Compare the 2 mats. Look at each column. Where are the 5 counters?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "O": 5}], "hl": ["T", "O"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 5}], "hl": ["T", "O"]}]]
+   ],
+   "see": [
+    ["Look at Mo's chart. Mo wants to make 3,250.", {"k": "own"}],
+    ["How many counters are in each place?", {"k": "own", "marks": [["t", 56, 170, "?", "r", 26], ["t", 164, 170, "?", "r", 26], ["t", 272, 170, "?", "r", 26], ["t", 380, 170, "?", "r", 26]], "crop": [-3, -3, 442, 196]}],
+    ["There are 3 thousands, 2 hundreds and 5 ones. The tens are empty.", {"k": "own", "marks": [["t", 56, 170, "3", "r", 26], ["t", 164, 170, "2", "r", 26], ["t", 272, 170, "?", "r", 26], ["t", 380, 170, "5", "r", 26]], "crop": [-3, -3, 442, 196]}],
+    ["Put 3,250 in a chart. Put Mo's number under it.", [{"k": "own", "marks": [["t", 56, 170, "3", "r", 26], ["t", 164, 170, "2", "r", 26], ["t", 272, 170, "?", "r", 26], ["t", 380, 170, "5", "r", 26]], "crop": [-3, -3, 442, 196], "h": 180}, {"k": "pv", "cols": "Th H T O", "rows": [["Mo wants", "3,250"], ["Mo made", "32?5"]]}]],
+    ["Look at the 5 in each number. Is it in the same place?", [{"k": "own", "marks": [["t", 56, 170, "3", "r", 26], ["t", 164, 170, "2", "r", 26], ["t", 272, 170, "?", "r", 26], ["t", 380, 170, "5", "r", 26]], "crop": [-3, -3, 442, 196], "h": 180}, {"k": "pv", "cols": "Th H T O", "rows": [["Mo wants", "3,250"], ["Mo made", "32?5"]], "ring": [[0, "T"], [1, "O"]]}]],
+    ["So write the number Mo made. Circle Yes or No.", [{"k": "own", "marks": [["t", 56, 170, "3", "r", 26], ["t", 164, 170, "2", "r", 26], ["t", 272, 170, "?", "r", 26], ["t", 380, 170, "5", "r", 26]], "crop": [-3, -3, 442, 196], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["0"]
+ },
+ "youdo-6": {
+  "goal": "We find: the number shown on the Gattegno chart.",
+  "steps": [
+   "Find the shaded thousands: 3,000.",
+   "Hundreds: 600.",
+   "Tens: 40. Ones: 2.",
+   "So 3,000 + 600 + 40 + 2 = 3,642."
+  ],
+  "why": "Each shaded cell is one part; add the parts.",
+  "say": [
+   "Read each row.",
+   "Add the parts.",
+   "The number is 3,642."
+  ],
+  "answer": "3,642",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1izw4e6",
+   "make": [
+    ["Look at the top row. The yellow cell is 3,000. Take the 3,000 card.", [{"k": "own", "marks": [["path", "M1 2 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 170}, {"k": "cards", "items": ["3,000"]}]],
+    ["Take a card for the yellow cell in each row.", [{"k": "own", "crop": [-3, -3, 532, 146], "h": 170}, {"k": "cards", "items": ["3,000", "600", "40", "2"]}]],
+    ["Make each card with counters. How many of each do you have?", [{"k": "cards", "items": ["3,000", "600", "40", "2"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 6, "T": 4, "O": 2}]}]]
+   ],
+   "see": [
+    ["Look at the chart. One cell in each row is yellow.", {"k": "own", "crop": [-3, -3, 532, 146]}],
+    ["Row 1: the yellow cell is 3,000. Which digit goes in the thousands?", [{"k": "own", "marks": [["path", "M1 2 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["????"], "hl": ["Th"]}]],
+    ["3,000 is 3 thousands. Write 3 in the thousands.", [{"k": "own", "marks": [["path", "M1 2 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["3???"], "hl": ["Th"]}]],
+    ["Row 2: the yellow cell is 600. Which digit goes in the hundreds?", [{"k": "own", "marks": [["path", "M1 36 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["3???"], "hl": ["H"]}]],
+    ["600 is 6 hundreds. Write 6 in the hundreds.", [{"k": "own", "marks": [["path", "M1 36 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["36??"], "hl": ["H"]}]],
+    ["So do the same for row 3 and row 4. Write the number.", [{"k": "own", "marks": [["path", "M1 70 h524 v34 h-524 Z", "r"], ["path", "M1 104 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["36??"], "hl": ["T", "O"]}]]
+   ]
+  },
+  "fill": ["2", "4"]
+ },
+ "youdo-7": {
+  "goal": "We find: two 4-digit numbers from the cards 2, 0, 5 and 3.",
+  "steps": [
+   "The first card cannot be 0. It is the thousands.",
+   "Put 2 first. Then put 0, 5 and 3.",
+   "Change the order. Put 5 first. Then put 3, 2 and 0.",
+   "So two numbers are 2,053 and 5,320."
+  ],
+  "why": "A 4-digit number needs a digit that is not 0 in the thousands.",
+  "say": [
+   "0 cannot go first.",
+   "2 goes first, or 5.",
+   "2,053 and 5,320."
+  ],
+  "answer": "Two numbers are 2,053 and 5,320. Other numbers work too.",
+  "note": "Many answers are right. Each number uses 2, 0, 5 and 3 one time, and 0 is not first.",
+  "pic": {
+   "fp": "rhtzpf",
+   "make": [
+    ["Take these 4 number cards.", {"k": "own"}],
+    ["Put the 0 first. Read it. Is it a 4-digit number?", [{"k": "cards", "items": ["0", "2", "5", "3"], "now": [0]}, {"k": "pv", "cols": "Th H T O", "rows": ["0253"], "hl": ["Th"]}]],
+    ["No, it has 0 thousands. Take the cards back. Put the 2 first.", [{"k": "cards", "items": ["2", "?", "?", "?"], "now": [0]}, {"k": "pv", "cols": "Th H T O", "rows": ["2???"], "hl": ["Th"]}]],
+    ["Put the other 3 cards after the 2, in any order. Read your number.", [{"k": "cards", "items": ["2", "?", "?", "?"]}, {"k": "cards", "items": ["0", "5", "3"]}]]
+   ],
+   "see": [
+    ["Look at the 4 cards. Each number uses all 4 cards.", {"k": "own"}],
+    ["The first digit is the thousands. Which cards can go first?", [{"k": "own", "h": 110}, {"k": "pv", "cols": "Th H T O", "rows": ["????"], "hl": ["Th"]}]],
+    ["2, 5 or 3 can go first. 0 cannot go first.", [{"k": "own", "marks": [["x", 61, 3, 46, 60]], "h": 110}, {"k": "pv", "cols": "Th H T O", "rows": ["????"], "hl": ["Th"]}]],
+    ["Start one number with 2. Start the other number with 5.", [{"k": "own", "h": 110}, {"k": "pv", "cols": "Th H T O", "rows": [["Number 1", "2???"], ["Number 2", "5???"]], "hl": ["Th"]}]],
+    ["So put the other cards in the empty places. Write your 2 numbers.", [{"k": "own", "h": 110}, {"k": "pv", "cols": "Th H T O", "rows": [["Number 1", "2???"], ["Number 2", "5???"]], "hl": ["H", "T", "O"]}]]
+   ]
+  },
+  "fill": ["3", "5", "0", "0", "2", "3"]
+ },
+ "warm-3": {
+  "goal": "We find: the change from QR 2 for 75 dh.",
+  "steps": [
+   "Count up from 75 dh to QR 2.",
+   "Jump from 75 dh to QR 1: 25 dh.",
+   "Jump from QR 1 to QR 2: QR 1.",
+   "So the jumps make QR 1 and 25 dh. That is the change."
+  ],
+  "why": "Change is the gap from the price up to the money paid.",
+  "say": [
+   "Coins to QR 1.",
+   "Then a note to QR 2.",
+   "QR 1 and 25 dh."
+  ],
+  "answer": "QR 1 and 25 dh",
+  "keep": [{"k": "open", "stops": ["75 dh", "QR 2"], "jumps": []}, {"k": "open", "stops": ["75 dh", "QR 1", "QR 2"], "jumps": [[0, 1, "25 dh"]]}, {"k": "open", "stops": ["75 dh", "QR 1", "QR 2"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 1"]]}, {"k": "open", "stops": ["75 dh", "QR 1", "QR 2"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 1"], [0, 2, "QR 1 and 25 dh", "b"]]}]
+ },
+ "warm-0": {
+  "goal": "We find: 58 + 37 = ?",
+  "steps": [
+   "Add the tens: 50 + 30 = 80.",
+   "Add the ones: 8 + 7 = 15.",
+   "Put them together: 80 + 15 = 95.",
+   "So 58 + 37 = 95."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "58 + 37 = 95."
+  ],
+  "answer": "58 + 37 = 95."
+ }
+}

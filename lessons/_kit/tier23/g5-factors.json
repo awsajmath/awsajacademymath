@@ -20,11 +20,11 @@
   "33aa3cefc2": "Give the first step: 1 × 12 and 2 × 6 are written. Student finds 3 × ? = 12.",
   "66ec425e99": "Fewer: test only 5, 4 and 3 first. Ask, does each divide 30 exactly?",
   "87cf969291": "Partly done: 1 × 40 and 2 × 20 are written. Student tests 4 and 5.",
-  "3c0beff21a": "Prerequisite first: say the factors of 10 (1, 2, 5, 10). Then ask, is 20 in that list?",
+  "16d142fc9b": "Prerequisite first: say the factors of 10 (1, 2, 5, 10). Then ask, is 20 in that list?",
   "aa3fac7a82": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "0c4ce23324": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "b479b01a60": "Prerequisite first: 1 × 5 = 5, so 1 and 5 are factors of 5. Then 11.",
   "5f43bcde1f": "Fewer: list the factors of 48 only, with pairs given: 1 × 48, 2 × 24.",
-  "97d462fc33": "Choice of 2: 22 or 23. Ask, which has only 1 and itself?"
+  "13ef31332c": "Choice of 2: 22 or 23. Ask, which has only 1 and itself?"
  }
 }

@@ -4,34 +4,31 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
-  "counters",
+  "base10_flats",
   "base10_rods",
   "base10_units",
+  "cubes",
   "mult_chart",
   "plates",
   "clock",
   "timer",
-  "straws"
+  "geoboard"
  ],
  "materials": [
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 2 bags of 60 counters.",
+   "example": "Make 250 with 2 flats and 5 rods.",
    "sources": [
-    "Warm-up 1",
-    "You Do (slide 15)",
-    "1 · ★",
-    "Exit 1",
-    "You Do (slide 22)",
-    "You Do (slide 25)"
+    "Warm-up 4",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -44,36 +41,55 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a pile of 25 ten rods: 250.",
+   "example": "Make 4 cups with 6 ten rods in each: 60 in each cup.",
    "sources": [
+    "Warm-up 4",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "You Do (slide 15)",
     "You Do (slide 16)",
-    "2 · ★★",
-    "You Do (slide 24)"
+    "... 7 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 456 and 275 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 6",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 6 groups of 6 tens with ten rods.",
+   "example": "Count on the cubes.",
    "sources": [
-    "Check 6",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "You Do (slide 24)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -101,10 +117,15 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Make 4 cups with 6 ten rods in each (60 in each cup).",
+   "example": "Make 4 cups with 6 ten rods in each: 60 in each cup.",
    "sources": [
     "I Do (slide 8)",
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 24)",
+    "You Do (slide 25)"
    ]
   },
   {
@@ -150,16 +171,16 @@
    ]
   },
   {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "real",
-   "print_instead": "base 10 rod cards",
+   "print_instead": "dot paper",
    "used_in": "warm-up or check only",
-   "example": "Make the rectangle with straws: 6 cm, 4 cm, 6 cm, 4 cm.",
+   "example": "Make a 6 by 4 rectangle on a geoboard.",
    "sources": [
     "Warm-up 3"
    ]

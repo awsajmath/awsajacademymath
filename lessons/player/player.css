@@ -24,7 +24,7 @@ section.on{display:block}
 .titlebox{margin:230px -50px 0;min-height:190px;padding:10px 90px;box-sizing:border-box;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;font:700 84px Lexend,sans-serif}
 .titlebox.long{font-size:60px;margin-top:190px}.titlebox.xlong{font-size:48px;margin-top:170px}
 .ican{text-align:center;font:700 46px Andika,sans-serif;margin-top:46px}
-.meta{position:absolute;bottom:40px;left:0;right:0;text-align:center;color:#888;font-size:22px}
+.meta{position:absolute;bottom:40px;left:0;right:0;text-align:center;color:#6B6B6B;font-size:22px}
 .wgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin-top:16px}
 .whead{font:700 30px Lexend;color:#D9731A}
 .wcell{border:3px solid #D9731A;border-radius:8px;height:150px;display:flex;align-items:center;gap:18px;padding:0 20px}
@@ -48,11 +48,15 @@ section.on{display:block}
 .rule{font:700 44px Andika;margin-top:34px}.say{font-size:36px;color:#333;margin-top:16px}
 .pb{position:absolute;left:50px;top:142px}
 .prompt{text-align:center;font:700 50px Andika;margin:38px 90px 0;min-height:70px}
-.pvis{text-align:center;margin-top:24px}.pvis img,.pvis svg{max-width:1250px;max-height:470px;width:auto;height:auto}
+.pvis{text-align:center;margin-top:24px}:is(.pvis,.evis):has(>aw-more.side){white-space:nowrap}:is(.pvis,.evis):has(>aw-more.side)>svg{vertical-align:middle}.pvis img,.pvis svg{max-width:1250px;max-height:470px;width:auto;height:auto}
 .frame{text-align:center;font-size:40px;color:#333;margin-top:22px;line-height:1.5}
 .frame.huge{font-size:66px;margin-top:150px}
 .bignum{text-align:center;font:700 100px Andika;margin-top:170px;word-spacing:40px}
-.answer{position:absolute;right:60px;bottom:40px;background:#e6f4ea;border:4px solid #1E7B34;color:#1E7B34;border-radius:12px;padding:14px 30px;font:700 40px Andika;z-index:3}
+.answer{position:absolute;right:66px;top:70px;transform:translateY(-50%);max-width:1000px;background:#e6f4ea;border:4px solid #1E7B34;color:#1E7B34;border-radius:12px;padding:2px 22px;font:700 36px/1.4 Andika;z-index:3}
+/* the card sits in the title bar, so it never covers the problem; longer answers go on two lines */
+.answer.long{font-size:27px;line-height:34px}.answer.xlong{font-size:20px;line-height:23px;max-width:1080px}.answer:has(.sfrac){font-size:26px;line-height:1.1}
+/* the boxes already show the whole answer: the card goes off the slide. right:auto, or right:60px stretches it back over the slide as an empty bar */
+.answer.inbox{left:-9999px!important;right:auto!important}
 .lead{font:700 40px Andika;margin:30px 0 16px}
 .ylist{list-style:none;padding:0;margin:0}.ylist li{display:flex;align-items:center;gap:22px;font-size:32px;height:86px}
 .ylist .st{color:#C0392B;width:90px;font-size:30px}.ylist .badge{background:#C0392B}
@@ -98,13 +102,14 @@ section[data-sec="Warm-up"] .badge{background:#D9731A}
 #notes{position:fixed;left:10px;right:10px;bottom:72px;background:#fffbe6;border:2px solid #e0c35a;border-radius:10px;padding:12px 16px;font-size:18px;z-index:45;display:none;white-space:pre-wrap}
 /* pieces */
 .piece{position:absolute;cursor:grab;touch-action:none}
-.rod{width:28px;height:280px;background:repeating-linear-gradient(#f2c300 0 27px,#222 27px 28px);border:2px solid #222}
-.cube{width:28px;height:28px;background:#d62828;border:2px solid #222}
+.rod{width:28px;height:280px;background:repeating-linear-gradient(#ffd21f 0 26.4px,#7a5c00 26.4px 28px);border:3px solid #7a5c00}
+.cube{width:28px;height:28px;background:#e8352e;border:3px solid #6e1210}
 .ctr{width:50px;height:50px;border-radius:50%;border:2px solid #222}
 .ctr.r{background:#e63946}.ctr.y{background:#ffd23f}
 .tf{display:grid;grid-template-columns:repeat(5,64px);border:3px solid #222;background:#fff}
 .tf div{height:64px;border:1px solid #222}
-.flat{width:280px;height:280px;background:#8cc63f;border:2px solid #222;background-image:linear-gradient(#4d7a1c 1px,transparent 1px),linear-gradient(90deg,#4d7a1c 1px,transparent 1px);background-size:28px 28px}
+/* base-ten pieces (Tim, 21 Dec, sheet 46): the old strong colours with green hundreds (the counters' green, the --b10-* tokens), a crisp dark grid, a dark outline, true scale */
+.flat{width:280px;height:280px;background:#3f9b3a;border:3px solid #17461a;background-image:linear-gradient(#17461a 1.6px,transparent 1.6px),linear-gradient(90deg,#17461a 1.6px,transparent 1.6px);background-size:28px 28px;background-position:-1px -1px}
 .pvc{width:64px;height:64px;border-radius:50%;border:2px solid #222;color:#fff;font:700 24px Andika,sans-serif;display:flex;align-items:center;justify-content:center;user-select:none}
 .pvc.h{background:#3f9b3a;font-size:21px}.pvc.t{background:#f2b705}.pvc.o{background:#e04a3a}
 .pvchart{display:grid;grid-template-columns:repeat(3,260px);grid-template-rows:54px 300px;border:3px solid #222;background:#fff;opacity:.97}
@@ -324,6 +329,8 @@ html.aplus .ap-host>.panel .ph{container-type:inline-size}
 .fbtags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
 #fbm .fbtags button{border-radius:18px;padding:7px 14px;font:15px Lexend,sans-serif;background:#fff;border:2px solid #9aaabd;color:#1d2a3a}
 #fbm .fbtags button.on{background:#1F5FA8;border-color:#1F5FA8;color:#fff}
+#fbm .fbg{flex-basis:100%;font:700 13px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:2px 0 0}#fbm .fbg-bad{color:#B3261E}#fbm .fbg-good{color:#1B5E20;margin-top:8px}
+html.aplus[data-theme="dark"] #fbm .fbg-bad{color:#ff8a80}html.aplus[data-theme="dark"] #fbm .fbg-good{color:#81c784}
 
 /* the one teacher guide at the top or the bottom (a band; the slide or sheet gets shorter, never covered) */
 #guide .gh{gap:8px}#guide #guideTitle{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -541,3 +548,11 @@ body.fill .fillcell .aval{font-size:60px}
 .gbest .gbb.gbecho.on{background:#1F5FA8;color:#fff}
 .gbest .gbb.gbecho.on .gbe-i{color:#fff}
 html.aplus[data-theme=dark] .gbest .gbb.gbecho.on{background:#9CC3F5;color:#0f1a2a;border-color:#9CC3F5}
+/* a decimal stays on one line: the big point was a box of its own, so a line could end at "6." with "19" on the next; in the word cards it also got a word's green frame (final audit, 23 Dec) */
+html body section b.gdp{display:inline!important;transform:none!important;font-size:1.45em;line-height:0;margin:0 -.055em;border:0!important;padding:0!important;background:none!important;border-radius:0}
+/* one sum of several in a line (player.js keepSums): it moves to the next line whole */
+.eqkeep{display:inline-block;max-width:100%}
+/* a You Do list that would shrink below two thirds (player.js fillList): rows with a drawing get their share, answers run wider */
+body.fill .filllist .fillin.filltight .ylist li.ypic,body.fill .filllist .fillin.filltight .ylist li.ypicw{flex-basis:3.4em}
+body.fill .filllist .fillin.filltight .ylist.ans .a{font-size:42px;width:600px;line-height:1.08}
+body.fill .filllist .fillin.filltight .ylist .jbox{--js:86px!important}

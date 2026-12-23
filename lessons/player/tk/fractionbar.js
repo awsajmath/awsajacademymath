@@ -8,12 +8,19 @@
    Touch: tap a part to shade it or unshade it, drag across parts to shade them, tap a bar's fraction to pick that bar (or show
    its "?"), drag a bar's fraction off the tool to take the bar away. Under the picture: Parts − / +, Shaded − / + (one
    row); behind the gear: which bar, Add a bar, Cut each part in 2, the fraction on each part, Take this bar away.
+   Shapes (shared kit, TK.FS): Bars (the default), Circles, Squares, Triangles or Hexagons, from the pill row over the
+   picture or the gear; the set-up's shape: key comes first, then the teacher's pick (kept for every fraction tool). Each whole
+   is one shape cut into exactly equal parts; taps, steps and answers are the same in every shape (a bar of more than 50
+   parts stays a bar: a hundredths circle cannot be read). Count as Mixed | Improper | Both (when a bar goes past 1 whole):
+   Improper numbers every shaded part 1, 2, 3 ...; Mixed labels each full whole "1 whole", then the part; Both shows both
+   with the two sentences.
    Steps (Show steps): the problem data's steps ({ say, bar, cut } cuts a bar into more parts keeping its shading;
    { say, bar, shade } shades that many parts), else one part at a time up to the answer. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
   const { esc, clamp, NS, P2S, R2S, HELPBTN, size } = TK.util;
+  const FS = TK.FS, SHAPES = ['bar', 'circle', 'square', 'triangle', 'hexagon'], BLUE = '#0D47A1';
   const NAMES = { 1: ['whole', 'wholes'], 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['fourth', 'fourths'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 7: ['seventh', 'sevenths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'], 100: ['hundredth', 'hundredths'] };
   const nameOf = (d, n) => { const w = NAMES[d] || [d + 'th', d + 'ths']; return n === 1 ? w[0] : w[1]; };
   const MAXB = 6, MAXW = 8;
@@ -21,13 +28,23 @@
   const cnt = m => m.on.split('').filter(x => x === '1').length;
   // the bars grow taller to fill a tall room (fluid): BH is each bar's height, laid out in draw for the room's shape
   const X = 150, BW = 1000, GAP = 36, Y0 = 12, BH0 = 104;
-  function geo(s) {
-    const BH = s._bh || BH0, RH = BH + Math.round(BH * 0.16);
-    const capH = s.cap ? 74 : 0, tops = []; let y = Y0 + capH;
-    s.m.forEach(m => { tops.push(y); y += m.nb * RH - (RH - BH) + GAP; });
-    const H = y - GAP + 12;
-    const rect = (b, i) => { const m = s.m[b], k = Math.floor(i / m.d), j = i % m.d; return [X + j * BW / m.d, tops[b] + k * RH, BW / m.d, BH]; };
-    return { W: X + BW + 12, H, tops, rect, capH, BH, RH };
+  // shp: the shape (bar or a shape from the kit); vw: the Mixed | Improper | Both view (labels at the right of a bar's
+  // wholes or under a shape's; Both adds 2 lines of words at the bottom)
+  function geo(s, shp, vw) {
+    const BH = s._bh || BH0, RH = BH + Math.round(BH * 0.16), sh = !!shp && shp !== 'bar';
+    const capH = s.cap ? 74 : 0, tops = [], labH = sh && vw && vw !== 'improper' ? 60 : 0, RL = !sh && vw && vw !== 'improper' ? 190 : 0;
+    const wordsH = vw === 'both' ? 116 : 0, CG = 28;
+    let y = Y0 + capH;
+    // a shape row: the bar's wholes side by side, each a square cell (as big as the row's height allows)
+    const cs = s.m.map(m => sh ? Math.min(BH, (BW - (m.nb - 1) * CG) / m.nb) : 0);
+    s.m.forEach((m, b) => { tops.push(y); y += sh ? cs[b] + labH + GAP : m.nb * RH - (RH - BH) + GAP; });
+    const H = y - GAP + 12 + wordsH, PC = {};
+    const cell = (b, k) => { const m = s.m[b], used = m.nb * cs[b] + (m.nb - 1) * CG, x0 = X + Math.max(0, (BW - used) / 2); return [x0 + k * (cs[b] + CG), tops[b], cs[b], cs[b]]; };
+    const partsOf = (b, k) => { const key = b + ':' + k; if (!PC[key]) { const [x, y1, w, h] = cell(b, k); PC[key] = FS.parts(shp, s.m[b].d, x + 4, y1 + 4, w - 8, h - 8); } return PC[key]; };
+    const rect = (b, i) => { const m = s.m[b], k = Math.floor(i / m.d), j = i % m.d;
+      if (!sh) return [X + j * BW / m.d, tops[b] + k * RH, BW / m.d, BH];
+      const p = partsOf(b, k).parts[j], [cx, cy] = p.c, r = Math.max(12, Math.sqrt(FS.area(p.poly)) * 0.45); return [cx - r, cy - r, 2 * r, 2 * r]; };
+    return { W: X + BW + 12 + RL, H, tops, rect, capH, BH, RH, sh, cs, cell, partsOf, labH, wordsH, rowH: b => sh ? cs[b] : s.m[b].nb * RH - (RH - BH) };
   }
   // one bar (model) from a set-up
   function bar(c) {
@@ -36,15 +53,26 @@
     const sh = q ? 0 : Math.max(0, Math.round(W1.num(c.shaded)) || 0), need = Math.max(sh, tgt || 0);
     const nb = clamp(Math.round(W1.num(c.bars)) || Math.max(1, Math.ceil(need / d)), 1, MAXW);
     const a = new Array(nb * d).fill(0); for (let i = 0; i < Math.min(sh, a.length); i++) a[i] = 1;
-    return { d, nb, on: a.join(''), tgt, name: c.name != null ? String(c.name) : c.label != null ? String(c.label) : null };
+    return { d, nb, on: a.join(''), tgt, name: c.name != null ? String(c.name) : c.label != null ? String(c.label) : null, ask: c.ask === true };
   }
-  const isHid = (ctx, b) => ctx.s.m[b].tgt != null && !ctx.shown('f' + b);
+  // the shape picked (this window, the set-up, the teacher's pick, else bars) and the shape drawn (a bar of more than 50 parts stays a bar)
+  const shapeOf = ctx => FS.cur(ctx, ctx.s && ctx.s.shp0, 'bar');
+  const drawnShape = ctx => (ctx.s.m.some(m => m.d > 50) ? 'bar' : shapeOf(ctx));
+  // Mixed | Improper | Both: only where a bar can go past 1 whole
+  const canView = s => s.m.some(m => m.nb > 1 || cnt(m) > m.d);
+  const viewOf = ctx => (canView(ctx.s) ? ctx._fsView || null : null);
+  const isHid = (ctx, b) => (ctx.s.m[b].tgt != null || ctx.s.m[b].ask) && !ctx.shown('f' + b);
 
+  const SH = TK.FracShow;   // the shared fraction Show me (tk/fracplan.js)
   const def = {
-    key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', ctrlAt: 'under', headH: 0, winId: 'p-fractionbar', models: true, fluid: 'both',
+    key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', ctrlAt: 'under', headH: 0, winId: 'p-fractionbar', models: true, fluid: 'both', fsTool: true,
     winW: (ctx, AW) => Math.min(AW, 1300),
-    init(cfg) {
+    init(cfg, ctx) {
       const has = Object.keys(cfg).some(k => k !== 'k');
+      if (ctx && cfg.show && ctx._fsView == null && FS.VIEWS.some(v => v[0] === cfg.show)) ctx._fsView = cfg.show;
+      const S0 = def.init0(cfg, has); S0.shp0 = FS.norm(cfg.shape); return S0;
+    },
+    init0(cfg, has) {
       // a problem that compares, adds or subtracts 2 or more fractions loads ALL of them (M18, Tim 8 Dec): stacked bars of
       // the same whole, lined up at the left, each with its own label and Parts / Shaded
       const all = has && !Array.isArray(cfg.models) ? def.allFracs(cfg) : null;
@@ -71,6 +99,13 @@
     },
     joinFirst: true,
     fromFJ: J => ({ den: J.d, shaded: '?', answer: J.total }),
+    // Show me: the shared steps (TK.FracShow); a set-up that misses the problem's numbers, or shows its answer, opens with
+    // the problem's own bars
+    demo: ctx => SH.demo(ctx),
+    fromProb(cfg) {
+      const c0 = SH.src(cfg), D = def.init0(c0, true).m.map(m => ({ d: m.d, on: cnt(m), tgt: m.tgt })), M = SH.fit(c0, 'fractionbar', D);
+      return M ? Object.assign({}, c0, { models: M, _c0: c0 }) : null;
+    },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.m) || !s.m.length) s.m = [bar({ den: 4, shaded: 0 })]; s.b = clamp(s.b || 0, 0, s.m.length - 1); },
     // the numbers on show (tools_touch_test: Load reproduces every given number; the answer stays hidden)
@@ -79,7 +114,7 @@
       s.m.forEach((m, b) => { out.push(nameOf(m.d, 2), '1/' + m.d); if (m.name) out.push(m.name); if (!isHid(ctx, b)) out.push(cnt(m) + '/' + m.d); });
       return out;
     },
-    hasAnswer: ctx => !!ctx.s.cmp || ctx.s.m.some(m => m.tgt != null),
+    hasAnswer: ctx => !!ctx.s.cmp || ctx.s.m.some(m => m.tgt != null || m.ask),
     read: () => [],
     controls(ctx) {
       // one row under the picture (Parts, Shaded) for the bar picked (tap a bar's fraction to pick it; it is outlined)
@@ -91,9 +126,13 @@
         { t: 'btn', k: 'add', label: 'Add a bar', ic: 'plus', opt: true, dis: s.m.length >= MAXB, why: 'Up to 6 bars', run: () => { s.m.push(bar({ den: m.d, shaded: 0 })); s.b = s.m.length - 1; } },
         { t: 'btn', k: 'cut', label: 'Cut each part in 2', ic: 'split', opt: true, dis: m.d * 2 > 100, why: 'Up to 100 parts in a bar', run: () => def.recut(ctx, s.b, m.d * 2) },
         { t: 'btn', k: 'lab', label: 'Fraction on each part', ic: 'eye', opt: true, on: s.lab, run: () => { s.lab = !s.lab; } },
+        { t: 'seg', k: 'shp', label: 'Shape', val: shapeOf(ctx), opt: true, opts: FS.KINDS.filter(k => SHAPES.includes(k[0])), pick: v => { def.fsPick(ctx, v, true); } },
+        canView(s) ? { t: 'seg', k: 'vw', label: 'Count as', val: viewOf(ctx) || 'none', opt: true, opts: [['none', 'Off']].concat(FS.VIEWS), pick: v => { ctx._fsView = v === 'none' ? null : v; } } : null,
         { t: 'btn', k: 'rm', label: 'Take this bar away', ic: 'trash', opt: true, dis: s.m.length <= 1, why: 'There is only one bar', run: () => def.drop(s, s.b) },
       ];
     },
+    fsPick(ctx, v, inAct) { const k = FS.norm(v); if (!k) return; ctx._fsShp = k; FS.setPick(k, ctx); if (!inAct) ctx.draw(); },
+    fsView(ctx, v) { ctx._fsView = ctx._fsView === v ? null : v; ctx.draw(); },
     drop(s, b) { if (s.m.length <= 1) return false; s.m.splice(b, 1); s.col = {}; s.rev = {}; s.b = clamp(s.b, 0, s.m.length - 1); },
     setN(ctx, b, v) {
       const s = ctx.s, m = s.m[b]; if (v < 0) return false;
@@ -190,39 +229,75 @@
       }
       return out;
     },
-    summary: ctx => { const s = ctx.s; return { bars: s.m.map(m => ({ den: m.d, wholes: m.nb, shaded: cnt(m) })), den: s.m[0].d, shaded: cnt(s.m[0]), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    summary: ctx => { const s = ctx.s; return { bars: s.m.map(m => ({ den: m.d, wholes: m.nb, shaded: cnt(m) })), den: s.m[0].d, shaded: cnt(s.m[0]), coloured: Object.keys(s.col).length, ink: s.ink.length, shape: shapeOf(ctx), drawn: drawnShape(ctx), view: viewOf(ctx) }; },
     draw(ctx) {
-      const { s, v } = ctx, tz = ctx.z || 1, rm = ctx.room();
+      if (SH.draw(ctx, { kinds: SHAPES })) return;
+      const { s, v } = ctx, tz = ctx.z || 1, shp = drawnShape(ctx), vw = viewOf(ctx);
+      // the pill row (shapes; Mixed | Improper | Both once a bar goes past 1 whole); a short room keeps it behind the gear
+      FS.head(ctx, { kinds: SHAPES, shape: shapeOf(ctx), view: canView(s) ? vw || '' : null, hide: v.host.clientHeight < 250 });
+      const rm = ctx.room(), sh = shp !== 'bar';
       // the bars' height for the room's shape: one bar is one tall bar, two bars are two big bars (Tim: no thin bar in white)
-      const rows = s.m.reduce((n, m) => n + m.nb, 0), extra = s.m.reduce((n, m) => n + (m.nb - 1) * 0.16, 0);
-      const Ht = rm.w > 40 && rm.h > 40 ? (X + BW + 12) * rm.h / rm.w : 0;
-      const bh = Ht ? clamp(Math.floor((Ht - Y0 - 12 - (s.cap ? 74 : 0) - (s.m.length - 1) * GAP) / (rows + extra)), BH0, 720) : BH0;
+      const rows = sh ? s.m.length : s.m.reduce((n, m) => n + m.nb, 0), extra = sh ? 0 : s.m.reduce((n, m) => n + (m.nb - 1) * 0.16, 0);
+      const labH = sh && vw && vw !== 'improper' ? 60 : 0, wordsH = vw === 'both' ? 116 : 0, RL = !sh && vw && vw !== 'improper' ? 190 : 0;
+      const Ht = rm.w > 40 && rm.h > 40 ? (X + BW + 12 + RL) * rm.h / rm.w : 0;
+      const bh = Ht ? clamp(Math.floor((Ht - Y0 - 12 - (s.cap ? 74 : 0) - (s.m.length - 1) * GAP - s.m.length * labH - wordsH) / (rows + extra)), sh ? 150 : BH0, sh ? 460 : 720) : (sh ? 240 : BH0);
       Object.defineProperty(s, '_bh', { value: bh, writable: true, configurable: true, enumerable: false });
-      const G = geo(s), BH = G.BH, RH = G.RH, ls = clamp(BH * 0.4, 40, 64) * Math.min(tz, 1.2);
+      const G = geo(s, shp, vw), BH = G.BH, RH = G.RH, ls = clamp((sh ? Math.min(BH, 150) : BH) * 0.4, 40, 64) * Math.min(tz, 1.2);
       let g = '';
       // the caption's "?"s are the bars' fractions in order, each one shown once its bar is shown
       if (s.cap) { let q = 0; const cap = s.cap.replace(/\?/g, () => { const b = q++, m = s.m[b]; return m && m.tgt != null && !isHid(ctx, b) ? String(cnt(m)) : '?'; });
         g += W1.textSVG((X + BW) / 2 + X / 2, Y0 + 26, cap, 40 * tz, 't-ink'); }
+      const num = (x, y, n, fs) => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" dominant-baseline="central" fill="${BLUE}" font-weight="700" pointer-events="none" font-family="Lexend, sans-serif">${n}</text>`;
+      const lab1 = (x, y, n, d, a) => n === d ? `<text x="${x}" y="${y}" font-size="36" text-anchor="${a}" dominant-baseline="central" fill="${BLUE}" font-weight="700" pointer-events="none" font-family="Lexend, sans-serif">1 whole</text>` : n ? W1.fracSVG(a === 'start' ? x + 26 : x, y, n, d, 32) : '';
       s.m.forEach((m, b) => {
         const a = arr(m), y0 = G.tops[b], hid = isHid(ctx, b), c = cnt(m), cur = s.b === b && s.m.length > 1;
         // the bar's fraction at its left: its name ("1/2"), or what is shaded now; a "?" while it is the question
-        const lab = hid ? `?/${m.d}` : (m.name || `${c}/${m.d}`), fy = y0 + BH / 2;
-        const lh = Math.min(BH - 8, ls * 3.2), ly = fy - lh / 2;
+        const lab = hid ? `?/${m.d}` : (m.name || `${c}/${m.d}`), fy = y0 + (sh ? G.cs[b] : BH) / 2;
+        const lh = Math.min((sh ? Math.max(G.cs[b], 110) : BH) - 8, ls * 3.2), ly = fy - lh / 2;
         g += `<g class="fb-l" data-bl="${b}"><rect class="${hid ? 'qbox' : 'fb-lab' + (cur ? ' on' : '')}" x="4" y="${ly}" width="${X - 20}" height="${lh}" rx="16"/>` +
-          (hid ? `<text x="${(X - 12) / 2}" y="${fy - ls * 0.55}" font-size="${ls * 0.9}" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text><line x1="30" x2="${X - 42}" y1="${fy + 2}" y2="${fy + 2}" class="w1-fbar"/><text x="${(X - 12) / 2}" y="${fy + ls * 0.7}" font-size="${ls * 0.8}" text-anchor="middle" dominant-baseline="middle" class="t-ink" font-weight="700">${m.d}</text>`
-            : W1.textSVG((X - 12) / 2, fy, lab, ls, 't-ink')) + '</g>';
-        for (let i = 0; i < a.length; i++) {
-          const [x, yy, w] = G.rect(b, i), cc = s.col[b + ':' + i];
-          g += `<rect class="fb-part${a[i] ? ' on' : ''}" data-i="${b}:${i}" x="${x.toFixed(2)}" y="${yy}" width="${w.toFixed(2)}" height="${BH}" stroke-width="${m.d > 40 ? 1 : 2.5}"${cc ? ` style="fill:${esc(cc)}"` : ''}/>`;
-          if (s.lab && w >= 34) g += W1.fracSVG(x + w / 2, yy + BH / 2, 1, m.d, clamp(Math.min(w / 3, BH / 4), 14, 40));
-        }
+          (hid && m.ask ? `<text x="${(X - 12) / 2}" y="${fy}" font-size="${ls * 1.2}" text-anchor="middle" dominant-baseline="central" class="qtxt">?</text>` : hid ? `<text x="${(X - 12) / 2}" y="${fy - ls * 0.55}" font-size="${ls * 0.9}" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text><line x1="30" x2="${X - 42}" y1="${fy + 2}" y2="${fy + 2}" class="w1-fbar"/><text x="${(X - 12) / 2}" y="${fy + ls * 0.7}" font-size="${ls * 0.8}" text-anchor="middle" dominant-baseline="middle" class="t-ink" font-weight="700">${m.d}</text>`
+            : W1.textSVG((X - 12) / 2, fy, lab, /\d\s*\/|^.{1,3}$/.test(lab) ? ls : Math.min(ls, 205 / lab.length), 't-ink')) + '</g>';
+        let run = 0;
         for (let k = 0; k < m.nb; k++) {
-          const y = y0 + k * RH;
-          g += `<rect class="fb-edge" x="${X}" y="${y}" width="${BW}" height="${BH}"/>`;
-          if (cur) g += `<rect x="${X - 6}" y="${y - 6}" width="${BW + 12}" height="${BH + 12}" rx="8" fill="none" stroke="var(--accent)" stroke-width="4" pointer-events="none"/>`;
+          const P = sh ? G.partsOf(b, k) : null, inW = a.slice(k * m.d, (k + 1) * m.d).filter(Boolean).length;
+          for (let j = 0; j < m.d; j++) {
+            const i = k * m.d + j, cc = s.col[b + ':' + i], st = cc ? ` style="fill:${esc(cc)}"` : '', sw = m.d > 40 ? 1 : 2.5;
+            if (sh) {
+              const p = P.parts[j], ar = Math.sqrt(FS.area(p.poly));
+              g += `<path class="fb-part${a[i] ? ' on' : ''}" data-i="${b}:${i}" d="${p.path}" stroke-width="${m.d > 24 ? 1.5 : 2.5}" stroke-linejoin="round"${st}/>`;
+              const nums = vw && vw !== 'mixed';
+              if (a[i]) run++;
+              if (a[i] && nums && ar >= 26) g += num(p.c[0], p.c[1], run, clamp(ar * 0.42, 14, 40));
+              else if (s.lab && ar >= 40 && !nums) g += W1.fracSVG(p.c[0], p.c[1], 1, m.d, clamp(ar * 0.22, 12, 30));
+            } else {
+              const [x, yy, w] = G.rect(b, i);
+              g += `<rect class="fb-part${a[i] ? ' on' : ''}" data-i="${b}:${i}" x="${x.toFixed(2)}" y="${yy}" width="${w.toFixed(2)}" height="${BH}" stroke-width="${sw}"${st}/>`;
+              const nums = vw && vw !== 'mixed';
+              if (a[i]) run++;
+              if (a[i] && nums && w >= 26) g += num(x + w / 2, yy + BH / 2, run, clamp(Math.min(w * 0.5, BH * 0.42), 14, 44));
+              else if (s.lab && w >= 34 && !nums) g += W1.fracSVG(x + w / 2, yy + BH / 2, 1, m.d, clamp(Math.min(w / 3, BH / 4), 14, 40));
+            }
+          }
+          if (sh) {
+            const [cx0, cy0, cw] = G.cell(b, k);
+            g += `<path class="fb-edge" d="${P.edge}" stroke-linejoin="round"/>`;
+            if (vw && vw !== 'improper') g += lab1(cx0 + cw / 2, cy0 + cw + (inW === m.d ? 28 : 32), inW, m.d, 'middle');
+          } else {
+            const y = y0 + k * RH;
+            g += `<rect class="fb-edge" x="${X}" y="${y}" width="${BW}" height="${BH}"/>`;
+            if (cur) g += `<rect x="${X - 6}" y="${y - 6}" width="${BW + 12}" height="${BH + 12}" rx="8" fill="none" stroke="var(--accent)" stroke-width="4" pointer-events="none"/>`;
+            if (vw && vw !== 'improper') g += lab1(X + BW + 22, y + BH / 2, inW, m.d, 'start');
+          }
         }
+        if (sh && cur) { const [x1] = G.cell(b, 0), [x2, , w2] = G.cell(b, m.nb - 1); g += `<rect x="${x1 - 10}" y="${y0 - 8}" width="${x2 + w2 - x1 + 20}" height="${G.cs[b] + 16 + G.labH}" rx="12" fill="none" stroke="var(--accent)" stroke-width="4" pointer-events="none"/>`; }
       });
-      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Fraction bars">${g}</svg>`;
+      // Both: the two ways to count, for the bar picked (or the first bar past 1 whole)
+      if (vw === 'both') {
+        const b = s.m[s.b] && cnt(s.m[s.b]) ? s.b : Math.max(0, s.m.findIndex(m => cnt(m) > m.d)), m = s.m[b], W0 = FS.words(cnt(m), m.d), yW = G.H - 12 - G.wordsH + 10;
+        if (cnt(m) && !isHid(ctx, b)) g += `<text x="${(X + BW) / 2 + X / 2}" y="${yW + 34}" font-size="32" text-anchor="middle" fill="${BLUE}" font-weight="700" pointer-events="none" font-family="Lexend, sans-serif">${esc(W0.mixed)}</text>` +
+          `<text x="${(X + BW) / 2 + X / 2}" y="${yW + 84}" font-size="32" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none" font-family="Lexend, sans-serif">${esc(W0.improper)}</text>`;
+      }
+      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Fraction bars${sh ? ' as ' + shp + 's' : ''}">${g}</svg>`;
       ctx.minFs = 30; size(ctx, G.W, G.H);
     },
     paint(s, b, i, val) { const m = s.m[b]; if (!m) return; const a = arr(m); if (i >= a.length) return; a[i] = val; if (!val) delete s.col[b + ':' + i]; m.on = a.join(''); },
@@ -251,7 +326,7 @@
         },
       });
     },
-    partC(ctx, b, i) { const G = geo(ctx.s), m = ctx.s.m[b] || ctx.s.m[0], [x, y, w, h] = G.rect(Math.min(b, ctx.s.m.length - 1), clamp(i, 0, m.on.length - 1)); return P2S(ctx, x + w / 2, y + h / 2); },
+    partC(ctx, b, i) { const G = geo(ctx.s, drawnShape(ctx), viewOf(ctx)), m = ctx.s.m[b] || ctx.s.m[0], [x, y, w, h] = G.rect(Math.min(b, ctx.s.m.length - 1), clamp(i, 0, m.on.length - 1)); return P2S(ctx, x + w / 2, y + h / 2); },
     help: [
       { demo: 'paint', say: 'Tap a part to shade it. Drag across a bar to shade many parts.', show: ctx => ({ pts: [def.partC(ctx, 0, 0), def.partC(ctx, 0, Math.floor(ctx.s.m[0].d / 2)), def.partC(ctx, 0, ctx.s.m[0].d - 1)] }) },
       { demo: 'step', say: 'Use Parts − and + to cut the bar into more or fewer equal parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-cc="den"][data-cd="1"]')] }) },
@@ -263,7 +338,7 @@
       'Cut each part in 2 (in the gear): the shading stays, so 1/2 = 2/4 is seen.',
       'Color 2 parts one color and 1 part another with the pen\'s Color parts to show 2/5 + 1/5.'],
     coach: [
-      { at: ctx => { const G = geo(ctx.s), [x, y] = G.rect(0, 0); return R2S(ctx, x, y, BW * 0.4, G.BH); }, say: 'Tap a part to shade it, or drag across the bar.', side: 'below' },
+      { at: ctx => { const G = geo(ctx.s, drawnShape(ctx), viewOf(ctx)), [x, y, w, h] = G.rect(0, 0); return R2S(ctx, x, y, G.sh ? w : BW * 0.4, G.sh ? h : G.BH); }, say: 'Tap a part to shade it, or drag across the bar.', side: 'below' },
       HELPBTN],
     cnt, geo,
   };

@@ -40,7 +40,7 @@
   {
    "n": 5,
    "say": "Answer the 3 checks on your own.",
-   "ask": "What is the value of the 2 in 214,254?",
+   "ask": "What is the value of the first 2 in 214,254?",
    "look_for": {
     "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
     "mistake": "Writes 2 in box 6: gives the digit, not its value."
@@ -49,7 +49,7 @@
   {
    "n": 6,
    "say": "Tick each answer you got right.",
-   "ask": "What is the value of the 2 in 214,254?",
+   "ask": "What is the value of the first 2 in 214,254?",
    "look_for": {
     "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
     "mistake": "Writes 2 in box 6: gives the digit, not its value."
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "How do we write 426,281 in words?",
+   "say": "Read the 3 digits before the comma, say thousand, then read the rest.",
+   "ask": "How do we write 735,148 in words?",
    "look_for": {
     "right": "seven hundred thirty-five thousand, one hundred forty-eight",
-    "mistake": "Writes four hundred twenty-six, two hundred eighty-one: leaves out thousand."
+    "mistake": "Leaves out the word thousand."
    }
   },
   {
    "n": 17,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "How do we write 426,281 in words?",
+   "say": "Read the 3 digits before the comma, say thousand, then read the rest.",
+   "ask": "How do we write 219,563 in words?",
    "look_for": {
     "right": "two hundred nineteen thousand, five hundred sixty-three",
-    "mistake": "Writes four hundred twenty-six, two hundred eighty-one: leaves out thousand."
+    "mistake": "Leaves out the word thousand."
    }
   },
   {

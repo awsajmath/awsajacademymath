@@ -61,7 +61,7 @@ L = dict(
         dict(stars=2, prompt="Write the number.", svg=B10(8, 3), work=TO, a="8 tens 3 ones · 83"),
         dict(stars=2, prompt="Count the straws.", svg=bundles(9, loose=4, s=0.7, per=5), work=TO, a="9 tens 4 ones · 94"),
         dict(stars=2, prompt="Draw tens and ones to show 42.", work=DRAW, a="4 rods and 2 cubes"),
-        dict(stars=3, prompt="Tiny says there are 70 straws. Is Tiny right? Circle.", svg=bundles(2, loose=5, s=0.85), work=yes_no() + eq("The number is {B}."),
+        dict(stars=3, prompt="Joud says there are 70 straws. Is Joud right? Circle.", svg=bundles(2, loose=5, s=0.85), work=yes_no() + eq("The number is {B}."),
              a="No. 2 tens and 5 ones = 25 straws"),
         dict(stars=3, wide=True, work_grid=True, prompt="Yousef needs 68 candles. Yousef has 4 boxes. Each box has 10 candles. How many more candles does Yousef need?",
              svg=bundles(4, loose=0, s=0.8), work=eq("Yousef needs {B} more candles."),
@@ -69,7 +69,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write the number.", svg=B10(4, 5), work=TO, a="4 tens 5 ones · 45"),
-        dict(wide=True, prompt="Tiny says the number is 14. Is Tiny right? What is the number?", svg=B10(8, 6), work=yes_no() + eq("The number is {B}."), a="No. 86 (8 tens and 6 ones)"),
+        dict(wide=True, prompt="Dawood says the number is 14. Is Dawood right? What is the number?", svg=B10(8, 6), work=yes_no() + eq("The number is {B}."), a="No. 86 (8 tens and 6 ones)"),
     ],
 )
 
@@ -94,8 +94,8 @@ L["guide"]["Learn"] = """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = 10 ones
 L["guide"]["We Do"] = """<h4>Bundles of 10</h4><p>“Each bundle has 10 straws. We do not untie it.” Count 10, 20, 30, then the loose ones.</p>
 <h4>Watch for</h4><ul><li><b>Counts each bundle as 1:</b> “A bundle is ten. Count in tens.”</li><li><b>Counts every straw one by one:</b> “Each bundle is a ten. 10, 20, 30, then the ones.”</li></ul>"""
 L["guide"]["You Do"] = """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and straw bundles on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read a base 10 or bundle picture and say “___ tens ___ ones, the number is ___”. Leave Tiny and Yousef's candles (★★★) until the tens are secure.</p>"""
-L["guide"]["Exit"] = """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rods and 5 cubes: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li><li>Tiny says 14 for 8 tens and 6 ones: it is 86. Shows: value, not object count.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: read a base 10 or bundle picture and say “___ tens ___ ones, the number is ___”. Leave Joud and Yousef's candles (★★★) until the tens are secure.</p>"""
+L["guide"]["Exit"] = """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rods and 5 cubes: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li></ul>
 <h4>Show call</h4><p>5 bundles of 10 and 3 loose straws: “How many? Did you count in tens or in ones?” (53)</p>"""
 L["guide"]["Sheet"] = """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>Base 10, ten frames and straw bundles on the tables.</p>"""
@@ -168,9 +168,9 @@ guides(L, "youdo", [
     _gd(intro="In this problem we draw 42.", steps="1. 42 is 4 tens and 2 ones. 2. Draw 4 rods. 3. Draw 2 cubes.",
         tools=[BU(4, 2)], point="★★ Show a number with tens and ones.", tell="“Draw a long stick for each ten.”", ell="Frame: “I drew 4 tens and 2 ones.”",
         tier2="Build it first, then draw.", watch="Drawing 42 cubes. Response: “Draw tens: 4 rods.”"),
-    _gd(intro="In this problem we check what Tiny says.", steps="1. Count the bundles: 10, 20. 2. Count on: 21 ... 25. 3. 25, not 70: No.",
-        tools=[BU(2, 5)], point="★★★ Count the value, not the number of things.", tell="“Is each bundle worth 10?”", ell="Frame: “Tiny is wrong because ___.”",
-        tier2="Use real bundles.", watch="Agreeing with Tiny. Response: “Count in tens: 10, 20, then the ones.”", reveals="Values tens and ones. Skip if overloaded."),
+    _gd(intro="In this problem we check what Joud says.", steps="1. Count the bundles: 10, 20. 2. Count on: 21 ... 25. 3. 25, not 70: No.",
+        tools=[BU(2, 5)], point="★★★ Count the value, not the number of things.", tell="“Is each bundle worth 10?”", ell="Frame: “Joud is wrong because ___.”",
+        tier2="Use real bundles.", watch="Agreeing with Joud. Response: “Count in tens: 10, 20, then the ones.”", reveals="Values tens and ones. Skip if overloaded."),
     _gd(intro="In this problem Yousef needs more candles.", steps="1. 68 is 6 tens and 8 ones. 2. Yousef has 4 tens. 3. Yousef needs 2 tens and 8 ones: 28.",
         tools=[BU(4, 0), HS(68)], point="★★★ Find the missing tens and ones.", tell="“How many tens is 68?”", ell="Frame: “Yousef needs ___ more.”",
         tier2="Build 68, then cover 4 tens.", watch="Writing 64. Response: “The boxes are tens, not ones.”", reveals="Uses place value in a story. Skip if overloaded."),
@@ -178,7 +178,7 @@ guides(L, "youdo", [
 guides(L, "exit", [
     _gd(intro="In this problem we count rods and cubes.", steps=["Count the rods: 40.", "Count on: 45."], point="Read tens and ones.",
         reveals="45. Students who write 54 reverse the digits.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 54. Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem we check Tiny's number.", steps=["Count the rods: 80.", "Count on: 86."], point="Value, not the number of pieces.",
+    _gd(intro="In this problem we check Dawood's number.", steps=["Count the rods: 80.", "Count on: 86."], point="Value, not the number of pieces.",
         reveals="86. Students who write 14 count pieces.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 14. Note it for tomorrow."),
 ])
 
@@ -214,7 +214,7 @@ SUPPORT = {
     "ido": [S_to(3, 2, "frames"), S_to(4, 7)],
     "wedo": [S_to(3, 7, "frames"), S_to(4, 8), S_to(3, 6, "straws"), S_to(5, 2, "straws")],
     "youdo": [S_to(6, 0, "straws"), S_to(7, 2), S_to(3, 4), S_to(8, 3), S_to(9, 4, "straws"), S_to(4, 2),
-              S(["Build Tiny's picture: 2 bundles and 5 straws.", "Count the bundles in tens: 10, 20.", "Count on: 21 ... 25.", "25 is not 70."],
+              S(["Build Joud's picture: 2 bundles and 5 straws.", "Count the bundles in tens: 10, 20.", "Count on: 21 ... 25.", "25 is not 70."],
                 ["Draw 2 sticks and 5 dots.", "Write 20 + 5 = 25."], "“Each bundle is worth 10. 2 tens and 5 ones is 25.”", [BU(2, 5), {"k": "pvchart", "cols": ["T", "O"], "digits": 25}]),
               S(["Build 68: 6 rods and 8 cubes.", "Cover 4 rods: Yousef has these.", "Count what is left: 2 rods and 8 cubes, 28."],
                 ["Draw a bar of 68.", "Split it: 40 and ?.", "Count on from 40 to 68: 2 tens and 8 ones."], "“Yousef has 4 tens. 68 needs 6 tens and 8 ones. 2 tens and 8 ones more.”",
@@ -364,7 +364,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[82, 83, 84], answer=83, correct_when='Shows 83 (the number cards): 8 tens 3 ones · 83', tool={'k': 'bundles', 'tens': 8, 'ones': 3}),
         dict(mode='hold_up', card='number', prompt='Show how many with your number cards.', choices=[93, 94, 95], answer=94, correct_when='Shows 94 (the number cards): 9 tens 4 ones · 94', tool={'k': 'bundles', 'tens': 9, 'ones': 4}),
         dict(mode='build', prompt='Use straw bundles to show 42.', correct_when='Builds it: 4 rods and 2 cubes', tool={'k': 'bundles', 'tens': 4, 'ones': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 2 tens and 5 ones = 25 straws', tool={'k': 'bundles', 'tens': 2, 'ones': 5}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 2 tens and 5 ones = 25 straws', tool={'k': 'bundles', 'tens': 2, 'ones': 5}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[27, 28, 29], answer=28, correct_when='Shows 28 (the number cards): 2 more tens and 8 more ones = 28 candles', tool={'k': 'bundles', 'tens': 4, 'ones': 0}),
     ],
     "exit": [

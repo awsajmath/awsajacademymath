@@ -1,0 +1,611 @@
+{
+ "warm-2": {
+  "goal": "We find: 2/3 of 12.",
+  "steps": [
+   "Draw a bar for 12 in 3 equal parts.",
+   "Find 1 part: 12 ÷ 3 = 4.",
+   "2/3 is 2 parts: 2 × 4 = 8.",
+   "So 2/3 of 12 = 8."
+  ],
+  "why": "1 part is 4, and 2/3 is 2 parts: 2 × 4 = 8.",
+  "say": [
+   "1 part: 12 ÷ 3 = 4.",
+   "2 parts: 2 × 4 = 8.",
+   "2/3 of 12 is 8."
+  ],
+  "answer": "2/3 of 12 = 8."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 6,750 rounded to the nearest thousand.",
+  "steps": [
+   "6,750 is between 6,000 and 7,000.",
+   "Mark halfway: 6,500.",
+   "6,750 is after halfway.",
+   "6,750 is nearer 7,000 than 6,000.",
+   "So 6,750 rounds to 7,000."
+  ],
+  "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
+  "say": [
+   "6,750 is between 6,000 and 7,000.",
+   "It is after halfway.",
+   "6,750 rounds to 7,000."
+  ],
+  "answer": "6,750 rounds to 7,000."
+ },
+ "ido-0": {
+  "goal": "We find: how many crayons are 2 inches long.",
+  "steps": [
+   "Each X is 1 crayon.",
+   "Find 2 on the number line.",
+   "Touch each X above 2 and count.",
+   "So there are 3 Xs above 2. 3 crayons are 2 inches long."
+  ],
+  "why": "Each X is 1 crayon, so the Xs above 2 show how many are 2 inches long.",
+  "say": [
+   "Each X is 1 crayon.",
+   "Count the Xs above 2.",
+   "3 crayons are 2 inches long."
+  ],
+  "answer": "3 crayons are 2 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many paper strips are 1 inch long.",
+  "steps": [
+   "Each X is 1 paper strip.",
+   "Find 1 on the number line.",
+   "Touch each X above 1 and count.",
+   "So there are 3 Xs above 1. 3 paper strips are 1 inch long."
+  ],
+  "why": "Each X is 1 paper strip, so the Xs above 1 show how many are 1 inch long.",
+  "say": [
+   "Each X is 1 paper strip.",
+   "Count the Xs above 1.",
+   "3 paper strips are 1 inch long."
+  ],
+  "answer": "3 paper strips are 1 inch long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "1 layer has 2 rows of 4 cubes: 4 × 2 = 8.",
+   "Count the layers: 2. Multiply: 8 × 2.",
+   "So 8 × 2 = 16. There are 16 cubes."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube. The hidden cubes count too.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "8 × 2 = 16."
+  ],
+  "answer": "There are 16 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: 1/4 + 1/4 + 1/4.",
+  "steps": [
+   "Shade 1 fourth and then 1 fourth and 1 fourth more on a bar of 4 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 4.",
+   "So 1 + 1 + 1 = 3: 1/4 + 1/4 + 1/4 = 3/4."
+  ],
+  "why": "The parts are all fourths. We count them, and the denominator stays 4.",
+  "say": [
+   "Fourths stay fourths.",
+   "I add the numerators.",
+   "The denominator stays 4."
+  ],
+  "answer": "3/4"
+ },
+ "wedo-0": {
+  "goal": "We find: how many ribbons are 5/8 inch long.",
+  "steps": [
+   "Each X is 1 ribbon.",
+   "Find 5/8 on the number line.",
+   "Touch each X above 5/8 and count.",
+   "So there are 3 Xs above 5/8. 3 ribbons are 5/8 inch long."
+  ],
+  "why": "Each X is 1 ribbon, so the Xs above 5/8 show how many are 5/8 inch long.",
+  "say": [
+   "Each X is 1 ribbon.",
+   "Count the Xs above 5/8.",
+   "3 ribbons are 5/8 inch long."
+  ],
+  "answer": "3 ribbons are 5/8 inch long."
+ },
+ "exit-0": {
+  "goal": "We find: how many bead strings are 3/4 inch long.",
+  "steps": [
+   "Each X is 1 bead string.",
+   "Find 3/4 on the number line.",
+   "Touch each X above 3/4 and count.",
+   "So there are 3 Xs above 3/4. 3 bead strings are 3/4 inch long."
+  ],
+  "why": "Each X is 1 bead string, so the Xs above 3/4 show how many are 3/4 inch long.",
+  "say": [
+   "Each X is 1 bead string.",
+   "Count the Xs above 3/4.",
+   "3 bead strings are 3/4 inch long."
+  ],
+  "answer": "3 bead strings are 3/4 inch long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 144, 132, 32, 46]]}, {"k": "own", "marks": [["ring", 144, 132, 32, 46], ["ring", 144, 44, 32, 80]]}, [{"k": "own", "marks": [["ring", 144, 44, 32, 80], ["t", 160, 30, "3", "b", 22]], "h": 230}, {"k": "gk", "p": [["eq", "{b:3} bead strings", 36]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: how many days there are.",
+  "steps": [
+   "Each X is 1 day.",
+   "Count the Xs above each number.",
+   "Add the 3 counts.",
+   "So 2 + 3 + 2 = 7. There are 7 days."
+  ],
+  "why": "Each X is 1 day, so all the Xs together give the total.",
+  "say": [
+   "Each X is 1 day.",
+   "Add all the stacks.",
+   "There are 7 days."
+  ],
+  "answer": "There are 7 days."
+ },
+ "youdo-5": {
+  "goal": "We find: how many more ribbons are 3/8 inch than 1/8 inch.",
+  "steps": [
+   "Each X is 1 ribbon.",
+   "Find 3/8 and 1/8 on the number line.",
+   "Count the Xs above 3/8 and above 1/8.",
+   "Subtract to find how many more.",
+   "So 4 − 2 = 2. 2 more ribbons are 3/8 inch than 1/8 inch."
+  ],
+  "why": "The difference between the two stacks tells how many more.",
+  "say": [
+   "Count the Xs above 3/8.",
+   "Count the Xs above 1/8.",
+   "4 − 2 = 2.",
+   "2 more ribbons."
+  ],
+  "answer": "2 more ribbons are 3/8 inch than 1/8 inch."
+ },
+ "pre-0": {
+  "goal": "We find: the fraction at the X.",
+  "steps": [
+   "The line from 0 to 1 has 4 equal spaces. Each space is 1/4.",
+   "Count the spaces from 0 to the X: 1, 2, 3.",
+   "So the X is at 3/4 inch."
+  ],
+  "why": "The bottom number is how many equal spaces make 1. The top number is how many we count.",
+  "say": [
+   "4 equal spaces make 1.",
+   "The X is 3 spaces from 0.",
+   "The X is at 3 fourths."
+  ],
+  "answer": "The X is at 3/4 inch.",
+  "pic": {
+   "fp": "eks0w1",
+   "see": [
+    ["Look at the line from 0 to 1. Count the equal spaces.", {"k": "own", "marks": [["t", 76, 74, "1", "o", 22], ["t", 156, 74, "2", "o", 22], ["t", 236, 74, "3", "o", 22], ["t", 316, 74, "4", "o", 22]]}],
+    ["Start at 0. Count the spaces to the X.", {"k": "own", "marks": [["ring", 258, 10, 36, 28], ["line", 36, 45, 276, 45, "o"]]}],
+    ["So write the fraction: spaces to the X on top, all the spaces below.", {"k": "own", "marks": [["line", 36, 45, 276, 45, "o"], ["ring", 258, 10, 36, 28], ["t", 276, 86, "?", "r", 26]]}]
+   ]
+  },
+  "fill": ["3/4"]
+ },
+ "pre-2": {
+  "goal": "We find: how many eighths make 1/2.",
+  "steps": [
+   "The whole bar is 8 eighths.",
+   "1/2 is one of 2 equal parts of the bar. Share the 8 eighths into 2.",
+   "So 8 ÷ 2 = 4. 1/2 = 4 eighths."
+  ],
+  "why": "1/2 and 4/8 cover the same part of the bar.",
+  "say": [
+   "The whole is 8 eighths.",
+   "Half of 8 is 4.",
+   "1 half is 4 eighths."
+  ],
+  "answer": "1/2 = 4 eighths (4/8).",
+  "pic": {
+   "fp": "1lijltb",
+   "see": [
+    ["Look at 1/2. Draw a bar. Color 1 half.", [{"k": "own", "h": 140}, {"k": "frac", "items": [[1, 2, "1/2"]]}]],
+    ["Cut the whole bar into 8 equal parts. Each part is 1 eighth.", {"k": "frac", "items": [[1, 2, "", "o", 4]]}],
+    ["So count the colored eighths. Write how many.", {"k": "frac", "items": [[1, 2, "?/8", "o", 4]]}]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "ido-1": {
+  "goal": "We find: where to draw one X for each leaf.",
+  "steps": [
+   "1/4: 1 card, 1 X.",
+   "1/2: 2 cards, 2 X's.",
+   "3/4: 3 cards, 3 X's.",
+   "1: 1 card, 1 X.",
+   "So draw 1 X at 1/4, 2 at 1/2, 3 at 3/4 and 1 at 1. That is 7 X's."
+  ],
+  "why": "Each X stands for one leaf. The number of X's must be the same as the number of cards.",
+  "say": [
+   "One card, one X.",
+   "Three leaves are 3 fourths inch.",
+   "7 cards, 7 X's."
+  ],
+  "answer": "1/4: 1 X. 1/2: 2 X's. 3/4: 3 X's. 1: 1 X.",
+  "pic": {
+   "fp": "mvla07",
+   "make": [
+    ["Put the 7 leaf cards on the table. Make a floor number line from 0 to 1.", [{"k": "cards", "items": ["1/4", "1/2", "1/2", "3/4", "3/4", "3/4", "1"], "w": 7}, {"k": "own", "marks": [], "crop": [324, 50, 392, 150]}]],
+    ["Take the first card, 1/4. Walk to 1/4. Put down a sticky note X.", [{"k": "cards", "items": ["1/4", "1/2", "1/2", "3/4", "3/4", "3/4", "1"], "w": 7, "now": [0]}, {"k": "own", "marks": [["t", 440, 100, "X", "b", 26]], "crop": [324, 50, 392, 150]}]],
+    ["Turn that card over. Take the next card, 1/2. Put an X above 1/2.", [{"k": "cards", "items": ["1/4", "1/2", "1/2", "3/4", "3/4", "3/4", "1"], "w": 7, "now": [1], "dim": [0]}, {"k": "own", "marks": [["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26]], "crop": [324, 50, 392, 150]}]]
+   ],
+   "see": [
+    ["Read the first card: 1/4. Find 1/4 on the line.", {"k": "own", "marks": [["ring", 2, 38, 66, 58], ["ring", 420.0, 135, 40, 39]]}],
+    ["Draw 1 X above 1/4. Cross off the card.", {"k": "own", "marks": [["x", 8, 44, 54, 46], ["t", 440, 100, "X", "b", 26]]}],
+    ["Two cards say 1/2. Draw an X for each one. Put one above the other.", {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26]]}],
+    ["Now find the cards that say 3/4. How many X's do they need?", {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["ring", 218, 38, 66, 58], ["ring", 2, 100, 66, 58], ["ring", 74, 100, 66, 58], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["t", 600, 98, "?", "r", 28]]}],
+    ["So draw the X's for the cards that are left. Check: 7 cards, 7 X's.", {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["t", 600, 98, "?", "r", 28], ["t", 680, 98, "?", "r", 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["t", 440, 100, "X", "b", 26]]},
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26]]},
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["ring", 218, 38, 66, 58], ["ring", 2, 100, 66, 58], ["ring", 74, 100, 66, 58], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["t", 600, 98, "?", "r", 28]]},
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["ring", 218, 38, 66, 58], ["ring", 2, 100, 66, 58], ["ring", 74, 100, 66, 58], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["t", 600, 98, "?", "r", 28]]},
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["x", 224, 44, 54, 46], ["x", 8, 106, 54, 46], ["x", 80, 106, 54, 46], ["x", 152, 106, 54, 46], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["t", 600, 100, "X", "b", 26], ["t", 600, 75, "X", "b", 26], ["t", 600, 50, "X", "b", 26], ["t", 680, 100, "X", "b", 26]]}
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the total water in the 1/2-liter cups.",
+  "steps": [
+   "There are 3 X's above 1/2. That is 3 cups of 1/2 liter.",
+   "3 × 1/2 is 3 halves.",
+   "2 halves make 1 whole liter. 1 half is left.",
+   "So 3 × 1/2 = 3/2 = 1 1/2 liters."
+  ],
+  "why": "Each X is a cup of the same size, 1/2 liter, and we have 3 of them.",
+  "say": [
+   "3 cups of 1 half liter.",
+   "3 halves in all.",
+   "That is 1 and 1 half liters."
+  ],
+  "answer": "There are 1 1/2 liters in the 1/2-liter cups.",
+  "pic": {
+   "fp": "16lqqlf",
+   "make": [
+    ["Pour 1/2 liter of water into each of 3 cups.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "1/2 L"}, {"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "1/2 L"}, {"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "1/2 L"}]}],
+    ["Pour cup 1 and cup 2 into a 1 liter jug. The jug is full.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 1, "unit": "L", "lab": 1, "t": "cups 1 and 2"}, {"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "cup 3"}]}],
+    ["Cup 3 is still here. How much water is there in all?", "="]
+   ],
+   "see": [
+    ["Look at 1/2 on the line. Count the X's above it.", {"k": "own", "marks": [["ring", 176, 34, 40, 81], ["ring", 178, 134, 36, 40]], "crop": [0, 0, 392, 200]}],
+    ["Each X is one cup of 1/2 liter. Draw 1/2 for each X.", [{"k": "own", "marks": [["ring", 176, 34, 40, 81]], "crop": [0, 0, 392, 200], "h": 170}, {"k": "frac", "items": [[1, 2, "", "o"], [1, 2, "", "o"], [1, 2, "", "o"]]}]],
+    ["Put the halves together. 2 halves make 1 whole.", [{"k": "own", "marks": [["ring", 176, 34, 40, 81]], "crop": [0, 0, 392, 200], "h": 170}, {"k": "frac", "items": [[3, 2]]}]],
+    ["So write how many liters 3 halves make.", [{"k": "own", "marks": [["ring", 176, 34, 40, 81]], "crop": [0, 0, 392, 200], "h": 170}, {"k": "frac", "items": [[3, 2, "? liters"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 176, 34, 40, 81], ["ring", 178, 134, 36, 40]], "crop": [0, 0, 392, 200]},
+    [{"k": "own", "marks": [["ring", 176, 34, 40, 81]], "crop": [0, 0, 392, 200], "h": 170}, {"k": "frac", "items": [[1, 2, "", "o"], [1, 2, "", "o"], [1, 2, "", "o"]]}],
+    [{"k": "own", "marks": [["ring", 176, 34, 40, 81]], "crop": [0, 0, 392, 200], "h": 170}, {"k": "frac", "items": [[3, 2]]}],
+    [{"k": "own", "marks": [["ring", 176, 34, 40, 81]], "h": 170, "crop": [0, 0, 392, 200]}, {"k": "frac", "items": [[3, 2]]}, {"k": "gk", "p": [["eq", "3 × 1/2 = 3/2 = {b:1 1/2} liters", 32]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: where to draw one X for each bean plant.",
+  "steps": [
+   "1/2: 1 card, 1 X.",
+   "1: 2 cards, 2 X's.",
+   "1 1/2: 3 cards, 3 X's.",
+   "2: 1 card, 1 X.",
+   "So draw 1 X at 1/2, 2 at 1, 3 at 1 1/2 and 1 at 2. That is 7 X's."
+  ],
+  "why": "Each X stands for one plant. The number of X's must be the same as the number of cards.",
+  "say": [
+   "One card, one X.",
+   "1 and 1 half has three X's.",
+   "7 cards, 7 X's."
+  ],
+  "answer": "1/2: 1 X. 1: 2 X's. 1 1/2: 3 X's. 2: 1 X.",
+  "pic": {
+   "fp": "nouznp",
+   "make": [
+    ["Hand out the 7 cards. Make a floor number line. Each step is 1/2.", [{"k": "cards", "items": ["1/2", "1", "1", "1 1/2", "1 1/2", "1 1/2", "2"], "w": 7}, {"k": "own", "marks": [], "crop": [324, 50, 392, 150]}]],
+    ["The student with 1/2 walks to 1/2. Put down a sticky note X.", [{"k": "cards", "items": ["1/2", "1", "1", "1 1/2", "1 1/2", "1 1/2", "2"], "w": 7, "now": [0]}, {"k": "own", "marks": [["t", 440, 100, "X", "b", 26]], "crop": [324, 50, 392, 150]}]],
+    ["Two students have 1. They put their X's at 1, one above the other.", [{"k": "cards", "items": ["1/2", "1", "1", "1 1/2", "1 1/2", "1 1/2", "2"], "w": 7, "now": [1, 2], "dim": [0]}, {"k": "own", "marks": [["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26]], "crop": [324, 50, 392, 150]}]]
+   ],
+   "see": [
+    ["Read the first card: 1/2. Find 1/2 on the line.", {"k": "own", "marks": [["ring", 2, 38, 66, 58], ["ring", 420.0, 135, 40, 39]]}],
+    ["Draw 1 X above 1/2. Cross off the card.", {"k": "own", "marks": [["x", 8, 44, 54, 46], ["t", 440, 100, "X", "b", 26]]}],
+    ["Two cards say 1. Draw 2 X's above 1. Cross off the cards.", {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26]]}],
+    ["Find the cards that say 1 1/2. It is halfway from 1 to 2. How many X's?", {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["ring", 218, 38, 66, 58], ["ring", 2, 100, 66, 58], ["ring", 74, 100, 66, 58], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["ring", 580.0, 135, 40, 39], ["t", 600, 98, "?", "r", 28]]}],
+    ["So draw the X's for the cards that are left. Check: 7 cards, 7 X's.", {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["t", 600, 98, "?", "r", 28], ["t", 680, 98, "?", "r", 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["t", 440, 100, "X", "b", 26]]},
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26]]},
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["ring", 218, 38, 66, 58], ["ring", 2, 100, 66, 58], ["ring", 74, 100, 66, 58], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["ring", 580, 135, 40, 39], ["t", 600, 98, "?", "r", 28]]},
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["ring", 218, 38, 66, 58], ["ring", 2, 100, 66, 58], ["ring", 74, 100, 66, 58], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["ring", 580, 135, 40, 39], ["t", 600, 98, "?", "r", 28]]},
+    {"k": "own", "marks": [["x", 8, 44, 54, 46], ["x", 80, 44, 54, 46], ["x", 152, 44, 54, 46], ["x", 224, 44, 54, 46], ["x", 8, 106, 54, 46], ["x", 80, 106, 54, 46], ["x", 152, 106, 54, 46], ["t", 440, 100, "X", "b", 26], ["t", 520, 100, "X", "b", 26], ["t", 520, 75, "X", "b", 26], ["t", 600, 100, "X", "b", 26], ["t", 600, 75, "X", "b", 26], ["t", 600, 50, "X", "b", 26], ["t", 680, 100, "X", "b", 26]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the difference between the heaviest bag and the lightest bag.",
+  "steps": [
+   "The heaviest bag is the X furthest right: 1 1/2 kg.",
+   "The lightest bag is the X furthest left: 1/2 kg.",
+   "Difference means how much more. Take the light bag away from the heavy bag.",
+   "So 1 1/2 − 1/2 = 1. The difference is 1 kg."
+  ],
+  "why": "On the line, the difference is the space between the two X's.",
+  "say": [
+   "Heaviest: 1 and 1 half kg.",
+   "Lightest: 1 half kg.",
+   "The difference is 1 kg."
+  ],
+  "answer": "The difference is 1 1/2 − 1/2 = 1 kg.",
+  "pic": {
+   "fp": "dq0lyr",
+   "make": [
+    ["Make the heaviest bag, 1 1/2 kg, with 1/2 strips.", {"k": "frac", "items": [[3, 2, "1 1/2 kg", "o"]]}],
+    ["Make the lightest bag, 1/2 kg, under it.", {"k": "frac", "items": [[3, 2, "1 1/2 kg", "o"], [1, 2, "1/2 kg", "g"]]}],
+    ["Take 1/2 away from the heaviest bag. How much is left?", {"k": "frac", "items": [[3, 2, "", "o"]], "x": [0, 1]}]
+   ],
+   "see": [
+    ["Find the X furthest right. This is the heaviest bag: 1 1/2 kg.", {"k": "own", "marks": [["ring", 265, 86, 34, 28]], "crop": [0, 0, 400, 200]}],
+    ["Find the X furthest left. This is the lightest bag: 1/2 kg.", {"k": "own", "marks": [["ring", 265, 86, 34, 28], ["ring", 101, 86, 34, 28]], "crop": [0, 0, 400, 200]}],
+    ["Draw a jump from the left X to the right X.", {"k": "own", "marks": [["ring", 265, 86, 34, 28], ["ring", 101, 86, 34, 28], ["line", 118, 50, 118, 82, "o"], ["line", 282, 50, 282, 82, "o"], ["arrow", 118, 52, 282, 52, "o"], ["t", 200.0, 40, "?", "r", 26]], "crop": [0, 0, 400, 200]}],
+    ["So count the 1/4 spaces in the jump. Write how many kg that is.", {"k": "own", "marks": [["ring", 265, 86, 34, 28], ["ring", 101, 86, 34, 28], ["line", 118, 50, 118, 82, "o"], ["line", 282, 50, 282, 82, "o"], ["arrow", 118, 52, 282, 52, "o"], ["t", 200.0, 40, "?", "r", 26], ["line", 118, 120, 282, 120, "o"]], "crop": [0, 0, 400, 200]}]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "wedo-3": {
+  "goal": "We find: the total juice in the 1/4-liter bottles.",
+  "steps": [
+   "There are 4 X's above 1/4. That is 4 bottles of 1/4 liter.",
+   "4 × 1/4 is 4 fourths.",
+   "4 fourths fill the whole bar.",
+   "So 4 × 1/4 = 4/4 = 1 liter."
+  ],
+  "why": "4 fourths make 1 whole.",
+  "say": [
+   "4 bottles of 1 fourth liter.",
+   "4 fourths make 1 whole.",
+   "There is 1 liter of juice."
+  ],
+  "answer": "There is 1 liter in the 1/4-liter bottles.",
+  "pic": {
+   "fp": "a32fwu",
+   "make": [
+    ["Fill 4 bottles with 1/4 liter of juice each.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}]}],
+    ["Pour 2 bottles into a 1 liter jug.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.5, "unit": "L", "lab": 1, "t": "jug"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 3"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 4"}]}],
+    ["Pour in bottle 3. How full will the jug be after bottle 4?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.75, "unit": "L", "lab": 1, "t": "jug"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 4"}]}]
+   ],
+   "see": [
+    ["Look at 1/4 on the line. Count the X's above it.", {"k": "own", "marks": [["ring", 96, 34, 40, 106], ["ring", 98, 159, 36, 40]], "crop": [0, 0, 392, 225]}],
+    ["Each X is one bottle of 1/4 liter. Draw 1/4 for each X.", [{"k": "own", "marks": [["ring", 96, 34, 40, 106]], "crop": [0, 0, 392, 225], "h": 170}, {"k": "frac", "items": [[1, 4, "", "o"], [1, 4, "", "o"], [1, 4, "", "o"], [1, 4, "", "o"]]}]],
+    ["Put the fourths together in one bar.", [{"k": "own", "marks": [["ring", 96, 34, 40, 106]], "crop": [0, 0, 392, 225], "h": 170}, {"k": "frac", "items": [[4, 4]]}]],
+    ["So write how many liters the 4 fourths make.", [{"k": "own", "marks": [["ring", 96, 34, 40, 106]], "crop": [0, 0, 392, 225], "h": 170}, {"k": "frac", "items": [[4, 4, "?"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 96, 34, 40, 106], ["ring", 98, 159, 36, 40]], "crop": [0, 0, 392, 225]},
+    [{"k": "own", "marks": [["ring", 96, 34, 40, 106]], "crop": [0, 0, 392, 225], "h": 170}, {"k": "frac", "items": [[1, 4, "", "o"], [1, 4, "", "o"], [1, 4, "", "o"], [1, 4, "", "o"]]}],
+    [{"k": "own", "marks": [["ring", 96, 34, 40, 106]], "crop": [0, 0, 392, 225], "h": 170}, {"k": "frac", "items": [[4, 4]]}],
+    [{"k": "own", "marks": [["ring", 96, 34, 40, 106]], "crop": [0, 0, 392, 225], "h": 170}, {"k": "bar", "rows": [{"top": "4/4 = 1 liter", "n": [4, 1, "1/4", "o"]}]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the difference between the longest shell and the shortest shell.",
+  "steps": [
+   "The longest shell is the X furthest right: 1 3/4 inches.",
+   "The shortest shell is the X furthest left: 3/4 inch.",
+   "Difference means how much longer. Take the short length away from the long length.",
+   "So 1 3/4 − 3/4 = 1. The difference is 1 inch."
+  ],
+  "why": "On the line, the difference is the space between the two X's.",
+  "say": [
+   "Longest: 1 and 3 fourths inches.",
+   "Shortest: 3 fourths inch.",
+   "The difference is 1 inch."
+  ],
+  "answer": "The difference is 1 3/4 − 3/4 = 1 inch.",
+  "pic": {
+   "fp": "154r4yo",
+   "make": [
+    ["Cut a paper strip for the longest shell: 1 3/4 inches. Check it with a ruler.", {"k": "rule", "hi": 2, "unit": "in", "mm": true, "obj": [0, 1.75, "1 3/4"]}],
+    ["Cut a strip for the shortest shell: 3/4 inch.", {"k": "rule", "hi": 2, "unit": "in", "mm": true, "obj": [0, 0.75, "3/4"]}],
+    ["Put the short strip under the long strip. Look at the extra part. How long is it?", {"k": "bar", "rows": [{"lab": "longest", "parts": [[0.75, "3/4", "o"], [1, "?", "w"]]}, {"lab": "shortest", "parts": [[0.75, "3/4", "g"]]}]}]
+   ],
+   "see": [
+    ["Find the X furthest right. This is the longest shell: 1 3/4 inches.", {"k": "own", "marks": [["ring", 306, 86, 34, 28]], "crop": [0, 0, 400, 200]}],
+    ["Find the X furthest left. This is the shortest shell: 3/4 inch.", {"k": "own", "marks": [["ring", 306, 86, 34, 28], ["ring", 142, 86, 34, 28]], "crop": [0, 0, 400, 200]}],
+    ["Draw a jump from the left X to the right X.", {"k": "own", "marks": [["ring", 306, 86, 34, 28], ["ring", 142, 86, 34, 28], ["line", 159, 50, 159, 82, "o"], ["line", 323, 50, 323, 82, "o"], ["arrow", 159, 52, 323, 52, "o"], ["t", 241.0, 40, "?", "r", 26]], "crop": [0, 0, 400, 200]}],
+    ["So count the 1/4 spaces in the jump. Write how many inches that is.", {"k": "own", "marks": [["ring", 306, 86, 34, 28], ["ring", 142, 86, 34, 28], ["line", 159, 50, 159, 82, "o"], ["line", 323, 50, 323, 82, "o"], ["arrow", 159, 52, 323, 52, "o"], ["t", 241.0, 40, "?", "r", 26], ["line", 159, 120, 323, 120, "o"]], "crop": [0, 0, 400, 200]}]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "youdo-6": {
+  "goal": "We find: the total water in all 6 cups.",
+  "steps": [
+   "1/4 liter: 2 cups. 2 × 1/4 = 1/2.",
+   "1/2 liter: 3 cups. 3 × 1/2 = 1 1/2.",
+   "1 liter: 1 cup. That is 1.",
+   "Add the three parts.",
+   "So 1/2 + 1 1/2 + 1 = 3. There are 3 liters."
+  ],
+  "why": "Each X is one cup. We add the water in every cup.",
+  "say": [
+   "2 fourths make 1 half.",
+   "3 halves make 1 and 1 half.",
+   "The total is 3 liters."
+  ],
+  "answer": "There are 3 liters of water in all 6 cups.",
+  "pic": {
+   "fp": "1tte67p",
+   "make": [
+    ["Take a fraction strip for each cup: 1/4, 1/4, 1/2, 1/2, 1/2, 1.", {"k": "frac", "items": [[1, 4, "", "o"], [1, 4, "", "o"], [1, 2, "", "g"], [1, 2, "", "g"], [1, 2, "", "g"], [1, 1, "", "p"]]}],
+    ["Join 1/4, 1/4 and 1/2. They make 1 whole.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [2, "1/2", "g"]]}]}],
+    ["Now join the strips that are left to make wholes. How many wholes are there in all?", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [2, "1/2", "g"]]}, {"parts": [[2, "1/2", "g"]]}, {"parts": [[2, "1/2", "g"]]}, {"parts": [[4, "1", "p"]]}]}]
+   ],
+   "see": [
+    ["Look above 1/4. 2 cups of 1/4 liter make 1/2 liter.", {"k": "own", "marks": [["ring", 72, 109, 40, 56], ["ring", 74, 184, 36, 40]]}],
+    ["Look above 1/2. 3 cups of 1/2 liter make 1 1/2 liters.", {"k": "own", "marks": [["ring", 128, 84, 40, 81], ["ring", 130, 184, 36, 40]]}],
+    ["Look above 1. This is 1 cup of 1 liter.", {"k": "own", "marks": [["ring", 240, 134, 40, 31], ["ring", 242, 188, 36, 30]]}],
+    ["Add on a number line. Jump 1/2, then 1 1/2, then 1.", [{"k": "own", "h": 170, "marks": [["ring", 72, 109, 40, 56], ["ring", 128, 84, 40, 81], ["ring", 240, 134, 40, 31]], "crop": [0, 76, 296, 174]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.5, "fmt": "f2", "lab": [0, 0.5, 1, 1.5, 2, 2.5, 3.5, 4], "jumps": [[0, 0.5, "1/2"], [0.5, 2, "1 1/2"], [2, 3, "1"]], "ask": [3]}]],
+    ["So write the number where the last jump lands.", [{"k": "own", "h": 170, "marks": [["ring", 72, 109, 40, 56], ["ring", 128, 84, 40, 81], ["ring", 240, 134, 40, 31]], "crop": [0, 76, 296, 174]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.5, "fmt": "f2", "lab": [0, 0.5, 1, 1.5, 2, 2.5, 3.5, 4], "jumps": [[0, 0.5, "1/2"], [0.5, 2, "1 1/2"], [2, 3, "1"]], "ask": [3]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-2": {
+  "goal": "We find: where to draw one X for each pencil.",
+  "steps": [
+   "1/2: 2 cards, 2 X's.",
+   "1: 1 card, 1 X.",
+   "1 1/2: 3 cards, 3 X's.",
+   "So draw 2 X's at 1/2, 1 at 1 and 3 at 1 1/2. That is 6 X's."
+  ],
+  "why": "Each X stands for one pencil. The number of X's must be the same as the number of cards.",
+  "say": [
+   "One card, one X.",
+   "1 half has two X's.",
+   "6 cards, 6 X's."
+  ],
+  "answer": "1/2: 2 X's. 1: 1 X. 1 1/2: 3 X's.",
+  "pic": {
+   "fp": "1f7bofh",
+   "make": [
+    ["Cut a paper pencil for the first card: 1/2 inch. Lay it on a ruler.", {"k": "rule", "hi": 2, "unit": "in", "mm": true, "obj": [0, 0.5, "1/2"]}],
+    ["Cut a paper pencil for the last card: 1 1/2 inches. Lay it on the ruler.", {"k": "rule", "hi": 2, "unit": "in", "mm": true, "obj": [0, 1.5, "1 1/2"]}],
+    ["Now use a floor number line. Put an X where the first pencil ends, at 1/2.", [{"k": "cards", "items": ["1/2", "1/2", "1", "1 1/2", "1 1/2", "1 1/2"], "w": 6, "now": [0]}, {"k": "own", "marks": [["t", 116, 244, "X", "b", 26]], "crop": [0, 194, 392, 150]}]]
+   ],
+   "see": [
+    ["Read the first card: 1/2. Find 1/2 on the line.", {"k": "own", "marks": [["ring", 51, 2, 66, 58], ["ring", 94, 279, 44, 39]]}],
+    ["Two cards say 1/2. Draw 2 X's above 1/2. Cross off the cards.", {"k": "own", "marks": [["x", 57, 8, 54, 46], ["x", 129, 8, 54, 46], ["t", 116, 244, "X", "b", 26], ["t", 116, 219, "X", "b", 26]]}],
+    ["Look at the next card: 1. Draw 1 X above 1.", {"k": "own", "marks": [["x", 57, 8, 54, 46], ["x", 129, 8, 54, 46], ["x", 201, 8, 54, 46], ["t", 116, 244, "X", "b", 26], ["t", 116, 219, "X", "b", 26], ["t", 196, 244, "X", "b", 26]]}],
+    ["So draw the X's for the cards that are left. Check: 6 cards, 6 X's.", {"k": "own", "marks": [["x", 57, 8, 54, 46], ["x", 129, 8, 54, 46], ["x", 201, 8, 54, 46], ["ring", 267, 2, 66, 58], ["ring", 51, 64, 66, 58], ["ring", 123, 64, 66, 58], ["t", 116, 244, "X", "b", 26], ["t", 116, 219, "X", "b", 26], ["t", 196, 244, "X", "b", 26], ["t", 276, 242, "?", "r", 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["x", 57, 8, 54, 46], ["x", 129, 8, 54, 46], ["t", 116, 244, "X", "b", 26], ["t", 116, 219, "X", "b", 26]]},
+    {"k": "own", "marks": [["x", 57, 8, 54, 46], ["x", 129, 8, 54, 46], ["x", 201, 8, 54, 46], ["t", 116, 244, "X", "b", 26], ["t", 116, 219, "X", "b", 26], ["t", 196, 244, "X", "b", 26]]},
+    {"k": "own", "marks": [["x", 57, 8, 54, 46], ["x", 129, 8, 54, 46], ["x", 201, 8, 54, 46], ["t", 116, 244, "X", "b", 26], ["t", 116, 219, "X", "b", 26], ["t", 196, 244, "X", "b", 26]]},
+    {"k": "own", "marks": [["x", 57, 8, 54, 46], ["x", 129, 8, 54, 46], ["x", 201, 8, 54, 46], ["x", 273, 8, 54, 46], ["x", 57, 70, 54, 46], ["x", 129, 70, 54, 46], ["t", 116, 244, "X", "b", 26], ["t", 116, 219, "X", "b", 26], ["t", 196, 244, "X", "b", 26], ["t", 276, 244, "X", "b", 26], ["t", 276, 219, "X", "b", 26], ["t", 276, 194, "X", "b", 26]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the total flour in the 1/2-kg bags.",
+  "steps": [
+   "There are 4 X's above 1/2. That is 4 bags of 1/2 kg.",
+   "4 × 1/2 is 4 halves.",
+   "2 halves make 1 kg. Make groups of 2 halves.",
+   "So 4 × 1/2 = 4/2 = 2 kg."
+  ],
+  "why": "Two halves make 1 whole, and 4 halves are 2 groups of 2 halves.",
+  "say": [
+   "4 bags of 1 half kg.",
+   "4 halves in all.",
+   "That is 2 kg of flour."
+  ],
+  "answer": "There are 2 kg in the 1/2-kg bags.",
+  "pic": {
+   "fp": "oiy6k9",
+   "make": [
+    ["Put 4 bags on the table. Each bag has 1/2 kg of flour.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "1/2 kg"}],
+    ["Put 2 bags together. 1/2 kg and 1/2 kg make 1 kg.", {"+": 1, "ring": [0, 1]}],
+    ["Now look at the other 2 bags. How many kg are there in all?", {"+": 1, "ring": [2, 3]}]
+   ],
+   "see": [
+    ["Look at 1/2 on the line. Count the X's above it.", {"k": "own", "marks": [["ring", 176, 34, 40, 106], ["ring", 178, 159, 36, 40]]}],
+    ["Each X is one bag of 1/2 kg. Jump 1/2 on a number line.", [{"k": "own", "h": 170, "marks": [["ring", 176, 34, 40, 106]], "crop": [0, 28, 392, 197]}, {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "fmt": "f2", "lab": [0, 0.5, 1, 1.5, 2.5, 3], "jumps": [[0.0, 0.5, "1/2"]]}]],
+    ["Make one jump for each X. 2 jumps make 1 kg.", [{"k": "own", "h": 170, "marks": [["ring", 176, 34, 40, 106]], "crop": [0, 28, 392, 197]}, {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "fmt": "f2", "lab": [0, 0.5, 1, 1.5, 2.5, 3], "jumps": [[0.0, 0.5, "1/2"], [0.5, 1.0, "1/2"], [1.0, 1.5, "1/2"], [1.5, 2.0, "1/2"]], "ask": [2]}]],
+    ["So write the number where the last jump lands.", [{"k": "own", "h": 170, "marks": [["ring", 176, 34, 40, 106]], "crop": [0, 28, 392, 197]}, {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "fmt": "f2", "lab": [0, 0.5, 1, 1.5, 2.5, 3], "jumps": [[0.0, 0.5, "1/2"], [0.5, 1.0, "1/2"], [1.0, 1.5, "1/2"], [1.5, 2.0, "1/2"]], "ask": [2]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 176, 34, 40, 106], ["ring", 178, 159, 36, 40]]},
+    [{"k": "own", "h": 170, "marks": [["ring", 176, 34, 40, 106]], "crop": [0, 28, 392, 197]}, {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "fmt": "f2", "lab": [0, 0.5, 1, 1.5, 2.5, 3], "jumps": [[0.0, 0.5, "1/2"], [0.5, 1.0, "1/2"], [1.0, 1.5, "1/2"], [1.5, 2.0, "1/2"]], "ask": [2]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 176, 34, 40, 106]], "crop": [0, 28, 392, 197]}, {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "fmt": "f2", "lab": [0, 0.5, 1, 1.5, 2.5, 3], "jumps": [[0.0, 0.5, "1/2"], [0.5, 1.0, "1/2"], [1.0, 1.5, "1/2"], [1.5, 2.0, "1/2"]], "ask": [2]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 176, 34, 40, 106]], "crop": [0, 28, 392, 197]}, {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "fmt": "f2", "lab": [0, 0.5, 1, 1.5, 2, 2.5, 3], "jumps": [[0.0, 0.5, "1/2"], [0.5, 1.0, "1/2"], [1.0, 1.5, "1/2"], [1.5, 2.0, "1/2"]], "pts": [[2, "2 kg", "b"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the total water, then an equal share for each of the 8 beakers.",
+  "steps": [
+   "2 × 1/4 = 1/2. 4 × 1/2 = 2. 2 × 3/4 = 1 1/2.",
+   "Add the parts: 1/2 + 2 + 1 1/2 = 4 liters. This is the total.",
+   "Share the total equally into 8 beakers: 4 ÷ 8.",
+   "So 4 ÷ 8 = 4/8 = 1/2. The total is 4 liters and each beaker gets 1/2 liter."
+  ],
+  "why": "Equal sharing keeps the total the same. Each beaker gets the same part of it.",
+  "say": [
+   "The total is 4 liters.",
+   "4 liters shared into 8.",
+   "Each beaker gets 1 half liter."
+  ],
+  "answer": "The total is 4 liters. Each beaker gets 1/2 liter.",
+  "pic": {
+   "fp": "46kl9b",
+   "make": [
+    ["Take a paper strip for the water in each beaker: 1/4, 1/4, 1/2, 1/2, 1/2, 1/2, 3/4, 3/4.", {"k": "frac", "items": [[1, 4, "", "o"], [1, 4, "", "o"], [1, 2, "", "g"], [1, 2, "", "g"], [1, 2, "", "g"], [1, 2, "", "g"], [3, 4, "", "p"], [3, 4, "", "p"]]}],
+    ["Join a 1/4 strip and a 3/4 strip. That makes 1 liter.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [3, "3/4", "p"]]}]}],
+    ["Join 1/4 and 3/4 again. Now join the 1/2 strips in twos. How many liters are there in all?", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [3, "3/4", "p"]]}, {"parts": [[1, "1/4", "o"], [3, "3/4", "p"]]}, {"parts": [[2, "1/2", "g"]]}, {"parts": [[2, "1/2", "g"]]}, {"parts": [[2, "1/2", "g"]]}, {"parts": [[2, "1/2", "g"]]}]}],
+    ["Now share each 1 liter equally into 2 beakers. How much goes in one beaker?", {"k": "bar", "rows": [{"top": "1 liter", "n": [2, 2, "?", "o"]}]}]
+   ],
+   "see": [
+    ["Look above 1/4. 2 beakers of 1/4 liter make 1/2 liter.", {"k": "own", "marks": [["ring", 72, 109, 40, 56], ["ring", 74, 184, 36, 40]]}],
+    ["Look above 1/2. 4 beakers of 1/2 liter make 2 liters.", {"k": "own", "marks": [["ring", 128, 59, 40, 106], ["ring", 130, 184, 36, 40]]}],
+    ["Look above 3/4. 2 beakers of 3/4 liter make 1 1/2 liters.", {"k": "own", "marks": [["ring", 184, 109, 40, 56], ["ring", 186, 184, 36, 40]]}],
+    ["Put the three parts in one bar. Add them to find the total.", [{"k": "own", "h": 170, "marks": [["ring", 72, 109, 40, 56], ["ring", 128, 59, 40, 106], ["ring", 184, 109, 40, 56]], "crop": [0, 52, 296, 198]}, {"k": "bar", "rows": [{"top": "? liters", "parts": [[0.5, "1/2", "o"], [2, "2", "g"], [1.5, "1 1/2", "p"]]}]}]],
+    ["So write the total. Then cut it into 8 equal parts and write one part.", [{"k": "own", "h": 170, "marks": [["ring", 72, 109, 40, 56], ["ring", 128, 59, 40, 106], ["ring", 184, 109, 40, 56]], "crop": [0, 52, 296, 198]}, {"k": "bar", "rows": [{"lab": "total", "parts": [[0.5, "1/2", "o"], [2, "2", "g"], [1.5, "1 1/2", "p"]]}, {"lab": "share", "n": [8, 0.5, "?", "w"]}]}]]
+   ]
+  },
+  "fill": ["1/2", "1/2", "1/2", "1/2", "1/2", "1/2", "1/2", "1/2"]
+ },
+ "exit-1": {
+  "goal": "We find: the difference between the longest lace and the shortest lace.",
+  "steps": [
+   "The longest lace is the X furthest right: 1 3/4 feet.",
+   "The shortest lace is the X furthest left: 1/4 foot.",
+   "Difference means how much longer. Take the short length away from the long length.",
+   "So 1 3/4 − 1/4 = 1 2/4 = 1 1/2. The difference is 1 1/2 feet."
+  ],
+  "why": "On the line, the difference is the space between the two X's: 6 fourths.",
+  "say": [
+   "Longest: 1 and 3 fourths feet.",
+   "Shortest: 1 fourth foot.",
+   "Difference: 1 and 1 half feet."
+  ],
+  "answer": "The difference is 1 3/4 − 1/4 = 1 1/2 feet.",
+  "pic": {
+   "fp": "1mf6jpu",
+   "make": [
+    ["Make the longest lace, 1 3/4 feet, with 1/4 strips.", {"k": "frac", "items": [[7, 4, "1 3/4 feet", "o"]]}],
+    ["Make the shortest lace, 1/4 foot, under it.", {"k": "frac", "items": [[7, 4, "1 3/4 feet", "o"], [1, 4, "1/4 foot", "g"]]}],
+    ["Take 1/4 away from the longest lace. How much is left?", {"k": "frac", "items": [[7, 4, "", "o"]], "x": [0, 1]}]
+   ],
+   "see": [
+    ["Find the X furthest right. This is the longest lace: 1 3/4 feet.", {"k": "own", "marks": [["ring", 306, 86, 34, 28]], "crop": [0, 0, 400, 200]}],
+    ["Find the X furthest left. This is the shortest lace: 1/4 foot.", {"k": "own", "marks": [["ring", 306, 86, 34, 28], ["ring", 60, 86, 34, 28]], "crop": [0, 0, 400, 200]}],
+    ["Draw a jump from the left X to the right X.", {"k": "own", "marks": [["ring", 306, 86, 34, 28], ["ring", 60, 86, 34, 28], ["line", 77, 50, 77, 82, "o"], ["line", 323, 50, 323, 82, "o"], ["arrow", 77, 52, 323, 52, "o"], ["t", 200.0, 40, "?", "r", 26]], "crop": [0, 0, 400, 200]}],
+    ["So count the 1/4 spaces in the jump. Write how many feet that is.", {"k": "own", "marks": [["ring", 306, 86, 34, 28], ["ring", 60, 86, 34, 28], ["line", 77, 50, 77, 82, "o"], ["line", 323, 50, 323, 82, "o"], ["arrow", 77, 52, 323, 52, "o"], ["t", 200.0, 40, "?", "r", 26], ["line", 77, 120, 323, 120, "o"]], "crop": [0, 0, 400, 200]}]
+   ]
+  },
+  "fill": ["1 1/2"]
+ }
+}

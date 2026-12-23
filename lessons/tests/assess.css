@@ -1,7 +1,7 @@
 /* One look for every assessment on the site (Tim, 30 Nov: layout E with F's checklist). Loaded by assess.js.
    Strand assessment violet, unit and rung assessments teal, the last day (STOP) and the CCSS assessment red.
    Plain cards; the color is a stripe on the left and the filled buttons. */
-:root { --as-v: #6B4FBB; --as-v-bg: #F1EDFB; --as-t: #0F7C7A; --as-t-bg: #E6F4F3; --as-r: #B3261E; --as-r-bg: #FCEAE8;
+:root { --as-v: #6B4FBB; --as-v-bg: #F1EDFB; --as-t: #0E7270; --as-t-bg: #E6F4F3; --as-r: #B3261E; --as-r-bg: #FCEAE8;
   --as-card: #fff; --as-ink: #1A1614; --as-ink2: #4F473F; --as-line: #E0D8CC; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --as-v-bg: #2A2244; --as-t-bg: #123433; --as-r-bg: #3A1714;
   --as-card: #1C232B; --as-ink: #E8ECF0; --as-ink2: #AEB8C2; --as-line: #35404C; } }
@@ -111,7 +111,8 @@ button.as-b { font: inherit; font-weight: 700; font-size: 15px; cursor: pointer;
 .al-leg { display: flex; gap: 8px 12px; align-items: center; flex-wrap: wrap; font-size: 13.5px; color: var(--ink-2, #3B322A); margin: 10px 0 4px; }
 .al-tag { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: .1em; border-radius: 6px; padding: 4px 8px; min-width: 76px; text-align: center; color: #fff; white-space: nowrap; }
 .al-red { background: #B3261E; } .al-blue { background: #1565C0; } .al-teal { background: #00695C; } .al-green { background: #2E7D32; } .al-violet { background: #6B4FBB; }
-.al-blk { background: var(--paper, #fff); border: 1px solid var(--line-2, #D6CDBD); border-radius: 18px; margin: 16px 0; overflow: hidden; }
+.al-blk { background: var(--paper, #fff); border: 1px solid var(--line-2, #D6CDBD); border-radius: 18px; margin: 16px 0; overflow: visible; }
+.al-blk > .al-bh:first-child { border-radius: 17px 17px 0 0; }
 .al-bh { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; padding: 12px 18px; color: #1A1614; }
 .al-bt { font-weight: 800; font-size: 20px; } .al-bw { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12.5px; color: #3B322A; }
 .al-place { border: 2px solid #6B4FBB; } .al-place .al-bh { background: #EDE4FA; }
@@ -132,3 +133,60 @@ button.as-b { font: inherit; font-weight: 700; font-size: 15px; cursor: pointer;
 .al-q[open] { flex-basis: 100%; }
 .al-qb { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; padding: 8px 0 4px; }
 .al-qs { font-size: 13px; color: var(--ink-3, #6B6158); }
+/* one name per assessment (Tim, 19 Dec, mockup 05 B): coloured chips, a black hover tip with a gold title, the names key */
+.an-chip { position: relative; display: inline-flex; align-items: center; font: 700 11.5px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .1em;
+  border-radius: 5px; padding: 6px 9px; color: #fff; white-space: nowrap; cursor: help; text-transform: uppercase; vertical-align: middle; }
+.an-strand { background: #6B4FBB; } .an-unit { background: #1565C0; } .an-quiz { background: #F6C96A; color: #1A1614; box-shadow: inset 0 0 0 2px #8A6410; }
+.an-domain { background: #B3261E; } .an-step { background: #2E7D32; }
+.an-chip:focus-visible { outline: 3px solid #1F4E8C; outline-offset: 2px; }
+.an-tip { display: none; position: absolute; left: 0; top: calc(100% + 8px); z-index: 960; width: 300px; background: #1A1614; color: #FBF7EF; border-radius: 8px;
+  padding: 10px 12px; font: 500 14px/1.4 Archivo, "Helvetica Neue", Arial, sans-serif; letter-spacing: 0; text-transform: none; white-space: normal;
+  box-shadow: 0 10px 26px rgba(20, 16, 12, .3); text-align: left; cursor: default; }
+.an-tip b { display: block; color: #F6C96A; font-size: 15px; font-weight: 800; margin-bottom: 3px; }
+.an-tip > span { display: block; } .an-tip i { font-style: normal; font-weight: 800; }
+.an-chip:hover .an-tip, .an-chip:focus .an-tip { display: block; }
+.an-key { margin: 10px 0 4px; }
+.an-key > summary { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 3px solid #1A1614; border-radius: 999px; font-weight: 800; font-size: 15px;
+  cursor: pointer; list-style: none; background: var(--paper, #fff); color: var(--ink, #1A1614); }
+.an-key > summary::-webkit-details-marker { display: none; }
+.an-key[open] > summary { background: #1A1614; color: #FBF7EF; }
+.an-card { margin-top: 8px; border: 3px solid #1A1614; border-radius: 10px; background: #F6EEDC; padding: 0 0 6px; box-shadow: 5px 5px 0 #1A1614; overflow: visible; max-width: 900px; }
+.an-card h3 { margin: 0 0 6px; background: #1A1614; color: #fff; font: italic 700 20px/1.2 Fraunces, Georgia, serif; padding: 9px 14px; border-radius: 6px 6px 0 0; }
+.an-kr { display: flex; align-items: center; gap: 14px; padding: 7px 14px; border-top: 1px solid #E5DED1; font-size: 15px; color: #1A1614; }
+.an-kr:first-of-type { border-top: 0; } .an-kr .an-chip { min-width: 190px; justify-content: center; }
+/* the three-part Poster block (Tim, 19 Dec, mockups 15c + 15d Design 3): a fixed-width form switch, then three EQUAL parts
+   (green PRINT Paper, black SHOW On the board, purple CHECK Key) in one squared block with a thick ink outline and a hard shadow */
+.ab3 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 8px 0 4px; }
+.ab3-sw { flex: 0 0 176px; width: 176px; display: inline-flex; min-height: 44px; }
+.ab3-sw:not(:empty) { border: 2px solid #1A1614; border-radius: 8px; overflow: hidden; background: #fff; }
+.ab3-f { all: unset; box-sizing: border-box; flex: 1 1 0; display: grid; place-items: center; text-align: center; min-height: 40px; padding: 2px 6px;
+  font: 700 14.5px/1.1 Archivo, "Helvetica Neue", Arial, sans-serif; color: #1A1614; cursor: pointer; }
+.ab3-f + .ab3-f { border-left: 2px solid #1A1614; }
+.ab3-f[aria-pressed="true"] { background: #1A1614; color: #fff; }
+.ab3-f:focus-visible { outline: 3px solid #1F4E8C; outline-offset: -4px; }
+.ab3-in { display: inline-flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ab3-blk { display: inline-grid; grid-template-columns: repeat(3, 150px); border: 3px solid #1A1614; border-radius: 4px; box-shadow: 5px 5px 0 #1A1614; overflow: hidden; background: #1A1614; }
+.ab3-p { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 52px; padding: 5px 12px; text-decoration: none; color: #fff !important; }
+.ab3-p small { font: 700 10px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .16em; text-transform: uppercase; opacity: .95; }
+.ab3-p b { display: inline-flex; align-items: center; gap: 6px; font: 800 16.5px/1.1 Archivo, "Helvetica Neue", Arial, sans-serif; white-space: nowrap; }
+.ab3-paper { background: #2E7D32; } .ab3-board { background: #1A1614; border-left: 2px solid #3B322A; } .ab3-key { background: #5B3FA8; }
+a.ab3-p:hover { filter: brightness(1.15); } a.ab3-p:focus-visible { outline: 3px solid #F6C96A; outline-offset: -5px; }
+.ab3-p.ab3-off { opacity: .45; cursor: not-allowed; }
+.ab3-x { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.ab3-xb { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 1.5px solid var(--line-2, #D6CDBD); border-radius: 10px;
+  background: var(--paper, #fff); color: var(--ink, #1A1614); font: 600 14.5px/1.1 Archivo, "Helvetica Neue", Arial, sans-serif; cursor: pointer; white-space: nowrap; }
+.ab3-xb.ab3-ks { color: #5B3FA8; border-color: #5B3FA8; }
+.ab3-xb:hover { background: #FFF4DC; } .ab3-xb:focus-visible { outline: 3px solid #1F4E8C; outline-offset: 2px; }
+@media (max-width: 700px) { .ab3-blk { grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; } .ab3-p { padding: 5px 7px; } .ab3-p b { font-size: 14px; white-space: normal; } }
+/* Key buttons are purple everywhere (Tim, 19 Dec) */
+.as-b.as-key:not(.as-print), .as-strand .as-b.as-key:not(.as-print), .as-spanel .as-b.as-key:not(.as-print), .as-stop .as-b.as-key:not(.as-print) { color: #5B3FA8 !important; }
+.al-row .as-b.as-key:not(.as-print) { color: #5B3FA8 !important; }
+/* the Assessments page rows (15c): the week, then the name line and the block under it, so every block starts at the same place */
+.al-main { flex: 1 1 0; min-width: 0; }
+.al-head { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; }
+.al-main .al-qw { margin-top: 8px; }
+.al-main .al-q[open] { flex-basis: 100%; }
+.al-main .al-qb { display: block; padding: 4px 0 2px; }
+.al-main .al-qs { display: block; margin: 2px 0 0; }
+.al-main .al-q > summary { display: inline-flex; align-items: baseline; gap: 2px; }
+.al-main .al-q[open] { width: 100%; }

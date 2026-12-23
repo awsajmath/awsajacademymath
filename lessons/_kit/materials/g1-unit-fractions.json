@@ -8,6 +8,7 @@
   "cubes",
   "plates",
   "paper_to_fold",
+  "string",
   "base10_rods",
   "base10_units",
   "ten_frames",
@@ -45,7 +46,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a strip of 5 cubes: 1 red, 4 white.",
+   "example": "Build a tower of 3 cubes: 1 red, 2 white.",
    "sources": [
     "Warm-up 3",
     "I Do (slide 9)",
@@ -56,17 +57,16 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "amount": "2 plates per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 2 counters on each of 3 plates.",
+   "example": "Share them onto 2 plates, 1 at a time.",
    "sources": [
     "Check 6",
-    "We Do (slide 11)",
     "You Do (slide 20)"
    ]
   },
@@ -83,14 +83,30 @@
    "example": "Fold 3 paper strips: halves, thirds, fourths.",
    "sources": [
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
     "1 · ★",
     "3 · ★★",
-    "... 5 more"
+    "4 · ★★★",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a loop of string around 1 counter.",
+   "sources": [
+    "We Do (slide 11)",
+    "2 · ★"
    ]
   },
   {
@@ -103,7 +119,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay 10 rods of 10 in a line.",
+   "example": "Lay 9 rods of 10 in a line.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4"
@@ -149,7 +165,7 @@
    "type": "real",
    "print_instead": "paper clip strip cards",
    "used_in": "warm-up or check only",
-   "example": "Put a lolly stick on each side.",
+   "example": "Put a craft stick on each side.",
    "sources": [
     "Warm-up 2"
    ]

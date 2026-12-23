@@ -1,0 +1,499 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "pre-2": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The book side is down.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier."
+ },
+ "ido-0": {
+  "goal": "We decide: is the apple heavier or lighter than the orange?",
+  "steps": [
+   "Count the apple cubes: 5.",
+   "Count the orange cubes: 7.",
+   "5 is fewer than 7.",
+   "So circle lighter. The apple is lighter than the orange."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "Fewer cubes is lighter.",
+   "The apple is lighter than the orange."
+  ],
+  "answer": "The apple is lighter than the orange.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Count the pear cubes: 4.",
+   "Count the crayon cubes: 1.",
+   "4 is more than 1.",
+   "So circle the pear. It is heavier."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "More cubes is heavier.",
+   "The pear is heavier."
+  ],
+  "answer": "The pear is heavier.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Count the car cubes: 8.",
+   "Count the ball cubes: 3.",
+   "8 is more than 3.",
+   "So circle the car. It is heavier."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "More cubes is heavier.",
+   "The car is heavier."
+  ],
+  "answer": "The car is heavier.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We find: the things in order, lightest to heaviest.",
+  "steps": [
+   "Count the cubes for C, the crayon: 2.",
+   "Count the cubes for A, the pear: 4.",
+   "Count the cubes for B, the apple: 5.",
+   "Fewest cubes is lightest: 2, then 4, then 5.",
+   "So the order is C, A, B."
+  ],
+  "why": "Fewer cubes means lighter.",
+  "say": [
+   "Fewest cubes is lightest.",
+   "The order is C, A, B."
+  ],
+  "answer": "The order is C, A, B.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Count the apple cubes: 6.",
+   "Count the pear cubes: 2.",
+   "6 is more than 2.",
+   "So circle the apple. It is heavier."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "More cubes is heavier.",
+   "The apple is heavier."
+  ],
+  "answer": "The apple is heavier.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Count the book cubes: 8.",
+   "Count the crayon cubes: 1.",
+   "1 is fewer than 8.",
+   "So circle the crayon. It is lighter."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "Fewer cubes is lighter.",
+   "The crayon is lighter."
+  ],
+  "answer": "The crayon is lighter.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We decide: is the can heavier or lighter than the bottle?",
+  "steps": [
+   "Count the can cubes: 3.",
+   "Count the bottle cubes: 6.",
+   "3 is fewer than 6.",
+   "So circle lighter. The can is lighter than the bottle."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "Fewer cubes is lighter.",
+   "The can is lighter than the bottle."
+  ],
+  "answer": "The can is lighter than the bottle.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We decide: is the ball heavier or lighter than the book?",
+  "steps": [
+   "Count the ball cubes: 4.",
+   "Count the book cubes: 8.",
+   "4 is fewer than 8.",
+   "So circle lighter. The ball is lighter than the book."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "Fewer cubes is lighter.",
+   "The ball is lighter than the book."
+  ],
+  "answer": "The ball is lighter than the book.",
+  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [-1, -1, -1, -1]
+ },
+ "ido-2": {
+  "goal": "We find: how much heavier the book is.",
+  "steps": [
+   "Draw a row of 9 cubes for the book.",
+   "Draw a row of 3 cubes under it.",
+   "Match them 1 to 1.",
+   "Count the cubes with no match.",
+   "So 9 − 3 = 6. The book is 6 cubes heavier."
+  ],
+  "why": "The cubes with no match show how much heavier the book is.",
+  "say": [
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "9 − 3 = 6."
+  ],
+  "answer": "9 − 3 = 6. The book is 6 cubes heavier."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Bilal right that the balloon is heavier?",
+  "steps": [
+   "The balloon is 2 cubes.",
+   "The apple is 5 cubes.",
+   "2 is fewer than 5.",
+   "So circle False. The balloon is lighter, even though it is bigger."
+  ],
+  "why": "Bigger is not always heavier. Fewer cubes means lighter.",
+  "say": [
+   "Bigger is not always heavier.",
+   "The balloon is lighter."
+  ],
+  "answer": "False. The balloon is 2 cubes, so it is lighter.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "sjdqe",
+   "make": [
+    ["Put 2 cubes on the scale for the balloon.", {"k": "own", "crop": [0, 40, 350, 250]}],
+    ["Put 5 cubes on the scale for the apple.", {"k": "own", "crop": [380, 40, 350, 250]}],
+    ["Put the 2 towers side by side. Which is taller?", {"k": "own", "crop": [150, 80, 440, 254], "marks": [["fill", -200, -200, 1138, 737, "w"], ["fill", 250, 250, 40, 40, "r"], ["path", "M250,250 h40 v40 h-40 Z", "k"], ["fill", 250, 210, 40, 40, "r"], ["path", "M250,210 h40 v40 h-40 Z", "k"], ["fill", 450, 250, 40, 40, "r"], ["path", "M450,250 h40 v40 h-40 Z", "k"], ["fill", 450, 210, 40, 40, "r"], ["path", "M450,210 h40 v40 h-40 Z", "k"], ["fill", 450, 170, 40, 40, "r"], ["path", "M450,170 h40 v40 h-40 Z", "k"], ["fill", 450, 130, 40, 40, "r"], ["path", "M450,130 h40 v40 h-40 Z", "k"], ["fill", 450, 90, 40, 40, "r"], ["path", "M450,90 h40 v40 h-40 Z", "k"], ["t", 270, 316, "balloon", "k", 37], ["t", 470, 316, "apple", "k", 37]]}]
+   ],
+   "see": [
+    ["Look at the size. The balloon is bigger.", {"k": "own", "crop": [0, 34, 738, 262], "marks": [["path", "M38,44 h100 v146 h-100 Z", "b"], ["path", "M434,126 h66 v56 h-66 Z", "b"]]}],
+    ["Count the balloon's cubes.", {"k": "own", "crop": [0, 34, 738, 262], "marks": [["t", 263.0, 170.0, "1", "w", 18], ["t", 263.0, 144.0, "2", "w", 18]]}],
+    ["Count the apple's cubes.", {"k": "own", "crop": [0, 34, 738, 262], "marks": [["t", 263.0, 170.0, "1", "w", 18], ["t", 263.0, 144.0, "2", "w", 18], ["t", 643.0, 170.0, "1", "w", 18], ["t", 643.0, 144.0, "2", "w", 18], ["t", 643.0, 118.0, "3", "w", 18], ["t", 643.0, 92.0, "4", "w", 18], ["t", 643.0, 66.0, "5", "w", 18]]}],
+    ["Match the cubes. More cubes means heavier.", [{"k": "own", "h": 130, "crop": [0, 34, 738, 262]}, {"k": "own", "crop": [150, 80, 440, 254], "marks": [["fill", -200, -200, 1138, 737, "w"], ["fill", 250, 250, 40, 40, "r"], ["path", "M250,250 h40 v40 h-40 Z", "k"], ["fill", 250, 210, 40, 40, "r"], ["path", "M250,210 h40 v40 h-40 Z", "k"], ["fill", 450, 250, 40, 40, "r"], ["path", "M450,250 h40 v40 h-40 Z", "k"], ["fill", 450, 210, 40, 40, "r"], ["path", "M450,210 h40 v40 h-40 Z", "k"], ["fill", 450, 170, 40, 40, "r"], ["path", "M450,170 h40 v40 h-40 Z", "k"], ["fill", 450, 130, 40, 40, "r"], ["path", "M450,130 h40 v40 h-40 Z", "k"], ["fill", 450, 90, 40, 40, "r"], ["path", "M450,90 h40 v40 h-40 Z", "k"], ["t", 270, 316, "balloon", "k", 37], ["t", 470, 316, "apple", "k", 37], ["line", 292, 270, 448, 270, "b"], ["line", 292, 230, 448, 230, "b"]], "h": 240}]],
+    ["So look at the cubes. Circle True or False.", [{"k": "own", "crop": [0, 34, 738, 262]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes to draw for the ball.",
+  "steps": [
+   "The apple is 4 cubes.",
+   "The ball is heavier than the apple.",
+   "Heavier than 4 cubes means more than 4 cubes.",
+   "So draw 5 cubes (or more) for the ball."
+  ],
+  "why": "Heavier than 4 means more than 4: 5, 6, 7 ... all work.",
+  "say": [
+   "Heavier than 4 means more than 4.",
+   "Draw more than 4 cubes."
+  ],
+  "answer": "Draw 5 or more cubes for the ball.",
+  "note": "Answers vary: any number of cubes more than 4. The apple's 4 cubes are only in the picture.",
+  "pic": {
+   "fp": "13s524n",
+   "make": [
+    ["Build the apple's tower. Use 4 cubes.", {"k": "own", "crop": [0, 0, 310, 262]}],
+    ["Build a tower of 4 for the ball too.", {"k": "own", "crop": [90, 60, 480, 274], "marks": [["fill", -200, -200, 1040, 710, "w"], ["fill", 197, 250, 40, 40, "r"], ["path", "M197,250 h40 v40 h-40 Z", "k"], ["fill", 197, 210, 40, 40, "r"], ["path", "M197,210 h40 v40 h-40 Z", "k"], ["fill", 197, 170, 40, 40, "r"], ["path", "M197,170 h40 v40 h-40 Z", "k"], ["fill", 197, 130, 40, 40, "r"], ["path", "M197,130 h40 v40 h-40 Z", "k"], ["fill", 417, 250, 40, 40, "r"], ["path", "M417,250 h40 v40 h-40 Z", "k"], ["fill", 417, 210, 40, 40, "r"], ["path", "M417,210 h40 v40 h-40 Z", "k"], ["fill", 417, 170, 40, 40, "r"], ["path", "M417,170 h40 v40 h-40 Z", "k"], ["fill", 417, 130, 40, 40, "r"], ["path", "M417,130 h40 v40 h-40 Z", "k"], ["t", 217, 316, "apple", "k", 34], ["t", 437, 316, "ball", "k", 34]]}],
+    ["The ball is heavier. What do you change?", {"k": "own", "crop": [90, 60, 480, 274], "marks": [["fill", -200, -200, 1040, 710, "w"], ["fill", 197, 250, 40, 40, "r"], ["path", "M197,250 h40 v40 h-40 Z", "k"], ["fill", 197, 210, 40, 40, "r"], ["path", "M197,210 h40 v40 h-40 Z", "k"], ["fill", 197, 170, 40, 40, "r"], ["path", "M197,170 h40 v40 h-40 Z", "k"], ["fill", 197, 130, 40, 40, "r"], ["path", "M197,130 h40 v40 h-40 Z", "k"], ["fill", 417, 250, 40, 40, "r"], ["path", "M417,250 h40 v40 h-40 Z", "k"], ["fill", 417, 210, 40, 40, "r"], ["path", "M417,210 h40 v40 h-40 Z", "k"], ["fill", 417, 170, 40, 40, "r"], ["path", "M417,170 h40 v40 h-40 Z", "k"], ["fill", 417, 130, 40, 40, "r"], ["path", "M417,130 h40 v40 h-40 Z", "k"], ["t", 217, 316, "apple", "k", 34], ["t", 437, 316, "ball", "k", 34], ["t", 437, 106, "?", "b", 36]]}]
+   ],
+   "see": [
+    ["Count the apple's cubes.", {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 226.0, 137.0, "1", "w", 23], ["t", 226.0, 103.0, "2", "w", 23], ["t", 226.0, 69.0, "3", "w", 23], ["t", 226.0, 35.0, "4", "w", 23]]}],
+    ["Now look at the ball. The ball is heavier.", {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 226.0, 137.0, "1", "w", 23], ["t", 226.0, 103.0, "2", "w", 23], ["t", 226.0, 69.0, "3", "w", 23], ["t", 226.0, 35.0, "4", "w", 23], ["path", "M368,80 h76 v72 h-76 Z", "b"]]}],
+    ["Draw 4 cubes. Now it is the same as the apple.", {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 226.0, 137.0, "1", "w", 23], ["t", 226.0, 103.0, "2", "w", 23], ["t", 226.0, 69.0, "3", "w", 23], ["t", 226.0, 35.0, "4", "w", 23], ["path", "M539,120 h34 v34 h-34 Z", "k"], ["path", "M539,86 h34 v34 h-34 Z", "k"], ["path", "M539,52 h34 v34 h-34 Z", "k"], ["path", "M539,18 h34 v34 h-34 Z", "k"], ["t", 556.0, 137.0, "1", "k", 23], ["t", 556.0, 103.0, "2", "k", 23], ["t", 556.0, 69.0, "3", "k", 23], ["t", 556.0, 35.0, "4", "k", 23]]}],
+    ["Heavier means more cubes. Is 4 enough?", {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 226.0, 137.0, "1", "w", 23], ["t", 226.0, 103.0, "2", "w", 23], ["t", 226.0, 69.0, "3", "w", 23], ["t", 226.0, 35.0, "4", "w", 23], ["path", "M539,120 h34 v34 h-34 Z", "k"], ["path", "M539,86 h34 v34 h-34 Z", "k"], ["path", "M539,52 h34 v34 h-34 Z", "k"], ["path", "M539,18 h34 v34 h-34 Z", "k"], ["t", 556.0, 137.0, "1", "k", 23], ["t", 556.0, 103.0, "2", "k", 23], ["t", 556.0, 69.0, "3", "k", 23], ["t", 556.0, 35.0, "4", "k", 23], ["t", 556, -3, "?", "b", 23]]}],
+    ["So draw more cubes than the apple has.", {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 556, 132, "?", "b", 29]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 226.0, 137.0, "1", "w", 23], ["t", 226.0, 103.0, "2", "w", 23], ["t", 226.0, 69.0, "3", "w", 23], ["t", 226.0, 35.0, "4", "w", 23]]},
+    {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 226.0, 137.0, "1", "w", 23], ["t", 226.0, 103.0, "2", "w", 23], ["t", 226.0, 69.0, "3", "w", 23], ["t", 226.0, 35.0, "4", "w", 23], ["path", "M368,80 h76 v72 h-76 Z", "b"]]},
+    {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 226.0, 137.0, "1", "w", 23], ["t", 226.0, 103.0, "2", "w", 23], ["t", 226.0, 69.0, "3", "w", 23], ["t", 226.0, 35.0, "4", "w", 23], ["path", "M539,120 h34 v34 h-34 Z", "k"], ["path", "M539,86 h34 v34 h-34 Z", "k"], ["path", "M539,52 h34 v34 h-34 Z", "k"], ["path", "M539,18 h34 v34 h-34 Z", "k"], ["t", 556.0, 137.0, "1", "k", 23], ["t", 556.0, 103.0, "2", "k", 23], ["t", 556.0, 69.0, "3", "k", 23], ["t", 556.0, 35.0, "4", "k", 23], ["t", 556, -3, "?", "b", 23]]},
+    {"k": "own", "crop": [0, -24, 638, 286], "marks": [["t", 226.0, 137.0, "1", "w", 23], ["t", 226.0, 103.0, "2", "w", 23], ["t", 226.0, 69.0, "3", "w", 23], ["t", 226.0, 35.0, "4", "w", 23], ["path", "M539,120 h34 v34 h-34 Z", "b"], ["t", 556, 137, "1", "b", 23], ["path", "M539,86 h34 v34 h-34 Z", "b"], ["t", 556, 103, "2", "b", 23], ["path", "M539,52 h34 v34 h-34 Z", "b"], ["t", 556, 69, "3", "b", 23], ["path", "M539,18 h34 v34 h-34 Z", "b"], ["t", 556, 35, "4", "b", 23], ["path", "M539,-16 h34 v34 h-34 Z", "b"], ["t", 556, 1, "5", "b", 23]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes balance the car.",
+  "steps": [
+   "Count the tall tower: 1, 2, 3, 4, 5.",
+   "There are 2 more cubes.",
+   "Start at 5. Count on 2.",
+   "So 5 and 2 more is 7. The car balances 7 cubes."
+  ],
+  "why": "Start at 5 and count on. You do not start at 1 again.",
+  "say": [
+   "The tower is 5.",
+   "I count on 2.",
+   "The car is 7 cubes."
+  ],
+  "answer": "The car balances 7 cubes.",
+  "pic": {
+   "fp": "9sagkf",
+   "make": [
+    ["Build a tower of 5 cubes.", {"k": "own", "crop": [0, 8, 360, 226], "marks": [["fill", -200, -200, 760, 658, "w"], ["fill", 140, 180, 40, 40, "r"], ["path", "M140,180 h40 v40 h-40 Z", "k"], ["fill", 140, 140, 40, 40, "r"], ["path", "M140,140 h40 v40 h-40 Z", "k"], ["fill", 140, 100, 40, 40, "r"], ["path", "M140,100 h40 v40 h-40 Z", "k"], ["fill", 140, 60, 40, 40, "r"], ["path", "M140,60 h40 v40 h-40 Z", "k"], ["fill", 140, 20, 40, 40, "r"], ["path", "M140,20 h40 v40 h-40 Z", "k"]]}],
+    ["Put 2 more cubes next to it.", {"k": "own", "crop": [0, 8, 360, 226], "marks": [["fill", -200, -200, 760, 658, "w"], ["fill", 140, 180, 40, 40, "r"], ["path", "M140,180 h40 v40 h-40 Z", "k"], ["fill", 140, 140, 40, 40, "r"], ["path", "M140,140 h40 v40 h-40 Z", "k"], ["fill", 140, 100, 40, 40, "r"], ["path", "M140,100 h40 v40 h-40 Z", "k"], ["fill", 140, 60, 40, 40, "r"], ["path", "M140,60 h40 v40 h-40 Z", "k"], ["fill", 140, 20, 40, 40, "r"], ["path", "M140,20 h40 v40 h-40 Z", "k"], ["fill", 180, 180, 40, 40, "r"], ["path", "M180,180 h40 v40 h-40 Z", "k"], ["fill", 180, 140, 40, 40, "r"], ["path", "M180,140 h40 v40 h-40 Z", "k"]]}],
+    ["Start at 5. Count on.", {"k": "own", "crop": [0, 8, 360, 226], "marks": [["fill", -200, -200, 760, 658, "w"], ["fill", 140, 180, 40, 40, "r"], ["path", "M140,180 h40 v40 h-40 Z", "k"], ["fill", 140, 140, 40, 40, "r"], ["path", "M140,140 h40 v40 h-40 Z", "k"], ["fill", 140, 100, 40, 40, "r"], ["path", "M140,100 h40 v40 h-40 Z", "k"], ["fill", 140, 60, 40, 40, "r"], ["path", "M140,60 h40 v40 h-40 Z", "k"], ["fill", 140, 20, 40, 40, "r"], ["path", "M140,20 h40 v40 h-40 Z", "k"], ["fill", 180, 180, 40, 40, "r"], ["path", "M180,180 h40 v40 h-40 Z", "k"], ["fill", 180, 140, 40, 40, "r"], ["path", "M180,140 h40 v40 h-40 Z", "k"], ["t", 160, 40, "5", "k", 44], ["t", 200, 200, "6", "k", 44], ["t", 200, 160, "?", "k", 44]]}]
+   ],
+   "see": [
+    ["Look at the scale. It is level.", {"k": "own", "marks": [["path", "M4,184 h352 v20 h-352 Z", "b"]]}],
+    ["Touch each cube. Count up the tall tower.", {"k": "own", "marks": [["t", 249.4, 171.0, "1", "w", 34], ["t", 249.4, 137.0, "2", "w", 34], ["t", 249.4, 103.0, "3", "w", 34], ["t", 249.4, 69.0, "4", "w", 34], ["t", 249.4, 35.0, "5", "w", 34]]}],
+    ["Start at 5. Count on 1 cube.", {"k": "own", "marks": [["t", 249.4, 171.0, "1", "w", 34], ["t", 249.4, 137.0, "2", "w", 34], ["t", 249.4, 103.0, "3", "w", 34], ["t", 249.4, 69.0, "4", "w", 34], ["t", 249.4, 35.0, "5", "w", 34], ["t", 283.4, 171, "6", "w", 34]]}],
+    ["So count on the last cube. Write the number.", {"k": "own", "marks": [["t", 249.4, 171.0, "1", "w", 34], ["t", 249.4, 137.0, "2", "w", 34], ["t", 249.4, 103.0, "3", "w", 34], ["t", 249.4, 69.0, "4", "w", 34], ["t", 249.4, 35.0, "5", "w", 34], ["t", 283.4, 171, "6", "w", 34], ["t", 283.4, 137, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["7"]
+ },
+ "youdo-4": {
+  "goal": "We find: how much heavier the melon is.",
+  "steps": [
+   "Draw a row of 7 cubes for the melon.",
+   "Draw a row of 2 cubes under it.",
+   "Match them 1 to 1.",
+   "Count the cubes with no match.",
+   "So 7 − 2 = 5. The melon is 5 cubes heavier."
+  ],
+  "why": "The cubes with no match show how much heavier the melon is.",
+  "say": [
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "7 − 2 = 5."
+  ],
+  "answer": "7 − 2 = 5. The melon is 5 cubes heavier."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Khawla right that the balloon is heavier?",
+  "steps": [
+   "The balloon is 1 cube.",
+   "The ball is 4 cubes.",
+   "1 is fewer than 4.",
+   "So circle False. The balloon is lighter, even though it is bigger."
+  ],
+  "why": "Bigger is not always heavier. Fewer cubes means lighter.",
+  "say": [
+   "Bigger is not always heavier.",
+   "The balloon is lighter."
+  ],
+  "answer": "False. The balloon is 1 cube and the ball is 4 cubes.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "jzadvn",
+   "make": [
+    ["Put 1 cube on the scale for the balloon.", {"k": "own", "crop": [0, 40, 350, 250]}],
+    ["Put 4 cubes on the scale for the ball.", {"k": "own", "crop": [380, 40, 350, 250]}],
+    ["Put the 2 towers side by side. Which is taller?", {"k": "own", "crop": [150, 80, 440, 254], "marks": [["fill", -200, -200, 1138, 737, "w"], ["fill", 250, 250, 40, 40, "r"], ["path", "M250,250 h40 v40 h-40 Z", "k"], ["fill", 450, 250, 40, 40, "r"], ["path", "M450,250 h40 v40 h-40 Z", "k"], ["fill", 450, 210, 40, 40, "r"], ["path", "M450,210 h40 v40 h-40 Z", "k"], ["fill", 450, 170, 40, 40, "r"], ["path", "M450,170 h40 v40 h-40 Z", "k"], ["fill", 450, 130, 40, 40, "r"], ["path", "M450,130 h40 v40 h-40 Z", "k"], ["t", 270, 316, "balloon", "k", 37], ["t", 470, 316, "ball", "k", 37]]}]
+   ],
+   "see": [
+    ["Look at the size. The balloon is bigger.", {"k": "own", "crop": [0, 34, 738, 262], "marks": [["path", "M38,44 h100 v146 h-100 Z", "b"], ["path", "M438,128 h60 v56 h-60 Z", "b"]]}],
+    ["Count the balloon's cubes.", {"k": "own", "crop": [0, 34, 738, 262], "marks": [["t", 263.0, 170.0, "1", "w", 18]]}],
+    ["Count the ball's cubes.", {"k": "own", "crop": [0, 34, 738, 262], "marks": [["t", 263.0, 170.0, "1", "w", 18], ["t", 643.0, 170.0, "1", "w", 18], ["t", 643.0, 144.0, "2", "w", 18], ["t", 643.0, 118.0, "3", "w", 18], ["t", 643.0, 92.0, "4", "w", 18]]}],
+    ["Match the cubes. More cubes means heavier.", [{"k": "own", "h": 130, "crop": [0, 34, 738, 262]}, {"k": "own", "crop": [150, 80, 440, 254], "marks": [["fill", -200, -200, 1138, 737, "w"], ["fill", 250, 250, 40, 40, "r"], ["path", "M250,250 h40 v40 h-40 Z", "k"], ["fill", 450, 250, 40, 40, "r"], ["path", "M450,250 h40 v40 h-40 Z", "k"], ["fill", 450, 210, 40, 40, "r"], ["path", "M450,210 h40 v40 h-40 Z", "k"], ["fill", 450, 170, 40, 40, "r"], ["path", "M450,170 h40 v40 h-40 Z", "k"], ["fill", 450, 130, 40, 40, "r"], ["path", "M450,130 h40 v40 h-40 Z", "k"], ["t", 270, 316, "balloon", "k", 37], ["t", 470, 316, "ball", "k", 37], ["line", 292, 270, 448, 270, "b"]], "h": 240}]],
+    ["So look at the cubes. Circle True or False.", [{"k": "own", "crop": [0, 34, 738, 262]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many cubes to draw for the pear.",
+  "steps": [
+   "The orange is 6 cubes.",
+   "The pear is lighter than the orange.",
+   "Lighter than 6 cubes means fewer than 6 cubes.",
+   "So draw 1, 2, 3, 4 or 5 cubes for the pear."
+  ],
+  "why": "Lighter than 6 means fewer than 6.",
+  "say": [
+   "Lighter than 6 means fewer than 6.",
+   "Draw fewer than 6 cubes."
+  ],
+  "answer": "Draw 1 to 5 cubes for the pear.",
+  "note": "Answers vary: any number of cubes from 1 to 5. The orange's 6 cubes are only in the picture.",
+  "pic": {
+   "fp": "1bco9b3",
+   "make": [
+    ["Build the orange's tower. Use 6 cubes.", {"k": "own", "crop": [90, 60, 480, 274], "marks": [["fill", -200, -200, 1040, 740, "w"], ["fill", 200, 254, 36, 36, "r"], ["path", "M200,254 h36 v36 h-36 Z", "k"], ["fill", 200, 218, 36, 36, "r"], ["path", "M200,218 h36 v36 h-36 Z", "k"], ["fill", 200, 182, 36, 36, "r"], ["path", "M200,182 h36 v36 h-36 Z", "k"], ["fill", 200, 146, 36, 36, "r"], ["path", "M200,146 h36 v36 h-36 Z", "k"], ["fill", 200, 110, 36, 36, "r"], ["path", "M200,110 h36 v36 h-36 Z", "k"], ["fill", 200, 74, 36, 36, "r"], ["path", "M200,74 h36 v36 h-36 Z", "k"], ["t", 218, 314, "orange", "k", 34], ["t", 438, 314, "pear", "k", 34], ["fill", 380, 298, 120, 40, "w"]]}],
+    ["Build a tower of 6 for the pear too.", {"k": "own", "crop": [90, 60, 480, 274], "marks": [["fill", -200, -200, 1040, 740, "w"], ["fill", 200, 254, 36, 36, "r"], ["path", "M200,254 h36 v36 h-36 Z", "k"], ["fill", 200, 218, 36, 36, "r"], ["path", "M200,218 h36 v36 h-36 Z", "k"], ["fill", 200, 182, 36, 36, "r"], ["path", "M200,182 h36 v36 h-36 Z", "k"], ["fill", 200, 146, 36, 36, "r"], ["path", "M200,146 h36 v36 h-36 Z", "k"], ["fill", 200, 110, 36, 36, "r"], ["path", "M200,110 h36 v36 h-36 Z", "k"], ["fill", 200, 74, 36, 36, "r"], ["path", "M200,74 h36 v36 h-36 Z", "k"], ["fill", 420, 254, 36, 36, "r"], ["path", "M420,254 h36 v36 h-36 Z", "k"], ["fill", 420, 218, 36, 36, "r"], ["path", "M420,218 h36 v36 h-36 Z", "k"], ["fill", 420, 182, 36, 36, "r"], ["path", "M420,182 h36 v36 h-36 Z", "k"], ["fill", 420, 146, 36, 36, "r"], ["path", "M420,146 h36 v36 h-36 Z", "k"], ["fill", 420, 110, 36, 36, "r"], ["path", "M420,110 h36 v36 h-36 Z", "k"], ["fill", 420, 74, 36, 36, "r"], ["path", "M420,74 h36 v36 h-36 Z", "k"], ["t", 218, 314, "orange", "k", 34], ["t", 438, 314, "pear", "k", 34]]}],
+    ["The pear is lighter. What do you change?", {"k": "own", "crop": [90, 60, 480, 274], "marks": [["fill", -200, -200, 1040, 740, "w"], ["fill", 200, 254, 36, 36, "r"], ["path", "M200,254 h36 v36 h-36 Z", "k"], ["fill", 200, 218, 36, 36, "r"], ["path", "M200,218 h36 v36 h-36 Z", "k"], ["fill", 200, 182, 36, 36, "r"], ["path", "M200,182 h36 v36 h-36 Z", "k"], ["fill", 200, 146, 36, 36, "r"], ["path", "M200,146 h36 v36 h-36 Z", "k"], ["fill", 200, 110, 36, 36, "r"], ["path", "M200,110 h36 v36 h-36 Z", "k"], ["fill", 200, 74, 36, 36, "r"], ["path", "M200,74 h36 v36 h-36 Z", "k"], ["fill", 420, 254, 36, 36, "r"], ["path", "M420,254 h36 v36 h-36 Z", "k"], ["fill", 420, 218, 36, 36, "r"], ["path", "M420,218 h36 v36 h-36 Z", "k"], ["fill", 420, 182, 36, 36, "r"], ["path", "M420,182 h36 v36 h-36 Z", "k"], ["fill", 420, 146, 36, 36, "r"], ["path", "M420,146 h36 v36 h-36 Z", "k"], ["fill", 420, 110, 36, 36, "r"], ["path", "M420,110 h36 v36 h-36 Z", "k"], ["fill", 420, 74, 36, 36, "r"], ["path", "M420,74 h36 v36 h-36 Z", "k"], ["t", 218, 314, "orange", "k", 34], ["t", 438, 314, "pear", "k", 34], ["t", 500, 92, "?", "b", 36]]}],
+    ["Take cubes away. Make the pear's tower shorter.", {"k": "own", "crop": [90, 60, 480, 274], "marks": [["fill", -200, -200, 1040, 740, "w"], ["fill", 200, 254, 36, 36, "r"], ["path", "M200,254 h36 v36 h-36 Z", "k"], ["fill", 200, 218, 36, 36, "r"], ["path", "M200,218 h36 v36 h-36 Z", "k"], ["fill", 200, 182, 36, 36, "r"], ["path", "M200,182 h36 v36 h-36 Z", "k"], ["fill", 200, 146, 36, 36, "r"], ["path", "M200,146 h36 v36 h-36 Z", "k"], ["fill", 200, 110, 36, 36, "r"], ["path", "M200,110 h36 v36 h-36 Z", "k"], ["fill", 200, 74, 36, 36, "r"], ["path", "M200,74 h36 v36 h-36 Z", "k"], ["t", 218, 314, "orange", "k", 34], ["t", 438, 314, "pear", "k", 34], ["t", 438, 260, "?", "b", 44]]}]
+   ],
+   "see": [
+    ["Count the orange's cubes.", {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22]]}],
+    ["Now look at the pear. The pear is lighter.", {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22], ["path", "M372,108 h68 v76 h-68 Z", "b"]]}],
+    ["Draw 6 cubes. Now it is the same as the orange.", {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22], ["path", "M522,154 h34 v34 h-34 Z", "k"], ["path", "M522,120 h34 v34 h-34 Z", "k"], ["path", "M522,86 h34 v34 h-34 Z", "k"], ["path", "M522,52 h34 v34 h-34 Z", "k"], ["path", "M522,18 h34 v34 h-34 Z", "k"], ["path", "M556,154 h34 v34 h-34 Z", "k"], ["t", 539, 171, "1", "k", 22], ["t", 539, 137, "2", "k", 22], ["t", 539, 103, "3", "k", 22], ["t", 539, 69, "4", "k", 22], ["t", 539, 35, "5", "k", 22], ["t", 573, 171, "6", "k", 22]]}],
+    ["Lighter means fewer cubes. Is 6 too many?", {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22], ["path", "M522,154 h34 v34 h-34 Z", "k"], ["path", "M522,120 h34 v34 h-34 Z", "k"], ["path", "M522,86 h34 v34 h-34 Z", "k"], ["path", "M522,52 h34 v34 h-34 Z", "k"], ["path", "M522,18 h34 v34 h-34 Z", "k"], ["path", "M556,154 h34 v34 h-34 Z", "k"], ["t", 539, 171, "1", "k", 22], ["t", 539, 137, "2", "k", 22], ["t", 539, 103, "3", "k", 22], ["t", 539, 69, "4", "k", 22], ["t", 539, 35, "5", "k", 22], ["t", 573, 171, "6", "k", 22], ["t", 590, 95, "?", "b", 27]]}],
+    ["So draw fewer cubes for the pear.", {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22], ["t", 556, 166, "?", "b", 29]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22]]},
+    {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22], ["path", "M372,108 h68 v76 h-68 Z", "b"]]},
+    {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22], ["path", "M522,154 h34 v34 h-34 Z", "k"], ["path", "M522,120 h34 v34 h-34 Z", "k"], ["path", "M522,86 h34 v34 h-34 Z", "k"], ["path", "M522,52 h34 v34 h-34 Z", "k"], ["path", "M522,18 h34 v34 h-34 Z", "k"], ["path", "M556,154 h34 v34 h-34 Z", "k"], ["t", 539, 171, "1", "k", 22], ["t", 539, 137, "2", "k", 22], ["t", 539, 103, "3", "k", 22], ["t", 539, 69, "4", "k", 22], ["t", 539, 35, "5", "k", 22], ["t", 573, 171, "6", "k", 22], ["t", 590, 95, "?", "b", 27]]},
+    {"k": "own", "crop": [0, -6, 638, 302], "marks": [["t", 209.0, 171.0, "1", "w", 23], ["t", 209.0, 137.0, "2", "w", 23], ["t", 209.0, 103.0, "3", "w", 23], ["t", 209.0, 69.0, "4", "w", 23], ["t", 209.0, 35.0, "5", "w", 23], ["t", 243, 171, "6", "w", 22], ["fill", 522, 154, 34, 34, "r"], ["fill", 522, 154, 34, 34, "r"], ["fill", 522, 154, 34, 34, "r"], ["fill", 522, 154, 34, 34, "r"], ["path", "M522,154 h34 v34 h-34 Z", "k"], ["t", 539, 171, "1", "w", 23], ["fill", 522, 120, 34, 34, "r"], ["fill", 522, 120, 34, 34, "r"], ["fill", 522, 120, 34, 34, "r"], ["fill", 522, 120, 34, 34, "r"], ["path", "M522,120 h34 v34 h-34 Z", "k"], ["t", 539, 137, "2", "w", 23], ["fill", 522, 86, 34, 34, "r"], ["fill", 522, 86, 34, 34, "r"], ["fill", 522, 86, 34, 34, "r"], ["fill", 522, 86, 34, 34, "r"], ["path", "M522,86 h34 v34 h-34 Z", "k"], ["t", 539, 103, "3", "w", 23], ["fill", 522, 52, 34, 34, "r"], ["fill", 522, 52, 34, 34, "r"], ["fill", 522, 52, 34, 34, "r"], ["fill", 522, 52, 34, 34, "r"], ["path", "M522,52 h34 v34 h-34 Z", "k"], ["t", 539, 69, "4", "w", 23], ["fill", 522, 18, 34, 34, "r"], ["fill", 522, 18, 34, 34, "r"], ["fill", 522, 18, 34, 34, "r"], ["fill", 522, 18, 34, 34, "r"], ["path", "M522,18 h34 v34 h-34 Z", "k"], ["t", 539, 35, "5", "w", 23], ["t", 572, 276, "5 cubes", "b", 31]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: all the words for the crayon.",
+  "steps": [
+   "Think of a real crayon.",
+   "Is it light? Yes.",
+   "Is it small? Yes.",
+   "So circle light and small."
+  ],
+  "why": "More than 1 word can fit. A crayon is light and small.",
+  "say": [
+   "More than 1 word can fit.",
+   "The crayon is light and small."
+  ],
+  "answer": "The crayon is light and small.",
+  "pic": {
+   "fp": "146ydl3",
+   "make": [
+    ["Hold a crayon. Then hold a book.", {"k": "own", "crop": [20, 14, 300, 150], "marks": [["fill", 190, 22, 90, 112, "b"], ["path", "M190,22 h90 v112 h-90 Z", "k"], ["line", 202, 22, 202, 134, "k"], ["t", 241, 70, "Book", "k", 42], ["t", 75, 150, "crayon", "k", 37], ["t", 235, 150, "book", "k", 37]]}],
+    ["Put them on a balance. Which side goes down?", {"k": "gk", "p": [["bal", "book", "crayon", -1]]}],
+    ["Stand them side by side. Which is large?", {"k": "own", "crop": [20, 14, 300, 150], "marks": [["fill", 190, 15, 90, 112, "b"], ["path", "M190,15 h90 v112 h-90 Z", "k"], ["line", 202, 15, 202, 127, "k"], ["t", 241, 63, "Book", "k", 42], ["t", 75, 150, "crayon", "k", 37], ["t", 235, 150, "book", "k", 37], ["line", 20, 129, 310, 129, "k"]]}]
+   ],
+   "see": [
+    ["Point to the crayon. Think of a real one.", {"k": "own"}],
+    ["Read heavy and light. Which word fits?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["heavy", "light"]]]}]],
+    ["Read large and small. Which word fits?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
+    ["So circle every word that fits.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how much heavier the book is.",
+  "steps": [
+   "Draw a row of 8 cubes for the book.",
+   "Draw a row of 4 cubes under it.",
+   "Match them 1 to 1.",
+   "Count the cubes with no match.",
+   "So 8 − 4 = 4. The book is 4 cubes heavier."
+  ],
+  "why": "The cubes with no match show how much heavier the book is.",
+  "say": [
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "8 − 4 = 4."
+  ],
+  "answer": "8 − 4 = 4. The book is 4 cubes heavier."
+ },
+ "pre-1": {
+  "goal": "We decide: which number is bigger, 5 or 8.",
+  "steps": [
+   "Line up 5 dots and 8 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 8 dots have no partner.",
+   "Which row has dots left over? Look at its number.",
+   "So 8 is the bigger number. Circle 8."
+  ],
+  "why": "The row with dots left over has more, so 8 is bigger.",
+  "say": [
+   "Match each dot.",
+   "8 has dots left over.",
+   "8 is bigger than 5."
+  ],
+  "answer": "8 is bigger than 5. Circle 8.",
+  "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "5"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "5"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [707, -287], [691, -281], [685, -265], [685, -231], [691, -216], [707, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "5"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [707, -287], [691, -281], [685, -265], [685, -231], [691, -216], [707, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "5"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [707, -287], [691, -281], [685, -265], [685, -231], [691, -216], [707, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "5"}, {"p": [[104, -200], [120, -207], [126, -222], [126, -274], [120, -290], [104, -296], [26, -296], [11, -290], [4, -274], [4, -222], [11, -207], [26, -200]], "c": "y"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}]
+ },
+ "warm-2": {
+  "goal": "We find: 10 and 6 make .",
+  "steps": [
+   "Think of a full ten frame: 10.",
+   "Count on 6: 11, 12, 13, 14, 15, 16.",
+   "So 10 and 6 make 16."
+  ],
+  "why": "16 is a full ten and 6 ones.",
+  "say": [
+   "10 and some ones",
+   "is a teen number.",
+   "10 and 6 make 16."
+  ],
+  "answer": "10 and 6 make 16."
+ },
+ "warm-3": {
+  "goal": "We find: the difference between 8 and 5.",
+  "steps": [
+   "Draw a row of 8 cubes. Draw a row of 5 cubes under it.",
+   "Match them 1 to 1.",
+   "How many have no match?",
+   "So the difference is 3."
+  ],
+  "why": "The cubes with no match show how many more 8 is than 5.",
+  "say": [
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference is 3."
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes balance the apple.",
+  "steps": [
+   "The scale is level. The 2 sides are the same.",
+   "Count the tall tower: 1, 2, 3, 4, 5.",
+   "There is 1 more cube.",
+   "So 5 and 1 more is 6. Write 6."
+  ],
+  "why": "Level means the apple is as heavy as the cubes.",
+  "say": [
+   "The scale is level.",
+   "5 and 1 more is 6.",
+   "The apple is 6 cubes."
+  ],
+  "answer": "The apple balances 6 cubes.",
+  "pic": {
+   "fp": "2v1upo",
+   "see": [
+    ["Look at the scale. It is level.", {"k": "own", "marks": [["path", "M4,144 h272 v20 h-272 Z", "b"]]}],
+    ["Touch each cube. Count up the tall tower.", {"k": "own", "marks": [["t", 194.2, 135.0, "1", "w", 31], ["t", 194.2, 109.0, "2", "w", 31], ["t", 194.2, 83.0, "3", "w", 31], ["t", 194.2, 57.0, "4", "w", 31], ["t", 194.2, 31.0, "5", "w", 31]]}],
+    ["So count on the last cube. Write the number.", {"k": "own", "marks": [["t", 194.2, 135.0, "1", "w", 31], ["t", 194.2, 109.0, "2", "w", 31], ["t", 194.2, 83.0, "3", "w", 31], ["t", 194.2, 57.0, "4", "w", 31], ["t", 194.2, 31.0, "5", "w", 31], ["t", 220.2, 135, "?", "b", 35]]}]
+   ]
+  },
+  "fill": ["6"]
+ }
+}

@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Check if we can take 4 fifths from 1 fifth.",
-   "ask": "Is Dora right?",
+   "ask": "Is Dana right?",
    "look_for": {
     "right": "No. 2 6/5 − 4/5 = 2 2/5.",
-    "mistake": "Agrees with Dora: takes 1/5 from 4/5."
+    "mistake": "Agrees with Dana: takes 1/5 from 4/5."
    }
   },
   {

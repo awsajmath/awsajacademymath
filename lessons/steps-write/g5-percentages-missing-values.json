@@ -1,0 +1,534 @@
+{
+ "warm-1": {
+  "goal": "We find: 25% of 80.",
+  "steps": [
+   "Draw a bar for 80 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 80 ÷ 4 = 20.",
+   "So 25% of 80 = 20."
+  ],
+  "why": "4 equal parts of 20 make 80.",
+  "say": [
+   "25% is 1 part.",
+   "80 ÷ 4 = 20.",
+   "25% of 80 is 20."
+  ],
+  "answer": "25% of 80 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: 10% of 350.",
+  "steps": [
+   "Draw a bar for 350 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 350 ÷ 10 = 35.",
+   "So 10% of 350 is 35."
+  ],
+  "why": "10 equal parts of 35 make 350.",
+  "say": [
+   "10% is 1 part.",
+   "350 ÷ 10 = 35.",
+   "10% of 350 is 35."
+  ],
+  "answer": "10% of 350 is 35."
+ },
+ "ido-0": {
+  "goal": "We find: the number when 50% of it is 250.",
+  "steps": [
+   "Draw a bar in 2 equal parts. Each part is 50%. 1 part is 250.",
+   "Each part is 250. Write 250 in every part.",
+   "All 2 parts: 2 × 250 = 500.",
+   "So 50% of 500 = 250."
+  ],
+  "why": "Check: 500 ÷ 2 = 250.",
+  "say": [
+   "1 part is 250.",
+   "2 parts make the whole.",
+   "The whole is 500."
+  ],
+  "answer": "50% of 500 = 250."
+ },
+ "ido-1": {
+  "goal": "We find: the number when 25% of it is 250.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Each part is 25%. 1 part is 250.",
+   "Each part is 250. Write 250 in every part.",
+   "All 4 parts: 4 × 250 = 1,000.",
+   "So 25% of 1,000 = 250."
+  ],
+  "why": "Check: 1,000 ÷ 4 = 250.",
+  "say": [
+   "1 part is 250.",
+   "4 parts make the whole.",
+   "The whole is 1,000."
+  ],
+  "answer": "25% of 1,000 = 250."
+ },
+ "ido-2": {
+  "goal": "We find: the number when 30% of it is 210.",
+  "steps": [
+   "Draw a bar in 10 equal parts. Each part is 10%. 3 parts are 210.",
+   "Find 10%: 210 ÷ 3 = 70.",
+   "All 10 parts: 10 × 70 = 700.",
+   "So 210 ÷ 3 = 70. 10% = 70. 100% = 700."
+  ],
+  "why": "Check: 700 ÷ 10 = 70, and 3 parts are 3 × 70 = 210.",
+  "say": [
+   "3 parts are 210.",
+   "10% is 70.",
+   "The whole is 700."
+  ],
+  "answer": "210 ÷ 3 = 70. 10% = 70. 100% = 700."
+ },
+ "wedo-0": {
+  "goal": "We find: the number when 10% of it is 342.",
+  "steps": [
+   "Draw a bar in 10 equal parts. Each part is 10%. 1 part is 342.",
+   "Each part is 342. Write 342 in every part.",
+   "All 10 parts: 10 × 342 = 3,420.",
+   "So 10% of 3,420 = 342."
+  ],
+  "why": "Check: 3,420 ÷ 10 = 342.",
+  "say": [
+   "1 part is 342.",
+   "10 parts make the whole.",
+   "The whole is 3,420."
+  ],
+  "answer": "10% of 3,420 = 342."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Maha right that the number is 20?",
+  "steps": [
+   "10% is 1 of 10 equal parts. 1 part is 200.",
+   "The whole number must be more than 200. 20 is less.",
+   "The number is 10 parts of 200.",
+   "So circle False. 10 × 200 = 2,000. The number is 2,000."
+  ],
+  "why": "200 is only a part. The whole is 10 times as big.",
+  "say": [
+   "10% is 200.",
+   "Multiply by 10.",
+   "The number is 2,000."
+  ],
+  "answer": "False. The number is 2,000.",
+  "pic": {
+   "fp": "1nlz5a2",
+   "make": [
+    ["Take a card with 200. It is 10% of the number.", {"k": "grp", "n": 1, "each": 1, "t": "200", "as": "txt", "names": "10%"}],
+    ["100% is 10 groups of 10%. Put down 10 cards of 200.", {"k": "grp", "n": 10, "each": 1, "t": "200", "as": "txt", "names": "10%"}],
+    ["Maha has only 20. Hold the 20 card next to one 200 card. Can 20 be the whole number?", {"k": "grp", "n": 2, "each": 1, "t": ["200", "20"], "as": "txt", "names": ["10%", "Maha: 100%"]}],
+    ["Look at your 10 cards again. Count in 200s to find the whole number.", {"k": "grp", "n": 10, "each": 1, "t": "200", "as": "txt", "names": ["10%", "20%", "30%", "40%", "50%", "60%", "70%", "80%", "90%", "100%"]}]
+   ],
+   "see": [
+    ["10% of the number is 200. Draw 1 part for it.", {"k": "bar", "rows": [{"parts": [[200, "200", "o"], [1800, "", "w", "d"]], "under": [[0, 0, "10%"]]}]}],
+    ["The whole number is 100%. It has 10 parts of 10%. Each part is 200.", {"k": "bar", "rows": [{"n": [10, 200, "200", "o"], "under": [[0, 0, "10%"]], "top": "100%", "shade": 1}]}],
+    ["Maha says the number is 20. Draw 20 under it. Is 20 bigger than 1 part?", {"k": "bar", "rows": [{"n": [10, 200, "200", "o"], "top": "100%", "under": [[0, 0, "10%"]], "shade": 1}, {"parts": [[20, "", "g"]], "lab": "20"}]}],
+    ["So decide if Maha is right. Then count all 10 parts to find the number.", {"k": "bar", "rows": [{"n": [10, 200, "200", "o"], "top": "?", "under": [[0, 0, "10%"]], "shade": 1}]}]
+   ]
+  },
+  "fill": ["2,000"]
+ },
+ "wedo-2": {
+  "goal": "We find: 1%, then the number, when 12% is 36.",
+  "steps": [
+   "12% is 12 parts of 1%.",
+   "1 part: 36 ÷ 12 = 3.",
+   "The whole number is 100 parts of 1%.",
+   "So 1% = 3 and 100% = 100 × 3 = 300."
+  ],
+  "why": "When we know 1%, we can find 100%.",
+  "say": [
+   "12% is 36.",
+   "1% is 3.",
+   "100% is 300."
+  ],
+  "answer": "1% = 3. 100% = 300. The number is 300.",
+  "pic": {
+   "fp": "1vebm5r",
+   "make": [
+    ["Take 36 counters. They are 12% of the number.", {"k": "arr", "r": 3, "c": 12, "as": "dot", "on": 36}],
+    ["Share them into 12 equal groups. Each group is 1%: 36 ÷ 12 = 3.", {"k": "grp", "n": 12, "each": 3, "names": "1%"}],
+    ["Now make 10 groups of 3. That is 10% of the number: 10 × 3 = 30.", {"k": "grp", "n": 10, "each": 3, "names": "1%", "c": "g"}],
+    ["100% is 10 parts of 10%. Each part is 30. Count in 30s.", [{"k": "grp", "n": 10, "each": 1, "t": "30", "as": "txt", "names": "10%"}, {"k": "eq", "rows": ["100% = ?"]}]]
+   ],
+   "see": [
+    ["The hundred square is the whole number: 100%. Color 12 squares: 12%.", {"k": "sq100", "n": 12, "names": ["12% = 36"]}],
+    ["Look at 1 square. It is 1%. Share 36 into 12 squares: 36 ÷ 12 = 3.", {"k": "sq100", "n": 1, "names": ["1% = 3"]}],
+    ["Every square is 1%. Every square is 3. There are 100 squares.", {"k": "sq100", "n": 100, "names": ["100 squares of 3"]}],
+    ["So find 100 groups of 3. Write the number.", [{"k": "sq100", "n": 100}, {"k": "eq", "rows": ["100% = 100 × 3 = ?"]}]]
+   ]
+  },
+  "fill": ["300"]
+ },
+ "wedo-3": {
+  "goal": "We find: the number when 25% of it is 35, and circle it.",
+  "steps": [
+   "25% is 1 of 4 equal parts. 1 part is 35.",
+   "The whole number is 4 parts of 35.",
+   "So 4 × 35 = 140. Circle c) 140."
+  ],
+  "why": "4 equal parts of 25% make 100%.",
+  "say": [
+   "25% is 35.",
+   "4 parts make 100%.",
+   "The number is 140."
+  ],
+  "answer": "The number is c) 140.",
+  "pic": {
+   "fp": "3xqpv5",
+   "make": [
+    ["Take a card with 35. It is 25% of the number.", {"k": "grp", "n": 1, "each": 1, "t": "35", "as": "txt", "names": "25%"}],
+    ["Put down cards of 35 until you have 100%.", {"k": "grp", "n": 4, "each": 1, "t": "35", "as": "txt", "names": ["25%", "50%", "75%", "100%"]}],
+    ["Look at 8.75. Is it less than 1 card? The whole number must be more than 35.", [{"k": "grp", "n": 4, "each": 1, "t": "35", "as": "txt", "names": "25%"}, {"k": "cards", "items": ["a) 8.75", "b) 70", "c) 140", "d) 350"], "now": [0]}]],
+    ["Add all your cards. Which answer is the same?", [{"k": "grp", "n": 4, "each": 1, "t": "35", "as": "txt", "names": "25%"}, {"k": "cards", "items": ["a) 8.75", "b) 70", "c) 140", "d) 350"]}]]
+   ],
+   "see": [
+    ["Draw a bar for the number. 25% of it is 35.", {"k": "bar", "rows": [{"parts": [[35, "35", "o"], [105, "", "w", "d"]], "top": "100%", "under": [[0, 0, "25%"]]}]}],
+    ["25% is 1 of 4 equal parts. Every part is 35.", {"k": "bar", "rows": [{"n": [4, 35, "35", "o"], "top": "100%", "under": [[0, 0, "25%"]], "shade": 1}]}],
+    ["70 is only 2 parts: 50%. The number has more parts.", {"k": "bar", "rows": [{"n": [4, 35, "35", "o"], "top": "100%", "under": [[0, 1, "50% = 70"]], "shade": 1}]}],
+    ["So count all the parts. Circle the number.", [{"k": "bar", "rows": [{"n": [4, 35, "35", "o"], "top": "?", "under": [[0, 3, "100%"]], "shade": 1}]}, {"k": "cards", "items": ["a) 8.75", "b) 70", "c) 140", "d) 350"]}]]
+   ]
+  },
+  "fill": ["140"]
+ },
+ "youdo-0": {
+  "goal": "We find: the number when 25% of it is 60.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Each part is 25%. 1 part is 60.",
+   "Each part is 60. Write 60 in every part.",
+   "All 4 parts: 4 × 60 = 240.",
+   "So 25% of 240 = 60."
+  ],
+  "why": "Check: 240 ÷ 4 = 60.",
+  "say": [
+   "1 part is 60.",
+   "4 parts make the whole.",
+   "The whole is 240."
+  ],
+  "answer": "25% of 240 = 60."
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "20% is 1 of 5 equal parts. 1 part is 60.",
+   "The first number is 5 parts of 60.",
+   "10% is 1 of 10 equal parts. 1 part is 40.",
+   "The next number is 10 parts of 40.",
+   "So 5 × 60 = 300 and 10 × 40 = 400. 20% of 300 = 60. 10% of 400 = 40."
+  ],
+  "why": "Find how many equal parts make 100%, then multiply.",
+  "say": [
+   "5 parts of 20% make 100%.",
+   "10 parts of 10% make 100%.",
+   "300 and 400."
+  ],
+  "answer": "20% of 300 = 60. 10% of 400 = 40.",
+  "pic": {
+   "fp": "rgqehs",
+   "make": [
+    ["Take a card with 60. It is 20% of the first number.", {"k": "grp", "n": 1, "each": 1, "t": "60", "as": "txt", "names": "20%"}],
+    ["Put down cards of 60 until you have 100%. Count in 60s.", {"k": "grp", "n": 5, "each": 1, "t": "60", "as": "txt", "names": ["20%", "40%", "60%", "80%", "100%"]}],
+    ["Take cards with 40. Each card is 10%. Put down cards until you have 100%. Count in 40s.", {"k": "grp", "n": 10, "each": 1, "t": "40", "as": "txt", "names": ["10%", "20%", "30%", "40%", "50%", "60%", "70%", "80%", "90%", "100%"]}]
+   ],
+   "see": [
+    ["20% of the number is 60. Draw 1 part for 20%.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [240, "", "w", "d"]], "under": [[0, 0, "20%"]], "top": "100%"}]}],
+    ["5 parts of 20% make 100%. Each part is 60.", {"k": "bar", "rows": [{"n": [5, 60, "60", "o"], "top": "100%", "under": [[0, 0, "20%"]], "shade": 1}]}],
+    ["10% of the next number is 40. 10 parts of 10% make 100%. Each part is 40.", {"k": "bar", "rows": [{"n": [10, 40, "40", "g"], "top": "100%", "under": [[0, 0, "10%"]], "shade": 1}]}],
+    ["So count all the parts in each bar. Write the 2 numbers.", {"k": "bar", "rows": [{"n": [5, 60, "60", "o"], "top": "?", "shade": 1}, {"n": [10, 40, "40", "g"], "top": "?", "shade": 1}]}]
+   ]
+  },
+  "fill": ["300", "400"]
+ },
+ "youdo-6": {
+  "goal": "We find: how many girls there are.",
+  "steps": [
+   "40% is 4 parts of 10%. 10%: 188 ÷ 4 = 47.",
+   "100% is 10 parts: 10 × 47 = 470 children.",
+   "Take the boys away from all the children.",
+   "So 10% = 47 and 100% = 470. Girls: 470 − 188 = 282."
+  ],
+  "why": "First find all the children. The children who are not boys are girls.",
+  "say": [
+   "10% is 47.",
+   "100% is 470.",
+   "There are 282 girls."
+  ],
+  "answer": "10% = 47. 100% = 470. There are 282 girls.",
+  "pic": {
+   "fp": "1r0zvgd",
+   "make": [
+    ["Make 188 boys with counters: 1 hundred, 8 tens, 8 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 8}]}],
+    ["40% is 4 parts of 10%. Share the 188 into 4 equal groups. Each group is 10%: 47.", {"k": "grp", "n": 4, "each": 1, "t": "47", "as": "txt", "names": "10%"}],
+    ["100% is 10 groups. Put down 10 groups of 47: 470 children.", {"k": "grp", "n": 10, "each": 1, "t": "47", "as": "txt", "names": ["boys", "boys", "boys", "boys", "10%", "10%", "10%", "10%", "10%", "10%"]}],
+    ["The other groups are girls. Count the girls.", {"k": "grp", "n": 10, "each": 1, "t": "47", "ring": [4, 5, 6, 7, 8, 9], "as": "txt", "names": ["boys", "boys", "boys", "boys", "girls", "girls", "girls", "girls", "girls", "girls"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 40% and 188 boys.", {"k": "story", "nums": ["40%", "188 boys"], "q": "How many girls are there?"}],
+    ["Draw a bar for all the children in 10 equal parts. 40% are boys: 4 parts are 188.", {"k": "bar", "rows": [{"n": [10, 47, "", "o"], "top": "100%", "under": [[0, 3, "188 boys"]], "shade": 4}]}],
+    ["Share 188 into the 4 parts. 10% is 188 ÷ 4 = 47.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "", "w"], [47, "", "w"], [47, "", "w"], [47, "", "w"], [47, "", "w"], [47, "", "w"]], "top": "100%", "under": [[0, 3, "188 boys"]]}]}],
+    ["All 10 parts are the same. 100% is 10 × 47 = 470 children.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"]], "top": "470 children", "under": [[0, 3, "188 boys"]]}]}],
+    ["So take the boys away from all the children. Write how many girls.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"]], "top": "470 children", "under": [[0, 3, "188 boys"], [4, 9, "?"]]}]}]
+   ]
+  },
+  "fill": ["282"]
+ },
+ "exit-0": {
+  "goal": "We find: the number when 25% of it is 45.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Each part is 25%. 1 part is 45.",
+   "Each part is 45. Write 45 in every part.",
+   "All 4 parts: 4 × 45 = 180.",
+   "So the number is 180."
+  ],
+  "why": "Check: 180 ÷ 4 = 45.",
+  "say": [
+   "1 part is 45.",
+   "4 parts make the whole.",
+   "The whole is 180."
+  ],
+  "answer": "The number is 180.",
+  "note": "Exit answer key is empty; 180 is worked out (45 × 4).",
+  "keep": [-1, -1, -1, -1]
+ },
+ "exit-1": {
+  "goal": "We find: the number when 15% of it is 90.",
+  "steps": [
+   "15% is 15 parts of 1%. 1 part: 90 ÷ 15 = 6.",
+   "100% is 100 parts: 100 × 6 = 600.",
+   "So 1% = 6. 100% = 600."
+  ],
+  "why": "Check: 15% of 600 is 15 × 6 = 90.",
+  "say": [
+   "15% is 90.",
+   "1% is 6.",
+   "100% is 600."
+  ],
+  "answer": "1% = 6. 100% = 600.",
+  "note": "Exit answer key is empty; 6 and 600 are worked out (the guide: ÷ 15, × 100).",
+  "keep": [[{"k": "bar", "rows": [{"lab": "", "parts": [[15, "15% = 90", "y"], [85, "", "w", "d"]], "top": "100% = ?"}]}, {"k": "eq", "rows": ["90 ÷ 15 = 6", "1% = 6"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[15, "15% = 90", "y"], [85, "85%", "w"]], "top": "100% = ?"}]}, {"k": "eq", "rows": ["100 × 6 = 600"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[15, "15% = 90", "y"], [85, "85%", "w"]], "top": "100% = 600"}]}, {"k": "gk", "p": [["eq", "1% = {b:6}", 36], ["eq", "100% = {b:600}", 36]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: the number when 50% of it is 342.",
+  "steps": [
+   "Draw a bar in 2 equal parts. Each part is 50%. 1 part is 342.",
+   "Each part is 342. Write 342 in every part.",
+   "All 2 parts: 2 × 342 = 684.",
+   "So 50% of 684 = 342."
+  ],
+  "why": "Check: 684 ÷ 2 = 342.",
+  "say": [
+   "1 part is 342.",
+   "2 parts make the whole.",
+   "The whole is 684."
+  ],
+  "answer": "50% of 684 = 342."
+ },
+ "youdo-2": {
+  "goal": "We find: the number when 20% of it is 30.",
+  "steps": [
+   "Draw a bar in 10 equal parts. Each part is 10%.",
+   "20% is 2 parts: 30. Find 10%: 30 ÷ 2 = 15.",
+   "All 10 parts: 10 × 15 = 150.",
+   "So 10% = 15. 100% = 150."
+  ],
+  "why": "Check: 10% of 150 is 15, and 20% is 2 × 15 = 30.",
+  "say": [
+   "20% is 30.",
+   "10% is 15.",
+   "100% is 150."
+  ],
+  "answer": "10% = 15. 100% = 150."
+ },
+ "youdo-4": {
+  "goal": "We find: the 2 missing percents.",
+  "steps": [
+   "400 ÷ 100 = 4. 100 is 1 of 4 equal parts of 400.",
+   "300 ÷ 30 = 10. 30 is 1 of 10 equal parts of 300.",
+   "The whole is 100%. Divide 100% by the number of parts.",
+   "So 100 ÷ 4 = 25 and 100 ÷ 10 = 10. 25% of 400 = 100. 10% of 300 = 30."
+  ],
+  "why": "More equal parts means each part is a smaller percent.",
+  "say": [
+   "100 is 1 of 4 parts.",
+   "30 is 1 of 10 parts.",
+   "25% and 10%."
+  ],
+  "answer": "25% of 400 = 100. 10% of 300 = 30.",
+  "pic": {
+   "fp": "3gl7ru",
+   "make": [
+    ["Make 400 with 4 counters of 100. Take 1 counter.", {"k": "grp", "n": 4, "each": 1, "t": "100", "ring": [0], "as": "txt"}],
+    ["Fold a paper strip for 100% into 4 equal parts. What percent is 1 part?", {"k": "bar", "rows": [{"n": [4, 25, "", "o"], "top": "100%", "under": [[0, 0, "?"]], "shade": 1}]}],
+    ["Make 300 with groups of 30. Take 1 group. How many groups are there?", {"k": "grp", "n": 10, "each": 1, "t": "30", "ring": [0], "as": "txt"}],
+    ["Fold a strip for 100% into 10 equal parts. What percent is 1 part?", {"k": "bar", "rows": [{"n": [10, 10, "", "g"], "top": "100%", "under": [[0, 0, "?"]], "shade": 1}]}]
+   ],
+   "see": [
+    ["Draw a bar for 400. Mark parts of 100. Color 1 part.", {"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "top": "400", "shade": 1}]}],
+    ["The whole bar is 100%. 1 part is 100% ÷ 4.", {"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "top": "100%", "under": [[0, 0, "100% ÷ 4"]], "shade": 1}]}],
+    ["Draw a bar for 300. Mark parts of 30. Color 1 part.", {"k": "bar", "rows": [{"n": [10, 30, "30", "g"], "top": "300", "shade": 1}]}],
+    ["The whole bar is 100%. 1 part is 100% ÷ 10.", {"k": "bar", "rows": [{"n": [10, 30, "30", "g"], "top": "100%", "under": [[0, 0, "100% ÷ 10"]], "shade": 1}]}],
+    ["So write the percent for the colored part in each bar.", {"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "lab": "400", "under": [[0, 0, "?"]], "shade": 1}, {"n": [10, 30, "30", "g"], "lab": "300", "under": [[0, 0, "?"]], "shade": 1}]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "top": "400", "shade": 1}]},
+    {"k": "bar", "rows": [{"n": [10, 30, "30", "g"], "top": "300", "shade": 1}]},
+    [{"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "top": "100%", "under": [[0, 0, "100% ÷ 4"]], "shade": 1}]}, {"k": "bar", "rows": [{"n": [10, 30, "30", "g"], "top": "100%", "under": [[0, 0, "100% ÷ 10"]], "shade": 1}]}],
+    {"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "lab": "400", "under": [[0, 0, "25%"]], "shade": 1}, {"n": [10, 30, "30", "g"], "lab": "300", "under": [[0, 0, "10%"]], "shade": 1}]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which ones are true.",
+  "steps": [
+   "50% of 80: half is 40. True.",
+   "25% of 40: 40 ÷ 4 = 10, not 80. False.",
+   "10% of 300: 300 ÷ 10 = 30. True.",
+   "75% of 40: 40 ÷ 4 = 10. 3 × 10 = 30. True.",
+   "So circle the 3 true ones: 50% of 80, 10% of 300, 75% of 40."
+  ],
+  "why": "3 cards are right; 25% of 40 is 10, not 80.",
+  "say": [
+   "50% of 80 is 40.",
+   "10% of 300 is 30.",
+   "75% of 40 is 30."
+  ],
+  "answer": "50% of 80 = 40. 10% of 300 = 30. 75% of 40 = 30.",
+  "pic": {
+   "fp": "dnalf9",
+   "make": [
+    ["Share 80 cubes into 2 equal groups. 1 group is 50%. Count it.", [{"k": "grp", "n": 2, "each": 40, "as": "cube", "c": "b", "names": "50%", "ring": [0]}, {"k": "cards", "items": ["50% of 80 = 40", "25% of 40 = 80", "10% of 300 = 30", "75% of 40 = 30"], "w": 2, "now": [0]}]],
+    ["Share 40 cubes into 4 equal groups. 1 group is 25%. Is it 80?", [{"k": "grp", "n": 4, "each": 10, "as": "cube", "c": "b", "names": "25%", "ring": [0]}, {"k": "cards", "items": ["50% of 80 = 40", "25% of 40 = 80", "10% of 300 = 30", "75% of 40 = 30"], "w": 2, "now": [1]}]],
+    ["Take 3 of the 4 groups. That is 75% of 40. Count them.", [{"k": "grp", "n": 4, "each": 10, "as": "cube", "c": "b", "names": "25%", "ring": [0, 1, 2]}, {"k": "cards", "items": ["50% of 80 = 40", "25% of 40 = 80", "10% of 300 = 30", "75% of 40 = 30"], "w": 2, "now": [3]}]],
+    ["Share 30 tens counters into 10 equal groups. 1 group is 10% of 300. Count the tens.", [{"k": "grp", "n": 10, "each": 3, "c": "g", "names": "10%", "ring": [0]}, {"k": "cards", "items": ["50% of 80 = 40", "25% of 40 = 80", "10% of 300 = 30", "75% of 40 = 30"], "w": 2, "now": [2]}]]
+   ],
+   "see": [
+    ["50% of 80: cut 80 into 2 equal parts. 1 part is 80 ÷ 2 = 40. The card says 40.", {"k": "bar", "rows": [{"n": [2, 40, "40", "o"], "lab": "80", "under": [[0, 0, "50%"]], "shade": 1}, {"parts": [[40, "40", "g"]], "lab": "card"}]}],
+    ["25% of 40: cut 40 into 4 equal parts. 1 part is 40 ÷ 4 = 10. The card says 80.", {"k": "bar", "rows": [{"n": [4, 10, "10", "o"], "lab": "40", "under": [[0, 0, "25%"]], "shade": 1}, {"parts": [[80, "80", "g"]], "lab": "card"}]}],
+    ["10% of 300: cut 300 into 10 equal parts. 1 part is 300 ÷ 10 = 30. The card says 30.", {"k": "bar", "rows": [{"n": [10, 30, "30", "o"], "lab": "300", "under": [[0, 0, "10%"]], "shade": 1}, {"parts": [[30, "30", "g"]], "lab": "card"}]}],
+    ["75% of 40: take 3 of the 4 parts. 3 × 10 = 30. The card says 30.", {"k": "bar", "rows": [{"n": [4, 10, "10", "o"], "lab": "40", "under": [[0, 2, "75%"]], "shade": 3}, {"parts": [[30, "30", "g"]], "lab": "card"}]}],
+    ["So check each card. Circle every one that is correct.", {"k": "cards", "items": ["50% of 80 = 40", "25% of 40 = 80", "10% of 300 = 30", "75% of 40 = 30"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why Hamad is wrong, and find the number.",
+  "steps": [
+   "30 is only 60% of the number. The whole must be more than 30.",
+   "18 is less than 30. It cannot be the whole.",
+   "60% is 6 parts of 10%. 10%: 30 ÷ 6 = 5.",
+   "So the number is 10 × 5 = 50, because 10% is 5 and 100% is 10 parts."
+  ],
+  "why": "A part cannot be more than the whole.",
+  "say": [
+   "10% is 5.",
+   "100% is 10 parts.",
+   "The number is 50."
+  ],
+  "answer": "The number is 50, because 10% = 30 ÷ 6 = 5 and 100% = 10 × 5 = 50.",
+  "pic": {
+   "fp": "15bpr9e",
+   "make": [
+    ["Take 30 counters. They are 60% of the number.", {"k": "arr", "r": 3, "c": 10, "as": "dot"}],
+    ["Hamad says 18. Color only 18. Is 18 more than 30? Can 18 be the whole number?", {"k": "arr", "r": 3, "c": 10, "as": "dot", "on": 18}],
+    ["60% is 6 parts of 10%. Share the 30 counters into 6 equal groups of 5.", {"k": "grp", "n": 6, "each": 5, "names": "10%"}],
+    ["The whole number is 100%. Make 10 groups of 5. Count all the counters.", {"k": "grp", "n": 10, "each": 5, "names": "10%", "ring": [0, 1, 2, 3, 4, 5]}]
+   ],
+   "see": [
+    ["60% of the number is 30. Draw 10 parts of 10%. Color 6 parts.", {"k": "bar", "rows": [{"n": [10, 5, "", "o"], "top": "100%", "under": [[0, 5, "60% = 30"]], "shade": 6}]}],
+    ["Now draw Hamad's 18. It is shorter than 30. Can it be the whole number?", {"k": "bar", "rows": [{"n": [10, 5, "", "o"], "top": "100%", "under": [[0, 5, "60% = 30"]], "shade": 6}, {"parts": [[18, "18", "g"]], "lab": null}]}],
+    ["Share 30 into the 6 parts. 10% is 30 ÷ 6 = 5. Every part is 5.", {"k": "bar", "rows": [{"n": [10, 5, "5", "o"], "top": "100%", "under": [[0, 5, "60% = 30"]], "shade": 6}]}],
+    ["So count all 10 parts to find the number. Then write why 18 is wrong.", {"k": "bar", "rows": [{"n": [10, 5, "5", "o"], "top": "?", "under": [[0, 5, "60% = 30"]], "shade": 6}]}]
+   ]
+  },
+  "fill": ["50"]
+ },
+ "pre-2": {
+  "goal": "We find: 70 × 10.",
+  "steps": [
+   "Write 70 in a place value chart: 7 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "7 tens become 7 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 70 × 10 = 700."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 700 ÷ 10 = 70.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "70 × 10 = 700."
+  ],
+  "answer": "70 × 10 = 700."
+ },
+ "warm-0": {
+  "goal": "We find: 720 ÷ 6 = ?",
+  "steps": [
+   "7 ÷ 6 = 1 r 1. Exchange: 1 small before the next digit. 12 ÷ 6 = 2.",
+   "0 ÷ 6 = 0.",
+   "So 720 ÷ 6 = 120."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "720 ÷ 6 = 120."
+  ],
+  "answer": "720 ÷ 6 = 120."
+ },
+ "warm-3": {
+  "goal": "We find: 4.67 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 4.67 is between 4.6 and 4.7.",
+   "Mark halfway: 4.65.",
+   "4.67 is after halfway.",
+   "4.67 is nearer 4.7 than 4.6.",
+   "So 4.67 rounds to 4.7."
+  ],
+  "why": "4.67 is after halfway, 4.65, so it is nearer 4.7.",
+  "say": [
+   "4.67 is between 4.6 and 4.7.",
+   "It is after halfway.",
+   "4.67 rounds to 4.7."
+  ],
+  "answer": "4.67 rounds to 4.7."
+ },
+ "warm-2": {
+  "goal": "We find: y in 4y = 36.",
+  "steps": [
+   "Undo × 4: share 36 into 4 equal parts.",
+   "So y = 9."
+  ],
+  "why": "Sharing into equal groups undoes multiplying.",
+  "say": [
+   "Share into equal groups.",
+   "1 group is the unknown.",
+   "y = 9."
+  ],
+  "answer": "y = 9."
+ },
+ "pre-1": {
+  "goal": "We find: how many groups of 25% make 100%.",
+  "steps": [
+   "Mark 1 part: 25%.",
+   "Mark 1 more part: 25% + 25% = 50%.",
+   "Mark parts to the end of the bar: 75%, 100%.",
+   "So 4 parts of 25% make 100%."
+  ],
+  "why": "25% is a fourth of the whole.",
+  "say": [
+   "25, 50, 75, 100.",
+   "4 groups of 25% make 100%."
+  ],
+  "answer": "4 groups of 25% make 100%.",
+  "pic": {
+   "fp": "13e3wv",
+   "see": [
+    ["The whole bar is 100%. Mark 1 part of 25%.", {"k": "bar", "rows": [{"parts": [[25, "25%", "o"], [75, "", "w"]], "top": "100%"}]}],
+    ["Mark 25% again. Now 50% is marked.", {"k": "bar", "rows": [{"parts": [[25, "25%", "o"], [25, "25%", "o"], [50, "", "w"]], "top": "100%"}]}],
+    ["So mark 25% to the end of the bar. Count the parts.", {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "top": "100%", "under": [[0, 3, "? parts"]]}]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"parts": [[25, "25%", "o"], [75, "", "w"]], "top": "100%"}]},
+    {"k": "bar", "rows": [{"parts": [[25, "25%", "o"], [25, "25%", "o"], [50, "", "w"]], "top": "100%"}]},
+    {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "top": "100%"}]},
+    {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "top": "100%", "under": [[0, 3, "4 parts"]]}]}
+   ]
+  }
+ }
+}

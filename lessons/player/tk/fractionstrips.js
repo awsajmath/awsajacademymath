@@ -20,6 +20,13 @@
    Cut in 2 (a strip picked). Behind the gear: Strips − / + (a strip picked), the picked strip's Parts − / +, Join pairs,
    Shade / clear the strip, Take this strip away; Labels Fractions | Words | None, Clear all the shading, Empty the tray.
    The parts grow taller to fill a short wide room.
+   Shapes (shared kit, TK.FS): Bars (the wall, the default), Circles, Squares, Triangles or Hexagons from the pill row or the
+   gear (the set-up's shape: key first, then the teacher's pick). In a shape each strip is one shape per whole cut into exactly
+   equal parts, the strips side by side (3/4 = 6/8 reads across); the ruler line is a red ray from each shape's centre and the
+   strips it lands on are ringed; tap to shade, Line - / +, the "?" boxes and Show steps work the same. Dragging the handle,
+   dragging parts into the tray and moving strips need the wall's straight line, so they stay with Bars (a tray with pieces
+   still shows, as a bar, under the shapes). A wall longer than 3 wholes or a strip of more than 24 parts stays bars.
+   Count as Mixed | Improper | Both (a wall past 1 whole): the "?" boxes and the tray's sum read 7/4, 1 3/4, or both.
    Show steps: each shaded strip's fraction, then where the line stands on the ringed strips (or the comparison), then the tray. */
 (function () {
   'use strict';
@@ -70,10 +77,46 @@
   const endList = s => ends(s).sort((a, b) => a - b).filter((x, i, a) => !i || x - a[i - 1] > 1e-9);
   function addRow(s, d) { const r = { id: s.nid++, d: clamp(d, 1, 100), sh: [] }; s.rows.push(r); return r; }
   const rowOf = (s, d) => s.rows.find(r => r.d === d);
+  // shapes (TK.FS): the pick, the shape drawn (bars when the wall is long or its parts are thin), the Mixed | Improper view
+  const FS = TK.FS, SHAPES = ['bar', 'circle', 'square', 'triangle', 'hexagon'];
+  const shapeOf = ctx => FS.cur(ctx, ctx.s && ctx.s.shp0, 'bar');
+  const drawnShape = ctx => { const s = ctx.s; return s.W > 3 || s.rows.some(r => r.d > 24) ? 'bar' : shapeOf(ctx); };
+  const canView = s => s.W > 1 || trayLen(s) > 1 + EPS;
+  const viewOf = ctx => (canView(ctx.s) ? ctx._fsView || null : null);
+  const SGM = new WeakMap();   // the shapes' layout last drawn (taps, rings and the help find the parts in it)
+  const mixT = (n, d) => (n % d ? (n >= d ? `${Math.floor(n / d)} ${n % d}/${d}` : `${n}/${d}`) : String(n / d));
+  // a "?" box's reading in the view: improper (7/4), mixed (1 3/4) or both, one over the other
+  function qRead(vw, n, d, cx, cy, h, F, w) {
+    const fz = Math.min(26 * F, h * 0.42);
+    if (d === 1 || n < d || !vw || vw === 'improper') return W1.fracSVG(cx, cy, n, d, fz);
+    if (vw === 'mixed' || n % d === 0) return W1.textSVG(cx, cy, mixT(n, d), fz * 1.15);
+    // both: 7/4 = 1 3/4 on one line in a wide box, else one over the other
+    if (w >= 190) return W1.fracSVG(cx - w * 0.3, cy, n, d, fz * 0.9) + T(cx - w * 0.1, cy, '=', fz, 't-ink') + W1.textSVG(cx + w * 0.2, cy, mixT(n, d), fz * 1.05);
+    return W1.fracSVG(cx, cy - h * 0.22, n, d, fz * 0.62) + W1.textSVG(cx, cy + h * 0.25, '= ' + mixT(n, d), fz * 0.72);
+  }
+  // the strips as shapes: per strips side by side in a line (as many as draw the shapes biggest in the room), one shape per whole
+  function geoS(s, shp, rm) {
+    const n = s.rows.length, W = s.W, g = 16, CG = 48, LAB = 62, QH = 104, UW = GW - 40, tray = s.tray.length > 0;
+    let best = null;
+    for (let per = 1; per <= n; per++) {
+      const lines = Math.ceil(n / per), cs = Math.min(300, (UW - (per - 1) * CG - per * (W - 1) * g) / (per * W));
+      if (cs < 70 && best) continue;
+      const lineH = LAB + cs + QH, H = 24 + lines * lineH + (lines - 1) * 20 + (tray ? 140 : 0);
+      const sc = rm.w > 0 && rm.h > 0 ? Math.min(rm.w / GW, rm.h / H) : Math.min(1, 700 / H), score = cs * sc;
+      if (!best || score > best.score + 0.01) best = { per, lines, cs, lineH, H, score };
+    }
+    const { per, cs, lineH, H } = best, cellW = W * cs + (W - 1) * g, PC = {};
+    const cell = ri => { const ln = Math.floor(ri / per), col = ri % per, inL = Math.min(per, n - ln * per), lw = inL * cellW + (inL - 1) * CG;
+      return { x: (GW - lw) / 2 + col * (cellW + CG), y: 24 + ln * (lineH + 20), w: cellW }; };
+    const partsOf = (ri, w) => { const k = ri + ':' + w; if (!PC[k]) { const c = cell(ri); PC[k] = FS.parts(shp, s.rows[ri].d, c.x + w * (cs + g), c.y + LAB, cs, cs); } return PC[k]; };
+    const TW = Math.max(1, Math.ceil(trayLen(s) - EPS)), span = Math.max(s.W, TW);
+    return { sh: true, shp, cs, LAB, QH, H, W: GW, cell, partsOf, RH: 88, Lw: SL / span, span, TW, trayY: H - 116, ry: s.rows.map((r, i) => cell(i).y) };
+  }
   const def = {
-    key: 'fractionstrips', title: 'Fraction wall', icon: '🟦', place: 'band', kit: 'Fractions', ctrlAt: 'under', headH: 0, winId: 'p-fractionstrips',
+    key: 'fractionstrips', title: 'Fraction wall', icon: '🟦', place: 'band', kit: 'Fractions', ctrlAt: 'under', headH: 0, winId: 'p-fractionstrips', fsTool: true,
     winW: (ctx, AW) => Math.min(AW * 0.94, 1240),
-    init(cfg) {
+    init(cfg, ctx) {
+      if (ctx && cfg.show && ctx._fsView == null && FS.VIEWS.some(v => v[0] === cfg.show)) ctx._fsView = cfg.show;
       const s = { rows: [], nid: 0, tray: [], tid: 0, line: null, lf: null, lab: ['word', 'none'].includes(cfg.labels) ? cfg.labels : 'fraction', cmp: null, W: 1 };
       let dens = (Array.isArray(cfg.dens) ? cfg.dens : cfg.dens != null ? [cfg.dens] : cfg.den != null ? [1, cfg.den] : [1, 2, 3, 4, 6, 8]).map(d => int(d, 0)).filter(d => d >= 1);
       if (!dens.length) dens = [1];
@@ -83,7 +126,7 @@
       // a problem that compares, adds or subtracts 2 or more fractions loads ALL of them (M18, the fraction bar's rule, Tim
       // 8 Dec): one strip per fraction, the same whole, lined up at the left, each shaded to its fraction (3/7 and 6/7 get
       // a strip each). A set-up's own compare list comes first, else the problem's own fractions
-      const all = Array.isArray(cfg.compare) ? { fr: cfg.compare.map(frac).filter(Boolean), cmp: true } : Object.keys(cfg).some(k => k !== 'k') ? def.allFracs() : null;
+      const all = Array.isArray(cfg.compare) ? { fr: cfg.compare.map(frac).filter(Boolean), cmp: true } : Object.keys(cfg).some(k => k !== 'k') && !/^(missing|make-whole|took|shade)$/.test(((TK.FracShow && TK.FracShow.now(cfg, 'fractionstrips')) || {}).kind) ? def.allFracs() : null;
       if (all && all.fr.length >= 2) {
         const used = new Set();
         s.cmp = all.cmp ? [] : null;
@@ -111,7 +154,23 @@
       (Array.isArray(cfg.pieces) ? cfg.pieces : []).forEach(p => { const f = frac(p); if (!f || f.d > 100) return; for (let i = 0; i < Math.min(f.n, 60); i++) s.tray.push({ id: s.tid++, d: f.d }); });
       s.W = clamp(int(cfg.wholes, 0) || wholesNeeded(s), 1, 12);
       if (s.line != null) { s.line = Math.min(s.line, s.W); if (!aligned(s, s.line).length && L) { const g = gcd(L.n, L.d), d = L.d / g; if (d <= 100 && s.rows.length < 8) addRow(s, d); } }
+      s.shp0 = FS.norm(cfg.shape);
       return s;
+    },
+    // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js). A wall without the problem's fractions, or with its
+    // answer shaded, opens with the problem's own strips
+    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractionstrips'); if (!p || !p.tr || !p.tr.length) return null;
+      const s = def.init(c0), G = p.tr.filter(t => !t.q), dens = s.rows.map(r => r.d), told = s.rows.some(r => shN(r) && X.tells(p, shN(r) / r.d));
+      if (p.kind === 'shade') return s.rows.some(r => shN(r)) || !s.rows.some(r => r.d === G[0].d) ? { k: c0.k, dens: [1, G[0].d], shade: {}, _c0: c0 } : null;   // the children shade it
+      const has = G.every(t => s.rows.some(r => r.d === t.d && (!t.n || !shN(r) || shN(r) === t.n)));
+      if (has && !told) return null;
+      const c = Object.assign({}, c0, { _c0: c0 }), ds = G.map(t => t.d), uni = ds.filter((d, i) => ds.indexOf(d) === i);
+      if (ds.some(d => d > 100)) return null;
+      delete c.compare; delete c.pieces; delete c.line;
+      c.dens = [1].concat(uni.filter(d => d > 1)); if (has) c.dens = dens.filter((d, i) => dens.indexOf(d) === i); c.shade = {}; G.forEach(t => { if (t.n && !c.shade[t.d]) c.shade[t.d] = t.n; });
+      return c;
     },
     fix(ctx) { const s = ctx.s; s.rows = s.rows || []; s.tray = s.tray || []; },
     // the problem's own fractions, when it compares (greater, less, order, <, >) or adds / subtracts 2 or more of them
@@ -151,11 +210,15 @@
         r ? { t: 'btn', k: 'join', label: 'Join the parts in pairs', ic: 'join', opt: true, dis: !!this.joinWhy(r), why: this.joinWhy(r), run: () => this.join(ctx, r) } : null,
         r ? { t: 'btn', k: 'all', label: all ? 'Clear the strip' : 'Shade the whole strip', ic: all ? 'none' : 'fill', opt: true, run: () => { r.sh = all ? [] : Array.from({ length: r.d * s.W }, (_, i) => i); } } : null,
         r ? { t: 'btn', k: 'del', label: 'Take this strip away', ic: 'trash', opt: true, dis: s.rows.length < 2, why: 'The wall needs a strip', run: () => { s.rows = s.rows.filter(x => x !== r); ctx.sel = null; } } : null,
+        { t: 'seg', k: 'shp', label: 'Shape', val: shapeOf(ctx), opt: true, opts: FS.KINDS.filter(k => SHAPES.includes(k[0])), pick: v => { def.fsPick(ctx, v, true); } },
+        canView(s) ? { t: 'seg', k: 'vw', label: 'Count as', val: viewOf(ctx) || 'none', opt: true, opts: [['none', 'Off']].concat(FS.VIEWS), pick: v => { ctx._fsView = v === 'none' ? null : v; } } : null,
         { t: 'seg', k: 'lab', label: 'Labels', val: s.lab, opt: true, opts: [['fraction', 'Fractions'], ['word', 'Words'], ['none', 'None']], pick: v => { s.lab = v; } },
         { t: 'btn', k: 'clear', label: 'Clear all the shading', ic: 'eraser', opt: true, dis: !s.rows.some(shN), why: 'Nothing is shaded', run: () => { s.rows.forEach(x => { x.sh = []; }); } },
         { t: 'btn', k: 'empty', label: 'Empty the tray', ic: 'trash', opt: true, dis: !s.tray.length, why: 'The tray is empty', run: () => { s.tray = []; Object.keys(s.col).forEach(k => { if (k[0] === 't') delete s.col[k]; }); } },
       ];
     },
+    fsPick(ctx, v, inAct) { const k = FS.norm(v); if (!k) return; ctx._fsShp = k; FS.setPick(k, ctx); if (!inAct) ctx.draw(); },
+    fsView(ctx, v) { ctx._fsView = ctx._fsView === v ? null : v; ctx.draw(); },
     setD(ctx, r, d) {
       const s = ctx.s; if (d < 1 || d > 100) { ctx.toast(d < 1 ? 'A strip needs at least 1 part' : 'Up to 100 parts in a strip'); return false; }
       r.d = d; r.sh = r.sh.filter(i => i < d * s.W); Object.keys(s.col).forEach(k => { if (k.startsWith('p' + r.id + '_')) delete s.col[k]; });
@@ -243,10 +306,14 @@
       }
       return out.length > 10 ? out.slice(0, 9).concat(out.slice(-1)) : out;
     },
-    summary: ctx => { const s = ctx.s; return { W: s.W, rows: s.rows.map(r => [r.d, shN(r)]), line: s.line, aligned: s.line != null ? aligned(s, s.line).map(r => r.d) : [], tray: s.tray.map(p => p.d), lab: s.lab, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    summary: ctx => { const s = ctx.s; return { W: s.W, rows: s.rows.map(r => [r.d, shN(r)]), line: s.line, aligned: s.line != null ? aligned(s, s.line).map(r => r.d) : [], tray: s.tray.map(p => p.d), lab: s.lab, coloured: Object.keys(s.col).length, ink: s.ink.length, shape: shapeOf(ctx), drawn: drawnShape(ctx), view: viewOf(ctx) }; },
     fluid: 'both',                 // drawn again when its room changes (the label size and the parts' height follow the room)
     draw(ctx) {
-      const { s, v } = ctx, sel = ctx.sel || {}, al = s.line != null ? aligned(s, s.line) : [], eqR = this.eqRows(s);
+      if (TK.FracShow && TK.FracShow.draw(ctx, { kinds: SHAPES })) return;
+      const { s, v } = ctx, sel = ctx.sel || {}, al = s.line != null ? aligned(s, s.line) : [], eqR = this.eqRows(s), shp = drawnShape(ctx), vw = viewOf(ctx);
+      FS.head(ctx, { kinds: SHAPES, shape: shapeOf(ctx), view: canView(s) ? vw || '' : null, hide: v.host.clientHeight < 250 });
+      ctx._fsDrawn = shp;
+      if (shp !== 'bar') return this.drawShape(ctx, shp, vw);
       // the parts grow taller (88 to 160) when the room is short and wide, so the wall fills its room
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, nr = s.rows.length;
       RHM.set(s, rm.w > 0 && rm.h > 0 ? clamp(Math.floor((GW * rm.h / rm.w - TOP - nr * GAP - 46) / (nr + 1)), 64, 160) : 88);
@@ -279,19 +346,13 @@
         // beside the strip (? until tapped): where the line stands on it (a ringed strip), else its shaded amount
         const rx = X0 + SL + 16, atL = eqR.includes(r), q = (atL ? 'e' : 'r') + r.id, shw = ctx.shown(q), bn = atL ? Math.round(s.line * r.d) : shN(r);
         if (r.d > 1 && (atL || shN(r))) {
-          g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${rx}" y="${y + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, y + RH / 2, bn, r.d, Math.min(26 * F, RH * 0.42)) : T(rx + (RO - 22) / 2, y + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>';
+          g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${rx}" y="${y + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? qRead(vw, bn, r.d, rx + (RO - 22) / 2, y + RH / 2, RH - 8, F, RO - 22) : T(rx + (RO - 22) / 2, y + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>';
           const other = s.rows.filter(o => o !== r && o.d > 1 && shN(o));
           if (!atL && s.line == null && !s.cmp && !s.add && other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', Math.min(18 * F, 30), 'fs-more');
         }
         g += '</g>';
       });
-      // the tray
-      const ty = G.trayY, sm = sumOf(s);
-      g += `<rect class="fs-tray${sel.tray ? ' hi' : ''}" data-tray="1" x="${X0}" y="${ty}" width="${G.TW * G.Lw}" height="${RH}" rx="10"/>` + (F > 1.4 ? T(X0 / 2, ty + RH / 2, 'Tray', W1.fitSize('Tray', X0 - 24, Math.min(22 * F, RH * 0.5)), 't-ink') : T(X0 / 2, ty + RH / 2 - 12, 'Tray', 22, 't-ink') + T(X0 / 2, ty + RH / 2 + 16, 'drag parts here', W1.fitSize('drag parts here', X0 - 20, 18), 't-muted'));
-      let tx = X0; s.tray.forEach(p => { const w = G.Lw / p.d, cc = s.col['t' + p.id];
-        g += `<g class="fs-tpg" data-tp="${p.id}"><rect class="fs-tp${sel.tp === p.id ? ' sel' : ''}" x="${tx}" y="${ty + 6}" width="${w}" height="${RH - 12}" style="--fs:${cc || colOf(p.d)}"/>` + (w >= 54 && s.lab !== 'none' ? W1.fracSVG(tx + w / 2, ty + RH / 2, 1, p.d, Math.min(24 * F, RH * 0.42, F > 1 ? w / 1.5 : w / 2.6), 'fs-t on') : '') + '</g>'; tx += w; });
-      for (let w = 0; w < G.TW; w++) if (trayLen(s) >= w + 1 - EPS) g += `<rect class="fs-whole" x="${X0 + w * G.Lw + 3}" y="${ty - 2}" width="${G.Lw - 6}" height="${RH + 4}" rx="16"/>`;
-      if (sm) { const shw = ctx.shown('sum'), rx = X0 + SL + 16; g += `<g class="w2-q${shw ? ' on' : ''}" data-q="sum"><rect x="${rx}" y="${ty + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, ty + RH / 2, sm.n, sm.d, Math.min(26 * F, RH * 0.42)) : T(rx + (RO - 22) / 2, ty + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>'; }
+      g += this.trayG(ctx, G, F, sel, vw);
       // the ruler line and its handle (parked at 0 until dragged)
       const lv = s.line == null ? 0 : s.line, lx = X0 + lv * G.Lw;
       g += `<g class="fs-ruler" data-ruler="1"><path class="fs-rl${s.line == null ? ' park' : ''}" d="M${lx} ${TOP - 22}V${G.ry[G.ry.length - 1] + RH + 8}"/>` +
@@ -299,6 +360,58 @@
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Fraction wall with ${s.rows.length} strips">${g}</svg>`;
       ctx.minFs = 30;                // the kit keeps the labels readable: a band asks for the height they need (tool audit D15)
       size(ctx, G.W, G.H);
+    },
+    // the tray (pieces end to end, a bar in every shape) and its sum's "?"
+    trayG(ctx, G, F, sel, vw) {
+      const s = ctx.s, RH = G.RH; let g = '';
+      const ty = G.trayY, sm = sumOf(s);
+      g += `<rect class="fs-tray${sel.tray ? ' hi' : ''}" data-tray="1" x="${X0}" y="${ty}" width="${G.TW * G.Lw}" height="${RH}" rx="10"/>` + (F > 1.4 ? T(X0 / 2, ty + RH / 2, 'Tray', W1.fitSize('Tray', X0 - 24, Math.min(22 * F, RH * 0.5)), 't-ink') : T(X0 / 2, ty + RH / 2 - 12, 'Tray', 22, 't-ink') + T(X0 / 2, ty + RH / 2 + 16, 'drag parts here', W1.fitSize('drag parts here', X0 - 20, 18), 't-muted'));
+      let tx = X0; s.tray.forEach(p => { const w = G.Lw / p.d, cc = s.col['t' + p.id];
+        g += `<g class="fs-tpg" data-tp="${p.id}"><rect class="fs-tp${sel.tp === p.id ? ' sel' : ''}" x="${tx}" y="${ty + 6}" width="${w}" height="${RH - 12}" style="--fs:${cc || colOf(p.d)}"/>` + (w >= 54 && s.lab !== 'none' ? W1.fracSVG(tx + w / 2, ty + RH / 2, 1, p.d, Math.min(24 * F, RH * 0.42, F > 1 ? w / 1.5 : w / 2.6), 'fs-t on') : '') + '</g>'; tx += w; });
+      for (let w = 0; w < G.TW; w++) if (trayLen(s) >= w + 1 - EPS) g += `<rect class="fs-whole" x="${X0 + w * G.Lw + 3}" y="${ty - 2}" width="${G.Lw - 6}" height="${RH + 4}" rx="16"/>`;
+      if (sm) { const shw = ctx.shown('sum'), rx = X0 + SL + 16; g += `<g class="w2-q${shw ? ' on' : ''}" data-q="sum"><rect x="${rx}" y="${ty + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? qRead(vw, sm.n, sm.d, rx + (RO - 22) / 2, ty + RH / 2, RH - 8, F, RO - 22) : T(rx + (RO - 22) / 2, ty + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>'; }
+      return g;
+    },
+    // the strips as shapes (geoS): the name over each strip, one shape per whole, the line as a red ray, the "?" under it
+    drawShape(ctx, shp, vw) {
+      const { s, v } = ctx, sel = ctx.sel || {}, al = s.line != null ? aligned(s, s.line) : [], eqR = this.eqRows(s), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      const G = geoS(s, shp, rm), cs = G.cs; SGM.set(s, G);
+      const kx = rm.w > 0 ? Math.min(rm.w / G.W, rm.h > 0 ? rm.h / G.H : 9) : 0, F = kx > 0 ? Math.max(1, Math.min(2.4, (ctx.txtPx ? ctx.txtPx() : 16) / (20 * kx))) : 1;
+      const eqSh = {}; s.rows.filter(r => contig(r)).forEach(r => { const k = (shN(r) / r.d).toFixed(6); (eqSh[k] = eqSh[k] || []).push(r.id); });
+      let g = '';
+      s.rows.forEach((r, ri) => {
+        const c = G.cell(ri), on = new Set(r.sh), col = colOf(r.d), lc = c.x + c.w / 2;
+        const lh = G.LAB - 6, ly = c.y + lh / 2;
+        g += `<g class="fs-row" data-row="${r.id}"><rect class="fs-grip${sel.row === r.id ? ' sel' : ''}" data-rowg="${r.id}" x="${lc - 110}" y="${c.y}" width="220" height="${lh}" rx="14"/>`;
+        g += r.d === 1 ? T(lc, ly, '1 whole', Math.min(26 * F, 36), 't-ink') : W1.fracSVG(lc - 56, ly, 1, r.d, Math.min(14 * F, 21)) + T(lc + 22, ly, P1.partWord(r.d, 2), W1.fitSize(P1.partWord(r.d, 2), 130, Math.min(22 * F, 30)), 't-ink');
+        for (let w = 0; w < s.W; w++) {
+          const P = G.partsOf(ri, w);
+          P.parts.forEach((p, j) => {
+            const i = w * r.d + j, cc = s.col['p' + r.id + '_' + i], sl = sel.parts && sel.parts.includes(r.id + ':' + i), ar = Math.sqrt(FS.area(p.poly));
+            g += `<path class="fs-p${on.has(i) ? ' on' : ''}${sl ? ' sel' : ''}" data-part="${r.id}:${i}" d="${p.path}" stroke-linejoin="round" style="--fs:${cc || col}"/>`;
+            if (s.lab !== 'none' && ar >= 44) {
+              const tc = on.has(i) ? 'fs-t on' : 'fs-t';
+              if (r.d === 1) { if (!(s.line > EPS)) g += T(p.c[0], p.c[1], '1 whole', Math.min(24 * F, cs * 0.16), tc); }
+              else if (s.lab === 'word') { if (ar >= P1.ordinal(r.d).length * 11) g += T(p.c[0], p.c[1], P1.ordinal(r.d), W1.fitSize(P1.ordinal(r.d), ar * 0.9, 18 * F), tc); }
+              else g += `<g class="${on.has(i) ? 'fs-on' : ''}">` + W1.fracSVG(p.c[0], p.c[1], 1, r.d, Math.min(20 * F, ar * 0.26), tc) + '</g>';
+            }
+          });
+          g += `<path class="fs-whole" d="${P.edge}" stroke-linejoin="round" style="stroke:var(--w1-edge, #1f2a37);stroke-width:3.5"/>`;
+        }
+        // the line: a red ray in the whole it stands in (the strips it lands on a part end of are ringed)
+        if (s.line != null && s.line > EPS) { const k = clamp(Math.ceil(s.line - EPS) - 1, 0, s.W - 1), t = s.line - k, P = G.partsOf(ri, k), [[x1, y1], [x2, y2]] = FS.ray(P, t >= 1 - EPS ? 0 : t);
+          g += `<path class="fs-rl" d="M${x1.toFixed(1)} ${y1.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}" stroke-linecap="round" style="stroke-width:6"/>`; }
+        const ek = contig(r) && r.d > 1 ? (shN(r) / r.d).toFixed(6) : null, ring = (al.includes(r) && s.line > EPS) || (ek && eqSh[ek] && eqSh[ek].length >= 2 && s.line == null);
+        if (ring) g += `<rect class="fs-eq" x="${c.x - 10}" y="${c.y + G.LAB - 10}" width="${c.w + 20}" height="${cs + 20}" rx="18"/>`;
+        // under the strip (? until tapped): where the line stands on it, else its shaded amount
+        const atL = eqR.includes(r), q = (atL ? 'e' : 'r') + r.id, shw = ctx.shown(q), bn = atL ? Math.round(s.line * r.d) : shN(r), qy = c.y + G.LAB + cs + 12, qh = G.QH - 16;
+        if (r.d > 1 && (atL || shN(r))) g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${lc - 110}" y="${qy}" width="220" height="${qh}" rx="12"/>` + (shw ? qRead(vw, bn, r.d, lc, qy + qh / 2, qh, Math.min(F, 1.6), 220) : T(lc, qy + qh / 2, '?', Math.min(30 * F, qh * 0.7), '')) + '</g>';
+        else if (ek && eqSh[ek] && eqSh[ek].length >= 2 && s.line == null) g += T(lc, qy + qh / 2, 'equal', Math.min(18 * F, 30), 'fs-eqt');
+        g += '</g>';
+      });
+      if (s.tray.length) g += this.trayG(ctx, G, F, sel, vw);
+      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Fraction wall as ${shp}s, ${s.rows.length} strips">${g}</svg>`;
+      ctx.minFs = 0; size(ctx, G.W, G.H);   // the shapes' layout already fits its room (its labels grow with F)
     },
     parts: '[data-part], [data-rowg], [data-tp], [data-rh]',
     partLabel(ctx, el) {
@@ -341,6 +454,8 @@
       const { v } = ctx;
       W1.gestures(ctx, {
         grab: el => {
+          // shapes: no handle, no strip moves, no parts into the tray (they need the wall's straight line); a press that moves draws a ring
+          if (ctx._fsDrawn && ctx._fsDrawn !== 'bar') { const tp = el.closest && el.closest('[data-tp]'); return tp ? { t: 'tp', id: +tp.dataset.tp } : null; }
           if (el.closest && el.closest('[data-rh]')) return { t: 'ruler' };
           const p = el.closest && el.closest('[data-part]'); if (p) { const [id, i] = p.dataset.part.split(':').map(Number); return { t: 'part', id, i }; }
           const r = el.closest && el.closest('[data-rowg]'); if (r) return { t: 'row', id: +r.dataset.rowg };
@@ -348,14 +463,14 @@
         },
         lift: (ref, on) => { if (ref.t === 'row') { const el = v.box.querySelector(`[data-rowg="${ref.id}"]`); if (el) el.classList.toggle('sel', on); } },
         over: (ref, p) => {
-          const s = ctx.s, G = geo(s);
+          const s = ctx.s, G = ctx._fsDrawn && ctx._fsDrawn !== 'bar' ? SGM.get(s) || geo(s) : geo(s);
           if (ref.t === 'ruler') { const val = snap(s, clamp((p[0] - X0) / G.Lw, 0, s.W)); ref.v = val; const lx = X0 + val * G.Lw, g = v.box.querySelector('.fs-ruler'); if (g) { g.querySelector('.fs-rl').setAttribute('d', `M${lx} ${TOP - 22}V${G.ry[G.ry.length - 1] + G.RH + 8}`); g.querySelector('circle').setAttribute('cx', lx); g.querySelector('text').setAttribute('x', lx); } return null; }
           if (ref.t === 'part') return this.inTray(s, G, p) ? { text: 'Put it in the tray', go: true } : null;
           if (ref.t === 'row') { const k = this.rowAtY(s, G, p[1]); return k >= 0 && s.rows[k].id !== ref.id ? { text: 'Move the strip here', go: true } : null; }
           if (ref.t === 'tp') return this.inTray(s, G, p) ? null : { text: 'Take it out', go: true };
         },
         drop: (ref, p) => {
-          const s = ctx.s, G = geo(s);
+          const s = ctx.s, G = ctx._fsDrawn && ctx._fsDrawn !== 'bar' ? SGM.get(s) || geo(s) : geo(s);
           if (ref.t === 'ruler') return ctx.act(() => { s.line = ref.v != null ? ref.v : snap(s, clamp((p[0] - X0) / G.Lw, 0, s.W)); if (s.line < EPS) s.line = null; });
           if (ref.t === 'part') { const r = s.rows.find(x => x.id === ref.id); if (r && this.inTray(s, G, p)) return ctx.act(() => this.toTray(ctx, r.d)); return ctx.draw(); }
           if (ref.t === 'row') { const k = this.rowAtY(s, G, p[1]), i = s.rows.findIndex(x => x.id === ref.id); if (k < 0 || k === i) return ctx.draw(); return ctx.act(() => { const [r] = s.rows.splice(i, 1); s.rows.splice(k, 0, r); }); }
@@ -369,7 +484,9 @@
           ctx.act(() => { [...new Set(items.map(x => x.r))].forEach(r => this.shade(s, r, items.filter(x => x.r === r).map(x => x.i), on)); });
           ctx.toast(`${W2.plural(items.length, 'part')} ${on ? 'shaded' : 'cleared'}`);
         },
-        inside: rr => { const s = ctx.s, G = geo(s), out = [];
+        inside: rr => { const s = ctx.s, G = geo(s), out = [], SG = ctx._fsDrawn && ctx._fsDrawn !== 'bar' ? SGM.get(s) : null;
+          if (SG) { s.rows.forEach((r, ri) => { for (let w = 0; w < s.W; w++) SG.partsOf(ri, w).parts.forEach((p, j) => { const i = w * r.d + j, inn = W1.inRect(rr, p.c[0], p.c[1]);
+            const el = v.box.querySelector(`[data-part="${r.id}:${i}"]`); if (el) el.classList.toggle('sel', inn); if (inn) out.push(r.id + ':' + i); }); }); return out; }
           s.rows.forEach((r, ri) => { const pw = G.Lw / r.d; for (let i = 0; i < r.d * s.W; i++) { const cx = X0 + (i + 0.5) * pw, cy = G.ry[ri] + G.RH / 2, inn = W1.inRect(rr, cx, cy);
             const el = v.box.querySelector(`[data-part="${r.id}:${i}"]`); if (el) el.classList.toggle('sel', inn); if (inn) out.push(r.id + ':' + i); } });
           return out; },
@@ -377,7 +494,8 @@
         noRing: el => !!(el.closest && el.closest('[data-q]')),
       });
     },
-    partC(ctx, ri, i) { const s = ctx.s, G = geo(s), r = s.rows[ri]; if (!r) return null; const pw = G.Lw / r.d; return P2S(ctx, X0 + (i + 0.5) * pw, G.ry[ri] + G.RH / 2); },
+    partC(ctx, ri, i) { const s = ctx.s, G = geo(s), r = s.rows[ri]; if (!r) return null;
+      const SG = ctx._fsDrawn && ctx._fsDrawn !== 'bar' ? SGM.get(s) : null; if (SG) { const p = SG.partsOf(ri, Math.floor(i / r.d)).parts[i % r.d]; return p ? P2S(ctx, p.c[0], p.c[1]) : null; } const pw = G.Lw / r.d; return P2S(ctx, X0 + (i + 0.5) * pw, G.ry[ri] + G.RH / 2); },
     help: [
       { demo: 'tap', say: 'Tap a part to shade it. Tap it again to clear it.', show: ctx => ({ tap: true, pts: [def.partC(ctx, Math.min(1, ctx.s.rows.length - 1), 0)] }) },
       { demo: 'jump', say: 'Drag the red handle across the wall. The strips that end at the line are ringed: those fractions are equal.', show: ctx => { const s = ctx.s, G = geo(s), a = P2S(ctx, X0 + (s.line || 0) * G.Lw, TOP - 46); return { pts: [a, P2S(ctx, X0 + G.Lw * 0.5 * s.W, TOP - 46)] }; } },

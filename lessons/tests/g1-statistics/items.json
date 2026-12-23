@@ -32,7 +32,7 @@
     {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "1.MD.C.4"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "1.MD.C.4"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -110,7 +110,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-statistics/standard-pre.pdf",
      "key": "g1-statistics/standard-pre-key.pdf",
      "pages": 3,
@@ -147,7 +147,7 @@
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -170,9 +170,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13 − 7 = 6",
+       "answer": "6",
        "accept": [
-        "13 − 7 = 6"
+        "6"
        ],
        "paper_answer": "13 − 7 = 6 more",
        "answer_full": "13 − 7 = 6 more",
@@ -188,7 +188,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "dtable"
        },
@@ -226,7 +226,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -323,7 +323,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-statistics/standard-post.pdf",
      "key": "g1-statistics/standard-post-key.pdf",
      "pages": 2,
@@ -360,7 +360,7 @@
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -405,7 +405,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -443,7 +443,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -506,9 +506,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 − 3 = 3",
+       "answer": "3",
        "accept": [
-        "6 − 3 = 3"
+        "3"
        ],
        "paper_answer": "6 − 3 = 3 more",
        "answer_full": "6 − 3 = 3 more",
@@ -552,7 +552,7 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "1.MD.C.4"
      ],
@@ -561,7 +561,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -621,7 +621,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-statistics/priority-pre.pdf",
      "key": "g1-statistics/priority-pre-key.pdf",
      "pages": 3,
@@ -681,9 +681,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13 − 7 = 6",
+       "answer": "6",
        "accept": [
-        "13 − 7 = 6"
+        "6"
        ],
        "paper_answer": "13 − 7 = 6 more",
        "answer_full": "13 − 7 = 6 more",
@@ -699,7 +699,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "dtable"
        },
@@ -737,7 +737,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -834,7 +834,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-statistics/priority-post.pdf",
      "key": "g1-statistics/priority-post-key.pdf",
      "pages": 2,
@@ -916,7 +916,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -954,7 +954,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -1017,9 +1017,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 − 3 = 3",
+       "answer": "3",
        "accept": [
-        "6 − 3 = 3"
+        "3"
        ],
        "paper_answer": "6 − 3 = 3 more",
        "answer_full": "6 − 3 = 3 more",
@@ -1063,7 +1063,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -1147,7 +1147,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-statistics/essential-pre.pdf",
      "key": "g1-statistics/essential-pre-key.pdf",
      "pages": 3,
@@ -1263,7 +1263,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -1285,9 +1285,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "11 − 5 = 6",
+       "answer": "6",
        "accept": [
-        "11 − 5 = 6"
+        "6"
        ],
        "paper_answer": "11 − 5 = 6 more",
        "answer_full": "11 − 5 = 6 more",
@@ -1303,7 +1303,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "blocks"
        },
@@ -1360,13 +1360,13 @@
        "review": false,
        "ccss_label": "1.MD.C.4",
        "prompt": "2 children chose red. Draw the circles.",
-       "form_prompt": "2 children chose red. Draw the circles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "2 children chose red. Draw the circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 circles",
+       "answer": "1",
        "accept": [
-        "2 circles"
+        "1"
        ],
        "paper_answer": "2 circles",
        "answer_full": "2 circles",
@@ -1446,9 +1446,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 − 3 = 3",
+       "answer": "3",
        "accept": [
-        "6 − 3 = 3"
+        "3"
        ],
        "paper_answer": "6 − 3 = 3 more",
        "answer_full": "6 − 3 = 3 more",
@@ -1476,7 +1476,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-statistics/essential-post.pdf",
      "key": "g1-statistics/essential-post-key.pdf",
      "pages": 3,
@@ -1592,7 +1592,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -1632,7 +1632,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1689,13 +1689,13 @@
        "review": false,
        "ccss_label": "1.MD.C.4",
        "prompt": "3 children chose red. Draw the circles.",
-       "form_prompt": "3 children chose red. Draw the circles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "3 children chose red. Draw the circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 circles",
+       "answer": "1",
        "accept": [
-        "3 circles"
+        "1"
        ],
        "paper_answer": "3 circles",
        "answer_full": "3 circles",
@@ -1910,13 +1910,14 @@
     "review": false,
     "ccss_label": "K.MD.B.3 · K.CC.B.5",
     "prompt": "Count each group. Find the total.",
-    "form_prompt": "Count each group. Find the total.",
+    "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "balls 3, bears 2, total 5",
+    "answer": "3; 2; 5",
     "accept": [
-     "balls 3, bears 2, total 5"
+     "3; 2; 5",
+     "3, 2, 5"
     ],
     "paper_answer": "balls 3, bears 2, total 5",
     "answer_full": "balls 3, bears 2, total 5",

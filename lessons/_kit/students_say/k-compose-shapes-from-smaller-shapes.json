@@ -2,7 +2,7 @@
  "slug": "k-compose-shapes-from-smaller-shapes",
  "scripts": {
   "264e8701b7": "*Take away* 1 / is 1 less. | 5 take away 1 / is [4].",
-  "065e63785d": "Both have *1 ten*. / The ones tell. / 4 is less than 9. | [14] is smaller / than 19.",
+  "065e63785d": "Both have *1 ten*. / The ones tell. / 4 is [less] than 9. | [14] is smaller / than 19.",
   "d85b654935": "The starts line up. / The *shorter* line / stops first. | The [top line] / is shorter.",
   "8be174dc0a": "A full ten frame / is *10*. / I count on 9. | 10 and 9 / is [19].",
   "a65b8626f0": "A triangle has / *3 sides*. | The [2nd shape] / is the triangle.",
@@ -19,11 +19,11 @@
   "2dd7246905": "The dashed line / shows the *pieces*. | I see [2] triangles.",
   "ab2972e5ea": "The dashed lines / show the *pieces*. | I see [4] squares.",
   "dcd7e4f034": "The dashed lines / show the *pieces*. / I count the middle one too. | I see [4] triangles.",
-  "cd6ddcb132": "A line through the *middle* / makes 2 rectangles. | I draw a line / [through the middle].",
+  "cd6ddcb132": "A line through the [middle] / makes 2 rectangles. | I draw a line / [through the middle].",
   "ffaeea05ce": "The dashed lines / show the *pieces*. / Top row, then bottom. | I see [4] squares.",
   "e62eac3758": "I *join* the long sides. / 2 long sides, 2 short. | 2 triangles make / a [rectangle].",
-  "395ce2b113": "The new shape / has *4 sides*. | Tiny is [not right]. / 2 squares make / a [rectangle].",
-  "a4f6322e0d": "Each square has / *2 triangles*. | 2 and 2 / make [4] triangles.",
+  "3cff39b2f8": "The new shape / has [4 sides]. | Badr is [not right]. / 2 squares make / a [rectangle].",
+  "a4f6322e0d": "Each square has / [2 triangles]. | [2] and [2] / make [4] triangles.",
   "29f5a89f39": "I touch each *piece* once. | I see [4] squares."
  }
 }

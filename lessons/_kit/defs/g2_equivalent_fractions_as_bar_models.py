@@ -75,7 +75,7 @@ L = dict(
         stem="I know ___ is equivalent to ___ because the same amount is shaded.",
     ),
     ido=[
-        dict(prompt="Compare 1/2 and 2/4. Is the same amount shaded?", svg=pic(B([R(2, 1), R(4, 2, fill=C2)], unit=250), E((1, 2), "=", (None, 4))), a="1/2 = 2/4",
+        dict(prompt="Compare 1/2 and 2/4. Is the same amount shaded?", svg=pic(B([R(2, 1), R(4, 2, fill=C2)], unit=250), E((1, 2), "=", (None, 4))), a="Yes. 1/2 = 2/4",
              notes="SAY: 'Two bars. The same length.' Run a finger down from the end of the top shading. 'The shading ends in the same place. 1/2 is equivalent to 2/4.'"),
         dict(prompt="How many eighths are equivalent to 1/2?", svg=pic(B([R(2, 1), R(8, 4, fill=C2)], unit=250), E((1, 2), "=", (None, 8))), a="1/2 = 4/8",
              notes="SAY: 'Top bar: 1/2. Bottom bar: eighths.' Count the shaded eighths: 1, 2, 3, 4. 'Same amount, so 1/2 is equivalent to 4/8.'"),
@@ -91,7 +91,7 @@ L = dict(
         dict(prompt="Use the fraction wall. Is 1/2 equivalent to 3/5?", svg=WL([(2, 1), (4, 0), (5, 3), (10, 0)], w=320, h=44, whole=True, fs=17),
              work=choices(["is", "is not"]), a="is not (3/5 is more than 1/2)",
              notes="Run a ruler down from the end of 1/2. ASK: 'Does 3/5 end in the same place?' (No, it goes past.) SAY: '1/2 is not equivalent to 3/5.'"),
-        dict(prompt="Tiny says 2/5 is equivalent to 2/4. Do you agree?", svg=B([R(5, 2), R(4, 2, fill=C2)], unit=250),
+        dict(prompt="Fatima says 2/5 is equivalent to 2/4. Do you agree?", svg=B([R(5, 2), R(4, 2, fill=C2)], unit=250),
              work=choices(["I agree", "I do not agree"]), a="I do not agree. The shaded amounts are different.",
              notes="ASK: 'Same length bars? Does the shading end in the same place?' (No.) SAY: 'Both have 2 shaded, but the parts are different sizes. Not equivalent.'"),
     ],
@@ -131,7 +131,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>1/2 over 2/4: same length bars, same amount shaded.</li><li>1/2 over eighths: count 4 eighths.</li><li>Split each third into 3: 1/3 = 3/9.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts shaded parts only:</b> “Is the same AMOUNT shaded? Look where the shading ends.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A shades, B checks the end of the shading with a ruler; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Same numerator = equivalent (Tiny):</b> “The parts are different sizes. Does the shading end in the same place?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Same numerator = equivalent (Fatima):</b> “The parts are different sizes. Does the shading end in the same place?”</li></ul>
 <h4>If stuck</h4><p>Give the second strip already folded, so students only compare the shaded amount.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Paper strips and a fraction wall on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal-length bars, same amount shaded, name the pair. Leave the ★★★ problems until the two-bar comparison is secure.</p>""",
@@ -199,7 +199,7 @@ finish(L, {
              steps=["Find 1/2. Put a ruler at the end.", "Find 3/5.", "Same place? No: is not."],
              ell="Frame: “1/2 ___ equivalent to 3/5.”", tier2="Lay a ruler straight down.",
              watch="“The marks are close, so is.” Response: “Close is not the same. Do they line up?”"),
-        dict(intro="In this problem we check what Tiny says.", point="2/5 and 2/4 both have 2 shaded, but fifths are smaller, so 2/5 is less.",
+        dict(intro="In this problem we check what Fatima says.", point="2/5 and 2/4 both have 2 shaded, but fifths are smaller, so 2/5 is less.",
              steps=["Look at both bars.", "Does the shading end in the same place?", "No: I do not agree."],
              say="“Same number shaded. Same amount?”", student="“I do not agree. The shaded amounts are different.”",
              ell="Frame: “I do not agree because ___.”", tier2="Cut out both bars and lay one on top.",

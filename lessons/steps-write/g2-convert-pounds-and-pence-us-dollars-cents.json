@@ -1,0 +1,390 @@
+{
+ "warm-1": {
+  "goal": "We find: the next 2 numbers in 100s: 100, 200, 300, ?, ?",
+  "steps": [
+   "Read 100, 200, 300.",
+   "Each jump is +100.",
+   "Jump +100 from 300: 400.",
+   "Jump +100 from 400: 500.",
+   "So 100, 200, 300, 400, 500."
+  ],
+  "why": "Each jump adds 100: 300, 400, 500.",
+  "say": [
+   "Each step adds 1 hundred.",
+   "100, 200, 300, 400, 500."
+  ],
+  "answer": "The next numbers are 400 and 500."
+ },
+ "warm-0": {
+  "goal": "We find: 70 + 30 = ?",
+  "steps": [
+   "70 is 7 tens. 30 is 3 tens.",
+   "Think 7 + 3 = 10.",
+   "10 tens is 100.",
+   "So 70 + 30 = 100."
+  ],
+  "why": "7 + 3 = 10, so 7 tens + 3 tens = 10 tens.",
+  "say": [
+   "70 is 7 tens.",
+   "30 is 3 tens.",
+   "7 + 3 = 10.",
+   "70 + 30 = 100."
+  ],
+  "answer": "70 + 30 = 100."
+ },
+ "pre-1": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dh."
+  ],
+  "why": "50 + 25 + 10 = 85 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dh."
+  ],
+  "answer": "The total is 85 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2.",
+   "Then count on the coins in dirhams: 25, 50, 60, 65, 66 dh.",
+   "Write it 2 ways: 100 dh is QR 1.",
+   "So the total is QR 2 and 66 dh, or 266 dh."
+  ],
+  "why": "The notes make QR 2 and the coins make 66 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 2.",
+   "The coins make 66 dh.",
+   "It is QR 2 and 66 dh."
+  ],
+  "answer": "The total is QR 2 and 66 dh, or 266 dh."
+ },
+ "youdo-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 100, 125, 150, 160 dh.",
+   "Write it 2 ways: 100 dh is QR 1.",
+   "So the total is 160 dh, or QR 1 and 60 dh."
+  ],
+  "why": "50 + 50 + 25 + 25 + 10 = 160 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 100, 125, 150, 160.",
+   "It is 160 dh."
+  ],
+  "answer": "The total is 160 dh, or QR 1 and 60 dh."
+ },
+ "youdo-3": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6.",
+   "Then count on the coins in dirhams: 50, 75, 85, 86 dh.",
+   "Write it 2 ways: 100 dh is QR 1.",
+   "So the total is QR 6 and 86 dh, or 686 dh."
+  ],
+  "why": "The notes make QR 6 and the coins make 86 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 6.",
+   "The coins make 86 dh.",
+   "It is QR 6 and 86 dh."
+  ],
+  "answer": "The total is QR 6 and 86 dh, or 686 dh."
+ },
+ "ido-0": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Circle coins that make 100 dh: 50 + 25 + 25 = 100. That is QR 1.",
+   "Count the coins left: 50, 60, 70.",
+   "Then count on 1 and 1.",
+   "So there is QR 1 and 72 dh."
+  ],
+  "why": "100 dh make QR 1. The coins that are left stay dirhams.",
+  "say": [
+   "100 dh make QR 1.",
+   "Count the coins that are left.",
+   "QR 1 and 72 dh."
+  ],
+  "answer": "There is QR 1 and 72 dh.",
+  "pic": {
+   "fp": "ee8z24",
+   "make": [
+    ["Lay out the 8 coins.", {"k": "gk", "p": [["mon", ["c50", "c25", "c25", "c50", "c10", "c10", "c1", "c1"]]]}],
+    ["Push 50, 25 and 25 together. They make 100 dh.", {"k": "gk", "p": [["row", ["mon", ["c50", "c25", "c25"], {"lab": "100 dh"}], {"gap": 40}], ["mon", ["c50", "c10", "c10", "c1", "c1"]]]}],
+    ["Exchange the 100 dh for QR 1. Now count the coins that are left.", {"k": "gk", "p": [["mon", ["n1"], {"lab": "QR 1"}], ["mon", ["c50", "c10", "c10", "c1", "c1"], {"lab": "? dh"}]]}]
+   ],
+   "see": [
+    ["Read the value of each coin.", {"k": "own"}],
+    ["Find coins that make 100 dh. Count 50, 75, 100. Circle them. That is QR 1.", {"k": "own", "marks": [["path", "M2,-1 h218 v72 h-218 Z", "g"], ["t", 111, 90, "100 dh = QR 1", "g", 22]], "crop": [0, -6, 570, 116]}],
+    ["Look at the coins that are left. Start with 50. Count on: 60, 70.", {"k": "own", "marks": [["path", "M2,-1 h218 v72 h-218 Z", "g"], ["t", 111, 90, "100 dh = QR 1", "g", 22], ["t", 264, 90, "50", "o", 22], ["t", 338, 90, "60", "o", 22], ["t", 408, 90, "70", "o", 22]], "crop": [0, -6, 570, 116]}],
+    ["So count on 1 and 1. Write the riyals and the dirhams.", [{"k": "own", "marks": [["path", "M2,-1 h218 v72 h-218 Z", "g"], ["t", 111, 90, "100 dh = QR 1", "g", 22], ["t", 264, 90, "50", "o", 22], ["t", 338, 90, "60", "o", 22], ["t", 408, 90, "70", "o", 22], ["t", 507, 90, "?", "r", 24]], "crop": [0, -6, 570, 116]}, {"k": "eq", "rows": ["QR ? and ? dh"]}]]
+   ]
+  },
+  "note": "50 and 50 also make QR 1. The total is the same.",
+  "fill": ["72", "1", "72"]
+ },
+ "ido-1": {
+  "goal": "We find: QR 1 and 65 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 1 is 100 dh.",
+   "Add the dirhams: 100 + 65 = 165.",
+   "So QR 1 and 65 dh = 165 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 1 × 100 = 100, and 65 more is 165.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 1 is 100 dh.",
+   "Add 65: 165 dh."
+  ],
+  "answer": "QR 1 and 65 dh = 165 dh."
+ },
+ "wedo-1": {
+  "goal": "We find: QR 3 and 7 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 3 is 300 dh.",
+   "Add the dirhams: 300 + 7 = 307.",
+   "So QR 3 and 7 dh = 307 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 3 × 100 = 300, and 7 more is 307.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 3 is 300 dh.",
+   "Add 7: 307 dh."
+  ],
+  "answer": "QR 3 and 7 dh = 307 dh."
+ },
+ "wedo-2": {
+  "goal": "We find: the amount equal to 150 dh.",
+  "steps": [
+   "Split 150: 100 + 50.",
+   "100 dh is QR 1. 50 dh stays.",
+   "150 dh = QR 1 and 50 dh.",
+   "So circle a) QR 1 and 50 dh."
+  ],
+  "why": "QR 1 is 100 dh, and 100 + 50 = 150.",
+  "say": [
+   "150 is 100 and 50.",
+   "100 dh is QR 1.",
+   "Circle a."
+  ],
+  "answer": "Circle a) QR 1 and 50 dh."
+ },
+ "wedo-3": {
+  "goal": "We decide: is QR 5 and 1 dh equal to 51 dh?",
+  "steps": [
+   "QR 1 is 100 dh, so QR 5 is 500 dh.",
+   "500 + 1 = 501.",
+   "QR 5 and 1 dh = 501 dh, not 51 dh.",
+   "So circle False. QR 5 and 1 dh = 501 dh."
+  ],
+  "why": "QR 5 is 500 dh, not 50 dh.",
+  "say": [
+   "QR 5 is 500 dh.",
+   "Add 1: 501.",
+   "It is false."
+  ],
+  "answer": "False. QR 5 is 500 dh, so QR 5 and 1 dh = 501 dh.",
+  "keep": [{"k": "gk", "p": [["bar", [["QR 5", [[1, "100 dh", "g"], [1, "100 dh", "g"], [1, "100 dh", "g"], [1, "100 dh", "g"], [1, "100 dh", "g"]]]]], ["eq", "QR 5 = 500 dh", 34]]}, {"k": "gk", "p": [["pvc", [100, 10, 1], [5, 0, 1]], ["eq", "500 + 1 = 501", 34]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "0", "1"], ["", "5", "1"]], {"names": ["501", "51"], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "0", "1"]], {}], ["eq", "QR 5 and 1 dh = 501 dh", 28], ["opt", ["True", ["False", "now"]]]]}]
+ },
+ "youdo-0": {
+  "goal": "We find: QR 3 and 52 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 3 is 300 dh.",
+   "Add the dirhams: 300 + 52 = 352.",
+   "So QR 3 and 52 dh = 352 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 3 × 100 = 300, and 52 more is 352.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 3 is 300 dh.",
+   "Add 52: 352 dh."
+  ],
+  "answer": "QR 3 and 52 dh = 352 dh."
+ },
+ "youdo-1": {
+  "goal": "We find: 718 dh in riyals and dirhams.",
+  "steps": [
+   "Split 718: 700 + 18.",
+   "700 dh is QR 7. 18 dh stays.",
+   "So 718 dh = QR 7 and 18 dh."
+  ],
+  "why": "Every 100 dh is QR 1: 700 dh is QR 7, and 18 dh is left.",
+  "say": [
+   "718 is 700 and 18.",
+   "700 dh is QR 7.",
+   "QR 7 and 18 dh."
+  ],
+  "answer": "718 dh = QR 7 and 18 dh."
+ },
+ "youdo-4": {
+  "goal": "We find: 409 dh in riyals and dirhams.",
+  "steps": [
+   "Split 409: 400 + 9.",
+   "400 dh is QR 4. 9 dh stays.",
+   "So 409 dh = QR 4 and 9 dh."
+  ],
+  "why": "Every 100 dh is QR 1: 400 dh is QR 4, and 9 dh is left.",
+  "say": [
+   "409 is 400 and 9.",
+   "400 dh is QR 4.",
+   "QR 4 and 9 dh."
+  ],
+  "answer": "409 dh = QR 4 and 9 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: the amount equal to QR 5 and 50 dh.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 5 is 500 dh.",
+   "Add the dirhams: 500 + 50 = 550.",
+   "So circle b) 550 dh."
+  ],
+  "why": "QR 5 is 500 dh and 50 more is 550 dh.",
+  "say": [
+   "QR 5 is 500 dh.",
+   "Add 50: 550.",
+   "Circle b."
+  ],
+  "answer": "Circle b) 550 dh."
+ },
+ "youdo-6": {
+  "goal": "We find: which costs more, and how much more.",
+  "steps": [
+   "Crayons: QR 1 and 65 dh is 100 + 65 = 165 dh.",
+   "The game is 650 dh. 650 is more than 165.",
+   "Find the extra part: 650 − 165.",
+   "So the game costs 485 dh more (QR 4 and 85 dh)."
+  ],
+  "why": "165 + 485 = 650.",
+  "say": [
+   "Crayons are 165 dh.",
+   "The game is 650 dh.",
+   "485 dh more."
+  ],
+  "answer": "The game costs more: 485 dh more (QR 4 and 85 dh).",
+  "keep": [{"k": "gk", "p": [["bar", [["crayons", [[100, "QR 1 = 100 dh", "b"], [65, "65 dh", "y"]]]], {"top": "165 dh"}]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "", "e"]]]]]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "?", "e"]]]]], ["eq", "650 − 165 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "485 dh", "e"]]]]], ["eq", "650 − 165 = [485]", 34], ["eq", "485 dh = QR 4 and 85 dh", 28]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "Step 1", "b"]]]]]]}, -1, -1]
+ },
+ "exit-0": {
+  "goal": "We find: QR 2 and 24 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 2 is 200 dh.",
+   "Add the dirhams: 200 + 24 = 224.",
+   "So QR 2 and 24 dh = 224 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 2 × 100 = 200, and 24 more is 224.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 2 is 200 dh.",
+   "Add 24: 224 dh."
+  ],
+  "answer": "QR 2 and 24 dh = 224 dh.",
+  "note": "Exit answer key is empty; 224 dh is worked out (QR 2 = 200 dh, + 24)."
+ },
+ "exit-1": {
+  "goal": "We find: 645 dh in riyals and dirhams.",
+  "steps": [
+   "Split 645: 600 + 45.",
+   "600 dh is QR 6. 45 dh stays.",
+   "So 645 dh = QR 6 and 45 dh."
+  ],
+  "why": "Every 100 dh is QR 1: 600 dh is QR 6, and 45 dh is left.",
+  "say": [
+   "645 is 600 and 45.",
+   "600 dh is QR 6.",
+   "QR 6 and 45 dh."
+  ],
+  "answer": "645 dh = QR 6 and 45 dh.",
+  "note": "Exit answer key is empty; QR 6 and 45 dh is worked out.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[600, "600 dh", "g"], [45, "45 dh", "y"]], "top": "645 dh"}]}, [{"k": "bar", "rows": [{"parts": [[600, "600 dh", "g"], [45, "45 dh", "y"]], "top": "645 dh"}, {"parts": [[600, "QR 6", "g"], [45, "45 dh", "y"]]}]}, {"k": "eq", "rows": ["600 dh = QR 6"]}], [{"k": "bar", "rows": [{"parts": [[600, "QR 6", "g"], [45, "45 dh", "y"]], "top": "645 dh"}]}, {"k": "eq", "rows": ["645 dh = QR 6 and 45 dh"]}]]
+ },
+ "youdo-7": {
+  "goal": "We find: how many 50 dh coins make QR 3.",
+  "steps": [
+   "QR 3 is 300 dh.",
+   "Count in 50s to 300: 50, 100, 150, 200, 250, 300.",
+   "That is 6 jumps of 50.",
+   "So 6 coins of 50 dh make QR 3."
+  ],
+  "why": "2 coins of 50 dh make QR 1, so QR 3 needs 3 × 2 = 6 coins.",
+  "say": [
+   "Count in 50s.",
+   "6 jumps make 300.",
+   "It is 6 coins."
+  ],
+  "answer": "6 coins of 50 dh make QR 3. 2 coins make QR 1, and 3 × 2 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 3 hundreds, 4 tens and 5 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 5.",
+   "Read the digits from the left.",
+   "So 3 hundreds, 4 tens and 5 ones = 345."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 5 ones is 345.",
+  "say": [
+   "Each count in its column.",
+   "The number is 345."
+  ],
+  "answer": "3 hundreds, 4 tens and 5 ones = 345."
+ },
+ "warm-3": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: 50 + ? = 100",
+  "steps": [
+   "50 is 5 tens. 100 is 10 tens.",
+   "5 + 5 = 10. We need 5 tens.",
+   "So 50 + 50 = 100."
+  ],
+  "why": "50 and 50 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 50.",
+   "50 + 50 = 100."
+  ],
+  "answer": "50 + 50 = 100."
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 100.",
+  "steps": [
+   "The whole is 100. One part is 45.",
+   "Jump from 45 to 50. That is 5.",
+   "Jump from 50 to 100. That is 50.",
+   "So 5 + 50 = 55. The other part is 55."
+  ],
+  "why": "The two parts together make the whole: 45 + 55 = 100.",
+  "say": [
+   "The whole is 100.",
+   "One part is 45.",
+   "45 and 55 make 100."
+  ],
+  "answer": "100 is 45 and 55.",
+  "pic": {
+   "fp": "1yi1r2y",
+   "see": [
+    ["Read the circles. The whole is 100. One part is 45. The other part is empty.", {"k": "own", "marks": [["ring", 122, 123, 112, 108]], "crop": [-6, -2, 246, 236]}],
+    ["Start at 45. Jump 5 to 50. Then jump 50 to 100.", [{"k": "own", "h": 150}, {"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 60, 70, 80, 90, 100], "jumps": [[45, 50, "5"], [50, 100, "50"]]}]],
+    ["So put the 2 jumps together. Write the other part.", [{"k": "own", "marks": [["t", 178, 177, "?", "r", 36]], "h": 150}, {"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 60, 70, 80, 90, 100], "jumps": [[45, 50, "5"], [50, 100, "50"]]}]]
+   ]
+  },
+  "fill": ["55"]
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "warm-2": {
+  "goal": "We find: 37 hundredths as a decimal.",
+  "steps": [
+   "37 hundredths is 3 tenths and 7 hundredths.",
+   "Place value chart: 0 ones, 3 tenths, 7 hundredths.",
+   "So 37 hundredths = 0.37."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "37 hundredths is 0.37."
+  ],
+  "answer": "37 hundredths = 0.37."
+ },
+ "pre-0": {
+  "goal": "We find: 30% as a decimal.",
+  "steps": [
+   "Percent means out of 100.",
+   "30% is 30 hundredths.",
+   "30 hundredths fill 3 columns: 3 tenths.",
+   "So 30% = 0.3."
+  ],
+  "why": "30% is 30 out of 100: 30 hundredths.",
+  "say": [
+   "Percent means out of 100.",
+   "30% is 30 hundredths.",
+   "That is 0.3."
+  ],
+  "answer": "30% = 0.3."
+ },
+ "pre-1": {
+  "goal": "We find: 1 fifth = ? hundredths.",
+  "steps": [
+   "1/5 is 1 fifth.",
+   "Make the denominator 100: 5 × 20 = 100.",
+   "Multiply the top by 20 too.",
+   "So 1 fifth = 20/100: 20 hundredths."
+  ],
+  "why": "5 × 20 = 100, so 1 fifth is 20 hundredths.",
+  "say": [
+   "Make the denominator 100.",
+   "1 fifth is 20 hundredths."
+  ],
+  "answer": "1 fifth = 20 hundredths."
+ },
+ "pre-2": {
+  "goal": "We find: 30 of 100 squares as a percentage.",
+  "steps": [
+   "Percent means out of 100.",
+   "30 of 100 squares is 30 out of 100.",
+   "So 30 of 100 squares is 30%."
+  ],
+  "why": "30 out of 100 is 30 percent.",
+  "say": [
+   "Percent means out of 100.",
+   "30 out of 100 is 30%."
+  ],
+  "answer": "30 of 100 squares is 30%."
+ },
+ "ido-0": {
+  "goal": "We find: the shaded part as a fraction, a decimal and a percentage.",
+  "steps": [
+   "Count the full columns in 10s, then the squares in 1s.",
+   "That is the number of squares out of 100: hundredths.",
+   "Percent means out of 100.",
+   "So 16/100 = 0.16 = 16%."
+  ],
+  "why": "16 of 100 squares: the same squares, 3 names.",
+  "say": [
+   "16 out of 100.",
+   "16/100 is 0.16.",
+   "That is 16%."
+  ],
+  "answer": "16/100 = 0.16 = 16%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: 3/5 as hundredths, a decimal and a percentage.",
+  "steps": [
+   "3/5 is 3 fifths.",
+   "Make the denominator 100: 5 × 20 = 100.",
+   "Multiply the top by 20 too.",
+   "So 3/5 = 60/100 = 0.6 = 60%."
+  ],
+  "why": "Each fifth is 20%, so 3 fifths is 60 hundredths.",
+  "say": [
+   "Make the denominator 100.",
+   "3/5 is 60/100.",
+   "That is 0.6 and 60%."
+  ],
+  "answer": "3/5 = 60/100 = 0.6 = 60%."
+ },
+ "wedo-0": {
+  "goal": "We find: 3/4 as hundredths, a decimal and a percentage.",
+  "steps": [
+   "3/4 is 3 fourths.",
+   "Make the denominator 100: 4 × 25 = 100.",
+   "Multiply the top by 25 too.",
+   "So 3/4 = 75/100 = 0.75 = 75%."
+  ],
+  "why": "Each fourth is 25%, so 3 fourths is 75 hundredths.",
+  "say": [
+   "Make the denominator 100.",
+   "3/4 is 75/100.",
+   "That is 0.75 and 75%."
+  ],
+  "answer": "3/4 = 75/100 = 0.75 = 75%."
+ },
+ "wedo-1": {
+  "goal": "We decide: which is larger, 1/5 or 25%?",
+  "steps": [
+   "Change to one form: percents.",
+   "Make the bottom number 100: 5 × 20 = 100.",
+   "Multiply the top by 20 too.",
+   "So 1/5 = 20/100 = 20%. 25% is more than 20%. 25% is larger."
+  ],
+  "why": "1 fifth is 20%, and 25% is more than 20%.",
+  "say": [
+   "Change to percents first.",
+   "1/5 is 20%.",
+   "25% is larger."
+  ],
+  "answer": "1/5 = 20%, so 25% is larger.",
+  "pic": {
+   "fp": "dsxjc0",
+   "make": [
+    ["Take a hundred square: 100 small squares. This is 1 whole.", {"k": "sq100", "n": 0}],
+    ["Share the 10 columns into 5 equal parts: 2 columns each. Shade 1 fifth.", {"k": "sq100", "n": 20, "names": ["1/5"]}],
+    ["Shade 25% on a new hundred square: 25 squares. Which one has more shaded?", {"k": "sq100", "n": [20, 25], "names": ["1/5", "25%"]}]
+   ],
+   "see": [
+    ["Draw a bar for 100%. Cut it into 5 equal parts. Color 1 part.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, ["1/5", "", "", "", ""], "o"], "shade": 1}]}],
+    ["Find the percent in 1 part: 100 ÷ 5.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, ["?", "", "", "", ""], "o"], "shade": 1, "under": [[0, 0, "1/5"]]}]}],
+    ["Put 1/5 on a number line at the percent you found. Put 25% on it too.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "u": "%", "pts": [[20, "1/5", "o"], [25, "25%", "g"]], "ask": [20]}],
+    ["So circle the one that is farther from 0. Write both as percents to explain.", {"+": 1}]
+   ]
+  },
+  "fill": ["20%"]
+ },
+ "youdo-0": {
+  "goal": "We find: the shaded part 3 ways.",
+  "steps": [
+   "Count the full columns in 10s, then the squares in 1s.",
+   "That is the number of squares out of 100: hundredths.",
+   "Percent means out of 100.",
+   "So 45/100 = 0.45 = 45%."
+  ],
+  "why": "45 of 100 squares: 45 hundredths, 0.45 and 45%.",
+  "say": [
+   "45 out of 100.",
+   "45/100 is 0.45.",
+   "That is 45%."
+  ],
+  "answer": "45/100 = 0.45 = 45%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We decide: which is equal to 4/5?",
+  "steps": [
+   "4/5 is 4 fifths.",
+   "Make the denominator 100: 5 × 20 = 100.",
+   "Multiply the top by 20 too.",
+   "0.45, 45% and 48% read the digits. No.",
+   "So circle c) 0.8. 4/5 = 80/100 = 0.8."
+  ],
+  "why": "4 fifths is 80 hundredths, which is 0.8.",
+  "say": [
+   "Make the denominator 100.",
+   "4/5 is 80/100.",
+   "That is 0.8."
+  ],
+  "answer": "c) 0.8 is equal to 4/5."
+ },
+ "youdo-6": {
+  "goal": "We find: the percentage of the class that come by car.",
+  "steps": [
+   "2/5 walk. 2/5 = 40/100 = 40%.",
+   "Walk and bus: 40% + 50% = 90%.",
+   "The whole class is 100%.",
+   "So 100% − 90% = 10% come by car."
+  ],
+  "why": "Walk and bus are 90%, and the rest of 100% is 10%. The 30 students are not needed.",
+  "say": [
+   "2/5 is 40%.",
+   "40% and 50% is 90%.",
+   "The rest is 10%."
+  ],
+  "answer": "10% come by car.",
+  "pic": {
+   "fp": "1t402f",
+   "make": [
+    ["Take a strip for the whole class. Fold it into 10 equal parts. Each part is 10%.", {"k": "bar", "rows": [{"top": "100%", "n": [10, 10, "10%", "w"]}]}],
+    ["2/5 is the same as 4 tenths. Color 4 parts for the students who walk.", {"k": "bar", "rows": [{"top": "100%", "n": [10, 10, "10%", "o"], "shade": 4, "under": [[0, 3, "walk: 2/5"]]}]}],
+    ["Color 5 parts, 50%, for the bus. Look at what is not colored.", {"k": "bar", "rows": [{"top": "100%", "parts": [[10, "10%", "o"], [10, "10%", "o"], [10, "10%", "o"], [10, "10%", "o"], [10, "10%", "g"], [10, "10%", "g"], [10, "10%", "g"], [10, "10%", "g"], [10, "10%", "g"], [10, "", "w"]], "under": [[0, 3, "walk: 2/5"], [4, 8, "bus: 50%"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2/5 and 50%. The 30 is not needed here.", {"k": "story", "nums": ["2/5", "50%"], "q": "What percentage come by car?"}],
+    ["Draw a bar for the whole class: 100%. In 5 equal parts, each part is 20%.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, "20%", "w"]}]}],
+    ["2 parts walk: 20% + 20% = 40%.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, "20%", "o"], "shade": 2, "under": [[0, 1, "walk"]]}]}],
+    ["Bus is 50%. Put it next to walk: 40% + 50% = 90%.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [50, "50%", "g"], [10, "", "w"]], "under": [[0, 0, "walk"], [1, 1, "bus"]]}]}],
+    ["So take 90% away from 100%. Write the percentage that comes by car.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [50, "50%", "g"], [10, "", "w"]], "under": [[0, 0, "walk"], [1, 1, "bus"], [2, 2, "?"]]}]}]
+   ]
+  },
+  "fill": ["10%"]
+ },
+ "exit-0": {
+  "goal": "We find: 1/4 and 9/10 as decimals and percents.",
+  "steps": [
+   "Make each one hundredths.",
+   "1/4: 4 × 25 = 100, so 25 hundredths.",
+   "9/10: 10 × 10 = 100, so 90 hundredths.",
+   "So 1/4 = 0.25 = 25% and 9/10 = 0.9 = 90%."
+  ],
+  "why": "1 fourth is 25 hundredths and 9 tenths is 90 hundredths.",
+  "say": [
+   "Make hundredths first.",
+   "1/4 is 25%.",
+   "9/10 is 90%."
+  ],
+  "answer": "1/4 = 0.25 = 25% and 9/10 = 0.9 = 90%.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
+ },
+ "youdo-1": {
+  "goal": "We find: 1/2 and 7/10 as percents, and 9% as a fraction.",
+  "steps": [
+   "Percent means out of 100.",
+   "1/2 is 50 hundredths. 7/10 is 70 hundredths.",
+   "9% is 9 out of 100.",
+   "So 1/2 = 50%, 7/10 = 70% and 9% = 9/100."
+  ],
+  "why": "Each one is written out of 100.",
+  "say": [
+   "Percent means out of 100.",
+   "50%, 70% and 9/100."
+  ],
+  "answer": "1/2 = 50%, 7/10 = 70% and 9% = 9/100."
+ },
+ "youdo-2": {
+  "goal": "We find: which cards are equal.",
+  "steps": [
+   "Make each card hundredths.",
+   "1/4 = 25 hundredths. 1/2 = 50 hundredths. 2/5 = 40 hundredths.",
+   "Find the decimal and the percent with the same hundredths.",
+   "So match 1/4, 0.25, 25%; 1/2, 0.5, 50%; 2/5, 0.4, 40%."
+  ],
+  "why": "Equal cards name the same number of hundredths.",
+  "say": [
+   "Make hundredths first.",
+   "Match the same amounts."
+  ],
+  "answer": "1/4 = 0.25 = 25%, 1/2 = 0.5 = 50% and 2/5 = 0.4 = 40%.",
+  "note": "The cards are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "1w93kfk",
+   "make": [
+    ["1 paper strip is 100. Fold it into 4 equal parts. Color 1 part: 25 out of 100.", {"k": "bar", "rows": [{"top": "100", "n": [4, 25, "25"], "shade": 1}]}],
+    ["Fold a strip into 2 equal parts. Color 1 part: 50 out of 100.", {"k": "bar", "rows": [{"top": "100", "n": [2, 50, "50"], "shade": 1}]}],
+    ["Fold a strip into 5 equal parts. Color 2 parts: 20 and 20 out of 100.", {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "20"], "shade": 2}]}]
+   ],
+   "see": [
+    ["Look at the 3 columns of cards: fractions, decimals and percentages.", {"k": "own", "marks": []}],
+    ["Color 1/4 of a hundred square. It is 25 hundredths. Percent means out of 100.", [{"k": "own", "marks": [["ring", 0, 0, 128, 82]], "h": 170}, {"k": "sq100", "n": 25, "names": ["1/4"]}]],
+    ["Color 1/2 of a hundred square. It is 50 hundredths.", [{"k": "own", "marks": [["ring", 0, 96, 128, 82]], "h": 170}, {"k": "sq100", "n": 50, "names": ["1/2"]}]],
+    ["Color 2/5 of a hundred square. It is 40 hundredths.", [{"k": "own", "marks": [["ring", 0, 192, 128, 82]], "h": 170}, {"k": "sq100", "n": 40, "names": ["2/5"]}]],
+    ["So find the decimal and the percentage for each fraction. Draw the lines.", [{"k": "own", "marks": [], "h": 220}, {"k": "sq100", "n": [25, 50, 40], "names": ["1/4", "1/2", "2/5"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [], "h": 220}, {"k": "sq100", "n": [25, 50, 40], "names": ["1/4", "1/2", "2/5"]}],
+    [{"k": "own", "marks": [], "h": 220}, {"k": "sq100", "n": [25, 50, 40], "names": ["1/4", "1/2", "2/5"]}],
+    [{"k": "own", "marks": [["line", 132, 41, 206, 233, "r"], ["line", 342, 233, 416, 137, "r"], ["line", 132, 137, 206, 41, "b"], ["line", 342, 41, 416, 233, "b"], ["line", 132, 233, 206, 137, "g"], ["line", 342, 137, 416, 41, "g"]], "h": 300}, {"k": "sq100", "n": [25, 50, 40], "names": ["1/4", "1/2", "2/5"]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which are equal to 3/4?",
+  "steps": [
+   "3/4 is 75 out of 100.",
+   "0.75: 75 hundredths. Yes. 34%: 34 out of 100. No.",
+   "75%: 75 out of 100. Yes. 75/100: Yes.",
+   "So circle 0.75, 75% and 75/100."
+  ],
+  "why": "3 fourths is 75 hundredths: 0.75, 75% and 75/100.",
+  "say": [
+   "3/4 is 75 out of 100.",
+   "34% just reads the digits."
+  ],
+  "answer": "0.75, 75% and 75/100 are equal to 3/4.",
+  "note": "The card's choice list runs together in the lesson text (\"0.7534%75%75100\"); read with the key as 0.75, 34%, 75%, 75/100.",
+  "pic": {
+   "fp": "12ph4l8",
+   "make": [
+    ["Take a hundred square. Cut it into 4 equal parts. Each part has 25 small squares.", {"k": "arr", "r": 10, "c": 10, "as": "sq", "cuts": [5], "rcuts": [5]}],
+    ["Shade 3 fourths: 25, 50, 75 squares.", {"k": "sq100", "n": 75, "names": ["3/4"]}],
+    ["Make 34% on a new hundred square: 34 squares. Does it cover the same as 3/4?", {"k": "sq100", "n": [75, 34], "names": ["3/4", "34%"]}],
+    ["Make the other cards the same way. Hold each one next to 3/4.", {"k": "sq100", "n": [75, 0], "names": ["3/4", "?"]}]
+   ],
+   "see": [
+    ["Draw a bar for 100. Cut it into 4 equal parts of 25. Color 3 parts: 25, 50, 75.", {"k": "bar", "rows": [{"top": "100", "n": [4, 25, "25", "o"], "shade": 3, "under": [[0, 2, "3/4"]]}]}],
+    ["Read 0.75 in the chart: 7 tenths and 5 hundredths. How many hundredths is that?", {"k": "pv", "cols": "O . t h", "rows": ["0.75"], "hl": ["t", "h"]}],
+    ["Percent means out of 100. How many out of 100 are 34% and 75%?", {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "?"], ["34%", "?"], ["75%", "?"], ["75/100", "?"]], "hr": [2, 3]}],
+    ["So write how many out of 100 for each card. Circle all that match 3/4.", {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "?"], ["34%", "?"], ["75%", "?"], ["75/100", "?"]], "hr": [0]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "100", "n": [4, 25, "25", "o"], "shade": 3, "under": [[0, 2, "3/4"]]}]},
+    {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "75"], ["34%", "34"], ["75%", "?"], ["75/100", "?"]], "hr": [1, 2]},
+    {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "75"], ["34%", "34"], ["75%", "75"], ["75/100", "75"]], "hr": [3, 4]},
+    {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "75"], ["34%", "34"], ["75%", "75"], ["75/100", "75"]], "ring": [[1, 0], [3, 0], [4, 0]], "hr": [0]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "1/5 = 20/100 = 0.2, not 0.15. False.",
+   "0.3 is 30 hundredths: 30%. True.",
+   "2/5 = 40/100 = 40%. True.",
+   "So circle False, True, True."
+  ],
+  "why": "1 fifth is 0.2, 0.3 is 30% and 2 fifths is 40%.",
+  "say": [
+   "1/5 is 0.2.",
+   "0.3 is 30%.",
+   "2/5 is 40%."
+  ],
+  "answer": "1/5 = 0.15 is false (1/5 = 0.2); 0.3 = 30% is true; 2/5 = 40% is true."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Nouf right that 1/4 = 0.4?",
+  "steps": [
+   "1/4: make the denominator 100. 4 × 25 = 100.",
+   "1/4 = 25/100 = 0.25.",
+   "0.4 is 4 tenths, which is 2/5.",
+   "So circle No. 1/4 = 0.25."
+  ],
+  "why": "1 fourth is 25 hundredths. The denominator is not the decimal digit.",
+  "say": [
+   "1/4 is 25 hundredths.",
+   "1/4 is 0.25."
+  ],
+  "answer": "No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5."
+ },
+ "exit-1": {
+  "goal": "We decide: which is larger, 3/10 or 25%?",
+  "steps": [
+   "Change to one form: percents.",
+   "3/10 is 30 hundredths: 30%.",
+   "Compare 30% and 25%.",
+   "So 30% is more than 25%. 3/10 is larger."
+  ],
+  "why": "3 tenths is 30%, and 30% is more than 25%.",
+  "say": [
+   "Change to percents first.",
+   "3/10 is 30%.",
+   "3/10 is larger."
+  ],
+  "answer": "3/10 = 30%, so 3/10 is larger.",
+  "pic": {
+   "fp": "sti9ss",
+   "make": [
+    ["Take a hundred square. 1 column is 1 tenth. Shade 3 tenths: 3 columns.", {"k": "sq100", "n": 30, "names": ["3/10"]}],
+    ["Take a new hundred square. 25% means 25 out of 100. Shade 25 squares.", {"k": "sq100", "n": [30, 25], "names": ["3/10", "25%"]}],
+    ["Count the shaded squares on each one. Which square has more?", {"+": 1}]
+   ],
+   "see": [
+    ["Draw a bar for 100%. Cut it into 10 equal parts. Each tenth is 10%.", {"k": "bar", "rows": [{"top": "100%", "n": [10, 10, "10%", "w"]}]}],
+    ["Color 3 tenths. Count in tens: 10%, 20%, 30%.", {"k": "bar", "rows": [{"top": "100%", "n": [10, 10, "10%", "o"], "shade": 3, "under": [[0, 2, "3/10"]]}]}],
+    ["Mark 3/10 and 25% on one number line from 0% to 50%.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "u": "%", "pts": [[30, "3/10", "o"], [25, "25%", "g"]]}],
+    ["So circle the one that is farther from 0. Write both as percents to explain.", {"+": 1}]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 5 cm.",
+   "4 sides of 5 cm: 4 × 5.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 5 is 4 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 4 jumps.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 452 − 178 = .",
+  "steps": [
+   "Write 452 over 178, ones under ones.",
+   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
+   "Tens: 4 − 7? Exchange 1 hundred for 10 tens. 14 − 7 = 7.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 452 − 178 = 274."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "452 − 178 = 274."
+  ],
+  "answer": "452 − 178 = 274."
+ }
+}

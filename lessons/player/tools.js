@@ -1203,13 +1203,13 @@
   // which stay selectable with ⚙ "New tools (beta)" off)
   if (!window.AwsajTK && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src;
-    if (me) ['tk/tk.js', 'tk/hop.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    if (me) ['tk/tk.js', 'tk/hop.js', 'tk/motion.js', 'tk/fracplan.js', 'tk/chartplan.js', 'tk/chartplan2.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 1, part A (tk/w1a.js: shared helpers and styles for these tools)
-    if (me) ['tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel.js', 'tk/column.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    if (me) ['tk/probparts.js', 'tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel_show.js', 'tk/barmodel.js', 'tk/column.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 1 part B: multiplication chart, array, equal groups, 2D shapes
-    if (me) ['tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/shapes2d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    if (me) ['tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/motion.js', 'tk/smd.js', 'tk/shapes2d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 2: the early-years, money and time tools (tk/w2.js: shared helpers and styles for these tools)
-    if (me) ['tk/w2.js', 'tk/counters.js', 'tk/numbertrack.js', 'tk/grid.js', 'tk/coins.js', 'tk/clock.js', 'tk/cube.js', 'tk/objects.js', 'tk/dotcards.js', 'tk/hundred.js', 'tk/compare.js', 'tk/hands.js', 'tk/fingers.js', 'tk/calendar.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    if (me) ['tk/w2.js', 'tk/counters.js', 'tk/numbertrack.js', 'tk/grid.js', 'tk/coins.js', 'tk/clock.js', 'tk/timeline.js', 'tk/thermometer_art.js', 'tk/thermometer.js', 'tk/symmetry_art.js', 'tk/symmetry.js', 'tk/tangram_art.js', 'tk/tangram.js', 'tk/picturegraph_art.js', 'tk/picturegraph.js', 'tk/cube.js', 'tk/objects.js', 'tk/dotcards.js', 'tk/hundred.js', 'tk/compare.js', 'tk/hands.js', 'tk/fingers.js', 'tk/calendar.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // the first planned tools, built (tk/p1.js: shared helpers and styles for base10, fractionstrips, countmat)
     if (me) ['tk/p1.js', 'tk/base10.js', 'tk/fractionstrips.js', 'tk/countmat.js', 'tk/storymat.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 4: the data, rule and classroom tools (tk/w4.js: shared helpers and styles for these tools)
@@ -1217,7 +1217,9 @@
     // wave 3: the measures, shapes and fractions tools (tk/w3.js: shared helpers and styles for these tools)
     if (me) ['tk/w3.js', 'tk/convert.js', 'tk/jug.js', 'tk/angle.js', 'tk/ruler.js', 'tk/scale.js', 'tk/unitmeasure.js', 'tk/numcards.js', 'tk/datatable.js', 'tk/rekenrek.js', 'tk/patternmaker.js', 'tk/mixedfrac.js', 'tk/fractionlines.js', 'tk/patternblocks.js', 'tk/gridmap.js', 'tk/shapes3d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // Job 3 new tools (Tim's other account, 13 Dec): one file each, after w1a / p1 (they use AwsajW1.gestures and AwsajP1)
-    if (me) ['tk/ordercards_pics.js', 'tk/ordercards.js', 'tk/placescene.js', 'tk/numeralwrite.js', 'tk/expression.js', 'tk/roman.js', 'tk/m_pour.js', 'tk/m_pourfill.js', 'tk/m_shapehunt.js', 'tk/m_topview.js', 'tk/m_actionpattern.js', 'tk/m_shapepicture.js', 'tk/m_equationbalance.js', 'tk/m_linegraph.js', 'tk/m_pvslide.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    if (me) ['tk/ordercards_pics.js', 'tk/ordercards.js', 'tk/placescene.js', 'tk/numeralwrite.js', 'tk/expression.js', 'tk/roman.js', 'tk/m_pour.js', 'tk/m_pourfill.js', 'tk/m_shapehunt.js', 'tk/m_topview_art.js', 'tk/m_topview.js', 'tk/m_actionpattern.js', 'tk/m_shapepicture.js', 'tk/m_equationbalance.js', 'tk/m_linegraph.js', 'tk/m_pvslide.js', 'tk/sortcircles.js', 'tk/walkedge.js', 'tk/fracamount.js', 'tk/rodtrain.js', 'tk/uscoins.js', 'tk/quadgrid.js', 'tk/piegraph.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // Rounding (Tim 22 Dec): rounding_read.js reads the problem
+    if (me) ['tk/rounding_read.js', 'tk/rounding.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // planned tools, batch A (tk/pa.js: shared helpers, styles and the TOOLS keys for these four tools)
     if (me) ['tk/pa.js', 'tk/pa_doublenumberline.js', 'tk/pa_zoomline.js', 'tk/pa_areamodel.js', 'tk/pa_barbuilder.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // planned tools, batch B: arrow cards, counting stick, share and group, part-whole mat (tk/pb.js: shared helpers, styles and their player keys)

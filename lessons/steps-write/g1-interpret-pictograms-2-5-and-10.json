@@ -1,0 +1,437 @@
+{
+ "pre-0": {
+  "goal": "We find: the next number in 2s: 6, 8, ?",
+  "steps": [
+   "Read 6, 8.",
+   "Each jump is +2.",
+   "Jump +2 from 8: 10.",
+   "So 6, 8, 10."
+  ],
+  "why": "8 and 2 more is 10.",
+  "say": [
+   "Count in 2s: 2 more each time.",
+   "6, 8, 10."
+  ],
+  "answer": "The next number is 10."
+ },
+ "pre-1": {
+  "goal": "We find: the next number in 5s: 10, 15, ?",
+  "steps": [
+   "Read 10, 15.",
+   "Each jump is +5.",
+   "Jump +5 from 15: 20.",
+   "So 10, 15, 20."
+  ],
+  "why": "15 and 5 more is 20.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 8 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 8 is 1 and 7.",
+   "10 and 7 more is 17.",
+   "So 9 + 8 = 17."
+  ],
+  "why": "We made 10 first. 10 and 7 make 17.",
+  "say": [
+   "9 and 1 make 10.",
+   "8 is 1 and 7.",
+   "10 and 7 is 17."
+  ],
+  "answer": "9 + 8 = 17."
+ },
+ "pre-2": {
+  "goal": "We find: 7 − 4 = ?",
+  "steps": [
+   "Show 7 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3.",
+   "So 7 − 4 = 3."
+  ],
+  "why": "7 take away 4 leaves 3. Check: 3 + 4 = 7.",
+  "say": [
+   "7 take away 4.",
+   "Count what is left.",
+   "7 − 4 = 3."
+  ],
+  "answer": "7 − 4 = 3."
+ },
+ "warm-2": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Draw a bar for 10 in 2 equal parts.",
+   "Share 10 into 2 equal parts. 5 in each part.",
+   "So half of 10 = 5."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "Half of 10 is 5."
+  ],
+  "answer": "Half of 10 = 5."
+ },
+ "warm-1": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "warm-3": {
+  "goal": "We find: 5 tens and 7 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 7 ones from 50.",
+   "So 5 tens is 50. 7 more ones: 57."
+  ],
+  "why": "5 tens is 50. 7 more ones make 57.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 7 ones is 57."
+  ],
+  "answer": "5 tens and 7 ones is 57."
+ },
+ "exit-0": {
+  "goal": "We find: how many children chose cheese.",
+  "steps": [
+   "Find the cheese row. The key: 1 triangle = 5.",
+   "The cheese row has 4 triangles.",
+   "Count in 5s, 1 count for each triangle.",
+   "So 5, 10, 15, 20. 20 children chose cheese."
+  ],
+  "why": "Each triangle is 5, so we count in 5s.",
+  "say": [
+   "1 triangle is 5.",
+   "I count in 5s.",
+   "20 children chose cheese."
+  ],
+  "answer": "20 children chose cheese.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 190, 127, 56], ["ring", 180, 6, 228, 48]]}, {"k": "own", "marks": [["ring", 135, 190, 272, 56], ["t", 167, 220, "1", "k", 24], ["t", 215.8, 220, "2", "k", 24], ["t", 264.6, 220, "3", "k", 24], ["t", 313.4, 220, "4", "k", 24]]}, {"k": "own", "marks": [["ring", 135, 190, 272, 56], ["t", 167, 222, "5", "k", 24], ["t", 215.8, 222, "10", "k", 24], ["t", 264.6, 222, "15", "k", 24], ["t", 313.4, 222, "?", "k", 24]]}, {"k": "own", "crop": [0, 0, 470, 329], "marks": [["ring", 135, 190, 272, 56], ["t", 167, 222, "5", "b", 24], ["t", 215.8, 222, "10", "b", 24], ["t", 264.6, 222, "15", "b", 24], ["t", 313.4, 222, "20", "b", 24], ["t", 436, 218, "20", "b", 34]]}]
+ },
+ "ido-0": {
+  "goal": "We find: how many goals Saad scored.",
+  "steps": [
+   "Find the Saad row. The key: 1 circle = 2.",
+   "The Saad row has 4 circles.",
+   "Count in 2s, 1 count for each circle.",
+   "So 2, 4, 6, 8. Saad scored 8 goals."
+  ],
+  "why": "Each circle is 2, so we count in 2s.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "Saad scored 8 goals."
+  ],
+  "answer": "Saad scored 8 goals."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children chose tuna.",
+  "steps": [
+   "Find the tuna row. The key: 1 triangle = 5.",
+   "The tuna row has 5 triangles.",
+   "Count in 5s, 1 count for each triangle.",
+   "So 5, 10, 15, 20, 25. 25 children chose tuna."
+  ],
+  "why": "Each triangle is 5, so we count in 5s.",
+  "say": [
+   "1 triangle is 5.",
+   "I count in 5s.",
+   "25 children chose tuna."
+  ],
+  "answer": "25 children chose tuna.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 130.0, 404.0, 56.0], ["ring", 115.0, 6.0, 296.0, 48]]}, {"k": "own", "h": 290, "marks": [["ring", 4.0, 130.0, 404.0, 56.0], ["ring", 145.0, 137.0, 44.0, 40.0], ["ring", 193.8, 137.0, 44.0, 40.0], ["ring", 242.6, 137.0, 44.0, 40.0], ["ring", 291.4, 137.0, 44.0, 40.0], ["ring", 340.2, 137.0, 44.0, 40.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 130.0, 404.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 167.0, 157.0, "5", "k", 27], ["t", 215.8, 157.0, "10", "k", 27], ["t", 264.6, 157.0, "15", "k", 27], ["t", 313.4, 157.0, "20", "k", 27], ["t", 362.2, 157.0, "?", "k", 27]], "crop": [-1.0, 125.0, 414.0, 66.0]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 130.0, 404.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 167.0, 157.0, "5", "k", 27], ["t", 215.8, 157.0, "10", "k", 27], ["t", 264.6, 157.0, "15", "k", 27], ["t", 313.4, 157.0, "20", "k", 27], ["t", 362.2, 157.0, "25", "k", 27]], "crop": [-1.0, 125.0, 414.0, 66.0]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 130.0, 404.0, 56.0], ["ring", 115.0, 6.0, 296.0, 48]]}, {"k": "own", "h": 290, "marks": [["ring", 4.0, 130.0, 404.0, 56.0], ["ring", 145.0, 137.0, 44.0, 40.0], ["ring", 193.8, 137.0, 44.0, 40.0], ["ring", 242.6, 137.0, 44.0, 40.0], ["ring", 291.4, 137.0, 44.0, 40.0], ["ring", 340.2, 137.0, 44.0, 40.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 130.0, 404.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 167.0, 157.0, "5", "k", 27], ["t", 215.8, 157.0, "10", "k", 27], ["t", 264.6, 157.0, "15", "k", 27], ["t", 313.4, 157.0, "20", "k", 27], ["t", 362.2, 157.0, "?", "k", 27]], "crop": [-1.0, 125.0, 414.0, 66.0]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 130.0, 404.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 167.0, 157.0, "5", "k", 27], ["t", 215.8, 157.0, "10", "k", 27], ["t", 264.6, 157.0, "15", "k", 27], ["t", 313.4, 157.0, "20", "k", 27], ["t", 362.2, 157.0, "?", "k", 27]], "crop": [-1.0, 125.0, 414.0, 66.0]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose football.",
+  "steps": [
+   "Find the football row. The key: 1 circle = 10.",
+   "The football row has 3 whole circles.",
+   "Count in 10s, 1 count for each circle.",
+   "So 10, 20, 30. 30 children chose football."
+  ],
+  "why": "Each circle is 10, so we count in 10s.",
+  "say": [
+   "1 circle is 10.",
+   "I count in 10s.",
+   "30 children chose football."
+  ],
+  "answer": "30 children chose football."
+ },
+ "youdo-1": {
+  "goal": "We find: how many children chose tennis.",
+  "steps": [
+   "Find the tennis row. The key: 1 circle = 10.",
+   "The tennis row has 2 whole circles.",
+   "Count in 10s, 1 count for each circle.",
+   "So 10, 20. 20 children chose tennis."
+  ],
+  "why": "Each circle is 10, so we count in 10s.",
+  "say": [
+   "1 circle is 10.",
+   "I count in 10s.",
+   "20 children chose tennis."
+  ],
+  "answer": "20 children chose tennis."
+ },
+ "youdo-2": {
+  "goal": "We find: how many children chose golf.",
+  "steps": [
+   "Find the golf row. The key: 1 circle = 10.",
+   "Half a circle is half of 10. That is 5.",
+   "The golf row has 1 whole circle and half a circle.",
+   "Count in 10s for the whole circle. Then add 5 for the half.",
+   "So 10 + 5 = 15. 15 children chose golf."
+  ],
+  "why": "Each circle is 10, so we count in 10s. Half a circle is half of 10.",
+  "say": [
+   "1 circle is 10.",
+   "I count in 10s.",
+   "Half a circle is 5.",
+   "15 children chose golf."
+  ],
+  "answer": "15 children chose golf.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 117.0, 6.0, 309.0, 48]]}, [{"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 209.8, 257.0, 24.0, 42.0]]}, {"k": "eq", "rows": ["half of 10 = 5"]}], {"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 161.0, 257.0, 42.0, 42.0], ["ring", 209.8, 257.0, 24.0, 42.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 250.0, 419.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 182.0, 278.0, "10", "k", 27], ["t", 221.8, 278.0, "+5", "k", 27]], "crop": [-1.0, 245.0, 429.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = ?"]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 250.0, 419.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 182.0, 278.0, "10", "k", 27], ["t", 221.8, 278.0, "+5", "k", 27]], "crop": [-1.0, 245.0, 429.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = 15"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 117.0, 6.0, 309.0, 48]]}, [{"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 209.8, 257.0, 24.0, 42.0]]}, {"k": "eq", "rows": ["half of 10 = 5"]}], {"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 161.0, 257.0, 42.0, 42.0], ["ring", 209.8, 257.0, 24.0, 42.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 250.0, 419.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 182.0, 278.0, "10", "k", 27], ["t", 221.8, 278.0, "+5", "k", 27]], "crop": [-1.0, 245.0, 429.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = ?"]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 250.0, 419.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 182.0, 278.0, "10", "k", 27], ["t", 221.8, 278.0, "+5", "k", 27]], "crop": [-1.0, 245.0, 429.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = ?"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how many more chose tuna than cheese.",
+  "steps": [
+   "Find the tuna row and the cheese row. The key: 1 triangle = 5.",
+   "Count each row in 5s, 1 count for each triangle.",
+   "Tuna is 25 and cheese is 20.",
+   "Subtract to find how many more.",
+   "So 25 − 20 = 5. 5 more chose tuna than cheese."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Tuna is 25.",
+   "Cheese is 20.",
+   "25 − 20 = 5.",
+   "5 more chose tuna than cheese."
+  ],
+  "answer": "5 more chose tuna than cheese."
+ },
+ "ido-1": {
+  "goal": "We find: how many more goals Tariq scored than Bilal.",
+  "steps": [
+   "Find the Tariq row and the Bilal row. The key: 1 circle = 2.",
+   "Count each row in 2s, 1 count for each circle.",
+   "Tariq is 10 and Bilal is 4.",
+   "Subtract to find how many more.",
+   "So 10 − 4 = 6. Tariq scored 6 more goals than Bilal."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Tariq is 10.",
+   "Bilal is 4.",
+   "10 − 4 = 6.",
+   "Tariq scored 6 more goals than Bilal."
+  ],
+  "answer": "Tariq scored 6 more goals than Bilal."
+ },
+ "wedo-2": {
+  "goal": "We find: how many more chose tuna than egg.",
+  "steps": [
+   "Find the tuna row and the egg row. The key: 1 triangle = 5.",
+   "Count each row in 5s, 1 count for each triangle.",
+   "Tuna is 25 and egg is 10.",
+   "Subtract to find how many more.",
+   "So 25 − 10 = 15. 15 more chose tuna than egg."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Tuna is 25.",
+   "Egg is 10.",
+   "25 − 10 = 15.",
+   "15 more chose tuna than egg."
+  ],
+  "answer": "15 more chose tuna than egg."
+ },
+ "youdo-3": {
+  "goal": "We find: how many fewer chose tennis than football.",
+  "steps": [
+   "Find the tennis row and the football row. The key: 1 circle = 10.",
+   "Count each row in 10s, 1 count for each circle.",
+   "Tennis is 20 and football is 30.",
+   "Subtract to find how many fewer.",
+   "So 30 − 20 = 10. 10 fewer chose tennis than football."
+  ],
+  "why": "The difference between the two numbers tells how many fewer.",
+  "say": [
+   "Tennis is 20.",
+   "Football is 30.",
+   "30 − 20 = 10.",
+   "10 fewer chose tennis than football."
+  ],
+  "answer": "10 fewer chose tennis than football."
+ },
+ "youdo-4": {
+  "goal": "We find: how many more chose rugby than golf.",
+  "steps": [
+   "Find the rugby row and the golf row. The key: 1 circle = 10.",
+   "Half a circle is half of 10. That is 5.",
+   "Count each row in 10s, 1 count for each whole circle. Then add 5 for a half.",
+   "Rugby is 25 and golf is 15.",
+   "Subtract to find how many more.",
+   "So 25 − 15 = 10. 10 more chose rugby than golf."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Rugby is 25.",
+   "Golf is 15.",
+   "25 − 15 = 10.",
+   "10 more chose rugby than golf."
+  ],
+  "answer": "10 more chose rugby than golf."
+ },
+ "wedo-3": {
+  "goal": "We find: how many goals they scored altogether.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 2.",
+   "Count each row in 2s, 1 count for each circle.",
+   "Bilal is 4, Saad is 8 and Tariq is 10.",
+   "Add 2 numbers first. Then add the next one.",
+   "So 4 + 8 = 12 and 12 + 10 = 22. 4 + 8 + 10 = 22 goals."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 22 goals."
+  ],
+  "answer": "4 + 8 + 10 = 22 goals."
+ },
+ "youdo-6": {
+  "goal": "We find: how many children voted in total.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 10.",
+   "Half a circle is half of 10. That is 5.",
+   "Count each row in 10s, 1 count for each whole circle. Then add 5 for a half.",
+   "Football is 30, tennis is 20, golf is 15 and rugby is 25.",
+   "Add 2 numbers at a time.",
+   "So 30 + 20 = 50 and 15 + 25 = 40. 50 + 40 = 90. 30 + 20 + 15 + 25 = 90 children."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 90 children."
+  ],
+  "answer": "30 + 20 + 15 + 25 = 90 children."
+ },
+ "wedo-1": {
+  "goal": "We find: the most popular filling.",
+  "steps": [
+   "1 triangle is 5 children in every row.",
+   "Look at the end of each row.",
+   "The longest row shows the most children.",
+   "So tuna is the most popular. It has the longest row."
+  ],
+  "why": "The key is the same for every row, and the longest row is the most.",
+  "say": [
+   "Same key for every row.",
+   "The longest row is the most.",
+   "Tuna is the most popular."
+  ],
+  "answer": "Tuna is the most popular filling.",
+  "pic": {
+   "fp": "sc9hng",
+   "make": [
+    ["Take 1 counter for each tuna triangle. Make a row.", {"k": "gk", "p": [["col", ["cu", [[5, "g"]], {"lab": "tuna", "per": 11}]]]}],
+    ["Make a row for cheese. Make a row for egg.", {"k": "gk", "p": [["col", ["cu", [[5, "g"]], {"lab": "tuna", "per": 11}], ["cu", [[4, "y"]], {"lab": "cheese", "per": 11}], ["cu", [[2, "r"]], {"lab": "egg", "per": 11}]]]}],
+    ["Each counter is 5 children. Find the longest row.", {"k": "gk", "p": [["col", ["cu", [[5, "g"]], {"lab": "tuna", "per": 11}], ["cu", [[4, "y"]], {"lab": "cheese", "per": 11}], ["cu", [[2, "r"]], {"lab": "egg", "per": 11}]], ["eq", "1 counter = 5 children", 28]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 triangle is 5 children.", {"k": "own", "marks": [["ring", 110, 4, 298, 52]]}],
+    ["All the rows use the same key.", {"k": "own", "marks": [["path", "M6 132H408V304H6Z", "r"]]}],
+    ["Slide your finger to the end of each row.", {"k": "own", "marks": [["arrow", 142, 182, 384, 182, "r"], ["arrow", 142, 242, 335, 242, "r"], ["arrow", 142, 301, 238, 301, "r"]]}],
+    ["The longest row shows the most children.", [{"k": "own", "h": 290}, {"k": "cards", "items": ["tuna", "cheese", "egg"]}]],
+    ["So find the longest row. Circle the filling.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the sports chosen by more than 20 children.",
+  "steps": [
+   "Football: 10 + 10 + 10 = 30. Yes.",
+   "Tennis: 10 + 10 = 20. It is not more than 20. No.",
+   "Golf: 10 + 5 = 15. No.",
+   "Rugby: 10 + 10 + 5 = 25. Yes.",
+   "So circle football and rugby."
+  ],
+  "why": "1 circle is 10 children, and half a circle is 5.",
+  "say": [
+   "1 circle is 10 children.",
+   "20 is not more than 20.",
+   "Football 30, rugby 25."
+  ],
+  "answer": "Football and rugby were chosen by more than 20 children.",
+  "pic": {
+   "fp": "p5l21v",
+   "make": [
+    ["1 circle is 10 children. Take 2 ten rods. This is 20.", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20"}]]}],
+    ["Football: 1 rod for each circle. Is it more than 20?", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 3, 0, {"lab": "football"}], {"gap": 80}]]}],
+    ["Tennis: 2 rods. Is it more than 20, or the same?", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "tennis"}], {"gap": 80}]]}],
+    ["Half a circle is 5 cubes. Make golf and rugby.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 1, 5, {"lab": "golf"}], ["b10", 0, 2, 5, {"lab": "rugby"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 10 children.", {"k": "own", "marks": [["ring", 112, 4, 312, 52]]}],
+    ["Two circles: 10 + 10 = ?", {"k": "own", "marks": [["path", "M157 134H254V183H157Z", "r"], ["t", 205, 402, "?", "b", 26]], "crop": [0, 0, 429, 420]}],
+    ["10 + 10 = 20. Draw a line after 2 circles.", {"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24]], "crop": [0, 0, 429, 420]}],
+    ["Football: 3 circles. Does it go past the line?", {"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24], ["path", "M6 132H422V185H6Z", "r"]], "crop": [0, 0, 429, 420]}],
+    ["Tennis stops at the line. Is that more than 20?", {"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24], ["path", "M6 192H422V245H6Z", "r"]], "crop": [0, 0, 429, 420]}],
+    ["Look at golf. Look at rugby. Do they go past?", {"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24], ["path", "M6 252H422V365H6Z", "r"]], "crop": [0, 0, 429, 420]}],
+    ["So circle all the sports that go past the line.", [{"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24]], "crop": [0, 0, 429, 420], "h": 300}, {"k": "cards", "items": ["football", "tennis", "golf", "rugby"], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: are there 4 tigers?",
+  "steps": [
+   "The key says 1 symbol is 2 big cats.",
+   "There are 4 tiger symbols.",
+   "Count 2 for each symbol: 2, 4, 6, and 2 more.",
+   "So 4 symbols = 8 tigers. No, Esraa is not right."
+  ],
+  "why": "The key tells us how many each symbol is.",
+  "say": [
+   "Read the key first.",
+   "1 symbol is 2 big cats.",
+   "2, 4, 6, 8 tigers."
+  ],
+  "answer": "No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers.",
+  "pic": {
+   "fp": "r5zzxd",
+   "make": [
+    ["Put 2 counters on the first tiger star.", {"k": "own", "marks": [["dot", 158, 281, "b"], ["dot", 176, 281, "b"]], "crop": [0, 240, 414, 84]}],
+    ["Put 2 counters on the next star. 2 + 2 = ?", {"k": "own", "marks": [["dot", 158, 281, "b"], ["dot", 176, 281, "b"], ["dot", 206.8, 281, "b"], ["dot", 224.8, 281, "b"]], "crop": [0, 240, 414, 84]}],
+    ["2 + 2 = 4 tigers. Are all the stars full?", [{"k": "own", "marks": [["dot", 158, 281, "b"], ["dot", 176, 281, "b"], ["dot", 206.8, 281, "b"], ["dot", 224.8, 281, "b"]], "crop": [0, 240, 414, 84]}, {"k": "gk", "p": [["eq", "tigers so far: 4", 28]]}]],
+    ["Fill the other stars. Count all the counters in 2s.", [{"k": "own", "marks": [["dot", 158, 281, "b"], ["dot", 176, 281, "b"], ["dot", 206.8, 281, "b"], ["dot", 224.8, 281, "b"]], "crop": [0, 240, 414, 84]}, {"k": "gk", "p": [["eq", "all the tigers: [?]", 28]]}]]
+   ],
+   "see": [
+    ["Look at the key. How many big cats is 1 star?", {"k": "own", "marks": [["ring", 110, 4, 298, 52]]}],
+    ["1 star is 2 big cats. Find the tiger row.", {"k": "own", "marks": [["path", "M6 252H408V305H6Z", "r"]]}],
+    ["Count in 2s. 1 star is 2. What is next?", {"k": "own", "marks": [["path", "M6 252H408V305H6Z", "r"], ["t", 167, 332, "2", "r", 24], ["t", 215.8, 332, "?", "b", 24]], "crop": [0, 190, 414, 160]}],
+    ["2 stars are 4 tigers. There are more stars.", {"k": "own", "marks": [["path", "M6 252H408V305H6Z", "r"], ["t", 167, 332, "2", "r", 24], ["t", 215.8, 332, "4", "r", 24], ["t", 264.6, 332, "?", "b", 24], ["t", 313.4, 332, "?", "b", 24]], "crop": [0, 190, 414, 160]}],
+    ["So count on in 2s. Is it 4 tigers? Circle Yes or No.", [{"k": "own", "marks": [["path", "M6 252H408V305H6Z", "r"], ["t", 167, 332, "2", "r", 24], ["t", 215.8, 332, "4", "r", 24], ["t", 264.6, 332, "?", "b", 24], ["t", 313.4, 332, "?", "b", 24]], "crop": [0, 190, 414, 160]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["6", "8"]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "warm-2": {
+  "goal": "We find: the square.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find 4 straight sides, all the same length.",
+   "So the square is on the left. Circle it."
+  ],
+  "why": "The shape on the left has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "The square is",
+   "on the left."
+  ],
+  "answer": "The square is on the left."
+ },
+ "wedo-0": {
+  "goal": "We find: how many strawberries are on the other plate.",
+  "steps": [
+   "The whole is 10 strawberries. This plate has 7.",
+   "Count the strawberries on the other plate.",
+   "So there are 3 on the other plate. 7 and 3 make 10."
+  ],
+  "why": "7 and 3 are the 2 parts. Together they make the whole, 10.",
+  "say": [
+   "The whole is 10.",
+   "One part is 7.",
+   "7 and 3",
+   "make 10."
+  ],
+  "answer": "3. 7 and 3 make 10.",
+  "keep": [{"k": "own", "marks": [["ring", 80, 172, 48, 48]]}, {"k": "own", "marks": [["ring", 318, 172, 48, 48]]}, {"k": "own", "marks": [["fill", 324, 178, 36, 36, "w"], ["t", 342, 196, "3", "b", 30], ["ring", 318, 172, 48, 48]]}]
+ }
+}

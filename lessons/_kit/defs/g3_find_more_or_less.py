@@ -23,7 +23,7 @@ L = dict(
     ccss="2.NBT.B.8, 4.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 8",
     prereq=[
-        dict(q=f'Write the <b>hundreds</b> digit of 3,615.<p class="frame">{BOX}</p>', a="6", slide="How many hundreds are in 3,615?"),
+        dict(q=f'Write the <b>hundreds</b> digit of 3,615.<p class="frame">{BOX}</p>', a="6", slide="What is the hundreds digit of 3,615?"),
         dict(q=f'Find 10 more than 132.<p class="frame">{BOX}</p>', a="142", slide="10 more than 132 = ___"),
         dict(q=f'Ten tens make one…{choices(["ten", "hundred"])}', a="hundred", slide="Ten tens make one ten or one hundred?"),
     ],
@@ -50,13 +50,13 @@ L = dict(
              notes="ASK: 'Which place does 1 live in?' (ones). 'Add one. How many ones now?' (10). 'Do we need to exchange?' Partners exchange 10 ones for 1 ten: 1,240."),
         dict(prompt="What is 10 less than 1,302?", svg=write(PVB(1, 3, 0, 2)),
              work=f'<p class="frame">10 less than 1,302 is {BOX}</p>', a="1,292 (exchange 1 hundred for 10 tens)",
-             notes="Tiny says: 'Impossible! There are no tens.' ASK: 'Is Tiny right?' Exchange 1 hundred for 10 tens together. Take 1 ten away: 9 tens. 'Now 1 thousand, 2 hundreds, 9 tens, 2 ones: 1,292.'"),
+             notes="Jassim says: 'Impossible! There are no tens.' ASK: 'Is Jassim right?' Exchange 1 hundred for 10 tens together. Take 1 ten away: 9 tens. 'Now 1 thousand, 2 hundreds, 9 tens, 2 ones: 1,292.'"),
         dict(wide=True, prompt="Complete the table.", svg=ml_table(3567), work="",
              a="3,467 · 3,557 · 3,567 · 3,577 · 3,667",
              notes="Point to each heading. ASK: 'Which place changes for 10 less?' (tens). Partner A says it, partner B writes it, then swap. Check the hundreds place for the 100 more and 100 less boxes."),
-        dict(prompt="3,562 is 1,000 more than ___. Tiny says 4,562. Is Tiny correct?",
+        dict(prompt="3,562 is 1,000 more than ___. Wafa says 4,562. Is Wafa correct?",
              work=yes_no() + f'<p class="frame">The number is {BOX}</p>', a="No. The missing number is 1,000 less: 2,562.",
-             notes="ASK: 'Which number is bigger, 3,562 or the missing number?' (3,562). 'So the missing number is 1,000 LESS.' Take one thousand counter away: 2,562. Partners say: 'Tiny added. Tiny should take away.'"),
+             notes="ASK: 'Which number is bigger, 3,562 or the missing number?' (3,562). 'So the missing number is 1,000 LESS.' Take one thousand counter away: 2,562. Partners say: 'Wafa added. Wafa should take away.'"),
     ],
     youdo=[
         dict(stars=1, prompt="What number is shown? Find 100 more.", svg=PVB(2, 4, 3, 6), work=fr("The number is", "100 more is"), a="2,436 · 2,536"),
@@ -68,16 +68,16 @@ L = dict(
         dict(stars=2, prompt="Find 10 less than 5,813 and 100 less than 9,101.", work=f'<p class="frame">10 less than 5,813 is {BOX}</p><p class="frame">100 less than 9,101 is {BOX}</p>',
              a="5,803 · 9,001"),
         dict(stars=2, wide=True, prompt="Complete the table.", svg=ml_table(2906), work="", a="2,806 · 2,896 · 2,906 · 2,916 · 3,006"),
-        dict(stars=3, prompt="Rosie says 100 more than 8,950 is 8,1050. Is Rosie correct?", work=yes_no() + f'<p class="frame">100 more than 8,950 is {BOX}</p>',
+        dict(stars=3, prompt="Reem says 100 more than 8,950 is 8,1050. Is Reem correct?", work=yes_no() + f'<p class="frame">100 more than 8,950 is {BOX}</p>',
              a="No. 10 hundreds make 1 thousand: 9,050."),
-        dict(stars=3, prompt="Dora adds one more counter to 1,314. Circle the numbers Dora could make.",
+        dict(stars=3, prompt="Dana adds one more counter to 1,314. Circle the numbers Dana could make.",
              work=choices(["2,314", "1,404", "1,324", "1,315", "1,415"]), a="2,314 · 1,324 · 1,315 (not 1,404 or 1,415)"),
     ],
     exit=[
         dict(wide=True, prompt="What is 100 more than 3,904?", svg=PVB(3, 9, 0, 4),
              work=f'<p class="frame">100 more than 3,904 is {BOX}</p>', a="4,004. The hundreds and thousands changed (exchange)."),
-        dict(wide=True, prompt="1,000 more than Ron's number is 3,942. What is Ron's number?",
-             work=f'<p class="frame">Ron\'s number is {BOX}</p>', a="2,942 (1,000 less than 3,942)"),
+        dict(wide=True, prompt="1,000 more than Rashid's number is 3,942. What is Rashid's number?",
+             work=f'<p class="frame">Rashid\'s number is {BOX}</p>', a="2,942 (1,000 less than 3,942)"),
     ],
 )
 
@@ -101,15 +101,15 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Inverse reversed:</b> “3,562 is 1,000 more than 4,562.” Response: “3,562 is the bigger one, so the other is 1,000 LESS.”</li><li><b>No tens to take away:</b> exchange 1 hundred for 10 tens first.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Does this place reach ten: yes or no?” before asking for the exchange.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a place value chart and counters on every table.</p>
-<h4>Skip if overloaded</h4><p>Protect: more and less with no exchange, saying which place changed, and the more or less table. Leave the ★★★ reasoning (Rosie, Dora) until the chart method is secure. Keep the inverse: the exit ticket checks it.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>100 more than 3,904 = 4,004: hundreds and thousands changed. Shows: crossing a boundary and the 0 placeholder.</li><li>1,000 more than Ron's number is 3,942: Ron's number is 2,942. Shows: the inverse.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: more and less with no exchange, saying which place changed, and the more or less table. Leave the ★★★ reasoning (Reem, Dana) until the chart method is secure. Keep the inverse: the exit ticket checks it.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>100 more than 3,904 = 4,004: hundreds and thousands changed. Shows: crossing a boundary and the 0 placeholder.</li><li>1,000 more than Rashid's number is 3,942: Rashid's number is 2,942. Shows: the inverse.</li></ul>
 <h4>Show call</h4><p>Display 7,960. “Find 100 more. Which places change, and why do we write a 0?” (8,060)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ more than ___ is ___. The ___ place changed.”</p><h4>Support</h4><p>A Th | H | T | O chart and place value counters on every table.</p>""",
 }
 L["warm_guide"] = _gd(intro='In this warm-up we practice 4 skills from before.', steps=['Read each box aloud.', 'Students do box 1 and box 2.', 'Then box 3 and box 4.', 'Check the answers together.'], point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.", tier2="Read the boxes aloud. Have a multiplication chart, base 10 blocks and a clock face.")
 for p, g in zip(L["prereq"], [
-    _gd(intro='In this problem we find the hundreds digit.', steps=['Say the places: thousands, hundreds, tens, ones.', 'Point to the hundreds.', 'Write 6.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3615}], point="Read a 4-digit number: 3,615 has 6 hundreds.", say="“How many thousands, hundreds, tens and ones in 3,615?”", ell="Point to each digit and say its place name: “thousands, hundreds, tens, ones”.", tier2="Build 3,615 with counters on a chart, place by place.", watch="Answering 600 or 36. Response: “How many hundred counters? Just count them: 6.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach and build numbers in the chart before more or less."),
+    _gd(intro='In this problem we find the hundreds digit.', steps=['Say the places: thousands, hundreds, tens, ones.', 'Point to the hundreds.', 'Write 6.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3615}], point="Read a 4-digit number: the hundreds digit of 3,615 is 6.", say="“Which digit of 3,615 is in the hundreds place?”", ell="Point to each digit and say its place name: “thousands, hundreds, tens, ones”.", tier2="Build 3,615 with counters on a chart, place by place.", watch="Answering 600 or 36. Response: “We want 1 digit. Point to the hundreds place: 6.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach and build numbers in the chart before more or less."),
     _gd(intro='In this problem we find 10 more than 132.', steps=['10 lives in the tens.', 'Add 1 ten: 3 tens become 4.', 'Write 142.'], tools=[{'k': 'pvchart', 'digits': 132}, {'k': 'numberline', 'from': 130, 'to': 145, 'jumps': [[132, 142, '+10']]}], point="10 more to 1,000 (Y3).", say="“10 more: which place changes?”", ell="Frame: “10 more than ___ is ___.”", tier2="Base 10: add one rod to 1 flat, 3 rods, 2 cubes.", watch="Writing 133 (changing the ones). Response: “10 lives in the tens place.”"),
     _gd(intro='In this problem we exchange 10 tens.', steps=['Count 10 tens: 10, 20 … 100.', '10 tens make 1 hundred.', 'Circle hundred.'], tools=[{'k': 'pvchart', 'digits': 100}, {'k': 'bundles', 'tens': 10, 'ones': 0}], point="Exchange: ten tens make one hundred.", say="“Ten tens make one…?”", ell="Teach “exchange = swap”. Gesture: hand over 10, take back 1.", tier2="Lay 10 rods next to 1 flat: they are the same size.", watch="Saying “ten” or “one thousand”. Response: “Count the rods in 10s: 10, 20 … 100.”"),
 ]): p["guide"] = g
@@ -128,14 +128,14 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro='In this problem we find 1 more than 1,239.', steps=['1 lives in the ones.', 'Add 1: 10 ones.', 'Exchange 10 ones for 1 ten.', 'Write 1,240.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 1239}], point="1 more than 1,239: 10 ones make 1 ten, so 1,240.", say="“How many ones now? Do we exchange?”", ell="Forced choice: “Does the ones place reach ten: yes or no?”",
         tier2="Give 10 one counters and 1 ten counter to swap.", watch="Writing 1,2310. Response: “Can a place hold 10? Exchange.”"),
-    _gd(intro='In this problem we find 10 less than 1,302.', steps=['10 lives in the tens: 0 tens.', 'Exchange 1 hundred for 10 tens.', 'Take 1 ten away: 9 tens.', 'Write 1,292.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 1302}], point="10 less than 1,302: no tens, so exchange 1 hundred for 10 tens first.", say="“Is Tiny right that it is impossible?”", student="“I exchange 1 hundred for 10 tens.”",
+    _gd(intro='In this problem we find 10 less than 1,302.', steps=['10 lives in the tens: 0 tens.', 'Exchange 1 hundred for 10 tens.', 'Take 1 ten away: 9 tens.', 'Write 1,292.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 1302}], point="10 less than 1,302: no tens, so exchange 1 hundred for 10 tens first.", say="“Is Jassim right that it is impossible?”", student="“I exchange 1 hundred for 10 tens.”",
         ell="Partner frame: “There are no ___, so I exchange 1 ___.”", tier2="Counters on the chart; the instructional assistant swaps the hundred for 10 tens with the student.",
         watch="Taking from the ones (1,301) or saying impossible. Response: “Exchange 1 hundred for 10 tens. Now take 1 ten.”"),
     _gd(intro='In this problem we complete a more or less table.', steps=['Read each heading.', 'Find the place that changes.', 'Add or take away 1 in that place.', 'Write the number.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3567}], point="The more or less table: one place changes for each heading.", say="“10 less: which place?”", ell="Partner A says it, partner B writes it, then swap. Read the headings together first.",
         tier2="Give a chart with counters to move for each box; do one box at a time.", watch="Mixing up more and less boxes. Response: “Blue is less, green is more. Point to the heading.”"),
-    _gd(intro='In this problem we check Tiny. 3,562 is 1,000 more than a number.', steps=['The missing number is smaller.', 'Take 1,000 away from 3,562.', 'Write 2,562.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3562}, {'k': 'numberline', 'from': 2000, 'to': 4000, 'step': 1000, 'labels': 'all', 'marks': [2562, 3562]}], point="The inverse: ___ is 1,000 more than ? Work backwards: take 1,000 away.", say="“Which number is bigger? So the missing number is 1,000 less.”",
+    _gd(intro='In this problem we check Wafa. 3,562 is 1,000 more than a number.', steps=['The missing number is smaller.', 'Take 1,000 away from 3,562.', 'Write 2,562.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3562}, {'k': 'numberline', 'from': 2000, 'to': 4000, 'step': 1000, 'labels': 'all', 'marks': [2562, 3562]}], point="The inverse: ___ is 1,000 more than ? Work backwards: take 1,000 away.", say="“Which number is bigger? So the missing number is 1,000 less.”",
         ell="Partners say: “3,562 is the bigger number. The missing number is 1,000 less.”", tier2="Build 3,562; remove one thousand counter to find the answer.",
-        watch="Tiny's 4,562 (adding instead of subtracting). Response: “If 3,562 is bigger, the other is 1,000 LESS.”"),
+        watch="Wafa's 4,562 (adding instead of subtracting). Response: “If 3,562 is bigger, the other is 1,000 LESS.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro='In this problem we read the number. Then we find 100 more.', tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 2436}], steps="1. Count each place. 2. Write the number. 3. 100 lives in the hundreds: add 1 counter there. 4. Write the new number.", tell="“Read the number first. Then change only the hundreds.”",
@@ -156,19 +156,19 @@ for p, g in zip(L["youdo"], [
     _gd(intro='In this problem we complete a more or less table for 2,906.', tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 2906}], steps="1. Read the heading. 2. Find the place (10 or 100). 3. Add or take away 1 there. 4. Write the number in the box.", tell="“Blue boxes are less. Green boxes are more. Watch for 9s and 0s.”",
         point="★★ The more or less table for 2,906.", ell="Read each heading aloud, then write.", tier2="Do the two easy boxes (10 more, 100 less) first.",
         watch="For 10 less, writing 2,996 or saying “impossible” (no tens). Response: “No tens? Exchange 1 hundred for 10 tens first: 2,896.”", reveals="Whether the student can handle both exchanges."),
-    _gd(intro='In this problem we check Rosie. Rosie says 8,1050.', tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 8950}, {'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 9050}], steps="1. Build 8,950. 2. Add 1 hundred: 10 hundreds. 3. Exchange for 1 thousand. 4. Write the number with 4 digits.", tell="“A 4-digit number has only 4 digits. Is 8,1050 a real number?”",
-        point="★★★ Spot the error: 8,1050 is not a number; 10 hundreds make 1 thousand.", student="“Rosie is wrong. Ten hundreds is one thousand, so it is 9,050.”",
-        ell="Frame: “Rosie is wrong because ___.”", tier2="Build 8,950 with counters and add one hundred.", watch="Agreeing with Rosie. Response: “Can one place hold 10?”",
+    _gd(intro='In this problem we check Reem. Reem says 8,1050.', tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 8950}, {'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 9050}], steps="1. Build 8,950. 2. Add 1 hundred: 10 hundreds. 3. Exchange for 1 thousand. 4. Write the number with 4 digits.", tell="“A 4-digit number has only 4 digits. Is 8,1050 a real number?”",
+        point="★★★ Spot the error: 8,1050 is not a number; 10 hundreds make 1 thousand.", student="“Reem is wrong. Ten hundreds is one thousand, so it is 9,050.”",
+        ell="Frame: “Reem is wrong because ___.”", tier2="Build 8,950 with counters and add one hundred.", watch="Agreeing with Reem. Response: “Can one place hold 10?”",
         reveals="Understands exchange, not just a rule."),
-    _gd(intro='In this problem Dora adds 1 counter to 1,314.', tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 1314}], steps="1. Add a 1,000 counter: write the number. 2. Do the same for 100, 10 and 1. 3. Circle the numbers you made.", tell="“One counter changes one place only.”",
-        point="★★★ One more counter in any place: 1,000, 100, 10 or 1 more.", ell="Frame: “If Dora adds a ___ counter, Dora makes ___.”", tier2="Give 1,314 in counters and one spare counter to place.",
+    _gd(intro='In this problem Dana adds 1 counter to 1,314.', tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 1314}], steps="1. Add a 1,000 counter: write the number. 2. Do the same for 100, 10 and 1. 3. Circle the numbers you made.", tell="“One counter changes one place only.”",
+        point="★★★ One more counter in any place: 1,000, 100, 10 or 1 more.", ell="Frame: “If Dana adds a ___ counter, Dana makes ___.”", tier2="Give 1,314 in counters and one spare counter to place.",
         watch="Circling 1,404 (two places changed). Response: “One counter changes one place.”", reveals="Can reason about all four places. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro='In this problem we find 100 more than 3,904.', steps=['100 lives in the hundreds: 9 hundreds.', 'Add 1: 10 hundreds.', 'Exchange for 1 thousand.', 'Write 4,004.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3904}], point="100 more than 3,904 is 4,004: hundreds and thousands changed.", ell="Read the question aloud; students point to the hundreds place.", tier2="Allow counters and a chart.",
         watch="Writing 3,1004. Response: “Ten hundreds is one thousand.”", reveals="Crossing a boundary and the 0 placeholder. Students who write 3,1004 need the instructional assistant pre-teach tomorrow."),
-    _gd(intro="In this problem we find Ron's number.", steps=["Ron's number is 1,000 less.", 'Take 1 thousand from 3,942.', 'Write 2,942.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3942}], point="Inverse: Ron's number is 2,942.", ell="Say: “Ron's number is the smaller number.”", tier2="Allow counters: build 3,942 and take one thousand away.",
-        watch="Writing 4,942 (adding). Response: “3,942 is bigger, so Ron's number is 1,000 less.”", reveals="Works backwards."),
+    _gd(intro="In this problem we find Rashid's number.", steps=["Rashid's number is 1,000 less.", 'Take 1 thousand from 3,942.', 'Write 2,942.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3942}], point="Inverse: Rashid's number is 2,942.", ell="Say: “Rashid's number is the smaller number.”", tier2="Allow counters: build 3,942 and take one thousand away.",
+        watch="Writing 4,942 (adding). Response: “3,942 is bigger, so Rashid's number is 1,000 less.”", reveals="Works backwards."),
 ]): p["guide"] = g
 
 # ---------- Spaced warm-up: 4 large boxes, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov).
@@ -191,7 +191,7 @@ ONE = lambda n, amt, more, res, ex=None: S(
     "Use a number line: jump " + ("on " if more else "back ") + f"{amt:,} from {n:,}.", [PV(n), PV(res)])
 _SUP = {
     "prereq": [
-        S(["Build 3,615 with counters: 3 thousands, 6 hundreds, 1 ten, 5 ones.", "Count the hundred counters: 6."], ["Write 3,615 in a Th H T O chart.", "Circle the digit under H."], "“The hundreds digit tells how many hundreds.”", "Say the places left to right first.", [PV(3615)]),
+        S(["Build 3,615 with counters: 3 thousands, 6 hundreds, 1 ten, 5 ones.", "Count the hundred counters: 6."], ["Write 3,615 in a Th H T O chart.", "Circle the digit under H."], "“Find the hundreds place. Read the digit there.”", "Say the places left to right first.", [PV(3615)]),
         ONE(132, 10, True, 142),
         S(["Count out 10 ten rods.", "Lay them next to 1 hundred flat: same size."], ["Draw 10 tens in a row.", "Ring them all: 1 hundred."], "“10 tens make 1 hundred.”", "Count in 10s to 100.", [{"k": "bundles", "tens": 10, "ones": 0}]),
     ],
@@ -224,7 +224,7 @@ _SUP = {
     ],
     "exit": [
         S(["Build 3,904. Add one hundred: 10 hundreds.", "Exchange for 1 thousand."], ["Draw the chart.", "Change the hundreds, then exchange."], "“10 hundreds make 1 thousand.”", "Exit ticket: support only after the student tries alone.", [PV(3904)]),
-        S(["Build 3,942. Take one thousand away."], ["Draw a number line. Jump back 1,000 from 3,942."], "“Ron's number is the smaller number.”", "Exit ticket: support only after the student tries alone.", [PV(3942)]),
+        S(["Build 3,942. Take one thousand away."], ["Draw a number line. Jump back 1,000 from 3,942."], "“Rashid's number is the smaller number.”", "Exit ticket: support only after the student tries alone.", [PV(3942)]),
     ],
 }
 for _sec, _ss in _SUP.items():

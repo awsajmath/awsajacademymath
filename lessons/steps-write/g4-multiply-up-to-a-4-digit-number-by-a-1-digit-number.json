@@ -1,0 +1,532 @@
+{
+ "pre-1": {
+  "goal": "We find: 10 tens = ? hundred.",
+  "steps": [
+   "Ring a group of 10 tens.",
+   "Each ring is a hundred. Count the rings.",
+   "So 10 tens = 1 hundred."
+  ],
+  "why": "10 tens fill the next column: we can exchange 10 tens for 1 hundred.",
+  "say": [
+   "Ring 10 tens.",
+   "10 tens = 1 hundred."
+  ],
+  "answer": "10 tens = 1 hundred."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "ido-0": {
+  "goal": "We find: 4,232 × 2. 2 rows of 4,232. No exchange.",
+  "steps": [
+   "Ones: 2 × 2 = 4.",
+   "Tens: 3 × 2 = 6.",
+   "Hundreds: 2 × 2 = 4.",
+   "Thousands: 4 × 2 = 8.",
+   "So 4,232 × 2 = 8,464."
+  ],
+  "why": "Each column doubles: 8 thousands, 4 hundreds, 6 tens, 4 ones.",
+  "say": [
+   "8 thousands, 4 hundreds.",
+   "6 tens, 4 ones.",
+   "4,232 × 2 = 8,464."
+  ],
+  "answer": "4,232 × 2 = 8,464."
+ },
+ "wedo-1": {
+  "goal": "We find: 2,213 × 3. 3 rows of 2,213.",
+  "steps": [
+   "Ones: 3 × 3 = 9.",
+   "Tens: 1 × 3 = 3.",
+   "Hundreds: 2 × 3 = 6. Thousands: 2 × 3 = 6.",
+   "So 9 ones, 3 tens, 6 hundreds, 6 thousands. 2,213 × 3 = 6,639."
+  ],
+  "why": "Each column has 3 times as many counters, with no exchange.",
+  "say": [
+   "9 ones, 3 tens.",
+   "6 hundreds, 6 thousands.",
+   "2,213 × 3 = 6,639."
+  ],
+  "answer": "9 ones, 3 tens, 6 hundreds, 6 thousands. 2,213 × 3 = 6,639."
+ },
+ "warm-2": {
+  "goal": "We find: 34,605 in parts by place.",
+  "steps": [
+   "Write 34,605 in a place value chart.",
+   "3 ten thousands is 30,000. 4 thousands is 4,000.",
+   "6 hundreds is 600. 5 ones is 5.",
+   "The tens digit is 0: it gets no part.",
+   "So 34,605 = 30,000 + 4,000 + 600 + 5."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 34,605.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "34,605 = 30,000 + 4,000 + 600 + 5."
+ },
+ "exit-0": {
+  "goal": "We find: 1,430 × 6 = .",
+  "steps": [
+   "Write 1,430 with 6 under the ones.",
+   "Ones: 0 × 6 = 0. Write 0.",
+   "Tens: 3 × 6 = 18. Write 8, exchange 1 hundred.",
+   "Hundreds: 4 × 6 = 24. 24 + 1 = 25. Write 5, exchange 2.",
+   "Thousands: 1 × 6 = 6. Then add the 2: 6 + 2.",
+   "So the thousands are 8. 1,430 × 6 = 8,580."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "1,430 × 6 = 8,580."
+  ],
+  "answer": "1,430 × 6 = 8,580.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "????", "carry": {}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "???0", "hi": [0], "carry": {}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "??80", "hi": [1], "carry": {"2": "1"}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "?580", "hi": [2], "carry": {"2": "1", "3": "2"}}, [{"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "?580", "hi": [3], "carry": {"2": "1", "3": "2"}}, {"k": "eq", "rows": ["6 + 2 = ?"]}], {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "8580", "carry": {"2": "1", "3": "2"}}]
+ },
+ "pre-0": {
+  "goal": "We find: 243 × 3 = .",
+  "steps": [
+   "Write 243 with 3 under the ones.",
+   "Ones: 3 × 3 = 9.",
+   "Tens: 4 × 3 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 2 × 3 = 6. 6 + 1 = 7.",
+   "So 243 × 3 = 729."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "243 × 3 = 729."
+  ],
+  "answer": "243 × 3 = 729."
+ },
+ "warm-1": {
+  "goal": "We find: 56 × 3 = .",
+  "steps": [
+   "Write 56 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 5 × 3 = 15. 15 + 1 = 16.",
+   "So 56 × 3 = 168."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "56 × 3 = 168."
+  ],
+  "answer": "56 × 3 = 168."
+ },
+ "wedo-0": {
+  "goal": "We find: 2,420 × 4 = .",
+  "steps": [
+   "Write 2,420 with 4 under the ones.",
+   "Ones: 0 × 4 = 0. Write 0.",
+   "Tens: 2 × 4 = 8.",
+   "Hundreds: 4 × 4 = 16. Write 6, exchange 1 thousand.",
+   "Thousands: 2 × 4 = 8. 8 + 1 = 9.",
+   "So 2,420 × 4 = 9,680."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "2,420 × 4 = 9,680."
+  ],
+  "answer": "2,420 × 4 = 9,680."
+ },
+ "wedo-3": {
+  "goal": "We find: 5,193 × 4 = .",
+  "steps": [
+   "Write 5,193 with 4 under the ones.",
+   "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",
+   "Tens: 9 × 4 = 36. 36 + 1 = 37. Write 7, exchange 3.",
+   "Hundreds: 1 × 4 = 4. 4 + 3 = 7.",
+   "Thousands: 5 × 4 = 20.",
+   "So 5,193 × 4 = 20,772."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "5,193 × 4 = 20,772."
+  ],
+  "answer": "5,193 × 4 = 20,772."
+ },
+ "youdo-0": {
+  "goal": "We find: 3,126 × 3 = .",
+  "steps": [
+   "Write 3,126 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 2 × 3 = 6. 6 + 1 = 7.",
+   "Hundreds: 1 × 3 = 3.",
+   "Thousands: 3 × 3 = 9.",
+   "So 3,126 × 3 = 9,378."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "3,126 × 3 = 9,378."
+  ],
+  "answer": "3,126 × 3 = 9,378.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 1,502 × 5 = .",
+  "steps": [
+   "Write 1,502 with 5 under the ones.",
+   "Ones: 2 × 5 = 10. Write 0, exchange 1 ten.",
+   "Tens: 0 × 5 = 0. 0 + 1 = 1.",
+   "Hundreds: 5 × 5 = 25. Write 5, exchange 2 thousands.",
+   "Thousands: 1 × 5 = 5. 5 + 2 = 7.",
+   "So 1,502 × 5 = 7,510."
+  ],
+  "why": "We multiply each place by 5, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 5.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "1,502 × 5 = 7,510."
+  ],
+  "answer": "1,502 × 5 = 7,510.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 872 × 6 = .",
+  "steps": [
+   "Write 872 with 6 under the ones.",
+   "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",
+   "Tens: 7 × 6 = 42. 42 + 1 = 43. Write 3, exchange 4.",
+   "Hundreds: 8 × 6 = 48. 48 + 4 = 52.",
+   "So 872 × 6 = 5,232."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "872 × 6 = 5,232."
+  ],
+  "answer": "872 × 6 = 5,232."
+ },
+ "youdo-4": {
+  "goal": "We find: 4,132 × 6 = .",
+  "steps": [
+   "Write 4,132 with 6 under the ones.",
+   "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",
+   "Tens: 3 × 6 = 18. 18 + 1 = 19. Write 9, exchange 1.",
+   "Hundreds: 1 × 6 = 6. 6 + 1 = 7.",
+   "Thousands: 4 × 6 = 24.",
+   "So 4,132 × 6 = 24,792."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "4,132 × 6 = 24,792."
+  ],
+  "answer": "4,132 × 6 = 24,792."
+ },
+ "youdo-5": {
+  "goal": "We find: how many people come to 4 full matches of 2,214.",
+  "steps": [
+   "The story is 2,214 × 4. Write 4 under the ones.",
+   "Ones: 4 × 4 = 16. Write 6, exchange 1 ten.",
+   "Tens: 1 × 4 = 4. 4 + 1 = 5.",
+   "Hundreds: 2 × 4 = 8.",
+   "Thousands: 2 × 4 = 8.",
+   "So 8,856 people come in all."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "2,214 × 4 = 8,856."
+  ],
+  "answer": "2,214 × 4 = 8,856. 8,856 people come in all."
+ },
+ "warm-3": {
+  "goal": "We find: 526 + 318.",
+  "steps": [
+   "Write 526 and 318 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 2 + 1 + the exchanged 1 = 4. Write 4.",
+   "Hundreds: 5 + 3 = 8. Write 8.",
+   "So 526 + 318 = 844."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "526 + 318 = 844."
+  ],
+  "answer": "526 + 318 = 844."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 200.",
+  "steps": [
+   "200 is 2 hundreds.",
+   "4 × 2 = 8, and 4 × 2 hundreds = 8 hundreds.",
+   "So 4 × 200 = 800."
+  ],
+  "why": "We multiply the 2. The size stays hundreds.",
+  "say": [
+   "200 is 2 hundreds.",
+   "4 × 2 hundreds is 8 hundreds."
+  ],
+  "answer": "4 × 200 = 800.",
+  "pic": {
+   "fp": "yjdmj4",
+   "see": [
+    ["Draw 4 rows. Put 2 hundreds in each row.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}]}],
+    ["Count the hundreds: 4 × 2 hundreds = 8 hundreds.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}], "hl": ["H"]}, {"k": "eq", "rows": ["4 × 2 hundreds = 8 hundreds"]}]],
+    ["So write how much 8 hundreds are worth.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}], "hl": ["H"]}, {"k": "eq", "rows": ["8 hundreds = ?"]}]]
+   ]
+  },
+  "fill": ["800"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1,432 × 4 = 416,128 true?",
+  "steps": [
+   "Estimate: 4 × 1,400 = 5,600.",
+   "416,128 is far from 5,600. It is much too big.",
+   "Multiply each part by 4: 4,000, 1,600, 120 and 8.",
+   "Dalal wrote 4, 16, 12, 8. Each column can hold only 1 digit.",
+   "So 4,000 + 1,600 + 120 + 8 = 5,728. Circle False."
+  ],
+  "why": "Each column holds only 1 digit. Dalal wrote 2 digits in 2 of the columns.",
+  "say": [
+   "The answer must be near 5,600.",
+   "Each column holds 1 digit.",
+   "It is false."
+  ],
+  "answer": "False. Dalal did not exchange. 1,432 × 4 = 5,728.",
+  "pic": {
+   "fp": "1f47vr8",
+   "make": [
+    ["Make 1,432 with counters 4 times, one row for each group.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 4, "T": 3, "O": 2}, {"Th": 1, "H": 4, "T": 3, "O": 2}, {"Th": 1, "H": 4, "T": 3, "O": 2}, {"Th": 1, "H": 4, "T": 3, "O": 2}]}],
+    ["Push the rows together. Two columns have more than 9 counters: the tens and the hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 16, "T": 12, "O": 8}], "hl": ["H", "T"]}],
+    ["Exchange 10 tens for 1 hundred. The new counter has a gold ring.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 17, "T": 2, "O": 8}], "add": {"H": 1}}],
+    ["Now exchange 10 hundreds for 1 thousand. Read the chart. Does it say 416,128?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 17, "T": 2, "O": 8}], "hl": ["Th", "H"]}]
+   ],
+   "see": [
+    ["Estimate first. 1,432 is about 1,400. 4 × 1,400 = 5,600.", {"k": "bar", "rows": [{"top": "about 5,600", "n": [4, 1400, "1,400"]}]}],
+    ["Put 5,600 and Dalal's 416,128 on a number line. Are they close?", {"k": "line", "lo": 0, "hi": 500000, "step": 100000, "pts": [[5600, "5,600", "g"], [416128, "416,128", "r"]]}],
+    ["Multiply each part by 4. These are the true parts.", {"k": "area", "w": [1000, 400, 30, 2], "h": [4], "cells": [["4,000", "1,600", "120", "8"]]}],
+    ["Dalal wrote 4, 16, 12, 8 side by side. But each column can hold only 1 digit.", {"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["1,432", "1", "4", "3", "2"], ["× 4", "4", "16", "12", "8"]], "first": true, "ring": [[1, 2], [1, 3]]}],
+    ["So add the true parts. Then circle True or False.", [{"k": "area", "w": [1000, 400, 30, 2], "h": [4], "cells": [["4,000", "1,600", "120", "8"]]}, {"k": "eq", "rows": ["4,000 + 1,600 + 120 + 8 = ?"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "fill": ["5,728"]
+ },
+ "youdo-2": {
+  "goal": "We find: the closest estimate for 4,812 × 2.",
+  "steps": [
+   "Round 4,812 to the nearest thousand: 5,000.",
+   "Multiply the rounded number: 5,000 × 2.",
+   "So 5,000 × 2 = 10,000. Circle b) 10,000."
+  ],
+  "why": "A round number near 4,812 is easy to multiply and gives a close answer.",
+  "say": [
+   "4,812 is about 5,000.",
+   "2 groups of 5,000."
+  ],
+  "answer": "b) 10,000 is the closest.",
+  "pic": {
+   "fp": "wrqjz5",
+   "make": [
+    ["Make a floor number line from 4,000 to 5,000. Put a counter at 4,812.", {"k": "line", "lo": 3900, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "pts": [[4812, "4,812", "r"]]}],
+    ["Walk from the counter to the nearest thousand. It is 5,000.", {"+": 1, "ring": [5000], "jumps": [[4812, 5000, ""]], "pts": [[4812, null, "r"]]}],
+    ["Make 5,000 two times with thousand counters. How many thousands do you see?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}, {"Th": 5}]}]
+   ],
+   "see": [
+    ["4,812 × 2 is 2 bars of 4,812.", {"k": "bar", "rows": [{"top": "?", "n": [2, 4812, "4,812"]}]}],
+    ["4,812 is past halfway, 4,500. Round it up to 5,000.", {"k": "line", "lo": 3900, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "half": 4500, "ring": [5000], "pts": [[4812, "4,812", "r"]]}],
+    ["Now draw 2 bars of 5,000. This is almost the same size and easy to add.", {"k": "bar", "rows": [{"top": "?", "n": [2, 5000, "5,000"]}]}],
+    ["So circle the number closest to 2 groups of 5,000.", {"k": "cards", "items": ["a) 800", "b) 10,000", "c) 100,000"], "w": 3}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the change from QR 5,000.",
+  "steps": [
+   "Find the cost: 1,265 × 3 = 3,795.",
+   "Take the cost away from the money paid.",
+   "So 5,000 − 3,795 = 1,205. The change is QR 1,205."
+  ],
+  "why": "The cost and the change together make QR 5,000.",
+  "say": [
+   "First find the cost.",
+   "Then take it from 5,000."
+  ],
+  "answer": "The change is QR 1,205.",
+  "pic": {
+   "fp": "fmdf0c",
+   "make": [
+    ["Take QR 1,265 in notes. This is 1 printer.", {"k": "money", "items": ["QR 500", "QR 500", "QR 200", "QR 50", "QR 10", "QR 5"]}],
+    ["Make 3 groups like this, one for each printer. Together they are QR 3,795.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "QR 1,265", "names": ["printer 1", "printer 2", "printer 3"]}],
+    ["The school pays QR 5,000. Count up from 3,795. Take notes for each jump.", {"k": "open", "stops": ["3,795", "3,800", "4,000", "5,000"], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 200"], [2, 3, "+ 1,000"]]}],
+    ["Put these notes together. This is the change. How much is it?", {"k": "money", "items": ["QR 5", "QR 200", "QR 500", "QR 500"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3, QR 1,265 and QR 5,000.", {"k": "story", "nums": ["3 printers", "QR 1,265 each", "QR 5,000"], "q": "Find the change."}],
+    ["Draw one bar for QR 5,000. Mark 3 printers. The rest is the change.", {"k": "bar", "rows": [{"top": "QR 5,000", "parts": [[1265, "1,265", "o"], [1265, "1,265", "o"], [1265, "1,265", "o"], [1205, "?", "w", "d"]]}]}],
+    ["Find the cost of the 3 printers: 1,265 × 3 = 3,795.", {"k": "bar", "rows": [{"top": "QR 5,000", "parts": [[3795, "3,795", "o"], [1205, "?", "w", "d"]]}]}],
+    ["So take 3,795 away from 5,000. Write the change.", [{"k": "bar", "rows": [{"top": "QR 5,000", "parts": [[3795, "3,795", "o"], [1205, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["5,000 − 3,795 = ?"]}]]
+   ]
+  },
+  "fill": ["1,205", "1,205"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is 7,423 × 0 = 7,423 true?",
+  "steps": [
+   "7,423 × 1 is 1 group: 7,423.",
+   "7,423 × 0 is 0 groups. There is nothing to count.",
+   "So 7,423 × 0 = 0. Circle False."
+  ],
+  "why": "0 groups of any number is 0.",
+  "say": [
+   "1 group is 7,423.",
+   "0 groups is 0."
+  ],
+  "answer": "False. 0 groups of 7,423 is 0.",
+  "pic": {
+   "fp": "oldcd",
+   "make": [
+    ["Make 2 groups of 7,423 with counters. This is 7,423 × 2.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 4, "T": 2, "O": 3}, {"Th": 7, "H": 4, "T": 2, "O": 3}]}],
+    ["Take 1 group away. Now there is 1 group: 7,423 × 1 = 7,423.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 4, "T": 2, "O": 3}]}],
+    ["Take that group away too. Now there are 0 groups. How many counters are on the chart?", {"k": "pv", "cols": "Th H T O", "cnt": [{}]}]
+   ],
+   "see": [
+    ["Draw 2 groups and 1 group of 7,423.", {"k": "bar", "rows": [{"lab": "2 groups", "n": [2, 7423, "7,423"]}, {"lab": "1 group", "n": [1, 7423, "7,423"]}]}],
+    ["Rashid's answer is 7,423. That is 1 group, not 0 groups.", {"k": "bar", "rows": [{"lab": "2 groups", "n": [2, 7423, "7,423", "w"]}, {"lab": "1 group", "n": [1, 7423, "7,423"]}]}],
+    ["Go down the table. Each time there is 1 group less: take away 7,423.", {"k": "tab", "head": ["groups", "total"], "rows": [["3", "22,269"], ["2", "14,846"], ["1", "7,423"], ["0", "?"]], "side": [[0, 1, "− 7,423"], [1, 2, "− 7,423"]], "hr": [2]}],
+    ["So take away the last group. Write what is left. Then circle True or False.", {"k": "tab", "head": ["groups", "total"], "rows": [["3", "22,269"], ["2", "14,846"], ["1", "7,423"], ["0", "?"]], "side": [[0, 1, "− 7,423"], [1, 2, "− 7,423"], [2, 3, "− 7,423"]], "hr": [3]}]
+   ]
+  },
+  "fill": ["0"]
+ },
+ "ido-1": {
+  "goal": "We find: 2,114 × 3.",
+  "steps": [
+   "Ones: 4 × 3 = 12. Write 2, exchange 10 ones for 1 ten.",
+   "Tens: 1 × 3 = 3. Then 3 + 1 = 4.",
+   "Hundreds: 1 × 3 = 3.",
+   "Thousands: 2 × 3 = 6.",
+   "So 2,114 × 3 = 6,342."
+  ],
+  "why": "We multiply every place by 3. 10 ones make 1 ten.",
+  "say": [
+   "Start with the ones.",
+   "12 ones: exchange 10.",
+   "Add the new ten."
+  ],
+  "answer": "2,114 × 3 = 6,342.",
+  "pic": {
+   "fp": "kwgulm",
+   "make": [
+    ["Make 2,114 with counters. Make it 3 times.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 1, "T": 1, "O": 4}, {"Th": 2, "H": 1, "T": 1, "O": 4}, {"Th": 2, "H": 1, "T": 1, "O": 4}]}],
+    ["Push the ones together. 3 groups of 4 ones = ? ones", {"+": 1, "hl": ["O"]}],
+    ["There are 12 ones. Exchange 10 ones for 1 ten. How many ones are left?", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 12}], "gone": {"O": 10}}],
+    ["2 ones are left. Put the new ten with the 3 tens. How many tens now?", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 2}], "add": {"T": 1}}],
+    ["There are 4 tens. Now count the hundreds and the thousands. Read the number.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 1, "T": 4, "O": 2}, {"Th": 2, "H": 1}, {"Th": 2, "H": 1}], "hl": ["Th", "H"]}]
+   ],
+   "see": [
+    ["Look at the chart. 2,114 is on top. We multiply every digit by 3.", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 175.5, 175, 57, 62, "w"], ["fill", 235.5, 175, 57, 62, "w"], ["fill", 175.5, 241, 57, 27, "w"]]}],
+    ["Start with the ones. 4 × 3 = ?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 175.5, 175, 57, 62, "w"], ["fill", 235.5, 175, 57, 62, "w"], ["fill", 175.5, 241, 57, 27, "w"], ["ring", 236, 6, 56, 162], ["t", 264, 206, "?", "r", 34]]}],
+    ["4 × 3 = 12. Write 2 ones. Exchange 10 ones for 1 ten.", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 175.5, 175, 57, 62, "w"], ["ring", 236, 175, 56, 60], ["ring", 176, 241, 56, 27]]}],
+    ["Now the tens. Find 1 × 3, then add the 1 new ten. How many tens?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 175.5, 175, 57, 62, "w"], ["ring", 176, 6, 56, 162], ["t", 204, 206, "?", "r", 34]]}],
+    ["3 + 1 = 4. Write 4 tens.", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["ring", 176, 175, 56, 60]]}],
+    ["So multiply the hundreds and the thousands by 3. Write the whole number.", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["ring", 56, 6, 116, 162], ["t", 84, 206, "?", "r", 34], ["t", 144, 206, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["6", "3"]
+ },
+ "ido-2": {
+  "goal": "We find: 3,504 × 5.",
+  "steps": [
+   "Estimate: 3,500 × 5 = 17,500.",
+   "Ones: 4 × 5 = 20. Write 0, exchange 20 ones for 2 tens.",
+   "Tens: 0 × 5 = 0. Then 0 + 2 = 2.",
+   "Hundreds: 5 × 5 = 25. Write 5, exchange 20 hundreds for 2 thousands.",
+   "Thousands: 3 × 5 = 15. Then 15 + 2 = 17.",
+   "So 3,504 × 5 = 17,520. It is close to 17,500."
+  ],
+  "why": "We multiply every place by 5, the 0 too. Then we add the new tens and thousands.",
+  "say": [
+   "Estimate first.",
+   "Start with the ones.",
+   "Multiply the 0 too.",
+   "Add the new tens and thousands."
+  ],
+  "answer": "3,504 × 5 = 17,520.",
+  "pic": {
+   "fp": "18l6cz1",
+   "make": [
+    ["Make 3,504 with counters. The tens are empty.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 5, "O": 4}]}],
+    ["Make it 5 times. Push the ones together. 5 groups of 4 ones = ? ones", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 5, "O": 4}, {"Th": 3, "H": 5, "O": 4}, {"Th": 3, "H": 5, "O": 4}, {"Th": 3, "H": 5, "O": 4}, {"Th": 3, "H": 5, "O": 4}], "hl": ["O"]}],
+    ["There are 20 ones. Exchange them for 2 tens. No ones are left.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 20}], "gone": {"O": 20}, "add": {"T": 2}}],
+    ["Push the hundreds together: 25 hundreds. Exchange 20 of them. How many thousands do you get?", {"k": "pv", "cols": "Th H", "cnt": [{"H": 25}], "gone": {"H": 20}}],
+    ["You get 2 new thousands. Put them with 5 groups of 3 thousands. Read the number.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 5, "T": 2}, {"Th": 3}, {"Th": 3}, {"Th": 3}, {"Th": 3}, {"Th": 3}], "add": {"Th": 2}}]
+   ],
+   "see": [
+    ["Look at the chart. The estimate is 3,500 × 5 = 17,500. We multiply every digit by 5.", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 175.5, 175, 57, 62, "w"], ["fill", 235.5, 175, 57, 62, "w"], ["fill", 295.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["fill", 115.5, 241, 57, 27, "w"], ["fill", 235.5, 241, 57, 27, "w"]]}],
+    ["Start with the ones. 4 × 5 = ?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 175.5, 175, 57, 62, "w"], ["fill", 235.5, 175, 57, 62, "w"], ["fill", 295.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["fill", 115.5, 241, 57, 27, "w"], ["fill", 235.5, 241, 57, 27, "w"], ["ring", 296, 6, 56, 162], ["t", 324, 206, "?", "r", 34]]}],
+    ["4 × 5 = 20. Write 0 ones. Exchange 20 ones for 2 tens. Now the tens: 0 × 5, then add 2 = ?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 175.5, 175, 57, 62, "w"], ["fill", 235.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["fill", 115.5, 241, 57, 27, "w"], ["ring", 236, 6, 56, 162], ["t", 264, 206, "?", "r", 34]]}],
+    ["0 + 2 = 2. Write 2 tens. Now the hundreds: 5 × 5 = ?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 175.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["fill", 115.5, 241, 57, 27, "w"], ["ring", 176, 6, 56, 162], ["t", 204, 206, "?", "r", 34]]}],
+    ["5 × 5 = 25. Write 5 hundreds. Exchange 20 hundreds for 2 thousands.", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["ring", 176, 175, 56, 60], ["ring", 116, 241, 56, 27]]}],
+    ["Now the thousands: 3 × 5, then add the 2 new thousands. How many?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["ring", 116, 6, 56, 162], ["t", 144, 206, "?", "r", 34]]}],
+    ["So write the thousands. Read the whole number. Is it close to 17,500?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["t", 84, 206, "?", "r", 34], ["t", 144, 206, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["1", "7"]
+ },
+ "exit-1": {
+  "goal": "We find: an estimate, then 2,607 × 4.",
+  "steps": [
+   "Estimate first. 2,607 is close to 2,600. 2,600 × 4 = 10,400.",
+   "Now multiply. Write 2,607 with 4 under the ones.",
+   "Ones: 7 × 4 = 28. Write 8, exchange 2. Tens: 0 × 4 = 0. 0 + 2 = 2.",
+   "Hundreds: 6 × 4 = 24. Write 4, exchange 2.",
+   "So the thousands are 8 + 2 = 10. 2,607 × 4 = 10,428. It is near 10,400."
+  ],
+  "why": "The answer is near the estimate, so it makes sense.",
+  "say": [
+   "Estimate first.",
+   "Multiply each place by 4.",
+   "10,428 is near 10,400."
+  ],
+  "answer": "Estimate: 10,400. 2,607 × 4 = 10,428.",
+  "keep": [[{"k": "line", "lo": 2600, "hi": 2700, "step": 10, "lab": [2600, 2700], "pts": [[2607, "2,607", "r"]]}, {"k": "eq", "rows": ["2,600 × 4 = 10,400"]}], {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "?????", "carry": {}}, {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "???28", "hi": [0, 1], "carry": {"1": "2"}}, {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "??428", "hi": [2], "carry": {"1": "2", "3": "2"}}, [{"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "10428", "carry": {"1": "2", "3": "2"}}, {"k": "gk", "p": [["t", "near the estimate 10,400", "k", 26]]}]]
+ }
+}

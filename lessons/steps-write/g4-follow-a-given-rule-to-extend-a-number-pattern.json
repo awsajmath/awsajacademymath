@@ -1,0 +1,575 @@
+{
+ "pre-0": {
+  "goal": "We find: 15, 20, ?, ?",
+  "steps": [
+   "Count in 5s. Each jump is 5 more.",
+   "20 + 5 = 25.",
+   "25 + 5 = 30.",
+   "So 15, 20, 25, 30."
+  ],
+  "why": "Each number is 5 more than the one before.",
+  "say": [
+   "I count in 5s.",
+   "Each jump is 5 more.",
+   "15, 20, 25, 30."
+  ],
+  "answer": "The next 2 numbers are 25 and 30."
+ },
+ "youdo-6": {
+  "goal": "We find: the rule and the missing numbers.",
+  "steps": [
+   "48 − 3 = 45. The rule is subtract 3.",
+   "45 − 3 = 42.",
+   "Check: 42 − 3 = 39. 39 is in the pattern.",
+   "39 − 3 = 36.",
+   "Check: 36 − 3 = 33.",
+   "So the rule is subtract 3. The missing numbers are 42 and 36."
+  ],
+  "why": "39 to 33 is 2 jumps of 3, so the rule is subtract 3.",
+  "say": [
+   "48 to 45 is subtract 3.",
+   "39 to 33 is 2 jumps.",
+   "The rule is subtract 3.",
+   "The missing numbers are 42 and 36."
+  ],
+  "answer": "The rule is subtract 3. The missing numbers are 42 and 36."
+ },
+ "exit-1": {
+  "goal": "We find: the rule and the next number.",
+  "steps": [
+   "The numbers get smaller: 50, 46, 42, 38.",
+   "50 − 4 = 46. 46 − 4 = 42.",
+   "Check: 42 − 4 = 38. The rule is subtract 4.",
+   "38 − 4 = 34.",
+   "So the rule is subtract 4. The next number is 34."
+  ],
+  "why": "Every jump takes away 4, so after 38 comes 34.",
+  "say": [
+   "I find the rule from each jump.",
+   "The rule is subtract 4.",
+   "38 − 4 = 34."
+  ],
+  "answer": "The rule is subtract 4. The next number is 34."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 4,682 rounded to the nearest 1,000.",
+  "steps": [
+   "4,682 is between 4,000 and 5,000.",
+   "Mark halfway: 4,500.",
+   "4,682 is after halfway.",
+   "4,682 is nearer 5,000 than 4,000.",
+   "So 4,682 rounds to 5,000."
+  ],
+  "why": "4,682 is after halfway, 4,500, so it is nearer 5,000.",
+  "say": [
+   "4,682 is between 4,000 and 5,000.",
+   "It is after halfway.",
+   "4,682 rounds to 5,000."
+  ],
+  "answer": "4,682 rounds to 5,000."
+ },
+ "warm-3": {
+  "goal": "We find: quarter to 9 in digits.",
+  "steps": [
+   "Quarter to 9 is before 9 o’clock, so the hour is 8.",
+   "Quarter to is 15 minutes to. The minutes past are 60 − 15 = 45.",
+   "So quarter to 9 is 8:45."
+  ],
+  "why": "15 minutes before 9 o’clock is 45 minutes past 8. Check: 45 + 15 = 60.",
+  "say": [
+   "It is before 9 o’clock.",
+   "The hour is 8.",
+   "Quarter to 9 is 8:45."
+  ],
+  "answer": "Quarter to 9 is 8:45."
+ },
+ "pre-2": {
+  "goal": "We find: 60 − 8.",
+  "steps": [
+   "Write 60 over 8, ones under ones.",
+   "Ones: 0 is less than 8. Exchange 1 ten: 10 − 8 = 2.",
+   "Tens: 6 is now 5. Nothing to take away.",
+   "So 60 − 8 = 52."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "10 − 8 = 2.",
+   "60 − 8 = 52."
+  ],
+  "answer": "60 − 8 = 52."
+ },
+ "exit-0": {
+  "goal": "We find: the pattern that starts at 9 and adds 6.",
+  "steps": [
+   "Start at 9. It is the first number.",
+   "The rule is add 6. Each number is 6 more than the number before.",
+   "Jump + 6 from 9. Then jump + 6 again from the new number, and again.",
+   "So 9, 15, 21, 27, 33."
+  ],
+  "why": "The rule says add 6 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 9.",
+   "Add 6 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "9, 15, 21, 27, 33.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 9, "hi": 33, "step": 6, "ask": [15, 21, 27, 33], "ring": [9]}, {"k": "line", "lo": 9, "hi": 33, "step": 6, "ask": [15, 21, 27, 33], "jumps": [[9, 15, "+ 6"]]}, {"k": "line", "lo": 9, "hi": 33, "step": 6, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]], "ask": []}, [{"k": "line", "lo": 9, "hi": 33, "step": 6, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]], "ring": [15, 21, 27, 33]}, {"k": "gk", "p": [["eq", "9, {b:15}, {b:21}, {b:27}, {b:33}", 34]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the pattern that starts at 6 and adds 2.",
+  "steps": [
+   "Start at 6. The pattern has 6 numbers. 3 are missing.",
+   "The rule is add 2. Each number is 2 more than the number before.",
+   "Jump + 2 from 6. Then jump + 2 again from the new number, and again.",
+   "So 6, 8, 10, 12, 14, 16."
+  ],
+  "why": "The rule says add 2 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 6.",
+   "Add 2 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "6, 8, 10, 12, 14, 16."
+ },
+ "ido-1": {
+  "goal": "We find: the pattern that starts at 71 and subtracts 4.",
+  "steps": [
+   "Start at 71. The pattern has 5 numbers. 3 are missing.",
+   "The rule is subtract 4. Each number is 4 less than the number before.",
+   "Jump − 4 from 71. Then jump − 4 again from the new number, and again.",
+   "So 71, 67, 63, 59, 55."
+  ],
+  "why": "The rule says subtract 4 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 71.",
+   "Subtract 4 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "71, 67, 63, 59, 55.",
+  "keep": [0, 1, 2, {"k": "open", "stops": ["71", "67", "63", "59", "55"], "jumps": [[0, 1, "− 4"], [1, 2, "− 4"], [2, 3, "− 4"], [3, 4, "− 4"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [7, 1], {}], ["t", "71 − 4: 1 one is not enough", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [6, 11], {"x": [0, 4]}], ["t", "1 ten → 10 ones. Take 4 away.", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [6, 7], {}]]}, {"k": "open", "stops": ["71", "67", "?", "?", "?"], "jumps": [[0, 1, "− 4"], [1, 2, "− 4"]]}]]
+ },
+ "ido-2": {
+  "goal": "We find: the pattern that starts at 3 and multiplies by 2.",
+  "steps": [
+   "Start at 3. The pattern has 5 numbers. 2 are missing.",
+   "The rule is multiply by 2. Each number is 2 times the number before.",
+   "Jump × 2 from 3. Then jump × 2 again from the new number, and again.",
+   "So 3, 6, 12, 24, 48."
+  ],
+  "why": "The rule says multiply by 2 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 3.",
+   "Multiply by 2 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "3, 6, 12, 24, 48.",
+  "keep": [0, 1, 2, {"k": "open", "stops": ["3", "6", "12", "24", "48"], "jumps": [[0, 1, "× 2"], [1, 2, "× 2"], [2, 3, "× 2"], [3, 4, "× 2"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [0, 3], {"a": [0, 3]}], ["t", "3 and 3 more", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [0, 12], {}], ["t", "6 and 6 more: 10 ones → 1 ten", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [1, 2], {}]]}, {"k": "open", "stops": ["3", "6", "12", "?", "?"], "jumps": [[0, 1, "× 2"], [1, 2, "× 2"], [2, 3, "× 2"]]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: the pattern that starts at 18 and adds 8.",
+  "steps": [
+   "Start at 18. It is the first number.",
+   "The rule is add 8. Each number is 8 more than the number before.",
+   "Jump + 8 from 18. Then jump + 8 again from the new number, and again.",
+   "So 18, 26, 34, 42, 50, 58."
+  ],
+  "why": "The rule says add 8 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 18.",
+   "Add 8 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "18, 26, 34, 42, 50, 58.",
+  "keep": [0, 1, 2, {"k": "open", "stops": ["18", "26", "34", "42", "50", "58"], "jumps": [[0, 1, "+ 8"], [1, 2, "+ 8"], [2, 3, "+ 8"], [3, 4, "+ 8"], [4, 5, "+ 8"]]}],
+  "seePics": [{"k": "open", "stops": ["18", "?", "?", "?", "?", "?"], "jumps": []}, {"k": "open", "stops": ["18", "?", "?", "?", "?", "?"], "jumps": [[0, 1, "+ 8"]]}, {"k": "open", "stops": ["18", "?", "?", "?", "?", "?"], "jumps": [[0, 1, "+ 8"], [1, 2, "+ 8"], [2, 3, "+ 8"], [3, 4, "+ 8"], [4, 5, "+ 8"]]}, {"k": "open", "stops": ["18", "?", "?", "?", "?", "?"], "jumps": [[0, 1, "+ 8"], [1, 2, "+ 8"], [2, 3, "+ 8"], [3, 4, "+ 8"], [4, 5, "+ 8"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [1, 8], {"a": [0, 8]}], ["t", "18 and 8 more", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [2, 6], {"a": [1, 0]}], ["t", "10 ones → 1 ten", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [2, 6], {}]]}, {"k": "open", "stops": ["18", "?", "?", "?", "?", "?"], "jumps": [[0, 1, "+ 8"], [1, 2, "+ 8"]]}]]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers in the pattern.",
+  "steps": [
+   "Start at 60. The pattern has 5 numbers. 2 are missing.",
+   "The rule is subtract 10. Each number is 10 less than the number before.",
+   "Jump − 10 from 60. Then jump − 10 again from the new number, and again.",
+   "So 60, 50, 40, 30, 20. The missing numbers are 30 and 20."
+  ],
+  "why": "The rule says subtract 10 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 60.",
+   "Subtract 10 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "60, 50, 40, 30, 20. The missing numbers are 30 and 20."
+ },
+ "wedo-2": {
+  "goal": "We find: the rule and the next 2 terms.",
+  "steps": [
+   "Look at 27 and 25. The numbers go down.",
+   "Find the jump from 27 to 25.",
+   "Check the other jumps: 25 to 23, 23 to 21. A rule makes the same jump every time.",
+   "Make the same jump from 21. Then again.",
+   "So the jump is 2. The rule is subtract 2. 21 − 2 = 19. 19 − 2 = 17."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 2."
+  ],
+  "answer": "Rule: subtract 2. The next 2 terms are 19 and 17."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers in the pattern.",
+  "steps": [
+   "Start at 5. The pattern has 5 numbers. 3 are missing.",
+   "The rule is add 5. Each number is 5 more than the number before.",
+   "Jump + 5 from 5. Then jump + 5 again from the new number, and again.",
+   "So 5, 10, 15, 20, 25. The missing numbers are 15, 20 and 25."
+  ],
+  "why": "The rule says add 5 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 5.",
+   "Add 5 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "5, 10, 15, 20, 25. The missing numbers are 15, 20 and 25."
+ },
+ "youdo-10": {
+  "goal": "We find: the rule and the next 2 terms.",
+  "steps": [
+   "Look at 35 and 31. The numbers go down.",
+   "Find the jump from 35 to 31.",
+   "Check the other jumps: 31 to 27, 27 to 23. A rule makes the same jump every time.",
+   "Make the same jump from 23. Then again.",
+   "So the jump is 4. The rule is subtract 4. 23 − 4 = 19. 19 − 4 = 15."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 4."
+  ],
+  "answer": "Rule: subtract 4. The next 2 terms are 19 and 15."
+ },
+ "youdo-11": {
+  "goal": "We find: the missing numbers in the pattern.",
+  "steps": [
+   "Start at 1. The pattern has 5 numbers. 3 are missing.",
+   "The rule is multiply by 3. Each number is 3 times the number before.",
+   "Jump × 3 from 1. Then jump × 3 again from the new number, and again.",
+   "So 1, 3, 9, 27, 81. The missing numbers are 9, 27 and 81."
+  ],
+  "why": "The rule says multiply by 3 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 1.",
+   "Multiply by 3 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "1, 3, 9, 27, 81. The missing numbers are 9, 27 and 81.",
+  "keep": [0, 1, 2, {"k": "open", "stops": ["1", "3", "9", "27", "81"], "jumps": [[0, 1, "× 3"], [1, 2, "× 3"], [2, 3, "× 3"], [3, 4, "× 3"]]}],
+  "makePics": [-1, {"k": "grp", "n": 3, "each": 1, "as": "dot"}, {"k": "gk", "p": [["pvc", [10, 1], [0, 10], {}], ["t", "10 ones → 1 ten", "k", 30]]}, [{"k": "grp", "n": 3, "each": 3, "as": "dot"}, {"k": "open", "stops": ["1", "3", "?", "?", "?"], "jumps": [[0, 1, "× 3"], [1, 2, "× 3"]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers in the pattern.",
+  "steps": [
+   "Start at 12. It is the first number.",
+   "The rule is add 2. Each number is 2 more than the number before.",
+   "Jump + 2 from 12. Then jump + 2 again from the new number, and again.",
+   "So 12, 14, 16, 18, 20. The missing numbers are 14, 16, 18 and 20."
+  ],
+  "why": "The rule says add 2 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 12.",
+   "Add 2 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "12, 14, 16, 18, 20. The missing numbers are 14, 16, 18 and 20."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers in the pattern.",
+  "steps": [
+   "Start at 77. The pattern has 5 numbers. 3 are missing.",
+   "The rule is subtract 7. Each number is 7 less than the number before.",
+   "Jump − 7 from 77. Then jump − 7 again from the new number, and again.",
+   "So 77, 70, 63, 56, 49. The missing numbers are 63, 56 and 49."
+  ],
+  "why": "The rule says subtract 7 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 77.",
+   "Subtract 7 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "77, 70, 63, 56, 49. The missing numbers are 63, 56 and 49.",
+  "keep": [0, 1, 2, {"k": "open", "stops": ["77", "70", "63", "56", "49"], "jumps": [[0, 1, "− 7"], [1, 2, "− 7"], [2, 3, "− 7"], [3, 4, "− 7"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [7, 7], {"x": [0, 7]}], ["t", "77 − 7", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [6, 10], {"x": [0, 7]}], ["t", "70: 1 ten → 10 ones. Take 7 away.", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [6, 3], {}]]}, {"k": "open", "stops": ["77", "70", "?", "?", "?"], "jumps": [[0, 1, "− 7"], [1, 2, "− 7"]]}]]
+ },
+ "youdo-4": {
+  "goal": "We find: the rule and the next 2 terms.",
+  "steps": [
+   "Look at 3 and 6. The numbers go up.",
+   "Find the jump from 3 to 6.",
+   "Check the other jumps: 6 to 9, 9 to 12. A rule makes the same jump every time.",
+   "Make the same jump from 12. Then again.",
+   "So the jump is 3. The rule is add 3. 12 + 3 = 15. 15 + 3 = 18."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 3."
+  ],
+  "answer": "Rule: add 3. The next 2 terms are 15 and 18."
+ },
+ "youdo-8": {
+  "goal": "We find: the missing numbers in the pattern.",
+  "steps": [
+   "Start at 8. The pattern has 5 numbers. 3 are missing.",
+   "The rule is add 4. Each number is 4 more than the number before.",
+   "Jump + 4 from 8. Then jump + 4 again from the new number, and again.",
+   "So 8, 12, 16, 20, 24. The missing numbers are 16, 20 and 24."
+  ],
+  "why": "The rule says add 4 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 8.",
+   "Add 4 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "8, 12, 16, 20, 24. The missing numbers are 16, 20 and 24."
+ },
+ "youdo-9": {
+  "goal": "We find: the missing numbers in the pattern.",
+  "steps": [
+   "Start at 90. The pattern has 5 numbers. 3 are missing.",
+   "The rule is subtract 10. Each number is 10 less than the number before.",
+   "Jump − 10 from 90. Then jump − 10 again from the new number, and again.",
+   "So 90, 80, 70, 60, 50. The missing numbers are 70, 60 and 50."
+  ],
+  "why": "The rule says subtract 10 each time. Each new number comes from the one before.",
+  "say": [
+   "Start at 90.",
+   "Subtract 10 each time.",
+   "Use the new number each time."
+  ],
+  "answer": "90, 80, 70, 60, 50. The missing numbers are 70, 60 and 50."
+ },
+ "pre-1": {
+  "goal": "We find: 47 + 6.",
+  "steps": [
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "Start at 47. Jump 3 to 50.",
+   "Then jump 3 more.",
+   "So 47 + 6 = 53."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "47 + 6 = 53."
+  ],
+  "answer": "47 + 6 = 53.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [3] = 50", 38]]}, {"k": "gk", "p": [["pw", "6", ["3", "3"]]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 1]], "m": {"47": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "b"}}], ["eq", "{r:47} + {b:6} = [53]", 40]]}]
+ },
+ "youdo-5": {
+  "goal": "We decide: does each pattern follow its rule?",
+  "steps": [
+   "Add 5: 5 + 5 = 10, 10 + 5 = 15, 15 + 5 = 20. True.",
+   "Subtract 3: 30 − 3 = 27, but 27 − 3 = 24, not 23. False.",
+   "Multiply by 2: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Every jump must follow the rule. One wrong jump breaks the pattern.",
+  "say": [
+   "Read the rule.",
+   "Check every jump.",
+   "One wrong jump makes it False."
+  ],
+  "answer": "True, False (it must be 30, 27, 24, 21), True.",
+  "pic": {
+   "fp": "qi5iqn",
+   "make": [
+    ["Put down 4 rows of 5 cubes, one row at a time. Count all. Do you say 5, 10, 15, 20?", {"k": "arr", "r": 4, "c": 5, "as": "cube", "rcuts": [1, 2, 3]}],
+    ["Put the cards 30, 27, 23, 21 on a floor line. Stand on 30. Jump back 3 each time. Do you land on each card?", {"k": "line", "lo": 20, "hi": 31, "step": 1, "lab": [21, 23, 27, 30], "pts": [[30, ""], [27, ""], [23, ""], [21, ""]], "jumps": [[30, 27, "− 3"], [27, 24, "− 3"]]}],
+    ["Make 2 cubes. Double them, then double again, and again. Do you make 4, 8, 16?", {"k": "grp", "n": 4, "each": [2, 4, 8, 16], "as": "cube", "names": ["2", "4", "8", "16"]}]
+   ],
+   "see": [
+    ["Rule 1 is Add 5. Draw the jumps between the numbers. Is every jump + 5?", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [5, 10, 15, 20, 25, 30], "pts": [[5, ""], [10, ""], [15, ""], [20, ""]], "jumps": [[5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}],
+    ["Rule 2 is Subtract 3. Start at 30 and draw the jumps back. Is every jump − 3?", {"k": "line", "lo": 20, "hi": 31, "step": 1, "lab": 1, "pts": [[30, ""], [27, ""], [23, ""], [21, ""]], "jumps": [[30, 27, "− 3"], [27, 23, "− 4"], [23, 21, "− 2"]]}],
+    ["Rule 3 is Multiply by 2. Is each bar 2 of the bar above it?", {"k": "bar", "rows": [{"parts": [[2, "2", "o"]], "lab": "2"}, {"parts": [[2, "2", "o"], [2, "2", "o"]], "lab": "4"}, {"parts": [[4, "4", "o"], [4, "4", "o"]], "lab": "8"}, {"parts": [[8, "8", "o"], [8, "8", "o"]], "lab": "16"}]}],
+    ["So circle True when every number follows the rule. One wrong number makes it False.", {"k": "tab", "head": ["Rule", "Pattern"], "rows": [["Add 5", "5, 10, 15, 20"], ["Subtract 3", "30, 27, 23, 21"], ["Multiply by 2", "2, 4, 8, 16"]]}]
+   ],
+   "write": [
+    {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [5, 10, 15, 20, 25, 30], "pts": [[5, ""], [10, ""], [15, ""], [20, ""]], "jumps": [[5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]},
+    {"k": "line", "lo": 20, "hi": 31, "step": 1, "lab": 1, "pts": [[30, ""], [27, ""], [23, ""], [21, ""]], "jumps": [[30, 27, "− 3"], [27, 23, "− 4"], [23, 21, "− 2"]]},
+    {"k": "bar", "rows": [{"parts": [[2, "2", "o"]], "lab": "2"}, {"parts": [[2, "2", "o"], [2, "2", "o"]], "lab": "4"}, {"parts": [[4, "4", "o"], [4, "4", "o"]], "lab": "8"}, {"parts": [[8, "8", "o"], [8, "8", "o"]], "lab": "16"}]},
+    {"k": "tab", "head": ["Rule", "Pattern", "Circle"], "rows": [["Add 5", "5, 10, 15, 20", "True"], ["Subtract 3", "30, 27, 23, 21", "False"], ["Multiply by 2", "2, 4, 8, 16", "True"]], "ring": [[0, 2], [1, 2], [2, 2]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the wrong jump and the correct 4th number.",
+  "steps": [
+   "5 + 5 = 10. This jump is right.",
+   "10 + 5 = 15. This jump is right.",
+   "15 + 6 = 21. This jump is + 6, not + 5.",
+   "So circle 15 to 21. The 4th number should be 15 + 5 = 20."
+  ],
+  "why": "Every jump must follow the rule.",
+  "say": [
+   "Check every jump.",
+   "15 to 21 is add 6.",
+   "15 and 5 is 20."
+  ],
+  "answer": "The jump from 15 to 21 is + 6. The 4th number should be 20.",
+  "pic": {
+   "fp": "1enlzow",
+   "make": [
+    ["Make 5, then 10 with counters in rows of 5. Each time you add 1 row.", {"k": "gk", "p": [["row", ["col", ["t", "5", "b", 22], ["cu", [[5, "r"]], {"per": 5}]], ["col", ["t", "10", "b", 22], ["cu", [[10, "r"]], {"per": 5}]]]]}],
+    ["Add 1 row again: 15. The rule is still add 5.", {"k": "gk", "p": [["row", ["col", ["t", "5", "b", 22], ["cu", [[5, "r"]], {"per": 5}]], ["col", ["t", "10", "b", 22], ["cu", [[10, "r"]], {"per": 5}]], ["col", ["t", "15", "b", 22], ["cu", [[15, "r"]], {"per": 5}]]]]}],
+    ["Now make Wafa's 21. Look at the rows. Did Wafa add 1 row of 5?", {"k": "gk", "p": [["row", ["col", ["t", "15", "b", 22], ["cu", [[15, "r"]], {"per": 5}]], ["col", ["t", "21", "b", 22], ["cu", [[20, "r"], [1, "b"]], {"per": 5}]]]]}]
+   ],
+   "see": [
+    ["Look at Wafa's numbers: 5, 10, 15, 21. The rule is add 5.", {"k": "own", "marks": []}],
+    ["Check jump 1: 5 + 5 = 10. Check jump 2: 10 + 5 = 15.", [{"k": "own", "marks": [["ring", 40, 0, 172, 54]], "crop": [-4, -8, 346, 134], "h": 140}, {"k": "line", "lo": 5, "hi": 22, "step": 1, "jumps": [[5, 10, "+ 5"], [10, 15, "+ 5"]], "lab": [5, 10, 15], "ask": []}]],
+    ["Check jump 3 from 15 to 21. Count the marks. How big is this jump?", [{"k": "own", "marks": [["ring", 212, 0, 86, 54]], "crop": [-4, -8, 346, 134], "h": 140}, {"k": "line", "lo": 5, "hi": 22, "step": 1, "jumps": [[5, 10, "+ 5"], [10, 15, "+ 5"], [15, 21, "?"]], "lab": [5, 10, 15, 21], "ask": []}]],
+    ["So circle the jump that is not + 5. Then write what the 4th number should be.", [{"k": "cards", "items": ["5 to 10", "10 to 15", "15 to 21"], "w": 3}, {"k": "eq", "rows": ["15 + 5 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the 4th number in the pattern.",
+  "steps": [
+   "The 1st number is 40. The 2nd is 38.",
+   "The 3rd number is 38 − 2 = 36.",
+   "So the 4th number is 36 − 2 = 34. Circle a) 34."
+  ],
+  "why": "Do the rule one time for each new number.",
+  "say": [
+   "40, 38, 36.",
+   "Subtract 2 again.",
+   "The 4th number is 34."
+  ],
+  "answer": "a) 34. The pattern is 40, 38, 36, 34.",
+  "pic": {
+   "fp": "1ul3sd4",
+   "make": [
+    ["Put a counter on 40. Go back 2. Land on 38.", {"k": "gk", "p": [["hs", 21, 40, {"m": {"40": "r", "38": "r"}, "a": [[40, 38]]}]]}],
+    ["Go back 2 again. 38 − 2 = ?", {"k": "gk", "p": [["hs", 21, 40, {"m": {"40": "r", "38": "r", "36": "?"}, "a": [[38, 36]]}]]}],
+    ["38 − 2 = 36. Put a counter on 36. This is the 3rd number.", {"k": "gk", "p": [["hs", 21, 40, {"m": {"40": "r", "38": "r", "36": "r"}, "a": [[38, 36]]}]]}],
+    ["Go back 2 one more time. Read the number under the counter.", {"k": "gk", "p": [["hs", 21, 40, {"m": {"40": "r", "38": "r", "36": "r", "34": "?"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 40 and 38. Each jump is − 2. 2 boxes are empty.", {"k": "own", "marks": [["ring", 173, 49, 78, 70], ["ring", 259, 49, 78, 70]], "crop": [-4, 0, 346, 124]}],
+    ["Name the boxes: 1st, 2nd, 3rd, 4th. We need the number in the 4th box.", {"k": "own", "marks": [["ring", 259, 49, 78, 70], ["t", 40, 136, "1st", "b", 20], ["t", 126, 136, "2nd", "b", 20], ["t", 212, 136, "3rd", "b", 20], ["t", 298, 136, "4th", "b", 20]], "crop": [-4, 0, 346, 156]}],
+    ["Subtract 2 from 38 to find the 3rd number. 38 − 2 = ?", [{"k": "own", "marks": [["t", 40, 136, "1st", "b", 20], ["t", 126, 136, "2nd", "b", 20], ["t", 212, 136, "3rd", "b", 20], ["t", 298, 136, "4th", "b", 20], ["t", 212, 84, "?", "b", 34]], "crop": [-4, 0, 346, 156], "h": 170}, {"k": "line", "lo": 33, "hi": 41, "step": 1, "jumps": [[40, 38, "− 2"], [38, 36, "− 2"]], "lab": [38, 40], "ask": [36]}]],
+    ["38 − 2 = 36. Write 36 in the 3rd box.", [{"k": "own", "marks": [["t", 40, 136, "1st", "b", 20], ["t", 126, 136, "2nd", "b", 20], ["t", 212, 136, "3rd", "b", 20], ["t", 298, 136, "4th", "b", 20], ["t", 212, 84, "36", "b", 34]], "crop": [-4, 0, 346, 156], "h": 170}, {"k": "line", "lo": 33, "hi": 41, "step": 1, "jumps": [[40, 38, "− 2"], [38, 36, "− 2"]], "lab": [36, 38, 40], "ask": []}]],
+    ["So subtract 2 one more time. Circle the 4th number.", [{"k": "own", "marks": [["ring", 259, 49, 78, 70], ["t", 40, 136, "1st", "b", 20], ["t", 126, 136, "2nd", "b", 20], ["t", 212, 136, "3rd", "b", 20], ["t", 298, 136, "4th", "b", 20], ["t", 212, 84, "36", "b", 34], ["t", 298, 84, "?", "r", 34]], "crop": [-4, 0, 346, 156], "h": 170}, {"k": "cards", "items": ["a) 34", "b) 32", "c) 36", "d) 30"], "w": 4}]]
+   ]
+  },
+  "fill": ["34"]
+ },
+ "youdo-7": {
+  "goal": "We decide: will 30 be in the pattern?",
+  "steps": [
+   "Go on: 11 + 4 = 15, 19, 23, 27.",
+   "27 + 4 = 31.",
+   "30 is between 27 and 31.",
+   "So the answer is No. The pattern jumps from 27 to 31."
+  ],
+  "why": "Each number is 4 more. The jump goes over 30.",
+  "say": [
+   "7, 11, 15, 19, 23, 27, 31.",
+   "30 is not there."
+  ],
+  "answer": "No. The pattern is 7, 11, 15, 19, 23, 27, 31. It jumps from 27 to 31.",
+  "pic": {
+   "fp": "a1jal3",
+   "make": [
+    ["Put a counter on 7. Jump + 4. Land on 11.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "11": "r"}, "a": []}]]}],
+    ["Jump + 4 four more times: 15, 19, 23, 27. Put a counter on each number.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "11": "r", "15": "r", "19": "r", "23": "r", "27": "r"}, "a": []}]]}],
+    ["Find 30, the yellow number. Jump + 4 from 27. Do you land on 30?", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "11": "r", "15": "r", "19": "r", "23": "r", "27": "r", "30": "y"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 7 and 11. Each jump is + 4. 4 boxes are empty.", {"k": "own", "marks": [["ring", 153, 49, 68, 70], ["ring", 229, 49, 68, 70], ["ring", 305, 49, 68, 70], ["ring", 381, 49, 68, 70]], "crop": [-4, 0, 458, 124]}],
+    ["Jump + 4 from 11 four times. Write each number in a box.", [{"k": "own", "marks": [["ring", 153, 49, 68, 70], ["ring", 229, 49, 68, 70], ["ring", 305, 49, 68, 70], ["ring", 381, 49, 68, 70]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 7, "hi": 29, "step": 1, "jumps": [[7, 11, "+ 4"], [11, 15, "+ 4"], [15, 19, "+ 4"], [19, 23, "+ 4"], [23, 27, "+ 4"]], "lab": [7, 11], "ask": [15, 19, 23, 27]}]],
+    ["The last box is 27. Jump + 4 again. Look at 30 on the line. Do you land on it?", [{"k": "own", "marks": [["t", 187, 84, "15", "b", 34], ["t", 263, 84, "19", "b", 34], ["t", 339, 84, "23", "b", 34], ["t", 415, 84, "27", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 23, "hi": 33, "step": 1, "jumps": [[23, 27, "+ 4"], [27, 31, "+ 4"]], "lab": [23, 27, 30], "ask": [], "ring": [30]}]],
+    ["So decide: will 30 be in the pattern? Circle Yes or No. Say why.", [{"k": "own", "marks": [["t", 187, 84, "15", "b", 34], ["t", 263, 84, "19", "b", 34], ["t", 339, 84, "23", "b", 34], ["t", 415, 84, "27", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 153, 49, 68, 70], ["ring", 229, 49, 68, 70], ["ring", 305, 49, 68, 70], ["ring", 381, 49, 68, 70]], "crop": [-4, 0, 458, 124]},
+    [{"k": "own", "marks": [["t", 187, 84, "15", "b", 34], ["t", 263, 84, "19", "b", 34], ["t", 339, 84, "23", "b", 34], ["t", 415, 84, "27", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 23, "hi": 33, "step": 1, "jumps": [[23, 27, "+ 4"], [27, 31, "+ 4"]], "lab": [23, 27, 30], "ask": [], "ring": [30]}],
+    [{"k": "own", "marks": [["t", 187, 84, "15", "b", 34], ["t", 263, 84, "19", "b", 34], ["t", 339, 84, "23", "b", 34], ["t", 415, 84, "27", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 23, "hi": 33, "step": 1, "jumps": [[23, 27, "+ 4"], [27, 31, "+ 4"]], "lab": [23, 27, 30], "ask": [], "ring": [30]}],
+    [{"k": "own", "marks": [["t", 187, 84, "15", "b", 34], ["t", 263, 84, "19", "b", 34], ["t", 339, 84, "23", "b", 34], ["t", 415, 84, "27", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 23, "hi": 33, "step": 1, "jumps": [[23, 27, "+ 4"], [27, 31, "+ 4"]], "lab": [23, 27, 30, 31], "ring": [30], "pts": [[27, "27", "b"], [31, "31", "b"]]}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
+   ]
+  }
+ },
+ "youdo-12": {
+  "goal": "We decide: will Omar have exactly QR 40?",
+  "steps": [
+   "Go on: 12 + 6 = 18, 24, 30, 36.",
+   "The next week: 36 + 6 = 42.",
+   "40 is between 36 and 42.",
+   "So the answer is No. The money jumps from QR 36 to QR 42."
+  ],
+  "why": "The money goes up by QR 6 each week. The jump goes over 40.",
+  "say": [
+   "6, 12, 18, 24, 30, 36, 42.",
+   "40 is not there."
+  ],
+  "answer": "No. The money goes QR 6, 12, 18, 24, 30, 36, 42. It jumps from QR 36 to QR 42.",
+  "pic": {
+   "fp": "1ttk9t",
+   "make": [
+    ["Put down QR 6: one QR 5 note and one QR 1 note.", {"k": "money", "items": ["QR 5", "QR 1"]}],
+    ["Add QR 6 for week 1. Now there is QR 12.", {"k": "money", "items": ["QR 5", "QR 1", "QR 5", "QR 1"]}],
+    ["Add QR 6 each week for 4 more weeks. Now there is QR 36. Add QR 6 again. Is it QR 40?", {"k": "money", "items": ["QR 5", "QR 1", "QR 5", "QR 1", "QR 5", "QR 1", "QR 5", "QR 1", "QR 5", "QR 1", "QR 5", "QR 1"]}]
+   ],
+   "see": [
+    ["Read the story two times. Point to QR 6 and QR 12. Each jump is one week.", {"k": "own", "marks": [["ring", 1, 49, 68, 70], ["ring", 77, 49, 68, 70]], "crop": [-4, 0, 458, 124]}],
+    ["Jump + 6 from 12 four times. Write each number in a box.", [{"k": "own", "marks": [["ring", 153, 49, 68, 70], ["ring", 229, 49, 68, 70], ["ring", 305, 49, 68, 70], ["ring", 381, 49, 68, 70]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 0, "hi": 38, "step": 2, "jumps": [[6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"], [24, 30, "+ 6"], [30, 36, "+ 6"]], "lab": [0, 6, 12], "ask": [18, 24, 30, 36]}]],
+    ["The last box is QR 36. Add QR 6 again. Look at 40 on the line. Do you land on it?", [{"k": "own", "marks": [["t", 187, 84, "18", "b", 34], ["t", 263, 84, "24", "b", 34], ["t", 339, 84, "30", "b", 34], ["t", 415, 84, "36", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 30, "hi": 44, "step": 1, "jumps": [[30, 36, "QR 6"], [36, 42, "QR 6"]], "lab": [30, 36, 40], "ask": [], "ring": [40]}]],
+    ["So decide: will Omar have exactly QR 40? Circle Yes or No. Say why.", [{"k": "own", "marks": [["t", 187, 84, "18", "b", 34], ["t", 263, 84, "24", "b", 34], ["t", 339, 84, "30", "b", 34], ["t", 415, 84, "36", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 1, 49, 68, 70], ["ring", 77, 49, 68, 70]], "crop": [-4, 0, 458, 124]},
+    [{"k": "own", "marks": [["t", 187, 84, "18", "b", 34], ["t", 263, 84, "24", "b", 34], ["t", 339, 84, "30", "b", 34], ["t", 415, 84, "36", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 30, "hi": 44, "step": 1, "jumps": [[30, 36, "QR 6"], [36, 42, "QR 6"]], "lab": [30, 36, 40], "ask": [], "ring": [40]}],
+    [{"k": "own", "marks": [["t", 187, 84, "18", "b", 34], ["t", 263, 84, "24", "b", 34], ["t", 339, 84, "30", "b", 34], ["t", 415, 84, "36", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 30, "hi": 44, "step": 1, "jumps": [[30, 36, "QR 6"], [36, 42, "QR 6"]], "lab": [30, 36, 40], "ask": [], "ring": [40]}],
+    [{"k": "own", "marks": [["t", 187, 84, "18", "b", 34], ["t", 263, 84, "24", "b", 34], ["t", 339, 84, "30", "b", 34], ["t", 415, 84, "36", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 30, "hi": 44, "step": 1, "jumps": [[30, 36, "QR 6"], [36, 42, "QR 6"]], "lab": [30, 36, 40, 42], "ring": [40], "pts": [[36, "36", "b"], [42, "42", "b"]]}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
+   ]
+  }
+ }
+}

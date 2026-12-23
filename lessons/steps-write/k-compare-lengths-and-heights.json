@@ -1,0 +1,422 @@
+{
+ "warm-3": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape on the right has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is on the right. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is on the right."
+  ],
+  "answer": "The square is on the right."
+ },
+ "warm-1": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 9 balls."
+  ],
+  "answer": "There are 9 balls."
+ },
+ "pre-0": {
+  "goal": "We decide: which tower is tall?",
+  "steps": [
+   "They stand on the same floor.",
+   "B reaches higher.",
+   "So circle B. It is taller."
+  ],
+  "why": "Tall means it goes high up. B has 7 cubes.",
+  "say": [
+   "Tall means it goes high up.",
+   "B is taller."
+  ],
+  "answer": "B is taller."
+ },
+ "pre-1": {
+  "goal": "We decide: which ribbon is long?",
+  "steps": [
+   "They start at the same line.",
+   "B goes further.",
+   "So circle B. It is longer."
+  ],
+  "why": "Long means it goes far.",
+  "say": [
+   "Long means it goes far.",
+   "B is longer."
+  ],
+  "answer": "B is longer."
+ },
+ "ido-0": {
+  "goal": "We decide: is the pen longer or shorter than the pencil?",
+  "steps": [
+   "The pen and the pencil start at the same line.",
+   "Put your finger on the end of each one.",
+   "The pen goes further.",
+   "So circle longer. The pen is longer than the pencil."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Same start.",
+   "Further is longer."
+  ],
+  "answer": "The pen is longer than the pencil."
+ },
+ "ido-1": {
+  "goal": "We decide: who is taller, Sara or Mo?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "Sara reaches higher.",
+   "So circle Sara. Sara is taller."
+  ],
+  "why": "On the same floor, the one whose head is higher is taller. Mo is shorter.",
+  "say": [
+   "Same floor.",
+   "Higher is taller."
+  ],
+  "answer": "Sara is taller. Mo is shorter."
+ },
+ "wedo-0": {
+  "goal": "We decide: which train is longer?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "A goes further.",
+   "So circle A. It is longer."
+  ],
+  "why": "From the same start, the train that goes further is longer. A has 7 cubes.",
+  "say": [
+   "Same start.",
+   "Further is longer."
+  ],
+  "answer": "A is longer."
+ },
+ "wedo-1": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "B reaches higher.",
+   "So circle B. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller.",
+  "say": [
+   "Same line.",
+   "Higher is taller."
+  ],
+  "answer": "B is taller."
+ },
+ "wedo-3": {
+  "goal": "We decide: is A longer or shorter than B?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "A goes further.",
+   "So circle longer. A is longer than B."
+  ],
+  "why": "If A is longer than B, then B is shorter than A.",
+  "say": [
+   "If A is longer,",
+   "then B is shorter."
+  ],
+  "answer": "A is longer than B."
+ },
+ "youdo-0": {
+  "goal": "We decide: which flower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "B reaches higher.",
+   "So circle B. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller.",
+  "say": [
+   "Same line.",
+   "Higher is taller."
+  ],
+  "answer": "B is taller."
+ },
+ "youdo-1": {
+  "goal": "We decide: which tree is shorter?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "B has the lower top.",
+   "So circle B. It is shorter."
+  ],
+  "why": "On the same floor, the one with the lower top is shorter.",
+  "say": [
+   "Not as high is shorter.",
+   "B is shorter."
+  ],
+  "answer": "B is shorter."
+ },
+ "youdo-2": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "B goes further.",
+   "So circle B. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Same start.",
+   "Further is longer."
+  ],
+  "answer": "B is longer."
+ },
+ "youdo-4": {
+  "goal": "We decide: is A longer or shorter than B?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "A stops first. B goes further.",
+   "So circle shorter. A is shorter than B."
+  ],
+  "why": "B goes further, so A is shorter than B and B is longer than A.",
+  "say": [
+   "B goes further.",
+   "A is shorter."
+  ],
+  "answer": "A is shorter than B."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is taller, Ali or the tree?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "The tree reaches higher.",
+   "So circle the tree. It is taller."
+  ],
+  "why": "On the same ground, the one that reaches higher is taller.",
+  "say": [
+   "Same ground.",
+   "Higher is taller."
+  ],
+  "answer": "The tree is taller."
+ },
+ "exit-1": {
+  "goal": "We decide: is the crayon longer or shorter than the pencil?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "The crayon stops first.",
+   "So circle shorter. The crayon is shorter than the pencil."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "Same start.",
+   "The crayon stops first."
+  ],
+  "answer": "The crayon is shorter than the pencil."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tamim correct that A is longer?",
+  "steps": [
+   "The ribbons do not start at the same line.",
+   "Line them up at the same start first.",
+   "Now look at the ends. B goes further.",
+   "So circle No. B is longer."
+  ],
+  "why": "We must line them up first. Then the one that goes further is longer.",
+  "say": [
+   "I line up the starts first.",
+   "B is longer."
+  ],
+  "answer": "No. Lined up, B goes further, so B is longer.",
+  "pic": {
+   "fp": "dfistu",
+   "make": [
+    ["Lay 2 ribbons like this.", {"k": "own", "crop": [10, -6, 300, 138]}],
+    ["Put a finger on each start. Are they at the same line?", {"k": "own", "crop": [10, -6, 300, 138], "marks": [["line", 137.1, 2, 137.1, 50, "g"], ["line", 47.1, 68, 47.1, 116, "g"]]}],
+    ["Slide A back to the start of B.", {"k": "own", "crop": [10, -6, 300, 138], "marks": [["line", 47.1, -4, 47.1, 124, "n"], ["arrow", 134, 26, 54, 26, "g"]]}]
+   ],
+   "see": [
+    ["Tamim says A is longer. Look at the starts.", {"k": "own", "crop": [10, -6, 300, 138], "marks": [["line", 137.1, 2, 137.1, 50, "g"], ["line", 47.1, 68, 47.1, 116, "g"]]}],
+    ["Draw 1 start line.", {"k": "own", "crop": [10, -6, 300, 138], "marks": [["line", 47.1, -4, 47.1, 124, "n"]]}],
+    ["Draw A again from the start line. Keep it the same length.", {"k": "own", "crop": [10, -6, 300, 138], "marks": [["fill", 48, 0, 250, 52, "w"], ["fill", 47.1, 6, 150, 40, "r"], ["fill", 47.1, 6, 150, 40, "r"], ["path", "M47.1,6 h150 v40 h-150 Z", "k"], ["line", 47.1, -4, 47.1, 124, "n"]]}],
+    ["Look at the ends. Which ribbon goes further?", {"k": "own", "crop": [10, -6, 300, 138], "marks": [["fill", 48, 0, 250, 52, "w"], ["fill", 47.1, 6, 150, 40, "r"], ["fill", 47.1, 6, 150, 40, "r"], ["path", "M47.1,6 h150 v40 h-150 Z", "k"], ["line", 47.1, -4, 47.1, 124, "n"], ["arrow", 200, 26, 235, 26, "g"], ["arrow", 250, 92, 285, 92, "g"]]}],
+    ["So circle Yes or No. Is Tamim correct?", [{"k": "own", "crop": [10, -6, 300, 138], "marks": [["fill", 48, 0, 250, 52, "w"], ["fill", 47.1, 6, 150, 40, "r"], ["fill", 47.1, 6, 150, 40, "r"], ["path", "M47.1,6 h150 v40 h-150 Z", "k"], ["line", 47.1, -4, 47.1, 124, "n"]]}, {"k": "gk", "p": [["t", "Tamim: A is longer.", "k", 28], ["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: all the words for the elephant.",
+  "steps": [
+   "Look at the elephant.",
+   "Is it heavy? Yes.",
+   "Is it large? Yes.",
+   "Is it long? Yes.",
+   "So circle heavy, large and long."
+  ],
+  "why": "More than 1 word can fit. Next to a butterfly, an elephant is heavy, large and long.",
+  "say": [
+   "More than 1 word can fit.",
+   "The elephant is heavy, large and long."
+  ],
+  "answer": "The elephant is heavy, large and long.",
+  "pic": {
+   "fp": "km3nw3",
+   "make": [
+    ["Put a book and a leaf on a balance. Say heavy, light.", {"k": "gk", "p": [["bal", "book", "leaf", -1]]}],
+    ["Show a long ribbon and a short ribbon. Say long, short.", {"k": "bar", "rows": [{"lab": "long", "parts": [[10, "", "r"]]}, {"lab": "short", "parts": [[3, "", "b"]]}]}],
+    ["Show a large circle and a small circle. Say large, small.", {"k": "own", "marks": [["fill", -20, -20, 420, 220, "w"], ["path", "M50,86 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0 M52,86 a58,58 0 1,0 116,0 a58,58 0 1,0 -116,0 M54,86 a56,56 0 1,0 112,0 a56,56 0 1,0 -112,0 M56,86 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0 M58,86 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0 M60,86 a50,50 0 1,0 100,0 a50,50 0 1,0 -100,0 M62,86 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0 M64,86 a46,46 0 1,0 92,0 a46,46 0 1,0 -92,0 M66,86 a44,44 0 1,0 88,0 a44,44 0 1,0 -88,0 M68,86 a42,42 0 1,0 84,0 a42,42 0 1,0 -84,0 M70,86 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0 M72,86 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0 M74,86 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0 M76,86 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 M78,86 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0 M80,86 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 M82,86 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0 M84,86 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0 M86,86 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 M88,86 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 M90,86 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 M92,86 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M94,86 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M96,86 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M98,86 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M100,86 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M102,86 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M104,86 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M106,86 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M108,86 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "g"], ["path", "M254,86 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M256,86 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M258,86 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M260,86 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M262,86 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M264,86 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M266,86 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M268,86 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "o"], ["t", 110, 160, "large", "k", 28], ["t", 270, 160, "small", "k", 28]]}]
+   ],
+   "see": [
+    ["Look at the elephant. Look at the butterfly next to it.", {"k": "own"}],
+    ["Read heavy and light. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["heavy", "light"]]]}]],
+    ["Read large and small. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
+    ["Read long and short. Which word fits the elephant?", [{"k": "own"}, {"k": "gk", "p": [["opt", ["long", "short"]]]}]],
+    ["So circle all the words for the elephant.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["short", "long", "heavy", "light", "large", "small"], {"per": 3}]]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: all the words for the butterfly.",
+  "steps": [
+   "Look at the butterfly.",
+   "Is it light? Yes.",
+   "Is it small? Yes.",
+   "Is it short? Yes.",
+   "So circle light, small and short."
+  ],
+  "why": "More than 1 word can fit. Next to an elephant, a butterfly is light, small and short.",
+  "say": [
+   "More than 1 word can fit.",
+   "The butterfly is light, small and short."
+  ],
+  "answer": "The butterfly is light, small and short.",
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 306, 116, 72, 56]]}, [{"k": "own", "marks": [["ring", 306, 116, 72, 56]], "h": 220}, {"k": "gk", "p": [["opt", ["heavy", ["light", "now"]], {"per": 2}]]}], [{"k": "own", "marks": [["ring", 306, 116, 72, 56]], "h": 180}, {"k": "gk", "p": [["opt", ["heavy", ["light", "now"]], {"per": 2}], ["opt", ["large", ["small", "now"]], {"per": 2}]]}], [{"k": "own", "marks": [["ring", 306, 116, 72, 56]], "h": 140}, {"k": "gk", "p": [["opt", ["heavy", ["light", "now"]], {"per": 2}], ["opt", ["large", ["small", "now"]], {"per": 2}], ["opt", ["long", ["short", "now"]], {"per": 2}]]}], [{"k": "own", "marks": [["ring", 306, 116, 72, 56]], "h": 160}, {"k": "gk", "p": [["opt", [["short", "now"], "long", "heavy"], {"per": 3}], ["opt", [["light", "now"], "large", ["small", "now"]], {"per": 3}]]}]]
+ },
+ "youdo-6": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "Look at the starts. They are not at the same line.",
+   "Line up B with the start of A.",
+   "Look at the ends. Which one goes further?",
+   "So A is longer. A goes further from the same start."
+  ],
+  "why": "We must line up the starts first. Then the one that goes further is longer.",
+  "say": [
+   "I line up the starts first.",
+   "A goes further.",
+   "A is longer."
+  ],
+  "answer": "A is longer.",
+  "pic": {
+   "fp": "4tcjdk",
+   "make": [
+    ["Lay 2 pencils like this.", {"k": "own", "crop": [0, -6, 398, 138], "marks": [["fill", 0, -2, 46, 60, "w"], ["fill", 40, 47.2, 40, 8, "w"], ["fill", 0, 64, 75, 56, "w"], ["t", 20, 27, "A", "k", 42], ["t", 20, 93, "B", "k", 42]]}],
+    ["Put a finger on each start. Are they at the same line?", {"k": "own", "crop": [0, -6, 398, 138], "marks": [["fill", 0, -2, 46, 60, "w"], ["fill", 40, 47.2, 40, 8, "w"], ["fill", 0, 64, 75, 56, "w"], ["t", 20, 27, "A", "k", 42], ["t", 20, 93, "B", "k", 42], ["line", 47.1, 2, 47.1, 50, "g"], ["line", 187.1, 68, 187.1, 116, "g"]]}],
+    ["Slide B back to the start of A.", {"k": "own", "crop": [0, -6, 398, 138], "marks": [["fill", 0, -2, 46, 60, "w"], ["fill", 40, 47.2, 40, 8, "w"], ["fill", 0, 64, 75, 56, "w"], ["t", 20, 27, "A", "k", 42], ["t", 20, 93, "B", "k", 42], ["line", 47.1, -4, 47.1, 124, "n"], ["arrow", 184, 92, 54, 92, "g"]]}]
+   ],
+   "see": [
+    ["Look at the starts. Are they at the same line?", {"k": "own", "crop": [0, -6, 398, 138], "marks": [["fill", 0, -2, 46, 60, "w"], ["fill", 40, 47.2, 40, 8, "w"], ["fill", 0, 64, 75, 56, "w"], ["t", 20, 27, "A", "k", 42], ["t", 20, 93, "B", "k", 42], ["line", 47.1, 2, 47.1, 50, "g"], ["line", 187.1, 68, 187.1, 116, "g"]]}],
+    ["Draw 1 start line.", {"k": "own", "crop": [0, -6, 398, 138], "marks": [["fill", 0, -2, 46, 60, "w"], ["fill", 40, 47.2, 40, 8, "w"], ["fill", 0, 64, 75, 56, "w"], ["t", 20, 27, "A", "k", 42], ["t", 20, 93, "B", "k", 42], ["line", 47.1, -4, 47.1, 124, "n"]]}],
+    ["Draw B again from the start line. Keep it the same length.", {"k": "own", "crop": [0, -6, 398, 138], "marks": [["fill", 0, -2, 46, 60, "w"], ["fill", 40, 47.2, 40, 8, "w"], ["fill", 0, 64, 75, 56, "w"], ["t", 20, 27, "A", "k", 42], ["t", 20, 93, "B", "k", 42], ["fill", 46, 64, 350, 56, "w"], ["fill", 47.1, 72, 164, 40, "b"], ["fill", 47.1, 72, 164, 40, "b"], ["path", "M47.1,72 h164 v40 h-164 Z", "k"], ["path", "M211.1,72 L247.1,92 L211.1,112", "k"], ["path", "M235,85.2 L247.1,92 L235,98.8 Z", "k"], ["line", 47.1, -4, 47.1, 124, "n"]]}],
+    ["Look at the ends. Which pencil goes further?", {"k": "own", "crop": [0, -6, 398, 138], "marks": [["fill", 0, -2, 46, 60, "w"], ["fill", 40, 47.2, 40, 8, "w"], ["fill", 0, 64, 75, 56, "w"], ["t", 20, 27, "A", "k", 42], ["t", 20, 93, "B", "k", 42], ["fill", 46, 64, 350, 56, "w"], ["fill", 47.1, 72, 164, 40, "b"], ["fill", 47.1, 72, 164, 40, "b"], ["path", "M47.1,72 h164 v40 h-164 Z", "k"], ["path", "M211.1,72 L247.1,92 L211.1,112", "k"], ["path", "M235,85.2 L247.1,92 L235,98.8 Z", "k"], ["line", 47.1, -4, 47.1, 124, "n"], ["arrow", 312, 26, 350, 26, "g"], ["arrow", 252, 92, 290, 92, "g"]]}],
+    ["So write which pencil is longer.", [{"k": "own", "crop": [0, -6, 398, 138], "marks": [["fill", 0, -2, 46, 60, "w"], ["fill", 40, 47.2, 40, 8, "w"], ["fill", 0, 64, 75, 56, "w"], ["t", 20, 27, "A", "k", 42], ["t", 20, 93, "B", "k", 42], ["fill", 46, 64, 350, 56, "w"], ["fill", 47.1, 72, 164, 40, "b"], ["fill", 47.1, 72, 164, 40, "b"], ["path", "M47.1,72 h164 v40 h-164 Z", "k"], ["path", "M211.1,72 L247.1,92 L211.1,112", "k"], ["path", "M235,85.2 L247.1,92 L235,98.8 Z", "k"], ["line", 47.1, -4, 47.1, 124, "n"]]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a ribbon that is longer than this ribbon.",
+  "steps": [
+   "Put your pencil on the start line.",
+   "Draw along, past the end of the first ribbon.",
+   "Check: does it go further?",
+   "So the new ribbon is longer. It goes further from the same start."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Same start.",
+   "Further is longer."
+  ],
+  "answer": "Any ribbon from the start line that goes further than the first one is longer.",
+  "note": "Many answers are possible: any ribbon that starts on the line and goes past the end of the first one.",
+  "pic": {
+   "fp": "10jp3rr",
+   "make": [
+    ["Lay a ribbon on the start line.", {"k": "own", "crop": [-10, -4, 330, 140]}],
+    ["Put a new ribbon on the same start line.", {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["fill", 16, 76, 90, 40, "b"], ["fill", 16, 76, 90, 40, "b"], ["path", "M16,76 h90 v40 h-90 Z", "k"]]}],
+    ["Pull the new ribbon past the end of the first one.", {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["fill", 16, 76, 180, 40, "b"], ["fill", 16, 76, 180, 40, "b"], ["path", "M16,76 h180 v40 h-180 Z", "k"], ["line", 216, 0, 216, 132, "g"], ["arrow", 200, 98, 275, 98, "g"]]}]
+   ],
+   "see": [
+    ["Put your pencil on the start line.", {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["dot", 16, 98, "b"]]}],
+    ["Find the end of the first ribbon.", {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["dot", 16, 98, "b"], ["line", 216, 0, 216, 132, "g"]]}],
+    ["Draw along to the end. Do not stop yet.", {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["fill", 16, 76, 200, 40, "b"], ["fill", 16, 76, 200, 40, "b"], ["path", "M16,76 h200 v40 h-200 Z", "k"], ["line", 216, 0, 216, 132, "g"]]}],
+    ["So keep going past the end. Check: does it go further?", {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["fill", 16, 76, 200, 40, "b"], ["fill", 16, 76, 200, 40, "b"], ["path", "M16,76 h200 v40 h-200 Z", "k"], ["line", 216, 0, 216, 132, "g"], ["arrow", 222, 98, 285, 98, "b"], ["t", 300, 98, "?", "b", 34]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["dot", 16, 98, "b"]]},
+    {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["fill", 16, 76, 200, 40, "b"], ["fill", 16, 76, 200, 40, "b"], ["path", "M16,76 h200 v40 h-200 Z", "k"], ["line", 216, 0, 216, 132, "g"]]},
+    {"k": "own", "crop": [-10, -4, 330, 140], "marks": [["fill", 16, 76, 200, 40, "b"], ["fill", 16, 76, 200, 40, "b"], ["path", "M16,76 h200 v40 h-200 Z", "k"], ["line", 216, 0, 216, 132, "g"], ["arrow", 222, 98, 285, 98, "b"], ["t", 300, 98, "?", "b", 34]]},
+    {"k": "own", "marks": [["fill", 16, 76, 276, 40, "b"], ["fill", 16, 76, 276, 40, "b"], ["path", "M16,76 h276 v40 h-276 Z", "k"], ["line", 216, 0, 216, 132, "g"], ["t", 254, 96, "longer", "b", 32]], "crop": [-10, -4, 330, 140]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 8 or 5.",
+  "steps": [
+   "Line up 8 dots and 5 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 8 dots have no partner.",
+   "Which row has dots left over? Look at its number.",
+   "So 8 is greater. Circle 8."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "8 is greater."
+  ],
+  "answer": "8 is greater than 5. Circle 8.",
+  "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[104, -7], [120, -14], [126, -30], [126, -81], [120, -97], [104, -104], [26, -104], [11, -97], [4, -81], [4, -30], [11, -14], [26, -7]], "c": "y"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the word for height.",
+  "steps": [
+   "Height is how high something stands.",
+   "Long is for a thing that lies flat.",
+   "A giraffe stands up. It is tall.",
+   "So the word for height is tall. Circle tall."
+  ],
+  "why": "Tall tells how high something is.",
+  "say": [
+   "Height is how high.",
+   "A giraffe is tall.",
+   "A road is long."
+  ],
+  "answer": "Tall is the word for height."
+ }
+}

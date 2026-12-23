@@ -1,0 +1,602 @@
+{
+ "warm-2": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "3 rows of 4 squares.",
+   "Count in 4s, one row at a time: 4, 8.",
+   "So the last row ends on 12. There are 12 squares."
+  ],
+  "why": "3 rows of 4 squares. Counting in 4s, one row at a time, counts every square.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s.",
+   "There are 12 squares."
+  ],
+  "answer": "There are 12 squares."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Turn it: 8 × 6 = 6 × 8.",
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: QR 3 + QR 2 and 50 dh = ?",
+  "steps": [
+   "Add the riyals: QR 3 + QR 2 = QR 5.",
+   "The dirhams: only 50 dh. Keep them.",
+   "So the total is QR 5 and 50 dh."
+  ],
+  "why": "Riyals add to riyals. The dirhams stay as they are.",
+  "say": [
+   "Add the riyals.",
+   "Keep the 50 dh.",
+   "QR 5 and 50 dh."
+  ],
+  "answer": "QR 5 and 50 dh"
+ },
+ "pre-0": {
+  "goal": "We decide: is the angle acute, right or obtuse.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line is inside the paper corner.",
+   "The angle is smaller than a right angle.",
+   "So the angle is acute."
+  ],
+  "why": "Smaller than a right angle: acute.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "pre-1": {
+  "goal": "We decide: is the angle acute, right or obtuse.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line opens past the paper corner.",
+   "The angle is bigger than a right angle.",
+   "So the angle is obtuse."
+  ],
+  "why": "Bigger than a right angle, smaller than a straight line: obtuse.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "warm-3": {
+  "goal": "We find: 500 − 125 = .",
+  "steps": [
+   "Write 500 over 125, ones under ones.",
+   "Ones: 0 is less than 5, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 − 2 = 7. Hundreds: 4 − 1 = 3.",
+   "So 500 − 125 = 375."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "500 − 125 = 375."
+  ],
+  "answer": "500 − 125 = 375."
+ },
+ "youdo-7": {
+  "goal": "We find: is every obtuse angle greater than every acute angle?",
+  "steps": [
+   "An obtuse angle is greater than a right angle.",
+   "An acute angle is less than a right angle.",
+   "The right angle is always in the middle.",
+   "So yes, every obtuse angle is greater than every acute angle."
+  ],
+  "why": "Acute is always below a right angle. Obtuse is always above it.",
+  "say": [
+   "Obtuse is greater.",
+   "Acute is less.",
+   "The right angle is between them."
+  ],
+  "answer": "Yes. Obtuse is greater than a right angle. Acute is less than a right angle."
+ },
+ "pre-2": {
+  "goal": "We find: the angle that is a quarter turn.",
+  "steps": [
+   "A quarter turn is a right angle.",
+   "A opens less than the checker. A is not a quarter turn.",
+   "C opens more than the checker. C is not a quarter turn.",
+   "So both lines of B fit the checker. Circle B."
+  ],
+  "why": "A quarter turn makes a right angle, like the corner of a square.",
+  "say": [
+   "A quarter turn is a right angle.",
+   "I use the checker.",
+   "Both lines must fit."
+  ],
+  "answer": "B is a quarter turn.",
+  "pic": {
+   "fp": "1xd3eqn",
+   "see": [
+    ["Look at the 3 angles. A quarter turn is a right angle, like the corner of the green square.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 120}], ["ang", 90, {"r": 1, "lab": "quarter turn"}]]]}]],
+    ["Put the corner of the checker on each angle. Put one side on one line.", {"k": "own", "marks": [["path", "M89.3 111.6 L108.5 59.0 L55.8 39.8 L36.7 92.4 Z", "g"], ["path", "M229.5 112.0 L285.5 112.0 L285.5 56.0 L229.5 56.0 Z", "g"], ["path", "M437.0 111.9 L493.0 111.9 L493.0 55.9 L437.0 55.9 Z", "g"]]}],
+    ["So look at the other line. Circle the angle where both lines fit the checker.", {"k": "own", "marks": [["path", "M89.3 111.6 L108.5 59.0 L55.8 39.8 L36.7 92.4 Z", "g"], ["path", "M229.5 112.0 L285.5 112.0 L285.5 56.0 L229.5 56.0 Z", "g"], ["path", "M437.0 111.9 L493.0 111.9 L493.0 55.9 L437.0 55.9 Z", "g"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the greater angle.",
+  "steps": [
+   "A opens less than a right angle. A is acute.",
+   "B opens more than a right angle. B is obtuse.",
+   "So an obtuse angle is always greater than an acute angle. Circle B."
+  ],
+  "why": "The angle that turns more is the greater angle.",
+  "say": [
+   "A is acute.",
+   "B is obtuse.",
+   "Obtuse is greater than acute."
+  ],
+  "answer": "B is the greater angle.",
+  "pic": {
+   "fp": "18s3ud8",
+   "make": [
+    ["Make an angle maker: join 2 paper strips with a pin. Open it to fit A.", {"k": "angle", "parts": [[50, "A", "r"]]}],
+    ["Now open it to fit B. Do you open it more, or close it?", {"k": "angle", "parts": [[50, "A", "r"], [70, "?", "b"]]}]
+   ],
+   "see": [
+    ["Put the right angle checker on A. A opens less than the checker. A is acute.", {"k": "own", "marks": [["path", "M100.0 103.6 L123.7 52.8 L72.9 29.2 L49.2 79.9 Z", "g"]], "crop": [-6, -6, 436, 190]}],
+    ["Put the checker on B. B opens more than the checker. B is obtuse.", {"k": "own", "marks": [["path", "M323.9 104.0 L372.4 76.0 L344.4 27.5 L295.9 55.5 Z", "g"]], "crop": [-6, -6, 436, 190]}],
+    ["An acute angle is less than a right angle. An obtuse angle is greater than a right angle.", [{"k": "own", "h": 150, "crop": [-6, -6, 436, 190]}, {"k": "angle", "angles": [{"parts": [[50, "", "r"]], "t": "acute"}, {"parts": [[90, "", "g"]], "t": "right"}, {"parts": [[120, "", "b"]], "t": "obtuse"}]}]],
+    ["So circle the angle that turns more.", {"k": "own", "crop": [-6, -6, 436, 190]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the smaller angle.",
+  "steps": [
+   "A and B are both acute. We must compare the turns.",
+   "Trace B. Lay it on A with the corners together.",
+   "The other line of B is inside A.",
+   "So B turns less than A. Circle B."
+  ],
+  "why": "When one angle fits inside another angle, it is smaller.",
+  "say": [
+   "Both angles are acute.",
+   "I lay one on the other.",
+   "The smaller angle fits inside."
+  ],
+  "answer": "B is the smaller angle.",
+  "pic": {
+   "fp": "2yfud3",
+   "make": [
+    ["Join 2 paper strips with a pin. Open them to fit A.", {"k": "angle", "parts": [[70, "A", "r"]]}],
+    ["Now fit the strips to B. Do you open them more, or close them a little?", {"k": "angle", "angles": [{"parts": [[70, "", "r"]], "t": "A"}, {"parts": [[30, "", "b"]], "t": "B"}]}]
+   ],
+   "see": [
+    ["Put the checker on A and B. Both open less than a right angle. Both are acute.", {"k": "own", "marks": [["path", "M73.6 108.7 L102.3 67.7 L61.3 39.1 L32.6 80.0 Z", "g"], ["path", "M244.3 108.9 L257.2 60.6 L208.9 47.7 L196.0 96.0 Z", "g"]], "crop": [-10, -6, 338, 190]}],
+    ["Trace the 2 lines of B in red.", {"k": "own", "marks": [["line", 244.3, 108.9, 266.9, 24.6, "r"], ["line", 244.3, 108.9, 221.7, 24.6, "r"]], "crop": [-10, -6, 338, 190]}],
+    ["Lay the red tracing on A. Put the corners together. Put one line on one line.", {"k": "own", "marks": [["line", 73.6, 108.7, 123.7, 37.2, "r"], ["line", 73.6, 108.7, 81.2, 21.7, "r"]], "crop": [-10, -6, 338, 190]}],
+    ["Look at the other red line. Is it inside A, or outside A?", {"k": "own", "marks": [["line", 73.6, 108.7, 123.7, 37.2, "r"], ["line", 73.6, 108.7, 81.2, 21.7, "r"], ["ring", 60, 16, 52, 40]], "crop": [-10, -6, 338, 190]}],
+    ["So circle the angle that turns less.", {"k": "own", "crop": [-10, -6, 338, 190]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "B opens less than a right angle. B is acute.",
+   "C fits the checker. C is a right angle.",
+   "A opens more than a right angle. A is obtuse.",
+   "So acute, right, obtuse is smallest to greatest. The order is B, C, A."
+  ],
+  "why": "Acute is less than a right angle. Obtuse is more than a right angle.",
+  "say": [
+   "Acute is the smallest turn.",
+   "Then the right angle.",
+   "Obtuse is the greatest turn."
+  ],
+  "answer": "B, C, A.",
+  "pic": {
+   "fp": "a84ll",
+   "make": [
+    ["Fold paper to make a square corner. This is your checker.", {"k": "gk", "p": [["row", ["ang", 90, {"r": 1, "lab": "checker", "len": 100}]]]}],
+    ["Put the checker on A. Does A open more or less than the checker?", {"k": "gk", "p": [["row", ["ang", 130, {"r": 1, "lab": "A", "len": 100}]]]}],
+    ["Put the checker on B and C. Say more, less or the same.", {"k": "gk", "p": [["row", ["ang", 45, {"r": 1, "lab": "B", "len": 100}], ["ang", 90, {"r": 1, "lab": "C", "len": 100}]]]}]
+   ],
+   "see": [
+    ["Put the checker on A. A opens more. A is obtuse.", {"k": "own", "marks": [["path", "M103.6 105.0 L154.4 81.3 L130.7 30.6 L79.9 54.2 Z", "g"]]}],
+    ["Put the checker on B. B opens less. B is acute.", {"k": "own", "marks": [["path", "M334.4 105.1 L355.8 53.4 L304.1 31.9 L282.7 83.7 Z", "g"]]}],
+    ["Put the checker on C. Both lines fit. C is a right angle.", {"k": "own", "marks": [["path", "M565.6 104.6 L605.2 65.0 L565.6 25.4 L526.0 65.0 Z", "g"]]}],
+    ["So write the 3 letters. Start with the angle that turns the least.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _"]}]]
+   ]
+  },
+  "box": ["B", "C", "A"]
+ },
+ "wedo-0": {
+  "goal": "We decide: is Rania right that B is greater?",
+  "steps": [
+   "Rania looks at the lines. The lines of B are longer.",
+   "The size of an angle is the turn, not the length of the lines.",
+   "Trace A and lay it on B. Both lines fit.",
+   "So A and B turn the same amount. They are equal. Circle False."
+  ],
+  "why": "Longer lines do not make a greater angle. Only the turn matters.",
+  "say": [
+   "An angle is a turn.",
+   "Long lines do not change it.",
+   "A and B turn the same."
+  ],
+  "answer": "False: A and B turn the same amount, so they are equal.",
+  "pic": {
+   "fp": "vr4tb8",
+   "make": [
+    ["Join 2 short strips with a pin. Open them to fit A.", {"k": "own", "marks": [["line", 102, 160.6, 135.0, 103.4, "r"], ["line", 102, 160.6, 69.0, 103.4, "r"]]}],
+    ["Do not move the strips. Lift them and put them on B, corner on corner.", {"k": "own", "marks": [["line", 102, 160.6, 135.0, 103.4, "r"], ["line", 102, 160.6, 69.0, 103.4, "r"], ["arrow", 150, 130, 276, 130, "g"]]}],
+    ["Look at your strips on B. Must you open them more to fit B?", {"k": "own", "marks": [["line", 330, 160.6, 363.0, 103.4, "r"], ["line", 330, 160.6, 297.0, 103.4, "r"]]}]
+   ],
+   "see": [
+    ["Look at what Rania looks at. The lines of B are longer than the lines of A.", {"k": "own", "marks": [["line", 102, 160.6, 137.0, 100.0, "r"], ["line", 102, 160.6, 67.0, 100.0, "r"], ["line", 330, 160.6, 410.0, 22.0, "b"], ["line", 330, 160.6, 250.0, 22.0, "b"]]}],
+    ["An angle is not the lines. It is the turn between the lines. Look near each corner.", {"k": "own", "marks": [["ring", 70, 112, 64, 62], ["ring", 290, 104, 80, 70]]}],
+    ["Trace the 2 lines of A in red.", {"k": "own", "marks": [["line", 102, 160.6, 136.0, 101.7, "r"], ["line", 102, 160.6, 68.0, 101.7, "r"]]}],
+    ["Lay the red tracing on B. Put the corners together. Look at both red lines.", {"k": "own", "marks": [["line", 330, 160.6, 364.0, 101.7, "r"], ["line", 330, 160.6, 296.0, 101.7, "r"]]}],
+    ["So decide: does B turn more than A? Circle True or False.", [{"k": "own", "marks": [["line", 330, 160.6, 364.0, 101.7, "r"], ["line", 330, 160.6, 296.0, 101.7, "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the greatest angle.",
+  "steps": [
+   "A and C open less than a right angle. They are acute.",
+   "B and D open more than a right angle. They are obtuse.",
+   "Lay B on D. B fits inside D.",
+   "So D turns more than B, A and C. Circle D."
+  ],
+  "why": "Obtuse is greater than acute. Then we compare the 2 obtuse angles.",
+  "say": [
+   "First I name each angle.",
+   "Then I compare the obtuse angles.",
+   "The widest turn is the greatest."
+  ],
+  "answer": "D is the greatest angle.",
+  "pic": {
+   "fp": "jiqibe",
+   "make": [
+    ["Fold a square corner. Put it on A and C. Do they open more or less?", {"k": "gk", "p": [["row", ["ang", 80, {"r": 1, "lab": "A", "len": 100}], ["ang", 35, {"r": 1, "lab": "C", "len": 100}]]]}],
+    ["Put it on B and D. They open more than the square corner.", {"k": "gk", "p": [["row", ["ang", 100, {"r": 1, "lab": "B", "len": 80}], ["ang", 150, {"r": 1, "lab": "D", "len": 80}]]]}],
+    ["Join 2 strips with a pin. Fit them to B. Then try them on D. Must you open them more?", {"k": "angle", "angles": [{"parts": [[100, "", "r"]], "t": "B"}, {"parts": [[150, "", "b"]], "t": "D"}]}]
+   ],
+   "see": [
+    ["Put the checker on each angle. Find the angles that open more than the checker.", [{"k": "own", "marks": [["path", "M108.9 107.9 L139.8 71.1 L103.0 40.3 L72.1 77.0 Z", "g"], ["path", "M350.9 107.9 L387.7 77.0 L356.8 40.3 L320.0 71.1 Z", "g"]], "crop": [20, -6, 460, 190]}, {"k": "own", "marks": [["path", "M593.1 107.8 L607.5 62.0 L561.8 47.6 L547.3 93.4 Z", "g"], ["path", "M834.9 107.5 L881.3 95.1 L868.8 48.7 L822.5 61.1 Z", "g"]], "crop": [500, -6, 460, 190]}]],
+    ["A and C are acute. They cannot be the greatest. Look at B and D.", [{"k": "own", "marks": [["x", 64, 30, 90, 90]], "crop": [20, -6, 460, 190]}, {"k": "own", "marks": [["x", 548, 10, 90, 108]], "crop": [500, -6, 460, 190]}]],
+    ["Trace the 2 lines of B in red.", [{"k": "own", "marks": [["x", 64, 30, 90, 90], ["line", 350.9, 107.9, 417.8, 51.8, "r"], ["line", 350.9, 107.9, 284.0, 51.8, "r"]], "crop": [20, -6, 460, 190]}, {"k": "own", "marks": [["x", 548, 10, 90, 108]], "crop": [500, -6, 460, 190]}]],
+    ["Lay the red tracing on D. Put one line on one line. Which angle opens more?", [{"k": "own", "marks": [["x", 64, 30, 90, 90]], "crop": [20, -6, 460, 190]}, {"k": "own", "marks": [["x", 548, 10, 90, 108], ["line", 834.9, 107.5, 919.2, 84.9, "r"], ["line", 834.9, 107.5, 798.0, 28.4, "r"]], "crop": [500, -6, 460, 190]}]],
+    ["So circle the letter of the angle that turns the most.", [{"k": "own", "marks": [["x", 64, 30, 90, 90]], "crop": [20, -6, 460, 190]}, {"k": "own", "marks": [["x", 548, 10, 90, 108]], "crop": [500, -6, 460, 190]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the order from greatest to smallest.",
+  "steps": [
+   "B is obtuse. It is greater than a right angle.",
+   "C is a right angle. It comes after B.",
+   "A and D are acute. D fits inside A, and A is greater than D.",
+   "So the order is B, C, A, D."
+  ],
+  "why": "Obtuse is greater than right. Right is greater than acute.",
+  "say": [
+   "Obtuse is the greatest.",
+   "Then the right angle.",
+   "Then I compare the acute angles."
+  ],
+  "answer": "B, C, A, D.",
+  "pic": {
+   "fp": "uw339p",
+   "make": [
+    ["Fold a square corner. Put it on B and C. One opens more. One fits.", {"k": "gk", "p": [["row", ["ang", 160, {"r": 1, "lab": "B", "len": 80}], ["ang", 90, {"r": 1, "lab": "C", "len": 80}]]]}],
+    ["Put it on A and D. Both open less than the square corner.", {"k": "gk", "p": [["row", ["ang", 60, {"r": 1, "lab": "A", "len": 100}], ["ang", 20, {"r": 1, "lab": "D", "len": 100}]]]}],
+    ["Join 2 strips with a pin. Fit them to A. Then fit them to D. Must you open or close them?", {"k": "angle", "angles": [{"parts": [[60, "", "r"]], "t": "A"}, {"parts": [[20, "", "b"]], "t": "D"}]}]
+   ],
+   "see": [
+    ["Put the checker on each angle. Does the angle open more, less or the same?", [{"k": "own", "marks": [["path", "M110.5 110.9 L134.5 69.3 L92.9 45.3 L68.9 86.9 Z", "g"], ["path", "M355.6 110.5 L402.9 102.2 L394.5 54.9 L347.3 63.2 Z", "g"]], "crop": [10, -6, 470, 192]}, {"k": "own", "marks": [["path", "M600.6 110.6 L634.5 76.7 L600.6 42.7 L566.7 76.7 Z", "g"], ["path", "M845.6 110.6 L853.9 63.3 L806.7 55.0 L798.3 102.3 Z", "g"]], "crop": [500, -6, 470, 192]}]],
+    ["B opens more: obtuse. C fits: right angle. A and D open less: acute.", [{"k": "own", "marks": [["t", 110, 18, "acute", "r", 26], ["t", 355, 60, "obtuse", "r", 26]], "crop": [10, -6, 470, 192]}, {"k": "own", "marks": [["t", 600, 24, "right", "r", 26], ["t", 905, 60, "acute", "r", 26]], "crop": [500, -6, 470, 192]}]],
+    ["A and D are both acute. Trace the 2 lines of D in red.", [{"k": "own", "crop": [10, -6, 470, 192]}, {"k": "own", "marks": [["line", 845.6, 110.6, 860.8, 24.6, "r"], ["line", 845.6, 110.6, 830.4, 24.6, "r"]], "crop": [500, -6, 470, 192]}]],
+    ["Lay the red tracing on A. Is the other red line inside A, or outside A?", [{"k": "own", "marks": [["line", 110.5, 110.9, 154.2, 35.3, "r"], ["line", 110.5, 110.9, 125.7, 24.9, "r"]], "crop": [10, -6, 470, 192]}, {"k": "own", "crop": [500, -6, 470, 192]}]],
+    ["So write the 4 letters. Start with the angle that turns the most.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _ , _"]}]]
+   ]
+  },
+  "box": ["B", "C", "A", "D"]
+ },
+ "wedo-3": {
+  "goal": "We decide: are all acute angles the same size?",
+  "steps": [
+   "A opens less than a right angle. A is acute.",
+   "B opens less than a right angle. B is acute.",
+   "Lay A on B. B turns more than A.",
+   "So acute angles can be different sizes. Circle False."
+  ],
+  "why": "Acute means less than a right angle. Many different turns are less than a right angle.",
+  "say": [
+   "A and B are both acute.",
+   "B turns more than A.",
+   "They are not the same size."
+  ],
+  "answer": "False: A and B are both acute, but B turns more.",
+  "pic": {
+   "fp": "oixg5f",
+   "make": [
+    ["Fold a square corner. Put it on A. A opens less. A is acute.", {"k": "gk", "p": [["row", ["ang", 25, {"r": 1, "lab": "A", "len": 100}]]]}],
+    ["Put the square corner on B. B opens less. B is acute too.", {"k": "gk", "p": [["row", ["ang", 75, {"r": 1, "lab": "B", "len": 100}]]]}],
+    ["Join 2 strips with a pin. Fit them to A, then to B. Must you open them more?", {"k": "angle", "angles": [{"parts": [[25, "", "r"]], "t": "A"}, {"parts": [[75, "", "b"]], "t": "B"}]}]
+   ],
+   "see": [
+    ["Put the checker on A and B. Both open less than a right angle. Both are acute.", {"k": "own", "marks": [["path", "M77.0 109.9 L87.8 61.1 L39.0 50.3 L28.2 99.1 Z", "g"], ["path", "M254.8 110.4 L285.2 70.7 L245.6 40.3 L215.1 80.0 Z", "g"]]}],
+    ["Now compare the turns. Trace the 2 lines of A in red.", {"k": "own", "marks": [["line", 77, 109.9, 95.9, 24.7, "r"], ["line", 77, 109.9, 58.1, 24.7, "r"]]}],
+    ["Lay the red tracing on B. Put the corners and one line together.", {"k": "own", "marks": [["line", 254.8, 110.4, 307.9, 41.1, "r"], ["line", 254.8, 110.4, 273.7, 25.2, "r"]]}],
+    ["Look at the other red line. Does it fit on the line of B?", {"k": "own", "marks": [["line", 254.8, 110.4, 307.9, 41.1, "r"], ["line", 254.8, 110.4, 273.7, 25.2, "r"], ["ring", 242, 8, 48, 40]]}],
+    ["So decide: are A and B the same size? Circle True or False.", [{"k": "own", "marks": [["line", 254.8, 110.4, 307.9, 41.1, "r"], ["line", 254.8, 110.4, 273.7, 25.2, "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the greater angle.",
+  "steps": [
+   "A opens more than a right angle. A is obtuse.",
+   "B opens less than a right angle. B is acute.",
+   "So obtuse is greater than acute. Circle A."
+  ],
+  "why": "An obtuse angle turns more than every acute angle.",
+  "say": [
+   "A is obtuse.",
+   "B is acute.",
+   "Obtuse is greater than acute."
+  ],
+  "answer": "A is the greater angle.",
+  "pic": {
+   "fp": "18s3ud8",
+   "make": [
+    ["Join 2 paper strips with a pin. Open them to fit B.", {"k": "angle", "parts": [[40, "B", "b"]]}],
+    ["Now fit the strips to A. Do you open them more, or close them?", {"k": "angle", "parts": [[40, "B", "b"], [60, "?", "r"]]}]
+   ],
+   "see": [
+    ["Put the checker on A. Does A open more or less than a right angle?", {"k": "own", "marks": [["path", "M90.9 106.9 L133.8 70.9 L97.8 28.0 L54.9 64.0 Z", "g"]], "crop": [-6, -6, 400, 193]}],
+    ["Put the checker on B. Does B open more or less than a right angle?", {"k": "own", "marks": [["path", "M296.8 106.6 L316.0 54.0 L263.3 34.8 L244.2 87.4 Z", "g"]], "crop": [-6, -6, 400, 193]}],
+    ["Obtuse is more than a right angle. Acute is less. Name A and B.", [{"k": "own", "h": 150, "crop": [-6, -6, 400, 193]}, {"k": "angle", "angles": [{"parts": [[40, "", "b"]], "t": "acute"}, {"parts": [[90, "", "g"]], "t": "right"}, {"parts": [[100, "", "r"]], "t": "obtuse"}]}]],
+    ["So circle the angle that turns more.", {"k": "own", "crop": [-6, -6, 400, 193]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the smaller angle.",
+  "steps": [
+   "A and B are both obtuse. We must compare the turns.",
+   "Trace B. Lay it on A with the corners together.",
+   "The other line of B is inside A.",
+   "So B turns less than A. Circle B."
+  ],
+  "why": "Both angles are obtuse, but one fits inside the other. The one inside is smaller.",
+  "say": [
+   "Both angles are obtuse.",
+   "I lay one on the other.",
+   "The smaller angle fits inside."
+  ],
+  "answer": "B is the smaller angle.",
+  "pic": {
+   "fp": "2yfud3",
+   "make": [
+    ["Fold a square corner. Put it on A and B. Both open more. Both are obtuse.", {"k": "gk", "p": [["row", ["ang", 150, {"r": 1, "lab": "A", "len": 80}], ["ang", 115, {"r": 1, "lab": "B", "len": 80}]]]}],
+    ["Join 2 strips with a pin. Open them to fit A.", {"k": "angle", "parts": [[150, "A", "r"]]}],
+    ["Now fit the strips to B. Do you open them more, or close them a little?", {"k": "angle", "angles": [{"parts": [[150, "", "r"]], "t": "A"}, {"parts": [[115, "", "b"]], "t": "B"}]}]
+   ],
+   "see": [
+    ["Look at A and B. Both open more than a right angle. We must compare the turns.", {"k": "own", "marks": [["path", "M108.9 69.5 L153.3 57.6 L141.4 13.2 L97.0 25.1 Z", "g"], ["path", "M350.9 70.4 L389.7 45.7 L365.0 6.9 L326.2 31.6 Z", "g"]], "crop": [-6, -22, 472, 172]}],
+    ["Trace the 2 lines of B in red.", {"k": "own", "marks": [["line", 350.9, 70.4, 424.5, 23.5, "r"], ["line", 350.9, 70.4, 277.3, 23.5, "r"]], "crop": [-6, -22, 472, 172]}],
+    ["Lay the red tracing on A. Put the corners and one line together.", {"k": "own", "marks": [["line", 108.9, 69.5, 193.2, 46.9, "r"], ["line", 108.9, 69.5, 52.8, 2.6, "r"]], "crop": [-6, -22, 472, 172]}],
+    ["Look at the other red line. Is it inside A, or outside A?", {"k": "own", "marks": [["line", 108.9, 69.5, 193.2, 46.9, "r"], ["line", 108.9, 69.5, 52.8, 2.6, "r"], ["ring", 38, -14, 48, 40]], "crop": [-6, -22, 472, 172]}],
+    ["So circle the angle that turns less.", {"k": "own", "crop": [-6, -22, 472, 172]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "A is obtuse. B and C are acute. A is the greatest.",
+   "Compare the 2 acute angles. Lay B on C.",
+   "B fits inside C. B turns less.",
+   "So the order is B, C, A."
+  ],
+  "why": "Acute angles come before obtuse angles. Then we compare the 2 acute angles.",
+  "say": [
+   "Acute comes before obtuse.",
+   "B fits inside C.",
+   "B is the smallest."
+  ],
+  "answer": "B, C, A.",
+  "pic": {
+   "fp": "a84ll",
+   "make": [
+    ["Fold a square corner. Put it on A. Does A open more or less?", {"k": "gk", "p": [["row", ["ang", 120, {"r": 1, "lab": "A", "len": 100}]]]}],
+    ["Put it on B and C. Both open less than the square corner.", {"k": "gk", "p": [["row", ["ang", 30, {"r": 1, "lab": "B", "len": 100}], ["ang", 75, {"r": 1, "lab": "C", "len": 100}]]]}],
+    ["Join 2 strips with a pin. Fit them to B, then to C. Must you open them more?", {"k": "angle", "angles": [{"parts": [[30, "", "r"]], "t": "B"}, {"parts": [[75, "", "b"]], "t": "C"}]}]
+   ],
+   "see": [
+    ["Put the checker on each angle. A opens more. B and C open less.", {"k": "own", "marks": [["path", "M99.9 109.0 L141.5 85.0 L117.5 43.4 L75.9 67.4 Z", "g"], ["path", "M323.8 108.9 L336.2 62.5 L289.9 50.1 L277.4 96.5 Z", "g"], ["path", "M547.8 109.4 L577.0 71.3 L538.9 42.1 L509.7 80.2 Z", "g"]]}],
+    ["A is obtuse. B and C are acute. Trace the 2 lines of B in red.", {"k": "own", "marks": [["line", 323.8, 108.9, 346.4, 24.6, "r"], ["line", 323.8, 108.9, 301.2, 24.6, "r"]]}],
+    ["Lay the red tracing on C. Is the other red line inside C, or outside C?", {"k": "own", "marks": [["line", 547.8, 109.4, 600.9, 40.1, "r"], ["line", 547.8, 109.4, 559.2, 22.8, "r"]]}],
+    ["So write the 3 letters. Start with the angle that turns the least.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _"]}]]
+   ]
+  },
+  "box": ["B", "C", "A"]
+ },
+ "youdo-6": {
+  "goal": "We find: an angle greater than A and less than a right angle.",
+  "steps": [
+   "Draw the first line along the dots.",
+   "The second line must turn more than A.",
+   "It must turn less than a right angle. Test it with the checker.",
+   "So draw the second line between A and the right angle. Your angle is acute."
+  ],
+  "why": "An acute angle can turn more than A. It must turn less than a right angle.",
+  "say": [
+   "My angle turns more than A.",
+   "It turns less than the checker.",
+   "My angle is acute."
+  ],
+  "answer": "Draw an acute angle that turns more than A.",
+  "pic": {
+   "fp": "1qw27gr",
+   "make": [
+    ["Join 2 paper strips with a pin. Open them to fit A.", {"k": "angle", "parts": [[30, "A", "r"]]}],
+    ["Put a square corner behind the strips. Your new angle must stay less than this corner.", {"k": "angle", "parts": [[30, "A", "r"], [60, "?", "y"]]}],
+    ["Open the strips more than A. Stop before the square corner. This picture goes past it.", {"k": "gk", "p": [["row", ["ang", 110, {"r": 1, "lab": "too much", "len": 100}]]]}]
+   ],
+   "see": [
+    ["Look at A. Put the checker on it. A opens less than a right angle.", {"k": "own", "marks": [["path", "M45.3 108.9 L58.2 60.6 L9.9 47.7 L-3 96 Z", "g"]], "crop": [-120, 0, 331, 186]}],
+    ["The right angle is the end. The new angle must turn less than this.", {"k": "angle", "angles": [{"parts": [[30, "", "r"]], "t": "A"}, {"parts": [[90, "", "g"]], "t": "right angle"}]}],
+    ["Put both on one corner. Your second line can go in the yellow part.", {"k": "angle", "parts": [[30, "A", "r"], [60, "?", "y"]]}],
+    ["So draw your first line. Then draw a second line in the yellow part.", {"k": "angle", "parts": [[30, "A", "r"], [60, "?", "y"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M45.3 108.9 L58.2 60.6 L9.9 47.7 L-3 96 Z", "g"]], "crop": [-120, 0, 331, 186]},
+    {"k": "angle", "angles": [{"parts": [[30, "", "r"]], "t": "A"}, {"parts": [[90, "", "g"]], "t": "right angle"}]},
+    {"k": "angle", "parts": [[30, "A", "r"], [60, "?", "y"]]},
+    {"k": "angle", "angles": [{"parts": [[30, "", "r"]], "t": "A"}, {"parts": [[60, "", "b"]], "t": "my angle"}, {"parts": [[90, "", "g"]], "t": "right angle"}]}
+   ]
+  },
+  "note": "Many answers are possible. Every angle that turns more than A and less than a right angle is correct."
+ },
+ "youdo-2": {
+  "goal": "We find: the greater angle.",
+  "steps": [
+   "Turn the checker to fit A. A is a right angle.",
+   "Put the checker on B. B opens more. B is obtuse.",
+   "So an obtuse angle is greater than a right angle. Circle B."
+  ],
+  "why": "A right angle is still a right angle when we turn it.",
+  "say": [
+   "A is a right angle.",
+   "B is obtuse.",
+   "Obtuse is greater than right."
+  ],
+  "answer": "B is the greater angle.",
+  "pic": {
+   "fp": "18s3ud8",
+   "make": [
+    ["Fold a square corner. Turn it to fit A. Do both lines fit?", {"k": "gk", "p": [["row", ["ang", 90, {"r": 1, "lab": "A", "len": 100}]]]}],
+    ["Put the square corner on B. Does B open more or less?", {"k": "gk", "p": [["row", ["ang", 110, {"r": 1, "lab": "B", "len": 100}]]]}]
+   ],
+   "see": [
+    ["Look at A. It is turned. Turn the checker too. Both lines of A fit.", {"k": "own", "marks": [["path", "M89.9 90.9 L132.8 54.9 L96.8 12.0 L53.9 48.0 Z", "g"]], "crop": [-6, -6, 418, 178]}],
+    ["Put the checker on B. One line of B is outside the checker.", {"k": "own", "marks": [["path", "M310.7 90.6 L356.6 58.5 L324.5 12.6 L278.6 44.7 Z", "g"]], "crop": [-6, -6, 418, 178]}],
+    ["Trace the 2 lines of A in red. Lay the tracing on B.", {"k": "own", "marks": [["line", 310.7, 90.6, 382.2, 40.5, "r"], ["line", 310.7, 90.6, 260.6, 19.1, "r"], ["line", 89.9, 90.9, 158.8, 33.1, "r"], ["line", 89.9, 90.9, 32, 22, "r"]], "crop": [-6, -6, 418, 178]}],
+    ["So circle the angle that turns more.", {"k": "own", "crop": [-6, -6, 418, 178]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: all the angles greater than a right angle.",
+  "steps": [
+   "A opens more than the checker. Yes.",
+   "B opens a little less than the checker. No.",
+   "C opens more than the checker. Yes.",
+   "D opens less than the checker. No.",
+   "So circle A and C."
+  ],
+  "why": "An angle greater than a right angle opens more than the checker.",
+  "say": [
+   "I test each angle.",
+   "More than the checker: circle it.",
+   "These angles are obtuse."
+  ],
+  "answer": "A and C are greater than a right angle.",
+  "pic": {
+   "fp": "v6szxf",
+   "make": [
+    ["Fold a square corner. Put it on A. Then put it on B. Does the angle open more or less?", {"k": "gk", "p": [["row", ["ang", 100, {"r": 1, "lab": "A", "len": 100}], ["ang", 80, {"r": 1, "lab": "B", "len": 100}]]]}],
+    ["Put it on C. Then put it on D. Does the angle open more or less?", {"k": "gk", "p": [["row", ["ang", 170, {"r": 1, "lab": "C", "len": 80}], ["ang", 45, {"r": 1, "lab": "D", "len": 80}]]]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. The checker shows a right angle. We need greater angles.", [{"k": "own", "h": 130, "crop": [0, -6, 964, 192]}, {"k": "gk", "p": [["row", ["ang", 90, {"r": 1, "lab": "right angle", "len": 100}]]]}]],
+    ["Put the checker on A. Look at the other line. Is it outside the checker?", [{"k": "own", "marks": [["path", "M111.4 104.9 L148.2 74.0 L117.3 37.3 L80.5 68.1 Z", "g"]], "crop": [0, -8, 480, 192]}, {"k": "own", "crop": [490, -8, 480, 192]}]],
+    ["Put the checker on B. Is the other line outside or inside the checker?", [{"k": "own", "marks": [["path", "M111.4 104.9 L148.2 74.0 L117.3 37.3 L80.5 68.1 Z", "g"], ["path", "M358.4 104.9 L389.3 68.1 L352.5 37.3 L321.6 74.0 Z", "g"]], "crop": [0, -8, 480, 192]}, {"k": "own", "crop": [490, -8, 480, 192]}]],
+    ["Do the same for C and D.", [{"k": "own", "marks": [["path", "M111.4 104.9 L148.2 74.0 L117.3 37.3 L80.5 68.1 Z", "g"], ["path", "M358.4 104.9 L389.3 68.1 L352.5 37.3 L321.6 74.0 Z", "g"]], "crop": [0, -8, 480, 192]}, {"k": "own", "marks": [["path", "M605.7 104.5 L653.5 100.3 L649.3 52.5 L601.5 56.7 Z", "g"], ["path", "M852.4 105.1 L870.8 60.8 L826.4 42.4 L808.1 86.7 Z", "g"]], "crop": [490, -8, 480, 192]}]],
+    ["So circle every angle with a line outside the checker.", [{"k": "own", "marks": [["path", "M111.4 104.9 L148.2 74.0 L117.3 37.3 L80.5 68.1 Z", "g"], ["path", "M358.4 104.9 L389.3 68.1 L352.5 37.3 L321.6 74.0 Z", "g"]], "crop": [0, -8, 480, 192]}, {"k": "own", "marks": [["path", "M605.7 104.5 L653.5 100.3 L649.3 52.5 L601.5 56.7 Z", "g"], ["path", "M852.4 105.1 L870.8 60.8 L826.4 42.4 L808.1 86.7 Z", "g"]], "crop": [490, -8, 480, 192]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is Faisal right that A is greater?",
+  "steps": [
+   "Faisal looks at the lines. The lines of A are longer.",
+   "The size of an angle is the turn, not the length of the lines.",
+   "Trace A and lay it on B. A fits inside B.",
+   "So B turns more than A. B is greater. Circle False."
+  ],
+  "why": "Long lines do not make a greater angle. Only the turn matters.",
+  "say": [
+   "An angle is a turn.",
+   "A fits inside B.",
+   "B turns more."
+  ],
+  "answer": "False: B is greater because it turns more.",
+  "pic": {
+   "fp": "h2zreb",
+   "make": [
+    ["Join 2 short strips with a pin. Open them to fit A, corner on corner.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"]]}],
+    ["Do not move the strips. Lift them and put them on B.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"], ["arrow", 150, 130, 240, 130, "g"]]}],
+    ["Look at your strips on B. Must you open them more to fit B?", {"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}]
+   ],
+   "see": [
+    ["Look at what Faisal looks at. The lines of A are longer than the lines of B.", {"k": "own", "marks": [["line", 89.6, 167, 157.2, 22.0, "r"], ["line", 89.6, 167, 22.0, 22.0, "r"], ["line", 292.5, 166.6, 337.5, 113.0, "b"], ["line", 292.5, 166.6, 247.5, 113.0, "b"]]}],
+    ["An angle is the turn between the lines. Look near each corner.", {"k": "own", "marks": [["ring", 54, 112, 72, 68], ["ring", 246, 112, 92, 68]]}],
+    ["Trace the lines of A in red, but only near the corner.", {"k": "own", "marks": [["line", 89.6, 167, 118.3, 105.4, "r"], ["line", 89.6, 167, 60.9, 105.4, "r"]]}],
+    ["Lay the red tracing on B. Put the corners and one line together.", {"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}],
+    ["So decide: does A turn more than B? Circle True or False.", [{"k": "own", "marks": [["line", 292.5, 166.6, 336.2, 114.5, "r"], ["line", 292.5, 166.6, 280.7, 99.6, "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the order from the smallest angle to the greatest.",
+  "steps": [
+   "Look at the turn between the 2 lines of each angle.",
+   "A is a right angle: a square corner.",
+   "B turns more than a right angle. C turns less than a right angle.",
+   "So the order is C, A, B."
+  ],
+  "why": "C is less than a right angle, A is a right angle, and B is more than a right angle.",
+  "say": [
+   "A is a right angle.",
+   "C is smaller than A.",
+   "B is greater than A."
+  ],
+  "answer": "C, A, B.",
+  "keep": [{"k": "own", "crop": [0, -46, 687, 232]}, {"k": "own", "crop": [0, -46, 687, 232], "marks": [["ring", 70, 48, 74, 74], ["t", 106.5, -24, "right angle", "b", 24]]}, {"k": "own", "crop": [0, -46, 687, 232], "marks": [["t", 106.5, -24, "right angle", "b", 24], ["t", 343.5, -24, "wider", "b", 24], ["t", 580.5, -24, "narrower", "b", 24]]}, [{"k": "own", "crop": [0, -46, 687, 232], "h": 230, "marks": [["t", 106.5, -24, "2nd", "b", 24], ["t", 343.5, -24, "3rd", "b", 24], ["t", 580.5, -24, "1st", "b", 24]]}, {"k": "eq", "rows": ["C, A, B"]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: true or false.",
+  "steps": [
+   "Draw 2 angles. One has long lines. One has short lines.",
+   "The size of an angle is the turn, not the length of the lines. Compare the 2 turns.",
+   "So circle False. The angle with short lines is greater here."
+  ],
+  "why": "An angle is a turn. Longer lines do not make the turn greater.",
+  "say": [
+   "An angle is a turn.",
+   "The lines can be long or short.",
+   "False."
+  ],
+  "answer": "False. The size of an angle is the turn, not the length of its lines.",
+  "keep": [-1, {"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "long lines"}], ["ang", 90, {"len": 90, "lab": "short lines"}], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "small turn"}], ["ang", 90, {"len": 90, "lab": "greater turn"}], {"gap": 50}]]}, [{"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "long lines"}], ["ang", 90, {"len": 90, "lab": "short lines"}], {"gap": 50}]], "h": 230}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
+ }
+}

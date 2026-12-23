@@ -1,0 +1,437 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides this shape has.",
+  "steps": [
+   "Put a finger on one side. Mark it as the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the shape has 5 sides. It is a pentagon."
+  ],
+  "why": "It has 5 straight sides, each counted once, so it is a pentagon.",
+  "say": [
+   "A side is a straight line.",
+   "I count each side once.",
+   "It has 5 sides.",
+   "It is a pentagon."
+  ],
+  "answer": "The shape has 5 sides."
+ },
+ "ido-0": {
+  "goal": "We find: 434 + 200 with base 10.",
+  "steps": [
+   "Build 434.",
+   "200 is 2 hundreds. Add 2 flats.",
+   "4 hundreds + 2 hundreds = 6 hundreds.",
+   "The tens and ones stay.",
+   "So 434 + 200 = 634."
+  ],
+  "why": "Only the hundreds change: 4 hundreds become 6 hundreds.",
+  "say": [
+   "200 is 2 hundreds.",
+   "Only the hundreds change.",
+   "434 + 200 = 634."
+  ],
+  "answer": "434 + 200 = 634."
+ },
+ "ido-1": {
+  "goal": "We find: 634 − 400 with base 10.",
+  "steps": [
+   "Build 634.",
+   "400 is 4 hundreds. Cross out 4 flats.",
+   "6 hundreds − 4 hundreds = 2 hundreds.",
+   "The tens and ones stay.",
+   "So 634 − 400 = 234."
+  ],
+  "why": "Only the hundreds change: 6 hundreds become 2 hundreds.",
+  "say": [
+   "400 is 4 hundreds.",
+   "Only the hundreds change.",
+   "634 − 400 = 234."
+  ],
+  "answer": "634 − 400 = 234."
+ },
+ "wedo-0": {
+  "goal": "We find: 500 + 200, then 523 + 200.",
+  "steps": [
+   "Partition 523: 500, 20 and 3.",
+   "Add 200 to the 500: 500 + 200 = 700.",
+   "Put it back together: 700, 20 and 3.",
+   "So 500 + 200 = 700 and 523 + 200 = 723."
+  ],
+  "why": "Only the hundreds change. The 20 and 3 stay.",
+  "say": [
+   "523 is 500, 20 and 3.",
+   "500 + 200 = 700.",
+   "523 + 200 = 723."
+  ],
+  "answer": "500 + 200 = 700 and 523 + 200 = 723."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part when the whole is 412 and one part is 300.",
+  "steps": [
+   "The whole is 412. One part is 300.",
+   "Whole take away a part: 412 − 300.",
+   "4 hundreds take away 3 hundreds is 1 hundred.",
+   "The tens and ones stay: 1 ten and 2 ones.",
+   "So the other part is 112."
+  ],
+  "why": "412 − 300 = 112. Check: 300 + 112 = 412.",
+  "say": [
+   "Whole take away a part.",
+   "Only the hundreds change.",
+   "412 − 300 = 112."
+  ],
+  "answer": "The other part is 112.",
+  "note": "Card text shows only the instruction; the whole 412 and part 300 come from the guide.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Build 412: 4 flats, 1 rod and 2 cubes. This is the whole.", {"k": "gk", "p": [["b10", 4, 1, 2, {"lab": "412"}]]}],
+    ["One part is 300. 300 is 3 flats. Take away 1 flat first.", {"k": "gk", "p": [["b10", 4, 1, 2, {"x": [1, 0, 0]}]]}],
+    ["Take away 2 more flats. What is left is the other part.", {"k": "gk", "p": [["b10", 4, 1, 2, {"x": [1, 0, 0]}]]}]
+   ],
+   "see": [
+    ["The whole is 412. One part is 300. The other part is empty.", {"k": "own", "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}],
+    ["Draw a bar for 412. Mark the part 300. Find the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "bar", "rows": [{"top": "412", "parts": [[300, "300", "b"], [112, "?", "w"]]}]}]],
+    ["Take away 300. It has 0 tens and 0 ones. The tens and ones stay the same.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["T", "O"]}]],
+    ["So take 3 hundreds from 4 hundreds. Write the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["H"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]},
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "bar", "rows": [{"top": "412", "parts": [[300, "300", "b"], [112, "?", "w"]]}]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["H"]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["T", "O"]}],
+    [{"k": "own", "marks": [["t", 160, 170, "112", "b", 32]], "h": 170, "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "112"]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 547 − 400 = 507 true?",
+  "steps": [
+   "400 is 4 hundreds.",
+   "5 hundreds take away 4 hundreds is 1 hundred.",
+   "The tens and ones stay: 4 tens and 7 ones.",
+   "Ahmed took away the 4 tens too.",
+   "So circle False. 547 − 400 = 147."
+  ],
+  "why": "Only the hundreds change. The 4 tens stay, so it is 147.",
+  "say": [
+   "Take hundreds from hundreds.",
+   "The tens and ones stay.",
+   "547 − 400 = 147."
+  ],
+  "answer": "False. 547 − 400 = 147."
+ },
+ "wedo-3": {
+  "goal": "We find: the number Sara started with.",
+  "steps": [
+   "Sara subtracted 200 and got 721.",
+   "Go back: add 200 to 721.",
+   "The tens and ones stay: 2 tens and 1 one.",
+   "So 7 hundreds + 2 hundreds = 9 hundreds. Sara started with 921."
+  ],
+  "why": "Adding undoes subtracting. Check: 921 − 200 = 721.",
+  "say": [
+   "Add undoes subtract.",
+   "721 + 200 = 921.",
+   "Sara started with 921."
+  ],
+  "answer": "Sara started with 921.",
+  "pic": {
+   "fp": "17venyi",
+   "make": [
+    ["Build 721 with counters. This is the number Sara gets.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2, "O": 1}]}],
+    ["Sara took away 200. Take 2 hundreds counters in your hand.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2, "O": 1}]}, {"k": "gk", "p": [["row", ["t", "in your hand:", "n", 24], ["grp", 2, 0, {"k": "ring", "t": "100"}]]]}]],
+    ["Put the 2 hundreds back with 721. Count the hundreds, tens and ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2, "O": 1}, {"H": 2}]}]
+   ],
+   "see": [
+    ["Read the story two times. The chart shows 721. This is what Sara gets.", {"k": "own"}],
+    ["Sara starts with a number, subtracts 200 and gets 721.", [{"k": "own", "h": 150}, {"k": "mach", "in": "?", "ops": ["− 200"], "out": "721"}]],
+    ["Go back from 721. The opposite of − 200 is + 200.", [{"k": "own", "h": 150}, {"k": "mach", "in": "?", "ops": ["− 200"], "out": "721", "back": ["+ 200"]}]],
+    ["Start at 721. Jump forward 200.", [{"k": "own", "h": 150}, {"k": "line", "lo": 600, "hi": 1000, "step": 50, "lab": [600, 700, 800, 900, 1000], "pts": [[721, "721", "b"]], "jumps": [[721, 921, "+200"]]}]],
+    ["So add 2 hundreds to 721. Write the start number.", [{"k": "own", "h": 150, "marks": [["ring", 6, 40, 98, 150]]}, {"k": "pv", "cols": "H T O", "rows": ["721", "200", "?21"], "hl": ["H"]}]]
+   ]
+  },
+  "fill": ["9"]
+ },
+ "youdo-0": {
+  "goal": "We find: how many stickers Omar has.",
+  "steps": [
+   "Omar has 351 stickers.",
+   "Omar gets 300 more. 300 is 3 hundreds.",
+   "3 hundreds + 3 hundreds = 6 hundreds.",
+   "The tens and ones stay.",
+   "So 351 + 300 = 651. Omar has 651 stickers."
+  ],
+  "why": "Only the hundreds change: 3 hundreds become 6 hundreds.",
+  "say": [
+   "300 is 3 hundreds.",
+   "351 + 300 = 651.",
+   "Omar has 651 stickers."
+  ],
+  "answer": "Omar has 651 stickers."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part when the whole is 872 and one part is 572.",
+  "steps": [
+   "Compare each place of 872 and 572.",
+   "The tens and ones match: 7 tens and 2 ones.",
+   "The hundreds: 8 − 5 = 3.",
+   "The part is hundreds only.",
+   "So the missing part is 300."
+  ],
+  "why": "572 + 300 = 872: only the hundreds are different.",
+  "say": [
+   "The tens and ones match.",
+   "8 − 5 = 3.",
+   "The part is 300."
+  ],
+  "answer": "The missing part is 300.",
+  "note": "Card text shows only the instruction; the whole 872 and part 572 come from the guide.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Build 872: 8 flats, 7 rods and 2 cubes. This is the whole.", {"k": "gk", "p": [["b10", 8, 7, 2, {"lab": "872"}]]}],
+    ["One part is 572. Take away its 7 rods and 2 cubes.", {"k": "gk", "p": [["b10", 8, 7, 2, {"x": [0, 7, 2]}]]}],
+    ["Now take away 5 flats. What is left is the other part.", {"k": "gk", "p": [["b10", 8, 7, 2, {"x": [0, 7, 2]}]]}]
+   ],
+   "see": [
+    ["The whole is 872. One part is 572. The other part is empty.", {"k": "own", "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}],
+    ["Draw a bar for 872. Mark the part 572. Find the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "bar", "rows": [{"top": "872", "parts": [[572, "572", "b"], [300, "?", "w"]]}]}]],
+    ["Compare the tens and ones. They match: 7 tens and 2 ones.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["T", "O"]}]],
+    ["So look at the hundreds: 8 and 5. Find how many more. Write the part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["H"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]},
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["T", "O"]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["H"]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["H"]}],
+    {"k": "own", "marks": [["ring", 108, 118, 104, 104], ["t", 160, 170, "300", "b", 38]], "crop": [0, 0, 216, 226]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many Tamim added.",
+  "steps": [
+   "Eman starts at 731. Jump back 3 hundreds.",
+   "Eman lands on 431. Tamim must land on 431 too.",
+   "Tamim starts at 231. Jump on in hundreds to 431. Count the jumps.",
+   "So 231 + 200 = 431. Tamim added 200."
+  ],
+  "why": "2 jumps of 100 go from 231 to 431.",
+  "say": [
+   "731 − 300 = 431.",
+   "231 + 200 = 431.",
+   "Tamim added 200."
+  ],
+  "answer": "Tamim added 200.",
+  "keep": [2, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[731, 631, "", 0], [631, 531, "", 0], [531, 431, "", 0]], "l": []}], ["eq", "731 − 300 = [431]", 34]]}, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[231, 331, "+100", 1], [331, 431, "+100", 1]], "l": []}], ["eq", "231 + [?] = 431", 34]]}, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[231, 331, "+100", 1], [331, 431, "+100", 1]], "l": []}], ["eq", "231 + [200] = 431", 34]]}]
+ },
+ "exit-0": {
+  "goal": "We find: 462 + 300 and 845 − 800.",
+  "steps": [
+   "462 + 300: 4 hundreds + 3 hundreds = 7 hundreds.",
+   "The tens and ones stay: 762.",
+   "845 − 800: 8 hundreds − 8 hundreds = 0 hundreds.",
+   "Look at the tens and ones of 845. They stay.",
+   "So 462 + 300 = 762 and 845 − 800 = 45."
+  ],
+  "why": "Only the hundreds change. 0 hundreds is not written in front.",
+  "say": [
+   "Only the hundreds change.",
+   "462 + 300 = 762.",
+   "845 − 800 = 45."
+  ],
+  "answer": "462 + 300 = 762 and 845 − 800 = 45.",
+  "note": "Exit answer key is empty; 762 and 45 are from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 4, 6, 2, {"a": [3, 0, 0]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "6", "2"], ["7", "6", "2"]], {"hl": [1, 2], "names": ["462", "+ 300"]}]]}, {"k": "gk", "p": [["b10", 8, 4, 5, {"x": [8, 0, 0]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["8", "4", "5"], ["", "?", "?"]], {"hl": [1, 2], "names": ["845", "− 800"]}]]}, {"k": "eq", "rows": ["462 + 300 = 762", "845 − 800 = 45"]}]
+ },
+ "youdo-1": {
+  "goal": "We find: 726 − 400. Cross out 4 hundreds.",
+  "steps": [
+   "Cross out 4 flats.",
+   "7 hundreds − 4 hundreds = 3 hundreds.",
+   "The tens and ones stay: 2 tens and 6 ones.",
+   "So 726 − 400 = 326."
+  ],
+  "why": "Only the hundreds change: 7 hundreds become 3 hundreds.",
+  "say": [
+   "400 is 4 hundreds.",
+   "The tens and ones stay.",
+   "726 − 400 = 326."
+  ],
+  "answer": "726 − 400 = 326."
+ },
+ "youdo-2": {
+  "goal": "We find: 400 + 300 with the counters.",
+  "steps": [
+   "Count the 100 counters: 4 hundreds and 3 hundreds.",
+   "I know 4 + 3 = 7.",
+   "So 400 + 300 = 700."
+  ],
+  "why": "4 hundreds and 3 hundreds make 7 hundreds.",
+  "say": [
+   "4 + 3 = 7.",
+   "4 hundreds + 3 hundreds.",
+   "400 + 300 = 700."
+  ],
+  "answer": "400 + 300 = 700."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers in 148 + ? = 648 and 397 − ? = 197.",
+  "steps": [
+   "Start at 148. Jump on in hundreds to 648. Count the jumps.",
+   "Start at 197. Jump on in hundreds to 397. Count the jumps.",
+   "How much is 5 jumps of 100? How much is 2 jumps of 100?",
+   "So 148 + 500 = 648 and 397 − 200 = 197."
+  ],
+  "why": "Only the hundreds change: 5 jumps of 100 and 2 jumps of 100.",
+  "say": [
+   "Only the hundreds change.",
+   "148 + 500 = 648.",
+   "397 − 200 = 197."
+  ],
+  "answer": "The missing numbers are 500 and 200.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "5 jumps of 100 = [?]", 34], ["eq", "2 jumps of 100 = [?]", 34]]}, {"k": "gk", "p": [["eq", "148 + [500] = 648", 34], ["eq", "397 − [200] = 197", 34]]}]
+ },
+ "youdo-5": {
+  "goal": "We decide: is 736 − 700 = 036 correct?",
+  "steps": [
+   "7 hundreds − 7 hundreds = 0 hundreds.",
+   "3 tens and 6 ones are left.",
+   "We do not write a 0 in front of a number.",
+   "So circle No. 736 − 700 = 36."
+  ],
+  "why": "0 hundreds is not written at the front, so the answer is 36.",
+  "say": [
+   "7 hundreds − 7 hundreds = 0.",
+   "No 0 in front.",
+   "736 − 700 = 36."
+  ],
+  "answer": "No. 736 − 700 = 36."
+ },
+ "youdo-7": {
+  "goal": "We find: how many cakes the shop has now.",
+  "steps": [
+   "The shop has 295 cakes.",
+   "It bakes 400 more: 295 + 400 = 695.",
+   "Then it sells 100: 695 − 100 = 595.",
+   "So the shop has 595 cakes now."
+  ],
+  "why": "Add 4 hundreds, then take 1 hundred: only the hundreds digit changes.",
+  "say": [
+   "295 + 400 = 695.",
+   "695 − 100 = 595.",
+   "There are 595 cakes."
+  ],
+  "answer": "The shop has 595 cakes now."
+ },
+ "exit-1": {
+  "goal": "We find: 963 − 500, and the place that changed.",
+  "steps": [
+   "I know 9 − 5 = 4.",
+   "9 hundreds − 5 hundreds = 4 hundreds.",
+   "The tens and ones stay: 6 and 3.",
+   "So 963 − 500 = 463. Circle hundreds."
+  ],
+  "why": "500 is 5 hundreds, so only the hundreds digit changes.",
+  "say": [
+   "9 − 5 = 4.",
+   "963 − 500 = 463.",
+   "The hundreds changed."
+  ],
+  "answer": "963 − 500 = 463. The hundreds changed."
+ },
+ "warm-0": {
+  "goal": "We find: 13 − 5 = ?",
+  "steps": [
+   "Start at 13.",
+   "Jump back 3 to 10. 5 is 3 and 2.",
+   "10 − 2 = 8.",
+   "So 13 − 5 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 5 = 13.",
+  "say": [
+   "Jump back 3 to 10.",
+   "2 more back is 8.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 8 − 5 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 5.",
+   "Count what is left: 1, 2, 3.",
+   "So 8 − 5 = 3."
+  ],
+  "why": "8 take away 5 leaves 3. Check: 3 + 5 = 8.",
+  "say": [
+   "8 take away 5.",
+   "Count what is left.",
+   "8 − 5 = 3."
+  ],
+  "answer": "8 − 5 = 3."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 10 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 45 dh.",
+   "So the total is 45 dirhams."
+  ],
+  "why": "25 + 10 + 10 = 45 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 45.",
+   "It is 45 dirhams."
+  ],
+  "answer": "The total is 45 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: how many hundreds 461 has.",
+  "steps": [
+   "Say 461. Find the hundreds digit.",
+   "So 461 has 4 hundreds."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "461 has 4 hundreds."
+  ],
+  "answer": "461 has 4 hundreds."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 5 hundreds and 2 tens.",
+  "steps": [
+   "Hundreds: 5. Tens: 2. Ones: 0.",
+   "No ones: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 520."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 0 ones is 520.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 520."
+  ],
+  "answer": "The number is 520."
+ },
+ "warm-3": {
+  "goal": "We find: 5 groups of 3. 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ }
+}

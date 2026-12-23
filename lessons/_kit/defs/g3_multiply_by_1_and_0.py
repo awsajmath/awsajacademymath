@@ -62,6 +62,15 @@ WARM4 = [
          when="last term", calc=False),
 ]
 
+
+def _one_and_none():
+    """4 plates with 1 strawberry (4 × 1 = 4) over 4 empty plates (4 × 0 = 0): both rules of the lesson in one picture"""
+    inner = lambda pic: pic[pic.index(">") + 1:pic.rindex("</svg>")]
+    words = lambda y, t: f'<text x="665" y="{y}" font-family="Andika, sans-serif" font-weight="700" font-size="44">{t}</text>'
+    return nc(svg._svg(860, 260, f'<g transform="translate(0,-10)">{inner(plates(4, 1))}</g>{words(82, "4 × 1 = 4")}'
+                                 f'<g transform="translate(0,130)">{inner(plates(4, 0))}</g>{words(222, "4 × 0 = 0")}'))
+
+
 L = dict(
     id="G3_Multiply_by_1_and_0", warm_h=30, check_h=46,
     tools=["equalgroups", "array", "multchart", "counters"],
@@ -77,7 +86,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("factor", "a number we multiply"), ("product", "the answer when we multiply"), ("zero", "0, none")],
-        svg=plates(4, 1),
+        svg=_one_and_none(),
         rule="Any number × 1 = the same number. Any number × 0 = 0.",
         stem="___ lots of 1 = ___. ___ lots of 0 = 0.",
     ),
@@ -93,7 +102,7 @@ L = dict(
         dict(prompt="Write a multiplication for the strawberries.", svg=plates(6, 1, per=4), work=fr("{B} × {B} = {B}"), a="6 × 1 = 6"),
         dict(prompt="There are 8 vases. There are 0 flowers in each vase. Write a multiplication.", svg=vases(8, w=46, h=62, gap=14),
              work=fr("{B} × {B} = {B}"), a="8 × 0 = 0"),
-        dict(prompt="Tiny says 9 × 0 = 9. Circle True or False. Explain.", work=TF + fr("9 × 0 = {B}"),
+        dict(prompt="Faisal says 9 × 0 = 9. Circle True or False. Explain.", work=TF + fr("9 × 0 = {B}"),
              a="False. 9 lots of 0 = 0."),
         dict(prompt="Which is greater? Circle it.", work=mc(["379 × 0", "1 × 7", "They are equal."]),
              a="b) 1 × 7 = 7. 379 × 0 = 0."),
@@ -106,8 +115,8 @@ L = dict(
              a="b) 95 × 0 and c) 0 × 16"),
         dict(stars=2, prompt="Find b. Do not work it out.", work=big("37 × b = 0") + fr("b = {B}") + big("25 × b = 25") + fr("b = {B}"),
              a="b = 0; b = 1"),
-        dict(stars=2, prompt="Eva says 1 × 8 = 9. Circle True or False. Explain.", work=TF + fr("1 × 8 = {B}"),
-             a="False. 1 lot of 8 = 8. Eva added."),
+        dict(stars=2, prompt="Eman says 1 × 8 = 9. Circle True or False. Explain.", work=TF + fr("1 × 8 = {B}"),
+             a="False. 1 group of 8 = 8. Eman added."),
         dict(stars=3, prompt="Find b. Do not work it out.", work=big("(3 × 6) × 8") + big("= b × (6 × 8)") + fr("b = {B}"),
              a="b = 3 (the same 3 factors, grouped in a different way)"),
         dict(stars=3, prompt="Multiply all the cards. What is the product? Explain how you know.", svg=cards([3, 4, 0, 9, 1, 2]),
@@ -153,7 +162,7 @@ L["guide"] = guide(
            "Use the rule in a chain: 5 × 1 × 3 = 5 × 3."],
     ido_watch=["<b>4 × 0 = 4:</b> “Look at the plates. How many strawberries in all?”", "<b>4 × 1 = 5:</b> “That is 4 + 1. We have 4 lots of 1.”"],
     talk="Partner A points to the plates and says “___ lots of ___.” Partner B writes the multiplication.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “9 lots of 0. Draw 9 empty plates. How many?”", "<b>Picks 379 × 0:</b> “379 groups of 0 is still 0.”"],
+    wedo_watch=["<b>Agrees with Faisal:</b> “9 lots of 0. Draw 9 empty plates. How many?”", "<b>Picks 379 × 0:</b> “379 groups of 0 is still 0.”"],
     stuck="Draw empty plates for × 0 and plates of 1 for × 1. Ask: “Is the answer the number, or 0?”",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: a × 1 = a and a × 0 = 0 from the pictures. Leave the “Find b” grouping problem and the cards (★★★) until the rules are secure.",
@@ -196,8 +205,8 @@ _NOTES = {
           "Frame: “6 lots of 1 = ___.”", "Touch each plate.", "Writing 6 × 6. Response: “How many on each plate?”", tools=[EQG(6, 1)]),
         N("In this problem we write a multiplication for empty vases.", "8 vases, 0 in each: 8 × 0 = 0.", ["8 vases.", "0 in each.", "8 × 0 = 0."],
           "Point to “each”. Frame: “8 lots of 0 = 0.”", "Draw 8 empty circles.", "Writing 8 × 0 = 8. Response: “How many flowers in all?”"),
-        N("In this problem we check Tiny's work.", "9 × 0 is 9 lots of 0: 0. Tiny gave the number back, like × 1.",
-          ["9 groups of 0.", "0 in all.", "Circle False."], "Frame: “Tiny is wrong because ___ lots of 0 = 0.”",
+        N("In this problem we check Faisal's work.", "9 × 0 is 9 lots of 0: 0. Faisal gave the number back, like × 1.",
+          ["9 groups of 0.", "0 in all.", "Circle False."], "Frame: “Faisal is wrong because ___ lots of 0 = 0.”",
           "Draw 9 empty plates.", "Circling True. Response: “Is that × 1 or × 0?”"),
         N("In this problem we compare 379 × 0 and 1 × 7.", "379 × 0 = 0 and 1 × 7 = 7. 7 is greater.", ["379 × 0 = 0.", "1 × 7 = 7.", "Circle b)."],
           "Frame: “___ is greater because ___.”", "Forced choice: “Is it 379 or 0?”", "Picking 379 × 0. Response: “379 groups of nothing. How many?”"),
@@ -217,8 +226,8 @@ _NOTES = {
         N("In this problem we find b without working it out.", "37 × b = 0, so b is 0. 25 × b = 25, so b is 1.", ["Product 0: b = 0.", "Same number: b = 1."],
           "Frame: “The product is ___, so b is ___.”", "Forced choice: 0 or 1.", "b = 37. Response: “37 × 37 is not 0.”",
           tell="“b is a letter for a number.”"),
-        N("In this problem we check Eva's work.", "1 × 8 is 1 lot of 8: 8. Eva added 1 + 8 = 9.", ["1 group of 8.", "8.", "Circle False."],
-          "Frame: “Eva added. 1 × 8 = ___.”", "1 plate of 8 counters.", "Circling True. Response: “Is × the same as +?”", tell="“× 1 is not + 1.”"),
+        N("In this problem we check Eman's work.", "1 × 8 is 1 lot of 8: 8. Eman added 1 + 8 = 9.", ["1 group of 8.", "8.", "Circle False."],
+          "Frame: “Eman added. 1 × 8 = ___.”", "1 plate of 8 counters.", "Circling True. Response: “Is × the same as +?”", tell="“× 1 is not + 1.”"),
         N("In this problem we find b with 3 factors.", "Both sides multiply 3, 6 and 8. Only the grouping changes, so b = 3.",
           ["Left: 3, 6, 8.", "Right: b, 6, 8.", "b = 3."], "Frame: “The factors are the same, so b = ___.”",
           "Match the factors with lines.", "Working out 144. Response: “Do not work it out. Match the factors.”", tell="“Look at the factors on each side.”",
@@ -285,7 +294,7 @@ _SUP = {
               S(["1 plate with how many cubes makes 14? 14.", "12 plates: how many on each to make 0? 0."], ["Draw 1 circle with 14 dots.", "Draw 12 empty circles."], "“Which rule fits: × 1 or × 0?”", "Try a number and check.", _TOOLS["youdo"][2]),
               S(["Model each one with plates and cubes.", "Which ones have 0 cubes in all?"], ["Circle each 0 factor.", "Write the product next to each."], "“A factor of 0 makes the product 0.”", "The 0 can be first or second.", _TOOLS["youdo"][3]),
               S(["37 plates: what goes on each to make 0? Nothing: 0.", "25 plates: what goes on each to make 25? 1."], ["Write 37 × 0 = 0 and 25 × 1 = 25."], "“Product 0: b is 0. Same number: b is 1.”", "Forced choice: 0 or 1.", _TOOLS["youdo"][4]),
-              S(["Put 1 plate with 8 cubes.", "Count: 8, not 9."], ["Draw 1 circle with 8 dots.", "Draw 8 + 1 on a number line: that is 9."], "“1 × 8 is 1 group of 8. Eva added.”", "Compare + 1 and × 1 side by side.", _TOOLS["youdo"][5]),
+              S(["Put 1 plate with 8 cubes.", "Count: 8, not 9."], ["Draw 1 circle with 8 dots.", "Draw 8 + 1 on a number line: that is 9."], "“1 × 8 is 1 group of 8. Eman added.”", "Compare + 1 and × 1 side by side.", _TOOLS["youdo"][5]),
               S(["Write 3, 6, 8 on cards for each side.", "Match the cards with string."], ["Draw lines from each factor on the left to the same factor on the right."], "“Same factors, grouped in a different way: same product.”", "Do not work it out: match.", _TOOLS["youdo"][6]),
               S(["Put the 6 cards in a row.", "Cover all but the 0.", "Any number × 0 = 0."], ["Circle the 0 card.", "Write: a factor is 0, so the product is 0."], "“If one factor is 0, the product is 0.”", "Start with 3 × 0, then add more cards.", _TOOLS["youdo"][7]),
               G0(6),
@@ -309,8 +318,8 @@ L["warm4_guides"] = [
        point="8 × 3 is 8 groups of 3.", ell="Frame: “8 × 3 = ___.”", tier2="Give a multiplication chart.",
        watch="Writing 11 (8 + 3). Response: “8 groups of 3.”", tools=[MCH(3), EQG(8, 3)],
        support=S(["Make 8 groups of 3 counters.", "Count in 3s: 24."], ["Draw 8 circles with 3 dots each.", "Count in 3s."], "“8 groups of 3.”", "Use 4 × 3 = 12, then double.", [EQG(8, 3)])),
-    gd(intro="In this box we add.", steps=["Write 56 + 27 in columns.", "Ones: 6 + 7 = 13. Write 3, carry 1 ten.", "Tens: 5 + 2 + 1 = 8.", "Write 83."],
-       point="13 ones is 1 ten and 3 ones, so we regroup.", ell="Frame: “56 + 27 = ___.”", tier2="Give base 10 blocks.",
+    gd(intro="In this box we add.", steps=["Write 56 + 27 in columns.", "Ones: 6 + 7 = 13. Write 3, exchange 10 ones for 1 ten.", "Tens: 5 + 2 + 1 = 8.", "Write 83."],
+       point="13 ones is 1 ten and 3 ones, so we exchange.", ell="Frame: “56 + 27 = ___.”", tier2="Give base 10 blocks.",
        watch="Writing 713 (no regrouping). Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 56, "b": 27, "mode": "steps"}],
        support=S(["Make 56 and 27 with tens and ones.", "Put the ones together: 13. Swap 10 ones for 1 ten.", "Count: 83."], ["Draw a number line.", "Jump 20 from 56 to 76, then 7 to 83."],
                  "“10 ones make 1 ten.”", "Add 56 + 20 first.", [{"k": "numberline", "from": 50, "to": 90, "step": 5, "marks": [56], "jumps": [[56, 76, "+20"], [76, 83, "+7"]]}])),

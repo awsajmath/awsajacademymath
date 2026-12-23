@@ -1,0 +1,484 @@
+{
+ "ido-0": {
+  "goal": "We find: the missing number in 6.2 × ? = 620.",
+  "steps": [
+   "Write 6.2 in a place value chart, and 620 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "2 places is × 100.",
+   "So 6.2 × 100 = 620."
+  ],
+  "why": "Check: 6.2 × 100 moves every digit 2 places left: 620.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "6.2 × 100 = 620."
+  ],
+  "answer": "6.2 × 100 = 620.",
+  "keep": [{"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× ?", "620"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× ?", "620"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]], "hr": [1]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× 100", "620"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× ?", "620"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× ?", "620"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {}]}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {"T": 6, "O": 2}], "gone": {"O": 6, "t": 2}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 6, "O": 2}, {"H": 6, "T": 2}], "gone": {"T": 6, "O": 2}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {"T": 6, "O": 2}, {"H": 6, "T": 2}]}]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "4.3 and 4,300: each digit moved 3 places left. × 1,000.",
+   "43 and 0.43: each digit moved 2 places right. ÷ 100.",
+   "So 4.3 × 1,000 = 4,300 and 43 ÷ 100 = 0.43."
+  ],
+  "why": "1 place is 10, 2 places is 100, 3 places is 1,000.",
+  "say": [
+   "Count the places moved.",
+   "3 places: 1,000.",
+   "2 places: 100."
+  ],
+  "answer": "1,000. 100.",
+  "keep": [{"k": "pv", "cols": "Th H T O . t", "rows": [["", "4.3"], ["× 1,000", "4,300"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ 100", "0.43"]], "move": [0, 1]}, {"k": "eq", "rows": ["4.3 × [1,000] = 4,300", "43 ÷ [100] = 0.43"]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O . t", "rows": [["", "4.3"], ["× ?", "4,300"]]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["", "4.3"], ["× ?", "4,300"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ ?", "0.43"]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ ?", "0.43"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O . t", "cnt": [{"O": 4, "t": 3}, {}]}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"O": 4, "t": 3}, {"T": 4, "O": 3}], "gone": {"O": 4, "t": 3}}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"T": 4, "O": 3}, {"H": 4, "T": 3}], "gone": {"T": 4, "O": 3}}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"O": 4, "t": 3}, {"T": 4, "O": 3}, {"H": 4, "T": 3}, {"Th": 4, "H": 3}]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ ?", "0.43"]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ ?", "0.43"]], "move": [0, 1]}]
+ },
+ "wedo-2": {
+  "goal": "We find: the start number in ? ÷ 100 = 0.594.",
+  "steps": [
+   "Write 0.594 in a place value chart.",
+   "Undo ÷ 100 with × 100: each digit moves 2 places left.",
+   "5 tenths become 5 tens. 9 hundredths become 9 ones. 4 thousandths become 4 tenths.",
+   "So 59.4 ÷ 100 = 0.594."
+  ],
+  "why": "0.594 × 100 = 59.4, and 59.4 ÷ 100 takes it back.",
+  "say": [
+   "Undo with × 100.",
+   "2 places left.",
+   "The start is 59.4."
+  ],
+  "answer": "59.4 ÷ 100 = 0.594.",
+  "keep": [{"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", ""]]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", "??.?"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", "59.4"]], "hl": ["T", "O", "t"]}, {"k": "eq", "rows": ["[59.4] ÷ 100 = 0.594"]}],
+  "seePics": [{"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", ""]]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", "??.?"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", "59.?"]], "hl": ["t"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "59.?"], ["÷ 100", "0.594"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 0.594", "0.594 × 100 = ?"]}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {"T": 1, "O": 1, "t": 1}], "gone": {"t": 1, "h": 1, "th": 1}}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {"T": 5, "O": 9, "t": 4}], "gone": {"t": 5, "h": 9, "th": 4}, "hl": ["T", "O", "t"]}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"T": 5, "O": 9, "t": 4}], "rows": ["??.?"]}]
+ },
+ "youdo-0": {
+  "goal": "We find: how the digits moved, and the missing number.",
+  "steps": [
+   "Look at 8.1 and 81 in the chart.",
+   "8 ones became 8 tens. Each digit moved 1 place left.",
+   "1 place left is × 10.",
+   "So the digits moved 1 place to the left. 8.1 × 10 = 81."
+  ],
+  "why": "Check: 8.1 × 10 = 81.",
+  "say": [
+   "1 place left.",
+   "That is × 10.",
+   "8.1 × 10 = 81."
+  ],
+  "answer": "1 place to the left. 8.1 × 10 = 81.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× ?", "81"]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× ?", "81"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]], "hr": [0]}, {"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× 10", "81"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× ?", "81"]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× ?", "81"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]]}],
+  "makePics": [{"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {}]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {"T": 8, "O": 1}], "gone": {"O": 8, "t": 1}}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 8, "O": 1}], "rows": ["81"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {"T": 8, "O": 1}]}]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing number in 5.6 × ? = 560.",
+  "steps": [
+   "Write 5.6 in a place value chart, and 560 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "2 places is × 100.",
+   "So 5.6 × 100 = 560."
+  ],
+  "why": "Check: 5.6 × 100 moves every digit 2 places left: 560.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "5.6 × 100 = 560."
+  ],
+  "answer": "5.6 × 100 = 560.",
+  "keep": [{"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× ?", "560"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× ?", "560"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]], "hr": [1]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× 100", "560"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× ?", "560"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× ?", "560"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O . t", "cnt": [{"O": 5, "t": 6}, {}]}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 5, "t": 6}, {"T": 5, "O": 6}], "gone": {"O": 5, "t": 6}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 5, "O": 6}, {"H": 5, "T": 6}], "gone": {"T": 5, "O": 6}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 5, "t": 6}, {"T": 5, "O": 6}, {"H": 5, "T": 6}]}]
+ },
+ "exit-0": {
+  "goal": "We find: the missing number in 7.7 × ? = 770.",
+  "steps": [
+   "Write 7.7 in a place value chart, and 770 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "1 place to the left is × 10. What is 2 places?",
+   "So 2 places is × 100. 7.7 × 100 = 770."
+  ],
+  "why": "Check: 7.7 × 100 moves every digit 2 places left: 770.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "7.7 × 100 = 770."
+  ],
+  "answer": "7.7 × 100 = 770.",
+  "note": "Exit answer key is empty; 100 is worked out (the digits move 2 places left).",
+  "keep": [{"k": "pv", "cols": "H T O . t", "rows": ["7.7", "770"], "same": true}, {"k": "pv", "cols": "H T O . t", "rows": ["7.7", "770"], "same": true, "move": [0, 1]}, {"k": "tab", "head": ["Places moved left", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× ?"], ["3 places", "× 1,000"]], "hr": [1]}, [{"k": "pv", "cols": "H T O . t", "rows": ["7.7", "770"], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["7.7 × 100 = 770"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the start number in ? ÷ 10 = 0.95.",
+  "steps": [
+   "Write 0.95 in a place value chart. It is the number after ÷ 10.",
+   "Undo ÷ 10 with × 10: each digit moves 1 place left.",
+   "9 tenths become 9 ones. What do 5 hundredths become?",
+   "So 5 hundredths become 5 tenths. The start number is 9.5. Check: 9.5 ÷ 10 = 0.95."
+  ],
+  "why": "0.95 × 10 = 9.5, and 9.5 ÷ 10 takes it back.",
+  "say": [
+   "Undo with × 10.",
+   "1 place left.",
+   "The start is 9.5."
+  ],
+  "answer": "9.5 ÷ 10 = 0.95.",
+  "note": "Exit answer key is empty; 9.5 is worked out (0.95 × 10).",
+  "keep": [[{"k": "eq", "rows": ["? ÷ 10 = 0.95"]}, {"k": "pv", "cols": "T O . t h", "rows": [["start", ""], ["÷ 10", "0.95"]], "same": true}], {"k": "pv", "cols": "T O . t h", "rows": [["÷ 10", "0.95"], ["start", "?.?"]], "same": true, "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["÷ 10", "0.95"], ["start", "9.?"]], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "9.5"], ["÷ 10", "0.95"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["9.5 ÷ 10 = 0.95"]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number in 72 ÷ ? = 7.2.",
+  "steps": [
+   "Write 72 in a place value chart, and 7.2 under it.",
+   "How many places did each digit move? 1 place to the right.",
+   "1 place is ÷ 10.",
+   "So 72 ÷ 10 = 7.2."
+  ],
+  "why": "Check: 72 ÷ 10 moves every digit 1 place right: 7.2.",
+  "say": [
+   "Count the places moved.",
+   "1 place: 10.",
+   "72 ÷ 10 = 7.2."
+  ],
+  "answer": "72 ÷ 10 = 7.2.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ ?", "7.2"]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ ?", "7.2"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "÷ 10"], ["2 places", "÷ 100"], ["3 places", "÷ 1,000"]], "hr": [0]}, {"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ 10", "7.2"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ ?", "7.2"]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ ?", "7.2"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 2}, {}]}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 2}, {"O": 7, "t": 2}], "gone": {"T": 7, "O": 2}}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 7, "t": 2}], "rows": ["7.2"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 2}, {"O": 7, "t": 2}]}]
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "pre-2": {
+  "goal": "We decide: what undoes × 100? We circle it.",
+  "steps": [
+   "× 100 makes a number 100 times bigger.",
+   "To get back, make it 100 times smaller.",
+   "÷ 10 only makes it 10 times smaller.",
+   "So circle ÷ 100."
+  ],
+  "why": "÷ 100 is the inverse of × 100.",
+  "say": [
+   "× 100 makes it bigger.",
+   "÷ 100 undoes × 100."
+  ],
+  "answer": "÷ 100."
+ },
+ "warm-1": {
+  "goal": "We find: 4.3 × 10 = ?",
+  "steps": [
+   "Put 4.3 on a place value chart.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 ones become 4 tens. 3 tenths become 3 ones.",
+   "So 4.3 × 10 = 43."
+  ],
+  "why": "Every digit is 10 times greater. The point stays.",
+  "say": [
+   "Each digit moves 1 place left.",
+   "4.3 × 10 = 43."
+  ],
+  "answer": "4.3 × 10 = 43.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", ""]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "43"]], "hl": ["O", "T"]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "43"]], "ring": [[1, "T"], [1, "O"]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: the start numbers. ? × 10 = 6.5 and ? ÷ 1,000 = 0.024.",
+  "steps": [
+   "× 10 is undone by ÷ 10: 6.5 ÷ 10. Each digit moves 1 place right: 0.65.",
+   "÷ 1,000 is undone by × 1,000: 0.024 × 1,000.",
+   "Each digit moves 3 places left: 24.",
+   "So the start numbers are 0.65 and 24."
+  ],
+  "why": "Check: 0.65 × 10 = 6.5 and 24 ÷ 1,000 = 0.024.",
+  "say": [
+   "6.5 ÷ 10 = 0.65.",
+   "0.024 × 1,000 = 24."
+  ],
+  "answer": "0.65 and 24.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", "0.65"]], "move": [0, 1]}, {"k": "eq", "rows": ["? ÷ 1,000 = 0.024", "0.024 × 1,000 = ?"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.024"], ["× 1,000", "24"]], "move": [0, 1]}, {"k": "eq", "rows": ["[0.65] × 10 = 6.5", "[24] ÷ 1,000 = 0.024"]}],
+  "seePics": [{"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", ""]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", "_.??"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", "_.65"]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", "?.65"]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.6?"], ["× 10", "6.5"]], "move": [0, 1]}, {"k": "eq", "rows": ["? ÷ 1,000 = 0.024"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.024"], ["× 1,000", "??"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {}]}, {"k": "eq", "rows": ["? × 10 = 6.5", "6.5 ÷ 10 = ?"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {"t": 1, "h": 1}], "gone": {"O": 1, "t": 1}}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {"t": 6, "h": 5}], "gone": {"O": 6, "t": 5}, "hl": ["t", "h"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"t": 6, "h": 5}], "rows": ["?.??"]}, {"k": "eq", "rows": ["? ÷ 1,000 = 0.024"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.024"], ["× 1,000", "??"]], "move": [0, 1]}]
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "3.4 × 100: digits move 2 places left. 340. True.",
+   "9 ÷ 100: digits move 2 places right. 0.09, not 0.9. False.",
+   "0.5 × 1,000: digits move 3 places left. 500. True.",
+   "So 3.4 × 100: True. 9 ÷ 100: False. 0.5 × 1,000: True."
+  ],
+  "why": "9 ones ÷ 100 lands in the hundredths: 0.09.",
+  "say": [
+   "Rows 1 and 3 are true.",
+   "9 ÷ 100 is 0.09."
+  ],
+  "answer": "True. False (9 ÷ 100 = 0.09). True.",
+  "pic": {
+   "fp": "1oqjpfz",
+   "make": [
+    ["Make 3.4. For × 100, move all counters 2 places left. Read the number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"O": 3, "t": 4}, {"H": 3, "T": 4}]}],
+    ["Make 9. For ÷ 100, move all counters 2 places right. Are they in the tenths?", {"k": "pv", "cols": "H T O . t h", "cnt": [{"O": 9}, {"h": 9}]}],
+    ["Make 0.5. For × 1,000, move all counters 3 places left. Read the number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"t": 5}, {"H": 5}]}]
+   ],
+   "see": [
+    ["3.4 × 100: each digit moves 2 places left. Write 0 in the ones place.", {"k": "pv", "cols": "H T O . t h", "rows": ["3.4", "340"], "move": [0, 1]}],
+    ["9 ÷ 100: the 9 moves 2 places right. It lands in the hundredths.", {"k": "pv", "cols": "H T O . t h", "rows": ["9", "0.09"], "move": [0, 1]}],
+    ["0.5 × 1,000: the 5 moves 3 places left. It lands in the hundreds.", {"k": "pv", "cols": "H T O . t h", "rows": ["0.5", "500"], "move": [0, 1]}],
+    ["So look at each row. Same number: True. Different number: False.", {"k": "tab", "head": ["Card says", "Chart shows", "True or False"], "rows": [["3.4 × 100 = 340", "340", "?"], ["9 ÷ 100 = 0.9", "0.09", "?"], ["0.5 × 1,000 = 500", "500", "?"]]}]
+   ]
+  },
+  "fill": ["✓", "✗", "✓"]
+ },
+ "warm-2": {
+  "goal": "We find: 456 + 375 = .",
+  "steps": [
+   "Write 456 over 375, ones under ones.",
+   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten: 1 one left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 456 + 375 = 831."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 11. Exchange 10.",
+   "Tens: 13. Exchange 10.",
+   "456 + 375 = 831."
+  ],
+  "answer": "456 + 375 = 831."
+ },
+ "pre-0": {
+  "goal": "We find: how many places the digits move for × 100.",
+  "steps": [
+   "100 = 10 × 10.",
+   "The first × 10 moves the digits 1 place left.",
+   "The second × 10 moves them 1 more place left.",
+   "So the digits move 1 + 1 = 2 places. Circle 2."
+  ],
+  "why": "Each × 10 is 1 place. × 100 is × 10 and × 10 again.",
+  "say": [
+   "100 is 10 × 10.",
+   "The digits move 2 places."
+  ],
+  "answer": "The digits move 2 places.",
+  "pic": {
+   "fp": "1y3a08j",
+   "see": [
+    ["Write 3 in the chart. × 10 moves it to the tens: 1 place.", {"k": "pv", "cols": "H T O", "rows": ["3", "30", ""], "move": [0, 1]}],
+    ["100 = 10 × 10. × 10 again moves it to the hundreds: 1 more place.", {"k": "pv", "cols": "H T O", "rows": ["3", "30", "300"], "move": [1, 2]}],
+    ["So count the places from 3 to 300. Circle 1, 2 or 3.", [{"k": "pv", "cols": "H T O", "rows": ["3", "300"], "move": [0, 1]}, {"k": "cards", "items": ["1", "2", "3"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: which way the digits move for ÷ 10.",
+  "steps": [
+   "45 is 4 tens and 5 ones.",
+   "45 ÷ 10 = 4.5. The number gets smaller.",
+   "The 4 moves from the tens to the ones.",
+   "So the digits move right. Circle right."
+  ],
+  "why": "Places on the right are worth less.",
+  "say": [
+   "÷ 10 makes a number smaller.",
+   "The digits move right."
+  ],
+  "answer": "The digits move right.",
+  "pic": {
+   "fp": "16afvhb",
+   "see": [
+    ["Write 45 in the chart: 4 tens and 5 ones.", {"k": "pv", "cols": "T O . t", "rows": ["45", ""]}],
+    ["÷ 10 makes it smaller. 45 ÷ 10 = 4.5. Write 4.5 under it.", {"k": "pv", "cols": "T O . t", "rows": ["45", "4.5"]}],
+    ["So find the 4 in both rows. Circle which way it moved: left or right.", [{"k": "pv", "cols": "T O . t", "rows": ["45", "4.5"], "ring": [[0, "T"], [1, "O"]]}, {"k": "cards", "items": ["left", "right"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the angle less than a right angle.",
+  "steps": [
+   "A right angle is a square corner: 90°.",
+   "An obtuse angle is more than 90°.",
+   "The last name is for angles less than 90°.",
+   "So circle acute."
+  ],
+  "why": "We name an angle by comparing it with a square corner.",
+  "say": [
+   "A right angle is 90°.",
+   "Acute is less than 90°."
+  ],
+  "answer": "An acute angle is less than a right angle.",
+  "pic": {
+   "fp": "26963d",
+   "see": [
+    ["Draw a right angle. It is a square corner: 90°.", {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right"}]}],
+    ["Draw a smaller angle and a bigger angle. The bigger one is obtuse.", {"k": "angle", "angles": [{"parts": [[40, "", "g"]], "t": "?"}, {"parts": [[90, "90°"]], "t": "right"}, {"parts": [[130, "", "p"]], "t": "obtuse"}]}],
+    ["So circle the name of the smaller angle.", [{"k": "angle", "angles": [{"parts": [[40, "", "g"]], "t": "?"}, {"parts": [[90, "90°"]], "t": "right"}, {"parts": [[130, "", "p"]], "t": "obtuse"}]}, {"k": "cards", "items": ["acute", "right", "obtuse"]}]]
+   ]
+  },
+  "fill": ["acute"]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "The start is missing. ? × 100 = 380.",
+   "The inverse of × 100 is ÷ 100.",
+   "Each digit of 380 moves 2 places right.",
+   "So 380 ÷ 100 = 3.8. Circle b)."
+  ],
+  "why": "÷ 100 takes us back to the start number.",
+  "say": [
+   "Go back with the inverse.",
+   "380 ÷ 100 = 3.8.",
+   "I circle b."
+  ],
+  "answer": "b) 3.8. The check: 3.8 × 100 = 380.",
+  "pic": {
+   "fp": "6qtih8",
+   "make": [
+    ["Make 380 with counters. This is the end number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 3, "T": 8}]}],
+    ["Go back. The inverse of × 100 is ÷ 100. First ÷ 10: move 1 place right.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"T": 3, "O": 8}]}],
+    ["÷ 10 again: move the counters to the gold columns. Read the start number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"T": 3, "O": 8}], "hl": ["O", "t"]}]
+   ],
+   "see": [
+    ["Draw the machine. A number goes in, × 100, and 380 comes out.", {"k": "mach", "in": "?", "ops": ["× 100"], "out": "380"}],
+    ["We want the start. Go back with the inverse: ÷ 100.", {"+": 1, "back": ["÷ 100"]}],
+    ["÷ 100: each digit of 380 moves 2 places right.", {"k": "pv", "cols": "H T O . t h", "rows": ["380", "?.?"], "move": [0, 1]}],
+    ["So circle the start number. Check: is it 380 after × 100?", [{"k": "mach", "in": "?", "ops": ["× 100"], "out": "380", "back": ["÷ 100"]}, {"k": "cards", "items": ["a) 38", "b) 3.8", "c) 0.38", "d) 3,800"]}]]
+   ]
+  },
+  "fill": ["3.8"]
+ },
+ "ido-1": {
+  "goal": "We find: Rashid's start number.",
+  "steps": [
+   "The end number is 4.32. The start is missing.",
+   "Rashid did ÷ 10. × 10 undoes it.",
+   "× 10: every digit moves 1 place left.",
+   "So 4.32 × 10 = 43.2. The start number is 43.2."
+  ],
+  "why": "× 10 undoes ÷ 10. Check: 43.2 ÷ 10 = 4.32.",
+  "say": [
+   "Start at the end.",
+   "× 10 undoes ÷ 10.",
+   "Digits move 1 place left."
+  ],
+  "answer": "Rashid's start number is 43.2.",
+  "pic": {
+   "fp": "iwv5ys",
+   "make": [
+    ["Put 4.32 on the chart with counters.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 4, "t": 3, "h": 2}]}],
+    ["÷ 10 moved every digit 1 place right. Move the 4 ones back, 1 place left. What are they now?", {"+": 1, "hl": ["O"]}],
+    ["They are 4 tens now.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 4, "t": 3, "h": 2}, {"T": 4}], "hl": ["T"]}],
+    ["Move the 3 tenths and the 2 hundredths 1 place left too. Read the start number.", {"+": 1, "hl": ["t", "h"]}]
+   ],
+   "see": [
+    ["Look at the machine. The start box is empty. The end is 4.32.", {"k": "own", "marks": [["ring", 190, 36, 110, 88]]}],
+    ["We go back from the end to the start. What undoes ÷ 10?", {"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "?", "r", 24]], "crop": [0, 0, 304, 190]}],
+    ["× 10 undoes ÷ 10. Now find 4.32 × 10.", {"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190]}],
+    ["× 10: every digit moves 1 place left. Where does the 4 go?", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", ""], "ring": [[0, "O"]]}]],
+    ["The 4 ones become 4 tens.", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", "4?.?"], "hl": ["T"]}]],
+    ["So move the 3 and the 2 the same way. Write the start number.", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", "4?.?"], "hl": ["O", "t"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 190, 36, 110, 88]]},
+    {"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190]},
+    [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", ""], "ring": [[0, "O"]]}],
+    [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24], ["t", 54, 80, "43.2", "b", 32]], "crop": [0, 0, 304, 190], "h": 170}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", "43.2"]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: was 27.5 multiplied or divided?",
+  "steps": [
+   "The 2 was 2 tens. Now it is 2 ones.",
+   "The 7 and the 5 moved the same way.",
+   "2.75 is smaller than 27.5.",
+   "So circle divided. The digits moved 1 place to the right."
+  ],
+  "why": "÷ 10 makes every digit worth 10 times less, so it moves 1 place right.",
+  "say": [
+   "Find the same digit.",
+   "Count the places.",
+   "Smaller number: divided."
+  ],
+  "answer": "The number was divided by 10. The digits moved 1 place to the right.",
+  "pic": {
+   "fp": "1l2ippx",
+   "make": [
+    ["Put 27.5 on the chart with counters.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "O": 7, "t": 5}]}],
+    ["Put 2.75 in the row under it.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "O": 7, "t": 5}, {"O": 2, "t": 7, "h": 5}]}],
+    ["Put a finger on the 2 tens. Slide it to the 2 counters in the row below. Which way did it move?", {"+": 1, "hl": ["T", "O"]}],
+    ["Do it again with the 7 counters. Then the 5 counters. Is it the same move?", {"+": 1, "hl": ["O", "t", "h"]}]
+   ],
+   "see": [
+    ["Look at the chart. The top number is 27.5. The number under it is 2.75.", {"k": "own", "marks": []}],
+    ["Find the 2 in both rows. The top 2 is 2 tens. What is the 2 under it?", {"k": "own", "marks": [["ring", 164, 192, 50, 42]]}],
+    ["It is 2 ones. Count the places from tens to ones. Did the 2 move left or right?", {"k": "own", "marks": [["ring", 164, 192, 50, 42], ["arrow", 150, 176, 176, 204, "r"]]}],
+    ["Do the 7 and the 5 move the same way?", {"k": "own", "marks": [["arrow", 203, 176, 230, 204, "r"], ["arrow", 258, 176, 284, 204, "r"]]}],
+    ["Yes, they do. × 10 makes a number greater. ÷ 10 makes it smaller. Look at 27.5 and 2.75.", [{"k": "own", "marks": [], "h": 170}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "pts": [[27.5, "27.5", "o"], [2.75, "2.75", "b"]]}]],
+    ["So circle multiplied or divided. Write how many places, and left or right.", [{"k": "own", "marks": [["arrow", 150, 176, 176, 204, "r"]], "h": 170}, {"k": "cards", "items": ["multiplied", "divided", "left", "right"], "w": 2}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 164, 192, 50, 42], ["arrow", 150, 176, 176, 204, "r"]]},
+    {"k": "own", "marks": [["arrow", 203, 176, 230, 204, "r"], ["arrow", 258, 176, 284, 204, "r"]]},
+    [{"k": "own", "marks": [], "h": 170}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "pts": [[27.5, "27.5", "o"], [2.75, "2.75", "b"]]}],
+    [{"k": "own", "h": 230, "crop": [60, 0, 314, 240], "marks": [["fill", 110, 54, 51, 27, "w"], ["t", 138, 68, "÷ 10", "b", 28], ["fill", 154, 90, 18, 19, "w"], ["t", 163, 101, "1", "b", 24], ["arrow", 150, 176, 176, 204, "r"]]}, {"k": "cards", "items": ["multiplied", "divided"]}, {"k": "gk", "p": [["eq", "1 place to the {b:right}", 30]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: my number.",
+  "steps": [
+   "The end number is 37.2. Work backward.",
+   "Undo ÷ 100 first. 37.2 × 100 = 3,720.",
+   "Then undo × 1,000. Use ÷ 1,000.",
+   "So 3,720 ÷ 1,000 = 3.72. My number is 3.72."
+  ],
+  "why": "We undo the last step first. Check: 3.72 × 1,000 = 3,720 and 3,720 ÷ 100 = 37.2.",
+  "say": [
+   "Start at the end.",
+   "Undo the last step first.",
+   "Then undo the first step."
+  ],
+  "answer": "My number is 3.72.",
+  "pic": {
+   "fp": "49v9nr",
+   "make": [
+    ["Put 37.2 on the chart with counters.", {"k": "pv", "cols": "Th H T O . t h", "cnt": [{"T": 3, "O": 7, "t": 2}]}],
+    ["Undo ÷ 100 first. Move every counter 2 places left. What number is it?", {"+": 1, "hl": ["T", "O", "t"]}],
+    ["It is 3,720.", {"k": "pv", "cols": "Th H T O . t h", "cnt": [{"T": 3, "O": 7, "t": 2}, {"Th": 3, "H": 7, "T": 2}], "hl": ["Th", "H", "T"]}],
+    ["Undo × 1,000. Move every counter 3 places right. Read your number.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the machine. The first box is empty. The end is 37.2.", {"k": "own", "marks": [["ring", 440, 36, 110, 88]]}],
+    ["Start at the end. Undo the last step first. What undoes ÷ 100?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "?", "r", 24]], "crop": [0, 0, 554, 196]}],
+    ["× 100 undoes ÷ 100. 37.2 × 100 = ?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "?", "r", 34]], "crop": [0, 0, 554, 196]}],
+    ["37.2 × 100 = 3,720. It goes in the middle box.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30]], "crop": [0, 0, 554, 196]}],
+    ["Now undo × 1,000. What undoes it?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "?", "r", 24]], "crop": [0, 0, 554, 196]}],
+    ["÷ 1,000 undoes it. Every digit moves 3 places right.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "÷ 1,000", "r", 24]], "crop": [0, 0, 554, 196]}],
+    ["So find 3,720 ÷ 1,000. Write my number in the first box.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "÷ 1,000", "r", 24], ["t", 54, 80, "?", "r", 34]], "crop": [0, 0, 554, 196]}]
+   ]
+  },
+  "fill": ["3.72"]
+ }
+}

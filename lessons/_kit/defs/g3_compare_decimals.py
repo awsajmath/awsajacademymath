@@ -1,7 +1,7 @@
 """Grade 3 · Compare decimals (support block on the G4 calendar).
 Sources: WRM Y4 Summer Block 1 (Decimals B) Step 5 teaching slides, worksheet, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Pictures redrawn: Ones / Tenths / Hundredths counter charts one above the
-other, numbers lined up in one place value chart with the deciding column highlighted, Tiny's speech bubble.
+other, numbers lined up in one place value chart with the deciding column highlighted, Khadija's speech bubble.
 CCSS test type added (G4 NF test Q12, 4.NF.C.7): write >, < or = (0.63 and 0.7; 0.4 and 0.40; 0.5 and 0.29), in You Do
 and Exit. Test formats: 4-option multiple choice, circle all that apply, true or false with "Explain why".
 Year build yb50 (24 Nov)."""
@@ -52,8 +52,8 @@ L = dict(
              a="&gt; (ones and tenths are the same; 6 hundredths are more than 2 hundredths)"),
     ],
     wedo=[
-        dict(prompt="Tiny says: “0.16 is greater than 0.3 because 16 is greater than 3.” Is Tiny right?",
-             svg=svg.speech("Tiny", "0.16 is greater|than 0.3", 190),
+        dict(prompt="Khadija says: “0.16 is greater than 0.3 because 16 is greater than 3.” Is Khadija right?",
+             svg=svg.speech("Khadija", "0.16 is greater|than 0.3", 190),
              work=yes_no() + fr("{B} tenth is less than {B} tenths."), a="No. 1 tenth is less than 3 tenths, so 0.16 &lt; 0.3."),
         dict(prompt="Write &gt;, &lt; or =.", svg=pvrows(["0.4", "0.40"], cols=COLS, cw=120, zeros={1: ["h"]}), work=big("0.4 {B} 0.40"),
              a="= (both are 4 tenths and 0 hundredths)"),
@@ -95,7 +95,7 @@ L["guide"] = guide(
            "“Do you need to compare every column? How do you know?”", "“Is 0.4 the same as 0.40? Show me on the chart.”"],
     routine="Read both numbers, line up the points, compare the first column, same? move right, the first different digit decides, say the stem.",
     route=["2.35 and 1.62 with counters: the ones decide.", "3.42 and 3.27: ones are equal, tenths decide.",
-           "4.56 and 4.52 in digits: ones and tenths equal, hundredths decide.", "Tiny: 0.16 and 0.3: start at the left, not with “16 and 3”."],
+           "4.56 and 4.52 in digits: ones and tenths equal, hundredths decide.", "Khadija: 0.16 and 0.3: start at the left, not with “16 and 3”."],
     ido_watch=["<b>Compares the hundredths first:</b> “Start on the left: the greatest column.”",
                "<b>Ignores the ones:</b> “Compare the ones first. 1 one or 0 ones?”"],
     talk="Partner A names the column that decides. Partner B says “___ is greater than ___ because ___.” Swap.",
@@ -105,7 +105,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables. Read each question aloud.",
     skip="Protect: compare 2 numbers from the greatest column, and 0.4 = 0.40. Leave the ★★★ problems until comparing is secure.",
     exits=["&lt;, &lt;, =: compares from the left; a 0 at the end does not change the value.", "True: 5 tenths are less than 7 tenths (rejects “more digits is bigger”)."],
-    show="Show Tiny: “0.28 is greater than 0.7 because 28 &gt; 7.” “Do you agree? Which column decides?” (No: 2 tenths are less than 7 tenths.)",
+    show="Show Khadija: “0.28 is greater than 0.7 because 28 &gt; 7.” “Do you agree? Which column decides?” (No: 2 tenths are less than 7 tenths.)",
     stems="“I start in the ___ column.” “The ones are equal, so I look at the tenths.” “___ is greater than ___ because ___.”",
     support="Ones / Tenths / Hundredths charts, place value counters, decimal grids.",
 )
@@ -148,9 +148,9 @@ attach(L, {
           "Saying they are equal. Response: “Look at every column to the end.”", tools=T("4.56", "4.52")),
     ],
     "wedo": [
-        N("In this problem we check Tiny.", "0.16 has 1 tenth. 0.3 has 3 tenths. 3 tenths are more, so 0.3 is greater.",
-          ["Line up the points.", "Ones: 0 and 0.", "Tenths: 1 and 3.", "Tiny is not right: 0.16 &lt; 0.3."],
-          "Frame: “Tiny is not right because ___.”", "Shade both on decimal grids: 0.3 covers more.",
+        N("In this problem we check Khadija.", "0.16 has 1 tenth. 0.3 has 3 tenths. 3 tenths are more, so 0.3 is greater.",
+          ["Line up the points.", "Ones: 0 and 0.", "Tenths: 1 and 3.", "Khadija is not right: 0.16 &lt; 0.3."],
+          "Frame: “Khadija is not right because ___.”", "Shade both on decimal grids: 0.3 covers more.",
           "Agreeing because 16 &gt; 3. Response: “Read it digit by digit. Which column first?”", tools=[DG(16, 30)]),
         N("In this problem we compare 0.4 and 0.40.", "Both have 4 tenths. The 0 hundredths add nothing, so they are equal.",
           ["Tenths: 4 and 4.", "Hundredths: 0 and 0.", "All the same: =."],

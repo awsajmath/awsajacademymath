@@ -1,0 +1,551 @@
+{
+ "warm-3": {
+  "goal": "We decide: is 29 a prime number?",
+  "steps": [
+   "Start at 1: 1 × 29 = 29.",
+   "Try 2, 3, 4 and 5. None divides 29 exactly.",
+   "Count the factors: only 1 and 29.",
+   "So yes, 29 is a prime number."
+  ],
+  "why": "29 has exactly 2 factors: 1 and 29.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "29 has 1 and 29.",
+   "29 is prime."
+  ],
+  "answer": "Yes, 29 is prime. Its only factors are 1 and 29."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 4,628 rounded to the nearest hundred.",
+  "steps": [
+   "4,628 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,628 is before halfway.",
+   "4,628 is nearer 4,600 than 4,700.",
+   "So 4,628 rounds to 4,600."
+  ],
+  "why": "4,628 is before halfway, 4,650, so it is nearer 4,600.",
+  "say": [
+   "4,628 is between 4,600 and 4,700.",
+   "It is before halfway.",
+   "4,628 rounds to 4,600."
+  ],
+  "answer": "4,628 rounds to 4,600."
+ },
+ "pre-2": {
+  "goal": "We find: 8/7 as a mixed number.",
+  "steps": [
+   "8/7 is 8 sevenths. 7 sevenths make 1 whole.",
+   "Shade 8 sevenths on bars of 7 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the sevenths left over.",
+   "So 1 full bar and 1 seventh left over. 8/7 = 1 1/7."
+  ],
+  "why": "7 sevenths make 1 whole. The full bars are the wholes. The sevenths left over are the fraction.",
+  "say": [
+   "7 sevenths make 1 whole.",
+   "Ring the wholes, count the rest.",
+   "8/7 = 1 1/7."
+  ],
+  "answer": "8/7 = 1 1/7."
+ },
+ "exit-0": {
+  "goal": "We find: 2/9 × 4.",
+  "steps": [
+   "2/9 × 4 means 4 groups of 2/9.",
+   "Draw 1 bar split into 9 equal parts.",
+   "Shade 2 ninths for each group, one group after the other. Change color for each new group.",
+   "The parts are all ninths. The denominator stays 9. Count the shaded ninths.",
+   "So 2 × 4 = 8 shaded ninths. 2/9 × 4 = 8/9."
+  ],
+  "why": "2/9 × 4 is 4 groups of 2 ninths. The parts stay ninths. We count them.",
+  "say": [
+   "4 groups of 2/9.",
+   "The parts stay ninths.",
+   "Count the shaded parts."
+  ],
+  "answer": "8/9 (8 ninths).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["2/9 × 4", "2/9 + 2/9 + 2/9 + 2/9"]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "r"], [1, "1/9", "r"], [1, "1/9", "b"], [1, "1/9", "b"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"]], "under": [[0, 1, "2/9"], [2, 3, "2/9"], [4, 5, "2/9"], [6, 7, "2/9"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "1/9", "r"], [1, "1/9", "r"], [1, "1/9", "b"], [1, "1/9", "b"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"]]}]}, {"k": "eq", "rows": ["2/9 × 4 = ?/9"]}], [{"k": "bar", "rows": [{"parts": [[1, "1/9", "r"], [1, "1/9", "r"], [1, "1/9", "b"], [1, "1/9", "b"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"]]}]}, {"k": "eq", "rows": ["2/9 × 4 = 8/9"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 4/5 × 3.",
+  "steps": [
+   "4/5 × 3 means 3 groups of 4/5.",
+   "Draw bars split into 5 equal parts. Each bar is 1 whole.",
+   "Shade 4 fifths for each group, one group after the other. Change color for each new group.",
+   "The parts are all fifths. The denominator stays 5. Count the shaded fifths.",
+   "5 fifths make 1 whole. Ring each full bar. Count the full bars and the fifths left.",
+   "So 4 × 3 = 12 shaded fifths: 2 full bars and 2 fifths left. 4/5 × 3 = 12/5 = 2 2/5."
+  ],
+  "why": "4/5 × 3 is 3 groups of 4 fifths. The parts stay fifths. We count them. 5 fifths make 1 whole.",
+  "say": [
+   "3 groups of 4/5.",
+   "The parts stay fifths.",
+   "Count the shaded parts."
+  ],
+  "answer": "12/5 = 2 2/5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["4/5 × 3", "4/5 + 4/5 + 4/5"]}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}, {"parts": [[1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}, {"parts": [[1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "b"]]}, {"parts": [[1, "1/5", "b"], [1, "1/5", "b"], [1, "1/5", "b"], [1, "1/5", "g"], [1, "1/5", "g"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "b"]]}, {"parts": [[1, "1/5", "b"], [1, "1/5", "b"], [1, "1/5", "b"], [1, "1/5", "g"], [1, "1/5", "g"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}, {"k": "eq", "rows": ["4/5 × 3 = ?/5"]}], [{"k": "bar", "rows": [{"parts": [[1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "b"]], "top": "1 whole"}, {"parts": [[1, "1/5", "b"], [1, "1/5", "b"], [1, "1/5", "b"], [1, "1/5", "g"], [1, "1/5", "g"]], "top": "1 whole"}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]], "top": "? fifths"}]}], [{"k": "bar", "rows": [{"parts": [[1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "r"], [1, "1/5", "b"]]}, {"parts": [[1, "1/5", "b"], [1, "1/5", "b"], [1, "1/5", "b"], [1, "1/5", "g"], [1, "1/5", "g"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]]}]}, {"k": "eq", "rows": ["4/5 × 3 = 12/5 = 2 2/5"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how much Rashid drinks.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 2/9 and 3.",
+   "2/9 × 3 means 3 groups of 2/9. Draw 1 bar split into 9 equal parts.",
+   "Shade 2 ninths for each group, one group after the other. Change color for each new group. The parts are all ninths.",
+   "So 2 × 3 = 6 shaded ninths. 2/9 + 2/9 + 2/9 = 6/9. 2/9 × 3 = 6/9. Rashid drinks 6/9 of a jug."
+  ],
+  "why": "2/9 × 3 is 3 groups of 2 ninths. The parts stay ninths. We count them.",
+  "say": [
+   "3 groups of 2/9.",
+   "The parts stay ninths.",
+   "Count the shaded parts."
+  ],
+  "answer": "2/9 + 2/9 + 2/9 = 6/9 and 2/9 × 3 is 6/9. Rashid drinks 6/9 of a jug.",
+  "keep": [{"k": "gk", "p": [["t", "Rashid drinks 2/9 of a jug each day. He drinks for 3 days. How much does he drink?", "k", 26]]}, {"k": "story", "nums": ["2/9", "3"], "q": "How much does Rashid drink?"}, {"k": "frac", "items": [[2, 9, "2/9", "o"], [2, 9, "2/9", "g"], [2, 9, "2/9", "o"], [0, 9, "?"]]}, 4, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "g"], [1, "4", "g"], [1, "5", "o"], [1, "6", "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["2/9 × 3 = 6/9"]}]],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "o"], [1, "1/9", "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "g"], [1, "4", "g"], [1, "5", "o"], [1, "?", "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["2/9 × 3 = ?/9"]}]]
+ },
+ "ido-2": {
+  "goal": "We find: 5/6 × 6.",
+  "steps": [
+   "5/6 × 6 means 6 groups of 5/6.",
+   "Draw bars split into 6 equal parts. Each bar is 1 whole.",
+   "Shade 5 sixths for each group, one group after the other. Change color for each new group.",
+   "The parts are all sixths. The denominator stays 6. Count the shaded sixths.",
+   "6 sixths make 1 whole. Ring each full bar. Count the full bars.",
+   "So 5 × 6 = 30 shaded sixths: 5 full bars. 5/6 × 6 = 30/6 = 5."
+  ],
+  "why": "5/6 × 6 is 6 groups of 5 sixths. The parts stay sixths. We count them. 6 sixths make 1 whole.",
+  "say": [
+   "6 groups of 5/6.",
+   "The parts stay sixths.",
+   "Count the shaded parts."
+  ],
+  "answer": "30/6 = 5.",
+  "keep": [0, 1, 2, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"]], "lab": "1"}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"]], "lab": "2"}, {"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"]], "lab": "3"}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"]], "lab": "4"}, {"parts": [[1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "g"]], "lab": "5"}]}, {"k": "eq", "rows": ["5/6 × 6 = 30/6 = 5"]}]],
+  "seePics": [-1, -1, -1, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"]]}, {"parts": [[1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "o"], [1, "1/6", "o"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]]}, {"parts": [[1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"], [1, "5", "o"], [1, "6", "g"]]}, {"parts": [[1, "7", "g"], [1, "8", "g"], [1, "9", "g"], [1, "10", "g"], [1, "11", "o"], [1, "12", "o"]]}, {"parts": [[1, "13", "o"], [1, "14", "o"], [1, "15", "o"], [1, "16", "g"], [1, "17", "g"], [1, "18", "g"]]}, {"parts": [[1, "19", "g"], [1, "20", "g"], [1, "21", "o"], [1, "22", "o"], [1, "23", "o"], [1, "24", "o"]]}, {"parts": [[1, "25", "o"], [1, "26", "g"], [1, "27", "g"], [1, "28", "g"], [1, "29", "g"], [1, "?", "g"]]}]}, -1, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"]], "lab": "?"}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"]], "lab": "?"}, {"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"]], "lab": "?"}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"]], "lab": "?"}, {"parts": [[1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "g"]], "lab": "?"}]}, [{"k": "frac", "items": [[30, 6]]}, {"k": "eq", "rows": ["5/6 × 6 = ?"]}]]
+ },
+ "pre-0": {
+  "goal": "We find: 1/5 × 3.",
+  "steps": [
+   "1/5 × 3 is 3 groups of 1/5.",
+   "Multiply the numerator: 1 × 3. The denominator stays 5.",
+   "So 1 × 3 = 3. 1/5 × 3 = 3/5."
+  ],
+  "why": "Each group is 1 fifth. The parts stay fifths, and only the count of parts changes.",
+  "say": [
+   "3 groups of 1/5.",
+   "Multiply the numerator.",
+   "The denominator stays 5."
+  ],
+  "answer": "3/5 (3 fifths)."
+ },
+ "wedo-0": {
+  "goal": "We find: 3/8 × 2.",
+  "steps": [
+   "3/8 × 2 means 2 groups of 3/8.",
+   "Draw 1 bar split into 8 equal parts.",
+   "Shade 3 eighths for each group, one group after the other. Change color for each new group.",
+   "The parts are all eighths. The denominator stays 8. Count the shaded eighths.",
+   "So 3 × 2 = 6 shaded eighths. 3/8 × 2 = 6/8."
+  ],
+  "why": "3/8 × 2 is 2 groups of 3 eighths. The parts stay eighths. We count them.",
+  "say": [
+   "2 groups of 3/8.",
+   "The parts stay eighths.",
+   "Count the shaded parts."
+  ],
+  "answer": "6/8 (6 eighths).",
+  "keep": [0, 1, 2, 4, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "g"], [1, "5", "g"], [1, "6", "g"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["3/8 × 2 = 6/8"]}]],
+  "seePics": [-1, -1, -1, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "g"], [1, "5", "g"], [1, "?", "g"], [1, null, "w"], [1, null, "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["3/8 × 2 = ?/8"]}]]
+ },
+ "wedo-1": {
+  "goal": "We find: 1/2 × 7.",
+  "steps": [
+   "1/2 × 7 means 7 groups of 1/2.",
+   "Draw bars split into 2 equal parts. Each bar is 1 whole.",
+   "Shade 1 half for each group, one group after the other. Change color for each new group.",
+   "The parts are all halves. The denominator stays 2. Count the shaded halves.",
+   "2 halves make 1 whole. Ring each full bar. Count the full bars and the halves left.",
+   "So 1 × 7 = 7 shaded halves: 3 full bars and 1 half left. 1/2 × 7 = 7/2 = 3 1/2."
+  ],
+  "why": "1/2 × 7 is 7 groups of 1 half. The parts stay halves. We count them. 2 halves make 1 whole.",
+  "say": [
+   "7 groups of 1/2.",
+   "The parts stay halves.",
+   "Count the shaded parts."
+  ],
+  "answer": "7/2 = 3 1/2.",
+  "keep": [0, 1, 2, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "g"]], "lab": "1"}, {"parts": [[1, null, "o"], [1, null, "g"]], "lab": "2"}, {"parts": [[1, null, "o"], [1, null, "g"]], "lab": "3"}, {"parts": [[1, null, "o"], [1, null, "w"]], "lab": "1/2"}]}, {"k": "eq", "rows": ["1/2 × 7 = 7/2 = 3 1/2"]}]],
+  "seePics": [-1, -1, -1, {"k": "bar", "rows": [{"parts": [[1, "1/2", "o"], [1, "1/2", "g"]]}, {"parts": [[1, "1/2", "o"], [1, "1/2", "g"]]}, {"parts": [[1, "1/2", "o"], [1, "1/2", "g"]]}, {"parts": [[1, "1/2", "o"], [1, null, "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "g"]]}, {"parts": [[1, "3", "o"], [1, "4", "g"]]}, {"parts": [[1, "5", "o"], [1, "6", "g"]]}, {"parts": [[1, "?", "o"], [1, null, "w"]]}]}, -1, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "g"]], "lab": "?"}, {"parts": [[1, null, "o"], [1, null, "g"]], "lab": "?"}, {"parts": [[1, null, "o"], [1, null, "g"]], "lab": "?"}, {"parts": [[1, null, "o"], [1, null, "w"]], "lab": "?"}]}, [{"k": "frac", "items": [[7, 2]]}, {"k": "eq", "rows": ["1/2 × 7 = ?"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: 2/7 × 3.",
+  "steps": [
+   "2/7 × 3 means 3 groups of 2/7.",
+   "Draw 1 bar split into 7 equal parts.",
+   "Shade 2 sevenths for each group, one group after the other. Change color for each new group.",
+   "The parts are all sevenths. The denominator stays 7. Count the shaded sevenths.",
+   "So 2 × 3 = 6 shaded sevenths. 2/7 × 3 = 6/7."
+  ],
+  "why": "2/7 × 3 is 3 groups of 2 sevenths. The parts stay sevenths. We count them.",
+  "say": [
+   "3 groups of 2/7.",
+   "The parts stay sevenths.",
+   "Count the shaded parts."
+  ],
+  "answer": "6/7 (6 sevenths).",
+  "keep": [0, 1, 2, 4, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "g"], [1, "4", "g"], [1, "5", "o"], [1, "6", "o"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["2/7 × 3 = 6/7"]}]],
+  "seePics": [-1, -1, -1, {"k": "bar", "rows": [{"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "o"], [1, "1/7", "o"], [1, null, "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "g"], [1, "4", "g"], [1, "5", "o"], [1, "?", "o"], [1, null, "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["2/7 × 3 = ?/7"]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: 3/10 × 3.",
+  "steps": [
+   "3/10 × 3 means 3 groups of 3/10.",
+   "Draw 1 bar split into 10 equal parts.",
+   "Shade 3 tenths for each group, one group after the other. Change color for each new group.",
+   "The parts are all tenths. The denominator stays 10. Count the shaded tenths.",
+   "So 3 × 3 = 9 shaded tenths. 3/10 × 3 = 9/10."
+  ],
+  "why": "3/10 × 3 is 3 groups of 3 tenths. The parts stay tenths. We count them.",
+  "say": [
+   "3 groups of 3/10.",
+   "The parts stay tenths.",
+   "Count the shaded parts."
+  ],
+  "answer": "9/10 (9 tenths).",
+  "keep": [0, 1, 2, 4, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "g"], [1, "5", "g"], [1, "6", "g"], [1, "7", "o"], [1, "8", "o"], [1, "9", "o"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["3/10 × 3 = 9/10"]}]],
+  "seePics": [-1, -1, -1, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, null, "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "g"], [1, "5", "g"], [1, "6", "g"], [1, "7", "o"], [1, "8", "o"], [1, "?", "o"], [1, null, "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["3/10 × 3 = ?/10"]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: 3 × 5/8.",
+  "steps": [
+   "3 × 5/8 means 3 groups of 5/8.",
+   "Draw bars split into 8 equal parts. Each bar is 1 whole.",
+   "Shade 5 eighths for each group, one group after the other. Change color for each new group.",
+   "The parts are all eighths. The denominator stays 8. Count the shaded eighths.",
+   "8 eighths make 1 whole. Ring each full bar. Count the full bars and the eighths left.",
+   "So 5 × 3 = 15 shaded eighths: 1 full bar and 7 eighths left. 3 × 5/8 = 15/8 = 1 7/8."
+  ],
+  "why": "3 × 5/8 is 3 groups of 5 eighths. The parts stay eighths. We count them. 8 eighths make 1 whole.",
+  "say": [
+   "3 groups of 5/8.",
+   "The parts stay eighths.",
+   "Count the shaded parts."
+  ],
+  "answer": "15/8 = 1 7/8.",
+  "keep": [0, 1, 2, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"]], "lab": "1"}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "w"]], "lab": "7/8"}]}, {"k": "eq", "rows": ["3 × 5/8 = 15/8 = 1 7/8"]}]],
+  "seePics": [-1, -1, -1, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"]]}, {"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, null, "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"], [1, "5", "o"], [1, "6", "g"], [1, "7", "g"], [1, "8", "g"]]}, {"parts": [[1, "9", "g"], [1, "10", "g"], [1, "11", "o"], [1, "12", "o"], [1, "13", "o"], [1, "14", "o"], [1, "?", "o"], [1, null, "w"]]}]}, -1, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"]], "lab": "?"}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "w"]], "lab": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"]]}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["3 × 5/8 = ?"]}]]
+ },
+ "youdo-5": {
+  "goal": "We find: how many cups of rice Amna uses.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 3/4 and 5.",
+   "3/4 × 5 means 5 groups of 3/4. Draw bars split into 4 equal parts. Each bar is 1 whole.",
+   "Shade 3 fourths for each group, one group after the other. Change color for each new group. The parts are all fourths.",
+   "4 fourths make 1 whole. Ring each full bar. Count the full bars and the fourths left.",
+   "So 3 × 5 = 15 shaded fourths: 3 full bars and 3 fourths left. 3/4 × 5 = 15/4 = 3 3/4. Amna uses 3 3/4 cups of rice."
+  ],
+  "why": "3/4 × 5 is 5 groups of 3 fourths. The parts stay fourths. We count them. 4 fourths make 1 whole.",
+  "say": [
+   "5 groups of 3/4.",
+   "The parts stay fourths.",
+   "Count the shaded parts."
+  ],
+  "answer": "3/4 × 5 is 15/4 = 3 3/4 cups.",
+  "keep": [{"k": "gk", "p": [["t", "Amna uses 3/4 of a cup of rice for 1 pot. She makes 5 pots. How many cups of rice does she use?", "k", 26]]}, {"k": "story", "nums": ["3/4", "5"], "q": "How many cups of rice does Amna use?"}, 3, 4, 7, [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"]], "lab": "1"}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"]], "lab": "2"}, {"parts": [[1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"]], "lab": "3"}, {"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "w"]], "lab": "3/4"}]}, {"k": "eq", "rows": ["3/4 × 5 = 15/4 = 3 3/4"]}]],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"]]}, {"parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "o"], [1, "1/4", "o"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, null, "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "g"]]}, {"parts": [[1, "5", "g"], [1, "6", "g"], [1, "7", "o"], [1, "8", "o"]]}, {"parts": [[1, "9", "o"], [1, "10", "g"], [1, "11", "g"], [1, "12", "g"]]}, {"parts": [[1, "13", "o"], [1, "14", "o"], [1, "?", "o"], [1, null, "w"]]}]}, -1, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "g"]], "lab": "?"}, {"parts": [[1, null, "g"], [1, null, "g"], [1, null, "o"], [1, null, "o"]], "lab": "?"}, {"parts": [[1, null, "o"], [1, null, "g"], [1, null, "g"], [1, null, "g"]], "lab": "?"}, {"parts": [[1, null, "o"], [1, null, "o"], [1, null, "o"], [1, null, "w"]], "lab": "?"}]}, [{"k": "frac", "items": [[15, 4]]}, {"k": "eq", "rows": ["3/4 × 5 = ?"]}]]
+ },
+ "pre-1": {
+  "goal": "We find: how many groups of 2.",
+  "steps": [
+   "Look at 2 + 2 + 2.",
+   "Each 2 is 1 group. Count the 2s.",
+   "So 2 + 2 + 2 is 3 groups of 2. Write 3."
+  ],
+  "why": "Adding the same number again and again makes equal groups.",
+  "say": [
+   "Count the 2s.",
+   "3 groups of 2."
+  ],
+  "answer": "2 + 2 + 2 is 3 groups of 2.",
+  "pic": {
+   "fp": "zxpqub",
+   "see": [
+    ["Draw 2 dots for each 2 in 2 + 2 + 2.", {"k": "arr", "r": 1, "c": 6, "cuts": [2, 4]}],
+    ["Put a ring around each group of 2.", {"k": "grp", "n": 3, "each": 2, "names": "2"}],
+    ["So count the groups. Write how many 2s there are.", [{"k": "grp", "n": 3, "each": 2, "names": "2"}, {"k": "eq", "rows": ["2 + 2 + 2 = ? × 2"]}]]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the time from 9:40 to 10:15.",
+  "steps": [
+   "9:40 to 10:00 is 20 minutes.",
+   "10:00 to 10:15 is 15 minutes.",
+   "So 20 + 15 = 35 minutes."
+  ],
+  "why": "Jump to the next o'clock first. Then add the jumps.",
+  "say": [
+   "Jump to the next o'clock.",
+   "Jump to the end time.",
+   "Add the 2 jumps."
+  ],
+  "answer": "The time from 9:40 to 10:15 is 35 minutes.",
+  "pic": {
+   "fp": "1y65jax",
+   "see": [
+    ["Draw a time line from 9:40 to 10:15.", {"k": "open", "stops": ["9:40", "10:15"], "at": [0, 35]}],
+    ["Jump to the next o'clock: 9:40 to 10:00 is 20 minutes.", {"k": "open", "stops": ["9:40", "10:00", "10:15"], "at": [0, 20, 35], "jumps": [[0, 1, "20 min"]]}],
+    ["So jump on to 10:15. Add the 2 jumps. Write the minutes.", [{"k": "open", "stops": ["9:40", "10:00", "10:15"], "at": [0, 20, 35], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"]]}, {"k": "eq", "rows": ["20 + 15 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "3/5 × 2: multiply the top number. 3 × 2 = 6. It is 6/5, not 6/10. False.",
+   "2/11 × 5: 2 × 5 = 10. It is 10/11. True.",
+   "So the first is False and the second is True."
+  ],
+  "why": "The parts stay the same size, so the bottom number stays the same.",
+  "say": [
+   "Multiply the top number.",
+   "Fifths stay fifths.",
+   "Elevenths stay elevenths."
+  ],
+  "answer": "3/5 × 2 = 6/10 is False (it is 6/5). 2/11 × 5 = 10/11 is True.",
+  "pic": {
+   "fp": "1vzyi51",
+   "make": [
+    ["Row 1: lay 3/5 two times with fifth strips.", {"k": "frac", "items": [[3, 5, "3/5"], [3, 5, "3/5", "g"]]}],
+    ["Put all the fifths together. Lay 6/10 under them. Are they the same length?", {"k": "frac", "items": [[6, 5, "3/5 × 2"], [6, 10, "6/10", "p"]]}],
+    ["Row 2: lay 2/11 five times with eleventh strips.", {"k": "frac", "items": [[2, 11, "2/11", "o"], [2, 11, "2/11", "g"], [2, 11, "2/11", "p"], [2, 11, "2/11", "y"], [2, 11, "2/11", "r"]]}],
+    ["Put all the elevenths together. Count the colored parts.", {"k": "frac", "items": [[10, 11, "2/11 × 5"]]}]
+   ],
+   "see": [
+    ["Draw 3/5, then 3/5 again. Count the parts: 6 fifths.", {"k": "bar", "rows": [{"lab": "3/5 × 2", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "1 whole", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Now draw 6/10. Tenths are smaller than fifths. Compare the 2 lengths.", {"k": "bar", "rows": [{"lab": "3/5 × 2", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "1 whole", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "6/10", "parts": [[0.5, "", "p"], [0.5, "", "p"], [0.5, "", "p"], [0.5, "", "p"], [0.5, "", "p"], [0.5, "", "p"]]}]}],
+    ["Draw 2/11 five times: 5 × 2 = 10 parts. They are still elevenths.", {"k": "bar", "rows": [{"lab": "2/11 × 5", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "w"]], "top": "1 whole"}]}],
+    ["So check each sentence with its picture. Circle True or False.", [{"k": "bar", "rows": [{"lab": "3/5 × 2", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "6/10", "parts": [[0.5, "", "p"], [0.5, "", "p"], [0.5, "", "p"], [0.5, "", "p"], [0.5, "", "p"], [0.5, "", "p"]]}]}, {"k": "bar", "rows": [{"lab": "2/11 × 5", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "w"]]}]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the fraction equal to 3/4 × 3.",
+  "steps": [
+   "Draw 3/4 three times: 3 × 3 = 9 parts.",
+   "Every part is 1 fourth. The bottom number stays 4.",
+   "a) and c) are twelfths. Their parts are too small.",
+   "d) has only 2 groups of 3/4.",
+   "So 3/4 × 3 = 9/4. Circle b)."
+  ],
+  "why": "3 groups of 3 fourths is 9 fourths. The size of the parts does not change.",
+  "say": [
+   "3 times 3 is 9.",
+   "Fourths stay fourths."
+  ],
+  "answer": "b) 3/4 × 3 = 9/4.",
+  "pic": {
+   "fp": "yjpd5s",
+   "make": [
+    ["Take 3 fourths of a circle.", {"k": "frac", "items": [[3, 4, "3/4"]], "as": "circle"}],
+    ["Make 3 groups of 3/4.", {"k": "frac", "items": [[3, 4, "3/4"], [3, 4, "3/4", "g"], [3, 4, "3/4", "p"]], "as": "circle"}],
+    ["Move the fourths together to fill whole circles. Count all the fourths.", {"k": "frac", "items": [[9, 4, "?"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Draw 3/4 three times in a row. Every part is 1 fourth.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"]], "under": [[0, 2, "3/4"], [3, 5, "3/4"], [6, 8, "3/4"]]}]}],
+    ["Look at a) and c). They are twelfths. The parts are much smaller.", {"k": "bar", "rows": [{"lab": "3/4 × 3", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "a) 9/12", "parts": [[0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"]]}, {"lab": "c) 3/12", "parts": [[0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"]]}]}],
+    ["Look at d). The parts are fourths. How many groups of 3/4 does it have?", {"k": "bar", "rows": [{"lab": "3/4 × 3", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "d) 6/4", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}],
+    ["So count the fourths in 3/4 × 3. Circle the fraction that is equal.", [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"]], "top": "?"}]}, {"k": "cards", "items": ["a) 9/12", "b) 9/4", "c) 3/12", "d) 6/4"]}]]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "fill": ["9/4"]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Count the fractions we add: 2. Write × 2.",
+   "Multiply the top number: 4 × 2 = 8.",
+   "The parts are still elevenths.",
+   "So 4/11 + 4/11 = 4/11 × 2 = 8/11."
+  ],
+  "why": "Adding the same fraction 2 times is the same as × 2.",
+  "say": [
+   "2 groups of 4/11.",
+   "4 times 2 is 8.",
+   "Elevenths stay elevenths."
+  ],
+  "answer": "4/11 + 4/11 = 4/11 × 2 = 8/11.",
+  "pic": {
+   "fp": "1gg8egd",
+   "make": [
+    ["Lay 4/11 with eleventh strips. Lay 4/11 again.", {"k": "frac", "items": [[4, 11, "4/11"], [4, 11, "4/11", "g"]]}],
+    ["Push them together on one strip. Count the colored parts.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "?"]]}]}]
+   ],
+   "see": [
+    ["Draw 1 whole in 11 equal parts. Color 4 parts: 4/11.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "4/11"]]}]}],
+    ["Add 4/11 more. Count the groups of 4/11. That is the × number.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "4/11"], [4, 7, "4/11"]]}]}],
+    ["So write the × number. Then count the colored parts and write the fraction.", [{"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "4/11"], [4, 7, "4/11"]]}]}, {"k": "eq", "rows": ["4/11 × ? = ?/11"]}]]
+   ]
+  },
+  "fill": ["2", "8"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is Tamim right?",
+  "steps": [
+   "Multiply the top number: 3 × 3 = 9.",
+   "The parts are still sevenths: 3/7 × 3 = 9/7.",
+   "9/7 = 1 2/7. That is more than 1 whole.",
+   "9/21 is less than 1 whole. Tamim multiplied the bottom number too.",
+   "So circle No. 3/7 × 3 = 9/7 = 1 2/7."
+  ],
+  "why": "The bottom number tells the size of the parts. The size does not change.",
+  "say": [
+   "Multiply only the top number.",
+   "Sevenths stay sevenths."
+  ],
+  "answer": "No. Tamim multiplied the denominator too. 3/7 × 3 = 9/7 = 1 2/7.",
+  "pic": {
+   "fp": "1gj69lc",
+   "make": [
+    ["Lay 3/7 three times with seventh strips.", {"k": "frac", "items": [[3, 7, "3/7"], [3, 7, "3/7", "g"], [3, 7, "3/7", "p"]]}],
+    ["Put the sevenths together. Fill 1 whole strip first. Count the sevenths.", {"k": "frac", "items": [[9, 7, "3/7 × 3"]]}],
+    ["Lay Tamim's 9/21 under them. Are they the same length?", {"k": "frac", "items": [[9, 7, "3/7 × 3"], [9, 21, "9/21", "y"]]}]
+   ],
+   "see": [
+    ["Draw Tamim's 9/21. Draw one group of 3/7 above it. They are the same length!", {"k": "bar", "rows": [{"lab": "3/7", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "9/21", "parts": [[0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"]]}]}],
+    ["But we need 3 groups of 3/7. Draw them. The parts are still sevenths.", {"k": "bar", "rows": [{"lab": "3/7 × 3", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "9/21", "parts": [[0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"]]}]}],
+    ["Tamim multiplied the top and the bottom. The bottom number tells the size of the parts.", {"k": "bar", "rows": [{"lab": "1/7", "parts": [[1, "", "o"], [2, "", "w"]]}, {"lab": "1/21", "parts": [[0.3333333333333333, "", "y"], [2.6666666666666665, "", "w"]]}]}],
+    ["So decide if Tamim is right. Circle Yes or No. Explain with the sevenths.", {"k": "bar", "rows": [{"lab": "3/7 × 3", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 8, "?"]]}, {"lab": "9/21", "parts": [[0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"]]}]}]
+   ]
+  },
+  "fill": ["9/7"]
+ },
+ "youdo-7": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Row 1: look at the top numbers. ? × 3 = 12.",
+   "4 × 3 = 12. The first missing number is 4.",
+   "Row 2: 2 × ? = 10.",
+   "2 × 5 = 10. The second missing number is 5.",
+   "So write 4 and 5."
+  ],
+  "why": "The parts stay the same size. Only the top number is multiplied.",
+  "say": [
+   "4 times 3 is 12.",
+   "2 times 5 is 10."
+  ],
+  "answer": "The missing numbers are 4 and 5: 4/7 × 3 = 12/7 and 2/9 × 5 = 10/9.",
+  "pic": {
+   "fp": "cpq2hx",
+   "make": [
+    ["Row 1: take 12 seventh pieces.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "c1": "o", "top": "12 sevenths"}],
+    ["× 3 means 3 equal groups. Share the 12 pieces. Count the sevenths in one group.", {"k": "grp", "n": 3, "each": 4, "as": "cube", "names": "?/7", "c": "o"}],
+    ["Row 2: take 10 ninth pieces.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "c1": "g", "top": "10 ninths"}],
+    ["Put 2 ninths in each group. Count the groups.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": "2/9", "c": "g"}]
+   ],
+   "see": [
+    ["Row 1: draw 12 sevenths.", {"k": "bar", "rows": [{"top": "12 sevenths", "parts": [[1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]]}]}],
+    ["Cut them into 3 equal groups. How many sevenths are in each group?", {"k": "bar", "rows": [{"top": "12 sevenths", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "p"], [1, "1/7", "p"], [1, "1/7", "p"], [1, "1/7", "p"]], "under": [[0, 3, "?"], [4, 7, "?"], [8, 11, "?"]]}]}],
+    ["Row 2: draw 10 ninths. Mark the first group of 2/9.", {"k": "bar", "rows": [{"top": "10 ninths", "parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]], "under": [[0, 1, "2/9"]]}]}],
+    ["Mark groups of 2/9 until you use all 10 ninths. Count the groups.", {"k": "bar", "rows": [{"top": "10 ninths", "parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "p"], [1, "1/9", "p"], [1, "1/9", "y"], [1, "1/9", "y"], [1, "1/9", "r"], [1, "1/9", "r"]], "under": [[0, 1, "2/9"], [2, 3, "2/9"], [4, 5, "2/9"], [6, 7, "2/9"], [8, 9, "2/9"]]}]}],
+    ["So write the number in each group for row 1. Write the number of groups for row 2.", {"k": "eq", "rows": ["?/7 × 3 = 12/7", "2/9 × ? = 10/9"]}]
+   ]
+  },
+  "fill": ["4", "5"]
+ },
+ "ido-1": {
+  "goal": "We find: 2/7 × 4 as a fraction and as a mixed number.",
+  "steps": [
+   "Each jump is 2 sevenths. There are 4 jumps.",
+   "Multiply the top number: 2 × 4 = 8. The parts stay sevenths.",
+   "2/7 × 4 = 8/7.",
+   "7 sevenths make 1 whole. Take 7 from 8.",
+   "So 8/7 = 1 1/7."
+  ],
+  "why": "The size of the parts does not change. Only the number of parts gets bigger.",
+  "say": [
+   "2 sevenths, 4 times.",
+   "It is 8 sevenths.",
+   "7 sevenths make 1 whole."
+  ],
+  "answer": "2/7 × 4 = 8/7 = 1 1/7.",
+  "pic": {
+   "fp": "1xn4igj",
+   "make": [
+    ["1 jump is 2/7. Take 2 paper pieces of 1/7.", {"k": "frac", "items": [[2, 7, "", "o"]]}],
+    ["There are 4 jumps. Put out 2 pieces, 4 times.", {"k": "frac", "items": [[2, 7, "", "o"], [2, 7, "", "o"], [2, 7, "", "o"], [2, 7, "", "o"]]}],
+    ["Fill 1 whole strip first. How many pieces of 1/7 does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["It needs 7 pieces. Put the rest on a new strip. How many are left?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"]]}, {"lab": "New", "parts": [[7, "?", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the number line. There are 4 jumps. Each jump is 2/7. All the marks are sevenths.", {"k": "own", "marks": [], "crop": [-6, 0, 352, 216]}],
+    ["1 jump lands on 2 sevenths. Jump again: 2 + 2 = ? sevenths.", {"k": "own", "marks": [["t", 65.71428571428572, 188, "2/7", "b", 30], ["t", 107.42857142857143, 188, "?", "b", 30]], "crop": [-6, 0, 352, 216]}],
+    ["2 + 2 = 4. 2 jumps land on 4 sevenths.", {"k": "own", "marks": [["t", 65.71428571428572, 188, "2/7", "b", 30], ["t", 107.42857142857143, 188, "4/7", "b", 30]], "crop": [-6, 0, 352, 216]}],
+    ["Now look from 0 to 1. How many sevenths make 1 whole?", {"k": "own", "marks": [["path", "M24,204 H170", "r"]], "crop": [-6, 0, 352, 216]}],
+    ["7 sevenths make 1 whole. The last jump goes past 1.", {"k": "own", "marks": [["path", "M24,204 H170", "r"], ["t", 97, 190, "7 sevenths", "r", 22]], "crop": [-6, 0, 352, 216]}],
+    ["So count on to the last jump. Write the sevenths. Then write 1 whole and the sevenths left.", [{"k": "own", "marks": [], "crop": [-6, 0, 352, 216]}, {"k": "eq", "rows": ["2/7 × 4 = ?/7 = 1 ?/7"]}]]
+   ]
+  },
+  "fill": ["8", "8", "1"]
+ },
+ "youdo-4": {
+  "goal": "We find: 3/5 × 3 as a fraction and as a mixed number.",
+  "steps": [
+   "Each jump is 3 fifths. There are 3 jumps.",
+   "Multiply the top number: 3 × 3 = 9. The parts stay fifths.",
+   "3/5 × 3 = 9/5.",
+   "5 fifths make 1 whole. Take 5 from 9.",
+   "So 9/5 = 1 4/5."
+  ],
+  "why": "The size of the parts does not change. Only the number of parts gets bigger.",
+  "say": [
+   "3 fifths, 3 times.",
+   "It is 9 fifths.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "3/5 × 3 = 9/5 = 1 4/5.",
+  "pic": {
+   "fp": "99yw4c",
+   "make": [
+    ["1 jump is 3/5. Take 3 paper pieces of 1/5.", {"k": "frac", "items": [[3, 5, "", "o"]]}],
+    ["There are 3 jumps. Put out 3 pieces, 3 times.", {"k": "frac", "items": [[3, 5, "", "o"], [3, 5, "", "o"], [3, 5, "", "o"]]}],
+    ["Fill 1 whole strip first. How many pieces of 1/5 does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["It needs 5 pieces. Put the rest on a new strip. How many are left?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"lab": "New", "parts": [[5, "?", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the number line. There are 3 jumps. Each jump is 3/5. All the marks are fifths.", {"k": "own", "marks": [], "crop": [-6, 0, 352, 216]}],
+    ["1 jump lands on 3 fifths. Jump again: 3 + 3 = ? fifths.", {"k": "own", "marks": [["t", 111.6, 188, "3/5", "b", 30], ["t", 199.2, 188, "?", "b", 30]], "crop": [-6, 0, 352, 216]}],
+    ["3 + 3 = 6. 2 jumps land on 6 fifths.", {"k": "own", "marks": [["t", 111.6, 188, "3/5", "b", 30], ["t", 199.2, 188, "6/5", "b", 30]], "crop": [-6, 0, 352, 216]}],
+    ["Now look from 0 to 1. How many fifths make 1 whole?", {"k": "own", "marks": [["path", "M24,204 H170", "r"]], "crop": [-6, 0, 352, 216]}],
+    ["5 fifths make 1 whole. The last jump goes past 1.", {"k": "own", "marks": [["path", "M24,204 H170", "r"], ["t", 97, 190, "5 fifths", "r", 22]], "crop": [-6, 0, 352, 216]}],
+    ["So count on to the last jump. Write the fifths. Then write 1 whole and the fifths left.", [{"k": "own", "marks": [], "crop": [-6, 0, 352, 216]}, {"k": "eq", "rows": ["3/5 × 3 = ?/5 = 1 ?/5"]}]]
+   ]
+  },
+  "fill": ["9", "9", "4"]
+ }
+}

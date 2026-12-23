@@ -75,8 +75,8 @@ L = dict(
              a="4,150 (5,147 − 1,000 = 4,147, then add 3)"),
         dict(stars=3, prompt="A mall has 3,002 lights. 1,785 lights are blue. How many lights are not blue? Subtract 3 from both numbers.",
              work=True, multistep=True, a="2,999 − 1,782 = 1,217 lights"),
-        dict(stars=3, prompt="Eva works out 4,562 − 1,999. Eva subtracts 2,000. Then Eva adds 1. Explain why Eva adds 1.",
-             work=lines(2), a="2,000 is 1 more than 1,999, so Eva took away 1 too many. Eva adds 1 back: 2,563."),
+        dict(stars=3, prompt="Eman works out 4,562 − 1,999. Eman subtracts 2,000. Then Eman adds 1. Explain why Eman adds 1.",
+             work=lines(2), a="2,000 is 1 more than 1,999, so Eman took away 1 too many. Eman adds 1 back: 2,563."),
     ],
     exit=[
         dict(prompt="Find 2,907 − 1,999. Use a quick way.", work=big(f"2,907 − 1,999 = {BOX}"), a="908"),
@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Forgetting to add 1 back (7,385 − 1,999):</b> “You took away 1 too many. Add 1 back.”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers first: 105 − 99 on a number line.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines and cubes on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: count on for close numbers and adjust both for near-round numbers. Leave Eva's explain task until both ways are secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count on for close numbers and adjust both for near-round numbers. Leave Eman's explain task until both ways are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2,907 − 1,999 = 908. Shows: adjusts to a round number.</li><li>5,000 − 3,724 is the same as 4,999 − 3,723: True. Shows: the same difference.</li></ul>
 <h4>Show call</h4><p>3,002 − 1,999. “Column or a quick way? Why?” (Adjust both: 3,003 − 2,000 = 1,003.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -212,10 +212,10 @@ _NOTES = {
              tell="“Change both numbers the same. Then subtract.”", ell="Pre-teach “not blue”: the other part.",
              tier2="Part-whole model: 3,002 is the whole.", watch="Taking 3 from 3,002 only. Response: “Did both numbers change?”",
              tools=[SUBT(2999, 1782), {"k": "partwhole", "whole": 3002, "parts": [1785, "?"]}], reveals="Uses the same difference in a word problem."),
-        dict(intro="In this problem we explain Eva's method.", point="2,000 is 1 more than 1,999, so Eva took away 1 too many and adds it back.",
-             steps=["1. Compare 1,999 and 2,000.", "2. Which is more? By how much?", "3. Write: “Eva adds 1 because ___.”"],
-             tell="“Say why, not only the answer.”", ell="Frame: “Eva adds 1 because she took away 1 too many.”",
-             tier2="Number line: back 2,000, then forward 1.", watch="Writing only 2,563. Response: “Why does Eva add 1?”",
+        dict(intro="In this problem we explain Eman's method.", point="2,000 is 1 more than 1,999, so Eman took away 1 too many and adds it back.",
+             steps=["1. Compare 1,999 and 2,000.", "2. Which is more? By how much?", "3. Write: “Eman adds 1 because ___.”"],
+             tell="“Say why, not only the answer.”", ell="Frame: “Eman adds 1 because she took away 1 too many.”",
+             tier2="Number line: back 2,000, then forward 1.", watch="Writing only 2,563. Response: “Why does Eman add 1?”",
              tools=[NLT(2500, 4600, 100, [[4562, 2562, "−2,000"], [2562, 2563, "+1"]])], reveals="Explains adjusting and correcting."),
     ],
     "exit": [
@@ -274,7 +274,7 @@ _SUP = {
         SP(["Write 3,002 and 1,785 on cards.", "Take 3 from each: 2,999 and 1,782.", "Subtract in columns: 1,217."], ["Draw a part-whole bar: whole 3,002, part 1,785 blue.", "The other part is not blue."],
            "“The lights that are not blue are the other part. Find the difference.”", "Count on from 1,785 to 3,002 to check.", [{"k": "partwhole", "whole": 3002, "parts": [1785, "?"]}, SUBT(2999, 1782)]),
         SP(["Make 4,562 with counters.", "Take away 2 thousands: 2,562.", "1,999 is 1 less than 2,000. Put 1 back: 2,563."], ["Draw a number line from 4,562.", "Jump back 2,000, forward 1. Ring the + 1."],
-           "“Eva took away 1 too many, so she adds 1 back.”", "Try it with 12 − 9: take 10, add 1.", [NLT(2500, 4600, 100, [[4562, 2562, "−2,000"], [2562, 2563, "+1"]])]),
+           "“Eman took away 1 too many, so she adds 1 back.”", "Try it with 12 − 9: take 10, add 1.", [NLT(2500, 4600, 100, [[4562, 2562, "−2,000"], [2562, 2563, "+1"]])]),
     ],
     "exit": [
         SP(["Make 2,907. Take away 2 thousands: 907.", "Put 1 back: 908."], ["Draw a number line: back 2,000, forward 1."],

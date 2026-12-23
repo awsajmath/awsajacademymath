@@ -21,6 +21,6 @@
   {"n": 19, "say": "In this problem we start on 6 and jump 3.", "ask": "What is your answer?", "look_for": {"right": "9. 6 + 3 = 9", "mistake": "Counting 6 as the first jump, landing on 8."}},
   {"n": 20, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 6 frogs. 2 + 4 = 6 · 2: 7 children. 5 + 2 = 7 · 3: 6 + 1 = 7 · 4: 7. 3 + 4 = 7 · 5: 9 coins. 4 + 5 = 9 · 6: 9. 6 + 3 = 9", "mistake": "Writes 4 (only the new frogs)."}},
   {"n": 21, "say": "Show me what you learned today.", "ask": "What is 6 + 2?", "look_for": {"right": "1: 8. 6 + 2 = 8 · 2: 8. 5 + 3 = 8", "mistake": "Says 7: counts “6, 7” for 2 more."}},
-  {"n": 22, "say": "Kim has 3 coins and wants 8.", "ask": "How many more make 8?", "look_for": {"right": "5 more. 3 + 5 = 8", "mistake": "Writes 8 in the box."}},
-  {"n": 23, "say": "Let's add 0 more.", "ask": "Is Tiny right?", "look_for": {"right": "No. 5 + 0 = 5. Adding 0 changes nothing", "mistake": "Says Yes: thinks adding always makes more."}}
+  {"n": 22, "say": "Khadija has 3 coins and wants 8.", "ask": "How many more make 8?", "look_for": {"right": "5 more. 3 + 5 = 8", "mistake": "Writes 8 in the box."}},
+  {"n": 23, "say": "Let's add 0 more.", "ask": "Is Esraa right?", "look_for": {"right": "No. 5 + 0 = 5. Adding 0 changes nothing", "mistake": "Says Yes: thinks adding always makes more."}}
  ]}

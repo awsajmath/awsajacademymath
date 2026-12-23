@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Let's check Tiny's sum in hundredths.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Hamad's sum in hundredths.",
+   "ask": "Is Hamad right?",
    "look_for": {
     "right": "0.55",
     "mistake": "Circles True: adds the 4 to the hundredths."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Check what 0.1 is worth before you subtract.",
-   "ask": "Is Ron right?",
+   "ask": "Is Rashid right?",
    "look_for": {
     "right": "0.53",
     "mistake": "Circles True: takes 1 from the hundredths."

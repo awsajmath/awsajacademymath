@@ -1,4 +1,4 @@
-"""Grade 3 · Convert between pounds and pence (2.MD.C.8, 4.MD.A.1), taught in Qatari money: riyals (QR) and dirhams.
+"""Grade 3 · Convert between riyals and dirhams (2.MD.C.8, 4.MD.A.1), taught in Qatari money: riyals (QR) and dirhams.
 Sources: WRM Y4 Summer Block 2 (Money) Step 2 teaching slides, worksheet, answers, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). QR 1 = 100 dh: riyals to dirhams, multiply the riyals by 100 and add the
 dirhams; dirhams to riyals, split off the hundreds (387 dh = 300 dh + 87 dh = QR 3 and 87 dh). Grade 3 writes money
@@ -26,7 +26,7 @@ L = dict(
     id="G3_Convert_between_pounds_and_pence", warm_h=30, check_h=46,
     tools=["coins", "convert", "partwhole", "pvchart"],
     grade="Grade 3",
-    title="Convert between pounds and pence",
+    title="Convert between riyals and dirhams",
     ican="I can convert between riyals and dirhams.",
     ccss="2.MD.C.8, 4.MD.A.1",
     wrm="WRM Year 4 · Summer Block 2 · Step 2",
@@ -82,7 +82,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will convert between riyals and dirhams. QR 1 is 100 dirhams."
 finish_warm(L, WARM4, "Use the 6s for 9 × 6; count in 5s on a clock; find the halfway number for rounding; add the hundreds, tens and ones.")
 
-L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 2 · Step 2 · Convert between pounds and pence"
+L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 2 · Step 2 · Convert between riyals and dirhams"
 L["guide_url"] = "https://drive.google.com/file/d/1xYjg6FH4pQZm95S_AdIvFbIJUiDLO10_/view"
 L["guide"] = guide(
     one="Because QR 1 = 100 dh, riyals to dirhams is × 100 (then add the dirhams) and dirhams to riyals splits off the hundreds: “QR ___ and ___ dh = ___ dh, because QR ___ = ___ dh.”",

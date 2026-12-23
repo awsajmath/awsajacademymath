@@ -106,7 +106,7 @@
    "ask": "What is 7 ones and 2 hundredths?",
    "look_for": {
     "right": "No. There are 0 tenths: 7.02.",
-    "mistake": "Agrees with Tiny: writes 7.2."
+    "mistake": "Agrees with Asma: writes 7.2."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "Does 5.08 have 8 tenths?",
    "look_for": {
     "right": "No. The 8 is in the hundredths column: 8 hundredths. 5.08 has 0 tenths.",
-    "mistake": "Agrees with Huan: thinks the 8 is in the tenths."
+    "mistake": "Agrees with Hamad: thinks the 8 is in the tenths."
    }
   }
  ]

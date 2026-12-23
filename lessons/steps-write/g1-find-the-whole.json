@@ -1,0 +1,421 @@
+{
+ "warm-0": {
+  "goal": "We find: 15 − 6 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 6 is 5 and 1.",
+   "10 − 1 = 9.",
+   "So 15 − 6 = 9."
+  ],
+  "why": "We jumped back to 10 first. Check: 9 + 6 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "1 more back is 9.",
+   "15 − 6 = 9."
+  ],
+  "answer": "15 − 6 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: 1/2 of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Share 8 into 2 equal parts. 4 in each part.",
+   "So 1/2 of 8 is 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "1/2 of 8 is 4."
+  ],
+  "answer": "1/2 of 8 is 4."
+ },
+ "ido-0": {
+  "goal": "We find: 1/4 of 8.",
+  "steps": [
+   "The whole is 8. It has 4 equal parts.",
+   "Draw a bar for 8 in 4 equal parts.",
+   "Share 8 into 4 equal parts. 2 in each part.",
+   "So each part is 2. 1/4 of 8 = 2."
+  ],
+  "why": "4 equal parts of 2 make 8.",
+  "say": [
+   "Share 8 into 4 parts.",
+   "2 in each part.",
+   "1/4 of 8 is 2."
+  ],
+  "answer": "Each part is 2. 1/4 of 8 = 2."
+ },
+ "ido-1": {
+  "goal": "We find: how many candies there were.",
+  "steps": [
+   "Rashid eats 4. That is 1 part, not the whole.",
+   "Draw a bar in 3 equal parts. 1 part is 4.",
+   "Each part is 4. Write 4 in every part.",
+   "Count all 3 parts: 4, 8, 12.",
+   "So there were 12 candies. 1/3 of 12 = 4."
+  ],
+  "why": "Check: 12 ÷ 3 = 4.",
+  "say": [
+   "1 part is 4.",
+   "3 parts make the whole.",
+   "The whole is 12."
+  ],
+  "answer": "There were 12 candies. 1/3 of 12 = 4."
+ },
+ "ido-2": {
+  "goal": "We find: the whole when 1/4 is 5.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 5.",
+   "Each part is 5. Write 5 in every part.",
+   "Count all 4 parts: 5, 10, 15, 20.",
+   "So the whole is 20."
+  ],
+  "why": "Check: 20 ÷ 4 = 5.",
+  "say": [
+   "1 part is 5.",
+   "4 parts make the whole.",
+   "The whole is 20."
+  ],
+  "answer": "The whole is 20."
+ },
+ "wedo-0": {
+  "goal": "We find: the whole when 1/2 is 3.",
+  "steps": [
+   "Draw a bar in 2 equal parts. 1 part is 3.",
+   "Each part is 3. Write 3 in every part.",
+   "Both parts: 3 + 3 = 6.",
+   "So the whole is 6."
+  ],
+  "why": "Check: 6 ÷ 2 = 3.",
+  "say": [
+   "1 part is 3.",
+   "2 parts make the whole.",
+   "The whole is 6."
+  ],
+  "answer": "The whole is 6."
+ },
+ "wedo-1": {
+  "goal": "We find: the whole when 1/4 is 2.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 2.",
+   "Each part is 2. Write 2 in every part.",
+   "Count all 4 parts: 2, 4, 6, 8.",
+   "So the whole is 8."
+  ],
+  "why": "Check: 8 ÷ 4 = 2.",
+  "say": [
+   "1 part is 2.",
+   "4 parts make the whole.",
+   "The whole is 8."
+  ],
+  "answer": "The whole is 8."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tariq right that the whole is 4?",
+  "steps": [
+   "8 is 1 part. It is one half.",
+   "The other half is 8 too.",
+   "4 is less than 1 part. It cannot be the whole.",
+   "So 8 + 8 = 16. The whole is 16. Circle No."
+  ],
+  "why": "8 is half, so the whole is 2 halves. 4 is half of 8, not the whole.",
+  "say": [
+   "8 is 1 part.",
+   "8 + 8 = 16.",
+   "The whole is 16."
+  ],
+  "answer": "No. The whole is 16.",
+  "pic": {
+   "fp": "1ekerqb",
+   "make": [
+    ["Take 2 cups: 2 equal parts.", {"k": "grp", "n": 2, "each": 0, "names": ["1/2", "1/2"]}],
+    ["Put 8 counters in 1 cup. This is one half.", {"k": "grp", "n": 2, "each": 8, "done": 1, "names": ["1/2", "1/2"]}],
+    ["The other cup gets 8 too. How many are in both cups?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "8", "names": ["1/2", "1/2"]}]
+   ],
+   "see": [
+    ["Read what Tariq says. 8 is in 1 of the 2 equal parts.", {"k": "own", "marks": [["ring", 8, 50, 68, 56]], "h": 290}],
+    ["The parts are equal. Write 8 in the other part.", {"k": "own", "marks": [["t", 118, 78, "8", "b", 30]], "h": 290}],
+    ["Tariq says the whole is 4. Compare 4 with 1 part.", [{"k": "own", "marks": [["t", 118, 78, "8", "b", 30]], "h": 170}, {"k": "bar", "rows": [{"lab": "1 part", "parts": [[8, "8", "o"]]}, {"lab": "Tariq", "parts": [[4, "4", "p"]]}]}]],
+    ["So circle Yes or No. Then add the parts.", [{"k": "own", "marks": [["t", 118, 78, "8", "b", 30]], "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "8 + 8 = [?]", 34]]}]]
+   ]
+  },
+  "fill": ["16", "16"]
+ },
+ "wedo-3": {
+  "goal": "We find: the whole when 1/3 is 2.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 2.",
+   "Each part is 2. Write 2 in every part.",
+   "Count all 3 parts: 2, 4, 6.",
+   "So the whole is 6."
+  ],
+  "why": "Check: 6 ÷ 3 = 2.",
+  "say": [
+   "1 part is 2.",
+   "3 parts make the whole.",
+   "The whole is 6."
+  ],
+  "answer": "The whole is 6."
+ },
+ "youdo-0": {
+  "goal": "We find: the whole when 1/2 is 4.",
+  "steps": [
+   "Draw a bar in 2 equal parts. 1 part is 4.",
+   "Each part is 4. Write 4 in every part.",
+   "Both parts: 4 + 4 = 8.",
+   "So the whole is 8."
+  ],
+  "why": "Check: 8 ÷ 2 = 4.",
+  "say": [
+   "1 part is 4.",
+   "2 parts make the whole.",
+   "The whole is 8."
+  ],
+  "answer": "The whole is 8."
+ },
+ "youdo-3": {
+  "goal": "We find: the whole when 1/2 is 5.",
+  "steps": [
+   "Draw a bar in 2 equal parts. 1 part is 5.",
+   "Each part is 5. Write 5 in every part.",
+   "Both parts: 5 + 5 = 10.",
+   "So the whole is 10."
+  ],
+  "why": "Check: 10 ÷ 2 = 5.",
+  "say": [
+   "1 part is 5.",
+   "2 parts make the whole.",
+   "The whole is 10."
+  ],
+  "answer": "The whole is 10."
+ },
+ "youdo-6": {
+  "goal": "We find: the length of the ribbon.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 3 cm.",
+   "Each part is 3. Write 3 in every part.",
+   "Count all 3 parts: 3, 6, 9.",
+   "So the ribbon is 9 cm."
+  ],
+  "why": "Check: 9 ÷ 3 = 3.",
+  "say": [
+   "1 part is 3.",
+   "3 parts make the whole.",
+   "The whole is 9."
+  ],
+  "answer": "The ribbon is 9 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the whole when 1/3 is 5.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 5.",
+   "Each part is 5. Write 5 in every part.",
+   "Count all 3 parts: 5, 10, 15.",
+   "So the whole is 15."
+  ],
+  "why": "Check: 15 ÷ 3 = 5.",
+  "say": [
+   "1 part is 5.",
+   "3 parts make the whole.",
+   "The whole is 15."
+  ],
+  "answer": "The whole is 15.",
+  "note": "Exit answer key is empty; 15 is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "?", "w"], [5, "?", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]]}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "15"}]}]
+ },
+ "youdo-1": {
+  "goal": "We find: the whole when 1/3 is 3.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 3.",
+   "Each part is 3. Write 3 in every part.",
+   "Count all 3 parts: 3, 6, 9.",
+   "So the whole is 9."
+  ],
+  "why": "Check: 9 ÷ 3 = 3.",
+  "say": [
+   "1 part is 3.",
+   "3 parts make the whole.",
+   "The whole is 9."
+  ],
+  "answer": "The whole is 9."
+ },
+ "youdo-2": {
+  "goal": "We find: the whole when 1/4 is 1.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 1.",
+   "Each part is 1. Write 1 in every part.",
+   "Count all 4 parts: 1, 2, 3, 4.",
+   "So the whole is 4."
+  ],
+  "why": "Check: 4 ÷ 4 = 1.",
+  "say": [
+   "1 part is 1.",
+   "4 parts make the whole.",
+   "The whole is 4."
+  ],
+  "answer": "The whole is 4."
+ },
+ "youdo-4": {
+  "goal": "We find: the whole when 1/3 is 6.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 6.",
+   "Each part is 6. Write 6 in every part.",
+   "Count all 3 parts: 6, 12, 18.",
+   "So the whole is 18."
+  ],
+  "why": "Check: 18 ÷ 3 = 6.",
+  "say": [
+   "1 part is 6.",
+   "3 parts make the whole.",
+   "The whole is 18."
+  ],
+  "answer": "The whole is 18."
+ },
+ "youdo-7": {
+  "goal": "We find: each whole, and the greater whole.",
+  "steps": [
+   "1/2 of the whole is 7. Add both parts: 7 + 7.",
+   "1/4 of the whole is 3. Add all 4 parts: 3 + 3 + 3 + 3.",
+   "Draw both wholes. Which bar is longer?",
+   "So the wholes are 14 and 12. Circle 14."
+  ],
+  "why": "2 parts of 7 make 14, and 4 parts of 3 make 12.",
+  "say": [
+   "2 parts of 7 is 14.",
+   "4 parts of 3 is 12.",
+   "14 is greater."
+  ],
+  "answer": "The wholes are 14 and 12. 14 is greater.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["bar", [["first", [[14, "14", "r"]]], ["second", [[12, "12", "b"]]]]], ["opt", [["14", "now"], ["12", "dim"]]]]}]
+ },
+ "exit-1": {
+  "goal": "We find: the length of the race.",
+  "steps": [
+   "Khawla runs 10 m. That is 1 part.",
+   "Draw a bar in 2 equal parts. 1 part is 10 m.",
+   "Each part is 10. Write 10 in every part.",
+   "Both parts: 10 + 10 = 20.",
+   "So the race is 20 m."
+  ],
+  "why": "Check: 20 ÷ 2 = 10.",
+  "say": [
+   "1 part is 10.",
+   "2 parts make the whole.",
+   "The whole is 20."
+  ],
+  "answer": "The race is 20 m."
+ },
+ "youdo-5": {
+  "goal": "We find: the whole when 1/4 is 3.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 3.",
+   "Each part is 3. Write 3 in every part.",
+   "Count all 4 parts: 3, 6, 9, 12.",
+   "So the whole is 12."
+  ],
+  "why": "Check: 12 ÷ 4 = 3.",
+  "say": [
+   "1 part is 3.",
+   "4 parts make the whole.",
+   "The whole is 12."
+  ],
+  "answer": "The whole is 12."
+ },
+ "warm-1": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 2nd tower reaches higher.",
+   "So circle the 2nd tower. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller. It has 8 cubes.",
+  "say": [
+   "The taller tower has more cubes.",
+   "The 2nd tower is taller."
+  ],
+  "answer": "The 2nd tower is taller."
+ },
+ "warm-2": {
+  "goal": "We find: 50 + 6 = ?",
+  "steps": [
+   "50 is 5 tens. 6 is 6 ones.",
+   "Put the tens and the ones together.",
+   "So 50 + 6 = 56."
+  ],
+  "why": "50 fills the tens. 6 fills the ones.",
+  "say": [
+   "50 is 5 tens.",
+   "50 + 6 = 56."
+  ],
+  "answer": "50 + 6 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "The line counts in 10s: 0, 10, 20 ...",
+   "Follow the arrow down to its mark.",
+   "So the arrow is on 70."
+  ],
+  "why": "Each mark on this line is 10 more than the mark before.",
+  "say": [
+   "The line counts in 10s.",
+   "The arrow is on 70."
+  ],
+  "answer": "The arrow is on 70.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Read the line: 0, 10, 20 ... It counts in 10s.", {"k": "own", "marks": [["path", "M24 46Q43 22 62 46", "b"], ["t", 43, 16, "+10", "b", 20], ["path", "M62 46Q81 22 100 46", "b"], ["t", 81, 16, "+10", "b", 20], ["path", "M100 46Q119 22 138 46", "b"], ["t", 119, 16, "+10", "b", 20]]}],
+    ["Put a finger on the arrow. Go down to its mark.", {"k": "own", "marks": [["line", 290, 46, 290, 74, "r"]]}],
+    ["So read the number under the mark. Write it.", {"k": "own", "marks": [["line", 290, 46, 290, 74, "r"]], "crop": [0, 0, 428, 112]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many equal parts the bar has.",
+  "steps": [
+   "Point to each part 1 time.",
+   "Count from the left: 1, 2 ...",
+   "So the bar has 3 equal parts."
+  ],
+  "why": "Each box is 1 equal part.",
+  "say": [
+   "1, 2, 3.",
+   "The bar has 3 equal parts."
+  ],
+  "answer": "The bar has 3 equal parts.",
+  "pic": {
+   "fp": "1o8yho",
+   "see": [
+    ["Look at the bar. The parts are the same size.", {"k": "own"}],
+    ["Point to each part. Count: 1, 2 ...", {"k": "own", "marks": [["t", 42, 36, "1", "r", 36], ["t", 118, 36, "2", "r", 36]]}],
+    ["So count to the last part. Write the number.", {"k": "own", "marks": [["t", 42, 36, "1", "r", 36], ["t", 118, 36, "2", "r", 36], ["t", 194, 36, "?", "b", 36]]}]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "pre-2": {
+  "goal": "We decide: is 6 the part or the whole?",
+  "steps": [
+   "The bar has 2 parts. Each part has 3 counters.",
+   "The line under 6 goes over both parts.",
+   "So 6 is the whole."
+  ],
+  "why": "The whole is all the parts together.",
+  "say": [
+   "Each part is 3.",
+   "6 is all of them.",
+   "6 is the whole."
+  ],
+  "answer": "6 is the whole.",
+  "pic": {
+   "fp": "s2b7nq",
+   "see": [
+    ["Look at the counters. They are in 2 parts.", {"k": "own", "marks": [["ring", 7, 49, 92, 58], ["ring", 105, 49, 92, 58]], "h": 300}],
+    ["Trace the line under 6. Does it go over 1 part or all?", {"k": "own", "marks": [["path", "M6,40 Q6,24 20,24 L90,24 Q102,24 102,12 Q102,24 114,24 L184,24 Q198,24 198,40", "r"]], "h": 300}],
+    ["So circle: is 6 the part or the whole?", [{"k": "own", "marks": [["path", "M6,40 Q6,24 20,24 L90,24 Q102,24 102,12 Q102,24 114,24 L184,24 Q198,24 198,40", "r"]], "h": 190}, {"k": "cards", "items": ["part", "whole"]}]]
+   ]
+  }
+ }
+}

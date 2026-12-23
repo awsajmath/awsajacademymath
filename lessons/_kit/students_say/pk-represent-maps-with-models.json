@@ -1,9 +1,9 @@
 {
  "slug": "pk-represent-maps-with-models",
  "scripts": {
-  "9940919be1": "The last number / is *how many*. | 1 to 6. / [6] dots.",
+  "9940919be1": "The last number / is *how many*. | 1 to [6]. / [6] dots.",
   "8e39b4b029": "*Full* means / up to the top. | The cup on the [right] / is full.",
-  "adc0e385fc": "The last number / is *how many*. | 1, 2, 3, 4, 5. / [5] apples.",
+  "adc0e385fc": "The last number / is *how many*. | 1, 2, 3, 4, [5]. / [5] apples.",
   "ca63c318f2": "Star, ball / *repeats*. | After ball / comes [star].",
   "02eb455b1a": "*Next to* means / beside, not in. | The [bottom] picture. / The cat is next to the box.",
   "250883c47e": "A *map* shows / real things. / Blue is water. | I circle / the [pond].",

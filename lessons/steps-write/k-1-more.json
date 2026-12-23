@@ -1,0 +1,466 @@
+{
+ "pre-2": {
+  "goal": "We find: which number comes after 3?",
+  "steps": [
+   "Count 1, 2, 3.",
+   "The next number is 4.",
+   "So 4 comes after 3. Circle 4."
+  ],
+  "why": "We say 4 right after 3.",
+  "say": [
+   "Next is the number after.",
+   "After 3 comes 4."
+  ],
+  "answer": "4 comes after 3."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is in the middle."
+ },
+ "ido-0": {
+  "goal": "We find: 1 more than 4.",
+  "steps": [
+   "Count the tower: 4 cubes.",
+   "Add 1 cube.",
+   "Count on: 4, 5.",
+   "So 1 more than 4 is 5."
+  ],
+  "why": "4 cubes and 1 more cube make 5.",
+  "say": [
+   "I add 1 cube.",
+   "It is 1 more.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "1 more than 4 is 5."
+ },
+ "ido-1": {
+  "goal": "We find: how many frogs now.",
+  "steps": [
+   "First there are 2 frogs.",
+   "Then 1 more frog jumps in.",
+   "Count on 1: 2, 3.",
+   "So 1 more than 2 is 3."
+  ],
+  "why": "2 frogs and 1 more frog make 3 frogs.",
+  "say": [
+   "2 frogs and 1 more.",
+   "1 more than 2 is 3."
+  ],
+  "answer": "There are 3 frogs. 1 more than 2 is 3."
+ },
+ "ido-2": {
+  "goal": "We find: 1 more than 8 on the track.",
+  "steps": [
+   "Put your finger on 8.",
+   "Step 1 to the right.",
+   "So 1 more than 8 is 9."
+  ],
+  "why": "9 comes just after 8.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 more than 6.",
+  "steps": [
+   "There are 6 cubes. Add 1 cube.",
+   "Start at 6. Count on 1: 6, 7.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "6 cubes and 1 more cube make 7.",
+  "say": [
+   "I add 1 cube.",
+   "It is 1 more.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 more than 7.",
+  "steps": [
+   "Count the counters: 7.",
+   "Draw 1 more counter.",
+   "Count on: 7, 8.",
+   "So 1 more than 7 is 8."
+  ],
+  "why": "7 counters and 1 more make 8.",
+  "say": [
+   "I draw 1 more.",
+   "1 more than 7 is 8."
+  ],
+  "answer": "1 more than 7 is 8."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 more than 6. Circle it.",
+  "steps": [
+   "Find 6.",
+   "Step 1 to the right.",
+   "So circle 7."
+  ],
+  "why": "7 comes just after 6.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 1 more than 5 equal to 4?",
+  "steps": [
+   "Count 5.",
+   "Add 1: 6.",
+   "1 more than 5 is 6, not 4.",
+   "So circle False."
+  ],
+  "why": "1 more than 5 is 6. 4 is 1 less.",
+  "say": [
+   "1 more than 5 is 6.",
+   "Luay is not right."
+  ],
+  "answer": "False. 1 more than 5 is 6."
+ },
+ "wedo-4": {
+  "goal": "We find: the number that 1 more makes 5.",
+  "steps": [
+   "Find 5 on the track.",
+   "Our number is just before 5.",
+   "Count back 1 from 5.",
+   "So 1 more than 4 is 5. Write 4."
+  ],
+  "why": "4 comes just before 5, so 1 more than 4 is 5.",
+  "say": [
+   "Go back 1 from 5.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "1 more than 4 is 5.",
+  "pic": {
+   "fp": "45kdy5",
+   "make": [
+    ["Put 5 counters on a ten frame.", {"k": "gk", "p": [["tf", 5], ["t", "5"]]}],
+    ["Take 1 counter off. Count what is left.", {"k": "gk", "p": [["tf", 5, 0, {"x": 1}]]}],
+    ["Put it back. 1 more makes 5 again.", {"k": "gk", "p": [["tf", 4, 1], ["t", "1 more makes 5"]]}]
+   ],
+   "see": [
+    ["Find 5 on the track.", {"k": "own"}],
+    ["5 is 1 more than our number. Go back 1.", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M175.0 0 Q144.0 -40 113.0 0 M124.0 -5 L113.0 0 L114.0 -12", "r"], ["t", 144.0, -34, "back 1", "r", 18]]}],
+    ["Check: go on 1. Do you land on 5?", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M113.0 0 Q144.0 -40 175.0 0 M164.0 -5 L175.0 0 L174.0 -12", "r"], ["t", 144.0, -34, "1 more", "r", 18]]}],
+    ["So write the missing number.", {"k": "gk", "p": [["eq", "1 more than [?] is 5", 38]]}]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "youdo-0": {
+  "goal": "We find: 1 more than 3.",
+  "steps": [
+   "Count the tower: 3 cubes.",
+   "Add 1 cube.",
+   "Count on: 3, 4.",
+   "So 1 more than 3 is 4."
+  ],
+  "why": "3 cubes and 1 more make 4.",
+  "say": [
+   "I add 1 cube.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "1 more than 3 is 4."
+ },
+ "exit-0": {
+  "goal": "We find: 1 more than 6.",
+  "steps": [
+   "Count the counters: 6.",
+   "Draw 1 more counter.",
+   "Count on: 6, 7.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "6 counters and 1 more make 7.",
+  "say": [
+   "I draw 1 more.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7.",
+  "note": "Exit answer key is empty; 7 is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 1 more than 7.",
+  "steps": [
+   "Count the tower: 7 cubes.",
+   "Add 1 cube.",
+   "Count on: 7, 8.",
+   "So 1 more than 7 is 8."
+  ],
+  "why": "7 cubes and 1 more make 8.",
+  "say": [
+   "I add 1 cube.",
+   "1 more than 7 is 8."
+  ],
+  "answer": "1 more than 7 is 8."
+ },
+ "youdo-2": {
+  "goal": "We find: 1 more than 5.",
+  "steps": [
+   "Count the tower: 5 cubes.",
+   "Add 1 cube.",
+   "Count on: 5, 6.",
+   "So 1 more than 5 is 6."
+  ],
+  "why": "5 cubes and 1 more make 6.",
+  "say": [
+   "I add 1 cube.",
+   "1 more than 5 is 6."
+  ],
+  "answer": "1 more than 5 is 6."
+ },
+ "youdo-3": {
+  "goal": "We find: 1 more than 3.",
+  "steps": [
+   "Count the counters: 3.",
+   "Draw 1 more counter.",
+   "Count on: 3, 4.",
+   "So 1 more than 3 is 4."
+  ],
+  "why": "3 counters and 1 more make 4.",
+  "say": [
+   "I draw 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "1 more than 3 is 4."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 more than 1. Circle it.",
+  "steps": [
+   "Find 1.",
+   "Step 1 to the right.",
+   "So circle 2."
+  ],
+  "why": "2 comes just after 1.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 1 is 2."
+  ],
+  "answer": "1 more than 1 is 2."
+ },
+ "youdo-5": {
+  "goal": "We find: how many balls now.",
+  "steps": [
+   "Count the balls: 5.",
+   "1 more ball comes.",
+   "Count on: 5, 6.",
+   "So 1 more than 5 is 6."
+  ],
+  "why": "5 balls and 1 more ball make 6.",
+  "say": [
+   "5 balls and 1 more.",
+   "1 more than 5 is 6."
+  ],
+  "answer": "There are 6 balls. 1 more than 5 is 6."
+ },
+ "youdo-6": {
+  "goal": "We find: 1 more than 7. Circle it.",
+  "steps": [
+   "Start at 7.",
+   "Say the next number.",
+   "Look for it: 6, 8, 9.",
+   "So circle 8."
+  ],
+  "why": "8 comes just after 7.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 7 is 8."
+  ],
+  "answer": "1 more than 7 is 8."
+ },
+ "youdo-7": {
+  "goal": "We find: 1 more than 9 on the track.",
+  "steps": [
+   "Put your finger on 9.",
+   "Step 1 to the right.",
+   "So 1 more than 9 is 10."
+  ],
+  "why": "10 comes just after 9.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 9 is 10."
+  ],
+  "answer": "1 more than 9 is 10."
+ },
+ "youdo-9": {
+  "goal": "We find: the number that 1 more makes 9.",
+  "steps": [
+   "Find 9 on the track.",
+   "Step back 1.",
+   "Check: count on 1 from that number to 9.",
+   "So 1 more than 8 is 9. Write 8."
+  ],
+  "why": "8 comes just before 9, so 1 more than 8 is 9.",
+  "say": [
+   "Go back 1 from 9.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9.",
+  "pic": {
+   "fp": "45kdy9",
+   "make": [
+    ["Put 9 counters on a ten frame.", {"k": "gk", "p": [["tf", 9], ["t", "9"]]}],
+    ["Take 1 counter off. Count what is left.", {"k": "gk", "p": [["tf", 9, 0, {"x": 1}]]}],
+    ["Put it back. 1 more makes 9 again.", {"k": "gk", "p": [["tf", 8, 1], ["t", "1 more makes 9"]]}]
+   ],
+   "see": [
+    ["Find 9 on the track.", {"k": "own", "marks": [["ring", 216, 6, 66, 62]]}],
+    ["9 is 1 more than our number. Go back 1.", {"k": "own", "crop": [0, -50, 358, 126], "marks": [["fill", 147, 7, 64, 60, "w"], ["t", 179.0, 37.0, "?", "b", 26], ["ring", 217, 6, 64, 62], ["path", "M245.0 0 Q214.0 -40 183.0 0 M194.0 -5 L183.0 0 L184.0 -12", "r"], ["t", 214.0, -34, "back 1", "r", 18]]}],
+    ["Check: go on 1. Do you land on 9?", {"k": "own", "crop": [0, -50, 358, 126], "marks": [["fill", 147, 7, 64, 60, "w"], ["t", 179.0, 37.0, "?", "b", 26], ["ring", 217, 6, 64, 62], ["path", "M183.0 0 Q214.0 -40 245.0 0 M234.0 -5 L245.0 0 L244.0 -12", "r"], ["t", 214.0, -34, "1 more", "r", 18]]}],
+    ["So write the missing number.", {"k": "gk", "p": [["eq", "1 more than [?] is 9", 38]]}]
+   ]
+  },
+  "fill": ["8"]
+ },
+ "exit-1": {
+  "goal": "We find: the number that 1 more makes 4.",
+  "steps": [
+   "Think: which number comes before 4?",
+   "Count: 1, 2, 3, 4.",
+   "So 1 more than 3 is 4. Write 3."
+  ],
+  "why": "3 comes just before 4, so 1 more than 3 is 4.",
+  "say": [
+   "Go back 1 from 4.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "1 more than 3 is 4."
+ },
+ "youdo-10": {
+  "goal": "We find: 1 more than 8. Color it.",
+  "steps": [
+   "Find 8 on the track.",
+   "The track goes backwards. Look for the next number after 8.",
+   "So color 9."
+  ],
+  "why": "9 comes just after 8.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9."
+ },
+ "youdo-8": {
+  "goal": "We find: 1 more than 0 on the track.",
+  "steps": [
+   "Put your finger on 0.",
+   "Step 1 to the right.",
+   "So 1 more than 0 is 1."
+  ],
+  "why": "0 and 1 more is 1.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 0 is 1."
+  ],
+  "answer": "1 more than 0 is 1."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "So there are 4 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 4 apples."
+  ],
+  "answer": "There are 4 apples."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6.",
+   "So there are 6 counters."
+  ],
+  "why": "5 on top and 1 more on the bottom make 6.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 6 counters."
+  ],
+  "answer": "There are 6 counters."
+ },
+ "warm-2": {
+  "goal": "We find: the bigger number, 3 or 8.",
+  "steps": [
+   "Line up 3 dots and 8 dots, one under the other.",
+   "Match each dot with a partner. 5 of the 8 dots have no partner.",
+   "Which row has dots left over? Look at its number.",
+   "So 8 is bigger. Circle 8."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "5 dots have no partner.",
+   "8 is bigger."
+  ],
+  "answer": "8 is bigger than 3. Circle 8.",
+  "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "3"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [467, -287], [451, -281], [445, -265], [445, -231], [451, -216], [467, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "3"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [467, -287], [451, -281], [445, -265], [445, -231], [451, -216], [467, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "3"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [467, -287], [451, -281], [445, -265], [445, -231], [451, -216], [467, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "3"}, {"p": [[104, -200], [120, -207], [126, -222], [126, -274], [120, -290], [104, -296], [26, -296], [11, -290], [4, -274], [4, -222], [11, -207], [26, -200]], "c": "y"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}]
+ },
+ "warm-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Say 5, 6.",
+   "Count on 1 from 6.",
+   "So the missing number is 7."
+  ],
+  "why": "7 comes after 6 and before 8.",
+  "say": [
+   "5, 6, 7, 8.",
+   "The number is 7."
+  ],
+  "answer": "The missing number is 7.",
+  "pic": {
+   "fp": "1ja5e2t",
+   "see": [
+    ["Point to 5, then 6. Say the numbers.", {"k": "own", "marks": [["ring", 6, 6, 66, 62], ["ring", 76, 6, 66, 62]]}],
+    ["Each number is 1 more. Jump 1 from 6.", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 147, 7, 64, 60, "w"], ["t", 179.0, 37.0, "?", "b", 26], ["ring", 77, 6, 64, 62], ["path", "M43.0 0 Q74.0 -40 105.0 0 M94.0 -5 L105.0 0 L104.0 -12", "r"], ["t", 74.0, -34, "1 more", "r", 17], ["path", "M113.0 0 Q144.0 -40 175.0 0 M164.0 -5 L175.0 0 L174.0 -12", "r"], ["t", 144.0, -34, "1 more", "r", 17]]}],
+    ["So write the number between 6 and 8.", {"k": "own", "marks": [["ring", 146, 6, 66, 62]]}]
+   ]
+  },
+  "box": ["7"]
+ },
+ "pre-0": {
+  "goal": "We find: the number after 4.",
+  "steps": [
+   "Say 2, 3, 4.",
+   "Each number is 1 more. Count on 1 from 4.",
+   "So the next number is 5."
+  ],
+  "why": "1 more than 4 is 5.",
+  "say": [
+   "2, 3, 4, 5.",
+   "After 4 comes 5."
+  ],
+  "answer": "The next number is 5.",
+  "pic": {
+   "fp": "375xzy",
+   "see": [
+    ["Point to 2, 3, 4. Say the numbers.", {"k": "own", "marks": [["ring", 6, 6, 66, 62], ["ring", 76, 6, 66, 62], ["ring", 146, 6, 66, 62]]}],
+    ["Each train is 1 cube more. Make the next train.", {"k": "bar", "rows": [{"lab": "2", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "3", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "g"]]}, {"lab": "4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "g"]]}, {"lab": "", "parts": [[5, "?", "w", "d"]]}]}],
+    ["So write the number that comes after 4.", {"k": "own", "marks": [["ring", 216, 6, 66, 62]]}]
+   ]
+  },
+  "box": ["5"]
+ }
+}

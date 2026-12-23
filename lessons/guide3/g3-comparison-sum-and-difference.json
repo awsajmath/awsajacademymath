@@ -16,7 +16,7 @@
   {"n": 14, "say": "In this problem we read a bar.", "ask": "How many children chose banana?", "look_for": {"right": "20", "mistake": "Writes 10 (gridlines)."}},
   {"n": 15, "say": "In this problem we find how many more.", "ask": "How many more children chose banana than apple?", "look_for": {"right": "8", "mistake": "Adding: 32."}},
   {"n": 16, "say": "In this problem we find the total.", "ask": "How many children in all?", "look_for": {"right": "12 + 20 + 6 + 8 = 46 children", "mistake": "Leaves out a bar."}},
-  {"n": 17, "say": "In this problem we check Tiny's claim.", "ask": "What do you do first?", "look_for": {"right": "False. 46 children in all; half of 46 is 23; 20 is less than 23.", "mistake": "Says True because banana is the tallest."}},
+  {"n": 17, "say": "In this problem we check Dalal's claim.", "ask": "What do you do first?", "look_for": {"right": "False. 46 children in all; half of 46 is 23; 20 is less than 23.", "mistake": "Says True because banana is the tallest."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "What is half of 46?", "look_for": {"right": "1: 20 · 2: 8 · 3: 46 children · 4: False. Half of 46 is 23.", "mistake": "Says True for box 4: thinks the tallest bar is more than half."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is 5 − 3?", "look_for": {"right": "1: 2 · 2: 11", "mistake": "Writes 8 for box 1: adds instead of subtracts."}},
   {"n": 20, "say": "Find how many fewer chose grape than orange.", "ask": "What is 8 − 6?", "look_for": {"right": "2", "mistake": "Writes 14: adds; fewer also means subtract."}},

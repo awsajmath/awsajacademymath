@@ -1,0 +1,457 @@
+{
+ "exit-0": {
+  "goal": "We find: 3 × 4 × 5. We circle the pair we multiply first.",
+  "steps": [
+   "Choose an easy pair: 4 × 5.",
+   "4 × 5 = 20.",
+   "Multiply by the third number: 20 × 3 = 60.",
+   "So 3 × 4 × 5 = 60."
+  ],
+  "why": "3 groups of 20 make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 × 3 = 60.",
+   "3 × 4 × 5 = 60."
+  ],
+  "answer": "3 × 4 × 5 = 60.",
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 80, 8, 130, 58]]}, [{"k": "own", "marks": [["ring", 80, 8, 130, 58]], "h": 140}, {"k": "gk", "p": [["eq", "4 × 5 = 20", 36]]}], [{"k": "own", "marks": [["ring", 80, 8, 130, 58]], "h": 140}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "20"}, {"k": "gk", "p": [["eq", "20 × 3 = 60", 36]]}], [{"k": "own", "marks": [["ring", 80, 8, 130, 58], ["t", 311, 37, "60", "b", 68]], "h": 140}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "20"}, {"k": "gk", "p": [["eq", "3 × 4 × 5 = {b:60}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: is 2 × 7 × 4 = 4 × 7 × 2 true or false?",
+  "steps": [
+   "Look at the factors on each side: 2, 7 and 4.",
+   "They are the same factors in a new order.",
+   "The order does not change the product: 2 × 7 = 14, 14 × 4 = 56.",
+   "So it is true. Both are 56."
+  ],
+  "why": "4 × 7 = 28 and 28 × 2 = 56 too.",
+  "say": [
+   "Same factors.",
+   "Both are 56.",
+   "It is true."
+  ],
+  "answer": "True. Both are 56."
+ },
+ "ido-0": {
+  "goal": "We find: the multiplications for the arrays. 3 × 2 × 4.",
+  "steps": [
+   "Look at one array: 3 × 2 = 6.",
+   "Count the arrays: 4.",
+   "4 groups of 6: 6 × 4 = 24.",
+   "So 3 × 2 = 6, 6 × 4 = 24. 3 × 2 × 4 = 24."
+  ],
+  "why": "We multiply two first, then by the third.",
+  "say": [
+   "3 × 2 = 6.",
+   "6 × 4 = 24.",
+   "3 × 2 × 4 = 24."
+  ],
+  "answer": "3 × 2 = 6. 6 × 4 = 24. So 3 × 2 × 4 = 24."
+ },
+ "ido-2": {
+  "goal": "We find: 2 × 9 × 5. We find the easiest pair first.",
+  "steps": [
+   "Look for a pair that makes 10: 2 and 5.",
+   "2 × 5 = 10.",
+   "Then 10 × 9 = 90.",
+   "So 2 × 5 = 10 and 10 × 9 = 90."
+  ],
+  "why": "2 × 9 × 5 = 10 × 9 = 90.",
+  "say": [
+   "2 and 5 make 10.",
+   "10 × 9 = 90."
+  ],
+  "answer": "2 × 5 = 10. 10 × 9 = 90."
+ },
+ "pre-0": {
+  "goal": "We find: 5 × 6 and 6 × 5.",
+  "steps": [
+   "5 × 6: count in 6s, 5 times: 6, 12, 18, 24, 30.",
+   "6 × 5: count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "Same factors, same product.",
+   "So 5 × 6 = 30 and 6 × 5 = 30."
+  ],
+  "why": "The order of two factors does not change the product.",
+  "say": [
+   "5 × 6 = 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "5 × 6 = 30 and 6 × 5 = 30."
+ },
+ "pre-1": {
+  "goal": "We find: 3 rows of 4. 3 × 4 = ?",
+  "steps": [
+   "Count the rows: 3. There are 4 in each row.",
+   "Count in 4s, row by row: 4, 8, 12.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 rows of 4 make 12.",
+  "say": [
+   "3 rows of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "wedo-0": {
+  "goal": "We find: the multiplications for the arrays. 2 × 4 × 3.",
+  "steps": [
+   "Look at one array: 2 × 4 = 8.",
+   "Count the arrays: 3.",
+   "3 groups of 8: 8 × 3 = 24.",
+   "So 2 × 4 = 8 and 8 × 3 = 24."
+  ],
+  "why": "3 arrays of 8 make 24.",
+  "say": [
+   "2 × 4 = 8.",
+   "8 × 3 = 24."
+  ],
+  "answer": "2 × 4 = 8. 8 × 3 = 24."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 × 4 × 5. We find the easiest pair.",
+  "steps": [
+   "Look for a pair that makes 10: 2 and 5.",
+   "2 × 5 = 10.",
+   "Then 10 × 4 = 40.",
+   "So 2 × 5 = 10 and 10 × 4 = 40."
+  ],
+  "why": "2 × 4 × 5 = 10 × 4 = 40.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 × 4 = 40."
+  ],
+  "answer": "2 × 5 = 10. 10 × 4 = 40."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 12 × 4 = 2 × 6 × 4 true or false?",
+  "steps": [
+   "Look at 2 × 6. 2 × 6 = 12.",
+   "That means 2 × 6 × 4 is 12 × 4.",
+   "Both sides are 12 × 4 = 48.",
+   "So it is true. Circle True."
+  ],
+  "why": "2 × 6 = 12, so both sides are the same.",
+  "say": [
+   "2 × 6 = 12.",
+   "Both are 48.",
+   "It is true."
+  ],
+  "answer": "True. 2 × 6 = 12, so both sides are 12 × 4 = 48."
+ },
+ "wedo-3": {
+  "goal": "We find: the eggs in 4 boxes. Each box has 2 rows of 3.",
+  "steps": [
+   "Eggs in 1 box: 2 × 3 = 6.",
+   "Count the boxes: 4.",
+   "4 boxes of 6: count in 6s, 4 times: 6, 12, 18, 24.",
+   "So 6 × 4 = 24. There are 24 eggs."
+  ],
+  "why": "2 × 3 × 4 = 24.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 4 = 24.",
+   "There are 24 eggs."
+  ],
+  "answer": "2 × 3 = 6. 6 × 4 = 24 eggs."
+ },
+ "youdo-0": {
+  "goal": "We find: the multiplications for the arrays. 2 × 5 × 2.",
+  "steps": [
+   "Look at one array: 2 × 5 = 10.",
+   "Count the arrays: 2.",
+   "2 groups of 10: 10 × 2 = 20.",
+   "So 2 × 5 = 10 and 10 × 2 = 20."
+  ],
+  "why": "2 arrays of 10 make 20.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 × 2 = 20."
+  ],
+  "answer": "2 × 5 = 10. 10 × 2 = 20."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 × 3 × 6 = ?",
+  "steps": [
+   "Multiply two first: 2 × 3 = 6.",
+   "Then 6 × 6: count in 6s, 6 times: 6, 12, 18, 24, 30, 36.",
+   "So 2 × 3 × 6 = 36."
+  ],
+  "why": "2 × 3 = 6 and 6 × 6 = 36.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 6 = 36."
+  ],
+  "answer": "2 × 3 × 6 = 36."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 × 5 × 7.",
+  "steps": [
+   "2 × 5 = 10.",
+   "Then 10 × 7 = 70.",
+   "So 2 × 5 = 10 and 10 × 7 = 70."
+  ],
+  "why": "Making 10 first is easy: 10 × 7 = 70.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 × 7 = 70."
+  ],
+  "answer": "2 × 5 = 10. 10 × 7 = 70."
+ },
+ "youdo-3": {
+  "goal": "We find: 3 × 6 × 10 = ?",
+  "steps": [
+   "Do 3 × 6 first: 6, 12, 18. 3 × 6 = 18.",
+   "Then 18 × 10: the digits move one place to the left.",
+   "18 × 10 = 180.",
+   "So 3 × 6 × 10 = 180."
+  ],
+  "why": "3 × 6 = 18 and 18 tens is 180.",
+  "say": [
+   "3 × 6 = 18.",
+   "18 × 10 = 180."
+  ],
+  "answer": "3 × 6 × 10 = 180."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 7 × 8 = 7 × 4 × 2 true or false?",
+  "steps": [
+   "Look at 4 × 2. 4 × 2 = 8.",
+   "That means 7 × 4 × 2 is 7 × 8.",
+   "Both sides are 7 × 8 = 56.",
+   "So it is true. Circle True."
+  ],
+  "why": "4 × 2 = 8, so both sides are the same.",
+  "say": [
+   "4 × 2 = 8.",
+   "Both are 56.",
+   "It is true."
+  ],
+  "answer": "True. 4 × 2 = 8."
+ },
+ "youdo-6": {
+  "goal": "We find: the books. 3 bookcases, 4 shelves each, 5 books on each shelf.",
+  "steps": [
+   "Books in 1 bookcase: 4 × 5 = 20.",
+   "Count the bookcases: 3.",
+   "3 bookcases of 20: 20 × 3 = 60.",
+   "So 3 × 4 × 5 = 60 books."
+  ],
+  "why": "4 × 5 = 20 books in a bookcase, and 3 bookcases make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 × 3 = 60.",
+   "There are 60 books."
+  ],
+  "answer": "There are 60 books."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:35."
+  ],
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:35."
+  ],
+  "answer": "The time is 4:35."
+ },
+ "warm-1": {
+  "goal": "We find: 2 sevenths + 3 sevenths.",
+  "steps": [
+   "Shade 2 sevenths and then 3 sevenths more on a bar of 7 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 7.",
+   "So 2 + 3 = 5: 2 sevenths + 3 sevenths = 5 sevenths."
+  ],
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
+  ],
+  "answer": "5 sevenths"
+ },
+ "warm-0": {
+  "goal": "We find: 64 + 28 = ?",
+  "steps": [
+   "Add the tens: 60 + 20 = 80.",
+   "Add the ones: 4 + 8 = 12.",
+   "Put them together: 80 + 12 = 92.",
+   "So 64 + 28 = 92."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "64 + 28 = 92."
+  ],
+  "answer": "64 + 28 = 92."
+ },
+ "warm-2": {
+  "goal": "We find: how much money there is in all.",
+  "steps": [
+   "The note is QR 1.",
+   "Count the coins: start at 25 dh.",
+   "Add 10 dh more.",
+   "So 25 + 10 = 35. The total is QR 1 and 35 dh."
+  ],
+  "why": "Count the riyals first, then the dirhams.",
+  "say": [
+   "1 riyal.",
+   "25 and 10 more is 35.",
+   "1 riyal and 35 dirhams."
+  ],
+  "answer": "The total is QR 1 and 35 dh.",
+  "pic": {
+   "fp": "1iueky4",
+   "see": [
+    ["Look at the money. There is 1 note and 2 coins. Read each value.", {"k": "own"}],
+    ["Start with the note. Riyals go first. How many riyals?", {"k": "own", "marks": [["path", "M2 6H102V64H2Z", "o"]]}],
+    ["The note is QR 1. Now the coins: 25 dh and 10 dh. 25 + 10 = ?", [{"k": "own", "marks": [["path", "M108 2H245V68H108Z", "o"]], "h": 130}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": [0, 25], "jumps": [[0, 25, "25 dh"], [25, 35, "10 dh"]], "ask": [35]}]],
+    ["So write the riyals first. Then write the dirhams in all.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["QR _ and _ dh"]}]]
+   ]
+  },
+  "box": ["1", "35"]
+ },
+ "pre-2": {
+  "goal": "We find: the missing factor in 4 × ? = 24.",
+  "steps": [
+   "Count in 4s until you reach 24.",
+   "4, 8, 12, 16, 20, 24. Count the numbers you said.",
+   "So 4 × 6 = 24. The missing number is 6."
+  ],
+  "why": "4 groups of 6 make 24, so 6 goes in the box.",
+  "say": [
+   "Count in 4s to 24.",
+   "That is 6 jumps.",
+   "4 × 6 = 24."
+  ],
+  "answer": "The missing number is 6. 4 × 6 = 24.",
+  "pic": {
+   "fp": "375znj",
+   "see": [
+    ["Read it: 4 groups of some number make 24. We need the number in each group.", {"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]]}],
+    ["Draw a bar for 24. Cut it into 4 equal parts. What is in 1 part?", [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]], "h": 110}, {"k": "bar", "rows": [{"top": "24", "n": [4, 6, "?", "o"]}]}]],
+    ["1 in each part makes 4. 2 in each part makes 8. We count in 4s.", [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]], "h": 110}, {"k": "open", "stops": ["0", "4", "8", "24"], "at": [0, 4, 8, 24], "jumps": [[0, 1, "1"], [1, 2, "2"]]}]],
+    ["So keep jumping to 24. Count the jumps. Write that number in the box.", [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]], "h": 110}, {"k": "open", "stops": ["0", "4", "8", "24"], "at": [0, 4, 8, 24], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "? more jumps"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]]},
+    [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]], "h": 110}, {"k": "open", "stops": ["0", "4", "8", "12", "16", "20", "24"], "at": [0, 4, 8, 12, 16, 20, 24], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]]}],
+    [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"], ["t", 106.8, 29, "6", "b", 42]], "h": 110}, {"k": "open", "stops": ["0", "4", "8", "12", "16", "20", "24"], "at": [0, 4, 8, 12, 16, 20, 24], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: does the order change the product?",
+  "steps": [
+   "First order: 2 × 5 = 10.",
+   "Then multiply 10 by 3.",
+   "Second order: 3 × 5 = 15.",
+   "Then multiply 15 by 2.",
+   "So 10 × 3 = 30 and 15 × 2 = 30. The order does not change the product."
+  ],
+  "why": "We use the same 3 factors, so the product is the same in any order.",
+  "say": [
+   "10 × 3 is 30.",
+   "15 × 2 is 30.",
+   "The order does not matter."
+  ],
+  "answer": "30 and 30. The order does not change the product.",
+  "pic": {
+   "fp": "1wqx45r",
+   "make": [
+    ["First way: 2 × 5. Make 2 rows of 5 cubes. How many cubes?", {"k": "arr", "r": 2, "c": 5, "as": "cube", "side": "2", "top": "5"}],
+    ["There are 10 cubes. Make this 3 times. 10 × 3 = ?", {"k": "arr", "r": 2, "c": 15, "as": "cube", "cuts": [5, 10]}],
+    ["Second way: 3 × 5. Make 3 rows of 5 cubes. How many cubes?", {"k": "arr", "r": 3, "c": 5, "as": "cube", "side": "3", "top": "5"}],
+    ["There are 15 cubes. Make this 2 times. 15 × 2 = ?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "cuts": [5]}],
+    ["Compare the 2 ways. Does one way use more cubes? Count to check.", [{"k": "arr", "r": 2, "c": 15, "as": "cube", "cuts": [5, 10]}, {"k": "arr", "r": 3, "c": 10, "as": "cube", "cuts": [5]}]]
+   ],
+   "see": [
+    ["Look at the 3 cards. We multiply all of them, in 2 orders.", {"k": "own"}],
+    ["First order: start with 2 × 5. 2 rows of 5. How many dots?", [{"k": "own", "marks": [["path", "M0 0H186V104H0Z", "o"]], "h": 130}, {"k": "arr", "r": 2, "c": 5, "side": "2", "top": "5"}]],
+    ["2 × 5 = 10. Now use the 3 card. 10 × 3 = ?", [{"k": "own", "marks": [["path", "M200 0H286V104H200Z", "o"]], "h": 130}, {"k": "bar", "rows": [{"n": [3, 10, "10", "o"], "top": "?"}]}]],
+    ["Second order: start with 3 × 5. 3 rows of 5. How many dots?", [{"k": "own", "marks": [["path", "M100 0H286V104H100Z", "o"]], "h": 130}, {"k": "arr", "r": 3, "c": 5, "side": "3", "top": "5"}]],
+    ["3 × 5 = 15. Now use the 2 card. 15 × 2 = ?", [{"k": "own", "marks": [["path", "M0 0H86V104H0Z", "o"]], "h": 130}, {"k": "bar", "rows": [{"n": [2, 15, "15", "g"], "top": "?"}]}]],
+    ["So write both products. Compare the 2 bars. Does the order change the product?", {"k": "bar", "rows": [{"lab": "10 × 3", "n": [3, 10, "10", "o"]}, {"lab": "15 × 2", "n": [2, 15, "15", "g"]}]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 2 multiplications with the cards 3, 5 and 6.",
+  "steps": [
+   "One order is 3 × 5 × 6. First 3 × 5 = 15.",
+   "Now 15 × 6. Start with 10 × 6 = 60.",
+   "Then 5 × 6 = 30. Put 60 and 30 together.",
+   "A new order is 5 × 6 × 3. First 5 × 6 = 30.",
+   "Then multiply 30 by 3.",
+   "So 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90."
+  ],
+  "why": "The same 3 factors make the same product in any order.",
+  "say": [
+   "3 × 5 is 15.",
+   "15 × 6 is 90.",
+   "A new order is also 90."
+  ],
+  "answer": "For example 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90. Every order makes 90.",
+  "pic": {
+   "fp": "k6nd3x",
+   "make": [
+    ["Start with 3 × 5. Make 3 rows of 5 cubes. How many cubes?", {"k": "arr", "r": 3, "c": 5, "as": "cube", "side": "3", "top": "5"}],
+    ["There are 15 cubes. The last card is 6. Make this 6 times.", {"k": "arr", "r": 3, "c": 30, "as": "cube", "cuts": [5, 10, 15, 20, 25]}],
+    ["Now start with 5 × 6. Make 5 rows of 6 cubes. How many cubes?", {"k": "arr", "r": 5, "c": 6, "as": "cube", "side": "5", "top": "6"}],
+    ["There are 30 cubes. The last card is 3. Make this 3 times. Compare the 2 ways.", [{"k": "arr", "r": 3, "c": 30, "as": "cube", "cuts": [5, 10, 15, 20, 25]}, {"k": "arr", "r": 5, "c": 18, "as": "cube", "cuts": [6, 12]}]]
+   ],
+   "see": [
+    ["Look at the 3 cards. Put them in the boxes in 2 different orders.", {"k": "own", "crop": [0, -6, 429, 266]}],
+    ["Choose one order: 3 × 5 × 6. Multiply 2 cards first. 3 × 5 = ?", {"k": "own", "marks": [["t", 37, 150, "3", "b", 34], ["t", 155.4, 150, "5", "b", 34], ["t", 273.8, 150, "6", "b", 34], ["path", "M0 0H186V104H0Z", "o"]], "crop": [0, -6, 429, 266]}],
+    ["3 × 5 = 15. Now multiply by the 6 card. 15 × 6 = ?", [{"k": "own", "marks": [["t", 37, 150, "3", "b", 34], ["t", 155.4, 150, "5", "b", 34], ["t", 273.8, 150, "6", "b", 34], ["path", "M200 0H286V104H200Z", "o"]], "crop": [0, -6, 429, 266], "h": 170}, {"k": "bar", "rows": [{"n": [6, 15, "15", "o"], "top": "?"}]}]],
+    ["Choose a new order: 5 × 6 × 3. 5 × 6 = ?", {"k": "own", "marks": [["t", 37, 150, "3", "b", 34], ["t", 155.4, 150, "5", "b", 34], ["t", 273.8, 150, "6", "b", 34], ["t", 37, 226, "5", "g", 34], ["t", 155.4, 226, "6", "g", 34], ["t", 273.8, 226, "3", "g", 34], ["path", "M100 0H286V104H100Z", "o"]], "crop": [0, -6, 429, 266]}],
+    ["5 × 6 = 30. Now multiply by the 3 card. 30 × 3 = ?", [{"k": "own", "marks": [["t", 37, 150, "3", "b", 34], ["t", 155.4, 150, "5", "b", 34], ["t", 273.8, 150, "6", "b", 34], ["t", 37, 226, "5", "g", 34], ["t", 155.4, 226, "6", "g", 34], ["t", 273.8, 226, "3", "g", 34], ["path", "M0 0H86V104H0Z", "o"]], "crop": [0, -6, 429, 266], "h": 170}, {"k": "bar", "rows": [{"n": [3, 30, "30", "g"], "top": "?"}]}]],
+    ["So write your 2 multiplications. Write the product in the last boxes. Are they the same?", [{"k": "own", "marks": [["t", 37, 150, "3", "b", 34], ["t", 155.4, 150, "5", "b", 34], ["t", 273.8, 150, "6", "b", 34], ["t", 37, 226, "5", "g", 34], ["t", 155.4, 226, "6", "g", 34], ["t", 273.8, 226, "3", "g", 34], ["t", 392, 150, "?", "o", 34], ["t", 392, 226, "?", "o", 34]], "crop": [0, -6, 429, 266], "h": 190}, {"k": "bar", "rows": [{"lab": "15 × 6", "n": [6, 15, "15", "o"]}, {"lab": "30 × 3", "n": [3, 30, "30", "g"]}]}]]
+   ]
+  },
+  "note": "Any 2 orders of 3, 5 and 6 are right. The product is always 90."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 ways to write 30 as the product of 3 numbers.",
+  "steps": [
+   "Start with 2 numbers: 5 × 6 = 30.",
+   "Split 6 into 2 factors: 2 × 3 = 6. This is one way.",
+   "Another start: 3 × 10 = 30.",
+   "× 1 does not change the product. Put 1 with 3 and 10.",
+   "So 5 × 2 × 3 = 30 and 1 × 3 × 10 = 30."
+  ],
+  "why": "Split one factor into 2 smaller factors, or use × 1. The product does not change.",
+  "say": [
+   "5 × 6 is 30.",
+   "6 is 2 × 3.",
+   "5 × 2 × 3 is 30."
+  ],
+  "answer": "For example 2 × 3 × 5 = 30 and 1 × 3 × 10 = 30.",
+  "pic": {
+   "fp": "1aek2lg",
+   "make": [
+    ["Take 30 cubes. Make 3 equal rows. How many cubes are in each row?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "side": "3", "top": "?"}],
+    ["Each row has 10. 30 = 3 × 10. That is only 2 numbers. We need 3.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "side": "3", "top": "10"}],
+    ["Split each row of 10 into 2 equal parts. How many cubes are in each part?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "side": "3", "cuts": [5]}],
+    ["Put the cubes together again. Make 5 rows of 6. How many groups of 5 × 6 are there?", {"k": "arr", "r": 5, "c": 6, "as": "cube", "side": "5", "top": "6"}]
+   ],
+   "see": [
+    ["Look at the boxes. 3 numbers must multiply to make 30. We need 2 ways.", {"k": "own"}],
+    ["Start with 2 numbers. 5 rows of how many make 30? 5 × ? = 30.", [{"k": "own", "h": 130}, {"k": "arr", "r": 5, "c": 6, "side": "5", "top": "?"}]],
+    ["5 × 6 = 30. We have 2 numbers. Split 6 into 2 factors: 2 × ? = 6.", [{"k": "own", "h": 130}, {"k": "tree", "t": [30, 5, [6, 2, "?"]]}]],
+    ["Look for another start. 3 × ? = 30.", [{"k": "own", "h": 130}, {"k": "arr", "r": 3, "c": 10, "side": "3", "top": "?"}]],
+    ["3 × 10 = 30. We need 1 more factor. Which factor does not change the product?", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["? × 3 × 10 = 30"]}]],
+    ["So write 3 numbers in each row of boxes. Check that each row makes 30.", {"k": "own", "marks": [["t", 37, 30, "?", "o", 30], ["t", 155.4, 30, "?", "o", 30], ["t", 273.8, 30, "?", "o", 30], ["t", 37, 106, "?", "o", 30], ["t", 155.4, 106, "?", "o", 30], ["t", 273.8, 106, "?", "o", 30]]}]
+   ]
+  },
+  "note": "Other ways: 1 × 5 × 6, 1 × 2 × 15, 1 × 1 × 30. The order can change.",
+  "fill": ["5", "2", "3", "1", "3", "10"]
+ }
+}

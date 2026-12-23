@@ -49,7 +49,7 @@ L = dict(
     wedo=[
         dict(prompt="Find 5².", svg=sqgrid(5, cell=30), work=fr(SQ(5) + " = 5 × 5 = {B}"), a="25"),
         dict(prompt="Circle all the square numbers.", work=mc(["16", "20", "25", "30"]), a="a) 16 and c) 25"),
-        dict(prompt="Tiny says: “4² = 8.” Circle True or False.", work=TF + fr(SQ(4) + " = 4 × 4 = {B}"), a="False. 4² = 16."),
+        dict(prompt="Khadija says: “4² = 8.” Circle True or False.", work=TF + fr(SQ(4) + " = 4 × 4 = {B}"), a="False. 4² = 16."),
     ],
     youdo=[
         dict(stars=1, prompt="Write the square number.", svg=sqgrid(5, cell=36), work=P2("5 × 5 = {B}", SQ(5) + " = {B}"), a="25; 25"),
@@ -64,7 +64,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Is 25 a square number? Complete.", work=fr("25 = {B} × {B} = {B}²"), a="5 × 5 = 5². Yes."),
-        dict(wide=True, prompt="Find 6². Tiny says 12. Who is right?", work=fr(SQ(6) + " = {B} × {B} = {B}"), a="6 × 6 = 36. Tiny did 6 × 2."),
+        dict(wide=True, prompt="Find 6². Nasser says 12. Is Nasser right?", work=fr(SQ(6) + " = {B} × {B} = {B}"), a="6 × 6 = 36. No, Nasser did 6 × 2."),
     ],
 )
 L["student_intro"] = "In this lesson we will find square numbers. A square number is a number times itself."
@@ -82,10 +82,10 @@ L["guide"] = guide(
     vocab=[("square number", "a number times itself"), ("squared (²)", "times itself"), ("array", "equal rows and columns")],
     words=["“Can you make a square with this many?”", "“The small 2 means times itself.”", "“Same number of rows and columns?”"],
     routine="Build or draw the array, check rows = columns, write ___ × ___ = ___, then ___².",
-    route=["Grow squares: 1, 4, 9, 16.", "3 × 3 = 9 = 3².", "12 makes rectangles: not square.", "5² = 25.", "Spot Tiny: 4² is 16, not 8."],
+    route=["Grow squares: 1, 4, 9, 16.", "3 × 3 = 9 = 3².", "12 makes rectangles: not square.", "5² = 25.", "Spot Khadija: 4² is 16, not 8."],
     ido_watch=["<b>Writes 3² = 6:</b> “The small 2 means 3 × 3.”", "<b>Says 12 is square (3 × 4):</b> “Same number of rows and columns?”"],
     talk="Partner A says a number 1 to 10; partner B says its square: “___ squared is ___.”",
-    wedo_watch=["<b>Circles 20:</b> “Is 20 a number times itself?”", "<b>Agrees with Tiny:</b> “4² is 4 times 4.”"],
+    wedo_watch=["<b>Circles 20:</b> “Is 20 a number times itself?”", "<b>Agrees with Khadija:</b> “4² is 4 times 4.”"],
     stuck="Give square tiles or grid paper: build the square, count the tiles.",
     indep="Check every student's first ★ problem within 2 minutes. Grid paper and multiplication charts on the tables.",
     skip="Protect: square numbers to 10² and the ² sign (★). Leave the garden problem and Explain until secure.",
@@ -123,7 +123,7 @@ attach(L, {
           "Writing 10. Response: “5 times itself.”", tools=[ARR_T(5, 5)]),
         N("In this problem we circle all the square numbers.", "16 = 4 × 4 and 25 = 5 × 5. 20 and 30 are not.", ["Check each one.", "Circle 16 and 25."],
           "Frame: “___ is ___ × ___.”", "Multiplication chart diagonal.", "Circling 20 (even). Response: “Is 20 a number times itself?”", tools=[MC_T(5)]),
-        N("In this problem we check Tiny.", "4² = 4 × 4 = 16. Tiny did 4 × 2 = 8.", ["4² = 4 × 4.", "16.", "Circle False."], "Frame: “Tiny did ___. It should be ___.”",
+        N("In this problem we check Khadija.", "4² = 4 × 4 = 16. Khadija did 4 × 2 = 8.", ["4² = 4 × 4.", "16.", "Circle False."], "Frame: “Khadija did ___. It should be ___.”",
           "Grid paper: 4 by 4.", "Agreeing. Response: “What does the small 2 mean?”", tools=[ARR_T(4, 4)]),
     ],
     "youdo": [
@@ -150,7 +150,7 @@ attach(L, {
     "exit": [
         N("In this problem we test 25.", "5 × 5 = 5² = 25.", ["Same number twice."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 5 × 2. Note it.", reveals="Links the array to the notation."),
-        N("In this problem we find 6².", "6 × 6 = 36; Tiny did 6 × 2.", ["Times itself."], "Read the question aloud.", "Read aloud.",
+        N("In this problem we find 6².", "6 × 6 = 36; Nasser did 6 × 2.", ["Times itself."], "Read the question aloud.", "Read aloud.",
           "Writing 12. Note it.", reveals="² is times itself."),
     ],
 })
@@ -194,7 +194,7 @@ _SUP = {
          "“Square numbers sit on the diagonal of the multiplication chart.”"),
         ([ARR_T(4, 4), ARR_T(4, 2)],
          ["Make 4 × 2 with tiles: 8. It is a rectangle.", "Make 4 × 4 with tiles: 16. It is a square.", "4² is the square: 16."],
-         ["Draw 4 by 2 and 4 by 4 on grid paper.", "Which one is a square?", "4² = 16, so Tiny is false."],
+         ["Draw 4 by 2 and 4 by 4 on grid paper.", "Which one is a square?", "4² = 16, so Khadija is false."],
          "“The small 2 means 4 times itself, not 4 times 2.”"),
     ],
     "youdo": [
@@ -225,7 +225,7 @@ _SUP = {
     "exit": [
         ([ARR_T(5, 5)], *_sq(5), "“25 is 5 × 5, so 25 = 5².”"),
         ([ARR_T(6, 6), ARR_T(6, 2)], ["Make 6 × 2 with tiles: 12, a rectangle.", "Make 6 × 6: 36, a square.", "6² is the square."],
-         ["Draw 6 by 2 and 6 by 6.", "Count the square: 36.", "Tiny is wrong."],
+         ["Draw 6 by 2 and 6 by 6.", "Count the square: 36.", "Nasser is wrong."],
          "“6² is 6 times itself: 36.”"),
     ],
 }

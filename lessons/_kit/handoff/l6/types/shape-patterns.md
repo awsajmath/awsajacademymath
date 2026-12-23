@@ -1,0 +1,346 @@
+# shape-patterns: problem list for L5 (Write it pass)
+
+50 problems in 8 lessons (by grade: K 23, G1 17, G4 10). Template: lessons/player/cpa_types.js, shape-patterns. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules (design check fixes, 21 Dec 2026)
+- From /tmp/review-shape-patterns/REPORT.md, all L6 faults. Compose: the first piece drawn filled yellow on top with a big "1"; "Put the 2 X together. Match 2 sides that are the same length."; "N squares make a rectangle." cards read.
+- Growing patterns: "Count the squares in each step. Write the numbers." (the card's steps and a dashed "?" box for the next step, scaled to fit) / "How many more each step? Look at the jumps."; given rule with choices: "So find that number in the list. Circle it."
+- "Circle the repeating part." kind (and "Draw the next shape."): no ring step before the So line.
+- "Count to the Nth shape" read.
+
+## Claims (21 Dec): 47 to 50 (K 23, G1 15 to 17, G4 9 to 10)
+- New: g1-make-patterns-with-2d-and-3d-shapes ido-0, youdo-2; g4-extend-growing-shape-patterns youdo-4.
+
+## Left out
+- k-patterns ido-1, wedo-1 (the repeat is not shown two times); g1-make-patterns wedo-0 (number labels on the shapes); g1-compose-and-recompose ido-2, youdo-7; g4-extend youdo-6: the card picture cannot be read.
+
+## Card faults (lesson data, for Tim)
+- g1-make-patterns-with-2d-and-3d-shapes youdo-0, youdo-3, youdo-6: star glued to the text ("★Draw the next shape.") and to the answer keys ("1★Draw the next shape.rectangle").
+
+## Questions for Tim
+- None (report picks used).
+
+
+## k-1-more-1-less
+- **warm-1** (quick): PatternWhat comes next in the pattern? Draw it.
+  - S: Ring the part that repeats: 2 shapes. Say it again past the end of the row.
+
+## k-compare-numbers-to-20
+- **warm-1** (quick): PatternWhat comes next in the pattern? Draw it.
+  - S: Ring the part that repeats: 2 shapes. Say it again past the end of the row.
+
+## k-compose-shapes-from-smaller-shapes
+- **ido-0** (full): Circle the shape the 2 triangles make. squarecircle
+  - M: Cut out 2 paper triangles like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 triangles together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Count the sides and the corners.
+  - S: So circle the name of the new shape.
+- **ido-1** (full): Count the triangles in the hexagon.
+  - M: Draw the big hexagon on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small triangles back together to make the big hexagon. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big hexagon. Color one small triangle. Say 1.
+  - S: Color the next triangle and say the next number. Color each triangle only once.
+  - S: So write how many triangles there are.
+- **wedo-0** (full): Circle the shape the 2 squares make. rectangletriangle
+  - M: Cut out 2 paper squares like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 squares together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Count the sides and the corners.
+  - S: So circle the name of the new shape.
+- **wedo-1** (line): Count the squares in the rectangle.
+  - M: Draw the big rectangle on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small squares back together to make the big rectangle. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big rectangle. Color one small square. Say 1.
+  - S: Color the next square and say the next number. Color each square only once.
+  - S: So write how many squares there are.
+- **wedo-2** (line): Circle the shape the 2 triangles make. trianglecircle
+  - M: Cut out 2 paper triangles like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 triangles together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Count the sides and the corners.
+  - S: So circle the name of the new shape.
+- **youdo-0** (line): ★ Circle the shape the 2 rectangles make. squarecircle
+  - M: Cut out 2 paper rectangles like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 rectangles together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Count the sides and the corners.
+  - S: So circle the name of the new shape.
+- **youdo-1** (line): ★ Count the triangles in the square.
+  - M: Draw the big square on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small triangles back together to make the big square. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big square. Color one small triangle. Say 1.
+  - S: Color the next triangle and say the next number. Color each triangle only once.
+  - S: So write how many triangles there are.
+- **youdo-2** (line): ★ Count the squares in the big square.
+  - M: Draw the big square on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small squares back together to make the big square. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big square. Color one small square. Say 1.
+  - S: Color the next square and say the next number. Color each square only once.
+  - S: So write how many squares there are.
+- **youdo-3** (line): ★★ Count the triangles in the big triangle.
+  - M: Draw the big triangle on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small triangles back together to make the big triangle. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big triangle. Color one small triangle. Say 1.
+  - S: Color the next triangle and say the next number. Color each triangle only once.
+  - S: So write how many triangles there are.
+- **youdo-5** (line): ★★ Count the squares.
+  - M: Draw the big shape on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small squares back together to make the big shape. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big shape. Color one small square. Say 1.
+  - S: Color the next square and say the next number. Color each square only once.
+  - S: So write how many squares there are.
+- **exit-0** (pill): Circle the shape the 2 triangles make. rectanglecircle
+  - M: Cut out 2 paper triangles like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 triangles together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Count the sides and the corners.
+  - S: So circle the name of the new shape.
+- **youdo-7** (line): ★★★ Count the triangles in the rectangle.
+  - M: Draw the big rectangle on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small triangles back together to make the big rectangle. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big rectangle. Color one small triangle. Say 1.
+  - S: Color the next triangle and say the next number. Color each triangle only once.
+  - S: So write how many triangles there are.
+- **exit-1** (line): Count the squares in the rectangle.
+  - M: Draw the big rectangle on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small squares back together to make the big rectangle. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big rectangle. Color one small square. Say 1.
+  - S: Color the next square and say the next number. Color each square only once.
+  - S: So write how many squares there are.
+
+## k-patterns-with-2d-and-3d-shapes
+- **ido-0** (full): Say the pattern. Circle the next shape. squaretriangle
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 shapes. Ring it again each time it starts again.
+  - S: The last ring is full. Start the part again after it.
+  - S: So circle the next shape.
+- **wedo-0** (full): Circle the next shape. cylindercone
+  - M: Put real solids (or blocks) in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each solid and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 solids. Ring it again each time it starts again.
+  - S: Look at the last ring. Say the part from the start of that ring. Keep going past the end of the row.
+  - S: So circle the next shape.
+- **youdo-0** (line): ★ Draw the next 2 shapes.
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 shapes. Ring it again each time it starts again.
+  - S: The last ring is full. Start the part again after it.
+  - S: So draw the next 2 shapes.
+- **youdo-1** (line): ★ Draw the next shape.
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 shapes. Ring it again each time it starts again.
+  - S: Look at the last ring. Say the part from the start of that ring. Keep going past the end of the row.
+  - S: So draw the next shape.
+- **youdo-2** (line): ★ Circle the next shape. ABC
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 shapes. Ring it again each time it starts again.
+  - S: Look at the last ring. Say the part from the start of that ring. Keep going past the end of the row.
+  - S: So circle the next shape.
+- **youdo-3** (line): ★★ Which 2 shapes fit the gap? Circle A, B or C. ABC
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 shapes. Ring it again each time it starts again.
+  - S: The last ring is full. Start the part again after it.
+  - S: So find those 2 shapes. Circle A, B or C.
+- **exit-0** (pill): Draw the next 2 shapes.
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 3 shapes. Ring it again each time it starts again.
+  - S: The last ring is full. Start the part again after it.
+  - S: So draw the next 2 shapes.
+- **youdo-4** (line): ★★ Circle the next shape. cubecylinder
+  - M: Put real solids (or blocks) in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each solid and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 solids. Ring it again each time it starts again.
+  - S: Look at the last ring. Say the part from the start of that ring. Keep going past the end of the row.
+  - S: So circle the next shape.
+
+## g1-compose-and-recompose-shapes
+- **ido-0** (full): Circle the shape the 2 half circles make. circlesquare
+  - M: Cut out 2 paper half circles like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 half circles together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Find the round parts and the straight sides.
+  - S: So circle the name of the new shape.
+- **wedo-0** (full): Circle the shape the 2 trapezoids make. hexagontriangle
+  - M: Cut out 2 paper trapezoids like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 trapezoids together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Count the sides and the corners.
+  - S: So circle the name of the new shape.
+- **youdo-0** (line): ★ Circle the shape the 2 squares make. rectanglecircle
+  - M: Cut out 2 paper squares like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 squares together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Count the sides and the corners.
+  - S: So circle the name of the new shape.
+- **youdo-1** (line): ★ Count the triangles in the square.
+  - M: Draw the big square on paper and cut it out. Then cut on the dashed lines.
+  - M: Put the small triangles back together to make the big square. Count each one as you put it down.
+  - S: Look at the dashed lines inside the big square. Color one small triangle. Say 1.
+  - S: Color the next triangle and say the next number. Color each triangle only once.
+  - S: So write how many triangles there are.
+- **youdo-3** (line): ★★ Circle the shape the 2 quarter circles make. half circlesquare
+  - M: Cut out 2 paper quarter circles like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 quarter circles together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Find the round parts and the straight sides.
+  - S: So circle the name of the new shape.
+- **exit-0** (pill): Circle the shape the 2 triangles make. squarecircle
+  - M: Cut out 2 paper triangles like the ones on the card.
+  - M: Slide them together until 2 sides touch all the way. Leave no gap.
+  - S: Put the 2 triangles together. Match 2 sides that are the same length.
+  - S: Trace around the outside with your finger. Count the sides and the corners.
+  - S: So circle the name of the new shape.
+
+## g1-make-patterns-with-2d-and-3d-shapes
+- **ido-0** (full): Circle the repeating part. Draw the next shape.
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Stop where the pattern starts again.
+  - S: Touch each shape and say its name.
+  - S: Find where the pattern starts again. The part that repeats ends just before it.
+  - S: Keep saying the part over and over, past the end of the row.
+  - S: So circle the part that repeats. Then draw the next shape.
+- **ido-1** (full): What is the next shape? Circle its name. cone cuboid pyramid
+  - M: Put real solids (or blocks) in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each solid and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 3 solids. Ring it again each time it starts again.
+  - S: Look at the last ring. Say the part from the start of that ring. Keep going past the end of the row.
+  - S: So circle its name.
+- **wedo-1** (line): Draw the next 2 shapes.
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 3 shapes. Ring it again each time it starts again.
+  - S: Look at the last ring. Say the part from the start of that ring. Keep going past the end of the row.
+  - S: So draw the next 2 shapes.
+- **wedo-3** (line): What is the next shape? Circle it. big circlesmall circle
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 3 shapes. Ring it again each time it starts again.
+  - S: The last ring is full. Start the part again after it.
+  - S: So circle the next shape.
+- **exit-0** (pill): Draw the next shape.
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 3 shapes. Ring it again each time it starts again.
+  - S: The last ring is full. Start the part again after it.
+  - S: So draw the next shape.
+- **exit-1** (pill): What is the 10th shape? Circle its name. cone cuboid pyramid
+  - M: Put real solids (or blocks) in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each solid and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 3 solids. Ring it again each time it starts again.
+  - S: Keep saying the part past the end of the row. Touch one box for each solid. Count to 10.
+  - S: So circle the name of the 10th shape.
+- **youdo-1** (line): ★ What is the next shape? Circle its name. cubesphere
+  - M: Put real solids (or blocks) in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each solid and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 solids. Ring it again each time it starts again.
+  - S: The last ring is full. Start the part again after it.
+  - S: So circle its name.
+- **youdo-2** (line): ★ Circle the repeating part.
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Stop where the pattern starts again.
+  - S: Touch each shape and say its name.
+  - S: Find where the pattern starts again. The part that repeats ends just before it.
+  - S: So circle the part that repeats.
+- **youdo-4** (line): ★★ Draw the next shape.
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 2 shapes. Ring it again each time it starts again.
+  - S: Look at the last ring. Say the part from the start of that ring. Keep going past the end of the row.
+  - S: So draw the next shape.
+- **youdo-5** (line): ★★ What color is the next square? Circle it. redblueyellow
+  - M: Lay out paper shapes in a row like the card. Keep the same order.
+  - M: Touch each one and say its name. Put a loop of string around the part that repeats.
+  - S: Touch each shape and say its name. Listen for where the pattern starts again.
+  - S: Ring the part that repeats: 3 shapes. Ring it again each time it starts again.
+  - S: Look at the last ring. Say the part from the start of that ring. Keep going past the end of the row.
+  - S: So circle the color of the next square.
+
+## g1-shape-patterns-with-turns
+- **pre-2** (quick): Triangle, arrow, triangle. What comes next?
+  - S: The part that repeats is triangle, arrow. Say it again after the last shape.
+
+## g4-extend-growing-shape-patterns
+- **pre-2** (quick): Circle, triangle, circle, triangle, ?
+  - S: The part that repeats is circle, triangle. Say it again after the last shape.
+- **ido-0** (full): Draw step 4. How many squares?
+  - M: Build steps 1 to 3 with square tiles, like the card.
+  - M: Build the next step: add 2 tiles to the step before. Put the new tiles where the card adds them.
+  - S: Count the squares in each step. Write the numbers.
+  - S: How many more each step? Look at the jumps.
+  - S: Add 2 to the squares in step 3.
+  - S: So draw step 4. Write how many squares it has.
+- **ido-1** (full): Where are the new squares? Find step 4 and step 5.
+  - M: Build steps 1 to 3 with square tiles, like the card.
+  - M: Build the next step: add 2 tiles to the step before. Put the new tiles where the card adds them.
+  - S: Count the squares in each step. Write the numbers.
+  - S: How many more each step? Look at the jumps.
+  - S: Keep adding 2 for each new step, up to step 5.
+  - S: So write the number of squares in step 4 and in step 5.
+- **ido-2** (full): Find step 4.
+  - M: Build steps 1 to 3 with square tiles, like the card.
+  - M: Build the next step: add 4 tiles to the step before. Put the new tiles where the card adds them.
+  - S: Count the squares in each step. Write the numbers.
+  - S: How many more each step? Look at the jumps.
+  - S: Add 4 to the squares in step 3.
+  - S: So write the number of squares in step 4.
+- **youdo-0** (line): ★ Draw step 4. How many squares? Step 4 has squares.
+  - M: Build steps 1 to 3 with square tiles, like the card.
+  - M: Build the next step: add 2 tiles to the step before. Put the new tiles where the card adds them.
+  - S: Count the squares in each step. Write the numbers.
+  - S: How many more each step? Look at the jumps.
+  - S: Add 2 to the squares in step 3.
+  - S: So draw step 4. Write how many squares it has.
+- **youdo-4** (line): ★★ Step 1 has 4 squares. Each step adds 3 squares. How many squares in step 4? Circle. a) 10b) 13c) 16d) 7
+  - M: Make step 1 with 4 square tiles.
+  - M: Make each new step: add 3 tiles to the step before.
+  - S: Step 1 has 4. Each step adds 3.
+  - S: Add 3 for each new step, up to step 4.
+  - S: So find that number in the list. Circle it.
+- **exit-0** (pill): Draw step 4. How many squares? Step 4 has squares.
+  - M: Build steps 1 to 3 with square tiles, like the card.
+  - M: Build the next step: add 3 tiles to the step before. Put the new tiles where the card adds them.
+  - S: Count the squares in each step. Write the numbers.
+  - S: How many more each step? Look at the jumps.
+  - S: Add 3 to the squares in step 3.
+  - S: So draw step 4. Write how many squares it has.
+- **youdo-5** (line): ★★ How many squares in step 4?
+  - M: Build steps 1 to 3 with square tiles, like the card.
+  - M: Build the next step: add 3 tiles to the step before. Put the new tiles where the card adds them.
+  - S: Count the squares in each step. Write the numbers.
+  - S: How many more each step? Look at the jumps.
+  - S: Add 3 to the squares in step 3.
+  - S: So write the number of squares in step 4.
+- **youdo-7** (line): ★★★ The staircase grows 1, 3, 6, 10, … How many squares in step 5? Step 5 has squares.
+  - M: Build steps 1 to 4 with square tiles, like the card.
+  - M: Look at what each step adds. Build the next step with the new tiles in a new color.
+  - S: Count the squares in each step. Write the numbers.
+  - S: How many more each step? Look at the jumps. Each time it adds 1 more than the time before.
+  - S: Add 5 to the squares in step 4.
+  - S: So write the number of squares in step 5.
+- **exit-1** (line): Step 1 has 3 squares. Each step adds 2 squares. How many in step 5? Step 5 has squares.
+  - M: Make step 1 with 3 square tiles.
+  - M: Make each new step: add 2 tiles to the step before.
+  - S: Step 1 has 3. Each step adds 2.
+  - S: Add 2 for each new step, up to step 5.
+  - S: So write the number of squares in step 5.

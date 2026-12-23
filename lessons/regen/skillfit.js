@@ -240,14 +240,16 @@
   // ------------------------------------------------------------------ a made problem's words, answers filled in
   function problemText(p) {
     var parts = (p.answerParts || []).slice(), fr = String(p.frame || '');
+    // a row to circle with boxes (choices.boxes): the boxes' own answer, after "False; "
+    var A = p.choices && p.choices.boxes ? String(p.answer).slice(String(p.choices.items[p.choices.right]).length + 2) : String(p.answer);
     var nb = (fr.match(/\[\]/g) || []).length;
-    if (nb === 1 && !/\[\]\/|\/\[\]/.test(fr)) parts = [String(p.answer).replace(/ \(circled\)$/, '')];
+    if (nb === 1 && !/\[\]\/|\/\[\]/.test(fr)) parts = [A.replace(/ \(circled\)$/, '')];
     // (the answer's own numbers, when there is one for each blank: 2 + 0.5 + 0.08, not the boxes' digits 05, 008)
-    else if (nb > 1 && !/\[\]\/|\/\[\]/.test(fr)) { var an = String(p.answer).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(?:\.\d+)?(?:\/\d+)?/g) || []; if (an.length === nb) parts = an; }
+    else if (nb > 1 && !/\[\]\/|\/\[\]/.test(fr)) { var an = A.replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(?:\.\d+)?(?:\/\d+)?/g) || []; if (an.length === nb) parts = an; }
     // a filled blank is marked (⟦5⟧): the number that was missing
     var filled = fr.indexOf('[]') >= 0 && parts.length === nb
       ? fr.replace(/\[\]/g, function () { return '⟦' + parts.shift() + '⟧'; })
-      : fr.indexOf('[]') >= 0 && String(p.answer).indexOf('=') >= 0 ? String(p.answer) : fr.replace(/\[\]/g, '⟦' + String(p.answer) + '⟧');
+      : fr.indexOf('[]') >= 0 && A.indexOf('=') >= 0 ? A : fr.replace(/\[\]/g, '⟦' + A + '⟧');
     if (!nb && !p.choices) filled += ' . ⟦' + String(p.answer) + '⟧';
     if (p.meta && p.meta.wp && p.meta.wp.eqKey) filled += ' . ' + p.meta.wp.eqKey;
     if (p.meta && p.meta.seq) filled += ' . ' + p.meta.seq.join(', ');

@@ -70,10 +70,10 @@ L = dict(
         dict(prompt="Check 50 − 15 = 35 on the number line.", svg=nl(30, 50, 4, labels=[30, 35, 40, 45, 50], jumps=[(35, 50, "+15")], W=430),
              work=frame("35 + 15 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")), a="35 + 15 = 50. Yes",
              notes="Start at 35. Jump on 15: 40, 45, 50. SAY: 'We landed on the whole, 50. So 50 − 15 = 35 is correct.'"),
-        dict(prompt="Teddy says 75 + 35 = 100. Check with subtraction.", svg=bm(100, [75, 35], W=340),
-             work=frame("100 − 75 = " + BOX) + frame("Is Teddy correct?" + " " + pick("Yes", "No")) + eqn("75 + 35 = {B}"),
+        dict(prompt="Talal says 75 + 35 = 100. Check with subtraction.", svg=bm(100, [75, 35], W=340),
+             work=frame("100 − 75 = " + BOX) + frame("Is Talal correct?" + " " + pick("Yes", "No")) + eqn("75 + 35 = {B}"),
              a="100 − 75 = 25, not 35. No. 75 + 35 = 110",
-             notes="SAY: 'If Teddy is right, 100 − 75 should be 35.' It is 25. ASK: 'Why does doing 75 + 35 again not help?' (The same mistake could happen again.)"),
+             notes="SAY: 'If Talal is right, 100 − 75 should be 35.' It is 25. ASK: 'Why does doing 75 + 35 again not help?' (The same mistake could happen again.)"),
     ],
     youdo=[
         dict(stars=1, prompt="Write the fact family.", svg=WR(svg.side_by_side(bm(17, [9, 8], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22)),
@@ -84,20 +84,20 @@ L = dict(
              work=eqn("26 + 10 = 36, so 36 − 10 = {B}") + eqn("48 − 20 = 28, so 28 + 20 = {B}"), a="26 · 48"),
         dict(stars=2, prompt="56 − 23 = 33. Check with addition.", svg=bm("?", [23, 33], W=300),
              work=frame("33 + 23 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")), a="56. Yes, correct"),
-        dict(stars=2, prompt="Sam says 85 − 32 = 63. Check it. Fix it.", svg=PW(85, [32, None], r=32),
+        dict(stars=2, prompt="Saad says 85 − 32 = 63. Check it. Fix it.", svg=PW(85, [32, None], r=32),
              work=frame("63 + 32 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")) + eqn("85 − 32 = {B}"), a="63 + 32 = 95, so No. 85 − 32 = 53"),
         dict(stars=2, prompt="Use the 3 numbers. Write the fact family.", svg=WR(svg.side_by_side(cards([24, 51, 75], w=64, h=50, per_row=1), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22)),
              work="", a="24 + 51 = 75 · 51 + 24 = 75 · 75 − 24 = 51 · 75 − 51 = 24"),
-        dict(stars=3, prompt="Teddy says 46 + 38 = 74. Check with subtraction. Fix it.", svg="",
+        dict(stars=3, prompt="Talal says 46 + 38 = 74. Check with subtraction. Fix it.", svg="",
              work=frame("74 − 46 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")) + eqn("46 + 38 = {B}"), a="74 − 46 = 28, not 38. No. 46 + 38 = 84"),
-        dict(stars=3, prompt="Kim's book has 90 pages. Kim reads 35 pages, then 25 pages. How many pages are left? Check your answer.", svg="",
+        dict(stars=3, prompt="Khadija's book has 90 pages. Khadija reads 35 pages, then 25 pages. How many pages are left? Check your answer.", svg="",
              work=eqn("90 − 35 = {B}") + eqn("{B} − 25 = {B}") + eqn("Check: {B} + 25 + 35 = 90"), a="55 · 30 pages left · 30 + 25 + 35 = 90"),
     ],
     exit=[
         dict(wide=True, prompt="Write the fact family.",
              work=vis(WR(svg.side_by_side(bm(45, [32, 13], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22))), a="32 + 13 = 45 · 13 + 32 = 45 · 45 − 32 = 13 · 45 − 13 = 32"),
-        dict(wide=True, prompt="Lee says 50 − 28 = 22. Write an addition to check.",
-             work=eqn("{B} + {B} = {B}") + frame("Is Lee correct?" + " " + pick("Yes", "No")), a="22 + 28 = 50. Yes"),
+        dict(wide=True, prompt="Laith says 50 − 28 = 22. Write an addition to check.",
+             work=eqn("{B} + {B} = {B}") + frame("Is Laith correct?" + " " + pick("Yes", "No")), a="22 + 28 = 50. Yes"),
     ],
 )
 
@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Checks by redoing the sum:</b> “Repeating can repeat the mistake. Use the inverse.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep bar model strips and counters out.</p>
 <h4>Skip if overloaded</h4><p>Protect: fact family from one model, check an addition with a subtraction. Leave the ★★★ problems until the check is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Fact family for 32, 13, 45. Shows: all four facts from one model.</li><li>22 + 28 = 50. Shows: checks with the inverse.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Fact family for 32, 13, 45. Shows: all four facts from one model.</li></ul>
 <h4>Show call</h4><p>Show a wrong subtraction. “How can we check it? Which addition?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“If ___ is the whole and ___ is a part, then ___ is the other part.” “The inverse of add is subtract.”</p><h4>Support</h4><p>Bar model strips, part-whole mats and base 10.</p>""",
@@ -174,8 +174,8 @@ for p, g in zip(L["wedo"], [
         tier2="Jump in 5s with a finger: 40, 45, 50.",
         watch="Starting at 30. Response: “Put your finger on 35 first.”"),
     _gd(point="Spot a wrong addition with subtraction.", say="“100 − 75 should be 35. Is it?”",
-        student="“100 − 75 = 25, so Teddy is wrong.”",
-        ell="Frame: “Teddy is wrong. The answer is ___.”",
+        student="“100 − 75 = 25, so Talal is wrong.”",
+        ell="Frame: “Talal is wrong. The answer is ___.”",
         tier2="Count on from 75 to 100 on a number line.",
         watch="Redoing 75 + 35 and getting 100. Response: “Use the inverse: 100 − 75.”"),
 ]): p["guide"] = g
@@ -207,7 +207,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Find and fix a mistake.",
         steps="1. Add 63 + 32. 2. Is it 85? 3. If not, work out 85 − 32.",
         tell="“If the parts do not make 85, the answer is wrong.”",
-        ell="Frame: “Sam is not correct. 85 − 32 = ___.”",
+        ell="Frame: “Saad is not correct. 85 − 32 = ___.”",
         tier2="Build 85 and take away 32 with base 10.",
         watch="Fixing to 63 again. Response: “Take 3 tens and 2 ones from 85.”"),
     _gd(point="Find the whole from 3 numbers.",
@@ -219,7 +219,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Check an addition with a subtraction; fix it.",
         steps="1. 74 − 46. 2. Is it 38? 3. If not, add 46 + 38 again carefully.",
         tell="“Use the whole and a part: 74 − 46.”",
-        ell="Frame: “Teddy is wrong. 46 + 38 = ___.”",
+        ell="Frame: “Talal is wrong. 46 + 38 = ___.”",
         tier2="Base 10 to add 46 + 38.",
         watch="Writing 74 − 38 − 46. Response: “One subtraction: whole − part.”",
         reveals="Whether the inverse can find an error."),
@@ -238,7 +238,7 @@ for p, g in zip(L["exit"], [
         watch="Writing 32 − 13. Response: “Start with the whole.”",
         reveals="Builds all four facts from one model."),
     _gd(point="Check with the inverse.",
-        ell="Frame: “22 + 28 = ___, so Lee is ___.”",
+        ell="Frame: “22 + 28 = ___, so Laith is ___.”",
         tier2="Give the forced choice: “22 + 28 or 50 − 28 again?”",
         watch="Writing 50 − 28 = 22 again. Response: “Use an addition: part + part.”",
         reveals="Checks with the inverse, not a redo."),
@@ -251,10 +251,10 @@ from lessons import coins_svg as _coins
 FAM = eqn("{B} + {B} = {B}") + eqn("{B} + {B} = {B}") + eqn("{B} − {B} = {B}") + eqn("{B} − {B} = {B}")
 L["ido"][1].update(work=eqn("82 − 39 = {B}") + frame("Is 39 + 43 = 82 correct? " + pick("Yes", "No")), a="43, so Yes, correct (82 − 43 = 39 also checks it)")
 L["wedo"][1].update(work=frame("33 + 21 = " + BOX) + frame("Is Ali correct? " + pick("Yes", "No")), a="33 + 21 = 54, not 64. No. (64 − 21 = 43)")
-L["wedo"][3].update(work=frame("100 − 75 = " + BOX) + frame("Is Teddy correct? " + pick("Yes", "No")), a="100 − 75 = 25, not 35. No. (75 + 35 = 110)")
+L["wedo"][3].update(work=frame("100 − 75 = " + BOX) + frame("Is Talal correct? " + pick("Yes", "No")), a="100 − 75 = 25, not 35. No. (75 + 35 = 110)")
 L["youdo"][0].update(svg=bm(17, [9, 8], W=300), work=FAM)
 L["youdo"][5].update(svg=cards([24, 51, 75], w=80, h=60), work=FAM)
-L["youdo"][6].update(work=frame("74 − 46 = " + BOX) + frame("Is Teddy correct? " + pick("Yes", "No")), a="74 − 46 = 28, not 38. No. (46 + 38 = 84)")
+L["youdo"][6].update(work=frame("74 − 46 = " + BOX) + frame("Is Talal correct? " + pick("Yes", "No")), a="74 − 46 = 28, not 38. No. (46 + 38 = 84)")
 L["youdo"][7].update(multistep=True, work=eqn("{B} pages left"), a="90 − 35 = 55 · 55 − 25 = 30 pages left · Check: 30 + 25 + 35 = 90")
 L["exit"][0].update(svg=bm(45, [32, 13], W=300), work=FAM)
 
@@ -275,17 +275,17 @@ _up(L, {
     "wedo": [dict(intro="In this problem a part is missing.", tools=[BMT(58, 33, 25)]),
              dict(intro="In this problem we check Ali's subtraction.", steps=["Add the parts: 33 + 21 = 54.", "54 is not the whole 64.", "Ali is not correct."], tools=[PWT(64, 21, 43)]),
              dict(intro="In this problem we check on a number line.", tools=[{"k": "numberline", "from": 30, "to": 50, "jumps": [[35, 50, "+15"]]}]),
-             dict(intro="In this problem we check Teddy's addition.", steps=["Take a part from the whole: 100 − 75 = 25.", "Teddy's other part is 35, not 25.", "Teddy is not correct."], tools=[BMT(110, 75, 35)])],
+             dict(intro="In this problem we check Talal's addition.", steps=["Take a part from the whole: 100 − 75 = 25.", "Talal's other part is 35, not 25.", "Talal is not correct."], tools=[BMT(110, 75, 35)])],
     "youdo": [dict(intro="In this problem we write a fact family for 9, 8 and 17.", tools=[BMT(17, 9, 8)]),
               dict(intro="In this problem we write 2 subtractions.", tools=[BMT(70, 30, 40)]),
               dict(intro="In this problem we use the inverse.", tools=[{"k": "numberline", "from": 20, "to": 40, "jumps": [[26, 36, "+10"], [36, 26, "−10"]]}]),
               dict(intro="In this problem we check a subtraction.", tools=[BMT(56, 23, 33)]),
-              dict(intro="In this problem we check and fix Sam's answer.", tools=[PWT(85, 32, 53)]),
+              dict(intro="In this problem we check and fix Saad's answer.", tools=[PWT(85, 32, 53)]),
               dict(intro="In this problem we use 3 numbers.", tools=[BMT(75, 24, 51)]),
-              dict(intro="In this problem we check and fix Teddy's answer.", tools=[BMT(84, 46, 38)]),
-              dict(intro="In this problem Kim reads a book.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}])],
+              dict(intro="In this problem we check and fix Talal's answer.", tools=[BMT(84, 46, 38)]),
+              dict(intro="In this problem Khadija reads a book.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}])],
     "exit": [dict(intro="In this problem we write a fact family.", steps=["2 additions: 32 + 13, 13 + 32.", "2 subtractions: 45 − 32, 45 − 13."], tools=[BMT(45, 32, 13)]),
-             dict(intro="In this problem we check Lee's subtraction.", steps=["Add: 22 + 28 = 50.", "50 is the whole: Yes."], tools=[BMT(50, 22, 28)])],
+             dict(intro="In this problem we check Laith's subtraction.", steps=["Add: 22 + 28 = 50.", "50 is the whole: Yes."], tools=[BMT(50, 22, 28)])],
 }, WARM4, "In this lesson we will check addition with subtraction, and subtraction with addition. They undo each other.",
    "Count back from 14 on a number line; jump to 70 then to 100; build 407 with base 10; count the coins in 25s, then 10s.",
    learn=dict(intro="In this part we learn 3 words: inverse, whole, part.",
@@ -294,10 +294,10 @@ L["ido"][0].update(svg=bm(13, [5, 8], W=300), work=FAM)
 L["wedo"].pop(2)        # yb23: the number-line check moves out to keep the sheet at 5 pages (the same idea is in We Do 2 and 4)
 L["exit"][0].update(prompt="Write 2 subtractions for the bar.", work=eqn("{B} − {B} = {B}") + eqn("{B} − {B} = {B}"), a="45 − 32 = 13 · 45 − 13 = 32")
 L["youdo"][2]["stars"] = 2
-L["wedo"].pop(1)        # yb23: Ali's check moves out (Sam's check in You Do practices the same) to keep the sheet at 5 pages
+L["wedo"].pop(1)        # yb23: Ali's check moves out (Saad's check in You Do practices the same) to keep the sheet at 5 pages
 L["youdo"][6]["multistep"] = False
 L["youdo"].pop(1)       # yb23: "30 + 40 = 70, write the 2 subtractions" is the exit ticket's skill; moved out for the 5-page cap
-L["youdo"][5].update(work=frame("Check: 74 − 46 = " + BOX) + frame("Is Teddy correct? " + pick("Yes", "No")), calc=False)
+L["youdo"][5].update(work=frame("Check: 74 − 46 = " + BOX) + frame("Is Talal correct? " + pick("Yes", "No")), calc=False)
 L["youdo"][1].update(prompt="26 + 10 = 36. Use the inverse.", work=eqn("36 − 10 = {B}"), a="26")
 _p = L["youdo"].pop(2); _p["stars"] = 3; L["youdo"].insert(4, _p)   # yb23: the 56 − 23 check as the first ★★★ (page cap)
 L["guide"]["Exit"] = L["guide"]["Exit"].replace("Fact family for 32, 13, 45. Shows: all four facts from one model.",
@@ -391,7 +391,7 @@ _add_support(L, {
               _S(["Make 90 with 9 rods.", "Take away 35, then 25.", "Count what is left: 30."], ["Draw a bar of 90: 35, 25 and ?.", "35 + 25 = 60 read. 90 − 60 = 30."],
                  "“Pages left: take away both amounts. Check by adding back.”", [{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, "?"]}])],
     "exit": [_pw(45, 32, 13, "“Whole take away a part gives the other part.”", steps=["Build 45.", "Take away 32: 13. Put it back.", "Take away 13: 32."]),
-             _pw(50, 22, 28, "“22 and 28 make 50, so Lee is right.”", steps=["Build 22 and 28.", "Join them: 50.", "50 is the whole: correct."])],
+             _pw(50, 22, 28, "“22 and 28 make 50, so Laith is right.”", steps=["Build 22 and 28.", "Join them: 50.", "50 is the whole: correct."])],
 })
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
@@ -424,7 +424,7 @@ set_best(L, {
         [{"k": "partwhole", "whole": 75, "parts": [24, 51]}, {"k": "barmodel", "mode": "partwhole", "whole": 75, "parts": [24, 51]}, {"k": "factfamily", "whole": 75, "parts": [24, 51]}],
         [{"k": "partwhole", "whole": 56, "parts": [23, 33]}, {"k": "barmodel", "mode": "partwhole", "whole": 56, "parts": [23, 33]}, {"k": "factfamily", "whole": 56, "parts": [23, 33]}],
         [{"k": "partwhole", "whole": 84, "parts": [46, 38]}, {"k": "barmodel", "mode": "partwhole", "whole": 84, "parts": [46, 38]}, {"k": "factfamily", "whole": 84, "parts": [46, 38]}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}, {"k": "barbuilder", "story": "Kim's book has 90 pages. Kim reads 35 pages, then 25 pages. How many pages are left? Check your answer.", "target": {"mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}, {"k": "barbuilder", "story": "Khadija's book has 90 pages. Khadija reads 35 pages, then 25 pages. How many pages are left? Check your answer.", "target": {"mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}}],
     ],
     "exit": [
         [{"k": "partwhole", "whole": 45, "parts": [32, 13]}, {"k": "barmodel", "mode": "partwhole", "whole": 45, "parts": [32, 13]}, {"k": "factfamily", "whole": 45, "parts": [32, 13]}],

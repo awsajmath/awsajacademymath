@@ -12,7 +12,7 @@ R = {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}
 WARM4 = [
     calc("6 × 7 =", "42", "Multiply", "fluency"),
     Wm(wq("Find the area. 1 square = 1 square cm.", gridshape([(0, 0), (4, 0), (4, 3), (0, 3)]), "{B} square cm"), "12 square cm",
-       "Count the squares: 4 rows of 3? 3 rows of 4.", "Area", "last week"),
+       "Count the squares: 3 rows of 4.", "Area", "last week"),
     calc("43 × 3 =", "129", "Multiply 2-digit by 1-digit", "last month"),
     Wm(wq("Round 4,362 to the nearest 100.", None, "{B}"), "4,400", "Round 4,362 to the nearest 100.", "Rounding", "last term"),
 ]
@@ -52,7 +52,7 @@ L = dict(
     wedo=[
         dict(prompt="Find the perimeter.", svg=rect(7, 5), work=fr("2 × 7 + 2 × 5 = {B} cm"), a="24 cm"),
         dict(prompt="Find the perimeter.", svg=rect(9, 2), work=fr("2 × (9 + 2) = {B} cm"), a="22 cm"),
-        dict(prompt="Tiny says: “I only know 1 side. I cannot find the perimeter.” Circle True or False.", svg=square(6, "m"),
+        dict(prompt="Amna says: “I only know 1 side. I cannot find the perimeter.” Circle True or False.", svg=square(6, "m"),
              work=TF + fr("The perimeter is {B} m."), a="False. All 4 sides of a square are 6 m: 24 m."),
         dict(prompt="Circle the calculation for the perimeter.", svg=rect(10, 3),
              work=mc(["10 + 3", "2 × 10 + 3", "2 × (10 + 3)", "10 × 3"]), a="c) 2 × (10 + 3) = 26 cm"),
@@ -69,7 +69,7 @@ L = dict(
              work=mc(["6 cm by 4 cm", "8 cm by 2 cm", "7 cm by 4 cm", "9 cm by 1 cm"]), a="a), b) and d)"),
         dict(stars=3, prompt="The perimeter is 26 cm. Find the width.", svg=rect(9, 4, labels=[9, None, None, "?"]),
              work=frs("2 × 9 = {B} cm", "26 − 18 = {B} cm", "{B} ÷ 2 = {B} cm"), a="18 cm, 8 cm, width = 4 cm", multistep=True),
-        dict(stars=3, prompt="A is 6 cm by 4 cm. B is 8 cm by 2 cm. Tiny says: “They have the same perimeter.” Explain why Tiny is right.",
+        dict(stars=3, prompt="A is 6 cm by 4 cm. B is 8 cm by 2 cm. Jaber says: “They have the same perimeter.” Explain why Jaber is right.",
              work=frs("A: {B} cm", "B: {B} cm"), a="A: 20 cm, B: 20 cm. The perimeters are the same.", multistep=True),
     ],
     exit=[
@@ -102,7 +102,7 @@ L["guide"] = guide(
     ido_watch=["<b>Adds only the 2 labeled sides:</b> “Opposite sides are equal. Write the other 2 sides first.”",
                "<b>Stops at length + width:</b> “That is half the way around. Double it.”"],
     talk="Partner A says the length and the width; partner B says “2 × ___ + 2 × ___ = ___”. Swap for the next rectangle.",
-    wedo_watch=["<b>Says Tiny is right:</b> “It is a square. What do you know about its sides?”",
+    wedo_watch=["<b>Says Amna is right:</b> “It is a square. What do you know about its sides?”",
                 "<b>Circles 10 × 3:</b> “That finds the inside (area). Perimeter goes around.”"],
     stuck="Give a 3 cm by 2 cm rectangle on grid paper and one method only (add all 4), then go back.",
     indep="Check every student's first ★ problem within 2 minutes. Read each word problem aloud.",
@@ -150,7 +150,7 @@ attach(L, {
         N("In this problem we add, then double.", "9 + 2 = 11 is half way around; double: 22.",
           ["9 + 2 = 11.", "2 × 11 = 22 cm."], "Frame: “2 × (9 + 2) = 22 cm.”",
           "Trace half the rectangle, then the rest.", "Writing 11 cm. Response: “Is that all the way around?”", tools=[G(9, 2)]),
-        N("In this problem we check Tiny's idea.", "A square has 4 equal sides, so 1 side tells us all 4: 4 × 6 = 24.",
+        N("In this problem we check Amna's idea.", "A square has 4 equal sides, so 1 side tells us all 4: 4 × 6 = 24.",
           ["It is a square.", "All sides are 6 m.", "4 × 6 = 24 m. Circle False."], "Frame: “All sides of a square are equal.”",
           "Label all 4 sides 6 m.", "Circling True. Response: “What do you know about a square's sides?”", tools=[{"k": "shapes2d", "shape": "square", "show": ["sides"]}]),
         N("In this problem we choose the calculation.", "Perimeter needs 2 lengths and 2 widths: 2 × (10 + 3) = 26.",
@@ -185,7 +185,7 @@ attach(L, {
           tell="“Take away the 2 lengths first.”", reveals="Works back from a perimeter. Skip if overloaded.",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [9, 9, "?"], "unit": "cm"}]),
         N("In this problem we explain why.", "A: 2 × (6 + 4) = 20. B: 2 × (8 + 2) = 20. Different shapes can have the same perimeter.",
-          ["Find A: 20 cm.", "Find B: 20 cm.", "Write: they are the same."], "Frame: “A is 20 cm and B is 20 cm, so Tiny is right.”",
+          ["Find A: 20 cm.", "Find B: 20 cm.", "Write: they are the same."], "Frame: “A is 20 cm and B is 20 cm, so Jaber is right.”",
           "Draw both on grid paper.", "Thinking a longer shape has a bigger perimeter. Response: “Work them out and compare.”",
           tell="“Find both perimeters. Then compare.”", reveals="Reasons about perimeter. Skip if overloaded.", tools=[G(6, 4), G(8, 2)]),
     ],

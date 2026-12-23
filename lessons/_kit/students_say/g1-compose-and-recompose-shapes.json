@@ -4,7 +4,7 @@
   "fc08c579a7": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
   "9e3730c333": "I count in *5s*. / Each step is 5 more. | 10, 15, [20].",
   "c214b394b8": "A rod is *1 ten*. / A cube is *1 one*. | 4 tens and 7 ones / is [47].",
-  "ebf097f509": "Add *tens* like ones. / 5 + 3 = 8. | 5 tens + 3 tens / = [8] tens / = [80].",
+  "ebf097f509": "Add *tens* like ones. / 5 + 3 = [8]. | 5 tens + 3 tens / = [8] tens / = [80].",
   "9d6d07a790": "A *rectangle* has 4 sides: / 2 long, 2 short. | I circle / [the rectangle].",
   "6d8292902a": "I touch / each side *once*. | A hexagon has / [6] sides.",
   "7b2031e291": "A *cube* has / 6 square faces. | I circle / [the cube].",
@@ -18,7 +18,7 @@
   "4bf8d5a374": "I count / each cube *once*, / even the ones on top. | 3 on the bottom, / 2 more up. / I see [5] cubes.",
   "7478379d50": "A line / from *corner to corner* / makes 2 triangles. | I draw a line / [from corner to corner]. / I made [2] triangles.",
   "775aa0752f": "2 squares side by side: / 2 long sides, / 2 short sides. | I joined 2 squares. / I made a [rectangle].",
-  "92fb46a723": "A *composite shape* / is made / of smaller shapes. | The square has / [4] triangles.",
+  "56c406bcac": "A *composite shape* / is made / of smaller shapes. | The square has / [4] triangles.",
   "c2e804f036": "I join / the *straight sides*. | 2 fourths of a circle / make a [half circle].",
   "22c8f51e92": "2 triangles make / a square. / I join *2 squares*. | I joined 2 squares. / I made a [rectangle].",
   "6489eca6c8": "I join / the *long sides*. | I joined 2 triangles. / I made a [square].",
@@ -26,7 +26,7 @@
   "c2a969250f": "2 fourths make / *1 half*. / 2 halves make 1 circle. | I see [1] half circle / and [2] fourths.",
   "09e2062c23": "1 line through the *center* / makes 2 equal parts. | I trace [1 line] across. / I see [2] half circles.",
   "03a5c10da8": "3 triangles / make *1 trapezoid*. | I see [1] trapezoid / and [3] triangles.",
-  "8378862af9": "The same pieces / can make *different shapes*. | Tiny's shape has 3 sides. / It is a [triangle]. / It is [False].",
+  "63a14b1372": "The same pieces / can make *different shapes*. | Lulwa's shape has 3 sides. / It is a [triangle]. / It is [False].",
   "66d97a0652": "I count / each cube *once*, / even the ones on top. | 2 on the bottom, / 2 on top. / I see [4] cubes."
  }
 }

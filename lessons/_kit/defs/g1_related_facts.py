@@ -31,7 +31,7 @@ L = dict(
     warm=[],
     prereq=[
         dict(q=f'<p class="big">3 + 5 = {SBOX}</p>', a="8", slide="3 + 5 = ___"),
-        dict(q=f'Count the tens.<div class="vis">{svg.base10(4, 0)}</div><p class="big">{SBOX}</p>', a="40", slide="4 tens rods. How many?"),
+        dict(q=f'Count in tens. How many cubes?<div class="vis">{svg.base10(4, 0)}</div><p class="big">{SBOX}</p>', a="40", slide="4 tens rods. How many?"),
         dict(q=f'<p class="big">8 {M} 3 = {SBOX}</p>', a="5", slide=f"8 {M} 3 = ___"),
     ],
     intro=dict(
@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>30 + 10 = 400:</b> “Count the tens: 3 and 1 make 4 tens. 4 tens is 40.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep tens rods and cubes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: ones fact then tens fact, and the ___ + 7 = 13 pairs. Leave the dates story until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 + 3 = 9, 60 + 30 = 90. Shows: uses the ones fact for tens.</li><li>7 + 4 = 11, 11 − 4 = 7. Shows: links add and subtract.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 + 3 = 9, 60 + 30 = 90. Shows: uses the ones fact for tens.</li></ul>
 <h4>Show call</h4><p>“If 2 + 6 = 8, what is 80 − 60? How do you know?” (20: 8 tens take away 6 tens is 2 tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ + ___ = ___, then ___ + ___ = ___.”</p><h4>Support</h4><p>Tens rods, cubes and a part-whole mat.</p>""",
@@ -140,7 +140,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find 4 + 2. Then 40 + 20.", steps=["Cubes: 4 + 2 = 6.", "Rods: 4 tens + 2 tens = 6 tens.", "6 tens = 60."], tools=[BU(4), BU(2)],
         point="★ Ones fact, then tens fact.", ell="Frame: “If 4 + 2 = 6, then 40 + 20 = ___.”", tier2="Rods on the table.",
-        tell="“Count the tens.”", watch="Writing 6. Response: “6 tens is 60.”"),
+        tell="“Count in tens. How many cubes?”", watch="Writing 6. Response: “6 tens is 60.”"),
     _gd(intro=f"In this problem we use 5 {M} 3 = 2.", steps=[f"5 {M} 3 = 2.", "5 tens take away 3 tens = 2 tens.", "2 tens = 20."], tools=[BU(5)],
         point="★ Take away tens.", ell="Frame: “5 tens take away 3 tens is ___ tens.”", tier2="5 rods: take 3 away.",
         tell="“Use the first fact.”", watch="Writing 2. Response: “2 tens is 20.”"),

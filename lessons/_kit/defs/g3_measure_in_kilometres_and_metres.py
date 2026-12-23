@@ -51,7 +51,7 @@ L = dict(
     wedo=[
         dict(prompt="Circle the best unit for the distance from Doha to Al Khor.", work=mc(["cm", "m", "km"]), a="c) km"),
         dict(prompt="Convert.", work=P2("7 km 350 m = {B} m", "2,500 m = {B} km {B} m"), a="7,350 m; 2 km 500 m"),
-        dict(prompt="Tiny says: “2 km 50 m is shorter than 1 km 750 m.” Circle True or False.", work=TF + P2("2 km 50 m = {B} m", "1 km 750 m = {B} m"),
+        dict(prompt="Dhiyab says: “2 km 50 m is shorter than 1 km 750 m.” Circle True or False.", work=TF + P2("2 km 50 m = {B} m", "1 km 750 m = {B} m"),
              a="False. 2,050 m is longer than 1,750 m."),
     ],
     youdo=[
@@ -91,12 +91,12 @@ L["guide"] = guide(
            "Choose km, m or cm.", "Compare: km first, then m."],
     ido_watch=["<b>Writes 300 m for 3 km:</b> “1 km is 1,000 m, not 100.”", "<b>Writes 4,8 or 48:</b> “4 km is 4,000 m. Add 800 m.”"],
     talk="Partner A names a place in Qatar; partner B says km or m and why. Then convert one distance together.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Compare the km first: 2 km or 1 km?”", "<b>Writes 25 km for 2,500 m:</b> “How many whole 1,000s?”"],
+    wedo_watch=["<b>Agrees with Dhiyab:</b> “Compare the km first: 2 km or 1 km?”", "<b>Writes 25 km for 2,500 m:</b> “How many whole 1,000s?”"],
     stuck="Use a number line 0 to 1,000 m in 100s. Show 1 km as 10 jumps of 100 m.",
     indep="Check every student's first ★ problem within 2 minutes. Read each word problem aloud.",
     skip="Protect: 1 km = 1,000 m and km + m in meters (★). Leave ordering and word problems until it is secure.",
     exits=["1,000. Shows: knows the fact.", "5 km 600 m (5,600 m is greater than 5,060 m). Shows: makes the units the same, then compares."],
-    show="Display “2 km 50 m ◯ 1 km 750 m”. “Do you agree with Tiny that the first is smaller? Prove it.”",
+    show="Display “2 km 50 m ◯ 1 km 750 m”. “Do you agree with Dhiyab that the first is smaller? Prove it.”",
     stems="“1 kilometer is 1,000 meters.” “This distance is ___ km and ___ m.” “___ is longer because ___.”",
     support="A meter stick, a 0 to 1,000 m number line, a map of Doha with distances, a place value chart.",
 )
@@ -129,7 +129,7 @@ _NOTES = {
         N("In this problem we convert both ways.", "7 km 350 m = 7,000 + 350 = 7,350 m. 2,500 m = 2,000 m + 500 m = 2 km 500 m.",
           ["km to m: × 1,000, add the m.", "m to km: how many whole 1,000s?"], "Partners say “___ km and ___ m.”", "Place value chart.",
           "Writing 25 km. Response: “How many whole 1,000s?”", tools=[KM, PW_T(2500, [2000, 500])]),
-        N("In this problem we check Tiny.", "Compare the km first: 2 km is more than 1 km, so 2 km 50 m (2,050 m) is longer than 1,750 m.",
+        N("In this problem we check Dhiyab.", "Compare the km first: 2 km is more than 1 km, so 2 km 50 m (2,050 m) is longer than 1,750 m.",
           ["2 km 50 m = 2,050 m.", "1 km 750 m = 1,750 m.", "2,050 &gt; 1,750. Circle False."], "Frame: “I disagree because ___.”",
           "Number line 0 to 3,000 m.", "Agreeing (looks at 50 and 750). Response: “Compare the km first.”", tools=[NL_T(0, 3000, 500)]),
     ],

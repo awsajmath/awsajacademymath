@@ -102,10 +102,10 @@
   },
   {
    "n": 12,
-   "say": "Look at where Tiny's arm crosses each scale.",
+   "say": "Look at where Dawood's arm crosses each scale.",
    "ask": "What went wrong?",
    "look_for": {
-    "right": "a) Tiny read the wrong scale. 30° is acute; this angle is 150°, obtuse.",
+    "right": "a) Dawood read the wrong scale. 30° is acute; this angle is 150°, obtuse.",
     "mistake": "Picks c): thinks the angle is a right angle."
    }
   },
@@ -204,7 +204,7 @@
    "say": "Find the 0 on Omar's line, then read the dot.",
    "ask": "Is Omar right?",
    "look_for": {
-    "right": "No. 20° is acute, so the dot must be low, near 20",
+    "right": "No. The dot is at 160° on the scale from Omar's line. It must be at 20° on that scale, on the right",
     "mistake": "Says yes: reads 20 on the wrong scale."
    }
   },

@@ -1,0 +1,496 @@
+{
+ "wedo-0": {
+  "goal": "We find: the missing numbers on the 1,000s track.",
+  "steps": [
+   "1,000 to 2,000 is a jump of 1,000.",
+   "Jump +1,000 each time.",
+   "2,000 + 1,000 = 3,000.",
+   "Check: 3,000 + 1,000 = 4,000. 4,000 is on the track.",
+   "4,000 + 1,000 = 5,000.",
+   "So the missing numbers are 3,000 and 5,000."
+  ],
+  "why": "Each box is 1,000 more, and 3,000 + 1,000 lands on 4,000.",
+  "say": [
+   "I count on in 1,000s.",
+   "1,000, 2,000, 3,000.",
+   "4,000, 5,000."
+  ],
+  "answer": "The missing numbers are 3,000 and 5,000."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers, counting back in 1,000s.",
+  "steps": [
+   "7,000 to 6,000 is a jump of −1,000.",
+   "Jump −1,000 each time.",
+   "6,000 − 1,000 = 5,000.",
+   "5,000 − 1,000 = 4,000.",
+   "Check: 4,000 − 1,000 = 3,000. 3,000 is on the track.",
+   "So the missing numbers are 5,000 and 4,000."
+  ],
+  "why": "Each box is 1,000 less, and 4,000 − 1,000 lands on 3,000.",
+  "say": [
+   "I count back in 1,000s.",
+   "7,000, 6,000, 5,000.",
+   "4,000, 3,000."
+  ],
+  "answer": "The missing numbers are 5,000 and 4,000."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers, counting back in 1,000s.",
+  "steps": [
+   "Start at 10,000. Jump −1,000 each time.",
+   "10,000 − 1,000 = 9,000.",
+   "Check: 9,000 − 1,000 = 8,000. 8,000 is on the track.",
+   "8,000 − 1,000 = 7,000.",
+   "Check: 7,000 − 1,000 = 6,000.",
+   "So the missing numbers are 9,000 and 7,000."
+  ],
+  "why": "Each box is 1,000 less, and the jumps land on 8,000 and 6,000.",
+  "say": [
+   "I count back in 1,000s.",
+   "10,000, 9,000, 8,000.",
+   "7,000, 6,000."
+  ],
+  "answer": "The missing numbers are 9,000 and 7,000."
+ },
+ "exit-0": {
+  "goal": "We find: the numbers, counting back in 1,000s from 8,000.",
+  "steps": [
+   "Start at 8,000. Jump −1,000 each time.",
+   "8,000 − 1,000 = 7,000.",
+   "7,000 − 1,000 = 6,000.",
+   "Jump −1,000 again from 6,000.",
+   "So the numbers are 7,000, 6,000 and 5,000."
+  ],
+  "why": "Each number is 1,000 less than the one before.",
+  "say": [
+   "I count back in 1,000s.",
+   "8,000, 7,000.",
+   "6,000, 5,000."
+  ],
+  "answer": "The numbers are 7,000, 6,000 and 5,000.",
+  "keep": [{"k": "line", "lo": 5000, "hi": 8000, "step": 1000, "lab": [8000], "jumps": [[8000, 7000, "−1,000"]], "ask": [7000]}, {"k": "line", "lo": 5000, "hi": 8000, "step": 1000, "lab": [8000, 7000], "jumps": [[8000, 7000, "−1,000"]]}, {"k": "line", "lo": 5000, "hi": 8000, "step": 1000, "lab": [8000, 7000, 6000], "jumps": [[8000, 7000, "−1,000"], [7000, 6000, "−1,000"]]}, {"k": "line", "lo": 5000, "hi": 8000, "step": 1000, "lab": [8000, 7000, 6000], "jumps": [[8000, 7000, "−1,000"], [7000, 6000, "−1,000"], [6000, 5000, "−1,000"]], "ask": [5000]}, {"k": "line", "lo": 5000, "hi": 8000, "step": 1000, "lab": [8000, 7000, 6000, 5000], "jumps": [[8000, 7000, "−1,000"], [7000, 6000, "−1,000"], [6000, 5000, "−1,000"]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the 1,000s track.",
+  "steps": [
+   "Start at 2,000. Jump +1,000 each time.",
+   "3,000 + 1,000 = 4,000.",
+   "4,000 + 1,000 = 5,000.",
+   "Check: 5,000 + 1,000 = 6,000. 6,000 is on the track.",
+   "So the missing numbers are 4,000 and 5,000."
+  ],
+  "why": "Each box is 1,000 more, and 5,000 + 1,000 lands on 6,000.",
+  "say": [
+   "I count on in 1,000s.",
+   "2,000, 3,000, 4,000.",
+   "5,000, 6,000."
+  ],
+  "answer": "The missing numbers are 4,000 and 5,000."
+ },
+ "pre-0": {
+  "goal": "We find: how many tens make 100.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 10 tens make 100."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "10 tens make 100."
+  ],
+  "answer": "10 tens make 100."
+ },
+ "pre-2": {
+  "goal": "We find: how many hundreds are in 400.",
+  "steps": [
+   "Say 400. Find the hundreds digit.",
+   "So there are 4 hundreds in 400."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "There are 4 hundreds in 400."
+  ],
+  "answer": "There are 4 hundreds in 400."
+ },
+ "ido-2": {
+  "goal": "We find: how many hundreds, and 10 hundreds = ? thousand.",
+  "steps": [
+   "Count the hundred counters on the card.",
+   "Ring each group of 10 hundreds. Each ring is a thousand.",
+   "Count the rings.",
+   "So there are 10 hundreds. 10 hundreds = 1 thousand."
+  ],
+  "why": "10 hundreds fill the next column: we can exchange 10 hundreds for 1 thousand.",
+  "say": [
+   "Count the hundreds.",
+   "10 hundreds = 1 thousand."
+  ],
+  "answer": "There are 10 hundreds. 10 hundreds = 1 thousand.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-2": {
+  "goal": "We find: how many hundreds, and how many thousands they make.",
+  "steps": [
+   "Count the hundred counters on the card.",
+   "Ring each group of 10 hundreds. Each ring is a thousand.",
+   "Count the rings.",
+   "So 40 hundreds = 4 thousands."
+  ],
+  "why": "Every 10 hundreds make 1 thousand. 40 hundreds is 4 groups of 10.",
+  "say": [
+   "Ring each 10 hundreds.",
+   "40 hundreds = 4 thousands."
+  ],
+  "answer": "40 hundreds = 4 thousands.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "exit-1": {
+  "goal": "We find: how many hundreds are in 7,000.",
+  "steps": [
+   "7,000 is 7 thousands.",
+   "Each thousand is 10 hundreds.",
+   "Count in 10s, 1 thousand at a time.",
+   "So there are 70 hundreds in 7,000."
+  ],
+  "why": "Each thousand is 10 hundreds. 7 thousands is 7 groups of 10 hundreds.",
+  "say": [
+   "Each thousand is 10 hundreds.",
+   "7,000 is 70 hundreds."
+  ],
+  "answer": "There are 70 hundreds in 7,000.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"n": [7, 1, "1,000", "o"], "top": "7,000"}]}, [{"k": "bar", "rows": [{"n": [7, 1, "1,000", "o"], "top": "7,000"}]}, {"k": "eq", "rows": ["1 thousand = 10 hundreds"], "size": 34}], [{"k": "bar", "rows": [{"n": [7, 1, "1,000", "o"]}]}, {"k": "cards", "items": ["10", "20", "30", "40", "50", "60", "?"], "w": 7}, {"k": "eq", "rows": ["hundreds"], "size": 26}], [{"k": "bar", "rows": [{"n": [7, 1, "1,000", "o"]}]}, {"k": "cards", "items": ["10", "20", "30", "40", "50", "60", "70"], "w": 7, "now": [6]}, {"k": "gk", "p": [["eq", "7,000 = {b:70} hundreds", 42]]}]]
+ },
+ "youdo-4": {
+  "goal": "We find: 30 hundreds = ? thousands, and the number.",
+  "steps": [
+   "Ring each group of 10 hundreds. Each ring is a thousand.",
+   "Count the rings.",
+   "Then write the thousands as a number.",
+   "So 30 hundreds = 3 thousands. The number is 3,000."
+  ],
+  "why": "Every 10 hundreds make 1 thousand. 30 hundreds is 3 groups of 10.",
+  "say": [
+   "Ring each 10 hundreds.",
+   "30 hundreds = 3 thousands."
+  ],
+  "answer": "30 hundreds = 3 thousands. The number is 3,000."
+ },
+ "youdo-5": {
+  "goal": "We find: the hundreds in 6,000 and 8,000, and the number for 50 hundreds.",
+  "steps": [
+   "6,000 is 6 thousands. Each thousand is 10 hundreds. Count in 10s.",
+   "8,000 is 8 thousands. Count 10 hundreds for each one.",
+   "50 hundreds: ring each group of 10 hundreds. Each ring is a thousand.",
+   "So there are 60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
+  ],
+  "why": "Each thousand is 10 hundreds, and every 10 hundreds make 1 thousand.",
+  "say": [
+   "Each thousand is 10 hundreds.",
+   "10 hundreds make 1 thousand."
+  ],
+  "answer": "60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:40."
+  ],
+  "why": "The long hand shows 40 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:40."
+  ],
+  "answer": "The time is 7:40."
+ },
+ "ido-0": {
+  "goal": "We find: how many candies are in the jars.",
+  "steps": [
+   "Each jar holds 1,000 candies.",
+   "There are 7 jars. That is 7 groups of 1,000.",
+   "So 7 × 1,000 = 7,000. There are 7,000 candies: seven thousand."
+  ],
+  "why": "7 jars of 1,000 are 7 thousands.",
+  "say": [
+   "Each jar is 1,000.",
+   "I count in thousands.",
+   "Seven thousand."
+  ],
+  "answer": "7,000 candies. Seven thousand.",
+  "pic": {
+   "fp": "1h277lt",
+   "make": [
+    ["Put out 7 cups. Put a card 1,000 on each cup.", {"k": "grp", "n": 7, "each": 1, "as": "txt", "t": "1,000", "names": ["", "", "", "", "", "", ""]}],
+    ["Touch the first 2 cups. Say 1,000. What do you say next?", {"k": "grp", "n": 7, "each": 1, "as": "txt", "t": "1,000", "names": ["1,000", "?", "", "", "", "", ""], "ring": [0, 1]}],
+    ["Say 2,000. Touch the next cups. Count on in thousands to the last cup.", {"k": "grp", "n": 7, "each": 1, "as": "txt", "t": "1,000", "names": ["1,000", "2,000", "", "", "", "", "?"], "ring": [6]}]
+   ],
+   "see": [
+    ["Look at the jars. Each jar holds 1,000 candies.", {"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 318, 166]}],
+    ["Point to 2 jars. How many candies are in 2 jars?", [{"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"], ["path", "M78 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 318, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]], "ask": [2000]}]],
+    ["2 jars hold 2,000 candies. Each new jar is 1 more jump of 1,000.", [{"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"], ["path", "M78 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 318, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]]}]],
+    ["Point to the next jar. How many candies are in 3 jars?", [{"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"], ["path", "M78 1 h72 v72 h-72 Z", "r"], ["path", "M156 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 318, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"], [2000, 3000, "1,000"]], "ask": [3000]}]],
+    ["So count on to the last jar. Write the number. Then write the word.", [{"k": "own", "crop": [-6, -6, 318, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000, 3000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"], [2000, 3000, "1,000"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 318, 166]},
+    [{"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"], ["path", "M78 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 318, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]]}],
+    [{"k": "own", "crop": [-6, -6, 318, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 7000, "step": 1000, "lab": [0, 1000, 2000, 3000, 4000, 5000, 6000, 7000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"], [2000, 3000, "1,000"], [3000, 4000, "1,000"], [4000, 5000, "1,000"], [5000, 6000, "1,000"], [6000, 7000, "1,000"]], "pts": [[7000, "", "b"]]}, {"k": "gk", "p": [["t", "7,000 candies: seven thousand", "b", 28]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the number the cubes show, and the next multiple of 1,000.",
+  "steps": [
+   "Each cube is 1,000.",
+   "There are 5 cubes. That is 5 groups of 1,000.",
+   "The next multiple of 1,000 is 1 more cube.",
+   "So the number is 5,000, five thousand. The next multiple is 6,000."
+  ],
+  "why": "Each cube is 1 more thousand.",
+  "say": [
+   "Each cube is 1,000.",
+   "5 cubes are five thousand.",
+   "The next is six thousand."
+  ],
+  "answer": "5,000 = five thousand. The next multiple of 1,000 is 6,000.",
+  "pic": {
+   "fp": "1urxwvh",
+   "make": [
+    ["Put out big cubes like these. Each big cube is 1,000 small cubes.", {"k": "own", "marks": [["t", 27, 46.3, "1,000", "w", 26]], "crop": [-6, -6, 248, 166]}],
+    ["Touch 2 cubes. Say 1,000. What do you say next?", {"k": "own", "marks": [["ring", 0, -1.0, 74, 74], ["ring", 81.3, -1.0, 74, 74], ["t", 27, 46.3, "1,000", "w", 26], ["t", 108.3, 46.3, "?", "r", 26]], "crop": [-6, -6, 248, 166]}],
+    ["Say 2,000. Touch the next cubes. Count on in thousands to the last cube.", {"k": "own", "marks": [["t", 27, 46.3, "1,000", "w", 26], ["t", 108.3, 46.3, "2,000", "w", 26], ["t", 108.3, 127.6, "?", "r", 26]], "crop": [-6, -6, 248, 166]}],
+    ["Put 1 more cube down. What number do you say now?", {"k": "own", "marks": [["path", "M170 86 h58 v64 h-58 Z", "g"], ["t", 199, 118, "?", "r", 26]], "crop": [-6, -6, 248, 166]}]
+   ],
+   "see": [
+    ["Look at the big cubes. Each cube is 1,000.", {"k": "own", "marks": [["ring", 0, -1.0, 74, 74], ["t", 27, 46.3, "1,000", "w", 26]], "crop": [-6, -6, 248, 166]}],
+    ["Point to 2 cubes. What number do they show?", [{"k": "own", "marks": [["ring", 0, -1.0, 74, 74], ["ring", 81.3, -1.0, 74, 74]], "crop": [-6, -6, 248, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]], "ask": [2000]}]],
+    ["2 cubes show 2,000. Each new cube is 1 more jump of 1,000.", [{"k": "own", "marks": [["ring", 0, -1.0, 74, 74], ["ring", 81.3, -1.0, 74, 74]], "crop": [-6, -6, 248, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]]}]],
+    ["Count on to the last cube. Write the number and the word.", [{"k": "own", "marks": [["ring", 81.3, 80.3, 74, 74]], "crop": [-6, -6, 248, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000, 3000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"], [2000, 3000, "1,000"]]}]],
+    ["So find the next multiple of 1,000. Think of 1 more cube. Count on 1,000.", {"k": "own", "marks": [["path", "M170 86 h58 v64 h-58 Z", "g"], ["t", 199, 118, "+ 1,000", "g", 26]], "crop": [-6, -6, 248, 166]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which pictures show 4,000?",
+  "steps": [
+   "A: 4 hundreds = 400.",
+   "B: 4 thousand cubes = 4,000.",
+   "C: 4 thousand counters = 4,000.",
+   "So circle B and C."
+  ],
+  "why": "Read the value on each piece, not just how many there are.",
+  "say": [
+   "Read each value.",
+   "A is 400.",
+   "Circle B and C."
+  ],
+  "answer": "B and C (A is only 400).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "v3vvil",
+   "make": [
+    ["Look at A. Put 4 counters of 100 in the chart. Which column do they go in?", [{"k": "own", "crop": [-8, -4, 120, 152], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]],
+    ["They go in the hundreds column. A is 4 hundreds.", [{"k": "own", "crop": [-8, -4, 120, 152], "h": 150}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4}]}]],
+    ["Look at B. Put 4 big cubes on the table. Each is 1,000. Which column is this?", [{"k": "own", "crop": [126, -4, 138, 168], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]],
+    ["Look at C. Put out 4 counters. Read the number on them. Which column is this?", [{"k": "own", "crop": [276, -4, 128, 162], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]]
+   ],
+   "see": [
+    ["Look at A, B and C. Read the numbers. One big cube is 1,000 small cubes.", {"k": "own", "marks": [["ring", 133, 51, 58, 42], ["t", 200, 186, "1 cube = 1,000", "r", 26]], "crop": [-8, -4, 412, 212]}],
+    ["Look at A. It has 4 counters of 100. How much is that?", {"k": "own", "marks": [["path", "M-4 34 H104 V142 H-4 Z", "r"], ["t", 50, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}],
+    ["A is 4 hundreds. That is 400.", {"k": "own", "marks": [["path", "M-4 34 H104 V142 H-4 Z", "r"], ["t", 50, 186, "400", "r", 26]], "crop": [-8, -4, 412, 212]}],
+    ["Now look at B and C. How much is each picture?", {"k": "own", "marks": [["path", "M132 34 H258 V158 H132 Z", "r"], ["path", "M282 34 H398 V152 H282 Z", "r"], ["t", 50, 186, "400", "r", 26], ["t", 195, 186, "?", "r", 24], ["t", 340, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}],
+    ["So write the number under B and C. Circle each picture that shows 4,000.", {"k": "own", "marks": [["t", 50, 186, "400", "r", 26], ["t", 195, 186, "?", "r", 24], ["t", 340, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}]
+   ]
+  },
+  "fill": ["4,000", "4,000"]
+ },
+ "youdo-0": {
+  "goal": "We find: the number the cubes show.",
+  "steps": [
+   "Each cube is 1,000.",
+   "There are 3 cubes. That is 3 groups of 1,000.",
+   "So 3 × 1,000 = 3,000. The number is 3,000."
+  ],
+  "why": "3 cubes of 1,000 are 3 thousands.",
+  "say": [
+   "Each cube is 1,000.",
+   "I count in thousands.",
+   "Three thousand."
+  ],
+  "answer": "3,000",
+  "pic": {
+   "fp": "1r3danu",
+   "make": [
+    ["Put out 3 big cubes. Each big cube is 1,000 small cubes.", {"k": "own", "marks": [["t", 27, 46.3, "1,000", "w", 26], ["t", 108.3, 46.3, "1,000", "w", 26], ["t", 189.6, 46.3, "1,000", "w", 26]], "crop": [-6, -6, 248, 85]}],
+    ["Touch 2 cubes. Say 1,000. What do you say next?", {"k": "own", "marks": [["ring", 0, -1.0, 74, 74], ["ring", 81.3, -1.0, 74, 74], ["t", 27, 46.3, "1,000", "w", 26], ["t", 108.3, 46.3, "?", "r", 26]], "crop": [-6, -6, 248, 85]}],
+    ["Say 2,000. Touch the last cube. What do you say?", {"k": "own", "marks": [["ring", 162.6, -1.0, 74, 74], ["t", 27, 46.3, "1,000", "w", 26], ["t", 108.3, 46.3, "2,000", "w", 26], ["t", 189.6, 46.3, "?", "r", 26]], "crop": [-6, -6, 248, 85]}]
+   ],
+   "see": [
+    ["Look at the big cubes. Each cube is 1,000.", {"k": "own", "marks": [["ring", 0, -1.0, 74, 74], ["t", 27, 46.3, "1,000", "w", 26]], "crop": [-6, -6, 248, 85]}],
+    ["Point to 2 cubes. What number do they show?", [{"k": "own", "marks": [["ring", 0, -1.0, 74, 74], ["ring", 81.3, -1.0, 74, 74]], "crop": [-6, -6, 248, 85], "h": 150}, {"k": "line", "lo": 0, "hi": 5000, "step": 1000, "lab": [0, 1000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]], "ask": [2000]}]],
+    ["2 cubes show 2,000. There is 1 more cube to count.", [{"k": "own", "marks": [["ring", 162.6, -1.0, 74, 74]], "crop": [-6, -6, 248, 85], "h": 150}, {"k": "line", "lo": 0, "hi": 5000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]]}]],
+    ["So jump 1,000 more for the last cube. Write the number.", [{"k": "own", "crop": [-6, -6, 248, 85], "h": 150}, {"k": "line", "lo": 0, "hi": 5000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"], [2000, 3000, "1,000"]], "ask": [3000]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many beads are in the jars.",
+  "steps": [
+   "Each jar holds 1,000 beads.",
+   "There are 6 jars. That is 6 groups of 1,000.",
+   "So 6 × 1,000 = 6,000. There are 6,000 beads: six thousand."
+  ],
+  "why": "6 jars of 1,000 are 6 thousands.",
+  "say": [
+   "Each jar is 1,000.",
+   "I count in thousands.",
+   "Six thousand."
+  ],
+  "answer": "6,000 beads. Six thousand.",
+  "pic": {
+   "fp": "1sr1ap8",
+   "make": [
+    ["Put out 6 cups. Put a card 1,000 on each cup.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "1,000", "names": ["", "", "", "", "", ""]}],
+    ["Touch the first 2 cups. Say 1,000. What do you say next?", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "1,000", "names": ["1,000", "?", "", "", "", ""], "ring": [0, 1]}],
+    ["Say 2,000. Touch the next cups. Count on in thousands to the last cup.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "1,000", "names": ["1,000", "2,000", "", "", "", "?"], "ring": [5]}]
+   ],
+   "see": [
+    ["Look at the jars. Each jar holds 1,000 beads.", {"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 240, 166]}],
+    ["Point to 2 jars. How many beads are in 2 jars?", [{"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"], ["path", "M78 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 240, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]], "ask": [2000]}]],
+    ["2 jars hold 2,000 beads. Each new jar is 1 more jump of 1,000.", [{"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"], ["path", "M78 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 240, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]]}]],
+    ["Point to the next jar. How many beads are in 3 jars?", [{"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"], ["path", "M78 1 h72 v72 h-72 Z", "r"], ["path", "M156 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 240, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"], [2000, 3000, "1,000"]], "ask": [3000]}]],
+    ["So count on to the last jar. Write the number. Then write the word.", [{"k": "own", "crop": [-6, -6, 240, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000, 3000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"], [2000, 3000, "1,000"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 240, 166]},
+    [{"k": "own", "marks": [["path", "M0 1 h72 v72 h-72 Z", "r"], ["path", "M78 1 h72 v72 h-72 Z", "r"]], "crop": [-6, -6, 240, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": [0, 1000, 2000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"]]}],
+    [{"k": "own", "crop": [-6, -6, 240, 166], "h": 170}, {"k": "line", "lo": 0, "hi": 6000, "step": 1000, "lab": [0, 1000, 2000, 3000, 4000, 5000, 6000], "jumps": [[0, 1000, "1,000"], [1000, 2000, "1,000"], [2000, 3000, "1,000"], [3000, 4000, "1,000"], [4000, 5000, "1,000"], [5000, 6000, "1,000"]], "pts": [[6000, "", "b"]]}, {"k": "gk", "p": [["t", "6,000 beads: six thousand", "b", 28]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: are all of Reem’s numbers, counting in thousands from 0, even?",
+  "steps": [
+   "Count in thousands: 1,000, 2,000, 3,000.",
+   "Look at the ones digit of each: 0.",
+   "So every multiple of 1,000 ends in 0, and is even."
+  ],
+  "why": "A number that ends in 0 is even.",
+  "say": [
+   "Count in thousands.",
+   "Each ends in 0.",
+   "They are even."
+  ],
+  "answer": "Yes. Every multiple of 1,000 ends in 0, so it is even.",
+  "pic": {
+   "fp": "avrhjf",
+   "make": [
+    ["Reem says 1,000. Make 1,000 with 10 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}],
+    ["Share them into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]],
+    ["Each group has 5 hundreds. No counter is left over.", {"k": "grp", "n": 2, "each": 5, "names": ["hundreds", "hundreds"]}],
+    ["Now try 3,000. Make it with 30 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}],
+    ["Share the 30 hundreds into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]]
+   ],
+   "see": [
+    ["Look at what Reem says. Reem counts in thousands from 0.", {"k": "own"}],
+    ["Count in thousands: 1,000, 2,000, 3,000. What is the ones digit each time?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"]}],
+    ["The ones digit is 0 each time. How do we know that a number is even?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}],
+    ["An even number has 0, 2, 4, 6 or 8 in the ones place.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["0", "2", "4", "6", "8"]}]],
+    ["So look at the ones digits. Is Reem correct? Circle Yes or No. Say why.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the points for Dhiyab’s 9 stickers and for Amir, who has 4 fewer.",
+  "steps": [
+   "Dhiyab: 9 stickers = 9,000 points.",
+   "Amir: 9 − 4 = 5 stickers.",
+   "So Amir has 5 stickers = 5,000 points."
+  ],
+  "why": "Each sticker is 1,000, so count stickers in thousands.",
+  "say": [
+   "9 stickers is 9,000.",
+   "Amir has 5 stickers.",
+   "5,000 points."
+  ],
+  "answer": "Dhiyab has 9,000 points. Amir has 5,000 points."
+ },
+ "warm-1": {
+  "goal": "We find: 425 dh + 250 dh = ?",
+  "steps": [
+   "Add the hundreds: 400 dh + 200 dh = 600 dh.",
+   "Add the tens: 20 dh + 50 dh = 70 dh.",
+   "Add the ones: 5 dh + 0 dh = 5 dh.",
+   "So 600 dh + 70 dh + 5 dh = 675 dh."
+  ],
+  "why": "We add each place: hundreds, tens, then ones.",
+  "say": [
+   "Hundreds first.",
+   "Then tens, then ones.",
+   "675 dh."
+  ],
+  "answer": "675 dh"
+ },
+ "pre-1": {
+  "goal": "We find: 700, 800, ?",
+  "steps": [
+   "700 to 800 is 100 more.",
+   "Every number goes up 100.",
+   "800 and 100 more is 900.",
+   "So the missing number is 900."
+  ],
+  "why": "We count on in 100s. Every jump is the same size.",
+  "say": [
+   "Count on in 100s.",
+   "700, 800, 900."
+  ],
+  "answer": "The missing number is 900."
+ },
+ "warm-2": {
+  "goal": "We find: what fraction of the bar is shaded.",
+  "steps": [
+   "The bar has 5 equal parts. The bottom number is 5.",
+   "Count the shaded parts for the top number.",
+   "So 3 of the 5 parts are shaded. The fraction is 3/5."
+  ],
+  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
+  "say": [
+   "5 equal parts.",
+   "3 parts are shaded.",
+   "3 fifths."
+  ],
+  "answer": "3/5",
+  "pic": {
+   "fp": "m6fvq5",
+   "see": [
+    ["Look at the bar. It is cut into equal parts.", {"k": "own"}],
+    ["Count all the parts, blue and white. How many? This number goes at the bottom.", {"k": "own", "marks": [["path", "M70 23.5 H220 V63.5 H70 Z", "r"], ["t", 32, 64, "?", "r", 22]]}],
+    ["There are 5 equal parts. Write 5 at the bottom.", {"k": "own", "marks": [["t", 145, 12, "5 equal parts", "r", 26], ["t", 32, 64, "5", "r", 26]]}],
+    ["So count only the blue parts. Write this number at the top.", {"k": "own", "marks": [["path", "M70 23.5 H160 V63.5 H70 Z", "r"], ["t", 32, 64, "5", "r", 26], ["t", 32, 22.7, "?", "r", 22]]}]
+   ]
+  },
+  "fill": ["3"]
+ }
+}

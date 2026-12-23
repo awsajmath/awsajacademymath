@@ -80,7 +80,7 @@ L = dict(
         pcmp((3, 5), (3, 8), split=False, a="3/5 &gt; 3/8"),
         dict(prompt="Order from smallest to greatest.", svg=stack(bars3([(2, 3), (2, 9), (2, 5)]), order_row(3, "<", fs=36)), a="2/9, 2/5, 2/3"),
         dict(prompt="Write &lt;, &gt; or =.", svg=cnum((2, 5), (4, 9), 4), a="2/5 = 4/10; 4/10 &lt; 4/9, so 2/5 &lt; 4/9"),
-        dict(prompt="Tiny says 1/4 is less than 1/5 because 4 is less than 5. Is Tiny right? Circle Yes or No.", svg=cmp_bars((1, 4), (1, 5)), work=choices(["Yes", "No"]),
+        dict(prompt="Rania says 1/4 is less than 1/5 because 4 is less than 5. Is Rania right? Circle Yes or No.", svg=cmp_bars((1, 4), (1, 5)), work=choices(["Yes", "No"]),
              a="No. Fourths are bigger than fifths, so 1/4 &gt; 1/5."),
     ],
     youdo=[
@@ -129,7 +129,7 @@ L["guide"] = guide(
     route=["4/9 and 4/5 on bars: ninths are smaller.", "2/3 and 2/7: thirds are bigger, so 2/3 > 2/7.", "3/7 and 6/11: × 2 to make 6/14; 6/14 < 6/11."],
     ido_watch=["<b>4/9 > 4/5 because 9 > 5</b>: “Cut a bar into 9 and into 5. Which parts are bigger?”", "<b>Changing only the numerator</b>: “× top and bottom.”"],
     talk="Partner A says which parts are smaller, partner B writes the sign; then swap. Stem: “___ has smaller parts, so ___ is less.”",
-    wedo_watch=["<b>Ordering by the denominator</b> (2/3, 2/5, 2/9): “More parts, smaller parts.”", "<b>Agreeing with Tiny</b>: look at the two bars."],
+    wedo_watch=["<b>Ordering by the denominator</b> (2/3, 2/5, 2/9): “More parts, smaller parts.”", "<b>Agreeing with Rania</b>: look at the two bars."],
     stuck="Forced choice: “Which parts are bigger: fourths or fifths?” Then ask them to explain.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.",
     skip="Protect: the same-numerator rule and one way to make a common numerator. Leave the mixed numbers and the 1/2 problem for later.",
@@ -212,8 +212,8 @@ finish(L, {
               "Look at the three bars: which shaded part is shortest?", "Ordering 2/3, 2/5, 2/9. Response: “Which bar has the least shaded?”",
               [FL([3, 5, 9], ["2/3", "2/9", "2/5"])], you=False),
         cn_((2, 5), (4, 9), 4, you=False),
-        n_gen("We check what Tiny says.", "Fourths are bigger than fifths (the whole cut into fewer parts), so 1/4 > 1/5. Tiny is not right.",
-              ["Look at the bars.", "1 fourth is longer than 1 fifth.", "1/4 &gt; 1/5.", "Circle No."], "Frame: “Tiny is not right because ___.”",
+        n_gen("We check what Rania says.", "Fourths are bigger than fifths (the whole cut into fewer parts), so 1/4 > 1/5. Rania is not right.",
+              ["Look at the bars.", "1 fourth is longer than 1 fifth.", "1/4 &gt; 1/5.", "Circle No."], "Frame: “Rania is not right because ___.”",
               "Fold one strip into 4 and one into 5.", "Agreeing because 4 < 5. Response: “Which part is bigger?”", [FL([4, 5], ["1/4", "1/5"])], you=False),
     ],
     "youdo": [

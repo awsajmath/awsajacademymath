@@ -1,0 +1,629 @@
+{
+ "pre-0": {
+  "goal": "We find: how many vertices a hexagon has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Count each vertex once: 1, 2, 3, 4, 5, 6.",
+   "So a hexagon has 6 vertices."
+  ],
+  "why": "A hexagon has 6 places where 2 sides meet, so it has 6 vertices.",
+  "say": [
+   "A vertex is where 2 sides meet.",
+   "I count each one once.",
+   "A hexagon has 6 vertices."
+  ],
+  "answer": "A hexagon has 6 vertices."
+ },
+ "pre-1": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Put a finger on one side of the pentagon. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "We counted 5 straight sides, and penta means 5.",
+  "say": [
+   "Penta means 5.",
+   "I count each side once.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ },
+ "warm-3": {
+  "goal": "We find: 1/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "1/4 is 1 part. Find 20 ÷ 4 = 5.",
+   "So 1/4 of 20 is 5."
+  ],
+  "why": "4 equal parts of 5 make 20.",
+  "say": [
+   "1/4 is 1 part.",
+   "20 ÷ 4 = 5.",
+   "1/4 of 20 is 5."
+  ],
+  "answer": "1/4 of 20 is 5."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 702 − 358 = .",
+  "steps": [
+   "Write 702 over 358, ones under ones.",
+   "Ones: 2 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 6 hundreds, 9 tens, 12 ones.",
+   "Ones: 12 − 8 = 4. Tens: 9 − 5 = 4.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 702 − 358 = 344."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "702 − 358 = 344."
+  ],
+  "answer": "702 − 358 = 344."
+ },
+ "warm-1": {
+  "goal": "We find: the decimal for the shaded part.",
+  "steps": [
+   "The grid has 10 equal columns. Each column is 1 tenth.",
+   "3 columns are shaded: 3 tenths.",
+   "So 3 tenths = 0.3. Write 0.3."
+  ],
+  "why": "1 column out of 10 is 1 tenth. Tenths go just after the decimal point.",
+  "say": [
+   "Each column is 1 tenth.",
+   "3 tenths are shaded."
+  ],
+  "answer": "The shaded part is 0.3 (or 0.30).",
+  "pic": {
+   "fp": "7f8z7g",
+   "see": [
+    ["The big square is 1 whole. It has 10 equal columns. Each column is 1 tenth.", {"k": "own", "marks": [["ring", 4, 4, 20, 200], ["t", 224, 104, "1/10", "r", 25]], "crop": [-20, -4, 270, 216]}],
+    ["Look at the blue columns. How many tenths are shaded?", {"k": "own", "marks": [["ring", 4, 4, 60, 200], ["t", 224, 104, "?", "r", 25]], "crop": [-20, -4, 270, 216]}],
+    ["3 columns are blue. That is 3 tenths.", {"k": "own", "marks": [["t", 14, 104, "1", "r", 25], ["t", 34, 104, "2", "r", 25], ["t", 54, 104, "3", "r", 25], ["ring", 4, 4, 60, 200]], "crop": [-20, -4, 270, 216]}],
+    ["So write 3 tenths as a decimal. Put the digit in the tenths place (t).", [{"k": "own", "h": 170}, {"k": "pv", "cols": "O . t h", "rows": ["0.?"], "hl": ["t"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "pre-2": {
+  "goal": "We find: which one is straight, A or B?",
+  "steps": [
+   "Look at A. It bends away from the ruler.",
+   "Look at B. It stays on the ruler.",
+   "So B is straight. Circle B."
+  ],
+  "why": "A straight line never bends. A ruler shows this.",
+  "say": [
+   "A bends.",
+   "It stays on the ruler."
+  ],
+  "answer": "B is straight.",
+  "pic": {
+   "fp": "m9i6nw",
+   "see": [
+    ["Look at A and B. Follow each one with your eyes.", {"k": "own"}],
+    ["Put a ruler on the 2 dots of A. Does A stay on the ruler?", {"k": "own", "marks": [["fill", 70, 45, 240, 14, "o"]]}],
+    ["Put the ruler on the 2 dots of B. Does B stay on the ruler?", {"k": "own", "marks": [["fill", 70, 45, 240, 14, "o"], ["fill", 80, 134, 200, 14, "o"]]}],
+    ["So circle the letter that stays on the ruler all the way.", {"k": "own", "marks": [["fill", 70, 45, 240, 14, "o"], ["fill", 80, 134, 200, 14, "o"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the name of the figure with ends C and D.",
+  "steps": [
+   "Look at the ends: 2 dots. The dots are endpoints.",
+   "There are no arrows. It stops at C and at D.",
+   "So it is a line segment: line segment CD."
+  ],
+  "why": "A line segment is a part of a line. It has 2 endpoints.",
+  "say": [
+   "It has 2 endpoints.",
+   "It has no arrows.",
+   "It stops at both ends."
+  ],
+  "answer": "It is a line segment, CD.",
+  "pic": {
+   "fp": "dmh138",
+   "make": [
+    ["Put 2 sticky dots on the desk. Call them C and D.", {"k": "own", "marks": [["fill", 0, 0, 300, 120, "w"], ["dot", 40, 70, "g"], ["t", 40, 44, "C", "k", 30], ["dot", 260, 70, "g"], ["t", 260, 44, "D", "k", 30]], "crop": [0, 0, 300, 120]}],
+    ["Lay a straw from C to D.", {"k": "own", "marks": [["fill", 0, 0, 300, 120, "w"], ["fill", 40, 65, 220, 10, "o"], ["dot", 40, 70, "g"], ["t", 40, 44, "C", "k", 30], ["dot", 260, 70, "g"], ["t", 260, 44, "D", "k", 30]], "crop": [0, 0, 300, 120]}],
+    ["Touch both ends. Does the straw stop at the dots, or does it go on?", {"k": "own", "marks": [["fill", 0, 0, 300, 120, "w"], ["fill", 40, 65, 220, 10, "o"], ["dot", 40, 70, "g"], ["t", 40, 44, "C", "k", 30], ["dot", 260, 70, "g"], ["t", 260, 44, "D", "k", 30], ["ring", 26.0, 57.0, 28, 28], ["ring", 246.0, 57.0, 28, 28]], "crop": [0, 0, 300, 120]}]
+   ],
+   "see": [
+    ["Look at the figure. It goes straight from C to D.", {"k": "own"}],
+    ["Look at the 2 ends. Is each end a dot or an arrow?", {"k": "own", "marks": [["ring", 26.0, 57.0, 28, 28], ["ring", 246.0, 57.0, 28, 28], ["t", 40, 104, "?", "r", 25], ["t", 260, 104, "?", "r", 25]]}],
+    ["Both ends are dots. It stops at C and it stops at D.", {"k": "own", "marks": [["ring", 26.0, 57.0, 28, 28], ["ring", 246.0, 57.0, 28, 28], ["t", 40, 104, "endpoint", "r", 25], ["t", 248, 104, "endpoint", "r", 25]]}],
+    ["So find the name with the same 2 ends. Circle the name.", [{"k": "own", "h": 140}, {"k": "tab", "head": ["Name", "Its 2 ends"], "rows": [["line", "2 arrows"], ["line segment", "2 endpoints"], ["ray", "1 endpoint, 1 arrow"]]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the name of the ray.",
+  "steps": [
+   "Find the endpoint. The ray starts at P.",
+   "Find the arrow. The ray goes on past Q.",
+   "So write the endpoint first: ray PQ."
+  ],
+  "why": "The name of a ray starts with its endpoint.",
+  "say": [
+   "The endpoint is P.",
+   "It goes through Q.",
+   "The endpoint comes first."
+  ],
+  "answer": "It is ray PQ.",
+  "pic": {
+   "fp": "qze38c",
+   "make": [
+    ["Put sticky dot P and sticky dot Q on the desk.", {"k": "own", "marks": [["fill", -10, 0, 330, 120, "w"], ["dot", 40, 70, "g"], ["t", 40, 44, "P", "k", 30], ["dot", 220, 70, "g"], ["t", 220, 44, "Q", "k", 30], ["line", 290, 10, 290, 112, "n"], ["t", 262, 104, "desk edge", "n", 18]], "crop": [-10, 0, 330, 120]}],
+    ["Lay string from P, through Q, and off the edge of the desk.", {"k": "own", "marks": [["fill", -10, 0, 330, 120, "w"], ["line", 40, 70, 316, 70, "o"], ["dot", 40, 70, "g"], ["t", 40, 44, "P", "k", 30], ["dot", 220, 70, "g"], ["t", 220, 44, "Q", "k", 30], ["line", 290, 10, 290, 112, "n"], ["t", 262, 104, "desk edge", "n", 18]], "crop": [-10, 0, 330, 120]}],
+    ["Touch the end that stops. Is it at P or at Q?", {"k": "own", "marks": [["fill", -10, 0, 330, 120, "w"], ["line", 40, 70, 316, 70, "o"], ["dot", 40, 70, "g"], ["t", 40, 44, "P", "k", 30], ["dot", 220, 70, "g"], ["t", 220, 44, "Q", "k", 30], ["line", 290, 10, 290, 112, "n"], ["t", 262, 104, "desk edge", "n", 18], ["ring", 23.0, 53.0, 34, 34], ["ring", 203.0, 53.0, 34, 34]], "crop": [-10, 0, 330, 120]}]
+   ],
+   "see": [
+    ["Look at the ray. It has the points P and Q.", {"k": "own", "crop": [-10, 0, 320, 120]}],
+    ["A ray has 1 endpoint. It starts there. Where does this ray start?", {"k": "own", "marks": [["ring", 26.0, 57.0, 28, 28], ["ring", 246.0, 57.0, 28, 28]], "crop": [-10, 0, 320, 120]}],
+    ["It starts at P. The arrow shows that it goes on past Q.", {"k": "own", "marks": [["ring", 26.0, 57.0, 28, 28], ["t", 40, 104, "endpoint", "r", 25], ["t", 275, 104, "goes on", "r", 25]], "crop": [-10, 0, 320, 120]}],
+    ["So write 2 letters: first the endpoint, then the other point.", [{"k": "own", "marks": [["ring", 26.0, 57.0, 28, 28]], "crop": [-10, 0, 320, 120], "h": 160}, {"k": "eq", "rows": ["ray ? ?"], "size": 44}]]
+   ]
+  },
+  "fill": ["P", "Q"]
+ },
+ "ido-2": {
+  "goal": "We find: how to draw a line through A and B.",
+  "steps": [
+   "Put the ruler on A and B.",
+   "Draw through both points. Go past A and past B.",
+   "So put an arrow at each end. The line goes on both ways."
+  ],
+  "why": "A line is straight and has no endpoints. The arrows show that it never stops.",
+  "say": [
+   "The line goes through A and B.",
+   "It goes on both ways.",
+   "It has no endpoints."
+  ],
+  "answer": "A straight line through A and B, with an arrow at each end.",
+  "pic": {
+   "fp": "zybvvr",
+   "make": [
+    ["Put sticky dots A and B on paper.", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["dot", 68, 126, "g"], ["dot", 260, 78, "g"], ["t", 68, 104, "A", "k", 28], ["t", 260, 56, "B", "k", 28]], "crop": [0, 0, 376, 194]}],
+    ["Lay a long straw across A and B. It goes past each dot.", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["line", 37.0, 133.8, 327.9, 61.0, "o"], ["dot", 68, 126, "g"], ["dot", 260, 78, "g"], ["t", 68, 104, "A", "k", 28], ["t", 260, 56, "B", "k", 28]], "crop": [0, 0, 376, 194]}],
+    ["Your straw stops, but a line goes on both ways. What do we put at each end to show this?", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["line", 37.0, 133.8, 327.9, 61.0, "o"], ["dot", 68, 126, "g"], ["dot", 260, 78, "g"], ["t", 68, 104, "A", "k", 28], ["t", 260, 56, "B", "k", 28], ["t", 21.4, 137.6, "?", "r", 25], ["t", 343.4, 57.1, "?", "r", 25]], "crop": [0, 0, 376, 194]}]
+   ],
+   "see": [
+    ["Find A and B. The line goes through both points.", {"k": "own", "marks": [["ring", 53.0, 111.0, 30, 30], ["ring", 245.0, 63.0, 30, 30]]}],
+    ["Put the ruler on A and B. Draw from A to B. Does a line stop here?", {"k": "own", "marks": [["path", "M29.2,135.7 L298.8,68.3 L304.1,89.6 L34.5,157.0 Z", "b"], ["line", 68, 126, 260, 78, "r"]]}],
+    ["No. A line goes on both ways. Draw past A and past B.", {"k": "own", "marks": [["path", "M29.2,135.7 L298.8,68.3 L304.1,89.6 L34.5,157.0 Z", "b"], ["line", 37.0, 133.8, 327.9, 61.0, "r"]]}],
+    ["So finish the 2 ends. Draw the sign that means \"it goes on\".", {"k": "own", "marks": [["line", 37.0, 133.8, 327.9, 61.0, "r"], ["t", 21.4, 137.6, "?", "r", 25], ["t", 343.4, 57.1, "?", "r", 25]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M29.2,135.7 L298.8,68.3 L304.1,89.6 L34.5,157.0 Z", "b"], ["line", 68, 126, 260, 78, "r"]]},
+    {"k": "own", "marks": [["path", "M29.2,135.7 L298.8,68.3 L304.1,89.6 L34.5,157.0 Z", "b"], ["line", 37.0, 133.8, 327.9, 61.0, "r"]]},
+    {"k": "own", "marks": [["arrow", 68, 126, 20, 138, "r"], ["arrow", 260, 78, 348, 56, "r"], ["line", 68, 126, 260, 78, "r"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw a line through J and K.",
+  "steps": [
+   "Put the ruler on J and K.",
+   "Draw through both points. Go past J and past K.",
+   "So put an arrow at each end. The line goes on both ways."
+  ],
+  "why": "A line is straight and has no endpoints. The arrows show that it never stops.",
+  "say": [
+   "The line goes through J and K.",
+   "It goes on both ways.",
+   "It has no endpoints."
+  ],
+  "answer": "A straight line through J and K, with an arrow at each end.",
+  "pic": {
+   "fp": "104ong9",
+   "make": [
+    ["Put sticky dots J and K on paper.", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["dot", 116, 126, "g"], ["dot", 260, 78, "g"], ["t", 116, 104, "J", "k", 28], ["t", 260, 56, "K", "k", 28]], "crop": [0, 0, 376, 194]}],
+    ["Lay a long straw across J and K. It goes past each dot.", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["line", 49.6, 148.1, 316.9, 59.0, "o"], ["dot", 116, 126, "g"], ["dot", 260, 78, "g"], ["t", 116, 104, "J", "k", 28], ["t", 260, 56, "K", "k", 28]], "crop": [0, 0, 376, 194]}],
+    ["Your straw stops, but a line goes on both ways. What do we put at each end to show this?", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["line", 49.6, 148.1, 316.9, 59.0, "o"], ["dot", 116, 126, "g"], ["dot", 260, 78, "g"], ["t", 116, 104, "J", "k", 28], ["t", 260, 56, "K", "k", 28], ["t", 34.4, 153.2, "?", "r", 25], ["t", 332.1, 54.0, "?", "r", 25]], "crop": [0, 0, 376, 194]}]
+   ],
+   "see": [
+    ["Find J and K. The line goes through both points.", {"k": "own", "marks": [["ring", 101.0, 111.0, 30, 30], ["ring", 245.0, 63.0, 30, 30]]}],
+    ["Put the ruler on J and K. Draw from J to K. Does a line stop here?", {"k": "own", "marks": [["path", "M78.1,138.6 L297.9,65.4 L304.9,86.2 L85.0,159.5 Z", "b"], ["line", 116, 126, 260, 78, "r"]]}],
+    ["No. A line goes on both ways. Draw past J and past K.", {"k": "own", "marks": [["path", "M78.1,138.6 L297.9,65.4 L304.9,86.2 L85.0,159.5 Z", "b"], ["line", 49.6, 148.1, 316.9, 59.0, "r"]]}],
+    ["So finish the 2 ends. Draw the sign that means \"it goes on\".", {"k": "own", "marks": [["line", 49.6, 148.1, 316.9, 59.0, "r"], ["t", 34.4, 153.2, "?", "r", 25], ["t", 332.1, 54.0, "?", "r", 25]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M78.1,138.6 L297.9,65.4 L304.9,86.2 L85.0,159.5 Z", "b"], ["line", 116, 126, 260, 78, "r"]]},
+    {"k": "own", "marks": [["path", "M78.1,138.6 L297.9,65.4 L304.9,86.2 L85.0,159.5 Z", "b"], ["line", 49.6, 148.1, 316.9, 59, "r"]]},
+    {"k": "own", "marks": [["line", 49.6, 148.1, 316.9, 59.0, "r"], ["arrow", 116, 126, 40, 151.3, "r"], ["arrow", 260, 78, 328, 55.3, "r"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: which one is the ray?",
+  "steps": [
+   "A has 2 endpoints. It is a line segment.",
+   "C has 2 arrows. It is a line.",
+   "So B is the ray. It has 1 endpoint and 1 arrow."
+  ],
+  "why": "A ray has 1 endpoint. It goes on forever one way.",
+  "say": [
+   "A ray has 1 endpoint.",
+   "It has 1 arrow."
+  ],
+  "answer": "B is the ray.",
+  "pic": {
+   "fp": "h8niz",
+   "make": [
+    ["Take 3 straws. Call them A, B and C.", {"k": "own", "marks": [["fill", 0, 0, 336, 222, "w"], ["fill", 90, 27, 180, 10, "o"], ["fill", 90, 101, 194, 10, "o"], ["fill", 76, 175, 208, 10, "o"], ["t", 20, 32, "A", "k", 34], ["t", 20, 106, "B", "k", 34], ["t", 20, 180, "C", "k", 34]], "crop": [0, 0, 336, 222]}],
+    ["Look at the card. Put a sticky dot at each end that stops.", {"k": "own", "marks": [["fill", 0, 0, 336, 222, "w"], ["fill", 90, 27, 180, 10, "o"], ["fill", 90, 101, 194, 10, "o"], ["fill", 76, 175, 208, 10, "o"], ["t", 20, 32, "A", "k", 34], ["t", 20, 106, "B", "k", 34], ["t", 20, 180, "C", "k", 34], ["dot", 90, 32, "g"], ["dot", 270, 32, "g"], ["dot", 90, 106, "g"]], "crop": [0, 0, 336, 222]}],
+    ["Put a paper arrow at each end that goes on.", {"k": "own", "marks": [["fill", 0, 0, 336, 222, "w"], ["fill", 90, 27, 180, 10, "o"], ["fill", 90, 101, 194, 10, "o"], ["fill", 76, 175, 208, 10, "o"], ["t", 20, 32, "A", "k", 34], ["t", 20, 106, "B", "k", 34], ["t", 20, 180, "C", "k", 34], ["dot", 90, 32, "g"], ["dot", 270, 32, "g"], ["dot", 90, 106, "g"], ["arrow", 260, 106, 298, 106, "r"], ["arrow", 260, 180, 298, 180, "r"], ["arrow", 100, 180, 62, 180, "r"]], "crop": [0, 0, 336, 222]}],
+    ["A ray stops at 1 end and goes on at the other end. Which straw is a ray?", {"k": "own", "marks": [["fill", 0, 0, 336, 222, "w"], ["fill", 90, 27, 180, 10, "o"], ["fill", 90, 101, 194, 10, "o"], ["fill", 76, 175, 208, 10, "o"], ["t", 20, 32, "A", "k", 34], ["t", 20, 106, "B", "k", 34], ["t", 20, 180, "C", "k", 34], ["dot", 90, 32, "g"], ["dot", 270, 32, "g"], ["dot", 90, 106, "g"], ["arrow", 260, 106, 298, 106, "r"], ["arrow", 260, 180, 298, 180, "r"], ["arrow", 100, 180, 62, 180, "r"]], "crop": [0, 0, 336, 222]}]
+   ],
+   "see": [
+    ["Look at A, B and C. We look for the ray.", {"k": "own", "crop": [0, -6, 336, 228]}],
+    ["Look at the 2 ends of each one. Is each end a dot or an arrow?", {"k": "own", "marks": [["ring", 75.0, 17.0, 30, 30], ["ring", 255.0, 17.0, 30, 30], ["ring", 75.0, 91.0, 30, 30], ["ring", 275.0, 91.0, 30, 30], ["ring", 55.0, 165.0, 30, 30], ["ring", 275.0, 165.0, 30, 30]], "crop": [0, -6, 336, 228]}],
+    ["A: dot, dot. B: dot, arrow. C: arrow, arrow.", {"k": "own", "marks": [["t", 90, 57, "dot", "r", 21], ["t", 270, 57, "dot", "r", 21], ["t", 90, 131, "dot", "r", 21], ["t", 290, 131, "arrow", "r", 21], ["t", 70, 205, "arrow", "r", 21], ["t", 290, 205, "arrow", "r", 21]], "crop": [0, -6, 336, 228]}],
+    ["So remember: a ray starts at 1 endpoint and goes on one way. Circle its letter.", {"k": "own", "marks": [["t", 90, 57, "dot", "r", 21], ["t", 270, 57, "dot", "r", 21], ["t", 90, 131, "dot", "r", 21], ["t", 290, 131, "arrow", "r", 21], ["t", 70, 205, "arrow", "r", 21], ["t", 290, 205, "arrow", "r", 21]], "crop": [0, -6, 336, 228]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: which one is the line?",
+  "steps": [
+   "A has 1 endpoint and 1 arrow. It is a ray.",
+   "C bends and has 2 endpoints. It is not a line.",
+   "So B is the line. It is straight and has 2 arrows."
+  ],
+  "why": "A line is straight. It goes on forever both ways.",
+  "say": [
+   "A line is straight.",
+   "It has 2 arrows."
+  ],
+  "answer": "B is the line.",
+  "pic": {
+   "fp": "fst4jb",
+   "make": [
+    ["Take 2 straws for A and B. Bend a pipe cleaner for C.", {"k": "own", "marks": [["fill", 0, 0, 336, 238, "w"], ["fill", 90, 27, 194, 10, "o"], ["fill", 76, 101, 208, 10, "o"], ["path", "M80,193 C150,133 230,253 300,193", "o"], ["t", 20, 32, "A", "k", 34], ["t", 20, 106, "B", "k", 34], ["t", 20, 193, "C", "k", 34]], "crop": [0, 0, 336, 238]}],
+    ["Look at the card. Put a sticky dot at each end that stops.", {"k": "own", "marks": [["fill", 0, 0, 336, 238, "w"], ["fill", 90, 27, 194, 10, "o"], ["fill", 76, 101, 208, 10, "o"], ["path", "M80,193 C150,133 230,253 300,193", "o"], ["t", 20, 32, "A", "k", 34], ["t", 20, 106, "B", "k", 34], ["t", 20, 193, "C", "k", 34], ["dot", 90, 32, "g"], ["dot", 80, 193, "g"], ["dot", 300, 193, "g"]], "crop": [0, 0, 336, 238]}],
+    ["Put a paper arrow at each end that goes on.", {"k": "own", "marks": [["fill", 0, 0, 336, 238, "w"], ["fill", 90, 27, 194, 10, "o"], ["fill", 76, 101, 208, 10, "o"], ["path", "M80,193 C150,133 230,253 300,193", "o"], ["t", 20, 32, "A", "k", 34], ["t", 20, 106, "B", "k", 34], ["t", 20, 193, "C", "k", 34], ["dot", 90, 32, "g"], ["dot", 80, 193, "g"], ["dot", 300, 193, "g"], ["arrow", 260, 32, 298, 32, "r"], ["arrow", 260, 106, 298, 106, "r"], ["arrow", 100, 106, 62, 106, "r"]], "crop": [0, 0, 336, 238]}],
+    ["A line is straight and goes on both ways. Which one is a line?", {"k": "own", "marks": [["fill", 0, 0, 336, 238, "w"], ["fill", 90, 27, 194, 10, "o"], ["fill", 76, 101, 208, 10, "o"], ["path", "M80,193 C150,133 230,253 300,193", "o"], ["t", 20, 32, "A", "k", 34], ["t", 20, 106, "B", "k", 34], ["t", 20, 193, "C", "k", 34], ["dot", 90, 32, "g"], ["dot", 80, 193, "g"], ["dot", 300, 193, "g"], ["arrow", 260, 32, 298, 32, "r"], ["arrow", 260, 106, 298, 106, "r"], ["arrow", 100, 106, 62, 106, "r"]], "crop": [0, 0, 336, 238]}]
+   ],
+   "see": [
+    ["Look at A, B and C. We look for the line.", {"k": "own", "crop": [0, -6, 336, 254]}],
+    ["Look at the 2 ends of each one. Is each end a dot or an arrow?", {"k": "own", "marks": [["ring", 75.0, 17.0, 30, 30], ["ring", 275.0, 17.0, 30, 30], ["ring", 55.0, 91.0, 30, 30], ["ring", 275.0, 91.0, 30, 30], ["ring", 65.0, 178.0, 30, 30], ["ring", 285.0, 178.0, 30, 30]], "crop": [0, -6, 336, 254]}],
+    ["A: dot, arrow. B: arrow, arrow. C: dot, dot, and it bends.", {"k": "own", "marks": [["t", 90, 57, "dot", "r", 21], ["t", 290, 57, "arrow", "r", 21], ["t", 70, 131, "arrow", "r", 21], ["t", 290, 131, "arrow", "r", 21], ["t", 80, 218, "dot", "r", 21], ["t", 300, 218, "dot", "r", 21]], "crop": [0, -6, 336, 254]}],
+    ["So remember: a line is straight and goes on both ways. Circle its letter.", {"k": "own", "marks": [["t", 90, 57, "dot", "r", 21], ["t", 290, 57, "arrow", "r", 21], ["t", 70, 131, "arrow", "r", 21], ["t", 290, 131, "arrow", "r", 21], ["t", 80, 218, "dot", "r", 21], ["t", 300, 218, "dot", "r", 21]], "crop": [0, -6, 336, 254]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how to draw a ray from C through D.",
+  "steps": [
+   "Put the ruler on C and D. Start at C.",
+   "Draw through D and past it. Do not draw past C.",
+   "So put 1 arrow at the end past D."
+  ],
+  "why": "A ray has 1 endpoint. It goes on forever one way.",
+  "say": [
+   "The endpoint is C.",
+   "The ray goes through D.",
+   "It has 1 arrow."
+  ],
+  "answer": "A ray that starts at C and goes through D, with 1 arrow past D.",
+  "pic": {
+   "fp": "19bsw85",
+   "make": [
+    ["Put sticky dots C and D on paper.", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["dot", 68, 78, "g"], ["dot", 260, 126, "g"], ["t", 68, 54, "C", "k", 28], ["t", 260, 102, "D", "k", 28]], "crop": [0, 0, 376, 194]}],
+    ["Hold a string at C. Pull it through D and past D.", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["line", 68, 78, 322.1, 141.5, "o"], ["dot", 68, 78, "g"], ["dot", 260, 126, "g"], ["t", 68, 54, "C", "k", 28], ["t", 260, 102, "D", "k", 28]], "crop": [0, 0, 376, 194]}],
+    ["The ray goes on past D. What do we put at this end to show it?", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["line", 68, 78, 322.1, 141.5, "o"], ["dot", 68, 78, "g"], ["dot", 260, 126, "g"], ["t", 68, 54, "C", "k", 28], ["t", 260, 102, "D", "k", 28], ["t", 339.6, 145.9, "?", "r", 25]], "crop": [0, 0, 376, 194]}]
+   ],
+   "see": [
+    ["Find C and D. The ray starts at C.", {"k": "own", "marks": [["ring", 53.0, 63.0, 30, 30], ["t", 68, 104, "start", "r", 25]]}],
+    ["Put the ruler on C and D. Draw from C to D. Does a ray stop at D?", {"k": "own", "marks": [["path", "M29.2,68.3 L298.8,135.7 L293.5,157.0 L23.9,89.6 Z", "b"], ["line", 68, 78, 260, 126, "r"]]}],
+    ["No. A ray goes on one way. Draw past D. Do not draw past C.", {"k": "own", "marks": [["path", "M29.2,68.3 L298.8,135.7 L293.5,157.0 L23.9,89.6 Z", "b"], ["line", 68, 78, 322.1, 141.5, "r"]]}],
+    ["So finish the end past D. Draw the sign that means \"it goes on\".", {"k": "own", "marks": [["line", 68, 78, 322.1, 141.5, "r"], ["t", 339.6, 145.9, "?", "r", 25]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M29.2,68.3 L298.8,135.7 L293.5,157.0 L23.9,89.6 Z", "b"], ["ring", 53, 63, 30, 30]]},
+    {"k": "own", "marks": [["path", "M29.2,68.3 L298.8,135.7 L293.5,157.0 L23.9,89.6 Z", "b"], ["line", 68, 78, 322.1, 141.5, "r"]]},
+    {"k": "own", "marks": [["line", 68, 78, 322.1, 141.5, "r"], ["path", "M309.0,130.6 L322.1,141.5 L305.5,145.0", "r"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many line segments are in the figure.",
+  "steps": [
+   "Count the outside: 4 line segments.",
+   "Count the inside: 1 line segment.",
+   "So 4 + 1 = 5. There are 5 line segments."
+  ],
+  "why": "Each line segment has 2 endpoints. Count each one only once.",
+  "say": [
+   "4 are on the outside.",
+   "1 is inside.",
+   "I count each one once."
+  ],
+  "answer": "There are 5 line segments.",
+  "pic": {
+   "fp": "k7v9ku",
+   "make": [
+    ["Make the outside of the rectangle with straws. How many straws do you use?", {"k": "own", "marks": [["fill", -4, -2, 308, 184, "w"], ["line", 30, 30, 270, 30, "o"], ["line", 270, 30, 270, 150, "o"], ["line", 270, 150, 30, 150, "o"], ["line", 30, 150, 30, 30, "o"], ["dot", 30, 30, "g"], ["dot", 270, 30, "g"], ["dot", 270, 150, "g"], ["dot", 30, 150, "g"]], "crop": [-4, -2, 308, 184]}],
+    ["You use 4 straws for the 4 sides.", {"k": "own", "marks": [["fill", -4, -2, 308, 184, "w"], ["line", 30, 30, 270, 30, "o"], ["line", 270, 30, 270, 150, "o"], ["line", 270, 150, 30, 150, "o"], ["line", 30, 150, 30, 30, "o"], ["dot", 30, 30, "g"], ["dot", 270, 30, "g"], ["dot", 270, 150, "g"], ["dot", 30, 150, "g"], ["t", 150, 16, "1", "r", 25], ["t", 286, 90, "2", "r", 25], ["t", 150, 166, "3", "r", 25], ["t", 14, 90, "4", "r", 25]], "crop": [-4, -2, 308, 184]}],
+    ["Put 1 more straw inside, from corner to corner. How many straws now?", {"k": "own", "marks": [["fill", -4, -2, 308, 184, "w"], ["line", 30, 30, 270, 30, "o"], ["line", 270, 30, 270, 150, "o"], ["line", 270, 150, 30, 150, "o"], ["line", 30, 150, 30, 30, "o"], ["line", 30, 30, 270, 150, "g"], ["dot", 30, 30, "g"], ["dot", 270, 30, "g"], ["dot", 270, 150, "g"], ["dot", 30, 150, "g"], ["t", 150, 16, "1", "r", 25], ["t", 286, 90, "2", "r", 25], ["t", 150, 166, "3", "r", 25], ["t", 14, 90, "4", "r", 25], ["t", 150, 76, "?", "r", 25]], "crop": [-4, -2, 308, 184]}]
+   ],
+   "see": [
+    ["Look at the figure. A line segment goes straight from dot to dot.", {"k": "own", "crop": [-4, -2, 308, 184]}],
+    ["Trace the outside. How many line segments are there?", {"k": "own", "marks": [["line", 30, 30, 270, 30, "r"], ["line", 270, 30, 270, 150, "r"], ["line", 270, 150, 30, 150, "r"], ["line", 30, 150, 30, 30, "r"]], "crop": [-4, -2, 308, 184]}],
+    ["There are 4 line segments on the outside.", {"k": "own", "marks": [["line", 30, 30, 270, 30, "r"], ["line", 270, 30, 270, 150, "r"], ["line", 270, 150, 30, 150, "r"], ["line", 30, 150, 30, 30, "r"], ["t", 150, 16, "1", "r", 25], ["t", 286, 90, "2", "r", 25], ["t", 150, 166, "3", "r", 25], ["t", 14, 90, "4", "r", 25]], "crop": [-4, -2, 308, 184]}],
+    ["Look inside. Trace that line segment too.", {"k": "own", "marks": [["line", 30, 30, 270, 30, "r"], ["line", 270, 30, 270, 150, "r"], ["line", 270, 150, 30, 150, "r"], ["line", 30, 150, 30, 30, "r"], ["t", 150, 16, "1", "r", 25], ["t", 286, 90, "2", "r", 25], ["t", 150, 166, "3", "r", 25], ["t", 14, 90, "4", "r", 25], ["line", 30, 30, 270, 150, "g"]], "crop": [-4, -2, 308, 184]}],
+    ["So count on from 4. Write how many line segments in all.", {"k": "own", "marks": [["line", 30, 30, 270, 30, "r"], ["line", 270, 30, 270, 150, "r"], ["line", 270, 150, 30, 150, "r"], ["line", 30, 150, 30, 30, "r"], ["t", 150, 16, "1", "r", 25], ["t", 286, 90, "2", "r", 25], ["t", 150, 166, "3", "r", 25], ["t", 14, 90, "4", "r", 25], ["line", 30, 30, 270, 150, "g"], ["t", 150, 76, "?", "r", 25]], "crop": [-4, -2, 308, 184]}]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is this a line segment?",
+  "steps": [
+   "A line segment has 2 endpoints.",
+   "This figure has 1 endpoint, at G.",
+   "The other end has an arrow. It goes on past H.",
+   "So the answer is No. It is a ray, not a line segment."
+  ],
+  "why": "A line segment stops at both ends. A ray stops at only 1 end.",
+  "say": [
+   "It has 1 endpoint.",
+   "It has 1 arrow.",
+   "A line segment has no arrows."
+  ],
+  "answer": "No. It is a ray, not a line segment.",
+  "pic": {
+   "fp": "wo9l88",
+   "make": [
+    ["Lay a straw. Put a sticky dot G at one end. Put a dot H on the straw.", {"k": "own", "marks": [["fill", -10, 0, 330, 120, "w"], ["fill", 40, 65, 236, 10, "o"], ["dot", 40, 70, "g"], ["t", 40, 44, "G", "k", 30], ["dot", 230, 70, "g"], ["t", 230, 44, "H", "k", 30]], "crop": [-10, 0, 330, 120]}],
+    ["Look at the card. Put a paper arrow at the end past H.", {"k": "own", "marks": [["fill", -10, 0, 330, 120, "w"], ["fill", 40, 65, 236, 10, "o"], ["dot", 40, 70, "g"], ["t", 40, 44, "G", "k", 30], ["dot", 230, 70, "g"], ["t", 230, 44, "H", "k", 30], ["arrow", 256, 70, 294, 70, "r"]], "crop": [-10, 0, 330, 120]}],
+    ["Touch each end. Does the figure stop at both ends?", {"k": "own", "marks": [["fill", -10, 0, 330, 120, "w"], ["fill", 40, 65, 236, 10, "o"], ["dot", 40, 70, "g"], ["t", 40, 44, "G", "k", 30], ["dot", 230, 70, "g"], ["t", 230, 44, "H", "k", 30], ["arrow", 256, 70, 294, 70, "r"], ["ring", 23.0, 53.0, 34, 34], ["ring", 267.0, 53.0, 34, 34]], "crop": [-10, 0, 330, 120]}]
+   ],
+   "see": [
+    ["Look at the figure. Talal says it is a line segment.", {"k": "own", "crop": [-10, 0, 320, 120]}],
+    ["Look at the 2 ends. Is each end a dot or an arrow?", {"k": "own", "marks": [["ring", 26.0, 57.0, 28, 28], ["ring", 274.0, 53.0, 34, 34], ["t", 40, 104, "?", "r", 25], ["t", 291, 104, "?", "r", 25]], "crop": [-10, 0, 320, 120]}],
+    ["One end is a dot. The other end is an arrow. It goes on past H.", {"k": "own", "marks": [["ring", 26.0, 57.0, 28, 28], ["ring", 274.0, 53.0, 34, 34], ["t", 40, 104, "dot", "r", 25], ["t", 285, 104, "arrow", "r", 25]], "crop": [-10, 0, 320, 120]}],
+    ["So remember: a line segment has 2 endpoints. Is Talal right? Circle Yes or No.", [{"k": "own", "marks": [["t", 40, 104, "dot", "r", 25], ["t", 285, 104, "arrow", "r", 25]], "crop": [-10, 0, 320, 120], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the name of the figure with points E and F.",
+  "steps": [
+   "Look at the ends: 2 arrows.",
+   "It goes on both ways. It has no endpoints.",
+   "So it is a line: line EF."
+  ],
+  "why": "A line goes on forever both ways.",
+  "say": [
+   "It has 2 arrows.",
+   "It has no endpoints.",
+   "It goes on both ways."
+  ],
+  "answer": "It is a line, EF.",
+  "pic": {
+   "fp": "dmh138",
+   "make": [
+    ["Lay a straw. Put sticky dots E and F on the straw, not at its ends.", {"k": "own", "marks": [["fill", 0, 0, 300, 120, "w"], ["fill", 26, 65, 248, 10, "o"], ["dot", 70, 70, "g"], ["t", 70, 44, "E", "k", 30], ["dot", 230, 70, "g"], ["t", 230, 44, "F", "k", 30]], "crop": [0, 0, 300, 120]}],
+    ["Look at the card. Put a paper arrow at each end.", {"k": "own", "marks": [["fill", 0, 0, 300, 120, "w"], ["fill", 26, 65, 248, 10, "o"], ["dot", 70, 70, "g"], ["t", 70, 44, "E", "k", 30], ["dot", 230, 70, "g"], ["t", 230, 44, "F", "k", 30], ["arrow", 254, 70, 292, 70, "r"], ["arrow", 46, 70, 8, 70, "r"]], "crop": [0, 0, 300, 120]}],
+    ["Move a finger past E, then past F. Does the figure stop?", {"k": "own", "marks": [["fill", 0, 0, 300, 120, "w"], ["fill", 26, 65, 248, 10, "o"], ["dot", 70, 70, "g"], ["t", 70, 44, "E", "k", 30], ["dot", 230, 70, "g"], ["t", 230, 44, "F", "k", 30], ["arrow", 254, 70, 292, 70, "r"], ["arrow", 46, 70, 8, 70, "r"], ["ring", 11.0, 53.0, 34, 34], ["ring", 255.0, 53.0, 34, 34]], "crop": [0, 0, 300, 120]}]
+   ],
+   "see": [
+    ["Look at the figure. E and F are points on it.", {"k": "own", "crop": [-4, 0, 308, 120]}],
+    ["Look at the 2 ends. Is each end a dot or an arrow?", {"k": "own", "marks": [["ring", 11.0, 53.0, 34, 34], ["ring", 255.0, 53.0, 34, 34], ["t", 28, 104, "?", "r", 25], ["t", 272, 104, "?", "r", 25]], "crop": [-4, 0, 308, 120]}],
+    ["Both ends are arrows. It goes on past E and past F.", {"k": "own", "marks": [["ring", 11.0, 53.0, 34, 34], ["ring", 255.0, 53.0, 34, 34], ["t", 34, 104, "arrow", "r", 25], ["t", 266, 104, "arrow", "r", 25]], "crop": [-4, 0, 308, 120]}],
+    ["So find the name with the same 2 ends. Circle the name.", [{"k": "own", "crop": [-4, 0, 308, 120], "h": 140}, {"k": "tab", "head": ["Name", "Its 2 ends"], "rows": [["line", "2 arrows"], ["line segment", "2 endpoints"], ["ray", "1 endpoint, 1 arrow"]]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how to draw a line segment from E to F.",
+  "steps": [
+   "Put the ruler on E and F.",
+   "Start at E. Draw along the ruler.",
+   "So stop at F. Do not draw any arrows."
+  ],
+  "why": "A line segment has 2 endpoints. It stops at both.",
+  "say": [
+   "The endpoints are E and F.",
+   "It stops at both ends.",
+   "It has no arrows."
+  ],
+  "answer": "A straight line segment from E to F, with no arrows.",
+  "pic": {
+   "fp": "1vf77xd",
+   "make": [
+    ["Put sticky dots E and F on paper.", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["dot", 68, 78, "g"], ["dot", 308, 126, "g"], ["t", 68, 54, "E", "k", 28], ["t", 308, 102, "F", "k", 28]], "crop": [0, 0, 376, 194]}],
+    ["Hold a string at E. Pull it past F.", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["line", 68, 78, 352, 134.8, "o"], ["dot", 68, 78, "g"], ["dot", 308, 126, "g"], ["t", 68, 54, "E", "k", 28], ["t", 308, 102, "F", "k", 28]], "crop": [0, 0, 376, 194]}],
+    ["Cut the string. Where do you cut: at F, or past F?", {"k": "own", "marks": [["fill", 0, 0, 376, 194, "w"], ["line", 68, 78, 352, 134.8, "o"], ["dot", 68, 78, "g"], ["dot", 308, 126, "g"], ["t", 68, 54, "E", "k", 28], ["t", 308, 102, "F", "k", 28], ["ring", 295.0, 113.0, 26, 26]], "crop": [0, 0, 376, 194]}]
+   ],
+   "see": [
+    ["Find E and F. These are the 2 endpoints.", {"k": "own", "marks": [["ring", 53.0, 63.0, 30, 30], ["ring", 293.0, 111.0, 30, 30]]}],
+    ["Put the ruler on E and F.", {"k": "own", "marks": [["path", "M38.6,72.1 L337.4,131.9 L333.1,153.5 L34.3,93.7 Z", "b"]]}],
+    ["Start at E. Draw along the ruler toward F.", {"k": "own", "marks": [["path", "M38.6,72.1 L337.4,131.9 L333.1,153.5 L34.3,93.7 Z", "b"], ["line", 68, 78, 188, 102, "r"], ["arrow", 188, 102, 230, 110.4, "r"]]}],
+    ["So finish the line segment. Think: does it stop at F, or go on?", {"k": "own", "marks": [["line", 68, 78, 250, 114.4, "r"], ["ring", 295.0, 113.0, 26, 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M38.6,72.1 L337.4,131.9 L333.1,153.5 L34.3,93.7 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M38.6,72.1 L337.4,131.9 L333.1,153.5 L34.3,93.7 Z", "b"], ["line", 68, 78, 188, 102, "r"], ["arrow", 188, 102, 230, 110.4, "r"]]},
+    {"k": "own", "marks": [["line", 68, 78, 308, 126, "b"], ["dot", 68, 78, "b"], ["dot", 308, 126, "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the name of the line segment.",
+  "steps": [
+   "Find the 2 endpoints.",
+   "Read the letter at each endpoint.",
+   "So the name is line segment GH. HG is right too."
+  ],
+  "why": "We name a line segment with the letters of its 2 endpoints.",
+  "say": [
+   "I find the 2 endpoints.",
+   "I read their letters.",
+   "I write both letters."
+  ],
+  "answer": "It is line segment GH (or HG).",
+  "pic": {
+   "fp": "13i291d",
+   "make": [
+    ["Put 2 sticky dots on the desk. Call them G and H.", {"k": "own", "marks": [["fill", -10, -2, 320, 146, "w"], ["dot", 40, 100, "g"], ["dot", 260, 40, "g"], ["t", 40, 126, "G", "k", 30], ["t", 260, 66, "H", "k", 30]], "crop": [-10, -2, 320, 146]}],
+    ["Lay a straw from dot to dot. It stops at both dots.", {"k": "own", "marks": [["fill", -10, -2, 320, 146, "w"], ["line", 40, 100, 260, 40, "o"], ["dot", 40, 100, "g"], ["dot", 260, 40, "g"], ["t", 40, 126, "G", "k", 30], ["t", 260, 66, "H", "k", 30]], "crop": [-10, -2, 320, 146]}],
+    ["Touch both ends. Say the letter at each end.", {"k": "own", "marks": [["fill", -10, -2, 320, 146, "w"], ["line", 40, 100, 260, 40, "o"], ["dot", 40, 100, "g"], ["dot", 260, 40, "g"], ["t", 40, 126, "G", "k", 30], ["t", 260, 66, "H", "k", 30], ["ring", 25.0, 85.0, 30, 30], ["ring", 245.0, 25.0, 30, 30]], "crop": [-10, -2, 320, 146]}]
+   ],
+   "see": [
+    ["Look at the figure. It is a line segment.", {"k": "own", "crop": [-10, -2, 320, 146]}],
+    ["Find the 2 endpoints. Which letter is at each end?", {"k": "own", "marks": [["ring", 20.0, 87.0, 40, 50], ["ring", 240.0, 27.0, 40, 50]], "crop": [-10, -2, 320, 146]}],
+    ["So write the 2 letters of the endpoints after \"line segment\".", [{"k": "own", "marks": [["ring", 20.0, 87.0, 40, 50], ["ring", 240.0, 27.0, 40, 50]], "crop": [-10, -2, 320, 146], "h": 170}, {"k": "eq", "rows": ["line segment ? ?"], "size": 40}]]
+   ]
+  },
+  "fill": ["G", "H"]
+ },
+ "youdo-6": {
+  "goal": "We find: how many rays there are.",
+  "steps": [
+   "Find the endpoint O. Each ray starts at O.",
+   "Trace each ray from O to its arrow. Count each ray once.",
+   "So there are 3 rays."
+  ],
+  "why": "Rays can share the same endpoint. Each arrow is a different ray.",
+  "say": [
+   "Each ray starts at O.",
+   "Each ray has 1 arrow.",
+   "I count the arrows."
+  ],
+  "answer": "There are 3 rays.",
+  "pic": {
+   "fp": "eixgwk",
+   "make": [
+    ["Put a sticky dot O on the desk.", {"k": "own", "marks": [["fill", 0, 0, 360, 224, "w"], ["dot", 180, 170, "g"], ["t", 180, 200, "O", "k", 30]], "crop": [0, 0, 360, 224]}],
+    ["Look at the card. Lay a string from O for each ray.", {"k": "own", "marks": [["fill", 0, 0, 360, 224, "w"], ["line", 180, 170, 39, 118.7, "o"], ["line", 180, 170, 154, 22.3, "o"], ["line", 180, 170, 321, 118.7, "o"], ["dot", 180, 170, "g"], ["t", 180, 200, "O", "k", 30]], "crop": [0, 0, 360, 224]}],
+    ["Touch each string at O. Move your finger along it. Count the strings.", {"k": "own", "marks": [["fill", 0, 0, 360, 224, "w"], ["line", 180, 170, 39, 118.7, "o"], ["line", 180, 170, 154, 22.3, "o"], ["line", 180, 170, 321, 118.7, "o"], ["dot", 180, 170, "g"], ["t", 180, 200, "O", "k", 30], ["ring", 163.0, 153.0, 34, 34]], "crop": [0, 0, 360, 224]}]
+   ],
+   "see": [
+    ["Look at point O. Each ray starts at this endpoint.", {"k": "own", "marks": [["ring", 156.0, 153.0, 44, 62]], "crop": [0, 0, 360, 224]}],
+    ["Trace one ray from O to its arrow. Count: 1.", {"k": "own", "marks": [["line", 180, 170, 43, 120.2, "r"], ["t", 100, 122, "1", "r", 25]], "crop": [0, 0, 360, 224]}],
+    ["Trace the next ray from O to its arrow. Count: 2.", {"k": "own", "marks": [["line", 180, 170, 43, 120.2, "r"], ["t", 100, 122, "1", "r", 25], ["line", 180, 170, 155, 27, "g"], ["t", 140, 95, "2", "r", 25]], "crop": [0, 0, 360, 224]}],
+    ["So trace each ray that is left. Count on. Write how many rays.", {"k": "own", "marks": [["line", 180, 170, 43, 120.2, "r"], ["t", 100, 122, "1", "r", 25], ["line", 180, 170, 155, 27, "g"], ["t", 140, 95, "2", "r", 25], ["t", 262, 122, "?", "r", 25]], "crop": [0, 0, 360, 224]}]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-5": {
+  "goal": "We find: how many line segments are in the house.",
+  "steps": [
+   "Count the rectangle: 4 line segments.",
+   "Count the roof: 2 more line segments.",
+   "So 4 + 2 = 6. There are 6 line segments."
+  ],
+  "why": "The rectangle and the roof share 1 line segment. Count it only once.",
+  "say": [
+   "The rectangle has 4.",
+   "The roof has 2 more.",
+   "I count each one once."
+  ],
+  "answer": "There are 6 line segments.",
+  "pic": {
+   "fp": "k7v9ku",
+   "make": [
+    ["Make the rectangle with straws. How many straws do you use?", {"k": "own", "marks": [["fill", -10, 0, 280, 262, "w"], ["line", 50, 240, 210, 240, "o"], ["line", 210, 240, 210, 110, "o"], ["line", 210, 110, 50, 110, "o"], ["line", 50, 110, 50, 240, "o"], ["dot", 50, 240, "g"], ["dot", 210, 240, "g"], ["dot", 210, 110, "g"], ["dot", 50, 110, "g"]], "crop": [-10, 0, 280, 262]}],
+    ["You use 4 straws for the rectangle.", {"k": "own", "marks": [["fill", -10, 0, 280, 262, "w"], ["line", 50, 240, 210, 240, "o"], ["line", 210, 240, 210, 110, "o"], ["line", 210, 110, 50, 110, "o"], ["line", 50, 110, 50, 240, "o"], ["dot", 50, 240, "g"], ["dot", 210, 240, "g"], ["dot", 210, 110, "g"], ["dot", 50, 110, "g"], ["t", 130, 225, "1", "r", 25], ["t", 194, 175, "2", "r", 25], ["t", 130, 126, "3", "r", 25], ["t", 66, 175, "4", "r", 25]], "crop": [-10, 0, 280, 262]}],
+    ["Put straws on top for the roof. Count on from 4.", {"k": "own", "marks": [["fill", -10, 0, 280, 262, "w"], ["line", 50, 240, 210, 240, "o"], ["line", 210, 240, 210, 110, "o"], ["line", 210, 110, 50, 110, "o"], ["line", 50, 110, 50, 240, "o"], ["line", 50, 110, 130, 20, "g"], ["line", 130, 20, 210, 110, "g"], ["dot", 50, 240, "g"], ["dot", 210, 240, "g"], ["dot", 210, 110, "g"], ["dot", 50, 110, "g"], ["dot", 130, 20, "g"], ["t", 130, 225, "1", "r", 25], ["t", 194, 175, "2", "r", 25], ["t", 130, 126, "3", "r", 25], ["t", 66, 175, "4", "r", 25], ["t", 76, 52, "?", "r", 25], ["t", 184, 52, "?", "r", 25]], "crop": [-10, 0, 280, 262]}]
+   ],
+   "see": [
+    ["Look at the house. A line segment goes straight from dot to dot.", {"k": "own", "crop": [-10, 0, 280, 262]}],
+    ["Trace the rectangle. How many line segments does it have?", {"k": "own", "marks": [["line", 50, 240, 210, 240, "r"], ["line", 210, 240, 210, 110, "r"], ["line", 210, 110, 50, 110, "r"], ["line", 50, 110, 50, 240, "r"]], "crop": [-10, 0, 280, 262]}],
+    ["The rectangle has 4 line segments.", {"k": "own", "marks": [["line", 50, 240, 210, 240, "r"], ["line", 210, 240, 210, 110, "r"], ["line", 210, 110, 50, 110, "r"], ["line", 50, 110, 50, 240, "r"], ["t", 130, 225, "1", "r", 25], ["t", 194, 175, "2", "r", 25], ["t", 130, 126, "3", "r", 25], ["t", 66, 175, "4", "r", 25]], "crop": [-10, 0, 280, 262]}],
+    ["Now trace the roof. How many more line segments are there?", {"k": "own", "marks": [["line", 50, 240, 210, 240, "r"], ["line", 210, 240, 210, 110, "r"], ["line", 210, 110, 50, 110, "r"], ["line", 50, 110, 50, 240, "r"], ["t", 130, 225, "1", "r", 25], ["t", 194, 175, "2", "r", 25], ["t", 130, 126, "3", "r", 25], ["t", 66, 175, "4", "r", 25], ["line", 50, 110, 130, 20, "g"], ["line", 130, 20, 210, 110, "g"]], "crop": [-10, 0, 280, 262]}],
+    ["So count on from 4. Count each one once. Write how many in all.", {"k": "own", "marks": [["line", 50, 240, 210, 240, "r"], ["line", 210, 240, 210, 110, "r"], ["line", 210, 110, 50, 110, "r"], ["line", 50, 110, 50, 240, "r"], ["t", 130, 225, "1", "r", 25], ["t", 194, 175, "2", "r", 25], ["t", 130, 126, "3", "r", 25], ["t", 66, 175, "4", "r", 25], ["line", 50, 110, 130, 20, "g"], ["line", 130, 20, 210, 110, "g"], ["t", 76, 52, "?", "r", 25], ["t", 184, 52, "?", "r", 25]], "crop": [-10, 0, 280, 262]}]
+   ]
+  },
+  "fill": ["5", "6"]
+ },
+ "youdo-7": {
+  "goal": "We find: how to draw ray MN and line segment NP.",
+  "steps": [
+   "Ray: put the ruler on M and N. Start at M and draw past N.",
+   "Line segment: put the ruler on N and P. Start at N.",
+   "So put 1 arrow on the ray past N. Stop the line segment at P, with no arrows."
+  ],
+  "why": "A ray goes on one way. A line segment stops at both ends.",
+  "say": [
+   "The ray starts at M.",
+   "The ray goes on past N.",
+   "The line segment stops at P."
+  ],
+  "answer": "Ray MN has an arrow past N. Line segment NP has no arrows.",
+  "pic": {
+   "fp": "1wvput3",
+   "make": [
+    ["Put sticky dots M, N and P on paper.", {"k": "own", "marks": [["fill", -14, 0, 390, 194, "w"], ["dot", 20, 126, "g"], ["dot", 164, 78, "g"], ["dot", 308, 126, "g"], ["t", 20, 102, "M", "k", 28], ["t", 164, 52, "N", "k", 28], ["t", 308, 102, "P", "k", 28]], "crop": [-14, 0, 390, 194]}],
+    ["Ray: hold a string at M. Pull it through N and past N.", {"k": "own", "marks": [["fill", -14, 0, 390, 194, "w"], ["line", 20, 126, 239.9, 52.7, "o"], ["dot", 20, 126, "g"], ["dot", 164, 78, "g"], ["dot", 308, 126, "g"], ["t", 20, 102, "M", "k", 28], ["t", 164, 52, "N", "k", 28], ["t", 308, 102, "P", "k", 28]], "crop": [-14, 0, 390, 194]}],
+    ["Line segment: lay a new string from N to P. Where does it stop?", {"k": "own", "marks": [["fill", -14, 0, 390, 194, "w"], ["line", 20, 126, 239.9, 52.7, "o"], ["line", 164, 78, 270, 113.3, "g"], ["dot", 20, 126, "g"], ["dot", 164, 78, "g"], ["dot", 308, 126, "g"], ["t", 20, 102, "M", "k", 28], ["t", 164, 52, "N", "k", 28], ["t", 308, 102, "P", "k", 28], ["ring", 295.0, 113.0, 26, 26]], "crop": [-14, 0, 390, 194]}]
+   ],
+   "see": [
+    ["Find M, N and P. The ray starts at M.", {"k": "own", "marks": [["ring", 5.0, 111.0, 30, 30], ["t", 24, 152, "start", "r", 25]], "crop": [-14, 0, 390, 194]}],
+    ["Put the ruler on M and N. Draw from M to N. Does a ray stop at N?", {"k": "own", "marks": [["path", "M6.7,130.4 L177.3,73.6 L184.2,94.4 L13.7,151.3 Z", "b"], ["line", 20, 126, 164, 78, "r"]], "crop": [-14, 0, 390, 194]}],
+    ["No. A ray goes on one way. Draw past N.", {"k": "own", "marks": [["path", "M6.7,130.4 L177.3,73.6 L184.2,94.4 L13.7,151.3 Z", "b"], ["line", 20, 126, 239.9, 52.7, "r"]], "crop": [-14, 0, 390, 194]}],
+    ["Now the line segment. Put the ruler on N and P. Start to draw at N.", {"k": "own", "marks": [["line", 20, 126, 239.9, 52.7, "r"], ["path", "M150.7,73.6 L321.3,130.4 L314.3,151.3 L143.8,94.4 Z", "b"], ["line", 164, 78, 270, 113.3, "g"]], "crop": [-14, 0, 390, 194]}],
+    ["So finish both. Think: which end goes on, and which end stops?", {"k": "own", "marks": [["line", 20, 126, 239.9, 52.7, "r"], ["line", 164, 78, 270, 113.3, "g"], ["t", 257.0, 47.0, "?", "r", 25], ["ring", 295.0, 113.0, 26, 26]], "crop": [-14, 0, 390, 194]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M6.7,130.4 L177.3,73.6 L184.2,94.4 L13.7,151.3 Z", "b"], ["line", 20, 126, 239.9, 52.7, "r"]], "crop": [-14, 0, 390, 194]},
+    {"k": "own", "marks": [["line", 20, 126, 239.9, 52.7, "r"], ["path", "M150.7,73.6 L321.3,130.4 L314.3,151.3 L143.8,94.4 Z", "b"], ["line", 164, 78, 270, 113.3, "g"]], "crop": [-14, 0, 390, 194]},
+    {"k": "own", "marks": [["line", 20, 126, 239.9, 52.7, "r"], ["path", "M223.0,50.5 L239.9,52.7 L227.7,64.6", "r"], ["line", 164, 78, 308, 126, "g"]], "crop": [-14, 0, 390, 194]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: which one is the ray?",
+  "steps": [
+   "Look at A. It has 2 arrows. It is a line.",
+   "Look at B. It has 2 endpoints and no arrow. It is a line segment.",
+   "Look at C. It has 1 endpoint and 1 arrow.",
+   "So circle C. A ray has 1 endpoint and 1 arrow."
+  ],
+  "why": "A ray starts at 1 endpoint and goes on in 1 direction.",
+  "say": [
+   "A line has 2 arrows.",
+   "A line segment has 2 endpoints.",
+   "A ray has 1 of each."
+  ],
+  "answer": "C",
+  "keep": [{"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 2, 158, 36, 44], ["line", 90, 180, 290, 180, "b"]]}]
+ },
+ "exit-1": {
+  "goal": "We decide: how to draw line segment RS.",
+  "steps": [
+   "Find the 2 endpoints: R and S.",
+   "Put your ruler on R and S.",
+   "Start at R. Draw a straight line to S.",
+   "So line segment RS stops at R and at S. It has 2 endpoints and no arrows."
+  ],
+  "why": "A line segment is straight and stops at its 2 endpoints.",
+  "say": [
+   "R and S are the endpoints.",
+   "I use a ruler.",
+   "I stop at R and S."
+  ],
+  "answer": "A straight line from R to S, no arrows.",
+  "keep": [{"k": "own", "crop": [0, 0, 328, 175], "marks": [["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["path", "M40 133L290 70.5L297 98.5L47 161Z", "g"]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["path", "M40 133L290 70.5L297 98.5L47 161Z", "g"], ["line", 68, 126, 260, 78, "b"]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["line", 68, 126, 260, 78, "b"], ["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]]}]
+ }
+}

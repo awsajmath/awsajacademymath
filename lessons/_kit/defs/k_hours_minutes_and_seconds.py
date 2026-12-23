@@ -60,7 +60,7 @@ L = dict(
     wedo=[
         dict(prompt="Sleep at night. Circle the unit.", svg=act("sleep"), work=U3, a="hours"),
         dict(prompt="Brush your teeth. Circle the unit.", svg=act("teeth"), work=U3, a="minutes"),
-        dict(prompt="Tiny says: “1 hour is shorter than 1 minute.” Circle True or False.", wide=True, svg=None, work=TF, a="False"),
+        dict(prompt="Asma says: “1 hour is shorter than 1 minute.” Circle True or False.", wide=True, svg=None, work=TF, a="False"),
         dict(prompt="Who was faster? Circle the name.", wide=True,
              svg=table(["Name", "Time"], [["Ali", "9 seconds"], ["Sara", "12 seconds"]], cw=[170, 240], fs=36, rh=62),
              work=choices(["Ali", "Sara"]), a="Ali (9 seconds is less time)"),
@@ -78,7 +78,7 @@ L = dict(
              work=choices(["clap", "sleep", "jump", "school day"]), a="clap and jump"),
     ],
     exit=[
-        dict(wide=True, prompt="Wash your hands. Circle the unit.", svg=None, work=U3, a="seconds"),
+        dict(wide=True, prompt="Jump 1 time. Circle the unit.", svg=None, work=U3, a="seconds"),
         dict(wide=True, prompt="1 minute is 60 seconds. Circle True or False.", svg=None, work=TF, a="True"),
     ],
 )
@@ -108,7 +108,7 @@ L["guide"] = guide(
     stuck="Use a real timer. Forced choice: “very short or long?” before “seconds, minutes or hours?”",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Unit cards on every desk.",
     skip="Protect: very short = seconds, short = minutes, long = hours. Leave the race tables and True or False items until the units are secure.",
-    exits=["seconds: picks a sensible unit (washing hands).", "True: knows 1 minute is 60 seconds."],
+    exits=["seconds: picks a sensible unit (a jump).", "True: knows 1 minute is 60 seconds."],
     show="Show a picture of a short book. “Read it in seconds? Too short. Hours? Too long. So minutes.”",
     stems="“We measure ___ in ___.” “A ___ is shorter than a ___.” “___ was fastest.”",
     support="A timer, a clock, activity picture cards, 3 unit cards.",
@@ -141,7 +141,7 @@ attach(L, {
           "Frame: “We measure sleep in hours.”", "Show a sky picture: night.", "Circling seconds. Response: “Is sleep very short?”", tools=[dict(CK("8:00"), label="Clock: bedtime")]),
         N("In this problem we find the unit for brushing teeth.", "Brushing teeth takes a short time: about 2 minutes.", ["Think: brush your teeth.", "Short.", "Circle minutes."],
           "Frame: “We measure brushing teeth in minutes.”", "Act it out for 1 minute.", "Circling hours. Response: “Is it a whole morning?”", tools=[TM]),
-        N("In this problem we check Tiny’s idea.", "An hour is longer than a minute, so Tiny is wrong.", ["Think: 1 hour is long.", "1 minute is short.", "Circle False."],
+        N("In this problem we check Asma’s idea.", "An hour is longer than a minute, so Asma is wrong.", ["Think: 1 hour is long.", "1 minute is short.", "Circle False."],
           "Frame: “1 hour is longer than 1 minute.”", "Use the unit cards in order.", "Circling True. Response: “Which is a whole morning?”", tools=[TM60, dict(CK("8:00"), to="9:00")]),
         N("In this problem we find the faster child.", "9 seconds is less time than 12 seconds, so Ali was faster.", ["Read the times.", "9 is less than 12.", "Circle Ali."],
           "Frame: “Ali was faster.”", "Count 9 claps and 12 claps.", "Circling Sara (bigger number). Response: “Fast means less time.”", tools=[RACE([("Ali", 9), ("Sara", 12)]), NT(0, 12)]),
@@ -164,7 +164,7 @@ attach(L, {
           tell="“There can be more than 1 answer.”", tools=[TM20]),
     ],
     "exit": [
-        N("In this problem we pick a unit.", "Washing hands is very short: about 20 seconds. So we use seconds.", ["Think: wash your hands.", "Very short.", "Circle seconds."],
+        N("In this problem we pick a unit.", "A jump is very quick: about 1 second. So we use seconds.", ["Think: jump 1 time.", "Very short.", "Circle seconds."],
           "Read the question aloud.", "Read aloud; no prompting.", "Circling hours. Note it.", reveals="Picks a sensible unit.", tools=[TM20]),
         N("In this problem we check a fact.", "60 seconds make 1 minute, so True.", ["Think: 60 seconds.", "Circle True."],
           "Read the question aloud.", "Read aloud.", "Circling False. Note it.", reveals="Knows 1 minute = 60 seconds.", tools=[TM60, CK("3:01")]),
@@ -220,7 +220,7 @@ _support(L, {
     "wedo": [UNIT("sleep", "Show a night picture: we sleep from bedtime until morning.", "hours", [dict(CK("8:00"), label="Clock: bedtime")]),
              UNIT("brushing teeth", "Pretend to brush your teeth while a 1 minute timer runs.", "minutes", [TM60]),
              S(["Put the unit cards in order: second, minute, hour.", "Point to hour: it is at the long end."], ["Draw a short line (minute) and a long line (hour).", "Is the hour line shorter? No: False."],
-               "“1 hour is longer than 1 minute, so Tiny is wrong.”", [TM60, dict(CK("8:00"), to="9:00")]),
+               "“1 hour is longer than 1 minute, so Asma is wrong.”", [TM60, dict(CK("8:00"), to="9:00")]),
              RACEC(["Ali", "Sara"], [9, 12], "Faster")],
     "youdo": [UNIT("a blink", "Blink together. Count: 1.", "seconds", [TM20]),
               UNIT("a school day", "Look at the class timetable: a school day is a whole morning and more.", "hours", [dict(CK("7:00"), label="Clock: school starts")]),
@@ -232,7 +232,7 @@ _support(L, {
               RACEC(["Ali", "Sara", "Omar"], [24, 9, 12], "Fastest"),
               S(["Act each card: clap, sleep, jump, school day.", "Sort the cards onto the seconds, minutes and hours cards."], ["Put a tick on each very short card.", "Clap and jump are ticked: seconds."],
                 "“Very short things take seconds.”", [TM20])],
-    "exit": [UNIT("washing hands", "Wash your hands while we count: about 20.", "seconds", [TM20]),
+    "exit": [UNIT("jump", "Jump 1 time. Count: 1.", "seconds", [TM20]),
              S(["Run a 1 minute timer.", "Count 60 claps slowly with the class while it runs."], ["Show a clock: the long red hand goes round once in 1 minute? No: the second hand does.", "60 seconds make 1 minute."],
                "“60 seconds make 1 minute.”", [TM60])],
 })
@@ -338,7 +338,7 @@ set_support_tools(L, {
         ({"k": "timer", "label": "Timer"}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
     ],
     "exit": [
-        ({"k": "numcards", "from": 2, "to": 21}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "numcards", "from": 0, "to": 4}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
         ({"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "dotcards", "n": 6, "layout": "line"}),
     ],
 })
@@ -366,7 +366,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='word', prompt='Show the seconds card, the minutes card or the hours card.', choices=['seconds', 'minutes', 'hours'], answer='hours', correct_when='Shows hours: hours', tool={'k': 'sorter', 'items': ['clap', 'blink', 'brush teeth', 'eat lunch', 'sleep', 'school day'], 'groups': ['seconds', 'minutes', 'hours']}),
         dict(mode='hold_up', card='word', prompt='Show the seconds card, the minutes card or the hours card.', choices=['seconds', 'minutes', 'hours'], answer='minutes', correct_when='Shows minutes: minutes', tool={'k': 'sorter', 'items': ['clap', 'blink', 'brush teeth', 'eat lunch', 'sleep', 'school day'], 'groups': ['seconds', 'minutes', 'hours']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False', tool={'k': 'timer', 'label': 'Timer: 1 minute'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Asma right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False', tool={'k': 'timer', 'label': 'Timer: 1 minute'}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to Ali (9 seconds is less time)', tool={'k': 'datatable', 'cols': ['Name', 'Seconds'], 'rows': ['Ali', 'Sara'], 'data': [[9], [12]], 'title': 'Race times'}),
     ],
     "youdo": [

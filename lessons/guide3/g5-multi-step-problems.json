@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "How far does Sam walk in all?",
+   "ask": "How far does Saad walk in all?",
    "look_for": {
     "right": "1 2/4 + 3/4 = 1 5/4 = 2 1/4 km",
     "mistake": "Guesses without looking at the picture."

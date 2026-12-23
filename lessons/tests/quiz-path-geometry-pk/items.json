@@ -32,8 +32,8 @@
      "key": "quiz-path-geometry-pk/w01-key.pdf",
      "html": "quiz-path-geometry-pk/w01.html",
      "key_html": "quiz-path-geometry-pk/w01-key.html",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -42,26 +42,24 @@
        "slug": "pk-identify-and-name-circles-and-triangles",
        "id": "PK_Identify_and_name_circles_and_triangles",
        "title": "Identify and name circles and triangles"
+      },
+      {
+       "slug": "pk-compare-circles-and-triangles",
+       "id": "PK_Compare_circles_and_triangles",
+       "title": "Compare circles and triangles"
+      },
+      {
+       "slug": "pk-identify-and-name-shapes-with-4-sides",
+       "id": "PK_Identify_and_name_shapes_with_4_sides",
+       "title": "Identify and name shapes with 4 sides"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 11,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-pk W01",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W01",
-        "rule": "count",
-        "msg": "3 questions (pathway: 6)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-geometry-pk W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -93,12 +91,42 @@
        {
         "level": "WARN",
         "where": "quiz-path-geometry-pk W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W01 6",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -110,14 +138,13 @@
         "K.G.A.2"
        ],
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -204,22 +231,22 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.2"
+        "K.G.B.4"
        ],
-       "prompt": "Trace the circle.",
-       "form_prompt": "Trace the circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Is this a triangle? Say how you know.",
+       "form_prompt": "Is this a triangle? Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the circle traced",
+       "answer": "1",
        "accept": [
-        "the circle traced"
+        "1"
        ],
-       "paper_answer": "the circle traced",
-       "answer_full": "the circle traced",
+       "paper_answer": "yes: “It has 3 straight sides and 3 corners.”",
+       "answer_full": "yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)",
        "points": 1,
-       "help": "Trace the circle.",
-       "read_aloud": "Trace the circle.",
+       "help": "Is this a triangle? Say how you know.",
+       "read_aloud": "Is this a triangle? Say how you know.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -230,13 +257,158 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Identify_and_name_circles_and_triangles",
-        "title": "Identify and name circles and triangles",
-        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
-        "slug": "pk-identify-and-name-circles-and-triangles",
+        "id": "PK_Compare_circles_and_triangles",
+        "title": "Compare circles and triangles",
+        "url": "/lessons/pk-compare-circles-and-triangles/",
+        "slug": "pk-compare-circles-and-triangles",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "trace"
+        "problem": "Exit ticket 1",
+        "helper": "shp"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.B.4"
+       ],
+       "prompt": "Circle the shape that is different.",
+       "form_prompt": "Circle the shape that is different. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the circle",
+       "answer_full": "the circle (3rd)",
+       "points": 1,
+       "help": "Circle the shape that is different.",
+       "read_aloud": "Circle the shape that is different.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "PK_Compare_circles_and_triangles",
+        "title": "Compare circles and triangles",
+        "url": "/lessons/pk-compare-circles-and-triangles/",
+        "slug": "pk-compare-circles-and-triangles",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "boxshapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the rectangle.",
+       "form_prompt": "Which shape is the rectangle? Type A, B or C.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "paper_answer": "the tall rectangle",
+       "answer_full": "the tall rectangle (on the right)",
+       "points": 1,
+       "help": "Circle the rectangle.",
+       "read_aloud": "Circle the rectangle.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "slug": "pk-identify-and-name-shapes-with-4-sides",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the square.",
+       "form_prompt": "Circle the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square",
+       "answer_full": "the square (in the middle)",
+       "points": 1,
+       "help": "Circle the square.",
+       "read_aloud": "Circle the square.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "slug": "pk-identify-and-name-shapes-with-4-sides",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "opts"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -265,24 +437,24 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "pk-describe-position",
-       "id": "PK_Describe_position",
-       "title": "Describe position"
-      },
-      {
-       "slug": "pk-identify-and-name-shapes-with-4-sides",
-       "id": "PK_Identify_and_name_shapes_with_4_sides",
-       "title": "Identify and name shapes with 4 sides"
-      },
-      {
        "slug": "pk-recognise-and-name-3-d-shapes",
        "id": "PK_Recognise_and_name_3_D_shapes",
        "title": "Recognize and name 3-D shapes"
+      },
+      {
+       "slug": "pk-find-2-d-shapes-within-3-d-shapes",
+       "id": "PK_Find_2_D_shapes_within_3_D_shapes",
+       "title": "Find 2-D shapes within 3-D shapes"
+      },
+      {
+       "slug": "pk-describe-position",
+       "id": "PK_Describe_position",
+       "title": "Describe position"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 12,
+      "warn": 11,
       "findings": [
        {
         "level": "WARN",
@@ -340,12 +512,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-geometry-pk W02 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -364,199 +530,6 @@
       {
        "id": "quiz-path-geometry-pk-w02-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-       "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
-       ],
-       "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-       "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
-       "points": 1,
-       "help": "Where is teddy? Say: Teddy is the.",
-       "read_aloud": "Where is teddy? Say: Teddy is the.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "PK_Describe_position",
-        "title": "Describe position",
-        "url": "/lessons/pk-describe-position/",
-        "slug": "pk-describe-position",
-        "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "pos"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-pk-w02-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "prompt": "Circle the cat on the table.",
-       "form_prompt": "Circle the cat on the table. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "bottom",
-       "accept": [
-        "bottom"
-       ],
-       "paper_answer": "the bottom picture",
-       "answer_full": "the bottom picture (the cat on the table)",
-       "points": 1,
-       "help": "Circle the cat on the table.",
-       "read_aloud": "Circle the cat on the table.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "PK_Describe_position",
-        "title": "Describe position",
-        "url": "/lessons/pk-describe-position/",
-        "slug": "pk-describe-position",
-        "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-pk-w02-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2"
-       ],
-       "prompt": "Circle the shapes with 4 sides.",
-       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the square and the rectangle; the child counts 4 sides on the rectangle",
-       "answer_full": "the square and the rectangle; the child counts 4 sides on the rectangle",
-       "points": 1,
-       "help": "Circle the shapes with 4 sides.",
-       "read_aloud": "Circle the shapes with 4 sides.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Identify_and_name_shapes_with_4_sides",
-        "title": "Identify and name shapes with 4 sides",
-        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
-        "slug": "pk-identify-and-name-shapes-with-4-sides",
-        "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-pk-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2"
-       ],
-       "prompt": "Circle the square.",
-       "form_prompt": "Circle the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the square",
-       "answer_full": "the square (in the middle)",
-       "points": 1,
-       "help": "Circle the square.",
-       "read_aloud": "Circle the square.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Identify_and_name_shapes_with_4_sides",
-        "title": "Identify and name shapes with 4 sides",
-        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
-        "slug": "pk-identify-and-name-shapes-with-4-sides",
-        "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "opts"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-pk-w02-5",
-       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -584,7 +557,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-4"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
@@ -604,8 +577,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w02-6",
-       "n": 6,
+       "id": "quiz-path-geometry-pk-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -633,7 +606,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-5"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
@@ -643,6 +616,215 @@
         "week": "Week 2",
         "problem": "You Do 2",
         "helper": "row_fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.3",
+        "K.G.B.4"
+       ],
+       "prompt": "Circle the shape of a cube face.",
+       "form_prompt": "Circle the shape of a cube face. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square",
+       "answer_full": "the square",
+       "points": 1,
+       "help": "Circle the shape of a cube face.",
+       "read_aloud": "Circle the shape of a cube face.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "PK_Find_2_D_shapes_within_3_D_shapes",
+        "title": "Find 2-D shapes within 3-D shapes",
+        "url": "/lessons/pk-find-2-d-shapes-within-3-d-shapes/",
+        "slug": "pk-find-2-d-shapes-within-3-d-shapes",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.3",
+        "K.G.B.4"
+       ],
+       "prompt": "Match each shape to its print.",
+       "form_prompt": "Match each shape to its print. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "cube to square, cylinder to circle, rectangular prism to rectangle",
+       "answer_full": "cube to square, cylinder to circle, rectangular prism to rectangle",
+       "points": 1,
+       "help": "Match each shape to its print.",
+       "read_aloud": "Match each shape to its print.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "PK_Find_2_D_shapes_within_3_D_shapes",
+        "title": "Find 2-D shapes within 3-D shapes",
+        "url": "/lessons/pk-find-2-d-shapes-within-3-d-shapes/",
+        "slug": "pk-find-2-d-shapes-within-3-d-shapes",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "match_cols"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
+       "form_prompt": "Where is teddy? Say: Teddy is (a) ___ the (b) ___. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "under; chair",
+       "accept": [
+        "under; chair",
+        "under, chair",
+        "below; chair",
+        "below, chair",
+        "underneath; chair",
+        "underneath, chair",
+        "beneath; chair",
+        "beneath, chair",
+        "under; bed",
+        "under, bed",
+        "below; bed",
+        "below, bed",
+        "underneath; bed",
+        "underneath, bed",
+        "beneath; bed",
+        "beneath, bed"
+       ],
+       "paper_answer": "“Teddy is under the chair.”",
+       "answer_full": "“Teddy is under the chair.”",
+       "points": 1,
+       "help": "Where is teddy? Say: Teddy is blank the blank.",
+       "read_aloud": "Where is teddy? Say: Teddy is blank the blank.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "PK_Describe_position",
+        "title": "Describe position",
+        "url": "/lessons/pk-describe-position/",
+        "slug": "pk-describe-position",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": "pos"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the cat on the table.",
+       "form_prompt": "Circle the cat on the table. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom picture",
+       "answer_full": "the bottom picture (the cat on the table)",
+       "points": 1,
+       "help": "Circle the cat on the table.",
+       "read_aloud": "Circle the cat on the table.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "PK_Describe_position",
+        "title": "Describe position",
+        "url": "/lessons/pk-describe-position/",
+        "slug": "pk-describe-position",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -665,7 +847,7 @@
      "html": "quiz-path-geometry-pk/w03.html",
      "key_html": "quiz-path-geometry-pk/w03-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 12,
      "merged_weeks": [
       4
      ],
@@ -673,14 +855,19 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "pk-rotate-shapes",
+       "id": "PK_Rotate_shapes",
+       "title": "Rotate shapes"
+      },
+      {
+       "slug": "pk-manipulate-shapes",
+       "id": "PK_Manipulate_shapes",
+       "title": "Manipulate shapes"
+      },
+      {
        "slug": "pk-compose-shapes",
        "id": "PK_Compose_shapes",
        "title": "Compose shapes"
-      },
-      {
-       "slug": "pk-decompose-shapes",
-       "id": "PK_Decompose_shapes",
-       "title": "Decompose shapes"
       },
       {
        "slug": "pk-describe-positions",
@@ -690,19 +877,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 12,
+      "warn": 13,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-pk W03 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-path-geometry-pk W03",
+        "rule": "count",
+        "msg": "8 questions (pathway: 6)"
        },
        {
         "level": "WARN",
         "where": "quiz-path-geometry-pk W03 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -712,33 +899,15 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-pk W03 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-geometry-pk W03 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-pk W03 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-geometry-pk W03 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W03 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -761,6 +930,30 @@
        {
         "level": "WARN",
         "where": "quiz-path-geometry-pk W03 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 7",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 8",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 8",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
@@ -772,6 +965,198 @@
       {
        "id": "quiz-path-geometry-pk-w03-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the 3 triangles.",
+       "form_prompt": "Circle the 3 triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 3 triangles",
+       "answer_full": "the 3 triangles (one points down, one points to the side, one points up)",
+       "points": 1,
+       "help": "Circle the 3 triangles.",
+       "read_aloud": "Circle the 3 triangles.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "PK_Rotate_shapes",
+        "title": "Rotate shapes",
+        "url": "/lessons/pk-rotate-shapes/",
+        "slug": "pk-rotate-shapes",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "grid2"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the same shape. It is turned.",
+       "form_prompt": "Circle the same shape. It is turned. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tall rectangle",
+       "answer_full": "the tall rectangle (in the middle)",
+       "points": 1,
+       "help": "Circle the same shape. It is turned.",
+       "read_aloud": "Circle the same shape. It is turned.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "PK_Rotate_shapes",
+        "title": "Rotate shapes",
+        "url": "/lessons/pk-rotate-shapes/",
+        "slug": "pk-rotate-shapes",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle the slot for the square.",
+       "form_prompt": "Circle the slot for the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square slot",
+       "answer_full": "the square slot (on the right)",
+       "points": 1,
+       "help": "Circle the slot for the square.",
+       "read_aloud": "Circle the slot for the square.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "PK_Manipulate_shapes",
+        "title": "Manipulate shapes",
+        "url": "/lessons/pk-manipulate-shapes/",
+        "slug": "pk-manipulate-shapes",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "postbox"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle the 2 shapes that make the house.",
+       "form_prompt": "Circle the 2 shapes that make the house. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square and the triangle",
+       "answer_full": "the square and the triangle",
+       "points": 1,
+       "help": "Circle the 2 shapes that make the house.",
+       "read_aloud": "Circle the 2 shapes that make the house.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "PK_Manipulate_shapes",
+        "title": "Manipulate shapes",
+        "url": "/lessons/pk-manipulate-shapes/",
+        "slug": "pk-manipulate-shapes",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-pk-w03-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -798,7 +1183,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-pk/w03.html",
-        "cell": "youdo-0"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "PK_Compose_shapes",
@@ -818,8 +1203,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w03-2",
-       "n": 2,
+       "id": "quiz-path-geometry-pk-w03-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -846,7 +1231,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-pk/w03.html",
-        "cell": "youdo-1"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "PK_Compose_shapes",
@@ -866,104 +1251,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w03-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.B.6"
-       ],
-       "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "the 2 triangles",
-       "accept": [
-        "the 2 triangles"
-       ],
-       "paper_answer": "the 2 triangles",
-       "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
-       "points": 1,
-       "help": "Cut the rectangle on the line. Circle the shapes you make.",
-       "read_aloud": "Cut the rectangle on the line. Circle the shapes you make.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-pk/w03.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Decompose_shapes",
-        "title": "Decompose shapes",
-        "url": "/lessons/pk-decompose-shapes/",
-        "slug": "pk-decompose-shapes",
-        "week": "Week 3",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-pk-w03-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.B.6"
-       ],
-       "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "the 2 triangles",
-       "accept": [
-        "the 2 triangles"
-       ],
-       "paper_answer": "the 2 triangles",
-       "answer_full": "the 2 triangles (on the left)",
-       "points": 1,
-       "help": "Cut on the line. Circle the shapes you make.",
-       "read_aloud": "Cut on the line. Circle the shapes you make.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-pk/w03.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Decompose_shapes",
-        "title": "Decompose shapes",
-        "url": "/lessons/pk-decompose-shapes/",
-        "slug": "pk-decompose-shapes",
-        "week": "Week 3",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-pk-w03-5",
-       "n": 5,
+       "id": "quiz-path-geometry-pk-w03-7",
+       "n": 7,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -990,7 +1279,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-pk/w03.html",
-        "cell": "youdo-4"
+        "cell": "youdo-6"
        },
        "source_lesson": {
         "id": "PK_Describe_positions",
@@ -1010,27 +1299,33 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w03-6",
-       "n": 6,
+       "id": "quiz-path-geometry-pk-w03-8",
+       "n": 8,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Circle the fruit under the bananas.",
-       "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the fruit just under the bananas.",
+       "form_prompt": "Circle the fruit just under the bananas. Which fruit is it? Type the name.",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "strawberries",
        "accept": [
-        "1"
+        "strawberries",
+        "strawberry",
+        "the strawberries",
+        "the strawberry",
+        "a strawberry",
+        "4 strawberries",
+        "red strawberries"
        ],
        "paper_answer": "the strawberries",
        "answer_full": "the strawberries (the middle shelf)",
        "points": 1,
-       "help": "Circle the fruit under the bananas.",
-       "read_aloud": "Circle the fruit under the bananas.",
+       "help": "Circle the fruit just under the bananas.",
+       "read_aloud": "Circle the fruit just under the bananas.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1038,7 +1333,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-pk/w03.html",
-        "cell": "youdo-5"
+        "cell": "youdo-7"
        },
        "source_lesson": {
         "id": "PK_Describe_positions",
@@ -1066,36 +1361,30 @@
  "strand_name": "Geometry",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "pk-create-simple-patterns",
-  "pk-compare-circles-and-triangles",
+  "pk-explore-simple-patterns",
   "pk-shapes-in-the-environment",
   "pk-combine-shapes-with-4-sides",
-  "pk-find-2-d-shapes-within-3-d-shapes",
   "pk-find-2-d-shapes-within-3-d-shapes-summer",
   "pk-use-3-d-shapes-for-tasks",
-  "pk-3-d-shapes-in-the-environment",
-  "pk-identify-more-complex-patterns",
-  "pk-patterns-in-the-environment",
-  "pk-select-shapes-for-a-purpose",
-  "pk-rotate-shapes",
-  "pk-manipulate-shapes",
   "pk-explain-shape-arrangements",
+  "pk-decompose-shapes",
   "pk-copy-2-d-shape-pictures",
-  "pk-create-own-pattern-rules",
-  "pk-explore-own-pattern-rules",
-  "pk-replicate-and-build-scenes-and-constructions",
   "pk-visualise-from-different-positions",
   "pk-give-instructions-to-build",
   "pk-explore-mapping",
   "pk-represent-maps-with-models",
   "pk-create-own-maps-from-familiar-places",
-  "pk-create-own-maps-and-plans-from-story-situations"
+  "pk-create-own-maps-and-plans-from-story-situations",
+  "pk-create-simple-patterns",
+  "pk-3-d-shapes-in-the-environment",
+  "pk-identify-more-complex-patterns",
+  "pk-patterns-in-the-environment",
+  "pk-select-shapes-for-a-purpose",
+  "pk-create-own-pattern-rules",
+  "pk-explore-own-pattern-rules",
+  "pk-replicate-and-build-scenes-and-constructions"
  ],
  "left_out": [
-  {
-   "lesson": "pk-explore-simple-patterns",
-   "why": "no problem that makes a quiz item"
-  },
   {
    "lesson": "pk-copy-and-continue-simple-patterns",
    "why": "no problem that makes a quiz item"

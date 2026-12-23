@@ -1,0 +1,432 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 10 = ?",
+  "steps": [
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 6 × 10 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60. 6 ones become 6 tens.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "6 × 10 = 60."
+  ],
+  "answer": "6 × 10 = 60."
+ },
+ "warm-1": {
+  "goal": "We find: 60 + 6 = ?",
+  "steps": [
+   "60 is 6 tens.",
+   "6 is 6 ones.",
+   "Put them together: 6 tens and 6 ones.",
+   "So 60 + 6 = 66."
+  ],
+  "why": "6 tens and 6 ones make 66.",
+  "say": [
+   "60 is 6 tens.",
+   "6 is 6 ones.",
+   "60 + 6 = 66."
+  ],
+  "answer": "60 + 6 = 66."
+ },
+ "warm-2": {
+  "goal": "We find: 67 rounded to the nearest 10.",
+  "steps": [
+   "67 is between 60 and 70.",
+   "Look at the ones digit: 7.",
+   "7 is 5 or more, so round up.",
+   "So 67 rounds to 70."
+  ],
+  "why": "67 is 3 away from 70 and 7 away from 60.",
+  "say": [
+   "67 is between 60 and 70.",
+   "7 ones. Round up.",
+   "67 rounds to 70."
+  ],
+  "answer": "67 rounds to 70."
+ },
+ "warm-3": {
+  "goal": "We find: 54 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s: 6, 12, 18, 24, 30.",
+   "Keep going: 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 54 ÷ 6 = 9."
+  ],
+  "why": "6 × 9 = 54, so 54 ÷ 6 = 9.",
+  "say": [
+   "Count up in 6s to 54.",
+   "That is 9 jumps.",
+   "54 ÷ 6 = 9."
+  ],
+  "answer": "54 ÷ 6 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: 10 × 7 = ?",
+  "steps": [
+   "10 groups of 7 is the same as 7 groups of 10.",
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "So 10 × 7 = 70."
+  ],
+  "why": "10 groups of 7 is 7 tens, which is 70.",
+  "say": [
+   "10 groups of 7.",
+   "Same as 7 groups of 10.",
+   "10 × 7 = 70."
+  ],
+  "answer": "10 × 7 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 1 × 7 = ?",
+  "steps": [
+   "1 × 7 is 1 group of 7.",
+   "Count in 7s, 1 time: 7.",
+   "So 1 × 7 = 7."
+  ],
+  "why": "1 jump of 7 lands on 7. × 1 keeps the number the same.",
+  "say": [
+   "1 group of 7.",
+   "1 × 7 = 7."
+  ],
+  "answer": "1 × 7 = 7."
+ },
+ "pre-2": {
+  "goal": "We find: 44 = ? + ?",
+  "steps": [
+   "44 has 4 tens and 4 ones.",
+   "4 tens = 40.",
+   "4 ones = 4.",
+   "So 44 = 40 + 4."
+  ],
+  "why": "The first 4 is 4 tens, 40. The second 4 is 4 ones.",
+  "say": [
+   "44 is 4 tens, 4 ones.",
+   "4 tens is 40.",
+   "44 = 40 + 4."
+  ],
+  "answer": "44 = 40 + 4."
+ },
+ "ido-0": {
+  "goal": "We find: 11 × 7 = ? (split each row into 10 and 1)",
+  "steps": [
+   "Each row of 11 is 10 and 1.",
+   "Red part: 10 × 7 = 70.",
+   "Blue part: 1 × 7 = 7.",
+   "70 + 7 = 77.",
+   "So 10 × 7 = 70, 1 × 7 = 7, 11 × 7 = 77."
+  ],
+  "why": "11 groups of 7 is 10 groups of 7 and 1 more 7: 70 + 7 = 77.",
+  "say": [
+   "11 is 10 and 1.",
+   "10 × 7 = 70.",
+   "1 × 7 = 7.",
+   "70 + 7 = 77."
+  ],
+  "answer": "10 × 7 = 70, 1 × 7 = 7, 11 × 7 = 77."
+ },
+ "ido-1": {
+  "goal": "We find: 33 ÷ 11 = ?",
+  "steps": [
+   "Make groups of 11.",
+   "Count in 11s: 11, 22, 33.",
+   "That is 3 groups.",
+   "So 33 ÷ 11 = 3."
+  ],
+  "why": "3 groups of 11 make 33: 3 × 11 = 33.",
+  "say": [
+   "Make groups of 11.",
+   "11, 22, 33.",
+   "33 ÷ 11 = 3."
+  ],
+  "answer": "33 ÷ 11 = 3."
+ },
+ "wedo-0": {
+  "goal": "We find: 11 × 5 = ?",
+  "steps": [
+   "Read the table: 10 × 5 = 50.",
+   "Read the table: 1 × 5 = 5.",
+   "11 × 5 is 10 × 5 and 1 × 5.",
+   "50 + 5 = 55.",
+   "So 11 × 5 = 55."
+  ],
+  "why": "11 groups of 5 is 10 groups of 5 and 1 more 5: 50 + 5.",
+  "say": [
+   "10 × 5 = 50.",
+   "1 × 5 = 5.",
+   "50 + 5 = 55.",
+   "11 × 5 = 55."
+  ],
+  "answer": "11 × 5 = 55."
+ },
+ "wedo-1": {
+  "goal": "We find: 11 × 12 = ? (split 11 into 10 + 1)",
+  "steps": [
+   "Split 11 into 10 and 1.",
+   "10 × 12 = 120.",
+   "1 × 12 = 12.",
+   "120 + 12 = 132.",
+   "So 10 × 12 = 120, 1 × 12 = 12, 11 × 12 = 132."
+  ],
+  "why": "11 groups of 12 is 10 groups of 12 and 1 more 12: 120 + 12.",
+  "say": [
+   "Split 11 into 10 and 1.",
+   "10 × 12 = 120.",
+   "1 × 12 = 12.",
+   "120 + 12 = 132."
+  ],
+  "answer": "10 × 12 = 120, 1 × 12 = 12, 11 × 12 = 132."
+ },
+ "wedo-2": {
+  "goal": "We find: 88 ÷ 11 = ? and 66 ÷ 11 = ?",
+  "steps": [
+   "Count up in 11s to 88: 11, 22, 33, 44, 55, 66, 77, 88.",
+   "That is 8 jumps.",
+   "Count up in 11s to 66: 6 jumps.",
+   "So 88 ÷ 11 = 8 and 66 ÷ 11 = 6."
+  ],
+  "why": "8 × 11 = 88 and 6 × 11 = 66.",
+  "say": [
+   "Count up in 11s.",
+   "To 88 is 8 jumps.",
+   "To 66 is 6 jumps."
+  ],
+  "answer": "88 ÷ 11 = 8 and 66 ÷ 11 = 6."
+ },
+ "wedo-3": {
+  "goal": "We decide: is it true that the 11s always have 2 digits the same?",
+  "steps": [
+   "99 and 110 each have 2 digits the same.",
+   "12 × 11 = 132, so 132 is in the 11s.",
+   "Look at the digits of 132: 1, 3 and 2.",
+   "\"Always\" means every number. Check if 132 fits.",
+   "So 132 does not fit. Fatima is wrong. Circle False."
+  ],
+  "why": "132 is in the 11s, but its 3 digits are all different.",
+  "say": [
+   "12 × 11 = 132.",
+   "1, 3 and 2 are all different.",
+   "Fatima is wrong."
+  ],
+  "answer": "Fatima is wrong, so we circle False.",
+  "pic": {
+   "fp": "1rlhzpq",
+   "make": [
+    ["Make a floor number line in 11s. Stand on 88. Look: 8 and 8.", {"k": "line", "lo": 88, "hi": 132, "step": 11, "lab": [88, 99, 110], "pts": [[88, "start", "r"]]}],
+    ["Jump 11 to 99. Then jump 11 to 110.", {"k": "line", "lo": 88, "hi": 132, "step": 11, "lab": [88, 99, 110], "jumps": [[88, 99, "+ 11"], [99, 110, "+ 11"]]}],
+    ["Jump 11 two more times. What are the next 2 numbers?", {"k": "line", "lo": 88, "hi": 132, "step": 11, "lab": [88, 99, 110], "jumps": [[88, 99, "+ 11"], [99, 110, "+ 11"], [110, 121, "+ 11"], [121, 132, "+ 11"]], "ask": [121, 132]}],
+    ["You land on 121, then 132.", {"k": "line", "lo": 88, "hi": 132, "step": 11, "lab": [88, 99, 110, 121, 132], "jumps": [[88, 99, "+ 11"], [99, 110, "+ 11"], [110, 121, "+ 11"], [121, 132, "+ 11"]]}],
+    ["Make 121 and 132 with digit cards. Look for 2 cards the same.", [{"k": "cards", "items": ["1", "2", "1"]}, {"k": "cards", "items": ["1", "3", "2"]}]]
+   ],
+   "see": [
+    ["Look at the 3 numbers. Fatima says the 11s always have 2 digits the same.", {"k": "own"}],
+    ["Look at 99 and 110. Are 2 digits the same in each number?", {"k": "own", "marks": [["ring", 9, 9, 100, 56], ["ring", 119, 9, 100, 56]]}],
+    ["Yes. 99 has 9 and 9. 110 has 1 and 1.", {"k": "own", "marks": [["line", 43, 61, 57, 61, "r"], ["line", 61, 61, 75, 61, "r"], ["line", 148, 61, 161, 61, "r"], ["line", 163, 61, 176, 61, "r"]]}],
+    ["Now look at 132. Is it in the 11s? Count 12 jumps of 11.", [{"k": "own", "h": 120, "marks": [["ring", 229, 9, 100, 56]]}, {"k": "line", "lo": 0, "hi": 132, "step": 11, "lab": [0, 55, 110], "jumps": [[0, 11, ""], [11, 22, ""], [22, 33, ""], [33, 44, ""], [44, 55, ""], [55, 66, ""], [66, 77, ""], [77, 88, ""], [88, 99, ""], [99, 110, ""], [110, 121, ""], [121, 132, ""]], "ask": [132]}]],
+    ["12 × 11 = 132. Yes, 132 is in the 11s.", [{"k": "own", "h": 120, "marks": [["ring", 229, 9, 100, 56]]}, {"k": "line", "lo": 0, "hi": 132, "step": 11, "lab": [0, 55, 110, 132], "jumps": [[0, 11, ""], [11, 22, ""], [22, 33, ""], [33, 44, ""], [44, 55, ""], [55, 66, ""], [66, 77, ""], [77, 88, ""], [88, 99, ""], [99, 110, ""], [110, 121, ""], [121, 132, ""]]}]],
+    ["Look at the digits of 132. Are 2 digits the same?", [{"k": "own", "h": 120, "marks": [["ring", 229, 9, 100, 56]]}, {"k": "cards", "items": ["1", "3", "2"]}]],
+    ["So does every number fit the word \"always\"? Circle True or False.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    6
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 11 × 3 = ? (use 10 and 1)",
+  "steps": [
+   "Split 11 into 10 and 1.",
+   "10 × 3 = 30.",
+   "1 × 3 = 3.",
+   "30 + 3 = 33.",
+   "So 10 × 3 = 30, 1 × 3 = 3, 11 × 3 = 33."
+  ],
+  "why": "11 groups of 3 is 10 groups of 3 and 1 more 3: 30 + 3.",
+  "say": [
+   "Split 11 into 10 and 1.",
+   "10 × 3 = 30.",
+   "1 × 3 = 3.",
+   "30 + 3 = 33."
+  ],
+  "answer": "10 × 3 = 30, 1 × 3 = 3, 11 × 3 = 33."
+ },
+ "youdo-1": {
+  "goal": "We find: 6 × 11 = ? and 2 × 11 = ?",
+  "steps": [
+   "Count in 11s, 6 times: 11, 22, 33, 44, 55, 66.",
+   "Count in 11s, 2 times: 11, 22.",
+   "So 6 × 11 = 66 and 2 × 11 = 22."
+  ],
+  "why": "6 jumps of 11 land on 66. 2 jumps of 11 land on 22.",
+  "say": [
+   "Count in 11s.",
+   "6 × 11 = 66.",
+   "2 × 11 = 22."
+  ],
+  "answer": "6 × 11 = 66 and 2 × 11 = 22."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing multiples of 11.",
+  "steps": [
+   "Each jump adds 11: 1 ten and 1 one.",
+   "11 + 11 = 22. Check: 22 + 11 = 33.",
+   "33 + 11 = 44. Check: 44 + 11 = 55.",
+   "55 + 11 = 66.",
+   "So the missing numbers are 22, 44 and 66."
+  ],
+  "why": "Each number is 11 more: 11, 22, 33, 44, 55, 66.",
+  "say": [
+   "Each jump adds 11.",
+   "11 + 11 = 22.",
+   "33 + 11 = 44.",
+   "55 + 11 = 66."
+  ],
+  "answer": "The missing numbers are 22, 44 and 66.",
+  "pic": {
+   "fp": "1nv1nz1",
+   "make": [
+    ["Put 11 cubes in a cup: 10 cubes and 1 more.", {"k": "grp", "n": 1, "each": 11, "as": "cube", "names": ["11"]}],
+    ["Put more cups of 11 in a line. Count on 11 for each cup.", {"k": "grp", "n": 6, "as": "txt", "each": 1, "t": "11", "names": ["11", "?", "33", "?", "55", "?"]}],
+    ["Try it with counters. Make 33. Get 1 ten and 1 one to add. What will the total be?", {"k": "gk", "p": [["row", ["col", ["t", "33"], ["pvc", [10, 1], [3, 3]]], ["col", ["t", "add 11"], ["pvc", [10, 1], [1, 1]]]]]}]
+   ],
+   "see": [
+    ["Look at the track. We know 11, 33 and 55. 3 boxes are empty.", {"k": "own", "marks": [["ring", 95, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}],
+    ["Draw a number line. Start at 0. Each jump is 11.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[0, 11, "+ 11"]]}]],
+    ["Jump on from 11. Then jump on from 33 and 55.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[11, 22, "+ 11"], [33, 44, "+ 11"], [55, 66, "+ 11"]]}]],
+    ["To add 11, add 10, then add 1.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60]]}, {"k": "open", "stops": ["11", "21", "?"], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 1"]], "at": [0, 10, 11]}]],
+    ["So add 11 to the number before each empty box. Write the 3 numbers.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 120}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[0, 11, "+ 11"]]}],
+    [{"k": "own", "marks": [["t", 136.0, 37.0, "22", "b", 36], ["ring", 95, 7, 82, 60]], "h": 120}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [44, 66], "jumps": [[11, 22, "+ 11"]]}],
+    [{"k": "own", "marks": [["t", 136.0, 37.0, "22", "b", 36], ["t", 312.0, 37.0, "44", "b", 36], ["ring", 271, 7, 82, 60]], "h": 120}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [66], "jumps": [[33, 44, "+ 11"]]}],
+    [{"k": "own", "marks": [["t", 136.0, 37.0, "22", "b", 36], ["t", 312.0, 37.0, "44", "b", 36], ["t", 488.0, 37.0, "66", "b", 36], ["ring", 447, 7, 82, 60]], "h": 120}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "jumps": [[55, 66, "+ 11"]]}],
+    [{"k": "own", "marks": [["t", 136.0, 37.0, "22", "b", 36], ["t", 312.0, 37.0, "44", "b", 36], ["t", 488.0, 37.0, "66", "b", 36]], "h": 120}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "jumps": [[0, 11, "+ 11"], [11, 22, "+ 11"], [33, 44, "+ 11"], [55, 66, "+ 11"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 11 × ? = 77 and ? ÷ 11 = 4.",
+  "steps": [
+   "11 × ? = 77. Count in 11s: 11, 22, 33, 44, 55, 66, 77.",
+   "That is 7 jumps.",
+   "? ÷ 11 = 4. Use the inverse: 4 × 11 = 44.",
+   "So 11 × 7 = 77 and 44 ÷ 11 = 4."
+  ],
+  "why": "11 × 7 = 77, and 44 shared into 11 groups is 4.",
+  "say": [
+   "Count in 11s to 77.",
+   "That is 7 jumps.",
+   "4 × 11 = 44.",
+   "44 ÷ 11 = 4."
+  ],
+  "answer": "11 × 7 = 77 and 44 ÷ 11 = 4."
+ },
+ "youdo-4": {
+  "goal": "We find: all the multiples of 11.",
+  "steps": [
+   "Count in 11s: 11, 22, 33, 44, 55.",
+   "Keep going: 66, 77, 88, 99, 110, 121.",
+   "22, 88 and 121 are in the count. Circle them.",
+   "45 is between 44 and 55. Not a multiple.",
+   "So we circle a) 22, c) 88 and d) 121."
+  ],
+  "why": "22, 88 and 121 are in the 11s count. 45 is not.",
+  "say": [
+   "Count in 11s to 121.",
+   "22, 88 and 121 are there.",
+   "45 is not."
+  ],
+  "answer": "We circle a) 22, c) 88 and d) 121.",
+  "keep": [-1, {"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null]]}, {"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]]}, [{"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]], "pts": [[22, "22", "b"], [88, "88", "b"], [121, "121", "b"]]}, {"k": "cards", "items": ["22", "45", "88", "121"], "w": 4, "now": [0, 2, 3]}], [{"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]], "pts": [[45, "45", "b"]]}, {"k": "cards", "items": ["22", "45", "88", "121"], "w": 4, "now": [1]}], [{"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]], "pts": [[22, "22", "b"], [88, "88", "b"], [121, "121", "b"]]}, {"k": "cards", "items": ["22", "45", "88", "121"], "w": 4, "now": [0, 2, 3], "dim": [1]}]],
+  "seePics": [{"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]]}, [{"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]]}, {"k": "cards", "items": ["22", "45", "88", "121"], "w": 4}], {"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]], "pts": [[22, "22", "b"], [45, "45", "b"], [88, "88", "b"], [121, "121", "b"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 11, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"], [0, 9, "r"], [0, 10, "r"]]}], ["t", "11", "k", 26]], ["col", ["grid", 1, 11, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"], [0, 6, "b"], [0, 7, "b"], [0, 8, "b"], [0, 9, "b"], [0, 10, "b"]]}], ["t", "22", "k", 26]], ["col", ["grid", 1, 11, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"], [0, 9, "r"], [0, 10, "r"]]}], ["t", "33", "k", 26]], ["col", ["grid", 1, 11, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"], [0, 6, "b"], [0, 7, "b"], [0, 8, "b"], [0, 9, "b"], [0, 10, "b"]]}], ["t", "44", "k", 26]], ["col", ["grid", 1, 11, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"], [0, 9, "r"], [0, 10, "r"]]}], ["t", "55", "k", 26]], {"gap": 14}]]}, {"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null]]}, [{"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]]}, {"k": "cards", "items": ["22", "45", "88", "121"], "w": 4}]]
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "11 × 8: 80 + 8 = 88. True.",
+   "11 × 10: 10 elevens is 110, not 1,010. False.",
+   "99 ÷ 11: 9 × 11 = 99. True.",
+   "So 11 × 8 = 88 is true. 11 × 10 = 1,010 is false. 99 ÷ 11 = 9 is true."
+  ],
+  "why": "11 × 8 is 88. 11 × 10 is 110, not 1,010. 9 × 11 = 99.",
+  "say": [
+   "11 × 8 = 88. True.",
+   "11 × 10 = 110. False.",
+   "9 × 11 = 99. True."
+  ],
+  "answer": "11 × 8 = 88 is true, 11 × 10 = 1,010 is false, and 99 ÷ 11 = 9 is true."
+ },
+ "youdo-6": {
+  "goal": "We find: how many players can still play?",
+  "steps": [
+   "We know: 4 teams, 11 players in each. 2 are hurt.",
+   "Find all the players: 4 × 11.",
+   "Count in 11s, 4 times: 11, 22, 33, 44.",
+   "Take away the hurt players: 44 − 2 = 42.",
+   "So 42 players can still play."
+  ],
+  "why": "4 teams of 11 is 44 players, and 44 − 2 = 42.",
+  "say": [
+   "4 teams of 11.",
+   "4 × 11 = 44.",
+   "44 − 2 = 42."
+  ],
+  "answer": "42 players can still play."
+ },
+ "youdo-7": {
+  "goal": "We decide: how does 10 × 11 help us find 11 × 11?",
+  "steps": [
+   "10 × 11 = 110.",
+   "11 × 11 is 1 more group of 11.",
+   "110 + 11 = 121.",
+   "So 10 × 11 = 110, and 11 × 11 = 110 + 11 = 121."
+  ],
+  "why": "11 groups of 11 is 10 groups of 11 and 1 more 11.",
+  "say": [
+   "10 × 11 = 110.",
+   "Add 1 more group of 11.",
+   "110 + 11 = 121."
+  ],
+  "answer": "10 × 11 = 110, and 11 × 11 = 110 + 11 = 121."
+ },
+ "exit-0": {
+  "goal": "We find: 10 × 9 = ? and 11 × 9 = ? (use 10 and 1)",
+  "steps": [
+   "10 × 9 = 90.",
+   "11 × 9 is 1 more group of 9.",
+   "90 + 9 = 99.",
+   "So 10 × 9 = 90 and 11 × 9 = 99."
+  ],
+  "why": "11 groups of 9 is 10 groups of 9 and 1 more 9: 90 + 9.",
+  "say": [
+   "10 × 9 = 90.",
+   "Add 1 more group of 9.",
+   "90 + 9 = 99."
+  ],
+  "answer": "10 × 9 = 90 and 11 × 9 = 99.",
+  "keep": [{"k": "line", "lo": 0, "hi": 99, "step": 9, "jumps": [[0, 90, "10 × 9"]], "ring": [90]}, {"k": "line", "lo": 0, "hi": 99, "step": 9, "jumps": [[0, 90, "10 × 9"], [90, 99, "+9"]], "ask": [99]}, [{"k": "line", "lo": 0, "hi": 99, "step": 9, "jumps": [[0, 90, "10 × 9"], [90, 99, "+9"]], "ring": [99], "h": 200}, {"k": "eq", "rows": ["90 + 9 = 99"]}], [{"k": "line", "lo": 0, "hi": 99, "step": 9, "jumps": [[0, 90, "10 × 9"], [90, 99, "+9"]], "ring": [99], "h": 200}, {"k": "eq", "rows": ["10 × 9 = 90", "11 × 9 = 99"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 55 ÷ 11 = ? and 44 ÷ 11 = ?",
+  "steps": [
+   "Count up in 11s to 55: 11, 22, 33, 44, 55.",
+   "Count the jumps: 5.",
+   "Count up in 11s to 44: 11, 22, 33, 44. Count the jumps.",
+   "So 55 ÷ 11 = 5 and 44 ÷ 11 = 4."
+  ],
+  "why": "5 × 11 = 55 and 4 × 11 = 44.",
+  "say": [
+   "Count up in 11s.",
+   "To 55 is 5 jumps.",
+   "To 44 is 4 jumps."
+  ],
+  "answer": "55 ÷ 11 = 5 and 44 ÷ 11 = 4.",
+  "keep": [{"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"]]}, {"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"], [0, 11, "1", "b"], [11, 22, "2", "b"], [22, 33, "3", "b"], [33, 44, "4", "b"], [44, 55, "5", "b"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 11, "lab": [0, 11, 22, 33, 44], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [0, 11, "1", "b"]]}, [{"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"], [0, 11, "1", "b"], [11, 22, "2", "b"], [22, 33, "3", "b"], [33, 44, "4", "b"], [44, 55, "5", "b"]], "h": 120}, {"k": "eq", "rows": ["55 ÷ 11 = 5", "44 ÷ 11 = 4"], "h": 90}]]
+ }
+}

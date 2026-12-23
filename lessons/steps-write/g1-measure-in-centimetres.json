@@ -1,0 +1,576 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides the hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop at your start mark.",
+   "So the hexagon has 6 sides."
+  ],
+  "why": "The hexagon has 6 straight sides, and we counted each one once.",
+  "say": [
+   "A side is a straight edge.",
+   "I count each side once.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "The hexagon has 6 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "warm-3": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 7 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 5 tens and 7 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 7 ones from 50.",
+   "So 5 tens is 50. 7 more ones: 57."
+  ],
+  "why": "5 tens is 50. 7 more ones make 57.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 7 ones is 57."
+  ],
+  "answer": "5 tens and 7 ones is 57."
+ },
+ "exit-0": {
+  "goal": "We find: how many cubes long the marker is.",
+  "steps": [
+   "The cubes start at one end of the marker. There are no gaps.",
+   "Touch each cube under the marker once and count.",
+   "So there are 9 cubes. The marker is 9 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 9 cubes long."
+  ],
+  "answer": "The marker is 9 cubes long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["path", "M26 0V114", "r"]]}, {"k": "own", "marks": [["t", 63, 71, "1", "k", 24], ["t", 137, 71, "2", "k", 24], ["t", 211, 71, "3", "k", 24], ["t", 285, 71, "4", "k", 24], ["t", 359, 71, "5", "k", 24], ["t", 433, 71, "6", "k", 24], ["t", 507, 71, "7", "k", 24], ["t", 581, 71, "8", "k", 24], ["t", 655, 71, "?", "k", 24]]}, {"k": "own", "marks": [["t", 63, 71, "1", "k", 24], ["t", 137, 71, "2", "k", 24], ["t", 211, 71, "3", "k", 24], ["t", 285, 71, "4", "k", 24], ["t", 359, 71, "5", "k", 24], ["t", 433, 71, "6", "k", 24], ["t", 507, 71, "7", "k", 24], ["t", 581, 71, "8", "k", 24], ["t", 655, 71, "9", "k", 24], ["t", 310, 147, "9", "b", 26]]}]
+ },
+ "ido-1": {
+  "goal": "We find: how many cubes long the pencil is.",
+  "steps": [
+   "The cubes start at one end of the pencil. There are no gaps.",
+   "Touch each cube under the pencil once and count.",
+   "So there are 8 cubes. The pencil is 8 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 8 cubes long."
+  ],
+  "answer": "The pencil is 8 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes long the pencil is.",
+  "steps": [
+   "Count the cubes under the pencil, from one end to the other.",
+   "So there are 4 cubes. The pencil is 4 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "Touch each one once.",
+   "It is 4 cubes long."
+  ],
+  "answer": "The pencil is 4 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many cubes long the crayon is.",
+  "steps": [
+   "The cubes start at one end of the crayon. There are no gaps.",
+   "Touch each cube under the crayon once and count.",
+   "So there are 6 cubes. The crayon is 6 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 6 cubes long."
+  ],
+  "answer": "The crayon is 6 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many cubes long the eraser is.",
+  "steps": [
+   "The cubes start at one end of the eraser. There are no gaps.",
+   "Touch each cube under the eraser once and count.",
+   "So there are 4 cubes. The eraser is 4 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 4 cubes long."
+  ],
+  "answer": "The eraser is 4 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes long the pencil is.",
+  "steps": [
+   "The cubes start at one end of the pencil. There are no gaps.",
+   "Touch each cube under the pencil once and count.",
+   "So there are 11 cubes. The pencil is 11 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 11 cubes long."
+  ],
+  "answer": "The pencil is 11 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: how many cubes long the stick is.",
+  "steps": [
+   "The stick does not start at the first cube.",
+   "It starts over cube 4.",
+   "Count only the cubes under the stick. Touch each one once.",
+   "So 7 cubes are under the stick. The stick is 7 cubes long."
+  ],
+  "why": "Only the cubes under the stick are its length.",
+  "say": [
+   "It starts over cube 4.",
+   "Count only the cubes under it.",
+   "It is 7 cubes long."
+  ],
+  "answer": "The stick is 7 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many cubes long the line is.",
+  "steps": [
+   "The line does not start at the first cube.",
+   "It starts over cube 3.",
+   "Count only the cubes under the line. Touch each one once.",
+   "So 6 cubes are under the line. The line is 6 cubes long."
+  ],
+  "why": "Only the cubes under the line are its length.",
+  "say": [
+   "It starts over cube 3.",
+   "Count only the cubes under it.",
+   "It is 6 cubes long."
+  ],
+  "answer": "The line is 6 cubes long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 24, 32, 78, 78]]}, {"k": "own", "marks": [["ring", 172, 32, 78, 78], ["t", 63, 71, "1", "m", 24], ["t", 137, 71, "2", "m", 24], ["t", 211, 71, "3", "m", 24]]}, {"k": "own", "marks": [["t", 211, 71, "1", "k", 24], ["t", 285, 71, "2", "k", 24], ["t", 359, 71, "3", "k", 24], ["t", 433, 71, "4", "k", 24], ["t", 507, 71, "5", "k", 24], ["t", 581, 71, "?", "k", 24], ["ring", 172, 32, 446, 78]]}, {"k": "own", "marks": [["t", 211, 71, "1", "k", 24], ["t", 285, 71, "2", "k", 24], ["t", 359, 71, "3", "k", 24], ["t", 433, 71, "4", "k", 24], ["t", 507, 71, "5", "k", 24], ["t", 581, 71, "6", "k", 24], ["t", 348.5, 147, "6", "b", 26]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Count on in 1s: 1, 2, 3, 4.",
+   "1 more than 4 is 5.",
+   "Then comes 6.",
+   "So the missing number is 5."
+  ],
+  "why": "Each number is 1 more than the number before it.",
+  "say": [
+   "1, 2, 3, 4, 5, 6, 7.",
+   "5 comes after 4."
+  ],
+  "answer": "The missing number is 5."
+ },
+ "pre-1": {
+  "goal": "We decide: is it the length or the height?",
+  "steps": [
+   "The arrow starts at the bottom.",
+   "The arrow stops at the top.",
+   "So the arrow shows how tall. It is the height."
+  ],
+  "why": "Height goes from the bottom to the top.",
+  "say": [
+   "From the bottom to the top.",
+   "It is the height."
+  ],
+  "answer": "It is the height.",
+  "pic": {
+   "fp": "x44ask",
+   "see": [
+    ["Look at the arrow. Put your finger at the bottom.", {"k": "own", "marks": [["ring", 122, 164, 36, 28]]}],
+    ["Move your finger up. Stop at the top.", {"k": "own", "marks": [["ring", 122, 22, 36, 28]]}],
+    ["Length is how long. Height is how tall.", [{"k": "own", "h": 150}, {"k": "cards", "items": [["length", "how long"], ["height", "how tall"]]}]],
+    ["So does the arrow show long or tall? Circle the word.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["length", "height"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many cubes, and why the numbers are different.",
+  "steps": [
+   "Count Ali's small cubes.",
+   "Count Noor's big cubes.",
+   "1 big cube is as long as 2 small cubes.",
+   "So Ali has 8 and Noor has 4. The cubes are not the same size."
+  ],
+  "why": "Big cubes: we need fewer. Small cubes: we need more.",
+  "say": [
+   "Ali: 8 cubes.",
+   "Noor: 4 cubes.",
+   "The cubes are not the same size."
+  ],
+  "answer": "Ali: 8 cubes. Noor: 4 cubes. The cubes are not the same size.",
+  "pic": {
+   "fp": "1mcge7n",
+   "make": [
+    ["Take a ribbon. Put small cubes under it.", {"k": "own", "marks": [["fill", 200, 50, 190, 40, "w"], ["fill", 0, 98, 394, 84, "w"]], "crop": [-4, -4, 402, 192]}],
+    ["Add cubes to the end of the ribbon. Count them.", {"k": "own", "marks": [["fill", 0, 98, 394, 84, "w"]], "crop": [-4, -4, 402, 192]}],
+    ["Now put big cubes under the same ribbon.", {"k": "own", "marks": [["fill", 0, 46, 394, 48, "w"], ["fill", 236, 102, 150, 78, "w"]], "crop": [-4, -4, 402, 192]}],
+    ["Add big cubes to the end. Count them.", {"k": "own", "marks": [["fill", 0, 46, 394, 48, "w"]], "crop": [-4, -4, 402, 192]}],
+    ["Put 2 small cubes on 1 big cube. Do they fit?", {"k": "own", "marks": [["fill", 164, 48, 226, 132, "w"], ["fill", 0, 0, 394, 45, "w"]], "crop": [-4, -4, 402, 192]}]
+   ],
+   "see": [
+    ["Look at the red ribbon. Ali and Noor both measure it.", {"k": "own", "marks": [["path", "M86 4H382V42H86Z", "g"]], "crop": [-4, -4, 402, 192]}],
+    ["Count Ali's green cubes: 1, 2, 3 ...", {"k": "own", "marks": [["t", 108, 70, "1", "n", 22], ["t", 144, 70, "2", "n", 22], ["t", 180, 70, "3", "n", 22], ["t", 360, 70, "?", "b", 18]], "crop": [-4, -4, 402, 192]}],
+    ["Count Noor's blue cubes: 1, 2 ...", {"k": "own", "marks": [["t", 126, 140, "1", "w", 30], ["t", 198, 140, "2", "w", 30], ["t", 342, 140, "?", "b", 18]], "crop": [-4, -4, 402, 192]}],
+    ["Look at 1 blue cube. How many green cubes fit on it?", {"k": "own", "marks": [["path", "M88 50H164V178H88Z", "g"]], "crop": [-4, -4, 402, 192]}],
+    ["2 green cubes fit on 1 blue cube.", {"k": "own", "marks": [["path", "M88 50H164V178H88Z", "g"], ["t", 108, 70, "1", "n", 22], ["t", 144, 70, "2", "n", 22]], "crop": [-4, -4, 402, 192]}],
+    ["So write both numbers. Tell why they are different.", {"k": "own", "crop": [-4, -4, 402, 192]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: how tall the tower is.",
+  "steps": [
+   "Start at the bottom, on the table.",
+   "Count each cube one time: 1, 2, 3 ...",
+   "Stop at the top cube.",
+   "So count 1, 2, 3, 4, 5. The tower is 5 cubes tall."
+  ],
+  "why": "Height goes from the bottom to the top.",
+  "say": [
+   "Start at the table.",
+   "Count each cube.",
+   "It is 5 cubes tall."
+  ],
+  "answer": "The tower is 5 cubes tall.",
+  "pic": {
+   "fp": "w3q7d1",
+   "make": [
+    ["Stand the tower on the table.", {"k": "own", "crop": [0, 30, 222, 184]}],
+    ["Put 1 cube on the table, next to the tower.", {"k": "own", "marks": [["fill", 120, 172, 30, 30, "b"], ["path", "M120 172H150V202H120Z", "n"]], "crop": [0, 30, 222, 184]}],
+    ["Put 1 more cube on top.", {"k": "own", "marks": [["fill", 120, 172, 30, 30, "b"], ["path", "M120 172H150V202H120Z", "n"], ["fill", 120, 142, 30, 30, "b"], ["path", "M120 142H150V172H120Z", "n"]], "crop": [0, 30, 222, 184]}],
+    ["Add cubes. Stop at the top of the tower. Count them.", {"k": "own", "marks": [["fill", 120, 172, 30, 30, "b"], ["path", "M120 172H150V202H120Z", "n"], ["fill", 120, 142, 30, 30, "b"], ["path", "M120 142H150V172H120Z", "n"], ["line", 55, 52, 175, 52, "r"]], "crop": [0, 30, 222, 184]}]
+   ],
+   "see": [
+    ["Point to the table. The tower stands on the table.", {"k": "own", "marks": [["line", 14, 202, 212, 202, "r"]], "crop": [0, 30, 222, 184]}],
+    ["Start at the bottom. Touch and count: 1, 2.", {"k": "own", "marks": [["t", 105, 187, "1", "n", 22], ["t", 105, 157, "2", "n", 22]], "crop": [0, 30, 222, 184]}],
+    ["Keep counting to the top. What is the last number?", {"k": "own", "marks": [["t", 105, 187, "1", "n", 22], ["t", 105, 157, "2", "n", 22], ["arrow", 105, 130, 105, 86, "r"], ["t", 105, 66, "?", "b", 22]], "crop": [0, 30, 222, 184]}],
+    ["So write how many cubes tall.", {"k": "own"}]
+   ]
+  },
+  "box": ["5"]
+ },
+ "wedo-1": {
+  "goal": "We find: how tall the plant is.",
+  "steps": [
+   "Start at the bottom, on the table.",
+   "Count each cube one time: 1, 2, 3 ...",
+   "Stop at the red line.",
+   "So count to the top cube. The plant is 7 cubes tall."
+  ],
+  "why": "The cubes and the plant have the same height.",
+  "say": [
+   "Start at the table.",
+   "Count each cube.",
+   "It is 7 cubes tall."
+  ],
+  "answer": "The plant is 7 cubes tall.",
+  "pic": {
+   "fp": "1vfgbf",
+   "make": [
+    ["Stand a plant on the table.", {"k": "own", "marks": [["fill", 159.5, 49, 60, 211.8, "w"]], "crop": [0, 36, 224, 236]}],
+    ["Put 1 cube on the table, next to the plant.", {"k": "own", "marks": [["fill", 159.5, 49, 60, 182.2, "w"]], "crop": [0, 36, 224, 236]}],
+    ["Put 1 more cube on top. Then 1 more.", {"k": "own", "marks": [["fill", 159.5, 49, 60, 122.2, "w"]], "crop": [0, 36, 224, 236]}],
+    ["Add cubes. Stop at the red line. Count them.", {"k": "own", "marks": [["fill", 159.5, 49, 60, 92.2, "w"]], "crop": [0, 36, 224, 236]}]
+   ],
+   "see": [
+    ["Look at the plant. It goes from the table to the red line.", {"k": "own", "marks": [["line", 24, 262, 24, 52, "b"], ["line", 18, 262, 30, 262, "b"], ["line", 18, 52, 30, 52, "b"]], "crop": [0, 36, 224, 236]}],
+    ["Look at the cubes. They stop at the red line too.", {"k": "own", "marks": [["ring", 154, 42, 46, 20]], "crop": [0, 36, 224, 236]}],
+    ["Start at the bottom. Touch and count: 1, 2, 3.", {"k": "own", "marks": [["t", 207, 247, "1", "n", 22], ["t", 207, 217, "2", "n", 22], ["t", 207, 187, "3", "n", 22]], "crop": [0, 36, 224, 236]}],
+    ["Keep counting to the top. What is the last number?", {"k": "own", "marks": [["t", 207, 247, "1", "n", 22], ["t", 207, 217, "2", "n", 22], ["t", 207, 187, "3", "n", 22], ["arrow", 207, 164, 207, 86, "r"], ["t", 207, 68, "?", "b", 22]], "crop": [0, 36, 224, 236]}],
+    ["So write how many cubes tall.", {"k": "own"}]
+   ]
+  },
+  "box": ["7"]
+ },
+ "wedo-2": {
+  "goal": "We find: where to stop for a line 5 cubes long.",
+  "steps": [
+   "Start at the dot.",
+   "Count 5 cubes along the row.",
+   "Find the end of cube 5.",
+   "So draw a straight line from the dot to the end of cube 5."
+  ],
+  "why": "The line starts with the first cube and stops with the last cube.",
+  "say": [
+   "Start at the dot.",
+   "Count 5 cubes.",
+   "Stop after cube 5."
+  ],
+  "answer": "A straight line from the dot along 5 cubes.",
+  "pic": {
+   "fp": "1yat3s2",
+   "make": [
+    ["Take 5 cubes. Put them in a row.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 277.5, 64, 264, 56, "w"]], "crop": [0, 0, 556, 122]}],
+    ["Put a paper strip on top. Start at the first cube.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 277.5, 64, 264, 56, "w"], ["fill", 26, 22, 460, 18, "y"], ["path", "M26 22H486V40H26Z", "n"]], "crop": [0, 0, 556, 122]}],
+    ["Mark the strip at the end of cube 5.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 277.5, 64, 264, 56, "w"], ["fill", 26, 22, 460, 18, "y"], ["path", "M26 22H486V40H26Z", "n"], ["line", 276, 12, 276, 116, "r"]], "crop": [0, 0, 556, 122]}],
+    ["Cut on the mark. Now the strip is 5 cubes long.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 277.5, 64, 264, 56, "w"], ["fill", 26, 22, 250, 18, "y"], ["path", "M26 22H276V40H26Z", "n"]], "crop": [0, 0, 556, 122]}]
+   ],
+   "see": [
+    ["Put your pencil on the blue dot.", {"k": "own", "marks": [["ring", 12, 19, 28, 28]], "crop": [0, 0, 556, 122]}],
+    ["We need 5 cubes. Count: 1, 2, 3 ... Where do you stop?", {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26]], "crop": [0, 0, 556, 122]}],
+    ["Stop at the end of cube 5.", {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["line", 276, 12, 276, 116, "r"]], "crop": [0, 0, 556, 122]}],
+    ["So draw a straight line from the dot to the red mark.", {"k": "own", "marks": [["line", 276, 12, 276, 116, "r"], ["arrow", 26, 33, 96, 33, "b"]], "crop": [0, 0, 556, 122]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 12, 19, 28, 28]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["line", 276, 12, 276, 116, "r"]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["line", 276, 12, 276, 116, "r"], ["line", 26, 33, 276, 33, "b"]], "crop": [0, 0, 556, 122]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how long the straw is.",
+  "steps": [
+   "The straw starts over cube 3.",
+   "2 cubes at the start are not under the straw.",
+   "Count only the green cubes.",
+   "So the straw is 9 cubes long, not 11."
+  ],
+  "why": "We count only the cubes under the straw.",
+  "say": [
+   "Look under the straw.",
+   "Count the green cubes.",
+   "It is 9 cubes long."
+  ],
+  "answer": "The straw is 9 cubes long. Nasser counted cubes that are not under the straw.",
+  "pic": {
+   "fp": "1n5tgap",
+   "make": [
+    ["Put a straw over a row of 12 cubes.", {"k": "own", "crop": [14, 0, 624, 96]}],
+    ["Find the cubes that are not under the straw.", {"k": "own", "marks": [["ring", 24, 34, 104, 58], ["ring", 574, 34, 54, 58]], "crop": [14, 0, 624, 96]}],
+    ["Take them away. Count the cubes that stay.", {"k": "own", "marks": [["fill", 20, 35, 104.5, 57, "w"], ["fill", 577.5, 35, 54, 57, "w"]], "crop": [14, 0, 624, 96]}]
+   ],
+   "see": [
+    ["Nasser starts at the first cube. Nasser counts 11.", {"k": "own", "marks": [["t", 51, 63, "1", "n", 26], ["t", 101, 63, "2", "n", 26], ["t", 151, 63, "3", "n", 26], ["t", 201, 63, "4", "n", 26], ["t", 251, 63, "5", "n", 26], ["t", 301, 63, "6", "n", 26], ["t", 351, 63, "7", "n", 26], ["t", 401, 63, "8", "n", 26], ["t", 451, 63, "9", "n", 26], ["t", 501, 63, "10", "n", 26], ["t", 551, 63, "11", "n", 26]], "crop": [14, 0, 624, 96]}],
+    ["Look at the start of the straw. Which cube is under it?", {"k": "own", "marks": [["line", 126, 2, 126, 92, "r"], ["ring", 128, 40, 46, 46]], "crop": [14, 0, 624, 96]}],
+    ["It is cube 3. Cubes 1 and 2 are not under the straw. Cross them out.", {"k": "own", "marks": [["x", 32, 44, 38, 38], ["x", 82, 44, 38, 38], ["line", 126, 2, 126, 92, "r"]], "crop": [14, 0, 624, 96]}],
+    ["The last gray cube is not under the straw. Cross it out.", {"k": "own", "marks": [["x", 32, 44, 38, 38], ["x", 82, 44, 38, 38], ["x", 582, 44, 38, 38]], "crop": [14, 0, 624, 96]}],
+    ["Now count only the green cubes: 1, 2, 3 ...", {"k": "own", "marks": [["x", 32, 44, 38, 38], ["x", 82, 44, 38, 38], ["x", 582, 44, 38, 38], ["t", 151, 63, "1", "n", 26], ["t", 201, 63, "2", "n", 26], ["t", 251, 63, "3", "n", 26], ["t", 551, 63, "?", "b", 26]], "crop": [14, 0, 624, 96]}],
+    ["So write how many cubes long.", {"k": "own"}]
+   ]
+  },
+  "box": ["9"]
+ },
+ "youdo-1": {
+  "goal": "We find: how tall the bottle is.",
+  "steps": [
+   "Start at the bottom, on the table.",
+   "Count each cube one time: 1, 2, 3 ...",
+   "Stop at the red line.",
+   "So count to the top cube. The bottle is 6 cubes tall."
+  ],
+  "why": "The cubes and the bottle have the same height.",
+  "say": [
+   "Start at the table.",
+   "Count each cube.",
+   "It is 6 cubes tall."
+  ],
+  "answer": "The bottle is 6 cubes tall.",
+  "pic": {
+   "fp": "1gthojq",
+   "make": [
+    ["Stand a bottle on the table.", {"k": "own", "marks": [["fill", 159.5, 49, 60, 181.8, "w"]], "crop": [0, 36, 224, 206]}],
+    ["Put 1 cube on the table, next to the bottle.", {"k": "own", "marks": [["fill", 159.5, 49, 60, 152.2, "w"]], "crop": [0, 36, 224, 206]}],
+    ["Put 1 more cube on top. Then 1 more.", {"k": "own", "marks": [["fill", 159.5, 49, 60, 92.2, "w"]], "crop": [0, 36, 224, 206]}],
+    ["Add cubes. Stop at the red line. Count them.", {"k": "own", "marks": [["fill", 159.5, 49, 60, 62.2, "w"]], "crop": [0, 36, 224, 206]}]
+   ],
+   "see": [
+    ["Look at the bottle. It goes from the table to the red line.", {"k": "own", "marks": [["line", 24, 232, 24, 52, "b"], ["line", 18, 232, 30, 232, "b"], ["line", 18, 52, 30, 52, "b"]], "crop": [0, 36, 224, 206]}],
+    ["Look at the cubes. They stop at the red line too.", {"k": "own", "marks": [["ring", 154, 42, 46, 20]], "crop": [0, 36, 224, 206]}],
+    ["Start at the bottom. Touch and count: 1, 2, 3.", {"k": "own", "marks": [["t", 207, 217, "1", "n", 22], ["t", 207, 187, "2", "n", 22], ["t", 207, 157, "3", "n", 22]], "crop": [0, 36, 224, 206]}],
+    ["Keep counting to the top. What is the last number?", {"k": "own", "marks": [["t", 207, 217, "1", "n", 22], ["t", 207, 187, "2", "n", 22], ["t", 207, 157, "3", "n", 22], ["arrow", 207, 134, 207, 86, "r"], ["t", 207, 68, "?", "b", 22]], "crop": [0, 36, 224, 206]}],
+    ["So write how many cubes tall.", {"k": "own"}]
+   ]
+  },
+  "box": ["6"]
+ },
+ "youdo-3": {
+  "goal": "We find: where to stop for a line 7 cubes long.",
+  "steps": [
+   "Start at the dot.",
+   "Count 7 cubes along the row.",
+   "Find the end of cube 7.",
+   "So draw a straight line from the dot to the end of cube 7."
+  ],
+  "why": "The line starts with the first cube and stops with the last cube.",
+  "say": [
+   "Start at the dot.",
+   "Count 7 cubes.",
+   "Stop after cube 7."
+  ],
+  "answer": "A straight line from the dot along 7 cubes.",
+  "pic": {
+   "fp": "19mxz8p",
+   "make": [
+    ["Take 7 cubes. Put them in a row.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 377.5, 64, 164, 56, "w"]], "crop": [0, 0, 556, 122]}],
+    ["Put a paper strip on top. Start at the first cube.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 377.5, 64, 164, 56, "w"], ["fill", 26, 22, 460, 18, "y"], ["path", "M26 22H486V40H26Z", "n"]], "crop": [0, 0, 556, 122]}],
+    ["Mark the strip at the end of cube 7.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 377.5, 64, 164, 56, "w"], ["fill", 26, 22, 460, 18, "y"], ["path", "M26 22H486V40H26Z", "n"], ["line", 376, 12, 376, 116, "r"]], "crop": [0, 0, 556, 122]}],
+    ["Cut on the mark. Now the strip is 7 cubes long.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 377.5, 64, 164, 56, "w"], ["fill", 26, 22, 350, 18, "y"], ["path", "M26 22H376V40H26Z", "n"]], "crop": [0, 0, 556, 122]}]
+   ],
+   "see": [
+    ["Put your pencil on the blue dot.", {"k": "own", "marks": [["ring", 12, 19, 28, 28]], "crop": [0, 0, 556, 122]}],
+    ["We need 7 cubes. Count: 1, 2, 3 ... Where do you stop?", {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26]], "crop": [0, 0, 556, 122]}],
+    ["Stop at the end of cube 7.", {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["t", 301, 91, "6", "n", 26], ["t", 351, 91, "7", "n", 26], ["line", 376, 12, 376, 116, "r"]], "crop": [0, 0, 556, 122]}],
+    ["So draw a straight line from the dot to the red mark.", {"k": "own", "marks": [["line", 376, 12, 376, 116, "r"], ["arrow", 26, 33, 96, 33, "b"]], "crop": [0, 0, 556, 122]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 12, 19, 28, 28]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["t", 301, 91, "6", "n", 26], ["t", 351, 91, "7", "n", 26], ["line", 376, 12, 376, 116, "r"]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["line", 376, 12, 376, 116, "r"], ["line", 26, 33, 376, 33, "b"], ["dot", 26, 33, "b"], ["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["t", 301, 91, "6", "n", 26], ["t", 351, 91, "7", "n", 26]], "crop": [0, 0, 556, 122]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the length of A and the length of B.",
+  "steps": [
+   "Start at the first cube.",
+   "Count the cubes under A. Stop at the end of A.",
+   "Count the cubes under B. Stop at the end of B.",
+   "So A is 3 cubes long and B is 7 cubes long."
+  ],
+  "why": "Each cube is the same size, so we can count them.",
+  "say": [
+   "A is 3 cubes long.",
+   "B is 7 cubes long."
+  ],
+  "answer": "A: 3 cubes. B: 7 cubes.",
+  "pic": {
+   "fp": "13lg566",
+   "make": [
+    ["Put A on the table. Put 1 cube at the start.", {"k": "own", "marks": [["fill", 0, 100, 430, 94, "w"], ["fill", 107.5, 41, 110, 54, "w"]], "crop": [0, 0, 430, 194]}],
+    ["Add cubes to the end of A. Count them.", {"k": "own", "marks": [["fill", 0, 100, 430, 94, "w"], ["fill", 157.5, 43, 60, 52, "w"], ["line", 206, 0, 206, 96, "r"]], "crop": [0, 0, 430, 194]}],
+    ["Now put 1 cube at the start of B.", {"k": "own", "marks": [["fill", 107.5, 137, 310, 54, "w"]], "crop": [0, 0, 430, 194]}],
+    ["Add cubes to the end of B. Count them.", {"k": "own", "marks": [["fill", 207.5, 136.5, 210, 55, "w"], ["line", 406, 98, 406, 192, "r"]], "crop": [0, 0, 430, 194]}]
+   ],
+   "see": [
+    ["Look at the start of A and B. The cubes start there too.", {"k": "own", "marks": [["line", 56, 2, 56, 190, "r"]], "crop": [0, 0, 430, 194]}],
+    ["Count the cubes under A: 1, 2 ... Stop at the end of A.", {"k": "own", "marks": [["t", 81, 67, "1", "n", 26], ["t", 131, 67, "2", "n", 26], ["t", 181, 67, "?", "b", 26], ["line", 206, 0, 206, 96, "r"]], "crop": [0, 0, 430, 194]}],
+    ["Count the cubes under B: 1, 2, 3 ... Stop at the end of B.", {"k": "own", "marks": [["t", 81, 163, "1", "n", 26], ["t", 131, 163, "2", "n", 26], ["t", 181, 163, "3", "n", 26], ["t", 381, 163, "?", "b", 26], ["line", 406, 98, 406, 192, "r"]], "crop": [0, 0, 430, 194]}],
+    ["So write how many cubes for A and for B.", {"k": "own"}]
+   ]
+  },
+  "box": [null, "3", "7"]
+ },
+ "youdo-5": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts over cube 2, not cube 1.",
+   "Cube 1 is not under the crayon.",
+   "Count only the green cubes.",
+   "So the crayon is 5 cubes long, not 6."
+  ],
+  "why": "We count only the cubes under the crayon.",
+  "say": [
+   "Look under the crayon.",
+   "Count the green cubes.",
+   "It is 5 cubes long."
+  ],
+  "answer": "The crayon is 5 cubes long. It starts over cube 2, not cube 1.",
+  "pic": {
+   "fp": "apoesz",
+   "make": [
+    ["Put a crayon over a row of 7 cubes.", {"k": "own", "crop": [14, -2, 378, 98]}],
+    ["Find the cubes that are not under the crayon.", {"k": "own", "marks": [["ring", 24, 35, 51, 56], ["ring", 327, 35, 51, 56]], "crop": [14, -2, 378, 98]}],
+    ["Take them away. Count the cubes that stay.", {"k": "own", "marks": [["fill", 20, 35, 54.5, 57, "w"], ["fill", 327.5, 35, 54, 57, "w"]], "crop": [14, -2, 378, 98]}]
+   ],
+   "see": [
+    ["Khadija starts at the first cube. Khadija counts 6.", {"k": "own", "marks": [["t", 51, 63, "1", "n", 26], ["t", 101, 63, "2", "n", 26], ["t", 151, 63, "3", "n", 26], ["t", 201, 63, "4", "n", 26], ["t", 251, 63, "5", "n", 26], ["t", 301, 63, "6", "n", 26]], "crop": [14, -2, 378, 98]}],
+    ["Look at the start of the crayon. Which cube is under it?", {"k": "own", "marks": [["line", 76, 0, 76, 92, "r"], ["ring", 78, 40, 46, 46]], "crop": [14, -2, 378, 98]}],
+    ["It is cube 2. Cube 1 is not under the crayon. Cross it out.", {"k": "own", "marks": [["x", 32, 44, 38, 38], ["line", 76, 0, 76, 92, "r"]], "crop": [14, -2, 378, 98]}],
+    ["Cross out the last gray cube too.", {"k": "own", "marks": [["x", 32, 44, 38, 38], ["x", 332, 44, 38, 38]], "crop": [14, -2, 378, 98]}],
+    ["Now count only the green cubes: 1, 2 ...", {"k": "own", "marks": [["x", 32, 44, 38, 38], ["x", 332, 44, 38, 38], ["t", 101, 63, "1", "n", 26], ["t", 151, 63, "2", "n", 26], ["t", 301, 63, "?", "b", 26]], "crop": [14, -2, 378, 98]}],
+    ["So write how many cubes long.", {"k": "own"}]
+   ]
+  },
+  "box": ["5"]
+ },
+ "youdo-7": {
+  "goal": "We find: a line longer than 5 cubes and shorter than 9 cubes.",
+  "steps": [
+   "Longer than 5 cubes: go past the end of cube 5.",
+   "Shorter than 9 cubes: stop before the end of cube 9.",
+   "Stop at the end of a cube between them.",
+   "So draw a line 6, 7 or 8 cubes long. Write its length."
+  ],
+  "why": "6, 7 and 8 are more than 5 and less than 9.",
+  "say": [
+   "Longer than 5.",
+   "Shorter than 9.",
+   "My line is 7 cubes long."
+  ],
+  "answer": "The line can be 6, 7 or 8 cubes long.",
+  "pic": {
+   "fp": "133hbo",
+   "make": [
+    ["Put 5 cubes in a row. Your line must be longer.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 277.5, 64, 270, 56, "w"], ["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26]], "crop": [0, 0, 556, 122]}],
+    ["Add cubes to make 9. Your line must be shorter.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 477.5, 64, 70, 56, "w"], ["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["t", 301, 91, "6", "n", 26], ["t", 351, 91, "7", "n", 26], ["t", 401, 91, "8", "n", 26], ["t", 451, 91, "9", "n", 26]], "crop": [0, 0, 556, 122]}],
+    ["Take away cube 9. Is it shorter than 9 now?", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 477.5, 64, 70, 56, "w"], ["x", 432, 72, 38, 38]], "crop": [0, 0, 556, 122]}],
+    ["Choose your cubes: more than 5, but not 9.", {"k": "own", "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 277.5, 64, 270, 56, "w"], ["t", 330, 91, "?", "b", 30]], "crop": [0, 0, 556, 122]}]
+   ],
+   "see": [
+    ["Put your pencil on the blue dot.", {"k": "own", "marks": [["ring", 12, 19, 28, 28]], "crop": [0, 0, 556, 122]}],
+    ["Count 5 cubes. Your line must go past this mark.", {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["line", 276, 12, 276, 116, "r"]], "crop": [0, 0, 556, 122]}],
+    ["Count on to 9. Your line must stop before this mark.", {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["t", 301, 91, "6", "n", 26], ["t", 351, 91, "7", "n", 26], ["t", 401, 91, "8", "n", 26], ["t", 451, 91, "9", "n", 26], ["line", 276, 12, 276, 116, "r"], ["line", 476, 12, 476, 116, "r"]], "crop": [0, 0, 556, 122]}],
+    ["Pick the end of a cube between the 2 red marks.", {"k": "own", "marks": [["line", 276, 12, 276, 116, "r"], ["line", 476, 12, 476, 116, "r"], ["arrow", 276, 33, 472, 33, "g"]], "crop": [0, 0, 556, 122]}],
+    ["So draw your line from the dot. Write its length.", {"k": "own", "marks": [["arrow", 26, 33, 96, 33, "b"], ["line", 276, 12, 276, 116, "r"], ["line", 476, 12, 476, 116, "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["line", 276, 12, 276, 116, "r"]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["t", 301, 91, "6", "n", 26], ["t", 351, 91, "7", "n", 26], ["t", 401, 91, "8", "n", 26], ["t", 451, 91, "9", "n", 26], ["line", 276, 12, 276, 116, "r"], ["line", 476, 12, 476, 116, "r"]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["line", 276, 12, 276, 116, "r"], ["line", 476, 12, 476, 116, "r"], ["arrow", 276, 33, 472, 33, "g"]], "crop": [0, 0, 556, 122]},
+    {"k": "own", "marks": [["line", 276, 12, 276, 116, "r"], ["line", 476, 12, 476, 116, "r"], ["line", 26, 33, 376, 33, "b"], ["dot", 26, 33, "b"], ["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["t", 201, 91, "4", "n", 26], ["t", 251, 91, "5", "n", 26], ["t", 301, 91, "6", "n", 26], ["t", 351, 91, "7", "n", 26], ["t", 264.5, 155, "7", "b", 34]]}
+   ]
+  },
+  "note": "Many answers: 6, 7 or 8 cubes are all right."
+ }
+}

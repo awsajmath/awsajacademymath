@@ -1,0 +1,476 @@
+{
+ "warm-0": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 4 hundreds and 7 ones.",
+  "steps": [
+   "Hundreds: 4. Tens: 0. Ones: 7.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So 4 hundreds and 7 ones = 407."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 7 ones is 407.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 407."
+  ],
+  "answer": "4 hundreds and 7 ones = 407."
+ },
+ "warm-1": {
+  "goal": "We find: 100 − ? = 64",
+  "steps": [
+   "We take away the gap between 64 and 100.",
+   "Jump to the next ten: 64 + 6 = 70.",
+   "Jump to 100: 70 + 30 = 100.",
+   "Add the jumps: 6 + 30 = 36.",
+   "So 100 − 36 = 64."
+  ],
+  "why": "36 is the gap from 64 up to 100.",
+  "say": [
+   "The missing number is 36.",
+   "100 − 36 = 64."
+  ],
+  "answer": "100 − 36 = 64.",
+  "keep": [-1, -1, -1, -1, {"k": "gk", "p": [["nl", 60, 100, 5, {"j": [[64, 70, "+6", 1], [70, 100, "+30", 1]], "m": {"64": "r", "70": "k", "100": "b"}, "w": 600}], ["eq", "100 − {b:36} = 64", 36]]}]
+ },
+ "pre-1": {
+  "goal": "We find: 13 − 8 = ?",
+  "steps": [
+   "Take away 3 first: 13 − 3 = 10.",
+   "Then take away 5 more: 10 − 5 = 5.",
+   "So 13 − 8 = 5."
+  ],
+  "why": "8 is 3 and 5.",
+  "say": [
+   "Start at 13.",
+   "13 − 8 = 5."
+  ],
+  "answer": "13 − 8 = 5."
+ },
+ "pre-2": {
+  "goal": "We find: 55 − 10 = ?",
+  "steps": [
+   "Take away the tens: 5 − 1 = 4 tens.",
+   "The ones stay the same: 5.",
+   "So 55 − 10 = 45."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "55 − 10 = 45."
+  ],
+  "answer": "55 − 10 = 45."
+ },
+ "exit-1": {
+  "goal": "We decide: does 22 + 28 make 50?",
+  "steps": [
+   "50 is the whole. 28 and 22 are the parts.",
+   "Add the ones: 2 + 8 = 10.",
+   "Add the tens: 20 + 20 = 40.",
+   "40 + 10 = 50. This is the whole.",
+   "So 22 + 28 = 50: circle Yes."
+  ],
+  "why": "Adding the parts back gives the whole.",
+  "say": [
+   "Addition undoes subtraction.",
+   "22 + 28 = 50.",
+   "Laith is correct."
+  ],
+  "answer": "22 + 28 = 50. Yes, Laith is correct."
+ },
+ "youdo-1": {
+  "goal": "We find: 36 − 10 = ?",
+  "steps": [
+   "26 + 10 = 36.",
+   "Taking away 10 undoes adding 10.",
+   "We go back to the start number.",
+   "So 36 − 10 = 26."
+  ],
+  "why": "Subtraction undoes addition.",
+  "say": [
+   "26 + 10 = 36.",
+   "Undo it: 36 − 10 = 26."
+  ],
+  "answer": "36 − 10 = 26."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 74 − 46 the same as 38?",
+  "steps": [
+   "74 − 40 = 34. Then 34 − 6 = 28.",
+   "28 is not 38. The total 74 is wrong.",
+   "Fix it. Ones: 6 + 8 = 14.",
+   "Tens: 40 + 30 = 70. Then 70 + 14 = 84.",
+   "So 74 − 46 = 28: circle No. The right total is 84."
+  ],
+  "why": "Talal did not count the new ten from 6 + 8 = 14.",
+  "say": [
+   "74 − 46 = 28, not 38.",
+   "Talal is not correct.",
+   "46 + 38 = 84."
+  ],
+  "answer": "74 − 46 = 28, not 38. No. 46 + 38 = 84."
+ },
+ "youdo-6": {
+  "goal": "We find: 90 − 35 − 25 = ?",
+  "steps": [
+   "After the first read: 90 − 35 = 55.",
+   "After the second read: 55 − 25 = 30.",
+   "Check: 35 + 25 = 60, and 60 + 30 = 90.",
+   "So 30 pages are left."
+  ],
+  "why": "The pages read and the pages left make 90.",
+  "say": [
+   "90 − 35 = 55.",
+   "55 − 25 = 30.",
+   "30 + 25 + 35 = 90."
+  ],
+  "answer": "30 pages are left."
+ },
+ "warm-3": {
+  "goal": "We find: how many dirhams in all.",
+  "steps": [
+   "25 and 25 make 50.",
+   "10 more to count.",
+   "So 50 + 10 = 60. It is 60 dh."
+  ],
+  "why": "We start with the big coins. Then we count on.",
+  "say": [
+   "25 and 25 is 50.",
+   "50 and 10 is 60.",
+   "It is 60 dirhams."
+  ],
+  "answer": "There are 60 dirhams (60 dh).",
+  "pic": {
+   "fp": "1kjnzy4",
+   "see": [
+    ["Read the value of each coin: 25 dh, 25 dh and 10 dh.", {"k": "own"}],
+    ["Start with the two 25 dh coins. 25 and 25 make 50.", [{"k": "own", "marks": [["path", "M2,1 H143 V69 H2 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 70, "step": 5, "lab": [0, 25, 50], "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"]]}]],
+    ["So jump 10 more for the last coin. Write the number.", [{"k": "own", "marks": [["path", "M150,1 H214 V69 H150 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 70, "step": 5, "lab": [0, 25, 50], "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"], [50, 60, "10 dh"]], "ask": [60]}]]
+   ]
+  },
+  "fill": ["60"]
+ },
+ "pre-0": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The parts are 50 and 3.",
+   "Put the parts together. We add.",
+   "So 50 + 3 = 53. The whole is 53."
+  ],
+  "why": "The parts together make the whole.",
+  "say": [
+   "The parts are 50 and 3.",
+   "50 + 3 = 53.",
+   "The whole is 53."
+  ],
+  "answer": "The whole is 53.",
+  "pic": {
+   "fp": "1he5edj",
+   "see": [
+    ["Look at the two parts: 50 and 3. The whole at the top is empty.", {"k": "own", "marks": [["t", 69, 32, "?", "r", 26]]}],
+    ["50 is 5 tens. 3 is 3 ones.", [{"k": "own", "marks": [["t", 69, 32, "?", "r", 26]], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 3, {"lab": "3"}]]]}]],
+    ["So put 5 tens and 3 ones together. Write the whole.", [{"k": "own", "marks": [["t", 69, 32, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[50, "50", "b"], [3, "3", "g"]]}]}]]
+   ]
+  },
+  "fill": ["53", "53"]
+ },
+ "ido-0": {
+  "goal": "We find: the 4 facts for this bar.",
+  "steps": [
+   "The parts are 5 and 8. The whole is 13.",
+   "Add the parts: 5 + 8 = 13.",
+   "Turn them around: 8 + 5 = 13.",
+   "Take a part away: 13 − 5 = 8.",
+   "So the last fact is 13 − 8 = 5. Now we have 4 facts."
+  ],
+  "why": "Add the parts to get the whole. Take one part away to get the other part.",
+  "say": [
+   "Part and part make the whole.",
+   "5 + 8 = 13.",
+   "13 − 5 = 8."
+  ],
+  "answer": "5 + 8 = 13, 8 + 5 = 13, 13 − 5 = 8, 13 − 8 = 5.",
+  "pic": {
+   "fp": "1kvscx1",
+   "make": [
+    ["Take 5 red counters and 8 blue counters. Put them in one row: 13 counters.", {"k": "gk", "p": [["cu", [[5, "r"], [8, "b"]], {"per": 20}]]}],
+    ["Turn the row around. Now blue is first. Is it still the same whole?", {"k": "gk", "p": [["cu", [[8, "b"], [5, "r"]], {"per": 20}]]}],
+    ["Take the 5 red counters away. Which part stays?", {"k": "gk", "p": [["cu", [[8, "b"], [5, "r"]], {"per": 20, "x": 5}]]}],
+    ["Put them back. Now take the 8 blue counters away. Which part stays?", {"k": "gk", "p": [["cu", [[5, "r"], [8, "b"]], {"per": 20, "x": 8}]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 13. The parts are 5 and 8.", {"k": "own"}],
+    ["Read the parts from left to right. Part and part make the whole. This is one + fact.", [{"k": "own", "marks": [["path", "M4,50 H119.4 V96 H4 Z", "r"], ["path", "M119.4,50 H304 V96 H119.4 Z", "r"]], "h": 130}, {"k": "eq", "rows": ["part + part = whole"]}]],
+    ["Turn the parts around. The whole is still 13. This is the other + fact.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "13", "parts": [[8, "8", "g"], [5, "5", "b"]]}]}]],
+    ["Take one part away from 13. The other part stays. This is a − fact.", [{"k": "own", "marks": [["path", "M6.0,52.0 L44.7,66.6 M6.0,94.0 L44.7,79.4 M117.4,52.0 L78.7,66.6 M117.4,94.0 L78.7,79.4", "o"]], "h": 130}, {"k": "eq", "rows": ["whole − part = other part"]}]],
+    ["So write 2 facts with + and 2 facts with −. The − facts start with the whole.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["_ + _ = _", "_ + _ = _", "_ − _ = _", "_ − _ = _"]}]]
+   ]
+  },
+  "box": ["5", "8", "13", "8", "5", "13", "13", "5", "8", "13", "8", "5"]
+ },
+ "youdo-0": {
+  "goal": "We find: the 4 facts for this bar.",
+  "steps": [
+   "The parts are 9 and 8. The whole is 17.",
+   "Add the parts: 9 + 8 = 17.",
+   "Turn them around: 8 + 9 = 17.",
+   "Take a part away: 17 − 9 = 8.",
+   "So the last fact is 17 − 8 = 9. Now we have 4 facts."
+  ],
+  "why": "Add the parts to get the whole. Take one part away to get the other part.",
+  "say": [
+   "Part and part make the whole.",
+   "9 + 8 = 17.",
+   "17 − 9 = 8."
+  ],
+  "answer": "9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9.",
+  "pic": {
+   "fp": "1kvscx1",
+   "make": [
+    ["Take 9 red counters and 8 blue counters. Put them in one row: 17 counters.", {"k": "gk", "p": [["cu", [[9, "r"], [8, "b"]], {"per": 20}]]}],
+    ["Turn the row around. Now blue is first. Is it still the same whole?", {"k": "gk", "p": [["cu", [[8, "b"], [9, "r"]], {"per": 20}]]}],
+    ["Take the 9 red counters away. Which part stays?", {"k": "gk", "p": [["cu", [[8, "b"], [9, "r"]], {"per": 20, "x": 9}]]}],
+    ["Put them back. Now take the 8 blue counters away. Which part stays?", {"k": "gk", "p": [["cu", [[9, "r"], [8, "b"]], {"per": 20, "x": 8}]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 17. The parts are 9 and 8.", {"k": "own"}],
+    ["Read the parts from left to right. Part and part make the whole. This is one + fact.", [{"k": "own", "marks": [["path", "M4,50 H162.8 V96 H4 Z", "r"], ["path", "M162.8,50 H304 V96 H162.8 Z", "r"]], "h": 130}, {"k": "eq", "rows": ["part + part = whole"]}]],
+    ["Turn the parts around. The whole is still 17. This is the other + fact.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "17", "parts": [[8, "8", "g"], [9, "9", "b"]]}]}]],
+    ["Take one part away from 17. The other part stays. This is a − fact.", [{"k": "own", "marks": [["path", "M6.0,52.0 L66.4,68.4 M6.0,94.0 L66.4,77.6 M160.8,52.0 L100.4,68.4 M160.8,94.0 L100.4,77.6", "o"]], "h": 130}, {"k": "eq", "rows": ["whole − part = other part"]}]],
+    ["So write 2 facts with + and 2 facts with −. The − facts start with the whole.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["_ + _ = _", "_ + _ = _", "_ − _ = _", "_ − _ = _"]}]]
+   ]
+  },
+  "box": ["9", "8", "17", "8", "9", "17", "17", "9", "8", "17", "8", "9"]
+ },
+ "ido-1": {
+  "goal": "We decide: is 39 + 43 = 82 correct?",
+  "steps": [
+   "The whole is 82. Take away one part, 39.",
+   "82 − 30 = 52. 52 − 9 = 43.",
+   "82 − 39 = 43. This is the other part.",
+   "So circle Yes. 39 + 43 = 82 is correct."
+  ],
+  "why": "Subtraction undoes addition. The whole take away one part gives the other part.",
+  "say": [
+   "The whole is 82.",
+   "82 − 39 = 43.",
+   "43 is the other part."
+  ],
+  "answer": "82 − 39 = 43, so Yes, 39 + 43 = 82 is correct.",
+  "pic": {
+   "fp": "er9s0g",
+   "make": [
+    ["Build 82 with rods and cubes: 8 rods and 2 cubes.", {"k": "gk", "p": [["b10", 0, 8, 2, {"lab": "82"}]]}],
+    ["Exchange 1 rod for 10 cubes. Now there are 7 rods and 12 cubes. It is still 82.", {"k": "gk", "p": [["b10", 0, 7, 12, {"lab": "82"}]]}],
+    ["Take away 39. First take 3 rods away.", {"k": "gk", "p": [["b10", 0, 7, 12, {"x": [0, 3, 0], "lab": "82 − 30"}]]}],
+    ["Now take 9 cubes away too: 1, 2, go on. Count what is left. Is it 43?", {"k": "gk", "p": [["b10", 0, 7, 12, {"x": [0, 3, 2], "lab": "82 − 39 = ?"}]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 82. The parts are 39 and 43.", {"k": "own"}],
+    ["Cover 43. We check it: take 39 away from 82.", {"k": "own", "marks": [["fill", 166.5, 51, 177, 44, "w"], ["t", 255, 73, "?", "r", 26]]}],
+    ["Start at 82. Jump back 30. You are at 52.", [{"k": "own", "marks": [["fill", 166.5, 51, 177, 44, "w"], ["t", 255, 73, "?", "r", 26]], "h": 130}, {"k": "line", "lo": 35, "hi": 85, "step": 1, "lab": [52, 82], "jumps": [[82, 52, "−30"]]}]],
+    ["39 is 30 and 9. Jump back 9 more. The end is the other part.", [{"k": "own", "marks": [["fill", 166.5, 51, 177, 44, "w"], ["t", 255, 73, "?", "r", 26]], "h": 130}, {"k": "line", "lo": 35, "hi": 85, "step": 1, "lab": [52, 82], "jumps": [[82, 52, "−30"], [52, 43, "−9"]], "ask": [43]}]],
+    ["So write 82 − 39. Is it the other part, 43? Circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "82 − 39 = [?]"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "The whole is 58. One part is 25.",
+   "Take 25 away from 58.",
+   "58 − 20 = 38.",
+   "So 38 − 5 = 33. 58 − 25 = 33 and 33 + 25 = 58."
+  ],
+  "why": "Subtraction undoes addition. It gives the missing part.",
+  "say": [
+   "The whole is 58.",
+   "58 − 25 = 33.",
+   "33 + 25 = 58."
+  ],
+  "answer": "The missing number is 33. 33 + 25 = 58 and 58 − 25 = 33.",
+  "pic": {
+   "fp": "owis11",
+   "make": [
+    ["Build 58: 5 rods and 8 cubes. This is the whole.", {"k": "gk", "p": [["b10", 0, 5, 8, {"lab": "58"}]]}],
+    ["Take away 25. First take 2 rods away.", {"k": "gk", "p": [["b10", 0, 5, 8, {"x": [0, 2, 0], "lab": "58 − 20"}]]}],
+    ["Now take 5 cubes away too: 1, 2, go on. Count what is left.", {"k": "gk", "p": [["b10", 0, 5, 8, {"x": [0, 2, 2], "lab": "58 − 25 = ?"}]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 58. One part is 25. One part is missing.", {"k": "own", "marks": [["path", "M4,50 H186 V96 H4 Z", "r"]]}],
+    ["Take the part 25 away from the whole. The missing part stays.", {"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]]}],
+    ["Start at 58. Jump back 20 to 38.", [{"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]], "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 38, 58], "jumps": [[58, 38, "−20"]]}]],
+    ["Jump back 5 more. The end is the missing part.", [{"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]], "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 38, 58], "jumps": [[58, 38, "−20"], [38, 33, "−5"]], "ask": [33]}]],
+    ["So write the missing part in both facts.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["? + 25 = 58", "58 − 25 = ?"]}]]
+   ]
+  },
+  "fill": ["33", "33", "33"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is 75 + 35 = 100 correct?",
+  "steps": [
+   "Count on from 75: 5 to 80, then 20 to 100.",
+   "5 + 20 = 25. 100 − 75 = 25.",
+   "Talal's other part is 35, not 25.",
+   "So circle No. 75 + 35 = 110, not 100."
+  ],
+  "why": "The whole take away one part must give the other part.",
+  "say": [
+   "100 − 75 = 25.",
+   "25 is not 35.",
+   "75 + 35 = 110."
+  ],
+  "answer": "100 − 75 = 25, not 35. No, Talal is not correct. 75 + 35 = 110.",
+  "pic": {
+   "fp": "1p8h9ao",
+   "make": [
+    ["Build 100 with 10 rods. This is Talal's whole.", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "100"}]]}],
+    ["Exchange 1 rod for 10 cubes. Now there are 9 rods and 10 cubes.", {"k": "gk", "p": [["b10", 0, 9, 10, {"lab": "100"}]]}],
+    ["Take away 75. First take 7 rods away.", {"k": "gk", "p": [["b10", 0, 9, 10, {"x": [0, 7, 0], "lab": "100 − 70"}]]}],
+    ["Now take 5 cubes away too: 1, 2, go on. Count what is left. Is it 35?", {"k": "gk", "p": [["b10", 0, 9, 10, {"x": [0, 7, 2], "lab": "100 − 75 = ?"}]]}]
+   ],
+   "see": [
+    ["Look at Talal's bar. Talal says 75 and 35 make 100.", {"k": "own"}],
+    ["Cover 35. We check it: what is left when we take 75 from 100?", {"k": "own", "marks": [["fill", 236.6, 51, 107, 44, "w"], ["t", 290, 73, "?", "r", 26]]}],
+    ["Count on from 75 to 100. First jump 5 to 80.", [{"k": "own", "marks": [["fill", 236.6, 51, 107, 44, "w"], ["t", 290, 73, "?", "r", 26]], "h": 130}, {"k": "line", "lo": 70, "hi": 105, "step": 1, "lab": 5, "jumps": [[75, 80, "+5"]]}]],
+    ["Now jump from 80 to 100. How big is this jump?", [{"k": "own", "marks": [["fill", 236.6, 51, 107, 44, "w"], ["t", 290, 73, "?", "r", 26]], "h": 130}, {"k": "line", "lo": 70, "hi": 105, "step": 1, "lab": 5, "jumps": [[75, 80, "+5"], [80, 100, "?"]]}]],
+    ["So put the two jumps together. Is it Talal's 35? Circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["nl", 70, 105, 1, {"j": [[75, 80, "+5", 0], [80, 100, "?", 0]], "l": 5}], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  },
+  "fill": ["+20"]
+ },
+ "youdo-4": {
+  "goal": "We decide: is 56 − 23 = 33 correct?",
+  "steps": [
+   "Add the two parts: 33 + 23.",
+   "33 + 20 = 53. 53 + 3 = 56.",
+   "56 is the whole in 56 − 23.",
+   "So circle Yes. 56 − 23 = 33 is correct."
+  ],
+  "why": "Addition undoes subtraction. The two parts must make the whole again.",
+  "say": [
+   "33 + 23 = 56.",
+   "56 is the whole.",
+   "The answer is correct."
+  ],
+  "answer": "33 + 23 = 56, so Yes, 56 − 23 = 33 is correct.",
+  "pic": {
+   "fp": "d9qcbz",
+   "make": [
+    ["Build 33: 3 rods and 3 cubes. Build 23: 2 rods and 3 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 3, {"lab": "33"}], {"gap": 60}], ["row", ["b10", 0, 2, 3, {"lab": "23"}], {"gap": 60}]]}],
+    ["Put the rods together: 30 and 20 make 50.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 2, 0], "lab": "50"}], ["b10", 0, 0, 3, {"lab": "3"}], ["b10", 0, 0, 3, {"lab": "3"}]]]}],
+    ["Now put the cubes together too. Count all. Is it 56?", [{"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 2, 0], "lab": "50"}], ["b10", 0, 0, 3, {"lab": "3"}], ["b10", 0, 0, 3, {"lab": "3"}]]]}, {"k": "eq", "rows": ["33 + 23 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the bar. The parts are 23 and 33. The whole is empty.", {"k": "own"}],
+    ["Start at 33. Jump 20 to 53.", [{"k": "own", "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 33, 53, 60], "jumps": [[33, 53, "+20"]]}]],
+    ["Jump 3 more. The end is the whole.", [{"k": "own", "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 33, 53, 60], "jumps": [[33, 53, "+20"], [53, 56, "+3"]], "pts": [[56, "?", "r"]]}]],
+    ["So write the total. Is it 56, the start of 56 − 23? Circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "33 + 23 = [?]"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  },
+  "fill": ["56", "56"]
+ },
+ "youdo-2": {
+  "goal": "We decide: is 85 − 32 = 63 correct?",
+  "steps": [
+   "Check with addition: 63 + 32 = 95.",
+   "95 is not 85. Saad is not correct.",
+   "Fix it: 85 − 30 = 55. Then take 2 more.",
+   "So circle No. 55 − 2 = 53. 85 − 32 = 53."
+  ],
+  "why": "The two parts must make the whole, 85.",
+  "say": [
+   "63 + 32 = 95.",
+   "95 is not 85.",
+   "85 − 32 = 53."
+  ],
+  "answer": "63 + 32 = 95, so No. The right answer is 85 − 32 = 53.",
+  "pic": {
+   "fp": "xh379h",
+   "make": [
+    ["Check. Build 63: 6 rods and 3 cubes. Build 32: 3 rods and 2 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 3, {"lab": "63"}], {"gap": 60}], ["row", ["b10", 0, 3, 2, {"lab": "32"}], {"gap": 60}]]}],
+    ["Put all the rods together. How many now?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"a": [0, 3, 0], "lab": "?"}], ["b10", 0, 0, 3, {"lab": "3"}], ["b10", 0, 0, 2, {"lab": "2"}]]]}],
+    ["There are 9 rods. That is 90. Is this more than 85?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"a": [0, 3, 0], "lab": "90"}], ["b10", 0, 0, 3, {"lab": "3"}], ["b10", 0, 0, 2, {"lab": "2"}]]]}],
+    ["Fix. Build 85: 8 rods and 5 cubes. Take 3 rods away.", {"k": "gk", "p": [["b10", 0, 8, 5, {"x": [0, 3, 0], "lab": "85 − 30"}]]}],
+    ["Now take 2 cubes away too. 1 is gone. Take 1 more. Count what is left.", {"k": "gk", "p": [["b10", 0, 8, 5, {"x": [0, 3, 1], "lab": "85 − 32 = ?"}]]}]
+   ],
+   "see": [
+    ["Look at the picture. The whole is 85. One part is 32. The other part is empty.", {"k": "own"}],
+    ["Saad says the other part is 63. Put 63 in the empty circle.", {"k": "own", "marks": [["t", 118, 119, "63", "r", 40]]}],
+    ["Check: 63 + 32. Jump 30 first. 63 + 30 = ?", [{"k": "own", "marks": [["t", 118, 119, "63", "r", 24]], "h": 150}, {"k": "line", "lo": 60, "hi": 100, "step": 1, "lab": [63, 85], "jumps": [[63, 93, "+30"]], "ring": [85], "ask": [93]}]],
+    ["63 + 30 = 93. Jump 2 more. Do we land on 85?", [{"k": "own", "marks": [["t", 118, 119, "63", "r", 24]], "h": 150}, {"k": "line", "lo": 60, "hi": 100, "step": 1, "lab": [63, 85, 93], "jumps": [[63, 93, "+30"], [93, 95, "+2"]], "ring": [85]}]],
+    ["Fix it. Start at the whole, 85. Jump back 30. 85 − 30 = ?", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [85], "jumps": [[85, 55, "−30"]], "ask": [55]}]],
+    ["85 − 30 = 55. Jump back 2 more. Where do you land?", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [55, 85], "jumps": [[85, 55, "−30"], [55, 53, "−2"]], "pts": [[53, "?", "r"]]}]],
+    ["So circle Yes or No for Saad. Then write the right number in the empty circle.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 170}, {"k": "gk", "p": [["eq", "Saad: 85 − 32 = 63"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  },
+  "fill": ["53"]
+ },
+ "youdo-3": {
+  "goal": "We find: the 4 facts for 24, 51 and 75.",
+  "steps": [
+   "75 is the biggest number. It is the whole.",
+   "Add the parts: 24 + 51 = 75.",
+   "Turn them around: 51 + 24 = 75.",
+   "Take a part away: 75 − 24 = 51.",
+   "So the last fact is 75 − 51 = 24. Now we have 4 facts."
+  ],
+  "why": "The biggest number is the whole. The other two numbers are the parts.",
+  "say": [
+   "75 is the whole.",
+   "24 + 51 = 75.",
+   "75 − 24 = 51."
+  ],
+  "answer": "24 + 51 = 75, 51 + 24 = 75, 75 − 24 = 51, 75 − 51 = 24.",
+  "pic": {
+   "fp": "q1l3sy",
+   "make": [
+    ["Write 24, 51 and 75 on cards. Which number is the biggest? It is the whole.", {"k": "own"}],
+    ["Put the whole on top. Put the two parts under it.", {"k": "gk", "p": [["pw", "75", ["24", "51"]]]}],
+    ["Make a + fact. Start with 24. Then make one more. Start with 51.", [{"k": "own", "h": 120}, {"k": "eq", "rows": ["24 + _ = _", "51 + _ = _"]}]],
+    ["Make a − fact. Start with 75, the whole. Then make one more.", [{"k": "own", "h": 120}, {"k": "eq", "rows": ["75 − _ = _", "75 − _ = _"]}]]
+   ],
+   "see": [
+    ["Look at the 3 numbers. The biggest number is 75. It is the whole.", {"k": "own", "marks": [["path", "M187,3 H267 V63 H187 Z", "r"]]}],
+    ["Draw a bar. 75 is on top. The parts are 24 and 51.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "75", "parts": [[24, "24", "b"], [51, "51", "g"]]}]}]],
+    ["Turn the parts around. The whole is still 75.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "75", "parts": [[51, "51", "g"], [24, "24", "b"]]}]}]],
+    ["Take the part 24 away from 75. The other part stays.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "75", "parts": [[24, "24", "b", "x"], [51, "51", "g"]]}]}]],
+    ["So write 2 facts with + and 2 facts with −.", [{"k": "bar", "rows": [{"top": "75", "parts": [[24, "24", "b"], [51, "51", "g"]]}]}, {"k": "eq", "rows": ["_ + _ = _", "_ + _ = _", "_ − _ = _", "_ − _ = _"]}]]
+   ]
+  },
+  "box": ["24", "51", "75", "51", "24", "75", "75", "24", "51", "75", "51", "24"]
+ },
+ "exit-0": {
+  "goal": "We find: 2 subtractions for the bar.",
+  "steps": [
+   "The whole is 45. The parts are 32 and 13.",
+   "Take away the part 32. 45 − 32 leaves the other part.",
+   "Take away the part 13. 45 − 13 leaves the other part.",
+   "So 45 − 32 = 13 and 45 − 13 = 32."
+  ],
+  "why": "The whole take away 1 part leaves the other part.",
+  "say": [
+   "The whole is 45.",
+   "Take away 1 part.",
+   "The other part is left."
+  ],
+  "answer": "45 − 32 = 13 and 45 − 13 = 32.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 4, 300, 46]]}, [{"k": "own", "marks": [["x", 10, 54, 200, 38]], "h": 200}, {"k": "eq", "rows": ["45 − 32 = ?"]}], [{"k": "own", "marks": [["x", 222, 54, 77, 38]], "h": 200}, {"k": "eq", "rows": ["45 − 13 = ?"]}], [{"k": "own", "h": 170}, {"k": "eq", "rows": ["45 − 32 = 13", "45 − 13 = 32"]}]]
+ }
+}

@@ -1,0 +1,488 @@
+{
+ "warm-1": {
+  "goal": "We find: the total of QR 1, 50 dh, 25 dh and 5 dh.",
+  "steps": [
+   "Start with the note: QR 1.",
+   "Then count on the coins in dirhams: 50, 75, 80 dh.",
+   "So the total is QR 1 and 80 dh."
+  ],
+  "why": "The note is QR 1 and the coins make 80 dh.",
+  "say": [
+   "Notes first.",
+   "The note is QR 1.",
+   "The coins make 80 dh.",
+   "It is QR 1 and 80 dh."
+  ],
+  "answer": "The total is QR 1 and 80 dh."
+ },
+ "warm-3": {
+  "goal": "We find: the value of the 6 in 682.",
+  "steps": [
+   "Find the 6 in 682.",
+   "The 6 is in the hundreds column.",
+   "So the 6 is worth 600."
+  ],
+  "why": "The 6 is in the hundreds column: 6 hundreds is 600.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "6 hundreds is 600."
+  ],
+  "answer": "The 6 is worth 600."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens make 1 hundred.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 10 tens make 1 hundred."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "10 tens make 1 hundred."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "youdo-3": {
+  "goal": "We find: how many books the school has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 346 and 528.",
+   "Draw a Put together bar. The parts are 346 and 528. The whole is the ? box.",
+   "Add the parts: 346 + 528.",
+   "Write 346 + 528 in columns. Start with the ones. Exchange when you need to.",
+   "So 346 + 528 = 874. The school has 874 books now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 874 − 528 = 346.",
+  "say": [
+   "The whole is missing.",
+   "346 + 528 = 874.",
+   "The school has 874 books now."
+  ],
+  "answer": "346 + 528 = 874. The school has 874 books.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books the school has now.", "k", 26]}, {"k": "story", "nums": ["346", "528"], "q": "Find how many books the school has now."}, {"k": "bar", "rows": [{"parts": [[346, "346", "r"], [528, "528", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[346, "346", "r"], [528, "528", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["346 + 528 = ?"]}], {"k": "col", "op": "+", "rows": ["346", "528"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[346, "346", "r"], [528, "528", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["346 + 528 = ?"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: how many stickers Mo and Amir have altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 215 and 130.",
+   "Draw a Compare bar. Mo’s bar is 215. Amir’s bar is the same and 130 more. Both bars together are the ? box.",
+   "Step 1: Amir has 130 more than Mo: 215 + 130 = 345.",
+   "Step 2: add Mo’s 215 and 345.",
+   "So 215 + 345 = 560. They have 560 stickers altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 215 + 130 = 345.",
+   "Step 2: 215 + 345 = 560.",
+   "They have 560 stickers altogether."
+  ],
+  "answer": "Amir: 215 + 130 = 345. Altogether: 215 + 345 = 560 stickers.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[345, "345", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + 130 = 345"]}], [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[345, "345", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + 345 = ?"]}], [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[345, "345", "b"]]]], {"right": "560"}]]}, {"k": "eq", "rows": ["215 + 345 = 560"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Mo and Amir have altogether.", "k", 26]}, {"k": "story", "nums": ["215", "130"], "q": "Find how many stickers Mo and Amir have altogether."}, {"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[215, "215", "r"], [130, "130", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["215", "130"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[215, "215", "r"], [130, "130", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + 130 = ?"]}], [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[345, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[215, "215", "r"], [130, "130", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + 130 = ?", "215 + _ = ?"]}]]
+ },
+ "wedo-2": {
+  "goal": "We find: 351 m + 263 m = ? m",
+  "steps": [
+   "Draw a bar model. The parts are 351 m and 263 m.",
+   "Ones: 1 + 3 = 4.",
+   "Tens: 5 + 6 = 11. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + 1 = 6.",
+   "So 351 m + 263 m = 614 m."
+  ],
+  "why": "Altogether means put the 2 parts together, so we add.",
+  "say": [
+   "Altogether means add.",
+   "5 + 6 = 11 tens: exchange.",
+   "351 + 263 = 614 m."
+  ],
+  "answer": "351 + 263 = 614 m.",
+  "seePics": [{"k": "bar", "rows": [{"parts": [[351, "351 m", "r"], [263, "263 m", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["351", "263"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["351 m + 263 m = ? m"]}],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 5, 1, {"lab": "351"}], ["b10", 2, 6, 3, {"lab": "263"}]]}, {"k": "gk", "p": [["b10", 3, 5, 1, {"a": [2, 6, 3]}]]}, {"k": "gk", "p": [["b10", 6, 1, 4, {"lab": "?"}], ["t", "10 tens → 1 hundred", "g", 26]]}]
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 3 fifths or 3 eighths.",
+  "steps": [
+   "Draw 2 bars the same length, in 5 and 8 equal parts.",
+   "Shade 3 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fifths are bigger parts than eighths.",
+   "So 3 fifths is greater. Circle 3 fifths."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 3 parts.",
+   "More parts, smaller parts.",
+   "3 fifths is greater."
+  ],
+  "answer": "3 fifths is greater."
+ },
+ "exit-0": {
+  "goal": "We find: 437 + 218.",
+  "steps": [
+   "Write 437 and 218 in columns, ones under ones.",
+   "Ones: 7 + 8 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 3 + 1 + the exchanged 1 = 5. Write 5.",
+   "Hundreds: 4 + 2 = 6. Write 6.",
+   "So 437 + 218 = 655."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "437 + 218 = 655."
+  ],
+  "answer": "437 + 218 = 655.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 151 + 352.",
+  "steps": [
+   "Write 151 and 352 in columns, ones under ones.",
+   "Ones: 1 + 2 = 3. Write 3.",
+   "Tens: 5 + 5 = 10. Write 0. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 1 + 3 + the exchanged 1 = 5. Write 5.",
+   "So 151 + 352 = 503."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "151 + 352 = 503."
+  ],
+  "answer": "151 + 352 = 503."
+ },
+ "ido-1": {
+  "goal": "We find: 125 + 346.",
+  "steps": [
+   "Write 125 and 346 in columns, ones under ones.",
+   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 2 + 4 + the exchanged 1 = 7. Write 7.",
+   "Hundreds: 1 + 3 = 4. Write 4.",
+   "So 125 + 346 = 471."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "125 + 346 = 471."
+  ],
+  "answer": "125 + 346 = 471."
+ },
+ "wedo-1": {
+  "goal": "We find: 563 + 281.",
+  "steps": [
+   "Write 563 and 281 in columns, ones under ones.",
+   "Ones: 3 + 1 = 4. Write 4.",
+   "Tens: 6 + 8 = 14. Write 4. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8. Write 8.",
+   "So 563 + 281 = 844."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "563 + 281 = 844."
+  ],
+  "answer": "563 + 281 = 844."
+ },
+ "youdo-0": {
+  "goal": "We find: 427 + 355.",
+  "steps": [
+   "Write 427 and 355 in columns, ones under ones.",
+   "Ones: 7 + 5 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 2 + 5 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 4 + 3 = 7. Write 7.",
+   "So 427 + 355 = 782."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "427 + 355 = 782."
+  ],
+  "answer": "427 + 355 = 782."
+ },
+ "youdo-1": {
+  "goal": "We find: 264 + 173.",
+  "steps": [
+   "Write 264 and 173 in columns, ones under ones.",
+   "Ones: 4 + 3 = 7. Write 7.",
+   "Tens: 6 + 7 = 13. Write 3. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 2 + 1 + the exchanged 1 = 4. Write 4.",
+   "So 264 + 173 = 437."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "264 + 173 = 437."
+  ],
+  "answer": "264 + 173 = 437."
+ },
+ "youdo-2": {
+  "goal": "We find: 482 + 365.",
+  "steps": [
+   "Write 482 and 365 in columns, ones under ones.",
+   "Ones: 2 + 5 = 7. Write 7.",
+   "Tens: 8 + 6 = 14. Write 4. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "So 482 + 365 = 847."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "482 + 365 = 847."
+  ],
+  "answer": "482 + 365 = 847."
+ },
+ "pre-0": {
+  "goal": "We find: 55 + 37 = ?",
+  "steps": [
+   "Add the tens: 50 + 30 = 80.",
+   "Add the ones: 5 + 7 = 12.",
+   "Put them together: 80 + 12 = 92.",
+   "So 55 + 37 = 92."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "55 + 37 = 92."
+  ],
+  "answer": "55 + 37 = 92."
+ },
+ "youdo-5": {
+  "goal": "We find: is 509 + 416 = 925 true?",
+  "steps": [
+   "Ones: 9 + 6 = 15. Write 5. Exchange 10 ones for 1 ten.",
+   "Tens: 0 + 1 + 1 = 2.",
+   "Hundreds: 5 + 4 = 9.",
+   "The total is 925. It matches.",
+   "So it is True. 509 + 416 = 925."
+  ],
+  "why": "When we add each column, the total is 925.",
+  "say": [
+   "15 ones: exchange.",
+   "2 tens and 9 hundreds.",
+   "The total is 925."
+  ],
+  "answer": "True. 509 + 416 = 925."
+ },
+ "exit-1": {
+  "goal": "We find: which column needs an exchange in 465 + 273?",
+  "steps": [
+   "Ones: 5 + 3 = 8. No exchange.",
+   "Tens: 6 + 7 = 13. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 2 + 1 = 7. No exchange.",
+   "So the tens column needs an exchange. Circle tens."
+  ],
+  "why": "13 tens is more than 9 tens, and one column holds only 1 digit.",
+  "say": [
+   "6 tens + 7 tens = 13 tens.",
+   "13 is more than 9.",
+   "Exchange in the tens."
+  ],
+  "answer": "The tens column needs an exchange."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens are in 25 ones?",
+  "steps": [
+   "10 ones make 1 ten. Here are 25 ones.",
+   "Put the ones in rows of 10. Count the full rows.",
+   "5 ones are left. That is not a full ten.",
+   "So there are 2 tens in 25 ones."
+  ],
+  "why": "25 is 2 tens and 5 ones.",
+  "say": [
+   "10 ones make 1 ten.",
+   "25 is 2 tens, 5 ones.",
+   "There are 2 tens."
+  ],
+  "answer": "There are 2 tens in 25 ones, and 5 ones left.",
+  "keep": [0, 1, {"k": "gk", "p": [["cu", [[20, "r"], [5, "b"]], {"per": 10}], ["t", "5 ones left", "b", 24]]}, {"k": "gk", "p": [["b10", 0, 2, 5], ["t", "2 tens and 5 ones", "k", 24]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: which sum needs an exchange in the tens?",
+  "steps": [
+   "No sum has 10 or more ones. Look at the tens.",
+   "315 + 421: 1 + 2 = 3 tens. No.",
+   "365 + 273: 6 + 7 = 13 tens. Yes.",
+   "204 + 152: 0 + 5 = 5 tens. No.",
+   "So circle 365 + 273. The sum is 638."
+  ],
+  "why": "13 tens is 10 tens and 3 tens. We exchange 10 tens for 1 hundred.",
+  "say": [
+   "Look at the tens.",
+   "6 + 7 = 13 tens.",
+   "365 + 273 needs an exchange."
+  ],
+  "answer": "365 + 273 = 638 needs an exchange in the tens."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing digit.",
+  "steps": [
+   "Ones: 4 + 6 = 10. Write 0. Exchange 10 ones for 1 ten.",
+   "Tens: 1 + 5 + 1 = 7. There is no exchange.",
+   "Hundreds: the digit + 2 = 4.",
+   "So 4 − 2 = 2. The missing digit is 2: 214 + 256 = 470."
+  ],
+  "why": "We start with the ones. Then we know each exchange.",
+  "say": [
+   "10 ones: exchange.",
+   "7 tens: no exchange.",
+   "The missing digit is 2."
+  ],
+  "answer": "The missing digit is 2: 214 + 256 = 470.",
+  "pic": {
+   "fp": "pxfk7b",
+   "make": [
+    ["Build 256. Build 1 ten and 4 ones above it. The hundreds are missing.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 4}, {"H": 2, "T": 5, "O": 6}]}],
+    ["Push the counters together. Ones: 4 + 6 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 6, "O": 10}]}],
+    ["4 + 6 = 10. Exchange 10 ones for 1 ten.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 6, "O": 10}], "gone": {"O": 10}}],
+    ["Put the new ten with the tens. How many tens now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7}], "add": {"T": 1}}],
+    ["There are 7 tens. The total has 4 hundreds. How many more hundreds do you need?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7}], "add": {"T": 1}}]
+   ],
+   "see": [
+    ["Start with the ones: 4 + 6 = ?", {"k": "own", "marks": [["ring", 151, 37, 52, 164]]}],
+    ["4 + 6 = 10. The 0 is there. Exchange 10 ones: a small 1 in the tens.", {"k": "own", "marks": [["ring", 151, 37, 52, 164], ["t", 139, 50, "1", "g", 19]]}],
+    ["Now the tens. 1 + 5 + 1 = ?", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 97, 37, 52, 164]]}],
+    ["1 + 5 + 1 = 7. The 7 is there. There is no exchange.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 97, 37, 52, 164]]}],
+    ["Look at the hundreds. The missing digit + 2 must make 4.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 43, 37, 52, 164]]}],
+    ["Think of the 4 hundreds. 2 hundreds are here. What is missing?", [{"k": "own", "h": 170, "marks": [["t", 139, 50, "1", "g", 19], ["ring", 43, 37, 52, 164]]}, {"k": "gk", "p": [["pw", "400", ["?", "200"]]]}]],
+    ["So write the missing digit in the box. Add again to check.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19]]}]
+   ]
+  },
+  "box": ["2"]
+ },
+ "youdo-7": {
+  "goal": "We find: the missing digit.",
+  "steps": [
+   "Ones: 7 + 6 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 1 + 1 = 6. There is no exchange.",
+   "Hundreds: the digit + 5 = 7.",
+   "So 7 − 5 = 2. The missing digit is 2: 247 + 516 = 763."
+  ],
+  "why": "We start with the ones. Then we know each exchange.",
+  "say": [
+   "13 ones: exchange.",
+   "6 tens: no exchange.",
+   "The missing digit is 2."
+  ],
+  "answer": "The missing digit is 2: 247 + 516 = 763.",
+  "pic": {
+   "fp": "pxfk7b",
+   "make": [
+    ["Build 516. Build 4 tens and 7 ones above it. The hundreds are missing.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 4, "O": 7}, {"H": 5, "T": 1, "O": 6}]}],
+    ["Push the counters together. Ones: 7 + 6 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 5, "O": 13}]}],
+    ["7 + 6 = 13. Exchange 10 ones for 1 ten.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 5, "O": 13}], "gone": {"O": 10}}],
+    ["Put the new ten with the tens. How many tens now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 3}], "add": {"T": 1}}],
+    ["There are 6 tens. The total has 7 hundreds. How many more hundreds do you need?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 3}], "add": {"T": 1}}]
+   ],
+   "see": [
+    ["Start with the ones: 7 + 6 = ?", {"k": "own", "marks": [["ring", 151, 37, 52, 164]]}],
+    ["7 + 6 = 13. The 3 is there. Exchange 10 ones: a small 1 in the tens.", {"k": "own", "marks": [["ring", 151, 37, 52, 164], ["t", 139, 50, "1", "g", 19]]}],
+    ["Now the tens. 4 + 1 + 1 = ?", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 97, 37, 52, 164]]}],
+    ["4 + 1 + 1 = 6. The 6 is there. There is no exchange.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 97, 37, 52, 164]]}],
+    ["Look at the hundreds. The missing digit + 5 must make 7.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 43, 37, 52, 164]]}],
+    ["Think of the 7 hundreds. 5 hundreds are here. What is missing?", [{"k": "own", "h": 170, "marks": [["t", 139, 50, "1", "g", 19], ["ring", 43, 37, 52, 164]]}, {"k": "gk", "p": [["pw", "700", ["?", "500"]]]}]],
+    ["So write the missing digit in the box. Add again to check.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19]]}]
+   ]
+  },
+  "box": ["2"]
+ },
+ "ido-2": {
+  "goal": "We find: Nouf's mistake and the correct total.",
+  "steps": [
+   "Ones: 6 + 6 = 12. Nouf wrote 12 in one column.",
+   "One column holds 1 digit. Write 2. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 3 + 1 = 8.",
+   "Hundreds: 1 + 3 = 4.",
+   "So 146 + 336 = 482, not 4,712."
+  ],
+  "why": "12 ones is 1 ten and 2 ones. The new ten goes with the tens.",
+  "say": [
+   "12 ones: exchange.",
+   "Write 2 ones. Add 1 ten.",
+   "146 + 336 = 482."
+  ],
+  "answer": "Nouf wrote 12 in the ones and did not exchange. 146 + 336 = 482.",
+  "pic": {
+   "fp": "7p4cz5",
+   "make": [
+    ["Build 146 and 336 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4, "O": 6}, {"H": 3, "T": 3, "O": 6}]}],
+    ["Push the counters together. Ones: 6 + 6 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 12}]}],
+    ["6 + 6 = 12. Nouf wrote 12 in the ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 12}]}],
+    ["10 ones make 1 ten. Take away 10 ones. 2 ones stay.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 12}], "gone": {"O": 10}}],
+    ["Put 1 new ten with the 7 tens. Now count the tens. Read the total.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 2}]}, {"k": "gk", "p": [["row", ["t", "new:"], ["pvc", [10], [1]]]]}]]
+   ],
+   "see": [
+    ["Look at the sum. 146 is less than 200. 336 is less than 400. The total is less than 600.", {"k": "own", "marks": [["ring", 43, 37, 160, 52], ["ring", 43, 93, 160, 52]]}],
+    ["Nouf got 4,712. This is too big. Look at the ones: 6 + 6 = ?", [{"k": "own", "h": 170, "marks": [["ring", 151, 37, 52, 108]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "7", "?"]], {"hl": 2}]]}]],
+    ["6 + 6 = 12. Nouf put 12 in the ones. One column holds 1 digit.", [{"k": "own", "h": 170, "marks": [["ring", 151, 37, 52, 108]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "7", "12"]], {"hl": 2}]]}]],
+    ["12 is 1 ten and 2 ones. Write 2 in the ones. Write a small 1 under the tens.", {"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24]]}],
+    ["So add the tens with the small 1. Then add the hundreds. Write the correct total.", {"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24]]}]
+   ]
+  },
+  "box": ["4", "8"]
+ },
+ "wedo-0": {
+  "goal": "We decide: which column needs an exchange?",
+  "steps": [
+   "Ones: 5 + 6 = 11. This is 10 or more. Write 1.",
+   "Tens: 4 + 2 + 1 = 7. This is less than 10.",
+   "Hundreds: 2 + 3 = 5. This is less than 10.",
+   "So only the ones need an exchange. Circle ones. 245 + 326 = 571."
+  ],
+  "why": "One column holds only 1 digit. 10 ones make 1 ten.",
+  "say": [
+   "5 + 6 = 11 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "The ones need an exchange."
+  ],
+  "answer": "The ones column needs an exchange. 245 + 326 = 571.",
+  "pic": {
+   "fp": "i4h9ze",
+   "make": [
+    ["Build 245 and 326 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4, "O": 5}, {"H": 3, "T": 2, "O": 6}]}],
+    ["Push the counters together. Count the ones. Are there 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 11}], "hl": ["O"]}],
+    ["Now count the tens. Then count the hundreds. Are there 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 11}], "hl": ["T", "H"]}]
+   ],
+   "see": [
+    ["A column needs an exchange when it makes 10 or more. Look at the ones: 5 + 6.", {"k": "own", "marks": [["ring", 151, 37, 52, 108]]}],
+    ["Look at the tens: 4 + 2, and maybe 1 new ten. Is it 10 or more?", {"k": "own", "marks": [["ring", 97, 37, 52, 108]]}],
+    ["Look at the hundreds: 2 + 3. Is it 10 or more?", {"k": "own", "marks": [["ring", 43, 37, 52, 108]]}],
+    ["So circle the column that makes 10 or more. Then find the total.", [{"k": "own"}, {"k": "cards", "items": ["ones", "tens", "hundreds"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["ring", 151, 37, 52, 108]], "crop": [0, 0, 224, 236]},
+    {"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["t", 123, 175, "7", "b", 36], ["ring", 97, 37, 52, 108]], "crop": [0, 0, 224, 236]},
+    {"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["t", 123, 175, "7", "b", 36], ["t", 69, 175, "5", "b", 36], ["ring", 43, 37, 52, 108]], "crop": [0, 0, 224, 236]},
+    [{"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["t", 123, 175, "7", "b", 36], ["t", 69, 175, "5", "b", 36]], "crop": [0, 0, 224, 236]}, {"k": "cards", "items": ["ones", "tens", "hundreds"]}]
+   ]
+  }
+ }
+}

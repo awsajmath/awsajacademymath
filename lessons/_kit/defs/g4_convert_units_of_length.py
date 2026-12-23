@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="Complete the table.", svg=table(["m", "cm"], [[1, "100"], [5, "?"], ["?", "900"]]),
              work=frs("5 m = {B} cm", "{B} m = 900 cm"), a="500 cm; 9 m"),
         dict(prompt="Circle the length that is equal to 2 m.", work=mc(["20 cm", "200 cm", "2,000 cm", "20 mm"]), a="b) 200 cm"),
-        dict(prompt="Tiny says: “45 mm = 450 cm.” Circle True or False.", work=TF + fr("45 mm = {B} cm"), a="False. 45 mm = 4.5 cm."),
+        dict(prompt="Dana says: “45 mm = 450 cm.” Circle True or False.", work=TF + fr("45 mm = {B} cm"), a="False. 45 mm = 4.5 cm."),
     ],
     youdo=[
         dict(stars=1, prompt="Convert.", work=fr("9 cm = {B} mm"), a="90 mm"),
@@ -65,7 +65,7 @@ L = dict(
              a="150 cm, 1,800 mm, 2 m"),
         dict(stars=3, prompt="A ribbon is 2 m long. Noor cuts off 45 cm. How long is the ribbon now?",
              work=frs("2 m = {B} cm", "The ribbon is {B} cm."), a="200 cm; 155 cm", multistep=True),
-        dict(stars=3, prompt="Tiny says: “To convert m to mm, multiply by 100.” Explain why Tiny is wrong.",
+        dict(stars=3, prompt="Hamad says: “To convert m to mm, multiply by 100.” Explain why Hamad is wrong.",
              work=fr("1 m = {B} mm, so multiply by {B}."), a="1,000; 1,000. Multiply by 100 is m to cm.", multistep=True),
     ],
     exit=[
@@ -95,7 +95,7 @@ L["guide"] = guide(
            "Then compare, order and solve word problems."],
     ido_watch=["<b>Uses 1,000 for m to cm:</b> “Which 2 units? 1 m is 100 cm.”", "<b>Reads 7.4 cm as 7 mm 4 cm:</b> “Big marks are cm, small marks are mm.”"],
     talk="Partner A names 2 units; partner B says the fact: “There are ___ ___ in 1 ___.” Then convert one length together.",
-    wedo_watch=["<b>Circles 2,000 cm:</b> “That is 20 m. 1 m is 100 cm.”", "<b>Agrees with Tiny:</b> “mm to cm: fewer cm. Divide by 10.”"],
+    wedo_watch=["<b>Circles 2,000 cm:</b> “That is 20 m. 1 m is 100 cm.”", "<b>Agrees with Dana:</b> “mm to cm: fewer cm. Divide by 10.”"],
     stuck="Give the fact table and a place value chart; reduce to whole numbers only.",
     indep="Check every student's first ★ problem within 2 minutes. Read each word problem aloud.",
     skip="Protect: the 3 facts and whole-number conversions. Leave decimals, ordering and the word problem until it is secure.",
@@ -137,7 +137,7 @@ attach(L, {
           "Frame: “___ m = ___ cm.”", "Count in 100s.", "Writing 5,000. Response: “1 m is 100 cm.”", tools=[MC_]),
         N("In this problem we choose a length.", "2 m = 2 × 100 = 200 cm.", ["The fact: 100 cm in 1 m.", "2 × 100 = 200.", "Circle b)."],
           "Frame: “2 m = 200 cm.”", "Show 2 meter sticks.", "Circling 2,000 cm. Response: “That is 20 m.”", tools=[MC_]),
-        N("In this problem we check Tiny.", "mm to cm: ÷ 10, so 45 mm = 4.5 cm.", ["The fact: 10 mm in 1 cm.", "Small to big: ÷ 10.", "Circle False."],
+        N("In this problem we check Dana.", "mm to cm: ÷ 10, so 45 mm = 4.5 cm.", ["The fact: 10 mm in 1 cm.", "Small to big: ÷ 10.", "Circle False."],
           "Frame: “45 mm = 4.5 cm.”", "Draw 45 mm with a ruler.", "Circling True. Response: “Is 450 cm longer than a ruler?”", tools=[CM, RU(0, 4.5)]),
     ],
     "youdo": [
@@ -160,8 +160,8 @@ attach(L, {
           "Pre-teach “ribbon”, “cuts off”. Frame: “The ribbon is ___ cm.”", "Use a bar model of 200 cm.", "Writing 2 − 45. Response: “Same units first.”",
           tell="“Change to cm. Then subtract.”", reveals="Converts, then subtracts. Skip if overloaded.",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [45, "?"], "unit": "cm"}]),
-        N("In this problem we explain Tiny's mistake.", "1 m = 1,000 mm, so m to mm is × 1,000; × 100 is m to cm.", ["Find the fact: 1 m = 1,000 mm.", "Multiply by 1,000."],
-          "Frame: “There are 1,000 mm in 1 m, so I multiply by 1,000.”", "Use a meter stick: 100 cm, 10 mm each.", "Agreeing with Tiny. Response: “Which 2 units?”",
+        N("In this problem we explain Hamad's mistake.", "1 m = 1,000 mm, so m to mm is × 1,000; × 100 is m to cm.", ["Find the fact: 1 m = 1,000 mm.", "Multiply by 1,000."],
+          "Frame: “There are 1,000 mm in 1 m, so I multiply by 1,000.”", "Use a meter stick: 100 cm, 10 mm each.", "Agreeing with Hamad. Response: “Which 2 units?”",
           tell="“Find the fact for these 2 units.”", reveals="Chooses the right factor. Skip if overloaded.", tools=[MM]),
     ],
     "exit": [

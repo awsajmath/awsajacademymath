@@ -56,9 +56,9 @@ L = dict(
              work=SL, a="0, 15, 19",
              notes="Partners write the number under each word first. ASK: 'Zero is nothing at all. Is it the smallest?' Yes. Then 15, then 19."),
         dict(prompt="Do all the numbers have a ten? Write them in order, smallest first.", svg=nc(named([("8", 8), ("17", 17), ("14", 14)], cell=22)),
-             work=SL, a="8, 14, 17",
+             work=SL, a="No, 8 has no ten. 8, 14, 17",
              notes="ASK: 'Which number has no ten?' 8: it is the smallest. 'Now 17 and 14: both have a ten. Compare the ones.' 14, then 17."),
-        dict(prompt="Tiny writes numbers from greatest to smallest. What could the missing number be?", svg=cards([17, None, 13]),
+        dict(prompt="Fatima writes numbers from greatest to smallest. What could the missing number be?", svg=cards([17, None, 13]),
              work=big("{B}"), a="14, 15 or 16 (any one)",
              notes="ASK: 'Less than 17 and greater than 13: which numbers?' Point to them on the line. 'Can it be 17?' No: it must be smaller than 17."),
         dict(prompt="Order 3, 15 and 10 both ways. 10 is in the middle both times. True or false?", svg=cards([3, 15, 10]),
@@ -80,7 +80,7 @@ L = dict(
         dict(stars=3, prompt="The numbers go smallest to greatest. Draw counters in the middle frames. How many could there be?",
              svg=svg.side_by_side(frames20(9, cell=18), frames20(0, cell=18, nf=2).replace('<svg ', '<svg data-write="1" ', 1), frames20(17, cell=18), gap=26),
              work=fr("I drew {B} counters."), a="Any number from 10 to 16 (more than 9, fewer than 17)."),
-        dict(stars=3, prompt="Tiny writes greatest first: 9, 15, 12. Is Tiny right?", svg=cards([9, 15, 12]),
+        dict(stars=3, prompt="Majid writes greatest first: 9, 15, 12. Is Majid right?", svg=cards([9, 15, 12]),
              work=yes_no() + SL, a="No. 15, 12, 9. 9 has no ten, so it is the smallest."),
     ],
     exit=[
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says 0 is not a number:</b> “Zero is none at all. It is the smallest.”</li><li><b>Picks 17 for the missing number:</b> “It must be smaller than 17.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 20 number line and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the greatest and the smallest, then order 3 numbers both ways. Leave the word cards and the missing-counters problem (★★★) until ordering is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>16, 17, 18: orders smallest first.</li><li>20, 19, 9: orders greatest first.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>16, 17, 18: orders smallest first.</li></ul>
 <h4>Show call</h4><p>Ring 4, 11 and 7 on the 0 to 20 line. “Which is greatest? Which is smallest? Order them, greatest first.” (11, 7, 4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is the greatest.” “___ is the smallest.” “In order: ___, ___, ___.”</p><h4>Support</h4><p>A 0 to 20 number line, ten frames and cubes on the tables.</p>""",
@@ -166,7 +166,7 @@ for p, g in zip(L["youdo"], [
         watch="Drawing 9 or 17. Response: “It must be more than 9 and fewer than 17.”", reveals="Reasons about a number between two numbers. Skip if overloaded."),
     _gd(point="★★★ Spot the ones-only mistake.", ell="Frame: “9 has no ten, so it is the smallest.”", tier2="Build 9, 15 and 12 on frames.",
         steps=["Check the tens.", "9 has no ten.", "Greatest first: 15, 12, 9."], tell="“Look at the tens first.”",
-        watch="Agreeing with Tiny. Response: “Which is furthest along the line?”", reveals="Orders by tens, then ones. Skip if overloaded."),
+        watch="Agreeing with Majid. Response: “Which is furthest along the line?”", reveals="Orders by tens, then ones. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Order 3 numbers smallest first.", reveals="16, 17, 18.", ell="Read the question aloud.",
@@ -212,7 +212,7 @@ upgrade(L, {
         dict(intro="In this problem we order greatest first.", tools=[NL(7, 13, 16)]),
         dict(intro="In this problem we order words and numbers.", tools=[NC(10, 20)]),
         dict(intro="In this problem we find a number between 9 and 17.", tools=[TF(9), TF(17)]),
-        dict(intro="In this problem we check Tiny's order.", tools=[NL(9, 12, 15)]),
+        dict(intro="In this problem we check Majid's order.", tools=[NL(9, 12, 15)]),
     ],
     "exit": [
         dict(intro="In this problem we order 16, 18 and 17.", steps=["Find the smallest: 16.", "Then 17.", "Then 18."]),
@@ -263,7 +263,7 @@ _SUP = {
               dict(concrete=["Put 9 counters on 2 frames and 17 on 2 frames.", "Fill the middle frames with more than 9 and fewer than 17.", "Count: any number 10 to 16."],
                    visual=["Draw the middle frames.", "Draw dots: more than 9, fewer than 17."], say="“The middle number is between 9 and 17. 12 works. 14 works.”",
                    tools=[TF(9), TF(17), NL(9, 17)]),
-              dict(_ord([9, 15, 12], "greatest"), say="“9 has no ten, so it is the smallest. Greatest first: 15, 12, 9. Tiny is not right.”")],
+              dict(_ord([9, 15, 12], "greatest"), say="“9 has no ten, so it is the smallest. Greatest first: 15, 12, 9. Majid is not right.”")],
     "exit": [_ord([16, 18, 17]), _ord([9, 20, 19], "greatest")],
 }
 for _sec, _lst in _SUP.items():
@@ -384,7 +384,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 16, 13, 7', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [16, 7, 13]}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 11, 18, 19', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [11, 19, 18]}),
         dict(mode='say', prompt='Tell me how many could there be.', frame='Any number from 10 to ___.', correct_when='Says it (or points while the adult says it): Any number from 10 to 16 (more than 9, fewer than 17).', tool={'k': 'tenframe', 'count': 9, 'frames': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 15, 12, 9. 9 has no ten, so it is the smallest.', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [9, 15, 12]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 15, 12, 9. 9 has no ten, so it is the smallest.', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [9, 15, 12]}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 16, 17, 18', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [16, 18, 17]}),

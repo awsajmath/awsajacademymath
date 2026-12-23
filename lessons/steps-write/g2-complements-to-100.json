@@ -1,0 +1,582 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "pre-2": {
+  "goal": "We find: 70 + 20 = ?",
+  "steps": [
+   "70 is 7 tens. 20 is 2 tens.",
+   "Think 7 + 2 = 9.",
+   "9 tens is 90.",
+   "So 70 + 20 = 90."
+  ],
+  "why": "7 + 2 = 9, so 7 tens + 2 tens = 9 tens.",
+  "say": [
+   "70 is 7 tens.",
+   "20 is 2 tens.",
+   "7 + 2 = 9.",
+   "70 + 20 = 90."
+  ],
+  "answer": "70 + 20 = 90."
+ },
+ "warm-1": {
+  "goal": "We find: what fraction is shaded?",
+  "steps": [
+   "Count all the equal parts: 4. That is the bottom number.",
+   "Count the shaded parts: 3. That is the top number.",
+   "So 3/4 is shaded: 3 fourths (quarters)."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3/4.",
+  "say": [
+   "4 equal parts: bottom number.",
+   "3 shaded: top number.",
+   "It is 3 fourths."
+  ],
+  "answer": "3/4 is shaded, which is 3 fourths (quarters)."
+ },
+ "pre-0": {
+  "goal": "We find: 4 + ? = 10",
+  "steps": [
+   "The whole is 10. One part is 4.",
+   "Count on from 4: 5, 6, 7, 8, 9, 10. That is 6.",
+   "So 4 + 6 = 10."
+  ],
+  "why": "4 and 6 make 10. They fill the ten frame.",
+  "say": [
+   "The whole is 10.",
+   "One part is 4.",
+   "4 and 6 make 10."
+  ],
+  "answer": "4 + 6 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 3 hundreds, 4 tens and 2 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 2.",
+   "Read the digits from the left.",
+   "So 3 hundreds, 4 tens and 2 ones = 342."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 2 ones is 342.",
+  "say": [
+   "Each count in its column.",
+   "The number is 342."
+  ],
+  "answer": "3 hundreds, 4 tens and 2 ones = 342."
+ },
+ "warm-3": {
+  "goal": "We find: 63 − 27.",
+  "steps": [
+   "Write 63 over 27, ones under ones.",
+   "Ones: 3 is less than 7. Exchange 1 ten: 13 − 7 = 6.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 27 = 36."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 7 = 6.",
+   "63 − 27 = 36."
+  ],
+  "answer": "63 − 27 = 36."
+ },
+ "pre-1": {
+  "goal": "We find: 40 + ? = 100",
+  "steps": [
+   "40 is 4 tens. 100 is 10 tens.",
+   "4 + 6 = 10. We need 6 tens.",
+   "So 40 + 60 = 100."
+  ],
+  "why": "40 and 60 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 60.",
+   "40 + 60 = 100."
+  ],
+  "answer": "40 + 60 = 100."
+ },
+ "youdo-2": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "Start at 65. Jump 5 to 70. Then jump 30 to 100.",
+   "Start at 17. Jump 3 to 20. Then jump 80 to 100.",
+   "Add the 2 jumps for each one.",
+   "So 65 + 35 = 100 and 17 + 83 = 100."
+  ],
+  "why": "The 2 jumps together are the missing part of 100.",
+  "say": [
+   "65 + 35 = 100.",
+   "17 + 83 = 100."
+  ],
+  "answer": "65 + 35 = 100, 17 + 83 = 100.",
+  "keep": [{"k": "open", "stops": ["65", "70", "100"], "at": [0, 15, 60], "jumps": [[0, 1, "+5"], [1, 2, "+30"]]}, {"k": "open", "stops": ["17", "20", "100"], "at": [0, 15, 60], "jumps": [[0, 1, "+3"], [1, 2, "+80"]]}, {"k": "gk", "p": [["eq", "5 + 30 = [?]", 34], ["eq", "3 + 80 = [?]", 34]]}, {"k": "gk", "p": [["eq", "65 + [35] = 100", 34], ["eq", "17 + [83] = 100", 34]]}]
+ },
+ "wedo-1": {
+  "goal": "We decide: which pairs make 100?",
+  "steps": [
+   "The ones must make 10 and the tens must make 9.",
+   "45 + 55: ones 10, tens 9. Yes.",
+   "64 + 46: ones 10, tens 10. That is 110. No.",
+   "61 + 39: ones 10, tens 9. Yes.",
+   "25 + 85: ones 10, tens 10. That is 110. No.",
+   "So circle Yes, No, Yes, No."
+  ],
+  "why": "10 ones and 9 tens make 100.",
+  "say": [
+   "Ones make 10.",
+   "Tens make 9.",
+   "That makes 100."
+  ],
+  "answer": "45 + 55 and 61 + 39 make 100. The other 2 pairs make 110.",
+  "keep": [{"k": "gk", "p": [["eq", "ones: 10", 34], ["eq", "tens: 9", 34], ["eq", "90 + 10 = 100", 34]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 5, 5, {"lab": "55"}], {"gap": 50}], ["eq", "tens: 9   ones: 10", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["b10", 0, 4, 6, {"lab": "46"}], {"gap": 50}], ["eq", "tens: 10   ones: 10", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 1, {"lab": "61"}], ["b10", 0, 3, 9, {"lab": "39"}], {"gap": 50}], ["eq", "tens: 9   ones: 10", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 8, 5, {"lab": "85"}], {"gap": 50}], ["eq", "tens: 10   ones: 10", 30]]}, {"k": "gk", "p": [["tbl", [["Pair", "100?"], ["45 + 55", "Yes"], ["64 + 46", "No"], ["61 + 39", "Yes"], ["25 + 85", "No"]], {"hl": []}]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: 73 + ? = 100.",
+  "steps": [
+   "100 seats. 73 are taken.",
+   "From 73 to 80 is 7.",
+   "From 80 to 100 is 20.",
+   "7 + 20 = 27.",
+   "So 27 seats are empty."
+  ],
+  "why": "73 + 27 = 100.",
+  "say": [
+   "73 and 7 is 80.",
+   "80 and 20 is 100.",
+   "27 seats are empty."
+  ],
+  "answer": "27 seats are empty: 73 + 27 = 100.",
+  "keep": [2, -1, -1, -1, {"k": "gk", "p": [["nl", 70, 100, 1, {"j": [[73, 80, "+7", 1], [80, 100, "+20", 1]], "m": {"73": "r"}, "w": 600, "l": [70, 80, 90, 100]}], ["eq", "7 + 20 = {b:27} seats", 34]]}]
+ },
+ "ido-0": {
+  "goal": "We find: the number that goes with 23 to make 100.",
+  "steps": [
+   "23 + 7 = 30. This is the next ten.",
+   "30 + 70 = 100.",
+   "Put the 2 jumps together.",
+   "So 7 + 70 = 77. 23 + 77 = 100."
+  ],
+  "why": "We jump to the next ten first. Then we count in tens to 100.",
+  "say": [
+   "23 and 7 make 30.",
+   "30 and 70 make 100.",
+   "7 + 70 = 77."
+  ],
+  "answer": "77 squares are not shaded. 23 + 77 = 100.",
+  "pic": {
+   "fp": "1vcaknj",
+   "make": [
+    ["Build 23: 2 rods and 3 cubes.", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}]]}],
+    ["Add cubes until you have 10 cubes. You add 7 cubes. Now you have 30.", {"k": "gk", "p": [["b10", 0, 2, 3, {"a": [0, 0, 7], "lab": "30"}]]}],
+    ["Exchange 10 cubes for 1 rod. Now you have 3 rods. How many more rods make 100?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["t", "+ ? =", "n", 30], ["b10", 1, 0, 0, {"lab": "100"}]]]}]
+   ],
+   "see": [
+    ["Look at the hundred square. 23 squares are shaded. There are 100 squares in all.", {"k": "own"}],
+    ["Go from 23 to the end of the row. Count the white squares: 7. Now we are at 30.", {"k": "own", "marks": [["path", "M65,44 H212 V65 H65 Z", "r"]]}],
+    ["Now count full rows of 10 from 30 to 100: 10, 20, 30, ...", {"k": "own", "marks": [["path", "M65,44 H212 V65 H65 Z", "r"], ["path", "M2,65 H212 V212 H2 Z", "g"]]}],
+    ["Show the same 2 jumps on a number line: 23 to 30, then 30 to 100.", [{"k": "own", "h": 170}, {"k": "open", "stops": ["23", "30", "100"], "at": [23, 30, 100], "jumps": [[0, 1, "+7"], [1, 2, "+70"]]}]],
+    ["So add the 2 jumps. Write how many squares are not shaded.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["7 + 70 = ?", "23 + ? = 100"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the number that goes with 52 to make 100.",
+  "steps": [
+   "52 + 8 = 60. This is the next ten.",
+   "60 + 40 = 100.",
+   "Put the 2 jumps together.",
+   "So 8 + 40 = 48. 52 + 48 = 100."
+  ],
+  "why": "We jump to the next ten first. Then we count in tens to 100.",
+  "say": [
+   "52 and 8 make 60.",
+   "60 and 40 make 100.",
+   "8 + 40 = 48."
+  ],
+  "answer": "52 + 48 = 100. 52 and 48 are complements to 100.",
+  "pic": {
+   "fp": "hknzca",
+   "make": [
+    ["Take a hundred square. Color 52 squares.", {"k": "sq100", "nums": true, "shade": ["1-52"]}],
+    ["Find the next squares, up to 60. This is 8 more squares.", {"k": "sq100", "nums": true, "shade": ["1-52"], "ring": [53, 54, 55, 56, 57, 58, 59, 60]}],
+    ["Color them. Now 60 squares are colored. Count the empty rows. Each row is 10.", {"k": "sq100", "nums": true, "shade": ["1-60"]}]
+   ],
+   "see": [
+    ["Look at the number line. It starts at 52 and stops at 100.", {"k": "own", "marks": [["ring", 16, 92, 48, 42], ["ring", 550, 92, 60, 42]]}],
+    ["The first jump goes to the next ten. 52 to 60 is 8.", {"k": "own", "marks": [["ring", 62, 0, 54, 38]], "crop": [0, -10, 620, 148]}],
+    ["The next jump goes to 100. 60 to 100 is 4 tens. This is 40.", {"k": "own", "marks": [["ring", 328, -6, 62, 38]], "crop": [0, -10, 620, 148]}],
+    ["So add the 2 jumps. Write the complement of 52.", [{"k": "own"}, {"k": "eq", "rows": ["8 + 40 = ?", "52 + ? = 100"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We decide: is Dana right that 33 + 77 = 100?",
+  "steps": [
+   "Ones: 3 + 7 = 10. This is 1 new ten.",
+   "Tens: 3 + 7 + 1 = 11 tens. This is 110, not 100.",
+   "Fix it: 33 + 7 = 40. 40 + 60 = 100.",
+   "So circle No. 7 + 60 = 67, and 33 + 67 = 100."
+  ],
+  "why": "The ones make 1 new ten, so the 2 tens digits must make 9.",
+  "say": [
+   "The ones make 10.",
+   "The tens must make 9.",
+   "33 + 67 = 100."
+  ],
+  "answer": "No, Dana is not right. 33 + 77 = 110. 33 + 67 = 100.",
+  "pic": {
+   "fp": "1uet2dg",
+   "make": [
+    ["Build 33 and 77 with rods and cubes.", [{"k": "gk", "p": [["b10", 0, 3, 3, {"lab": "33"}]]}, {"k": "gk", "p": [["b10", 0, 7, 7, {"lab": "77"}]]}]],
+    ["Put the cubes together. 3 + 7 = ?", {"k": "gk", "p": [["b10", 0, 0, 3, {"a": [0, 0, 7], "lab": "? cubes"}]]}],
+    ["3 + 7 = 10. Exchange the 10 cubes for 1 rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 3, {"a": [0, 0, 7], "lab": "10 cubes"}], ["t", "=", "n", 34], ["b10", 0, 1, 0, {"lab": "1 rod"}]]]}],
+    ["Put all the rods together. 10 rods make 100. Do you have exactly 10 rods?", [{"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 7, 0], ["b10", 0, 0, 0, {"a": [0, 1, 0], "lab": "new"}]]]}, {"k": "gk", "p": [["row", ["t", "10 rods =", "n", 26], ["b10", 1, 0, 0, {"lab": "100"}]]]}]]
+   ],
+   "see": [
+    ["Read what Dana says. Is it true?", {"k": "own", "marks": [["ring", 8, 42, 216, 38]]}],
+    ["Add the ones: 3 + 7 = ?", [{"k": "col", "op": "+", "rows": ["33", "77"], "ans": "__", "heads": true, "hi": [0]}, {"k": "eq", "rows": ["3 + 7 = ?"]}]],
+    ["3 + 7 = 10. Write 0 ones. This makes 1 new ten.", [{"k": "col", "op": "+", "rows": ["33", "77"], "ans": "_0", "heads": true, "hi": [0]}, {"k": "eq", "rows": ["3 + 7 = 10"]}]],
+    ["Add the tens: 3 + 7 and the new ten. We need exactly 10 tens for 100.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["3 + 7 + 1 = ? tens", "100 = 10 tens"]}]],
+    ["Find the right number. Jump from 33 to 40, then to 100. How long is each jump?", [{"k": "own", "h": 130}, {"k": "open", "stops": ["33", "40", "100"], "at": [33, 40, 100], "jumps": [[0, 1, "?"], [1, 2, "?"]]}]],
+    ["The jumps are 7 and 60.", [{"k": "own", "h": 130}, {"k": "open", "stops": ["33", "40", "100"], "at": [33, 40, 100], "jumps": [[0, 1, "+7"], [1, 2, "+60"]]}]],
+    ["So circle Yes or No. Then add the 2 jumps and write the right number.", [{"k": "cards", "items": ["Yes", "No"]}, {"k": "eq", "rows": ["7 + 60 = ?", "33 + ? = 100"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is Saad right that 42 + 68 = 100?",
+  "steps": [
+   "Ones: 2 + 8 = 10. This is 1 new ten.",
+   "Tens: 4 + 6 + 1 = 11 tens. This is 110, not 100.",
+   "Fix it: 42 + 8 = 50. 50 + 50 = 100.",
+   "So circle No. 8 + 50 = 58, and 42 + 58 = 100."
+  ],
+  "why": "The ones make 1 new ten, so the 2 tens digits must make 9.",
+  "say": [
+   "The ones make 10.",
+   "The tens must make 9.",
+   "42 + 58 = 100."
+  ],
+  "answer": "No, Saad is not right. 42 + 68 = 110. 42 + 58 = 100.",
+  "pic": {
+   "fp": "12kqdmv",
+   "make": [
+    ["Build 42 and 68 with rods and cubes.", [{"k": "gk", "p": [["b10", 0, 4, 2, {"lab": "42"}]]}, {"k": "gk", "p": [["b10", 0, 6, 8, {"lab": "68"}]]}]],
+    ["Put the cubes together. 2 + 8 = ?", {"k": "gk", "p": [["b10", 0, 0, 2, {"a": [0, 0, 8], "lab": "? cubes"}]]}],
+    ["2 + 8 = 10. Exchange the 10 cubes for 1 rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 2, {"a": [0, 0, 8], "lab": "10 cubes"}], ["t", "=", "n", 34], ["b10", 0, 1, 0, {"lab": "1 rod"}]]]}],
+    ["Put all the rods together. 10 rods make 100. Do you have exactly 10 rods?", [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["b10", 0, 6, 0], ["b10", 0, 0, 0, {"a": [0, 1, 0], "lab": "new"}]]]}, {"k": "gk", "p": [["row", ["t", "10 rods =", "n", 26], ["b10", 1, 0, 0, {"lab": "100"}]]]}]]
+   ],
+   "see": [
+    ["Read what Saad says. Is it true?", {"k": "own", "marks": [["ring", 8, 42, 216, 38]]}],
+    ["Add the ones: 2 + 8 = ?", [{"k": "col", "op": "+", "rows": ["42", "68"], "ans": "__", "heads": true, "hi": [0]}, {"k": "eq", "rows": ["2 + 8 = ?"]}]],
+    ["2 + 8 = 10. Write 0 ones. This makes 1 new ten.", [{"k": "col", "op": "+", "rows": ["42", "68"], "ans": "_0", "heads": true, "hi": [0]}, {"k": "eq", "rows": ["2 + 8 = 10"]}]],
+    ["Add the tens: 4 + 6 and the new ten. We need exactly 10 tens for 100.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["4 + 6 + 1 = ? tens", "100 = 10 tens"]}]],
+    ["Find the right number. Jump from 42 to 50, then to 100. How long is each jump?", [{"k": "own", "h": 130}, {"k": "open", "stops": ["42", "50", "100"], "at": [42, 50, 100], "jumps": [[0, 1, "?"], [1, 2, "?"]]}]],
+    ["The jumps are 8 and 50.", [{"k": "own", "h": 130}, {"k": "open", "stops": ["42", "50", "100"], "at": [42, 50, 100], "jumps": [[0, 1, "+8"], [1, 2, "+50"]]}]],
+    ["So circle Yes or No. Then add the 2 jumps and write the right number.", [{"k": "cards", "items": ["Yes", "No"]}, {"k": "eq", "rows": ["8 + 50 = ?", "42 + ? = 100"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the number that goes with 34 to make 100.",
+  "steps": [
+   "34 + 6 = 40. This is the next ten.",
+   "40 + 60 = 100.",
+   "Put the 2 jumps together.",
+   "So 6 + 60 = 66. 34 + 66 = 100."
+  ],
+  "why": "We jump to the next ten first. Then we count in tens to 100.",
+  "say": [
+   "34 and 6 make 40.",
+   "40 and 60 make 100.",
+   "6 + 60 = 66."
+  ],
+  "answer": "34 + 66 = 100. 34 and 66 are complements to 100.",
+  "pic": {
+   "fp": "9cjcil",
+   "make": [
+    ["Take a hundred square. Color 34 squares.", {"k": "sq100", "nums": true, "shade": ["1-34"]}],
+    ["Find the next squares, up to 40. This is 6 more squares.", {"k": "sq100", "nums": true, "shade": ["1-34"], "ring": [35, 36, 37, 38, 39, 40]}],
+    ["Color them. Now 40 squares are colored. Count the empty rows. Each row is 10.", {"k": "sq100", "nums": true, "shade": ["1-40"]}]
+   ],
+   "see": [
+    ["Look at the model. The whole is 100. One part is 34. The other part is empty.", {"k": "own", "marks": [["ring", 83, 84, 70, 70]], "crop": [-60, -2, 274, 162]}],
+    ["Start at 34. Jump to the next ten. 34 to 40 is 6.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "open", "stops": ["34", "40", "100"], "at": [34, 40, 100], "jumps": [[0, 1, "+6"]]}]],
+    ["Now jump from 40 to 100. Count in tens. This is 60.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "open", "stops": ["34", "40", "100"], "at": [34, 40, 100], "jumps": [[0, 1, "+6"], [1, 2, "+60"]]}]],
+    ["So add the 2 jumps. Write the other part in the empty circle.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "eq", "rows": ["6 + 60 = ?", "34 + ? = 100"]}]]
+   ]
+  },
+  "fill": ["66", "66", "66"]
+ },
+ "youdo-1": {
+  "goal": "We find: the number that goes with 28 to make 100.",
+  "steps": [
+   "28 + 2 = 30. This is the next ten.",
+   "30 + 70 = 100.",
+   "Put the 2 jumps together.",
+   "So 2 + 70 = 72. 28 + 72 = 100."
+  ],
+  "why": "We jump to the next ten first. Then we count in tens to 100.",
+  "say": [
+   "28 and 2 make 30.",
+   "30 and 70 make 100.",
+   "2 + 70 = 72."
+  ],
+  "answer": "28 + 72 = 100. 28 and 72 are complements to 100.",
+  "pic": {
+   "fp": "9bx0dc",
+   "make": [
+    ["Build 28: 2 rods and 8 cubes.", {"k": "gk", "p": [["b10", 0, 2, 8, {"lab": "28"}]]}],
+    ["Add cubes until you have 10 cubes. You add 2 cubes. Now you have 30.", {"k": "gk", "p": [["b10", 0, 2, 8, {"a": [0, 0, 2], "lab": "30"}]]}],
+    ["Exchange 10 cubes for 1 rod. Now you have 3 rods. How many more rods make 100?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["t", "+ ? =", "n", 30], ["b10", 1, 0, 0, {"lab": "100"}]]]}]
+   ],
+   "see": [
+    ["Look at the model. The whole is 100. One part is 28. The other part is empty.", {"k": "own", "marks": [["ring", 83, 84, 70, 70]], "crop": [-60, -2, 274, 162]}],
+    ["Start at 28. Jump to the next ten. 28 to 30 is 2.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "line", "lo": 20, "hi": 40, "step": 1, "lab": [20, 28, 30, 40], "jumps": [[28, 30, "+2"]]}]],
+    ["The red dot is 28. Now jump from 30 to 100. This is 7 tens, 70.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "line", "lo": 20, "hi": 100, "step": 10, "jumps": [[28, 30, "+2"], [30, 100, "+70"]], "pts": [[28, "", "r"]]}]],
+    ["So add the 2 jumps. Write the other part in the empty circle.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "eq", "rows": ["2 + 70 = ?", "28 + ? = 100"]}]]
+   ]
+  },
+  "fill": ["72", "72", "72"]
+ },
+ "wedo-2": {
+  "goal": "We find: the number that goes with 19 to make 100.",
+  "steps": [
+   "19 + 1 = 20. This is the next ten.",
+   "20 + 80 = 100.",
+   "Put the 2 jumps together.",
+   "So 1 + 80 = 81. 19 + 81 = 100."
+  ],
+  "why": "We jump to the next ten first. Then we count in tens to 100.",
+  "say": [
+   "19 and 1 make 20.",
+   "20 and 80 make 100.",
+   "1 + 80 = 81."
+  ],
+  "answer": "19 + 81 = 100. 19 and 81 are complements to 100.",
+  "pic": {
+   "fp": "5y90bk",
+   "make": [
+    ["Build 19: 1 rod and 9 cubes.", {"k": "gk", "p": [["b10", 0, 1, 9, {"lab": "19"}]]}],
+    ["Add cubes until you have 10 cubes. You add 1 cube. Now you have 20.", {"k": "gk", "p": [["b10", 0, 1, 9, {"a": [0, 0, 1], "lab": "20"}]]}],
+    ["Exchange 10 cubes for 1 rod. Now you have 2 rods. How many more rods make 100?", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["t", "+ ? =", "n", 30], ["b10", 1, 0, 0, {"lab": "100"}]]]}]
+   ],
+   "see": [
+    ["Look at the number line. It goes from 19 to 100. The 2 jumps are empty.", {"k": "own", "marks": [["ring", 38, 23, 58, 37], ["ring", 308, 5, 58, 37]]}],
+    ["The next ten after 19 is 20. 19 to 20 is 1.", {"k": "own", "marks": [["t", 67, 42, "1", "b", 24]]}],
+    ["Count in tens from 20 to 100. Each jump is 10.", [{"k": "own", "marks": [["t", 67, 42, "1", "b", 24], ["t", 337, 24, "?", "r", 22]]}, {"k": "line", "lo": 20, "hi": 100, "step": 10, "jumps": [[20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}]],
+    ["So write the big jump. Then add the 2 jumps to find the complement.", [{"k": "own", "marks": [["t", 67, 42, "1", "b", 24], ["t", 337, 24, "?", "r", 22]]}, {"k": "eq", "rows": ["19 + ? = 100"]}]]
+   ]
+  },
+  "fill": ["80", "81"]
+ },
+ "youdo-3": {
+  "goal": "We find: the number that goes with 58 to make 100.",
+  "steps": [
+   "58 + 2 = 60. This is the next ten.",
+   "60 + 40 = 100.",
+   "Put the 2 jumps together.",
+   "So 2 + 40 = 42. 58 + 42 = 100."
+  ],
+  "why": "We jump to the next ten first. Then we count in tens to 100.",
+  "say": [
+   "58 and 2 make 60.",
+   "60 and 40 make 100.",
+   "2 + 40 = 42."
+  ],
+  "answer": "58 + 42 = 100. 58 and 42 are complements to 100.",
+  "pic": {
+   "fp": "1uh1fv8",
+   "make": [
+    ["Take a hundred square. Color 58 squares.", {"k": "sq100", "nums": true, "shade": ["1-58"]}],
+    ["Find the next squares, up to 60. This is 2 more squares.", {"k": "sq100", "nums": true, "shade": ["1-58"], "ring": [59, 60]}],
+    ["Color them. Now 60 squares are colored. Count the empty rows. Each row is 10.", {"k": "sq100", "nums": true, "shade": ["1-60"]}]
+   ],
+   "see": [
+    ["Look at the number line. It goes from 58 to 100. The next ten and the jumps are empty.", {"k": "own", "marks": [["ring", 38, 23, 58, 37], ["ring", 308, 5, 58, 37], ["ring", 63, 112, 62, 40]]}],
+    ["The next ten after 58 is 60. 58 to 60 is 2.", {"k": "own", "marks": [["t", 94, 131, "60", "b", 26], ["t", 67, 42, "2", "b", 24]]}],
+    ["Count in tens from 60 to 100. Each jump is 10.", [{"k": "own", "marks": [["t", 94, 131, "60", "b", 26], ["t", 67, 42, "2", "b", 24], ["t", 337, 24, "?", "r", 22]]}, {"k": "line", "lo": 60, "hi": 100, "step": 10, "jumps": [[60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}]],
+    ["So write the big jump. Then add the 2 jumps to find the complement.", [{"k": "own", "marks": [["t", 94, 131, "60", "b", 26], ["t", 67, 42, "2", "b", 24], ["t", 337, 24, "?", "r", 22]]}, {"k": "eq", "rows": ["58 + ? = 100"]}]]
+   ]
+  },
+  "fill": ["40", "42"]
+ },
+ "wedo-3": {
+  "goal": "We find: how many more dirhams Noor needs to have 100.",
+  "steps": [
+   "Count the coins: 25 + 25 + 10 + 1 + 1 = 62.",
+   "62 + 8 = 70.",
+   "70 + 30 = 100.",
+   "So 8 + 30 = 38. Noor needs 38 dirhams more."
+  ],
+  "why": "62 dirhams and the missing dirhams make 100 dirhams, which is 1 riyal.",
+  "say": [
+   "Noor has 62 dirhams.",
+   "62 and 8 make 70.",
+   "Noor needs 38 dirhams more."
+  ],
+  "answer": "Noor has 62 dirhams. Noor needs 38 dirhams more.",
+  "pic": {
+   "fp": "115clcy",
+   "make": [
+    ["Take the same coins as Noor. Count them: 25, 50, 60, 61, 62.", {"k": "gk", "p": [["mon", ["c25", "c25", "c10", "c1", "c1"], {"lab": "62 dh"}]]}],
+    ["Add coins to get to 70 dh. One 5 and three 1s make 8 dh.", {"k": "gk", "p": [["mon", ["c25", "c25", "c10", "c1", "c1"], {"lab": "62 dh"}], ["mon", ["c5", "c1", "c1", "c1"], {"lab": "8 dh more"}]]}],
+    ["Now you have 70 dh. Add 10 dh coins until you have 100 dh. How much did you add in all?", {"k": "gk", "p": [["mon", ["c25", "c25", "c10", "c1", "c1"], {"lab": "62 dh"}], ["mon", ["c5", "c1", "c1", "c1", "c10"], {"q": 1, "lab": "? dh more"}]]}]
+   ],
+   "see": [
+    ["Look at Noor's coins. Read the number on each coin.", {"k": "own"}],
+    ["Count on, coin by coin. Noor has 62 dirhams.", {"k": "own", "marks": [["t", 36, 84, "25", "b", 20], ["t", 110, 84, "50", "b", 20], ["t", 182, 84, "60", "b", 20], ["t", 249, 84, "61", "b", 20], ["t", 313, 84, "62", "b", 20]], "crop": [0, 0, 344, 102]}],
+    ["Noor needs 100 dirhams. Start at 62. Jump 8 to the next ten, 70.", [{"k": "own", "h": 130}, {"k": "open", "stops": ["62 dh", "70 dh", "100 dh"], "at": [62, 70, 100], "jumps": [[0, 1, "+8"]]}]],
+    ["Jump from 70 to 100. This is 3 tens, 30 dirhams.", [{"k": "own", "h": 130}, {"k": "open", "stops": ["62 dh", "70 dh", "100 dh"], "at": [62, 70, 100], "jumps": [[0, 1, "+8"], [1, 2, "+30"]]}]],
+    ["So add the 2 jumps. Write how much more Noor needs.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["8 + 30 = ?", "62 + ? = 100"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the number that goes with 41 to make 100.",
+  "steps": [
+   "41 + 9 = 50. This is the next ten.",
+   "50 + 50 = 100.",
+   "Put the 2 jumps together.",
+   "So 9 + 50 = 59. 41 + 59 = 100."
+  ],
+  "why": "We jump to the next ten first. Then we count in tens to 100.",
+  "say": [
+   "41 and 9 make 50.",
+   "50 and 50 make 100.",
+   "9 + 50 = 59."
+  ],
+  "answer": "41 + 59 = 100. 41 and 59 are complements to 100.",
+  "pic": {
+   "fp": "1ky4yuc",
+   "make": [
+    ["Build 41: 4 rods and 1 cube.", {"k": "gk", "p": [["b10", 0, 4, 1, {"lab": "41"}]]}],
+    ["Add cubes until you have 10 cubes. You add 9 cubes. Now you have 50.", {"k": "gk", "p": [["b10", 0, 4, 1, {"a": [0, 0, 9], "lab": "50"}]]}],
+    ["Exchange 10 cubes for 1 rod. Now you have 5 rods. How many more rods make 100?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["t", "+ ? =", "n", 30], ["b10", 1, 0, 0, {"lab": "100"}]]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 100. One part is 41. Find the other part.", {"k": "own", "marks": [["path", "M162,53 H381 V93 H162 Z", "r"]]}],
+    ["Start at 41. Jump to the next ten. 41 to 50 is 9.", [{"k": "own", "h": 130}, {"k": "open", "stops": ["41", "50", "100"], "at": [41, 50, 100], "jumps": [[0, 1, "+9"]]}]],
+    ["Now jump from 50 to 100. This is 5 tens, 50.", [{"k": "own", "h": 130}, {"k": "open", "stops": ["41", "50", "100"], "at": [41, 50, 100], "jumps": [[0, 1, "+9"], [1, 2, "+50"]]}]],
+    ["So add the 2 jumps. Write the other part.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["9 + 50 = ?", "41 + ? = 100"]}]]
+   ]
+  },
+  "fill": ["59", "59", "59"]
+ },
+ "youdo-6": {
+  "goal": "We find: the pairs that do not make 100.",
+  "steps": [
+   "86 + 16: 6 + 6 = 12 ones, 10 tens and 2 ones. This is 102.",
+   "23 + 77 = 100 and 91 + 9 = 100. These are complements.",
+   "47 + 43: 10 ones, 9 tens in all. This is 90.",
+   "55 + 55: 10 ones, 11 tens in all. This is 110.",
+   "So circle 86 + 16, 47 + 43 and 55 + 55."
+  ],
+  "why": "To make 100 the ones make 10, and all the tens make 10 tens.",
+  "say": [
+   "Add the ones.",
+   "Add the tens and the new ten.",
+   "Is it exactly 100?"
+  ],
+  "answer": "86 + 16, 47 + 43 and 55 + 55 are not complements to 100.",
+  "pic": {
+   "fp": "wvtymf",
+   "make": [
+    ["Build the first pair: 86 and 16.", [{"k": "gk", "p": [["b10", 0, 8, 6, {"lab": "86"}]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"lab": "16"}]]}]],
+    ["Put the cubes together. Exchange 10 cubes for 1 rod. Are there cubes left over?", {"k": "gk", "p": [["row", ["b10", 0, 0, 6, {"a": [0, 0, 6], "lab": "6 + 6 cubes"}], ["t", "10 cubes = 1 rod", "n", 24]]]}],
+    ["Build 47 and 43. Exchange 10 cubes for 1 rod. Do you have 10 rods?", [{"k": "gk", "p": [["b10", 0, 4, 7, {"lab": "47"}]]}, {"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "43"}]]}]],
+    ["Do the same with the other cards. 100 is exactly 10 rods and no cubes.", [{"k": "own"}, {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 rods"}], ["t", "=", "n", 34], ["b10", 1, 0, 0, {"lab": "100"}]]]}]]
+   ],
+   "see": [
+    ["Read the 5 cards. Two numbers that make 100 are complements to 100.", {"k": "own"}],
+    ["Add the ones on each card. For 100, the ones must make exactly 10.", [{"k": "own"}, {"k": "tab", "head": ["pair", "ones", "tens and the new ten"], "rows": [["86 + 16", "6 + 6 = 12", ""], ["23 + 77", "3 + 7 = 10", ""], ["47 + 43", "7 + 3 = 10", ""], ["91 + 9", "1 + 9 = 10", ""], ["55 + 55", "5 + 5 = 10", ""]], "first": true, "hc": [1]}]],
+    ["The ones make 1 new ten. Add it to the tens: 8 + 1 + 1 on the first card.", [{"k": "own"}, {"k": "tab", "head": ["pair", "ones", "tens and the new ten"], "rows": [["86 + 16", "6 + 6 = 12", "8 + 1 + 1"], ["23 + 77", "3 + 7 = 10", ""], ["47 + 43", "7 + 3 = 10", ""], ["91 + 9", "1 + 9 = 10", ""], ["55 + 55", "5 + 5 = 10", ""]], "first": true, "hr": [0]}]],
+    ["Do this for every card. For 100, there must be exactly 10 tens.", [{"k": "own"}, {"k": "tab", "head": ["pair", "ones", "tens and the new ten"], "rows": [["86 + 16", "6 + 6 = 12", "8 + 1 + 1"], ["23 + 77", "3 + 7 = 10", "2 + 7 + 1"], ["47 + 43", "7 + 3 = 10", "4 + 4 + 1"], ["91 + 9", "1 + 9 = 10", "9 + 0 + 1"], ["55 + 55", "5 + 5 = 10", "5 + 5 + 1"]], "first": true, "hc": [2]}]],
+    ["So circle each card that does not make 10 tens and 0 ones.", [{"k": "own"}, {"k": "tab", "head": ["pair", "ones", "tens and the new ten"], "rows": [["86 + 16", "6 + 6 = 12", "8 + 1 + 1"], ["23 + 77", "3 + 7 = 10", "2 + 7 + 1"], ["47 + 43", "7 + 3 = 10", "4 + 4 + 1"], ["91 + 9", "1 + 9 = 10", "9 + 0 + 1"], ["55 + 55", "5 + 5 = 10", "5 + 5 + 1"]], "first": true}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: two pairs of cards that make 100.",
+  "steps": [
+   "37 needs 3 ones and 6 tens.",
+   "45 needs 5 ones and 5 tens.",
+   "64 needs 6 ones. There is no card with 6 ones.",
+   "So 37 + 63 = 100 and 45 + 55 = 100. 64 is left over."
+  ],
+  "why": "The ones make 10. This is 1 new ten, so the tens digits make 9.",
+  "say": [
+   "The ones make 10.",
+   "The tens digits make 9.",
+   "37 and 63, 45 and 55."
+  ],
+  "answer": "37 + 63 = 100 and 45 + 55 = 100. The card 64 is left over.",
+  "pic": {
+   "fp": "13me920",
+   "make": [
+    ["Put the 5 number cards on the table.", {"k": "own"}],
+    ["Take card 37. Build it. How many cubes make a new ten?", [{"k": "own", "marks": [["ring", -3, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "gk", "p": [["b10", 0, 3, 7, {"lab": "37 + ? = 40"}]]}]],
+    ["Add 3 cubes. 37 + 3 = 40.", [{"k": "own", "marks": [["ring", -3, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "gk", "p": [["b10", 0, 3, 7, {"a": [0, 0, 3], "lab": "37 + 3 = 40"}]]}]],
+    ["40 is 4 rods. Count the rods you need to make 10 rods. Find the card with these rods and 3 cubes.", [{"k": "own", "marks": [["ring", -3, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["t", "+ ? =", "n", 30], ["b10", 1, 0, 0, {"lab": "100"}]]]}]],
+    ["Do the same with card 45. How many cubes make a new ten?", [{"k": "own", "marks": [["ring", 79, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45 + ? = 50"}], ["t", "+ ? =", "n", 30], ["b10", 1, 0, 0, {"lab": "100"}]]]}]],
+    ["Add 5 cubes. 45 + 5 = 50. Which card do you need?", [{"k": "own", "marks": [["ring", 79, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"a": [0, 0, 5], "lab": "45 + 5 = 50"}], ["t", "+ ? =", "n", 30], ["b10", 1, 0, 0, {"lab": "100"}]]]}]]
+   ],
+   "see": [
+    ["Read the 5 cards. We need 2 pairs. Each pair makes 100.", {"k": "own"}],
+    ["Start with 37. It has 7 ones. How many more ones make 10?", [{"k": "own", "marks": [["ring", -3, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "eq", "rows": ["7 + ? = 10 ones"]}]],
+    ["7 + 3 = 10. Look for a card with 3 ones.", [{"k": "own", "marks": [["ring", -3, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "eq", "rows": ["7 + 3 = 10 ones"]}]],
+    ["Check the tens. The ones make 1 new ten. How many more tens make 10?", [{"k": "own", "marks": [["ring", -3, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "eq", "rows": ["3 + ? + 1 = 10 tens"]}]],
+    ["Now take 45. It has 5 ones. Which card makes 10 ones? Check the tens too.", [{"k": "own", "marks": [["ring", 79, -3, 82, 68]], "crop": [-10, -10, 424, 82]}, {"k": "eq", "rows": ["5 + ? = 10 ones", "4 + ? + 1 = 10 tens"]}]],
+    ["So write the 2 pairs. One card is left over.", [{"k": "own"}, {"k": "eq", "rows": ["37 + ? = 100", "45 + ? = 100"]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the number that goes with 46 to make 100.",
+  "steps": [
+   "Draw a number line. Start at 46.",
+   "Jump to the next ten: 46 to 50 is 4.",
+   "Jump to 100: 50 to 100 is 50.",
+   "So 4 + 50 = 54. 46 + 54 = 100."
+  ],
+  "why": "Two numbers that make 100 are complements to 100. The 2 jumps together are the missing number.",
+  "say": [
+   "Start at 46.",
+   "Jump 4 to 50.",
+   "Jump 50 to 100.",
+   "46 + 54 = 100."
+  ],
+  "answer": "46 + 54 = 100.",
+  "keep": [{"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": 10, "jumps": [], "pts": [[46, "46", "r"]]}, {"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": 10, "jumps": [[46, 50, "+4"]], "pts": [[46, "46", "r"]]}, [{"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": 10, "jumps": [[46, 50, "+4"], [50, 100, "+50"]], "pts": [[46, "46", "r"]]}, {"k": "eq", "rows": ["4 + 50 = ?"]}], [{"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": 10, "jumps": [[46, 50, "+4"], [50, 100, "+50"]], "pts": [[46, "46", "r"]]}, {"k": "eq", "rows": ["4 + 50 = 54", "46 + 54 = 100"]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: do 18 and 92 make 100?",
+  "steps": [
+   "Add 18 and 92. Ones: 8 + 2 = 10. Write 0. Exchange 10 ones for 1 ten.",
+   "Tens: 1 + 9 + 1 = 11 tens. The total is 110.",
+   "110 is not 100. It is 10 too many.",
+   "So circle No. 18 + 82 = 100."
+  ],
+  "why": "Complements to 100 make exactly 100. The ones make 1 ten, so the tens need to make only 9.",
+  "say": [
+   "The ones make 10.",
+   "The tens make 11.",
+   "110 is not 100.",
+   "18 + 82 = 100."
+  ],
+  "answer": "No. 18 + 82 = 100.",
+  "keep": [{"k": "col", "op": "+", "rows": ["18", "92"], "ans": "__0", "hi": [0], "carry": {"1": "1"}, "heads": true}, {"k": "col", "op": "+", "rows": ["18", "92"], "ans": "110", "hi": [1], "carry": {"1": "1"}, "heads": true}, [{"k": "col", "op": "+", "rows": ["18", "92"], "ans": "110", "hi": [], "carry": {"1": "1"}, "heads": true}, {"k": "eq", "rows": ["110 is 10 more than 100"]}], [{"k": "col", "op": "+", "rows": ["18", "82"], "ans": "100", "hi": [], "carry": {"1": "1"}, "heads": true}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+ }
+}

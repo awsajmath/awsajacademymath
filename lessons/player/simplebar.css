@@ -125,6 +125,8 @@ html.sb.aplus #apdeck > #sbar.tight .sb-b.clr .sb-w{display:none}
 #sbar.tightest .sb-in{gap:4px}
 #sbar.tightest .sb-gap{width:2px}
 #sbar.tightest .sb-b.clr .sb-w{display:none}
+/* still too wide (e.g. 3 pins on a 1366 px classic bar; W3 Fixes): Pen, Eraser, Magic color and Magic answer keep only their icon (the word stays in the tip) */
+#sbar.tight4 .sb-b:is([data-sb=pen],[data-sb=eraser],[data-sb=mgcolor],[data-sb=mganswer]) .sb-w{display:none}
 /* Back and Next: bigger targets that answer a light or slightly moving touch (Tim 14 Dec; simplebar.js quickTap) */
 #sbar [data-sb="back"], #sbar [data-sb="next"]{touch-action:none;-webkit-user-select:none;user-select:none}
 #sbar [data-sb="back"].sb-press, #sbar [data-sb="next"].sb-press{filter:brightness(.88);transform:scale(.97)}

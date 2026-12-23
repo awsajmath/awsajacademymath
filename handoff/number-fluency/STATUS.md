@@ -1,0 +1,20 @@
+# Number Fluency, Phase 1 (job M2), 18 Dec 2026
+
+Spec: /mnt/project-files/m-jobs/fast-facts/NUMBER_FLUENCY.md. Pictures: /mnt/project-files/number-fluency/built/.
+
+Built (branch claude/project-thread-set5ph):
+- lessons/player/numfluency.js: header button (before Resources), panel (This lesson's mix, Pick skills, Settings, Print), whole class round, one student, recording paper. Loaded by nav.js. The panel lives in a shadow root so the player's .row/.bar/.card rules cannot leak in.
+- lessons/player/fluency/<grade>.json + index.json: made by lessons/_kit/build_number_fluency.py from lessons/papers/fluency/<grade>.json (the paper ladders). Re-run it when the ladders change.
+- lessons/_kit/check_number_fluency.py: works out every fact again (2,536 facts, 0 wrong).
+- No student or class data: only settings in localStorage awsajNF:set; picks in sessionStorage per lesson.
+
+Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 print page types, the pathway card.
+
+## Part 2: practice sheets (18 Dec)
+- lessons/player/nfprint.js (window.AwsajNFPrint), loaded by numfluency.js when Print > Practice sheets opens.
+- Page types: across (one skill; mixed review when several picks), stacked, runs, sections, division three ways, picture facts. Options: 20/30/40/fill the page, timer (sprint strip), answer key page, twin sets, set code NF-#### (same picks + page + code = same problems).
+- Long facts take 2+ columns (pack() keeps numbers in reading order); full pages share space by fr rows.
+- Paper shows levels only; skill picks show the skill pill, no level pill.
+- Checks: node lessons/_kit/check_nfprint.js (pictures, stacked, division, numbering, no grade on paper). Fit sweep: every grade x level x page x options, no cell spills (script was /tmp/nf2/sweep.js, scratch).
+- Pictures: /mnt/project-files/number-fluency/print-built/.
+- Not built (catalog, later): homework half page, ladder 20, eight-up, four-box cards/work, chains, step practice, level map, progress chart (no student data), answer-only templates beyond the recording paper.

@@ -55,7 +55,7 @@
   // ======================================================================== check_addsub
   var AS = [
     { k: 'w5', g: ['K'] }, { k: 'w10', g: ['K', 'G1'] }, { k: 'w20', g: ['K', 'G1', 'G2'] }, { k: '2d', g: ['G1', 'G2'] },
-    { k: 'tens', g: ['G1', 'G2'] }, { k: 'place', g: ['G2', 'G3'] }, { k: '2dx', g: ['G2', 'G3'] }, { k: '3dx', g: ['G3', 'G4'] }, { k: '4dx', g: ['G3', 'G4'] }, { k: '5dx', g: ['G4'] }];
+    { k: 'tens', g: ['G1', 'G2'] }, { k: 'place', g: ['G2', 'G3'] }, { k: '2dx', g: ['G1', 'G2', 'G3'] }, { k: '3d', g: ['G2', 'G3'] }, { k: '3dx', g: ['G2', 'G3', 'G4'] }, { k: '4dx', g: ['G3', 'G4'] }, { k: '5dx', g: ['G4'] }];
   Regen.register('check_addsub', {
     label: 'True or False: an addition or subtraction sentence', grades: ['K', 'G1', 'G2', 'G3', 'G4'], defaults: {},
     tiers: function (P) { return tiersOf(AS, P); },
@@ -84,18 +84,22 @@
           a = ri(r, 101, 899); var pl = [1, 10, 100][ri(r, 0, 2)]; b = ri(r, 1, 9) * pl;
           if (add ? hasCarry(a, b) || a + b > 999 : b >= a || hasBorrow(a, b)) continue; // the place changes on its own
           if (!oneDigit(b) || a % 10 === 0) continue;
+        } else if (t.k === '3d') {          // 476 − 52: a 3-digit number, no exchange
+          a = ri(r, 121, 989); b = ri(r, 12, 689);
+          if (oneDigit(b) || a % 10 === 0 || (add ? hasCarry(a, b) || a + b > 999 : b >= a - 9 || hasBorrow(a, b))) continue;
         } else {
           D = t.k === '2dx' ? 2 : t.k === '3dx' ? 3 : t.k === '4dx' ? 4 : 5;
           a = ri(r, Math.pow(10, D - 1), Math.pow(10, D) - 1); b = ri(r, Math.pow(10, D - (D > 3 ? 2 : 1)), Math.pow(10, D) - 1);
           if (oneDigit(b) || b >= a && !add) continue;
           if (add ? !hasCarry(a, b) : !hasBorrow(a, b)) continue;
+          if (add && (P.grade === 'G1' && a + b > 100 || (P.grade === 'G2' || P.grade === 'G3') && D < 4 && a + b > 999)) continue; // inside the grade's numbers
           if (String(Math.max(a, b)).length !== D || Math.max(a, b) <= 20) continue;
         }
         var c = add ? a + b : a - b, wrong, why;
-        if (t.k === 'w5' || t.k === 'w10' || t.k === 'w20') { wrong = c + (r() < 0.5 ? 1 : -1); why = fmt(wrong) + ' = counted the start number as a jump.'; }
+        if (t.k === 'w5' || t.k === 'w10' || t.k === 'w20') { wrong = c + (r() < 0.5 ? 1 : -1); why = fmt(wrong) + (add === wrong < c ? ' = counted the start number as a jump.' : ' = counted one jump too many.'); }
         else if (t.k === 'tens') {
           if (r() < 0.5) { wrong = c / 10; why = fmt(wrong) + ' = left off the 0 of the tens.'; } else { wrong = c + (r() < 0.5 ? 10 : -10); why = fmt(wrong) + ' = counted the tens wrong.'; }
-        } else if (t.k === '2d') { wrong = c + (r() < 0.5 ? 10 : -10); why = fmt(wrong) + ' = counted the tens wrong.'; }
+        } else if (t.k === '2d' || t.k === '3d') { wrong = c + (r() < 0.5 ? 10 : -10); why = fmt(wrong) + ' = counted the tens wrong.'; }
         else if (t.k === 'place') {
           var up = b < 100 ? b * 10 : b / 10; wrong = add ? a + up : a - up;
           why = fmt(wrong) + ' = changed the ' + (up >= 100 ? 'hundreds' : up >= 10 ? 'tens' : 'ones') + ', not the ' + (b >= 100 ? 'hundreds' : b >= 10 ? 'tens' : 'ones') + '.';
@@ -111,7 +115,7 @@
       return finish(P, v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(c), v.shown === c, 'Work out ' + e + '.', v.why, { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, v.b, c) });
     },
     demo: [{ label: 'G2, 548 + 30 = 848', params: { grade: 'G2', tier: 1 }, values: { a: 548, b: 30, op: '+', shown: 848, wrong: 848, why: '848 = changed the hundreds, not the tens.', ctx: 5 },
-      src: 'Grade 2 · Add and subtract 1s, 10s and 100s · "Tiny says 548 + 30 = 848. Circle True or False." (exact)' }]
+      src: 'Grade 2 · Add and subtract 1s, 10s and 100s · "Dawood says 548 + 30 = 848. Circle True or False." (exact)' }]
   });
 
   // ======================================================================== check_multdiv
@@ -145,7 +149,7 @@
           wrong = c * 10; why = fmt(wrong) + ' = took off one zero too few.';
         } else if (t.k === 'm2') {
           a = ri(r, 13, 999); b = ri(r, 3, 9); if (a % 10 === 0) continue;
-          c = a * b; var nc = 0, p = 1, x = a; while (x > 0) { nc += ((x % 10) * b % 10) * p; x = Math.floor(x / 10); p *= 10; }
+          c = a * b; var nc = 0, p = 1, x = a; while (x > 0) { nc += (x < 10 ? x * b : (x % 10) * b % 10) * p; x = Math.floor(x / 10); p *= 10; }
           wrong = nc; why = fmt(wrong) + ' = forgot to add the exchanged numbers.';
         } else {
           b = ri(r, 2, 9); c = ri(r, 101, 2999); op = DIV;
@@ -163,7 +167,7 @@
       return finish(P, v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(c), v.shown === c, 'Work out ' + e + '.', v.why, { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, c) });
     },
     demo: [{ label: 'G4, 38 × 1,000 = 3,800', params: { grade: 'G4', tier: 2 }, values: { a: 38, b: 1000, op: '×', shown: 3800, wrong: 3800, why: '3,800 = wrote one zero too few.', ctx: 4 },
-      src: 'Grade 4 · Multiply by 10, 100 and 1,000 · "Tiny says 38 × 1,000 = 3,800. Is Tiny right?" (exact)' }]
+      src: 'Grade 4 · Multiply by 10, 100 and 1,000 · "Tariq says 38 × 1,000 = 3,800. Is Tariq right?" (exact)' }]
   });
 
   // ======================================================================== check_decimal
@@ -177,6 +181,8 @@
     // 1,000 in three steps, so Easier, Same and Harder keep the lesson's operation (Tim, 5 Dec)
     tiers: function (P) {
       var L = tiersOf(DC, P);
+      // a lesson whose claim is a + or a − keeps that sign too (11.84 − 5.3 never becomes 3.6 × 2; 22 Dec audit)
+      if (P.op === '+' || P.op === MINUS) { var S = L.filter(function (t) { return t.k === 'mixdp' || t.k === (P.op === '+' ? 'tadd' : 'tsub'); }); return S.length ? S : L; }
       if (P.op !== TIMES && P.op !== DIV) return L;
       return [{ k: 'shift', e: 1 }, { k: 'shift', e: 2 }, { k: 'shift', e: 3 }].concat(L.filter(function (t) { return t.k === 'dint' || t.k === 'dmul' && P.op === TIMES; }));
     },
@@ -243,7 +249,7 @@
     { k: 'mixtimes', g: ['G4', 'G5'] }, { k: 'divint', g: ['G5'] }];
   function mixed(n, d) { var w = Math.floor(n / d), f = n % d; return w ? (f ? w + ' ' + f + '/' + d : String(w)) : f + '/' + d; }
   Regen.register('check_fraction', {
-    label: 'True or False: a fraction sentence', grades: ['G4', 'G5'], defaults: {},
+    label: 'True or False: a fraction sentence', ownOrder: 'all', grades: ['G4', 'G5'], defaults: {},
     tiers: function (P) { return tiersOf(FR, P); },
     defaultTier: function (P, list) { return dflt(list, P, { G4: 'times', G5: 'rel' }); },
     pick: function (r, t) {
@@ -289,7 +295,7 @@
       return finish(P, v, v.e + ' = ' + v.shown + '.', v.e + ' = ' + v.C, v.shown === v.C, 'Work out ' + v.e + '.', v.why, {});
     },
     demo: [{ label: 'G4, 1/2 + 1/4 = 2/6', params: { grade: 'G4', tier: 2 }, values: { e: '1/2 + 1/4', C: '3/4', shown: '2/6', why: '2/6 = added the tops and the bottoms.', ctx: 1 },
-      src: 'Grade 4 · Add fractions · "Tiny says 1/2 + 1/4 = 2/6. Is Tiny right?" (exact)' }]
+      src: 'Grade 4 · Add fractions · "Nouf says 1/2 + 1/4 = 2/6. Is Nouf right?" (exact)' }]
   });
 
   // ======================================================================== statements (Tim, 5 Dec)
@@ -506,7 +512,7 @@
         var right = cores.map(function (c) { return c.steps[0].change; });
         var ans = rows.map(function (x) { return ITEMS[x.right]; });
         var steps = cores.map(function (c, i) {
-          return { text: 'Work out line ' + (i + 1) + '. Compare.', change: right[i] + ': ' + ans[i], say: rows[i].right ? 'The numbers do not match.' : 'The numbers match.' };
+          return { text: 'Work out line ' + (i + 1) + '. Compare.', change: right[i] + ', so ' + ans[i], say: rows[i].right ? 'Line ' + (i + 1) + ' does not match. It is false.' : 'Line ' + (i + 1) + ' matches. It is true.' };
         });
         steps.push({ text: 'Circle True or False on each line.', change: ans.map(function (a, i) { return (i + 1) + ' ' + a; }).join(', '), say: 'Check each line on its own.' });
         var mistake = rows.map(function (x, i) {

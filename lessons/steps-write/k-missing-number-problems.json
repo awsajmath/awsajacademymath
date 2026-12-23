@@ -1,0 +1,357 @@
+{
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say one number for each: 1 to 8.",
+   "So there are 8 counters."
+  ],
+  "why": "The last number we said was 8.",
+  "say": [
+   "The last number tells how many.",
+   "There are 8."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "warm-1": {
+  "goal": "We find: which line is longer?",
+  "steps": [
+   "The left ends line up.",
+   "Look at the right ends.",
+   "The top line goes further.",
+   "So the top line is longer."
+  ],
+  "why": "The ends line up, and the top line goes further.",
+  "say": [
+   "The ends line up.",
+   "The longer line goes further.",
+   "The top line is longer."
+  ],
+  "answer": "The top line is longer."
+ },
+ "warm-2": {
+  "goal": "We find: 40, 50, 60, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 60.",
+   "60 + 10 = 70.",
+   "So 40, 50, 60, 70."
+  ],
+  "why": "70 is 1 more ten than 60.",
+  "say": [
+   "Counting in 10s adds 1 ten.",
+   "40, 50, 60, 70."
+  ],
+  "answer": "The next number is 70."
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "Each big step on the line is 10.",
+   "Count in 10s: 10, 20, 30, 40, 50.",
+   "Keep counting to the arrow: 60, 70, 80 ...",
+   "So the arrow is on 90."
+  ],
+  "why": "The arrow is 9 tens along the line. 9 tens is 90.",
+  "say": [
+   "Each big step is 10.",
+   "I count in 10s to the arrow.",
+   "The arrow is on 90."
+  ],
+  "answer": "The arrow is on 90.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Look at the number line. Point to the red arrow.", {"k": "own", "crop": [0, -2, 428, 108], "marks": [["ring", 346, 0, 40, 52], ["fill", 348, 72, 36, 34, "w"], ["t", 366, 89, "?", "b", 28]]}],
+    ["Each big step is 10. Jump from 0. Count in 10s to 50.", {"k": "own", "crop": [0, -2, 428, 108], "marks": [["path", "M27,44 Q43.0,18 58,42 M50,41.5 L58,42.5 L56.5,34", "g"], ["path", "M65,44 Q81.0,18 96,42 M88,41.5 L96,42.5 L94.5,34", "g"], ["path", "M103,44 Q119.0,18 134,42 M126,41.5 L134,42.5 L132.5,34", "g"], ["path", "M141,44 Q157.0,18 172,42 M164,41.5 L172,42.5 L170.5,34", "g"], ["path", "M179,44 Q195.0,18 210,42 M202,41.5 L210,42.5 L208.5,34", "g"], ["fill", 348, 72, 36, 34, "w"], ["t", 366, 89, "?", "b", 28]]}],
+    ["Keep jumping in 10s to the arrow.", {"k": "own", "crop": [0, -2, 428, 108], "marks": [["path", "M27,44 Q43.0,18 58,42 M50,41.5 L58,42.5 L56.5,34", "g"], ["path", "M65,44 Q81.0,18 96,42 M88,41.5 L96,42.5 L94.5,34", "g"], ["path", "M103,44 Q119.0,18 134,42 M126,41.5 L134,42.5 L132.5,34", "g"], ["path", "M141,44 Q157.0,18 172,42 M164,41.5 L172,42.5 L170.5,34", "g"], ["path", "M179,44 Q195.0,18 210,42 M202,41.5 L210,42.5 L208.5,34", "g"], ["path", "M217,44 Q233.0,18 248,42 M240,41.5 L248,42.5 L246.5,34", "g"], ["path", "M255,44 Q271.0,18 286,42 M278,41.5 L286,42.5 L284.5,34", "g"], ["path", "M293,44 Q309.0,18 324,42 M316,41.5 L324,42.5 L322.5,34", "g"], ["path", "M331,44 Q347.0,18 362,42 M354,41.5 L362,42.5 L360.5,34", "g"], ["fill", 348, 72, 36, 34, "w"], ["t", 366, 89, "?", "b", 28]]}],
+    ["So write the number the arrow is on.", {"k": "own", "crop": [0, -2, 428, 108], "marks": [["fill", 348, 72, 36, 34, "w"], ["t", 366, 89, "?", "b", 28]]}]
+   ]
+  },
+  "fill": ["90"]
+ },
+ "pre-0": {
+  "goal": "We find: 1 less than 6",
+  "steps": [
+   "Start at 6.",
+   "Count back 1: 5.",
+   "So 1 less than 6 is 5."
+  ],
+  "why": "5 comes just before 6.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 6 is 5."
+  ],
+  "answer": "1 less than 6 is 5."
+ },
+ "pre-1": {
+  "goal": "We find: 4 red and 2 yellow. How many in all?",
+  "steps": [
+   "Count the red: 4.",
+   "Count on the yellow: 5, 6.",
+   "So there are 6 in all."
+  ],
+  "why": "4 and 2 make 6.",
+  "say": [
+   "2 parts make the whole.",
+   "4 and 2 make 6."
+  ],
+  "answer": "There are 6 in all."
+ },
+ "pre-2": {
+  "goal": "We find: the parts are 3 and 4. Which is the whole: 3, 7 or 4?",
+  "steps": [
+   "The parts are 3 and 4.",
+   "Start at 4. Count on 3: 5, 6, 7.",
+   "So the whole is 7. Circle 7."
+  ],
+  "why": "3 and 4 make 7.",
+  "say": [
+   "The whole is both parts together.",
+   "3 and 4 make 7.",
+   "The whole is 7."
+  ],
+  "answer": "The whole is 7."
+ },
+ "ido-0": {
+  "goal": "We find: how many birds flew away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 6.",
+   "Draw a Take away bar. The whole is 8. One part is 6. The ? box is the part that went away.",
+   "Take the part from the whole: 8 − 6.",
+   "So 8 − 6 = 2. 2 birds flew away."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 2 = 8.",
+  "say": [
+   "A part is missing.",
+   "8 − 6 = 2.",
+   "2 birds flew away."
+  ],
+  "answer": "2 birds flew away.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "g"], [6, "6", "r"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 6 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds flew away.", "k", 26]}, {"k": "story", "nums": ["8", "6"], "q": "Find how many birds flew away."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}]]
+ },
+ "ido-1": {
+  "goal": "We find: 3 + ? = 9 on the number line",
+  "steps": [
+   "Start on 3.",
+   "Jump to 9. Count the jumps: 1, 2, 3, 4, 5, 6.",
+   "That is 6 jumps.",
+   "So 3 + 6 = 9."
+  ],
+  "why": "6 jumps from 3 land on 9.",
+  "say": [
+   "The jumps are the missing part.",
+   "3 + 6 = 9."
+  ],
+  "answer": "The missing number is 6."
+ },
+ "wedo-0": {
+  "goal": "We find: 3 frogs, now 8. How many jumped in?",
+  "steps": [
+   "First there are 3 frogs. That is a part.",
+   "Now there are 8. That is the whole.",
+   "Count on from 3 to 8: 4, 5, 6, 7, 8.",
+   "Count the numbers you said.",
+   "So 5 frogs jumped in. 3 + 5 = 8."
+  ],
+  "why": "3 and 5 make 8.",
+  "say": [
+   "3 is a part.",
+   "8 is the whole.",
+   "5 frogs jumped in."
+  ],
+  "answer": "5 frogs jumped in."
+ },
+ "wedo-1": {
+  "goal": "We find: ? + 5 = 9",
+  "steps": [
+   "The whole is 9. One part is 5.",
+   "Count on from 5 to 9: 6, 7, 8, 9.",
+   "That is 4. Write 4 in the box.",
+   "So 4 + 5 = 9."
+  ],
+  "why": "4 and 5 make 9.",
+  "say": [
+   "9 is the whole.",
+   "5 is a part.",
+   "5 and 4 make 9."
+  ],
+  "answer": "The missing part is 4."
+ },
+ "wedo-2": {
+  "goal": "We decide: 5 + ? = 9. Majid says the missing number is 14. True or false?",
+  "steps": [
+   "The whole is 9.",
+   "A part cannot be bigger than the whole.",
+   "14 is bigger than 9. False.",
+   "Count on from 5 to 9: 6, 7, 8, 9. That is 4.",
+   "So it is false. The missing number is 4."
+  ],
+  "why": "14 is bigger than the whole. 5 + 4 = 9.",
+  "say": [
+   "No part is bigger than the whole.",
+   "14 is bigger than 9.",
+   "It is false.",
+   "5 + 4 = 9."
+  ],
+  "answer": "It is false. The missing number is 4."
+ },
+ "wedo-3": {
+  "goal": "We find: Esraa's number. Esraa adds 3 and gets 8.",
+  "steps": [
+   "Esraa adds 3 and gets 8.",
+   "The whole is 8. One part is 3.",
+   "Count on from 3 to 8: 4, 5, 6, 7, 8.",
+   "That is 5.",
+   "So Esraa's number is 5. 5 + 3 = 8."
+  ],
+  "why": "5 + 3 = 8.",
+  "say": [
+   "8 is the whole.",
+   "3 is a part.",
+   "Esraa's number is 5."
+  ],
+  "answer": "Esraa's number is 5."
+ },
+ "youdo-0": {
+  "goal": "We find: 3 + ? = 5",
+  "steps": [
+   "The whole is 5. One part is 3.",
+   "Count on from 3 to 5: 4, 5.",
+   "That is 2. Draw 2 counters.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 make 5.",
+  "say": [
+   "5 is the whole.",
+   "3 is a part.",
+   "3 and 2 make 5."
+  ],
+  "answer": "The missing part is 2."
+ },
+ "youdo-1": {
+  "goal": "We find: how many apples were eaten.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 4.",
+   "Draw a Take away bar. The whole is 6. One part is 4. The ? box is the part that went away.",
+   "Take the part from the whole: 6 − 4.",
+   "So 6 − 4 = 2. 2 apples were eaten."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 2 = 6.",
+  "say": [
+   "A part is missing.",
+   "6 − 4 = 2.",
+   "2 apples were eaten."
+  ],
+  "answer": "2 apples were eaten.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "g"], [4, "4", "r"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many apples were eaten.", "k", 26]}, {"k": "story", "nums": ["6", "4"], "q": "Find how many apples were eaten."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: 4 + ? = 10 on the number line",
+  "steps": [
+   "Start on 4.",
+   "Jump to 10. Count the jumps: 1, 2, 3, 4, 5, 6.",
+   "That is 6 jumps.",
+   "So 4 + 6 = 10."
+  ],
+  "why": "6 jumps from 4 land on 10.",
+  "say": [
+   "The jumps are the missing part.",
+   "4 + 6 = 10."
+  ],
+  "answer": "The missing number is 6."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "The box is the start. It is the whole.",
+   "The parts are 2 and 5.",
+   "Start on 5. Jump on 2.",
+   "So 7 − 2 = 5. Write 7."
+  ],
+  "why": "2 and 5 make 7. Check: 7 − 2 = 5.",
+  "say": [
+   "The box is the whole.",
+   "The parts are 2 and 5.",
+   "2 and 5 make 7."
+  ],
+  "answer": "The missing number is 7.",
+  "pic": {
+   "fp": "1a2uflp",
+   "make": [
+    ["Put down 5 blue counters. This many are left.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11, "lab": "5 left"}]]}],
+    ["Put down 2 red counters. We took these away.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11, "lab": "5 left"}], ["cu", [[2, "r"]], {"per": 11, "lab": "2 taken away"}]]}],
+    ["Push them together. Count them all from the start.", {"k": "gk", "p": [["cu", [[5, "b"], [2, "r"]], {"per": 11, "lab": "?"}], ["eq", "[?] − 2 = 5", 44]]}]
+   ],
+   "see": [
+    ["Read the number sentence. Point to the empty box. It is the start.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}]],
+    ["The box is the whole. The parts are 2 and 5.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["pw", "?", ["2", "5"]]]}]],
+    ["Put your finger on 5. Jump on 2.", [{"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}]],
+    ["Check. Start at the box. Jump back 2. Do you land on 5?", {"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 418, 86, "b"], ["path", "M415,64 Q390.0,38 366,62 M374,61.5 L366,62.5 L367.5,54", "r"], ["path", "M359,64 Q334.0,38 310,62 M318,61.5 L310,62.5 L311.5,54", "r"], ["t", 362, 32, "jump back 2", "r", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}],
+    ["So write the missing number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}],
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["pw", "?", ["2", "5"]]]}],
+    [{"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}],
+    [{"k": "own", "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["ring", 398, 104, 40, 38]], "crop": [0, 10, 612, 136]}, {"k": "gk", "p": [["eq", "{b:7} − 2 = 5", 44]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: Khadija's number. 8 more than it is 10.",
+  "steps": [
+   "Khadija says: 8 more than my number is 10.",
+   "The whole is 10. One part is 8.",
+   "Count on from 8 to 10: 9, 10.",
+   "That is 2.",
+   "So Khadija's number is 2. 2 + 8 = 10."
+  ],
+  "why": "2 and 8 make 10, so 8 more than 2 is 10.",
+  "say": [
+   "10 is the whole.",
+   "8 is a part.",
+   "Khadija's number is 2."
+  ],
+  "answer": "Khadija's number is 2."
+ },
+ "exit-0": {
+  "goal": "We find: 2 + ? = 9 on the number line",
+  "steps": [
+   "Start on 2.",
+   "Jump on 1 at a time. Stop at 9.",
+   "Count the jumps. How many?",
+   "So 2 + 7 = 9. The missing number is 7."
+  ],
+  "why": "7 jumps from 2 land on 9.",
+  "say": [
+   "The jumps are the missing part.",
+   "2 + 7 = 9."
+  ],
+  "answer": "The missing number is 7.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2], "lab": 1}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2], "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""]], "lab": 1}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2], "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"], [6, 7, "5"], [7, 8, "6"], [8, 9, "?"]], "lab": 1}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [2, 9], "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"], [6, 7, "5"], [7, 8, "6"], [8, 9, "7"]], "lab": 1}, {"k": "gk", "p": [["eq", "2 + {b:7} = 9", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how many birds flew away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 7.",
+   "Draw a Take away bar. The whole is 9. One part is 7. The ? box is the part that went away.",
+   "Take the part from the whole: 9 − 7.",
+   "So 9 − 7 = 2. 2 birds flew away."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 2 = 9.",
+  "say": [
+   "A part is missing.",
+   "9 − 7 = 2.",
+   "2 birds flew away."
+  ],
+  "answer": "2 birds flew away.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "g"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds flew away.", "k", 26]}, {"k": "story", "nums": ["9", "7"], "q": "Find how many birds flew away."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}]]
+ }
+}

@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="Complete the number track. Start from the numbers you know.", svg=trk([None, None, None, None, 19, 20, 21, None, None, None], cell=54, h=54, fs=25),
              a="15, 16, 17, 18 · 22, 23, 24",
              notes="ASK: 'Which numbers do we know?' (19, 20, 21). Count back from 19 to fill the left: 18, 17, 16, 15. Count on from 21 to fill the right."),
-        dict(prompt="Tiny counts up from 24 to 40. Circle the numbers Tiny says.", work=choices([49, 29, 19, 39]), a="29, 39",
+        dict(prompt="Dawood counts up from 24 to 40. Circle the numbers Dawood says.", work=choices([49, 29, 19, 39]), a="29, 39",
              notes="ASK: 'Is 49 between 24 and 40?' (no, it is after 40). 'Is 19?' (no, before 24). Partners check each card on the hundred square."),
         dict(prompt="Rami counts back from 43: “43, 42, 41, 40, 41, 42.” What mistake does Rami make?", svg=trk([43, 42, 41, 40, 41, 42], **T),
              work=fr("Counting back, after 40 comes {B}"), a="Rami turns around at 40 and counts forwards. Counting back, 40 then 39.",
@@ -98,10 +98,10 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Build 18 to 23 with base 10: one more cube each time.</li><li>Count on in 1s from 40 to 50.</li><li>Count back in 1s from 32.</li><li>Slow down at each ten.</li></ol>
 <h4>Watch for</h4><ul><li><b>Back to 20 after 29:</b> “After 29 is 30. The count keeps growing.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to a box and says forwards or backwards. B says the next number. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Says Tiny says 49:</b> “Tiny stops at 40. Is 49 before 40?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Says Dawood says 49:</b> “Dawood stops at 40. Is 49 before 40?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 1 to 50 grid on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count on and back from 20 to 50, and say the number before and after. Leave the both-ends track and Mariam and Yousef (★★★) until one-ended tracks are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40, 41: counts on across 40.</li><li>43 and 33: before and after past 20.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40, 41: counts on across 40.</li></ul>
 <h4>Show call</h4><p>Show the track 36, 37, 38, 39, 14, 41, 42. “True or false? Which number is wrong?” (False: 14 should be 40.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The number after ___ is ___.” “The number before ___ is ___.” “I am counting forwards / backwards.”</p><h4>Support</h4><p>A 1 to 50 grid and a counter to move on the tables.</p>""",
@@ -127,8 +127,8 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="Work outwards from the numbers you know.", say="“Which numbers do we know?”", student="“The number before 19 is 18.”", ell="Frame: “Before ___ is ___.”",
         tier2="Cover the right half while filling the left.", watch="Starting at 1 and counting up. Response: “Start at 19. Step one box left.”"),
-    _gd(point="Use the start and end of a count.", say="“Is 49 between 24 and 40?”", student="“Tiny says 29.”", ell="Teach “between” with two hands.",
-        tier2="Find 24 and 40 on the grid; slide a finger from one to the other.", watch="Circling 49 or 19. Response: “Where does Tiny start? Where does Tiny stop?”"),
+    _gd(point="Use the start and end of a count.", say="“Is 49 between 24 and 40?”", student="“Dawood says 29.”", ell="Teach “between” with two hands.",
+        tier2="Find 24 and 40 on the grid; slide a finger from one to the other.", watch="Circling 49 or 19. Response: “Where does Dawood start? Where does Dawood stop?”"),
     _gd(point="Keep the same direction past a ten.", say="“Forwards or backwards?”", student="“Counting back, 39 comes after 40.”", ell="Point down for backwards.",
         tier2="Move a counter back on the grid: 43, 42, 41, 40, 39.", watch="Writing 41. Response: “Backwards means smaller. 1 less than 40?”"),
     _gd(point="Forty-one is 41, not 14.", say="“for-TY-one.”", student="“Forty-one is 41.”", ell="Stretch the endings: four-TEEN, for-TY.",
@@ -184,7 +184,7 @@ upgrade(L, {
     ],
     "wedo": [
         dict(intro="In this problem we start from the numbers we know.", steps=["Find 19, 20, 21.", "Count back from 19: 18, 17, 16, 15.", "Count on from 21: 22, 23, 24."], tools=[NT(15, 24, 15, 16, 17, 18, 22, 23, 24)]),
-        dict(intro="In this problem Tiny counts from 24 to 40.", steps=["Find 24 and 40.", "Is each number between them?", "Circle 29 and 39."], tools=[HW(24, 29, 39, 40)]),
+        dict(intro="In this problem Dawood counts from 24 to 40.", steps=["Find 24 and 40.", "Is each number between them?", "Circle 29 and 39."], tools=[HW(24, 29, 39, 40)]),
         dict(intro="In this problem Rami counts back from 43.", steps=["Point down: backwards.", "43, 42, 41, 40.", "Then 39, not 41.", "Write 39."], tools=[NT(43, 37)]),
         dict(intro="In this problem we find forty-one.", steps=["Say for-TY-one slowly.", "Forty-one is 4 tens and 1 one.", "Circle 41."], tools=[{"k": "bundles", "tens": 4, "ones": 1}]),
     ],
@@ -244,7 +244,7 @@ add_support(L, {
     ],
     "wedo": [
         S(["Put a counter on 24 and one on 40 on a 21 to 50 grid.", "Slide a finger from 24 to 40.", "Put a cube on each card number you pass."], ["Shade 24 to 40 on the grid.", "Ring the card numbers inside the shading: 29, 39."],
-          "“Tiny says only the numbers between 24 and 40.”", [{"k": "hundred", "window": [21, 50], "shade": list(range(24, 41))}]),
+          "“Dawood says only the numbers between 24 and 40.”", [{"k": "hundred", "window": [21, 50], "shade": list(range(24, 41))}]),
         S(["Build 41: 4 rods and 1 cube.", "Build 14: 1 rod and 4 cubes. Compare."], ["Draw 4 long lines and 1 dot.", "Write 41 under it."], "“Forty means 4 tens. Forty-one is 4 tens and 1.”", [B10(4, 1)]),
         S(["Lay number cards 15 to 24 face down; turn 19, 20, 21 up.", "Turn the cards one at a time, going out both ways."], ["Draw the track.", "Write 18 left of 19, 22 right of 21. Keep going."],
           "“Start from the numbers you know. Left is 1 less, right is 1 more.”", [{"k": "numcards", "from": 15, "to": 24, "hide": [15, 16, 17, 18, 22, 23, 24]}, NT(15, 24, 15, 16, 17, 18, 22, 23, 24)]),
@@ -387,7 +387,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='30, 29, 28, ___.', correct_when='Says it (or points while the adult says it): 30, 29, 28, 27. The number before 30 is 29.', tool={'k': 'numbertrack', 'from': 32, 'to': 27, 'hide': [30, 29, 28, 27]}),
     ],
     "wedo": [
-        dict(mode='tap', card='number', prompt='Point to the numbers Tiny says.', choices=[49, 29, 19, 39], answers=[29, 39], correct_when='Points to 29, 39', tool={'k': 'hundred', 'window': [21, 50], 'shade': [24, 29, 39, 40]}),
+        dict(mode='tap', card='number', prompt='Point to the numbers Dawood says.', choices=[49, 29, 19, 39], answers=[29, 39], correct_when='Points to 29, 39', tool={'k': 'hundred', 'window': [21, 50], 'shade': [24, 29, 39, 40]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[40, 41, 42], answer=41, correct_when='Points to or taps 41: 41', tool={'k': 'bundles', 'tens': 4, 'ones': 1}),
         dict(mode='say', prompt='Say the numbers.', frame='15, 16, 17, 18 · 22, 23, ___', correct_when='Says it (or points while the adult says it): 15, 16, 17, 18 · 22, 23, 24', tool={'k': 'numbertrack', 'from': 15, 'to': 24, 'hide': [15, 16, 17, 18, 22, 23, 24]}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to Rami turns around at 40 and counts forwards. Counting back, 40 then 39.', tool={'k': 'numbertrack', 'from': 43, 'to': 37, 'hide': []}),

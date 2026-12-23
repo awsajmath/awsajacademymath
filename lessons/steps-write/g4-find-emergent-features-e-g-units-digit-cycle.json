@@ -1,0 +1,680 @@
+{
+ "warm-1": {
+  "goal": "We find: 350 ÷ 10.",
+  "steps": [
+   "Write 350 in a place value chart: 3 hundreds and 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens. 5 tens become 5 ones.",
+   "So 350 ÷ 10 = 35."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 35 × 10 = 350.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "350 ÷ 10 = 35."
+  ],
+  "answer": "350 ÷ 10 = 35."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 7, 5, 7 and 5 cm.",
+   "Add: 7 + 5 = 12. 12 + 7 = 19.",
+   "So 19 + 5 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 3,749 rounded to the nearest 10.",
+  "steps": [
+   "3,749 is between 3,740 and 3,750.",
+   "Mark halfway: 3,745.",
+   "3,749 is after halfway.",
+   "3,749 is nearer 3,750 than 3,740.",
+   "So 3,749 rounds to 3,750."
+  ],
+  "why": "3,749 is after halfway, 3,745, so it is nearer 3,750.",
+  "say": [
+   "3,749 is between 3,740 and 3,750.",
+   "It is after halfway.",
+   "3,749 rounds to 3,750."
+  ],
+  "answer": "3,749 rounds to 3,750."
+ },
+ "pre-0": {
+  "goal": "We decide: is 36 odd or even.",
+  "steps": [
+   "Look at the ones digit of 36: 6.",
+   "The tens are always in pairs.",
+   "Put 6 dots in pairs. No dot is left over.",
+   "So 36 is even."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "Look at the ones digit.",
+   "The ones digit is 6.",
+   "36 is even."
+  ],
+  "answer": "36 is even.",
+  "keep": [0, {"k": "gk", "p": [["tf", 10, 0], ["t", "1 ten = 5 pairs", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["t", "0 left over", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["t", "36 is even", "b", 30]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the next number after 1, 4, 7.",
+  "steps": [
+   "The rule is add 3. Each number is 3 more than the number before.",
+   "Add 3 to 7.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "The rule says add 3 each time.",
+  "say": [
+   "The rule is add 3.",
+   "Add 3 each time.",
+   "The next number is 10."
+  ],
+  "answer": "10"
+ },
+ "pre-1": {
+  "goal": "We find: the units digit of 274.",
+  "steps": [
+   "274 is 2 hundreds, 7 tens and 4 ones.",
+   "The units digit is the ones digit. It is the last digit.",
+   "So the units digit is 4."
+  ],
+  "why": "Units means ones. The ones place is the last place in a whole number.",
+  "say": [
+   "Units means ones.",
+   "Look at the last digit.",
+   "The units digit is 4."
+  ],
+  "answer": "The units digit of 274 is 4.",
+  "pic": {
+   "fp": "1eqt9wa",
+   "see": [
+    ["Write 274 in the chart. One digit goes in each column.", {"k": "pv", "cols": "H T O", "rows": ["274"]}],
+    ["Units is another name for ones. Find the O column: ones.", {"k": "pv", "cols": "H T O", "rows": ["274"], "hl": ["O"]}],
+    ["So write the digit in the ones column.", [{"k": "pv", "cols": "H T O", "rows": ["274"], "hl": ["O"]}, {"k": "eq", "rows": ["units digit = ?"]}]]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "ido-0": {
+  "goal": "We find: which numbers are odd and which are even.",
+  "steps": [
+   "1, 7 and 13 end in 1, 7 and 3. They are odd.",
+   "4, 10 and 16 end in 4, 0 and 6. They are even.",
+   "So we write O, E, O, E, O, E. Odd and even alternate."
+  ],
+  "why": "3 is odd. Adding an odd number changes odd to even and even to odd.",
+  "say": [
+   "Look at the units digit.",
+   "Odd, even, odd, even.",
+   "Odd and even alternate."
+  ],
+  "answer": "O, E, O, E, O, E. Odd and even alternate.",
+  "pic": {
+   "fp": "1j197nq",
+   "make": [
+    ["Make 1 with counters. It has no partner. 1 left over means odd.", {"k": "gk", "p": [["row", ["col", ["t", "1", "b", 22], ["cu", [[1, "r"]], {"per": 2}]]]]}],
+    ["Add 3 more: 4. Every counter has a partner. None left over means even.", {"k": "gk", "p": [["row", ["col", ["t", "1", "b", 22], ["cu", [[1, "r"]], {"per": 2}]], ["col", ["t", "4", "b", 22], ["cu", [[1, "r"], [3, "b"]], {"per": 2}]]]]}],
+    ["Add 3 again: 7. Is 1 left over? Then make 10 and look again.", {"k": "gk", "p": [["row", ["col", ["t", "1", "b", 22], ["cu", [[1, "r"]], {"per": 2}]], ["col", ["t", "4", "b", 22], ["cu", [[4, "r"]], {"per": 2}]], ["col", ["t", "7", "b", 22], ["cu", [[4, "r"], [3, "b"]], {"per": 2}]], ["col", ["t", "10", "b", 22], ["cu", [[7, "r"], [3, "b"]], {"per": 2}]]]]}]
+   ],
+   "see": [
+    ["Look at the numbers. The first is 1. Each jump is + 3.", {"k": "own", "marks": []}],
+    ["Look at the orange digit. 1 is odd. Write O under 1.", {"k": "own", "marks": [["ring", 75.0, 49, 70, 70], ["t", 110, 157, "O", "b", 34]]}],
+    ["4 is even. Write E under 4. 7 is odd. Write O under 7.", {"k": "own", "marks": [["ring", 149.0, 49, 70, 70], ["ring", 223.0, 49, 70, 70], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "O", "b", 34]]}],
+    ["So write O or E under 10, 13 and 16. Say what repeats.", {"k": "own", "marks": [["t", 110, 157, "O", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["E", "O", "E"]
+ },
+ "ido-1": {
+  "goal": "We find: the units digits when we start at 2 and add 4.",
+  "steps": [
+   "The numbers are 2, 6, 10, 14, 18, 22, 26.",
+   "The first 5 units digits are 2, 6, 0, 4, 8.",
+   "22 ends in 2. The digits start again.",
+   "So the units digits are 2, 6, 0, 4, 8, 2, 6. They repeat every 5 numbers."
+  ],
+  "why": "5 jumps of 4 make 20. Adding 20 does not change the units digit.",
+  "say": [
+   "Look at the last digit.",
+   "2, 6, 0, 4, 8.",
+   "Then it starts again."
+  ],
+  "answer": "The units digits are 2, 6, 0, 4, 8, 2, 6. They repeat every 5 numbers.",
+  "pic": {
+   "fp": "1iqkwd3",
+   "make": [
+    ["Put a counter on 2. Jump + 4. Land on 6.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"2": "r", "6": "r"}, "a": [[2, 6]]}]]}],
+    ["Jump + 4 again and again. Put a counter on each number you land on.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"2": "r", "6": "r", "10": "r", "14": "r", "18": "r", "22": "r", "26": "r"}, "a": []}]]}],
+    ["Find 2 and 22. They are in the same column. The units digit is the same.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"2": "g", "22": "g", "6": "r", "10": "r", "14": "r", "18": "r", "26": "r"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at the numbers. The first is 2. Each jump is + 4.", {"k": "own", "marks": []}],
+    ["The orange digit is the units digit. Copy 2, 6 and 0 into the boxes below.", {"k": "own", "marks": [["ring", 75.0, 49, 66, 70], ["ring", 145.0, 49, 66, 70], ["ring", 215.0, 49, 66, 70], ["t", 108, 157, "2", "b", 34], ["t", 178, 157, "6", "b", 34], ["t", 248, 157, "0", "b", 34]]}],
+    ["Copy 4 from 14 and 8 from 18.", {"k": "own", "marks": [["ring", 285.0, 49, 66, 70], ["ring", 355.0, 49, 66, 70], ["t", 108, 157, "2", "b", 34], ["t", 178, 157, "6", "b", 34], ["t", 248, 157, "0", "b", 34], ["t", 318, 157, "4", "b", 34], ["t", 388, 157, "8", "b", 34]]}],
+    ["So copy the last 2 units digits. Find where the digits start again.", {"k": "own", "marks": [["ring", 425.0, 49, 66, 70], ["ring", 495.0, 49, 66, 70], ["t", 108, 157, "2", "b", 34], ["t", 178, 157, "6", "b", 34], ["t", 248, 157, "0", "b", 34], ["t", 318, 157, "4", "b", 34], ["t", 388, 157, "8", "b", 34], ["t", 458, 157, "?", "r", 34], ["t", 528, 157, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["2", "6"]
+ },
+ "ido-2": {
+  "goal": "We find: the units digits when we start at 5 and add 5.",
+  "steps": [
+   "The numbers are 5, 10, 15, 20, 25, 30.",
+   "5, 15 and 25 end in 5.",
+   "10, 20 and 30 end in 0.",
+   "So the units digits are 5, 0, 5, 0, 5, 0. The units digit is always 5 or 0."
+  ],
+  "why": "2 jumps of 5 make 10. Adding 10 does not change the units digit.",
+  "say": [
+   "Look at the last digit.",
+   "5, 0, 5, 0.",
+   "It is always 5 or 0."
+  ],
+  "answer": "The units digits are 5, 0, 5, 0, 5, 0. The units digit is always 5 or 0.",
+  "pic": {
+   "fp": "1i4084y",
+   "make": [
+    ["Put a counter on 5. Jump + 5. Land on 10.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"5": "r", "10": "r"}, "a": [[5, 10]]}]]}],
+    ["Jump + 5 again and again. Put a counter on each number you land on.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"5": "r", "10": "r", "15": "r", "20": "r", "25": "r", "30": "r"}, "a": []}]]}],
+    ["Look at the columns with counters. Read the last digit of each number.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"5": "r", "15": "r", "25": "r", "10": "g", "20": "g", "30": "g"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at the numbers. The first is 5. Each jump is + 5.", {"k": "own", "marks": []}],
+    ["The orange digit is the units digit. Copy 5 from 5 and 0 from 10.", {"k": "own", "marks": [["ring", 75.0, 49, 70, 70], ["ring", 149.0, 49, 70, 70], ["t", 110, 157, "5", "b", 34], ["t", 184, 157, "0", "b", 34]]}],
+    ["Copy 5 from 15. The digit 5 comes again.", {"k": "own", "marks": [["ring", 223.0, 49, 70, 70], ["t", 110, 157, "5", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "5", "b", 34]]}],
+    ["So copy the last 3 units digits. Say what repeats.", {"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70], ["t", 110, 157, "5", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "5", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["0", "5", "0"]
+ },
+ "wedo-0": {
+  "goal": "We find: the next 3 numbers, and if they are odd or even.",
+  "steps": [
+   "7 + 2 = 9, 9 + 2 = 11, 11 + 2 = 13.",
+   "3, 5 and 7 are odd.",
+   "9, 11 and 13 end in 9, 1 and 3. Write O under each one.",
+   "So the numbers are 9, 11, 13. Circle All odd."
+  ],
+  "why": "2 more counters make 1 more pair. The 1 left over stays.",
+  "say": [
+   "Odd plus 2 is odd.",
+   "9, 11, 13.",
+   "All odd."
+  ],
+  "answer": "9, 11, 13. All odd.",
+  "pic": {
+   "fp": "mwc5xp",
+   "make": [
+    ["Make 3 with counters. 1 counter has no partner. 3 is odd.", {"k": "gk", "p": [["row", ["col", ["t", "3", "b", 22], ["cu", [[3, "r"]], {"per": 2}]]]]}],
+    ["Add 2 more: 5. The 2 new counters fill the gap. 1 is left over again.", {"k": "gk", "p": [["row", ["col", ["t", "3", "b", 22], ["cu", [[3, "r"]], {"per": 2}]], ["col", ["t", "5", "b", 22], ["cu", [[3, "r"], [2, "b"]], {"per": 2}]]]]}],
+    ["Add 2 more: 7. Look for the counter with no partner. Then add 2 again.", {"k": "gk", "p": [["row", ["col", ["t", "3", "b", 22], ["cu", [[3, "r"]], {"per": 2}]], ["col", ["t", "5", "b", 22], ["cu", [[5, "r"]], {"per": 2}]], ["col", ["t", "7", "b", 22], ["cu", [[5, "r"], [2, "b"]], {"per": 2}]], ["col", ["t", "+ 2", "b", 22], ["cu", [[2, "b"]], {"per": 2}]]]]}]
+   ],
+   "see": [
+    ["Look at 3, 5 and 7. Each jump is + 2. 3 boxes are empty.", {"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70]]}],
+    ["3, 5 and 7 are odd. Write O under each one.", {"k": "own", "marks": [["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34]]}],
+    ["Jump + 2 from 7 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34]], "h": 150}, {"k": "line", "lo": 3, "hi": 14, "step": 1, "jumps": [[3, 5, "+ 2"], [5, 7, "+ 2"], [7, 9, "+ 2"], [9, 11, "+ 2"], [11, 13, "+ 2"]], "lab": [3, 5, 7], "ask": [9, 11, 13]}]],
+    ["So write O or E under your 3 new numbers. Circle what you notice.", [{"k": "own", "marks": [["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]], "h": 170}, {"k": "cards", "items": ["Alternate", "All odd", "All even"], "w": 3}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "9", "b", 30], ["t", 406, 84, "11", "b", 30], ["t", 480, 84, "13", "b", 30]]},
+    {"k": "own", "marks": [["t", 332, 84, "9", "b", 30], ["t", 406, 84, "11", "b", 30], ["t", 480, 84, "13", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34]]},
+    {"k": "own", "marks": [["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "9", "b", 30], ["t", 406, 84, "11", "b", 30], ["t", 480, 84, "13", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "O", "b", 34], ["t", 406, 157, "O", "b", 34], ["t", 480, 157, "O", "b", 34]]},
+    [{"k": "own", "marks": [["t", 332, 84, "9", "b", 30], ["t", 406, 84, "11", "b", 30], ["t", 480, 84, "13", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "O", "b", 34], ["t", 406, 157, "O", "b", 34], ["t", 480, 157, "O", "b", 34]], "h": 190}, {"k": "cards", "items": ["Alternate", "All odd", "All even"], "w": 3}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the next 3 numbers and all the units digits.",
+  "steps": [
+   "16 + 6 = 22, 22 + 6 = 28, 28 + 6 = 34.",
+   "4, 10 and 16 end in 4, 0 and 6.",
+   "22, 28 and 34 end in 2, 8 and 4. The 4 comes again.",
+   "So the units digits are 4, 0, 6, 2, 8, 4. They are all even, and they repeat."
+  ],
+  "why": "Even + 6 is even. 5 jumps of 6 make 30, and + 30 keeps the units digit.",
+  "say": [
+   "22, 28, 34.",
+   "The units digits are all even.",
+   "After 8, the 4 comes again."
+  ],
+  "answer": "22, 28, 34. The units digits are 4, 0, 6, 2, 8, 4. All are even, and the units digits repeat.",
+  "pic": {
+   "fp": "1biwm2a",
+   "make": [
+    ["Put a counter on 4. Jump + 6. Land on 10.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"4": "r", "10": "r"}, "a": [[4, 10]]}]]}],
+    ["Jump + 6 again. Land on 16.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"4": "r", "10": "r", "16": "r"}, "a": []}]]}],
+    ["Jump + 6 three more times. Read each number under a counter. Look at its last digit.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"4": "r", "10": "r", "16": "r", "22": "?", "28": "?", "34": "?"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 4, 10 and 16. Each jump is + 6. 3 boxes are empty.", {"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70]]}],
+    ["The orange digit is the units digit. Copy 4, 0 and 6 into the boxes below.", {"k": "own", "marks": [["t", 110, 157, "4", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "6", "b", 34]]}],
+    ["Jump + 6 from 16 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "6", "b", 34]], "h": 150}, {"k": "line", "lo": 4, "hi": 36, "step": 2, "jumps": [[4, 10, "+ 6"], [10, 16, "+ 6"], [16, 22, "+ 6"], [22, 28, "+ 6"], [28, 34, "+ 6"]], "lab": [4, 10, 16], "ask": [22, 28, 34]}]],
+    ["So write the last 3 units digits. Are they odd or even? Does a digit come again?", {"k": "own", "marks": [["t", 110, 157, "4", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "6", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 332, 84, "22", "b", 30], ["t", 406, 84, "28", "b", 30], ["t", 480, 84, "34", "b", 30]], "h": 150}, {"k": "line", "lo": 4, "hi": 36, "step": 2, "jumps": [[4, 10, "+ 6"], [10, 16, "+ 6"], [16, 22, "+ 6"], [22, 28, "+ 6"], [28, 34, "+ 6"]], "lab": [4, 10, 16, 22, 28, 34]}],
+    {"k": "own", "marks": [["ring", 75, 49, 70, 70], ["ring", 149, 49, 70, 70], ["ring", 223, 49, 70, 70], ["t", 332, 84, "22", "b", 30], ["t", 406, 84, "28", "b", 30], ["t", 480, 84, "34", "b", 30], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "6", "b", 34]]},
+    {"k": "own", "marks": [["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "22", "b", 30], ["t", 406, 84, "28", "b", 30], ["t", 480, 84, "34", "b", 30], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "6", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]]},
+    {"k": "own", "marks": [["ring", 75, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "22", "b", 30], ["t", 406, 84, "28", "b", 30], ["t", 480, 84, "34", "b", 30], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "6", "b", 34], ["t", 332, 157, "2", "b", 34], ["t", 406, 157, "8", "b", 34], ["t", 480, 157, "4", "b", 34]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: what repeats when we start at 7 and add 5.",
+  "steps": [
+   "17 + 5 = 22, 22 + 5 = 27, 27 + 5 = 32.",
+   "7, 17 and 27 end in 7. They are odd.",
+   "12, 22 and 32 end in 2. They are even.",
+   "So the units digits go 7, 2, 7, 2. Odd and even alternate."
+  ],
+  "why": "5 is odd. Adding 5 changes odd to even and even to odd.",
+  "say": [
+   "22, 27, 32.",
+   "The units go 7, 2, 7, 2.",
+   "Odd and even alternate."
+  ],
+  "answer": "22, 27, 32. The units digits go 7, 2, 7, 2. Odd and even alternate.",
+  "pic": {
+   "fp": "ha5gl0",
+   "make": [
+    ["Put a counter on 7. Jump + 5. Land on 12.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "12": "r"}, "a": []}]]}],
+    ["Jump + 5 again. Land on 17. It is under 7, in the same column.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "12": "r", "17": "r"}, "a": [[12, 17]]}]]}],
+    ["Jump + 5 three more times. Look at the columns you land in.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"7": "r", "12": "r", "17": "r", "22": "?", "27": "?", "32": "?"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 7, 12 and 17. Each jump is + 5. 3 boxes are empty.", {"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70]]}],
+    ["The orange digit is the units digit. Copy 7 and 2 into the boxes below.", {"k": "own", "marks": [["ring", 75.0, 49, 70, 70], ["ring", 149.0, 49, 70, 70], ["t", 110, 157, "7", "b", 34], ["t", 184, 157, "2", "b", 34]]}],
+    ["Jump + 5 from 17 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70], ["t", 110, 157, "7", "b", 34], ["t", 184, 157, "2", "b", 34]], "h": 150}, {"k": "line", "lo": 7, "hi": 34, "step": 1, "jumps": [[7, 12, "+ 5"], [12, 17, "+ 5"], [17, 22, "+ 5"], [22, 27, "+ 5"], [27, 32, "+ 5"]], "lab": [7, 12, 17], "ask": [22, 27, 32]}]],
+    ["So copy the other units digits. Say what repeats. Say if they are odd or even.", {"k": "own", "marks": [["t", 110, 157, "7", "b", 34], ["t", 184, 157, "2", "b", 34], ["t", 258, 157, "?", "r", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 332, 84, "22", "b", 30], ["t", 406, 84, "27", "b", 30], ["t", 480, 84, "32", "b", 30]], "h": 150}, {"k": "line", "lo": 7, "hi": 34, "step": 1, "jumps": [[7, 12, "+ 5"], [12, 17, "+ 5"], [17, 22, "+ 5"], [22, 27, "+ 5"], [27, 32, "+ 5"]], "lab": [7, 12, 17, 22, 27, 32]}],
+    {"k": "own", "marks": [["ring", 75, 49, 70, 70], ["ring", 223, 49, 70, 70], ["ring", 371, 49, 70, 70], ["t", 332, 84, "22", "b", 30], ["t", 406, 84, "27", "b", 30], ["t", 480, 84, "32", "b", 30], ["t", 110, 157, "7", "b", 34], ["t", 258, 157, "7", "b", 34], ["t", 406, 157, "7", "b", 34], ["t", 110, 206, "odd", "p", 24], ["t", 258, 206, "odd", "p", 24], ["t", 406, 206, "odd", "p", 24]], "crop": [0, 0, 516, 218]},
+    {"k": "own", "marks": [["ring", 149, 49, 70, 70], ["ring", 297, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "22", "b", 30], ["t", 406, 84, "27", "b", 30], ["t", 480, 84, "32", "b", 30], ["t", 110, 157, "7", "b", 34], ["t", 184, 157, "2", "b", 34], ["t", 258, 157, "7", "b", 34], ["t", 332, 157, "2", "b", 34], ["t", 406, 157, "7", "b", 34], ["t", 480, 157, "2", "b", 34], ["t", 184, 206, "even", "g", 24], ["t", 332, 206, "even", "g", 24], ["t", 480, 206, "even", "g", 24]], "crop": [0, 0, 516, 218]},
+    {"k": "own", "marks": [["t", 332, 84, "22", "b", 30], ["t", 406, 84, "27", "b", 30], ["t", 480, 84, "32", "b", 30], ["t", 110, 157, "7", "b", 34], ["t", 184, 157, "2", "b", 34], ["t", 258, 157, "7", "b", 34], ["t", 332, 157, "2", "b", 34], ["t", 406, 157, "7", "b", 34], ["t", 480, 157, "2", "b", 34], ["t", 110, 206, "odd", "p", 24], ["t", 184, 206, "even", "g", 24], ["t", 258, 206, "odd", "p", 24], ["t", 332, 206, "even", "g", 24], ["t", 406, 206, "odd", "p", 24], ["t", 480, 206, "even", "g", 24]], "crop": [0, 0, 516, 218]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Amal right that the 8th number is even?",
+  "steps": [
+   "1, 7, 13 and 19 are odd. 4, 10 and 16 are even.",
+   "Odd and even alternate. Every 2nd number is even.",
+   "8 is in the count 2, 4, 6, 8.",
+   "So 19 + 3 = 22. The 8th number is even. Circle Yes."
+  ],
+  "why": "3 is odd. Adding 3 changes odd to even and even to odd.",
+  "say": [
+   "Odd and even alternate.",
+   "Every 2nd number is even.",
+   "The 8th number is 22."
+  ],
+  "answer": "Yes. The 8th number is 22. The 2nd, 4th, 6th and 8th numbers are even.",
+  "pic": {
+   "fp": "1hvd3id",
+   "make": [
+    ["Make 1 and 4 with counters. 1 is odd. 4 is even: every counter has a partner.", {"k": "gk", "p": [["row", ["col", ["t", "1st: 1", "b", 22], ["cu", [[1, "r"]], {"per": 2}]], ["col", ["t", "2nd: 4", "b", 22], ["cu", [[1, "r"], [3, "b"]], {"per": 2}]]]]}],
+    ["Add 3 again and again. Look at the 3rd and 4th numbers. Which one is even?", {"k": "gk", "p": [["row", ["col", ["t", "1st: 1", "b", 22], ["cu", [[1, "r"]], {"per": 2}]], ["col", ["t", "2nd: 4", "b", 22], ["cu", [[4, "r"]], {"per": 2}]], ["col", ["t", "3rd: 7", "b", 22], ["cu", [[4, "r"], [3, "b"]], {"per": 2}]], ["col", ["t", "4th: 10", "b", 22], ["cu", [[7, "r"], [3, "b"]], {"per": 2}]]]]}],
+    ["The 7th number is 19: 9 pairs and 1 left over. Add 3 more. Is 1 left over now?", [{"k": "grp", "n": 9, "each": 2, "left": 1}, {"k": "gk", "p": [["t", "3 more", "b", 22], ["cu", [[3, "b"]]]]}]]
+   ],
+   "see": [
+    ["Look at Amal's pattern. The first is 1. Add 3. The 8th box is empty.", {"k": "own", "marks": [["ring", 509.0, 49, 60, 70]]}],
+    ["Write O or E under each number: 1 is odd, 4 is even, 7 is odd, 10 is even.", {"k": "own", "marks": [["t", 105, 157, "O", "b", 34], ["t", 167, 157, "E", "b", 34], ["t", 229, 157, "O", "b", 34], ["t", 291, 157, "E", "b", 34]]}],
+    ["Look at the even numbers. They are the 2nd and the 4th. What will the 6th be?", {"k": "own", "marks": [["ring", 137.0, 49, 60, 70], ["ring", 261.0, 49, 60, 70], ["ring", 385.0, 49, 60, 70], ["t", 105, 157, "O", "b", 34], ["t", 167, 157, "E", "b", 34], ["t", 229, 157, "O", "b", 34], ["t", 291, 157, "E", "b", 34], ["t", 353, 157, "O", "b", 34], ["t", 415, 157, "?", "r", 34]]}],
+    ["So go on to the 8th number. Is it even? Circle Yes or No. Write the number.", [{"k": "own", "marks": [["ring", 509.0, 49, 60, 70], ["t", 105, 157, "O", "b", 34], ["t", 167, 157, "E", "b", 34], ["t", 229, 157, "O", "b", 34], ["t", 291, 157, "E", "b", 34], ["t", 353, 157, "O", "b", 34], ["t", 415, 157, "?", "r", 34], ["t", 477, 157, "?", "r", 34], ["t", 539, 157, "?", "r", 34]], "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 105, 157, "O", "b", 34], ["t", 167, 157, "E", "b", 34], ["t", 229, 157, "O", "b", 34], ["t", 291, 157, "E", "b", 34], ["t", 353, 157, "O", "b", 34], ["t", 415, 157, "E", "b", 34], ["t", 477, 157, "O", "b", 34]]},
+    {"k": "own", "marks": [["ring", 137, 49, 60, 70], ["ring", 261, 49, 60, 70], ["ring", 385, 49, 60, 70], ["t", 105, 157, "O", "b", 34], ["t", 167, 157, "E", "b", 34], ["t", 229, 157, "O", "b", 34], ["t", 291, 157, "E", "b", 34], ["t", 353, 157, "O", "b", 34], ["t", 415, 157, "E", "b", 34], ["t", 477, 157, "O", "b", 34]]},
+    {"k": "own", "marks": [["ring", 137, 49, 60, 70], ["ring", 261, 49, 60, 70], ["ring", 385, 49, 60, 70], ["ring", 509, 49, 60, 70], ["t", 105, 157, "O", "b", 34], ["t", 167, 157, "E", "b", 34], ["t", 229, 157, "O", "b", 34], ["t", 291, 157, "E", "b", 34], ["t", 353, 157, "O", "b", 34], ["t", 415, 157, "E", "b", 34], ["t", 477, 157, "O", "b", 34], ["t", 539, 157, "?", "r", 34]]},
+    [{"k": "own", "marks": [["ring", 509, 49, 60, 70], ["t", 105, 157, "O", "b", 34], ["t", 167, 157, "E", "b", 34], ["t", 229, 157, "O", "b", 34], ["t", 291, 157, "E", "b", 34], ["t", 353, 157, "O", "b", 34], ["t", 415, 157, "E", "b", 34], ["t", 477, 157, "O", "b", 34], ["t", 539, 157, "E", "b", 34], ["t", 539, 84, "22", "b", 28]], "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the next 3 numbers, and if they are odd or even.",
+  "steps": [
+   "4 + 2 = 6, 6 + 2 = 8, 8 + 2 = 10.",
+   "2 and 4 are even.",
+   "6, 8 and 10 end in 6, 8 and 0. Write E under each one.",
+   "So the numbers are 6, 8, 10. Circle All even."
+  ],
+  "why": "2 more counters make 1 more pair. None are left over.",
+  "say": [
+   "Even plus 2 is even.",
+   "6, 8, 10.",
+   "All even."
+  ],
+  "answer": "6, 8, 10. All even.",
+  "pic": {
+   "fp": "199x96m",
+   "make": [
+    ["Make 2 with counters. Each counter has a partner. 2 is even.", {"k": "gk", "p": [["row", ["col", ["t", "2", "b", 22], ["cu", [[2, "r"]], {"per": 2}]]]]}],
+    ["Add 2 more: 4. The 2 new counters make a new pair. None are left over.", {"k": "gk", "p": [["row", ["col", ["t", "2", "b", 22], ["cu", [[2, "r"]], {"per": 2}]], ["col", ["t", "4", "b", 22], ["cu", [[2, "r"], [2, "b"]], {"per": 2}]]]]}],
+    ["Look at the 4 counters. Now add 2 again. Will 1 be left over?", {"k": "gk", "p": [["row", ["col", ["t", "2", "b", 22], ["cu", [[2, "r"]], {"per": 2}]], ["col", ["t", "4", "b", 22], ["cu", [[4, "r"]], {"per": 2}]], ["col", ["t", "+ 2", "b", 22], ["cu", [[2, "b"]], {"per": 2}]]]]}]
+   ],
+   "see": [
+    ["Look at 2 and 4. Each jump is + 2. 3 boxes are empty.", {"k": "own", "marks": [["ring", 223.0, 49, 70, 70], ["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70]]}],
+    ["2 and 4 are even. Write E under each one.", {"k": "own", "marks": [["ring", 75.0, 49, 70, 70], ["ring", 149.0, 49, 70, 70], ["t", 110, 157, "E", "b", 34], ["t", 184, 157, "E", "b", 34]]}],
+    ["Jump + 2 from 4 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 223.0, 49, 70, 70], ["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["t", 110, 157, "E", "b", 34], ["t", 184, 157, "E", "b", 34]], "h": 160}, {"k": "line", "lo": 0, "hi": 11, "step": 1, "jumps": [[2, 4, "+ 2"], [4, 6, "+ 2"], [6, 8, "+ 2"], [8, 10, "+ 2"]], "lab": [0, 2, 4], "ask": [6, 8, 10]}]],
+    ["So write O or E under your 3 new numbers. Circle what you notice.", [{"k": "own", "marks": [["t", 110, 157, "E", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "?", "r", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34]], "h": 170}, {"k": "cards", "items": ["Alternate", "All odd", "All even"], "w": 3}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 223, 49, 70, 70], ["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["t", 258, 84, "6", "b", 30], ["t", 332, 84, "8", "b", 30], ["t", 406, 84, "10", "b", 30]]},
+    {"k": "own", "marks": [["t", 258, 84, "6", "b", 30], ["t", 332, 84, "8", "b", 30], ["t", 406, 84, "10", "b", 30], ["t", 110, 157, "E", "b", 34], ["t", 184, 157, "E", "b", 34]]},
+    {"k": "own", "marks": [["ring", 223, 49, 70, 70], ["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["t", 258, 84, "6", "b", 30], ["t", 332, 84, "8", "b", 30], ["t", 406, 84, "10", "b", 30], ["t", 110, 157, "E", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "E", "b", 34], ["t", 332, 157, "E", "b", 34], ["t", 406, 157, "E", "b", 34]]},
+    [{"k": "own", "marks": [["t", 258, 84, "6", "b", 30], ["t", 332, 84, "8", "b", 30], ["t", 406, 84, "10", "b", 30], ["t", 110, 157, "E", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "E", "b", 34], ["t", 332, 157, "E", "b", 34], ["t", 406, 157, "E", "b", 34]], "h": 190}, {"k": "cards", "items": ["Alternate", "All odd", "All even"], "w": 3}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the next 3 numbers, and if they are odd or even.",
+  "steps": [
+   "9 + 4 = 13, 13 + 4 = 17, 17 + 4 = 21.",
+   "1, 5 and 9 are odd.",
+   "13, 17 and 21 end in 3, 7 and 1. Write O under each one.",
+   "So the numbers are 13, 17, 21. Circle All odd."
+  ],
+  "why": "4 more counters make 2 more pairs. The 1 left over stays.",
+  "say": [
+   "Odd plus 4 is odd.",
+   "13, 17, 21.",
+   "All odd."
+  ],
+  "answer": "13, 17, 21. All odd.",
+  "pic": {
+   "fp": "3ypvbk",
+   "make": [
+    ["Make 1 with a counter. It has no partner. 1 is odd.", {"k": "gk", "p": [["row", ["col", ["t", "1", "b", 22], ["cu", [[1, "r"]], {"per": 2}]]]]}],
+    ["Add 4 more: 5. 4 counters are 2 pairs. 1 is left over again.", {"k": "gk", "p": [["row", ["col", ["t", "1", "b", 22], ["cu", [[1, "r"]], {"per": 2}]], ["col", ["t", "5", "b", 22], ["cu", [[1, "r"], [4, "b"]], {"per": 2}]]]]}],
+    ["Add 4 again: 9. Look for the counter with no partner. Then add 4 again.", {"k": "gk", "p": [["row", ["col", ["t", "1", "b", 22], ["cu", [[1, "r"]], {"per": 2}]], ["col", ["t", "5", "b", 22], ["cu", [[5, "r"]], {"per": 2}]], ["col", ["t", "9", "b", 22], ["cu", [[5, "r"], [4, "b"]], {"per": 2}]], ["col", ["t", "+ 4", "b", 22], ["cu", [[4, "b"]], {"per": 2}]]]]}]
+   ],
+   "see": [
+    ["Look at 1, 5 and 9. Each jump is + 4. 3 boxes are empty.", {"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70]]}],
+    ["1, 5 and 9 are odd. Write O under each one.", {"k": "own", "marks": [["ring", 75.0, 49, 70, 70], ["ring", 149.0, 49, 70, 70], ["ring", 223.0, 49, 70, 70], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34]]}],
+    ["Jump + 4 from 9 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34]], "h": 150}, {"k": "line", "lo": 1, "hi": 23, "step": 1, "jumps": [[1, 5, "+ 4"], [5, 9, "+ 4"], [9, 13, "+ 4"], [13, 17, "+ 4"], [17, 21, "+ 4"]], "lab": [1, 5, 9], "ask": [13, 17, 21]}]],
+    ["So write O or E under your 3 new numbers. Circle what you notice.", [{"k": "own", "marks": [["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]], "h": 170}, {"k": "cards", "items": ["Alternate", "All odd", "All even"], "w": 3}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "13", "b", 30], ["t", 406, 84, "17", "b", 30], ["t", 480, 84, "21", "b", 30]]},
+    {"k": "own", "marks": [["t", 332, 84, "13", "b", 30], ["t", 406, 84, "17", "b", 30], ["t", 480, 84, "21", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34]]},
+    {"k": "own", "marks": [["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "13", "b", 30], ["t", 406, 84, "17", "b", 30], ["t", 480, 84, "21", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "O", "b", 34], ["t", 406, 157, "O", "b", 34], ["t", 480, 157, "O", "b", 34]]},
+    [{"k": "own", "marks": [["t", 332, 84, "13", "b", 30], ["t", 406, 84, "17", "b", 30], ["t", 480, 84, "21", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "O", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "O", "b", 34], ["t", 406, 157, "O", "b", 34], ["t", 480, 157, "O", "b", 34]], "h": 190}, {"k": "cards", "items": ["Alternate", "All odd", "All even"], "w": 3}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: will 47 be in the pattern?",
+  "steps": [
+   "The numbers are 2, 6, 10, 14, 18, 22.",
+   "The units digits are 2, 6, 0, 4, 8. Then they start again.",
+   "All these digits are even.",
+   "So the answer is No. 47 ends in 7. It is odd."
+  ],
+  "why": "Even + 4 is always even. An odd number can never come.",
+  "say": [
+   "Even plus 4 is even.",
+   "47 is odd.",
+   "47 is not in the pattern."
+  ],
+  "answer": "No. Every number is even (units digits 2, 6, 0, 4, 8), and 47 is odd.",
+  "pic": {
+   "fp": "1n36goz",
+   "make": [
+    ["Put a counter on 2. Jump + 4. Land on 6.", {"k": "gk", "p": [["hs", 1, 50, {"m": {"2": "r", "6": "r"}, "a": [[2, 6]]}]]}],
+    ["Jump + 4 again and again to 22. Which columns do you land in?", {"k": "gk", "p": [["hs", 1, 50, {"m": {"2": "r", "6": "r", "10": "r", "14": "r", "18": "r", "22": "r"}, "a": []}]]}],
+    ["Find 47. Look up its column: 7, 17, 27, 37. Do you have a counter there?", {"k": "gk", "p": [["hs", 1, 50, {"m": {"2": "r", "6": "r", "10": "r", "14": "r", "18": "r", "22": "r", "47": "y"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at the numbers. The first is 2. Each jump is + 4.", {"k": "own", "marks": []}],
+    ["The orange digit is the units digit. Write each one below: 2, 6, 0, 4, 8, 2.", {"k": "own", "marks": [["t", 33, 146, "2", "b", 34], ["t", 101, 146, "6", "b", 34], ["t", 169, 146, "0", "b", 34], ["t", 237, 146, "4", "b", 34], ["t", 305, 146, "8", "b", 34], ["t", 373, 146, "2", "b", 34]], "crop": [-4, 0, 414, 176]}],
+    ["After 8, the digits start again at 2. Look at these 5 digits. Are they odd or even?", [{"k": "own", "marks": [["t", 33, 146, "2", "b", 34], ["t", 101, 146, "6", "b", 34], ["t", 169, 146, "0", "b", 34], ["t", 237, 146, "4", "b", 34], ["t", 305, 146, "8", "b", 34], ["t", 373, 146, "2", "b", 34]], "crop": [-4, 0, 414, 176], "h": 170}, {"k": "cards", "items": ["2", "6", "0", "4", "8"], "w": 5}]],
+    ["So look at 47. Can it be in the pattern? Circle Yes or No. Say why.", [{"k": "cards", "items": ["2", "6", "0", "4", "8", ["47", "units digit 7"]], "w": 6, "now": [5]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: which of these numbers are in the pattern.",
+  "steps": [
+   "8 + 5 = 13, 13 + 5 = 18, 18 + 5 = 23.",
+   "The units digits go 3, 8, 3, 8, 3.",
+   "15 ends in 5 and 20 ends in 0. They are not in the pattern.",
+   "So circle 13, 18 and 23."
+  ],
+  "why": "Adding 5 two times adds 10. The units digits 3 and 8 come again and again.",
+  "say": [
+   "3, 8, 13, 18, 23.",
+   "The units digits are 3 and 8.",
+   "15 and 20 are not in."
+  ],
+  "answer": "13, 18 and 23 are in the pattern.",
+  "pic": {
+   "fp": "1mrlcj",
+   "make": [
+    ["Put a counter on 3. Jump + 5. Land on 8.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"3": "r", "8": "r"}, "a": [[3, 8]]}]]}],
+    ["Jump + 5 again. Count 5 squares from 8. Put a counter there.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"3": "r", "8": "r", "13": "?"}, "a": []}]]}],
+    ["Look at the yellow numbers. Jump + 5 from 8 again and again. Which yellow numbers do you land on?", {"k": "gk", "p": [["hs", 1, 30, {"m": {"3": "r", "8": "r", "13": "y", "15": "y", "18": "y", "20": "y", "23": "y"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 3 and 8. Each jump is + 5. 3 boxes are empty.", {"k": "own", "marks": [["ring", 141.0, 49, 66, 70], ["ring", 211.0, 49, 66, 70], ["ring", 281.0, 49, 66, 70]]}],
+    ["Jump + 5 from 8 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 141.0, 49, 66, 70], ["ring", 211.0, 49, 66, 70], ["ring", 281.0, 49, 66, 70]], "h": 150}, {"k": "line", "lo": 3, "hi": 25, "step": 1, "jumps": [[3, 8, "+ 5"], [8, 13, "+ 5"], [13, 18, "+ 5"], [18, 23, "+ 5"]], "lab": [3, 8], "ask": [13, 18, 23]}]],
+    ["Look at the units digits: 3, 8, then 3 again. + 5 and + 5 make + 10.", {"k": "own", "marks": [["ring", 1, 49, 66, 70], ["ring", 71, 49, 66, 70], ["t", 174, 84, "_3", "b", 34]]}],
+    ["So look at each number. Is it in your list? Circle it.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["13", "15", "18", "20", "23"], "w": 5}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 174, 84, "13", "b", 34], ["t", 244, 84, "18", "b", 34], ["t", 314, 84, "23", "b", 34]]},
+    {"k": "own", "marks": [["t", 174, 84, "13", "b", 34], ["t", 244, 84, "18", "b", 34], ["t", 314, 84, "23", "b", 34]]},
+    {"k": "own", "marks": [["t", 174, 84, "13", "b", 34], ["t", 244, 84, "18", "b", 34], ["t", 314, 84, "23", "b", 34]]},
+    [{"k": "own", "marks": [["t", 174, 84, "13", "b", 26], ["t", 244, 84, "18", "b", 26], ["t", 314, 84, "23", "b", 26]], "h": 150}, {"k": "cards", "items": ["13", "15", "18", "20", "23"], "w": 5, "now": [0, 2, 4]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the units digit of every number in the pattern.",
+  "steps": [
+   "24 + 10 = 34 and 34 + 10 = 44.",
+   "The numbers are 4, 14, 24, 34, 44.",
+   "Adding 10 changes the tens digit. The ones do not change.",
+   "So the units digit is always 4. Circle b) 4."
+  ],
+  "why": "Adding 10 adds 1 ten and no ones.",
+  "say": [
+   "Add 10.",
+   "The tens digit changes.",
+   "The units digit stays 4."
+  ],
+  "answer": "b) 4. The numbers are 4, 14, 24, 34, 44.",
+  "pic": {
+   "fp": "8r5c7q",
+   "make": [
+    ["Make 4 with cubes: 4 ones.", {"k": "gk", "p": [["row", ["col", ["t", "4", "b", 24], ["b10", 0, 0, 4]]]]}],
+    ["Add 10: put 1 ten rod with it. This is 14.", {"k": "gk", "p": [["row", ["col", ["t", "4", "b", 24], ["b10", 0, 0, 4]], ["col", ["t", "14", "b", 24], ["b10", 0, 1, 4]]]]}],
+    ["Add 10 again: 24. Look at the ones each time. Did you add any ones?", {"k": "gk", "p": [["row", ["col", ["t", "4", "b", 24], ["b10", 0, 0, 4]], ["col", ["t", "14", "b", 24], ["b10", 0, 1, 4]], ["col", ["t", "24", "b", 24], ["b10", 0, 2, 4]]]]}]
+   ],
+   "see": [
+    ["Look at 4, 14 and 24. Each jump is + 10. 2 boxes are empty.", {"k": "own", "marks": [["ring", 211.0, 49, 66, 70], ["ring", 281.0, 49, 66, 70]]}],
+    ["Jump + 10 from 24 two times. Write each number in a box.", [{"k": "own", "marks": [["ring", 211.0, 49, 66, 70], ["ring", 281.0, 49, 66, 70]], "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 2, "jumps": [[4, 14, "+ 10"], [14, 24, "+ 10"], [24, 34, "+ 10"], [34, 44, "+ 10"]], "lab": [4, 14, 24], "ask": [34, 44]}]],
+    ["Read the numbers in the chart. Which digit changes: the tens or the ones?", {"k": "pv", "cols": "T O", "rows": ["4", "14", "24"], "hl": ["O"]}],
+    ["So look at the digits with a red line. Circle the units digit you see every time.", [{"k": "own", "marks": [["line", 23, 107, 45, 107, "r"], ["line", 103, 107, 125, 107, "r"], ["line", 173, 107, 195, 107, "r"]]}, {"k": "cards", "items": ["a) 0", "b) 4", "c) 5", "d) 1"], "w": 4}]]
+   ]
+  },
+  "box": ["34", "44"]
+ },
+ "youdo-4": {
+  "goal": "We find: the next 3 numbers, and if they are odd or even.",
+  "steps": [
+   "9 + 3 = 12, 12 + 3 = 15, 15 + 3 = 18.",
+   "3, 6, 9 are odd, even, odd.",
+   "12 ends in 2: even. 15 ends in 5: odd. 18 ends in 8: even.",
+   "So the numbers are 12, 15, 18. Circle Alternate."
+  ],
+  "why": "3 is odd. Adding 3 changes odd to even and even to odd.",
+  "say": [
+   "12, 15, 18.",
+   "Odd, even, odd, even.",
+   "They alternate."
+  ],
+  "answer": "12, 15, 18. Odd and even alternate.",
+  "pic": {
+   "fp": "qkhyd7",
+   "make": [
+    ["Make 3 with counters. 1 counter has no partner. 3 is odd.", {"k": "gk", "p": [["row", ["col", ["t", "3", "b", 22], ["cu", [[3, "r"]], {"per": 2}]]]]}],
+    ["Add 3 more: 6. Now every counter has a partner. 6 is even.", {"k": "gk", "p": [["row", ["col", ["t", "3", "b", 22], ["cu", [[3, "r"]], {"per": 2}]], ["col", ["t", "6", "b", 22], ["cu", [[3, "r"], [3, "b"]], {"per": 2}]]]]}],
+    ["Add 3 again: 9. Is 1 left over? Then add 3 again.", {"k": "gk", "p": [["row", ["col", ["t", "3", "b", 22], ["cu", [[3, "r"]], {"per": 2}]], ["col", ["t", "6", "b", 22], ["cu", [[6, "r"]], {"per": 2}]], ["col", ["t", "9", "b", 22], ["cu", [[6, "r"], [3, "b"]], {"per": 2}]], ["col", ["t", "+ 3", "b", 22], ["cu", [[3, "b"]], {"per": 2}]]]]}]
+   ],
+   "see": [
+    ["Look at 3, 6 and 9. Each jump is + 3. 3 boxes are empty.", {"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70]]}],
+    ["3 is odd, 6 is even, 9 is odd. Write O, E, O.", {"k": "own", "marks": [["ring", 75.0, 49, 70, 70], ["ring", 149.0, 49, 70, 70], ["ring", 223.0, 49, 70, 70], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "O", "b", 34]]}],
+    ["Jump + 3 from 9 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "O", "b", 34]], "h": 150}, {"k": "line", "lo": 3, "hi": 20, "step": 1, "jumps": [[3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"], [12, 15, "+ 3"], [15, 18, "+ 3"]], "lab": [3, 6, 9], "ask": [12, 15, 18]}]],
+    ["So write O or E under your 3 new numbers. Circle what you notice.", [{"k": "own", "marks": [["t", 110, 157, "O", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]], "h": 170}, {"k": "cards", "items": ["Alternate", "All odd", "All even"], "w": 3}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "12", "b", 30], ["t", 406, 84, "15", "b", 30], ["t", 480, 84, "18", "b", 30]]},
+    {"k": "own", "marks": [["t", 332, 84, "12", "b", 30], ["t", 406, 84, "15", "b", 30], ["t", 480, 84, "18", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "O", "b", 34]]},
+    {"k": "own", "marks": [["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "12", "b", 30], ["t", 406, 84, "15", "b", 30], ["t", 480, 84, "18", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "E", "b", 34], ["t", 406, 157, "O", "b", 34], ["t", 480, 157, "E", "b", 34]]},
+    [{"k": "own", "marks": [["t", 332, 84, "12", "b", 30], ["t", 406, 84, "15", "b", 30], ["t", 480, 84, "18", "b", 30], ["t", 110, 157, "O", "b", 34], ["t", 184, 157, "E", "b", 34], ["t", 258, 157, "O", "b", 34], ["t", 332, 157, "E", "b", 34], ["t", 406, 157, "O", "b", 34], ["t", 480, 157, "E", "b", 34]], "h": 190}, {"k": "cards", "items": ["Alternate", "All odd", "All even"], "w": 3}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the units digit that comes next.",
+  "steps": [
+   "14 + 4 = 18, 18 + 4 = 22, 22 + 4 = 26.",
+   "The units digits are 6, 0, 4, 8, 2, 6.",
+   "The last number, 26, ends in 6 like the first number.",
+   "So the digits start again: after 6 comes 0. The next number is 30."
+  ],
+  "why": "5 jumps of 4 make 20. Adding 20 keeps the units digit.",
+  "say": [
+   "6, 0, 4, 8, 2.",
+   "Then 6 comes again.",
+   "After 6 comes 0."
+  ],
+  "answer": "18, 22, 26. The units digits are 6, 0, 4, 8, 2, 6. The next units digit is 0 (30).",
+  "pic": {
+   "fp": "14ruu93",
+   "make": [
+    ["Put a counter on 6. Jump + 4. Land on 10.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"6": "r", "10": "r"}, "a": [[6, 10]]}]]}],
+    ["Jump + 4 again. Land on 14.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"6": "r", "10": "r", "14": "r"}, "a": []}]]}],
+    ["Jump + 4 three more times. Read each number under a counter. Look at its last digit.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"6": "r", "10": "r", "14": "r", "18": "?", "22": "?", "26": "?"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 6, 10 and 14. Each jump is + 4. 3 boxes are empty.", {"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70]]}],
+    ["Jump + 4 from 14 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70]], "h": 150}, {"k": "line", "lo": 6, "hi": 28, "step": 1, "jumps": [[6, 10, "+ 4"], [10, 14, "+ 4"], [14, 18, "+ 4"], [18, 22, "+ 4"], [22, 26, "+ 4"]], "lab": [6, 10, 14], "ask": [18, 22, 26]}]],
+    ["The orange digit is the units digit. Copy 6, 0 and 4. Then write the others.", {"k": "own", "marks": [["t", 110, 157, "6", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "4", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "?", "r", 34]]}],
+    ["So find the 6 that comes again. The digits start again. Write the next units digit.", [{"k": "own", "marks": [["ring", 75.0, 49, 70, 70], ["ring", 445.0, 49, 70, 70], ["t", 110, 157, "6", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "4", "b", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34], ["t", 480, 157, "6", "b", 34]], "h": 170}, {"k": "eq", "rows": ["6, ?, ..."]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 332, 84, "18", "b", 30], ["t", 406, 84, "22", "b", 30], ["t", 480, 84, "26", "b", 30]], "h": 150}, {"k": "line", "lo": 6, "hi": 28, "step": 1, "jumps": [[6, 10, "+ 4"], [10, 14, "+ 4"], [14, 18, "+ 4"], [18, 22, "+ 4"], [22, 26, "+ 4"]], "lab": [6, 10, 14, 18, 22, 26]}],
+    {"k": "own", "marks": [["t", 332, 84, "18", "b", 30], ["t", 406, 84, "22", "b", 30], ["t", 480, 84, "26", "b", 30], ["t", 110, 157, "6", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "4", "b", 34], ["t", 332, 157, "8", "b", 34], ["t", 406, 157, "2", "b", 34], ["t", 480, 157, "6", "b", 34]]},
+    {"k": "own", "marks": [["ring", 75, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "18", "b", 30], ["t", 406, 84, "22", "b", 30], ["t", 480, 84, "26", "b", 30], ["t", 110, 157, "6", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "4", "b", 34], ["t", 332, 157, "8", "b", 34], ["t", 406, 157, "2", "b", 34], ["t", 480, 157, "6", "b", 34]]},
+    [{"k": "own", "marks": [["ring", 75, 49, 70, 70], ["ring", 445, 49, 70, 70], ["t", 332, 84, "18", "b", 30], ["t", 406, 84, "22", "b", 30], ["t", 480, 84, "26", "b", 30], ["t", 110, 157, "6", "b", 34], ["t", 184, 157, "0", "b", 34], ["t", 258, 157, "4", "b", 34], ["t", 332, 157, "8", "b", 34], ["t", 406, 157, "2", "b", 34], ["t", 480, 157, "6", "b", 34]], "h": 190}, {"k": "gk", "p": [["eq", "6, {b:0}, ...", 34], ["eq", "26 + 4 = {b:30}", 34]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: will we ever get an even number?",
+  "steps": [
+   "The numbers are 5, 15, 25, 35.",
+   "Adding 10 adds 1 ten. The ones do not change.",
+   "Every number ends in 5, and 5 is odd.",
+   "So the answer is No. Every number is odd."
+  ],
+  "why": "Adding 10 does not change the units digit.",
+  "say": [
+   "The units digit is always 5.",
+   "5 is odd.",
+   "Every number is odd."
+  ],
+  "answer": "No. The units digit is always 5, so every number is odd.",
+  "pic": {
+   "fp": "1g17oji",
+   "make": [
+    ["Make 5 with counters. 1 counter has no partner. 5 is odd.", {"k": "gk", "p": [["row", ["col", ["t", "5", "b", 22], ["cu", [[5, "r"]], {"per": 2}]]]]}],
+    ["Add 10 counters. 10 counters are 5 pairs. Look at the 1 left over.", {"k": "gk", "p": [["row", ["col", ["t", "5", "b", 22], ["cu", [[5, "r"]], {"per": 2}]], ["col", ["t", "+ 10", "b", 22], ["cu", [[10, "b"]], {"per": 2}]]]]}],
+    ["Make 5, 15 and 25 with rods and cubes. Look at the ones each time.", {"k": "gk", "p": [["row", ["col", ["t", "5", "b", 24], ["b10", 0, 0, 5]], ["col", ["t", "15", "b", 24], ["b10", 0, 1, 5]], ["col", ["t", "25", "b", 24], ["b10", 0, 2, 5]]]]}]
+   ],
+   "see": [
+    ["Look at the numbers. The first is 5. Each jump is + 10.", {"k": "own", "marks": []}],
+    ["Look at the digits with a red line. They are the units digits. What do you see?", {"k": "own", "marks": [["line", 26, 107, 48, 107, "r"], ["line", 114, 107, 136, 107, "r"], ["line", 192, 107, 214, 107, "r"], ["line", 270, 107, 292, 107, "r"]]}],
+    ["Add 10 more. The tens digit changes. Look at the ones column.", {"k": "pv", "cols": "T O", "rows": ["5", "15", "25", "35", "45"], "hl": ["O"]}],
+    ["So decide: can an even number come? Circle Yes or No. Say why.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the next 3 numbers and all the units digits.",
+  "steps": [
+   "8 + 4 = 12, 12 + 4 = 16, 16 + 4 = 20.",
+   "12, 16 and 20 end in 2, 6 and 0.",
+   "The next number is 24. It ends in 4, like the first number.",
+   "So the units digits are 4, 8, 2, 6, 0. Then they repeat."
+  ],
+  "why": "5 jumps of 4 make 20. Adding 20 keeps the units digit.",
+  "say": [
+   "12, 16, 20.",
+   "4, 8, 2, 6, 0.",
+   "Then they start again."
+  ],
+  "answer": "12, 16, 20. The units digits are 4, 8, 2, 6, 0. Then they repeat.",
+  "pic": {
+   "fp": "m7acav",
+   "make": [
+    ["Put a counter on 4. Jump + 4. Land on 8.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"4": "r", "8": "r"}, "a": [[4, 8]]}]]}],
+    ["Jump + 4 three more times. Read each number under a counter.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"4": "r", "8": "r", "12": "?", "16": "?", "20": "?"}, "a": []}]]}],
+    ["Jump + 4 again. Land on 24. Look up: 24 is in the same column as 4.", {"k": "gk", "p": [["hs", 1, 40, {"m": {"4": "g", "8": "r", "12": "?", "16": "?", "20": "?", "24": "g"}, "a": []}]]}]
+   ],
+   "see": [
+    ["Look at 4 and 8. Each jump is + 4. 3 boxes are empty.", {"k": "own", "marks": [["ring", 223.0, 49, 70, 70], ["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70]]}],
+    ["The orange digit is the units digit. Copy 4 and 8 into the boxes below.", {"k": "own", "marks": [["ring", 75.0, 49, 70, 70], ["ring", 149.0, 49, 70, 70], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "8", "b", 34]]}],
+    ["Jump + 4 from 8 three times. Write each number in a box.", [{"k": "own", "marks": [["ring", 223.0, 49, 70, 70], ["ring", 297.0, 49, 70, 70], ["ring", 371.0, 49, 70, 70], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "8", "b", 34]], "h": 160}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "jumps": [[4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"]], "lab": [0, 4, 8], "ask": [12, 16, 20]}]],
+    ["So write the last 3 units digits. Add 4 more: which digit comes again?", {"k": "own", "marks": [["t", 110, 157, "4", "b", 34], ["t", 184, 157, "8", "b", 34], ["t", 258, 157, "?", "r", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 223, 49, 70, 70], ["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["t", 258, 84, "12", "b", 30], ["t", 332, 84, "16", "b", 30], ["t", 406, 84, "20", "b", 30]]},
+    {"k": "own", "marks": [["ring", 223, 49, 70, 70], ["ring", 297, 49, 70, 70], ["ring", 371, 49, 70, 70], ["t", 258, 84, "12", "b", 30], ["t", 332, 84, "16", "b", 30], ["t", 406, 84, "20", "b", 30], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "8", "b", 34], ["t", 258, 157, "2", "b", 34], ["t", 332, 157, "6", "b", 34], ["t", 406, 157, "0", "b", 34]]},
+    [{"k": "own", "marks": [["t", 258, 84, "12", "b", 30], ["t", 332, 84, "16", "b", 30], ["t", 406, 84, "20", "b", 30], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "8", "b", 34], ["t", 258, 157, "2", "b", 34], ["t", 332, 157, "6", "b", 34], ["t", 406, 157, "0", "b", 34]], "h": 160}, {"k": "line", "lo": 0, "hi": 26, "step": 1, "jumps": [[4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]], "lab": [0, 4, 8, 12, 16, 20], "pts": [[24, "24", "b"]]}],
+    [{"k": "own", "marks": [["t", 258, 84, "12", "b", 30], ["t", 332, 84, "16", "b", 30], ["t", 406, 84, "20", "b", 30], ["t", 110, 157, "4", "b", 34], ["t", 184, 157, "8", "b", 34], ["t", 258, 157, "2", "b", 34], ["t", 332, 157, "6", "b", 34], ["t", 406, 157, "0", "b", 34]], "h": 190}, {"k": "cards", "items": ["4", "8", "2", "6", "0", "4", "8", "2"], "w": 8, "now": [5]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: what do we notice about odd and even?",
+  "steps": [
+   "Start at 2. Add 3 each time.",
+   "Write the numbers: 2, 5, 8, 11, 14.",
+   "Write O (odd) or E (even) under each one.",
+   "So they alternate: even, odd, even, odd, even."
+  ],
+  "why": "Adding 3, an odd number, changes even to odd and odd to even.",
+  "say": [
+   "Add 3 each time.",
+   "Even, odd, even, odd.",
+   "They alternate."
+  ],
+  "answer": "They alternate: E, O, E, O, E.",
+  "keep": [{"k": "tab", "head": ["2", "?", "?", "?", "?"], "rows": [["", "", "", "", ""]]}, {"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["", "", "", "", ""]]}, {"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["E", "O", "E", "O", "E"]]}, [{"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["E", "O", "E", "O", "E"]]}, {"k": "gk", "p": [["opt", [["Alternate", "now"], "All odd", "All even"], {"per": 3}]]}]]
+ }
+}

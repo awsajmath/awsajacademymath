@@ -25,5 +25,5 @@
   {"n": 23, "say": "Subtract 2,000, then add 1 back.", "ask": "Did we take away too many or too few?", "look_for": {"right": "27, then 28", "mistake": "Writes 26: subtracts 1 at the end."}},
   {"n": 24, "say": "Find the pairs with the same gap as 3,000 − 1,276.", "ask": "Did both numbers change by the same amount?", "look_for": {"right": "2,999 − 1,275, 3,001 − 1,277 and 3,010 − 1,286 (all 1,724)", "mistake": "Circles 2,999 − 1,276: only one number changed."}},
   {"n": 25, "say": "997 is 3 less than 1,000.", "ask": "What is 5,147 − 1,000?", "look_for": {"right": "4,150 (5,147 − 1,000 = 4,147, then add 3)", "mistake": "Circles 4,144: subtracts 3 instead of adding."}},
-  {"n": 26, "say": "Eva subtracts 2,000, then adds 1.", "ask": "Why does Eva add 1?", "look_for": {"right": "Eva took away 1 too many, so she adds 1 back: 2,563.", "mistake": "Gives the answer 2,563 but cannot say why."}}
+  {"n": 26, "say": "Eman subtracts 2,000, then adds 1.", "ask": "Why does Eman add 1?", "look_for": {"right": "Eman took away 1 too many, so she adds 1 back: 2,563.", "mistake": "Gives the answer 2,563 but cannot say why."}}
  ]}

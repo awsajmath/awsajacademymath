@@ -1,0 +1,607 @@
+{
+ "warm-3": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the shape has 5 sides."
+  ],
+  "why": "It has 5 straight sides, so it is a pentagon.",
+  "say": [
+   "A side is a straight line.",
+   "I count each side once.",
+   "It has 5 sides."
+  ],
+  "answer": "The shape has 5 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 46 or 64.",
+  "steps": [
+   "Compare the tens: 4 and 6.",
+   "4 is less than 6.",
+   "So 64 is greater. Circle 64."
+  ],
+  "why": "The first different column decides: 6 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "64 is greater."
+  ],
+  "answer": "64 is the greater number."
+ },
+ "ido-1": {
+  "goal": "We find: the groups, how many in each, and how many altogether.",
+  "steps": [
+   "Count the plates: 3. There are 3 equal groups.",
+   "Count 1 plate4 in each group.",
+   "Count in 4s: 4, 8. Then 4 more.",
+   "So 3 equal groups of 4. 12 altogether."
+  ],
+  "why": "The groups are equal, so we can count in 4s to find all.",
+  "say": [
+   "Groups first, then in each.",
+   "3 equal groups of 4.",
+   "12 altogether."
+  ],
+  "answer": "3 equal groups · 4 in each group · 12 altogether",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 3, "each": 4, "as": "dot", "c": "b", "ring": [0], "names": ["4", "", ""]}, 1, [{"k": "grp", "n": 3, "each": 4, "as": "dot", "c": "b", "names": ["4", "8", "12"]}, {"k": "eq", "rows": ["3 equal groups of 4", "12 altogether"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 4, "as": "dot", "c": "b", "names": ["4", "8", " "]}, {"k": "eq", "rows": ["4, 8, ?"]}], [{"k": "grp", "n": 3, "each": 4, "as": "dot", "c": "b", "names": ["4", "8", " "]}, {"k": "eq", "rows": ["3 equal groups of 4", "? altogether"], "size": 32}]]
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the plates: 4. There are 4 equal groups.",
+   "Count 1 plate: 2 in each group.",
+   "So 4 equal groups of 2."
+  ],
+  "why": "We count the plates for the groups, then look inside 1 plate.",
+  "say": [
+   "Groups first, then in each.",
+   "4 equal groups.",
+   "2 in each group."
+  ],
+  "answer": "4 equal groups · 2 in each group",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the groups, how many in each, and how many altogether.",
+  "steps": [
+   "Count the plates: 3. There are 3 equal groups.",
+   "Count 1 plate5 in each group.",
+   "Count in 5s: 5, 10. Then 5 more.",
+   "So 3 equal groups of 5. 15 altogether."
+  ],
+  "why": "The groups are equal, so we can count in 5s to find all.",
+  "say": [
+   "3 groups, 5 in each.",
+   "Count in 5s: 5, 10, 15.",
+   "15 altogether."
+  ],
+  "answer": "3 equal groups of 5 · 15 altogether",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "ring": [0], "names": ["5", "", ""]}, 1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", "15"]}, {"k": "eq", "rows": ["3 equal groups of 5", "15 altogether"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["5, 10, ?"]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["3 equal groups of 5", "? altogether"], "size": 32}]]
+ },
+ "youdo-5": {
+  "goal": "We find: how many in 2 equal groups of 5.",
+  "steps": [
+   "There are 2 groups.",
+   "Each group has 5.",
+   "5 + 5 = 10.",
+   "So there are 10 altogether."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "2 equal groups of 5.",
+   "5 and 5 is 10."
+  ],
+  "answer": "2 groups of 5 is 10 altogether."
+ },
+ "warm-2": {
+  "goal": "We find: the next 2 numbers when we count in 2s.",
+  "steps": [
+   "Each number is 2 more.",
+   "6 + 2 = 8. Then add 2 again.",
+   "So 8 + 2 = 10. Write 8 and 10."
+  ],
+  "why": "Counting in 2s adds 2 each time.",
+  "say": [
+   "2, 4, 6.",
+   "2 more is 8.",
+   "2 more is 10."
+  ],
+  "answer": "2, 4, 6, 8, 10.",
+  "pic": {
+   "fp": "1p9bcl8",
+   "see": [
+    ["Read the numbers: 2, 4, 6.", {"k": "own"}],
+    ["Look from 2 to 4. How many more?", {"k": "own", "marks": [["path", "M26 -2Q50 -30 74 -2", "r"], ["t", 50, -28, "?", "r", 30]], "crop": [-2, -40, 248, 88]}],
+    ["It is 2 more each time.", {"k": "own", "marks": [["path", "M26 -2Q50 -30 74 -2", "r"], ["path", "M74 -2Q98 -30 122 -2", "r"], ["t", 50, -28, "+2", "r", 30], ["t", 98, -28, "+2", "r", 30]], "crop": [-2, -40, 248, 88]}],
+    ["So add 2 to 6. Then add 2 again.", {"k": "own", "marks": [["path", "M26 -2Q50 -30 74 -2", "r"], ["path", "M74 -2Q98 -30 122 -2", "r"], ["path", "M122 -2Q146 -30 170 -2", "r"], ["path", "M170 -2Q194 -30 218 -2", "r"], ["t", 50, -28, "+2", "r", 30], ["t", 98, -28, "+2", "r", 30], ["t", 146, -28, "+2", "r", 30], ["t", 194, -28, "+2", "r", 30], ["t", 170, 22, "?", "n", 34], ["t", 218, 22, "?", "n", 34]], "crop": [-2, -40, 248, 88]}]
+   ]
+  },
+  "fill": ["8", "10"]
+ },
+ "pre-1": {
+  "goal": "We find: the next 2 numbers when we count in 3s.",
+  "steps": [
+   "Each number is 3 more.",
+   "9 + 3 = 12. Then add 3 again.",
+   "So 12 + 3 = 15. Write 12 and 15."
+  ],
+  "why": "Counting in 3s adds 3 each time.",
+  "say": [
+   "3, 6, 9.",
+   "3 more is 12.",
+   "3 more is 15."
+  ],
+  "answer": "3, 6, 9, 12, 15.",
+  "pic": {
+   "fp": "1e0nlln",
+   "see": [
+    ["Read the numbers: 3, 6, 9.", {"k": "own"}],
+    ["Look from 3 to 6. How many more?", {"k": "own", "marks": [["path", "M26 -2Q50 -30 74 -2", "r"], ["t", 50, -28, "?", "r", 30]], "crop": [-2, -40, 248, 88]}],
+    ["It is 3 more each time.", {"k": "own", "marks": [["path", "M26 -2Q50 -30 74 -2", "r"], ["path", "M74 -2Q98 -30 122 -2", "r"], ["t", 50, -28, "+3", "r", 30], ["t", 98, -28, "+3", "r", 30]], "crop": [-2, -40, 248, 88]}],
+    ["So add 3 to 9. Then add 3 again.", {"k": "own", "marks": [["path", "M26 -2Q50 -30 74 -2", "r"], ["path", "M74 -2Q98 -30 122 -2", "r"], ["path", "M122 -2Q146 -30 170 -2", "r"], ["path", "M170 -2Q194 -30 218 -2", "r"], ["t", 50, -28, "+3", "r", 30], ["t", 98, -28, "+3", "r", 30], ["t", 146, -28, "+3", "r", 30], ["t", 194, -28, "+3", "r", 30], ["t", 170, 22, "?", "n", 34], ["t", 218, 22, "?", "n", 34]], "crop": [-2, -40, 248, 88]}]
+   ]
+  },
+  "fill": ["12", "15"]
+ },
+ "pre-0": {
+  "goal": "We find: how many counters are on the plate.",
+  "steps": [
+   "Touch each counter 1 time.",
+   "Say 1 number for each counter.",
+   "So count 1, 2, 3, 4, 5. There are 5 counters."
+  ],
+  "why": "The last number tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "There are 5 counters."
+  ],
+  "answer": "There are 5 counters.",
+  "pic": {
+   "fp": "1hypvj3",
+   "see": [
+    ["Look at the counters on the plate.", {"k": "own"}],
+    ["Touch each counter. Say 1 number for each.", {"k": "own", "marks": [["t", 26.4, 26.4, "1", "k", 36], ["t", 64.6, 26.4, "2", "k", 36]]}],
+    ["So count all the counters. Write the last number.", {"k": "own", "marks": [["t", 26.4, 26.4, "1", "k", 36], ["t", 64.6, 26.4, "2", "k", 36], ["t", 45.5, 45.5, "?", "k", 36]]}]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "pre-2": {
+  "goal": "We decide: do the plates have the same number?",
+  "steps": [
+   "Count the first plate. There are 4.",
+   "Count the second plate. There are 4.",
+   "So 4 and 4 are the same. Circle Yes."
+  ],
+  "why": "The same number on each plate means equal.",
+  "say": [
+   "4 on this plate.",
+   "4 on that plate.",
+   "They are the same."
+  ],
+  "answer": "Yes. The plates have 4 and 4.",
+  "pic": {
+   "fp": "hykgp",
+   "see": [
+    ["Look at the 2 plates.", {"k": "own"}],
+    ["Count the counters on the first plate.", {"k": "own", "marks": [["path", "M1 0H76.2V77.2H1Z", "y"]], "crop": [0, -2, 162.4, 102]}],
+    ["There are 4. Now count the second plate.", {"k": "own", "marks": [["t", 38.6, 89, "4", "n", 36], ["path", "M86.2 0H161.4V77.2H86.2Z", "y"]], "crop": [0, -2, 162.4, 102]}],
+    ["So are the numbers the same? Circle Yes or No.", [{"k": "own", "marks": [["t", 38.6, 89, "4", "n", 36], ["t", 123.8, 89, "?", "n", 36]], "crop": [0, -2, 162.4, 102], "h": 250}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "ido-0": {
+  "goal": "We decide: are the groups equal or unequal?",
+  "steps": [
+   "Equal groups all have the same number.",
+   "Count the groups. They have 3, 3, 2 and 3.",
+   "So the numbers are not all the same. Circle Unequal. One group has 2."
+  ],
+  "why": "1 group is different, and that makes the groups unequal.",
+  "say": [
+   "3, 3, 2, 3.",
+   "One group has 2.",
+   "The groups are unequal."
+  ],
+  "answer": "Unequal. One group has 2.",
+  "pic": {
+   "fp": "tspr1j",
+   "make": [
+    ["Put counters on 4 plates, like the picture.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 3, {"k": "ring", "lab": " "}]]]}],
+    ["Count the counters on the first plate.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring", "lab": "?"}], ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 3, {"k": "ring", "lab": " "}]]]}],
+    ["There are 3. Count the next plate.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring", "lab": "3"}], ["grp", 1, 3, {"k": "ring", "lab": "?"}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 3, {"k": "ring", "lab": " "}]]]}],
+    ["It has 3 too. Now count the last 2 plates.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring", "lab": "3"}], ["grp", 1, 3, {"k": "ring", "lab": "3"}], ["grp", 1, 2, {"k": "ring", "lab": "?"}], ["grp", 1, 3, {"k": "ring", "lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the 4 groups.", {"k": "own"}],
+    ["Equal groups have the same number. Count this group.", {"k": "own", "marks": [["path", "M1.8999999999999986 1.5H79.9V80.5H1.8999999999999986Z", "y"]], "crop": [0, -2, 351.2, 116]}],
+    ["It has 3. Now count the next group.", {"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["path", "M91.69999999999999 1.5H169.7V80.5H91.69999999999999Z", "y"]], "crop": [0, -2, 351.2, 116]}],
+    ["It has 3 too. Now count the last 2 groups.", {"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["t", 130.7, 98, "3", "n", 34], ["path", "M181.5 1.5H259.5V80.5H181.5Z", "y"], ["path", "M271.3 1.5H349.3V80.5H271.3Z", "y"]], "crop": [0, -2, 351.2, 116]}],
+    ["So circle Equal or Unequal. Then finish the sentence.", [{"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["t", 130.7, 98, "3", "n", 34], ["t", 220.5, 98, "?", "n", 34], ["t", 310.3, 98, "?", "n", 34]], "crop": [0, -2, 351.2, 116]}, {"k": "gk", "p": [["opt", ["Equal", "Unequal"], {}], ["eq", "One group has [?]", 32]]}]]
+   ]
+  },
+  "fill": ["2", "3", "2"]
+ },
+ "wedo-0": {
+  "goal": "We decide: are the groups equal or unequal?",
+  "steps": [
+   "Some groups are joined. Some are apart.",
+   "Count each group. Do not look at the shape.",
+   "The groups have 2, 2, 2, 2 and 2.",
+   "So all the numbers are the same. Circle Equal. There are 2 in each group."
+  ],
+  "why": "Joined or apart, the number stays the same.",
+  "say": [
+   "They look different.",
+   "The number is the same.",
+   "The groups are equal."
+  ],
+  "answer": "Equal. There are 2 in each group.",
+  "pic": {
+   "fp": "63qwdt",
+   "make": [
+    ["Join 2 cubes. Count them.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 3], "polys": [{"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "g"}, {"p": [[6, 1], [7, 1], [7, 2], [6, 2]], "c": "g"}]}],
+    ["There are 2 cubes. Now pull them apart.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 3], "polys": [{"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "g"}, {"p": [[8, 1], [9, 1], [9, 2], [8, 2]], "c": "g"}]}],
+    ["Count again. Did the number change?", "="]
+   ],
+   "see": [
+    ["Look at the 5 groups. Some are joined. Some are apart.", {"k": "own"}],
+    ["Count the first group.", {"k": "own", "marks": [["path", "M2.2 1.8H94.6V95.3H2.2Z", "y"]], "crop": [0.0, -2.4, 522.0, 142.0]}],
+    ["It has 2. Now count the next group.", {"k": "own", "marks": [["t", 48.4, 116.0, "2", "n", 40], ["path", "M108.5 1.8H200.9V95.3H108.5Z", "y"]], "crop": [0.0, -2.4, 522.0, 142.0]}],
+    ["It has 2 too. Now count the other groups.", {"k": "own", "marks": [["t", 48.4, 116.0, "2", "n", 40], ["t", 154.7, 116.0, "2", "n", 40], ["path", "M214.8 1.8H307.2V95.3H214.8Z", "y"], ["path", "M321.1 1.8H413.5V95.3H321.1Z", "y"], ["path", "M427.4 1.8H519.8V95.3H427.4Z", "y"]], "crop": [0.0, -2.4, 522.0, 142.0]}],
+    ["So circle Equal or Unequal. Write how many in each group.", [{"k": "own", "marks": [["t", 48.4, 116.0, "2", "n", 40], ["t", 154.7, 116.0, "2", "n", 40], ["t", 261.0, 116.0, "?", "n", 40], ["t", 367.3, 116.0, "?", "n", 40], ["t", 473.6, 116.0, "?", "n", 40]], "crop": [0.0, -2.4, 522.0, 142.0]}, {"k": "gk", "p": [["opt", ["Equal", "Unequal"], {}], ["eq", "[?] in each group", 32]]}]]
+   ]
+  },
+  "fill": ["2", "2", "2", "2"]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing group, and how many groups.",
+  "steps": [
+   "Count a full plate. It has 3 counters.",
+   "Equal groups all have the same number.",
+   "Count all the plates, with the empty one.",
+   "So draw 3 on the empty plate. There are 4 groups of 3."
+  ],
+  "why": "Every group needs the same number.",
+  "say": [
+   "3 on each plate.",
+   "I draw 3 more.",
+   "4 groups of 3."
+  ],
+  "answer": "Draw 3. There are 4 groups with 3 in each group.",
+  "pic": {
+   "fp": "1g9e750",
+   "make": [
+    ["Put counters on 3 plates. Leave 1 plate empty.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 0, {"k": "ring", "lab": " "}]]]}],
+    ["Count the counters on the first plate.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring", "lab": "?"}], ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 0, {"k": "ring", "lab": " "}]]]}],
+    ["There are 3. Look at the empty plate.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring", "lab": "3"}], ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 3, {"k": "ring", "lab": " "}], ["grp", 1, 0, {"k": "ring", "lab": "?"}]]]}],
+    ["Put the same number of counters on the empty plate.", "="]
+   ],
+   "see": [
+    ["Look at the plates. Find the empty plate.", {"k": "own", "marks": [["path", "M271.3 1.5H349.3V80.5H271.3Z", "y"]]}],
+    ["Count the counters on the first plate.", {"k": "own", "marks": [["path", "M1.8999999999999986 1.5H79.9V80.5H1.8999999999999986Z", "y"]], "crop": [0, -2, 351.2, 116]}],
+    ["There are 3. Do the other full plates match?", {"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["path", "M91.69999999999999 1.5H169.7V80.5H91.69999999999999Z", "y"], ["path", "M181.5 1.5H259.5V80.5H181.5Z", "y"]], "crop": [0, -2, 351.2, 116]}],
+    ["Yes, they all have 3. Look at the empty plate.", {"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["t", 130.7, 98, "3", "n", 34], ["t", 220.5, 98, "3", "n", 34], ["path", "M271.3 1.5H349.3V80.5H271.3Z", "y"]], "crop": [0, -2, 351.2, 116]}],
+    ["So draw the missing counters. Then count the groups.", [{"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["t", 130.7, 98, "3", "n", 34], ["t", 220.5, 98, "3", "n", 34], ["t", 310.3, 98, "?", "n", 34]], "crop": [0, -2, 351.2, 116]}, {"k": "eq", "rows": ["? groups of ?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M1.8999999999999986 1.5H79.9V80.5H1.8999999999999986Z", "y"]], "crop": [0, -2, 351.2, 116]},
+    {"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["path", "M91.69999999999999 1.5H169.7V80.5H91.69999999999999Z", "y"], ["path", "M181.5 1.5H259.5V80.5H181.5Z", "y"]], "crop": [0, -2, 351.2, 116]},
+    {"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["t", 130.7, 98, "3", "n", 34], ["t", 220.5, 98, "3", "n", 34], ["path", "M271.3 1.5H349.3V80.5H271.3Z", "y"]], "crop": [0, -2, 351.2, 116]},
+    [{"k": "own", "marks": [["t", 40.9, 98, "3", "n", 34], ["t", 130.7, 98, "3", "n", 34], ["t", 220.5, 98, "3", "n", 34], ["t", 310.3, 98, "3", "b", 34], ["path", "M294.8 41.2A11.5 11.5 0 0 0 294.8 64.2A11.5 11.5 0 0 0 294.8 41.2ZM294.8 44.2A8.5 8.5 0 0 0 294.8 61.2A8.5 8.5 0 0 0 294.8 44.2ZM294.8 47.2A5.5 5.5 0 0 0 294.8 58.2A5.5 5.5 0 0 0 294.8 47.2ZM294.8 50.2A2.5 2.5 0 0 0 294.8 55.2A2.5 2.5 0 0 0 294.8 50.2ZM294.8 52.1A0.6 0.6 0 0 0 294.8 53.300000000000004A0.6 0.6 0 0 0 294.8 52.1ZM310.3 14.6A11.5 11.5 0 0 0 310.3 37.6A11.5 11.5 0 0 0 310.3 14.6ZM310.3 17.6A8.5 8.5 0 0 0 310.3 34.6A8.5 8.5 0 0 0 310.3 17.6ZM310.3 20.6A5.5 5.5 0 0 0 310.3 31.6A5.5 5.5 0 0 0 310.3 20.6ZM310.3 23.6A2.5 2.5 0 0 0 310.3 28.6A2.5 2.5 0 0 0 310.3 23.6ZM310.3 25.5A0.6 0.6 0 0 0 310.3 26.700000000000003A0.6 0.6 0 0 0 310.3 25.5ZM325.8 41.2A11.5 11.5 0 0 0 325.8 64.2A11.5 11.5 0 0 0 325.8 41.2ZM325.8 44.2A8.5 8.5 0 0 0 325.8 61.2A8.5 8.5 0 0 0 325.8 44.2ZM325.8 47.2A5.5 5.5 0 0 0 325.8 58.2A5.5 5.5 0 0 0 325.8 47.2ZM325.8 50.2A2.5 2.5 0 0 0 325.8 55.2A2.5 2.5 0 0 0 325.8 50.2ZM325.8 52.1A0.6 0.6 0 0 0 325.8 53.300000000000004A0.6 0.6 0 0 0 325.8 52.1Z", "b"]], "crop": [0, -2, 351.2, 116]}, {"k": "gk", "p": [["eq", "{b:4} groups of {b:3}", 36]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the missing group, and how many groups.",
+  "steps": [
+   "Count a full plate. It has 2 counters.",
+   "Equal groups all have the same number.",
+   "Count all the plates, with the empty one.",
+   "So draw 2 on the empty plate. There are 5 groups of 2."
+  ],
+  "why": "Every group needs the same number.",
+  "say": [
+   "2 on each plate.",
+   "I draw 2 more.",
+   "5 groups of 2."
+  ],
+  "answer": "Draw 2. There are 5 groups with 2 in each group.",
+  "pic": {
+   "fp": "1g9e750",
+   "make": [
+    ["Put counters on 4 plates. Leave 1 plate empty.", {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 0, {"k": "ring", "lab": " "}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 2, {"k": "ring", "lab": " "}]]]}],
+    ["Count the counters on the first plate.", {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring", "lab": "?"}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 0, {"k": "ring", "lab": " "}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 2, {"k": "ring", "lab": " "}]]]}],
+    ["There are 2. Look at the empty plate.", {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring", "lab": "2"}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 0, {"k": "ring", "lab": "?"}], ["grp", 1, 2, {"k": "ring", "lab": " "}], ["grp", 1, 2, {"k": "ring", "lab": " "}]]]}],
+    ["Put the same number of counters on the empty plate.", "="]
+   ],
+   "see": [
+    ["Look at the plates. Find the empty plate.", {"k": "own", "marks": [["path", "M181.5 1.5H259.5V80.5H181.5Z", "y"]]}],
+    ["Count the counters on the first plate.", {"k": "own", "marks": [["path", "M1.8999999999999986 1.5H79.9V80.5H1.8999999999999986Z", "y"]], "crop": [0, -2, 441, 120]}],
+    ["There are 2. Do the other full plates match?", {"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["path", "M91.69999999999999 1.5H169.7V80.5H91.69999999999999Z", "y"], ["path", "M271.3 1.5H349.3V80.5H271.3Z", "y"], ["path", "M361.1 1.5H439.1V80.5H361.1Z", "y"]], "crop": [0, -2, 441, 120]}],
+    ["Yes, they all have 2. Look at the empty plate.", {"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["t", 130.7, 98, "2", "n", 34], ["t", 310.3, 98, "2", "n", 34], ["t", 400.1, 98, "2", "n", 34], ["path", "M181.5 1.5H259.5V80.5H181.5Z", "y"]], "crop": [0, -2, 441, 120]}],
+    ["So draw the missing counters. Then count the groups.", [{"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["t", 130.7, 98, "2", "n", 34], ["t", 310.3, 98, "2", "n", 34], ["t", 400.1, 98, "2", "n", 34], ["t", 220.5, 98, "?", "n", 34]], "crop": [0, -2, 441, 120]}, {"k": "eq", "rows": ["? groups of ?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M1.8999999999999986 1.5H79.9V80.5H1.8999999999999986Z", "y"]], "crop": [0, -2, 441, 120]},
+    {"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["path", "M91.69999999999999 1.5H169.7V80.5H91.69999999999999Z", "y"], ["path", "M271.3 1.5H349.3V80.5H271.3Z", "y"], ["path", "M361.1 1.5H439.1V80.5H361.1Z", "y"]], "crop": [0, -2, 441, 120]},
+    {"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["t", 130.7, 98, "2", "n", 34], ["t", 310.3, 98, "2", "n", 34], ["t", 400.1, 98, "2", "n", 34], ["path", "M181.5 1.5H259.5V80.5H181.5Z", "y"]], "crop": [0, -2, 441, 120]},
+    [{"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["t", 130.7, 98, "2", "n", 34], ["t", 310.3, 98, "2", "n", 34], ["t", 400.1, 98, "2", "n", 34], ["t", 220.5, 98, "2", "b", 34], ["path", "M205.7 29.4A11.5 11.5 0 0 0 205.7 52.4A11.5 11.5 0 0 0 205.7 29.4ZM205.7 32.4A8.5 8.5 0 0 0 205.7 49.4A8.5 8.5 0 0 0 205.7 32.4ZM205.7 35.4A5.5 5.5 0 0 0 205.7 46.4A5.5 5.5 0 0 0 205.7 35.4ZM205.7 38.4A2.5 2.5 0 0 0 205.7 43.4A2.5 2.5 0 0 0 205.7 38.4ZM205.7 40.3A0.6 0.6 0 0 0 205.7 41.5A0.6 0.6 0 0 0 205.7 40.3ZM235.3 29.4A11.5 11.5 0 0 0 235.3 52.4A11.5 11.5 0 0 0 235.3 29.4ZM235.3 32.4A8.5 8.5 0 0 0 235.3 49.4A8.5 8.5 0 0 0 235.3 32.4ZM235.3 35.4A5.5 5.5 0 0 0 235.3 46.4A5.5 5.5 0 0 0 235.3 35.4ZM235.3 38.4A2.5 2.5 0 0 0 235.3 43.4A2.5 2.5 0 0 0 235.3 38.4ZM235.3 40.3A0.6 0.6 0 0 0 235.3 41.5A0.6 0.6 0 0 0 235.3 40.3Z", "b"]], "crop": [0, -2, 441, 120]}, {"k": "gk", "p": [["eq", "{b:5} groups of {b:2}", 36]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the group that is not equal to the others.",
+  "steps": [
+   "Count every group.",
+   "A has 5. B has 5. D has 5.",
+   "So C has 4. It is not equal to the others. Circle C."
+  ],
+  "why": "Equal groups have the same number. 1 group has a different number.",
+  "say": [
+   "A, B and D have 5.",
+   "C has 4.",
+   "C is not equal."
+  ],
+  "answer": "C has 4. The others have 5.",
+  "pic": {
+   "fp": "1phdhlv",
+   "make": [
+    ["Put counters on plates A, B, C and D.", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "A"}], ["grp", 1, 5, {"k": "ring", "lab": "B"}], ["grp", 1, 4, {"k": "ring", "lab": "C"}], ["grp", 1, 5, {"k": "ring", "lab": "D"}]]]}],
+    ["Count the counters on plate A.", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "?"}], ["grp", 1, 5, {"k": "ring", "lab": "B"}], ["grp", 1, 4, {"k": "ring", "lab": "C"}], ["grp", 1, 5, {"k": "ring", "lab": "D"}]]]}],
+    ["A has 5. Now count plate B.", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["grp", 1, 5, {"k": "ring", "lab": "?"}], ["grp", 1, 4, {"k": "ring", "lab": "C"}], ["grp", 1, 5, {"k": "ring", "lab": "D"}]]]}],
+    ["B has 5 too. Now count C and D.", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["grp", 1, 4, {"k": "ring", "lab": "?"}], ["grp", 1, 5, {"k": "ring", "lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at groups A, B, C and D.", {"k": "own"}],
+    ["Count the counters in A.", {"k": "own", "marks": [["path", "M0 0H66V106H0Z", "y"]], "crop": [0, -2, 344, 140]}],
+    ["A has 5. Now count B.", {"k": "own", "marks": [["t", 33, 123, "5", "n", 34], ["path", "M92 0H158V106H92Z", "y"]], "crop": [0, -2, 344, 140]}],
+    ["B has 5 too. Now count C and D.", {"k": "own", "marks": [["t", 33, 123, "5", "n", 34], ["t", 125, 123, "5", "n", 34], ["path", "M184 0H250V106H184Z", "y"], ["path", "M276 0H342V106H276Z", "y"]], "crop": [0, -2, 344, 140]}],
+    ["So circle the letter of the group that is different.", {"k": "own", "marks": [["t", 33, 123, "5", "n", 34], ["t", 125, 123, "5", "n", 34], ["t", 217, 123, "?", "n", 34], ["t", 309, 123, "?", "n", 34]], "crop": [0, -2, 344, 140]}]
+   ]
+  },
+  "fill": ["4", "5"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Jassim right about 5 equal groups of 2?",
+  "steps": [
+   "Each plate is 1 group. Count the plates.",
+   "There are 2 groups, not 5.",
+   "Count the counters on 1 plate.",
+   "So there are 5 on each plate. Circle False. It is 2 equal groups of 5."
+  ],
+  "why": "First say how many groups. Then say how many in each group.",
+  "say": [
+   "2 groups.",
+   "5 in each group.",
+   "2 equal groups of 5."
+  ],
+  "answer": "False. There are 2 equal groups of 5.",
+  "pic": {
+   "fp": "1e0s1hg",
+   "make": [
+    ["Make Jassim’s groups. Put out 5 plates.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "done": 0}],
+    ["Put 2 cubes on each plate.", {"k": "grp", "n": 5, "each": 2, "as": "cube"}],
+    ["Look at the card. Is it the same as your plates?", [{"k": "own", "h": 170}, {"k": "grp", "n": 5, "each": 2, "as": "cube"}]]
+   ],
+   "see": [
+    ["Read what Jassim says. Look at the picture.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["“5 equal groups of 2”"]}]],
+    ["Each plate is 1 group. Count the groups.", {"k": "own", "marks": [["path", "M2 2H94V94H2Z", "y"], ["path", "M106 2H198V94H106Z", "y"]], "crop": [-2, -2, 204, 126]}],
+    ["There are 2 groups. Now count 1 group.", {"k": "own", "marks": [["t", 48, 107, "group 1", "n", 28], ["t", 152, 107, "group 2", "n", 28], ["path", "M2 2H94V94H2Z", "y"]], "crop": [-2, -2, 204, 126]}],
+    ["So circle True or False. Then write the right numbers.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"], {}], ["eq", "[?] equal groups of [?]", 32]]}]]
+   ]
+  },
+  "fill": ["2", "5"]
+ },
+ "youdo-3": {
+  "goal": "We find: all the sets of equal groups.",
+  "steps": [
+   "Equal groups all have the same number.",
+   "A has 4, 4 and 4. They are the same.",
+   "B has 3, 3 and 1. They are not the same.",
+   "C has 2, 2, 2 and 2. They are the same.",
+   "So circle A and C."
+  ],
+  "why": "There can be more than 1 right answer.",
+  "say": [
+   "A: all the same.",
+   "B: not the same.",
+   "C: all the same."
+  ],
+  "answer": "A and C are sets of equal groups.",
+  "pic": {
+   "fp": "uryt7m",
+   "make": [
+    ["Make set A. Put counters on 3 plates.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring", "lab": " "}], ["grp", 1, 4, {"k": "ring", "lab": " "}], ["grp", 1, 4, {"k": "ring", "lab": " "}]]]}],
+    ["Count the counters on each plate.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring", "lab": "?"}], ["grp", 1, 4, {"k": "ring", "lab": "?"}], ["grp", 1, 4, {"k": "ring", "lab": "?"}]]]}],
+    ["4, 4 and 4. Now make set B. Count each plate.", {"k": "gk", "p": [["row", ["grp", 1, 3, {"k": "ring", "lab": "?"}], ["grp", 1, 3, {"k": "ring", "lab": "?"}], ["grp", 1, 1, {"k": "ring", "lab": "?"}]]]}],
+    ["3, 3 and 1. Now make set C. Count each plate.", {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring", "lab": "?"}], ["grp", 1, 2, {"k": "ring", "lab": "?"}], ["grp", 1, 2, {"k": "ring", "lab": "?"}], ["grp", 1, 2, {"k": "ring", "lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at sets A, B and C.", {"k": "own"}],
+    ["Look at set A. Count each group.", {"k": "own", "marks": [["path", "M2 2H168.4V94.8H2Z", "y"]], "crop": [0, -2, 606, 144]}],
+    ["A has 4, 4 and 4. Now count set B.", {"k": "own", "marks": [["t", 28.4, 114, "4", "n", 30], ["t", 85.2, 114, "4", "n", 30], ["t", 142, 114, "4", "n", 30], ["path", "M190.4 2H356.8V94.8H190.4Z", "y"]], "crop": [0, -2, 606, 144]}],
+    ["B has 3, 3 and 1. Now count set C.", {"k": "own", "marks": [["t", 28.4, 114, "4", "n", 30], ["t", 85.2, 114, "4", "n", 30], ["t", 142, 114, "4", "n", 30], ["t", 216.8, 114, "3", "n", 30], ["t", 273.6, 114, "3", "n", 30], ["t", 330.4, 114, "1", "n", 30], ["path", "M378.8 2H602.0V94.8H378.8Z", "y"]], "crop": [0, -2, 606, 144]}],
+    ["So circle each set with the same number in every group.", {"k": "own", "marks": [["t", 28.4, 114, "4", "n", 30], ["t", 85.2, 114, "4", "n", 30], ["t", 142, 114, "4", "n", 30], ["t", 216.8, 114, "3", "n", 30], ["t", 273.6, 114, "3", "n", 30], ["t", 330.4, 114, "1", "n", 30], ["t", 490.4, 117, "?", "n", 30]], "crop": [0, -2, 606, 144]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [], "crop": [0, -2, 606, 144]},
+    {"k": "own", "marks": [["t", 28.4, 114, "4", "n", 30], ["t", 85.2, 114, "4", "n", 30], ["t", 142, 114, "4", "n", 30], ["path", "M2 2H168.4V94.8H2Z", "y"]], "crop": [0, -2, 606, 144]},
+    {"k": "own", "marks": [["t", 28.4, 114, "4", "n", 30], ["t", 85.2, 114, "4", "n", 30], ["t", 142, 114, "4", "n", 30], ["t", 216.8, 114, "3", "n", 30], ["t", 273.6, 114, "3", "n", 30], ["t", 330.4, 114, "1", "n", 30], ["path", "M190.4 2H356.8V94.8H190.4Z", "y"]], "crop": [0, -2, 606, 144]},
+    {"k": "own", "marks": [["t", 28.4, 114, "4", "n", 30], ["t", 85.2, 114, "4", "n", 30], ["t", 142, 114, "4", "n", 30], ["t", 216.8, 114, "3", "n", 30], ["t", 273.6, 114, "3", "n", 30], ["t", 330.4, 114, "1", "n", 30], ["t", 405.2, 114, "2", "n", 30], ["t", 462, 114, "2", "n", 30], ["t", 518.8, 114, "2", "n", 30], ["t", 575.6, 114, "2", "n", 30], ["path", "M378.8 2H602.0V94.8H378.8Z", "y"]], "crop": [0, -2, 606, 144]},
+    {"k": "own", "marks": [["t", 28.4, 114, "4", "n", 30], ["t", 85.2, 114, "4", "n", 30], ["t", 142, 114, "4", "n", 30], ["t", 216.8, 114, "3", "n", 30], ["t", 273.6, 114, "3", "n", 30], ["t", 330.4, 114, "1", "n", 30], ["t", 405.2, 114, "2", "n", 30], ["t", 462, 114, "2", "n", 30], ["t", 518.8, 114, "2", "n", 30], ["t", 575.6, 114, "2", "n", 30]], "crop": [0, -2, 606, 144]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: do they have the same number altogether?",
+  "steps": [
+   "Count the top in 2s: 2, 4, 6, 8.",
+   "Count the bottom in 4s: 4, 8.",
+   "So both have 8 altogether. Circle True."
+  ],
+  "why": "Different groups can make the same number altogether.",
+  "say": [
+   "4 groups of 2 is 8.",
+   "2 groups of 4 is 8.",
+   "They are the same."
+  ],
+  "answer": "True. Both have 8 altogether.",
+  "pic": {
+   "fp": "1805lzb",
+   "make": [
+    ["Make 4 groups of 2 cubes.", {"k": "grp", "n": 4, "each": 2, "as": "cube"}],
+    ["Push them together to make groups of 4.", {"k": "grp", "n": 2, "each": 4, "as": "cube"}],
+    ["Did you add cubes? Did you take cubes away?", [{"k": "grp", "n": 4, "each": 2, "as": "cube"}, {"k": "grp", "n": 2, "each": 4, "as": "cube"}]]
+   ],
+   "see": [
+    ["Look at the 4 groups of 2. Look at the 2 groups of 4.", {"k": "own"}],
+    ["Count all the blue counters. Count in 2s.", {"k": "own", "marks": [["path", "M1 1H313.4V72H1Z", "y"]]}],
+    ["2, 4, 6, 8. There are 8 blue counters.", {"k": "own", "marks": [["t", 36.3, 57.5, "2", "k", 25], ["t", 116.89999999999999, 57.5, "4", "k", 25], ["t", 197.5, 57.5, "6", "k", 25], ["t", 278.09999999999997, 57.5, "8", "k", 25]]}],
+    ["Now count all the red counters.", {"k": "own", "marks": [["t", 240, 125, "8 blue", "b", 32], ["path", "M1 89H153V160H1Z", "y"]]}],
+    ["So are the 2 numbers the same? Circle True or False.", [{"k": "own", "marks": [["t", 240, 112, "8 blue", "b", 30], ["t", 240, 140, "? red", "r", 30]], "h": 250}, {"k": "gk", "p": [["opt", ["True", "False"], {}], ["eq", "Both have [?]", 32]]}]]
+   ]
+  },
+  "fill": ["8", "8"]
+ },
+ "youdo-4": {
+  "goal": "We find: the picture with 2 equal groups of 4.",
+  "steps": [
+   "We need 2 groups with 4 in each group.",
+   "B has 4 groups. It does not match.",
+   "C has 2 groups, but they have 4 and 2.",
+   "So circle A. It has 2 groups with 4 in each."
+  ],
+  "why": "Check the number of groups. Then check how many in each group.",
+  "say": [
+   "2 groups.",
+   "4 in each group.",
+   "It is A."
+  ],
+  "answer": "A shows 2 equal groups with 4 in each group.",
+  "pic": {
+   "fp": "9u3ahd",
+   "make": [
+    ["Put out 2 plates. Each plate is 1 group.", {"k": "grp", "n": 2, "each": 4, "as": "cube", "done": 0}],
+    ["Put 4 cubes on the first plate.", {"k": "grp", "n": 2, "each": 4, "as": "cube", "done": 1}],
+    ["Put 4 cubes on the other plate too.", {"k": "grp", "n": 2, "each": 4, "as": "cube"}],
+    ["Find a picture on the card like your plates.", [{"k": "own", "h": 170}, {"k": "grp", "n": 2, "each": 4, "as": "cube"}]]
+   ],
+   "see": [
+    ["Look at pictures A, B and C. Read the words.", [{"k": "own"}, {"k": "cards", "items": ["2 equal groups", "4 in each group"]}]],
+    ["We need 2 groups. Count the groups in each picture.", {"k": "own", "marks": [["path", "M2 2H111.6V94.8H2Z", "y"], ["path", "M133.6 2H356.79999999999995V94.8H133.6Z", "y"], ["path", "M378.8 2H488.4V94.8H378.8Z", "y"]], "crop": [0, -2, 492.4, 134]}],
+    ["A has 2 groups, B has 4 and C has 2.", {"k": "own", "marks": [["t", 56.8, 114, "2 groups", "n", 26], ["t", 245.2, 114, "4 groups", "n", 26], ["t", 433.6, 114, "2 groups", "n", 26]], "crop": [0, -2, 492.4, 134]}],
+    ["We need 4 in each group. Count A and C.", {"k": "own", "marks": [["path", "M2 2H111.6V94.8H2Z", "y"], ["path", "M378.8 2H488.4V94.8H378.8Z", "y"], ["t", 28.4, 114, "?", "n", 26], ["t", 85.2, 114, "?", "n", 26], ["t", 405.2, 114, "?", "n", 26], ["t", 462, 114, "?", "n", 26]], "crop": [0, -2, 492.4, 134]}],
+    ["So circle the picture that matches the words.", [{"k": "own", "marks": [["t", 28.4, 114, "?", "n", 26], ["t", 85.2, 114, "?", "n", 26], ["t", 405.2, 114, "?", "n", 26], ["t", 462, 114, "?", "n", 26]], "crop": [0, -2, 492.4, 134]}, {"k": "cards", "items": ["2 equal groups", "4 in each group"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M2 2H111.6V94.8H2Z", "y"], ["path", "M133.6 2H356.79999999999995V94.8H133.6Z", "y"], ["path", "M378.8 2H488.4V94.8H378.8Z", "y"]], "crop": [0, -2, 492.4, 134]},
+    {"k": "own", "marks": [["path", "M133.6 2H356.79999999999995V94.8H133.6Z", "y"], ["t", 245.2, 114, "4 groups", "n", 26]], "crop": [0, -2, 492.4, 134]},
+    {"k": "own", "marks": [["path", "M378.8 2H488.4V94.8H378.8Z", "y"], ["t", 245.2, 114, "4 groups", "n", 26], ["t", 405.2, 114, "4", "n", 26], ["t", 462, 114, "2", "n", 26]], "crop": [0, -2, 492.4, 134]},
+    [{"k": "own", "marks": [["t", 28.4, 114, "4", "n", 26], ["t", 85.2, 114, "4", "n", 26], ["t", 160, 114, "2", "n", 26], ["t", 216.8, 114, "2", "n", 26], ["t", 273.6, 114, "2", "n", 26], ["t", 330.4, 114, "2", "n", 26], ["t", 405.2, 114, "4", "n", 26], ["t", 462, 114, "2", "n", 26]], "crop": [0, -2, 492.4, 134]}, {"k": "cards", "items": ["2 equal groups", "4 in each group"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Equal groups all have the same number.",
+   "2 groups have 5.",
+   "Count the last group: 1, 2, 3, 4.",
+   "So one group has 4 and the others have 5. Circle No."
+  ],
+  "why": "The number in each group must be the same.",
+  "say": [
+   "5, 5, 4.",
+   "One group has 4.",
+   "The groups are not equal."
+  ],
+  "answer": "No. One group has 4. The others have 5.",
+  "pic": {
+   "fp": "19u1b3u",
+   "make": [
+    ["Put counters on 3 plates, like the picture.", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": " "}], ["grp", 1, 5, {"k": "ring", "lab": " "}], ["grp", 1, 4, {"k": "ring", "lab": " "}]]]}],
+    ["Count the counters on the first plate.", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "?"}], ["grp", 1, 5, {"k": "ring", "lab": " "}], ["grp", 1, 4, {"k": "ring", "lab": " "}]]]}],
+    ["There are 5. Now count the next plate.", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["grp", 1, 5, {"k": "ring", "lab": "?"}], ["grp", 1, 4, {"k": "ring", "lab": " "}]]]}],
+    ["It has 5 too. Now count the last plate.", {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["grp", 1, 4, {"k": "ring", "lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the 3 groups.", {"k": "own"}],
+    ["Equal groups have the same number. Count this group.", {"k": "own", "marks": [["path", "M1.5 1H89.5V90H1.5Z", "y"]], "crop": [0, -2, 289, 124]}],
+    ["It has 5. Now count the next group.", {"k": "own", "marks": [["t", 45.5, 107, "5", "n", 34], ["path", "M100.5 1H188.5V90H100.5Z", "y"]], "crop": [0, -2, 289, 124]}],
+    ["It has 5 too. Now count the last group.", {"k": "own", "marks": [["t", 45.5, 107, "5", "n", 34], ["t", 144.5, 107, "5", "n", 34], ["path", "M199.5 1H287.5V90H199.5Z", "y"]], "crop": [0, -2, 289, 124]}],
+    ["So circle Yes or No. Then write why.", [{"k": "own", "marks": [["t", 45.5, 107, "5", "n", 34], ["t", 144.5, 107, "5", "n", 34], ["t", 243.5, 107, "?", "n", 34]], "crop": [0, -2, 289, 124], "h": 210}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "One group has [?]", 32]]}]]
+   ]
+  },
+  "fill": ["4", "4"]
+ },
+ "exit-1": {
+  "goal": "We decide: are the groups equal or unequal?",
+  "steps": [
+   "The groups look different. Count to check.",
+   "The joined group has 3.",
+   "The other group is spread out. Count it: 1, 2, 3.",
+   "So both groups have 3. Circle Equal. There are 3 in each group."
+  ],
+  "why": "Joined or spread out, the number stays the same.",
+  "say": [
+   "They look different.",
+   "3 and 3.",
+   "The groups are equal."
+  ],
+  "answer": "Equal. There are 3 in each group.",
+  "pic": {
+   "fp": "1b3eg5o",
+   "make": [
+    ["Join 3 cubes. Count them.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 3], "polys": [{"p": [[4, 1], [5, 1], [5, 2], [4, 2]], "c": "g"}, {"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "g"}, {"p": [[6, 1], [7, 1], [7, 2], [6, 2]], "c": "g"}]}],
+    ["There are 3 cubes. Now spread them out.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 3], "polys": [{"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "g"}, {"p": [[5, 1], [6, 1], [6, 2], [5, 2]], "c": "g"}, {"p": [[9, 1], [10, 1], [10, 2], [9, 2]], "c": "g"}]}],
+    ["Count again. Did the number change?", "="]
+   ],
+   "see": [
+    ["Look at the 2 groups. One is joined. One is spread out.", {"k": "own"}],
+    ["Count the joined group.", {"k": "own", "marks": [["path", "M-1.3 1.3H119.4V117.5H-1.3Z", "y"]], "crop": [-3.9, -2.6, 250.6, 159.2]}],
+    ["It has 3. Now count the other group.", {"k": "own", "marks": [["t", 59.4, 139.7, "3", "n", 44], ["path", "M130.5 1.3H245.4V117.5H130.5Z", "y"]], "crop": [-3.9, -2.6, 250.6, 159.2]}],
+    ["So circle Equal or Unequal. Write how many in each group.", [{"k": "own", "marks": [["t", 59.4, 139.7, "3", "n", 44], ["t", 188.6, 139.7, "?", "n", 44]], "crop": [-3.9, -2.6, 250.6, 159.2], "h": 220}, {"k": "gk", "p": [["opt", ["Equal", "Unequal"], {}], ["eq", "[?] in each group", 32]]}]]
+   ]
+  },
+  "fill": ["3", "3"]
+ },
+ "exit-0": {
+  "goal": "We find: how many altogether in 3 equal groups of 2.",
+  "steps": [
+   "Draw 3 circles. These are the 3 groups.",
+   "Draw 2 dots in each circle.",
+   "Count in 2s: 2, 4, then 2 more.",
+   "So 3 equal groups of 2 make 6 altogether."
+  ],
+  "why": "2 + 2 + 2 = 6.",
+  "say": [
+   "3 groups.",
+   "2 in each group.",
+   "2, 4, 6."
+  ],
+  "answer": "3 equal groups of 2. 6 altogether.",
+  "keep": [{"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "t": " ", "lab": ["1", "2", "3"]}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "lab": ["2", "4", "?"]}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "lab": ["2", "4", "6"]}], ["eq", "{b:3} equal groups of {b:2}", 34], ["eq", "{b:6} altogether", 34]]}]
+ }
+}

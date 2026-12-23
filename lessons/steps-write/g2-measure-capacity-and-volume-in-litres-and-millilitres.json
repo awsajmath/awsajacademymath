@@ -1,0 +1,460 @@
+{
+ "warm-3": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ },
+ "pre-0": {
+  "goal": "We find: 1 liter = ? milliliters.",
+  "steps": [
+   "Think of 1 L as 10 equal parts of 100 mL.",
+   "Count the parts in 100s.",
+   "So 1 liter = 1,000 milliliters."
+  ],
+  "why": "Milli means one thousandth: 1,000 mL fill 1 L.",
+  "say": [
+   "How many milliliters in 1 liter?",
+   "1 liter = 1,000 milliliters."
+  ],
+  "answer": "1 liter = 1,000 milliliters."
+ },
+ "warm-0": {
+  "goal": "We find: 3 × 10 = ?",
+  "steps": [
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "That is 3 jumps.",
+   "So 3 × 10 = 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Count in 10s, 3 times.",
+   "10, 20, 30.",
+   "3 × 10 = 30."
+  ],
+  "answer": "3 × 10 = 30."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 5 = ?",
+  "steps": [
+   "Use a fact you know: 10 ÷ 5 = 2.",
+   "1,000 is 100 times 10, so the answer is 100 times 2.",
+   "2 × 100 = 200.",
+   "So 1,000 ÷ 5 = 200."
+  ],
+  "why": "5 × 200 = 1,000.",
+  "say": [
+   "10 ÷ 5 = 2.",
+   "1,000 ÷ 5 = 200."
+  ],
+  "answer": "1,000 ÷ 5 = 200."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
+   "The short hand is nearly at 10, but not there yet. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:50."
+  ],
+  "why": "The long hand shows 50 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:50."
+  ],
+  "answer": "The time is 9:50."
+ },
+ "exit-0": {
+  "goal": "We find: what 1 interval is worth, then the volume.",
+  "steps": [
+   "Find 0 at the bottom of the jug and the labeled mark 1 L. There are 4 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. Share 1,000 mL into 4 equal steps.",
+   "Start at 500 mL. Count on 1 step.",
+   "So 1 interval is 250 mL. 500 + 250 = 750. The volume is 750 mL."
+  ],
+  "why": "The 4 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "1 interval is 250 mL.",
+   "I start at 500 mL.",
+   "I count on 1 step.",
+   "The volume is 750 mL."
+  ],
+  "answer": "Each interval is 250 mL. The volume is 750 mL.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["ring", 70, 34, 64, 34], ["t", 118, 318, "0", "r", 35]], "crop": [0, 14, 350, 322]}, [{"k": "own", "marks": [["t", 118, 318, "0", "r", 28], ["path", "M176,321 Q206,289.75 176,258.5", "o"], ["path", "M176,252.5 Q206,221.25 176,190", "o"], ["path", "M176,184 Q206,152.75 176,121.5", "o"], ["path", "M176,115.5 Q206,84.25 176,53", "o"], ["t", 212, 289.75, "?", "k", 24], ["t", 212, 221.25, "?", "k", 24], ["t", 212, 152.75, "?", "k", 24], ["t", 212, 84.25, "?", "k", 24]], "crop": [0, 14, 350, 322], "h": 300}, {"k": "eq", "rows": ["1,000 ÷ 4 = ?"]}], {"k": "own", "marks": [["ring", 8, 170, 126, 36], ["path", "M176,184 Q206,152.75 176,121.5", "o"], ["t", 234, 152.75, "+ 1 step", "k", 26]], "crop": [0, 14, 350, 322]}, [{"k": "own", "marks": [["path", "M176,184 Q206,152.75 176,121.5", "o"], ["t", 232, 152.75, "+ 250 mL", "k", 18], ["t", 88, 118.5, "750 mL", "b", 22]], "crop": [0, 14, 350, 322], "h": 300}, {"k": "gk", "p": [["eq", "500 + 250 = {b:750} mL", 34]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the volume in liters and milliliters.",
+  "steps": [
+   "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
+   "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.",
+   "Start at 1 L. Count on 1 step of 200 mL.",
+   "So 1 step of 200 mL makes 200 mL past 1 L. The volume is 1 L 200 mL."
+  ],
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "Each step is 200 mL.",
+   "I start at 1 L.",
+   "I count on 1 step.",
+   "The volume is 1 L 200 mL."
+  ],
+  "answer": "1 L 200 mL"
+ },
+ "ido-2": {
+  "goal": "We find: the volume in liters and milliliters.",
+  "steps": [
+   "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
+   "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.",
+   "Start at 1 L. Count on 2 steps of 200 mL.",
+   "So 2 steps of 200 mL make 400 mL past 1 L. The volume is 1 L 400 mL."
+  ],
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "Each step is 200 mL.",
+   "I start at 1 L.",
+   "I count on 2 steps.",
+   "The volume is 1 L 400 mL."
+  ],
+  "answer": "1 L 400 mL"
+ },
+ "wedo-1": {
+  "goal": "We find: the volume in liters and milliliters.",
+  "steps": [
+   "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
+   "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.",
+   "Start at 1 L. Count on 3 steps of 200 mL.",
+   "So 3 steps of 200 mL make 600 mL past 1 L. The volume is 1 L 600 mL."
+  ],
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "Each step is 200 mL.",
+   "I start at 1 L.",
+   "I count on 3 steps.",
+   "The volume is 1 L 600 mL."
+  ],
+  "answer": "1 L 600 mL"
+ },
+ "youdo-4": {
+  "goal": "We find: the volume in liters and milliliters.",
+  "steps": [
+   "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
+   "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.",
+   "Start at 1 L. Count on 4 steps of 200 mL.",
+   "So 4 steps of 200 mL make 800 mL past 1 L. The volume is 1 L 800 mL."
+  ],
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "Each step is 200 mL.",
+   "I start at 1 L.",
+   "I count on 4 steps.",
+   "The volume is 1 L 800 mL."
+  ],
+  "answer": "1 L 800 mL"
+ },
+ "ido-0": {
+  "goal": "We find: what 1 interval is worth, then the volume.",
+  "steps": [
+   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 5 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. Share 1,000 mL into 5 equal steps.",
+   "Start at 0, the bottom of the jug. Count on 4 steps.",
+   "So 1 interval is 200 mL. 200, 400, 600, 800. The volume is 800 mL."
+  ],
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "1 interval is 200 mL.",
+   "I start at 0.",
+   "I count on 4 steps.",
+   "The volume is 800 mL."
+  ],
+  "answer": "Each interval is 200 mL. The volume is 800 mL."
+ },
+ "ido-1": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find 0 at the bottom of the jug and the labeled mark 1 L. There are 4 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. 1,000 ÷ 4 = 250. Each step is 250 mL.",
+   "Start at 500 mL. Count on 1 step of 250 mL.",
+   "So 500 + 250 = 750. The volume is 750 mL."
+  ],
+  "why": "The 4 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "Each step is 250 mL.",
+   "I start at 500 mL.",
+   "I count on 1 step.",
+   "The volume is 750 mL."
+  ],
+  "answer": "750 mL"
+ },
+ "wedo-0": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find 0 at the bottom of the jug and the labeled mark 1 L. There are 10 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. 1,000 ÷ 10 = 100. Each step is 100 mL.",
+   "Start at 0, the bottom of the jug. Count on 4 steps of 100 mL.",
+   "So 100, 200, 300, 400. The volume is 400 mL."
+  ],
+  "why": "The 10 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "Each step is 100 mL.",
+   "I start at 0.",
+   "I count on 4 steps.",
+   "The volume is 400 mL."
+  ],
+  "answer": "400 mL"
+ },
+ "youdo-0": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find 0 at the bottom of the jug and the first labeled mark, 500 mL. There are 5 small steps between them.",
+   "5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.",
+   "Start at 0, the bottom of the jug. Count on 3 steps of 100 mL.",
+   "So 100, 200, 300. The volume is 300 mL."
+  ],
+  "why": "The 5 equal steps share 500 mL. We count on from the last label.",
+  "say": [
+   "Each step is 100 mL.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The volume is 300 mL."
+  ],
+  "answer": "300 mL"
+ },
+ "youdo-1": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 5 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. 1,000 ÷ 5 = 200. Each step is 200 mL.",
+   "Start at 0, the bottom of the jug. Count on 3 steps of 200 mL.",
+   "So 200, 400, 600. The volume is 600 mL."
+  ],
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
+  "say": [
+   "Each step is 200 mL.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The volume is 600 mL."
+  ],
+  "answer": "600 mL"
+ },
+ "youdo-3": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 500 mL."
+  ],
+  "why": "When the top of the water is on a label, the label is the reading.",
+  "say": [
+   "The water is on a label.",
+   "I read the label.",
+   "The volume is 500 mL."
+  ],
+  "answer": "500 mL"
+ },
+ "youdo-6": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find the top of the water.",
+   "It is halfway between 200 mL and 400 mL.",
+   "From 200 mL to 400 mL is 200 mL. Find half of 200 mL.",
+   "So half of 200 mL is 100 mL. 200 + 100 = 300. The volume is 300 mL."
+  ],
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
+  "say": [
+   "It is halfway.",
+   "Halfway between 200 and 400 is 300.",
+   "The volume is 300 mL."
+  ],
+  "answer": "300 mL"
+ },
+ "warm-2": {
+  "goal": "We find: 64 + 29 = .",
+  "steps": [
+   "Write 64 over 29, ones under ones.",
+   "Ones: 4 + 9 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 6 + 2 + the exchanged 1 = 9.",
+   "So 64 + 29 = 93."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "4 + 9 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "64 + 29 = 93."
+  ],
+  "answer": "64 + 29 = 93."
+ },
+ "youdo-2": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 0 at the bottom of the jug and the labeled mark 1 L. There are 4 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. The 4 steps are all the same size.",
+   "So 1,000 ÷ 4 = 250. Each interval is worth 250 mL."
+  ],
+  "why": "The 4 equal steps share the jump from 0 to 1 L.",
+  "say": [
+   "I count the steps, not the marks.",
+   "1,000 ÷ 4 = 250."
+  ],
+  "answer": "Each interval is 250 mL."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 300 mL more than 3 L?",
+  "steps": [
+   "1 L is 1,000 mL.",
+   "3 L: 1,000 + 1,000 + 1,000 = 3,000 mL.",
+   "Compare 300 and 3,000. 300 is less.",
+   "So circle False. 3 L = 3,000 mL."
+  ],
+  "why": "We compare in the same unit: 300 mL is less than 3,000 mL.",
+  "say": [
+   "1 liter is 1,000 milliliters.",
+   "3 L is 3,000 mL.",
+   "300 mL is less than 3 L."
+  ],
+  "answer": "False. 3 L = 3,000 mL."
+ },
+ "pre-2": {
+  "goal": "We find: the next number when we count in 250s.",
+  "steps": [
+   "250 + 250 = 500. 500 + 250 = 750.",
+   "Each number is 250 more. Add 250 to 750.",
+   "50 + 50 = 100. 700 + 200 = 900.",
+   "So 900 + 100 = 1,000. Write 1,000."
+  ],
+  "why": "Four 250s make 1,000. A jug of 1 liter has 1,000 mL.",
+  "say": [
+   "Count in 250s.",
+   "250, 500, 750.",
+   "Next is 1,000."
+  ],
+  "answer": "The next number is 1,000.",
+  "pic": {
+   "fp": "174jgcx",
+   "see": [
+    ["Read 250, 500, 750. Find the jump. Each number is 250 more.", {"k": "own", "marks": [["path", "M48,2 Q91.0,-30 134,2", "r"], ["t", 91.0, -28.0, "+250", "r", 20], ["path", "M138,2 Q181.0,-30 224,2", "r"], ["t", 181.0, -28.0, "+250", "r", 20]], "crop": [0, -60, 360, 130]}],
+    ["Add 250 to 750. 5 tens and 5 tens make 10 tens. That is 1 more hundred.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 5}, {"H": 2, "T": 5}]}]],
+    ["So add 250 to 750. Write the next number.", {"k": "own", "marks": [["path", "M48,2 Q91.0,-30 134,2", "r"], ["t", 91.0, -28.0, "+250", "r", 20], ["path", "M138,2 Q181.0,-30 224,2", "r"], ["t", 181.0, -28.0, "+250", "r", 20], ["path", "M228,2 Q270.0,-30 312,2", "r"], ["t", 270.0, -28.0, "+250", "r", 20], ["t", 312, 34, "?", "r", 28]], "crop": [0, -60, 360, 130]}]
+   ]
+  },
+  "fill": ["1,000"]
+ },
+ "wedo-2": {
+  "goal": "We find: where the water stops for 600 mL.",
+  "steps": [
+   "1 L = 1,000 mL. There are 5 equal spaces.",
+   "1,000 ÷ 5 = 200. Each space is 200 mL.",
+   "Count up from the bottom: 200, 400, 600.",
+   "So shade the jug up to the 600 mL mark. It is the 3rd mark."
+  ],
+  "why": "The top of the water shows how much is in the jug.",
+  "say": [
+   "Each space is 200 mL.",
+   "200, 400, 600.",
+   "Shade up to 600 mL."
+  ],
+  "answer": "The jug is shaded up to the 600 mL mark, the 3rd mark.",
+  "pic": {
+   "fp": "wr50nr",
+   "make": [
+    ["Take a jug. Pour in 200 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 138, 269.2, 150, 54.80000000000001, "b"]]}],
+    ["Pour in 200 mL more. Now there are 400 mL.", {"k": "own", "marks": [["fill", 138, 214.4, 150, 109.6, "b"]]}],
+    ["Pour in 200 mL more. Which mark will the water go up to?", {"k": "own", "marks": [["fill", 138, 214.4, 150, 109.6, "b"], ["arrow", 225, 205, 225, 168, "r"], ["t", 260, 187, "+200", "r", 18]]}]
+   ],
+   "see": [
+    ["Look at the jug. The top mark is 1 L. That is 1,000 mL.", {"k": "own", "marks": [["ring", 70, 34, 66, 32]]}],
+    ["There are 5 equal spaces from the bottom to 1 L. Each space is 200 mL.", {"k": "own", "marks": [["t", 238, 296.6, "200", "n", 28], ["t", 238, 241.8, "200", "n", 28], ["t", 238, 187.0, "200", "n", 28], ["t", 238, 132.2, "200", "n", 28], ["t", 238, 77.4, "200", "n", 28]]}],
+    ["Start at the bottom. Count up in 200s: 200, 400.", {"k": "own", "marks": [["arrow", 225, 321, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18]]}],
+    ["So count one more space. Shade the jug from the bottom up to that mark.", {"k": "own", "marks": [["arrow", 225, 321, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["t", 240, 187, "?", "r", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 70, 34, 66, 32], ["t", 238, 296.6, "1", "n", 28], ["t", 238, 241.8, "2", "n", 28], ["t", 238, 187.0, "3", "n", 28], ["t", 238, 132.2, "4", "n", 28], ["t", 238, 77.4, "5", "n", 28]]},
+    {"k": "own", "marks": [["t", 238, 296.6, "200", "n", 28], ["t", 238, 241.8, "200", "n", 28], ["t", 238, 187.0, "200", "n", 28], ["t", 238, 132.2, "200", "n", 28], ["t", 238, 77.4, "200", "n", 28]]},
+    {"k": "own", "marks": [["arrow", 225, 321, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["t", 240, 187, "?", "r", 26]]},
+    {"k": "own", "marks": [["fill", 140, 159.60000000000002, 146, 164.39999999999998, "b"], ["line", 140, 159.60000000000002, 286, 159.60000000000002, "b"], ["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.60000000000002, "r"], ["t", 256, 187.0, "+200", "r", 18], ["t", 231, 137.6, "600 mL", "b", 28]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: where the water stops for 750 mL.",
+  "steps": [
+   "1 L = 1,000 mL. There are 4 equal spaces.",
+   "1,000 ÷ 4 = 250. Each space is 250 mL.",
+   "Count up from the bottom: 250, 500, 750.",
+   "So shade the jug up to the 750 mL mark. It is the 3rd mark."
+  ],
+  "why": "The top of the water shows how much is in the jug.",
+  "say": [
+   "Each space is 250 mL.",
+   "250, 500, 750.",
+   "Shade up to 750 mL."
+  ],
+  "answer": "The jug is shaded up to the 750 mL mark, the 3rd mark.",
+  "pic": {
+   "fp": "wryad9",
+   "make": [
+    ["Take a jug. Pour in 250 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 138, 255.5, 150, 68.5, "b"]]}],
+    ["Pour in 250 mL more. Now there are 500 mL.", {"k": "own", "marks": [["fill", 138, 187, 150, 137, "b"]]}],
+    ["Pour in 250 mL more. Which mark will the water go up to?", {"k": "own", "marks": [["fill", 138, 187, 150, 137, "b"], ["arrow", 225, 178, 225, 127, "r"], ["t", 260, 152, "+250", "r", 18]]}]
+   ],
+   "see": [
+    ["Look at the jug. The top mark is 1 L. That is 1,000 mL.", {"k": "own", "marks": [["ring", 70, 34, 66, 32]]}],
+    ["There are 4 equal spaces from the bottom to 1 L. Each space is 250 mL.", {"k": "own", "marks": [["t", 238, 289.8, "250", "n", 28], ["t", 238, 221.2, "250", "n", 28], ["t", 238, 152.8, "250", "n", 28], ["t", 238, 84.2, "250", "n", 28]]}],
+    ["Start at the bottom. Count up in 250s: 250, 500.", {"k": "own", "marks": [["arrow", 225, 321, 225, 259.5, "r"], ["t", 256, 289.8, "+250", "r", 18], ["arrow", 225, 252.5, 225, 191, "r"], ["t", 256, 221.2, "+250", "r", 18]]}],
+    ["So count one more space. Shade the jug from the bottom up to that mark.", {"k": "own", "marks": [["arrow", 225, 321, 225, 259.5, "r"], ["t", 256, 289.8, "+250", "r", 18], ["arrow", 225, 252.5, 225, 191, "r"], ["t", 256, 221.2, "+250", "r", 18], ["t", 240, 152, "?", "r", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 70, 34, 66, 32], ["t", 238, 289.8, "1", "n", 28], ["t", 238, 221.2, "2", "n", 28], ["t", 238, 152.8, "3", "n", 28], ["t", 238, 84.2, "4", "n", 28]]},
+    {"k": "own", "marks": [["t", 238, 289.8, "250", "n", 28], ["t", 238, 221.2, "250", "n", 28], ["t", 238, 152.8, "250", "n", 28], ["t", 238, 84.2, "250", "n", 28]]},
+    {"k": "own", "marks": [["arrow", 225, 321, 225, 259.5, "r"], ["t", 256, 289.8, "+250", "r", 18], ["arrow", 225, 252.5, 225, 191, "r"], ["t", 256, 221.2, "+250", "r", 18], ["t", 240, 152, "?", "r", 26]]},
+    {"k": "own", "marks": [["fill", 140, 118.5, 146, 205.5, "b"], ["line", 140, 118.5, 286, 118.5, "b"], ["arrow", 225, 321.0, 225, 259.5, "r"], ["t", 256, 289.8, "+250", "r", 18], ["arrow", 225, 252.5, 225, 191.0, "r"], ["t", 256, 221.2, "+250", "r", 18], ["arrow", 225, 184.0, 225, 122.5, "r"], ["t", 256, 152.8, "+250", "r", 18], ["t", 231, 96.5, "750 mL", "b", 28]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which jug has more water?",
+  "steps": [
+   "Jug A: 1 space is 100 mL. 500, 600, 700. A has 700 mL.",
+   "Jug B: 1 space is 200 mL. B has 1 L and 200 mL.",
+   "700 mL is less than 1 L.",
+   "So B has more water. Circle B."
+  ],
+  "why": "The spaces are not the same size. Read the numbers, not the height of the water.",
+  "say": [
+   "A is 700 mL.",
+   "B is more than 1 L.",
+   "B has more water."
+  ],
+  "answer": "A has 700 mL. B has 1 L 200 mL. Circle B: 1 L is 1,000 mL, and that is more than 700 mL.",
+  "pic": {
+   "fp": "mw478h",
+   "make": [
+    ["Fill 2 jugs as in the picture. The top of jug A is 1 L. The top of jug B is 2 L.", {"k": "own", "marks": [["ring", 82, 33, 56, 34], ["ring", 454, 33, 56, 34]]}],
+    ["Take 2 tall jugs of the same size. Pour the water from A into one.", {"k": "jug", "jugs": [{"max": 2000, "step": 100, "lab": 500, "lev": 700, "unit": "mL", "t": "water from A"}, {"max": 2000, "step": 100, "lab": 500, "lev": 0, "unit": "mL", "t": "empty"}]}],
+    ["Pour the water from B into the other one. Which water is higher?", {"k": "jug", "jugs": [{"max": 2000, "step": 100, "lab": 500, "lev": 700, "unit": "mL", "t": "water from A"}, {"max": 2000, "step": 100, "lab": 500, "lev": 0, "unit": "mL", "t": "pour B here"}]}]
+   ],
+   "see": [
+    ["Look at the tops of the jugs. A is 1 L and B is 2 L. The spaces are not the same size.", {"k": "own", "marks": [["ring", 82, 33, 56, 34], ["ring", 454, 33, 56, 34]]}],
+    ["Jug A: 5 equal spaces go up to 500 mL. Each space is 100 mL.", {"k": "own", "marks": [["t", 205, 234.3, "100", "n", 15], ["t", 205, 214.9, "100", "n", 15], ["t", 205, 195.5, "100", "n", 15], ["t", 205, 176.1, "100", "n", 15], ["t", 205, 156.7, "100", "n", 15]], "crop": [0, 0, 366, 294]}],
+    ["Start at 500 in jug A. Count up in 100s to the top of the water.", {"k": "own", "marks": [["ring", 6, 130, 132, 34], ["t", 205, 127.6, "600", "r", 20], ["t", 255, 108, "?", "r", 20]], "crop": [0, 0, 366, 294]}],
+    ["Jug B: 5 equal spaces go up to 1 L, or 1,000 mL. Each space is 200 mL.", {"k": "own", "marks": [["t", 577, 234.3, "200", "n", 15], ["t", 577, 214.9, "200", "n", 15], ["t", 577, 195.5, "200", "n", 15], ["t", 577, 176.1, "200", "n", 15], ["t", 577, 156.7, "200", "n", 15]], "crop": [366, 0, 366, 294]}],
+    ["So count 1 space past 1 L in jug B. Write both amounts. Circle A or B.", [{"k": "own", "marks": [["ring", 454, 130, 56, 34], ["t", 596, 104, "1 L + ?", "r", 24]], "crop": [366, 0, 366, 294], "h": 240}, {"k": "cards", "items": ["A", "B"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 6, 130, 132, 34], ["t", 210, 127.6, "600", "r", 22], ["t", 210, 106, "700", "r", 22]], "crop": [0, 0, 366, 294]},
+    {"k": "own", "marks": [["ring", 454, 130, 56, 34], ["t", 596, 166, "1 L", "r", 24], ["t", 596, 190, "200 mL", "r", 24]], "crop": [366, 0, 366, 294]},
+    {"k": "own", "marks": [["ring", 82, 33, 56, 34], ["ring", 454, 33, 56, 34]]},
+    [{"k": "own", "marks": [["t", 224, 180, "700 mL", "b", 24], ["t", 596, 168, "1 L", "b", 24], ["t", 596, 200, "200 mL", "b", 24]]}, {"k": "cards", "items": ["A", "B"]}]
+   ]
+  }
+ }
+}

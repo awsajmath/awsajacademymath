@@ -23,8 +23,11 @@
   "77adb79858": "I count the *squares* / row by row. | 3 + 4 + 1 = [8]. / The area is / [8] square units.",
   "e542f501a7": "*Longer* does not mean / greater area. / I count the squares. | A = [6], B = [9]. / [B] has the greater area.",
   "eefb709503": "I count the *squares* / in each shape. | [a] and [c] / have an area of 6.",
-  "729c6461fb": "I count the *squares* / in A and B. / A is 8, B is 5. | [True], [false], [true].",
-  "27b07c8137": "*Length* does not tell / the area. / I count the squares. | A = [7], B = [9]. / Teddy is [not right].",
-  "5c875bcfb3": "I count the *squares* / in A and B. | A = [10], B = [9]. / [A] has the greater area."
+  "729c6461fb": "I count the *squares* / in A and B. / A is [8], B is [5]. | [True], [false], [true].",
+  "d49c765dc3": "*Length* does not tell / the area. / I count the squares. | A = [7], B = [9]. / Talal is [not right].",
+  "5c875bcfb3": "I count the *squares* / in A and B. | A = [10], B = [9]. / [A] has the greater area.",
+  "c98d52bd6b": "5 rows of 4 / and 4 rows of [5] / are the *same array*. | 5 × 4 = 4 × [5]. / Both are [20].",
+  "af6e210e59": "I count *row by row*. / 3 rows of 5. | 5, 10, [15]. / The area is / [15] square units.",
+  "21d869f375": "I count only / the *shaded* squares, / row by row. | 2 + 4 + 7 = [13]. / 6 + 4 + 3 = [13]. / [13] + [13] = [26] square units."
  }
 }

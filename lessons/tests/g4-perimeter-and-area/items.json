@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W27",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G4_Perimeter_of_rectangles",
      "title": "Perimeter of rectangles",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "4.MD.A.3",
       "3.MD.D.8"
@@ -42,7 +42,7 @@
     {
      "id": "G4_Area_of_rectangles",
      "title": "Area of rectangles",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "4.MD.A.3",
       "3.MD.C.7"
@@ -52,7 +52,7 @@
     {
      "id": "G4_Area_of_compound_shapes",
      "title": "Area of compound shapes",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "4.MD.A.3",
       "3.MD.C.7"
@@ -62,7 +62,7 @@
     {
      "id": "G4_Line_plots_with_fractions",
      "title": "Line plots with fractions",
-     "week": "W23",
+     "week": "W29",
      "codes": [
       "4.MD.B.4"
      ],
@@ -71,7 +71,7 @@
     {
      "id": "G4_Customary_capacity",
      "title": "Customary capacity: cups, pints, quarts and gallons",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -80,7 +80,7 @@
     {
      "id": "G4_Customary_length_and_weight",
      "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -89,7 +89,7 @@
     {
      "id": "G4_Measurement_word_problems",
      "title": "Measurement word problems: distance, time, mass, money and capacity",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.2"
      ],
@@ -176,7 +176,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-perimeter-and-area/standard-pre.pdf",
      "key": "g4-perimeter-and-area/standard-pre-key.pdf",
      "pages": 6,
@@ -213,7 +213,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W22",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -236,7 +236,9 @@
        "answer": "6; 5; 30; 30",
        "accept": [
         "6; 5; 30; 30",
-        "6, 5, 30, 30"
+        "6, 5, 30, 30",
+        "5; 6; 30; 30",
+        "5, 6, 30, 30"
        ],
        "paper_answer": "30 square cm",
        "answer_full": "6 × 5 = 30. 30 square cm.",
@@ -252,7 +254,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W22",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -295,7 +297,7 @@
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
         "url": "/lessons/g4-area-of-compound-shapes/",
-        "week": "W22",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "tri"
        },
@@ -311,8 +313,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -333,7 +335,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "show"
        },
@@ -349,12 +351,13 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert 6 quarts to pints.",
-       "form_prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints. 6 quarts = ___ pints",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 pints",
+       "answer": "12",
        "accept": [
+        "12",
         "12 pints"
        ],
        "paper_answer": "12 pints",
@@ -371,7 +374,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "eqs"
        },
@@ -387,13 +390,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 foot = 12 inches. 2 feet = ___ inches",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "24",
        "accept": [
-        "24"
+        "24",
+        "24 inches"
        ],
        "paper_answer": "24",
        "answer_full": "24",
@@ -409,7 +413,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -447,7 +451,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "bm"
        },
@@ -459,7 +463,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-perimeter-and-area/standard-post.pdf",
      "key": "g4-perimeter-and-area/standard-post-key.pdf",
      "pages": 2,
@@ -496,7 +500,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W22",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -519,7 +523,9 @@
        "answer": "8; 5; 40; 40",
        "accept": [
         "8; 5; 40; 40",
-        "8, 5, 40, 40"
+        "8, 5, 40, 40",
+        "5; 8; 40; 40",
+        "5, 8, 40, 40"
        ],
        "paper_answer": "40 square cm",
        "answer_full": "8 × 5 = 40. 40 square cm.",
@@ -535,7 +541,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W22",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -557,11 +563,13 @@
        "prompt": "Find the area. Whole − cut-out.",
        "form_prompt": "Find the area. Whole − cut-out. ___ m²",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "70 − 12 = 58",
+       "answer": "58",
        "accept": [
-        "70 − 12 = 58"
+        "58",
+        "70 − 12 = 58",
+        "70 - 12 = 58"
        ],
        "paper_answer": "70 − 12 = 58 m²",
        "answer_full": "70 − 12 = 58 m²",
@@ -577,7 +585,7 @@
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
         "url": "/lessons/g4-area-of-compound-shapes/",
-        "week": "W22",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "tri"
        },
@@ -593,13 +601,16 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/8 − 2/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
-        "6/8 − 2/8 = 4/8 inch"
+        "4/8",
+        "1/2",
+        "2/4",
+        "6/8 − 2/8 = 4/8"
        ],
        "paper_answer": "6/8 − 2/8 = 4/8 inch",
        "answer_full": "6/8 − 2/8 = 4/8 inch",
@@ -615,7 +626,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "diff"
        },
@@ -653,7 +664,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "TAB"
        },
@@ -669,13 +680,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 pound = 16 ounces. 4 pounds = ___ ounces",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "64",
        "accept": [
-        "64"
+        "64",
+        "64 ounces"
        ],
        "paper_answer": "64",
        "answer_full": "64",
@@ -691,7 +703,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -729,7 +741,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W27",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -743,12 +755,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W27",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Perimeter_of_rectangles",
      "title": "Perimeter of rectangles",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "4.MD.A.3",
       "3.MD.D.8"
@@ -758,7 +770,7 @@
     {
      "id": "G4_Area_of_rectangles",
      "title": "Area of rectangles",
-     "week": "W23",
+     "week": "W27",
      "codes": [
       "4.MD.A.3",
       "3.MD.C.7"
@@ -768,7 +780,7 @@
     {
      "id": "G4_Line_plots_with_fractions",
      "title": "Line plots with fractions",
-     "week": "W23",
+     "week": "W29",
      "codes": [
       "4.MD.B.4"
      ],
@@ -777,7 +789,7 @@
     {
      "id": "G4_Customary_capacity",
      "title": "Customary capacity: cups, pints, quarts and gallons",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -786,7 +798,7 @@
     {
      "id": "G4_Customary_length_and_weight",
      "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -795,7 +807,7 @@
     {
      "id": "G4_Measurement_word_problems",
      "title": "Measurement word problems: distance, time, mass, money and capacity",
-     "week": "W27",
+     "week": "W32",
      "codes": [
       "4.MD.A.2"
      ],
@@ -870,7 +882,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-perimeter-and-area/priority-pre.pdf",
      "key": "g4-perimeter-and-area/priority-pre-key.pdf",
      "pages": 6,
@@ -907,7 +919,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -930,7 +942,9 @@
        "answer": "6; 5; 30; 30",
        "accept": [
         "6; 5; 30; 30",
-        "6, 5, 30, 30"
+        "6, 5, 30, 30",
+        "5; 6; 30; 30",
+        "5, 6, 30, 30"
        ],
        "paper_answer": "30 square cm",
        "answer_full": "6 × 5 = 30. 30 square cm.",
@@ -946,7 +960,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W23",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -966,8 +980,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -988,7 +1002,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "show"
        },
@@ -1004,12 +1018,13 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert 6 quarts to pints.",
-       "form_prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints. 6 quarts = ___ pints",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 pints",
+       "answer": "12",
        "accept": [
+        "12",
         "12 pints"
        ],
        "paper_answer": "12 pints",
@@ -1026,7 +1041,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "eqs"
        },
@@ -1042,13 +1057,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 foot = 12 inches. 2 feet = ___ inches",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "24",
        "accept": [
-        "24"
+        "24",
+        "24 inches"
        ],
        "paper_answer": "24",
        "answer_full": "24",
@@ -1064,7 +1080,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -1102,7 +1118,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "bm"
        },
@@ -1114,7 +1130,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-perimeter-and-area/priority-post.pdf",
      "key": "g4-perimeter-and-area/priority-post-key.pdf",
      "pages": 2,
@@ -1151,7 +1167,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -1174,7 +1190,9 @@
        "answer": "8; 5; 40; 40",
        "accept": [
         "8; 5; 40; 40",
-        "8, 5, 40, 40"
+        "8, 5, 40, 40",
+        "5; 8; 40; 40",
+        "5, 8, 40, 40"
        ],
        "paper_answer": "40 square cm",
        "answer_full": "8 × 5 = 40. 40 square cm.",
@@ -1190,7 +1208,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W23",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -1210,13 +1228,16 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/8 − 2/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
-        "6/8 − 2/8 = 4/8 inch"
+        "4/8",
+        "1/2",
+        "2/4",
+        "6/8 − 2/8 = 4/8"
        ],
        "paper_answer": "6/8 − 2/8 = 4/8 inch",
        "answer_full": "6/8 − 2/8 = 4/8 inch",
@@ -1232,7 +1253,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "diff"
        },
@@ -1270,7 +1291,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "TAB"
        },
@@ -1286,13 +1307,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 pound = 16 ounces. 4 pounds = ___ ounces",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "64",
        "accept": [
-        "64"
+        "64",
+        "64 ounces"
        ],
        "paper_answer": "64",
        "answer_full": "64",
@@ -1308,7 +1330,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -1346,7 +1368,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W27",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1360,12 +1382,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G4_Perimeter_of_rectangles",
      "title": "Perimeter of rectangles",
-     "week": "W23",
+     "week": "W27",
      "codes": [
       "4.MD.A.3",
       "3.MD.D.8"
@@ -1375,7 +1397,7 @@
     {
      "id": "G4_Line_plots_with_fractions",
      "title": "Line plots with fractions",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "4.MD.B.4"
      ],
@@ -1384,7 +1406,7 @@
     {
      "id": "G4_Area_of_rectangles",
      "title": "Area of rectangles",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "4.MD.A.3",
       "3.MD.C.7"
@@ -1394,7 +1416,7 @@
     {
      "id": "G4_Customary_capacity",
      "title": "Customary capacity: cups, pints, quarts and gallons",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1403,7 +1425,7 @@
     {
      "id": "G4_Customary_length_and_weight",
      "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
-     "week": "W27",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1412,7 +1434,7 @@
     {
      "id": "G4_Measurement_word_problems",
      "title": "Measurement word problems: distance, time, mass, money and capacity",
-     "week": "W28",
+     "week": "W30",
      "codes": [
       "4.MD.A.2"
      ],
@@ -1487,7 +1509,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-perimeter-and-area/essential-pre.pdf",
      "key": "g4-perimeter-and-area/essential-pre-key.pdf",
      "pages": 6,
@@ -1524,7 +1546,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W23",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -1540,8 +1562,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1562,7 +1584,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "show"
        },
@@ -1585,7 +1607,9 @@
        "answer": "6; 5; 30; 30",
        "accept": [
         "6; 5; 30; 30",
-        "6, 5, 30, 30"
+        "6, 5, 30, 30",
+        "5; 6; 30; 30",
+        "5, 6, 30, 30"
        ],
        "paper_answer": "30 square cm",
        "answer_full": "6 × 5 = 30. 30 square cm.",
@@ -1601,7 +1625,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W25",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -1621,12 +1645,13 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert 6 quarts to pints.",
-       "form_prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints. 6 quarts = ___ pints",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 pints",
+       "answer": "12",
        "accept": [
+        "12",
         "12 pints"
        ],
        "paper_answer": "12 pints",
@@ -1643,7 +1668,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "eqs"
        },
@@ -1659,13 +1684,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 foot = 12 inches. 2 feet = ___ inches",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "24",
        "accept": [
-        "24"
+        "24",
+        "24 inches"
        ],
        "paper_answer": "24",
        "answer_full": "24",
@@ -1681,7 +1707,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -1719,7 +1745,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W28",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "bm"
        },
@@ -1731,7 +1757,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-perimeter-and-area/essential-post.pdf",
      "key": "g4-perimeter-and-area/essential-post-key.pdf",
      "pages": 2,
@@ -1768,7 +1794,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W23",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -1784,13 +1810,16 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/8 − 2/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
-        "6/8 − 2/8 = 4/8 inch"
+        "4/8",
+        "1/2",
+        "2/4",
+        "6/8 − 2/8 = 4/8"
        ],
        "paper_answer": "6/8 − 2/8 = 4/8 inch",
        "answer_full": "6/8 − 2/8 = 4/8 inch",
@@ -1806,7 +1835,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "diff"
        },
@@ -1829,7 +1858,9 @@
        "answer": "8; 5; 40; 40",
        "accept": [
         "8; 5; 40; 40",
-        "8, 5, 40, 40"
+        "8, 5, 40, 40",
+        "5; 8; 40; 40",
+        "5, 8, 40, 40"
        ],
        "paper_answer": "40 square cm",
        "answer_full": "8 × 5 = 40. 40 square cm.",
@@ -1845,7 +1876,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W25",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -1887,7 +1918,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "TAB"
        },
@@ -1903,13 +1934,14 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. 1 pound = 16 ounces. 4 pounds = ___ ounces",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "64",
        "accept": [
-        "64"
+        "64",
+        "64 ounces"
        ],
        "paper_answer": "64",
        "answer_full": "64",
@@ -1925,7 +1957,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -1963,7 +1995,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W28",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2454,7 +2486,7 @@
     "review": false,
     "ccss_label": "2.MD.B.5",
     "prompt": "Complete the column addition. The lengths are in cm.",
-    "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+    "form_prompt": "Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total.",
     "form": "rephrased",
     "kind": "number",
     "choices": [],

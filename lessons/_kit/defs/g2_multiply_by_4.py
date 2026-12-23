@@ -58,7 +58,7 @@ L = dict(
         dict(prompt="Write two multiplication sentences for the array.", svg=array(4, 10, r=9, gap=24, color=BLUE),
              work=mult() + mult(), a="4 × 10 = 40, 10 × 4 = 40",
              notes="Point along the rows: '4 rows of 10: 4 × 10.' Then down the columns: '10 columns of 4: 10 × 4.' ASK: 'Same counters? Same total?' (Yes, 40.)"),
-        dict(prompt="Dora sells 9 cards. Each card is 4 dirhams. Find how much money Dora gets.", svg=bar(4, 9, None, w=330),
+        dict(prompt="Dana sells 9 cards. Each card is 4 dirhams. Find how much money Dana gets.", svg=bar(4, 9, None, w=330),
              work=frame(f'9 × 4 = {BOX}' + '&nbsp;' * 6 + f'{BOX} dirhams'), a="9 × 4 = 36. 36 dirhams",
              notes="ASK: 'How many parts? How much in each part?' Count in 4s along the bar together. Partners say: '9 groups of 4 is 36.'"),
         dict(prompt="Pencils come in sets of 4. There are 29 children. The teacher has 8 sets. Are there enough pencils?",
@@ -76,7 +76,7 @@ L = dict(
         dict(stars=2, prompt="Double, then double again.", svg=dd(11), work=frame(f'11 × 4 = {BOX}'), a="22, 44. 11 × 4 = 44"),
         dict(stars=2, prompt="Count in 4s. Fill in the number line.", svg=jumps(4, 6, blanks={2, 4, 5, 6}, unit=56),
              work=frame(f'6 × 4 = {BOX}'), a="8, 16, 20, 24. 6 × 4 = 24"),
-        dict(stars=3, prompt="Ron says: to multiply by 4, double the number, then double again. Is Ron correct? Try it with 5 × 4.",
+        dict(stars=3, prompt="Rashid says: to multiply by 4, double the number, then double again. Is Rashid correct? Try it with 5 × 4.",
              work=yes_no() + frame(f'5 → {BOX} → {BOX}') + frame(f'5 × 4 = {BOX}'), a="Yes. 5 → 10 → 20, and 5 × 4 = 20"),
         dict(stars=3, prompt="A bottle holds 4 liters of juice. Ms Huda needs 30 liters. Ms Huda has 7 bottles. Is that enough?",
              work=frame(f'7 × 4 = {BOX}') + yes_no(), a="7 × 4 = 28. No, 28 is less than 30"),
@@ -109,8 +109,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Miscounts in 4s:</b> “Point to each jump of 4.”</li><li><b>Word problems:</b> “How many groups? How many in each?” before calculating.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 8 × 4 28 or 32?” Then double, double to check.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and cubes on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: equal groups of 4, repeated addition and the × fact, with the array and number line. Leave the ★★★ Ron and juice problems until the core link is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 5: 4 × 5 = 20 and 5 × 4 = 20. Shows: links the array to × 4 both ways.</li><li>6 → 12 → 24, so 6 × 4 = 24. Shows: applies the double, double strategy.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: equal groups of 4, repeated addition and the × fact, with the array and number line. Leave the ★★★ Rashid and juice problems until the core link is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 5: 4 × 5 = 20 and 5 × 4 = 20. Shows: links the array to × 4 both ways.</li></ul>
 <h4>Show call</h4><p>“7 × 4: show me double, double.” (7 → 14 → 28.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___ × 4 = ___.” “Double ___ is ___. Double again is ___.”</p><h4>Support</h4><p>Counters, cubes and a 0 to 40 number line on the tables.</p>""",
@@ -206,10 +206,10 @@ for p, g in zip(L["youdo"], [
         ell="Students count aloud: “0, 4, 8…” Frame: “6 jumps of 4 is ___.”",
         tier2="Give a 4s hundred square or counting strip. Fill one box at a time with a finger jump.",
         watch="Steps of 2 or 3. Response: “Check: 4 to 12 is two jumps. What goes in between?”"),
-    _gd(point="★★★ Test Ron's rule with 5 × 4.", student="“Ron is right. 5, 10, 20, and 5 × 4 = 20.”",
+    _gd(point="★★★ Test Rashid's rule with 5 × 4.", student="“Rashid is right. 5, 10, 20, and 5 × 4 = 20.”",
         steps="1. Double 5. 2. Double again. 3. Check 5 × 4 by counting in 4s. 4. Are they the same?",
         tell="“Test the rule. Do it, then check with another way.”",
-        ell="Pre-teach “correct” = right. Frame: “Ron is correct because ___.”",
+        ell="Pre-teach “correct” = right. Frame: “Rashid is correct because ___.”",
         tier2="Forced choice first: “Is 5 × 4 10 or 20?” Then build 5 groups of 4 to check.",
         watch="Saying yes without trying it. Response: “Show me. Double 5. Now double again.”",
         reveals="Whether the student can test a rule with an example."),
@@ -257,7 +257,7 @@ upgrade(L, {
     "wedo": [
         ("In this problem we jump in 4s on a number line.", "Each jump is one group of 4; 5 jumps is 5 groups.", [{"k": "numberline", "from": 0, "to": 20, "step": 4, "labels": [0, 4, 8]}]),
         ("In this problem we write two multiplications for an array.", "Rows and columns are the same counters, so 4 × 10 = 10 × 4.", [{"k": "array", "rows": 4, "cols": 10, "showTotal": True}]),
-        ("In this problem Dora sells 9 cards at 4 dirhams each.", "Each part of the bar is 4 dirhams, so 9 parts is 9 × 4.", [{"k": "barmodel", "mode": "equal", "groups": 9, "each": 4, "total": "?", "unit": "dirhams", "answer": 36}]),
+        ("In this problem Dana sells 9 cards at 4 dirhams each.", "Each part of the bar is 4 dirhams, so 9 parts is 9 × 4.", [{"k": "barmodel", "mode": "equal", "groups": 9, "each": 4, "total": "?", "unit": "dirhams", "answer": 36}]),
         ("In this problem we check if 8 sets of 4 pencils are enough for 29 children.", "We find the total first, then compare it with 29.", [{"k": "equalgroups", "groups": 8, "each": 4, "total": "?", "item": "pencils", "answer": 32}]),
     ],
     "youdo": [
@@ -267,7 +267,7 @@ upgrade(L, {
         ("In this problem we find the whole of a bar with 7 parts of 4.", None, [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": "?", "answer": 28}]),
         ("In this problem we double 11 twice to find 11 × 4.", None, [{"k": "multchart", "col": 4, "hit": [11, 4]}]),
         ("In this problem we count in 4s to fill the number line.", None, [{"k": "numberline", "from": 0, "to": 24, "step": 4, "labels": [0, 4, 12]}]),
-        ("In this problem we check Ron's way to multiply by 4.", None, [{"k": "multchart", "col": 4, "hit": [5, 4]}]),
+        ("In this problem we check Rashid's way to multiply by 4.", None, [{"k": "multchart", "col": 4, "hit": [5, 4]}]),
         ("In this problem we check if 7 bottles of 4 liters make 30 liters.", None, [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": "?", "answer": 28}]),
     ],
     "exit": [
@@ -285,7 +285,7 @@ for p, w in zip(L["youdo"] + L["exit"], [
     "Every part of the bar is 4 and there are 7 parts, so the whole is 7 groups of 4: 28.",
     "4 is 2 × 2, so doubling twice multiplies by 4: 11, 22, 44.",
     "Each jump adds one more group of 4, so the 6th jump lands on 6 × 4 = 24.",
-    "Doubling twice is × 2 × 2, which is × 4, so Ron's rule always works.",
+    "Doubling twice is × 2 × 2, which is × 4, so Rashid's rule always works.",
     "7 bottles of 4 liters is 7 groups of 4: 28 liters, and 28 is less than 30.",
     "The same 20 counters can be read as 4 rows of 5 or 5 columns of 4, so both facts are true.",
     "4 is 2 × 2, so doubling 6 twice gives 6 × 4: 12, then 24.",
@@ -293,7 +293,7 @@ for p, w in zip(L["youdo"] + L["exit"], [
     p["guide"] = _why(p["guide"], None, w)
 
 # ---------------------------------------------------------------- qw3 (27 Nov): every problem on paper
-# The renderer left We Do 3 (Dora, 9 × 4 dirhams) and We Do 4 (pencils) on the slides only (Extra Practice full).
+# The renderer left We Do 3 (Dana, 9 × 4 dirhams) and We Do 4 (pencils) on the slides only (Extra Practice full).
 # Taken out instead: You Do ★ 2 × 4 (the same type as ★ 5 boxes of 4) and ★★ the 4s number line (the same as We Do 1).
 L["youdo"].pop(5)
 L["youdo"].pop(1)
@@ -481,7 +481,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 4 × 3 with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12 · 12', tool={'k': 'equalgroups', 'groups': 3, 'each': 4, 'total': '?', 'answer': 12}),
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[27, 28, 29], answer=28, correct_when='Points to or taps 28: 7 × 4 = 28', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 7, 'each': 4, 'total': '?', 'answer': 28}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 11 × 4 with your number cards.', choices=[43, 44, 45], answer=44, correct_when='Shows 44 (the number cards): 22, 44. 11 × 4 = 44', tool={'k': 'equalgroups', 'groups': 11, 'each': 4, 'total': '?', 'answer': 44}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ron correct?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 5 → 10 → 20, and 5 × 4 = 20', tool={'k': 'equalgroups', 'groups': 5, 'each': 4, 'total': '?', 'answer': 20}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rashid correct?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 5 → 10 → 20, and 5 × 4 = 20', tool={'k': 'equalgroups', 'groups': 5, 'each': 4, 'total': '?', 'answer': 20}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 7 × 4 with your number cards.', choices=[27, 28, 29], answer=28, correct_when='Shows 28 (the number cards): 7 × 4 = 28. No, 28 is less than 30', tool={'k': 'numberline', 'from': 20, 'to': 40, 'step': 10, 'labels': 'ends', 'marks': [28, 30]}),
     ],
     "exit": [

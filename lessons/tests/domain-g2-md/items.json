@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G2.MD",
  "name": "Measurement and Data",
  "grade": "G2",
@@ -25,9 +25,24 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
+    {
+     "id": "G2_Add_and_subtract_on_a_number_line",
+     "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
     {
      "id": "G2_Number_line_to_100",
      "title": "Number line to 100",
@@ -103,24 +118,9 @@
      ]
     },
     {
-     "id": "G2_Add_and_subtract_on_a_number_line",
-     "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-     "week": "W12",
-     "codes": [
-      "2.MD.B.6",
-      "2.NBT.B.5"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G2_Measure_in_centimetres_and_millimetres",
      "title": "Measure in centimeters and millimeters",
-     "week": "W12",
+     "week": "W11",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
@@ -148,6 +148,20 @@
      ]
     },
     {
+     "id": "G2_Add_lengths",
+     "title": "Add lengths",
+     "week": "W12",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "G2_Metres_centimetres_and_millimetres",
      "title": "Meters, centimeters and millimeters",
      "week": "W13",
@@ -161,8 +175,8 @@
      ]
     },
     {
-     "id": "G2_Add_lengths",
-     "title": "Add lengths",
+     "id": "G2_Subtract_lengths",
+     "title": "Subtract lengths",
      "week": "W13",
      "codes": [
       "2.MD.B.5"
@@ -189,23 +203,9 @@
      ]
     },
     {
-     "id": "G2_Subtract_lengths",
-     "title": "Subtract lengths",
-     "week": "W13",
-     "codes": [
-      "2.MD.B.5"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G2_Compare_units_inches_feet_yards_cm",
      "title": "Compare units: inches, feet, yards and centimeters",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "2.MD.A.2",
       "2.MD.A.3"
@@ -220,7 +220,7 @@
     {
      "id": "G2_Measure_set_of_objects_nearest_unit",
      "title": "Measure lengths of a set of objects to the nearest whole unit",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.D.9"
      ],
@@ -234,7 +234,7 @@
     {
      "id": "G2_Record_measurement_data_in_a_table",
      "title": "Record the measurement data in a table",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.D.9"
      ],
@@ -248,9 +248,37 @@
     {
      "id": "G2_Show_measurement_data_on_a_line_plot",
      "title": "Show measurement data on a line plot",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.D.9"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Solve_longer_by_problems_bar_models",
+     "title": "Solve 'longer by' problems using bar models",
+     "week": "W15",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Solve_shorter_by_problems_bar_models",
+     "title": "Solve 'shorter by' problems using bar models",
+     "week": "W15",
+     "codes": [
+      "2.MD.B.5"
      ],
      "tested": true,
      "pacings": [
@@ -274,37 +302,9 @@
      ]
     },
     {
-     "id": "G2_Solve_longer_by_problems_bar_models",
-     "title": "Solve 'longer by' problems using bar models",
-     "week": "W16",
-     "codes": [
-      "2.MD.B.5"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G2_Solve_shorter_by_problems_bar_models",
-     "title": "Solve 'shorter by' problems using bar models",
-     "week": "W16",
-     "codes": [
-      "2.MD.B.5"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G2_Pounds_and_pence",
      "title": "Riyals and dirhams",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "2.MD.C.8"
      ],
@@ -374,7 +374,7 @@
     {
      "id": "G2_Tell_the_time_to_5_minutes",
      "title": "Tell the time to 5 minutes",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "2.MD.C.7"
      ],
@@ -388,7 +388,7 @@
     {
      "id": "G2_Read_time_on_a_digital_clock",
      "title": "Read time on a digital clock",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "2.MD.C.7"
      ],
@@ -402,7 +402,7 @@
     {
      "id": "G2_Use_am_and_pm",
      "title": "Use am and pm",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "2.MD.C.7"
      ],
@@ -430,7 +430,7 @@
     {
      "id": "G2_Days_and_hours",
      "title": "Days and hours",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -442,7 +442,7 @@
     {
      "id": "G2_Minutes_and_seconds",
      "title": "Minutes and seconds",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -466,9 +466,22 @@
      ]
     },
     {
+     "id": "G2_Measure_and_draw_accurately",
+     "title": "Measure and draw accurately",
+     "week": "W21",
+     "codes": [
+      "2.MD.A.1",
+      "3.MD.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret pictograms (1-1)",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.D.10"
      ],
@@ -480,22 +493,9 @@
      ]
     },
     {
-     "id": "G2_Measure_and_draw_accurately",
-     "title": "Measure and draw accurately",
-     "week": "W20",
-     "codes": [
-      "2.MD.A.1",
-      "3.MD.B.4"
-     ],
-     "tested": false,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw pictograms (1-1)",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "2.MD.D.10"
      ],
@@ -508,7 +508,7 @@
     {
      "id": "G2_Interpret_bar_charts",
      "title": "Interpret bar charts",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "2.MD.D.10"
      ],
@@ -522,7 +522,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "2.MD.D.10"
      ],
@@ -535,7 +535,7 @@
     {
      "id": "G2_Collect_and_represent_data",
      "title": "Collect and represent data",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -547,7 +547,7 @@
     {
      "id": "G2_Two_way_tables",
      "title": "Two-way tables",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -649,6 +649,12 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
+      "msg": "\"Add and subtract within 100 on a number line (jumps of tens and ones)\" (G2_Add_and_subtract_on_a_number_line, W10) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
       "msg": "\"Number line to 100\" (G2_Number_line_to_100, W10) has no item: the exam samples the lessons"
      },
      {
@@ -661,13 +667,13 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Add and subtract within 100 on a number line (jumps of tens and ones)\" (G2_Add_and_subtract_on_a_number_line, W12) has no item: the exam samples the lessons"
+      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W11) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W12) has no problem that makes an assessment item"
+      "msg": "\"Add lengths\" (G2_Add_lengths, W12) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -679,19 +685,13 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W13) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G2.MD Domain",
-      "rule": "sampled",
       "msg": "\"Subtract lengths\" (G2_Subtract_lengths, W13) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W15) has no item: the exam samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W14) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -703,7 +703,7 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Riyals and dirhams\" (G2_Pounds_and_pence, W17) has no item: the exam samples the lessons"
+      "msg": "\"Riyals and dirhams\" (G2_Pounds_and_pence, W16) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -727,13 +727,13 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Tell the time to 5 minutes\" (G2_Tell_the_time_to_5_minutes, W18) has no item: the exam samples the lessons"
+      "msg": "\"Tell the time to 5 minutes\" (G2_Tell_the_time_to_5_minutes, W19) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Read time on a digital clock\" (G2_Read_time_on_a_digital_clock, W18) has no item: the exam samples the lessons"
+      "msg": "\"Read time on a digital clock\" (G2_Read_time_on_a_digital_clock, W19) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -745,13 +745,13 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Days and hours\" (G2_Days_and_hours, W19) has no item: the exam samples the lessons"
+      "msg": "\"Days and hours\" (G2_Days_and_hours, W20) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Minutes and seconds\" (G2_Minutes_and_seconds, W19) has no item: the exam samples the lessons"
+      "msg": "\"Minutes and seconds\" (G2_Minutes_and_seconds, W20) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -763,43 +763,43 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Interpret pictograms (1-1)\" (G1_Interpret_pictograms_1_1, W20) has no item: the exam samples the lessons"
+      "msg": "\"Measure and draw accurately\" (G2_Measure_and_draw_accurately, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Measure and draw accurately\" (G2_Measure_and_draw_accurately, W20) has no item: the exam samples the lessons"
+      "msg": "\"Interpret pictograms (1-1)\" (G1_Interpret_pictograms_1_1, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Draw pictograms (1-1)\" (G1_Draw_pictograms_1_1, W21) has no item: the exam samples the lessons"
+      "msg": "\"Draw pictograms (1-1)\" (G1_Draw_pictograms_1_1, W22) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Draw bar charts\" (G2_Draw_bar_charts, W21) has no item: the exam samples the lessons"
+      "msg": "\"Draw bar charts\" (G2_Draw_bar_charts, W22) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Collect and represent data\" (G2_Collect_and_represent_data, W22) has no item: the exam samples the lessons"
+      "msg": "\"Collect and represent data\" (G2_Collect_and_represent_data, W23) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Two-way tables\" (G2_Two_way_tables, W22) has no problem that makes an assessment item"
+      "msg": "\"Two-way tables\" (G2_Two_way_tables, W23) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g2-md/domain-pre.pdf",
      "key": "domain-g2-md/domain-pre-key.pdf",
      "pages": 5,
@@ -856,7 +856,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -911,7 +911,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -964,7 +964,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -977,14 +977,13 @@
        "review": false,
        "ccss_label": "2.MD.A.4",
        "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Answers vary: length − width",
+       "answer": "1",
        "accept": [
-        "Answers vary: length − width",
-        "answers vary: length − width"
+        "1"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
@@ -1015,7 +1014,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1067,7 +1066,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1104,7 +1103,7 @@
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "measure_two",
         "slug": "g2-compare-units-inches-feet-yards-and-centimetres"
@@ -1119,7 +1118,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1134,10 +1133,11 @@
        "prompt": "Find the length of the ribbon to the nearest inch.",
        "form_prompt": "Find the length of the ribbon to the nearest inch. ___ inches",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "about 6",
+       "answer": "6",
        "accept": [
+        "6",
         "about 6"
        ],
        "paper_answer": "about 6 inches",
@@ -1154,7 +1154,7 @@
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "measure",
         "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
@@ -1169,7 +1169,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1204,7 +1204,7 @@
         "id": "G2_Show_measurement_data_on_a_line_plot",
         "title": "Show measurement data on a line plot",
         "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "line_plot",
         "slug": "g2-show-measurement-data-on-a-line-plot"
@@ -1219,7 +1219,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1232,14 +1232,13 @@
        "review": false,
        "ccss_label": "2.MD.D.9",
        "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
-       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2: 1 X",
+       "answer": "1",
        "accept": [
-        "2: 1 X",
-        "2: 1 x"
+        "1"
        ],
        "paper_answer": "2: 1 X",
        "answer_full": "2: 1 X · 3: 2 Xs · 4: 1 X",
@@ -1255,7 +1254,7 @@
         "id": "G2_Show_measurement_data_on_a_line_plot",
         "title": "Show measurement data on a line plot",
         "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "line_plot",
         "slug": "g2-show-measurement-data-on-a-line-plot"
@@ -1270,7 +1269,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1305,7 +1304,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "cmp",
         "slug": "g2-solve-longer-by-problems-using-bar-models"
@@ -1324,7 +1323,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1359,7 +1358,7 @@
         "id": "G2_Solve_shorter_by_problems_bar_models",
         "title": "Solve 'shorter by' problems using bar models",
         "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "cmp",
         "slug": "g2-solve-shorter-by-problems-using-bar-models"
@@ -1377,7 +1376,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1430,7 +1429,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1465,7 +1464,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 6",
         "helper": "clock",
         "slug": "g2-use-am-and-pm"
@@ -1483,7 +1482,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1495,22 +1494,23 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many points Ali got.",
-       "form_prompt": "Find how many points Ali got. ___ points",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find how many more children have a cat than a fish.",
+       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "5; 3; 2",
        "accept": [
-        "45"
+        "5; 3; 2",
+        "5, 3, 2"
        ],
-       "paper_answer": "45",
-       "answer_full": "45 (halfway between 40 and 50)",
+       "paper_answer": "5 − 3 = 2 more",
+       "answer_full": "5 − 3 = 2 more",
        "points": 1,
-       "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more children have a cat than a fish.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more children have a cat than a fish.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ points",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-14.png",
@@ -1518,9 +1518,9 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "C6",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": "C4",
         "slug": "g2-interpret-bar-charts"
        },
        "how": "as in the lesson, no number to change",
@@ -1533,15 +1533,15 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       }
      ],
-     "week": "W10"
+     "week": "W23"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g2-md/domain-post.pdf",
      "key": "domain-g2-md/domain-post-key.pdf",
      "pages": 5,
@@ -1598,7 +1598,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1653,7 +1653,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1706,7 +1706,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1719,14 +1719,13 @@
        "review": false,
        "ccss_label": "2.MD.A.4",
        "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Answers vary: length − width",
+       "answer": "1",
        "accept": [
-        "Answers vary: length − width",
-        "answers vary: length − width"
+        "1"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
@@ -1757,7 +1756,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1809,7 +1808,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1822,31 +1821,33 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.2 · 2.MD.A.3",
-       "prompt": "Find the length of the glue stick in inches and in centimeters.",
-       "form_prompt": "Find the length of the glue stick in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "Find the length of the glue stick in inches and to the nearest centimeter.",
+       "form_prompt": "Find the length of the glue stick in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 8",
        "accept": [
         "3; 8",
-        "3, 8"
+        "3; about 8",
+        "3, 8",
+        "3, about 8"
        ],
        "paper_answer": "3 inches",
        "answer_full": "3 inches · about 8 cm",
        "points": 1,
-       "help": "Say: \"Find the length of the glue stick in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the glue stick in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the length of the glue stick in inches and to the nearest centimeter.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the glue stick in inches and to the nearest centimeter.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "___ inches ___ cm",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-6.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 4",
         "helper": "measure_two",
         "slug": "g2-compare-units-inches-feet-yards-and-centimetres"
@@ -1861,7 +1862,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1876,10 +1877,11 @@
        "prompt": "Find the length of the crayon to the nearest centimeter.",
        "form_prompt": "Find the length of the crayon to the nearest centimeter. ___ cm",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "about 9",
+       "answer": "9",
        "accept": [
+        "9",
         "about 9"
        ],
        "paper_answer": "about 9 cm",
@@ -1896,7 +1898,7 @@
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "measure",
         "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
@@ -1911,7 +1913,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1946,7 +1948,7 @@
         "id": "G2_Show_measurement_data_on_a_line_plot",
         "title": "Show measurement data on a line plot",
         "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 3",
         "helper": "line_plot",
         "slug": "g2-show-measurement-data-on-a-line-plot"
@@ -1961,7 +1963,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -1974,14 +1976,13 @@
        "review": false,
        "ccss_label": "2.MD.D.9",
        "prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.",
-       "form_prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3: 1 X",
+       "answer": "1",
        "accept": [
-        "3: 1 X",
-        "3: 1 x"
+        "1"
        ],
        "paper_answer": "3: 1 X",
        "answer_full": "3: 1 X · 4: 1 X · 5: 3 Xs",
@@ -1997,7 +1998,7 @@
         "id": "G2_Show_measurement_data_on_a_line_plot",
         "title": "Show measurement data on a line plot",
         "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g2-show-measurement-data-on-a-line-plot"
@@ -2012,7 +2013,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -2047,7 +2048,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "cmp",
         "slug": "g2-solve-longer-by-problems-using-bar-models"
@@ -2065,7 +2066,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -2100,7 +2101,7 @@
         "id": "G2_Solve_shorter_by_problems_bar_models",
         "title": "Solve 'shorter by' problems using bar models",
         "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "cmp",
         "slug": "g2-solve-shorter-by-problems-using-bar-models"
@@ -2119,7 +2120,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -2172,7 +2173,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -2207,7 +2208,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 6",
         "helper": "clock",
         "slug": "g2-use-am-and-pm"
@@ -2225,7 +2226,7 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       },
@@ -2237,23 +2238,28 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many more points Sam got than Teddy.",
-       "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "70; 40; 30",
-       "accept": [
-        "70; 40; 30",
-        "70, 40, 30"
+       "prompt": "Circle the pet with the fewest children.",
+       "form_prompt": "Circle the pet with the fewest children.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) cat",
+        "b) fish",
+        "c) bird"
        ],
-       "paper_answer": "70 − 40 = 30 more",
-       "answer_full": "70 − 40 = 30 more",
+       "answer": "c) bird",
+       "accept": [
+        "c) bird",
+        "c",
+        "bird"
+       ],
+       "paper_answer": "c) bird",
+       "answer_full": "c) bird (2)",
        "points": 1,
-       "help": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-14.png",
@@ -2261,9 +2267,9 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "C6",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "C4",
         "slug": "g2-interpret-bar-charts"
        },
        "how": "as in the lesson, no number to change",
@@ -2276,12 +2282,12 @@
        "blocks": [
         {
          "id": "3",
-         "weeks": "W10-W22"
+         "weeks": "W10-W23"
         }
        ]
       }
      ],
-     "week": "W22"
+     "week": "W23"
     }
    }
   }
@@ -2292,11 +2298,11 @@
  "blocks": [
   {
    "id": "3",
-   "weeks": "W10-W22"
+   "weeks": "W10-W23"
   }
  ],
  "pre_week": "W10",
- "post_week": "W22",
+ "post_week": "W23",
  "standards_taught": [
   "2.MD.A.1",
   "2.MD.A.2",

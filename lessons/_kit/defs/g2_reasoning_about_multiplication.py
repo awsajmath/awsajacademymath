@@ -150,8 +150,8 @@ L = dict(
              svg=bars(12, 4, 3, show=False),
              work=f'<p class="frame">12 ÷ 4 = {BOX}</p><p class="frame">12 ÷ 3 = {BOX}</p>' + choices(["bowl", "plate"]),
              a="3 · 4 · a plate (4 > 3)"),
-        dict(stars=3, prompt="Tiny says 8 × 4 is more than 4 × 8. Is Tiny correct? Circle Yes or No.",
-             svg=svg.speech("Tiny", "8 × 4 is more. It starts with 8.", 290),
+        dict(stars=3, prompt="Laith says 8 × 4 is more than 4 × 8. Is Laith correct? Circle Yes or No.",
+             svg=svg.speech("Laith", "8 × 4 is more. It starts with 8.", 290),
              work=yes_no() + cmp("8 × 4", "4 × 8"), a="No. The factors are swapped, so they are equal: 32 = 32"),
         dict(stars=3, prompt="Write a number to make it true.",
              work=f'<p class="frame">7 × 3 &gt; {BOX} × 3</p><p class="frame">6 × 4 = 4 × {BOX}</p><p class="frame">2 × 9 &lt; {BOX} × 2</p>',
@@ -189,7 +189,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “&lt;, &gt; or =?” first, then “How do you know without calculating?” Or give both totals (20 and 20) and ask students to name the structure.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and cubes on the tables to build arrays.</p>
 <h4>Skip if overloaded</h4><p>Protect: commutativity (a × b = b × a) and same-factor comparison. Leave the division problems and the ★★★ missing numbers until multiplication comparison is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 5 = 5 × 4. Shows: uses commutativity to reason.</li><li>20 ÷ 4 &gt; 20 ÷ 5. Shows: reasons about division shares (same whole, fewer parts, bigger share).</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 5 = 5 × 4. Shows: uses commutativity to reason.</li></ul>
 <h4>Show call</h4><p>Display 8 × 3 ◯ 3 × 8. “Which sign? Can you decide without calculating? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ groups of ___.” “The factors are the same the other way round, so they are equal.” “7 groups of 2 is more than 6 groups of 2.” “Same whole, more parts, so each part is smaller.”</p><h4>Support</h4><p>Counters or cubes to build and turn arrays.</p>""",
@@ -292,12 +292,12 @@ for p, g in zip(L["youdo"], [
         ell="Pre-teach “bowl”, “plate” and “share”. Frame: “A ___ has more because ___.”",
         tier2="Deal 12 counters into 4 bowls, then 3 plates.",
         watch="Choosing bowl because 4 is more. Response: “Count what is in one bowl and one plate.”"),
-    _gd(point="★★★ Tiny judges by the first number.", student="“Tiny is wrong. The factors are the same the other way round, so they are equal.”",
-        steps="1. Read both as “groups of”. 2. Are the factors swapped? 3. Work out both to check. 4. Is Tiny correct?",
+    _gd(point="★★★ Laith judges by the first number.", student="“Laith is wrong. The factors are the same the other way round, so they are equal.”",
+        steps="1. Read both as “groups of”. 2. Are the factors swapped? 3. Work out both to check. 4. Is Laith correct?",
         tell="“The first number does not decide. Check both totals.”",
-        ell="Pre-teach “correct” = right. Frame: “Tiny is not correct because ___.”",
+        ell="Pre-teach “correct” = right. Frame: “Laith is not correct because ___.”",
         tier2="Build 8 × 4 with counters and turn it to 4 × 8.",
-        watch="Agreeing with Tiny. Response: “Turn the array. Did any counters change?”",
+        watch="Agreeing with Laith. Response: “Turn the array. Did any counters change?”",
         reveals="Whether the student uses commutativity to reason."),
     _gd(point="★★★ Reason to find all the missing numbers.", say="“Is there more than one answer?”",
         steps="1. Find the same factor on both sides. 2. Compare the other numbers. 3. Choose a number that makes it true.",
@@ -345,7 +345,7 @@ _add_intros(L, {
              "In this problem we find a number that makes it true."],
     "youdo": ["In this problem we compare 2 arrays.", "In this problem we compare 2 arrays with the same factor.", "In this problem we compare 3 pairs of facts.",
               "In this problem we compare 3 more pairs of facts.", "In this problem we compare divisions.", "In this problem we share 12 slices 2 ways.",
-              "In this problem we check if Tiny is correct.", "In this problem we find numbers that make it true."],
+              "In this problem we check if Laith is correct.", "In this problem we find numbers that make it true."],
     "exit": ["In this problem we compare 4 × 5 and 5 × 4.", "In this problem we compare 2 divisions."],
 }, learn="In this part we learn 3 words: groups of, factor and commutative.")
 # exit: picture stacked big on top, the compare sentence under it (Tim, 24 Nov: never a small picture beside text)
@@ -530,7 +530,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the card: <, > or =?', choices=['<', '>', '='], answer='=', correct_when='Shows =: = · = · >', tool={'k': 'array', 'rows': 4, 'cols': 3, 'showTotal': True}),
         dict(mode='hold_up', card='word', prompt='Show the card: <, > or =?', choices=['<', '>', '='], answer='>', correct_when='Shows >: > ·', tool={'k': 'barmodel', 'mode': 'share', 'total': 24, 'groups': 2, 'each': '?', 'answer': 12}),
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 · 4 · a plate (4 > 3)', tool={'k': 'barmodel', 'mode': 'share', 'total': 12, 'groups': 4, 'each': '?', 'answer': 3}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The factors are swapped, so they are equal: 32 = 32', tool={'k': 'array', 'rows': 8, 'cols': 4, 'showTotal': True}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Laith correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The factors are swapped, so they are equal: 32 = 32', tool={'k': 'array', 'rows': 8, 'cols': 4, 'showTotal': True}),
         dict(mode='say', prompt='Tell me your answer.', frame='any number 0 to ___.', correct_when='Says it (or points while the adult says it): any number 0 to 6 · 6 · 10 or more', tool={'k': 'array', 'rows': 7, 'cols': 3, 'showTotal': True}),
     ],
     "exit": [

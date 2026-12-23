@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Read what Tiny says, then look at how full the jug is.",
-   "ask": "Why is Tiny wrong?",
+   "say": "Read what Jaber says, then look at how full the jug is.",
+   "ask": "Why is Jaber wrong?",
    "look_for": {
     "right": "200 mL is the volume. The capacity is about 400 mL.",
-    "mistake": "Agrees with Tiny: mixes up volume and capacity."
+    "mistake": "Agrees with Jaber: mixes up volume and capacity."
    }
   }
  ]

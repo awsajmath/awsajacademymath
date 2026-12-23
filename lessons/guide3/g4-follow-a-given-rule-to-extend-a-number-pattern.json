@@ -124,7 +124,7 @@
    "ask": "Which jump is wrong?",
    "look_for": {
     "right": "The jump from 15 to 21 is + 6. The 4th number should be 20.",
-    "mistake": "Agrees with Tiny: does not check the last jump."
+    "mistake": "Agrees with Wafa: does not check the last jump."
    }
   },
   {

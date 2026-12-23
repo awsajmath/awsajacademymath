@@ -1,0 +1,360 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 7 = ?",
+  "steps": [
+   "Start at 7, the bigger number.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 6 + 7 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "6 + 7 = 13."
+ },
+ "warm-3": {
+  "goal": "We find: 9 − 4 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 9 − 4 = 5."
+  ],
+  "why": "9 take away 4 leaves 5. Check: 5 + 4 = 9.",
+  "say": [
+   "9 take away 4.",
+   "Count what is left.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5."
+ },
+ "pre-2": {
+  "goal": "We decide: which is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "B reaches higher.",
+   "So circle B. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller.",
+  "say": [
+   "Both start on the same line.",
+   "The taller one goes higher."
+  ],
+  "answer": "B is taller."
+ },
+ "ido-0": {
+  "goal": "We find: <, > or = for 7 cm and 10 cm.",
+  "steps": [
+   "Measure A from 0: 7 cm.",
+   "Measure B from 0: 10 cm.",
+   "7 is less than 10.",
+   "So write <: 7 cm < 10 cm."
+  ],
+  "why": "The open side of the sign faces the longer amount.",
+  "say": [
+   "Same unit, from 0.",
+   "Then I compare."
+  ],
+  "answer": "7 cm < 10 cm."
+ },
+ "ido-1": {
+  "goal": "We decide: is the plant taller or shorter than the bottle?",
+  "steps": [
+   "They stand on the same floor.",
+   "The plant is 41 cm. The bottle is 19 cm.",
+   "Compare the tens: 4 tens and 1 ten. 41 is greater.",
+   "So circle taller. The plant is taller than the bottle."
+  ],
+  "why": "Same unit and the same floor: the greater number is taller.",
+  "say": [
+   "I compare the tens first.",
+   "4 tens is greater."
+  ],
+  "answer": "The plant is taller than the bottle.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for 3 m and 3 cm.",
+  "steps": [
+   "The numbers are the same: 3 and 3.",
+   "Look at the units: m and cm.",
+   "1 m is much longer than 1 cm.",
+   "So write >: 3 m > 3 cm."
+  ],
+  "why": "The open side of the sign faces the longer amount.",
+  "say": [
+   "Look at the unit.",
+   "1 meter is much longer",
+   "than 1 centimeter."
+  ],
+  "answer": "3 m > 3 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 8 cm and 5 cm.",
+  "steps": [
+   "Measure A from 0: 8 cm.",
+   "Measure B from 0: 5 cm.",
+   "8 is greater than 5.",
+   "So write >: 8 cm > 5 cm."
+  ],
+  "why": "The open side of the sign faces the longer amount.",
+  "say": [
+   "Same unit, from 0.",
+   "Then I compare."
+  ],
+  "answer": "8 cm > 5 cm."
+ },
+ "wedo-1": {
+  "goal": "We decide: is A longer or shorter than B?",
+  "steps": [
+   "They start at the same line.",
+   "A is 12 cm. B is 9 cm.",
+   "12 is greater than 9.",
+   "So circle longer. A is longer than B."
+  ],
+  "why": "Same unit: the greater number is longer.",
+  "say": [
+   "Same unit.",
+   "The greater number is longer."
+  ],
+  "answer": "A is longer than B.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We find: the lengths in order, shortest first.",
+  "steps": [
+   "They start at the same line.",
+   "Read the length of A, B and C on the card.",
+   "B is the least. C is the greatest.",
+   "So the order is B, A, C."
+  ],
+  "why": "Same unit: order the numbers from least to greatest.",
+  "say": [
+   "I find the shortest first.",
+   "The order is B, A, C."
+  ],
+  "answer": "The order is B, A, C.",
+  "note": "The lengths are only in the picture, and the guide's teaching point is cut off at a \"<\" sign. The order B, A, C is from the key."
+ },
+ "youdo-6": {
+  "goal": "We find: the heights in order, tallest first.",
+  "steps": [
+   "They stand on the same floor.",
+   "A is 50, B is 70, C is 20.",
+   "70 is the greatest. 20 is the least.",
+   "So the order is B, A, C."
+  ],
+  "why": "On the same floor, the greatest height is the tallest.",
+  "say": [
+   "I find the tallest first.",
+   "The order is B, A, C."
+  ],
+  "answer": "The order is B, A, C.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 11 cm and 7 cm.",
+  "steps": [
+   "Measure A from 0: 11 cm.",
+   "Measure B from 0: 7 cm.",
+   "11 is greater than 7.",
+   "So write >: 11 cm > 7 cm."
+  ],
+  "why": "The open side of the sign faces the longer amount.",
+  "say": [
+   "Same unit, from 0.",
+   "Then I compare."
+  ],
+  "answer": "11 cm > 7 cm.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 14 cm and 17 cm.",
+  "steps": [
+   "14 is less than 17.",
+   "So write <: 14 cm < 17 cm."
+  ],
+  "why": "The open side of the sign faces the longer amount.",
+  "say": [
+   "The tens are the same.",
+   "I compare the ones."
+  ],
+  "answer": "14 cm < 17 cm."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for 9 cm and 6 cm.",
+  "steps": [
+   "Measure A from 0: 9 cm.",
+   "Measure B from 0: 6 cm.",
+   "9 is greater than 6.",
+   "So write >: 9 cm > 6 cm."
+  ],
+  "why": "The open side of the sign faces the longer amount.",
+  "say": [
+   "Same unit, from 0.",
+   "Then I compare."
+  ],
+  "answer": "9 cm > 6 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for 52 m and 25 m.",
+  "steps": [
+   "Compare the tens: 5 and 2. 52 is greater than 25.",
+   "So write >: 52 m > 25 m."
+  ],
+  "why": "The open side of the sign faces the longer amount.",
+  "say": [
+   "I compare the tens first.",
+   "52 m > 25 m."
+  ],
+  "answer": "52 m > 25 m."
+ },
+ "youdo-5": {
+  "goal": "We decide: which lengths are longer than 10 cm?",
+  "steps": [
+   "8 cm: 8 is less than 10. No.",
+   "12 cm: 12 is more than 10. Yes.",
+   "10 cm: 10 is the same as 10. No.",
+   "21 cm: 21 is more than 10. Yes.",
+   "So circle 12 cm and 21 cm."
+  ],
+  "why": "Longer than 10 cm means more than 10 cm. 10 cm is not longer than 10 cm.",
+  "say": [
+   "Longer than 10 means more than 10.",
+   "10 is not longer than 10."
+  ],
+  "answer": "12 cm and 21 cm are longer than 10 cm."
+ },
+ "exit-1": {
+  "goal": "We find: the lengths in order, shortest first.",
+  "steps": [
+   "They start at the same line.",
+   "A is 10 cm, B is 13 cm, C is 6 cm.",
+   "6 is the least. 13 is the greatest.",
+   "So the order is C, A, B."
+  ],
+  "why": "Same unit: order the numbers from least to greatest.",
+  "say": [
+   "I find the shortest first.",
+   "The order is C, A, B."
+  ],
+  "answer": "The order is C, A, B.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Eman right that the pencil is longer?",
+  "steps": [
+   "Eman compares 15 and 2, but the units are not the same.",
+   "1 m = 100 cm.",
+   "15 cm is less than 100 cm. The pencil is less than 1 m.",
+   "The tree is 2 m. That is more than 1 m.",
+   "So circle False. 2 m is longer than 15 cm."
+  ],
+  "why": "Look at the units first. A meter is much longer than a centimeter.",
+  "say": [
+   "Look at the units first.",
+   "A meter is longer than a centimeter.",
+   "2 m is longer than 15 cm."
+  ],
+  "answer": "False. 2 m is longer than 15 cm.",
+  "keep": [0, 1, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "bar", "rows": [{"lab": "tree 2 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "gk", "p": [["bar", [["tree 2 m", [[200, "200 cm", "g"]]], ["pencil", [[15, "15", "r"]]]]], ["opt", [["True", "dim"], ["False", "now"]]]]}]
+ },
+ "youdo-0": {
+  "goal": "We decide: which word fits?",
+  "steps": [
+   "Both are in cm.",
+   "A is 6 cm. B is 11 cm.",
+   "6 is less than 11.",
+   "So circle shorter. A is shorter than B."
+  ],
+  "why": "Same unit: less length is shorter.",
+  "say": [
+   "Same unit.",
+   "Less length is shorter."
+  ],
+  "answer": "A is shorter than B.",
+  "note": "The card text shows only \"Circle the word.\"; the lengths (6 cm and 11 cm) and the sentence are in the picture, taken from the guide. The answer \"shorter\" is from the key."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for the two lengths.",
+  "steps": [
+   "Read both lengths: 60 cm and 60 cm.",
+   "Both are in cm.",
+   "60 and 60 are the same.",
+   "So write =: 60 cm = 60 cm."
+  ],
+  "why": "Equal means the same amount.",
+  "say": [
+   "Equal means the same amount.",
+   "60 cm = 60 cm."
+  ],
+  "answer": "60 cm = 60 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: the words that show why Jaber is wrong.",
+  "steps": [
+   "Jaber compares 8 and 10, but the units are not the same.",
+   "1 m = 100 cm. A meter is longer than a centimeter.",
+   "10 cm is less than 100 cm. It is less than 1 m.",
+   "8 m is more than 1 m.",
+   "So write longer, then longer: 8 m is longer than 10 cm."
+  ],
+  "why": "Look at the units first. A meter is much longer than a centimeter.",
+  "say": [
+   "Look at the units first.",
+   "A meter is longer than a centimeter.",
+   "8 m is longer than 10 cm."
+  ],
+  "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm."
+ },
+ "warm-2": {
+  "goal": "We find: < or > for 41 and 19.",
+  "steps": [
+   "Compare the tens: 4 and 1.",
+   "4 is greater than 1.",
+   "So write >: 41 > 19."
+  ],
+  "why": "The first different column decides: 4 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "41 is greater than 19."
+  ],
+  "answer": "41 > 19."
+ },
+ "warm-1": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 6 jumps. The pencil is 6 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 6 cm long."
+  ],
+  "answer": "The pencil is 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
+ },
+ "pre-1": {
+  "goal": "We decide: which is more, 9 or 6?",
+  "steps": [
+   "Count up: 6, 7, 8, 9.",
+   "9 comes after 6.",
+   "So 9 > 6."
+  ],
+  "why": "9 is greater than 6.",
+  "say": [
+   "Which number is more?",
+   "9 is greater than 6."
+  ],
+  "answer": "9 > 6."
+ }
+}

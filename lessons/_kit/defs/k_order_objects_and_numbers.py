@@ -15,7 +15,7 @@ from defs._yb13 import sized
 NT = {"k": "numbertrack", "from": 0, "to": 10}
 COLS = ["red", "blue", "green", "yellow"]
 CU = lambda *ns: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True,          # cube towers of these heights (QA qw1: was "cube", which has no towers setup)
-                  "items": [{"name": f"{n} cubes", "len": n, "color": COLS[i]} for i, n in enumerate(ns)]}
+                  "items": [{"name": f"{n} cube{'' if n == 1 else 's'}", "len": n, "color": COLS[i]} for i, n in enumerate(ns)]}
 ORD = big("{B}, {B}, {B}")
 CARDS = lambda *ns: cards([str(n) for n in ns], w=100, h=90, fs=54, gap=28)
 
@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="Count each group. Circle the smallest group.", svg=kgroups([("apple", 4, "A"), ("star", 1, "B"), ("ball", 6, "C")]),
              work="", a="B (1)"),
         dict(prompt="Order from smallest to greatest.", svg=CARDS(6, 3, 9), work=ORD, a="3, 6, 9"),
-        dict(prompt="Tiny says: “9, 4, 1 goes from smallest to greatest.” Circle True or False.", svg=CARDS(9, 4, 1), work=TF,
+        dict(prompt="Luay says: “9, 4, 1 goes from smallest to greatest.” Circle True or False.", svg=CARDS(9, 4, 1), work=TF,
              a="False. 9 is the greatest, not the smallest. Smallest to greatest is 1, 4, 9."),
     ],
     youdo=[
@@ -94,7 +94,7 @@ L["guide"] = guide(
            "Say the order aloud.", "Numbers: build towers, then use the number track."],
     ido_watch=["<b>Copies the numbers as they are on the page:</b> “Is 9 the smallest? Build them.”", "<b>Mixes up smallest and greatest:</b> “Greatest is the longest train.”"],
     talk="Partner A builds 3 towers. Partner B points to the smallest and the greatest and says the order. Swap.",
-    wedo_watch=["<b>Circles the group with the biggest pictures:</b> “Count them. How many?”", "<b>Agrees with Tiny:</b> “Is 9 the smallest?”"],
+    wedo_watch=["<b>Circles the group with the biggest pictures:</b> “Count them. How many?”", "<b>Agrees with Luay:</b> “Is 9 the smallest?”"],
     stuck="Build each number with cubes and stand the towers side by side.",
     indep="Check every child's first ★ problem within 2 minutes. Cubes and a number track on every table. Read each question aloud.",
     skip="Protect: order 3 towers and 3 numbers smallest to greatest. Leave the ★★★ problems until ordering is secure.",
@@ -135,8 +135,8 @@ attach(L, {
           "Frame: “The smallest group is B.”", "Put a counter on each picture.", "Circling C. Response: “Smallest means the fewest.”", tools=[{"k": "counters", "n": 6}]),
         N("In this problem we order numbers.", "3 is the smallest, 9 is the greatest, 6 goes between: 3, 6, 9.", ["Find the smallest: 3.", "Find the greatest: 9.", "6 between."],
           "Frame: “In order: 3, 6, 9.”", "Build each with cubes.", "Writing 6, 3, 9. Response: “Which is smallest?”", tools=[CU(6, 3, 9)]),
-        N("In this problem we check Tiny.", "9 is the greatest, so it cannot come first in smallest to greatest. The order is 1, 4, 9.", ["Find the smallest: 1.", "Is 1 first? No.", "Circle False."],
-          "Frame: “Tiny is not right. The smallest is 1.”", "Build the 3 towers.", "Circling True. Response: “Is 9 the smallest?”", tools=[CU(9, 4, 1)]),
+        N("In this problem we check Luay.", "9 is the greatest, so it cannot come first in smallest to greatest. The order is 1, 4, 9.", ["Find the smallest: 1.", "Is 1 first? No.", "Circle False."],
+          "Frame: “Luay is not right. The smallest is 1.”", "Build the 3 towers.", "Circling True. Response: “Is 9 the smallest?”", tools=[CU(9, 4, 1)]),
     ],
     "youdo": [
         N("In this problem we order cube trains.", "★ Shortest 2, then 4, longest 7: 2, 4, 7.", ["Find the shortest.", "Find the longest.", "Middle one between."],
@@ -215,7 +215,7 @@ _set(L["ido"][0], support=groups([("star", 2, "A"), ("apple", 5, "B"), ("ball", 
 _set(L["ido"][1], support=order([5, 9, 3], up=False))
 _set(L["wedo"][0], support=groups([("apple", 4, "A"), ("star", 1, "B"), ("ball", 6, "C")], most=False), tools=[OBJ([("apple", 4), ("star", 1), ("ball", 6)]), CU(4, 1, 6)])
 _set(L["wedo"][1], support=order([6, 3, 9]))
-t = order([9, 4, 1]); t["say"] = "“Smallest to greatest starts with the fewest cubes: 1. Tiny started with 9, the greatest, so Tiny is not right.”"
+t = order([9, 4, 1]); t["say"] = "“Smallest to greatest starts with the fewest cubes: 1. Luay started with 9, the greatest, so Luay is not right.”"
 _set(L["wedo"][2], support=t)
 y = [order([2, 7, 4]),
      _S(["Build towers of 8, 3 and 5 cubes. The tallest is 8."], ["Ring 8, 3 and 5 on a number track. 8 is the furthest along."], "“8 comes last when we count, so 8 is the greatest.”",
@@ -260,7 +260,7 @@ L["warm4_guides"] = [
 # as pictures or number cards third. Group problems: the picture groups first, then their towers.
 from lessons import set_best, set_support_tools  # noqa: E402
 COL = ["red", "blue", "green", "yellow"]
-UH = lambda *ns: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": f"{n} cubes", "len": n, "color": COL[i]} for i, n in enumerate(ns)]}
+UH = lambda *ns: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": f"{n} cube{'' if n == 1 else 's'}", "len": n, "color": COL[i]} for i, n in enumerate(ns)]}
 NL = lambda *ns: {"k": "numberline", "from": 0, "to": 10, "marks": list(ns)}
 GR = lambda *g: {"k": "objects", "items": [{"kind": k, "n": n, "color": c} for k, n, c in g]}
 set_best(L, {
@@ -335,13 +335,13 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the smallest group.', at=2, correct_when='Points to B (1)', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 4, 'color': 'yellow'}, {'kind': 'star', 'n': 1, 'color': 'red'}, {'kind': 'ball', 'n': 6, 'color': 'blue'}]}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 3, 6, 9', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '6 cubes', 'len': 6, 'color': 'red'}, {'name': '3 cubes', 'len': 3, 'color': 'blue'}, {'name': '9 cubes', 'len': 9, 'color': 'green'}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 9 is the greatest, not the smallest. Smallest to greatest is 1, 4, 9.', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '9 cubes', 'len': 9, 'color': 'red'}, {'name': '4 cubes', 'len': 4, 'color': 'blue'}, {'name': '1 cubes', 'len': 1, 'color': 'green'}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Luay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 9 is the greatest, not the smallest. Smallest to greatest is 1, 4, 9.', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '9 cubes', 'len': 9, 'color': 'red'}, {'name': '4 cubes', 'len': 4, 'color': 'blue'}, {'name': '1 cube', 'len': 1, 'color': 'green'}]}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 2, 4, 7', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '2 cubes', 'len': 2, 'color': 'red'}, {'name': '7 cubes', 'len': 7, 'color': 'blue'}, {'name': '4 cubes', 'len': 4, 'color': 'green'}]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '8 cubes', 'len': 8, 'color': 'red'}, {'name': '3 cubes', 'len': 3, 'color': 'blue'}, {'name': '5 cubes', 'len': 5, 'color': 'green'}]}),
         dict(mode='point', prompt='Point to the greatest group.', at=3, correct_when='Points to C (6)', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 3, 'color': 'yellow'}, {'kind': 'apple', 'n': 2, 'color': 'red'}, {'kind': 'star', 'n': 6, 'color': 'blue'}]}),
-        dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 1, 4, 9', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '1 cubes', 'len': 1, 'color': 'red'}, {'name': '9 cubes', 'len': 9, 'color': 'blue'}, {'name': '4 cubes', 'len': 4, 'color': 'green'}]}),
+        dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 1, 4, 9', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '1 cube', 'len': 1, 'color': 'red'}, {'name': '9 cubes', 'len': 9, 'color': 'blue'}, {'name': '4 cubes', 'len': 4, 'color': 'green'}]}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 6, 5, 0', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '0 cubes', 'len': 0, 'color': 'red'}, {'name': '6 cubes', 'len': 6, 'color': 'blue'}, {'name': '5 cubes', 'len': 5, 'color': 'green'}]}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 5 and 7', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '2 cubes', 'len': 2, 'color': 'red'}, {'name': '5 cubes', 'len': 5, 'color': 'blue'}, {'name': '7 cubes', 'len': 7, 'color': 'green'}, {'name': '8 cubes', 'len': 8, 'color': 'yellow'}]}),
         dict(mode='build', prompt='Use cubes to show a cube train between 3 and 6 cubes long.', correct_when='Builds it: 4 or 5 cubes', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '3 cubes', 'len': 3, 'color': 'red'}, {'name': '4 cubes', 'len': 4, 'color': 'blue'}, {'name': '6 cubes', 'len': 6, 'color': 'green'}]}),

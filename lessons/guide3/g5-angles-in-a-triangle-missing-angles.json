@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Check Tiny's number and Tiny's reason.",
+   "say": "Check Amal's number and Amal's reason.",
    "ask": "Which fact gives b?",
    "look_for": {
     "right": "False. b is 50°, but the reason is angles on a straight line.",
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Find b first, then c.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Rashid right?",
    "look_for": {
     "right": "False. b = 45°, so c = 180 − 65 − 45 = 70°.",
     "mistake": "Agreeing with 50° without checking b."

@@ -1,0 +1,464 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 2 = ?",
+  "steps": [
+   "Start at 8.",
+   "Count on 2: 9, 10.",
+   "So 8 + 2 = 10."
+  ],
+  "why": "8 and 2 make 10. They fill the ten frame.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 + 2 = 10."
+  ],
+  "answer": "8 + 2 = 10."
+ },
+ "pre-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "pre-1": {
+  "goal": "We find: 10 + 6 = ?",
+  "steps": [
+   "10 is one full ten.",
+   "Add 6 more ones.",
+   "1 ten and 6 ones is 16.",
+   "So 10 + 6 = 16."
+  ],
+  "why": "16 is 1 ten and 6 ones.",
+  "say": [
+   "10 is one full ten.",
+   "6 more is 16.",
+   "10 + 6 = 16."
+  ],
+  "answer": "10 + 6 = 16."
+ },
+ "warm-3": {
+  "goal": "We find: 3 tens and 4 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 4 ones from 30.",
+   "So 3 tens is 30. 4 more ones: 34."
+  ],
+  "why": "3 tens is 30. 4 more ones make 34.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 4 ones is 34."
+  ],
+  "answer": "3 tens and 4 ones is 34."
+ },
+ "warm-1": {
+  "goal": "We find: what fraction is shaded?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Put a check on each shaded part. Count the checks: 1.",
+   "So 1 fourth (quarter) is shaded."
+  ],
+  "why": "1 of 4 equal parts is shaded. That is 1 fourth.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "It is 1 fourth."
+  ],
+  "answer": "1 fourth (quarter) is shaded."
+ },
+ "exit-0": {
+  "goal": "We find: 8 + 5 + 2 = ?",
+  "steps": [
+   "8 and 2 make 10. Add them first.",
+   "Start on 8 on the number track. Jump 2 to 10.",
+   "Then jump 5 more from 10.",
+   "So 10 + 5 = 15. 8 + 5 + 2 = 15."
+  ],
+  "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
+  "say": [
+   "8 and 2 make 10.",
+   "Then add 5.",
+   "10 + 5 = 15."
+  ],
+  "answer": "8 + 5 + 2 = 15.",
+  "note": "Exit key is empty on the card; the answer 15 is from the teaching point (8 and 2 make 10, 10 + 5 = 15)."
+ },
+ "exit-1": {
+  "goal": "We find: 8 + ? = 15",
+  "steps": [
+   "Draw a part-whole model. The whole is 15. One part is 8.",
+   "Count on from 8 to 15: 9, 10, 11, 12, 13, 14, 15.",
+   "How many jumps did you make? That is the missing part.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "8 and 7 make 15. Check: 15 − 8 = 7.",
+  "say": [
+   "The whole is 15.",
+   "One part is 8.",
+   "8 and 7 make 15."
+  ],
+  "answer": "8 + 7 = 15. The missing number is 7.",
+  "note": "Exit key is empty on the card; the answer 7 is from the teaching point (8 and 7 make 15).",
+  "keep": [{"k": "gk", "p": [["pw", "15", ["8", "?"]]]}, {"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[8, 9, "1"], [9, 10, "2"], [10, 11, "3"], [11, 12, "4"], [12, 13, "5"], [13, 14, "6"], [14, 15, "7"]], "ring": [8]}, [{"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[8, 15, "?"]], "ring": [15]}, {"k": "gk", "p": [["eq", "8 + [?] = 15", 36]]}], {"k": "gk", "p": [["pw", "15", ["8", "7"]], ["eq", "8 + {b:7} = 15", 36]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: 9 + ? = 14",
+  "steps": [
+   "Draw a part-whole model. The whole is 14. One part is 9.",
+   "Start at 9. Jump to 14, 1 at a time. Count the jumps.",
+   "The jumps are the other part.",
+   "So 9 + 5 = 14. The missing number is 5."
+  ],
+  "why": "9 and 5 make 14. Check: 14 − 9 = 5.",
+  "say": [
+   "The whole is 14.",
+   "One part is 9.",
+   "9 and 5 make 14."
+  ],
+  "answer": "9 + 5 = 14. The missing number is 5.",
+  "keep": [0, {"k": "line", "lo": 8, "hi": 15, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"], [13, 14, "5"]], "pts": [[9, "start", "r"]]}, [{"k": "gk", "p": [["pw", "14", ["9", "?"]]]}, {"k": "eq", "rows": ["9 + ? = 14"]}], [{"k": "gk", "p": [["pw", "14", ["9", "5"]]]}, {"k": "eq", "rows": ["9 + 5 = 14"]}]]
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 56 or 65.",
+  "steps": [
+   "Compare the tens: 5 and 6.",
+   "5 is less than 6.",
+   "So 65 is greater. Circle 65."
+  ],
+  "why": "The first different column decides: 6 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "65 is greater."
+  ],
+  "answer": "65 is the greater number."
+ },
+ "ido-2": {
+  "goal": "We find: how many crayons Ali has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6, 5 and 4.",
+   "Draw a Put together bar. The parts are 6, 5 and 4. The whole is the ? box.",
+   "Add the parts: 6 + 5 + 4.",
+   "Look for 2 parts that make 10. Add them first.",
+   "So 6 + 4 = 10. 10 + 5 = 15. Ali has 15 crayons."
+  ],
+  "why": "The whole is missing. We add the parts.",
+  "say": [
+   "Find 2 parts that make 10.",
+   "6 + 4 = 10.",
+   "10 + 5 = 15."
+  ],
+  "answer": "Ali has 15 crayons. 6 + 5 + 4 = 15",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [5, "5", "b"], [4, "4", "g"]], "top": "?"}]}, {"k": "cards", "items": ["6 + 5", "6 + 4", "5 + 4"], "w": 3, "now": [1]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [5, "5", "b"], [4, "4", "g"]], "top": "15"}]}, {"k": "eq", "rows": ["6 + 4 = 10", "10 + 5 = 15"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many crayons Ali has.", "k", 26]}, {"k": "story", "nums": ["6", "5", "4"], "q": "Find how many crayons Ali has."}, {"k": "bar", "rows": [{"parts": [[6, "6", "r"], [5, "5", "b"], [4, "4", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [5, "5", "b"], [4, "4", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 5 + 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [5, "5", "b"], [4, "4", "g"]], "top": "?"}]}, {"k": "cards", "items": ["6 + 5", "6 + 4", "5 + 4"], "w": 3}], [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [5, "5", "b"], [4, "4", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 5 + 4 = ?"]}]],
+  "makePics": [{"k": "bar", "rows": [{"lab": "red 6", "n": [6, 1, "", "r"]}, {"lab": "blue 5", "n": [5, 1, "", "b"]}, {"lab": "green 4", "n": [4, 1, "", "g"]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 5 + 4 = ?"]}]]
+ },
+ "wedo-2": {
+  "goal": "We find: how many things Sara has in all.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 3, 5 and 7.",
+   "Draw a Put together bar. The parts are 3, 5 and 7. The whole is the ? box.",
+   "Add the parts: 3 + 5 + 7.",
+   "Look for 2 parts that make 10. Add them first.",
+   "So 3 + 7 = 10. 10 + 5 = 15. Sara has 15 in all."
+  ],
+  "why": "The whole is missing. We add the parts.",
+  "say": [
+   "Find 2 parts that make 10.",
+   "3 + 7 = 10.",
+   "10 + 5 = 15."
+  ],
+  "answer": "Sara has 15 in all. 3 + 5 + 7 = 15",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [7, "7", "g"]], "top": "?"}]}, {"k": "cards", "items": ["3 + 5", "3 + 7", "5 + 7"], "w": 3, "now": [1]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [7, "7", "g"]], "top": "15"}]}, {"k": "eq", "rows": ["3 + 7 = 10", "10 + 5 = 15"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many things Sara has in all.", "k", 26]}, {"k": "story", "nums": ["3", "5", "7"], "q": "Find how many things Sara has in all."}, {"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [7, "7", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [7, "7", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["3 + 5 + 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [7, "7", "g"]], "top": "?"}]}, {"k": "cards", "items": ["3 + 5", "3 + 7", "5 + 7"], "w": 3}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [5, "5", "b"], [7, "7", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["3 + 5 + 7 = ?"]}]]
+ },
+ "youdo-5": {
+  "goal": "We find: how many crayons Ali has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6, 6 and 5.",
+   "Draw a Put together bar. The parts are 6, 6 and 5. The whole is the ? box.",
+   "Add the parts: 6 + 6 + 5.",
+   "Look for a double. Add it first.",
+   "So 6 + 6 = 12. 12 + 5 = 17. Ali has 17 crayons."
+  ],
+  "why": "The whole is missing. We add the parts.",
+  "say": [
+   "Find the double.",
+   "6 + 6 = 12.",
+   "12 + 5 = 17."
+  ],
+  "answer": "Ali has 17 crayons. 6 + 6 + 5 = 17",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [6, "6", "b"], [5, "5", "g"]], "top": "?"}]}, {"k": "cards", "items": ["6 + 6", "6 + 5"], "w": 2, "now": [0]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [6, "6", "b"], [5, "5", "g"]], "top": "17"}]}, {"k": "eq", "rows": ["6 + 6 = 12", "12 + 5 = 17"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many crayons Ali has.", "k", 26]}, {"k": "story", "nums": ["6", "6", "5"], "q": "Find how many crayons Ali has."}, {"k": "bar", "rows": [{"parts": [[6, "6", "r"], [6, "6", "b"], [5, "5", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [6, "6", "b"], [5, "5", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 6 + 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [6, "6", "b"], [5, "5", "g"]], "top": "?"}]}, {"k": "cards", "items": ["6 + 6", "6 + 5"], "w": 2}], [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [6, "6", "b"], [5, "5", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 6 + 5 = ?"]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: 7 + 6 + 3.",
+  "steps": [
+   "7 and 3 make 10. Add them first.",
+   "Start on 7 on the number track. Jump 3 to 10.",
+   "Then jump 6 more from 10.",
+   "So 10 + 6 = 16. 7 + 6 + 3 = 16."
+  ],
+  "why": "We can add in any order. We make 10 first. Then we add 6 to 10.",
+  "say": [
+   "7 and 3 make 10.",
+   "Then add 6.",
+   "10 + 6 = 16."
+  ],
+  "answer": "7 + 6 + 3 = 16."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 + 5 + 8.",
+  "steps": [
+   "8 and 2 make 10. Add them first.",
+   "Start on 8 on the number track. Jump 2 to 10.",
+   "Then jump 5 more from 10.",
+   "So 10 + 5 = 15. 2 + 5 + 8 = 15."
+  ],
+  "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
+  "say": [
+   "8 and 2 make 10.",
+   "Then add 5.",
+   "10 + 5 = 15."
+  ],
+  "answer": "2 + 5 + 8 = 15."
+ },
+ "youdo-1": {
+  "goal": "We find: 9 + 2 + 1.",
+  "steps": [
+   "9 and 1 make 10. Add them first.",
+   "Start on 9 on the number track. Jump 1 to 10.",
+   "Then jump 2 more from 10.",
+   "So 10 + 2 = 12. 9 + 2 + 1 = 12."
+  ],
+  "why": "We can add in any order. We make 10 first. Then we add 2 to 10.",
+  "say": [
+   "9 and 1 make 10.",
+   "Then add 2.",
+   "10 + 2 = 12."
+  ],
+  "answer": "9 + 2 + 1 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: 6 + 4 + 7.",
+  "steps": [
+   "6 and 4 make 10. Add them first.",
+   "Start on 6 on the number track. Jump 4 to 10. 6 + 4 = 10.",
+   "Then jump 7 more from 10.",
+   "So 10 + 7 = 17. 6 + 4 + 7 = 17."
+  ],
+  "why": "We can add in any order. We make 10 first. Then we add 7 to 10.",
+  "say": [
+   "6 and 4 make 10.",
+   "Then add 7.",
+   "10 + 7 = 17."
+  ],
+  "answer": "6 + 4 + 7 = 17."
+ },
+ "youdo-3": {
+  "goal": "We find: 9 + 2 + 3.",
+  "steps": [
+   "No 2 numbers make 10. Start on 9 on the number track.",
+   "Make 2 jumps of 1. 9 + 2 = 11.",
+   "Start on 11. Make 3 jumps of 1. Say each number.",
+   "So 11 + 3 = 14. 9 + 2 + 3 = 14."
+  ],
+  "why": "No 2 numbers make 10. We add 2 numbers first, then count on the last one.",
+  "say": [
+   "Add 9 + 2 first.",
+   "9 + 2 = 11.",
+   "Then count on 3."
+  ],
+  "answer": "9 + 2 + 3 = 14."
+ },
+ "ido-1": {
+  "goal": "We find: 1 + 5 + 9 and 9 + 1 + 5.",
+  "steps": [
+   "5 + 9 + 1 = 15.",
+   "1 + 5 + 9 has the same 3 numbers. The total is the same.",
+   "Check: 9 + 1 = 10, and 10 + 5 = 15.",
+   "So 1 + 5 + 9 = 15 and 9 + 1 + 5 = 15."
+  ],
+  "why": "A new order does not add or take away any.",
+  "say": [
+   "Same numbers, new order.",
+   "The total stays the same.",
+   "9 + 1 = 10. 10 + 5 = 15."
+  ],
+  "answer": "Both totals are 15."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 4 + 3 + 6 = 6 + 3 + 4 true or false?",
+  "steps": [
+   "Left side: 4 + 6 = 10, and 10 + 3 = 13.",
+   "Right side: 6 + 4 = 10, and 10 + 3 = 13.",
+   "13 and 13 are the same.",
+   "So circle True."
+  ],
+  "why": "The same numbers in a new order have the same total.",
+  "say": [
+   "Same numbers, new order.",
+   "Both sides are 13.",
+   "It is True."
+  ],
+  "answer": "True. Both sides are 13."
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "5 + 5 = 10, and 10 + 8 = 18.",
+   "8 + 10 = 18. Both sides are 18. True.",
+   "3 + 7 = 10, and 10 + 4 = 14.",
+   "14 is not 15. False.",
+   "So 5 + 8 + 5 = 8 + 10 is true. 3 + 7 + 4 = 15 is false."
+  ],
+  "why": "The = sign means both sides are the same amount.",
+  "say": [
+   "Make 10 first.",
+   "18 and 18: True.",
+   "14 is not 15: False."
+  ],
+  "answer": "The first is true. The second is false, because 3 + 7 + 4 = 14.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "5 + 8 + 5 = 8 + 10", 36], ["opt", [["True", "now"], "False"], {"per": 4}], ["eq", "3 + 7 + 4 = 14, not 15", 36], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]
+ },
+ "pre-2": {
+  "goal": "We decide: which 2 numbers make 10?",
+  "steps": [
+   "Try 4 and 5. 4 + 5 = 9. It is not 10.",
+   "Try 5 and 6. 5 + 6 = 11. It is not 10.",
+   "Try 4 and 6.",
+   "So 4 + 6 = 10. Circle 4 and 6."
+  ],
+  "why": "4 on a ten frame leaves 6 empty squares.",
+  "say": [
+   "4 needs 6 to make 10.",
+   "4 and 6 make 10."
+  ],
+  "answer": "4 and 6 make 10.",
+  "pic": {
+   "fp": "1cbk4zn",
+   "see": [
+    ["Take the 4. Draw 4 dots on a ten frame.", [{"k": "own", "marks": [["ring", 3, 3, 72, 72]], "h": 150}, {"k": "gk", "p": [["tf", 4, 0]]}]],
+    ["Try 5 more. Is the frame full?", [{"k": "own", "marks": [["ring", 3, 3, 72, 72], ["ring", 91, 3, 72, 72]], "h": 150}, {"k": "gk", "p": [["tf", 4, 5]]}]],
+    ["So find the number that fills the frame. Circle 2 numbers.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["tf", 4, 0, {"e": 1}]]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the total of 5, 9 and 1.",
+  "steps": [
+   "Look for 2 numbers that make 10: 9 and 1.",
+   "9 + 1 = 10.",
+   "Now add the 5 to the 10.",
+   "So 10 + 5 = 15. 5 + 9 + 1 = 15."
+  ],
+  "why": "We can add in any order. Making 10 first is easy.",
+  "say": [
+   "9 and 1 make 10.",
+   "10 + 5 = 15.",
+   "The total is 15."
+  ],
+  "answer": "9 + 1 = 10, 10 + 5 = 15, and 5 + 9 + 1 = 15.",
+  "pic": {
+   "fp": "gi1tnu",
+   "make": [
+    ["Make 3 groups: 5, 9 and 1.", {"k": "gk", "p": [["col", ["cu", [[5, "r"]], {"per": 11}], ["cu", [[9, "b"]], {"per": 11}], ["cu", [[1, "y"]], {"per": 11}]]]}],
+    ["Move the 1 next to the 9. The row is full.", {"k": "gk", "p": [["col", ["cu", [[5, "r"]], {"per": 10}], ["cu", [[9, "b"], [1, "y"]], {"per": 10}]]]}],
+    ["Put the 5 under the full row. Count on from 10.", {"k": "gk", "p": [["col", ["cu", [[9, "b"], [1, "y"]], {"per": 10}], ["cu", [[5, "r"]], {"per": 10}]]]}]
+   ],
+   "see": [
+    ["Count each group: 5, 9 and 1.", {"k": "own", "marks": [["ring", 0, 0, 192, 41], ["ring", 224, 0, 192, 78], ["ring", 448, 0, 40, 41]], "crop": [-6, -6, 500, 92]}],
+    ["Which 2 groups make 10? Loop 9 and 1.", {"k": "own", "marks": [["ring", 224, 0, 263, 78]], "crop": [-6, -6, 500, 92]}],
+    ["Draw 9 and 1 in one row. It is full.", [{"k": "own", "marks": [["ring", 224, 0, 263, 78]], "crop": [-6, -6, 500, 92], "h": 120}, {"k": "gk", "p": [["cu", [[9, "b"], [1, "y"]], {"per": 10}]]}]],
+    ["Jump 5 more on a number line from 10.", [{"k": "own", "marks": [["ring", 0, 0, 192, 41]], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 9, "9"], [9, 10, "1"], [10, 15, "5"]], "lab": [0, 9, 10], "ask": [15]}]],
+    ["So write the 3 answers.", [{"k": "own", "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "eq", "rows": ["9 + 1 = ?", "10 + 5 = ?", "5 + 9 + 1 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the total of 4, 8 and 2.",
+  "steps": [
+   "Count the groups: 4, 8 and 2.",
+   "8 and 2 make 10.",
+   "Now add the 4 to the 10.",
+   "So 10 + 4 = 14. 4 + 8 + 2 = 14."
+  ],
+  "why": "We can add in any order. Making 10 first is easy.",
+  "say": [
+   "8 and 2 make 10.",
+   "10 + 4 = 14.",
+   "The total is 14."
+  ],
+  "answer": "4 + 8 + 2 = 14.",
+  "pic": {
+   "fp": "bqakp7",
+   "make": [
+    ["Make 3 groups: 4, 8 and 2.", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[8, "b"]], {"per": 11}], ["cu", [[2, "y"]], {"per": 11}]]]}],
+    ["Move the 2 next to the 8. The row is full.", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 10}], ["cu", [[8, "b"], [2, "y"]], {"per": 10}]]]}],
+    ["Put the 4 under the full row. Count on from 10.", {"k": "gk", "p": [["col", ["cu", [[8, "b"], [2, "y"]], {"per": 10}], ["cu", [[4, "r"]], {"per": 10}]]]}]
+   ],
+   "see": [
+    ["Count each group: 4, 8 and 2.", {"k": "own", "marks": [["ring", 0, 0, 154, 41], ["ring", 186, 0, 192, 78], ["ring", 410, 0, 78, 41]], "crop": [-6, -6, 500, 92]}],
+    ["Which 2 groups make 10? Loop 8 and 2.", {"k": "own", "marks": [["ring", 186, 0, 301, 78]], "crop": [-6, -6, 500, 92]}],
+    ["Draw 8 and 2 in one row. It is full.", [{"k": "own", "marks": [["ring", 186, 0, 301, 78]], "crop": [-6, -6, 500, 92], "h": 120}, {"k": "gk", "p": [["cu", [[8, "b"], [2, "y"]], {"per": 10}]]}]],
+    ["Jump 4 more on a number line from 10.", [{"k": "own", "marks": [["ring", 0, 0, 154, 41]], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 8, "8"], [8, 10, "2"], [10, 14, "4"]], "lab": [0, 8, 10], "ask": [14]}]],
+    ["So write the 3 numbers. Then write the total.", [{"k": "own", "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "eq", "rows": ["_ + _ + _ = ?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 0, 0, 154, 41], ["ring", 186, 0, 192, 78], ["ring", 410, 0, 78, 41]], "crop": [-6, -6, 500, 92]},
+    {"k": "own", "marks": [["ring", 186, 0, 301, 78]], "crop": [-6, -6, 500, 92]},
+    [{"k": "own", "marks": [["ring", 0, 0, 154, 41]], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 8, "8"], [8, 10, "2"], [10, 14, "4"]], "lab": [0, 8, 10], "ask": [14]}],
+    [{"k": "own", "marks": [], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 8, "8"], [8, 10, "2"], [10, 14, "4"]], "lab": [0, 8, 10], "pts": [[14, "14", "b"]]}, {"k": "gk", "p": [["eq", "4 + 8 + 2 = {b:14}", 34]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 3 cards that make 15.",
+  "steps": [
+   "Look for 2 cards that make 10: 9 and 1.",
+   "15 is 10 and some more.",
+   "Try 4: 10 + 4 = 14. It is too small.",
+   "So use 5: 10 + 5 = 15. 9 + 1 + 5 = 15."
+  ],
+  "why": "Make 10 first. Then find what makes 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "10 and 5 make 15.",
+   "9 + 1 + 5 = 15."
+  ],
+  "answer": "9 + 1 + 5 = 15.",
+  "pic": {
+   "fp": "6y36jb",
+   "make": [
+    ["Put out the 4 cards: 9, 1, 5 and 4.", {"k": "cards", "items": ["9", "1", "5", "4"]}],
+    ["Take 9 counters and 1 counter. They fill a row of 10.", {"k": "gk", "p": [["cu", [[9, "r"], [1, "b"]], {"per": 10}]]}],
+    ["We need 15. Put empty rings from 10 to 15.", {"k": "gk", "p": [["col", ["cu", [[9, "r"], [1, "b"]], {"per": 10}], ["cu", [[5, "e"]], {"per": 10}]]]}],
+    ["Count the empty rings. Find the card with that number.", [{"k": "cards", "items": ["5", "4"]}, {"k": "gk", "p": [["col", ["cu", [[9, "r"], [1, "b"]], {"per": 10}], ["cu", [[5, "e"]], {"per": 10}]]]}]]
+   ],
+   "see": [
+    ["Read the 4 cards. Look for 2 cards that make 10.", {"k": "own"}],
+    ["9 and 1 make 10. Loop them.", {"k": "own", "marks": [["ring", 1, 1, 164, 76]]}],
+    ["Draw a bar for 15. Draw 9 and 1 under it.", [{"k": "own", "marks": [["ring", 1, 1, 164, 76]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [5, "?", "w", "d"]]}]}]],
+    ["Try the 4. Is the bar long enough?", [{"k": "own", "marks": [["ring", 1, 1, 164, 76], ["ring", 266, 2, 74, 74]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [4, "4", "p"]]}]}]],
+    ["So find the card that fits. Write the number sentence.", [{"k": "own", "marks": [["ring", 178, 2, 74, 74], ["ring", 266, 2, 74, 74]], "h": 150}, {"k": "eq", "rows": ["9 + 1 + ? = 15"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 1, 1, 164, 76]]},
+    [{"k": "own", "marks": [["ring", 1, 1, 164, 76]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [5, "?", "w", "d"]]}]}],
+    [{"k": "own", "marks": [["ring", 1, 1, 164, 76], ["ring", 266, 2, 74, 74]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [4, "4", "p"]]}]}],
+    [{"k": "own", "marks": [["ring", 1, 1, 164, 76], ["ring", 178, 2, 74, 74]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [5, "5", "b"]]}]}, {"k": "gk", "p": [["eq", "9 + 1 + {b:5} = 15", 34]]}]
+   ]
+  },
+  "note": "The 3 numbers can be in any order. 9, 1 and 5 are the only 3 cards that make 15."
+ }
+}

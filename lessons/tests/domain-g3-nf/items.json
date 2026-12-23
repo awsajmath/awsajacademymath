@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G3.NF",
  "name": "Number and Operations: Fractions",
  "grade": "G3",
@@ -25,13 +25,13 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
      "id": "G2_Understand_the_denominators_of_unit_fractions",
      "title": "Understand the denominators of unit fractions",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "3.NF.A.1"
      ],
@@ -43,37 +43,9 @@
      ]
     },
     {
-     "id": "G3_Properties_of_multiplication",
-     "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W15",
-     "codes": [
-      "3.OA.B.5"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G3_Two_step_word_problems_with_the_four_operations",
-     "title": "Two-step word problems with the four operations",
-     "week": "W15",
-     "codes": [
-      "3.OA.D.8"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G3_Understand_the_numerators_of_non_unit_fractions",
      "title": "Understand the numerators of non-unit fractions",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -88,7 +60,7 @@
     {
      "id": "G3_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "3.NF.A.1"
      ],
@@ -98,23 +70,25 @@
      ]
     },
     {
-     "id": "G3_Fractions_on_a_number_line",
-     "title": "Fractions on a number line",
-     "week": "W16",
+     "id": "G3_Properties_of_multiplication",
+     "title": "Properties of multiplication: commutative, identity and distributive",
+     "week": "W17",
      "codes": [
-      "3.NF.A.2"
+      "3.OA.B.5"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
-      "S"
+      "S",
+      "P",
+      "E"
      ]
     },
     {
-     "id": "G2_Compare_and_order_unit_fractions",
-     "title": "Compare and order unit fractions",
+     "id": "G3_Fractions_on_a_number_line",
+     "title": "Fractions on a number line",
      "week": "W17",
      "codes": [
-      "3.NF.A.3.D"
+      "3.NF.A.2"
      ],
      "tested": true,
      "pacings": [
@@ -134,6 +108,32 @@
       "S",
       "P",
       "E"
+     ]
+    },
+    {
+     "id": "G3_Two_step_word_problems_with_the_four_operations",
+     "title": "Two-step word problems with the four operations",
+     "week": "W17",
+     "codes": [
+      "3.OA.D.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Compare_and_order_unit_fractions",
+     "title": "Compare and order unit fractions",
+     "week": "W17",
+     "codes": [
+      "3.NF.A.3.D"
+     ],
+     "tested": true,
+     "pacings": [
+      "S"
      ]
     },
     {
@@ -208,7 +208,7 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.NF Domain pre 4",
+      "where": "DOMAIN.G3.NF Domain pre 5",
       "rule": "alignment",
       "msg": "G2_Compare_and_order_unit_fractions is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
      },
@@ -256,7 +256,7 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.NF Domain post 4",
+      "where": "DOMAIN.G3.NF Domain post 5",
       "rule": "alignment",
       "msg": "G2_Compare_and_order_unit_fractions is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
      },
@@ -288,19 +288,19 @@
       "level": "WARN",
       "where": "DOMAIN.G3.NF Domain",
       "rule": "sampled",
-      "msg": "\"Understand the denominators of unit fractions\" (G2_Understand_the_denominators_of_unit_fractions, W15) has no item: the exam samples the lessons"
+      "msg": "\"Understand the denominators of unit fractions\" (G2_Understand_the_denominators_of_unit_fractions, W16) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.NF Domain",
       "rule": "sampled",
-      "msg": "\"Properties of multiplication: commutative, identity and distributive\" (G3_Properties_of_multiplication, W15) has no problem that makes an assessment item"
+      "msg": "\"Properties of multiplication: commutative, identity and distributive\" (G3_Properties_of_multiplication, W17) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.NF Domain",
       "rule": "sampled",
-      "msg": "\"Two-step word problems with the four operations\" (G3_Two_step_word_problems_with_the_four_operations, W15) has no problem that makes an assessment item"
+      "msg": "\"Two-step word problems with the four operations\" (G3_Two_step_word_problems_with_the_four_operations, W17) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
@@ -312,7 +312,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g3-nf/domain-pre.pdf",
      "key": "domain-g3-nf/domain-pre-key.pdf",
      "pages": 3,
@@ -349,7 +349,7 @@
         "id": "G3_Understand_the_numerators_of_non_unit_fractions",
         "title": "Understand the numerators of non-unit fractions",
         "url": "/lessons/g3-understand-the-numerators-of-non-unit-fractions/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "BAR",
         "slug": "g3-understand-the-numerators-of-non-unit-fractions"
@@ -367,7 +367,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -380,13 +380,14 @@
        "review": false,
        "ccss_label": "3.NF.A.1",
        "prompt": "How many equal parts make 1 whole? Write each part.",
-       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
+       "form_prompt": "How many equal parts make 1 whole? Write each part as a fraction. (a) ___ parts. Each part is (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6; 1/6",
        "accept": [
-        "6 equal"
+        "6; 1/6",
+        "6, 1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -402,7 +403,7 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "BAR",
         "slug": "g3-understand-the-whole"
@@ -415,7 +416,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -428,13 +429,14 @@
        "review": false,
        "ccss_label": "3.NF.A.2",
        "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
+       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are (a) ___ equal intervals. Each interval is (b) ___ (type a fraction with a /). Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4 equal intervals",
+       "answer": "4; 1/4",
        "accept": [
-        "4 equal intervals"
+        "4; 1/4",
+        "4, 1/4"
        ],
        "paper_answer": "4 equal intervals",
        "answer_full": "4 equal intervals. Each interval is 1/4.",
@@ -450,7 +452,7 @@
         "id": "G3_Fractions_on_a_number_line",
         "title": "Fractions on a number line",
         "url": "/lessons/g3-fractions-on-a-number-line/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "NL",
         "slug": "g3-fractions-on-a-number-line"
@@ -465,64 +467,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
       {
        "id": "DOMAIN_G3_NF-domain-pre-4",
        "n": 4,
-       "ccss": [
-        "3.NF.A.3.D"
-       ],
-       "review": false,
-       "ccss_label": "3.NF.A.3.D",
-       "prompt": "Use the bars. Write < or >.",
-       "form_prompt": "Use the bars. Write < or >.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": ">",
-       "accept": [
-        ">"
-       ],
-       "paper_answer": "1/2 > 1/4",
-       "answer_full": "1/2 > 1/4",
-       "points": 1,
-       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-pre-4.png",
-       "source_lesson": {
-        "id": "G2_Compare_and_order_unit_fractions",
-        "title": "Compare and order unit fractions",
-        "url": "/lessons/g2-compare-and-order-unit-fractions/",
-        "week": "W17",
-        "problem": "You Do 1",
-        "helper": "pair",
-        "slug": "g2-compare-and-order-unit-fractions"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "6": "4"
-       },
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W15-W19"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G3_NF-domain-pre-5",
-       "n": 5,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.D"
@@ -547,7 +498,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-pre-5.png",
+       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-pre-4.png",
        "source_lesson": {
         "id": "G3_Compare_and_order_non_unit_fractions",
         "title": "Compare and order non-unit fractions",
@@ -571,7 +522,58 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NF-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NF.A.3.D"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.D",
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "1/2 > 1/4",
+       "answer_full": "1/2 > 1/4",
+       "points": 1,
+       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Compare_and_order_unit_fractions",
+        "title": "Compare and order unit fractions",
+        "url": "/lessons/g2-compare-and-order-unit-fractions/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pair",
+        "slug": "g2-compare-and-order-unit-fractions"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "6": "4"
+       },
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -587,11 +589,11 @@
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -622,7 +624,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -635,12 +637,13 @@
        "review": false,
        "ccss_label": "3.NF.A.3.B",
        "prompt": "Split each quarter into 2 equal parts. Complete.",
-       "form_prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form_prompt": "Split each quarter into 2 equal parts. Complete. 1/4 = ___/8",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "number",
        "choices": [],
-       "answer": "2/8",
+       "answer": "2",
        "accept": [
+        "2",
         "2/8"
        ],
        "paper_answer": "2/8",
@@ -672,7 +675,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -723,15 +726,15 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       }
      ],
-     "week": "W15"
+     "week": "W19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g3-nf/domain-post.pdf",
      "key": "domain-g3-nf/domain-post-key.pdf",
      "pages": 3,
@@ -768,7 +771,7 @@
         "id": "G3_Understand_the_numerators_of_non_unit_fractions",
         "title": "Understand the numerators of non-unit fractions",
         "url": "/lessons/g3-understand-the-numerators-of-non-unit-fractions/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "BAR",
         "slug": "g3-understand-the-numerators-of-non-unit-fractions"
@@ -786,7 +789,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -798,22 +801,23 @@
        ],
        "review": false,
        "ccss_label": "3.NF.A.1",
-       "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "How many equal parts make 1 whole? Write 1 part as a fraction.",
+       "form_prompt": "How many equal parts make 1 whole? (a) ___ parts. Write 1 part as a fraction: (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "3; 1/3",
        "accept": [
-        "1"
+        "3; 1/3",
+        "3, 1/3"
        ],
-       "paper_answer": "1",
-       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
+       "paper_answer": "3; 1/3",
+       "answer_full": "3 equal parts. Each part is 1/3.",
        "points": 1,
-       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many equal parts make 1 whole? Write 1 part as a fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many equal parts make 1 whole? Write 1 part as a fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5/8 + ___ / = 1",
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-post-2.png",
@@ -821,12 +825,12 @@
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W16",
-        "problem": "You Do 4",
+        "week": "W17",
+        "problem": "You Do 1",
         "helper": "BAR",
         "slug": "g3-understand-the-whole"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {},
        "pacings": [
         "S"
@@ -834,7 +838,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -847,13 +851,14 @@
        "review": false,
        "ccss_label": "3.NF.A.2",
        "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
+       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are (a) ___ equal intervals. Each interval is (b) ___ (type a fraction with a /). Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8 equal intervals",
+       "answer": "8; 1/8",
        "accept": [
-        "8 equal intervals"
+        "8; 1/8",
+        "8, 1/8"
        ],
        "paper_answer": "8 equal intervals",
        "answer_full": "8 equal intervals. Each interval is 1/8.",
@@ -869,7 +874,7 @@
         "id": "G3_Fractions_on_a_number_line",
         "title": "Fractions on a number line",
         "url": "/lessons/g3-fractions-on-a-number-line/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "NL",
         "slug": "g3-fractions-on-a-number-line"
@@ -884,64 +889,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
       {
        "id": "DOMAIN_G3_NF-domain-post-4",
        "n": 4,
-       "ccss": [
-        "3.NF.A.3.D"
-       ],
-       "review": false,
-       "ccss_label": "3.NF.A.3.D",
-       "prompt": "Use the bars. Write < or >.",
-       "form_prompt": "Use the bars. Write < or >.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": ">",
-       "accept": [
-        ">"
-       ],
-       "paper_answer": "1/4 > 1/8",
-       "answer_full": "1/4 > 1/8",
-       "points": 1,
-       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-post-4.png",
-       "source_lesson": {
-        "id": "G2_Compare_and_order_unit_fractions",
-        "title": "Compare and order unit fractions",
-        "url": "/lessons/g2-compare-and-order-unit-fractions/",
-        "week": "W17",
-        "problem": "You Do 1",
-        "helper": "pair",
-        "slug": "g2-compare-and-order-unit-fractions"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "6": "8"
-       },
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W15-W19"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G3_NF-domain-post-5",
-       "n": 5,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.D"
@@ -966,7 +920,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-post-5.png",
+       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-post-4.png",
        "source_lesson": {
         "id": "G3_Compare_and_order_non_unit_fractions",
         "title": "Compare and order non-unit fractions",
@@ -989,7 +943,58 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NF-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NF.A.3.D"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.D",
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "1/4 > 1/8",
+       "answer_full": "1/4 > 1/8",
+       "points": 1,
+       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-post-5.png",
+       "source_lesson": {
+        "id": "G2_Compare_and_order_unit_fractions",
+        "title": "Compare and order unit fractions",
+        "url": "/lessons/g2-compare-and-order-unit-fractions/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pair",
+        "slug": "g2-compare-and-order-unit-fractions"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "6": "8"
+       },
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -1040,7 +1045,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -1094,7 +1099,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       },
@@ -1108,14 +1113,15 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Split each quarter into 2 equal parts. Complete.",
-       "form_prompt": "Split each quarter into 2 equal parts. Complete.",
+       "form_prompt": "Split each quarter into 2 equal parts. Complete. 4 3/4 = 4 ___/8",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "Each quarter splits into 2 eighths",
+       "answer": "6",
        "accept": [
-        "Each quarter splits into 2 eighths",
-        "each quarter splits into 2 eighths"
+        "6",
+        "6/8",
+        "4 6/8"
        ],
        "paper_answer": "Each quarter splits into 2 eighths",
        "answer_full": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8",
@@ -1146,7 +1152,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W15-W19"
+         "weeks": "W16-W19"
         }
        ]
       }
@@ -1162,10 +1168,10 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W15-W19"
+   "weeks": "W16-W19"
   }
  ],
- "pre_week": "W15",
+ "pre_week": "W16",
  "post_week": "W19",
  "standards_taught": [
   "3.NF.A.1",

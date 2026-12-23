@@ -1,0 +1,418 @@
+{
+ "warm-3": {
+  "goal": "We find: how long from 3:35 to 4:10.",
+  "steps": [
+   "Jump to 4:00: 25 minutes.",
+   "Jump to 4:10: 10 minutes.",
+   "Add the jumps: 25 + 10 = 35 minutes.",
+   "So from 3:35 to 4:10 is 35 minutes."
+  ],
+  "why": "The jumps 25 minutes + 10 minutes make 35 minutes.",
+  "say": [
+   "Start at 3:35.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 3:35 to 4:10 is 35 minutes."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
+ },
+ "exit-0": {
+  "goal": "We find: the whole angle made by 45° and 25°.",
+  "steps": [
+   "45° and 25° make the whole angle.",
+   "The parts do not overlap. Add them: 45° + 25°.",
+   "So 45° + 25° = 70°. The whole angle is 70°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "45° + 25° = 70°.",
+   "The whole is 70°."
+  ],
+  "answer": "The whole angle is 70°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [-1, -1, [{"k": "own", "h": 330, "marks": [["fill", 213, 84, 40, 40, "w"], ["t", 250, 105, "70°", "b", 48]]}, {"k": "gk", "p": [["eq", "45° + 25° = {b:70°}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "30° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Take 30° from 90°.",
+   "So 90° − 30° = 60°. The missing angle is 60°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 30° = 60°."
+  ],
+  "answer": "The missing angle is 60°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 84, 108, 38, 46], ["ring", 120, 184, 78, 44]]}, {"k": "own", "marks": [["ring", 162, 50, 88, 46]]}, {"k": "own", "marks": [["ring", 162, 50, 88, 46], ["ring", 120, 184, 78, 44]]}, {"k": "own", "marks": [["fill", 84, 108, 38, 46, "w"], ["t", 102, 133, "60°", "b", 50]]}]
+ },
+ "ido-0": {
+  "goal": "We find: the whole angle made by 30° and 45°.",
+  "steps": [
+   "30° and 45° make the whole angle.",
+   "The parts do not overlap. Add them: 30° + 45°.",
+   "So 30° + 45° = 75°. The whole angle is 75°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "30° + 45° = 75°.",
+   "The whole is 75°."
+  ],
+  "answer": "The whole angle is 75°."
+ },
+ "ido-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "60° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Take 60° from 90°.",
+   "So 90° − 60° = 30°. The missing angle is 30°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 60° = 30°."
+  ],
+  "answer": "The missing angle is 30°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[60, "60°", "b"], [30, "?", "y"]]}, {"k": "eq", "rows": ["90° − 60° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[60, "60°", "b"], [30, "30°", "y"]]}, {"k": "eq", "rows": ["90° − 60° = 30°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[60, "60°", "b"], [30, "?", "y"]]}, {"k": "eq", "rows": ["90° − 60° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[60, "60°", "b"], [30, "?", "y"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]]
+ },
+ "ido-2": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "85° and the missing angle make the whole angle.",
+   "The whole angle is 120°.",
+   "Take 85° from 120°.",
+   "So 120° − 85° = 35°. The missing angle is 35°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 120°.",
+  "say": [
+   "The whole angle is 120°.",
+   "120° − 85° = 35°."
+  ],
+  "answer": "The missing angle is 35°.",
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[120, "120°", "y"]]}, {"k": "eq", "rows": ["the whole angle = 120°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[85, "85°", "b"], [35, "?", "y"]]}, {"k": "eq", "rows": ["120° − 85° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[85, "85°", "b"], [35, "?", "y"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]]
+ },
+ "wedo-0": {
+  "goal": "We find: the whole angle made by 50° and 40°.",
+  "steps": [
+   "50° and 40° make the whole angle.",
+   "The parts do not overlap. Add them: 50° + 40°.",
+   "So 50° + 40° = 90°. The whole angle is 90°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "50° + 40° = 90°.",
+   "The whole is 90°."
+  ],
+  "answer": "The whole angle is 90°."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "25° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Take 25° from 90°.",
+   "So 90° − 25° = 65°. The missing angle is 65°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 25° = 65°."
+  ],
+  "answer": "The missing angle is 65°."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "70° and the missing angle make the whole angle.",
+   "The whole angle is 140°.",
+   "Take 70° from 140°.",
+   "So 140° − 70° = 70°. The missing angle is 70°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 140°.",
+  "say": [
+   "The whole angle is 140°.",
+   "140° − 70° = 70°."
+  ],
+  "answer": "The missing angle is 70°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[140, "140°", "y"]]}, {"k": "eq", "rows": ["the whole angle = 140°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[70, "70°", "b"], [70, "?", "y"]]}, {"k": "eq", "rows": ["140° − 70° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[70, "70°", "b"], [70, "70°", "y"]]}, {"k": "eq", "rows": ["140° − 70° = 70°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[70, "70°", "b"], [70, "?", "y"]]}, {"k": "eq", "rows": ["140° − 70° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[70, "70°", "b"], [70, "?", "y"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]],
+  "makePics": [{"k": "angle", "parts": [[140, "140°", "y"]]}, {"k": "angle", "parts": [[70, "70°", "b"]]}, {"k": "angle", "parts": [[70, "70°", "b"], [70, "", "w"]]}, {"k": "angle", "parts": [[70, "70°", "b"], [70, "?", "y"]]}]
+ },
+ "youdo-0": {
+  "goal": "We find: the whole angle made by 20° and 60°.",
+  "steps": [
+   "20° and 60° make the whole angle.",
+   "The parts do not overlap. Add them: 20° + 60°.",
+   "So 20° + 60° = 80°. The whole angle is 80°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "20° + 60° = 80°.",
+   "The whole is 80°."
+  ],
+  "answer": "The whole angle is 80°."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "40° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Take 40° from 90°.",
+   "So 90° − 40° = 50°. The missing angle is 50°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 40° = 50°."
+  ],
+  "answer": "The missing angle is 50°."
+ },
+ "youdo-2": {
+  "goal": "We find: the whole angle made by 35° and 55°.",
+  "steps": [
+   "35° and 55° make the whole angle.",
+   "The parts do not overlap. Add them: 35° + 55°.",
+   "So 35° + 55° = 90°. The whole angle is 90°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "35° + 55° = 90°.",
+   "The whole is 90°."
+  ],
+  "answer": "The whole angle is 90°."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "90° and the missing angle make the whole angle.",
+   "The whole angle is 150°.",
+   "Take 90° from 150°.",
+   "So 150° − 90° = 60°. The missing angle is 60°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 150°.",
+  "say": [
+   "The whole angle is 150°.",
+   "150° − 90° = 60°."
+  ],
+  "answer": "The missing angle is 60°."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "The whole angle is 110°. One part is 45°.",
+   "Write the whole first. Then take away the part.",
+   "So 110° − 45° = 65°. The missing angle is 65°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 110°.",
+  "say": [
+   "The whole angle is 110°.",
+   "110° − 45° = 65°."
+  ],
+  "answer": "110° − 45° = 65°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"], [65, "?", "y"]]}, {"k": "eq", "rows": ["110° − 45° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"], [65, "65°", "y"]]}, {"k": "eq", "rows": ["110° − 45° = 65°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"], [65, "?", "y"]]}, {"k": "eq", "rows": ["110° − 45° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"], [65, "?", "y"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]],
+  "makePics": [{"k": "angle", "parts": [[110, "110°", "y"]]}, {"k": "angle", "parts": [[45, "45°", "b"]]}, {"k": "angle", "parts": [[45, "45°", "b"], [65, "", "w"]]}, {"k": "angle", "parts": [[45, "45°", "b"], [65, "?", "y"]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the whole angle.",
+  "steps": [
+   "30°, 30° and 30° make the whole angle.",
+   "The parts do not overlap. Add them: 30° + 30° + 30°.",
+   "So 30° + 30° + 30° = 90°. The whole angle is 90°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "30° + 30° + 30° = 90°.",
+   "The whole is 90°."
+  ],
+  "answer": "The whole angle is 90°."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "25°, 40° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Add the angles you know: 25° + 40° = 65°.",
+   "Take 65° from 90°.",
+   "So 90° − 65° = 25°. The missing angle is 25°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "25° + 40° = 65°.",
+   "90° − 65° = 25°."
+  ],
+  "answer": "The missing angle is 25°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "w"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = 65°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["90° − 65° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "25°", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["90° − 65° = 25°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "w"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = 65°", "90° − 65° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]]
+ },
+ "youdo-7": {
+  "goal": "We find: the total turn of the fan.",
+  "steps": [
+   "The fan turns 35°, then 40° more.",
+   "More turn means add.",
+   "Add: 35° + 40°.",
+   "So 35° + 40° = 75°. The total turn is 75°."
+  ],
+  "why": "The 2 turns sit side by side with no gap, so their sizes add.",
+  "say": [
+   "More turn means add.",
+   "35 + 40 = 75.",
+   "The fan turns 75°."
+  ],
+  "answer": "35° + 40° = 75°."
+ },
+ "warm-1": {
+  "goal": "We find: the missing numerator in 1/2 = ?/4.",
+  "steps": [
+   "Look at the denominators: 2 × 2 = 4.",
+   "Do the same to the numerator: 1 × 2 = 2.",
+   "So 1/2 = 2/4."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "2 × 2 = 4.",
+   "Multiply the top by 2 too.",
+   "1 half = 2 fourths."
+  ],
+  "answer": "1/2 = 2/4"
+ },
+ "pre-0": {
+  "goal": "We find: 90 − 35.",
+  "steps": [
+   "Write 90 over 35, ones under ones. Ones: 0 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 is now 8. 8 − 3 = 5.",
+   "So 90 − 35 = 55."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 8 − 3 = 5.",
+   "90 − 35 = 55."
+  ],
+  "answer": "90 − 35 = 55."
+ },
+ "warm-2": {
+  "goal": "We find: 456 + 278.",
+  "steps": [
+   "Write 456 and 278 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 7 + the exchanged 1 = 13. Write 3. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7. Write 7.",
+   "So 456 + 278 = 734."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "456 + 278 = 734."
+  ],
+  "answer": "456 + 278 = 734."
+ },
+ "pre-1": {
+  "goal": "We find: 45 + 30.",
+  "steps": [
+   "30 is 3 tens.",
+   "4 tens + 3 tens = 7 tens. The 5 ones stay.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "Adding tens changes the tens digit. The ones stay the same.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same."
+  ],
+  "answer": "45 + 30 = 75.",
+  "pic": {
+   "fp": "yjdp4m",
+   "see": [
+    ["Start at 45. 30 is 3 tens.", [{"k": "line", "lo": 40, "hi": 80, "step": 5, "lab": 5, "pts": [[45, ""]], "hide": [75], "ask": []}, {"k": "bar", "rows": [{"parts": [[10, "10"], [10, "10"], [10, "10"]], "top": "30"}]}]],
+    ["Make 3 jumps of 10. Say each number you land on.", {"k": "line", "lo": 40, "hi": 80, "step": 5, "lab": 5, "pts": [[45, ""]], "hide": [], "ask": [75], "jumps": [[45, 55, "+ 10"], [55, 65, "+ 10"], [65, 75, "+ 10"]]}],
+    ["So write the number where the last jump lands.", [{"k": "line", "lo": 40, "hi": 80, "step": 5, "lab": 5, "pts": [[45, ""]], "hide": [], "ask": [75], "jumps": [[45, 55, "+ 10"], [55, 65, "+ 10"], [65, 75, "+ 10"]]}, {"k": "eq", "rows": ["45 + 30 = ?"]}]]
+   ]
+  },
+  "fill": ["75", "75"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Dhiyab right that the missing angle is 125°?",
+  "steps": [
+   "The whole angle is 90°. One part is 35°.",
+   "Dhiyab added: 90 + 35 = 125. A part cannot be bigger than the whole.",
+   "To find a missing part, subtract.",
+   "So the answer is No. 90° − 35° = 55°."
+  ],
+  "why": "The 2 parts together make the whole angle.",
+  "say": [
+   "The whole is 90 degrees.",
+   "Take away the part, 35 degrees.",
+   "The missing part is 55 degrees."
+  ],
+  "answer": "No. The missing angle is 90° − 35° = 55°.",
+  "pic": {
+   "fp": "1tqrgty",
+   "make": [
+    ["Take a paper corner. The whole corner is 90°.", {"k": "angle", "parts": [[90, "90°", "y"]]}],
+    ["Put a 35° paper angle in the corner. Look at the part that is left.", {"k": "angle", "parts": [[35, "35°", "o"], [55, "?", "w"]]}],
+    ["Now put a 125° paper angle beside the corner. Dhiyab says 125°. Can it fit in the corner?", {"k": "angle", "angles": [{"parts": [[35, "35°", "o"], [55, "?", "w"]], "t": "the corner"}, {"parts": [[125, "125°", "g"]], "t": "Dhiyab"}]}]
+   ],
+   "see": [
+    ["Look at the whole angle: 90°. One part is 35°. The other part is missing.", {"k": "own", "marks": []}],
+    ["Draw a bar. The whole is 90. The parts are 35 and ?.", [{"k": "own", "h": 165, "marks": [["ring", 114, 176, 90, 50], ["ring", 74, 112, 46, 48]]}, {"k": "bar", "rows": [{"top": "90", "parts": [[35, "35", "o"], [55, "?", "w"]]}]}]],
+    ["Dhiyab did 90 + 35 = ?", [{"k": "own", "h": 165, "marks": [["ring", 114, 176, 90, 50]]}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[90, "90", "y"]]}, {"lab": "Dhiyab", "parts": [[90, "90", "y"], [35, "35", "o"]], "under": [[0, 1, "?"]]}]}]],
+    ["90 + 35 = 125. Look: this bar is longer than the whole, 90.", [{"k": "own", "h": 165, "marks": [["ring", 114, 176, 90, 50]]}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[90, "90", "y"]]}, {"lab": "Dhiyab", "parts": [[90, "90", "y"], [35, "35", "o"]], "under": [[0, 1, "125"]]}]}]],
+    ["So decide: can a part be 125°? Circle Yes or No for Dhiyab. Then find the missing part.", [{"k": "own", "h": 165, "marks": [["ring", 74, 112, 46, 48]]}, {"k": "bar", "rows": [{"top": "90", "parts": [[35, "35", "o"], [55, "?", "w"]]}]}]]
+   ]
+  },
+  "fill": ["55", "55"]
+ },
+ "pre-2": {
+  "goal": "We find: the right angle.",
+  "steps": [
+   "A right angle is a square corner, 90°.",
+   "A is smaller than a square corner.",
+   "C is bigger than a square corner.",
+   "So B is the right angle."
+  ],
+  "why": "A right angle is exactly a square corner.",
+  "say": [
+   "Look for a square corner.",
+   "The small square means 90°.",
+   "B is the right angle."
+  ],
+  "answer": "B is the right angle.",
+  "pic": {
+   "fp": "15c9erx",
+   "see": [
+    ["Look at angles A, B and C. A right angle is a square corner. It is 90°.", [{"k": "own"}, {"k": "gk", "p": [["ang", 90, {"r": 1}]]}]],
+    ["Put a paper corner on each angle. Does the angle fit the corner?", {"k": "own", "marks": [["path", "M10,96 L56.0,96.0 L56.0,50.0 L10.0,50.0 Z", "g"], ["path", "M170,96 L216.0,96.0 L216.0,50.0 L170.0,50.0 Z", "g"], ["path", "M384,96 L430.0,96.0 L430.0,50.0 L384.0,50.0 Z", "g"]]}],
+    ["So circle the angle that is the same as the paper corner.", {"k": "own", "marks": []}]
+   ]
+  }
+ }
+}

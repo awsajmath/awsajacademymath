@@ -241,6 +241,35 @@
     }
     return JSON.parse(new TextDecoder('utf-8').decode(bytes));
   }
+  // a lesson page's data on the live site (publish.py --stage + compress_lessons.py; the repo's pages stay plain):
+  // window.LESSON = __awz("<base64>") gives the first object, Object.assign(window.LESSON, __awz(1)) the second.
+  // Packed: the JSON's byte length (4 bytes), then raw deflate of a list of pieces: text, or [start, length] of earlier text.
+  var rest = null;
+  function unpack(b64) {
+    var s = atob(b64), b = new Uint8Array(s.length), i;
+    for (i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
+    var n = (b[0] | (b[1] << 8) | (b[2] << 16) | (b[3] << 24)) >>> 0, t = '';
+    JSON.parse(new TextDecoder('utf-8').decode(tinf_uncompress(b.subarray(4), new Uint8Array(n)))).forEach(function (p) {
+      t += typeof p === 'string' ? p : t.substr(p[0], p[1]); });
+    return JSON.parse(t);
+  }
+  window.__awz = function (z) {
+    if (z === 1) { var r = rest; rest = null; return r; }
+    var two = unpack(z); rest = two[1]; return two[0];
+  };
+  // the lesson data in another lesson page's text (packed or plain), or null: use this, not a pattern of your own
+  window.awsajLessonOf = function (html) {
+    html = String(html || '');
+    try {
+      var z = /<script>window\.LESSON = __awz\("([^"]*)"\);<\/script>/.exec(html);
+      if (z) { var two = unpack(z[1]); return Object.assign(two[0], two[1]); }
+    } catch (e) { return null; }
+    var o = null;
+    var a = /<script>window\.LESSON = (\{.*\});<\/script>/.exec(html), b = /<script>Object\.assign\(window\.LESSON, (\{.*\})\);<\/script>/.exec(html);
+    try { if (a) o = JSON.parse(a[1]); } catch (e) { }
+    try { if (b) o = Object.assign(o || {}, JSON.parse(b[1])); } catch (e) { }
+    return o;
+  };
   function load(url) {
     if (data[url]) return Promise.resolve(data[url]);
     if (!pending[url]) pending[url] = real.call(window, url).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
@@ -400,7 +429,9 @@
     const row = F.items.map((it, i) => it.fluency ? i : -1).filter(i => i >= 0);
     // Support keeps the Support pool (its pictures and number ranges)
     const src = /support/i.test(P.level || '') && (L.items_support || []).length ? L.items_support : L.items || [];
-    if (lv === base || !row.length || !src.length) return info;
+    // a Common Core ladder (build_nf_ccss.py: skill_info) swaps the row at the lesson's own level too: the papers were
+    // built from the old White Rose year plan (11s, 12s), the ladder is the new order (20 Dec)
+    if ((lv === base && !ladder.skill_info) || !row.length || !src.length) return info;
     // a fixed order for this paper (a small seeded shuffle), then as many as the row has
     let seed = [...String(F.generic.title || '') + String(F.generic.subtitle || '') + lv].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
     const pool = src.slice(); for (let i = pool.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) >>> 0; const j = seed % (i + 1); [pool[i], pool[j]] = [pool[j], pool[i]]; }
@@ -632,10 +663,36 @@
     }
     return svg.replace(/<rect\b[^>]*\bdata-q="[^"]*"[^>]*\/>/, t => t + (ans ? txt(t, ans) : ''));
   }
+  /* a drawing's labels and bars put right before it is shown (audit 6, 22 Dec):
+       - labels in one row that run into each other ("100 g200 g300 g", "+1+1+1") get smaller letters until they fit;
+       - a label past the drawing's edge ("ayer 1") widens the drawing's viewBox;
+       - a fraction bar whose last cells were moved on their own goes back to one piece. */
+  const CHW = { ' ': 0.27, ',': 0.33, '.': 0.35, m: 0.93, '1': 0.605 }, labW = (t, fs) => [...t].reduce((a, c) => a + (CHW[c] || 0.605), 0) * fs;
+  function tidySvg(h) {
+    if (!/^\s*<svg[\s>]/i.test(h || '') || !/<text|data-bar=/.test(h)) return h;
+    const doc = new DOMParser().parseFromString(h, 'image/svg+xml'), root = doc.documentElement; if (!root || root.nodeName !== 'svg') return h;
+    let ch = false; const num = (e, k) => parseFloat(e.getAttribute(k)), bars = {};
+    const big = () => Math.max(1, ...[...root.querySelectorAll('text')].map(t => num(t, 'font-size') || 0)), f0 = big();
+    root.querySelectorAll('g[transform] > rect[data-bar]').forEach(r => { const g = r.parentNode, b = r.dataset.bar, t = g.getAttribute('transform');
+      if (!/^translate\([-\d.]+,0\)$/.test(t)) return; if (bars[b] == null) bars[b] = t; else if (bars[b] !== t) { g.setAttribute('transform', bars[b]); ch = true; } });
+    [root, ...root.querySelectorAll('svg')].forEach(sv => { const rows = {};
+      [...sv.children].forEach(t => { if (t.nodeName !== 'text' || t.children.length || t.hasAttribute('transform') || t.getAttribute('text-anchor') !== 'middle') return;
+        const s = t.textContent.trim(), fs = num(t, 'font-size'), x = num(t, 'x'); if (s.length < 2 || !(fs > 0) || isNaN(x)) return;
+        const k = t.getAttribute('y') + '|' + fs; (rows[k] = rows[k] || []).push({ t, x, fs, w: labW(s, fs) }); });
+      Object.values(rows).forEach(R => { R.sort((a, b) => a.x - b.x);
+        const k = Math.min(1, ...R.slice(1).map((b, i) => { const a = R[i], half = (a.w + b.w) / 2; return b.x - a.x < half - 2 ? (b.x - a.x) / (half + 0.3 * a.fs) : 1; }));
+        if (k < 1) { ch = true; R.forEach(r => { r.fs *= Math.max(0.55, k); r.w *= Math.max(0.55, k); r.t.setAttribute('font-size', r.fs.toFixed(1)); }); }
+        const vb = (root.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number); if (sv !== root || vb.length !== 4) return;
+        const l = Math.min(...R.map(r => r.x - r.w / 2)), e = Math.max(...R.map(r => r.x + r.w / 2));
+        if (l < vb[0] - 2 || e > vb[0] + vb[2] + 2) { const x0 = Math.min(vb[0], l - 3), x1 = Math.max(vb[0] + vb[2], e + 3); ch = true;
+          root.setAttribute('viewBox', [x0, vb[1], x1 - x0, vb[3]].map(v => +v.toFixed(1)).join(' ')); root.setAttribute('width', (x1 - x0).toFixed(1)); } }); });
+    const f1 = big(); if (f1 < f0) root.setAttribute('data-labk', (f1 / f0).toFixed(2));
+    return ch ? new XMLSerializer().serializeToString(root) : h;
+  }
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
-    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: clocksIn(it.svg || ''), kind: it.kind || '',
-      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
+    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: tidySvg(clocksIn(it.svg || '')), kind: it.kind || '',
+      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? tidySvg(clocksIn(c)) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
       work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0, display: it.display || '',
@@ -746,8 +803,11 @@
     });
   }
   // the joined answer box (DESIGN_RULES 1, Option 2): one box, dashed dividers, one space per digit; keys in red
+  // one space per digit: a decimal point or a clock's colon is written with the digit before it ("0." "0" "5", "7:" "1" "5"),
+  // a minus sign with the digit after it (22 Dec: the key left these boxes empty)
+  const cells = v => String(v).replace(/,/g, '').match(/[−-]?\d[.:]?|[<>=]/g) || [];
   function digitBox(n, digits, hide) {
-    const d = digits == null ? [] : String(digits).replace(/,/g, '').split('');
+    const d = digits == null ? [] : cells(digits);
     n = Math.max(n || d.length || 1, d.length);
     let h = '<span class="pp-box">';
     for (let i = 0; i < n; i++) { const c = d[d.length - n + i] || ''; h += `<i>${hide && c ? `<span class="pp-kd">${esc(c)}</span>` : esc(c)}</i>`; }
@@ -756,14 +816,16 @@
   // a box for a word or expression answer (no digit spaces)
   const wideBox = t => `<span class="pp-box pp-wbox"><i>${t ? `<span class="pp-kd">${esc(t)}</span>` : ''}</i></span>`;
   const isDigits = s => /^\d[\d,]*$/.test(String(s || '').trim());
+  // an answer the digit boxes can hold: a whole number, a decimal, a time, a number below 0, or a sign (<, > or =)
+  const fitsBoxes = s => /^(?:[−-]?\d[\d,]*(?:[.:]\d+)?|[<>=])$/.test(String(s || '').trim());
   // a question card drawn from the item (items with no cut-out): number, words, the focus picture, the answer room.
   // Key view only (o.answer is there): the right choice and the box digits are written in, shown at the last step.
   function card(o) {
     const key = o.answer != null, ri = key ? rightIx(o) : -2;
-    // "Circle 2 numbers": an answer "550,000 and 1,500,000" rings each of them
-    const both = key ? String(o.answer).split(/\s+and\s+/).map(x => x.trim().toLowerCase()) : [];
+    // "Circle 2 numbers": an answer "550,000 and 1,500,000" (or "12, 24 and 36") rings each of them
+    const both = key ? String(o.answer).split(/\s+and\s+|,\s+/).map(x => x.trim().toLowerCase()) : [];
     const right = (c, j) => key && (j === ri || (j == null && (plain(c).toLowerCase() === String(o.answer).toLowerCase() || (both.length > 1 && both.indexOf(plain(c).toLowerCase()) >= 0)))) ? ' class="pp-right"' : '';
-    const kd = key && isDigits(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
+    const kd = key && fitsBoxes(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
     let ans = '', cls = '';
     if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order
       const body = o.parts.map(pt => pt.t === 'fig' ? `<div class="pp-fig vis">${pt.h}</div>` : pt.t === 'ans' ? `<div class="pp-aline">${pt.h}</div>`
@@ -773,7 +835,7 @@
       // the answer is written in the picture (or nowhere on the paper): the key gives it under the picture
       const ka = key && !hasAns ? (kd ? digitBox(0, kd, true) : wideBox(String(o.paper_answer || o.answer || ''))) : '';
       return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}${o.lead || ''}</span></div>` +
-        body + (ka ? `<div class="pp-aline pp-konly">${ka}</div>` : '') + '</div>';
+        body + (ka ? `<div class="pp-aline pp-konly${ka.replace(/<[^>]*>/g, '').length > 14 ? ' klong' : ''}">${ka}</div>` : '') + '</div>';
     }
     // a fraction answer (frac_boxes: digits in the whole number, the top, the bottom): stacked boxes with a fraction bar
     const fb = o.kind === 'fraction' && o.frac_boxes, fk = key ? /^\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)\s*$/.exec(String(o.paper_answer || o.answer || '')) || [] : [];
@@ -783,7 +845,7 @@
     else if (fb) ans = `<div class="pp-aline">${fb[0] ? digitBox(fb[0], fk[1], true) : ''}<span class="pp-fbox">${digitBox(fb[1], fk[2], true)}<b></b>${digitBox(fb[2], fk[3], true)}</span></div>`;
     else if (o.column) {
       const C = o.column, kdig = kd ? String(kd).replace(/,/g, '') : '';
-      const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, kdig.length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
+      const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, cells(kdig).length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
       const cell = (d, i) => `<i>${esc(d[d.length - n + i] || '')}</i>`;
       const row = (d, op) => `<div class="pp-crow"><b>${op || ''}</b>${[...Array(n).keys()].map(i => cell(d, i)).join('')}</div>`;
       const heads = [...Array(n).keys()].map(i => { const h = PVH[n - 1 - i] || ['', '#888']; return `<i style="--pv:${h[1]}">${h[0]}</i>`; }).join('');
@@ -800,7 +862,7 @@
       let bi = 0;
       const boxes = t => esc(t).replace(/_{3,}/g, () => { const i = bi++;
         const n = Array.isArray(o.boxes) ? o.boxes[i] : i ? 1 : o.boxes, d = nb > 1 ? (nums.length === nb ? nums[i] : null) : kd;
-        const b = digitBox(n || (d ? String(d).replace(/,/g, '').length : 1), d, true);
+        const b = digitBox(n || (d ? cells(d).length : 1), d, true);
         return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; });
       // a sequence with a blank (M13): the run of numbers and boxes is one unbreakable piece, the box in its place
       const segs = xy ? [[o.answer_line, false]] : seqSplit(o.answer_line);
@@ -1091,7 +1153,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pp-box i+i{border-left:2px dashed #888}
 .pp-wbox i{width:auto;min-width:calc(var(--dw) * 3);padding:0 2mm;font-size:calc(var(--dw) * .55)}
 .pp-kd{visibility:hidden}.pkey .pp-kd{visibility:visible}
-.pp-konly{display:none}.pkey .pp-konly{display:flex}.pkey .pp-konly .pp-box{border-style:dashed}
+.pp-konly{display:none}.pkey .pp-konly{display:flex}.pkey .pp-konly.klong{display:none}.pkey .pp-konly .pp-box{border-style:dashed}
 .pp-choices{list-style:none;margin:0;padding:0;font:400 var(--lf) Andika,sans-serif}
 .pp-choices li{display:flex;align-items:center;gap:3mm;margin:.8mm 0}
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
@@ -1149,7 +1211,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const pc = G.color || '#0F7C7A';
     const cellOf = o => {
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-card"><div class="pp-pic">${o.image ? `<img src="${esc(cutSrc(o.image))}" alt="">` : ''}</div></div>`;
-      const kn = isKey ? `<div class="knote">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
+      // the boxes already hold the whole answer in red (kdup): the line may go when the key would need a second page
+      const an = String(o.paper_answer || o.answer || '').replace(/,/g, ''), kdup = isKey && !o.answer_full && (fitsBoxes(an) || /^\d+\/\d+$/.test(an)) &&
+        (vis.match(/<span class="pp-kd">([^<]*)<\/span>/g) || []).map(plain).join('') === an.replace('/', '');
+      const kn = isKey ? `<div class="knote${kdup ? ' kdup' : ''}">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
       return vis.replace(/(<\/span><\/div>)/, '$1' + kn).replace('<div class="pp-card', `<div data-q="q-${o._qi}" class="pp-card`);
     };
     // the optional extra page (Tim, 6 Dec): the paper's last questions, on a page of their own with its own score and
@@ -1219,10 +1284,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
           const sv = fg.querySelector('svg'), vb = (sv && sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
           const fs = Math.max(0, ...[...fg.querySelectorAll('text')].map(t => parseFloat(t.getAttribute('font-size') || (t.getAttribute('style') || '').replace(/.*font-size:\s*([\d.]+).*/, '$1')) || 0));
-          fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0;
+          fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs * (+sv.getAttribute('data-labk') || 1) : 0;      // data-labk: labels made smaller by tidySvg, the drawing keeps its height
           // the answer is written in the picture (pp-inl): its answer boxes print at least 7 mm tall, room to write a digit
           if (c.classList.contains('pp-inl') && vb.length === 4) { const bh = Math.min(...[...fg.querySelectorAll('rect[data-q], rect[data-qp]')].map(r => +r.getAttribute('height') || 1e9));
-            if (bh < 1e9) fg.dataset.min0 = fg.dataset.min;
+            if (bh < 1e9) { fg.dataset.min0 = fg.dataset.min; const big = Math.min(52, (document.body.classList.contains('pkey') ? 6 : 7) * vb[3] / bh); if (big > 32) fg.dataset.minb = big.toFixed(1); }      // minb: the full 7 mm when the page has the room (audit 6)
             if (bh < 1e9) fg.dataset.min = Math.max(+fg.dataset.min, Math.min(32, (document.body.classList.contains('pkey') ? 6 : 7) * vb[3] / bh)).toFixed(1); } });      // 7 mm, the key 6 mm (nobody writes in it); the drawing at most 32 mm tall for it
       });
       const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
@@ -1252,6 +1317,12 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         if (c.querySelector('.pp-fig[data-min0]')) c.dataset.minw0 = Math.ceil(Math.max(w0, w) + 6);     // its picture's answer boxes under 7 mm (the last step)
         w = Math.max(w, wf);
         c.dataset.minw = w ? Math.ceil(w + 6) : 0;
+        // two pictures with a ruler or scale side by side: wide enough for their numbers to print 2.5 mm tall, when the page has the room
+        const cx = c.querySelector('.pp-circle.pcx:not(.pstack):not(.p2)'), cv = cx ? [...cx.querySelectorAll('.pp-chsvg > svg')] : [];
+        const per = Math.max(0, ...cv.map(v => { const fs = [...v.querySelectorAll('text.rl, text.sl')].map(t => parseFloat(t.getAttribute('font-size')) || 0); return fs.length ? 2.5 * (+v.getAttribute('width') || 0) / Math.max(1, ...fs) : 0; }));
+        if (per > 25 && cv.length * (per + 3) + 3 < 180) c.dataset.minwb = Math.ceil(cv.length * (per + 3) + 3);
+        const fb = c.querySelector('.pp-fig[data-minb]'), sb = fb && fb.querySelector('svg');
+        if (sb) c.dataset.minwb = Math.ceil(Math.max(w, Math.min(+fb.dataset.minb * (+sb.getAttribute('width') || 1) / (+sb.getAttribute('height') || 1), 180)) + 6);
         // a quick fact's picture: its width at its height, with the card's padding (a facts column it needs)
         c.querySelectorAll('.pp-fpic').forEach(p => { const sv = p.querySelector('svg'); if (!sv) return;
           const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1); c.dataset.pw = Math.max(+c.dataset.pw || 0, +p.dataset.ph * ar + 5); }); });
@@ -1373,10 +1444,29 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
        question text, answer lines and quick fact cards in small steps down to 85% of their size, never under 11 pt (fact
        boxes never under 1 cm); the answer digit boxes keep the grade's size. The first size that fits on one page wins. */
     let tk = 1; const sh = document.getElementById('pshrink'); if (sh) sh.remove();
-    if (!best(first).ok) {
+    // answer boxes in a tall drawing (two number lines): 7 mm when that still fits on the one page, else as before (32 mm tall)
+    const bigF = [...first.querySelectorAll('.pp-fig[data-minb]')], bigC = [...first.querySelectorAll('.pp-card[data-minwb]')];
+    if (bigF.length || bigC.length) {
+      const f0 = bigF.map(x => x.dataset.min), c0 = bigC.map(x => x.dataset.minw);
+      bigF.forEach(x => { x.dataset.min = x.dataset.minb; }); bigC.forEach(x => { x.dataset.minw = x.dataset.minwb; });
+      if (!best(first).ok) { bigF.forEach((x, i) => { x.dataset.min = f0[i]; }); bigC.forEach((x, i) => { x.dataset.minw = c0[i]; }); }
+    }
+    /* before the text gets smaller: a fact with its box in the sentence ("Fill in the box." 1/5 × 5/6 = [ ] /30) leaves
+       out the words "Fill in the box." (the empty box says it): the sum goes beside its number and the box under it, one
+       facts column, like the other facts. A sentence that starts with its box keeps the words */
+    const fills = [...first.querySelectorAll('.pbody > .gf > .pp-card[data-fact="2"]')].map(c => {
+      const pr = c.querySelector('.pp-pr'), al = c.querySelector('.pp-aline'), t = al && al.firstChild;
+      if (!pr || pr.textContent !== 'Fill in the box.' || !t || t.nodeType !== 3 || !t.data.trim()) return null;
+      const m = /^(.*=)\s*(\d+)\s*$/.exec(t.data) || [0, t.data.trim(), ''];      // 13 ÷ 9 = 1 [ ] /9: the 1 stays with its fraction
+      return { c, pr, t, was: t.data, lead: m[1].replace(/ ([^ ]+) =$/, '\u00a0$1\u00a0=').replace(/ (=|×|÷)$/, '\u00a0$1'), rest: m[2] ? m[2] + ' ' : '' }; }).filter(Boolean);
+    const short = on => fills.forEach(x => { x.pr.textContent = on ? x.lead : 'Fill in the box.'; x.t.data = on ? x.rest : x.was;
+      x.c.dataset.fact = on ? 1 : 2; x.c.__mc = null; });
+    let one = best(first).ok;
+    if (!one && fills.length) { short(true); one = best(first).ok; }
+    if (!one) {
       const cs0 = getComputedStyle(first), pf = parseFloat(cs0.getPropertyValue('--pf')) || 15, lf = parseFloat(cs0.getPropertyValue('--lf')) || 17, fdw = parseFloat(cs0.getPropertyValue('--fdw')) || 12;
       const st = document.createElement('style'); st.id = 'pshrink'; document.head.appendChild(st);
-      for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+      for (const k of [0.97, 0.94, 0.91, 0.88, 0.85, 0.82]) {
         st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
         if (best(first).ok) { tk = k; break; }
       }
@@ -1386,13 +1476,23 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         first.querySelectorAll('.pp-fig[data-min0]').forEach(fg => { fg.dataset.min = fg.dataset.min0; });
         first.querySelectorAll('.pp-card[data-minw0]').forEach(c => { c.dataset.minw = c.dataset.minw0; });
         st.textContent = ''; window.__inlLow = true;
-        if (!best(first).ok) for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+        if (!best(first).ok) for (const k of [0.97, 0.94, 0.91, 0.88, 0.85, 0.82]) {
           st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
           if (best(first).ok) { tk = k; break; }
         }
       }
+      // an answer key: without the "Answer: 9" lines that repeat what the boxes say (kdup), when that keeps it on one page
+      if (!best(first).ok && first.querySelector('.kdup')) {
+        const was = st.textContent, HIDE = '.kdup{display:none}';
+        for (const k of [1, 0.97, 0.94, 0.91, 0.88, 0.85]) {
+          st.textContent = HIDE + (k < 1 ? `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}` : '');
+          if (best(first).ok) { tk = k; break; }
+        }
+        if (!best(first).ok) st.textContent = was;
+      }
       if (tk === 1 && !st.textContent) st.remove();
     }
+    if (fills.length && !best(first).ok) short(false);      // it goes onto 2 pages anyway: the words come back
     const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
     // what the one-page layout measured, block by block and card by card (handoff/warmups-all/cardinfo.html reads it)
     window.__lay1 = { cols: r1.cols, blocks: [...first.querySelectorAll('.pbody > *')].map(b => ({ cls: b.className, h_mm: +(b.getBoundingClientRect().height / PX).toFixed(1),
@@ -1445,6 +1545,11 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     pagesEl.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, 0.72 * dmm * PX));
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room), text: tk }; });
+    // a drawing that holds its answer boxes grows into the empty height left in its own card until the boxes are 7 mm (audit 6)
+    pagesEl.querySelectorAll('.pp-card.pp-inl').forEach(c => { const fg = c.querySelector(':scope > .pp-fig'), bs = fg ? [...fg.querySelectorAll('rect[data-q], rect[data-qp]')] : []; if (!bs.length) return;
+      const mm = Math.min(...bs.map(b => b.getBoundingClientRect().height)) / PX, h0 = fg.getBoundingClientRect().height; if (!(mm > 0) || mm >= 7) return;
+      const cs = getComputedStyle(c), kids = [...c.children], used = kids.reduce((a, k) => a + k.getBoundingClientRect().height, 0) + (parseFloat(cs.rowGap) || 0) * (kids.length - 1) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+      const slack = c.clientHeight - used - 2 * PX; if (slack > 2) fg.style.setProperty('--fh', Math.min(h0 * 7 / mm, h0 + slack) + 'px'); });
     const mainP = [...all].filter(pg => !pg.matches('.pextra'));
     all.forEach(pg => { const pn = pg.querySelector('.phead .pn'), i = mainP.indexOf(pg); if (!pn) return;
       // a student paper: the number alone (the extra page is 2; its title says it is optional); an assessment: Page n of N

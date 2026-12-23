@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Find the value of the 4 in 40,020.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Tariq right?",
    "look_for": {
     "right": "False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds.",
     "mistake": "Circles True: leaves out a 0."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "Find the value of the 4 in 40,020.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Tariq right?",
    "look_for": {
     "right": "False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds.",
     "mistake": "Circles True: leaves out a 0."

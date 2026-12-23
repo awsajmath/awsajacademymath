@@ -1,0 +1,352 @@
+{
+ "warm-1": {
+  "goal": "We find: 6 ÷ 10.",
+  "steps": [
+   "Write 6 in a place value chart: 6 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "6 ones become 6 tenths.",
+   "Write 0 in the ones.",
+   "So 6 ÷ 10 = 0.6."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.6 × 10 = 6.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "6 ÷ 10 = 0.6."
+  ],
+  "answer": "6 ÷ 10 = 0.6."
+ },
+ "pre-1": {
+  "goal": "We find: 4 ÷ 10.",
+  "steps": [
+   "Write 4 in a place value chart: 4 ones.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 ones become 4 tenths.",
+   "Write 0 in the ones.",
+   "So 4 ÷ 10 = 0.4."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.4 × 10 = 4.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "4 ÷ 10 = 0.4."
+  ],
+  "answer": "4 ÷ 10 = 0.4."
+ },
+ "ido-0": {
+  "goal": "We find: 8 ÷ 100.",
+  "steps": [
+   "Write 8 in a place value chart: 8 ones.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "8 ones become 8 hundredths.",
+   "Write 0 in the ones and the tenths.",
+   "So 8 ÷ 100 = 0.08."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.08 × 100 = 8.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "8 ÷ 100 = 0.08."
+  ],
+  "answer": "8 ÷ 100 = 0.08."
+ },
+ "ido-1": {
+  "goal": "We find: 32 ÷ 100.",
+  "steps": [
+   "Write 32 in a place value chart: 3 tens and 2 ones.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "3 tens become 3 tenths. 2 ones become 2 hundredths.",
+   "Write 0 in the ones.",
+   "So 32 ÷ 100 = 0.32."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.32 × 100 = 32.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "32 ÷ 100 = 0.32."
+  ],
+  "answer": "32 ÷ 100 = 0.32."
+ },
+ "wedo-0": {
+  "goal": "We decide: is 48 ÷ 100 = 40.08?",
+  "steps": [
+   "Ahmed moved only the 8. The 4 is still in the tens.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "4 tens become 4 tenths. 8 ones become 8 hundredths. Write 0 in the ones.",
+   "So 48 ÷ 100 = 0.48. No, Ahmed is not correct."
+  ],
+  "why": "Every digit moves 2 places right, not only the 8. Check: 0.48 × 100 = 48.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Every digit moves.",
+   "48 ÷ 100 = 0.48."
+  ],
+  "answer": "No. Ahmed moved only the 8. 48 ÷ 100 = 0.48.",
+  "pic": {
+   "fp": "133iope",
+   "make": [
+    ["Build 48 with counters: 4 tens and 8 ones.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}]}],
+    ["Divide by 100. Move the 4 tens 2 places right. They are 4 tenths now.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}, {"t": 4}]}],
+    ["Now look at the 8 ones. Move them 2 places right too. Which column do they go in?", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}, {"t": 4}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Read what Ahmed says. We check it: 48 ÷ 100.", {"k": "own", "marks": [["ring", 10, 46, 240, 42]]}],
+    ["Write 48 in the chart. It is 4 tens and 8 ones.", {"k": "pv", "cols": "T O . t h", "rows": ["48"]}],
+    ["Ahmed writes 40.08. Look at each digit. Did the 8 move? Did the 4 move?", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["Ahmed", "40.08"]], "hl": ["T"]}],
+    ["÷ 100: every digit moves 2 places right. The 4 moves from the tens to the tenths.", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["÷ 100", ".4"]], "hl": ["t"], "move": [0, 1]}],
+    ["So move the 8 in the same way. Write 0 in the ones. Write 48 ÷ 100. Circle Yes or No.", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["÷ 100", "0.4?"]], "hl": ["h"]}]
+   ]
+  },
+  "fill": ["8"]
+ },
+ "wedo-1": {
+  "goal": "We find: 90 ÷ 100.",
+  "steps": [
+   "Write 90 in a place value chart: 9 tens.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "9 tens become 9 tenths.",
+   "Write 0 in the ones.",
+   "So 90 ÷ 100 = 0.9."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.9 × 100 = 90.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "90 ÷ 100 = 0.9."
+  ],
+  "answer": "90 ÷ 100 = 0.9."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 ÷ 100.",
+  "steps": [
+   "Write 5 in a place value chart: 5 ones.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "5 ones become 5 hundredths.",
+   "Write 0 in the ones and the tenths.",
+   "So 5 ÷ 100 = 0.05."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.05 × 100 = 5.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "5 ÷ 100 = 0.05."
+  ],
+  "answer": "5 ÷ 100 = 0.05."
+ },
+ "exit-0": {
+  "goal": "We find: 45 ÷ 100.",
+  "steps": [
+   "Write 45 in a place value chart: 4 tens and 5 ones.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "4 tens become 4 tenths. 5 ones become 5 hundredths.",
+   "Write 0 in the ones.",
+   "So 45 ÷ 100 = 0.45."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.45 × 100 = 45.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "45 ÷ 100 = 0.45."
+  ],
+  "answer": "45 ÷ 100 = 0.45.",
+  "keep": [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ""]], "same": true}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ".??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ".45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", "0.45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", "0.45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = {b:0.45}", 36]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 64 ÷ 100.",
+  "steps": [
+   "Write 64 in a place value chart: 6 tens and 4 ones.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "6 tens become 6 tenths. 4 ones become 4 hundredths.",
+   "Write 0 in the ones.",
+   "So 64 ÷ 100 = 0.64."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.64 × 100 = 64.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "64 ÷ 100 = 0.64."
+  ],
+  "answer": "64 ÷ 100 = 0.64."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "? ÷ 100 = 0.5. Use the inverse: 0.5 × 100.",
+   "× 100: the 5 moves 2 places left. 50.",
+   "0.29 × 100: the digits move 2 places left. 29.",
+   "So 50 ÷ 100 = 0.5 and 0.29 = 29 ÷ 100."
+  ],
+  "why": "Check: 50 ÷ 100 = 0.5 and 29 ÷ 100 = 0.29.",
+  "say": [
+   "Use the inverse.",
+   "0.5 × 100 = 50.",
+   "0.29 × 100 = 29."
+  ],
+  "answer": "50 and 29.",
+  "keep": [{"k": "eq", "rows": ["? ÷ 100 = 0.5", "0.5 × 100 = ?"]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", "50"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.29"], ["× 100", "29"]], "move": [0, 1]}, {"k": "eq", "rows": ["[50] ÷ 100 = 0.5", "0.29 = [29] ÷ 100"]}],
+  "seePics": [{"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", ""]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", "?_"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", "5_"]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", "5?"]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "5?"], ["÷ 100", "0.5"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.29"], ["× 100", "??"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 0.5", "0.5 × 100 = ?"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {"T": 1}], "gone": {"t": 1}}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {"T": 5}], "gone": {"t": 5}, "hl": ["T"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 5}], "rows": ["??"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 2, "h": 9}, {"T": 2, "O": 9}], "gone": {"t": 2, "h": 9}}]
+ },
+ "youdo-5": {
+  "goal": "We find: all that equal 0.4.",
+  "steps": [
+   "40 ÷ 100: 4 tens become 4 tenths. 0.4. Yes.",
+   "4 ÷ 100 = 0.04. No.",
+   "4 ÷ 10 = 0.4. Yes.",
+   "0.40 is 4 tenths. Yes.",
+   "So circle 40 ÷ 100, 4 ÷ 10 and 0.40."
+  ],
+  "why": "0.4 is 4 tenths; 40 ÷ 100, 4 ÷ 10 and 0.40 are all 4 tenths.",
+  "say": [
+   "0.4 is 4 tenths.",
+   "4 ÷ 100 is 0.04.",
+   "Three of them match."
+  ],
+  "answer": "Circle 40 ÷ 100, 4 ÷ 10 and 0.40."
+ },
+ "exit-1": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "? ÷ 100 = 0.5. Use the inverse: 0.5 × 100.",
+   "× 100: the 5 moves 2 places left.",
+   "5 tenths become 5 tens. Write 0 in the ones.",
+   "So 50 ÷ 100 = 0.5."
+  ],
+  "why": "Check: 50 ÷ 100 = 0.5.",
+  "say": [
+   "Use the inverse.",
+   "× 100: 2 places left.",
+   "50 ÷ 100 = 0.5."
+  ],
+  "answer": "50 ÷ 100 = 0.5.",
+  "note": "Exit answer key is empty; 50 is worked out (0.5 × 100).",
+  "keep": [[{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 100 = 0.5", 36], ["eq", "0.5 × 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.5 × 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "50"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "[?] ÷ 100 = 0.5", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "50"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "{b:50} ÷ 100 = 0.5", 36]]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: 86 ÷ 100, and circle it.",
+  "steps": [
+   "÷ 100: every digit moves 2 places to the right.",
+   "8 tens become 8 tenths. 6 ones become 6 hundredths.",
+   "Write 0 in the ones: 0.86.",
+   "So circle b) 0.86."
+  ],
+  "why": "Check: 0.86 × 100 = 86.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "86 ÷ 100 = 0.86."
+  ],
+  "answer": "Circle b) 0.86."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "7 ÷ 100: the 7 moves 2 places right. 0.07. True.",
+   "45 ÷ 100 = 0.45, not 4.5. False.",
+   "60 ÷ 100 = 0.6. True.",
+   "So True, False, True."
+  ],
+  "why": "÷ 100 moves the digits 2 places right: 0.07, 0.45, 0.6.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "45 ÷ 100 = 0.45.",
+   "True, false, true."
+  ],
+  "answer": "True, False (45 ÷ 100 = 0.45), True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False"], ["7 ÷ 100 = 0.07", "True"], ["45 ÷ 100 = 4.5", "False"], ["60 ÷ 100 = 0.6", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: the total in dirhams, then in riyals.",
+  "steps": [
+   "Add: 23 + 35 = 58 dh.",
+   "100 dh is QR 1, so divide by 100.",
+   "÷ 100: the digits move 2 places right. 0.58.",
+   "So they have 58 dh, which is QR 0.58."
+  ],
+  "why": "58 dirhams is 58 hundredths of a riyal: 0.58.",
+  "say": [
+   "23 + 35 = 58.",
+   "58 ÷ 100 = 0.58.",
+   "It is QR 0.58."
+  ],
+  "answer": "58 dh; 58 ÷ 100 = QR 0.58."
+ },
+ "warm-3": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "pre-2": {
+  "goal": "We find: 7 hundredths as a decimal.",
+  "steps": [
+   "7 hundredths: write 7 in the hundredths column.",
+   "No ones and no tenths: write 0 in each. The 0s hold the places.",
+   "Put the decimal point after the ones.",
+   "So 7 hundredths = 0.07."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Hundredths: second place after the point.",
+   "Write 0 in the empty places.",
+   "7 hundredths is 0.07."
+  ],
+  "answer": "7 hundredths = 0.07."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 3 = ?",
+  "steps": [
+   "Count in 3s, 8 times: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "That is 8 jumps.",
+   "So 8 × 3 = 24."
+  ],
+  "why": "8 jumps of 3 land on 24.",
+  "say": [
+   "Count in 3s, 8 times.",
+   "8 × 3 = 24."
+  ],
+  "answer": "8 × 3 = 24."
+ },
+ "pre-0": {
+  "goal": "We find: 40 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 40: 10, 20, 30, 40.",
+   "Count the jumps: 4.",
+   "So 40 ÷ 10 = 4."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "How many 10s in 40?",
+   "10, 20, 30, 40.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: 4,215 − 1,342 = .",
+  "steps": [
+   "Write 4,215 over 1,342, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 1 is less than 4. Exchange 1 hundred: 11 − 4 = 7.",
+   "Hundreds: 1 is less than 3. Exchange 1 thousand: 11 − 3 = 8.",
+   "Thousands: 3 − 1 = 2.",
+   "So 4,215 − 1,342 = 2,873."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "4,215 − 1,342 = 2,873."
+  ],
+  "answer": "4,215 − 1,342 = 2,873."
+ }
+}

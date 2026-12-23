@@ -53,8 +53,8 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find the degrees in a half turn.", svg=turn_deg(0.5, R=100), work=fr("A half turn = {B}°"), a="180°"),
-        dict(prompt="Tiny faces north. Tiny turns 90° clockwise. Which way does Tiny face now?", svg=compass4(face="N"),
-             work=fr("Tiny faces {B}."), a="east"),
+        dict(prompt="Talal faces north. Talal turns 90° clockwise. Which way does Talal face now?", svg=compass4(face="N"),
+             work=fr("Talal faces {B}."), a="east"),
         dict(prompt="The minute hand turns from 12 to 3. How many degrees does it turn?", svg=clock_turn(0, 3), work=fr("It turns {B}°."), a="90°"),
         dict(prompt="Circle the angle that is greater than 90° and less than 180°.", work=mc(["45°", "90°", "135°", "200°"]), a="c) 135°"),
     ],
@@ -65,13 +65,13 @@ L = dict(
              work=fr("Ali faces {B}."), a="west"),
         dict(stars=2, prompt="Circle acute, right or obtuse.", work=KR(45, 90, 120, 179),
              a="acute, right, obtuse, obtuse"),
-        dict(stars=2, prompt="The minute hand turns from 12 to 6. How many degrees does it turn?", svg=clock_turn(0, 6),
+        dict(stars=2, prompt="The minute hand turns from 3 to 9. How many degrees does it turn?", svg=clock_turn(3, 9),
              work=fr("It turns {B}°."), a="180°"),
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("2 right angles = 180°", "A full turn = 300°", "3 quarter turns = 270°"),
              a="True, False, True"),
         dict(stars=3, prompt="Mo turns 90° clockwise. Then Mo turns 180° clockwise. How many degrees does Mo turn in all? What turn is that?",
              work=frs("90° + 180° = {B}°", "That is a {B} turn."), a="270°; three-quarter turn", multistep=True),
-        dict(stars=3, prompt="Tiny says: “A 360° turn is the same as a 300° turn.” Circle True or False. Explain.",
+        dict(stars=3, prompt="Amna says: “A 360° turn is the same as a 300° turn.” Circle True or False. Explain.",
              work=TF + fr("A 360° turn is a {B} turn."), a="False. 360° is a full turn; 300° stops 60° short.", multistep=True),
     ],
     exit=[
@@ -143,8 +143,8 @@ attach(L, {
     "wedo": [
         N("In this problem we find a half turn.", "2 quarter turns: 90 + 90 = 180°, a straight line.", ["2 quarters.", "90 + 90 = 180°."],
           "Frame: “A half turn is 180°.”", "Put 2 paper quarters together.", "Writing 50. Response: “Half of 360.”", tools=[PR(180)]),
-        N("In this problem Tiny turns 90°.", "90° is a quarter turn: north to east.", ["90° is a quarter turn.", "Clockwise from north: east."],
-          "Frame: “Tiny faces east.”", "Stand and turn.", "Writing west. Response: “Clockwise from north.”", tools=[TU]),
+        N("In this problem Talal turns 90°.", "90° is a quarter turn: north to east.", ["90° is a quarter turn.", "Clockwise from north: east."],
+          "Frame: “Talal faces east.”", "Stand and turn.", "Writing west. Response: “Clockwise from north.”", tools=[TU]),
         N("In this problem the minute hand turns.", "12 to 3 is a quarter turn: 90°.", ["12 to 3: a quarter.", "Write 90°."], "Frame: “It turns 90°.”",
           "Move a clock hand.", "Writing 3 or 15. Response: “How many degrees in a quarter turn?”", tools=[{"k": "clock", "time": "12:15"}]),
         N("In this problem we choose an obtuse angle.", "135° is between 90° and 180°.", ["Check each.", "Circle c)."], "Frame: “135° is between 90° and 180°.”",
@@ -160,7 +160,7 @@ attach(L, {
         N("In this problem we name angles from degrees.", "Less than 90°: acute. 90°: right. Between 90° and 180°: obtuse.", ["Compare each with 90°.", "Write the word."],
           "Frame: “___° is less than 90°, so it is acute.”", "Mark 90 on a number line.", "Calling 179° acute. Response: “Is 179 greater than 90?”",
           tell="“Compare with 90° every time.”", tools=[PR(45), PR(120)]),
-        N("In this problem the minute hand turns.", "12 to 6 is a half turn: 180°.", ["12 to 6: a half.", "Write 180°."], "Frame: “It turns 180°.”",
+        N("In this problem the minute hand turns.", "3 to 9 is a half turn: 180°.", ["3 to 9: a half.", "Write 180°."], "Frame: “It turns 180°.”",
           "Move a clock hand.", "Writing 30. Response: “Half a turn.”", tell="“A half turn is 180°.”", tools=[{"k": "clock", "time": "12:30"}]),
         N("In this problem we check 3 statements.", "180° is true; 300° is false (360°); 270° is true.", ["Check each line.", "Circle True or False."],
           "Frame: “This is false because ___.”", "Use paper quarters.", "Circling True for 300°. Response: “A full turn is 360°.”",
@@ -168,8 +168,8 @@ attach(L, {
         N("In this problem Mo turns 2 times.", "90° + 180° = 270°, a three-quarter turn.", ["Add: 270°.", "270° is 3 quarters."],
           "Frame: “Mo turns 270° in all.”", "Act it out.", "Writing 180. Response: “Add both turns.”",
           tell="“Add the turns. Then name it.”", reveals="Adds turns. Skip if overloaded.", tools=[TU]),
-        N("In this problem we explain why Tiny is wrong.", "360° is a full turn; 300° is 60° less, so it stops short.", ["360° is a full turn.", "300° is less.", "Circle False."],
-          "Frame: “360° is a full turn, so Tiny is wrong.”", "Shade 300° and 360° on circles.", "Circling True. Response: “Are 360 and 300 equal?”",
+        N("In this problem we explain why Amna is wrong.", "360° is a full turn; 300° is 60° less, so it stops short.", ["360° is a full turn.", "300° is less.", "Circle False."],
+          "Frame: “360° is a full turn, so Amna is wrong.”", "Shade 300° and 360° on circles.", "Circling True. Response: “Are 360 and 300 equal?”",
           tell="“Think: what is a full turn?”", reveals="Knows 360° is a full turn. Skip if overloaded.", tools=[PR(180)]),
     ],
     "exit": [
@@ -261,10 +261,10 @@ _SUP = {
          ["Make each angle with the angle maker.", "Hold a paper right angle on it.", "Smaller: acute. Same: right. Wider: obtuse."],
          ["Draw a number line 0 to 180. Mark 90.", "Mark 45, 90, 120, 179.", "Left of 90: acute. On 90: right. Right of 90: obtuse."],
          "“Compare every angle with 90°.”"),
-        ([{"k": "clock", "time": "12:00", "to": "12:30"}, _tn("half")],
-         ["Move the minute hand from 12 to 6.", "Count the quarter turns: 2.", "90 + 90 = 180°."],
-         ["Draw the clock.", "Shade 12 to 6: half.", "Write 180°."],
-         "“12 to 6 is a half turn: 180°.”"),
+        ([{"k": "clock", "time": "12:15", "to": "12:45"}, _tn("half", start="right")],
+         ["Move the minute hand from 3 to 9.", "Count the quarter turns: 2.", "90 + 90 = 180°."],
+         ["Draw the clock.", "Shade 3 to 9: half.", "Write 180°."],
+         "“3 to 9 is a half turn: 180°.”"),
         ([_tn("three-quarter"), _tn("full")],
          ["Use paper quarters labeled 90°.", "2 quarters: 180°. 4 quarters: 360°, not 300°.", "3 quarters: 270°."],
          ["Draw a circle for each line.", "Shade the quarters.", "Add 90s and compare."],
@@ -360,7 +360,7 @@ _sb(L, {
         [{"k": "clock", "time": "12:00", "to": "12:45"}, {"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 270}],
         [{"k": "turns", "start": "right", "turn": "half", "dir": "clockwise", "end": True, "around": ["north", "east", "south", "west"]}, {"k": "angle", "deg": 180}, {"k": "clock", "time": "12:00", "to": "12:30"}],
         [{"k": "angle", "deg": 45}, {"k": "protractor", "deg": 45}],
-        [{"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "up", "turn": "half", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 180}],
+        [{"k": "clock", "time": "12:15", "to": "12:45"}, {"k": "turns", "start": "right", "turn": "half", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 180}],
         [{"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 270}, {"k": "clock", "time": "12:00", "to": "12:45"}],
         [{"k": "turns", "start": "up", "turn": 3, "dir": "clockwise", "end": True}, {"k": "angle", "deg": 270, "split": 90}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": ["90°", "180°"], "answer": "270°"}],
         [{"k": "turns", "start": "up", "turn": "full", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 180}, {"k": "protractor", "deg": 180}],
@@ -409,3 +409,9 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---- exit ticket 1 checks what the lesson teaches (23 Dec, Intervention audit) ----
+L["exit"][0] = dict(wide=True, prompt="The minute hand turns from 12 to 6. How many degrees does it turn?", svg=clock_turn(0, 6), work='<p class="frame">It turns <span class="box"></span>°</p><p class="frame">A three-quarter turn = <span class="box"></span>°</p>',
+                    a="180°; 270°", guide='<div class="gtools" data-tools="[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;half&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}, {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;three-quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}]"></div><h4>Introduce</h4><p>In this problem the minute hand turns. We write 2 turns in degrees.</p><h4>Teaching point</h4><p>A quarter turn is 90°. 12 to 6 is a half turn: 90 + 90 = 180°. Three-quarter turn: 90 + 90 + 90 = 270°.</p><h4>How to do it</h4><ol><li>12 to 6: count the quarter turns. 12 to 3, then 3 to 6: 2.</li><li>Add 90° for each one: 90 + 90 = 180°.</li><li>A three-quarter turn has 3: 90 + 90 + 90 = 270°.</li></ol><h4>ELL access</h4><p>Read the question aloud.</p><h4>Tier 2-3 access</h4><p>Read aloud.</p><h4>Watch for</h4><p>Writing 30 (the minutes) or 6. Note it: we want degrees, and a quarter turn is 90°.</p><h4>This shows</h4><p>Finds turns in degrees from quarter turns of 90°.</p><details class="gsupport"><summary>Concrete/visual access</summary><div class="gtools" data-tools="[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;half&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}, {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;three-quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}]"></div><h5>Concrete (hands-on)</h5><ol><li>Move the minute hand of a clock from 12 to 6. Stop at 3 on the way.</li><li>Count the quarter turns: 2. 90 + 90 = 180°.</li><li>Go on to 9: 3 quarter turns, 270°.</li></ol><div class="gstool" data-role="concrete" data-best="[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;half&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}]"></div><h5>Visual</h5><ol><li>Draw a circle in 4 quarters.</li><li>Shade 2: 90 + 90 = 180°.</li><li>Shade 1 more: 270°.</li></ol><div class="gstool" data-role="visual" data-best="[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;three-quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}]"></div><h5>Teacher words</h5><p>“Each quarter turn is 90°. Count the quarters, then add.”</p></details><div class="gbest" data-src="best" data-best="[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;three-quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 270, &quot;split&quot;: 90}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;, &quot;to&quot;: &quot;12:30&quot;, &quot;task&quot;: {&quot;t&quot;: &quot;turn&quot;, &quot;p&quot;: [{&quot;q&quot;: 2}, {&quot;q&quot;: 3}], &quot;ans&quot;: [&quot;180\\u00b0&quot;, &quot;270\\u00b0&quot;], &quot;fin&quot;: &quot;12 to 6 is [a:180\\u00b0]. A three-quarter turn is [a:270\\u00b0].&quot;, &quot;why&quot;: &quot;1 quarter turn is 90\\u00b0. Count in 90s.&quot;, &quot;echo&quot;: &quot;12 to 6: *180\\u00b0*. Three-quarter: *270\\u00b0*.&quot;, &quot;h&quot;: &quot;The degrees:&quot;, &quot;deg&quot;: 1, &quot;again&quot;: 1, &quot;show&quot;: &quot;180\\u00b0, 270\\u00b0&quot;}}]"></div>')
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("89° acute, 91° obtuse, 174° obtuse, 90° right.", "12 to 6 is a half turn: 180°. A three-quarter turn is 270°. Shows: adds 90° for each quarter turn.")
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("Write 89° and 91°. “Which is acute? How do you know?” (89° is less than 90°.)", "“How many quarter turns make a three-quarter turn? How many degrees?” (3. 90 + 90 + 90 = 270°.)")

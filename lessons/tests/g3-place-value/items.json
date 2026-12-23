@@ -96,7 +96,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-place-value/standard-pre.pdf",
      "key": "g3-place-value/standard-pre-key.pdf",
      "pages": 3,
@@ -272,7 +272,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-place-value/standard-post.pdf",
      "key": "g3-place-value/standard-post-key.pdf",
      "pages": 2,
@@ -448,7 +448,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W01",
+   "test_week": "W02",
    "lessons": [
     {
      "id": "G3_Round_to_the_nearest_10",
@@ -471,7 +471,7 @@
     {
      "id": "G3_Round_to_nearest_10_100_or_1000",
      "title": "Round to the nearest 10, 100 or 1,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "3.NBT.A.1",
       "4.NBT.A.3"
@@ -511,13 +511,13 @@
       "level": "WARN",
       "where": "G3.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Round to the nearest 10, 100 or 1,000\" (G3_Round_to_nearest_10_100_or_1000, W01) has no problem that makes an assessment item"
+      "msg": "\"Round to the nearest 10, 100 or 1,000\" (G3_Round_to_nearest_10_100_or_1000, W02) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-place-value/priority-pre.pdf",
      "key": "g3-place-value/priority-pre-key.pdf",
      "pages": 3,
@@ -693,7 +693,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-place-value/priority-post.pdf",
      "key": "g3-place-value/priority-post-key.pdf",
      "pages": 2,

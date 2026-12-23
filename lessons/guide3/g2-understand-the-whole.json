@@ -23,5 +23,5 @@
   {"n": 21, "say": "Look for all the parts that make 1 whole.", "ask": "Which ones are 1 whole?", "look_for": {"right": "3 thirds, 2 halves and 4 fourths", "mistake": "Circles 3 fourths: thinks 3 parts always make a whole."}},
   {"n": 22, "say": "The denominator tells how many parts make 1 whole.", "ask": "How many fourths make 1 whole?", "look_for": {"right": "4 fourths; 3 thirds", "mistake": "Writes 2: thinks every whole has 2 parts."}},
   {"n": 23, "say": "Count the equal parts in each square, then compare.", "ask": "Are the shaded parts the same amount?", "look_for": {"right": "False. One is 1 fourth. One is 1 third.", "mistake": "Circles True: sees 1 part shaded in each."}},
-  {"n": 24, "say": "Count the fourths and look for a missing part.", "ask": "Is Tiny right?", "look_for": {"right": "No. 4 fourths = 1 whole.", "mistake": "Says yes: thinks 4 fourths is a small amount."}}
+  {"n": 24, "say": "Count the fourths and look for a missing part.", "ask": "Is he right?", "look_for": {"right": "No. 4 fourths = 1 whole.", "mistake": "Says yes: thinks 4 fourths is a small amount."}}
  ]}

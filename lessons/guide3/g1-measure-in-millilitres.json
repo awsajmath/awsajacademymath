@@ -23,6 +23,6 @@
   {"n": 21, "say": "Show me what you learned today on your own.", "ask": "What is each line worth?", "look_for": {"right": "20 mL", "mistake": "Writes 2 mL: counts the lines, not what each is worth."}},
   {"n": 22, "say": "Check what each line is worth.", "ask": "What is each line worth?", "look_for": {"right": "15 mL", "mistake": "Writes 3 mL: counts each line as 1."}},
   {"n": 23, "say": "Draw straight across the beaker.", "ask": "Where is the 40 mark?", "look_for": {"right": "A line on the 40 mark", "mistake": "Draws on the 30 or 50 mark."}},
-  {"n": 24, "say": "Check the interval.", "ask": "What is each line worth?", "look_for": {"right": "5; 25", "mistake": "Agrees with Tiny that it is 21 mL."}},
+  {"n": 24, "say": "Check the interval.", "ask": "What is each line worth?", "look_for": {"right": "5; 25", "mistake": "Agrees with Fatima that it is 21 mL."}},
   {"n": 25, "say": "Read the water level.", "ask": "What is each line worth?", "look_for": {"right": "85 mL", "mistake": "Writes 81 mL: counts the line after 80 as 1."}}
  ]}

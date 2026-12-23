@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W12",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -61,7 +61,7 @@
     {
      "id": "G2_Represent_numbers_to_1000",
      "title": "Represent numbers to 1,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "2.NBT.A.1",
       "2.NBT.A.3"
@@ -108,7 +108,7 @@
     {
      "id": "G2_Find_1_10_or_100_more_or_less",
      "title": "Find 1, 10 or 100 more or less",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "2.NBT.B.8"
      ],
@@ -222,7 +222,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -252,7 +252,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-place-value/standard-pre.pdf",
      "key": "g2-place-value/standard-pre-key.pdf",
      "pages": 7,
@@ -413,7 +413,7 @@
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
         "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -519,9 +519,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "10; 10",
        "accept": [
-        "10"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "10",
        "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
@@ -530,7 +531,7 @@
        "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
        "model_boxes": true,
        "answer_line": "Each interval is worth ___ It counts up in ___ s.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-7.png",
        "source_lesson": {
@@ -592,7 +593,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-place-value/standard-post.pdf",
      "key": "g2-place-value/standard-post-key.pdf",
      "pages": 3,
@@ -752,7 +753,7 @@
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
         "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -861,16 +862,22 @@
        "answer": "70; 80",
        "accept": [
         "70; 80",
-        "70, 80"
+        "80; 70",
+        "60; 80",
+        "80; 60",
+        "70, 80",
+        "80, 70",
+        "60, 80",
+        "80, 60"
        ],
-       "paper_answer": "Halfway between 70 and 80",
-       "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+       "paper_answer": "Arrow halfway between 70 and 80. 75 is between 70 and 80 (60 and 80 is also right). It is an estimate because 75 is not on a mark.",
+       "answer_full": "Arrow halfway between 70 and 80. 75 is between 70 and 80 (60 and 80 is also right). It is an estimate because 75 is not on a mark.",
        "points": 1,
        "help": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "75 is between ___ and ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-7.png",
        "source_lesson": {
@@ -934,7 +941,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W12",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -959,7 +966,7 @@
     {
      "id": "G2_Hundreds",
      "title": "Hundreds",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "2.NBT.A.1"
      ],
@@ -997,7 +1004,7 @@
     {
      "id": "G2_Flexible_partitioning_of_numbers_to_1000",
      "title": "Flexible partitioning of numbers to 1,000",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "2.NBT.A.3"
      ],
@@ -1024,7 +1031,7 @@
     {
      "id": "G2_Number_line_to_100",
      "title": "Number line to 100",
-     "week": "W10",
+     "week": "W03",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1034,7 +1041,7 @@
     {
      "id": "G2_Number_line_to_1000",
      "title": "Number line to 1,000",
-     "week": "W10",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1044,7 +1051,7 @@
     {
      "id": "G2_Estimate_on_a_number_line_to_1000",
      "title": "Estimate on a number line to 1,000",
-     "week": "W10",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1096,7 +1103,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1108,7 +1115,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-place-value/priority-pre.pdf",
      "key": "g2-place-value/priority-pre-key.pdf",
      "pages": 7,
@@ -1145,7 +1152,7 @@
         "id": "G2_Hundreds",
         "title": "Hundreds",
         "url": "/lessons/g2-hundreds/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "bags"
        },
@@ -1165,7 +1172,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 600, 30 and 8. What is the whole? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1337,9 +1344,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "10; 10",
        "accept": [
-        "10"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "10",
        "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
@@ -1348,14 +1356,14 @@
        "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
        "model_boxes": true,
        "answer_line": "Each interval is worth ___ It counts up in ___ s.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Number_line_to_100",
         "title": "Number line to 100",
         "url": "/lessons/g2-number-line-to-100/",
-        "week": "W10",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "nl"
        },
@@ -1394,7 +1402,7 @@
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -1437,7 +1445,7 @@
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -1453,7 +1461,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-place-value/priority-post.pdf",
      "key": "g2-place-value/priority-post-key.pdf",
      "pages": 3,
@@ -1490,7 +1498,7 @@
         "id": "G2_Hundreds",
         "title": "Hundreds",
         "url": "/lessons/g2-hundreds/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "bags"
        },
@@ -1510,7 +1518,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 700, 30 and 5. What is the whole? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1684,23 +1692,29 @@
        "answer": "70; 80",
        "accept": [
         "70; 80",
-        "70, 80"
+        "80; 70",
+        "60; 80",
+        "80; 60",
+        "70, 80",
+        "80, 70",
+        "60, 80",
+        "80, 60"
        ],
-       "paper_answer": "Halfway between 70 and 80",
-       "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+       "paper_answer": "Arrow halfway between 70 and 80. 75 is between 70 and 80 (60 and 80 is also right). It is an estimate because 75 is not on a mark.",
+       "answer_full": "Arrow halfway between 70 and 80. 75 is between 70 and 80 (60 and 80 is also right). It is an estimate because 75 is not on a mark.",
        "points": 1,
        "help": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "75 is between ___ and ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Number_line_to_100",
         "title": "Number line to 100",
         "url": "/lessons/g2-number-line-to-100/",
-        "week": "W10",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
@@ -1739,7 +1753,7 @@
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -1782,7 +1796,7 @@
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -1800,7 +1814,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W12",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -1814,7 +1828,7 @@
     {
      "id": "G2_Partition_numbers_to_100",
      "title": "Partition numbers to 100",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "2.NBT.A.1",
       "2.NBT.A.3",
@@ -1872,7 +1886,7 @@
     {
      "id": "G2_Compare_numbers_to_1000",
      "title": "Compare numbers to 1,000",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "2.NBT.A.4"
      ],
@@ -1881,7 +1895,7 @@
     {
      "id": "G2_Number_line_to_1000",
      "title": "Number line to 1,000",
-     "week": "W09",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1891,7 +1905,7 @@
     {
      "id": "G2_Estimate_on_a_number_line_to_1000",
      "title": "Estimate on a number line to 1,000",
-     "week": "W10",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1931,7 +1945,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1943,7 +1957,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-place-value/essential-pre.pdf",
      "key": "g2-place-value/essential-pre-key.pdf",
      "pages": 7,
@@ -2038,7 +2052,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 600, 30 and 8. What is the whole? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2186,7 +2200,7 @@
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W04",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "pvt2"
        },
@@ -2228,7 +2242,7 @@
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W09",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -2271,7 +2285,7 @@
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -2287,7 +2301,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-place-value/essential-post.pdf",
      "key": "g2-place-value/essential-post-key.pdf",
      "pages": 3,
@@ -2383,7 +2397,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 700, 30 and 5. What is the whole? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2530,7 +2544,7 @@
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W04",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "pvt2"
        },
@@ -2572,7 +2586,7 @@
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W09",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -2615,7 +2629,7 @@
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -3063,12 +3077,14 @@
     "prompt": "Who made the greater number? Circle the name.",
     "form_prompt": "Who made the greater number? Circle the name.",
     "form": "as on paper",
-    "kind": "text",
-    "choices": [],
-    "answer": "Ali 11, Noor 18",
+    "kind": "choice",
+    "choices": [
+     "Ali",
+     "Noor"
+    ],
+    "answer": "Noor",
     "accept": [
-     "Ali 11, Noor 18",
-     "ali 11, noor 18"
+     "Noor"
     ],
     "paper_answer": "Ali 11, Noor 18",
     "answer_full": "Ali 11, Noor 18. Noor made the greater number.",

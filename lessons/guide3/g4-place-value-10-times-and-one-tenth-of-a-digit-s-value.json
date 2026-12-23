@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Count the places the 3 moves.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Rania right?",
    "look_for": {
     "right": "No. 3,000 is 10 times 300.",
     "mistake": "Says Yes: counts the zeros in 3,000, not the places the 3 moves."
@@ -138,8 +138,8 @@
   },
   {
    "n": 16,
-   "say": "The 2 moves one place to the left.",
-   "ask": "How many times 20 is 200?",
+   "say": "The 6 moves one place to the left.",
+   "ask": "How many times 60 is 600?",
    "look_for": {
     "right": "10",
     "mistake": "Writes 100: counts 2 places."
@@ -147,8 +147,8 @@
   },
   {
    "n": 17,
-   "say": "The 2 moves one place to the left.",
-   "ask": "How many times 20 is 200?",
+   "say": "The 8 moves one place to the left.",
+   "ask": "How many times 800 is 8,000?",
    "look_for": {
     "right": "10",
     "mistake": "Writes 100: counts 2 places."
@@ -156,8 +156,8 @@
   },
   {
    "n": 18,
-   "say": "The 2 moves one place to the left.",
-   "ask": "How many times 20 is 200?",
+   "say": "The 7 moves one place to the left.",
+   "ask": "How many times 7 is 70?",
    "look_for": {
     "right": "10",
     "mistake": "Writes 100: counts 2 places."
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Which number has a 4 worth 40?",
+   "ask": "900 is how many times 90?",
    "look_for": {
-    "right": "b) 19,542",
-    "mistake": "Circles d) 51,409: picks the 4 in the same place."
+    "right": "10 times · 50",
+    "mistake": "Writes 5 for 500 ÷ 10: moves the digit 2 places."
    }
   },
   {

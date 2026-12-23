@@ -1,0 +1,673 @@
+{
+ "pre-0": {
+  "goal": "We find: 11 − 6 = ?",
+  "steps": [
+   "Start at 11.",
+   "Jump back 1 to 10. 6 is 1 and 5.",
+   "10 − 5 = 5.",
+   "So 11 − 6 = 5."
+  ],
+  "why": "We jumped back to 10 first. Check: 5 + 6 = 11.",
+  "say": [
+   "Jump back 1 to 10.",
+   "5 more back is 5.",
+   "11 − 6 = 5."
+  ],
+  "answer": "11 − 6 = 5."
+ },
+ "warm-3": {
+  "goal": "We find: half of 20.",
+  "steps": [
+   "Draw a bar for 20 in 2 equal parts.",
+   "Half is 1 part. Find 20 ÷ 2 = 10.",
+   "So half of 20 = 10."
+  ],
+  "why": "2 equal parts of 10 make 20.",
+  "say": [
+   "Half is 1 part.",
+   "20 ÷ 2 = 10.",
+   "Half of 20 is 10."
+  ],
+  "answer": "Half of 20 = 10."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40, 45. Then count on the small marks in 1s: 46, 47.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:47."
+  ],
+  "why": "The long hand shows 47 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s, then in 1s.",
+   "The short hand is past 3.",
+   "It is 3:47."
+  ],
+  "answer": "The time is 3:47."
+ },
+ "warm-2": {
+  "goal": "We find: 532 − 127 = .",
+  "steps": [
+   "Write 532 over 127, ones under ones.",
+   "Ones: 2 − 7? Exchange 1 ten for 10 ones. 12 − 7 = 5.",
+   "Tens: 2 − 2 = 0. Hundreds: 5 − 1 = 4.",
+   "So 532 − 127 = 405."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "532 − 127 = 405."
+  ],
+  "answer": "532 − 127 = 405."
+ },
+ "pre-1": {
+  "goal": "We find: the other part of 9.",
+  "steps": [
+   "The whole is 9.",
+   "One part is 3.",
+   "Take the part away from the whole.",
+   "So 9 − 3 = 6. The other part is 6."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "The whole is 9.",
+   "9 − 3 = 6.",
+   "The other part is 6."
+  ],
+  "answer": "The other part is 6.",
+  "pic": {
+   "fp": "1um8cg2",
+   "see": [
+    ["Look at the top circle. The whole is 9. One part is 3.", {"k": "own", "marks": [["ring", 90, 30, 44, 38], ["ring", 26, 144, 44, 38]]}],
+    ["Draw a bar for 9. Color a part of 3. The rest is the other part.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "9", "parts": [[3, "3", "o"], [6, "?", "w", "d"]]}]}]],
+    ["So take the part away from the whole. Write the other part in the empty circle.", {"k": "own", "marks": [["t", 176, 162.4, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "pre-2": {
+  "goal": "We find: the length of the bottom of the rectangle.",
+  "steps": [
+   "The top and the bottom are opposite sides.",
+   "Opposite sides of a rectangle are the same length.",
+   "So the bottom is the same as the top. It is 8 cm."
+  ],
+  "why": "A rectangle has 2 pairs of equal sides.",
+  "say": [
+   "Opposite sides are equal.",
+   "The bottom is 8 centimeters."
+  ],
+  "answer": "The bottom is 8 cm.",
+  "pic": {
+   "fp": "115kj06",
+   "see": [
+    ["Look at the rectangle. The top is 8 cm. The bottom has a ?.", {"k": "own", "marks": [["ring", 190, 4, 104, 46], ["ring", 216, 168, 52, 54]], "crop": [0, -4, 484, 230]}],
+    ["Trace the top and the bottom in red. They are opposite sides.", {"k": "own", "marks": [["path", "M112 58L372 58", "r"], ["path", "M112 158L372 158", "r"]]}],
+    ["So remember: opposite sides of a rectangle are the same length. Write the length of the bottom.", {"k": "own", "marks": [["path", "M112 58L372 58", "r"], ["path", "M112 158L372 158", "r"], ["arrow", 190, 66, 190, 150, "r"], ["arrow", 300, 66, 300, 150, "r"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the length of the missing left side.",
+  "steps": [
+   "2 short sides go down: 4 cm and 3 cm.",
+   "The left side is as long as these 2 parts together.",
+   "The missing side is the whole. Add the 2 parts.",
+   "So 4 + 3 = 7. The missing side is 7 cm."
+  ],
+  "why": "The 2 short sides together are as long as the opposite long side.",
+  "say": [
+   "The parts are 4 and 3.",
+   "4 + 3 = 7.",
+   "The missing side is 7 centimeters."
+  ],
+  "answer": "The missing side is 7 cm.",
+  "pic": {
+   "fp": "24f0tt",
+   "make": [
+    ["Cut a 4 cm paper strip. Put it on the side that goes down 4 cm.", {"k": "own", "marks": [["fill", 252.7, 58.0, 26, 133.3, "o"], ["path", "M252.7 58.0h26v133.3h-26Z", "n"]]}],
+    ["Cut a 3 cm strip. Put it on the other side that goes down.", {"k": "own", "marks": [["fill", 252.7, 58.0, 26, 133.3, "o"], ["path", "M252.7 58.0h26v133.3h-26Z", "n"], ["fill", 352.7, 191.3, 26, 100.0, "g"], ["path", "M352.7 191.3h26v100.0h-26Z", "n"]]}],
+    ["Slide both strips to the left side. Put them end to end. They fit.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 133.3, "o"], ["path", "M112.0 58.0h26v133.3h-26Z", "n"], ["fill", 112.0, 191.3, 26, 100.0, "g"], ["path", "M112.0 191.3h26v100.0h-26Z", "n"]]}],
+    ["Put the 2 strips in one line on the table. How long are they together?", {"k": "bar", "rows": [{"parts": [[7, "?", "w", "d"]]}, {"parts": [[4, "4 cm", "o"], [3, "3 cm", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The ? side goes all the way from top to bottom.", {"k": "own", "marks": [["ring", 60.0, 152.65, 44, 44]]}],
+    ["Trace the 2 short sides that go down: 4 cm and 3 cm.", {"k": "own", "marks": [["path", "M278.7 58.0L278.7 191.3", "o"], ["path", "M378.7 191.3L378.7 291.3", "g"]]}],
+    ["Draw a dashed line across. The left side has the same 2 parts.", {"k": "own", "marks": [["path", "M278.7 58.0L278.7 191.3", "o"], ["path", "M378.7 191.3L378.7 291.3", "g"], ["line", 118.0, 191.3, 126.0, 191.3, "n"], ["line", 136.0, 191.3, 144.0, 191.3, "n"], ["line", 154.0, 191.3, 162.0, 191.3, "n"], ["line", 172.0, 191.3, 180.0, 191.3, "n"], ["line", 190.0, 191.3, 198.0, 191.3, "n"], ["line", 208.0, 191.3, 216.0, 191.3, "n"], ["line", 226.0, 191.3, 234.0, 191.3, "n"], ["line", 244.0, 191.3, 252.0, 191.3, "n"], ["line", 262.0, 191.3, 270.0, 191.3, "n"], ["path", "M112.0 58.0L112.0 191.3", "o"], ["path", "M112.0 191.3L112.0 291.3", "g"]]}],
+    ["Draw a bar. The ? side is the whole. The parts are 4 cm and 3 cm.", [{"k": "own", "marks": [["path", "M112.0 58.0L112.0 191.3", "o"], ["path", "M112.0 191.3L112.0 291.3", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[7, "?", "w", "d"]]}, {"parts": [[4, "4 cm", "o"], [3, "3 cm", "g"]]}]}]],
+    ["So add the 2 parts. Write the length of the whole side.", [{"k": "own", "marks": [["ring", 60.0, 152.65, 44, 44]], "h": 170}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]
+   ]
+  },
+  "fill": ["7", "7"]
+ },
+ "ido-1": {
+  "goal": "We find: the length of the missing side.",
+  "steps": [
+   "The bottom is the whole width: 8 cm.",
+   "The top is one part of it: 4 cm.",
+   "The missing side is the other part. Take the known part away from the whole.",
+   "So 8 − 4 = 4. The missing side is 4 cm."
+  ],
+  "why": "A part is shorter than the whole. We subtract to find a part.",
+  "say": [
+   "The whole is 8.",
+   "One part is 4.",
+   "8 − 4 = 4.",
+   "The missing side is 4 centimeters."
+  ],
+  "answer": "The missing side is 4 cm.",
+  "pic": {
+   "fp": "24i4l2",
+   "make": [
+    ["Cut an 8 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19]]}],
+    ["Cut a strip of 4 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19], ["fill", 112.0, 58.0, 133.3, 26, "o"], ["path", "M112.0 58.0h133.3v26h-133.3Z", "n"], ["t", 178.65, 71.0, "4 cm", "k", 19]]}],
+    ["Slide the 4 cm strip straight down. Put it on the 8 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19], ["fill", 112.0, 206.0, 133.3, 26, "o"], ["path", "M112.0 206.0h133.3v26h-133.3Z", "n"], ["t", 178.65, 219.0, "4 cm", "k", 19], ["t", 312.0, 219.0, "?", "r", 24]]}],
+    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[8, "8 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The ? side goes across. Is it the whole width or a part?", {"k": "own", "marks": [["ring", 311.3, 106.0, 44, 44]]}],
+    ["Trace the bottom. It goes all the way across. It is the whole: 8 cm.", {"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"]]}],
+    ["Draw a dashed line down. The top is one part: 4 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"], ["line", 245.3, 164.0, 245.3, 172.0, "n"], ["line", 245.3, 182.0, 245.3, 190.0, "n"], ["line", 245.3, 200.0, 245.3, 208.0, "n"], ["line", 245.3, 218.0, 245.3, 226.0, "n"], ["line", 245.3, 236.0, 245.3, 244.0, "n"], ["path", "M112.0 58.0L245.3 58.0", "o"], ["path", "M245.3 158.0L378.7 158.0", "g"]]}],
+    ["Draw a bar. The whole is 8 cm. One part is 4 cm.", [{"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"], ["path", "M112.0 58.0L245.3 58.0", "o"], ["path", "M245.3 158.0L378.7 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[8, "8 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [4, "?", "w", "d"]]}]}]],
+    ["So take the known part away from the whole. Write the length.", [{"k": "own", "marks": [["ring", 311.3, 106.0, 44, 44]], "h": 170}, {"k": "eq", "rows": ["8 − 4 = ?"]}]]
+   ]
+  },
+  "fill": ["4", "4"]
+ },
+ "ido-2": {
+  "goal": "We find: the missing part of the bar.",
+  "steps": [
+   "The whole bar is 12 cm.",
+   "One part is 7 cm.",
+   "The missing piece is a part. Take 7 away from 12.",
+   "So 12 − 7 = 5. The missing part is 5 cm."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "The whole is 12.",
+   "One part is 7.",
+   "12 − 7 = 5.",
+   "The missing part is 5 centimeters."
+  ],
+  "answer": "It is a part. The missing part is 5 cm.",
+  "pic": {
+   "fp": "1h19c7d",
+   "make": [
+    ["Cut a 12 cm paper strip. This is the whole.", {"k": "bar", "rows": [{"parts": [[12, "12 cm", "p"]]}]}],
+    ["Cut a 7 cm strip. Put it under the long strip. Start at the same end.", {"k": "bar", "rows": [{"parts": [[12, "12 cm", "p"]]}, {"parts": [[7, "7 cm", "o"], [5, "", "w", "d"]]}]}],
+    ["Look at the gap. Put 1 cm cubes in it until the 2 rows are the same length.", {"k": "bar", "rows": [{"parts": [[12, "12 cm", "p"]]}, {"parts": [[7, "7 cm", "o"], [1, "1", "g"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The top row is the whole: 12 cm.", {"k": "own", "marks": [["ring", 240, 17, 92, 44]]}],
+    ["The bottom row has 2 parts. One part is 7 cm. The ? is in the other part.", {"k": "own", "marks": [["ring", 140, 93, 60, 44], ["ring", 420, 93, 60, 44]]}],
+    ["Is the ? the whole or a part? Is it as long as the top row?", [{"k": "own", "marks": [["ring", 420, 93, 60, 44]], "h": 150}, {"k": "cards", "items": ["part", "whole"]}]],
+    ["Count on from 7 to 12. First jump 3 to 10. Then jump on to 12.", [{"k": "own", "marks": [["ring", 420, 93, 60, 44]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[7, 10, "+ 3"], [10, 12, "+ ?"]]}]],
+    ["So take the known part away from the whole. Write the length.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["12 − 7 = ?"]}]]
+   ]
+  },
+  "fill": ["5", "5"]
+ },
+ "wedo-0": {
+  "goal": "We find: the length of the missing side.",
+  "steps": [
+   "The bottom is the whole width: 10 cm.",
+   "The step is one part of it: 6 cm.",
+   "The missing side is the other part. Take the known part away from the whole.",
+   "So 10 − 6 = 4. The missing side is 4 cm."
+  ],
+  "why": "A part is shorter than the whole. We subtract to find a part.",
+  "say": [
+   "The whole is 10.",
+   "One part is 6.",
+   "10 − 6 = 4.",
+   "The missing side is 4 centimeters."
+  ],
+  "answer": "The missing side is 4 cm.",
+  "pic": {
+   "fp": "1xzk4yp",
+   "make": [
+    ["Cut a 10 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 265.3, 333.3, 26, "p"], ["path", "M112.0 265.3h333.3v26h-333.3Z", "n"], ["t", 278.65, 278.3, "10 cm", "k", 19]]}],
+    ["Cut a strip of 6 cm. Put it on the step.", {"k": "own", "marks": [["fill", 112.0, 265.3, 333.3, 26, "p"], ["path", "M112.0 265.3h333.3v26h-333.3Z", "n"], ["t", 278.65, 278.3, "10 cm", "k", 19], ["fill", 245.3, 158.0, 200.0, 26, "o"], ["path", "M245.3 158.0h200.0v26h-200.0Z", "n"], ["t", 345.3, 171.0, "6 cm", "k", 19]]}],
+    ["Slide the 6 cm strip straight down. Put it on the 10 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 265.3, 333.3, 26, "p"], ["path", "M112.0 265.3h333.3v26h-333.3Z", "n"], ["t", 278.65, 278.3, "10 cm", "k", 19], ["fill", 245.3, 239.3, 200.0, 26, "o"], ["path", "M245.3 239.3h200.0v26h-200.0Z", "n"], ["t", 345.3, 252.3, "6 cm", "k", 19], ["t", 178.65, 252.3, "?", "r", 24]]}],
+    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[10, "10 cm", "p"]]}, {"parts": [[4, "?", "w", "d"], [6, "6 cm", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The ? is at the top. Does the top go all the way across?", {"k": "own", "marks": [["ring", 152.65, 8, 52, 42]]}],
+    ["Trace the bottom. It goes all the way across. It is the whole: 10 cm.", {"k": "own", "marks": [["path", "M112.0 291.3L445.3 291.3", "p"]]}],
+    ["Draw a dashed line down. The step is one part: 6 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 291.3L445.3 291.3", "p"], ["line", 245.3, 164.0, 245.3, 172.0, "n"], ["line", 245.3, 182.0, 245.3, 190.0, "n"], ["line", 245.3, 200.0, 245.3, 208.0, "n"], ["line", 245.3, 218.0, 245.3, 226.0, "n"], ["line", 245.3, 236.0, 245.3, 244.0, "n"], ["line", 245.3, 254.0, 245.3, 262.0, "n"], ["line", 245.3, 272.0, 245.3, 280.0, "n"], ["path", "M245.3 158.0L445.3 158.0", "o"], ["path", "M112.0 58.0L245.3 58.0", "g"]]}],
+    ["Draw a bar. The whole is 10 cm. One part is 6 cm.", [{"k": "own", "marks": [["path", "M112.0 291.3L445.3 291.3", "p"], ["path", "M245.3 158.0L445.3 158.0", "o"], ["path", "M112.0 58.0L245.3 58.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[10, "10 cm", "p"]]}, {"parts": [[4, "?", "w", "d"], [6, "6 cm", "o"]]}]}]],
+    ["So take the step away from the whole width. Write the length.", [{"k": "own", "marks": [["ring", 152.65, 8, 52, 42]], "h": 170}, {"k": "eq", "rows": ["10 − 6 = ?"]}]]
+   ]
+  },
+  "fill": ["4", "4"]
+ },
+ "wedo-1": {
+  "goal": "We find: the length of the missing left side.",
+  "steps": [
+   "2 short sides go down: 5 cm and 4 cm.",
+   "The left side is as long as these 2 parts together.",
+   "The missing side is the whole. Add the 2 parts.",
+   "So 5 + 4 = 9. The missing side is 9 cm."
+  ],
+  "why": "The 2 short sides together are as long as the opposite long side.",
+  "say": [
+   "The parts are 5 and 4.",
+   "5 + 4 = 9.",
+   "The missing side is 9 centimeters."
+  ],
+  "answer": "The missing side is 9 cm.",
+  "pic": {
+   "fp": "24fteb",
+   "make": [
+    ["Cut a 5 cm paper strip. Put it on the side that goes down 5 cm.", {"k": "own", "marks": [["fill", 188.2, 58.0, 26, 127.80000000000001, "o"], ["path", "M188.2 58.0h26v127.80000000000001h-26Z", "n"]]}],
+    ["Cut a 4 cm strip. Put it on the other side that goes down.", {"k": "own", "marks": [["fill", 188.2, 58.0, 26, 127.80000000000001, "o"], ["path", "M188.2 58.0h26v127.80000000000001h-26Z", "n"], ["fill", 316.0, 185.8, 26, 102.19999999999999, "g"], ["path", "M316.0 185.8h26v102.19999999999999h-26Z", "n"]]}],
+    ["Slide both strips to the left side. Put them end to end. They fit.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 127.80000000000001, "o"], ["path", "M112.0 58.0h26v127.80000000000001h-26Z", "n"], ["fill", 112.0, 185.8, 26, 102.19999999999999, "g"], ["path", "M112.0 185.8h26v102.19999999999999h-26Z", "n"]]}],
+    ["Put the 2 strips in one line on the table. How long are they together?", {"k": "bar", "rows": [{"parts": [[9, "?", "w", "d"]]}, {"parts": [[5, "5 cm", "o"], [4, "4 cm", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. Find the ? on the left. It is the longest side that goes down.", {"k": "own", "marks": [["ring", 60.0, 151.0, 44, 44]]}],
+    ["Trace the 2 short sides that go down: 5 cm and 4 cm.", {"k": "own", "marks": [["path", "M214.2 58.0L214.2 185.8", "o"], ["path", "M342.0 185.8L342.0 288.0", "g"]]}],
+    ["Draw a dashed line across. The left side has the same 2 parts.", {"k": "own", "marks": [["path", "M214.2 58.0L214.2 185.8", "o"], ["path", "M342.0 185.8L342.0 288.0", "g"], ["line", 118.0, 185.8, 126.0, 185.8, "n"], ["line", 136.0, 185.8, 144.0, 185.8, "n"], ["line", 154.0, 185.8, 162.0, 185.8, "n"], ["line", 172.0, 185.8, 180.0, 185.8, "n"], ["line", 190.0, 185.8, 198.0, 185.8, "n"], ["line", 208.0, 185.8, 211.2, 185.8, "n"], ["path", "M112.0 58.0L112.0 185.8", "o"], ["path", "M112.0 185.8L112.0 288.0", "g"]]}],
+    ["Draw a bar. The ? side is the whole. The parts are 5 cm and 4 cm.", [{"k": "own", "marks": [["path", "M112.0 58.0L112.0 185.8", "o"], ["path", "M112.0 185.8L112.0 288.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "?", "w", "d"]]}, {"parts": [[5, "5 cm", "o"], [4, "4 cm", "g"]]}]}]],
+    ["So add the 2 parts. Write the length of the whole side.", [{"k": "own", "marks": [["ring", 60.0, 151.0, 44, 44]], "h": 170}, {"k": "eq", "rows": ["5 + 4 = ?"]}]]
+   ]
+  },
+  "fill": ["9", "9"]
+ },
+ "wedo-2": {
+  "goal": "We find: the length of side a and side b.",
+  "steps": [
+   "Side a is a part. The whole is 12 cm. The other part is 5 cm.",
+   "Subtract: 12 − 5 = 7.",
+   "Side b is a whole. Its parts are 3 cm and 5 cm. Add them.",
+   "So 3 + 5 = 8. a = 7 cm and b = 8 cm."
+  ],
+  "why": "To find a part, subtract. To find the whole, add.",
+  "say": [
+   "Side a is a part.",
+   "12 − 5 = 7.",
+   "Side b is the whole.",
+   "3 + 5 = 8."
+  ],
+  "answer": "a = 7 cm and b = 8 cm.",
+  "pic": {
+   "fp": "zjus5",
+   "make": [
+    ["Side a: put a 12 cm paper strip on the bottom. Put a 5 cm strip on the top.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "12 cm", "k", 19], ["fill", 112.0, 58.0, 166.7, 26, "o"], ["path", "M112.0 58.0h166.7v26h-166.7Z", "n"], ["t", 195.35, 71.0, "5 cm", "k", 19]]}],
+    ["Slide the 5 cm strip down. Side a is as long as the gap.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "12 cm", "k", 19], ["fill", 112.0, 272.7, 166.7, 26, "o"], ["path", "M112.0 272.7h166.7v26h-166.7Z", "n"], ["t", 195.35, 285.7, "5 cm", "k", 19], ["t", 395.35, 285.7, "?", "r", 24]]}],
+    ["Side b: put a 3 cm strip and a 5 cm strip on the sides that go down.", {"k": "own", "marks": [["fill", 252.7, 58.0, 26, 100.0, "o"], ["path", "M252.7 58.0h26v100.0h-26Z", "n"], ["fill", 486.0, 158.0, 26, 166.7, "g"], ["path", "M486.0 158.0h26v166.7h-26Z", "n"]]}],
+    ["Slide both strips to the left side. They fit end to end. How long are they together?", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 100.0, "o"], ["path", "M112.0 58.0h26v100.0h-26Z", "n"], ["fill", 112.0, 158.0, 26, 166.7, "g"], ["path", "M112.0 158.0h26v166.7h-26Z", "n"]]}]
+   ],
+   "see": [
+    ["Look at the shape. 2 sides have no number: a and b.", {"k": "own", "marks": [["ring", 406, 101, 54, 54], ["ring", 55, 164, 54, 54]]}],
+    ["Side a goes across. The bottom is the whole. The top and a are the parts.", {"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["line", 278.7, 164.0, 278.7, 172.0, "n"], ["line", 278.7, 182.0, 278.7, 190.0, "n"], ["line", 278.7, 200.0, 278.7, 208.0, "n"], ["line", 278.7, 218.0, 278.7, 226.0, "n"], ["line", 278.7, 236.0, 278.7, 244.0, "n"], ["line", 278.7, 254.0, 278.7, 262.0, "n"], ["line", 278.7, 272.0, 278.7, 280.0, "n"], ["line", 278.7, 290.0, 278.7, 298.0, "n"], ["line", 278.7, 308.0, 278.7, 316.0, "n"], ["path", "M112.0 58.0L278.7 58.0", "o"], ["path", "M278.7 158.0L512.0 158.0", "g"]]}],
+    ["Draw a bar for a. The whole is 12 cm. One part is 5 cm.", [{"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["path", "M112.0 58.0L278.7 58.0", "o"], ["path", "M278.7 158.0L512.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[12, "12 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [7, "?", "w", "d"]]}]}]],
+    ["Side b goes down. It is the whole. Its parts are 3 cm and 5 cm.", [{"k": "own", "marks": [["path", "M278.7 58.0L278.7 158.0", "o"], ["path", "M512.0 158.0L512.0 324.7", "g"], ["path", "M112.0 58.0L112.0 324.7", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[8, "?", "w", "d"]]}, {"parts": [[3, "3 cm", "o"], [5, "5 cm", "g"]]}]}]],
+    ["So subtract to find a, a part. Add to find b, the whole. Write both.", {"k": "own", "marks": [["ring", 406, 101, 54, 54], ["ring", 55, 164, 54, 54]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["path", "M112.0 58.0L278.7 58.0", "o"], ["path", "M278.7 158.0L512.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[12, "12 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [7, "?", "w", "d"]]}]}],
+    [{"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["path", "M112.0 58.0L278.7 58.0", "o"], ["path", "M278.7 158.0L512.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[12, "12 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [7, "7 cm", "g"]]}]}],
+    [{"k": "own", "marks": [["path", "M278.7 58.0L278.7 158.0", "o"], ["path", "M512.0 158.0L512.0 324.7", "g"], ["path", "M112.0 58.0L112.0 324.7", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[8, "?", "w", "d"]]}, {"parts": [[3, "3 cm", "o"], [5, "5 cm", "g"]]}]}],
+    {"k": "own", "marks": [["fill", 408, 103, 50, 50, "w"], ["t", 436, 130, "a = 7 cm", "b", 32], ["fill", 57, 166, 50, 50, "w"], ["t", 58, 172, "b =", "b", 32], ["t", 58, 210, "8 cm", "b", 32]], "crop": [-10, 0, 634, 383]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the number sentence for the missing side.",
+  "steps": [
+   "The bottom is the whole width: 10 cm.",
+   "The step is one part of it: 2 cm.",
+   "The missing side is the other part. Take the known part away from the whole.",
+   "So 10 − 2 = 8. Circle b)."
+  ],
+  "why": "A part is shorter than the whole. We subtract to find a part.",
+  "say": [
+   "The whole is 10.",
+   "One part is 2.",
+   "10 − 2 = 8.",
+   "I circle b)."
+  ],
+  "answer": "The number sentence is b) 10 − 2 = 8.",
+  "pic": {
+   "fp": "1nxakzm",
+   "make": [
+    ["Cut a 10 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 272.0, 400.0, 26, "p"], ["path", "M112.0 272.0h400.0v26h-400.0Z", "n"], ["t", 312.0, 285.0, "10 cm", "k", 19]]}],
+    ["Cut a strip of 2 cm. Put it on the step.", {"k": "own", "marks": [["fill", 112.0, 272.0, 400.0, 26, "p"], ["path", "M112.0 272.0h400.0v26h-400.0Z", "n"], ["t", 312.0, 285.0, "10 cm", "k", 19], ["fill", 412.0, 158.0, 100.0, 26, "o"], ["path", "M412.0 158.0h100.0v26h-100.0Z", "n"], ["t", 462.0, 171.0, "2 cm", "k", 19]]}],
+    ["Slide the 2 cm strip straight down. Put it on the 10 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 272.0, 400.0, 26, "p"], ["path", "M112.0 272.0h400.0v26h-400.0Z", "n"], ["t", 312.0, 285.0, "10 cm", "k", 19], ["fill", 412.0, 246.0, 100.0, 26, "o"], ["path", "M412.0 246.0h100.0v26h-100.0Z", "n"], ["t", 462.0, 259.0, "2 cm", "k", 19], ["t", 262.0, 259.0, "?", "r", 24]]}],
+    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[10, "10 cm", "p"]]}, {"parts": [[8, "?", "w", "d"], [2, "2 cm", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The ? is at the top. Is it longer or shorter than the bottom?", {"k": "own", "marks": [["ring", 236.0, 8, 52, 42]]}],
+    ["Trace the bottom. It goes all the way across. It is the whole: 10 cm.", {"k": "own", "marks": [["path", "M112.0 298.0L512.0 298.0", "p"]]}],
+    ["Draw a dashed line down. The step is one part: 2 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 298.0L512.0 298.0", "p"], ["line", 412.0, 164.0, 412.0, 172.0, "n"], ["line", 412.0, 182.0, 412.0, 190.0, "n"], ["line", 412.0, 200.0, 412.0, 208.0, "n"], ["line", 412.0, 218.0, 412.0, 226.0, "n"], ["line", 412.0, 236.0, 412.0, 244.0, "n"], ["line", 412.0, 254.0, 412.0, 262.0, "n"], ["line", 412.0, 272.0, 412.0, 280.0, "n"], ["line", 412.0, 290.0, 412.0, 295.0, "n"], ["path", "M412.0 158.0L512.0 158.0", "o"], ["path", "M112.0 58.0L412.0 58.0", "g"]]}],
+    ["Draw a bar. The whole is 10 cm. One part is 2 cm.", [{"k": "own", "marks": [["path", "M112.0 298.0L512.0 298.0", "p"], ["path", "M412.0 158.0L512.0 158.0", "o"], ["path", "M112.0 58.0L412.0 58.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[10, "10 cm", "p"]]}, {"parts": [[8, "?", "w", "d"], [2, "2 cm", "o"]]}]}]],
+    ["So choose the number sentence that takes the part away from the whole. Circle it.", [{"k": "own", "marks": [["ring", 236.0, 8, 52, 42]], "h": 170}, {"k": "cards", "items": ["a) 10 + 2 = 12", "b) 10 − 2 = 8", "c) 8 + 2 = 10"], "w": 3}]]
+   ]
+  },
+  "fill": ["8 cm"]
+ },
+ "youdo-0": {
+  "goal": "We find: the length of the missing left side.",
+  "steps": [
+   "2 short sides go down: 3 cm and 5 cm.",
+   "The left side is as long as these 2 parts together.",
+   "The missing side is the whole. Add the 2 parts.",
+   "So 3 + 5 = 8. The missing side is 8 cm."
+  ],
+  "why": "The 2 short sides together are as long as the opposite long side.",
+  "say": [
+   "The parts are 3 and 5.",
+   "3 + 5 = 8.",
+   "The missing side is 8 centimeters."
+  ],
+  "answer": "The missing side is 8 cm.",
+  "pic": {
+   "fp": "24eas2",
+   "make": [
+    ["Cut a 3 cm paper strip. Put it on the side that goes down 3 cm.", {"k": "own", "marks": [["fill", 186.0, 58.0, 26, 100.0, "o"], ["path", "M186.0 58.0h26v100.0h-26Z", "n"]]}],
+    ["Cut a 5 cm strip. Put it on the other side that goes down.", {"k": "own", "marks": [["fill", 186.0, 58.0, 26, 100.0, "o"], ["path", "M186.0 58.0h26v100.0h-26Z", "n"], ["fill", 319.3, 158.0, 26, 166.7, "g"], ["path", "M319.3 158.0h26v166.7h-26Z", "n"]]}],
+    ["Slide both strips to the left side. Put them end to end. They fit.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 100.0, "o"], ["path", "M112.0 58.0h26v100.0h-26Z", "n"], ["fill", 112.0, 158.0, 26, 166.7, "g"], ["path", "M112.0 158.0h26v166.7h-26Z", "n"]]}],
+    ["Put the 2 strips in one line on the table. How long are they together?", {"k": "bar", "rows": [{"parts": [[8, "?", "w", "d"]]}, {"parts": [[3, "3 cm", "o"], [5, "5 cm", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The left side has no number. It goes from top to bottom.", {"k": "own", "marks": [["ring", 60.0, 169.35, 44, 44]]}],
+    ["Trace the 2 short sides that go down: 3 cm and 5 cm.", {"k": "own", "marks": [["path", "M212.0 58.0L212.0 158.0", "o"], ["path", "M345.3 158.0L345.3 324.7", "g"]]}],
+    ["Draw a dashed line across. The left side has the same 2 parts.", {"k": "own", "marks": [["path", "M212.0 58.0L212.0 158.0", "o"], ["path", "M345.3 158.0L345.3 324.7", "g"], ["line", 118.0, 158.0, 126.0, 158.0, "n"], ["line", 136.0, 158.0, 144.0, 158.0, "n"], ["line", 154.0, 158.0, 162.0, 158.0, "n"], ["line", 172.0, 158.0, 180.0, 158.0, "n"], ["line", 190.0, 158.0, 198.0, 158.0, "n"], ["path", "M112.0 58.0L112.0 158.0", "o"], ["path", "M112.0 158.0L112.0 324.7", "g"]]}],
+    ["Draw a bar. The ? side is the whole. The parts are 3 cm and 5 cm.", [{"k": "own", "marks": [["path", "M112.0 58.0L112.0 158.0", "o"], ["path", "M112.0 158.0L112.0 324.7", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[8, "?", "w", "d"]]}, {"parts": [[3, "3 cm", "o"], [5, "5 cm", "g"]]}]}]],
+    ["So add the 2 parts. Write the length of the whole side.", [{"k": "own", "marks": [["ring", 60.0, 169.35, 44, 44]], "h": 170}, {"k": "eq", "rows": ["3 + 5 = ?"]}]]
+   ]
+  },
+  "fill": ["8", "8"]
+ },
+ "youdo-1": {
+  "goal": "We find: the length of the missing side.",
+  "steps": [
+   "The bottom is the whole width: 9 cm.",
+   "The top is one part of it: 5 cm.",
+   "The missing side is the other part. Take the known part away from the whole.",
+   "So 9 − 5 = 4. The missing side is 4 cm."
+  ],
+  "why": "A part is shorter than the whole. We subtract to find a part.",
+  "say": [
+   "The whole is 9.",
+   "One part is 5.",
+   "9 − 5 = 4.",
+   "The missing side is 4 centimeters."
+  ],
+  "answer": "The missing side is 4 cm.",
+  "pic": {
+   "fp": "czck2v",
+   "make": [
+    ["Cut a 9 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19]]}],
+    ["Cut a strip of 5 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19], ["fill", 112.0, 58.0, 222.2, 26, "o"], ["path", "M112.0 58.0h222.2v26h-222.2Z", "n"], ["t", 223.1, 71.0, "5 cm", "k", 19]]}],
+    ["Slide the 5 cm strip straight down. Put it on the 9 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19], ["fill", 112.0, 272.7, 222.2, 26, "o"], ["path", "M112.0 272.7h222.2v26h-222.2Z", "n"], ["t", 223.1, 285.7, "5 cm", "k", 19], ["t", 423.1, 285.7, "?", "r", 24]]}],
+    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[9, "9 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The step has no number. It goes across.", {"k": "own", "marks": [["ring", 429.6, 106.0, 44, 44]]}],
+    ["Trace the bottom. It goes all the way across. It is the whole: 9 cm.", {"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"]]}],
+    ["Draw a dashed line down. The top is one part: 5 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["line", 334.2, 164.0, 334.2, 172.0, "n"], ["line", 334.2, 182.0, 334.2, 190.0, "n"], ["line", 334.2, 200.0, 334.2, 208.0, "n"], ["line", 334.2, 218.0, 334.2, 226.0, "n"], ["line", 334.2, 236.0, 334.2, 244.0, "n"], ["line", 334.2, 254.0, 334.2, 262.0, "n"], ["line", 334.2, 272.0, 334.2, 280.0, "n"], ["line", 334.2, 290.0, 334.2, 298.0, "n"], ["line", 334.2, 308.0, 334.2, 316.0, "n"], ["path", "M112.0 58.0L334.2 58.0", "o"], ["path", "M334.2 158.0L512.0 158.0", "g"]]}],
+    ["Draw a bar. The whole is 9 cm. One part is 5 cm.", [{"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["path", "M112.0 58.0L334.2 58.0", "o"], ["path", "M334.2 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [4, "?", "w", "d"]]}]}]],
+    ["So subtract the part from the whole. Write the length of the step.", {"k": "own", "marks": [["ring", 429.6, 106.0, 44, 44]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the length of the bottom of the rectangle.",
+  "steps": [
+   "The missing side is the bottom.",
+   "The top is opposite the bottom.",
+   "Opposite sides of a rectangle are the same length.",
+   "So the bottom is the same as the top. It is 15 m."
+  ],
+  "why": "A rectangle has 2 pairs of equal sides.",
+  "say": [
+   "Top and bottom are opposite sides.",
+   "Opposite sides are equal.",
+   "The missing side is 15 meters."
+  ],
+  "answer": "The missing side is 15 m.",
+  "pic": {
+   "fp": "q80rig",
+   "make": [
+    ["Cut a paper strip as long as the top side. Write 15 m on it.", {"k": "own", "marks": [["fill", 112, 58, 240, 26, "o"], ["path", "M112 58h240v26h-240Z", "n"], ["t", 232.0, 71.0, "15 m", "k", 19]]}],
+    ["Slide the strip straight down to the bottom side. Does it fit?", {"k": "own", "marks": [["fill", 112, 132, 240, 26, "o"], ["path", "M112 132h240v26h-240Z", "n"], ["arrow", 232, 64, 232, 126, "r"]]}],
+    ["Do the same with a strip for the 6 m side. Slide it across. Does it fit?", {"k": "own", "marks": [["fill", 326, 58, 26, 100, "g"], ["path", "M326 58h26v100h-26Z", "n"], ["arrow", 318, 108, 146, 108, "g"]]}]
+   ],
+   "see": [
+    ["Look at the rectangle. The top is 15 m. The right side is 6 m.", {"k": "own", "marks": [["ring", 180, 4, 104, 46], ["ring", 360, 84, 86, 48]], "crop": [0, -4, 464, 226]}],
+    ["Trace the top and the bottom in red. They are opposite sides.", {"k": "own", "marks": [["path", "M112 58L352 58", "r"], ["path", "M112 158L352 158", "r"]]}],
+    ["Trace the left and right sides in green. They are opposite sides too.", {"k": "own", "marks": [["path", "M112 58L352 58", "r"], ["path", "M112 158L352 158", "r"], ["path", "M112 58L112 158", "g"], ["path", "M352 58L352 158", "g"]]}],
+    ["So find the side with the same color as the ? side. Write the same length.", {"k": "own", "marks": [["path", "M112 58L352 58", "r"], ["path", "M112 158L352 158", "r"], ["ring", 206, 168, 52, 54]], "crop": [0, -4, 464, 230]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the length of the bottom side.",
+  "steps": [
+   "2 short sides go across: 6 cm and 7 cm.",
+   "The bottom is as long as these 2 parts together.",
+   "The bottom is the whole. Add the 2 parts.",
+   "So 6 + 7 = 13. The missing side is 13 cm."
+  ],
+  "why": "The top and the step together are as wide as the bottom.",
+  "say": [
+   "The parts are 6 and 7.",
+   "6 + 7 = 13.",
+   "The bottom is 13 centimeters."
+  ],
+  "answer": "The missing side is 13 cm.",
+  "pic": {
+   "fp": "czck2v",
+   "make": [
+    ["Cut a 6 cm paper strip. Put it on the top side.", {"k": "own", "marks": [["fill", 112.0, 58.0, 184.60000000000002, 26, "o"], ["path", "M112.0 58.0h184.60000000000002v26h-184.60000000000002Z", "n"], ["t", 204.3, 71.0, "6 cm", "k", 19]]}],
+    ["Cut a 7 cm strip. Put it on the step.", {"k": "own", "marks": [["fill", 112.0, 58.0, 184.60000000000002, 26, "o"], ["path", "M112.0 58.0h184.60000000000002v26h-184.60000000000002Z", "n"], ["t", 204.3, 71.0, "6 cm", "k", 19], ["fill", 296.6, 158.0, 215.39999999999998, 26, "g"], ["path", "M296.6 158.0h215.39999999999998v26h-215.39999999999998Z", "n"], ["t", 404.3, 171.0, "7 cm", "k", 19]]}],
+    ["Slide both strips down to the bottom side. Put them end to end. They fit.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 184.60000000000002, 26, "o"], ["path", "M112.0 247.39999999999998h184.60000000000002v26h-184.60000000000002Z", "n"], ["t", 204.3, 260.4, "6 cm", "k", 19], ["fill", 296.6, 247.39999999999998, 215.39999999999998, 26, "g"], ["path", "M296.6 247.39999999999998h215.39999999999998v26h-215.39999999999998Z", "n"], ["t", 404.3, 260.4, "7 cm", "k", 19]]}],
+    ["Put the 2 strips in one line on the table. How long are they together?", {"k": "bar", "rows": [{"parts": [[13, "?", "w", "d"]]}, {"parts": [[6, "6 cm", "o"], [7, "7 cm", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The bottom has no number. It goes all the way across.", {"k": "own", "marks": [["ring", 286.0, 281.4, 52, 42]]}],
+    ["Trace the 2 short sides that go across: 6 cm and 7 cm.", {"k": "own", "marks": [["path", "M112.0 58.0L296.6 58.0", "o"], ["path", "M296.6 158.0L512.0 158.0", "g"]]}],
+    ["Draw a dashed line down. The bottom has the same 2 parts.", {"k": "own", "marks": [["path", "M112.0 58.0L296.6 58.0", "o"], ["path", "M296.6 158.0L512.0 158.0", "g"], ["line", 296.6, 164.0, 296.6, 172.0, "n"], ["line", 296.6, 182.0, 296.6, 190.0, "n"], ["line", 296.6, 200.0, 296.6, 208.0, "n"], ["line", 296.6, 218.0, 296.6, 226.0, "n"], ["line", 296.6, 236.0, 296.6, 244.0, "n"], ["line", 296.6, 254.0, 296.6, 262.0, "n"], ["path", "M112.0 273.4L296.6 273.4", "o"], ["path", "M296.6 273.4L512.0 273.4", "g"]]}],
+    ["Draw a bar. The ? side is the whole. The parts are 6 cm and 7 cm.", [{"k": "own", "marks": [["path", "M112.0 273.4L296.6 273.4", "o"], ["path", "M296.6 273.4L512.0 273.4", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[13, "?", "w", "d"]]}, {"parts": [[6, "6 cm", "o"], [7, "7 cm", "g"]]}]}]],
+    ["So add the 2 parts. Write the length of the bottom.", {"k": "own", "marks": [["ring", 286.0, 281.4, 52, 42]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M112.0 58.0L296.6 58.0", "o"], ["path", "M296.6 158.0L512.0 158.0", "g"]]},
+    {"k": "own", "marks": [["path", "M112.0 58.0L296.6 58.0", "o"], ["path", "M296.6 158.0L512.0 158.0", "g"], ["line", 296.6, 164.0, 296.6, 172.0, "n"], ["line", 296.6, 182.0, 296.6, 190.0, "n"], ["line", 296.6, 200.0, 296.6, 208.0, "n"], ["line", 296.6, 218.0, 296.6, 226.0, "n"], ["line", 296.6, 236.0, 296.6, 244.0, "n"], ["line", 296.6, 254.0, 296.6, 262.0, "n"], ["path", "M112.0 273.4L296.6 273.4", "o"], ["path", "M296.6 273.4L512.0 273.4", "g"]]},
+    [{"k": "own", "marks": [["path", "M112.0 273.4L296.6 273.4", "o"], ["path", "M296.6 273.4L512.0 273.4", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[13, "?", "w", "d"]]}, {"parts": [[6, "6 cm", "o"], [7, "7 cm", "g"]]}]}],
+    {"k": "own", "marks": [["fill", 276, 284, 72, 50, "w"], ["t", 312, 306, "13 cm", "b", 38]], "crop": [0, 0, 624, 340]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the length of side a and side b.",
+  "steps": [
+   "Side a is a part. The whole is 15 cm. The other part is 9 cm.",
+   "Subtract: 15 − 9 = 6.",
+   "Side b is a part too. The whole is 11 cm. The other part is 4 cm.",
+   "So 11 − 4 = 7. a = 6 cm and b = 7 cm."
+  ],
+  "why": "Both missing sides are parts. To find a part, subtract.",
+  "say": [
+   "Sides a and b are parts.",
+   "15 − 9 = 6.",
+   "11 − 4 = 7."
+  ],
+  "answer": "a = 6 cm and b = 7 cm.",
+  "pic": {
+   "fp": "zjus5",
+   "make": [
+    ["Side a: put a 15 cm paper strip on the bottom. Put a 9 cm strip on the top.", {"k": "own", "marks": [["fill", 112.0, 307.0, 375.0, 26, "p"], ["path", "M112.0 307.0h375.0v26h-375.0Z", "n"], ["t", 299.5, 320.0, "15 cm", "k", 19], ["fill", 112.0, 58.0, 225.0, 26, "o"], ["path", "M112.0 58.0h225.0v26h-225.0Z", "n"], ["t", 224.5, 71.0, "9 cm", "k", 19]]}],
+    ["Slide the 9 cm strip down. Side a is as long as the gap.", {"k": "own", "marks": [["fill", 112.0, 307.0, 375.0, 26, "p"], ["path", "M112.0 307.0h375.0v26h-375.0Z", "n"], ["t", 299.5, 320.0, "15 cm", "k", 19], ["fill", 112.0, 281.0, 225.0, 26, "o"], ["path", "M112.0 281.0h225.0v26h-225.0Z", "n"], ["t", 224.5, 294.0, "9 cm", "k", 19], ["t", 412.0, 294.0, "?", "r", 24]]}],
+    ["Side b: put an 11 cm strip on the left. Put a 4 cm strip on the short side.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 275.0, "p"], ["path", "M112.0 58.0h26v275.0h-26Z", "n"], ["fill", 311.0, 58.0, 26, 100.0, "o"], ["path", "M311.0 58.0h26v100.0h-26Z", "n"]]}],
+    ["Slide the 4 cm strip across. Side b is as long as the gap under it.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 275.0, "p"], ["path", "M112.0 58.0h26v275.0h-26Z", "n"], ["fill", 138.0, 58.0, 26, 100.0, "o"], ["path", "M138.0 58.0h26v100.0h-26Z", "n"], ["t", 151.0, 245.5, "?", "r", 24]]}]
+   ],
+   "see": [
+    ["Look at the shape. 2 sides have no number: a and b.", {"k": "own", "marks": [["ring", 409, 101, 54, 54], ["ring", 490, 218, 54, 54]]}],
+    ["Side a goes across. The bottom is the whole. The top and a are the parts.", {"k": "own", "marks": [["path", "M112.0 333.0L487.0 333.0", "p"], ["line", 337.0, 164.0, 337.0, 172.0, "n"], ["line", 337.0, 182.0, 337.0, 190.0, "n"], ["line", 337.0, 200.0, 337.0, 208.0, "n"], ["line", 337.0, 218.0, 337.0, 226.0, "n"], ["line", 337.0, 236.0, 337.0, 244.0, "n"], ["line", 337.0, 254.0, 337.0, 262.0, "n"], ["line", 337.0, 272.0, 337.0, 280.0, "n"], ["line", 337.0, 290.0, 337.0, 298.0, "n"], ["line", 337.0, 308.0, 337.0, 316.0, "n"], ["line", 337.0, 326.0, 337.0, 330.0, "n"], ["path", "M112.0 58.0L337.0 58.0", "o"], ["path", "M337.0 158.0L487.0 158.0", "g"]]}],
+    ["Draw a bar for a. The whole is 15 cm. One part is 9 cm.", [{"k": "own", "marks": [["path", "M112.0 333.0L487.0 333.0", "p"], ["path", "M112.0 58.0L337.0 58.0", "o"], ["path", "M337.0 158.0L487.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [6, "?", "w", "d"]]}]}]],
+    ["Side b goes down. The left side is the whole: 11 cm. One part is 4 cm.", [{"k": "own", "marks": [["path", "M112.0 58.0L112.0 333.0", "p"], ["line", 118.0, 158.0, 126.0, 158.0, "n"], ["line", 136.0, 158.0, 144.0, 158.0, "n"], ["line", 154.0, 158.0, 162.0, 158.0, "n"], ["line", 172.0, 158.0, 180.0, 158.0, "n"], ["line", 190.0, 158.0, 198.0, 158.0, "n"], ["line", 208.0, 158.0, 216.0, 158.0, "n"], ["line", 226.0, 158.0, 234.0, 158.0, "n"], ["line", 244.0, 158.0, 252.0, 158.0, "n"], ["line", 262.0, 158.0, 270.0, 158.0, "n"], ["line", 280.0, 158.0, 288.0, 158.0, "n"], ["line", 298.0, 158.0, 306.0, 158.0, "n"], ["line", 316.0, 158.0, 324.0, 158.0, "n"], ["path", "M337.0 58.0L337.0 158.0", "o"], ["path", "M487.0 158.0L487.0 333.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[11, "11 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [7, "?", "w", "d"]]}]}]],
+    ["So subtract 2 times. Write the length of a and of b.", {"k": "own", "marks": [["ring", 409, 101, 54, 54], ["ring", 490, 218, 54, 54]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M112.0 333.0L487.0 333.0", "p"], ["path", "M112.0 58.0L337.0 58.0", "o"], ["path", "M337.0 158.0L487.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [6, "?", "w", "d"]]}]}],
+    [{"k": "own", "marks": [["path", "M112.0 333.0L487.0 333.0", "p"], ["path", "M112.0 58.0L337.0 58.0", "o"], ["path", "M337.0 158.0L487.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [6, "6 cm", "g"]]}]}],
+    [{"k": "own", "marks": [["path", "M112.0 58.0L112.0 333.0", "p"], ["line", 118.0, 158.0, 126.0, 158.0, "n"], ["line", 136.0, 158.0, 144.0, 158.0, "n"], ["line", 154.0, 158.0, 162.0, 158.0, "n"], ["line", 172.0, 158.0, 180.0, 158.0, "n"], ["line", 190.0, 158.0, 198.0, 158.0, "n"], ["line", 208.0, 158.0, 216.0, 158.0, "n"], ["line", 226.0, 158.0, 234.0, 158.0, "n"], ["line", 244.0, 158.0, 252.0, 158.0, "n"], ["line", 262.0, 158.0, 270.0, 158.0, "n"], ["line", 280.0, 158.0, 288.0, 158.0, "n"], ["line", 298.0, 158.0, 306.0, 158.0, "n"], ["line", 316.0, 158.0, 324.0, 158.0, "n"], ["path", "M337.0 58.0L337.0 158.0", "o"], ["path", "M487.0 158.0L487.0 333.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[11, "11 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [7, "?", "w", "d"]]}]}],
+    {"k": "own", "marks": [["fill", 411, 103, 50, 50, "w"], ["t", 496, 128, "a = 6 cm", "b", 32], ["fill", 492, 221, 50, 50, "w"], ["t", 566, 246, "b = 7 cm", "b", 32]], "crop": [-6, 0, 650, 391]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the length of the missing side.",
+  "steps": [
+   "The left side is the whole height: 11 cm.",
+   "The short side at the top is one part: 4 cm.",
+   "The missing side is the other part. Take 4 away from 11.",
+   "So 11 − 4 = 7. The missing side is 7 cm."
+  ],
+  "why": "A part is shorter than the whole. We subtract to find a part.",
+  "say": [
+   "The whole is 11.",
+   "One part is 4.",
+   "11 − 4 = 7.",
+   "The missing side is 7 centimeters."
+  ],
+  "answer": "The missing side is 7 cm.",
+  "pic": {
+   "fp": "czck2v",
+   "make": [
+    ["Cut an 11 cm paper strip. Put it on the left side.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 275.0, "p"], ["path", "M112.0 58.0h26v275.0h-26Z", "n"]]}],
+    ["Cut a 4 cm strip. Put it on the short side at the top that goes down.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 275.0, "p"], ["path", "M112.0 58.0h26v275.0h-26Z", "n"], ["fill", 186.0, 58.0, 26, 100.0, "o"], ["path", "M186.0 58.0h26v100.0h-26Z", "n"]]}],
+    ["Slide the 4 cm strip across to the 11 cm strip. Look at the gap under it.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 275.0, "p"], ["path", "M112.0 58.0h26v275.0h-26Z", "n"], ["fill", 138.0, 58.0, 26, 100.0, "o"], ["path", "M138.0 58.0h26v100.0h-26Z", "n"], ["t", 151.0, 245.5, "?", "r", 24]]}],
+    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[11, "11 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [7, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The ? side goes down. Is it the whole height or a part?", {"k": "own", "marks": [["ring", 316.0, 223.5, 44, 44]]}],
+    ["Trace the left side. It goes from top to bottom. It is the whole: 11 cm.", {"k": "own", "marks": [["path", "M112.0 58.0L112.0 333.0", "p"]]}],
+    ["Draw a dashed line across. One part is 4 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 58.0L112.0 333.0", "p"], ["line", 118.0, 158.0, 126.0, 158.0, "n"], ["line", 136.0, 158.0, 144.0, 158.0, "n"], ["line", 154.0, 158.0, 162.0, 158.0, "n"], ["line", 172.0, 158.0, 180.0, 158.0, "n"], ["line", 190.0, 158.0, 198.0, 158.0, "n"], ["path", "M212.0 58.0L212.0 158.0", "o"], ["path", "M312.0 158.0L312.0 333.0", "g"]]}],
+    ["Draw a bar. The whole is 11 cm. One part is 4 cm.", [{"k": "own", "marks": [["path", "M112.0 58.0L112.0 333.0", "p"], ["path", "M212.0 58.0L212.0 158.0", "o"], ["path", "M312.0 158.0L312.0 333.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[11, "11 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [7, "?", "w", "d"]]}]}]],
+    ["So subtract the part from the whole. Write the length.", {"k": "own", "marks": [["ring", 316.0, 223.5, 44, 44]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the number sentence for the missing side.",
+  "steps": [
+   "The bottom is the whole width: 14 cm.",
+   "The top is one part of it: 6 cm.",
+   "The missing side is the other part. Take the known part away from the whole.",
+   "So 14 − 6 = 8. Circle b)."
+  ],
+  "why": "A part is shorter than the whole. We subtract to find a part.",
+  "say": [
+   "The whole is 14.",
+   "One part is 6.",
+   "14 − 6 = 8.",
+   "I circle b)."
+  ],
+  "answer": "The number sentence is b) 14 − 6 = 8.",
+  "pic": {
+   "fp": "7n11me",
+   "make": [
+    ["Cut a 14 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19]]}],
+    ["Cut a strip of 6 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19], ["fill", 112.0, 58.0, 171.39999999999998, 26, "o"], ["path", "M112.0 58.0h171.39999999999998v26h-171.39999999999998Z", "n"], ["t", 197.7, 71.0, "6 cm", "k", 19]]}],
+    ["Slide the 6 cm strip straight down. Put it on the 14 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19], ["fill", 112.0, 177.4, 171.39999999999998, 26, "o"], ["path", "M112.0 177.4h171.39999999999998v26h-171.39999999999998Z", "n"], ["t", 197.7, 190.4, "6 cm", "k", 19], ["t", 397.7, 190.4, "?", "r", 24]]}],
+    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[14, "14 cm", "p"]]}, {"parts": [[6, "6 cm", "o"], [8, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. The ? is on the step. Is it longer or shorter than the bottom?", {"k": "own", "marks": [["ring", 412.3, 106.0, 44, 44]]}],
+    ["Trace the bottom. It goes all the way across. It is the whole: 14 cm.", {"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"]]}],
+    ["Draw a dashed line down. The top is one part: 6 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"], ["line", 283.4, 164.0, 283.4, 172.0, "n"], ["line", 283.4, 182.0, 283.4, 190.0, "n"], ["line", 283.4, 200.0, 283.4, 208.0, "n"], ["line", 283.4, 218.0, 283.4, 226.0, "n"], ["path", "M112.0 58.0L283.4 58.0", "o"], ["path", "M283.4 158.0L512.0 158.0", "g"]]}],
+    ["Draw a bar. The whole is 14 cm. One part is 6 cm.", [{"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"], ["path", "M112.0 58.0L283.4 58.0", "o"], ["path", "M283.4 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[14, "14 cm", "p"]]}, {"parts": [[6, "6 cm", "o"], [8, "?", "w", "d"]]}]}]],
+    ["So choose the number sentence that takes the part away from the whole. Circle it.", [{"k": "own", "marks": [["ring", 412.3, 106.0, 44, 44]], "h": 160}, {"k": "cards", "items": ["a) 14 + 6 = 20", "b) 14 − 6 = 8", "c) 8 − 6 = 2"], "w": 3}]]
+   ]
+  },
+  "fill": ["8 cm"]
+ },
+ "youdo-7": {
+  "goal": "We find: why Reem is wrong, and the missing side.",
+  "steps": [
+   "The bottom is the whole width: 13 cm.",
+   "Reem says 22 cm. That is longer than the whole bottom. It cannot be right.",
+   "The missing side is a part of the bottom. The other part is 9 cm.",
+   "So subtract: 13 − 9 = 4. The missing side is 4 cm."
+  ],
+  "why": "A part cannot be longer than the whole. We subtract to find a part.",
+  "say": [
+   "The missing side is a part.",
+   "I subtract to find a part.",
+   "13 − 9 = 4 centimeters."
+  ],
+  "answer": "Reem is wrong because the missing side is a part. 13 − 9 = 4, so it is 4 cm.",
+  "pic": {
+   "fp": "dzrl06",
+   "make": [
+    ["Cut a 13 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19]]}],
+    ["Cut a strip of 9 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19], ["fill", 112.0, 58.0, 276.9, 26, "o"], ["path", "M112.0 58.0h276.9v26h-276.9Z", "n"], ["t", 250.45, 71.0, "9 cm", "k", 19]]}],
+    ["Slide the 9 cm strip straight down. Put it on the 13 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19], ["fill", 112.0, 221.39999999999998, 276.9, 26, "o"], ["path", "M112.0 221.39999999999998h276.9v26h-276.9Z", "n"], ["t", 250.45, 234.39999999999998, "9 cm", "k", 19], ["t", 450.45, 234.39999999999998, "?", "r", 24]]}],
+    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[13, "13 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the shape. Reem adds 13 cm and 9 cm to find the ? side.", {"k": "own", "marks": [["ring", 254, 281.4, 116, 44], ["ring", 203, 6, 95, 44], ["ring", 448.2, 106.0, 44, 44]]}],
+    ["Draw Reem's sum: 22 cm. It is longer than the whole bottom!", [{"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"]], "h": 160}, {"k": "bar", "rows": [{"lab": "bottom", "parts": [[13, "13 cm", "p"]]}, {"lab": "Reem", "parts": [[13, "13 cm", "p"], [9, "9 cm", "o"]], "top": "22 cm"}]}]],
+    ["Draw a dashed line down. The top and the ? side fit over the bottom.", {"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"], ["line", 388.9, 164.0, 388.9, 172.0, "n"], ["line", 388.9, 182.0, 388.9, 190.0, "n"], ["line", 388.9, 200.0, 388.9, 208.0, "n"], ["line", 388.9, 218.0, 388.9, 226.0, "n"], ["line", 388.9, 236.0, 388.9, 244.0, "n"], ["line", 388.9, 254.0, 388.9, 262.0, "n"], ["path", "M112.0 58.0L388.9 58.0", "o"], ["path", "M388.9 158.0L512.0 158.0", "g"]]}],
+    ["Draw a bar for the bottom: 13 cm. The top is 9 cm of it.", [{"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"], ["path", "M112.0 58.0L388.9 58.0", "o"], ["path", "M388.9 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[13, "13 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [4, "?", "w", "d"]]}]}]],
+    ["So finish the sentence. Is the ? side a part or the whole? Then subtract.", [{"k": "own", "marks": [["ring", 448.2, 106.0, 44, 44]], "h": 160}, {"k": "cards", "items": ["part", "whole", "13 − 9 = ?"]}]]
+   ]
+  },
+  "fill": ["4", "4"]
+ },
+ "exit-0": {
+  "goal": "We find: the missing side.",
+  "steps": [
+   "Find the whole. The bottom side is 6 cm.",
+   "Find the part. The top side is 4 cm.",
+   "So 6 − 4 = 2. The missing side is 2 cm."
+  ],
+  "why": "The top side and the missing side together are as long as the bottom side.",
+  "say": [
+   "The whole is 6 cm.",
+   "One part is 4 cm.",
+   "6 − 4 = 2."
+  ],
+  "answer": "2 cm",
+  "keep": [{"k": "own", "marks": [["ring", 212, 316, 100, 46]]}, {"k": "own", "marks": [["ring", 212, 316, 100, 46], ["ring", 162, 6, 100, 46]]}, {"k": "own", "marks": [["fill", 340, 102, 60, 44, "w"], ["t", 366, 128, "2 cm", "b", 36]]}]
+ },
+ "exit-1": {
+  "goal": "We find: the missing side on the left.",
+  "steps": [
+   "The missing side goes up and down, on the left.",
+   "Find the 2 sides on the right that go up and down: 4 cm and 3 cm.",
+   "Together they are as long as the missing side. Add: 4 + 3.",
+   "So 4 + 3 = 7. The missing side is 7 cm."
+  ],
+  "why": "The 2 short vertical sides on the right are as long as the left side.",
+  "say": [
+   "I find the vertical sides.",
+   "4 + 3 = 7.",
+   "The missing side is 7 cm."
+  ],
+  "answer": "The missing side is 7 cm.",
+  "keep": [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"]]}, {"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"]]}, [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"]], "h": 300}, {"k": "gk", "p": [["eq", "4 + 3 = [?]", 36]]}], [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"], ["fill", 50, 150, 54, 52, "w"], ["t", 58, 176, "7 cm", "b", 30]], "h": 300}, {"k": "gk", "p": [["eq", "4 + 3 = {b:7} cm", 36]]}]]
+ }
+}

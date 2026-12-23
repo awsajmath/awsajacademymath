@@ -22,7 +22,7 @@ def J(v, n=10, maxv=1000, labels=None, **k):
 
 WARM4 = [
     calc("3 × 10 =", "30", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(9, 50, r=96), "{B} p.m."), "9:50", "What time does the clock show? It is night.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(9, 20, r=96), "{B} p.m."), "9:20", "What time does the clock show? It is night.", "Time", "last week"),
     dict(q='<p class="big">64 + 29</p>', a="93", slide="64 + 29 = ___ (column method)", strand="Add 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Complete.", None, "1 kg = {B} g"), "1,000", "1 kg = ___ g", "Mass", "last month"),
@@ -61,7 +61,7 @@ L = dict(
         dict(prompt="Write the volume.", svg=J(400), work=fr("{B} mL"), a="400 mL"),
         dict(prompt="Write the volume.", svg=J(1600, maxv=2000, n=10, labels=[5, 10]), work=fr("{B} L {B} mL"), a="1 L 600 mL"),
         dict(prompt="Shade the jug to show 600 mL.", svg=J(None, n=5, labels="all", write=True), work="", a="Shade up to the 600 mL mark (the 3rd mark)."),
-        dict(prompt="Tiny says: “300 mL is more than 3 L.” Circle True or False.", svg=None, work=TF + fr("3 L = {B} mL"), a="False; 3,000"),
+        dict(prompt="Dhiyab says: “300 mL is more than 3 L.” Circle True or False.", svg=None, work=TF + fr("3 L = {B} mL"), a="False; 3,000"),
     ],
     youdo=[
         dict(wide=True, stars=1, prompt="Write the volume.", svg=J(300), work=fr("{B} mL"), a="300 mL"),
@@ -104,7 +104,7 @@ L["guide"] = guide(
                "<b>Writes 1,300 mL or 1.3 L:</b> “Say it: 1 L and 300 mL.”"],
     talk="Partner A counts the intervals, partner B says “each is ___ mL”. Together read the level.",
     wedo_watch=["<b>Shades to the 6th mark:</b> “Each mark is 200 mL. 200, 400, 600: the 3rd mark.”",
-                "<b>Agrees with Tiny:</b> “3 L is 3,000 mL. Which is more?”"],
+                "<b>Agrees with Dhiyab:</b> “3 L is 3,000 mL. Which is more?”"],
     stuck="Forced choice: “100 or 200 each?” then “How do you know?” Start with a 10-interval jug.",
     indep="Check every student's first ★ problem within 2 minutes. A measuring jug and water at a station. Read each question aloud.",
     skip="Protect: find the interval, read below 1 L, read “1 L and ___ mL”. Leave halfway marks and comparing jugs until reading is secure.",
@@ -146,7 +146,7 @@ attach(L, {
           "Frame: “The volume is 1 L and 600 mL.”", "Turn the scale into a number line.", "Writing 1 L 300 mL. Response: “Each interval is 200 mL.”", tools=[JG(1600, 2000, 200)]),
         N("In this problem we shade a jug.", "Each interval is 200 mL; 600 mL is the 3rd mark.", ["1,000 ÷ 5 = 200.", "Count 200, 400, 600.", "Shade up to that mark."],
           "Frame: “600 mL is 3 intervals.”", "Put a finger on each mark as you count.", "Shading to the 6th mark. Response: “Each mark is 200.”", tools=[JG(600, 1000, 200)]),
-        N("In this problem we check Tiny's idea.", "3 L is 3,000 mL, which is much more than 300 mL.", ["Change 3 L to mL: 3,000.", "Compare 300 and 3,000.", "Circle False."],
+        N("In this problem we check Dhiyab's idea.", "3 L is 3,000 mL, which is much more than 300 mL.", ["Change 3 L to mL: 3,000.", "Compare 300 and 3,000.", "Circle False."],
           "Frame: “3 L is 3,000 mL, so it is more.”", "Show a 3 L bottle and a cup.", "Circling True. Response: “Which unit is bigger?”", tools=[CV]),
     ],
     "youdo": [
@@ -226,9 +226,9 @@ close_gaps(L, {
     dict(intro="In this box we find 3 × 10.", steps=["3 groups of 10.", "Count in 10s: 10, 20, 30."], point="3 tens is 30.",
          ell="Frame: “3 × 10 = ___.”", tier2="Use 3 rods.", watch="Writing 13. Response: “3 groups of 10. Count in 10s.”", tools=[BUN(30)],
          support=S(["Put out 3 rods. Count in 10s."], ["Draw 3 sticks of 10."], "“3 tens is 30.”", [BUN(30)])),
-    dict(intro="In this box we read the time.", steps=["The short hand is nearly at 10: still 9.", "The long hand is on 10: 50 minutes.", "Write 9:50."], point="The short hand has not reached 10 yet, so the hour is 9.",
-         ell="Frame: “It is ___ at night.”", tier2="Count in 5s round a clock.", watch="Writing 10:50. Response: “Has the short hand reached 10?”", tools=[CLK("9:50")],
-         support=S(["Set a clock to 9:00. Move the long hand to 10, counting in 5s: 50."], ["Draw the clock. Write the 5s by the numbers."], "“Long hand on 10: 50 minutes.”", [CLK("9:50")])),
+    dict(intro="In this box we read the time.", steps=["The short hand is past 9: the hour is 9.", "The long hand is on 4: 20 minutes.", "Write 9:20."], point="The short hand has not reached 10 yet, so the hour is 9.",
+         ell="Frame: “It is ___ at night.”", tier2="Count in 5s round a clock.", watch="Writing 9:04. Response: “Count in 5s to the long hand: 5, 10, 15, 20.”", tools=[CLK("9:20")],
+         support=S(["Set a clock to 9:00. Move the long hand to 4, counting in 5s: 20."], ["Draw the clock. Write the 5s by the numbers."], "“Long hand on 4: 20 minutes.”", [CLK("9:20")])),
     dict(intro="In this box we add 64 + 29.", steps=["Ones: 4 + 9 = 13. Exchange.", "Tens: 6 + 2 + 1 = 9.", "Write 93."], point="13 ones is 1 ten and 3 ones.",
          ell="Frame: “64 + 29 = ___.”", tier2="Build with base 10.", watch="Writing 83. Response: “Add the exchanged ten.”", tools=[COL("+", 64, 29)],
          support=S(["Build 64 and 29. Swap 10 cubes for a rod: 93."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(93), COL("+", 64, 29)])),
@@ -247,7 +247,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 3 × 10 with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 (the number cards): 30', tool={'k': 'bundles', 'tens': 3, 'ones': 0}),
-        dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['9:45', '9:50', '9:55'], answer='9:50', correct_when='Points to or taps 9:50: 9:50', tool={'k': 'clock', 'time': '9:50'}),
+        dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['9:15', '9:20', '9:25'], answer='9:20', correct_when='Points to or taps 9:20: 9:20', tool={'k': 'clock', 'time': '9:20'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 64 + 29 with your number cards.', choices=[92, 93, 94], answer=93, correct_when='Shows 93 (the number cards): 93'),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[900, 1000, 1100], answer=1000, correct_when='Shows 1000 (number cards, arrow cards or base ten): 1,000', tool={'k': 'convert', 'pair': 'kg-g', 'rows': [1]}),
     ],

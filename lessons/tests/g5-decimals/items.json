@@ -27,22 +27,41 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W08",
+   "test_week": "W09",
    "lessons": [
     {
-     "id": "G5_Place_value_within_1",
-     "title": "Place value within 1",
+     "id": "G5_Multiply_by_10_100_and_1000",
+     "title": "Multiply by 10, 100 and 1,000",
      "week": "W05",
      "codes": [
-      "5.NBT.A.1",
-      "5.NBT.A.3"
+      "5.NBT.A.2"
      ],
      "tested": true
     },
     {
+     "id": "G5_Divide_by_10_100_and_1000",
+     "title": "Divide by 10, 100 and 1,000",
+     "week": "W05",
+     "codes": [
+      "5.NBT.A.2",
+      "5.NBT.B.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Place_value_within_1",
+     "title": "Place value within 1",
+     "week": "W06",
+     "codes": [
+      "5.NBT.A.1",
+      "5.NBT.A.3"
+     ],
+     "tested": false
+    },
+    {
      "id": "G5_Place_value_integers_and_decimals",
      "title": "Place value - integers and decimals",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "5.NBT.A.1",
       "5.NBT.A.3"
@@ -52,7 +71,7 @@
     {
      "id": "G5_Compare_digit_values",
      "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-     "week": "W05",
+     "week": "W07",
      "codes": [
       "5.NBT.A.1"
      ],
@@ -61,16 +80,16 @@
     {
      "id": "G5_Read_write_decimals_thousandths",
      "title": "Read and write decimals to thousandths in word form and expanded form",
-     "week": "W05",
+     "week": "W07",
      "codes": [
       "5.NBT.A.3.A"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Round_decimals",
      "title": "Round decimals",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "5.NBT.A.4"
      ],
@@ -79,27 +98,8 @@
     {
      "id": "G5_Add_and_subtract_decimals",
      "title": "Add and subtract decimals",
-     "week": "W07",
+     "week": "W08",
      "codes": [
-      "5.NBT.B.7"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Multiply_by_10_100_and_1000",
-     "title": "Multiply by 10, 100 and 1,000",
-     "week": "W07",
-     "codes": [
-      "5.NBT.A.2"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Divide_by_10_100_and_1000",
-     "title": "Divide by 10, 100 and 1,000",
-     "week": "W07",
-     "codes": [
-      "5.NBT.A.2",
       "5.NBT.B.7"
      ],
      "tested": true
@@ -107,7 +107,7 @@
     {
      "id": "G5_Powers_of_10_with_exponents",
      "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "G5_Multiply_decimals_by_integers",
      "title": "Multiply decimals by integers",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -134,7 +134,7 @@
     {
      "id": "G5_Divide_decimals_by_integers",
      "title": "Divide decimals by integers",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -143,7 +143,7 @@
     {
      "id": "G5_Divide_by_a_decimal",
      "title": "Divide by a decimal",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -152,7 +152,7 @@
     {
      "id": "G5_Multiply_and_divide_decimals_in_context",
      "title": "Multiply and divide decimals in context",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -165,25 +165,25 @@
     "findings": [
      {
       "level": "WARN",
-      "where": "G5.NBT.3 Standard pre 2",
+      "where": "G5.NBT.3 Standard pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Place_value_integers_and_decimals as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.NBT.3 Standard pre 3",
+      "where": "G5.NBT.3 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Round_decimals as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.NBT.3 Standard post 2",
+      "where": "G5.NBT.3 Standard post 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Place_value_integers_and_decimals as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.NBT.3 Standard post 3",
+      "where": "G5.NBT.3 Standard post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Round_decimals as the lesson has it"
      },
@@ -191,19 +191,19 @@
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Place value within 1\" (G5_Place_value_within_1, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W07) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W08) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -215,19 +215,19 @@
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W09) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W09) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-decimals/standard-pre.pdf",
      "key": "g5-decimals/standard-pre-key.pdf",
      "pages": 7,
@@ -237,47 +237,88 @@
        "id": "G5_NBT_3-standard-pre-1",
        "n": 1,
        "ccss": [
-        "5.NBT.A.1",
-        "5.NBT.A.3"
+        "5.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Follow the arrows. 6.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 6.7 × 10 = ? 6.7 × 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "67",
        "accept": [
-        "1"
+        "67"
        ],
-       "paper_answer": "False",
-       "answer_full": "False (8 hundredths). True. True.",
+       "paper_answer": "67",
+       "answer_full": "67",
        "points": 1,
-       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "0.08 = 8 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-1.png",
        "source_lesson": {
-        "id": "G5_Place_value_within_1",
-        "title": "Place value within 1",
-        "url": "/lessons/g5-place-value-within-1/",
+        "id": "G5_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
         "week": "W05",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "pv_shift"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "0.07": "0.08",
-        "7": "8"
+        "5.7": "6.7",
+        "57": "67"
        }
       },
       {
        "id": "G5_NBT_3-standard-pre-2",
        "n": 2,
+       "ccss": [
+        "5.NBT.A.2",
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
+       "prompt": "Follow the arrows. 54 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 54 ÷ 10 = ? 54 ÷ 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5.4",
+       "accept": [
+        "5.4"
+       ],
+       "paper_answer": "5.4",
+       "answer_full": "5.4",
+       "points": 1,
+       "help": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "54 ÷ 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Divide_by_10_100_and_1000",
+        "title": "Divide by 10, 100 and 1,000",
+        "url": "/lessons/g5-divide-by-10-100-and-1000/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "pv_shift"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "64": "54",
+        "6.4": "5.4"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-pre-3",
+       "n": 3,
        "ccss": [
         "5.NBT.A.1",
         "5.NBT.A.3"
@@ -303,12 +344,12 @@
        "answer_line": "Tens: ___ Ones: ___ Tenths: ___ Hundredths: ___ Thousandths: ___ The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-2.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
         "url": "/lessons/g5-place-value-integers-and-decimals/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 1",
         "helper": "ch"
        },
@@ -316,8 +357,51 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_3-standard-pre-3",
-       "n": 3,
+       "id": "G5_NBT_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.A.3.A"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3.A",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. 4 + 0.2 + 0.08 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4.28",
+       "accept": [
+        "4.28"
+       ],
+       "paper_answer": "4.28",
+       "answer_full": "4.28",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Read the answer line: \"4 + 0.2 + 0.08 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Read the answer line: \"4 + 0.2 + 0.08 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 + 0.2 + 0.08 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.06": "0.08",
+        "0.4": "0.2",
+        "3": "4",
+        "3.46": "4.28"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-pre-5",
+       "n": 5,
        "ccss": [
         "5.NBT.A.4"
        ],
@@ -341,12 +425,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-3.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "line"
        },
@@ -354,8 +438,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_3-standard-pre-4",
-       "n": 4,
+       "id": "G5_NBT_3-standard-pre-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -379,12 +463,12 @@
        "answer_line": "42.35 + 3.12 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-4.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
         "url": "/lessons/g5-add-and-subtract-decimals/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "pv_calc"
        },
@@ -393,89 +477,6 @@
         "4.12": "3.12",
         "12.35": "42.35",
         "16.47": "45.47"
-       }
-      },
-      {
-       "id": "G5_NBT_3-standard-pre-5",
-       "n": 5,
-       "ccss": [
-        "5.NBT.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.2",
-       "prompt": "Follow the arrows. 6.7 × 10 = ?",
-       "form_prompt": "Follow the arrows. 6.7 × 10 = ? 6.7 × 10 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "67",
-       "accept": [
-        "67"
-       ],
-       "paper_answer": "67",
-       "answer_full": "67",
-       "points": 1,
-       "help": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "6.7 × 10 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "pv_shift"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.7": "6.7",
-        "57": "67"
-       }
-      },
-      {
-       "id": "G5_NBT_3-standard-pre-6",
-       "n": 6,
-       "ccss": [
-        "5.NBT.A.2",
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
-       "prompt": "Follow the arrows. 54 ÷ 10 = ?",
-       "form_prompt": "Follow the arrows. 54 ÷ 10 = ? 54 ÷ 10 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5.4",
-       "accept": [
-        "5.4"
-       ],
-       "paper_answer": "5.4",
-       "answer_full": "5.4",
-       "points": 1,
-       "help": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "54 ÷ 10 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-6.png",
-       "source_lesson": {
-        "id": "G5_Divide_by_10_100_and_1000",
-        "title": "Divide by 10, 100 and 1,000",
-        "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "pv_shift"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "64": "54",
-        "6.4": "5.4"
        }
       },
       {
@@ -509,7 +510,7 @@
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
         "url": "/lessons/g5-multiply-decimals-by-integers/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "colmul"
        },
@@ -551,7 +552,7 @@
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
         "url": "/lessons/g5-multiply-and-divide-decimals-in-context/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 1",
         "helper": "bar_model"
        },
@@ -567,7 +568,7 @@
      "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-decimals/standard-post.pdf",
      "key": "g5-decimals/standard-post-key.pdf",
      "pages": 3,
@@ -577,47 +578,88 @@
        "id": "G5_NBT_3-standard-post-1",
        "n": 1,
        "ccss": [
-        "5.NBT.A.1",
-        "5.NBT.A.3"
+        "5.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Follow the arrows. 8.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 8.7 × 10 = ? 8.7 × 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "87",
        "accept": [
-        "1"
+        "87"
        ],
-       "paper_answer": "False",
-       "answer_full": "False (6 hundredths). True. True.",
+       "paper_answer": "87",
+       "answer_full": "87",
        "points": 1,
-       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "0.06 = 6 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-1.png",
        "source_lesson": {
-        "id": "G5_Place_value_within_1",
-        "title": "Place value within 1",
-        "url": "/lessons/g5-place-value-within-1/",
+        "id": "G5_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
         "week": "W05",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "pv_shift"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "0.07": "0.06",
-        "7": "6"
+        "5.7": "8.7",
+        "57": "87"
        }
       },
       {
        "id": "G5_NBT_3-standard-post-2",
        "n": 2,
+       "ccss": [
+        "5.NBT.A.2",
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
+       "prompt": "Follow the arrows. 74 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 74 ÷ 10 = ? 74 ÷ 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7.4",
+       "accept": [
+        "7.4"
+       ],
+       "paper_answer": "7.4",
+       "answer_full": "7.4",
+       "points": 1,
+       "help": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "74 ÷ 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-2.png",
+       "source_lesson": {
+        "id": "G5_Divide_by_10_100_and_1000",
+        "title": "Divide by 10, 100 and 1,000",
+        "url": "/lessons/g5-divide-by-10-100-and-1000/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "pv_shift"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "64": "74",
+        "6.4": "7.4"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-post-3",
+       "n": 3,
        "ccss": [
         "5.NBT.A.1",
         "5.NBT.A.3"
@@ -643,12 +685,12 @@
        "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-2.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
         "url": "/lessons/g5-place-value-integers-and-decimals/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -656,8 +698,51 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_3-standard-post-3",
-       "n": 3,
+       "id": "G5_NBT_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.A.3.A"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3.A",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. 2 + 0.3 + 0.08 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2.38",
+       "accept": [
+        "2.38"
+       ],
+       "paper_answer": "2.38",
+       "answer_full": "2.38",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Read the answer line: \"2 + 0.3 + 0.08 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Read the answer line: \"2 + 0.3 + 0.08 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 + 0.3 + 0.08 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-4.png",
+       "source_lesson": {
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.06": "0.08",
+        "0.4": "0.3",
+        "3": "2",
+        "3.46": "2.38"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-post-5",
+       "n": 5,
        "ccss": [
         "5.NBT.A.4"
        ],
@@ -681,12 +766,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-3.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "line"
        },
@@ -694,8 +779,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_3-standard-post-4",
-       "n": 4,
+       "id": "G5_NBT_3-standard-post-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -719,12 +804,12 @@
        "answer_line": "22.35 + 3.82 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-4.png",
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
         "url": "/lessons/g5-add-and-subtract-decimals/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "pv_calc"
        },
@@ -733,89 +818,6 @@
         "4.12": "3.82",
         "12.35": "22.35",
         "16.47": "26.17"
-       }
-      },
-      {
-       "id": "G5_NBT_3-standard-post-5",
-       "n": 5,
-       "ccss": [
-        "5.NBT.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.2",
-       "prompt": "Follow the arrows. 8.7 × 10 = ?",
-       "form_prompt": "Follow the arrows. 8.7 × 10 = ? 8.7 × 10 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "87",
-       "accept": [
-        "87"
-       ],
-       "paper_answer": "87",
-       "answer_full": "87",
-       "points": 1,
-       "help": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "8.7 × 10 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-5.png",
-       "source_lesson": {
-        "id": "G5_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "pv_shift"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.7": "8.7",
-        "57": "87"
-       }
-      },
-      {
-       "id": "G5_NBT_3-standard-post-6",
-       "n": 6,
-       "ccss": [
-        "5.NBT.A.2",
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
-       "prompt": "Follow the arrows. 74 ÷ 10 = ?",
-       "form_prompt": "Follow the arrows. 74 ÷ 10 = ? 74 ÷ 10 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7.4",
-       "accept": [
-        "7.4"
-       ],
-       "paper_answer": "7.4",
-       "answer_full": "7.4",
-       "points": 1,
-       "help": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "74 ÷ 10 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-6.png",
-       "source_lesson": {
-        "id": "G5_Divide_by_10_100_and_1000",
-        "title": "Divide by 10, 100 and 1,000",
-        "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "pv_shift"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "64": "74",
-        "6.4": "7.4"
        }
       },
       {
@@ -849,7 +851,7 @@
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
         "url": "/lessons/g5-multiply-decimals-by-integers/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "colmul"
        },
@@ -891,7 +893,7 @@
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
         "url": "/lessons/g5-multiply-and-divide-decimals-in-context/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 1",
         "helper": "bar_model"
        },
@@ -909,12 +911,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W09",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G5_Compare_digit_values",
      "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "5.NBT.A.1"
      ],
@@ -923,7 +925,7 @@
     {
      "id": "G5_Place_value_within_1",
      "title": "Place value within 1",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "5.NBT.A.1",
       "5.NBT.A.3"
@@ -933,7 +935,7 @@
     {
      "id": "G5_Read_write_decimals_thousandths",
      "title": "Read and write decimals to thousandths in word form and expanded form",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "5.NBT.A.3.A"
      ],
@@ -952,7 +954,7 @@
     {
      "id": "G5_Round_decimals",
      "title": "Round decimals",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "5.NBT.A.4"
      ],
@@ -970,7 +972,7 @@
     {
      "id": "G5_Multiply_decimals_by_decimals",
      "title": "Multiply decimals by decimals",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -988,7 +990,7 @@
     {
      "id": "G5_Divide_by_a_decimal",
      "title": "Divide by a decimal",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -1075,13 +1077,13 @@
       "level": "WARN",
       "where": "G5.NBT.3 Priority",
       "rule": "sampled",
-      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W07) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-decimals/priority-pre.pdf",
      "key": "g5-decimals/priority-pre-key.pdf",
      "pages": 7,
@@ -1118,7 +1120,7 @@
         "id": "G5_Compare_digit_values",
         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
         "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 2",
         "helper": "pv"
        },
@@ -1157,7 +1159,7 @@
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1238,7 +1240,7 @@
         "id": "G5_Round_decimals",
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "line"
        },
@@ -1314,7 +1316,7 @@
         "id": "G5_Multiply_decimals_by_decimals",
         "title": "Multiply decimals by decimals",
         "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": "hgrid"
        },
@@ -1394,7 +1396,7 @@
         "id": "G5_Divide_by_a_decimal",
         "title": "Divide by a decimal",
         "url": "/lessons/g5-divide-by-a-decimal/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 1",
         "helper": "strip_q"
        },
@@ -1406,7 +1408,7 @@
      "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-decimals/priority-post.pdf",
      "key": "g5-decimals/priority-post-key.pdf",
      "pages": 3,
@@ -1444,7 +1446,7 @@
         "id": "G5_Compare_digit_values",
         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
         "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 1",
         "helper": "WR"
        },
@@ -1483,7 +1485,7 @@
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1564,7 +1566,7 @@
         "id": "G5_Round_decimals",
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "line"
        },
@@ -1641,7 +1643,7 @@
         "id": "G5_Multiply_decimals_by_decimals",
         "title": "Multiply decimals by decimals",
         "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1721,7 +1723,7 @@
         "id": "G5_Divide_by_a_decimal",
         "title": "Divide by a decimal",
         "url": "/lessons/g5-divide-by-a-decimal/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 2",
         "helper": "strip_q"
        },
@@ -1735,12 +1737,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W09",
+   "test_week": "W10",
    "lessons": [
     {
      "id": "G5_Place_value_within_1",
      "title": "Place value within 1",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "5.NBT.A.1",
       "5.NBT.A.3"
@@ -1750,7 +1752,7 @@
     {
      "id": "G5_Compare_digit_values",
      "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "5.NBT.A.1"
      ],
@@ -1759,7 +1761,7 @@
     {
      "id": "G5_Read_write_decimals_thousandths",
      "title": "Read and write decimals to thousandths in word form and expanded form",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "5.NBT.A.3.A"
      ],
@@ -1796,7 +1798,7 @@
     {
      "id": "G5_Multiply_decimals_by_decimals",
      "title": "Multiply decimals by decimals",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -1805,7 +1807,7 @@
     {
      "id": "G5_Divide_by_a_decimal",
      "title": "Divide by a decimal",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "5.NBT.B.7"
      ],
@@ -1892,7 +1894,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-decimals/essential-pre.pdf",
      "key": "g5-decimals/essential-pre-key.pdf",
      "pages": 7,
@@ -1930,7 +1932,7 @@
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1971,7 +1973,7 @@
         "id": "G5_Compare_digit_values",
         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
         "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "pv"
        },
@@ -2009,7 +2011,7 @@
         "id": "G5_Read_write_decimals_thousandths",
         "title": "Read and write decimals to thousandths in word form and expanded form",
         "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -2168,7 +2170,7 @@
         "id": "G5_Multiply_decimals_by_decimals",
         "title": "Multiply decimals by decimals",
         "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W08",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": "hgrid"
        },
@@ -2206,7 +2208,7 @@
         "id": "G5_Divide_by_a_decimal",
         "title": "Divide by a decimal",
         "url": "/lessons/g5-divide-by-a-decimal/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 1",
         "helper": "strip_q"
        },
@@ -2218,7 +2220,7 @@
      "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-decimals/essential-post.pdf",
      "key": "g5-decimals/essential-post-key.pdf",
      "pages": 3,
@@ -2256,7 +2258,7 @@
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -2298,7 +2300,7 @@
         "id": "G5_Compare_digit_values",
         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
         "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "WR"
        },
@@ -2336,7 +2338,7 @@
         "id": "G5_Read_write_decimals_thousandths",
         "title": "Read and write decimals to thousandths in word form and expanded form",
         "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -2496,7 +2498,7 @@
         "id": "G5_Multiply_decimals_by_decimals",
         "title": "Multiply decimals by decimals",
         "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W08",
+        "week": "W09",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2534,7 +2536,7 @@
         "id": "G5_Divide_by_a_decimal",
         "title": "Divide by a decimal",
         "url": "/lessons/g5-divide-by-a-decimal/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 2",
         "helper": "strip_q"
        },
@@ -2557,12 +2559,38 @@
   "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": true,
   "notes": [
-   "Skill 2 (Read and write decimals to thousandths in word form and expanded form): no G4 item of a G4 CCSS standard on its ladder, so G4 is skipped for it"
+   "Skill 3 (Round decimals): no G4 item of a G4 CCSS standard on its ladder, so G4 is skipped for it"
   ],
   "none_why": null,
   "skills": [
    {
     "n": 1,
+    "key_lesson": "G5_Multiply_by_10_100_and_1000",
+    "key_title": "Multiply by 10, 100 and 1,000",
+    "key_slug": "g5-multiply-by-10-100-and-1000",
+    "ccss": [
+     "5.NBT.A.2"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-multiples-of-10",
+      "lesson": "G2_Multiples_of_10",
+      "title": "Multiples of 10"
+     },
+     "G3": {
+      "slug": "g3-multiply-by-10",
+      "lesson": "G3_Multiply_by_10",
+      "title": "Multiply by 10"
+     },
+     "G4": {
+      "slug": "g4-multiply-by-10-100-and-1000",
+      "lesson": "G4_Multiply_by_10_100_and_1000",
+      "title": "Multiply by 10, 100 and 1,000"
+     }
+    }
+   },
+   {
+    "n": 2,
     "key_lesson": "G5_Compare_digit_values",
     "key_title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
     "key_slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
@@ -2576,9 +2604,9 @@
       "title": "Partition numbers to 1,000"
      },
      "G3": {
-      "slug": "g3-multiply-by-10",
-      "lesson": "G3_Multiply_by_10",
-      "title": "Multiply by 10"
+      "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+      "lesson": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+      "title": "Solve addition and subtraction word problems within 1,000 using bar models"
      },
      "G4": {
       "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
@@ -2588,29 +2616,29 @@
     }
    },
    {
-    "n": 2,
-    "key_lesson": "G5_Read_write_decimals_thousandths",
-    "key_title": "Read and write decimals to thousandths in word form and expanded form",
-    "key_slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+    "n": 3,
+    "key_lesson": "G5_Round_decimals",
+    "key_title": "Round decimals",
+    "key_slug": "g5-round-decimals",
     "ccss": [
-     "5.NBT.A.3.A"
+     "5.NBT.A.4"
     ],
     "rungs": {
      "G2": {
-      "slug": "g2-solve-one-step-word-problems-using-bar-models",
-      "lesson": "G2_One_step_word_problems_bar_models",
-      "title": "Solve one-step word problems using bar models"
+      "slug": "g2-estimate-on-a-number-line-to-1000",
+      "lesson": "G2_Estimate_on_a_number_line_to_1000",
+      "title": "Estimate on a number line to 1,000"
      },
      "G3": {
-      "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
-      "lesson": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
-      "title": "Solve addition and subtraction word problems within 1,000 using bar models"
+      "slug": "g3-round-to-the-nearest-100",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "title": "Round to the nearest 100"
      },
      "G4": null
     }
    },
    {
-    "n": 3,
+    "n": 4,
     "key_lesson": "G5_Add_and_subtract_decimals",
     "key_title": "Add and subtract decimals",
     "key_slug": "g5-add-and-subtract-decimals",
@@ -2634,65 +2662,33 @@
       "title": "Subtract decimals with the same number of decimal places"
      }
     }
-   },
-   {
-    "n": 4,
-    "key_lesson": "G5_Multiply_by_10_100_and_1000",
-    "key_title": "Multiply by 10, 100 and 1,000",
-    "key_slug": "g5-multiply-by-10-100-and-1000",
-    "ccss": [
-     "5.NBT.A.2"
-    ],
-    "rungs": {
-     "G2": {
-      "slug": "g2-multiples-of-10",
-      "lesson": "G2_Multiples_of_10",
-      "title": "Multiples of 10"
-     },
-     "G3": {
-      "slug": "g3-two-step-word-problems-with-the-four-operations",
-      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
-      "title": "Two-step word problems with the four operations"
-     },
-     "G4": {
-      "slug": "g4-multiply-by-10-100-and-1000",
-      "lesson": "G4_Multiply_by_10_100_and_1000",
-      "title": "Multiply by 10, 100 and 1,000"
-     }
-    }
    }
   ],
   "gate": {
    "fail": 0,
-   "warn": 6,
+   "warn": 5,
    "findings": [
     {
      "level": "WARN",
      "where": "G5.NBT.3 Part 1 1",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
-    },
-    {
-     "level": "WARN",
-     "where": "G5.NBT.3 Part 1 4",
-     "rule": "numbers",
      "msg": "no number to change: You Do 1 of G2_Multiples_of_10 as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.3 Part 1 7",
+     "where": "G5.NBT.3 Part 1 2",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
     },
     {
      "level": "WARN",
      "where": "G5.NBT.3 Part 1 8",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+     "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.3 Part 1 9",
+     "where": "G5.NBT.3 Part 1 10",
      "rule": "numbers",
      "msg": "no number to change: Exit ticket 2 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
     },
@@ -2700,7 +2696,7 @@
      "level": "WARN",
      "where": "G5.NBT.3 Part 1",
      "rule": "thin",
-     "msg": "Skill 2 (Read and write decimals to thousandths in word form and expanded form): no G4 item of a G4 CCSS standard on its ladder, so G4 is skipped for it"
+     "msg": "Skill 3 (Round decimals): no G4 item of a G4 CCSS standard on its ladder, so G4 is skipped for it"
     }
    ]
   },
@@ -2708,6 +2704,48 @@
    {
     "id": "G5_NBT_3-part1-G2-1",
     "n": 1,
+    "ccss": [
+     "2.NBT.A.2"
+    ],
+    "review": false,
+    "ccss_label": "2.NBT.A.2",
+    "prompt": "Count in 10s. Fill the track.",
+    "form_prompt": "Count in 10s. Fill the track. Type the 3 answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "220; 240; 250",
+    "accept": [
+     "220; 240; 250",
+     "220, 240, 250"
+    ],
+    "paper_answer": "220, 240, 250",
+    "answer_full": "220, 240, 250",
+    "points": 1,
+    "help": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Multiples_of_10",
+     "title": "Multiples of 10",
+     "url": "/lessons/g2-multiples-of-10/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "track"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-multiples-of-10"
+   },
+   {
+    "id": "G5_NBT_3-part1-G2-2",
+    "n": 2,
     "ccss": [
      "2.NBT.A.1",
      "2.NBT.A.3"
@@ -2733,7 +2771,7 @@
     "answer_line": "518 = ___ + ___ + ___",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-1.png",
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-2.png",
     "source_lesson": {
      "id": "G2_Partition_numbers_to_1000",
      "title": "Partition numbers to 1,000",
@@ -2745,57 +2783,58 @@
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G2",
-    "skill": 1,
-    "rung": "g2-partition-numbers-to-1000"
-   },
-   {
-    "id": "G5_NBT_3-part1-G2-2",
-    "n": 2,
-    "ccss": [
-     "2.OA.A.1"
-    ],
-    "review": false,
-    "ccss_label": "2.OA.A.1",
-    "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
-    "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "39",
-    "accept": [
-     "39"
-    ],
-    "paper_answer": "24 + 15 = ?",
-    "answer_full": "24 + 15 = ? · ? = 39",
-    "points": 1,
-    "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "24 + 15 = ? ? = ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-2.png",
-    "source_lesson": {
-     "id": "G2_One_step_word_problems_bar_models",
-     "title": "Solve one-step word problems using bar models",
-     "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "bm"
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "25": "15",
-     "34": "24",
-     "59": "39"
-    },
-    "grade": "G2",
     "skill": 2,
-    "rung": "g2-solve-one-step-word-problems-using-bar-models"
+    "rung": "g2-partition-numbers-to-1000"
    },
    {
     "id": "G5_NBT_3-part1-G2-3",
     "n": 3,
+    "ccss": [
+     "2.MD.B.6",
+     "2.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+    "prompt": "Find halfway between 700 and 900.",
+    "form_prompt": "Find halfway between 700 and 900. Halfway is ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "800",
+    "accept": [
+     "800"
+    ],
+    "paper_answer": "800",
+    "answer_full": "800",
+    "points": 1,
+    "help": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Halfway is ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-3.png",
+    "source_lesson": {
+     "id": "G2_Estimate_on_a_number_line_to_1000",
+     "title": "Estimate on a number line to 1,000",
+     "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "nl"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "600": "700",
+     "800": "900",
+     "700": "800"
+    },
+    "grade": "G2",
+    "skill": 3,
+    "rung": "g2-estimate-on-a-number-line-to-1000"
+   },
+   {
+    "id": "G5_NBT_3-part1-G2-4",
+    "n": 4,
     "ccss": [
      "2.NBT.B.7"
     ],
@@ -2819,7 +2858,7 @@
     "answer_line": "Total: ___ g",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-3.png",
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-4.png",
     "source_lesson": {
      "id": "G2_Add_two_numbers_across_a_10",
      "title": "Add two numbers (across a 10)",
@@ -2835,50 +2874,8 @@
      "765": "735"
     },
     "grade": "G2",
-    "skill": 3,
-    "rung": "g2-add-two-numbers-across-a-10"
-   },
-   {
-    "id": "G5_NBT_3-part1-G2-4",
-    "n": 4,
-    "ccss": [
-     "2.NBT.A.2"
-    ],
-    "review": false,
-    "ccss_label": "2.NBT.A.2",
-    "prompt": "Count in 10s. Fill the track.",
-    "form_prompt": "Count in 10s. Fill the track. Type the 3 answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "220; 240; 250",
-    "accept": [
-     "220; 240; 250",
-     "220, 240, 250"
-    ],
-    "paper_answer": "220, 240, 250",
-    "answer_full": "220, 240, 250",
-    "points": 1,
-    "help": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": null,
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-4.png",
-    "source_lesson": {
-     "id": "G2_Multiples_of_10",
-     "title": "Multiples of 10",
-     "url": "/lessons/g2-multiples-of-10/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "track"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G2",
     "skill": 4,
-    "rung": "g2-multiples-of-10"
+    "rung": "g2-add-two-numbers-across-a-10"
    },
    {
     "id": "G5_NBT_3-part1-G3-1",
@@ -2937,11 +2934,13 @@
     "prompt": "A school has 415 books. It buys 228 more. Find how many books it has now.",
     "form_prompt": "A school has 415 books. It buys 228 more. Find how many books it has now. ___ books",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "415 + 228 = 643",
+    "answer": "643",
     "accept": [
-     "415 + 228 = 643"
+     "643",
+     "415 + 228 = 643",
+     "228 + 415 = 643"
     ],
     "paper_answer": "415 + 228 = 643 books",
     "answer_full": "415 + 228 = 643 books",
@@ -2975,12 +2974,56 @@
     "id": "G5_NBT_3-part1-G3-3",
     "n": 7,
     "ccss": [
+     "3.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.NBT.A.1",
+    "prompt": "Round 743 to the nearest 100.",
+    "form_prompt": "Round 743 to the nearest 100. 743 is between (a) ___ and (b) ___ . 743 rounds to (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "700; 800; 700",
+    "accept": [
+     "700; 800; 700",
+     "700, 800, 700"
+    ],
+    "paper_answer": "743 is between 700 and 800",
+    "answer_full": "743 is between 700 and 800. It rounds to 700.",
+    "points": 1,
+    "help": "Say: \"Round 743 to the nearest 100.\" Read the answer line: \"743 is between blank and blank . 743 rounds to blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Round 743 to the nearest 100.\" Read the answer line: \"743 is between blank and blank . 743 rounds to blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "743 is between ___ and ___ . 743 rounds to ___",
+    "scoring": "teacher",
+    "picture": false,
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G3-3.png",
+    "source_lesson": {
+     "id": "G3_Round_to_the_nearest_100",
+     "title": "Round to the nearest 100",
+     "url": "/lessons/g3-round-to-the-nearest-100/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": ""
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "713": "743"
+    },
+    "grade": "G3",
+    "skill": 3,
+    "rung": "g3-round-to-the-nearest-100"
+   },
+   {
+    "id": "G5_NBT_3-part1-G3-4",
+    "n": 8,
+    "ccss": [
      "3.NBT.A.2"
     ],
     "review": false,
     "ccss_label": "3.NBT.A.2",
     "prompt": "Complete the column addition.",
-    "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+    "form_prompt": "Complete the column addition. 427 + 355 = ___",
     "form": "rephrased",
     "kind": "number",
     "choices": [],
@@ -2997,7 +3040,7 @@
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G3-3.png",
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G3-4.png",
     "source_lesson": {
      "id": "G3_Add_two_4digit_numbers_one_exchange",
      "title": "Add two 3-digit numbers - one exchange",
@@ -3009,54 +3052,56 @@
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G3",
-    "skill": 3,
-    "rung": "g3-add-two-4-digit-numbers-one-exchange"
-   },
-   {
-    "id": "G5_NBT_3-part1-G3-4",
-    "n": 8,
-    "ccss": [
-     "3.OA.D.8"
-    ],
-    "review": false,
-    "ccss_label": "3.OA.D.8",
-    "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
-    "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "2; 0. 20; 14",
-    "accept": [
-     "2; 0. 20; 14",
-     "2, 0. 20, 14"
-    ],
-    "paper_answer": "14 oranges",
-    "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
-    "points": 1,
-    "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "5 × 4 = ___ ___ − 6 = ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G3-4.png",
-    "source_lesson": {
-     "id": "G3_Two_step_word_problems_with_the_four_operations",
-     "title": "Two-step word problems with the four operations",
-     "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "bar"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G3",
     "skill": 4,
-    "rung": "g3-two-step-word-problems-with-the-four-operations"
+    "rung": "g3-add-two-4-digit-numbers-one-exchange"
    },
    {
     "id": "G5_NBT_3-part1-G4-1",
     "n": 9,
+    "ccss": [
+     "4.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "4.NBT.A.1",
+    "prompt": "Find 45 × 10.",
+    "form_prompt": "Find 45 × 10. 45 × 10 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "450",
+    "accept": [
+     "450"
+    ],
+    "paper_answer": "450",
+    "answer_full": "450",
+    "points": 1,
+    "help": "Say: \"Find 45 × 10.\" Point to the picture. Read the answer line: \"45 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find 45 × 10.\" Point to the picture. Read the answer line: \"45 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "45 × 10 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-1.png",
+    "source_lesson": {
+     "id": "G4_Multiply_by_10_100_and_1000",
+     "title": "Multiply by 10, 100 and 1,000",
+     "url": "/lessons/g4-multiply-by-10-100-and-1000/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "chart"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "25": "45",
+     "250": "450"
+    },
+    "grade": "G4",
+    "skill": 1,
+    "rung": "g4-multiply-by-10-100-and-1000"
+   },
+   {
+    "id": "G5_NBT_3-part1-G4-2",
+    "n": 10,
     "ccss": [
      "4.NBT.A.1"
     ],
@@ -3085,7 +3130,7 @@
     "answer_line": "1,452 3,507 5,013",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-1.png",
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-2.png",
     "source_lesson": {
      "id": "G4_Place_value_10_times_and_one_tenth",
      "title": "Place value: 10 times and one tenth of a digit's value",
@@ -3097,12 +3142,12 @@
     "how": "as in the lesson, no number to change, choices in a new order",
     "numbers_changed": {},
     "grade": "G4",
-    "skill": 1,
+    "skill": 2,
     "rung": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
    },
    {
-    "id": "G5_NBT_3-part1-G4-3",
-    "n": 10,
+    "id": "G5_NBT_3-part1-G4-4",
+    "n": 11,
     "ccss": [
      "4.NBT.B.4"
     ],
@@ -3113,9 +3158,9 @@
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "3",
+    "answer": "3.45",
     "accept": [
-     "3"
+     "3.45"
     ],
     "paper_answer": "QR 3.45",
     "answer_full": "QR 3.45",
@@ -3126,7 +3171,7 @@
     "answer_line": "QR ___",
     "scoring": "auto",
     "picture": false,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-3.png",
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-4.png",
     "source_lesson": {
      "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
      "title": "Subtract decimals with the same number of decimal places",
@@ -3142,52 +3187,8 @@
      "2.75": "3.45"
     },
     "grade": "G4",
-    "skill": 3,
-    "rung": "g4-subtract-decimals-with-the-same-number-of-decimal-places"
-   },
-   {
-    "id": "G5_NBT_3-part1-G4-4",
-    "n": 11,
-    "ccss": [
-     "4.NBT.A.1"
-    ],
-    "review": false,
-    "ccss_label": "4.NBT.A.1",
-    "prompt": "Find 45 × 10.",
-    "form_prompt": "Find 45 × 10. 45 × 10 = ___",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "450",
-    "accept": [
-     "450"
-    ],
-    "paper_answer": "450",
-    "answer_full": "450",
-    "points": 1,
-    "help": "Say: \"Find 45 × 10.\" Point to the picture. Read the answer line: \"45 × 10 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find 45 × 10.\" Point to the picture. Read the answer line: \"45 × 10 = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "45 × 10 = ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-4.png",
-    "source_lesson": {
-     "id": "G4_Multiply_by_10_100_and_1000",
-     "title": "Multiply by 10, 100 and 1,000",
-     "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "chart"
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "25": "45",
-     "250": "450"
-    },
-    "grade": "G4",
     "skill": 4,
-    "rung": "g4-multiply-by-10-100-and-1000"
+    "rung": "g4-subtract-decimals-with-the-same-number-of-decimal-places"
    }
   ]
  }

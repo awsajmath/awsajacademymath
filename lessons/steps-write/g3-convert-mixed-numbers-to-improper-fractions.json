@@ -1,0 +1,532 @@
+{
+ "warm-1": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 4 thousands, 0 hundreds, 6 tens, 2 ones.",
+  "steps": [
+   "Thousands: 4. Hundreds: 0. Tens: 6. Ones: 2.",
+   "No hundreds: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So 4 thousands, 0 hundreds, 6 tens, 2 ones = 4,062."
+  ],
+  "why": "Each count is the digit in its column: 4 thousands, 0 hundreds, 6 tens and 2 ones is 4,062.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 4,062."
+  ],
+  "answer": "4 thousands, 0 hundreds, 6 tens, 2 ones = 4,062."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 4 = ?",
+  "steps": [
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 4 = 32."
+ },
+ "warm-3": {
+  "goal": "We find: 5,236 − 1,415 = .",
+  "steps": [
+   "Write 5,236 over 1,415, ones under ones.",
+   "Ones: 6 − 5 = 1. Tens: 3 − 1 = 2.",
+   "Hundreds: 2 is less than 4.",
+   "Exchange 1 thousand: 12 − 4 = 8.",
+   "Thousands: 5 is now 4. 4 − 1 = 3.",
+   "So 5,236 − 1,415 = 3,821."
+  ],
+  "why": "1 thousand is 10 hundreds, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 thousand for 10 hundreds.",
+   "5,236 − 1,415 = 3,821."
+  ],
+  "answer": "5,236 − 1,415 = 3,821."
+ },
+ "exit-0": {
+  "goal": "We find: 2 3/5 as an improper fraction.",
+  "steps": [
+   "Each whole is 5 fifths.",
+   "Count the fifths in 2 wholes: 5, 10.",
+   "Add the 3 fifths: 10 + 3.",
+   "So 10 + 3 = 13. 2 3/5 = 13/5."
+  ],
+  "why": "Each whole is 5 fifths. We count the fifths in the wholes, then add the part.",
+  "say": [
+   "Each whole is 5 fifths.",
+   "Count the wholes, then add the part.",
+   "2 3/5 = 13/5."
+  ],
+  "answer": "2 3/5 = 13/5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[5, 5, "5", "b"]]}, {"k": "frac", "items": [[5, 5, "5", "b"], [5, 5, "10", "b"]]}, {"k": "frac", "items": [[5, 5, "5", "b"], [5, 5, "10", "b"], [3, 5, "+ 3", "g"]]}, [{"k": "frac", "items": [[5, 5, "5", "b"], [5, 5, "10", "b"], [3, 5, "13", "g"]], "h": 170}, {"k": "eq", "rows": ["2 3/5 = 13/5"], "h": 70}]]
+ },
+ "ido-0": {
+  "goal": "We find: 1 2/3 as an improper fraction.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "Count the thirds in 1 whole: 3.",
+   "Add the 2 thirds: 3 + 2.",
+   "So 3 + 2 = 5. 1 2/3 = 5/3."
+  ],
+  "why": "Each whole is 3 thirds. We count the thirds in the wholes, then add the part.",
+  "say": [
+   "Each whole is 3 thirds.",
+   "Count the whole, then add the part.",
+   "1 2/3 = 5/3."
+  ],
+  "answer": "1 2/3 = 5/3.",
+  "keep": [1, {"k": "frac", "items": [[3, 3, "3"], [2, 3, "?"]], "ring": [0]}, {"k": "frac", "items": [[3, 3, "3"], [2, 3, "2"]], "ring": [1]}, [{"k": "frac", "items": [[3, 3, "3"], [2, 3, "2"]]}, {"k": "eq", "rows": ["1 2/3 = 5/3"]}]]
+ },
+ "ido-2": {
+  "goal": "We find: 3 4/5 as an improper fraction.",
+  "steps": [
+   "Each whole is 5 fifths.",
+   "3 wholes: 3 × 5 = 15 fifths.",
+   "Add the 4 fifths: 15 + 4.",
+   "So 15 + 4 = 19. 3 4/5 = 19/5."
+  ],
+  "why": "Each whole is 5 fifths. We count the fifths in the wholes, then add the part.",
+  "say": [
+   "Each whole is 5 fifths.",
+   "Multiply, then add the part.",
+   "3 4/5 = 19/5."
+  ],
+  "answer": "3 4/5 = 19/5."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 3/6 as an improper fraction.",
+  "steps": [
+   "Each whole is 6 sixths.",
+   "2 wholes: 2 × 6 = 12 sixths.",
+   "Add the 3 sixths: 12 + 3.",
+   "So 12 + 3 = 15. 2 3/6 = 15/6."
+  ],
+  "why": "Each whole is 6 sixths. We count the sixths in the wholes, then add the part.",
+  "say": [
+   "Each whole is 6 sixths.",
+   "Multiply, then add the part.",
+   "2 3/6 = 15/6."
+  ],
+  "answer": "2 3/6 = 15/6."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 1/4 as an improper fraction.",
+  "steps": [
+   "Each whole is 4 fourths.",
+   "2 wholes: 2 × 4 = 8 fourths.",
+   "Add the 1 fourth: 8 + 1.",
+   "So 8 + 1 = 9. 2 1/4 = 9/4."
+  ],
+  "why": "Each whole is 4 fourths. We count the fourths in the wholes, then add the part.",
+  "say": [
+   "Each whole is 4 fourths.",
+   "Multiply, then add the part.",
+   "2 1/4 = 9/4."
+  ],
+  "answer": "2 1/4 = 9/4."
+ },
+ "youdo-4": {
+  "goal": "We find: 3 1/6 as an improper fraction.",
+  "steps": [
+   "Each whole is 6 sixths.",
+   "3 wholes: 3 × 6 = 18 sixths.",
+   "Add the 1 sixth: 18 + 1.",
+   "So 18 + 1 = 19. 3 1/6 = 19/6."
+  ],
+  "why": "Each whole is 6 sixths. We count the sixths in the wholes, then add the part.",
+  "say": [
+   "Each whole is 6 sixths.",
+   "Multiply, then add the part.",
+   "3 1/6 = 19/6."
+  ],
+  "answer": "3 1/6 = 19/6."
+ },
+ "pre-1": {
+  "goal": "We find: 9, 12, ?",
+  "steps": [
+   "9 to 12 is 3 more.",
+   "Every number goes up 3.",
+   "12 and 3 more is 15.",
+   "So the missing number is 15."
+  ],
+  "why": "We count on in 3s. Every jump is the same size.",
+  "say": [
+   "Count on in 3s.",
+   "9, 12, 15."
+  ],
+  "answer": "The missing number is 15."
+ },
+ "pre-2": {
+  "goal": "We find: which one is the mixed number.",
+  "steps": [
+   "7/4 is one fraction. It counts only fourths.",
+   "1 3/4 has a whole number, 1, and a fraction, 3/4.",
+   "So 1 3/4 is the mixed number."
+  ],
+  "why": "A mixed number has a whole number and a fraction.",
+  "say": [
+   "A whole and a fraction.",
+   "1 3/4 is a mixed number."
+  ],
+  "answer": "The mixed number is 1 3/4."
+ },
+ "youdo-5": {
+  "goal": "We find: the improper fraction equal to 5 2/3.",
+  "steps": [
+   "1 whole is 3 thirds.",
+   "5 wholes: 5 × 3 = 15 thirds.",
+   "Add 2 more thirds: 15 + 2.",
+   "So 5 2/3 = 17/3. Circle 17/3."
+  ],
+  "why": "15 thirds make 5 wholes, and 2 thirds more is 17 thirds.",
+  "say": [
+   "5 × 3 = 15.",
+   "15 + 2 = 17.",
+   "5 2/3 is 17 thirds."
+  ],
+  "answer": "5 2/3 = 17/3.",
+  "keep": [0, {"k": "gk", "p": [["fr", [[15, 3]]], ["eq", "5 × 3 = [15]", 34]]}, 2, {"k": "gk", "p": [["fr", [[15, 3]], {"g": [2]}], ["eq", "15 + 2 = [17]", 34], ["opt", ["7/3", "10/3", ["17/3", "now"], "15/3"]]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: an improper fraction between 3 5/7 and 5 2/7.",
+  "steps": [
+   "3 5/7: 3 × 7 = 21. 21 + 5 = 26. It is 26/7.",
+   "5 2/7: 5 × 7 = 35. 35 + 2 = 37. It is 37/7.",
+   "Mark 26 sevenths and 37 sevenths on a line. Choose any mark between them.",
+   "So 30/7 works. Any numerator from 27 to 36 works."
+  ],
+  "why": "26/7 < 30/7 and 30/7 < 37/7.",
+  "say": [
+   "Change both to sevenths.",
+   "26 sevenths and 37 sevenths.",
+   "30 sevenths is between."
+  ],
+  "answer": "3 5/7 = 26/7 and 5 2/7 = 37/7. 30/7 is between them. Any from 27/7 to 36/7 works.",
+  "keep": [{"k": "gk", "p": [["fr", [[21, 7]], {"g": [5]}], ["eq", "3 × 7 + 5 = [26]", 34]]}, {"k": "gk", "p": [["fr", [[35, 7]], {"g": [2]}], ["eq", "5 × 7 + 2 = [37]", 34]]}, {"k": "gk", "p": [["nl", 21, 42, 1, {"m": {"26": "r", "37": "b"}, "l": [21, 42]}], ["t", "sevenths", "k", 24]]}, {"k": "gk", "p": [["nl", 21, 42, 1, {"m": {"26": "r", "37": "b", "30": "g"}, "l": [21, 42]}], ["t", "sevenths", "k", 24], ["eq", "26/7 < [30/7] < 37/7", 34]]}]
+ },
+ "pre-0": {
+  "goal": "We find: how many fifths make 1 whole.",
+  "steps": [
+   "The bar is 1 whole.",
+   "Fifths are 5 equal parts of 1 whole.",
+   "So count the parts: 1, 2, 3, 4, 5. 5 fifths make 1 whole."
+  ],
+  "why": "The bottom number tells how many equal parts make 1 whole.",
+  "say": [
+   "Each part is 1 fifth.",
+   "Count the parts.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "There are 5 fifths in 1 whole.",
+  "pic": {
+   "fp": "13pv2jg",
+   "see": [
+    ["Look at the bar. The bar is 1 whole.", {"k": "own", "marks": [["ring", 64, 17, 132, 53]], "crop": [56, 4, 146, 82]}],
+    ["The bar is cut into equal parts. Each equal part is 1 fifth.", {"k": "own", "marks": [["ring", 70, 23, 24, 41], ["t", 82, 77, "1/5", "r", 28]], "crop": [56, 4, 146, 86]}],
+    ["So touch each part and count. Write how many fifths.", {"k": "own", "marks": [["t", 82, 44, "1", "n", 28], ["t", 106, 44, "2", "n", 28], ["t", 130, 44, "3", "n", 28], ["t", 178, 44, "?", "n", 28]], "crop": [56, 4, 146, 82]}]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "ido-1": {
+  "goal": "We find: 2 and 3 as fourths.",
+  "steps": [
+   "1 whole is 4 fourths.",
+   "For 2, make 2 groups of 4 fourths.",
+   "For 3, make 3 groups of 4 fourths.",
+   "So 2 × 4 = 8 and 3 × 4 = 12. 2 = 8/4 and 3 = 12/4."
+  ],
+  "why": "Every whole has 4 fourths. Multiply the wholes by 4.",
+  "say": [
+   "1 whole is 4 fourths.",
+   "2 wholes are 8 fourths.",
+   "3 wholes are 12 fourths."
+  ],
+  "answer": "2 = 8/4 and 3 = 12/4.",
+  "pic": {
+   "fp": "g4uzsj",
+   "make": [
+    ["Take 2 paper strips. Each strip is 1 whole.", {"k": "frac", "items": [[2, 1]]}],
+    ["Fold each strip into 4 equal parts. Each part is 1 fourth.", {"k": "frac", "items": [[8, 4]]}],
+    ["Get 1 more strip to make 3. Fold it. Count the fourths in 2 strips and in 3 strips.", {"k": "frac", "items": [[8, 4, "2", "o"], [12, 4, "3", "g"]]}]
+   ],
+   "see": [
+    ["Look at the orange bars. Each bar is 1 whole. The orange bars show 2.", {"k": "own", "marks": [["ring", 64, 14, 182, 59]]}],
+    ["Look at 1 whole. It is cut into 4 equal parts: 4 fourths.", {"k": "own", "marks": [["ring", 66, 16, 88, 55], ["t", 110, 84, "4", "r", 28]]}],
+    ["Now count the orange fourths. Each whole gives 4 more.", {"k": "own", "marks": [["t", 110, 84, "4", "r", 28], ["t", 200, 84, "+ 4", "r", 28]]}],
+    ["Look at the green bars. They show 3. Count the fourths in 4s again.", {"k": "own", "marks": [["ring", 64, 101, 272, 59], ["t", 110, 172, "4", "r", 28], ["t", 200, 172, "+ 4", "r", 28], ["t", 290, 172, "+ 4", "r", 28]], "crop": [-4, 0, 346, 188]}],
+    ["So write how many fourths are in 2. Then write how many fourths are in 3.", {"k": "own", "marks": [["t", 34, 43, "?/4", "n", 24], ["t", 34, 130, "?/4", "n", 24]]}]
+   ]
+  },
+  "fill": ["8", "12"]
+ },
+ "wedo-1": {
+  "goal": "We find: how many fourths are in 1 3/4.",
+  "steps": [
+   "Find 1 on the number line. 1 = 4/4.",
+   "1 3/4 is 3 fourths more than 1.",
+   "So 4 + 3 = 7. 1 3/4 = 7/4."
+  ],
+  "why": "1 3/4 and 7/4 are at the same place on the number line.",
+  "say": [
+   "1 is 4 fourths.",
+   "Count on 3 fourths.",
+   "1 and 3 fourths is 7 fourths."
+  ],
+  "answer": "1 3/4 = 7/4.",
+  "pic": {
+   "fp": "cu5dzg",
+   "make": [
+    ["Make a floor line from 0 to 2. Make 4 equal steps in each whole.", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": 1}],
+    ["Start at 0. Take 4 steps to get to 1. That is 4 fourths.", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": 1, "jumps": [[0.0, 0.25, "1"], [0.25, 0.5, "2"], [0.5, 0.75, "3"], [0.75, 1.0, "4"]]}],
+    ["Take 3 more steps to 1 3/4. Keep counting the steps.", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 1.75, 2], "jumps": [[0.0, 0.25, "1"], [0.25, 0.5, "2"], [0.5, 0.75, "3"], [0.75, 1.0, "4"], [1.0, 1.25, "5"], [1.25, 1.5, "6"], [1.5, 1.75, "?"]], "fmt": "f4"}]
+   ],
+   "see": [
+    ["Look at the number line. The arrow points to 1 3/4.", {"k": "own", "marks": [["ring", 261, 3, 72, 70]]}],
+    ["Find 1 on the top. Below it is 4/4. They are at the same place.", {"k": "own", "marks": [["ring", 159, 64, 52, 136]]}],
+    ["Count on from 4/4. Each small jump is 1 fourth more.", {"k": "own", "crop": [130, 0, 400, 212], "marks": [["path", "M185,130 Q204.375,146 223.75,130", "r"], ["path", "M223.75,130 Q243.125,146 262.5,130", "r"], ["t", 223.75, 172, "5/4", "r", 38], ["t", 262.5, 172, "6/4", "r", 38]]}],
+    ["So make 1 more jump to the arrow. Write the top number.", {"k": "own", "crop": [130, 0, 400, 212], "marks": [["path", "M185,130 Q204.375,146 223.75,130", "r"], ["path", "M223.75,130 Q243.125,146 262.5,130", "r"], ["path", "M262.5,130 Q281.875,146 301.25,130", "r"], ["t", 223.75, 172, "5/4", "r", 38], ["t", 262.5, 172, "6/4", "r", 38], ["t", 301.25, 172, "?/4", "r", 38]]}]
+   ]
+  },
+  "fill": ["7"]
+ },
+ "wedo-2": {
+  "goal": "We decide: who is right about 2 1/3, Talal, Ahmed or neither?",
+  "steps": [
+   "1 whole is 3 thirds. Talal has only 3 thirds. That is 1 whole.",
+   "2 wholes are 2 × 3 = 6 thirds. Ahmed has only the 2 wholes.",
+   "We must add 1 more third.",
+   "So 6 + 1 = 7. 2 1/3 = 7/3. Circle Neither."
+  ],
+  "why": "Count the thirds in the wholes. Then add the extra third.",
+  "say": [
+   "2 wholes are 6 thirds.",
+   "Add 1 more third.",
+   "2 and 1 third is 7 thirds."
+  ],
+  "answer": "Neither is right. 2 1/3 = 7/3.",
+  "pic": {
+   "fp": "124dcm4",
+   "make": [
+    ["Make 2 1/3 with paper strips. Each strip has 3 thirds.", {"k": "frac", "items": [[7, 3, "2 1/3", "o"]]}],
+    ["Take Talal's 3/3. Put it under 2 1/3. Is it the same length?", {"k": "frac", "items": [[7, 3, "2 1/3", "o"], [3, 3, "3/3", "g"]]}],
+    ["Take Ahmed's 6/3. Put it under 2 1/3. Is it the same length?", {"k": "frac", "items": [[7, 3, "2 1/3", "o"], [6, 3, "6/3", "p"]]}]
+   ],
+   "see": [
+    ["Read what Talal and Ahmed say. Look at the bars. They show 2 1/3.", {"k": "own", "marks": [["ring", 105, 197, 336, 56]], "crop": [-4, -4, 490, 272]}],
+    ["Talal says 3/3. Find 3 thirds in the bars. Is this all of 2 1/3?", {"k": "own", "marks": [["ring", 153, 40, 46, 82], ["ring", 109, 198, 109, 54]], "crop": [-4, -4, 490, 272]}],
+    ["Ahmed says 6/3. Find 6 thirds in the bars. Is any blue part left?", {"k": "own", "marks": [["ring", 404, 38, 48, 86], ["ring", 107, 198, 220, 54]], "crop": [-4, -4, 490, 272]}],
+    ["So count all the blue thirds. Is Talal right, or Ahmed, or neither? Circle.", [{"k": "own", "marks": [["t", 163, 264, "3", "r", 28], ["t", 273, 264, "3", "r", 28], ["t", 347, 268, "?", "r", 28]], "crop": [60, 196, 430, 88], "h": 130}, {"k": "cards", "items": ["Talal", "Ahmed", "Neither"]}]]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is the missing top number 16 every time?",
+  "steps": [
+   "2 4/6: 2 × 6 + 4 = 16.",
+   "5 1/3: 5 × 3 + 1 = 16.",
+   "3 1/5: 3 × 5 + 1 = 16.",
+   "So the top number is 16 every time. Circle True."
+  ],
+  "why": "Different mixed numbers can have the same top number. The parts are not the same size.",
+  "say": [
+   "Wholes times parts, then add.",
+   "I get 16 every time.",
+   "It is true."
+  ],
+  "answer": "True. 2 4/6 = 16/6, 5 1/3 = 16/3 and 3 1/5 = 16/5.",
+  "pic": {
+   "fp": "dm2sv1",
+   "make": [
+    ["Make 2 4/6 with strips of sixths. Count all the colored sixths.", {"k": "frac", "items": [[16, 6, "?/6"]]}],
+    ["Make 5 1/3 with strips of thirds. Count all the colored thirds.", {"k": "frac", "items": [[16, 3, "?/3"]]}],
+    ["Make 3 1/5 with strips of fifths. Count all the colored fifths. Compare your 3 numbers.", {"k": "frac", "items": [[16, 5, "?/5"]]}]
+   ],
+   "see": [
+    ["Look at the 3 empty boxes. Find each top number. Is it 16 every time?", {"k": "own", "marks": [["ring", 112, -2, 60, 46], ["ring", 313, -2, 60, 46], ["ring", 515, -2, 60, 46]], "crop": [-6, -8, 592, 96]}],
+    ["2 4/6 is 2 wholes and 4 sixths. Each whole has 6 sixths. Add the parts.", [{"k": "own", "marks": [["ring", 2, -4, 176, 88]], "crop": [-6, -10, 592, 100], "h": 120}, {"k": "bar", "rows": [{"parts": [[6, "6/6", "o"], [6, "6/6", "o"], [4, "4/6", "g"]], "under": [[0, 2, "? sixths"]]}]}]],
+    ["5 1/3 is 5 wholes and 1 third. Each whole has 3 thirds. Add the parts.", [{"k": "own", "marks": [["ring", 203, -4, 176, 88]], "crop": [-6, -10, 592, 100], "h": 120}, {"k": "bar", "rows": [{"parts": [[3, "3/3", "o"], [3, "3/3", "o"], [3, "3/3", "o"], [3, "3/3", "o"], [3, "3/3", "o"], [1, "1/3", "g"]], "under": [[0, 5, "? thirds"]]}]}]],
+    ["3 1/5 is 3 wholes and 1 fifth. Each whole has 5 fifths. Add the parts.", [{"k": "own", "marks": [["ring", 398, -4, 184, 88]], "crop": [-6, -10, 592, 100], "h": 120}, {"k": "bar", "rows": [{"parts": [[5, "5/5", "o"], [5, "5/5", "o"], [5, "5/5", "o"], [1, "1/5", "g"]], "under": [[0, 3, "? fifths"]]}]}]],
+    ["So look at your 3 numbers. Is each one 16? Circle True or False.", [{"k": "own", "crop": [-6, -10, 592, 100], "h": 120}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "box": ["16", "16", "16"]
+ },
+ "youdo-0": {
+  "goal": "We find: the mixed number and the improper fraction for the bars.",
+  "steps": [
+   "Each bar is 1 whole. 2 bars are full.",
+   "The last bar has 2 thirds colored.",
+   "Count the thirds in the 2 full bars: 2 × 3 = 6.",
+   "So 6 + 2 = 8. The bars show 2 2/3 = 8/3."
+  ],
+  "why": "The bars have two names. Count wholes and parts, or count all the parts.",
+  "say": [
+   "2 wholes and 2 thirds.",
+   "6 thirds and 2 thirds.",
+   "That is 8 thirds."
+  ],
+  "answer": "2 2/3 = 8/3.",
+  "pic": {
+   "fp": "1fn6kxh",
+   "make": [
+    ["Take 3 paper strips. Fold each strip into 3 equal parts.", {"k": "frac", "items": [[0, 3], [0, 3], [0, 3]]}],
+    ["Color the thirds to match the picture.", {"k": "own", "crop": [60, 8, 306, 72]}],
+    ["Count the full strips. Then count the colored thirds in the last strip.", {"k": "own", "marks": [["ring", 266, 12, 98, 63]], "crop": [60, 4, 310, 80]}]
+   ],
+   "see": [
+    ["Look at the 3 bars. Each bar is 1 whole. Each part is 1 third.", {"k": "own", "crop": [60, 4, 310, 80]}],
+    ["Find the full bars. Count them. This is the whole number.", {"k": "own", "marks": [["ring", 66, 12, 98, 63], ["ring", 166, 12, 98, 63]], "crop": [60, 4, 310, 80]}],
+    ["Look at the last bar. How many thirds are blue? This is the fraction part.", {"k": "own", "marks": [["ring", 266, 12, 98, 63]], "crop": [60, 4, 310, 80]}],
+    ["So count all the blue thirds: 3 and 3 more, then the last bar. Write both numbers.", {"k": "own", "marks": [["t", 115, 82, "3", "r", 28], ["t", 215, 82, "+ 3", "r", 28], ["t", 315, 82, "+ ?", "r", 28]], "crop": [60, 8, 310, 86]}]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "youdo-3": {
+  "goal": "We find: how many fourths are in 2 2/4 and 3 3/4.",
+  "steps": [
+   "2 = 8/4. We need 2 fourths more.",
+   "3 = 12/4. We need 3 fourths more.",
+   "So 8 + 2 = 10 and 12 + 3 = 15. 2 2/4 = 10/4 and 3 3/4 = 15/4."
+  ],
+  "why": "Start at the whole number on the line. Then count on the extra fourths.",
+  "say": [
+   "2 is 8 fourths.",
+   "3 is 12 fourths.",
+   "Count on the extra fourths."
+  ],
+  "answer": "2 2/4 = 10/4 and 3 3/4 = 15/4.",
+  "pic": {
+   "fp": "15pdqb1",
+   "make": [
+    ["Make a floor line from 0 to 4. Make 4 equal steps in each whole.", {"k": "line", "lo": 0, "hi": 4, "step": 0.25, "lab": 1}],
+    ["Go to 2 2/4. Count 4 steps for each whole. Then take 2 more steps.", {"k": "line", "lo": 0, "hi": 4, "step": 0.25, "lab": [0, 1, 2, 2.5, 3, 4], "jumps": [[0, 1, "4"], [1, 2, "4"], [2.0, 2.25, "1"], [2.25, 2.5, "1"]], "fmt": "f4"}],
+    ["Go back to 0. Now go to 3 3/4. Count the steps again.", {"k": "line", "lo": 0, "hi": 4, "step": 0.25, "lab": [0, 1, 2, 3, 3.75], "jumps": [[0, 1, "4"], [1, 2, "4"], [2, 3, "4"], [3.0, 3.25, "1"], [3.25, 3.5, "1"], [3.5, 3.75, "1"]], "fmt": "f4"}]
+   ],
+   "see": [
+    ["Look at the line. The top row shows wholes. The bottom row shows fourths.", {"k": "own", "marks": [["ring", 10, 48, 682, 34], ["ring", 10, 120, 686, 62]]}],
+    ["First, 2 2/4. Find 2 on the top. Below it is 8/4.", {"k": "own", "marks": [["ring", 324, 46, 52, 136]]}],
+    ["Jump on 2 fourths from 8/4. Read the fourths where you land.", {"k": "own", "crop": [180, 30, 400, 160], "marks": [["path", "M350,110 Q370.0,124 390,110", "r"], ["path", "M390,110 Q410.0,124 430,110", "r"], ["t", 390, 150, "9/4", "r", 38], ["t", 430, 150, "?/4", "r", 38]]}],
+    ["Now 3 3/4. Find 3 on the top. Jump on 3 fourths from 12/4.", {"k": "own", "crop": [330, 30, 374, 160], "marks": [["path", "M510,110 Q530.0,124 550,110", "r"], ["path", "M550,110 Q570.0,124 590,110", "r"], ["path", "M590,110 Q610.0,124 630,110", "r"], ["t", 553, 150, "13/4", "r", 38], ["t", 590, 150, "14/4", "r", 38], ["t", 628, 150, "?/4", "r", 38]]}],
+    ["So write the 2 missing top numbers.", {"k": "own", "marks": [["t", 430, 150, "?/4", "r", 24], ["t", 630, 150, "?/4", "r", 24], ["dot", 430, 97.6, "r"], ["dot", 630, 97.6, "r"], ["t", 430, 26, "2 2/4", "r", 28], ["t", 624, 26, "3 3/4", "r", 28]]}]
+   ]
+  },
+  "fill": ["10", "15"]
+ },
+ "youdo-6": {
+  "goal": "We find: 4 4/8 and 5 5/8 as eighths.",
+  "steps": [
+   "We know 4 5/8 = 37/8.",
+   "4 4/8 is 1 eighth less. Take away 1.",
+   "5 5/8 is 1 whole more. Add 8 eighths.",
+   "So 37 − 1 = 36 and 37 + 8 = 45. 4 4/8 = 36/8 and 5 5/8 = 45/8."
+  ],
+  "why": "Use a fact you know. 1 part less is 1 less. 1 whole more is 8 more.",
+  "say": [
+   "1 eighth less is 36 eighths.",
+   "1 whole is 8 eighths.",
+   "8 eighths more is 45 eighths."
+  ],
+  "answer": "4 4/8 = 36/8 and 5 5/8 = 45/8.",
+  "pic": {
+   "fp": "1ou7j81",
+   "make": [
+    ["Make 4 5/8 with strips. This is Dhiyab's fact: 37 eighths.", {"k": "frac", "items": [[37, 8, "4 5/8"]]}],
+    ["Take away 1 eighth. How many now?", {"k": "frac", "items": [[37, 8, "?"]], "x": [0, 1]}],
+    ["Now you have 4 4/8. How many eighths are left?", {"k": "frac", "items": [[37, 8, "4 4/8"]], "x": [0, 1]}],
+    ["Put the eighth back. Add 1 whole strip to make 5 5/8. How many eighths did you add?", {"k": "frac", "items": [[37, 8, "4 5/8", "o"], [8, 8, "1 more", "g"]]}]
+   ],
+   "see": [
+    ["Read Dhiyab's fact. 4 5/8 is the same as 37 eighths.", {"k": "own"}],
+    ["Look at 4 4/8. It is 1 eighth less than 4 5/8.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[8, "8/8", "o"], [8, "8/8", "o"], [8, "8/8", "o"], [8, "8/8", "o"], [4, "4/8", "g"], [1, "", "r", "x"]], "under": [[0, 4, "4 4/8"]]}]}]],
+    ["Look at 5 5/8. It is 1 whole more than 4 5/8. 1 whole is 8 eighths.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[8, "8/8", "o"], [8, "8/8", "o"], [8, "8/8", "o"], [8, "8/8", "o"], [5, "5/8", "g"], [8, "+ 8/8", "p"]], "under": [[0, 4, "37/8"]]}]}]],
+    ["So use 37 two times. Take away 1. Then start at 37 again and add 8.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["37 − 1 = ?", "37 + 8 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 4, 8, 3 and 5 as improper fractions.",
+  "steps": [
+   "4 as fourths: 4 × 4 = 16.",
+   "8 as halves: 8 × 2 = 16.",
+   "3 as fifths: 3 × 5 = 15.",
+   "So 5 as sixths is 5 × 6 = 30. The answers are 16/4, 16/2, 15/5 and 30/6."
+  ],
+  "why": "The bottom number tells the parts in 1 whole. Multiply it by the number of wholes.",
+  "say": [
+   "Look at the bottom number.",
+   "Wholes times parts in 1 whole.",
+   "4 wholes are 16 fourths."
+  ],
+  "answer": "4 = 16/4, 8 = 16/2, 3 = 15/5 and 5 = 30/6.",
+  "pic": {
+   "fp": "1jgt1ih",
+   "make": [
+    ["Take 4 strips. Fold each strip into 4 fourths. Count all the fourths.", {"k": "frac", "items": [[16, 4, "4"]]}],
+    ["Take 8 strips. Fold each strip into 2 halves. Count all the halves.", {"k": "frac", "items": [[16, 2, "8"]]}],
+    ["Take 3 strips. Fold each strip into 5 fifths. Count all the fifths.", {"k": "frac", "items": [[15, 5, "3"]]}],
+    ["Take 5 strips. Fold each strip into 6 sixths. Count all the sixths.", {"k": "frac", "items": [[30, 6, "5"]]}]
+   ],
+   "see": [
+    ["Look at the bottom numbers. They tell how many parts are in 1 whole.", {"k": "own", "marks": [["ring", 90, 54, 34, 34], ["ring", 282, 54, 34, 34], ["ring", 90, 158, 34, 34], ["ring", 282, 158, 34, 34]]}],
+    ["4 wholes: each whole has 4 fourths. Count the fourths in 4s.", [{"k": "own", "marks": [["ring", 4, -4, 140, 102]], "crop": [-6, -10, 350, 220], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "4/4", "o"], [1, "4/4", "o"], [1, "4/4", "o"], [1, "4/4", "o"]], "top": "4 wholes"}]}]],
+    ["8 wholes: each whole has 2 halves. Count the halves in 2s.", [{"k": "own", "marks": [["ring", 196, -4, 140, 102]], "crop": [-6, -10, 350, 220], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "2/2", "o"], [1, "2/2", "o"], [1, "2/2", "o"], [1, "2/2", "o"], [1, "2/2", "o"], [1, "2/2", "o"], [1, "2/2", "o"], [1, "2/2", "o"]], "top": "8 wholes"}]}]],
+    ["3 wholes have 5 fifths each. 5 wholes have 6 sixths each.", [{"k": "own", "marks": [["ring", 4, 100, 140, 102], ["ring", 196, 100, 140, 102]], "crop": [-6, -10, 350, 220], "h": 170}, {"k": "bar", "rows": [{"lab": "3", "parts": [[1, "5/5", "o"], [1, "5/5", "o"], [1, "5/5", "o"]]}, {"lab": "5", "parts": [[1, "6/6", "g"], [1, "6/6", "g"], [1, "6/6", "g"], [1, "6/6", "g"], [1, "6/6", "g"]]}]}]],
+    ["So multiply for each one: wholes × parts in 1 whole. Write the 4 top numbers.", {"k": "own"}]
+   ]
+  },
+  "box": ["16", "16", "15", "30"]
+ },
+ "exit-1": {
+  "goal": "We decide: is Talal right that 3 1/4 = 5/4?",
+  "steps": [
+   "1 whole is 4 fourths.",
+   "3 wholes are 3 × 4 = 12 fourths.",
+   "Talal has only 5 fourths. That is not enough.",
+   "So add 1 fourth: 12 + 1 = 13. Circle No. 3 1/4 = 13/4."
+  ],
+  "why": "3 wholes already have 12 fourths. Then add the extra fourth.",
+  "say": [
+   "3 wholes are 12 fourths.",
+   "Add 1 more fourth.",
+   "That is 13 fourths."
+  ],
+  "answer": "No. 3 1/4 = 13/4.",
+  "pic": {
+   "fp": "112o6f6",
+   "make": [
+    ["Make 3 1/4 with paper strips. Each strip has 4 fourths.", {"k": "frac", "items": [[13, 4, "3 1/4", "o"]]}],
+    ["Take Talal's 5/4. Put it under 3 1/4. Is it the same length?", {"k": "frac", "items": [[13, 4, "3 1/4", "o"], [5, 4, "5/4", "g"]]}],
+    ["Count the fourths in the 3 whole strips: 4, 8, ... Then add 1 more fourth.", {"k": "bar", "rows": [{"parts": [[4, "4/4", "o"], [4, "4/4", "o"], [4, "4/4", "o"], [1, "1/4", "g"]], "under": [[0, 3, "? fourths"]]}]}]
+   ],
+   "see": [
+    ["Read what Talal says. Does 3 1/4 make 5/4? We check.", {"k": "own", "marks": [["ring", 140, 42, 48, 72]]}],
+    ["Draw 3 1/4 and 5/4. Are they the same length?", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "3 1/4", "parts": [[4, "4/4", "o"], [4, "4/4", "o"], [4, "4/4", "o"], [1, "1/4", "g"]]}, {"lab": "5/4", "parts": [[4, "4/4", "o"], [1, "1/4", "g"]]}]}]],
+    ["Look at 3 1/4 again. There are 3 wholes. Each whole has 4 fourths.", [{"k": "own", "marks": [["ring", 254, 40, 100, 84]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "4/4", "o"], [4, "4/4", "o"], [4, "4/4", "o"], [1, "1/4", "g"]], "under": [[0, 2, "3 × 4 fourths"]]}]}]],
+    ["So circle Yes or No. Then write the correct top number.", [{"k": "own", "h": 140, "marks": [["ring", 392, 32, 62, 58]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "box": ["13"]
+ }
+}

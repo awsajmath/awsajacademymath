@@ -1,0 +1,422 @@
+{
+ "warm-0": {
+  "goal": "We find: 3 × 6 = ?",
+  "steps": [
+   "Count in 6s, 3 times: 6, 12, 18.",
+   "That is 3 jumps.",
+   "So 3 × 6 = 18."
+  ],
+  "why": "3 jumps of 6 land on 18.",
+  "say": [
+   "Count in 6s, 3 times.",
+   "6, 12, 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "3 × 6 = 18."
+ },
+ "warm-1": {
+  "goal": "We find: 4 × 7 = ?",
+  "steps": [
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "That is 4 jumps.",
+   "So 4 × 7 = 28."
+  ],
+  "why": "4 jumps of 7 land on 28.",
+  "say": [
+   "Count in 7s, 4 times.",
+   "7, 14, 21, 28.",
+   "4 × 7 = 28."
+  ],
+  "answer": "4 × 7 = 28."
+ },
+ "warm-2": {
+  "goal": "We find: 24 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count the jumps: 8.",
+   "So 24 ÷ 3 = 8."
+  ],
+  "why": "8 × 3 = 24.",
+  "say": [
+   "How many 3s in 24?",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "24 ÷ 3 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 2 × 4 = ?",
+  "steps": [
+   "Count in 4s, 2 times: 4, 8.",
+   "That is 2 jumps.",
+   "So 2 × 4 = 8."
+  ],
+  "why": "2 jumps of 4 land on 8.",
+  "say": [
+   "Count in 4s, 2 times.",
+   "4, 8.",
+   "2 × 4 = 8."
+  ],
+  "answer": "2 × 4 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 5 × 6 = ?",
+  "steps": [
+   "Count in 6s, 5 times: 6, 12, 18, 24, 30.",
+   "That is 5 jumps.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "5 jumps of 6 land on 30.",
+  "say": [
+   "Count in 6s, 5 times.",
+   "6, 12, 18, 24, 30.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
+ "exit-0": {
+  "goal": "We find: the yellow cubes for 15 red cubes.",
+  "steps": [
+   "Ratio table: red cubes and yellow cubes down the left. First column: 3 and 4.",
+   "15 red cubes in the next column: 3 × 5 = 15. The arrow is × 5.",
+   "Do the same to the other row: × 5.",
+   "So there are 4 × 5 = 20 yellow cubes."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 3 red, 4 yellow.",
+   "3 to 15 is × 5.",
+   "20 yellow cubes."
+  ],
+  "answer": "20 yellow cubes",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 268, 82, 104, 168]]}, {"k": "own", "marks": [["ring", 268, 82, 204, 84], ["t", 388, 28, "5", "o", 36]]}, {"k": "own", "marks": [["ring", 268, 164, 204, 84], ["t", 388, 28, "5", "o", 36], ["t", 388, 302, "5", "o", 36]]}, {"k": "own", "marks": [["t", 388, 28, "5", "o", 36], ["t", 388, 302, "5", "o", 36], ["fill", 386, 179, 68, 56, "w"], ["t", 420, 207, "20", "b", 40]]}]
+ },
+ "exit-1": {
+  "goal": "We find: the stickers for 8 stars.",
+  "steps": [
+   "Ratio table: stickers and stars down the left. First column: 5 and 2.",
+   "8 stars in the next column: 2 × 4 = 8. The arrow is × 4.",
+   "Do the same to the other row: × 4.",
+   "So there are 5 × 4 = 20 stickers."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 5 stickers, 2 stars.",
+   "2 to 8 is × 4.",
+   "20 stickers."
+  ],
+  "answer": "20 stickers",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 218, 82, 104, 168]]}, {"k": "own", "marks": [["ring", 218, 164, 204, 84], ["t", 338, 302, "4", "o", 36]]}, {"k": "own", "marks": [["ring", 218, 82, 204, 84], ["t", 338, 28, "4", "o", 36], ["t", 338, 302, "4", "o", 36]]}, {"k": "own", "marks": [["t", 338, 28, "4", "o", 36], ["t", 338, 302, "4", "o", 36], ["fill", 336, 97, 68, 56, "w"], ["t", 370, 125, "20", "b", 40]]}]
+ },
+ "ido-0": {
+  "goal": "We find: the students for 3 teachers.",
+  "steps": [
+   "Ratio table: teachers and students down the left. First column: 1 and 5.",
+   "3 teachers in the next column: 1 × 3 = 3. The arrow is × 3.",
+   "Do the same to the other row: × 3.",
+   "So there are 5 × 3 = 15 students."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 1 teacher, 5 students.",
+   "1 to 3 is × 3.",
+   "15 students."
+  ],
+  "answer": "15 students"
+ },
+ "ido-1": {
+  "goal": "We find: the blue beads for 12 red beads.",
+  "steps": [
+   "Ratio table: red beads and blue beads down the left. First column: 3 and 2.",
+   "12 red beads in the next column: 3 × 4 = 12. The arrow is × 4.",
+   "Do the same to the other row: × 4.",
+   "So there are 2 × 4 = 8 blue beads."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 3 red, 2 blue.",
+   "3 to 12 is × 4.",
+   "8 blue beads."
+  ],
+  "answer": "8 blue beads"
+ },
+ "ido-2": {
+  "goal": "We find: the eggs for 10 cups of flour.",
+  "steps": [
+   "Ratio table: eggs and cups of flour down the left. First column: 2 and 5.",
+   "10 cups of flour in the next column: 5 × 2 = 10. The arrow is × 2.",
+   "Do the same to the other row: × 2.",
+   "So there are 2 × 2 = 4 eggs."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 2 eggs, 5 cups.",
+   "5 to 10 is × 2.",
+   "4 eggs."
+  ],
+  "answer": "4 eggs"
+ },
+ "wedo-0": {
+  "goal": "We find: the erasers for 12 pencils.",
+  "steps": [
+   "Ratio table: pencils and erasers down the left. First column: 4 and 3.",
+   "12 pencils in the next column: 4 × 3 = 12. The arrow is × 3.",
+   "Do the same to the other row: × 3.",
+   "So there are 3 × 3 = 9 erasers."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 4 pencils, 3 erasers.",
+   "4 to 12 is × 3.",
+   "9 erasers."
+  ],
+  "answer": "9 erasers"
+ },
+ "wedo-1": {
+  "goal": "We find: the girls for 20 boys.",
+  "steps": [
+   "Ratio table: boys and girls down the left. First column: 5 and 4.",
+   "20 boys in the next column: 5 × 4 = 20. The arrow is × 4.",
+   "Do the same to the other row: × 4.",
+   "So there are 4 × 4 = 16 girls."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 5 boys, 4 girls.",
+   "5 to 20 is × 4.",
+   "16 girls."
+  ],
+  "answer": "16 girls"
+ },
+ "wedo-2": {
+  "goal": "We find: the minutes for 6 laps.",
+  "steps": [
+   "Ratio table: laps and minutes down the left. First column: 2 and 7.",
+   "6 laps in the next column: 2 × 3 = 6. The arrow is × 3.",
+   "Do the same to the other row: × 3.",
+   "So it takes 7 × 3 = 21 minutes."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 2 laps, 7 minutes.",
+   "2 to 6 is × 3.",
+   "21 minutes."
+  ],
+  "answer": "21 minutes"
+ },
+ "wedo-3": {
+  "goal": "We find: the cups of rice for 8 cups of water.",
+  "steps": [
+   "Ratio table: cups of rice and cups of water down the left. First column: 3 and 2.",
+   "8 cups of water in the next column: 2 × 4 = 8. The arrow is × 4.",
+   "Do the same to the other row: × 4.",
+   "So there are 3 × 4 = 12 cups of rice."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 3 rice, 2 water.",
+   "2 to 8 is × 4.",
+   "12 cups of rice."
+  ],
+  "answer": "12 cups of rice"
+ },
+ "youdo-0": {
+  "goal": "We find: the wheels for 5 cars.",
+  "steps": [
+   "Ratio table: cars and wheels down the left. First column: 1 and 4.",
+   "5 cars in the next column: 1 × 5 = 5. The arrow is × 5.",
+   "Do the same to the other row: × 5.",
+   "So there are 4 × 5 = 20 wheels."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 1 car, 4 wheels.",
+   "1 to 5 is × 5.",
+   "20 wheels."
+  ],
+  "answer": "20 wheels"
+ },
+ "youdo-1": {
+  "goal": "We find: the blue cubes for 6 red cubes.",
+  "steps": [
+   "Ratio table: red cubes and blue cubes down the left. First column: 2 and 3.",
+   "6 red cubes in the next column: 2 × 3 = 6. The arrow is × 3.",
+   "Do the same to the other row: × 3.",
+   "So there are 3 × 3 = 9 blue cubes."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 2 red, 3 blue.",
+   "2 to 6 is × 3.",
+   "9 blue cubes."
+  ],
+  "answer": "9 blue cubes"
+ },
+ "youdo-2": {
+  "goal": "We find: the oranges for 9 apples.",
+  "steps": [
+   "Ratio table: apples and oranges down the left. First column: 3 and 5.",
+   "9 apples in the next column: 3 × 3 = 9. The arrow is × 3.",
+   "Do the same to the other row: × 3.",
+   "So there are 5 × 3 = 15 oranges."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 3 apples, 5 oranges.",
+   "3 to 9 is × 3.",
+   "15 oranges."
+  ],
+  "answer": "15 oranges"
+ },
+ "youdo-3": {
+  "goal": "We find: the boys for 30 girls.",
+  "steps": [
+   "Ratio table: boys and girls down the left. First column: 6 and 5.",
+   "30 girls in the next column: 5 × 6 = 30. The arrow is × 6.",
+   "Do the same to the other row: × 6.",
+   "So there are 6 × 6 = 36 boys."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 6 boys, 5 girls.",
+   "5 to 30 is × 6.",
+   "36 boys."
+  ],
+  "answer": "36 boys"
+ },
+ "youdo-4": {
+  "goal": "We find: the green cubes for 20 blue cubes.",
+  "steps": [
+   "Ratio table: blue cubes and green cubes down the left. First column: 4 and 7.",
+   "20 blue cubes in the next column: 4 × 5 = 20. The arrow is × 5.",
+   "Do the same to the other row: × 5.",
+   "So there are 7 × 5 = 35 green cubes."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 4 blue, 7 green.",
+   "4 to 20 is × 5.",
+   "35 green cubes."
+  ],
+  "answer": "35 green cubes"
+ },
+ "youdo-5": {
+  "goal": "We find: the dogs for 21 cats.",
+  "steps": [
+   "Ratio table: cats and dogs down the left. First column: 3 and 8.",
+   "21 cats in the next column: 3 × 7 = 21. The arrow is × 7.",
+   "Do the same to the other row: × 7.",
+   "So there are 8 × 7 = 56 dogs."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 3 cats, 8 dogs.",
+   "3 to 21 is × 7.",
+   "56 dogs."
+  ],
+  "answer": "56 dogs"
+ },
+ "youdo-6": {
+  "goal": "We find: the cups of milk for 8 cups of flour.",
+  "steps": [
+   "Ratio table: cups of flour and cups of milk down the left. First column: 2 and 3.",
+   "8 cups of flour in the next column: 2 × 4 = 8. The arrow is × 4.",
+   "Do the same to the other row: × 4.",
+   "So there are 3 × 4 = 12 cups of milk."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "Flour first, then milk.",
+   "2 to 8 is × 4.",
+   "12 cups of milk."
+  ],
+  "answer": "12 cups of milk"
+ },
+ "youdo-7": {
+  "goal": "We find: the boys for 12 girls.",
+  "steps": [
+   "Ratio table: boys and girls down the left. First column: 2 and 3.",
+   "12 girls in the next column: 3 × 4 = 12. The arrow is × 4.",
+   "Do the same to the other row: × 4.",
+   "So there are 2 × 4 = 8 boys."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 2 boys, 3 girls.",
+   "3 to 12 is × 4.",
+   "8 boys."
+  ],
+  "answer": "8 boys"
+ },
+ "warm-3": {
+  "goal": "We find: the next number after 5, 10, 15.",
+  "steps": [
+   "Look at 5 and 10. Find the jump from 5 to 10.",
+   "Make the same jump from 15.",
+   "So 15 + 5 = 20."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Make the same jump.",
+   "The next term is 20."
+  ],
+  "answer": "5, 10, 15, 20. The next number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: how many 3s make 15.",
+  "steps": [
+   "3 × ? = 15 asks: how many 3s make 15?",
+   "Count in 3s: 3, 6, 9, 12, 15. Count the jumps.",
+   "So 3 × 5 = 15. The missing number is 5."
+  ],
+  "why": "The missing number tells how many 3s fit in 15.",
+  "say": [
+   "Count in 3s to 15.",
+   "5 threes make 15."
+  ],
+  "answer": "3 × 5 = 15.",
+  "pic": {
+   "fp": "375yse",
+   "see": [
+    ["Draw a number line to 15. Jump 3 from 0.", {"k": "line", "lo": 0, "hi": 15, "step": 3, "jumps": [[0, 3, "3"]]}],
+    ["Keep making jumps of 3. Stop at 15.", {"+": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"]]}],
+    ["So count the jumps. Write that number in the box.", [{"k": "line", "lo": 0, "hi": 15, "step": 3, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"]]}, {"k": "eq", "rows": ["3 × ? = 15"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is 2 to 3 the same as 4 to 5?",
+  "steps": [
+   "Red goes from 2 to 4: 2 × 2 = 4.",
+   "Blue must also be multiplied by 2.",
+   "Laith added 2. Adding does not keep the ratio.",
+   "So 3 × 2 = 6. 2 to 3 is the same as 4 to 6, not 4 to 5. Circle False."
+  ],
+  "why": "4 red cubes are 2 groups. 2 groups have 2 times as many blue cubes too.",
+  "say": [
+   "2 groups of red.",
+   "2 groups of blue.",
+   "Multiply both by 2."
+  ],
+  "answer": "False. 2 to 3 is the same as 4 to 6. Laith added 2, but we multiply both numbers by 2.",
+  "pic": {
+   "fp": "1byf7b3",
+   "make": [
+    ["Make 1 group: 2 red cubes and 3 blue cubes.", {"k": "own", "marks": [["fill", 2000, 6, 46, 46, "w"], ["fill", 2000, 6, 46, 46, "r"], ["fill", 2000, 6, 46, 46, "r"], ["path", "M2000,6 H2046 V52 H2000 Z", "n"], ["fill", 2054, 6, 46, 46, "w"], ["fill", 2054, 6, 46, 46, "r"], ["fill", 2054, 6, 46, 46, "r"], ["path", "M2054,6 H2100 V52 H2054 Z", "n"], ["fill", 2000, 60, 46, 46, "w"], ["fill", 2000, 60, 46, 46, "b"], ["fill", 2000, 60, 46, 46, "b"], ["path", "M2000,60 H2046 V106 H2000 Z", "n"], ["fill", 2054, 60, 46, 46, "w"], ["fill", 2054, 60, 46, 46, "b"], ["fill", 2054, 60, 46, 46, "b"], ["path", "M2054,60 H2100 V106 H2054 Z", "n"], ["fill", 2108, 60, 46, 46, "w"], ["fill", 2108, 60, 46, 46, "b"], ["fill", 2108, 60, 46, 46, "b"], ["path", "M2108,60 H2154 V106 H2108 Z", "n"]], "crop": [1994, 0, 480, 118]}],
+    ["Laith adds 2 red cubes and 2 blue cubes. What is in the new group?", {"k": "own", "marks": [["fill", 2000, 6, 46, 46, "w"], ["fill", 2000, 6, 46, 46, "r"], ["fill", 2000, 6, 46, 46, "r"], ["path", "M2000,6 H2046 V52 H2000 Z", "n"], ["fill", 2054, 6, 46, 46, "w"], ["fill", 2054, 6, 46, 46, "r"], ["fill", 2054, 6, 46, 46, "r"], ["path", "M2054,6 H2100 V52 H2054 Z", "n"], ["fill", 2000, 60, 46, 46, "w"], ["fill", 2000, 60, 46, 46, "b"], ["fill", 2000, 60, 46, 46, "b"], ["path", "M2000,60 H2046 V106 H2000 Z", "n"], ["fill", 2054, 60, 46, 46, "w"], ["fill", 2054, 60, 46, 46, "b"], ["fill", 2054, 60, 46, 46, "b"], ["path", "M2054,60 H2100 V106 H2054 Z", "n"], ["fill", 2108, 60, 46, 46, "w"], ["fill", 2108, 60, 46, 46, "b"], ["fill", 2108, 60, 46, 46, "b"], ["path", "M2108,60 H2154 V106 H2108 Z", "n"], ["fill", 2200, 6, 46, 46, "w"], ["fill", 2200, 6, 46, 46, "r"], ["fill", 2200, 6, 46, 46, "r"], ["path", "M2200,6 H2246 V52 H2200 Z", "n"], ["fill", 2254, 6, 46, 46, "w"], ["fill", 2254, 6, 46, 46, "r"], ["fill", 2254, 6, 46, 46, "r"], ["path", "M2254,6 H2300 V52 H2254 Z", "n"], ["fill", 2200, 60, 46, 46, "w"], ["fill", 2200, 60, 46, 46, "b"], ["fill", 2200, 60, 46, 46, "b"], ["path", "M2200,60 H2246 V106 H2200 Z", "n"], ["fill", 2254, 60, 46, 46, "w"], ["fill", 2254, 60, 46, 46, "b"], ["fill", 2254, 60, 46, 46, "b"], ["path", "M2254,60 H2300 V106 H2254 Z", "n"], ["t", 2174, 58, "+", "n", 36]], "crop": [1994, 0, 480, 118]}],
+    ["The new group has 2 red and 2 blue. Is it the same as the first group: 2 red and 3 blue?", {"k": "own", "marks": [["fill", 2000, 6, 46, 46, "w"], ["fill", 2000, 6, 46, 46, "r"], ["fill", 2000, 6, 46, 46, "r"], ["path", "M2000,6 H2046 V52 H2000 Z", "n"], ["fill", 2054, 6, 46, 46, "w"], ["fill", 2054, 6, 46, 46, "r"], ["fill", 2054, 6, 46, 46, "r"], ["path", "M2054,6 H2100 V52 H2054 Z", "n"], ["fill", 2000, 60, 46, 46, "w"], ["fill", 2000, 60, 46, 46, "b"], ["fill", 2000, 60, 46, 46, "b"], ["path", "M2000,60 H2046 V106 H2000 Z", "n"], ["fill", 2054, 60, 46, 46, "w"], ["fill", 2054, 60, 46, 46, "b"], ["fill", 2054, 60, 46, 46, "b"], ["path", "M2054,60 H2100 V106 H2054 Z", "n"], ["fill", 2108, 60, 46, 46, "w"], ["fill", 2108, 60, 46, 46, "b"], ["fill", 2108, 60, 46, 46, "b"], ["path", "M2108,60 H2154 V106 H2108 Z", "n"], ["fill", 2200, 6, 46, 46, "w"], ["fill", 2200, 6, 46, 46, "r"], ["fill", 2200, 6, 46, 46, "r"], ["path", "M2200,6 H2246 V52 H2200 Z", "n"], ["fill", 2254, 6, 46, 46, "w"], ["fill", 2254, 6, 46, 46, "r"], ["fill", 2254, 6, 46, 46, "r"], ["path", "M2254,6 H2300 V52 H2254 Z", "n"], ["fill", 2200, 60, 46, 46, "w"], ["fill", 2200, 60, 46, 46, "b"], ["fill", 2200, 60, 46, 46, "b"], ["path", "M2200,60 H2246 V106 H2200 Z", "n"], ["fill", 2254, 60, 46, 46, "w"], ["fill", 2254, 60, 46, 46, "b"], ["fill", 2254, 60, 46, 46, "b"], ["path", "M2254,60 H2300 V106 H2254 Z", "n"], ["path", "M1996,1 H2162 V116 H1996 Z", "g"], ["path", "M2196,1 H2308 V116 H2196 Z", "g"]], "crop": [1994, 0, 480, 118]}],
+    ["It is not the same. Make a second group that is the same. Which cubes do you put in the space?", {"k": "own", "marks": [["fill", 2000, 6, 46, 46, "w"], ["fill", 2000, 6, 46, 46, "r"], ["fill", 2000, 6, 46, 46, "r"], ["path", "M2000,6 H2046 V52 H2000 Z", "n"], ["fill", 2054, 6, 46, 46, "w"], ["fill", 2054, 6, 46, 46, "r"], ["fill", 2054, 6, 46, 46, "r"], ["path", "M2054,6 H2100 V52 H2054 Z", "n"], ["fill", 2000, 60, 46, 46, "w"], ["fill", 2000, 60, 46, 46, "b"], ["fill", 2000, 60, 46, 46, "b"], ["path", "M2000,60 H2046 V106 H2000 Z", "n"], ["fill", 2054, 60, 46, 46, "w"], ["fill", 2054, 60, 46, 46, "b"], ["fill", 2054, 60, 46, 46, "b"], ["path", "M2054,60 H2100 V106 H2054 Z", "n"], ["fill", 2108, 60, 46, 46, "w"], ["fill", 2108, 60, 46, 46, "b"], ["fill", 2108, 60, 46, 46, "b"], ["path", "M2108,60 H2154 V106 H2108 Z", "n"], ["fill", 2200, 6, 46, 46, "w"], ["fill", 2200, 6, 46, 46, "r"], ["fill", 2200, 6, 46, 46, "r"], ["path", "M2200,6 H2246 V52 H2200 Z", "n"], ["fill", 2254, 6, 46, 46, "w"], ["fill", 2254, 6, 46, 46, "r"], ["fill", 2254, 6, 46, 46, "r"], ["path", "M2254,6 H2300 V52 H2254 Z", "n"], ["path", "M2196,1 H2362 V116 H2196 Z", "g"], ["t", 2279, 86, "?", "r", 30]], "crop": [1994, 0, 480, 118]}]
+   ],
+   "see": [
+    ["Look at the picture and the table. For 2 red cubes there are 3 blue cubes.", {"k": "own", "marks": []}],
+    ["Look at the red row. 2 becomes 4. 2 × ? = 4", {"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× ?", "r", 24], ["path", "M468,18 H704 V97 H468 Z", "g"]], "crop": [220, -32, 492, 262]}],
+    ["2 × 2 = 4. Red is multiplied by 2. What must we do to the blue row?", {"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× 2", "b", 24], ["arrow", 523, 192, 641, 192, "r"], ["t", 586, 212, "× ?", "r", 24]], "crop": [220, -32, 492, 262]}],
+    ["Blue is also multiplied by 2: 3 × 2 = ? Laith did 3 + 2 = 5.", {"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× 2", "b", 24], ["arrow", 523, 192, 641, 192, "r"], ["t", 586, 212, "× 2", "b", 24]], "crop": [220, -32, 492, 262]}],
+    ["So circle True or False. Then write the missing number.", [{"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× 2", "b", 24], ["arrow", 523, 192, 641, 192, "r"], ["t", 586, 212, "× 2", "b", 24]], "crop": [220, -32, 492, 262], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["6"]
+ }
+}

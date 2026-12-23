@@ -1,0 +1,438 @@
+{
+ "exit-0": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "Same denominator: compare the numerators (top numbers).",
+   "6/8 and 3/8: 6 parts is more than 3. 6/8 is greater.",
+   "4/9 and 4/9: the same fraction. They are equal.",
+   "So 6/8 > 3/8, and 4/9 = 4/9."
+  ],
+  "why": "6/8 has more eighths than 3/8, and 4/9 is the same fraction as 4/9.",
+  "say": [
+   "Same-size parts: more parts is greater.",
+   "Same fraction is equal.",
+   "6/8 is greater than 3/8.",
+   "4/9 is equal to 4/9."
+  ],
+  "answer": "6/8 > 3/8 and 4/9 = 4/9.",
+  "note": "Answer key is empty; the answer comes from the guide (6/8 > 3/8, 4/9 = 4/9). The card text does not show the fractions.",
+  "keep": [{"k": "own", "marks": [["ring", 14, 12, 47, 42], ["ring", 165, 12, 47, 42], ["ring", 14, 150, 47, 42], ["ring", 165, 150, 47, 42]]}, [{"k": "frac", "items": [[6, 8, "6/8", "r"], [3, 8, "3/8", "b"]]}, {"k": "eq", "rows": ["6/8 > 3/8"]}], [{"k": "frac", "items": [[4, 9, "4/9", "r"], [4, 9, "4/9", "b"]]}, {"k": "eq", "rows": ["4/9 = 4/9"]}], {"k": "own", "marks": [["t", 113, 61, ">", "b", 44], ["t", 113, 199, "=", "b", 44]]}]
+ },
+ "exit-1": {
+  "goal": "We find: which is greater, 3/5 or 3/7, and why.",
+  "steps": [
+   "Same numerator (top number): 3 parts each.",
+   "Fifths are bigger parts than sevenths.",
+   "3 bigger parts make more. 3/5 is greater.",
+   "So write: 3/5 is greater because fifths are bigger parts than sevenths."
+  ],
+  "why": "Both have 3 parts, and fifths are bigger parts than sevenths, so 3/5 is greater.",
+  "say": [
+   "Same numerator.",
+   "Fifths are bigger parts than sevenths.",
+   "3/5 is greater than 3/7."
+  ],
+  "answer": "3/5 is greater because fifths are bigger parts than sevenths."
+ },
+ "ido-0": {
+  "goal": "We decide: < or > to compare 4/7 and 2/7.",
+  "steps": [
+   "Check: the bars are the same length.",
+   "Both are sevenths: same-size parts.",
+   "4 parts is more than 2 parts.",
+   "So 4/7 > 2/7."
+  ],
+  "why": "Both are sevenths, and 4 sevenths is more parts than 2 sevenths, so 4/7 is greater.",
+  "say": [
+   "Same-size parts: more parts is greater.",
+   "4/7 is greater than 2/7."
+  ],
+  "answer": "4/7 > 2/7 (4/7 is greater than 2/7)."
+ },
+ "ido-1": {
+  "goal": "We decide: < or > to compare 3/8 and 3/5.",
+  "steps": [
+   "Same numerator (top number): 3 parts each.",
+   "Look at the size of one part on each bar.",
+   "Eighths are smaller parts than fifths.",
+   "So 3/8 < 3/5."
+  ],
+  "why": "Both have 3 parts, but eighths are smaller parts than fifths, so 3/8 is less.",
+  "say": [
+   "Same numerator.",
+   "More equal parts means smaller parts.",
+   "3/8 is less than 3/5."
+  ],
+  "answer": "3/8 < 3/5 (3/8 is less than 3/5)."
+ },
+ "pre-0": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 7.",
+   "Write 7 as the denominator (bottom number).",
+   "Count the shaded parts: 3.",
+   "Write 3 as the numerator (top number).",
+   "So 3/7 is shaded."
+  ],
+  "why": "3 of the 7 equal parts are shaded, so it is 3/7.",
+  "say": [
+   "The denominator is all the equal parts.",
+   "3 of 7 parts are shaded.",
+   "The fraction is 3/7."
+  ],
+  "answer": "3/7 (3 sevenths) is shaded."
+ },
+ "wedo-0": {
+  "goal": "We decide: < or > to compare the bars.",
+  "steps": [
+   "Both are ninths: same-size parts.",
+   "5 parts is less than 7 parts.",
+   "So 5/9 < 7/9."
+  ],
+  "why": "Both are ninths, and 5 ninths is fewer parts than 7 ninths, so 5/9 is less.",
+  "say": [
+   "Same-size parts: more parts is greater.",
+   "5/9 is less than 7/9."
+  ],
+  "answer": "5/9 < 7/9 (5/9 is less than 7/9)."
+ },
+ "wedo-1": {
+  "goal": "We decide: < or > after we shade the bars.",
+  "steps": [
+   "Shade 2 parts of the thirds bar: 2/3.",
+   "Shade 2 parts of the fifths bar: 2/5.",
+   "Thirds are bigger parts than fifths.",
+   "So the 2/3 shading is longer. 2/3 > 2/5."
+  ],
+  "why": "Both have 2 parts, and thirds are bigger parts than fifths, so 2/3 is greater.",
+  "say": [
+   "Same numerator.",
+   "Thirds are bigger parts than fifths.",
+   "2/3 is greater than 2/5."
+  ],
+  "answer": "2/3 > 2/5 (2/3 is greater than 2/5).",
+  "pic": {
+   "fp": "usv4u7",
+   "make": [
+    ["Take 2 strips. They are the same length. Fold one into 3 parts and one into 5 parts.", {"k": "frac", "items": [[0, 3, "thirds"], [0, 5, "fifths"]]}],
+    ["Shade 2 parts on the thirds strip. Shade 2 parts on the fifths strip.", {"k": "frac", "items": [[2, 3, "2/3", "o"], [2, 5, "2/5", "g"]]}],
+    ["Put the strips together. Start at the same place. Which strip has more shaded?", "="]
+   ],
+   "see": [
+    ["Look at one part of each bar. Which part is bigger, 1 third or 1 fifth?", {"k": "own", "marks": [["path", "M63.5,21.5 h76.7 v44 h-76.7 Z", "r"], ["path", "M63.5,108.5 h46.0 v44 h-46.0 Z", "r"]], "crop": [0, 0, 300, 170]}],
+    ["Shade 2 parts of the thirds bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 153.3, 44, "o"]], "crop": [0, 0, 300, 170]}],
+    ["Shade 2 parts of the fifths bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 153.3, 44, "o"], ["fill", 63.5, 108.5, 92.0, 44, "g"]], "crop": [0, 0, 300, 170]}],
+    ["So look where the shading ends. Which shading is longer? Write < or > in the circle.", {"k": "own", "marks": [["fill", 63.5, 21.5, 153.3, 44, "o"], ["fill", 63.5, 108.5, 92.0, 44, "g"], ["line", 216.8, 12, 216.8, 162, "r"], ["line", 155.5, 99, 155.5, 162, "r"], ["t", 150, 243, "?", "r", 26]]}]
+   ]
+  },
+  "fill": [">"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is it true that 5/8 is greater than 5/6?",
+  "steps": [
+   "The numerators (top numbers) are the same: 5 parts each.",
+   "The denominator (bottom number) names the size of the parts.",
+   "Eighths are smaller parts than sixths.",
+   "So 5/8 is less than 5/6. Dhiyab is not right. Circle False."
+  ],
+  "why": "Both have 5 parts, but eighths are smaller parts than sixths, so 5/8 is less than 5/6.",
+  "say": [
+   "Same numerator: 5 parts each.",
+   "Eighths are smaller than sixths.",
+   "5/8 is less than 5/6."
+  ],
+  "answer": "False: 5/8 < 5/6, because eighths are smaller parts than sixths.",
+  "pic": {
+   "fp": "23dcvu",
+   "make": [
+    ["Take 2 strips. They are the same length. Fold one into 8 parts and one into 6 parts.", {"k": "frac", "items": [[0, 8, "eighths"], [0, 6, "sixths"]]}],
+    ["Shade 5 parts on each strip.", {"k": "frac", "items": [[5, 8, "5/8"], [5, 6, "5/6"]]}],
+    ["Put the strips together. Start at the same place. Which strip has more shaded?", "="]
+   ],
+   "see": [
+    ["Dhiyab looked at 8 and 6. These are the denominators. They name the size of the parts.", {"k": "own", "marks": [["ring", 14, 50, 30, 32], ["ring", 14, 137, 30, 32]], "crop": [0, 0, 350, 176]}],
+    ["Look at one part of each bar. Is 1 eighth bigger than 1 sixth?", {"k": "own", "marks": [["path", "M63.5,23.5 h35 v40 h-35 Z", "r"], ["path", "M63.5,110.5 h46.7 v40 h-46.7 Z", "r"]], "crop": [0, 0, 350, 176]}],
+    ["The top numbers are the same. Each bar has 5 shaded parts.", {"k": "own", "marks": [["t", 81, 43.5, "1", "n", 20], ["t", 116, 43.5, "2", "n", 20], ["t", 151, 43.5, "3", "n", 20], ["t", 186, 43.5, "4", "n", 20], ["t", 221, 43.5, "5", "n", 20], ["t", 86.8, 130.5, "1", "n", 20], ["t", 133.5, 130.5, "2", "n", 20], ["t", 180.2, 130.5, "3", "n", 20], ["t", 226.90000000000003, 130.5, "4", "n", 20], ["t", 273.6, 130.5, "5", "n", 20]], "crop": [0, 0, 350, 176]}],
+    ["So look where the shading ends. Is 5/8 greater than 5/6? Circle True or False.", [{"k": "own", "marks": [["line", 238.5, 14, 238.5, 164, "r"], ["line", 296.8, 14, 296.8, 164, "r"]], "crop": [0, 0, 350, 176]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the order of the fractions from smallest to greatest.",
+  "steps": [
+   "All are tenths: same-size parts.",
+   "Order the numerators (top numbers): 1, 3, 7, 9.",
+   "So the order is 1/10, 3/10, 7/10, 9/10."
+  ],
+  "why": "All are tenths, so the order of the numerators 1, 3, 7, 9 is the order of the fractions.",
+  "say": [
+   "Same-size parts: more parts is greater.",
+   "1/10, 3/10, 7/10, 9/10."
+  ],
+  "answer": "From smallest to greatest, the order is 1/10, 3/10, 7/10, 9/10."
+ },
+ "youdo-0": {
+  "goal": "We decide: < or > to compare the bars.",
+  "steps": [
+   "Both are sixths: same-size parts.",
+   "4 parts is more than 1 part.",
+   "So 4/6 > 1/6."
+  ],
+  "why": "Both are sixths, and 4 sixths is more parts than 1 sixth, so 4/6 is greater.",
+  "say": [
+   "Same-size parts: more parts is greater.",
+   "4/6 is greater than 1/6."
+  ],
+  "answer": "4/6 > 1/6 (4/6 is greater than 1/6)."
+ },
+ "youdo-1": {
+  "goal": "We decide: < or > to compare the bars.",
+  "steps": [
+   "Both are fifths: same-size parts.",
+   "2 parts is less than 4 parts.",
+   "The open side of the sign faces the greater fraction.",
+   "So 2/5 < 4/5."
+  ],
+  "why": "Both are fifths, and 2 fifths is fewer parts than 4 fifths, so 2/5 is less.",
+  "say": [
+   "Same-size parts: more parts is greater.",
+   "2/5 is less than 4/5."
+  ],
+  "answer": "2/5 < 4/5 (2/5 is less than 4/5)."
+ },
+ "youdo-2": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "5/7 and 2/7: both sevenths. 5 parts is more. 5/7 is greater.",
+   "3/8 and 3/8: the same fraction. They are equal.",
+   "So 5/7 > 2/7, and 3/8 = 3/8."
+  ],
+  "why": "5/7 has more sevenths than 2/7, and 3/8 is the same fraction as 3/8.",
+  "say": [
+   "Same-size parts: more parts is greater.",
+   "Same fraction is equal.",
+   "5/7 is greater than 2/7.",
+   "3/8 is equal to 3/8."
+  ],
+  "answer": "5/7 > 2/7 and 3/8 = 3/8."
+ },
+ "youdo-3": {
+  "goal": "We decide: < or > after we shade the bars.",
+  "steps": [
+   "Shade 3 parts of the fourths bar: 3/4.",
+   "Shade 3 parts of the eighths bar: 3/8.",
+   "Fourths are bigger parts than eighths.",
+   "So the 3/4 shading is longer. 3/4 > 3/8."
+  ],
+  "why": "Both have 3 parts, and fourths are bigger parts than eighths, so 3/4 is greater.",
+  "say": [
+   "Same numerator.",
+   "Fourths are bigger parts than eighths.",
+   "3/4 is greater than 3/8."
+  ],
+  "answer": "3/4 > 3/8 (3/4 is greater than 3/8).",
+  "pic": {
+   "fp": "usv4u7",
+   "make": [
+    ["Take 2 strips. They are the same length. Fold one into 4 parts and one into 8 parts.", {"k": "frac", "items": [[0, 4, "fourths"], [0, 8, "eighths"]]}],
+    ["Shade 3 parts on the fourths strip. Shade 3 parts on the eighths strip.", {"k": "frac", "items": [[3, 4, "3/4", "o"], [3, 8, "3/8", "g"]]}],
+    ["Put the strips together. Start at the same place. Which strip has more shaded?", "="]
+   ],
+   "see": [
+    ["Look at one part of each bar. Which part is bigger, 1 fourth or 1 eighth?", {"k": "own", "marks": [["path", "M63.5,21.5 h57.5 v44 h-57.5 Z", "r"], ["path", "M63.5,108.5 h28.8 v44 h-28.8 Z", "r"]], "crop": [0, 0, 300, 170]}],
+    ["Shade 3 parts of the fourths bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "o"]], "crop": [0, 0, 300, 170]}],
+    ["Shade 3 parts of the eighths bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "o"], ["fill", 63.5, 108.5, 86.2, 44, "g"]], "crop": [0, 0, 300, 170]}],
+    ["So look where the shading ends. Which shading is longer? Write < or > in the circle.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "o"], ["fill", 63.5, 108.5, 86.2, 44, "g"], ["line", 236.0, 12, 236.0, 162, "r"], ["line", 149.8, 99, 149.8, 162, "r"], ["t", 150, 243, "?", "r", 26]]}]
+   ]
+  },
+  "fill": [">"]
+ },
+ "youdo-4": {
+  "goal": "We decide: < or > for each pair with the same numerator.",
+  "steps": [
+   "Same numerator: the greater the denominator, the smaller the fraction.",
+   "2/9 and 2/5: ninths are smaller parts. 2/9 is less.",
+   "4/7 and 4/12: twelfths are smaller parts. 4/7 is greater.",
+   "So 2/9 < 2/5, and 4/7 > 4/12."
+  ],
+  "why": "Ninths are smaller parts than fifths, and twelfths are smaller parts than sevenths.",
+  "say": [
+   "Same numerator.",
+   "More equal parts means smaller parts.",
+   "2/9 is less than 2/5.",
+   "4/7 is greater than 4/12."
+  ],
+  "answer": "2/9 < 2/5 and 4/7 > 4/12."
+ },
+ "youdo-5": {
+  "goal": "We find: all the fractions that are greater than 3/8.",
+  "steps": [
+   "All are eighths. Greater means more than 3 parts.",
+   "5/8: 5 parts, more than 3. Greater.",
+   "1/8: 1 part, fewer than 3. Not greater.",
+   "7/8: 7 parts, more than 3. Greater.",
+   "2/8: 2 parts, fewer than 3. Not greater.",
+   "So 5/8: circle. 1/8: no. 7/8: circle. 2/8: no."
+  ],
+  "why": "All are eighths, and only 5/8 and 7/8 have more than 3 parts.",
+  "say": [
+   "All eighths.",
+   "More parts is greater.",
+   "5/8 and 7/8 are greater than 3/8."
+  ],
+  "answer": "5/8 and 7/8 are greater than 3/8."
+ },
+ "youdo-6": {
+  "goal": "We find: the order of the fractions from smallest to greatest.",
+  "steps": [
+   "All have numerator (top number) 2: 2 parts each.",
+   "Smallest parts first: ninths are the smallest.",
+   "Then sevenths, then fifths.",
+   "Thirds are the biggest parts.",
+   "So the order is 2/9, 2/7, 2/5, 2/3."
+  ],
+  "why": "All have 2 parts, so the smallest parts (ninths) give the smallest fraction and thirds the greatest.",
+  "say": [
+   "Same numerator.",
+   "More equal parts means smaller parts.",
+   "2/9, 2/7, 2/5, 2/3."
+  ],
+  "answer": "From smallest to greatest, the order is 2/9, 2/7, 2/5, 2/3."
+ },
+ "youdo-7": {
+  "goal": "We find: which is greater, 5/6 or 5/9, and why.",
+  "steps": [
+   "The numerators (top numbers) are the same: 5 parts each.",
+   "The denominators (bottom numbers) name the size of the parts.",
+   "Sixths are bigger parts than ninths.",
+   "So 5/6 is greater because sixths are bigger parts than ninths."
+  ],
+  "why": "Both have 5 parts, and sixths are bigger parts than ninths, so 5/6 is greater.",
+  "say": [
+   "Same numerator: 5 parts each.",
+   "Sixths are bigger than ninths.",
+   "5/6 is greater than 5/9."
+  ],
+  "answer": "5/6 is greater because sixths are bigger parts than ninths.",
+  "pic": {
+   "fp": "cdve90",
+   "make": [
+    ["Take 2 strips. They are the same length. Fold one into 6 parts and one into 9 parts.", {"k": "frac", "items": [[0, 6, "sixths"], [0, 9, "ninths"]]}],
+    ["Shade 5 parts on each strip.", {"k": "frac", "items": [[5, 6, "5/6"], [5, 9, "5/9"]]}],
+    ["Put the strips together. Start at the same place. Which strip has more shaded?", "="]
+   ],
+   "see": [
+    ["Look at the top numbers. They are the same. Each bar has 5 shaded parts.", {"k": "own", "marks": [["ring", 14, 13, 30, 28], ["ring", 14, 100, 30, 28]], "crop": [0, 0, 370, 176]}],
+    ["Look at one part of each bar. Which part is bigger, 1 sixth or 1 ninth?", {"k": "own", "marks": [["path", "M63.5,20.5 h50 v46 h-50 Z", "r"], ["path", "M63.5,107.5 h33.3 v46 h-33.3 Z", "r"]], "crop": [0, 0, 370, 176]}],
+    ["Look where the shading ends on each bar. Which shading is longer?", {"k": "own", "marks": [["line", 313.5, 12, 313.5, 164, "r"], ["line", 230.2, 99, 230.2, 164, "r"]], "crop": [0, 0, 370, 176]}],
+    ["So write the greater fraction. Then write why. Use the size of the parts.", [{"k": "own", "crop": [0, 0, 370, 176]}, {"k": "eq", "rows": ["? is greater because ..."]}]]
+   ]
+  },
+  "fill": ["5/6"]
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 61 dh.",
+   "So the total is 61 dirhams."
+  ],
+  "why": "25 + 25 + 10 + 1 = 61 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 61.",
+   "It is 61 dirhams."
+  ],
+  "answer": "The total is 61 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: the value of the 4 in 347.",
+  "steps": [
+   "Find the 4 in 347.",
+   "The 4 is in the tens column.",
+   "So the 4 is worth 40."
+  ],
+  "why": "The 4 is in the tens column: 4 tens is 40.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 tens is 40."
+  ],
+  "answer": "The 4 is worth 40."
+ },
+ "pre-2": {
+  "goal": "We decide: <, > or = to compare 1/4 and 1/6.",
+  "steps": [
+   "Draw 2 bars the same length, in 4 and 6 equal parts.",
+   "Shade 1 part on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Sixths are smaller parts than fourths.",
+   "So 1/4 > 1/6."
+  ],
+  "why": "Both have 1 part, and fourths are bigger parts than sixths, so 1/4 is greater.",
+  "say": [
+   "More parts means smaller parts.",
+   "Fourths are bigger parts.",
+   "1/4 is greater than 1/6."
+  ],
+  "answer": "1/4 > 1/6 (1/4 is greater than 1/6).",
+  "keep": [{"k": "frac", "items": [[0, 4, "1/4"], [0, 6, "1/6", "g"]]}, {"k": "frac", "items": [[1, 4, "1/4"], [1, 6, "1/6", "g"]]}, {"k": "frac", "items": [[1, 4, "1/4"], [1, 6, "1/6", "g"]], "ring": [0, 1]}, {"k": "frac", "items": [[1, 4, "1/4"], [1, 6, "1/6", "g"]]}, [{"k": "frac", "items": [[1, 4, "1/4"], [1, 6, "1/6", "g"]]}, {"k": "eq", "rows": ["1/4 > 1/6"]}]]
+ },
+ "warm-3": {
+  "goal": "We find: 52 − 17.",
+  "steps": [
+   "Write 52 over 17, ones under ones.",
+   "Ones: 2 is less than 7. Exchange 1 ten: 12 − 7 = 5.",
+   "Tens: 5 is now 4. 4 − 1 = 3.",
+   "So 52 − 17 = 35."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 7 = 5.",
+   "52 − 17 = 35."
+  ],
+  "answer": "52 − 17 = 35."
+ },
+ "pre-1": {
+  "goal": "We find: the numerator of 5/8.",
+  "steps": [
+   "The bottom number, 8, is the denominator.",
+   "The numerator is the top number.",
+   "It tells how many parts we have.",
+   "So the numerator is 5. Circle 5."
+  ],
+  "why": "The numerator counts the parts we have. The denominator names the size of the parts.",
+  "say": [
+   "The numerator is on top.",
+   "It counts the parts we have.",
+   "In 5/8 it is 5."
+  ],
+  "answer": "The numerator is 5, the top number.",
+  "pic": {
+   "fp": "1yrieds",
+   "see": [
+    ["Look at 5/8. The whole bar has 8 equal parts. 5 parts are shaded.", [{"k": "own", "crop": [-60, -4, 190, 122]}, {"k": "frac", "items": [[5, 8]]}]],
+    ["The bottom number is the denominator. It names the size of the parts: eighths.", [{"k": "own", "marks": [["ring", 15, 62, 40, 46]], "crop": [-60, -4, 190, 122]}, {"k": "frac", "items": [[5, 8]]}]],
+    ["So the numerator tells how many parts we have. Which number is it? Circle it.", [{"k": "own", "crop": [-60, -4, 190, 122]}, {"k": "frac", "items": [[5, 8]]}]]
+   ]
+  }
+ }
+}

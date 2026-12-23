@@ -1,0 +1,601 @@
+{
+ "pre-2": {
+  "goal": "We find: how many straws in 10 bundles of 10?",
+  "steps": [
+   "Each bundle is 10 straws.",
+   "Jump +10 for each bundle.",
+   "Count in 10s: 10, 20, 30, 40, 50.",
+   "Keep going: 60, 70, 80, 90, 100.",
+   "So 10 bundles of 10 straws make 100."
+  ],
+  "why": "10 jumps of 10 land on 100.",
+  "say": [
+   "Each bundle is 10.",
+   "Count in 10s to 100.",
+   "10 tens is 100."
+  ],
+  "answer": "10 bundles of 10 straws make 100."
+ },
+ "ido-0": {
+  "goal": "We find: what comes after 99 when we count on from 97?",
+  "steps": [
+   "Start at 97. Read 98, 99.",
+   "Jump +1 from 99: 100.",
+   "Jump +1: 101. Jump +1: 102.",
+   "So after 99 comes 100. Then 101, 102."
+  ],
+  "why": "Each jump is 1 more, also past 100.",
+  "say": [
+   "Each step is 1 more.",
+   "After 99 comes 100.",
+   "Then 101, 102."
+  ],
+  "answer": "After 99 comes 100, then 101 and 102."
+ },
+ "ido-1": {
+  "goal": "We find: what comes after 109 when we count on from 107.",
+  "steps": [
+   "Read 107, 108, 109.",
+   "109 is 10 tens and 9 ones.",
+   "1 more makes a new ten. Now there are 11 tens.",
+   "So after 109 comes 110. Then 111, 112."
+  ],
+  "why": "109 and 1 more make a new ten: 110.",
+  "say": [
+   "After 109 comes a new ten.",
+   "After 109 comes 110.",
+   "Then 111, 112."
+  ],
+  "answer": "After 109 comes 110, then 111 and 112.",
+  "pic": {
+   "fp": "1iu03md",
+   "make": [
+    ["Build 109: 10 rods and 9 cubes.", {"k": "gk", "p": [["b10", 0, 10, 9, {"lab": "109"}]]}],
+    ["Put 1 more cube. Now there are 10 loose cubes.", {"k": "gk", "p": [["b10", 0, 10, 9, {"lab": "109 + 1", "a": [0, 0, 1]}]]}],
+    ["Exchange 10 cubes for 1 rod. Say the number.", {"k": "gk", "p": [["b10", 0, 11, 0, {"lab": "?"}]]}],
+    ["Put 1 more cube. Say the number. Do it again.", {"k": "gk", "p": [["b10", 0, 11, 0, {"lab": "?", "a": [0, 0, 1]}]]}]
+   ],
+   "see": [
+    ["Point to 107, 108 and 109. Read them.", {"k": "own", "marks": [["ring", 6, 6, 188, 52]]}],
+    ["Each box is 1 more.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17]], "crop": [0, -42, 392, 108]}],
+    ["109 and 1 more. Look at the cubes. Is it a new ten?", [{"k": "own", "marks": [["path", "M169.0 2Q196.0 -24 223.0 2", "r"], ["t", 196.0, -23, "+1", "r", 17]], "crop": [0, -42, 392, 108], "h": 130}, {"k": "gk", "p": [["b10", 0, 10, 9, {"lab": "109 + 1", "a": [0, 0, 1]}]]}]],
+    ["So write the number after 109. Then write 2 more.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17], ["path", "M169.0 2Q196.0 -24 223.0 2", "r"], ["t", 196.0, -23, "+1", "r", 17], ["path", "M233.0 2Q260.0 -24 287.0 2", "r"], ["t", 260.0, -23, "+1", "r", 17], ["path", "M297.0 2Q324.0 -24 351.0 2", "r"], ["t", 324.0, -23, "+1", "r", 17], ["t", 228.0, 32, "?", "o", 24], ["t", 292.0, 32, "?", "o", 24], ["t", 356.0, 32, "?", "o", 24]], "crop": [0, -42, 392, 108]}]
+   ]
+  },
+  "fill": ["110", "111", "112"]
+ },
+ "ido-2": {
+  "goal": "We find: how many tens and ones, and the number.",
+  "steps": [
+   "Each bundle is 1 ten. There are 11 bundles.",
+   "Count the tens: 10, 20 ... 100, 110.",
+   "4 straws are loose. Count on 4 from 110.",
+   "So we say 111, 112, 113, 114. 11 tens and 4 ones is 114."
+  ],
+  "why": "11 tens make 110. 4 more ones make 114.",
+  "say": [
+   "A bundle is 1 ten.",
+   "Count tens, then ones.",
+   "11 tens and 4 ones is 114."
+  ],
+  "answer": "11 tens and 4 ones. The number is 114.",
+  "pic": {
+   "fp": "kew8t4",
+   "make": [
+    ["Count 10 straws. Put a band on them.", {"k": "own", "crop": [-3, 0, 48.5, 80], "h": 230}],
+    ["Make all the bundles of 10.", {"k": "own", "crop": [0, -4, 494, 88]}],
+    ["Put the loose straws next to the bundles.", {"k": "own"}],
+    ["Touch the bundles. Count in tens. Then count the loose straws.", "="]
+   ],
+   "see": [
+    ["Look at the straws. Point to a bundle. Point to a loose straw.", {"k": "own", "marks": [["path", "M1 1H41.5V79H1Z", "b"], ["path", "M502 1H512V79H502Z", "b"]]}],
+    ["Each bundle is 1 ten. Count in tens to 110.", {"k": "own", "marks": [["t", 21.25, 90, "10", "r", 14], ["t", 66.25, 90, "20", "r", 14], ["t", 111.25, 90, "30", "r", 14], ["t", 156.25, 90, "40", "r", 14], ["t", 201.25, 90, "50", "r", 14], ["t", 246.25, 90, "60", "r", 14], ["t", 291.25, 90, "70", "r", 14], ["t", 336.25, 90, "80", "r", 14], ["t", 381.25, 90, "90", "r", 14], ["t", 426.25, 90, "100", "r", 14], ["t", 471.25, 90, "110", "r", 14]], "crop": [0, 0, 548, 112]}],
+    ["Now count on the loose straws from 110.", {"k": "own", "marks": [["t", 21.25, 90, "10", "r", 14], ["t", 66.25, 90, "20", "r", 14], ["t", 111.25, 90, "30", "r", 14], ["t", 156.25, 90, "40", "r", 14], ["t", 201.25, 90, "50", "r", 14], ["t", 246.25, 90, "60", "r", 14], ["t", 291.25, 90, "70", "r", 14], ["t", 336.25, 90, "80", "r", 14], ["t", 381.25, 90, "90", "r", 14], ["t", 426.25, 90, "100", "r", 14], ["t", 471.25, 90, "110", "r", 14], ["path", "M500 1H542V79H500Z", "b"], ["t", 521, 95, "?", "o", 18]], "crop": [0, 0, 548, 112]}],
+    ["So write the tens, the ones and the number.", [{"k": "own", "h": 120}, {"k": "eq", "rows": ["? tens and ? ones", "The number is ?"]}]]
+   ]
+  },
+  "fill": ["11", "4", "114"]
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers when we count on from 98.",
+  "steps": [
+   "Read 98, 99, 100, 101.",
+   "Jump +1 from 101: 102.",
+   "Jump +1 from 102: 103.",
+   "So the missing numbers are 102 and 103."
+  ],
+  "why": "Each box is 1 more: 101, 102, 103.",
+  "say": [
+   "Each box is 1 more.",
+   "98, 99, 100, 101,",
+   "102, 103."
+  ],
+  "answer": "The missing numbers are 102 and 103."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers in the 120 chart.",
+  "steps": [
+   "Across a row is 1 more. Down is 10 more.",
+   "Top row: 1 more than 103, and 1 more than 106.",
+   "Bottom row: 10 more than 103, and 1 more than 115.",
+   "So the missing numbers are 104, 107, 113 and 116."
+  ],
+  "why": "Each row counts on by 1. 113 is 10 more than 103.",
+  "say": [
+   "Across is 1 more.",
+   "Down is 10 more.",
+   "104, 107, 113, 116."
+  ],
+  "answer": "The missing numbers are 104, 107, 113 and 116.",
+  "pic": {
+   "fp": "1jtd8t4",
+   "make": [
+    ["Lay out the number cards. Leave a space for each gap.", {"k": "cards", "items": ["103", "?", "105", "106", "?", "?", "114", "115", "?", "117"], "w": 5}],
+    ["Read the top row. What comes after 103? Write a card.", {"k": "cards", "items": ["103", "?", "105", "106", "?", "?", "114", "115", "?", "117"], "w": 5, "now": [0, 1]}],
+    ["Look at 103. Under it is 10 more. Write a card.", {"k": "cards", "items": ["103", "?", "105", "106", "?", "?", "114", "115", "?", "117"], "w": 5, "now": [0, 5]}],
+    ["Read the bottom row. What comes after 115? Write a card.", {"k": "cards", "items": ["103", "?", "105", "106", "?", "?", "114", "115", "?", "117"], "w": 5, "now": [7, 8]}]
+   ],
+   "see": [
+    ["Look at the chart. Point to the empty boxes.", {"k": "own", "marks": [["t", 91, 33, "?", "o", 26], ["t", 265, 33, "?", "o", 26], ["t", 33, 91, "?", "o", 26], ["t", 207, 91, "?", "o", 26]]}],
+    ["Go across: 105, 106. It is 1 more.", {"k": "own", "marks": [["path", "M154 2Q178.0 -22 202 2", "r"], ["t", 178.0, -23, "+1", "r", 17]], "crop": [-52, -38, 402, 166]}],
+    ["Go across to find the top gaps.", {"k": "own", "marks": [["path", "M38 2Q62.0 -22 86 2", "r"], ["t", 62.0, -23, "+1", "r", 17], ["path", "M212 2Q236.0 -22 260 2", "r"], ["t", 236.0, -23, "+1", "r", 17], ["t", 91, 33, "?", "o", 26], ["t", 265, 33, "?", "o", 26]], "crop": [-52, -38, 402, 166]}],
+    ["Go down from 103: 10 more. Go across from 115: 1 more.", {"k": "own", "marks": [["path", "M4 33Q-22 62.0 4 91", "b"], ["t", -26, 62.0, "+10", "b", 17], ["t", 33, 91, "?", "o", 26], ["t", 207, 91, "?", "o", 26], ["path", "M154 122Q178.0 146 202 122", "r"], ["t", 178, 153, "+1", "r", 17]], "crop": [-52, -4, 402, 174]}],
+    ["So write the 4 missing numbers.", {"k": "own", "marks": [["t", 91, 33, "?", "o", 26], ["t", 265, 33, "?", "o", 26], ["t", 33, 91, "?", "o", 26], ["t", 207, 91, "?", "o", 26]]}]
+   ]
+  },
+  "fill": ["104", "107", "113", "116"]
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers when we count on from 99.",
+  "steps": [
+   "Read 99, 100.",
+   "Each box is 1 more. Jump +1 from 100, two times.",
+   "Read 103. Then jump +1 again.",
+   "So the missing numbers are 101, 102 and 104."
+  ],
+  "why": "After 100 the ones go 1, 2, 3, 4 again.",
+  "say": [
+   "After 100 comes 101.",
+   "Then 102, 103, 104.",
+   "Each box is 1 more."
+  ],
+  "answer": "The missing numbers are 101, 102 and 104.",
+  "pic": {
+   "fp": "m897rp",
+   "make": [
+    ["Build 100: 10 rods.", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "100"}]]}],
+    ["Put 1 more cube. Say the number.", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "100 + 1", "a": [0, 0, 1]}]]}],
+    ["Put 1 more cube. Say the number. Then keep going.", {"k": "gk", "p": [["b10", 0, 10, 1, {"lab": "?", "a": [0, 0, 1]}]]}]
+   ],
+   "see": [
+    ["Point to 99 and 100. Read them.", {"k": "own", "marks": [["ring", 6, 6, 124, 52]]}],
+    ["Each box is 1 more. Look at the jump.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17]], "crop": [0, -42, 392, 108]}],
+    ["100 and 1 more. Look at the rods and the cube.", [{"k": "own", "marks": [["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17], ["t", 164.0, 32, "?", "o", 24]], "crop": [0, -42, 392, 108], "h": 130}, {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "100 + 1", "a": [0, 0, 1]}]]}]],
+    ["So jump 1 more each time. Write the missing numbers.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17], ["path", "M169.0 2Q196.0 -24 223.0 2", "r"], ["t", 196.0, -23, "+1", "r", 17], ["path", "M233.0 2Q260.0 -24 287.0 2", "r"], ["t", 260.0, -23, "+1", "r", 17], ["path", "M297.0 2Q324.0 -24 351.0 2", "r"], ["t", 324.0, -23, "+1", "r", 17], ["t", 164.0, 32, "?", "o", 24], ["t", 228.0, 32, "?", "o", 24], ["t", 356.0, 32, "?", "o", 24]], "crop": [0, -42, 392, 108]}]
+   ]
+  },
+  "fill": ["101", "102", "104"]
+ },
+ "wedo-3": {
+  "goal": "We decide: which number is “one hundred seven”?",
+  "steps": [
+   "One hundred is 1 hundred.",
+   "Seven is 7 ones. There are 0 tens.",
+   "1 hundred, 0 tens, 7 ones is 107.",
+   "170 has 7 tens. 1007 has 4 digits.",
+   "So we circle 107."
+  ],
+  "why": "One hundred seven is 100 and 7 more: 107.",
+  "say": [
+   "One hundred seven is 100 and 7.",
+   "0 tens, 7 ones.",
+   "I circle 107, not 170."
+  ],
+  "answer": "One hundred seven is 107."
+ },
+ "wedo-4": {
+  "goal": "We find: where we land when we start at 89 and count on 7.",
+  "steps": [
+   "Start at 89. Do not count 89.",
+   "Count on 7 means 7 jumps of 1.",
+   "The first jump lands on 90.",
+   "So we say 90, 91, 92, 93, 94, 95, 96. I land on 96."
+  ],
+  "why": "7 jumps of 1 from 89 land on 96.",
+  "say": [
+   "Count on 7: 7 jumps of 1.",
+   "Do not count 89.",
+   "90, 91, 92, 93, 94, 95, 96."
+  ],
+  "answer": "I land on 96.",
+  "pic": {
+   "fp": "ssbhau",
+   "make": [
+    ["Make a floor track. Stand on 89.", {"k": "own", "marks": [["ring", 6, 6, 46, 46]], "crop": [0, -42, 408, 102]}],
+    ["Take 1 step. Raise 1 finger. Say 90.", {"k": "own", "marks": [["path", "M33.0 2Q54.0 -24 75.0 2", "r"], ["t", 54, -24, "1", "r", 19], ["ring", 56, 6, 46, 46]], "crop": [0, -42, 408, 102]}],
+    ["Take 7 steps in all. Say 1 number each step.", {"k": "own", "marks": [["path", "M33.0 2Q54.0 -24 75.0 2", "r"], ["t", 54, -24, "1", "r", 19], ["path", "M83.0 2Q104.0 -24 125.0 2", "r"], ["t", 104, -24, "2", "r", 19], ["path", "M133.0 2Q154.0 -24 175.0 2", "r"], ["t", 154, -24, "3", "r", 19], ["path", "M183.0 2Q204.0 -24 225.0 2", "r"], ["t", 204, -24, "4", "r", 19], ["path", "M233.0 2Q254.0 -24 275.0 2", "r"], ["t", 254, -24, "5", "r", 19], ["path", "M283.0 2Q304.0 -24 325.0 2", "r"], ["t", 304, -24, "6", "r", 19], ["path", "M333.0 2Q354.0 -24 375.0 2", "r"], ["t", 354, -24, "7", "r", 19], ["ring", 356, 6, 46, 46], ["t", 379, 29, "?", "o", 26]], "crop": [0, -42, 408, 102]}]
+   ],
+   "see": [
+    ["Point to 89. We start here.", {"k": "own", "marks": [["ring", 6, 6, 46, 46]]}],
+    ["Jump 1 from 89. It makes a new ten: 90.", [{"k": "own", "marks": [["path", "M33.0 2Q54.0 -24 75.0 2", "r"], ["t", 54, -24, "1", "r", 19], ["t", 79, 29, "90", "b", 20]], "crop": [0, -42, 408, 102], "h": 130}, {"k": "gk", "p": [["b10", 0, 8, 9, {"lab": "89 + 1", "a": [0, 0, 1]}]]}]],
+    ["Make 7 jumps. Count the jumps: 1 to 7.", {"k": "own", "marks": [["path", "M33.0 2Q54.0 -24 75.0 2", "r"], ["t", 54, -24, "1", "r", 19], ["path", "M83.0 2Q104.0 -24 125.0 2", "r"], ["t", 104, -24, "2", "r", 19], ["path", "M133.0 2Q154.0 -24 175.0 2", "r"], ["t", 154, -24, "3", "r", 19], ["path", "M183.0 2Q204.0 -24 225.0 2", "r"], ["t", 204, -24, "4", "r", 19], ["path", "M233.0 2Q254.0 -24 275.0 2", "r"], ["t", 254, -24, "5", "r", 19], ["path", "M283.0 2Q304.0 -24 325.0 2", "r"], ["t", 304, -24, "6", "r", 19], ["path", "M333.0 2Q354.0 -24 375.0 2", "r"], ["t", 354, -24, "7", "r", 19], ["t", 79, 29, "90", "b", 20], ["t", 379, 29, "?", "o", 26]], "crop": [0, -42, 408, 102]}],
+    ["So count on in each box. Write where you land.", {"k": "own", "marks": [["path", "M33.0 2Q54.0 -24 75.0 2", "r"], ["t", 54, -24, "1", "r", 19], ["path", "M83.0 2Q104.0 -24 125.0 2", "r"], ["t", 104, -24, "2", "r", 19], ["path", "M133.0 2Q154.0 -24 175.0 2", "r"], ["t", 154, -24, "3", "r", 19], ["path", "M183.0 2Q204.0 -24 225.0 2", "r"], ["t", 204, -24, "4", "r", 19], ["path", "M233.0 2Q254.0 -24 275.0 2", "r"], ["t", 254, -24, "5", "r", 19], ["path", "M283.0 2Q304.0 -24 325.0 2", "r"], ["t", 304, -24, "6", "r", 19], ["path", "M333.0 2Q354.0 -24 375.0 2", "r"], ["t", 354, -24, "7", "r", 19], ["t", 79, 29, "90", "b", 20], ["t", 129, 29, "91", "b", 20], ["t", 179, 29, "92", "b", 20], ["t", 379, 29, "?", "o", 26]], "crop": [0, -42, 408, 102]}]
+   ]
+  },
+  "fill": ["96"]
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 102, 103.",
+   "Each box is 1 more. Jump +1 from 103, three times.",
+   "The last jump must stop just before 107.",
+   "So the missing numbers are 104, 105 and 106."
+  ],
+  "why": "Each box is 1 more, and 106 comes just before 107.",
+  "say": [
+   "Each box is 1 more.",
+   "102, 103, 104,",
+   "105, 106, 107."
+  ],
+  "answer": "The missing numbers are 104, 105 and 106.",
+  "pic": {
+   "fp": "1b3k6f4",
+   "make": [
+    ["Build 103: 10 rods and 3 cubes.", {"k": "gk", "p": [["b10", 0, 10, 3, {"lab": "103"}]]}],
+    ["Put 1 more cube. Say the number.", {"k": "gk", "p": [["b10", 0, 10, 3, {"lab": "103 + 1", "a": [0, 0, 1]}]]}],
+    ["Put 1 more cube each time. Stop before 107.", {"k": "gk", "p": [["b10", 0, 10, 4, {"lab": "?", "a": [0, 0, 1]}]]}]
+   ],
+   "see": [
+    ["Point to 102 and 103. Read them.", {"k": "own", "marks": [["ring", 6, 6, 124, 52]]}],
+    ["Each box is 1 more. Look at the jump.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17]], "crop": [0, -42, 392, 108]}],
+    ["Jump 1 more from 103. Then jump again and again.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17], ["path", "M169.0 2Q196.0 -24 223.0 2", "r"], ["t", 196.0, -23, "+1", "r", 17], ["path", "M233.0 2Q260.0 -24 287.0 2", "r"], ["t", 260.0, -23, "+1", "r", 17], ["t", 164.0, 32, "?", "o", 24], ["t", 228.0, 32, "?", "o", 24], ["t", 292.0, 32, "?", "o", 24]], "crop": [0, -42, 392, 108]}],
+    ["So write the missing numbers. Check: 1 more makes 107.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17], ["path", "M169.0 2Q196.0 -24 223.0 2", "r"], ["t", 196.0, -23, "+1", "r", 17], ["path", "M233.0 2Q260.0 -24 287.0 2", "r"], ["t", 260.0, -23, "+1", "r", 17], ["path", "M297.0 2Q324.0 -24 351.0 2", "r"], ["t", 324.0, -23, "+1", "r", 17], ["t", 164.0, 32, "?", "o", 24], ["t", 228.0, 32, "?", "o", 24], ["t", 292.0, 32, "?", "o", 24]], "crop": [0, -42, 392, 108]}]
+   ]
+  },
+  "fill": ["104", "105", "106"]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers when we count on to 120.",
+  "steps": [
+   "Read 115, 116.",
+   "Jump +1 from 116: 117.",
+   "Jump +1: 118. Jump +1: 119.",
+   "After 119 comes a new ten: 120.",
+   "So the missing numbers are 117, 118, 119 and 120."
+  ],
+  "why": "Each box is 1 more. 119 and 1 more make 120.",
+  "say": [
+   "Each box is 1 more.",
+   "115, 116, 117,",
+   "118, 119, 120."
+  ],
+  "answer": "The missing numbers are 117, 118, 119 and 120."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 108, 109.",
+   "After 109 comes a new ten: 110.",
+   "Jump +1: 111. Jump +1: 112.",
+   "Check: 1 more than 112 is 113.",
+   "So the missing numbers are 110, 111 and 112."
+  ],
+  "why": "109 and 1 more make a new ten: 110.",
+  "say": [
+   "After 109 comes a new ten.",
+   "108, 109, 110,",
+   "111, 112, 113."
+  ],
+  "answer": "The missing numbers are 110, 111 and 112."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers when we count on from 96.",
+  "steps": [
+   "Read 96, 97.",
+   "Jump +1: 98. Jump +1: 99.",
+   "After 99 comes 100.",
+   "Jump +1 from 100: 101.",
+   "So the missing numbers are 98, 99, 100 and 101."
+  ],
+  "why": "Each step is 1 more, also past 100.",
+  "say": [
+   "Each step is 1 more.",
+   "96, 97, 98, 99,",
+   "100, 101."
+  ],
+  "answer": "The missing numbers are 98, 99, 100 and 101."
+ },
+ "exit-1": {
+  "goal": "We find: how many straws? What is the number?",
+  "steps": [
+   "Each bundle is 1 ten. There are 11 bundles.",
+   "Count the tens: 10, 20 ... 100, 110.",
+   "There are 3 loose straws.",
+   "Count on: 111, 112, 113.",
+   "So the number is 113."
+  ],
+  "why": "11 tens make 110. 3 more ones make 113.",
+  "say": [
+   "A bundle is 1 ten.",
+   "Count tens, then ones.",
+   "11 tens and 3 ones is 113."
+  ],
+  "answer": "The number is 113."
+ },
+ "youdo-3": {
+  "goal": "We find: the number for each number name.",
+  "steps": [
+   "One hundred twelve: 1 hundred. \"Twelve\" goes over the tens and ones together.",
+   "One hundred twenty: 1 hundred. \"Twenty\" is 2 tens. No ones: write 0.",
+   "One hundred five: 1 hundred. No tens: write 0. \"Five\" is 5 ones.",
+   "So one hundred twelve: 112. One hundred twenty: 120. One hundred five: 105."
+  ],
+  "why": "Each part of the name goes over its column. A column with no part gets a 0.",
+  "say": [
+   "Hundred goes in the hundreds.",
+   "Twelve fills the tens and ones.",
+   "No part? Write 0."
+  ],
+  "answer": "112, 120 and 105."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers when we count back from 120.",
+  "steps": [
+   "Read 120, 119. The numbers get smaller.",
+   "Each box is 1 less.",
+   "Jump −1 from 119, three times.",
+   "So the missing numbers are 118, 117 and 116."
+  ],
+  "why": "Count back is 1 less each time: 119, 118, 117, 116.",
+  "say": [
+   "Count back is 1 less.",
+   "120, 119, 118,",
+   "117, 116."
+  ],
+  "answer": "The missing numbers are 118, 117 and 116.",
+  "pic": {
+   "fp": "1ewuu99",
+   "make": [
+    ["Build 120: 12 rods.", {"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "120"}]]}],
+    ["Exchange 1 rod for 10 cubes. It is still 120.", {"k": "gk", "p": [["b10", 0, 11, 10, {"lab": "120"}]]}],
+    ["Take away 1 cube. Now it is 119.", {"k": "gk", "p": [["b10", 0, 11, 10, {"lab": "119", "x": [0, 0, 1]}]]}],
+    ["Take away 1 more cube. Say the number. Then keep going.", {"k": "gk", "p": [["b10", 0, 11, 9, {"lab": "?", "x": [0, 0, 1]}]]}]
+   ],
+   "see": [
+    ["Point to 120 and 119. Read them.", {"k": "own", "marks": [["ring", 6, 6, 124, 52]]}],
+    ["Do the numbers get bigger or smaller? Look at the jump.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "−1", "r", 17]], "crop": [0, -42, 328, 108]}],
+    ["Jump back 1 from 119. Then jump back again and again.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "−1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "−1", "r", 17], ["path", "M169.0 2Q196.0 -24 223.0 2", "r"], ["t", 196.0, -23, "−1", "r", 17], ["path", "M233.0 2Q260.0 -24 287.0 2", "r"], ["t", 260.0, -23, "−1", "r", 17]], "crop": [0, -42, 328, 108]}],
+    ["So write the number that is 1 less each time.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "−1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "−1", "r", 17], ["path", "M169.0 2Q196.0 -24 223.0 2", "r"], ["t", 196.0, -23, "−1", "r", 17], ["path", "M233.0 2Q260.0 -24 287.0 2", "r"], ["t", 260.0, -23, "−1", "r", 17], ["t", 164.0, 32, "?", "o", 24], ["t", 228.0, 32, "?", "o", 24], ["t", 292.0, 32, "?", "o", 24]], "crop": [0, -42, 328, 108]}]
+   ]
+  },
+  "fill": ["118", "117", "116"]
+ },
+ "youdo-5": {
+  "goal": "We find: how many tens and ones, and the number.",
+  "steps": [
+   "Each bundle is 1 ten. There are 10 bundles.",
+   "Count the tens: 10, 20 ... 90, 100.",
+   "6 straws are loose. Count on 6 from 100.",
+   "So we say 101, 102, 103, 104, 105, 106. 10 tens and 6 ones is 106."
+  ],
+  "why": "10 tens make 100. 6 more ones make 106.",
+  "say": [
+   "A bundle is 1 ten.",
+   "10 tens is 100.",
+   "10 tens and 6 ones is 106."
+  ],
+  "answer": "10 tens and 6 ones. The number is 106.",
+  "pic": {
+   "fp": "kew8t4",
+   "make": [
+    ["Count 10 straws. Put a band on them.", {"k": "own", "crop": [-3, 0, 51, 84], "h": 230}],
+    ["Make all the bundles of 10.", {"k": "own", "crop": [0, 0, 240, 172.8]}],
+    ["Put the loose straws next to the bundles.", {"k": "own"}],
+    ["Touch the bundles. Count in tens. Then count the loose straws.", "="]
+   ],
+   "see": [
+    ["Look at the straws. Point to a bundle. Point to a loose straw.", {"k": "own", "marks": [["path", "M1.5 1.5H43.5V83.5H1.5Z", "b"], ["path", "M247 89H257V171H247Z", "b"]]}],
+    ["Each bundle is 1 ten. Count in tens to 100.", {"k": "own", "marks": [["t", 22.4, -9, "10", "r", 15], ["t", 70.4, -9, "20", "r", 15], ["t", 118.4, -9, "30", "r", 15], ["t", 166.4, -9, "40", "r", 15], ["t", 214.4, -9, "50", "r", 15], ["t", 22.4, 182, "60", "r", 15], ["t", 70.4, 182, "70", "r", 15], ["t", 118.4, 182, "80", "r", 15], ["t", 166.4, 182, "90", "r", 15], ["t", 214.4, 182, "100", "r", 15]], "crop": [0, -22, 316.4, 218]}],
+    ["Now count on the loose straws from 100.", {"k": "own", "marks": [["t", 22.4, -9, "10", "r", 15], ["t", 70.4, -9, "20", "r", 15], ["t", 118.4, -9, "30", "r", 15], ["t", 166.4, -9, "40", "r", 15], ["t", 214.4, -9, "50", "r", 15], ["t", 22.4, 182, "60", "r", 15], ["t", 70.4, 182, "70", "r", 15], ["t", 118.4, 182, "80", "r", 15], ["t", 166.4, 182, "90", "r", 15], ["t", 214.4, 182, "100", "r", 15], ["path", "M246 89H310V171H246Z", "b"], ["t", 278, 70, "?", "o", 18]], "crop": [0, -22, 316.4, 218]}],
+    ["So write the tens, the ones and the number.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? tens and ? ones", "The number is ?"]}]]
+   ]
+  },
+  "fill": ["10", "6", "106"]
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers in the 120 chart.",
+  "steps": [
+   "Across a row is 1 more. Down is 10 more.",
+   "Top row: 1 more than 97, and 1 more than 99.",
+   "Middle row: 1 more than 106, and 1 more than 108.",
+   "Bottom row: 1 more than 117, and 1 more than 119.",
+   "So the missing numbers are 98, 100, 107, 109, 118 and 120."
+  ],
+  "why": "Each row counts on by 1. Down a column is 10 more.",
+  "say": [
+   "Across is 1 more.",
+   "Down is 10 more.",
+   "98, 100, 107,",
+   "109, 118, 120."
+  ],
+  "answer": "The missing numbers are 98, 100, 107, 109, 118 and 120.",
+  "pic": {
+   "fp": "1jtd8t4",
+   "make": [
+    ["Lay out the number cards. Leave a space for each gap.", {"k": "cards", "items": ["96", "97", "?", "99", "?", "106", "?", "108", "?", "110", "116", "117", "?", "119", "?"], "w": 5}],
+    ["Read the top row. What comes after 97? Write a card.", {"k": "cards", "items": ["96", "97", "?", "99", "?", "106", "?", "108", "?", "110", "116", "117", "?", "119", "?"], "w": 5, "now": [1, 2]}],
+    ["Look at 97. Under it is 10 more. Write a card.", {"k": "cards", "items": ["96", "97", "?", "99", "?", "106", "?", "108", "?", "110", "116", "117", "?", "119", "?"], "w": 5, "now": [1, 6]}],
+    ["Read the last row. What comes after 119? Write a card.", {"k": "cards", "items": ["96", "97", "?", "99", "?", "106", "?", "108", "?", "110", "116", "117", "?", "119", "?"], "w": 5, "now": [13, 14]}]
+   ],
+   "see": [
+    ["Look at the chart. Point to the empty boxes.", {"k": "own", "marks": [["t", 149, 33, "?", "o", 26], ["t", 265, 33, "?", "o", 26], ["t", 91, 91, "?", "o", 26], ["t", 207, 91, "?", "o", 26], ["t", 149, 149, "?", "o", 26], ["t", 265, 149, "?", "o", 26]]}],
+    ["Go across: 96, 97. It is 1 more.", {"k": "own", "marks": [["path", "M38 2Q62.0 -22 86 2", "r"], ["t", 62.0, -23, "+1", "r", 17]], "crop": [-52, -38, 402, 224]}],
+    ["Go across to find the top gaps.", {"k": "own", "marks": [["path", "M96 2Q120.0 -22 144 2", "r"], ["t", 120.0, -23, "+1", "r", 17], ["path", "M212 2Q236.0 -22 260 2", "r"], ["t", 236.0, -23, "+1", "r", 17], ["t", 149, 33, "?", "o", 26], ["t", 265, 33, "?", "o", 26]], "crop": [-52, -38, 402, 224]}],
+    ["Go down: 96, 106, 116. It is 10 more each time.", {"k": "own", "marks": [["path", "M4 33Q-22 62.0 4 91", "b"], ["t", -26, 62.0, "+10", "b", 17], ["path", "M4 91Q-22 120.0 4 149", "b"], ["t", -26, 120.0, "+10", "b", 17], ["t", 91, 91, "?", "o", 26], ["t", 207, 91, "?", "o", 26], ["t", 149, 149, "?", "o", 26], ["t", 265, 149, "?", "o", 26]], "crop": [-52, -38, 402, 224]}],
+    ["So write the 6 missing numbers. Check across and down.", {"k": "own", "marks": [["t", 149, 33, "?", "o", 26], ["t", 265, 33, "?", "o", 26], ["t", 91, 91, "?", "o", 26], ["t", 207, 91, "?", "o", 26], ["t", 149, 149, "?", "o", 26], ["t", 265, 149, "?", "o", 26]]}]
+   ]
+  },
+  "fill": ["98", "100", "107", "109", "118", "120"]
+ },
+ "youdo-7": {
+  "goal": "We find: the number after 109. Maha says 200.",
+  "steps": [
+   "Read 108, 109. The next number is 1 more.",
+   "200 is much more than 1 more. Maha is wrong.",
+   "109 and 1 more make a new ten. Now there are 11 tens.",
+   "So after 109 comes 110, not 200."
+  ],
+  "why": "1 more than 109 is 110. The number grows by just 1.",
+  "say": [
+   "The next number is 1 more.",
+   "After 109 comes 110.",
+   "It is not 200."
+  ],
+  "answer": "After 109 comes 110, not 200.",
+  "pic": {
+   "fp": "1wjogbw",
+   "make": [
+    ["Build 109: 10 rods and 9 cubes.", {"k": "gk", "p": [["b10", 0, 10, 9, {"lab": "109"}]]}],
+    ["Put just 1 more cube. Now there are 10 loose cubes.", {"k": "gk", "p": [["b10", 0, 10, 9, {"lab": "109 + 1", "a": [0, 0, 1]}]]}],
+    ["Exchange 10 cubes for 1 rod. Say the number.", {"k": "gk", "p": [["b10", 0, 11, 0, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Read what Maha counts.", {"k": "own"}],
+    ["108 to 109 is 1 more. Is 109 to 200 just 1 more?", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "o"], ["t", 132.0, -23, "?", "o", 17]], "crop": [0, -42, 200, 108]}],
+    ["Look at 109 and 1 more. Is it 200?", [{"k": "own", "marks": [["ring", 134, 6, 60, 52]], "h": 110}, {"k": "gk", "p": [["row", ["b10", 0, 10, 9, {"a": [0, 0, 1], "lab": "109 + 1"}], ["b10", 2, 0, 0, {"lab": "200"}], {"gap": 40}]]}]],
+    ["So write the right number after 109.", {"k": "own", "marks": [["fill", 134, 6, 60, 52, "w"], ["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17], ["t", 164.0, 32, "?", "o", 24]], "crop": [0, -42, 200, 108]}]
+   ]
+  },
+  "fill": ["110"]
+ },
+ "youdo-8": {
+  "goal": "We find: where we land when we start at 100 and count on 10.",
+  "steps": [
+   "Start at 100. Do not count 100.",
+   "Make 10 jumps of 1.",
+   "Count on: 101, 102, 103, 104, 105.",
+   "Keep going: 106, 107, 108, 109, 110.",
+   "So I land on 110. Circle 110."
+  ],
+  "why": "10 jumps of 1 make 1 more ten: 110.",
+  "say": [
+   "Count on 10 is 1 more ten.",
+   "100 and 10 more is 110.",
+   "I circle 110."
+  ],
+  "answer": "I land on 110."
+ },
+ "warm-0": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 4: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 make 10. They fill the ten frame.",
+  "say": [
+   "6 and 4 make 10.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 13 − 5 = ?",
+  "steps": [
+   "Start at 13.",
+   "Jump back 3 to 10. 5 is 3 and 2.",
+   "10 − 2 = 8.",
+   "So 13 − 5 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 5 = 13.",
+  "say": [
+   "Jump back 3 to 10.",
+   "2 more back is 8.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 4 tens and 3 ones: 43."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "There are 4 tens and 3 ones: 43.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the greatest number, 46, 64 or 40.",
+  "steps": [
+   "Compare the tens: 4, 6 and 4.",
+   "6 tens is the most. 46 and 40 have only 4 tens.",
+   "So 64 is the greatest. Circle 64."
+  ],
+  "why": "The tens decide first: 6 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "Compare the tens first.",
+   "64 is the greatest."
+  ],
+  "answer": "64 is the greatest number."
+ },
+ "pre-0": {
+  "goal": "We find: the number after 99.",
+  "steps": [
+   "Read 97, 98, 99.",
+   "99 is 9 tens and 9 ones.",
+   "1 more makes a new ten. Now there are 10 tens.",
+   "So after 99 comes 100."
+  ],
+  "why": "9 tens and 9 ones and 1 more make 10 tens.",
+  "say": [
+   "97, 98, 99,",
+   "100.",
+   "10 tens is 100."
+  ],
+  "answer": "After 99 comes 100.",
+  "pic": {
+   "fp": "1lrhk9y",
+   "see": [
+    ["Point to 97, 98 and 99. Read them.", {"k": "own", "marks": [["ring", 6, 6, 146, 44]]}],
+    ["99 is 9 tens and 9 ones. Put 1 more. Is it a new ten?", [{"k": "own", "marks": [["path", "M134.0 2Q154.0 -24 174.0 2", "r"], ["t", 154.0, -23, "+1", "r", 17]], "crop": [0, -42, 208, 100], "h": 130}, {"k": "gk", "p": [["b10", 0, 9, 9, {"lab": "99 + 1", "a": [0, 0, 1]}]]}]],
+    ["So write the number after 99.", {"k": "own", "marks": [["path", "M34.0 2Q54.0 -24 74.0 2", "r"], ["t", 54.0, -23, "+1", "r", 17], ["path", "M84.0 2Q104.0 -24 124.0 2", "r"], ["t", 104.0, -23, "+1", "r", 17], ["path", "M134.0 2Q154.0 -24 174.0 2", "r"], ["t", 154.0, -23, "+1", "r", 17], ["t", 179.0, 28, "?", "o", 24]], "crop": [0, -42, 208, 100]}]
+   ]
+  },
+  "fill": ["100"]
+ },
+ "pre-1": {
+  "goal": "We find: the number after 59.",
+  "steps": [
+   "Read 58, 59.",
+   "59 is 5 tens and 9 ones.",
+   "1 more makes a new ten. Now there are 6 tens.",
+   "So after 59 comes 60."
+  ],
+  "why": "5 tens and 9 ones and 1 more make 6 tens.",
+  "say": [
+   "58, 59,",
+   "60.",
+   "6 tens is 60."
+  ],
+  "answer": "After 59 comes 60.",
+  "pic": {
+   "fp": "1cg4wpc",
+   "see": [
+    ["Point to 58 and 59. Read them.", {"k": "own", "marks": [["ring", 6, 6, 124, 54]]}],
+    ["59 is 5 tens and 9 ones. Put 1 more. Is it a new ten?", [{"k": "own", "marks": [["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17]], "crop": [0, -42, 200, 110], "h": 140}, {"k": "gk", "p": [["b10", 0, 5, 9, {"lab": "59 + 1", "a": [0, 0, 1]}]]}]],
+    ["So write the number after 59.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+1", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+1", "r", 17], ["t", 164.0, 33, "?", "o", 24]], "crop": [0, -42, 200, 110]}]
+   ]
+  },
+  "fill": ["60"]
+ }
+}

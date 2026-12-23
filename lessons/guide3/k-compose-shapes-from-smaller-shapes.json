@@ -21,7 +21,7 @@
   {"n": 19, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
   {"n": 20, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: square (one rectangle on top of the other) · 2: 2 · 3: 4 · 4: 4 · 5: a line across the middle (or down the middle) · 6: 4", "mistake": "2: writes 3: misses the upside-down triangle in the middle."}},
   {"n": 21, "say": "Show me what you learned today.", "ask": "What shape do the 2 triangles make?", "look_for": {"right": "rectangle", "mistake": "Says square: thinks 2 triangles always make a square."}},
-  {"n": 22, "say": "Tiny joins 2 squares.", "ask": "Is Tiny right?", "look_for": {"right": "False. 2 squares make a rectangle.", "mistake": "Circles True: does not count the 4 sides and 4 corners."}},
+  {"n": 22, "say": "Badr joins 2 squares.", "ask": "Is Badr right?", "look_for": {"right": "False. 2 squares make a rectangle.", "mistake": "Circles True: does not count the 4 sides and 4 corners."}},
   {"n": 23, "say": "Let's count the triangles in a rectangle.", "ask": "How many triangles are in the rectangle?", "look_for": {"right": "4", "mistake": "Writes 2: counts the 2 squares, not the triangles."}},
   {"n": 24, "say": "Let's count the squares in a rectangle.", "ask": "How many squares are in the rectangle?", "look_for": {"right": "4", "mistake": "Writes 5: counts the lines, not the squares."}}
  ]}

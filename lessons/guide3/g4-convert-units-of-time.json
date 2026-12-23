@@ -169,7 +169,7 @@
    "ask": "How many weeks and days are in 52 days?",
    "look_for": {
     "right": "No. 52 days = 7 weeks and 3 days. Some days are left over.",
-    "mistake": "Agrees with Jo: forgets that days left over can stay as days."
+    "mistake": "Agrees with Joud: forgets that days left over can stay as days."
    }
   },
   {
@@ -213,7 +213,7 @@
    "say": "Change to the same unit first, then compare.",
    "ask": "Who is faster?",
    "look_for": {
-    "right": "5 × 60 = 300. 300 + 6 = 306 seconds. 298 is less than 306, so Eva is faster.",
+    "right": "5 × 60 = 300. 300 + 6 = 306 seconds. 298 is less than 306, so Eman is faster.",
     "mistake": "Chooses Mo: compares 5 and 6 with 298 without changing to seconds."
    }
   }

@@ -1,0 +1,554 @@
+{
+ "warm-1": {
+  "goal": "We find: the hexagon.",
+  "steps": [
+   "A hexagon has 6 straight sides.",
+   "Count the sides of each shape. Count each side once.",
+   "The 3rd shape has 6 straight sides.",
+   "So circle the hexagon, the 3rd shape."
+  ],
+  "why": "The 3rd shape has 6 straight sides, so it is the hexagon.",
+  "say": [
+   "A hexagon has",
+   "6 straight sides.",
+   "I circle the hexagon."
+  ],
+  "answer": "The hexagon is the 3rd shape."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 6 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 6 is 2 and 4.",
+   "10 and 4 more is 14.",
+   "So 8 + 6 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "8 and 2 make 10.",
+   "6 is 2 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "8 + 6 = 14."
+ },
+ "pre-0": {
+  "goal": "We find: 3 tens and 4 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 4 ones from 30.",
+   "So 3 tens is 30. 4 more ones: 34."
+  ],
+  "why": "3 tens is 30. 4 more ones make 34.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 4 ones is 34."
+  ],
+  "answer": "3 tens and 4 ones is 34."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters on the ten frames?",
+  "steps": [
+   "Count the full frames in 10s: 10, 20.",
+   "Count on the counters from 20.",
+   "So 2 tens is 20. 8 more ones: 28."
+  ],
+  "why": "2 tens is 20. 8 more ones make 28.",
+  "say": [
+   "Count the full frames in 10s.",
+   "Then count on the ones.",
+   "2 tens and 8 ones is 28."
+  ],
+  "answer": "2 tens and 8 ones is 28.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens are in 50?",
+  "steps": [
+   "Count in 10s to 50: 10, 20, 30, 40, 50.",
+   "Count the 10s you said.",
+   "So 50 = 5 tens."
+  ],
+  "why": "Each 10 is 1 ten. 10, 20, 30, 40, 50 is 5 tens.",
+  "say": [
+   "Count in 10s.",
+   "Count the 10s to 50.",
+   "50 is 5 tens."
+  ],
+  "answer": "50 = 5 tens."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 17 and 21.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 1 and 2.",
+   "1 is less than 2.",
+   "So write <: 17 < 21."
+  ],
+  "why": "The first different column decides: 2 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "21 is greater than 17."
+  ],
+  "answer": "17 < 21."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for 32 and 32.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Every column is the same.",
+   "So write =: 32 = 32."
+  ],
+  "why": "Every column has the same digit, so the numbers are equal.",
+  "say": [
+   "Start at the left.",
+   "Every column is the same.",
+   "32 equals 32."
+  ],
+  "answer": "32 = 32."
+ },
+ "wedo-2": {
+  "goal": "We find: <, > or = for 45 and 54.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 45 < 54."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "54 is greater than 45."
+  ],
+  "answer": "45 < 54."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 26 and 31.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 2 and 3.",
+   "2 is less than 3.",
+   "So write <: 26 < 31."
+  ],
+  "why": "The first different column decides: 3 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "31 is greater than 26."
+  ],
+  "answer": "26 < 31."
+ },
+ "youdo-0": {
+  "goal": "We find: the sign for 10 ○ 7.",
+  "steps": [
+   "Draw 10 dots in a row. Draw 7 dots under them.",
+   "Match each dot with a partner.",
+   "3 of the 10 dots have no partner.",
+   "10 is more than 7.",
+   "So the open side faces 10: 10 > 7."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "3 dots have no partner.",
+   "10 is greater than 7.",
+   "10 > 7."
+  ],
+  "answer": "10 > 7",
+  "keep": [0, 1, 1, 1, {"k": "eq", "rows": ["10 > 7"], "size": 56}]
+ },
+ "youdo-2": {
+  "goal": "We find: the sign for 15 ○ 15.",
+  "steps": [
+   "Draw 15 dots in a row. Draw 15 dots under them.",
+   "Every dot has a partner. No dots are left over.",
+   "So they are equal: 15 = 15."
+  ],
+  "why": "Every dot has a partner, so the two numbers are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "15 is equal to 15.",
+   "15 = 15."
+  ],
+  "answer": "15 = 15"
+ },
+ "warm-2": {
+  "goal": "We find: 7 + ? = 15",
+  "steps": [
+   "Start at 7. Count up to 15.",
+   "7, 8, 9, 10, 11, 12, 13, 14, 15. That is 8 jumps.",
+   "So 7 + 8 = 15."
+  ],
+  "why": "7 and 8 are the 2 parts of 15.",
+  "say": [
+   "The missing number is 8.",
+   "7 + 8 = 15."
+  ],
+  "answer": "7 + 8 = 15."
+ },
+ "youdo-6": {
+  "goal": "We decide: does Omar have more marbles?",
+  "steps": [
+   "Omar has 29: 2 tens and 9 ones.",
+   "Khalid has 30: 3 tens and 0 ones.",
+   "Compare tens first. 3 tens is more than 2 tens.",
+   "So circle No. 30 > 29. Khalid has more."
+  ],
+  "why": "Tens come first. 3 tens is more than 2 tens and 9 ones.",
+  "say": [
+   "Look at the tens first.",
+   "3 tens is more.",
+   "Khalid has more marbles."
+  ],
+  "answer": "No. Khalid has more, because 3 tens is more than 2 tens: 30 > 29.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "9"], ["", ""]], {"names": ["Omar", "Khalid"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "9"], ["3", "0"]], {"names": ["Omar", "Khalid"]}]]}, 2, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "9"], ["3", "0"]], {"names": ["Omar", "Khalid"], "hl": 0}], ["eq", "{b:30} > {r:29}"], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "2 tens 5 ones is 25. 5 tens 2 ones is 52.",
+   "2 tens is less than 5 tens: 25 < 52.",
+   "4 tens is 40. 40 ones is 40.",
+   "40 and 40 are the same.",
+   "So write < for the first pair and = for the second."
+  ],
+  "why": "The tens decide the first pair. 4 tens and 40 ones are the same.",
+  "say": [
+   "2 tens is less than 5 tens.",
+   "25 is less than 52.",
+   "4 tens is 40 ones."
+  ],
+  "answer": "25 < 52 and 40 = 40."
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "Start at 0. The marks go up in 10s.",
+   "Count one ten for each mark. Stop at the arrow.",
+   "So 10, 20, 30, 40, 50, 60. The arrow is on 60."
+  ],
+  "why": "Each mark is 10 more, so we count in 10s.",
+  "say": [
+   "I count in 10s.",
+   "I stop at the arrow.",
+   "The arrow is on 60."
+  ],
+  "answer": "The arrow is on 60.",
+  "pic": {
+   "fp": "k6c9q3",
+   "see": [
+    ["Start at 0. Jump to 10. Each jump is 10 more.", {"k": "own", "marks": [["fill", 236, 79, 32, 24, "w"], ["t", 252, 91, "?", "r", 22], ["path", "M24 46Q43.0 18 62 46", "r"], ["t", 43, 14, "+10", "r", 16]], "crop": [0, -24, 428, 132]}],
+    ["Find the arrow.", {"k": "own", "marks": [["fill", 236, 79, 32, 24, "w"], ["t", 252, 91, "?", "r", 22], ["ring", 234, 2, 36, 56]], "crop": [0, -24, 428, 132]}],
+    ["So count in 10s. Stop at the arrow. Write the number.", {"k": "own", "marks": [["fill", 236, 79, 32, 24, "w"], ["t", 252, 91, "?", "r", 22], ["ring", 234, 2, 36, 56], ["path", "M24 46Q43.0 18 62 46", "r"], ["path", "M62 46Q81.0 18 100 46", "r"]], "crop": [0, -24, 428, 132]}]
+   ]
+  },
+  "fill": ["60"]
+ },
+ "ido-0": {
+  "goal": "We find: who has more marbles, Omar or Aisha.",
+  "steps": [
+   "Omar: 2 bags of 10 and 3 ones. That is 23.",
+   "Aisha: 1 bag of 10 and 9 ones. That is 19.",
+   "Compare the tens first: 2 tens and 1 ten.",
+   "So 23 is greater than 19. Omar has more. Circle Omar."
+  ],
+  "why": "2 tens is more than 1 ten, so Omar has more.",
+  "say": [
+   "Omar has 23.",
+   "Aisha has 19.",
+   "Omar has more."
+  ],
+  "answer": "Omar has 23. Aisha has 19. Omar has more.",
+  "pic": {
+   "fp": "1pvw56a",
+   "make": [
+    ["Build Omar's marbles: 2 rods and 3 cubes. 1 rod is 10.", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"lab": "Omar"}], {"gap": 60}]]}],
+    ["Build Aisha's marbles: 1 rod and 9 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"lab": "Omar"}], ["b10", 0, 1, 9, {"lab": "Aisha"}], {"gap": 60}]]}],
+    ["Look at the rods first. Who has more rods?", "="]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back.", [{"k": "own", "crop": [-6, -6, 392, 114]}, {"k": "gk", "p": [["t", "Who has more marbles?"]]}]],
+    ["Look at Omar. Count the bags in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M-1 -1H165V57H-1Z", "b"]], "crop": [-6, -6, 392, 114]}],
+    ["Look at Aisha. Count 10 for the bag. Then count the ones.", {"k": "own", "marks": [["path", "M233 -1H381V57H233Z", "b"]], "crop": [-6, -6, 392, 114]}],
+    ["Look at the tens first. Who has more bags?", {"k": "own", "marks": [["path", "M0 0H98V56H0Z", "b"], ["path", "M234 0H282V56H234Z", "b"]], "crop": [-6, -6, 392, 114]}],
+    ["So write the 2 numbers. Circle the name with more.", [{"k": "own", "marks": [["path", "M0 0H98V56H0Z", "b"], ["path", "M234 0H282V56H234Z", "b"]], "crop": [-6, -6, 392, 114]}, {"k": "cards", "items": ["Omar", "Aisha"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: who has more stickers, Noor or Yousef.",
+  "steps": [
+   "Noor has 34. That is 3 tens and 4 ones.",
+   "Yousef has 28. That is 2 tens and 8 ones.",
+   "Compare the tens first: 3 tens and 2 tens.",
+   "So 34 is greater than 28. Noor has more. Circle Noor."
+  ],
+  "why": "3 tens is more than 2 tens, so Noor has more.",
+  "say": [
+   "Compare the tens first.",
+   "3 tens is more.",
+   "Noor has more."
+  ],
+  "answer": "Noor has more. 34 is greater than 28.",
+  "pic": {
+   "fp": "asnpg",
+   "make": [
+    ["Build Noor's stickers: 3 rods and 4 cubes. 1 rod is 10.", {"k": "gk", "p": [["row", ["b10", 0, 3, 4, {"lab": "Noor"}], {"gap": 60}]]}],
+    ["Build Yousef's stickers: 2 rods and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 4, {"lab": "Noor"}], ["b10", 0, 2, 8, {"lab": "Yousef"}], {"gap": 60}]]}],
+    ["Look at the rods first. Who has more rods?", "="]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back.", [{"k": "own", "crop": [-6, -6, 508, 114]}, {"k": "gk", "p": [["t", "Who has more stickers?"]]}]],
+    ["Look at Noor. Count the bags in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M-1 -1H231V57H-1Z", "b"]], "crop": [-6, -6, 508, 114]}],
+    ["Look at Yousef. Count the bags in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M299 -1H497V57H299Z", "b"]], "crop": [-6, -6, 508, 114]}],
+    ["Look at the tens first. Who has more bags?", {"k": "own", "marks": [["path", "M0 0H148V56H0Z", "b"], ["path", "M300 0H398V56H300Z", "b"]], "crop": [-6, -6, 508, 114]}],
+    ["So circle the name with more stickers.", [{"k": "own", "marks": [["path", "M0 0H148V56H0Z", "b"], ["path", "M300 0H398V56H300Z", "b"]], "crop": [-6, -6, 508, 114]}, {"k": "cards", "items": [["Noor", "34"], ["Yousef", "28"]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: who has fewer shells, Mona or Omar.",
+  "steps": [
+   "Mona: 4 tens and 0 ones. That is 40.",
+   "Omar: 3 tens and 8 ones. That is 38.",
+   "Compare the tens first: 4 tens and 3 tens.",
+   "So 38 is less than 40. Omar has fewer. Circle Omar."
+  ],
+  "why": "3 tens is fewer than 4 tens, so Omar has fewer.",
+  "say": [
+   "Mona has 40.",
+   "Omar has 38.",
+   "Omar has fewer."
+  ],
+  "answer": "Omar has fewer. 38 is less than 40.",
+  "pic": {
+   "fp": "mzox7r",
+   "make": [
+    ["Build Mona's shells: 4 rods. 1 rod is 10.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "Mona"}], {"gap": 60}]]}],
+    ["Build Omar's shells: 3 rods and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "Mona"}], ["b10", 0, 3, 8, {"lab": "Omar"}], {"gap": 60}]]}],
+    ["Look at the rods first. Who has fewer rods?", "="]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back.", [{"k": "own", "crop": [-6, -6, 274, 194]}, {"k": "gk", "p": [["t", "Who has fewer shells?"]]}]],
+    ["Look at Mona. Count the rods in 10s. There are no ones.", {"k": "own", "marks": [["path", "M0 0H75V138H0Z", "b"]], "crop": [-6, -6, 274, 194]}],
+    ["Look at Omar. Count the rods in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M157 -1H263V139H157Z", "b"]], "crop": [-6, -6, 274, 194]}],
+    ["Look at the tens first. Who has fewer rods?", {"k": "own", "marks": [["path", "M0 0H75V138H0Z", "b"], ["path", "M158 0H215V138H158Z", "b"]], "crop": [-6, -6, 274, 194]}],
+    ["So circle the name with fewer shells.", [{"k": "own", "marks": [["path", "M0 0H75V138H0Z", "b"], ["path", "M158 0H215V138H158Z", "b"]], "crop": [-6, -6, 274, 194]}, {"k": "cards", "items": ["Mona", "Omar"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: who has fewer cookies, Rami or Salma.",
+  "steps": [
+   "Rami: 2 bags of 10 and 4 ones. That is 24.",
+   "Salma: 1 bag of 10 and 8 ones. That is 18.",
+   "Compare the tens first: 2 tens and 1 ten.",
+   "So 18 is less than 24. Salma has fewer. Circle Salma."
+  ],
+  "why": "1 ten is less than 2 tens, so Salma has fewer.",
+  "say": [
+   "Rami has 24.",
+   "Salma has 18.",
+   "Salma has fewer."
+  ],
+  "answer": "18 is less than 24. Salma has fewer.",
+  "pic": {
+   "fp": "bliaov",
+   "make": [
+    ["Build Rami's cookies: 2 rods and 4 cubes. 1 rod is 10.", {"k": "gk", "p": [["row", ["b10", 0, 2, 4, {"lab": "Rami"}], {"gap": 60}]]}],
+    ["Build Salma's cookies: 1 rod and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 4, {"lab": "Rami"}], ["b10", 0, 1, 8, {"lab": "Salma"}], {"gap": 60}]]}],
+    ["Look at the rods first. Who has fewer rods?", "="]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back.", [{"k": "own", "crop": [-6, -6, 408, 114]}, {"k": "gk", "p": [["t", "Who has fewer cookies?"]]}]],
+    ["Look at Rami. Count the bags in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M-1 -1H181V57H-1Z", "b"]], "crop": [-6, -6, 408, 114]}],
+    ["Look at Salma. Count 10 for the bag. Then count the ones.", {"k": "own", "marks": [["path", "M249 -1H397V57H249Z", "b"]], "crop": [-6, -6, 408, 114]}],
+    ["Look at the tens first. Who has fewer bags?", {"k": "own", "marks": [["path", "M0 0H98V56H0Z", "b"], ["path", "M250 0H298V56H250Z", "b"]], "crop": [-6, -6, 408, 114]}],
+    ["So write the 2 numbers. Circle the name with fewer.", [{"k": "own", "marks": [["path", "M0 0H98V56H0Z", "b"], ["path", "M250 0H298V56H250Z", "b"]], "crop": [-6, -6, 408, 114]}, {"k": "cards", "items": ["Rami", "Salma"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: who has more stickers, Ali or Sara.",
+  "steps": [
+   "Ali: 3 tens and 6 ones. That is 36.",
+   "Sara: 4 tens and 0 ones. That is 40.",
+   "Compare the tens first: 3 tens and 4 tens.",
+   "So 40 is greater than 36. Sara has more. Circle Sara."
+  ],
+  "why": "Sara has more tens, so Sara has more stickers.",
+  "say": [
+   "Ali has 36.",
+   "Sara has 40.",
+   "Sara has more."
+  ],
+  "answer": "Sara has more. 40 is greater than 36.",
+  "pic": {
+   "fp": "174yvsi",
+   "make": [
+    ["Build Ali's stickers: 3 rods and 6 cubes. 1 rod is 10.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "Ali"}], {"gap": 60}]]}],
+    ["Build Sara's stickers: 4 rods.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "Ali"}], ["b10", 0, 4, 0, {"lab": "Sara"}], {"gap": 60}]]}],
+    ["Look at the rods first. Who has more rods?", "="]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back.", [{"k": "own", "crop": [-6, -6, 544, 114]}, {"k": "gk", "p": [["t", "Who has more stickers?"]]}]],
+    ["Look at Ali. Count the bags in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M-1 -1H247V57H-1Z", "b"]], "crop": [-6, -6, 544, 114]}],
+    ["Look at Sara. Count the bags in 10s. There are no ones.", {"k": "own", "marks": [["path", "M316 0H514V56H316Z", "b"]], "crop": [-6, -6, 544, 114]}],
+    ["Look at the tens first. Who has more bags?", {"k": "own", "marks": [["path", "M0 0H148V56H0Z", "b"], ["path", "M316 0H514V56H316Z", "b"]], "crop": [-6, -6, 544, 114]}],
+    ["So circle the name with more. Then write the 2 numbers.", [{"k": "own", "marks": [["path", "M0 0H148V56H0Z", "b"], ["path", "M316 0H514V56H316Z", "b"]], "crop": [-6, -6, 544, 114]}, {"k": "cards", "items": ["Ali", "Sara"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Rami right that Rami has more beads?",
+  "steps": [
+   "Rami looks at the ones first. Look at the tens first.",
+   "Noor: 4 tens and 2 ones. That is 42.",
+   "Rami: 3 tens and 9 ones. That is 39.",
+   "So 42 is greater than 39. Circle False. Noor has more."
+  ],
+  "why": "4 tens is more than 3 tens, so Noor has more.",
+  "say": [
+   "Compare the tens first.",
+   "Noor has 42. Rami has 39.",
+   "Noor has more."
+  ],
+  "answer": "False. Noor has 42 and Rami has 39. Noor has more.",
+  "pic": {
+   "fp": "7x04ko",
+   "make": [
+    ["Build Noor's beads: 4 rods and 2 cubes. 1 rod is 10.", {"k": "gk", "p": [["row", ["b10", 0, 4, 2, {"lab": "Noor"}], {"gap": 60}]]}],
+    ["Build Rami's beads: 3 rods and 9 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 2, {"lab": "Noor"}], ["b10", 0, 3, 9, {"lab": "Rami"}], {"gap": 60}]]}],
+    ["Look at the rods first. Who has more rods?", "="]
+   ],
+   "see": [
+    ["Read what Rami says.", [{"k": "own", "crop": [-6, -6, 576, 114]}, {"k": "cards", "items": ["I have more beads. 9 is more than 2."]}]],
+    ["Rami looks only at the ones: 9 and 2.", {"k": "own", "marks": [["path", "M204 0H246V56H204Z", "b"], ["path", "M472 0H564V56H472Z", "b"]], "crop": [-6, -6, 576, 114]}],
+    ["Look at the tens first. Who has more bags?", {"k": "own", "marks": [["path", "M0 0H198V56H0Z", "b"], ["path", "M318 0H466V56H318Z", "b"]], "crop": [-6, -6, 576, 114]}],
+    ["So circle True or False. Then write who has more.", [{"k": "own", "marks": [["path", "M0 0H198V56H0Z", "b"], ["path", "M318 0H466V56H318Z", "b"]], "crop": [-6, -6, 576, 114]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many are in A and B, and the symbol.",
+  "steps": [
+   "A: 4 bags of 10 and 1 one. That is 41.",
+   "B: 3 bags of 10 and 7 ones. That is 37.",
+   "Compare the tens first: 4 tens and 3 tens.",
+   "So 41 is greater than 37. Write 41 > 37."
+  ],
+  "why": "4 tens is more than 3 tens, so 41 is greater.",
+  "say": [
+   "A is 41.",
+   "B is 37.",
+   "41 is greater than 37."
+  ],
+  "answer": "41 > 37.",
+  "pic": {
+   "fp": "2rss53",
+   "make": [
+    ["Build A: 4 rods and 1 cube. 1 rod is 10.", {"k": "gk", "p": [["row", ["b10", 0, 4, 1, {"lab": "A"}], {"gap": 60}]]}],
+    ["Build B: 3 rods and 7 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 1, {"lab": "A"}], ["b10", 0, 3, 7, {"lab": "B"}], {"gap": 60}]]}],
+    ["Look at the rods first. Which has more rods?", "="]
+   ],
+   "see": [
+    ["Look at A and B. Each bag has 10.", {"k": "own", "crop": [-6, -6, 550, 114]}],
+    ["Look at A. Count the bags in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M-1 -1H233V57H-1Z", "b"]], "crop": [-6, -6, 550, 114]}],
+    ["Look at B. Count the bags in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M291 -1H539V57H291Z", "b"]], "crop": [-6, -6, 550, 114]}],
+    ["Look at the tens first. Which has more bags?", {"k": "own", "marks": [["path", "M0 0H198V56H0Z", "b"], ["path", "M292 0H440V56H292Z", "b"]], "crop": [-6, -6, 550, 114]}],
+    ["So write how many. Then write <, > or =.", [{"k": "own", "marks": [["path", "M0 0H198V56H0Z", "b"], ["path", "M292 0H440V56H292Z", "b"]], "crop": [-6, -6, 550, 114]}, {"k": "gk", "p": [["cmp", "?", "?", 34]]}]]
+   ]
+  },
+  "fill": ["41", ">", "37"]
+ },
+ "wedo-4": {
+  "goal": "We find: the base 10 drawings for 16 and 12.",
+  "steps": [
+   "Draw 1 line for each ten and 1 dot for each one.",
+   "16 has 1 ten and 6 ones.",
+   "12 has the same tens. The ones are not the same.",
+   "So draw 1 line and 6 dots, then 1 line and 2 dots. 16 > 12."
+  ],
+  "why": "The tens are the same. 6 ones is more than 2 ones.",
+  "say": [
+   "The tens are the same.",
+   "6 ones is more than 2.",
+   "16 is greater than 12."
+  ],
+  "answer": "16 is 1 ten and 6 ones. 12 is 1 ten and 2 ones.",
+  "pic": {
+   "fp": "13ljb0t",
+   "make": [
+    ["Build 16: 1 rod and 6 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 6, {"lab": "16"}], {"gap": 60}]]}],
+    ["For 12, take 1 rod. How many cubes do you need?", {"k": "gk", "p": [["row", ["b10", 0, 1, 6, {"lab": "16"}], ["b10", 0, 1, 0, {"lab": "12 = 1 rod and ? cubes"}], {"gap": 60}]]}],
+    ["Put 1 cube. Is it 12 yet? Keep going to 12.", {"k": "gk", "p": [["row", ["b10", 0, 1, 6, {"lab": "16"}], ["b10", 0, 1, 1, {"lab": "12 = 1 rod and ? cubes"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the 2 empty boxes: 16 and 12. Find the tens and ones.", [{"k": "own"}, {"k": "pv", "cols": "T O", "rows": [["16", "16"], ["12", "12"]]}]],
+    ["Draw 1 line for the ten in 16.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"]]}],
+    ["Draw 1 line for the ten in 12.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["line", 358, 32, 358, 132, "b"]]}],
+    ["Draw 1 dot for each one. Start with 1 dot.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["line", 358, 32, 358, 132, "b"], ["dot", 90, 60, "r"], ["dot", 400, 60, "r"]]}],
+    ["So draw more dots. Stop at the right number of ones.", [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["line", 358, 32, 358, 132, "b"], ["dot", 90, 60, "r"], ["dot", 400, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["16", "16"], ["12", "12"]]}]]
+   ],
+   "write": [
+    [{"k": "own"}, {"k": "pv", "cols": "T O", "rows": [["16", "16"], ["12", "12"]]}],
+    {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"]]},
+    {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["line", 358, 32, 358, 132, "b"]]},
+    [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 130, 60, "r"], ["dot", 170, 60, "r"], ["dot", 90, 102, "r"], ["dot", 130, 102, "r"], ["dot", 170, 102, "r"], ["line", 358, 32, 358, 132, "b"], ["dot", 400, 60, "r"], ["dot", 440, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["16", "16"], ["12", "12"]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the base 10 drawings for 11 and 21.",
+  "steps": [
+   "Draw 1 line for each ten and 1 dot for each one.",
+   "11 has 1 ten and 1 one.",
+   "21 has the same ones. The tens are not the same.",
+   "So draw 1 line and 1 dot, then 2 lines and 1 dot. 11 < 21."
+  ],
+  "why": "1 ten is less than 2 tens, so 11 is less than 21.",
+  "say": [
+   "The ones are the same.",
+   "1 ten is less than 2.",
+   "11 is less than 21."
+  ],
+  "answer": "11 is 1 ten and 1 one. 21 is 2 tens and 1 one.",
+  "pic": {
+   "fp": "13lj6ug",
+   "make": [
+    ["Build 11: 1 rod and 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {"lab": "11"}], {"gap": 60}]]}],
+    ["For 21, put 1 cube. How many rods do you need?", {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {"lab": "11"}], ["b10", 0, 0, 1, {"lab": "21 = ? rods and 1 cube"}], {"gap": 60}]]}],
+    ["Put 1 rod. Is it 21 yet? Keep going to 21.", {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {"lab": "11"}], ["b10", 0, 1, 1, {"lab": "21 = ? rods and 1 cube"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the 2 empty boxes: 11 and 21. Find the tens and ones.", [{"k": "own"}, {"k": "pv", "cols": "T O", "rows": [["11", "11"], ["21", "21"]]}]],
+    ["Draw 11: 1 line for the ten and 1 dot for the one.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"]]}],
+    ["Start 21. Draw 1 dot for the one.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 520, 60, "r"]]}],
+    ["So draw a line for each ten in 21.", [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 520, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["11", "11"], ["21", "21"]]}]]
+   ],
+   "write": [
+    [{"k": "own"}, {"k": "pv", "cols": "T O", "rows": [["11", "11"], ["21", "21"]]}],
+    {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"]]},
+    {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 520, 60, "r"]]},
+    [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["line", 358, 32, 358, 132, "b"], ["line", 394, 32, 394, 132, "b"], ["dot", 436, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["11", "11"], ["21", "21"]]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for A and B.",
+  "steps": [
+   "A has 5 tens 3 ones. B has 4 tens 7 ones.",
+   "Compare the tens first: 5 tens and 4 tens.",
+   "5 tens is more than 4 tens. The tens tell us.",
+   "So write >: 5 tens 3 ones > 4 tens 7 ones."
+  ],
+  "why": "More tens means the greater number.",
+  "say": [
+   "Compare the tens first.",
+   "5 tens is more than 4 tens."
+  ],
+  "answer": "5 tens 3 ones > 4 tens 7 ones",
+  "keep": [{"k": "own", "crop": [-4, -6, 340, 194]}, {"k": "own", "crop": [-4, -6, 340, 194], "marks": [["ring", 0, -2, 94, 142], ["ring", 209, -2, 78, 142]]}, [{"k": "own", "crop": [-4, -6, 340, 194], "h": 230, "marks": [["ring", 0, -2, 94, 142], ["ring", 209, -2, 78, 142]]}, {"k": "gk", "p": [["cmp", "5 tens", "4 tens", 36]]}], [{"k": "own", "crop": [-4, -6, 340, 194], "h": 230}, {"k": "gk", "p": [["eq", "5 tens 3 ones {b:>} 4 tens 7 ones", 32]]}]]
+ }
+}

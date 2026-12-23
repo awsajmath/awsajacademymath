@@ -13,16 +13,16 @@
   "18c91c5184": "The *whole* is on top. / The parts are under it. | The whole is [12]. / The parts are [4] and [8].",
   "cc9b24a7d0": "A *part* is / in the whole. | The parts are / [leaf] and [trunk].",
   "5023341890": "The *whole* / is the big circle. / The parts are the small circles. | The whole is [15]. / The parts are [9] and [6].",
-  "02caf23297": "The *whole* is on top. | [20] is the whole. / 4 is [a part]. / Tiny is [not right].",
+  "8fde8cf641": "The *whole* is on top. | [20] is the whole. / 4 is [a part]. / Badr is [not right].",
   "04e8f9be0d": "A *part* is / in the whole. | The parts are [wheel], / [door] and [window].",
   "d6a80c6772": "The *whole* / is the big circle. / It holds both parts. | The whole is [9].",
-  "ec6cac1677": "The *whole* is all of it. / A part is a piece. | It is [true].",
+  "ec6cac1677": "The *whole* is [all of it]. / A part is a piece. | It is [true].",
   "1389fb2e14": "A *part* is / in the whole. | The sun is [not] / in the house. / It is [not] a part.",
   "a7182fb3c8": "The *whole* / is the big circle. | The whole is [7]. / The parts are [4] and [3].",
   "dbeae120ac": "The *whole* is on top. / The parts are under it. | The whole is [10].",
   "b15cffa502": "The parts are 16 and 4. / 20 is the *whole*. | 16 is [greater] than 4. / The greater part is [16].",
   "b24585e73b": "A *part* is / in the whole. | The parts are [finger], / [thumb] and [nail].",
-  "b45fde4bd6": "The *parts join* / to make the whole. | 4 + 3 = [7]. / 7 + 2 = [9]. / The tower has [9] cubes.",
+  "b45fde4bd6": "The *parts join* / to make the whole. | 4 + 3 = [7]. / [7] + 2 = [9]. / The tower has [9] cubes.",
   "f5058f988d": "A *part* is / in the whole. | The parts are [roof], / [door] and [window]."
  }
 }

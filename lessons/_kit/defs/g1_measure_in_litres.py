@@ -65,7 +65,7 @@ L = dict(
     wedo=[
         dict(prompt="Read the volume.", svg=B(15, maxv=20, n=4, labels="all"), work=LINE(), a="5 L; 15 L"),
         dict(prompt="Each bottle holds 2 L. Find the total.", svg=bottles(["2 L"] * 4, s=1.1, fs=28), work=frs("2, 4, 6, {B}", "{B} L"), a="8; 8 L"),
-        dict(prompt="Tiny says: “I measure a can of juice in liters.” Circle True or False.", work=TF + fr("A can is {B}. I use milliliters."),
+        dict(prompt="Rania says: “I measure a can of juice in liters.” Circle True or False.", work=TF + fr("A can is {B}. I use milliliters."),
              a="small · False"),
         dict(prompt="The bucket is half full. It has 3 L of water. Find the capacity of the bucket.", svg=B(3, maxv=6, n=6, labels=[3]),
              work=fr("The capacity is {B} L."), a="6 L"),
@@ -78,7 +78,7 @@ L = dict(
         dict(stars=2, prompt="Read the volume.", svg=B(35, maxv=50, n=5, labels="all"), work=VOL, a="35 L (halfway between 30 and 40)"),
         dict(stars=2, prompt="Each bottle holds 10 L. Find the total.", svg=bottles(["10 L"] * 3, s=1.1, fs=28), work=VOL, a="30 L"),
         dict(stars=3, prompt="Shade the bucket to show 6 L.", svg=B(None, n=5, labels="all", write=True), work="", a="Shade up to the 6 L line (the 3rd line)."),
-        dict(stars=3, prompt="Kim says: “Each line is worth 1 L, so the water is 3 L.” Circle True or False. Explain why.",
+        dict(stars=3, prompt="Khadija says: “Each line is worth 1 L, so the water is 3 L.” Circle True or False. Explain why.",
              svg=B(6, n=5, labels=[5]), work=TF + LINE(), a="False. Each line is worth 2 L, so the volume is 6 L."),
     ],
     exit=[
@@ -113,7 +113,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Real bottles and a bucket at a station.",
     skip="Protect: find what each line is worth and read on a line. Leave halfway (★★ 5) and shading (★★★ 7) until on-line reading is secure.",
     exits=["4 L: lines worth 2.", "Liters: a bath is a big amount."],
-    show="Show Tiny's can: “Should we measure a can of juice in liters? Why?” False: a can is small, use milliliters.",
+    show="Show Rania's can: “Should we measure a can of juice in liters? Why?” False: a can is small, use milliliters.",
     stems="“Each line is worth ___ L.” “The volume is ___ L.” “The capacity is ___ L.” “I use liters because it is a big amount.”",
     support="A bucket with a liter scale, 1 L and 2 L bottles, water or rice, a number line in 2s and 5s.",
 )
@@ -181,7 +181,7 @@ attach(L, {
           ["1. Each line is 2 L.", "2. Count 2, 4, 6.", "3. Shade up to that line."], "Frame: “6 L is the 3rd line.”",
           "Finger walk up the lines.", "Shading to the 6th line. Response: “Each line is 2, not 1.”", tell="“Shade from the bottom.”",
           tools=[JG(6, 10, 2)], reveals="Uses the interval to place a volume."),
-        N("In this problem we check Kim's reading.", "The top is 10 L and there are 5 lines, so each line is 2 L. The water is on the 3rd line: 6 L.",
+        N("In this problem we check Khadija's reading.", "The top is 10 L and there are 5 lines, so each line is 2 L. The water is on the 3rd line: 6 L.",
           ["1. 10 L in 5 lines: 2 L each.", "2. 2, 4, 6.", "3. Circle False."], "Frame: “Each line is worth 2 L. The volume is 6 L.”",
           "Count in 2s up the lines.", "Circling True. Response: “Count in 1s to 10: do you get 5 lines?”", tell="“Check what each line is worth.”",
           reveals="Finds the interval before reading."),
@@ -250,7 +250,7 @@ add_support(L, {
               SUP(["Use a bucket with 5 lines and 10 L at the top.", "Count in 2s up the lines: 2, 4, 6.", "Pour water to the 3rd line."], ["Count up 3 lines on the picture.", "Shade from the bottom to that line."],
                   "“Each line is 2 L, so 6 L is the 3rd line.”", [JG(6, 10, 2)]),
               SUP(["Count the lines from 0 to 10: 5 lines.", "So each line is 2 L, not 1.", "Count 2, 4, 6: 6 L."], ["Write 2, 4, 6, 8, 10 beside the lines.", "Read the water: 6."],
-                  "“Kim counted lines. Each line is worth 2 L, so the water is 6 L.”", [JG(6, 10, 2)])],
+                  "“Khadija counted lines. Each line is worth 2 L, so the water is 6 L.”", [JG(6, 10, 2)])],
     "exit": [READ(4, 10, 2), UNIT("bath", True)],
 })
 for sec, i, t in [("wedo", 2, [{"k": "jug", "scale": False, "jugs": [0.9, 0.2], "label": "Big bottle and a can"}]), ("youdo", 2, [{"k": "jug", "value": 1, "max": 2, "step": 1, "minor": 2, "unit": "l"}]),

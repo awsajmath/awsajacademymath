@@ -52,7 +52,7 @@ L = dict(
              svg=_w(mult_rows([4, 6], count=7)),
              work=S("Common multiples: □ □", "First common multiple: □"), a="12 and 24. First: 12.",
              notes="THINK ALOUD: “I list 4s, then 6s, lined up.” Ring 12 and 24. “4 × 6 = 24, but 12 comes first. The product is a common multiple, but not always the first.”"),
-        dict(prompt="Dora builds two towers the same height: one of 5 cm bricks, one of 8 cm bricks. How tall could they be?",
+        dict(prompt="Dana builds two towers the same height: one of 5 cm bricks, one of 8 cm bricks. How tall could they be?",
              svg=_w(mult_rows([5, 8], count=8)),
              work=S("The towers could be □ cm tall."), a="40 cm (or 80 cm, 120 cm: any common multiple of 5 and 8).",
              notes="SAY: “The 5 cm tower grows in 5s. The 8 cm tower grows in 8s.” “Same height means a number in both lists.” 40 cm: 8 bricks and 5 bricks. Next: 80 cm."),
@@ -66,9 +66,9 @@ L = dict(
              svg=mult_rows([5, 7], count=7, blank_from=3),
              work=S("Common multiple: □"), a="35 (the next is 70)",
              notes="ASK: “Count on in 5s. Now in 7s.” Ring 35. “What comes next? 70. Would we ever run out? No: keep adding 35.”"),
-        dict(prompt="Jack says: “4 × 6 = 24. I add on 24 each time: 24, 48, 72.” Rosie says: “You might miss some.” Who is right?",
-             work=choices(["Jack", "Rosie"]) + lines(1), a="Rosie. 12 and 36 are common multiples too.",
-             notes="ASK: “Look at our 4 and 6 lists. Is 12 a common multiple?” Yes. “Jack's way misses 12 and 36.”"),
+        dict(prompt="Jassim says: “4 × 6 = 24. I add on 24 each time: 24, 48, 72.” Reem says: “You might miss some.” Who is right?",
+             work=choices(["Jassim", "Reem"]) + lines(1), a="Reem. 12 and 36 are common multiples too.",
+             notes="ASK: “Look at our 4 and 6 lists. Is 12 a common multiple?” Yes. “Jassim's way misses 12 and 36.”"),
         dict(prompt="Find the first common multiple of 6 and 8.",
              svg=_w(mult_rows([6, 8], count=6)),
              work=S("First common multiple: □"), a="24 (not 48)",
@@ -90,7 +90,7 @@ L = dict(
              work="", a="5 only: 25, 30, 75. Both: 20, 40, 60. 4 only: 16, 24."),
         dict(stars=2, prompt="Write the first three common multiples of 15 and 10.",
              work=LIST("15:") + LIST("10:") + S("Common: □ □ □"), a="30, 60, 90"),
-        dict(stars=3, prompt="Scott uses 3 cm blocks. Dora uses 8 cm blocks. Their towers are the same height, taller than 50 cm and shorter than 100 cm. How tall?",
+        dict(stars=3, prompt="Scott uses 3 cm blocks. Dana uses 8 cm blocks. Their towers are the same height, taller than 50 cm and shorter than 100 cm. How tall?",
              work=LIST("3:", 24) + LIST("8:", 24) + S("□ cm or □ cm"), a="72 cm or 96 cm (common multiples of 3 and 8 are 24, 48, 72, 96)."),
         dict(stars=3, prompt="Hot dogs come in packs of 10. Buns come in packs of 8. What is the smallest number of each you can buy to have the same number?",
              work=S("Same number: □", "Packs of hot dogs: □ &nbsp; Packs of buns: □"), a="40: 4 packs of hot dogs and 5 packs of buns."),
@@ -98,7 +98,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Find the first three common multiples of 4 and 8.",
              work=LIST("4:") + LIST("8:") + S("Common: □ □ □"), a="8, 16, 24"),
-        dict(wide=True, prompt="Nia plays every 4 days. Kim plays every 6 days. They both play today. In how many days will they next play on the same day?",
+        dict(wide=True, prompt="Nia plays every 4 days. Khadija plays every 6 days. They both play today. In how many days will they next play on the same day?",
              work=S("□ days"), a="12 days"),
     ],
 )
@@ -119,12 +119,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Hundred square to 60: 5s shaded, 6s ringed: 30 and 60 (next 90).</li><li>Rows of 4s and 6s: 12 first, not 24.</li><li>Towers of 5 cm and 8 cm: 40 cm.</li></ol>
 <h4>Watch for</h4><ul><li><b>Product only:</b> “Is there a smaller one? Check the lists.”</li><li><b>Factor for multiple:</b> “Multiples come out of the times table: they get bigger.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts in the first number, Partner B in the second. Stop when you say the same number.</p>
-<h4>Watch for</h4><ul><li><b>Jack's method:</b> adding on the product misses 12 and 36.</li><li><b>Times-table slips:</b> check on the times table square.</li></ul>
+<h4>Watch for</h4><ul><li><b>Jassim's method:</b> adding on the product misses 12 and 36.</li><li><b>Times-table slips:</b> check on the times table square.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 28 in the 4 times table? In the 7 times table?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: listing multiples and ringing the common ones. Leave ★★★ (towers, hot dogs) until lists are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 and 8: 8, 16, 24. Shows: the first common multiple is not the product (32).</li><li>Every 4 and every 6 days: 12 days. Shows: uses the first common multiple in context.</li></ul>
-<h4>Show call</h4><p>Tiny says: “4 × 10 = 40, so the common multiples of 4 and 10 are 40, 80, 120.” “What did Tiny miss?” (20 and 60.) Then true or false: “Any two numbers have common multiples that never run out.” (True.)</p>""",
+<h4>Show call</h4><p>Lulwa says: “4 × 10 = 40, so the common multiples of 4 and 10 are 40, 80, 120.” “What did Lulwa miss?” (20 and 60.) Then true or false: “Any two numbers have common multiples that never run out.” (True.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The multiples of ___ are ___.” “___ is a common multiple of ___ and ___ because ___.” “The first common multiple is ___.”</p><h4>Support</h4><p>Times table square, hundred square, cubes.</p>""",
 }
@@ -171,9 +171,9 @@ for p, g in zip(L["wedo"], [
         ell="Partners count aloud together.", tier2="Times table square rows 5 and 7.",
         watch="Stopping at 35. “Is there another? Keep going.”"),
     _gd(point="Adding on the product misses common multiples.", say="“Is 12 a common multiple of 4 and 6?”",
-        student="“I agree with Rosie because Jack missed 12.”",
+        student="“I agree with Reem because Jassim missed 12.”",
         ell="Frame: “I agree with ___ because ___.”", tier2="Use the 4 and 6 rows from I Do.",
-        watch="Agreeing with Jack. “Check 12 in both lists.”", reveals="The product is not always the first."),
+        watch="Agreeing with Jassim. “Check 12 in both lists.”", reveals="The product is not always the first."),
     _gd(point="First common multiple of 6 and 8: 24.", say="“Is it 48? Check the lists.”",
         ell="Teach “first”: point to the first ring.", tier2="Snap cubes in 6s and 8s.",
         watch="Answering 48. “24 is in both rows. It comes first.”"),
@@ -266,11 +266,11 @@ upgrade28(L,
         ido=["In this problem we find numbers that are shaded and ringed.", "In this problem we find the common multiples of 4 and 6.",
              "In this problem we find how tall the 2 towers could be."],
         wedo=["In this problem we sort numbers into the Venn diagram.", "In this problem we continue the lists of 5s and 7s.",
-              "In this problem we decide who is right: Jack or Rosie.", "In this problem we find the first common multiple of 6 and 8."],
+              "In this problem we decide who is right: Jassim or Reem.", "In this problem we find the first common multiple of 6 and 8."],
         youdo=["In this problem we ring the common multiples of 2 and 3.", "In this problem we check if 36 is a common multiple of 4 and 9.", "",
                "In this problem we write 5 common multiples of 3 and 12.", "In this problem we sort numbers into the Venn diagram.", "",
                "In this problem we find the tower heights between 50 cm and 100 cm.", "In this problem we find the smallest same number of hot dogs and buns."],
-        exit=["In this problem we find 3 common multiples of 4 and 8.", "In this problem we find when Nia and Kim next play on the same day."]),
+        exit=["In this problem we find 3 common multiples of 4 and 8.", "In this problem we find when Nia and Khadija next play on the same day."]),
     tools=dict(
         prereq=[[MC(7)], [MC(6, hit=[4, 6])], [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]],
         ido=[[HS(multiples=5, window=[1, 60])], [MC(4), MC(6)], [MC(5), MC(8)]],

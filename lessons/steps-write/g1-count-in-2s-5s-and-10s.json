@@ -1,0 +1,517 @@
+{
+ "ido-0": {
+  "goal": "We find: the next 2 numbers. Count the cubes in 2s.",
+  "steps": [
+   "Each tower has 2 more cubes.",
+   "Count the towers in 2s: 2, 4, 6, 8, 10.",
+   "Jump +2: 10 + 2 = 12.",
+   "Jump +2: 12 + 2 = 14.",
+   "So the next numbers are 12 and 14."
+  ],
+  "why": "Each tower grows by 2. 10, then 12, then 14.",
+  "say": [
+   "Each tower is 2.",
+   "Count in 2s: add 2 each time.",
+   "2, 4, 6, 8, 10, 12, 14."
+  ],
+  "answer": "The next numbers are 12 and 14."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers. Count the counters in 5s.",
+  "steps": [
+   "Each plate has 5 counters.",
+   "Touch each plate. Say only the plate totals.",
+   "5, 10. Jump +5: 15, 20.",
+   "Jump +5: 25, 30.",
+   "So the missing numbers are 15, 20, 25 and 30."
+  ],
+  "why": "There are 6 plates of 5. 6 jumps of 5 land on 30.",
+  "say": [
+   "Each plate is 5.",
+   "Count in 5s: add 5 each time.",
+   "5, 10, 15, 20, 25, 30."
+  ],
+  "answer": "The missing numbers are 15, 20, 25 and 30."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers. Count the rods in 10s.",
+  "steps": [
+   "Each rod is 10.",
+   "Touch each rod: 10, 20.",
+   "Jump +10: 30, 40, 50.",
+   "So the missing numbers are 30, 40 and 50."
+  ],
+  "why": "There are 5 rods. 5 tens is 50.",
+  "say": [
+   "Each rod is 10.",
+   "Count in 10s: add 10 each time.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "The missing numbers are 30, 40 and 50."
+ },
+ "wedo-0": {
+  "goal": "We find: the last number. Count the cubes in 2s.",
+  "steps": [
+   "Each tower has 2 more cubes.",
+   "The towers are counted: 2, 4, 6, 8, 10.",
+   "The last tower is 2 more: 10 + 2 = 12.",
+   "So the last number is 12."
+  ],
+  "why": "12 is 2 more than 10.",
+  "say": [
+   "Each tower is 2.",
+   "The last tower is 2 more.",
+   "2, 4, 6, 8, 10, 12."
+  ],
+  "answer": "The last number is 12."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers. Count in 2s: 4, 6, ?, ... 20",
+  "steps": [
+   "Start at 4, then 6. Each jump is +2.",
+   "6 + 2 = 8. 8 + 2 = 10.",
+   "Keep jumping +2: 12, 14, 16, 18.",
+   "Check: 18 + 2 = 20.",
+   "So the missing numbers are 8, 10, 12, 14, 16 and 18."
+  ],
+  "why": "Each number is 2 more. 18 and 2 more is 20.",
+  "say": [
+   "Count in 2s: add 2 each time.",
+   "4, 6, 8, 10, 12,",
+   "14, 16, 18, 20."
+  ],
+  "answer": "The missing numbers are 8, 10, 12, 14, 16 and 18."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers. Count in 5s: 5, 10, ?, ... 45",
+  "steps": [
+   "Start at 5, then 10. Each jump is +5.",
+   "10 + 5 = 15. 15 + 5 = 20.",
+   "Keep jumping +5: 25, 30, 35, 40.",
+   "Check: 40 + 5 = 45.",
+   "So the missing numbers are 15, 20, 25, 30, 35 and 40."
+  ],
+  "why": "The ones go 5, 0, 5, 0. 40 and 5 more is 45.",
+  "say": [
+   "Count in 5s: add 5 each time.",
+   "5, 10, 15, 20, 25,",
+   "30, 35, 40, 45."
+  ],
+  "answer": "The missing numbers are 15, 20, 25, 30, 35 and 40."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers. Count back in 2s: 18, 16, ?, ... 2",
+  "steps": [
+   "Start at 18, then 16. Each jump is −2.",
+   "16 − 2 = 14. 14 − 2 = 12.",
+   "Keep jumping −2: 10, 8, 6, 4.",
+   "Check: 4 − 2 = 2.",
+   "So the missing numbers are 14, 12, 10, 8, 6 and 4."
+  ],
+  "why": "Each number is 2 less. 4 take away 2 is 2.",
+  "say": [
+   "Count back in 2s.",
+   "Take away 2 each time.",
+   "18, 16, 14, 12, 10,",
+   "8, 6, 4, 2."
+  ],
+  "answer": "The missing numbers are 14, 12, 10, 8, 6 and 4."
+ },
+ "wedo-4": {
+  "goal": "We find: the numbers we say when we count in 5s.",
+  "steps": [
+   "Start at 5. Count 5 more each time.",
+   "Color where you stop: 5, 10, 15, 20.",
+   "Look at the colored numbers. They end in 5 or 0.",
+   "So we color 5, 10, 15, 20, 25, 30, 35, 40, 45 and 50."
+  ],
+  "why": "Every number in the 5s count ends in 5 or 0.",
+  "say": [
+   "Count in 5s.",
+   "The 5s end in 5 or 0.",
+   "5, 10, 15, 20, 25,",
+   "30, 35, 40, 45, 50."
+  ],
+  "answer": "We color 5, 10, 15, 20, 25, 30, 35, 40, 45 and 50.",
+  "pic": {
+   "fp": "19svgp7",
+   "make": [
+    ["Put a counter on 5 on the hundred square.", {"k": "own", "marks": [["path", "M141 19A14 14 0 1 0 169 19A14 14 0 1 0 141 19Z", "r"]]}],
+    ["Count 5 more squares. Put a counter on 10.", {"k": "own", "marks": [["path", "M141 19A14 14 0 1 0 169 19A14 14 0 1 0 141 19Z", "r"], ["path", "M311 19A14 14 0 1 0 339 19A14 14 0 1 0 311 19Z", "r"]]}],
+    ["Count 5 more squares each time. Put a counter where you stop.", {"k": "own", "marks": [["path", "M141 19A14 14 0 1 0 169 19A14 14 0 1 0 141 19Z", "r"], ["path", "M311 19A14 14 0 1 0 339 19A14 14 0 1 0 311 19Z", "r"], ["path", "M141 53A14 14 0 1 0 169 53A14 14 0 1 0 141 53Z", "r"], ["path", "M311 53A14 14 0 1 0 339 53A14 14 0 1 0 311 53Z", "r"]]}]
+   ],
+   "see": [
+    ["Look at the numbers. They go from 1 to 50.", {"k": "own"}],
+    ["Count 5 squares: 1, 2, 3, 4, 5. Color 5.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30]]}],
+    ["Count 5 more squares: 6, 7, 8, 9, 10. Color 10.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30]]}],
+    ["Count 5 more. Color 15. Then color 20.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30]]}],
+    ["So keep counting in 5s to 50. Color each number you say.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30]]}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30]]},
+    {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30]]},
+    {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30]]},
+    {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30], ["fill", 138, 70, 34, 34, "y"], ["t", 155, 87, "25", "n", 30], ["fill", 308, 70, 34, 34, "y"], ["t", 325, 87, "30", "n", 30], ["fill", 138, 104, 34, 34, "y"], ["t", 155, 121, "35", "n", 30], ["fill", 308, 104, 34, 34, "y"], ["t", 325, 121, "40", "n", 30], ["fill", 138, 138, 34, 34, "y"], ["t", 155, 155, "45", "n", 30], ["fill", 308, 138, 34, 34, "y"], ["t", 325, 155, "50", "n", 30]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers. Count the counters in 2s.",
+  "steps": [
+   "Each plate has 2 counters.",
+   "Touch each plate: 2, 4.",
+   "Jump +2: 6, 8, 10.",
+   "Jump +2: 12, 14.",
+   "So the missing numbers are 6, 8, 10, 12 and 14."
+  ],
+  "why": "There are 7 plates of 2. 7 jumps of 2 land on 14.",
+  "say": [
+   "Each plate has 2.",
+   "Count in 2s.",
+   "2, 4, 6, 8, 10, 12, 14."
+  ],
+  "answer": "The missing numbers are 6, 8, 10, 12 and 14."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers. Count the counters in 5s.",
+  "steps": [
+   "Each plate has 5 counters.",
+   "Touch each plate: 5, 10.",
+   "Jump +5: 15, 20.",
+   "So the missing numbers are 15 and 20."
+  ],
+  "why": "There are 4 plates of 5. 4 jumps of 5 land on 20.",
+  "say": [
+   "Each plate is 5.",
+   "Count in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing numbers are 15 and 20."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers. Count the rods in 10s.",
+  "steps": [
+   "Each rod is 10.",
+   "Touch each rod: 10, 20.",
+   "Jump +10: 30, 40, 50, 60.",
+   "So the missing numbers are 30, 40, 50 and 60."
+  ],
+  "why": "There are 6 rods. 6 tens is 60.",
+  "say": [
+   "Each rod is 10.",
+   "Count in 10s.",
+   "10, 20, 30, 40, 50, 60."
+  ],
+  "answer": "The missing numbers are 30, 40, 50 and 60."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers. Count in 5s: 60, 65, 70, ?, ?, 85",
+  "steps": [
+   "Start at 70. Each jump is +5.",
+   "70 + 5 = 75.",
+   "75 + 5 = 80.",
+   "Check: 80 + 5 = 85.",
+   "So the missing numbers are 75 and 80."
+  ],
+  "why": "Each number is 5 more. 80 and 5 more is 85.",
+  "say": [
+   "Count in 5s: add 5 each time.",
+   "60, 65, 70, 75, 80, 85."
+  ],
+  "answer": "The missing numbers are 75 and 80."
+ },
+ "exit-1": {
+  "goal": "We find: the next 3 numbers. Count back in 10s from 82.",
+  "steps": [
+   "Start at 82. Each jump is −10.",
+   "82 − 10 = 72.",
+   "72 − 10 = 62.",
+   "62 − 10 = 52.",
+   "So the numbers are 72, 62 and 52."
+  ],
+  "why": "10 less is 1 ten less. The ones stay 2.",
+  "say": [
+   "Count back in 10s.",
+   "Take away 10 each time.",
+   "82, 72, 62, 52."
+  ],
+  "answer": "The numbers are 72, 62 and 52.",
+  "keep": [{"k": "line", "lo": 42, "hi": 92, "step": 10, "lab": [82], "pts": [[82, "start", "r"]]}, {"k": "line", "lo": 42, "hi": 92, "step": 10, "lab": [82, 72], "jumps": [[82, 72, "−10"]], "ask": [62]}, {"k": "line", "lo": 42, "hi": 92, "step": 10, "lab": [82, 72, 62], "jumps": [[82, 72, "−10"], [72, 62, "−10"]], "ask": [52]}, {"k": "line", "lo": 42, "hi": 92, "step": 10, "lab": [82, 72, 62, 52], "jumps": [[82, 72, "−10"], [72, 62, "−10"], [62, 52, "−10"]]}, [{"k": "line", "lo": 42, "hi": 92, "step": 10, "lab": [82, 72, 62, 52], "jumps": [[82, 72, "−10"], [72, 62, "−10"], [62, 52, "−10"]], "ring": [72, 62, 52]}, {"k": "gk", "p": [["trk", ["82", "72", "62", "52"], {"j": "−10", "now": [1, 2, 3]}]]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers. Count in 2s: 0, 2, ?, ?, 8, ?, 12",
+  "steps": [
+   "Start at 0, then 2. Each jump is +2.",
+   "2 + 2 = 4. 4 + 2 = 6.",
+   "Check: 6 + 2 = 8.",
+   "8 + 2 = 10. Check: 10 + 2 = 12.",
+   "So the missing numbers are 4, 6 and 10."
+  ],
+  "why": "Each number is 2 more. The given numbers 8 and 12 fit.",
+  "say": [
+   "Count in 2s: add 2 each time.",
+   "0, 2, 4, 6, 8, 10, 12."
+  ],
+  "answer": "The missing numbers are 4, 6 and 10."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers. Count in 5s: 20, 25, ?, ?, 40, ?",
+  "steps": [
+   "Start at 20, then 25. Each jump is +5.",
+   "25 + 5 = 30. 30 + 5 = 35.",
+   "Check: 35 + 5 = 40.",
+   "40 + 5 = 45.",
+   "So the missing numbers are 30, 35 and 45."
+  ],
+  "why": "The ones go 0, 5, 0, 5. 35 and 5 more is 40.",
+  "say": [
+   "Count in 5s: add 5 each time.",
+   "20, 25, 30, 35, 40, 45."
+  ],
+  "answer": "The missing numbers are 30, 35 and 45."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers. Count in 10s: 30, 40, ?, ?, 70, ?, 90",
+  "steps": [
+   "Start at 30, then 40. Each jump is 10 more.",
+   "40 + 10 = 50. Write 50.",
+   "50 + 10 = 60. Write 60. Next is 70.",
+   "So 70 + 10 = 80. The missing numbers are 50, 60 and 80."
+  ],
+  "why": "Each number is 1 more ten. The ones digit stays 0.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "30, 40, 50, 60,",
+   "70, 80, 90."
+  ],
+  "answer": "The missing numbers are 50, 60 and 80.",
+  "pic": {
+   "fp": "gt98dw",
+   "make": [
+    ["Put down 3 rods. That is 30.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}]]}],
+    ["Add 1 rod. How many now?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "?", "a": [0, 1, 0]}]]}],
+    ["Now you have 40.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "40", "a": [0, 1, 0]}]]}],
+    ["Add 1 more rod. Count in 10s. How many now?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "?", "a": [0, 1, 0]}]]}],
+    ["Add 1 rod each time. Say each number. Stop at 90.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}]
+   ],
+   "see": [
+    ["Read the numbers you see: 30, 40, 70, 90.", {"k": "own"}],
+    ["Jump from 30 to 40. The jump is 10 more.", {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]}],
+    ["Jump 10 more from 40. Then jump 10 more again.", {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["path", "M149 2Q178.0 -32 207 2", "r"], ["t", 178.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]}],
+    ["Jump 10 more. Do you land on 70?", {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["path", "M149 2Q178.0 -32 207 2", "r"], ["t", 178.0, -28, "+10", "r", 26], ["path", "M207 2Q236.0 -32 265 2", "r"], ["t", 236.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]}],
+    ["So write the missing numbers. Check: do you end at 90?", {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["path", "M149 2Q178.0 -32 207 2", "r"], ["t", 178.0, -28, "+10", "r", 26], ["path", "M207 2Q236.0 -32 265 2", "r"], ["t", 236.0, -28, "+10", "r", 26], ["path", "M265 2Q294.0 -32 323 2", "r"], ["t", 294.0, -28, "+10", "r", 26], ["path", "M323 2Q352.0 -32 381 2", "r"], ["t", 352.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26]], "crop": [0, -40, 414, 106]},
+    {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["t", 149, 33, "50", "b", 36]], "crop": [0, -40, 414, 106]},
+    {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["path", "M149 2Q178.0 -32 207 2", "r"], ["t", 178.0, -28, "+10", "r", 26], ["path", "M207 2Q236.0 -32 265 2", "r"], ["t", 236.0, -28, "+10", "r", 26], ["t", 149, 33, "50", "b", 36], ["t", 207, 33, "60", "b", 36]], "crop": [0, -40, 414, 106]},
+    {"k": "own", "marks": [["path", "M33 2Q62.0 -32 91 2", "r"], ["t", 62.0, -28, "+10", "r", 26], ["path", "M91 2Q120.0 -32 149 2", "r"], ["t", 120.0, -28, "+10", "r", 26], ["path", "M149 2Q178.0 -32 207 2", "r"], ["t", 178.0, -28, "+10", "r", 26], ["path", "M207 2Q236.0 -32 265 2", "r"], ["t", 236.0, -28, "+10", "r", 26], ["path", "M265 2Q294.0 -32 323 2", "r"], ["t", 294.0, -28, "+10", "r", 26], ["path", "M323 2Q352.0 -32 381 2", "r"], ["t", 352.0, -28, "+10", "r", 26], ["t", 149, 33, "50", "b", 36], ["t", 207, 33, "60", "b", 36], ["t", 323, 33, "80", "b", 36]], "crop": [0, -40, 414, 106]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers. Count back in 5s: 55, 50, ?, ?, 35, ?",
+  "steps": [
+   "Start at 55, then 50. Each jump is −5.",
+   "50 − 5 = 45. 45 − 5 = 40.",
+   "Check: 40 − 5 = 35.",
+   "35 − 5 = 30.",
+   "So the missing numbers are 45, 40 and 30."
+  ],
+  "why": "Back means take away 5. Each number is 5 less.",
+  "say": [
+   "Count back in 5s.",
+   "Take away 5 each time.",
+   "55, 50, 45, 40, 35, 30."
+  ],
+  "answer": "The missing numbers are 45, 40 and 30."
+ },
+ "youdo-7": {
+  "goal": "We find: the number that does not belong in each count.",
+  "steps": [
+   "2s: say 2, 4, 6, 8, 10.",
+   "After 6 comes 8, not 9. 9 does not belong.",
+   "5s: say 15, 20, 25, 30, 35.",
+   "After 20 comes 25, not 26. 26 does not belong.",
+   "So circle 9 in the 2s and 26 in the 5s."
+  ],
+  "why": "9 is not in the 2s count. 26 is not in the 5s count.",
+  "say": [
+   "2s go 2, 4, 6, 8.",
+   "The 5s end in 5 or 0.",
+   "9 does not belong.",
+   "26 does not belong."
+  ],
+  "answer": "9 does not belong in the 2s. 26 does not belong in the 5s."
+ },
+ "youdo-8": {
+  "goal": "We find: the numbers. Count in 10s from 37, forwards and backwards.",
+  "steps": [
+   "Forwards: jump +10 each time.",
+   "37 + 10 = 47. Then 57, 67.",
+   "Backwards: jump −10 each time.",
+   "37 − 10 = 27. Then 17, 7.",
+   "So forwards is 47, 57, 67. Backwards is 27, 17, 7."
+  ],
+  "why": "10 more or 10 less changes the tens. The ones stay 7.",
+  "say": [
+   "10 more or 10 less:",
+   "the ones stay 7.",
+   "47, 57, 67.",
+   "27, 17, 7."
+  ],
+  "answer": "Forwards: 47, 57, 67. Backwards: 27, 17, 7."
+ },
+ "youdo-9": {
+  "goal": "We decide: Mariam counts in 5s from 0. Does Mariam say 32?",
+  "steps": [
+   "Count in 5s from 0: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "30, then 35. No jump lands on 32.",
+   "The 5s end in 5 or 0. 32 ends in 2.",
+   "So circle No. Mariam does not say 32."
+  ],
+  "why": "Every number in the 5s count ends in 5 or 0. 32 ends in 2.",
+  "say": [
+   "Counting in 5s from 0,",
+   "every number ends in 5 or 0.",
+   "32 ends in 2.",
+   "I circle No."
+  ],
+  "answer": "No. Mariam does not say 32, because 32 ends in 2.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["opt", [["5", ""], ["10", ""], ["15", ""], ["20", ""], ["25", ""], ["30", ""], ["35", ""], ["40", ""]], {"per": 8}], ["opt", [["32", ""]]], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
+ },
+ "warm-1": {
+  "goal": "We find: the shape with 6 sides.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "Count the square: 4 sides.",
+   "Count the middle shape: 6 sides.",
+   "Count the triangle: 3 sides.",
+   "So circle the hexagon in the middle."
+  ],
+  "why": "The hexagon in the middle has 6 straight sides.",
+  "say": [
+   "A hexagon has 6 sides.",
+   "I count each side once.",
+   "The hexagon is in the middle."
+  ],
+  "answer": "The hexagon in the middle has 6 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 7 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 7.",
+   "Count what is left: 1, 2, 3.",
+   "So 10 − 7 = 3."
+  ],
+  "why": "10 take away 7 leaves 3. Check: 3 + 7 = 10.",
+  "say": [
+   "10 take away 7.",
+   "Count what is left.",
+   "10 − 7 = 3."
+  ],
+  "answer": "10 − 7 = 3."
+ },
+ "warm-3": {
+  "goal": "We find: 3 tens and 5 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 5 ones from 30.",
+   "So 3 tens is 30. 5 more ones: 35."
+  ],
+  "why": "3 tens is 30. 5 more ones make 35.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 5 ones is 35."
+  ],
+  "answer": "3 tens and 5 ones is 35."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 46 or 64.",
+  "steps": [
+   "Compare the tens: 4 and 6.",
+   "4 is less than 6.",
+   "So 64 is greater. Circle 64."
+  ],
+  "why": "The first different column decides: 6 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "64 is greater."
+  ],
+  "answer": "64 is the greater number."
+ },
+ "pre-0": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "15 and 5 more is 20.",
+   "So the missing number is 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: the 2 missing numbers. Count: 86, 87, ?, ?",
+  "steps": [
+   "Start at 86, then 87. Each jump is 1 more.",
+   "1 more than 87 is 88. Write 88.",
+   "So 1 more than 88 is 89. The missing numbers are 88 and 89."
+  ],
+  "why": "We count in 1s. Each number is 1 more.",
+  "say": [
+   "Count in 1s.",
+   "86, 87, 88, 89."
+  ],
+  "answer": "The missing numbers are 88 and 89.",
+  "pic": {
+   "fp": "yjgt0n",
+   "see": [
+    ["Point to 86. Then point to 87.", {"k": "own", "marks": [["ring", 6, 6, 48, 46], ["ring", 58, 6, 48, 46]]}],
+    ["Jump from 86 to 87. That is 1 more.", {"k": "own", "marks": [["path", "M30 2Q56.0 -30 82 2", "r"], ["t", 56.0, -23, "+1", "r", 26]], "crop": [0, -32, 216, 94]}],
+    ["So jump 1 more each time. Write the 2 missing numbers.", {"k": "own", "marks": [["path", "M30 2Q56.0 -30 82 2", "r"], ["t", 56.0, -23, "+1", "r", 26], ["path", "M82 2Q108.0 -30 134 2", "r"], ["t", 108.0, -23, "+1", "r", 26], ["path", "M134 2Q160.0 -30 186 2", "r"], ["t", 160.0, -23, "+1", "r", 26]], "crop": [0, -32, 216, 94]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M30 2Q56.0 -30 82 2", "r"], ["t", 56.0, -23, "+1", "r", 26]], "crop": [0, -32, 216, 94]},
+    {"k": "own", "marks": [["path", "M30 2Q56.0 -30 82 2", "r"], ["t", 56.0, -23, "+1", "r", 26], ["path", "M82 2Q108.0 -30 134 2", "r"], ["t", 108.0, -23, "+1", "r", 26], ["t", 134, 29, "88", "b", 60]], "crop": [0, -32, 216, 94]},
+    {"k": "own", "marks": [["path", "M30 2Q56.0 -30 82 2", "r"], ["t", 56.0, -23, "+1", "r", 26], ["path", "M82 2Q108.0 -30 134 2", "r"], ["t", 108.0, -23, "+1", "r", 26], ["path", "M134 2Q160.0 -30 186 2", "r"], ["t", 160.0, -23, "+1", "r", 26], ["t", 134, 29, "88", "b", 60], ["t", 186, 29, "89", "b", 60]], "crop": [0, -32, 216, 94]}
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many counters are on each plate.",
+  "steps": [
+   "There are 3 plates.",
+   "Each plate has the same number of counters.",
+   "So count 1 plate: 1, 2. There are 2 counters on each plate."
+  ],
+  "why": "The plates are equal groups. Each group has the same number.",
+  "say": [
+   "3 plates.",
+   "Each plate has the same.",
+   "2 on each plate."
+  ],
+  "answer": "There are 2 counters on each plate.",
+  "pic": {
+   "fp": "82kxxn",
+   "see": [
+    ["Point to each plate. Count the plates.", {"k": "own", "marks": [["t", 33, 80, "1", "r", 28], ["t", 105, 80, "2", "r", 28], ["t", 177, 80, "3", "r", 28]], "crop": [0, 0, 210, 92]}],
+    ["Look at the plates. Does each plate have the same?", {"k": "own"}],
+    ["So count the counters on 1 plate. Write how many.", {"k": "own", "marks": [["ring", 1, 1, 64, 64]], "crop": [-4, -4, 218, 74]}]
+   ]
+  }
+ }
+}

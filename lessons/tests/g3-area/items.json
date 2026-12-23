@@ -32,7 +32,7 @@
     {
      "id": "G3_What_is_area",
      "title": "What is area?",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.5"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G3_Count_squares",
      "title": "Count squares",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.6",
       "2.G.A.2"
@@ -51,7 +51,7 @@
     {
      "id": "G3_Make_shapes",
      "title": "Make shapes",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.5",
       "3.MD.C.6"
@@ -172,7 +172,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-area/standard-pre.pdf",
      "key": "g3-area/standard-pre-key.pdf",
      "pages": 5,
@@ -209,7 +209,7 @@
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "gmap"
        },
@@ -247,7 +247,7 @@
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "shapes"
        },
@@ -285,7 +285,7 @@
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -323,7 +323,7 @@
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "area"
        },
@@ -362,7 +362,7 @@
         "id": "G3_Make_shapes",
         "title": "Make shapes",
         "url": "/lessons/g3-make-shapes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "blank"
        },
@@ -401,7 +401,7 @@
         "id": "G3_Make_shapes",
         "title": "Make shapes",
         "url": "/lessons/g3-make-shapes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "blank"
        },
@@ -421,9 +421,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9 and 7",
+       "answer": "9; 7; >",
        "accept": [
-        "9 and 7"
+        "9; 7; >",
+        "9, 7, >"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -432,7 +433,7 @@
        "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "A = ___ B = ___ A ___ B",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-7.png",
        "source_lesson": {
@@ -489,7 +490,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-area/standard-post.pdf",
      "key": "g3-area/standard-post-key.pdf",
      "pages": 3,
@@ -526,7 +527,7 @@
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "gmap"
        },
@@ -564,7 +565,7 @@
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "gmap"
        },
@@ -602,7 +603,7 @@
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "area"
        },
@@ -641,7 +642,7 @@
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "area"
        },
@@ -680,7 +681,7 @@
         "id": "G3_Make_shapes",
         "title": "Make shapes",
         "url": "/lessons/g3-make-shapes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "gmap"
        },
@@ -719,7 +720,7 @@
         "id": "G3_Make_shapes",
         "title": "Make shapes",
         "url": "/lessons/g3-make-shapes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 5",
         "helper": "blank"
        },
@@ -954,7 +955,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-area/priority-pre.pdf",
      "key": "g3-area/priority-pre-key.pdf",
      "pages": 5,
@@ -1203,9 +1204,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9 and 7",
+       "answer": "9; 7; >",
        "accept": [
-        "9 and 7"
+        "9; 7; >",
+        "9, 7, >"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -1214,7 +1216,7 @@
        "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "A = ___ B = ___ A ___ B",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-7.png",
        "source_lesson": {
@@ -1271,7 +1273,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-area/priority-post.pdf",
      "key": "g3-area/priority-post-key.pdf",
      "pages": 3,
@@ -1702,7 +1704,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-area/essential-pre.pdf",
      "key": "g3-area/essential-pre-key.pdf",
      "pages": 4,
@@ -1873,9 +1875,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9 and 7",
+       "answer": "9; 7; >",
        "accept": [
-        "9 and 7"
+        "9; 7; >",
+        "9, 7, >"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -1884,7 +1887,7 @@
        "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "A = ___ B = ___ A ___ B",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-5.png",
        "source_lesson": {
@@ -1941,7 +1944,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-area/essential-post.pdf",
      "key": "g3-area/essential-post-key.pdf",
      "pages": 2,

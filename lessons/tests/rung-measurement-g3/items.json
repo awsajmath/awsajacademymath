@@ -67,15 +67,6 @@
      "tested": true
     },
     {
-     "id": "G3_Convert_between_analogue_and_digital_times",
-     "title": "Convert between analogue and digital times",
-     "week": "W00",
-     "codes": [
-      "3.MD.A.1"
-     ],
-     "tested": true
-    },
-    {
      "id": "G3_Measure_to_the_half_and_quarter_inch",
      "title": "Measure to the half and quarter inch",
      "week": "W00",
@@ -92,6 +83,15 @@
       "3.MD.B.4"
      ],
      "tested": true
+    },
+    {
+     "id": "G3_Convert_between_analogue_and_digital_times",
+     "title": "Convert between analogue and digital times",
+     "week": "W00",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
@@ -102,61 +102,61 @@
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Area_as_multiplication as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Area_as_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Perimeter_of_a_rectangle as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step pre 9",
-      "rule": "ccss",
-      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+      "msg": "no number to change: You Do 6 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 10",
-      "rule": "ccss",
-      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Step pre 11",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 12",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 13",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 14",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
@@ -168,121 +168,121 @@
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Area_as_multiplication as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Area_as_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Perimeter_of_a_rectangle as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step post 9",
-      "rule": "ccss",
-      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+      "msg": "no number to change: You Do 1 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 10",
-      "rule": "ccss",
-      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Step post 11",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 13",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 14",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Area_as_multiplication as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Area_as_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Perimeter_of_a_rectangle as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G3_Perimeter_of_a_rectangle as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step postb 9",
-      "rule": "ccss",
-      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+      "msg": "no number to change: You Do 3 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 10",
-      "rule": "ccss",
-      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Step postb 11",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 13",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 14",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      }
     ]
    },
@@ -302,22 +302,22 @@
        ],
        "review": false,
        "ccss_label": "3.MD.C.5",
-       "prompt": "Each square is 1 square unit. Find the area.",
-       "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
-       "form": "as on paper",
+       "prompt": "Circle the shape with the greater area.",
+       "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "1",
        "accept": [
-        "8"
+        "1"
        ],
-       "paper_answer": "8 square units",
-       "answer_full": "8 square units",
+       "paper_answer": "B",
+       "answer_full": "B (9 squares; A has 6)",
        "points": 1,
-       "help": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The area is ___ square units.",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-1.png",
@@ -326,8 +326,8 @@
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "gmap"
+        "problem": "You Do 3",
+        "helper": "shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -342,22 +342,22 @@
        ],
        "review": false,
        "ccss_label": "3.MD.C.5",
-       "prompt": "Circle the shape with the greater area.",
-       "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "This is 1 square unit. Find the area of the shaded shape.",
+       "form_prompt": "This is 1 square unit. Find the area of the shaded shape. The area is ___ square units.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "26",
        "accept": [
-        "1"
+        "26"
        ],
-       "paper_answer": "A",
-       "answer_full": "A (10 squares; B has 9)",
+       "paper_answer": "26 square units",
+       "answer_full": "26 square units",
        "points": 1,
-       "help": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"This is 1 square unit. Find the area of the shaded shape.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This is 1 square unit. Find the area of the shaded shape.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-2.png",
@@ -366,8 +366,8 @@
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "shapes"
+        "problem": "You Do 4",
+        "helper": "gmap"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -428,21 +428,21 @@
        ],
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
-       "prompt": "Find the area.",
-       "form_prompt": "Find the area. (a) ___ rows of (b) ___ squares (c) ___ × (d) ___ = (e) ___ square units Type the answers in order, with a ; between them.",
+       "prompt": "Find the area of the square.",
+       "form_prompt": "Find the area of the square. (a) ___ rows of (b) ___ squares (c) ___ × (d) ___ = (e) ___ square units Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 5; 2; 5; 10",
+       "answer": "4; 4; 4; 4; 16",
        "accept": [
-        "2; 5; 2; 5; 10",
-        "2, 5, 2, 5, 10"
+        "4; 4; 4; 4; 16",
+        "4, 4, 4, 4, 16"
        ],
-       "paper_answer": "10 square units",
-       "answer_full": "2 rows of 5. 2 × 5 = 10 square units.",
+       "paper_answer": "16 square units",
+       "answer_full": "4 rows of 4. 4 × 4 = 16 square units.",
        "points": 1,
-       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the area of the square.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the square.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "___ rows of ___ squares ___ × ___ = ___ square units",
        "scoring": "auto",
@@ -453,7 +453,7 @@
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "area"
        },
        "how": "as in the lesson, no number to change",
@@ -469,32 +469,37 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "The perimeter is 30 cm. Find the width.",
-       "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
+       "prompt": "A rectangle is 7 cm long and 3 cm wide. Circle True or False.",
+       "form_prompt": "A rectangle is 7 cm long and 3 cm wide. True or False? Perimeter = 7 + 3 (a) ___ Perimeter = 2 × (7 + 3) (b) ___ Perimeter = 20 cm (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "False; True; True",
        "accept": [
-        "4"
+        "False; True; True",
+        "false; true; true",
+        "F; T; T",
+        "False, True, True",
+        "false, true, true",
+        "F, T, T"
        ],
-       "paper_answer": "4 cm",
-       "answer_full": "4 cm",
+       "paper_answer": "False, True, True",
+       "answer_full": "False, True, True",
        "points": 1,
-       "help": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A rectangle is 7 cm long and 3 cm wide. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle is 7 cm long and 3 cm wide. Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The width is ___ cm.",
+       "answer_line": "Perimeter = 7 + 3 True False Perimeter = 2 × (7 + 3) True False Perimeter = 20 cm True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "rect"
+        "problem": "You Do 5",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -509,37 +514,45 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
+       "prompt": "Circle all the rectangles with a perimeter of 20 cm.",
+       "form_prompt": "Circle all the rectangles with a perimeter of 20 cm.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "16",
-       "accept": [
-        "16"
+       "kind": "choice",
+       "choices": [
+        "a) 6 cm by 4 cm",
+        "b) 8 cm by 2 cm",
+        "c) 7 cm by 4 cm",
+        "d) 9 cm by 1 cm"
        ],
-       "paper_answer": "16 cm",
-       "answer_full": "16 cm",
+       "answer": "a) 6 cm by 4 cm; b) 8 cm by 2 cm; d) 9 cm by 1 cm",
+       "accept": [
+        "a) 6 cm by 4 cm",
+        "b) 8 cm by 2 cm",
+        "d) 9 cm by 1 cm"
+       ],
+       "paper_answer": "a), b) and d)",
+       "answer_full": "a), b) and d)",
        "points": 1,
-       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the rectangles with a perimeter of 20 cm.\" Read the choices: \"a) 6 cm by 4 cm\", \"b) 8 cm by 2 cm\", \"c) 7 cm by 4 cm\", \"d) 9 cm by 1 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the rectangles with a perimeter of 20 cm.\" Read the choices: \"a) 6 cm by 4 cm\", \"b) 8 cm by 2 cm\", \"c) 7 cm by 4 cm\", \"d) 9 cm by 1 cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 + 2 + 6 + 2 = ___ cm",
+       "answer_line": "a) 6 cm by 4 cm b) 8 cm by 2 cm c) 7 cm by 4 cm d) 9 cm by 1 cm",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "rect"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g3-perimeter-of-a-rectangle"
+       "step": "g3-perimeter-of-a-rectangle",
+       "multi": true
       },
       {
        "id": "RUNG_measurement_G3-rung-pre-7",
@@ -630,6 +643,169 @@
        "id": "RUNG_measurement_G3-rung-pre-9",
        "n": 9,
        "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "7 1/2",
+       "accept": [
+        "7 1/2"
+       ],
+       "paper_answer": "7 1/2 inches",
+       "answer_full": "7 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "R"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.5": "7.5",
+        "5": "7"
+       },
+       "skill": 5,
+       "step": "g3-measure-to-the-half-and-quarter-inch"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-10",
+       "n": 10,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the pencil to the nearest quarter inch.",
+       "form_prompt": "Measure the pencil to the nearest quarter inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2 1/2",
+       "accept": [
+        "2 1/2"
+       ],
+       "paper_answer": "2 1/2 inches",
+       "answer_full": "2 1/2 inches (2 2/4)",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-10.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "R"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-measure-to-the-half-and-quarter-inch"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-11",
+       "n": 11,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the pencil to the nearest quarter inch.",
+       "form_prompt": "Measure the pencil to the nearest quarter inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2 3/4",
+       "accept": [
+        "2 3/4"
+       ],
+       "paper_answer": "2 3/4 inches",
+       "answer_full": "2 3/4 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-11.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "measure_f"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-build-a-line-plot-from-inch-measurements"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-12",
+       "n": 12,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 1/4: 3 X",
+       "answer_full": "1 1/4: 3 X · 1 1/2: 1 X · 1 3/4: 1 X · 2: 1 X",
+       "points": 1,
+       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-12.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "show"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-build-a-line-plot-from-inch-measurements"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-13",
+       "n": 13,
+       "ccss": [
         "2.MD.C.7"
        ],
        "review": true,
@@ -652,7 +828,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-9.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-13.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -666,12 +842,12 @@
         "3": "5",
         "20": "10"
        },
-       "skill": 5,
+       "skill": 7,
        "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
-       "id": "RUNG_measurement_G3-rung-pre-10",
-       "n": 10,
+       "id": "RUNG_measurement_G3-rung-pre-14",
+       "n": 14,
        "ccss": [
         "2.MD.C.7"
        ],
@@ -695,7 +871,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-10.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-14.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -708,171 +884,8 @@
        "numbers_changed": {
         "8": "9"
        },
-       "skill": 5,
+       "skill": 7,
        "step": "g3-convert-between-analogue-and-digital-times"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-pre-11",
-       "n": 11,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Measure the pencil to the nearest half inch.",
-       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "7 1/2",
-       "accept": [
-        "7 1/2"
-       ],
-       "paper_answer": "7 1/2 inches",
-       "answer_full": "7 1/2 inches",
-       "points": 1,
-       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-11.png",
-       "source_lesson": {
-        "id": "G3_Measure_to_the_half_and_quarter_inch",
-        "title": "Measure to the half and quarter inch",
-        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "R"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.5": "7.5",
-        "5": "7"
-       },
-       "skill": 6,
-       "step": "g3-measure-to-the-half-and-quarter-inch"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-pre-12",
-       "n": 12,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Measure the crayon to the nearest quarter inch.",
-       "form_prompt": "Measure the crayon to the nearest quarter inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "1 3/4",
-       "accept": [
-        "1 3/4"
-       ],
-       "paper_answer": "1 3/4 inches",
-       "answer_full": "1 3/4 inches",
-       "points": 1,
-       "help": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-12.png",
-       "source_lesson": {
-        "id": "G3_Measure_to_the_half_and_quarter_inch",
-        "title": "Measure to the half and quarter inch",
-        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-measure-to-the-half-and-quarter-inch"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-pre-13",
-       "n": 13,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Find how many sticks are 1 3/4 inches long.",
-       "form_prompt": "Find how many sticks are 1 3/4 inches long. ___ sticks",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2 sticks",
-       "answer_full": "2 sticks",
-       "points": 1,
-       "help": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ sticks",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-13.png",
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "lplot"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g3-build-a-line-plot-from-inch-measurements"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-pre-14",
-       "n": 14,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Find how many crayons are 3 inches long.",
-       "form_prompt": "Find how many crayons are 3 inches long. ___ crayons",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 crayons",
-       "answer_full": "4 crayons",
-       "points": 1,
-       "help": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ crayons",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-14.png",
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "lplot"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g3-build-a-line-plot-from-inch-measurements"
       }
      ]
     },
@@ -896,12 +909,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "8",
        "accept": [
-        "9"
+        "8"
        ],
-       "paper_answer": "9 square units",
-       "answer_full": "9 square units",
+       "paper_answer": "8 square units",
+       "answer_full": "8 square units",
        "points": 1,
        "help": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
@@ -915,7 +928,7 @@
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "gmap"
        },
        "how": "as in the lesson, no number to change",
@@ -931,22 +944,22 @@
        ],
        "review": false,
        "ccss_label": "3.MD.C.5",
-       "prompt": "Find the area of the rectangle.",
-       "form_prompt": "Find the area of the rectangle. The area is ___ square units.",
-       "form": "as on paper",
+       "prompt": "Circle the shape with the greater area.",
+       "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "1",
        "accept": [
-        "12"
+        "1"
        ],
-       "paper_answer": "12 square units",
-       "answer_full": "12 square units",
+       "paper_answer": "A",
+       "answer_full": "A (10 squares; B has 9)",
        "points": 1,
-       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The area is ___ square units.",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-2.png",
@@ -955,8 +968,8 @@
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "gmap"
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1018,22 +1031,22 @@
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
        "prompt": "Find the area.",
-       "form_prompt": "Find the area. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the area. (a) ___ rows of (b) ___ squares (c) ___ × (d) ___ = (e) ___ square units Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 4; 12",
+       "answer": "2; 5; 2; 5; 10",
        "accept": [
-        "3; 4; 12",
-        "3, 4, 12"
+        "2; 5; 2; 5; 10",
+        "2, 5, 2, 5, 10"
        ],
-       "paper_answer": "3 × 4 = 12 square cm",
-       "answer_full": "3 × 4 = 12 square cm",
+       "paper_answer": "10 square units",
+       "answer_full": "2 rows of 5. 2 × 5 = 10 square units.",
        "points": 1,
-       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank square cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank square cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ × ___ = ___ square cm",
+       "answer_line": "___ rows of ___ squares ___ × ___ = ___ square units",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-4.png",
@@ -1042,7 +1055,7 @@
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "area"
        },
        "how": "as in the lesson, no number to change",
@@ -1058,22 +1071,22 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. 2 × 9 + 2 × 4 = ___ cm",
+       "prompt": "The perimeter is 30 cm. Find the width.",
+       "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "26",
+       "answer": "4",
        "accept": [
-        "26"
+        "4"
        ],
-       "paper_answer": "26 cm",
-       "answer_full": "26 cm",
+       "paper_answer": "4 cm",
+       "answer_full": "4 cm",
        "points": 1,
-       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"2 × 9 + 2 × 4 = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"2 × 9 + 2 × 4 = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 × 9 + 2 × 4 = ___ cm",
+       "answer_line": "The width is ___ cm.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-5.png",
@@ -1082,7 +1095,7 @@
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
@@ -1099,21 +1112,21 @@
        "review": false,
        "ccss_label": "3.MD.D.8",
        "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
+       "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30",
+       "answer": "16",
        "accept": [
-        "30"
+        "16"
        ],
-       "paper_answer": "30 cm",
-       "answer_full": "30 cm",
+       "paper_answer": "16 cm",
+       "answer_full": "16 cm",
        "points": 1,
-       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The perimeter is ___ cm.",
+       "answer_line": "6 + 2 + 6 + 2 = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-6.png",
@@ -1122,7 +1135,7 @@
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
@@ -1219,6 +1232,169 @@
        "id": "RUNG_measurement_G3-rung-post-9",
        "n": 9,
        "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "8 1/2",
+       "accept": [
+        "8 1/2"
+       ],
+       "paper_answer": "8 1/2 inches",
+       "answer_full": "8 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-9.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "R"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.5": "8.5",
+        "5": "8"
+       },
+       "skill": 5,
+       "step": "g3-measure-to-the-half-and-quarter-inch"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-10",
+       "n": 10,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the crayon to the nearest quarter inch.",
+       "form_prompt": "Measure the crayon to the nearest quarter inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1 3/4",
+       "accept": [
+        "1 3/4"
+       ],
+       "paper_answer": "1 3/4 inches",
+       "answer_full": "1 3/4 inches",
+       "points": 1,
+       "help": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-10.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "R"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-measure-to-the-half-and-quarter-inch"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-11",
+       "n": 11,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Find how many sticks are 1 3/4 inches long.",
+       "form_prompt": "Find how many sticks are 1 3/4 inches long. ___ sticks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 sticks",
+       "answer_full": "2 sticks",
+       "points": 1,
+       "help": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ sticks",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-11.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "lplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-build-a-line-plot-from-inch-measurements"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-12",
+       "n": 12,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Find how many crayons are 3 inches long.",
+       "form_prompt": "Find how many crayons are 3 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 crayons",
+       "answer_full": "4 crayons",
+       "points": 1,
+       "help": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-12.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "lplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-build-a-line-plot-from-inch-measurements"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-13",
+       "n": 13,
+       "ccss": [
         "2.MD.C.7"
        ],
        "review": true,
@@ -1241,7 +1417,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-9.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-13.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -1255,12 +1431,12 @@
         "3": "5",
         "20": "30"
        },
-       "skill": 5,
+       "skill": 7,
        "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
-       "id": "RUNG_measurement_G3-rung-post-10",
-       "n": 10,
+       "id": "RUNG_measurement_G3-rung-post-14",
+       "n": 14,
        "ccss": [
         "2.MD.C.7"
        ],
@@ -1284,7 +1460,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-10.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-14.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -1297,171 +1473,8 @@
        "numbers_changed": {
         "8": "7"
        },
-       "skill": 5,
+       "skill": 7,
        "step": "g3-convert-between-analogue-and-digital-times"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-post-11",
-       "n": 11,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Measure the pencil to the nearest half inch.",
-       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "8 1/2",
-       "accept": [
-        "8 1/2"
-       ],
-       "paper_answer": "8 1/2 inches",
-       "answer_full": "8 1/2 inches",
-       "points": 1,
-       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-11.png",
-       "source_lesson": {
-        "id": "G3_Measure_to_the_half_and_quarter_inch",
-        "title": "Measure to the half and quarter inch",
-        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "R"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.5": "8.5",
-        "5": "8"
-       },
-       "skill": 6,
-       "step": "g3-measure-to-the-half-and-quarter-inch"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-post-12",
-       "n": 12,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Measure the pencil to the nearest half inch.",
-       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "4 1/2",
-       "accept": [
-        "4 1/2"
-       ],
-       "paper_answer": "4 1/2 inches",
-       "answer_full": "4 1/2 inches",
-       "points": 1,
-       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-12.png",
-       "source_lesson": {
-        "id": "G3_Measure_to_the_half_and_quarter_inch",
-        "title": "Measure to the half and quarter inch",
-        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-measure-to-the-half-and-quarter-inch"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-post-13",
-       "n": 13,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Measure the ribbon to the nearest half inch.",
-       "form_prompt": "Measure the ribbon to the nearest half inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "3 1/2",
-       "accept": [
-        "3 1/2"
-       ],
-       "paper_answer": "3 1/2 inches",
-       "answer_full": "3 1/2 inches",
-       "points": 1,
-       "help": "Say: \"Measure the ribbon to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the ribbon to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-13.png",
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "measure_f"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g3-build-a-line-plot-from-inch-measurements"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-post-14",
-       "n": 14,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3: 2 X",
-       "answer_full": "3: 2 X · 3 1/2: 2 X · 4: 1 X",
-       "points": 1,
-       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-14.png",
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "show"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g3-build-a-line-plot-from-inch-measurements"
       }
      ]
     },
@@ -1480,22 +1493,22 @@
        ],
        "review": false,
        "ccss_label": "3.MD.C.5",
-       "prompt": "Circle the shape with the greater area.",
-       "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "9",
        "accept": [
-        "1"
+        "9"
        ],
-       "paper_answer": "B",
-       "answer_full": "B (9 squares; A has 6)",
+       "paper_answer": "9 square units",
+       "answer_full": "9 square units",
        "points": 1,
-       "help": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-1.png",
@@ -1504,8 +1517,8 @@
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "shapes"
+        "problem": "You Do 1",
+        "helper": "gmap"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1520,20 +1533,20 @@
        ],
        "review": false,
        "ccss_label": "3.MD.C.5",
-       "prompt": "This is 1 square unit. Find the area of the shaded shape.",
-       "form_prompt": "This is 1 square unit. Find the area of the shaded shape. The area is ___ square units.",
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. The area is ___ square units.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "26",
+       "answer": "12",
        "accept": [
-        "26"
+        "12"
        ],
-       "paper_answer": "26 square units",
-       "answer_full": "26 square units",
+       "paper_answer": "12 square units",
+       "answer_full": "12 square units",
        "points": 1,
-       "help": "Say: \"This is 1 square unit. Find the area of the shaded shape.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"This is 1 square unit. Find the area of the shaded shape.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
@@ -1544,7 +1557,7 @@
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
         "week": "W00",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "gmap"
        },
        "how": "as in the lesson, no number to change",
@@ -1606,23 +1619,25 @@
        ],
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
-       "prompt": "Find the area of the square.",
-       "form_prompt": "Find the area of the square. (a) ___ rows of (b) ___ squares (c) ___ × (d) ___ = (e) ___ square units Type the answers in order, with a ; between them.",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. The rectangle is 4 cm long and 3 cm wide. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 4; 4; 4; 16",
+       "answer": "3; 4; 12",
        "accept": [
-        "4; 4; 4; 4; 16",
-        "4, 4, 4, 4, 16"
+        "3; 4; 12",
+        "4; 3; 12",
+        "3, 4, 12",
+        "4, 3, 12"
        ],
-       "paper_answer": "16 square units",
-       "answer_full": "4 rows of 4. 4 × 4 = 16 square units.",
+       "paper_answer": "3 × 4 = 12 square cm",
+       "answer_full": "3 × 4 = 12 square cm",
        "points": 1,
-       "help": "Say: \"Find the area of the square.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the area of the square.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank square cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank square cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ rows of ___ squares ___ × ___ = ___ square units",
+       "answer_line": "___ × ___ = ___ square cm",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-4.png",
@@ -1631,7 +1646,7 @@
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "area"
        },
        "how": "as in the lesson, no number to change",
@@ -1647,33 +1662,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "A rectangle is 7 cm long and 3 cm wide. Circle True or False.",
-       "form_prompt": "A rectangle is 7 cm long and 3 cm wide. Circle True or False.",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. 2 × 9 + 2 × 4 = ___ cm",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "False, True, True",
+       "answer": "26",
        "accept": [
-        "False, True, True",
-        "false, true, true"
+        "26"
        ],
-       "paper_answer": "False, True, True",
-       "answer_full": "False, True, True",
+       "paper_answer": "26 cm",
+       "answer_full": "26 cm",
        "points": 1,
-       "help": "Say: \"A rectangle is 7 cm long and 3 cm wide. Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle is 7 cm long and 3 cm wide. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"2 × 9 + 2 × 4 = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"2 × 9 + 2 × 4 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = 7 + 3 True False Perimeter = 2 × (7 + 3) True False Perimeter = 20 cm True False",
+       "answer_line": "2 × 9 + 2 × 4 = ___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-5.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1688,39 +1702,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "Circle all the rectangles with a perimeter of 20 cm.",
-       "form_prompt": "Circle all the rectangles with a perimeter of 20 cm.",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 6 cm by 4 cm",
-        "b) 8 cm by 2 cm",
-        "c) 7 cm by 4 cm",
-        "d) 9 cm by 1 cm"
-       ],
-       "answer": "a), b) and d)",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
        "accept": [
-        "a), b) and d)",
-        "a",
-        ", b) and d)"
+        "30"
        ],
-       "paper_answer": "a), b) and d)",
-       "answer_full": "a), b) and d)",
+       "paper_answer": "30 cm",
+       "answer_full": "30 cm",
        "points": 1,
-       "help": "Say: \"Circle all the rectangles with a perimeter of 20 cm.\" Read the choices: \"a) 6 cm by 4 cm\", \"b) 8 cm by 2 cm\", \"c) 7 cm by 4 cm\", \"d) 9 cm by 1 cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the rectangles with a perimeter of 20 cm.\" Read the choices: \"a) 6 cm by 4 cm\", \"b) 8 cm by 2 cm\", \"c) 7 cm by 4 cm\", \"d) 9 cm by 1 cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 6 cm by 4 cm b) 8 cm by 2 cm c) 7 cm by 4 cm d) 9 cm by 1 cm",
+       "answer_line": "The perimeter is ___ cm.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-6.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1816,6 +1823,169 @@
        "id": "RUNG_measurement_G3-rung-postb-9",
        "n": 9,
        "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "6 1/2",
+       "accept": [
+        "6 1/2"
+       ],
+       "paper_answer": "6 1/2 inches",
+       "answer_full": "6 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-9.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "R"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.5": "6.5",
+        "5": "6"
+       },
+       "skill": 5,
+       "step": "g3-measure-to-the-half-and-quarter-inch"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-postb-10",
+       "n": 10,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "4 1/2",
+       "accept": [
+        "4 1/2"
+       ],
+       "paper_answer": "4 1/2 inches",
+       "answer_full": "4 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-10.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "R"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-measure-to-the-half-and-quarter-inch"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-postb-11",
+       "n": 11,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the ribbon to the nearest half inch.",
+       "form_prompt": "Measure the ribbon to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3 1/2",
+       "accept": [
+        "3 1/2"
+       ],
+       "paper_answer": "3 1/2 inches",
+       "answer_full": "3 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the ribbon to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the ribbon to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-11.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "measure_f"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-build-a-line-plot-from-inch-measurements"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-postb-12",
+       "n": 12,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3: 2 X",
+       "answer_full": "3: 2 X · 3 1/2: 2 X · 4: 1 X",
+       "points": 1,
+       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-12.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "show"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-build-a-line-plot-from-inch-measurements"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-postb-13",
+       "n": 13,
+       "ccss": [
         "2.MD.C.7"
        ],
        "review": true,
@@ -1838,7 +2008,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-9.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-13.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -1852,12 +2022,12 @@
         "3": "2",
         "20": "50"
        },
-       "skill": 5,
+       "skill": 7,
        "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
-       "id": "RUNG_measurement_G3-rung-postb-10",
-       "n": 10,
+       "id": "RUNG_measurement_G3-rung-postb-14",
+       "n": 14,
        "ccss": [
         "2.MD.C.7"
        ],
@@ -1881,7 +2051,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-10.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-14.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -1894,171 +2064,8 @@
        "numbers_changed": {
         "8": "6"
        },
-       "skill": 5,
+       "skill": 7,
        "step": "g3-convert-between-analogue-and-digital-times"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-postb-11",
-       "n": 11,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Measure the pencil to the nearest half inch.",
-       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "6 1/2",
-       "accept": [
-        "6 1/2"
-       ],
-       "paper_answer": "6 1/2 inches",
-       "answer_full": "6 1/2 inches",
-       "points": 1,
-       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-11.png",
-       "source_lesson": {
-        "id": "G3_Measure_to_the_half_and_quarter_inch",
-        "title": "Measure to the half and quarter inch",
-        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "R"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.5": "6.5",
-        "5": "6"
-       },
-       "skill": 6,
-       "step": "g3-measure-to-the-half-and-quarter-inch"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-postb-12",
-       "n": 12,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Measure the pencil to the nearest quarter inch.",
-       "form_prompt": "Measure the pencil to the nearest quarter inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2 1/2",
-       "accept": [
-        "2 1/2"
-       ],
-       "paper_answer": "2 1/2 inches",
-       "answer_full": "2 1/2 inches (2 2/4)",
-       "points": 1,
-       "help": "Say: \"Measure the pencil to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the pencil to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-12.png",
-       "source_lesson": {
-        "id": "G3_Measure_to_the_half_and_quarter_inch",
-        "title": "Measure to the half and quarter inch",
-        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-measure-to-the-half-and-quarter-inch"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-postb-13",
-       "n": 13,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Measure the pencil to the nearest quarter inch.",
-       "form_prompt": "Measure the pencil to the nearest quarter inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2 3/4",
-       "accept": [
-        "2 3/4"
-       ],
-       "paper_answer": "2 3/4 inches",
-       "answer_full": "2 3/4 inches",
-       "points": 1,
-       "help": "Say: \"Measure the pencil to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the pencil to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-13.png",
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "measure_f"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g3-build-a-line-plot-from-inch-measurements"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-postb-14",
-       "n": 14,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1 1/4: 3 X",
-       "answer_full": "1 1/4: 3 X · 1 1/2: 1 X · 1 3/4: 1 X · 2: 1 X",
-       "points": 1,
-       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-14.png",
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "show"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 7,
-       "step": "g3-build-a-line-plot-from-inch-measurements"
       }
      ]
     }
@@ -2116,16 +2123,6 @@
   },
   {
    "skill": 5,
-   "step": "g3-convert-between-analogue-and-digital-times",
-   "title": "Convert between analogue and digital times",
-   "ccss": "3.MD.A.1",
-   "role": "key skill",
-   "lessons": [
-    "G3_Convert_between_analogue_and_digital_times"
-   ]
-  },
-  {
-   "skill": 6,
    "step": "g3-measure-to-the-half-and-quarter-inch",
    "title": "Measure to the half and quarter inch",
    "ccss": "3.MD.B.4",
@@ -2135,13 +2132,23 @@
    ]
   },
   {
-   "skill": 7,
+   "skill": 6,
    "step": "g3-build-a-line-plot-from-inch-measurements",
    "title": "Build a line plot from inch measurements",
    "ccss": "3.MD.B.4",
    "role": "key skill",
    "lessons": [
     "G3_Build_a_line_plot_from_inch_measurements"
+   ]
+  },
+  {
+   "skill": 7,
+   "step": "g3-convert-between-analogue-and-digital-times",
+   "title": "Convert between analogue and digital times",
+   "ccss": "3.MD.A.1",
+   "role": "key skill",
+   "lessons": [
+    "G3_Convert_between_analogue_and_digital_times"
    ]
   }
  ],

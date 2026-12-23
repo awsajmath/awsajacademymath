@@ -1,0 +1,484 @@
+{
+ "warm-1": {
+  "goal": "We find: how long from 3:40 to 4:15.",
+  "steps": [
+   "Jump to 4:00: 20 minutes.",
+   "Jump to 4:15: 15 minutes.",
+   "Add the jumps: 20 + 15.",
+   "So from 3:40 to 4:15 is 35 minutes."
+  ],
+  "why": "The jumps 20 minutes + 15 minutes make 35 minutes.",
+  "say": [
+   "Start at 3:40.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 3:40 to 4:15 is 35 minutes.",
+  "keep": [{"k": "open", "stops": ["3:40", "4:00", "4:15"], "jumps": [[0, 1, "20 min"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["3:40", "4:00", "4:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["3:40", "4:00", "4:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "?", "b"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["3:40", "4:00", "4:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "35 min", "b"]], "at": [0, 57, 100]}]
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "warm-2": {
+  "goal": "We find: 6,749 rounded to the nearest 10.",
+  "steps": [
+   "6,749 is between 6,740 and 6,750.",
+   "Mark halfway: 6,745.",
+   "6,749 is after halfway.",
+   "6,749 is nearer 6,750 than 6,740.",
+   "So 6,749 rounds to 6,750."
+  ],
+  "why": "6,749 is after halfway, 6,745, so it is nearer 6,750.",
+  "say": [
+   "6,749 is between 6,740 and 6,750.",
+   "It is after halfway.",
+   "6,749 rounds to 6,750."
+  ],
+  "answer": "6,749 rounds to 6,750."
+ },
+ "pre-2": {
+  "goal": "We find: 84 + 560 = .",
+  "steps": [
+   "Write 84 over 560, ones under ones.",
+   "Ones: 4 + 0 = 4.",
+   "Tens: 8 + 6 = 14. Exchange 10 tens for 1 hundred. 4 tens left.",
+   "Hundreds: 5 + the exchanged 1 = 6.",
+   "So 84 + 560 = 644."
+  ],
+  "why": "10 tens make 1 hundred, so we exchange them and add the hundred to the hundreds.",
+  "say": [
+   "Add the ones, then the tens.",
+   "14 tens: exchange 10 tens.",
+   "10 tens make 1 hundred.",
+   "84 + 560 = 644."
+  ],
+  "answer": "84 + 560 = 644."
+ },
+ "pre-1": {
+  "goal": "We find: 47 × 3 = .",
+  "steps": [
+   "Write 47 with 3 under the ones.",
+   "Ones: 7 × 3 = 21. Write 1, exchange 2 tens.",
+   "Tens: 4 × 3 + 2 = 14. Write 14.",
+   "So 47 × 3 = 141."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "47 × 3 = 141."
+  ],
+  "answer": "47 × 3 = 141."
+ },
+ "exit-0": {
+  "goal": "We find: 23 × 14.",
+  "steps": [
+   "Write 23 with 14 under it. Line up the ones.",
+   "Ones row: 23 × 4 = 92. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 23 × 10 = 230.",
+   "Add the 2 rows: 92 + 230.",
+   "So 92 + 230 = 322. 23 × 14 = 322."
+  ],
+  "why": "14 is 10 and 4. 23 × 14 is 23 × 4 plus 23 × 10.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "23 × 14 = 322.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "ans": ""}, {"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "more": ["92"], "ans": ""}, {"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "more": ["92", "230"], "ans": ""}, {"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "more": ["92", "230"], "ans": "???"}, {"k": "col", "op": "×", "rows": ["23", "14"], "heads": true, "more": ["92", "230"], "ans": "322"}]
+ },
+ "ido-0": {
+  "goal": "We find: 32 × 21.",
+  "steps": [
+   "Write 32 with 21 under it. Line up the ones.",
+   "Ones row: 32 × 1 = 32.",
+   "Tens row: write 0 first. 32 × 20 = 640.",
+   "Add the 2 rows: 32 + 640.",
+   "So 32 + 640 = 672. 32 × 21 = 672."
+  ],
+  "why": "21 is 20 and 1. 32 × 21 is 32 × 1 plus 32 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "32 × 21 = 672."
+ },
+ "wedo-0": {
+  "goal": "We find: an estimate, then 35 × 23.",
+  "steps": [
+   "Estimate first: 40 × 20 = 800.",
+   "Write 35 with 23 under it. Line up the ones.",
+   "Ones row: 35 × 3 = 105. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 35 × 20 = 700. Exchange when you get 10 or more.",
+   "Add the 2 rows: 105 + 700.",
+   "So 105 + 700 = 805. 35 × 23 = 805. It is close to 800."
+  ],
+  "why": "23 is 20 and 3. 35 × 23 is 35 × 3 plus 35 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "Estimate: 40 × 20 = 800. 35 × 23 = 805.",
+  "keep": [{"k": "eq", "rows": ["40 × 20 = 800"]}, {"k": "col", "op": "×", "rows": ["35", "23"], "heads": true}, {"k": "col", "op": "×", "rows": ["35", "23"], "heads": true, "more": ["105"]}, {"k": "col", "op": "×", "rows": ["35", "23"], "heads": true, "more": ["105", "700"]}, {"k": "col", "op": "×", "rows": ["35", "23"], "heads": true, "more": ["105", "700"], "ans": "?"}, [{"k": "col", "op": "×", "rows": ["35", "23"], "heads": true, "more": ["105", "700"], "ans": "805"}, {"k": "eq", "rows": ["805 is close to 800"]}]],
+  "seePics": [{"k": "eq", "rows": ["40 × 20 = ?"]}, -1, -1, -1, -1, -1, -1, {"k": "eq", "rows": ["estimate: 800", "35 × 23 = ?"]}, [{"k": "col", "op": "×", "rows": ["35", "23"], "heads": true}, {"k": "eq", "rows": ["35 × 23 = ?"]}]],
+  "makePics": [-1, -1, {"k": "area", "w": [30, 5], "h": [20, 3], "cells": [["6 flats", "10 rods"], ["9 rods", "15 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "6", "19", "15"], ["exchange cubes", "6", "20", "5"], ["exchange rods", "8", "?", "5"]], "first": true}]
+ },
+ "youdo-1": {
+  "goal": "We find: 31 × 12 with the area model.",
+  "steps": [
+   "Split 31: 30 + 1. Split 12: 10 + 2.",
+   "Draw a grid: 30 and 1 on top, 10 and 2 at the side.",
+   "Top row: 30 × 10 = 300. 1 × 10 = 10.",
+   "Bottom row: 30 × 2 = 60. 1 × 2 = 2.",
+   "Add the 4 parts: 300 + 10 + 60 + 2.",
+   "So 300 + 10 + 60 + 2 = 372. 31 × 12 = 372."
+  ],
+  "why": "31 is 30 + 1 and 12 is 10 + 2. The 4 boxes make the whole rectangle.",
+  "say": [
+   "I split both numbers.",
+   "I multiply in each box.",
+   "I add the 4 parts."
+  ],
+  "answer": "300 + 10 + 60 + 2 = 372. 31 × 12 = 372."
+ },
+ "youdo-2": {
+  "goal": "We find: 24 × 12.",
+  "steps": [
+   "Write 24 with 12 under it. Line up the ones.",
+   "Ones row: 24 × 2 = 48.",
+   "Tens row: write 0 first. 24 × 10 = 240.",
+   "Add the 2 rows: 48 + 240.",
+   "So 48 + 240 = 288. 24 × 12 = 288."
+  ],
+  "why": "12 is 10 and 2. 24 × 12 is 24 × 2 plus 24 × 10.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "24 × 12 = 288."
+ },
+ "youdo-3": {
+  "goal": "We find: 45 × 32.",
+  "steps": [
+   "Write 45 with 32 under it. Line up the ones.",
+   "Ones row: 45 × 2 = 90. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 45 × 30 = 1,350. Exchange when you get 10 or more.",
+   "Add the 2 rows: 90 + 1,350.",
+   "So 90 + 1,350 = 1,440. 45 × 32 = 1,440."
+  ],
+  "why": "32 is 30 and 2. 45 × 32 is 45 × 2 plus 45 × 30.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "45 × 32 = 1,440."
+ },
+ "youdo-4": {
+  "goal": "We find: 67 × 24.",
+  "steps": [
+   "Write 67 with 24 under it. Line up the ones.",
+   "Ones row: 67 × 4 = 268. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 67 × 20 = 1,340. Exchange when you get 10 or more.",
+   "Add the 2 rows: 268 + 1,340.",
+   "So 268 + 1,340 = 1,608. 67 × 24 = 1,608."
+  ],
+  "why": "24 is 20 and 4. 67 × 24 is 67 × 4 plus 67 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "67 × 24 = 1,608."
+ },
+ "youdo-6": {
+  "goal": "We find: how many students can go.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 28 and 52. Draw the bar: 28 equal parts of 52.",
+   "Write 52 with 28 under it. Ones row: 52 × 8 = 416. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 52 × 20 = 1,040.",
+   "Add the 2 rows: 416 + 1,040.",
+   "So 416 + 1,040 = 1,456. 1,456 students can go."
+  ],
+  "why": "28 is 20 and 8. 52 × 28 is 52 × 8 plus 52 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "52 × 28 = 1,456. 1,456 students can go.",
+  "keep": [{"k": "story", "nums": ["28 buses", "52 students"], "q": "How many students can go?"}, 2, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416"]}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"]}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"], "ans": "1,456"}],
+  "makePics": [-1, -1, {"k": "area", "w": [50, 2], "h": [20, 8], "cells": [["10 flats", "4 rods"], ["40 rods", "16 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "10", "44", "16"], ["exchange cubes", "10", "45", "6"], ["exchange rods", "14", "?", "6"]], "first": true}]
+ },
+ "exit-1": {
+  "goal": "We find: why is 47 × 63 = 423 wrong?",
+  "steps": [
+   "Estimate: 47 is about 50 and 63 is about 60.",
+   "50 × 60 = 3,000. 423 is far too small.",
+   "47 × 3 = 141. Khadija did 47 × 6 = 282, not 47 × 60.",
+   "47 × 60 = 2,820. Khadija did not write the placeholder 0.",
+   "So 47 × 63 = 141 + 2,820 = 2,961. Khadija is wrong."
+  ],
+  "why": "The 6 in 63 is 6 tens. The placeholder 0 shows that we multiply by tens.",
+  "say": [
+   "The answer is about 3,000.",
+   "423 is far too small.",
+   "The 6 means 6 tens."
+  ],
+  "answer": "423 is far too small. Khadija forgot the placeholder 0. 47 × 63 = 2,961.",
+  "pic": {
+   "fp": "1e541vo",
+   "make": [
+    ["Estimate with hundred squares. 50 × 60: make 5 rows of 6. Each square is 10 × 10 = 100.", {"k": "arr", "r": 5, "c": 6, "top": "60", "side": "50", "as": "sq"}],
+    ["Make Khadija's answer, 423, with counters: 4 hundreds, 2 tens, 3 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4, "T": 2, "O": 3}]}],
+    ["Put 4 hundred squares next to 50 × 60. Is 423 big enough?", [{"k": "arr", "r": 5, "c": 6, "top": "60", "side": "50", "as": "sq"}, {"k": "arr", "r": 1, "c": 4, "c1": "o", "as": "sq"}]]
+   ],
+   "see": [
+    ["Round: 47 is about 50. 63 is about 60. Mark 50 × 60 and 423 on a line.", {"k": "line", "lo": 0, "hi": 3500, "step": 500, "lab": [0, 1000, 2000], "pts": [[423, "423"], [3000, "50 × 60"]]}],
+    ["Draw 47 × 63 as an area. 63 is 60 and 3. The part × 3 is 141.", {"k": "area", "w": [47], "h": [60, 3], "cells": [["47 × 6 tens"], ["141"]]}],
+    ["Khadija did 47 × 6 = 282 and 141 + 282 = 423. Khadija used 6, not 6 tens.", {"k": "col", "op": "×", "rows": ["47", "63"], "more": ["141", "282"], "ans": "423"}],
+    ["The second row is 47 × 6 tens. It needs a 0 in the ones place.", {"k": "col", "op": "×", "rows": ["47", "63"], "more": ["141", "2,820"], "ans": "?", "hi": [0]}],
+    ["So write the estimate. Then explain what Khadija forgot.", {"k": "eq", "rows": ["50 × 60 = ?", "47 × 63 = 141 + 2,820 = ?"]}]
+   ]
+  },
+  "fill": ["3,000", "2,961"]
+ },
+ "pre-0": {
+  "goal": "We find: 7 × 30.",
+  "steps": [
+   "30 is 3 tens.",
+   "7 × 3 tens = 21 tens.",
+   "So 7 × 30 = 210."
+  ],
+  "why": "30 is 10 times as big as 3. The answer is 10 times as big too.",
+  "say": [
+   "7 × 3 is 21.",
+   "21 tens is 210."
+  ],
+  "answer": "7 × 30 = 210.",
+  "pic": {
+   "fp": "376273",
+   "see": [
+    ["30 is 3 tens. Draw 7 rows of 3 tens.", {"k": "arr", "r": 7, "c": 3, "top": "3 tens", "side": "7"}],
+    ["7 × 3 = 21. Write 21 tens. The digits move 1 place.", {"k": "pv", "cols": "H T O", "rows": [["7 × 3", "21"], ["7 × 30", "??0"]], "move": [0, 1]}],
+    ["So write how much 21 tens is.", {"k": "eq", "rows": ["7 × 3 tens = 21 tens = ?"]}]
+   ]
+  },
+  "fill": ["210"]
+ },
+ "youdo-0": {
+  "goal": "We find: 4 answers. A small fact helps with a big one.",
+  "steps": [
+   "8 × 7: 40 + 16 = 56.",
+   "8 × 70 is 10 times as big as 8 × 7: 560.",
+   "23 × 3: 60 + 9 = 69.",
+   "23 × 30 is 10 times as big as 23 × 3: 690.",
+   "So the answers are 56, 560, 69 and 690."
+  ],
+  "why": "70 is 10 times 7. 30 is 10 times 3. The answers are 10 times as big too.",
+  "say": [
+   "First the ones fact.",
+   "Then 10 times as big."
+  ],
+  "answer": "The answers are 56, 560, 69 and 690.",
+  "pic": {
+   "fp": "culieh",
+   "make": [
+    ["Make 8 rows of 7 ones. This is 8 × 7.", {"k": "arr", "r": 8, "c": 7, "top": "7 ones", "side": "8", "c1": "o"}],
+    ["Now use tens counters in place of the ones. This is 8 × 7 tens: 8 × 70.", {"k": "arr", "r": 8, "c": 7, "top": "7 tens", "side": "8", "c1": "g"}],
+    ["Make 3 rows of 23. This is 23 × 3.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 3}, {"T": 2, "O": 3}, {"T": 2, "O": 3}]}],
+    ["Now use counters 10 times as big in the same rows. This is 23 × 30.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 3}, {"H": 2, "T": 3}, {"H": 2, "T": 3}]}]
+   ],
+   "see": [
+    ["Draw 8 × 7 in 2 parts: 8 × 5 and 8 × 2. Add 40 and 16.", {"k": "area", "w": [5, 2], "h": [8], "cells": [["40", "16"]]}],
+    ["8 × 70 is 8 × 7 tens. The digits move 1 place. Put 0 in the ones.", {"k": "pv", "cols": "H T O", "rows": [["8 × 7", "??"], ["8 × 70", "??0"]], "move": [0, 1]}],
+    ["Draw 23 × 3 in 2 parts: 20 × 3 and 3 × 3. Add 60 and 9.", {"k": "area", "w": [20, 3], "h": [3], "cells": [["60", "9"]]}],
+    ["23 × 30 is 23 × 3 tens. The digits move 1 place. Put 0 in the ones.", {"k": "pv", "cols": "H T O", "rows": [["23 × 3", "??"], ["23 × 30", "??0"]], "move": [0, 1]}],
+    ["So write the 4 answers.", {"k": "eq", "rows": ["8 × 7 = ?", "8 × 70 = ?", "23 × 3 = ?", "23 × 30 = ?"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 356 × 47.",
+  "steps": [
+   "Ones row: 356 × 7 = 2,492.",
+   "Tens row: write the placeholder 0 first.",
+   "356 × 40 = 14,240.",
+   "Add the 2 rows.",
+   "So 2,492 + 14,240 = 16,732. 356 × 47 = 16,732."
+  ],
+  "why": "47 is 40 and 7. We multiply by each part and add.",
+  "say": [
+   "Multiply by 7 ones.",
+   "Multiply by 4 tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "356 × 47 = 16,732.",
+  "pic": {
+   "fp": "19771v7",
+   "make": [
+    ["Make 356 with counters: 3 hundreds, 5 tens, 6 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 5, "O": 6}]}],
+    ["Cut a paper rectangle: 356 across, 47 down. Fold it at 300, 50 and 6, and at 40 and 7.", {"k": "area", "w": [300, 50, 6], "h": [40, 7]}],
+    ["Write the size of the 3 parts in the row for 7.", {"k": "area", "w": [300, 50, 6], "h": [40, 7], "cells": [["", "", ""], ["2,100", "350", "42"]], "hi": [[1, 0], [1, 1], [1, 2]]}],
+    ["Write the size of the 3 parts in the row for 40.", {"k": "area", "w": [300, 50, 6], "h": [40, 7], "cells": [["12,000", "2,000", "240"], ["2,100", "350", "42"]], "hi": [[0, 0], [0, 1], [0, 2]]}]
+   ],
+   "see": [
+    ["Estimate first. 356 is about 400. 47 is about 50. 400 × 50 = 20,000.", {"k": "line", "lo": 0, "hi": 25000, "step": 5000, "pts": [[20000, "400 × 50"]]}],
+    ["Write 356 × 47. First multiply by 7 ones: 356 × 7 = 2,492.", {"k": "col", "op": "×", "rows": ["356", "47"], "more": ["2,492"], "ans": "?"}],
+    ["Now multiply by 4 tens. Write 0 in the ones place first.", {"k": "col", "op": "×", "rows": ["356", "47"], "more": ["2,492", "____0"], "ans": "?", "hi": [0]}],
+    ["356 × 4 = 1,424. In the tens row it is 14,240.", {"k": "col", "op": "×", "rows": ["356", "47"], "more": ["2,492", "14,240"], "ans": "?"}],
+    ["So add the 2 rows. Compare your answer with 20,000.", {"k": "col", "op": "+", "rows": ["2,492", "14,240"], "ans": "?"}]
+   ]
+  },
+  "note": "The lesson text of this card does not show the numbers. 356 × 47 is read from the guide and the key.",
+  "fill": ["16,732"]
+ },
+ "warm-3": {
+  "goal": "We find: the total of the 4 coins.",
+  "steps": [
+   "2 coins of 0.50 make QR 1: 0.50 + 0.50 = 1.00.",
+   "Add the next coin: 1.00 + 0.50 = 1.50.",
+   "Then add the last coin, 0.10.",
+   "So 1.50 + 0.10 = 1.60. The total is QR 1.60."
+  ],
+  "why": "Make QR 1 first. Then count on.",
+  "say": [
+   "2 coins make 1 riyal.",
+   "I add 50 dirhams.",
+   "I add 10 dirhams."
+  ],
+  "answer": "The total is QR 1.60.",
+  "pic": {
+   "fp": "1ckcbde",
+   "see": [
+    ["Look at the coins. Read the value of each coin.", {"k": "own", "marks": []}],
+    ["Put 2 coins together. 0.50 + 0.50 = ?", [{"k": "own", "marks": [["ring", 2, 0, 150, 70]], "h": 130, "crop": [-6, -6, 314, 82]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "fmt": "d2", "lab": [0, 0.5, 2], "jumps": [[0, 0.5, "0.50"], [0.5, 1, "0.50"]], "ask": [1]}]],
+    ["0.50 + 0.50 = 1.00. Two of these coins make QR 1.", [{"k": "own", "marks": [["ring", 2, 0, 150, 70]], "h": 130, "crop": [-6, -6, 314, 82]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "fmt": "d2", "lab": [0, 0.5, 1, 2], "jumps": [[0, 0.5, "0.50"], [0.5, 1, "0.50"]]}]],
+    ["So add the other 2 coins: 0.50 and 0.10. Write the total in riyals.", [{"k": "own", "marks": [["ring", 159, 0, 142, 70]], "h": 130, "crop": [-6, -6, 314, 82]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "fmt": "d2", "lab": [0, 0.5, 1, 2], "jumps": [[0, 0.5, "0.50"], [0.5, 1, "0.50"], [1, 1.5, "0.50"], [1.5, 1.6, "0.10"]], "ask": [1.6]}]]
+   ]
+  },
+  "fill": ["1.60"]
+ },
+ "ido-1": {
+  "goal": "We decide: is Saad right that 28 × 41 = 140?",
+  "steps": [
+   "Estimate: 30 × 40 = 1,200. 140 is much too small.",
+   "The ones row is right: 28 × 1 = 28.",
+   "The tens row must be 28 × 40 = 1,120, not 112.",
+   "Saad forgot the 0 in the ones place.",
+   "So 28 + 1,120 = 1,148. Saad is not right. Circle No."
+  ],
+  "why": "The 4 in 41 is 4 tens. The tens row needs a 0 in the ones place.",
+  "say": [
+   "I estimate: about 1,200.",
+   "The 4 is 4 tens.",
+   "I write the 0 first."
+  ],
+  "answer": "No. Saad forgot the 0 in the tens row. 28 × 40 = 1,120 and 28 + 1,120 = 1,148.",
+  "pic": {
+   "fp": "tm2ra4",
+   "make": [
+    ["Is 28 × 41 about 140? Round first. What tens number is each one near?", {"k": "cards", "items": [["28", "about ?"], ["41", "about ?"]]}],
+    ["28 is about 30. 41 is about 40.", {"k": "cards", "items": [["28", "about 30"], ["41", "about 40"]]}],
+    ["30 × 40 is 3 tens × 4 tens. Make 3 rows of 4 hundreds. How many hundreds?", [{"k": "pv", "cols": "H", "cnt": [{"H": 4}, {"H": 4}, {"H": 4}]}, {"k": "eq", "rows": ["3 tens × 4 tens = ? hundreds"]}]],
+    ["12 hundreds is 1,200. 28 × 41 is about 1,200.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2}]}, {"k": "eq", "rows": ["30 × 40 = 1,200"]}]],
+    ["Make Saad's number, 140, under 1,200. Is it close?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2}, {"H": 1, "T": 4}]}]
+   ],
+   "see": [
+    ["Look at Saad's work. Read each row.", {"k": "own", "marks": []}],
+    ["The first row is 28 × 1 = 28. This row is right.", {"k": "own", "marks": [["ring", 152, 136, 104, 46]]}],
+    ["The second row is 28 × 40. Saad wrote 112. But 112 is 28 × 4.", {"k": "own", "marks": [["ring", 102, 211, 154, 46]]}],
+    ["40 is 10 times 4. The second row must be 10 times bigger. 112 × 10 = ?", [{"k": "own", "marks": [["ring", 102, 211, 154, 46]], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["112", ""]}]],
+    ["112 × 10 = 1,120. The 0 holds the ones place. Saad forgot this 0.", [{"k": "own", "marks": [["ring", 102, 211, 154, 46]], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["112", "1,120"], "move": [0, 1]}]],
+    ["So add the 2 right rows. Is Saad right? Circle Yes or No. Write the answer.", [{"k": "col", "op": "×", "rows": ["28", "41"], "more": ["28", "1,120"], "ans": "?"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["1,148"]
+ },
+ "wedo-1": {
+  "goal": "We find: the 3 missing digits.",
+  "steps": [
+   "First row: 52 × 6 = 312.",
+   "Second row: 52 × 10 = 520.",
+   "Now add the 2 rows.",
+   "So 312 + 520 = 832. The missing digits are 1, 2 and 3."
+  ],
+  "why": "52 × 16 is 6 groups of 52 and 10 groups of 52 together.",
+  "say": [
+   "First 52 times 6.",
+   "Then 52 times 10.",
+   "I add the 2 rows."
+  ],
+  "answer": "52 × 6 = 312, 52 × 10 = 520 and 312 + 520 = 832. The missing digits are 1, 2 and 3.",
+  "pic": {
+   "fp": "39wv4m",
+   "make": [
+    ["Make 52 with counters: 5 tens and 2 ones. Make it 6 times. This is 52 × 6.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 2}, {"T": 5, "O": 2}, {"T": 5, "O": 2}, {"T": 5, "O": 2}, {"T": 5, "O": 2}, {"T": 5, "O": 2}]}],
+    ["Count the ones: 6 rows of 2 ones. 2 × 6 = ?", [{"k": "pv", "cols": "T O", "cnt": [{"O": 2}, {"O": 2}, {"O": 2}, {"O": 2}, {"O": 2}, {"O": 2}]}, {"k": "eq", "rows": ["2 × 6 = ?"]}]],
+    ["2 × 6 = 12. 12 ones is 1 ten and 2 ones. Exchange 10 ones for 1 ten.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 1, "O": 2}]}, {"k": "eq", "rows": ["2 × 6 = 12"]}]],
+    ["Now count the tens: 6 rows of 5 tens, and 1 ten more. How many tens?", {"k": "pv", "cols": "T O", "cnt": [{"T": 5}, {"T": 5}, {"T": 5}, {"T": 5}, {"T": 5}, {"T": 5}, {"T": 1, "O": 2}]}]
+   ],
+   "see": [
+    ["Look at the work. 1 digit is missing in each row.", {"k": "own", "marks": [["ring", 156, 136, 46, 46], ["ring", 156, 211, 46, 46], ["ring", 156, 286, 46, 46]]}],
+    ["The first row is 52 × 6. Cut 52 into 50 and 2. 50 × 6 = ? 2 × 6 = ?", [{"k": "own", "marks": [["ring", 156, 136, 46, 46]], "h": 230}, {"k": "area", "w": [50, 2], "h": [6], "cells": [["50 × 6 = ?", "?"]]}]],
+    ["50 × 6 = 300 and 2 × 6 = 12. Now add. 300 + 12 = ?", [{"k": "own", "marks": [["ring", 156, 136, 46, 46]], "h": 230}, {"k": "area", "w": [50, 2], "h": [6], "cells": [["300", "12"]]}]],
+    ["300 + 12 = 312. The missing digit in the first row is 1.", [{"k": "own", "marks": [["t", 179, 159, "1", "b", 28]], "h": 230}, {"k": "area", "w": [50, 2], "h": [6], "cells": [["300", "12"]]}]],
+    ["The second row is 52 × 10. Each digit moves 1 place left. 52 × 10 = ?", [{"k": "own", "marks": [["t", 179, 159, "1", "b", 28], ["ring", 156, 211, 46, 46]], "h": 230}, {"k": "pv", "cols": "H T O", "rows": ["52", ""]}]],
+    ["52 × 10 = 520. The missing digit in the second row is 2.", [{"k": "own", "marks": [["t", 179, 159, "1", "b", 28], ["t", 179, 234, "2", "b", 28]], "h": 230}, {"k": "pv", "cols": "H T O", "rows": ["52", "520"], "move": [0, 1]}]],
+    ["So add the 2 rows. Write the last missing digit.", {"k": "own", "marks": [["t", 179, 159, "1", "b", 28], ["t", 179, 234, "2", "b", 28], ["ring", 156, 286, 46, 46], ["t", 179, 309, "?", "b", 20]]}]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-5": {
+  "goal": "We find: Majid's mistake and the right answer.",
+  "steps": [
+   "Check the first row. The ones: 6 × 4 = 24.",
+   "The tens: 30 × 4 = 120.",
+   "The first row is 120 + 24 = 144. Majid wrote 124 and forgot the 2 tens.",
+   "The second row is right: 36 × 20 = 720.",
+   "So 144 + 720 = 864. 36 × 24 = 864, not 844."
+  ],
+  "why": "24 ones is 2 tens and 4 ones. The 2 tens must be added to the tens.",
+  "say": [
+   "6 times 4 is 24.",
+   "Do not forget the 2 tens.",
+   "The first row is 144."
+  ],
+  "answer": "Majid forgot to add the 2 exchanged tens. 36 × 4 = 144, not 124. 144 + 720 = 864.",
+  "pic": {
+   "fp": "fu3bi9",
+   "make": [
+    ["Majid's first row is 36 × 4. Make 36 with counters 4 times.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 6}, {"T": 3, "O": 6}, {"T": 3, "O": 6}, {"T": 3, "O": 6}]}],
+    ["Count the ones: 4 rows of 6 ones. 6 × 4 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"O": 6}, {"O": 6}, {"O": 6}, {"O": 6}]}, {"k": "eq", "rows": ["6 × 4 = ?"]}]],
+    ["6 × 4 = 24. Exchange 20 ones for 2 tens. 4 ones stay.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 4}], "add": {"T": 2}}, {"k": "eq", "rows": ["24 ones = 2 tens 4 ones"]}]],
+    ["Now count all the tens: 4 rows of 3 tens, and 2 more tens. How many tens?", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3}, {"T": 3}, {"T": 3}, {"T": 3}, {"T": 2, "O": 4}]}]
+   ],
+   "see": [
+    ["Look at Majid's work. Read each row.", {"k": "own", "marks": []}],
+    ["The first row is 36 × 4. Majid wrote 124. First do the ones: 6 × 4 = ?", [{"k": "own", "marks": [["ring", 102, 136, 154, 46]], "h": 230}, {"k": "area", "w": [30, 6], "h": [4], "cells": [["30 × 4", "?"]]}]],
+    ["6 × 4 = 24. That is 2 tens and 4 ones. Now the tens: 30 × 4 = ?", [{"k": "own", "marks": [["ring", 102, 136, 154, 46]], "h": 230}, {"k": "area", "w": [30, 6], "h": [4], "cells": [["?", "24"]]}]],
+    ["30 × 4 = 120. Add 120 and 24. Is it 124? Which tens did Majid forget?", [{"k": "own", "marks": [["ring", 102, 136, 154, 46]], "h": 230}, {"k": "area", "w": [30, 6], "h": [4], "cells": [["120", "24"]]}]],
+    ["The second row is 36 × 20 = 720. This row is right.", {"k": "own", "marks": [["ring", 102, 211, 154, 46]]}],
+    ["So write the mistake. Put the right first row in. Then add the 2 rows again.", [{"k": "own", "marks": [["ring", 102, 136, 154, 46]], "h": 230}, {"k": "eq", "rows": ["120 + 24 = ?", "? + 720 = ?"]}]]
+   ]
+  }
+ }
+}

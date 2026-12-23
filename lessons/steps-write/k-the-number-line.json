@@ -1,0 +1,648 @@
+{
+ "warm-2": {
+  "goal": "We find: 5, 4, 3, ?",
+  "steps": [
+   "Count back. Each number is 1 less.",
+   "Start at 3. Jump −1.",
+   "3 − 1 = 2.",
+   "So the next number is 2."
+  ],
+  "why": "2 is 1 less than 3.",
+  "say": [
+   "Counting back, each is 1 less.",
+   "5, 4, 3, 2."
+  ],
+  "answer": "The next number is 2."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers. 0, 1, 2, 3, 4, 5, 6, ?, ?, ?, ?",
+  "steps": [
+   "The numbers go up 1 each mark.",
+   "Start at 6. Jump +1: 7.",
+   "Count on: 8, 9, 10.",
+   "So the missing numbers are 7, 8, 9 and 10."
+  ],
+  "why": "After 6 comes 7, 8, 9, 10. Each mark is 1 more.",
+  "say": [
+   "The numbers go up 1 each mark.",
+   "After 6 comes 7, 8, 9, 10."
+  ],
+  "answer": "The missing numbers are 7, 8, 9 and 10."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers. 0, 1, 2, ?, ?, ?, 6",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 2. Jump +1: 3.",
+   "Count on: 4, 5.",
+   "Check: 5, then 6.",
+   "So the missing numbers are 3, 4 and 5."
+  ],
+  "why": "0, 1, 2, 3, 4, 5, 6: each mark is 1 more.",
+  "say": [
+   "Each mark is 1 more.",
+   "0, 1, 2, 3, 4, 5."
+  ],
+  "answer": "The missing numbers are 3, 4 and 5."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers. 2, 3, ?, ?, ?, 7, 8",
+  "steps": [
+   "The line starts at 2, not 0.",
+   "Each mark is 1 more.",
+   "Start at 3. Count on: 4, 5, 6.",
+   "Check: 6, then 7.",
+   "So the missing numbers are 4, 5 and 6."
+  ],
+  "why": "2, 3, 4, 5, 6, 7, 8: each mark is 1 more.",
+  "say": [
+   "The line starts at 2.",
+   "Each mark is 1 more.",
+   "2, 3, 4, 5, 6."
+  ],
+  "answer": "The missing numbers are 4, 5 and 6."
+ },
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "The middle shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 1 more than 8.",
+  "steps": [
+   "Say 8.",
+   "Count on 1.",
+   "So 1 more than 8 is 9."
+  ],
+  "why": "9 comes just after 8.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 8 is 9."
+  ],
+  "answer": "1 more than 8 is 9."
+ },
+ "pre-2": {
+  "goal": "We find: 1 less than 3.",
+  "steps": [
+   "Say 3.",
+   "Count back 1.",
+   "So 1 less than 3 is 2."
+  ],
+  "why": "2 comes just before 3.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "1 less than 3 is 2."
+ },
+ "ido-1": {
+  "goal": "We find: 1 more than 6 on the number line.",
+  "steps": [
+   "Find 6.",
+   "Make 1 jump to the right.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "1 jump right from 6 lands on 7.",
+  "say": [
+   "1 more is 1 jump right.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 less than 5. Circle it.",
+  "steps": [
+   "Find 5.",
+   "Make 1 jump back.",
+   "So circle 4."
+  ],
+  "why": "1 jump back from 5 lands on 4.",
+  "say": [
+   "1 less is 1 jump back.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "1 less than 5 is 4."
+ },
+ "youdo-9": {
+  "goal": "We find: 1 more than 9. Circle 1 answer.",
+  "steps": [
+   "Find 9.",
+   "Make 1 jump to the right.",
+   "Look at 8, 10 and 1.",
+   "So circle 10."
+  ],
+  "why": "1 jump right from 9 lands on 10.",
+  "say": [
+   "1 more is 1 jump right.",
+   "1 more than 9 is 10."
+  ],
+  "answer": "1 more than 9 is 10."
+ },
+ "warm-3": {
+  "goal": "We find: 4 + 2 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6.",
+   "So 4 + 2 = 6."
+  ],
+  "why": "4 and 2 more make 6.",
+  "say": [
+   "4 and 2 more.",
+   "I count them all.",
+   "4 + 2 = 6."
+  ],
+  "answer": "4 + 2 = 6."
+ },
+ "ido-0": {
+  "goal": "We find: the number 6 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6.",
+   "So circle 6."
+  ],
+  "why": "6 is 6 marks from 0.",
+  "say": [
+   "6 is 6 marks from 0.",
+   "Circle 6."
+  ],
+  "answer": "Circle 6.",
+  "pic": {
+   "fp": "171d8fk",
+   "make": [
+    ["Stand on 0. This is the start.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]]}],
+    ["Step on each mark. Say 1, 2, 3 ...", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]], "jumps": [[0, 1], [1, 2], [2, 3]]}],
+    ["You are on 5. Step 1 more to 6.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"], [5, "you"]], "jumps": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]}]
+   ],
+   "see": [
+    ["Look at the number line. Put your finger on 0.", {"k": "own", "marks": [["dot", 34.0, 22, "o"]]}],
+    ["Touch each mark. Say 0, 1, 2, 3 ...", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"]]}],
+    ["Keep going: 4, 5. What comes next?", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"]]}],
+    ["So find 6 on the line. Circle it.", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"], ["dot", 389.2, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"], ["dot", 389.2, 22, "o"], ["path", "M386.2,4 h6 a16,16 0 0 1 16,16 v54 a16,16 0 0 1 -16,16 h-6 a16,16 0 0 1 -16,-16 v-54 a16,16 0 0 1 16,-16 Z", "b"]]}
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: how many jumps from 8 to 5.",
+  "steps": [
+   "Start at 8. Do not count 8.",
+   "Jump to 7. Count 1.",
+   "Jump to 6. Count 2.",
+   "So jump to 5 and count 3. From 8 to 5 is 3 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "3 jumps."
+  ],
+  "answer": "From 8 to 5 is 3 jumps.",
+  "pic": {
+   "fp": "1ljaijx",
+   "make": [
+    ["Stand on 8. You will stop at 5.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [5]}],
+    ["Jump back 1. Count 1 when you land.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [5], "jumps": [[8, 7, "1"]]}],
+    ["Keep jumping to 5. How many jumps?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [5], "jumps": [[8, 7, "1"], [7, 6, "2"]]}]
+   ],
+   "see": [
+    ["Point to 8, the start. Point to 5, the end.", {"k": "own", "crop": [-6, -22, 672, 176]}],
+    ["8 is the start. Do not count it. Follow 1 jump. Where do you land?", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"]]}],
+    ["You land on 7. Count 1. Follow the next jump.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["t", 478.0, 16, "1", "g", 28]]}],
+    ["You land on 6. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28]]}],
+    ["So count all the jumps. Write how many.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28], ["t", 359.6, 10, "?", "b", 28]]}]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "fill": ["3"]
+ },
+ "wedo-0": {
+  "goal": "We find: the number 8 on the line.",
+  "steps": [
+   "0, 1, 2, 3, 4, 5 are counted.",
+   "Put your finger on 5.",
+   "Count on: 6, 7, 8.",
+   "So circle 8."
+  ],
+  "why": "We count on from 5 to 8.",
+  "say": [
+   "Count on from 5.",
+   "Circle 8."
+  ],
+  "answer": "Circle 8.",
+  "pic": {
+   "fp": "1cqucm",
+   "make": [
+    ["Stand on 0. Step and say 1, 2, 3, 4, 5.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]], "jumps": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]}],
+    ["You are on 5. Keep going. Say 6 ...", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[5, "you"]], "jumps": [[5, 6]]}],
+    ["You are on 7. Step 1 more to 8.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[5, ""], [7, "you"]], "jumps": [[5, 6], [6, 7]]}]
+   ],
+   "see": [
+    ["Look at the red dots. Say 0, 1, 2, 3, 4, 5.", {"k": "own"}],
+    ["Put your finger on 5. What comes next?", {"k": "own", "marks": [["path", "M311,4 h38 v86 h-38 Z", "b"]]}],
+    ["Count on: 6, 7 ...", {"k": "own", "marks": [["path", "M311,4 h38 v86 h-38 Z", "b"], ["dot", 389.2, 22, "o"], ["dot", 448.4, 22, "o"]]}],
+    ["So find 8 on the line. Circle it.", {"k": "own", "marks": [["dot", 389.2, 22, "o"], ["dot", 448.4, 22, "o"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["path", "M311,4 h38 v86 h-38 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M311,4 h38 v86 h-38 Z", "b"], ["dot", 389.2, 22, "o"], ["dot", 448.4, 22, "o"], ["dot", 507.6, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 389.2, 22, "o"], ["dot", 448.4, 22, "o"], ["dot", 507.6, 22, "o"], ["path", "M504.6,4 h6 a16,16 0 0 1 16,16 v54 a16,16 0 0 1 -16,16 h-6 a16,16 0 0 1 -16,-16 v-54 a16,16 0 0 1 16,-16 Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: does the arrow point to 5?",
+  "steps": [
+   "Start at 0.",
+   "Count the marks: 1, 2.",
+   "Count on: 3, 4. The arrow is next.",
+   "So the arrow points to 5. Circle True."
+  ],
+  "why": "The arrow is 5 marks from 0.",
+  "say": [
+   "I count the marks.",
+   "Circle True."
+  ],
+  "answer": "True. The arrow is 5 marks from 0.",
+  "pic": {
+   "fp": "xnu2ts",
+   "make": [
+    ["Stand on 0. Find the arrow.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "pts": [[5, "arrow"]]}],
+    ["Step on each mark. Say 1, 2 ...", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "pts": [[5, "arrow"]], "jumps": [[0, 1, "1"], [1, 2, "2"]]}],
+    ["Step to the arrow. What number do you say?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "pts": [[5, "arrow"]], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"]], "ask": [5]}]
+   ],
+   "see": [
+    ["Point to 0. Point to the red arrow.", {"k": "own", "crop": [-6, -22, 672, 176]}],
+    ["Start at 0. Count the marks: 1, 2 ...", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28]]}],
+    ["Count on: 3, 4. The arrow is next.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28], ["t", 211.6, 120, "3", "g", 28], ["t", 270.8, 120, "4", "g", 28], ["t", 330.0, 120, "?", "b", 30]]}],
+    ["So does the arrow point to 5? Circle True or False.", [{"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28], ["t", 211.6, 120, "3", "g", 28], ["t", 270.8, 120, "4", "g", 28], ["t", 330.0, 120, "?", "b", 30]], "h": 160}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "fill": ["5"]
+ },
+ "youdo-0": {
+  "goal": "We find: the number 2 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2.",
+   "So circle 2."
+  ],
+  "why": "2 is 2 marks from 0.",
+  "say": [
+   "2 is 2 marks from 0.",
+   "Circle 2."
+  ],
+  "answer": "Circle 2.",
+  "pic": {
+   "fp": "171d8fg",
+   "make": [
+    ["Stand on 0. This is the start.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]]}],
+    ["Take 1 step. Say 1.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]], "jumps": [[0, 1]]}],
+    ["Take 1 more step. Stop at 2.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"], [1, "you"]], "jumps": [[0, 1]]}]
+   ],
+   "see": [
+    ["Look at the number line. Put your finger on 0.", {"k": "own", "marks": [["dot", 34.0, 22, "o"]]}],
+    ["Touch each mark. Say 0, 1 ...", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"]]}],
+    ["So find 2 on the line. Circle it.", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["path", "M149.4,4 h6 a16,16 0 0 1 16,16 v54 a16,16 0 0 1 -16,16 h-6 a16,16 0 0 1 -16,-16 v-54 a16,16 0 0 1 16,-16 Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the number 7 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6, 7.",
+   "So circle 7."
+  ],
+  "why": "7 is 7 marks from 0.",
+  "say": [
+   "7 is 7 marks from 0.",
+   "Circle 7."
+  ],
+  "answer": "Circle 7.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "pts": [[0, "start", "r"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [7]}]
+ },
+ "youdo-1": {
+  "goal": "We find: the number 4 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4.",
+   "So circle 4."
+  ],
+  "why": "4 is 4 marks from 0.",
+  "say": [
+   "4 is 4 marks from 0.",
+   "Circle 4."
+  ],
+  "answer": "Circle 4.",
+  "pic": {
+   "fp": "171d8fi",
+   "make": [
+    ["Stand on 0. This is the start.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]]}],
+    ["Step on each mark. Say 1, 2 ...", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]], "jumps": [[0, 1], [1, 2]]}],
+    ["You are on 3. Step 1 more to 4.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"], [3, "you"]], "jumps": [[0, 1], [1, 2], [2, 3]]}]
+   ],
+   "see": [
+    ["Look at the number line. Put your finger on 0.", {"k": "own", "marks": [["dot", 34.0, 22, "o"]]}],
+    ["Touch each mark. Say 0, 1, 2, 3 ...", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"]]}],
+    ["So find 4 on the line. Circle it.", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["path", "M267.8,4 h6 a16,16 0 0 1 16,16 v54 a16,16 0 0 1 -16,16 h-6 a16,16 0 0 1 -16,-16 v-54 a16,16 0 0 1 16,-16 Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the number 9 on the line.",
+  "steps": [
+   "Put your finger on 0.",
+   "Touch each mark: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "So circle 9."
+  ],
+  "why": "9 is 9 marks from 0.",
+  "say": [
+   "9 is 9 marks from 0.",
+   "Circle 9."
+  ],
+  "answer": "Circle 9.",
+  "pic": {
+   "fp": "171d8fn",
+   "make": [
+    ["Stand on 0. This is the start.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]]}],
+    ["Step on each mark. Say 1, 2, 3, 4, 5 ...", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"]], "jumps": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]]}],
+    ["You are on 8. Step 1 more to 9.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[0, "start"], [8, "you"]], "jumps": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8]]}]
+   ],
+   "see": [
+    ["Look at the number line. Put your finger on 0.", {"k": "own", "marks": [["dot", 34.0, 22, "o"]]}],
+    ["Touch each mark. Say 0, 1, 2, 3, 4, 5 ...", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"]]}],
+    ["Keep going: 6, 7, 8. What comes next?", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"], ["dot", 389.2, 22, "o"], ["dot", 448.4, 22, "o"], ["dot", 507.6, 22, "o"]]}],
+    ["So find 9 on the line. Circle it.", {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"], ["dot", 389.2, 22, "o"], ["dot", 448.4, 22, "o"], ["dot", 507.6, 22, "o"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"], ["dot", 389.2, 22, "o"], ["dot", 448.4, 22, "o"], ["dot", 507.6, 22, "o"], ["dot", 566.8, 22, "o"]]},
+    {"k": "own", "marks": [["dot", 34.0, 22, "o"], ["dot", 93.2, 22, "o"], ["dot", 152.4, 22, "o"], ["dot", 211.6, 22, "o"], ["dot", 270.8, 22, "o"], ["dot", 330.0, 22, "o"], ["dot", 389.2, 22, "o"], ["dot", 448.4, 22, "o"], ["dot", 507.6, 22, "o"], ["dot", 566.8, 22, "o"], ["path", "M563.8,4 h6 a16,16 0 0 1 16,16 v54 a16,16 0 0 1 -16,16 h-6 a16,16 0 0 1 -16,-16 v-54 a16,16 0 0 1 16,-16 Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a number greater than 8.",
+  "steps": [
+   "Find 8 on the line.",
+   "Numbers get greater to the right.",
+   "Look at the numbers to the right of 8.",
+   "So circle 9 or 10."
+  ],
+  "why": "Numbers get greater along the line.",
+  "say": [
+   "Greater is to the right.",
+   "9 is greater than 8.",
+   "10 is greater than 8."
+  ],
+  "answer": "Circle 9 or 10.",
+  "note": "9 and 10 are both right.",
+  "pic": {
+   "fp": "1d9ormq",
+   "make": [
+    ["Put a counter on 8.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8]]}],
+    ["Step from 5 to 6 to 7. Each number is 1 more.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8]], "jumps": [[5, 6, "+1"], [6, 7, "+1"]]}],
+    ["Go the same way past 8. Where can you land?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8]], "ask": [9, 10], "jumps": [[5, 6, "+1"], [6, 7, "+1"]]}]
+   ],
+   "see": [
+    ["Look at the number line. Find 8.", {"k": "own", "crop": [-6, -64, 672, 164], "marks": [["path", "M485.6,2 h44 v88 h-44 Z", "b"]]}],
+    ["Which way do the numbers get greater?", {"k": "own", "crop": [-6, -64, 672, 164], "marks": [["path", "M485.6,2 h44 v88 h-44 Z", "b"], ["arrow", 477.6, -14, 330.0, -14, "g"], ["t", 403.8, -42, "?", "g", 22], ["arrow", 537.6, -14, 626.0, -14, "g"], ["t", 581.8, -42, "?", "g", 22]]}],
+    ["They get greater to the right.", {"k": "own", "crop": [-6, -64, 672, 164], "marks": [["path", "M485.6,2 h44 v88 h-44 Z", "b"], ["arrow", 34.0, -14, 626.0, -14, "g"], ["t", 330.0, -32, "greater", "g", 22]]}],
+    ["So circle a number to the right of 8.", {"k": "own", "crop": [-6, -64, 672, 164], "marks": [["path", "M485.6,2 h44 v88 h-44 Z", "b"], ["arrow", 537.6, -14, 626.0, -14, "g"], ["t", 581.8, -32, "greater", "g", 22]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many jumps from 1 to 5.",
+  "steps": [
+   "Start at 1. Do not count 1.",
+   "Jump to 2. Count 1.",
+   "Jump to 3. Count 2.",
+   "Jump to 4. Count 3.",
+   "So jump to 5 and count 4. From 1 to 5 is 4 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "4 jumps."
+  ],
+  "answer": "From 1 to 5 is 4 jumps.",
+  "pic": {
+   "fp": "18dsjoi",
+   "make": [
+    ["Stand on 1. You will stop at 5.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[1, "start"]], "ring": [5]}],
+    ["Jump 1. Count 1 when you land.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[1, "start"]], "ring": [5], "jumps": [[1, 2, "1"]]}],
+    ["Keep jumping to 5. How many jumps?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[1, "start"]], "ring": [5], "jumps": [[1, 2, "1"], [2, 3, "2"]]}]
+   ],
+   "see": [
+    ["Point to 1, the start. Point to 5, the end.", {"k": "own", "crop": [-6, -22, 672, 176]}],
+    ["1 is the start. Do not count it. Follow 1 jump. Where do you land?", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M93.2,68 Q122.80000000000001,12 152.4,68", "g"]]}],
+    ["You land on 2. Count 1. Follow the next jump.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M93.2,68 Q122.80000000000001,12 152.4,68", "g"], ["t", 122.80000000000001, 16, "1", "g", 28]]}],
+    ["You land on 3. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M93.2,68 Q122.80000000000001,12 152.4,68", "g"], ["path", "M152.4,68 Q182.0,12 211.6,68", "g"], ["t", 122.80000000000001, 16, "1", "g", 28], ["t", 182.0, 16, "2", "g", 28]]}],
+    ["So count all the jumps. Write how many.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M93.2,68 Q122.80000000000001,12 152.4,68", "g"], ["path", "M152.4,68 Q182.0,12 211.6,68", "g"], ["t", 122.80000000000001, 16, "1", "g", 28], ["t", 182.0, 16, "2", "g", 28], ["t", 241.2, 10, "?", "b", 28], ["t", 300.4, 10, "?", "b", 28]]}]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  "fill": ["3", "4"]
+ },
+ "youdo-7": {
+  "goal": "We find: the greatest number of 4, 9 and 6.",
+  "steps": [
+   "Find 4, 9 and 6 on the line.",
+   "Greater numbers are more to the right.",
+   "6 is more to the right than 4.",
+   "So 9 is the greatest. Circle 9."
+  ],
+  "why": "The number furthest to the right is the greatest.",
+  "say": [
+   "Greater is to the right.",
+   "9 is furthest to the right.",
+   "9 is the greatest."
+  ],
+  "answer": "9 is the greatest.",
+  "pic": {
+   "fp": "1s3pdbs",
+   "make": [
+    ["Put counters on 4, 9 and 6.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4], [9], [6]]}],
+    ["Walk from 0. Which counter do you meet first?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4], [9], [6]], "jumps": [[0, 4, "walk"]]}],
+    ["You meet 4, then 6. Which do you meet last?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[4], [9], [6]], "jumps": [[0, 4, "walk"], [4, 6, "walk"]]}]
+   ],
+   "see": [
+    ["Find 4, 9 and 6 on the line.", {"k": "own", "crop": [-6, -64, 672, 164], "marks": [["path", "M249.8,46 h42 v46 h-42 Z", "b"], ["path", "M545.8,46 h42 v46 h-42 Z", "b"], ["path", "M368.2,46 h42 v46 h-42 Z", "b"]]}],
+    ["Look at 4 and 6. Which is more to the right?", {"k": "own", "crop": [-6, -64, 672, 164], "marks": [["path", "M249.8,46 h42 v46 h-42 Z", "b"], ["path", "M368.2,46 h42 v46 h-42 Z", "b"], ["arrow", 34.0, -14, 626.0, -14, "g"], ["t", 330.0, -32, "greater", "g", 22]]}],
+    ["6 is more to the right. 6 is greater than 4.", {"k": "own", "crop": [-6, -64, 672, 164], "marks": [["path", "M368.2,46 h42 v46 h-42 Z", "g"], ["arrow", 270.8, -14, 389.2, -14, "g"], ["t", 330.0, -32, "greater", "g", 22]]}],
+    ["Now look at 6 and 9. Which is more to the right?", {"k": "own", "crop": [-6, -64, 672, 164], "marks": [["path", "M368.2,46 h42 v46 h-42 Z", "b"], ["path", "M545.8,46 h42 v46 h-42 Z", "b"], ["arrow", 34.0, -14, 626.0, -14, "g"], ["t", 330.0, -32, "greater", "g", 22]]}],
+    ["So circle the greatest number.", [{"k": "own", "crop": [-6, -64, 672, 164], "h": 150, "marks": [["path", "M249.8,46 h42 v46 h-42 Z", "b"], ["path", "M545.8,46 h42 v46 h-42 Z", "b"], ["path", "M368.2,46 h42 v46 h-42 Z", "b"]]}, {"k": "cards", "items": ["4", "9", "6"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is it 6 jumps from 8 to 2?",
+  "steps": [
+   "Start at 8. Do not count 8.",
+   "Jump to 7. Count 1.",
+   "Jump to 6. Count 2.",
+   "Jump to 5. Count 3.",
+   "Jump to 4, then to 3. Count 4, 5.",
+   "So jump to 2 and count 6. It is 6 jumps. Circle True."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "6 jumps.",
+   "Circle True."
+  ],
+  "answer": "True. From 8 to 2 is 6 jumps.",
+  "pic": {
+   "fp": "13qzt8v",
+   "make": [
+    ["Stand on 8. You will stop at 2.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [2]}],
+    ["Jump back 1. Count 1 when you land.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [2], "jumps": [[8, 7, "1"]]}],
+    ["Keep jumping to 2. How many jumps?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [2], "jumps": [[8, 7, "1"], [7, 6, "2"]]}]
+   ],
+   "see": [
+    ["Point to 8, the start. Point to 2, the end.", {"k": "own", "crop": [-6, -22, 672, 176]}],
+    ["8 is the start. Do not count it. Follow 1 jump. Where do you land?", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"]]}],
+    ["You land on 7. Count 1. Follow the next jump.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["t", 478.0, 16, "1", "g", 28]]}],
+    ["You land on 6. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28]]}],
+    ["You land on 5. Count 3. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["path", "M389.2,68 Q359.6,12 330.0,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28], ["t", 359.6, 16, "3", "g", 28]]}],
+    ["So count all the jumps. Is it 6? Circle True or False.", [{"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["path", "M389.2,68 Q359.6,12 330.0,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28], ["t", 359.6, 16, "3", "g", 28], ["t", 300.4, 10, "?", "b", 28], ["t", 241.2, 10, "?", "b", 28], ["t", 182.0, 10, "?", "b", 28]], "h": 160}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    5
+   ]
+  },
+  "fill": ["4", "5", "6"]
+ },
+ "exit-1": {
+  "goal": "We find: how many jumps from 3 to 6.",
+  "steps": [
+   "Start at 3. Do not count 3.",
+   "Jump to 4. Count 1.",
+   "Jump to 5. Count 2.",
+   "So jump to 6 and count 3. From 3 to 6 is 3 jumps."
+  ],
+  "why": "We count each landing, not the start.",
+  "say": [
+   "I count when I land.",
+   "3 jumps."
+  ],
+  "answer": "From 3 to 6 is 3 jumps.",
+  "pic": {
+   "fp": "12n2rkg",
+   "make": [
+    ["Stand on 3. You will stop at 6.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[3, "start"]], "ring": [6]}],
+    ["Jump 1. Count 1 when you land.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[3, "start"]], "ring": [6], "jumps": [[3, 4, "1"]]}],
+    ["Keep jumping to 6. How many jumps?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[3, "start"]], "ring": [6], "jumps": [[3, 4, "1"], [4, 5, "2"]]}]
+   ],
+   "see": [
+    ["Point to 3, the start. Point to 6, the end.", {"k": "own", "crop": [-6, -22, 672, 176]}],
+    ["3 is the start. Do not count it. Follow 1 jump. Where do you land?", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M211.6,68 Q241.2,12 270.8,68", "g"]]}],
+    ["You land on 4. Count 1. Follow the next jump.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M211.6,68 Q241.2,12 270.8,68", "g"], ["t", 241.2, 16, "1", "g", 28]]}],
+    ["You land on 5. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M211.6,68 Q241.2,12 270.8,68", "g"], ["path", "M270.8,68 Q300.4,12 330.0,68", "g"], ["t", 241.2, 16, "1", "g", 28], ["t", 300.4, 16, "2", "g", 28]]}],
+    ["So count all the jumps. Write how many.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M211.6,68 Q241.2,12 270.8,68", "g"], ["path", "M270.8,68 Q300.4,12 330.0,68", "g"], ["t", 241.2, 16, "1", "g", 28], ["t", 300.4, 16, "2", "g", 28], ["t", 359.6, 10, "?", "b", 28]]}]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "fill": ["3"]
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "pre-0": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Say 0, 1, 2.",
+   "Each number is 1 more.",
+   "The missing number is 1 more than 2.",
+   "So write 3."
+  ],
+  "why": "The numbers go up by 1 each time.",
+  "say": [
+   "0, 1, 2 ...",
+   "1 more than 2.",
+   "The missing number is 3."
+  ],
+  "answer": "The missing number is 3.",
+  "pic": {
+   "fp": "yjaitt",
+   "see": [
+    ["Point to 0, 1, 2. Say them.", {"k": "own", "crop": [-6, -52, 370, 134], "marks": [["path", "M4,4 h210 v66 h-210 Z", "b"]]}],
+    ["Each number is 1 more. What comes after 2?", {"k": "own", "crop": [-6, -52, 370, 134], "marks": [["path", "M42,2 Q74.0,-38 106,2 M106,2 l-11,-4 M106,2 l0,-12", "g"], ["t", 74.0, -32, "1 more", "g", 18], ["path", "M112,2 Q144.0,-38 176,2 M176,2 l-11,-4 M176,2 l0,-12", "g"], ["t", 144.0, -32, "1 more", "g", 18], ["path", "M182,2 Q214.0,-38 246,2 M246,2 l-11,-4 M246,2 l0,-12", "g"], ["t", 214.0, -32, "1 more", "g", 18], ["t", 249, 37, "?", "b", 34]]}],
+    ["So write the number after 2.", {"k": "own", "crop": [-6, -52, 370, 134], "marks": [["path", "M214,4 h70 v66 h-70 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-6, -52, 370, 134], "marks": [["path", "M4,4 h210 v66 h-210 Z", "b"]]},
+    {"k": "own", "crop": [-6, -52, 370, 134], "marks": [["path", "M42,2 Q74.0,-38 106,2 M106,2 l-11,-4 M106,2 l0,-12", "g"], ["t", 74.0, -32, "1 more", "g", 28], ["path", "M112,2 Q144.0,-38 176,2 M176,2 l-11,-4 M176,2 l0,-12", "g"], ["t", 144.0, -32, "1 more", "g", 28], ["path", "M182,2 Q214.0,-38 246,2 M246,2 l-11,-4 M246,2 l0,-12", "g"], ["t", 214.0, -32, "1 more", "g", 28], ["t", 249, 37, "?", "b", 34]]},
+    {"k": "own", "crop": [-6, -52, 370, 134], "marks": [["path", "M42,2 Q74.0,-38 106,2 M106,2 l-11,-4 M106,2 l0,-12", "g"], ["t", 74.0, -32, "1 more", "g", 28], ["path", "M112,2 Q144.0,-38 176,2 M176,2 l-11,-4 M176,2 l0,-12", "g"], ["t", 144.0, -32, "1 more", "g", 28], ["path", "M182,2 Q214.0,-38 246,2 M246,2 l-11,-4 M246,2 l0,-12", "g"], ["t", 214.0, -32, "1 more", "g", 28], ["t", 249, 37, "?", "b", 34]]},
+    {"k": "own", "crop": [-6, -52, 370, 134], "marks": [["path", "M42,2 Q74.0,-38 106,2 M106,2 l-11,-4 M106,2 l0,-12", "g"], ["t", 74.0, -32, "1 more", "g", 28], ["path", "M112,2 Q144.0,-38 176,2 M176,2 l-11,-4 M176,2 l0,-12", "g"], ["t", 144.0, -32, "1 more", "g", 28], ["path", "M182,2 Q214.0,-38 246,2 M246,2 l-11,-4 M246,2 l0,-12", "g"], ["t", 214.0, -32, "1 more", "g", 28], ["t", 249, 37, "3", "b", 58]]}
+   ]
+  }
+ }
+}

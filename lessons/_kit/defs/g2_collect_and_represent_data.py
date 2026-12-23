@@ -24,7 +24,7 @@ def tchart(rows, tw=250, nw=120, cw=170, total=True):
 
 WARM4 = [
     calc("8 + 7 =", "15", "Addition facts", "fluency"),
-    Wm(wq("How many more chose red than blue?", pic_graph(["Red", "Blue"], [6, 4], per=6)) + big("{B} more"), "2", "Compare the rows.", "Picture graphs", "last week"),
+    Wm(wq("How many more chose red than blue?", pic_graph(["Red", "Blue"], [6, 4], per=6)) + big("{B} more"), "2", "How many more chose red than blue?", "Picture graphs", "last week"),
     calc("50 dh + 25 dh =", "75 dh", "Money", "last month"),
     calc("46 + 27 =", "73", "Add 2-digit numbers", "last term"),
 ]
@@ -40,7 +40,7 @@ L = dict(
     prereq=[
         dict(q=wq("Count the tally marks.", tally(11, h=60, step=16, gx=26)) + big("{B}"), a="11", slide="How many tally marks?"),
         dict(q=big("Count in 5s.") + fr("5, 10, {B}, {B}"), a="15, 20", slide="5, 10, ___, ___"),
-        dict(q=wq("How many chose blue?", pic_graph(["Red", "Blue"], [4, 6], per=7)) + big("{B}"), a="6", slide="Read the picture graph."),
+        dict(q=wq("How many chose blue?", pic_graph(["Red", "Blue"], [4, 6], per=7)) + big("{B}"), a="6", slide="How many chose blue?"),
     ],
     intro=dict(
         vocab=[("tally chart", "1 mark for each answer, in groups of 5"), ("data", "the facts we collect"), ("key", "what 1 picture means")],

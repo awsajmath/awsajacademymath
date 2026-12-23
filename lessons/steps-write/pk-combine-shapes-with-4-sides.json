@@ -1,0 +1,186 @@
+{
+ "exit-0": {
+  "goal": "We find: the shape we make when we fold the square.",
+  "steps": [
+   "Fold the square so the edges meet.",
+   "Look at the folded shape. Count the sides: 4.",
+   "Find the long and short sides: 2 long, 2 short.",
+   "So it is a rectangle. Circle the rectangle."
+  ],
+  "why": "The fold cuts 2 sides in half, so the shape has 2 long and 2 short sides: a rectangle.",
+  "say": [
+   "Fold the square.",
+   "2 long, 2 short.",
+   "It makes a rectangle."
+  ],
+  "answer": "Folding the square makes a rectangle.",
+  "note": "The answer key is empty; the answer here is taken from the guide (a rectangle)."
+ },
+ "ido-0": {
+  "goal": "We find: what shape 2 rectangles make when we join them.",
+  "steps": [
+   "Hold the 2 rectangles.",
+   "Push the long sides together. No gap, no overlap.",
+   "Trace around the outside. Count the sides: 4.",
+   "Check: all 4 sides are the same length.",
+   "So the shapes make a square."
+  ],
+  "why": "The new shape has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "Join 2 rectangles.",
+   "4 sides, all the same.",
+   "The shapes make a square."
+  ],
+  "answer": "The shapes make a square."
+ },
+ "ido-1": {
+  "goal": "We find: what shape we see when we fold the square.",
+  "steps": [
+   "Fold the square so the edges meet.",
+   "Count the sides of the folded shape: 4.",
+   "Find the long and short sides: 2 long, 2 short.",
+   "So I can fold this shape to make a rectangle."
+  ],
+  "why": "The fold cuts 2 sides in half, so the shape has 2 long and 2 short sides: a rectangle.",
+  "say": [
+   "Fold the square.",
+   "2 long, 2 short.",
+   "It makes a rectangle."
+  ],
+  "answer": "I can fold this shape to make a rectangle."
+ },
+ "wedo-0": {
+  "goal": "We find: what shape 2 squares make when we join them.",
+  "steps": [
+   "Push 2 sides of the squares together. No gap.",
+   "Trace around the outside of the new shape.",
+   "Count the sides: 4.",
+   "Find 2 long sides and 2 short sides.",
+   "So the shapes make a rectangle."
+  ],
+  "why": "Together the squares make 1 shape with 2 long sides and 2 short sides, so it is a rectangle.",
+  "say": [
+   "Join 2 squares.",
+   "2 long, 2 short.",
+   "The shapes make a rectangle."
+  ],
+  "answer": "The shapes make a rectangle."
+ },
+ "wedo-1": {
+  "goal": "We find: what shape we see when we fold the rectangle.",
+  "steps": [
+   "Fold the rectangle on the dashed line.",
+   "Check that the 2 halves match.",
+   "Count the sides: 4.",
+   "Check: all 4 sides are the same length.",
+   "So I can fold this shape to make a square."
+  ],
+  "why": "After the fold, all 4 sides are the same length, so it is a square.",
+  "say": [
+   "Fold the rectangle.",
+   "4 sides, all the same.",
+   "It makes a square."
+  ],
+  "answer": "I can fold this rectangle to make a square."
+ },
+ "wedo-2": {
+  "goal": "We find: how many small shapes we make when we fold the square 2 times.",
+  "steps": [
+   "Fold the square in half.",
+   "Fold it in half again.",
+   "Open it. Trace the fold lines.",
+   "Touch each small square and count: 1, 2, 3, 4.",
+   "So there are 4 small squares inside."
+  ],
+  "why": "1 fold down and 1 fold across cut the big square into 4 small squares.",
+  "say": [
+   "Fold 2 times.",
+   "Shapes inside.",
+   "4 small squares."
+  ],
+  "answer": "There are 4 small squares inside the big square."
+ },
+ "wedo-3": {
+  "goal": "We find: shapes that fill the big square with no gaps.",
+  "steps": [
+   "Put a rectangle along one side of the big square.",
+   "Put a small square next to it, edge to edge.",
+   "Put another small square in the gap.",
+   "Check: no gaps and no shapes on top.",
+   "So 1 rectangle and 2 squares fill the big square."
+  ],
+  "why": "The sides match, so 1 rectangle and 2 squares fit with no gaps and no overlaps.",
+  "say": [
+   "Sides match.",
+   "No gaps.",
+   "1 rectangle and 2 squares."
+  ],
+  "answer": "For example, 1 rectangle and 2 squares fill the big square with no gaps."
+ },
+ "youdo-0": {
+  "goal": "We find: the shape the 2 rectangles make.",
+  "steps": [
+   "Look at the 2 rectangles.",
+   "Push the long sides together in your head.",
+   "Count the sides of the new shape: 4, all the same.",
+   "So they make a square. Circle the square."
+  ],
+  "why": "Joined, the 2 rectangles make 1 shape with 4 sides, all the same length: a square.",
+  "say": [
+   "Join 2 rectangles.",
+   "4 sides, all the same.",
+   "The shapes make a square."
+  ],
+  "answer": "The 2 rectangles make a square."
+ },
+ "youdo-1": {
+  "goal": "We find: the shape we make when we fold the square.",
+  "steps": [
+   "Look at the fold line: it goes across.",
+   "Fold a paper square the same way.",
+   "Count the sides: 2 long, 2 short.",
+   "So it makes a rectangle. Circle the rectangle in the middle."
+  ],
+  "why": "The fold cuts 2 sides in half, so the shape has 2 long and 2 short sides: a rectangle.",
+  "say": [
+   "Fold the square.",
+   "2 long, 2 short.",
+   "It makes a rectangle."
+  ],
+  "answer": "Folding the square makes the rectangle in the middle."
+ },
+ "youdo-2": {
+  "goal": "We find: the shape 2 squares make.",
+  "steps": [
+   "Look at the 2 squares.",
+   "Push them together in your head.",
+   "The new shape is long: 2 long sides, 2 short sides.",
+   "So they make a rectangle. Circle the rectangle in the middle."
+  ],
+  "why": "Joined, the 2 squares make a long shape with 2 long and 2 short sides: a rectangle.",
+  "say": [
+   "Join 2 squares.",
+   "2 long, 2 short.",
+   "The shapes make a rectangle."
+  ],
+  "answer": "2 squares make the rectangle in the middle."
+ },
+ "youdo-3": {
+  "goal": "We find: lines that make 4 small squares.",
+  "steps": [
+   "Draw 1 line down the middle, top to bottom.",
+   "Draw 1 line across the middle, side to side.",
+   "Count the small squares: 1, 2, 3, 4.",
+   "So 2 lines, 1 down and 1 across, make 4 small squares."
+  ],
+  "why": "Each line goes all the way across, so the big square has 4 small squares inside.",
+  "say": [
+   "Lines make",
+   "small squares inside.",
+   "1 line down, 1 line across.",
+   "4 small squares."
+  ],
+  "answer": "2 lines make 4 small squares.",
+  "keep": [{"k": "own", "marks": [["line", 94, 4, 94, 184, "r"]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"], ["t", 49, 49, "1", "k", 30], ["t", 139, 49, "2", "k", 30], ["t", 49, 139, "3", "k", 30], ["t", 139, 139, "4", "k", 30]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"], ["t", 49, 49, "1", "k", 30], ["t", 139, 49, "2", "k", 30], ["t", 49, 139, "3", "k", 30], ["t", 139, 139, "4", "k", 30]]}]
+ }
+}

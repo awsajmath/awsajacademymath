@@ -1,0 +1,583 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 fifths as a decimal.",
+  "steps": [
+   "2/5 is 2 fifths.",
+   "Make the denominator 10: 5 × 2 = 10.",
+   "Multiply the top by 2 too.",
+   "So 2 fifths = 4/10 = 0.4."
+  ],
+  "why": "A fifth is 2 tenths, so 2 fifths is 4 tenths.",
+  "say": [
+   "1 fifth is 2 tenths.",
+   "2 fifths is 0.4."
+  ],
+  "answer": "2 fifths = 0.4."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 6 × 4.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 6 × 4 = 24. The area is 24 square cm."
+  ],
+  "why": "4 rows of 6 squares is 6 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
+  ],
+  "answer": "The area is 24 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = 24", "Area = 24 square cm"], "size": 32}]]
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "pre-1": {
+  "goal": "We find: 24 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 24: 4, 8, 12, 16, 20, 24.",
+   "Count the jumps: 6.",
+   "So 24 ÷ 4 = 6."
+  ],
+  "why": "6 × 4 = 24.",
+  "say": [
+   "How many 4s in 24?",
+   "4, 8, 12, 16, 20, 24.",
+   "24 ÷ 4 = 6."
+  ],
+  "answer": "24 ÷ 4 = 6."
+ },
+ "ido-0": {
+  "goal": "We find: the sides of the rectangle enlarged by scale factor 3.",
+  "steps": [
+   "Count each side: 2 squares and 1 square.",
+   "Multiply every side by 3.",
+   "2 × 3 = 6. 1 × 3 = 3.",
+   "So the new sides are 6 squares and 3 squares."
+  ],
+  "why": "Every side grows 3 times, so the shape stays a rectangle.",
+  "say": [
+   "Scale factor 3.",
+   "2 × 3 = 6 squares.",
+   "1 × 3 = 3 squares."
+  ],
+  "answer": "6 squares. 3 squares."
+ },
+ "warm-3": {
+  "goal": "We find: 324 × 6 = .",
+  "steps": [
+   "Write 324 with 6 under the ones.",
+   "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",
+   "Tens: 2 × 6 = 12. 12 + 2 = 14. Write 4, exchange 1.",
+   "Hundreds: 3 × 6 = 18. 18 + 1 = 19.",
+   "So 324 × 6 = 1,944."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "324 × 6 = 1,944."
+  ],
+  "answer": "324 × 6 = 1,944."
+ },
+ "exit-0": {
+  "goal": "We find: the new sides.",
+  "steps": [
+   "The original is 5 cm by 3 cm. Scale factor 4.",
+   "Table: original and new. Write × 4 on the arrow.",
+   "Multiply each side by 4.",
+   "So the new sides are 5 × 4 = 20 cm by 3 × 4 = 12 cm."
+  ],
+  "why": "Scale factor 4: every side is 4 times as long.",
+  "say": [
+   "Scale factor 4.",
+   "Every side × 4.",
+   "20 cm by 12 cm."
+  ],
+  "answer": "20 cm by 12 cm",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "b", "sides": ["5 cm", "3 cm", "", ""], "t": "original"}, {"p": [[0, 0], [20, 0], [20, 12], [0, 12]], "c": "g", "sides": ["?", "?", "", ""], "t": "new"}]}, {"k": "tab", "head": ["", "original", "new"], "rows": [["length", "5 cm", "?"], ["width", "3 cm", "?"]], "first": true, "top": [[1, 2, "× 4"]]}, [{"k": "tab", "head": ["", "original", "new"], "rows": [["length", "5 cm", "?"], ["width", "3 cm", "?"]], "first": true, "top": [[1, 2, "× 4"]]}, {"k": "eq", "rows": ["5 × 4 = ?", "3 × 4 = ?"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "b", "sides": ["5 cm", "3 cm", "", ""], "t": "original"}, {"p": [[0, 0], [20, 0], [20, 12], [0, 12]], "c": "g", "sides": ["20 cm", "12 cm", "", ""], "t": "new"}]}, {"k": "gk", "p": [["eq", "5 × 4 = {b:20} cm", 32], ["eq", "3 × 4 = {b:12} cm", 32]]}]]
+ },
+ "ido-2": {
+  "goal": "We find: the sides of the new rectangle.",
+  "steps": [
+   "The original is 6 cm by 5 cm. Scale factor 4.",
+   "Table: original and new. Write × 4 on the arrow.",
+   "Multiply each side by 4.",
+   "So the new sides are 6 × 4 = 24 cm and 5 × 4 = 20 cm."
+  ],
+  "why": "Scale factor 4: every side is 4 times as long.",
+  "say": [
+   "Scale factor 4.",
+   "Every side × 4.",
+   "24 cm and 20 cm."
+  ],
+  "answer": "24 cm; 20 cm"
+ },
+ "youdo-1": {
+  "goal": "We find: the sides of the new rectangle.",
+  "steps": [
+   "The original is 7 cm by 2 cm. Scale factor 3.",
+   "Table: original and new. Write × 3 on the arrow.",
+   "Multiply each side by 3.",
+   "So the new sides are 7 × 3 = 21 cm and 2 × 3 = 6 cm."
+  ],
+  "why": "Scale factor 3: every side is 3 times as long.",
+  "say": [
+   "Scale factor 3.",
+   "Every side × 3.",
+   "21 cm and 6 cm."
+  ],
+  "answer": "21 cm; 6 cm"
+ },
+ "youdo-6": {
+  "goal": "We find: the sides of the original rectangle.",
+  "steps": [
+   "The new rectangle is 30 cm by 15 cm. Scale factor 5.",
+   "Go back from new to original: write ÷ 5 on the arrow.",
+   "Divide each side by 5.",
+   "So the original is 30 ÷ 5 = 6 cm by 15 ÷ 5 = 3 cm."
+  ],
+  "why": "To go back, divide by the scale factor. Check: × 5.",
+  "say": [
+   "Go back: ÷ 5.",
+   "Every side ÷ 5.",
+   "6 cm by 3 cm."
+  ],
+  "answer": "6 cm by 3 cm"
+ },
+ "pre-0": {
+  "goal": "We find: the number 3 times as big as 5.",
+  "steps": [
+   "Draw a bar for 5. Under it, draw 3 bars of 5.",
+   "3 bars of 5 is 3 × 5.",
+   "So 3 × 5 = 15. 15 is 3 times as big as 5."
+  ],
+  "why": "3 times as big means 3 equal bars of 5.",
+  "say": [
+   "3 bars of 5.",
+   "3 × 5 = 15.",
+   "15 is 3 times as big."
+  ],
+  "answer": "15 is 3 times as big as 5."
+ },
+ "wedo-2": {
+  "goal": "We decide: does scale factor 3 mean add 3?",
+  "steps": [
+   "Scale factor 3 means 3 times as long.",
+   "A 4 cm side becomes 4 × 3 = 12 cm.",
+   "Wafa adds: 4 + 3 = 7 cm. This is too short.",
+   "So Wafa is not right. Circle No. Multiply every side by 3."
+  ],
+  "why": "Multiplying every side keeps the shape. Adding changes the shape.",
+  "say": [
+   "Scale factor 3 means times 3.",
+   "It does not mean add 3."
+  ],
+  "answer": "No. Multiply every side by 3. A 4 cm side becomes 12 cm, not 7 cm.",
+  "pic": {
+   "fp": "1b4ggct",
+   "make": [
+    ["Make a line of 4 cubes. This is a side of 4 cm. Leave space for the new side.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "side"}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "new"}]}],
+    ["Make it 3 times as long. Put down 3 lines of 4 cubes.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "side"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "lab": "new"}]}],
+    ["Now do what Wafa says. Take 4 cubes and add 3 cubes. Compare the 2 lines.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "side"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "lab": "new"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "lab": "Wafa"}]}]
+   ],
+   "see": [
+    ["Draw a side of 4 cm.", {"k": "bar", "rows": [{"parts": [[4, "4"]], "lab": "side"}, {"parts": [[12, "", "w", "d"]], "lab": "new side"}]}],
+    ["Scale factor 3 means 3 times as long. Draw 3 parts of 4.", {"k": "bar", "rows": [{"parts": [[4, "4"]], "lab": "side"}, {"n": [3, 4, "4", "g"], "lab": "× 3"}]}],
+    ["Wafa adds 3. Draw 4 and 3 more. Compare the lengths.", {"k": "bar", "rows": [{"parts": [[4, "4"]], "lab": "side"}, {"n": [3, 4, "4", "g"], "lab": "× 3"}, {"parts": [[4, "4", "p"], [3, "3", "p"]], "lab": "+ 3"}]}],
+    ["Try it on a 2 by 1 rectangle. Which new shape looks the same, but bigger?", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "start"}, {"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "grid": true, "c": "g", "t": "sides × 3"}, {"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "grid": true, "c": "p", "t": "sides + 3"}]}],
+    ["So circle Yes or No. Write what scale factor 3 does to a side.", {"k": "tab", "head": ["", "Yes or No?"], "rows": [["Scale factor 3 means add 3 to every side.", "?"]]}]
+   ]
+  },
+  "fill": [null, "No"]
+ },
+ "wedo-3": {
+  "goal": "We find: how long the new side is.",
+  "steps": [
+   "1 1/2 means 1 whole and 1 half.",
+   "1 whole: 12 × 1 = 12.",
+   "1 half: 12 ÷ 2 = 6.",
+   "So 12 + 6 = 18. The new side is 18 cm."
+  ],
+  "why": "1 1/2 times as long is the whole side and half of it again.",
+  "say": [
+   "1 whole side is 12.",
+   "Half a side is 6.",
+   "12 and 6 is 18."
+  ],
+  "answer": "The new side is 18 cm.",
+  "pic": {
+   "fp": "khbct7",
+   "make": [
+    ["Cut a paper strip 12 cm long.", {"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 12, "12 cm"]}],
+    ["Cut one more strip of 12 cm. Fold it in half. Each half is 6 cm.", {"k": "bar", "rows": [{"parts": [[12, "12 cm"]]}, {"parts": [[6, "6 cm", "g"], [6, "6 cm", "w"]]}]}],
+    ["Put 1 whole strip and 1 half strip in a line. Measure the new length.", {"k": "bar", "rows": [{"parts": [[12, "12 cm"], [6, "6 cm", "g"]], "top": "?"}]}]
+   ],
+   "see": [
+    ["Scale factor 1 1/2 means 1 whole and 1 half.", {"k": "frac", "items": [[2, 2, "1"], [1, 2, "1/2", "g"]]}],
+    ["Draw 1 whole side: 12 × 1 = 12.", {"k": "bar", "rows": [{"parts": [[12, "12"], [6, "", "w", "d"]]}]}],
+    ["Draw half a side: 12 ÷ 2 = 6.", {"k": "bar", "rows": [{"parts": [[12, "12"], [6, "6", "g"]], "under": [[0, 0, "1 whole"], [1, 1, "1 half"]]}]}],
+    ["So put the 2 parts together. Write how long the new side is.", {"k": "bar", "rows": [{"parts": [[12, "12"], [6, "6", "g"]], "top": "?", "under": [[0, 0, "1 whole"], [1, 1, "1 half"]]}]}]
+   ]
+  },
+  "fill": ["18"]
+ },
+ "youdo-2": {
+  "goal": "We find: the scale factor for each sentence.",
+  "steps": [
+   "The scale factor tells how many times as long the new side is.",
+   "Read the number of times in each sentence.",
+   "So 3 times as long is scale factor 3. 2 times as long is scale factor 2."
+  ],
+  "why": "“Times as long” and “scale factor” use the same number.",
+  "say": [
+   "3 times as long:",
+   "scale factor 3.",
+   "2 times as long:",
+   "scale factor 2."
+  ],
+  "answer": "The scale factors are 3 and 2.",
+  "pic": {
+   "fp": "142ebr6",
+   "make": [
+    ["Cut a short paper strip. This is the old side. Leave space for the new side.", {"k": "bar", "rows": [{"parts": [[1, "old"]]}, {"parts": [[3, "new?", "w", "d"]]}]}],
+    ["Make 3 copies. Put them in a line. The new side is 3 times as long.", {"k": "bar", "rows": [{"parts": [[1, "old"]]}, {"n": [3, 1, "copy", "g"]}]}],
+    ["Now make a line of only 2 copies. The new side is 2 times as long.", {"k": "bar", "rows": [{"parts": [[1, "old"]]}, {"n": [2, 1, "copy", "p"]}]}]
+   ],
+   "see": [
+    ["Draw an old side. Draw a new side with 3 copies of it.", {"k": "bar", "rows": [{"parts": [[1, "1"]], "lab": "old side"}, {"n": [3, 1, "1", "g"], "lab": "new side"}]}],
+    ["The scale factor tells how many times as long. Count the copies.", {"k": "bar", "rows": [{"parts": [[1, "1"]], "lab": "old side"}, {"n": [3, 1, "1", "g"], "lab": "new side", "under": [[0, 2, "× ?"]]}]}],
+    ["Draw the second one: a new side with 2 copies.", {"k": "bar", "rows": [{"parts": [[1, "1"]], "lab": "old side"}, {"n": [2, 1, "1", "p"], "lab": "new side", "under": [[0, 1, "× ?"]]}]}],
+    ["So write the 2 scale factors.", {"k": "tab", "head": ["New side", "Scale factor"], "rows": [["3 times as long", "?"], ["2 times as long", "?"]]}]
+   ]
+  },
+  "fill": ["3", "2"]
+ },
+ "youdo-4": {
+  "goal": "We find: how long the side is now.",
+  "steps": [
+   "Scale factor 3 means 3 times as long.",
+   "The old side is 4 cm. Find 3 groups of 4 cm.",
+   "So 4 × 3 = 12. The new side is 12 cm. Circle b)."
+  ],
+  "why": "To enlarge by scale factor 3, multiply the side by 3.",
+  "say": [
+   "Scale factor 3 means times 3.",
+   "4 times 3 is 12."
+  ],
+  "answer": "b) The side is 12 cm long now.",
+  "pic": {
+   "fp": "xhllq3",
+   "make": [
+    ["Make a line of 4 cubes. This is the side of 4 cm.", {"k": "arr", "r": 1, "c": 4, "as": "cube", "c1": "r"}],
+    ["Make 2 more lines of 4 cubes. Now there are 3 lines.", {"k": "arr", "r": 3, "c": 4, "rcuts": [1, 2], "as": "cube"}],
+    ["Put the 3 lines end to end. Count the cubes. This is the new side.", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "top": "?"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 4 cm and scale factor 3.", {"k": "story", "nums": ["4 cm", "scale factor 3"], "q": "How long is the side now?"}],
+    ["Draw the old side. The new side is 3 times as long.", {"k": "bar", "rows": [{"parts": [[4, "4 cm"]], "lab": "old side"}, {"lab": "new side", "n": [3, 4, "4 cm", "g"], "top": "?"}]}],
+    ["Count on in 4s. Make 3 jumps from 0.", {"k": "line", "lo": 0, "hi": 16, "step": 4, "lab": [0, 4, 8, 16], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]], "ask": [12]}],
+    ["So find 3 groups of 4 cm. Circle the letter beside that length.", {"k": "cards", "items": ["a) 7 cm", "b) 12 cm", "c) 43 cm", "d) 1 cm"], "w": 4}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which are enlargements of 2 cm by 1 cm?",
+  "steps": [
+   "a) 4 ÷ 2 = 2 and 2 ÷ 1 = 2. Same number. Yes.",
+   "b) 6 ÷ 2 = 3 and 3 ÷ 1 = 3. Same number. Yes.",
+   "c) 4 ÷ 2 = 2 and 3 ÷ 1 = 3. Not the same. No.",
+   "d) 10 ÷ 2 = 5 and 5 ÷ 1 = 5. Same number. Yes.",
+   "So circle a), b) and d)."
+  ],
+  "why": "In an enlargement, both sides are multiplied by the same number.",
+  "say": [
+   "Look at the length.",
+   "Look at the width.",
+   "Both use the same number."
+  ],
+  "answer": "a), b) and d) are enlargements.",
+  "pic": {
+   "fp": "1tcivvx",
+   "make": [
+    ["Put 2 square tiles in a row. This is the 2 cm by 1 cm rectangle.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}]}],
+    ["Make each side 2 times as long. You need 2 rows of 4 tiles.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "c": "g", "t": "both sides × 2"}]}],
+    ["Make each choice with tiles. Is each side the same number of times as long?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "c": "g", "t": "a"}, {"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "grid": true, "c": "p", "t": "b"}, {"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "c": "b", "t": "c"}, {"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "grid": true, "c": "y", "t": "d"}]}]
+   ],
+   "see": [
+    ["a) 4 by 2. Length: 4 ÷ 2 = 2. Width: 2 ÷ 1 = 2.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "c": "g", "t": "a) 4 by 2"}]}],
+    ["b) 6 by 3. Length: 6 ÷ 2 = 3. Width: 3 ÷ 1 = 3.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "grid": true, "c": "p", "t": "b) 6 by 3"}]}],
+    ["c) 4 by 3. Length: 4 ÷ 2 = 2. Width: 3 ÷ 1 = 3.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "c": "b", "t": "c) 4 by 3"}]}],
+    ["d) 10 by 5. Length: 10 ÷ 2 = 5. Width: 5 ÷ 1 = 5.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "grid": true, "c": "y", "t": "d) 10 by 5"}]}],
+    ["So circle every choice with the same number for length and width.", {"k": "tab", "head": ["Choice", "Length", "Width"], "rows": [["a) 4 by 2", "× 2", "× 2"], ["b) 6 by 3", "× 3", "× 3"], ["c) 4 by 3", "× 2", "× 3"], ["d) 10 by 5", "× 5", "× 5"]]}]
+   ],
+   "write": [
+    {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "c": "g", "t": "a) 4 by 2"}]},
+    {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "grid": true, "c": "p", "t": "b) 6 by 3"}]},
+    {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "c": "b", "t": "c) 4 by 3"}]},
+    {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "grid": true, "c": "o", "t": "2 by 1"}, {"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "grid": true, "c": "y", "t": "d) 10 by 5"}]},
+    {"k": "cards", "items": [["a) 4 by 2", "× 2 and × 2"], ["b) 6 by 3", "× 3 and × 3"], ["c) 4 by 3", "× 2 and × 3"], ["d) 10 by 5", "× 5 and × 5"]], "w": 2}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeters of A and B, and what we notice.",
+  "steps": [
+   "Perimeter is all the way around: add the 4 sides.",
+   "The sides of B: 4 × 3 = 12 cm and 2 × 3 = 6 cm.",
+   "A: add 4 + 2 + 4 + 2. B: add 12 + 6 + 12 + 6.",
+   "So A is 12 cm and B is 36 cm. 12 × 3 = 36: the perimeter is 3 times as long too."
+  ],
+  "why": "Every side is 3 times as long. All the sides together are 3 times as long too.",
+  "say": [
+   "Every side is times 3.",
+   "The perimeter is times 3 too."
+  ],
+  "answer": "A is 12 cm. B is 36 cm. The perimeter is 3 times as long too.",
+  "pic": {
+   "fp": "3d67cv",
+   "make": [
+    ["Make rectangle A with tiles: 2 rows of 4.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "c": "o", "t": "A: 4 by 2"}]}],
+    ["Make every side 3 times as long. This is B: 6 rows of 12.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "grid": true, "c": "o", "t": "A: 4 by 2"}, {"p": [[0, 0], [12, 0], [12, 6], [0, 6]], "grid": true, "c": "g", "t": "B: 12 by 6"}]}],
+    ["Put string all the way around A. Then put string around B.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "o", "t": "A", "trace": [0, 1, 2, 3]}, {"p": [[0, 0], [12, 0], [12, 6], [0, 6]], "c": "g", "t": "B", "trace": [0, 1, 2, 3]}]}],
+    ["Open the 2 strings. Put them side by side. How many A strings fit along the B string?", {"k": "bar", "rows": [{"parts": [[12, "string A"]]}, {"parts": [[36, "string B", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 4 cm, 2 cm and scale factor 3.", {"k": "story", "nums": ["4 cm", "2 cm", "scale factor 3"], "q": "What do you notice about the 2 perimeters?"}],
+    ["Find the sides of B: 4 × 3 = 12 cm and 2 × 3 = 6 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "sides": ["4 cm", "2 cm", "4 cm", "2 cm"], "c": "o", "t": "A"}, {"p": [[0, 0], [12, 0], [12, 6], [0, 6]], "sides": ["12 cm", "6 cm", "12 cm", "6 cm"], "c": "g", "t": "B"}]}],
+    ["Add the 4 sides of A. Draw them in one line.", {"k": "bar", "rows": [{"lab": "A", "parts": [[4, "4"], [2, "2"], [4, "4"], [2, "2"]], "top": "?"}]}],
+    ["Add the 4 sides of B. Draw them to the same scale, under A.", {"k": "bar", "rows": [{"lab": "A", "parts": [[4, "4"], [2, "2"], [4, "4"], [2, "2"]], "top": "?"}, {"lab": "B", "parts": [[12, "12", "g"], [6, "6", "g"], [12, "12", "g"], [6, "6", "g"]], "top": "?"}]}],
+    ["So write both perimeters. Write how many times A fits in B.", {"k": "bar", "rows": [{"parts": [[12, "?"]], "lab": "A"}, {"n": [3, 12, "", "g"], "lab": "B", "top": "?"}]}]
+   ]
+  },
+  "fill": ["12 cm", "36 cm"]
+ },
+ "pre-2": {
+  "goal": "We find: how many squares long and wide the rectangle is.",
+  "steps": [
+   "Count the squares along the top.",
+   "Then count the squares down the side.",
+   "So the rectangle is 3 squares long and 2 squares wide."
+  ],
+  "why": "Each square along a side is 1 unit of length.",
+  "say": [
+   "3 squares long.",
+   "2 squares wide.",
+   "It is 3 by 2."
+  ],
+  "answer": "The rectangle is 3 squares long and 2 squares wide.",
+  "pic": {
+   "fp": "1q6fv4t",
+   "see": [
+    ["Look at the blue rectangle. Find the top side.", {"k": "own", "marks": [["line", 26, 26, 92, 26, "r"]], "crop": [-14, -2, 146, 100]}],
+    ["Count the squares along the top: 1, 2 ... How many squares long?", {"k": "own", "marks": [["line", 26, 26, 92, 26, "r"], ["t", 37, 15, "1", "r", 26], ["t", 59, 15, "2", "r", 26], ["t", 81, 15, "?", "r", 26]], "crop": [-14, -2, 146, 100]}],
+    ["Now count the squares down the side: 1 ... How many squares wide?", {"k": "own", "marks": [["line", 26, 26, 26, 70, "r"], ["t", 15, 37, "1", "r", 26], ["t", 15, 59, "?", "r", 26]], "crop": [-14, -2, 146, 100]}],
+    ["So write how many squares long and how many squares wide.", [{"k": "own", "marks": [["line", 26, 26, 92, 26, "r"], ["line", 26, 26, 26, 70, "r"]], "crop": [-14, -2, 146, 100], "h": 280}, {"k": "eq", "rows": ["? by ?"]}]]
+   ]
+  },
+  "fill": ["3", "2"]
+ },
+ "ido-1": {
+  "goal": "We find: the scale factor from P to Q.",
+  "steps": [
+   "P's side is 1 square long.",
+   "Count the squares along the same side of Q.",
+   "New side = old side × scale factor.",
+   "So 1 × 4 = 4. The scale factor is 4."
+  ],
+  "why": "The scale factor tells how many times as long each side is.",
+  "say": [
+   "P's side is 1.",
+   "Q's side is 4.",
+   "1 times 4 is 4."
+  ],
+  "answer": "The scale factor is 4.",
+  "pic": {
+   "fp": "zrt8x8",
+   "make": [
+    ["Make shape P with 1 square tile. How many squares long is 1 side?", {"k": "gk", "p": [["grid", 3, 3, {"f": [[1, 1, "b"]]}]]}],
+    ["P's side is 1 square. Lay the tile along the bottom side of Q. Mark where it ends.", {"k": "bar", "rows": [{"lab": "P", "parts": [[1, "1", "b"]]}, {"lab": "Q", "parts": [[1, "1", "o"], [3, "?", "y", "d"]]}]}],
+    ["Move the tile along until you reach the end of Q. How many times does it fit?", {"k": "bar", "rows": [{"lab": "P", "parts": [[1, "1", "b"]]}, {"lab": "Q", "parts": [[1, "1", "o"], [1, "1", "o"], [2, "?", "y", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at shape P and shape Q. Q is bigger. It is the same kind of shape.", {"k": "own", "marks": []}],
+    ["Count the squares along the bottom side of P. How many?", {"k": "own", "marks": [["line", 34, 124, 64, 124, "r"], ["t", 49, 141, "?", "r", 24]]}],
+    ["P's side is 1 square long. Now find the same side on Q.", {"k": "own", "marks": [["line", 34, 124, 64, 124, "r"], ["t", 49, 141, "1", "r", 26], ["line", 124, 154, 244, 154, "r"]]}],
+    ["Count the squares along Q's side: 1, 2 ...", {"k": "own", "marks": [["t", 49, 141, "1", "r", 26], ["line", 124, 154, 244, 154, "r"], ["t", 139, 170, "1", "r", 24], ["t", 169, 170, "2", "r", 24], ["t", 214, 170, "?", "r", 24]]}],
+    ["1 times what number makes Q's side?", [{"k": "own", "marks": [["line", 34, 124, 64, 124, "r"], ["line", 124, 154, 244, 154, "r"]], "h": 240}, {"k": "eq", "rows": ["1 × ? = Q's side"]}]],
+    ["So write the scale factor. Check it on the other side of Q too.", [{"k": "own", "marks": [["line", 34, 94, 34, 124, "r"], ["line", 124, 34, 124, 154, "r"]], "h": 240}, {"k": "eq", "rows": ["scale factor = ?"]}]]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "wedo-0": {
+  "goal": "We find: the new L shape with scale factor 2.",
+  "steps": [
+   "Every side must be 2 times as long.",
+   "The sides with 1 square: 1 × 2 = 2 squares.",
+   "The sides with 2 squares: 2 × 2 = 4 squares.",
+   "Go round the L from the left side. Draw each new side.",
+   "So the new sides are 4, 2, 2, 2, 2 and 4 squares, and the shape is still an L."
+  ],
+  "why": "Every side is multiplied by 2. The shape stays the same, only bigger.",
+  "say": [
+   "1 square becomes 2.",
+   "2 squares become 4.",
+   "It is still an L."
+  ],
+  "answer": "The new shape is an L. Each side is 2 times as long: 2, 4, 4, 2, 2, 2 squares.",
+  "pic": {
+   "fp": "zk8dpn",
+   "make": [
+    ["Make the L shape with 3 square tiles.", {"k": "gk", "p": [["grid", 9, 5, {"f": [[1, 1, "b"], [1, 2, "b"], [2, 2, "b"]]}]]}],
+    ["Take 1 tile. Make it 2 times as long and 2 times as wide. How many tiles is that?", {"k": "gk", "p": [["grid", 9, 5, {"f": [[1, 1, "b"], [4, 1, "o"]], "p": [[[[4, 1], [6, 1], [6, 3], [4, 3]], "o"]]}]]}],
+    ["It is 4 tiles: a 2 by 2 block. Put 1 block in place of the top tile of the L.", {"k": "gk", "p": [["grid", 9, 5, {"f": [[1, 1, "b"], [1, 2, "b"], [2, 2, "b"], [4, 1, "o"], [4, 2, "o"], [5, 1, "o"], [5, 2, "o"]]}]]}],
+    ["Put a 2 by 2 block in place of each of the other 2 tiles. Finish the new L.", {"k": "gk", "p": [["grid", 9, 5, {"f": [[1, 1, "b"], [1, 2, "b"], [2, 2, "b"], [4, 1, "o"], [4, 2, "o"], [5, 1, "o"], [5, 2, "o"]], "p": [[[[4, 3], [6, 3], [6, 5], [4, 5]], "o"]]}]]}]
+   ],
+   "see": [
+    ["Look at the L shape. Scale factor 2 means every side is 2 times as long.", {"k": "own", "marks": []}],
+    ["The left side is 2 squares long. 2 × 2 = ?", {"k": "own", "marks": [["line", 34, 4, 34, 64, "r"], ["t", 21, 34, "2", "r", 24], ["fill", 102, 79, 104, 30, "w"], ["t", 154, 94, "2 × 2 = ?", "r", 26]]}],
+    ["2 × 2 = 4. Draw a new left side 4 squares long.", {"k": "own", "marks": [["line", 34, 4, 34, 64, "r"], ["t", 21, 34, "2", "r", 24], ["line", 124, 4, 124, 124, "r"], ["t", 112, 79.0, "4", "r", 24]]}],
+    ["The top side is 1 square long. 1 × 2 = ?", {"k": "own", "marks": [["line", 34, 4, 64, 4, "r"], ["line", 124, 4, 124, 124, "r"], ["fill", 138, 49, 104, 30, "w"], ["t", 190.0, 64, "1 × 2 = ?", "r", 26]]}],
+    ["1 × 2 = 2. Draw a new top side 2 squares long.", {"k": "own", "marks": [["line", 34, 4, 64, 4, "r"], ["line", 124, 4, 124, 124, "r"], ["line", 124, 4, 184, 4, "r"], ["t", 154, 22.0, "2", "r", 24]]}],
+    ["So go round the L. Double each side. Draw the other 4 new sides.", {"k": "own", "marks": [["line", 124, 4, 124, 124, "r"], ["line", 124, 4, 184, 4, "r"], ["ring", 28, 1, 72, 68], ["t", 193.0, 79.0, "?", "r", 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["line", 34, 4, 64, 4, "r"], ["line", 64, 4, 64, 34, "r"], ["line", 64, 34, 94, 34, "r"], ["line", 94, 34, 94, 64, "r"], ["fill", 102, 79, 124, 30, "w"], ["t", 164, 94, "1 × 2 = 2", "r", 28]]},
+    {"k": "own", "marks": [["line", 34, 4, 34, 64, "r"], ["line", 34, 64, 94, 64, "r"], ["fill", 102, 79, 124, 30, "w"], ["t", 164, 94, "2 × 2 = 4", "r", 28]]},
+    {"k": "own", "marks": [["line", 124, 4, 124, 124, "r"], ["line", 124, 4, 184, 4, "r"], ["line", 184, 4, 184, 64, "r"], ["t", 214, 94, "?", "b", 28]]},
+    {"k": "own", "marks": [["fill", 124, 4, 60, 120, "b"], ["fill", 184, 64, 60, 60, "b"], ["path", "M124,4 H184 V64 H244 V124 H124 Z", "r"], ["t", 136, 64, "4", "b", 26], ["t", 154, 17, "2", "b", 26], ["t", 173, 34, "2", "b", 26], ["t", 214, 77, "2", "b", 26], ["t", 233, 94, "2", "b", 26], ["t", 184, 111, "4", "b", 26]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the scale factor from A to B.",
+  "steps": [
+   "The long sides are 3 cm and 9 cm. The short sides are 2 cm and 6 cm.",
+   "Find the number: 3 × ? = 9. Count in 3s.",
+   "Check the short side with the same number: 2 × ? = 6.",
+   "So 3 × 3 = 9 and 2 × 3 = 6. The scale factor is 3."
+  ],
+  "why": "In an enlargement, every side is multiplied by the same number.",
+  "say": [
+   "3 times 3 is 9.",
+   "2 times 3 is 6.",
+   "The scale factor is 3."
+  ],
+  "answer": "The scale factor is 3.",
+  "pic": {
+   "fp": "yfbsdv",
+   "make": [
+    ["Cut 1 paper strip 3 cm long and 1 strip 9 cm long.", {"k": "bar", "rows": [{"lab": "A", "parts": [[3, "3 cm", "b"]]}, {"lab": "B", "parts": [[9, "9 cm", "o"]]}]}],
+    ["Lay the 3 cm strip along the 9 cm strip. Mark where it ends. How many times does it fit?", {"k": "bar", "rows": [{"lab": "A", "parts": [[3, "3 cm", "b"]]}, {"lab": "B", "parts": [[3, "3", "o"], [6, "?", "y", "d"]]}]}],
+    ["Do the same for the short sides: 2 cm and 6 cm. Does it fit the same number of times?", {"k": "bar", "rows": [{"lab": "A", "parts": [[2, "2 cm", "b"]]}, {"lab": "B", "parts": [[2, "2", "o"], [4, "?", "y", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at rectangle A and rectangle B. B is A made bigger.", {"k": "own", "marks": [], "crop": [14, 4, 517, 180]}],
+    ["Match the long sides. A is 3 cm. B is 9 cm.", {"k": "own", "marks": [["ring", 96, 92, 91, 37], ["line", 112, 134, 171, 134, "r"], ["ring", 387, 11, 92, 38], ["line", 343, 54, 523, 54, "r"]], "crop": [14, 4, 517, 180]}],
+    ["3 times what number makes 9? 3 cm fits along 9 cm how many times?", [{"k": "own", "marks": [["ring", 96, 92, 91, 37], ["line", 112, 134, 171, 134, "r"], ["ring", 387, 11, 92, 38], ["line", 343, 54, 523, 54, "r"]], "crop": [14, 4, 517, 180], "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[3, "3 cm", "b"]]}, {"lab": "B", "parts": [[3, "3", "o"], [6, "?", "y", "d"]]}]}]],
+    ["Now match the short sides. A is 2 cm. B is 6 cm. Is it the same number of times?", [{"k": "own", "marks": [["ring", 20, 137, 87, 38], ["line", 112, 134, 112, 174, "r"], ["ring", 252, 97, 87, 38], ["line", 343, 54, 343, 174, "r"]], "crop": [14, 4, 517, 180], "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[2, "2 cm", "b"]]}, {"lab": "B", "parts": [[2, "2", "o"], [4, "?", "y", "d"]]}]}]],
+    ["So write the scale factor. It must work for both sides.", [{"k": "own", "marks": [], "crop": [14, 4, 517, 180], "h": 200}, {"k": "eq", "rows": ["3 × ? = 9", "2 × ? = 6"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the scale factor from A to B.",
+  "steps": [
+   "The long sides are 5 cm and 20 cm. The short sides are 2 cm and 8 cm.",
+   "Find the number: 5 × ? = 20. Count in 5s.",
+   "Check the short side with the same number: 2 × ? = 8.",
+   "So 5 × 4 = 20 and 2 × 4 = 8. The scale factor is 4."
+  ],
+  "why": "In an enlargement, every side is multiplied by the same number.",
+  "say": [
+   "5 times 4 is 20.",
+   "2 times 4 is 8.",
+   "The scale factor is 4."
+  ],
+  "answer": "The scale factor is 4.",
+  "pic": {
+   "fp": "yfbsdv",
+   "make": [
+    ["Cut 1 paper strip 5 cm long and 1 strip 20 cm long.", {"k": "bar", "rows": [{"lab": "A", "parts": [[5, "5 cm", "b"]]}, {"lab": "B", "parts": [[20, "20 cm", "o"]]}]}],
+    ["Lay the 5 cm strip along the 20 cm strip. Mark where it ends. How many times does it fit?", {"k": "bar", "rows": [{"lab": "A", "parts": [[5, "5 cm", "b"]]}, {"lab": "B", "parts": [[5, "5", "o"], [15, "?", "y", "d"]]}]}],
+    ["Do the same for the short sides: 2 cm and 8 cm. Does it fit the same number of times?", {"k": "bar", "rows": [{"lab": "A", "parts": [[2, "2 cm", "b"]]}, {"lab": "B", "parts": [[2, "2", "o"], [6, "?", "y", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at rectangle A and rectangle B. B is A made bigger.", {"k": "own", "marks": [], "crop": [14, 4, 677, 186]}],
+    ["Match the long sides. A is 5 cm. B is 20 cm.", {"k": "own", "marks": [["ring", 106, 108, 91, 37], ["line", 112, 150, 191, 150, "r"], ["ring", 468, 11, 110, 38], ["line", 363, 54, 683, 54, "r"]], "crop": [14, 4, 677, 186]}],
+    ["5 times what number makes 20? 5 cm fits along 20 cm how many times?", [{"k": "own", "marks": [["ring", 106, 108, 91, 37], ["line", 112, 150, 191, 150, "r"], ["ring", 468, 11, 110, 38], ["line", 363, 54, 683, 54, "r"]], "crop": [14, 4, 677, 186], "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[5, "5 cm", "b"]]}, {"lab": "B", "parts": [[5, "5", "o"], [15, "?", "y", "d"]]}]}]],
+    ["Now match the short sides. A is 2 cm. B is 8 cm. Is it the same number of times?", [{"k": "own", "marks": [["ring", 20, 149, 87, 37], ["line", 112, 150, 112, 182, "r"], ["ring", 272, 101, 87, 38], ["line", 363, 54, 363, 182, "r"]], "crop": [14, 4, 677, 186], "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[2, "2 cm", "b"]]}, {"lab": "B", "parts": [[2, "2", "o"], [6, "?", "y", "d"]]}]}]],
+    ["So write the scale factor. It must work for both sides.", [{"k": "own", "marks": [], "crop": [14, 4, 677, 186], "h": 200}, {"k": "eq", "rows": ["5 × ? = 20", "2 × ? = 8"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the new rectangle with scale factor 2.",
+  "steps": [
+   "Every side must be 2 times as long.",
+   "The long side: 3 × 2 = 6 squares.",
+   "So the short side is 1 × 2 = 2 squares. Draw a rectangle 6 by 2 squares."
+  ],
+  "why": "Both sides are multiplied by 2. The shape stays the same, only bigger.",
+  "say": [
+   "3 times 2 is 6.",
+   "1 times 2 is 2.",
+   "Draw 6 by 2."
+  ],
+  "answer": "The new rectangle is 6 squares by 2 squares.",
+  "pic": {
+   "fp": "ubm3iv",
+   "make": [
+    ["Make a 3 by 1 rectangle with 3 square tiles.", {"k": "gk", "p": [["grid", 11, 4, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"]]}]]}],
+    ["Make it 2 times as long. 3 × 2 = ? How many tiles in the new row?", {"k": "gk", "p": [["grid", 11, 4, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [4, 1, "o"], [5, 1, "o"], [6, 1, "o"]], "p": [[[[7, 1], [8, 1], [8, 2], [7, 2]], "o"]]}]]}],
+    ["3 × 2 = 6 tiles in a row. Now make it 2 times as wide. How many rows?", {"k": "gk", "p": [["grid", 11, 4, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [4, 1, "o"], [5, 1, "o"], [6, 1, "o"], [7, 1, "o"], [8, 1, "o"], [9, 1, "o"]]}]]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Scale factor 2 means every side is 2 times as long.", {"k": "own", "marks": []}],
+    ["The long side is 3 squares. 3 × 2 = ?", {"k": "own", "marks": [["line", 34, 34, 124, 34, "r"], ["t", 79.0, 19.0, "3", "r", 24], ["fill", 162, 34, 104, 30, "w"], ["t", 214, 49.0, "3 × 2 = ?", "r", 26]]}],
+    ["3 × 2 = 6. Draw a new long side 6 squares long.", {"k": "own", "marks": [["line", 34, 34, 124, 34, "r"], ["t", 79.0, 19.0, "3", "r", 24], ["line", 154, 34, 334, 34, "r"], ["t", 244, 19.0, "6", "r", 24]]}],
+    ["The short side is 1 square. 1 × 2 = ?", {"k": "own", "marks": [["line", 34, 34, 34, 64, "r"], ["t", 19.0, 49.0, "1", "r", 24], ["line", 154, 34, 334, 34, "r"], ["fill", 192, 64, 104, 30, "w"], ["t", 244, 79.0, "1 × 2 = ?", "r", 26]]}],
+    ["So draw the short sides. Finish the new rectangle. Check that every side is 2 times as long.", {"k": "own", "marks": [["line", 154, 34, 334, 34, "r"], ["t", 244, 70.0, "?", "r", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["line", 34, 34, 124, 34, "r"], ["t", 79.0, 19.0, "3", "r", 24], ["line", 154, 34, 334, 34, "r"], ["t", 244, 19.0, "6", "r", 24]]},
+    {"k": "own", "marks": [["fill", 154, 34, 180, 60, "b"], ["path", "M154,34H334V94H154Z", "b"], ["t", 79, 19, "3", "k", 24], ["t", 19, 49, "1", "k", 24], ["t", 244, 19, "6", "b", 24], ["t", 139, 64, "2", "b", 24]]}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the original side of shape J.",
+  "steps": [
+   "Scale factor 3: the new side is 3 times as long as the original side.",
+   "The new side of J is 9 cm. The original side × 3 = 9.",
+   "Go back: the inverse of × 3 is ÷ 3. Work out 9 ÷ 3.",
+   "So the original side was 9 ÷ 3 = 3 cm long."
+  ],
+  "why": "Enlarging does × 3. ÷ 3 undoes it.",
+  "say": [
+   "New is 3 times the original.",
+   "The inverse is ÷ 3.",
+   "3 cm."
+  ],
+  "answer": "3 cm",
+  "keep": [{"k": "bar", "rows": [{"parts": [[3, "", "b"]], "lab": "original"}, {"parts": [[3, "", "g"], [3, "", "g"], [3, "", "g"]], "lab": "new J", "top": "9 cm"}]}, [{"k": "bar", "rows": [{"parts": [[3, "?", "b"]], "lab": "original"}, {"parts": [[3, "?", "g"], [3, "?", "g"], [3, "?", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "eq", "rows": ["? × 3 = 9"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[3, "?", "b"]], "lab": "original"}, {"parts": [[3, "?", "g"], [3, "?", "g"], [3, "?", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "eq", "rows": ["9 ÷ 3 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[3, "3 cm", "b"]], "lab": "original"}, {"parts": [[3, "3 cm", "g"], [3, "3 cm", "g"], [3, "3 cm", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "gk", "p": [["eq", "9 ÷ 3 = {b:3} cm", 36]]}]]
+ }
+}

@@ -82,12 +82,12 @@ L = dict(
         dict(prompt="Write the fractions.", svg=bar10(4, w=300, h=72), work=frame(f'Shaded: {BOX} &nbsp; Not shaded: {BOX}'),
              a="Shaded 4/10. Not shaded 6/10.",
              notes="Partners count the shaded parts (4), then the white parts (6). ASK: 'What do 4/10 and 6/10 make?' (10/10, 1 whole.)"),
-        dict(prompt="Jack has 10 straws. The 10 straws are 1 whole. Jack gives 5 straws to Mo. Jack gives 2 straws to Max. "
-                    "What fraction does Jack have left?",
-             svg=straws(10, h=100, gap=20), work=frame(f'Jack has {BOX} left.'),
+        dict(prompt="Jassim has 10 straws. The 10 straws are 1 whole. Jassim gives 5 straws to Mo. Jassim gives 2 straws to Majid. "
+                    "What fraction does Jassim have left?",
+             svg=straws(10, h=100, gap=20), work=frame(f'Jassim has {BOX} left.'),
              a="3/10 (10 − 5 − 2 = 3 straws, 3 out of 10)",
-             notes="Act it out with 10 real straws. ASK: 'How many does Jack give away?' (5 and 2, so 7.) 'How many are left?' (3.) "
-                   "'10 straws are 1 whole, so each straw is 1/10. Jack has 3/10 left.'"),
+             notes="Act it out with 10 real straws. ASK: 'How many does Jassim give away?' (5 and 2, so 7.) 'How many are left?' (3.) "
+                   "'10 straws are 1 whole, so each straw is 1/10. Jassim has 3/10 left.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Write the fraction that is shaded.", svg=bar10(8, w=300, h=72), work=frame(f'Shaded: {BOX}'), a="8/10"),
@@ -104,8 +104,8 @@ L = dict(
              svg=col(row(labeled([bar10(4, w=250, h=64), bar10(4, w=250, h=64, unequal=True)], gap=20)), labeled([circle10(4, r=56)]).replace(">A<", ">C<"), gap=8),
              work=choices(["A", "B", "C"]),
              a="A and C. B has 10 parts, but they are not equal."),
-        dict(stars=3, prompt="Kim has 10 pencils. The 10 pencils are 1 whole. Kim gives 4 to Sam. Kim gives 1 to Eva. What fraction does Kim have left?",
-             work=frame(f'Kim has {BOX} of the pencils left.'), a="5/10 (10 − 4 − 1 = 5)"),
+        dict(stars=3, prompt="Khadija has 10 pencils. The 10 pencils are 1 whole. Khadija gives 4 to Saad. Khadija gives 1 to Eman. What fraction does Khadija have left?",
+             work=frame(f'Khadija has {BOX} of the pencils left.'), a="5/10 (10 − 4 − 1 = 5)"),
         dict(stars=3, prompt="Complete the part-whole model.", svg=pw((10, 10), [(2, 10), (5, 10), "?"], r=44, fs=26), work=frame(f'? = {BOX}'),
              a="3/10 (2 + 5 + 3 = 10 tenths)"),
     ],
@@ -136,7 +136,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>10 flowers, 3 blue: 3/10.</li><li>A bar split into 10 equal parts: each part is 1/10.</li><li>Count in tenths on a number line to 10/10 = 1 whole.</li></ol>
 <h4>Watch for</h4><ul><li><b>Unequal parts called tenths:</b> “Are the parts equal? If not, they are not tenths.”</li><li><b>Writes 3/7 (shaded over not shaded):</b> “The denominator is ALL the parts: 10.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the equal parts in the whole, partner B counts the shaded parts; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Counters moved, fraction changes:</b> “Still 5 out of 10. 5/10.”</li><li><b>Jack's straws: answers 7/10:</b> “7 is what he gave away. How many are left?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Counters moved, fraction changes:</b> “Still 5 out of 10. 5/10.”</li><li><b>Jassim's straws: answers 7/10:</b> “7 is what he gave away. How many are left?”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is this 1/10 or not?” before “Why?” Shade one tenth before shading several.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Strips of 10 and a 0 to 1 number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 10 equal parts, count the tenths, write ___/10. Leave the ★★★ story and part-whole problems until the bar and the number line are secure.</p>""",
@@ -226,14 +226,14 @@ for p, g in zip(L["wedo"], [
         student="“4/10 is shaded. 6/10 is not shaded.”",
         ell="Partners: one says shaded, one says not shaded.", tier2="Cover the white parts, then the shaded parts.",
         watch="Writing 6/4. Response: “Out of how many parts? 10.”"),
-    _gd(intro="In this problem we find the fraction of the straws Jack has left.",
-        steps=["10 straws are 1 whole. Each straw is 1/10.", "Jack gives away 5 and 2: 7 straws.", "10 − 7 = 3 straws left.", "Write 3/10."],
+    _gd(intro="In this problem we find the fraction of the straws Jassim has left.",
+        steps=["10 straws are 1 whole. Each straw is 1/10.", "Jassim gives away 5 and 2: 7 straws.", "10 − 7 = 3 straws left.", "Write 3/10."],
         tools=[{"k": "fractionbar", "den": 10, "shaded": 3, "bars": 1}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [5, 2, "?"], "answer": 3}],
         point="A group of 10 things can be 1 whole: each thing is 1 tenth.",
         say="“How many straws are left? What fraction of the whole?”",
-        student="“Jack has 3 straws left. That is 3/10.”",
+        student="“Jassim has 3 straws left. That is 3/10.”",
         ell="Act it out: give 5 real straws to one student, 2 to another.", tier2="Cross out the straws given away.",
-        watch="Writing 7/10 (what was given away). Response: “Which straws does Jack still have?”"),
+        watch="Writing 7/10 (what was given away). Response: “Which straws does Jassim still have?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we write the fraction that is shaded.",
@@ -272,12 +272,12 @@ for p, g in zip(L["youdo"], [
         point="★★ 4/10 needs 10 equal parts with 4 shaded.",
         tell="“Check: are the parts equal?”", ell="Forced choice per picture: “4/10 or not?”",
         tier2="Lay a strip of 10 equal parts on each picture.", watch="Circling B. Response: “Are all the parts the same size?”"),
-    _gd(intro="In this problem we find the fraction of the pencils Kim has left.",
-        steps=["10 pencils are 1 whole.", "Kim gives away 4 and 1: 5 pencils.", "10 − 5 = 5 left.", "Write 5/10."],
+    _gd(intro="In this problem we find the fraction of the pencils Khadija has left.",
+        steps=["10 pencils are 1 whole.", "Khadija gives away 4 and 1: 5 pencils.", "10 − 5 = 5 left.", "Write 5/10."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, 1, "?"], "answer": 5}, {"k": "fractionbar", "den": 10, "shaded": 5, "bars": 1}],
         point="★★★ A group of 10 is 1 whole; each pencil is 1/10.",
-        tell="“Draw 10 pencils. Cross out the ones Kim gives away.”", ell="Frame: “Kim has ___ pencils left. That is ___/10.”",
-        tier2="Use 10 counters and take away 4, then 1.", watch="Writing 4/10 or 1/10. Response: “How many does Kim still have?”",
+        tell="“Draw 10 pencils. Cross out the ones Khadija gives away.”", ell="Frame: “Khadija has ___ pencils left. That is ___/10.”",
+        tier2="Use 10 counters and take away 4, then 1.", watch="Writing 4/10 or 1/10. Response: “How many does Khadija still have?”",
         reveals="Links a group of 10 objects to tenths."),
     _gd(intro="In this problem we find the missing part of 10/10.",
         steps=["10/10 is 1 whole.", "Add the parts we know: 2 tenths + 5 tenths = 7 tenths.", "3 more tenths make 10 tenths: write 3."],

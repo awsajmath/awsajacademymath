@@ -1,6 +1,6 @@
 {
  "about": "CCSS domain exams (pre + post), one per grade-level domain block K-G5, all pacings. Built by lessons/_kit/render_domain_exam.py.",
- "generated": "2026-12-16",
+ "generated": "2026-12-21",
  "exams": [
   {
    "grade": "K",
@@ -135,10 +135,10 @@
     "K.MD.B.3"
    ],
    "standards_uncovered": [],
-   "lessons": 10,
+   "lessons": 11,
    "gate": {
     "fail": 0,
-    "warn": 10
+    "warn": 12
    }
   },
   {
@@ -286,10 +286,10 @@
     "1.NBT.C.6"
    ],
    "standards_uncovered": [],
-   "lessons": 28,
+   "lessons": 27,
    "gate": {
     "fail": 0,
-    "warn": 29
+    "warn": 28
    }
   },
   {
@@ -318,7 +318,7 @@
    "minutes": 14,
    "pages": {
     "pre": 3,
-    "post": 4
+    "post": 3
    },
    "standards_taught": [
     "1.G.A.1",
@@ -331,10 +331,10 @@
     "1.G.A.3"
    ],
    "standards_uncovered": [],
-   "lessons": 21,
+   "lessons": 20,
    "gate": {
     "fail": 0,
-    "warn": 31
+    "warn": 29
    }
   },
   {
@@ -345,11 +345,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W15-W18"
+     "weeks": "W15-W19"
     }
    ],
    "pre_week": "W15",
-   "post_week": "W18",
+   "post_week": "W19",
    "files": {
     "pre": "domain-g1-md/pre.pdf",
     "post": "domain-g1-md/post.pdf",
@@ -378,10 +378,10 @@
     "1.MD.C.4"
    ],
    "standards_uncovered": [],
-   "lessons": 12,
+   "lessons": 13,
    "gate": {
     "fail": 0,
-    "warn": 16
+    "warn": 18
    }
   },
   {
@@ -433,10 +433,10 @@
     "1.OA.D.8"
    ],
    "standards_uncovered": [],
-   "lessons": 14,
+   "lessons": 12,
    "gate": {
     "fail": 0,
-    "warn": 19
+    "warn": 16
    }
   },
   {
@@ -490,10 +490,10 @@
     "2.NBT.B.9"
    ],
    "standards_uncovered": [],
-   "lessons": 41,
+   "lessons": 40,
    "gate": {
     "fail": 0,
-    "warn": 43
+    "warn": 42
    }
   },
   {
@@ -504,11 +504,11 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W10-W22"
+     "weeks": "W10-W23"
     }
    ],
    "pre_week": "W10",
-   "post_week": "W22",
+   "post_week": "W23",
    "files": {
     "pre": "domain-g2-md/pre.pdf",
     "post": "domain-g2-md/post.pdf",
@@ -563,11 +563,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W22-W26"
+     "weeks": "W23-W28"
     }
    ],
-   "pre_week": "W22",
-   "post_week": "W26",
+   "pre_week": "W23",
+   "post_week": "W28",
    "files": {
     "pre": "domain-g2-g/pre.pdf",
     "post": "domain-g2-g/post.pdf",
@@ -608,11 +608,11 @@
    "blocks": [
     {
      "id": "2",
-     "weeks": "W27-W30"
+     "weeks": "W28-W31"
     }
    ],
-   "pre_week": "W27",
-   "post_week": "W30",
+   "pre_week": "W28",
+   "post_week": "W31",
    "files": {
     "pre": "domain-g2-oa/pre.pdf",
     "post": "domain-g2-oa/post.pdf",
@@ -655,11 +655,11 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W01-W03"
+     "weeks": "W01-W04"
     }
    ],
    "pre_week": "W01",
-   "post_week": "W03",
+   "post_week": "W04",
    "files": {
     "pre": "domain-g3-nbt/pre.pdf",
     "post": "domain-g3-nbt/post.pdf",
@@ -686,10 +686,10 @@
     "3.NBT.A.3"
    ],
    "standards_uncovered": [],
-   "lessons": 14,
+   "lessons": 12,
    "gate": {
     "fail": 0,
-    "warn": 16
+    "warn": 13
    }
   },
   {
@@ -700,11 +700,11 @@
    "blocks": [
     {
      "id": "1",
-     "weeks": "W03-W14"
+     "weeks": "W05-W16"
     }
    ],
-   "pre_week": "W03",
-   "post_week": "W14",
+   "pre_week": "W05",
+   "post_week": "W16",
    "files": {
     "pre": "domain-g3-oa/pre.pdf",
     "post": "domain-g3-oa/post.pdf",
@@ -743,10 +743,10 @@
     "3.OA.D.9"
    ],
    "standards_uncovered": [],
-   "lessons": 39,
+   "lessons": 38,
    "gate": {
     "fail": 0,
-    "warn": 59
+    "warn": 58
    }
   },
   {
@@ -757,10 +757,10 @@
    "blocks": [
     {
      "id": "2",
-     "weeks": "W15-W19"
+     "weeks": "W16-W19"
     }
    ],
-   "pre_week": "W15",
+   "pre_week": "W16",
    "post_week": "W19",
    "files": {
     "pre": "domain-g3-nf/pre.pdf",
@@ -802,11 +802,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W19-W29"
+     "weeks": "W20-W31"
     }
    ],
-   "pre_week": "W19",
-   "post_week": "W29",
+   "pre_week": "W20",
+   "post_week": "W31",
    "files": {
     "pre": "domain-g3-md/pre.pdf",
     "post": "domain-g3-md/post.pdf",
@@ -857,11 +857,11 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W29-W30"
+     "weeks": "W31-W33"
     }
    ],
-   "pre_week": "W29",
-   "post_week": "W30",
+   "pre_week": "W31",
+   "post_week": "W33",
    "files": {
     "pre": "domain-g3-g/pre.pdf",
     "post": "domain-g3-g/post.pdf",
@@ -900,11 +900,11 @@
    "blocks": [
     {
      "id": "1",
-     "weeks": "W01-W09"
+     "weeks": "W01-W10"
     }
    ],
    "pre_week": "W01",
-   "post_week": "W09",
+   "post_week": "W10",
    "files": {
     "pre": "domain-g4-nbt/pre.pdf",
     "post": "domain-g4-nbt/post.pdf",
@@ -951,11 +951,11 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W09-W18"
+     "weeks": "W11-W21"
     }
    ],
-   "pre_week": "W09",
-   "post_week": "W18",
+   "pre_week": "W11",
+   "post_week": "W21",
    "files": {
     "pre": "domain-g4-nf/pre.pdf",
     "post": "domain-g4-nf/post.pdf",
@@ -993,7 +993,7 @@
    "lessons": 44,
    "gate": {
     "fail": 0,
-    "warn": 60
+    "warn": 62
    }
   },
   {
@@ -1004,11 +1004,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W18-W20"
+     "weeks": "W22-W25"
     }
    ],
-   "pre_week": "W18",
-   "post_week": "W20",
+   "pre_week": "W22",
+   "post_week": "W25",
    "files": {
     "pre": "domain-g4-g/pre.pdf",
     "post": "domain-g4-g/post.pdf",
@@ -1035,10 +1035,10 @@
     "4.G.A.3"
    ],
    "standards_uncovered": [],
-   "lessons": 7,
+   "lessons": 9,
    "gate": {
     "fail": 0,
-    "warn": 17
+    "warn": 21
    }
   },
   {
@@ -1049,11 +1049,11 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W21-W28"
+     "weeks": "W25-W32"
     }
    ],
-   "pre_week": "W21",
-   "post_week": "W28",
+   "pre_week": "W25",
+   "post_week": "W32",
    "files": {
     "pre": "domain-g4-md/pre.pdf",
     "post": "domain-g4-md/post.pdf",
@@ -1088,7 +1088,7 @@
     "4.MD.C.7"
    ],
    "standards_uncovered": [],
-   "lessons": 26,
+   "lessons": 25,
    "gate": {
     "fail": 0,
     "warn": 36
@@ -1102,11 +1102,11 @@
    "blocks": [
     {
      "id": "2",
-     "weeks": "W28-W32"
+     "weeks": "W33-W37"
     }
    ],
-   "pre_week": "W28",
-   "post_week": "W32",
+   "pre_week": "W33",
+   "post_week": "W37",
    "files": {
     "pre": "domain-g4-oa/pre.pdf",
     "post": "domain-g4-oa/post.pdf",
@@ -1151,11 +1151,11 @@
    "blocks": [
     {
      "id": "1",
-     "weeks": "W01-W09"
+     "weeks": "W01-W10"
     }
    ],
    "pre_week": "W01",
-   "post_week": "W09",
+   "post_week": "W10",
    "files": {
     "pre": "domain-g5-nbt/pre.pdf",
     "post": "domain-g5-nbt/post.pdf",
@@ -1204,10 +1204,10 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W09-W16"
+     "weeks": "W11-W16"
     }
    ],
-   "pre_week": "W09",
+   "pre_week": "W11",
    "post_week": "W16",
    "files": {
     "pre": "domain-g5-nf/pre.pdf",
@@ -1257,10 +1257,10 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W16-W22"
+     "weeks": "W17-W22"
     }
    ],
-   "pre_week": "W16",
+   "pre_week": "W17",
    "post_week": "W22",
    "files": {
     "pre": "domain-g5-md/pre.pdf",

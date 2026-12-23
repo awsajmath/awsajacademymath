@@ -1,0 +1,500 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 7 = ?",
+  "steps": [
+   "Start at 7, the bigger number.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 6 + 7 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "6 + 7 = 13."
+ },
+ "warm-3": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Think 5 − 2 = 3.",
+   "3 tens is 30.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "5 − 2 = 3, so 5 tens − 2 tens = 3 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "20 is 2 tens.",
+   "5 − 2 = 3.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 9 and 10. It has gone past 9.",
+   "So the time is half past 9."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 9.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 9."
+  ],
+  "answer": "The time is half past 9."
+ },
+ "exit-0": {
+  "goal": "We find: the next shape and how far it turns each time.",
+  "steps": [
+   "Put a pencil on shape 1. Turn it to match shape 2.",
+   "It turns 1 quarter turn counterclockwise.",
+   "Check shape 2 to shape 3: the same turn.",
+   "Turn shape 3 one more quarter turn counterclockwise.",
+   "So draw the half circle turned once more. Write quarter."
+  ],
+  "why": "The shape makes the same turn each time, so we turn the last one once more.",
+  "say": [
+   "Same turn each time.",
+   "A quarter turn.",
+   "Counterclockwise."
+  ],
+  "answer": "quarter (draw the half circle turned 1 more quarter turn counterclockwise)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 104, 104], ["ring", 120, 2, 104, 104]]}, [{"k": "own", "marks": [["ring", 2, 2, 104, 104], ["ring", 120, 2, 104, 104]], "h": 150}, {"k": "gk", "p": [["turn", 0, -90, "quarter turn"]]}], [{"k": "own", "marks": [["ring", 120, 2, 104, 104], ["ring", 238, 2, 104, 104]], "h": 150}, {"k": "gk", "p": [["turn", 270, -90, "quarter turn"]]}], [{"k": "own", "marks": [["ring", 238, 2, 104, 104], ["ring", 356, 2, 104, 104], ["t", 408, 54, "?", "k", 30]], "h": 150}, {"k": "gk", "p": [["turn", 180, -90, "quarter turn"]]}], [{"k": "own", "marks": [["path", "M391.4 20.7A33.3 33.3 0 0 1 391.4 87.3Z", "b"]], "h": 150}, {"k": "gk", "p": [["eq", "a {b:quarter} turn", 38]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the next arrow and how far it turns each time.",
+  "steps": [
+   "Arrow 1 points up. Arrow 2 points right.",
+   "Up to right is a quarter turn clockwise.",
+   "Arrow 2 to arrow 3: right to down. The same turn.",
+   "Turn arrow 3 a quarter turn clockwise: down to left.",
+   "So draw the arrow pointing left. Write quarter."
+  ],
+  "why": "It is one arrow making the same quarter turn each time.",
+  "say": [
+   "Up, right, down.",
+   "A quarter turn each time.",
+   "Next it points left."
+  ],
+  "answer": "quarter; the next arrow points left",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 104, 104], ["ring", 120, 2, 104, 104], ["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "quarter turn", "k", 20]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["t", 290, 124, "down", "b", 24], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "quarter turn", "k", 20], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "quarter turn", "k", 20]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["t", 290, 124, "down", "b", 24], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "quarter turn", "k", 20], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "quarter turn", "k", 20], ["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "quarter turn", "k", 20], ["t", 408, 124, "left", "b", 24], ["t", 408, 54, "?", "r", 34]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["t", 290, 124, "down", "b", 24], ["t", 408, 124, "left", "b", 24], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "quarter turn", "k", 20], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "quarter turn", "k", 20], ["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "quarter turn", "k", 20], ["path", "M445.0,68.8 L404.3,68.8 L404.3,74.3 L371.0,54.0 L404.3,33.7 L404.3,39.2 L445.0,39.2 Z", "r"]], "crop": [-2.0, -60, 466.0, 198.0]}],
+  "seePics": [-1, {"k": "own", "marks": [["ring", 120, 2, 104, 104], ["ring", 238, 2, 104, 104], ["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["t", 290, 124, "down", "b", 24], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "1st turn", "k", 20], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "same turn", "k", 20]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["t", 290, 124, "down", "b", 24], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "same turn", "k", 20], ["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "same turn", "k", 20], ["t", 408, 54, "?", "r", 34]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "same turn", "k", 20], ["t", 408, 54, "?", "r", 34], ["t", 231.0, 155.9, "? turn each time", "r", 30]], "crop": [-2.0, -60, 466.0, 233.8]}]
+ },
+ "wedo-0": {
+  "goal": "We find: the next triangle and the turn.",
+  "steps": [
+   "Compare triangle 1 and triangle 2.",
+   "Triangle 2 is upside down: 2 quarter turns.",
+   "2 quarter turns is a half turn.",
+   "Check triangle 2 to triangle 3: the same turn.",
+   "So draw the next triangle upside down. Circle half."
+  ],
+  "why": "Upside down is 2 quarter turns, and 2 quarter turns make a half turn.",
+  "say": [
+   "It flips upside down.",
+   "2 quarters is a half turn.",
+   "Next is upside down."
+  ],
+  "answer": "half; the next triangle is upside down (like the 2nd)",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 104, 104], ["ring", 120, 2, 104, 104]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "2 quarter turns", "k", 18]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "half turn", "k", 20]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "half turn", "k", 20], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "half turn", "k", 20]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "half turn", "k", 20], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "half turn", "k", 20], ["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "half turn", "k", 20], ["path", "M437.6,83.6 L437.6,24.4 L378.4,24.4 Z", "g"]], "crop": [-2.0, -60, 466.0, 198.0]}],
+  "seePics": [-1, {"k": "own", "marks": [["ring", 120, 2, 104, 104], ["ring", 238, 2, 104, 104], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "1st turn", "k", 20], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "same turn", "k", 20]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "same turn", "k", 20], ["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "same turn", "k", 20], ["t", 408, 54, "?", "r", 34]], "crop": [-2.0, -60, 466.0, 198.0]}, {"k": "own", "marks": [["t", 408, 54, "?", "r", 34], ["t", 231.0, 155.9, "? turn each time", "r", 30]], "crop": [-2.0, -60, 466.0, 233.8]}]
+ },
+ "wedo-2": {
+  "goal": "We find: how far and which way the flag turns each time.",
+  "steps": [
+   "Flag 1 points up. Flag 2 points left.",
+   "Up to left is 1 quarter turn.",
+   "Clock hands go the other way, so it is counterclockwise.",
+   "Check: left to down, then down to right. The same turn.",
+   "So the flag makes a quarter turn counterclockwise each time."
+  ],
+  "why": "Each flag is 1 quarter turn from the one before, against the clock hands.",
+  "say": [
+   "Up, left, down, right.",
+   "A quarter turn.",
+   "Counterclockwise."
+  ],
+  "answer": "quarter; counterclockwise (or three-quarter; clockwise)"
+ },
+ "wedo-3": {
+  "goal": "We find: the next 2 shapes.",
+  "steps": [
+   "The shapes go triangle, arrow, triangle, arrow.",
+   "Each triangle is a quarter turn clockwise from the last triangle.",
+   "Each arrow is a quarter turn clockwise: up, then right.",
+   "Next triangle: 1 more quarter turn, a half turn from the first.",
+   "Next arrow: right turns to down.",
+   "So draw a triangle, half turned from the first, then an arrow pointing down."
+  ],
+  "why": "The 2 shapes take turns, and each one makes a quarter turn clockwise.",
+  "say": [
+   "Triangle, arrow, triangle, arrow.",
+   "Each one turns a quarter.",
+   "Next: triangle, then arrow down."
+  ],
+  "answer": "a triangle turned a half turn from the first; an arrow pointing down",
+  "keep": [{"k": "own", "marks": [["t", 54, 124, "triangle", "b", 20], ["t", 172, 124, "arrow", "b", 20], ["t", 290, 124, "triangle", "b", 20], ["t", 408, 124, "arrow", "b", 20]], "crop": [-2.0, -60, 702.0, 198.0]}, {"k": "own", "marks": [["ring", 2, 2, 104, 104], ["ring", 238, 2, 104, 104], ["path", "M62.0,0.0 Q172.0,-68.0 282.0,0.0 M277.9,-8.0 L282.0,0.0 L273.0,-0.0", "o"], ["t", 172.0, -50.0, "quarter turn", "k", 20]], "crop": [-2.0, -60, 702.0, 198.0]}, {"k": "own", "marks": [["ring", 120, 2, 104, 104], ["ring", 356, 2, 104, 104], ["t", 172, 124, "up", "b", 24], ["t", 408, 124, "right", "b", 24], ["path", "M180.0,0.0 Q290.0,-68.0 400.0,0.0 M395.9,-8.0 L400.0,0.0 L391.0,-0.0", "o"], ["t", 290.0, -50.0, "quarter turn", "k", 20]], "crop": [-2.0, -60, 702.0, 198.0]}, {"k": "own", "marks": [["path", "M298.0,0.0 Q408.0,-68.0 518.0,0.0 M513.9,-8.0 L518.0,0.0 L509.0,-0.0", "o"], ["t", 408.0, -50.0, "quarter turn", "k", 20], ["ring", 238, 2, 104, 104], ["t", 526, 54, "?", "r", 30]], "crop": [-2.0, -60, 702.0, 198.0]}, {"k": "own", "marks": [["path", "M416.0,0.0 Q526.0,-68.0 636.0,0.0 M631.9,-8.0 L636.0,0.0 L627.0,-0.0", "o"], ["t", 526.0, -50.0, "quarter turn", "k", 20], ["ring", 356, 2, 104, 104], ["t", 408, 124, "right", "b", 24], ["t", 644, 124, "down", "b", 24], ["t", 644, 54, "?", "r", 30]], "crop": [-2.0, -60, 702.0, 198.0]}, {"k": "own", "marks": [["path", "M555.6,83.6 L555.6,24.4 L496.4,24.4 Z", "g"], ["path", "M658.8,17.0 L658.8,57.7 L664.3,57.7 L644.0,91.0 L623.7,57.7 L629.2,57.7 L629.2,17.0 Z", "r"], ["t", 526, 124, "triangle", "b", 20], ["t", 644, 124, "down", "b", 24]], "crop": [-2.0, -60, 702.0, 198.0]}],
+  "seePics": [-1, {"k": "own", "marks": [["path", "M62.0,0.0 Q172.0,-68.0 282.0,0.0 M277.9,-8.0 L282.0,0.0 L273.0,-0.0", "o"], ["t", 172.0, -50.0, "same turn", "k", 20], ["ring", 2, 2, 104, 104], ["ring", 238, 2, 104, 104]], "crop": [-2.0, -60, 702.0, 198.0]}, {"k": "own", "marks": [["path", "M298.0,0.0 Q408.0,-68.0 518.0,0.0 M513.9,-8.0 L518.0,0.0 L509.0,-0.0", "o"], ["t", 408.0, -50.0, "same turn", "k", 20], ["t", 526, 54, "?", "r", 30], ["t", 644, 54, "?", "r", 30]], "crop": [-2.0, -60, 702.0, 198.0]}, {"k": "own", "marks": [["path", "M416.0,0.0 Q526.0,-68.0 636.0,0.0 M631.9,-8.0 L636.0,0.0 L627.0,-0.0", "o"], ["t", 526.0, -50.0, "same turn", "k", 20], ["t", 526, 54, "?", "r", 30], ["t", 644, 54, "?", "r", 30]], "crop": [-2.0, -60, 702.0, 198.0]}]
+ },
+ "youdo-0": {
+  "goal": "We find: the next arrow.",
+  "steps": [
+   "The arrows go up, down, up, down.",
+   "Up to down is a half turn.",
+   "Each arrow is a half turn from the one before.",
+   "The last arrow points down. A half turn makes it point up.",
+   "So draw an arrow pointing up."
+  ],
+  "why": "The arrow makes a half turn each time, so down turns to up.",
+  "say": [
+   "Up, down, up, down.",
+   "A half turn each time.",
+   "Next it points up."
+  ],
+  "answer": "an arrow pointing up",
+  "keep": [{"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "down", "b", 24], ["t", 290, 124, "up", "b", 24], ["t", 408, 124, "down", "b", 24]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["ring", 2, 2, 104, 104], ["ring", 120, 2, 104, 104], ["t", 54, 124, "up", "b", 24], ["t", 172, 124, "down", "b", 24], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "half turn", "k", 20]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "down", "b", 24], ["t", 290, 124, "up", "b", 24], ["t", 408, 124, "down", "b", 24], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "half turn", "k", 20], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "half turn", "k", 20], ["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "half turn", "k", 20]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 408, 124, "down", "b", 24], ["path", "M416.0,0.0 Q467.0,-40.0 518.0,0.0 M514.9,-8.4 L518.0,0.0 L509.1,-1.0", "o"], ["t", 467.0, -36.0, "half turn", "k", 20], ["ring", 356, 2, 104, 104], ["t", 526, 54, "?", "r", 34], ["t", 526, 124, "up", "b", 24]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "down", "b", 24], ["t", 290, 124, "up", "b", 24], ["t", 408, 124, "down", "b", 24], ["t", 526, 124, "up", "b", 24], ["path", "M511.2,91.0 L511.2,50.3 L505.7,50.3 L526.0,17.0 L546.3,50.3 L540.8,50.3 L540.8,91.0 Z", "r"]], "crop": [-2.0, -60, 584.0, 198.0]}],
+  "seePics": [-1, {"k": "own", "marks": [["ring", 120, 2, 104, 104], ["ring", 238, 2, 104, 104], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "1st turn", "k", 18], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "same turn", "k", 18]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["ring", 356, 2, 104, 104], ["path", "M416.0,0.0 Q467.0,-40.0 518.0,0.0 M514.9,-8.4 L518.0,0.0 L509.1,-1.0", "o"], ["t", 467.0, -36.0, "same turn", "k", 18], ["t", 526, 54, "?", "r", 34]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 526, 54, "?", "r", 34], ["t", 290.0, 160.5, "Which way: up or down?", "r", 30]], "crop": [-2.0, -60, 584.0, 242.9]}]
+ },
+ "youdo-2": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "Compare house 1 and house 2.",
+   "House 2 is upside down.",
+   "That is 2 quarter turns: a half turn.",
+   "So circle half turn."
+  ],
+  "why": "Upside down is 2 quarter turns, which is a half turn.",
+  "say": [
+   "Compare 2 houses.",
+   "It is upside down.",
+   "A half turn."
+  ],
+  "answer": "half turn"
+ },
+ "youdo-3": {
+  "goal": "We find: how far and which way the triangle turns each time.",
+  "steps": [
+   "Put a pencil on triangle 1. Turn it to match triangle 2.",
+   "It is 1 quarter turn.",
+   "It turns the way clock hands go: clockwise.",
+   "Check triangle 2 to triangle 3: the same turn.",
+   "So the triangle makes a quarter turn clockwise each time."
+  ],
+  "why": "Each triangle is 1 quarter turn from the one before, the way clock hands go.",
+  "say": [
+   "Compare 2 triangles.",
+   "A quarter turn.",
+   "Clockwise."
+  ],
+  "answer": "quarter; clockwise"
+ },
+ "youdo-4": {
+  "goal": "We find: the next 2 flags.",
+  "steps": [
+   "The flags point up, right, down.",
+   "Each flag is a quarter turn clockwise.",
+   "Turn the last flag 1 quarter turn clockwise: down to left.",
+   "Turn it 1 more quarter turn: left to up.",
+   "So draw a flag pointing left, then the first flag again, pointing up."
+  ],
+  "why": "4 quarter turns make a full turn, so the 5th flag is the same as the first.",
+  "say": [
+   "Up, right, down.",
+   "Next it points left.",
+   "Then up again."
+  ],
+  "answer": "a flag pointing left (a quarter turn more), then the first flag again (pointing up)",
+  "keep": [{"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["t", 290, 124, "down", "b", 24]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["t", 290, 124, "down", "b", 24], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "quarter turn", "k", 18], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "quarter turn", "k", 18]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 290, 124, "down", "b", 24], ["ring", 238, 2, 104, 104], ["t", 408, 124, "left", "b", 24], ["t", 408, 54, "?", "r", 34], ["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "quarter turn", "k", 18]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 290, 124, "down", "b", 24], ["t", 408, 124, "left", "b", 24], ["t", 526, 124, "up", "b", 24], ["t", 526, 54, "?", "r", 34], ["path", "M445.0,72.5 L371.0,72.5", "b"], ["path", "M371.0,72.5 L387.7,24.4 L404.3,72.5 Z", "b"], ["path", "M416.0,0.0 Q467.0,-40.0 518.0,0.0 M514.9,-8.4 L518.0,0.0 L509.1,-1.0", "o"], ["t", 467.0, -36.0, "quarter turn", "k", 18]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 54, 124, "up", "b", 24], ["t", 172, 124, "right", "b", 24], ["t", 290, 124, "down", "b", 24], ["t", 408, 124, "left", "b", 24], ["t", 526, 124, "up", "b", 24], ["path", "M445.0,72.5 L371.0,72.5", "b"], ["path", "M371.0,72.5 L387.7,24.4 L404.3,72.5 Z", "b"], ["path", "M507.5,91.0 L507.5,17.0", "b"], ["path", "M507.5,17.0 L555.6,33.7 L507.5,50.3 Z", "b"]], "crop": [-2.0, -60, 584.0, 198.0]}],
+  "seePics": [-1, {"k": "own", "marks": [["ring", 120, 2, 104, 104], ["ring", 238, 2, 104, 104], ["path", "M62.0,0.0 Q113.0,-40.0 164.0,0.0 M160.9,-8.4 L164.0,0.0 L155.1,-1.0", "o"], ["t", 113.0, -36.0, "1st turn", "k", 18], ["path", "M180.0,0.0 Q231.0,-40.0 282.0,0.0 M278.9,-8.4 L282.0,0.0 L273.1,-1.0", "o"], ["t", 231.0, -36.0, "same turn", "k", 18]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["ring", 238, 2, 104, 104], ["t", 408, 54, "?", "r", 34], ["t", 526, 54, "?", "r", 34], ["path", "M298.0,0.0 Q349.0,-40.0 400.0,0.0 M396.9,-8.4 L400.0,0.0 L391.1,-1.0", "o"], ["t", 349.0, -36.0, "same turn", "k", 18], ["path", "M416.0,0.0 Q467.0,-40.0 518.0,0.0 M514.9,-8.4 L518.0,0.0 L509.1,-1.0", "o"], ["t", 467.0, -36.0, "same turn", "k", 18]], "crop": [-2.0, -60, 584.0, 198.0]}, {"k": "own", "marks": [["t", 408, 54, "?", "r", 34], ["t", 526, 54, "?", "r", 34], ["t", 290.0, 160.5, "Which way does each flag point?", "r", 30]], "crop": [-2.0, -60, 584.0, 242.9]}]
+ },
+ "pre-2": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "The part that repeats is triangle, arrow.",
+   "The last shape is a triangle. Say the part again from it.",
+   "So an arrow comes next."
+  ],
+  "why": "The 2 shapes take turns.",
+  "say": [
+   "The 2 shapes take turns.",
+   "Triangle, arrow repeats.",
+   "Then an arrow comes."
+  ],
+  "answer": "an arrow"
+ },
+ "exit-1": {
+  "goal": "We find: the turn that matches a quarter turn counterclockwise.",
+  "steps": [
+   "Start up. A quarter turn counterclockwise points left.",
+   "A half turn points down.",
+   "A three-quarter turn clockwise points left.",
+   "A full turn points up again.",
+   "So circle b) a three-quarter turn clockwise."
+  ],
+  "why": "Both turns end in the same place.",
+  "say": [
+   "A quarter one way",
+   "is 3 quarters the other way."
+  ],
+  "answer": "b) a three-quarter turn clockwise."
+ },
+ "youdo-5": {
+  "goal": "We find: the turn that matches a three-quarter turn clockwise.",
+  "steps": [
+   "Start up. A three-quarter turn clockwise points left.",
+   "A half turn points down.",
+   "A quarter turn counterclockwise points left.",
+   "A full turn points up again.",
+   "So circle b) a quarter turn counterclockwise."
+  ],
+  "why": "Both turns end in the same place.",
+  "say": [
+   "3 quarters one way",
+   "is a quarter the other way."
+  ],
+  "answer": "b) a quarter turn counterclockwise."
+ },
+ "warm-2": {
+  "goal": "We decide: is 1 fourth shaded?",
+  "steps": [
+   "The circle has 4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is 1 of 4 equal parts.",
+   "So yes, 1 fourth is shaded. Circle yes."
+  ],
+  "why": "1 fourth means 1 of 4 equal parts.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is shaded."
+  ],
+  "answer": "Yes, 1 fourth is shaded.",
+  "pic": {
+   "fp": "1jlv5ox",
+   "see": [
+    ["Look at the circle. Count the equal parts.", {"k": "own"}],
+    ["There are 4 equal parts.", {"k": "own", "marks": [["t", 75, 33, "1", "r", 30], ["t", 75, 75, "2", "r", 30], ["t", 33, 75, "3", "r", 30], ["t", 33, 33, "4", "r", 30]]}],
+    ["Now look for the shaded part. How many parts are shaded?", {"k": "own", "marks": [["path", "M54 54V4A50 50 0 0 1 104 54Z", "o"]]}],
+    ["1 part is shaded.", {"k": "own", "marks": [["path", "M54 54V4A50 50 0 0 1 104 54Z", "o"], ["t", 75, 33, "1", "r", 34]]}],
+    ["So is 1 of the 4 equal parts shaded? Circle yes or no.", [{"k": "own", "h": 260}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We decide: is it a quarter turn or a half turn?",
+  "steps": [
+   "The arrow starts up. It ends down.",
+   "It passes 2 quarters.",
+   "So 2 quarters make a half turn. Circle half."
+  ],
+  "why": "After a half turn, the arrow points the opposite way.",
+  "say": [
+   "Up, then down.",
+   "2 quarters make a half.",
+   "It is a half turn."
+  ],
+  "answer": "It is a half turn.",
+  "pic": {
+   "fp": "g31vo6",
+   "see": [
+    ["The gray arrow is the start. The red arrow is the end.", {"k": "own"}],
+    ["Draw a +. It makes 4 quarters. How many quarters does the blue arrow pass?", {"k": "own", "marks": [["line", 59, 8, 59, 110, "n"], ["line", 8, 59, 110, 59, "n"]]}],
+    ["It passes 2 quarters.", {"k": "own", "marks": [["line", 59, 8, 59, 110, "n"], ["line", 8, 59, 110, 59, "n"], ["t", 82, 37, "1", "b", 32], ["t", 82, 81, "2", "b", 32]]}],
+    ["So what do 2 quarters make? Circle quarter turn or half turn.", [{"k": "own", "marks": [["line", 59, 8, 59, 110, "n"], ["line", 8, 59, 110, 59, "n"], ["t", 82, 37, "1", "b", 30], ["t", 82, 81, "2", "b", 30]], "h": 250}, {"k": "cards", "items": ["quarter turn", "half turn"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: which turn is clockwise.",
+  "steps": [
+   "Clockwise is the way clock hands go: from the top to the right.",
+   "A goes from the top to the right.",
+   "B goes from the top to the left.",
+   "So A is clockwise. Circle A."
+  ],
+  "why": "Clock hands go from the top to the right.",
+  "say": [
+   "Clock hands go this way.",
+   "A goes like a clock.",
+   "A is clockwise."
+  ],
+  "answer": "Turn A is clockwise.",
+  "pic": {
+   "fp": "pmbapc",
+   "see": [
+    ["Look at the 2 blue arrows. They go different ways.", {"k": "own"}],
+    ["Look at the clock. The hands go this way: clockwise.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 15], "r": 80}]]}]],
+    ["Trace arrow A with your finger. Does it go the same way as the clock?", [{"k": "own", "marks": [["ring", 1, 1, 110, 108]], "h": 170}, {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 15], "r": 80}]]}]],
+    ["Trace arrow B with your finger. Does it go the same way as the clock?", [{"k": "own", "marks": [["ring", 125, 1, 110, 108]], "h": 170}, {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 15], "r": 80}]]}]],
+    ["So circle the turn that goes like the clock.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 15], "r": 80}]]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: who is right, Khadija, Mo or both?",
+  "steps": [
+   "The house points up, then left.",
+   "Khadija: 1 quarter turn counterclockwise goes from up to left.",
+   "Mo: 3 quarter turns clockwise go right, down, left.",
+   "So both turns stop on the left. Circle c) both."
+  ],
+  "why": "1 quarter turn one way ends in the same place as 3 quarter turns the other way.",
+  "say": [
+   "1 quarter turn counterclockwise: left.",
+   "3 quarter turns clockwise: left.",
+   "Both are right."
+  ],
+  "answer": "c) Both Khadija and Mo are right.",
+  "pic": {
+   "fp": "gwq8d9",
+   "make": [
+    ["Cut out 2 paper houses. Point them both up.", {"k": "shape", "shapes": [{"p": [[0.0, 37.0], [27.7, 7.4], [27.7, -31.4], [-27.7, -31.4], [-27.7, 7.4]], "c": "o", "t": "Khadija"}, {"p": [[0.0, 37.0], [27.7, 7.4], [27.7, -31.4], [-27.7, -31.4], [-27.7, 7.4]], "c": "o", "t": "Mo"}]}],
+    ["Turn Khadija's house a quarter turn counterclockwise. Which way does it point?", [{"k": "shape", "shapes": [{"p": [[0.0, 37.0], [27.7, 7.4], [27.7, -31.4], [-27.7, -31.4], [-27.7, 7.4]], "c": "o", "t": "Khadija"}]}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 0 939.8 -15.0", "r"], ["arrow", 939.8, -15.0, 938.0, -0.0, "r"]], "crop": [850, -104, 300, 208], "h": 200}]],
+    ["It points left.", {"k": "shape", "shapes": [{"p": [[-37.0, 0.0], [-7.4, 27.7], [31.4, 27.7], [31.4, -27.7], [-7.4, -27.7]], "c": "o", "t": "Khadija"}, {"p": [[0.0, 37.0], [27.7, 7.4], [27.7, -31.4], [-27.7, -31.4], [-27.7, 7.4]], "c": "o", "t": "Mo"}]}],
+    ["Now turn Mo's house clockwise: 1, 2, 3 quarter turns.", {"k": "shape", "shapes": [{"p": [[0.0, 37.0], [27.7, 7.4], [27.7, -31.4], [-27.7, -31.4], [-27.7, 7.4]], "c": "o", "t": "start"}, {"p": [[37.0, 0.0], [7.4, -27.7], [-31.4, -27.7], [-31.4, 27.7], [7.4, 27.7]], "c": "o", "t": "1"}, {"p": [[0.0, -37.0], [-27.7, -7.4], [-27.7, 31.4], [27.7, 31.4], [27.7, -7.4]], "c": "o", "t": "2"}, {"p": [[-20, -32], [20, -32], [20, 38], [-20, 38]], "c": "w", "t": "3", "in": "?"}]}],
+    ["Put the 2 houses side by side. Do they point the same way?", {"k": "shape", "shapes": [{"p": [[-37.0, 0.0], [-7.4, 27.7], [31.4, 27.7], [31.4, -27.7], [-7.4, -27.7]], "c": "o", "t": "Khadija"}, {"p": [[-20, -32], [20, -32], [20, 38], [-20, 38]], "c": "w", "t": "Mo", "in": "?"}]}]
+   ],
+   "see": [
+    ["Look at the first 2 houses. The house points up, then left.", {"k": "own", "marks": [["ring", 2, 2, 222, 104]]}],
+    ["Khadija: 1 quarter turn counterclockwise. Where does it stop?", [{"k": "own", "marks": [["ring", 2, 2, 222, 104]], "h": 130}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 0 939.8 -15.0", "r"], ["arrow", 939.8, -15.0, 938.0, -0.0, "r"], ["t", 1000.0, -92.0, "start", "k", 20]], "crop": [850, -104, 300, 208], "h": 230}]],
+    ["It stops on the left, like house 2.", [{"k": "own", "marks": [["ring", 120, 2, 104, 104]], "h": 130}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 0 939.8 -15.0", "r"], ["arrow", 939.8, -15.0, 938.0, -0.0, "r"], ["t", 1000.0, -92.0, "start", "k", 20], ["t", 884, 0, "left", "r", 20]], "crop": [850, -104, 300, 208], "h": 230}]],
+    ["Mo: 3 quarter turns clockwise. Here are 2 of them. Do 1 more.", [{"k": "own", "marks": [["ring", 2, 2, 222, 104]], "h": 130}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 1 1060.2 -15.0", "b"], ["arrow", 1060.2, -15.0, 1062.0, -0.0, "b"], ["path", "M1062.0 -0.0A62 62 0 0 1 1015.0 60.2", "b"], ["arrow", 1015.0, 60.2, 1000.0, 62.0, "b"], ["t", 1000.0, -92.0, "start", "k", 20], ["t", 1025, -25, "1", "b", 24], ["t", 1025, 25, "2", "b", 24], ["t", 975, 25, "3 ?", "o", 24]], "crop": [850, -104, 300, 208], "h": 230}]],
+    ["So does Mo's turn stop like house 2 too? Circle who is right.", [{"k": "own", "marks": [["ring", 120, 2, 104, 104]], "h": 170}, {"k": "cards", "items": ["a) Khadija", "b) Mo", "c) both"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the shape that comes next.",
+  "steps": [
+   "The house points up, right, down.",
+   "It makes a quarter turn clockwise each time.",
+   "Turn the last house 1 more quarter turn.",
+   "So the next house points left. Circle A."
+  ],
+  "why": "The same turn happens each time.",
+  "say": [
+   "Up, right, down.",
+   "A quarter turn clockwise.",
+   "Next it points left: A."
+  ],
+  "answer": "A comes next. The house points left.",
+  "pic": {
+   "fp": "wob65e",
+   "make": [
+    ["Cut out a paper house. Point it up.", {"k": "shape", "shapes": [{"p": [[0.0, 37.0], [27.7, 7.4], [27.7, -31.4], [-27.7, -31.4], [-27.7, 7.4]], "c": "o", "t": "start"}]}],
+    ["Make a quarter turn clockwise. It points right.", {"k": "shape", "shapes": [{"p": [[0.0, 37.0], [27.7, 7.4], [27.7, -31.4], [-27.7, -31.4], [-27.7, 7.4]], "c": "o", "t": "start"}, {"p": [[37.0, 0.0], [7.4, -27.7], [-31.4, -27.7], [-31.4, 27.7], [7.4, 27.7]], "c": "o", "t": "1 turn"}]}],
+    ["Make 1 more quarter turn clockwise. It points down.", {"k": "shape", "shapes": [{"p": [[0.0, 37.0], [27.7, 7.4], [27.7, -31.4], [-27.7, -31.4], [-27.7, 7.4]], "c": "o", "t": "start"}, {"p": [[37.0, 0.0], [7.4, -27.7], [-31.4, -27.7], [-31.4, 27.7], [7.4, 27.7]], "c": "o", "t": "1 turn"}, {"p": [[0.0, -37.0], [-27.7, -7.4], [-27.7, 31.4], [27.7, 31.4], [27.7, -7.4]], "c": "o", "t": "2 turns"}]}],
+    ["Turn it 1 more time. Which picture on the card does it match?", [{"k": "shape", "shapes": [{"p": [[0.0, -37.0], [-27.7, -7.4], [-27.7, 31.4], [27.7, 31.4], [27.7, -7.4]], "c": "o", "t": "2 turns"}]}, {"k": "own", "crop": [326, 0, 326, 126], "h": 150}]]
+   ],
+   "see": [
+    ["Point to each house in the pattern. It points up, right, down.", {"k": "own", "marks": [["path", "M-1 -1H279V87H-1Z", "b"]], "crop": [-4, -6, 660, 134]}],
+    ["What turn does it make each time?", {"k": "own", "marks": [["t", 91, -16, "?", "o", 26], ["t", 187, -16, "?", "o", 26]], "crop": [-2, -38, 660, 166]}],
+    ["It makes a quarter turn clockwise each time.", {"k": "own", "marks": [["path", "M52 -4Q91 -30 126 -8", "r"], ["arrow", 126, -8, 134, -1, "r"], ["path", "M148 -4Q187 -30 222 -8", "r"], ["arrow", 222, -8, 230, -1, "r"]], "crop": [-2, -38, 660, 166]}],
+    ["Look at the last house. Do the same turn 1 more time.", [{"k": "own", "marks": [["ring", 193, 1, 84, 84]], "h": 120}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 1 1060.2 -15.0", "n"], ["arrow", 1060.2, -15.0, 1062.0, -0.0, "n"], ["path", "M1062.0 -0.0A62 62 0 0 1 1015.0 60.2", "n"], ["arrow", 1015.0, 60.2, 1000.0, 62.0, "n"], ["t", 1000, 97, "start here", "r", 18], ["dot", 1000, 62, "r"], ["t", 975, 22, "?", "o", 28]], "crop": [850, -104, 300, 208], "h": 230}]],
+    ["So circle the shape that comes next: A, B or C.", {"k": "own", "marks": [["path", "M323 -1H648V129H323Z", "b"]], "crop": [-4, -6, 660, 140]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the shape that comes next.",
+  "steps": [
+   "The round side is up, right, down.",
+   "It makes a quarter turn clockwise each time.",
+   "Turn the last half circle 1 more quarter turn.",
+   "So the round side goes to the left. Circle A."
+  ],
+  "why": "The same turn happens each time.",
+  "say": [
+   "Up, right, down.",
+   "A quarter turn clockwise.",
+   "Next: round side left. A."
+  ],
+  "answer": "A comes next. The round side is on the left.",
+  "pic": {
+   "fp": "wob65e",
+   "make": [
+    ["Cut out a paper half circle. Put the round side up.", {"k": "shape", "shapes": [{"p": [[-25.0, 0.0], [-24.6, 4.3], [-23.5, 8.6], [-21.7, 12.5], [-19.2, 16.1], [-16.1, 19.2], [-12.5, 21.7], [-8.6, 23.5], [-4.3, 24.6], [0.0, 25.0], [4.3, 24.6], [8.6, 23.5], [12.5, 21.7], [16.1, 19.2], [19.2, 16.1], [21.7, 12.5], [23.5, 8.6], [24.6, 4.3], [25.0, 0.0]], "c": "y", "t": "start"}]}],
+    ["Make a quarter turn clockwise. The round side is on the right.", {"k": "shape", "shapes": [{"p": [[-25.0, 0.0], [-24.6, 4.3], [-23.5, 8.6], [-21.7, 12.5], [-19.2, 16.1], [-16.1, 19.2], [-12.5, 21.7], [-8.6, 23.5], [-4.3, 24.6], [0.0, 25.0], [4.3, 24.6], [8.6, 23.5], [12.5, 21.7], [16.1, 19.2], [19.2, 16.1], [21.7, 12.5], [23.5, 8.6], [24.6, 4.3], [25.0, 0.0]], "c": "y", "t": "start"}, {"p": [[-0.0, 25.0], [4.3, 24.6], [8.6, 23.5], [12.5, 21.7], [16.1, 19.2], [19.2, 16.1], [21.7, 12.5], [23.5, 8.6], [24.6, 4.3], [25.0, 0.0], [24.6, -4.3], [23.5, -8.6], [21.7, -12.5], [19.2, -16.1], [16.1, -19.2], [12.5, -21.7], [8.6, -23.5], [4.3, -24.6], [0.0, -25.0]], "c": "y", "t": "1 turn"}]}],
+    ["Make 1 more quarter turn clockwise. The round side is down.", {"k": "shape", "shapes": [{"p": [[-25.0, 0.0], [-24.6, 4.3], [-23.5, 8.6], [-21.7, 12.5], [-19.2, 16.1], [-16.1, 19.2], [-12.5, 21.7], [-8.6, 23.5], [-4.3, 24.6], [0.0, 25.0], [4.3, 24.6], [8.6, 23.5], [12.5, 21.7], [16.1, 19.2], [19.2, 16.1], [21.7, 12.5], [23.5, 8.6], [24.6, 4.3], [25.0, 0.0]], "c": "y", "t": "start"}, {"p": [[-0.0, 25.0], [4.3, 24.6], [8.6, 23.5], [12.5, 21.7], [16.1, 19.2], [19.2, 16.1], [21.7, 12.5], [23.5, 8.6], [24.6, 4.3], [25.0, 0.0], [24.6, -4.3], [23.5, -8.6], [21.7, -12.5], [19.2, -16.1], [16.1, -19.2], [12.5, -21.7], [8.6, -23.5], [4.3, -24.6], [0.0, -25.0]], "c": "y", "t": "1 turn"}, {"p": [[25.0, 0.0], [24.6, -4.3], [23.5, -8.6], [21.7, -12.5], [19.2, -16.1], [16.1, -19.2], [12.5, -21.7], [8.6, -23.5], [4.3, -24.6], [0.0, -25.0], [-4.3, -24.6], [-8.6, -23.5], [-12.5, -21.7], [-16.1, -19.2], [-19.2, -16.1], [-21.7, -12.5], [-23.5, -8.6], [-24.6, -4.3], [-25.0, -0.0]], "c": "y", "t": "2 turns"}]}],
+    ["Turn it 1 more time. Which picture on the card does it match?", [{"k": "shape", "shapes": [{"p": [[25.0, 0.0], [24.6, -4.3], [23.5, -8.6], [21.7, -12.5], [19.2, -16.1], [16.1, -19.2], [12.5, -21.7], [8.6, -23.5], [4.3, -24.6], [0.0, -25.0], [-4.3, -24.6], [-8.6, -23.5], [-12.5, -21.7], [-16.1, -19.2], [-19.2, -16.1], [-21.7, -12.5], [-23.5, -8.6], [-24.6, -4.3], [-25.0, -0.0]], "c": "y", "t": "2 turns"}]}, {"k": "own", "crop": [326, 0, 326, 126], "h": 150}]]
+   ],
+   "see": [
+    ["Point to each half circle in the pattern. The round side is up, right, down.", {"k": "own", "marks": [["path", "M-1 -1H279V87H-1Z", "b"]], "crop": [-4, -6, 660, 134]}],
+    ["What turn does it make each time?", {"k": "own", "marks": [["t", 91, -16, "?", "o", 26], ["t", 187, -16, "?", "o", 26]], "crop": [-2, -38, 660, 166]}],
+    ["It makes a quarter turn clockwise each time.", {"k": "own", "marks": [["path", "M52 -4Q91 -30 126 -8", "r"], ["arrow", 126, -8, 134, -1, "r"], ["path", "M148 -4Q187 -30 222 -8", "r"], ["arrow", 222, -8, 230, -1, "r"]], "crop": [-2, -38, 660, 166]}],
+    ["Look at the last half circle. Do the same turn 1 more time.", [{"k": "own", "marks": [["ring", 193, 1, 84, 84]], "h": 120}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 1 1060.2 -15.0", "n"], ["arrow", 1060.2, -15.0, 1062.0, -0.0, "n"], ["path", "M1062.0 -0.0A62 62 0 0 1 1015.0 60.2", "n"], ["arrow", 1015.0, 60.2, 1000.0, 62.0, "n"], ["t", 1000, 97, "start here", "r", 18], ["dot", 1000, 62, "r"], ["t", 975, 22, "?", "o", 28]], "crop": [850, -104, 300, 208], "h": 230}]],
+    ["So circle the shape that comes next: A, B or C.", {"k": "own", "marks": [["path", "M323 -1H648V129H323Z", "b"]], "crop": [-4, -6, 660, 140]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Bilal right that we cannot tell if the squares turn?",
+  "steps": [
+   "A square has 4 equal sides.",
+   "After a quarter turn, the square looks the same.",
+   "With no mark, we cannot see the turn.",
+   "So Bilal is right. Circle True."
+  ],
+  "why": "A square looks the same after every quarter turn.",
+  "say": [
+   "Turn the square.",
+   "It looks the same.",
+   "We cannot see the turn. True."
+  ],
+  "answer": "True. A square looks the same, so we cannot see if it turned.",
+  "pic": {
+   "fp": "xjqjsp",
+   "make": [
+    ["Take a paper square. Mark a dot in one corner.", {"k": "own", "marks": [["fill", 1000, 0, 80, 80, "b"], ["path", "M1000 0H1080V80H1000Z", "n"], ["dot", 1014.5, 14.5, "r"], ["t", 1040, 100, "start", "k", 20]], "crop": [960, -14, 160, 132], "h": 240}],
+    ["Make a quarter turn. Look at the dot. Where does it go?", [{"k": "own", "marks": [["fill", 1000, 0, 80, 80, "b"], ["path", "M1000 0H1080V80H1000Z", "n"], ["dot", 1014.5, 14.5, "r"], ["t", 1040, 100, "start", "k", 20]], "crop": [960, -14, 160, 132], "h": 240}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 1 1060.2 -15.0", "r"], ["arrow", 1060.2, -15.0, 1062.0, -0.0, "r"]], "crop": [850, -104, 300, 208], "h": 190}]],
+    ["The dot goes to the next corner.", {"k": "own", "marks": [["fill", 1000, 0, 80, 80, "b"], ["path", "M1000 0H1080V80H1000Z", "n"], ["dot", 1014.5, 14.5, "r"], ["t", 1040, 100, "start", "k", 20], ["fill", 1130, 0, 80, 80, "b"], ["path", "M1130 0H1210V80H1130Z", "n"], ["dot", 1195.5, 14.5, "r"], ["t", 1170, 100, "1 turn", "k", 20]], "crop": [960, -14, 290, 132], "h": 240}],
+    ["Now use a square with no dot. Turn it. Can your friend see the turn?", {"k": "own", "marks": [["fill", 1000, 0, 80, 80, "b"], ["path", "M1000 0H1080V80H1000Z", "n"], ["t", 1040, 100, "start", "k", 20], ["fill", 1130, 0, 80, 80, "b"], ["path", "M1130 0H1210V80H1130Z", "n"], ["t", 1170, 100, "1 turn", "k", 20]], "crop": [960, -14, 290, 132], "h": 240}]
+   ],
+   "see": [
+    ["Look at the 4 squares. Do they look the same?", {"k": "own"}],
+    ["Put a white mark in one corner of the first square.", {"k": "own", "marks": [["fill", 26, 26, 10, 10, "w"]]}],
+    ["The square makes a quarter turn each time. Where does the mark go?", {"k": "own", "marks": [["fill", 26, 26, 10, 10, "w"], ["t", 148, 46, "?", "y", 30], ["t", 250, 46, "?", "y", 30], ["t", 352, 46, "?", "y", 30]]}],
+    ["The mark goes to the next corner each time.", {"k": "own", "marks": [["fill", 26, 26, 10, 10, "w"], ["fill", 158, 26, 10, 10, "w"], ["fill", 260, 56, 10, 10, "w"], ["fill", 332, 56, 10, 10, "w"]]}],
+    ["So look at the squares with no marks. Can you see the turns? Circle True or False.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: our own pattern of 4 shapes with half turns.",
+  "steps": [
+   "Choose a shape. We choose an arrow.",
+   "Draw it pointing up.",
+   "Make a half turn. It points down.",
+   "So draw up, down, up, down."
+  ],
+  "why": "After a half turn, the shape points the opposite way.",
+  "say": [
+   "A half turn each time.",
+   "Up, down, up, down."
+  ],
+  "answer": "For example, an arrow that points up, down, up, down.",
+  "note": "Many answers. Any shape works if each one is a half turn of the shape before.",
+  "pic": {
+   "fp": "1mgcd5d",
+   "make": [
+    ["Cut out a paper arrow. Point it up.", {"k": "shape", "shapes": [{"p": [[0.0, 38.0], [20.0, 8.0], [8.0, 8.0], [8.0, -32.0], [-8.0, -32.0], [-8.0, 8.0], [-20.0, 8.0]], "c": "r", "t": "start"}]}],
+    ["Make a half turn. Which way does it point now?", [{"k": "shape", "shapes": [{"p": [[0.0, 38.0], [20.0, 8.0], [8.0, 8.0], [8.0, -32.0], [-8.0, -32.0], [-8.0, 8.0], [-20.0, 8.0]], "c": "r", "t": "start"}]}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 1 1060.2 -15.0", "b"], ["arrow", 1060.2, -15.0, 1062.0, -0.0, "b"], ["path", "M1062.0 -0.0A62 62 0 0 1 1015.0 60.2", "b"], ["arrow", 1015.0, 60.2, 1000.0, 62.0, "b"]], "crop": [850, -104, 300, 208], "h": 190}]],
+    ["It points down.", {"k": "shape", "shapes": [{"p": [[0.0, 38.0], [20.0, 8.0], [8.0, 8.0], [8.0, -32.0], [-8.0, -32.0], [-8.0, 8.0], [-20.0, 8.0]], "c": "r", "t": "start"}, {"p": [[0.0, -38.0], [-20.0, -8.0], [-8.0, -8.0], [-8.0, 32.0], [8.0, 32.0], [8.0, -8.0], [20.0, -8.0]], "c": "r", "t": "1 half turn"}]}],
+    ["Make 2 more half turns. Look which way it points each time.", {"k": "shape", "shapes": [{"p": [[0, 38], [20, 8], [8, 8], [8, -32], [-8, -32], [-8, 8], [-20, 8]], "c": "r", "t": "start"}, {"p": [[-0.0, -38.0], [-20.0, -8.0], [-8.0, -8.0], [-8.0, 32.0], [8.0, 32.0], [8.0, -8.0], [20.0, -8.0]], "c": "r", "t": "1"}, {"p": [[-20, -32], [20, -32], [20, 38], [-20, 38]], "c": "w", "t": "2", "in": "?"}, {"p": [[-20, -32], [20, -32], [20, 38], [-20, 38]], "c": "w", "t": "3", "in": "?"}]}]
+   ],
+   "see": [
+    ["Look at the empty box. We need 4 shapes.", {"k": "own", "marks": [["t", 70, 133, "1", "n", 20], ["t", 196, 133, "2", "n", 20], ["t", 322, 133, "3", "n", 20], ["t", 448, 133, "4", "n", 20], ["t", 70, 64, "?", "o", 30], ["t", 196, 64, "?", "o", 30], ["t", 322, 64, "?", "o", 30], ["t", 448, 64, "?", "o", 30]]}],
+    ["Choose a shape. We choose an arrow. Draw it pointing up.", {"k": "own", "marks": [["t", 70, 133, "1", "n", 20], ["t", 196, 133, "2", "n", 20], ["t", 322, 133, "3", "n", 20], ["t", 448, 133, "4", "n", 20], ["path", "M70.0 26.0L90.0 56.0L78.0 56.0L78.0 96.0L62.0 96.0L62.0 56.0L50.0 56.0Z", "r"], ["t", 196, 64, "?", "o", 30], ["t", 322, 64, "?", "o", 30], ["t", 448, 64, "?", "o", 30]]}],
+    ["Now make a half turn. A half turn is 2 quarter turns. Where does it point?", [{"k": "own", "marks": [["t", 70, 133, "1", "n", 20], ["t", 196, 133, "2", "n", 20], ["t", 322, 133, "3", "n", 20], ["t", 448, 133, "4", "n", 20], ["path", "M70.0 26.0L90.0 56.0L78.0 56.0L78.0 96.0L62.0 96.0L62.0 56.0L50.0 56.0Z", "r"], ["t", 196, 64, "?", "o", 30], ["t", 322, 64, "?", "o", 30], ["t", 448, 64, "?", "o", 30]], "h": 150}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000, -80, 1000, 80, "n"], ["line", 920, 0, 1080, 0, "n"], ["path", "M1000.0 -62.0A62 62 0 0 1 1060.2 -15.0", "b"], ["arrow", 1060.2, -15.0, 1062.0, -0.0, "b"], ["path", "M1062.0 -0.0A62 62 0 0 1 1015.0 60.2", "b"], ["arrow", 1015.0, 60.2, 1000.0, 62.0, "b"], ["t", 1025, -25, "1", "b", 24], ["t", 1025, 25, "2", "b", 24]], "crop": [850, -104, 300, 208], "h": 230}]],
+    ["It points the opposite way: down. Draw it.", {"k": "own", "marks": [["t", 70, 133, "1", "n", 20], ["t", 196, 133, "2", "n", 20], ["t", 322, 133, "3", "n", 20], ["t", 448, 133, "4", "n", 20], ["path", "M70.0 26.0L90.0 56.0L78.0 56.0L78.0 96.0L62.0 96.0L62.0 56.0L50.0 56.0Z", "r"], ["path", "M196.0 102.0L176.0 72.0L188.0 72.0L188.0 32.0L204.0 32.0L204.0 72.0L216.0 72.0Z", "r"], ["t", 322, 64, "?", "o", 30], ["t", 448, 64, "?", "o", 30]]}],
+    ["So make 2 more half turns. Draw shape 3 and shape 4.", {"k": "own", "marks": [["t", 70, 133, "1", "n", 20], ["t", 196, 133, "2", "n", 20], ["t", 322, 133, "3", "n", 20], ["t", 448, 133, "4", "n", 20], ["path", "M70.0 26.0L90.0 56.0L78.0 56.0L78.0 96.0L62.0 96.0L62.0 56.0L50.0 56.0Z", "r"], ["path", "M196.0 102.0L176.0 72.0L188.0 72.0L188.0 32.0L204.0 32.0L204.0 72.0L216.0 72.0Z", "r"], ["t", 322, 64, "?", "o", 30], ["t", 448, 64, "?", "o", 30]]}]
+   ]
+  },
+  "fill": ["↑", "↓"]
+ }
+}

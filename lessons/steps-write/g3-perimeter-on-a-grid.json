@@ -1,0 +1,432 @@
+{
+ "warm-2": {
+  "goal": "We find: what fraction is shaded?",
+  "steps": [
+   "Count all the equal parts: 4. Write 4 at the bottom.",
+   "Count the shaded parts: 3. Write 3 at the top.",
+   "So 3/4 is shaded: 3 fourths (quarters)."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3/4.",
+  "say": [
+   "4 equal parts: the denominator.",
+   "3 shaded: the numerator.",
+   "It is 3 fourths."
+  ],
+  "answer": "3/4 is shaded, which is 3 fourths (quarters)."
+ },
+ "ido-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Count the square sides on each side: 9, 3, 9, 3.",
+   "Tick each side as you add it: 9 + 3 = 12. 12 + 9 = 21.",
+   "So 21 + 3 = 24. The perimeter is 24 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 4, 2, 4, 2.",
+   "Tick each side as you add it: 4 + 2 = 6. 6 + 4 = 10.",
+   "So 10 + 2 = 12. The perimeter is 12 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 12 cm."
+  ],
+  "answer": "The perimeter is 12 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 1, 3, 2, 1, 3, 4.",
+   "Tick each side as you add it: 1 + 3 = 4. 4 + 2 = 6.",
+   "Keep going: 6 + 1 = 7. 7 + 3 = 10.",
+   "So 10 + 4 = 14. The perimeter is 14 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 5, 2, 5, 2.",
+   "Tick each side as you add it: 5 + 2 = 7. 7 + 5 = 12.",
+   "So 12 + 2 = 14. The perimeter is 14 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 3, 2, 2, 2, 1, 4.",
+   "Tick each side as you add it: 3 + 2 = 5. 5 + 2 = 7.",
+   "Keep going: 7 + 2 = 9. 9 + 1 = 10.",
+   "So 10 + 4 = 14. The perimeter is 14 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 3, 3, 3, 3.",
+   "Tick each side as you add it: 3 + 3 = 6. 6 + 3 = 9.",
+   "So 9 + 3 = 12. The perimeter is 12 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 12 cm."
+  ],
+  "answer": "The perimeter is 12 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the perimeter of the octagon.",
+  "steps": [
+   "All 8 sides are equal. Each side is 4 cm.",
+   "8 sides of 4 cm: 8 × 4.",
+   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
+   "So 8 × 4 = 32. The perimeter is 32 cm."
+  ],
+  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 4s, 8 jumps.",
+   "The perimeter is 32 cm."
+  ],
+  "answer": "The perimeter is 32 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 7, 2, 7, 2.",
+   "Tick each side as you add it: 7 + 2 = 9. 9 + 7 = 16.",
+   "So 16 + 2 = 18. The perimeter is 18 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm.",
+  "note": "The answer key is empty. The answer (18 cm) is worked out from the card's numbers.",
+  "keep": [-1, -1, -1]
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 6, 2, 6, 2.",
+   "Tick each side as you add it: 6 + 2 = 8. 8 + 6 = 14.",
+   "So 14 + 2 = 16. The perimeter is 16 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "youdo-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides of a rectangle are equal: 7, 4, 7 and 4 cm.",
+   "Start at the dot. Add each side once: 7 + 4 = 11. 11 + 7 = 18.",
+   "So 18 + 4 = 22. The perimeter is 22 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 2, 2, 3, 2, 5, 4.",
+   "Tick each side as you add it: 2 + 2 = 4. 4 + 3 = 7.",
+   "Keep going: 7 + 2 = 9. 9 + 5 = 14.",
+   "So 14 + 4 = 18. The perimeter is 18 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "youdo-5": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 4, 1, 3, 2, 3, 1, 4, 4.",
+   "Tick each side as you add it: 4 + 1 = 5. 5 + 3 = 8.",
+   "Keep going: 8 + 2 = 10. 10 + 3 = 13.",
+   "Keep going: 13 + 1 = 14. 14 + 4 = 18.",
+   "So 18 + 4 = 22. The perimeter is 22 cm. Circle 22 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm. Circle 22 cm."
+ },
+ "exit-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 2, 2, 2, 1, 4, 3.",
+   "Tick each side as you add it: 2 + 2 = 4. 4 + 2 = 6.",
+   "Keep going: 6 + 1 = 7. 7 + 4 = 11.",
+   "So 11 + 3 = 14. The perimeter is 14 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 3 × 7 = ?",
+  "steps": [
+   "Turn it: 3 × 7 = 7 × 3.",
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps.",
+   "So 3 × 7 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "Count in 3s, 7 times.",
+   "3 × 7 = 21."
+  ],
+  "answer": "3 × 7 = 21."
+ },
+ "warm-1": {
+  "goal": "We find: 500 dh − 150 dh = ?",
+  "steps": [
+   "Count up from 150 dh to 500 dh.",
+   "Jump from 150 dh to 200 dh: 50 dh.",
+   "Jump from 200 dh to 500 dh: 300 dh.",
+   "So 50 dh + 300 dh = 350 dh. 500 dh − 150 dh = 350 dh."
+  ],
+  "why": "We count up from the smaller amount. The jumps make the difference.",
+  "say": [
+   "Jump to 200 dh.",
+   "Then jump to 500 dh.",
+   "350 dh."
+  ],
+  "answer": "350 dh",
+  "keep": [{"k": "open", "stops": ["150 dh", "500 dh"], "jumps": []}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"]]}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"], [0, 2, "350 dh", "b"]]}]
+ },
+ "warm-3": {
+  "goal": "We find: 356 + 128 = .",
+  "steps": [
+   "Write 356 over 128, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 5 + 2 + the exchanged 1 = 8.",
+   "Hundreds: 3 + 1 = 4.",
+   "So 356 + 128 = 484."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "356 + 128 = 484."
+  ],
+  "answer": "356 + 128 = 484."
+ },
+ "pre-2": {
+  "goal": "We decide: what perimeter means.",
+  "steps": [
+   "Trace the edge of a shape, all the way around.",
+   "The length of that edge is the perimeter.",
+   "So circle the distance around."
+  ],
+  "why": "Perimeter is the length of the edge. Area is the space inside.",
+  "say": [
+   "Trace the edge.",
+   "Perimeter is the distance around."
+  ],
+  "answer": "Perimeter is the distance around."
+ },
+ "pre-1": {
+  "goal": "We find: 8 + 2 + 8 + 2 = ?",
+  "steps": [
+   "8 + 2 = 10.",
+   "8 + 2 = 10 again.",
+   "So 10 + 10 = 20."
+  ],
+  "why": "8 and 2 make 10, two times.",
+  "say": [
+   "8 + 2 = 10.",
+   "10 + 10 = 20."
+  ],
+  "answer": "8 + 2 + 8 + 2 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: how long the strip is.",
+  "steps": [
+   "Each square is 1 cm long.",
+   "Start at the left end. Count each square one time.",
+   "So count 1, 2, 3, 4, 5. The strip is 5 cm long."
+  ],
+  "why": "Each square is 1 cm, so the number of squares is the length in cm.",
+  "say": [
+   "Each square is 1 cm.",
+   "I count 5 squares.",
+   "The strip is 5 cm long."
+  ],
+  "answer": "The strip is 5 cm long.",
+  "pic": {
+   "fp": "7u1ik6",
+   "see": [
+    ["Look at the strip. Each square is 1 cm long.", {"k": "own", "marks": [["line", 6, -6, 46, -6, "r"], ["t", 26, -19, "1 cm", "r", 26]], "crop": [-4, -34, 220, 92]}],
+    ["Start at the left. Count the squares: 1, 2.", {"k": "own", "marks": [["t", 26, 26, "1", "r", 26], ["t", 66, 26, "2", "r", 26]], "crop": [-4, -34, 220, 92]}],
+    ["Go on. Count one more cm for each square.", {"k": "own", "marks": [["t", 26, 26, "1", "r", 26], ["t", 66, 26, "2", "r", 26], ["t", 106, 26, "3", "r", 26], ["t", 146, 26, "?", "r", 20]], "crop": [-4, -34, 220, 92]}],
+    ["So count to the end of the strip. Write how many cm.", {"k": "own", "marks": [["line", 6, -6, 206, -6, "r"], ["t", 106, -19, "? cm", "r", 26]], "crop": [-4, -34, 220, 92]}]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is Badr right that the perimeter is 10 cm?",
+  "steps": [
+   "Badr counted 10 squares. A corner square has 2 edges on the outside.",
+   "Count the side lengths: 4 cm, 3 cm, 4 cm and 3 cm.",
+   "4 + 3 = 7.",
+   "7 + 4 = 11.",
+   "So 11 + 3 = 14. The perimeter is 14 cm, not 10 cm. Circle No."
+  ],
+  "why": "Perimeter is the length of the edge. It is not the number of squares.",
+  "say": [
+   "I count the edges, not squares.",
+   "I add the 4 sides.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "No, Badr is not right. 4 + 3 + 4 + 3 = 14 cm.",
+  "pic": {
+   "fp": "qbr3nf",
+   "make": [
+    ["Take 12 square tiles. Make 3 rows of 4.", {"k": "arr", "r": 3, "c": 4, "as": "sq"}],
+    ["Look at one corner tile. How many of its edges are on the outside?", {"k": "own", "marks": [["ring", 38, 38, 38, 38], ["t", 57, 57, "?", "r", 22]]}],
+    ["A corner tile has 2 edges on the outside. The red lines show them.", {"k": "own", "marks": [["line", 40, 40, 74, 40, "r"], ["line", 40, 40, 40, 74, "r"], ["t", 57, 26, "1", "r", 26], ["t", 26, 57, "2", "r", 26]]}],
+    ["Now count all the outside edges. Go round. Start at the corner.", {"k": "own", "marks": [["line", 40, 40, 142, 40, "r"], ["t", 57, 26, "1", "r", 26], ["t", 91, 26, "2", "r", 26], ["t", 125, 26, "3", "r", 26], ["t", 159, 26, "?", "r", 18]]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Each square is 1 cm. Badr counted these 10 squares.", {"k": "own", "marks": [["t", 57, 57, "1", "r", 26], ["t", 91, 57, "2", "r", 26], ["t", 125, 57, "3", "r", 26], ["t", 159, 57, "4", "r", 26], ["t", 159, 91, "5", "r", 26], ["t", 159, 125, "6", "r", 26], ["t", 125, 125, "7", "r", 26], ["t", 91, 125, "8", "r", 26], ["t", 57, 125, "9", "r", 26], ["t", 57, 91, "10", "r", 26]]}],
+    ["Perimeter is the length around the edge. Trace the red line.", {"k": "own", "marks": [["path", "M40 40 L176 40 L176 142 L40 142 Z", "r"]]}],
+    ["Count along the top. Then count down the right side. How many cm?", {"k": "own", "marks": [["line", 40, 40, 176, 40, "r"], ["line", 176, 40, 176, 142, "r"], ["t", 108, 26, "? cm", "r", 26], ["t", 198, 91, "? cm", "r", 26]]}],
+    ["The top is 4 cm. The right side is 3 cm.", {"k": "own", "marks": [["line", 40, 40, 176, 40, "r"], ["line", 176, 40, 176, 142, "r"], ["t", 108, 26, "4 cm", "r", 26], ["t", 198, 91, "3 cm", "r", 26]]}],
+    ["The bottom is the same as the top. The left side is the same as the right side.", {"k": "own", "marks": [["path", "M40 40 L176 40 L176 142 L40 142 Z", "r"], ["t", 108, 26, "4 cm", "r", 26], ["t", 198, 91, "3 cm", "r", 26], ["t", 108, 158, "4 cm", "r", 26], ["t", 22, 91, "3 cm", "r", 26]]}],
+    ["So add the 4 sides. Circle Yes or No. Write the perimeter.", [{"k": "own", "marks": [["path", "M40 40 L176 40 L176 142 L40 142 Z", "r"], ["t", 108, 26, "4 cm", "r", 26], ["t", 198, 91, "3 cm", "r", 26], ["t", 108, 158, "4 cm", "r", 26], ["t", 18, 91, "3 cm", "r", 26]], "h": 230, "crop": [-16, 0, 248, 182]}, {"k": "eq", "rows": ["4 + 3 + 4 + 3 = ? cm", "Yes   or   No"]}]]
+   ]
+  },
+  "fill": ["14"]
+ },
+ "youdo-3": {
+  "goal": "We decide: is the perimeter 7 cm?",
+  "steps": [
+   "Perimeter is all 4 sides: 5 cm, 2 cm, 5 cm and 2 cm.",
+   "5 + 2 = 7. This is only 2 sides.",
+   "The other 2 sides are 7 cm too.",
+   "So 7 + 7 = 14. The perimeter is 14 cm. Circle False."
+  ],
+  "why": "Perimeter goes all the way round. 7 cm is only half of the way.",
+  "say": [
+   "7 cm is only 2 sides.",
+   "I add all 4 sides.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "False. 5 + 2 + 5 + 2 = 14 cm. 7 cm is only 2 sides.",
+  "pic": {
+   "fp": "14jkolk",
+   "make": [
+    ["Take 4 straws: 5 cm, 2 cm, 5 cm and 2 cm. Make the rectangle.", {"k": "shape", "shapes": [{"p": [[0, 2], [5, 2], [5, 0], [0, 0]], "sides": ["5 cm", "2 cm", "5 cm", "2 cm"]}]}],
+    ["Put 2 straws end to end. How long are they? 5 + 2 = ?", {"k": "bar", "rows": [{"parts": [[5, "5 cm", "o"], [2, "2 cm", "g"]], "under": [[0, 1, "?"]]}]}],
+    ["5 + 2 = 7. These 2 straws are 7 cm.", {"k": "bar", "rows": [{"parts": [[5, "5 cm", "o"], [2, "2 cm", "g"]], "under": [[0, 1, "7 cm"]]}]}],
+    ["Put the other 2 straws on the line. How long is it all the way?", {"k": "bar", "rows": [{"top": "?", "parts": [[5, "5 cm", "o"], [2, "2 cm", "g"], [5, "5 cm", "o"], [2, "2 cm", "g"]], "under": [[0, 1, "7 cm"]]}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Read the 2 sides: 5 cm and 2 cm.", {"k": "own", "crop": [-6, 0, 290, 136]}],
+    ["Opposite sides are equal. How long are the other 2 sides?", {"k": "own", "marks": [["t", 145, 117, "?", "r", 22], ["t", 240, 71, "?", "r", 22]], "crop": [-6, 0, 290, 136]}],
+    ["The bottom is 5 cm. The right side is 2 cm.", {"k": "own", "marks": [["t", 145, 117, "5 cm", "g", 26], ["t", 252, 71, "2 cm", "g", 26]], "crop": [-6, 0, 290, 136]}],
+    ["Look at the 2 red sides. 5 + 2 = ?", {"k": "own", "marks": [["path", "M70 100 L70 40 L220 40", "r"], ["t", 145, 117, "5 cm", "g", 26], ["t", 252, 71, "2 cm", "g", 26]], "crop": [-6, 0, 290, 136]}],
+    ["5 + 2 = 7. The red part is 7 cm. Is this all the way round?", {"k": "own", "marks": [["path", "M70 100 L70 40 L220 40", "r"], ["t", 145, 117, "5 cm", "g", 26], ["t", 252, 71, "2 cm", "g", 26], ["t", 145, 71, "red: 7 cm", "r", 26]], "crop": [-6, 0, 290, 136]}],
+    ["So add all 4 sides. Write the perimeter. Circle True or False.", [{"k": "own", "marks": [["t", 145, 117, "5 cm", "g", 26], ["t", 252, 71, "2 cm", "g", 26]], "crop": [-6, 0, 290, 136], "h": 165}, {"k": "eq", "rows": ["5 + 2 + 5 + 2 = ? cm", "True   or   False"]}]]
+   ]
+  },
+  "fill": ["14"]
+ },
+ "youdo-7": {
+  "goal": "We find: a shape with a perimeter of 12 cm that is not a rectangle.",
+  "steps": [
+   "Start with a rectangle: 4 + 2 + 4 + 2 = 12.",
+   "Push one corner in by 1 square. Now it is an L shape.",
+   "Its sides are 3 cm, 1 cm, 1 cm, 1 cm, 4 cm and 2 cm.",
+   "So 3 + 1 + 1 + 1 + 4 + 2 = 12. The L shape has a perimeter of 12 cm."
+  ],
+  "why": "The 2 new sides are as long as the 2 parts we took away. The perimeter stays the same.",
+  "say": [
+   "I push one corner in.",
+   "It is not a rectangle now.",
+   "The perimeter is still 12 cm."
+  ],
+  "answer": "For example, an L shape with sides 3, 1, 1, 1, 4 and 2 cm has a perimeter of 12 cm.",
+  "note": "Many answers are possible. Accept any closed shape on the grid lines, not a rectangle, with sides that add to 12 cm.",
+  "pic": {
+   "fp": "60ykhi",
+   "make": [
+    ["Take 9 square tiles. Each edge is 1 cm. Make a square, 3 by 3.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "top": "3 cm", "side": "3 cm"}],
+    ["How long is it all the way round? 3 + 3 + 3 + 3 = ?", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "top": "3 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 = ? cm"]}]],
+    ["3 + 3 + 3 + 3 = 12. The perimeter is 12 cm. But a square is a rectangle.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "top": "3 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 = 12 cm"]}]],
+    ["Take away 1 corner tile. Count the outside edges again. Is it still 12 cm?", {"k": "arr", "r": 3, "c": 3, "as": "sq", "xo": 1}]
+   ],
+   "see": [
+    ["Look at the grid. The edge of each square is 1 cm.", {"k": "own", "marks": [["line", 74, 40, 108, 40, "r"], ["t", 91.0, 26.4, "1 cm", "r", 26]]}],
+    ["Start with a rectangle, 4 cm by 2 cm. 4 + 2 + 4 + 2 = ?", [{"k": "own", "marks": [["path", "M74.0 40.0 L210.0 40.0 L210.0 108.0 L74.0 108.0 Z", "r"], ["t", 142, 26.4, "4", "r", 26], ["t", 223.60000000000002, 74, "2", "r", 26], ["t", 142, 123.30000000000001, "4", "r", 26], ["t", 60.400000000000006, 74, "2", "r", 26]], "h": 230}, {"k": "eq", "rows": ["4 + 2 + 4 + 2 = ? cm"]}]],
+    ["4 + 2 + 4 + 2 = 12. The perimeter is right, but it is a rectangle.", [{"k": "own", "marks": [["path", "M74.0 40.0 L210.0 40.0 L210.0 108.0 L74.0 108.0 Z", "r"], ["t", 142, 26.4, "4", "r", 26], ["t", 223.60000000000002, 74, "2", "r", 26], ["t", 142, 123.30000000000001, "4", "r", 26], ["t", 60.400000000000006, 74, "2", "r", 26]], "h": 230}, {"k": "eq", "rows": ["4 + 2 + 4 + 2 = 12 cm"]}]],
+    ["Change one corner. Leave the yellow square out. Where does the new line go?", {"k": "own", "marks": [["fill", 177, 41, 32, 32, "y"], ["path", "M176.0 40.0 L74.0 40.0 L74.0 108.0 L210.0 108.0 L210.0 74.0", "r"], ["t", 193.0, 26.4, "?", "r", 17]]}],
+    ["Finish the line at the \"?\". Then count each 1 cm all the way round.", {"k": "own", "marks": [["fill", 177, 41, 32, 32, "y"], ["path", "M176.0 40.0 L74.0 40.0 L74.0 108.0 L210.0 108.0 L210.0 74.0", "r"], ["t", 159.0, 29.799999999999997, "3", "r", 26], ["t", 125.0, 29.799999999999997, "2", "r", 26], ["t", 91.0, 29.799999999999997, "1", "r", 26], ["t", 193.0, 26.4, "?", "r", 17]]}],
+    ["So draw your own shape. It must be 12 cm and not a rectangle.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M74.0 40.0 L210.0 40.0 L210.0 108.0 L74.0 108.0 Z", "r"], ["t", 142, 26.4, "4", "r", 26], ["t", 223.60000000000002, 74, "2", "r", 26], ["t", 142, 123.30000000000001, "4", "r", 26], ["t", 60.400000000000006, 74, "2", "r", 26]], "h": 230}, {"k": "eq", "rows": ["4 + 2 + 4 + 2 = 12 cm"]}],
+    {"k": "own", "marks": [["fill", 177, 41, 32, 32, "y"], ["path", "M74 40H176V74H210V108H74Z", "r"]]},
+    {"k": "own", "marks": [["path", "M74 40H176V74H210V108H74Z", "r"], ["t", 125, 26, "3", "r", 26], ["t", 164, 57, "1", "r", 22], ["t", 193, 89, "1", "r", 22], ["t", 223, 91, "1", "r", 26], ["t", 142, 123, "4", "r", 26], ["t", 60, 74, "2", "r", 26]]},
+    [{"k": "own", "h": 230, "marks": [["path", "M74 40H176V74H210V108H74Z", "r"], ["t", 125, 26, "3", "r", 26], ["t", 164, 57, "1", "r", 22], ["t", 193, 89, "1", "r", 22], ["t", 223, 91, "1", "r", 26], ["t", 142, 123, "4", "r", 26], ["t", 60, 74, "2", "r", 26]]}, {"k": "gk", "p": [["eq", "3 + 1 + 1 + 1 + 4 + 2 = {b:12} cm", 30]]}]
+   ]
+  }
+ }
+}

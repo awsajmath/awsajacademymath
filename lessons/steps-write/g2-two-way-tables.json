@@ -1,0 +1,450 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the mark.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "A hexagon is a flat shape with 6 straight sides.",
+  "say": [
+   "A hexagon has",
+   "6 straight sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 8 = ?",
+  "steps": [
+   "Start at 8, the bigger number.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 7 + 8 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "7 + 8 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 12 + 7 = ?",
+  "steps": [
+   "12 is 10 and 2.",
+   "Think 2 + 7 = 9.",
+   "10 and 9 make 19.",
+   "So 12 + 7 = 19."
+  ],
+  "why": "The 10 stays. 2 + 7 = 9.",
+  "say": [
+   "12 is 10 and 2.",
+   "2 + 7 = 9.",
+   "12 + 7 = 19."
+  ],
+  "answer": "12 + 7 = 19."
+ },
+ "pre-2": {
+  "goal": "We find: 10 − 5 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 5.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 10 − 5 = 5."
+  ],
+  "why": "10 take away 5 leaves 5. Check: 5 + 5 = 10.",
+  "say": [
+   "10 take away 5.",
+   "Count what is left.",
+   "10 − 5 = 5."
+  ],
+  "answer": "10 − 5 = 5."
+ },
+ "warm-2": {
+  "goal": "We find: 100 dh − 40 dh = ?",
+  "steps": [
+   "Count up from 40 dh to 100 dh.",
+   "Make jumps of 10 dh. Count the jumps.",
+   "So 6 jumps of 10 dh make 60 dh. 100 dh − 40 dh = 60 dh."
+  ],
+  "why": "4 and 6 make 10. 40 and 60 make 100.",
+  "say": [
+   "Start at 40 dh.",
+   "Count in 10s to 100.",
+   "60 dh."
+  ],
+  "answer": "60 dh",
+  "keep": [{"k": "open", "stops": ["40 dh", "100 dh"], "jumps": []}, {"k": "open", "stops": ["40 dh", "50 dh", "60 dh", "70 dh", "80 dh", "90 dh", "100 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [3, 4, "10 dh"], [4, 5, "10 dh"], [5, 6, "10 dh"]]}, {"k": "open", "stops": ["40 dh", "50 dh", "60 dh", "70 dh", "80 dh", "90 dh", "100 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [3, 4, "10 dh"], [4, 5, "10 dh"], [5, 6, "10 dh"], [0, 6, "60 dh", "b"]]}]
+ },
+ "exit-0": {
+  "goal": "We find: how many more children chose Football than Rugby.",
+  "steps": [
+   "Find Football and Rugby in the table.",
+   "The Football total is 40 and the Rugby total is 20.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 40 − 20.",
+   "So 40 − 20 = 20. 20 more children chose Football than Rugby."
+  ],
+  "why": "We match the 20 with 20. The part left over is the extra part.",
+  "say": [
+   "I line up the 2 bars.",
+   "I find the extra part.",
+   "40 − 20 = 20.",
+   "20 more chose Football."
+  ],
+  "answer": "40 − 20 = 20. 20 more chose Football.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 58, 146, 50], ["ring", 4, 112, 146, 50]]}, {"k": "own", "marks": [["ring", 4, 58, 146, 50], ["ring", 4, 112, 146, 50], ["ring", 374, 58, 106, 50], ["ring", 374, 112, 106, 50]]}, [{"k": "own", "h": 150, "marks": [["ring", 374, 58, 106, 50], ["ring", 374, 112, 106, 50]]}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "?", "w", "d"]]}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "?", "w", "d"]]}], "h": 210}, {"k": "eq", "rows": ["40 − 20 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "20 more", "w", "d"]]}], "h": 210}, {"k": "eq", "rows": ["40 − 20 = 20"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many girls chose Run.",
+  "steps": [
+   "Find the Run row.",
+   "Find the Girls column.",
+   "Look where the row and the column meet. Read the number in that box.",
+   "So 6 girls chose Run."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Run and Girls: 6."
+  ],
+  "answer": "6 girls chose Run.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}]
+ },
+ "ido-1": {
+  "goal": "We find: the total for Swim.",
+  "steps": [
+   "Find the Swim row: 5 and 4.",
+   "The total is all the parts put together.",
+   "Add: 5 + 4.",
+   "So 5 + 4 = 9. The Swim total is 9."
+  ],
+  "why": "A total is the whole, so we add the parts in the row.",
+  "say": [
+   "The total is the whole.",
+   "5 + 4 = 9.",
+   "The Swim total is 9."
+  ],
+  "answer": "5 + 4 = 9. The Swim total is 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Look at the Car row.",
+   "10 is the total. 5 is the part we know.",
+   "Take the part away from the total: 10 − 5.",
+   "So 10 − 5 = 5. The missing number is 5."
+  ],
+  "why": "The total is the whole, so whole take away a part gives the missing part.",
+  "say": [
+   "The total is the whole.",
+   "Whole take away part.",
+   "10 − 5 = 5."
+  ],
+  "answer": "10 − 5 = 5. The missing number is 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many boys chose Football.",
+  "steps": [
+   "Find the Football row.",
+   "Find the Boys column.",
+   "Look where the row and the column meet. Read the number in that box.",
+   "So 12 boys chose Football."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Football and Boys: 12."
+  ],
+  "answer": "12 boys chose Football.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M4.0 59.0L360.0 59.0L360.0 107.0L4.0 107.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M4.0 59.0L360.0 59.0L360.0 107.0L4.0 107.0z", "o"], ["path", "M165.0 4.0L259.0 4.0L259.0 162.0L165.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M167.0 61.0L257.0 61.0L257.0 105.0L167.0 105.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M167.0 61.0L257.0 61.0L257.0 105.0L167.0 105.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M4.0 59.0L360.0 59.0L360.0 107.0L4.0 107.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M4.0 59.0L360.0 59.0L360.0 107.0L4.0 107.0z", "o"], ["path", "M165.0 4.0L259.0 4.0L259.0 162.0L165.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M167.0 61.0L257.0 61.0L257.0 105.0L167.0 105.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M167.0 61.0L257.0 61.0L257.0 105.0L167.0 105.0z", "o"]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: the Football total and the Tennis total.",
+  "steps": [
+   "There are 2 boxes to find. Do one at a time.",
+   "Football total: look at the Football row. Add the parts: 12 + 8 = 20.",
+   "Tennis total: look at the Tennis row. Add the parts: 5 + 9 = 14.",
+   "So the Football total is 20 and the Tennis total is 14."
+  ],
+  "why": "A total is the whole row, so we add the parts in each row.",
+  "say": [
+   "I add the parts in each row.",
+   "12 + 8 = 20.",
+   "5 + 9 = 14."
+  ],
+  "answer": "Football: 12 + 8 = 20. Tennis: 5 + 9 = 14.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many more chose Football than Tennis.",
+  "steps": [
+   "Find Football and Tennis in the table.",
+   "The Football total is 20 and the Tennis total is 14.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 20 − 14.",
+   "So 20 − 14 = 6. 6 more chose Football than Tennis."
+  ],
+  "why": "We match the 14 with 14. The part left over is the extra part.",
+  "say": [
+   "I line up the 2 bars.",
+   "I find the extra part.",
+   "20 − 14 = 6.",
+   "6 more chose Football."
+  ],
+  "answer": "20 − 14 = 6. 6 more chose Football.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["path", "M5.0 59.0L159.0 59.0L159.0 107.0L5.0 107.0z", "o"], ["path", "M5.0 113.0L159.0 113.0L159.0 161.0L5.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M5.0 59.0L159.0 59.0L159.0 107.0L5.0 107.0z", "o"], ["path", "M5.0 113.0L159.0 113.0L159.0 161.0L5.0 161.0z", "o"], ["path", "M365.0 59.0L459.0 59.0L459.0 107.0L365.0 107.0z", "o"], ["path", "M365.0 113.0L459.0 113.0L459.0 161.0L365.0 161.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "6", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = 6"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["path", "M5.0 59.0L159.0 59.0L159.0 107.0L5.0 107.0z", "o"], ["path", "M5.0 113.0L159.0 113.0L159.0 161.0L5.0 161.0z", "o"], ["path", "M365.0 59.0L459.0 59.0L459.0 107.0L365.0 107.0z", "o"], ["path", "M365.0 113.0L459.0 113.0L459.0 161.0L365.0 161.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = ?"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: how many girls chose Blue.",
+  "steps": [
+   "Find the Blue row.",
+   "Find the Girls column.",
+   "Look where the row and the column meet. Read the number in that box.",
+   "So 6 girls chose Blue."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Blue and Girls: 6."
+  ],
+  "answer": "6 girls chose Blue.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: how many children in Class 2 chose Banana.",
+  "steps": [
+   "Find the Banana row.",
+   "Find the Class 2 column.",
+   "Look where the row and the column meet. Read the number in that box.",
+   "So 8 children in Class 2 chose Banana."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Banana and Class 2: 8."
+  ],
+  "answer": "8 children in Class 2 chose Banana.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L390.0 113.0L390.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L390.0 113.0L390.0 161.0L4.0 161.0z", "o"], ["path", "M275.0 4.0L389.0 4.0L389.0 162.0L275.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M277.0 115.0L387.0 115.0L387.0 159.0L277.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M277.0 115.0L387.0 115.0L387.0 159.0L277.0 159.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L390.0 113.0L390.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L390.0 113.0L390.0 161.0L4.0 161.0z", "o"], ["path", "M275.0 4.0L389.0 4.0L389.0 162.0L275.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M277.0 115.0L387.0 115.0L387.0 159.0L277.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M277.0 115.0L387.0 115.0L387.0 159.0L277.0 159.0z", "o"]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the total for Apple.",
+  "steps": [
+   "Find the Apple row: 7 and 5.",
+   "The total is all the parts put together.",
+   "Add: 7 + 5.",
+   "So 7 + 5 = 12. The Apple total is 12."
+  ],
+  "why": "A total is the whole, so we add the parts in the row.",
+  "say": [
+   "The total is the whole.",
+   "7 + 5 = 12.",
+   "The Apple total is 12."
+  ],
+  "answer": "7 + 5 = 12. The Apple total is 12.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 missing numbers in the table.",
+  "steps": [
+   "There are 2 boxes to find. Do one at a time.",
+   "Walk total: look at the Walk row. Add the parts: 6 + 4 = 10.",
+   "Bus, Class A: look at the Bus row. Take the part away from the total: 8 − 5 = 3.",
+   "So the Walk total is 10 and Bus Class A is 3."
+  ],
+  "why": "A total is the whole: we add parts to find it, and take a part away to find a part.",
+  "say": [
+   "Total is the whole.",
+   "Walk: 6 + 4 = 10.",
+   "Bus: 8 − 5 = 3."
+  ],
+  "answer": "Walk total: 6 + 4 = 10. Bus, Class A: 8 − 5 = 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Look at the Bike row.",
+   "7 is the total. 3 is the part we know.",
+   "Take the part away from the total: 7 − 3.",
+   "So 7 − 3 = 4. The missing number is 4."
+  ],
+  "why": "The total is the whole, so whole take away a part gives the missing part.",
+  "say": [
+   "The total is the whole.",
+   "Whole take away part.",
+   "7 − 3 = 4."
+  ],
+  "answer": "7 − 3 = 4. The missing number is 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the 3 missing numbers in the table.",
+  "steps": [
+   "There are 3 boxes to find. Do one at a time.",
+   "Cats, Girls: look at the Cats row. 9 − 4 = 5.",
+   "Dogs, Boys: look at the Dogs row. 7 − 4 = 3.",
+   "Total, Girls: look at the Total row. 16 − 7 = 9.",
+   "Check the Girls column: 5 + 4 = 9.",
+   "So Cats girls is 5, Dogs boys is 3 and the Girls total is 9."
+  ],
+  "why": "Each row has a total. The total take away the part we know gives the missing part.",
+  "say": [
+   "Total take away the part.",
+   "Cats: 9 − 4 = 5.",
+   "Dogs: 7 − 4 = 3.",
+   "Girls total: 16 − 7 = 9."
+  ],
+  "answer": "Cats, Girls: 9 − 4 = 5. Dogs, Boys: 7 − 4 = 3. Girls total: 16 − 7 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 65 − 30 = ?",
+  "steps": [
+   "Take away the tens: 6 − 3 = 3 tens.",
+   "The ones stay the same: 5.",
+   "So 65 − 30 = 35."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "65 − 30 = 35."
+  ],
+  "answer": "65 − 30 = 35."
+ },
+ "wedo-2": {
+  "goal": "We decide: did 42 people come on Saturday?",
+  "steps": [
+   "Saturday has 42 adults and 13 children.",
+   "Rashid counted only the adults.",
+   "Add the adults and the children.",
+   "So 42 + 13 = 55. 55 people came, not 42. Circle False."
+  ],
+  "why": "To find all the people on Saturday, add both numbers in the row.",
+  "say": [
+   "42 is only the adults.",
+   "42 + 13 = 55.",
+   "It is False."
+  ],
+  "answer": "False. 42 is only the adults. 42 + 13 = 55 people came.",
+  "pic": {
+   "fp": "1hu5jpf",
+   "make": [
+    ["Build the adults on Saturday: 4 rods and 2 cubes. This is 42.", {"k": "gk", "p": [["b10", 0, 4, 2, {"lab": "42 adults"}]]}],
+    ["Build the children on Saturday beside them: 1 rod and 3 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 2, {"lab": "42 adults"}], ["b10", 0, 1, 3, {"lab": "13 children"}], {"gap": 50}]]}],
+    ["All these people came on Saturday. Is the whole group 42, or more than 42?", [{"k": "gk", "p": [["row", ["b10", 0, 4, 2, {"lab": "42 adults"}], ["b10", 0, 1, 3, {"lab": "13 children"}], {"gap": 50}]]}, {"k": "eq", "rows": ["42 + 13 = ?"]}]]
+   ],
+   "see": [
+    ["Rashid says 42 people came on Saturday. Find the Saturday row.", {"k": "own", "marks": [["path", "M3,57 H421 V109 H3 Z", "r"]]}],
+    ["Find 42. Look up to the top of its column. Who are the 42?", {"k": "own", "marks": [["ring", 188, 62, 78, 42]]}],
+    ["The 42 are only the adults.", {"k": "own", "marks": [["ring", 188, 62, 78, 42], ["ring", 172, 8, 110, 42]]}],
+    ["Look at the other number in the Saturday row. 13 children came too.", {"k": "own", "marks": [["ring", 318, 62, 78, 42], ["ring", 296, 5, 122, 48]]}],
+    ["Put all the Saturday people together. 42 + 13 = ?", [{"k": "own", "marks": [["path", "M3,57 H421 V109 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"top": "? people on Saturday", "parts": [[42, "42 adults", "b"], [13, "13", "o"]], "under": [[1, 1, "children"]]}]}]],
+    ["So find the total. Is it 42? Circle True or False.", [{"k": "own", "marks": [["path", "M3,57 H421 V109 H3 Z", "r"]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many chose Swim, and how many more than Run.",
+  "steps": [
+   "8 + 7 = 15. This is Swim.",
+   "3 + 6 = 9. This is Run.",
+   "How many more? Subtract Run from Swim.",
+   "So 15 − 9 = 6. 15 children chose Swim. 6 more chose Swim than Run."
+  ],
+  "why": "First add each row. Then compare the two totals.",
+  "say": [
+   "8 + 7 = 15.",
+   "3 + 6 = 9.",
+   "15 − 9 = 6."
+  ],
+  "answer": "1. 15 children chose Swim. 2. 6 more chose Swim than Run.",
+  "pic": {
+   "fp": "rsuvk2",
+   "make": [
+    ["Make the Swim row with counters. Put 8 red for the boys and 7 blue for the girls.", {"k": "gk", "p": [["tf", 8, 7]]}],
+    ["2 blue counters fill the first ten. 8 + 7 = ? How many children chose Swim?", {"k": "gk", "p": [["tf", 8, 7]]}],
+    ["Now make the Run row. Put 3 red for the boys and 6 blue for the girls. How many?", {"k": "gk", "p": [["row", ["t", "Run", "n", 24], ["cu", [[3, "r"], [6, "b"]], {"per": 11}]]]}],
+    ["3 + 6 = 9. Line up the 2 rows, Swim on top. How many more are in the Swim row?", {"k": "gk", "p": [["col", ["cu", [[8, "r"], [7, "b"]], {"per": 16}], ["cu", [[3, "r"], [6, "b"]], {"per": 16}]]]}]
+   ],
+   "see": [
+    ["Question 1 is about Swim. Find the Swim row: 8 boys and 7 girls.", {"k": "own", "marks": [["path", "M3,57 H387 V109 H3 Z", "r"]]}],
+    ["Add the 2 numbers in the Swim row. 8 + 7 = ? Write it for question 1.", [{"k": "own", "marks": [["path", "M3,57 H387 V109 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "top": "?", "parts": [[8, "8", "b"], [7, "7", "b"]]}]}]],
+    ["Question 2 is about Swim and Run. Find the Run row. 3 + 6 = ?", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "?", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]],
+    ["3 + 6 = 9. 9 children chose Run.", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "9", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]],
+    ["So compare the 2 rows. Write how many more children chose Swim than Run.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "parts": [[8, "8", "b"], [7, "7", "b"]]}, {"lab": "Run", "parts": [[9, "9", "g"], [6, "? more", "w", "d"]]}]}]]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is the Girls total 9?",
+  "steps": [
+   "Find the Girls column.",
+   "The numbers are 3 and 6.",
+   "Add down the column.",
+   "So 3 + 6 = 9. The Girls total is 9. Circle True."
+  ],
+  "why": "A column total is all the numbers in that column added together.",
+  "say": [
+   "Find the Girls column.",
+   "3 + 6 = 9.",
+   "It is True."
+  ],
+  "answer": "True. 3 + 6 = 9.",
+  "pic": {
+   "fp": "15djhsf",
+   "make": [
+    ["Lay a paper strip on the table beside the Girls column. Read down: 3, 6.", {"k": "own", "marks": [["path", "M271,3 H387 V163 H271 Z", "r"]]}],
+    ["Take 3 red counters and 6 blue counters. These are the girls.", {"k": "gk", "p": [["cu", [[3, "r"], [6, "b"]], {"per": 11}]]}],
+    ["Push the counters together. Start at 3 and count on. Do you get 9?", [{"k": "gk", "p": [["cu", [[3, "r"], [6, "b"]], {"per": 11}]]}, {"k": "eq", "rows": ["3 + 6 = ?"]}]]
+   ],
+   "see": [
+    ["The sentence is about the Girls total. Find the word Girls in the table.", {"k": "own", "marks": [["ring", 284, 8, 90, 42]]}],
+    ["Go down the Girls column. The numbers are 3 and 6.", {"k": "own", "marks": [["ring", 299, 62, 60, 42], ["ring", 299, 116, 60, 42]]}],
+    ["Add down the column. Start at 3 and jump 6. Where do you land? 3 + 6 = ?", [{"k": "own", "marks": [["path", "M271,3 H387 V163 H271 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 1, 2, 3], "ask": [9], "jumps": [[0, 3, "3 red"], [3, 9, "6 blue"]]}]],
+    ["So write the sum. Is the total 9? Circle True or False.", [{"k": "own", "marks": [["path", "M271,3 H387 V163 H271 Z", "r"]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the missing part of a row.",
+  "steps": [
+   "The row total is 12. One part is 7.",
+   "Draw a bar. The whole is 12. One part is 7.",
+   "Whole − part = the missing part.",
+   "So 12 − 7 = 5. The missing part is 5."
+  ],
+  "why": "The 2 parts of a row make the row total.",
+  "say": [
+   "The whole is 12.",
+   "One part is 7.",
+   "12 − 7 = 5."
+  ],
+  "answer": "12 − 7 = 5.",
+  "keep": [{"k": "story", "nums": ["row total 12", "one part 7"], "q": "What is the missing part?"}, {"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "?", "w"]], "top": "12"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "?", "w"]], "top": "12"}], "h": 210}, {"k": "eq", "rows": ["12 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "5", "g"]], "top": "12"}], "h": 210}, {"k": "eq", "rows": ["12 − 7 = 5"]}]]
+ }
+}

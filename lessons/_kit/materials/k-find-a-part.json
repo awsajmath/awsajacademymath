@@ -5,7 +5,6 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "cubes",
   "part_whole_mat",
   "plates",
   "coins_notes",
@@ -29,26 +28,11 @@
     "Check 5",
     "Check 6",
     "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 12)",
-    "You Do (slide 15)",
-    "... 7 more"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put 7 cubes on the whole circle of a part-whole mat.",
-   "sources": [
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "... 13 more"
    ]
   },
   {
@@ -61,7 +45,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 coins on the whole circle of a part-whole mat.",
+   "example": "Put 5 counters on the whole circle of a part-whole mat. They are the coins.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -92,14 +76,14 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 coins on the whole circle of a part-whole mat.",
+   "example": "Put 5 counters on the whole circle of a part-whole mat. They are the coins.",
    "sources": [
     "I Do (slide 8)"
    ]

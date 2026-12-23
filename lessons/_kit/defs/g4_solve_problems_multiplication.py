@@ -7,7 +7,17 @@ import svg
 from lessons import SBOX, lines, choices, yes_no
 from defs._yb18 import gd as _gd
 from defs._g4_fractions import eqm, says, row, col
-from defs._g4_problems import S, bar_model, adjust_bar, BLUE, LORANGE
+from defs._g4_problems import S, bar_model, adjust_bar as _bar, BLUE, LORANGE
+
+
+def adjust_bar(n, m, w=440, h=90):
+    """The area bar; for × 99 the blue part is n × 99, and the bracket shows n × 100 (blue and red together)."""
+    b = _bar(n, m, w, h)
+    if m != 99: return b
+    x, r = 56 + w - 44, 56 + w
+    b = b.replace(f">{n} × 100<", ">#<").replace(f">{n} × 99<", f">{n} × 100<").replace(">#<", f">{n} × 99<")
+    b = b.replace(f"L {x:.1f} {h + 54:.1f} L {x:.1f} {h + 66:.1f}", f"L {r:.1f} {h + 54:.1f} L {r:.1f} {h + 66:.1f}")
+    return b.replace(f'<text x="{(56 + x) / 2:.1f}" y="{h + 92:.1f}"', f'<text x="{(56 + r) / 2:.1f}" y="{h + 92:.1f}"')
 
 ANS = lambda unit: f'<p class="frame" style="line-height:10mm">Answer: {SBOX} {unit}</p>'
 
@@ -88,7 +98,7 @@ L = dict(
         dict(stars=2, prompt="26 × 15 = 390. Use this to work out 26 × 16.",
              svg=bar_model(["26", "26", "…", "26", "+ 26"], None, None, w=420, fills=[BLUE, BLUE, "white", BLUE, LORANGE]),
              work=S("390 + □ = □"), a="26 × 16 = 390 + 26 = 416"),
-        dict(stars=3, prompt="Tiny: “45 × 99 = 4,500 − 1 = 4,499.” Is Tiny right?",
+        dict(stars=3, prompt="Tariq: “45 × 99 = 4,500 − 1 = 4,499.” Is Tariq right?",
              work=yes_no() + lines(2), a="No. × 99 is × 100 subtract 1 lot of 45: 4,500 − 45 = 4,455."),
         dict(stars=3, prompt="Truck: 123 km × 43 days. Train: 132 km × 34 days. Which goes further?",
              work=S("123 × 43 = □", "132 × 34 = □") + f'<p class="frame" style="line-height:10mm">The {SBOX} goes {SBOX} km further.</p>',
@@ -122,7 +132,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>× 101: takes away instead of adding.</b> “Is 101 more or less than 100?”</li><li><b>Stops after one part (12 × 85 only):</b> “You found one group. What about the 8 children?”</li></ul>
 <h4>If stuck</h4><p>Offer two methods: “Which is quicker, and why?” before they explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square and place value chart on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read, choose ×, × 100 and adjust. Leave the ★★★ problems (Tiny, truck and train) until the adjust method is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read, choose ×, × 100 and adjust. Leave the ★★★ problems (Tariq, truck and train) until the adjust method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>51 × 99 = 5,100 − 51 = 5,049. Shows: adjusts from a near fact and subtracts the whole number.</li><li>1,462 × 28 = 39,474 + 1,462 = 40,936. Shows: adjusts from a known product.</li></ul>
 <h4>Show call</h4><p>Show 64 × 99: “Which is more efficient: long multiplication or × 100 then subtract? Prove it.” (6,400 − 64 = 6,336.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -214,12 +224,12 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “26 × 16 is 26 × 15 add 26.”",
         tier2="Point to the orange box on the bar: it is 26.",
         watch="Adding 1 (391). “One more lot of 26.”"),
-    _gd(point="★★★ Tiny subtracted 1, not one lot of 45: 4,455.", student="“Tiny is wrong. × 99 is × 100 subtract one lot of 45.”",
-        steps=["45 × 100 = 4,500.", "Take away one lot of 45: 4,455.", "Circle No.", "Write: “Tiny took away 1, not 45.”"],
-        tell="“Check what Tiny took away. Is it one lot of 45?”",
-        ell="Frame: “Tiny is wrong because ___.” Partners say it before writing.",
+    _gd(point="★★★ Tariq subtracted 1, not one lot of 45: 4,455.", student="“Tariq is wrong. × 99 is × 100 subtract one lot of 45.”",
+        steps=["45 × 100 = 4,500.", "Take away one lot of 45: 4,455.", "Circle No.", "Write: “Tariq took away 1, not 45.”"],
+        tell="“Check what Tariq took away. Is it one lot of 45?”",
+        ell="Frame: “Tariq is wrong because ___.” Partners say it before writing.",
         tier2="Draw the area bar for 45 × 99 and point to the strip.",
-        watch="Agreeing with Tiny. “How wide is the strip we take away?”",
+        watch="Agreeing with Tariq. “How wide is the strip we take away?”",
         reveals="Understands the adjust. Skip if overloaded."),
     _gd(point="★★★ Two products, compare, then subtract: truck, 801 km.",
         steps=["Truck: 123 × 43 = 5,289.", "Train: 132 × 34 = 4,488.", "Bigger is the truck.", "5,289 − 4,488 = 801 km."],
@@ -252,7 +262,7 @@ L["wedo"][3].update(prompt="12 children raise QR 85 each. 8 children raise QR 40
 L["youdo"][1].update(prompt="Find 32 × 99. Circle the answer.", work=mc(["3,199", "3,168", "3,232", "3,100"]),
                      a="b) 3,168 (3,200 − 32)")
 L["youdo"][6].update(prompt="Is it true or false? Circle.", work=tf_line("45 × 99 = 4,500 − 1"),
-                     a="False. × 99 is × 100, then take away 1 lot of 45: 4,500 − 45 = 4,455.")
+                     a="False. × 99 is × 100, then take away 1 group of 45: 4,500 − 45 = 4,455.")
 L["youdo"][7].update(prompt="A truck goes 123 km a day for 43 days. A train goes 132 km a day for 34 days. Which goes further? How much further?",
                      work=True, a="Truck: 123 × 43 = 5,289 km. Train: 132 × 34 = 4,488 km. The truck goes 801 km further.")
 
@@ -292,7 +302,7 @@ upgrade(L, {
         dict(intro="In this problem we use 21 × 1,000.", tools=[COL("-", 21000, 21)]),
         dict(intro="In this problem we use a factor pair for 8.", tools=[COL("×", 235, 2), COL("×", 470, 4)]),
         dict(intro="In this problem we use a fact we know.", tools=[COL("+", 390, 26)]),
-        dict(intro="In this problem we check if an equation is true.", point="★★★ × 99 means take away 1 lot of 45, not 1: 4,455, so it is false.",
+        dict(intro="In this problem we check if an equation is true.", point="★★★ × 99 means take away 1 group of 45, not 1: 4,455, so it is false.",
              steps=["45 × 100 = 4,500.", "× 99 is 1 lot of 45 less.", "4,500 − 45 = 4,455.", "4,499 is wrong: circle False."],
              tell="“What is taken away: 1 or 1 lot of 45?”", ell="Frame: “It is false because ___.”",
              tier2="Area bar: 100 rows of 45, cross out 1 row of 45.",

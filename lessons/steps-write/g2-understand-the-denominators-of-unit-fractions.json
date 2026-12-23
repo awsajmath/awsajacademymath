@@ -1,0 +1,493 @@
+{
+ "exit-0": {
+  "goal": "We find: how to split a circle into 4 equal parts (fourths).",
+  "steps": [
+   "Draw a circle.",
+   "Draw a line from top to bottom, through the middle.",
+   "Draw a line from side to side, through the middle.",
+   "Check: 4 parts, all the same size.",
+   "So the circle is split into 4 equal parts: fourths."
+  ],
+  "why": "One line up and one line across, both through the middle, make 4 parts of the same size.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "I draw 2 lines through the middle.",
+   "4 equal parts."
+  ],
+  "answer": "The circle is split into 4 equal parts (fourths).",
+  "note": "Answer key is empty; the answer comes from the guide (2 lines through the middle make 4 equal parts).",
+  "pic": {
+   "fp": "14fl6ja",
+   "first": true,
+   "make": [
+    ["Fold a paper circle in half, then in half again.", {"k": "frac", "items": [[0, 2]], "as": "circle"}],
+    ["Open it. Count 4 equal parts.", {"k": "frac", "items": [[0, 4]], "as": "circle"}]
+   ],
+   "see": [
+    ["Draw a circle.", {"k": "frac", "items": [[0, 1]], "as": "circle"}],
+    ["Split it into 4 equal parts with 2 lines through the middle.", {"k": "frac", "items": [[0, 4]], "as": "circle"}]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "write": [
+    {"k": "frac", "items": [[0, 1]], "as": "circle"},
+    {"k": "frac", "items": [[0, 2]], "as": "circle"},
+    {"k": "frac", "items": [[0, 4]], "as": "circle"},
+    {"k": "frac", "items": [[4, 4, "4 equal parts"]], "as": "circle"},
+    {"k": "frac", "items": [[4, 4, "fourths"]], "as": "circle"}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the denominator and the fraction that is shaded.",
+  "steps": [
+   "Check: all the parts are the same size.",
+   "1 part is shaded. Write 1 on top.",
+   "The denominator is the number of all the equal parts.",
+   "So count 6 equal parts. The denominator is 6. 1/6 is shaded."
+  ],
+  "why": "The denominator counts all the equal parts in the whole, shaded and white.",
+  "say": [
+   "Count all the equal parts.",
+   "The denominator is 6.",
+   "1 sixth is shaded."
+  ],
+  "answer": "The denominator is 6. 1/6 (one sixth) is shaded.",
+  "pic": {
+   "fp": "1ydsk6m",
+   "make": [
+    ["Take a hexagon block. This is the whole.", {"k": "gk", "p": [["sh", "hexagon", {"z": 150, "c": "y"}]]}],
+    ["Cover it with triangle blocks. Put down the blue one first.", {"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"]]}],
+    ["Put a triangle next to it. It is the same size. Leave no gaps.", {"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"], ["path", "M76,66.6 L111,127.2 L41,127.2 Z", "r"]]}],
+    ["Go on until the hexagon is covered. How many equal parts are in the whole?", {"k": "own", "marks": [["t", 111.0, 86.8, "1", "b", 18], ["t", 76.0, 107.0, "2", "b", 18], ["t", 111.0, 46.4, "?", "r", 18]]}]
+   ],
+   "see": [
+    ["Look at the whole. The whole is the hexagon.", {"k": "own", "marks": [["path", "M146,66.6 L111,127.2 L41,127.2 L6,66.6 L41,6 L111,6 Z", "r"]]}],
+    ["Look at the parts. Each part is a triangle. All the triangles are the same size.", {"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"], ["path", "M76,66.6 L6,66.6 L41,6 Z", "r"]]}],
+    ["Look for the blue part. How many parts are shaded?", [{"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/?"]}]],
+    ["1 part is shaded. Write 1 on top.", [{"k": "own", "marks": [["path", "M76,66.6 L146,66.6 L111,127.2 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["1/?"]}]],
+    ["Now count all the equal parts, blue and white. Touch each part. Start: 1, 2.", [{"k": "own", "marks": [["t", 111.0, 86.8, "1", "b", 18], ["t", 76.0, 107.0, "2", "b", 18]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]],
+    ["So count on to the last part. Write that number on the bottom. It is the denominator.", [{"k": "own", "marks": [["t", 111.0, 86.8, "1", "b", 18], ["t", 76.0, 107.0, "2", "b", 18], ["t", 111.0, 46.4, "?", "r", 18]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]]
+   ]
+  },
+  "fill": ["6", "6"]
+ },
+ "ido-0": {
+  "goal": "We find: the denominator and the fraction that is shaded.",
+  "steps": [
+   "The whole is the circle.",
+   "Check: the parts are all the same size.",
+   "Count all the equal parts, shaded and white: 3.",
+   "The denominator (bottom number) is 3.",
+   "1 part is shaded: 1 of 3 equal parts.",
+   "So the denominator is 3, and 1/3 is shaded."
+  ],
+  "why": "The circle is split into 3 equal parts and 1 is shaded, so the denominator is 3 and 1/3 is shaded.",
+  "say": [
+   "I count all the equal parts.",
+   "That is the denominator.",
+   "The denominator is 3.",
+   "1 part is 1/3."
+  ],
+  "answer": "There are 3 equal parts, the denominator is 3, and 1/3 (one third) is shaded."
+ },
+ "ido-1": {
+  "goal": "We find: the denominator and the fraction that is shaded.",
+  "steps": [
+   "Check: all the parts are the same size.",
+   "1 part is shaded. Write 1 on top.",
+   "The denominator is the number of all the equal parts.",
+   "So count 6 equal parts. The denominator is 6. 1/6 is shaded."
+  ],
+  "why": "The denominator counts all the equal parts in the whole, shaded and white.",
+  "say": [
+   "Count all the equal parts.",
+   "The denominator is 6.",
+   "1 sixth is shaded."
+  ],
+  "answer": "The denominator is 6. 1/6 (one sixth) is shaded.",
+  "pic": {
+   "fp": "1ydsk6m",
+   "make": [
+    ["Take a hexagon block. This is the whole.", {"k": "gk", "p": [["sh", "hexagon", {"z": 150, "c": "y"}]]}],
+    ["Cover it with triangle blocks. Put down the blue one first.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]]}],
+    ["Put a triangle next to it. It is the same size. Leave no gaps.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"], ["path", "M82,71.8 L44,137.6 L6,71.8 Z", "r"]]}],
+    ["Go on until the hexagon is covered. How many equal parts are in the whole?", {"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20], ["t", 120.0, 93.7, "?", "r", 20]]}]
+   ],
+   "see": [
+    ["Look at the whole. The whole is the hexagon.", {"k": "own", "marks": [["path", "M120,137.6 L44,137.6 L6,71.8 L44,6 L120,6 L158,71.8 Z", "r"]]}],
+    ["Look at the parts. Each part is a triangle. All the triangles are the same size.", {"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"], ["path", "M82,71.8 L44,6 L120,6 Z", "r"]]}],
+    ["Look for the blue part. How many parts are shaded?", [{"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/?"]}]],
+    ["1 part is shaded. Write 1 on top.", [{"k": "own", "marks": [["path", "M82,71.8 L120,137.6 L44,137.6 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["1/?"]}]],
+    ["Now count all the equal parts, blue and white. Touch each part. Start: 1, 2.", [{"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]],
+    ["So count on to the last part. Write that number on the bottom. It is the denominator.", [{"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20], ["t", 120.0, 93.7, "?", "r", 20]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]]
+   ]
+  },
+  "fill": ["6", "6"]
+ },
+ "pre-0": {
+  "goal": "We find: which shape has 1/2 shaded.",
+  "steps": [
+   "1/2 means 2 equal parts, with 1 part shaded.",
+   "Shape A: 2 equal parts, 1 shaded. It matches.",
+   "Shape C: 2 parts, but not the same size. Not halves.",
+   "So shape A has 1/2 shaded. Circle A."
+  ],
+  "why": "Shape A is split into 2 equal parts with 1 part shaded, so 1/2 is shaded.",
+  "say": [
+   "1/2 is 1 of 2 equal parts.",
+   "Shape A has 1/2 shaded."
+  ],
+  "answer": "Shape A has 1/2 (one half) shaded."
+ },
+ "pre-1": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Count the parts: 3.",
+   "Look at each part. Look at the middle part.",
+   "The parts are not the same size.",
+   "So the answer is No. The parts are not equal."
+  ],
+  "why": "The 3 parts are not the same size, so they are not equal parts.",
+  "say": [
+   "Fractions need equal parts.",
+   "The parts are not equal.",
+   "I say No."
+  ],
+  "answer": "No, the parts are not equal."
+ },
+ "pre-2": {
+  "goal": "We find: how many equal parts are in the bar.",
+  "steps": [
+   "Touch each part. Count the spaces, not the lines.",
+   "Count: 1, 2, 3, 4.",
+   "So the bar has 4 equal parts."
+  ],
+  "why": "We counted the spaces, not the lines, and there are 4 of them.",
+  "say": [
+   "I count the parts,",
+   "not the lines.",
+   "The bar has 4 equal parts."
+  ],
+  "answer": "The bar has 4 equal parts."
+ },
+ "wedo-0": {
+  "goal": "We find: the denominator and the fraction that is shaded.",
+  "steps": [
+   "The square is cut corner to corner into 4 triangles.",
+   "Check: the 4 triangles are the same size. Equal parts.",
+   "Count all the equal parts: 4.",
+   "The denominator (bottom number) is 4.",
+   "1 part is shaded: 1 of 4 equal parts.",
+   "So the denominator is 4, and 1/4 is shaded."
+  ],
+  "why": "The 4 triangles are the same size and 1 is shaded, so the denominator is 4 and 1/4 is shaded.",
+  "say": [
+   "The 4 triangles are",
+   "the same size.",
+   "The denominator is 4.",
+   "1 part is 1/4."
+  ],
+  "answer": "There are 4 equal parts, the denominator is 4, and 1/4 (one fourth) is shaded."
+ },
+ "wedo-1": {
+  "goal": "We decide: is the shape split into halves, thirds or fourths?",
+  "steps": [
+   "Check: the parts are all the same size.",
+   "Count the parts, not the lines: 3.",
+   "3 equal parts are thirds.",
+   "So the shape is split into thirds. Circle thirds."
+  ],
+  "why": "The shape has 3 equal parts, and 3 equal parts are thirds.",
+  "say": [
+   "3 equal parts are thirds.",
+   "The parts are thirds."
+  ],
+  "answer": "The shape is split into thirds."
+ },
+ "wedo-2": {
+  "goal": "We find: all the shapes split into 4 equal parts.",
+  "steps": [
+   "Shape A: 4 parts, all the same size. Yes.",
+   "Shape B: 4 parts, not the same size. No.",
+   "Shape C: 4 parts, all the same size. Yes.",
+   "Shape D: 4 parts, all the same size. Yes.",
+   "So A: circle. B: no. C: circle. D: circle."
+  ],
+  "why": "A, C and D have 4 parts of the same size; B has 4 parts, but they are not equal.",
+  "say": [
+   "Fourths need 4 equal parts.",
+   "I circle A, C and D.",
+   "B is not equal."
+  ],
+  "answer": "Shapes A, C and D are split into 4 equal parts."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Wafa right that the denominator is 3?",
+  "steps": [
+   "Count the parts: 3.",
+   "Check the size of each part.",
+   "The parts are not the same size. They are not equal.",
+   "A fraction needs equal parts. Wafa is not right.",
+   "So circle No, and write: The parts are not equal."
+  ],
+  "why": "The 3 parts are not the same size, so they are not thirds and the denominator cannot be 3.",
+  "say": [
+   "A fraction needs equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No: the parts are not equal, so the denominator is not 3."
+ },
+ "youdo-0": {
+  "goal": "We decide: is the circle split into halves, thirds or fourths?",
+  "steps": [
+   "Check: the parts are all the same size.",
+   "Count the parts, not the lines: 4.",
+   "4 equal parts are fourths.",
+   "So the circle is split into fourths. Circle fourths."
+  ],
+  "why": "The circle has 4 equal parts, and 4 equal parts are fourths.",
+  "say": [
+   "4 equal parts are fourths.",
+   "The parts are fourths."
+  ],
+  "answer": "The circle is split into fourths."
+ },
+ "youdo-1": {
+  "goal": "We find: the denominator of the bar.",
+  "steps": [
+   "Check: all the parts are the same size.",
+   "The denominator is the number of all the equal parts.",
+   "Count the blue part and the white parts.",
+   "So count 1, 2, 3, 4, 5. The denominator is 5."
+  ],
+  "why": "The denominator counts all the equal parts, shaded and white.",
+  "say": [
+   "Count all the equal parts.",
+   "1, 2, 3, 4, 5.",
+   "The denominator is 5."
+  ],
+  "answer": "The denominator is 5.",
+  "pic": {
+   "fp": "d1isdy",
+   "make": [
+    ["Take a paper strip like this. Fold it into equal parts. Open it.", {"k": "own", "marks": [["path", "M4,4 H244 V104 H4 Z", "r"]]}],
+    ["Check that the parts are equal. Fold one part on top of the next. Is it the same size?", {"k": "own", "marks": [["path", "M4,4 H52 V104 H4 Z", "r"], ["path", "M52,4 H100 V104 H52 Z", "r"]]}],
+    ["Put a counter on every part. Start with 2 counters. How many counters do you need?", {"k": "own", "marks": [["dot", 28, 54, "r"], ["dot", 76, 54, "r"]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1 whole.", {"k": "own", "marks": [["path", "M4,4 H244 V104 H4 Z", "r"]]}],
+    ["Look at the parts. All the parts are the same size.", {"k": "own", "marks": [["path", "M4,4 H52 V104 H4 Z", "r"], ["path", "M52,4 H100 V104 H52 Z", "r"]]}],
+    ["The denominator counts all the equal parts, not only the blue one. Start: 1, 2.", {"k": "own", "marks": [["t", 28, 54, "1", "b", 30], ["t", 76, 54, "2", "b", 30]]}],
+    ["So count on to the last part. Write that number. It is the denominator.", [{"k": "own", "marks": [["t", 28, 54, "1", "b", 30], ["t", 76, 54, "2", "b", 30], ["t", 220, 54, "?", "r", 30]], "h": 150}, {"k": "eq", "rows": ["denominator: ?"]}]]
+   ]
+  },
+  "fill": ["5", "5"]
+ },
+ "youdo-2": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Check: the 2 parts are the same size.",
+   "Count all the parts: 2. The denominator (bottom number) is 2.",
+   "1 part is shaded. The numerator (top number) is 1.",
+   "So 1/2 is shaded."
+  ],
+  "why": "The bar has 2 equal parts and 1 is shaded, so 1/2 is shaded.",
+  "say": [
+   "1/2 is 1 of 2 equal parts.",
+   "The denominator is 2.",
+   "It is 1/2."
+  ],
+  "answer": "1/2 (one half) is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: all the shapes with 1/3 shaded.",
+  "steps": [
+   "1/3 means 3 equal parts, with 1 part shaded.",
+   "Shape A: 3 equal parts, 1 shaded. Yes.",
+   "Shape B: 3 parts, but not equal. No.",
+   "Shape C: 3 equal parts, 1 shaded. Yes.",
+   "Shape D: 4 parts, 1 shaded. That is 1/4. No.",
+   "So A: circle. B: no. C: circle. D: no."
+  ],
+  "why": "A and C have 3 equal parts with 1 shaded; B's parts are not equal and D has 4 parts.",
+  "say": [
+   "1/3 is 1 of 3 equal parts.",
+   "I circle A and C."
+  ],
+  "answer": "Shapes A and C have 1/3 shaded."
+ },
+ "youdo-4": {
+  "goal": "We find: the denominator of a whole split into 6 equal parts.",
+  "steps": [
+   "Read: the whole has 6 equal parts.",
+   "The denominator (bottom number) is the number of equal parts.",
+   "So the denominator is 6. Circle c) 6."
+  ],
+  "why": "The whole is split into 6 equal parts, and the denominator counts all the equal parts.",
+  "say": [
+   "The denominator is",
+   "the number of equal parts.",
+   "I circle c, 6."
+  ],
+  "answer": "The denominator is 6, choice c).",
+  "pic": {
+   "fp": "1dm4dxv",
+   "make": [
+    ["Take a paper strip. Fold it into 6 equal parts, like this one. Open it.", {"k": "own"}],
+    ["Fold one part on top of the next. The parts are the same size.", {"k": "own", "marks": [["path", "M4,4 H44 V94 H4 Z", "y"], ["path", "M44,4 H84 V94 H44 Z", "y"]]}],
+    ["Put a counter on every part, blue and white. Start with 2. Go on to the last part.", {"k": "own", "marks": [["dot", 24, 49, "r"], ["dot", 64, 49, "r"]]}]
+   ],
+   "see": [
+    ["Look at the whole. It is split into equal parts. 1 part is blue.", {"k": "own", "marks": [["path", "M4,4 H44 V94 H4 Z", "r"]]}],
+    ["Look at choice a) 1. It counts only the blue part. Are there more parts?", [{"k": "own", "marks": [["path", "M4,4 H44 V94 H4 Z", "r"]], "h": 150}, {"k": "cards", "items": ["a) 1", "b) 5", "c) 6", "d) 7"], "now": [0]}]],
+    ["Now look only at the white parts. How many white parts are there?", [{"k": "own", "marks": [["path", "M44,4 H244 V94 H44 Z", "r"]], "h": 150}, {"k": "cards", "items": ["a) 1", "b) 5", "c) 6", "d) 7"], "dim": [0]}]],
+    ["There are 5 white parts. Does choice b) 5 count the blue part too?", [{"k": "own", "marks": [["path", "M44,4 H244 V94 H44 Z", "r"], ["t", 64, 49, "1", "b", 26], ["t", 104, 49, "2", "b", 26], ["t", 144, 49, "3", "b", 26], ["t", 184, 49, "4", "b", 26], ["t", 224, 49, "5", "b", 26]], "h": 150}, {"k": "cards", "items": ["a) 1", "b) 5", "c) 6", "d) 7"], "dim": [0], "now": [1]}]],
+    ["So choose the number that counts all the equal parts, blue and white. Circle it.", [{"k": "own", "marks": [["path", "M4,4 H244 V94 H4 Z", "r"]], "h": 150}, {"k": "cards", "items": ["a) 1", "b) 5", "c) 6", "d) 7"], "dim": [0, 1]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is the square split into halves, thirds or fourths?",
+  "steps": [
+   "Check: the parts are the same size.",
+   "Count the parts: 1, 2.",
+   "2 equal parts are halves.",
+   "So the square is split into halves. Circle halves."
+  ],
+  "why": "The square has 2 equal parts, and 2 equal parts are halves.",
+  "say": [
+   "2 equal parts are halves.",
+   "The parts are halves."
+  ],
+  "answer": "The square is split into halves."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Wafa right that 1/3 is shaded?",
+  "steps": [
+   "Count every small triangle, the middle one too: 4.",
+   "Check: the 4 triangles are the same size.",
+   "4 equal parts, so the denominator (bottom number) is 4.",
+   "1 part is shaded: 1/4, not 1/3. Wafa is not right.",
+   "So circle No, and write 4: there are 4 equal parts."
+  ],
+  "why": "The triangle is split into 4 equal triangles with 1 shaded, so 1/4 is shaded, not 1/3.",
+  "say": [
+   "I count all the parts.",
+   "4 equal triangles.",
+   "1 part is 1/4, not 1/3.",
+   "I circle No."
+  ],
+  "answer": "No: the whole is split into 4 equal parts, so 1/4 is shaded."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 different ways to split a rectangle into 4 equal parts.",
+  "steps": [
+   "Rectangle 1: use a ruler. Draw 3 lines for 4 equal strips.",
+   "Rectangle 2: draw 1 line down and 1 line across the middle.",
+   "Check: in each rectangle, the 4 parts are the same size.",
+   "Shade 1 part in each rectangle.",
+   "So each rectangle has 4 equal parts, and 1 part is 1/4."
+  ],
+  "why": "Both ways make 4 parts of the same size, so each part is 1/4, even though they look different.",
+  "say": [
+   "Fourths can look different.",
+   "Each part is the same size.",
+   "1 part is 1/4."
+  ],
+  "answer": "Each rectangle is split into 4 equal parts a different way, and 1 part is 1/4.",
+  "note": "Any 2 ways are right if the 4 parts in a rectangle are the same size: 4 strips across, 4 strips down, a 2 by 2 grid, or the 2 diagonals.",
+  "pic": {
+   "fp": "128zhin",
+   "make": [
+    ["Take 2 pieces of paper the same size.", {"k": "own"}],
+    ["Fold the first paper in half. Then fold it in half again the same way. Open it.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"]]}],
+    ["Fold the second paper in half. Do not make strips this time.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"]]}],
+    ["Fold it again the other way. Where is the new fold? Open it and check the parts are the same size.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["t", 59, 216, "?", "r", 30], ["t", 169, 216, "?", "r", 30]]}]
+   ],
+   "see": [
+    ["Look at the 2 rectangles. They are the same size.", {"k": "own"}],
+    ["Way 1: draw a line down the middle. Now there are 2 equal parts.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"]]}],
+    ["Cut each half in half again. How many equal parts are there now?", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"]]}],
+    ["There are 4 equal parts. They are 4 strips. Shade 1 part.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"]]}],
+    ["Way 2: draw a line down the middle of the other rectangle. Do not make strips this time.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"], ["line", 114, 156, 114, 276, "n"]]}],
+    ["So cut each half a different way. Shade 1 part. Then write the bottom number of the fraction.", [{"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"], ["line", 114, 156, 114, 276, "n"]], "h": 240}, {"k": "eq", "rows": ["1 part is 1/?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"]]},
+    {"k": "own", "marks": [["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["line", 4, 216, 224, 216, "n"]]},
+    {"k": "own", "marks": [["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["line", 4, 216, 224, 216, "n"], ["t", 31.5, 64, "1", "b", 26], ["t", 86.5, 64, "2", "b", 26], ["t", 141.5, 64, "3", "b", 26], ["t", 196.5, 64, "4", "b", 26], ["t", 59, 186, "1", "b", 26], ["t", 169, 186, "2", "b", 26], ["t", 59, 246, "3", "b", 26], ["t", 169, 246, "4", "b", 26]]},
+    [{"k": "own", "marks": [["fill", 5, 5, 53, 118, "o"], ["fill", 5, 157, 108, 58, "o"], ["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["line", 4, 216, 224, 216, "n"]], "h": 240}, {"k": "eq", "rows": ["1 part is 1/?"]}],
+    [{"k": "own", "marks": [["fill", 5, 5, 53, 118, "o"], ["fill", 5, 157, 108, 58, "o"], ["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["line", 4, 216, 224, 216, "n"]], "h": 240}, {"k": "gk", "p": [["eq", "1 part is {b:1/4}", 36]]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dirhams."
+  ],
+  "why": "50 + 25 + 10 = 85 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dirhams."
+  ],
+  "answer": "The total is 85 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: 300 + 40 + 6 = ?",
+  "steps": [
+   "300 is 3 hundreds. 40 is 4 tens. 6 is 6 ones.",
+   "Read the digits from the left.",
+   "So 300 + 40 + 6 = 346."
+  ],
+  "why": "Each part is one column's value. Together they make 346.",
+  "say": [
+   "Each part in its column.",
+   "300 + 40 + 6 = 346."
+  ],
+  "answer": "300 + 40 + 6 = 346."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:15."
+  ],
+  "answer": "The time is 4:15."
+ },
+ "warm-1": {
+  "goal": "We find: 64 − 23 = .",
+  "steps": [
+   "Write 64 and 23 in columns, ones under ones.",
+   "Ones: 4 − 3 = 1.",
+   "Tens: 6 − 2 = 4. That is 40.",
+   "So 64 − 23 = 41."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 − 3 = 1.",
+   "6 − 2 = 4 tens.",
+   "64 − 23 = 41."
+  ],
+  "answer": "64 − 23 = 41."
+ }
+}

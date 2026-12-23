@@ -52,7 +52,7 @@ L = dict(
         dict(wide=True, prompt="Start at 19. Count back 13. Where do you end?", svg=hop(0, 20, 19, -1, 0, w=680, fs=19), work=fr("I end at {B}."),
              a="6", multistep=False),
         dict(prompt="Add in columns.", svg=COL(43, 5, "+"), a="48"),
-        dict(prompt="Tiny says: “23 + 1 = 33.” Circle True or False.", work=TF, a="False. 23 + 1 = 24. Only the ones change."),
+        dict(prompt="Tariq says: “23 + 1 = 33.” Circle True or False.", work=TF, a="False. 23 + 1 = 24. Only the ones change."),
     ],
     youdo=[
         dict(stars=1, prompt="Add 3 ones.", svg=b10t(42, add=3, s=20), work=fr("42 + 3 = {B}"), a="45"),
@@ -63,7 +63,7 @@ L = dict(
         dict(stars=2, prompt="Circle the answer to 64 + 3.", work=mc(["94", "67", "61", "34"]), a="b) 67"),
         dict(stars=3, prompt="Circle True or False.", work=tf_rows("2 + 47 = 49", "74 − 3 = 44", "4 + 5 = 9, so 54 + 5 = 59"),
              a="True; False (71); True"),
-        dict(stars=3, prompt="Tiny says: “To find 2 + 47, count on from 2.” Explain a better way.", work=frs("Start at {B}.", "Count on {B}."),
+        dict(stars=3, prompt="Maha says: “To find 2 + 47, count on from 2.” Explain a better way.", work=frs("Start at {B}.", "Count on {B}."),
              a="Start at 47. Count on 2: 48, 49. 2 + 47 = 49.", multistep=True),
     ],
     exit=[
@@ -92,7 +92,7 @@ L["guide"] = guide(
            "Count on and back on a 0 to 20 number line (start at ___, count ___)."],
     ido_watch=["<b>Changes the tens (35 + 2 = 55):</b> “Which column did the cubes go in?”", "<b>Counts all from 1:</b> “Start at 65. Count on.”"],
     talk="Partner A builds a number in base 10. Partner B adds or takes 1 ones cube and says the stem. Swap.",
-    wedo_watch=["<b>Counts back 13 and ends at 7:</b> “Count the hops, not the start number.”", "<b>Writes 33 for Tiny:</b> “Did we add a ten or a one?”"],
+    wedo_watch=["<b>Counts back 13 and ends at 7:</b> “Count the hops, not the start number.”", "<b>Writes 33 for Tariq:</b> “Did we add a ten or a one?”"],
     stuck="Give base 10 and a number track. Hop 1 at a time before the one-jump method.",
     indep="Check every student's first ★ problem within 2 minutes. Base 10 and number tracks on the tables.",
     skip="Protect: add and subtract ones with base 10 (★). Leave the Explain item until counting on is secure.",
@@ -136,7 +136,7 @@ attach(L, {
         N("In this problem we add in columns.", "Ones first: 3 + 5 = 8. Tens: 4 stays. 48.", ["Add the ones: 8.", "Write the tens: 4.", "Read 48."],
           "Frame: “3 ones and 5 ones is 8 ones.”", "Base 10 on a T | O mat.", "Writing 93 (adds 5 to the tens). Response: “5 is in the ones column.”",
           tools=[COL_T("+", 43, 5)]),
-        N("In this problem we check Tiny.", "23 + 1 adds 1 one: 24. 33 adds 1 ten. False.", ["Add 1 one.", "23 + 1 = 24.", "Circle False."],
+        N("In this problem we check Tariq.", "23 + 1 adds 1 one: 24. 33 adds 1 ten. False.", ["Add 1 one.", "23 + 1 = 24.", "Circle False."],
           "Frame: “Only the ones change.”", "Base 10: add 1 cube.", "Circling True. Response: “Did we add a rod?”", tools=[B10_T(24)]),
     ],
     "youdo": [
@@ -226,7 +226,7 @@ _sup(P["wedo"][2], concrete=["Build 43 on a tens and ones mat.", "Put 5 cubes in
      visual=["Sketch the column with sticks and dots.", "Add the ones dots: 3 and 5 is 8."], say="“Ones first. The 4 tens stay.”", tools=[COL_T("+", 43, 5), B10_T(43)])
 _settools(P["wedo"][3], [B10_T(23), NT_T(20, 35, marker=23)])
 _sup(P["wedo"][3], concrete=["Build 23.", "Add 1 cube: 24.", "Add 1 rod instead: 33. That is 10 more, not 1."],
-     visual=["On a number track, step 1 from 23: 24.", "33 is far along: 10 steps."], say="“+ 1 adds 1 one. Tiny added a ten.”", tools=[B10_T(23), NT_T(20, 35, marker=23)])
+     visual=["On a number track, step 1 from 23: 24.", "33 is far along: 10 steps."], say="“+ 1 adds 1 one. Tariq added a ten.”", tools=[B10_T(23), NT_T(20, 35, marker=23)])
 _settools(P["youdo"][0], [B10_T(42), NL_T(40, 50, 1, marks=[42])])
 _sup(P["youdo"][0], **_ones(42, "+", 3))
 _settools(P["youdo"][1], [B10_T(57), NL_T(50, 60, 1, marks=[57])])
@@ -381,7 +381,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '83 + 5 = ___.', 'choices': [87, 88, 89], 'answer': 88, 'card': 'number'}, {'prompt': '53 + 5 = ___.', 'choices': [57, 58, 59], 'answer': 58, 'card': 'number'}], correct_when='Says 88 and 58 (or holds up the cards): 88; 58', tool={'k': 'base10', 'a': 83, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 1, 'marks': [19]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[47, 48, 49], answer=48, correct_when='Shows 48 (the number cards): 48', tool={'k': 'base10', 'a': 43, 'op': 'show', 'cols': ['T', 'O']}),
-        dict(mode='hold_up', card='word', prompt='Tiny says 23 + 1 = 33: show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 23 + 1 = 24. Only the ones change.', tool={'k': 'numberline', 'from': 20, 'to': 30, 'step': 1, 'labels': 'ends', 'jumps': [[23, 24, '+1']]}),
+        dict(mode='hold_up', card='word', prompt='Tariq says 23 + 1 = 33: show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 23 + 1 = 24. Only the ones change.', tool={'k': 'numberline', 'from': 20, 'to': 30, 'step': 1, 'labels': 'ends', 'jumps': [[23, 24, '+1']]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 (the number cards): 45', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'marks': [42]}),

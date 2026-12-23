@@ -1,0 +1,518 @@
+{
+ "warm-1": {
+  "goal": "We find: 4 rows of 5. 4 × 5 = ?",
+  "steps": [
+   "Count the rows: 4. There are 5 in each row.",
+   "Count in 5s, row by row: 5, 10, 15, 20.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 rows of 5 make 20.",
+  "say": [
+   "4 rows of 5.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 8 and 9. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:15."
+  ],
+  "answer": "The time is 8:15."
+ },
+ "warm-0": {
+  "goal": "We find: 72 − 35.",
+  "steps": [
+   "Write 72 over 35, ones under ones. Ones: 2 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 5 = 7.",
+   "Tens: 7 is now 6. 6 − 3 = 3.",
+   "So 72 − 35 = 37."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 5 = 7.",
+   "Tens: 6 − 3 = 3.",
+   "72 − 35 = 37."
+  ],
+  "answer": "72 − 35 = 37."
+ },
+ "ido-0": {
+  "goal": "We find: 3 3/4 − 2.",
+  "steps": [
+   "3 3/4 is 3 wholes and 3 fourths.",
+   "Cross out 2 whole bars: 3 − 2 = 1 whole left.",
+   "The 3 fourths stay.",
+   "So 3 3/4 − 2 is 1 3/4."
+  ],
+  "why": "We take away wholes, so only the wholes change. The fraction stays.",
+  "say": [
+   "I take wholes.",
+   "The fraction stays.",
+   "3 − 2 = 1.",
+   "The answer is 1 3/4."
+  ],
+  "answer": "3 3/4 − 2 is 1 3/4."
+ },
+ "ido-1": {
+  "goal": "We find: 1 9/10 − 3/10.",
+  "steps": [
+   "1 9/10 is 1 whole and 9 tenths.",
+   "Cross out 3 tenths from the end: 9 − 3 = 6 tenths.",
+   "The 1 whole stays.",
+   "So 1 9/10 − 3/10 = 1 6/10."
+  ],
+  "why": "We take away a fraction, so only the parts change. The wholes stay.",
+  "say": [
+   "I take a fraction.",
+   "The whole stays.",
+   "9 − 3 = 6.",
+   "The answer is 1 6/10."
+  ],
+  "answer": "1 9/10 − 3/10 = 1 6/10."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 2/5 − 1.",
+  "steps": [
+   "2 2/5 is 2 wholes and 2 fifths.",
+   "Cross out 1 whole bar: 2 − 1 = 1 whole left.",
+   "The 2 fifths stay.",
+   "So 2 2/5 − 1 is 1 2/5."
+  ],
+  "why": "We take away wholes, so only the wholes change. The fraction stays.",
+  "say": [
+   "I take wholes.",
+   "The fraction stays.",
+   "2 − 1 = 1.",
+   "The answer is 1 2/5."
+  ],
+  "answer": "2 2/5 − 1 is 1 2/5."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 5/7 − 3/7.",
+  "steps": [
+   "1 5/7 is 1 whole and 5 sevenths.",
+   "Cross out 3 sevenths from the end: 5 − 3 = 2 sevenths.",
+   "The 1 whole stays.",
+   "So 1 5/7 − 3/7 = 1 2/7."
+  ],
+  "why": "We take away a fraction, so only the parts change. The wholes stay.",
+  "say": [
+   "I take a fraction.",
+   "The whole stays.",
+   "5 − 3 = 2.",
+   "The answer is 1 2/7."
+  ],
+  "answer": "1 5/7 − 3/7 = 1 2/7."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 4/8 − 7/8.",
+  "steps": [
+   "2 4/8 is 2 wholes and 4 eighths.",
+   "4 eighths are not enough to take away 7 eighths.",
+   "Exchange 1 whole for 8 eighths: 4 + 8 = 12 eighths.",
+   "Now there is 1 whole and 12 eighths.",
+   "Cross out 7 eighths: 12 − 7 = 5 eighths.",
+   "So 2 4/8 − 7/8 = 1 5/8."
+  ],
+  "why": "1 whole is 8 eighths, so we exchange it to get enough parts to take away.",
+  "say": [
+   "Not enough parts.",
+   "Exchange 1 whole.",
+   "12 − 7 = 5.",
+   "The answer is 1 5/8."
+  ],
+  "answer": "2 4/8 − 7/8 = 1 5/8."
+ },
+ "youdo-0": {
+  "goal": "We find: 4 1/3 − 2.",
+  "steps": [
+   "4 1/3 is 4 wholes and 1 third.",
+   "Cross out 2 whole bars: 4 − 2 = 2 wholes left.",
+   "The 1 third stays.",
+   "So 4 1/3 − 2 is 2 1/3."
+  ],
+  "why": "We take away wholes, so only the wholes change. The fraction stays.",
+  "say": [
+   "I take wholes.",
+   "The fraction stays.",
+   "4 − 2 = 2.",
+   "The answer is 2 1/3."
+  ],
+  "answer": "4 1/3 − 2 is 2 1/3."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 5/8 − 2.",
+  "steps": [
+   "2 5/8 is 2 wholes and 5 eighths.",
+   "Cross out 2 whole bars: 2 − 2 = 0 wholes left.",
+   "The 5 eighths stay.",
+   "So 2 5/8 − 2 is 5/8."
+  ],
+  "why": "We take away all the wholes, so only the fraction is left.",
+  "say": [
+   "I take all the wholes.",
+   "2 − 2 = 0.",
+   "Only 5/8 is left."
+  ],
+  "answer": "2 5/8 − 2 is 5/8."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 7/8 − 4/8.",
+  "steps": [
+   "2 7/8 is 2 wholes and 7 eighths.",
+   "Cross out 4 eighths from the end: 7 − 4 = 3 eighths.",
+   "The 2 wholes stay.",
+   "So 2 7/8 − 4/8 = 2 3/8."
+  ],
+  "why": "We take away a fraction, so only the parts change. The wholes stay.",
+  "say": [
+   "I take a fraction.",
+   "The whole stays.",
+   "7 − 4 = 3.",
+   "The answer is 2 3/8."
+  ],
+  "answer": "2 7/8 − 4/8 = 2 3/8."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 3/8 − 6/8.",
+  "steps": [
+   "2 3/8 is 2 wholes and 3 eighths.",
+   "3 eighths are not enough to take away 6 eighths.",
+   "Exchange 1 whole for 8 eighths: 3 + 8 = 11 eighths.",
+   "Now there is 1 whole and 11 eighths.",
+   "Cross out 6 eighths: 11 − 6 = 5 eighths.",
+   "So 2 3/8 − 6/8 = 1 5/8."
+  ],
+  "why": "1 whole is 8 eighths, so we exchange it to get enough parts to take away.",
+  "say": [
+   "Not enough parts.",
+   "Exchange 1 whole.",
+   "11 − 6 = 5.",
+   "The answer is 1 5/8."
+  ],
+  "answer": "2 3/8 − 6/8 = 1 5/8."
+ },
+ "youdo-5": {
+  "goal": "We find: how long the plank is now.",
+  "steps": [
+   "The plank gets shorter. Take 4/5 from 4 2/5.",
+   "4 2/5 is 4 wholes and 2 fifths.",
+   "2 fifths are not enough to take away 4 fifths.",
+   "Exchange 1 whole for 5 fifths: 2 + 5 = 7 fifths.",
+   "Cross out 4 fifths: 7 − 4 = 3 fifths.",
+   "So 4 2/5 − 4/5 = 3 3/5. The plank is 3 3/5 m long."
+  ],
+  "why": "1 whole is 5 fifths, so we exchange it to get enough parts to take away.",
+  "say": [
+   "Not enough parts.",
+   "Exchange 1 whole.",
+   "7 − 4 = 3.",
+   "The answer is 3 3/5 m."
+  ],
+  "answer": "The plank is 3 3/5 m long. 4 2/5 − 4/5 = 3 3/5.",
+  "keep": [{"k": "story", "nums": ["4 2/5 m", "4/5 m"], "q": "How long is the plank now?"}, 2, 2, 3, 4, {"k": "frac", "items": [[5, 5, "1"], [5, 5, "1"], [5, 5, "1"], [3, 5, "3/5"]]}]
+ },
+ "pre-0": {
+  "goal": "We find: the whole and the fraction in 3 and 2 sixths.",
+  "steps": [
+   "Draw 3 2/6: the full bars and the part bar.",
+   "The full bars make the whole number.",
+   "The part bar makes the fraction.",
+   "So 3 2/6 is the whole 3 and the fraction 2/6."
+  ],
+  "why": "A mixed number is wholes and a fraction put together.",
+  "say": [
+   "Full bars make the whole number.",
+   "The part bar makes the fraction.",
+   "3 and 2 sixths."
+  ],
+  "answer": "Whole 3 and fraction 2/6 (3 2/6).",
+  "keep": [{"k": "frac", "items": [[3, 1, "?"], [2, 6, "?"]]}, {"k": "frac", "items": [[3, 1, "?"], [2, 6, "?"]], "ring": [0]}, {"k": "frac", "items": [[3, 1, "?"], [2, 6, "?"]], "ring": [1]}, {"k": "frac", "items": [[3, 1, "3"], [2, 6, "2/6"]]}]
+ },
+ "pre-2": {
+  "goal": "We find: 5 sixths − 4 sixths.",
+  "steps": [
+   "Shade 5 sixths on a bar of 6 equal parts. Cross out 4 sixths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 6.",
+   "So 5 − 4 = 1: 5 sixths − 4 sixths = 1 sixth."
+  ],
+  "why": "The parts are all sixths. We take some away, and the denominator stays 6.",
+  "say": [
+   "Sixths stay sixths.",
+   "I subtract the numerators.",
+   "The denominator stays 6."
+  ],
+  "answer": "1 sixth"
+ },
+ "ido-2": {
+  "goal": "We find: 1 1/4 − 3/4.",
+  "steps": [
+   "1 1/4 is 1 whole and 1 fourth.",
+   "1 fourth is not enough to take away 3 fourths.",
+   "Exchange 1 whole for 4 fourths: 4 + 1 = 5 fourths.",
+   "Cross out 3 fourths. Count the fourths that are left.",
+   "So 1 1/4 − 3/4 = 2/4. It is possible."
+  ],
+  "why": "1 whole is 4 fourths, so 1 1/4 is the same as 5/4. Then we can take away 3/4.",
+  "say": [
+   "Not enough fourths?",
+   "Exchange 1 whole.",
+   "5 − 3 = 2 fourths."
+  ],
+  "answer": "1 1/4 − 3/4 = 2/4. It is possible."
+ },
+ "pre-1": {
+  "goal": "We find: how many thirds are in 2 and 2 thirds.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "Count the thirds in 2 wholes: 3, 6.",
+   "Add the 2 thirds: 6 + 2.",
+   "So 6 + 2 = 8. 2 and 2 thirds = 8 thirds."
+  ],
+  "why": "Each whole is 3 thirds. We count the thirds in the wholes, then add the part.",
+  "say": [
+   "Each whole is 3 thirds.",
+   "Count the wholes, then add the part.",
+   "2 and 2 thirds = 8 thirds."
+  ],
+  "answer": "2 and 2 thirds = 8 thirds (8/3)."
+ },
+ "warm-2": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "The note is QR 1.",
+   "The coins are 50 dh and 10 dh. Add them.",
+   "So 50 + 10 = 60. The total is QR 1 and 60 dh."
+  ],
+  "why": "Notes are riyals. Coins are dirhams. Count them one kind at a time.",
+  "say": [
+   "The note is 1 riyal.",
+   "50 and 10 is 60 dirhams.",
+   "QR 1 and 60 dh."
+  ],
+  "answer": "The total is QR 1 and 60 dh.",
+  "pic": {
+   "fp": "1gdxlxq",
+   "see": [
+    ["Look at the money. There is 1 note and there are 2 coins.", {"k": "own", "crop": [-4, -4, 260, 78]}],
+    ["Read the note. It says QR 1. Notes are riyals.", {"k": "own", "marks": [["path", "M2 6 h100 v58 h-100 Z", "r"]], "crop": [-4, -4, 260, 78]}],
+    ["Now the coins. Coins are dirhams. Start at 50 and add 10. 50 + 10 = ?", {"k": "own", "marks": [["path", "M108 1 h140 v68 h-140 Z", "r"]], "crop": [-4, -4, 260, 78]}],
+    ["So write the riyals. Then write the dirhams.", [{"k": "own", "crop": [-4, -4, 260, 78], "h": 170}, {"k": "eq", "rows": ["QR ? and ? dh"]}]]
+   ]
+  },
+  "fill": ["1", "60"]
+ },
+ "wedo-3": {
+  "goal": "We find: 4 2/6 − 5/6.",
+  "steps": [
+   "Partition 5/6. 5/6 = 2/6 + 3/6.",
+   "Take away the first part. 4 2/6 − 2/6 = 4.",
+   "Take away the other part from 4. Count back 3 sixths.",
+   "So 4 − 3/6 = 3 3/6. 4 2/6 − 5/6 = 3 3/6."
+  ],
+  "why": "Stop at the whole number first. Then it is easy to go on.",
+  "say": [
+   "5 sixths is 2 and 3 sixths.",
+   "Back 2 sixths to 4.",
+   "Then back 3 sixths more."
+  ],
+  "answer": "4 2/6 − 2/6 = 4. Then 4 − 3/6 = 3 3/6.",
+  "pic": {
+   "fp": "16lgc8g",
+   "make": [
+    ["Make 4 2/6 with strips: 4 whole strips and 2 sixths. We need to take 5/6 away.", {"k": "frac", "items": [[4, 1, "4"], [2, 6, "2/6", "g"]]}],
+    ["There are only 2 loose sixths. Take those 2 first. How many sixths must you still take?", {"k": "bar", "rows": [{"lab": "5/6", "parts": [[2, "2/6", "g"], [3, "?", "w"]]}]}],
+    ["5/6 is 2/6 and 3/6. Now 4 whole strips are left. Cut one strip into sixths.", {"k": "frac", "items": [[3, 1, "3"], [6, 6, "6/6", "g"]]}],
+    ["Take 3 of these sixths away. How many whole strips are left? How many sixths?", {"k": "frac", "items": [[3, 1, "3"], [6, 6, "6/6", "g"], [3, 6, "take", "y"]]}]
+   ],
+   "see": [
+    ["Look at the number line. The blue dot is at 4 2/6. Each small jump is 1/6.", {"k": "own"}],
+    ["5/6 is 2/6 and 3/6. First jump back 2/6. 4 2/6 − 2/6 = ?", {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["t", 260, 140, "?", "r", 22]], "crop": [0, -24, 520, 190]}],
+    ["We land on 4. That is a whole number.", {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["path", "M246 122 h28 v28 h-28 Z", "r"]], "crop": [0, -24, 520, 190]}],
+    ["Now jump back 3/6 more. 4 − 3/6 = ?", {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["line", 145, 40, 250, 40, "p"], ["t", 198, 8, "3/6", "p", 26], ["t", 145, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]}],
+    ["So count the sixths after 3 to find where you land. Write the 2 answers.", {"k": "own", "marks": [["line", 145, 40, 250, 40, "p"], ["t", 198, 8, "3/6", "p", 26], ["t", 145, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 90}, {"k": "bar", "rows": [{"top": "5/6", "parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "under": [[0, 1, "2/6"], [2, 4, "3/6"]]}]}],
+    {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["path", "M246 122 h28 v28 h-28 Z", "r"]], "crop": [0, -24, 520, 190]},
+    {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["line", 145, 40, 250, 40, "p"], ["t", 198, 8, "3/6", "p", 26], ["t", 145, 132, "?", "r", 22]], "crop": [0, -24, 520, 190]},
+    [{"k": "own", "marks": [["t", 805.2, 83.2, "3", "b", 38], ["t", 860.5, 60.4, "3", "b", 27]], "h": 85, "crop": [540, 28, 354, 112]}, {"k": "own", "marks": [["line", 260, 40, 336.7, 40, "r"], ["t", 298, 8, "2/6", "r", 26], ["line", 145, 40, 250, 40, "p"], ["t", 198, 8, "3/6", "p", 26], ["t", 145, 134, "3 3/6", "b", 26]], "crop": [0, -24, 520, 190], "h": 190}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 answers.",
+  "steps": [
+   "In 3 5/7 − 2/7, we take away a fraction. The 3 stays.",
+   "Subtract the sevenths. 5/7 − 2/7 = 3/7.",
+   "In 9 4/9 − 5, we take away wholes. The 4/9 stays.",
+   "Subtract the wholes. 9 − 5 = 4.",
+   "So 3 5/7 − 2/7 = 3 3/7 and 9 4/9 − 5 = 4 4/9."
+  ],
+  "why": "Take a fraction from the fraction part. Take wholes from the whole number.",
+  "say": [
+   "2 sevenths is a fraction.",
+   "5 is a whole number.",
+   "3 and 3 sevenths.",
+   "4 and 4 ninths."
+  ],
+  "answer": "The answers are 3 3/7 and 4 4/9.",
+  "pic": {
+   "fp": "1t750al",
+   "make": [
+    ["Make 3 5/7: 3 whole strips and 5 sevenths. We take 2/7 away. Is 2/7 whole strips or sevenths?", {"k": "frac", "items": [[3, 1, "3"], [5, 7, "5/7", "g"]]}],
+    ["2/7 is a fraction. Leave the 3 whole strips. Take 2 of the sevenths. How many sevenths stay?", {"k": "bar", "rows": [{"lab": "5/7", "n": [7, 1, "", "g"], "shade": 5}, {"lab": "take 2/7", "n": [7, 1, "", "y"], "shade": 2}]}],
+    ["Now make 9 4/9 with circles. We take 5 away. Is 5 whole circles or ninths?", {"k": "frac", "items": [[9, 1, "9"], [4, 9, "4/9", "g"]], "as": "circle"}],
+    ["5 is whole circles. Leave the 4/9. Take 5 circles. How many whole circles stay?", [{"k": "frac", "items": [[9, 1, "9"], [4, 9, "4/9", "g"]], "as": "circle"}, {"k": "gk", "p": [["cu", [[5, "y"]], {"per": 11, "lab": "take 5"}]]}]]
+   ],
+   "see": [
+    ["Look at the 2 subtractions. What do we take away in each one?", {"k": "own"}],
+    ["Number 1: we take away 2/7. Is it a whole number or a fraction?", {"k": "own", "marks": [["path", "M128 6 h44 v76 h-44 Z", "r"]]}],
+    ["It is a fraction. Take it from 5/7. The 3 stays. 5/7 − 2/7 = ?", [{"k": "own", "marks": [["path", "M36 6 h136 v76 h-136 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "5/7", "n": [7, 1, "", "g"], "shade": 5}, {"lab": "2/7", "n": [7, 1, "", "y"], "shade": 2}]}]],
+    ["Number 2: we take away 5. Is it a whole number or a fraction?", {"k": "own", "marks": [["path", "M133 107 h34 v60 h-34 Z", "r"]]}],
+    ["It is a whole number. Take it from 9. The 4/9 stays. 9 − 5 = ?", [{"k": "own", "marks": [["path", "M133 107 h34 v60 h-34 Z", "r"], ["path", "M14 107 h30 v60 h-30 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "9", "n": [9, 1, "1"]}, {"lab": "5", "n": [5, 1, "1", "y"]}]}]],
+    ["So write the 2 answers. Write the part that stays and the part you worked out.", {"k": "own", "marks": [["path", "M217 4 h102 v82 h-102 Z", "r"], ["path", "M207 103 h106 v84 h-106 Z", "r"]]}]
+   ]
+  },
+  "box": ["3", "3", "7", "4", "4", "9"]
+ },
+ "youdo-6": {
+  "goal": "We find: 2 2/9 − 7/9.",
+  "steps": [
+   "Partition 7/9. 7/9 = 2/9 + 5/9.",
+   "Take away the first part. 2 2/9 − 2/9 = 2.",
+   "Take away the other part from 2.",
+   "So 2 − 5/9 = 1 4/9. 2 2/9 − 7/9 = 1 4/9."
+  ],
+  "why": "Go back to the whole number first. Then take the rest.",
+  "say": [
+   "7 ninths is 2 and 5.",
+   "Back 2 ninths to 2.",
+   "Back 5 ninths more."
+  ],
+  "answer": "7/9 = 2/9 + 5/9. 2 2/9 − 2/9 = 2. 2 − 5/9 = 1 4/9.",
+  "pic": {
+   "fp": "ax5r46",
+   "make": [
+    ["Make 2 2/9 with strips: 2 whole strips and 2 of the 9 equal parts. We need to take 7/9 away.", {"k": "frac", "items": [[2, 1, "2"], [2, 9, "2/9", "g"]]}],
+    ["There are only 2 loose parts. Take them first. How many more parts must you take?", {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "?", "w"]]}]}],
+    ["You must take 5 more. 2 whole strips are left. Cut one strip into 9 equal parts.", {"k": "frac", "items": [[1, 1, "1"], [9, 9, "9/9", "g"]]}],
+    ["Take 5 of these parts away. What is left: how many whole strips and how many parts?", {"k": "frac", "items": [[1, 1, "1"], [9, 9, "9/9", "g"], [5, 9, "take", "y"]]}]
+   ],
+   "see": [
+    ["Look at the picture. Nouf partitions 7/9 into 2 parts.", {"k": "own"}],
+    ["7/9 is too much to take from 2/9. Take 2/9 first. 7/9 = 2/9 + ?", [{"k": "own", "h": 170, "crop": [55, -3, 212, 202], "marks": [["t", 214.5, 152, "?", "r", 26]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "?", "w"]]}]}]],
+    ["2/9 + 5/9 = 7/9. Now we have 2 parts to take away.", [{"k": "own", "h": 170, "crop": [55, -3, 212, 202], "marks": [["t", 214.5, 152, "5/9", "r", 22]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "5/9", "y"]]}]}]],
+    ["Start at 2 2/9. Jump back 2/9. Where do you land?", {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ask": [2]}],
+    ["You land on 2. Now jump back 5/9 more. 2 − 5/9 = ?", {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ring": [2]}],
+    ["So draw the next jump from 2. Count back 5 small spaces. Write where you land.", {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ring": [2]}]
+   ],
+   "write": [
+    [{"k": "own", "h": 170, "crop": [55, -3, 212, 202], "marks": [["t", 214.5, 152, "5/9", "r", 22]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "5/9", "y"]]}]}],
+    {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ring": [2]},
+    {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ring": [2]},
+    {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"], [1.4444444444444444, "1 4/9", "b"]], "jumps": [[2.2222222222222223, 2, "2/9"], [2, 1.4444444444444444, "5/9"]], "ring": [2]}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: 2 3/5 − 4/5.",
+  "steps": [
+   "Partition 4/5. 4/5 = 3/5 + 1/5.",
+   "Take away the first part. 2 3/5 − 3/5 = 2.",
+   "Take away the other part from 2.",
+   "So 2 − 1/5 = 1 4/5. 2 3/5 − 4/5 = 1 4/5."
+  ],
+  "why": "Go back to the whole number first. Then take the rest.",
+  "say": [
+   "4 fifths is 3 and 1.",
+   "Back 3 fifths to 2.",
+   "Back 1 fifth more."
+  ],
+  "answer": "2 3/5 − 4/5 = 1 4/5.",
+  "pic": {
+   "fp": "y1dtd1",
+   "make": [
+    ["Make 2 3/5 with strips: 2 whole strips and 3 of the 5 equal parts. We need to take 4/5 away.", {"k": "frac", "items": [[2, 1, "2"], [3, 5, "3/5", "g"]]}],
+    ["There are only 3 loose parts. Take them first. How many more parts must you take?", {"k": "bar", "rows": [{"top": "4/5", "parts": [[3, "3/5", "g"], [1, "?", "w"]]}]}],
+    ["You must take 1 more part. 2 whole strips are left. Cut one strip into 5 equal parts.", {"k": "frac", "items": [[1, 1, "1"], [5, 5, "5/5", "g"]]}],
+    ["Take 1 of these parts away. What is left: how many whole strips and how many parts?", {"k": "frac", "items": [[1, 1, "1"], [5, 5, "5/5", "g"], [1, 5, "take", "y"]]}]
+   ],
+   "see": [
+    ["Look at the subtraction. We have 2 3/5. We take away 4/5.", {"k": "own"}],
+    ["4/5 is too much to take from 3/5. Take 3/5 first. 4/5 = 3/5 + ?", {"k": "bar", "rows": [{"top": "4/5", "parts": [[3, "3/5", "g"], [1, "?", "w"]]}]}],
+    ["3/5 + 1/5 = 4/5. Now we have 2 parts to take away.", {"k": "bar", "rows": [{"top": "4/5", "parts": [[3, "3/5", "g"], [1, "1/5", "y"]]}]}],
+    ["Start at 2 3/5. Jump back 3/5. Where do you land?", {"k": "line", "lo": 1, "hi": 3, "step": 0.2, "lab": [1, 3], "pts": [[2.6, "2 3/5", "r"]], "jumps": [[2.6, 2, "3/5"]], "ask": [2]}],
+    ["You land on 2. Now jump back 1/5 more. 2 − 1/5 = ?", {"k": "line", "lo": 1, "hi": 3, "step": 0.2, "lab": [1, 2, 3], "pts": [[2.6, "2 3/5", "r"]], "jumps": [[2.6, 2, "3/5"]], "ring": [2]}],
+    ["So draw the next jump from 2. Count back 1 small space. Write where you land.", {"k": "line", "lo": 1, "hi": 3, "step": 0.2, "lab": [1, 2, 3], "pts": [[2.6, "2 3/5", "r"]], "jumps": [[2.6, 2, "3/5"]], "ring": [2]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "4/5", "parts": [[3, "3/5", "g"], [1, "1/5", "y"]]}]},
+    {"k": "line", "lo": 1, "hi": 3, "step": 0.2, "lab": [1, 2, 3], "pts": [[2.6, "2 3/5", "r"]], "jumps": [[2.6, 2, "3/5"]], "ring": [2]},
+    {"k": "line", "lo": 1, "hi": 3, "step": 0.2, "lab": [1, 2, 3], "pts": [[2.6, "2 3/5", "r"]], "jumps": [[2.6, 2, "3/5"]], "ring": [2]},
+    {"k": "line", "lo": 1, "hi": 3, "step": 0.2, "lab": [1, 2, 3], "pts": [[2.6, "2 3/5", "r"], [1.8, "1 4/5", "b"]], "jumps": [[2.6, 2, "3/5"], [2, 1.8, "1/5"]], "ring": [2]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the missing fraction in 3 8/16 − ? = 2 15/16.",
+  "steps": [
+   "From 3 8/16 back to 3 is 8/16.",
+   "From 3 back to 2 15/16 is 1/16.",
+   "Add the 2 jumps.",
+   "So 8/16 + 1/16 = 9/16. The missing fraction is 9/16."
+  ],
+  "why": "The missing fraction is how far it is from the start to the end.",
+  "say": [
+   "Back 8 sixteenths to 3.",
+   "Back 1 sixteenth more.",
+   "That is 9 sixteenths."
+  ],
+  "answer": "The missing fraction is 9/16.",
+  "pic": {
+   "fp": "1ej07zk",
+   "make": [
+    ["Make 3 8/16: 3 whole strips and 8 sixteenths. You want to have 2 15/16 left.", {"k": "frac", "items": [[3, 1, "3"], [8, 16, "8/16", "g"]]}],
+    ["Take the 8 sixteenths away. 3 whole strips are left. Is this more than 2 15/16?", {"k": "frac", "items": [[3, 1, "3"]]}],
+    ["Yes, a little more. Cut one strip into 16 equal parts.", {"k": "frac", "items": [[2, 1, "2"], [16, 16, "16/16", "g"]]}],
+    ["Keep only 15 of these parts. You took 8 parts before. How many parts do you take in all?", {"k": "frac", "items": [[2, 1, "2"], [16, 16, "16/16", "g"], [8, 16, "took", "y"]]}]
+   ],
+   "see": [
+    ["Look at the subtraction. We start at 3 8/16 and end at 2 15/16.", {"k": "own"}],
+    ["Mark the start and the end on a number line. Each small space is 1/16.", [{"k": "own", "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]]}]],
+    ["Go back to 3 first. How far is it from 3 8/16 to 3?", [{"k": "own", "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]], "jumps": [[3.5, 3, "?"]]}]],
+    ["It is 8/16. Now go from 3 to 2 15/16. How far is it?", [{"k": "own", "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]], "jumps": [[3.5, 3, "8/16"], [3, 2.9375, "?"]]}]],
+    ["The last jump is 1/16.", [{"k": "own", "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]], "jumps": [[3.5, 3, "8/16"], [3, 2.9375, "1/16"]]}]],
+    ["So add the 2 jumps. Write the missing fraction.", [{"k": "own", "marks": [["path", "M140 1 h55 v93 h-55 Z", "r"]], "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]], "jumps": [[3.5, 3, "8/16"], [3, 2.9375, "1/16"]]}]]
+   ]
+  },
+  "box": ["9", "16"]
+ },
+ "exit-0": {
+  "goal": "We find: 4 5/6 − 3 and 4 5/6 − 3/6.",
+  "steps": [
+   "4 5/6 is 4 wholes and 5 sixths.",
+   "Take away 3 wholes. 1 whole is left. The 5/6 stays.",
+   "Now take away 3/6 from 4 5/6. The 4 wholes stay. 2/6 is left.",
+   "So 4 5/6 − 3 = 1 5/6 and 4 5/6 − 3/6 = 4 2/6."
+  ],
+  "why": "Take wholes from wholes and sixths from sixths.",
+  "say": [
+   "Take 3 wholes: 1 5/6.",
+   "Take 3 sixths: 4 2/6."
+  ],
+  "answer": "4 5/6 − 3 = 1 5/6. 4 5/6 − 3/6 = 4 2/6.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"]], "under": [[4, 8, "5/6"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "1", "b"], [1, "1", "b", "x"], [1, "1", "b", "x"], [1, "1", "b", "x"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"]], "under": [[4, 8, "5/6"]]}]}, {"k": "eq", "rows": ["4 5/6 − 3 = 1 5/6"]}], [{"k": "bar", "rows": [{"parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o"], [0.16666666666666666, "", "o", "x"], [0.16666666666666666, "", "o", "x"], [0.16666666666666666, "", "o", "x"]], "under": [[4, 5, "2/6"]]}]}, {"k": "eq", "rows": ["4 5/6 − 3/6 = 4 2/6"]}], {"k": "own", "marks": [["t", 232, 43, "1", "b", 58], ["t", 282, 22, "5", "b", 58], ["t", 282, 64, "6", "b", 58], ["t", 241.6, 145, "4", "b", 58], ["t", 291.6, 124, "2", "b", 58], ["t", 291.6, 166, "6", "b", 58]]}]
+ }
+}

@@ -1,0 +1,517 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "warm-2": {
+  "goal": "We find: 6 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count on 3 ones from 60.",
+   "So 6 tens is 60. 3 more ones: 63."
+  ],
+  "why": "6 tens is 60. 3 more ones make 63.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "6 tens and 3 ones is 63."
+  ],
+  "answer": "6 tens and 3 ones is 63."
+ },
+ "warm-1": {
+  "goal": "We find: how many vertices the hexagon has.",
+  "steps": [
+   "A vertex is a corner, where 2 sides meet.",
+   "Draw a dot on each vertex.",
+   "Count the dots: 1, 2, 3, 4, 5, 6.",
+   "So the hexagon has 6 vertices."
+  ],
+  "why": "The hexagon has 6 corners, so it has 6 vertices.",
+  "say": [
+   "A vertex is a corner.",
+   "I dot each vertex.",
+   "A hexagon has 6 vertices."
+  ],
+  "answer": "The hexagon has 6 vertices."
+ },
+ "exit-0": {
+  "goal": "We find: how many edges a triangular prism has.",
+  "steps": [
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
+   "Count the edges of the front triangle: 3.",
+   "Count the edges of the back triangle: 3.",
+   "Count the edges that join the 2 triangles: 3.",
+   "Add the 3 numbers.",
+   "So 3 + 3 + 3 = 9. A triangular prism has 9 edges."
+  ],
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
+  "say": [
+   "Front, back, then joining.",
+   "3 + 3 + 3 = 9.",
+   "A triangular prism has 9 edges."
+  ],
+  "answer": "A triangular prism has 9 edges.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many edges a cuboid has.",
+  "steps": [
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
+   "Count the edges around the top: 4.",
+   "Count the edges around the bottom: 4.",
+   "Count the edges that go up the sides: 4.",
+   "Add the 3 numbers.",
+   "So 4 + 4 + 4 = 12. A cuboid has 12 edges."
+  ],
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
+  "say": [
+   "Top, bottom, then sides.",
+   "4 + 4 + 4 = 12.",
+   "A cuboid has 12 edges."
+  ],
+  "answer": "Top 4 + bottom 4 + sides 4 = 12. A cuboid has 12 edges."
+ },
+ "ido-1": {
+  "goal": "We find: how many edges a square-based pyramid has.",
+  "steps": [
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
+   "Count the edges around the bottom: 4.",
+   "Count the edges that go up to the top: 4.",
+   "Add the 2 numbers.",
+   "So 4 + 4 = 8. A square-based pyramid has 8 edges."
+  ],
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
+  "say": [
+   "The bottom, then up.",
+   "4 + 4 = 8.",
+   "A square-based pyramid has 8 edges."
+  ],
+  "answer": "A square-based pyramid has 8 edges: 4 on the bottom and 4 going up to the top."
+ },
+ "pre-0": {
+  "goal": "We find: how many faces a cuboid has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cuboid has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A cuboid has 6 faces."
+  ],
+  "answer": "A cuboid has 6 faces."
+ },
+ "wedo-2": {
+  "goal": "We find: how many edges a triangle-based pyramid has.",
+  "steps": [
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
+   "Count the edges around the bottom: 3.",
+   "Count the edges that go up to the top: 3.",
+   "Add the 2 numbers.",
+   "So 3 + 3 = 6. A triangle-based pyramid has 6 edges."
+  ],
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
+  "say": [
+   "The bottom, then up.",
+   "3 + 3 = 6.",
+   "A triangle-based pyramid has 6 edges."
+  ],
+  "answer": "Bottom 3 + sides 3 = 6. A triangle-based pyramid has 6 edges."
+ },
+ "wedo-3": {
+  "goal": "We find: how many curved edges a cylinder has.",
+  "steps": [
+   "An edge is where 2 surfaces meet. Here the edges are curved.",
+   "Count the curved edge around the top: 1.",
+   "Count the curved edge around the bottom: 1.",
+   "Add the numbers.",
+   "So 1 + 1 = 2. A cylinder has 2 curved edges."
+  ],
+  "why": "The curved side meets the top and the bottom, so there are 2 curved edges.",
+  "say": [
+   "The top, then the bottom.",
+   "1 + 1 = 2.",
+   "A cylinder has 2 curved edges."
+  ],
+  "answer": "A cylinder has 2 curved edges: one around the top, one around the bottom."
+ },
+ "youdo-0": {
+  "goal": "We find: how many edges a cube has.",
+  "steps": [
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
+   "Count the edges around the top: 4.",
+   "Count the edges around the bottom: 4.",
+   "Count the edges that go up the sides: 4.",
+   "Add the 3 numbers.",
+   "So 4 + 4 + 4 = 12. A cube has 12 edges."
+  ],
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
+  "say": [
+   "Top, bottom, then sides.",
+   "4 + 4 + 4 = 12.",
+   "A cube has 12 edges."
+  ],
+  "answer": "A cube has 12 edges."
+ },
+ "youdo-1": {
+  "goal": "We find: how many edges a cuboid has.",
+  "steps": [
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
+   "Count the edges around the top: 4.",
+   "Count the edges around the bottom: 4.",
+   "Count the edges that go up the sides: 4.",
+   "Add the 3 numbers.",
+   "So 4 + 4 + 4 = 12. A cuboid has 12 edges."
+  ],
+  "why": "Counting in parts, dashed edges too, counts each edge once.",
+  "say": [
+   "Top, bottom, then sides.",
+   "4 + 4 + 4 = 12.",
+   "A cuboid has 12 edges."
+  ],
+  "answer": "A cuboid has 12 edges."
+ },
+ "youdo-2": {
+  "goal": "We find: how many edges a sphere has.",
+  "steps": [
+   "An edge is a line where 2 surfaces meet.",
+   "Look all over the sphere. It has one curved surface.",
+   "It has no flat faces. Look for a place where 2 surfaces meet.",
+   "So there is no edge. A sphere has 0 edges."
+  ],
+  "why": "A sphere has no flat faces, so no 2 surfaces meet.",
+  "say": [
+   "A sphere has 1 curved surface.",
+   "No surfaces meet.",
+   "A sphere has 0 edges."
+  ],
+  "answer": "A sphere has 0 edges."
+ },
+ "warm-3": {
+  "goal": "We find: 35, 45, ?",
+  "steps": [
+   "35 to 45 is 10 more.",
+   "Every number goes up 10.",
+   "45 and 10 more is 55.",
+   "So the missing number is 55."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "35, 45, 55."
+  ],
+  "answer": "The missing number is 55."
+ },
+ "pre-1": {
+  "goal": "We find: the cone.",
+  "steps": [
+   "A cone has 1 circle face and a point.",
+   "A has 2 circle faces and no point. It is a cylinder.",
+   "So B has 1 circle face and a point. Circle B."
+  ],
+  "why": "A cone comes to a point at the top.",
+  "say": [
+   "1 circle face.",
+   "1 point.",
+   "B is the cone."
+  ],
+  "answer": "B is the cone.",
+  "pic": {
+   "fp": "pfue0c",
+   "see": [
+    ["Look at A. Can you find a point at the top?", {"k": "own", "marks": [["path", "M36.5 57.8A28.8 9.8 0 0 1 94.1 57.8A28.8 9.8 0 0 1 36.5 57.8Z", "r"]]}],
+    ["Look at B. Trace the circle at the bottom.", {"k": "own", "marks": [["path", "M163.0 122A33.6 10.8 0 0 1 230.2 122A33.6 10.8 0 0 1 163.0 122Z", "r"]]}],
+    ["So circle the letter of the shape with a point.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the shape with a curved surface.",
+  "steps": [
+   "A curved surface bends. It is not flat.",
+   "A has only flat faces.",
+   "So B has a side that bends. Circle B."
+  ],
+  "why": "A curved surface is not flat, so the shape can roll.",
+  "say": [
+   "A is flat.",
+   "B bends.",
+   "B has a curved surface."
+  ],
+  "answer": "B has a curved surface.",
+  "pic": {
+   "fp": "67i5bk",
+   "see": [
+    ["Look at A. Trace its faces. Are they flat?", {"k": "own", "marks": [["path", "M108.4 115.4L108.4 64.0L79.0 81.6L79.0 133.0Z", "r"], ["path", "M32.0 122.0L79.0 133.0L79.0 81.6L32.0 70.6Z", "r"], ["path", "M61.4 53.0L108.4 64.0L79.0 81.6L32.0 70.6Z", "r"]]}],
+    ["Look at B. Trace its side. Is it flat?", {"k": "own", "marks": [["path", "M181.0 57.8A28.8 9.8 0 0 0 238.60000000000002 57.8V123.4A28.8 9.8 0 0 1 181.0 123.4Z", "b"]]}],
+    ["So circle the shape with a side that bends.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the cube that shows its edges.",
+  "steps": [
+   "A has marks on the corners. They are vertices.",
+   "C has marks on the flat parts. They are faces.",
+   "So B has red lines. The lines are the edges. Circle B."
+  ],
+  "why": "An edge is a line where 2 faces meet.",
+  "say": [
+   "A corner is a vertex.",
+   "A flat part is a face.",
+   "A line is an edge."
+  ],
+  "answer": "B shows the edges.",
+  "pic": {
+   "fp": "5pb4y6",
+   "make": [
+    ["Hold a cube. Touch a corner. This is a vertex.", {"k": "own", "marks": [["fill", 0, 0, 537, 188, "w"], ["line", 76.1, 125.1, 32.0, 151.5, "w"], ["line", 32.0, 151.5, 102.5, 168.0, "w"], ["line", 102.5, 168.0, 146.6, 141.6, "w"], ["line", 146.6, 141.6, 76.1, 125.1, "w"], ["line", 76.1, 48.0, 32.0, 74.4, "w"], ["line", 32.0, 74.4, 102.5, 90.9, "w"], ["line", 102.5, 90.9, 146.6, 64.5, "w"], ["line", 146.6, 64.5, 76.1, 48.0, "w"], ["line", 76.1, 125.1, 76.1, 48.0, "w"], ["line", 32.0, 151.5, 32.0, 74.4, "w"], ["line", 102.5, 168.0, 102.5, 90.9, "w"], ["line", 146.6, 141.6, 146.6, 64.5, "w"], ["dot", 102.5, 90.9, "r"]], "crop": [10.0, 26.0, 158.6, 164.0]}],
+    ["Slide a finger along a line. This is an edge.", {"k": "own", "marks": [["fill", 0, 0, 537, 188, "w"], ["line", 76.1, 125.1, 32.0, 151.5, "w"], ["line", 32.0, 151.5, 102.5, 168.0, "w"], ["line", 102.5, 168.0, 146.6, 141.6, "w"], ["line", 146.6, 141.6, 76.1, 125.1, "w"], ["line", 76.1, 48.0, 32.0, 74.4, "w"], ["line", 32.0, 74.4, 102.5, 90.9, "w"], ["line", 102.5, 90.9, 146.6, 64.5, "w"], ["line", 146.6, 64.5, 76.1, 48.0, "w"], ["line", 76.1, 125.1, 76.1, 48.0, "w"], ["line", 32.0, 151.5, 32.0, 74.4, "w"], ["line", 102.5, 168.0, 102.5, 90.9, "w"], ["line", 146.6, 141.6, 146.6, 64.5, "w"], ["line", 32.0, 74.4, 102.5, 90.9, "r"]], "crop": [10.0, 26.0, 158.6, 164.0]}],
+    ["Put your hand on a flat part. This is a face.", {"k": "own", "marks": [["fill", 0, 0, 537, 188, "w"], ["line", 76.1, 125.1, 32.0, 151.5, "w"], ["line", 32.0, 151.5, 102.5, 168.0, "w"], ["line", 102.5, 168.0, 146.6, 141.6, "w"], ["line", 146.6, 141.6, 76.1, 125.1, "w"], ["line", 76.1, 48.0, 32.0, 74.4, "w"], ["line", 32.0, 74.4, 102.5, 90.9, "w"], ["line", 102.5, 90.9, 146.6, 64.5, "w"], ["line", 146.6, 64.5, 76.1, 48.0, "w"], ["line", 76.1, 125.1, 76.1, 48.0, "w"], ["line", 32.0, 151.5, 32.0, 74.4, "w"], ["line", 102.5, 168.0, 102.5, 90.9, "w"], ["line", 146.6, 141.6, 146.6, 64.5, "w"], ["path", "M32.0 151.5L102.5 168.0L102.5 90.9L32.0 74.4Z", "r"]], "crop": [10.0, 26.0, 158.6, 164.0]}]
+   ],
+   "see": [
+    ["Look at A. Are the red marks on corners or lines?", {"k": "own", "crop": [4, 0, 170, 188]}],
+    ["Look at B. Where are the red marks?", {"k": "own", "crop": [183, 0, 170, 188]}],
+    ["Look at C. Where are the red marks?", {"k": "own", "crop": [362, 0, 170, 188]}],
+    ["So circle the letter with the edges in red.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Luay right that a cube has 9 edges?",
+  "steps": [
+   "Count the solid lines. There are 9.",
+   "Count the dashed lines at the back. There are 3.",
+   "So 9 + 3 = 12. A cube has 12 edges. Circle No."
+  ],
+  "why": "The edges at the back count too.",
+  "say": [
+   "9 edges in front.",
+   "3 edges at the back.",
+   "12 edges."
+  ],
+  "answer": "No. A cube has 12 edges.",
+  "pic": {
+   "fp": "1gmpiqc",
+   "make": [
+    ["Make a square with 4 straws and clay.", {"k": "own", "marks": [["fill", 0, 0, 181, 188, "w"], ["line", 72.7, 116.8, 14.0, 152.0, "r"], ["line", 14.0, 152.0, 108.0, 174.0, "r"], ["line", 108.0, 174.0, 166.7, 138.8, "r"], ["line", 166.7, 138.8, 72.7, 116.8, "r"], ["dot", 72.7, 116.8, "n"], ["dot", 14.0, 152.0, "n"], ["dot", 108.0, 174.0, "n"], ["dot", 166.7, 138.8, "n"]], "crop": [-10, 0, 201, 188]}],
+    ["Stand 4 straws up, 1 on each corner.", {"k": "own", "marks": [["fill", 0, 0, 181, 188, "w"], ["line", 72.7, 116.8, 14.0, 152.0, "r"], ["line", 14.0, 152.0, 108.0, 174.0, "r"], ["line", 108.0, 174.0, 166.7, 138.8, "r"], ["line", 166.7, 138.8, 72.7, 116.8, "r"], ["line", 72.7, 116.8, 72.7, 14.0, "b"], ["line", 14.0, 152.0, 14.0, 49.2, "b"], ["line", 108.0, 174.0, 108.0, 71.2, "b"], ["line", 166.7, 138.8, 166.7, 36.0, "b"], ["dot", 72.7, 116.8, "n"], ["dot", 14.0, 152.0, "n"], ["dot", 108.0, 174.0, "n"], ["dot", 166.7, 138.8, "n"]], "crop": [-10, 0, 201, 188]}],
+    ["Add straws for the top. Count all the straws.", {"k": "own", "marks": [["fill", 0, 0, 181, 188, "w"], ["line", 72.7, 116.8, 14.0, 152.0, "r"], ["line", 14.0, 152.0, 108.0, 174.0, "r"], ["line", 108.0, 174.0, 166.7, 138.8, "r"], ["line", 166.7, 138.8, 72.7, 116.8, "r"], ["line", 72.7, 116.8, 72.7, 14.0, "b"], ["line", 14.0, 152.0, 14.0, 49.2, "b"], ["line", 108.0, 174.0, 108.0, 71.2, "b"], ["line", 166.7, 138.8, 166.7, 36.0, "b"], ["line", 72.7, 14.0, 14.0, 49.2, "g"], ["dot", 72.7, 116.8, "n"], ["dot", 14.0, 152.0, "n"], ["dot", 108.0, 174.0, "n"], ["dot", 166.7, 138.8, "n"], ["dot", 72.7, 14.0, "n"], ["dot", 14.0, 49.2, "n"], ["dot", 108.0, 71.2, "n"], ["dot", 166.7, 36.0, "n"]], "crop": [-10, 0, 201, 188]}]
+   ],
+   "see": [
+    ["Trace the solid lines. Luay counted 9.", {"k": "own", "marks": [["line", 14.0, 152.0, 108.0, 174.0, "r"], ["line", 108.0, 174.0, 166.7, 138.8, "r"], ["line", 72.7, 14.0, 14.0, 49.2, "r"], ["line", 14.0, 49.2, 108.0, 71.2, "r"], ["line", 108.0, 71.2, 166.7, 36.0, "r"], ["line", 166.7, 36.0, 72.7, 14.0, "r"], ["line", 14.0, 152.0, 14.0, 49.2, "r"], ["line", 108.0, 174.0, 108.0, 71.2, "r"], ["line", 166.7, 138.8, 166.7, 36.0, "r"]], "crop": [-10, 0, 201, 188]}],
+    ["Now find the dashed lines at the back.", {"k": "own", "marks": [["line", 72.7, 116.8, 72.7, 14.0, "y"], ["line", 72.7, 116.8, 14.0, 152.0, "y"], ["line", 72.7, 116.8, 166.7, 138.8, "y"]], "crop": [-10, 0, 201, 188]}],
+    ["They are edges too. Count on from 9.", [{"k": "own", "marks": [["line", 14.0, 152.0, 108.0, 174.0, "r"], ["line", 108.0, 174.0, 166.7, 138.8, "r"], ["line", 72.7, 14.0, 14.0, 49.2, "r"], ["line", 14.0, 49.2, 108.0, 71.2, "r"], ["line", 108.0, 71.2, 166.7, 36.0, "r"], ["line", 166.7, 36.0, 72.7, 14.0, "r"], ["line", 14.0, 152.0, 14.0, 49.2, "r"], ["line", 108.0, 174.0, 108.0, 71.2, "r"], ["line", 166.7, 138.8, 166.7, 36.0, "r"], ["line", 72.7, 116.8, 72.7, 14.0, "y"], ["line", 72.7, 116.8, 14.0, 152.0, "y"], ["line", 72.7, 116.8, 166.7, 138.8, "y"]], "crop": [-10, 0, 201, 188]}, {"k": "eq", "rows": ["9 + ? = ?"]}]],
+    ["So circle Yes or No. Write the number of edges.", [{"k": "own", "crop": [-10, 0, 201, 188]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: is Huda right that both have the same number of edges?",
+  "steps": [
+   "Cube: 4 + 4 + 4 = 12 edges.",
+   "Cuboid: 4 + 4 + 4 = 12 edges.",
+   "So both have 12 edges. Huda is right. Circle Yes."
+  ],
+  "why": "Both shapes have 4 edges at the bottom, 4 going up and 4 at the top.",
+  "say": [
+   "4 and 4 and 4.",
+   "Both have 12 edges.",
+   "Huda is right."
+  ],
+  "answer": "Yes. Both have 12 edges.",
+  "pic": {
+   "fp": "1pkilyt",
+   "make": [
+    ["Hold a cube and a cuboid.", {"k": "own"}],
+    ["Put a sticker on each bottom edge. Count.", {"k": "own", "marks": [["dot", 50.5, 81.7, "g"], ["dot", 60.5, 97.8, "g"], ["dot", 103.4, 94.1, "g"], ["dot", 93.5, 78.0, "g"], ["dot", 196.3, 82.5, "g"], ["dot", 220.7, 96.7, "g"], ["dot", 265.7, 96.3, "g"], ["dot", 241.3, 82.2, "g"]]}],
+    ["Put stickers on the edges going up. Do the top too.", {"k": "own", "marks": [["dot", 50.5, 81.7, "g"], ["dot", 60.5, 97.8, "g"], ["dot", 103.4, 94.1, "g"], ["dot", 93.5, 78.0, "g"], ["dot", 196.3, 82.5, "g"], ["dot", 220.7, 96.7, "g"], ["dot", 265.7, 96.3, "g"], ["dot", 241.3, 82.2, "g"], ["dot", 67.0, 42.9, "g"], ["dot", 34.0, 62.7, "g"], ["dot", 86.9, 75.1, "g"], ["dot", 119.9, 55.3, "g"], ["dot", 206.6, 58.1, "g"], ["dot", 186.0, 72.7, "g"], ["dot", 255.4, 86.4, "g"], ["dot", 276.0, 71.9, "g"]]}]
+   ],
+   "see": [
+    ["Trace the bottom edges. Count them on each shape.", {"k": "own", "marks": [["line", 67.0, 71.8, 34.0, 91.6, "r"], ["line", 34.0, 91.6, 86.9, 104.0, "r"], ["line", 86.9, 104.0, 119.9, 84.2, "r"], ["line", 119.9, 84.2, 67.0, 71.8, "r"], ["line", 206.6, 75.3, 186.0, 89.8, "r"], ["line", 186.0, 89.8, 255.4, 103.6, "r"], ["line", 255.4, 103.6, 276.0, 89.1, "r"], ["line", 276.0, 89.1, 206.6, 75.3, "r"]]}],
+    ["Trace the edges that go up. Count.", {"k": "own", "marks": [["line", 67.0, 71.8, 34.0, 91.6, "r"], ["line", 34.0, 91.6, 86.9, 104.0, "r"], ["line", 86.9, 104.0, 119.9, 84.2, "r"], ["line", 119.9, 84.2, 67.0, 71.8, "r"], ["line", 206.6, 75.3, 186.0, 89.8, "r"], ["line", 186.0, 89.8, 255.4, 103.6, "r"], ["line", 255.4, 103.6, 276.0, 89.1, "r"], ["line", 276.0, 89.1, 206.6, 75.3, "r"], ["line", 67.0, 71.8, 67.0, 14.0, "b"], ["line", 34.0, 91.6, 34.0, 33.8, "b"], ["line", 86.9, 104.0, 86.9, 46.2, "b"], ["line", 119.9, 84.2, 119.9, 26.4, "b"], ["line", 206.6, 75.3, 206.6, 41.0, "b"], ["line", 186.0, 89.8, 186.0, 55.5, "b"], ["line", 255.4, 103.6, 255.4, 69.3, "b"], ["line", 276.0, 89.1, 276.0, 54.8, "b"]]}],
+    ["Trace the top edges. Count.", {"k": "own", "marks": [["line", 67.0, 71.8, 34.0, 91.6, "r"], ["line", 34.0, 91.6, 86.9, 104.0, "r"], ["line", 86.9, 104.0, 119.9, 84.2, "r"], ["line", 119.9, 84.2, 67.0, 71.8, "r"], ["line", 206.6, 75.3, 186.0, 89.8, "r"], ["line", 186.0, 89.8, 255.4, 103.6, "r"], ["line", 255.4, 103.6, 276.0, 89.1, "r"], ["line", 276.0, 89.1, 206.6, 75.3, "r"], ["line", 67.0, 71.8, 67.0, 14.0, "b"], ["line", 34.0, 91.6, 34.0, 33.8, "b"], ["line", 86.9, 104.0, 86.9, 46.2, "b"], ["line", 119.9, 84.2, 119.9, 26.4, "b"], ["line", 206.6, 75.3, 206.6, 41.0, "b"], ["line", 186.0, 89.8, 186.0, 55.5, "b"], ["line", 255.4, 103.6, 255.4, 69.3, "b"], ["line", 276.0, 89.1, 276.0, 54.8, "b"], ["line", 67.0, 14.0, 34.0, 33.8, "g"], ["line", 34.0, 33.8, 86.9, 46.2, "g"], ["line", 86.9, 46.2, 119.9, 26.4, "g"], ["line", 119.9, 26.4, 67.0, 14.0, "g"], ["line", 206.6, 41.0, 186.0, 55.5, "g"], ["line", 186.0, 55.5, 255.4, 69.3, "g"], ["line", 255.4, 69.3, 276.0, 54.8, "g"], ["line", 276.0, 54.8, 206.6, 41.0, "g"]]}],
+    ["So compare the 2 rows. Circle Yes or No.", [{"k": "own", "h": 150, "marks": [["line", 67.0, 71.8, 34.0, 91.6, "r"], ["line", 34.0, 91.6, 86.9, 104.0, "r"], ["line", 86.9, 104.0, 119.9, 84.2, "r"], ["line", 119.9, 84.2, 67.0, 71.8, "r"], ["line", 206.6, 75.3, 186.0, 89.8, "r"], ["line", 186.0, 89.8, 255.4, 103.6, "r"], ["line", 255.4, 103.6, 276.0, 89.1, "r"], ["line", 276.0, 89.1, 206.6, 75.3, "r"], ["line", 67.0, 71.8, 67.0, 14.0, "b"], ["line", 34.0, 91.6, 34.0, 33.8, "b"], ["line", 86.9, 104.0, 86.9, 46.2, "b"], ["line", 119.9, 84.2, 119.9, 26.4, "b"], ["line", 206.6, 75.3, 206.6, 41.0, "b"], ["line", 186.0, 89.8, 186.0, 55.5, "b"], ["line", 255.4, 103.6, 255.4, 69.3, "b"], ["line", 276.0, 89.1, 276.0, 54.8, "b"], ["line", 67.0, 14.0, 34.0, 33.8, "g"], ["line", 34.0, 33.8, 86.9, 46.2, "g"], ["line", 86.9, 46.2, 119.9, 26.4, "g"], ["line", 119.9, 26.4, 67.0, 14.0, "g"], ["line", 206.6, 41.0, 186.0, 55.5, "g"], ["line", 186.0, 55.5, 255.4, 69.3, "g"], ["line", 255.4, 69.3, 276.0, 54.8, "g"], ["line", 276.0, 54.8, 206.6, 41.0, "g"]]}, {"k": "gk", "p": [["tbl", [["", "bottom", "up", "top", "all"], ["cube", "4", "4", "4", "?"], ["cuboid", "4", "4", "4", "?"]]], ["opt", ["Yes", "No"]]]}]]
+   ]
+  },
+  "fill": ["12", "12"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is Yousef right that the shape has 10 edges?",
+  "steps": [
+   "The bottom has 4 edges.",
+   "4 edges go up to the point.",
+   "So 4 + 4 = 8. It has 8 edges, not 10. Circle No."
+  ],
+  "why": "The number of edges is not always double the number of faces.",
+  "say": [
+   "4 at the bottom.",
+   "4 going up.",
+   "8 edges, not 10."
+  ],
+  "answer": "No. The shape has 8 edges.",
+  "pic": {
+   "fp": "10h7ey2",
+   "make": [
+    ["Make a square with 4 straws and clay.", {"k": "own", "marks": [["fill", 0, 0, 138, 126, "w"], ["line", 45.7, 82.1, 14.0, 103.7, "r"], ["line", 14.0, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124.0, 90.8, "r"], ["line", 124.0, 90.8, 45.7, 82.1, "r"], ["dot", 45.7, 82.1, "n"], ["dot", 14.0, 103.7, "n"], ["dot", 92.3, 112.4, "n"], ["dot", 124.0, 90.8, "n"]], "crop": [-20, 0, 178, 126]}],
+    ["Lean a straw from 1 corner to the top.", {"k": "own", "marks": [["fill", 0, 0, 138, 126, "w"], ["line", 45.7, 82.1, 14.0, 103.7, "r"], ["line", 14.0, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124.0, 90.8, "r"], ["line", 124.0, 90.8, 45.7, 82.1, "r"], ["line", 14.0, 103.7, 69.0, 14.0, "b"], ["dot", 45.7, 82.1, "n"], ["dot", 14.0, 103.7, "n"], ["dot", 92.3, 112.4, "n"], ["dot", 124.0, 90.8, "n"], ["dot", 69.0, 14.0, "n"]], "crop": [-20, 0, 178, 126]}],
+    ["Do the same at every corner. Count all the straws.", {"k": "own", "marks": [["fill", 0, 0, 138, 126, "w"], ["line", 45.7, 82.1, 14.0, 103.7, "r"], ["line", 14.0, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124.0, 90.8, "r"], ["line", 124.0, 90.8, 45.7, 82.1, "r"], ["line", 14.0, 103.7, 69.0, 14.0, "b"], ["line", 92.3, 112.4, 69.0, 14.0, "b"], ["dot", 45.7, 82.1, "n"], ["dot", 14.0, 103.7, "n"], ["dot", 92.3, 112.4, "n"], ["dot", 124.0, 90.8, "n"], ["dot", 69.0, 14.0, "n"]], "crop": [-20, 0, 178, 126]}]
+   ],
+   "see": [
+    ["Trace the bottom edges. Count the dashed ones too.", {"k": "own", "marks": [["line", 45.7, 82.1, 14.0, 103.7, "r"], ["line", 14.0, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124.0, 90.8, "r"], ["line", 124.0, 90.8, 45.7, 82.1, "r"]], "crop": [-20, 0, 178, 126]}],
+    ["Trace the edges that go up. Count them.", {"k": "own", "marks": [["line", 45.7, 82.1, 14.0, 103.7, "r"], ["line", 14.0, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124.0, 90.8, "r"], ["line", 124.0, 90.8, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 69.0, 14.0, "b"], ["line", 14.0, 103.7, 69.0, 14.0, "b"], ["line", 92.3, 112.4, 69.0, 14.0, "b"], ["line", 124.0, 90.8, 69.0, 14.0, "b"]], "crop": [-20, 0, 178, 126]}],
+    ["Add the red edges and the blue edges. Is it 10?", [{"k": "own", "marks": [["line", 45.7, 82.1, 14.0, 103.7, "r"], ["line", 14.0, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124.0, 90.8, "r"], ["line", 124.0, 90.8, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 69.0, 14.0, "b"], ["line", 14.0, 103.7, 69.0, 14.0, "b"], ["line", 92.3, 112.4, 69.0, 14.0, "b"], ["line", 124.0, 90.8, 69.0, 14.0, "b"]], "crop": [-20, 0, 178, 126]}, {"k": "eq", "rows": ["4 + ? = ?"]}]],
+    ["So circle Yes or No. Write the number.", [{"k": "own", "marks": [["line", 45.7, 82.1, 14.0, 103.7, "r"], ["line", 14.0, 103.7, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 124.0, 90.8, "r"], ["line", 124.0, 90.8, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 69.0, 14.0, "b"], ["line", 14.0, 103.7, 69.0, 14.0, "b"], ["line", 92.3, 112.4, 69.0, 14.0, "b"], ["line", 124.0, 90.8, 69.0, 14.0, "b"]], "crop": [-20, 0, 178, 126]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many edges each shape has.",
+  "steps": [
+   "A: 4 at the bottom and 4 going up. 4 + 4 = 8.",
+   "B: 1 circle edge at the bottom.",
+   "C: 1 circle edge at the top and 1 at the bottom. 1 + 1 = 2.",
+   "D: 4 at the bottom, 4 going up, 4 at the top. 4 + 4 + 4 = 12.",
+   "So write A 8, B 1, C 2, D 12."
+  ],
+  "why": "Count the bottom, then up, then the top. The dashed edges count too.",
+  "say": [
+   "Count the bottom.",
+   "Count the edges going up.",
+   "Count the top."
+  ],
+  "answer": "A has 8, B has 1, C has 2 and D has 12 edges.",
+  "pic": {
+   "fp": "1nln7jj",
+   "make": [
+    ["Hold each shape. Feel its edges.", {"k": "own"}],
+    ["Start with A. Put a sticker on each bottom edge.", {"k": "own", "marks": [["dot", 49.2, 155.1, "g"], ["dot", 74.8, 171.6, "g"], ["dot", 134.8, 164.6, "g"], ["dot", 109.2, 148.1, "g"]], "crop": [8, 8, 168, 186]}],
+    ["Now the edges going up. Count the stickers.", {"k": "own", "marks": [["dot", 49.2, 155.1, "g"], ["dot", 74.8, 171.6, "g"], ["dot", 134.8, 164.6, "g"], ["dot", 109.2, 148.1, "g"], ["dot", 62.0, 117.9, "b"], ["dot", 122.0, 110.9, "b"]], "crop": [8, 8, 168, 186]}],
+    ["Do the same with B, C and D.", {"k": "own", "crop": [180, 0, 556, 194]}]
+   ],
+   "see": [
+    ["A: count the red edges. Count the blue edges.", {"k": "own", "marks": [["line", 66.5, 143.3, 32.0, 166.8, "r"], ["line", 32.0, 166.8, 117.5, 176.4, "r"], ["line", 117.5, 176.4, 152.0, 152.8, "r"], ["line", 152.0, 152.8, 66.5, 143.3, "r"], ["line", 66.5, 143.3, 92.0, 69.0, "b"], ["line", 32.0, 166.8, 92.0, 69.0, "b"], ["line", 117.5, 176.4, 92.0, 69.0, "b"], ["line", 152.0, 152.8, 92.0, 69.0, "b"]], "crop": [8, 8, 168, 186]}],
+    ["B: trace the circle edge. Are there more edges?", {"k": "own", "marks": [["path", "M225.49999999999997 160A50.4 16.1 0 0 1 326.29999999999995 160A50.4 16.1 0 0 1 225.49999999999997 160Z", "r"]], "crop": [192, 8, 168, 186]}],
+    ["C: trace the top edge. Is there one at the bottom?", {"k": "own", "marks": [["path", "M417.0 62.7A43.2 14.7 0 0 1 503.4 62.7A43.2 14.7 0 0 1 417.0 62.7Z", "r"]], "crop": [376, 8, 168, 186]}],
+    ["D: count the red, blue and green edges.", {"k": "own", "marks": [["line", 611.5, 137.7, 584.0, 157.1, "r"], ["line", 584.0, 157.1, 676.5, 175.5, "r"], ["line", 676.5, 175.5, 704.0, 156.1, "r"], ["line", 704.0, 156.1, 611.5, 137.7, "r"], ["line", 611.5, 137.7, 611.5, 92.0, "b"], ["line", 584.0, 157.1, 584.0, 111.4, "b"], ["line", 676.5, 175.5, 676.5, 129.8, "b"], ["line", 704.0, 156.1, 704.0, 110.4, "b"], ["line", 611.5, 92.0, 584.0, 111.4, "g"], ["line", 584.0, 111.4, 676.5, 129.8, "g"], ["line", 676.5, 129.8, 704.0, 110.4, "g"], ["line", 704.0, 110.4, 611.5, 92.0, "g"]], "crop": [560, 8, 168, 186]}],
+    ["So write 1 number in each box.", {"k": "own"}]
+   ]
+  },
+  "box": ["8", "1", "2", "12"]
+ },
+ "youdo-5": {
+  "goal": "We find: the shape with more edges.",
+  "steps": [
+   "A is a cube: 4 + 4 + 4 = 12 edges.",
+   "B is a pyramid: 3 + 3 = 6 edges.",
+   "So 12 is more than 6. A has more edges. Circle A."
+  ],
+  "why": "Count the edges of each shape, then compare the numbers.",
+  "say": [
+   "A has 12 edges.",
+   "B has 6 edges.",
+   "A has more."
+  ],
+  "answer": "A has more edges: 12 is more than 6.",
+  "pic": {
+   "fp": "10epaiu",
+   "make": [
+    ["Make the bottom of A and B with straws.", {"k": "own", "marks": [["fill", 0, 0, 338, 178, "w"], ["line", 72.4, 118.7, 32.0, 142.9, "r"], ["line", 32.0, 142.9, 96.6, 158.0, "r"], ["line", 96.6, 158.0, 137.0, 133.8, "r"], ["line", 137.0, 133.8, 72.4, 118.7, "r"], ["line", 205.0, 138.9, 293.2, 158.0, "r"], ["line", 293.2, 158.0, 302.1, 125.1, "r"], ["line", 302.1, 125.1, 205.0, 138.9, "r"], ["t", 84.5, 18, "A", "k", 26], ["t", 253.5, 18, "B", "k", 26]]}],
+    ["Add the straws that go up.", {"k": "own", "marks": [["fill", 0, 0, 338, 178, "w"], ["line", 72.4, 118.7, 32.0, 142.9, "r"], ["line", 32.0, 142.9, 96.6, 158.0, "r"], ["line", 96.6, 158.0, 137.0, 133.8, "r"], ["line", 137.0, 133.8, 72.4, 118.7, "r"], ["line", 205.0, 138.9, 293.2, 158.0, "r"], ["line", 293.2, 158.0, 302.1, 125.1, "r"], ["line", 302.1, 125.1, 205.0, 138.9, "r"], ["line", 72.4, 118.7, 72.4, 48.0, "b"], ["line", 32.0, 142.9, 32.0, 72.2, "b"], ["line", 96.6, 158.0, 96.6, 87.3, "b"], ["line", 137.0, 133.8, 137.0, 63.1, "b"], ["line", 205.0, 138.9, 266.8, 48.0, "b"], ["line", 293.2, 158.0, 266.8, 48.0, "b"], ["line", 302.1, 125.1, 266.8, 48.0, "b"], ["t", 84.5, 18, "A", "k", 26], ["t", 253.5, 18, "B", "k", 26]]}],
+    ["Is it done? Which shape needs more straws?", "="]
+   ],
+   "see": [
+    ["Trace the bottom edges. Count them on A and B.", {"k": "own", "marks": [["line", 72.4, 118.7, 32.0, 142.9, "r"], ["line", 32.0, 142.9, 96.6, 158.0, "r"], ["line", 96.6, 158.0, 137.0, 133.8, "r"], ["line", 137.0, 133.8, 72.4, 118.7, "r"], ["line", 205.0, 138.9, 293.2, 158.0, "r"], ["line", 293.2, 158.0, 302.1, 125.1, "r"], ["line", 302.1, 125.1, 205.0, 138.9, "r"]]}],
+    ["Trace the edges that go up. Count.", {"k": "own", "marks": [["line", 72.4, 118.7, 32.0, 142.9, "r"], ["line", 32.0, 142.9, 96.6, 158.0, "r"], ["line", 96.6, 158.0, 137.0, 133.8, "r"], ["line", 137.0, 133.8, 72.4, 118.7, "r"], ["line", 205.0, 138.9, 293.2, 158.0, "r"], ["line", 293.2, 158.0, 302.1, 125.1, "r"], ["line", 302.1, 125.1, 205.0, 138.9, "r"], ["line", 72.4, 118.7, 72.4, 48.0, "b"], ["line", 32.0, 142.9, 32.0, 72.2, "b"], ["line", 96.6, 158.0, 96.6, 87.3, "b"], ["line", 137.0, 133.8, 137.0, 63.1, "b"], ["line", 205.0, 138.9, 266.8, 48.0, "b"], ["line", 293.2, 158.0, 266.8, 48.0, "b"], ["line", 302.1, 125.1, 266.8, 48.0, "b"]]}],
+    ["Trace the top edges. Does B have any?", {"k": "own", "marks": [["line", 72.4, 118.7, 32.0, 142.9, "r"], ["line", 32.0, 142.9, 96.6, 158.0, "r"], ["line", 96.6, 158.0, 137.0, 133.8, "r"], ["line", 137.0, 133.8, 72.4, 118.7, "r"], ["line", 205.0, 138.9, 293.2, 158.0, "r"], ["line", 293.2, 158.0, 302.1, 125.1, "r"], ["line", 302.1, 125.1, 205.0, 138.9, "r"], ["line", 72.4, 118.7, 72.4, 48.0, "b"], ["line", 32.0, 142.9, 32.0, 72.2, "b"], ["line", 96.6, 158.0, 96.6, 87.3, "b"], ["line", 137.0, 133.8, 137.0, 63.1, "b"], ["line", 205.0, 138.9, 266.8, 48.0, "b"], ["line", 293.2, 158.0, 266.8, 48.0, "b"], ["line", 302.1, 125.1, 266.8, 48.0, "b"], ["line", 72.4, 48.0, 32.0, 72.2, "g"], ["line", 32.0, 72.2, 96.6, 87.3, "g"], ["line", 96.6, 87.3, 137.0, 63.1, "g"], ["line", 137.0, 63.1, 72.4, 48.0, "g"]]}],
+    ["So add each row. Circle A or B.", [{"k": "own", "h": 150, "marks": [["line", 72.4, 118.7, 32.0, 142.9, "r"], ["line", 32.0, 142.9, 96.6, 158.0, "r"], ["line", 96.6, 158.0, 137.0, 133.8, "r"], ["line", 137.0, 133.8, 72.4, 118.7, "r"], ["line", 205.0, 138.9, 293.2, 158.0, "r"], ["line", 293.2, 158.0, 302.1, 125.1, "r"], ["line", 302.1, 125.1, 205.0, 138.9, "r"], ["line", 72.4, 118.7, 72.4, 48.0, "b"], ["line", 32.0, 142.9, 32.0, 72.2, "b"], ["line", 96.6, 158.0, 96.6, 87.3, "b"], ["line", 137.0, 133.8, 137.0, 63.1, "b"], ["line", 205.0, 138.9, 266.8, 48.0, "b"], ["line", 293.2, 158.0, 266.8, 48.0, "b"], ["line", 302.1, 125.1, 266.8, 48.0, "b"], ["line", 72.4, 48.0, 32.0, 72.2, "g"], ["line", 32.0, 72.2, 96.6, 87.3, "g"], ["line", 96.6, 87.3, 137.0, 63.1, "g"], ["line", 137.0, 63.1, 72.4, 48.0, "g"]]}, {"k": "gk", "p": [["tbl", [["", "bottom", "up", "top", "all"], ["A", "4", "4", "4", "?"], ["B", "3", "3", "0", "?"]]], ["opt", ["A", "B"]]]}]]
+   ],
+   "w": [
+    2,
+    2,
+    3
+   ]
+  },
+  "fill": ["12", "6"]
+ },
+ "youdo-7": {
+  "goal": "We find: the order of the shapes from the smallest number of edges.",
+  "steps": [
+   "A, cube: 4 + 4 + 4 = 12 edges.",
+   "B, ball: 0 edges.",
+   "C, pyramid: 4 + 4 = 8 edges.",
+   "D, cone: 1 edge.",
+   "So 0, 1, 8, 12 is the order. Write B, D, C, A."
+  ],
+  "why": "Count the edges first. Then order the numbers.",
+  "say": [
+   "B has 0. D has 1.",
+   "C has 8. A has 12.",
+   "B, D, C, A."
+  ],
+  "answer": "B (0), D (1), C (8), A (12).",
+  "pic": {
+   "fp": "69ysgw",
+   "make": [
+    ["Take the 4 shapes. Feel for edges.", {"k": "own"}],
+    ["Roll B. Can you feel an edge?", {"k": "own", "crop": [175, 4, 172, 176]}],
+    ["Put a sticker on each edge of A. Then do C and D.", {"k": "own", "marks": [["dot", 54.7, 130.8, "g"], ["dot", 66.8, 150.4, "g"], ["dot", 119.3, 145.9, "g"], ["dot", 107.2, 126.2, "g"], ["dot", 74.9, 83.3, "g"], ["dot", 34.5, 107.6, "g"], ["dot", 99.1, 122.7, "g"], ["dot", 139.5, 98.5, "g"], ["dot", 54.7, 60.1, "g"], ["dot", 66.8, 79.8, "g"], ["dot", 119.3, 75.2, "g"], ["dot", 107.2, 55.5, "g"]], "crop": [1, 4, 172, 176]}],
+    ["Count the stickers. Put the shapes in a line.", [{"k": "own"}, {"k": "cards", "items": ["?", "?", "?", "?"]}]]
+   ],
+   "see": [
+    ["A: count the red, blue and green edges.", {"k": "own", "marks": [["line", 74.9, 118.7, 34.5, 142.9, "r"], ["line", 34.5, 142.9, 99.1, 158.0, "r"], ["line", 99.1, 158.0, 139.5, 133.8, "r"], ["line", 139.5, 133.8, 74.9, 118.7, "r"], ["line", 74.9, 118.7, 74.9, 48.0, "b"], ["line", 34.5, 142.9, 34.5, 72.2, "b"], ["line", 99.1, 158.0, 99.1, 87.3, "b"], ["line", 139.5, 133.8, 139.5, 63.1, "b"], ["line", 74.9, 48.0, 34.5, 72.2, "g"], ["line", 34.5, 72.2, 99.1, 87.3, "g"], ["line", 99.1, 87.3, 139.5, 63.1, "g"], ["line", 139.5, 63.1, 74.9, 48.0, "g"]], "crop": [1, 4, 172, 176]}],
+    ["B: it is round. Is there an edge?", {"k": "own", "crop": [175, 4, 172, 176]}],
+    ["C: count the red edges and the blue edges.", {"k": "own", "marks": [["line", 411.7, 128.1, 380.0, 149.7, "r"], ["line", 380.0, 149.7, 458.3, 158.4, "r"], ["line", 458.3, 158.4, 490.0, 136.8, "r"], ["line", 490.0, 136.8, 411.7, 128.1, "r"], ["line", 411.7, 128.1, 435.0, 60.0, "b"], ["line", 380.0, 149.7, 435.0, 60.0, "b"], ["line", 458.3, 158.4, 435.0, 60.0, "b"], ["line", 490.0, 136.8, 435.0, 60.0, "b"]], "crop": [349, 4, 172, 176]}],
+    ["D: trace the circle edge. Is there one more?", {"k": "own", "marks": [["path", "M563.0 143.5A46.2 14.8 0 0 1 655.4000000000001 143.5A46.2 14.8 0 0 1 563.0 143.5Z", "r"]], "crop": [523, 4, 172, 176]}],
+    ["So write the letters. Start with the smallest number of edges.", [{"k": "own"}, {"k": "cards", "items": ["?", "?", "?", "?"]}]]
+   ]
+  },
+  "fill": ["B", "D", "C", "A"]
+ },
+ "exit-1": {
+  "goal": "We decide: do all 3D shapes have an even number of edges?",
+  "steps": [
+   "A cube has 12 edges. 12 makes pairs. It is even.",
+   "A triangular prism has 3 + 3 + 3 = 9 edges.",
+   "9 makes 4 pairs and 1 is left. 9 is odd.",
+   "So not all 3D shapes have an even number of edges. Circle False."
+  ],
+  "why": "1 shape with an odd number shows that all is not true.",
+  "say": [
+   "12 is even.",
+   "9 is odd.",
+   "It is not true for all."
+  ],
+  "answer": "False. A triangular prism has 9 edges, and 9 is odd.",
+  "pic": {
+   "fp": "qgrr0p",
+   "make": [
+    ["Hold a cube and a triangular prism.", {"k": "own", "crop": [-6, 0, 374, 174]}],
+    ["Take 1 counter for each cube edge. Make pairs.", [{"k": "own", "marks": [["line", 74.9, 84.7, 34.5, 108.9, "r"], ["line", 34.5, 108.9, 99.1, 124.0, "r"], ["line", 99.1, 124.0, 139.5, 99.8, "r"], ["line", 139.5, 99.8, 74.9, 84.7, "r"], ["line", 74.9, 84.7, 74.9, 14.0, "r"], ["line", 34.5, 108.9, 34.5, 38.2, "r"], ["line", 99.1, 124.0, 99.1, 53.3, "r"], ["line", 139.5, 99.8, 139.5, 29.1, "r"], ["line", 74.9, 14.0, 34.5, 38.2, "r"], ["line", 34.5, 38.2, 99.1, 53.3, "r"], ["line", 99.1, 53.3, 139.5, 29.1, "r"], ["line", 139.5, 29.1, 74.9, 14.0, "r"]], "crop": [-6, 0, 374, 174]}, {"k": "gk", "p": [["arr", 2, 6]]}]],
+    ["Take 1 counter for each prism edge. Make pairs.", [{"k": "own", "marks": [["line", 206.0, 101.4, 259.7, 123.9, "r"], ["line", 259.7, 123.9, 232.8, 62.6, "r"], ["line", 232.8, 62.6, 206.0, 101.4, "r"], ["line", 262.3, 67.8, 316.0, 90.3, "r"], ["line", 316.0, 90.3, 289.2, 29.0, "r"], ["line", 289.2, 29.0, 262.3, 67.8, "r"], ["line", 206.0, 101.4, 262.3, 67.8, "r"], ["line", 259.7, 123.9, 316.0, 90.3, "r"], ["line", 232.8, 62.6, 289.2, 29.0, "r"]], "crop": [-6, 0, 374, 174]}, {"k": "gk", "p": [["cu", [[9, "r"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Cube: count the red, blue and green edges.", {"k": "own", "marks": [["line", 74.9, 84.7, 34.5, 108.9, "r"], ["line", 34.5, 108.9, 99.1, 124.0, "r"], ["line", 99.1, 124.0, 139.5, 99.8, "r"], ["line", 139.5, 99.8, 74.9, 84.7, "r"], ["line", 74.9, 84.7, 74.9, 14.0, "b"], ["line", 34.5, 108.9, 34.5, 38.2, "b"], ["line", 99.1, 124.0, 99.1, 53.3, "b"], ["line", 139.5, 99.8, 139.5, 29.1, "b"], ["line", 74.9, 14.0, 34.5, 38.2, "g"], ["line", 34.5, 38.2, 99.1, 53.3, "g"], ["line", 99.1, 53.3, 139.5, 29.1, "g"], ["line", 139.5, 29.1, 74.9, 14.0, "g"]], "crop": [-6, 0, 374, 174]}],
+    ["Prism: count the red, blue and green edges.", {"k": "own", "marks": [["line", 206.0, 101.4, 259.7, 123.9, "r"], ["line", 259.7, 123.9, 232.8, 62.6, "r"], ["line", 232.8, 62.6, 206.0, 101.4, "r"], ["line", 206.0, 101.4, 262.3, 67.8, "b"], ["line", 259.7, 123.9, 316.0, 90.3, "b"], ["line", 232.8, 62.6, 289.2, 29.0, "b"], ["line", 262.3, 67.8, 316.0, 90.3, "g"], ["line", 316.0, 90.3, 289.2, 29.0, "g"], ["line", 289.2, 29.0, 262.3, 67.8, "g"]], "crop": [-6, 0, 374, 174]}],
+    ["Make pairs for the prism too. Do all have a partner?", [{"k": "own", "h": 150, "crop": [-6, 0, 374, 174]}, {"k": "gk", "p": [["col", ["t", "cube"], ["grp", 6, 2], ["t", "prism"], ["cu", [[9, "r"]], {"per": 11}]]]}]],
+    ["So is it true for all 3D shapes? Circle one.", [{"k": "own", "crop": [-6, 0, 374, 174]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ }
+}

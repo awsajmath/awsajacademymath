@@ -1,0 +1,493 @@
+{
+ "warm-3": {
+  "goal": "We find: 1 half of 30.",
+  "steps": [
+   "Draw a bar for 30 in 2 equal parts.",
+   "1 half is 1 part. Find 30 ÷ 2 = 15.",
+   "So 1 half of 30 = 15."
+  ],
+  "why": "2 equal parts of 15 make 30.",
+  "say": [
+   "1 half is 1 part.",
+   "30 ÷ 2 = 15.",
+   "1 half of 30 is 15."
+  ],
+  "answer": "1 half of 30 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 2 kg 500 g = ? g.",
+  "steps": [
+   "Split it: 2 kg and 500 g.",
+   "1 kg = 1,000 g, so 2 kg = 2,000 g.",
+   "So 2 kg 500 g = 2,000 + 500 = 2,500 g."
+  ],
+  "why": "2 kg is 2,000 g, and 500 g more makes 2,500 g.",
+  "say": [
+   "Split it.",
+   "2 kg = 2,000 g.",
+   "Join: 2,500 g."
+  ],
+  "answer": "2 kg 500 g = 2,500 g."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "exit-0": {
+  "goal": "We find: the amounts for 5 flapjacks.",
+  "steps": [
+   "Ratio table: 10 flapjacks, 200 g butter, 360 g oats.",
+   "10 flapjacks to 5 flapjacks: 10 ÷ 2 = 5. Write ÷ 2.",
+   "Do the same to every ingredient: ÷ 2.",
+   "So butter: 200 ÷ 2 = 100 g. Oats: 360 ÷ 2 = 180 g."
+  ],
+  "why": "Half the flapjacks need half of every ingredient.",
+  "say": [
+   "10 to 5 is ÷ 2.",
+   "÷ 2 on every ingredient.",
+   "100 g butter, 180 g oats."
+  ],
+  "answer": "100 g butter; 180 g oats",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["flapjacks", "10", ""], "rows": [["butter", "200 g", ""], ["oats", "360 g", ""]], "first": true}, {"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "?"], ["oats", "360 g", "?"]], "first": true, "top": [[1, 2, "÷ 2"]]}, [{"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "?"], ["oats", "360 g", "?"]], "first": true, "top": [[1, 2, "÷ 2"]], "hc": [2], "h": 250}, {"k": "eq", "rows": ["200 ÷ 2 = ?", "360 ÷ 2 = ?"], "size": 32}], [{"k": "tab", "head": ["flapjacks", "10", "5"], "rows": [["butter", "200 g", "100 g"], ["oats", "360 g", "180 g"]], "first": true, "top": [[1, 2, "÷ 2"]], "hc": [2], "h": 250}, {"k": "gk", "p": [["eq", "200 ÷ 2 = {b:100}", 32], ["eq", "360 ÷ 2 = {b:180}", 32]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the greatest number of cookies.",
+  "steps": [
+   "Ratio table: 6 cookies, 60 g chocolate chips.",
+   "240 g: 240 ÷ 60 = 4. Write × 4.",
+   "Do the same to the cookies: × 4.",
+   "So Amir can make 6 × 4 = 24 cookies."
+  ],
+  "why": "4 times the chocolate chips makes 4 times the cookies.",
+  "say": [
+   "60 to 240 is × 4.",
+   "Do × 4 to the cookies.",
+   "24 cookies."
+  ],
+  "answer": "24 cookies"
+ },
+ "ido-0": {
+  "goal": "We find: the amounts for 8 people.",
+  "steps": [
+   "Ratio table: 4 people, 2 onions, 600 mL water.",
+   "4 people to 8 people: 4 × 2 = 8. Write × 2.",
+   "Do the same to every ingredient: × 2.",
+   "So onions: 2 × 2 = 4. Water: 600 × 2 = 1,200 mL."
+  ],
+  "why": "Twice the people need twice of every ingredient.",
+  "say": [
+   "4 to 8 is × 2.",
+   "× 2 on every ingredient.",
+   "4 onions, 1,200 mL water."
+  ],
+  "answer": "4 onions; 1,200 mL water"
+ },
+ "ido-1": {
+  "goal": "We find: the carrots for 1 person, then for 6 people.",
+  "steps": [
+   "Ratio table: 2 people, 4 carrots.",
+   "2 people to 1 person: ÷ 2.",
+   "Do the same to the carrots: ÷ 2.",
+   "2 people to 6 people: 2 × 3 = 6. Write × 3.",
+   "Do the same to the carrots: × 3.",
+   "So 1 person: 4 ÷ 2 = 2 carrots. 6 people: 4 × 3 = 12 carrots."
+  ],
+  "why": "Both rows change in the same way.",
+  "say": [
+   "2 to 1 is ÷ 2.",
+   "2 to 6 is × 3.",
+   "2 carrots, then 12 carrots."
+  ],
+  "answer": "2 carrots; 12 carrots"
+ },
+ "ido-2": {
+  "goal": "We find: the flour for 8 people, 2 people and 10 people.",
+  "steps": [
+   "Ratio table: 4 people, 200 g flour.",
+   "4 people to 8 people: × 2. Do the same to the flour.",
+   "4 people to 2 people: ÷ 2. Do the same to the flour.",
+   "10 people is 8 people and 2 people. Add the two amounts.",
+   "So 8 people: 200 × 2 = 400 g. 2 people: 200 ÷ 2 = 100 g. 10 people: 400 + 100 = 500 g."
+  ],
+  "why": "10 is not a multiple of 4. 10 people is 8 people and 2 people.",
+  "say": [
+   "8 people: × 2.",
+   "2 people: ÷ 2.",
+   "400 + 100 = 500 g."
+  ],
+  "answer": "400 g; 100 g; 500 g",
+  "keep": [0, 2, 4, 5, [{"k": "tab", "head": ["people", "flour (g)"], "rows": [["4", "200"], ["8", "400"], ["2", "100"], ["10", "500"]], "side": []}, {"k": "eq", "rows": ["400 + 100 = 500"]}]]
+ },
+ "pre-0": {
+  "goal": "We find: the apples for 12 lemons.",
+  "steps": [
+   "Ratio table: 4 lemons, 1 apple.",
+   "12 lemons: how many groups of 4?",
+   "Each group has 1 apple.",
+   "So there are 12 ÷ 4 = 3 apples."
+  ],
+  "why": "Each group of 4 lemons goes with 1 apple.",
+  "say": [
+   "4 lemons, 1 apple.",
+   "How many groups of 4?",
+   "3 groups: 3 apples."
+  ],
+  "answer": "3 apples"
+ },
+ "pre-1": {
+  "goal": "We find: the eggs for 1 cake.",
+  "steps": [
+   "Ratio table: 3 cakes, 6 eggs.",
+   "3 cakes to 1 cake: ÷ 3.",
+   "Do the same to the eggs: ÷ 3.",
+   "So 1 cake needs 6 ÷ 3 = 2 eggs."
+  ],
+  "why": "Both rows change in the same way.",
+  "say": [
+   "3 cakes, 6 eggs.",
+   "÷ 3 for 1 cake.",
+   "2 eggs."
+  ],
+  "answer": "2 eggs"
+ },
+ "warm-1": {
+  "goal": "We find: the blue for 10 red.",
+  "steps": [
+   "Ratio table: 2 red, 3 blue.",
+   "10 red: 10 ÷ 2 = 5 groups. Write × 5.",
+   "Do the same to the blue: × 5.",
+   "So there are 3 × 5 = 15 blue."
+  ],
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "say": [
+   "For every 2 red, 3 blue.",
+   "10 red is 5 groups.",
+   "15 blue."
+  ],
+  "answer": "15 blue"
+ },
+ "wedo-0": {
+  "goal": "We find: the amounts for 6 people.",
+  "steps": [
+   "Ratio table: 2 people, 150 g rice, 300 mL water.",
+   "2 people to 6 people: 2 × 3 = 6. Write × 3.",
+   "Do the same to every ingredient: × 3.",
+   "So rice: 150 × 3 = 450 g. Water: 300 × 3 = 900 mL."
+  ],
+  "why": "3 times the people need 3 times every ingredient.",
+  "say": [
+   "2 to 6 is × 3.",
+   "× 3 on every ingredient.",
+   "450 g rice, 900 mL water."
+  ],
+  "answer": "450 g rice; 900 mL water"
+ },
+ "wedo-1": {
+  "goal": "We find: the arrow and the flour for 6 people.",
+  "steps": [
+   "Ratio table: 12 people, 300 g flour.",
+   "12 people to 6 people. Is it × or ÷, and by what number?",
+   "Do the same to the flour.",
+   "So the arrow is ÷ 2: 300 ÷ 2 = 150 g flour."
+  ],
+  "why": "Fewer people need less flour. Both rows change in the same way.",
+  "say": [
+   "12 people to 6 people.",
+   "Do the same to the flour.",
+   "÷ 2: 150 g flour."
+  ],
+  "answer": "÷ 2; 150 g flour"
+ },
+ "youdo-0": {
+  "goal": "We find: the chickpeas for 4 people.",
+  "steps": [
+   "Ratio table: 2 people, 100 g chickpeas.",
+   "2 people to 4 people: 2 × 2 = 4. Write × 2.",
+   "Do the same to the chickpeas: × 2.",
+   "So 4 people need 100 × 2 = 200 g chickpeas."
+  ],
+  "why": "Twice the people need twice the chickpeas.",
+  "say": [
+   "2 to 4 is × 2.",
+   "Do × 2 to the chickpeas.",
+   "200 g chickpeas."
+  ],
+  "answer": "200 g chickpeas"
+ },
+ "youdo-3": {
+  "goal": "We find: the arrow and the amounts for 12 cups.",
+  "steps": [
+   "Ratio table: 4 cups, 8 g tea, 400 mL milk.",
+   "4 cups to 12 cups. Is it × or ÷, and by what number?",
+   "Do the same to every ingredient.",
+   "So the arrow is × 3. Tea: 8 × 3 = 24 g. Milk: 400 × 3 = 1,200 mL."
+  ],
+  "why": "3 times the cups need 3 times every ingredient.",
+  "say": [
+   "4 cups to 12 cups.",
+   "The same on every ingredient.",
+   "× 3: 24 g, 1,200 mL."
+  ],
+  "answer": "× 3; 24 g tea; 1,200 mL milk"
+ },
+ "youdo-5": {
+  "goal": "We find: the butter for 2 people, then for 6 people.",
+  "steps": [
+   "Ratio table: 4 people, 120 g butter.",
+   "4 people to 2 people: ÷ 2.",
+   "Do the same to the butter: ÷ 2.",
+   "6 people is 4 people and 2 people. Add the two amounts.",
+   "So 2 people: 120 ÷ 2 = 60 g. 6 people: 120 + 60 = 180 g."
+  ],
+  "why": "6 is not a multiple of 4. 6 people is 4 people and 2 people.",
+  "say": [
+   "2 people: ÷ 2.",
+   "6 is 4 and 2.",
+   "60 g, then 180 g."
+  ],
+  "answer": "60 g; 180 g butter",
+  "keep": [0, 1, 2, 3, [{"k": "tab", "head": ["people", "butter (g)"], "rows": [["4", "120"], ["2", "60"], ["6", "180"]], "side": []}, {"k": "eq", "rows": ["120 + 60 = 180"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: the greatest number of cakes.",
+  "steps": [
+   "Ratio table: 4 cakes, 50 g sugar.",
+   "200 g sugar: 200 ÷ 50 = 4. Write × 4.",
+   "Do the same to the cakes: × 4.",
+   "So Sara can make 4 × 4 = 16 cakes."
+  ],
+  "why": "4 times the sugar makes 4 times the cakes.",
+  "say": [
+   "50 to 200 is × 4.",
+   "Do × 4 to the cakes.",
+   "16 cakes."
+  ],
+  "answer": "16 cakes"
+ },
+ "pre-2": {
+  "goal": "We find: double 150 g.",
+  "steps": [
+   "Double means 2 times: 2 × 150.",
+   "Add 150 and 150: 100 + 100 = 200 and 50 + 50 = 100.",
+   "So 200 + 100 = 300. Double 150 g is 300 g."
+  ],
+  "why": "Double is the same amount 2 times.",
+  "say": [
+   "Double means 2 times.",
+   "150 + 150 = 300.",
+   "300 grams."
+  ],
+  "answer": "Double 150 g is 300 g.",
+  "pic": {
+   "fp": "1y7b3g8",
+   "see": [
+    ["Draw a bar for 150 g.", {"k": "bar", "rows": [{"parts": [[150, "150 g", "o"], [150, "", "w", "d"]]}]}],
+    ["Double means 2 equal parts. Draw 150 g again.", {"k": "bar", "rows": [{"n": [2, 150, "150 g", "o"]}]}],
+    ["So add the 2 parts. Write how many grams.", {"k": "bar", "rows": [{"n": [2, 150, "150 g", "o"], "top": "?"}]}]
+   ]
+  },
+  "fill": ["300"]
+ },
+ "wedo-3": {
+  "goal": "We find: how many tomatoes 9 people need.",
+  "steps": [
+   "From 3 people to 9 people is × 3, because 3 × 3 = 9.",
+   "The tomatoes are × 3 too.",
+   "So 6 × 3 = 18. 9 people need 18 tomatoes. Circle b)."
+  ],
+  "why": "3 times as many people need 3 times as many tomatoes.",
+  "say": [
+   "3 times as many people.",
+   "3 times as many tomatoes.",
+   "6 times 3 is 18."
+  ],
+  "answer": "b) 9 people need 18 tomatoes.",
+  "pic": {
+   "fp": "l1ox1d",
+   "make": [
+    ["Take 6 red counters. They are the tomatoes for 3 people.", {"k": "grp", "n": 1, "each": 6, "names": ["3 people"]}],
+    ["9 people is 3 groups of 3 people. Put down 3 plates.", {"k": "grp", "n": 3, "each": 6, "names": "3 people", "done": 1}],
+    ["Put 6 tomatoes on each plate. Count all the tomatoes.", {"k": "grp", "n": 3, "each": 6, "names": "3 people"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3 people, 6 tomatoes and 9 people.", {"k": "story", "nums": ["3 people", "6 tomatoes", "9 people"], "q": "How many tomatoes for 9 people?"}],
+    ["Put the numbers in a table. We do not know the tomatoes for 9 people.", {"k": "tab", "head": ["People", "Tomatoes"], "rows": [[3, 6], [9, "?"]]}],
+    ["Look at the people. 3 × 3 = 9. There are 3 times as many people.", {"+": 1, "side": [[0, 1, "× 3"]]}],
+    ["Do the same to the tomatoes. Draw 3 groups of 6.", {"k": "bar", "rows": [{"n": [3, 6, "6", "o"], "top": "?"}]}],
+    ["So find 3 groups of 6. Circle the letter beside that number.", {"k": "cards", "items": ["a) 12", "b) 18", "c) 9", "d) 15"]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the eggs and flour for 6 people.",
+  "steps": [
+   "From 3 people to 6 people is × 2, because 3 × 2 = 6.",
+   "Every amount is × 2 too.",
+   "So 2 × 2 = 4 eggs and 150 × 2 = 300 g flour. Circle these two."
+  ],
+  "why": "2 times as many people need 2 times as much of everything.",
+  "say": [
+   "2 times as many people.",
+   "2 times as many eggs.",
+   "2 times as much flour."
+  ],
+  "answer": "6 people need 4 eggs and 300 g flour.",
+  "pic": {
+   "fp": "1mwhe2q",
+   "make": [
+    ["Put out cards for the recipe for 3 people: 2 eggs and 150 g of flour.", {"k": "cards", "items": ["egg", "egg", "150 g flour"], "w": 3}],
+    ["6 people is 2 groups of 3 people. Put out the same cards again.", {"k": "cards", "items": ["egg", "egg", "150 g flour", "egg", "egg", "150 g flour"], "w": 3}],
+    ["Put the eggs together. Put the flour together. How much of each is there?", [{"k": "cards", "items": ["egg", "egg", "egg", "egg"], "w": 4}, {"k": "cards", "items": ["150 g flour", "150 g flour"], "w": 2}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3 people, 2 eggs, 150 g and 6 people.", {"k": "story", "nums": ["3 people", "2 eggs", "150 g", "6 people"], "q": "How much for 6 people?"}],
+    ["Put the numbers in a table.", {"k": "tab", "head": ["People", "Eggs", "Flour"], "rows": [[3, 2, "150 g"], [6, "?", "?"]]}],
+    ["Look at the people. 3 × 2 = 6. There are 2 times as many people.", {"+": 1, "side": [[0, 1, "× 2"]]}],
+    ["Do the same to the eggs and to the flour. Draw each amount 2 times.", [{"k": "bar", "rows": [{"n": [2, 2, "2 eggs", "y"], "top": "?"}]}, {"k": "bar", "rows": [{"n": [2, 150, "150 g", "n"], "top": "?"}]}]],
+    ["So circle the amount of eggs and the amount of flour for 6 people.", {"k": "cards", "items": ["4 eggs", "300 g flour", "5 eggs", "150 g flour"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: can Mo make 4 waffles?",
+  "steps": [
+   "From 8 waffles to 4 waffles is ÷ 2.",
+   "Flour: 140 ÷ 2 = 70 g. Mo has 100 g. Enough.",
+   "Eggs: 4 ÷ 2 = 2. Mo has 2. Enough.",
+   "Milk: find 200 ÷ 2 and compare it with 70 mL.",
+   "So 200 ÷ 2 = 100 mL. Mo has only 70 mL. Circle False."
+  ],
+  "why": "Mo needs enough of every ingredient. The milk is not enough.",
+  "say": [
+   "Half of 200 is 100.",
+   "Mo has only 70 mL.",
+   "The milk is not enough."
+  ],
+  "answer": "False. 4 waffles need 100 mL milk. Mo has only 70 mL.",
+  "pic": {
+   "fp": "1thb8vj",
+   "make": [
+    ["Take a jug with 200 mL of milk. That is the milk for 8 waffles.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 200, "unit": "mL", "t": "8 waffles", "lab": 200}]}],
+    ["4 waffles is half of 8. Pour the milk into 2 jugs, the same in each.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}, {"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}]}],
+    ["Pour Mo's 70 mL into a jug. Put it beside the milk for 4 waffles. Compare.", {"k": "jug", "jugs": [{"max": 200, "step": 10, "lev": 100, "unit": "mL", "t": "4 waffles", "lab": 200}, {"max": 200, "step": 10, "lev": 70, "unit": "mL", "t": "Mo has 70 mL", "lab": 200}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle the amounts for 8 waffles and the amounts Mo has.", [{"k": "story", "nums": ["8 waffles", "140 g", "4 eggs", "200 mL"], "q": ""}, {"k": "story", "nums": ["100 g", "2 eggs", "70 mL"], "q": "Mo has these. Can Mo make 4 waffles?"}]],
+    ["Put the amounts in a table. From 8 waffles to 4 waffles is ÷ 2.", {"k": "tab", "head": ["", "Flour", "Eggs", "Milk"], "rows": [["8 waffles", "140 g", "4", "200 mL"], ["4 waffles", "?", "?", "?"], ["Mo has", "100 g", "2", "70 mL"]], "first": true, "side": [[0, 1, "÷ 2"]]}],
+    ["Halve the flour and the eggs: 70 g and 2 eggs. Does Mo have enough of these?", {"+": 1, "rows": [["8 waffles", "140 g", "4", "200 mL"], ["4 waffles", "70 g", "2", "?"], ["Mo has", "100 g", "2", "70 mL"]], "hc": [1, 2]}],
+    ["Halve the milk. Draw 200 mL in 2 equal parts. Draw Mo's 70 mL under it.", {"k": "bar", "rows": [{"lab": "8 waffles", "n": [2, 100, "?", "b"], "top": "200 mL"}, {"parts": [[70, "70 mL", "o"]], "lab": "Mo has"}]}],
+    ["So write the milk for 4 waffles. Is 70 mL enough? Circle True or False.", {"+": 1, "rows": [{"lab": "4 waffles", "parts": [[100, "?", "b"]]}, {"lab": "Mo has", "parts": [[70, "70 mL", "o"]]}]}]
+   ]
+  },
+  "fill": ["100 mL"]
+ },
+ "wedo-2": {
+  "goal": "We decide: does Ali have the right amounts?",
+  "steps": [
+   "From 4 to 8 people: 4 × 2 = 8. Multiply every ingredient by 2.",
+   "Eggs: 2 × 2 = 4. Ali's eggs are right.",
+   "Now multiply the milk by 2 too.",
+   "So 300 × 2 = 600. Ali needs 600 mL of milk, not 300 mL. Circle False."
+  ],
+  "why": "In a recipe, every ingredient changes in the same way.",
+  "say": [
+   "8 people is 2 times 4 people.",
+   "Multiply every ingredient by 2.",
+   "The milk is 600 mL."
+  ],
+  "answer": "False. Ali needs 4 eggs and 600 mL of milk. Every ingredient is multiplied by 2.",
+  "pic": {
+   "fp": "qowmv5",
+   "make": [
+    ["Take the recipe for 4 people: 300 mL of milk and 2 eggs (the orange counters).", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "4 people"}]}, {"k": "gk", "p": [["cu", [[2, "o"]], {"per": 11}]]}]],
+    ["8 people is 2 recipes. Put out the second jug and 2 more eggs. How much milk altogether?", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 1"}, {"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 2"}]}, {"k": "gk", "p": [["cu", [[4, "o"]], {"per": 11}]]}]],
+    ["Ali has 4 eggs but only 1 jug of milk. Is there milk for recipe 2?", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "recipe 1"}, {"max": 400, "step": 100, "lev": 0, "unit": "mL", "t": "recipe 2"}]}, {"k": "gk", "p": [["cu", [[4, "o"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Look at the recipe. It is for 4 people. Find the eggs and the milk.", {"k": "own", "marks": [["path", "M22,121 H322 V163 H22 Z", "r"], ["path", "M22,167 H322 V209 H22 Z", "r"]]}],
+    ["Ali cooks for 8 people. 4 × ? = 8", [{"k": "own", "marks": [["path", "M6,6 H442 V60 H6 Z", "r"]], "h": 150}, {"k": "tab", "head": ["people", "flour (g)", "eggs", "milk (mL)"], "rows": [["4", "200", "2", "300"], ["8", " ", " ", " "]], "side": [[0, 1, "× ?"]]}]],
+    ["4 × 2 = 8. We must multiply every ingredient by 2. Eggs: 2 × 2 = ?", [{"k": "own", "marks": [["path", "M22,121 H322 V163 H22 Z", "r"]], "h": 150}, {"k": "tab", "head": ["people", "flour (g)", "eggs", "milk (mL)"], "rows": [["4", "200", "2", "300"], ["8", " ", "?", " "]], "side": [[0, 1, "× 2"]], "hc": [2]}]],
+    ["2 × 2 = 4. Ali's 4 eggs match. Now the milk: 300 × 2 = ?", [{"k": "own", "marks": [["path", "M22,167 H322 V209 H22 Z", "r"]], "h": 150}, {"k": "tab", "head": ["people", "flour (g)", "eggs", "milk (mL)"], "rows": [["4", "200", "2", "300"], ["8", " ", "4", "?"]], "side": [[0, 1, "× 2"]], "hc": [3]}]],
+    ["So work out 300 × 2. Ali says 300 mL. Circle True or False. Say why.", [{"k": "tab", "head": ["people", "flour (g)", "eggs", "milk (mL)"], "rows": [["4", "200", "2", "300"], ["8", " ", "4", "?"]], "side": [[0, 1, "× 2"]], "hc": [3]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["600"]
+ },
+ "youdo-1": {
+  "goal": "We find: the flour and the eggs for 8 people.",
+  "steps": [
+   "From 4 to 8 people: 4 × 2 = 8.",
+   "Multiply every ingredient by 2.",
+   "Flour: 200 × 2 = 400.",
+   "So the eggs are 2 × 2 = 4. For 8 people we need 400 g of flour and 4 eggs."
+  ],
+  "why": "2 times the people need 2 times every ingredient.",
+  "say": [
+   "8 people is times 2.",
+   "Flour: 400 grams.",
+   "Eggs: 4."
+  ],
+  "answer": "For 8 people we need 400 g of flour and 4 eggs.",
+  "pic": {
+   "fp": "1w6kiqa",
+   "make": [
+    ["Make 1 recipe for 4 people. Weigh 200 g of flour. Take 2 eggs (the orange counters).", [{"k": "dial", "max": 500, "step": 50, "lab": 100, "val": 200, "unit": "g"}, {"k": "gk", "p": [["cu", [[2, "o"]], {"per": 11}]]}]],
+    ["1 recipe feeds 4 people. How many recipes feed 8 people?", [{"k": "grp", "n": 1, "each": 1, "as": "txt", "t": "4 people", "names": "1 recipe"}, {"k": "eq", "rows": ["4 × ? = 8"]}]],
+    ["You need 2 recipes. Each has 200 g of flour. How much flour altogether?", [{"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "200 g", "names": "1 recipe"}, {"k": "eq", "rows": ["200 × 2 = ?"]}]],
+    ["Each recipe has 2 eggs. Put the eggs for recipe 2 in the empty bowl. How many eggs altogether?", [{"k": "grp", "n": 2, "each": 2, "names": ["recipe 1", "recipe 2"], "done": 1, "c": "o"}, {"k": "eq", "rows": ["2 × 2 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the table. For 4 people we need 200 g of flour and 2 eggs.", {"k": "own", "marks": [["path", "M10,68 H460 V132 H10 Z", "r"]]}],
+    ["Go from 4 people to 8 people. What do we multiply by? Follow the arrow.", {"k": "own", "marks": [["path", "M466,98 H576 V170 H466 Z", "r"]], "crop": [0, 0, 592, 200]}],
+    ["4 × 2 = 8. Do the same to the flour. How much are 2 groups of 200 g?", [{"k": "own", "marks": [["path", "M160,132 H310 V196 H160 Z", "r"], ["t", 235, 164, "?", "r", 32]], "h": 150, "crop": [0, 0, 592, 200]}, {"k": "bar", "rows": [{"n": [2, 200, "200 g", "o"], "top": "?", "lab": "flour"}]}]],
+    ["Do the same to the eggs. How many are 2 groups of 2 eggs?", [{"k": "own", "marks": [["path", "M310,132 H460 V196 H310 Z", "r"], ["t", 235, 164, "?", "r", 32], ["t", 385, 164, "?", "r", 32]], "h": 150, "crop": [0, 0, 592, 200]}, {"k": "bar", "rows": [{"n": [2, 2, "2 eggs", "o"], "top": "?", "lab": "eggs"}]}]],
+    ["So work out both. Write the flour and the eggs in the empty boxes.", [{"k": "own", "marks": [["t", 235, 164, "?", "r", 32], ["t", 385, 164, "?", "r", 32]], "h": 150, "crop": [0, 0, 592, 200]}, {"k": "eq", "rows": ["200 × 2 = ?", "2 × 2 = ?"]}]]
+   ]
+  },
+  "fill": ["400", "4", "400", "4"]
+ },
+ "youdo-2": {
+  "goal": "We find: the amounts for 2 people.",
+  "steps": [
+   "From 4 to 2 people: 4 ÷ 2 = 2. Halve every ingredient.",
+   "Flour: 200 ÷ 2 = 100.",
+   "Eggs: 2 ÷ 2 = 1.",
+   "So the milk is 300 ÷ 2 = 150. We need 100 g of flour, 1 egg and 150 mL of milk."
+  ],
+  "why": "Half of the people need half of every ingredient.",
+  "say": [
+   "2 people is half of 4.",
+   "Halve every ingredient.",
+   "100 grams, 1 egg, 150 milliliters."
+  ],
+  "answer": "For 2 people we need 100 g of flour, 1 egg and 150 mL of milk.",
+  "pic": {
+   "fp": "9dv04n",
+   "make": [
+    ["Weigh 200 g of flour. Share it into 2 bowls of the same size. How much is in 1 bowl?", [{"k": "dial", "max": 500, "step": 50, "lab": 100, "val": 200, "unit": "g"}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "2 people"}]],
+    ["Take 2 eggs (the orange counters). Share them between the 2 bowls. How many in 1 bowl?", [{"k": "gk", "p": [["cu", [[2, "o"]], {"per": 11}]]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "2 people"}]],
+    ["Measure 300 mL of milk. Share it between the 2 bowls. How much is in 1 bowl?", [{"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 300, "unit": "mL", "t": "milk"}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "2 people"}]]
+   ],
+   "see": [
+    ["Look at the recipe. It is for 4 people. It has 3 ingredients.", {"k": "own", "marks": [["path", "M22,75 H322 V211 H22 Z", "r"]]}],
+    ["We cook for 2 people. 4 ÷ ? = 2", [{"k": "own", "marks": [["path", "M6,6 H442 V60 H6 Z", "r"]], "h": 150}, {"k": "tab", "head": ["people", "flour (g)", "eggs", "milk (mL)"], "rows": [["4", "200", "2", "300"], ["2", " ", " ", " "]], "side": [[0, 1, "÷ ?"]]}]],
+    ["4 ÷ 2 = 2. We find half of every ingredient. Flour: 200 ÷ 2 = ?", [{"k": "own", "marks": [["path", "M22,75 H322 V117 H22 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 100.0, "?", "o"], "top": "200 g", "lab": "flour", "shade": 1}]}]],
+    ["Do the same to the eggs. 2 ÷ 2 = ?", [{"k": "own", "marks": [["path", "M22,121 H322 V163 H22 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 1.0, "?", "o"], "top": "2 eggs", "lab": "eggs", "shade": 1}]}]],
+    ["Do the same to the milk. 300 ÷ 2 = ?", [{"k": "own", "marks": [["path", "M22,167 H322 V209 H22 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 150.0, "?", "b"], "top": "300 mL", "lab": "milk", "shade": 1}]}]],
+    ["So write half of each amount for 2 people.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["people", "flour (g)", "eggs", "milk (mL)"], "rows": [["4", "200", "2", "300"], ["2", "?", "?", "?"]], "side": [[0, 1, "÷ 2"]]}]]
+   ]
+  },
+  "fill": ["100", "1", "150"]
+ }
+}

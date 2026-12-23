@@ -3,8 +3,8 @@
  "scripts": {
   "3c1478ad41": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14].",
   "b467b971ed": "I count each side / *once*. | It has [6] sides.",
-  "c23b00978f": "I count the *greatest* coins first. | 10, 20, 25, 26, 27. / There are [27] dirhams.",
-  "01af6de696": "I take away *tens*. / The 5 ones stay. | 7 tens − 4 tens / = 3 tens. / So 75 − 40 = [35].",
+  "c23b00978f": "I count the *greatest* coins first. | 10, 20, 25, 26, [27]. / There are [27] dirhams.",
+  "01af6de696": "I take away *tens*. / The 5 ones stay. | 7 tens − 4 tens / = [3] tens. / So 75 − 40 = [35].",
   "d1725169d2": "I count in *tens* / to 100. | 10, 20, ... 100. / [10] tens make 100.",
   "d07ec3cc58": "The digit's *place* / gives its value. | The 3 is in the tens. / It is worth [30].",
   "2f7c1b8560": "A rod is *1 ten*. / I count its cubes. | 1 ten is the same / as [10 ones].",
@@ -20,12 +20,12 @@
   "8425e316ac": "I *exchange* 1 hundred / for 10 tens. | 538 = 400 + [130] + 8.",
   "d11c90c59f": "I *exchange* 1 hundred / for 10 tens. | 365 = 200 + [160] + 5.",
   "b1eb2ab5d8": "I *exchange* 2 hundreds / for 20 tens. | 345 = 100 + [240] + 5.",
-  "969ec1d00d": "The parts change. / The *whole stays* the same. | Both make 454. / It is [true].",
+  "969ec1d00d": "The parts change. / The whole [stays the same]. | Both make [454]. / It is [true].",
   "43a3dbcfd6": "The parts *add up* / to the whole. | 243 = 100 + [140] + 3.",
-  "cce94bee28": "15 tens is 150. / I *add* the values. | 100 + 150 + 7 = [257].",
+  "cce94bee28": "15 tens is [150]. / I *add* the values. | 100 + [150] + 7 = [257].",
   "96d962ccf5": "I *exchange* 1 ten / for 10 ones. | 427 = 400 + 10 + [17].",
   "8665b64814": "20 tens is 200. / 5 tens is 50. / Each *ten* is worth 10. | 25 tens is [250].",
-  "8a0a8ef8b7": "*Tens* and ones / are different. | 180 is [18] tens, / not 18 ones. / I circle [No].",
+  "e70fb24ea1": "*Tens* and ones / are different. | 180 is [18] tens, / [not 18 ones]. / I circle [No].",
   "aada03c450": "The parts change. / The *whole stays* the same. | 352 = [200 + 150 + 2]. / 352 = [300 + 40 + 12]."
  }
 }

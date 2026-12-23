@@ -14,7 +14,7 @@
   "078ebbe73f": "Say it first: halfway rounds up. Then round 85 to the nearest 10 (90), then 8.5.",
   "0b51652954": "Choice of 2: 4 or 5. Ask, is 4.6 before or after 4.5?",
   "d0998fc009": "Smaller: round 6.9 first (7). Then 6.97: look only at the tenths.",
-  "c4e727f3dd": "Choice of 2: 4 or 5. Ask, is 5.2 between 4 and 5, or 5 and 6?",
+  "bf3d12a437": "Choice of 2: 4 or 5. Ask, is 5.2 between 4 and 5, or 5 and 6?",
   "d66e821767": "Choice of 2: show only a) 3 and b) 4. Ask, is 3.28 before or after 3.5?",
   "a7921556e8": "Choice of 2: 2 or 3. Ask, is 2.4 before or after 2.5?",
   "836732a6bb": "Smaller: round 5.8 first (6). Then 15.8.",
@@ -23,7 +23,7 @@
   "653d95da85": "Smaller: round 6.1 first (6). Then 3,086.157: look only at the tenths, 1.",
   "b67015778b": "Smaller: round 2.7 first (3). Then QR 12.75.",
   "e6e0693b2f": "Partly done: 5.5 rounds to 6 is written. Student tests 6.4 and 6.5.",
-  "6da1887ce0": "Say it first: halfway rounds up. Then round 95 to the nearest 10 (100), then 9.5.",
+  "a7c3d0b30b": "Say it first: halfway rounds up. Then round 95 to the nearest 10 (100), then 9.5.",
   "cd5c6667a3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8fe07c0084": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }

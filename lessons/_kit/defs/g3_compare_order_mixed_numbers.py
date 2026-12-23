@@ -86,9 +86,9 @@ L = dict(
         dict(wide=True, prompt="Draw an arrow to each mixed number on the number line.", svg=col(cards2([M(2, 3, 4), M(1, 1, 4), M(2, 1, 4)], fs=30, write=False, ch=90), nl(4, 1, 3, w=560, fs=30, write=True), gap=12),
              a="1 1/4 is 1 step after 1; 2 1/4 is 1 step after 2; 2 3/4 is 3 steps after 2. Order: 1 1/4, 2 1/4, 2 3/4",
              notes="ASK: 'How many equal steps between 1 and 2?' (4: quarters.) Find the whole first, then count on the quarters. SAY: 'The further right, the greater.'"),
-        dict(prompt="Tiny says 3 1/10 is less than 2 9/10. Do you agree?", svg=bubble("Tiny", [M(3, 1, 10), ("o", "&lt;"), M(2, 9, 10)], fs=46),
+        dict(prompt="Amna says 3 1/10 is less than 2 9/10. Do you agree?", svg=bubble("Amna", [M(3, 1, 10), ("o", "&lt;"), M(2, 9, 10)], fs=46),
              work=choices(["Agree", "Disagree"]) + f'<p class="frame">I disagree because {SBOX}</p>', a="Disagree. 3 wholes is more than 2 wholes, so 3 1/10 > 2 9/10.",
-             notes="Cold call: 'What did Tiny compare first?' (The fractions.) SAY: 'Compare the wholes first. 3 wholes beats 2 wholes.'"),
+             notes="Cold call: 'What did Amna compare first?' (The fractions.) SAY: 'Compare the wholes first. 3 wholes beats 2 wholes.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Write the mixed numbers. Write &lt; or &gt;.", svg=mbars([(3, 1), (2, 1)], 2, 4, unit=64, h=44, labels=False).replace("data-write=\"1\" ", ""),
@@ -103,10 +103,10 @@ L = dict(
              a="4/5, 2 1/5, 2 4/5, 7 1/5"),
         dict(stars=2, prompt="Order from greatest to smallest.", svg=ORD([M(3, 5, 8), M(1, 7, 8), M(3, 1, 8), M(2, 3, 8)], asc=False),
              a="3 5/8, 3 1/8, 2 3/8, 1 7/8"),
-        dict(stars=3, prompt="Dora and Amir compare 3 2/5 and 1 4/5. Who is right?",
-             work='<p class="frame"><b>Dora:</b> “4/5 is greater than 2/5, so 1 4/5 is greater.”</p><p class="frame"><b>Amir:</b> “3 is greater than 1, so 3 2/5 is greater.”</p>' + choices(["Dora", "Amir"]) + f'<p class="frame">because {SBOX}</p>', a="Amir. Compare the wholes first: 3 > 1."),
+        dict(stars=3, prompt="Dana and Amir compare 3 2/5 and 1 4/5. Who is right?",
+             work='<p class="frame"><b>Dana:</b> “4/5 is greater than 2/5, so 1 4/5 is greater.”</p><p class="frame"><b>Amir:</b> “3 is greater than 1, so 3 2/5 is greater.”</p>' + choices(["Dana", "Amir"]) + f'<p class="frame">because {SBOX}</p>', a="Amir. Compare the wholes first: 3 > 1."),
         dict(stars=3, prompt="Write a mixed number that makes this true.", svg=row(xeq([M(2, 3, 5), "&lt;"], fs=44), ord_boxes(1, cap=False, bw=110, bh=96), xeq(["&lt;", M(4, 1, 5)], fs=44), gap=4),
-             a="Any number between, e.g. 3, 3 1/5, 3 4/5, 2 4/5 or 4"),
+             a="Any mixed number between, e.g. 2 4/5, 3 1/5, 3 4/5 or 4 1/10"),
     ],
     exit=[
         dict(wide=True, work="", prompt="Write &lt; or &gt;.", svg=row(cmp(M(2, 3, 5), M(2, 4, 5), fs=44), cmp(M(4, 1, 2), M(2, 1, 2), fs=44), gap=60),
@@ -133,7 +133,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Different wholes: the greater whole wins.</li><li>Same wholes: compare the fractions.</li><li>Order a set: sort by wholes, then by fractions.</li></ol>
 <h4>Watch for</h4><ul><li><b>Compares the fraction first (2 4/5 &gt; 3 1/5):</b> “Compare the wholes first. Is 2 or 3 bigger?”</li><li><b>&lt; and &gt; confused:</b> “The open mouth points to the bigger number.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the wholes; partner B decides; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Agrees with Tiny:</b> “3 wholes beats 2 wholes.”</li><li><b>Miscounts on the line:</b> count the steps between two wholes aloud first.</li></ul>
+<h4>Watch for</h4><ul><li><b>Agrees with Amna:</b> “3 wholes beats 2 wholes.”</li><li><b>Miscounts on the line:</b> count the steps between two wholes aloud first.</li></ul>
 <h4>If stuck</h4><p>Compare two proper fractions on bars first, then return to the mixed numbers.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: compare the wholes, then the fractions, then write &lt; or &gt;. Leave the ★★★ problems until pair comparison is secure.</p>""",
@@ -187,7 +187,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “___ is ___ steps after ___.”", tier2="Count the steps between 1 and 2 aloud: 4 quarters.",
         steps="1. Find the whole. 2. Count on the quarters. 3. Draw the arrow.",
         watch="Counting the tick marks from 1 including the start. Response: “Count the jumps, not the lines.”"),
-    _gd(point="Tiny compared the fractions, not the wholes.", say="“What did Tiny compare first?”", student="“I disagree. 3 wholes is more than 2 wholes.”",
+    _gd(point="Amna compared the fractions, not the wholes.", say="“What did Amna compare first?”", student="“I disagree. 3 wholes is more than 2 wholes.”",
         ell="Thumbs up or down for agree. Frame: “I disagree because ___.”", tier2="Draw 3 and 2 whole bars quickly.",
         watch="Agreeing because 9/10 is big. Response: “3 wholes beats 2 wholes.”"),
 ]): p["guide"] = g
@@ -219,11 +219,11 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Judge two reasons.", student="“I agree with Amir. Compare the wholes first.”",
         steps="1. Read both. 2. Compare the wholes: 3 and 1. 3. Choose who is right.",
         tell="“Who compared the wholes first?”", ell="Frame: “I agree with ___ because ___.”",
-        tier2="Draw 3 bars and 1 bar.", watch="Choosing Dora. Response: “4/5 is less than 1 whole. 3 wholes is more.”",
+        tier2="Draw 3 bars and 1 bar.", watch="Choosing Dana. Response: “4/5 is less than 1 whole. 3 wholes is more.”",
         reveals="Whether the student puts the wholes before the fractions."),
-    _gd(point="★★★ Find a number between.", student="“3 1/5 is greater than 2 3/5 and less than 4 1/5.”",
-        steps="1. Look at both ends: 2 and 4 wholes. 2. Try 3 wholes. 3. Check both signs.",
-        tell="“Any number with 3 wholes works.”", ell="Frame: “___ is between ___ and ___.”",
+    _gd(point="★★★ Find a mixed number between.", student="“3 1/5 is greater than 2 3/5 and less than 4 1/5.”",
+        steps="1. Look at both ends: 2 and 4 wholes. 2. Try 3 wholes and a fraction. 3. Check both signs.",
+        tell="“Any mixed number with 3 wholes works.”", ell="Frame: “___ is between ___ and ___.”",
         tier2="Use a number line from 2 to 5.", watch="Writing 2 1/5 (too small). Response: “Is 2 1/5 greater than 2 3/5?”",
         reveals="Uses wholes first to reason about a range."),
 ]): p["guide"] = g
@@ -287,7 +287,7 @@ upgrade(L, {
              watch="Circling True because the sign looks right. Response: “Work it out first. Which is greater?”"),
         dict(intro="In this problem we mark mixed numbers on a number line.", tools=[NLd(4, 1, 3)],
              point="On a number line the whole number tells us which part of the line; the fraction tells us how far past it. Further right is greater."),
-        dict(intro="In this problem we check what Tiny says.", tools=[FL(["3 1/10", "2 9/10"], 10, 4)],
+        dict(intro="In this problem we check what Amna says.", tools=[FL(["3 1/10", "2 9/10"], 10, 4)],
              steps=["Find the wholes: 3 and 2.", "3 wholes is more than 2 and 9 tenths.", "Circle Disagree. Write why."],
              point="2 9/10 is 1 tenth less than 3, so it is still less than 3 1/10."),
     ],
@@ -348,7 +348,7 @@ _SUP = {
           ["Draw the line from 1 to 3.", "Find the whole first.", "Count on the quarters and draw the arrow."], "“The whole tells us where to start. The quarters tell us how far.”",
           "Mark the halfway point between 1 and 2 first.", [{"k": "numberline", "from": 1, "to": 3, "den": 4, "labels": "all"}]),
         S(["Make 3 and 1 tenth: 3 full strips and 1 tenth.", "Make 2 and 9 tenths: 2 full strips and 9 tenths.", "Line them up: 3 and 1 tenth is longer."],
-          ["Draw 3 bars and a bit, and 2 bars and almost 1 more.", "Compare the wholes."], "“Tiny compared the tenths. We compare the wholes first.”",
+          ["Draw 3 bars and a bit, and 2 bars and almost 1 more.", "Compare the wholes."], "“Amna compared the tenths. We compare the wholes first.”",
           "2 and 9 tenths is 1 tenth less than 3.", [{"k": "fractionlines", "dens": [10], "to": 4, "marks": ["3 1/10", "2 9/10"]}]),
     ],
     "youdo": [
@@ -367,7 +367,7 @@ _SUP = {
         S(["Make 3 and 2 fifths and 1 and 4 fifths with strips.", "Line them up.", "Which row is longer?"], ["Draw 3 bars and a bit, and 1 bar and a bit.", "Circle the wholes."],
           "“4 fifths is less than 1 whole. 3 wholes is more than 1 whole and 4 fifths.”", "Read Amir's words aloud: do they compare the wholes?", [{"k": "fractionlines", "dens": [5], "to": 4, "marks": ["3 2/5", "1 4/5"]}]),
         S(["Make a floor number line from 2 to 5.", "Stand on 2 and 3 fifths, then on 4 and 1 fifth.", "Step anywhere between them: say the number."], ["Draw a number line from 2 to 5 in fifths.", "Mark both ends.", "Pick a point between."],
-          "“Any number with 3 wholes is between them.”", "Try 3 first.", [{"k": "numberline", "from": 2, "to": 5, "den": 5, "labels": "all", "marks": ["2 3/5", "4 1/5"]}]),
+          "“Any mixed number with 3 wholes is between them.”", "Try 3 and 1 fifth first.", [{"k": "numberline", "from": 2, "to": 5, "den": 5, "labels": "all", "marks": ["2 3/5", "4 1/5"]}]),
     ],
     "exit": [
         S(["Make each pair with fraction strips.", "Compare the wholes. Same wholes: compare the fractions."], ["Draw the pair as bars.", "Which row is longer?"],

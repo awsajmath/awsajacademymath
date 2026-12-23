@@ -105,7 +105,7 @@
    "say": "Round each number, then add.",
    "ask": "Is Mo right?",
    "look_for": {
-    "right": "37,000. No: 96,497 is far too big.",
+    "right": "38,000. No: 96,497 is far too big.",
     "mistake": "Says Yes because the digits look right."
    }
   },
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Check if 6,489 is past halfway, 6,500.",
-   "ask": "What is the best estimate?",
+   "ask": "What is the estimate to the nearest 1,000?",
    "look_for": {
     "right": "b) 9,000",
     "mistake": "Circles c) 10,000: rounds 6,489 up."
@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "Round each number, then add.",
-   "ask": "Is Annie right?",
+   "ask": "Is Amna right?",
    "look_for": {
     "right": "8,000. No: 18,066 is much too big.",
     "mistake": "Says Yes: does not estimate."
@@ -222,8 +222,8 @@
    "say": "Find each estimate, then compare with 6,684.",
    "ask": "Whose estimate is closer?",
    "look_for": {
-    "right": "Dexter 6,000. Whitney 6,600. Whitney is closer.",
-    "mistake": "Picks Dexter because his numbers look rounder."
+    "right": "Dhiyab 6,000. Wafa 6,600. Wafa is closer.",
+    "mistake": "Picks Dhiyab because his numbers look rounder."
    }
   }
  ]

@@ -52,7 +52,7 @@ L = dict(
         stem="Each whole is worth ___. All the wholes are worth ___. Altogether there are ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Sam has 3 cakes. Sam cuts each cake in half. How many halves are there?",
+        dict(wide=True, prompt="Saad has 3 cakes. Saad cuts each cake in half. How many halves are there?",
              svg=row(pies(2, 6, r=50, fill=CAKE), eqm(["3 =", (None, 2)], fs=44), gap=34),
              work="", a="6 halves. 3 = 6/2",
              notes="DO: Point to each cake: 'Each cake is 1 whole. Each whole is 2 halves.' Count the halves: 2, 4, 6. SAY: 'Each whole is worth 2 halves. 3 wholes are worth 6 halves.' Write 3 = 6/2. Then ask: 'What about 4 cakes?' (8/2)."),
@@ -93,8 +93,8 @@ L = dict(
         dict(stars=2, prompt="The pizzas are cut into fifths. How many fifths are there?",
              svg=pies(5, 23, r=40, gap=12, fill=CAKE), work=f'<p class="frame">{SBOX} fifths</p>',
              a="23 fifths. 4 3/5 = 23/5"),
-        dict(stars=3, prompt="Do you agree with Whitney? Explain.", svg=says("Whitney", [M(5, 3, 8), "=", (40, 8)], w=260, fs=28),
-             work=yes_no() + lines(2), a="No. 5 × 8 = 40, then add 3: 43/8. Whitney forgot to add the numerator. 40/8 is exactly 5."),
+        dict(stars=3, prompt="Do you agree with Wafa? Explain.", svg=says("Wafa", [M(5, 3, 8), "=", (40, 8)], w=260, fs=28),
+             work=yes_no() + lines(2), a="No. 5 × 8 = 40, then add 3: 43/8. Wafa forgot to add the numerator. 40/8 is exactly 5."),
         dict(stars=3, prompt="Complete.",
              svg=svg.stack(eqm([M(1, 3, 5), "=", (None, 5)], fs=32), eqm([M(4, 3, 5), "=", (None, 5)], fs=32),
                            eqm([M(None, 3, 5), "=", (88, 5)], fs=32), gap=4),
@@ -115,7 +115,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Each whole is worth denominator-many parts, so a mixed number becomes an improper fraction by “wholes × denominator, then add the numerator”: “Each whole is worth ___; all the wholes are worth ___; adding the fraction there are ___ altogether.”</p>
 <div class="dnm"><b>Do not miss:</b> exchange each whole for its parts, then ADD the extra parts. The denominator does not change.</div>
 <h4>Key model</h4><p>Circles or bars, each whole exchanged for its parts, then 5 1/6 = 5 × 6/6 + 1/6 = 31/6.</p>
-<h4>Avoid</h4><p>Do not teach “× then +” before the exchanged-wholes picture is understood. Whitney's error: 4 1/7 is not 28/7.</p>""",
+<h4>Avoid</h4><p>Do not teach “× then +” before the exchanged-wholes picture is understood. Wafa's error: 4 1/7 is not 28/7.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, divide, patterns, place value.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>One whole = denominator parts: 6 sixths make 1 whole.</li><li>Multiply whole × denominator: 5 × 6 = 30.</li><li>Improper fraction or mixed number: 7/2 is the improper fraction.</li></ul>
 <div class="dnm"><b>Gate:</b> if “one whole = denominator parts” is not secure, stay here. Run the instructional assistant pre-teach: build 3 3/4 from cubes and count that each whole is 4 quarters. If 5 × 6 fails, skip count the denominator that many times.</div>""",
@@ -130,7 +130,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: exchange wholes, add the part, write the improper fraction. Leave the pizzas and the ★★★ problems until the picture and × + link is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 1/4 = 9/4. Shows: exchanges wholes and adds the part.</li><li>5 1/6: 5 × 6 + 1 = 31, so 31/6, denominator unchanged. Shows: × + and keeps the denominator.</li></ul>
-<h4>Show call</h4><p>Show Whitney's 4 1/7 = 28/7: “Do you agree? What did Whitney forget?” (Whitney forgot to add 1: 29/7.)</p>""",
+<h4>Show call</h4><p>Show Wafa's 4 1/7 = 28/7: “Do you agree? What did Wafa forget?” (Wafa forgot to add 1: 29/7.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Each whole is worth ___. All the wholes are worth ___. Adding the fraction, there are ___ altogether.”</p><h4>Support</h4><p>Fraction strips, cubes and a times table square on the tables.</p>""",
 }
@@ -143,7 +143,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro='In this lesson we will change a mixed number into an improper fraction.', point="Each whole is worth denominator parts. Multiply the wholes by the denominator, then add the numerator. The denominator stays the same.", ell="Pre-teach 3 words only: mixed number, improper fraction, exchange. Say each word, students repeat, point to the picture.", student="“Each whole is worth ___. All the wholes are worth ___. Adding the fraction, there are ___ altogether.” Rehearse: choral, partner, on your own.", tier2="Model before procedure: exchange each whole for its parts on circles or fraction strips before any × +. Keep the picture visible while students write.")
 for p, g in zip(L["ido"], [
-    _gd(intro='In this problem Sam cuts 3 cakes into halves.', steps=['Each cake is 2 halves.', 'Count the halves: 2, 4, 6.', '3 = 6/2.'], tools=[{'k': 'mixedfrac', 'num': 6, 'den': 2, 'shape': 'circle'}], point="Each whole = denominator parts: 3 = 6/2.", say="“How many halves is each cake worth? How many halves altogether?”", student="“Each whole is worth 2 halves. 3 wholes are worth 6 halves.”",
+    _gd(intro='In this problem Saad cuts 3 cakes into halves.', steps=['Each cake is 2 halves.', 'Count the halves: 2, 4, 6.', '3 = 6/2.'], tools=[{'k': 'mixedfrac', 'num': 6, 'den': 2, 'shape': 'circle'}], point="Each whole = denominator parts: 3 = 6/2.", say="“How many halves is each cake worth? How many halves altogether?”", student="“Each whole is worth 2 halves. 3 wholes are worth 6 halves.”",
         ell="Point to each cake and count the halves aloud; students echo. Gesture: a chopping hand for “cut in half”.",
         tier2="Use paper circles: cut 3 in half live and count the pieces.",
         watch="Answering 3 (counting cakes, not halves). “Each cake is now 2 pieces. Count the pieces.”"),
@@ -209,9 +209,9 @@ for p, g in zip(L["youdo"], [
         ell="Teach “fifths” = parts when one whole is cut into 5. Frame: “There are 23 fifths.”",
         tier2="Tick each full pizza as you count in 5s on fingers.",
         watch="Counting every slice one by one. “Count each full pizza in 5s.”"),
-    _gd(intro='In this problem we check Whitney. Whitney says 5 3/8 = 40/8.', tools=[{'k': 'mixedfrac', 'whole': 5, 'num': 3, 'den': 8}], point="★★★ Whitney multiplied but forgot to add the numerator.", student="“I do not agree. 5 × 8 = 40, then add 3. It is 43/8.”",
-        steps="1. Multiply: 5 × 8 = 40. 2. Add the numerator: 40 + 3 = 43. 3. Circle No. 4. Write: “Whitney forgot to add the 3.”",
-        tell="“Check every step. Did Whitney multiply and add?”",
+    _gd(intro='In this problem we check Wafa. Wafa says 5 3/8 = 40/8.', tools=[{'k': 'mixedfrac', 'whole': 5, 'num': 3, 'den': 8}], point="★★★ Wafa multiplied but forgot to add the numerator.", student="“I do not agree. 5 × 8 = 40, then add 3. It is 43/8.”",
+        steps="1. Multiply: 5 × 8 = 40. 2. Add the numerator: 40 + 3 = 43. 3. Circle No. 4. Write: “Wafa forgot to add the 3.”",
+        tell="“Check every step. Did Wafa multiply and add?”",
         ell="Frame: “I do not agree because ___.” Partners say it before writing.",
         tier2="Forced choice: “Is 40/8 exactly 5, or 5 and a bit?” Then show the 3/8.",
         watch="Agreeing because 5 × 8 = 40 is correct. “What about the 3/8?”",
@@ -324,7 +324,7 @@ _add_support(L, {
              "“Each pizza is 5 fifths. 4 pizzas are 20 fifths. Add 3: 23 fifths.”", [MF(4, 3, 5, shape="circle"), FB(5, 23)]),
         _sup(["Build 5 wholes with eighth strips: 40 eighths.", "Now add the 3 eighths: 43 eighths.", "40/8 is only the 5 wholes."],
              ["Draw 5 bars in eighths and 1 bar with 3 eighths shaded.", "Count: 40, then 41, 42, 43."],
-             "“Whitney counted the wholes. Did Whitney count the 3 eighths?”", [MF(5, 3, 8), FB(8, 43)]),
+             "“Wafa counted the wholes. Did Wafa count the 3 eighths?”", [MF(5, 3, 8), FB(8, 43)]),
         _sup(["Build 1 3/5 with fifth strips: 5 + 3 = 8 fifths. Build 4 3/5: 20 + 3 = 23 fifths.", "For 88/5: take away the 3 fifths: 85 fifths.", "Group 85 fifths in 5s: 17 wholes."],
              ["Draw 1 bar and 3 fifths: 8/5.", "Bar model: 88 = ? groups of 5 and 3 more. 88 − 3 = 85. 85 ÷ 5 = 17."],
              "“To go back, take away the extra parts first. Then find how many wholes.”",

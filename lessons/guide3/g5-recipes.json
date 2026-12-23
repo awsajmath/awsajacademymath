@@ -219,7 +219,7 @@
   },
   {
    "n": 25,
-   "say": "Find how many lots of 60 g are in 240 g.",
+   "say": "Find how many groups of 60 g are in 240 g.",
    "ask": "How many cookies can Amir make?",
    "look_for": {
     "right": "24 (240 ÷ 60 = 4; 6 × 4 = 24)",

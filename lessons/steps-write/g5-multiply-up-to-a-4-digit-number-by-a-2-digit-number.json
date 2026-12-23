@@ -1,0 +1,471 @@
+{
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 12, 5, 12 and 5 cm.",
+   "Add: 12 + 5 = 17. 17 + 12 = 29.",
+   "So 29 + 5 = 34. The perimeter is 34 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 34 cm."
+  ],
+  "answer": "The perimeter is 34 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Eman right that 3,257 × 4 = 13,024 is wrong?",
+  "steps": [
+   "Only the ones digits make the ones. Look at 7 × 4.",
+   "7 × 4 = 28. That is 2 tens and some ones.",
+   "13,024 ends in 4.",
+   "So 7 × 4 = 28, and the ones digit is 8, not 4. Eman is correct. Circle True."
+  ],
+  "why": "3,257 × 4 = 13,028, which ends in 8.",
+  "say": [
+   "7 × 4 = 28.",
+   "It ends in 8.",
+   "It is true."
+  ],
+  "answer": "True. 7 × 4 = 28, so the ones digit is 8.",
+  "pic": {
+   "fp": "eoen97",
+   "make": [
+    ["Make 4 groups of 7 ones. Count them: 28 ones.", {"k": "grp", "n": 4, "each": 7, "as": "dot"}],
+    ["Put the 28 ones on the chart.", {"k": "pv", "cols": "H T O", "cnt": [{"O": 28}]}],
+    ["Exchange 20 ones for 2 tens. How many ones stay? That is the ones digit.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 8}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Multiply each part of 3,257 by 4. The big parts end in 0. They make no ones.", {"k": "area", "w": [3000, 200, 50, 7], "h": [4], "cells": [["12,000", "800", "200", ""]]}],
+    ["Only 7 × 4 makes ones. Find 7 × 4.", {"k": "area", "w": [3000, 200, 50, 7], "h": [4], "cells": [["12,000", "800", "200", "7 × 4"]], "hi": [[0, 3]]}],
+    ["Now look at the ones digit in 13,024. It is 4.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["13,024"], "hl": ["O"], "ring": [[0, "O"]]}],
+    ["So write the ones digit of 7 × 4. Is it 4? Circle True or False for Eman.", {"k": "eq", "rows": ["7 × 4 = ?", "ones digit in 13,024: [4]"]}]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 6 in 365,021.",
+  "steps": [
+   "Write 365,021 in a place value chart.",
+   "Ring the 6. It is in the ten thousands place.",
+   "So the 6 is worth 60,000."
+  ],
+  "why": "The 6 is in the ten thousands place, so it is worth 6 ten thousands.",
+  "say": [
+   "Find the 6.",
+   "It is in the ten thousands.",
+   "It is worth 60,000."
+  ],
+  "answer": "The 6 in 365,021 is worth 60,000."
+ },
+ "pre-0": {
+  "goal": "We find: 147 × 6.",
+  "steps": [
+   "Write 147 with 6 under the ones.",
+   "Ones: 7 × 6 = 42. Write 2, exchange 4 tens.",
+   "Tens: 4 × 6 = 24. Add 4: 28. Write 8, exchange 2 hundreds.",
+   "Hundreds: 1 × 6 = 6. Add 2: 8.",
+   "So 147 × 6 = 882."
+  ],
+  "why": "Each place is multiplied by 6, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "147 × 6 = 882."
+ },
+ "pre-2": {
+  "goal": "We find: 7,242 + 36,210.",
+  "steps": [
+   "Write 7,242 and 36,210 in columns, ones under ones.",
+   "Ones: 2 + 0 = 2. Write 2. Tens: 4 + 1 = 5. Write 5.",
+   "Hundreds: 2 + 2 = 4. Write 4.",
+   "Thousands: 7 + 6 = 13. Write 3. Exchange 10 thousands for 1 ten thousand: a small 1 under the ten thousands.",
+   "Ten thousands: 3 + the exchanged 1 = 4. Write 4.",
+   "So 7,242 + 36,210 = 43,452."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "7,242 + 36,210 = 43,452."
+  ],
+  "answer": "7,242 + 36,210 = 43,452."
+ },
+ "warm-3": {
+  "goal": "We find: 4,562 + 3,819.",
+  "steps": [
+   "Write 4,562 and 3,819 in columns, ones under ones.",
+   "Ones: 2 + 9 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 1 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 5 + 8 = 13. Write 3. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "So 4,562 + 3,819 = 8,381."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "4,562 + 3,819 = 8,381."
+  ],
+  "answer": "4,562 + 3,819 = 8,381."
+ },
+ "exit-0": {
+  "goal": "We find: 312 × 23.",
+  "steps": [
+   "Write 312 with 23 under it. Line up the ones.",
+   "Ones row: 312 × 3 = 936.",
+   "Tens row: write 0 first. 312 × 20 = 6,240.",
+   "Add the 2 rows: 936 + 6,240.",
+   "So 936 + 6,240 = 7,176. 312 × 23 = 7,176."
+  ],
+  "why": "23 is 20 and 3. 312 × 23 is 312 × 3 plus 312 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "936 + 6,240 = 7,176. 312 × 23 = 7,176.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["312", "23"], "ans": ""}, {"k": "col", "op": "×", "rows": ["312", "23"], "ans": "936"}, {"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936"], "ans": "6,240"}, {"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936", "6,240"], "ans": "?"}, [{"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936", "6,240"], "ans": "7,176"}, {"k": "gk", "p": [["eq", "312 × 23 = {b:7,176}", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: 1,207 × 36.",
+  "steps": [
+   "Write 1,207 with 36 under it. Line up the ones.",
+   "Ones row: 1,207 × 6 = 7,242. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 1,207 × 30 = 36,210. Exchange when you get 10 or more.",
+   "Add the 2 rows: 7,242 + 36,210.",
+   "So 7,242 + 36,210 = 43,452. 1,207 × 36 = 43,452."
+  ],
+  "why": "36 is 30 and 6. 1,207 × 36 is 1,207 × 6 plus 1,207 × 30.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "7,242 + 36,210 = 43,452. 1,207 × 36 = 43,452."
+ },
+ "ido-1": {
+  "goal": "We find: an estimate, then 4,267 × 34.",
+  "steps": [
+   "Estimate first: work out 4,000 × 30.",
+   "Write 4,267 with 34 under it. Line up the ones.",
+   "Ones row: 4,267 × 4 = 17,068. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 4,267 × 30 = 128,010. Exchange when you get 10 or more.",
+   "Add the 2 rows: 17,068 + 128,010.",
+   "So 4,000 × 30 = 120,000. 17,068 + 128,010 = 145,078. 4,267 × 34 = 145,078. It is close to the estimate."
+  ],
+  "why": "34 is 30 and 4. 4,267 × 34 is 4,267 × 4 plus 4,267 × 30.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "Estimate: 4,000 × 30 = 120,000. 17,068 + 128,010 = 145,078. 4,267 × 34 = 145,078."
+ },
+ "wedo-0": {
+  "goal": "We find: 356 × 47.",
+  "steps": [
+   "Write 356 with 47 under it. Line up the ones.",
+   "Ones row: 356 × 7 = 2,492. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 356 × 40 = 14,240. Exchange when you get 10 or more.",
+   "Add the 2 rows: 2,492 + 14,240.",
+   "So 2,492 + 14,240 = 16,732. 356 × 47 = 16,732."
+  ],
+  "why": "47 is 40 and 7. 356 × 47 is 356 × 7 plus 356 × 40.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "Ones row: 2,492. Tens row: 14,240. 356 × 47 = 16,732."
+ },
+ "wedo-1": {
+  "goal": "We find: 1,235 × 53.",
+  "steps": [
+   "Write 1,235 with 53 under it. Line up the ones.",
+   "Ones row: 1,235 × 3 = 3,705. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 1,235 × 50 = 61,750. Exchange when you get 10 or more.",
+   "Add the 2 rows: 3,705 + 61,750.",
+   "So 3,705 + 61,750 = 65,455. 1,235 × 53 = 65,455."
+  ],
+  "why": "53 is 50 and 3. 1,235 × 53 is 1,235 × 3 plus 1,235 × 50.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "Ones row: 3,705. Tens row: 61,750. 1,235 × 53 = 65,455."
+ },
+ "youdo-0": {
+  "goal": "We find: 4,036 × 24.",
+  "steps": [
+   "Write 4,036 with 24 under it. Line up the ones.",
+   "Ones row: 4,036 × 4 = 16,144. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 4,036 × 20 = 80,720. Exchange when you get 10 or more.",
+   "Add the 2 rows: 16,144 + 80,720.",
+   "So 16,144 + 80,720 = 96,864. 4,036 × 24 = 96,864."
+  ],
+  "why": "24 is 20 and 4. 4,036 × 24 is 4,036 × 4 plus 4,036 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "Ones row: 16,144. Tens row: 80,720. 4,036 × 24 = 96,864."
+ },
+ "youdo-1": {
+  "goal": "We find: 2,413 × 23.",
+  "steps": [
+   "Write 2,413 with 23 under it. Line up the ones.",
+   "Ones row: 2,413 × 3 = 7,239. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 2,413 × 20 = 48,260.",
+   "Add the 2 rows: 7,239 + 48,260.",
+   "So 7,239 + 48,260 = 55,499. 2,413 × 23 = 55,499."
+  ],
+  "why": "23 is 20 and 3. 2,413 × 23 is 2,413 × 3 plus 2,413 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "Ones row: 7,239. Tens row: 48,260. 2,413 × 23 = 55,499."
+ },
+ "youdo-2": {
+  "goal": "We find: 4,958 × 26.",
+  "steps": [
+   "Write 4,958 with 26 under it. Line up the ones.",
+   "Ones row: 4,958 × 6 = 29,748. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 4,958 × 20 = 99,160. Exchange when you get 10 or more.",
+   "Add the 2 rows: 29,748 + 99,160.",
+   "So 29,748 + 99,160 = 128,908. 4,958 × 26 = 128,908."
+  ],
+  "why": "26 is 20 and 6. 4,958 × 26 is 4,958 × 6 plus 4,958 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "29,748 + 99,160 = 128,908. 4,958 × 26 = 128,908.",
+  "keep": [{"k": "col", "op": "×", "rows": ["4,958", "26"], "heads": true}, {"k": "col", "op": "×", "rows": ["4,958", "26"], "heads": true, "more": ["29,748"]}, {"k": "col", "op": "×", "rows": ["4,958", "26"], "heads": true, "more": ["29,748", "99,160"]}, {"k": "col", "op": "×", "rows": ["4,958", "26"], "heads": true, "more": ["29,748", "99,160"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["4,958", "26"], "heads": true, "more": ["29,748", "99,160"], "ans": "128,908"}],
+  "makePics": [-1, -1, -1, -1, {"k": "tab", "head": ["", "HTh", "TTh", "Th", "H", "T", "O"], "rows": [["× 6", "", "", "24", "54", "30", "48"], ["× 20", "", "8", "18", "10", "16", ""], ["together", "", "8", "42", "64", "46", "48"]], "first": true, "hr": [2]}, {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"O": 8, "H": 9, "Th": 8, "TTh": 2, "HTh": 1}], "rows": ["??????"]}]
+ },
+ "pre-1": {
+  "goal": "We find: 12 × 60, using 12 × 6 = 72.",
+  "steps": [
+   "60 is 6 tens.",
+   "12 × 6 tens = 72 tens.",
+   "So 72 tens = 720. 12 × 60 = 720."
+  ],
+  "why": "One number is 10 times as big, and the answer is 10 times as big too.",
+  "say": [
+   "60 is 10 times 6.",
+   "72 tens is 720."
+  ],
+  "answer": "12 × 60 = 720.",
+  "pic": {
+   "fp": "tklbcc",
+   "see": [
+    ["12 × 6 = 72. Write 72 in the chart: 7 tens and 2 ones.", {"k": "pv", "cols": "H T O", "rows": ["72"]}],
+    ["60 is 10 times 6. The answer is 10 times 72.", {"k": "tab", "rows": [["12 × 6", "72"], ["12 × 60", "?"]], "side": [[0, 1, "× 10"]]}],
+    ["So move the 7 and the 2 one column to the left. Write the new number.", {"k": "pv", "cols": "H T O", "rows": ["72", "???"], "move": [0, 1]}]
+   ]
+  },
+  "fill": ["0", "2", "7"]
+ },
+ "youdo-3": {
+  "goal": "We find: the best estimate for 2,031 × 29.",
+  "steps": [
+   "Round: 2,031 is about 2,000. 29 is about 30.",
+   "2,000 × 3 = 6,000.",
+   "2,000 × 30 is 10 times as big.",
+   "So 2,000 × 30 = 60,000. Circle c) 60,000."
+  ],
+  "why": "Round numbers are close to the real numbers and easy to multiply.",
+  "say": [
+   "2,031 is about 2,000.",
+   "29 is about 30.",
+   "2,000 × 30 is 60,000."
+  ],
+  "answer": "c) 60,000 is the best estimate.",
+  "pic": {
+   "fp": "1r007dx",
+   "make": [
+    ["Make 2,031. The 3 tens and 1 one are small. Take them away: about 2,000.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 2, "T": 3, "O": 1}], "gone": {"T": 3, "O": 1}}],
+    ["Make 29. Put 1 more one: 30. 29 is about 30.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 2, "O": 10}], "add": {"O": 1}}],
+    ["Make 3 groups of 2,000. That is 6 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 2}, {"Th": 2}, {"Th": 2}]}],
+    ["30 groups is 10 times as many. Move each counter 1 column to the left. What is it now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 2}, {"Th": 2}, {"Th": 2}], "hl": ["TTh"]}]
+   ],
+   "see": [
+    ["2,031 is very near 2,000. Round it to 2,000.", {"k": "line", "lo": 1900, "hi": 3100, "step": 100, "lab": [2000, 2500, 3000], "ring": [2000], "pts": [[2031, "2,031", "r"]]}],
+    ["29 is very near 30. Round it to 30.", {"k": "line", "lo": 19, "hi": 31, "step": 1, "lab": [20, 25, 30], "ring": [30], "pts": [[29, "29", "r"]]}],
+    ["2,000 × 3 = 6,000. 2,000 × 30 is 10 times as big.", {"k": "tab", "rows": [["2,000 × 3", "6,000"], ["2,000 × 30", "?"]], "side": [[0, 1, "× 10"]]}],
+    ["So circle the number that is 10 times 6,000.", {"k": "cards", "items": ["a) 600", "b) 6,000", "c) 60,000", "d) 600,000"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: how 1,247 × 37 and 2,031 × 29 compare.",
+  "steps": [
+   "Estimate: 1,000 × 40 = 40,000 and 2,000 × 30 = 60,000.",
+   "1,247 × 37: 37,410 + 8,729 = 46,139.",
+   "2,031 × 29: 40,620 + 18,279 = 58,899.",
+   "So 46,139 < 58,899. Write 1,247 × 37 < 2,031 × 29."
+  ],
+  "why": "The estimates already show which side is greater. The exact answers agree.",
+  "say": [
+   "I work out both sides.",
+   "Then I compare."
+  ],
+  "answer": "1,247 × 37 < 2,031 × 29.",
+  "pic": {
+   "fp": "gm5nf7",
+   "make": [
+    ["Round the numbers on cards. Now each side is easy.", {"k": "tab", "head": ["the card", "about"], "rows": [["1,247 × 37", "1,000 × 40"], ["2,031 × 29", "2,000 × 30"]]}],
+    ["1,000 × 40 is 4 ten thousands. Put out 4 counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4}]}],
+    ["2,000 × 30 is 6 ten thousands. Put 6 counters under them. Which row has more?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4}, {"TTh": 6}]}]
+   ],
+   "see": [
+    ["Mark the 2 estimates, 40,000 and 60,000. They are far apart.", {"k": "line", "lo": 0, "hi": 100000, "step": 10000, "lab": 50000, "pts": [[40000, "40,000", "o"], [60000, "60,000", "g"]]}],
+    ["Work out 1,247 × 37 in 2 parts, then add: 37,410 + 8,729 = 46,139.", {"k": "area", "w": [1247], "h": [30, 7], "cells": [["37,410"], ["8,729"]]}],
+    ["Work out 2,031 × 29 in 2 parts, then add: 40,620 + 18,279 = 58,899.", {"k": "area", "w": [2031], "h": [20, 9], "cells": [["40,620"], ["18,279"]]}],
+    ["Mark both answers on a number line. The one on the right is more.", {"k": "line", "lo": 40000, "hi": 60000, "step": 2000, "lab": 10000, "pts": [[46139, "46,139", "o"], [58899, "58,899", "g"]]}],
+    ["So write the sign between the 2 numbers. The open side goes to the greater number.", {"k": "eq", "rows": ["46,139 ? 58,899", "1,247 × 37 ? 2,031 × 29"]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the number of empty spaces.",
+  "steps": [
+   "All the spaces: 230 × 17 = 3,910.",
+   "1,250 spaces have a car. Take them away.",
+   "So 3,910 − 1,250 = 2,660. There are 2,660 empty spaces."
+  ],
+  "why": "The spaces with cars and the empty spaces together make all the spaces.",
+  "say": [
+   "First find all the spaces.",
+   "Then take away the cars."
+  ],
+  "answer": "230 × 17 = 3,910. There are 2,660 empty spaces.",
+  "pic": {
+   "fp": "vimxld",
+   "make": [
+    ["Find all the spaces. Make 230 × 10 = 2,300 and 230 × 7 = 1,610 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}, {"Th": 1, "H": 6, "T": 1}]}],
+    ["Push the rows together. There are 3,910 spaces.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 9, "T": 1}]}],
+    ["Exchange 1 hundred for 10 tens. Then you can take away 5 tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 11}], "add": {"T": 10}}],
+    ["Take away 1,250 for the parked cars. Count what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 11}], "gone": {"Th": 1, "H": 2, "T": 5}}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 230, 17 and 1,250.", {"k": "story", "nums": ["230 rows", "17 spaces", "1,250 cars"], "q": "Find the number of empty spaces."}],
+    ["230 rows of 17: find each part. 2,000 + 300 + 1,400 + 210 = 3,910 spaces.", {"k": "area", "w": [200, 30], "h": [10, 7], "cells": [["2,000", "300"], ["1,400", "210"]]}],
+    ["Draw one bar for all 3,910 spaces. Mark the 1,250 with a car.", {"k": "bar", "rows": [{"top": "3,910", "parts": [[1250, "1,250", "o"], [2660, "?", "w", "d"]], "under": [[0, 0, "cars"], [1, 1, "empty"]]}]}],
+    ["So take the cars away from all the spaces. Write how many are empty.", [{"k": "bar", "rows": [{"top": "3,910", "parts": [[1250, "1,250", "o"], [2660, "?", "w", "d"]], "under": [[0, 0, "cars"], [1, 1, "empty"]]}]}, {"k": "eq", "rows": ["3,910 − 1,250 = ?"]}]]
+   ]
+  },
+  "fill": ["2,660", "2,660"]
+ },
+ "youdo-6": {
+  "goal": "We find: the cost of all the tiles.",
+  "steps": [
+   "Tiles: 25 × 25 = 625.",
+   "625 × 10 = 6,250 and 625 × 8 = 5,000.",
+   "Add the 2 parts to find 625 × 18.",
+   "So 6,250 + 5,000 = 11,250. The tiles cost QR 11,250."
+  ],
+  "why": "Every one of the 625 tiles costs QR 18.",
+  "say": [
+   "First count the tiles.",
+   "Then multiply by the price."
+  ],
+  "answer": "There are 625 tiles. They cost QR 11,250.",
+  "pic": {
+   "fp": "16g2mhb",
+   "make": [
+    ["Draw the floor on squared paper: 25 rows of 25 squares. 1 square is 1 tile.", {"k": "arr", "r": 25, "c": 25, "as": "sq", "top": "25", "side": "25"}],
+    ["Cut it into 20 and 5 each way. Count the parts: 400 + 100 + 100 + 25.", {"k": "arr", "r": 25, "c": 25, "as": "sq", "top": "20 and 5", "side": "25", "cuts": [20], "rcuts": [20]}],
+    ["Put QR 18 in notes on 1 tile. Every tile needs this much.", {"k": "money", "items": ["QR 10", "QR 5", "QR 1", "QR 1", "QR 1"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 25, 25 and QR 18.", {"k": "story", "nums": ["25 rows", "25 tiles", "QR 18 each"], "q": "Find the cost of all the tiles."}],
+    ["Find how many tiles. 400 + 100 + 100 + 25 = 625.", {"k": "area", "w": [20, 5], "h": [20, 5], "cells": [["400", "100"], ["100", "25"]]}],
+    ["625 tiles cost QR 18 each. Cut 18 into 10 and 8. Find each part.", {"k": "area", "w": [625], "h": [10, 8], "cells": [["6,250"], ["5,000"]]}],
+    ["So add the 2 parts. Write the cost in riyals.", [{"k": "area", "w": [625], "h": [10, 8], "cells": [["6,250"], ["5,000"]]}, {"k": "eq", "rows": ["6,250 + 5,000 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: does 4-digit × 2-digit always make 6 digits?",
+  "steps": [
+   "Look at the smallest and the largest numbers.",
+   "Largest: 9,999 × 99 = 989,901. It has 6 digits.",
+   "Smallest: 1,000 × 10. The 1 moves 1 column to the left.",
+   "So 1,000 × 10 = 10,000. It has 5 digits. Circle False."
+  ],
+  "why": "One answer with 5 digits shows that “always” is wrong.",
+  "say": [
+   "I try the smallest numbers.",
+   "5 digits, not 6.",
+   "It is false."
+  ],
+  "answer": "False. 1,000 × 10 = 10,000 has only 5 digits.",
+  "pic": {
+   "fp": "dz7w77",
+   "make": [
+    ["“Always” means every time. Take cards for the smallest numbers: 1,000 has 4 digits, 10 has 2 digits.", {"k": "cards", "items": [["1,000", "4 digits"], ["10", "2 digits"]]}],
+    ["Put 1,000 on the chart: 1 counter in the thousands.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"Th": 1}]}],
+    ["× 10: move the counter 1 column to the left. How many digits does the new number have?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"Th": 1}], "hl": ["TTh"]}]
+   ],
+   "see": [
+    ["Look at the smallest and the largest numbers we can use.", {"k": "tab", "head": ["", "smallest", "largest"], "rows": [["4-digit", "1,000", "9,999"], ["2-digit", "10", "99"]], "first": true}],
+    ["Try the largest: 9,999 × 99 = 989,901. It has 6 digits. Dhiyab's idea works here.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["989,901"]}],
+    ["Now try the smallest: 1,000 × 10. The 1 moves 1 column to the left.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,000"], "hl": ["TTh"]}],
+    ["So write 1,000 × 10 and count the digits. Is it always 6? Circle.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,000"], "hl": ["TTh"]}, {"k": "eq", "rows": ["1,000 × 10 = ?"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "write": [
+    {"k": "tab", "head": ["", "smallest", "largest"], "rows": [["4-digit", "1,000", "9,999"], ["2-digit", "10", "99"]], "first": true},
+    {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["989,901"]},
+    {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,000"], "hl": ["TTh"]},
+    [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,000", "10,000"], "move": [0, 1]}, {"k": "eq", "rows": ["1,000 × 10 = 10,000"]}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: 43 × 60, using 43 × 6 = 258.",
+  "steps": [
+   "We know 43 × 6 = 258.",
+   "60 is 6 × 10, so 43 × 60 = 258 × 10. So 43 × 60 = 2,580."
+  ],
+  "why": "60 is 10 times 6, so the answer is 10 times bigger.",
+  "say": [
+   "43 × 6 = 258.",
+   "× 10: 2,580."
+  ],
+  "answer": "43 × 60 = 2,580",
+  "keep": [[{"k": "col", "op": "×", "rows": ["43", "6"], "ans": "258"}, {"k": "eq", "rows": ["43 × 6 = 258"]}], [{"k": "pv", "cols": "Th H T O", "rows": [["43 × 6", "258"], ["× 10", "2,580"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "43 × 60 = {b:2,580}", 36]]}]]
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "pre-0": {
+  "goal": "We find: the days in 1 week.",
+  "steps": [
+   "Say the days of the week, Sunday to Saturday.",
+   "Count them: Sunday 1, Monday 2 ... Saturday 7.",
+   "So 1 week = 7 days."
+  ],
+  "why": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday and Saturday are 7 days.",
+  "say": [
+   "Say the days of the week.",
+   "Count them.",
+   "1 week is 7 days."
+  ],
+  "answer": "1 week = 7 days."
+ },
+ "ido-0": {
+  "goal": "We find: the hours in 1 day.",
+  "steps": [
+   "Point to midnight on the day line.",
+   "Count the a.m. hours to 12 noon: 12.",
+   "Count the p.m. hours to midnight: 12.",
+   "Add: 12 + 12 = 24.",
+   "So there are 24 hours in 1 day."
+  ],
+  "why": "The hour hand goes round 2 times: 12 a.m. hours and 12 p.m. hours.",
+  "say": [
+   "12 a.m. hours.",
+   "12 p.m. hours.",
+   "12 + 12 = 24 hours."
+  ],
+  "answer": "There are 24 hours in 1 day."
+ },
+ "ido-1": {
+  "goal": "We find: the hours in 2 days.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Draw 2 bars of 24.",
+   "Add: 24 + 24 = 48.",
+   "So there are 48 hours in 2 days."
+  ],
+  "why": "Each day is 24 hours, so 2 days is 24 + 24.",
+  "say": [
+   "Each day is 24 hours.",
+   "24 + 24 = 48.",
+   "2 days is 48 hours."
+  ],
+  "answer": "There are 48 hours in 2 days."
+ },
+ "ido-2": {
+  "goal": "We find: the days in 48 hours.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Draw a bar of 48. Cut off 24 at a time.",
+   "Count in 24s: 24, 48. That is 2 groups.",
+   "So 48 hours = 2 days."
+  ],
+  "why": "2 groups of 24 hours make 48: 24 + 24 = 48.",
+  "say": [
+   "24 hours is 1 day.",
+   "Count in 24s: 24, 48.",
+   "48 hours is 2 days."
+  ],
+  "answer": "48 hours = 2 days."
+ },
+ "wedo-0": {
+  "goal": "We find: the hours in 3 days.",
+  "steps": [
+   "1 day is 24 hours.",
+   "2 days is 48 hours.",
+   "Add 24 more for day 3: 48 + 24 = 72.",
+   "So there are 72 hours in 3 days."
+  ],
+  "why": "Each day adds 24 hours: 24, 48, 72.",
+  "say": [
+   "Each day adds 24 hours.",
+   "48 + 24 = 72.",
+   "3 days is 72 hours."
+  ],
+  "answer": "There are 72 hours in 3 days."
+ },
+ "wedo-1": {
+  "goal": "We find: the order of the times of day.",
+  "steps": [
+   "A day starts in the morning: 1.",
+   "Midday is the middle of the day: 2.",
+   "Afternoon comes after midday: 3.",
+   "Evening comes last: 4.",
+   "So morning 1, midday 2, afternoon 3, evening 4."
+  ],
+  "why": "The sun goes up in the morning, is high at midday, and goes down in the evening.",
+  "say": [
+   "Morning, midday,",
+   "afternoon, evening."
+  ],
+  "answer": "Morning 1, midday 2, afternoon 3, evening 4."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1 day 12 hours?",
+  "steps": [
+   "1 day is 24 hours.",
+   "12 hours is only half a day.",
+   "The day has 12 more hours: 12 + 12 = 24.",
+   "So circle False. 1 day is 24 hours."
+  ],
+  "why": "The hour hand goes round 2 times in a day: 12 + 12 = 24.",
+  "say": [
+   "1 day is 24 hours.",
+   "12 hours is half a day.",
+   "It is false."
+  ],
+  "answer": "False. 1 day is 24 hours.",
+  "keep": [{"k": "gk", "p": [["bar", [["1 day", [[24, "24 hours", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["1 day", [[12, "12 hours", "r"], [12, "12 hours", "e"]]]], {"top": "24 hours"}]]}, {"k": "gk", "p": [["bar", [["1 day", [[12, "12 hours", "r"], [12, "12 hours", "e"]]]], {"top": "24 hours"}], ["eq", "12 + 12 = 24", 34]]}, {"k": "gk", "p": [["bar", [["1 day", [[12, "12 hours", "r"], [12, "12 hours", "e"]]]], {"top": "24 hours"}], ["opt", ["True", ["False", "now"]]]]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Omar right that it is night?",
+  "steps": [
+   "11 o’clock comes 2 times a day.",
+   "It can be 11 a.m., in the morning.",
+   "It can be 11 p.m., at night.",
+   "The words do not say a.m. or p.m.",
+   "So circle We cannot tell."
+  ],
+  "why": "11 o’clock is 11 a.m. or 11 p.m., and we do not know which.",
+  "say": [
+   "11 o’clock comes 2 times a day.",
+   "11 a.m. or 11 p.m.",
+   "We cannot tell."
+  ],
+  "answer": "We cannot tell.",
+  "pic": {
+   "fp": "150tlrh",
+   "make": [
+    ["Set a clock to 11 o’clock. Say it is morning. This is 11 a.m.", {"k": "gk", "p": [["clk", 11, 0, {"lab": "11 a.m., morning"}]]}],
+    ["Turn the hour hand all the way round. 12 hours go by.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning", "a": [0, 59.9]}], ["t", "+ 12 hours", "o", 26]]]}],
+    ["The clock shows 11 o’clock again. Now it is night. Do the 2 clocks look the same?", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning"}], ["clk", 11, 0, {"lab": "11 p.m., night"}]]]}]
+   ],
+   "see": [
+    ["Look at the clock. Huda gets home at 11 o’clock.", {"k": "own"}],
+    ["Find 11 in the morning on the day line. This is 11 a.m.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [], "pts": [[0, "midnight", "n"], [11, "11 a.m.", "o"]], "jumps": []}]],
+    ["Find 11 at night on the day line. This is 11 p.m. The clock looks the same.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [], "pts": [[0, "midnight", "n"], [11, "11 a.m.", "o"], [23, "11 p.m.", "p"]], "jumps": [[11, 23, "12 hours"]]}]],
+    ["So ask: does the story say a.m. or p.m.? Circle one.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Omar is right", "Omar is wrong", "We cannot tell"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the hours in 1 day.",
+  "steps": [
+   "The hour hand goes round 2 times in 1 day.",
+   "Each time round is 12 hours. Add 12 + 12.",
+   "So 1 day = 24 hours."
+  ],
+  "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
+  "say": [
+   "The hour hand goes round 2 times.",
+   "12 + 12 = 24.",
+   "1 day is 24 hours."
+  ],
+  "answer": "1 day = 24 hours.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "a.m.: 1 time"}], ["clk", 12, 0, {"a": [0, 60], "lab": "p.m.: 2 times"}]]]}, 0, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[0, 12, "12 hours", 1], [12, 24, "12 hours", 1]], "m": {"0": "r", "12": "k", "24": "b"}, "l": [0]}], ["eq", "12 + 12 = [24]", 36]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: the days in 72 hours.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Draw a bar of 72. Cut off 24 at a time.",
+   "Count in 24s: 24, 48, 72. That is 3 groups.",
+   "So 72 hours = 3 days."
+  ],
+  "why": "3 groups of 24 hours make 72: 24 + 24 + 24 = 72.",
+  "say": [
+   "24 hours is 1 day.",
+   "24, 48, 72.",
+   "72 hours is 3 days."
+  ],
+  "answer": "72 hours = 3 days."
+ },
+ "youdo-6": {
+  "goal": "We find: the hours at school, and how many more in 4 whole days.",
+  "steps": [
+   "School: add 6 four times. 6 + 6 + 6 + 6 = 24 hours.",
+   "4 whole days: 24 + 24 + 24 + 24 = 96 hours.",
+   "Find the difference: 96 − 24.",
+   "So Sara is at school 24 hours. 4 whole days have 72 more hours."
+  ],
+  "why": "4 days are 96 hours, and 96 − 24 = 72.",
+  "say": [
+   "School is 6 hours, 4 times.",
+   "That is 24 hours.",
+   "4 days is 96 hours.",
+   "96 − 24 = 72 more."
+  ],
+  "answer": "Sara is at school 24 hours. 4 whole days have 72 more hours.",
+  "keep": [{"k": "gk", "p": [["bar", [["school", [[6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"]]]], {"top": "24"}]]}, {"k": "gk", "p": [["bar", [["4 whole days", [[24, "24", "b"], [24, "24", "b"], [24, "24", "b"], [24, "24", "b"]]]], {"top": "96"}]]}, {"k": "gk", "p": [["bar", [["4 whole days", [[24, "24", "b"], [24, "24", "b"], [24, "24", "b"], [24, "24", "b"]]], ["school", [[24, "24", "r"], [72, "?", "e"]]]], {"top": "96"}], ["eq", "96 − 24 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["4 whole days", [[24, "24", "b"], [24, "24", "b"], [24, "24", "b"], [24, "24", "b"]]], ["school", [[24, "24", "r"], [72, "72", "e"]]]], {"top": "96"}]]}]
+ },
+ "exit-0": {
+  "goal": "We find: the hours in 1 day and the days in 1 week.",
+  "steps": [
+   "The hour hand goes round 2 times a day: 12 + 12 = 24.",
+   "Say the days, Sunday to Saturday, and count: 7.",
+   "So 1 day = 24 hours. 1 week = 7 days."
+  ],
+  "why": "A day is 2 turns of 12 hours, and a week is Sunday to Saturday.",
+  "say": [
+   "1 day is 24 hours.",
+   "1 week is 7 days."
+  ],
+  "answer": "1 day = 24 hours. 1 week = 7 days.",
+  "note": "Exit answer key is empty; 24 and 7 are from the guide.",
+  "keep": [[{"k": "clock", "times": ["12:00", "12:00"], "names": ["1 time: 12 hours", "2 times: 12 more"]}, {"k": "eq", "rows": ["12 + 12 = 24"]}], {"k": "tab", "head": ["1", "2", "3", "4", "5", "6", "7"], "rows": [["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]]}, [{"k": "bar", "rows": [{"lab": "1 day", "parts": [[12, "12 hours", "r"], [12, "12 hours", "b"]], "top": "24 hours"}]}, {"k": "tab", "head": ["1", "2", "3", "4", "5", "6", "7"], "rows": [["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]]}, {"k": "eq", "rows": ["1 day = 24 hours", "1 week = 7 days"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the hours in 4 days.",
+  "steps": [
+   "Add 24 for each day.",
+   "24, 48, 72 for 3 days.",
+   "Add 24 for day 4: 72 + 24 = 96.",
+   "So 4 days = 96 hours."
+  ],
+  "why": "4 groups of 24 hours: 24 + 24 + 24 + 24 = 96.",
+  "say": [
+   "Each day adds 24 hours.",
+   "72 + 24 = 96.",
+   "4 days is 96 hours."
+  ],
+  "answer": "4 days = 96 hours.",
+  "note": "Exit answer key is empty; 96 is from the guide.",
+  "keep": [[{"k": "line", "lo": 0, "hi": 96, "step": 24, "lab": [0, 24], "jumps": [[0, 24, "day 1"]]}, {"k": "eq", "rows": ["1 day = 24 hours"]}], {"k": "line", "lo": 0, "hi": 96, "step": 24, "lab": [0, 24, 48, 72], "jumps": [[0, 24, "day 1"], [24, 48, "day 2"], [48, 72, "day 3"]]}, [{"k": "line", "lo": 0, "hi": 96, "step": 24, "lab": [0, 24, 48, 72, 96], "jumps": [[0, 24, "day 1"], [24, 48, "day 2"], [48, 72, "day 3"], [72, 96, "day 4"]]}, {"k": "eq", "rows": ["72 + 24 = 96"]}], [{"k": "line", "lo": 0, "hi": 96, "step": 24, "lab": [0, 24, 48, 72, 96], "jumps": [[0, 24, "day 1"], [24, 48, "day 2"], [48, 72, "day 3"], [72, 96, "day 4"]]}, {"k": "eq", "rows": ["4 days = 96 hours"]}]]
+ },
+ "youdo-1": {
+  "goal": "We decide: the hours in 1 day.",
+  "steps": [
+   "1 day is 2 turns of the hour hand: 12 + 12.",
+   "a) 7 is the days in a week. b) 12 is 1 turn. No.",
+   "d) 60 is the minutes in an hour. No.",
+   "So circle c) 24."
+  ],
+  "why": "The hour hand goes round 2 times a day: 12 + 12 = 24.",
+  "say": [
+   "1 day is 2 turns.",
+   "12 + 12 = 24.",
+   "1 day is 24 hours."
+  ],
+  "answer": "1 day has c) 24 hours."
+ },
+ "youdo-2": {
+  "goal": "We find: the hours in 2 days.",
+  "steps": [
+   "1 day is 24 hours. Draw 2 bars of 24.",
+   "Add the ones: 4 + 4 = 8. Add the tens: 20 + 20 = 40.",
+   "Add 40 + 8.",
+   "So 2 days = 48 hours."
+  ],
+  "why": "Each day is 24 hours: 24 + 24 = 48.",
+  "say": [
+   "Each day is 24 hours.",
+   "24 + 24 = 48.",
+   "2 days is 48 hours."
+  ],
+  "answer": "2 days = 48 hours.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[20, "20", "r"], [4, "4", "b"]]], ["", [[20, "20", "r"], [4, "4", "b"]]]]], ["eq", "{b:4} + {b:4} = [8]", 32], ["eq", "{r:20} + {r:20} = [40]", 32]]}, {"k": "gk", "p": [["bar", [["", [[40, "40", "r"], [8, "8", "b"]]]], {"top": "?"}], ["eq", "{r:40} + {b:8} = [?]", 36]]}, {"k": "bar", "rows": [{"parts": [[24, "24", "g"], [24, "24", "g"]], "top": "48 hours"}]}]
+ },
+ "youdo-4": {
+  "goal": "We decide: <, > or = for 30 hours and 1 day.",
+  "steps": [
+   "Change 1 day to hours: 24 hours.",
+   "Compare 30 and 24.",
+   "30 is greater than 24.",
+   "So 30 hours > 1 day."
+  ],
+  "why": "1 day is 24 hours, and 30 is more than 24.",
+  "say": [
+   "1 day is 24 hours.",
+   "30 is greater than 24.",
+   "30 hours > 1 day."
+  ],
+  "answer": "30 hours > 1 day."
+ },
+ "youdo-5": {
+  "goal": "We decide: which facts are true.",
+  "steps": [
+   "1 day = 24 hours: true.",
+   "1 week = 7 days: true.",
+   "1 day = 60 hours: false. A day is 24 hours.",
+   "1 hour = 60 minutes: true.",
+   "So circle the 3 true facts: 24 hours, 7 days, 60 minutes."
+  ],
+  "why": "A day is 24 hours, not 60. The other 3 facts are right.",
+  "say": [
+   "1 day = 24 hours.",
+   "1 week = 7 days.",
+   "1 hour = 60 minutes."
+  ],
+  "answer": "1 day = 24 hours, 1 week = 7 days, 1 hour = 60 minutes."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 2 days 48 hours?",
+  "steps": [
+   "1 day is 24 hours.",
+   "2 days is 24 + 24.",
+   "2 tens + 2 tens = 4 tens. 4 ones + 4 ones = 8 ones.",
+   "So circle Yes. 1 day = 24 hours, and 24 + 24 = 48."
+  ],
+  "why": "Each day is 24 hours, and 2 of them make 48.",
+  "say": [
+   "Each day is 24 hours.",
+   "24 + 24 = 48.",
+   "Maha is right."
+  ],
+  "answer": "Yes. 1 day = 24 hours, and 24 + 24 = 48.",
+  "keep": [{"k": "gk", "p": [["bar", [["1 day", [[24, "24 hours", "r"]]]]]]}, 0, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "4"], ["2", "4"], ["4", "8"]], {"names": ["day 1", "day 2", "total"]}]]}, {"k": "gk", "p": [["bar", [["", [[24, "24 hours", "r"], [24, "24 hours", "b"]]]], {"top": "2 days = 48 hours"}], ["opt", [["Yes", "now"], "No"]]]}]
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:25."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:25."
+  ],
+  "answer": "The time is 4:25."
+ },
+ "pre-2": {
+  "goal": "We find: 24 + 24 = .",
+  "steps": [
+   "Write 24 and 24 in columns, ones under ones.",
+   "Ones: 4 + 4 = 8.",
+   "Tens: 2 + 2 = 4. That is 40.",
+   "So 24 + 24 = 48."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 + 4 = 8.",
+   "2 + 2 = 4 tens.",
+   "24 + 24 = 48."
+  ],
+  "answer": "24 + 24 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 63 + 28 = .",
+  "steps": [
+   "Write 63 over 28, ones under ones.",
+   "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten. 1 one left.",
+   "Tens: 6 + 2 + the exchanged 1 = 9.",
+   "So 63 + 28 = 91."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "3 + 8 = 11 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "6 + 2 + 1 = 9.",
+   "63 + 28 = 91."
+  ],
+  "answer": "63 + 28 = 91."
+ },
+ "pre-1": {
+  "goal": "We find: how many numbers are on a clock face.",
+  "steps": [
+   "Start at 1. Count each big number.",
+   "The last number at the top is 12.",
+   "So there are 12 numbers on a clock face."
+  ],
+  "why": "The clock goes from 1 to 12, then starts again.",
+  "say": [
+   "Count from 1 to 12.",
+   "A clock has 12 numbers."
+  ],
+  "answer": "There are 12 numbers on a clock face."
+ },
+ "warm-3": {
+  "goal": "We decide: is a door about 2 cm or 2 m tall?",
+  "steps": [
+   "2 cm is as wide as 2 fingers. That is too short.",
+   "2 m is about 2 big steps. That is taller than you.",
+   "So a door is about 2 m tall."
+  ],
+  "why": "We use meters for tall things.",
+  "say": [
+   "Centimeters are small.",
+   "Meters are long.",
+   "A door is about 2 meters."
+  ],
+  "answer": "A door is about 2 m tall."
+ }
+}

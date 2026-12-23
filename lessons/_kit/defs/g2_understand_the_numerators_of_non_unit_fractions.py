@@ -70,11 +70,11 @@ L = dict(
              work="", a="Any 2 of the 5 parts shaded in each shape."),
         dict(stars=2, wide=True, prompt="Circle all the non-unit fractions.", svg=cards2([(1, 7), (4, 7), (1, 2), (3, 10), (1, 9), (6, 9)], fs=38, write=False, ch=116),
              work="", a="4/7, 3/10 and 6/9"),
-        dict(stars=2, prompt="Complete.", svg="", work=LOTS(4, 5) + LOTS(3, 8), a="4 and 3"),
+        dict(stars=2, prompt="Complete.", svg="", work=col(LOTS(4, 5), LOTS(3, 8)), a="4 and 3"),
         dict(stars=3, prompt="Circle the fraction that is shaded.", svg=BAR(8, 3, w=300, h=130),
              work=choices(["3/5", "3/8", "5/8"]), a="3/8"),
-        dict(stars=3, prompt="Rosie says 3/5 is shaded. Explain Rosie's mistake.", svg=BAR(8, 3, w=300, h=130),
-             work=choices(["Rosie counted the parts not shaded.", "Rosie counted all the parts."]), a="Rosie counted the parts not shaded. The denominator is all 8 parts."),
+        dict(stars=3, prompt="Reem says 3/5 is shaded. Explain Reem's mistake.", svg=BAR(8, 3, w=300, h=130),
+             work=choices(["Reem counted the parts not shaded.", "Reem counted all the parts."]), a="Reem counted the parts not shaded. The denominator is all 8 parts."),
     ],
     exit=[
         dict(prompt="A shape has 7 equal parts. 5 parts are shaded. Write the fraction that is shaded.", svg=BAR(7, 5, w=300, h=120), work=FR(), a="5/7"),
@@ -103,7 +103,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count all the parts, count the shaded parts, write the fraction. Leave “groups of” and the ★★★ problems until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 of 7 shaded: 5/7. Shows: reads a non-unit fraction.</li><li>5/6 is 5 groups of 1/6. Shows: links the numerator to unit fractions.</li></ul>
-<h4>Show call</h4><p>A bar with 3 of 7 shaded. “Whitney says 3/7, Rosie says 3/4. Who is right?” (Whitney: 7 equal parts in all.)</p>""",
+<h4>Show call</h4><p>A bar with 3 of 7 shaded. “Wafa says 3/7, Reem says 3/4. Who is right?” (Wafa: 7 equal parts in all.)</p>""",
     "Sheet": sheet_guide("“There are ___ equal parts. ___ parts are shaded. The fraction is ___.” “It is a non-unit fraction because the numerator is more than 1.”",
                          "Fraction strips, paper circles, colored pencils, pattern blocks."),
 }
@@ -188,10 +188,10 @@ finish(L, {
              tell="“Check the bottom number: ALL the parts.”", ell="Frame: “The fraction is ___.”",
              tier2="Forced choice between 3/8 and 3/5 only.", watch="Circling 5/8. Response: “Count the SHADED parts.”",
              reveals="Knows which number counts which parts.", tools=T(8, 3)),
-        dict(intro="Explain Rosie's mistake.", point="The denominator is all 8 parts, not the 5 white parts.",
-             steps=["1. Count all the parts: 8.", "2. Count the white parts: 5.", "3. Circle what Rosie counted."],
-             tell="“Rosie used the white parts. Is that ALL the parts?”", ell="Frame: “Rosie counted ___.”",
-             tier2="Point to the white parts, then to all the parts.", watch="Agreeing with Rosie. Response: “How many parts make the whole bar?”",
+        dict(intro="Explain Reem's mistake.", point="The denominator is all 8 parts, not the 5 white parts.",
+             steps=["1. Count all the parts: 8.", "2. Count the white parts: 5.", "3. Circle what Reem counted."],
+             tell="“Reem used the white parts. Is that ALL the parts?”", ell="Frame: “Reem counted ___.”",
+             tier2="Point to the white parts, then to all the parts.", watch="Agreeing with Reem. Response: “How many parts make the whole bar?”",
              reveals="Explains why the denominator is the whole.", tools=T(8, 3)),
     ],
     "exit": [
@@ -235,7 +235,7 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Make each fraction with fraction strips.", "1 piece: unit. More than 1 piece: non-unit."], ["Cover the bottom numbers with a strip of paper.", "Circle each top number more than 1."], "“Non-unit: the top number is more than 1.”", [FB(7, 4), FB(10, 3), FB(9, 6)]),
     (["Take 4 fifth pieces, then 3 eighth pieces.", "Count the pieces: 4 lots, 3 lots."], ["Draw a bar in 5 parts. Shade 4.", "Draw a bar in 8 parts. Shade 3."], "“The top number tells how many lots.”", [FB(5, 4), FB(8, 3)]),
     (FOLD(8, 3), ["Draw the bar in 8 parts. Shade 3.", "Bottom: all 8. Top: shaded 3."], "“3 eighths: all 8 parts on the bottom.”", [FB(8, 3)]),
-    (FOLD(8, 3) + ["The white parts are 5: Rosie used them."], ["Draw the bar. Count all 8 parts.", "Rosie wrote 5 (the white parts) on the bottom."], "“The bottom number is all the parts: 8.”", [FB(8, 3)]),
+    (FOLD(8, 3) + ["The white parts are 5: Reem used them."], ["Draw the bar. Count all 8 parts.", "Reem wrote 5 (the white parts) on the bottom."], "“The bottom number is all the parts: 8.”", [FB(8, 3)]),
     (FOLD(7, 5), DRAW(7, 5), "“7 equal parts, 5 shaded: 5 sevenths.”", [FB(7, 5)]),
     (["Take 5 sixth pieces from a fraction set.", "Count them: 5 groups of 1 sixth."], ["Draw the bar in 6 parts. Shade 5.", "Write 1 sixth in each shaded part."], "“5 sixths is 5 groups of 1 sixth.”", [FB(6, 5)]),
 ]):
@@ -306,7 +306,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me the fractions.', frame='___, ___, ___.', correct_when='Says them (or points to them on the line): 4 sevenths, 3 tenths and 6 ninths', tool={'k': 'fractionbar', 'den': 7, 'shaded': 4}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says them (or points while the adult says them): 4 and 3', tool={'k': 'fractionbar', 'den': 5, 'shaded': 4}),
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['2 eighths', '3 eighths', '4 eighths'], answer='3 eighths', correct_when='Points to or taps 3 eighths: 3 eighths', tool={'k': 'fractionbar', 'den': 8, 'shaded': 3}),
-        dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): Rosie counted the parts not shaded. The denominator is all 8 parts.', tool={'k': 'fractionbar', 'den': 8, 'shaded': 3}),
+        dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): Reem counted the parts not shaded. The denominator is all 8 parts.', tool={'k': 'fractionbar', 'den': 8, 'shaded': 3}),
     ],
     "exit": [
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['4 sevenths', '5 sevenths', '6 sevenths'], answer='5 sevenths', correct_when='Points to or taps 5 sevenths: 5 sevenths', tool={'k': 'fractionbar', 'den': 7, 'shaded': 5}),

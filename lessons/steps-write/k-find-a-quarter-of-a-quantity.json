@@ -1,0 +1,468 @@
+{
+ "exit-0": {
+  "goal": "We find: a fourth of 16, shared into 4 equal groups.",
+  "steps": [
+   "Count all the counters: 16.",
+   "Share them into 4 equal groups, 1 at a time.",
+   "Count 1 group.",
+   "So a fourth of 16 is 4."
+  ],
+  "why": "16 shared into 4 equal groups is 4 in each, and 1 group is a fourth.",
+  "say": [
+   "16 shared into 4 equal groups.",
+   "4 in each group.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "A fourth of 16 is 4.",
+  "keep": [-1, -1, -1, -1]
+ },
+ "exit-1": {
+  "goal": "We find: how many in all when a fourth is 5.",
+  "steps": [
+   "A fourth is 1 of 4 equal groups.",
+   "Put 5 in each of the 4 groups.",
+   "Count them all: 5, 10, 15, 20.",
+   "So there are 20 in all."
+  ],
+  "why": "4 equal groups of 5 make 20, so 5 is a fourth of 20.",
+  "say": [
+   "5 is a fourth.",
+   "4 groups of 5 make the whole.",
+   "5, 10, 15, 20.",
+   "5 is a fourth of 20."
+  ],
+  "answer": "There are 20 in all."
+ },
+ "ido-0": {
+  "goal": "We find: a fourth of 12.",
+  "steps": [
+   "Count them all: 12.",
+   "Share them onto 4 plates, 1 at a time.",
+   "1 plate is a fourth (quarter).",
+   "Count 1 plate: 3.",
+   "So a fourth of 12 is 3."
+  ],
+  "why": "12 shared into 4 equal groups is 3 in each, and 1 group is a fourth.",
+  "say": [
+   "12 shared into 4 equal groups.",
+   "1 group is a fourth.",
+   "3 in each group.",
+   "A fourth of 12 is 3."
+  ],
+  "answer": "A fourth of 12 is 3."
+ },
+ "ido-1": {
+  "goal": "We find: a fourth of 8. We halve, then halve again.",
+  "steps": [
+   "Halve 8: share 8 into 2 equal groups.",
+   "Half of 8 is 4.",
+   "Halve again: share 4 into 2 equal groups.",
+   "Half of 4 is 2.",
+   "So a fourth of 8 is 2."
+  ],
+  "why": "Half of 8 is 4 and half of 4 is 2, so a fourth of 8 is 2.",
+  "say": [
+   "Halve, then halve again.",
+   "Half of 8 is 4.",
+   "Half of 4 is 2.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8 is 2."
+ },
+ "wedo-0": {
+  "goal": "We find: a fourth of 16.",
+  "steps": [
+   "Count them all: 16.",
+   "Look at the 4 plates. Each has the same.",
+   "1 plate is a fourth.",
+   "Count 1 plate: 4.",
+   "So a fourth of 16 is 4."
+  ],
+  "why": "16 on 4 equal plates is 4 on each plate, and 1 plate is a fourth.",
+  "say": [
+   "4 equal plates.",
+   "1 plate is a fourth.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "A fourth of 16 is 4."
+ },
+ "wedo-1": {
+  "goal": "We find: a fourth of 8, by sharing 8 counters onto the plates.",
+  "steps": [
+   "Count the counters: 8.",
+   "Draw 1 counter on each plate.",
+   "Go again until all 8 are drawn.",
+   "Count 1 plate: 2.",
+   "So 2 are on each plate: a fourth of 8 is 2."
+  ],
+  "why": "8 shared onto 4 plates is 2 on each plate, and 1 plate is a fourth.",
+  "say": [
+   "I share 1 at a time",
+   "onto 4 plates.",
+   "2 on each plate.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "There are 2 on each plate, so a fourth of 8 is 2."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Amal right that a fourth of 8 is 4?",
+  "steps": [
+   "Share 8 onto 4 equal plates.",
+   "A fourth is 1 plate.",
+   "4 is on 2 plates. 2 plates are half.",
+   "So circle False. A fourth of 8 is 2."
+  ],
+  "why": "A fourth is 1 of 4 equal groups. 2 of the 4 groups are half.",
+  "say": [
+   "A fourth is 1 plate.",
+   "4 is half of 8.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "Circle False. A fourth of 8 is 2, not 4.",
+  "pic": {
+   "fp": "stj1hx",
+   "make": [
+    ["Put out 4 paper plates. Take 8 counters.", [{"k": "own", "h": 150, "marks": [["fill", 26, 50, 84, 37, "w"], ["fill", 168, 50, 84, 37, "w"], ["fill", 310, 50, 84, 37, "w"], ["fill", 452, 50, 84, 37, "w"]]}, {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}]],
+    ["Put 1 on each plate. 4 are left.", [{"k": "own", "h": 150, "marks": [["fill", 70, 50, 42, 37, "w"], ["fill", 212, 50, 42, 37, "w"], ["fill", 354, 50, 42, 37, "w"], ["fill", 496, 50, 42, 37, "w"]]}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}]]}]],
+    ["Put 1 more on each plate. A fourth is 1 plate. Count it.", [{"k": "own", "marks": [["fill", 70, 50, 42, 37, "w"], ["fill", 212, 50, 42, 37, "w"], ["fill", 354, 50, 42, 37, "w"], ["fill", 496, 50, 42, 37, "w"], ["t", 94, 68, "?", "b", 30], ["t", 236, 68, "?", "b", 30], ["t", 378, 68, "?", "b", 30], ["t", 520, 68, "?", "b", 30]], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Read it two times. Look at the 8 on 4 plates.", {"k": "own"}],
+    ["A fourth is 1 of the 4 equal plates. Point to it.", {"k": "own", "crop": [-6, -6, 574, 148], "marks": [["path", "M4,68 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0 Z", "g"]]}],
+    ["Amal says 4. Point to 2 plates: that is 4.", {"k": "own", "crop": [-6, -6, 574, 148], "marks": [["path", "M1,1 h276 v134 h-276 Z", "r"]]}],
+    ["So is Amal right? Circle True or False.", [{"k": "own", "crop": [-6, -6, 574, 148], "h": 150, "marks": [["path", "M4,68 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0 Z", "g"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: a fourth of 20.",
+  "steps": [
+   "The whole bar is 20.",
+   "The bar has 4 equal parts.",
+   "Count 1 part: 5.",
+   "So a fourth of 20 is 5."
+  ],
+  "why": "20 in 4 equal parts is 5 in each part, and 1 part is a fourth.",
+  "say": [
+   "20 in 4 equal parts.",
+   "Each part is the same.",
+   "1 part is 5.",
+   "A fourth of 20 is 5."
+  ],
+  "answer": "A fourth of 20 is 5."
+ },
+ "youdo-0": {
+  "goal": "We find: a fourth of 4.",
+  "steps": [
+   "Count them all: 4.",
+   "Share them onto 4 plates, 1 at a time.",
+   "Count 1 plate: 1.",
+   "So a fourth of 4 is 1."
+  ],
+  "why": "4 shared onto 4 plates is 1 on each plate, and 1 plate is a fourth.",
+  "say": [
+   "1 on each plate.",
+   "1 plate is a fourth.",
+   "A fourth of 4 is 1."
+  ],
+  "answer": "A fourth of 4 is 1."
+ },
+ "youdo-1": {
+  "goal": "We find: how many are in each group.",
+  "steps": [
+   "Count the groups: 4 plates.",
+   "Look: the plates are all the same.",
+   "Count the dots on 1 plate.",
+   "So there are 2 in each group."
+  ],
+  "why": "The groups are equal. Each plate has the same number.",
+  "say": [
+   "4 equal plates.",
+   "Count 1 plate.",
+   "There are 2 in each group."
+  ],
+  "answer": "There are 2 in each group.",
+  "pic": {
+   "fp": "1x1tgsq",
+   "make": [
+    ["Put out 4 paper plates. Take 8 counters.", [{"k": "own", "h": 150, "marks": [["fill", 26, 50, 84, 37, "w"], ["fill", 168, 50, 84, 37, "w"], ["fill", 310, 50, 84, 37, "w"], ["fill", 452, 50, 84, 37, "w"]]}, {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}]],
+    ["Put 1 on each plate. 4 are left.", [{"k": "own", "h": 150, "marks": [["fill", 70, 50, 42, 37, "w"], ["fill", 212, 50, 42, 37, "w"], ["fill", 354, 50, 42, 37, "w"], ["fill", 496, 50, 42, 37, "w"]]}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}]]}]],
+    ["Put 1 more on each plate. Count 1 plate.", [{"k": "own", "marks": [["fill", 70, 50, 42, 37, "w"], ["fill", 212, 50, 42, 37, "w"], ["fill", 354, 50, 42, 37, "w"], ["fill", 496, 50, 42, 37, "w"], ["t", 94, 68, "?", "b", 30], ["t", 236, 68, "?", "b", 30], ["t", 378, 68, "?", "b", 30], ["t", 520, 68, "?", "b", 30]], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Look at the plates. Each plate is a group.", {"k": "own"}],
+    ["Count the plates: 1, 2, 3, 4.", {"k": "own", "crop": [0, 0, 562, 180], "marks": [["t", 68, 158, "1", "b", 32], ["t", 210, 158, "2", "b", 32], ["t", 352, 158, "3", "b", 32], ["t", 494, 158, "4", "b", 32]]}],
+    ["Point to 1 plate. Count the dots on it.", {"k": "own", "crop": [-6, -6, 574, 148], "marks": [["path", "M4,68 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0 Z", "y"]]}],
+    ["So write how many are in each group.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["There are ? in each group."], "size": 30}]]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "youdo-2": {
+  "goal": "We decide: are the 4 groups equal?",
+  "steps": [
+   "Count each plate: 1, 3, 1, 3.",
+   "Equal means the same in each.",
+   "1 and 3 are not the same.",
+   "So circle no. The groups are not equal."
+  ],
+  "why": "The plates have 1, 3, 1 and 3, and 1 and 3 are not the same.",
+  "say": [
+   "A fourth needs equal groups.",
+   "1, 3, 1, 3: not the same.",
+   "Are they equal? No."
+  ],
+  "answer": "No, the 4 groups are not equal.",
+  "pic": {
+   "fp": "tlzs0a",
+   "make": [
+    ["Put counters on 4 plates, like the picture.", {"k": "own"}],
+    ["Take the counters off. Make 4 rows.", {"k": "gk", "p": [["col", ["cu", [[1, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[1, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]]]}],
+    ["Look at the 4 rows. Are they the same?", [{"k": "gk", "p": [["col", ["cu", [[1, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[1, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]]]}, {"k": "cards", "items": ["the same", "not the same"]}]]
+   ],
+   "see": [
+    ["Look at the 4 plates.", {"k": "own"}],
+    ["Count plate 1 and plate 2.", {"k": "own", "crop": [0, 0, 562, 180], "marks": [["t", 68, 158, "1", "b", 34], ["t", 210, 158, "3", "b", 34]]}],
+    ["Count plate 3 and plate 4.", {"k": "own", "crop": [0, 0, 562, 180], "marks": [["t", 68, 158, "1", "b", 34], ["t", 210, 158, "3", "b", 34], ["t", 352, 158, "1", "b", 34], ["t", 494, 158, "3", "b", 34]]}],
+    ["So is it the same number each time? Circle.", [{"k": "own", "crop": [0, 0, 562, 180], "h": 160, "marks": [["t", 68, 158, "1", "b", 34], ["t", 210, 158, "3", "b", 34], ["t", 352, 158, "1", "b", 34], ["t", 494, 158, "3", "b", 34]]}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a fourth of 12, by sharing 12 counters onto the plates.",
+  "steps": [
+   "Count the counters: 12.",
+   "Draw 1 counter on each plate.",
+   "Go again until all 12 are drawn.",
+   "Count 1 plate: 3.",
+   "So 3 are on each plate: a fourth of 12 is 3."
+  ],
+  "why": "12 shared onto 4 plates is 3 on each plate, and 1 plate is a fourth.",
+  "say": [
+   "I share 1 at a time",
+   "onto 4 plates.",
+   "3 on each plate.",
+   "A fourth of 12 is 3."
+  ],
+  "answer": "There are 3 on each plate, so a fourth of 12 is 3."
+ },
+ "youdo-4": {
+  "goal": "We find: a fourth of 16.",
+  "steps": [
+   "The whole bar is 16.",
+   "The bar has 4 equal parts.",
+   "Count 1 part: 4.",
+   "So a fourth of 16 is 4."
+  ],
+  "why": "16 in 4 equal parts is 4 in each part, and 1 part is a fourth.",
+  "say": [
+   "16 in 4 equal parts.",
+   "Each part is the same.",
+   "1 part is 4.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "A fourth of 16 is 4."
+ },
+ "youdo-5": {
+  "goal": "We find: a fourth of the apples.",
+  "steps": [
+   "Count all the apples: 8.",
+   "Count the equal plates: 4.",
+   "A fourth is 1 of the 4 plates. Circle 1 plate.",
+   "So count its apples. A fourth of 8 is 2."
+  ],
+  "why": "The 4 plates are equal, and 1 of 4 equal plates is a fourth.",
+  "say": [
+   "4 equal plates.",
+   "1 plate is a fourth.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "Circle 1 plate of 2 apples. A fourth of 8 is 2.",
+  "pic": {
+   "fp": "180tijx",
+   "make": [
+    ["Put out 4 plates. Take 8 counters for the apples.", [{"k": "own", "h": 150, "marks": [["fill", 18, 34, 100, 66, "w"], ["fill", 160, 34, 100, 66, "w"], ["fill", 302, 34, 100, 66, "w"], ["fill", 444, 34, 100, 66, "w"]]}, {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}]],
+    ["Put 1 counter on each plate. 4 are left.", [{"k": "own", "h": 150, "marks": [["fill", 18, 34, 100, 66, "w"], ["fill", 160, 34, 100, 66, "w"], ["fill", 302, 34, 100, 66, "w"], ["fill", 444, 34, 100, 66, "w"], ["path", "M32,68 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z M35,68 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z M38,68 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z M41,68 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M43,68 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M45,68 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z", "r"], ["path", "M174,68 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z M177,68 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z M180,68 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z M183,68 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M185,68 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M187,68 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z", "r"], ["path", "M316,68 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z M319,68 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z M322,68 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z M325,68 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M327,68 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M329,68 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z", "r"], ["path", "M458,68 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z M461,68 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z M464,68 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z M467,68 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M469,68 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M471,68 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z", "r"]]}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}]]}]],
+    ["Put 1 more on each plate. Hold up 1 plate. Count.", [{"k": "own", "h": 150, "marks": [["fill", 18, 34, 100, 66, "w"], ["fill", 160, 34, 100, 66, "w"], ["fill", 302, 34, 100, 66, "w"], ["fill", 444, 34, 100, 66, "w"], ["path", "M32,68 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z M35,68 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z M38,68 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z M41,68 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M43,68 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M45,68 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z", "r"], ["path", "M174,68 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z M177,68 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z M180,68 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z M183,68 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M185,68 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M187,68 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z", "r"], ["path", "M316,68 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z M319,68 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z M322,68 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z M325,68 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M327,68 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M329,68 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z", "r"], ["path", "M458,68 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 Z M461,68 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z M464,68 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z M467,68 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z M469,68 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M471,68 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z", "r"], ["t", 90, 68, "?", "b", 30], ["t", 232, 68, "?", "b", 30], ["t", 374, 68, "?", "b", 30], ["t", 516, 68, "?", "b", 30]]}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Look at the 8 apples.", {"k": "own"}],
+    ["Count the plates: 1, 2, 3, 4.", {"k": "own", "crop": [0, 0, 562, 180], "marks": [["t", 68, 158, "1", "b", 32], ["t", 210, 158, "2", "b", 32], ["t", 352, 158, "3", "b", 32], ["t", 494, 158, "4", "b", 32]]}],
+    ["The plates are equal. A fourth is 1 of 4 equal plates.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"n": [4, 2, "1 plate", "g"], "shade": 1, "under": [[0, 0, "a fourth"]]}]}]],
+    ["So circle a fourth. Write how many apples.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["A fourth of 8 is ?"], "size": 32}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "crop": [0, 0, 562, 180], "marks": [["t", 68, 158, "1", "b", 32], ["t", 210, 158, "2", "b", 32], ["t", 352, 158, "3", "b", 32], ["t", 494, 158, "4", "b", 32]]},
+    [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"n": [4, 2, "1 plate", "g"], "shade": 1, "under": [[0, 0, "a fourth"]]}]}],
+    [{"k": "own", "h": 150, "crop": [-6, -6, 574, 148], "marks": [["path", "M2,68 a66,66 0 1,0 132,0 a66,66 0 1,0 -132,0", "r"]]}, {"k": "gk", "p": [["eq", "A fourth of 8 is {b:2}", 32]]}]
+   ]
+  },
+  "note": "Any 1 plate is right."
+ },
+ "youdo-6": {
+  "goal": "We find: how many in all when a fourth is 2.",
+  "steps": [
+   "A fourth is 1 of 4 equal groups.",
+   "Put 2 in each of the 4 groups.",
+   "Count them all: 2, 4, 6, 8.",
+   "So there are 8 in all."
+  ],
+  "why": "4 equal groups of 2 make 8, so 2 is a fourth of 8.",
+  "say": [
+   "1 group is 2.",
+   "4 equal groups make the whole.",
+   "2, 4, 6, 8.",
+   "2 is a fourth of 8."
+  ],
+  "answer": "There are 8 in all."
+ },
+ "youdo-7": {
+  "goal": "We find: half of 12 and a fourth of 12.",
+  "steps": [
+   "Share 12 into 2 equal groups. 1 group is half.",
+   "Share each half into 2 equal groups.",
+   "Now there are 4 equal groups. 1 group is a fourth.",
+   "So half of 12 is 6. A fourth of 12 is 3."
+  ],
+  "why": "Half, then half again, makes a fourth.",
+  "say": [
+   "Half of 12 is 6.",
+   "Half of 6 is 3.",
+   "A fourth of 12 is 3."
+  ],
+  "answer": "Half of 12 is 6. A fourth of 12 is 3.",
+  "pic": {
+   "fp": "torlii",
+   "make": [
+    ["Take 12 cubes. Make 2 equal rows.", {"k": "arr", "r": 2, "c": 6, "as": "cube"}],
+    ["Push the rows apart. 1 row is half.", {"k": "arr", "r": 2, "c": 6, "as": "cube", "rcuts": [1]}],
+    ["Break each row in half. Now there are 4 equal groups.", {"k": "arr", "r": 2, "c": 6, "as": "cube", "rcuts": [1], "cuts": [3]}]
+   ],
+   "see": [
+    ["Look at the 12 dots.", {"k": "own"}],
+    ["Draw a line across: 2 equal parts. Count 1 half.", {"k": "own", "crop": [-4, -4, 274, 98], "marks": [["line", 0, 45, 266, 45, "g"]]}],
+    ["Draw a line down: 4 equal parts. Count 1 fourth.", {"k": "own", "crop": [-4, -4, 274, 98], "marks": [["line", 0, 45, 266, 45, "g"], ["line", 133, 0, 133, 90, "p"]]}],
+    ["So write the 2 numbers.", [{"k": "own", "crop": [-4, -4, 274, 98], "h": 150, "marks": [["line", 0, 45, 266, 45, "g"], ["line", 133, 0, 133, 90, "p"]]}, {"k": "eq", "rows": ["Half of 12 is ?", "A fourth of 12 is ?"], "size": 30}]]
+   ]
+  },
+  "fill": ["6", "3"]
+ },
+ "warm-0": {
+  "goal": "We find: 5 − 1 = ?",
+  "steps": [
+   "Count the cubes: 5.",
+   "Take away 1.",
+   "Count the cubes left: 1, 2, 3, 4.",
+   "So 5 − 1 = 4."
+  ],
+  "why": "5 take away 1 leaves 4.",
+  "say": [
+   "5 take away 1.",
+   "Count the cubes left.",
+   "5 − 1 = 4."
+  ],
+  "answer": "5 − 1 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: 6 + 2 = ?",
+  "steps": [
+   "Count the stars: 6.",
+   "Keep counting the 2 more stars: 7, 8.",
+   "So 6 + 2 = 8."
+  ],
+  "why": "6 stars and 2 more make 8.",
+  "say": [
+   "6 and 2 more.",
+   "I count them all.",
+   "6 + 2 = 8."
+  ],
+  "answer": "6 + 2 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Share 8 into 2 equal parts. 4 in each part.",
+   "So half of 8 is 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4."
+ },
+ "pre-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9, 10, 11, 12.",
+   "So there are 12 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 12.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 12 counters."
+  ],
+  "answer": "There are 12 counters."
+ },
+ "warm-1": {
+  "goal": "We decide: which number is smaller, 12 or 8.",
+  "steps": [
+   "Line up 12 dots and 8 dots, one under the other.",
+   "Match each dot with a partner.",
+   "4 of the 12 dots have no partner.",
+   "Which row runs out first? Look at its number.",
+   "So 8 is the smaller number. Circle 8."
+  ],
+  "why": "The row that runs out first has fewer dots, so 8 is less.",
+  "say": [
+   "Match each dot.",
+   "8 runs out first.",
+   "8 is smaller than 12."
+  ],
+  "answer": "8 is smaller than 12. Circle 8.",
+  "keep": [-1, {"k": "grid", "x": [0, 1400], "y": [-500, 0], "step": 100, "noax": true, "polys": [{"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-55, -28], [80, -28], [80, -123], [-55, -123]], "c": "r", "t": "12"}, {"p": [[-55, -288], [80, -288], [80, -382], [-55, -382]], "c": "b", "t": "8"}], "cir": [[170, -75, 36, "r"], [270, -75, 36, "r"], [370, -75, 36, "r"], [470, -75, 36, "r"], [570, -75, 36, "r"], [710, -75, 36, "r"], [810, -75, 36, "r"], [910, -75, 36, "r"], [1010, -75, 36, "r"], [1110, -75, 36, "r"], [1250, -75, 36, "r"], [1350, -75, 36, "r"], [170, -335, 36, "b"], [270, -335, 36, "b"], [370, -335, 36, "b"], [470, -335, 36, "b"], [570, -335, 36, "b"], [710, -335, 36, "b"], [810, -335, 36, "b"], [910, -335, 36, "b"]]}, {"k": "grid", "x": [0, 1400], "y": [-500, 0], "step": 100, "noax": true, "polys": [{"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[170, -112], [170, -298]], "c": "k"}, {"p": [[270, -112], [270, -298]], "c": "k"}, {"p": [[370, -112], [370, -298]], "c": "k"}, {"p": [[470, -112], [470, -298]], "c": "k"}, {"p": [[570, -112], [570, -298]], "c": "k"}, {"p": [[710, -112], [710, -298]], "c": "k"}, {"p": [[810, -112], [810, -298]], "c": "k"}, {"p": [[910, -112], [910, -298]], "c": "k"}, {"p": [[-55, -28], [80, -28], [80, -123], [-55, -123]], "c": "r", "t": "12"}, {"p": [[-55, -288], [80, -288], [80, -382], [-55, -382]], "c": "b", "t": "8"}], "cir": [[170, -75, 36, "r"], [270, -75, 36, "r"], [370, -75, 36, "r"], [470, -75, 36, "r"], [570, -75, 36, "r"], [710, -75, 36, "r"], [810, -75, 36, "r"], [910, -75, 36, "r"], [1010, -75, 36, "r"], [1110, -75, 36, "r"], [1250, -75, 36, "r"], [1350, -75, 36, "r"], [170, -335, 36, "b"], [270, -335, 36, "b"], [370, -335, 36, "b"], [470, -335, 36, "b"], [570, -335, 36, "b"], [710, -335, 36, "b"], [810, -335, 36, "b"], [910, -335, 36, "b"]]}, {"k": "grid", "x": [0, 1400], "y": [-500, 0], "step": 100, "noax": true, "polys": [{"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[1370, -22], [1391, -31], [1400, -52], [1400, -98], [1391, -119], [1370, -127], [990, -127], [969, -119], [960, -98], [960, -52], [969, -31], [990, -22]], "c": "y"}, {"p": [[170, -112], [170, -298]], "c": "k"}, {"p": [[270, -112], [270, -298]], "c": "k"}, {"p": [[370, -112], [370, -298]], "c": "k"}, {"p": [[470, -112], [470, -298]], "c": "k"}, {"p": [[570, -112], [570, -298]], "c": "k"}, {"p": [[710, -112], [710, -298]], "c": "k"}, {"p": [[810, -112], [810, -298]], "c": "k"}, {"p": [[910, -112], [910, -298]], "c": "k"}, {"p": [[-55, -28], [80, -28], [80, -123], [-55, -123]], "c": "r", "t": "12"}, {"p": [[-55, -288], [80, -288], [80, -382], [-55, -382]], "c": "b", "t": "8"}], "cir": [[170, -75, 36, "r"], [270, -75, 36, "r"], [370, -75, 36, "r"], [470, -75, 36, "r"], [570, -75, 36, "r"], [710, -75, 36, "r"], [810, -75, 36, "r"], [910, -75, 36, "r"], [1010, -75, 36, "r"], [1110, -75, 36, "r"], [1250, -75, 36, "r"], [1350, -75, 36, "r"], [170, -335, 36, "b"], [270, -335, 36, "b"], [370, -335, 36, "b"], [470, -335, 36, "b"], [570, -335, 36, "b"], [710, -335, 36, "b"], [810, -335, 36, "b"], [910, -335, 36, "b"]]}, {"k": "grid", "x": [0, 1400], "y": [-500, 0], "step": 100, "noax": true, "polys": [{"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[1370, -22], [1391, -31], [1400, -52], [1400, -98], [1391, -119], [1370, -127], [990, -127], [969, -119], [960, -98], [960, -52], [969, -31], [990, -22]], "c": "y"}, {"p": [[170, -112], [170, -298]], "c": "k"}, {"p": [[270, -112], [270, -298]], "c": "k"}, {"p": [[370, -112], [370, -298]], "c": "k"}, {"p": [[470, -112], [470, -298]], "c": "k"}, {"p": [[570, -112], [570, -298]], "c": "k"}, {"p": [[710, -112], [710, -298]], "c": "k"}, {"p": [[810, -112], [810, -298]], "c": "k"}, {"p": [[910, -112], [910, -298]], "c": "k"}, {"p": [[-55, -28], [80, -28], [80, -123], [-55, -123]], "c": "r", "t": "12"}, {"p": [[-55, -288], [80, -288], [80, -382], [-55, -382]], "c": "b", "t": "8"}], "cir": [[170, -75, 36, "r"], [270, -75, 36, "r"], [370, -75, 36, "r"], [470, -75, 36, "r"], [570, -75, 36, "r"], [710, -75, 36, "r"], [810, -75, 36, "r"], [910, -75, 36, "r"], [1010, -75, 36, "r"], [1110, -75, 36, "r"], [1250, -75, 36, "r"], [1350, -75, 36, "r"], [170, -335, 36, "b"], [270, -335, 36, "b"], [370, -335, 36, "b"], [470, -335, 36, "b"], [570, -335, 36, "b"], [710, -335, 36, "b"], [810, -335, 36, "b"], [910, -335, 36, "b"]]}, {"k": "grid", "x": [0, 1400], "y": [-500, 0], "step": 100, "noax": true, "polys": [{"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[-325, 265], [1725, 265], [1725, -2210], [-325, -2210]], "c": "w"}, {"p": [[1370, -22], [1391, -31], [1400, -52], [1400, -98], [1391, -119], [1370, -127], [990, -127], [969, -119], [960, -98], [960, -52], [969, -31], [990, -22]], "c": "y"}, {"p": [[170, -112], [170, -298]], "c": "k"}, {"p": [[270, -112], [270, -298]], "c": "k"}, {"p": [[370, -112], [370, -298]], "c": "k"}, {"p": [[470, -112], [470, -298]], "c": "k"}, {"p": [[570, -112], [570, -298]], "c": "k"}, {"p": [[710, -112], [710, -298]], "c": "k"}, {"p": [[810, -112], [810, -298]], "c": "k"}, {"p": [[910, -112], [910, -298]], "c": "k"}, {"p": [[-55, -28], [80, -28], [80, -123], [-55, -123]], "c": "r", "t": "12"}, {"p": [[65, -270], [86, -279], [95, -300], [95, -370], [86, -391], [65, -400], [-40, -400], [-61, -391], [-70, -370], [-70, -300], [-61, -279], [-40, -270]], "c": "y"}, {"p": [[-55, -288], [80, -288], [80, -382], [-55, -382]], "c": "b", "t": "8"}], "cir": [[170, -75, 36, "r"], [270, -75, 36, "r"], [370, -75, 36, "r"], [470, -75, 36, "r"], [570, -75, 36, "r"], [710, -75, 36, "r"], [810, -75, 36, "r"], [910, -75, 36, "r"], [1010, -75, 36, "r"], [1110, -75, 36, "r"], [1250, -75, 36, "r"], [1350, -75, 36, "r"], [170, -335, 36, "b"], [270, -335, 36, "b"], [370, -335, 36, "b"], [470, -335, 36, "b"], [570, -335, 36, "b"], [710, -335, 36, "b"], [810, -335, 36, "b"], [910, -335, 36, "b"]]}]
+ },
+ "warm-3": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 is 3 + 3.",
+   "Count 3 dots. Count on 3 more: 4, 5, 6.",
+   "So double 3 is 6."
+  ],
+  "why": "Double means the same number again: 3 and 3 more.",
+  "say": [
+   "Double 3 is 3 + 3.",
+   "3 and 3 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6."
+ },
+ "pre-0": {
+  "goal": "We decide: which shape shows a fourth?",
+  "steps": [
+   "A fourth is 1 of 4 equal parts.",
+   "A has 4 equal parts. B has 2 equal parts.",
+   "So circle A. 1 of its 4 equal parts is colored."
+  ],
+  "why": "A fourth is 1 of 4 equal parts.",
+  "say": [
+   "A fourth is 1 part",
+   "of 4 equal parts."
+  ],
+  "answer": "A shows a fourth.",
+  "pic": {
+   "fp": "1u51o76",
+   "see": [
+    ["Look at shape A and shape B.", {"k": "own"}],
+    ["Count the parts in each shape. Are they equal?", {"k": "own", "marks": [["t", 28, 24, "1", "r", 22], ["t", 68, 24, "2", "r", 22], ["t", 28, 64, "3", "r", 22], ["t", 68, 64, "4", "r", 22], ["t", 146, 44, "1", "r", 22], ["t", 186, 44, "2", "r", 22]]}],
+    ["So find 4 equal parts, 1 colored. Circle the letter.", {"k": "own"}]
+   ]
+  }
+ }
+}

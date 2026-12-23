@@ -1,0 +1,501 @@
+{
+ "pre-0": {
+  "goal": "We find: 200 more than 345.",
+  "steps": [
+   "200 is 2 hundreds.",
+   "Add the hundreds: 3 + 2 = 5.",
+   "The tens and ones stay.",
+   "So 200 more than 345 is 545."
+  ],
+  "why": "Only the hundreds change: 3 hundreds become 5 hundreds.",
+  "say": [
+   "Only the hundreds change.",
+   "345 + 200 = 545."
+  ],
+  "answer": "200 more than 345 is 545."
+ },
+ "warm-1": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-0": {
+  "goal": "We find: 74 rounded to the nearest 10.",
+  "steps": [
+   "74 is between 70 and 80.",
+   "Mark halfway: 75.",
+   "74 is before halfway.",
+   "74 is nearer 70 than 80.",
+   "So 74 rounds to 70."
+  ],
+  "why": "74 is before halfway, 75, so it is nearer 70.",
+  "say": [
+   "74 is between 70 and 80.",
+   "It is before halfway.",
+   "74 rounds to 70."
+  ],
+  "answer": "74 rounds to 70."
+ },
+ "warm-2": {
+  "goal": "We find: an estimate of 398 + 205.",
+  "steps": [
+   "398 is between 300 and 400, after 350. It rounds to 400.",
+   "205 is between 200 and 300, before 250. It rounds to 200.",
+   "400 + 200 = 600.",
+   "So 398 + 205 is about 400 + 200 = 600."
+  ],
+  "why": "398 rounds to 400 and 205 rounds to 200. 400 + 200 = 600.",
+  "say": [
+   "Round each number first.",
+   "400 + 200 = 600.",
+   "The estimate is 600."
+  ],
+  "answer": "398 + 205 is about 400 + 200 = 600."
+ },
+ "exit-0": {
+  "goal": "We find: how many books the school has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 425 and 238.",
+   "Draw a Put together bar. The parts are 425 and 238. The whole is the ? box.",
+   "Add the parts: 425 + 238.",
+   "Write 425 + 238 in columns. Start with the ones. Exchange when you need to.",
+   "So 425 + 238 = 663. The school has 663 books now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 663 − 238 = 425.",
+  "say": [
+   "The whole is missing.",
+   "425 + 238 = 663.",
+   "The school has 663 books now."
+  ],
+  "answer": "425 + 238 = 663. The school has 663 books.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["425 books", "238 more"], "q": "How many books does it have now?"}, {"k": "story", "nums": ["425 books", "238 more"], "q": "How many books does it have now?"}, {"k": "bar", "rows": [{"parts": [[425, "425", "b"], [238, "238", "o"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[425, "425", "b"], [238, "238", "o"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "425 + 238 = [?]", 36]]}], {"k": "col", "op": "+", "rows": ["425", "238"], "ans": "???", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[425, "425", "b"], [238, "238", "o"]], "top": "663"}]}, {"k": "gk", "p": [["eq", "425 + 238 = {b:663} books", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many children there are.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 268 and 245.",
+   "Draw a Put together bar. The parts are 268 and 245. The whole is the ? box.",
+   "Add the parts: 268 + 245.",
+   "Write 268 + 245 in columns. Start with the ones. Exchange when you need to.",
+   "So 268 + 245 = 513. There are 513 children."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 513 − 245 = 268.",
+  "say": [
+   "The whole is missing.",
+   "268 + 245 = 513.",
+   "There are 513 children."
+  ],
+  "answer": "268 + 245 = 513 children.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children there are.", "k", 26]}, {"k": "story", "nums": ["268", "245"], "q": "Find how many children there are."}, {"k": "bar", "rows": [{"parts": [[268, "268", "r"], [245, "245", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[268, "268", "r"], [245, "245", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["268 + 245 = ?"]}], {"k": "col", "op": "+", "rows": ["268", "245"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[268, "268", "r"], [245, "245", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["268 + 245 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 2, 6, 8, {}], ["b10", 0, 0, 0, {"a": [2, 4, 5]}]]}, {"k": "gk", "p": [["b10", 2, 6, 8, {"a": [2, 4, 5]}]]}, [{"k": "gk", "p": [["b10", 2, 6, 8, {"a": [2, 4, 5]}]]}, {"k": "eq", "rows": ["268 + 245 = ?"]}]]
+ },
+ "ido-1": {
+  "goal": "We find: how many bottles are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 520 and 185.",
+   "Draw a Take away bar. The whole is 520. 185 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 520 − 185.",
+   "Write 520 − 185 in columns. Start with the ones. Exchange when you need to.",
+   "So 520 − 185 = 335. 335 bottles are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 185 + 335 = 520.",
+  "say": [
+   "A part is missing.",
+   "520 − 185 = 335.",
+   "335 bottles are left."
+  ],
+  "answer": "520 − 185 = 335. 335 bottles are left.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many bottles are left.", "k", 26]}, {"k": "story", "nums": ["520", "185"], "q": "Find how many bottles are left."}, {"k": "bar", "rows": [{"parts": [[185, "185", "r"], [335, "?", "o", "d"]], "top": "520"}]}, [{"k": "bar", "rows": [{"parts": [[185, "185", "r"], [335, "?", "o", "d"]], "top": "520"}]}, {"k": "eq", "rows": ["520 − 185 = ?"]}], {"k": "col", "op": "−", "rows": ["520", "185"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[185, "185", "r"], [335, "?", "o", "d"]], "top": "520"}]}, {"k": "eq", "rows": ["520 − 185 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 5, 2, 0, {}]]}, {"k": "gk", "p": [["b10", 4, 11, 10, {"x": [1, 8, 5]}]]}, [{"k": "gk", "p": [["b10", 4, 11, 10, {"x": [1, 8, 5]}]]}, {"k": "eq", "rows": ["520 − 185 = ?"]}]]
+ },
+ "ido-2": {
+  "goal": "We find: how many more pages Amal reads than Sara.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 450 and 280.",
+   "Draw a Compare bar: 2 bars that start together. Amal: 450. Sara: 280. The extra piece of the long bar is the ? box.",
+   "Find the difference: 450 − 280.",
+   "Write 450 − 280 in columns. Start with the ones. Exchange when you need to.",
+   "So 450 − 280 = 170. Amal reads 170 more pages."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 280 + 170 = 450.",
+  "say": [
+   "I find the extra piece.",
+   "450 − 280 = 170.",
+   "Amal reads 170 more pages."
+  ],
+  "answer": "450 − 280 = 170. Amal reads 170 more pages.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many more pages Amal reads than Sara.", "k", 26]}, {"k": "story", "nums": ["450", "280"], "q": "Find how many more pages Amal reads than Sara."}, {"k": "bar", "rows": [{"lab": "Amal", "top": "450", "parts": [[280, "", "b"], [170, "?", "o", "d"]]}, {"lab": "Sara", "parts": [[280, "280", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Amal", "top": "450", "parts": [[280, "", "b"], [170, "?", "o", "d"]]}, {"lab": "Sara", "parts": [[280, "280", "r"]]}]}, {"k": "eq", "rows": ["450 − 280 = ?"]}], {"k": "col", "op": "−", "rows": ["450", "280"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Amal", "top": "450", "parts": [[280, "", "b"], [170, "?", "o", "d"]]}, {"lab": "Sara", "parts": [[280, "280", "r"]]}]}, {"k": "eq", "rows": ["450 − 280 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 4, 5, 0, {}], ["b10", 2, 8, 0, {}]]}, {"k": "gk", "p": [["b10", 2, 8, 0, {"a": [1, 7, 0]}]]}, [{"k": "gk", "p": [["b10", 2, 8, 0, {"a": [1, 7, 0]}]]}, {"k": "eq", "rows": ["280 + ? = 450"]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: how many books the library has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 376 and 158.",
+   "Draw a Put together bar. The parts are 376 and 158. The whole is the ? box.",
+   "Add the parts: 376 + 158.",
+   "Write 376 + 158 in columns. Start with the ones. Exchange when you need to.",
+   "So 376 + 158 = 534. The library has 534 books now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 534 − 158 = 376.",
+  "say": [
+   "The whole is missing.",
+   "376 + 158 = 534.",
+   "The library has 534 books now."
+  ],
+  "answer": "376 + 158 = 534. The library has 534 books.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books the library has now.", "k", 26]}, {"k": "story", "nums": ["376", "158"], "q": "Find how many books the library has now."}, {"k": "bar", "rows": [{"parts": [[376, "376", "r"], [158, "158", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[376, "376", "r"], [158, "158", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["376 + 158 = ?"]}], {"k": "col", "op": "+", "rows": ["376", "158"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[376, "376", "r"], [158, "158", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["376 + 158 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 7, 6, {}]]}, {"k": "gk", "p": [["b10", 3, 7, 6, {"a": [1, 5, 8]}]]}, [{"k": "gk", "p": [["b10", 3, 7, 6, {"a": [1, 5, 8]}]]}, {"k": "eq", "rows": ["376 + 158 = ?"]}]]
+ },
+ "wedo-1": {
+  "goal": "We find: how many chickens are white.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 800 and 345.",
+   "Draw a Take away bar. The whole is 800. One part is 345. The other part is the ? box.",
+   "Take the part from the whole: 800 − 345.",
+   "Write 800 − 345 in columns. Start with the ones. Exchange when you need to.",
+   "So 800 − 345 = 455. 455 chickens are white."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 345 + 455 = 800.",
+  "say": [
+   "A part is missing.",
+   "800 − 345 = 455.",
+   "455 chickens are white."
+  ],
+  "answer": "800 − 345 = 455. 455 chickens are white.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[345, "345", "r"], [455, "455", "w"]], "top": "800"}]}, {"k": "eq", "rows": ["800 − 345 = 455"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many chickens are white.", "k", 26]}, {"k": "story", "nums": ["800", "345"], "q": "Find how many chickens are white."}, {"k": "bar", "rows": [{"parts": [[345, "345", "r"], [455, "?", "o", "d"]], "top": "800"}]}, [{"k": "bar", "rows": [{"parts": [[345, "345", "r"], [455, "?", "o", "d"]], "top": "800"}]}, {"k": "eq", "rows": ["800 − 345 = ?"]}], {"k": "col", "op": "−", "rows": ["800", "345"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[345, "345", "r"], [455, "?", "o", "d"]], "top": "800"}]}, {"k": "eq", "rows": ["800 − 345 = ?"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: how many cars there are.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 135 and 242.",
+   "Draw a Put together bar. The parts are 135 and 242. The whole is the ? box.",
+   "Add the parts: 135 + 242.",
+   "Write 135 + 242 in columns. Start with the ones.",
+   "So 135 + 242 = 377. There are 377 cars."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 377 − 242 = 135.",
+  "say": [
+   "The whole is missing.",
+   "135 + 242 = 377.",
+   "There are 377 cars."
+  ],
+  "answer": "135 + 242 = 377. There are 377 cars.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[135, "135", "r"], [242, "242", "b"]], "top": "377"}]}, {"k": "eq", "rows": ["135 + 242 = 377"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are.", "k", 26]}, {"k": "story", "nums": ["135", "242"], "q": "Find how many cars there are."}, {"k": "bar", "rows": [{"parts": [[135, "135", "r"], [242, "242", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[135, "135", "r"], [242, "242", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["135 + 242 = ?"]}], {"k": "col", "op": "+", "rows": ["135", "242"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[135, "135", "r"], [242, "242", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["135 + 242 = ?"]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: how many seats are empty.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 690 and 250.",
+   "Draw a Take away bar. The whole is 690. One part is 250. The other part is the ? box.",
+   "Take the part from the whole: 690 − 250.",
+   "Write 690 − 250 in columns. Start with the ones.",
+   "So 690 − 250 = 440. 440 seats are empty."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 250 + 440 = 690.",
+  "say": [
+   "A part is missing.",
+   "690 − 250 = 440.",
+   "440 seats are empty."
+  ],
+  "answer": "690 − 250 = 440. 440 seats are empty.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[250, "250", "r"], [440, "440", "g"]], "top": "690"}]}, {"k": "eq", "rows": ["690 − 250 = 440"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many seats are empty.", "k", 26]}, {"k": "story", "nums": ["690", "250"], "q": "Find how many seats are empty."}, {"k": "bar", "rows": [{"parts": [[250, "250", "r"], [440, "?", "o", "d"]], "top": "690"}]}, [{"k": "bar", "rows": [{"parts": [[250, "250", "r"], [440, "?", "o", "d"]], "top": "690"}]}, {"k": "eq", "rows": ["690 − 250 = ?"]}], {"k": "col", "op": "−", "rows": ["690", "250"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[250, "250", "r"], [440, "?", "o", "d"]], "top": "690"}]}, {"k": "eq", "rows": ["690 − 250 = ?"]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: how many more stickers Huda has than Noor.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 560 and 340.",
+   "Draw a Compare bar: 2 bars that start together. Huda: 560. Noor: 340. The extra piece of the long bar is the ? box.",
+   "Find the difference: 560 − 340.",
+   "Write 560 − 340 in columns. Start with the ones.",
+   "So 560 − 340 = 220. Huda has 220 more stickers."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 340 + 220 = 560.",
+  "say": [
+   "I find the extra piece.",
+   "560 − 340 = 220.",
+   "Huda has 220 more stickers."
+  ],
+  "answer": "560 − 340 = 220. Huda has 220 more.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Huda", "top": "560", "parts": [[340, "", "b"], [220, "220", "g"]]}, {"lab": "Noor", "parts": [[340, "340", "r"]]}]}, {"k": "eq", "rows": ["560 − 340 = 220"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many more stickers Huda has than Noor.", "k", 26]}, {"k": "story", "nums": ["560", "340"], "q": "Find how many more stickers Huda has than Noor."}, {"k": "bar", "rows": [{"lab": "Huda", "top": "560", "parts": [[340, "", "b"], [220, "?", "o", "d"]]}, {"lab": "Noor", "parts": [[340, "340", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Huda", "top": "560", "parts": [[340, "", "b"], [220, "?", "o", "d"]]}, {"lab": "Noor", "parts": [[340, "340", "r"]]}]}, {"k": "eq", "rows": ["560 − 340 = ?"]}], {"k": "col", "op": "−", "rows": ["560", "340"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Huda", "top": "560", "parts": [[340, "", "b"], [220, "?", "o", "d"]]}, {"lab": "Noor", "parts": [[340, "340", "r"]]}]}, {"k": "eq", "rows": ["560 − 340 = ?"]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: how many seats are empty.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 304 and 178.",
+   "Draw a Take away bar. The whole is 304. One part is 178. The other part is the ? box.",
+   "Take the part from the whole: 304 − 178.",
+   "Write 304 − 178 in columns. Start with the ones. Exchange when you need to.",
+   "So 304 − 178 = 126. 126 seats are empty."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 178 + 126 = 304.",
+  "say": [
+   "A part is missing.",
+   "304 − 178 = 126.",
+   "126 seats are empty."
+  ],
+  "answer": "304 − 178 = 126. 126 seats are empty.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[178, "178", "r"], [126, "126", "g"]], "top": "304"}]}, {"k": "eq", "rows": ["304 − 178 = 126"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many seats are empty.", "k", 26]}, {"k": "story", "nums": ["304", "178"], "q": "Find how many seats are empty."}, {"k": "bar", "rows": [{"parts": [[178, "178", "r"], [126, "?", "o", "d"]], "top": "304"}]}, [{"k": "bar", "rows": [{"parts": [[178, "178", "r"], [126, "?", "o", "d"]], "top": "304"}]}, {"k": "eq", "rows": ["304 − 178 = ?"]}], {"k": "col", "op": "−", "rows": ["304", "178"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[178, "178", "r"], [126, "?", "o", "d"]], "top": "304"}]}, {"k": "eq", "rows": ["304 − 178 = ?"]}]]
+ },
+ "youdo-5": {
+  "goal": "We find: how many marbles Khalid has.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 386 and 147.",
+   "Draw a Compare bar. Ali’s bar is 386. Khalid’s bar is the same and 147 more. Khalid’s bar is the ? box.",
+   "Khalid has 147 more: 386 + 147.",
+   "Write 386 + 147 in columns. Start with the ones. Exchange when you need to.",
+   "So 386 + 147 = 533. Khalid has 533 marbles."
+  ],
+  "why": "The bar we find is the other bar and some more. The whole bar is missing. Check: 533 − 147 = 386.",
+  "say": [
+   "The whole is missing.",
+   "386 + 147 = 533.",
+   "Khalid has 533 marbles."
+  ],
+  "answer": "386 + 147 = 533. Khalid has 533 marbles.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "533"]]}]}, {"k": "eq", "rows": ["386 + 147 = 533"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khalid has.", "k", 26]}, {"k": "story", "nums": ["386", "147"], "q": "Find how many marbles Khalid has."}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["386 + 147 = ?"]}], {"k": "col", "op": "+", "rows": ["386", "147"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["386 + 147 = ?"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: how many pens are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 450, 128 and 135.",
+   "Draw a Take away bar. The whole is 450. 128 and 135 go away. The part that is left is the ? box.",
+   "Step 1: add the 2 parts that go away: 128 + 135 = 263.",
+   "Step 2: take 263 from 450.",
+   "So 450 − 263 = 187. 187 pens are left."
+  ],
+  "why": "The parts that go away make one part. We take it from the whole.",
+  "say": [
+   "Step 1: 128 + 135 = 263.",
+   "Step 2: 450 − 263 = 187.",
+   "187 pens are left."
+  ],
+  "answer": "128 + 135 = 263. 450 − 263 = 187 pens.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = 263"]}], [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − 263 = ?"]}], [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "187", "g"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − 263 = 187"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pens are left.", "k", 26]}, {"k": "story", "nums": ["450", "128", "135"], "q": "Find how many pens are left."}, {"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "col", "op": "+", "rows": ["128", "135"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = ?"]}], [{"k": "bar", "rows": [{"parts": [[263, "Step 1", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − _ = ?"]}], [{"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = ?", "450 − _ = ?"]}]]
+ },
+ "wedo-2": {
+  "goal": "We find: the difference between 625 cm and 390 cm.",
+  "steps": [
+   "Draw 2 bars from the same start: 625 cm and 390 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 390 to 400: 10.",
+   "Count up from 400 to 625: 225.",
+   "Add the jumps: 10 + 225.",
+   "So 625 cm − 390 cm = 235 cm."
+  ],
+  "why": "The difference is the gap between the 2 bars, so we count up.",
+  "say": [
+   "The difference is the gap.",
+   "390 to 400 is 10.",
+   "400 to 625 is 225.",
+   "625 − 390 = 235 cm."
+  ],
+  "answer": "625 − 390 = 235 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[625, "625 cm", "r"]], "lab": "red rope"}, {"parts": [[390, "390 cm", "b"]], "lab": "blue rope"}]}, 0, {"k": "open", "stops": ["390 cm", "400 cm", "625 cm"], "jumps": [[0, 1, "10"]]}, {"k": "open", "stops": ["390 cm", "400 cm", "625 cm"], "jumps": [[0, 1, "10"], [1, 2, "225"]]}, {"k": "open", "stops": ["390 cm", "400 cm", "625 cm"], "jumps": [[0, 1, "10"], [1, 2, "225"], [0, 2, "?", "b"]]}, {"k": "bar", "rows": [{"parts": [[625, "625 cm", "r"]], "lab": "red rope"}, {"parts": [[390, "390 cm", "b"], [235, "235 cm", "y"]], "lab": "blue rope"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[625, "625 cm", "r"]], "lab": "red rope"}, {"parts": [[390, "390 cm", "b"], [235, "?", "y", "d"]], "lab": "blue rope"}]}, {"k": "open", "stops": ["390 cm", "400 cm", "625 cm"], "jumps": [[0, 1, "?"], [1, 2, "?"]]}, {"k": "eq", "rows": ["625 cm − 390 cm = ? cm"]}],
+  "makePics": [{"k": "gk", "p": [["b10", 6, 2, 5, {"lab": "625"}], ["b10", 3, 9, 0, {"lab": "390"}]]}, {"k": "gk", "p": [["b10", 3, 9, 0, {"a": [2, 3, 5]}]]}, {"k": "gk", "p": [["b10", 2, 3, 5, {"lab": "?"}]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: 837 − 659 = .",
+  "steps": [
+   "Write 837 over 659, ones under ones.",
+   "Ones: 7 is less than 9. Exchange 1 ten: 17 − 9 = 8.",
+   "Tens: 2 is less than 5. Exchange 1 hundred: 12 − 5 = 7.",
+   "Hundreds: 7 − 6 = 1.",
+   "So 837 − 659 = 178."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "837 − 659 = 178."
+  ],
+  "answer": "837 − 659 = 178."
+ },
+ "warm-3": {
+  "goal": "We find: the rule and the output for 4.",
+  "steps": [
+   "2 goes in, 8 comes out. 3 goes in, 12 comes out.",
+   "Adding the same number does not fit both pairs. Try ×: 2 times what makes 8?",
+   "Use the rule on 4.",
+   "So the rule is multiply by 4: 2 × 4 = 8. 4 × 4 = 16."
+  ],
+  "why": "A rule makes the same change for every pair.",
+  "say": [
+   "Check both pairs.",
+   "Try ×.",
+   "The rule is multiply by 4."
+  ],
+  "answer": "The rule is multiply by 4. The missing output is 16."
+ },
+ "exit-1": {
+  "goal": "We find: how many children are at the show.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 760 and 385.",
+   "Draw a Take away bar. The whole is 760. One part is 385. The other part is the ? box.",
+   "Take the part from the whole: 760 − 385.",
+   "Write 760 − 385 in columns. Start with the ones. Exchange when you need to.",
+   "So 760 − 385 = 375. 375 people are children."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 385 + 375 = 760.",
+  "say": [
+   "A part is missing.",
+   "760 − 385 = 375.",
+   "375 people are children."
+  ],
+  "answer": "760 − 385 = 375 children.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1, -1, {"k": "gk", "p": [["bar", [["", [[385, "385 adults", "b"], [375, "375 children", "y"]]]], {"top": "760 people"}], ["eq", "760 − 385 = {b:375}", 38]]}]
+ },
+ "pre-1": {
+  "goal": "We find: 600 − 250 = ?",
+  "steps": [
+   "250 is 200 and 50.",
+   "600 − 200 = 400.",
+   "So 400 − 50 = 350. 250 less than 600 is 350."
+  ],
+  "why": "350 + 250 = 600.",
+  "say": [
+   "600 − 200 = 400.",
+   "400 − 50 = 350."
+  ],
+  "answer": "250 less than 600 is 350.",
+  "keep": [{"k": "gk", "p": [["pw", "250", ["200", "50"]]]}, 0, {"k": "gk", "p": [["nl", 300, 600, 50, {"j": [[600, 400, "−200", 0], [400, 350, "−50", 1]], "l": [300, 500], "m": {"600": "r", "400": "k", "350": "b"}}], ["eq", "400 − 50 = {b:350}"]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The parts are 30 and 40.",
+   "The parts make the whole. Add the parts.",
+   "So 30 + 40 = 70. The whole is 70."
+  ],
+  "why": "Part and part make the whole.",
+  "say": [
+   "The parts are 30 and 40.",
+   "I add the parts.",
+   "The whole is 70."
+  ],
+  "answer": "The whole is 70.",
+  "pic": {
+   "fp": "mtfvjk",
+   "see": [
+    ["Look at the bar model. It has 2 parts: 30 and 40.", {"k": "own"}],
+    ["The ? is over both parts. Is it a part or the whole?", {"k": "own", "marks": [["ring", 83, 8, 24, 25]]}],
+    ["It is the whole. We put the 2 parts together. 30 is 3 tens. 40 is 4 tens.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 4, 0, {"lab": "40"}]]]}]],
+    ["So put the tens together. Write the whole.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 4, 0, {"lab": "40"}]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: does Omar's answer make sense?",
+  "steps": [
+   "412 is about 400.",
+   "297 is about 300.",
+   "400 + 300 = 700.",
+   "The real whole must be near 700. Look at 609.",
+   "So 609 does not make sense. 412 + 297 = 709."
+  ],
+  "why": "Round first. The real answer must be near the round answer.",
+  "say": [
+   "About 400 and about 300.",
+   "That is about 700.",
+   "609 does not make sense."
+  ],
+  "answer": "About 700. 609 does not make sense. 412 + 297 = 709.",
+  "pic": {
+   "fp": "119oxw9",
+   "make": [
+    ["Make 412 with blocks. Is it nearer to 4 flats or 5 flats?", {"k": "gk", "p": [["b10", 4, 1, 2, {"lab": "412"}]]}],
+    ["It is nearer to 4 flats. 412 is about 400.", {"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "about 400"}]]}],
+    ["Make 297 with blocks. Is it nearer to 2 flats or 3 flats?", {"k": "gk", "p": [["b10", 2, 9, 7, {"lab": "297"}]]}],
+    ["It is nearer to 3 flats. 297 is about 300.", {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "about 300"}]]}],
+    ["Put the 4 flats and the 3 flats together. About how much is it? Is it near 609?", [{"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "about 400"}]]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "about 300"}]]}]]
+   ],
+   "see": [
+    ["Look at the bar model. The parts are 412 and 297. Omar says the whole is 609.", {"k": "own"}],
+    ["Round 412 to the nearest 100. Is it nearer to 400 or 500?", [{"k": "own", "marks": [["path", "M10 54 h186 v62 h-186 Z", "r"]], "h": 150}, {"k": "line", "lo": 400, "hi": 500, "step": 10, "lab": [400, 450, 500], "half": 450, "pts": [[412, "412", "r"]]}]],
+    ["412 is nearer to 400. Now round 297. Is it nearer to 200 or 300?", [{"k": "own", "marks": [["path", "M196 54 h134 v62 h-134 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 250, 300], "half": 250, "pts": [[297, "297", "r"]]}]],
+    ["297 is nearer to 300. Now add the 2 round numbers. 400 + 300 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[400, "about 400", "b"], [300, "about 300", "o"]], "top": "about ?"}]}]],
+    ["So write about how much it is. Is 609 near it? Circle your answer.", [{"k": "line", "lo": 400, "hi": 800, "step": 100, "pts": [[609, "Omar: 609", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M10 54 h186 v62 h-186 Z", "r"]], "h": 150}, {"k": "line", "lo": 400, "hi": 500, "step": 10, "lab": [400, 450, 500], "half": 450, "pts": [[412, "412", "r"]]}],
+    [{"k": "own", "marks": [["path", "M196 54 h134 v62 h-134 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 250, 300], "half": 250, "pts": [[297, "297", "r"]]}],
+    [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[400, "about 400", "b"], [300, "about 300", "o"]], "top": "about ?"}]}],
+    [{"k": "line", "lo": 400, "hi": 800, "step": 100, "pts": [[609, "Omar: 609", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}],
+    [{"k": "line", "lo": 400, "hi": 800, "step": 100, "pts": [[609, "Omar: 609", "r"], [709, "real: 709", "b"]], "ring": [700]}, {"k": "cards", "items": ["makes sense", "does not make sense"], "now": [1]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: does Huda's answer make sense?",
+  "steps": [
+   "703 is about 700.",
+   "348 is about 350.",
+   "700 − 350 = 350.",
+   "The real answer must be near 350. Look at 455.",
+   "So 455 does not make sense. 703 − 348 = 355."
+  ],
+  "why": "Round first. The real answer must be near the round answer.",
+  "say": [
+   "700 take away 350.",
+   "That is about 350.",
+   "455 does not make sense."
+  ],
+  "answer": "About 350. 455 does not make sense. 703 − 348 = 355.",
+  "pic": {
+   "fp": "1j1msz9",
+   "make": [
+    ["Make 703 with blocks. Look at the 3 ones. Round to the nearest 10.", {"k": "gk", "p": [["b10", 7, 0, 3, {"lab": "703"}]]}],
+    ["3 ones is less than half a rod. 703 is about 700.", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "about 700"}]]}],
+    ["Make 348 with blocks. Look at the 8 ones. Round to the nearest 10.", {"k": "gk", "p": [["b10", 3, 4, 8, {"lab": "348"}]]}],
+    ["8 ones is nearly a rod. 348 is about 350.", {"k": "gk", "p": [["b10", 3, 5, 0, {"lab": "about 350"}]]}],
+    ["Take 3 flats and 5 rods away from 7 flats. About how much is left? Is it near 455?", [{"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "about 700"}]]}, {"k": "cards", "items": [["350", "take away"], ["455", "Huda says"]]}]]
+   ],
+   "see": [
+    ["Look at the bar model. The whole is 703. One part is 348. Huda says the other part is 455.", {"k": "own"}],
+    ["Round 703 to the nearest 10. Is it nearer to 700 or 710?", [{"k": "own", "marks": [["ring", 134, 6, 72, 28]], "h": 150}, {"k": "line", "lo": 700, "hi": 710, "step": 1, "lab": [700, 705, 710], "half": 705, "pts": [[703, "703", "r"]]}]],
+    ["703 is nearer to 700. Now round 348. Is it nearer to 340 or 350?", [{"k": "own", "marks": [["path", "M10 54 h158 v62 h-158 Z", "r"]], "h": 150}, {"k": "line", "lo": 340, "hi": 350, "step": 1, "lab": [340, 345, 350], "half": 345, "pts": [[348, "348", "r"]]}]],
+    ["348 is nearer to 350. Now subtract the round numbers. 700 − 350 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[350, "about 350", "b"], [350, "about ?", "w"]], "top": "about 700"}]}]],
+    ["So write about how much it is. Is 455 near it? Circle your answer.", [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 134, 6, 72, 28]], "h": 150}, {"k": "line", "lo": 700, "hi": 710, "step": 1, "lab": [700, 705, 710], "half": 705, "pts": [[703, "703", "r"]]}],
+    [{"k": "own", "marks": [["path", "M10 54 h158 v62 h-158 Z", "r"]], "h": 150}, {"k": "line", "lo": 340, "hi": 350, "step": 1, "lab": [340, 345, 350], "half": 345, "pts": [[348, "348", "r"]]}],
+    [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[350, "about 350", "b"], [350, "about ?", "w"]], "top": "about 700"}]}],
+    [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}],
+    [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"], [355, "real: 355", "b"]], "ring": [350]}, {"k": "cards", "items": ["makes sense", "does not make sense"], "now": [1]}]
+   ]
+  }
+ }
+}

@@ -1,0 +1,557 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: the missing numerator in 1/5 = ?/20.",
+  "steps": [
+   "Look at the denominators: 5 × 4 = 20.",
+   "Do the same to the numerator: 1 × 4 = 4.",
+   "So 1/5 = 4/20."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "5 × 4 = 20.",
+   "1 × 4 = 4."
+  ],
+  "answer": "1/5 = 4/20. The missing numerator is 4."
+ },
+ "warm-1": {
+  "goal": "We find: the missing numerator in 1/4 = ?/12.",
+  "steps": [
+   "Look at the denominators: 4 × 3 = 12.",
+   "Do the same to the numerator: 1 × 3 = 3.",
+   "So 1/4 = 3/12."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "4 × 3 = 12.",
+   "1 × 3 = 3."
+  ],
+  "answer": "1/4 = 3/12. The missing numerator is 3."
+ },
+ "warm-3": {
+  "goal": "We find: 904 − 518 = .",
+  "steps": [
+   "Write 904 over 518, ones under ones.",
+   "Ones: 4 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 8 hundreds, 9 tens, 14 ones.",
+   "Ones: 14 − 8 = 6. Tens: 9 − 1 = 8.",
+   "Hundreds: 8 − 5 = 3.",
+   "So 904 − 518 = 386."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "904 − 518 = 386."
+  ],
+  "answer": "904 − 518 = 386."
+ },
+ "exit-0": {
+  "goal": "We find: the order of 4/5, 1/2, 2/5 and 7/10, smallest first.",
+  "steps": [
+   "Draw 4 bars the same length, in 5, 2, 5 and 10 parts.",
+   "Make the denominators the same: 10.",
+   "4/5 = 8/10, 1/2 = 5/10, 2/5 = 4/10.",
+   "Order the tenths: 4, 5, 7, 8.",
+   "So the order is 2/5, 1/2, 7/10, 4/5."
+  ],
+  "why": "When all the parts are tenths, the order of the numerators is the order of the fractions.",
+  "say": [
+   "Make them all tenths.",
+   "Order the numerators.",
+   "2/5, 1/2, 7/10, 4/5."
+  ],
+  "answer": "Ascending order: 2/5, 1/2, 7/10, 4/5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[4, 5, "4/5"], [1, 2, "1/2"], [2, 5, "2/5"], [7, 10, "7/10"]]}, {"k": "frac", "items": [[4, 5, "4/5", "b", 2], [1, 2, "1/2", "b", 5], [2, 5, "2/5", "b", 2], [7, 10, "7/10"]]}, {"k": "frac", "items": [[8, 10, "4/5 = 8/10"], [5, 10, "1/2 = 5/10"], [4, 10, "2/5 = 4/10"], [7, 10, "7/10"]]}, {"k": "frac", "items": [[4, 10, "4/10"], [5, 10, "5/10"], [7, 10, "7/10"], [8, 10, "8/10"]]}, [{"k": "frac", "items": [[4, 10, "2/5"], [5, 10, "1/2"], [7, 10, "7/10"], [8, 10, "4/5"]], "h": 200}, {"k": "eq", "rows": ["2/5 < 1/2 < 7/10 < 4/5"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the order of 1/4, 2/6, 10/12 and 5/24, greatest first.",
+  "steps": [
+   "Make the denominators the same: 24.",
+   "1/4 = 6/24 and 2/6 = 8/24.",
+   "10/12 = 20/24. 5/24 stays 5/24.",
+   "Order the twenty-fourths, greatest first: 20, 8, 6, 5.",
+   "So the order is 10/12, 2/6, 1/4, 5/24."
+  ],
+  "why": "When all the parts are the same size, the order of the numerators is the order of the fractions.",
+  "say": [
+   "Make them all twenty-fourths.",
+   "Greatest first.",
+   "10/12, 2/6, 1/4, 5/24."
+  ],
+  "answer": "Descending order: 10/12, 2/6, 1/4, 5/24."
+ },
+ "ido-1": {
+  "goal": "We find: the order of 5/9, 5/7 and 5/12, greatest first.",
+  "steps": [
+   "Draw 3 bars the same length, in 9, 7 and 12 parts.",
+   "Shade 5 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Sevenths are biggest, then ninths, then twelfths.",
+   "So the order is 5/7, 5/9, 5/12."
+  ],
+  "why": "All have 5 parts, so the fraction with the biggest parts is the greatest.",
+  "say": [
+   "Same numerator.",
+   "More parts means smaller parts.",
+   "5/7, 5/9, 5/12."
+  ],
+  "answer": "Greatest first: 5/7, 5/9, 5/12."
+ },
+ "ido-2": {
+  "goal": "We find: the order of 3/10, 1/5 and 3/4, smallest first.",
+  "steps": [
+   "Make the denominators the same: 20.",
+   "3/10 = 6/20.",
+   "1/5 = 4/20.",
+   "3/4 = 15/20.",
+   "Order the twentieths: 4, 6, 15.",
+   "So the order is 1/5, 3/10, 3/4."
+  ],
+  "why": "When all the parts are twentieths, the order of the numerators is the order of the fractions.",
+  "say": [
+   "Make them all twentieths.",
+   "Order the numerators.",
+   "1/5, 3/10, 3/4."
+  ],
+  "answer": "Smallest first: 1/5, 3/10, 3/4 (4/20, 6/20, 15/20)."
+ },
+ "pre-0": {
+  "goal": "We decide: which is greater, 3/12 or 9/12.",
+  "steps": [
+   "Draw 2 bars the same length, each in 12 equal parts.",
+   "Shade 3 parts and 9 parts.",
+   "The parts are the same size (twelfths).",
+   "Compare the shaded parts: 9 is more than 3.",
+   "So 9/12 is greater. Circle 9/12."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Both are twelfths.",
+   "More parts is greater.",
+   "9/12 is greater than 3/12."
+  ],
+  "answer": "9/12 (circle 9/12)."
+ },
+ "wedo-1": {
+  "goal": "We find: the order of 3/5, 3/10 and 3/8, greatest first.",
+  "steps": [
+   "Draw 3 bars the same length, in 5, 10 and 8 parts.",
+   "Shade 3 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fifths are biggest, then eighths, then tenths.",
+   "So the order is 3/5, 3/8, 3/10."
+  ],
+  "why": "All have 3 parts, so the fraction with the biggest parts is the greatest.",
+  "say": [
+   "Same numerator.",
+   "More parts means smaller parts.",
+   "3/5, 3/8, 3/10."
+  ],
+  "answer": "Greatest first: 3/5, 3/8, 3/10."
+ },
+ "wedo-2": {
+  "goal": "We find: the order of 7/12, 5/6 and 3/4, greatest first.",
+  "steps": [
+   "Make the denominators the same: 12.",
+   "Split each sixth into 2. 5/6 = 10/12.",
+   "Split each fourth into 3. 3/4 = 9/12.",
+   "Order the twelfths, greatest first: 10, 9, 7.",
+   "So the order is 5/6, 3/4, 7/12."
+  ],
+  "why": "When all the parts are twelfths, the order of the numerators is the order of the fractions.",
+  "say": [
+   "Make them all twelfths.",
+   "Greatest first.",
+   "5/6, 3/4, 7/12."
+  ],
+  "answer": "Greatest first: 5/6, 3/4, 7/12."
+ },
+ "youdo-2": {
+  "goal": "We find: the order of the ninths, smallest first.",
+  "steps": [
+   "Draw 4 bars the same length, each in 9 equal parts.",
+   "Shade 4, 1, 7 and 2 parts.",
+   "All the parts are ninths: the same size.",
+   "Order the numerators: 1, 2, 4, 7.",
+   "So the order is 1/9, 2/9, 4/9, 7/9."
+  ],
+  "why": "All are ninths, so the order of the numerators is the order of the fractions.",
+  "say": [
+   "Same-size parts.",
+   "Order the numerators.",
+   "1/9, 2/9, 4/9, 7/9."
+  ],
+  "answer": "Ascending order: 1/9, 2/9, 4/9, 7/9."
+ },
+ "youdo-3": {
+  "goal": "We find: the order of the fractions, greatest first.",
+  "steps": [
+   "Draw 4 bars the same length, in 7, 5, 9 and 11 parts.",
+   "Shade 4 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fifths are biggest, then sevenths, ninths, elevenths.",
+   "So the order is 4/5, 4/7, 4/9, 4/11."
+  ],
+  "why": "All have 4 parts, so the fraction with the biggest parts is the greatest.",
+  "say": [
+   "Same numerator.",
+   "More parts means smaller parts.",
+   "4/5, 4/7, 4/9, 4/11."
+  ],
+  "answer": "Descending order: 4/5, 4/7, 4/9, 4/11."
+ },
+ "warm-2": {
+  "goal": "We find: the change from QR 20 for QR 13.",
+  "steps": [
+   "Count up from QR 13 to QR 20.",
+   "Count on: 14, 15, 16, 17, 18, 19, 20.",
+   "So the jump is QR 7. The change is QR 7."
+  ],
+  "why": "Change is the gap from the price up to the money paid.",
+  "say": [
+   "Start at QR 13.",
+   "Count up to QR 20.",
+   "The change is QR 7."
+  ],
+  "answer": "QR 7",
+  "keep": [{"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": "ends"}, {"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": 1, "jumps": [[13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"]]}, {"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": 1, "jumps": [[13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"], [13, 20, "QR 7", "b"]]}]
+ },
+ "pre-2": {
+  "goal": "We decide: what comes first in ascending order?",
+  "steps": [
+   "Ascending means going up, like stairs.",
+   "When you climb up, you start low.",
+   "1, 5, 9 is ascending order. Look at the first number: 1.",
+   "So ascending order starts with the smallest."
+  ],
+  "why": "The numbers get bigger and bigger in ascending order.",
+  "say": [
+   "Ascending goes up.",
+   "Start with the smallest."
+  ],
+  "answer": "Ascending order starts with the smallest.",
+  "pic": {
+   "fp": "ugnfyb",
+   "see": [
+    ["Ascending means going up, like climbing stairs. Draw stairs that go up: 1, 5, 9.", {"k": "chart", "as": "bar", "cats": ["1", "5", "9"], "vals": [1, 5, 9], "max": 10, "step": 1, "xl": "number card"}],
+    ["Where do you start to climb? Look at the first stair.", {"k": "chart", "as": "bar", "cats": ["1", "5", "9"], "vals": [1, 5, 9], "max": 10, "step": 1, "xl": "number card", "hl": [0]}],
+    ["So look at the first number. Circle the word: smallest or greatest.", [{"k": "cards", "items": ["1", "5", "9"], "now": [0]}, {"k": "cards", "items": ["smallest", "greatest"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the order of the 4 fractions, smallest first.",
+  "steps": [
+   "The denominators are the same: 9. All the parts are the same size.",
+   "Compare the numerators: 5, 1, 8 and 3.",
+   "1 part is the smallest. 8 parts is the greatest.",
+   "So smallest first: 1/9, 3/9, 5/9, 8/9."
+  ],
+  "why": "The parts are the same size, so more parts is a greater fraction.",
+  "say": [
+   "The denominators are the same.",
+   "Compare the numerators.",
+   "Fewer parts is smaller."
+  ],
+  "answer": "Smallest first: 1/9, 3/9, 5/9, 8/9.",
+  "pic": {
+   "fp": "1ypnvis",
+   "make": [
+    ["Take a ninths strip. Color 5 of the 9 parts.", {"k": "frac", "items": [[5, 9, "5/9"]]}],
+    ["Take 3 more ninths strips. Color 1 part, 8 parts and 3 parts.", {"k": "frac", "items": [[5, 9, "5/9"], [1, 9, "1/9"], [8, 9, "8/9"], [3, 9, "3/9"]]}],
+    ["All the parts are the same size. Which strip has the shortest color?", {"+": 1}],
+    ["1/9 has the shortest color. Put it on top. Then put the next longer strip under it.", {"+": 1, "ring": [1]}],
+    ["Do it again until all 4 strips are in order.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1 and the empty boxes.", {"k": "own", "marks": []}],
+    ["Count the equal parts on the line. How many are there?", {"k": "own", "marks": [], "crop": [0, -12, 538, 160]}],
+    ["There are 9 equal parts. 1 part is 1/9. Jump 5 parts. Where do you land?", {"k": "own", "marks": [["path", "M28.0,48 Q54.7,14 81.3,48 Q108.0,14 134.7,48 Q161.3,14 188.0,48 Q214.7,14 241.3,48 Q268.0,14 294.7,48", "r"], ["t", 294.66499999999996, 92, "?", "r", 26]], "crop": [0, -12, 538, 160]}],
+    ["We land on 5/9. Now jump 1 part from 0. Where do you land?", {"k": "own", "marks": [["dot", 294.66499999999996, 48, "r"], ["t", 294.66499999999996, 92, "5/9", "r", 24], ["path", "M28.0,48 Q54.7,14 81.3,48", "g"], ["t", 81.333, 92, "?", "g", 26]], "crop": [0, -12, 538, 160]}],
+    ["We land on 1/9. It is on the left of 5/9. Which one is smaller?", {"k": "own", "marks": [["dot", 294.66499999999996, 48, "r"], ["t", 294.66499999999996, 92, "5/9", "r", 24], ["dot", 81.333, 48, "g"], ["t", 81.333, 92, "1/9", "g", 24]], "crop": [0, -12, 538, 160]}],
+    ["1/9 is smaller. Now mark 8/9 and 3/9 the same way.", {"k": "own", "marks": [["dot", 294.66499999999996, 48, "r"], ["t", 294.66499999999996, 92, "5/9", "r", 24], ["dot", 81.333, 48, "r"], ["t", 81.333, 92, "1/9", "r", 24]], "crop": [0, -12, 538, 160]}],
+    ["So read your 4 marks from left to right. Write them in the boxes.", {"k": "own", "marks": [["dot", 294.66499999999996, 48, "r"], ["dot", 81.333, 48, "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M28.0,48 Q54.7,14 81.3,48 Q108.0,14 134.7,48 Q161.3,14 188.0,48 Q214.7,14 241.3,48 Q268.0,14 294.7,48", "r"], ["t", 294.66499999999996, 92, "?", "r", 26]], "crop": [0, -12, 538, 160]},
+    {"k": "own", "marks": [["path", "M28.0,48 Q54.7,14 81.3,48 Q108.0,14 134.7,48 Q161.3,14 188.0,48 Q214.7,14 241.3,48 Q268.0,14 294.7,48", "r"], ["t", 294.66499999999996, 92, "?", "r", 26]], "crop": [0, -12, 538, 160]},
+    {"k": "own", "marks": [["dot", 294.66499999999996, 48, "r"], ["t", 294.66499999999996, 92, "5/9", "r", 24], ["path", "M28.0,48 Q54.7,14 81.3,48", "g"], ["t", 81.333, 92, "?", "g", 26]], "crop": [0, -12, 538, 160]},
+    [{"k": "own", "marks": [["dot", 81.333, 48, "r"], ["t", 81.333, 92, "1/9", "r", 32], ["dot", 187.999, 48, "r"], ["t", 187.999, 92, "3/9", "r", 32], ["dot", 294.66499999999996, 48, "r"], ["t", 294.66499999999996, 92, "5/9", "r", 32], ["dot", 454.664, 48, "r"], ["t", 454.664, 92, "8/9", "r", 32]], "crop": [0, -12, 538, 160]}, {"k": "own", "marks": [["t", 627.4, 77, "1", "b", 44], ["t", 627.4, 133, "9", "b", 44], ["t", 740.4, 77, "3", "b", 44], ["t", 740.4, 133, "9", "b", 44], ["t", 853.4, 77, "5", "b", 44], ["t", 853.4, 133, "9", "b", 44], ["t", 966.4, 77, "8", "b", 44], ["t", 966.4, 133, "9", "b", 44]], "crop": [584, 0, 426, 168], "h": 230}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: 2/8, 7/8 and 5/8 in ascending order.",
+  "steps": [
+   "Ascending means smallest first.",
+   "The denominators are the same: 8. All the parts are the same size.",
+   "Compare the numerators: 2, 7 and 5.",
+   "So 2/8 < 5/8 < 7/8. Write 2/8, 5/8, 7/8."
+  ],
+  "why": "The parts are the same size, so more parts is a greater fraction. Further left is smaller.",
+  "say": [
+   "Ascending: smallest first.",
+   "The denominators are the same.",
+   "Read from left to right."
+  ],
+  "answer": "In ascending order: 2/8, 5/8, 7/8.",
+  "pic": {
+   "fp": "6tkyb6",
+   "make": [
+    ["Take an eighths strip. Color 2 of the 8 parts.", {"k": "frac", "items": [[2, 8, "2/8"]]}],
+    ["Take 2 more eighths strips. Color 7 parts and 5 parts.", {"k": "frac", "items": [[2, 8, "2/8"], [7, 8, "7/8"], [5, 8, "5/8"]]}],
+    ["All the parts are the same size. Which strip has the shortest color?", {"+": 1}],
+    ["Put the shortest on top. Then put the others in order under it.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the line. It is cut into 8 equal parts from 0 to 1.", {"k": "own", "marks": []}],
+    ["Find 2/8. Jump 2 parts from 0. Where do you land?", {"k": "own", "marks": [["path", "M28,30 Q60.5,-4 93.0,30 Q125.5,-4 158.0,30", "r"]], "crop": [0, -14, 578, 150]}],
+    ["We land on 2/8. Mark it.", {"k": "own", "marks": [["dot", 158, 30, "r"], ["ring", 136, 8, 44, 122]], "crop": [0, -14, 578, 150]}],
+    ["Now jump 7 parts from 0. Mark that fraction.", {"k": "own", "marks": [["dot", 158, 30, "r"], ["ring", 136, 8, 44, 122], ["path", "M28,30 Q60.5,-4 93.0,30 Q125.5,-4 158.0,30 Q190.5,-4 223.0,30 Q255.5,-4 288.0,30 Q320.5,-4 353.0,30 Q385.5,-4 418.0,30 Q450.5,-4 483.0,30", "g"]], "crop": [0, -14, 578, 150]}],
+    ["We land on 7/8. Now find 5/8 the same way.", {"k": "own", "marks": [["dot", 158, 30, "r"], ["ring", 136, 8, 44, 122], ["dot", 483, 30, "r"], ["ring", 461, 8, 44, 122]], "crop": [0, -14, 578, 150]}],
+    ["So read your 3 fractions from left to right. Write them in the boxes.", {"k": "own", "marks": [["dot", 158, 30, "r"], ["ring", 136, 8, 44, 122], ["dot", 483, 30, "r"], ["ring", 461, 8, 44, 122]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["dot", 158, 30, "r"], ["ring", 136, 8, 44, 122], ["path", "M28,30 Q60.5,-4 93.0,30 Q125.5,-4 158.0,30 Q190.5,-4 223.0,30 Q255.5,-4 288.0,30 Q320.5,-4 353.0,30 Q385.5,-4 418.0,30 Q450.5,-4 483.0,30", "g"]], "crop": [0, -14, 578, 150]},
+    {"k": "own", "marks": [["dot", 158, 30, "r"], ["ring", 136, 8, 44, 122], ["dot", 483, 30, "r"], ["ring", 461, 8, 44, 122], ["dot", 353, 30, "r"], ["ring", 331, 8, 44, 122], ["t", 175.9, 220, "2", "b", 34], ["t", 175.9, 276, "8", "b", 34], ["t", 288.9, 220, "5", "b", 34], ["t", 288.9, 276, "8", "b", 34], ["t", 401.9, 220, "7", "b", 34], ["t", 401.9, 276, "8", "b", 34]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 3/8, 7/8 and 5/8 in ascending order.",
+  "steps": [
+   "Ascending means smallest first.",
+   "The denominators are the same: 8. All the parts are the same size.",
+   "Compare the numerators: 3, 7 and 5.",
+   "So 3/8 < 5/8 < 7/8. Write 3/8, 5/8, 7/8."
+  ],
+  "why": "The parts are the same size, so more parts is a greater fraction. Further left is smaller.",
+  "say": [
+   "Ascending: smallest first.",
+   "The denominators are the same.",
+   "Read from left to right."
+  ],
+  "answer": "In ascending order: 3/8, 5/8, 7/8.",
+  "pic": {
+   "fp": "npd8gi",
+   "make": [
+    ["Take an eighths strip. Color 3 of the 8 parts.", {"k": "frac", "items": [[3, 8, "3/8"]]}],
+    ["Take 2 more eighths strips. Color 7 parts and 5 parts.", {"k": "frac", "items": [[3, 8, "3/8"], [7, 8, "7/8"], [5, 8, "5/8"]]}],
+    ["All the parts are the same size. Which strip has the shortest color?", {"+": 1}],
+    ["Put the shortest on top. Then put the others in order under it.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the line. It is cut into 8 equal parts from 0 to 1.", {"k": "own", "marks": []}],
+    ["Find 3/8. Jump 3 parts from 0. Where do you land?", {"k": "own", "marks": [["path", "M28,30 Q60.5,-4 93.0,30 Q125.5,-4 158.0,30 Q190.5,-4 223.0,30", "r"]], "crop": [0, -14, 578, 150]}],
+    ["We land on 3/8. Circle it.", {"k": "own", "marks": [["dot", 223, 30, "r"], ["ring", 201, 8, 44, 122]], "crop": [0, -14, 578, 150]}],
+    ["Now jump 7 parts from 0. Circle that fraction.", {"k": "own", "marks": [["dot", 223, 30, "r"], ["ring", 201, 8, 44, 122], ["path", "M28,30 Q60.5,-4 93.0,30 Q125.5,-4 158.0,30 Q190.5,-4 223.0,30 Q255.5,-4 288.0,30 Q320.5,-4 353.0,30 Q385.5,-4 418.0,30 Q450.5,-4 483.0,30", "g"]], "crop": [0, -14, 578, 150]}],
+    ["We land on 7/8. Now find 5/8 the same way.", {"k": "own", "marks": [["dot", 223, 30, "r"], ["ring", 201, 8, 44, 122], ["dot", 483, 30, "r"], ["ring", 461, 8, 44, 122]], "crop": [0, -14, 578, 150]}],
+    ["So read your 3 fractions from left to right. Write them in the boxes.", {"k": "own", "marks": [["dot", 223, 30, "r"], ["ring", 201, 8, 44, 122], ["dot", 483, 30, "r"], ["ring", 461, 8, 44, 122]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["dot", 223, 30, "r"], ["ring", 201, 8, 44, 122], ["path", "M28,30 Q60.5,-4 93.0,30 Q125.5,-4 158.0,30 Q190.5,-4 223.0,30 Q255.5,-4 288.0,30 Q320.5,-4 353.0,30 Q385.5,-4 418.0,30 Q450.5,-4 483.0,30", "g"]], "crop": [0, -14, 578, 150]},
+    {"k": "own", "marks": [["dot", 223, 30, "r"], ["ring", 201, 8, 44, 122], ["dot", 483, 30, "r"], ["ring", 461, 8, 44, 122], ["dot", 353, 30, "r"], ["ring", 331, 8, 44, 122], ["t", 175.9, 220, "3", "b", 34], ["t", 175.9, 276, "8", "b", 34], ["t", 288.9, 220, "5", "b", 34], ["t", 288.9, 276, "8", "b", 34], ["t", 401.9, 220, "7", "b", 34], ["t", 401.9, 276, "8", "b", 34]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: Omar's mistake and the right order.",
+  "steps": [
+   "Omar ordered the denominators: 10, 5, 2.",
+   "Make tenths. 1/2 = 5/10.",
+   "2/5 = 4/10.",
+   "Compare 1/10, 4/10 and 5/10.",
+   "So greatest first: 1/2 > 2/5 > 1/10. Omar's mistake: Omar ordered by the denominators."
+  ],
+  "why": "A greater denominator means smaller parts. Make the same denominator first.",
+  "say": [
+   "Do not order by the denominators.",
+   "Make them all tenths.",
+   "Then compare the numerators."
+  ],
+  "answer": "Omar ordered by the denominators. The right order is 1/2 > 2/5 > 1/10.",
+  "pic": {
+   "fp": "1sxbhze",
+   "make": [
+    ["Take a tenths strip. Color 1 part.", {"k": "frac", "items": [[1, 10, "1/10", "o"]]}],
+    ["Take a fifths strip. Color 2 parts. Take a halves strip. Color 1 part.", {"k": "frac", "items": [[1, 10, "1/10", "o"], [2, 5, "2/5", "g"], [1, 2, "1/2", "p"]]}],
+    ["Start them all at the same line. Omar says 1/10 is the greatest. Look at its color.", {"k": "frac", "items": [[1, 10, "1/10", "o"], [2, 5, "2/5", "g"], [1, 2, "1/2", "p"]], "ring": [0]}],
+    ["Which strip has the longest color? Put it first. Then put the others in order.", {"k": "frac", "items": [[1, 10, "1/10", "o"], [2, 5, "2/5", "g"], [1, 2, "1/2", "p"]]}]
+   ],
+   "see": [
+    ["Look at Omar's order. Omar writes 1/10 first.", {"k": "own", "marks": []}],
+    ["Look only at Omar's denominators: 10, 5, 2. Did Omar order the fractions or only the denominators?", {"k": "own", "marks": [["ring", 31.799999999999997, 90, 54, 42], ["ring", 136.2, 90, 54, 42], ["ring", 238.7, 90, 54, 42]], "crop": [0, 0, 322, 190]}],
+    ["Omar ordered only the denominators. Compare the fractions. Make them all tenths. 1/2 = ?/10", [{"k": "own", "marks": [], "crop": [0, 0, 322, 190], "h": 120}, {"k": "frac", "items": [[1, 10, "1/10", "o"], [2, 5, "2/5", "g"], [1, 2, "1/2", "p", 5]]}]],
+    ["1/2 = 5/10. Now do 2/5. Cut each fifth into 2 parts. 2/5 = ?/10", [{"k": "own", "marks": [], "crop": [0, 0, 322, 190], "h": 120}, {"k": "frac", "items": [[1, 10, "1/10", "o"], [2, 5, "2/5", "g", 2], [5, 10, "5/10", "p"]]}]],
+    ["2/5 = 4/10. Now all 3 are tenths. Compare the numerators.", [{"k": "own", "marks": [], "crop": [0, 0, 322, 190], "h": 120}, {"k": "frac", "items": [[1, 10, "1/10", "o"], [4, 10, "4/10", "g"], [5, 10, "5/10", "p"]]}]],
+    ["So write the right order, greatest first. Say Omar's mistake.", [{"k": "own", "marks": []}, {"k": "frac", "items": [[1, 10, "1/10", "o"], [4, 10, "4/10", "g"], [5, 10, "5/10", "p"]]}]]
+   ]
+  },
+  "box": ["1", "2", "2", "5", "1", "10"]
+ },
+ "youdo-1": {
+  "goal": "We find: the order of 2/5, 2/3 and 2/7, smallest first.",
+  "steps": [
+   "Each fraction has 2 parts. The numerators are the same.",
+   "More equal parts in a bar means smaller parts.",
+   "Sevenths are the smallest parts. Thirds are the greatest parts.",
+   "So smallest first: 2/7, 2/5, 2/3."
+  ],
+  "why": "The numerators are the same, so the size of the parts decides.",
+  "say": [
+   "The numerators are the same.",
+   "Look at the size of the parts.",
+   "Sevenths are the smallest."
+  ],
+  "answer": "Smallest first: 2/7, 2/5, 2/3.",
+  "pic": {
+   "fp": "ocausl",
+   "make": [
+    ["Take a fifths strip. Color 2 parts.", {"k": "frac", "items": [[2, 5, "2/5"]]}],
+    ["Take a thirds strip and a sevenths strip. Color 2 parts of each.", {"k": "frac", "items": [[2, 5, "2/5"], [2, 3, "2/3"], [2, 7, "2/7"]]}],
+    ["Each strip has 2 colored parts. Which strip has the smallest parts?", {"+": 1}],
+    ["The sevenths are the smallest parts. Put that strip on top. Then put the others in order.", {"+": 1, "ring": [2]}]
+   ],
+   "see": [
+    ["Look at the 3 bars. They are the same length. The first has 5 parts.", {"k": "own", "marks": []}],
+    ["Shade 2 parts of the first bar. It shows 2/5.", {"k": "own", "marks": [["fill", 66, 24, 132, 44, "o"]], "crop": [0, 0, 402, 272]}],
+    ["Shade 2 parts of each other bar.", {"k": "own", "marks": [["fill", 66, 24, 132, 44, "o"], ["fill", 66, 114, 220, 44, "g"], ["fill", 66, 204, 94.28, 44, "p"]], "crop": [0, 0, 402, 272]}],
+    ["Compare the shaded parts. Which is the shortest?", {"k": "own", "marks": [["fill", 66, 24, 132, 44, "o"], ["fill", 66, 114, 220, 44, "g"], ["fill", 66, 204, 94.28, 44, "p"]], "crop": [0, 0, 402, 272]}],
+    ["2/7 is the shortest. Which is the next one?", {"k": "own", "marks": [["fill", 66, 24, 132, 44, "o"], ["fill", 66, 114, 220, 44, "g"], ["fill", 66, 204, 94.28, 44, "p"], ["ring", 62, 200, 102, 52]], "crop": [0, 0, 402, 272]}],
+    ["So write the 3 fractions in the boxes, smallest first.", {"k": "own", "marks": [["fill", 66, 24, 132, 44, "o"], ["fill", 66, 114, 220, 44, "g"], ["fill", 66, 204, 94.28, 44, "p"]]}]
+   ]
+  },
+  "box": ["2", "7", "2", "5", "2", "3"]
+ },
+ "youdo-6": {
+  "goal": "We find: 4 numerators that make ?/15 greater than 3/5 and less than 9/10.",
+  "steps": [
+   "3/5 = 9/15. The numerator must be more than 9.",
+   "Use thirtieths for the other end. 9/10 = 27/30.",
+   "13/15 = 26/30. It is less than 27/30. 13 works.",
+   "14/15 = 28/30. It is more than 27/30. 14 is too big.",
+   "So the numerators are 10, 11, 12 and 13. The fractions are 10/15, 11/15, 12/15 and 13/15."
+  ],
+  "why": "We make the same denominator to see which fractions are between the 2 ends.",
+  "say": [
+   "3/5 is 9 fifteenths.",
+   "Start after 9.",
+   "14 fifteenths is too big."
+  ],
+  "answer": "The 4 answers are 10/15, 11/15, 12/15 and 13/15.",
+  "pic": {
+   "fp": "r7z3m2",
+   "make": [
+    ["Take a fifths strip. Color 3 parts. Put a fifteenths strip under it.", {"k": "frac", "items": [[3, 5, "3/5", "o"], [0, 15, "?/15", "p"]]}],
+    ["Color fifteenths until they are as long as 3/5. How many do you color?", {"+": 1}],
+    ["You color 9 fifteenths. Put a tenths strip under them. Color 9 parts.", {"k": "frac", "items": [[3, 5, "3/5", "o"], [9, 15, "9/15", "p"], [9, 10, "9/10", "g"]]}],
+    ["Color 1 more fifteenth: 10/15. Is it longer than 3/5 and shorter than 9/10?", {"k": "frac", "items": [[3, 5, "3/5", "o"], [10, 15, "10/15", "p"], [9, 10, "9/10", "g"]]}],
+    ["Yes. Color 1 more part each time. Stop when it is longer than 9/10.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the empty box. The fraction is greater than 3/5 and less than 9/10.", {"k": "own", "marks": [["ring", 125, 3, 65, 110]]}],
+    ["Make 3/5 into fifteenths. Cut each fifth into 3 parts. 3/5 = ?/15", [{"k": "own", "marks": [], "crop": [0, 0, 319, 122], "h": 130}, {"k": "frac", "items": [[3, 5, "3/5", "o", 3]]}]],
+    ["3/5 = 9/15. The missing numerator must be more than 9.", [{"k": "own", "marks": [], "crop": [0, 0, 319, 122], "h": 130}, {"k": "frac", "items": [[3, 5, "3/5", "o", 3], [9, 15, "9/15", "p"]]}]],
+    ["Try 10/15. Is it between 3/5 and 9/10?", [{"k": "own", "marks": [], "crop": [0, 0, 319, 122], "h": 130}, {"k": "frac", "items": [[3, 5, "3/5", "o"], [10, 15, "10/15", "p"], [9, 10, "9/10", "g"]]}]],
+    ["Yes. 10 works. Try 14/15. Is it less than 9/10?", [{"k": "own", "marks": [], "crop": [0, 0, 319, 122], "h": 130}, {"k": "frac", "items": [[3, 5, "3/5", "o"], [14, 15, "14/15", "p"], [9, 10, "9/10", "g"]]}]],
+    ["No. 14/15 is longer than 9/10. The numerator must be less than 14.", [{"k": "own", "marks": [], "crop": [0, 0, 319, 122], "h": 130}, {"k": "frac", "items": [[3, 5, "3/5", "o"], [14, 15, "14/15", "p"], [9, 10, "9/10", "g"]]}]],
+    ["So write 10 and the other 3 numerators in the boxes.", {"k": "own", "marks": [["t", 34.6, 153, "10", "r", 26]]}]
+   ]
+  },
+  "box": [null, "11", "12", "13"]
+ },
+ "youdo-7": {
+  "goal": "We find: denominators that make 4/? greater than 4/10 and less than 4/5.",
+  "steps": [
+   "All the numerators are 4. The size of the parts decides.",
+   "4/? is greater than 4/10. The denominator is less than 10.",
+   "4/? is less than 4/5. The denominator is more than 5.",
+   "So the denominator can be 6, 7, 8 or 9. The order is 4/9, 4/8, 4/7, 4/6."
+  ],
+  "why": "With the same numerator, a greater denominator makes a smaller fraction.",
+  "say": [
+   "The numerators are the same.",
+   "More parts means smaller parts.",
+   "Between 5 and 10."
+  ],
+  "answer": "The denominator can be 6, 7, 8 or 9: 4/6, 4/7, 4/8 or 4/9.",
+  "pic": {
+   "fp": "1lt8ifp",
+   "make": [
+    ["Take a tenths strip and a fifths strip. Color 4 parts of each.", {"k": "frac", "items": [[4, 10, "4/10", "o"], [4, 5, "4/5", "g"]]}],
+    ["We need 4 parts that are longer than 4/10 and shorter than 4/5. Should the parts be tenths or bigger?", {"+": 1}],
+    ["Bigger than tenths. Take a sixths strip. Color 4 parts. Is it between the 2 strips?", {"k": "frac", "items": [[4, 10, "4/10", "o"], [4, 6, "4/6", "p"], [4, 5, "4/5", "g"]]}],
+    ["Yes, 4/6 fits. Try strips with other numbers of parts. Color 4 parts each time.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the empty box. The fraction is greater than 4/10 and less than 4/5.", {"k": "own", "marks": [["ring", 118, 8, 58, 108]]}],
+    ["All the numerators are 4. Look at the bars for 4/10 and 4/5. Which has bigger parts?", [{"k": "own", "marks": [], "crop": [0, 0, 290, 122], "h": 130}, {"k": "frac", "items": [[4, 10, "4/10", "o"], [4, 5, "4/5", "g"]]}]],
+    ["Fifths are bigger than tenths. Try 4/6. Is it between 4/10 and 4/5?", [{"k": "own", "marks": [], "crop": [0, 0, 290, 122], "h": 130}, {"k": "frac", "items": [[4, 10, "4/10", "o"], [4, 6, "4/6", "p"], [4, 5, "4/5", "g"]]}]],
+    ["Yes, 6 works. Try 4/12. Is it greater than 4/10?", [{"k": "own", "marks": [], "crop": [0, 0, 290, 122], "h": 130}, {"k": "frac", "items": [[4, 12, "4/12", "p"], [4, 10, "4/10", "o"], [4, 5, "4/5", "g"]]}]],
+    ["No, 12 is too big. The denominator must be more than 5 and less than 10.", [{"k": "own", "marks": [], "crop": [0, 0, 290, 122], "h": 130}, {"k": "line", "lo": 4, "hi": 11, "step": 1, "lab": [5, 6, 10], "shade": [[5, 10, "g"]], "ring": [5, 10]}]],
+    ["So write 6 and other denominators that work.", {"k": "own", "marks": [["t", 61.6, 201, "6", "r", 26]]}]
+   ]
+  },
+  "note": "Any 3 of 4/6, 4/7, 4/8 and 4/9 are correct.",
+  "box": [null, "7", "8"]
+ },
+ "youdo-4": {
+  "goal": "We find: the fractions in order, smallest first.",
+  "steps": [
+   "Make all the denominators 12. Split each third of 2/3 into 4. How many twelfths?",
+   "2/3 is 8 twelfths. Split each sixth of 5/6 into 2. How many twelfths?",
+   "5/6 is 10 twelfths. Split each fourth of 1/4 into 3. How many twelfths?",
+   "1/4 is 3 twelfths. Order the numerators: 3, 7, 8, 10.",
+   "So the order is 1/4 < 7/12 < 2/3 < 5/6."
+  ],
+  "why": "All the parts are twelfths, the same size. We compare the numerators: 3, 7, 8, 10.",
+  "say": [
+   "Make the denominators the same.",
+   "Order the numerators.",
+   "The smallest is 1/4."
+  ],
+  "answer": "3/12, 7/12, 8/12, 10/12, so 1/4, 7/12, 2/3, 5/6.",
+  "keep": [{"k": "frac", "items": [[7, 12, "7/12", "o"], [2, 3, "?/12", "g", 4], [5, 6, "5/6", "p"], [1, 4, "1/4", "r"]]}, {"k": "frac", "items": [[7, 12, "7/12", "o"], [8, 12, "8/12", "g"], [5, 6, "?/12", "p", 2], [1, 4, "1/4", "r"]]}, {"k": "frac", "items": [[7, 12, "7/12", "o"], [8, 12, "8/12", "g"], [10, 12, "10/12", "p"], [1, 4, "?/12", "r", 3]]}, {"k": "frac", "items": [[7, 12, "7/12", "o"], [8, 12, "8/12", "g"], [10, 12, "10/12", "p"], [3, 12, "3/12", "r"]]}, {"k": "frac", "items": [[3, 12, "1/4", "r"], [7, 12, "7/12", "o"], [8, 12, "2/3", "g"], [10, 12, "5/6", "p"]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the fractions in order, greatest first.",
+  "steps": [
+   "Make all the denominators 16. Split each fourth of 3/4 into 4. How many sixteenths?",
+   "3/4 is 12 sixteenths. Split each eighth of 5/8 into 2. How many sixteenths?",
+   "5/8 is 10 sixteenths. Split each half of 1/2 into 8. How many sixteenths?",
+   "1/2 is 8 sixteenths. Order the numerators, greatest first: 13, 12, 10, 8.",
+   "So the order is 13/16 > 3/4 > 5/8 > 1/2."
+  ],
+  "why": "All the parts are sixteenths, the same size. We compare the numerators: 13, 12, 10, 8.",
+  "say": [
+   "Make the denominators the same.",
+   "Order the numerators.",
+   "The greatest is 13/16."
+  ],
+  "answer": "13/16, 12/16, 10/16, 8/16, so 13/16, 3/4, 5/8, 1/2.",
+  "keep": [{"k": "frac", "items": [[13, 16, "13/16", "o"], [3, 4, "?/16", "g", 4], [5, 8, "5/8", "p"], [1, 2, "1/2", "r"]]}, {"k": "frac", "items": [[13, 16, "13/16", "o"], [12, 16, "12/16", "g"], [5, 8, "?/16", "p", 2], [1, 2, "1/2", "r"]]}, {"k": "frac", "items": [[13, 16, "13/16", "o"], [12, 16, "12/16", "g"], [10, 16, "10/16", "p"], [1, 2, "?/16", "r", 8]]}, {"k": "frac", "items": [[13, 16, "13/16", "o"], [12, 16, "12/16", "g"], [10, 16, "10/16", "p"], [8, 16, "8/16", "r"]]}, {"k": "frac", "items": [[13, 16, "13/16", "o"], [12, 16, "3/4", "g"], [10, 16, "5/8", "p"], [8, 16, "1/2", "r"]]}],
+  "makePics": [-1, {"k": "frac", "items": [[13, 16, "13/16", "o"], [3, 4, "3/4", "g"], [5, 8, "5/8", "p"], [1, 2, "1/2", "r"]]}, {"k": "frac", "items": [[13, 16, "13/16", "o"], [3, 4, "3/4", "g", 4], [5, 8, "5/8", "p", 2], [1, 2, "1/2", "r", 8]]}]
+ }
+}

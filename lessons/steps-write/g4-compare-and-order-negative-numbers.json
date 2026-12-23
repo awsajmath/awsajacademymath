@@ -1,0 +1,569 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 2 bars of 60.",
+   "Add: 60 + 60.",
+   "So 2 hours = 120 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 2 hours is 2 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 60 = 120.",
+   "It is 120 minutes."
+  ],
+  "answer": "2 hours = 120 minutes.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 hour", "b"]]}, {"parts": [[1, "60 minutes", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 minutes"}]}]
+ },
+ "pre-0": {
+  "goal": "We find: <, > or = for 24 and 42.",
+  "steps": [
+   "Compare the tens: 2 and 4.",
+   "2 is less than 4.",
+   "So write <: 24 < 42."
+  ],
+  "why": "The first different column decides: 4 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "42 is greater than 24."
+  ],
+  "answer": "24 < 42."
+ },
+ "pre-2": {
+  "goal": "We find: the greatest number, 35, 53 or 5.",
+  "steps": [
+   "5 has no tens. Compare the tens: 3 and 5.",
+   "So 53 is the greatest. Circle 53."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "53 is the greatest."
+  ],
+  "answer": "53 is the greatest number."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 5 cm and 3 cm. That makes 3 rows of 5 squares.",
+   "3 rows of 5: 3 × 5.",
+   "Count in 5s, 3 jumps: 5, 10.",
+   "So 3 × 5 = 15. The area is 15 square cm."
+  ],
+  "why": "3 rows of 5 squares is 3 × 5. Area counts every square inside.",
+  "say": [
+   "3 rows of 5.",
+   "Count in 5s, 3 jumps.",
+   "The area is 15 square cm."
+  ],
+  "answer": "The area is 15 square cm.",
+  "keep": [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 5 = ?"], "size": 36}], 0, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 5 = 15", "Area = 15 square cm"], "size": 32}]]
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 345 + 278 = .",
+  "steps": [
+   "Write 345 over 278, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 7 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred. 2 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 345 + 278 = 623."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "345 + 278 = 623."
+  ],
+  "answer": "345 + 278 = 623."
+ },
+ "exit-0": {
+  "goal": "We find: < or > for −6 and −2.",
+  "steps": [
+   "Find −6 and −2 on the number line.",
+   "Further left is less. Further right is greater.",
+   "Point to the number further left.",
+   "So −6 is further left. −6 < −2."
+  ],
+  "why": "On the number line, numbers further right are greater, even below 0.",
+  "say": [
+   "Further right is greater.",
+   "Further left is less.",
+   "−6 < −2."
+  ],
+  "answer": "−6 < −2",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]]}, [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]]}, {"k": "gk", "p": [["row", ["t", "← less", "r", 30], ["t", "greater →", "b", 30], {"gap": 220}]]}], {"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]], "ring": [-6]}, [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]], "ring": [-6]}, {"k": "eq", "rows": ["−6 < −2"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: < or > for −7 and −4.",
+  "steps": [
+   "Find −7 and −4 on the number line.",
+   "Further left is less. Further right is greater.",
+   "Point to the number further left.",
+   "So −7 is further left. −7 < −4."
+  ],
+  "why": "On the number line, numbers further right are greater. −4 is further right than −7, even though 7 is more than 4.",
+  "say": [
+   "Further right is greater.",
+   "Further left is less.",
+   "−7 < −4."
+  ],
+  "answer": "−7 < −4"
+ },
+ "ido-1": {
+  "goal": "We find: < or > for −3 and −1, and the warmer one.",
+  "steps": [
+   "Find −3 and −1 on the thermometer.",
+   "Higher on the thermometer is warmer.",
+   "Point to the higher temperature.",
+   "So −1 °C is higher. −3 < −1. Tuesday is warmer."
+  ],
+  "why": "Higher on the thermometer means warmer. Below 0, a bigger digit is colder.",
+  "say": [
+   "Higher is warmer.",
+   "−1 °C is higher.",
+   "−3 < −1. Tuesday is warmer."
+  ],
+  "answer": "−3 < −1: Tuesday is warmer"
+ },
+ "pre-1": {
+  "goal": "We find: the missing number in 1, 0, ?, −2.",
+  "steps": [
+   "1, 0, ?, −2: the numbers go down 1 for each box.",
+   "Count down 1 from 0. Do not skip 0.",
+   "So 1, 0, −1, −2. The missing number is −1."
+  ],
+  "why": "Each number is 1 less than the one before, even past 0.",
+  "say": [
+   "I count 1 at a time.",
+   "Do not skip 0.",
+   "The number is −1."
+  ],
+  "answer": "−1"
+ },
+ "wedo-0": {
+  "goal": "We find: < or > for each pair.",
+  "steps": [
+   "First: find −2 and 1 on the number line.",
+   "Next: find −6 and −9 on the number line.",
+   "Further left is less. Further right is greater.",
+   "In each pair, point to the number further left.",
+   "So −2 is further left: −2 < 1. −9 is further left: −6 > −9."
+  ],
+  "why": "On the number line, numbers further right are greater, even below 0.",
+  "say": [
+   "Further right is greater.",
+   "Further left is less.",
+   "One sign for each pair."
+  ],
+  "answer": "−2 < 1 · −6 > −9",
+  "keep": [0, 1, [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130}], [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130, "ring": [-2]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130, "ring": [-9]}], [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130, "ring": [-2]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130, "ring": [-9]}, {"k": "eq", "rows": ["−2 < 1", "−6 > −9"]}]],
+  "seePics": [-1, -1, [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130}], [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130}, {"k": "eq", "rows": ["−2 ? 1", "−6 ? −9"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: < or > for −5 and −2.",
+  "steps": [
+   "Find −5 and −2 on the number line.",
+   "Further left is less. Further right is greater.",
+   "Point to the number further left.",
+   "So −5 is further left. −5 < −2."
+  ],
+  "why": "On the number line, numbers further right are greater, even below 0.",
+  "say": [
+   "Further right is greater.",
+   "Further left is less.",
+   "−5 < −2."
+  ],
+  "answer": "−5 < −2"
+ },
+ "youdo-1": {
+  "goal": "We find: < or > for each pair.",
+  "steps": [
+   "First: find −3 and 2 on the number line.",
+   "Next: find 0 and −4 on the number line.",
+   "Further left is less. Further right is greater.",
+   "In each pair, point to the number further left.",
+   "So −3 is further left: −3 < 2. −4 is further left: 0 > −4."
+  ],
+  "why": "On the number line, numbers further right are greater, even below 0.",
+  "say": [
+   "Further right is greater.",
+   "Further left is less.",
+   "One sign for each pair."
+  ],
+  "answer": "−3 < 2 · 0 > −4",
+  "keep": [0, 1, [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130}], [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130, "ring": [-3]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130, "ring": [-4]}], [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130, "ring": [-3]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130, "ring": [-4]}, {"k": "eq", "rows": ["−3 < 2", "0 > −4"]}]],
+  "seePics": [-1, -1, [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130}], [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130}, {"k": "eq", "rows": ["−3 ? 2", "0 ? −4"]}]]
+ },
+ "youdo-2": {
+  "goal": "We decide: which temperature is warmer.",
+  "steps": [
+   "Find −6 and −2 on the thermometer.",
+   "Higher on the thermometer is warmer.",
+   "Point to the higher temperature.",
+   "So −2 °C is higher. Circle B: −2 °C."
+  ],
+  "why": "Higher on the thermometer means warmer. Below 0, a bigger digit is colder.",
+  "say": [
+   "Higher is warmer.",
+   "−2 °C is higher.",
+   "Circle B: −2 °C."
+  ],
+  "answer": "B: −2 °C"
+ },
+ "wedo-1": {
+  "goal": "We decide: is −10 greater than 5?",
+  "steps": [
+   "−10 is left of 0.",
+   "5 is right of 0.",
+   "Numbers further left are less.",
+   "So −10 < 5. Circle False."
+  ],
+  "why": "Every negative number is left of 0. Every positive number is right of 0.",
+  "say": [
+   "−10 is left of 0.",
+   "5 is right of 0.",
+   "−10 is less than 5."
+  ],
+  "answer": "False. −10 is less than 5.",
+  "pic": {
+   "fp": "45gmyu",
+   "make": [
+    ["Put tape on the floor. Write −10 to 10 with 0 in the middle.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5}],
+    ["Student A stands on 5. Student B stands on 10. B is further right.", {"+": 1, "pts": [[5, "A", "b"], [10, "B"]]}],
+    ["Now B walks to −10. B must walk left, past 0.", {"+": 1, "pts": [[5, "A", "b"], [-10, "B"]], "jumps": [[10, -10, "walk left"]]}],
+    ["Look again. Who is further right now, A or B?", {"+": 1, "jumps": [], "pts": [[5, "A", "b"], [-10, "B"]]}]
+   ],
+   "see": [
+    ["Mark 5 and 10. 10 is further right than 5. For these 2 numbers Luay is right.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5, "pts": [[5, "5", "b"], [10, "10", "g"]]}],
+    ["Now find −10. The minus sign puts it on the other side: 10 jumps left of 0.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5, "jumps": [[0, -10, "10 left"]], "pts": [[-10, null]]}],
+    ["Mark −10 and 5. Which one is further right? That number is greater.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5, "pts": [[-10, "−10"], [5, "5", "b"]]}],
+    ["So check what Luay says about −10 and 5. Circle True or False.", {"+": 1}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the numbers less than −3.",
+  "steps": [
+   "Less than −3 means left of −3.",
+   "−1 is right of −3. No. 2 is right of −3. No.",
+   "−8 is left of −3. Yes. −5 is left of −3. Yes.",
+   "−3 is the same number. No.",
+   "So circle −8 and −5."
+  ],
+  "why": "On a number line, numbers get less as we go left.",
+  "say": [
+   "Find −3.",
+   "Less means further left.",
+   "−8 and −5 are less."
+  ],
+  "answer": "−8 and −5 are less than −3.",
+  "pic": {
+   "fp": "oynvgr",
+   "make": [
+    ["Put tape on the floor. Write −10 to 10 with 0 in the middle.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5}],
+    ["One student stands on −3.", {"+": 1, "pts": [[-3, "−3", "b"]]}],
+    ["Four students take the cards −1, −8, 2 and −5. Stand on your number.", {"+": 1, "pts": [[-3, "−3", "b"], [-1, "−1"], [-8, "−8"], [2, "2"], [-5, "−5"]]}],
+    ["Look from −3. Who is on the left side? Put a hand up.", {"+": 1, "shade": [[-10, -3, "y"]]}]
+   ],
+   "see": [
+    ["Find −3 on the number line. Put a ring on it.", {"k": "line", "lo": -9, "hi": 3, "step": 1, "lab": [-9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3], "ring": [-3]}],
+    ["Less than −3 means left of −3. Color the line to the left.", {"+": 1, "shade": [[-9, -3, "y"]]}],
+    ["Mark the 5 numbers. −3 is not less than −3: it is the same number.", {"+": 1, "pts": [[-1, null], [-8, null], [2, null], [-5, null], [-3, null, "b"]]}],
+    ["So circle the numbers with a dot in the yellow part, left of −3.", [{"k": "line", "lo": -9, "hi": 3, "step": 1, "lab": [-9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3], "ring": [-3], "shade": [[-9, -3, "y"]], "pts": [[-1, null], [-8, null], [2, null], [-5, null], [-3, null, "b"]]}, {"k": "cards", "w": 5, "items": ["−1", "−8", "2", "−5", "−3"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the smallest number.",
+  "steps": [
+   "Put −4, 0, −10 and 3 on a number line.",
+   "3 and 0 are further right.",
+   "−10 is further left than −4.",
+   "So circle c) −10."
+  ],
+  "why": "The smallest number is furthest left. −10 is 10 steps below 0.",
+  "say": [
+   "Mark all 4 numbers.",
+   "Look furthest left.",
+   "−10 is the smallest."
+  ],
+  "answer": "The smallest number is c) −10.",
+  "pic": {
+   "fp": "l5vbxg",
+   "make": [
+    ["Put tape on the floor. Write −10 to 10 with 0 in the middle.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5}],
+    ["Four students take the cards −4, 0, −10 and 3. Stand on your number.", {"+": 1, "pts": [[-4, "−4"], [0, "0", "b"], [-10, "−10"], [3, "3", "b"]]}],
+    ["Face the line. Smaller numbers are further left. Who has nobody on the left?", {"+": 1}]
+   ],
+   "see": [
+    ["Draw a number line from −10 to 4. Mark a) −4.", {"k": "line", "lo": -10, "hi": 4, "step": 1, "lab": [-10, -5, 0], "pts": [[-4, "a"]]}],
+    ["Mark b) 0, c) −10 and d) 3 on the same line.", {"+": 1, "pts": [[-4, "a"], [0, "b", "b"], [-10, "c"], [3, "d", "b"]]}],
+    ["Start at the right. Walk left. The numbers get smaller and smaller.", {"+": 1, "jumps": [[3, 0, ""], [0, -4, ""], [-4, -10, ""]]}],
+    ["So circle the letter that is furthest left.", [{"k": "line", "lo": -10, "hi": 4, "step": 1, "lab": [-10, -5, 0], "pts": [[-4, "a"], [0, "b", "b"], [-10, "c"], [3, "d", "b"]]}, {"k": "cards", "items": ["a) −4", "b) 0", "c) −10", "d) 3"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "−8 is left of −3. −8 < −3 is True.",
+   "−1 is left of 0. −1 > 0 is False.",
+   "−81 is left of −45. The order is False.",
+   "So the answers are True, False, False. The right order is −81, −45, 0, 56."
+  ],
+  "why": "Numbers get greater from left to right. Ascending goes from left to right.",
+  "say": [
+   "Left is less.",
+   "Right is greater.",
+   "−81 is less than −45."
+  ],
+  "answer": "True, False, False. The ascending order is −81, −45, 0, 56.",
+  "pic": {
+   "fp": "1f2ojnz",
+   "make": [
+    ["Put tape on the floor: −10 to 10. One student stands on −8, one on −3. Who is on the left?", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5, "pts": [[-8, "−8"], [-3, "−3", "b"]]}],
+    ["Now stand on −1 and 0. Who is on the right?", {"+": 1, "pts": [[-1, "−1"], [0, "0", "b"]]}],
+    ["Make a longer line in tens. Put the cards −45, −81, 0 and 56 on it.", {"k": "line", "lo": -90, "hi": 60, "step": 10, "lab": [-90, -60, -30, 0, 30, 60], "pts": [[-45, "−45"], [-81, "−81"], [0, "0", "b"], [56, "56", "b"]]}],
+    ["Read your cards from left to right. Is it the same order as on the page?", [{"k": "line", "lo": -90, "hi": 60, "step": 10, "lab": [-90, -60, -30, 0, 30, 60], "pts": [[-45, "−45"], [-81, "−81"], [0, "0", "b"], [56, "56", "b"]]}, {"k": "cards", "items": ["−45", "−81", "0", "56"]}]]
+   ],
+   "see": [
+    ["First: −8 < −3. Mark both. Is −8 on the left of −3?", {"k": "line", "lo": -10, "hi": 2, "step": 1, "lab": 2, "pts": [[-8, "−8"], [-3, "−3", "b"]]}],
+    ["Next: −1 > 0. Mark both. Is −1 on the right of 0?", {"+": 1, "pts": [[-1, "−1"], [0, "0", "b"]]}],
+    ["Last: −45, −81, 0, 56. Mark them. Ascending means each jump goes right.", {"k": "line", "lo": -90, "hi": 60, "step": 10, "lab": [-90, -60, -30, 0, 30, 60], "pts": [[-45, "−45"], [-81, "−81"], [0, "0", "b"], [56, "56", "b"]]}],
+    ["Jump in the card's order: −45, −81, 0, 56. Do all the jumps go right?", {"+": 1, "jumps": [[-45, -81, ""], [-81, 0, "", "b"], [0, 56, ""]]}],
+    ["So circle True or False for each one.", {"k": "tab", "rows": [["−8 is less than −3", "True or False"], ["−1 is greater than 0", "True or False"], ["−45, −81, 0, 56 is ascending", "True or False"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 3 numbers greater than −4 and less than 0.",
+  "steps": [
+   "Greater than −4: right of −4.",
+   "Less than 0: left of 0.",
+   "Look at the marks between −4 and 0.",
+   "So the numbers are −3, −2 and −1. They are right of −4 and left of 0."
+  ],
+  "why": "Numbers between −4 and 0 are right of −4 and left of 0.",
+  "say": [
+   "Right of −4.",
+   "Left of 0.",
+   "−3, −2 and −1."
+  ],
+  "answer": "−3, −2 and −1. They are right of −4 and left of 0.",
+  "pic": {
+   "fp": "pu5u9o",
+   "make": [
+    ["Put tape on the floor. Write −10 to 10 with 0 in the middle.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5}],
+    ["One student stands on −4. One student stands on 0.", {"+": 1, "pts": [[-4, "A"], [0, "B", "b"]]}],
+    ["Other students stand on the marks between A and B. Read the numbers under your feet.", {"+": 1, "shade": [[-4, 0, "y"]]}]
+   ],
+   "see": [
+    ["Mark −4 and 0 on a number line.", {"k": "line", "lo": -6, "hi": 2, "step": 1, "hide": [-3, -2, -1], "pts": [[-4, null], [0, null, "b"]]}],
+    ["Greater than −4 means right of −4. Draw an arrow to the right.", {"+": 1, "jumps": [[-4, 2, "right of −4"]]}],
+    ["Less than 0 means left of 0. Draw an arrow to the left.", {"+": 1, "jumps": [[-4, 2, "right of −4"], [0, -6, "left of 0", "b"]]}],
+    ["The numbers must be in both parts: between −4 and 0. −4 and 0 do not count.", {"+": 1, "jumps": [], "shade": [[-4, 0, "y"]], "ask": [-3, -2, -1], "hide": []}],
+    ["So write the 3 numbers in the yellow part. Say how you know.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "line", "lo": -6, "hi": 2, "step": 1, "hide": [-3, -2, -1], "pts": [[-4, null], [0, null, "b"]], "jumps": [[-4, 2, "right of −4"]]},
+    {"k": "line", "lo": -6, "hi": 2, "step": 1, "hide": [-3, -2, -1], "pts": [[-4, null], [0, null, "b"]], "jumps": [[-4, 2, "right of −4"], [0, -6, "left of 0", "b"]]},
+    {"k": "line", "lo": -6, "hi": 2, "step": 1, "hide": [], "pts": [[-4, null], [0, null, "b"]], "jumps": [], "shade": [[-4, 0, "y"]], "ask": [-3, -2, -1]},
+    {"k": "line", "lo": -6, "hi": 2, "step": 1, "hide": [], "pts": [[-4, null], [-3, "−3", "b"], [-2, "−2", "b"], [-1, "−1", "b"], [0, null, "n"]], "jumps": [], "shade": [[-4, 0, "y"]]}
+   ]
+  },
+  "note": "With whole numbers the only answer is −3, −2, −1. A number such as −1.5 is also between −4 and 0."
+ },
+ "ido-2": {
+  "goal": "We find: the order of the numbers, smallest to greatest.",
+  "steps": [
+   "Put each number on the number line. Negative numbers are left of 0.",
+   "−5 is 5 steps left of 0. −1 is 1 step left of 0.",
+   "−5 is further left than −1. −5 < −1.",
+   "Start at the left end. Read to the right.",
+   "So the order is −5, −1, 0, 3."
+  ],
+  "why": "Numbers get greater when we go to the right.",
+  "say": [
+   "Start at the left.",
+   "Left is smaller.",
+   "−5 is less than −1."
+  ],
+  "answer": "−5, −1, 0, 3.",
+  "pic": {
+   "fp": "lgfsrq",
+   "make": [
+    ["Put tape on the floor for a number line, −10 to 10. Give out the number cards.", [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2}]],
+    ["Take the card −5. Start at 0. Go 5 steps to the left. Stand there. Someone stands on 0 too.", [{"k": "own", "marks": [["ring", 111, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[0, "0", "n"], [-5, "−5", "o"]], "jumps": [[0, -5, "5 steps"]]}]],
+    ["Take the card 3. Start at 0. Go 3 steps to the right. Stand there.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[0, "0", "n"], [-5, "−5", "o"], [3, "3", "g"]], "jumps": [[0, 3, "3 steps"]]}]],
+    ["Now stand on −1. Read the numbers from the left.", [{"k": "own", "marks": [["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[0, "0", "n"], [-5, "−5", "o"], [3, "3", "g"]], "jumps": []}]]
+   ],
+   "see": [
+    ["Look at the 4 cards. 2 cards have a minus sign: −5 and −1. They are less than 0.", {"k": "own", "marks": [["ring", 111, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}],
+    ["Draw a number line from −6 to 4. Mark 0 and 3. 3 is right of 0.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -6, "hi": 4, "step": 1, "lab": 1, "pts": [[0, "", "n"], [3, "", "o"]], "jumps": []}]],
+    ["Mark −5. It is 5 steps left of 0. It is smaller than 0.", [{"k": "own", "marks": [["ring", 111, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -6, "hi": 4, "step": 1, "lab": 1, "pts": [[0, "", "n"], [3, "", "o"], [-5, "", "g"]], "jumps": []}]],
+    ["So mark −1. Is it left or right of −5? Then write the numbers from left to right.", [{"k": "own", "marks": [["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -6, "hi": 4, "step": 1, "lab": 1, "pts": [[0, "", "n"], [3, "", "o"], [-5, "", "g"]], "jumps": []}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -6, "hi": 4, "step": 1, "lab": 1, "pts": [[0, "", "n"], [3, "", "p"]], "jumps": []}],
+    [{"k": "own", "marks": [["ring", 111, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -6, "hi": 4, "step": 1, "lab": 1, "pts": [[-5, "", "o"], [-1, "", "g"], [0, "", "n"], [3, "", "p"]], "jumps": []}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -6, "hi": 4, "step": 1, "lab": 1, "pts": [[-5, "", "o"], [-1, "", "g"], [0, "", "n"], [3, "", "p"]], "jumps": []}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -6, "hi": 4, "step": 1, "lab": 1, "pts": [[-5, "", "o"], [-1, "", "g"], [0, "", "n"], [3, "", "p"]], "jumps": [[-6, 4, "read this way", "b"]]}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -6, "hi": 4, "step": 1, "lab": 1, "pts": [[-5, "", "b"], [-1, "", "b"], [0, "", "b"], [3, "", "b"]], "jumps": []}, {"k": "gk", "p": [["eq", "{b:−5, −1, 0, 3}", 40]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the order of the numbers, greatest to smallest.",
+  "steps": [
+   "Put each number on the number line. Descending means greatest first.",
+   "6 and 3 are right of 0. 6 is further right.",
+   "−4 and −7 are left of 0. −7 is further left. −4 > −7.",
+   "Start at the right end. Read to the left.",
+   "So the order is 6, 3, 0, −4, −7."
+  ],
+  "why": "The greatest number is the furthest right.",
+  "say": [
+   "Start at the right.",
+   "Right is greater.",
+   "−4 is greater than −7."
+  ],
+  "answer": "6, 3, 0, −4, −7.",
+  "pic": {
+   "fp": "zz77m2",
+   "make": [
+    ["Put tape on the floor for a number line, −10 to 10. Give out the number cards.", [{"k": "own", "marks": [], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2}]],
+    ["Take the card −7. Start at 0. Go 7 steps to the left. Stand there. Someone stands on 0 too.", [{"k": "own", "marks": [["ring", 221, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[0, "0", "n"], [-7, "−7", "o"]], "jumps": [[0, -7, "7 steps"]]}]],
+    ["Take the card 6. Start at 0. Go 6 steps to the right. Stand there.", [{"k": "own", "marks": [["ring", 111, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[0, "0", "n"], [-7, "−7", "o"], [6, "6", "g"]], "jumps": [[0, 6, "6 steps"]]}]],
+    ["Now stand on −4 and 3. Read the numbers from the right.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 441, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[0, "0", "n"], [-7, "−7", "o"], [6, "6", "g"]], "jumps": []}]]
+   ],
+   "see": [
+    ["Look at the 5 cards. 2 cards have a minus sign: −4 and −7. They are less than 0.", {"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 221, 1, 98, 76]], "crop": [-4, -4, 548, 86]}],
+    ["Draw a number line from −8 to 7. Mark 0, 3 and 6. 6 is the furthest right.", [{"k": "own", "marks": [["ring", 111, 1, 98, 76], ["ring", 441, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -8, "hi": 7, "step": 1, "lab": 1, "pts": [[0, "", "n"], [6, "", "o"], [3, "", "g"]], "jumps": []}]],
+    ["Mark −7. It is 7 steps left of 0.", [{"k": "own", "marks": [["ring", 221, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -8, "hi": 7, "step": 1, "lab": 1, "pts": [[0, "", "n"], [6, "", "o"], [3, "", "g"], [-7, "", "p"]], "jumps": []}]],
+    ["So mark −4. Is it left or right of −7? Then write the numbers from right to left.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -8, "hi": 7, "step": 1, "lab": 1, "pts": [[0, "", "n"], [6, "", "o"], [3, "", "g"], [-7, "", "p"]], "jumps": []}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 331, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -8, "hi": 7, "step": 1, "lab": 1, "pts": [[0, "", "n"]], "jumps": []}],
+    [{"k": "own", "marks": [["ring", 111, 1, 98, 76], ["ring", 441, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -8, "hi": 7, "step": 1, "lab": 1, "pts": [[6, "", "o"], [3, "", "g"], [0, "", "n"]], "jumps": []}],
+    [{"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 221, 1, 98, 76]], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -8, "hi": 7, "step": 1, "lab": 1, "pts": [[6, "", "o"], [3, "", "g"], [0, "", "n"], [-4, "", "p"], [-7, "", "b"]], "jumps": []}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -8, "hi": 7, "step": 1, "lab": 1, "pts": [[6, "", "o"], [3, "", "g"], [0, "", "n"], [-4, "", "p"], [-7, "", "b"]], "jumps": [[7, -8, "read this way", "b"]]}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 548, 86]}, {"k": "line", "lo": -8, "hi": 7, "step": 1, "lab": 1, "pts": [[6, "", "b"], [3, "", "b"], [0, "", "b"], [-4, "", "b"], [-7, "", "b"]], "jumps": []}, {"k": "gk", "p": [["eq", "{b:6, 3, 0, −4, −7}", 40]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the order of the numbers, smallest to greatest.",
+  "steps": [
+   "Put each number on the number line. Ascending means smallest first.",
+   "−8 and −2 are left of 0. −8 is further left. −8 < −2.",
+   "1 and 4 are right of 0. 4 is further right. 1 < 4.",
+   "Start at the left end. Read to the right.",
+   "So the order is −8, −2, 1, 4."
+  ],
+  "why": "Every negative number is smaller than every positive number.",
+  "say": [
+   "Start at the left.",
+   "−8 is less than −2.",
+   "1 is less than 4."
+  ],
+  "answer": "−8, −2, 1, 4.",
+  "pic": {
+   "fp": "lgfsrq",
+   "make": [
+    ["Put tape on the floor for a number line, −10 to 10. Give out the number cards.", [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2}]],
+    ["Take the card −8. Start at 0. Go 8 steps to the left. Stand there.", [{"k": "own", "marks": [["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[-8, "−8", "o"]], "jumps": [[0, -8, "8 steps"]]}]],
+    ["Take the card 4. Start at 0. Go 4 steps to the right. Stand there.", [{"k": "own", "marks": [["ring", 111, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[-8, "−8", "o"], [4, "4", "g"]], "jumps": [[0, 4, "4 steps"]]}]],
+    ["Now stand on −2 and 1. Read the numbers from the left.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[-8, "−8", "o"], [4, "4", "g"]], "jumps": []}]]
+   ],
+   "see": [
+    ["Look at the 4 cards. 2 cards have a minus sign: −2 and −8. They are less than 0.", {"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}],
+    ["Draw a number line from −9 to 5. Mark 1 and 4. They are right of 0.", [{"k": "own", "marks": [["ring", 111, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -9, "hi": 5, "step": 1, "lab": 1, "pts": [[4, "", "o"], [1, "", "g"]], "jumps": []}]],
+    ["Mark −8. It is 8 steps left of 0. 8 is greater than 1, but −8 is smaller than 1.", [{"k": "own", "marks": [["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -9, "hi": 5, "step": 1, "lab": 1, "pts": [[4, "", "o"], [1, "", "g"], [-8, "", "p"]], "jumps": []}]],
+    ["So mark −2. Is it left or right of −8? Then write the numbers from left to right.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -9, "hi": 5, "step": 1, "lab": 1, "pts": [[4, "", "o"], [1, "", "g"], [-8, "", "p"]], "jumps": []}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -9, "hi": 5, "step": 1, "lab": 1, "pts": [], "jumps": []}],
+    [{"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -9, "hi": 5, "step": 1, "lab": 1, "pts": [[-8, "", "o"], [-2, "", "g"]], "jumps": []}],
+    [{"k": "own", "marks": [["ring", 111, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -9, "hi": 5, "step": 1, "lab": 1, "pts": [[-8, "", "o"], [-2, "", "g"], [1, "", "n"], [4, "", "p"]], "jumps": []}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -9, "hi": 5, "step": 1, "lab": 1, "pts": [[-8, "", "o"], [-2, "", "g"], [1, "", "n"], [4, "", "p"]], "jumps": [[-9, 5, "read this way", "b"]]}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -9, "hi": 5, "step": 1, "lab": 1, "pts": [[-8, "", "b"], [-2, "", "b"], [1, "", "b"], [4, "", "b"]], "jumps": []}, {"k": "gk", "p": [["eq", "{b:−8, −2, 1, 4}", 40]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the order of the numbers, greatest to smallest.",
+  "steps": [
+   "Put each number on the number line. Descending means greatest first.",
+   "5 is the only number right of 0. It is the greatest.",
+   "−1, −3 and −9 are left of 0. The nearest to 0 is the greatest.",
+   "Start at the right end. Read to the left.",
+   "So the order is 5, −1, −3, −9."
+  ],
+  "why": "For negative numbers, the number nearer to 0 is greater.",
+  "say": [
+   "Start at the right.",
+   "−1 is greater than −3.",
+   "−3 is greater than −9."
+  ],
+  "answer": "5, −1, −3, −9.",
+  "pic": {
+   "fp": "zz77m2",
+   "make": [
+    ["Put tape on the floor for a number line, −10 to 10. Give out the number cards.", [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2}]],
+    ["Take the card −9. Start at 0. Go 9 steps to the left. Stand there.", [{"k": "own", "marks": [["ring", 111, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[-9, "−9", "o"]], "jumps": [[0, -9, "9 steps"]]}]],
+    ["Take the card 5. Start at 0. Go 5 steps to the right. Stand there.", [{"k": "own", "marks": [["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[-9, "−9", "o"], [5, "5", "g"]], "jumps": [[0, 5, "5 steps"]]}]],
+    ["Now stand on −3 and −1. Read the numbers from the right.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 2, "pts": [[-9, "−9", "o"], [5, "5", "g"]], "jumps": []}]]
+   ],
+   "see": [
+    ["Look at the 4 cards. 3 cards have a minus sign: −3, −9 and −1. They are less than 0.", {"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 111, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}],
+    ["Draw a number line from −10 to 6. Mark 5. It is right of 0.", [{"k": "own", "marks": [["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [[5, "5", "o"]], "jumps": []}]],
+    ["Mark −1 and −9. Both are left of 0. −1 is nearer to 0, so −1 is greater than −9.", [{"k": "own", "marks": [["ring", 331, 1, 98, 76], ["ring", 111, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [[5, "5", "o"], [-1, "−1", "g"], [-9, "−9", "p"]], "jumps": []}]],
+    ["So mark −3. Is it left or right of −1? Then write the numbers from right to left.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [[5, "5", "o"], [-1, "−1", "g"], [-9, "−9", "p"]], "jumps": []}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [], "jumps": []}],
+    [{"k": "own", "marks": [["ring", 221, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [[5, "5", "o"]], "jumps": []}],
+    [{"k": "own", "marks": [["ring", 1, 1, 98, 76], ["ring", 111, 1, 98, 76], ["ring", 331, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [[5, "5", "o"], [-1, "−1", "g"], [-3, "−3", "n"], [-9, "−9", "p"]], "jumps": []}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [[5, "5", "o"], [-1, "−1", "g"], [-3, "−3", "n"], [-9, "−9", "p"]], "jumps": [[6, -10, "read this way", "b"]]}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [[5, "5", "b"], [-1, "−1", "b"], [-3, "−3", "b"], [-9, "−9", "b"]], "jumps": []}, {"k": "gk", "p": [["eq", "{b:5, −1, −3, −9}", 40]]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: −6, −3, 0 and 2 in order, smallest first.",
+  "steps": [
+   "Mark −6, −3, 0 and 2 on a number line.",
+   "Numbers on the left are smaller. Find the number furthest left.",
+   "Find the next number to the right. Go on to the end.",
+   "So the order is −6, −3, 0, 2."
+  ],
+  "why": "On a number line, the numbers get bigger to the right. −6 is further left than −3, so −6 is smaller.",
+  "say": [
+   "Left is smaller.",
+   "−6 is the smallest.",
+   "−6, −3, 0, 2."
+  ],
+  "answer": "−6, −3, 0, 2",
+  "keep": [{"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]]}, {"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6]}, {"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6, -3]}, [{"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6, -3, 0, 2]}, {"k": "gk", "p": [["eq", "{b:−6}, {b:−3}, {b:0}, {b:2}", 34]]}]]
+ }
+}

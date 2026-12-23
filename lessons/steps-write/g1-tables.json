@@ -1,0 +1,533 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 5 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 5 is 1 and 4.",
+   "10 and 4 more is 14.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 is 1 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "9 + 5 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Think 5 − 2 = 3.",
+   "3 tens is 30.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "5 − 2 = 3, so 5 tens − 2 tens = 3 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "20 is 2 tens.",
+   "5 − 2 = 3.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 = 30."
+ },
+ "pre-1": {
+  "goal": "We find: 14 − 8 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 8 is 4 and 4.",
+   "10 − 4 = 6.",
+   "So 14 − 8 = 6."
+  ],
+  "why": "We jumped back to 10 first. Check: 6 + 8 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "4 more back is 6.",
+   "14 − 8 = 6."
+  ],
+  "answer": "14 − 8 = 6."
+ },
+ "pre-0": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 2 gates and 2 single marks.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 10, 11, 12. There are 12 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 12 tally marks."
+  ],
+  "answer": "There are 12 tally marks."
+ },
+ "warm-1": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 2 single marks.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 6, 7. There are 7 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 7 tally marks."
+  ],
+  "answer": "There are 7 tally marks."
+ },
+ "ido-1": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "Look at one row at a time. Count the gates in 5s.",
+   "Then count on the single marks in 1s.",
+   "So sun is 9, rain is 8 and cloud is 14."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count in 5s, then count on.",
+   "Sun 9, rain 8, cloud 14."
+  ],
+  "answer": "Sun 9, rain 8, cloud 14.",
+  "keep": [{"k": "own", "h": 300, "marks": [["ring", 189.5, 59.0, 53.0, 42.0], ["ring", 195.0, 111.0, 53.0, 42.0], ["ring", 159.0, 163.0, 53.0, 42.0], ["ring", 220.0, 163.0, 53.0, 42.0]]}, {"k": "own", "h": 300, "marks": [["ring", 189.5, 59.0, 53.0, 42.0], ["ring", 195.0, 111.0, 53.0, 42.0], ["ring", 159.0, 163.0, 53.0, 42.0], ["ring", 220.0, 163.0, 53.0, 42.0], ["t", 407.0, 80.0, "5", "b", 25], ["t", 407.0, 132.0, "5", "b", 25], ["t", 407.0, 184.0, "10", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "5 + 4", "b", 25], ["t", 407.0, 132.0, "5 + 3", "b", 25], ["t", 407.0, 184.0, "10 + 4", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "9", "b", 25], ["t", 407.0, 132.0, "8", "b", 25], ["t", 407.0, 184.0, "14", "b", 25]]}],
+  "seePics": [{"k": "own", "h": 300, "marks": [["ring", 189.5, 59.0, 53.0, 42.0], ["ring", 195.0, 111.0, 53.0, 42.0], ["ring", 159.0, 163.0, 53.0, 42.0], ["ring", 220.0, 163.0, 53.0, 42.0]]}, {"k": "own", "h": 300, "marks": [["ring", 189.5, 59.0, 53.0, 42.0], ["ring", 195.0, 111.0, 53.0, 42.0], ["ring", 159.0, 163.0, 53.0, 42.0], ["ring", 220.0, 163.0, 53.0, 42.0], ["t", 407.0, 80.0, "5", "b", 25], ["t", 407.0, 132.0, "5", "b", 25], ["t", 407.0, 184.0, "10", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "5 + 4", "b", 25], ["t", 407.0, 132.0, "5 + 3", "b", 25], ["t", 407.0, 184.0, "10 + 4", "b", 25]]}, {"k": "own", "h": 300, "marks": [["path", "M354.0 4.0L460.0 4.0L460.0 208.0L354.0 208.0z", "o"], ["t", 407.0, 80.0, "5 + 4", "b", 25], ["t", 407.0, 132.0, "5 + 3", "b", 25], ["t", 407.0, 184.0, "10 + 4", "b", 25]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "Look at one row at a time. Count the gates in 5s.",
+   "Then count on the single marks in 1s.",
+   "So red is 6, blue is 11 and green is 3."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count in 5s, then count on.",
+   "Red 6, blue 11, green 3."
+  ],
+  "answer": "Red 6, blue 11, green 3.",
+  "keep": [{"k": "own", "h": 300, "marks": [["ring", 206.0, 59.0, 53.0, 42.0], ["ring", 175.5, 111.0, 53.0, 42.0], ["ring", 236.5, 111.0, 53.0, 42.0]]}, {"k": "own", "h": 300, "marks": [["ring", 206.0, 59.0, 53.0, 42.0], ["ring", 175.5, 111.0, 53.0, 42.0], ["ring", 236.5, 111.0, 53.0, 42.0], ["t", 407.0, 80.0, "5", "b", 25], ["t", 407.0, 132.0, "10", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "5 + 1", "b", 25], ["t", 407.0, 132.0, "10 + 1", "b", 25], ["t", 407.0, 184.0, "0 + 3", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "6", "b", 25], ["t", 407.0, 132.0, "11", "b", 25], ["t", 407.0, 184.0, "3", "b", 25]]}],
+  "seePics": [{"k": "own", "h": 300, "marks": [["ring", 206.0, 59.0, 53.0, 42.0], ["ring", 175.5, 111.0, 53.0, 42.0], ["ring", 236.5, 111.0, 53.0, 42.0]]}, {"k": "own", "h": 300, "marks": [["ring", 206.0, 59.0, 53.0, 42.0], ["ring", 175.5, 111.0, 53.0, 42.0], ["ring", 236.5, 111.0, 53.0, 42.0], ["t", 407.0, 80.0, "5", "b", 25], ["t", 407.0, 132.0, "10", "b", 25]]}, {"k": "own", "h": 300, "marks": [["t", 407.0, 80.0, "5 + 1", "b", 25], ["t", 407.0, 132.0, "10 + 1", "b", 25], ["t", 407.0, 184.0, "0 + 3", "b", 25]]}, {"k": "own", "h": 300, "marks": [["ring", 354.0, 4.0, 106.0, 204.0], ["t", 407.0, 80.0, "5 + 1", "b", 25], ["t", 407.0, 132.0, "10 + 1", "b", 25], ["t", 407.0, 184.0, "0 + 3", "b", 25]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the bigger number, 16 or 8.",
+  "steps": [
+   "Line up 16 dots and 8 dots, one under the other.",
+   "Match each dot with a partner.",
+   "8 of the 16 dots have no partner.",
+   "So 16 is bigger. Circle 16."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "8 dots have no partner.",
+   "16 is bigger."
+  ],
+  "answer": "16 is bigger. Circle 16.",
+  "keep": [{"k": "cards", "items": ["16", "8"]}, {"k": "gk", "p": [["col", ["row", ["cu", [[16, "r"]], {"per": 20}], ["t", "16", "r", 30]], ["row", ["cu", [[8, "b"]], {"per": 20}], ["t", "8", "b", 30]]]]}, 0, 0, {"k": "cards", "items": ["16", "8"], "now": [0]}]
+ },
+ "exit-0": {
+  "goal": "We find: how many more chose chocolate than vanilla.",
+  "steps": [
+   "Find chocolate and vanilla in the table.",
+   "Chocolate is 13 and vanilla is 7.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 13 − 7.",
+   "So 13 − 7 = 6. 6 more chose chocolate than vanilla."
+  ],
+  "why": "We match the 7 with 7. The part left over is the extra part.",
+  "say": [
+   "I line up the 2 bars.",
+   "I find the extra part.",
+   "13 − 7 = 6.",
+   "6 more chose chocolate."
+  ],
+  "answer": "13 − 7 = 6. 6 more chose chocolate.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 56, 186, 48], ["ring", 4, 108, 186, 48]]}, {"k": "own", "marks": [["ring", 194, 56, 156, 48], ["ring", 194, 108, 156, 48]]}, {"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "?", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "13 − 7 = ?", 38]]}], [{"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "6 more", "g"]]}]}, {"k": "gk", "p": [["eq", "13 − 7 = {b:6}", 38]]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: how many children chose tennis.",
+  "steps": [
+   "Find tennis in the Sport column.",
+   "Go across to the Children column.",
+   "Read the number in that box.",
+   "So 8 children chose tennis."
+  ],
+  "why": "Each row pairs one thing with its number, so we read across the row.",
+  "say": [
+   "I find the row.",
+   "I slide across.",
+   "8 children chose tennis."
+  ],
+  "answer": "8 children chose tennis.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["path", "M5.0 109.0L189.0 109.0L189.0 155.0L5.0 155.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["path", "M5.0 109.0L189.0 109.0L189.0 155.0L5.0 155.0z", "o"], ["path", "M195.0 5.0L349.0 5.0L349.0 51.0L195.0 51.0z", "o"], ["arrow", 166.0, 149.0, 214.0, 149.0]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["path", "M195.0 109.0L349.0 109.0L349.0 155.0L195.0 155.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M195.0 109.0L349.0 109.0L349.0 155.0L195.0 155.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["path", "M5.0 109.0L189.0 109.0L189.0 155.0L5.0 155.0z", "o"], ["path", "M195.0 5.0L349.0 5.0L349.0 51.0L195.0 51.0z", "o"], ["arrow", 166.0, 149.0, 214.0, 149.0]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["path", "M195.0 109.0L349.0 109.0L349.0 155.0L195.0 155.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["path", "M195.0 109.0L349.0 109.0L349.0 155.0L195.0 155.0z", "o"]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: how many more chose football than tennis.",
+  "steps": [
+   "Find football and tennis in the table.",
+   "Football is 16 and tennis is 8.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 16 − 8.",
+   "So 16 − 8 = 8. 8 more chose football than tennis."
+  ],
+  "why": "We match the 8 with 8. The part left over is the extra part.",
+  "say": [
+   "I line up the 2 bars.",
+   "I find the extra part.",
+   "16 − 8 = 8.",
+   "8 more chose football."
+  ],
+  "answer": "16 − 8 = 8. 8 more chose football.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["path", "M5.0 57.0L189.0 57.0L189.0 103.0L5.0 103.0z", "o"], ["path", "M5.0 109.0L189.0 109.0L189.0 155.0L5.0 155.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M5.0 57.0L189.0 57.0L189.0 103.0L5.0 103.0z", "o"], ["path", "M5.0 109.0L189.0 109.0L189.0 155.0L5.0 155.0z", "o"], ["path", "M195.0 57.0L349.0 57.0L349.0 103.0L195.0 103.0z", "o"], ["path", "M195.0 109.0L349.0 109.0L349.0 155.0L195.0 155.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "football", "parts": [[16, "16", "r"]]}, {"lab": "tennis", "parts": [[8, "8", "b"], [8, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "football", "parts": [[16, "16", "r"]]}, {"lab": "tennis", "parts": [[8, "8", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["16 − 8 = ?"]}], [{"k": "bar", "rows": [{"lab": "football", "parts": [[16, "16", "r"]]}, {"lab": "tennis", "parts": [[8, "8", "b"], [8, "8", "w", "d"]]}]}, {"k": "eq", "rows": ["16 − 8 = 8"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["path", "M5.0 57.0L189.0 57.0L189.0 103.0L5.0 103.0z", "o"], ["path", "M5.0 109.0L189.0 109.0L189.0 155.0L5.0 155.0z", "o"], ["path", "M195.0 57.0L349.0 57.0L349.0 103.0L195.0 103.0z", "o"], ["path", "M195.0 109.0L349.0 109.0L349.0 155.0L195.0 155.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "football", "parts": [[16, "16", "r"]]}, {"lab": "tennis", "parts": [[8, "8", "b"], [8, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "football", "parts": [[16, "16", "r"]]}, {"lab": "tennis", "parts": [[8, "8", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["16 − 8 = ?"]}], [{"k": "bar", "rows": [{"lab": "football", "parts": [[16, "16", "r"]]}, {"lab": "tennis", "parts": [[8, "8", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["16 − 8 = ?"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose banana.",
+  "steps": [
+   "Find banana in the Fruit column.",
+   "Go across to the Children column.",
+   "Read the number in that box.",
+   "So 4 children chose banana."
+  ],
+  "why": "Each row pairs one thing with its number, so we read across the row.",
+  "say": [
+   "I find the row.",
+   "I slide across.",
+   "4 children chose banana."
+  ],
+  "answer": "4 children chose banana.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 5.0, 109.0, 184.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 5.0, 154.0, 46.0], ["arrow", 166.0, 149.0, 214.0, 149.0]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["ring", 195.0, 109.0, 154.0, 46.0]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 5.0, 154.0, 46.0], ["arrow", 166.0, 149.0, 214.0, 149.0]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 195.0, 109.0, 154.0, 46.0]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: how many more chose orange than banana.",
+  "steps": [
+   "Find orange and banana in the table.",
+   "Orange is 9 and banana is 4.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 9 − 4.",
+   "So 9 − 4 = 5. 5 more chose orange than banana."
+  ],
+  "why": "We match the 4 with 4. The part left over is the extra part.",
+  "say": [
+   "I line up the 2 bars.",
+   "I find the extra part.",
+   "9 − 4 = 5.",
+   "5 more chose orange."
+  ],
+  "answer": "9 − 4 = 5. 5 more chose orange.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 161.0, 154.0, 46.0], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "5", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = 5"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 161.0, 154.0, 46.0], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: how many children there are in all.",
+  "steps": [
+   "Find the Children column: 7, 4, 9 and 5.",
+   "Put all the rows together. Add 2 numbers first: 7 + 4 = 11.",
+   "Add the next number: 11 + 9 = 20.",
+   "Add the last number: 20 + 5.",
+   "So 20 + 5 = 25. There are 25 children in all."
+  ],
+  "why": "Each row is a part of the class. All the rows together make the whole class.",
+  "say": [
+   "I put all the rows together.",
+   "7 + 4 = 11.",
+   "11 + 9 = 20.",
+   "20 + 5 = 25."
+  ],
+  "answer": "7 + 4 + 9 + 5 = 25 children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We decide: is 1 half shaded?",
+  "steps": [
+   "The circle has 2 equal parts.",
+   "1 part is shaded.",
+   "So 1 of 2 equal parts is shaded. Yes, it is 1 half."
+  ],
+  "why": "1 half is 1 of 2 equal parts.",
+  "say": [
+   "2 equal parts.",
+   "1 part is shaded.",
+   "Yes, 1 half."
+  ],
+  "answer": "Yes, 1 half is shaded.",
+  "pic": {
+   "fp": "1pacnc0",
+   "see": [
+    ["Look at the circle. How many parts?", {"k": "own"}],
+    ["2 parts. Are they the same size?", {"k": "own", "marks": [["t", 28, 52, "1", "b", 40], ["t", 76, 52, "2", "b", 40]]}],
+    ["Yes, 2 equal parts. How many parts are blue?", {"k": "own", "marks": [["path", "M52 4A48 48 0 0 1 52 100Z", "o"]]}],
+    ["1 part is blue.", {"k": "own", "marks": [["path", "M52 4A48 48 0 0 1 52 100Z", "o"], ["t", 76, 52, "1", "b", 40]]}],
+    ["So decide: is it 1 half? Say yes or no.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many of each animal.",
+  "steps": [
+   "Cows: 1, 2. Write 2.",
+   "Sheep: count each one. Cross it off.",
+   "Birds: count each one. Cross it off.",
+   "So the table says cow 2, sheep 6, bird 3."
+  ],
+  "why": "Each row of the table shows one animal and how many there are.",
+  "say": [
+   "Count one kind.",
+   "Cross it off.",
+   "Write the number in its row."
+  ],
+  "answer": "Cow 2, sheep 6, bird 3.",
+  "pic": {
+   "fp": "18q5fwp",
+   "make": [
+    ["Put a red counter on each cow.", {"k": "own", "marks": [["dot", 316, 36, "r"], ["dot", 106, 106, "r"]], "crop": [-4, -4, 430, 150]}],
+    ["Put a green counter on each sheep.", {"k": "own", "marks": [["dot", 316, 36, "r"], ["dot", 106, 106, "r"], ["dot", 106, 36, "g"], ["dot", 246, 36, "g"], ["dot", 386, 36, "g"], ["dot", 36, 106, "g"], ["dot", 176, 106, "g"], ["dot", 246, 106, "g"]], "crop": [-4, -4, 430, 150]}],
+    ["Put an orange counter on each bird.", {"k": "own", "marks": [["dot", 316, 36, "r"], ["dot", 106, 106, "r"], ["dot", 106, 36, "g"], ["dot", 246, 36, "g"], ["dot", 386, 36, "g"], ["dot", 36, 106, "g"], ["dot", 176, 106, "g"], ["dot", 246, 106, "g"], ["dot", 36, 36, "o"], ["dot", 176, 36, "o"], ["dot", 316, 106, "o"]], "crop": [-4, -4, 430, 150]}],
+    ["Put the red counters in a row. How many cows?", {"k": "gk", "p": [["cu", [[2, "r"]], {"lab": "cows: ?"}]]}],
+    ["2 cows. Do the same with the green and orange counters. Count each color.", [{"k": "own", "marks": [["dot", 316, 36, "r"], ["dot", 106, 106, "r"], ["dot", 106, 36, "g"], ["dot", 246, 36, "g"], ["dot", 386, 36, "g"], ["dot", 36, 106, "g"], ["dot", 176, 106, "g"], ["dot", 246, 106, "g"], ["dot", 36, 36, "o"], ["dot", 176, 36, "o"], ["dot", 316, 106, "o"]], "crop": [-4, -4, 430, 150]}, {"k": "tab", "head": ["Animal", "Total"], "rows": [["cow", "2"], ["sheep", "?"], ["bird", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the animals. Look at the table. It has 3 rows.", {"k": "own"}],
+    ["Find the cows. Cross off each cow. How many?", {"k": "own", "marks": [["x", 290, 10, 52, 52], ["x", 80, 80, 52, 52], ["path", "M4 222H340V270H4Z", "o"]]}],
+    ["2 cows. Write 2 in the cow row.", {"k": "own", "marks": [["x", 290, 10, 52, 52], ["x", 80, 80, 52, 52], ["t", 267, 246, "2", "b", 26]]}],
+    ["Now the sheep. Point to each one and count.", {"k": "own", "marks": [["ring", 75, 5, 62, 62], ["ring", 215, 5, 62, 62], ["ring", 355, 5, 62, 62], ["ring", 5, 75, 62, 62], ["ring", 145, 75, 62, 62], ["ring", 215, 75, 62, 62], ["t", 267, 246, "2", "b", 26], ["t", 267, 298, "?", "b", 26]]}],
+    ["Now the birds. Point to each one and count.", {"k": "own", "marks": [["ring", 5, 5, 62, 62], ["ring", 145, 5, 62, 62], ["ring", 285, 75, 62, 62], ["t", 267, 246, "2", "b", 26], ["t", 267, 298, "?", "b", 26], ["t", 267, 350, "?", "b", 26]]}],
+    ["So write the number of sheep and the number of birds.", {"k": "own", "marks": [["t", 267, 246, "2", "b", 26], ["t", 267, 298, "?", "b", 26], ["t", 267, 350, "?", "b", 26]]}]
+   ]
+  },
+  "fill": ["6", "3"]
+ },
+ "wedo-3": {
+  "goal": "We find: how many of each shape.",
+  "steps": [
+   "Squares: 3 in the top row and 4 below.",
+   "Triangles: 1 in the top row and 4 below.",
+   "Circles: 5 in the top row and 1 below.",
+   "So the table says square 7, triangle 5, circle 6."
+  ],
+  "why": "We count one shape at a time. Each total goes in its row.",
+  "say": [
+   "Count one shape.",
+   "Cross it off.",
+   "Write the number in its row."
+  ],
+  "answer": "Square 7, triangle 5, circle 6.",
+  "pic": {
+   "fp": "yzlixj",
+   "make": [
+    ["Put a red counter on each square.", {"k": "own", "marks": [["dot", 141, 29, "r"], ["dot", 365, 29, "r"], ["dot", 477, 29, "r"], ["dot", 85, 85, "r"], ["dot", 141, 85, "r"], ["dot", 253, 85, "r"], ["dot", 365, 85, "r"]], "crop": [-3, -3, 512, 122]}],
+    ["Put a purple counter on each triangle.", {"k": "own", "marks": [["dot", 141, 29, "r"], ["dot", 365, 29, "r"], ["dot", 477, 29, "r"], ["dot", 85, 85, "r"], ["dot", 141, 85, "r"], ["dot", 253, 85, "r"], ["dot", 365, 85, "r"], ["dot", 253, 29, "p"], ["dot", 29, 85, "p"], ["dot", 309, 85, "p"], ["dot", 421, 85, "p"], ["dot", 477, 85, "p"]], "crop": [-3, -3, 512, 122]}],
+    ["Put a green counter on each circle.", {"k": "own", "marks": [["dot", 141, 29, "r"], ["dot", 365, 29, "r"], ["dot", 477, 29, "r"], ["dot", 85, 85, "r"], ["dot", 141, 85, "r"], ["dot", 253, 85, "r"], ["dot", 365, 85, "r"], ["dot", 253, 29, "p"], ["dot", 29, 85, "p"], ["dot", 309, 85, "p"], ["dot", 421, 85, "p"], ["dot", 477, 85, "p"], ["dot", 29, 29, "g"], ["dot", 85, 29, "g"], ["dot", 197, 29, "g"], ["dot", 309, 29, "g"], ["dot", 421, 29, "g"], ["dot", 197, 85, "g"]], "crop": [-3, -3, 512, 122]}],
+    ["Take off one color at a time. Count it. Which row does the number go in?", [{"k": "own", "marks": [["dot", 141, 29, "r"], ["dot", 365, 29, "r"], ["dot", 477, 29, "r"], ["dot", 85, 85, "r"], ["dot", 141, 85, "r"], ["dot", 253, 85, "r"], ["dot", 365, 85, "r"], ["dot", 253, 29, "p"], ["dot", 29, 85, "p"], ["dot", 309, 85, "p"], ["dot", 421, 85, "p"], ["dot", 477, 85, "p"], ["dot", 29, 29, "g"], ["dot", 85, 29, "g"], ["dot", 197, 29, "g"], ["dot", 309, 29, "g"], ["dot", 421, 29, "g"], ["dot", 197, 85, "g"]], "crop": [-3, -3, 512, 122]}, {"k": "tab", "head": ["Shape", "Total"], "rows": [["square", "?"], ["triangle", "?"], ["circle", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the shapes. Look at the table. It has 3 rows.", {"k": "own"}],
+    ["Start with the squares. Write on each one: 1, 2, 3.", {"k": "own", "marks": [["t", 141, 29, "1", "b", 24], ["t", 365, 29, "2", "b", 24], ["t", 477, 29, "3", "b", 24], ["t", 267, 218, "?", "b", 26]]}],
+    ["Count on in the next row. How many squares?", {"k": "own", "marks": [["t", 141, 29, "1", "b", 24], ["t", 365, 29, "2", "b", 24], ["t", 477, 29, "3", "b", 24], ["ring", 60, 60, 50, 50], ["ring", 116, 60, 50, 50], ["ring", 228, 60, 50, 50], ["ring", 340, 60, 50, 50], ["t", 267, 218, "?", "b", 26]]}],
+    ["Now the triangles. Point to each one and count.", {"k": "own", "marks": [["ring", 228, 4, 50, 50], ["ring", 4, 60, 50, 50], ["ring", 284, 60, 50, 50], ["ring", 396, 60, 50, 50], ["ring", 452, 60, 50, 50], ["t", 267, 270, "?", "b", 26]]}],
+    ["Now the circles. Point to each one and count.", {"k": "own", "marks": [["ring", 4, 4, 50, 50], ["ring", 60, 4, 50, 50], ["ring", 172, 4, 50, 50], ["ring", 284, 4, 50, 50], ["ring", 396, 4, 50, 50], ["ring", 172, 60, 50, 50], ["t", 267, 322, "?", "b", 26]]}],
+    ["So write each number in its row.", {"k": "own", "marks": [["t", 267, 218, "?", "b", 26], ["t", 267, 270, "?", "b", 26], ["t", 267, 322, "?", "b", 26]]}]
+   ]
+  },
+  "fill": ["7", "5", "6"]
+ },
+ "youdo-2": {
+  "goal": "We find: how many stars and how many circles.",
+  "steps": [
+   "Count the stars. Cross off each one.",
+   "Count the circles. Cross off each one.",
+   "So the table says star 4, circle 6."
+  ],
+  "why": "We count one kind at a time. Each total goes in its row.",
+  "say": [
+   "Count the stars.",
+   "Count the circles.",
+   "Write each number."
+  ],
+  "answer": "Star 4, circle 6.",
+  "pic": {
+   "fp": "1x6cb9u",
+   "make": [
+    ["Put a red counter on each star.", {"k": "own", "marks": [["dot", 141, 29, "r"], ["dot", 197, 29, "r"], ["dot", 253, 29, "r"], ["dot", 365, 29, "r"]], "crop": [-3, -3, 568, 64]}],
+    ["Put a green counter on each circle.", {"k": "own", "marks": [["dot", 141, 29, "r"], ["dot", 197, 29, "r"], ["dot", 253, 29, "r"], ["dot", 365, 29, "r"], ["dot", 29, 29, "g"], ["dot", 85, 29, "g"], ["dot", 309, 29, "g"], ["dot", 421, 29, "g"], ["dot", 477, 29, "g"], ["dot", 533, 29, "g"]], "crop": [-3, -3, 568, 64]}],
+    ["Take off the red counters. Count them. Then count the green counters.", [{"k": "own", "marks": [["dot", 141, 29, "r"], ["dot", 197, 29, "r"], ["dot", 253, 29, "r"], ["dot", 365, 29, "r"], ["dot", 29, 29, "g"], ["dot", 85, 29, "g"], ["dot", 309, 29, "g"], ["dot", 421, 29, "g"], ["dot", 477, 29, "g"], ["dot", 533, 29, "g"]], "crop": [-3, -3, 568, 64]}, {"k": "tab", "head": ["Shape", "Total"], "rows": [["star", "?"], ["circle", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the pictures. Look at the table. It has 2 rows.", {"k": "own"}],
+    ["Start with the stars. Write on each one: 1, 2.", {"k": "own", "marks": [["t", 141, 29, "1", "b", 24], ["t", 197, 29, "2", "b", 24], ["t", 267, 162, "?", "b", 26]]}],
+    ["Count on. How many stars?", {"k": "own", "marks": [["t", 141, 29, "1", "b", 24], ["t", 197, 29, "2", "b", 24], ["ring", 227, 3, 52, 52], ["ring", 339, 3, 52, 52], ["t", 267, 162, "?", "b", 26]]}],
+    ["Now the circles. Point to each one and count.", {"k": "own", "marks": [["ring", 3, 3, 52, 52], ["ring", 59, 3, 52, 52], ["ring", 283, 3, 52, 52], ["ring", 395, 3, 52, 52], ["ring", 451, 3, 52, 52], ["ring", 507, 3, 52, 52], ["t", 267, 214, "?", "b", 26]]}],
+    ["So write each number in its row.", {"k": "own", "marks": [["t", 267, 162, "?", "b", 26], ["t", 267, 214, "?", "b", 26]]}]
+   ]
+  },
+  "fill": ["4", "6"]
+ },
+ "wedo-1": {
+  "goal": "We find: the most popular sport.",
+  "steps": [
+   "Read the numbers: 16, 8, 3.",
+   "“Most popular” means the biggest number.",
+   "16 is the biggest number.",
+   "So circle football."
+  ],
+  "why": "The biggest number means the most children chose it.",
+  "say": [
+   "16 is the biggest.",
+   "Football is the most popular."
+  ],
+  "answer": "Football is the most popular sport. 16 is the biggest number.",
+  "pic": {
+   "fp": "n3udwi",
+   "make": [
+    ["Make a cube train for football: 16 cubes.", {"k": "bar", "rows": [{"lab": "football", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}],
+    ["Make a train for each row. Start at the same line.", {"k": "bar", "rows": [{"lab": "football", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "tennis", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "running", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
+    ["Now find the longest train. Which one is it?", [{"k": "bar", "rows": [{"lab": "football", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "tennis", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "running", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "cards", "items": ["football", "tennis", "running"], "w": 3}]]
+   ],
+   "see": [
+    ["Look at the table. Point to each number. Read it.", {"k": "own", "marks": [["path", "M194 56H350V206H194Z", "o"]]}],
+    ["The number is how many children. 16 children chose football. Draw the bar.", [{"k": "own", "marks": [["ring", 196, 57, 152, 46]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["football", "tennis", "running"], "vals": [16, 0, 0], "max": 18, "step": 2}]],
+    ["Draw a bar for each row.", [{"k": "own", "marks": [["path", "M194 56H350V206H194Z", "o"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["football", "tennis", "running"], "vals": [16, 8, 3], "max": 18, "step": 2}]],
+    ["“Most popular” means the biggest number of children. Look for the tallest bar.", [{"k": "own", "h": 170}, {"k": "chart", "as": "bar", "cats": ["football", "tennis", "running"], "vals": [16, 8, 3], "max": 18, "step": 2}]],
+    ["So circle the word under that bar.", [{"k": "chart", "as": "bar", "cats": ["football", "tennis", "running"], "vals": [16, 8, 3], "max": 18, "step": 2}, {"k": "cards", "items": ["football", "tennis", "running"], "w": 3}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the least popular fruit.",
+  "steps": [
+   "Read the numbers: 7, 4, 9, 5.",
+   "“Least popular” means the smallest number.",
+   "4 is the smallest number.",
+   "So circle banana."
+  ],
+  "why": "The smallest number means the fewest children chose it.",
+  "say": [
+   "4 is the smallest.",
+   "Banana is the least popular."
+  ],
+  "answer": "Banana is the least popular fruit. 4 is the smallest number.",
+  "pic": {
+   "fp": "lhjyu2",
+   "make": [
+    ["Make a cube train for apple: 7 cubes.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}],
+    ["Make a train for each row. Start at the same line.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["Now find the shortest train. Which one is it?", [{"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]
+   ],
+   "see": [
+    ["Look at the table. Point to each number. Read it.", {"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]]}],
+    ["The number is how many children. 7 children chose apple. Draw the bar.", [{"k": "own", "marks": [["ring", 196, 57, 152, 46]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 0, 0, 0], "max": 10, "step": 2}]],
+    ["Draw a bar for each row.", [{"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]],
+    ["“Least popular” means the smallest number of children. Look for the shortest bar.", [{"k": "own", "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]],
+    ["So circle the word under that bar.", [{"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the most popular fruit.",
+  "steps": [
+   "Read the numbers: 7, 4, 9, 5.",
+   "“Most popular” means the biggest number.",
+   "9 is the biggest number.",
+   "So circle orange."
+  ],
+  "why": "The biggest number means the most children chose it.",
+  "say": [
+   "9 is the biggest.",
+   "Orange is the most popular."
+  ],
+  "answer": "Orange is the most popular fruit. 9 is the biggest number.",
+  "pic": {
+   "fp": "1sdj0uv",
+   "make": [
+    ["Make a cube train for apple: 7 cubes.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}],
+    ["Make a train for each row. Start at the same line.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["Now find the longest train. Which one is it?", [{"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]
+   ],
+   "see": [
+    ["Look at the table. Point to each number. Read it.", {"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]]}],
+    ["The number is how many children. 7 children chose apple. Draw the bar.", [{"k": "own", "marks": [["ring", 196, 57, 152, 46]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 0, 0, 0], "max": 10, "step": 2}]],
+    ["Draw a bar for each row.", [{"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]],
+    ["“Most popular” means the biggest number of children. Look for the tallest bar.", [{"k": "own", "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]],
+    ["So circle the word under that bar.", [{"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the most popular pet.",
+  "steps": [
+   "Read the numbers: 5, 12, 7.",
+   "“Most popular” means the biggest number.",
+   "12 is the biggest number.",
+   "So circle dog."
+  ],
+  "why": "The biggest number means the most children chose it.",
+  "say": [
+   "12 is the biggest.",
+   "Dog is the most popular."
+  ],
+  "answer": "Dog is the most popular pet. 12 is the biggest number.",
+  "pic": {
+   "fp": "1ak1lh1",
+   "make": [
+    ["Make a cube train for cat: 5 cubes.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}],
+    ["Make a train for each row. Start at the same line.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "dog", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "fish", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
+    ["Now find the longest train. Which one is it?", [{"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "dog", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "fish", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "cards", "items": ["cat", "dog", "fish"], "w": 3}]]
+   ],
+   "see": [
+    ["Look at the table. Point to each number. Read it.", {"k": "own", "marks": [["path", "M194 56H350V206H194Z", "o"]]}],
+    ["The number is how many children. 5 children chose cat. Draw the bar.", [{"k": "own", "marks": [["ring", 196, 57, 152, 46]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["cat", "dog", "fish"], "vals": [5, 0, 0], "max": 14, "step": 2}]],
+    ["Draw a bar for each row.", [{"k": "own", "marks": [["path", "M194 56H350V206H194Z", "o"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["cat", "dog", "fish"], "vals": [5, 12, 7], "max": 14, "step": 2}]],
+    ["“Most popular” means the biggest number of children. Look for the tallest bar.", [{"k": "own", "h": 170}, {"k": "chart", "as": "bar", "cats": ["cat", "dog", "fish"], "vals": [5, 12, 7], "max": 14, "step": 2}]],
+    ["So circle the word under that bar.", [{"k": "chart", "as": "bar", "cats": ["cat", "dog", "fish"], "vals": [5, 12, 7], "max": 14, "step": 2}, {"k": "cards", "items": ["cat", "dog", "fish"], "w": 3}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Wafa right to add?",
+  "steps": [
+   "Orange has 9. Banana has 4.",
+   "9 + 4 = 13. That is both together, not how many more.",
+   "How many more is the gap. We subtract.",
+   "So 9 − 4 = 5. Wafa is not right. Circle No."
+  ],
+  "why": "How many more means the gap. We subtract to find the gap.",
+  "say": [
+   "Find the gap.",
+   "9 take away 4 is 5.",
+   "Wafa is not right."
+  ],
+  "answer": "No. To find how many more, we subtract. 9 − 4 = 5.",
+  "pic": {
+   "fp": "4gcbal",
+   "make": [
+    ["Make a cube train of 9 for orange.", {"k": "bar", "rows": [{"lab": "orange", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Make a cube train of 4 for banana. Start at the same line.", {"k": "bar", "rows": [{"lab": "orange", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "banana", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}],
+    ["Do we put the trains together, or look at the gap? Point to the gap.", {"k": "bar", "rows": [{"lab": "orange", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "banana", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [5, "gap ?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Find orange and banana.", {"k": "own", "marks": [["path", "M5 109H349V155H5Z", "o"], ["path", "M5 161H349V207H5Z", "o"]]}],
+    ["Draw 2 bars: orange 9 and banana 4.", [{"k": "own", "marks": [["path", "M5 109H349V155H5Z", "o"], ["path", "M5 161H349V207H5Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "o"]]}, {"lab": "banana", "parts": [[4, "4", "y"]]}]}]],
+    ["Wafa adds. 9 + 4 = ?", [{"k": "own", "marks": [["path", "M5 109H349V155H5Z", "o"], ["path", "M5 161H349V207H5Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Wafa", "parts": [[9, "9", "o"], [4, "4", "y"]], "top": "?"}]}]],
+    ["9 + 4 = 13. This is orange and banana children together.", [{"k": "own", "marks": [["path", "M5 109H349V155H5Z", "o"], ["path", "M5 161H349V207H5Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Wafa", "parts": [[9, "9", "o"], [4, "4", "y"]], "top": "13"}]}]],
+    ["“How many more” is the gap between the bars. Look at the gap.", [{"k": "own", "marks": [["path", "M5 109H349V155H5Z", "o"], ["path", "M5 161H349V207H5Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "o"]]}, {"lab": "banana", "parts": [[4, "4", "y"], [5, "?", "w", "d"]]}]}]],
+    ["So circle Yes or No. Then write how big the gap is.", [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "o"]]}, {"lab": "banana", "parts": [[4, "4", "y"], [5, "?", "w", "d"]]}]}, {"k": "cards", "items": ["Yes", "No", "9 − 4 = ?"], "w": 3}]]
+   ]
+  },
+  "fill": ["5", "5"]
+ }
+}

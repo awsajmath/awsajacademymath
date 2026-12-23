@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.K.G",
  "name": "Geometry",
  "grade": "K",
@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -59,7 +59,7 @@
     {
      "id": "K_Describe_position_forwards_and_backwards",
      "title": "Describe position - forwards and backwards",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "K.G.A.1"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -167,6 +167,46 @@
      ]
     },
     {
+     "id": "K_Part_whole_model",
+     "title": "Part-whole model",
+     "week": "W19",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Introduce_parts_and_wholes",
+     "title": "Introduce parts and wholes",
+     "week": "W19",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "K_Write_number_sentences",
+     "title": "Write number sentences",
+     "week": "W19",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "K_Patterns_with_2D_and_3D_shapes",
      "title": "Patterns with 2D and 3D shapes",
      "week": "W20",
@@ -203,46 +243,6 @@
      "pacings": [
       "S",
       "P",
-      "E"
-     ]
-    },
-    {
-     "id": "K_Introduce_parts_and_wholes",
-     "title": "Introduce parts and wholes",
-     "week": "W21",
-     "codes": [
-      "K.OA.A.1"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P"
-     ]
-    },
-    {
-     "id": "K_Part_whole_model",
-     "title": "Part-whole model",
-     "week": "W21",
-     "codes": [
-      "K.OA.A.3"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "K_Write_number_sentences",
-     "title": "Write number sentences",
-     "week": "W21",
-     "codes": [
-      "K.OA.A.1"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
       "E"
      ]
     }
@@ -429,7 +429,7 @@
       "level": "WARN",
       "where": "DOMAIN.K.G Domain",
       "rule": "sampled",
-      "msg": "\"Recognize and name 2D shapes\" (K_Recognise_and_name_2D_shapes, W18) has no item: the exam samples the lessons"
+      "msg": "\"Recognize and name 2D shapes\" (K_Recognise_and_name_2D_shapes, W19) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -447,31 +447,31 @@
       "level": "WARN",
       "where": "DOMAIN.K.G Domain",
       "rule": "sampled",
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W19) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
+      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W19) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
+      "msg": "\"Write number sentences\" (K_Write_number_sentences, W19) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
       "msg": "\"Patterns with 2D and 3D shapes\" (K_Patterns_with_2D_and_3D_shapes, W20) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.K.G Domain",
-      "rule": "sampled",
-      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W21) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.K.G Domain",
-      "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.K.G Domain",
-      "rule": "sampled",
-      "msg": "\"Write number sentences\" (K_Write_number_sentences, W21) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-k-g/domain-pre.pdf",
      "key": "domain-k-g/domain-pre-key.pdf",
      "pages": 3,
@@ -508,7 +508,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "track",
         "slug": "k-describe-position-forwards-and-backwards"
@@ -688,13 +688,18 @@
        "review": false,
        "ccss_label": "K.G.B.4",
        "prompt": "Mark each side. Count the sides. Write the name.",
-       "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a ________.",
+       "form_prompt": "Mark each side. Count the sides. Write the name. It has (a) ___ sides. It is a (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "5; pentagon",
        "accept": [
-        "5"
+        "5; pentagon",
+        "5, pentagon",
+        "5; a pentagon",
+        "5, a pentagon",
+        "five; pentagon",
+        "five, pentagon"
        ],
        "paper_answer": "It has 5 sides",
        "answer_full": "It has 5 sides. It is a pentagon.",
@@ -738,13 +743,20 @@
        "review": false,
        "ccss_label": "K.G.B.4",
        "prompt": "Kim says it is a square. Circle Yes or No.",
-       "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+       "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "No; 6; hexagon",
        "accept": [
-        "6"
+        "No; 6; hexagon",
+        "No, 6, hexagon",
+        "no; 6; hexagon",
+        "no, 6, hexagon",
+        "No; 6; a hexagon",
+        "No, 6, a hexagon",
+        "no; 6; a hexagon",
+        "no, 6, a hexagon"
        ],
        "paper_answer": "No",
        "answer_full": "No. It has 6 sides. It is a hexagon.",
@@ -983,10 +995,10 @@
        ]
       }
      ],
-     "week": "W17"
+     "week": "W21"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-k-g/domain-post.pdf",
      "key": "domain-k-g/domain-post-key.pdf",
      "pages": 3,
@@ -1001,12 +1013,22 @@
        "review": false,
        "ccss_label": "K.G.A.1",
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 3rd square",
+       "answer": "3",
        "accept": [
+        "3",
+        "three",
+        "3rd",
+        "third",
+        "the 3rd",
+        "square 3",
+        "3rd square",
+        "the 3rd square",
+        "third square",
+        "the third square",
         "a dot in the 3rd square"
        ],
        "paper_answer": "a dot in the 3rd square",
@@ -1023,7 +1045,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "track",
         "slug": "k-describe-position-forwards-and-backwards"
@@ -1254,13 +1276,26 @@
        "review": false,
        "ccss_label": "K.G.B.4",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. A ________ has ___ sides.",
+       "form_prompt": "Count the sides. Write the name. A (a) ___ has (b) ___ sides. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "square; 4",
        "accept": [
-        "4"
+        "square; 4",
+        "square, 4",
+        "a square; 4",
+        "a square, 4",
+        "square; four",
+        "square, four",
+        "rhombus; 4",
+        "rhombus, 4",
+        "a rhombus; 4",
+        "a rhombus, 4",
+        "rhombus; four",
+        "rhombus, four",
+        "A square has 4 sides",
+        "A rhombus has 4 sides"
        ],
        "paper_answer": "A square has 4 sides",
        "answer_full": "A square has 4 sides.",
@@ -1306,11 +1341,13 @@
        "prompt": "Draw over the dashed lines. Count the sides.",
        "form_prompt": "Draw over the dashed lines. Count the sides. ___ sides",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a rectangle · 4",
+       "answer": "4",
        "accept": [
-        "a rectangle · 4"
+        "4",
+        "four",
+        "4 sides"
        ],
        "paper_answer": "a rectangle",
        "answer_full": "a rectangle · 4 sides",

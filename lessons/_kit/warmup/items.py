@@ -136,7 +136,7 @@ def two_pencils(a, b, lined):
 def num_line_arrow(lo, hi, step, at, ticks=10):
     """A number line from lo to hi with `ticks` intervals, end labels and the middle label; an arrow to `at`.
     Drawn compact (330 wide) with big labels, so it still reads at homework-card size."""
-    W, x0, y = 330, 34, 44
+    W, x0, y = 330, max(34, round(len(f'{hi:,}') * 6.8)), 44
     X = lambda v: x0 + W * (v - lo) / (hi - lo)
     b = f'<line x1="{x0 - 10}" y1="{y}" x2="{x0 + W + 10}" y2="{y}" stroke="#222" stroke-width="3.5"/>'
     for i in range(ticks + 1):

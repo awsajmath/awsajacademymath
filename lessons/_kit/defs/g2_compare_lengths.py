@@ -1,6 +1,6 @@
 """G2 · Compare lengths. WRM Y3 Spring Block 2 (Length and perimeter) Step 7.
 Sources: the step's teaching slides (circle the longer of two, 120 cm vs 2 m, sort shorter or longer than 1 m, order
-heights, Tommy 1 m 12 cm) and worksheet, plus its Guide D teaching guide. Pictures (defs/_yb32.py): lettered bars
+heights, Tamim 1 m 12 cm) and worksheet, plus its Guide D teaching guide. Pictures (defs/_yb32.py): lettered bars
 lined up at a start line, a double number line. Same unit first, then compare.
 CCSS test (MD Q5, 2.MD.A.4): measure the length and the width of a real book in cm and find the difference.
 Other test formats: true or false, circle all that apply, explain, ordering, a 2-step problem with a grid."""
@@ -170,7 +170,7 @@ finish(L, {
           ["1. Measure the length.", "2. Measure the width.", "3. Length − width."], "Frame: “The length is ___ cm. The width is ___ cm.”",
           "Use a meter stick for long sides.", "Adding. Response: “Compare: the gap is the difference.”", tell="“Start at 0. Write cm.”", tools=[RU],
           reveals="Measures two lengths and subtracts (assessment format)."),
-        N("In this problem we decide if Huda is right and explain.", "Huda compared 9 and 85 in different units. 9 cm = 90 mm, and 90 &gt; 85, so 9 cm is longer.",
+        N("In this problem we decide if Huda is right and explain.", "Huda’s answer is right, but her reason is wrong: 9 cm and 85 mm have different units. 9 cm = 90 mm, and 90 &gt; 85, so 9 cm is longer.",
           ["1. 9 cm = 90 mm.", "2. 90 &gt; 85.", "3. Circle 9 cm is longer. Explain."], "Frame: “9 cm is longer because ___.”",
           "Ruler: show 9 cm and 85 mm.", "Agreeing because 85 &gt; 9. Response: “Are the units the same?”", tell="“Explain with the same unit.”", tools=[CV("cm-mm", [9])],
           reveals="Explains why the unit matters."),

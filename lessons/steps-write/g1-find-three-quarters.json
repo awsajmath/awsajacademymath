@@ -1,0 +1,436 @@
+{
+ "exit-0": {
+  "goal": "We find: three fourths of 8.",
+  "steps": [
+   "Share 8 into 4 equal groups.",
+   "Each group has 2. One fourth of 8 is 2.",
+   "Three fourths is 3 groups: 2 + 2 + 2.",
+   "Count the 3 groups in 2s: 2, 4, and one more 2.",
+   "So three fourths of 8 is 6."
+  ],
+  "why": "Each fourth of 8 is 2, and 3 groups of 2 make 6.",
+  "say": [
+   "One fourth of 8 is 2.",
+   "Three fourths is 3 groups.",
+   "2 + 2 + 2 = 6."
+  ],
+  "answer": "Three fourths of 8 is 6.",
+  "note": "The answer key is empty; the answer 6 is from the guide.",
+  "keep": [{"k": "own", "crop": [0, 0, 498, 160]}, {"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "2", "k", 30], ["t", 312, 136, "2", "k", 30], ["t", 438, 136, "2", "k", 30]]}, [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "2", "k", 30], ["t", 312, 136, "2", "k", 30]]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 36]]}], [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "4", "k", 30], ["t", 312, 136, "?", "k", 30]]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 36]]}], [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "b", 30], ["t", 186, 136, "4", "b", 30], ["t", 312, 136, "6", "b", 30]]}, {"k": "gk", "p": [["eq", "3/4 of 8 = {b:6}", 44]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: three fourths of 20.",
+  "steps": [
+   "Share 20 into 4 equal groups.",
+   "Each group has 5. One fourth of 20 is 5.",
+   "Three fourths is 3 groups: 5 + 5 + 5.",
+   "Count: 5, 10, 15.",
+   "So three fourths of 20 is 15."
+  ],
+  "why": "Each fourth of 20 is 5, and 3 groups of 5 make 15.",
+  "say": [
+   "One fourth of 20 is 5.",
+   "Three fourths is 3 groups.",
+   "5 + 5 + 5 = 15."
+  ],
+  "answer": "Three fourths of 20 is 15."
+ },
+ "ido-0": {
+  "goal": "We find: one fourth of 8 and three fourths of 8.",
+  "steps": [
+   "Share 8 into 4 equal groups.",
+   "Each group has 2, so 1/4 of 8 = 2.",
+   "Three fourths is 3 groups: 2 + 2 + 2.",
+   "Count: 2, 4, 6.",
+   "So 1/4 of 8 is 2, and 3/4 of 8 is 6."
+  ],
+  "why": "8 makes 4 equal groups of 2, and 3 of those groups make 6.",
+  "say": [
+   "One fourth of 8 is 2.",
+   "Three fourths is 3 groups.",
+   "2 + 2 + 2 = 6."
+  ],
+  "answer": "One fourth of 8 is 2, and three fourths of 8 is 6."
+ },
+ "ido-1": {
+  "goal": "We find: three fourths of 12 with the bar model.",
+  "steps": [
+   "The bar shows 12 in 4 equal parts.",
+   "Each part is 3. One fourth of 12 is 3.",
+   "Three fourths is 3 parts: 3 + 3 + 3.",
+   "Count: 3, 6, 9.",
+   "So three fourths of 12 is 9."
+  ],
+  "why": "Each of the 4 equal parts is 3, and 3 parts make 9.",
+  "say": [
+   "12 in 4 equal parts.",
+   "Each part is 3.",
+   "3 + 3 + 3 = 9."
+  ],
+  "answer": "Three fourths of 12 is 9."
+ },
+ "pre-1": {
+  "goal": "We find: how many fourths are shaded.",
+  "steps": [
+   "Count the equal parts in the bar: 4.",
+   "4 equal parts are fourths.",
+   "Count only the shaded parts: 3.",
+   "So three fourths are shaded."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is three fourths.",
+  "say": [
+   "The bar has 4 equal parts.",
+   "3 parts are shaded.",
+   "Three fourths are shaded."
+  ],
+  "answer": "Three fourths are shaded."
+ },
+ "wedo-0": {
+  "goal": "We find: one fourth of 16 and three fourths of 16 with the array.",
+  "steps": [
+   "The array has 4 equal rows of 4.",
+   "1 row is one fourth, so 1/4 of 16 = 4.",
+   "Three fourths is 3 rows: 4 + 4 + 4.",
+   "Count: 4, 8, 12.",
+   "So 1/4 of 16 is 4, and 3/4 of 16 is 12."
+  ],
+  "why": "16 makes 4 equal rows of 4, and 3 rows make 12.",
+  "say": [
+   "1 row is one fourth.",
+   "One fourth of 16 is 4.",
+   "4 + 4 + 4 = 12."
+  ],
+  "answer": "One fourth of 16 is 4, and three fourths of 16 is 12."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Ebtisam right that three fourths of 12 is 3?",
+  "steps": [
+   "Share 12 into 4 equal groups.",
+   "Each group has 3. That is one fourth.",
+   "Three fourths is 3 groups: 3 + 3 + 3 = 9.",
+   "Ebtisam found one fourth, not three fourths.",
+   "So Ebtisam is not right. Circle No."
+  ],
+  "why": "3 is only one fourth of 12; three fourths of 12 is 9.",
+  "say": [
+   "3 is one fourth of 12.",
+   "Three fourths is 3 groups.",
+   "3 + 3 + 3 = 9.",
+   "Ebtisam is not right."
+  ],
+  "answer": "Ebtisam is not right: three fourths of 12 is 9, not 3.",
+  "pic": {
+   "fp": "qysdqk",
+   "make": [
+    ["Take 12 counters and 4 cups.", {"k": "grp", "n": 4, "each": 0, "left": 12}],
+    ["Share the counters: 1 in each cup, again and again.", {"k": "grp", "n": 4, "each": 2, "left": 4}],
+    ["All 12 are shared. Take 3 cups. Count them.", {"k": "grp", "n": 4, "each": 3, "ring": [0, 1, 2]}]
+   ],
+   "see": [
+    ["Read what Ebtisam says. Look at the 12 counters.", {"k": "own"}],
+    ["The 4 plates are equal. 1 plate is one fourth. Count it.", {"k": "own", "marks": [["ring", 3, 3, 110, 110]]}],
+    ["Three fourths is 3 plates. Count the counters on 3 plates.", {"k": "own", "marks": [["path", "M3 3H357V113H3Z", "b"]]}],
+    ["So is it 3? Circle Yes or No.", [{"k": "own", "marks": [["path", "M3 3H357V113H3Z", "b"]], "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the number in each part and three fourths of 20.",
+  "steps": [
+   "Share 20 into the 4 equal parts.",
+   "Each part is 5. Write 5 in each part.",
+   "Three fourths is 3 parts: 5 + 5 + 5.",
+   "Count: 5, 10, 15.",
+   "So each part is 5, and 3/4 of 20 is 15."
+  ],
+  "why": "Each of the 4 equal parts holds 5, and 3 parts make 15.",
+  "say": [
+   "20 in 4 equal parts.",
+   "Each part is 5.",
+   "5 + 5 + 5 = 15."
+  ],
+  "answer": "Each part is 5, and three fourths of 20 is 15."
+ },
+ "wedo-3": {
+  "goal": "We find: three fourths of 8, and circle the answer.",
+  "steps": [
+   "Share 8 into 4 equal groups: 2 in each.",
+   "One fourth of 8 is 2.",
+   "Three fourths is 3 groups: 2 + 2 + 2 = 6.",
+   "Find 6 in the choices: B.",
+   "So circle B, 6."
+  ],
+  "why": "Three groups of 2 make 6; 2 is only one fourth of 8.",
+  "say": [
+   "One fourth of 8 is 2.",
+   "Three fourths is 3 groups.",
+   "2 + 2 + 2 = 6.",
+   "I circle B."
+  ],
+  "answer": "B: three fourths of 8 is 6."
+ },
+ "youdo-0": {
+  "goal": "We find: three fourths of 4.",
+  "steps": [
+   "Share 4 into 4 equal groups: 1 in each.",
+   "One fourth of 4 is 1.",
+   "Three fourths is 3 groups: 1 + 1 + 1.",
+   "So three fourths of 4 is 3."
+  ],
+  "why": "Each fourth of 4 is 1, and 3 groups of 1 make 3.",
+  "say": [
+   "One fourth of 4 is 1.",
+   "Three fourths is 3 groups.",
+   "1 + 1 + 1 = 3."
+  ],
+  "answer": "Three fourths of 4 is 3."
+ },
+ "youdo-1": {
+  "goal": "We find: three fourths of 8.",
+  "steps": [
+   "Share 8 into 4 equal groups: 2 in each.",
+   "One fourth of 8 is 2.",
+   "Count 3 groups, not 1: 2, 4, 6.",
+   "So three fourths of 8 is 6."
+  ],
+  "why": "Each fourth of 8 is 2, and 3 groups of 2 make 6.",
+  "say": [
+   "One fourth of 8 is 2.",
+   "Three fourths is 3 groups.",
+   "2, 4, 6."
+  ],
+  "answer": "Three fourths of 8 is 6."
+ },
+ "youdo-2": {
+  "goal": "We find: three fourths of 12 with the array.",
+  "steps": [
+   "The array has 4 equal rows of 3.",
+   "1 row is one fourth: 3.",
+   "Three fourths is 3 rows.",
+   "Count: 3, 6, 9.",
+   "So three fourths of 12 is 9."
+  ],
+  "why": "Each row of 3 is one fourth of 12, and 3 rows make 9.",
+  "say": [
+   "1 row is one fourth.",
+   "1 row is 3.",
+   "3, 6, 9."
+  ],
+  "answer": "Three fourths of 12 is 9."
+ },
+ "youdo-3": {
+  "goal": "We find: the number in each part and three fourths of 24.",
+  "steps": [
+   "Share 24 into the 4 equal parts.",
+   "Each part is 6. Write 6 in each part.",
+   "Three fourths is 3 parts.",
+   "Count: 6, 12, 18.",
+   "So each part is 6, and 3/4 of 24 is 18."
+  ],
+  "why": "Each of the 4 equal parts holds 6, and 3 parts make 18.",
+  "say": [
+   "24 in 4 equal parts.",
+   "Each part is 6.",
+   "6, 12, 18."
+  ],
+  "answer": "Each part is 6, and three fourths of 24 is 18."
+ },
+ "youdo-4": {
+  "goal": "We find: 2/4 of 8 and 3/4 of 8 to complete the pattern.",
+  "steps": [
+   "1/4 of 8 = 2, so each fourth is 2.",
+   "2/4 is 2 groups: 2 + 2 = 4.",
+   "3/4 is 3 groups: 2 + 2 + 2 = 6.",
+   "So 2/4 of 8 is 4, and 3/4 of 8 is 6."
+  ],
+  "why": "Each fourth of 8 is 2, so each step adds 2 more: 2, 4, 6.",
+  "say": [
+   "Each fourth of 8 is 2.",
+   "Two fourths is 4.",
+   "Three fourths is 6."
+  ],
+  "answer": "Two fourths of 8 is 4, and three fourths of 8 is 6."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is greater, 3/4 of 12 or 1/2 of 12?",
+  "steps": [
+   "Share 12 into 4 equal groups: 3 in each.",
+   "Three fourths is 3 groups: 3 + 3 + 3 = 9.",
+   "Share 12 into 2 equal groups: 6 in each.",
+   "One half of 12 is 6.",
+   "9 is greater than 6.",
+   "So circle 3/4 of 12."
+  ],
+  "why": "Three fourths of 12 is 9 and one half of 12 is 6, and 9 is greater than 6.",
+  "say": [
+   "Three fourths of 12 is 9.",
+   "One half of 12 is 6.",
+   "9 is greater."
+  ],
+  "answer": "Three fourths of 12 is greater, because 9 is greater than 6.",
+  "pic": {
+   "fp": "gaame7",
+   "make": [
+    ["Share 12 counters into 4 cups. Take 3 cups: three fourths.", {"k": "grp", "n": 4, "each": 3, "ring": [0, 1, 2]}],
+    ["Share 12 counters into 2 cups. Take 1 cup: one half.", {"k": "grp", "n": 2, "each": 6, "ring": [0]}],
+    ["Put the counters you took in 2 rows. Which row is longer?", {"k": "gk", "p": [["col", ["cu", [[9, "r"]], {"per": 11, "lab": "three fourths"}], ["cu", [[6, "r"]], {"per": 11, "lab": "one half"}]]]}]
+   ],
+   "see": [
+    ["The whole bar is 12. It has 4 equal parts of 3.", {"k": "own", "crop": [0, -18, 352, 136]}],
+    ["Three fourths is 3 of the 4 parts. Draw a line under them.", {"k": "own", "marks": [["line", 8, 134, 259, 134, "b"], ["t", 306, 142, "3/4", "b", 24]], "crop": [0, -18, 352, 222]}],
+    ["One half is 2 of the 4 parts. Draw a line under them.", {"k": "own", "marks": [["line", 8, 134, 259, 134, "b"], ["t", 306, 142, "3/4", "b", 24], ["line", 8, 176, 174, 176, "g"], ["t", 216, 176, "1/2", "g", 24]], "crop": [0, -18, 352, 222]}],
+    ["So circle the one that is greater.", [{"k": "own", "marks": [["line", 8, 134, 259, 134, "b"], ["t", 306, 142, "3/4", "b", 24], ["line", 8, 176, 174, 176, "g"], ["t", 216, 176, "1/2", "g", 24]], "crop": [0, -18, 352, 222], "h": 240}, {"k": "cards", "items": ["3/4 of 12", "1/2 of 12"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: three fourths of 40, and explain how.",
+  "steps": [
+   "One fourth of 40 is 10.",
+   "Three fourths is 3 parts of 10.",
+   "Add the 3 parts.",
+   "So 10 + 10 + 10 = 30. Three fourths of 40 is 30."
+  ],
+  "why": "Each fourth of 40 is 10. We can also take 1 fourth away: 40 − 10 = 30.",
+  "say": [
+   "One fourth of 40 is 10.",
+   "Three fourths is 3 parts.",
+   "10 + 10 + 10 = 30."
+  ],
+  "answer": "Three fourths of 40 is 30, because 10 + 10 + 10 = 30 (or 40 − 10 = 30).",
+  "pic": {
+   "fp": "x9k018",
+   "make": [
+    ["Take 4 rods. Each rod is 10. This is 40.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}],
+    ["Put 1 rod in each fourth.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1/4"}], ["b10", 0, 1, 0, {"lab": "1/4"}], ["b10", 0, 1, 0, {"lab": "1/4"}], ["b10", 0, 1, 0, {"lab": "1/4"}], {"gap": 50}]]}],
+    ["Push 3 rods together. This is three fourths. Count them in tens.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3/4"}], ["b10", 0, 1, 0, {"lab": "1/4"}], {"gap": 70}]]}]
+   ],
+   "see": [
+    ["The whole bar is 40. One fourth is 10.", {"k": "own", "marks": [["ring", 9, 52, 89, 56]], "crop": [0, -18, 392, 140]}],
+    ["All 4 parts are equal. Write 10 in each part.", {"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30]], "crop": [0, -18, 392, 140]}],
+    ["Three fourths is 3 parts. Draw a line around them.", {"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30], ["path", "M3 45H294V115H3Z", "g"]], "crop": [0, -18, 392, 140]}],
+    ["Jump 10 for each of the 3 parts.", [{"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30], ["path", "M3 45H294V115H3Z", "g"]], "crop": [0, -18, 392, 140], "h": 150}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "lab": [0, 40], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]], "ask": [30]}]],
+    ["So write three fourths of 40. Say how you know.", [{"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30], ["path", "M3 45H294V115H3Z", "g"]], "crop": [0, -18, 392, 140], "h": 150}, {"k": "eq", "rows": ["10 + 10 + 10 = ?", "3/4 of 40 = ?"]}]]
+   ]
+  },
+  "fill": ["30", "30"]
+ },
+ "youdo-7": {
+  "goal": "We find: how many dates Sara eats, and how many are left.",
+  "steps": [
+   "Share 16 dates into 4 equal groups. How many in each?",
+   "One fourth of 16 is 4.",
+   "Sara eats 3 groups: 4 + 4 + 4. The last group is left.",
+   "So 1: Sara eats 12 dates. 2: 4 dates are left."
+  ],
+  "why": "Three fourths of 16 is 12, and 16 − 12 leaves 4 dates.",
+  "say": [
+   "One fourth of 16 is 4.",
+   "She eats 12 dates.",
+   "16 − 12 = 4.",
+   "4 dates are left."
+  ],
+  "answer": "Sara eats 12 dates, and 4 dates are left.",
+  "keep": [2, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"], [4, "4", "y"]], "top": "16 dates"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "b"]], "top": "16 dates", "under": [[0, 2, "eats ?"], [3, 3, "left ?"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "b"]], "top": "16 dates", "under": [[0, 2, "eats 12"], [3, 3, "left 4"]]}]}]
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 6 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 6 is 2 and 4.",
+   "10 and 4 more is 14.",
+   "So 8 + 6 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "8 and 2 make 10.",
+   "6 is 2 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "8 + 6 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 20 − 7 = ?",
+  "steps": [
+   "20 is 10 and 10.",
+   "Think 10 − 7 = 3.",
+   "10 and 3 make 13.",
+   "So 20 − 7 = 13."
+  ],
+  "why": "One 10 stays. 10 − 7 = 3. Check: 13 + 7 = 20.",
+  "say": [
+   "20 is 10 and 10.",
+   "10 − 7 = 3.",
+   "20 − 7 = 13."
+  ],
+  "answer": "20 − 7 = 13."
+ },
+ "warm-1": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Draw a bar for 10 in 2 equal parts.",
+   "Share 10 into 2 equal parts. 5 in each part.",
+   "So half of 10 = 5."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "Half of 10 is 5."
+  ],
+  "answer": "Half of 10 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: how many in each group when we share 8 into 4.",
+  "steps": [
+   "Deal 8 counters into 4 groups, 1 at a time.",
+   "Count the counters in 1 group.",
+   "So there are 2 in each group."
+  ],
+  "why": "Dealing 1 at a time keeps every group the same.",
+  "say": [
+   "Deal 1 at a time.",
+   "Count 1 group.",
+   "2 in each group."
+  ],
+  "answer": "2 in each group."
+ },
+ "warm-2": {
+  "goal": "We find: 45 + 10 = ?",
+  "steps": [
+   "Add the tens: 4 + 1 = 5 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 10 = 55."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 10 = 55."
+  ],
+  "answer": "45 + 10 = 55."
+ },
+ "pre-2": {
+  "goal": "We decide: are the 4 groups equal?",
+  "steps": [
+   "Count each plate: 3, 3, 2, 4.",
+   "The numbers are not all the same.",
+   "So no, the groups are not equal."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "3, 3, 2 and 4.",
+   "They are not the same.",
+   "The groups are not equal."
+  ],
+  "answer": "No, the 4 groups are not equal.",
+  "pic": {
+   "fp": "10syzr",
+   "see": [
+    ["Look at the 4 plates. Count each plate.", {"k": "own"}],
+    ["Write the number under each plate.", {"k": "own", "marks": [["t", 58, 132, "3", "r", 30], ["t", 180, 132, "3", "r", 30], ["t", 302, 132, "2", "r", 30], ["t", 424, 132, "4", "r", 30]], "crop": [0, 0, 482, 154]}],
+    ["So are all 4 numbers the same? Circle.", [{"k": "own", "marks": [["t", 58, 132, "3", "r", 30], ["t", 180, 132, "3", "r", 30], ["t", 302, 132, "2", "r", 30], ["t", 424, 132, "4", "r", 30]], "crop": [0, 0, 482, 154], "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ }
+}

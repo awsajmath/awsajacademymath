@@ -1,0 +1,715 @@
+{
+ "youdo-1": {
+  "goal": "We decide: are the shaded parts the same size? Then we complete 1/3 = ?/6.",
+  "steps": [
+   "The 2 bars are the same length.",
+   "Look where the shading ends on each bar.",
+   "Count the shaded sixths. Write this number over 6.",
+   "So both end at the same place. Circle Yes. 1/3 = 2/6."
+  ],
+  "why": "The same shaded length means the same amount.",
+  "say": [
+   "The shading ends at the same place.",
+   "Yes, the same size.",
+   "1 third equals 2 sixths."
+  ],
+  "answer": "Yes, the shaded parts are the same size: 1/3 = 2/6.",
+  "pic": {
+   "fp": "1khh0ab",
+   "make": [
+    ["Put a 1/3 strip on the table. The other 2 thirds are white.", {"k": "bar", "rows": [{"lab": "1/3", "parts": [[2, "1/3", "o"], [2, "", "w"], [2, "", "w"]]}]}],
+    ["Put 1/6 strips under it, one by one. Start at the left end.", {"k": "bar", "rows": [{"lab": "1/3", "parts": [[2, "1/3", "o"], [2, "", "w"], [2, "", "w"]]}, {"lab": "1/6 strips", "parts": [[1, "1/6", "g"], [1, "?", "w", "d"]]}]}],
+    ["Stop at the end of 1/3. How many sixths did you use?", {"k": "bar", "rows": [{"lab": "1/3", "parts": [[2, "1/3", "o"], [2, "", "w"], [2, "", "w"]]}, {"lab": "1/6 strips", "parts": [[1, "1/6", "g"], [1, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. They are the same length. One has 3 parts, one has 6.", {"k": "own", "marks": []}],
+    ["Top bar: 1/3 is shaded. Put a line at the end of the shading.", {"k": "own", "marks": [["line", 84, 20, 84, 72, "r"]]}],
+    ["Go straight down. Does the shading end at the line on the bottom bar?", [{"k": "own", "marks": [["line", 84, 20, 84, 184, "r"]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]],
+    ["So circle Yes or No. Then count the shaded sixths. Write the number over 6.", [{"k": "own", "marks": [["line", 84, 20, 84, 184, "r"], ["ring", 260, 115, 56, 80]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "box": ["2"]
+ },
+ "pre-1": {
+  "goal": "We find: the common factors of 20 and 24.",
+  "steps": [
+   "Find the pairs of 20: 1 × 20, 2 × 10, 4 × 5.",
+   "The factors of 20 are 1, 2, 4, 5, 10, 20.",
+   "The factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24.",
+   "Ring each number that is in both lists.",
+   "So the common factors of 20 and 24 are 1, 2 and 4."
+  ],
+  "why": "1, 2 and 4 divide both 20 and 24 with no remainder.",
+  "say": [
+   "A common factor divides both.",
+   "Ring the ones in both lists.",
+   "Common factors: 1, 2 and 4."
+  ],
+  "answer": "The common factors of 20 and 24 are 1, 2 and 4."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-3": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 6,750 rounded to the nearest 1,000.",
+  "steps": [
+   "6,750 is between 6,000 and 7,000.",
+   "Mark halfway: 6,500.",
+   "6,750 is after halfway.",
+   "6,750 is nearer 7,000 than 6,000.",
+   "So 6,750 rounds to 7,000."
+  ],
+  "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
+  "say": [
+   "6,750 is between 6,000 and 7,000.",
+   "It is after halfway.",
+   "6,750 rounds to 7,000."
+  ],
+  "answer": "6,750 rounds to 7,000."
+ },
+ "pre-0": {
+  "goal": "We find: the missing numerator in 1/2 = ?/6.",
+  "steps": [
+   "Look at the denominators: 2 × 3 = 6.",
+   "Do the same to the numerator: 1 × 3 = 3.",
+   "So 1/2 = 3/6."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "2 × 3 = 6.",
+   "1 × 3 = 3."
+  ],
+  "answer": "1/2 = 3/6. The missing numerator is 3."
+ },
+ "wedo-0": {
+  "goal": "We find: the sixths and twelfths that are the same as 2/3.",
+  "steps": [
+   "Find 2/3 on the fraction wall: 3 equal parts, 2 shaded.",
+   "Sixths row: count up to the gold line: 4.",
+   "Twelfths row: count up to the gold line: 8.",
+   "So 2/3 = 4/6 = 8/12."
+  ],
+  "why": "All three rows are shaded to the same length, so the fractions are equal.",
+  "say": [
+   "Same length, same value.",
+   "2/3 = 4/6 = 8/12."
+  ],
+  "answer": "2/3 = 4/6 = 8/12."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers in 1/2 = ?/4 = ?/8.",
+  "steps": [
+   "Fourths: 2 × 2 = 4, so 1 × 2 = 2.",
+   "Eighths: 2 × 4 = 8, so 1 × 4 = 4.",
+   "So 1/2 = 2/4 = 4/8."
+  ],
+  "why": "Multiplying the numerator and the denominator by the same number keeps the same value.",
+  "say": [
+   "Top and bottom, same number.",
+   "1/2 = 2/4 = 4/8."
+  ],
+  "answer": "1/2 = 2/4 = 4/8."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, 1/3 or 1/5.",
+  "steps": [
+   "Draw 2 bars the same length, in 3 and 5 equal parts.",
+   "Shade 1 part on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Thirds are bigger parts than fifths.",
+   "So 1/3 is greater. Circle 1/3."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 1 part.",
+   "More parts, smaller parts.",
+   "1/3 is greater."
+  ],
+  "answer": "1/3 is greater."
+ },
+ "pre-2": {
+  "goal": "We decide: are the shaded parts of 1/2 and 2/4 the same size?",
+  "steps": [
+   "The 2 bars are the same length.",
+   "Look where the shading ends on each bar.",
+   "So the shading ends at the same place. Yes, 1/2 = 2/4."
+  ],
+  "why": "The same shaded length means the same amount.",
+  "say": [
+   "Look where the shading ends.",
+   "It ends at the same place.",
+   "1 half equals 2 fourths."
+  ],
+  "answer": "Yes. The shaded parts are the same size: 1/2 = 2/4.",
+  "pic": {
+   "fp": "n7kg2b",
+   "see": [
+    ["Look at the 2 bars. They are the same length. One shows 1/2, one shows 2/4.", {"k": "own", "marks": [["t", 206, 19, "1/2", "b", 24], ["t", 206, 57, "2/4", "b", 24]], "crop": [-2, -4, 226, 84]}],
+    ["Top bar: 1 of 2 parts is shaded. Put a line at the end of the shading.", {"k": "own", "marks": [["t", 206, 19, "1/2", "b", 24], ["t", 206, 57, "2/4", "b", 24], ["line", 94, 0, 94, 38, "r"]], "crop": [-2, -4, 226, 84]}],
+    ["Go straight down. Where does the shading end on the bottom bar?", {"k": "own", "marks": [["t", 206, 19, "1/2", "b", 24], ["t", 206, 57, "2/4", "b", 24], ["line", 94, 0, 94, 76, "r"]], "crop": [-2, -4, 226, 84]}],
+    ["So decide: are the shaded parts the same size? Write Yes or No.", [{"k": "own", "marks": [["t", 206, 19, "1/2", "b", 24], ["t", 206, 57, "2/4", "b", 24], ["line", 94, 0, 94, 76, "r"]], "crop": [-2, -4, 226, 84], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: a fraction equivalent to 3/4, in eighths.",
+  "steps": [
+   "3/4 is 3 blue parts in the fourths row.",
+   "Go straight down from the end of 3/4 to the eighths.",
+   "2 eighths fit under 1 fourth.",
+   "So 3 × 2 = 6. 3/4 = 6/8."
+  ],
+  "why": "Fractions that end at the same place on the wall are the same amount.",
+  "say": [
+   "Go straight down from 3 fourths.",
+   "Count the eighths.",
+   "3 fourths equals 6 eighths."
+  ],
+  "answer": "6/8. 3/4 = 6/8.",
+  "pic": {
+   "fp": "mctq17",
+   "make": [
+    ["Put three 1/4 strips in a row. This is 3/4.", {"k": "bar", "rows": [{"lab": "3/4", "parts": [[2, "1/4", "o"], [2, "1/4", "o"], [2, "1/4", "o"], [2, "", "w"]]}]}],
+    ["Take 1/8 strips. How many are as long as 1 fourth?", {"k": "bar", "rows": [{"lab": "3/4", "parts": [[2, "1/4", "o"], [2, "1/4", "o"], [2, "1/4", "o"], [2, "", "w"]]}, {"lab": "1/8 strips", "parts": [[2, "?", "w", "d"]]}]}],
+    ["2 eighths are as long as 1 fourth.", {"k": "bar", "rows": [{"lab": "3/4", "parts": [[2, "1/4", "o"], [2, "1/4", "o"], [2, "1/4", "o"], [2, "", "w"]]}, {"lab": "1/8 strips", "parts": [[1, "1/8", "g"], [1, "1/8", "g"]]}]}],
+    ["Go on to the end of 3/4. Count the eighths.", {"k": "bar", "rows": [{"lab": "3/4", "parts": [[2, "1/4", "o"], [2, "1/4", "o"], [2, "1/4", "o"], [2, "", "w"]]}, {"lab": "1/8 strips", "parts": [[1, "1/8", "g"], [1, "1/8", "g"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the fraction wall. The rows are 1 whole, fourths and eighths.", {"k": "own", "marks": []}],
+    ["Find 3/4. It is 3 blue parts in the fourths row.", {"k": "own", "marks": [["ring", 2, 46, 289, 48]]}],
+    ["Put a ruler at the end of 3/4. Go straight down to the eighths.", {"k": "own", "marks": [["line", 289, 42, 289, 139, "r"]]}],
+    ["Look under the first fourth. How many eighths fit under it?", {"k": "own", "marks": [["ring", 1, 46, 101, 92], ["line", 289, 42, 289, 139, "r"], ["t", 51, 156, "?", "r", 26]], "crop": [0, -2, 612, 186]}],
+    ["2 eighths fit under 1 fourth.", {"k": "own", "marks": [["ring", 1, 46, 101, 92], ["line", 289, 42, 289, 139, "r"], ["t", 51, 156, "2", "r", 26]], "crop": [0, -2, 612, 186]}],
+    ["So count the eighths before the ruler. Write this number over 8.", {"k": "own", "marks": [["line", 289, 42, 289, 139, "r"]]}]
+   ],
+   "w": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  "box": ["6"]
+ },
+ "ido-1": {
+  "goal": "We decide: is 3/5 equivalent to 12/20?",
+  "steps": [
+   "Look at the tops: 3 × 4 = 12.",
+   "Each fifth is cut into 4 small parts. 3 big parts make 12 small parts.",
+   "Look at the bottoms: 5 × 4 = 20.",
+   "So the top and the bottom are both × 4. Circle Yes: 3/5 = 12/20."
+  ],
+  "why": "When we multiply the top and the bottom by the same number, the amount stays the same.",
+  "say": [
+   "The top is times 4.",
+   "The bottom is times 4.",
+   "They are equivalent."
+  ],
+  "answer": "Yes. Both are × 4, so 3/5 = 12/20.",
+  "pic": {
+   "fp": "16byjki",
+   "make": [
+    ["Fold a paper strip into 5 equal parts. Color 3. This is 3/5.", {"k": "bar", "rows": [{"lab": "3/5", "parts": [[4, "", "o"], [4, "", "o"], [4, "", "o"], [4, "", "w"], [4, "", "w"]]}]}],
+    ["Take 1/20 pieces. How many are as long as 1 colored part?", {"k": "bar", "rows": [{"lab": "3/5", "parts": [[4, "", "o"], [4, "", "o"], [4, "", "o"], [4, "", "w"], [4, "", "w"]]}, {"lab": "1/20 pieces", "parts": [[4, "?", "w", "d"]]}]}],
+    ["4 pieces of 1/20 are as long as 1/5.", {"k": "bar", "rows": [{"lab": "3/5", "parts": [[4, "", "o"], [4, "", "o"], [4, "", "o"], [4, "", "w"], [4, "", "w"]]}, {"lab": "1/20 pieces", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
+    ["Go on to the end of 3/5. Count all the pieces. Do you need 12?", {"k": "bar", "rows": [{"lab": "3/5", "parts": [[4, "", "o"], [4, "", "o"], [4, "", "o"], [4, "", "w"], [4, "", "w"]]}, {"lab": "1/20 pieces", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [8, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at 3/5 and 12/20. The tops are 3 and 12. The bottoms are 5 and 20.", {"k": "own", "marks": []}],
+    ["Look at the tops. 3 × ? = 12.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "?", "b", 30]]}],
+    ["3 × 4 = 12. Write 4 in the top box.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "4", "b", 30]]}],
+    ["Why × 4? Cut each orange fifth into 4 small parts. 3 big parts make 12 small parts.", [{"k": "own", "marks": [["t", 182, 28, "4", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "3/5", "parts": [[4, "", "o"], [4, "", "o"], [4, "", "o"], [4, "", "w"], [4, "", "w"]]}, {"lab": "cut", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [4, "", "w"], [4, "", "w"]], "under": [[0, 11, "12"]]}]}]],
+    ["Now look at the bottoms. 5 × ? = 20.", {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]}],
+    ["So write the bottom number. Is it the same as the top number? Circle Yes or No.", {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["t", 182, 214, "?", "b", 30], ["ring", 332, 54, 94, 136]]}]
+   ],
+   "w": [
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  "fill": ["4"]
+ },
+ "ido-2": {
+  "goal": "We decide: is 2/3 equivalent to 8/15?",
+  "steps": [
+   "Look at the tops: 2 × 4 = 8.",
+   "Each third is cut into 4 small parts. 2 big parts make 8 small parts.",
+   "Look at the bottoms: 3 × 5 = 15.",
+   "So × 4 and × 5 are not the same. Circle No: 2/3 is not equivalent to 8/15."
+  ],
+  "why": "The top and the bottom must use the same number. Here they do not.",
+  "say": [
+   "The top is times 4.",
+   "The bottom is times 5.",
+   "They are not equivalent."
+  ],
+  "answer": "No. The top is × 4 but the bottom is × 5.",
+  "pic": {
+   "fp": "mx0pw9",
+   "make": [
+    ["Fold a paper strip into 3 equal parts. Color 2. This is 2/3.", {"k": "bar", "rows": [{"lab": "2/3", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "w"]]}]}],
+    ["Take 1/15 pieces. How many are as long as 1 colored part?", {"k": "bar", "rows": [{"lab": "2/3", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "w"]]}, {"lab": "1/15 pieces", "parts": [[5, "?", "w", "d"]]}]}],
+    ["5 pieces of 1/15 are as long as 1/3.", {"k": "bar", "rows": [{"lab": "2/3", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "w"]]}, {"lab": "1/15 pieces", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
+    ["Go on to the end of 2/3. Count all the pieces. Do you need 8?", {"k": "bar", "rows": [{"lab": "2/3", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "w"]]}, {"lab": "1/15 pieces", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [5, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at 2/3 and 8/15. The tops are 2 and 8. The bottoms are 3 and 15.", {"k": "own", "marks": []}],
+    ["Look at the tops. 2 × ? = 8.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "?", "b", 30]]}],
+    ["2 × 4 = 8. Write 4 in the top box.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "4", "b", 30]]}],
+    ["Cut each orange third into 4 small parts. 2 big parts make 8 small parts.", [{"k": "own", "marks": [["t", 182, 28, "4", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "2/3", "parts": [[4, "", "o"], [4, "", "o"], [4, "", "w"]]}, {"lab": "cut", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [4, "", "w"]], "under": [[0, 7, "8"]]}]}]],
+    ["Now look at the bottoms. 3 × ? = 15.", {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]}],
+    ["So write the bottom number. Is it the same as the top number? Circle Yes or No.", {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["t", 182, 214, "?", "b", 30], ["ring", 332, 54, 94, 136]]}]
+   ],
+   "w": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "4", "b", 30]]},
+    [{"k": "own", "marks": [["t", 182, 28, "4", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "2/3", "parts": [[4, "", "o"], [4, "", "o"], [4, "", "w"]]}, {"lab": "cut", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [4, "", "w"]], "under": [[0, 7, "8"]]}]}],
+    {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "5", "b", 30]]},
+    {"k": "own", "marks": [["t", 182, 28, "4", "b", 32], ["t", 182, 214, "5", "b", 32], ["fill", 146, 98, 38, 40, "w"], ["t", 165, 119, "≠", "r", 46]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is 1/3 equivalent to 4/12?",
+  "steps": [
+   "The top and the bottom must use the same number.",
+   "Top: 1 × 4 = 4.",
+   "Bottom: 3 × 4 = 12.",
+   "So both are × 4. Circle Yes: 1/3 = 4/12."
+  ],
+  "why": "When we multiply the top and the bottom by the same number, the amount stays the same.",
+  "say": [
+   "1 times 4 is 4.",
+   "3 times 4 is 12.",
+   "Both are times 4. Yes."
+  ],
+  "answer": "× 4 and × 4. Yes, 1/3 = 4/12.",
+  "pic": {
+   "fp": "1n3r9mv",
+   "make": [
+    ["Fold a paper strip into 3 equal parts. Color 1. This is 1/3.", {"k": "bar", "rows": [{"lab": "1/3", "parts": [[4, "", "o"], [4, "", "w"], [4, "", "w"]]}]}],
+    ["Put 1 piece of 1/12 under it. Start at the left end.", {"k": "bar", "rows": [{"lab": "1/3", "parts": [[4, "", "o"], [4, "", "w"], [4, "", "w"]]}, {"lab": "1/12 pieces", "parts": [[1, "", "g"], [3, "?", "w", "d"]]}]}],
+    ["Put more 1/12 pieces, to the end of 1/3. Count them. Do you need 4?", {"k": "bar", "rows": [{"lab": "1/3", "parts": [[4, "", "o"], [4, "", "w"], [4, "", "w"]]}, {"lab": "1/12 pieces", "parts": [[1, "", "g"], [1, "", "g"], [2, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at 1/3 and 4/12. The tops are 1 and 4. The bottoms are 3 and 12.", {"k": "own", "marks": []}],
+    ["Look at the tops. 1 × ? = 4.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "?", "b", 30]]}],
+    ["1 × 4 = 4. Write 4 in the top box.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "4", "b", 30]]}],
+    ["Cut the orange third into 4 small parts. 1 big part makes 4 small parts.", [{"k": "own", "marks": [["t", 182, 28, "4", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "1/3", "parts": [[4, "", "o"], [4, "", "w"], [4, "", "w"]]}, {"lab": "cut", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [4, "", "w"], [4, "", "w"]], "under": [[0, 3, "4"]]}]}]],
+    ["Now look at the bottoms. 3 × ? = 12.", {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]}],
+    ["So write the bottom number. Is it the same as the top number? Circle Yes or No.", {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["t", 182, 214, "?", "b", 30], ["ring", 332, 54, 94, 136]]}]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
+   ]
+  },
+  "fill": ["4"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is 8/12 equivalent to 2/3?",
+  "steps": [
+   "The top and the bottom must use the same number.",
+   "Top: 8 ÷ 4 = 2.",
+   "Bottom: 12 ÷ 4 = 3.",
+   "So both are ÷ 4. Circle Yes: 8/12 = 2/3."
+  ],
+  "why": "When we divide the top and the bottom by the same number, the amount stays the same.",
+  "say": [
+   "8 divided by 4 is 2.",
+   "12 divided by 4 is 3.",
+   "Both are divided by 4. Yes."
+  ],
+  "answer": "÷ 4 and ÷ 4. Yes, 8/12 = 2/3.",
+  "pic": {
+   "fp": "1afx983",
+   "make": [
+    ["Make 8/12: a strip in 12 equal parts, 8 colored.", {"k": "bar", "rows": [{"lab": "8/12", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take a 1/3 strip. How many twelfths are as long as 1/3?", {"k": "bar", "rows": [{"lab": "8/12", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "1/3 strip", "parts": [[4, "?", "w", "d"]]}]}],
+    ["4 twelfths are as long as 1/3.", {"k": "bar", "rows": [{"lab": "8/12", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "1/3 strip", "parts": [[4, "1/3", "g"]]}]}],
+    ["Go on to the end of 8/12. How many 1/3 strips do you need?", {"k": "bar", "rows": [{"lab": "8/12", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "1/3 strips", "parts": [[4, "1/3", "g"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at 8/12 and 2/3. The tops are 8 and 2. The bottoms are 12 and 3.", {"k": "own", "marks": []}],
+    ["Look at the tops. 8 ÷ ? = 2.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "?", "b", 30]]}],
+    ["8 ÷ 4 = 2. Write 4 in the top box.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "4", "b", 30]]}],
+    ["Why ÷ 4? Join the 8 orange parts in groups of 4. They make 2 big parts.", [{"k": "own", "marks": [["t", 182, 28, "4", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "8/12", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "joined", "parts": [[4, "4", "o"], [4, "4", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Now look at the bottoms. 12 ÷ ? = 3.", {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]}],
+    ["So write the bottom number. Is it the same as the top number? Circle Yes or No.", {"k": "own", "marks": [["t", 182, 28, "4", "b", 30], ["t", 182, 214, "?", "b", 30], ["ring", 332, 54, 94, 136]]}]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
+   ]
+  },
+  "fill": ["4"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is 2/5 equivalent to 12/25?",
+  "steps": [
+   "The top and the bottom must use the same number.",
+   "Top: 2 × 6 = 12.",
+   "Bottom: 5 × 5 = 25.",
+   "So × 6 and × 5 are not the same. Circle No: 2/5 is not equivalent to 12/25."
+  ],
+  "why": "The top and the bottom must use the same number. Here they do not.",
+  "say": [
+   "The top is times 6.",
+   "The bottom is times 5.",
+   "They are not equivalent."
+  ],
+  "answer": "No. The top is × 6, but the bottom is × 5.",
+  "pic": {
+   "fp": "1ecnyx4",
+   "make": [
+    ["Fold a paper strip into 5 equal parts. Color 2. This is 2/5.", {"k": "bar", "rows": [{"lab": "2/5", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}]}],
+    ["Take 1/25 pieces. How many are as long as 1 colored part?", {"k": "bar", "rows": [{"lab": "2/5", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "1/25 pieces", "parts": [[5, "?", "w", "d"]]}]}],
+    ["5 pieces of 1/25 are as long as 1/5.", {"k": "bar", "rows": [{"lab": "2/5", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "1/25 pieces", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
+    ["Go on to the end of 2/5. Count all the pieces. Do you need 12?", {"k": "bar", "rows": [{"lab": "2/5", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "1/25 pieces", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [5, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at 2/5 and 12/25. The tops are 2 and 12. The bottoms are 5 and 25.", {"k": "own", "marks": []}],
+    ["Look at the tops. 2 × ? = 12.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "?", "b", 30]]}],
+    ["2 × 6 = 12. Write 6 in the top box.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "6", "b", 30]]}],
+    ["Cut each orange fifth into 6 small parts. 2 big parts make 12 small parts.", [{"k": "own", "marks": [["t", 182, 28, "6", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "2/5", "parts": [[6, "", "o"], [6, "", "o"], [6, "", "w"], [6, "", "w"], [6, "", "w"]]}, {"lab": "cut", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [6, "", "w"], [6, "", "w"], [6, "", "w"]], "under": [[0, 11, "12"]]}]}]],
+    ["Now look at the bottoms. 5 × ? = 25.", {"k": "own", "marks": [["t", 182, 28, "6", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]}],
+    ["So write the bottom number. Is it the same as the top number? Circle Yes or No.", {"k": "own", "marks": [["t", 182, 28, "6", "b", 30], ["t", 182, 214, "?", "b", 30], ["ring", 332, 54, 94, 136]]}]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "6", "b", 30]]},
+    {"k": "own", "marks": [["t", 182, 28, "6", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]},
+    {"k": "own", "marks": [["t", 182, 28, "6", "b", 30], ["t", 182, 214, "5", "b", 30], ["fill", 148, 102, 34, 34, "w"], ["t", 165, 119, "≠", "b", 70]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: is 1/5 equivalent to 5/25?",
+  "steps": [
+   "The top and the bottom must use the same number.",
+   "Top: 1 × 5 = 5.",
+   "Bottom: 5 × 5 = 25.",
+   "So both are × 5. Circle Yes: 1/5 = 5/25."
+  ],
+  "why": "When we multiply the top and the bottom by the same number, the amount stays the same.",
+  "say": [
+   "1 times 5 is 5.",
+   "5 times 5 is 25.",
+   "Both are times 5. Yes."
+  ],
+  "answer": "× 5 and × 5. Yes, 1/5 = 5/25.",
+  "pic": {
+   "fp": "1n3r9mv",
+   "make": [
+    ["Fold a paper strip into 5 equal parts. Color 1. This is 1/5.", {"k": "bar", "rows": [{"lab": "1/5", "parts": [[5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}]}],
+    ["Put 1 piece of 1/25 under it. Start at the left end.", {"k": "bar", "rows": [{"lab": "1/5", "parts": [[5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "1/25 pieces", "parts": [[1, "", "g"], [4, "?", "w", "d"]]}]}],
+    ["Put more 1/25 pieces, to the end of 1/5. Count them. Do you need 5?", {"k": "bar", "rows": [{"lab": "1/5", "parts": [[5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "1/25 pieces", "parts": [[1, "", "g"], [1, "", "g"], [3, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at 1/5 and 5/25. The tops are 1 and 5. The bottoms are 5 and 25.", {"k": "own", "marks": []}],
+    ["Look at the tops. 1 × ? = 5.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "?", "b", 30]]}],
+    ["1 × 5 = 5. Write 5 in the top box.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "5", "b", 30]]}],
+    ["Cut the orange fifth into 5 small parts. 1 big part makes 5 small parts.", [{"k": "own", "marks": [["t", 182, 28, "5", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "1/5", "parts": [[5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "cut", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "under": [[0, 4, "5"]]}]}]],
+    ["Now look at the bottoms. 5 × ? = 25.", {"k": "own", "marks": [["t", 182, 28, "5", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]}],
+    ["So write the bottom number. Is it the same as the top number? Circle Yes or No.", {"k": "own", "marks": [["t", 182, 28, "5", "b", 30], ["t", 182, 214, "?", "b", 30], ["ring", 332, 54, 94, 136]]}]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
+   ]
+  },
+  "fill": ["5"]
+ },
+ "youdo-3": {
+  "goal": "We decide: is 4/7 equivalent to 8/21?",
+  "steps": [
+   "The top and the bottom must use the same number.",
+   "Top: 4 × 2 = 8.",
+   "Bottom: 7 × 3 = 21.",
+   "So × 2 and × 3 are not the same. Circle No: 4/7 is not equivalent to 8/21."
+  ],
+  "why": "The top and the bottom must use the same number. Here they do not.",
+  "say": [
+   "The top is times 2.",
+   "The bottom is times 3.",
+   "They are not equivalent."
+  ],
+  "answer": "× 2 and × 3. No, 4/7 is not equivalent to 8/21.",
+  "pic": {
+   "fp": "1n3r9mv",
+   "make": [
+    ["Fold a paper strip into 7 equal parts. Color 4. This is 4/7.", {"k": "bar", "rows": [{"lab": "4/7", "parts": [[3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "w"], [3, "", "w"], [3, "", "w"]]}]}],
+    ["Take 1/21 pieces. How many are as long as 1 colored part?", {"k": "bar", "rows": [{"lab": "4/7", "parts": [[3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "w"], [3, "", "w"], [3, "", "w"]]}, {"lab": "1/21 pieces", "parts": [[3, "?", "w", "d"]]}]}],
+    ["3 pieces of 1/21 are as long as 1/7.", {"k": "bar", "rows": [{"lab": "4/7", "parts": [[3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "w"], [3, "", "w"], [3, "", "w"]]}, {"lab": "1/21 pieces", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
+    ["Go on to the end of 4/7. Count all the pieces. Do you need 8?", {"k": "bar", "rows": [{"lab": "4/7", "parts": [[3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "w"], [3, "", "w"], [3, "", "w"]]}, {"lab": "1/21 pieces", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [9, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at 4/7 and 8/21. The tops are 4 and 8. The bottoms are 7 and 21.", {"k": "own", "marks": []}],
+    ["Look at the tops. 4 × ? = 8.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "?", "b", 30]]}],
+    ["4 × 2 = 8. Write 2 in the top box.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "2", "b", 30]]}],
+    ["Cut each orange seventh into 2 small parts. 4 big parts make 8 small parts.", [{"k": "own", "marks": [["t", 182, 28, "2", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "4/7", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "cut", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]], "under": [[0, 7, "8"]]}]}]],
+    ["Now look at the bottoms. 7 × ? = 21.", {"k": "own", "marks": [["t", 182, 28, "2", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]}],
+    ["So write the bottom number. Is it the same as the top number? Circle Yes or No.", {"k": "own", "marks": [["t", 182, 28, "2", "b", 30], ["t", 182, 214, "?", "b", 30], ["ring", 332, 54, 94, 136]]}]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "2", "b", 30]]},
+    {"k": "own", "marks": [["t", 182, 28, "2", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "3", "b", 30]]},
+    {"k": "own", "marks": [["t", 182, 28, "2", "b", 32], ["t", 182, 214, "3", "b", 32], ["fill", 146, 98, 38, 40, "w"], ["t", 165, 119, "≠", "r", 46]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is 3/21 equivalent to 1/7?",
+  "steps": [
+   "The top and the bottom must use the same number.",
+   "Top: 3 ÷ 3 = 1.",
+   "Bottom: 21 ÷ 3 = 7.",
+   "So both are ÷ 3. Circle Yes: 3/21 = 1/7."
+  ],
+  "why": "When we divide the top and the bottom by the same number, the amount stays the same.",
+  "say": [
+   "3 divided by 3 is 1.",
+   "21 divided by 3 is 7.",
+   "Both are divided by 3. Yes."
+  ],
+  "answer": "÷ 3 and ÷ 3. Yes, 3/21 = 1/7.",
+  "pic": {
+   "fp": "qyuni5",
+   "make": [
+    ["Make 3/21: a strip in 21 equal parts, 3 colored.", {"k": "bar", "rows": [{"lab": "3/21", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Fold a strip of the same length into 7 equal parts. Cut off 1 part. It is 1/7.", {"k": "bar", "rows": [{"parts": [[3, "1/7", "g"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"]]}]}],
+    ["Put the 1/7 part under 3/21. Do the 2 ends match?", {"k": "bar", "rows": [{"lab": "3/21", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "1/7", "parts": [[3, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at 3/21 and 1/7. The tops are 3 and 1. The bottoms are 21 and 7.", {"k": "own", "marks": []}],
+    ["Look at the tops. 3 ÷ ? = 1.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "?", "b", 30]]}],
+    ["3 ÷ 3 = 1. Write 3 in the top box.", {"k": "own", "marks": [["ring", 44, 73, 72, 39], ["ring", 214, 73, 72, 39], ["t", 182, 28, "3", "b", 30]]}],
+    ["Why ÷ 3? Join the 3 orange parts. They make 1 big part.", [{"k": "own", "marks": [["t", 182, 28, "3", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "3/21", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "joined", "parts": [[3, "3", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Now look at the bottoms. 21 ÷ ? = 7.", {"k": "own", "marks": [["t", 182, 28, "3", "b", 30], ["ring", 44, 126, 72, 40], ["ring", 214, 126, 72, 40], ["t", 182, 214, "?", "b", 30]]}],
+    ["So write the bottom number. Is it the same as the top number? Circle Yes or No.", {"k": "own", "marks": [["t", 182, 28, "3", "b", 30], ["t", 182, 214, "?", "b", 30], ["ring", 332, 54, 94, 136]]}]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-5": {
+  "goal": "We find: the fractions equivalent to 1/8.",
+  "steps": [
+   "4/32: 4 × 8 = 32. Yes. 3/10: 3 × 8 = 24, not 10. No.",
+   "100/800: 100 × 8 = 800. Yes.",
+   "10/18: 10 × 8 = 80, not 18. No.",
+   "5/40: 5 × 8 = 40. Yes.",
+   "So circle 4/32, 100/800 and 5/40."
+  ],
+  "why": "In 1/8 the bottom is 8 times the top. In every equivalent fraction it is the same.",
+  "say": [
+   "Multiply the top by 8.",
+   "Does it make the bottom?",
+   "Then it equals 1 eighth."
+  ],
+  "answer": "4/32, 100/800 and 5/40 are equivalent to 1/8.",
+  "pic": {
+   "fp": "y8n7no",
+   "make": [
+    ["Fold a paper strip into 8 equal parts. Color 1 part. This is 1/8.", {"k": "bar", "rows": [{"lab": "1/8", "parts": [[2, "1/8", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}]}],
+    ["Cut every part into 2 small parts. How many are colored? How many in all?", {"k": "bar", "rows": [{"lab": "1/8", "parts": [[2, "1/8", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "?/?", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["2 small parts are colored. There are 16 in all. It is the same amount: 1/8 = 2/16.", {"k": "bar", "rows": [{"lab": "1/8", "parts": [[2, "1/8", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "2/16", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["In 1/8 and 2/16 the bottom is 8 times the top. Test each card this way.", [{"k": "eq", "rows": ["1 × 8 = 8", "2 × 8 = 16"]}, {"k": "cards", "items": ["4/32", "3/10", "100/800", "10/18", "5/40"]}]]
+   ],
+   "see": [
+    ["Look at the 5 fractions. We look for the same amount as 1/8.", {"k": "own", "marks": []}],
+    ["In 1/8 the bottom is 8 times the top. Test 4/32. 4 × 8 = ?", [{"k": "own", "marks": [["ring", 1, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["1/8", "8", "8"], ["4/32", "?", "32"]], "first": true}]],
+    ["4 × 8 = 32. Compare it with the bottom number, 32.", [{"k": "own", "marks": [["ring", 1, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["1/8", "8", "8"], ["4/32", "32", "32"]], "first": true}]],
+    ["Test 3/10. 3 × 8 = ?", [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["4/32", "32", "32"], ["3/10", "?", "10"]], "first": true}]],
+    ["3 × 8 = 24. Compare it with the bottom number, 10.", [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["4/32", "32", "32"], ["3/10", "24", "10"]], "first": true}]],
+    ["So test the last 3 cards. Circle each card with a bottom that is 8 times the top.", [{"k": "own", "marks": [], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["100/800", "?", "800"], ["10/18", "?", "18"], ["5/40", "?", "40"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 1, 1, 98, 110], ["ring", 111, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["4/32", "32", "32"], ["3/10", "24", "10"]], "first": true}],
+    [{"k": "own", "marks": [["ring", 221, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["4/32", "32", "32"], ["3/10", "24", "10"], ["100/800", "800", "800"]], "first": true}],
+    [{"k": "own", "marks": [["ring", 331, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["4/32", "32", "32"], ["3/10", "24", "10"], ["100/800", "800", "800"], ["10/18", "80", "18"]], "first": true}],
+    [{"k": "own", "marks": [["ring", 441, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["4/32", "32", "32"], ["3/10", "24", "10"], ["100/800", "800", "800"], ["10/18", "80", "18"], ["5/40", "40", "40"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M4 4h92v104h-92z", "b"], ["path", "M224 4h92v104h-92z", "b"], ["path", "M444 4h92v104h-92z", "b"]], "h": 130}, {"k": "tab", "head": ["card", "top × 8", "bottom"], "rows": [["4/32", "32", "32"], ["3/10", "24", "10"], ["100/800", "800", "800"], ["10/18", "80", "18"], ["5/40", "40", "40"]], "first": true, "hr": [0, 2, 4]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: why is Eman wrong about 16/20 and 20/25?",
+  "steps": [
+   "16 ÷ 4 = 4 and 20 ÷ 4 = 5. 16/20 is the same as 4/5.",
+   "Do the same with 20/25. Divide the top and the bottom by 5.",
+   "So 20 ÷ 5 = 4 and 25 ÷ 5 = 5. Both fractions are 4/5. They are equivalent."
+  ],
+  "why": "Two fractions are equivalent when both are the same as one simple fraction.",
+  "say": [
+   "16 twentieths equals 4 fifths.",
+   "20 twenty-fifths equals 4 fifths.",
+   "They are equivalent."
+  ],
+  "answer": "Eman is wrong. 16/20 = 4/5 and 20/25 = 4/5, so they are equivalent.",
+  "pic": {
+   "fp": "xlqp0v",
+   "make": [
+    ["Make 16/20: a strip in 20 equal parts, 16 colored.", {"k": "bar", "rows": [{"lab": "16/20", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}]}],
+    ["Make 20/25 under it, on a strip of the same length: 25 parts, 20 colored.", {"k": "bar", "rows": [{"lab": "16/20", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "20/25", "parts": [[4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "w"], [4, "", "w"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}]}],
+    ["Find one big piece that fits both. Try 1/5 strips. How many do you need?", {"k": "bar", "rows": [{"lab": "16/20", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "20/25", "parts": [[4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "w"], [4, "", "w"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}, {"lab": "1/5 strips", "parts": [[20, "1/5", "g"], [60, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Read what Eman says about 16/20 and 20/25.", {"k": "own", "marks": []}],
+    ["Eman's reason: 16 does not go into 20. This is true, but we can also divide.", {"k": "own", "marks": [["ring", 10, 104, 312, 44]]}],
+    ["Look at 16/20. 16 ÷ 4 = ? 20 ÷ 4 = ? Join the parts in groups of 4.", [{"k": "own", "marks": [["ring", 22, 38, 44, 72]], "h": 150}, {"k": "bar", "rows": [{"lab": "16/20", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "?/?", "parts": [[20, "4", "o"], [60, "?", "w", "d"], [20, "", "w"]]}]}]],
+    ["16 ÷ 4 = 4 and 20 ÷ 4 = 5. 16/20 is the same as 4/5.", [{"k": "own", "marks": [["ring", 22, 38, 44, 72]], "h": 150}, {"k": "bar", "rows": [{"lab": "16/20", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "4/5", "parts": [[20, "", "o"], [20, "", "o"], [20, "", "o"], [20, "", "o"], [20, "", "w"]]}]}]],
+    ["Now look at 20/25. 20 ÷ 5 = ? 25 ÷ 5 = ? Join the parts in groups of 5.", [{"k": "own", "marks": [["ring", 108, 38, 41, 72]], "h": 150}, {"k": "bar", "rows": [{"lab": "4/5", "parts": [[20, "", "o"], [20, "", "o"], [20, "", "o"], [20, "", "o"], [20, "", "w"]]}, {"lab": "20/25", "parts": [[4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "w"], [4, "", "w"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}, {"lab": "?/?", "parts": [[20, "5", "p"], [60, "?", "w", "d"], [20, "", "w"]]}]}]],
+    ["So write 20/25 with small numbers. Compare it with 4/5. Write why Eman is wrong.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "4/5", "parts": [[20, "", "o"], [20, "", "o"], [20, "", "o"], [20, "", "o"], [20, "", "w"]]}, {"lab": "20/25", "parts": [[4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "w"], [4, "", "w"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}, {"lab": "?/?", "parts": [[80, "?", "w", "d"], [20, "", "w"]]}]}]]
+   ]
+  },
+  "fill": ["4", "5", "4/5"]
+ },
+ "youdo-7": {
+  "goal": "We find: the fractions equivalent to 9/12.",
+  "steps": [
+   "18/24: 9 × 2 = 18 and 12 × 2 = 24. Yes.",
+   "12/15: we add 3. This is not multiplying. No.",
+   "81/108: 9 × 9 = 81 and 12 × 9 = 108. Yes.",
+   "3/4: 9 ÷ 3 = 3 and 12 ÷ 3 = 4. Yes.",
+   "36/60: 9 × 4 = 36 but 12 × 5 = 60. No.",
+   "So circle 18/24, 81/108 and 3/4."
+  ],
+  "why": "The top and the bottom must be multiplied or divided by the same number.",
+  "say": [
+   "Look at the top.",
+   "Look at the bottom.",
+   "The same number? Circle it."
+  ],
+  "answer": "18/24, 81/108 and 3/4 are equivalent to 9/12.",
+  "pic": {
+   "fp": "1sgldpe",
+   "make": [
+    ["Make 9/12: a strip in 12 equal parts, 9 colored.", {"k": "bar", "rows": [{"lab": "9/12", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}]}],
+    ["Cut every part into 2. How many are colored now? How many in all?", {"k": "bar", "rows": [{"lab": "9/12", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "?/?", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Do the 2 colored parts end at the same place? Find your new fraction on the cards.", [{"k": "bar", "rows": [{"lab": "9/12", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "?/?", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "cards", "items": ["18/24", "12/15", "81/108", "3/4", "36/60"]}]],
+    ["Test each card. Is it × or ÷ the same number, top and bottom?", [{"k": "bar", "rows": [{"lab": "9/12", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}]}, {"k": "cards", "items": ["18/24", "12/15", "81/108", "3/4", "36/60"]}]]
+   ],
+   "see": [
+    ["Look at the 5 fractions. We look for the same amount as 9/12.", {"k": "own", "marks": []}],
+    ["Test 81/108. Top: 9 × ? = 81. Bottom: 12 × ? = 108.", [{"k": "own", "marks": [["ring", 221, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["81/108", "9 × ? = 81", "12 × ? = 108"]], "first": true}]],
+    ["9 × 9 = 81. 12 × 9 = 108. Compare the 2 numbers: × 9 and × 9.", [{"k": "own", "marks": [["ring", 221, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["81/108", "9 × 9 = 81", "12 × 9 = 108"]], "first": true}]],
+    ["Test 12/15. 9 + 3 = 12 and 12 + 3 = 15. This is adding, not multiplying.", [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["12/15", "9 + 3 = 12", "12 + 3 = 15"]], "first": true}]],
+    ["Draw 9/12 and 12/15. Do the colored parts end at the same place?", [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "bar", "rows": [{"lab": "9/12", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "12/15", "parts": [[4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}]}]],
+    ["So test the other 3 cards. Circle the cards with the same number, top and bottom.", [{"k": "own", "marks": [], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["18/24", "9 × ? = 18", "12 × ? = 24"], ["3/4", "9 ÷ ? = 3", "12 ÷ ? = 4"], ["36/60", "9 × ? = 36", "12 × ? = 60"]], "first": true}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the fractions equivalent to 5/7.",
+  "steps": [
+   "10/14: 5 × 2 = 10 and 7 × 2 = 14. Yes.",
+   "6/8: we add 1. This is not multiplying. No.",
+   "50/70: 5 × 10 = 50 and 7 × 10 = 70. Yes.",
+   "So circle 10/14 and 50/70."
+  ],
+  "why": "Multiply the top and the bottom by the same number. Adding changes the amount.",
+  "say": [
+   "Multiply top and bottom.",
+   "Use the same number.",
+   "Adding does not work."
+  ],
+  "answer": "10/14 and 50/70 are equivalent to 5/7.",
+  "pic": {
+   "fp": "y8n7rb",
+   "make": [
+    ["Make 5/7: a strip in 7 equal parts, 5 colored.", {"k": "bar", "rows": [{"lab": "5/7", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"]]}]}],
+    ["Cut every part into 2. How many are colored now? How many in all?", {"k": "bar", "rows": [{"lab": "5/7", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"]]}, {"lab": "?/?", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Make 6/8 on a strip of the same length. Put it under 5/7. Compare the ends.", {"k": "bar", "rows": [{"lab": "5/7", "parts": [[8, "", "o"], [8, "", "o"], [8, "", "o"], [8, "", "o"], [8, "", "o"], [8, "", "w"], [8, "", "w"]]}, {"lab": "6/8", "parts": [[7, "", "p"], [7, "", "p"], [7, "", "p"], [7, "", "p"], [7, "", "p"], [7, "", "p"], [7, "", "w"], [7, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the 3 fractions. We look for the same amount as 5/7.", {"k": "own", "marks": []}],
+    ["Test 10/14. Top: 5 × ? = 10. Bottom: 7 × ? = 14.", [{"k": "own", "marks": [["ring", 1, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["10/14", "5 × ? = 10", "7 × ? = 14"]], "first": true}]],
+    ["5 × 2 = 10. 7 × 2 = 14. Compare the 2 numbers: × 2 and × 2.", [{"k": "own", "marks": [["ring", 1, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["10/14", "5 × 2 = 10", "7 × 2 = 14"]], "first": true}]],
+    ["Test 6/8. 5 + 1 = 6 and 7 + 1 = 8. This is adding, not multiplying.", [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["6/8", "5 + 1 = 6", "7 + 1 = 8"]], "first": true}]],
+    ["Draw 5/7 and 6/8. Do the colored parts end at the same place?", [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "bar", "rows": [{"lab": "5/7", "parts": [[8, "", "o"], [8, "", "o"], [8, "", "o"], [8, "", "o"], [8, "", "o"], [8, "", "w"], [8, "", "w"]]}, {"lab": "6/8", "parts": [[7, "", "p"], [7, "", "p"], [7, "", "p"], [7, "", "p"], [7, "", "p"], [7, "", "p"], [7, "", "w"], [7, "", "w"]]}]}]],
+    ["So test 50/70. Then circle the fractions equivalent to 5/7.", [{"k": "own", "marks": [["ring", 221, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["50/70", "5 × ? = 50", "7 × ? = 70"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 1, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["10/14", "5 × 2 = 10", "7 × 2 = 14"]], "first": true}],
+    [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["6/8", "5 + 1 = 6", "7 + 1 = 8"]], "first": true}],
+    [{"k": "own", "marks": [["ring", 221, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["50/70", "5 × 10 = 50", "7 × 10 = 70"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M11,2 H89 Q99,2 99,12 V100 Q99,110 89,110 H11 Q1,110 1,100 V12 Q1,2 11,2 Z", "b"], ["path", "M231,2 H309 Q319,2 319,12 V100 Q319,110 309,110 H231 Q221,110 221,100 V12 Q221,2 231,2 Z", "b"]], "h": 150}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["10/14", "5 × 2 = 10", "7 × 2 = 14"], ["6/8", "5 + 1 = 6", "7 + 1 = 8"], ["50/70", "5 × 10 = 50", "7 × 10 = 70"]], "first": true}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers. We decide: is 3/4 equal to 12/16?",
+  "steps": [
+   "Look at the numerators: 3 and 12. 3 × ? = 12.",
+   "3 × 4 = 12. Now the denominators: 4 and 16. 4 × ? = 16.",
+   "4 × 4 = 16. Both are × 4. Compare the bars too: the same amount is shaded.",
+   "So circle Yes. 3/4 = 12/16."
+  ],
+  "why": "We multiply the top and the bottom by the same number, so the fraction is equivalent.",
+  "say": [
+   "3 × 4 = 12.",
+   "4 × 4 = 16.",
+   "Both are × 4: equivalent."
+  ],
+  "answer": "× 4 and × 4. Yes, 3/4 = 12/16.",
+  "keep": [{"k": "own", "marks": [["t", 182, 24, "?", "g", 34]]}, {"k": "own", "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "?", "g", 34]]}, [{"k": "own", "h": 230, "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "4", "b", 34]]}, {"k": "frac", "items": [[3, 4, "3/4"], [12, 16, "12/16"]]}], {"k": "own", "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "4", "b", 34], ["ring", 330, 54, 98, 62]]}]
+ }
+}

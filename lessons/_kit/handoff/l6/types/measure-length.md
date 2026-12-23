@@ -1,0 +1,738 @@
+# measure-length: problem list for L5 (Write it pass)
+
+114 problems in 23 lessons (by grade: K 17, G1 15, G2 64, G3 16, G4 2; was 98: K 17, G1 10, G2 57, G3 14). Template: lessons/player/cpa_types.js, measure-length (mlRead, mlFill, mlPic, mlUnits, mlObj, mlBox). Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules
+- The model: a ruler with one end of the object on 0 (or on the number on the card), or cubes, paper clips or meter sticks end to end with no gaps. See it counts the jumps between marks, never the marks. One idea a step.
+- Kinds: zero, not-zero, nearest, inch-fraction, mm, cm-mm, mm-labels, units (cubes, paper clips, meter sticks).
+- not-zero: "The line does not start at 0. It starts at 3." / "Jump 1 cm at a time from 3 to the other end. Count the jumps." / "Check: read the number at the other end. Take 3 away." / "So write the length." (subtraction frames: "So write the start, the end and the length." or "So write the subtraction.").
+- nearest: start line / "The other end is between 2 and 3." / "Find the halfway mark: 2 and a half." / "Is the end before the halfway mark, or past it? Before: nearer to 2. Past: nearer to 3." / (not at 0: "Take 2 away from the nearer number.") / "So write the length to the nearest meter.". "halfway" is written under the ruler, under the gold line.
+- cm-mm: "One end of the crayon is lined up with 0. Find the last cm mark before the other end." (ringed) / "Count the small marks from that cm mark to the end, 1 mm each." (the first blank is not said before the So line). mm and mm-labels may name the last whole mark (a middle result).
+- mm-labels on a label: Make it "Look at the other end. Is it right on a labeled mark?".
+- inch-fraction: "Each inch has 4 equal parts. Each small step is 1/4 inch." / the start / the last whole inch / "Count on the small steps from 2 to the end, 1/4 inch each." / with 2 quarter steps "2 quarter steps are the same as 1 half inch." / "So write the whole inches and the part of an inch." (never "mixed number"). Not at 0: "The crayon does not start at 0. It starts at 1." and "Jump 1 inch at a time from 1 to 3. Count the jumps." are 2 steps.
+- units: "The cubes start at one end of the pencil. There are no gaps." / count / "So write how many cubes long it is.". Not at the first cube: Make it "Put the stick on a row of cubes. It does not start at the first cube." / "Touch only the cubes under the stick and count."; "The line starts over cube 3, not the first cube." Meter sticks: "Lay meter sticks end to end along the table. Leave no gaps." / "Count the meter sticks, from one end to the other. Each one is 1 m." / "So write the length in meters."
+- Meters: Make it uses a measuring tape, not a ruler.
+- Pictures: every ruler is drawn full width with its unit at the right end ("in" too); the object takes the card's color (or the color the words name; a "line" is a thick line); jumps under 34 px are gold dots on the marks counted, numbered only in the "small steps" picture (it teaches the unit, it is not the answer); a zoomed ruler has torn (zigzag) ends and "zoomed in" in small gray text; inch rulers are never zoomed; the "small steps" picture has no empty band for the object; paper clips and short cube rows are drawn bigger.
+- The last step starts with "So" and names what to write, never the length. No other step starts with So. US spelling (centimeter, meter, labeled), no em dashes.
+
+## Left out (declined) and why
+- Claims and Yes/No cards, circle the unit or the tool, draw a line, two units ("in inches and in centimeters"), fractions of a meter, stories with lengths (measure-calculation, bar models), more than one object (A, B, C: a later kind), estimates, compare and order.
+- Heights on a standing ruler or a cube tower (k-measure-length-in-centimetres youdo-3; g1-measure-in-centimetres ido-2, wedo-1, youdo-1): an upright picture the reader does not draw; "tall" and "height" stay out.
+- g4-convert-units-of-length ido-0, youdo-2 ("cm mm = mm"): a conversion lesson with a 2-part frame (convert-units owns conversions).
+- g5-metric-measures pre-2: the card has no guide lines at the ends of the bar, so the ends are not read for sure.
+- g1-measure-in-metres youdo-0: the card has no picture.
+- Recommendation 3 of the design check (name the longer middle 5 mm mark) and 5 (objects A, B, C) are not built; the dots make the small marks countable.
+
+## Fable design check fixes (19 Dec)
+- From /tmp/review-ml/REPORT.md: all 15 L6 faults fixed (countable mm jumps as dots, torn zoomed ends and "zoomed in", one idea a step for not-zero and nearest, "halfway" under the ruler, measuring tape for meters, "in" on inch rulers, the cube Make it when the object does not start at the first cube, bigger pictures, no empty band, the card's color, no "mixed number", the 2 quarter steps line, the end-on-a-label Make it, no cm answer before the So line).
+- 16 problems claimed (12 clean claims + 4 of the 9 possible): g1-compare-lengths-and-heights warm-1 (one red guide: the pencil starts right over 0); g1-measure-in-centimetres exit-1 ("starts over cube 3"); g1-measure-in-metres pre-0 (colon before the unit), ido-0 and exit-0 (meter sticks); g2-measure-and-draw-accurately pre-0 ("starts at 0"), ido-1, wedo-1, youdo-3 ("in millimeters"); g2-record-the-measurement-data-in-a-table pre-2 (comma before "to the nearest"); g2-subtract-lengths ido-0, youdo-0 (subtraction frames); g3-build-a-line-plot-from-inch-measurements pre-0 (unit from "nearest half inch"); g3-measure-to-the-half-and-quarter-inch pre-2 (inch lesson, no unit on the card); g4-draw-lines-and-angles-accurately pre-2 and g4-perimeter-of-rectangles pre-0 (blue dashed guides, quick Warm-ups).
+- Mockups: wrm-l6-l5/mockups/measure-length/.
+
+
+## k-measure-length-in-centimetres
+- **pre-1** (quick): How many cubes long is the cube train?
+  - S: Count the cubes under the cube train, from one end to the other.
+- **ido-0** (full): How long is the pencil? The pencil is cm long.
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the pencil is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the pencil. Count the jumps.
+  - S: So write the length.
+- **wedo-0** (full): How long is the crayon? The crayon is cm long.
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the crayon is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the crayon. Count the jumps.
+  - S: So write the length.
+- **wedo-2** (line): The end is between 2 marks. How long is it to the nearest cm? It is about cm long.
+  - M: Put a ruler along the object. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the object is lined up with 0.
+  - S: The other end is between 5 and 6.
+  - S: Find the halfway mark: 5 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 5. Past: nearer to 6.
+  - S: So write the length to the nearest centimeter.
+- **youdo-0** (line): ★ How long is the marker? cm
+  - M: Put a ruler along the marker. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the marker is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the marker. Count the jumps.
+  - S: So write the length.
+- **youdo-1** (line): ★ How long is the eraser? cm
+  - M: Put a ruler along the eraser. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the eraser is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the eraser. Count the jumps.
+  - S: So write the length.
+- **youdo-2** (line): ★ How long is the red ribbon? cm
+  - M: Put a ruler along the red ribbon. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the red ribbon is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the red ribbon. Count the jumps.
+  - S: So write the length.
+- **exit-0** (pill): How long is the straw? The straw is cm long.
+  - M: Put a ruler along the straw. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the straw is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the straw. Count the jumps.
+  - S: So write the length.
+- **youdo-5** (line): ★★ How long is the glue stick to the nearest cm? about cm
+  - M: Put a ruler along the glue stick. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the glue stick is lined up with 0.
+  - S: The other end is between 7 and 8.
+  - S: Find the halfway mark: 7 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 7. Past: nearer to 8.
+  - S: So write the length to the nearest centimeter.
+
+## k-measure-length-using-objects
+- **ido-0** (full): Count the cubes. How long is the pencil? It is cubes long.
+  - M: Put cubes in a line along the pencil. Start at one end. Leave no gaps.
+  - M: Touch each cube under the pencil and count.
+  - S: The cubes start at one end of the pencil. There are no gaps.
+  - S: Count the cubes under the pencil, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **ido-1** (full): Now measure the same pencil with paper clips. It is paper clips long.
+  - M: Put paper clips in a line along the pencil. Start at one end. Leave no gaps.
+  - M: Touch each paper clip under the pencil and count.
+  - S: The paper clips start at one end of the pencil. There are no gaps.
+  - S: Count the paper clips under the pencil, from one end to the other. Touch each one once.
+  - S: So write how many paper clips long it is.
+- **wedo-0** (full): Count the cubes. How long is the ribbon? It is cubes long.
+  - M: Put cubes in a line along the ribbon. Start at one end. Leave no gaps.
+  - M: Touch each cube under the ribbon and count.
+  - S: The cubes start at one end of the ribbon. There are no gaps.
+  - S: Count the cubes under the ribbon, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **youdo-0** (line): ★ Count the cubes. How long is the crayon? It is cubes long.
+  - M: Put cubes in a line along the crayon. Start at one end. Leave no gaps.
+  - M: Touch each cube under the crayon and count.
+  - S: The cubes start at one end of the crayon. There are no gaps.
+  - S: Count the cubes under the crayon, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **youdo-1** (line): ★ Count the cubes. How long is the straw? It is cubes long.
+  - M: Put cubes in a line along the straw. Start at one end. Leave no gaps.
+  - M: Touch each cube under the straw and count.
+  - S: The cubes start at one end of the straw. There are no gaps.
+  - S: Count the cubes under the straw, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **youdo-2** (line): ★ Count the cubes. How long is the ribbon? It is cubes long.
+  - M: Put cubes in a line along the ribbon. Start at one end. Leave no gaps.
+  - M: Touch each cube under the ribbon and count.
+  - S: The cubes start at one end of the ribbon. There are no gaps.
+  - S: Count the cubes under the ribbon, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **youdo-3** (line): ★★ Count the paper clips. How long is the pen? It is paper clips long.
+  - M: Put paper clips in a line along the pen. Start at one end. Leave no gaps.
+  - M: Touch each paper clip under the pen and count.
+  - S: The paper clips start at one end of the pen. There are no gaps.
+  - S: Count the paper clips under the pen, from one end to the other. Touch each one once.
+  - S: So write how many paper clips long it is.
+- **exit-0** (pill): Count the cubes. How long is the pencil? It is cubes long.
+  - M: Put cubes in a line along the pencil. Start at one end. Leave no gaps.
+  - M: Touch each cube under the pencil and count.
+  - S: The cubes start at one end of the pencil. There are no gaps.
+  - S: Count the cubes under the pencil, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+
+## g1-compare-lengths-and-heights
+- **warm-1** (quick): LengthHow long is the pencil?
+  - S: The pencil starts at 0. Jump 1 cm at a time to the other end, and count.
+
+## g1-introduction-to-parts-and-whole
+- **warm-1** (quick): LengthHow long is the line?
+  - S: The line starts at 0. Jump 1 cm at a time to the other end, and count.
+
+## g1-measure-in-centimetres
+- **pre-0** (quick): How many cubes long is the pencil?
+  - S: Count the cubes under the pencil, from one end to the other.
+- **ido-1** (full): How many cubes long is the pencil?
+  - M: Put cubes in a line along the pencil. Start at one end. Leave no gaps.
+  - M: Touch each cube under the pencil and count.
+  - S: The cubes start at one end of the pencil. There are no gaps.
+  - S: Count the cubes under the pencil, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **wedo-0** (full): How many cubes long is the crayon?
+  - M: Put cubes in a line along the crayon. Start at one end. Leave no gaps.
+  - M: Touch each cube under the crayon and count.
+  - S: The cubes start at one end of the crayon. There are no gaps.
+  - S: Count the cubes under the crayon, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **youdo-0** (line): ★How many cubes long is the eraser?
+  - M: Put cubes in a line along the eraser. Start at one end. Leave no gaps.
+  - M: Touch each cube under the eraser and count.
+  - S: The cubes start at one end of the eraser. There are no gaps.
+  - S: Count the cubes under the eraser, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **youdo-2** (line): ★How many cubes long is the pencil?
+  - M: Put cubes in a line along the pencil. Start at one end. Leave no gaps.
+  - M: Touch each cube under the pencil and count.
+  - S: The cubes start at one end of the pencil. There are no gaps.
+  - S: Count the cubes under the pencil, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **youdo-6** (line): ★★★The stick does not start at the first cube. How many cubes long is it?
+  - M: Put the stick on a row of cubes. It does not start at the first cube.
+  - M: Touch only the cubes under the stick and count.
+  - S: The stick does not start at the first cube. Find the cube under the start of the stick.
+  - S: Count only the cubes under the stick, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **exit-0** (pill): How many cubes long is the marker?
+  - M: Put cubes in a line along the marker. Start at one end. Leave no gaps.
+  - M: Touch each cube under the marker and count.
+  - S: The cubes start at one end of the marker. There are no gaps.
+  - S: Count the cubes under the marker, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+- **exit-1** (pill): The line starts over cube 3. How many cubes long is it?
+  - M: Put the line on a row of cubes. It does not start at the first cube.
+  - M: Touch only the cubes under the line and count.
+  - S: The line starts over cube 3, not the first cube.
+  - S: Count only the cubes under the line, from one end to the other. Touch each one once.
+  - S: So write how many cubes long it is.
+
+## g1-measure-in-metres
+- **pre-0** (quick): Find the length of the crayon: cm
+  - S: The crayon starts at 0. Jump 1 cm at a time to the other end, and count.
+- **ido-0** (full): Find the length of the table. m
+  - M: Lay meter sticks end to end along the table. Leave no gaps.
+  - M: Touch each meter stick and count.
+  - S: The meter sticks start at one end of the table. They go end to end with no gaps.
+  - S: Count the meter sticks, from one end to the other. Each one is 1 m.
+  - S: So write the length in meters.
+- **wedo-2** (line): Find the length of the bench to the nearest meter. m
+  - M: Put a measuring tape along the bench. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the bench is lined up with 0.
+  - S: The other end is between 2 and 3.
+  - S: Find the halfway mark: 2 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 2. Past: nearer to 3.
+  - S: So write the length to the nearest meter.
+- **exit-0** (pill): Find the length of the rope. m
+  - M: Lay meter sticks end to end along the rope. Leave no gaps.
+  - M: Touch each meter stick and count.
+  - S: The meter sticks start at one end of the rope. They go end to end with no gaps.
+  - S: Count the meter sticks, from one end to the other. Each one is 1 m.
+  - S: So write the length in meters.
+
+## g1-order-lengths-and-heights
+- **pre-0** (quick): How long is the line?
+  - S: The line starts at 0. Jump 1 cm at a time to the other end, and count.
+
+## g2-compare-units-inches-feet-yards-and-centimetres
+- **pre-0** (quick): How long is the crayon? cm
+  - S: The crayon starts at 0. Jump 1 cm at a time to the other end, and count.
+- **pre-1** (quick): How long is the pencil? inches
+  - S: The pencil starts at 0. Jump 1 inch at a time to the other end, and count.
+
+## g2-equivalent-fractions-as-bar-models
+- **warm-3** (quick): LengthHow long is the crayon? cm
+  - S: The crayon starts at 0. Jump 1 cm at a time to the other end, and count.
+
+## g2-hundreds-tens-and-ones
+- **warm-0** (quick): LengthHow long is the crayon? cm
+  - S: The crayon starts at 0. Jump 1 cm at a time to the other end, and count.
+
+## g2-measure-and-draw-accurately
+- **pre-0** (quick): The line starts at 0. How long is it?
+  - S: The line starts at 0. Jump 1 cm at a time to the other end, and count.
+- **ido-0** (full): How long is the line? cm
+  - M: Put a ruler along the line. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the line is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the line. Count the jumps.
+  - S: So write the length.
+- **ido-1** (full): How long is the line in millimeters? mm
+  - M: Put a ruler along the line. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.
+  - S: One end of the line is lined up with 0. The last cm mark before the other end is 4 cm. 4 cm = 40 mm.
+  - S: Count the small marks from 4 cm to the end, 1 mm each.
+  - S: So add the mm and write the length in mm.
+- **wedo-1** (line): How long is the line in millimeters? mm
+  - M: Put a ruler along the line. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.
+  - S: One end of the line is lined up with 0. The last cm mark before the other end is 6 cm. 6 cm = 60 mm.
+  - S: Count the small marks from 6 cm to the end, 1 mm each.
+  - S: So add the mm and write the length in mm.
+- **youdo-0** (line): ★ How long is the line? cm
+  - M: Put a ruler along the line. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the line is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the line. Count the jumps.
+  - S: So write the length.
+- **youdo-3** (line): ★★ How long is the line in millimeters? mm
+  - M: Put a ruler along the line. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.
+  - S: One end of the line is lined up with 0. The last cm mark before the other end is 5 cm. 5 cm = 50 mm.
+  - S: Count the small marks from 5 cm to the end, 1 mm each.
+  - S: So add the mm and write the length in mm.
+- **exit-0** (pill): How long is the line? cm
+  - M: Put a ruler along the line. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the line is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the line. Count the jumps.
+  - S: So write the length.
+- **youdo-1** (line): ★ How long is the line? cm
+  - M: Put a ruler along the line. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the line is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the line. Count the jumps.
+  - S: So write the length.
+- **youdo-4** (line): ★★ The line does not start at 0. How long is the line? cm
+  - M: Put a ruler along the line. Look: one end is at 3, not at 0.
+  - M: Put a finger on 3. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: The line does not start at 0. It starts at 3.
+  - S: Jump 1 cm at a time from 3 to the other end. Count the jumps.
+  - S: Check: read the number at the other end. Take 3 away.
+  - S: So write the length.
+
+## g2-measure-and-estimate-in-inches-and-feet
+- **ido-0** (full): Find the length of the pencil. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 inch at a time to the other end, and count.
+  - S: One end of the pencil is lined up with 0.
+  - S: Jump 1 inch at a time from 0 to the other end of the pencil. Count the jumps.
+  - S: So write the length.
+- **wedo-0** (full): Find the length of the crayon. inches
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 inch at a time to the other end, and count.
+  - S: One end of the crayon is lined up with 0.
+  - S: Jump 1 inch at a time from 0 to the other end of the crayon. Count the jumps.
+  - S: So write the length.
+- **wedo-1** (line): Find the length of the key. inches
+  - M: Put a ruler along the key. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 inch at a time to the other end, and count.
+  - S: One end of the key is lined up with 0.
+  - S: Jump 1 inch at a time from 0 to the other end of the key. Count the jumps.
+  - S: So write the length.
+- **wedo-3** (line): The ribbon does not start at 0. Count the inches. inches
+  - M: Put a ruler along the ribbon. Look: one end is at 1, not at 0.
+  - M: Put a finger on 1. Jump along the ruler 1 inch at a time to the other end, and count.
+  - S: The ribbon does not start at 0. It starts at 1.
+  - S: Jump 1 inch at a time from 1 to the other end. Count the jumps.
+  - S: Check: read the number at the other end. Take 1 away.
+  - S: So write the length.
+- **youdo-0** (line): ★ Find the length of the eraser. inches
+  - M: Put a ruler along the eraser. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 inch at a time to the other end, and count.
+  - S: One end of the eraser is lined up with 0.
+  - S: Jump 1 inch at a time from 0 to the other end of the eraser. Count the jumps.
+  - S: So write the length.
+- **youdo-1** (line): ★ Find the length of the ribbon. inches
+  - M: Put a ruler along the ribbon. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 inch at a time to the other end, and count.
+  - S: One end of the ribbon is lined up with 0.
+  - S: Jump 1 inch at a time from 0 to the other end of the ribbon. Count the jumps.
+  - S: So write the length.
+- **youdo-3** (line): ★★ The spoon does not start at 0. Count the inches. inches
+  - M: Put a ruler along the spoon. Look: one end is at 2, not at 0.
+  - M: Put a finger on 2. Jump along the ruler 1 inch at a time to the other end, and count.
+  - S: The spoon does not start at 0. It starts at 2.
+  - S: Jump 1 inch at a time from 2 to the other end. Count the jumps.
+  - S: Check: read the number at the other end. Take 2 away.
+  - S: So write the length.
+- **exit-1** (line): Find the length of the crayon. inches
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 inch at a time to the other end, and count.
+  - S: One end of the crayon is lined up with 0.
+  - S: Jump 1 inch at a time from 0 to the other end of the crayon. Count the jumps.
+  - S: So write the length.
+
+## g2-measure-in-centimetres-and-millimetres
+- **pre-0** (quick): How long is the pencil? cm
+  - S: The pencil starts at 0. Jump 1 cm at a time to the other end, and count.
+- **ido-0** (full): Find the length of the eraser. The eraser is cm long.
+  - M: Put a ruler along the eraser. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the eraser is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the eraser. Count the jumps.
+  - S: So write the length.
+- **ido-1** (full): Find the length of the crayon. cm and mm
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm.
+  - S: One end of the crayon is lined up with 0. Find the last cm mark before the other end.
+  - S: Count the small marks from that cm mark to the end, 1 mm each.
+  - S: So write the cm and the mm.
+- **wedo-0** (full): Find the length of the pencil. cm and mm
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm.
+  - S: One end of the pencil is lined up with 0. Find the last cm mark before the other end.
+  - S: Count the small marks from that cm mark to the end, 1 mm each.
+  - S: So write the cm and the mm.
+- **wedo-1** (line): Find the length of the ribbon. cm and mm
+  - M: Put a ruler along the ribbon. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm.
+  - S: One end of the ribbon is lined up with 0. Find the last cm mark before the other end.
+  - S: Count the small marks from that cm mark to the end, 1 mm each.
+  - S: So write the cm and the mm.
+- **youdo-0** (line): ★ Find the length of the pencil. cm and mm
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm.
+  - S: One end of the pencil is lined up with 0. Find the last cm mark before the other end.
+  - S: Count the small marks from that cm mark to the end, 1 mm each.
+  - S: So write the cm and the mm.
+- **exit-0** (pill): Find the length of the straw. cm and mm
+  - M: Put a ruler along the straw. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm.
+  - S: One end of the straw is lined up with 0. Find the last cm mark before the other end.
+  - S: Count the small marks from that cm mark to the end, 1 mm each.
+  - S: So write the cm and the mm.
+- **youdo-1** (line): ★ Find the length of the crayon. cm and mm
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm.
+  - S: One end of the crayon is lined up with 0. Find the last cm mark before the other end.
+  - S: Count the small marks from that cm mark to the end, 1 mm each.
+  - S: So write the cm and the mm.
+- **youdo-2** (line): ★ Find the length of the marker. cm and mm
+  - M: Put a ruler along the marker. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm.
+  - S: One end of the marker is lined up with 0. Find the last cm mark before the other end.
+  - S: Count the small marks from that cm mark to the end, 1 mm each.
+  - S: So write the cm and the mm.
+
+## g2-measure-in-metres-and-centimetres
+- **pre-0** (quick): How long is the pencil? cm
+  - S: The pencil starts at 0. Jump 1 cm at a time to the other end, and count.
+- **ido-0** (full): Find the length of the green line. cm
+  - M: Put a ruler along the green line. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the green line is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the green line. Count the jumps.
+  - S: So write the length.
+- **ido-1** (full): Find the length of the blue line. cm
+  - M: Put a ruler along the blue line. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the blue line is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the blue line. Count the jumps.
+  - S: So write the length.
+- **wedo-0** (full): Find the length of the paintbrush. cm
+  - M: Put a ruler along the paintbrush. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the paintbrush is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the paintbrush. Count the jumps.
+  - S: So write the length.
+- **youdo-0** (line): ★ Find the length of the red line. cm
+  - M: Put a ruler along the red line. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the red line is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the red line. Count the jumps.
+  - S: So write the length.
+- **youdo-3** (line): ★★ Find the length of the marker. cm
+  - M: Put a ruler along the marker. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the marker is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the marker. Count the jumps.
+  - S: So write the length.
+- **exit-0** (pill): Find the length of the purple line. cm
+  - M: Put a ruler along the purple line. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the purple line is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the purple line. Count the jumps.
+  - S: So write the length.
+- **youdo-1** (line): ★ Find the length of the crayon. cm
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Put a finger on 0. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: One end of the crayon is lined up with 0.
+  - S: Jump 1 cm at a time from 0 to the other end of the crayon. Count the jumps.
+  - S: So write the length.
+- **youdo-7** (line): ★★★ The straw starts at 4. Find its length. cm
+  - M: Put a ruler along the straw. Look: one end is at 4, not at 0.
+  - M: Put a finger on 4. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: The straw does not start at 0. It starts at 4.
+  - S: Jump 1 cm at a time from 4 to the other end. Count the jumps.
+  - S: Check: read the number at the other end. Take 4 away.
+  - S: So write the length.
+
+## g2-measure-in-millimetres
+- **pre-0** (quick): How long is the line? cm
+  - S: The line starts at 0. Jump 1 cm at a time to the other end, and count.
+- **ido-0** (full): Find the length of the green line in millimeters. mm
+  - M: Put a ruler along the green line. Line up 0 with one end.
+  - M: Look at the other end. Is it right on a labeled mark?
+  - S: The labels go up in 10s. Between 2 labels there are 10 small steps. Each step is 1 mm.
+  - S: One end of the green line is lined up with 0. The other end is right on a labeled mark. Read the label.
+  - S: So write the length.
+- **ido-1** (full): Find the length of the blue line in millimeters. mm
+  - M: Put a ruler along the blue line. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.
+  - S: One end of the blue line is lined up with 0. The last cm mark before the other end is 6 cm. 6 cm = 60 mm.
+  - S: Count the small marks from 6 cm to the end, 1 mm each.
+  - S: So add the mm and write the length in mm.
+- **wedo-0** (full): Find the length of the crayon in millimeters. mm
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Find the labeled mark just before the other end. Touch each small mark after it, up to the end, and count.
+  - S: The labels go up in 10s. Between 2 labels there are 10 small steps. Each step is 1 mm.
+  - S: One end of the crayon is lined up with 0. The last labeled mark before the other end is 50 mm.
+  - S: Count on the small marks from 50 mm to the end, 1 mm each.
+  - S: So write the length.
+- **youdo-0** (line): ★ Find the length of the red line in millimeters. mm
+  - M: Put a ruler along the red line. Line up 0 with one end.
+  - M: Look at the other end. Is it right on a labeled mark?
+  - S: The labels go up in 10s. Between 2 labels there are 10 small steps. Each step is 1 mm.
+  - S: One end of the red line is lined up with 0. The other end is right on a labeled mark. Read the label.
+  - S: So write the length.
+- **youdo-1** (line): ★ Find the length of the pencil in millimeters. mm
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Look at the other end. Is it right on a labeled mark?
+  - S: The labels go up in 10s. Between 2 labels there are 10 small steps. Each step is 1 mm.
+  - S: One end of the pencil is lined up with 0. The other end is right on a labeled mark. Read the label.
+  - S: So write the length.
+- **youdo-3** (line): ★★ Find the length of the orange line in millimeters. mm
+  - M: Put a ruler along the orange line. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.
+  - S: One end of the orange line is lined up with 0. The last cm mark before the other end is 4 cm. 4 cm = 40 mm.
+  - S: Count the small marks from 4 cm to the end, 1 mm each.
+  - S: So add the mm and write the length in mm.
+- **exit-1** (pill): Find the length of the line in millimeters. mm
+  - M: Put a ruler along the line. Line up 0 with one end.
+  - M: Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.
+  - S: Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.
+  - S: One end of the line is lined up with 0. The last cm mark before the other end is 7 cm. 7 cm = 70 mm.
+  - S: Count the small marks from 7 cm to the end, 1 mm each.
+  - S: So add the mm and write the length in mm.
+
+## g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit
+- **pre-0** (quick): How long is the pencil? inches
+  - S: The pencil starts at 0. Jump 1 inch at a time to the other end, and count.
+- **ido-0** (full): Find the length of the pencil to the nearest inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the pencil is lined up with 0.
+  - S: The other end is between 5 and 6.
+  - S: Find the halfway mark: 5 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 5. Past: nearer to 6.
+  - S: So write the length to the nearest inch.
+- **ido-1** (full): Find the length of the crayon to the nearest centimeter. cm
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the crayon is lined up with 0.
+  - S: The other end is between 7 and 8.
+  - S: Find the halfway mark: 7 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 7. Past: nearer to 8.
+  - S: So write the length to the nearest centimeter.
+- **wedo-0** (full): Find the length of the marker to the nearest inch. inches
+  - M: Put a ruler along the marker. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the marker is lined up with 0.
+  - S: The other end is between 4 and 5.
+  - S: Find the halfway mark: 4 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 4. Past: nearer to 5.
+  - S: So write the length to the nearest inch.
+- **wedo-1** (line): Find the length of the ribbon to the nearest centimeter. cm
+  - M: Put a ruler along the ribbon. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the ribbon is lined up with 0.
+  - S: The other end is between 9 and 10.
+  - S: Find the halfway mark: 9 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 9. Past: nearer to 10.
+  - S: So write the length to the nearest centimeter.
+- **youdo-0** (line): ★ Find the length of the crayon to the nearest inch. inches
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the crayon is lined up with 0.
+  - S: The other end is between 3 and 4.
+  - S: Find the halfway mark: 3 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 3. Past: nearer to 4.
+  - S: So write the length to the nearest inch.
+- **youdo-1** (line): ★ Find the length of the stick to the nearest centimeter. cm
+  - M: Put a ruler along the stick. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the stick is lined up with 0.
+  - S: The other end is between 6 and 7.
+  - S: Find the halfway mark: 6 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 6. Past: nearer to 7.
+  - S: So write the length to the nearest centimeter.
+- **youdo-2** (line): ★ Find the length of the straw to the nearest inch. inches
+  - M: Put a ruler along the straw. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the straw is lined up with 0.
+  - S: The other end is between 4 and 5.
+  - S: Find the halfway mark: 4 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 4. Past: nearer to 5.
+  - S: So write the length to the nearest inch.
+- **youdo-4** (line): ★★ Find the length of the glue stick to the nearest centimeter. cm
+  - M: Put a ruler along the glue stick. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the glue stick is lined up with 0.
+  - S: The other end is between 7 and 8.
+  - S: Find the halfway mark: 7 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 7. Past: nearer to 8.
+  - S: So write the length to the nearest centimeter.
+- **youdo-6** (line): ★★★ The pencil starts at 2. Find its length to the nearest inch. inches
+  - M: Put a ruler along the pencil. Look: one end is at 2, not at 0.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: The pencil does not start at 0. It starts at 2.
+  - S: The other end is between 6 and 7.
+  - S: Find the halfway mark: 6 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 6. Past: nearer to 7.
+  - S: Take 2 away from the nearer number.
+  - S: So write the length to the nearest inch.
+- **exit-0** (pill): Find the length of the ribbon to the nearest inch. inches
+  - M: Put a ruler along the ribbon. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the ribbon is lined up with 0.
+  - S: The other end is between 6 and 7.
+  - S: Find the halfway mark: 6 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 6. Past: nearer to 7.
+  - S: So write the length to the nearest inch.
+- **exit-1** (pill): Find the length of the crayon to the nearest centimeter. cm
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Look at the other end. Find the 2 whole numbers it is between.
+  - S: One end of the crayon is lined up with 0.
+  - S: The other end is between 8 and 9.
+  - S: Find the halfway mark: 8 and a half.
+  - S: Is the end before the halfway mark, or past it? Before: nearer to 8. Past: nearer to 9.
+  - S: So write the length to the nearest centimeter.
+
+## g2-record-the-measurement-data-in-a-table
+- **pre-1** (quick): How long is the crayon? inches
+  - S: The crayon starts at 0. Jump 1 inch at a time to the other end, and count.
+- **pre-2** (quick): How long is the marker, to the nearest inch?
+  - S: The end is between 3 and 4. Is it before or past the halfway mark?
+
+## g2-subtract-lengths
+- **ido-0** (full): The ribbon does not start at 0. Find its length. Start: cm End: cm 5 − 2 = cm
+  - M: Put a ruler along the ribbon. Look: one end is at 2, not at 0.
+  - M: Put a finger on 2. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: The ribbon does not start at 0. It starts at 2.
+  - S: Jump 1 cm at a time from 2 to the other end. Count the jumps.
+  - S: Check: read the number at the other end. Take 2 away.
+  - S: So write the start, the end and the length.
+- **youdo-0** (line): ★ The pencil does not start at 0. Find its length. − = cm
+  - M: Put a ruler along the pencil. Look: one end is at 3, not at 0.
+  - M: Put a finger on 3. Jump along the ruler 1 cm at a time to the other end, and count.
+  - S: The pencil does not start at 0. It starts at 3.
+  - S: Jump 1 cm at a time from 3 to the other end. Count the jumps.
+  - S: Check: read the number at the other end. Take 3 away.
+  - S: So write the subtraction.
+
+## g2-the-3-times-table
+- **warm-2** (quick): LengthHow long is the pencil? cm
+  - S: The pencil starts at 0. Jump 1 cm at a time to the other end, and count.
+
+## g3-build-a-line-plot-from-inch-measurements
+- **pre-0** (quick): Find the length of the crayon to the nearest half inch.
+  - S: Each small step is 1/2 inch. Count the whole inches, then the small steps to the end.
+- **youdo-1** (line): ★ Measure the ribbon to the nearest half inch. inches
+  - M: Put a ruler along the ribbon. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small half inch steps after the last whole inch.
+  - S: Each inch has 2 equal parts. Each small step is 1/2 inch.
+  - S: One end of the ribbon is lined up with 0. The last whole inch before the other end is 3.
+  - S: Count on the small steps from 3 to the end, 1/2 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **youdo-3** (line): ★★ Measure the pencil to the nearest quarter inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 2.
+  - S: Count on the small steps from 2 to the end, 1/4 inch each.
+  - S: So write the whole inches and the part of an inch.
+
+## g3-measure-to-the-half-and-quarter-inch
+- **pre-2** (quick): Find the length of the pencil.
+  - S: The pencil starts at 0. Jump 1 inch at a time to the other end, and count.
+- **ido-0** (full): Measure the pencil to the nearest half inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small half inch steps after the last whole inch.
+  - S: Each inch has 2 equal parts. Each small step is 1/2 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 3.
+  - S: Count on the small steps from 3 to the end, 1/2 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **ido-1** (full): Measure the pencil to the nearest quarter inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 2.
+  - S: Count on the small steps from 2 to the end, 1/4 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **ido-2** (full): Measure the crayon to the nearest quarter inch. inches
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: One end of the crayon is lined up with 0. The last whole inch before the other end is 4.
+  - S: Count on the small steps from 4 to the end, 1/4 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **wedo-0** (full): Measure the pencil to the nearest half inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small half inch steps after the last whole inch.
+  - S: Each inch has 2 equal parts. Each small step is 1/2 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 1.
+  - S: Count on the small steps from 1 to the end, 1/2 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **wedo-1** (line): Measure the pencil to the nearest quarter inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 3.
+  - S: Count on the small steps from 3 to the end, 1/4 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **youdo-0** (line): ★ Measure the pencil to the nearest half inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small half inch steps after the last whole inch.
+  - S: Each inch has 2 equal parts. Each small step is 1/2 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 4.
+  - S: Count on the small steps from 4 to the end, 1/2 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **youdo-1** (line): ★ Measure the pencil to the nearest quarter inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 2.
+  - S: Count on the small steps from 2 to the end, 1/4 inch each.
+  - S: 2 quarter steps are the same as 1 half inch.
+  - S: So write the whole inches and the part of an inch.
+- **youdo-3** (line): ★★ Measure the crayon to the nearest quarter inch. inches
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: One end of the crayon is lined up with 0. The last whole inch before the other end is 3.
+  - S: Count on the small steps from 3 to the end, 1/4 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **youdo-4** (line): ★★ Measure the pencil to the nearest quarter inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 5.
+  - S: Count on the small steps from 5 to the end, 1/4 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **youdo-6** (line): ★★★ The crayon does not start at 0. Find its length. inches
+  - M: Put a ruler along the crayon. Look: one end is at 1, not at 0.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: The crayon does not start at 0. It starts at 1.
+  - S: Jump 1 inch at a time from 1 to 3. Count the jumps.
+  - S: Count on the small steps from 3 to the end, 1/4 inch each.
+  - S: 2 quarter steps are the same as 1 half inch.
+  - S: So write how long it is from the start to the end: the whole inches and the part of an inch.
+- **exit-0** (pill): Measure the pencil to the nearest half inch. inches
+  - M: Put a ruler along the pencil. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small half inch steps after the last whole inch.
+  - S: Each inch has 2 equal parts. Each small step is 1/2 inch.
+  - S: One end of the pencil is lined up with 0. The last whole inch before the other end is 5.
+  - S: Count on the small steps from 5 to the end, 1/2 inch each.
+  - S: So write the whole inches and the part of an inch.
+- **exit-1** (pill): Measure the crayon to the nearest quarter inch. inches
+  - M: Put a ruler along the crayon. Line up 0 with one end.
+  - M: Count the whole inches. Then count the small quarter inch steps after the last whole inch.
+  - S: Each inch has 4 equal parts. Each small step is 1/4 inch.
+  - S: One end of the crayon is lined up with 0. The last whole inch before the other end is 1.
+  - S: Count on the small steps from 1 to the end, 1/4 inch each.
+  - S: So write the whole inches and the part of an inch.
+
+## g4-draw-lines-and-angles-accurately
+- **pre-2** (quick): How long is the blue line?
+  - S: The blue line starts at 0. Jump 1 cm at a time to the other end, and count.
+
+## g4-perimeter-of-rectangles
+- **pre-0** (quick): Find the length of the blue line.
+  - S: The blue line starts at 0. Jump 1 cm at a time to the other end, and count.

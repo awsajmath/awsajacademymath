@@ -26,7 +26,7 @@
   function lessonData(path) {
     return once("L" + path, function () {
       return fetch(path + "index.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
-        var m = /window\.LESSON\s*=\s*(\{[\s\S]*?\});\s*<\/script>/.exec(t); try { return m ? JSON.parse(m[1]) : null; } catch (e) { return null; } }).catch(function () { return null; });
+        return window.awsajLessonOf ? window.awsajLessonOf(t) : null; }).catch(function () { return null; });
     });
   }
   function papers(path) { var k = String(path).replace(/\/$/, "").split("/").pop(); return once("P" + k, function () { return fetch("lessons/papers/" + k + "/parts.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }); }
@@ -154,7 +154,7 @@
     if (!L || !L.path) return;
     if (!host) { host = document.createElement("div"); host.id = "maStationsHost"; document.body.appendChild(host); root = ReactDOM.createRoot(host); }
     var back = document.activeElement; document.documentElement.classList.add("sx-open");
-    var close = function () { root.render(null); document.documentElement.classList.remove("sx-open"); try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) { } try { if (back && back.focus) back.focus(); } catch (e) { } };
+    var close = function () { root.render(null); document.documentElement.classList.remove("sx-open"); try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) { } try { if (back && back.focus) back.focus({ preventScroll: true }); } catch (e) { } };
     root.render(h(Stations, { key: L.path + Date.now(), L: L, onClose: close }));
   }
   // index.html#stations=lessons/<folder>/ opens a lesson's stations

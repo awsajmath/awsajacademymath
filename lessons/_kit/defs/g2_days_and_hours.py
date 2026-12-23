@@ -69,7 +69,7 @@ L = dict(
              a="1 day = 24 hours, 1 week = 7 days, 1 hour = 60 minutes"),
         dict(stars=3, prompt="A school day is 6 hours. Sara goes to school 4 days. 1. Find the hours at school. 2. Find how many more hours are in 4 whole days.",
              multistep=True, work=True, a="24 hours at school (6 + 6 + 6 + 6); 4 full days = 96 hours; 96 − 24 = 72 more hours"),
-        dict(stars=3, prompt="Tiny says: “2 days is 48 hours.” Is Tiny right? Explain why.", svg=None,
+        dict(stars=3, prompt="Maha says: “2 days is 48 hours.” Is Maha right? Explain why.", svg=None,
              work=choices(["Yes", "No"]) + fr("I know because ___."), a="Yes: 1 day = 24 hours, and 24 + 24 = 48"),
     ],
     exit=[
@@ -166,8 +166,8 @@ attach(L, {
           ["Add 6 four times: 24.", "Find 4 days in hours: 96.", "Subtract: 96 − 24 = 72."], "Frame: “Sara is at school for 24 hours.”",
           "Draw 4 bars of 6.", "Stopping after step 1. Response: “Read part 2.”", tell="“Do step 1, then step 2.”",
           reveals="Uses hours in a day in a 2-step problem. Skip if overloaded.", tools=[CV([1, 2, 3, 4]), GR]),
-        N("In this problem we check Tiny’s idea.", "Each day is 24 hours, so 2 days is 24 + 24 = 48 hours: Tiny is right.", ["1 day = 24 hours.", "Add 24 + 24.", "Circle Yes."],
-          "Frame: “Tiny is right because 24 + 24 = 48.”", "Use the table.", "Circling No. Response: “Check: 24 + 24.”", tell="“Prove it with the table.”",
+        N("In this problem we check Maha’s idea.", "Each day is 24 hours, so 2 days is 24 + 24 = 48 hours: Maha is right.", ["1 day = 24 hours.", "Add 24 + 24.", "Circle Yes."],
+          "Frame: “Maha is right because 24 + 24 = 48.”", "Use the table.", "Circling No. Response: “Check: 24 + 24.”", tell="“Prove it with the table.”",
           tools=[CV([1, 2])]),
     ],
     "exit": [
@@ -238,7 +238,7 @@ _add_support(L, {
            ["Bar 1: 4 parts of 6 = 24.", "Bar 2: 4 parts of 24 = 96.", "Compare: 96 − 24 = 72."], "“Step 1: school hours. Step 2: whole days. Then find the difference.”",
            [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "hours", "answer": 24},
             {"k": "barmodel", "mode": "compare", "bars": [{"label": "4 days", "value": 96}, {"label": "school", "value": 24}], "diff": "?", "answer": 72}]),
-        _S(["Make 24 two times with base 10.", "Count: 48. Tiny is right."], ["Draw 2 bars of 24.", "24 + 24 = 48."], "“Prove it: 2 days, 24 and 24.”", [B24(2), CV([1, 2])]),
+        _S(["Make 24 two times with base 10.", "Count: 48. Maha is right."], ["Draw 2 bars of 24.", "24 + 24 = 48."], "“Prove it: 2 days, 24 and 24.”", [B24(2), CV([1, 2])]),
     ],
     "exit": [
         _S(DAYS, ["Draw the day line: 24 hours.", "Draw 7 boxes: 1 week."], "“2 turns: 24 hours. Sunday to Saturday: 7 days.”", [CV([1]), {"k": "convert", "pair": "wk-d", "rows": [1]}]),
@@ -389,7 +389,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows > (greater than): > (1 day is 24 hours)', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1]}),
         dict(mode='point', prompt='Point to all the facts that are true.', correct_when='Points to 1 day = 24 hours, 1 week = 7 days, 1 hour = 60 minutes', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1]}),
         dict(mode='point', prompt='Point to how many more hours are in 4 whole days.', correct_when='Points to 24 hours at school (6 + 6 + 6 + 6); 4 full days = 96 hours; 96 − 24 = 72 more hours', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1, 2, 3, 4]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes: 1 day = 24 hours, and 24 + 24 = 48', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1, 2]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Maha right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes: 1 day = 24 hours, and 24 + 24 = 48', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1, 2]}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [23, 24, 25], 'answer': 24, 'card': 'number'}, {'prompt': '24 and ___.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 24; 7', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1]}),

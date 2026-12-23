@@ -1,0 +1,562 @@
+{
+ "warm-0": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "6 is 4 and 2.",
+   "Take 4 to get to 10.",
+   "Take 2 more: 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "Check: 8 + 6 = 14.",
+  "say": [
+   "6 is 4 and 2.",
+   "14 − 4 = 10.",
+   "10 − 2 = 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 2 hundreds, 5 tens, 3 ones.",
+  "steps": [
+   "Hundreds: 2. Tens: 5. Ones: 3.",
+   "Read the digits from the left.",
+   "So the number is 253."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 5 tens and 3 ones is 253.",
+  "say": [
+   "Each count in its column.",
+   "The number is 253."
+  ],
+  "answer": "The number is 253."
+ },
+ "warm-2": {
+  "goal": "We find: the money in 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh.",
+  "steps": [
+   "Start with the biggest coins: 10 and 10 is 20.",
+   "Count on 5: 25.",
+   "Count on 1, 1, 1: 26, 27, 28.",
+   "So the money is 28 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 1 + 1 + 1 = 28.",
+  "say": [
+   "Start with the greatest coins.",
+   "20, 25, 26, 27, 28.",
+   "There are 28 dirhams."
+  ],
+  "answer": "The money is 28 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 11. That is the hour.",
+   "So the time is 11 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 11 o’clock."
+  ],
+  "answer": "The time is 11 o’clock."
+ },
+ "pre-0": {
+  "goal": "We find: 4 groups of 2 = ?",
+  "steps": [
+   "Count the groups: 4.",
+   "Each group has 2.",
+   "Count in 2s, one time for each group.",
+   "So 2, 4, 6, 8. 4 groups of 2 = 8."
+  ],
+  "why": "4 groups of 2 is 2 + 2 + 2 + 2.",
+  "say": [
+   "4 groups of 2.",
+   "2, 4, 6, 8.",
+   "4 groups of 2 = 8."
+  ],
+  "answer": "4 groups of 2 = 8.",
+  "pic": {
+   "fp": "1ly2s99",
+   "see": [
+    ["Look at the picture. How many groups are there? How many counters are in each group?", {"k": "own"}],
+    ["There are 4 groups. Each group has 2 counters.", {"k": "own", "marks": [["t", 28.4, 66, "2", "b", 22], ["t", 91.2, 66, "2", "b", 22], ["t", 154, 66, "2", "b", 22], ["t", 216.8, 66, "2", "b", 22]], "crop": [-2, -2, 249, 84]}],
+    ["Count in 2s. 1 group makes 2. What do 2 groups make? 2 + 2 = ?", [{"k": "own", "marks": [["path", "M1,1 h117 v55 h-117 Z", "y"], ["t", 28.4, 66, "2", "b", 22], ["t", 91.2, 66, "2", "b", 22], ["t", 154, 66, "2", "b", 22], ["t", 216.8, 66, "2", "b", 22]], "h": 170, "crop": [-2, -2, 249, 84]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 2], "jumps": [[0, 2, "2"]]}]],
+    ["2 + 2 = 4. 2 groups make 4.", [{"k": "own", "marks": [["path", "M1,1 h117 v55 h-117 Z", "y"], ["t", 28.4, 66, "2", "b", 22], ["t", 91.2, 66, "2", "b", 22], ["t", 154, 66, "2", "b", 22], ["t", 216.8, 66, "2", "b", 22]], "h": 170, "crop": [-2, -2, 249, 84]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 2, 4], "jumps": [[0, 2, "2"], [2, 4, "2"]]}]],
+    ["So count on in 2s for all 4 groups. Write the last number.", [{"k": "own", "marks": [["t", 28.4, 66, "2", "b", 22], ["t", 91.2, 66, "2", "b", 22], ["t", 154, 66, "2", "b", 22], ["t", 216.8, 66, "2", "b", 22]], "h": 170, "crop": [-2, -2, 249, 84]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 2, 4], "jumps": [[0, 2, "2"], [2, 4, "2"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 28.4, 66, "2", "b", 22], ["t", 91.2, 66, "2", "b", 22], ["t", 154, 66, "2", "b", 22], ["t", 216.8, 66, "2", "b", 22]], "crop": [-2, -2, 249, 84]},
+    {"k": "own", "marks": [["t", 28.4, 66, "2", "b", 22], ["t", 91.2, 66, "2", "b", 22], ["t", 154, 66, "2", "b", 22], ["t", 216.8, 66, "2", "b", 22]], "crop": [-2, -2, 249, 84]},
+    [{"k": "own", "marks": [["path", "M1,1 h117 v55 h-117 Z", "y"], ["t", 28.4, 66, "2", "b", 22], ["t", 91.2, 66, "2", "b", 22], ["t", 154, 66, "2", "b", 22], ["t", 216.8, 66, "2", "b", 22]], "h": 170, "crop": [-2, -2, 249, 84]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 2], "jumps": [[0, 2, "2"]]}],
+    [{"k": "own", "marks": [["t", 28.4, 66, "2", "b", 22], ["t", 91.2, 66, "2", "b", 22], ["t", 154, 66, "2", "b", 22], ["t", 216.8, 66, "2", "b", 22]], "h": 170, "crop": [-2, -2, 249, 84]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 2, 4, 6], "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"]], "pts": [[8, "8", "b"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the addition and the × fact for the rows.",
+  "steps": [
+   "Count the rows: 3.",
+   "Count one row: 5.",
+   "Add the rows: 5 + 5 + 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "3 rows of 5: 3 × 5.",
+   "So 5 + 5 + 5 = 15 and 3 × 5 = 15."
+  ],
+  "why": "3 rows of 5 use all 15 counters.",
+  "say": [
+   "3 rows of 5.",
+   "5 + 5 + 5 = 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "5 + 5 + 5 = 15 and 3 × 5 = 15."
+ },
+ "ido-1": {
+  "goal": "We find: the addition and the × fact for the columns.",
+  "steps": [
+   "Count the columns: 5.",
+   "Count one column: 3.",
+   "Add the columns: 3 + 3 + 3 + 3 + 3.",
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "5 columns of 3: 5 × 3.",
+   "So 3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+  ],
+  "why": "The same 15 counters, read down, make 5 columns of 3.",
+  "say": [
+   "5 columns of 3.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+ },
+ "wedo-0": {
+  "goal": "We find: two multiplications for the array.",
+  "steps": [
+   "Read the rows: 3 rows of 4. Write 3 × 4.",
+   "Read the columns: 4 columns of 3. Write 4 × 3.",
+   "Count in 4s, one time for each row.",
+   "So 4, 8, 12. 3 × 4 = 12 and 4 × 3 = 12."
+  ],
+  "why": "Rows and columns use the same counters, so the total is the same.",
+  "say": [
+   "One array, two multiplications.",
+   "Rows: 3 × 4 = 12.",
+   "Columns: 4 × 3 = 12."
+  ],
+  "answer": "3 × 4 = 12 and 4 × 3 = 12.",
+  "pic": {
+   "fp": "v9ozh6",
+   "make": [
+    ["Take green counters. Make 1 row of the array. How many counters are in it?", [{"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"]], "h": 170}, {"k": "gk", "p": [["cu", [[1, "g"]], {"lab": "start"}]]}]],
+    ["There are 4 counters in 1 row.", [{"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"]], "h": 170}, {"k": "gk", "p": [["cu", [[4, "g"]]]]}]],
+    ["Make more rows of 4. Stop when your array matches the card. How many rows?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["cu", [[4, "g"]]], ["cu", [[4, "g"]]], ["t", "...", "n", 30]]}]],
+    ["There are 3 rows of 4.", {"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"], ["path", "M3,41 h150 v36 h-150 Z", "y"], ["path", "M3,79 h150 v36 h-150 Z", "y"]]}],
+    ["Do not move the counters. Slide a ruler down each column. How many columns of 3?", {"k": "own", "marks": [["path", "M3,3 h36 v112 h-36 Z", "y"]]}]
+   ],
+   "see": [
+    ["Look at the rows. How many rows? How many in each row?", {"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"]]}],
+    ["There are 3 rows of 4. Write 3 × 4.", [{"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"], ["path", "M3,41 h150 v36 h-150 Z", "y"], ["path", "M3,79 h150 v36 h-150 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["3 × 4 = ?"]}]],
+    ["Look at the columns. How many columns? How many in each column?", [{"k": "own", "marks": [["path", "M3,3 h36 v112 h-36 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["3 × 4 = ?"]}]],
+    ["There are 4 columns of 3. Write 4 × 3.", [{"k": "own", "marks": [["path", "M3,3 h36 v112 h-36 Z", "y"], ["path", "M41,3 h36 v112 h-36 Z", "y"], ["path", "M79,3 h36 v112 h-36 Z", "y"], ["path", "M117,3 h36 v112 h-36 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["3 × 4 = ?", "4 × 3 = ?"]}]],
+    ["Count the counters in 4s. 2 rows: 4 + 4 = ?", [{"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"], ["path", "M3,41 h150 v36 h-150 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["4 + 4 = ?"]}]],
+    ["4 + 4 = 8. 2 rows make 8.", [{"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"], ["path", "M3,41 h150 v36 h-150 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["4 + 4 = 8"]}]],
+    ["So count on 4 more for the last row. Write the total in both multiplications.", [{"k": "own", "marks": [["path", "M3,79 h150 v36 h-150 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["3 × 4 = ?", "4 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: an array for 2 × 6.",
+  "steps": [
+   "2 × 6 means 2 rows of 6.",
+   "Draw a row of 6 dots.",
+   "Draw the next row of 6 under it.",
+   "Check the columns line up. Count in 6s: 6, 12.",
+   "So the array is 2 rows of 6. 2 × 6 = 12."
+  ],
+  "why": "2 rows of 6 dots make 12.",
+  "say": [
+   "2 rows of 6.",
+   "6, 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "The array is 2 rows of 6, and 2 × 6 = 12."
+ },
+ "youdo-0": {
+  "goal": "We find: the multiplication for the rows.",
+  "steps": [
+   "Count the rows: 4.",
+   "Count one row: 6.",
+   "Count in 6s, one time for each row.",
+   "So 6, 12, 18, 24. 4 rows of 6: 4 × 6 = 24."
+  ],
+  "why": "4 rows of 6 is 6 + 6 + 6 + 6.",
+  "say": [
+   "4 rows of 6.",
+   "6, 12, 18, 24.",
+   "4 × 6 = 24."
+  ],
+  "answer": "4 rows of 6 is 4 × 6 = 24.",
+  "pic": {
+   "fp": "g9kl30",
+   "make": [
+    ["Take orange counters. Make 1 row of the array. How many counters are in it?", [{"k": "own", "marks": [["path", "M4,5 h180 v28 h-180 Z", "b"]], "h": 170}, {"k": "gk", "p": [["cu", [[1, "o"]], {"lab": "start"}]]}]],
+    ["There are 6 counters in 1 row.", [{"k": "own", "marks": [["path", "M4,5 h180 v28 h-180 Z", "b"]], "h": 170}, {"k": "gk", "p": [["cu", [[6, "o"]], {"per": 11}]]}]],
+    ["Put more rows of 6 under it. Stop when your array matches the card.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["cu", [[6, "o"]], {"per": 11}], ["cu", [[6, "o"]], {"per": 11}], ["t", "...", "n", 30]]}]],
+    ["Slide a ruler across each row. Count the rows. How many rows of 6?", {"k": "own", "marks": [["path", "M4,5 h180 v28 h-180 Z", "b"]]}]
+   ],
+   "see": [
+    ["Each line goes across 1 row. How many rows are there?", {"k": "own"}],
+    ["There are 4 rows. Write 4 first.", [{"k": "own", "marks": [["t", 200, 19, "1", "b", 20], ["t", 200, 49, "2", "b", 20], ["t", 200, 79, "3", "b", 20], ["t", 200, 109, "4", "b", 20]], "h": 190, "crop": [0, 0, 212, 128]}, {"k": "eq", "rows": ["4 × ? = ?"]}]],
+    ["Now count 1 row. How many counters are in it?", [{"k": "own", "marks": [["path", "M4,5 h180 v28 h-180 Z", "b"]], "h": 190, "crop": [0, 0, 212, 128]}, {"k": "eq", "rows": ["4 × ? = ?"]}]],
+    ["There are 6 in 1 row. Write 4 × 6.", [{"k": "own", "marks": [["path", "M4,5 h180 v28 h-180 Z", "b"], ["t", 200, 19, "6", "b", 20]], "h": 190, "crop": [0, 0, 212, 128]}, {"k": "eq", "rows": ["4 × 6 = ?"]}]],
+    ["Count in 6s. 2 rows: 6 + 6 = ?", [{"k": "own", "marks": [["path", "M4,5 h180 v28 h-180 Z", "b"], ["path", "M4,35 h180 v28 h-180 Z", "b"]], "h": 190, "crop": [0, 0, 212, 128]}, {"k": "eq", "rows": ["6 + 6 = ?"]}]],
+    ["6 + 6 = 12. 2 rows make 12.", [{"k": "own", "marks": [["path", "M4,5 h180 v28 h-180 Z", "b"], ["path", "M4,35 h180 v28 h-180 Z", "b"]], "h": 190, "crop": [0, 0, 212, 128]}, {"k": "eq", "rows": ["6 + 6 = 12"]}]],
+    ["So count on in 6s for all 4 rows. Write the multiplication and the total.", [{"k": "own", "h": 190, "crop": [0, 0, 212, 128]}, {"k": "eq", "rows": ["4 × 6 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the multiplication for the columns.",
+  "steps": [
+   "Count the columns: 4.",
+   "Count one column: 3.",
+   "Count in 3s, one time for each column.",
+   "So 3, 6, 9, 12. 4 columns of 3: 4 × 3 = 12."
+  ],
+  "why": "4 columns of 3 is 3 + 3 + 3 + 3.",
+  "say": [
+   "4 columns of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 columns of 3 is 4 × 3 = 12.",
+  "pic": {
+   "fp": "1wb30uq",
+   "make": [
+    ["Take blue counters. Make 1 column of the array. How many counters are in it?", [{"k": "own", "marks": [["path", "M5,4 h30 v100 h-30 Z", "r"]], "h": 170}, {"k": "gk", "p": [["cu", [[1, "b"]], {"lab": "start"}]]}]],
+    ["There are 3 counters in 1 column.", [{"k": "own", "marks": [["path", "M5,4 h30 v100 h-30 Z", "r"]], "h": 170}, {"k": "gk", "p": [["col", ["cu", [[1, "b"]]], ["cu", [[1, "b"]]], ["cu", [[1, "b"]]]]]}]],
+    ["Put more columns of 3 next to it. Stop when your array matches the card.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"]]], ["cu", [[1, "b"]]], ["cu", [[1, "b"]]]], ["col", ["cu", [[1, "b"]]], ["cu", [[1, "b"]]], ["cu", [[1, "b"]]]], ["t", "...", "n", 30]]]}]],
+    ["Slide a ruler down each column. Count the columns. How many columns of 3?", {"k": "own", "marks": [["path", "M5,4 h30 v100 h-30 Z", "r"]]}]
+   ],
+   "see": [
+    ["Each line goes down 1 column. How many columns are there?", {"k": "own"}],
+    ["There are 4 columns. Write 4 first.", [{"k": "own", "marks": [["t", 20, 122, "1", "b", 20], ["t", 54, 122, "2", "b", 20], ["t", 88, 122, "3", "b", 20], ["t", 122, 122, "4", "b", 20]], "h": 190, "crop": [-10, 0, 162, 134]}, {"k": "eq", "rows": ["4 × ? = ?"]}]],
+    ["Now count 1 column. How many counters are in it?", [{"k": "own", "marks": [["path", "M5,4 h30 v100 h-30 Z", "r"]], "h": 190, "crop": [-10, 0, 162, 134]}, {"k": "eq", "rows": ["4 × ? = ?"]}]],
+    ["There are 3 in 1 column. Write 4 × 3.", [{"k": "own", "marks": [["path", "M5,4 h30 v100 h-30 Z", "r"], ["t", 20, 122, "3", "b", 20]], "h": 190, "crop": [-10, 0, 162, 134]}, {"k": "eq", "rows": ["4 × 3 = ?"]}]],
+    ["Count in 3s. 2 columns: 3 + 3 = ?", [{"k": "own", "marks": [["path", "M5,4 h30 v100 h-30 Z", "r"], ["path", "M39,4 h30 v100 h-30 Z", "r"]], "h": 190, "crop": [-10, 0, 162, 134]}, {"k": "eq", "rows": ["3 + 3 = ?"]}]],
+    ["3 + 3 = 6. 2 columns make 6.", [{"k": "own", "marks": [["path", "M5,4 h30 v100 h-30 Z", "r"], ["path", "M39,4 h30 v100 h-30 Z", "r"]], "h": 190, "crop": [-10, 0, 162, 134]}, {"k": "eq", "rows": ["3 + 3 = 6"]}]],
+    ["So count on in 3s for all 4 columns. Write the multiplication and the total.", [{"k": "own", "h": 190, "crop": [-10, 0, 162, 134]}, {"k": "eq", "rows": ["4 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: two multiplications for the array.",
+  "steps": [
+   "Read the rows: 2 rows of 4. Write 2 × 4.",
+   "Read the columns: 4 columns of 2. Write 4 × 2.",
+   "Count in 4s, one time for each row.",
+   "So 4, 8. 2 × 4 = 8 and 4 × 2 = 8."
+  ],
+  "why": "Rows and columns use the same counters, so the total is the same.",
+  "say": [
+   "One array, two multiplications.",
+   "Rows: 2 × 4 = 8.",
+   "Columns: 4 × 2 = 8."
+  ],
+  "answer": "2 × 4 = 8 and 4 × 2 = 8.",
+  "pic": {
+   "fp": "v9ozh6",
+   "make": [
+    ["Take red counters. Make 1 row of the array. How many counters are in it?", [{"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"]], "h": 150}, {"k": "gk", "p": [["cu", [[1, "r"]], {"lab": "start"}]]}]],
+    ["There are 4 counters in 1 row.", [{"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"]], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"]]]]}]],
+    ["Make the next row of 4. Now your array matches the card.", {"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"], ["path", "M3,41 h150 v36 h-150 Z", "y"]], "h": 200}],
+    ["Slide a ruler down each column. How many columns? How many in each?", {"k": "own", "marks": [["path", "M3,3 h36 v74 h-36 Z", "y"]], "h": 200}]
+   ],
+   "see": [
+    ["Look at the rows. How many rows? How many in each row?", {"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"]]}],
+    ["There are 2 rows of 4. Write 2 × 4.", [{"k": "own", "marks": [["path", "M3,3 h150 v36 h-150 Z", "y"], ["path", "M3,41 h150 v36 h-150 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["2 × 4 = ?"]}]],
+    ["Look at the columns. How many columns? How many in each column?", [{"k": "own", "marks": [["path", "M3,3 h36 v74 h-36 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["2 × 4 = ?"]}]],
+    ["There are 4 columns of 2. Write 4 × 2.", [{"k": "own", "marks": [["path", "M3,3 h36 v74 h-36 Z", "y"], ["path", "M41,3 h36 v74 h-36 Z", "y"], ["path", "M79,3 h36 v74 h-36 Z", "y"], ["path", "M117,3 h36 v74 h-36 Z", "y"]], "h": 170}, {"k": "eq", "rows": ["2 × 4 = ?", "4 × 2 = ?"]}]],
+    ["So count all the counters. Write the total in both multiplications.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["2 × 4 = ?", "4 × 2 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: an array for 3 + 3 + 3 + 3 + 3 = 15.",
+  "steps": [
+   "Each 3 is one row of 3 dots.",
+   "Draw one row for each 3. Put the rows under each other.",
+   "Count all the dots in 3s: 3, 6, 9, 12, 15.",
+   "So the array is 5 rows of 3. 5 × 3 = 15."
+  ],
+  "why": "Adding 3 again and again makes equal rows of 3.",
+  "say": [
+   "Each 3 is 1 row.",
+   "5 rows of 3.",
+   "5 × 3 = 15."
+  ],
+  "answer": "The array is 5 rows of 3, and 5 × 3 = 15.",
+  "pic": {
+   "fp": "1gx7u0f",
+   "make": [
+    ["Take 15 counters.", {"k": "gk", "p": [["cu", [[8, "b"]], {"per": 13}], ["cu", [[7, "b"]], {"per": 13}]]}],
+    ["Put 3 counters in a row. This is the first 3. How many counters are left? 15 − 3 = ?", {"k": "gk", "p": [["cu", [[3, "b"]], {"per": 13}], ["t", "15 − 3 = ?", "n", 28], ["cu", [[12, "b"]], {"per": 13}]]}],
+    ["15 − 3 = 12. 12 counters are left.", {"k": "gk", "p": [["cu", [[3, "b"]]], ["t", "15 − 3 = 12", "n", 28], ["cu", [[12, "b"]], {"per": 13}]]}],
+    ["Put the next 3 under the first row. Go on until no counters are left. How many rows do you make?", {"k": "gk", "p": [["col", ["cu", [[3, "b"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]], ["t", "still to put in rows", "n", 24], ["cu", [[9, "b"]], {"per": 13}]]}]
+   ],
+   "see": [
+    ["Look at the addition and the empty box. Each 3 is 1 row of the array.", [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "h": 240}]],
+    ["Look at the first 3. How many dots go in its row?", [{"k": "eq", "rows": ["[3] + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "h": 240}]],
+    ["3 dots go in the first row.", [{"k": "eq", "rows": ["[3] + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["t", 93, 34, "●", "b", 44], ["t", 133, 34, "●", "b", 44], ["t", 173, 34, "●", "b", 44]], "h": 240}]],
+    ["Look at the next 3. Draw its row under the first row.", [{"k": "eq", "rows": ["3 + [3] + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["t", 93, 34, "●", "b", 44], ["t", 133, 34, "●", "b", 44], ["t", 173, 34, "●", "b", 44], ["t", 93, 74, "●", "b", 44], ["t", 133, 74, "●", "b", 44], ["t", 173, 74, "●", "b", 44]], "h": 240}]],
+    ["So draw 1 row for every 3. Count the rows. Write the number in ? × 3 = 15.", [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15", "? × 3 = 15"]}, {"k": "own", "marks": [["t", 93, 34, "●", "b", 44], ["t", 133, 34, "●", "b", 44], ["t", 173, 34, "●", "b", 44], ["t", 93, 74, "●", "b", 44], ["t", 133, 74, "●", "b", 44], ["t", 173, 74, "●", "b", 44]], "h": 220}]]
+   ],
+   "write": [
+    [{"k": "eq", "rows": ["[3] + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["t", 93, 34, "●", "b", 44], ["t", 133, 34, "●", "b", 44], ["t", 173, 34, "●", "b", 44]], "h": 240}],
+    [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["t", 93, 34, "●", "b", 44], ["t", 133, 34, "●", "b", 44], ["t", 173, 34, "●", "b", 44], ["t", 93, 74, "●", "b", 44], ["t", 133, 74, "●", "b", 44], ["t", 173, 74, "●", "b", 44], ["t", 93, 114, "●", "b", 44], ["t", 133, 114, "●", "b", 44], ["t", 173, 114, "●", "b", 44], ["t", 93, 154, "●", "b", 44], ["t", 133, 154, "●", "b", 44], ["t", 173, 154, "●", "b", 44], ["t", 93, 194, "●", "b", 44], ["t", 133, 194, "●", "b", 44], ["t", 173, 194, "●", "b", 44]], "h": 240}],
+    [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["t", 93, 34, "●", "b", 44], ["t", 133, 34, "●", "b", 44], ["t", 173, 34, "●", "b", 44], ["t", 93, 74, "●", "b", 44], ["t", 133, 74, "●", "b", 44], ["t", 173, 74, "●", "b", 44], ["t", 93, 114, "●", "b", 44], ["t", 133, 114, "●", "b", 44], ["t", 173, 114, "●", "b", 44], ["t", 93, 154, "●", "b", 44], ["t", 133, 154, "●", "b", 44], ["t", 173, 154, "●", "b", 44], ["t", 93, 194, "●", "b", 44], ["t", 133, 194, "●", "b", 44], ["t", 173, 194, "●", "b", 44], ["t", 225, 34, "3", "r", 24], ["t", 225, 74, "6", "r", 24], ["t", 225, 114, "9", "r", 24], ["t", 225, 154, "12", "r", 24], ["t", 225, 194, "15", "r", 24]], "h": 240}],
+    [{"k": "own", "marks": [["t", 93, 34, "●", "b", 44], ["t", 133, 34, "●", "b", 44], ["t", 173, 34, "●", "b", 44], ["t", 93, 74, "●", "b", 44], ["t", 133, 74, "●", "b", 44], ["t", 173, 74, "●", "b", 44], ["t", 93, 114, "●", "b", 44], ["t", 133, 114, "●", "b", 44], ["t", 173, 114, "●", "b", 44], ["t", 93, 154, "●", "b", 44], ["t", 133, 154, "●", "b", 44], ["t", 173, 154, "●", "b", 44], ["t", 93, 194, "●", "b", 44], ["t", 133, 194, "●", "b", 44], ["t", 173, 194, "●", "b", 44], ["t", 225, 34, "3", "r", 24], ["t", 225, 74, "6", "r", 24], ["t", 225, 114, "9", "r", 24], ["t", 225, 154, "12", "r", 24], ["t", 225, 194, "15", "r", 24]], "h": 250}, {"k": "gk", "p": [["eq", "{b:5} × 3 = 15", 36]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: an array to show 3 × 10, and both facts.",
+  "steps": [
+   "Draw 3 rows of 10 dots.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "3 rows of 10: 3 × 10.",
+   "Read the columns: 10 columns of 3: 10 × 3.",
+   "So 3 × 10 = 30 and 10 × 3 = 30."
+  ],
+  "why": "3 rows of 10 and 10 columns of 3 are the same 30 dots.",
+  "say": [
+   "3 rows of 10.",
+   "3 × 10 = 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "3 × 10 = 30 and 10 × 3 = 30."
+ },
+ "youdo-5": {
+  "goal": "We decide: which cards match the array? We circle them.",
+  "steps": [
+   "5 + 5 + 5 + 5 and 4 × 5 show 4 rows of 5. They match.",
+   "5 × 4 and 4 + 4 + 4 + 4 + 4 show 5 columns of 4. They match.",
+   "4 × 4 is 4 rows of 4. That is too few. No match.",
+   "25 is 5 rows of 5. That is too many. No match.",
+   "So circle 5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4. Count in 5s: 5, 10, 15, 20. The total is 20."
+  ],
+  "why": "We can read the same array by rows or by columns.",
+  "say": [
+   "4 rows of 5 is 20.",
+   "5 columns of 4 is 20.",
+   "4 × 4 is too few."
+  ],
+  "answer": "5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4 match, and the total is 20.",
+  "pic": {
+   "fp": "3mhpb1",
+   "make": [
+    ["Build the array with counters. Put the 6 cards next to it.", {"k": "own"}],
+    ["Take the card 5 + 5 + 5 + 5. How many 5s are on the card? How many rows of 5?", [{"k": "own", "marks": [["path", "M4,5 h208 v38 h-208 Z", "y"]], "h": 190, "crop": [0, 0, 216, 174]}, {"k": "cards", "items": ["5 + 5 + 5 + 5"]}]],
+    ["There are 4 fives on the card. There are 4 rows of 5.", [{"k": "own", "marks": [["path", "M4,5 h208 v38 h-208 Z", "y"], ["path", "M4,47 h208 v38 h-208 Z", "y"], ["path", "M4,89 h208 v38 h-208 Z", "y"], ["path", "M4,131 h208 v38 h-208 Z", "y"]], "h": 190, "crop": [0, 0, 216, 174]}, {"k": "cards", "items": ["5 + 5 + 5 + 5"]}]],
+    ["Now take the card 4 + 4 + 4 + 4 + 4. Put it by the columns. Does it match?", [{"k": "own", "marks": [["path", "M5,4 h38 v166 h-38 Z", "y"]], "h": 190, "crop": [0, 0, 216, 174]}, {"k": "cards", "items": ["4 + 4 + 4 + 4 + 4"]}]],
+    ["Test the other cards in the same way. Look at the rows or the columns.", [{"k": "own", "h": 190, "crop": [0, 0, 216, 174]}, {"k": "cards", "items": ["4 × 5", "4 × 4", "5 × 4", "25"]}]]
+   ],
+   "see": [
+    ["Look at the array. How many rows of how many? How many columns of how many?", {"k": "own", "marks": [["path", "M4,5 h208 v38 h-208 Z", "y"]]}],
+    ["There are 4 rows of 5. There are 5 columns of 4.", [{"k": "own", "h": 190, "crop": [0, 0, 216, 174]}, {"k": "eq", "rows": ["4 rows of 5", "5 columns of 4"]}]],
+    ["Look at 5 + 5 + 5 + 5 and 4 × 5. Do they show 4 rows of 5?", {"k": "own", "marks": [["path", "M4,5 h208 v38 h-208 Z", "y"], ["path", "M4,47 h208 v38 h-208 Z", "y"], ["path", "M4,89 h208 v38 h-208 Z", "y"], ["path", "M4,131 h208 v38 h-208 Z", "y"], ["path", "M252,0 h231 v64 h-231 Z", "r"], ["path", "M491,0 h115 v64 h-115 Z", "r"]]}],
+    ["Look at 5 × 4 and 4 + 4 + 4 + 4 + 4. Do they show 5 columns of 4?", {"k": "own", "marks": [["path", "M5,4 h38 v166 h-38 Z", "y"], ["path", "M47,4 h38 v166 h-38 Z", "y"], ["path", "M89,4 h38 v166 h-38 Z", "y"], ["path", "M131,4 h38 v166 h-38 Z", "y"], ["path", "M173,4 h38 v166 h-38 Z", "y"], ["path", "M252,80 h115 v64 h-115 Z", "r"], ["path", "M375,80 h290 v64 h-290 Z", "r"]]}],
+    ["Look at 4 × 4. This is 4 rows of 4. Is it the same as our array?", [{"k": "own", "marks": [["path", "M614,0 h115 v64 h-115 Z", "r"]]}, {"k": "arr", "r": 4, "c": 4, "as": "dot"}]],
+    ["Look at 25. This is 5 rows of 5. Is it the same as our array?", [{"k": "own", "marks": [["path", "M672,80 h71 v64 h-71 Z", "r"]]}, {"k": "arr", "r": 5, "c": 5, "as": "dot"}]],
+    ["So count the array in 5s. Write the total. Circle every card that matches.", [{"k": "own"}, {"k": "eq", "rows": ["Total = ?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4,5 h208 v38 h-208 Z", "y"], ["path", "M4,47 h208 v38 h-208 Z", "y"], ["path", "M4,89 h208 v38 h-208 Z", "y"], ["path", "M4,131 h208 v38 h-208 Z", "y"], ["path", "M252,0 h231 v64 h-231 Z", "r"], ["path", "M491,0 h115 v64 h-115 Z", "r"]]},
+    {"k": "own", "marks": [["path", "M5,4 h38 v166 h-38 Z", "y"], ["path", "M47,4 h38 v166 h-38 Z", "y"], ["path", "M89,4 h38 v166 h-38 Z", "y"], ["path", "M131,4 h38 v166 h-38 Z", "y"], ["path", "M173,4 h38 v166 h-38 Z", "y"], ["path", "M252,80 h115 v64 h-115 Z", "r"], ["path", "M375,80 h290 v64 h-290 Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M614,0 h115 v64 h-115 Z", "r"]]}, {"k": "arr", "r": 4, "c": 4, "as": "dot"}],
+    [{"k": "own", "marks": [["path", "M672,80 h71 v64 h-71 Z", "r"]]}, {"k": "arr", "r": 5, "c": 5, "as": "dot"}],
+    [{"k": "own", "marks": [["path", "M255,3 h225.2 v58 h-225.2 Z", "b"], ["path", "M494.2,3 h108.8 v58 h-108.8 Z", "b"], ["path", "M255,83 h108.8 v58 h-108.8 Z", "b"], ["path", "M377.8,83 h283.5 v58 h-283.5 Z", "b"]]}, {"k": "gk", "p": [["eq", "Total = {b:20}", 34]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: what is Asma's mistake? We find 4 × 5.",
+  "steps": [
+   "Look at the dots. Only the outside is filled.",
+   "The middle is empty. That is Asma's mistake.",
+   "An array is filled in. Every row is full.",
+   "4 rows of 5: count in 5s: 5, 10, 15, 20.",
+   "So circle 'The middle is empty.' 4 × 5 = 20, not 14."
+  ],
+  "why": "A full array of 4 rows of 5 has 20 dots. The empty outline has only 14.",
+  "say": [
+   "An array is filled in.",
+   "The middle is empty.",
+   "4 × 5 = 20, not 14."
+  ],
+  "answer": "Asma's mistake is that the middle is empty, and 4 × 5 = 20, not 14."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 arrays Mo can make with all of the counters.",
+  "steps": [
+   "Mo has 8 counters. Mo gets 10 more.",
+   "Gets more means add: 8 + 10 = 18.",
+   "Try 2 equal rows. Share 18 into 2 rows. How many in each row?",
+   "Try 3 equal rows. Share 18 into 3 rows. How many in each row?",
+   "So Mo can make 2 × 9 = 18 and 3 × 6 = 18."
+  ],
+  "why": "2 × 9 = 18 and 3 × 6 = 18 use all 18 counters.",
+  "say": [
+   "8 + 10 = 18.",
+   "2 rows of 9.",
+   "2 × 9 = 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "Mo can make 2 × 9 = 18 and 3 × 6 = 18.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [10, "10", "b"]]]], {"top": "18"}], ["eq", "8 + 10 = [18]", 34]]}, {"k": "gk", "p": [["bar", [["all", [[18, "18", "r"]]], ["row 1", [[9, "?", "e"]]], ["row 2", [[9, "?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["all", [[18, "18", "r"]]], ["row 1", [[6, "?", "e"]]], ["row 2", [[6, "?", "e"]]], ["row 3", [[6, "?", "e"]]]], {}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 2, 9], ["t", "2 × 9 = 18", "k", 24]], ["col", ["arr", 3, 6], ["t", "3 × 6 = 18", "k", 24]]]]}]
+ },
+ "exit-0": {
+  "goal": "We find: two multiplications for 4 rows of 10.",
+  "steps": [
+   "Read the rows: 4 rows of 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "4 rows of 10: 4 × 10.",
+   "Read the columns: 10 columns of 4: 10 × 4.",
+   "So 4 × 10 = 40 and 10 × 4 = 40."
+  ],
+  "why": "4 rows of 10 and 10 columns of 4 are the same 40 counters.",
+  "say": [
+   "4 rows of 10.",
+   "4 × 10 = 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "4 × 10 = 40 and 10 × 4 = 40.",
+  "keep": [{"k": "arr", "r": 4, "c": 10, "as": "dot", "top": "4 rows of 10"}, {"k": "gk", "p": [["arr", 4, 10, {"lab": 1}]]}, {"k": "arr", "r": 4, "c": 10, "as": "dot", "rcuts": [1, 2, 3], "top": "4 × 10"}, {"k": "arr", "r": 4, "c": 10, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7, 8, 9], "top": "10 columns of 4"}, [{"k": "arr", "r": 4, "c": 10, "as": "dot", "h": 150}, {"k": "eq", "rows": ["4 × 10 = 40", "10 × 4 = 40"], "h": 90}]]
+ },
+ "wedo-3": {
+  "goal": "We decide: what mistake did Badr make with 5 × 5 = 24?",
+  "steps": [
+   "An array needs equal rows.",
+   "Look at the rows: the last row has only 4.",
+   "The rows are not equal, so it is not 5 × 5.",
+   "So the mistake is: the rows are not equal. 5 × 5 = 25."
+  ],
+  "why": "5 equal rows of 5 make 25.",
+  "say": [
+   "An array needs equal rows.",
+   "The rows are not equal.",
+   "5 × 5 = 25."
+  ],
+  "answer": "The rows are not equal. 5 × 5 = 25."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 5 + 5 = ?",
+  "steps": [
+   "There are 3 groups of 5.",
+   "Count in 5s: 5, 10, 15.",
+   "So 5 + 5 + 5 = 15."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "3 groups of 5.",
+   "5, 10, 15."
+  ],
+  "answer": "5 + 5 + 5 = 15."
+ },
+ "pre-2": {
+  "goal": "We decide: is it a row or a column?",
+  "steps": [
+   "A row goes across.",
+   "A column goes down.",
+   "The counters go across.",
+   "So it is a row."
+  ],
+  "why": "A row goes across, like a line of chairs.",
+  "say": [
+   "A row goes across.",
+   "A column goes down.",
+   "This is a row."
+  ],
+  "answer": "It is a row. It goes across.",
+  "pic": {
+   "fp": "127y25w",
+   "see": [
+    ["Slide your finger along the counters. Does your finger go across or down?", {"k": "own"}],
+    ["Your finger goes across.", {"k": "own", "marks": [["arrow", 8, 46, 150, 46, "r"]], "crop": [0, 0, 158, 56]}],
+    ["Look at these 2 words. A row goes across. A column goes down.", [{"k": "arr", "r": 1, "c": 3, "as": "dot", "top": "A row goes across."}, {"k": "arr", "r": 3, "c": 1, "as": "dot", "top": "A column goes down."}]],
+    ["So is the card's line a row or a column? Write the word.", [{"k": "own", "marks": [["arrow", 8, 46, 150, 46, "r"]], "h": 150, "crop": [0, 0, 158, 56]}, {"k": "cards", "items": ["row", "column"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: can 14 counters make 4 equal rows?",
+  "steps": [
+   "4 rows of 3 is 12. 2 counters are left over.",
+   "4 rows of 4 is 16. That is too many.",
+   "Try 2 rows: 7 and 7. The rows are equal.",
+   "So circle No. 14 counters can make 2 rows of 7."
+  ],
+  "why": "In an array, every row has the same number of counters.",
+  "say": [
+   "4 rows of 3 is 12.",
+   "2 are left over.",
+   "The 4 rows are not equal."
+  ],
+  "answer": "No. 14 counters do not make 4 equal rows. They make 2 rows of 7.",
+  "note": "7 rows of 2 is also right. So are 1 row of 14 and 14 rows of 1.",
+  "pic": {
+   "fp": "pci7tf",
+   "make": [
+    ["Take 14 counters.", {"k": "own"}],
+    ["Make 4 rows. Put 3 counters in each row. How many counters do you use? 4 × 3 = ?", {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["t", "4 × 3 = ?", "n", 28]]}],
+    ["4 × 3 = 12. You use 12 counters. 2 counters are left over.", {"k": "gk", "p": [["row", ["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["col", ["t", "left over", "n", 24], ["cu", [[2, "r"]], {"per": 11}]]], ["t", "4 × 3 = 12", "n", 28]]}],
+    ["Put the 2 counters in the rows. Count each row. Are the 4 rows equal?", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]]]}],
+    ["Now try 2 rows. Share all 14 counters. Are the 2 rows equal?", {"k": "gk", "p": [["row", ["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["col", ["t", "put these in the rows", "n", 24], ["cu", [[8, "r"]], {"per": 11}]]]]}]
+   ],
+   "see": [
+    ["There are 14 counters. We want 4 equal rows. Every row has the same number.", {"k": "own"}],
+    ["Draw 4 rows of 3. How many counters is that? 4 × 3 = ?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["t", "4 × 3 = ?", "n", 30]]]}]],
+    ["4 × 3 = 12. Is this all 14 counters?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["t", "4 × 3 = 12", "n", 30]]]}]],
+    ["Draw 1 more in each row: 4 rows of 4. 4 × 4 = ?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]], ["t", "4 × 4 = ?", "n", 30]]]}]],
+    ["4 × 4 = 16. Do we have 16 counters?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]], ["t", "4 × 4 = 16", "n", 30]]]}]],
+    ["Now try 2 rows. Draw 1 in each row again and again. Stop at 14.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["row", ["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["t", "... stop at 14", "n", 26]]]}]],
+    ["So circle Yes or No for 4 rows. Then write equal rows that use all 14 counters.", [{"k": "gk", "p": [["row", ["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["col", ["t", "left over", "n", 24], ["cu", [[2, "r"]], {"per": 11}]], ["opt", ["Yes", "No"], {"per": 1}]]]}, {"k": "eq", "rows": ["14 = _ rows of _"]}]]
+   ]
+  },
+  "box": ["2", "7"]
+ },
+ "exit-1": {
+  "goal": "We decide: can 12 counters make 5 equal rows?",
+  "steps": [
+   "5 rows of 2 is 10. That is too few.",
+   "5 rows of 3 is 15. That is too many.",
+   "12 is between 10 and 15.",
+   "So circle No. The rows are not equal."
+  ],
+  "why": "An array needs the same number in every row.",
+  "say": [
+   "5 rows of 2 is 10.",
+   "5 rows of 3 is 15.",
+   "12 does not make 5 equal rows."
+  ],
+  "answer": "No. The rows are not equal.",
+  "pic": {
+   "fp": "1fo6mvw",
+   "make": [
+    ["Take 12 counters.", {"k": "own"}],
+    ["Make 5 rows. Put 2 counters in each row. How many counters do you use? 5 × 2 = ?", {"k": "gk", "p": [["row", ["col", ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]], ["t", "5 × 2 = ?", "n", 28]]]}],
+    ["5 × 2 = 10. You use 10 counters. 2 counters are left over.", {"k": "gk", "p": [["row", ["col", ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]], ["t", "5 × 2 = 10", "n", 28], ["col", ["t", "left over", "n", 24], ["cu", [[2, "r"]], {"per": 11}]]]]}],
+    ["Put the 2 counters in the rows. Count each row. Are the 5 rows equal?", {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["There are 12 counters. We want 5 equal rows. Every row has the same number.", {"k": "own"}],
+    ["Draw 5 rows of 2. How many counters is that? 5 × 2 = ?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["row", ["col", ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]], ["t", "5 × 2 = ?", "n", 30]]]}]],
+    ["5 × 2 = 10. Is this all 12 counters?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["row", ["col", ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]], ["t", "5 × 2 = 10", "n", 30]]]}]],
+    ["Draw 1 more in each row: 5 rows of 3. 5 × 3 = ?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["row", ["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["t", "5 × 3 = ?", "n", 30]]]}]],
+    ["5 × 3 = 15. Do we have 15 counters?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["row", ["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]], ["t", "5 × 3 = 15", "n", 30]]]}]],
+    ["So can the 5 rows be equal? Circle Yes or No. Then circle why.", [{"k": "eq", "rows": ["5 rows of 2 = 10", "5 rows of 3 = 15"]}, {"k": "cards", "items": ["Yes", "No", "The rows are not equal.", "The rows are equal."], "w": 2}]]
+   ]
+  }
+ }
+}

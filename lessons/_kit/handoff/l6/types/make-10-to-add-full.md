@@ -1,0 +1,588 @@
+# make-10-to-add: problem list for L5 (Write it pass)
+
+69 problems in 13 lessons (by grade: G1 60, G2 8, G4 1). Template: lessons/player/cpa_types.js, make-10-to-add. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Review fixes (22 Dec)
+Both templates now use one set of helpers (mtAxis, mtRows, mtSplit, mtAdd, mtSub), one canvas per problem, and never print a number the card asks for.
+- Make it, add: apart, then arrows (the last blue counters move), then after. Counters that stay keep their cells. Subtract: the ones crossed out, then the rest from the full ten.
+- See it: split the second number (part-whole picture), jump to the ten, jump the rest, "So write ...". A part, ten or rest that is a blank on the card is a gold ? ("Split 5: fill the ten, then the rest.").
+- Cards with 2 to 4 sums: one number line for each sum, stacked, all of them in the last picture.
+- True or False: a "Compare with ..." step before the last one. 9 + 6 and 10 + 5: both sums. Quick cards: See it only.
+- New claims (12): a "missing jump" kind (10 in g1-add-to-the-next-10), 40 − 6 (circle), 11 − 4 / 13 − 6 / 15 − 8.
+- Not claimed: g1-add-across-a-10 youdo-5 (4 sums, one turned: too many steps).
+
+## Card faults
+None found.
+
+
+## g1-add-across-a-10
+- **ido-0** (full): Find 6 + 5. Make the ten first. 6 + 4 = 10 + 1 =
+  - M: Put 6 red counters in one frame. Put 5 blue counters in the other.
+  - M: Move 4 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 5 is 4 and 1.
+  - S: Start at 6. Jump 4 to the next ten.
+  - S: Jump 1 more.
+  - S: So write the missing numbers.
+- **ido-1** (full): Find 18 + 7. 18 + 2 = 20 + 5 =
+  - M: Make 18: 1 ten and 8. Put 7 blue counters in the next frame.
+  - M: Move 2 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 7 is 2 and 5.
+  - S: Start at 18. Jump 2 to the next ten.
+  - S: Jump 5 more.
+  - S: So write the missing numbers.
+- **wedo-0** (full): Find 8 + 4. Make the ten first. 8 + 2 = 10 + =
+  - M: Put 8 red counters in one frame. Put 4 blue counters in the other.
+  - M: Move 2 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 4 is 2 and the rest.
+  - S: Start at 8. Jump 2 to the next ten.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **wedo-2** (line): Find 25 + 7. 25 + = + =
+  - M: Make 25: 2 tens and 5. Put 7 blue counters in the next frame.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 7: fill the ten, then the rest.
+  - S: Start at 25. Jump to the next ten.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **wedo-3** (line): Jassim works out 78 + 6. Jassim says: “8 + 2 = 10, but how many more?” 78 + = + =
+  - M: Make 78: 7 tens and 8. Put 6 blue counters in the next frame.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 6: fill the ten, then the rest.
+  - S: Start at 78. Jump to the next ten.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **youdo-0** (line): ★ Use the number line. 16 + 4 = 16 + 5 = 16 + 6 =
+  - M: Make 16: 1 ten and 6.
+  - M: 16 + 4: put 4 blue counters to fill the frame.
+  - M: 16 + 5: put 1 more blue counter in the next frame.
+  - M: 16 + 6: put 1 more blue counter in the next frame.
+  - S: 16 + 4: start at 16. Jump 4 to the ten.
+  - S: 16 + 5: jump 4 to the ten. Then jump 1 more.
+  - S: 16 + 6: jump 4 to the ten. Then jump 2 more.
+  - S: So write the 3 answers.
+- **exit-0** (pill): Find 8 + 5. Make a ten. Draw 5 counters. The bond to 10 for 8 is . 10 + =
+  - M: Put 8 red counters in one frame. Put 5 blue counters in the other.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 5: fill the ten, then the rest.
+  - S: Start at 8. Jump to 10.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **youdo-1** (line): ★ Find 7 + 5. Make the ten first. 7 + 3 = 10 + =
+  - M: Put 7 red counters in one frame. Put 5 blue counters in the other.
+  - M: Move 3 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 5 is 3 and the rest.
+  - S: Start at 7. Jump 3 to the next ten.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **youdo-2** (line): ★ Find 9 + 6. Make the ten first. 9 + = 10 10 + =
+  - M: Put 9 red counters in one frame. Put 6 blue counters in the other.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 6: fill the ten, then the rest.
+  - S: Start at 9. Jump to 10.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **youdo-4** (line): ★★ Complete. Make the ten first. 5 + 6 = 10 + 8 + 7 = 10 + 9 + 4 = 10 +
+  - M: 5 + 6: put 5 red counters in one frame. Put 6 blue counters in the other.
+  - M: Move 5 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - M: 8 + 7: put 8 red counters in one frame. Put 7 blue counters in the other.
+  - M: Move 2 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - M: 9 + 4: put 9 red counters in one frame. Put 4 blue counters in the other.
+  - M: Move 1 blue counter to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 5 + 6: 6 is 5 and the rest.
+  - S: Jump 5 to 10. Then jump the rest.
+  - S: 8 + 7: 7 is 2 and the rest.
+  - S: Jump 2 to 10. Then jump the rest.
+  - S: 9 + 4: 4 is 1 and the rest.
+  - S: Jump 1 to 10. Then jump the rest.
+  - S: So write the rest after each 10 +.
+- **youdo-6** (line): ★★ Find 47 + 5. 47 + = + =
+  - M: Make 47: 4 tens and 7. Put 5 blue counters in the next frame.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 5: fill the ten, then the rest.
+  - S: Start at 47. Jump to the next ten.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **youdo-8** (line): ★★★ Find 76 + 8. Show your jumps. 76 + = + = 76 + 8 =
+  - M: Make 76: 7 tens and 6. Put 8 blue counters in the next frame.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 8: fill the ten, then the rest.
+  - S: Start at 76. Jump to the next ten.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **exit-1** (line): Find 18 + 4. 18 + 4 =
+  - M: Make 18: 1 ten and 8. Put 4 blue counters in the next frame.
+  - M: Move 2 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 4 is 2 and 2.
+  - S: Start at 18. Jump 2 to 20.
+  - S: Jump 2 more.
+  - S: So write the number you land on.
+
+## g1-add-by-making-10
+- **ido-0** (full): Find 8 + 5. Fill the ten frame first. 8 + = 10 10 + =
+  - M: Put 8 red counters in one frame. Put 5 blue counters in the other.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 5: fill the ten, then the rest.
+  - S: Start at 8. Jump to 10.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **ido-1** (full): Find 9 + 4. Jump to 10 first. 4 = 1 + 9 + 4 =
+  - M: Put 9 red counters in one frame. Put 4 blue counters in the other.
+  - M: Move 1 blue counter to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 4 is 1 and the rest.
+  - S: Start at 9. Jump 1 to 10.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **wedo-0** (full): Find 7 + 6. Fill the ten frame first. 7 + = 10 10 + =
+  - M: Put 7 red counters in one frame. Put 6 blue counters in the other.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 6: fill the ten, then the rest.
+  - S: Start at 7. Jump to 10.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **wedo-1** (line): Complete the sentence. 9 + 7 is the same as 10 + 8 + 6 is the same as 10 +
+  - M: 9 + 7: put 9 red counters in one frame. Put 7 blue counters in the other.
+  - M: Move 1 blue counter to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - M: 8 + 6: put 8 red counters in one frame. Put 6 blue counters in the other.
+  - M: Move 2 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 9 + 7: 7 is 1 and the rest.
+  - S: Jump 1 to 10. Then jump the rest.
+  - S: 8 + 6: 6 is 2 and the rest.
+  - S: Jump 2 to 10. Then jump the rest.
+  - S: So write the rest after each 10 +.
+- **youdo-0** (line): ★ Find 9 + 3. Fill the ten frame first. 9 + = 10 10 + =
+  - M: Put 9 red counters in one frame. Put 3 blue counters in the other.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 3: fill the ten, then the rest.
+  - S: Start at 9. Jump to 10.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **youdo-3** (line): ★★ Complete the sentence. 7 + 5 is the same as 10 + 9 + 8 is the same as 10 +
+  - M: 7 + 5: put 7 red counters in one frame. Put 5 blue counters in the other.
+  - M: Move 3 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - M: 9 + 8: put 9 red counters in one frame. Put 8 blue counters in the other.
+  - M: Move 1 blue counter to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 7 + 5: 5 is 3 and the rest.
+  - S: Jump 3 to 10. Then jump the rest.
+  - S: 9 + 8: 8 is 1 and the rest.
+  - S: Jump 1 to 10. Then jump the rest.
+  - S: So write the rest after each 10 +.
+- **exit-0** (pill): Make 10 to add 8 + 5. 8 + = 10 10 + =
+  - M: Put 8 red counters in one frame. Put 5 blue counters in the other.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 5: fill the ten, then the rest.
+  - S: Start at 8. Jump to 10.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **exit-1** (pill): Complete the sentence. 9 + 7 is the same as 10 +
+  - M: Put 9 red counters in one frame. Put 7 blue counters in the other.
+  - M: Move 1 blue counter to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 7 is 1 and the rest.
+  - S: Start at 9. Jump 1 to 10.
+  - S: Jump the rest.
+  - S: So write the rest of 7 after 10 +.
+- **youdo-1** (line): ★ Find 6 + 5. Fill the ten frame first. 6 + = 10 10 + =
+  - M: Put 6 red counters in one frame. Put 5 blue counters in the other.
+  - M: Move blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: Split 5: fill the ten, then the rest.
+  - S: Start at 6. Jump to 10.
+  - S: Jump the rest.
+  - S: So write the missing numbers.
+- **youdo-7** (line): ★★★ Find 9 + 6 and 10 + 5. Explain which is easier. 9 + 6 = 10 + 5 =
+  - M: Put 9 red counters in one frame. Put 6 blue counters in the other.
+  - M: Move 1 blue counter to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 6 is 1 and 5.
+  - S: Start at 9. Jump 1 to 10.
+  - S: Jump 5 more.
+  - S: 10 + 5: start at 10. Jump 5.
+  - S: So write both answers. Say which is easier.
+
+## g1-add-to-the-next-10
+- **ido-0** (full): Use the ten frames. 6 + 4 = 16 + 4 =
+  - M: 6 + 4: put 6 red counters in a ten frame.
+  - M: Put 4 blue counters to fill the frame.
+  - M: 16 + 4: make 16: 1 ten and 6.
+  - M: Put 4 blue counters to fill the frame again.
+  - S: 6 + 4: start at 6. Jump 4 to the next ten.
+  - S: 16 + 4: start at 16. Jump 4 to the next ten.
+  - S: So write both answers.
+- **ido-1** (full): Use the number line. Find 43 + = 50. 43 + = 50
+  - M: Make 43: 4 tens and 3.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 43. Jump to 50.
+  - S: Count the ones in the jump.
+  - S: So write the missing number.
+- **ido-2** (full): Add ones to make the next 10. 57 + = 60
+  - M: Make 57: 5 tens and 7.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 57. Jump to 60.
+  - S: Count the ones in the jump.
+  - S: So write the missing number.
+- **wedo-0** (full): Draw ones to make the next 10. 84 + = 90
+  - M: Make 84: 8 tens and 4.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 84. Jump to 90.
+  - S: Count the ones in the jump.
+  - S: So write the missing number.
+- **wedo-1** (line): Find the next 10. The next 10 after 37 is . 37 + =
+  - M: Make 37: 3 tens and 7.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 37. Jump to the next ten.
+  - S: Count the ones in the jump.
+  - S: So write the next ten and the missing number.
+- **wedo-3** (line): Find the missing number. + 26 = 30
+  - M: Make 26: 2 tens and 6.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 26. Jump to 30.
+  - S: Count the ones in the jump.
+  - S: So write the missing number.
+- **youdo-0** (line): ★ Draw 2 counters in the ten frames. 8 + 2 = 28 + 2 =
+  - M: 8 + 2: put 8 red counters in a ten frame.
+  - M: Put 2 blue counters to fill the frame.
+  - M: 28 + 2: make 28: 2 tens and 8.
+  - M: Put 2 blue counters to fill the frame again.
+  - S: 8 + 2: start at 8. Jump 2 to the next ten.
+  - S: 28 + 2: start at 28. Jump 2 to the next ten.
+  - S: So write both answers.
+- **youdo-3** (line): ★★ Use the number line. 32 + = 40
+  - M: Make 32: 3 tens and 2.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 32. Jump to 40.
+  - S: Count the ones in the jump.
+  - S: So write the missing number.
+- **exit-0** (pill): Find the missing number. 67 + = 70
+  - M: Make 67: 6 tens and 7.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 67. Jump to 70.
+  - S: Count the ones in the jump.
+  - S: So write the missing number.
+- **youdo-1** (line): ★ Draw ones to make the next 10. 64 + = 70
+  - M: Make 64: 6 tens and 4.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 64. Jump to 70.
+  - S: Count the ones in the jump.
+  - S: So write the missing number.
+- **youdo-4** (line): ★★ Complete the additions. 47 + = 50 75 + = 80 18 + = 20 91 + = 100
+  - M: Make 47: 4 tens and 7.
+  - M: Fill the frame with blue counters. Count them.
+  - M: Make 75: 7 tens and 5.
+  - M: Fill the frame with blue counters. Count them.
+  - M: Make 18: 1 ten and 8.
+  - M: Fill the frame with blue counters. Count them.
+  - M: Make 91: 9 tens and 1.
+  - M: Fill the frame with blue counters. Count them.
+  - S: Start at 47. Jump to 50. Count the ones.
+  - S: Start at 75. Jump to 80. Count the ones.
+  - S: Start at 18. Jump to 20. Count the ones.
+  - S: Start at 91. Jump to 100. Count the ones.
+  - S: So write the 4 missing numbers.
+- **exit-1** (line): Find the missing number. Say the bond. ___ + 53 = 60 The bond to 10 for 3 is .
+  - M: Make 53: 5 tens and 3.
+  - M: Put blue counters to fill the frame.
+  - M: Count the blue counters.
+  - S: Start at 53. Jump to 60.
+  - S: Count the ones in the jump.
+  - S: So write the number in both blanks.
+
+## g1-mixed-addition-and-subtraction
+- **ido-0** (full): Use the number line. 58 + 5 = 61 − 6 =
+  - M: 58 + 5: make 58: 5 tens and 8. Put 5 blue counters in the next frame.
+  - M: Move 2 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - M: 61 − 6: make 61: 5 tens, 1 full ten frame and 1.
+  - M: Take away the 1.
+  - M: 6 is 1 and 5. Take 5 more from the full ten.
+  - S: 58 + 5: 5 is 2 and 3.
+  - S: Jump 2 to 60. Then jump 3 more.
+  - S: 61 − 6: 6 is 1 and 5.
+  - S: Jump back 1 to 60. Then jump back 5 more.
+  - S: So write both answers.
+- **wedo-0** (full): Use the number line. 37 + 6 = 44 − 7 =
+  - M: 37 + 6: make 37: 3 tens and 7. Put 6 blue counters in the next frame.
+  - M: Move 3 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - M: 44 − 7: make 44: 3 tens, 1 full ten frame and 4.
+  - M: Take away the 4 ones.
+  - M: 7 is 4 and 3. Take 3 more from the full ten.
+  - S: 37 + 6: 6 is 3 and 3.
+  - S: Jump 3 to 40. Then jump 3 more.
+  - S: 44 − 7: 7 is 4 and 3.
+  - S: Jump back 4 to 40. Then jump back 3 more.
+  - S: So write both answers.
+
+## g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10
+- **pre-0** (quick): 40 − 6: circle 34, 36 or 46.
+  - S: Start at 40. Jump back 6.
+  - S: So circle the number you land on.
+- **ido-0** (full): Mo works out 45 − 8. Split 8 to reach the ten. 8 = 5 and 3 45 − 5 = − 3 =
+  - M: Make 45: 3 tens, 1 full ten frame and 5.
+  - M: Take away the 5 ones.
+  - M: 8 is 5 and 3. Take 3 more from the full ten.
+  - S: 8 is 5 and 3.
+  - S: Start at 45. Jump back 5 to the ten.
+  - S: Jump back 3 more.
+  - S: So write the missing numbers.
+- **wedo-1** (line): Use the number line. 32 − 2 = 32 − 5 =
+  - M: Make 32: 2 tens, 1 full ten frame and 2.
+  - M: 32 − 2: take away the 2 ones.
+  - M: 32 − 5: take 3 more from the full ten.
+  - S: 32 − 2: start at 32. Jump back 2 to the ten.
+  - S: 32 − 5: jump back 2 to the ten. Then jump back 3 more.
+  - S: So write both answers.
+
+## g1-subtract-across-10
+- **ido-1** (full): Find 14 − 6. Get to 10 first. 14 − 4 = 10 − 2 =
+  - M: Make 14: 1 full ten frame and 4 more.
+  - M: Take away the 4 ones.
+  - M: 6 is 4 and 2. Take 2 more from the full ten.
+  - S: 6 is 4 and 2.
+  - S: Start at 14. Jump back 4 to the ten.
+  - S: Jump back 2 more.
+  - S: So write the missing numbers.
+- **ido-2** (full): Find 13 − 7 on the number line. 13 − 3 = 10 − 4 =
+  - M: Make 13: 1 full ten frame and 3 more.
+  - M: Take away the 3 ones.
+  - M: 7 is 3 and 4. Take 4 more from the full ten.
+  - S: 7 is 3 and 4.
+  - S: Start at 13. Jump back 3 to the ten.
+  - S: Jump back 4 more.
+  - S: So write the missing numbers.
+- **wedo-0** (full): Find 12 − 4. Get to 10 first. 12 − 2 = 10 − =
+  - M: Make 12: 1 full ten frame and 2 more.
+  - M: Take away the 2 ones.
+  - M: 4 is 2 and the rest. Take the rest from the full ten.
+  - S: 4 is 2 and the rest.
+  - S: Start at 12. Jump back 2 to the ten.
+  - S: Jump back the rest.
+  - S: So write the missing numbers.
+- **wedo-1** (line): Find 12 − 8. Partition 8. 12 − 2 = 10 10 − =
+  - M: Make 12: 1 full ten frame and 2 more.
+  - M: Take away the 2 ones.
+  - M: 8 is 2 and the rest. Take the rest from the full ten.
+  - S: 8 is 2 and the rest.
+  - S: Start at 12. Jump back 2 to 10.
+  - S: Jump back the rest.
+  - S: So write the missing numbers.
+- **wedo-2** (line): Find 16 − 7. Draw the jumps. 16 − 6 = 10 − 1 =
+  - M: Make 16: 1 full ten frame and 6 more.
+  - M: Take away the 6 ones.
+  - M: 7 is 6 and 1. Take 1 more from the full ten.
+  - S: 7 is 6 and 1.
+  - S: Start at 16. Jump back 6 to the ten.
+  - S: Jump back 1 more.
+  - S: So write the missing numbers.
+- **wedo-3** (line): Joud works out 13 − 9: 13 − 3 = 10, 10 + 6 = 16. Circle True or False. Explain. True False 13 − 9 =
+  - M: Make 13: 1 full ten frame and 3 more.
+  - M: Take away the 3 ones.
+  - M: 9 is 3 and 6. Take 6 more from the full ten.
+  - S: 9 is 3 and 6.
+  - S: Start at 13. Jump back 3 to 10.
+  - S: Jump back 6 more.
+  - S: Compare with Joud's work: 10 + 6.
+  - S: So circle True or False. Write the answer.
+- **youdo-0** (line): ★ Find 15 − 7. Get to 10 first. 15 − 5 = 10 − 2 =
+  - M: Make 15: 1 full ten frame and 5 more.
+  - M: Take away the 5 ones.
+  - M: 7 is 5 and 2. Take 2 more from the full ten.
+  - S: 7 is 5 and 2.
+  - S: Start at 15. Jump back 5 to the ten.
+  - S: Jump back 2 more.
+  - S: So write the missing numbers.
+- **youdo-3** (line): ★★ Complete. What do you notice? 11 − 4 = 13 − 6 = 15 − 8 =
+  - M: 11 − 4: make 11: 1 full ten frame and 1 more.
+  - M: Take away the 1.
+  - M: 4 is 1 and 3. Take 3 more from the full ten.
+  - M: 13 − 6: make 13: 1 full ten frame and 3 more.
+  - M: Take away the 3 ones.
+  - M: 6 is 3 and 3. Take 3 more from the full ten.
+  - M: 15 − 8: make 15: 1 full ten frame and 5 more.
+  - M: Take away the 5 ones.
+  - M: 8 is 5 and 3. Take 3 more from the full ten.
+  - S: 11 − 4: 4 is 1 and 3.
+  - S: Jump back 1 to 10. Then jump back 3 more.
+  - S: 13 − 6: 6 is 3 and 3.
+  - S: Jump back 3 to 10. Then jump back 3 more.
+  - S: 15 − 8: 8 is 5 and 3.
+  - S: Jump back 5 to 10. Then jump back 3 more.
+  - S: So write the 3 answers. Say what you notice.
+- **youdo-6** (line): ★★★ Amir finds 17 − 8. Amir partitions 8 into 7 and 1. Is Amir right? Circle True or False. True False 17 − 8 =
+  - M: Make 17: 1 full ten frame and 7 more.
+  - M: Take away the ones first.
+  - M: Take the rest of 8 from the full ten.
+  - S: Split 8: get to the ten, then the rest.
+  - S: Start at 17. Jump back to 10.
+  - S: Jump back the rest.
+  - S: Compare with Amir's parts: 7 and 1.
+  - S: So circle True or False. Write the answer.
+- **exit-0** (pill): Find 13 − 5. Get to 10 first. 13 − 5 =
+  - M: Make 13: 1 full ten frame and 3 more.
+  - M: Take away the 3 ones.
+  - M: 5 is 3 and 2. Take 2 more from the full ten.
+  - S: 5 is 3 and 2.
+  - S: Start at 13. Jump back 3 to 10.
+  - S: Jump back 2 more.
+  - S: So write the number you land on.
+- **youdo-1** (line): ★ Find 11 − 4. Partition 4. 11 − 1 = 10 − =
+  - M: Make 11: 1 full ten frame and 1 more.
+  - M: Take away the 1.
+  - M: 4 is 1 and the rest. Take the rest from the full ten.
+  - S: 4 is 1 and the rest.
+  - S: Start at 11. Jump back 1 to the ten.
+  - S: Jump back the rest.
+  - S: So write the missing numbers.
+- **youdo-2** (line): ★ Find 14 − 5. Draw the jumps. 14 − 5 =
+  - M: Make 14: 1 full ten frame and 4 more.
+  - M: Take away the 4 ones.
+  - M: 5 is 4 and 1. Take 1 more from the full ten.
+  - S: 5 is 4 and 1.
+  - S: Start at 14. Jump back 4 to 10.
+  - S: Jump back 1 more.
+  - S: So write the number you land on.
+
+## g1-subtract-from-a-10
+- **warm-3** (quick): Add47 + 6 =
+  - S: Jump 3 to 50. Then jump 3 more.
+- **ido-0** (full): Use the ten frames. Use 10 − 4 to work out 20 − 4. 10 − 4 = 20 − 4 =
+  - M: Make 20: 2 full ten frames.
+  - M: Take 4 from one full ten frame. That is 10 − 4.
+  - M: The other ten stays. That is 20 − 4.
+  - S: 10 − 4: start at 10. Jump back 4.
+  - S: 20 − 4: start at 20. Jump back 4, the same jump.
+  - S: So write both answers.
+- **wedo-0** (full): Reem works out 80 − 4. Use 10 − 4 to help. 10 − 4 = 80 − 4 =
+  - M: Make 80: 7 tens and 1 full ten frame.
+  - M: Take 4 from one full ten frame. That is 10 − 4.
+  - M: The other tens stay. That is 80 − 4.
+  - S: 10 − 4: start at 10. Jump back 4.
+  - S: 80 − 4: start at 80. Jump back 4, the same jump.
+  - S: So write both answers.
+- **youdo-0** (line): ★ Use the ten frames. 20 − 2 = 20 − 8 =
+  - M: Make 20: 2 full ten frames.
+  - M: 20 − 2: take 2 from one full ten frame.
+  - M: 20 − 8: make 20 again. Take 8 from one full ten frame.
+  - S: 20 − 2: start at 20. Jump back 2.
+  - S: 20 − 8: start at 20. Jump back 8.
+  - S: So write both answers.
+- **youdo-1** (line): ★ Use the number line. 40 − 1 = 40 − 4 =
+  - M: Make 40: 3 tens and 1 full ten frame.
+  - M: 40 − 1: take 1 from one full ten frame.
+  - M: 40 − 4: make 40 again. Take 4 from one full ten frame.
+  - S: 40 − 1: start at 40. Jump back 1.
+  - S: 40 − 4: start at 40. Jump back 4.
+  - S: So write both answers.
+- **youdo-2** (line): ★★ Use the bond to 10. Work out 70 − 6. 10 − 6 = 70 − 6 =
+  - M: Make 70: 6 tens and 1 full ten frame.
+  - M: Take 6 from one full ten frame. That is 10 − 6.
+  - M: The other tens stay. That is 70 − 6.
+  - S: 10 − 6: start at 10. Jump back 6.
+  - S: 70 − 6: start at 70. Jump back 6, the same jump.
+  - S: So write both answers.
+- **exit-0** (pill): Work out 50 − 6. Use 10 − 6 to help. 10 − 6 = 50 − 6 =
+  - M: Make 50: 4 tens and 1 full ten frame.
+  - M: Take 6 from one full ten frame. That is 10 − 6.
+  - M: The other tens stay. That is 50 − 6.
+  - S: 10 − 6: start at 10. Jump back 6.
+  - S: 50 − 6: start at 50. Jump back 6, the same jump.
+  - S: So write both answers.
+
+## g1-subtract-two-2-digit-numbers-across-a-10
+- **pre-2** (quick): 15 − 6: circle 9, 11 or 21.
+  - S: Jump back 5 to 10. Then jump back 1 more.
+  - S: So circle the number you land on.
+
+## g2-add-1s-across-a-10
+- **ido-0** (full): 25 + 7. The new cubes fill a ten. 25 + 5 = 30 + 2 = 25 + 7 =
+  - M: Make 25: 2 tens and 5. Put 7 blue counters in the next frame.
+  - M: Move 5 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 7 is 5 and 2.
+  - S: Start at 25. Jump 5 to the next ten.
+  - S: Jump 2 more.
+  - S: So write the missing numbers.
+- **wedo-0** (full): 36 + 8. Fill the ten first. 36 + 4 = 40 + 4 =
+  - M: Make 36: 3 tens and 6. Put 8 blue counters in the next frame.
+  - M: Move 4 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 8 is 4 and 4.
+  - S: Start at 36. Jump 4 to the next ten.
+  - S: Jump 4 more.
+  - S: So write the missing numbers.
+- **youdo-0** (line): ★ Complete. 47 + 6 =
+  - M: Make 47: 4 tens and 7. Put 6 blue counters in the next frame.
+  - M: Move 3 blue counters to fill the red frame.
+  - M: The red frame is full. Count the blue counters left.
+  - S: 6 is 3 and 3.
+  - S: Start at 47. Jump 3 to 50.
+  - S: Jump 3 more.
+  - S: So write the number you land on.
+- **youdo-1** (line): ★ 58 + 5. Fill the ten first. 58 + 2 = 60 + 3 =
+  - M: Make 58: 5 tens and 8. Put 5 blue counters in the next frame.
+  - M: Move 2 blue to fill the ten first. That is 58 + 2.
+  - M: Count the blue counters left. That is 60 + 3.
+  - S: 5 is 2 and 3.
+  - S: 58 + 2: start at 58. Jump 2 to the next ten.
+  - S: 60 + 3: jump 3 more.
+  - S: So write both answers.
+
+## g2-measure-in-centimetres-and-millimetres
+- **warm-0** (quick): Add46 + 7 =
+  - S: Jump 4 to 50. Then jump 3 more.
+
+## g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange
+- **warm-0** (quick): Add45 + 8 =
+  - S: Jump 5 to 50. Then jump 3 more.
+
+## g2-subtract-1s-across-a-10
+- **ido-0** (full): 32 − 5. The ones run out. Take from a ten. 32 − 2 = 30 − 3 =
+  - M: Make 32: 2 tens, 1 full ten frame and 2.
+  - M: Take away the 2 ones.
+  - M: 5 is 2 and 3. Take 3 more from the full ten.
+  - S: 5 is 2 and 3.
+  - S: Start at 32. Jump back 2 to the ten.
+  - S: Jump back 3 more.
+  - S: So write the missing numbers.
+- **wedo-0** (full): 43 − 7. Take the ones first. 43 − 3 = 40 − 4 =
+  - M: Make 43: 3 tens, 1 full ten frame and 3.
+  - M: Take away the 3 ones.
+  - M: 7 is 3 and 4. Take 4 more from the full ten.
+  - S: 7 is 3 and 4.
+  - S: Start at 43. Jump back 3 to the ten.
+  - S: Jump back 4 more.
+  - S: So write the missing numbers.
+
+## g4-follow-a-given-rule-to-extend-a-number-pattern
+- **pre-1** (quick): 47 + 6 =
+  - S: Jump 3 to 50. Then jump 3 more.

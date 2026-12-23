@@ -7,6 +7,17 @@ Built by year batch yb42 in the new design (warm4, intros, tools, calc cells, te
 from defs._yb42 import (_gd, fr, frs, big, calc, Wm, vis, lines, yes_no, mc, tf_rows, choices, sf, warm_guide,
                         big_boxes, finish, W)
 from defs._yb42_dec import pvd, nline
+import re as _re
+
+
+def pvd_wide(counts):
+    """the chart with a wide Thousandths column, so 7 counters (3 across) stay inside it."""
+    s = pvd(counts, cw=100, r=19)
+    i = s.index('<rect data-cell="0" x="303"')
+    t = s[i:].replace('width="100"', 'width="144"').replace('font-size="14.090909090909092"', 'font-size="18"')
+    t = _re.sub(r'(<(?:text|circle)\b[^>]*? c?x=")([0-9.]+)', lambda m: f"{m.group(1)}{float(m.group(2)) + 22:.1f}" if float(m.group(2)) > 300 else m.group(0), t)
+    return s[:i].replace('viewBox="0 0 406 ', 'viewBox="0 0 450 ').replace('width="406"', 'width="450"') + t
+
 import svg
 
 PV = lambda d: {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": d}
@@ -46,11 +57,11 @@ L = dict(
              work=fr("A = {B}"), a="0.773"),
     ],
     wedo=[
-        dict(prompt="Partition 0.137. Complete.", svg=pvd([0, 1, 3, 7], cw=100, r=19), work=fr("0.137 = 0.1 + {B} + {B}"), a="0.03 + 0.007"),
+        dict(prompt="Partition 0.137. Complete.", svg=pvd_wide([0, 1, 3, 7]), work=fr("0.137 = 0.1 + {B} + {B}"), a="0.03 + 0.007"),
         dict(prompt="Partition 0.137 another way. Complete.", work=fr("0.137 = 0.1 + 0.02 + {B}"), a="0.017"),
         dict(prompt="Write the sum as a decimal.", work=big(f'{sf(7, 10)} + {sf(3, 100)} + {sf(9, 1000)} = {{B}}'), a="0.739"),
-        dict(prompt="Tiny says: “3 ones, 5 tenths and 1 thousandth is 3.51.” Is Tiny right?",
-             svg=svg.speech("Tiny", "3 ones, 5 tenths and|1 thousandth is 3.51", 190), work=yes_no() + fr("The number is {B}"),
+        dict(prompt="Dawood says: “3 ones, 5 tenths and 1 thousandth is 3.51.” Is Dawood right?",
+             svg=svg.speech("Dawood", "3 ones, 5 tenths and|1 thousandth is 3.51", 190), work=yes_no() + fr("The number is {B}"),
              a="No. There are 0 hundredths: 3.501."),
     ],
     youdo=[
@@ -144,10 +155,10 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we write a fraction sum as a decimal.", point="7 tenths, 3 hundredths, 9 thousandths: one digit in each column, 0.739.",
         say="“Which column does each fraction go in?”", ell="Read each fraction: “7 tenths, 3 hundredths, 9 thousandths.”",
         tier2="Write each digit in a blank chart.", watch="Writing 7.39. Response: “No ones. Tenths start after the point.”", tools=[PV("0.739")]),
-    _gd(intro="In this problem we check Tiny's number.", point="3 ones, 5 tenths, 0 hundredths, 1 thousandth = 3.501. 3.51 has 1 hundredth.",
-        say="“Is there a hundredths digit? What holds the place?”", student="“Tiny is not right. The number is 3.501.”",
-        ell="Frame: “Tiny is not right because ___.”", tier2="Build 3.51 and 3.501 on 2 charts.",
-        watch="Agreeing with Tiny. Response: “Where is the 1 in 3.51? Which column?”", tools=[PV("3.501")]),
+    _gd(intro="In this problem we check Dawood's number.", point="3 ones, 5 tenths, 0 hundredths, 1 thousandth = 3.501. 3.51 has 1 hundredth.",
+        say="“Is there a hundredths digit? What holds the place?”", student="“Dawood is not right. The number is 3.501.”",
+        ell="Frame: “Dawood is not right because ___.”", tier2="Build 3.51 and 3.501 on 2 charts.",
+        watch="Agreeing with Dawood. Response: “Where is the 1 in 3.51? Which column?”", tools=[PV("3.501")]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we write the number on the chart.", point="★ 2 tenths, 1 hundredth, 6 thousandths = 0.216.",
@@ -286,11 +297,11 @@ L["warm4_guides"] = [
          support=_sup(["Share 20 counters onto 4 plates, 1 at a time.", "Count one plate: 5."], ["Draw a bar of 20 cut into 4 equal parts. Write 5 in each."],
                       "“A quarter is 1 of 4 equal parts.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
     _gd0(intro="In this box we add 624 + 758.", steps=["Ones: 4 + 8 = 12. Write 2, regroup 1 ten.", "Tens: 2 + 5 + 1 = 8.", "Hundreds: 6 + 7 = 13. Write 1,382."],
-         point="10 ones make 1 ten and 10 hundreds make 1 thousand, so we regroup.", ell="Frame: “10 ones make 1 ten.”",
+         point="10 ones make 1 ten and 10 hundreds make 1 thousand, so we exchange.", ell="Frame: “10 ones make 1 ten.”",
          tier2="Base 10 on a place value chart.", watch="Writing 1,372 (forgot the regrouped ten). Response: “Where did the extra ten go?”",
          tools=[{"k": "column", "op": "+", "a": 624, "b": 758}],
          support=_sup(["Build 624 and 758 with base 10.", "Join the ones: 12. Swap 10 ones for 1 ten.", "Join the tens: 8. Join the hundreds: 13: swap 10 for 1 thousand."],
-                      ["Column method on grid paper with the regrouped digits written small."], "“When a column makes 10 or more, we regroup.”",
+                      ["Column method on grid paper with the regrouped digits written small."], "“When a column makes 10 or more, we exchange.”",
                       [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 624}, {"k": "column", "op": "+", "a": 624, "b": 758}])),
 ]
 

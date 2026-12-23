@@ -1,0 +1,451 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of QR 5, QR 1, 25 dh and 25 dh.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6.",
+   "Then count on the coins in dirhams: 25, 50 dh.",
+   "So the total is QR 6 and 50 dh."
+  ],
+  "why": "The notes make QR 6 and the coins make 50 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 6.",
+   "The coins make 50 dh.",
+   "It is QR 6 and 50 dh."
+  ],
+  "answer": "The total is QR 6 and 50 dh."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 6 in 615.",
+  "steps": [
+   "Find the 6 in 615.",
+   "The 6 is in the hundreds column.",
+   "So the 6 is worth 600."
+  ],
+  "why": "The 6 is in the hundreds column: 6 hundreds is 600.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "6 hundreds is 600."
+  ],
+  "answer": "The 6 is worth 600."
+ },
+ "pre-0": {
+  "goal": "We find: 8 × 10 = ?",
+  "steps": [
+   "Count in 10s, 8 times: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "That is 8 jumps.",
+   "So 8 × 10 = 80."
+  ],
+  "why": "8 jumps of 10 land on 80.",
+  "say": [
+   "Count in 10s, 8 times.",
+   "8 × 10 = 80."
+  ],
+  "answer": "8 × 10 = 80."
+ },
+ "exit-0": {
+  "goal": "We find: 17 × 4. We partition 17 into 10 and 7.",
+  "steps": [
+   "Partition 17 into 10 and 7. 10 × 4 = 40.",
+   "7 × 4: count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "Add the parts: 40 + 28.",
+   "So 40 + 28 = 68. 17 × 4 = 68."
+  ],
+  "why": "10 rows of 4 and 7 rows of 4 make 17 rows of 4.",
+  "say": [
+   "10 × 4 = 40.",
+   "7 × 4 = 28.",
+   "40 + 28 = 68."
+  ],
+  "answer": "10 × 4 = 40, 7 × 4 = 28, 40 + 28 = 68.",
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "area", "w": [10, 7], "h": [4], "cells": [["40", "?"]]}, {"k": "gk", "p": [["eq", "10 × 4 = 40", 36]]}], [{"k": "area", "w": [10, 7], "h": [4], "cells": [["40", "28"]]}, {"k": "gk", "p": [["eq", "10 × 4 = 40", 36], ["eq", "7 × 4 = 28", 36]]}], [{"k": "area", "w": [10, 7], "h": [4], "cells": [["40", "28"]]}, {"k": "gk", "p": [["eq", "40 + 28 = [?]", 36]]}], [{"k": "area", "w": [10, 7], "h": [4], "cells": [["40", "28"]]}, {"k": "gk", "p": [["eq", "40 + 28 = {b:68}", 36], ["eq", "17 × 4 = {b:68}", 36]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: 6 × 8. We partition 6 into 5 and 1.",
+  "steps": [
+   "Split the array: 5 rows and 1 row.",
+   "5 × 8 = 40.",
+   "1 × 8 = 8.",
+   "Add the parts: 40 + 8 = 48.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "40 and 8 are the same 48 counters.",
+  "say": [
+   "5 × 8 = 40.",
+   "1 × 8 = 8.",
+   "40 + 8 = 48."
+  ],
+  "answer": "5 × 8 = 40, 1 × 8 = 8, 40 + 8 = 48."
+ },
+ "ido-1": {
+  "goal": "We find: 6 × 8 another way. 8 is 4 and 4.",
+  "steps": [
+   "Split 8 into 4 and 4.",
+   "6 × 4 = 24.",
+   "6 × 8 is double 6 × 4. Double 24 = 48.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "8 columns is 4 columns twice.",
+  "say": [
+   "6 × 4 = 24.",
+   "Double 24 = 48."
+  ],
+  "answer": "6 × 4 = 24. Double 24 = 48."
+ },
+ "ido-2": {
+  "goal": "We find: 6 × 8 from 6 × 10.",
+  "steps": [
+   "6 × 10 = 60.",
+   "6 × 10 has 2 extra columns of 6: 6 × 2 = 12.",
+   "Take them away: 60 − 12 = 48.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "10 columns take away 2 columns leaves 8 columns.",
+  "say": [
+   "6 × 10 = 60.",
+   "6 × 2 = 12.",
+   "60 − 12 = 48."
+  ],
+  "answer": "6 × 10 = 60, 6 × 2 = 12, 60 − 12 = 48."
+ },
+ "wedo-0": {
+  "goal": "We find: 7 × 6. We partition 7 into 5 and 2.",
+  "steps": [
+   "Split 7 rows into 5 rows and 2 rows.",
+   "5 × 6 = 30.",
+   "2 × 6 = 12.",
+   "Add the parts: 30 + 12 = 42.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "5 rows of 6 and 2 rows of 6 make 7 rows of 6.",
+  "say": [
+   "5 × 6 = 30.",
+   "2 × 6 = 12.",
+   "30 + 12 = 42."
+  ],
+  "answer": "5 × 6 = 30, 2 × 6 = 12, 30 + 12 = 42."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 × 9. We use 4 × 10.",
+  "steps": [
+   "4 × 10 = 40.",
+   "4 × 10 is 10 columns of 4. We need 9, so 1 column is extra.",
+   "Take away 1 column of 4: 40 − 4 = 36.",
+   "So 4 × 9 = 36."
+  ],
+  "why": "10 columns take away 1 column leaves 9 columns.",
+  "say": [
+   "4 × 10 = 40.",
+   "40 − 4 = 36.",
+   "So 4 × 9 = 36."
+  ],
+  "answer": "4 × 10 = 40. 40 − 4 = 36. So 4 × 9 = 36."
+ },
+ "wedo-3": {
+  "goal": "We find: 12 × 5. We halve one number and double the other.",
+  "steps": [
+   "Halve 12: 6.",
+   "Double 5: 10.",
+   "6 × 10 = 60.",
+   "So 12 × 5 = 60."
+  ],
+  "why": "12 × 5 and 6 × 10 are the same array, cut and turned.",
+  "say": [
+   "Halve 12: 6.",
+   "Double 5: 10.",
+   "12 × 5 = 60."
+  ],
+  "answer": "12 × 5 = 6 × 10 = 60."
+ },
+ "youdo-0": {
+  "goal": "We find: 18 × 4. We partition 18 into 10 and 8.",
+  "steps": [
+   "10 × 4 = 40.",
+   "8 × 4: count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "Add the parts: 40 + 32 = 72.",
+   "So 18 × 4 = 72."
+  ],
+  "why": "10 fours and 8 fours make 18 fours.",
+  "say": [
+   "10 × 4 = 40.",
+   "8 × 4 = 32.",
+   "40 + 32 = 72."
+  ],
+  "answer": "10 × 4 = 40, 8 × 4 = 32, 40 + 32 = 72."
+ },
+ "youdo-1": {
+  "goal": "We find: 7 × 9. We use 7 × 10.",
+  "steps": [
+   "7 × 10 = 70.",
+   "7 × 10 is 10 columns of 7. We need 9, so 1 column is extra.",
+   "Take away 1 column of 7: 70 − 7 = 63.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "10 sevens take away 1 seven leaves 9 sevens.",
+  "say": [
+   "7 × 10 = 70.",
+   "70 − 7 = 63.",
+   "So 7 × 9 = 63."
+  ],
+  "answer": "7 × 10 = 70. 70 − 7 = 63. So 7 × 9 = 63."
+ },
+ "youdo-2": {
+  "goal": "We find: 7 × 8. We double, double, double.",
+  "steps": [
+   "8 is 2 × 2 × 2, so double 7 three times.",
+   "Double 7: 14.",
+   "Double 14: 28.",
+   "Double 28: 56.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 × 2 = 14, 7 × 4 = 28, 7 × 8 = 56.",
+  "say": [
+   "14, 28, 56.",
+   "So 7 × 8 = 56."
+  ],
+  "answer": "14, 28, 56. So 7 × 8 = 56."
+ },
+ "youdo-7": {
+  "goal": "We find: 16 × 5 two ways. We choose the way we like best.",
+  "steps": [
+   "Partition: 16 is 10 and 6. 10 × 5 = 50. 6 × 5 = 30.",
+   "50 + 30 = 80.",
+   "Halve and double: halve 16 is 8. Double 5 is 10. 8 × 10 = 80.",
+   "So both make 80. I like halve and double: it is one easy step."
+  ],
+  "why": "Both ways give 80. Halve and double is one easy step.",
+  "say": [
+   "50 + 30 = 80.",
+   "8 × 10 = 80.",
+   "Same answer both ways."
+  ],
+  "answer": "50 + 30 = 80 and 8 × 10 = 80. I like halve and double because it is one easy step (either way, with a reason)."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:10."
+  ],
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:10."
+  ],
+  "answer": "The time is 3:10."
+ },
+ "pre-1": {
+  "goal": "We find: double 16.",
+  "steps": [
+   "16 is 10 and 6.",
+   "Double 10 is 20. Double 6 is 12.",
+   "Add the two doubles: 20 + 12.",
+   "So double 16 is 32."
+  ],
+  "why": "We double the tens and the ones, then add the parts.",
+  "say": [
+   "16 is 10 and 6.",
+   "Double 10 is 20.",
+   "Double 6 is 12.",
+   "Add the two doubles."
+  ],
+  "answer": "Double 16 is 32."
+ },
+ "warm-0": {
+  "goal": "We find: 38 + 54 = ?",
+  "steps": [
+   "Add the tens: 30 + 50 = 80.",
+   "Add the ones: 8 + 4 = 12.",
+   "Put them together: 80 + 12 = 92.",
+   "So 38 + 54 = 92."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "38 + 54 = 92."
+  ],
+  "answer": "38 + 54 = 92."
+ },
+ "pre-2": {
+  "goal": "We find: 2 × ? = 8",
+  "steps": [
+   "How many 2s make 8?",
+   "Count in 2s: 2, 4, 6, 8. That is 4 counts.",
+   "So 2 × 4 = 8."
+  ],
+  "why": "4 groups of 2 make 8.",
+  "say": [
+   "The missing number is 4.",
+   "2 × 4 = 8."
+  ],
+  "answer": "2 × 4 = 8."
+ },
+ "youdo-5": {
+  "goal": "We find: 18 × 5.",
+  "steps": [
+   "18 × 10 = 180.",
+   "Half of 100 is 50. Half of 80 is 40.",
+   "Put the 2 halves together: 50 + 40.",
+   "So 18 × 5 = 90."
+  ],
+  "why": "5 is half of 10, and 18 × 5 is half of 18 × 10.",
+  "say": [
+   "Multiply by 10: 180.",
+   "Halve it: 90.",
+   "18 × 5 = 90."
+  ],
+  "answer": "18 × 10 = 180 and half of 180 = 90.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["18", "18"], ["18 × 10", "180"]]}, {"k": "gk", "p": [["row", ["pw", "100", ["50", "50"]], ["pw", "80", ["40", "40"]]]]}, {"k": "gk", "p": [["bar", [["", [[90, "50 + 40", "r"], [90, "the other half", "b"]]]], {"top": "180"}], ["eq", "50 + 40 = [?]"]]}, {"k": "gk", "p": [["bar", [["", [[90, "18 × 5 = 90", "r"], [90, "18 × 5 = 90", "b"]]]], {"top": "18 × 10 = 180"}]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: 14 × 5 in two ways.",
+  "steps": [
+   "Omar: 10 × 5 = 50 and 4 × 5 = 20.",
+   "Ebtisam: 14 × 10 = 140. Then find half of 140.",
+   "So 50 + 20 = 70, and half of 140 is 70. 14 × 5 = 70."
+  ],
+  "why": "5 is half of 10, so 14 × 5 is half of 14 × 10. Both ways give the same number.",
+  "say": [
+   "Split 14 into 10 and 4.",
+   "Or do × 10 and halve.",
+   "14 × 5 = 70."
+  ],
+  "answer": "Omar: 50 + 20 = 70. Ebtisam: 14 × 10 = 140 and half of 140 is 70.",
+  "pic": {
+   "fp": "hok26w",
+   "make": [
+    ["Omar's way: make 5 rows of 14 counters.", {"k": "arr", "r": 5, "c": 14, "side": "5", "top": "14"}],
+    ["Split the rows into 10 and 4. Count each part: 10 × 5 and 4 × 5.", {"k": "arr", "r": 5, "c": 14, "cuts": [10], "side": "5", "top": "10 and 4"}],
+    ["Ebtisam's way: make 14 × 10. Take 14 ten rods.", {"k": "gk", "p": [["b10", 0, 14, 0]]}],
+    ["5 is half of 10. Share the rods into 2 equal groups. Count 1 group.", {"k": "gk", "p": [["b10", 0, 7, 0], ["b10", 0, 7, 0]]}]
+   ],
+   "see": [
+    ["Read the 2 ways to work out 14 × 5. Omar adds. Ebtisam halves.", {"k": "own"}],
+    ["Omar's way: split 14 into 10 and 4. 10 × 5 = ? and 4 × 5 = ?", {"k": "area", "w": [10, 4], "h": [5], "cells": [["?", "?"]]}],
+    ["10 × 5 = 50 and 4 × 5 = 20. Omar adds these 2 parts.", {"k": "area", "w": [10, 4], "h": [5], "cells": [["50", "20"]]}],
+    ["Ebtisam's way: draw a bar for 14 × 10. 14 × 10 = ?", {"k": "bar", "rows": [{"top": "14 × 10", "parts": [[140, "?", "g"]]}]}],
+    ["14 × 10 = 140. Write 140 in the bar.", {"k": "bar", "rows": [{"top": "14 × 10", "parts": [[140, "140", "g"]]}]}],
+    ["5 is half of 10. Cut the bar into 2 equal parts. 1 part is 14 × 5.", {"k": "bar", "rows": [{"top": "14 × 10 = 140", "n": [2, 70, "?", "g"], "shade": 1, "under": [[0, 0, "14 × 5"]]}]}],
+    ["So add for Omar. Find half of 140 for Ebtisam. Check: are the answers the same?", {"k": "bar", "rows": [{"lab": "Omar", "parts": [[50, "50"], [20, "20"]], "under": [[0, 1, "?"]]}, {"lab": "Ebtisam", "n": [2, 70, "?", "g"], "shade": 1}]}]
+   ]
+  },
+  "fill": ["70", "70", "70"]
+ },
+ "youdo-3": {
+  "goal": "We decide: who has fewer steps for 15 × 6?",
+  "steps": [
+   "Rashid: 10 × 6 = 60 and 5 × 6 = 30. Then add. That is 3 steps.",
+   "Amir: 15 × 2 = 30. Then × 3. That is 2 steps.",
+   "So 60 + 30 = 90 and 30 × 3 = 90. 15 × 6 = 90. Amir has fewer steps."
+  ],
+  "why": "6 is 2 × 3, so × 6 is the same as × 2 and then × 3.",
+  "say": [
+   "Both ways are right.",
+   "15 × 6 = 90.",
+   "Amir has fewer steps."
+  ],
+  "answer": "15 × 6 = 90. Amir has fewer steps.",
+  "pic": {
+   "fp": "mvres7",
+   "make": [
+    ["Rashid's way: make 6 rows of 15 counters. Split the rows into 10 and 5.", {"k": "arr", "r": 6, "c": 15, "cuts": [10], "side": "6", "top": "10 and 5"}],
+    ["Amir's way: make 2 rows of 15. How many counters?", [{"k": "arr", "r": 2, "c": 15, "side": "2", "top": "15"}, {"k": "eq", "rows": ["15 × 2 = ?"]}]],
+    ["15 × 2 = 30. There are 30 counters.", [{"k": "arr", "r": 2, "c": 15, "side": "2", "top": "15"}, {"k": "eq", "rows": ["15 × 2 = 30"]}]],
+    ["Make 3 groups of 2 rows. Now there are 6 rows. That is 30 × 3.", {"k": "arr", "r": 6, "c": 15, "rcuts": [2, 4], "side": "6", "top": "15"}]
+   ],
+   "see": [
+    ["Read the 2 ways to work out 15 × 6. Rashid adds. Amir multiplies two times.", {"k": "own"}],
+    ["Rashid's way: split 15 into 10 and 5. 10 × 6 = ? and 5 × 6 = ?", {"k": "area", "w": [10, 5], "h": [6], "cells": [["?", "?"]]}],
+    ["10 × 6 = 60 and 5 × 6 = 30. Rashid adds these 2 parts.", {"k": "area", "w": [10, 5], "h": [6], "cells": [["60", "30"]]}],
+    ["Amir's way: 6 is 2 × 3. First find 15 × 2 = ?", {"k": "bar", "rows": [{"parts": [[30, "?", "g"], [60, "", "w"]], "under": [[0, 0, "15 × 2"]]}]}],
+    ["15 × 2 = 30. Write 30 in the bar.", {"k": "bar", "rows": [{"parts": [[30, "30", "g"], [60, "", "w"]], "under": [[0, 0, "15 × 2"]]}]}],
+    ["Then Amir does × 3. Draw 3 bars of 30.", {"k": "bar", "rows": [{"top": "?", "n": [3, 30, "30", "g"]}]}],
+    ["So write 15 × 6. Count the steps in each way. Circle who has fewer steps.", {"k": "tab", "head": ["Rashid", "Amir"], "rows": [["10 × 6 = 60", "15 × 2 = 30"], ["5 × 6 = 30", "30 × 3 = ?"], ["60 + 30 = ?", ""]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 15 × 9 with Jassim's way.",
+  "steps": [
+   "15 × 10 = 150.",
+   "15 × 9 is 1 group of 15 less. Take away 15.",
+   "So 150 − 15 = 135. 15 × 9 = 135."
+  ],
+  "why": "9 groups is 10 groups take away 1 group.",
+  "say": [
+   "First do × 10.",
+   "Take away 1 group of 15.",
+   "15 × 9 = 135."
+  ],
+  "answer": "15 × 10 = 150. 150 − 15 = 135.",
+  "pic": {
+   "fp": "3nid3c",
+   "make": [
+    ["Make 10 rows of 15 counters. This is 15 × 10.", {"k": "arr", "r": 10, "c": 15, "side": "10", "top": "15"}],
+    ["15 × 9 is only 9 rows. Take away 1 row of 15.", {"k": "arr", "r": 10, "c": 15, "xo": 15, "side": "10", "top": "15"}]
+   ],
+   "see": [
+    ["Look at Jassim's way. 12 × 9 is 12 × 10 take away one 12.", {"k": "own"}],
+    ["Do the same for 15 × 9. Draw 10 groups of 15. 15 × 10 = ?", {"k": "bar", "rows": [{"top": "15 × 10 = ?", "n": [10, 15, "15"]}]}],
+    ["15 × 10 = 150. Write 150 on top.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "n": [10, 15, "15"]}]}],
+    ["We need only 9 groups. Take away 1 group of 15.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "parts": [[15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15", "o", "x"]]}]}],
+    ["So find 150 take away 15. Write 15 × 9.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "parts": [[15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15", "o", "x"]], "under": [[0, 8, "15 × 9 = ?"]]}]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: Talal's mistake in 21 × 3.",
+  "steps": [
+   "20 × 3 = 60. This is right.",
+   "21 groups is 1 more group than 20 groups.",
+   "Talal took 3 away. That is only 19 groups.",
+   "So Talal should add 3. 60 + 3 = 63. 21 × 3 = 63."
+  ],
+  "why": "21 is 1 more than 20, so there is one more group of 3.",
+  "say": [
+   "20 × 3 = 60.",
+   "21 is 1 more group.",
+   "60 + 3 = 63."
+  ],
+  "answer": "Talal should add 3. 21 × 3 = 63.",
+  "pic": {
+   "fp": "cjcxou",
+   "make": [
+    ["Make 20 columns of 3 counters. 20 × 3 = ?", [{"k": "arr", "r": 3, "c": 20, "side": "3", "top": "20"}, {"k": "eq", "rows": ["20 × 3 = ?"]}]],
+    ["20 × 3 = 60. There are 60 counters.", [{"k": "arr", "r": 3, "c": 20, "side": "3", "top": "20"}, {"k": "eq", "rows": ["20 × 3 = 60"]}]],
+    ["Talal takes 3 away. How many columns now?", {"k": "arr", "r": 3, "c": 19, "side": "3", "top": "?"}],
+    ["Now there are only 19 columns. Is that 21 columns?", {"k": "arr", "r": 3, "c": 19, "side": "3", "top": "19"}],
+    ["Start again with 20 columns. Make 21 columns. What did you do with 3 counters?", {"k": "arr", "r": 3, "c": 21, "cuts": [20], "side": "3", "top": "20 and 1 more"}]
+   ],
+   "see": [
+    ["Look at Talal's work. 20 × 3 = 60 is right. Look at the next line.", {"k": "own", "marks": [["ring", 10, 74, 150, 30]]}],
+    ["Talal jumps back 3 from 60 to 57. Each jump is 1 group of 3. How many groups is 57?", {"k": "line", "lo": 54, "hi": 63, "step": 3, "lab": [54, 57, 60], "jumps": [[60, 57, "− 3"]], "pts": [[57, "? groups", "r"], [60, "20 groups", "g"]]}],
+    ["57 is 19 groups. Talal needs 21 groups.", {"k": "line", "lo": 54, "hi": 63, "step": 3, "lab": [54, 57, 60], "jumps": [[60, 57, "− 3"]], "pts": [[57, "19 groups", "r"], [60, "20 groups", "g"]]}],
+    ["Draw 20 groups of 3. 21 groups is 1 more group of 3.", {"k": "arr", "r": 3, "c": 21, "cuts": [20], "side": "3", "top": "20 groups and 1 more"}],
+    ["So decide: add 3 or take away 3? Circle it. Then write 21 × 3.", {"k": "bar", "rows": [{"top": "21 × 3 = ?", "parts": [[60, "20 × 3 = 60"], [3, "3", "g"]]}]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: 26 × 5.",
+  "steps": [
+   "5 is half of 10. So 26 × 5 is half of 26 × 10.",
+   "26 × 10: every digit moves 1 place left. 26 × 10 = 260.",
+   "Halve 260: half of 200 is 100, half of 60 is 30. Add 100 + 30.",
+   "So half of 260 is 130. 26 × 5 = 130."
+  ],
+  "why": "5 groups of 26 is half of 10 groups of 26.",
+  "say": [
+   "× 5 is half of × 10.",
+   "26 × 10 = 260.",
+   "Half of 260 is 130."
+  ],
+  "answer": "26 × 5 = 130.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"]], "top": "26 × 10", "under": [[0, 4, "26 × 5 = ?"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"]], "top": "26 × 10 = 260"}]}, {"k": "gk", "p": [["eq", "26 × 10 = 260", 36]]}], [{"k": "bar", "rows": [{"lab": "260", "parts": [[200, "200", "b"], [60, "60", "g"]]}, {"lab": "halve", "parts": [[100, "100", "b"], [100, "100", "w"], [30, "30", "g"], [30, "30", "w"]]}]}, {"k": "gk", "p": [["eq", "100 + 30 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"]], "top": "260", "under": [[0, 4, "130"]]}]}, {"k": "gk", "p": [["eq", "Half of 260 = {b:130}", 36], ["eq", "26 × 5 = {b:130}", 36]]}]]
+ }
+}

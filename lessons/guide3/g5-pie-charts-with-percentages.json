@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "4 lots of 25% make 100%.",
+   "say": "4 groups of 25% make 100%.",
    "ask": "What is the total?",
    "look_for": {
     "right": "120",
@@ -96,13 +96,13 @@
    "say": "50% is half and 25% is a fourth.",
    "ask": "How many chose apple and banana?",
    "look_for": {
-    "right": "20; 10 (orange is also 10)",
+    "right": "20; 10; 10",
     "mistake": "Writes 50 and 25: gives the percents, not the number of children."
    }
   },
   {
    "n": 12,
-   "say": "10 lots of 10% make the whole.",
+   "say": "10 groups of 10% make the whole.",
    "ask": "What is the total?",
    "look_for": {
     "right": "90 (10 × 9)",
@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Look at the total for each class.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dana right?",
    "look_for": {
     "right": "False. 50% of 20 is 10. 50% of 40 is 20. The totals are different.",
     "mistake": "Agreeing because both show 50%."
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "5 lots of 20% make the whole.",
+   "say": "5 groups of 20% make the whole.",
    "ask": "What is the total?",
    "look_for": {
     "right": "80 (5 × 16)",
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "25% is a fourth.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Nasser right?",
    "look_for": {
     "right": "False. 25% is a fourth of the total: 120 ÷ 4 = 30 people.",
     "mistake": "Agreeing that 25% means 25 people."

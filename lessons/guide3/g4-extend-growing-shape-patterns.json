@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Find what each step adds, then think about step 10.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Faisal right?",
    "look_for": {
     "right": "No. Each step adds 2: step 10 has 20 (2 rows of 10).",
-    "mistake": "Agrees with Tiny: adds 2 to the step number."
+    "mistake": "Agrees with Faisal: adds 2 to the step number."
    }
   },
   {

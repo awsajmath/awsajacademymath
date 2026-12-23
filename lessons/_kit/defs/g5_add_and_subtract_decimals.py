@@ -78,10 +78,10 @@ L = dict(
         dict(stars=2, prompt="Work out 31.05 + 2.36.", work=S("31.05 + 2.36 = □"), a="33.41"),
         dict(stars=2, prompt="Work out 23.42 − 1.06.", work=S("23.42 − 1.06 = □"), a="22.36"),
         dict(stars=2, prompt="Work out 1.825 + 4.67.", work=S("1.825 + 4.67 = □"), a="6.495"),
-        dict(stars=3, prompt="Tiny says: “11.84 − 5.3 = 11.31.” Is Tiny correct? Explain.",
-             svg=svg.speech("Tiny", "11.84 − 5.3 = 11.31", 230),
+        dict(stars=3, prompt="Nouf says: “11.84 − 5.3 = 11.31.” Is Nouf correct? Explain.",
+             svg=svg.speech("Nouf", "11.84 − 5.3 = 11.31", 230),
              work=yes_no() + f'<p class="frame">11.84 − 5.3 = {SBOX}</p>' + lines(1),
-             a="No. Tiny lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54."),
+             a="No. Nouf lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54."),
         dict(stars=3, prompt="Plank A is 0.56 m. Plank B is 1.12 m. Plank C is 0.145 m shorter than plank B. What is the total length of all three planks?",
              work=S("Plank C = □ m", "Total = □ m"), a="Plank C = 0.975 m. Total = 2.655 m."),
     ],
@@ -112,9 +112,9 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Taking the smaller digit from the bigger one (6 − 8 → 2):</b> “The top digit is too small. Exchange first.”</li><li><b>Empty column skipped:</b> “Write a 0 first.”</li></ul>
 <h4>If stuck</h4><p>Back to counters on the chart: move 10 counters into the next column and say “10 of these = 1 of these”.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts, counters and grid paper on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: line up the points, column method, one exchange. Leave ★★★ (Tiny, planks) until the method is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12.25 + 3.09 = 15.34. Shows: points lined up, exchange in addition.</li><li>12.25 − 3.09 = 9.16. Shows: exchange in subtraction, and can say where.</li></ul>
-<h4>Show call</h4><p>Max lined up the last digits: 6.2 + 1.35 = 1.97. “Where should 6.2 go?” (6.20 + 1.35 = 7.55)</p>""",
+<h4>Skip if overloaded</h4><p>Protect: line up the points, column method, one exchange. Leave ★★★ (Nouf, planks) until the method is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12.25 + 3.09 = 15.34. Shows: points lined up, exchange in addition.</li></ul>
+<h4>Show call</h4><p>Majid lined up the last digits: 6.2 + 1.35 = 1.97. “Where should 6.2 go?” (6.20 + 1.35 = 7.55)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The decimal points are lined up.” “I exchange 10 ___ for 1 ___.”</p><h4>Support</h4><p>Place value chart, place value counters, grid paper.</p>""",
 }
@@ -198,11 +198,11 @@ for p, g in zip(L["youdo"], [
         tell="“Fill the empty thousandths with a 0 first.”",
         ell="Frame: “4.67 is 4.670.”", tier2="Place value chart with thousandths.",
         watch="Lining up 4.67 at the right (2.292). “Point under point.”"),
-    _gd(point="★★★ Spot Tiny's error: 6.54.",
+    _gd(point="★★★ Spot Nouf's error: 6.54.",
         steps="1. Write 5.3 as 5.30 under 11.84. 2. 4 − 0 = 4. 3. 8 − 3 = 5. 4. 11 − 5 = 6.",
-        tell="“Check where Tiny put the decimal points.”",
-        ell="Frame: “Tiny is not correct because ___.”", tier2="Build 11.84 and 5.3 on a chart.",
-        watch="Agreeing with Tiny. “Is 11.31 sensible? 11.84 − 5 is about 7.”", reveals="Understands alignment by place value. Skip if overloaded."),
+        tell="“Check where Nouf put the decimal points.”",
+        ell="Frame: “Nouf is not correct because ___.”", tier2="Build 11.84 and 5.3 on a chart.",
+        watch="Agreeing with Nouf. “Is 11.31 sensible? 11.84 − 5 is about 7.”", reveals="Understands alignment by place value. Skip if overloaded."),
     _gd(point="★★★ Two steps: subtract, then add three lengths: 2.655 m.",
         steps="1. C = 1.12 − 0.145 = 0.975. 2. 0.56 + 1.12 = 1.68. 3. 1.68 + 0.975 = 2.655.",
         tell="“Find plank C first. Then add all three.”",
@@ -259,7 +259,7 @@ add_intros(L,
           "In this problem we subtract 0.28 from 0.468.", "In this problem we find how much water is left."],
     youdo=["In this problem we add on the chart.", "In this problem we subtract on the chart.", "In this problem we add with an exchange.",
            "In this problem we choose the right sum.", "In this problem we subtract on grid paper.", "In this problem we add on grid paper.",
-           "In this problem we check Tiny's answer and explain.", "In this problem we find the length of 3 planks."],
+           "In this problem we check Nouf's answer and explain.", "In this problem we find the length of 3 planks."],
     exit=["In this problem we add 12.25 and 3.09.", "In this problem we subtract 3.09 from 12.25."])
 add_tools(L, "prereq", [[PV("3.1", ["O", "t"])], [PV("0.10", ["O", "t", "h"])], [COL("+", "458", "276")]])
 add_tools(L, "ido", [[COL("+", "2.5", "3.16")], [COL("+", "3.108", "2.154")], [COL("-", "3.18", "1.6")]])
@@ -346,7 +346,7 @@ _add_support(L, {
         _ds("4.5", "2.35", "+", "6.85"),
         _ds("23.42", "1.06", "−", "22.36", "2 − 6 hundredths: exchange 1 tenth for 10 hundredths."),
         _sup(["Build 11.84 with counters.", "Put 5.3 under it: 5 ones, 3 tenths, point under point.", "Take away 5.30: 6.54 left."],
-             ["Write 11.84 and 5.30 on grid paper, points on one line.", "Compare with Tiny's line-up: the 3 is under the hundredths.", "Estimate: 12 − 5 is about 7, not 11."],
+             ["Write 11.84 and 5.30 on grid paper, points on one line.", "Compare with Nouf's line-up: the 3 is under the hundredths.", "Estimate: 12 − 5 is about 7, not 11."],
              "“5.3 has 3 tenths, so the 3 goes under the tenths.”", [PV("11.84", ["T", "O", "t", "h"]), COL("-", "11.84", "5.30")]),
         _sup(["Make strips of paper for the 3 planks, labeled 0.56 m, 1.12 m and 0.975 m.", "Lay them end to end and add: 2.655 m."],
              ["Bar model: B 1.12 m, C is 0.145 m shorter: 0.975 m.", "Bar model: A + B + C = 2.655 m."],

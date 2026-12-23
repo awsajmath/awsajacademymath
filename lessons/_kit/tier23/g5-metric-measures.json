@@ -13,17 +13,17 @@
   "e66a8c8b8d": "Choice of 2: apple or car only, with g or t. Ask, which is very heavy?",
   "21d325418b": "Choice of 2: a glass or a big bottle. Ask, which holds 1 liter? Then the glass.",
   "48e38d2870": "Choice of 2: show only 2 cm and 2 m. Ask, is a door longer than a finger?",
-  "f12f9eab02": "Choice of 2: cm or km for the desk. Ask, which is a long walk?",
+  "0d89c35872": "Choice of 2: cm or km for the desk. Ask, which is a long walk?",
   "5051121c80": "Act it out: fill a glass to the top, then pour out half. Ask, which amount is the most it holds?",
   "2761b71e3a": "Choice of 2: cm or kg first. Ask, which tells how long? Then the rest.",
   "3dafa3e0b7": "Choice of 2: cm or km only. Ask, is a pencil short or a long walk?",
   "a0c5b7b2aa": "Pair it: a spoon (mL), then a bucket. Choice of 2: mL or L.",
   "478cb93a58": "Choice of 2: 150 g or 150 kg only. Ask, can you lift 150 kg?",
-  "846909303a": "Prerequisite first: 1 km is 1,000 m, a long walk. Then ask, is a field that long?",
+  "1d9a542919": "Prerequisite first: 1 km is 1,000 m, a long walk. Then ask, is a field that long?",
   "fe8b67b35a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e9f9d2834b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "3dd0338494": "Fewer: do the door only. Choice of 2: about 2 m or 2 km?",
   "f93d73a017": "Fewer: do the road and the bath only. Ask first, length or capacity?",
-  "a42b358010": "Prerequisite first: 1 g is a paper clip, 1 t is a car. Then ask, which unit fits a car?"
+  "9c2d01321d": "Prerequisite first: 1 g is a paper clip, 1 t is a car. Then ask, which unit fits a car?"
  }
 }

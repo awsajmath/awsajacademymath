@@ -134,6 +134,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 </header>
 <main id="main"><p class="note">Loading ...</p></main>
 <script src="../player/fullscreen-link.js"></script>
+<script src="pictures/objects.js"></script>
 <script src="regen.js"></script>
 <script src="../paper/clock.js"></script>
 <script>
@@ -235,6 +236,12 @@ function frameHTML(p, key, cm, avail) {
 function inFrame(p) { const h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
 function problemHTML(p, opts) {
   opts = opts || {};
+  // a row to circle AND answer boxes (choices.boxes, regen.js; round 8): the claim and the row to circle, then the frame with its boxes
+  if (p.choices && p.choices.boxes) {
+    const item = p.choices.items[p.choices.right];
+    return problemHTML(Object.assign({}, p, { choices: Object.assign({}, p.choices, { boxes: false }), frame: '', boxes: [], answerParts: [item], answer: item, key: Object.assign({}, p.key, { mistake: '' }) }), Object.assign({}, opts, { answerLine: false })) +
+      problemHTML(Object.assign({}, p, { choices: null, story: '', prompt: '', picture: '', focus: '', answer: p.answer.slice(item.length + 2), meta: Object.assign({}, p.meta, { keyPicture: null, slots: null, check: null }) }), opts).replace('<div class="prompt"></div>', '');
+  }
   // the key draws meta.keyPicture (a finished picture, answer parts in red) when the type gives one
   if (opts.key && p.meta && p.meta.keyPicture) p = Object.assign({}, p, { picture: p.meta.keyPicture });
   const cm = opts.scale || 1, big = !p.picture;
@@ -251,6 +258,8 @@ function problemHTML(p, opts) {
     (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
       p.choices && p.choices.style === 'picture' ? '' /* circle the picture (compare.js): the key picture loops it */ : p.choices ? choicesHTML(p, opts.key, cm) : p.line ? lineHTML(p, opts.key, cm) : inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
     (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
+    // an open answer (meta.keyNote, round 10): the box shows one right answer; the note says it is an example and lists every right one
+    (opts.key && p.meta && p.meta.keyNote ? '<div class="keynote">' + esc(p.meta.keyNote) + '</div>' : '') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
 }
 // lettered choices (the Easier rung of the answer-style ladder): a letter circle and the choice, one per line; the key rings the right one

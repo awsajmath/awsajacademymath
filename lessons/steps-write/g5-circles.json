@@ -1,0 +1,551 @@
+{
+ "exit-0": {
+  "goal": "We find: the diameter when the radius is 9 cm.",
+  "steps": [
+   "The radius goes from the center to the edge. It is 9 cm.",
+   "A diameter is 2 radii, end to end.",
+   "Diameter = 2 × radius. Work out 2 × 9.",
+   "So 2 × 9 = 18. The diameter is 18 cm."
+  ],
+  "why": "Two radii of 9 cm go edge to edge through the center: 9 + 9 = 18.",
+  "say": [
+   "A diameter is 2 radii.",
+   "2 × 9 = 18.",
+   "The diameter is 18 cm."
+  ],
+  "answer": "The diameter is 18 cm.",
+  "note": "Answer key is empty; answer taken from the guide (18 cm).",
+  "keep": [{"k": "own", "crop": [80, 80, 236, 236]}, {"k": "own", "marks": [["line", 198, 198, 120.2, 275.8, "b"], ["t", 212, 262, "9 cm", "b", 58]], "crop": [80, 80, 236, 236]}, [{"k": "own", "marks": [["line", 198, 198, 120.2, 275.8, "b"], ["t", 212, 262, "9 cm", "b", 38]], "h": 250, "crop": [80, 80, 236, 236]}, {"k": "gk", "p": [["eq", "2 × 9 = [?]", 38]]}], [{"k": "own", "marks": [["line", 198, 198, 120.2, 275.8, "b"], ["t", 212, 262, "9 cm", "b", 38]], "h": 250, "crop": [80, 80, 236, 236]}, {"k": "gk", "p": [["eq", "2 × 9 = {b:18} cm", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the radius when the diameter is 7 m.",
+  "steps": [
+   "The diameter goes across the circle, through the center. It is 7 m.",
+   "The center splits the diameter into 2 radii.",
+   "Radius = diameter ÷ 2. Work out 7 ÷ 2.",
+   "So 7 ÷ 2 = 3.5. The radius is 3.5 m."
+  ],
+  "why": "Half of 7 m is 3.5 m, and 3.5 + 3.5 = 7.",
+  "say": [
+   "A radius is half",
+   "the diameter.",
+   "7 ÷ 2 = 3.5.",
+   "The radius is 3.5 m."
+  ],
+  "answer": "The radius is 3.5 m.",
+  "note": "Answer key is empty; answer taken from the guide (3.5 m).",
+  "keep": [{"k": "own", "crop": [80, 80, 236, 236]}, {"k": "own", "marks": [["line", 198, 198, 88, 198, "b"], ["line", 198, 198, 308, 198, "r"], ["t", 143, 226, "?", "b", 58], ["t", 253, 226, "?", "r", 58]], "crop": [80, 80, 236, 236]}, [{"k": "own", "marks": [["line", 198, 198, 88, 198, "b"], ["t", 143, 226, "?", "b", 38]], "h": 250, "crop": [80, 80, 236, 236]}, {"k": "gk", "p": [["eq", "7 ÷ 2 = [?]", 38]]}], [{"k": "own", "marks": [["line", 198, 198, 88, 198, "b"], ["t", 143, 226, "3.5 m", "b", 34]], "h": 250, "crop": [80, 80, 236, 236]}, {"k": "gk", "p": [["eq", "7 ÷ 2 = {b:3.5} m", 38]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the name of each part of the circle.",
+  "steps": [
+   "Touch the dot in the middle: center.",
+   "Trace the red line, center to edge: radius.",
+   "Trace the green line, through the center: diameter.",
+   "Trace the edge all around: circumference.",
+   "So top: circumference (left), center (right). Bottom: diameter (left), radius (right)."
+  ],
+  "why": "Each label matches its part: the middle dot, the line to the edge, the line through the center, the edge.",
+  "say": [
+   "A radius goes center to edge.",
+   "A diameter goes through the center.",
+   "The circumference goes around."
+  ],
+  "answer": "Top left: circumference; top right: center; bottom left: diameter; bottom right: radius."
+ },
+ "ido-1": {
+  "goal": "We find: the diameter when the radius is 5 cm.",
+  "steps": [
+   "A diameter is 2 radii, end to end.",
+   "Diameter = 2 × radius.",
+   "2 × 5 = 10.",
+   "So the diameter is 10 cm."
+  ],
+  "why": "Two radii of 5 cm go edge to edge through the center: 5 + 5 = 10.",
+  "say": [
+   "A diameter is 2 radii.",
+   "2 × 5 = 10.",
+   "The diameter is 10 cm."
+  ],
+  "answer": "The diameter is 10 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the radius when the diameter is 8 cm.",
+  "steps": [
+   "The center cuts the diameter into 2 equal radii.",
+   "1 radius is half of the diameter.",
+   "So 8 ÷ 2 = 4. The radius is 4 cm."
+  ],
+  "why": "Half of 8 cm is 4 cm, and 4 + 4 = 8.",
+  "say": [
+   "A radius is half the diameter.",
+   "Half of 8 is 4.",
+   "The radius is 4 centimeters."
+  ],
+  "answer": "The radius is 4 cm.",
+  "pic": {
+   "fp": "17g46i1",
+   "make": [
+    ["Cut a paper strip 8 cm long. It is the diameter.", {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "diameter"]}],
+    ["Fold the strip in half. Open it. The 2 parts are equal.", {"k": "bar", "rows": [{"top": "8 cm", "parts": [[4, "?", "o"], [4, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}],
+    ["Draw around a round lid 8 cm wide. Lay the strip across. The fold sits on the center.", {"k": "own", "marks": [["fill", 0, 0, 436, 436, "w"], ["path", "M348.0,218.0 L347.3,204.4 L345.2,191.0 L341.6,177.8 L336.8,165.1 L330.6,153.0 L323.2,141.6 L314.6,131.0 L305.0,121.4 L294.4,112.8 L283.0,105.4 L270.9,99.2 L258.2,94.4 L245.0,90.8 L231.6,88.7 L218.0,88.0 L204.4,88.7 L191.0,90.8 L177.8,94.4 L165.1,99.2 L153.0,105.4 L141.6,112.8 L131.0,121.4 L121.4,131.0 L112.8,141.6 L105.4,153.0 L99.2,165.1 L94.4,177.8 L90.8,191.0 L88.7,204.4 L88.0,218.0 L88.7,231.6 L90.8,245.0 L94.4,258.2 L99.2,270.9 L105.4,283.0 L112.8,294.4 L121.4,305.0 L131.0,314.6 L141.6,323.2 L153.0,330.6 L165.1,336.8 L177.8,341.6 L191.0,345.2 L204.4,347.3 L218.0,348.0 L231.6,347.3 L245.0,345.2 L258.2,341.6 L270.9,336.8 L283.0,330.6 L294.4,323.2 L305.0,314.6 L314.6,305.0 L323.2,294.4 L330.6,283.0 L336.8,270.9 L341.6,258.2 L345.2,245.0 L347.3,231.6 Z", "n"], ["line", 88, 218, 218, 218, "o"], ["line", 218, 218, 348, 218, "b"], ["dot", 218, 218, "n"]], "crop": [70, 70, 296, 296]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from edge to edge through the center. It is the diameter, 8 cm.", {"k": "own", "marks": [["line", 88, 218, 348, 218, "r"]], "crop": [70, 70, 296, 296]}],
+    ["The center cuts the diameter into 2 equal lines. Each one is a radius.", {"k": "own", "marks": [["line", 88, 218, 218, 218, "r"], ["line", 218, 218, 348, 218, "b"], ["dot", 218, 218, "n"], ["t", 153, 250, "radius", "r", 24], ["t", 283, 250, "radius", "b", 24]], "crop": [70, 70, 296, 296]}],
+    ["Draw a bar for 8 cm. Cut it into 2 equal parts.", [{"k": "own", "marks": [["line", 88, 218, 218, 218, "r"], ["line", 218, 218, 348, 218, "b"]], "h": 165, "crop": [70, 70, 296, 296]}, {"k": "bar", "rows": [{"top": "diameter 8 cm", "parts": [[4, "?", "o"], [4, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["So find half of 8 cm. Write the radius.", [{"k": "own", "marks": [], "h": 165, "crop": [70, 70, 296, 296]}, {"k": "eq", "rows": ["8 cm ÷ 2 = ? cm"]}]]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "wedo-0": {
+  "goal": "We find: all the circles that show a radius.",
+  "steps": [
+   "A radius starts at the center and stops at the edge.",
+   "A: starts at the center, ends at the edge. Yes.",
+   "B: starts away from the center. No.",
+   "C: starts at the center, ends at the edge. Yes.",
+   "So A yes, B no, C yes. Circle A and C."
+  ],
+  "why": "The red lines in A and C go from the center dot to the edge; B's line does not start at the center.",
+  "say": [
+   "A radius starts at the center",
+   "and ends at the edge.",
+   "I circle A and C."
+  ],
+  "answer": "A and C show a radius.",
+  "pic": {
+   "fp": "v3qba7",
+   "make": [
+    ["Fold a paper circle in half 2 times. Open it. The folds cross at the center. Put a dot there.", {"k": "own", "marks": [["fill", 0, 0, 740, 284, "w"], ["path", "M488.0,142.0 L487.4,129.7 L485.4,117.5 L482.2,105.5 L477.8,94.0 L472.2,83.0 L465.5,72.6 L457.7,63.0 L449.0,54.3 L439.4,46.5 L429.0,39.8 L418.0,34.2 L406.5,29.8 L394.5,26.6 L382.3,24.6 L370.0,24.0 L357.7,24.6 L345.5,26.6 L333.5,29.8 L322.0,34.2 L311.0,39.8 L300.6,46.5 L291.0,54.3 L282.3,63.0 L274.5,72.6 L267.8,83.0 L262.2,94.0 L257.8,105.5 L254.6,117.5 L252.6,129.7 L252.0,142.0 L252.6,154.3 L254.6,166.5 L257.8,178.5 L262.2,190.0 L267.8,201.0 L274.5,211.4 L282.3,221.0 L291.0,229.7 L300.6,237.5 L311.0,244.2 L322.0,249.8 L333.5,254.2 L345.5,257.4 L357.7,259.4 L370.0,260.0 L382.3,259.4 L394.5,257.4 L406.5,254.2 L418.0,249.8 L429.0,244.2 L439.4,237.5 L449.0,229.7 L457.7,221.0 L465.5,211.4 L472.2,201.0 L477.8,190.0 L482.2,178.5 L485.4,166.5 L487.4,154.3 Z", "n"], ["line", 370, 24, 370, 260, "g"], ["line", 252, 142, 488, 142, "g"], ["dot", 370, 142, "n"]]}],
+    ["Lay a straw from the dot to the edge. This is a radius.", {"k": "own", "marks": [["fill", 0, 0, 740, 284, "w"], ["path", "M488.0,142.0 L487.4,129.7 L485.4,117.5 L482.2,105.5 L477.8,94.0 L472.2,83.0 L465.5,72.6 L457.7,63.0 L449.0,54.3 L439.4,46.5 L429.0,39.8 L418.0,34.2 L406.5,29.8 L394.5,26.6 L382.3,24.6 L370.0,24.0 L357.7,24.6 L345.5,26.6 L333.5,29.8 L322.0,34.2 L311.0,39.8 L300.6,46.5 L291.0,54.3 L282.3,63.0 L274.5,72.6 L267.8,83.0 L262.2,94.0 L257.8,105.5 L254.6,117.5 L252.6,129.7 L252.0,142.0 L252.6,154.3 L254.6,166.5 L257.8,178.5 L262.2,190.0 L267.8,201.0 L274.5,211.4 L282.3,221.0 L291.0,229.7 L300.6,237.5 L311.0,244.2 L322.0,249.8 L333.5,254.2 L345.5,257.4 L357.7,259.4 L370.0,260.0 L382.3,259.4 L394.5,257.4 L406.5,254.2 L418.0,249.8 L429.0,244.2 L439.4,237.5 L449.0,229.7 L457.7,221.0 L465.5,211.4 L472.2,201.0 L477.8,190.0 L482.2,178.5 L485.4,166.5 L487.4,154.3 Z", "n"], ["line", 370, 142, 470, 80, "r"], ["dot", 370, 142, "n"]]}],
+    ["Move the straw away from the dot. Now it does not start at the center. It is not a radius.", {"k": "own", "marks": [["fill", 0, 0, 740, 284, "w"], ["path", "M488.0,142.0 L487.4,129.7 L485.4,117.5 L482.2,105.5 L477.8,94.0 L472.2,83.0 L465.5,72.6 L457.7,63.0 L449.0,54.3 L439.4,46.5 L429.0,39.8 L418.0,34.2 L406.5,29.8 L394.5,26.6 L382.3,24.6 L370.0,24.0 L357.7,24.6 L345.5,26.6 L333.5,29.8 L322.0,34.2 L311.0,39.8 L300.6,46.5 L291.0,54.3 L282.3,63.0 L274.5,72.6 L267.8,83.0 L262.2,94.0 L257.8,105.5 L254.6,117.5 L252.6,129.7 L252.0,142.0 L252.6,154.3 L254.6,166.5 L257.8,178.5 L262.2,190.0 L267.8,201.0 L274.5,211.4 L282.3,221.0 L291.0,229.7 L300.6,237.5 L311.0,244.2 L322.0,249.8 L333.5,254.2 L345.5,257.4 L357.7,259.4 L370.0,260.0 L382.3,259.4 L394.5,257.4 L406.5,254.2 L418.0,249.8 L429.0,244.2 L439.4,237.5 L449.0,229.7 L457.7,221.0 L465.5,211.4 L472.2,201.0 L477.8,190.0 L482.2,178.5 L485.4,166.5 L487.4,154.3 Z", "n"], ["line", 325, 185, 440, 236, "r"], ["dot", 370, 142, "n"]]}]
+   ],
+   "see": [
+    ["Find the center dot in each circle. A radius starts there and stops at the edge.", {"k": "own", "marks": [["ring", 92, 92, 36, 36], ["ring", 352, 92, 36, 36], ["ring", 612, 92, 36, 36]]}],
+    ["Look at A. Point to the 2 ends of the red line. Is one end on the dot? Is one on the edge?", {"k": "own", "marks": [["ring", 94, 94, 32, 32], ["ring", 155, 42, 32, 32]]}],
+    ["Look at B. Point to the 2 ends of the red line. Is one end on the dot?", {"k": "own", "marks": [["ring", 328, 124, 32, 32], ["ring", 394, 163, 32, 32]]}],
+    ["Look at C. Point to the 2 ends of the red line. Is one end on the dot? Is one on the edge?", {"k": "own", "marks": [["ring", 614, 94, 32, 32], ["ring", 545, 54, 32, 32]]}],
+    ["So circle all the letters where the line goes from the dot to the edge.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the missing radius or diameter in each row of the table.",
+  "steps": [
+   "Radius to diameter: × 2. Diameter to radius: ÷ 2.",
+   "Radius 8 cm: 8 × 2 = 16 cm.",
+   "Diameter 8.4 m: 8.4 ÷ 2 = 4.2 m.",
+   "Radius 16 km: 16 × 2 = 32 km.",
+   "Diameter 14 mm: 14 ÷ 2 = 7 mm.",
+   "So the answers are 16 cm, 4.2 m, 32 km, 7 mm."
+  ],
+  "why": "A diameter is 2 radii, so we double each radius and halve each diameter.",
+  "say": [
+   "Radius to diameter: × 2.",
+   "Diameter to radius: ÷ 2.",
+   "16 cm, 4.2 m,",
+   "32 km, 7 mm."
+  ],
+  "answer": "The missing lengths are 16 cm, 4.2 m, 32 km and 7 mm.",
+  "note": "Card text shows only 'Complete the table'; the given values (radius 8 cm, diameter 8.4 m, radius 16 km, diameter 14 mm) are taken from the guide.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Lay 2 equal strips on a paper circle. They meet at the center. 2 radii make 1 diameter.", {"k": "own", "marks": [["fill", 0, 0, 322, 318, "w"], ["path", "M286.0,159.0 L285.3,145.9 L283.3,133.0 L279.9,120.4 L275.2,108.2 L269.3,96.5 L262.1,85.5 L253.9,75.4 L244.6,66.1 L234.5,57.9 L223.5,50.7 L211.8,44.8 L199.6,40.1 L187.0,36.7 L174.1,34.7 L161.0,34.0 L147.9,34.7 L135.0,36.7 L122.4,40.1 L110.2,44.8 L98.5,50.7 L87.5,57.9 L77.4,66.1 L68.1,75.4 L59.9,85.5 L52.7,96.5 L46.8,108.2 L42.1,120.4 L38.7,133.0 L36.7,145.9 L36.0,159.0 L36.7,172.1 L38.7,185.0 L42.1,197.6 L46.8,209.8 L52.7,221.5 L59.9,232.5 L68.1,242.6 L77.4,251.9 L87.5,260.1 L98.5,267.3 L110.2,273.2 L122.4,277.9 L135.0,281.3 L147.9,283.3 L161.0,284.0 L174.1,283.3 L187.0,281.3 L199.6,277.9 L211.8,273.2 L223.5,267.3 L234.5,260.1 L244.6,251.9 L253.9,242.6 L262.1,232.5 L269.3,221.5 L275.2,209.8 L279.9,197.6 L283.3,185.0 L285.3,172.1 Z", "n"], ["line", 161, 159, 269, 96, "o"], ["line", 161, 159, 53, 222, "b"], ["dot", 161, 159, "n"]]}],
+    ["Radius 8 cm: cut 2 strips of 8 cm. Lay them end to end. Measure both together.", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8 cm", "o"], [8, "8 cm", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}],
+    ["Diameter 14 mm: cut a strip of 14 mm. Fold it in half. Measure 1 part.", {"k": "bar", "rows": [{"top": "14 mm", "parts": [[7, "?", "o"], [7, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Each row is 1 circle. 1 diameter is 2 radii, end to end.", {"k": "own", "marks": []}],
+    ["The radius is 8 cm. The diameter is 2 of these, end to end. Multiply by 2.", [{"k": "own", "marks": [], "crop": [0, 63, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter: ?", "parts": [[8.0, "8 cm", "o"], [8.0, "8 cm", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["The diameter is 8.4 m. Cut it into 2 equal parts. Each part is a radius. Divide by 2.", [{"k": "own", "marks": [], "crop": [0, 125, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter 8.4 m", "parts": [[4.2, "?", "o"], [4.2, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["The radius is 16 km. The diameter is 2 of these, end to end. Multiply by 2.", [{"k": "own", "marks": [], "crop": [0, 187, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter: ?", "parts": [[16.0, "16 km", "o"], [16.0, "16 km", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["So work out the last row the same way. Is 14 mm the radius or the diameter? Fill the 4 boxes.", [{"k": "own", "marks": [], "crop": [0, 249, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter 14 mm", "parts": [[7.0, "?", "o"], [7.0, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]]
+   ]
+  },
+  "fill": ["7 mm", "7 mm"],
+  "box": ["16 cm", "4.2 m", "32 km", "7 mm"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is Majid right that the diameter is 6 cm? We find the diameter.",
+  "steps": [
+   "The diameter is 2 radii: 2 × radius.",
+   "The diameter must be longer than 12 cm.",
+   "Majid says 6 cm. Majid divided by 2 and did not multiply by 2.",
+   "So circle False. 2 × 12 = 24. The diameter is 24 cm."
+  ],
+  "why": "A diameter goes all the way across the circle. It is 2 radii long.",
+  "say": [
+   "A diameter is 2 radii.",
+   "6 cm is too short.",
+   "I multiply by 2."
+  ],
+  "answer": "False: the diameter is 24 cm.",
+  "pic": {
+   "fp": "z2pxap",
+   "make": [
+    ["Cut a paper strip 12 cm long. It is 1 radius.", {"k": "rule", "hi": 14, "obj": [0, 12, "1 radius"]}],
+    ["Put the strip on a paper circle, from the center to the edge.", {"k": "shape", "shapes": [{"p": [[12.0, 0.0], [11.9544, 1.0464], [11.8176, 2.0832], [11.5908, 3.1056], [11.276399999999999, 4.104], [10.8756, 5.071199999999999], [10.392, 6.0], [9.830400000000001, 6.8832], [9.192, 7.7136000000000005], [8.485199999999999, 8.485199999999999], [7.7136000000000005, 9.192], [6.8832, 9.830400000000001], [6.0, 10.392], [5.071199999999999, 10.8756], [4.104, 11.276399999999999], [3.1056, 11.5908], [2.0832, 11.8176], [1.0464, 11.9544], [0.0, 12.0], [-1.0464, 11.9544], [-2.0832, 11.8176], [-3.1056, 11.5908], [-4.104, 11.276399999999999], [-5.071199999999999, 10.8756], [-6.0, 10.392], [-6.8832, 9.830400000000001], [-7.7136000000000005, 9.192], [-8.485199999999999, 8.485199999999999], [-9.192, 7.7136000000000005], [-9.830400000000001, 6.8832], [-10.392, 6.0], [-10.8756, 5.071199999999999], [-11.276399999999999, 4.104], [-11.5908, 3.1056], [-11.8176, 2.0832], [-11.9544, 1.0464], [-12.0, 0.0], [-11.9544, -1.0464], [-11.8176, -2.0832], [-11.5908, -3.1056], [-11.276399999999999, -4.104], [-10.8756, -5.071199999999999], [-10.392, -6.0], [-9.830400000000001, -6.8832], [-9.192, -7.7136000000000005], [-8.485199999999999, -8.485199999999999], [-7.7136000000000005, -9.192], [-6.8832, -9.830400000000001], [-6.0, -10.392], [-5.071199999999999, -10.8756], [-4.104, -11.276399999999999], [-3.1056, -11.5908], [-2.0832, -11.8176], [-1.0464, -11.9544], [-0.0, -12.0], [1.0464, -11.9544], [2.0832, -11.8176], [3.1056, -11.5908], [4.104, -11.276399999999999], [5.071199999999999, -10.8756], [6.0, -10.392], [6.8832, -9.830400000000001], [7.7136000000000005, -9.192], [8.485199999999999, -8.485199999999999], [9.192, -7.7136000000000005], [9.830400000000001, -6.8832], [10.392, -6.0], [10.8756, -5.071199999999999], [11.276399999999999, -4.104], [11.5908, -3.1056], [11.8176, -2.0832], [11.9544, -1.0464]], "c": "y", "cut": [[0, 0, 0, 12, "12 cm"]]}]}],
+    ["Cut a 2nd strip, also 12 cm. Put it straight on from the first. Now you are all the way across.", {"k": "shape", "shapes": [{"p": [[12.0, 0.0], [11.9544, 1.0464], [11.8176, 2.0832], [11.5908, 3.1056], [11.276399999999999, 4.104], [10.8756, 5.071199999999999], [10.392, 6.0], [9.830400000000001, 6.8832], [9.192, 7.7136000000000005], [8.485199999999999, 8.485199999999999], [7.7136000000000005, 9.192], [6.8832, 9.830400000000001], [6.0, 10.392], [5.071199999999999, 10.8756], [4.104, 11.276399999999999], [3.1056, 11.5908], [2.0832, 11.8176], [1.0464, 11.9544], [0.0, 12.0], [-1.0464, 11.9544], [-2.0832, 11.8176], [-3.1056, 11.5908], [-4.104, 11.276399999999999], [-5.071199999999999, 10.8756], [-6.0, 10.392], [-6.8832, 9.830400000000001], [-7.7136000000000005, 9.192], [-8.485199999999999, 8.485199999999999], [-9.192, 7.7136000000000005], [-9.830400000000001, 6.8832], [-10.392, 6.0], [-10.8756, 5.071199999999999], [-11.276399999999999, 4.104], [-11.5908, 3.1056], [-11.8176, 2.0832], [-11.9544, 1.0464], [-12.0, 0.0], [-11.9544, -1.0464], [-11.8176, -2.0832], [-11.5908, -3.1056], [-11.276399999999999, -4.104], [-10.8756, -5.071199999999999], [-10.392, -6.0], [-9.830400000000001, -6.8832], [-9.192, -7.7136000000000005], [-8.485199999999999, -8.485199999999999], [-7.7136000000000005, -9.192], [-6.8832, -9.830400000000001], [-6.0, -10.392], [-5.071199999999999, -10.8756], [-4.104, -11.276399999999999], [-3.1056, -11.5908], [-2.0832, -11.8176], [-1.0464, -11.9544], [-0.0, -12.0], [1.0464, -11.9544], [2.0832, -11.8176], [3.1056, -11.5908], [4.104, -11.276399999999999], [5.071199999999999, -10.8756], [6.0, -10.392], [6.8832, -9.830400000000001], [7.7136000000000005, -9.192], [8.485199999999999, -8.485199999999999], [9.192, -7.7136000000000005], [9.830400000000001, -6.8832], [10.392, -6.0], [10.8756, -5.071199999999999], [11.276399999999999, -4.104], [11.5908, -3.1056], [11.8176, -2.0832], [11.9544, -1.0464]], "c": "y", "cut": [[0, 0, 0, 12, "12 cm"], [0, 0, 0, -12, "12 cm"]]}]}],
+    ["Take a 6 cm strip for Majid's diameter. Put it under the 2 strips. Is it long enough?", {"k": "bar", "rows": [{"lab": "2 strips", "parts": [[12, "12 cm", "o"], [12, "12 cm", "g"]]}, {"lab": "Majid", "parts": [[6, "6 cm", "r"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle radius 12 cm and diameter 6 cm.", {"k": "story", "nums": ["radius 12 cm", "diameter 6 cm"], "q": "Is Majid right? Find the diameter."}],
+    ["Draw the circle. The radius goes from the center to the edge: 12 cm.", {"k": "shape", "shapes": [{"p": [[12.0, 0.0], [11.9544, 1.0464], [11.8176, 2.0832], [11.5908, 3.1056], [11.276399999999999, 4.104], [10.8756, 5.071199999999999], [10.392, 6.0], [9.830400000000001, 6.8832], [9.192, 7.7136000000000005], [8.485199999999999, 8.485199999999999], [7.7136000000000005, 9.192], [6.8832, 9.830400000000001], [6.0, 10.392], [5.071199999999999, 10.8756], [4.104, 11.276399999999999], [3.1056, 11.5908], [2.0832, 11.8176], [1.0464, 11.9544], [0.0, 12.0], [-1.0464, 11.9544], [-2.0832, 11.8176], [-3.1056, 11.5908], [-4.104, 11.276399999999999], [-5.071199999999999, 10.8756], [-6.0, 10.392], [-6.8832, 9.830400000000001], [-7.7136000000000005, 9.192], [-8.485199999999999, 8.485199999999999], [-9.192, 7.7136000000000005], [-9.830400000000001, 6.8832], [-10.392, 6.0], [-10.8756, 5.071199999999999], [-11.276399999999999, 4.104], [-11.5908, 3.1056], [-11.8176, 2.0832], [-11.9544, 1.0464], [-12.0, 0.0], [-11.9544, -1.0464], [-11.8176, -2.0832], [-11.5908, -3.1056], [-11.276399999999999, -4.104], [-10.8756, -5.071199999999999], [-10.392, -6.0], [-9.830400000000001, -6.8832], [-9.192, -7.7136000000000005], [-8.485199999999999, -8.485199999999999], [-7.7136000000000005, -9.192], [-6.8832, -9.830400000000001], [-6.0, -10.392], [-5.071199999999999, -10.8756], [-4.104, -11.276399999999999], [-3.1056, -11.5908], [-2.0832, -11.8176], [-1.0464, -11.9544], [-0.0, -12.0], [1.0464, -11.9544], [2.0832, -11.8176], [3.1056, -11.5908], [4.104, -11.276399999999999], [5.071199999999999, -10.8756], [6.0, -10.392], [6.8832, -9.830400000000001], [7.7136000000000005, -9.192], [8.485199999999999, -8.485199999999999], [9.192, -7.7136000000000005], [9.830400000000001, -6.8832], [10.392, -6.0], [10.8756, -5.071199999999999], [11.276399999999999, -4.104], [11.5908, -3.1056], [11.8176, -2.0832], [11.9544, -1.0464]], "c": "y", "cut": [[0, 0, 0, 12, "12 cm"]]}]}],
+    ["The diameter goes all the way across. Draw a 2nd radius straight on from the first.", {"k": "shape", "shapes": [{"p": [[12.0, 0.0], [11.9544, 1.0464], [11.8176, 2.0832], [11.5908, 3.1056], [11.276399999999999, 4.104], [10.8756, 5.071199999999999], [10.392, 6.0], [9.830400000000001, 6.8832], [9.192, 7.7136000000000005], [8.485199999999999, 8.485199999999999], [7.7136000000000005, 9.192], [6.8832, 9.830400000000001], [6.0, 10.392], [5.071199999999999, 10.8756], [4.104, 11.276399999999999], [3.1056, 11.5908], [2.0832, 11.8176], [1.0464, 11.9544], [0.0, 12.0], [-1.0464, 11.9544], [-2.0832, 11.8176], [-3.1056, 11.5908], [-4.104, 11.276399999999999], [-5.071199999999999, 10.8756], [-6.0, 10.392], [-6.8832, 9.830400000000001], [-7.7136000000000005, 9.192], [-8.485199999999999, 8.485199999999999], [-9.192, 7.7136000000000005], [-9.830400000000001, 6.8832], [-10.392, 6.0], [-10.8756, 5.071199999999999], [-11.276399999999999, 4.104], [-11.5908, 3.1056], [-11.8176, 2.0832], [-11.9544, 1.0464], [-12.0, 0.0], [-11.9544, -1.0464], [-11.8176, -2.0832], [-11.5908, -3.1056], [-11.276399999999999, -4.104], [-10.8756, -5.071199999999999], [-10.392, -6.0], [-9.830400000000001, -6.8832], [-9.192, -7.7136000000000005], [-8.485199999999999, -8.485199999999999], [-7.7136000000000005, -9.192], [-6.8832, -9.830400000000001], [-6.0, -10.392], [-5.071199999999999, -10.8756], [-4.104, -11.276399999999999], [-3.1056, -11.5908], [-2.0832, -11.8176], [-1.0464, -11.9544], [-0.0, -12.0], [1.0464, -11.9544], [2.0832, -11.8176], [3.1056, -11.5908], [4.104, -11.276399999999999], [5.071199999999999, -10.8756], [6.0, -10.392], [6.8832, -9.830400000000001], [7.7136000000000005, -9.192], [8.485199999999999, -8.485199999999999], [9.192, -7.7136000000000005], [9.830400000000001, -6.8832], [10.392, -6.0], [10.8756, -5.071199999999999], [11.276399999999999, -4.104], [11.5908, -3.1056], [11.8176, -2.0832], [11.9544, -1.0464]], "c": "y", "cut": [[0, 0, 0, 12, "12 cm"], [0, 0, 0, -12, "12 cm"]]}]}],
+    ["Draw what Majid said under the 2 radii. Is a diameter shorter than 1 radius?", {"k": "bar", "rows": [{"lab": "diameter", "parts": [[12, "12 cm", "o"], [12, "12 cm", "g"]]}, {"lab": "Majid", "parts": [[6, "6 cm", "r"]]}]}],
+    ["So circle True or False. Then write the length of the 2 radii together.", {"k": "bar", "rows": [{"lab": "diameter", "parts": [[12, "12 cm", "o"], [12, "12 cm", "g"]], "top": "?"}, {"lab": "Majid", "parts": [[6, "6 cm", "r"]]}]}]
+   ]
+  },
+  "fill": ["24"]
+ },
+ "youdo-0": {
+  "goal": "We find: the diameter when the radius is 4 cm.",
+  "steps": [
+   "A diameter is 2 radii, end to end.",
+   "Each radius is 4 cm.",
+   "So 2 × 4 = 8. The diameter is 8 cm."
+  ],
+  "why": "2 radii of 4 cm go from edge to edge: 4 + 4 = 8.",
+  "say": [
+   "A diameter is 2 radii.",
+   "2 times 4 is 8.",
+   "The diameter is 8 centimeters."
+  ],
+  "answer": "The diameter is 8 cm.",
+  "pic": {
+   "fp": "1jxd8lt",
+   "make": [
+    ["Cut a paper strip 4 cm long. It is the radius.", {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 4, "radius"]}],
+    ["Cut a second strip the same length. Lay the 2 strips end to end.", {"k": "bar", "rows": [{"top": "?", "parts": [[4, "4 cm", "o"], [4, "4 cm", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}],
+    ["Put both strips on a paper circle. They meet at the center and reach the edge on both sides.", {"k": "own", "marks": [["fill", 0, 0, 416, 416, "w"], ["path", "M328.0,208.0 L327.3,195.5 L325.4,183.1 L322.1,170.9 L317.6,159.2 L311.9,148.0 L305.1,137.5 L297.2,127.7 L288.3,118.8 L278.5,110.9 L268.0,104.1 L256.8,98.4 L245.1,93.9 L232.9,90.6 L220.5,88.7 L208.0,88.0 L195.5,88.7 L183.1,90.6 L170.9,93.9 L159.2,98.4 L148.0,104.1 L137.5,110.9 L127.7,118.8 L118.8,127.7 L110.9,137.5 L104.1,148.0 L98.4,159.2 L93.9,170.9 L90.6,183.1 L88.7,195.5 L88.0,208.0 L88.7,220.5 L90.6,232.9 L93.9,245.1 L98.4,256.8 L104.1,268.0 L110.9,278.5 L118.8,288.3 L127.7,297.2 L137.5,305.1 L148.0,311.9 L159.2,317.6 L170.9,322.1 L183.1,325.4 L195.5,327.3 L208.0,328.0 L220.5,327.3 L232.9,325.4 L245.1,322.1 L256.8,317.6 L268.0,311.9 L278.5,305.1 L288.3,297.2 L297.2,288.3 L305.1,278.5 L311.9,268.0 L317.6,256.8 L322.1,245.1 L325.4,232.9 L327.3,220.5 Z", "n"], ["line", 208, 208, 311.9, 148, "o"], ["line", 208, 208, 104.1, 268, "b"], ["dot", 208, 208, "n"]], "crop": [74, 74, 268, 268]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from the center to the edge. It is the radius, 4 cm.", {"k": "own", "marks": [["line", 208, 208, 311.9, 148, "r"], ["dot", 208, 208, "n"]], "crop": [74, 74, 268, 268]}],
+    ["Draw the radius on to the other side. Now the line goes from edge to edge: a diameter.", {"k": "own", "marks": [["line", 208, 208, 311.9, 148, "r"], ["line", 208, 208, 104.1, 268, "b"], ["dot", 208, 208, "n"], ["t", 140, 215, "4 cm", "b", 28]], "crop": [74, 74, 268, 268]}],
+    ["Draw a bar with 2 equal parts. Each part is 1 radius.", [{"k": "own", "marks": [["line", 208, 208, 311.9, 148, "r"], ["line", 208, 208, 104.1, 268, "b"]], "h": 165, "crop": [74, 74, 268, 268]}, {"k": "bar", "rows": [{"top": "diameter: ?", "parts": [[4, "4 cm", "o"], [4, "4 cm", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["So multiply the radius by 2. Write the diameter.", [{"k": "own", "marks": [["line", 208, 208, 311.9, 148, "r"], ["line", 208, 208, 104.1, 268, "b"]], "h": 165, "crop": [74, 74, 268, 268]}, {"k": "eq", "rows": ["2 × 4 cm = ? cm"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
+   ]
+  },
+  "fill": ["8"]
+ },
+ "youdo-1": {
+  "goal": "We find: the radius when the diameter is 12 m.",
+  "steps": [
+   "The center cuts the diameter into 2 equal radii.",
+   "1 radius is half of the diameter.",
+   "So 12 ÷ 2 = 6. The radius is 6 m."
+  ],
+  "why": "Half of 12 m is 6 m, and 6 + 6 = 12.",
+  "say": [
+   "A radius is half the diameter.",
+   "Half of 12 is 6.",
+   "The radius is 6 meters."
+  ],
+  "answer": "The radius is 6 m.",
+  "pic": {
+   "fp": "9uxoop",
+   "make": [
+    ["Cut a paper strip 12 cm long. 1 cm shows 1 meter. It is the diameter.", {"k": "rule", "hi": 13, "unit": "cm", "obj": [0, 12, "12 m"]}],
+    ["Fold the strip in half. Open it. The 2 parts are equal.", {"k": "bar", "rows": [{"top": "12 m", "parts": [[6, "?", "o"], [6, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}],
+    ["Lay the strip across a paper circle 12 cm wide. The fold sits on the center.", {"k": "own", "marks": [["fill", 0, 0, 416, 416, "w"], ["path", "M328.0,208.0 L327.3,195.5 L325.4,183.1 L322.1,170.9 L317.6,159.2 L311.9,148.0 L305.1,137.5 L297.2,127.7 L288.3,118.8 L278.5,110.9 L268.0,104.1 L256.8,98.4 L245.1,93.9 L232.9,90.6 L220.5,88.7 L208.0,88.0 L195.5,88.7 L183.1,90.6 L170.9,93.9 L159.2,98.4 L148.0,104.1 L137.5,110.9 L127.7,118.8 L118.8,127.7 L110.9,137.5 L104.1,148.0 L98.4,159.2 L93.9,170.9 L90.6,183.1 L88.7,195.5 L88.0,208.0 L88.7,220.5 L90.6,232.9 L93.9,245.1 L98.4,256.8 L104.1,268.0 L110.9,278.5 L118.8,288.3 L127.7,297.2 L137.5,305.1 L148.0,311.9 L159.2,317.6 L170.9,322.1 L183.1,325.4 L195.5,327.3 L208.0,328.0 L220.5,327.3 L232.9,325.4 L245.1,322.1 L256.8,317.6 L268.0,311.9 L278.5,305.1 L288.3,297.2 L297.2,288.3 L305.1,278.5 L311.9,268.0 L317.6,256.8 L322.1,245.1 L325.4,232.9 L327.3,220.5 Z", "n"], ["line", 104.1, 148, 208, 208, "o"], ["line", 208, 208, 311.9, 268, "b"], ["dot", 208, 208, "n"]], "crop": [74, 74, 268, 268]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from edge to edge through the center. It is the diameter, 12 m.", {"k": "own", "marks": [["line", 104.1, 148, 311.9, 268, "r"]], "crop": [74, 74, 268, 268]}],
+    ["The center cuts the diameter into 2 equal lines. Each one is a radius.", {"k": "own", "marks": [["line", 104.1, 148, 208, 208, "r"], ["line", 208, 208, 311.9, 268, "b"], ["dot", 208, 208, "n"], ["t", 185, 152, "radius", "r", 24], ["t", 285, 212, "radius", "b", 24]], "crop": [74, 74, 268, 268]}],
+    ["Draw a bar for 12 m. Cut it into 2 equal parts.", [{"k": "own", "marks": [["line", 104.1, 148, 208, 208, "r"], ["line", 208, 208, 311.9, 268, "b"]], "h": 165, "crop": [74, 74, 268, 268]}, {"k": "bar", "rows": [{"top": "diameter 12 m", "parts": [[6, "?", "o"], [6, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["So find half of 12 m. Write the radius.", [{"k": "own", "marks": [], "h": 165, "crop": [74, 74, 268, 268]}, {"k": "eq", "rows": ["12 m ÷ 2 = ? m"]}]]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "youdo-2": {
+  "goal": "We find: the circle that shows a diameter.",
+  "steps": [
+   "A diameter goes from edge to edge through the center.",
+   "A: the green line misses the center dot. No.",
+   "B: the green line goes through the center dot. Yes.",
+   "C: the green line misses the center dot. No.",
+   "So circle B."
+  ],
+  "why": "Only the line in B goes through the center dot.",
+  "say": [
+   "A diameter goes edge to edge",
+   "through the center.",
+   "I circle B."
+  ],
+  "answer": "B shows a diameter.",
+  "pic": {
+   "fp": "1wlxar0",
+   "make": [
+    ["Fold a paper circle in half 2 times. Open it. The folds cross at the center. Put a dot there.", {"k": "own", "marks": [["fill", 0, 0, 740, 284, "w"], ["path", "M488.0,142.0 L487.4,129.7 L485.4,117.5 L482.2,105.5 L477.8,94.0 L472.2,83.0 L465.5,72.6 L457.7,63.0 L449.0,54.3 L439.4,46.5 L429.0,39.8 L418.0,34.2 L406.5,29.8 L394.5,26.6 L382.3,24.6 L370.0,24.0 L357.7,24.6 L345.5,26.6 L333.5,29.8 L322.0,34.2 L311.0,39.8 L300.6,46.5 L291.0,54.3 L282.3,63.0 L274.5,72.6 L267.8,83.0 L262.2,94.0 L257.8,105.5 L254.6,117.5 L252.6,129.7 L252.0,142.0 L252.6,154.3 L254.6,166.5 L257.8,178.5 L262.2,190.0 L267.8,201.0 L274.5,211.4 L282.3,221.0 L291.0,229.7 L300.6,237.5 L311.0,244.2 L322.0,249.8 L333.5,254.2 L345.5,257.4 L357.7,259.4 L370.0,260.0 L382.3,259.4 L394.5,257.4 L406.5,254.2 L418.0,249.8 L429.0,244.2 L439.4,237.5 L449.0,229.7 L457.7,221.0 L465.5,211.4 L472.2,201.0 L477.8,190.0 L482.2,178.5 L485.4,166.5 L487.4,154.3 Z", "n"], ["line", 370, 24, 370, 260, "n"], ["line", 252, 142, 488, 142, "n"], ["dot", 370, 142, "n"]]}],
+    ["Lay a green straw from edge to edge, over the dot. This is a diameter.", {"k": "own", "marks": [["fill", 0, 0, 740, 284, "w"], ["path", "M488.0,142.0 L487.4,129.7 L485.4,117.5 L482.2,105.5 L477.8,94.0 L472.2,83.0 L465.5,72.6 L457.7,63.0 L449.0,54.3 L439.4,46.5 L429.0,39.8 L418.0,34.2 L406.5,29.8 L394.5,26.6 L382.3,24.6 L370.0,24.0 L357.7,24.6 L345.5,26.6 L333.5,29.8 L322.0,34.2 L311.0,39.8 L300.6,46.5 L291.0,54.3 L282.3,63.0 L274.5,72.6 L267.8,83.0 L262.2,94.0 L257.8,105.5 L254.6,117.5 L252.6,129.7 L252.0,142.0 L252.6,154.3 L254.6,166.5 L257.8,178.5 L262.2,190.0 L267.8,201.0 L274.5,211.4 L282.3,221.0 L291.0,229.7 L300.6,237.5 L311.0,244.2 L322.0,249.8 L333.5,254.2 L345.5,257.4 L357.7,259.4 L370.0,260.0 L382.3,259.4 L394.5,257.4 L406.5,254.2 L418.0,249.8 L429.0,244.2 L439.4,237.5 L449.0,229.7 L457.7,221.0 L465.5,211.4 L472.2,201.0 L477.8,190.0 L482.2,178.5 L485.4,166.5 L487.4,154.3 Z", "n"], ["line", 265, 88, 475, 196, "g"], ["dot", 370, 142, "n"]]}],
+    ["Move the straw down. It still goes from edge to edge, but it misses the dot. It is not a diameter.", {"k": "own", "marks": [["fill", 0, 0, 740, 284, "w"], ["path", "M488.0,142.0 L487.4,129.7 L485.4,117.5 L482.2,105.5 L477.8,94.0 L472.2,83.0 L465.5,72.6 L457.7,63.0 L449.0,54.3 L439.4,46.5 L429.0,39.8 L418.0,34.2 L406.5,29.8 L394.5,26.6 L382.3,24.6 L370.0,24.0 L357.7,24.6 L345.5,26.6 L333.5,29.8 L322.0,34.2 L311.0,39.8 L300.6,46.5 L291.0,54.3 L282.3,63.0 L274.5,72.6 L267.8,83.0 L262.2,94.0 L257.8,105.5 L254.6,117.5 L252.6,129.7 L252.0,142.0 L252.6,154.3 L254.6,166.5 L257.8,178.5 L262.2,190.0 L267.8,201.0 L274.5,211.4 L282.3,221.0 L291.0,229.7 L300.6,237.5 L311.0,244.2 L322.0,249.8 L333.5,254.2 L345.5,257.4 L357.7,259.4 L370.0,260.0 L382.3,259.4 L394.5,257.4 L406.5,254.2 L418.0,249.8 L429.0,244.2 L439.4,237.5 L449.0,229.7 L457.7,221.0 L465.5,211.4 L472.2,201.0 L477.8,190.0 L482.2,178.5 L485.4,166.5 L487.4,154.3 Z", "n"], ["line", 268, 200, 472, 200, "g"], ["dot", 370, 142, "n"]]}]
+   ],
+   "see": [
+    ["Find the center dot in each circle. A diameter goes through this dot.", {"k": "own", "marks": [["ring", 92, 92, 36, 36], ["ring", 352, 92, 36, 36], ["ring", 612, 92, 36, 36]]}],
+    ["Look at A. Put a ruler on the green line. Does the ruler cover the dot?", {"k": "own", "marks": [["ring", 92, 92, 36, 36]]}],
+    ["Look at B. Put a ruler on the green line. Does the ruler cover the dot?", {"k": "own", "marks": [["ring", 352, 92, 36, 36]]}],
+    ["Look at C. Put a ruler on the green line. Does the ruler cover the dot?", {"k": "own", "marks": [["ring", 612, 92, 36, 36]]}],
+    ["So circle the letter where the green line goes through the dot.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the missing radius or diameter in each row of the table.",
+  "steps": [
+   "Radius to diameter: × 2. Diameter to radius: ÷ 2.",
+   "Radius 3.5 km: 3.5 × 2 = 7 km.",
+   "Diameter 9 mm: 9 ÷ 2 = 4.5 mm.",
+   "Diameter 12.6 cm: 12.6 ÷ 2 = 6.3 cm.",
+   "Radius 4 cm: 4 × 2 = 8 cm.",
+   "So the answers are 7 km, 4.5 mm, 6.3 cm, 8 cm."
+  ],
+  "why": "A diameter is 2 radii, so we double each radius and halve each diameter.",
+  "say": [
+   "Radius to diameter: × 2.",
+   "Diameter to radius: ÷ 2.",
+   "7 km, 4.5 mm,",
+   "6.3 cm, 8 cm."
+  ],
+  "answer": "The missing lengths are 7 km, 4.5 mm, 6.3 cm and 8 cm.",
+  "note": "Card text shows only 'Complete the table'; the given values (radius 3.5 km, diameter 9 mm, diameter 12.6 cm, radius 4 cm) are taken from the guide.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Lay 2 equal strips on a paper circle. They meet at the center. 2 radii make 1 diameter.", {"k": "own", "marks": [["fill", 0, 0, 322, 318, "w"], ["path", "M286.0,159.0 L285.3,145.9 L283.3,133.0 L279.9,120.4 L275.2,108.2 L269.3,96.5 L262.1,85.5 L253.9,75.4 L244.6,66.1 L234.5,57.9 L223.5,50.7 L211.8,44.8 L199.6,40.1 L187.0,36.7 L174.1,34.7 L161.0,34.0 L147.9,34.7 L135.0,36.7 L122.4,40.1 L110.2,44.8 L98.5,50.7 L87.5,57.9 L77.4,66.1 L68.1,75.4 L59.9,85.5 L52.7,96.5 L46.8,108.2 L42.1,120.4 L38.7,133.0 L36.7,145.9 L36.0,159.0 L36.7,172.1 L38.7,185.0 L42.1,197.6 L46.8,209.8 L52.7,221.5 L59.9,232.5 L68.1,242.6 L77.4,251.9 L87.5,260.1 L98.5,267.3 L110.2,273.2 L122.4,277.9 L135.0,281.3 L147.9,283.3 L161.0,284.0 L174.1,283.3 L187.0,281.3 L199.6,277.9 L211.8,273.2 L223.5,267.3 L234.5,260.1 L244.6,251.9 L253.9,242.6 L262.1,232.5 L269.3,221.5 L275.2,209.8 L279.9,197.6 L283.3,185.0 L285.3,172.1 Z", "n"], ["line", 161, 159, 269, 96, "o"], ["line", 161, 159, 53, 222, "b"], ["dot", 161, 159, "n"]]}],
+    ["Radius 4 cm: cut 2 strips of 4 cm. Lay them end to end. Measure both together.", {"k": "bar", "rows": [{"top": "?", "parts": [[4, "4 cm", "o"], [4, "4 cm", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}],
+    ["Diameter 12.6 cm: cut a strip of 12.6 cm. Fold it in half. Measure 1 part.", {"k": "bar", "rows": [{"top": "12.6 cm", "parts": [[6.3, "?", "o"], [6.3, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Each row is 1 circle. 1 diameter is 2 radii, end to end.", {"k": "own", "marks": []}],
+    ["The radius is 3.5 km. The diameter is 2 of these, end to end. Multiply by 2.", [{"k": "own", "marks": [], "crop": [0, 63, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter: ?", "parts": [[3.5, "3.5 km", "o"], [3.5, "3.5 km", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["The diameter is 9 mm. Cut it into 2 equal parts. Each part is a radius. Divide by 2.", [{"k": "own", "marks": [], "crop": [0, 125, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter 9 mm", "parts": [[4.5, "?", "o"], [4.5, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["The diameter is 12.6 cm. Cut it into 2 equal parts. Each part is a radius. Divide by 2.", [{"k": "own", "marks": [], "crop": [0, 187, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter 12.6 cm", "parts": [[6.3, "?", "o"], [6.3, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
+    ["So work out the last row the same way. Is 4 cm the radius or the diameter? Fill the 4 boxes.", [{"k": "own", "marks": [], "crop": [0, 249, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter: ?", "parts": [[4.0, "4 cm", "o"], [4.0, "4 cm", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]]
+   ]
+  },
+  "fill": ["8 cm"],
+  "box": ["7 km", "4.5 mm", "6.3 cm", "8 cm"]
+ },
+ "youdo-4": {
+  "goal": "We find: the diameter of a circle with a radius of 15 cm.",
+  "steps": [
+   "The diameter is 2 radii: 2 × radius.",
+   "a) 7.5 cm is half of the radius. No.",
+   "b) 15 cm is only 1 radius. No.",
+   "d) 45 cm is 3 radii. No.",
+   "So 2 × 15 = 30. Circle c) 30 cm."
+  ],
+  "why": "A diameter goes all the way across the circle. It is 2 radii long.",
+  "say": [
+   "A diameter is 2 radii.",
+   "I multiply 15 by 2."
+  ],
+  "answer": "The diameter is c) 30 cm.",
+  "pic": {
+   "fp": "syrnew",
+   "make": [
+    ["Cut a paper strip 15 cm long. It is 1 radius.", {"k": "rule", "hi": 16, "obj": [0, 15, "1 radius"]}],
+    ["Put the strip on a paper circle, from the center to the edge.", {"k": "shape", "shapes": [{"p": [[15.0, 0.0], [14.943, 1.308], [14.772, 2.604], [14.4885, 3.8819999999999997], [14.0955, 5.130000000000001], [13.5945, 6.3389999999999995], [12.99, 7.5], [12.288, 8.604], [11.49, 9.642000000000001], [10.606499999999999, 10.606499999999999], [9.642000000000001, 11.49], [8.604, 12.288], [7.5, 12.99], [6.3389999999999995, 13.5945], [5.130000000000001, 14.0955], [3.8819999999999997, 14.4885], [2.604, 14.772], [1.308, 14.943], [0.0, 15.0], [-1.308, 14.943], [-2.604, 14.772], [-3.8819999999999997, 14.4885], [-5.130000000000001, 14.0955], [-6.3389999999999995, 13.5945], [-7.5, 12.99], [-8.604, 12.288], [-9.642000000000001, 11.49], [-10.606499999999999, 10.606499999999999], [-11.49, 9.642000000000001], [-12.288, 8.604], [-12.99, 7.5], [-13.5945, 6.3389999999999995], [-14.0955, 5.130000000000001], [-14.4885, 3.8819999999999997], [-14.772, 2.604], [-14.943, 1.308], [-15.0, 0.0], [-14.943, -1.308], [-14.772, -2.604], [-14.4885, -3.8819999999999997], [-14.0955, -5.130000000000001], [-13.5945, -6.3389999999999995], [-12.99, -7.5], [-12.288, -8.604], [-11.49, -9.642000000000001], [-10.606499999999999, -10.606499999999999], [-9.642000000000001, -11.49], [-8.604, -12.288], [-7.5, -12.99], [-6.3389999999999995, -13.5945], [-5.130000000000001, -14.0955], [-3.8819999999999997, -14.4885], [-2.604, -14.772], [-1.308, -14.943], [-0.0, -15.0], [1.308, -14.943], [2.604, -14.772], [3.8819999999999997, -14.4885], [5.130000000000001, -14.0955], [6.3389999999999995, -13.5945], [7.5, -12.99], [8.604, -12.288], [9.642000000000001, -11.49], [10.606499999999999, -10.606499999999999], [11.49, -9.642000000000001], [12.288, -8.604], [12.99, -7.5], [13.5945, -6.3389999999999995], [14.0955, -5.130000000000001], [14.4885, -3.8819999999999997], [14.772, -2.604], [14.943, -1.308]], "c": "y", "cut": [[0, 0, 0, 15, "15 cm"]]}]}],
+    ["Cut a 2nd strip, also 15 cm. Put it straight on from the first. How long are both strips?", {"k": "shape", "shapes": [{"p": [[15.0, 0.0], [14.943, 1.308], [14.772, 2.604], [14.4885, 3.8819999999999997], [14.0955, 5.130000000000001], [13.5945, 6.3389999999999995], [12.99, 7.5], [12.288, 8.604], [11.49, 9.642000000000001], [10.606499999999999, 10.606499999999999], [9.642000000000001, 11.49], [8.604, 12.288], [7.5, 12.99], [6.3389999999999995, 13.5945], [5.130000000000001, 14.0955], [3.8819999999999997, 14.4885], [2.604, 14.772], [1.308, 14.943], [0.0, 15.0], [-1.308, 14.943], [-2.604, 14.772], [-3.8819999999999997, 14.4885], [-5.130000000000001, 14.0955], [-6.3389999999999995, 13.5945], [-7.5, 12.99], [-8.604, 12.288], [-9.642000000000001, 11.49], [-10.606499999999999, 10.606499999999999], [-11.49, 9.642000000000001], [-12.288, 8.604], [-12.99, 7.5], [-13.5945, 6.3389999999999995], [-14.0955, 5.130000000000001], [-14.4885, 3.8819999999999997], [-14.772, 2.604], [-14.943, 1.308], [-15.0, 0.0], [-14.943, -1.308], [-14.772, -2.604], [-14.4885, -3.8819999999999997], [-14.0955, -5.130000000000001], [-13.5945, -6.3389999999999995], [-12.99, -7.5], [-12.288, -8.604], [-11.49, -9.642000000000001], [-10.606499999999999, -10.606499999999999], [-9.642000000000001, -11.49], [-8.604, -12.288], [-7.5, -12.99], [-6.3389999999999995, -13.5945], [-5.130000000000001, -14.0955], [-3.8819999999999997, -14.4885], [-2.604, -14.772], [-1.308, -14.943], [-0.0, -15.0], [1.308, -14.943], [2.604, -14.772], [3.8819999999999997, -14.4885], [5.130000000000001, -14.0955], [6.3389999999999995, -13.5945], [7.5, -12.99], [8.604, -12.288], [9.642000000000001, -11.49], [10.606499999999999, -10.606499999999999], [11.49, -9.642000000000001], [12.288, -8.604], [12.99, -7.5], [13.5945, -6.3389999999999995], [14.0955, -5.130000000000001], [14.4885, -3.8819999999999997], [14.772, -2.604], [14.943, -1.308]], "c": "y", "cut": [[0, 0, 0, 15, "15 cm"], [0, 0, 0, -15, "15 cm"]]}]}]
+   ],
+   "see": [
+    ["Draw the circle. The radius goes from the center to the edge: 15 cm.", {"k": "shape", "shapes": [{"p": [[15.0, 0.0], [14.943, 1.308], [14.772, 2.604], [14.4885, 3.8819999999999997], [14.0955, 5.130000000000001], [13.5945, 6.3389999999999995], [12.99, 7.5], [12.288, 8.604], [11.49, 9.642000000000001], [10.606499999999999, 10.606499999999999], [9.642000000000001, 11.49], [8.604, 12.288], [7.5, 12.99], [6.3389999999999995, 13.5945], [5.130000000000001, 14.0955], [3.8819999999999997, 14.4885], [2.604, 14.772], [1.308, 14.943], [0.0, 15.0], [-1.308, 14.943], [-2.604, 14.772], [-3.8819999999999997, 14.4885], [-5.130000000000001, 14.0955], [-6.3389999999999995, 13.5945], [-7.5, 12.99], [-8.604, 12.288], [-9.642000000000001, 11.49], [-10.606499999999999, 10.606499999999999], [-11.49, 9.642000000000001], [-12.288, 8.604], [-12.99, 7.5], [-13.5945, 6.3389999999999995], [-14.0955, 5.130000000000001], [-14.4885, 3.8819999999999997], [-14.772, 2.604], [-14.943, 1.308], [-15.0, 0.0], [-14.943, -1.308], [-14.772, -2.604], [-14.4885, -3.8819999999999997], [-14.0955, -5.130000000000001], [-13.5945, -6.3389999999999995], [-12.99, -7.5], [-12.288, -8.604], [-11.49, -9.642000000000001], [-10.606499999999999, -10.606499999999999], [-9.642000000000001, -11.49], [-8.604, -12.288], [-7.5, -12.99], [-6.3389999999999995, -13.5945], [-5.130000000000001, -14.0955], [-3.8819999999999997, -14.4885], [-2.604, -14.772], [-1.308, -14.943], [-0.0, -15.0], [1.308, -14.943], [2.604, -14.772], [3.8819999999999997, -14.4885], [5.130000000000001, -14.0955], [6.3389999999999995, -13.5945], [7.5, -12.99], [8.604, -12.288], [9.642000000000001, -11.49], [10.606499999999999, -10.606499999999999], [11.49, -9.642000000000001], [12.288, -8.604], [12.99, -7.5], [13.5945, -6.3389999999999995], [14.0955, -5.130000000000001], [14.4885, -3.8819999999999997], [14.772, -2.604], [14.943, -1.308]], "c": "y", "cut": [[0, 0, 0, 15, "15 cm"]]}]}],
+    ["The diameter goes all the way across. Draw a 2nd radius straight on from the first.", {"k": "shape", "shapes": [{"p": [[15.0, 0.0], [14.943, 1.308], [14.772, 2.604], [14.4885, 3.8819999999999997], [14.0955, 5.130000000000001], [13.5945, 6.3389999999999995], [12.99, 7.5], [12.288, 8.604], [11.49, 9.642000000000001], [10.606499999999999, 10.606499999999999], [9.642000000000001, 11.49], [8.604, 12.288], [7.5, 12.99], [6.3389999999999995, 13.5945], [5.130000000000001, 14.0955], [3.8819999999999997, 14.4885], [2.604, 14.772], [1.308, 14.943], [0.0, 15.0], [-1.308, 14.943], [-2.604, 14.772], [-3.8819999999999997, 14.4885], [-5.130000000000001, 14.0955], [-6.3389999999999995, 13.5945], [-7.5, 12.99], [-8.604, 12.288], [-9.642000000000001, 11.49], [-10.606499999999999, 10.606499999999999], [-11.49, 9.642000000000001], [-12.288, 8.604], [-12.99, 7.5], [-13.5945, 6.3389999999999995], [-14.0955, 5.130000000000001], [-14.4885, 3.8819999999999997], [-14.772, 2.604], [-14.943, 1.308], [-15.0, 0.0], [-14.943, -1.308], [-14.772, -2.604], [-14.4885, -3.8819999999999997], [-14.0955, -5.130000000000001], [-13.5945, -6.3389999999999995], [-12.99, -7.5], [-12.288, -8.604], [-11.49, -9.642000000000001], [-10.606499999999999, -10.606499999999999], [-9.642000000000001, -11.49], [-8.604, -12.288], [-7.5, -12.99], [-6.3389999999999995, -13.5945], [-5.130000000000001, -14.0955], [-3.8819999999999997, -14.4885], [-2.604, -14.772], [-1.308, -14.943], [-0.0, -15.0], [1.308, -14.943], [2.604, -14.772], [3.8819999999999997, -14.4885], [5.130000000000001, -14.0955], [6.3389999999999995, -13.5945], [7.5, -12.99], [8.604, -12.288], [9.642000000000001, -11.49], [10.606499999999999, -10.606499999999999], [11.49, -9.642000000000001], [12.288, -8.604], [12.99, -7.5], [13.5945, -6.3389999999999995], [14.0955, -5.130000000000001], [14.4885, -3.8819999999999997], [14.772, -2.604], [14.943, -1.308]], "c": "y", "cut": [[0, 0, 0, 15, "15 cm"], [0, 0, 0, -15, "15 cm"]]}]}],
+    ["Draw the 2 radii as a bar. The diameter is longer than 1 radius.", {"k": "bar", "rows": [{"lab": "radius", "parts": [[15, "15 cm", "o"]]}, {"lab": "diameter", "parts": [[15, "15 cm", "o"], [15, "15 cm", "g"]]}]}],
+    ["So find 2 × 15. Circle the answer that matches.", [{"k": "bar", "rows": [{"lab": "diameter", "top": "?", "parts": [[15, "15 cm", "o"], [15, "15 cm", "g"]]}]}, {"k": "cards", "items": [["7.5 cm", "a)"], ["15 cm", "b)"], ["30 cm", "c)"], ["45 cm", "d)"]]}]]
+   ]
+  },
+  "fill": ["30"]
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence True or False?",
+  "steps": [
+   "1: A diameter is 2 radii end to end. True.",
+   "2: A line that misses the center is not a diameter. False.",
+   "3: A radius goes from the center to the edge. True.",
+   "So circle True for 1, False for 2, True for 3."
+  ],
+  "why": "A diameter must go through the center, so only sentence 2 is false.",
+  "say": [
+   "A diameter must go",
+   "through the center.",
+   "True, False, True."
+  ],
+  "answer": "Sentence 1 is True, sentence 2 is False, sentence 3 is True."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Dana right that the diameter is always longer than the radius?",
+  "steps": [
+   "A diameter is 2 radii, end to end.",
+   "Diameter = 2 × radius, in every circle.",
+   "2 radii are always longer than 1 radius.",
+   "So Dana is right. Circle Yes."
+  ],
+  "why": "Every diameter is made of 2 radii, so it is 2 times as long as the radius.",
+  "say": [
+   "A diameter is 2 radii.",
+   "Diameter = 2 × radius.",
+   "Dana is right."
+  ],
+  "answer": "Yes, Dana is right: the diameter is 2 radii, so it is 2 times as long as the radius."
+ },
+ "youdo-7": {
+  "goal": "We find: the radius and the diameter of the big circle.",
+  "steps": [
+   "The big radius is the small radius and the gap: 5 cm and 2 cm.",
+   "The big diameter is 2 big radii.",
+   "So 5 + 2 = 7 and 2 × 7 = 14. Radius 7 cm, diameter 14 cm."
+  ],
+  "why": "5 cm reaches the small circle. 2 cm more reaches the big circle.",
+  "say": [
+   "The big radius is 5 plus 2.",
+   "That is 7 centimeters.",
+   "2 times 7 is 14."
+  ],
+  "answer": "The big circle has a radius of 7 cm and a diameter of 14 cm.",
+  "pic": {
+   "fp": "ywclry",
+   "make": [
+    ["Cut a paper strip 5 cm long and a strip 2 cm long.", {"k": "bar", "rows": [{"lab": "", "parts": [[5, "5 cm", "o"]]}, {"lab": "", "parts": [[2, "2 cm", "b"]]}]}],
+    ["Lay them end to end. This goes from the center to the big circle.", {"k": "bar", "rows": [{"top": "big radius", "parts": [[5, "5 cm", "o"], [2, "2 cm", "b"]]}]}],
+    ["Make the same again. Lay both end to end. This goes across the big circle.", {"k": "bar", "rows": [{"top": "big diameter", "parts": [[2, "2 cm", "b"], [5, "5 cm", "o"], [5, "5 cm", "o"], [2, "2 cm", "b"]], "under": [[0, 1, "big radius"], [2, 3, "big radius"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 circles. The 5 cm line goes from the center to the small circle.", {"k": "own", "marks": [["line", 166, 166, 56, 166, "r"], ["dot", 166, 166, "n"]]}],
+    ["Draw a 5 cm line to the right too. It meets the 2 cm line. Now you are at the big circle.", {"k": "own", "marks": [["line", 166, 166, 276, 166, "r"], ["line", 276, 166, 320, 166, "b"], ["dot", 166, 166, "n"], ["t", 221, 148, "5 cm", "r", 22]]}],
+    ["Draw a bar. 5 cm and 2 cm together are the big radius.", [{"k": "own", "marks": [["line", 166, 166, 276, 166, "r"], ["line", 276, 166, 320, 166, "b"]], "h": 165}, {"k": "bar", "rows": [{"top": "big radius: ?", "parts": [[5, "5 cm", "o"], [2, "2 cm", "b"]]}]}]],
+    ["The big diameter goes from edge to edge. It is 2 big radii.", [{"k": "own", "marks": [["line", 12, 166, 320, 166, "b"], ["dot", 166, 166, "n"]], "h": 165}, {"k": "bar", "rows": [{"top": "big diameter: ?", "parts": [[7, "?", "o"], [7, "?", "b"]], "under": [[0, 0, "big radius"], [1, 1, "big radius"]]}]}]],
+    ["So add to find the big radius. Multiply it by 2. Write both.", [{"k": "own", "marks": [["line", 166, 166, 276, 166, "r"], ["line", 276, 166, 320, 166, "b"]], "h": 165}, {"k": "eq", "rows": ["5 + 2 = ?", "2 × ? = ?"]}]]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 1 fifth of 40.",
+  "steps": [
+   "Draw a bar for 40 in 5 equal parts.",
+   "1 fifth is 1 part. Find 40 ÷ 5 = 8.",
+   "So 1 fifth of 40 = 8."
+  ],
+  "why": "5 equal parts of 8 make 40.",
+  "say": [
+   "1 fifth is 1 part.",
+   "40 ÷ 5 = 8.",
+   "1 fifth of 40 is 8."
+  ],
+  "answer": "1 fifth of 40 = 8."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 12 = ?",
+  "steps": [
+   "Count in 12s, 8 times: 12, 24, 36, 48, 60, 72, 84, 96.",
+   "That is 8 jumps.",
+   "So 8 × 12 = 96."
+  ],
+  "why": "8 jumps of 12 land on 96.",
+  "say": [
+   "Count in 12s, 8 times.",
+   "8 × 12 = 96."
+  ],
+  "answer": "8 × 12 = 96."
+ },
+ "warm-3": {
+  "goal": "We find: 3.47 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 3.47 is between 3.4 and 3.5.",
+   "Mark halfway: 3.45.",
+   "3.47 is after halfway.",
+   "3.47 is nearer 3.5 than 3.4.",
+   "So 3.47 rounds to 3.5."
+  ],
+  "why": "3.47 is after halfway, 3.45, so it is nearer 3.5.",
+  "say": [
+   "3.47 is between 3.4 and 3.5.",
+   "It is after halfway.",
+   "3.47 rounds to 3.5."
+  ],
+  "answer": "3.47 rounds to 3.5."
+ },
+ "pre-1": {
+  "goal": "We find: 74 ÷ 2.",
+  "steps": [
+   "Tens: 7 ÷ 2 = 3 r 1. Exchange 1 ten for 10 ones.",
+   "Ones: 14 ÷ 2 = 7.",
+   "So 74 ÷ 2 = 37."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "74 ÷ 2 = 37.",
+  "pic": {
+   "fp": "376282",
+   "see": [
+    ["Make 74 with counters: 7 tens and 4 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 7, "O": 4}]}],
+    ["Share 6 tens: 3 tens in each half. 1 ten is left. Exchange it for 10 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 14}], "add": {"O": 10}}],
+    ["So share the 14 ones into 2 halves. Write how much is in 1 half.", {"k": "bar", "rows": [{"top": "74", "parts": [[37, "3 tens and ? ones", "o"], [37, "3 tens and ? ones", "g"]], "under": [[0, 0, "?"]]}]}]
+   ]
+  },
+  "fill": ["7", "7", "37"]
+ },
+ "pre-0": {
+  "goal": "We find: 154 × 2.",
+  "steps": [
+   "Write 154 with 2 under the ones.",
+   "Ones: 4 × 2 = 8. Write 8.",
+   "Tens: 5 × 2 = 10. Write 0, exchange 1 hundred.",
+   "Hundreds: 1 × 2 = 2. Add 1: 3.",
+   "So 154 × 2 = 308."
+  ],
+  "why": "Each place is multiplied by 2, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "154 × 2 = 308."
+ },
+ "pre-2": {
+  "goal": "We find: how far Eman ran.",
+  "steps": [
+   "Draw a bar for Ali: 5 km.",
+   "Draw 2 bars the same size for Eman.",
+   "2 bars of 5 is 2 × 5.",
+   "So 2 × 5 = 10. Eman ran 10 km."
+  ],
+  "why": "2 times as far means 2 equal bars of 5 km.",
+  "say": [
+   "2 times as far is 2 bars.",
+   "2 × 5 = 10.",
+   "Eman ran 10 km."
+  ],
+  "answer": "2 × 5 = 10. Eman ran 10 km.",
+  "keep": [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[5, "5 km", "r"]]}, {"lab": "Eman", "parts": [[10, "", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[5, "5 km", "r"]]}, {"lab": "Eman", "n": [2, 5, "5", "b"], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[5, "5 km", "r"]]}, {"lab": "Eman", "n": [2, 5, "5", "b"], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["2 × 5 = ?"]}], [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[5, "5 km", "r"]]}, {"lab": "Eman", "n": [2, 5, "5", "b"], "under": [[0, 1, "10 km"]]}]}, {"k": "eq", "rows": ["2 × 5 = 10"]}]]
+ },
+ "warm-1": {
+  "goal": "We find: the next number after 0.25, 0.5, 0.75.",
+  "steps": [
+   "Look at 0.25 and 0.5. Find the jump from 0.25 to 0.5.",
+   "Make the same jump from 0.75.",
+   "So 0.75 + 0.25 = 1."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Make the same jump.",
+   "The next number is 1."
+  ],
+  "answer": "1",
+  "keep": [-1, -1, {"k": "gk", "p": [["trk", ["0.25", "0.5", "0.75", "1"], {"j": ["+0.25", "+0.25", "+0.25"], "now": [3]}], ["eq", "0.75 + 0.25 = {b:1}", 38]]}]
+ }
+}

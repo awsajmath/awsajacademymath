@@ -68,7 +68,7 @@ L = dict(
         dict(prompt="Is it a double? Circle yes or no.", svg=domino(3, 4),
              work=choices(["yes", "no"]), a="No. 3 and 4 are not the same.",
              notes="3 dots and 4 dots: not the same. Not a double."),
-        dict(prompt="Tiny says double 4 is 44. Circle True or False.", svg=dbl_frame(4),
+        dict(prompt="Badr says double 4 is 44. Circle True or False.", svg=dbl_frame(4),
              work=TF, a="False. Double 4 is 8.",
              notes="Double 4 is 4 + 4: count all the counters, 8."),
         dict(prompt="Draw 3 counters on top. Draw 3 below.", svg=EMPTY,
@@ -123,7 +123,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“Double 4 is 44”:</b> “Double means 4 + 4. Build it on the ten frame.”</li><li><b>Not the same called a double (3 and 4):</b> line up the dots one to one.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, dice and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: same groups, count all, “Double ___ is ___.” Leave the missing-number and Mo problems until doubles to 5 are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 3 is 6, 3 + 3 = 6. Shows: counts 2 equal groups.</li><li>Double ___ is 8: 4. Shows: works back from a double.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 3 is 6, 3 + 3 = 6. Shows: counts 2 equal groups.</li></ul>
 <h4>Show call</h4><p>Show a domino 3 and 3: “Is it a double? How do you know?” (Yes: 3 and 3 are the same. Double 3 is 6.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Double ___ is ___.” “___ + ___ = ___.”</p><h4>Support</h4><p>Counters, ten frames and dice on the tables.</p>""",
@@ -187,12 +187,12 @@ for p, g in zip(L["wedo"], [
         point="Not the same is not a double: 4 is 1 more than 3.", say="“Match the dots. Is one left over?”",
         ell="Frame: “3 and 4 are not the same.”", tier2="Counters on each dot; pair them up: 1 is left.",
         watch="Circling yes. Response: “Count each side. Are they the same?”"),
-    _gd(intro="In this problem Tiny says double 4 is 44.",
+    _gd(intro="In this problem Badr says double 4 is 44.",
         steps=["Count the top row: 4.", "Count the bottom row: 4.", "Count all: 8, not 44.", "Circle False. Say: “Double 4 is 8.”"],
         tools=[TFK(8)],
         point="Double 4 is 4 + 4 = 8: we add the groups, we do not write the digit twice.", say="“Is 44 the same as 4 and 4 more?”",
-        ell="Thumbs down for false. Frame: “Tiny is wrong. Double 4 is 8.”", tier2="Build 4 + 4 on a ten frame.",
-        watch="Agreeing with Tiny. Response: “Count the counters. Is it 44?”"),
+        ell="Thumbs down for false. Frame: “Badr is wrong. Double 4 is 8.”", tier2="Build 4 + 4 on a ten frame.",
+        watch="Agreeing with Badr. Response: “Count the counters. Is it 44?”"),
     _gd(intro="In this problem we draw double 3.",
         steps=["Draw 3 counters on the top row.", "Draw 3 on the bottom row.", "Count all: 6.", "Write 6."],
         tools=[TFK(6)],
@@ -438,7 +438,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): Double 2 is 4. (2 + 2 = 4)', tool={'k': 'fingers', 'n': 4}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it a double?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 3 and 4 are not the same.', tool={'k': 'dotcards', 'n': 7, 'layout': 'domino', 'parts': [3, 4]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Double 4 is 8.', tool={'k': 'tenframe', 'count': 8}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Badr right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Double 4 is 8.', tool={'k': 'tenframe', 'count': 8}),
         dict(mode='build', prompt='Use counters on the ten frame to show 3 below.', correct_when='Builds it: Double 3 is 6.', tool={'k': 'tenframe', 'count': 6}),
     ],
     "youdo": [

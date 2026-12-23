@@ -1,0 +1,469 @@
+{
+ "exit-0": {
+  "goal": "We find: all the rectangles, rhombuses and squares.",
+  "steps": [
+   "Check each shape: 4 right angles? 4 equal sides?",
+   "A: 4 right angles and 4 equal sides. A square. Yes.",
+   "C: 4 equal sides, no right angles. A rhombus. Yes.",
+   "The other shapes: not 4 right angles, not 4 equal sides. No.",
+   "So circle A and C."
+  ],
+  "why": "A is a square and C is a rhombus; no other shape has 4 right angles or 4 equal sides.",
+  "say": [
+   "I check for right angles",
+   "and equal sides.",
+   "I circle A and C."
+  ],
+  "answer": "I circle A and C.",
+  "note": "The answer key is empty. The answer (A and C) is taken from the guide, which does not say what the other shapes are, so the steps test them together.",
+  "keep": [-1, -1, -1, -1, -1]
+ },
+ "exit-1": {
+  "goal": "We decide: the name of a shape with 4 equal sides and no right angles.",
+  "steps": [
+   "A square has 4 right angles. Not this one.",
+   "A rectangle has 4 right angles. Not this one.",
+   "A rhombus: 4 equal sides, no right angles. Yes.",
+   "So circle b) rhombus."
+  ],
+  "why": "It has 4 equal sides but no right angles, so it is a rhombus, not a square.",
+  "say": [
+   "4 equal sides,",
+   "no right angles.",
+   "I circle b, rhombus."
+  ],
+  "answer": "The shape is a rhombus.",
+  "note": "The answer key is empty. The answer (b, rhombus) is taken from the guide.",
+  "pic": {
+   "fp": "16o4x61",
+   "first": true,
+   "see": []
+  },
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", "c) rectangle"], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", ["c) rectangle", "dim"]], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", ["c) rectangle", "dim"]], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], ["b) rhombus", "now"], ["c) rectangle", "dim"]], {"per": 4}]]}]]
+ },
+ "ido-0": {
+  "goal": "We decide: is each shape a quadrilateral?",
+  "steps": [
+   "A quadrilateral is closed, with 4 straight sides.",
+   "A: closed, 4 straight sides. Yes.",
+   "B: not a closed shape with 4 straight sides. No.",
+   "C: the top side is curved. No.",
+   "So A is Yes, B is No and C is No."
+  ],
+  "why": "Only A is closed with 4 straight sides; B does not have them and C has a curved side.",
+  "say": [
+   "A quadrilateral is closed.",
+   "It has 4 straight sides.",
+   "A is Yes.",
+   "B and C are No."
+  ],
+  "answer": "A is a quadrilateral; B and C are not.",
+  "note": "The guide does not say what is wrong with B; the step says it is not a closed shape with 4 straight sides."
+ },
+ "ido-1": {
+  "goal": "We decide: the name of the shape.",
+  "steps": [
+   "Test each angle with a paper corner: 4 right angles.",
+   "Compare the sides: 2 long, 2 short. Not all equal.",
+   "4 right angles, sides not all equal: a rectangle.",
+   "So circle rectangle."
+  ],
+  "why": "It has 4 right angles but its sides are not all equal, so it is a rectangle, not a square.",
+  "say": [
+   "4 right angles,",
+   "sides not all equal.",
+   "It is a rectangle."
+  ],
+  "answer": "The shape is a rectangle."
+ },
+ "ido-2": {
+  "goal": "We decide: the name of the shape.",
+  "steps": [
+   "Look at the ticks: all 4 sides are equal.",
+   "Test the angles with a paper corner: no right angles.",
+   "4 equal sides, no right angles: a rhombus.",
+   "So circle rhombus."
+  ],
+  "why": "It has 4 equal sides but no right angles, so it is a rhombus, not a square.",
+  "say": [
+   "4 equal sides,",
+   "no right angles.",
+   "It is a rhombus."
+  ],
+  "answer": "The shape is a rhombus."
+ },
+ "pre-1": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "A right angle is a square corner.",
+   "Fit a paper corner at each vertex of the rectangle.",
+   "It fits at all 4 vertices.",
+   "So a rectangle has 4 right angles."
+  ],
+  "why": "All 4 angles of a rectangle are square corners.",
+  "say": [
+   "A right angle",
+   "is a square corner.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "A rectangle has 4 right angles."
+ },
+ "wedo-0": {
+  "goal": "We find: all the quadrilaterals.",
+  "steps": [
+   "Count the straight sides of each shape.",
+   "A: 4 straight sides. A turned square still counts. Yes.",
+   "B: 4 straight sides. Yes.",
+   "D and F: 4 straight sides each. Yes.",
+   "C and E: not 4 straight sides. No.",
+   "So circle A, B, D and F."
+  ],
+  "why": "A, B, D and F each have 4 straight sides; C and E do not.",
+  "say": [
+   "A quadrilateral has",
+   "4 straight sides.",
+   "I circle A, B, D and F."
+  ],
+  "answer": "The quadrilaterals are A, B, D and F.",
+  "note": "The guide does not say what C and E are, so the steps test them together."
+ },
+ "wedo-1": {
+  "goal": "We decide: the name of the shape.",
+  "steps": [
+   "The arrows show parallel sides. Parallel sides never meet.",
+   "Only 1 pair of sides has arrows.",
+   "A parallelogram needs 2 pairs of parallel sides. Not this one.",
+   "1 pair of parallel sides: a trapezoid.",
+   "So circle trapezoid."
+  ],
+  "why": "It has exactly 1 pair of parallel sides, so it is a trapezoid.",
+  "say": [
+   "Parallel sides never meet.",
+   "1 pair of parallel sides.",
+   "It is a trapezoid."
+  ],
+  "answer": "The shape is a trapezoid."
+ },
+ "wedo-2": {
+  "goal": "We decide: is a square a rectangle?",
+  "steps": [
+   "A rectangle has 4 sides and 4 right angles.",
+   "A square has 4 sides and 4 right angles too.",
+   "So circle True. A square is a special rectangle."
+  ],
+  "why": "A square has everything a rectangle needs: 4 sides and 4 right angles.",
+  "say": [
+   "A rectangle has 4 right angles.",
+   "A square does too.",
+   "A square is a special rectangle."
+  ],
+  "answer": "True: a square is a special rectangle."
+ },
+ "wedo-3": {
+  "goal": "We find: 2 attributes of this shape.",
+  "steps": [
+   "Put a finger on one side. Count each side once: 4.",
+   "Test each angle with a paper corner.",
+   "All 4 angles fit: 4 right angles.",
+   "So it has 4 sides. It has 4 right angles."
+  ],
+  "why": "It has 4 straight sides, and all 4 angles are square corners.",
+  "say": [
+   "An attribute is",
+   "something true about the shape.",
+   "It has 4 sides.",
+   "It has 4 right angles."
+  ],
+  "answer": "It has 4 sides and 4 right angles."
+ },
+ "youdo-0": {
+  "goal": "We decide: the best name for the shape.",
+  "steps": [
+   "Look at the ticks: all 4 sides are equal.",
+   "Test the angles with a paper corner: 4 right angles.",
+   "4 equal sides and 4 right angles: a square.",
+   "So circle square."
+  ],
+  "why": "It has 4 equal sides and 4 right angles, so square is the best name.",
+  "say": [
+   "4 equal sides",
+   "and 4 right angles.",
+   "It is a square."
+  ],
+  "answer": "The best name is square."
+ },
+ "youdo-1": {
+  "goal": "We decide: the name of the shape.",
+  "steps": [
+   "Find the arrows: 2 pairs of parallel sides.",
+   "A trapezoid has only 1 pair. Not this one.",
+   "Compare the sides: not all 4 are equal. Not a rhombus.",
+   "So circle parallelogram."
+  ],
+  "why": "It has 2 pairs of parallel sides but not 4 equal sides, so it is a parallelogram.",
+  "say": [
+   "2 pairs of parallel sides,",
+   "no right angles.",
+   "It is a parallelogram."
+  ],
+  "answer": "The shape is a parallelogram."
+ },
+ "youdo-2": {
+  "goal": "We find: how many right angles the shape has.",
+  "steps": [
+   "Test each corner with a paper corner.",
+   "Top left: it fits. Bottom left: it fits.",
+   "Top right: too wide. Bottom right: too narrow.",
+   "So the shape has 2 right angles."
+  ],
+  "why": "A right angle is a square corner. Only the corners on the left are square.",
+  "say": [
+   "A right angle",
+   "is a square corner.",
+   "It has 2 right angles."
+  ],
+  "answer": "The shape has 2 right angles.",
+  "pic": {
+   "fp": "1tezjz5",
+   "make": [
+    ["Fold a paper corner. It is a right angle.", {"k": "shape", "shapes": [{"p": [[0, 3], [4, 3], [4, 0], [0, 0]], "right": [3], "t": "paper corner"}]}],
+    ["Put the paper corner in the top left corner of the shape. Does it fit?", {"k": "own", "marks": [["path", "M26 26 L60 26 L60 60 L26 60 Z", "g"], ["t", 84, 76, "?", "r", 20]], "crop": [-10, 4, 250, 152]}],
+    ["Try the top right corner. Does it fit, or is this angle too wide?", {"k": "own", "marks": [["path", "M146 26 L112 26 L112 60 L146 60 Z", "g"], ["t", 92, 76, "?", "r", 20]], "crop": [-10, 4, 250, 152]}],
+    ["Test the 2 bottom corners too. Put a counter on each corner that fits.", {"k": "own", "marks": [["path", "M26 134 L60 134 L60 100 L26 100 Z", "g"], ["path", "M206 134 L172 134 L172 100 L206 100 Z", "g"], ["t", 116, 100, "?", "r", 20]], "crop": [-10, 4, 250, 152]}]
+   ],
+   "see": [
+    ["Look at the shape. It has 4 corners.", {"k": "own", "marks": [["dot", 26, 26, "p"], ["dot", 146, 26, "p"], ["dot", 206, 134, "p"], ["dot", 26, 134, "p"]], "crop": [-10, 4, 250, 152]}],
+    ["Some corners have a small square mark. The mark means: right angle.", {"k": "own", "marks": [["ring", 21, 21, 27, 27]], "crop": [-10, 4, 250, 152]}],
+    ["Look at the top right corner. Is there a square mark?", {"k": "own", "marks": [["path", "M124.0 26.0 A22 22 0 0 0 156.7 45.2", "p"], ["t", 120, 62, "?", "r", 20]], "crop": [-10, 4, 250, 152]}],
+    ["There is no mark. This angle is wider than a right angle.", {"k": "own", "marks": [["path", "M124.0 26.0 A22 22 0 0 0 156.7 45.2", "p"], ["t", 112, 62, "wide", "p", 26]], "crop": [-10, 4, 250, 152]}],
+    ["Now look at the 2 bottom corners. Do they have a square mark?", {"k": "own", "marks": [["ring", 15, 108, 40, 38], ["ring", 176, 108, 46, 38]], "crop": [-10, 4, 250, 152]}],
+    ["So count the corners with a square mark. Write the number.", {"k": "own", "crop": [-10, 4, 250, 152]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: all the rectangles, rhombuses and squares.",
+  "steps": [
+   "Check each shape: 4 right angles? 4 equal sides?",
+   "A and F: 4 right angles. Rectangles. Yes.",
+   "C: 4 equal sides, no right angles. A rhombus. Yes.",
+   "E: a turned square. Yes.",
+   "B and D: not 4 right angles, not 4 equal sides. No.",
+   "So circle A, C, E and F."
+  ],
+  "why": "A and F are rectangles, C is a rhombus and E is a turned square; B and D are none of these.",
+  "say": [
+   "I check for right angles",
+   "and equal sides.",
+   "I circle A, C, E and F."
+  ],
+  "answer": "I circle A, C, E and F.",
+  "note": "The guide does not say what B and D are (one is a kite), so the steps test them together."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 attributes of this shape.",
+  "steps": [
+   "Put a finger on one side. Count each side once: 4.",
+   "Lay a ruler on the top and the bottom. They never meet.",
+   "The 2 slanted sides are not parallel.",
+   "So it has 4 sides. It has 1 pair of parallel sides."
+  ],
+  "why": "Only the top and bottom sides are parallel, so there is 1 pair.",
+  "say": [
+   "A trapezoid has",
+   "1 pair of parallel sides.",
+   "It has 4 sides."
+  ],
+  "answer": "It has 4 sides and 1 pair of parallel sides."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Luay right?",
+  "steps": [
+   "Check the sides: all 4 are equal.",
+   "Test the angles with a paper corner: no right angles.",
+   "A square needs 4 right angles. Luay is not right.",
+   "So circle False. It is a rhombus. It has no right angles."
+  ],
+  "why": "It has 4 equal sides but no right angles, so it is a rhombus, not a square.",
+  "say": [
+   "A square needs 4 right angles.",
+   "This shape has none.",
+   "Luay is not right.",
+   "It is a rhombus."
+  ],
+  "answer": "False: it is a rhombus, because it has no right angles.",
+  "note": "The guide's class echo says \"Luay is [False]\"; the say lines use \"Luay is not right.\""
+ },
+ "youdo-6": {
+  "goal": "We find: 2 quadrilaterals, and 2 shapes that are not quadrilaterals.",
+  "steps": [
+   "Use a ruler. Join 4 dots: a square. It has 4 sides.",
+   "Join 4 other dots: a kite. It has 4 sides too.",
+   "Join 3 dots: a triangle. It has 3 sides.",
+   "Join 5 dots: a pentagon. It has 5 sides.",
+   "So 1: a square and a kite. 2: a triangle and a pentagon."
+  ],
+  "why": "A quadrilateral has 4 straight sides. A triangle and a pentagon do not.",
+  "say": [
+   "A quadrilateral has",
+   "4 straight sides.",
+   "A triangle has 3.",
+   "A pentagon has 5."
+  ],
+  "answer": "For example, a square and a kite are quadrilaterals; a triangle and a pentagon are not.",
+  "note": "Many answers are possible. Accept any 2 different shapes with 4 straight sides, and any 2 closed shapes with straight sides that do not have 4 sides.",
+  "pic": {
+   "fp": "7h87r5",
+   "make": [
+    ["Take 4 straws of the same length. Close them to make a shape with 4 sides.", {"k": "shape", "shapes": [{"p": [[0, 3], [3, 3], [3, 0], [0, 0]], "t": "4 straws"}]}],
+    ["Push it to one side. It looks different. Does it still have 4 sides?", {"k": "shape", "shapes": [{"p": [[0, 3], [3, 3], [3, 0], [0, 0]], "t": "4 straws"}, {"p": [[1.5, 2.6], [4.5, 2.6], [3, 0], [0, 0]], "t": "? straws"}]}],
+    ["Take 1 straw away. Close the shape again. How many sides does it have now?", {"k": "shape", "shapes": [{"p": [[1.5, 2.6], [3, 0], [0, 0]], "t": "? straws"}]}],
+    ["Take more than 4 straws. What shape can you make?", {"k": "own", "marks": [["path", "M51 153 L51 85 L85 51 L119 85", "g"], ["dot", 51, 153, "g"], ["dot", 51, 85, "g"], ["dot", 85, 51, "g"], ["dot", 119, 85, "g"], ["t", 136, 136, "?", "r", 18]]}]
+   ],
+   "see": [
+    ["Look at the dot paper. We join dots with straight lines.", {"k": "own"}],
+    ["A quadrilateral has 4 straight sides. Start shape 1. Add the last 2 sides.", {"k": "own", "marks": [["path", "M17.0 119.0 L17.0 51.0 L85.0 51.0", "r"], ["dot", 17, 119, "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["t", 68.0, 102.0, "?", "r", 18]]}],
+    ["Start shape 2. Make it different: long sides and short sides.", {"k": "own", "marks": [["path", "M17.0 119.0 L17.0 51.0 L85.0 51.0", "r"], ["dot", 17, 119, "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["t", 68.0, 102.0, "?", "r", 18], ["path", "M187.0 51.0 L153.0 85.0 L187.0 153.0", "g"], ["dot", 187, 51, "g"], ["dot", 153, 85, "g"], ["dot", 187, 153, "g"], ["t", 204.0, 102.0, "?", "r", 18]]}],
+    ["Now shapes that are not quadrilaterals. Shape 3: choose 3 sides, or more than 4.", {"k": "own", "marks": [["path", "M17.0 119.0 L17.0 51.0 L85.0 51.0", "r"], ["dot", 17, 119, "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["path", "M187.0 51.0 L153.0 85.0 L187.0 153.0", "g"], ["dot", 187, 51, "g"], ["dot", 153, 85, "g"], ["dot", 187, 153, "g"], ["path", "M221.0 153.0 L289.0 153.0", "p"], ["dot", 221, 153, "p"], ["dot", 289, 153, "p"], ["t", 255, 132.6, "?", "r", 18]]}],
+    ["Shape 4: choose a different number of sides, but not 4.", {"k": "own", "marks": [["path", "M17.0 119.0 L17.0 51.0 L85.0 51.0", "r"], ["dot", 17, 119, "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["path", "M187.0 51.0 L153.0 85.0 L187.0 153.0", "g"], ["dot", 187, 51, "g"], ["dot", 153, 85, "g"], ["dot", 187, 153, "g"], ["path", "M221.0 153.0 L289.0 153.0", "p"], ["dot", 221, 153, "p"], ["dot", 289, 153, "p"], ["t", 255, 132.6, "?", "r", 18], ["path", "M255.0 85.0 L255.0 17.0 L323.0 17.0", "o"], ["dot", 255, 85, "o"], ["dot", 255, 17, "o"], ["dot", 323, 17, "o"], ["t", 302.6, 64.6, "?", "r", 18]]}],
+    ["So close your 4 shapes. Count the sides of each shape to check.", {"k": "own", "marks": [["path", "M17.0 119.0 L17.0 51.0 L85.0 51.0", "r"], ["dot", 17, 119, "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["path", "M187.0 51.0 L153.0 85.0 L187.0 153.0", "g"], ["dot", 187, 51, "g"], ["dot", 153, 85, "g"], ["dot", 187, 153, "g"], ["path", "M221.0 153.0 L289.0 153.0", "p"], ["dot", 221, 153, "p"], ["dot", 289, 153, "p"], ["path", "M255.0 85.0 L255.0 17.0 L323.0 17.0", "o"], ["dot", 255, 85, "o"], ["dot", 255, 17, "o"], ["dot", 323, 17, "o"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M17 51 L85 51 L85 119 L17 119 Z", "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["dot", 85, 119, "r"], ["dot", 17, 119, "r"]], "crop": [0, 0, 374, 204]},
+    {"k": "own", "marks": [["path", "M17 51 L85 51 L85 119 L17 119 Z", "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["dot", 85, 119, "r"], ["dot", 17, 119, "r"], ["path", "M187 51 L153 85 L187 153 L221 85 Z", "g"], ["dot", 187, 51, "g"], ["dot", 153, 85, "g"], ["dot", 187, 153, "g"], ["dot", 221, 85, "g"]], "crop": [0, 0, 374, 204]},
+    {"k": "own", "marks": [["path", "M17 51 L85 51 L85 119 L17 119 Z", "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["dot", 85, 119, "r"], ["dot", 17, 119, "r"], ["path", "M187 51 L153 85 L187 153 L221 85 Z", "g"], ["dot", 187, 51, "g"], ["dot", 153, 85, "g"], ["dot", 187, 153, "g"], ["dot", 221, 85, "g"], ["path", "M221 153 L289 153 L255 119 Z", "p"], ["dot", 221, 153, "p"], ["dot", 289, 153, "p"], ["dot", 255, 119, "p"]], "crop": [0, 0, 374, 204]},
+    {"k": "own", "marks": [["path", "M17 51 L85 51 L85 119 L17 119 Z", "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["dot", 85, 119, "r"], ["dot", 17, 119, "r"], ["path", "M187 51 L153 85 L187 153 L221 85 Z", "g"], ["dot", 187, 51, "g"], ["dot", 153, 85, "g"], ["dot", 187, 153, "g"], ["dot", 221, 85, "g"], ["path", "M221 153 L289 153 L255 119 Z", "p"], ["dot", 221, 153, "p"], ["dot", 289, 153, "p"], ["dot", 255, 119, "p"], ["path", "M255 85 L255 17 L323 17 L357 51 L323 85 Z", "o"], ["dot", 255, 85, "o"], ["dot", 255, 17, "o"], ["dot", 323, 17, "o"], ["dot", 357, 51, "o"], ["dot", 323, 85, "o"]], "crop": [0, 0, 374, 204]},
+    {"k": "own", "marks": [["path", "M17 51 L85 51 L85 119 L17 119 Z", "r"], ["dot", 17, 51, "r"], ["dot", 85, 51, "r"], ["dot", 85, 119, "r"], ["dot", 17, 119, "r"], ["path", "M187 51 L153 85 L187 153 L221 85 Z", "g"], ["dot", 187, 51, "g"], ["dot", 153, 85, "g"], ["dot", 187, 153, "g"], ["dot", 221, 85, "g"], ["path", "M221 153 L289 153 L255 119 Z", "p"], ["dot", 221, 153, "p"], ["dot", 289, 153, "p"], ["dot", 255, 119, "p"], ["path", "M255 85 L255 17 L323 17 L357 51 L323 85 Z", "o"], ["dot", 255, 85, "o"], ["dot", 255, 17, "o"], ["dot", 323, 17, "o"], ["dot", 357, 51, "o"], ["dot", 323, 85, "o"], ["t", 56, 138, "1. square", "r", 22], ["t", 184, 174, "1. kite", "g", 22], ["t", 276, 174, "2. triangle", "p", 22], ["t", 310, 104, "2. pentagon", "o", 22]], "crop": [0, 0, 374, 204]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: the name of a shape with 4 sides, 4 right angles and sides not all equal.",
+  "steps": [
+   "4 right angles: a square or a rectangle.",
+   "A rhombus does not need right angles. Cross it out.",
+   "A square has all sides equal. Cross it out.",
+   "So circle b) rectangle."
+  ],
+  "why": "It has 4 right angles but its sides are not all equal, so it is a rectangle.",
+  "say": [
+   "4 right angles,",
+   "sides not all equal.",
+   "I circle b, rectangle."
+  ],
+  "answer": "The shape is a rectangle."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 4 = ?",
+  "steps": [
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 jumps of 4 land on 36.",
+  "say": [
+   "Count in 4s, 9 times.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of a square. 4 × 5 cm = ?",
+  "steps": [
+   "A square has 4 equal sides of 5 cm.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "So 4 × 5 cm = 20 cm."
+  ],
+  "why": "4 sides of 5 cm make 20 cm.",
+  "say": [
+   "4 equal sides.",
+   "4 × 5 cm = 20 cm."
+  ],
+  "answer": "4 × 5 cm = 20 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 4,385 rounded to the nearest 100.",
+  "steps": [
+   "4,385 is between 4,300 and 4,400.",
+   "Mark halfway: 4,350.",
+   "4,385 is after halfway.",
+   "4,385 is nearer 4,400 than 4,300.",
+   "So 4,385 rounds to 4,400."
+  ],
+  "why": "4,385 is after halfway, 4,350, so it is nearer 4,400.",
+  "say": [
+   "4,385 is between 4,300 and 4,400.",
+   "It is after halfway.",
+   "4,385 rounds to 4,400."
+  ],
+  "answer": "4,385 rounds to 4,400."
+ },
+ "warm-1": {
+  "goal": "We find: 1,000 dh − 650 dh = ?",
+  "steps": [
+   "Count up from 650 dh to 1,000 dh.",
+   "Jump from 650 dh to 700 dh: 50 dh.",
+   "Jump from 700 dh to 1,000 dh: 300 dh.",
+   "So 50 dh + 300 dh = 350 dh. 1,000 dh − 650 dh = 350 dh."
+  ],
+  "why": "We count up to friendly numbers. The jumps make the difference.",
+  "say": [
+   "Jump to 700 dh.",
+   "Then jump to 1,000 dh.",
+   "350 dh."
+  ],
+  "answer": "350 dh",
+  "keep": [{"k": "open", "stops": ["650 dh", "1,000 dh"], "jumps": []}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"]]}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"], [0, 2, "350 dh", "b"]]}]
+ },
+ "pre-0": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Start at one side. Put a dot on it.",
+   "Touch each side one time. Stop at the start.",
+   "So count 1, 2, 3, 4, 5. The shape has 5 sides."
+  ],
+  "why": "A side is one straight edge. We count each edge one time.",
+  "say": [
+   "I touch each side once.",
+   "I count 5 sides."
+  ],
+  "answer": "The shape has 5 sides.",
+  "pic": {
+   "fp": "ru4ues",
+   "see": [
+    ["Look at the shape. The red line is one side.", {"k": "own", "marks": [["line", 92, 26, 158, 74, "r"]], "crop": [0, 8, 184, 162]}],
+    ["Put a dot on this side. Say 1.", {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26]], "crop": [0, 8, 184, 162]}],
+    ["Go round. Put one dot on each side. Count on.", {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26], ["dot", 146.0, 113.0, "r"], ["t", 121.3, 105.0, "2", "r", 26], ["dot", 92.0, 152.0, "r"], ["t", 92.0, 126.0, "3", "r", 26], ["t", 62.7, 105.0, "?", "r", 17]], "crop": [0, 8, 184, 162]}],
+    ["So keep going to the start. Write how many sides.", {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26], ["dot", 146.0, 113.0, "r"], ["t", 121.3, 105.0, "2", "r", 26], ["dot", 92.0, 152.0, "r"], ["t", 92.0, 126.0, "3", "r", 26], ["t", 62.7, 105.0, "?", "r", 17]], "crop": [0, 8, 184, 162]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26]], "crop": [0, 8, 184, 162]},
+    {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26], ["dot", 146.0, 113.0, "r"], ["t", 121.3, 105.0, "2", "r", 26], ["dot", 92.0, 152.0, "r"], ["t", 92.0, 126.0, "3", "r", 26], ["t", 62.7, 105.0, "?", "r", 17]], "crop": [0, 8, 184, 162]},
+    {"k": "own", "marks": [["dot", 125, 50, "r"], ["dot", 146, 113, "r"], ["dot", 92, 152, "r"], ["dot", 38, 113, "r"], ["dot", 59, 50, "r"], ["t", 109.8, 71.1, "1", "r", 26], ["t", 121.3, 105, "2", "r", 26], ["t", 92, 126, "3", "r", 26], ["t", 62.7, 105, "4", "r", 26], ["t", 74.2, 71.1, "5", "b", 26]], "crop": [0, 8, 184, 162]}
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Count the sides: 1, 2, 3.",
+   "All 3 sides are straight.",
+   "So the shape is a triangle."
+  ],
+  "why": "A shape with 3 straight sides is always a triangle.",
+  "say": [
+   "It has 3 straight sides.",
+   "It is a triangle."
+  ],
+  "answer": "The shape is a triangle.",
+  "pic": {
+   "fp": "5593pn",
+   "see": [
+    ["Look at the shape. The red line is one side.", {"k": "own", "marks": [["line", 92, 26, 158, 136, "r"]], "crop": [0, 8, 184, 146]}],
+    ["Go round. Put a dot on each side. How many sides?", {"k": "own", "marks": [["dot", 125.0, 81.0, "r"], ["t", 104.0, 92.7, "1", "r", 26], ["t", 92.0, 112.0, "?", "r", 17]], "crop": [0, 8, 184, 146]}],
+    ["1, 2, 3. It has 3 sides. All the sides are straight.", {"k": "own", "marks": [["dot", 125.0, 81.0, "r"], ["t", 104.0, 92.7, "1", "r", 26], ["dot", 92.0, 136.0, "r"], ["t", 92.0, 112.0, "2", "r", 26], ["dot", 59.0, 81.0, "r"], ["t", 80.0, 92.7, "3", "r", 26]], "crop": [0, 8, 184, 146]}],
+    ["So find the name for 3 sides. Write the name.", [{"k": "own", "marks": [["dot", 125.0, 81.0, "r"], ["t", 104.0, 92.7, "1", "r", 26], ["dot", 92.0, 136.0, "r"], ["t", 92.0, 112.0, "2", "r", 26], ["dot", 59.0, 81.0, "r"], ["t", 80.0, 92.7, "3", "r", 26]], "crop": [0, 8, 184, 146], "h": 190}, {"k": "cards", "items": ["triangle", "square", "pentagon"]}]]
+   ]
+  }
+ }
+}

@@ -1,0 +1,563 @@
+{
+ "youdo-6": {
+  "goal": "We find: x, the 2 equal angles of the kite.",
+  "steps": [
+   "The 4 angles of a quadrilateral make 360°.",
+   "Add the 2 known angles: 104 + 68 = 172.",
+   "Find what is left: 360 − 172 = 188.",
+   "The 2 angles x are equal. They share 188.",
+   "So x = 188 ÷ 2 = 94°."
+  ],
+  "why": "Check: 104 + 68 + 94 + 94 = 360.",
+  "say": [
+   "The 2 angles x are equal.",
+   "360 minus 172 is 188.",
+   "188 shared by 2 is 94."
+  ],
+  "answer": "x = 94°.",
+  "pic": {
+   "fp": "pxydkm",
+   "make": [
+    ["Cut out the paper kite. Fold it from the top corner to the bottom corner.", {"k": "own", "marks": [["line", 144.1, 22, 149.1, 70, "r"], ["line", 154.3, 120, 167.8, 250, "r"], ["line", 172.9, 300, 178.0, 348.7, "r"]]}],
+    ["The 2 corners marked x land on each other. They match.", {"k": "own", "marks": [["line", 144.1, 22, 149.1, 70, "r"], ["line", 154.3, 120, 167.8, 250, "r"], ["line", 172.9, 300, 178.0, 348.7, "r"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]]}],
+    ["Tear off the corners. Put 104° and 68° round a dot. The rest of the turn is left.", {"k": "angle", "parts": [[104, "104°", "o"], [68, "68°", "p"], [188, "?", "w"]], "turn": 360}],
+    ["Put the 2 equal corners x in the gap. They share it.", {"k": "angle", "parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "turn": 360}]
+   ],
+   "see": [
+    ["Look at the kite. We know 104° and 68°. The 2 angles x are equal.", {"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]]}],
+    ["Draw a bar for the 4 angles: 360°. The parts are 104°, 68°, x and x.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)"}]}]],
+    ["Put the 2 known angles together: 104 + 68 = ?", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "?°"]]}]}]],
+    ["Put the 2 known angles together: 104 + 68 = 172.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"]]}]}]],
+    ["Take 172 away: 360 − 172 = ?", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"], [2, 3, "?°"]]}]}]],
+    ["Take 172 away: 360 − 172 = 188. This is left for the 2 angles x.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"], [2, 3, "188°"]]}]}]],
+    ["So share 188 into 2 equal parts. Write x.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x = ?", "g"], [94, "x = ?", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"], [2, 3, "188 ÷ 2"]]}]}]]
+   ]
+  },
+  "fill": ["94°", "94°"]
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 8 = ?",
+  "steps": [
+   "Count in 8s, 12 times: 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96.",
+   "That is 12 jumps.",
+   "So 12 × 8 = 96."
+  ],
+  "why": "12 jumps of 8 land on 96.",
+  "say": [
+   "Count in 8s, 12 times.",
+   "12 × 8 = 96."
+  ],
+  "answer": "12 × 8 = 96."
+ },
+ "exit-0": {
+  "goal": "We find: angle a in the quadrilateral.",
+  "steps": [
+   "156°, 64°, 43° and a are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 156° + 64° + 43° = 263°.",
+   "Take 263° from 360°.",
+   "So 360° − 263° = 97°. a = 97°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "156° + 64° + 43° = 263°.",
+   "360° − 263° = 97°."
+  ],
+  "answer": "a = 97°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 430, 312, 122, 58], ["ring", 590, 328, 100, 58], ["ring", 82, 172, 102, 58], ["ring", 470, 54, 60, 56]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[360, "360°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[156, "156°", "b"], [64, "64°", "g"], [43, "43°", "p"], [97, "a", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["156° + 64° + 43° = 263°"]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[263, "263°", "b"], [97, "a", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["360° − 263° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 420, 122, "97°", "b", 44]]}, {"k": "bar", "rows": [{"parts": [[263, "263°", "b"], [97, "97°", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["360° − 263° = 97°"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "90°, 90°, 130° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 90° + 130° = 310°.",
+   "Take 310° from 360°.",
+   "So 360° − 310° = 50°. x = 50°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "90° + 90° + 130° = 310°.",
+   "360° − 310° = 50°."
+  ],
+  "answer": "x = 50°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 27, 301, 76, 46], ["ring", 189, 301, 76, 46], ["ring", 33, 240, 94, 44], ["ring", 222, 62, 46, 46]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[360, "360°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[90, "90°", "b"], [90, "90°", "g"], [130, "130°", "p"], [50, "x", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["90° + 90° + 130° = 310°"]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[310, "310°", "b"], [50, "x", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["360° − 310° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 200, 130, "50°", "b", 32]]}, {"k": "bar", "rows": [{"parts": [[310, "310°", "b"], [50, "50°", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["360° − 310° = 50°"]}]]
+ },
+ "ido-2": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "90°, 90°, 105° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 90° + 105° = 285°.",
+   "Take 285° from 360°.",
+   "So 360° − 285° = 75°. x = 75°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "90° + 90° + 105° = 285°.",
+   "360° − 285° = 75°."
+  ],
+  "answer": "x = 75°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[90, "90°", "b"], [90, "90°", "g"], [75, "x", "y"], [105, "105°", "p"]]}, {"k": "eq", "rows": ["90° + 90° + x + 105° = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["90° + 90° + 105° = 285°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 285° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 285° = 75°      x = 75°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[90, "90°", "b"], [90, "90°", "g"], [75, "x", "y"], [105, "105°", "p"]]}, {"k": "eq", "rows": ["90° + 90° + x + 105° = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["90° + 90° + 105° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["90° + 90° + 105° = 285°", "360° − 285° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["x = ?"], "size": 36}]]
+ },
+ "pre-1": {
+  "goal": "We find: angle x.",
+  "steps": [
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 70° + 50° = 120°.",
+   "Take 120° from 180°.",
+   "So 180° − 120° = 60°. x = 60°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°. Take away the angles you know.",
+  "say": [
+   "Angles in a triangle make 180°.",
+   "180° − 120° = 60°."
+  ],
+  "answer": "x = 60°."
+ },
+ "wedo-0": {
+  "goal": "We find: angle y in the quadrilateral.",
+  "steps": [
+   "87°, 113°, 91° and y are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 87° + 113° + 91° = 291°.",
+   "Take 291° from 360°.",
+   "So 360° − 291° = 69°. y = 69°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "87° + 113° + 91° = 291°.",
+   "360° − 291° = 69°."
+  ],
+  "answer": "y = 69°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[87, "87°", "b"], [113, "113°", "g"], [91, "91°", "p"], [69, "y", "y"]]}, {"k": "eq", "rows": ["87° + 113° + 91° + y = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["87° + 113° + 91° = 291°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 291° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 291° = 69°      y = 69°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[87, "87°", "b"], [113, "113°", "g"], [91, "91°", "p"], [69, "y", "y"]]}, {"k": "eq", "rows": ["87° + 113° + 91° + y = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["87° + 113° + 91° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["87° + 113° + 91° = 291°", "360° − 291° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["y = ?"], "size": 36}]]
+ },
+ "wedo-1": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "80°, 100°, 100° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 80° + 100° + 100° = 280°.",
+   "Take 280° from 360°.",
+   "So 360° − 280° = 80°. x = 80°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: x is opposite 80°. Opposite angles in a parallelogram are equal.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "80° + 100° + 100° = 280°.",
+   "360° − 280° = 80°."
+  ],
+  "answer": "x = 80°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[80, "80°", "b"], [100, "100°", "g"], [80, "x", "y"], [100, "100°", "p"]]}, {"k": "eq", "rows": ["80° + 100° + x + 100° = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["80° + 100° + 100° = 280°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 280° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 280° = 80°      x = 80°"], "size": 30}]],
+  "seePics": [-1, [{"k": "own", "n": 0}, {"k": "eq", "rows": ["80° + 100° + 100° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["80° + 100° + 100° = 280°", "360° − 280° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["x = ?"], "size": 36}]]
+ },
+ "youdo-0": {
+  "goal": "We find: angle a in the quadrilateral.",
+  "steps": [
+   "90°, 63°, 90° and a are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 63° + 90° = 243°.",
+   "Take 243° from 360°.",
+   "So 360° − 243° = 117°. a = 117°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "90° + 63° + 90° = 243°.",
+   "360° − 243° = 117°."
+  ],
+  "answer": "a = 117°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[90, "90°", "b"], [63, "63°", "g"], [117, "a", "y"], [90, "90°", "p"]]}, {"k": "eq", "rows": ["90° + 63° + a + 90° = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["90° + 63° + 90° = 243°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 243° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 243° = 117°      a = 117°"], "size": 30}]],
+  "seePics": [-1, [{"k": "own", "n": 0}, {"k": "eq", "rows": ["90° + 63° + 90° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["90° + 63° + 90° = 243°", "360° − 243° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
+ },
+ "youdo-1": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "70°, 110°, 80° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 70° + 110° + 80° = 260°.",
+   "Take 260° from 360°.",
+   "So 360° − 260° = 100°. x = 100°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "70° + 110° + 80° = 260°.",
+   "360° − 260° = 100°."
+  ],
+  "answer": "x = 100°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[70, "70°", "b"], [110, "110°", "g"], [80, "80°", "p"], [100, "x", "y"]]}, {"k": "eq", "rows": ["70° + 110° + 80° + x = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["70° + 110° + 80° = 260°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 260° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 260° = 100°      x = 100°"], "size": 30}]],
+  "seePics": [-1, [{"k": "own", "n": 0}, {"k": "eq", "rows": ["70° + 110° + 80° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["70° + 110° + 80° = 260°", "360° − 260° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["x = ?"], "size": 36}]]
+ },
+ "youdo-2": {
+  "goal": "We find: angle b in the quadrilateral.",
+  "steps": [
+   "57°, 123°, 123° and b are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 57° + 123° + 123° = 303°.",
+   "Take 303° from 360°.",
+   "So 360° − 303° = 57°. b = 57°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "57° + 123° + 123° = 303°.",
+   "360° − 303° = 57°."
+  ],
+  "answer": "b = 57°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[57, "57°", "b"], [57, "b", "y"], [123, "123°", "g"], [123, "123°", "p"]]}, {"k": "eq", "rows": ["57° + b + 123° + 123° = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["57° + 123° + 123° = 303°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 303° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 303° = 57°      b = 57°"], "size": 30}]],
+  "seePics": [-1, [{"k": "own", "n": 0}, {"k": "eq", "rows": ["57° + 123° + 123° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["57° + 123° + 123° = 303°", "360° − 303° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["b = ?"], "size": 36}]]
+ },
+ "youdo-3": {
+  "goal": "We find: angle c in the quadrilateral.",
+  "steps": [
+   "45°, 135°, 135° and c are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 45° + 135° + 135° = 315°.",
+   "Take 315° from 360°.",
+   "So 360° − 315° = 45°. c = 45°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: c is opposite 45°. Opposite angles in a parallelogram are equal.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "45° + 135° + 135° = 315°.",
+   "360° − 315° = 45°."
+  ],
+  "answer": "c = 45°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[45, "45°", "b"], [135, "135°", "g"], [45, "c", "y"], [135, "135°", "p"]]}, {"k": "eq", "rows": ["45° + 135° + c + 135° = 360°"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["45° + 135° + 135° = 315°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 315° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["360° − 315° = 45°      c = 45°"], "size": 30}]],
+  "seePics": [-1, [{"k": "own", "n": 0}, {"k": "eq", "rows": ["45° + 135° + 135° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["45° + 135° + 135° = 315°", "360° − 315° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["c = ?"], "size": 36}]]
+ },
+ "youdo-5": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "85°, 95°, 120° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 85° + 95° + 120° = 300°.",
+   "Take 300° from 360°.",
+   "So 360° − 300° = 60°. x = 60°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "85° + 95° + 120° = 300°.",
+   "360° − 300° = 60°."
+  ],
+  "answer": "x = 60°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[85, "85°", "b"], [95, "95°", "g"], [120, "120°", "p"], [60, "x", "y"]]}, {"k": "eq", "rows": ["85° + 95° + 120° + x = 360°"], "size": 30}], [{"k": "shape", "shapes": [{"p": [[0, 0], [140, 0], [147, 70], [14, 162]], "ang": ["85°", "95°", "120°", "x"], "right": []}]}, {"k": "eq", "rows": ["85° + 95° + 120° = 300°"], "size": 34}], [{"k": "shape", "shapes": [{"p": [[0, 0], [140, 0], [147, 70], [14, 162]], "ang": ["85°", "95°", "120°", "x"], "right": []}]}, {"k": "eq", "rows": ["360° − 300° = ?"], "size": 34}], [{"k": "shape", "shapes": [{"p": [[0, 0], [140, 0], [147, 70], [14, 162]], "ang": ["85°", "95°", "120°", "60°"], "right": []}]}, {"k": "eq", "rows": ["360° − 300° = 60°      x = 60°"], "size": 30}]],
+  "seePics": [-1, [{"k": "shape", "shapes": [{"p": [[0, 0], [140, 0], [147, 70], [14, 162]], "ang": ["85°", "95°", "120°", "x"], "right": []}]}, {"k": "eq", "rows": ["85° + 95° + 120° = ?"], "size": 34}], [{"k": "shape", "shapes": [{"p": [[0, 0], [140, 0], [147, 70], [14, 162]], "ang": ["85°", "95°", "120°", "x"], "right": []}]}, {"k": "eq", "rows": ["85° + 95° + 120° = 300°", "360° − 300° = ?"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [140, 0], [147, 70], [14, 162]], "ang": ["85°", "95°", "120°", "x"], "right": []}]}, {"k": "eq", "rows": ["x = ?"], "size": 36}]],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [140, 0], [147, 70], [14, 162]], "ang": ["85°", "95°", "120°", "x"], "right": []}]}, {"k": "angle", "from": 90, "parts": [[85, "85°", "b"], [95, "95°", "g"], [120, "120°", "p"], [60, "x", "y"]]}, [{"k": "angle", "from": 90, "parts": [[85, "85°", "b"], [95, "95°", "g"], [120, "120°", "p"], [60, "x", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}]]
+ },
+ "pre-2": {
+  "goal": "We find: 360 − 285 = .",
+  "steps": [
+   "Write 360 over 285, ones under ones.",
+   "Ones: 0 is less than 5. Exchange 1 ten: 10 − 5 = 5.",
+   "Tens: 6 is now 5. 5 is less than 8.",
+   "Exchange 1 hundred: 15 − 8 = 7.",
+   "Hundreds: 3 is now 2. 2 − 2 = 0.",
+   "So 360 − 285 = 75."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "360 − 285 = 75."
+  ],
+  "answer": "360 − 285 = 75."
+ },
+ "warm-2": {
+  "goal": "We find: the volume of 5 cm × 3 cm × 2 cm.",
+  "steps": [
+   "1 layer: 5 × 3 = 15 cubes.",
+   "There are 2 layers. Multiply by 2: 15 × 2.",
+   "So 15 × 2 = 30. The volume is 30 cm³."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "1 layer, times the layers.",
+   "5 × 3 = 15.",
+   "15 × 2 = 30 cm³."
+  ],
+  "answer": "The volume is 30 cm³."
+ },
+ "pre-0": {
+  "goal": "We find: the sum of the angles in a triangle.",
+  "steps": [
+   "The 3 angles fit together on a straight line.",
+   "A straight line is 2 square corners. Each one is 90°.",
+   "So 90 + 90 = 180. The angles sum to 180°."
+  ],
+  "why": "The 3 angles of any triangle make a straight line.",
+  "say": [
+   "Three angles make a straight line.",
+   "A straight line is 180 degrees."
+  ],
+  "answer": "Angles in a triangle sum to 180°.",
+  "pic": {
+   "fp": "97zkmt",
+   "see": [
+    ["Draw a triangle with 1 wide angle. Color its 3 angles.", {"k": "grid", "x": [0, 10], "y": [0, 4], "noax": true, "polys": [{"p": [[3.5, 0.4], [8.1, 0.4], [2.276, 3.762]], "c": "w"}, {"p": [[3.5, 0.4], [4.45, 0.4], [4.445, 0.501], [4.428, 0.601], [4.402, 0.699], [4.365, 0.793], [4.318, 0.883], [4.262, 0.967], [4.197, 1.045], [4.125, 1.116], [4.045, 1.178], [3.959, 1.232], [3.868, 1.276], [3.772, 1.31], [3.674, 1.334], [3.574, 1.347], [3.472, 1.35], [3.371, 1.341], [3.272, 1.322], [3.175, 1.293]], "c": "o"}, {"p": [[8.1, 0.4], [7.277, 0.875], [7.222, 0.764], [7.182, 0.646], [7.158, 0.524], [7.15, 0.4]], "c": "g"}, {"p": [[2.276, 3.762], [2.601, 2.869], [2.702, 2.913], [2.798, 2.968], [2.887, 3.034], [2.967, 3.11], [3.038, 3.195], [3.099, 3.287]], "c": "p"}]}],
+    ["Tear off the 3 angles. Put them side by side. They make a straight line.", {"k": "grid", "x": [0, 10], "y": [0, 4], "noax": true, "polys": [{"p": [[0.8, 0.9], [9.2, 0.9]], "c": "w"}, {"p": [[5.0, 0.9], [7.7, 0.9], [7.685, 1.187], [7.639, 1.472], [7.563, 1.749], [7.458, 2.017], [7.325, 2.273], [7.166, 2.512], [6.982, 2.734], [6.775, 2.934], [6.549, 3.112], [6.304, 3.264], [6.045, 3.389], [5.774, 3.487], [5.495, 3.554], [5.209, 3.592], [4.921, 3.599], [4.635, 3.575], [4.352, 3.521], [4.077, 3.437]], "c": "o"}, {"p": [[5.0, 0.9], [4.077, 3.437], [3.816, 3.327], [3.569, 3.19], [3.338, 3.028], [3.124, 2.842], [2.932, 2.636]], "c": "g"}, {"p": [[5.0, 0.9], [2.932, 2.636], [2.744, 2.384], [2.587, 2.112], [2.463, 1.823], [2.373, 1.523], [2.318, 1.213], [2.3, 0.9]], "c": "p"}]}],
+    ["So write how many degrees are in a straight line: 2 square corners, 90° and 90°.", [{"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"]]}, {"k": "eq", "rows": ["90 + 90 = ?"]}]]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the angle vertically opposite 40°.",
+  "steps": [
+   "The angle next to 40° is 180 − 40 = 140.",
+   "140° and the opposite angle make a straight line too.",
+   "So 180 − 140 = 40. The opposite angle is 40°."
+  ],
+  "why": "Vertically opposite angles are equal.",
+  "say": [
+   "Opposite angles are across the cross.",
+   "Opposite angles are equal."
+  ],
+  "answer": "The vertically opposite angle is 40°.",
+  "pic": {
+   "fp": "101lfyk",
+   "see": [
+    ["Draw 2 lines that cross. One angle is 40°. Find the angle across from it.", {"k": "angle", "parts": [[40, "40°", "o"], [140, "", "w"], [40, "?", "o"], [140, "", "w"]]}],
+    ["Look at the angle next to 40°. They make a straight line: 180 − 40 = 140.", {"k": "angle", "parts": [[40, "40°", "o"], [140, "140°", "g"], [40, "?", "o"], [140, "", "w"]]}],
+    ["So look at 140° and the ? angle. They make a straight line too. Write the ? angle.", {"k": "angle", "parts": [[40, "", "w"], [140, "140°", "g"], [40, "?", "o"], [140, "", "w"]]}]
+   ]
+  },
+  "fill": ["40°"]
+ },
+ "warm-3": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Share 20 into 4 equal parts: 20 ÷ 4 = 5.",
+   "1/4 of 20 is 5. We want 3 of these parts.",
+   "So 3 × 5 = 15. 3/4 of 20 is 15."
+  ],
+  "why": "4 tells how many equal parts. 3 tells how many parts we take.",
+  "say": [
+   "One fourth of 20 is 5.",
+   "Take 3 of the parts."
+  ],
+  "answer": "3 fourths of 20 is 15.",
+  "pic": {
+   "fp": "1cntd2a",
+   "see": [
+    ["Draw a bar of 20. Cut it into 4 equal parts, because we want fourths.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "", "w"]}]}],
+    ["Share 20 into the 4 parts: 20 ÷ 4 = 5 in each part.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "5", "w"]}]}],
+    ["So shade 3 parts and count them all. Write how many.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "5", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
+   ]
+  },
+  "fill": ["15"]
+ },
+ "wedo-3": {
+  "goal": "We find: the set that can be the angles of a quadrilateral.",
+  "steps": [
+   "a) 90 + 90 + 90 + 80 = 350. No.",
+   "b) 100 + 80 + 100 + 80 = 360. Yes.",
+   "c) 120 + 60 + 90 + 100 = 370. No.",
+   "d) 70 + 70 + 70 + 70 = 280. No.",
+   "So circle b) 100°, 80°, 100°, 80°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°.",
+  "say": [
+   "Add the 4 angles.",
+   "Look for exactly 360."
+  ],
+  "answer": "b) 100°, 80°, 100°, 80° can be the angles of a quadrilateral.",
+  "pic": {
+   "fp": "390x97",
+   "make": [
+    ["Use a protractor. Cut out the paper angles of a). Put the points together. Do they fill a full turn?", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [80, "80°", "y"]], "turn": 360}],
+    ["Now make the angles of b). Do they fill the full turn?", {"k": "angle", "parts": [[100, "100°", "o"], [80, "80°", "g"], [100, "100°", "p"], [80, "80°", "y"]], "turn": 360}],
+    ["Make the angles of c). Is there space, or do they go on top of each other?", {"k": "angle", "parts": [[120, "120°", "o"], [60, "60°", "g"], [90, "90°", "p"], [100, "100°", "y"]], "turn": 360}],
+    ["Make the angles of d). Do they fill the full turn?", {"k": "angle", "parts": [[70, "70°", "o"], [70, "70°", "g"], [70, "70°", "p"], [70, "70°", "y"]], "turn": 360}]
+   ],
+   "see": [
+    ["The 4 angles must fill 360° exactly. Look at a). Does the bar fit?", {"k": "bar", "rows": [{"parts": [[360, "360°", "n"]]}, {"parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [80, "80°", "y"]]}]}],
+    ["Look at b). Does the bar fit now?", {"k": "bar", "rows": [{"parts": [[360, "360°", "n"]]}, {"parts": [[100, "100°", "o"], [80, "80°", "g"], [100, "100°", "p"], [80, "80°", "y"]]}]}],
+    ["Look at c). Is it too long, too short or exact?", {"k": "bar", "rows": [{"parts": [[360, "360°", "n"]]}, {"parts": [[120, "120°", "o"], [60, "60°", "g"], [90, "90°", "p"], [100, "100°", "y"]]}]}],
+    ["Look at d). Is it too long, too short or exact?", {"k": "bar", "rows": [{"parts": [[360, "360°", "n"]]}, {"parts": [[70, "70°", "o"], [70, "70°", "g"], [70, "70°", "p"], [70, "70°", "y"]]}]}],
+    ["So circle the set that adds to exactly 360°.", {"k": "cards", "items": ["a) 90°, 90°, 90°, 80°", "b) 100°, 80°, 100°, 80°", "c) 120°, 60°, 90°, 100°", "d) 70°, 70°, 70°, 70°"], "w": 2}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the sets that can be the angles of a quadrilateral.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Set 1: 90 + 90 + 90 + 90 = 360. Yes.",
+   "Set 2: 100 + 100 + 80 + 80 = 360. Yes.",
+   "Set 3: 120 + 120 + 60 + 90 = 390. No, it is too much.",
+   "Set 4: 150 + 30 + 150 + 30 = 360. Yes.",
+   "So circle sets 1, 2 and 4."
+  ],
+  "why": "The 4 corners of any quadrilateral fill one full turn, 360°.",
+  "say": [
+   "4 angles make 360 degrees.",
+   "I add each set.",
+   "390 is too much."
+  ],
+  "answer": "The sets are 90°, 90°, 90°, 90° and 100°, 100°, 80°, 80° and 150°, 30°, 150°, 30°.",
+  "pic": {
+   "fp": "1700qeo",
+   "make": [
+    ["Cut out any paper quadrilateral. Mark its 4 angles a, b, c and d.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [5, 4], [1, 3]], "ang": ["a", "b", "c", "d"], "c": "y"}]}],
+    ["Tear off the 4 corners. Put them around one point. They fill a full turn: 360°.", {"k": "angle", "parts": [[71.565, "a"], [75.964, "b"], [90.0, "c"], [122.471, "d"]], "turn": 360}],
+    ["Now make set 1 with 4 paper right angles. Put them around one point. Is there a gap?", {"k": "angle", "parts": [[90, "90°"], [90, "90°"], [90, "90°"], [90, "90°"]], "turn": 360}],
+    ["Make set 3. Start with 120°, 120° and 60°. Look at the gap. Does a 90° corner fit in it?", {"k": "angle", "parts": [[120, "120°"], [120, "120°"], [60, "60°"]], "turn": 360}]
+   ],
+   "see": [
+    ["The 4 angles of a quadrilateral make 360°. Draw set 1 under the 360 bar.", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "n"]]}, {"lab": "set 1", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [90, "90°", "b"]]}]}],
+    ["Draw set 2: 100 + 100 + 80 + 80. Does it end at the same place as 360?", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "n"]]}, {"lab": "set 1", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [90, "90°", "b"]]}, {"lab": "set 2", "parts": [[100, "100°", "o"], [100, "100°", "g"], [80, "80°", "p"], [80, "80°", "b"]]}]}],
+    ["Draw set 3: 120 + 120 + 60 + 90. Look at the end of the bar.", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "n"]]}, {"lab": "set 1", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [90, "90°", "b"]]}, {"lab": "set 2", "parts": [[100, "100°", "o"], [100, "100°", "g"], [80, "80°", "p"], [80, "80°", "b"]]}, {"lab": "set 3", "parts": [[120, "120°", "o"], [120, "120°", "g"], [60, "60°", "p"], [90, "90°", "b"]]}]}],
+    ["Draw set 4: 150 + 30 + 150 + 30. Look at the end of the bar.", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "n"]]}, {"lab": "set 1", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [90, "90°", "b"]]}, {"lab": "set 2", "parts": [[100, "100°", "o"], [100, "100°", "g"], [80, "80°", "p"], [80, "80°", "b"]]}, {"lab": "set 3", "parts": [[120, "120°", "o"], [120, "120°", "g"], [60, "60°", "p"], [90, "90°", "b"]]}, {"lab": "set 4", "parts": [[150, "150°", "o"], [30, "30°", "g"], [150, "150°", "p"], [30, "30°", "b"]]}]}],
+    ["So circle every set that is as long as the 360 bar.", "="]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the sum of the angles in the square.",
+  "steps": [
+   "A square has 4 right angles. Each one is 90°.",
+   "2 right angles: 90 + 90 = 180.",
+   "The other 2 right angles make 180 too.",
+   "So 4 × 90° = 180 + 180 = 360°."
+  ],
+  "why": "4 right angles fit round a dot and make a full turn.",
+  "say": [
+   "4 angles of 90 degrees.",
+   "180 plus 180 is 360.",
+   "The sum is 360 degrees."
+  ],
+  "answer": "4 × 90° = 360°.",
+  "pic": {
+   "fp": "1gi808e",
+   "make": [
+    ["Cut out a paper square. Fold it and match the 4 corners. They are all right angles.", {"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]]}],
+    ["Tear off the corners. Put 1 corner on a dot. It is 90°.", {"k": "angle", "parts": [[90, "90°", "o"], [270, "", "w"]], "turn": 360}],
+    ["Put the next corner beside it. How many degrees now? 90 + 90 = ?", [{"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [180, "", "w"]], "turn": 360}, {"k": "eq", "rows": ["90 + 90 = ?"]}]],
+    ["90 + 90 = 180. The 2 corners make 180°.", [{"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [180, "", "w"]], "turn": 360}, {"k": "eq", "rows": ["90 + 90 = 180"]}]],
+    ["Put the last 2 corners round the dot. Is there a gap? Keep counting in 90s.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [90, "90°", "b"]], "turn": 360}]
+   ],
+   "see": [
+    ["Point to the 4 square marks. Each one is a right angle: 90°.", {"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]]}],
+    ["Draw 1 part of 90° for each angle. That is 4 equal parts.", [{"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"n": [4, 90, "90°"], "top": "4 × 90°"}]}]],
+    ["Put 2 angles together: 90 + 90 = ?", [{"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"n": [4, 90, "90°"], "top": "4 × 90°", "under": [[0, 1, "?°"]]}]}]],
+    ["Put 2 angles together: 90 + 90 = 180.", [{"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"n": [4, 90, "90°"], "top": "4 × 90°", "under": [[0, 1, "180°"]]}]}]],
+    ["The other 2 angles make 180° too.", [{"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"n": [4, 90, "90°"], "top": "4 × 90° = ?", "under": [[0, 1, "180°"], [2, 3, "180°"]]}]}]],
+    ["So add the 2 parts. Write the sum.", [{"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 180, "180°"], "top": "4 × 90° = ?"}]}]]
+   ]
+  },
+  "fill": ["360°"]
+ },
+ "ido-1": {
+  "goal": "We find: the sum of the angles in the quadrilateral.",
+  "steps": [
+   "1 line from a vertex makes 2 triangles.",
+   "The angles of each triangle make 180°.",
+   "Work out 2 × 180: 2 × 100 = 200 and 2 × 80 = 160.",
+   "So 2 × 180° = 200 + 160 = 360°."
+  ],
+  "why": "The 2 triangles fill all 4 corners of the quadrilateral. This works for every quadrilateral.",
+  "say": [
+   "1 line makes 2 triangles.",
+   "Each triangle is 180 degrees.",
+   "2 times 180 is 360."
+  ],
+  "answer": "2 × 180° = 360°.",
+  "pic": {
+   "fp": "4h4ven",
+   "make": [
+    ["Cut out a paper quadrilateral. Count the corners: 4.", {"k": "shape", "shapes": [{"p": [[0, 0], [341, 0], [457.2, 201.4], [118.2, 324.8]]}]}],
+    ["Draw a line from 1 vertex to the opposite vertex. Cut on the line.", {"k": "shape", "shapes": [{"p": [[0, 0], [341, 0], [457.2, 201.4], [118.2, 324.8]], "cut": [[0, 2]]}]}],
+    ["Now there are 2 triangles.", {"k": "shape", "shapes": [{"p": [[0, 0], [341, 0], [457.2, 201.4]], "c": "o"}, {"p": [[0, 0], [457.2, 201.4], [118.2, 324.8]], "c": "g"}]}],
+    ["Tear off the corners of each triangle. Each triangle makes a straight line: 180°.", {"k": "angle", "angles": [{"parts": [[23.8, "", "o"], [120, "", "o"], [36.2, "", "o"]], "t": "triangle 1: 180°"}, {"parts": [[46.2, "", "g"], [43.8, "", "g"], [90, "", "g"]], "t": "triangle 2: 180°"}]}]
+   ],
+   "see": [
+    ["Look at the red line. It goes from 1 vertex to the opposite vertex.", {"k": "own", "marks": [["dot", 22, 346.8, "r"], ["dot", 479.2, 145.4, "r"]]}],
+    ["Trace the first triangle. Its 3 angles make 180°.", {"k": "own", "marks": [["path", "M22,346.8 L363,346.8 L479.2,145.4 Z", "o"], ["t", 288.1, 283.7, "180°", "n", 34]]}],
+    ["Trace the other triangle. Its 3 angles make 180° too.", {"k": "own", "marks": [["path", "M22,346.8 L363,346.8 L479.2,145.4 Z", "o"], ["t", 288.1, 283.7, "180°", "n", 34], ["path", "M22,346.8 L479.2,145.4 L140.2,22 Z", "g"], ["t", 203.8, 161.4, "180°", "n", 34]]}],
+    ["The 2 triangles fill the 4 corners of the quadrilateral. Draw a bar with 2 parts of 180°.", [{"k": "own", "marks": [["path", "M22,346.8 L363,346.8 L479.2,145.4 Z", "o"], ["t", 288.1, 283.7, "180°", "n", 34], ["path", "M22,346.8 L479.2,145.4 L140.2,22 Z", "g"], ["t", 203.8, 161.4, "180°", "n", 34]]}, {"k": "bar", "rows": [{"n": [2, 180, "180°"], "top": "?"}]}]],
+    ["So work out 2 × 180°. Write the sum.", [{"k": "own", "marks": [["path", "M22,346.8 L363,346.8 L479.2,145.4 Z", "o"], ["path", "M22,346.8 L479.2,145.4 L140.2,22 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"n": [2, 180, "180°"], "top": "2 × 180° = ?"}]}]]
+   ]
+  },
+  "fill": ["360°"]
+ },
+ "wedo-2": {
+  "goal": "We decide: are there exactly 3 right angles?",
+  "steps": [
+   "The 4 angles of a quadrilateral make 360°.",
+   "3 right angles: 90 + 90 + 90 = 270.",
+   "Take 270 away from 360 to find the 4th angle.",
+   "So 360 − 270 = 90. The 4th angle is a right angle too. There are 4, not 3. Circle False."
+  ],
+  "why": "When 3 angles are 90°, the 4th angle must be 90° too.",
+  "say": [
+   "3 right angles make 270 degrees.",
+   "360 minus 270 is 90.",
+   "There are 4 right angles."
+  ],
+  "answer": "False. 360° − 270° = 90°, and the 4th angle is a right angle too.",
+  "pic": {
+   "fp": "1ymzqe6",
+   "make": [
+    ["Take 3 square paper corners. Each one is a right angle: 90°.", {"k": "angle", "angles": [{"parts": [[90, "90°", "o"]]}, {"parts": [[90, "90°", "g"]]}, {"parts": [[90, "90°", "b"]]}]}],
+    ["The 4 angles of a quadrilateral make a full turn, 360°. Put your 3 corners round a dot.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "w"]], "turn": 360}],
+    ["Look at the gap. This is the 4th angle. Try a square corner in the gap. Does it fit?", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "p"]], "turn": 360}]
+   ],
+   "see": [
+    ["Point to the 3 angles we know. Each one is 90°.", {"k": "own", "marks": [["path", "M22,239 H42 V219 H22 Z", "o"], ["path", "M363,239 H343 V219 H363 Z", "g"], ["path", "M363,22 H343 V42 H363 Z", "b"]]}],
+    ["Draw a bar for the 4 angles: 360°. The parts are 90°, 90°, 90° and ?.", [{"k": "own", "marks": [["path", "M22,239 H42 V219 H22 Z", "o"], ["path", "M363,239 H343 V219 H363 Z", "g"], ["path", "M363,22 H343 V42 H363 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "p"]], "top": "360° (quadrilateral)"}]}]],
+    ["Add the 3 right angles: 90 + 90 + 90 = ?", [{"k": "own", "marks": [["path", "M22,239 H42 V219 H22 Z", "o"], ["path", "M363,239 H343 V219 H363 Z", "g"], ["path", "M363,22 H343 V42 H363 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "p"]], "top": "360° (quadrilateral)", "under": [[0, 2, "?°"]]}]}]],
+    ["Add the 3 right angles: 90 + 90 + 90 = 270.", [{"k": "own", "marks": [["path", "M22,239 H42 V219 H22 Z", "o"], ["path", "M363,239 H343 V219 H363 Z", "g"], ["path", "M363,22 H343 V42 H363 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "p"]], "top": "360° (quadrilateral)", "under": [[0, 2, "270°"]]}]}]],
+    ["Now find the 4th angle. Take 270 away from 360. Is it a right angle too?", [{"k": "own", "marks": [["path", "M22,239 H42 V219 H22 Z", "o"], ["path", "M363,239 H343 V219 H363 Z", "g"], ["path", "M363,22 H343 V42 H363 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "p"]], "top": "360° (quadrilateral)", "under": [[0, 2, "270°"]]}]}]],
+    ["So count all the right angles. Is it true that there are exactly 3? Circle True or False.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["90°"]
+ },
+ "youdo-7": {
+  "goal": "We decide: do 4 equal sides always make 90° angles?",
+  "steps": [
+   "The 4 sides are equal.",
+   "The angles are 61°, 119°, 61° and 119°. None of them is 90°.",
+   "A shape with 4 equal sides can lean to one side.",
+   "So circle False. The shape is a rhombus."
+  ],
+  "why": "Equal sides do not make right angles. A square has both, but a rhombus can lean.",
+  "say": [
+   "The 4 sides are equal.",
+   "The angles are not 90 degrees.",
+   "The shape is a rhombus."
+  ],
+  "answer": "False. A rhombus has 4 equal sides, but its angles are not all 90°.",
+  "pic": {
+   "fp": "1ik96c8",
+   "make": [
+    ["Make a square with 4 straws of the same length. The corners are 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "t": "square"}]}],
+    ["Push the top to one side. The straws do not change. The 4 sides are still equal.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "t": "square"}, {"p": [[0, 0], [4, 0], [5.939238480985349, 3.498478828557583], [1.9392384809853485, 3.498478828557583]], "ticks": [1, 1, 1, 1], "ang": ["61°", "119°", "61°", "119°"], "t": "Wafa's shape"}]}],
+    ["Put a square paper corner on the 61° corner and on the 119° corner. Does it fit?", {"k": "angle", "angles": [{"parts": [[90, "90°", "y"]], "t": "paper corner"}, {"parts": [[61, "61°", "o"]]}, {"parts": [[119, "119°", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the small marks. All 4 sides are equal. This part of the sentence is right.", {"k": "own", "marks": [["line", 22, 238.9, 270, 238.9, "b"], ["line", 270, 238.9, 390.2, 22, "b"], ["line", 390.2, 22, 142.2, 22, "b"], ["line", 142.2, 22, 22, 238.9, "b"]]}],
+    ["Look at the angles. They are 61°, 119°, 61° and 119°.", {"k": "own", "marks": [["path", "M22,238.9 L58.0,238.9 A36,36 0 0 0 39.4,207.4 Z", "o"], ["path", "M270,238.9 L287.4,207.4 A36,36 0 0 0 234.0,238.9 Z", "g"], ["path", "M390.2,22 L354.2,22.0 A36,36 0 0 0 372.8,53.5 Z", "o"], ["path", "M142.2,22 L124.8,53.5 A36,36 0 0 0 178.2,22.0 Z", "g"]]}],
+    ["Compare them with a right angle, 90°. Is any angle in the shape 90°?", [{"k": "own", "marks": [["path", "M22,238.9 L58.0,238.9 A36,36 0 0 0 39.4,207.4 Z", "o"], ["path", "M270,238.9 L287.4,207.4 A36,36 0 0 0 234.0,238.9 Z", "g"], ["path", "M390.2,22 L354.2,22.0 A36,36 0 0 0 372.8,53.5 Z", "o"], ["path", "M142.2,22 L124.8,53.5 A36,36 0 0 0 178.2,22.0 Z", "g"]]}, {"k": "angle", "angles": [{"parts": [[90, "90°", "y"]], "t": "right angle"}]}]],
+    ["So is every angle 90°? Circle True or False. Write the name of the shape.", [{"k": "own", "marks": [["path", "M22,238.9 L58.0,238.9 A36,36 0 0 0 39.4,207.4 Z", "o"], ["path", "M270,238.9 L287.4,207.4 A36,36 0 0 0 234.0,238.9 Z", "g"], ["path", "M390.2,22 L354.2,22.0 A36,36 0 0 0 372.8,53.5 Z", "o"], ["path", "M142.2,22 L124.8,53.5 A36,36 0 0 0 178.2,22.0 Z", "g"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ }
+}

@@ -12,7 +12,7 @@
   {"n": 10, "say": "500 has no tens and no ones, so I exchange twice.", "ask": "What is 10 − 4?", "look_for": {"right": "326", "mistake": "Writes 474: takes 0 from 4 and 0 from 7."}},
   {"n": 11, "say": "Let's start with the ones: 1 is not enough to take 8.", "ask": "What is 11 − 8?", "look_for": {"right": "183", "mistake": "Writes 217: takes the smaller digit from the bigger."}},
   {"n": 12, "say": "Let's check each column for each subtraction.", "ask": "Which subtraction needs 2 exchanges?", "look_for": {"right": "b) 435 − 136 (ones and tens)", "mistake": "Picks c): sees the big number, not the columns."}},
-  {"n": 13, "say": "Tiny says 413 − 234 = 221.", "ask": "Is Tiny right?", "look_for": {"right": "No: Tiny took the smaller digit from the bigger; 413 − 234 = 179.", "mistake": "Says yes: does not check with addition."}},
+  {"n": 13, "say": "Tamim says 413 − 234 = 221.", "ask": "Is Tamim right?", "look_for": {"right": "No: Tamim took the smaller digit from the bigger; 413 − 234 = 179.", "mistake": "Says yes: does not check with addition."}},
   {"n": 14, "say": "Let's find the missing hundreds digit.", "ask": "What is 415 + 417?", "look_for": {"right": "8 (832 − 417 = 415)", "mistake": "Writes 0: takes 4 from 4."}},
   {"n": 15, "say": "In this problem we subtract 725 − 436.", "ask": "Ask in every column: are there enough?", "look_for": {"right": "289", "mistake": "Writes 1 in the ones (6 − 5)."}},
   {"n": 16, "say": "In this problem we subtract 712 − 398.", "ask": "What is 712 − 398?", "look_for": {"right": "314", "mistake": "Lining up 398 on the left."}},

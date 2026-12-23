@@ -1,0 +1,447 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 4: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 are a bond to 10.",
+  "say": [
+   "Start at 6.",
+   "Count on 4: 7, 8, 9, 10.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: 1 ten and 5 ones = ?",
+  "steps": [
+   "Count the ten: 10.",
+   "Count on the ones: 11, 12, 13, 14, 15.",
+   "So 1 ten and 5 ones = 15."
+  ],
+  "why": "The 1 shows the ten. The 5 shows the ones.",
+  "say": [
+   "Count the ten: 10.",
+   "Count on 5 ones.",
+   "1 ten and 5 ones is 15."
+  ],
+  "answer": "1 ten and 5 ones = 15."
+ },
+ "warm-2": {
+  "goal": "We find: how many tens and ones.",
+  "steps": [
+   "Count the rods in 10s: 10, 20, 30, 40, 50.",
+   "Count the cubes: 2.",
+   "So it is 5 tens and 2 ones: 52."
+  ],
+  "why": "5 rods are 5 tens. 2 cubes are 2 ones.",
+  "say": [
+   "Count the rods in 10s.",
+   "That is 5 tens.",
+   "Count the cubes: 2.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "It is 5 tens and 2 ones: 52."
+ },
+ "warm-3": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "4 tens + 3 tens = 7 tens.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "We add tens like ones: 4 + 3 = 7.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "That makes 7 tens.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "pre-0": {
+  "goal": "We find: the bond to 10 for 8.",
+  "steps": [
+   "Start at 8. We want 10.",
+   "Count on from 8: 9, 10. That is 2.",
+   "So the bond to 10 for 8 is 2."
+  ],
+  "why": "8 and 2 make 10.",
+  "say": [
+   "Start at 8.",
+   "Count on to 10: 9, 10.",
+   "That is 2.",
+   "8 and 2 make 10."
+  ],
+  "answer": "The bond to 10 for 8 is 2."
+ },
+ "pre-2": {
+  "goal": "We find: 10 + 3 = ?",
+  "steps": [
+   "Start at 10.",
+   "Count on 3: 11, 12, 13.",
+   "So 10 + 3 = 13."
+  ],
+  "why": "13 is 1 ten and 3 ones.",
+  "say": [
+   "Start at 10.",
+   "Count on 3: 11, 12, 13.",
+   "10 + 3 = 13."
+  ],
+  "answer": "10 + 3 = 13."
+ },
+ "ido-0": {
+  "goal": "We find: 6 + 5 = ?",
+  "steps": [
+   "6 needs 4 to make the next ten.",
+   "5 is 4 and 1.",
+   "Start at 6. Jump 4 to the next ten.",
+   "Jump 1 more.",
+   "So 6 + 4 = 10 and 10 + 1 = 11. 6 + 5 = 11."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "6 needs 4 to make 10.",
+   "5 is 4 and 1.",
+   "6 + 5 = 11."
+  ],
+  "answer": "6 + 4 = 10. 10 + 1 = 11. 6 + 5 = 11.",
+  "keep": [{"k": "gk", "p": [["tf", 6, 0, {"e": 1}], ["eq", "{r:6} + [4] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 5, 12, 1, {"j": [[6, 10, "+4", 0], [10, 11, "+1", 1]], "m": {"6": "r", "10": "k", "11": "?"}}]]}, {"k": "gk", "p": [["nl", 5, 12, 1, {"j": [[6, 10, "+4", 0], [10, 11, "+1", 1]], "m": {"6": "r", "10": "k", "11": "b"}}], ["eq", "{r:6} + {b:5} = [11]", 40]]}]
+ },
+ "ido-1": {
+  "goal": "We find: 18 + 7 = ?",
+  "steps": [
+   "18 needs 2 to make the next ten.",
+   "7 is 2 and 5.",
+   "Start at 18. Jump 2 to the next ten.",
+   "Jump 5 more.",
+   "So 18 + 2 = 20 and 20 + 5 = 25. 18 + 7 = 25."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "18 needs 2 to make 20.",
+   "7 is 2 and 5.",
+   "18 + 7 = 25."
+  ],
+  "answer": "18 + 2 = 20. 20 + 5 = 25. 18 + 7 = 25."
+ },
+ "wedo-0": {
+  "goal": "We find: 8 + 4 = ?",
+  "steps": [
+   "8 needs 2 to make the next ten.",
+   "4 is 2 and the rest.",
+   "Start at 8. Jump 2 to the next ten.",
+   "Jump the rest.",
+   "So 8 + 2 = 10 and 10 + 2 = 12. 8 + 4 = 12."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "8 needs 2 to make 10.",
+   "4 is 2 and 2.",
+   "8 + 4 = 12."
+  ],
+  "answer": "8 + 2 = 10. 10 + 2 = 12. 8 + 4 = 12.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0, {"e": 1}], ["eq", "{r:8} + [2] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 7, 13, 1, {"j": [[8, 10, "+2", 0], [10, 12, "+?", 1]], "m": {"8": "r", "10": "k", "12": "?"}}]]}, {"k": "gk", "p": [["nl", 7, 13, 1, {"j": [[8, 10, "+2", 0], [10, 12, "+2", 1]], "m": {"8": "r", "10": "k", "12": "b"}}], ["eq", "{r:8} + {b:4} = [12]", 40]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: 27 + 6 = ?",
+  "steps": [
+   "Write 6 under the 7: ones under ones.",
+   "Add the ones: 7 + 6 = 13.",
+   "13 is 1 ten and 3 ones.",
+   "Write 3 in the ones. The 1 ten goes with the tens.",
+   "Add the tens: 2 + 1 = 3.",
+   "So 27 + 6 = 33."
+  ],
+  "why": "13 ones make 1 ten and 3 ones. The ten goes with the tens.",
+  "say": [
+   "Ones under ones.",
+   "7 + 6 = 13.",
+   "Write 3. The ten goes up.",
+   "2 + 1 = 3 tens."
+  ],
+  "answer": "27 + 6 = 33."
+ },
+ "wedo-2": {
+  "goal": "We find: 25 + 7 = ?",
+  "steps": [
+   "How many does 25 need to make the next ten?",
+   "Split 7: fill the ten, then the rest.",
+   "Start at 25. Jump to the next ten.",
+   "Jump the rest.",
+   "So 25 + 5 = 30 and 30 + 2 = 32. 25 + 7 = 32."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "25 needs 5 to make 30.",
+   "7 is 5 and 2.",
+   "25 + 7 = 32."
+  ],
+  "answer": "25 + 5 = 30. 30 + 2 = 32. 25 + 7 = 32."
+ },
+ "wedo-3": {
+  "goal": "We find: 78 + 6 = ?",
+  "steps": [
+   "How many does 78 need to make the next ten?",
+   "Split 6: fill the ten, then the rest.",
+   "Start at 78. Jump to the next ten.",
+   "Jump the rest.",
+   "So 78 + 2 = 80 and 80 + 4 = 84. 78 + 6 = 84."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "78 needs 2 to make 80.",
+   "6 is 2 and 4.",
+   "78 + 6 = 84."
+  ],
+  "answer": "78 + 2 = 80. 80 + 4 = 84. 78 + 6 = 84.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 7, 0], ["tf", 8, 0, {"e": 1}]], ["eq", "{r:78} + [?] = 80", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 77, 85, 1, {"j": [[78, 80, "+2", 0], [80, 84, "+?", 1]], "m": {"78": "r", "80": "k", "84": "?"}}]]}, {"k": "gk", "p": [["nl", 77, 85, 1, {"j": [[78, 80, "+2", 0], [80, 84, "+4", 1]], "m": {"78": "r", "80": "k", "84": "b"}}], ["eq", "{r:78} + {b:6} = [84]", 40]]}]
+ },
+ "youdo-0": {
+  "goal": "We find: 16 + 4, 16 + 5 and 16 + 6.",
+  "steps": [
+   "16 + 4: start at 16. Jump 4 to the ten.",
+   "16 + 5: jump 4 to the ten. Then jump 1 more.",
+   "16 + 6: jump 4 to the ten. Then jump 2 more.",
+   "So 16 + 4 = 20, 16 + 5 = 21 and 16 + 6 = 22."
+  ],
+  "why": "Each sum adds 1 more than the one before.",
+  "say": [
+   "16 needs 4 to make 20.",
+   "16 + 5 = 21.",
+   "16 + 6 = 22."
+  ],
+  "answer": "16 + 4 = 20, 16 + 5 = 21 and 16 + 6 = 22.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 15, 23, 1, {"j": [], "m": {"16": "r", "20": "b", "21": "b", "22": "b"}}], ["eq", "{r:16} + 4 = [20]", 32], ["eq", "{r:16} + 5 = [21]", 32], ["eq", "{r:16} + 6 = [22]", 32]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: 7 + 5 = ?",
+  "steps": [
+   "7 needs 3 to make the next ten.",
+   "5 is 3 and the rest.",
+   "Start at 7. Jump 3 to the next ten.",
+   "Jump the rest.",
+   "So 7 + 3 = 10 and 10 + 2 = 12. 7 + 5 = 12."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "7 needs 3 to make 10.",
+   "5 is 3 and 2.",
+   "7 + 5 = 12."
+  ],
+  "answer": "7 + 3 = 10. 10 + 2 = 12. 7 + 5 = 12.",
+  "keep": [{"k": "gk", "p": [["tf", 7, 0, {"e": 1}], ["eq", "{r:7} + [3] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 6, 13, 1, {"j": [[7, 10, "+3", 0], [10, 12, "+?", 1]], "m": {"7": "r", "10": "k", "12": "?"}}]]}, {"k": "gk", "p": [["nl", 6, 13, 1, {"j": [[7, 10, "+3", 0], [10, 12, "+2", 1]], "m": {"7": "r", "10": "k", "12": "b"}}], ["eq", "{r:7} + {b:5} = [12]", 40]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "How many does 9 need to make 10?",
+   "Split 6: fill the ten, then the rest.",
+   "Start at 9. Jump to 10.",
+   "Jump the rest.",
+   "So 9 + 1 = 10 and 10 + 5 = 15. 9 + 6 = 15."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "9 needs 1 to make 10.",
+   "6 is 1 and 5.",
+   "9 + 6 = 15."
+  ],
+  "answer": "9 + 1 = 10. 10 + 5 = 15. 9 + 6 = 15.",
+  "keep": [{"k": "gk", "p": [["tf", 9, 0, {"e": 1}], ["eq", "{r:9} + [?] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 8, 16, 1, {"j": [[9, 10, "+1", 0], [10, 15, "+?", 1]], "m": {"9": "r", "10": "k", "15": "?"}}]]}, {"k": "gk", "p": [["nl", 8, 16, 1, {"j": [[9, 10, "+1", 0], [10, 15, "+5", 1]], "m": {"9": "r", "10": "k", "15": "b"}}], ["eq", "{r:9} + {b:6} = [15]", 40]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: 38 + 5 = ?",
+  "steps": [
+   "Write 5 under the 8: ones under ones.",
+   "Add the ones: 8 + 5 = 13.",
+   "13 is 1 ten and 3 ones.",
+   "Write 3 in the ones. The 1 ten goes with the tens.",
+   "Add the tens: 3 + 1 = 4.",
+   "So 38 + 5 = 43."
+  ],
+  "why": "Check: 38 + 2 = 40, 40 + 3 = 43.",
+  "say": [
+   "Ones under ones.",
+   "8 + 5 = 13.",
+   "Write 3. The ten goes up.",
+   "3 + 1 = 4 tens."
+  ],
+  "answer": "38 + 5 = 43."
+ },
+ "youdo-4": {
+  "goal": "We find: each sum as 10 + a number.",
+  "steps": [
+   "5 + 6: 5 needs 5 to make 10. 6 is 5 and the rest.",
+   "8 + 7: 8 needs 2 to make 10. 7 is 2 and the rest.",
+   "9 + 4: 9 needs 1 to make 10. 4 is 1 and the rest.",
+   "Find the rest each time.",
+   "So 5 + 6 = 10 + 1, 8 + 7 = 10 + 5 and 9 + 4 = 10 + 3."
+  ],
+  "why": "We move ones to make 10. The total stays the same.",
+  "say": [
+   "Make 10 first.",
+   "5 + 6 = 10 + 1.",
+   "8 + 7 = 10 + 5.",
+   "9 + 4 = 10 + 3."
+  ],
+  "answer": "5 + 6 = 10 + 1, 8 + 7 = 10 + 5 and 9 + 4 = 10 + 3.",
+  "keep": [0, 2, 4, 6, {"k": "gk", "p": [["eq", "5 + 6 = 10 + {b:1}", 44], ["eq", "8 + 7 = 10 + {b:5}", 44], ["eq", "9 + 4 = 10 + {b:3}", 44]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: 14 + 7, 13 + 9, 19 + 6 and 4 + 19.",
+  "steps": [
+   "14 + 7: 14 needs 6. 7 is 6 and 1. 20 + 1 = 21.",
+   "13 + 9: 13 needs 7. 9 is 7 and 2. 20 + 2 = 22.",
+   "19 + 6: 19 needs 1. 6 is 1 and 5. 20 + 5 = 25.",
+   "4 + 19: start at 19. 19 needs 1. 4 is 1 and 3. 20 + 3 = 23.",
+   "So: 14 + 7 = 21, 13 + 9 = 22, 19 + 6 = 25, 4 + 19 = 23."
+  ],
+  "why": "We make 20 first. Then we add what is left.",
+  "say": [
+   "14 + 7 = 21.",
+   "13 + 9 = 22.",
+   "19 + 6 = 25.",
+   "4 + 19 = 23."
+  ],
+  "answer": "14 + 7 = 21, 13 + 9 = 22, 19 + 6 = 25 and 4 + 19 = 23."
+ },
+ "youdo-6": {
+  "goal": "We find: 47 + 5 = ?",
+  "steps": [
+   "How many does 47 need to make the next ten?",
+   "Split 5: fill the ten, then the rest.",
+   "Start at 47. Jump to the next ten.",
+   "Jump the rest.",
+   "So 47 + 3 = 50 and 50 + 2 = 52. 47 + 5 = 52."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "47 needs 3 to make 50.",
+   "5 is 3 and 2.",
+   "47 + 5 = 52."
+  ],
+  "answer": "47 + 3 = 50. 50 + 2 = 52. 47 + 5 = 52.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [?] = 50", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+?", 1]], "m": {"47": "r", "50": "k", "52": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+2", 1]], "m": {"47": "r", "50": "k", "52": "b"}}], ["eq", "{r:47} + {b:5} = [52]", 40]]}]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Majid right? 17 + 5 = 21?",
+  "steps": [
+   "17 needs 3 to make 20.",
+   "5 is 3 and 2.",
+   "17 + 3 = 20. There are 2 more to add.",
+   "So 20 + 2 = 22, not 21. Circle No. 17 + 5 = 22."
+  ],
+  "why": "17 + 3 = 20. 2 more is 22, so 21 is 1 too few.",
+  "say": [
+   "17 needs 3 to make 20.",
+   "5 is 3 and 2.",
+   "20 + 2 = 22.",
+   "Majid is wrong."
+  ],
+  "answer": "No, Majid is wrong. 17 + 5 = 22.",
+  "pic": {
+   "fp": "1m5e1wp",
+   "make": [
+    ["Put 17 counters on 2 ten frames.", {"k": "gk", "p": [["tf", 17, 0]]}],
+    ["Get 5 more counters.", {"k": "gk", "p": [["tf", 17, 0], ["cu", [[5, "b"]], {"per": 11}]]}],
+    ["Move 3 of them to fill the frames. Now it is 20.", {"k": "gk", "p": [["tf", 17, 3], ["cu", [[2, "b"]], {"per": 11}]]}],
+    ["Count on from 20. Is it the same as 21?", [{"k": "gk", "p": [["tf", 17, 3], ["cu", [[2, "b"]], {"per": 11}]]}, {"k": "cards", "items": ["17 + 5 = 21"]}]]
+   ],
+   "see": [
+    ["Read what Majid says. Is it true?", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["17 + 5 = 21"]}]],
+    ["17 needs 3 to make 20. Draw a jump of 3.", {"k": "own", "marks": [["path", "M18 78Q93 2 168 78", "r"], ["path", "M160 72L168 78L169 68", "r"], ["t", 93.0, 27.9, "+3", "r", 22]]}],
+    ["5 is 3 and 2. Find the part that is left.", [{"k": "own", "marks": [["path", "M18 78Q93 2 168 78", "r"], ["path", "M160 72L168 78L169 68", "r"], ["t", 93.0, 27.9, "+3", "r", 22]], "h": 150}, {"k": "gk", "p": [["pw", "5", ["3", "2"]]]}]],
+    ["Jump 2 more from 20. Is it the same as 21?", {"k": "own", "marks": [["path", "M18 78Q93 2 168 78", "r"], ["path", "M160 72L168 78L169 68", "r"], ["t", 93.0, 27.9, "+3", "r", 22], ["path", "M168 78Q218 2 268 78", "r"], ["path", "M260 72L268 78L269 68", "r"], ["t", 218.0, 27.9, "+2", "r", 22], ["fill", 250, 108, 36, 26, "w"], ["t", 268, 121, "?", "g", 24], ["ring", 201, 107, 34, 28]]}],
+    ["So write the answer. Then circle Yes or No.", [{"k": "own", "marks": [["path", "M18 78Q93 2 168 78", "r"], ["path", "M160 72L168 78L169 68", "r"], ["t", 93.0, 27.9, "+3", "r", 22], ["path", "M168 78Q218 2 268 78", "r"], ["path", "M260 72L268 78L269 68", "r"], ["t", 218.0, 27.9, "+2", "r", 22], ["fill", 250, 108, 36, 26, "w"], ["t", 268, 121, "?", "g", 24], ["ring", 201, 107, 34, 28]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["22"]
+ },
+ "youdo-8": {
+  "goal": "We find: 76 + 8 = ?",
+  "steps": [
+   "How many does 76 need to make the next ten?",
+   "Split 8: fill the ten, then the rest.",
+   "Start at 76. Jump to the next ten.",
+   "Jump the rest.",
+   "So 76 + 4 = 80 and 80 + 4 = 84. 76 + 8 = 84."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "76 needs 4 to make 80.",
+   "8 is 4 and 4.",
+   "76 + 8 = 84."
+  ],
+  "answer": "76 + 4 = 80. 80 + 4 = 84. 76 + 8 = 84."
+ },
+ "exit-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "How many does 8 need to make 10?",
+   "Split 5: fill the ten, then the rest.",
+   "Start at 8. Jump to 10.",
+   "Jump the rest.",
+   "So the bond to 10 for 8 is 2. 10 + 3 = 13. 8 + 5 = 13."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "8 needs 2 to make 10.",
+   "5 is 2 and 3.",
+   "8 + 5 = 13."
+  ],
+  "answer": "The bond to 10 for 8 is 2. 10 + 3 = 13. 8 + 5 = 13.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0]]}, {"k": "gk", "p": [["tf", 8, 0], ["pw", "5", ["2", "3"]]]}, {"k": "line", "lo": 5, "hi": 15, "step": 1, "jumps": [[8, 10, "+2"]]}, {"k": "line", "lo": 5, "hi": 15, "step": 1, "jumps": [[8, 10, "+2"], [10, 13, "+3"]], "ask": [13]}, {"k": "line", "lo": 5, "hi": 15, "step": 1, "jumps": [[8, 10, "+2"], [10, 13, "+3"]], "ring": [13]}]
+ },
+ "exit-1": {
+  "goal": "We find: 18 + 4 = ?",
+  "steps": [
+   "18 needs 2 to make 20.",
+   "4 is 2 and 2.",
+   "Start at 18. Jump 2 to 20.",
+   "Jump 2 more.",
+   "So 18 + 4 = 22."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "18 needs 2 to make 20.",
+   "4 is 2 and 2.",
+   "18 + 4 = 22."
+  ],
+  "answer": "18 + 4 = 22.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 1, 0], ["tf", 8, 0, {"e": 1}]], ["eq", "{r:18} + [2] = 20", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 17, 23, 1, {"j": [[18, 20, "+2", 0], [20, 22, "+2", 1]], "m": {"18": "r", "20": "k", "22": "?"}}]]}, {"k": "gk", "p": [["nl", 17, 23, 1, {"j": [[18, 20, "+2", 0], [20, 22, "+2", 1]], "m": {"18": "r", "20": "k", "22": "b"}}], ["eq", "{r:18} + {b:4} = [22]", 40]]}]
+ },
+ "pre-1": {
+  "goal": "We find: the other part of 5.",
+  "steps": [
+   "The whole is 5.",
+   "One part is 4.",
+   "Start at 4. Count on to 5.",
+   "So 1 more makes 5. 5 is 4 and 1."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "The whole is 5.",
+   "One part is 4.",
+   "5 is 4 and 1."
+  ],
+  "answer": "5 is 4 and 1.",
+  "pic": {
+   "fp": "1usr0j0",
+   "see": [
+    ["5 is the whole. 4 is one part.", {"k": "own", "marks": [["ring", 37, 2, 56, 56], ["ring", 2, 70, 56, 56]]}],
+    ["Draw 5 cubes. Cut off 4 cubes for the first part.", [{"k": "own", "marks": [["ring", 2, 70, 56, 56]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}]],
+    ["So count the other part. Write it in the empty circle.", [{"k": "own", "marks": [["ring", 72, 70, 56, 56]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 37, 2, 56, 56], ["ring", 2, 70, 56, 56]]},
+    {"k": "own", "marks": [["ring", 37, 2, 56, 56], ["ring", 2, 70, 56, 56]]},
+    [{"k": "own", "marks": [["ring", 2, 70, 56, 56]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}],
+    [{"k": "own", "marks": [["t", 100, 98, "1", "b", 30]], "h": 190}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}, {"k": "gk", "p": [["eq", "5 is 4 and {b:1}", 32]]}]
+   ]
+  }
+ }
+}

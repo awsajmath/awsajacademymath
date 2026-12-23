@@ -15,6 +15,10 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PC = window.AwsajPC; if (!TK || !W1 || !W2 || !PC) return;
   const { clamp, int, NS, P2S, R2S, HELPBTN, size, fracHTML, esc } = TK.util;
+  const FS = TK.FS;
+  // the shared shape pick (TK.FS: bar, circle, square, triangle, hexagon) in this tool's names: a bar is a rectangle
+  const SHP = [['rectangle', 'Rectangle'], ['square', 'Square'], ['circle', 'Circle'], ['triangle', 'Triangle'], ['hexagon', 'Hexagon']];
+  const toKit = sh => (sh === 'rectangle' ? 'bar' : FS.norm(sh));
   const CY = 186, MAXN = 12, SNAP = 0.03;
   const PAT = [0.55, 1.45, 0.8, 1.2, 0.65, 1.35, 0.9, 1.1, 0.7, 1.3, 0.95, 1.05];
   const REG = { pentagon: 5, hexagon: 6, octagon: 8 };
@@ -28,14 +32,10 @@
     const n = sh === 'circle' ? 144 : REG[sh] || 6, r = sh === 'circle' ? 160 : 170;
     return Array.from({ length: n }, (_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cx + r * Math.cos(a), CY + r * Math.sin(a)]; });
   }
+  // the outline walked by its edge length (the shared shape kit, TK.FS.geo): at(t), and the fan's centre (a triangle's inside centre)
   function geo(sh, cx) {
-    const pts = outline(sh, cx), seg = pts.map((p, i) => Math.hypot(pts[(i + 1) % pts.length][0] - p[0], pts[(i + 1) % pts.length][1] - p[1])), per = seg.reduce((a, b) => a + b, 0);
-    const cum = [0]; seg.forEach(l => cum.push(cum[cum.length - 1] + l / per));
-    const at = t => { t = ((t % 1) + 1) % 1; let i = 0; while (i < pts.length - 1 && cum[i + 1] <= t) i++; return lerp(pts[i], pts[(i + 1) % pts.length], (t - cum[i]) / (cum[i + 1] - cum[i] || 1)); };
-    let c = [cx, CY];
-    if (sh === 'triangle') { const [A, B, C] = pts, a = Math.hypot(B[0] - C[0], B[1] - C[1]), b = Math.hypot(A[0] - C[0], A[1] - C[1]), cc = Math.hypot(A[0] - B[0], A[1] - B[1]); c = [(a * A[0] + b * B[0] + cc * C[0]) / (a + b + cc), (a * A[1] + b * B[1] + cc * C[1]) / (a + b + cc)]; }
-    const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
-    return { sh, pts, cum, at, c, x0: Math.min(...xs), y0: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) };
+    const pts = outline(sh, cx), G = FS.geo(pts, sh === 'triangle'), xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+    return { sh, pts, cum: G.cum, at: G.at, c: sh === 'triangle' ? G.c : [cx, CY], x0: Math.min(...xs), y0: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) };
   }
   /* each shape's box: as wide as the shape (or its Equal? check), the check close under it, the view tight round them (no
      wide empty margins: the shape draws as big as the room allows) */
@@ -72,10 +72,7 @@
       for (let j = 0; j < ey.length - 1; j++) for (let i = 0; i < ex.length - 1; i++) out.push([[x0 + ex[i] * w, y0 + ey[j] * h], [x0 + ex[i + 1] * w, y0 + ey[j] * h], [x0 + ex[i + 1] * w, y0 + ey[j + 1] * h], [x0 + ex[i] * w, y0 + ey[j + 1] * h]]);
       return out; }
     if (way.t === 'a') { const A = g.pts[0], L = g.pts[2], R = g.pts[1], e = [0].concat(c, [1]); return e.slice(0, -1).map((u, i) => [A, lerp(L, R, u), lerp(L, R, e[i + 1])]); }
-    const ts = c.slice().sort((a, b) => a - b), ctr = way.d ? [g.x0 + g.w / 2, g.y0 + g.h / 2] : g.c, M = g.pts.length;
-    return ts.map((ta, i) => { let tb = i + 1 < ts.length ? ts[i + 1] : ts[0] + 1; if (tb <= ta) tb += 1; const poly = [ctr, g.at(ta)];
-      for (let k = 0; k < 2 * M; k++) { const tv = g.cum[k % M] + Math.floor(k / M); if (tv > ta + 1e-9 && tv < tb - 1e-9) poly.push(g.pts[k % M]); }
-      poly.push(g.at(tb)); return poly; });
+    return FS.fan(g, c, way.d ? [g.x0 + g.w / 2, g.y0 + g.h / 2] : g.c);
   }
   function cutLines(g, way, c) {
     const { x0, y0, w, h } = g;
@@ -88,11 +85,13 @@
   const areas = polys => polys.map(p => Math.abs(PC.area(p)));
   const isEq = A => { const m = A.reduce((a, b) => a + b, 0) / A.length; return A.every(a => Math.abs(a - m) / m < 0.01); };
   const def = {
-    key: 'partition', title: 'Equal parts', icon: '✂', place: 'split', kit: 'Fractions', headH: 0, winId: 'p-partition',
+    key: 'partition', fluid: 'both', title: 'Equal parts', icon: '✂', place: 'split', kit: 'Fractions', headH: 0, winId: 'p-partition',
     winW: (ctx, AW) => Math.min(AW * 0.62, Math.max(720, 140 + ctx.s.P.length * 400)),
     init(cfg) {
       const bare = cfg.shape == null && cfg.parts == null && cfg.ways == null;
-      const sh = shapeOf(cfg.shape), n = clamp(int(cfg.parts, 2), 2, MAXN), cut = String(cfg.cut || '').toLowerCase();
+      // no shape in the set-up: the teacher's shape pick (shared by the fraction tools), else a rectangle
+      const pk = cfg.shape == null && FS ? FS.pick(null) : null;
+      const sh = cfg.shape == null && pk ? (pk === 'bar' ? 'rectangle' : pk) : shapeOf(cfg.shape), n = clamp(int(cfg.parts, 2), 2, MAXN), cut = String(cfg.cut || '').toLowerCase();
       const W = ways(sh, n, cut), nw = clamp(int(cfg.ways, 1), 1, Math.min(3, W.length)), uq = cfg.unequal === true || bare, sh0 = clamp(int(cfg.shade, 0), 0, n);
       const P = [];
       if (uq) P.push({ w: W[0].t === 'f' && W[0].d ? 1 : 0, uq: true });
@@ -100,6 +99,14 @@
       const s = { sh, n, cut, P, free: cfg.free === true, lab: false, cur: 0, rev: cfg.hideParts ? {} : { n: true } };
       P.forEach((p, i) => { const g = geo(sh, this.cx(s, i)); p.c = cutsFor(g, W[p.w], n, p.uq); p.on = '1'.repeat(sh0) + '0'.repeat(this.nParts(s, p) - sh0); });
       return s;
+    },
+    // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js) on the shape on screen
+    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    fracShape: ctx => toKit(ctx.s.sh) || 'bar',
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'partition'), t = p && p.tr && p.tr[0]; if (!t || t.d < 2 || t.d > MAXN || c0.unequal) return null;
+      if (p.kind === 'shade') return +c0.shade ? Object.assign({}, c0, { parts: t.d, shade: 0, _c0: c0 }) : null;   // the children shade it
+      return t.d === int(c0.parts, 2) ? null : Object.assign({}, c0, { parts: t.d, shade: t.n && t.n <= t.d ? t.n : 0, _c0: c0 });
     },
     fix(ctx) { const s = ctx.s; s.P.forEach(p => { const k = this.nParts(s, p); if (typeof p.on !== 'string' || p.on.length !== k) p.on = '0'.repeat(k); }); },
     cx: (s, i) => 4 + (i + 0.5) * box(s).bw,
@@ -117,6 +124,7 @@
       return [
         { t: 'step', k: 'n', label: 'Parts', val: s.n, html: ctx.shown('n') ? String(s.n) : '?', min: 2, max: MAXN,
           inc: () => { if (s.n >= MAXN) return false; this.setN(ctx, s.n + 1); }, dec: () => { if (s.n <= 2) return false; this.setN(ctx, s.n - 1); } },
+        { t: 'seg', k: 'shp', label: 'Shape', val: s.sh, opt: true, opts: SHP.concat(SHP.some(x => x[0] === s.sh) ? [] : [[s.sh, s.sh[0].toUpperCase() + s.sh.slice(1)]]), pick: v => { this.reshape(ctx, v); } },
         { t: 'btn', k: 'way', label: 'Cut it another way' + nm, html: 'Another way', ic: 'split', opt: true, dis: W.length < 2, why: 'This shape cuts only one way here', run: () => this.another(ctx, i) },
         { t: 'btn', k: 'equal', label: 'Make the parts equal' + nm, html: 'Make equal', ic: 'check', pri: !I.eq, opt: I.eq, dis: I.eq, why: 'The parts are already equal', run: () => this.makeEqual(ctx, i) },
         { t: 'seg', k: 'free', label: 'Cut lines', val: s.free ? 1 : 0, opt: true, opts: [[0, 'Snap to equal'], [1, 'Free cut']], pick: v => { s.free = !!+v; } },
@@ -154,6 +162,7 @@
     },
     summary(ctx) { const s = ctx.s; return { shape: s.sh, n: s.n, free: s.free, pieces: s.P.map((p, i) => { const I = this.info(s, i); return { way: I.way.t + (I.way.d ? 'd' : ''), parts: I.polys.length, equal: I.eq, unequal: !!p.uq, on: p.on, areas: I.A.map(a => Math.round(a)) }; }), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (TK.FracShow && TK.FracShow.draw(ctx)) return;
       const { s, v } = ctx, B = box(s), BY = B.by, W = s.P.length * B.bw + 8, H = B.H, sel = ctx.sel || {};
       let g = '';
       s.P.forEach((p, i) => {
@@ -177,6 +186,12 @@
     },
     // ------------------------------------------------------------- moves
     shade(ctx, i, j, to) { const p = ctx.s.P[i], a = [...p.on]; a[j] = to == null ? (a[j] === '1' ? '0' : '1') : to ? '1' : '0'; if (a[j] === '0') delete ctx.s.col[`p${i}_${j}`]; p.on = a.join(''); },
+    // a new shape from the gear: every copy cut again (equal, the first way), the shading rubbed out; the pick is kept for the other fraction tools
+    reshape(ctx, sh) {
+      const s = ctx.s; if (!sh || sh === s.sh) return false; s.sh = sh;
+      s.P.forEach((p, i) => { const W = ways(sh, s.n, s.cut); p.w = p.w % W.length; if (p.uq && W[p.w].d) p.w = (p.w + 1) % W.length; p.c = cutsFor(geo(sh, this.cx(s, i)), W[p.w], s.n, p.uq); p.on = '0'.repeat(this.nParts(s, p)); });
+      s.col = {}; const k = toKit(sh); if (k) FS.setPick(k, ctx);
+    },
     makeEqual(ctx, i) { const s = ctx.s, p = s.P[i]; p.c = eqCuts(geo(s.sh, this.cx(s, i)), this.way(s, p), s.n); p.uq = false; },
     another(ctx, i) { const s = ctx.s, p = s.P[i], W = ways(s.sh, s.n, s.cut); p.w = (p.w + 1) % W.length; p.c = eqCuts(geo(s.sh, this.cx(s, i)), W[p.w], s.n); p.uq = false; p.on = '0'.repeat(this.nParts(s, p)); Object.keys(s.col).forEach(id => { if (id.startsWith('p' + i + '_')) delete s.col[id]; }); },
     // move cut `ci` of piece i towards drawing point q (snaps to the equal place unless free cut is on)

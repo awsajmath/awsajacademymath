@@ -53,7 +53,7 @@ Also 24 Nov: the pencil size control (thin / medium / thick, [ and ] keys) is li
 - 7 sample lessons: PK_1_more, K_Count_from_50_to_100, G1_Count_on_to_120, G2_The_3_times_table, G3_Understand_improper_fractions, G4_Multiples, G5_Solve_multi_step_problems. Render them with `bash lessons/_kit/handoff/scripts/samp.sh /tmp/samples` (PNG contact sheets *_all.png to look at).
 - Site pages (slides + player data + sheet.pdf + index.json): `python3 render_site.py [ID]`. Then draft-check overflow (lessons/draft-check.html) and look at sheets before pushing.
 - Publish: merge drafts-w09 into main (or cherry-pick), re-render changed lessons, push main, check the live sheet view in a browser. Commit with explicit paths, never `git commit -a`, no force-push.
-- Content rules: no em dashes; no pig-related words (pig, hog, ham, pork, lard, sow, bacon); DMSB long division; the multiplication chart is read down the columns; never "add a zero" or "move the decimal point"; Tiny is "they"; don't guess pronouns; contexts fit a school in Qatar.
+- Content rules: no em dashes; no pig-related words (pig, hog, ham, pork, lard, sow, bacon); DMSB long division; the multiplication chart is read down the columns; never "add a zero" or "move the decimal point"; no "Tiny": find-the-mistake problems use a local first name (lessons/_kit/tiny_names.py); don't guess pronouns; contexts fit a school in Qatar.
 
 ## State on drafts-w09 (24 Nov, evening)
 Done and committed (samples only, NOT live):

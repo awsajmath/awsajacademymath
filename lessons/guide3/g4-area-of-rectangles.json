@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Read what Tiny says, then find the area yourself.",
-   "ask": "Is Tiny right?",
+   "say": "Read what Reem says, then find the area yourself.",
+   "ask": "Is Reem right?",
    "look_for": {
-    "right": "False. Tiny added. 4 × 3 = 12 square cm.",
-    "mistake": "Agrees with Tiny: adds 4 + 3."
+    "right": "False. Reem added. 4 × 3 = 12 square cm.",
+    "mistake": "Agrees with Reem: adds 4 + 3."
    }
   },
   {

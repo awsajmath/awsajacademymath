@@ -49,14 +49,14 @@
        "title": "Write number sentences"
       },
       {
-       "slug": "k-fact-families-addition-facts",
-       "id": "K_Fact_families_addition_facts",
-       "title": "Fact families - addition facts"
+       "slug": "k-number-bonds-within-10",
+       "id": "K_Number_bonds_within_10",
+       "title": "Number bonds within 10"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -81,22 +81,10 @@
         "where": "quiz-path-addition-subtraction-k W01 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W01 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W01 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -206,14 +194,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Complete the sentence.",
-       "form_prompt": "Complete the sentence. 9 = ___ + 4 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Complete the sentence. 9 = ___ + 4",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 5",
+       "answer": "5",
        "accept": [
-        "5; 5",
-        "5, 5"
+        "5"
        ],
        "paper_answer": "5",
        "answer_full": "5. 9 = 5 + 4 (9 is the whole)",
@@ -306,42 +293,50 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1",
         "K.OA.A.3"
        ],
-       "prompt": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
-       "form_prompt": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
+       "prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no.",
+       "form_prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Type yes or no. (a) ___ 3 + 1 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "No",
+       "answer": "No; 4",
        "accept": [
-        "No",
-        "no"
+        "No; 4",
+        "no; 4",
+        "No, 4",
+        "no, 4"
        ],
        "paper_answer": "No",
-       "answer_full": "No. 5 is the whole. 5 = 3 + 2",
+       "answer_full": "No. 3 + 1 = 4, not 3. A bond to 3 is e.g. 2 + 1",
        "points": 1,
-       "help": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
-       "read_aloud": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
+       "help": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. What is 3 plus 1?",
+       "read_aloud": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. What is 3 plus 1?",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "Yes No 3 + 1 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-k/w01.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "K_Fact_families_addition_facts",
-        "title": "Fact families - addition facts",
-        "url": "/lessons/k-fact-families-addition-facts/",
-        "slug": "k-fact-families-addition-facts",
+        "id": "K_Number_bonds_within_10",
+        "title": "Number bonds within 10",
+        "url": "/lessons/k-number-bonds-within-10/",
+        "slug": "k-number-bonds-within-10",
         "week": "Week 1",
         "problem": "Exit ticket 2",
-        "helper": ""
+        "helper": "crow"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "5": "3",
+        "4": "2",
+        "6": "4"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -353,24 +348,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1",
         "K.OA.A.3"
        ],
-       "prompt": "Write 2 facts. The whole is last.",
-       "form_prompt": "Write 2 facts. The whole is last. (a) ___ + (b) ___ = (c) ___ (d) ___ + (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Count the dots. Write the number sentence.",
+       "form_prompt": "Count the dots. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 1; 3; and 1; 2; 3",
+       "answer": "3; 2; 5",
        "accept": [
-        "2; 1; 3; and 1; 2; 3",
-        "2, 1, 3, and 1, 2, 3"
+        "3; 2; 5",
+        "2; 3; 5",
+        "3, 2, 5",
+        "2, 3, 5"
        ],
-       "paper_answer": "2 + 1 = 3 and 1 + 2 = 3",
-       "answer_full": "2 + 1 = 3 and 1 + 2 = 3",
+       "paper_answer": "3 + 2 = 5",
+       "answer_full": "3 + 2 = 5",
        "points": 1,
-       "help": "Write 2 facts. The whole is last. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "read_aloud": "Write 2 facts. The whole is last. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "help": "Count the dots. Write the number sentence. What numbers are missing in the number sentence?",
+       "read_aloud": "Count the dots. Write the number sentence. What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -381,17 +377,21 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "K_Fact_families_addition_facts",
-        "title": "Fact families - addition facts",
-        "url": "/lessons/k-fact-families-addition-facts/",
-        "slug": "k-fact-families-addition-facts",
+        "id": "K_Number_bonds_within_10",
+        "title": "Number bonds within 10",
+        "url": "/lessons/k-number-bonds-within-10/",
+        "slug": "k-number-bonds-within-10",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "bar"
+        "problem": "You Do 1",
+        "helper": "dots_split"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "3": "2",
+        "4": "3",
+        "7": "5"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -409,47 +409,34 @@
      "key": "quiz-path-addition-subtraction-k/w02-key.pdf",
      "html": "quiz-path-addition-subtraction-k/w02.html",
      "key_html": "quiz-path-addition-subtraction-k/w02-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "k-number-bonds-within-10",
-       "id": "K_Number_bonds_within_10",
-       "title": "Number bonds within 10"
-      },
-      {
-       "slug": "k-systematic-number-bonds-within-10",
-       "id": "K_Systematic_number_bonds_within_10",
-       "title": "Systematic number bonds within 10"
-      },
-      {
        "slug": "k-number-bonds-to-10",
        "id": "K_Number_bonds_to_10",
        "title": "Number bonds to 10"
+      },
+      {
+       "slug": "k-addition-add-together",
+       "id": "K_Addition_add_together",
+       "title": "Addition - add together"
+      },
+      {
+       "slug": "k-addition-add-more",
+       "id": "K_Addition_add_more",
+       "title": "Addition - add more"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W02 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W02 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
+      "warn": 0,
+      "findings": [],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -458,212 +445,11 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no.",
-       "form_prompt": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. Yes No 3 + 1 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. 3 + 1 = 4, not 3. A bond to 3 is e.g. 2 + 1",
-       "points": 1,
-       "help": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. What is 3 plus 1?",
-       "read_aloud": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. What is 3 plus 1?",
-       "model_boxes": false,
-       "answer_line": "Yes No 3 + 1 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w02.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_Number_bonds_within_10",
-        "title": "Number bonds within 10",
-        "url": "/lessons/k-number-bonds-within-10/",
-        "slug": "k-number-bonds-within-10",
-        "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": "crow"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "3",
-        "4": "2",
-        "6": "4"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w02-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Count the dots. Write the number sentence.",
-       "form_prompt": "Count the dots. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 2; 5",
-       "accept": [
-        "3; 2; 5",
-        "3, 2, 5"
-       ],
-       "paper_answer": "3 + 2 = 5",
-       "answer_full": "3 + 2 = 5",
-       "points": 1,
-       "help": "Count the dots. Write the number sentence. What numbers are missing in the number sentence?",
-       "read_aloud": "Count the dots. Write the number sentence. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w02.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Number_bonds_within_10",
-        "title": "Number bonds within 10",
-        "url": "/lessons/k-number-bonds-within-10/",
-        "slug": "k-number-bonds-within-10",
-        "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "dots_split"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "2",
-        "4": "3",
-        "7": "5"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w02-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Complete the last 2 bonds to 5.",
-       "form_prompt": "Complete the last 2 bonds to 5. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1 + 4 = 5 and 0 + 5 = 5",
-       "answer_full": "1 + 4 = 5 and 0 + 5 = 5",
-       "points": 1,
-       "help": "Complete the last 2 bonds to 5.",
-       "read_aloud": "Complete the last 2 bonds to 5.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w02.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Systematic_number_bonds_within_10",
-        "title": "Systematic number bonds within 10",
-        "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "slug": "k-systematic-number-bonds-within-10",
-        "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "ladder"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Complete the bonds to 2.",
-       "form_prompt": "Complete the bonds to 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 + 0, 1 + 1, 0 + 2",
-       "answer_full": "2 + 0, 1 + 1, 0 + 2",
-       "points": 1,
-       "help": "Complete the bonds to 2.",
-       "read_aloud": "Complete the bonds to 2.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w02.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Systematic_number_bonds_within_10",
-        "title": "Systematic number bonds within 10",
-        "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "slug": "k-systematic-number-bonds-within-10",
-        "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "ladder"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w02-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
         "K.OA.A.4"
        ],
-       "prompt": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
-       "form_prompt": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have? Mo has ___ sweets.",
-       "form": "as on paper",
+       "prompt": "10 candies. Saad has 3. Mo has the rest. How many candies does Mo have?",
+       "form_prompt": "10 candies. Saad has 3. Mo has the rest. How many candies does Mo have? Mo has ___ candies.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "7",
@@ -673,16 +459,16 @@
        "paper_answer": "7 candies",
        "answer_full": "7 candies. 3 + 7 = 10",
        "points": 1,
-       "help": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
-       "read_aloud": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
+       "help": "10 candies. Saad has 3. Mo has the rest. How many candies does Mo have?",
+       "read_aloud": "10 candies. Saad has 3. Mo has the rest. How many candies does Mo have?",
        "model_boxes": false,
-       "answer_line": "Mo has ___ sweets.",
+       "answer_line": "Mo has ___ candies.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-path-addition-subtraction-k/w02.html",
-        "cell": "youdo-4"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
@@ -705,16 +491,16 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-k-w02-6",
-       "n": 6,
+       "id": "quiz-path-addition-subtraction-k-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.OA.A.4"
        ],
-       "prompt": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have?",
-       "form_prompt": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have? Mo has ___ sweets.",
-       "form": "as on paper",
+       "prompt": "10 candies. Saad has 2. Mo has the rest. How many candies does Mo have?",
+       "form_prompt": "10 candies. Saad has 2. Mo has the rest. How many candies does Mo have? Mo has ___ candies.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -724,16 +510,16 @@
        "paper_answer": "8 candies",
        "answer_full": "8 candies. 2 + 8 = 10",
        "points": 1,
-       "help": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have?",
-       "read_aloud": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have?",
+       "help": "10 candies. Saad has 2. Mo has the rest. How many candies does Mo have?",
+       "read_aloud": "10 candies. Saad has 2. Mo has the rest. How many candies does Mo have?",
        "model_boxes": false,
-       "answer_line": "Mo has ___ sweets.",
+       "answer_line": "Mo has ___ candies.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-path-addition-subtraction-k/w02.html",
-        "cell": "youdo-5"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
@@ -754,78 +540,27 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w03": {
-     "name": "Week 3 quiz",
-     "week": 3,
-     "unit_week": 3,
-     "block": null,
-     "subtitle": "Addition and subtraction pathway · review day",
-     "paper": "quiz-path-addition-subtraction-k/w03.pdf",
-     "key": "quiz-path-addition-subtraction-k/w03-key.pdf",
-     "html": "quiz-path-addition-subtraction-k/w03.html",
-     "key_html": "quiz-path-addition-subtraction-k/w03-key.html",
-     "pages": 3,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "k-addition-add-together",
-       "id": "K_Addition_add_together",
-       "title": "Addition - add together"
       },
       {
-       "slug": "k-addition-add-more",
-       "id": "K_Addition_add_more",
-       "title": "Addition - add more"
-      },
-      {
-       "slug": "k-subtraction-find-a-part",
-       "id": "K_Subtraction_find_a_part",
-       "title": "Subtraction - find a part"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 2,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W03 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W03 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-path-addition-subtraction-k-w03-1",
-       "n": 1,
+       "id": "quiz-path-addition-subtraction-k-w02-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.OA.A.1"
        ],
        "prompt": "The parts are 3 and 6. Write the whole in the top circle.",
-       "form_prompt": "The parts are 3 and 6. Write the whole in the top circle.",
+       "form_prompt": "The parts are 3 and 6. Write the whole in the top circle. Type the whole.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "9 in the top circle",
+       "answer": "9",
        "accept": [
-        "9 in the top circle"
+        "9",
+        "nine",
+        "9 in the top circle",
+        "3 + 6 = 9",
+        "6 + 3 = 9"
        ],
        "paper_answer": "9 in the top circle",
        "answer_full": "9 in the top circle. 3 + 6 = 9",
@@ -838,15 +573,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w03.html",
-        "cell": "youdo-0"
+        "html": "quiz-path-addition-subtraction-k/w02.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
         "url": "/lessons/k-addition-add-together/",
         "slug": "k-addition-add-together",
-        "week": "Week 3",
+        "week": "Week 2",
         "problem": "Exit ticket 2",
         "helper": "pw"
        },
@@ -862,8 +597,8 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-k-w03-2",
-       "n": 2,
+       "id": "quiz-path-addition-subtraction-k-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -874,10 +609,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 white, 2 brown. 7 bears in all. 5; 2; 7",
+       "answer": "5; 2; 7",
        "accept": [
-        "5 white, 2 brown. 7 bears in all. 5; 2; 7",
-        "5 white, 2 brown. 7 bears in all. 5, 2, 7"
+        "5; 2; 7",
+        "5, 2, 7",
+        "2; 5; 7",
+        "2, 5, 7",
+        "5 + 2 = 7",
+        "2 + 5 = 7"
        ],
        "paper_answer": "5 white, 2 brown",
        "answer_full": "5 white, 2 brown. 7 bears in all. 5 + 2 = 7",
@@ -886,19 +625,19 @@
        "read_aloud": "How many bears in all? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w03.html",
-        "cell": "youdo-1"
+        "html": "quiz-path-addition-subtraction-k/w02.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
         "url": "/lessons/k-addition-add-together/",
         "slug": "k-addition-add-together",
-        "week": "Week 3",
+        "week": "Week 2",
         "problem": "You Do 1",
         "helper": "two"
        },
@@ -914,8 +653,8 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-k-w03-3",
-       "n": 3,
+       "id": "quiz-path-addition-subtraction-k-w02-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -942,15 +681,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w03.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-addition-subtraction-k/w02.html",
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
         "slug": "k-addition-add-more",
-        "week": "Week 3",
+        "week": "Week 2",
         "problem": "You Do 3",
         "helper": "tfs"
        },
@@ -966,8 +705,8 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-k-w03-4",
-       "n": 4,
+       "id": "quiz-path-addition-subtraction-k-w02-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -994,15 +733,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w03.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-addition-subtraction-k/w02.html",
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
         "slug": "k-addition-add-more",
-        "week": "Week 3",
+        "week": "Week 2",
         "problem": "You Do 3",
         "helper": "tfs"
        },
@@ -1012,6 +751,281 @@
         "6": "5",
         "7": "6"
        },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Addition and subtraction pathway · review day",
+     "paper": "quiz-path-addition-subtraction-k/w03.pdf",
+     "key": "quiz-path-addition-subtraction-k/w03-key.pdf",
+     "html": "quiz-path-addition-subtraction-k/w03.html",
+     "key_html": "quiz-path-addition-subtraction-k/w03-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-addition-problems",
+       "id": "K_Addition_problems",
+       "title": "Addition problems"
+      },
+      {
+       "slug": "k-find-a-part",
+       "id": "K_Find_a_part",
+       "title": "Find a part"
+      },
+      {
+       "slug": "k-subtraction-find-a-part",
+       "id": "K_Subtraction_find_a_part",
+       "title": "Subtraction - find a part"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-addition-subtraction-k-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "5 children are on a bus. Then 3 more get on. How many now?",
+       "form_prompt": "5 children are on a bus. Then 3 more get on. How many now? (a) ___ + (b) ___ = (c) ___ children. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 3; 8",
+       "accept": [
+        "5; 3; 8",
+        "5, 3, 8",
+        "3; 5; 8",
+        "3, 5, 8",
+        "5 + 3 = 8",
+        "3 + 5 = 8"
+       ],
+       "paper_answer": "8 children now",
+       "answer_full": "5 + 3 = 8. 8 children now",
+       "points": 1,
+       "help": "5 children are on a bus. Then 3 more get on. How many now?",
+       "read_aloud": "5 children are on a bus. Then 3 more get on. How many now?",
+       "model_boxes": false,
+       "answer_line": "___ + ___ = ___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-k/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Addition_problems",
+        "title": "Addition problems",
+        "url": "/lessons/k-addition-problems/",
+        "slug": "k-addition-problems",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": "story"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "3",
+        "6": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-k-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "How many candies in total?",
+       "form_prompt": "How many candies in total? Majid has 8. Joud has 2. (a) ___ + (b) ___ = (c) ___ candies Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 2; 10",
+       "accept": [
+        "8; 2; 10",
+        "8;2;10",
+        "8, 2, 10",
+        "2; 8; 10",
+        "2;8;10",
+        "2, 8, 10"
+       ],
+       "paper_answer": "10 candies",
+       "answer_full": "8 + 2 = 10. 10 candies",
+       "points": 1,
+       "help": "How many candies in total?",
+       "read_aloud": "How many candies in total?",
+       "model_boxes": false,
+       "answer_line": "___ + ___ = ___ candies",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-k/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Addition_problems",
+        "title": "Addition problems",
+        "url": "/lessons/k-addition-problems/",
+        "slug": "k-addition-problems",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "story"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-k-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "The whole is 5. One part is 2. Find the other part.",
+       "form_prompt": "The whole is 5. One part is 2. Find the other part. If the whole is 5 and 2 is a part, then the other part is ___ .",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3. 2 + 3 = 5",
+       "points": 1,
+       "help": "The whole is 5. One part is 2. Find the other part. What is if the whole is 5 and 2 is a part, then the other part?",
+       "read_aloud": "The whole is 5. One part is 2. Find the other part. What is if the whole is 5 and 2 is a part, then the other part?",
+       "model_boxes": false,
+       "answer_line": "If the whole is 5 and 2 is a part, then the other part is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-k/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Find_a_part",
+        "title": "Find a part",
+        "url": "/lessons/k-find-a-part/",
+        "slug": "k-find-a-part",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-k-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Complete the number sentence.",
+       "form_prompt": "Complete the number sentence. 3 + ___ = 7",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
+       "points": 1,
+       "help": "Complete the number sentence. What number is missing in 3 plus box equals 7?",
+       "read_aloud": "Complete the number sentence. What number is missing in 3 plus box equals 7?",
+       "model_boxes": false,
+       "answer_line": "3 + ___ = 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-k/w03.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Find_a_part",
+        "title": "Find a part",
+        "url": "/lessons/k-find-a-part/",
+        "slug": "k-find-a-part",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1127,32 +1141,50 @@
      "key": "quiz-path-addition-subtraction-k/w04-key.pdf",
      "html": "quiz-path-addition-subtraction-k/w04.html",
      "key_html": "quiz-path-addition-subtraction-k/w04-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "k-subtraction-take-away-cross-out-how-many-left",
-       "id": "K_Subtraction_take_away_cross_out",
-       "title": "Subtraction - take away cross out (How many left )"
-      },
-      {
        "slug": "k-subtraction-take-away-how-many-left",
        "id": "K_Subtraction_take_away_How_many_left",
        "title": "Subtraction - take away (How many left )"
       },
       {
-       "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
-       "id": "K_Add_subtract_within_5_column",
-       "title": "Add and subtract within 5 written vertically (column form)"
+       "slug": "k-doubles",
+       "id": "K_Doubles",
+       "title": "Doubles"
+      },
+      {
+       "slug": "k-add-by-counting-on-within-20",
+       "id": "K_Add_by_counting_on_within_20",
+       "title": "Add by counting on within 10"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 5,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W04 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
        {
         "level": "WARN",
         "where": "quiz-path-addition-subtraction-k W04 5",
@@ -1167,7 +1199,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -1176,25 +1208,26 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.2"
        ],
-       "prompt": "7 apples. 3 are eaten. Cross out 3 apples. Count how many are left.",
-       "form_prompt": "7 apples. 3 are eaten. Cross out 3 apples. Count how many are left. Now there are ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "7 apples on a tree. 3 fall down. Write how many are left.",
+       "form_prompt": "7 apples on a tree. 3 fall down. Write how many are left. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "7; 3; 4",
        "accept": [
-        "4"
+        "7; 3; 4",
+        "7, 3, 4"
        ],
-       "paper_answer": "Cross out 3",
-       "answer_full": "Cross out 3. First 7, then 3 taken away, now 4.",
+       "paper_answer": "7 − 3 = 4",
+       "answer_full": "7 − 3 = 4. 4 apples are left.",
        "points": 1,
-       "help": "7 apples. 3 are eaten. Cross out 3 apples. Count how many are left. What are now there?",
-       "read_aloud": "7 apples. 3 are eaten. Cross out 3 apples. Count how many are left. What are now there?",
+       "help": "7 apples on a tree. 3 fall down. Write how many are left. What numbers are missing in the number sentence?",
+       "read_aloud": "7 apples on a tree. 3 fall down. Write how many are left. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "Now there are ___ .",
-       "scoring": "auto",
+       "answer_line": null,
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1202,20 +1235,20 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
-        "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "slug": "k-subtraction-take-away-cross-out-how-many-left",
+        "id": "K_Subtraction_take_away_How_many_left",
+        "title": "Subtraction - take away (How many left )",
+        "url": "/lessons/k-subtraction-take-away-how-many-left/",
+        "slug": "k-subtraction-take-away-how-many-left",
         "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": "plain_row"
+        "problem": "You Do 6",
+        "helper": "rowx"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "3",
+        "2": "3",
         "9": "7",
-        "5": "4"
+        "7": "4"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1228,25 +1261,26 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.2"
        ],
-       "prompt": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left.",
-       "form_prompt": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. Now there are ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "8 apples on a tree. 3 fall down. Write how many are left.",
+       "form_prompt": "8 apples on a tree. 3 fall down. Write how many are left. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "8; 3; 5",
        "accept": [
-        "6"
+        "8; 3; 5",
+        "8, 3, 5"
        ],
-       "paper_answer": "Cross out 2",
-       "answer_full": "Cross out 2. First 8, then 2 taken away, now 6.",
+       "paper_answer": "8 − 3 = 5",
+       "answer_full": "8 − 3 = 5. 5 apples are left.",
        "points": 1,
-       "help": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. What are now there?",
-       "read_aloud": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. What are now there?",
+       "help": "8 apples on a tree. 3 fall down. Write how many are left. What numbers are missing in the number sentence?",
+       "read_aloud": "8 apples on a tree. 3 fall down. Write how many are left. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "Now there are ___ .",
-       "scoring": "auto",
+       "answer_line": null,
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1254,20 +1288,20 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
-        "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "slug": "k-subtraction-take-away-cross-out-how-many-left",
+        "id": "K_Subtraction_take_away_How_many_left",
+        "title": "Subtraction - take away (How many left )",
+        "url": "/lessons/k-subtraction-take-away-how-many-left/",
+        "slug": "k-subtraction-take-away-how-many-left",
         "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": "plain_row"
+        "problem": "You Do 6",
+        "helper": "rowx"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "2",
+        "2": "3",
         "9": "8",
-        "5": "6"
+        "7": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1280,45 +1314,40 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.2"
+        "K.OA.A.1"
        ],
-       "prompt": "Cross out 2. Write how many are left.",
-       "form_prompt": "Cross out 2. Write how many are left. 2 − 2 = ___",
+       "prompt": "Use counters to help. Complete.",
+       "form_prompt": "Use counters to help. Complete. Double ___ is 4.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "0",
+       "answer": "2",
        "accept": [
-        "0"
+        "2"
        ],
-       "paper_answer": "2 − 2 = 0",
-       "answer_full": "2 − 2 = 0",
+       "paper_answer": "2",
+       "answer_full": "2. Double 2 is 4.",
        "points": 1,
-       "help": "Cross out 2. Write how many are left. What is 2 minus 2?",
-       "read_aloud": "Cross out 2. Write how many are left. What is 2 minus 2?",
+       "help": "Use counters to help. Complete.",
+       "read_aloud": "Use counters to help. Complete.",
        "model_boxes": false,
-       "answer_line": "2 − 2 = ___",
+       "answer_line": "Double ___ is 4.",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w04.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
-        "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "slug": "k-subtraction-take-away-how-many-left",
+        "id": "K_Doubles",
+        "title": "Doubles",
+        "url": "/lessons/k-doubles/",
+        "slug": "k-doubles",
         "week": "Week 4",
         "problem": "You Do 3",
-        "helper": "tfx"
+        "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "2"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1330,26 +1359,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.2"
+        "K.OA.A.1"
        ],
-       "prompt": "10 cars in the parking lot. 2 cars leave. Write how many are left.",
-       "form_prompt": "10 cars in the parking lot. 2 cars leave. Write how many are left. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "I double a number. I get 8. Find the number.",
+       "form_prompt": "I double a number. I get 8. Find the number. Double ___ is 8.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 2; 8",
+       "answer": "4",
        "accept": [
-        "10; 2; 8",
-        "10, 2, 8"
+        "4"
        ],
-       "paper_answer": "10 − 2 = 8",
-       "answer_full": "10 − 2 = 8. 8 cars are left.",
+       "paper_answer": "4",
+       "answer_full": "4. Double 4 is 8 (4 + 4 = 8).",
        "points": 1,
-       "help": "10 cars in the parking lot. 2 cars leave. Write how many are left. What numbers are missing in the number sentence?",
-       "read_aloud": "10 cars in the parking lot. 2 cars leave. Write how many are left. What numbers are missing in the number sentence?",
+       "help": "I double a number. I get 8. Find the number.",
+       "read_aloud": "I double a number. I get 8. Find the number.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "teacher",
+       "answer_line": "Double ___ is 8.",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1357,20 +1385,17 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
-        "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "slug": "k-subtraction-take-away-how-many-left",
+        "id": "K_Doubles",
+        "title": "Doubles",
+        "url": "/lessons/k-doubles/",
+        "slug": "k-doubles",
         "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": "rowx"
+        "problem": "Exit ticket 2",
+        "helper": "Name"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "2",
-        "6": "8"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1382,24 +1407,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.5"
+        "K.OA.A.2",
+        "K.OA.A.1"
        ],
-       "prompt": "Count. Write the answer.",
-       "form_prompt": "Count. Write the answer.",
+       "prompt": "Ring 4. Draw 4 jumps. Find 4 + 4.",
+       "form_prompt": "Ring 4. Draw 4 jumps. Find 4 + 4. 4 + 4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "8",
        "accept": [
-        "2"
+        "8"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Count. Write the answer.",
-       "read_aloud": "Count. Write the answer.",
+       "help": "Ring 4. Draw 4 jumps. Find 4 + 4. What is 4 plus 4?",
+       "read_aloud": "Ring 4. Draw 4 jumps. Find 4 + 4. What is 4 plus 4?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "4 + 4 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1408,13 +1434,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Add_subtract_within_5_column",
-        "title": "Add and subtract within 5 written vertically (column form)",
-        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "slug": "k-add-by-counting-on-within-20",
         "week": "Week 4",
-        "problem": "Exit ticket 2",
-        "helper": "col"
+        "problem": "You Do 4",
+        "helper": "line"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1430,39 +1456,41 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.5"
+        "K.OA.A.2",
+        "K.OA.A.1"
        ],
-       "prompt": "Write the answer.",
-       "form_prompt": "Write the answer.",
+       "prompt": "Find 6 + 3. Circle the answer.",
+       "form_prompt": "Find 6 + 3. Circle the answer.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
+       "kind": "choice",
+       "choices": [
+        "8",
+        "9",
+        "10"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
        "points": 1,
-       "help": "Write the answer.",
-       "read_aloud": "Write the answer.",
+       "help": "Find 6 + 3. Circle the answer. Is it 8, 9 or 10?",
+       "read_aloud": "Find 6 + 3. Circle the answer. Is it 8, 9 or 10?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "8 9 10",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w04.html",
-        "cell": "youdo-5"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "K_Add_subtract_within_5_column",
-        "title": "Add and subtract within 5 written vertically (column form)",
-        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "slug": "k-add-by-counting-on-within-20",
         "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": "col"
+        "problem": "You Do 5",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1485,369 +1513,6 @@
      "html": "quiz-path-addition-subtraction-k/w05.html",
      "key_html": "quiz-path-addition-subtraction-k/w05-key.html",
      "pages": 3,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "k-add-or-subtract-1-or-2",
-       "id": "K_Add_or_subtract_1_or_2",
-       "title": "Add or subtract 1 or 2"
-      },
-      {
-       "slug": "k-add-by-counting-on-within-20",
-       "id": "K_Add_by_counting_on_within_20",
-       "title": "Add by counting on within 10"
-      },
-      {
-       "slug": "k-doubles",
-       "id": "K_Doubles",
-       "title": "Doubles"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W05 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W05 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W05 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W05 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-path-addition-subtraction-k-w05-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.5"
-       ],
-       "prompt": "Circle 6. Draw 2 jumps back.",
-       "form_prompt": "Circle 6. Draw 2 jumps back. 6 − 2 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "6 − 2 = 4",
-       "answer_full": "6 − 2 = 4",
-       "points": 1,
-       "help": "Circle 6. Draw 2 jumps back. What is 6 minus 2?",
-       "read_aloud": "Circle 6. Draw 2 jumps back. What is 6 minus 2?",
-       "model_boxes": false,
-       "answer_line": "6 − 2 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w05.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_Add_or_subtract_1_or_2",
-        "title": "Add or subtract 1 or 2",
-        "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "slug": "k-add-or-subtract-1-or-2",
-        "week": "Week 5",
-        "problem": "You Do 4",
-        "helper": "nlj"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "8": "6",
-        "6": "4"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w05-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.5"
-       ],
-       "prompt": "Circle 7. Draw 2 jumps back.",
-       "form_prompt": "Circle 7. Draw 2 jumps back. 7 − 2 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "7 − 2 = 5",
-       "answer_full": "7 − 2 = 5",
-       "points": 1,
-       "help": "Circle 7. Draw 2 jumps back. What is 7 minus 2?",
-       "read_aloud": "Circle 7. Draw 2 jumps back. What is 7 minus 2?",
-       "model_boxes": false,
-       "answer_line": "7 − 2 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w05.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Add_or_subtract_1_or_2",
-        "title": "Add or subtract 1 or 2",
-        "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "slug": "k-add-or-subtract-1-or-2",
-        "week": "Week 5",
-        "problem": "You Do 4",
-        "helper": "nlj"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "8": "7",
-        "6": "5"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w05-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.2",
-        "K.OA.A.1"
-       ],
-       "prompt": "Count on from 7. Find 7 + 2.",
-       "form_prompt": "Count on from 7. Find 7 + 2. 7 + 2 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "9",
-       "accept": [
-        "9"
-       ],
-       "paper_answer": "9",
-       "answer_full": "9",
-       "points": 1,
-       "help": "Count on from 7. Find 7 + 2. What is 7 plus 2?",
-       "read_aloud": "Count on from 7. Find 7 + 2. What is 7 plus 2?",
-       "model_boxes": false,
-       "answer_line": "7 + 2 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w05.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "slug": "k-add-by-counting-on-within-20",
-        "week": "Week 5",
-        "problem": "You Do 2",
-        "helper": "line"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w05-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.2",
-        "K.OA.A.1"
-       ],
-       "prompt": "Sam has 5 shells. Then Sam gets 2 more. How many now?",
-       "form_prompt": "Sam has 5 shells. Then Sam gets 2 more. How many now? 5 + 2 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Sam has 5 shells. Then Sam gets 2 more. How many now? What is 5 plus 2?",
-       "read_aloud": "Sam has 5 shells. Then Sam gets 2 more. How many now? What is 5 plus 2?",
-       "model_boxes": false,
-       "answer_line": "5 + 2 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w05.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "slug": "k-add-by-counting-on-within-20",
-        "week": "Week 5",
-        "problem": "You Do 3",
-        "helper": "kbar"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w05-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Circle the double.",
-       "form_prompt": "Circle the double. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "middle",
-       "accept": [
-        "middle"
-       ],
-       "paper_answer": "the middle domino",
-       "answer_full": "the middle domino (4 and 4)",
-       "points": 1,
-       "help": "Circle the double.",
-       "read_aloud": "Circle the double.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w05.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "K_Doubles",
-        "title": "Doubles",
-        "url": "/lessons/k-doubles/",
-        "slug": "k-doubles",
-        "week": "Week 5",
-        "problem": "You Do 2",
-        "helper": "side_by_side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w05-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Complete the sentence.",
-       "form_prompt": "Complete the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Double 0 is 0",
-       "answer_full": "Double 0 is 0.",
-       "points": 1,
-       "help": "Complete the sentence. What is double 0?",
-       "read_aloud": "Complete the sentence. What is double 0?",
-       "model_boxes": false,
-       "answer_line": "Double 0 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w05.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "K_Doubles",
-        "title": "Doubles",
-        "url": "/lessons/k-doubles/",
-        "slug": "k-doubles",
-        "week": "Week 5",
-        "problem": "You Do 4",
-        "helper": "domino"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w06": {
-     "name": "Week 6 quiz",
-     "week": 6,
-     "unit_week": 6,
-     "block": null,
-     "subtitle": "Addition and subtraction pathway · review day",
-     "paper": "quiz-path-addition-subtraction-k/w06.pdf",
-     "key": "quiz-path-addition-subtraction-k/w06-key.pdf",
-     "html": "quiz-path-addition-subtraction-k/w06.html",
-     "key_html": "quiz-path-addition-subtraction-k/w06-key.html",
-     "pages": 3,
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
@@ -1859,70 +1524,76 @@
        "title": "Subtraction - counting back"
       },
       {
-       "slug": "k-subtraction-finding-the-difference",
-       "id": "K_Subtraction_finding_the_difference",
-       "title": "Subtraction - finding the difference"
+       "slug": "k-add-or-subtract-1-or-2",
+       "id": "K_Add_or_subtract_1_or_2",
+       "title": "Add or subtract 1 or 2"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W06",
+        "where": "quiz-path-addition-subtraction-k W05",
         "rule": "count",
         "msg": "5 questions (pathway: 6)"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W06 1",
+        "where": "quiz-path-addition-subtraction-k W05 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W06 1",
+        "where": "quiz-path-addition-subtraction-k W05 1",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W06 2",
+        "where": "quiz-path-addition-subtraction-k W05 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W06 2",
+        "where": "quiz-path-addition-subtraction-k W05 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W06 3",
+        "where": "quiz-path-addition-subtraction-k W05 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W06 4",
+        "where": "quiz-path-addition-subtraction-k W05 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W05 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-addition-subtraction-k W06 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-path-addition-subtraction-k W05 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
-       "id": "quiz-path-addition-subtraction-k-w06-1",
+       "id": "quiz-path-addition-subtraction-k-w05-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -1950,7 +1621,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w06.html",
+        "html": "quiz-path-addition-subtraction-k/w05.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -1958,7 +1629,7 @@
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
         "slug": "k-subtraction-counting-back",
-        "week": "Week 6",
+        "week": "Week 5",
         "problem": "Exit ticket 2",
         "helper": "nl10"
        },
@@ -1971,7 +1642,7 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-k-w06-2",
+       "id": "quiz-path-addition-subtraction-k-w05-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -1999,7 +1670,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w06.html",
+        "html": "quiz-path-addition-subtraction-k/w05.html",
         "cell": "youdo-1"
        },
        "source_lesson": {
@@ -2007,7 +1678,7 @@
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
         "slug": "k-subtraction-counting-back",
-        "week": "Week 6",
+        "week": "Week 5",
         "problem": "You Do 5",
         "helper": "line"
        },
@@ -2020,102 +1691,96 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-k-w06-3",
+       "id": "quiz-path-addition-subtraction-k-w05-3",
        "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
-       "prompt": "Find the difference.",
-       "form_prompt": "Find the difference. The difference between 10 and 7 is (a) ___ . 10 − 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle 7. Draw 2 jumps back.",
+       "form_prompt": "Circle 7. Draw 2 jumps back. 7 − 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 3",
+       "answer": "5",
        "accept": [
-        "3; 3",
-        "3, 3"
+        "5"
        ],
-       "paper_answer": "3",
-       "answer_full": "3. 10 − 7 = 3.",
+       "paper_answer": "7 − 2 = 5",
+       "answer_full": "7 − 2 = 5",
        "points": 1,
-       "help": "Find the difference. What is the difference between 10 and 7? What is 10 minus 7?",
-       "read_aloud": "Find the difference. What is the difference between 10 and 7? What is 10 minus 7?",
+       "help": "Circle 7. Draw 2 jumps back. What is 7 minus 2?",
+       "read_aloud": "Circle 7. Draw 2 jumps back. What is 7 minus 2?",
        "model_boxes": false,
-       "answer_line": "The difference between 10 and 7 is ___ . 10 − 7 = ___",
+       "answer_line": "7 − 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w06.html",
+        "html": "quiz-path-addition-subtraction-k/w05.html",
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Subtraction_finding_the_difference",
-        "title": "Subtraction - finding the difference",
-        "url": "/lessons/k-subtraction-finding-the-difference/",
-        "slug": "k-subtraction-finding-the-difference",
-        "week": "Week 6",
-        "problem": "You Do 5",
-        "helper": "diff_rows"
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "slug": "k-add-or-subtract-1-or-2",
+        "week": "Week 5",
+        "problem": "You Do 4",
+        "helper": "nlj"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "same lesson problem as another assessment, new numbers",
+       "numbers_changed": {
+        "8": "7",
+        "6": "5"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-k-w06-4",
+       "id": "quiz-path-addition-subtraction-k-w05-4",
        "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
-       "prompt": "Circle the difference between 9 and 5.",
-       "form_prompt": "Circle the difference between 9 and 5.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 4",
-        "b) 14",
-        "c) 5"
-       ],
-       "answer": "a) 4",
+       "prompt": "Write the answer.",
+       "form_prompt": "Write the answer. 2 + 1 = (a) ___ 4 − 2 = (b) ___ 3 − 3 = (c) ___ 3 + 2 = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2; 0; 5",
        "accept": [
-        "a) 4",
-        "a",
-        "4"
+        "3; 2; 0; 5",
+        "3, 2, 0, 5"
        ],
-       "paper_answer": "a) 4",
-       "answer_full": "a) 4",
+       "paper_answer": "5",
+       "answer_full": "2 + 1 = 3 · 4 − 2 = 2 · 3 − 3 = 0 · 3 + 2 = 5",
        "points": 1,
-       "help": "Circle the difference between 9 and 5. Is it a) 4, b) 14 or c) 5?",
-       "read_aloud": "Circle the difference between 9 and 5. Is it a) 4, b) 14 or c) 5?",
+       "help": "Write the answer. What is 2 plus 1? What is 4 minus 2?",
+       "read_aloud": "Write the answer. What is 2 plus 1? What is 4 minus 2?",
        "model_boxes": false,
-       "answer_line": "a) 4 b) 14 c) 5",
+       "answer_line": "2 + 1 = ___ 4 − 2 = ___ 3 − 3 = ___ 3 + 2 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w06.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "K_Subtraction_finding_the_difference",
-        "title": "Subtraction - finding the difference",
-        "url": "/lessons/k-subtraction-finding-the-difference/",
-        "slug": "k-subtraction-finding-the-difference",
-        "week": "Week 6",
-        "problem": "You Do 4",
-        "helper": "diff_rows"
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "slug": "k-add-or-subtract-1-or-2",
+        "week": "Week 5",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2123,47 +1788,47 @@
        }
       },
       {
-       "id": "quiz-path-addition-subtraction-k-w06-5",
+       "id": "quiz-path-addition-subtraction-k-w05-5",
        "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
-       "prompt": "Tom has 12 crayons. Max has 15 crayons. Find the difference.",
-       "form_prompt": "Tom has 12 crayons. Max has 15 crayons. Find the difference. The difference between 15 and 12 is ___ .",
+       "prompt": "Circle 2. Draw 2 jumps forward.",
+       "form_prompt": "Circle 2. Draw 2 jumps forward. 2 + 2 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2 + 2 = 4",
+       "answer_full": "2 + 2 = 4",
        "points": 1,
-       "help": "Tom has 12 crayons. Max has 15 crayons. Find the difference. What is the difference between 15 and 12?",
-       "read_aloud": "Tom has 12 crayons. Max has 15 crayons. Find the difference. What is the difference between 15 and 12?",
+       "help": "Circle 2. Draw 2 jumps forward. What is 2 plus 2?",
+       "read_aloud": "Circle 2. Draw 2 jumps forward. What is 2 plus 2?",
        "model_boxes": false,
-       "answer_line": "The difference between 15 and 12 is ___ .",
+       "answer_line": "2 + 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w06.html",
+        "html": "quiz-path-addition-subtraction-k/w05.html",
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Subtraction_finding_the_difference",
-        "title": "Subtraction - finding the difference",
-        "url": "/lessons/k-subtraction-finding-the-difference/",
-        "slug": "k-subtraction-finding-the-difference",
-        "week": "Week 6",
-        "problem": "You Do 6",
-        "helper": "diff_rows"
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "slug": "k-add-or-subtract-1-or-2",
+        "week": "Week 5",
+        "problem": "You Do 5",
+        "helper": "nlj"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2180,11 +1845,11 @@
  "lessons_per_week": 3,
  "skipped_optional": [
   "k-introduce-parts-and-wholes",
-  "k-addition-problems",
-  "k-find-a-part",
-  "k-fact-families-the-eight-facts",
+  "k-fact-families-addition-facts",
+  "k-systematic-number-bonds-within-10",
+  "k-subtraction-take-away-cross-out-how-many-left",
   "k-subtraction-on-a-number-line",
-  "k-missing-number-problems"
+  "k-add-and-subtract-within-5-written-vertically-column-form"
  ],
  "left_out": []
 }

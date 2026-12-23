@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Ben correct?",
+   "ask": "” Is Bilal correct?",
    "look_for": {
     "right": "No. There are 2 halves in each whole, so 6 halves in 3. 3 ÷ 0.5 = 6.",
     "mistake": "Guesses without looking at the picture."
@@ -169,7 +169,7 @@
    "ask": "Is 3 ÷ 0.5 equal to 1.5?",
    "look_for": {
     "right": "1: 2 · 2: 4 · 3: 27 ÷ 9 = 3 · 4: No. There are 2 halves in each whole, so 6 halves in 3. 3 ÷ 0.5 = 6.",
-    "mistake": "Says yes to Ben: halves 3 instead of counting the halves in 3."
+    "mistake": "Says yes to Bilal: halves 3 instead of counting the halves in 3."
    }
   },
   {

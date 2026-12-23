@@ -63,7 +63,7 @@ L = dict(
         dict(prompt="Order the shapes by area. Start with the smallest.",
              svg=shapes(["#####", "#####"], ["####", "####", "####"], ["####", "#  #", "#  #"], cell=30, gap=36),
              work=fr("{B}, {B}, {B}"), a="C (8), A (10), B (12)"),
-        dict(prompt="Tiny says: “A is longer, so A has the greater area.” Is Tiny right? Explain.",
+        dict(prompt="Rashid says: “A is longer, so A has the greater area.” Is Rashid right? Explain.",
              svg=shapes(["#######"], ["###", "###", "###"], cell=30, gap=40), work=yes_no() + lines(1),
              a="No. A covers 7 squares. B covers 9 squares. B has the greater area."),
     ],
@@ -122,7 +122,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles and squared paper on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: compare 2 areas and the shaded shape on the grid (★★). Leave the school plans (★★★) until counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>9 &gt; 7: counts and compares with a symbol.</li><li>B (9) beats a long shape (8): compares by counting, not by looks.</li></ul>
-<h4>Show call</h4><p>Show Tiny's long shape. “True or false? How do you know?” (False: 7 &lt; 9.)</p>""",
+<h4>Show call</h4><p>Show Rashid's long shape. “True or false? How do you know?” (False: 7 &lt; 9.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Shape ___ has the greater area. ___ &gt; ___.” “The areas are equal: ___ = ___.”</p><h4>Support</h4><p>Square tiles, squared paper, a pencil to dot each square.</p>""",
 }
@@ -162,9 +162,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we order 3 areas.", point="C 8, A 10, B 12. Write the counts, then order the numbers.",
         say="“Write the count under each shape first.”", ell="Frame: “___ is the smallest.”", tier2="Order the numbers on a number line.",
         watch="Ordering by width. Response: “Use the counts, not the looks.”", tools=[GR(15, 3)]),
-    _gd(intro="In this problem we check Tiny and explain.", point="A is longer but covers 7 squares; B covers 9. B has the greater area.",
-        say="“Is longer the same as more area?”", student="“Tiny is not right. 7 is less than 9.”", ell="Frame: “Tiny is not right because ___.”",
-        tier2="Tiles for both shapes.", watch="Agreeing with Tiny. Response: “Count A. Count B. Which is more?”", tools=[GR(7, 7)]),
+    _gd(intro="In this problem we check Rashid and explain.", point="A is longer but covers 7 squares; B covers 9. B has the greater area.",
+        say="“Is longer the same as more area?”", student="“Rashid is not right. 7 is less than 9.”", ell="Frame: “Rashid is not right because ___.”",
+        tier2="Tiles for both shapes.", watch="Agreeing with Rashid. Response: “Count A. Count B. Which is more?”", tools=[GR(7, 7)]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the greater area.", point="★ A covers 6 squares, B covers 8. B is greater.",

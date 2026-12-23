@@ -45,7 +45,7 @@
    "n": 2,
    "prompt": "Circle True or False.",
    "kind": "text",
-   "answer_line": "240 ÷ 80 = 30   True False",
+   "answer_line": "120 ÷ 4 = 3   True False",
    "read_aloud": "Say: \"Circle True or False.\"",
    "ccss": "3.OA.B.6, 3.OA.C.7",
    "source_lesson": {
@@ -53,9 +53,9 @@
     "url": "lessons/g2-link-multiplication-and-division/",
     "problem": "Exit 2"
    },
-   "answer": "False. 240 ÷ 80 = 3.",
-   "answer_full": "False. 240 ÷ 80 = 3.",
-   "work": "<p class=\"frame\">240 ÷ 80 = 30&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "answer": "False. 120 ÷ 4 = 30.",
+   "answer_full": "False. 120 ÷ 4 = 30.",
+   "work": "<p class=\"frame\">120 ÷ 4 = 3&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
    "teacher": {
     "introduce": "In this problem we check a fact.",
     "ell": "Read the question aloud.",

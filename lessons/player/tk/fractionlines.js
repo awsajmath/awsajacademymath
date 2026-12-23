@@ -15,7 +15,9 @@
   if (!document.getElementById('tk-css-fractionlines')) {
     const st = document.createElement('style'); st.id = 'tk-css-fractionlines';
     st.textContent = `.wyt[data-tool="fractionlines"] .wy-gear .wy-c[data-ck="dens"] .wy-seg { flex-wrap: wrap; }
-.wyt[data-tool="fractionlines"] .wy-gear .wy-c[data-ck="dens"] .wy-seg button { white-space: nowrap; }`;
+.wyt[data-tool="fractionlines"] .wy-gear .wy-c[data-ck="dens"] .wy-seg button { white-space: nowrap; }
+.wyt[data-tool="fractionlines"] .fl-mk.ans, .wyt[data-tool="fractionlines"] .fl-ml.ans { fill: var(--dm-blue); }
+.wyt[data-tool="fractionlines"] .fl-ans .w1-fbar { stroke: var(--dm-blue); }`;
     document.head.appendChild(st);
   }
   // the drawing is 920 wide, or narrower when its room is tall (fewer lines): then the picture draws bigger (fluid)
@@ -40,9 +42,13 @@
       const marks = (Array.isArray(cfg.marks) ? cfg.marks : cfg.marks != null ? [cfg.marks] : []).map(m => {
         const fr = fracOf(m); if (!fr || !fr[1]) return null; const v = fr[0] / fr[1]; if (v < 0 || v > to) return null;
         let li = dens.indexOf(fr[1]); if (li < 0) li = dens.findIndex(d => onTick(v, d)); if (li < 0) li = 0;
-        return { li, k: Math.round(v * dens[li]), q: !!(m && typeof m === 'object' && String(m.show).trim() === '?') };
+        const sh = m && typeof m === 'object' ? String(m.show == null ? '' : m.show).trim() : '';
+        return { li, k: Math.round(v * dens[li]), v, q: sh === '?', open: sh !== '' && sh !== '?' };
       }).filter(Boolean).slice(0, 4);
-      marks.forEach((m, i) => { if (!m.q) rev['m' + i] = true; delete m.q; });
+      // a mark equal to one before it (3/4 then 6/8) is the answer: a "?" until shown (tool audit 18 Dec: both marked at
+      // once gave 6/8 away); show: true keeps it on show. Answer marks are blue once shown
+      marks.forEach((m, i) => { if (!m.q && !m.open && marks.slice(0, i).some(o => Math.abs(o.v - m.v) < 1e-9)) m.q = true; });
+      marks.forEach((m, i) => { if (m.q) m.a = true; else rev['m' + i] = true; delete m.q; delete m.open; delete m.v; });
       return { dens, to, marks, labels: cfg.labels !== false, align: cfg.align !== false, guide: null, hid: [], rev, sc: {} };
     },
     // each mark's fraction is on the picture (a "?" until shown): no readings row, so the picture keeps its room
@@ -113,7 +119,7 @@
           const to = Math.min(m.k, k + per), segs = []; for (let j = k; j < to; j++) segs.push(`[data-seg="${m.li}_${j}"]`);
           L2.push({ say: to - k > 1 ? `${to - k} more ${word(d)}. ${ftxt(k, d)} + ${ftxt(to - k, d)} = ${ftxt(to, d)}.` : k ? `1 more. ${ftxt(k, d)} + ${ftxt(1, d)} = ${ftxt(to, d)}.` : `1 ${word(d).replace(/s$/, '').replace(/ve$/, 'f')}: ${ftxt(1, d)}.`, hi: segs, run: S => { S.guide = v; } });
         }
-        L2.push({ say: `Mark ${LET(i)} is ${ftxt(m.k, d)}${o.length ? ', the same as ' + o.join(' and ') : ''}.`, hi: [MK(i)].concat(s.marks.map((x, j) => j !== i && Math.abs(val(s, x) - v) < 1e-9 ? MK(j) : null).filter(Boolean)), run: S => { S.rev['m' + i] = true; } });
+        L2.push({ say: `Mark ${LET(i)} is ${ftxt(m.k, d)}${o.length ? ', the same as ' + o.join(' and ') : ''}.${this.why(s, i)}`, hi: [MK(i)].concat(s.marks.map((x, j) => j !== i && Math.abs(val(s, x) - v) < 1e-9 ? MK(j) : null).filter(Boolean)), run: S => { S.rev['m' + i] = true; } });
       });
       if (!L2.length && s.marks.length >= 2) {
         s.marks.forEach((m, i) => L2.push({ say: `Mark ${LET(i)} is ${ftxt(m.k, s.dens[m.li])}.`, hi: MK(i), run: null }));
@@ -144,10 +150,22 @@
       return out;
     },
     joinFirst: true,
+    // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js) on number lines. A set-up without the problem's
+    // lines gets them, and a mark on the answer opens as a "?"
+    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractionlines'); if (!p || !p.tr) return null;
+      const s = def.init(c0), G = p.tr.filter(t => t.d <= 24), dens = s.dens.slice(), miss = G.map(t => t.d).filter((d, i, a) => !dens.includes(d) && a.indexOf(d) === i); let hit = false;
+      const to = Math.min(3, Math.max(s.to, ...G.map(t => t.W || 1))), marks = (Array.isArray(c0.marks) ? c0.marks : c0.marks != null ? [c0.marks] : []).map(m => { const f = fracOf(m); if (f && f[1] && !(m && typeof m === 'object' && m.show != null) && X.tells(p, f[0] / f[1])) { hit = true; return { at: f[0] + '/' + f[1], show: '?' }; } return m; });
+      if (!miss.length && !hit && to === s.to) return null;
+      const L = miss.length ? miss.concat(dens).slice(0, Math.max(G.map(t => t.d).filter((d, i, a) => a.indexOf(d) === i).length, dens.length)).slice(0, 5).sort((a, b) => a - b) : dens;
+      return Object.assign({}, c0, { dens: L, to, marks, _c0: c0 });
+    },
     fromFJ: J => J.d <= 24 ? { dens: [J.d], to: Math.max(1, Math.ceil(Math.max(J.total, J.n[0]) / J.d)), marks: [{ at: J.total + '/' + J.d, show: '?' }] } : null,
     summary: ctx => { const s = ctx.s; return { dens: s.dens.slice(), to: s.to, marks: s.marks.map(m => m.k + '/' + s.dens[m.li]), values: s.marks.map(m => Math.round(val(s, m) * 1e6) / 1e6), guide: s.guide, hidden: s.hid.slice(), labels: s.labels, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     lineY: (s, li) => TOP + li * RH,
     draw(ctx) {
+      if (TK.FracShow && TK.FracShow.draw(ctx)) return;
       const { s, v } = ctx, sel = ctx.sel || {}, H = this.lineY(s, s.dens.length - 1) + 70, rm = ctx.room();
       Object.defineProperty(s, '_w', { value: rm.w > 40 && rm.h > 40 ? clamp(Math.round(H * rm.w / rm.h), 640, 920) : 920, writable: true, configurable: true, enumerable: false });
       const W = WOf(s), L = LOf(s), X1 = X1Of(s);
@@ -168,10 +186,10 @@
       });
       if (s.guide != null) g += `<line class="fl-guide" x1="${px(s, s.guide)}" y1="${TOP - 64}" x2="${px(s, s.guide)}" y2="${H - 6}"/>`;
       s.marks.forEach((m, i) => {
-        const x = px(s, val(s, m)), y = this.lineY(s, m.li) - 24, c = s.col['m' + i], hid = this.hidM(ctx, i), d = s.dens[m.li];
+        const x = px(s, val(s, m)), y = this.lineY(s, m.li) - 24, c = s.col['m' + i], hid = this.hidM(ctx, i), d = s.dens[m.li], an = m.a && !hid ? ' ans' : '';
         const lx = x + (x > X1 - 50 ? -40 : 40), ly = y - 30;
-        g += `<g data-mark="${i}" aria-label="Mark ${LET(i)}"><circle class="w3-hit" cx="${x}" cy="${y - 14}" r="28"/><rect class="w3-hit" x="${lx - 26}" y="${ly - 30}" width="52" height="60" rx="10"/><path class="fl-mk${sel.mark === i ? ' hi' : ''}" d="M${x} ${y} l-15 -26 h30 z"${c ? ` style="fill:${c}"` : ''}/>` +
-          (hid ? `<rect class="qbox" x="${lx - 22}" y="${ly - 26}" width="44" height="52" rx="10"/><text class="qtxt" x="${lx}" y="${ly + 2}" font-size="34" text-anchor="middle" dominant-baseline="middle">?</text>` : W3.frac(lx, ly, m.k, d, 22, 'fl-ml')) + '</g>';
+        g += `<g data-mark="${i}" aria-label="Mark ${LET(i)}"><circle class="w3-hit" cx="${x}" cy="${y - 14}" r="28"/><rect class="w3-hit" x="${lx - 26}" y="${ly - 30}" width="52" height="60" rx="10"/><path class="fl-mk${an}${sel.mark === i ? ' hi' : ''}" d="M${x} ${y} l-15 -26 h30 z"${c ? ` style="fill:${c}"` : ''}/>` +
+          (hid ? `<rect class="qbox" x="${lx - 22}" y="${ly - 26}" width="44" height="52" rx="10"/><text class="qtxt" x="${lx}" y="${ly + 2}" font-size="34" text-anchor="middle" dominant-baseline="middle">?</text>` : `<g class="${an ? 'fl-ans' : ''}">${W3.frac(lx, ly, m.k, d, 22, 'fl-ml' + an)}</g>`) + '</g>';
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Fraction lines">${g}</svg>`;
       ctx.minFs = 15; size(ctx, W, H);
@@ -181,6 +199,14 @@
     part(ctx, el) { const g = el.closest && el.closest('.wyt [data-line], .wyt [data-mark]'); return !g ? null : g.dataset.mark != null ? 'm' + g.dataset.mark : 'l' + g.dataset.line; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^[lm]\d$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
+    // why an answer mark equals the given mark before it: 4 × 2 = 8 and 3 × 2 = 6 (or 12 ÷ 3 = 4 and 9 ÷ 3 = 3)
+    why(s, i) {
+      const m = s.marks[i], d = s.dens[m.li], g = s.marks.slice(0, i).find(o => Math.abs(val(s, o) - val(s, m)) < 1e-9 && o.li !== m.li); if (!g) return '';
+      const d0 = s.dens[g.li], k0 = g.k;
+      if (d % d0 === 0) { const f = d / d0; return ` ${d0} × ${f} = ${d} and ${k0} × ${f} = ${m.k}.`; }
+      if (d0 % d === 0) { const f = d0 / d; return ` ${d0} ÷ ${f} = ${d} and ${k0} ÷ ${f} = ${m.k}.`; }
+      return '';
+    },
     others(s, v, li) { return s.dens.map((d, j) => j !== li && onTick(v, d) ? ftxt(Math.round(v * d), d) : null).filter(Boolean); },
     // a tap acts at once (no pop-up): a "?" shows; a mark or a line is picked (its buttons under the picture); a tick lines
     // up the others there

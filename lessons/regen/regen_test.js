@@ -180,7 +180,8 @@ const solve = {
       if (p.picture) ok(countObjects(p.picture) === a + b || readBlocks(p.picture) === a + b, 'compare circle: the picture shows the two numbers');
     } else { const m = /^([\d,]+) \[\] ([\d,]+)$/.exec(p.frame); a = num(m[1]); b = num(m[2]); }
     const sa = String(a), sb = String(b);
-    let pre = 0; if (sa.length === sb.length) while (sa[pre] === sb[pre]) pre++;
+    let pre = 0; if (sa.length === sb.length) while (a !== b && sa[pre] === sb[pre]) pre++;
+    if (a === b) pre = p.meta && p.meta.in ? 1 : 0;   // the same number twice: as hard as its level (every place to compare)
     return { correct, answer: [a > b ? '>' : a < b ? '<' : '='], score: [Math.max(digits(a), digits(b)), Math.max(a, b) > 5 ? 1 : 0, sa.length === sb.length ? 1 : 0, pre, -Math.abs(a - b) / Math.pow(10, Math.max(sa.length, sb.length) - 1)] };
   },
   order(p) {
@@ -236,6 +237,8 @@ const solve = {
     cells.forEach((c, i) => { if (c !== '?') ok(num(c) === seq[i], 'sequence: shown cells follow the rule'); });
     const ans = seq.filter((x, i) => cells[i] === '?').map(fmt);
     const lo = Math.min(...seq), hi = Math.max(...seq);
+    ok(lo >= 0, 'sequence: no number below 0');
+    if (p.grade !== 'G5' && step > 2 && step < 10 && step !== 5) ok(hi <= 200, 'sequence: a times-table step stays near the table');
     const cap = Math.max(step * 12, { PK: 10, K: 20, G1: 120, G2: 1000, G3: 1000, G4: 100000, G5: 1000000 }[p.grade]);
     const unit = step < 10 ? (cap <= 20 ? 10 : 100) : step < 100 ? 1000 : step < 1000 ? 10000 : 100000;
     const cross = Math.floor(lo / unit) !== Math.floor(hi / unit) && unit < cap ? 1 : 0;
@@ -290,6 +293,7 @@ function checkChoices(p, s, what) {
   const c = p.choices;
   if (c.style === 'circle') return checkCircle(p, s, what);
   if (c.style === 'rows') return checkRows(p, s, what);
+  if (c.style === 'picture') return checkPicture(p, s, what);
   ok(c.style === 'list' && c.items.length >= 2 && c.items.length <= 4, what + ': 2 to 4 lettered choices');
   ok(JSON.stringify(c.letters) === JSON.stringify(['A', 'B', 'C', 'D'].slice(0, c.items.length)), what + ': choices lettered A, B, C');
   ok(new Set(c.items).size === c.items.length, what + ': the choices are all different');
@@ -309,10 +313,31 @@ function checkCircle(p, s, what) {
   ok(Array.isArray(s.correct) && s.correct.length === 1, what + ': exactly one circle item is right');
   ok(s.correct && s.correct[0] === c.right && p.answer === c.items[c.right], what + ': answer is correct');
   ok(p.boxes.length === 0 && p.answerParts.length === 1 && p.answerParts[0] === p.answer, what + ': a circle problem has no digit boxes');
-  ok(c.items.every((x) => /^[\d,]+$/.test(x)), what + ': circle items are plain numbers');
+  // the PK and K picture family (types/pk.js) circles words too: double / not double, odd / even, Yes / No, fewer / more
+  ok(c.items.every((x) => /^[\d,]+$/.test(x) || (/^pk_/.test(p.type) && /^[A-Za-z ]+$/.test(x))), what + ': circle items are plain numbers');
   ok(c.items.every((x, i) => i === c.right || (c.why[i] && p.key.mistake.indexOf(x + ' = ' + c.why[i]) >= 0)), what + ': the key names the mistake behind each wrong item');
   ok(!c.items.some((x) => /^0$/.test(x)) || c.items[c.right] === '0', what + ': no 0 as a wrong item');
   ok(/Circle/.test(p.prompt), what + ': the prompt says Circle');
+}
+// circle the picture (choices.style 'picture', types/pk.js as strands/compare.js): the things drawn ARE the choices; the items
+// name them for the key (the letter A, B, C by each set at K); exactly one is right; the key picture loops it
+// audit, 22 Dec: words the key must never say ("1 jumps", "1 groups of 10", "Counting in 1s instead of 1s", "the red mark" with no line)
+function checkWords(p, what) {
+  const w = [p.story, p.prompt, p.frame, p.key.mistake].concat(p.steps.map((x) => [x.text, x.change, x.say].join(' | '))).join(' | ');
+  const one = /(?:^|[^\d.,/:$])1 (ones|tens|hundreds|thousands|jumps|groups|places|zeros|steps)\b/.exec(w);
+  if (/^(order$|numberline$|num_|round|moreless$|sequence$|est_|nl_|qk_|cb_|yn_|rd_|sort_(round|count)|(tiny|tf|story)_(numberline|round|moreless)$|pk_(pattern|turn)$)/.test(p.type)) ok(!one, what + ': singular after 1 (' + (one ? one[0].trim() : '') + ')');
+  ok(!/in 1s,? (instead of|not in) 1s/.test(w), what + ': the mistake is not the right way');
+  if (!p.picture) ok(!/the red mark|the arrow (before|closer)|ends of the line/i.test(w), what + ': no words about a picture that is not there');
+}
+function checkPicture(p, s, what) {
+  const c = p.choices;
+  ok(c.items.length >= 2 && c.items.length <= 4 && new Set(c.items).size === c.items.length, what + ': 2 to 4 different pictures to circle');
+  ok(c.letters.length === 0, what + ': picture choices have no list letters');
+  ok(Array.isArray(s.correct) && s.correct.length === 1, what + ': exactly one picture is right');
+  ok(s.correct && s.correct[0] === c.right && p.answer === c.items[c.right], what + ': answer is correct');
+  ok(p.boxes.length === 0 && !!(p.meta && p.meta.keyPicture), what + ': no digit boxes; the key draws the circled picture');
+  ok(c.items.every((x, i) => i === c.right || c.why[i]), what + ': the key names the mistake behind each wrong picture');
+  ok(/Circle|Color|Find/.test(p.prompt), what + ': the prompt says Circle');
 }
 // rows (True or False for each one): 2 to 4 lines, each with the same 2 items to circle and its own right one (worked
 // out by the solver); the answer lists each line's item; no letters, no digit boxes
@@ -325,17 +350,80 @@ function checkRows(p, s, what) {
   ok(p.answer === p.answerParts.map((x, i) => (i + 1) + ' ' + x).join(', '), what + ': the answer lists each line');
   ok(p.boxes.length === 0, what + ': no digit boxes');
 }
+// a row to circle AND answer boxes (choices.boxes, regen.js choiceAnswer; round 8): the circle checks (exactly one right
+// item, worked out by the solver; the key names the mistake behind the wrong one) and the box checks (the solver's own
+// answer, one space per digit); one [] in the frame for each box; the answer is the item, then the boxes' answer
+function checkBoth(p, s, what) {
+  const c = p.choices, item = c.items[c.right];
+  ok(c.style === 'circle' && c.items.length >= 2 && c.items.length <= 4 && c.letters.length === 0 && new Set(c.items).size === c.items.length, what + ': 2 to 4 different circle items, no letters');
+  ok(Array.isArray(s.correct) && s.correct.length === 1 && s.correct[0] === c.right, what + ': exactly the one right item');
+  ok(c.items.every((x, i) => i === c.right || (c.why[i] && p.key.mistake.indexOf(x + ' = ' + c.why[i]) >= 0)), what + ': the key names the mistake behind each wrong item');
+  ok(/Circle/.test(p.prompt), what + ': the prompt says Circle');
+  ok(p.boxes.length >= 1 && (p.frame.match(/\[\]/g) || []).length === p.boxes.length, what + ': one [] in the frame for each box');
+  const boxAns = p.answer.slice(item.length + 2);
+  ok(p.answer.indexOf(item + '; ') === 0 && p.key.answer === item + ' (circled); ' + boxAns, what + ': the answer is the circled item, then the boxes');
+  ok(JSON.stringify(s.answer) === JSON.stringify(boxAns.split(p.answerParts.length > 1 ? ', ' : '\u0000')), what + ': the boxes\' answer is correct');
+  p.answerParts.forEach((part, i) => {
+    const shown = s.answer[i] || '', b = p.boxes[i];
+    ok(b.n === shown.replace(/[,.]/g, '').length && part === shown.replace(/[,.]/g, ''), what + ': box has one space per digit');
+    ok((shown.match(/,/g) || []).length === b.commas.length, what + ': commas sit between the spaces');
+  });
+  ok(p.answerDigits.length === p.boxes.length, what + ': answerDigits matches boxes');
+}
+// the PK and K families' words (22 Dec audit): "1 counter", never "1 counters"; "There is 1"; no double full stop; every
+// problem has a mistake line on the key
+const ONE_MANY = /(^|[^\d.,\/+−×=-] ?)\b1 (?:more |fewer |red |blue |yellow |big )?(?:apples|balls|birds|boxes|cars|cats|circles|counters|cubes|digits|dots|fingers|frogs|groups|pairs|plates|spots|stars|tens|ones|worms|candles|candies|cookies)\b/;
+function checkWords(p, what) {
+  if (!/^(pk_|count$|cmp_most$|match_|tiny_count$)/.test(p.type)) return;
+  const t = [p.story, p.prompt, p.key.mistake, p.key.answer, ...p.steps.map((x) => [x.text, x.change, x.say].join(' | '))];
+  ok(!t.some((x) => ONE_MANY.test(x || '') || /\bare 1\b(?! (?:more|less))/.test(x || '')), what + ': 1 of a thing is singular');
+  ok(!t.some((x) => /[^.]\.\.(?!\.)|\.;/.test(x || '')), what + ': no double full stop');
+  ok(!!(p.key.mistake || '').replace(/[.\s]/g, ''), what + ': the key names a mistake');
+}
 function checkProblem(p, what) {
+  checkWords(p, what);
   const s = solve[p.type](p);
   if (p.choices) {
-    checkChoices(p, s, what);
+    if (p.choices.boxes) checkBoth(p, s, what); else checkChoices(p, s, what);
     ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
     ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
     ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
     const last = p.steps[p.steps.length - 1].change;
     ok(p.choices.style === 'rows' ? last === p.answer : last.indexOf(p.choices.items[p.choices.right]) >= 0 || new RegExp('\\b' + p.answer + '\\b').test(last), what + ': the last step gives the answer');
+    if (p.choices.boxes) ok(s.answer.every((a) => last.indexOf(a) >= 0), what + ': the last step gives the boxes\' answer too');
     const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.choices.items, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
     ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    keyWords(p, visible, what);
+    ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
+    return s;
+  }
+  if (p.line) {
+    // a writing line (regen.js lineAnswer, as strands_test.js): no boxes; the key lists every right way, the solver reads each back
+    ok(s.answer.length === 1 && s.answer[0] === p.answer, what + ': answer is correct');
+    ok(p.boxes.length === 0 && p.line.accept[0] === p.answer && new Set(p.line.accept).size === p.line.accept.length && p.key.answer === p.line.accept.join(' or '), what + ': a line answer has no boxes; the key lists every right way once');
+    ok(typeof s.value === 'function' && p.line.accept.every((a) => s.value(a)), what + ': every way the key lists is right');
+    ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
+    ok(!p.line.accept.some((a) => R.studentText(p).replace(/\s+/g, ' ').toLowerCase().indexOf(a.toLowerCase()) >= 0), what + ': answer not on the student page');
+    ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
+    ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
+    ok(p.steps[p.steps.length - 1].change.indexOf(p.answer) >= 0, what + ': the last step gives the answer');
+    const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
+    ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    keyWords(p, visible, what);
+    ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
+    return s;
+  }
+  if (p.meta && p.meta.check === 'teacher') {
+    // a drawing (types/pk.js Draw it, as strands_test.js): no boxes, nothing the app can mark; the key is a finished picture
+    // (meta.keyPicture) the teacher checks the drawing against, and the solver reads that picture on its own (s.key)
+    ok(p.boxes.length === 0 && p.answerParts.length === 0 && !!p.meta.keyPicture && typeof s.key === 'string' && s.key === p.answer, what + ': a drawing has a key picture the solver reads');
+    ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
+    ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
+    ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
+    ok(p.steps[p.steps.length - 1].change.indexOf(p.answer) >= 0, what + ': the last step gives the answer');
+    const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
+    ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    keyWords(p, visible, what);
     ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
     return s;
   }
@@ -369,8 +457,22 @@ function checkProblem(p, what) {
   // wording
   const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
   ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+  keyWords(p, visible, what);
   ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
   return s;
+}
+
+// the key's words (audit, 22 Dec): 1 ten, never "1 tens"; the common mistake is a wrong answer, never the right one;
+// Yes / No problems never say "Choosing False"
+// (the place value types; tf_moreless, cb_*, match_* ... still say "1 tens": other groups of the audit)
+const KEYWORDS = /^(compare$|numwords$|tensones$|partition$|digitvalue$|pv_|times10$|fl_|tiny_|tf_(?:compare|place|frame)$|sort_|check_(?:compare|pvwords)$|checkall_(?:compare|pvwords)$)/;
+function keyWords(p, visible, what) {
+  if (!KEYWORDS.test(p.type)) return;
+  ok(!/(?:^|[^\d,.+×÷−]) ?1 (?:tens|ones|hundreds|thousands|digits)\b/.test(visible), what + ': 1 ten, 1 one, 1 digit (no s after 1)');
+  const m = p.key.mistake || '', wrong = /^([\d,.]+\d|\d) = /.exec(m);
+  ok(!wrong || wrong[1] !== p.answer, what + ': the common mistake is not the right answer');
+  if (p.type === 'pv_commas') ok(m.indexOf(p.answer) < 0, what + ': the common mistake is not the right answer');
+  if (p.choices && (p.choices.items || []).indexOf('Yes') >= 0) ok(!/Choosing (?:True|False)/.test(m), what + ': the mistake names Yes or No');
 }
 
 // used by audit_ladder.js: the failed checks of one problem (the solver works out its answer on its own)
@@ -391,8 +493,10 @@ for (const type of Object.keys(R.TYPES)) {
         // the same seed remakes the same problem and key
         if (seed <= 5) ok(JSON.stringify(R.generate(type, P, 'same', 'v' + seed)) === JSON.stringify(s), what + ': same code, same problem');
         // easier < same < harder
-        ok(lt(se.score, ss.score), what + ': easier is easier than same');
-        ok(lt(ss.score, sh.score), what + ': harder is harder than same');
+        // (a type with def.ownTier or def.namedTier can sit on the lowest or the highest level: "Draw an arrow at 550,000" is the top for G4)
+        const own = R.TYPES[type].ownTier || R.TYPES[type].namedTier;
+        if (!(own && e.tier === s.tier)) ok(lt(se.score, ss.score), what + ': easier is easier than same');
+        if (!(own && h.tier === s.tier)) ok(lt(ss.score, sh.score), what + ': harder is harder than same');
       }
       // different codes give different problems
       const sigs = new Set(); for (let seed = 1; seed <= 20; seed++) sigs.add(R.signature(R.generate(type, P, 'same', seed)));
@@ -405,6 +509,12 @@ for (const type of Object.keys(R.TYPES)) {
   }
 }
 
+// audit, 22 Dec: every level of every track, not only the ones around the default (K counts in 10s went to -10 on one level)
+for (const grade of R.TYPES.sequence.grades) for (const step of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 50, 100]) for (const dir of [undefined, 'back']) {
+  const P = Object.assign({ grade, step }, dir ? { dir } : {}), n = R.tiers('sequence', P).length;
+  for (let tier = 0; tier < n; tier++) for (let seed = 1; seed <= 5; seed++) checkProblem(R.generate('sequence', Object.assign({}, P, { tier }), 'same', seed), 'sequence ' + grade + ' step ' + step + ' tier ' + tier);
+}
+
 // Easier is hidden on the easiest kind (Tim, 4 Dec): canEasier
 for (const type of Object.keys(R.TYPES)) {
   for (const grade of R.TYPES[type].grades) {
@@ -412,7 +522,7 @@ for (const type of Object.keys(R.TYPES)) {
       if (params.grades && params.grades.split(' ').indexOf(grade) < 0) continue;
       const P = Object.assign({ grade }, params), what = 'canEasier ' + type + ' ' + grade + ' ' + JSON.stringify(params); delete P.grades;
       const n = R.tiers(type, P).length;
-      ok(R.canEasier(type, P) === true, what + ': a default lesson problem can go easier');
+      if (!((R.TYPES[type].ownTier || R.TYPES[type].namedTier) && P.tier == null)) ok(R.canEasier(type, P) === true, what + ': a default lesson problem can go easier');
       ok(R.canEasier(type, Object.assign({}, P, { tier: 0 })) === false, what + ': the lowest tier hides Easier');
       for (const tier of [0, 1, n - 1]) {
         const Q = Object.assign({}, P, { tier }), s = R.generate(type, Q, 'same', tier + 3), e = R.generate(type, Q, 'easier', tier + 3);
@@ -458,6 +568,10 @@ ok(threw, 'practice: count under 4 is refused');
 
 // each family's own extra checks (banks, demo entries ...)
 for (const fn of EXTRA) fn(H, R, RUNS);
+
+// def.ownTier (regen.js sameTier): Same holds the lesson's own number, params.d, also at the ends of the ladder
+for (const [t, P, lo, hi] of [['pk_shows', { grade: 'PK', d: 2 }, 1, 3], ['pk_shows', { grade: 'K', d: 20, lt: 1 }, 16, 20], ['pk_words', { grade: 'G1', ask: 'lgt', d: 41 }, 18, 99], ['pk_fingers', { grade: 'PK', ask: 'count', d: 2 }, 1, 3], ['pk_setpick', { grade: 'K', which: 'n', d: 10 }, 9, 10]])
+  for (let s = 1; s <= 10; s++) { const p = R.generate(t, P, 'same', s); ok(p.meta.max >= lo && p.meta.max <= hi, t + ' d ' + P.d + ': Same keeps the lesson\'s own number size'); }
 
 // speed: one problem in well under a second
 const t1 = Date.now(); for (let i = 0; i < 200; i++) R.generate('moreless', { grade: 'G4', delta: 1000, dir: 'less' }, 'harder', i);

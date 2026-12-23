@@ -1,0 +1,586 @@
+{
+ "warm-2": {
+  "goal": "We find: 40, 50, ?",
+  "steps": [
+   "Count in 10s. Each jump is +10.",
+   "The last number is 50.",
+   "Jump +10: 50 + 10 = 60.",
+   "So 40, 50, 60."
+  ],
+  "why": "60 is 10 more than 50. The tens go up 1.",
+  "say": [
+   "Count in 10s.",
+   "The tens go up 1.",
+   "40, 50, 60."
+  ],
+  "answer": "The next number is 60."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 4 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5, 6.",
+   "So 10 − 4 = 6."
+  ],
+  "why": "10 take away 4 leaves 6. Check: 6 + 4 = 10.",
+  "say": [
+   "10 take away 4.",
+   "Count what is left.",
+   "10 − 4 = 6."
+  ],
+  "answer": "10 − 4 = 6."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers on the line.",
+  "steps": [
+   "0 to 4/4 has 4 equal intervals. Each interval is 1 fourth.",
+   "Start at 1/4. Count on 1 fourth for each jump. Say each number.",
+   "So 1/4, 2/4, 3/4, 4/4. The boxes are 2/4 and 3/4."
+  ],
+  "why": "Each jump adds 1 fourth. Every part is a fourth. Only the count changes.",
+  "say": [
+   "Each interval is 1 fourth.",
+   "Count on 1 fourth each jump."
+  ],
+  "answer": "2/4 and 3/4",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing fraction in the count.",
+  "steps": [
+   "The line is in fourths. Every part is a fourth. Only the count changes.",
+   "Mark the numbers you know.",
+   "Count on 1 fourth each jump. Say each number.",
+   "So 1/4, 2/4, 3/4, 4/4. The missing fraction is 3/4."
+  ],
+  "why": "Counting in fourths adds 1 fourth each time.",
+  "say": [
+   "Count in fourths.",
+   "Every part is a fourth.",
+   "Only the count changes."
+  ],
+  "answer": "3/4",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 0, 1, {"k": "open", "stops": ["0", "1/4", "2/4", "3/4", "4/4"], "jumps": [[1, 2], [2, 3], [3, 4]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing fraction in the count.",
+  "steps": [
+   "The line is in fifths. Every part is a fifth. Only the count changes.",
+   "Mark the numbers you know.",
+   "Count on 1 fifth each jump. Say each number.",
+   "So 1/5, 2/5, 3/5, 4/5, 5/5. The missing fraction is 4/5."
+  ],
+  "why": "Counting in fifths adds 1 fifth each time.",
+  "say": [
+   "Count in fifths.",
+   "Every part is a fifth.",
+   "Only the count changes."
+  ],
+  "answer": "4/5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 0, 1, {"k": "open", "stops": ["0", "1/5", "2/5", "3/5", "4/5", "5/5"], "jumps": [[1, 2], [2, 3], [3, 4], [4, 5]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the line.",
+  "steps": [
+   "0 to 3/3 has 3 equal intervals. Each interval is 1 third.",
+   "Start at 0. Count on 1 third for each jump. Say each number.",
+   "So 1/3, 2/3, 3/3. The boxes are 1/3 and 2/3."
+  ],
+  "why": "Each jump adds 1 third. 3 thirds make 1 whole.",
+  "say": [
+   "Each interval is 1 third.",
+   "Count on 1 third each jump."
+  ],
+  "answer": "1/3 and 2/3",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 1, 2, 3, 4.",
+   "Count the shaded parts: 1.",
+   "So 1 of 4 equal parts is shaded. It is 1 fourth (1 quarter)."
+  ],
+  "why": "4 equal parts are called fourths, or quarters.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is shaded."
+  ],
+  "answer": "1 fourth (1 quarter) is shaded.",
+  "pic": {
+   "fp": "m1h8rh",
+   "see": [
+    ["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 29.0, 39, "1", "n", 34], ["t", 79.0, 39, "2", "n", 34], ["t", 129.0, 39, "3", "n", 34], ["t", 179.0, 39, "4", "n", 34]]}],
+    ["Point to the shaded part. How many parts are shaded?", {"k": "own", "marks": [["path", "M4 4H54V74H4Z", "r"]], "crop": [-4, -4, 216, 86]}],
+    ["So say how many parts are shaded, out of all the parts.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["?/?"]}]]
+   ]
+  },
+  "fill": ["1", "4"]
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "The line counts in 10s: 0, 10, 20.",
+   "Go down the arrow to a mark on the line.",
+   "So read the number under that mark. The arrow is on 70."
+  ],
+  "why": "The number is under the mark that the arrow points to.",
+  "say": [
+   "The line counts in 10s.",
+   "The arrow is on 70."
+  ],
+  "answer": "The arrow is on 70.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Look at the number line. Point to the red arrow.", {"k": "own"}],
+    ["Start at 0. The line counts in 10s: 0, 10, 20.", {"k": "own", "marks": [["path", "M24 48Q43.0 16 62 48", "r"], ["t", 43.0, 19, "+10", "r", 24], ["path", "M62 48Q81.0 16 100 48", "r"], ["t", 81.0, 19, "+10", "r", 24]]}],
+    ["So go down the arrow to the line. Write that number.", {"k": "own", "marks": [["ring", 274, 3, 32, 54]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts: 4. Write 4 below.",
+   "Count the shaded parts: 1. Write 1 on top.",
+   "So 1/4 is shaded. We say 1 fourth."
+  ],
+  "why": "The bottom number counts all the parts. The top number counts the shaded parts.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is shaded."
+  ],
+  "answer": "1/4 (1 fourth) is shaded.",
+  "pic": {
+   "fp": "1bp7f2m",
+   "see": [
+    ["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 31.5, 39, "1", "n", 34], ["t", 86.5, 39, "2", "n", 34], ["t", 141.5, 39, "3", "n", 34], ["t", 196.5, 39, "4", "n", 34]]}],
+    ["Point to the shaded part. How many parts are shaded?", {"k": "own", "marks": [["path", "M4 4H59V74H4Z", "r"]], "crop": [-4, -4, 236, 86]}],
+    ["So write the shaded parts on top. Write all the parts below.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["?/?"]}]]
+   ]
+  },
+  "fill": ["1", "4"]
+ },
+ "pre-1": {
+  "goal": "We find: how many equal parts the circle has.",
+  "steps": [
+   "The parts are the same size.",
+   "Touch each part one time.",
+   "So count: 1, 2, 3. There are 3 equal parts."
+  ],
+  "why": "Equal parts are the same size.",
+  "say": [
+   "The parts are equal.",
+   "1, 2, 3.",
+   "3 equal parts."
+  ],
+  "answer": "The circle has 3 equal parts.",
+  "pic": {
+   "fp": "522epi",
+   "see": [
+    ["Look at the circle. Are the parts the same size?", {"k": "own"}],
+    ["Touch 1 part. Count it: 1.", {"k": "own", "marks": [["t", 78, 41, "1", "r", 38]]}],
+    ["So touch and count the other parts. Write how many.", {"k": "own", "marks": [["t", 78, 41, "1", "r", 38], ["t", 54, 80, "?", "n", 38], ["t", 30, 41, "?", "n", 38]]}]
+   ]
+  },
+  "fill": ["2", "3"]
+ },
+ "pre-2": {
+  "goal": "We decide: are the shaded parts 1 whole?",
+  "steps": [
+   "The bar has 2 equal parts.",
+   "Look for a white part. There is no white part.",
+   "So all the parts are shaded. Yes, it is 1 whole."
+  ],
+  "why": "All the parts together make 1 whole.",
+  "say": [
+   "2 equal parts.",
+   "2 parts are shaded.",
+   "It is 1 whole."
+  ],
+  "answer": "Yes. All the parts are shaded, so it is 1 whole.",
+  "pic": {
+   "fp": "ds9t8",
+   "see": [
+    ["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 54.0, 39, "1", "n", 34], ["t", 154.0, 39, "2", "n", 34]]}],
+    ["Look at each part. Is any part white?", {"k": "own"}],
+    ["So circle yes if the whole bar is shaded. Circle no if not.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the fraction for each bar.",
+  "steps": [
+   "Each bar has 4 equal parts. The bottom number is 4.",
+   "Bar 1 has 1 blue part: 1/4.",
+   "Each next bar has 1 more blue part.",
+   "So the fractions are 1/4, 2/4, 3/4 and 4/4. 4/4 is 1 whole."
+  ],
+  "why": "The bottom number stays 4. The top number counts the blue parts.",
+  "say": [
+   "1 fourth, 2 fourths,",
+   "3 fourths, 4 fourths.",
+   "4 fourths is 1 whole."
+  ],
+  "answer": "The fractions are 1/4, 2/4, 3/4 and 4/4.",
+  "pic": {
+   "fp": "1afaj9c",
+   "make": [
+    ["Fold a paper strip into 4 equal parts.", {"k": "frac", "items": [[0, 4]]}],
+    ["Color 1 part. That is 1 fourth.", {"k": "frac", "items": [[1, 4, "1/4"]]}],
+    ["Color 1 more part. How many fourths now?", {"k": "frac", "items": [[2, 4, "?/4"]]}],
+    ["Color 1 more each time. Stop when all 4 parts are colored.", {"k": "frac", "items": [[3, 4, "?/4"], [4, 4, "?/4"]]}]
+   ],
+   "see": [
+    ["Look at the 4 bars. Point to the blue parts.", {"k": "own"}],
+    ["Count all the parts in bar 1: 4. Write 4 below.", {"k": "own", "marks": [["t", 17, 109, "1", "r", 30], ["t", 17, 79, "2", "r", 30], ["t", 17, 49, "3", "r", 30], ["t", 17, 19, "4", "r", 30], ["t", 31, 157, "?/4", "n", 32]], "crop": [-4, -6, 330, 184]}],
+    ["Count the blue parts in bar 1: 1. Write 1 on top.", {"k": "own", "marks": [["path", "M4 94H58V124H4Z", "r"], ["t", 31, 157, "1/4", "r", 32]], "crop": [-4, -6, 330, 184]}],
+    ["Look at bar 2. It has 1 more blue part.", {"k": "own", "marks": [["path", "M86 64H140V124H86Z", "r"], ["t", 31, 157, "1/4", "r", 32], ["t", 113, 157, "?/4", "n", 32]], "crop": [-4, -6, 330, 184]}],
+    ["So count the blue parts in each bar. Write the top numbers.", {"k": "own", "marks": [["t", 31, 157, "1/4", "r", 32], ["t", 113, 157, "?/4", "n", 32], ["t", 195, 157, "?/4", "n", 32], ["t", 282, 157, "?/4", "n", 32]], "crop": [-4, -6, 330, 184]}]
+   ]
+  },
+  "fill": ["2", "3", "4"]
+ },
+ "wedo-0": {
+  "goal": "We find: the fraction we color.",
+  "steps": [
+   "The circle has 3 equal parts. The bottom number is 3.",
+   "Color 1 part. Color 1 more part.",
+   "So 2 of 3 parts are colored. The fraction is 2/3."
+  ],
+  "why": "The bottom number counts all the parts. The top number counts the colored parts.",
+  "say": [
+   "3 equal parts.",
+   "2 parts are colored.",
+   "2 thirds."
+  ],
+  "answer": "2/3 (2 parts colored).",
+  "pic": {
+   "fp": "1s3qu90",
+   "make": [
+    ["Take a paper circle with 3 equal parts.", {"k": "frac", "items": [[0, 3]], "as": "circle"}],
+    ["Color 1 part.", {"k": "frac", "items": [[1, 3]], "as": "circle"}],
+    ["Color 1 more part. How many thirds are colored?", {"k": "frac", "items": [[2, 3, "?/3"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Look at the circle. Count the equal parts.", {"k": "own", "marks": [["t", 86, 46, "1", "n", 32], ["t", 60, 90, "2", "n", 32], ["t", 34, 46, "3", "n", 32]]}],
+    ["We color 2 parts. Start with 1 part.", [{"k": "own", "marks": [["path", "M60 60L60 4A56 56 0 0 1 108.5 88Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 3]], "as": "circle"}]],
+    ["Color 1 more part.", [{"k": "own", "marks": [["path", "M60 60L60 4A56 56 0 0 1 108.5 88Z", "r"], ["path", "M60 60L108.5 88A56 56 0 0 1 11.5 88Z", "r"]], "h": 150}, {"k": "frac", "items": [[2, 3]], "as": "circle"}]],
+    ["So count the colored parts. Write the number on top.", [{"k": "own", "marks": [["path", "M60 60L60 4A56 56 0 0 1 108.5 88Z", "r"], ["path", "M60 60L108.5 88A56 56 0 0 1 11.5 88Z", "r"]], "h": 150}, {"k": "frac", "items": [[2, 3, "?/3"]], "as": "circle"}]]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "wedo-2": {
+  "goal": "We find: how many halves and how many whole apples.",
+  "steps": [
+   "Count the halves: 1, 2, 3, 4, 5, 6. There are 6 halves.",
+   "2 halves make 1 whole apple.",
+   "Ring 2 halves each time. Count the rings.",
+   "So there are 6 halves and 3 whole apples."
+  ],
+  "why": "2 halves make 1 whole.",
+  "say": [
+   "6 halves.",
+   "2 halves make 1 whole.",
+   "3 whole apples."
+  ],
+  "answer": "6 halves. 3 whole apples.",
+  "pic": {
+   "fp": "1ucv1m",
+   "make": [
+    ["Cut a paper apple in half. Now you have 2 halves.", {"k": "frac", "items": [[2, 2, "2 halves"]], "as": "circle"}],
+    ["Cut more apples. Put down 1 half for each half you see.", {"k": "own"}],
+    ["Put 2 halves together. They make 1 whole apple.", {"k": "frac", "items": [[2, 2, "1 whole"]], "as": "circle"}],
+    ["Keep putting 2 halves together. How many whole apples?", [{"k": "frac", "items": [[2, 2, "1 whole"]], "as": "circle"}, {"k": "own", "h": 110, "crop": [96, -2, 196, 68]}]]
+   ],
+   "see": [
+    ["Look at Saad's apples. Each piece is 1 half.", {"k": "own"}],
+    ["Touch each half. Count: 1, 2, and go on.", {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30]], "crop": [-2, -8, 298, 104]}],
+    ["2 halves make 1 whole apple. Draw a ring around 2 halves.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 298, 104]}],
+    ["So count all the halves. Then ring 2 each time and count the whole apples.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26], ["t", 137, 82, "?", "n", 32]], "crop": [-2, -8, 298, 104]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30], ["t", 116, 84, "3", "r", 30], ["t", 163, 84, "4", "r", 30], ["t", 210, 84, "5", "r", 30], ["t", 257, 84, "6", "r", 30]], "crop": [-2, -8, 298, 104]},
+    {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 298, 104]},
+    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"]], "crop": [-2, -8, 298, 104]}, {"k": "gk", "p": [["eq", "6 halves = [?] whole apples", 32]]}],
+    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"], ["t", 44, 84, "1", "b", 30], ["t", 138, 84, "2", "b", 30], ["t", 232, 84, "3", "b", 30]], "crop": [-2, -8, 298, 104]}, {"k": "gk", "p": [["eq", "6 halves = {b:3} whole apples", 32]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is 4/4 the same as 1 whole?",
+  "steps": [
+   "The bar has 4 equal parts.",
+   "4 parts are shaded.",
+   "There is no white part.",
+   "So the whole bar is shaded. 4/4 is 1 whole. Circle True."
+  ],
+  "why": "All 4 of the 4 equal parts make the whole bar.",
+  "say": [
+   "4 equal parts.",
+   "4 parts are shaded.",
+   "4 fourths is 1 whole."
+  ],
+  "answer": "True. All 4 parts are shaded.",
+  "pic": {
+   "fp": "1vj7ssk",
+   "make": [
+    ["Fold a paper strip into 4 equal parts.", {"k": "frac", "items": [[0, 4]]}],
+    ["Color 1 part, then 1 more, then 1 more.", {"k": "frac", "items": [[3, 4, "3/4"]]}],
+    ["Color the last part. Is any part white?", {"k": "frac", "items": [[4, 4, "4/4"]]}]
+   ],
+   "see": [
+    ["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 31.5, 39, "1", "n", 34], ["t", 86.5, 39, "2", "n", 34], ["t", 141.5, 39, "3", "n", 34], ["t", 196.5, 39, "4", "n", 34]]}],
+    ["Count the shaded parts. How many are shaded?", {"k": "own"}],
+    ["Read 4/4. The top is shaded parts. The bottom is all parts.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["4/4"]}]],
+    ["So circle True if the whole bar is shaded. Circle False if not.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction for each bar.",
+  "steps": [
+   "Each bar has 3 equal parts. The bottom number is 3.",
+   "Bar 1 has no blue parts: 0/3.",
+   "Each next bar has 1 more blue part.",
+   "So the fractions are 0/3, 1/3, 2/3 and 3/3. 3/3 is 1 whole."
+  ],
+  "why": "The bottom number stays 3. The top number counts the blue parts.",
+  "say": [
+   "0 thirds, 1 third,",
+   "2 thirds, 3 thirds.",
+   "3 thirds is 1 whole."
+  ],
+  "answer": "The fractions are 0/3, 1/3, 2/3 and 3/3.",
+  "pic": {
+   "fp": "1af9qnw",
+   "make": [
+    ["Fold a paper strip into 3 equal parts. Color 0 parts.", {"k": "frac", "items": [[0, 3, "0/3"]]}],
+    ["Color 1 part. How many thirds are colored?", {"k": "frac", "items": [[1, 3, "?/3"]]}],
+    ["Color 1 more each time. Stop when all 3 parts are colored.", {"k": "frac", "items": [[2, 3, "?/3"], [3, 3, "?/3"]]}]
+   ],
+   "see": [
+    ["Look at the 4 bars. Point to the blue parts.", {"k": "own"}],
+    ["Count all the parts in bar 1: 3. Write 3 below.", {"k": "own", "marks": [["t", 31, 95.6, "1", "r", 30], ["t", 31, 58.89999999999999, "2", "r", 30], ["t", 31, 22.19999999999999, "3", "r", 30], ["t", 31, 147, "?/3", "n", 32]], "crop": [-4, -6, 330, 176]}],
+    ["Bar 1 has no blue parts. Write 0 on top.", {"k": "own", "marks": [["t", 31, 147, "0/3", "r", 32]], "crop": [-4, -6, 330, 176]}],
+    ["Look at bar 2. Count the blue parts.", {"k": "own", "marks": [["path", "M86 77.3H140V114.0H86Z", "r"], ["t", 31, 147, "0/3", "r", 32], ["t", 113, 147, "?/3", "n", 32]], "crop": [-4, -6, 330, 176]}],
+    ["So count the blue parts in each bar. Write the top numbers.", {"k": "own", "marks": [["t", 31, 147, "0/3", "r", 32], ["t", 113, 147, "?/3", "n", 32], ["t", 195, 147, "?/3", "n", 32], ["t", 282, 147, "?/3", "n", 32]], "crop": [-4, -6, 330, 176]}]
+   ]
+  },
+  "fill": ["1", "2", "3"]
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction we color.",
+  "steps": [
+   "The bar has 4 equal parts. The bottom number is 4.",
+   "Color 3 parts: 1, 2, 3.",
+   "So 3 of 4 parts are colored. The fraction is 3/4."
+  ],
+  "why": "The bottom number counts all the parts. The top number counts the colored parts.",
+  "say": [
+   "4 equal parts.",
+   "3 parts are colored.",
+   "3 fourths."
+  ],
+  "answer": "3/4 (3 parts colored).",
+  "pic": {
+   "fp": "2gy95g",
+   "make": [
+    ["Fold a paper strip into 4 equal parts.", {"k": "frac", "items": [[0, 4]]}],
+    ["Color 1 part. Then color 1 more.", {"k": "frac", "items": [[2, 4]]}],
+    ["Color 1 more part. How many fourths are colored?", {"k": "frac", "items": [[3, 4, "?/4"]]}]
+   ],
+   "see": [
+    ["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 31.5, 39, "1", "n", 34], ["t", 86.5, 39, "2", "n", 34], ["t", 141.5, 39, "3", "n", 34], ["t", 196.5, 39, "4", "n", 34]]}],
+    ["We color 3 parts. Color 1 part, then 1 more.", {"k": "own", "marks": [["fill", 4, 4, 110, 70, "o"]]}],
+    ["Color 1 more part. Now 3 parts are colored.", {"k": "own", "marks": [["fill", 4, 4, 165, 70, "o"]]}],
+    ["So write the fraction. Write the colored parts on top.", [{"k": "own", "marks": [["fill", 4, 4, 165, 70, "o"]], "h": 150}, {"k": "eq", "rows": ["?/4"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-6": {
+  "goal": "We find: how many halves and how many whole apples.",
+  "steps": [
+   "Count the halves: 1, 2, 3, 4, 5, 6, 7, 8. There are 8 halves.",
+   "2 halves make 1 whole apple.",
+   "Ring 2 halves each time. Count the rings.",
+   "So there are 8 halves. Saad started with 4 whole apples."
+  ],
+  "why": "2 halves make 1 whole.",
+  "say": [
+   "8 halves.",
+   "2 halves make 1 whole.",
+   "4 whole apples."
+  ],
+  "answer": "8 halves. 4 whole apples.",
+  "pic": {
+   "fp": "1n9opp",
+   "make": [
+    ["Cut a paper apple in half. Now you have 2 halves.", {"k": "frac", "items": [[2, 2, "2 halves"]], "as": "circle"}],
+    ["Cut more apples. Put down 1 half for each half you see.", {"k": "own"}],
+    ["Put 2 halves together. They make 1 whole apple.", {"k": "frac", "items": [[2, 2, "1 whole"]], "as": "circle"}],
+    ["Keep putting 2 halves together. How many whole apples?", [{"k": "frac", "items": [[2, 2, "1 whole"]], "as": "circle"}, {"k": "own", "h": 110, "crop": [96, -2, 290, 68]}]]
+   ],
+   "see": [
+    ["Look at Saad's apples. Each piece is 1 half.", {"k": "own"}],
+    ["Touch each half. Count: 1, 2, and go on.", {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30]], "crop": [-2, -8, 392, 104]}],
+    ["2 halves make 1 whole apple. Draw a ring around 2 halves.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 392, 104]}],
+    ["So count all the halves. Then ring 2 each time and count the whole apples.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26], ["t", 137, 82, "?", "n", 32]], "crop": [-2, -8, 392, 104]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30], ["t", 116, 84, "3", "r", 30], ["t", 163, 84, "4", "r", 30], ["t", 210, 84, "5", "r", 30], ["t", 257, 84, "6", "r", 30], ["t", 304, 84, "7", "r", 30], ["t", 351, 84, "8", "r", 30]], "crop": [-2, -8, 392, 104]},
+    {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 392, 104]},
+    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"], ["path", "M283 -4h87v69h-87Z", "r"]], "crop": [-2, -8, 392, 104]}, {"k": "gk", "p": [["eq", "8 halves = [?] whole apples", 32]]}],
+    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"], ["path", "M283 -4h87v69h-87Z", "r"], ["t", 44, 84, "1", "b", 30], ["t", 138, 84, "2", "b", 30], ["t", 232, 84, "3", "b", 30], ["t", 326, 84, "4", "b", 30]], "crop": [-2, -8, 392, 104]}, {"k": "gk", "p": [["eq", "8 halves = {b:4} whole apples", 32]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the fraction that comes next.",
+  "steps": [
+   "The bottom number stays 4.",
+   "The top number goes up by 1: 1, 2, 3.",
+   "So the next top number is 4. Circle 4/4."
+  ],
+  "why": "We count in fourths. Each step is 1 more fourth.",
+  "say": [
+   "1 fourth, 2 fourths,",
+   "3 fourths, 4 fourths.",
+   "4 fourths comes next."
+  ],
+  "answer": "4/4 comes next.",
+  "pic": {
+   "fp": "1s08tg7",
+   "make": [
+    ["Fold a strip into 4 equal parts. Color 1 part.", {"k": "frac", "items": [[1, 4, "1/4"]]}],
+    ["Color 1 more part. Then color 1 more.", {"k": "frac", "items": [[3, 4, "3/4"]]}],
+    ["Point to the last white part. Color it. How many fourths now?", {"k": "frac", "items": [[3, 4, "?/4"]]}]
+   ],
+   "see": [
+    ["Read the 3 cards: 1 fourth, 2 fourths, 3 fourths.", {"k": "own"}],
+    ["Look at the bottom numbers. Do they change?", {"k": "own", "marks": [["ring", 22, 64, 34, 34], ["ring", 108, 64, 34, 34], ["ring", 194, 64, 34, 34]]}],
+    ["Look at the top numbers. They go up 1 each time.", {"k": "own", "marks": [["ring", 22, 16, 34, 34], ["ring", 108, 16, 34, 34], ["ring", 194, 16, 34, 34]]}],
+    ["Each bar has 1 more colored part. Add 1 more to 3/4.", [{"k": "own", "h": 130}, {"k": "frac", "items": [[1, 4, "1/4"], [2, 4, "2/4"], [3, 4, "3/4"]]}]],
+    ["So circle the card that comes next.", [{"k": "own", "h": 130}, {"k": "cards", "items": ["4/4", "3/5", "5/4"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    4
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is the pattern counting up or down?",
+  "steps": [
+   "The bottom number stays 5.",
+   "Read the top numbers: 5, 4, 3, 2.",
+   "Each fraction has 1 fifth less.",
+   "So the fractions get smaller. Circle down."
+  ],
+  "why": "When the top number gets smaller, there are fewer parts.",
+  "say": [
+   "5 fifths, 4 fifths,",
+   "3 fifths, 2 fifths.",
+   "We count down."
+  ],
+  "answer": "The pattern is counting down.",
+  "pic": {
+   "fp": "izyaf",
+   "make": [
+    ["Fold a strip into 5 equal parts. Color all 5 parts.", {"k": "frac", "items": [[5, 5, "5/5"]]}],
+    ["Cover 1 part with white paper. Now 4 parts are colored.", {"k": "frac", "items": [[4, 5, "4/5"]]}],
+    ["Cover 1 more, then 1 more. Are there more or fewer colored parts?", {"k": "frac", "items": [[3, 5, "3/5"], [2, 5, "2/5"]]}]
+   ],
+   "see": [
+    ["Read the 4 cards from left to right.", {"k": "own"}],
+    ["Look at the bottom numbers. They are all 5.", {"k": "own", "marks": [["ring", 22, 64, 34, 34], ["ring", 108, 64, 34, 34], ["ring", 194, 64, 34, 34], ["ring", 280, 64, 34, 34]]}],
+    ["Look at the top numbers. Read them: 5, 4, 3, 2.", {"k": "own", "marks": [["ring", 22, 16, 34, 34], ["ring", 108, 16, 34, 34], ["ring", 194, 16, 34, 34], ["ring", 280, 16, 34, 34]]}],
+    ["Look at the bars. Do the colored parts get more or fewer?", [{"k": "own", "h": 130}, {"k": "frac", "items": [[5, 5, "5/5"], [4, 5, "4/5"], [3, 5, "3/5"], [2, 5, "2/5"]]}]],
+    ["So circle up if the numbers get bigger. Circle down if they get smaller.", [{"k": "own", "h": 130}, {"k": "cards", "items": ["up", "down"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why 3/3 is 1 whole.",
+  "steps": [
+   "Count all the equal parts: 3.",
+   "Count the shaded parts: 3.",
+   "There is no white part.",
+   "So all 3 equal parts are shaded. The whole bar is shaded. 3/3 is 1 whole."
+  ],
+  "why": "All the parts together make 1 whole.",
+  "say": [
+   "3 equal parts.",
+   "All 3 are shaded.",
+   "3 thirds is 1 whole."
+  ],
+  "answer": "There are 3 equal parts and all 3 are shaded, so the whole bar is shaded.",
+  "pic": {
+   "fp": "nhpor3",
+   "make": [
+    ["Fold a paper strip into 3 equal parts.", {"k": "frac", "items": [[0, 3]]}],
+    ["Color 1 part. Then color 1 more.", {"k": "frac", "items": [[2, 3, "2/3"]]}],
+    ["Color the last part. Is any part white?", {"k": "frac", "items": [[3, 3, "3/3"]]}]
+   ],
+   "see": [
+    ["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 40.65, 39, "1", "n", 34], ["t", 113.94999999999999, 39, "2", "n", 34], ["t", 187.25, 39, "3", "n", 34]]}],
+    ["Count the shaded parts. Is any part white?", {"k": "own"}],
+    ["Read 3/3. The top is shaded parts. The bottom is all parts.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["3/3"]}]],
+    ["So write why 3/3 is 1 whole. Use these words.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["equal parts", "shaded", "whole"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how many halves make 1 whole.",
+  "steps": [
+   "The circle is cut into equal parts.",
+   "Each part is 1 half.",
+   "So count the halves: 1, 2. 2 halves make 1 whole."
+  ],
+  "why": "1 whole cut into 2 equal parts gives halves.",
+  "say": [
+   "Each part is 1 half.",
+   "2 halves make 1 whole."
+  ],
+  "answer": "2 halves make 1 whole.",
+  "pic": {
+   "fp": "141c8ih",
+   "make": [
+    ["Take a paper circle. It is 1 whole. Fold it in half.", {"k": "frac", "items": [[0, 2, "1 whole"]], "as": "circle"}],
+    ["Cut on the fold. Take 1 piece. It is 1 half.", {"k": "frac", "items": [[1, 2, "1 half"]], "as": "circle"}],
+    ["Put halves together to make 1 whole. How many do you need?", {"k": "frac", "items": [[0, 1, "1 whole"], [1, 2, "1 half"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Look at the circle. It is 1 whole.", {"k": "own"}],
+    ["Look at the line. It cuts the circle into equal parts.", {"k": "own", "marks": [["line", 52, 4, 52, 100, "r"]]}],
+    ["Touch 1 part. It is 1 half.", {"k": "own", "marks": [["t", 76, 52, "1", "r", 38]]}],
+    ["So count all the halves. Write how many make 1 whole.", {"k": "own", "marks": [["t", 76, 52, "1", "r", 38], ["t", 28, 52, "?", "n", 38]]}]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "exit-0": {
+  "goal": "We find: the fraction for each bar.",
+  "steps": [
+   "Count the shaded parts of each bar: 1, 2, 3, 4. This is the top number.",
+   "Count all the parts of a bar: 4. This is the bottom number.",
+   "So the fractions are 1/4, 2/4, 3/4 and 4/4."
+  ],
+  "why": "Top number: shaded parts. Bottom number: all the equal parts.",
+  "say": [
+   "Top: the shaded parts.",
+   "Bottom: all the parts."
+  ],
+  "answer": "1/4, 2/4, 3/4, 4/4",
+  "keep": [{"k": "own", "crop": [-6, -6, 342, 190], "marks": [["t", 31, 142, "1", "k", 34], ["t", 117, 142, "2", "k", 34], ["t", 203, 142, "3", "k", 34], ["t", 294, 142, "4", "k", 34]]}, {"k": "own", "crop": [-6, -6, 342, 190], "marks": [["ring", 0, 0, 62, 118], ["t", 31, 18.0, "1", "k", 28], ["t", 31, 45.5, "2", "k", 28], ["t", 31, 73.0, "3", "k", 28], ["t", 31, 100.5, "4", "k", 28], ["line", 18, 153, 44, 153, "k"], ["t", 31, 168, "4", "k", 32], ["line", 104, 153, 130, 153, "k"], ["t", 117, 168, "4", "k", 32], ["line", 190, 153, 216, 153, "k"], ["t", 203, 168, "4", "k", 32], ["line", 281, 153, 307, 153, "k"], ["t", 294, 168, "4", "k", 32]]}, {"k": "own", "crop": [-6, -6, 342, 190], "marks": [["t", 31, 154, "1/4", "b", 34], ["t", 117, 154, "2/4", "b", 34], ["t", 203, 154, "3/4", "b", 34], ["t", 294, 154, "4/4", "b", 34]]}]
+ }
+}

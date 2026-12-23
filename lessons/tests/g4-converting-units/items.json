@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -60,7 +60,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -69,7 +69,7 @@
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
      "title": "Convert between metric and imperial units",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1",
       "4.MD.A.2"
@@ -79,7 +79,7 @@
     {
      "id": "G4_Calculate_with_timetables",
      "title": "Calculate with timetables",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "4.MD.A.2"
      ],
@@ -166,7 +166,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/standard-pre.pdf",
      "key": "g4-converting-units/standard-pre-key.pdf",
      "pages": 4,
@@ -204,7 +204,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -243,7 +243,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -282,7 +282,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -320,7 +320,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -336,31 +336,31 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.1 · 4.MD.A.2",
-       "prompt": "Use the fact: 1 kg ≈ 2.2 lb. Convert.",
-       "form_prompt": "Use the fact: 1 kg ≈ 2.2 lb. Convert. 5 kg is about ___ lb",
+       "prompt": "Use the fact: 1 foot = 12 inches. Convert.",
+       "form_prompt": "Use the fact: 1 foot = 12 inches. Convert. 3 feet = ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "11",
+       "answer": "36",
        "accept": [
-        "11"
+        "36"
        ],
-       "paper_answer": "11 lb",
-       "answer_full": "11 lb",
+       "paper_answer": "36 inches",
+       "answer_full": "36 inches",
        "points": 1,
-       "help": "Say: \"Use the fact: 1 kg ≈ 2.2 lb. Convert.\" Read the answer line: \"5 kg is about blank lb\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the fact: 1 kg ≈ 2.2 lb. Convert.\" Read the answer line: \"5 kg is about blank lb\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"3 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"3 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5 kg is about ___ lb",
+       "answer_line": "3 feet = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
-        "problem": "You Do 2",
+        "week": "W31",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -398,7 +398,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "tline"
        },
@@ -410,7 +410,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-converting-units/standard-post.pdf",
      "key": "g4-converting-units/standard-post-key.pdf",
      "pages": 2,
@@ -425,30 +425,31 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form_prompt": "Convert. 6 kg = ___ g",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "6,000",
        "accept": [
-        "3"
+        "6,000",
+        "6000"
        ],
-       "paper_answer": "3 km",
-       "answer_full": "3 km",
+       "paper_answer": "6,000 g",
+       "answer_full": "6,000 g",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"6 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"6 kg = blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3,000 m = ___ km",
+       "answer_line": "6 kg = ___ g",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
+        "week": "W30",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -463,30 +464,31 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 47,500 mm = ___ m",
+       "form_prompt": "Convert. 8 L = ___ mL",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "47.5",
+       "answer": "8,000",
        "accept": [
-        "47.5"
+        "8,000",
+        "8000"
        ],
-       "paper_answer": "47.5 m",
-       "answer_full": "47.5 m",
+       "paper_answer": "8,000 mL",
+       "answer_full": "8,000 mL",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"8 L = blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"8 L = blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "47,500 mm = ___ m",
+       "answer_line": "8 L = ___ mL",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
+        "week": "W30",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -501,31 +503,30 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 16.5 m = ___ cm",
+       "form_prompt": "Convert. 9 cm = ___ mm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1,650",
+       "answer": "90",
        "accept": [
-        "1,650",
-        "1650"
+        "90"
        ],
-       "paper_answer": "1,650 cm",
-       "answer_full": "1,650 cm",
+       "paper_answer": "90 mm",
+       "answer_full": "90 mm",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"9 cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"9 cm = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "16.5 m = ___ cm",
+       "answer_line": "9 cm = ___ mm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
-        "problem": "Exit ticket 1",
+        "week": "W30",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -539,32 +540,38 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.1",
-       "prompt": "Convert 45 days to weeks and days.",
-       "form_prompt": "Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 3",
-       "accept": [
-        "6; 3",
-        "6, 3"
+       "prompt": "What is the best estimate for a school day? Circle.",
+       "form_prompt": "What is the best estimate for a school day? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 6 seconds",
+        "b) 6 minutes",
+        "c) 6 hours",
+        "d) 6 weeks"
        ],
-       "paper_answer": "6 weeks and 3 days",
-       "answer_full": "6 weeks and 3 days",
+       "answer": "c) 6 hours",
+       "accept": [
+        "c) 6 hours",
+        "c",
+        "6 hours"
+       ],
+       "paper_answer": "c) 6 hours",
+       "answer_full": "c) 6 hours",
        "points": 1,
-       "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What is the best estimate for a school day? Circle.\" Read the choices: \"a) 6 seconds\", \"b) 6 minutes\", \"c) 6 hours\", \"d) 6 weeks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the best estimate for a school day? Circle.\" Read the choices: \"a) 6 seconds\", \"b) 6 minutes\", \"c) 6 hours\", \"d) 6 weeks\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "45 days = ___ weeks and ___ days",
+       "answer_line": "a) 6 seconds b) 6 minutes c) 6 hours d) 6 weeks",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
+        "week": "W30",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -602,7 +609,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -640,7 +647,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "tline"
        },
@@ -654,12 +661,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -668,7 +675,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -677,7 +684,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -687,7 +694,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -696,7 +703,7 @@
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
      "title": "Convert between metric and imperial units",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1",
       "4.MD.A.2"
@@ -706,7 +713,7 @@
     {
      "id": "G4_Calculate_with_timetables",
      "title": "Calculate with timetables",
-     "week": "W28",
+     "week": "W32",
      "codes": [
       "4.MD.A.2"
      ],
@@ -793,7 +800,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/priority-pre.pdf",
      "key": "g4-converting-units/priority-pre-key.pdf",
      "pages": 4,
@@ -831,7 +838,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -870,7 +877,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -909,7 +916,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -947,7 +954,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -963,31 +970,31 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.1 · 4.MD.A.2",
-       "prompt": "Use the fact: 1 kg ≈ 2.2 lb. Convert.",
-       "form_prompt": "Use the fact: 1 kg ≈ 2.2 lb. Convert. 5 kg is about ___ lb",
+       "prompt": "Use the fact: 1 foot = 12 inches. Convert.",
+       "form_prompt": "Use the fact: 1 foot = 12 inches. Convert. 3 feet = ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "11",
+       "answer": "36",
        "accept": [
-        "11"
+        "36"
        ],
-       "paper_answer": "11 lb",
-       "answer_full": "11 lb",
+       "paper_answer": "36 inches",
+       "answer_full": "36 inches",
        "points": 1,
-       "help": "Say: \"Use the fact: 1 kg ≈ 2.2 lb. Convert.\" Read the answer line: \"5 kg is about blank lb\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the fact: 1 kg ≈ 2.2 lb. Convert.\" Read the answer line: \"5 kg is about blank lb\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"3 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the fact: 1 foot = 12 inches. Convert.\" Read the answer line: \"3 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5 kg is about ___ lb",
+       "answer_line": "3 feet = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
-        "problem": "You Do 2",
+        "week": "W31",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1025,7 +1032,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "tline"
        },
@@ -1037,7 +1044,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-converting-units/priority-post.pdf",
      "key": "g4-converting-units/priority-post-key.pdf",
      "pages": 2,
@@ -1052,30 +1059,31 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form_prompt": "Convert. 6 kg = ___ g",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "6,000",
        "accept": [
-        "3"
+        "6,000",
+        "6000"
        ],
-       "paper_answer": "3 km",
-       "answer_full": "3 km",
+       "paper_answer": "6,000 g",
+       "answer_full": "6,000 g",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"6 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"6 kg = blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3,000 m = ___ km",
+       "answer_line": "6 kg = ___ g",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
+        "week": "W30",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1090,30 +1098,31 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 47,500 mm = ___ m",
+       "form_prompt": "Convert. 8 L = ___ mL",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "47.5",
+       "answer": "8,000",
        "accept": [
-        "47.5"
+        "8,000",
+        "8000"
        ],
-       "paper_answer": "47.5 m",
-       "answer_full": "47.5 m",
+       "paper_answer": "8,000 mL",
+       "answer_full": "8,000 mL",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"8 L = blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"8 L = blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "47,500 mm = ___ m",
+       "answer_line": "8 L = ___ mL",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
+        "week": "W30",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1128,31 +1137,30 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 16.5 m = ___ cm",
+       "form_prompt": "Convert. 9 cm = ___ mm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1,650",
+       "answer": "90",
        "accept": [
-        "1,650",
-        "1650"
+        "90"
        ],
-       "paper_answer": "1,650 cm",
-       "answer_full": "1,650 cm",
+       "paper_answer": "90 mm",
+       "answer_full": "90 mm",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"9 cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"9 cm = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "16.5 m = ___ cm",
+       "answer_line": "9 cm = ___ mm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
-        "problem": "Exit ticket 1",
+        "week": "W30",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1166,32 +1174,31 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.1",
-       "prompt": "Convert 45 days to weeks and days.",
-       "form_prompt": "Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Convert 2 days to hours.",
+       "form_prompt": "Convert 2 days to hours. 2 days = ___ hours",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 3",
+       "answer": "48",
        "accept": [
-        "6; 3",
-        "6, 3"
+        "48"
        ],
-       "paper_answer": "6 weeks and 3 days",
-       "answer_full": "6 weeks and 3 days",
+       "paper_answer": "48",
+       "answer_full": "48 (2 × 24).",
        "points": 1,
-       "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert 2 days to hours.\" Read the answer line: \"2 days = blank hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 2 days to hours.\" Read the answer line: \"2 days = blank hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "45 days = ___ weeks and ___ days",
+       "answer_line": "2 days = ___ hours",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
+        "week": "W31",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1229,7 +1236,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1267,7 +1274,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "tline"
        },
@@ -1281,12 +1288,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1295,7 +1302,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1304,7 +1311,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -1314,7 +1321,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W28",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1425,7 +1432,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/essential-pre.pdf",
      "key": "g4-converting-units/essential-pre-key.pdf",
      "pages": 4,
@@ -1463,7 +1470,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1478,31 +1485,38 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 3,000 m = ___ km",
+       "prompt": "Circle the best estimate for the mass of a bag of rice.",
+       "form_prompt": "Circle the best estimate for the mass of a bag of rice.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "a) 5 g",
+        "b) 5 kg",
+        "c) 500 kg",
+        "d) 5,000 kg"
        ],
-       "paper_answer": "3 km",
-       "answer_full": "3 km",
+       "answer": "b) 5 kg",
+       "accept": [
+        "b) 5 kg",
+        "b",
+        "5 kg"
+       ],
+       "paper_answer": "b) 5 kg",
+       "answer_full": "b) 5 kg",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the best estimate for the mass of a bag of rice.\" Read the choices: \"a) 5 g\", \"b) 5 kg\", \"c) 500 kg\", \"d) 5,000 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best estimate for the mass of a bag of rice.\" Read the choices: \"a) 5 g\", \"b) 5 kg\", \"c) 500 kg\", \"d) 5,000 kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3,000 m = ___ km",
+       "answer_line": "a) 5 g b) 5 kg c) 500 kg d) 5,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
+        "week": "W28",
+        "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1540,7 +1554,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1556,30 +1570,31 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 47,500 mm = ___ m",
+       "form_prompt": "Convert. 8 L = ___ mL",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "47.5",
+       "answer": "8,000",
        "accept": [
-        "47.5"
+        "8,000",
+        "8000"
        ],
-       "paper_answer": "47.5 m",
-       "answer_full": "47.5 m",
+       "paper_answer": "8,000 mL",
+       "answer_full": "8,000 mL",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"8 L = blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"8 L = blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "47,500 mm = ___ m",
+       "answer_line": "8 L = ___ mL",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
+        "week": "W29",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1617,7 +1632,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -1632,32 +1647,42 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 16.5 m = ___ cm",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Order from shortest to longest.",
+       "form_prompt": "Order from shortest to longest. 2 m · 150 cm · 1,800 mm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1,650",
+       "answer": "150 cm; 1,800 mm; 2 m",
        "accept": [
-        "1,650",
-        "1650"
+        "150 cm; 1,800 mm; 2 m",
+        "150 cm, 1,800 mm, 2 m",
+        "150 cm; 1800 mm; 2 m",
+        "150 cm, 1800 mm, 2 m",
+        "150; 1,800; 2",
+        "150, 1,800, 2",
+        "150; 1800; 2",
+        "150, 1800, 2",
+        "150cm; 1800mm; 2m",
+        "150cm, 1800mm, 2m",
+        "150cm; 1,800mm; 2m",
+        "150cm, 1,800mm, 2m"
        ],
-       "paper_answer": "1,650 cm",
-       "answer_full": "1,650 cm",
+       "paper_answer": "150 cm, 1,800 mm, 2 m",
+       "answer_full": "150 cm, 1,800 mm, 2 m",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order from shortest to longest.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from shortest to longest.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "16.5 m = ___ cm",
+       "answer_line": "2 m · 150 cm · 1,800 mm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-6.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W27",
-        "problem": "Exit ticket 1",
+        "week": "W29",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1694,7 +1719,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1709,32 +1734,31 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.1",
-       "prompt": "Convert 45 days to weeks and days.",
-       "form_prompt": "Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Convert 3 hours to minutes.",
+       "form_prompt": "Convert 3 hours to minutes. 3 hours = ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 3",
+       "answer": "180",
        "accept": [
-        "6; 3",
-        "6, 3"
+        "180"
        ],
-       "paper_answer": "6 weeks and 3 days",
-       "answer_full": "6 weeks and 3 days",
+       "paper_answer": "180",
+       "answer_full": "180 (3 × 60).",
        "points": 1,
-       "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert 3 hours to minutes.\" Read the answer line: \"3 hours = blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 3 hours to minutes.\" Read the answer line: \"3 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "45 days = ___ weeks and ___ days",
+       "answer_line": "3 hours = ___ minutes",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-8.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
+        "week": "W30",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1745,7 +1769,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-converting-units/essential-post.pdf",
      "key": "g4-converting-units/essential-post-key.pdf",
      "pages": 2,
@@ -1783,7 +1807,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1799,30 +1823,31 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 4,000 m = ___ km",
+       "form_prompt": "Convert. 15 km = ___ m",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "15,000",
        "accept": [
-        "4"
+        "15,000",
+        "15000"
        ],
-       "paper_answer": "4 km",
-       "answer_full": "4 km",
+       "paper_answer": "15,000 m",
+       "answer_full": "15,000 m",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"4,000 m = blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"4,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"15 km = blank m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"15 km = blank m\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4,000 m = ___ km",
+       "answer_line": "15 km = ___ m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-2.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
-        "problem": "You Do 2",
+        "week": "W28",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1860,7 +1885,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1876,30 +1901,31 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 3,000 mm = ___ m",
+       "form_prompt": "Convert. 12 m = ___ mm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "12,000",
        "accept": [
-        "3"
+        "12,000",
+        "12000"
        ],
-       "paper_answer": "3 m",
-       "answer_full": "3 m",
+       "paper_answer": "12,000 mm",
+       "answer_full": "12,000 mm",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"3,000 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3,000 mm = ___ m",
+       "answer_line": "12 m = ___ mm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
-        "problem": "You Do 2",
+        "week": "W29",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1914,30 +1940,30 @@
        "review": false,
        "ccss_label": "4.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 52,000 mm = ___ m",
+       "form_prompt": "Convert. 7 m = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "52",
+       "answer": "700",
        "accept": [
-        "52"
+        "700"
        ],
-       "paper_answer": "52 m",
-       "answer_full": "52 m",
+       "paper_answer": "700 cm",
+       "answer_full": "700 cm",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"52,000 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"52,000 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"7 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "52,000 mm = ___ m",
+       "answer_line": "7 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
+        "week": "W29",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1974,7 +2000,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -2013,7 +2039,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "You Do 5",
         "helper": "uniq"
        },
@@ -2051,7 +2077,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -2206,13 +2232,20 @@
     "review": false,
     "ccss_label": "1.G.A.1",
     "prompt": "Kim says it is a square. Circle Yes or No.",
-    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "6",
+    "answer": "No; 6; hexagon",
     "accept": [
-     "6"
+     "No; 6; hexagon",
+     "No, 6, hexagon",
+     "no; 6; hexagon",
+     "no, 6, hexagon",
+     "No; 6; a hexagon",
+     "No, 6, a hexagon",
+     "no; 6; a hexagon",
+     "no, 6, a hexagon"
     ],
     "paper_answer": "No",
     "answer_full": "No. It has 6 sides. It is a hexagon.",
@@ -2247,7 +2280,7 @@
     "review": false,
     "ccss_label": "2.MD.A.1",
     "prompt": "Complete the double number line.",
-    "form_prompt": "Complete the double number line. How many do you complete? Type the number. Type the 2 answers in order, with a ; between them.",
+    "form_prompt": "Complete the double number line. 1 m = 100 cm, 2 m = (a) ___ cm, 3 m = 300 cm, 4 m = (b) ___ cm, 5 m = 500 cm. Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],

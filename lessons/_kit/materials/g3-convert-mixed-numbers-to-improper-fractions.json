@@ -4,16 +4,34 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "number_line",
   "mult_chart",
   "fraction_pieces",
   "paper_to_fold",
   "pv_counters",
-  "counters",
   "cubes",
   "meter_stick"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 8 rows of 4 counters.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "2 · ★★"
+   ]
+  },
   {
    "id": "number_line",
    "item": "Number line",
@@ -24,8 +42,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fraction strips, cubes, a number line and a times table square.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 2.",
    "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "2 · ★★",
     "Support line (Student sheet note)"
    ]
   },
@@ -54,32 +75,32 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fraction strips, cubes, a number line and a times table square.",
+   "example": "Take 5 printed fraction strips cut into 3 thirds, and 2 more thirds.",
    "sources": [
-    "Support line (Student sheet note)"
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "Exit 1",
+    "You Do (slide 21)",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "You Do (slide 25)",
+    "... 2 more"
    ]
   },
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "5 pieces per student (55 for the class with the teacher set)",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 5 whole paper strips cut into 3 thirds, and 2 more thirds.",
+   "example": "Take 1 whole paper strip cut into 3 thirds, and 2 more thirds.",
    "sources": [
-    "Check 5",
-    "I Do (slide 8)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "Exit 1",
-    "... 5 more"
+    "I Do (slide 8)"
    ]
   },
   {
@@ -94,22 +115,8 @@
    "used_in": "warm-up or check only",
    "example": "Put 4 thousand counters, 0 hundreds, 6 tens and 2 ones in a chart.",
    "sources": [
-    "Warm-up 3"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 8 rows of 4 counters.",
-   "sources": [
-    "Warm-up 1"
+    "Warm-up 3",
+    "Warm-up 4"
    ]
   },
   {
@@ -122,7 +129,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make towers of 3 cubes. Count in 3s as you add each tower.",
+   "example": "Make towers of 3 cubes.",
    "sources": [
     "Check 6",
     "Support line (Student sheet note)"

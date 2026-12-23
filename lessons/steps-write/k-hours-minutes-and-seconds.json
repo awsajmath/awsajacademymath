@@ -1,0 +1,506 @@
+{
+ "warm-0": {
+  "goal": "We find: 4 + 3 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6, 7.",
+   "So 4 + 3 = 7."
+  ],
+  "why": "4 and 3 more make 7.",
+  "say": [
+   "4 and 3 more.",
+   "I count them all.",
+   "4 + 3 = 7."
+  ],
+  "answer": "4 + 3 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 1 ten and 4 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 4 ones from 10.",
+   "So 1 ten is 10. 4 more ones: 14."
+  ],
+  "why": "1 ten is 10. 4 more ones make 14.",
+  "say": [
+   "1 ten is 10.",
+   "Then count on the ones.",
+   "1 ten and 4 ones is 14."
+  ],
+  "answer": "1 ten and 4 ones is 14."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 3. That is the hour.",
+   "So the time is 3 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
+  ],
+  "answer": "The time is 3 o’clock."
+ },
+ "ido-1": {
+  "goal": "We find: the longer time, 1 minute or 1 hour.",
+  "steps": [
+   "In 1 minute the long hand moves 1 small mark.",
+   "In 1 hour it goes all the way around.",
+   "1 hour is 60 minutes.",
+   "So 1 hour is the longer time. Circle 1 hour."
+  ],
+  "why": "1 hour is 60 minutes, and 60 is more than 1.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "1 hour is longer.",
+   "1 minute is shorter."
+  ],
+  "answer": "1 hour is longer than 1 minute."
+ },
+ "pre-0": {
+  "goal": "We find: which comes first, lunch or breakfast?",
+  "steps": [
+   "We wake up in the morning.",
+   "We eat breakfast in the morning.",
+   "We eat lunch later, in the middle of the day.",
+   "So breakfast comes first. Circle breakfast."
+  ],
+  "why": "Morning comes before the middle of the day.",
+  "say": [
+   "First we eat breakfast.",
+   "Then we eat lunch."
+  ],
+  "answer": "Breakfast comes first."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1 hour shorter than 1 minute?",
+  "steps": [
+   "In 1 minute the long hand moves 1 small mark.",
+   "In 1 hour it goes all the way around.",
+   "1 hour is 60 minutes.",
+   "So Asma's sentence is False. Circle False."
+  ],
+  "why": "1 hour is 60 minutes, and 60 is more than 1.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "1 hour is longer.",
+   "1 minute is shorter."
+  ],
+  "answer": "False. 1 hour is longer than 1 minute.",
+  "keep": [-1, 0, 1, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[1, "", "r"]]}, {"lab": "1 hour", "parts": [[60, "60 minutes", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "1 minute", "parts": [[1, "", "r"]]}, {"lab": "1 hour", "parts": [[60, "60 minutes", "b"]]}]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: the longer time, 1 second or 1 minute.",
+  "steps": [
+   "1 second is like 1 clap.",
+   "1 minute is 60 seconds.",
+   "60 seconds is more than 1 second.",
+   "So 1 minute is longer. Circle 1 minute."
+  ],
+  "why": "1 minute is 60 seconds.",
+  "say": [
+   "1 second is 1 clap.",
+   "1 minute is 60 seconds.",
+   "1 minute is longer."
+  ],
+  "answer": "1 minute is longer than 1 second."
+ },
+ "warm-1": {
+  "goal": "We find: the number after 14.",
+  "steps": [
+   "Say 12, 13, 14.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 14.",
+   "So the next number is 15."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "12, 13, 14 ...",
+   "1 more than 14.",
+   "The next number is 15."
+  ],
+  "answer": "The next number is 15.",
+  "pic": {
+   "fp": "1qlgbjb",
+   "see": [
+    ["Point to 12, 13, 14. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
+    ["Each jump is 1 more. Jump from 14.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+   ]
+  },
+  "box": ["15"]
+ },
+ "pre-1": {
+  "goal": "We find: the number after 9.",
+  "steps": [
+   "Say 7, 8, 9.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 9.",
+   "So the next number is 10."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "7, 8, 9 ...",
+   "1 more than 9.",
+   "The next number is 10."
+  ],
+  "answer": "The next number is 10.",
+  "pic": {
+   "fp": "3762bx",
+   "see": [
+    ["Point to 7, 8, 9. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
+    ["Each jump is 1 more. Jump from 9.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+   ]
+  },
+  "box": ["10"]
+ },
+ "pre-2": {
+  "goal": "We find: which hand is shorter.",
+  "steps": [
+   "Look at the 2 hands.",
+   "The red hand is long.",
+   "Start both at the same line. The blue hand stops first.",
+   "So the blue hand is shorter. Circle the blue hand."
+  ],
+  "why": "The short hand is the hour hand.",
+  "say": [
+   "Look at the 2 hands.",
+   "The blue hand is shorter.",
+   "It is the hour hand."
+  ],
+  "answer": "The blue hand is shorter.",
+  "pic": {
+   "fp": "1un8wva",
+   "see": [
+    ["Find the 2 hands. One is blue. One is red.", {"k": "own"}],
+    ["Put the 2 hands side by side. Start at the same line.", {"k": "own", "crop": [0, 0, 300, 232], "marks": [["line", 225, 70, 225, 130, "k"], ["path", "M225,85 h40 M225,86.5 h40 M225,83.5 h40 M225,88 h40 M225,82 h40", "b"], ["line", 225, 115, 287, 115, "r"]]}],
+    ["So circle the shorter hand.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["blue hand", "red hand"]]]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the unit for 1 clap.",
+  "steps": [
+   "Clap 1 time.",
+   "The clock hands look the same.",
+   "A clap is very short, like a wave.",
+   "So circle seconds."
+  ],
+  "why": "Seconds are for very short things.",
+  "say": [
+   "A clap is very short.",
+   "We use seconds."
+  ],
+  "answer": "We use seconds for 1 clap.",
+  "pic": {
+   "fp": "rwqac0",
+   "make": [
+    ["Clap 1 time together.", {"k": "own"}],
+    ["Look at the clock before you clap.", {"k": "gk", "p": [["clk", 9, 0, {"lab": "before", "r": 80}]]}],
+    ["Clap 1 time. Look again. Did the hands move?", {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "before", "r": 80}], ["clk", 9, 0, {"lab": "after", "r": 80}]]]}],
+    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+   ],
+   "see": [
+    ["Look at the card. Clap 1 time.", {"k": "own"}],
+    ["Look at the 2 clocks. Did the hands move?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "before", "r": 80}], ["clk", 9, 0, {"lab": "after", "r": 80}]]]}]],
+    ["Think of 1 clap. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
+    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the unit for sleep at night.",
+  "steps": [
+   "We sleep all night.",
+   "The short hand moves a lot.",
+   "Sleep is long, like a plane trip.",
+   "So circle hours."
+  ],
+  "why": "Hours are for long things.",
+  "say": [
+   "We sleep all night.",
+   "It is long.",
+   "We use hours."
+  ],
+  "answer": "We use hours for sleep at night.",
+  "pic": {
+   "fp": "1nujp81",
+   "make": [
+    ["Close your eyes. Pretend to sleep all night.", {"k": "own"}],
+    ["Set a toy clock to bedtime: 8 at night.", {"k": "gk", "p": [["clk", 8, 0, {"lab": "go to bed", "r": 80}]]}],
+    ["Turn the hands to wake-up time: 6 in the morning.", {"k": "gk", "p": [["row", ["clk", 8, 0, {"lab": "go to bed", "r": 80}], ["clk", 6, 0, {"lab": "wake up", "r": 80}]]]}],
+    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+   ],
+   "see": [
+    ["Look at the card. Think of all night.", {"k": "own"}],
+    ["Look at the 2 clocks. The short hand moved a lot.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 8, 0, {"lab": "go to bed", "r": 80}], ["clk", 6, 0, {"lab": "wake up", "r": 80}]]]}]],
+    ["Think of sleep. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
+    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the unit for brushing your teeth.",
+  "steps": [
+   "Brush all your teeth. It takes longer than a clap.",
+   "The long hand moves a little.",
+   "It is short, like a shower.",
+   "So circle minutes."
+  ],
+  "why": "Minutes are for short things.",
+  "say": [
+   "Brushing teeth is short.",
+   "We use minutes."
+  ],
+  "answer": "We use minutes for brushing your teeth.",
+  "pic": {
+   "fp": "lkhx8h",
+   "make": [
+    ["Pretend to brush all your teeth: top and bottom.", {"k": "own"}],
+    ["Set a toy clock to 7. Start to brush.", {"k": "gk", "p": [["clk", 7, 0, {"lab": "start", "r": 80}]]}],
+    ["Finish. Look: the long hand moved a little.", {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "start", "r": 80}], ["clk", 7, 2, {"lab": "finish", "r": 80}]]]}],
+    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+   ],
+   "see": [
+    ["Look at the card. Think of brushing all your teeth.", {"k": "own"}],
+    ["Look at the 2 clocks. The long hand moved a little.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "start", "r": 80}], ["clk", 7, 2, {"lab": "finish", "r": 80}]]]}]],
+    ["Think of brushing. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
+    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: who was faster.",
+  "steps": [
+   "Ali took 9 seconds. Sara took 12 seconds.",
+   "9 is less than 12.",
+   "Faster means less time.",
+   "So Ali was faster. Circle Ali."
+  ],
+  "why": "The faster child takes less time.",
+  "say": [
+   "9 is less than 12.",
+   "Less time is faster.",
+   "Ali was faster."
+  ],
+  "answer": "Ali was faster. 9 seconds is less time than 12 seconds.",
+  "pic": {
+   "fp": "1fz2t5w",
+   "make": [
+    ["Make a row of cubes for Ali: 9 cubes.", {"k": "bar", "rows": [{"lab": "Ali", "n": [9, 1, "", "b"]}]}],
+    ["Make a row of cubes for Sara: 12 cubes.", {"k": "bar", "rows": [{"lab": "Ali", "n": [9, 1, "", "b"]}, {"lab": "Sara", "n": [12, 1, "", "g"]}]}],
+    ["1 cube is 1 second. Which row is less time?", {"k": "bar", "rows": [{"lab": "Ali", "n": [9, 1, "", "b"]}, {"lab": "Sara", "n": [12, 1, "", "g"]}]}]
+   ],
+   "see": [
+    ["Read the times. Ali: 9 seconds. Sara: 12 seconds.", {"k": "own"}],
+    ["Both start at 0. Mark when Ali stops: 9.", [{"k": "own", "h": 150, "marks": [["path", "M4,66 h410 v62 h-410 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Ali", "b"]]}]],
+    ["Mark when Sara stops: 12.", [{"k": "own", "h": 150, "marks": [["path", "M4,128 h410 v62 h-410 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Ali", "b"], [12, "Sara", "g"]]}]],
+    ["Faster means less time. Who stopped first?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Ali", "b"], [12, "Sara", "g"]]}]],
+    ["So circle the name.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Ali", "Sara"]]]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the unit for a blink.",
+  "steps": [
+   "Blink 1 time.",
+   "The clock hands look the same.",
+   "A blink is very short, like a wave.",
+   "So circle seconds."
+  ],
+  "why": "Seconds are for very short things.",
+  "say": [
+   "A blink is very short.",
+   "We use seconds."
+  ],
+  "answer": "We use seconds for a blink.",
+  "pic": {
+   "fp": "kvzdpa",
+   "make": [
+    ["Blink 1 time together.", {"k": "own"}],
+    ["Look at the clock before you blink.", {"k": "gk", "p": [["clk", 9, 0, {"lab": "before", "r": 80}]]}],
+    ["Blink 1 time. Look again. Did the hands move?", {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "before", "r": 80}], ["clk", 9, 0, {"lab": "after", "r": 80}]]]}],
+    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+   ],
+   "see": [
+    ["Look at the card. Blink 1 time.", {"k": "own"}],
+    ["Look at the 2 clocks. Did the hands move?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "before", "r": 80}], ["clk", 9, 0, {"lab": "after", "r": 80}]]]}]],
+    ["Think of 1 blink. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
+    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the unit for a school day.",
+  "steps": [
+   "A school day has many lessons.",
+   "The short hand moves a lot.",
+   "A school day is long, like a plane trip.",
+   "So circle hours."
+  ],
+  "why": "Hours are for long things.",
+  "say": [
+   "A school day is long.",
+   "We use hours."
+  ],
+  "answer": "We use hours for a school day.",
+  "pic": {
+   "fp": "119k8qd",
+   "make": [
+    ["Tell a friend all the things you do at school.", {"k": "own"}],
+    ["Set a toy clock to 7, the start of school.", {"k": "gk", "p": [["clk", 7, 0, {"lab": "start school", "r": 80}]]}],
+    ["Turn the hands to 1, time to go home.", {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "start school", "r": 80}], ["clk", 1, 0, {"lab": "go home", "r": 80}]]]}],
+    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+   ],
+   "see": [
+    ["Look at the card. Think of a whole school day.", {"k": "own"}],
+    ["Look at the 2 clocks. The short hand moved a lot.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "start school", "r": 80}], ["clk", 1, 0, {"lab": "go home", "r": 80}]]]}]],
+    ["Think of a school day. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
+    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the unit for eating lunch.",
+  "steps": [
+   "Eat all your lunch. It takes longer than a clap.",
+   "The long hand moves.",
+   "It is short, like a shower.",
+   "So circle minutes."
+  ],
+  "why": "Minutes are for short things.",
+  "say": [
+   "Eating lunch is short.",
+   "We use minutes."
+  ],
+  "answer": "We use minutes for eating lunch.",
+  "pic": {
+   "fp": "14c9632",
+   "make": [
+    ["Pretend to eat lunch. Take many bites.", {"k": "own"}],
+    ["Set a toy clock to 12. Start lunch.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "start", "r": 80}]]}],
+    ["Finish. Look: the long hand moved.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "start", "r": 80}], ["clk", 12, 20, {"lab": "finish", "r": 80}]]]}],
+    ["Put this card with a unit card. Which one fits?", [{"k": "own", "h": 170}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]
+   ],
+   "see": [
+    ["Look at the card. Think of eating all your lunch.", {"k": "own"}],
+    ["Look at the 2 clocks. The long hand moved. The short hand moved very little.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "start", "r": 80}], ["clk", 12, 20, {"lab": "finish", "r": 80}]]]}]],
+    ["Think of lunch. Is it like a wave, a shower or a plane trip?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["em", "👋", "seconds: wave", 64], ["em", "🚿", "minutes: a shower", 64], ["em", "✈️", "hours: a plane trip", 64]]]}]],
+    ["So circle the unit.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"]]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many seconds the stopwatch shows.",
+  "steps": [
+   "The m shows 00. That is no minutes.",
+   "Find the s. It is for seconds.",
+   "Read the number over the s.",
+   "So the stopwatch shows 12 seconds. Write 12."
+  ],
+  "why": "The number over the s tells the seconds.",
+  "say": [
+   "m is for minutes.",
+   "s is for seconds.",
+   "It shows 12 seconds."
+  ],
+  "answer": "The stopwatch shows 12 seconds.",
+  "pic": {
+   "fp": "1rt30s8",
+   "make": [
+    ["Look at a real stopwatch. Find the letters m and s.", {"k": "own", "marks": [["path", "M60,172 h34 v36 h-34 Z", "r"], ["path", "M159,172 h34 v36 h-34 Z", "r"]]}],
+    ["Start it. Watch the number over the s go up.", {"k": "own", "marks": [["fill", 146, 116, 64, 48, "w"], ["t", 175.6, 143, "03", "k", 56]]}],
+    ["Stop it at the number on the card. Say the number.", {"k": "own", "marks": [["path", "M139,112 h74 v96 h-74 Z", "r"]]}]
+   ],
+   "see": [
+    ["Look at the stopwatch. It counts time.", {"k": "own"}],
+    ["m is for minutes. It shows 00: no minutes.", {"k": "own", "marks": [["path", "M36,112 h80 v96 h-80 Z", "r"]]}],
+    ["s is for seconds. Look at the number over the s.", {"k": "own", "marks": [["path", "M139,112 h74 v96 h-74 Z", "r"]]}],
+    ["So write the number of seconds.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "[?] seconds", 44]]}]]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "youdo-5": {
+  "goal": "We find: who was fastest.",
+  "steps": [
+   "Read the times: Ali 24, Sara 9, Omar 12.",
+   "9 is the least number.",
+   "Fastest means the least time.",
+   "So Sara was fastest. Circle Sara."
+  ],
+  "why": "The fastest child takes the least time.",
+  "say": [
+   "Find the least number.",
+   "The least time is fastest.",
+   "Sara was fastest."
+  ],
+  "answer": "Sara was fastest. Sara took 9 seconds.",
+  "pic": {
+   "fp": "i9u8v4",
+   "make": [
+    ["Make a row of cubes for Ali: 24 cubes.", {"k": "bar", "rows": [{"lab": "Ali", "n": [24, 1, "", "b"]}]}],
+    ["Make rows for Sara and Omar: 9 cubes and 12 cubes.", {"k": "bar", "rows": [{"lab": "Ali", "n": [24, 1, "", "b"]}, {"lab": "Sara", "n": [9, 1, "", "g"]}, {"lab": "Omar", "n": [12, 1, "", "p"]}]}],
+    ["1 cube is 1 second. Which row is the least time?", {"k": "bar", "rows": [{"lab": "Ali", "n": [24, 1, "", "b"]}, {"lab": "Sara", "n": [9, 1, "", "g"]}, {"lab": "Omar", "n": [12, 1, "", "p"]}]}]
+   ],
+   "see": [
+    ["Read the 3 times.", {"k": "own"}],
+    ["All start at 0. Mark when Ali stops: 24.", [{"k": "own", "h": 160, "marks": [["path", "M4,64 h410 v60 h-410 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "pts": [[24, "Ali", "b"]], "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24]}]],
+    ["Mark when Sara stops: 9. Mark when Omar stops: 12.", [{"k": "own", "h": 160, "marks": [["path", "M4,124 h410 v120 h-410 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "pts": [[24, "Ali", "b"], [9, "Sara", "g"], [12, "Omar", "p"]], "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24]}]],
+    ["Fastest means the least time. Who stopped first?", [{"k": "own", "h": 160}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "pts": [[24, "Ali", "b"], [9, "Sara", "g"], [12, "Omar", "p"]], "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24]}]],
+    ["So circle the name.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Ali", "Sara", "Omar"]]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: all the things that take seconds.",
+  "steps": [
+   "1 clap is very short: yes.",
+   "Sleep is long: no.",
+   "1 jump is very short: yes.",
+   "A school day is long: no.",
+   "So circle the clap and the jump."
+  ],
+  "why": "Very short things take seconds.",
+  "say": [
+   "A clap takes seconds.",
+   "A jump takes seconds.",
+   "Sleep takes hours."
+  ],
+  "answer": "A clap and a jump take seconds.",
+  "pic": {
+   "fp": "1a9j0ob",
+   "make": [
+    ["Act out each card. In real life, is it very short?", {"k": "own", "crop": [-6, -6, 658, 198]}],
+    ["Put 2 signs on the table.", {"k": "cards", "items": ["very short", "long"]}],
+    ["Put each card under a sign.", [{"k": "own", "crop": [-6, -6, 658, 198]}, {"k": "cards", "items": ["very short", "long"]}]]
+   ],
+   "see": [
+    ["Look at the 4 cards. Clap 1 time. Is it very short?", {"k": "own", "crop": [-6, -6, 658, 198], "marks": [["path", "M1,1 h146 v184 h-146 Z", "b"]]}],
+    ["Think of sleep at night. Is it very short?", {"k": "own", "crop": [-6, -6, 658, 198], "marks": [["path", "M167,1 h146 v184 h-146 Z", "b"]]}],
+    ["Jump 1 time. Is it very short?", {"k": "own", "crop": [-6, -6, 658, 198], "marks": [["path", "M333,1 h146 v184 h-146 Z", "b"]]}],
+    ["Think of a school day. Is it very short?", {"k": "own", "crop": [-6, -6, 658, 198], "marks": [["path", "M499,1 h146 v184 h-146 Z", "b"]]}],
+    ["So circle all the things that are very short. They take seconds.", {"k": "own", "crop": [-6, -6, 658, 198]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: does 1 jump take seconds, minutes or hours?",
+  "steps": [
+   "Think about 1 jump. How long does it take?",
+   "1 jump is very short.",
+   "So 1 jump takes seconds. Circle seconds."
+  ],
+  "why": "Seconds are for very short things.",
+  "say": [
+   "1 jump is very short.",
+   "Seconds are very short."
+  ],
+  "answer": "seconds",
+  "keep": [{"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"], {"per": 3}]]}, {"k": "gk", "p": [["em", "🦘", "jump 1 time"]]}, {"k": "gk", "p": [["opt", [["very short", "now"], "long", "very long"], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["seconds", "now"], "minutes", "hours"], {"per": 3}]]}]
+ }
+}

@@ -65,16 +65,16 @@ L = dict(
              notes="SAY: '10 − 4 = 6.' Add a full ten frame each time. ASK: 'What stays the same? The ones: 6. What changes? The tens go up by 1.' Next: 40 − 4 = 36."),
     ],
     wedo=[
-        dict(prompt="Rosie works out 80 − 4. Use 10 − 4 to help.", svg=bridge_line(70, 80, hops=[(80, 76)], unit=40),
+        dict(prompt="Reem works out 80 − 4. Use 10 − 4 to help.", svg=bridge_line(70, 80, hops=[(80, 76)], unit=40),
              work=if_then(4, None, 80, 4, None), a="If 10 − 4 = 6, then 80 − 4 = 76.",
-             notes="ASK: 'Could Rosie use ten frames? Rosie would need 8 frames. Too many!' Jump back 4 from 80. 'The bond 6 gives the ones. One ten fewer: 70s.' 76."),
+             notes="ASK: 'Could Reem use ten frames? Reem would need 8 frames. Too many!' Jump back 4 from 80. 'The bond 6 gives the ones. One ten fewer: 70s.' 76."),
         dict(prompt="Use the number line. Work out 80 − 6.", svg=bridge_line(70, 80, unit=40, write=True),
              work=eq("80 − 6 = {B}"), a="80 − 6 = 74",
              notes="Partners: A draws the jump back 6, B says 'If 10 − 6 = 4, then 80 − 6 = 74.' Swap roles for 80 − 3 = 77."),
-        dict(prompt="Tiny says: “20 − 7 = 23 and 30 − 7 = 33.” What mistake has Tiny made? Write the answers.",
-             work=eqs("20 − 7 = {B}", "30 − 7 = {B}"), a="Tiny forgot the tens. Take away makes it smaller: 13 and 23.",
-             notes="ASK: '20 take away 7. Can the answer be more than 20?' (no). 'Tiny has not thought about the tens.' 10 − 7 = 3, so 20 − 7 = 13 and 30 − 7 = 23."),
-        dict(prompt="Dora has 6 packs of 10 candies. Dora gives 3 to Jack and 4 to Kim. 1. Find how many Dora gives. 2. Find how many are left.", svg=packs10(6),
+        dict(prompt="Tamim says: “20 − 7 = 23 and 30 − 7 = 33.” What mistake has Tamim made? Write the answers.",
+             work=eqs("20 − 7 = {B}", "30 − 7 = {B}"), a="Tamim forgot the tens. Take away makes it smaller: 13 and 23.",
+             notes="ASK: '20 take away 7. Can the answer be more than 20?' (no). 'Tamim has not thought about the tens.' 10 − 7 = 3, so 20 − 7 = 13 and 30 − 7 = 23."),
+        dict(prompt="Dana has 6 packs of 10 candies. Dana gives 3 to Jassim and 4 to Khadija. 1. Find how many Dana gives. 2. Find how many are left.", svg=packs10(6),
              work=True, a="3 + 4 = 7 given away. 60 − 7 = 53.",
              notes="ASK: 'How many candies? 60. How many given away? 3 and 4 is 7.' 'If 10 − 7 = 3, then 60 − 7 = 53.' ASK: 'Did everyone use the same method?'"),
     ],
@@ -88,15 +88,15 @@ L = dict(
         dict(stars=2, prompt="Use the bond to 10. Work out 70 − 6.", work=if_then(6, None, 70, 6, None), a="10 − 6 = 4, so 70 − 6 = 64"),
         dict(stars=2, prompt="Complete. What do you notice?", work=eqs("10 − 3 = {B}", "20 − 3 = {B}", "30 − 3 = {B}", "40 − 3 = {B}"), a="7 · 17 · 27 · 37: the ones stay 7, the tens go up by 1."),
         dict(stars=2, prompt="Complete. What do you notice?", work=eqs("60 − 9 = {B}", "60 − 8 = {B}", "60 − 7 = {B}", "60 − 6 = {B}"), a="51 · 52 · 53 · 54: take 1 less, the answer is 1 more."),
-        dict(stars=3, prompt="Tiny says: “4 and 6 are a bond to 10, so 50 − 4 = 56.” What mistake has Tiny made?",
-             work=lines(1) + eq("50 − 4 = {B}"), a="Tiny did not take away a ten. The answer must be smaller than 50. 50 − 4 = 46."),
-        dict(stars=3, prompt="Pens come in boxes of 10. Ron buys 5 boxes. Ron gives 6 pens to Jo. 1. Find how many pens Ron buys. 2. Find how many are left.", svg=packs10(5),
+        dict(stars=3, prompt="Amal says: “4 and 6 are a bond to 10, so 50 − 4 = 56.” What mistake has Amal made?",
+             work=lines(1) + eq("50 − 4 = {B}"), a="Amal did not take away a ten. The answer must be smaller than 50. 50 − 4 = 46."),
+        dict(stars=3, prompt="Pens come in boxes of 10. Rashid buys 5 boxes. Rashid gives 6 pens to Joud. 1. Find how many pens Rashid buys. 2. Find how many are left.", svg=packs10(5),
              work=True, a="5 boxes = 50 pens · 50 − 6 = 44 pens left"),
     ],
     exit=[
         dict(wide=True, prompt="Work out 50 − 6. Use 10 − 6 to help.", svg=tf_take(5, 0, cell=32, per=3),
              work=if_then(6, None, 50, 6, None), a="If 10 − 6 = 4, then 50 − 6 = 44."),
-        dict(wide=True, prompt="Tiny writes 40 − 9 = 31 and 30 − 9 = 39. Which one is wrong? Why?",
+        dict(wide=True, prompt="Badr writes 40 − 9 = 31 and 30 − 9 = 39. Which one is wrong? Why?",
              work='<p class="frame"><span class="pick">40 − 9 = 31</span> <span class="pick">30 − 9 = 39</span></p>' + eq("30 − 9 = {B}"),
              a="30 − 9 = 39 is wrong: the answer must be smaller than 30. 30 − 9 = 21."),
     ],
@@ -119,12 +119,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Recap the bond: 6 + 4 = 10, so 10 − 4 = 6.</li><li>Model 20 − 4 on ten frames.</li><li>Name the rule: ones from the bond, one ten fewer.</li><li>Say the pattern aloud: 10 − 4 = 6, 20 − 4 = 16, 30 − 4 = 26.</li></ol>
 <h4>Watch for</h4><ul><li><b>Wrong bond:</b> back to the ten frame: fill 10, cross out the part, count what is left.</li><li><b>20 − 4 = 24:</b> “Take away. Bigger or smaller?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the bond, partner B says the “If ..., then ...” sentence. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Counts back in ones for 80 − 4:</b> “Use the bond: 10 − 4 = 6, so 80 − 4 = 76.”</li><li><b>Tiny's 20 − 7 = 23:</b> “Numbers get smaller when we take away. Think about the tens.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Counts back in ones for 80 − 4:</b> “Use the bond: 10 − 4 = 6, so 80 − 4 = 76.”</li><li><b>Tamim's 20 − 7 = 23:</b> “Numbers get smaller when we take away. Think about the tens.”</li></ul>
 <h4>If stuck</h4><p>Give the bond as a forced choice: “Is 6's partner 3 or 4?” Then finish 50 − 6.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and a 0 to 100 number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: bond for the ones, one ten fewer, for 10 − and 20 −. Leave the ★★★ mistake and the pens story until the bond strategy is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 − 6: if 10 − 6 = 4, then 50 − 6 = 44. Shows: bond for the ones, tens down by 1.</li><li>Tiny: 30 − 9 = 39 is wrong; it is 21. Shows: reasons about the tens.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 90 − 3 = 93: “What mistake has Tiny made? Fix it.” (87: one ten fewer)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 − 6: if 10 − 6 = 4, then 50 − 6 = 44. Shows: bond for the ones, tens down by 1.</li></ul>
+<h4>Show call</h4><p>Show Badr's 90 − 3 = 93: “What mistake has Badr made? Fix it.” (87: one ten fewer)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If 10 − ___ = ___, then ___ − ___ = ___.”</p><h4>Support</h4><p>Ten frames, counters and a number line on the tables.</p>""",
 }
@@ -160,11 +160,11 @@ for p, g in zip(L["wedo"], [
         watch="Landing on 84. Response: “Take away jumps go back, to the left.”"),
     _gd(point="Use the bond and check on the line.", say="“What is the bond to 10 for 6?”", ell="Partners: A draws, B says the sentence.",
         tier2="Forced choice: “Is 6's partner 3 or 4?”", watch="Writing 86 or 76. Response: “Jump back 6, one at a time. Where do you land?”"),
-    _gd(point="Taking away makes the number smaller.", say="“20 take away 7. Can the answer be more than 20?”", student="“Tiny has not thought about the tens.”",
-        ell="Pre-teach “mistake”. Frame: “Tiny is wrong because ___.”", tier2="Show 20 on 2 ten frames and take away 7.",
-        watch="Agreeing with Tiny (23). Response: “Point to the minus sign. Bigger or smaller?”"),
+    _gd(point="Taking away makes the number smaller.", say="“20 take away 7. Can the answer be more than 20?”", student="“Tamim has not thought about the tens.”",
+        ell="Pre-teach “mistake”. Frame: “Tamim is wrong because ___.”", tier2="Show 20 on 2 ten frames and take away 7.",
+        watch="Agreeing with Tamim (23). Response: “Point to the minus sign. Bigger or smaller?”"),
     _gd(point="Solve a story: add what is given away, then subtract.", say="“How many altogether? How many given away?”", ell="Read the story twice. Teach “gives” and “left”.",
-        tier2="Chunk it: first 3 + 4 = 7, then 60 − 7.", watch="Doing 60 − 3 only. Response: “Kim got candies too. How many in all were given?”",
+        tier2="Chunk it: first 3 + 4 = 7, then 60 − 7.", watch="Doing 60 − 3 only. Response: “Khadija got candies too. How many in all were given?”",
         stuck="Jump back 3, then 4, on the number line."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -188,7 +188,7 @@ for p, g in zip(L["youdo"], [
         tier2="Use the number line 50 to 60.", watch="Answers going down. Response: “We take away less each time. Is there more left or less?”",
         reveals="Sees the pattern. Skip if overloaded."),
     _gd(point="★★★ Find the mistake: one ten fewer.", steps="1. 10 − 4 = 6, so the ones are 6. 2. Take away makes it smaller than 50. 3. 50 − 4 = 46.",
-        tell="“Check: is the answer smaller than 50?”", ell="Frame: “Tiny is wrong because the answer must be smaller.”",
+        tell="“Check: is the answer smaller than 50?”", ell="Frame: “Amal is wrong because the answer must be smaller.”",
         tier2="Show 5 full ten frames and cross out 4.", watch="Agreeing with 56. Response: “You had a 10, then took some away. Bigger or smaller?”",
         reveals="Understands why the tens go down. Skip if overloaded."),
     _gd(point="★★★ Story: 5 boxes of 10, give away 6.", steps="1. 5 boxes of 10 is 50. 2. Give away 6: 50 − 6. 3. If 10 − 6 = 4, then 50 − 6 = 44.",
@@ -236,17 +236,17 @@ upall(L, {
              say="“Only one frame changes. The other ten is still full, so 1 ten and 6 ones: 16.”"),
     ],
     "wedo": [
-        dict(intro="In this problem Rosie works out 80 − 4.", tools=[NL(70, 80, [(80, 76)])], steps=["10 − 4 = 6.", "One ten fewer: the 70s.", "76."]),
-        dict(intro="In this problem we find Tiny's mistake.", tools=[TF(10, 10)], steps=["20 − 7: smaller than 20.", "10 − 7 = 3.", "One ten stays: 13."]),
-        dict(intro="In this problem Dora gives candies away.", tools=[{"k": "bundles", "tens": 6, "ones": 0}, NL(50, 60, [(60, 57), (57, 53)])],
+        dict(intro="In this problem Reem works out 80 − 4.", tools=[NL(70, 80, [(80, 76)])], steps=["10 − 4 = 6.", "One ten fewer: the 70s.", "76."]),
+        dict(intro="In this problem we find Tamim's mistake.", tools=[TF(10, 10)], steps=["20 − 7: smaller than 20.", "10 − 7 = 3.", "One ten stays: 13."]),
+        dict(intro="In this problem Dana gives candies away.", tools=[{"k": "bundles", "tens": 6, "ones": 0}, NL(50, 60, [(60, 57), (57, 53)])],
              steps=["Gives 3 + 4 = 7.", "60 − 7.", "10 − 7 = 3, so 53.", "Write both steps on the grid."]),
     ],
     "youdo": [
         dict(intro="In this problem we take away from 20.", tools=[TF(10, 10)]),
         dict(intro="In this problem we count back from 40.", tools=[NL(30, 40)]),
         dict(intro="In this problem we use a bond to 10.", tools=[NL(40, 70)]),
-        dict(intro="In this problem we find Tiny's mistake.", tools=[NL(40, 50, [(50, 46)])]),
-        dict(intro="In this problem Ron buys pens, then gives some away.", tools=[{"k": "bundles", "tens": 5, "ones": 0}, NL(40, 50, [(50, 44)])]),
+        dict(intro="In this problem we find Amal's mistake.", tools=[NL(40, 50, [(50, 46)])]),
+        dict(intro="In this problem Rashid buys pens, then gives some away.", tools=[{"k": "bundles", "tens": 5, "ones": 0}, NL(40, 50, [(50, 44)])]),
     ],
     "exit": [
         dict(intro="In this problem we work out 50 − 6.", steps=["10 − 6 = 4.", "One ten fewer: the 40s.", "44."]),
@@ -281,7 +281,7 @@ add_support(L, {
         _from10(8, 4),
         S(["Build 20 with 2 rods.", "Swap 1 rod for 10 cubes. Take 7: 3 left. 13.", "Do the same for 30: 23."], ["Draw a number line.", "Jump back 7 from 20 and from 30."],
           "“Take away makes it smaller. 13 and 23.”", [TF(10, 10), NL(10, 30, [20, 13, "−7"], [30, 23, "−7"], labels="all")]),
-        S(["Build 6 rods: 60 candies.", "Dora gives 3 and 4: 7 cubes.", "Swap 1 rod for 10 cubes. Take 7: 53."], ["Draw a bar of 60.", "Mark 3 and 4. The rest is 53."],
+        S(["Build 6 rods: 60 candies.", "Dana gives 3 and 4: 7 cubes.", "Swap 1 rod for 10 cubes. Take 7: 53."], ["Draw a bar of 60.", "Mark 3 and 4. The rest is 53."],
           "“Add what she gives: 7. Then 60 − 7.”", [BUN(60), {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [3, 4, "?"]}, NL(50, 60, [60, 53, "−7"], labels="all")]),
     ],
     "youdo": [
@@ -341,14 +341,14 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '10 − 4 = ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '80 − 4 = ___.', 'choices': [75, 76, 77], 'answer': 76, 'card': 'number'}], correct_when='Says If 10 − 4 = 6, then 80 − 4 = 76. (or holds up the cards): If 10 − 4 = 6, then 80 − 4 = 76.', tool={'k': 'numberline', 'from': 70, 'to': 80, 'step': 1, 'labels': 'all', 'jumps': [[80, 76, '−4']]}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '20 − 7 = ___.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}, {'prompt': '30 − 7 = ___.', 'choices': [22, 23, 24], 'answer': 23, 'card': 'number'}], correct_when='Says 13 and 23 (or holds up the cards): Tiny forgot the tens. Take away makes it smaller: 13 and 23.', tool={'k': 'tenframe', 'count': 10, 'count2': 10}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '20 − 7 = ___.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}, {'prompt': '30 − 7 = ___.', 'choices': [22, 23, 24], 'answer': 23, 'card': 'number'}], correct_when='Says 13 and 23 (or holds up the cards): Tamim forgot the tens. Take away makes it smaller: 13 and 23.', tool={'k': 'tenframe', 'count': 10, 'count2': 10}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[52, 53, 54], answer=53, correct_when='Shows 53 after the steps: 3 + 4 = 7 given away. 60 − 7 = 53.', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '20 − 2 = ___.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}, {'prompt': '20 − 8 = ___.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}], correct_when='Says 18 and 12 (or holds up the cards): 18 · 12', tool={'k': 'tenframe', 'count': 10, 'count2': 10}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '40 − 1 = ___.', 'choices': [38, 39, 40], 'answer': 39, 'card': 'number'}, {'prompt': '40 − 4 = ___.', 'choices': [35, 36, 37], 'answer': 36, 'card': 'number'}], correct_when='Says 39 and 36 (or holds up the cards): 39 · 36', tool={'k': 'numberline', 'from': 30, 'to': 40, 'step': 1, 'labels': 'all', 'jumps': []}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '10 − 6 = ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '70 − 6 = ___.', 'choices': [63, 64, 65], 'answer': 64, 'card': 'number'}], correct_when='Says 10 − 6 = 4, so 70 − 6 = 64 (or holds up the cards): 10 − 6 = 4, so 70 − 6 = 64', tool={'k': 'numberline', 'from': 40, 'to': 70, 'step': 1, 'labels': 'all', 'jumps': []}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 50 − 4 with your number cards.', choices=[45, 46, 47], answer=46, correct_when='Shows 46 after the steps: Tiny did not take away a ten. The answer must be smaller than 50. 50 − 4 = 46.', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'labels': 'all', 'jumps': [[50, 46, '−4']]}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 50 − 4 with your number cards.', choices=[45, 46, 47], answer=46, correct_when='Shows 46 after the steps: Amal did not take away a ten. The answer must be smaller than 50. 50 − 4 = 46.', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'labels': 'all', 'jumps': [[50, 46, '−4']]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ boxes = ... pens.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '5 boxes = ___ pens.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': '___ − ... = ... pens left.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': '50 − ___ = ... pens left.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '50 − 6 = ___ pens left.', 'choices': [43, 44, 45], 'answer': 44, 'card': 'number'}], correct_when='Says 5, 50, 50, 6 and 44 (or holds up the cards): 5 boxes = 50 pens · 50 − 6 = 44 pens left', tool={'k': 'bundles', 'tens': 5, 'ones': 0}),
     ],
     "exit": [

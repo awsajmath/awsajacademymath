@@ -14,7 +14,11 @@
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
   const { esc, NS, HELPBTN, size } = TK.util;
-  const BLUE = '#1857b8', INK = '#1d2733', GREY = '#8a93a0', C_Y = '#fde68a', C_YB = '#d4a514', C_O = '#ffd8b5', C_OB = '#e07a1f';
+  const BLUE = '#1857b8', INK = '#1d2733', GREY = '#8a93a0', C_X = '#c62828', C_Y = '#fde68a', C_YB = '#d4a514', C_O = '#ffd8b5', C_OB = '#e07a1f';
+  // one move of the Show me on the shared motion kit (tk/motion.js): it waits, then plays
+  const seqOf = svg => { const M = window.AwsajMotion; if (!svg || !M || !Element.prototype.animate) return null; const q = M.seq(svg); let n = 0;
+    return { go: (el, kf, delay, dur, ease) => { if (!el) return; n++; const T = delay + dur, e = ease || 'cubic-bezier(.3,.7,.25,1)'; q.to(el, [Object.assign({}, kf[0], { offset: 0 })].concat(kf.map((k, i) => Object.assign({ easing: e }, k, { offset: (delay + dur * (k.offset != null ? k.offset : i / (kf.length - 1))) / T }))), { ms: T, with: true }); }, play: () => n ? q.play() : null }; };
+  const FADE = [{ opacity: 0 }, { opacity: 1 }];
   const SP = (c, x) => `<span class="dm-${c}">${esc(x)}</span>`;
   const B = x => `<b>${esc(x)}</b>`;
   const EQ = TK.EQ;
@@ -26,24 +30,33 @@
   function side(str) {
     const t = String(str == null ? '' : str).trim();
     let m = t.match(/^(\d+)\s*(cubes?|blocks?)$/i); if (m) return { k: 'cubes', terms: [+m[1]] };
-    if (/^[\d?\s+]+$/.test(t) && /[\d?]/.test(t)) {
-      const terms = t.split('+').map(x => x.trim()).filter(Boolean).map(x => x === '?' ? '?' : +x);
-      if (terms.length && terms.every(x => x === '?' || Number.isFinite(x))) return { k: 'num', terms };
+    // "a + b − c": plus terms, and "sub" = the numbers taken away (18 Dec: a "−" side was read as a picture name)
+    const u = t.replace(/[−–]/g, '-');
+    if (/^[\d?\s+-]+$/.test(u) && /[\d?]/.test(u) && !/^\s*-/.test(u)) {
+      const terms = [], sub = []; let ok = true;
+      u.split(/(?=[+-])/).forEach(tok => { const neg = tok.trim()[0] === '-', x = tok.replace(/[+-]/, '').trim(); if (!x) { ok = false; return; } const v = x === '?' ? '?' : +x; if (v !== '?' && !Number.isFinite(v)) ok = false; (neg ? sub : terms).push(v); });
+      if (ok && terms.length && !sub.includes('?')) return sub.length ? { k: 'num', terms, sub } : { k: 'num', terms };
+      if (ok && sub.includes('?')) return { k: 'num', terms, sub, bad: true };
     }
     return { k: 'pic', name: t.toLowerCase() || 'apple', terms: [] };
   }
-  const known = sd => sd.terms.reduce((t, x) => t + (x === '?' ? 0 : x), 0);
+  const plus = sd => sd.terms.reduce((t, x) => t + (x === '?' ? 0 : x), 0);
+  const subOf = sd => (sd.sub || []).reduce((t, x) => t + (x === '?' ? 0 : x), 0);
+  const known = sd => plus(sd) - subOf(sd);
   const hasQ = sd => sd.terms.includes('?');
   function parse(cfg) {
     const c = cfg || {}, L = side(c.left), R = side(c.right), S = [L, R];
     const show = /num/i.test(c.show || '') ? 'numbers' : 'cubes';
-    const s = { S, show, kind: 'full', q: -1, ans: null, o: [0, 0], side: 0, cnt: [false, false], lit: [], picW: 1 };
+    // over 40 on a side: number tiles (250 cubes would leave the picture)
+    const many = S.some(sd => sd.k !== 'pic' && known(sd) > 40);
+    const s = { S, show: many ? 'numbers' : show, kind: 'full', q: -1, ans: null, o: [0, 0], side: 0, cnt: [false, false], lit: [], picW: 1 };
     const qs = S.map(hasQ), nq = S.reduce((t, sd) => t + sd.terms.filter(x => x === '?').length, 0);
     const pi = S.findIndex(sd => sd.k === 'pic');
     if (pi >= 0) {
       const o = S[1 - pi];
       if (o.k !== 'pic' && !hasQ(o)) { s.kind = 'pic'; s.q = 1 - pi; s.picW = known(o); s.ans = s.picW; o.terms = []; o.k = 'cubes'; }
       else { s.kind = 'none'; s.picW = 1; }
+    } else if (S.some(sd => sd.bad)) { s.kind = 'none'; s.q = qs.indexOf(true);
     } else if (nq === 1) {
       const q = qs.indexOf(true), a = known(S[1 - q]) - known(S[q]);
       s.kind = 'miss'; s.q = q; s.ans = a >= 0 ? a : null;
@@ -52,9 +65,9 @@
     else { s.kind = 'full'; s.ans = known(L) === known(R) ? '=' : '≠'; s.side = known(L) <= known(R) ? 0 : 1; }
     return s;
   }
-  const val = (s, i) => s.S[i].k === 'pic' ? s.picW : known(s.S[i]) + s.o[i];
+  const val = (s, i) => s.S[i].k === 'pic' ? s.picW : Math.max(0, known(s.S[i]) + s.o[i]);
   const addSide = s => s.kind === 'miss' || s.kind === 'pic' || (s.kind === 'none' && s.q >= 0) ? s.q : s.side;
-  const termsTxt = sd => sd.k === 'pic' ? sd.name : sd.terms.map(x => String(x)).join(' + ');
+  const termsTxt = sd => sd.k === 'pic' ? sd.name : sd.terms.map(x => String(x)).join(' + ') + (sd.sub || []).map(x => ' − ' + x).join('');
 
   /* ---------------- drawing */
   const W = 720, CX = 360, CY = 380, ARM = 212, BASEY = 480, TRAY = 512;
@@ -70,6 +83,8 @@
       if (!g.cont && col > 0) { row++; col = 0; }
       for (let k = 0; k < g.n; k++) { if (col === 5) { row++; col = 0; } out.push({ c: g.c, row, col, oi: g.c === 'o' ? k : -1 }); col++; }
     });
+    // taken away: the last cubes fade with a red cross (they do not count on the scale)
+    for (let k = 0, n = subOf(sd); k < n && k < out.length; k++) out[out.length - 1 - k].x = true;
     return out;
   }
   function picSVG(name, x, y, sz) {
@@ -92,14 +107,15 @@
       return { g, top };
     }
     if (s.show === 'numbers') {
-      const T = sd.terms.filter(x => x !== '?'), tiles = T.map(x => ({ t: String(x), c: 'y' })).concat(Array.from({ length: s.o[i] }, (_, k) => ({ t: '1', c: 'o', oi: k })));
-      const tw = t => t.c === 'o' ? 46 : 30 + 22 * t.t.length, rows = [[]]; let rw = 0;
+      const T = sd.terms.filter(x => x !== '?'), tiles = T.map(x => ({ t: String(x), c: 'y' })).concat(s.o[i] > 10 ? [{ t: show && !fin && !known(sd) ? '?' : String(s.o[i]), c: 'o', oi: s.o[i] - 1 }] : Array.from({ length: s.o[i] }, (_, k) => ({ t: '1', c: 'o', oi: k }))).concat((sd.sub || []).map(x => ({ t: '−' + x, c: 's' })));
+      const tw = t => t.c === 'o' && t.t.length < 2 ? 46 : 30 + 22 * t.t.length, rows = [[]]; let rw = 0;
       tiles.forEach(t => { if (rw + tw(t) > 260 && rows[rows.length - 1].length) { rows.push([]); rw = 0; } rows[rows.length - 1].push(t); rw += tw(t) + 8; });
       rows.forEach((R, r) => {
         const tot = R.reduce((a, t) => a + tw(t) + 8, -8); let x = -tot / 2; const y = D - 64 - r * 66;
         R.forEach(t => {
           const w = tw(t), o = t.c === 'o';
-          g += `<g${o ? ` data-o="${i}:${t.oi}"` : ''}><rect x="${x}" y="${o ? y + 14 : y}" width="${w}" height="${o ? 46 : 60}" rx="10" fill="${o ? C_O : C_Y}" stroke="${o ? C_OB : C_YB}" stroke-width="3"/><text x="${x + w / 2}" y="${o ? y + 47 : y + 42}" text-anchor="middle" font-size="${o ? 26 : 34}" font-weight="800" fill="${INK}">${esc(t.t)}</text></g>`;
+          const sb = t.c === 's';
+          g += `<g${o ? ` data-o="${i}:${t.oi}"` : ''}><rect x="${x}" y="${o ? y + 14 : y}" width="${w}" height="${o ? 46 : 60}" rx="10" fill="${o ? C_O : sb ? '#fff' : C_Y}" stroke="${o ? C_OB : sb ? C_X : C_YB}" stroke-width="3"/><text x="${x + w / 2}" y="${o ? y + 47 : y + 42}" text-anchor="middle" font-size="${o ? 26 : 34}" font-weight="800" fill="${INK}">${esc(t.t)}</text></g>`;
           x += w + 8;
         });
         top = Math.min(top, y - 6);
@@ -111,8 +127,9 @@
     const yOf = r => D - 4 - (r + 1) * P - Math.floor(r / 2) * 8;
     C.forEach((cb, k) => {
       const x = -2.5 * P + cb.col * P, y = yOf(cb.row), o = cb.c === 'o';
-      g += `<g${o ? ` data-o="${i}:${cb.oi}"` : ''}><rect x="${x + 2}" y="${y}" width="${cs}" height="${cs}" rx="5" fill="${o ? C_O : C_Y}" stroke="${o ? C_OB : C_YB}" stroke-width="2.5"/>` +
-        (s.cnt[i] ? `<text x="${x + 2 + cs / 2}" y="${y + cs * 0.7}" text-anchor="middle" font-size="${cs * 0.52}" font-weight="800" fill="${fin && k === C.length - 1 && s.kind === 'pic' ? BLUE : INK}">${k + 1}</text>` : '') + '</g>';
+      g += `<g${o ? ` data-o="${i}:${cb.oi}"` : ''}><rect x="${x + 2}" y="${y}" width="${cs}" height="${cs}" rx="5" fill="${o ? C_O : C_Y}" stroke="${o ? C_OB : C_YB}" stroke-width="2.5"${cb.x ? ' opacity="0.35"' : ''}/>` +
+        (cb.x ? `<path d="M${x + 6} ${y + 4} l${cs - 8} ${cs - 8} m0 ${-(cs - 8)} l${-(cs - 8)} ${cs - 8}" stroke="${C_X}" stroke-width="4.5" stroke-linecap="round"/>` : '') +
+        (s.cnt[i] && !cb.x ? `<text data-n="${k + 1}" x="${x + 2 + cs / 2}" y="${y + cs * 0.7}" text-anchor="middle" font-size="${cs * 0.52}" font-weight="800" fill="${fin && k === C.length - 1 && s.kind === 'pic' ? BLUE : INK}">${k + 1}</text>` : '') + '</g>';
       top = Math.min(top, y - 6);
     });
     // the "?" side with no cubes yet: a dashed space
@@ -126,6 +143,7 @@
       g += `<rect x="${-2.5 * P}" y="${y}" width="${5 * P}" height="${P}" rx="8" fill="none" stroke="${GREY}" stroke-width="3" stroke-dasharray="8 6"/>`;
       top = Math.min(top, y - 6);
     }
+    if (subOf(sd)) g += `<text x="0" y="48" text-anchor="middle" font-size="26" font-weight="800" fill="${C_X}">take away ${subOf(sd)}</text>`;
     return { g, top };
   }
 
@@ -133,20 +151,37 @@
   const countOn = (a, b) => { const n = b - a + 1; return n <= 0 ? '' : n <= 6 ? Array.from({ length: n }, (_, k) => a + k).join(', ') : `${a}, ${a + 1}, ${a + 2}, ... ${b}`; };
   const andList = xs => xs.length <= 1 ? String(xs[0]) : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1];
   const eqHTML = (s0, ansHTML, mid) => {
-    const t = sd => sd.terms.map(x => x === '?' ? ansHTML : esc(x)).join(' + ');
+    const t = sd => sd.terms.map(x => x === '?' ? ansHTML : esc(x)).join(' + ') + (sd.sub || []).map(x => ' − ' + esc(x)).join('');
     return `${t(s0.S[0])} ${mid} ${t(s0.S[1])}`;
   };
+  const MINUS = sd => (sd.sub || []).map(x => `<span class="eq-op">−</span>${EQ.g(x)}`).join('');
+  // a side with numbers taken away, in words: "Right: 9 take away 4 is 5."
+  const takeDesc = (sd, i, v) => `${cap(SIDE[i])}: ${sd.terms.filter(x => x !== '?').join(' + ') || 'some cubes'} take away ${subOf(sd)} is ${B(v)}.`;
   function plan(s0) {
     const S = s0.S;
+    if (s0.kind === 'miss' && s0.ans != null && (subOf(S[0]) || subOf(S[1]))) {
+      const q = s0.q, o = 1 - q, T = known(S[o]), a = s0.ans, Kp = plus(S[q]), n = subOf(S[q]);
+      const other = subOf(S[o]) ? takeDesc(S[o], o, T) : `${cap(SIDE[o])} has ${SP('y', T)}.`;
+      const steps = [{ say: other + (n ? ` ${cap(SIDE[q])}: ${Kp ? SP('y', Kp) + ' and ' : ''}some cubes, then take ${n} away.` : Kp ? ` ${cap(SIDE[q])} has ${SP('y', Kp)}.` : ` ${cap(SIDE[q])} has no cubes yet.`), run: Sx => { Sx.cnt = [true, true]; } }];
+      steps.push({ say: (a > 0 ? `Add cubes to the ${SIDE[q]}: ${countOn(Kp + 1, Kp + a)}.` : 'No cubes to add.') + (n ? ` Take ${n} away: ${T} are left.` : ''), run: Sx => { Sx.o[q] = a; } });
+      const qt = S[q].terms.map(x => x === '?' ? B(a) : esc(x)).join(' + ');
+      const why = n ? `Take ${n} away from ${Kp + a} and ${T} are left. Both sides have ${T}.` : `Both sides have ${T}.`;
+      const echo = n ? `${qt} take away ${n} is ${esc(T)}.` : `${qt} is the same as ${S[o].terms.join(' + ')} take away ${subOf(S[o])}.`;
+      steps.push({ say: `It balances. ${eqHTML(s0, SP('a', a), '=')}.` + EQ.end(why, echo), run: () => { } });
+      const strip = d => { const t = sd => sd.terms.map(x => x === '?' ? EQ.a(a, d) : EQ.g(x)).join('<span class="eq-op">+</span>') + MINUS(sd); return `${t(S[0])}<span class="eq-op">=</span>${t(S[1])}`; };
+      return { eq: strip, steps, hint: 'Tap the tray to add a cube. Tap a cube to take it off.', hidden: true };
+    }
     if (s0.kind === 'miss') {
       if (s0.ans == null) return null;
       const q = s0.q, K = known(S[q]), T = known(S[1 - q]), a = s0.ans, vals = [0, 1].map(i => i === q ? K : T);
-      const has = i => vals[i] === 0 && i === q ? `${cap(SIDE[i])} has no cubes yet.` : `${cap(SIDE[i])} has ${SP('y', vals[i])}.`;
-      const steps = [{ say: `${has(0)} ${has(1)}`, run: Sx => { Sx.cnt = [true, true]; } }];
-      steps.push({ say: a > 0 ? `Add cubes to the ${SIDE[q]}: ${countOn(K + 1, T)}.` : 'No cubes to add. The sides are the same.', run: Sx => { Sx.o[q] = a; } });
+      // "8 + 3 + 5 = ?": the ? is alone, so the total is the answer: the words keep it for the last step
+      const lone = K === 0 && S[q].terms.length === 1 && (S[1 - q].terms.length > 1);
+      const has = i => lone && i !== q ? `${cap(SIDE[i])}: ${andList(S[i].terms.map(x => SP('y', x)))}.` : vals[i] === 0 && i === q ? `${cap(SIDE[i])} has nothing yet.` : `${cap(SIDE[i])} has ${SP('y', vals[i])}.`;
+      const steps = [{ say: `${has(0)} ${has(1)}`, run: Sx => { Sx.cnt = lone ? [false, false] : [true, true]; } }];
+      steps.push({ say: lone && a > 0 ? `Add ${s0.show === 'numbers' ? 'weight' : 'cubes'} to the ${SIDE[q]} until it balances.` : a > 0 ? (s0.show === 'numbers' && a > 10 ? `Add to the ${SIDE[q]} until it balances: ${K ? `${K} and ${SP('o', a)} more` : SP('o', a)}.` : `Add cubes to the ${SIDE[q]}: ${countOn(K + 1, T)}.`) : 'No cubes to add. The sides are the same.', run: Sx => { Sx.o[q] = a; } });
       const qt = S[q].terms.map(x => x === '?' ? B(a) : esc(x)), echo = qt.length > 1 ? `${andList(qt)} make ${esc(T)}.` : `${B(a)} is the same as ${esc(T)}.`;
-      steps.push({ say: `It balances. ${eqHTML(s0, SP('a', a), '=')}.` + EQ.end(`Both sides have ${T}.`, echo), run: () => { } });
-      const strip = d => { const t = sd => sd.terms.map(x => x === '?' ? EQ.a(a, d) : EQ.g(x)).join('<span class="eq-op">+</span>'); return `${t(S[0])}<span class="eq-op">=</span>${t(S[1])}`; };
+      steps.push({ say: `It balances. ${eqHTML(s0, SP('a', a), '=')}.` + EQ.end(`Both sides have ${T}.`, echo), run: Sx => { Sx.cnt = [true, true]; } });
+      const strip = d => { const t = sd => sd.terms.map(x => x === '?' ? EQ.a(a, d) : EQ.g(x)).join('<span class="eq-op">+</span>') + MINUS(sd); return `${t(S[0])}<span class="eq-op">=</span>${t(S[1])}`; };
       return { eq: strip, steps, hint: 'Tap the tray to add a cube. Tap a cube to take it off.', hidden: true };
     }
     if (s0.kind === 'pic') {
@@ -158,20 +193,31 @@
     }
     if (s0.kind === 'full') {
       const v = [known(S[0]), known(S[1])], eq = v[0] === v[1], sign = eq ? '=' : '≠';
-      const desc = i => S[i].terms.length > 1 ? `${cap(SIDE[i])}: ${andList(S[i].terms.map(x => SP('y', x)))} make ${B(v[i])}.` : `${cap(SIDE[i])} has ${SP('y', v[i])}.`;
+      const neg = [0, 1].find(i => v[i] < 0);
+      if (neg != null) {
+        // "2 − 5": more taken away than there is (the whole goes first)
+        const sd = S[neg], p0 = plus(sd), n0 = subOf(sd), Lt = termsTxt(S[0]), Rt = termsTxt(S[1]);
+        const steps = [{ say: `${cap(SIDE[neg])} has ${SP('y', p0)}. Take away ${n0}?`, run: Sx => { Sx.cnt[neg] = true; Sx.lit = [neg]; } },
+          { say: `We cannot take ${n0} away from ${p0}. There are only ${p0}.`, run: Sx => { Sx.lit = [neg]; } },
+          { say: `So ${eqHTML(s0, '', SP('a', '≠'))}. The whole goes first: ${n0} − ${p0} = ${n0 - p0}.` + EQ.end(`We cannot take away more than we have.`, `${esc(p0)} take away ${esc(n0)} ${B('does not work')}. The whole goes first.`), run: Sx => { Sx.cnt[1 - neg] = true; Sx.lit = []; } }];
+        const strip = d => { const t = sd => sd.terms.map(x => EQ.g(x)).join('<span class="eq-op">+</span>') + MINUS(sd); return `${t(S[0])}${EQ.a('≠', d)}${t(S[1])}`; };
+        return { eq: strip, steps, hint: 'Tap a pan. Then tap the tray to add a cube there.', hidden: true };
+      }
+      const desc = i => subOf(S[i]) ? takeDesc(S[i], i, v[i]) : S[i].terms.length > 1 ? `${cap(SIDE[i])}: ${andList(S[i].terms.map(x => SP('y', x)))} make ${B(v[i])}.` : `${cap(SIDE[i])} has ${SP('y', v[i])}.`;
       const L = termsTxt(S[0]), R = termsTxt(S[1]);
       const steps = [{ say: desc(0), run: Sx => { Sx.cnt[0] = true; Sx.lit = [0]; } },
-        { say: `${desc(1)} ` + (eq ? `Both sides have ${v[0]}. So ${eqHTML(s0, '', SP('a', '='))}.` : `${v[0]} is not equal to ${v[1]}. So ${eqHTML(s0, '', SP('a', '≠'))}.`) +
+        { say: desc(1), run: Sx => { Sx.cnt[1] = true; Sx.lit = [1]; } },
+        { say: (eq ? `Both sides have ${v[0]}. So ${eqHTML(s0, '', SP('a', '='))}.` : `${v[0]} is not equal to ${v[1]}. So ${eqHTML(s0, '', SP('a', '≠'))}.`) +
           EQ.end(eq ? `Both sides have ${v[0]}. "=" means "the same as".` : `${v[0]} and ${v[1]} are not the same. The beam tips.`, eq ? `${esc(L)} ${B('is the same as')} ${esc(R)}.` : `${esc(L)} ${B('is not the same as')} ${esc(R)}.`),
-          run: Sx => { Sx.cnt[1] = true; Sx.lit = []; } }];
-      const strip = d => { const t = sd => sd.terms.map(x => EQ.g(x)).join('<span class="eq-op">+</span>'); return `${t(S[0])}${EQ.a(sign, d)}${t(S[1])}`; };
+          run: Sx => { Sx.lit = []; } }];
+      const strip = d => { const t = sd => sd.terms.map(x => EQ.g(x)).join('<span class="eq-op">+</span>') + MINUS(sd); return `${t(S[0])}${EQ.a(sign, d)}${t(S[1])}`; };
       return { eq: strip, steps, hint: 'Tap a pan. Then tap the tray to add a cube there.', hidden: true };
     }
     return null;
   }
 
   const def = {
-    key: 'equationbalance', title: 'Equation balance', icon: '⚖️', place: 'tab', kit: 'Number', headH: 0, winId: 'p-eqbal', ctrlAt: 'under',
+    key: 'equationbalance', ownTry: true, title: 'Equation balance', icon: '⚖️', place: 'tab', kit: 'Number', headH: 0, winId: 'p-eqbal', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.55, 900),
     init(cfg) { return parse(cfg); },
     fix(ctx) { const s = ctx.s; s.o = s.o || [0, 0]; s.cnt = s.cnt || [false, false]; s.lit = s.lit || []; },
@@ -188,15 +234,35 @@
       return out;
     },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
+    demo(ctx) {
+      const s0 = JSON.parse(ctx.start || 'null'), p = s0 ? plan(s0) : null; if (p) p.steps.forEach((x, i) => { x.anim = c => def.tilt(c, i, p.steps.length); });
+      return p;
+    },
+    // Show me: the numbers come in one after another, new cubes drop onto the pan, the beam moves with them, the sign last
+    tilt(ctx, i, n) {
+      const svg = ctx.svg(), mq = seqOf(svg), M = ctx._move; if (!mq) return null; let t = 0;
+      const drop = [...svg.querySelectorAll('[data-o]')].filter(e => i === 1 && ctx.s.kind !== 'full'), gap = Math.min(300, 2700 / Math.max(1, drop.length));
+      drop.forEach((e, k) => mq.go(e, [{ opacity: 0, transform: 'translate(0px,-90px)' }, { opacity: 1, transform: 'none' }], k * gap, 380)); if (drop.length) t = drop.length * gap;
+      if (M && M.a !== M.pa) {
+        const rot = v => `translate(${CX}px,${CY}px) rotate(${v}deg) translate(${-CX}px,${-CY}px)`, D = Math.max(700, t), tr = p => `translate(${p[0]}px,${p[1]}px)`;
+        mq.go(svg.querySelector('.eb-arm'), [{ transform: rot(M.pa) }, { transform: rot(M.a) }], 0, D, 'ease-in-out');
+        [0, 1].forEach(j => mq.go(svg.querySelector(`[data-pan="${j}"]`), [{ transform: tr(M.PE[j]) }, { transform: tr(M.E[j]) }], 0, D, 'ease-in-out')); t = D;
+      }
+      const s = ctx.s, nums = i < n - 1 || (ctx.s.kind === 'miss' && !(ctx._cnt || [])[0]) ? s.cnt.flatMap((c, j) => c && !(i && ctx._cnt && ctx._cnt[j]) ? [...svg.querySelectorAll(`[data-pan="${j}"] [data-n]`)] : []) : [];
+      ctx._cnt = s.cnt.slice(); if (!drop.length) nums.forEach((e, k) => mq.go(e, FADE, k * Math.min(180, 2400 / nums.length), 240));
+      if (i === n - 1) [...svg.querySelectorAll('.eb-sign')].forEach(e => mq.go(e, [{ opacity: 0 }, { opacity: 1 }, { opacity: 0.3 }, { opacity: 1 }], t, 900));
+      else if (!drop.length && !nums.length) [...svg.querySelectorAll('[data-pan]')].forEach((e, k) => { if (s.lit.includes(k)) mq.go(e.firstElementChild, FADE, 0, 600); });
+      return mq.play();
+    },
     draw(ctx) {
-      const s = ctx.s, show = ctx.mode === 'show', fin = !!s.all, a = angOf(s), pa = ctx._ang == null ? a : ctx._ang, E = ends(a), PE = ends(pa), an = Math.abs(a - pa) > 0.01;
+      const s = ctx.s, show = ctx.mode === 'show', fin = !!s.all, a = angOf(s), pa = ctx._ang == null ? a : ctx._ang, E = ends(a), PE = ends(pa), an = Math.abs(a - pa) > 0.01 && !show;      // Try it: the beam moves by itself; Show me: tilt()
+      ctx._move = { a, pa, E, PE };
       ctx._ang = a;
       const P = [0, 1].map(i => panSVG(s, i, show, fin)), tops = P.map((p, i) => E[i][1] + p.top);
       const Y0 = Math.max(0, Math.min(250, Math.min(...tops) - 16)), H = 604 - Y0;
       let g = `<rect x="0" y="${Y0}" width="${W}" height="${H}" fill="#fff"/>`;
       g += `<path d="M${CX} ${CY} L${CX - 54} ${BASEY} H${CX + 54}Z" fill="#9aa5b1" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><rect x="${CX - 140}" y="${BASEY - 4}" width="280" height="20" rx="8" fill="#8a93a0" stroke="${INK}" stroke-width="3"/>`;
-      g += `<g transform="rotate(${a} ${CX} ${CY})">${an ? `<animateTransform attributeName="transform" type="rotate" from="${pa} ${CX} ${CY}" to="${a} ${CX} ${CY}" dur="0.6s" fill="freeze"/>` : ''}<rect class="eb-beam" x="${CX - ARM - 8}" y="${CY - 8}" width="${2 * ARM + 16}" height="16" rx="8" fill="#6b7480" stroke="${INK}" stroke-width="3"/></g>`;
+      g += `<g class="eb-arm" transform="rotate(${a} ${CX} ${CY})">${an ? `<animateTransform attributeName="transform" type="rotate" from="${pa} ${CX} ${CY}" to="${a} ${CX} ${CY}" dur="0.6s" fill="freeze"/>` : ''}<rect class="eb-beam" x="${CX - ARM - 8}" y="${CY - 8}" width="${2 * ARM + 16}" height="16" rx="8" fill="#6b7480" stroke="${INK}" stroke-width="3"/></g>`;
       g += `<circle cx="${CX}" cy="${CY}" r="13" fill="#fff" stroke="${INK}" stroke-width="4"/>`;
       [0, 1].forEach(i => {
         const [x, y] = E[i], [px, py] = PE[i], pick = s.kind === 'full' && !show && s.side === i, lit = (s.lit || []).includes(i);
@@ -204,8 +270,8 @@
           `<rect x="-142" y="${P[i].top - 10}" width="284" height="${-P[i].top + 30}" rx="18" fill="${lit ? C_Y : 'transparent'}" opacity="${lit ? 0.45 : 1}" stroke="${pick ? C_OB : 'none'}" stroke-width="3" stroke-dasharray="10 7"/>${P[i].g}</g>`;
       });
       // the sign at the top of the stand: "=" when level; "≠" on the answer when the sides differ
-      const lvl = Math.abs(a) < 0.01, sg = lvl ? '=' : fin && s.kind === 'full' ? '≠' : '';
-      if (sg) { const blue = fin && s.kind === 'full'; g += `<g pointer-events="none"><rect x="${CX - 36}" y="${CY - 112}" width="72" height="68" rx="14" fill="#fff" stroke="${blue ? BLUE : INK}" stroke-width="${blue ? 5 : 3}"/><text x="${CX}" y="${CY - 62}" text-anchor="middle" font-size="52" font-weight="800" fill="${blue ? BLUE : INK}">${sg}</text></g>`; }
+      const lvl = Math.abs(a) < 0.01, sg = lvl && !(show && s.kind === 'full' && !fin) ? '=' : fin && s.kind === 'full' ? '≠' : '';
+      if (sg) { const blue = fin && s.kind === 'full'; g += `<g class="eb-sign" pointer-events="none"><rect x="${CX - 36}" y="${CY - 112}" width="72" height="68" rx="14" fill="#fff" stroke="${blue ? BLUE : INK}" stroke-width="${blue ? 5 : 3}"/><text x="${CX}" y="${CY - 62}" text-anchor="middle" font-size="52" font-weight="800" fill="${blue ? BLUE : INK}">${sg}</text></g>`; }
       // the tray of orange cubes (or 1 tiles)
       // the last Show me step (balanced, finished): no empty tray under the scale
       if (!(show && fin)) {

@@ -1,0 +1,558 @@
+{
+ "pre-0": {
+  "goal": "We find: the number after 4. Is it 3 or 5?",
+  "steps": [
+   "After means the next number.",
+   "Count: 3, 4, then 5.",
+   "3 comes before 4, not after.",
+   "So the number after 4 is 5."
+  ],
+  "why": "When we count, 5 comes right after 4.",
+  "say": [
+   "After means the next number.",
+   "After 4 comes 5."
+  ],
+  "answer": "The number after 4 is 5."
+ },
+ "pre-1": {
+  "goal": "We find: the number before 7. Is it 6 or 8?",
+  "steps": [
+   "Before means just behind.",
+   "Count: 5, 6, 7.",
+   "We say 6 just before 7.",
+   "8 comes after 7, not before.",
+   "So the number before 7 is 6."
+  ],
+  "why": "When we count, 6 comes right before 7.",
+  "say": [
+   "Before means just behind.",
+   "Before 7 is 6."
+  ],
+  "answer": "The number before 7 is 6."
+ },
+ "warm-3": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Count the counters: 8.",
+   "Take away 3.",
+   "Count the counters left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5.",
+  "say": [
+   "8 take away 3.",
+   "Count the counters left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ },
+ "wedo-3": {
+  "goal": "We find: how many days are in a week.",
+  "steps": [
+   "Touch the first day: Sunday. Say 1.",
+   "Touch each day once and count: Monday 2 ... Saturday 7.",
+   "So there are 7 days in a week."
+  ],
+  "why": "Sunday to Saturday is 7 days. We count each day once.",
+  "say": [
+   "I touch each day.",
+   "I count each day once.",
+   "A week has 7 days."
+  ],
+  "answer": "There are 7 days in a week."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 9 apples."
+  ],
+  "answer": "There are 9 apples."
+ },
+ "pre-2": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ },
+ "exit-1": {
+  "goal": "We find: the 2 weekend days.",
+  "steps": [
+   "School days are Sunday to Thursday.",
+   "Sunday and Monday are school days.",
+   "Friday and Saturday are not school days.",
+   "So the weekend is Friday and Saturday. Circle them."
+  ],
+  "why": "We go to school 5 days. The other 2 days are the weekend.",
+  "say": [
+   "We go to school on Sunday.",
+   "Friday is the weekend.",
+   "Saturday is the weekend."
+  ],
+  "answer": "The weekend days are Friday and Saturday."
+ },
+ "youdo-5": {
+  "goal": "We find: all the school days.",
+  "steps": [
+   "School days are Sunday to Thursday.",
+   "Sunday is a school day. Friday is not.",
+   "Tuesday is a school day. Saturday is not.",
+   "Thursday is a school day.",
+   "So circle Sunday, Tuesday and Thursday."
+  ],
+  "why": "Friday and Saturday are the weekend.",
+  "say": [
+   "Sunday is a school day.",
+   "Tuesday is a school day.",
+   "Thursday is a school day."
+  ],
+  "answer": "The school days are Sunday, Tuesday and Thursday."
+ },
+ "warm-1": {
+  "goal": "We find: what happens first, school or wake up.",
+  "steps": [
+   "First means earlier.",
+   "Look at both pictures.",
+   "In the morning, we are in bed. Then we get ready.",
+   "So we wake up first. School is next. Circle wake up."
+  ],
+  "why": "We must wake up before we can go to school.",
+  "say": [
+   "First means earlier.",
+   "I wake up first.",
+   "Then I go to school."
+  ],
+  "answer": "Wake up happens first.",
+  "pic": {
+   "fp": "1ekj7bm",
+   "see": [
+    ["Look at the 2 pictures: school and wake up.", {"k": "own"}],
+    ["Think of your morning. Which comes first? Which comes next?", [{"k": "own", "h": 170}, {"k": "cards", "items": [["?", "first"], ["?", "next"]]}]],
+    ["So circle the one that happens first.", {"k": "own"}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the number after 39.",
+  "steps": [
+   "Say 37, 38, 39.",
+   "39 is 3 tens and 9 ones.",
+   "Add 1 more. Now the ones make a new ten.",
+   "So the next number is 40. Write 40."
+  ],
+  "why": "9 ones and 1 more make a new ten.",
+  "say": [
+   "37, 38, 39 ...",
+   "1 more than 39.",
+   "The next number is 40."
+  ],
+  "answer": "The next number is 40.",
+  "pic": {
+   "fp": "jm3u5g",
+   "see": [
+    ["Point to 37, 38, 39. Say them.", {"k": "own", "marks": [["ring", 4, 4, 190, 58]]}],
+    ["Here is 39: 3 tens, 9 ones. Think of 1 more.", [{"k": "own", "h": 170, "crop": [0, -42, 264, 112], "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 9, {"lab": "39"}]]}]],
+    ["So say the next number. Write it in the empty box.", {"k": "own", "marks": [["ring", 198, 5, 60, 58]]}]
+   ]
+  },
+  "box": ["40"]
+ },
+ "ido-0": {
+  "goal": "We find: the missing day.",
+  "steps": [
+   "Read the day before the gap: Monday.",
+   "Read the day after the gap: Wednesday.",
+   "Say the day between them.",
+   "So the missing day is Tuesday. Circle Tuesday."
+  ],
+  "why": "The days always come in the same order.",
+  "say": [
+   "Monday is before the gap.",
+   "Wednesday is after the gap.",
+   "Tuesday is missing."
+  ],
+  "answer": "Tuesday is missing.",
+  "pic": {
+   "fp": "pmhpcc",
+   "make": [
+    ["Lay the 7 day cards in order. Turn 1 card over.", {"k": "own", "marks": [["t", 214, 37, "?", "b", 30]]}],
+    ["Touch each card. Say the days. Stop at the \"?\" card.", {"k": "own", "marks": [["t", 214, 37, "?", "b", 30], ["dot", 46, 60, "r"], ["dot", 130, 60, "r"]]}],
+    ["Say the day on the \"?\" card. Turn it over to check.", {"k": "own", "crop": [0, -46, 596, 124], "marks": [["t", 214, 37, "?", "b", 30], ["path", "M130,0 Q172.0,-30 211,-3 M201,-6 L211,-3 L211,-14", "g"], ["t", 172.0, -30, "on 1", "g", 22]]}]
+   ],
+   "see": [
+    ["Read the days in order. One box is empty.", {"k": "own", "marks": [["path", "M172,4 h84 v66 h-84 Z", "b"]]}],
+    ["Read the day before the empty box: Monday.", {"k": "own", "marks": [["path", "M88,4 h84 v66 h-84 Z", "r"]]}],
+    ["Read the day after the empty box: Wednesday.", {"k": "own", "marks": [["path", "M88,4 h84 v66 h-84 Z", "r"], ["path", "M256,4 h84 v66 h-84 Z", "r"]]}],
+    ["Say Monday. Move on 1 day. Which day comes next?", {"k": "own", "crop": [0, -46, 596, 124], "marks": [["path", "M88,4 h84 v66 h-84 Z", "r"], ["path", "M256,4 h84 v66 h-84 Z", "r"], ["t", 214, 37, "?", "b", 30], ["path", "M130,0 Q172.0,-30 211,-3 M201,-6 L211,-3 L211,-14", "g"], ["t", 172.0, -30, "1 day on", "g", 22]]}],
+    ["So circle the missing day.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["opt", ["Monday", "Tuesday", "Friday"]]]}]]
+   ]
+  },
+  "box": ["Tue"]
+ },
+ "ido-1": {
+  "goal": "We find: the day tomorrow.",
+  "steps": [
+   "Find today: Wednesday.",
+   "Tomorrow is the next day.",
+   "Move on 1 day.",
+   "So tomorrow is Thursday. Circle Thursday."
+  ],
+  "why": "Tomorrow is 1 day after today.",
+  "say": [
+   "Today is Wednesday.",
+   "Tomorrow is the next day.",
+   "Tomorrow is Thursday."
+  ],
+  "answer": "Tomorrow is Thursday.",
+  "pic": {
+   "fp": "90njez",
+   "make": [
+    ["Lay the day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on Wednesday.", {"k": "own", "marks": [["dot", 298, 60, "r"]]}],
+    ["Move the counter on 1 card. Say the day under the \"?\" box.", {"k": "own", "crop": [0, -46, 596, 156], "marks": [["dot", 298, 60, "r"], ["path", "M298,0 Q340.0,-30 379,-3 M369,-6 L379,-3 L379,-14", "g"], ["t", 340.0, -30, "on 1", "g", 22], ["fill", 348.0, 14, 68, 46, "w"], ["t", 382, 37, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each day. Say the days in order.", {"k": "own"}],
+    ["Find Wednesday.", {"k": "own", "marks": [["path", "M256.0,4 h84.0 v66 h-84.0 Z", "r"]]}],
+    ["Tomorrow is 1 day on. Which day is under the \"?\" box?", {"k": "own", "crop": [0, -46, 596, 156], "marks": [["path", "M256.0,4 h84.0 v66 h-84.0 Z", "r"], ["path", "M298,0 Q340.0,-30 379,-3 M369,-6 L379,-3 L379,-14", "g"], ["t", 340.0, -30, "1 day on", "g", 22], ["fill", 348.0, 14, 68, 46, "w"], ["t", 382, 37, "?", "b", 30]]}],
+    ["So read that day. Circle it.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Tuesday", "Thursday"]]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the day yesterday.",
+  "steps": [
+   "Find today: Monday.",
+   "Yesterday is the day before.",
+   "Move back 1 day.",
+   "So yesterday was Sunday. Circle Sunday."
+  ],
+  "why": "Yesterday is 1 day before today.",
+  "say": [
+   "Today is Monday.",
+   "Yesterday is the day before.",
+   "Yesterday was Sunday."
+  ],
+  "answer": "Yesterday was Sunday.",
+  "pic": {
+   "fp": "tp2wse",
+   "make": [
+    ["Lay the day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on Monday.", {"k": "own", "marks": [["dot", 130, 60, "r"]]}],
+    ["Move the counter back 1 card. Say the day under the \"?\" box.", {"k": "own", "crop": [0, -46, 596, 156], "marks": [["dot", 130, 60, "r"], ["path", "M130,0 Q88.0,-30 49,-3 M59,-6 L49,-3 L49,-14", "g"], ["t", 88.0, -30, "back 1", "g", 22], ["fill", 12.0, 14, 68, 46, "w"], ["t", 46, 37, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each day. Say the days in order.", {"k": "own"}],
+    ["Find Monday.", {"k": "own", "marks": [["path", "M88.0,4 h84.0 v66 h-84.0 Z", "r"]]}],
+    ["Yesterday is 1 day back. Which day is under the \"?\" box?", {"k": "own", "crop": [0, -46, 596, 156], "marks": [["path", "M88.0,4 h84.0 v66 h-84.0 Z", "r"], ["path", "M130,0 Q88.0,-30 49,-3 M59,-6 L49,-3 L49,-14", "g"], ["t", 88.0, -30, "1 day back", "g", 22], ["fill", 12.0, 14, 68, 46, "w"], ["t", 46, 37, "?", "b", 30]]}],
+    ["So read that day. Circle it.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Sunday", "Tuesday"]]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the weekend days.",
+  "steps": [
+   "The weekend days are pink.",
+   "Sunday and Monday are blue. They are school days.",
+   "Look for the 2 pink days.",
+   "So the weekend is Friday and Saturday. Circle Friday and Saturday."
+  ],
+  "why": "In Qatar, there is no school on Friday and Saturday.",
+  "say": [
+   "The pink days are the weekend.",
+   "Friday and Saturday are pink.",
+   "I circle Friday and Saturday."
+  ],
+  "answer": "The weekend days are Friday and Saturday.",
+  "pic": {
+   "fp": "mmfrpg",
+   "make": [
+    ["Lay the 7 day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on each blue card. These are school days.", {"k": "own", "marks": [["dot", 46, 60, "b"], ["dot", 130, 60, "b"], ["dot", 214, 60, "b"], ["dot", 298, 60, "b"], ["dot", 382, 60, "b"]]}],
+    ["Look at the cards with no counter. What color are they?", {"k": "own", "marks": [["dot", 46, 60, "b"], ["dot", 130, 60, "b"], ["dot", 214, 60, "b"], ["dot", 298, 60, "b"], ["dot", 382, 60, "b"]]}]
+   ],
+   "see": [
+    ["Look at the week. Some days are blue. Some days are pink.", {"k": "own"}],
+    ["Point to the blue days. They are not the weekend.", {"k": "own", "marks": [["path", "M4,4 h420 v66 h-420 Z", "b"]]}],
+    ["Now point to the pink days. Read them.", {"k": "own", "marks": [["path", "M424,4 h168 v66 h-168 Z", "r"]]}],
+    ["So circle all the weekend days.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["opt", ["Sunday", "Friday", "Monday", "Saturday"], {"per": 2}]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Badr right that the week stops after Saturday?",
+  "steps": [
+   "Find Saturday.",
+   "Move on 1 day.",
+   "There is a day after Saturday: Sunday.",
+   "So the week does not stop. It starts again. Circle False."
+  ],
+  "why": "The days go round and round. After Saturday comes Sunday again.",
+  "say": [
+   "Find Saturday.",
+   "Sunday comes after Saturday.",
+   "The week starts again."
+  ],
+  "answer": "False. After Saturday comes Sunday again.",
+  "pic": {
+   "fp": "scerm8",
+   "make": [
+    ["Lay the 7 day cards in a line. Say the days.", {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}]]}],
+    ["Now lay the cards in a circle. Start at Sunday.", {"k": "own", "crop": [0, 0, 488, 300], "marks": [["fill", -2, -2, 492, 80, "w"], ["path", "M206,18 h76 v40 h-76 Z", "k"], ["t", 244, 38, "Sun", "k", 26], ["path", "M333,60 h76 v40 h-76 Z", "k"], ["t", 371, 80, "Mon", "k", 26], ["path", "M364,155 h76 v40 h-76 Z", "k"], ["t", 402, 175, "Tue", "k", 26], ["path", "M276,231 h76 v40 h-76 Z", "k"], ["t", 314, 251, "Wed", "k", 26], ["path", "M136,231 h76 v40 h-76 Z", "k"], ["t", 174, 251, "Thu", "k", 26], ["path", "M48,155 h76 v40 h-76 Z", "k"], ["t", 86, 175, "Fri", "k", 26], ["path", "M79,60 h76 v40 h-76 Z", "r"], ["t", 117, 80, "Sat", "k", 26], ["arrow", 291, 43, 330, 55, "g"], ["arrow", 397, 112, 406, 141, "g"], ["arrow", 383, 208, 355, 232, "g"], ["arrow", 264, 261, 221, 261, "g"], ["arrow", 131, 230, 104, 207, "g"], ["arrow", 82, 139, 92, 110, "g"]]}],
+    ["Walk a counter past Saturday. Does it stop?", {"k": "own", "crop": [0, 0, 488, 300], "marks": [["fill", -2, -2, 492, 80, "w"], ["path", "M206,18 h76 v40 h-76 Z", "k"], ["t", 244, 38, "Sun", "k", 26], ["path", "M333,60 h76 v40 h-76 Z", "k"], ["t", 371, 80, "Mon", "k", 26], ["path", "M364,155 h76 v40 h-76 Z", "k"], ["t", 402, 175, "Tue", "k", 26], ["path", "M276,231 h76 v40 h-76 Z", "k"], ["t", 314, 251, "Wed", "k", 26], ["path", "M136,231 h76 v40 h-76 Z", "k"], ["t", 174, 251, "Thu", "k", 26], ["path", "M48,155 h76 v40 h-76 Z", "k"], ["t", 86, 175, "Fri", "k", 26], ["path", "M79,60 h76 v40 h-76 Z", "r"], ["t", 117, 80, "Sat", "k", 26], ["arrow", 291, 43, 330, 55, "g"], ["arrow", 397, 112, 406, 141, "g"], ["arrow", 383, 208, 355, 232, "g"], ["arrow", 264, 261, 221, 261, "g"], ["arrow", 131, 230, 104, 207, "g"], ["arrow", 82, 139, 92, 110, "g"], ["arrow", 161, 54, 197, 43, "b"], ["t", 244, 150, "After Sat?", "b", 28]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to each day.", {"k": "own"}],
+    ["Find Saturday.", {"k": "own", "marks": [["path", "M196,4 h96 v66 h-96 Z", "r"]]}],
+    ["Move on 1 day. Is there a day after Saturday?", {"k": "own", "crop": [0, -46, 488, 124], "marks": [["path", "M196,4 h96 v66 h-96 Z", "r"], ["path", "M244,0 Q292.0,-30 337,-3 M327,-6 L337,-3 L337,-14", "g"], ["t", 292.0, -30, "1 day on", "g", 22]]}],
+    ["So does the week stop? Circle True or False.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the day after Sunday.",
+  "steps": [
+   "Find Sunday.",
+   "After means the next day.",
+   "Move on 1 day.",
+   "So the day after Sunday is Monday. Circle Monday."
+  ],
+  "why": "The day after is 1 day on.",
+  "say": [
+   "Find Sunday.",
+   "After is 1 day on.",
+   "It is Monday."
+  ],
+  "answer": "The day after Sunday is Monday.",
+  "pic": {
+   "fp": "4ks68r",
+   "make": [
+    ["Lay the day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on Sunday.", {"k": "own", "marks": [["dot", 59, 60, "r"]]}],
+    ["Move the counter on 1 card. Say the day under the \"?\" box.", {"k": "own", "crop": [0, -46, 338, 124], "marks": [["dot", 59, 60, "r"], ["path", "M59,0 Q114.0,-30 166,-3 M156,-6 L166,-3 L166,-14", "g"], ["t", 114.0, -30, "on 1", "g", 22], ["fill", 129.0, 14, 80, 46, "w"], ["t", 169, 37, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each day. Say the days in order.", {"k": "own"}],
+    ["Find Sunday.", {"k": "own", "marks": [["path", "M4.0,4 h110.0 v66 h-110.0 Z", "r"]]}],
+    ["The day after is 1 day on. Which day is under the \"?\" box?", {"k": "own", "crop": [0, -46, 338, 124], "marks": [["path", "M4.0,4 h110.0 v66 h-110.0 Z", "r"], ["path", "M59,0 Q114.0,-30 166,-3 M156,-6 L166,-3 L166,-14", "g"], ["t", 114.0, -30, "1 day on", "g", 22], ["fill", 129.0, 14, 80, 46, "w"], ["t", 169, 37, "?", "b", 30]]}],
+    ["So read that day. Circle it.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Monday", "Saturday"]]]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the missing day.",
+  "steps": [
+   "Read the day before the gap: Thursday.",
+   "Read the day after the gap: Saturday.",
+   "Say the day between them.",
+   "So the missing day is Friday. Circle Friday."
+  ],
+  "why": "The days always come in the same order.",
+  "say": [
+   "Thursday is before the gap.",
+   "Saturday is after the gap.",
+   "Friday is missing."
+  ],
+  "answer": "Friday is missing.",
+  "pic": {
+   "fp": "1bm86v9",
+   "make": [
+    ["Lay the 7 day cards in order. Turn 1 card over.", {"k": "own", "marks": [["t", 466, 37, "?", "b", 30]]}],
+    ["Touch each card. Say the days. Stop at the \"?\" card.", {"k": "own", "marks": [["t", 466, 37, "?", "b", 30], ["dot", 46, 60, "r"], ["dot", 130, 60, "r"], ["dot", 214, 60, "r"], ["dot", 298, 60, "r"], ["dot", 382, 60, "r"]]}],
+    ["Say the day on the \"?\" card. Turn it over to check.", {"k": "own", "crop": [0, -46, 596, 124], "marks": [["t", 466, 37, "?", "b", 30], ["path", "M382,0 Q424.0,-30 463,-3 M453,-6 L463,-3 L463,-14", "g"], ["t", 424.0, -30, "on 1", "g", 22]]}]
+   ],
+   "see": [
+    ["Read the days in order. One box is empty.", {"k": "own", "marks": [["path", "M424,4 h84 v66 h-84 Z", "b"]]}],
+    ["Read the day before the empty box: Thursday.", {"k": "own", "marks": [["path", "M340,4 h84 v66 h-84 Z", "r"]]}],
+    ["Read the day after the empty box: Saturday.", {"k": "own", "marks": [["path", "M340,4 h84 v66 h-84 Z", "r"], ["path", "M508,4 h84 v66 h-84 Z", "r"]]}],
+    ["Say Thursday. Move on 1 day. Which day comes next?", {"k": "own", "crop": [0, -46, 596, 124], "marks": [["path", "M340,4 h84 v66 h-84 Z", "r"], ["path", "M508,4 h84 v66 h-84 Z", "r"], ["t", 466, 37, "?", "b", 30], ["path", "M382,0 Q424.0,-30 463,-3 M453,-6 L463,-3 L463,-14", "g"], ["t", 424.0, -30, "1 day on", "g", 22]]}],
+    ["So circle the missing day.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["opt", ["Thursday", "Friday", "Saturday"]]]}]]
+   ]
+  },
+  "box": ["Fri"]
+ },
+ "youdo-1": {
+  "goal": "We find: the day before Thursday.",
+  "steps": [
+   "Find Thursday.",
+   "Before means 1 day back.",
+   "Move back 1 day.",
+   "So the day before Thursday is Wednesday. Circle Wednesday."
+  ],
+  "why": "The day before is 1 day back.",
+  "say": [
+   "Find Thursday.",
+   "Before is 1 day back.",
+   "It is Wednesday."
+  ],
+  "answer": "The day before Thursday is Wednesday.",
+  "pic": {
+   "fp": "zozot5",
+   "make": [
+    ["Lay the day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on Thursday.", {"k": "own", "marks": [["dot", 279, 60, "r"]]}],
+    ["Move the counter back 1 card. Say the day under the \"?\" box.", {"k": "own", "crop": [0, -46, 448, 124], "marks": [["dot", 279, 60, "r"], ["path", "M279,0 Q224.0,-30 172,-3 M182,-6 L172,-3 L172,-14", "g"], ["t", 224.0, -30, "back 1", "g", 22], ["fill", 129.0, 14, 80, 46, "w"], ["t", 169, 37, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each day. Say the days in order.", {"k": "own"}],
+    ["Find Thursday.", {"k": "own", "marks": [["path", "M224.0,4 h110.0 v66 h-110.0 Z", "r"]]}],
+    ["The day before is 1 day back. Which day is under the \"?\" box?", {"k": "own", "crop": [0, -46, 448, 124], "marks": [["path", "M224.0,4 h110.0 v66 h-110.0 Z", "r"], ["path", "M279,0 Q224.0,-30 172,-3 M182,-6 L172,-3 L172,-14", "g"], ["t", 224.0, -30, "1 day back", "g", 22], ["fill", 129.0, 14, 80, 46, "w"], ["t", 169, 37, "?", "b", 30]]}],
+    ["So read that day. Circle it.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Wednesday", "Friday"]]]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many school days.",
+  "steps": [
+   "The blue days are school days.",
+   "Do not count the pink days.",
+   "Touch each blue day: 1, 2, 3, 4 ...",
+   "So the last number is 5. There are 5 school days."
+  ],
+  "why": "Each blue day is 1 school day. Count each one once.",
+  "say": [
+   "Touch each blue day.",
+   "1, 2, 3, 4, 5.",
+   "5 school days."
+  ],
+  "answer": "There are 5 school days.",
+  "pic": {
+   "fp": "2s13z1",
+   "make": [
+    ["Lay the 7 day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on the first blue card. Say 1.", {"k": "own", "marks": [["dot", 46, 60, "r"]]}],
+    ["Put a counter on each blue card. Say a number each time.", {"k": "own", "marks": [["dot", 46, 60, "r"], ["dot", 130, 60, "r"], ["dot", 214, 60, "r"], ["dot", 298, 60, "r"], ["dot", 382, 60, "r"]]}]
+   ],
+   "see": [
+    ["Look at the week. The blue days are school days.", {"k": "own"}],
+    ["Point to the blue days. Read them.", {"k": "own", "marks": [["path", "M4,4 h420 v66 h-420 Z", "b"]]}],
+    ["Touch and count each blue day.", {"k": "own", "crop": [0, 0, 596, 122], "marks": [["path", "M4,4 h420 v66 h-420 Z", "b"], ["t", 46, 98, "1", "b", 28], ["t", 130, 98, "2", "b", 28], ["t", 214, 98, "3", "b", 28], ["t", 298, 98, "4", "b", 28], ["t", 382, 98, "?", "b", 28]]}],
+    ["So write how many school days.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "[?] school days", 38]]}]]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "youdo-4": {
+  "goal": "We decide: does Tuesday come after Wednesday?",
+  "steps": [
+   "Find Tuesday and Wednesday.",
+   "Say the days: Monday, Tuesday, Wednesday, Thursday.",
+   "We say Tuesday first. Then we say Wednesday.",
+   "So Tuesday comes before Wednesday. Circle False."
+  ],
+  "why": "After means later. The day after Wednesday is Thursday.",
+  "say": [
+   "Say the days in order.",
+   "Tuesday, then Wednesday.",
+   "Tuesday is before Wednesday."
+  ],
+  "answer": "False. Tuesday comes before Wednesday.",
+  "pic": {
+   "fp": "jen8tz",
+   "make": [
+    ["Lay the 4 day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on Wednesday.", {"k": "own", "marks": [["dot", 279, 60, "b"]]}],
+    ["Move the counter on 1 card. Read that card. Is it Tuesday?", {"k": "own", "crop": [0, -46, 448, 124], "marks": [["dot", 279, 60, "b"], ["path", "M279,0 Q334.0,-30 386,-3 M376,-6 L386,-3 L386,-14", "g"], ["t", 334.0, -30, "on 1", "g", 22]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to each day.", {"k": "own"}],
+    ["Find Tuesday. Find Wednesday.", {"k": "own", "marks": [["path", "M114,4 h110 v66 h-110 Z", "r"], ["path", "M224,4 h110 v66 h-110 Z", "b"]]}],
+    ["After means 1 day on. Start at Wednesday. Do you land on Tuesday?", {"k": "own", "crop": [0, -46, 448, 124], "marks": [["path", "M114,4 h110 v66 h-110 Z", "r"], ["path", "M224,4 h110 v66 h-110 Z", "b"], ["path", "M279,0 Q334.0,-30 386,-3 M376,-6 L386,-3 L386,-14", "g"], ["t", 334.0, -30, "1 day on", "g", 22]]}],
+    ["So does Tuesday come after Wednesday? Circle True or False.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the day today.",
+  "steps": [
+   "Find tomorrow: Monday.",
+   "Today comes before tomorrow.",
+   "Move back 1 day.",
+   "So today is Sunday. Circle Sunday."
+  ],
+  "why": "Today is 1 day before tomorrow.",
+  "say": [
+   "Tomorrow is Monday.",
+   "Today is 1 day back.",
+   "Today is Sunday."
+  ],
+  "answer": "Today is Sunday.",
+  "pic": {
+   "fp": "e5em1q",
+   "make": [
+    ["Lay the 7 day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on Monday. This is tomorrow.", {"k": "own", "crop": [0, -46, 596, 152], "marks": [["dot", 130, 60, "r"], ["t", 130, 88, "tomorrow", "r", 17]]}],
+    ["Today is 1 day before tomorrow. Move the counter back 1 card.", {"k": "own", "crop": [0, -46, 596, 152], "marks": [["dot", 130, 60, "r"], ["t", 130, 88, "tomorrow", "r", 17], ["path", "M130,0 Q88.0,-30 49,-3 M59,-6 L49,-3 L49,-14", "g"], ["t", 88.0, -30, "back 1", "g", 22], ["fill", 12.0, 14, 68, 46, "w"], ["t", 46, 37, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each day. Say the days in order.", {"k": "own"}],
+    ["Find Monday. Write \"tomorrow\" under it.", {"k": "own", "crop": [0, -46, 596, 152], "marks": [["path", "M88,4 h84 v66 h-84 Z", "r"], ["t", 130, 88, "tomorrow", "r", 17]]}],
+    ["Today is 1 day back. Which day is under the \"?\" box?", {"k": "own", "crop": [0, -46, 596, 152], "marks": [["path", "M88,4 h84 v66 h-84 Z", "r"], ["t", 130, 88, "tomorrow", "r", 17], ["t", 46, 88, "today", "b", 17], ["path", "M130,0 Q88.0,-30 49,-3 M59,-6 L49,-3 L49,-14", "g"], ["t", 88.0, -30, "back 1", "g", 22], ["fill", 12.0, 14, 68, 46, "w"], ["t", 46, 37, "?", "b", 30]]}],
+    ["So read that day. Circle it.", [{"k": "own", "h": 140, "crop": [0, 0, 596, 106], "marks": [["t", 130, 88, "tomorrow", "r", 17]]}, {"k": "gk", "p": [["opt", ["Sunday", "Tuesday"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the day tomorrow.",
+  "steps": [
+   "Find today: Saturday.",
+   "Tomorrow is the next day.",
+   "Move on 1 day. The week starts again.",
+   "So tomorrow is Sunday. Circle Sunday."
+  ],
+  "why": "After the last day, the week starts again.",
+  "say": [
+   "Today is Saturday.",
+   "The week starts again.",
+   "Tomorrow is Sunday."
+  ],
+  "answer": "Tomorrow is Sunday.",
+  "pic": {
+   "fp": "xufzrx",
+   "make": [
+    ["Lay the day cards in order. Say the days.", {"k": "own"}],
+    ["Put a counter on Saturday.", {"k": "own", "marks": [["dot", 279, 60, "r"]]}],
+    ["Move the counter on 1 card. Say the day under the \"?\" box.", {"k": "own", "crop": [0, -46, 448, 156], "marks": [["dot", 279, 60, "r"], ["path", "M279,0 Q334.0,-30 386,-3 M376,-6 L386,-3 L386,-14", "g"], ["t", 334.0, -30, "on 1", "g", 22], ["fill", 349.0, 14, 80, 46, "w"], ["t", 389, 37, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each day. Say the days in order.", {"k": "own"}],
+    ["Find Saturday.", {"k": "own", "marks": [["path", "M224.0,4 h110.0 v66 h-110.0 Z", "r"]]}],
+    ["Tomorrow is 1 day on. Which day is under the \"?\" box?", {"k": "own", "crop": [0, -46, 448, 156], "marks": [["path", "M224.0,4 h110.0 v66 h-110.0 Z", "r"], ["path", "M279,0 Q334.0,-30 386,-3 M376,-6 L386,-3 L386,-14", "g"], ["t", 334.0, -30, "1 day on", "g", 22], ["fill", 349.0, 14, 80, 46, "w"], ["t", 389, 37, "?", "b", 30]]}],
+    ["So read that day. Circle it.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Friday", "Sunday"]]]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the day after Monday.",
+  "steps": [
+   "Find today on the track: Monday.",
+   "Tomorrow is 1 day after today. Step on 1 day.",
+   "So tomorrow is Tuesday. Circle Tuesday."
+  ],
+  "why": "Tuesday comes just after Monday.",
+  "say": [
+   "Today is Monday.",
+   "Step on 1 day.",
+   "Tomorrow is Tuesday."
+  ],
+  "answer": "Tuesday",
+  "keep": [{"k": "own", "marks": [["ring", 106, 6, 96, 62]], "crop": [0, -56, 408, 166]}, {"k": "own", "marks": [["ring", 106, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, [{"k": "own", "marks": [["ring", 206, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, {"k": "gk", "p": [["opt", ["Sunday", ["Tuesday", "now"]], {"per": 2}]]}]]
+ }
+}

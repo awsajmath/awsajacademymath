@@ -1,0 +1,471 @@
+{
+ "warm-2": {
+  "goal": "We find: 1 fourth of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "1 fourth is 1 part. Find 20 ÷ 4 = 5.",
+   "So 1 fourth of 20 is 5."
+  ],
+  "why": "4 equal parts of 5 make 20.",
+  "say": [
+   "1 fourth is 1 part.",
+   "20 ÷ 4 = 5.",
+   "1 fourth of 20 is 5."
+  ],
+  "answer": "1 fourth of 20 is 5."
+ },
+ "warm-1": {
+  "goal": "We find: 37 out of 100 as a percent.",
+  "steps": [
+   "Percent means out of 100.",
+   "37 out of 100 is 37 hundredths.",
+   "So 37 out of 100 = 37%."
+  ],
+  "why": "Percent means out of 100.",
+  "say": [
+   "Percent means out of 100.",
+   "37 out of 100 is 37%."
+  ],
+  "answer": "37 out of 100 = 37%."
+ },
+ "pre-0": {
+  "goal": "We find: the shaded hundredths.",
+  "steps": [
+   "Each small square is 1 hundredth.",
+   "Count the full columns in 10s.",
+   "Count on the small squares in 1s.",
+   "So 21 hundredths are shaded."
+  ],
+  "why": "21 of 100 equal parts are shaded.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "21 hundredths."
+  ],
+  "answer": "21 hundredths are shaded.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "pre-1": {
+  "goal": "We find: 3 tenths = ? hundredths.",
+  "steps": [
+   "Each tenth is a column of 10 hundredths.",
+   "3 tenths is 3 columns.",
+   "Count the columns in 10s.",
+   "So 3 tenths = 30 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "3 tenths is 30 hundredths."
+  ],
+  "answer": "3 tenths = 30 hundredths."
+ },
+ "pre-2": {
+  "goal": "We find: 56 shaded squares as a percent.",
+  "steps": [
+   "Percent means out of 100.",
+   "There are 100 small squares. 56 are shaded.",
+   "So 56 out of 100 = 56%."
+  ],
+  "why": "56 out of 100 is 56 percent.",
+  "say": [
+   "Percent means out of 100.",
+   "56 out of 100 is 56%."
+  ],
+  "answer": "56 out of 100 = 56%."
+ },
+ "ido-0": {
+  "goal": "We find: the shaded part as a fraction and a percent, then simplified.",
+  "steps": [
+   "Count the shaded squares: full columns in 10s.",
+   "Percent means out of 100.",
+   "Half of the square is shaded.",
+   "So 50/100 = 50%, and 50/100 = 1/2."
+  ],
+  "why": "50 out of 100 is 50%, and it is half the square.",
+  "say": [
+   "50 out of 100.",
+   "That is 50%.",
+   "It is 1 half."
+  ],
+  "answer": "50/100 = 50%, and 50/100 = 1/2.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "xtv2h9",
+   "make": [
+    ["Take a hundred square. Color 5 full columns.", {"k": "sq100", "n": 50}],
+    ["1 column has 10 squares. Count the colored squares in 10s.", [{"k": "sq100", "n": 50}, {"k": "eq", "rows": ["10, 20, ...  ?"], "size": 30}]],
+    ["Fold the square down the middle. What part of the square is colored?", {"k": "frac", "items": [[1, 2, "?/?"]], "as": "square"}]
+   ],
+   "see": [
+    ["Look at the square. It has 100 small squares.", {"k": "own", "marks": []}],
+    ["Count the shaded columns in 10s. How many squares are shaded?", {"k": "own", "marks": [["t", 19, 20, "10", "n", 17], ["t", 49, 20, "20", "n", 17], ["t", 79, 20, "30", "n", 17], ["t", 109, 20, "40", "n", 17], ["t", 139, 20, "?", "r", 22]]}],
+    ["Write your number over 100. Percent means out of 100, so use the same number.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["?/100 = ?%"]}]],
+    ["Look at the whole square. The line cuts it into 2 equal parts. 1 part is shaded.", {"k": "own", "marks": [["line", 154, -6, 154, 314, "r"]], "crop": [-8, -8, 324, 324]}],
+    ["So write the fraction, the percent and the simple fraction.", [{"k": "own", "marks": [["line", 154, -6, 154, 314, "r"]], "h": 170, "crop": [-8, -8, 324, 324]}, {"k": "eq", "rows": ["?/100 = ?%", "?/100 = ?/?"]}]]
+   ]
+  },
+  "fill": ["50", "50", "50", "1", "2"]
+ },
+ "ido-1": {
+  "goal": "We find: 3 tenths as a percent.",
+  "steps": [
+   "Each part of the bar is 1 tenth: 1 column of 10 hundredths.",
+   "3 tenths is 3 columns. Count them in 10s.",
+   "Percent means out of 100.",
+   "So 3/10 = 30/100 = 30%."
+  ],
+  "why": "3 tenths is 3 columns of a hundred square: 30 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "3 tenths is 30 hundredths.",
+   "That is 30%."
+  ],
+  "answer": "3/10 = 30/100 = 30%."
+ },
+ "wedo-0": {
+  "goal": "We find: 41% as a fraction, then compare 41% and 41/100.",
+  "steps": [
+   "Percent means out of 100.",
+   "41% is 41 out of 100: 41 hundredths.",
+   "41/100 is 41 hundredths too.",
+   "So 41% = 41/100. Write =."
+  ],
+  "why": "41% and 41/100 are both 41 hundredths.",
+  "say": [
+   "Percent means out of 100.",
+   "41% is 41/100."
+  ],
+  "answer": "41% = 41/100."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Fatima right that 3 tenths is 3%?",
+  "steps": [
+   "3 tenths is 3 columns: 30 hundredths.",
+   "Percent means out of 100. 3% is only 3 small squares.",
+   "30 hundredths is 30 out of 100.",
+   "So circle No. 3/10 = 30/100 = 30%."
+  ],
+  "why": "3 tenths is 30 hundredths, which is 30%.",
+  "say": [
+   "3 tenths is 30 hundredths.",
+   "That is 30%, not 3%."
+  ],
+  "answer": "No. 3/10 = 30/100 = 30%."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 fifth as a percent.",
+  "steps": [
+   "5 equal parts make the whole bar: 100%.",
+   "Each part is 100 ÷ 5.",
+   "Make the denominator 100: 5 × 20 = 100.",
+   "So 1/5 = 20/100 = 20%."
+  ],
+  "why": "5 equal parts make 100%, so each part is 20%.",
+  "say": [
+   "5 parts make 100%.",
+   "1 part is 20%."
+  ],
+  "answer": "1/5 = 20/100 = 20%."
+ },
+ "wedo-3": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "35% and 43% are percents already.",
+   "4/10 = 40/100 = 40%.",
+   "42/100 = 42%.",
+   "42% is after 40% and before 43% on the line.",
+   "So the order is 35%, 4/10, 42/100, 43%."
+  ],
+  "why": "As percents they are 35%, 40%, 42% and 43%.",
+  "say": [
+   "Change to percents.",
+   "Then order them."
+  ],
+  "answer": "The order is 35%, 4/10, 42/100, 43%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key (42/100, 35%, 4/10, 43%).",
+  "pic": {
+   "fp": "12dklkv",
+   "make": [
+    ["Take 4 hundred squares. Color 42/100: 42 squares. Color 35%: 35 squares.", {"k": "sq100", "n": [42, 35, 0, 0], "names": ["42/100", "35%", "4/10", "43%"]}],
+    ["1/10 is 1 column. Color 4 columns for 4/10. How many squares is this?", {"k": "sq100", "n": [42, 35, 40, 0], "names": ["42/100", "35%", "4/10 = ?%", "43%"]}],
+    ["4 columns are 40 squares. 4/10 = 40%.", {"k": "sq100", "n": [42, 35, 40, 0], "names": ["42/100", "35%", "4/10 = 40%", "43%"]}],
+    ["Color 43% too. Then put the squares in order, least color first.", {"k": "sq100", "n": [42, 35, 40, 0], "names": ["42/100", "35%", "4/10", "43%"]}]
+   ],
+   "see": [
+    ["Look at the 4 cards. 35% and 43% are percents already.", {"k": "own", "marks": [["ring", 158, 4, 130, 100], ["ring", 466, 4, 130, 100]], "crop": [0, -2, 600, 112]}],
+    ["Look at 4/10. How many hundredths is it?", [{"k": "own", "marks": [["ring", 312, 4, 130, 100]], "h": 130, "crop": [0, -2, 600, 112]}, {"k": "eq", "rows": ["4/10 = ?/100 = ?%"]}]],
+    ["4/10 = 40/100 = 40%. Put it on the line.", [{"k": "own", "marks": [["ring", 312, 4, 130, 100], ["t", 377, 128, "= 40%", "g", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}]],
+    ["Look at 42/100. Percent means out of 100. 42/100 = ?%", [{"k": "own", "marks": [["ring", 4, 4, 130, 100], ["t", 377, 128, "= 40%", "g", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}]],
+    ["42/100 = 42%. Is it before 43% or after 43%?", [{"k": "own", "marks": [["ring", 4, 4, 130, 100], ["t", 377, 128, "= 40%", "g", 28], ["t", 69, 128, "= 42%", "b", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}]],
+    ["So put 42% on the line too. Write the 4 cards from left to right.", [{"k": "own", "marks": [["t", 377, 128, "= 40%", "g", 28], ["t", 69, 128, "= 42%", "b", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 158, 4, 130, 100], ["ring", 466, 4, 130, 100]], "crop": [0, -2, 600, 112]},
+    [{"k": "own", "marks": [["ring", 312, 4, 130, 100]], "h": 130, "crop": [0, -2, 600, 112]}, {"k": "eq", "rows": ["4/10 = ?/100 = ?%"]}],
+    [{"k": "own", "marks": [["ring", 4, 4, 130, 100], ["t", 377, 128, "= 40%", "g", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}],
+    [{"k": "own", "marks": [["ring", 4, 4, 130, 100], ["t", 377, 128, "= 40%", "g", 28], ["t", 69, 128, "= 42%", "b", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}],
+    [{"k": "own", "marks": [["t", 377, 128, "= 40%", "g", 28], ["t", 69, 128, "= 42%", "b", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 34, "hi": 44, "step": 1, "lab": [34, 44], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [42, "42%", "b"], [43, "43%", "o"]]}, {"k": "cards", "items": ["35%", "4/10", "42/100", "43%"], "w": 4}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 24% as a fraction.",
+  "steps": [
+   "Percent means out of 100.",
+   "24% is 24 out of 100.",
+   "The bottom number is 100.",
+   "So 24% = 24/100."
+  ],
+  "why": "24% is 24 hundredths.",
+  "say": [
+   "Percent means out of 100.",
+   "24% is 24/100."
+  ],
+  "answer": "24% = 24/100."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Change both to hundredths. 50% = 50/100. 50 > 5.",
+   "25% = 25/100. 25 < 50.",
+   "40/100 = 40%. They are the same.",
+   "So 50% > 5/100, 25% < 50/100 and 40/100 = 40%."
+  ],
+  "why": "In hundredths, compare the top numbers.",
+  "say": [
+   "Change to hundredths.",
+   "Then compare."
+  ],
+  "answer": "50% > 5/100, 25% < 50/100 and 40/100 = 40%.",
+  "pic": {
+   "fp": "auj5n",
+   "make": [
+    ["Shade 50% on one hundred square. Shade 5/100 on another. Which has more?", {"k": "sq100", "n": [50, 5], "names": ["50%", "5 hundredths"]}],
+    ["Shade 25% and 50/100. Which has more?", {"k": "sq100", "n": [25, 50], "names": ["25%", "50 hundredths"]}],
+    ["Shade 40/100 and 40%. Which has more?", {"k": "sq100", "n": [40, 40], "names": ["40 hundredths", "40%"]}]
+   ],
+   "see": [
+    ["Percent means out of 100. 50% is 50/100. Compare it with 5/100.", {"k": "frac", "items": [[50, 100, "50%"], [5, 100, "5/100", "g"]]}],
+    ["25% is 25/100. Compare it with 50/100.", {"k": "frac", "items": [[25, 100, "25%"], [50, 100, "50/100", "g"]]}],
+    ["40/100 is 40 out of 100. 40% is out of 100 too. Compare them.", {"k": "frac", "items": [[40, 100, "40/100"], [40, 100, "40%", "g"]]}],
+    ["So write <, > or = in each box.", {"k": "eq", "rows": ["50% ? 5/100", "25% ? 50/100", "40/100 ? 40%"]}]
+   ]
+  },
+  "fill": [">", "<", "="]
+ },
+ "youdo-6": {
+  "goal": "We decide: who spends more, Jassim or Dana?",
+  "steps": [
+   "Change 1 fifth to a percent.",
+   "Make the denominator 100: 5 × 20 = 100. 1/5 = 20/100 = 20%.",
+   "Jassim spends 20%. Dana spends 30%. 30% > 20%.",
+   "So Dana spends more."
+  ],
+  "why": "1 fifth is 20%, and 30% is more than 20%.",
+  "say": [
+   "1/5 is 20%.",
+   "30% is more.",
+   "Dana spends more."
+  ],
+  "answer": "Dana spends more: 1/5 = 20%, and 30% > 20%.",
+  "pic": {
+   "fp": "1km1j6e",
+   "make": [
+    ["Take 2 hundred squares, one for each person. They have the same amount of money.", {"k": "sq100", "n": [0, 0], "names": ["Jassim", "Dana"]}],
+    ["Fold the first square into 5 equal parts of 20 squares. Shade 1 part: Jassim spends 1/5.", {"k": "sq100", "n": [20, 0], "names": ["Jassim", "Dana"]}],
+    ["Shade 30 squares on the second one: Dana spends 30%. Compare the shaded squares.", {"k": "sq100", "n": [20, 30], "names": ["Jassim", "Dana"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 1/5 and 30%.", {"k": "story", "nums": ["1/5", "30%"], "q": "Who spends more?"}],
+    ["Draw a bar for Jassim's money: 100%. Cut it into 5 equal parts. Color 1 part.", {"k": "bar", "rows": [{"lab": "Jassim", "n": [5, 20, "", "o"], "shade": 1, "top": "100%"}]}],
+    ["Each part is 100 ÷ 5 = 20. 1/5 is 20%.", {"k": "bar", "rows": [{"lab": "Jassim", "n": [5, 20, "20%", "o"], "shade": 1, "top": "100%"}]}],
+    ["Draw a bar of the same length for Dana. Color 30%.", {"k": "bar", "rows": [{"lab": "Jassim", "n": [5, 20, "20%", "o"], "shade": 1, "top": "100%"}, {"lab": "Dana", "parts": [[30, "30%", "g"], [70, "", "w"]]}]}],
+    ["So look for the longer colored part. Write the name.", {"k": "bar", "rows": [{"lab": "Jassim", "n": [5, 20, "20%", "o"], "shade": 1, "top": "100%"}, {"lab": "Dana", "parts": [[30, "30%", "g"], [70, "", "w"]]}]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 24% as a fraction.",
+  "steps": [
+   "Percent means out of 100. The big square has 100 equal parts.",
+   "24% is 24 out of 100. Shade 24 squares.",
+   "Write a fraction. The denominator is 100. What is the numerator?",
+   "So 24% = 24/100."
+  ],
+  "why": "24% is 24 hundredths.",
+  "say": [
+   "Percent means out of 100.",
+   "24% is 24/100."
+  ],
+  "answer": "24% = 24/100.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 0, "names": ["100 squares"]}, {"k": "sq100", "n": 24, "names": ["24%"]}, [{"k": "sq100", "n": 24, "names": ["24%"]}, {"k": "eq", "rows": ["24% = ?/100"]}], [{"k": "sq100", "n": 24, "names": ["24%"]}, {"k": "eq", "rows": ["24% = 24/100"]}]]
+ },
+ "exit-1": {
+  "goal": "We decide: is 3 tenths equal to 30%?",
+  "steps": [
+   "Make hundredths: 1 tenth is 10 hundredths.",
+   "3 tenths is 3 columns: 30 hundredths.",
+   "Percent means out of 100: 30 hundredths is 30%.",
+   "So circle Yes. 3/10 = 30/100 = 30%."
+  ],
+  "why": "3 tenths is 30 hundredths, which is 30%.",
+  "say": [
+   "3 tenths is 30 hundredths.",
+   "That is 30%."
+  ],
+  "answer": "Yes. 3/10 = 30/100 = 30%.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "cards", "items": ["Yes", "No"]}, {"k": "sq100", "n": 10, "names": ["1/10 = 10/100"]}, {"k": "sq100", "n": 30, "names": ["3/10 = 30/100"]}, [{"k": "sq100", "n": 30, "names": ["30 out of 100"]}, {"k": "eq", "rows": ["30/100 = ?%"]}], [{"k": "sq100", "n": 30, "names": ["3/10 = 30/100 = 30%"]}, {"k": "cards", "items": ["Yes", "No"], "now": [0], "dim": [1]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: the shaded part as a fraction and a percent.",
+  "steps": [
+   "Count the shaded columns in 10s.",
+   "There are no extra squares.",
+   "Percent means out of 100.",
+   "So 70/100 = 70%."
+  ],
+  "why": "7 columns are 70 out of 100.",
+  "say": [
+   "Columns in 10s.",
+   "70 out of 100.",
+   "That is 70%."
+  ],
+  "answer": "70/100 = 70%.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We find: 9 tenths as hundredths and as a percent.",
+  "steps": [
+   "Each tenth is 10 hundredths.",
+   "9 tenths is 9 columns. Count them in 10s.",
+   "Percent means out of 100.",
+   "So 9/10 = 90/100 = 90%."
+  ],
+  "why": "9 tenths is 90 hundredths, which is 90%.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "9 tenths is 90 hundredths.",
+   "That is 90%."
+  ],
+  "answer": "9/10 = 90/100 = 90%."
+ },
+ "youdo-4": {
+  "goal": "We decide: which percent is equal to 1 fourth?",
+  "steps": [
+   "4 equal parts make 100%.",
+   "Each part is 100 ÷ 4.",
+   "4%, 14% and 40% read the digits. No.",
+   "So circle c) 25%. 1/4 = 25/100."
+  ],
+  "why": "4 equal parts make 100%, so 1 part is 25%.",
+  "say": [
+   "4 parts make 100%.",
+   "1 part is 25%."
+  ],
+  "answer": "c) 25% is equal to 1 fourth."
+ },
+ "youdo-5": {
+  "goal": "We decide: which fractions are equal to 50%?",
+  "steps": [
+   "50% is half: 50 hundredths.",
+   "A: 50/100. Yes. B: 5/100 is 5%. No.",
+   "C: 1/2. Yes. D: 5/10 is 50 hundredths. Yes.",
+   "So circle A, C and D."
+  ],
+  "why": "50/100, 1/2 and 5/10 are all half.",
+  "say": [
+   "50% is half.",
+   "5/100 is only 5%."
+  ],
+  "answer": "A, C and D (50/100, 1/2 and 5/10) are equal to 50%.",
+  "note": "The fraction cards are only in the picture; they are taken from the guide and key (A 50/100, B 5/100, C 1/2, D 5/10).",
+  "pic": {
+   "fp": "1deec0f",
+   "make": [
+    ["Fold a paper square into 2 equal parts. Color 1 part. This is 50%.", {"k": "frac", "items": [[1, 2, "50%"]], "as": "square"}],
+    ["Card A: color 50 of 100 squares. Card B: color 5 of 100 squares.", {"k": "sq100", "n": [50, 5], "names": ["A: 50/100", "B: 5/100"]}],
+    ["Card C: color 1 of 2 halves. Card D: color 5 of 10 columns.", {"k": "sq100", "n": [50, 50], "names": ["C: 1/2", "D: 5/10"]}],
+    ["Compare each card with your 50% paper. Which cards cover the same part?", {"k": "sq100", "n": [50, 50, 5, 50, 50], "names": ["50%", "A", "B", "C", "D"]}]
+   ],
+   "see": [
+    ["Look at the 4 cards. We look for 50%. This is half of the whole.", {"k": "own", "marks": []}],
+    ["Card A: 50/100. Look at 50 of 100 squares. Is it the same as 50%?", [{"k": "own", "marks": [["ring", 2, 2, 154, 114]], "h": 170, "crop": [-6, -6, 346, 266]}, {"k": "sq100", "n": [50, 50], "names": ["50%", "A: 50/100"]}]],
+    ["Card B: 5/100. Look at 5 of 100 squares. Is it the same as 50%?", [{"k": "own", "marks": [["ring", 178, 2, 154, 114]], "h": 170, "crop": [-6, -6, 346, 266]}, {"k": "sq100", "n": [50, 5], "names": ["50%", "B: 5/100"]}]],
+    ["Card C: 1/2. Look at 1 of 2 equal parts. Is it the same as 50%?", [{"k": "own", "marks": [["ring", 2, 138, 154, 114]], "h": 170, "crop": [-6, -6, 346, 266]}, {"k": "frac", "items": [[50, 100, "50%"], [1, 2, "C: 1/2"]], "as": "square"}]],
+    ["Card D: 5/10. Look at 5 of 10 columns. Is it the same as 50%?", [{"k": "own", "marks": [["ring", 178, 138, 154, 114]], "h": 170, "crop": [-6, -6, 346, 266]}, {"k": "sq100", "n": [50, 50], "names": ["50%", "D: 5/10"]}]],
+    ["So circle every card that covers half of the whole.", {"k": "own", "marks": []}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Hamad always right?",
+  "steps": [
+   "Try 37/100: write % after 37. 37/100 = 37%. It works.",
+   "Try 3/10: 3/10 = 30/100 = 30%, not 3%.",
+   "The rule works only when the denominator is 100.",
+   "So circle No. 3/10 is 30%, not 3%."
+  ],
+  "why": "Percent means out of 100, so the top number is the percent only when the bottom is 100.",
+  "say": [
+   "Make the denominator 100 first.",
+   "3/10 is 30%."
+  ],
+  "answer": "No. It works only when the denominator is 100: 3/10 is 30%, not 3%.",
+  "pic": {
+   "fp": "1ycp42v",
+   "make": [
+    ["Try 37/100. Shade 37 squares out of 100. Hamad's rule says 37%. Is it right?", {"k": "sq100", "n": [37], "names": ["37 hundredths"]}],
+    ["Try 3/10. Shade 3 tenths: 3 full columns.", {"k": "sq100", "n": [30], "names": ["3 tenths"]}],
+    ["Hamad's rule says 3/10 is 3%. Shade 3% beside it. Do they match?", {"k": "sq100", "n": [30, 3], "names": ["3 tenths", "3%"]}]
+   ],
+   "see": [
+    ["37/100 is 37 out of 100. Percent means out of 100. The rule works here.", {"k": "frac", "items": [[37, 100, "37/100"], [37, 100, "37%", "g"]]}],
+    ["Now draw 3/10 and 3% on bars of the same length. They are not the same.", {"k": "frac", "items": [[3, 10, "3/10"], [3, 100, "3%", "g"]]}],
+    ["Cut each tenth into 10. Now the bar has 100 parts: 3/10 = 30/100.", {"k": "frac", "items": [[3, 10, "3/10"], [30, 100, "30/100"], [3, 100, "3%", "g"]]}],
+    ["So does the rule work for every fraction? Circle Yes or No. Explain with 3/10.", {"k": "frac", "items": [[3, 10, "3/10"], [3, 100, "3%", "g"]]}]
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 532 − 164 = .",
+  "steps": [
+   "Write 532 over 164, ones under ones.",
+   "Ones: 2 − 4? Exchange 1 ten for 10 ones. 12 − 4 = 8.",
+   "Tens: 2 − 6? Exchange 1 hundred for 10 tens. 12 − 6 = 6.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 532 − 164 = 368."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "532 − 164 = 368."
+  ],
+  "answer": "532 − 164 = 368."
+ }
+}

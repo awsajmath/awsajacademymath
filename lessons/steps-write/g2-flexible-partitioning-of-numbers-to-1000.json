@@ -1,0 +1,454 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 5 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 5 is 1 and 4.",
+   "10 and 4 more is 14.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 is 1 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "9 + 5 = 14."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Number each side as you count it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "So the shape has 6 sides."
+  ],
+  "why": "Each straight side is counted once, and there are 6.",
+  "say": [
+   "Count each side once.",
+   "The shape has 6 sides."
+  ],
+  "answer": "The shape has 6 sides."
+ },
+ "pre-0": {
+  "goal": "We find: 1 hundred = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 1 hundred = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "1 hundred = 10 tens."
+  ],
+  "answer": "1 hundred = 10 tens."
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 3 in 234.",
+  "steps": [
+   "Find the 3 in 234.",
+   "The 3 is in the tens column.",
+   "So the 3 is worth 30."
+  ],
+  "why": "The 3 is in the tens column: 3 tens is 30.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "3 tens is 30."
+  ],
+  "answer": "The 3 is worth 30."
+ },
+ "ido-0": {
+  "goal": "We find: the missing parts in 234 = ? + ? + 4.",
+  "steps": [
+   "234 is 2 hundreds, 3 tens and 4 ones.",
+   "Exchange 1 hundred for 10 tens. 1 hundred is left.",
+   "10 tens and 3 tens make 13 tens.",
+   "So 234 = 100 + 130 + 4."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "1 hundred and 13 tens.",
+   "The whole stays 234."
+  ],
+  "answer": "234 = 100 + 130 + 4."
+ },
+ "ido-1": {
+  "goal": "We find: the missing part in 226 = 200 + 10 + ?.",
+  "steps": [
+   "226 is 2 hundreds, 2 tens and 6 ones.",
+   "10 uses 1 of the 2 tens. 1 ten is left.",
+   "Exchange that ten for 10 ones.",
+   "Add the 10 ones to the 6 ones.",
+   "So 226 = 200 + 10 + 16."
+  ],
+  "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "Now 16 ones.",
+   "The whole stays 226."
+  ],
+  "answer": "The missing part is 16. 226 = 200 + 10 + 16."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing part in 461 = 300 + ? + 1.",
+  "steps": [
+   "461 is 4 hundreds, 6 tens and 1 one.",
+   "300 uses 3 of the 4 hundreds. 1 hundred is left.",
+   "Exchange it for 10 tens.",
+   "10 tens and 6 tens make 16 tens.",
+   "So 461 = 300 + 160 + 1."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 16 tens.",
+   "The whole stays 461."
+  ],
+  "answer": "The missing part is 160. 461 = 300 + 160 + 1."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing part in 352 = 200 + ? + 2.",
+  "steps": [
+   "352 is 3 hundreds, 5 tens and 2 ones.",
+   "200 uses 2 of the 3 hundreds. 1 hundred is left.",
+   "Exchange it for 10 tens.",
+   "10 tens and 5 tens make 15 tens.",
+   "So 352 = 200 + 150 + 2."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 15 tens.",
+   "The whole stays 352."
+  ],
+  "answer": "The missing part is 150. 352 = 200 + 150 + 2."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing part in 274 = 100 + ? + 4.",
+  "steps": [
+   "274 is 2 hundreds, 7 tens and 4 ones.",
+   "100 uses 1 of the 2 hundreds. 1 hundred is left.",
+   "Exchange it for 10 tens.",
+   "10 tens and 7 tens make 17 tens.",
+   "So 274 = 100 + 170 + 4."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 17 tens.",
+   "The whole stays 274."
+  ],
+  "answer": "The missing part is 170. 274 = 100 + 170 + 4."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing part in 538 = 400 + ? + 8.",
+  "steps": [
+   "538 is 5 hundreds, 3 tens and 8 ones.",
+   "400 uses 4 of the 5 hundreds. 1 hundred is left.",
+   "Exchange it for 10 tens.",
+   "10 tens and 3 tens make 13 tens.",
+   "So 538 = 400 + 130 + 8."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 13 tens.",
+   "The whole stays 538."
+  ],
+  "answer": "The missing part is 130. 538 = 400 + 130 + 8."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing part in 365 = 200 + ? + 5.",
+  "steps": [
+   "365 is 3 hundreds, 6 tens and 5 ones.",
+   "200 uses 2 of the 3 hundreds. 1 hundred is left.",
+   "Exchange it for 10 tens.",
+   "10 tens and 6 tens make 16 tens.",
+   "So 365 = 200 + 160 + 5."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 16 tens.",
+   "The whole stays 365."
+  ],
+  "answer": "The missing part is 160. 365 = 200 + 160 + 5."
+ },
+ "exit-0": {
+  "goal": "We find: the missing part in 345 = 100 + ? + 5.",
+  "steps": [
+   "345 is 3 hundreds, 4 tens and 5 ones.",
+   "100 uses 1 of the 3 hundreds. 2 hundreds are left.",
+   "Exchange them for 20 tens.",
+   "20 tens and 4 tens make 24 tens.",
+   "So 345 = 100 + 240 + 5."
+  ],
+  "why": "1 hundred is the same as 10 tens, so 2 hundreds is 20 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 2 hundreds for 20 tens.",
+   "Now 24 tens.",
+   "The whole stays 345."
+  ],
+  "answer": "The missing part is 240. 345 = 100 + 240 + 5.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["b10", 3, 4, 5, {"lab": "345"}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 2, 4, 0, {"lab": "?"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}, {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "2 hundreds"}], ["t", "=", "k", 40], ["b10", 0, 20, 0, {"lab": "20 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["b10", 0, 20, 0, {"a": [0, 4, 0]}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 0, 24, 0, {"lab": "240"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part in 243 = 100 + ? + 3.",
+  "steps": [
+   "243 is 2 hundreds, 4 tens and 3 ones.",
+   "100 uses 1 of the 2 hundreds. 1 hundred is left.",
+   "Exchange it for 10 tens.",
+   "10 tens and 4 tens make 14 tens.",
+   "So 243 = 100 + 140 + 3."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 14 tens.",
+   "The whole stays 243."
+  ],
+  "answer": "The missing part is 140. 243 = 100 + 140 + 3."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing part in 427 = 400 + 10 + ?.",
+  "steps": [
+   "427 is 4 hundreds, 2 tens and 7 ones.",
+   "10 uses 1 of the 2 tens. 1 ten is left.",
+   "Exchange that ten for 10 ones.",
+   "Add the 10 ones to the 7 ones.",
+   "So 427 = 400 + 10 + 17."
+  ],
+  "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "Now 17 ones.",
+   "The whole stays 427."
+  ],
+  "answer": "The missing part is 17. 427 = 400 + 10 + 17."
+ },
+ "exit-1": {
+  "goal": "We decide: is 400 + 50 + 4 = 300 + 150 + 4 true or false?",
+  "steps": [
+   "Add the left side: 400 + 50 + 4 = 454.",
+   "Add the right side: 300 + 150 + 4 = 454.",
+   "So both sides are 454: circle True."
+  ],
+  "why": "150 is 1 hundred and 5 tens, so 300 + 150 is the same as 400 + 50.",
+  "say": [
+   "Add each side.",
+   "Both are 454.",
+   "Circle True."
+  ],
+  "answer": "True. Both sides are 454.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "gk", "p": [["b10", 4, 5, 4]]}, {"k": "eq", "rows": ["400 + 50 + 4 = 454"]}], [{"k": "gk", "p": [["b10", 3, 15, 4]]}, {"k": "eq", "rows": ["300 + 150 + 4 = 454"]}], [{"k": "eq", "rows": ["400 + 50 + 4 = 454", "300 + 150 + 4 = 454"]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
+ },
+ "ido-2": {
+  "goal": "We find: the value of 18 tens.",
+  "steps": [
+   "10 tens is 100.",
+   "8 tens is 80.",
+   "So 18 tens is 100 + 80 = 180: circle 180."
+  ],
+  "why": "18 tens is 10 tens and 8 tens.",
+  "say": [
+   "10 tens is 100.",
+   "8 tens is 80.",
+   "18 tens is 180."
+  ],
+  "answer": "18 tens is 180."
+ },
+ "wedo-2": {
+  "goal": "We find: the number shown by 1 flat, 12 rods and 3 cubes.",
+  "steps": [
+   "The flat is 100.",
+   "12 rods are 12 tens: 120.",
+   "3 cubes are 3.",
+   "So the number is 100 + 120 + 3 = 223."
+  ],
+  "why": "12 tens is 1 hundred and 2 tens, so there are 2 hundreds, 2 tens and 3 ones.",
+  "say": [
+   "The flat is 100.",
+   "12 rods are 120.",
+   "The number is 223."
+  ],
+  "answer": "The number is 223.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "srrmm6",
+   "make": [
+    ["Build the number: 1 flat, 12 rods and 3 cubes.", {"k": "gk", "p": [["b10", 1, 12, 3]]}],
+    ["Count 10 rods. Take them away. 10 rods make 1 flat.", {"k": "gk", "p": [["b10", 1, 12, 3, {"x": [0, 10, 0]}]]}],
+    ["Exchange the 10 rods for 1 new flat. How many flats, rods and cubes do you have now?", [{"k": "gk", "p": [["b10", 1, 12, 3, {"x": [0, 10, 0]}]]}, {"k": "gk", "p": [["row", ["t", "10 rods = 1 new flat", 28], ["b10", 1, 0, 0]]]}]]
+   ],
+   "see": [
+    ["Look at the blocks. The big flat is 100.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20]], "crop": [-6, -6, 268, 104]}],
+    ["Count the rods.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H221 V68 H76 Z", "r"], ["t", 148.5, 84, "?", "r", 20]], "crop": [-6, -6, 268, 104]}],
+    ["There are 12 rods.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H221 V68 H76 Z", "r"], ["t", 148.5, 84, "12 rods", "r", 20]], "crop": [-6, -6, 268, 104]}],
+    ["Put a line around 10 rods. 10 tens = ?", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "?", "r", 20]], "crop": [-6, -6, 268, 104]}],
+    ["10 tens = 100.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20]], "crop": [-6, -6, 268, 104]}],
+    ["2 rods are outside the line. 2 tens = ?", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20], ["path", "M199.5,0 H221 V68 H199.5 Z", "g"], ["t", 210.0, 84, "?", "g", 20]], "crop": [-6, -6, 268, 104]}],
+    ["2 tens = 20.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20], ["path", "M199.5,0 H221 V68 H199.5 Z", "g"], ["t", 210.0, 84, "20", "g", 20]], "crop": [-6, -6, 268, 104]}],
+    ["So count the cubes. Then add all the parts. Write the number.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["t", 137, 84, "100", "r", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["path", "M199.5,0 H221 V68 H199.5 Z", "g"], ["t", 210.0, 84, "20", "g", 20], ["t", 240.5, 84, "?", "r", 20]], "crop": [-6, -6, 268, 104]}]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "wedo-3": {
+  "goal": "We decide: which 2 make 315?",
+  "steps": [
+   "300 + 10 + 5 = 315.",
+   "200 + 110 + 5 = 315.",
+   "200 + 10 + 5 = 215.",
+   "So circle 300 + 10 + 5 and 200 + 110 + 5."
+  ],
+  "why": "110 is 1 hundred and 1 ten, so 200 + 110 is 310.",
+  "say": [
+   "Add each one.",
+   "Two make 315.",
+   "Circle those 2."
+  ],
+  "answer": "300 + 10 + 5 and 200 + 110 + 5 make 315.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the number shown by 1 flat, 15 rods and 7 cubes.",
+  "steps": [
+   "The flat is 100.",
+   "15 rods are 15 tens: 150.",
+   "7 cubes are 7.",
+   "So the number is 100 + 150 + 7 = 257."
+  ],
+  "why": "15 tens is 1 hundred and 5 tens, so there are 2 hundreds, 5 tens and 7 ones.",
+  "say": [
+   "The flat is 100.",
+   "15 rods are 150.",
+   "The number is 257."
+  ],
+  "answer": "The number is 257.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "srrmm6",
+   "make": [
+    ["Build the number: 1 flat, 15 rods and 7 cubes.", {"k": "gk", "p": [["b10", 1, 15, 7]]}],
+    ["Count 10 rods. Take them away. 10 rods make 1 flat.", {"k": "gk", "p": [["b10", 1, 15, 7, {"x": [0, 10, 0]}]]}],
+    ["Exchange the 10 rods for 1 new flat. How many flats, rods and cubes do you have now?", [{"k": "gk", "p": [["b10", 1, 15, 7, {"x": [0, 10, 0]}]]}, {"k": "gk", "p": [["row", ["t", "10 rods = 1 new flat", 28], ["b10", 1, 0, 0]]]}]]
+   ],
+   "see": [
+    ["Look at the blocks. The big flat is 100.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20]], "crop": [-6, -6, 304, 104]}],
+    ["Count the rods.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H257 V68 H76 Z", "r"], ["t", 166.5, 84, "?", "r", 20]], "crop": [-6, -6, 304, 104]}],
+    ["There are 15 rods.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H257 V68 H76 Z", "r"], ["t", 166.5, 84, "15 rods", "r", 20]], "crop": [-6, -6, 304, 104]}],
+    ["Put a line around 10 rods. 10 tens = ?", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "?", "r", 20]], "crop": [-6, -6, 304, 104]}],
+    ["10 tens = 100.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20]], "crop": [-6, -6, 304, 104]}],
+    ["5 rods are outside the line. 5 tens = ?", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20], ["path", "M199.5,0 H257 V68 H199.5 Z", "g"], ["t", 228.0, 84, "?", "g", 20]], "crop": [-6, -6, 304, 104]}],
+    ["5 tens = 50.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20], ["path", "M199.5,0 H257 V68 H199.5 Z", "g"], ["t", 228.0, 84, "50", "g", 20]], "crop": [-6, -6, 304, 104]}],
+    ["So count the cubes. Then add all the parts. Write the number.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["t", 137, 84, "100", "r", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["path", "M199.5,0 H257 V68 H199.5 Z", "g"], ["t", 228.0, 84, "50", "g", 20], ["t", 276.5, 84, "?", "r", 20]], "crop": [-6, -6, 304, 104]}]
+   ]
+  },
+  "fill": ["7"]
+ },
+ "youdo-6": {
+  "goal": "We find: the value of 25 tens.",
+  "steps": [
+   "20 tens is 200.",
+   "5 tens is 50.",
+   "So 25 tens is 200 + 50 = 250: circle 250."
+  ],
+  "why": "25 tens is 20 tens and 5 tens.",
+  "say": [
+   "20 tens is 200.",
+   "5 tens is 50.",
+   "25 tens is 250."
+  ],
+  "answer": "25 tens is 250."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 180 the same as 18 ones?",
+  "steps": [
+   "18 ones is only 18.",
+   "18 tens is 180.",
+   "So Bilal is not right: circle No. 180 = 18 tens."
+  ],
+  "why": "180 has 18 tens, not 18 ones.",
+  "say": [
+   "18 ones is 18.",
+   "18 tens is 180.",
+   "Circle No."
+  ],
+  "answer": "No. 180 = 18 tens."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 new ways to partition 352.",
+  "steps": [
+   "Start: 352 = 300 + 50 + 2.",
+   "Exchange 1 hundred for 10 tens. How much is each part?",
+   "Start again. Exchange 1 ten for 10 ones. How much is each part?",
+   "So 352 = 200 + 150 + 2 and 352 = 300 + 40 + 12."
+  ],
+  "why": "An exchange moves value to a smaller place; the whole stays 352.",
+  "say": [
+   "Exchange 1 hundred.",
+   "Or exchange 1 ten.",
+   "Both still make 352."
+  ],
+  "answer": "For example 200 + 150 + 2 · 300 + 40 + 12",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "352 = 200 + 150 + 2", 34], ["eq", "352 = 300 + 40 + 12", 34]]}]
+ },
+ "warm-3": {
+  "goal": "We find: 75 − 40 = ?",
+  "steps": [
+   "Take away the tens: 7 − 4 = 3 tens.",
+   "The ones stay the same: 5.",
+   "So 75 − 40 = 35."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "75 − 40 = 35."
+  ],
+  "answer": "75 − 40 = 35."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten = ? ones",
+  "steps": [
+   "1 ten is 1 rod.",
+   "Count the small cubes in the rod: 1, 2, 3 ... 10.",
+   "So 1 ten is the same as 10 ones."
+  ],
+  "why": "A ten rod is 10 ones snapped together.",
+  "say": [
+   "1 ten is 1 rod.",
+   "1 ten is 10 ones."
+  ],
+  "answer": "1 ten is the same as 10 ones."
+ },
+ "warm-2": {
+  "goal": "We find: how many dirhams there are.",
+  "steps": [
+   "10 + 10 = 20.",
+   "20 + 5 = 25.",
+   "So 25 + 1 + 1 = 27. There are 27 dirhams."
+  ],
+  "why": "We count the biggest coins first, then count on the small ones.",
+  "say": [
+   "10, 20.",
+   "25.",
+   "26, 27 dirhams."
+  ],
+  "answer": "There are 27 dirhams.",
+  "pic": {
+   "fp": "1k5nkmv",
+   "see": [
+    ["Look at the 5 coins. Read the value on each coin.", {"k": "own"}],
+    ["Count the big coins first: 10, 20. Then count on 5. This is 25.", {"k": "own", "marks": [["t", 34, 86, "10", "g", 26], ["t", 104, 86, "20", "g", 26], ["t", 173, 86, "25", "g", 26]], "crop": [-6, -8, 346, 112]}],
+    ["So count on 1 and 1 more. Write how many dirhams.", {"k": "own", "marks": [["t", 34, 86, "10", "g", 26], ["t", 104, 86, "20", "g", 26], ["t", 173, 86, "25", "g", 26], ["t", 271, 86, "?", "r", 26], ["path", "M210,6 H332 V66 H210 Z", "r"]], "crop": [-6, -8, 346, 112]}]
+   ]
+  },
+  "fill": ["27"]
+ }
+}

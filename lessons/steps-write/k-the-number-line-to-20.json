@@ -1,0 +1,426 @@
+{
+ "warm-3": {
+  "goal": "We find: 30, 40, 50, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 50. Jump +10.",
+   "50 + 10 = 60.",
+   "So the next number is 60."
+  ],
+  "why": "60 is 10 more than 50.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "30, 40, 50, 60."
+  ],
+  "answer": "The next number is 60."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers. Then the first number. Count back from 14.",
+  "steps": [
+   "Going back, each mark is 1 less.",
+   "Start at 14. Jump −1: 13.",
+   "Count back: 12, 11, 10.",
+   "10 is on the first mark.",
+   "So the missing numbers are 13, 12, 11 and 10. The first number is 10."
+  ],
+  "why": "14 back 1 is 13, then 12, 11, 10. The line starts at 10.",
+  "say": [
+   "I count back 1 for each mark.",
+   "13, 12, 11, 10.",
+   "The first number is 10."
+  ],
+  "answer": "The missing numbers are 13, 12, 11 and 10. The first number is 10."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers. Count on and back from 11, 12, 13.",
+  "steps": [
+   "Going on, each mark is 1 more.",
+   "Count on from 13: 14, 15, 16.",
+   "Going back, each mark is 1 less.",
+   "Count back from 11: 10, 9, 8.",
+   "So the missing numbers are 8, 9, 10 and 14, 15, 16."
+  ],
+  "why": "The line goes 8, 9, 10, 11, 12, 13, 14, 15, 16.",
+  "say": [
+   "I count on and count back.",
+   "8, 9, 10.",
+   "14, 15, 16."
+  ],
+  "answer": "The missing numbers are 8, 9, 10 and 14, 15, 16."
+ },
+ "wedo-2": {
+  "goal": "We find: a number Rami can have. It is after 13. Is it 9, 12 or 16?",
+  "steps": [
+   "Find 13 on the line.",
+   "After 13 means to the right.",
+   "9 and 12 are to the left of 13.",
+   "16 is to the right of 13.",
+   "So Rami can have 16. Circle 16."
+  ],
+  "why": "16 comes after 13 on the line. 9 and 12 come before 13.",
+  "say": [
+   "After 13 means to the right.",
+   "16 is after 13.",
+   "I circle 16."
+  ],
+  "answer": "Rami can have 16."
+ },
+ "exit-1": {
+  "goal": "We find: the 2 numbers before 20. 17, ?, ?, 20",
+  "steps": [
+   "Find 20 on the line.",
+   "Count back 1 from 20: 19.",
+   "Count back 1 more. What number is it?",
+   "Count on from 17 to check: 17, 18, 19, 20.",
+   "So the 2 numbers before 20 are 18 and 19."
+  ],
+  "why": "18 and 19 come between 17 and 20.",
+  "say": [
+   "I count back from 20.",
+   "20, 19, 18.",
+   "The 2 numbers are 18 and 19."
+  ],
+  "answer": "The 2 numbers before 20 are 18 and 19.",
+  "keep": [{"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 20], "ask": [18, 19], "ring": [20]}, {"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 19, 20], "ask": [18], "jumps": [[20, 19, "−1"]]}, {"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 18, 19, 20], "jumps": [[20, 19, "−1"], [19, 18, "−1"]]}, {"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 18, 19, 20], "jumps": [[17, 18, "+1"], [18, 19, "+1"], [19, 20, "+1"]]}, {"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 18, 19, 20], "ring": [18, 19]}]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers. Count back from 17. ?, ?, ?, ?, 17, 18",
+  "steps": [
+   "Going back, each mark is 1 less.",
+   "Start at 17. Jump −1: 16.",
+   "Count back: 15, 14, 13.",
+   "So the missing numbers are 16, 15, 14 and 13."
+  ],
+  "why": "17 back 1 is 16, then 15, 14, 13. Each mark is 1 less.",
+  "say": [
+   "I count back 1 for each mark.",
+   "17, 16, 15, 14, 13."
+  ],
+  "answer": "The missing numbers are 16, 15, 14 and 13."
+ },
+ "youdo-7": {
+  "goal": "We find: the missing numbers. Count back from 20.",
+  "steps": [
+   "Going back, each mark is 1 less.",
+   "Start at 20. Jump −1: 19.",
+   "Count back: 18, 17, 16.",
+   "So the missing numbers are 19, 18, 17 and 16."
+  ],
+  "why": "20 back 1 is 19, then 18, 17, 16. Each mark is 1 less.",
+  "say": [
+   "I count back from 20.",
+   "20, 19, 18, 17, 16."
+  ],
+  "answer": "The missing numbers are 19, 18, 17 and 16."
+ },
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "The middle shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 1 less than 13.",
+  "steps": [
+   "Find 13.",
+   "Step back 1.",
+   "So 1 less than 13 is 12."
+  ],
+  "why": "12 comes just before 13.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 13 is 12."
+  ],
+  "answer": "1 less than 13 is 12."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers, and the last number.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 15: 16, 17, 18, 19, 20.",
+   "So the missing numbers are 16, 17, 18, 19 and 20. The last number is 20."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 15.",
+   "16, 17, 18, 19 and 20."
+  ],
+  "answer": "The missing numbers are 16, 17, 18, 19 and 20. The last number is 20."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers, and the last number.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 15: 16, 17, 18.",
+   "So the missing numbers are 16, 17 and 18. The last number is 18."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 15.",
+   "16, 17 and 18."
+  ],
+  "answer": "The missing numbers are 16, 17 and 18. The last number is 18."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 12: 13, 14, 15, 16, 17.",
+   "So the missing numbers are 13 and 17."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 12.",
+   "13 and 17."
+  ],
+  "answer": "The missing numbers are 13 and 17."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 5: 6, 7, 8, 9, 10, 11, 12.",
+   "So the missing numbers are 6, 10, 11 and 12."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 5.",
+   "6, 10, 11 and 12."
+  ],
+  "answer": "The missing numbers are 6, 10, 11 and 12."
+ },
+ "wedo-4": {
+  "goal": "We decide: is the start 10?",
+  "steps": [
+   "Read 12 and 13. Each mark is 1 more.",
+   "Go back 1 mark from 12: 11.",
+   "Go back 1 more: 10. It is not the first mark.",
+   "So go back 1 more. The start is 9. Circle No."
+  ],
+  "why": "We count back to the first mark. We do not guess.",
+  "say": [
+   "Count back from 12.",
+   "The start is 9.",
+   "It is not 10."
+  ],
+  "answer": "No. The start is 9.",
+  "pic": {
+   "fp": "urfa3w",
+   "make": [
+    ["Put cards 12 and 13 on the floor line.", {"k": "line", "lo": 9, "hi": 19, "step": 1, "lab": [12, 13]}],
+    ["Stand on 12. Step back 1. What number?", {"k": "line", "lo": 9, "hi": 19, "step": 1, "lab": [12, 13], "pts": [[12]], "jumps": [[12, 11, "1 less"]], "ask": [11]}],
+    ["It is 11. Step back to the first mark. What number?", {"k": "line", "lo": 9, "hi": 19, "step": 1, "lab": [11, 12, 13], "pts": [[12]], "jumps": [[12, 11], [11, 10], [10, 9]], "ask": [9]}]
+   ],
+   "see": [
+    ["Look at 12 and 13. Each mark is 1 more.", {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M196.6,6 Q220.2,-26 243.8,6 M243.8,6 l-11,-4 M243.8,6 l0,-12", "g"], ["t", 220.2, -24, "1 more", "g", 16]]}],
+    ["Go back 1 mark from 12. What number?", {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["t", 167.0, -24, "1 less", "g", 16], ["t", 140.4, 62, "?", "b", 26]]}],
+    ["It is 11. Go back 1 more mark. What number?", {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["t", 167.0, -24, "1 less", "g", 16], ["t", 140.4, 62, "11", "g", 24], ["path", "M137.4,6 Q113.80000000000001,-26 90.2,6 M90.2,6 l11,-4 M90.2,6 l0,-12", "g"], ["t", 113.80000000000001, -24, "1 less", "g", 16], ["t", 87.2, 62, "?", "b", 26]]}],
+    ["It is 10. Is this the first mark?", {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["t", 140.4, 62, "11", "g", 24], ["t", 87.2, 62, "10", "g", 24], ["path", "M67.2,4 h40 v74 h-40 Z", "b"]]}],
+    ["So find the start. Is it 10? Circle Yes or No.", [{"k": "own", "crop": [-4, -44, 608, 130], "h": 150, "marks": [["t", 140.4, 62, "11", "g", 24], ["t", 87.2, 62, "10", "g", 24], ["path", "M84.2,6 Q60.6,-26 37.0,6 M37.0,6 l11,-4 M37.0,6 l0,-12", "g"], ["t", 60.6, -24, "1 less", "g", 16], ["t", 34.0, 62, "?", "b", 26]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  },
+  "fill": ["9"]
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 2: 3, 4, 5, 6, 7, 8, 9.",
+   "So the missing numbers are 3, 6 and 9."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 2.",
+   "3, 6 and 9."
+  ],
+  "answer": "The missing numbers are 3, 6 and 9."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 11: 12, 13, 14, 15, 16, 17, 18.",
+   "So the missing numbers are 12, 15 and 18."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 11.",
+   "12, 15 and 18."
+  ],
+  "answer": "The missing numbers are 12, 15 and 18."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 16: 17, 18, 19, 20.",
+   "So the missing numbers are 17, 18, 19 and 20."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 16.",
+   "17, 18, 19 and 20."
+  ],
+  "answer": "The missing numbers are 17, 18, 19 and 20."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 8: 9, 10, 11, 12.",
+   "So the missing numbers are 9, 10 and 12."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 8.",
+   "9, 10 and 12."
+  ],
+  "answer": "The missing numbers are 9, 10 and 12.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "line", "lo": 8, "hi": 13, "step": 1, "lab": [8, 11, 13], "ask": [9, 10, 12], "jumps": [[8, 9, "+1"]]}, {"k": "line", "lo": 8, "hi": 13, "step": 1, "lab": [8, 11, 13], "ask": [9, 10, 12], "jumps": [[8, 9, "+1"], [9, 10, "+1"], [10, 11, "+1"], [11, 12, "+1"]]}, {"k": "line", "lo": 8, "hi": 13, "step": 1, "lab": 1, "ring": [9, 10, 12]}]
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count back from 12: 11, 10.",
+   "Count on from 13: 14, 15, 16.",
+   "So the missing numbers are 10, 11, 14, 15 and 16."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 13.",
+   "10, 11, 14, 15 and 16."
+  ],
+  "answer": "The missing numbers are 10, 11, 14, 15 and 16."
+ },
+ "youdo-5": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
+   "Stop at the arrow: 4 jumps.",
+   "So the arrow points to 14."
+  ],
+  "why": "14 is 4 marks after 10.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 10. Count on.",
+   "The arrow points to 14."
+  ],
+  "answer": "The arrow points to 14."
+ },
+ "youdo-6": {
+  "goal": "We find: the start and the end.",
+  "steps": [
+   "Read 11 and 12. Each mark is 1 more.",
+   "Count back to the start: 10, 9, 8 ...",
+   "Count on to the end: 13, 14, 15, 16 ...",
+   "So the start is 7. The end is 17."
+  ],
+  "why": "Each mark is 1 more, so we count back and count on.",
+  "say": [
+   "Count back to the start.",
+   "Count on to the end."
+  ],
+  "answer": "The start is 7. The end is 17.",
+  "pic": {
+   "fp": "mnursi",
+   "make": [
+    ["Put cards 11 and 12 on the floor line.", {"k": "line", "lo": 7, "hi": 17, "step": 1, "lab": [11, 12]}],
+    ["Stand on 11. Step back: 10, 9 ... What is the start?", {"k": "line", "lo": 7, "hi": 17, "step": 1, "lab": [9, 10, 11, 12], "pts": [[11]], "jumps": [[11, 10], [10, 9]], "ask": [7]}],
+    ["Stand on 12. Step on: 13, 14 ... What is the end?", {"k": "line", "lo": 7, "hi": 17, "step": 1, "lab": [11, 12, 13, 14], "pts": [[12]], "jumps": [[12, 13], [13, 14]], "ask": [17]}]
+   ],
+   "see": [
+    ["Look at 11 and 12. Each mark is 1 more.", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["path", "M249.8,6 Q273.4,-26 297.0,6 M297.0,6 l-11,-4 M297.0,6 l0,-12", "g"], ["t", 273.4, -24, "1 more", "g", 16]]}],
+    ["Go back 1 mark from 11. What number?", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["path", "M243.8,6 Q220.2,-26 196.6,6 M196.6,6 l11,-4 M196.6,6 l0,-12", "g"], ["t", 220.2, -24, "1 less", "g", 16], ["t", 193.6, 62, "?", "b", 26]]}],
+    ["It is 10. Keep going back to the box.", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["path", "M243.8,6 Q220.2,-26 196.6,6 M196.6,6 l11,-4 M196.6,6 l0,-12", "g"], ["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["path", "M137.4,6 Q113.80000000000001,-26 90.2,6 M90.2,6 l11,-4 M90.2,6 l0,-12", "g"], ["path", "M84.2,6 Q60.6,-26 37.0,6 M37.0,6 l11,-4 M37.0,6 l0,-12", "g"], ["t", 193.6, 62, "10", "g", 24], ["t", 34.0, 61, "?", "b", 26]]}],
+    ["Go on 1 mark from 12. What number?", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["t", 193.6, 62, "10", "g", 24], ["path", "M303.0,6 Q326.6,-26 350.2,6 M350.2,6 l-11,-4 M350.2,6 l0,-12", "g"], ["t", 326.6, -24, "1 more", "g", 16], ["t", 353.2, 62, "?", "b", 26]]}],
+    ["It is 13. Keep going on to the box.", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["t", 193.6, 62, "10", "g", 24], ["t", 353.2, 62, "13", "g", 24], ["path", "M303.0,6 Q326.6,-26 350.2,6 M350.2,6 l-11,-4 M350.2,6 l0,-12", "g"], ["path", "M356.2,6 Q379.79999999999995,-26 403.4,6 M403.4,6 l-11,-4 M403.4,6 l0,-12", "g"], ["path", "M409.4,6 Q433.0,-26 456.6,6 M456.6,6 l-11,-4 M456.6,6 l0,-12", "g"], ["path", "M462.6,6 Q486.2,-26 509.79999999999995,6 M509.79999999999995,6 l-11,-4 M509.79999999999995,6 l0,-12", "g"], ["path", "M515.8,6 Q539.4,-26 563.0,6 M563.0,6 l-11,-4 M563.0,6 l0,-12", "g"], ["t", 566.0, 61, "?", "b", 26]]}],
+    ["So write the start and the end.", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["t", 193.6, 62, "10", "g", 24], ["t", 353.2, 62, "13", "g", 24], ["t", 34.0, 61, "?", "b", 26], ["t", 566.0, 61, "?", "b", 26]]}]
+   ]
+  },
+  "fill": ["7", "17"]
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 8 stars."
+  ],
+  "answer": "There are 8 stars."
+ },
+ "warm-2": {
+  "goal": "We find: 5 and 2 more, how many.",
+  "steps": [
+   "Start at 5.",
+   "Count on 2. Say each number.",
+   "So 6, 7. 5 and 2 more is 7. 5 + 2 = 7."
+  ],
+  "why": "Each jump is 1 more. We start at 5 and count on 2.",
+  "say": [
+   "Start at 5.",
+   "Count on 2.",
+   "5 + 2 = 7."
+  ],
+  "answer": "5 + 2 = 7."
+ },
+ "pre-0": {
+  "goal": "We find: 14, 15, ?",
+  "steps": [
+   "14 to 15 is 1 more.",
+   "Every number goes up 1.",
+   "15 and 1 more is 16.",
+   "So the missing number is 16."
+  ],
+  "why": "We count on in 1s. Every jump is the same size.",
+  "say": [
+   "Count on in 1s.",
+   "14, 15, 16."
+  ],
+  "answer": "The missing number is 16."
+ },
+ "pre-2": {
+  "goal": "We find: how to write the number seventeen.",
+  "steps": [
+   "Seventeen is 1 ten and 7 ones.",
+   "Write 1 for the ten.",
+   "Then write 7 for the ones.",
+   "So seventeen is 17."
+  ],
+  "why": "The first digit tells the tens. The next digit tells the ones.",
+  "say": [
+   "Seventeen: 1 ten and 7 ones.",
+   "1, then 7."
+  ],
+  "answer": "Seventeen is 17."
+ }
+}

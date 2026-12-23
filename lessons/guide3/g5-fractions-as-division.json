@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "Look at which number Tiny divides by.",
-   "ask": "Is Tiny right?",
+   "say": "Look at which number Amna divides by.",
+   "ask": "Is Amna right?",
    "look_for": {
     "right": "No. The numerator is divided by the denominator: 3/5 = 3 ÷ 5.",
     "mistake": "Agreeing with 5 ÷ 3."

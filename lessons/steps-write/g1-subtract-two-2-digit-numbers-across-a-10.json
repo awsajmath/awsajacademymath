@@ -1,0 +1,386 @@
+{
+ "warm-0": {
+  "goal": "We find: 11 − 5 = ?",
+  "steps": [
+   "Start at 11.",
+   "Jump back 1 to 10. 5 is 1 and 4.",
+   "10 − 4 = 6.",
+   "So 11 − 5 = 6."
+  ],
+  "why": "We jumped back to 10 first. Check: 6 + 5 = 11.",
+  "say": [
+   "Jump back 1 to 10.",
+   "4 more back is 6.",
+   "11 − 5 = 6."
+  ],
+  "answer": "11 − 5 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ },
+ "pre-2": {
+  "goal": "We find: 15 − 6. Then we circle 9, 11 or 21.",
+  "steps": [
+   "6 is 5 and 1.",
+   "Start at 15. Jump back 5 to 10.",
+   "Then jump back 1 more.",
+   "So 15 − 6 = 9. Circle 9."
+  ],
+  "why": "We get to the ten first. Then we take away the rest. Check: 9 + 6 = 15.",
+  "say": [
+   "6 is 5 and 1.",
+   "Jump back 5 to 10.",
+   "15 − 6 = 9."
+  ],
+  "answer": "15 − 6 = 9. Circle 9."
+ },
+ "warm-1": {
+  "goal": "We find: the greatest number, 58, 85 or 80.",
+  "steps": [
+   "Compare the tens: 5, 8 and 8.",
+   "58 has only 5 tens. 85 and 80 both have 8 tens.",
+   "Compare the ones of 85 and 80: 5 and 0. 0 is less than 5.",
+   "So 85 is the greatest. Circle 85."
+  ],
+  "why": "The tens decide first. When the tens are the same, the ones decide: 5 ones is more than 0 ones.",
+  "say": [
+   "Start at the left.",
+   "Same tens? Look at the ones.",
+   "85 is the greatest."
+  ],
+  "answer": "85 is the greatest number."
+ },
+ "warm-2": {
+  "goal": "We find: 25 dh + 10 dh = ?",
+  "steps": [
+   "Start at 25 dh, the bigger amount.",
+   "Count on 10 dh.",
+   "So 25 dh + 10 dh = 35 dh. That is 35 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Start at 25 dh.",
+   "Count on 10.",
+   "35 dirhams."
+  ],
+  "answer": "35 dirhams"
+ },
+ "wedo-3": {
+  "goal": "We find: how many counters are orange.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 56 and 29.",
+   "Draw a Take away bar. The whole is 56. One part is 29. The other part is the ? box.",
+   "Take the part from the whole: 56 − 29.",
+   "Exchange 1 ten for 10 ones first. Take away the ones. Then take away the tens.",
+   "So 56 − 29 = 27. 27 counters are orange."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 29 + 27 = 56.",
+  "say": [
+   "A part is missing.",
+   "56 − 29 = 27.",
+   "27 counters are orange."
+  ],
+  "answer": "56 − 29 = 27. 27 counters are orange.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many counters are orange.", "k", 26]}, {"k": "story", "nums": ["56", "29"], "q": "Find how many counters are orange."}, {"k": "bar", "rows": [{"parts": [[29, "29", "b"], [27, "?", "o", "d"]], "top": "56"}]}, [{"k": "bar", "rows": [{"parts": [[29, "29", "b"], [27, "?", "o", "d"]], "top": "56"}]}, {"k": "eq", "rows": ["56 − 29 = ?"]}], {"k": "col", "op": "−", "rows": ["56", "29"], "ans": "?", "heads": true, "ex": {"1": "4", "0": "16"}}, [{"k": "bar", "rows": [{"parts": [[29, "29", "b"], [27, "?", "o", "d"]], "top": "56"}]}, {"k": "eq", "rows": ["56 − 29 = ?"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: 34 − 5.",
+  "steps": [
+   "Write 34 over 5, ones under ones. Ones: 4 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 14 − 5 = 9.",
+   "Tens: 3 is now 2. Nothing to take away.",
+   "So 34 − 5 = 29."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 14 − 5 = 9.",
+   "34 − 5 = 29."
+  ],
+  "answer": "34 = 2 tens and 14 ones. 34 − 5 = 29."
+ },
+ "ido-1": {
+  "goal": "We find: 43 − 16.",
+  "steps": [
+   "Write 43 over 16, ones under ones. Ones: 3 is less than 6.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 6 = 7.",
+   "Tens: 4 is now 3. 3 − 1 = 2.",
+   "So 43 − 16 = 27."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 6 = 7.",
+   "Tens: 3 − 1 = 2.",
+   "43 − 16 = 27."
+  ],
+  "answer": "13 − 6 = 7 ones. 43 − 16 = 27."
+ },
+ "wedo-1": {
+  "goal": "We find: 62 − 37.",
+  "steps": [
+   "Write 62 over 37, ones under ones. Ones: 2 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 7 = 5.",
+   "Tens: 6 is now 5. 5 − 3 = 2.",
+   "So 62 − 37 = 25."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 7 = 5.",
+   "Tens: 5 − 3 = 2.",
+   "62 − 37 = 25."
+  ],
+  "answer": "62 = 5 tens and 12 ones. 62 − 37 = 25."
+ },
+ "wedo-2": {
+  "goal": "We find: 80 − 46.",
+  "steps": [
+   "Write 80 over 46, ones under ones. Ones: 0 is less than 6.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 6 = 4.",
+   "Tens: 8 is now 7. 7 − 4 = 3.",
+   "So 80 − 46 = 34."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 6 = 4.",
+   "Tens: 7 − 4 = 3.",
+   "80 − 46 = 34."
+  ],
+  "answer": "Exchange: 7 tens and 10 ones. 10 − 6 = 4. 7 − 4 = 3 tens. 80 − 46 = 34."
+ },
+ "youdo-1": {
+  "goal": "We find: 52 − 27.",
+  "steps": [
+   "Write 52 over 27, ones under ones. Ones: 2 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 7 = 5.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 52 − 27 = 25."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 7 = 5.",
+   "Tens: 4 − 2 = 2.",
+   "52 − 27 = 25."
+  ],
+  "answer": "52 = 4 tens and 12 ones. Take away 2 tens and 7 ones. 52 − 27 = 25."
+ },
+ "youdo-2": {
+  "goal": "We find: 33 − 17.",
+  "steps": [
+   "Write 33 over 17, ones under ones. Ones: 3 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 7 = 6.",
+   "Tens: 3 is now 2. 2 − 1 = 1.",
+   "So 33 − 17 = 16."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 7 = 6.",
+   "Tens: 2 − 1 = 1.",
+   "33 − 17 = 16."
+  ],
+  "answer": "33 − 17 = 16."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part, 64 − 18.",
+  "steps": [
+   "Write 64 over 18, ones under ones. Ones: 4 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 14 − 8 = 6.",
+   "Tens: 6 is now 5. 5 − 1 = 4.",
+   "So 64 − 18 = 46."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 14 − 8 = 6.",
+   "Tens: 5 − 1 = 4.",
+   "64 − 18 = 46."
+  ],
+  "answer": "64 − 18 = 46."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing part, 53 − 46.",
+  "steps": [
+   "Write 53 over 46, ones under ones. Ones: 3 is less than 6.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 6 = 7.",
+   "Tens: 5 is now 4. 4 − 4 = 0.",
+   "So 53 − 46 = 7."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 6 = 7.",
+   "Tens: 4 − 4 = 0.",
+   "53 − 46 = 7."
+  ],
+  "answer": "53 − 46 = 7."
+ },
+ "youdo-6": {
+  "goal": "We find: the difference between 94 and 37.",
+  "steps": [
+   "Write 94 over 37, ones under ones. Ones: 4 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 14 − 7 = 7.",
+   "Tens: 9 is now 8. 8 − 3 = 5.",
+   "So 94 − 37 = 57."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 14 − 7 = 7.",
+   "Tens: 8 − 3 = 5.",
+   "94 − 37 = 57."
+  ],
+  "answer": "94 − 37 = 57."
+ },
+ "warm-3": {
+  "goal": "We find: 74 − 10 = ?",
+  "steps": [
+   "Start at 74 on the number line.",
+   "Jump back 1 ten. The ones digit stays 4.",
+   "So 74 − 10 = 64."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Jump back 1 ten.",
+   "The ones stay the same.",
+   "74 − 10 = 64."
+  ],
+  "answer": "74 − 10 = 64.",
+  "keep": [{"k": "gk", "p": [["nl", 54, 84, 10, {"m": {"74": "r"}}], ["eq", "74 − 10 = [?]", 34]]}, 0, {"k": "gk", "p": [["nl", 54, 84, 10, {"m": {"74": "r", "64": "b"}, "j": [[74, 64, "−10", 1]]}], ["eq", "74 − 10 = [64]", 34]]}]
+ },
+ "exit-1": {
+  "goal": "We find: Joud’s mistake and 65 − 29.",
+  "steps": [
+   "5 ones are not enough to take away 9.",
+   "Exchange 1 ten: 5 tens and 15 ones.",
+   "Ones: 15 − 9 = 6.",
+   "Tens: 5 − 2 = 3.",
+   "So 65 − 29 = 36. Joud did 9 − 5, not 15 − 9."
+  ],
+  "why": "We take 9 away, so we need more ones first.",
+  "say": [
+   "Not enough ones: exchange.",
+   "15 − 9 = 6.",
+   "65 − 29 = 36."
+  ],
+  "answer": "Joud did 9 − 5. We must exchange first. 65 − 29 = 36."
+ },
+ "pre-0": {
+  "goal": "We find: 13 − 3 = ?",
+  "steps": [
+   "13 is 10 and 3.",
+   "Take away the 3 ones.",
+   "So 13 − 3 = 10."
+  ],
+  "why": "Take the 3 ones and the full ten stays.",
+  "say": [
+   "13 is 10 and 3.",
+   "13 − 3 = 10."
+  ],
+  "answer": "13 − 3 = 10.",
+  "keep": [{"k": "gk", "p": [["tf", 13]]}, 0, {"k": "gk", "p": [["tf", 13, 0, {"x": 3}], ["eq", "13 − 3 = [10]", 34]]}]
+ },
+ "wedo-0": {
+  "goal": "We decide: do we need an exchange?",
+  "steps": [
+   "56 − 32: 6 ones take away 2 ones. There are enough.",
+   "56 − 38: 6 ones take away 8 ones. Not enough.",
+   "Not enough ones means we exchange 1 ten.",
+   "So 56 − 32 is No and 56 − 38 is Yes."
+  ],
+  "why": "Only the ones decide if we exchange.",
+  "say": [
+   "Look at the ones.",
+   "6 take away 2: enough.",
+   "6 take away 8: exchange."
+  ],
+  "answer": "56 − 32: No. 56 − 38: Yes.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["col", ["pv", ["Tens", "Ones"], [["5", "6"], ["3", "2"]], {"hl": 1, "names": ["have", "take away"]}], ["t", "56 − 32: No"]], ["col", ["pv", ["Tens", "Ones"], [["5", "6"], ["3", "8"]], {"hl": 1, "names": ["have", "take away"]}], ["t", "56 − 38: Yes"]]]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: how many altogether, and how many more Mo has.",
+  "steps": [
+   "Altogether: 30 + 10 = 40 and 3 + 9 = 12.",
+   "40 + 12 = 52.",
+   "How many more: 33 − 19. Exchange: 13 − 9 = 4 ones.",
+   "2 tens − 1 ten = 1 ten.",
+   "So there are 52 altogether, and Mo has 14 more."
+  ],
+  "why": "Altogether joins the parts. More is the gap.",
+  "say": [
+   "33 + 19 = 52.",
+   "33 − 19 = 14.",
+   "Mo has 14 more."
+  ],
+  "answer": "There are 52 bricks altogether. Mo has 14 more."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 more facts with 74, 28 and 46.",
+  "steps": [
+   "The whole is 74. The parts are 28 and 46.",
+   "Put the parts together: 28 + 46.",
+   "Start with the other part: 46 + 28.",
+   "Take away the other part: 74 − 46.",
+   "So the facts are 28 + 46 = 74, 46 + 28 = 74, 74 − 46 = 28."
+  ],
+  "why": "All the facts use the same whole and parts.",
+  "say": [
+   "28 + 46 = 74.",
+   "46 + 28 = 74.",
+   "74 − 46 = 28."
+  ],
+  "answer": "28 + 46 = 74, 46 + 28 = 74 and 74 − 46 = 28.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[28, "28", "r"], [46, "46", "b"]]]], {"top": "74"}], ["eq", "{r:28} + {b:46} = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[28, "28", "r"], [46, "46", "b"]]]], {"top": "74"}], ["eq", "{b:46} + {r:28} = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[28, "28", "r"], [46, "46", "b"]]]], {"top": "74"}], ["eq", "74 − {b:46} = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[28, "28", "r"], [46, "46", "b"]]]], {"top": "74"}], ["eq", "{r:28} + {b:46} = 74", 34], ["eq", "{b:46} + {r:28} = 74", 34], ["eq", "74 − {b:46} = {r:28}", 34]]}]
+ },
+ "youdo-0": {
+  "goal": "We find: the 2 numbers, and what we notice.",
+  "steps": [
+   "Top: 3 tens and 1 one is 30 + 1.",
+   "Bottom: 2 tens and 11 ones is 20 + 11.",
+   "1 ten was exchanged for 10 ones.",
+   "So both pictures show 31. The number is the same."
+  ],
+  "why": "1 ten is the same as 10 ones. An exchange does not change the number.",
+  "say": [
+   "1 ten is 10 ones.",
+   "Both numbers are 31.",
+   "They are the same."
+  ],
+  "answer": "31 and 31. It is the same number. 1 ten was exchanged for 10 ones.",
+  "pic": {
+   "fp": "1dejtdt",
+   "make": [
+    ["Build 3 rods and 1 cube.", {"k": "gk", "p": [["b10", 0, 3, 1, {}]]}],
+    ["Take 1 rod. Count its small squares. How many?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod"}], ["t", "= ? cubes", "b", 26], {"gap": 30}]]}],
+    ["10 cubes. Exchange the rod for 10 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod"}], ["t", "=", "b", 26], ["b10", 0, 0, 10, {"lab": "10 cubes"}], {"gap": 30}]]}],
+    ["Now you have 2 rods and more cubes. Did the number change?", {"k": "gk", "p": [["b10", 0, 2, 11, {}]]}]
+   ],
+   "see": [
+    ["Look at the 2 pictures: top and bottom.", {"k": "own"}],
+    ["Look at the top. How many tens? How many ones?", {"k": "own", "marks": [["path", "M2 1H294V95H2Z", "o"]]}],
+    ["3 tens and 1 one.", {"k": "own", "marks": [["path", "M2 1H294V95H2Z", "o"], ["t", 224, 75, "3 tens 1 one", "b", 26]]}],
+    ["Look at the bottom. 1 ten is crossed out. Count the tens and ones.", {"k": "own", "marks": [["path", "M2 112H294V225H2Z", "o"]]}],
+    ["2 tens and 11 ones.", {"k": "own", "marks": [["path", "M2 112H294V225H2Z", "o"], ["t", 80, 213, "2 tens 11 ones", "b", 26]]}],
+    ["Where did 1 ten go? It is now 10 ones.", {"k": "own", "marks": [["path", "M10 181H152V201H10Z", "b"], ["path", "M162 144H288V195H162Z", "b"], ["t", 80, 213, "1 ten", "b", 26], ["t", 240, 207, "= 10 ones", "b", 24]]}],
+    ["So write the 2 numbers. Say what you notice.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["3 tens 1 one = ?", "2 tens 11 ones = ?"]}]]
+   ]
+  },
+  "fill": ["31", "31"]
+ }
+}

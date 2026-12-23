@@ -41,7 +41,7 @@
     {
      "id": "G1_Hours_in_a_day",
      "title": "Hours in a day",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
@@ -94,7 +94,7 @@
       "level": "WARN",
       "where": "G1.MD.4 Standard",
       "rule": "sampled",
-      "msg": "\"Hours in a day\" (G1_Hours_in_a_day, W16) has no problem that makes an assessment item"
+      "msg": "\"Hours in a day\" (G1_Hours_in_a_day, W17) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
@@ -106,7 +106,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-time/standard-pre.pdf",
      "key": "g1-time/standard-pre-key.pdf",
      "pages": 3,
@@ -125,8 +125,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
+        "6; 6; 30",
+        "6, 6, 30",
+        "6; 6:30",
+        "6, 6:30",
         "half past 6; 6:30",
         "half past 6, 6:30"
        ],
@@ -137,7 +141,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-1.png",
        "source_lesson": {
@@ -234,7 +238,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-time/standard-post.pdf",
      "key": "g1-time/standard-post-key.pdf",
      "pages": 1,
@@ -253,8 +257,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
+        "9; 9; 30",
+        "9, 9, 30",
+        "9; 9:30",
+        "9, 9:30",
         "half past 9; 9:30",
         "half past 9, 9:30"
        ],
@@ -265,7 +273,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-1.png",
        "source_lesson": {
@@ -379,7 +387,7 @@
     {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
@@ -421,13 +429,13 @@
       "level": "WARN",
       "where": "G1.MD.4 Priority",
       "rule": "sampled",
-      "msg": "\"Minutes in an hour\" (G1_Minutes_in_an_hour, W16) has no problem that makes an assessment item"
+      "msg": "\"Minutes in an hour\" (G1_Minutes_in_an_hour, W17) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-time/priority-pre.pdf",
      "key": "g1-time/priority-pre-key.pdf",
      "pages": 3,
@@ -446,8 +454,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
+        "6; 6; 30",
+        "6, 6, 30",
+        "6; 6:30",
+        "6, 6:30",
         "half past 6; 6:30",
         "half past 6, 6:30"
        ],
@@ -458,7 +470,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-1.png",
        "source_lesson": {
@@ -555,7 +567,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-time/priority-post.pdf",
      "key": "g1-time/priority-post-key.pdf",
      "pages": 1,
@@ -574,8 +586,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
+        "9; 9; 30",
+        "9, 9, 30",
+        "9; 9:30",
+        "9, 9:30",
         "half past 9; 9:30",
         "half past 9, 9:30"
        ],
@@ -586,7 +602,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-1.png",
        "source_lesson": {
@@ -748,7 +764,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-time/essential-pre.pdf",
      "key": "g1-time/essential-pre-key.pdf",
      "pages": 3,
@@ -767,8 +783,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
+        "6; 6; 30",
+        "6, 6, 30",
+        "6; 6:30",
+        "6, 6:30",
         "half past 6; 6:30",
         "half past 6, 6:30"
        ],
@@ -779,7 +799,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-1.png",
        "source_lesson": {
@@ -876,7 +896,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-time/essential-post.pdf",
      "key": "g1-time/essential-post-key.pdf",
      "pages": 1,
@@ -895,8 +915,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
+        "9; 9; 30",
+        "9, 9, 30",
+        "9; 9:30",
+        "9, 9:30",
         "half past 9; 9:30",
         "half past 9, 9:30"
        ],
@@ -907,7 +931,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-1.png",
        "source_lesson": {
@@ -1073,16 +1097,21 @@
     "review": false,
     "ccss_label": "K.G.B.6",
     "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-    "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+    "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "the 2 triangles",
+    "answer": "B",
     "accept": [
-     "the 2 triangles"
+     "B",
+     "b",
+     "the 2 triangles",
+     "2 triangles",
+     "triangles",
+     "two triangles"
     ],
-    "paper_answer": "the 2 triangles",
-    "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
+    "paper_answer": "B, the 2 triangles",
+    "answer_full": "B, the 2 triangles",
     "points": 1,
     "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",

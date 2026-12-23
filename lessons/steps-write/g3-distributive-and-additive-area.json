@@ -1,0 +1,424 @@
+{
+ "pre-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "2 rows of 4: 2 × 4.",
+   "Count in 4s, 2 jumps. The first jump lands on 4.",
+   "So 2 × 4 = 8. The area is 8 square units."
+  ],
+  "why": "2 rows of 4 squares is 2 × 4. Area counts every square inside.",
+  "say": [
+   "2 rows of 4.",
+   "Count in 4s, 2 jumps.",
+   "The area is 8 square units."
+  ],
+  "answer": "The area is 8 square units.",
+  "keep": [[{"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}, {"k": "eq", "rows": ["2 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}, {"k": "eq", "rows": ["2 × 4 = 8", "Area = 8 square units"], "size": 32}]]
+ },
+ "ido-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 4 rows of 4. Count in 4s: 4, 8, 12, 16. 4 × 4 = 16.",
+   "B is 4 rows of 3. Count in 3s: 3, 6, 9, 12. 4 × 3 = 12.",
+   "So 16 + 12 = 28. The area is 28 square units."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 28 square units."
+ },
+ "ido-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 2 rows of 6. Count in 6s: 6, 12. 6 × 2 = 12.",
+   "B is 3 rows of 3. Count in 3s: 3, 6, 9. 3 × 3 = 9.",
+   "So 12 + 9 = 21. The area is 21 square units."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 21 square units."
+ },
+ "wedo-1": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 2 rows of 5. Count in 5s: 5, 10. 5 × 2 = 10.",
+   "B is 3 rows of 2. Count in 2s: 2, 4, 6. 2 × 3 = 6.",
+   "So 10 + 6 = 16. The area is 16 square units."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 16 square units."
+ },
+ "wedo-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 3 rows of 7. Count in 7s: 7, 14, 21. 7 × 3 = 21.",
+   "B is 2 rows of 4. Count in 4s: 4, 8. 4 × 2 = 8.",
+   "So 21 + 8 = 29. The area is 29 square m."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 29 square m."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 3 rows of 4. Count in 4s: 4, 8, 12. 3 × 4 = 12.",
+   "B is 3 rows of 2. Count in 2s: 2, 4, 6. 3 × 2 = 6.",
+   "So 12 + 6 = 18. The area is 18 square units."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 18 square units."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 2 rows of 4. Count in 4s: 4, 8. 4 × 2 = 8.",
+   "B is 2 rows of 2. Count in 2s: 2, 4. 2 × 2 = 4.",
+   "So 8 + 4 = 12. The area is 12 square units."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 12 square units."
+ },
+ "youdo-3": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 3 rows of 6. Count in 6s: 6, 12, 18. 6 × 3 = 18.",
+   "B is 2 rows of 3. Count in 3s: 3, 6. 3 × 2 = 6.",
+   "So 18 + 6 = 24. The area is 24 square cm."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 24 square cm."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 4 rows of 5. Count in 5s: 5, 10, 15, 20. 4 × 5 = 20.",
+   "B is 4 rows of 3. Count in 3s: 3, 6, 9, 12. 4 × 3 = 12.",
+   "So 20 + 12 = 32. The area is 32 square units."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 32 square units.",
+  "note": "The answer key is empty. The answer (32 square units) is worked out from the card's numbers.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 70, 46, 170, 136]], "h": 240}, {"k": "eq", "rows": ["4 × 5 = 20"], "size": 36}], [{"k": "own", "marks": [["ring", 240, 46, 102, 136]], "h": 240}, {"k": "eq", "rows": ["4 × 5 = 20", "4 × 3 = 12"], "size": 36}], [{"k": "own", "h": 240}, {"k": "gk", "p": [["eq", "20 + 12 = {b:32} square units", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 2 rows of 6. Count in 6s: 6, 12. 6 × 2 = 12.",
+   "B is 3 rows of 4. Count in 4s: 4, 8, 12. 4 × 3 = 12.",
+   "So 12 + 12 = 24. The area is 24 square cm."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 24 square cm.",
+  "note": "The answer key is empty. The answer (24 square cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 70, 46, 180, 60]], "h": 250}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 36}], [{"k": "own", "marks": [["ring", 70, 106, 120, 90]], "h": 250}, {"k": "eq", "rows": ["6 × 2 = 12", "4 × 3 = 12"], "size": 36}], [{"k": "own", "h": 250}, {"k": "gk", "p": [["eq", "12 + 12 = {b:24} square cm", 36]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 2 rows of 5. Count in 5s: 5, 10. 2 × 5 = 10.",
+   "B is 2 rows of 4. Count in 4s: 4, 8. 2 × 4 = 8.",
+   "So 10 + 8 = 18. The area is 18 square units."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 18 square units."
+ },
+ "youdo-5": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 2 rows of 8. Count in 8s: 8, 16. 8 × 2 = 16.",
+   "B is 4 rows of 3. Count in 3s: 3, 6, 9, 12. 3 × 4 = 12.",
+   "So 16 + 12 = 28. The area is 28 square m."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 28 square m."
+ },
+ "youdo-7": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "The red line splits the shape into 2 rectangles, A and B.",
+   "A is 4 rows of 9. Count in 9s: 9, 18, 27, 36. 9 × 4 = 36.",
+   "B is 3 rows of 5. Count in 5s: 5, 10, 15. 5 × 3 = 15.",
+   "So 36 + 15 = 51. The area is 51 square m."
+  ],
+  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "say": [
+   "Split it into A and B.",
+   "Find each area.",
+   "Add the 2 areas."
+  ],
+  "answer": "The area is 51 square m."
+ },
+ "warm-3": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 3 = ?",
+  "steps": [
+   "Count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
+   "That is 6 jumps.",
+   "So 6 × 3 = 18."
+  ],
+  "why": "6 jumps of 3 land on 18.",
+  "say": [
+   "Count in 3s, 6 times.",
+   "3, 6, 9, 12, 15, 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "6 × 3 = 18."
+ },
+ "ido-1": {
+  "goal": "We find: the area of 3 × 8. We split it into 3 × 5 and 3 × 3.",
+  "steps": [
+   "Split 8 into 5 and 3.",
+   "Part A: 3 × 5 = 15.",
+   "Part B: 3 × 3 = 9.",
+   "Add the parts: 15 + 9 = 24.",
+   "So A + B = 24. The area is 24 square units."
+  ],
+  "why": "The 2 parts still cover every square of 3 × 8.",
+  "say": [
+   "3 × 5 = 15.",
+   "3 × 3 = 9.",
+   "3 × 8 = 24."
+  ],
+  "answer": "A = 15, B = 9. 15 + 9 = 24 square units."
+ },
+ "wedo-0": {
+  "goal": "We find: 6 × 9 with the split.",
+  "steps": [
+   "Split 9 into 5 and 4.",
+   "Part A: 6 × 5 = 30.",
+   "Part B: 6 × 4 = 24.",
+   "Add the parts: 30 + 24 = 54.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "The split cuts the rectangle. The area stays the same.",
+  "say": [
+   "6 × 5 = 30.",
+   "6 × 4 = 24.",
+   "6 × 9 = 54."
+  ],
+  "answer": "A = 30, B = 24. 30 + 24 = 54. So 6 × 9 = 54."
+ },
+ "youdo-4": {
+  "goal": "We find: 7 × 8 with the split.",
+  "steps": [
+   "Split 8 into 5 and 3.",
+   "Part A: 7 × 5 = 35.",
+   "Part B: 7 × 3 = 21.",
+   "Add the parts: 35 + 21 = 56.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "Two easy facts cover the same squares as 7 × 8.",
+  "say": [
+   "7 × 5 = 35.",
+   "7 × 3 = 21.",
+   "7 × 8 = 56."
+  ],
+  "answer": "A = 35, B = 21. 35 + 21 = 56. So 7 × 8 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 347 rounded to the nearest 100.",
+  "steps": [
+   "347 is between 300 and 400.",
+   "Mark halfway: 350.",
+   "347 is before halfway.",
+   "347 is nearer 300 than 400.",
+   "So 347 rounds to 300."
+  ],
+  "why": "347 is before halfway, 350, so it is nearer 300.",
+  "say": [
+   "347 is between 300 and 400.",
+   "It is before halfway.",
+   "347 rounds to 300."
+  ],
+  "answer": "347 rounds to 300."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:15."
+  ],
+  "answer": "The time is 7:15 (quarter past 7)."
+ },
+ "pre-2": {
+  "goal": "We find: 24 + 18 = .",
+  "steps": [
+   "Write 24 over 18, ones under ones.",
+   "Ones: 4 + 8 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 2 + 1 + the exchanged 1 = 4.",
+   "So 24 + 18 = 42."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "4 + 8 = 12.",
+   "Exchange 10 ones for 1 ten.",
+   "24 + 18 = 42."
+  ],
+  "answer": "24 + 18 = 42."
+ },
+ "warm-0": {
+  "goal": "We find: 56 + 27 = .",
+  "steps": [
+   "Write 56 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 5 + 2 + the exchanged 1 = 8.",
+   "So 56 + 27 = 83."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "6 + 7 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "56 + 27 = 83."
+  ],
+  "answer": "56 + 27 = 83."
+ },
+ "wedo-3": {
+  "goal": "We find: the number sentence that matches the picture.",
+  "steps": [
+   "Blue: 4 rows of 4 is 4 × 4.",
+   "Orange: 4 rows of 2 is 4 × 2.",
+   "4 + 4 + 2 adds only the sides. 4 × 6 is already all the squares.",
+   "So add the 2 parts. Circle 4 × 4 + 4 × 2."
+  ],
+  "why": "Find rows × squares for each part. Then add the parts.",
+  "say": [
+   "Blue: 4 times 4.",
+   "Orange: 4 times 2.",
+   "Add the 2 parts."
+  ],
+  "answer": "4 × 4 + 4 × 2 matches the picture.",
+  "pic": {
+   "fp": "j5l19w",
+   "make": [
+    ["Take square tiles. Make 4 rows of 4.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [1, 0, "b"], [1, 1, "b"], [1, 2, "b"], [1, 3, "b"], [2, 0, "b"], [2, 1, "b"], [2, 2, "b"], [2, 3, "b"], [3, 0, "b"], [3, 1, "b"], [3, 2, "b"], [3, 3, "b"]]}]]}],
+    ["Put 2 more tiles in each row. Now there are 2 parts.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [1, 0, "b"], [1, 1, "b"], [1, 2, "b"], [1, 3, "b"], [2, 0, "b"], [2, 1, "b"], [2, 2, "b"], [2, 3, "b"], [3, 0, "b"], [3, 1, "b"], [3, 2, "b"], [3, 3, "b"], [4, 0, "o"], [4, 1, "o"], [4, 2, "o"], [4, 3, "o"], [5, 0, "o"], [5, 1, "o"], [5, 2, "o"], [5, 3, "o"]]}]]}],
+    ["Pull the 2 parts apart. For each part, say how many rows and how many in each row.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [1, 0, "b"], [1, 1, "b"], [1, 2, "b"], [1, 3, "b"], [2, 0, "b"], [2, 1, "b"], [2, 2, "b"], [2, 3, "b"], [3, 0, "b"], [3, 1, "b"], [3, 2, "b"], [3, 3, "b"], [6, 0, "o"], [6, 1, "o"], [6, 2, "o"], [6, 3, "o"], [7, 0, "o"], [7, 1, "o"], [7, 2, "o"], [7, 3, "o"]]}]]}]
+   ],
+   "see": [
+    ["Look at the picture. The red line makes 2 parts: blue and orange.", {"k": "own"}],
+    ["Look at the blue part. It has 4 rows of 4 squares.", {"k": "own", "marks": [["path", "M70,46 h136 v136 h-136 Z", "r"], ["t", 138, 114, "4 rows of 4", "n", 28]]}],
+    ["Look at the orange part. It has 4 rows of 2 squares.", {"k": "own", "marks": [["path", "M206,46 h68 v136 h-68 Z", "r"], ["t", 240, 114, "4 rows of 2", "n", 20]]}],
+    ["So find the sentence that multiplies for each part, then adds. Circle it.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["4 × 4 + 4 × 2", "4 + 4 + 2", "4 × 6 + 4"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Draw a line to make 2 rectangles, A and B.",
+   "A: 3 × 5 = 15.",
+   "B: 2 × 2 = 4.",
+   "So A + B = 15 + 4 = 19. The area is 19 square units."
+  ],
+  "why": "Split the shape into rectangles. The 2 areas together make the whole area.",
+  "say": [
+   "A is 15 squares.",
+   "B is 4 squares.",
+   "Add the 2 areas."
+  ],
+  "answer": "A + B = 15 + 4 = 19. The area is 19 square units.",
+  "pic": {
+   "fp": "3fugqo",
+   "make": [
+    ["Build the shape with square tiles. Is it 1 rectangle?", {"k": "gk", "p": [["grid", 5, 5, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [4, 1, "b"], [0, 2, "b"], [1, 2, "b"], [2, 2, "b"], [3, 2, "b"], [4, 2, "b"], [0, 3, "b"], [1, 3, "b"], [0, 4, "b"], [1, 4, "b"]]}]]}],
+    ["Pull the tiles apart to make 2 rectangles.", {"k": "gk", "p": [["grid", 5, 6, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [4, 1, "b"], [0, 2, "b"], [1, 2, "b"], [2, 2, "b"], [3, 2, "b"], [4, 2, "b"], [0, 4, "o"], [1, 4, "o"], [0, 5, "o"], [1, 5, "o"]]}]]}],
+    ["Count the rows and the tiles in each row. Do this for each rectangle.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the shape. The numbers tell how many squares long each side is.", {"k": "own"}],
+    ["Draw a line to make 2 rectangles. Call them A and B.", {"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["t", 150, 94, "A", "n", 28], ["t", 102, 174, "B", "n", 28]]}],
+    ["Look at A. It has 3 rows of 5 squares.", {"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["fill", 70, 46, 160, 96, "b"], ["path", "M70,46 h160 v96 h-160 Z", "b"], ["t", 150, 94, "A: 3 rows of 5", "n", 28]]}],
+    ["Look at B. It has 2 rows of 2 squares.", {"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["fill", 70, 142, 64, 64, "o"], ["path", "M70,142 h64 v64 h-64 Z", "o"], ["t", 150, 94, "A", "n", 28], ["t", 102, 174, "B", "n", 28], ["t", 240, 182, "2 rows of 2", "n", 28]]}],
+    ["So multiply to find A and to find B. Then add the 2 areas.", [{"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["fill", 70, 46, 160, 96, "b"], ["fill", 70, 142, 64, 64, "o"], ["t", 150, 94, "A", "n", 28], ["t", 102, 174, "B", "n", 28]], "h": 260}, {"k": "eq", "rows": ["A + B = ?"]}]]
+   ]
+  },
+  "note": "Another split is right too: 5 × 2 = 10 and 3 × 3 = 9. The total is still 19.",
+  "fill": ["19"]
+ }
+}

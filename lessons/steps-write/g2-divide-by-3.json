@@ -1,0 +1,394 @@
+{
+ "warm-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "4 × 5 is 4 groups of 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "4 groups of 5.",
+   "Count in 5s.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: count in 3s: 3, 6, ?, 12, ?",
+  "steps": [
+   "Each number is 3 more.",
+   "6 + 3 = 9.",
+   "Check: 9 + 3 = 12. It fits.",
+   "12 + 3 = 15.",
+   "So the numbers are 3, 6, 9, 12, 15."
+  ],
+  "why": "Each jump adds 3: 6 to 9, and 12 to 15.",
+  "say": [
+   "Count in 3s.",
+   "Add 3 each time.",
+   "3, 6, 9, 12, 15."
+  ],
+  "answer": "The numbers are 3, 6, 9, 12, 15.",
+  "pic": {
+   "fp": "xbkmmx",
+   "see": [
+    ["Read the boxes: 3, 6, then 12. 2 boxes are empty.", {"k": "own"}],
+    ["Go from 3 to 6. It is 3 more. Each jump is 3 more.", [{"k": "own", "marks": [["path", "M48,-2 Q88.0,-42 128,-2", "g"], ["path", "M117.0,-11 L128,-2 L130.0,-15", "g"], ["t", 88.0, -35, "+3", "g", 20]], "crop": [-4, -50, 432.0, 116]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 21, "lab": "3 + 3 = 6"}]]}]],
+    ["So jump 3 more each time. Write the missing numbers. Check that 12 fits.", {"k": "own", "marks": [["path", "M48,-2 Q88.0,-42 128,-2", "g"], ["path", "M117.0,-11 L128,-2 L130.0,-15", "g"], ["t", 88.0, -35, "+3", "g", 20], ["path", "M132,-2 Q172.0,-42 212,-2", "g"], ["path", "M201.0,-11 L212,-2 L214.0,-15", "g"], ["t", 172.0, -35, "+3", "g", 20], ["path", "M216,-2 Q256.0,-42 296,-2", "g"], ["path", "M285.0,-11 L296,-2 L298.0,-15", "g"], ["t", 256.0, -35, "+3", "g", 20], ["path", "M300,-2 Q340.0,-42 380,-2", "g"], ["path", "M369.0,-11 L380,-2 L382.0,-15", "g"], ["t", 340.0, -35, "+3", "g", 20], ["t", 214, 32.0, "?", "r", 28], ["t", 382, 32.0, "?", "r", 28]], "crop": [-4, -50, 432.0, 116]}]
+   ]
+  },
+  "fill": ["9", "15"]
+ },
+ "warm-2": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "6 is 4 and 2.",
+   "Take 4: 14 − 4 = 10.",
+   "Take 2 more: 10 − 2 = 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "We took 4, then 2. That is 6 in all.",
+  "say": [
+   "6 is 4 and 2.",
+   "14 − 4 = 10.",
+   "10 − 2 = 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 30 = ?",
+  "steps": [
+   "30 is 3 tens.",
+   "Count on in tens from 46: 56, 66, 76.",
+   "So 46 + 30 = 76."
+  ],
+  "why": "4 tens and 3 tens make 7 tens. The 6 ones stay.",
+  "say": [
+   "Add 3 tens.",
+   "56, 66, 76.",
+   "46 + 30 = 76."
+  ],
+  "answer": "46 + 30 = 76."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 3 = ?",
+  "steps": [
+   "6 × 3 is 6 groups of 3.",
+   "Count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
+   "That is 6 jumps.",
+   "So 6 × 3 = 18."
+  ],
+  "why": "6 jumps of 3 land on 18.",
+  "say": [
+   "6 groups of 3.",
+   "Count in 3s 6 times.",
+   "6 × 3 = 18."
+  ],
+  "answer": "6 × 3 = 18."
+ },
+ "pre-1": {
+  "goal": "We decide: which of 14, 6, 10, 15 are multiples of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15.",
+   "14? We do not say it. No.",
+   "6? We say it. Yes.",
+   "10? We do not say it. No.",
+   "15? We say it. Yes.",
+   "So circle 6 and 15. 14 and 10 are not multiples of 3."
+  ],
+  "why": "6 and 15 are in the 3s count. 14 and 10 are not.",
+  "say": [
+   "Count in 3s.",
+   "3, 6, 9, 12, 15.",
+   "6 and 15 are multiples of 3."
+  ],
+  "answer": "6 and 15 are multiples of 3."
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 3 in 12.",
+  "steps": [
+   "Draw 12 dots. Ring each 3.",
+   "Count the rings.",
+   "So there are 4 groups of 3."
+  ],
+  "why": "Each ring holds 3. The rings are the groups.",
+  "say": [
+   "Each ring has 3.",
+   "Count the rings.",
+   "4 groups of 3."
+  ],
+  "answer": "There are 4 groups of 3."
+ },
+ "ido-0": {
+  "goal": "We find: 6 children make 3 equal teams. How many in each team?",
+  "steps": [
+   "6 children. 3 equal teams.",
+   "Deal 1 child to each team, round and round.",
+   "Stop when all 6 are dealt.",
+   "Count 1 team: 2.",
+   "So there are 2 children in each team. 6 ÷ 3 = 2."
+  ],
+  "why": "3 teams of 2 make 6. 3 × 2 = 6.",
+  "say": [
+   "Share 1 to each team.",
+   "2 in each team.",
+   "6 ÷ 3 = 2."
+  ],
+  "answer": "There are 2 children in each team."
+ },
+ "ido-1": {
+  "goal": "We find: 21 cakes, 3 on each plate. How many plates?",
+  "steps": [
+   "21 cakes. 3 cakes go on each plate.",
+   "Ring 3 cakes for each plate.",
+   "Count the rings: 7.",
+   "So there are 7 plates. 21 ÷ 3 = 7."
+  ],
+  "why": "7 plates of 3 make 21. 7 × 3 = 21.",
+  "say": [
+   "Ring 3 for each plate.",
+   "Count the rings.",
+   "21 ÷ 3 = 7."
+  ],
+  "answer": "There are 7 plates."
+ },
+ "wedo-0": {
+  "goal": "We find: 24 tarts, 3 fill a box. How many boxes?",
+  "steps": [
+   "24 tarts. 3 tarts fill a box.",
+   "Jump in 3s from 0: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count the jumps: 8.",
+   "So there are 8 boxes. 24 ÷ 3 = 8."
+  ],
+  "why": "8 jumps of 3 land on 24. 8 × 3 = 24.",
+  "say": [
+   "Each jump is 3.",
+   "Count the jumps.",
+   "8 jumps.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "There are 8 boxes."
+ },
+ "wedo-1": {
+  "goal": "We find: how many groups of 3 can be made from 18?",
+  "steps": [
+   "We have 18. Circle 3.",
+   "Circle 3 more until none are left.",
+   "Count the circles: 6.",
+   "So 6 groups of 3 can be made. 18 ÷ 3 = 6."
+  ],
+  "why": "6 groups of 3 make 18. 6 × 3 = 18.",
+  "say": [
+   "Circle groups of 3.",
+   "6 groups of 3.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "6 groups of 3 can be made."
+ },
+ "wedo-2": {
+  "goal": "We find: 30 is shared into 3 equal parts. How much is each part?",
+  "steps": [
+   "The whole bar is 30.",
+   "It has 3 equal parts.",
+   "30 is 3 tens. Put 1 ten in each part.",
+   "So each part is 10. 30 ÷ 3 = 10."
+  ],
+  "why": "3 parts of 10 make 30. 3 × 10 = 30.",
+  "say": [
+   "30 is 3 tens.",
+   "1 ten in each part.",
+   "Each part is 10.",
+   "30 ÷ 3 = 10."
+  ],
+  "answer": "Each part is 10."
+ },
+ "wedo-3": {
+  "goal": "We decide: true or false: 15 ÷ 3 = 5, 27 ÷ 3 = 8, 30 ÷ 3 = 10.",
+  "steps": [
+   "Check 15 ÷ 3. 5 × 3 = 15. True.",
+   "Check 27 ÷ 3. 8 × 3 = 24, not 27. False.",
+   "Check 30 ÷ 3. 10 × 3 = 30. True.",
+   "So 15 ÷ 3 = 5 is true. 27 ÷ 3 = 8 is false. 30 ÷ 3 = 10 is true."
+  ],
+  "why": "5 × 3 = 15 and 10 × 3 = 30. 9 × 3 = 27, so 27 ÷ 3 is 9, not 8.",
+  "say": [
+   "Check with 3 times facts.",
+   "True, false, true.",
+   "27 ÷ 3 = 9, not 8."
+  ],
+  "answer": "15 ÷ 3 = 5 is true, 27 ÷ 3 = 8 is false, and 30 ÷ 3 = 10 is true."
+ },
+ "youdo-0": {
+  "goal": "We find: share 15 pencils into 3 pots. How many in each pot?",
+  "steps": [
+   "15 pencils. 3 pots.",
+   "Draw 1 pencil in each pot, round and round.",
+   "Stop when you have drawn 15.",
+   "Count 1 pot: 5.",
+   "So there are 5 pencils in each pot. 15 ÷ 3 = 5."
+  ],
+  "why": "3 pots of 5 make 15. 3 × 5 = 15.",
+  "say": [
+   "Share 1 to each pot.",
+   "5 in each pot.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "There are 5 pencils in each pot."
+ },
+ "youdo-1": {
+  "goal": "We find: how many groups of 3?",
+  "steps": [
+   "Each ring has 3.",
+   "Count the rings: 1, 2, 3, 4.",
+   "So there are 4 groups. 12 ÷ 3 = 4."
+  ],
+  "why": "4 groups of 3 make 12. 4 × 3 = 12.",
+  "say": [
+   "Each ring is a group of 3.",
+   "There are 4 groups.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "There are 4 groups."
+ },
+ "youdo-2": {
+  "goal": "We find: 9 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 9: 3, 6, 9.",
+   "Count the jumps: 3.",
+   "So 9 ÷ 3 = 3."
+  ],
+  "why": "3 jumps of 3 land on 9. 3 × 3 = 9.",
+  "say": [
+   "Count in 3s to 9.",
+   "3, 6, 9.",
+   "9 ÷ 3 = 3."
+  ],
+  "answer": "9 ÷ 3 = 3."
+ },
+ "youdo-3": {
+  "goal": "We find: 27 cakes, a box holds 3. How many boxes?",
+  "steps": [
+   "27 cakes. A box holds 3 cakes.",
+   "Jump in 3s from 0: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "Count the jumps: 9.",
+   "So there are 9 boxes. 27 ÷ 3 = 9."
+  ],
+  "why": "9 jumps of 3 land on 27. 9 × 3 = 27.",
+  "say": [
+   "Each jump is 3.",
+   "9 jumps to 27.",
+   "27 ÷ 3 = 9."
+  ],
+  "answer": "There are 9 boxes."
+ },
+ "youdo-4": {
+  "goal": "We find: how many groups of 3 can be made from 24?",
+  "steps": [
+   "We make groups of 3 from 24.",
+   "Count up in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count the jumps: 8.",
+   "So 8 groups of 3 can be made. 24 ÷ 3 = 8."
+  ],
+  "why": "8 groups of 3 make 24. 8 × 3 = 24.",
+  "say": [
+   "Count in 3s to 24.",
+   "8 jumps.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "8 groups of 3 can be made."
+ },
+ "youdo-5": {
+  "goal": "We decide: what is 18 ÷ 3? Circle a, b, c or d.",
+  "steps": [
+   "Count up in 3s to 18: 3, 6, 9, 12, 15, 18.",
+   "a) 5? No. 5 × 3 = 15.",
+   "b) 6? Yes. 6 jumps land on 18.",
+   "c) 15? No. 15 groups of 3 is too many.",
+   "d) 21? No. 21 is more than 18.",
+   "So 18 ÷ 3 = 6. Circle b) 6."
+  ],
+  "why": "6 × 3 = 18, so 18 ÷ 3 = 6.",
+  "say": [
+   "Count in 3s to 18.",
+   "6 jumps.",
+   "18 ÷ 3 = 6.",
+   "Circle b."
+  ],
+  "answer": "18 ÷ 3 = 6, so the answer is b) 6."
+ },
+ "youdo-6": {
+  "goal": "We decide: Khadija says 15 ÷ 3 = 12. Is Khadija right?",
+  "steps": [
+   "15 ÷ 3 asks: how many groups of 3 in 15?",
+   "Count up in 3s to 15: 3, 6, 9, 12, 15.",
+   "That is 5 jumps. 15 ÷ 3 = 5.",
+   "Khadija took away 3: 15 − 3 = 12.",
+   "So No, Khadija is not right. 15 ÷ 3 = 5."
+  ],
+  "why": "15 in groups of 3 is 5 groups. Khadija took away 3 instead.",
+  "say": [
+   "Divide is groups of 3.",
+   "Not take away 3.",
+   "15 ÷ 3 = 5.",
+   "Khadija is not right."
+  ],
+  "answer": "No, Khadija is not right, because 15 ÷ 3 = 5."
+ },
+ "youdo-7": {
+  "goal": "We find: 15 boys and 12 girls make teams of 3. How many teams?",
+  "steps": [
+   "There are 15 boys and 12 girls. They make teams of 3.",
+   "First find all the children: 15 + 12 = 27.",
+   "Cut 27 into teams of 3: divide.",
+   "Jump in 3s to 27. Count the jumps.",
+   "So 27 ÷ 3 = 9. There are 9 teams."
+  ],
+  "why": "27 children in groups of 3 make 9 teams. 9 × 3 = 27.",
+  "say": [
+   "First find all the children.",
+   "15 + 12 = 27.",
+   "27 ÷ 3 = 9.",
+   "There are 9 teams."
+  ],
+  "answer": "There are 9 teams.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[15, "15 boys", "r"], [12, "12 girls", "b"]]]], {"top": "27"}]]}, {"k": "gk", "p": [["bar", [["", [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [18, "how many 3s?", "e"]]]], {"top": "27"}]]}, {"k": "gk", "p": [["nl", 0, 27, 3, {"m": {"27": "b"}, "l": 1, "j": [[0, 3, "+3", 1], [3, 6, "+3", 1], [6, 9, "+3", 1], [9, 12, "+3", 1], [12, 15, "+3", 1], [15, 18, "+3", 1], [18, 21, "+3", 1], [21, 24, "+3", 1], [24, 27, "+3", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 27, 3, {"m": {"27": "b"}, "l": 1, "j": [[0, 3, "1", 1], [3, 6, "2", 1], [6, 9, "3", 1], [9, 12, "4", 1], [12, 15, "5", 1], [15, 18, "6", 1], [18, 21, "7", 1], [21, 24, "8", 1], [24, 27, "9", 1]]}], ["eq", "27 ÷ 3 = [9]", 34]]}]
+ },
+ "exit-0": {
+  "goal": "We find: Ebtisam shares 21 balloons into 3 bags. How many in each bag?",
+  "steps": [
+   "21 balloons. 3 bags.",
+   "Deal 1 balloon to each bag, round and round.",
+   "Stop when all 21 are dealt.",
+   "Count 1 bag: 7.",
+   "So there are 7 balloons in each bag. 21 ÷ 3 = 7."
+  ],
+  "why": "3 bags of 7 make 21. 7 × 3 = 21.",
+  "say": [
+   "Share into 3 bags.",
+   "7 in each bag.",
+   "21 ÷ 3 = 7."
+  ],
+  "answer": "There are 7 balloons in each bag.",
+  "keep": [[{"k": "gk", "p": [["cu", [[21, "r"]], {"per": 11}]]}, {"k": "grp", "n": 3, "each": 0}], [{"k": "gk", "p": [["cu", [[18, "r"]], {"per": 11}]]}, {"k": "grp", "n": 3, "each": 1}], {"k": "grp", "n": 3, "each": 7}, {"k": "grp", "n": 3, "each": 7, "ring": [0]}, [{"k": "grp", "n": 3, "each": 7, "ring": [0]}, {"k": "eq", "rows": ["21 ÷ 3 = 7"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how many groups of 3 can be made from 30?",
+  "steps": [
+   "Count up in 3s to 30: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
+   "Each jump is 1 group of 3. Count the jumps.",
+   "So 10 groups of 3 can be made. 30 ÷ 3 = 10."
+  ],
+  "why": "10 groups of 3 make 30. 10 × 3 = 30.",
+  "say": [
+   "Count in 3s to 30.",
+   "10 jumps.",
+   "30 ÷ 3 = 10."
+  ],
+  "answer": "10 groups of 3 can be made.",
+  "keep": [{"k": "line", "lo": 0, "hi": 30, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"], [0, 3, "1", "b"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"], [0, 3, "1", "b"], [3, 6, "2", "b"], [6, 9, "3", "b"], [9, 12, "4", "b"], [12, 15, "5", "b"], [15, 18, "6", "b"], [18, 21, "7", "b"], [21, 24, "8", "b"], [24, 27, "9", "b"], [27, 30, "10", "b"]]}]
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "exit-0": {
+  "goal": "We find: a fourth of 16 when we share 16 into 4 equal groups.",
+  "steps": [
+   "Count out 16 counters.",
+   "Share them onto 4 plates, 1 at a time.",
+   "All 16 are shared. The groups are equal. Count 1 plate.",
+   "So a fourth (quarter) of 16 is 4."
+  ],
+  "why": "16 shared into 4 equal groups gives 4 in each, and 1 group is a fourth.",
+  "say": [
+   "I share into 4 equal groups.",
+   "4 in each group.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "A fourth of 16 is 4.",
+  "note": "Answer key is empty; answer taken from the guide.",
+  "keep": [{"k": "gk", "p": [["cu", [[16, "r"]], {"lab": "16 counters"}]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "lab": ["1", "1", "1", "1"]}], ["cu", [[12, "r"]], {"lab": "12 left to share"}]]}, {"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": ["?", "?", "?", "?"]}]]}, [{"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": ["4", "4", "4", "4"]}]]}, {"k": "gk", "p": [["eq", "1/4 of 16 = {b:4}", 44]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the number when a fourth of it is 3.",
+  "steps": [
+   "A fourth (quarter) is 1 of 4 equal parts. 1 part is 3.",
+   "All 4 parts are equal: 3, 3, 3, 3.",
+   "Count on: 3, 6, 9, 12.",
+   "So the number is 12."
+  ],
+  "why": "4 equal parts of 3 make 12, so 3 is a fourth of 12.",
+  "say": [
+   "1 part is 3.",
+   "All 4 parts are equal.",
+   "3, 6, 9, 12."
+  ],
+  "answer": "The number is 12."
+ },
+ "ido-0": {
+  "goal": "We find: a fourth of 20 when we share 20 counters into 4 equal groups.",
+  "steps": [
+   "Count the counters: 20 altogether.",
+   "Share them onto 4 plates, 1 at a time.",
+   "Count 1 plate: 5.",
+   "So 5 in each group. A fourth (quarter) of 20 is 5."
+  ],
+  "why": "20 shared into 4 equal groups gives 5 in each, and 1 group is a fourth.",
+  "say": [
+   "I share into 4 equal groups.",
+   "5 in each group.",
+   "A fourth of 20 is 5."
+  ],
+  "answer": "There are 20 altogether and 5 in each group, so a fourth of 20 is 5."
+ },
+ "ido-1": {
+  "goal": "We find: a fourth of 16, using the array.",
+  "steps": [
+   "Count the rows: 4. The rows are equal.",
+   "1 row is a fourth (quarter) of the array.",
+   "Count 1 row: 4.",
+   "So a fourth of 16 is 4."
+  ],
+  "why": "16 is in 4 equal rows of 4, and 1 row is a fourth.",
+  "say": [
+   "4 equal rows.",
+   "1 row is a fourth.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "A fourth of 16 is 4."
+ },
+ "pre-1": {
+  "goal": "We decide: is 1 fourth shaded?",
+  "steps": [
+   "Are the parts the same size? Yes.",
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "So yes, 1 fourth (quarter) is shaded."
+  ],
+  "why": "The shape has 4 equal parts and 1 is shaded, so 1 fourth is shaded.",
+  "say": [
+   "4 equal parts,",
+   "1 shaded,",
+   "is 1 fourth.",
+   "I circle yes."
+  ],
+  "answer": "Yes, 1 fourth is shaded."
+ },
+ "wedo-0": {
+  "goal": "We find: a fourth of 8.",
+  "steps": [
+   "Count the plates: 4.",
+   "8 is shared onto the 4 plates.",
+   "Count 1 plate: 2.",
+   "So a fourth (quarter) of 8 is 2."
+  ],
+  "why": "8 on 4 equal plates is 2 on each, and 1 plate is a fourth.",
+  "say": [
+   "4 equal groups.",
+   "1 plate is a fourth.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8 is 2."
+ },
+ "wedo-1": {
+  "goal": "We find: a fourth of 12 when we halve 12, then halve again.",
+  "steps": [
+   "Halve 12: half of 12 is 6.",
+   "Halve again: half of 6 is 3.",
+   "Half of a half is a fourth (quarter).",
+   "So a fourth of 12 is 3."
+  ],
+  "why": "Half of 12 is 6 and half of 6 is 3, so a fourth of 12 is 3.",
+  "say": [
+   "Half of a half is a fourth.",
+   "Half of 12 is 6.",
+   "Half of 6 is 3."
+  ],
+  "answer": "Half of 12 is 6, then half of 6 is 3, so a fourth of 12 is 3."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1/4 of 8 = 4 true or false?",
+  "steps": [
+   "Share 8 onto 4 plates, 1 at a time.",
+   "Count 1 plate: 2. A fourth (quarter) of 8 is 2.",
+   "2 is not 4. (4 is half of 8.)",
+   "So circle False."
+  ],
+  "why": "A fourth of 8 is 2; 4 is half of 8, not a fourth.",
+  "say": [
+   "4 is half of 8,",
+   "not a fourth.",
+   "A fourth of 8 is 2.",
+   "I circle False."
+  ],
+  "answer": "False: a fourth of 8 is 2, not 4.",
+  "pic": {
+   "fp": "yzbcku",
+   "make": [
+    ["Take 8 counters and 4 plates.", {"k": "grp", "n": 4, "each": 0, "left": 8}],
+    ["Put 1 counter on each plate.", {"k": "grp", "n": 4, "each": 1, "left": 4}],
+    ["Go on until all 8 are shared. Count 1 plate.", {"k": "grp", "n": 4, "each": 2}]
+   ],
+   "see": [
+    ["Count the 8 counters. Is a fourth of 8 the same as 4?", [{"k": "own"}, {"k": "eq", "rows": ["1/4 of 8 = 4"]}]],
+    ["Cut the 8 counters into 4 equal groups.", {"k": "own", "marks": [["line", 88, 4, 88, 52, "b"], ["line", 168, 4, 168, 52, "b"], ["line", 248, 4, 248, 52, "b"]]}],
+    ["Point to 1 group. This is a fourth. Count it.", {"k": "own", "marks": [["line", 88, 4, 88, 52, "b"], ["line", 168, 4, 168, 52, "b"], ["line", 248, 4, 248, 52, "b"], ["path", "M9 7H85V49H9Z", "o"]]}],
+    ["So is it 4? Circle True or False.", [{"k": "own", "marks": [["line", 88, 4, 88, 52, "b"], ["line", 168, 4, 168, 52, "b"], ["line", 248, 4, 248, 52, "b"], ["path", "M9 7H85V49H9Z", "o"]], "h": 100}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: a fourth of 20, and the number in each part.",
+  "steps": [
+   "The whole bar is 20, in 4 equal parts.",
+   "Try 4 in each part: 4, 8, 12, 16. Not 20.",
+   "Try 5 in each part: 5, 10, 15, 20. Yes.",
+   "Write 5 in each part.",
+   "So a fourth (quarter) of 20 is 5."
+  ],
+  "why": "4 equal parts of 5 make 20: 5, 10, 15, 20.",
+  "say": [
+   "4 equal parts make 20.",
+   "5, 10, 15, 20.",
+   "A fourth of 20 is 5."
+  ],
+  "answer": "A fourth of 20 is 5, with 5 in each part."
+ },
+ "youdo-0": {
+  "goal": "We find: a fourth of 4.",
+  "steps": [
+   "4 is shared onto 4 plates.",
+   "Look at the ringed plate. Count: 1.",
+   "So a fourth (quarter) of 4 is 1."
+  ],
+  "why": "4 on 4 equal plates is 1 on each, and 1 plate is a fourth.",
+  "say": [
+   "4 equal groups.",
+   "1 plate is a fourth.",
+   "A fourth of 4 is 1."
+  ],
+  "answer": "A fourth of 4 is 1."
+ },
+ "youdo-1": {
+  "goal": "We find: a fourth of 8.",
+  "steps": [
+   "The bar is 8, in 4 equal parts.",
+   "Count 1 part: 2.",
+   "Check: 2, 4, 6, 8.",
+   "So a fourth (quarter) of 8 is 2."
+  ],
+  "why": "The bar splits 8 into 4 equal parts of 2.",
+  "say": [
+   "The bar has 4 equal parts.",
+   "2 in each part.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8 is 2."
+ },
+ "youdo-2": {
+  "goal": "We find: a fourth of 12.",
+  "steps": [
+   "Count the rows: 4. The rows are equal.",
+   "Count the ringed row: 3.",
+   "So a fourth (quarter) of 12 is 3."
+  ],
+  "why": "12 is in 4 equal rows of 3, and 1 row is a fourth.",
+  "say": [
+   "4 equal rows.",
+   "1 row is a fourth.",
+   "A fourth of 12 is 3."
+  ],
+  "answer": "A fourth of 12 is 3."
+ },
+ "youdo-3": {
+  "goal": "We find: a fourth of 16, and the number in each part.",
+  "steps": [
+   "The whole bar is 16, in 4 equal parts.",
+   "Try 4 in each part: 4, 8, 12, 16. Yes.",
+   "Write 4 in each part.",
+   "So a fourth (quarter) of 16 is 4."
+  ],
+  "why": "4 equal parts of 4 make 16: 4, 8, 12, 16.",
+  "say": [
+   "4 equal parts make 16.",
+   "4, 8, 12, 16.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "A fourth of 16 is 4, with 4 in each part."
+ },
+ "youdo-4": {
+  "goal": "We find: half and a fourth of 8 and of 16 for the table.",
+  "steps": [
+   "For half, halve. For a fourth (quarter), halve again.",
+   "8: half of 8 is 4.",
+   "8: half of 4 is 2. A fourth of 8 is 2.",
+   "16: half of 16 is 8.",
+   "16: half of 8 is 4. A fourth of 16 is 4.",
+   "So 8: half 4, fourth 2. 16: half 8, fourth 4."
+  ],
+  "why": "A fourth is half of a half: 8 halves to 4, then 2, and 16 halves to 8, then 4.",
+  "say": [
+   "A fourth is half of a half.",
+   "A fourth of 8 is 2.",
+   "Half of 16 is 8.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "For 8, half is 4 and a fourth is 2; for 16, half is 8 and a fourth is 4.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Share 8 counters onto 2 plates. Half of 8 is 4.", {"k": "grp", "n": 2, "each": 4}],
+    ["Now share 8 onto 4 plates. Finish it. Count 1 plate.", {"k": "grp", "n": 4, "each": 1, "left": 4}],
+    ["Share 16 onto 2 plates. Finish it. Count 1 plate.", {"k": "grp", "n": 2, "each": 5, "left": 6}],
+    ["Share 16 onto 4 plates. Finish it. Count 1 plate.", {"k": "grp", "n": 4, "each": 2, "left": 8}]
+   ],
+   "see": [
+    ["Read row 8 of the table. Half of 8 is 4.", {"k": "own", "marks": [["ring", 4, 56, 256, 48]]}],
+    ["A fourth is half of a half. Cut each 4 in half.", [{"k": "own", "marks": [["ring", 264, 56, 136, 48]], "h": 150}, {"k": "bar", "rows": [{"lab": "Half", "parts": [[4, "4", "o"], [4, "4", "o"]]}, {"lab": "Fourth", "parts": [[2, "?", "g"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}]}]],
+    ["Now read row 16. Cut 16 into 2 equal parts.", [{"k": "own", "marks": [["ring", 144, 108, 116, 48]], "h": 150}, {"k": "bar", "rows": [{"lab": "16", "parts": [[16, "16", "y"]]}, {"lab": "Half", "parts": [[8, "?", "o"], [8, "", "w"]]}]}]],
+    ["Cut each half in half again.", [{"k": "own", "marks": [["ring", 264, 108, 136, 48]], "h": 150}, {"k": "bar", "rows": [{"lab": "16", "parts": [[16, "16", "y"]]}, {"lab": "Half", "parts": [[8, "?", "o"], [8, "", "w"]]}, {"lab": "Fourth", "parts": [[4, "?", "g"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}]}]],
+    ["So write the 3 missing numbers in the table.", {"k": "own", "marks": [["t", 332, 80, "?", "b", 30], ["t", 202, 132, "?", "b", 30], ["t", 332, 132, "?", "b", 30]]}]
+   ]
+  },
+  "fill": ["2", "8", "4"]
+ },
+ "youdo-5": {
+  "goal": "We find: how much of the shape is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "1 of 4 equal parts is one fourth (quarter).",
+   "So circle A, one fourth."
+  ],
+  "why": "The shape has 4 equal parts and 1 is shaded, so it is one fourth.",
+  "say": [
+   "4 equal parts,",
+   "1 shaded,",
+   "is one fourth.",
+   "I circle A."
+  ],
+  "answer": "A, one fourth, is shaded."
+ },
+ "youdo-6": {
+  "goal": "We find: the number when a fourth of it is 2.",
+  "steps": [
+   "A fourth (quarter) is 1 of 4 equal parts. 1 part is 2.",
+   "All 4 parts are equal: 2, 2, 2, 2.",
+   "Count on: 2, 4, 6, 8.",
+   "So the number is 8."
+  ],
+  "why": "4 equal parts of 2 make 8, so 2 is a fourth of 8.",
+  "say": [
+   "1 part is 2.",
+   "All 4 parts are equal.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The number is 8."
+ },
+ "youdo-7": {
+  "goal": "We decide: who is right about a fourth of 20, Ali or Mona?",
+  "steps": [
+   "A fourth (quarter) is 1 of 4 equal groups.",
+   "Try Ali's 4: 4 + 4 + 4 + 4 = 16. Not 20.",
+   "Try Mona's 5: 5 + 5 + 5 + 5 = 20. Yes.",
+   "So Ali is not right. Mona is right. Circle Mona."
+  ],
+  "why": "4 groups of 5 make 20, so a fourth of 20 is 5, not 4.",
+  "say": [
+   "4 groups of 5 make 20.",
+   "A fourth of 20 is 5.",
+   "Mona is right."
+  ],
+  "answer": "Mona is right: 5 + 5 + 5 + 5 = 20, so a fourth of 20 is 5.",
+  "pic": {
+   "fp": "17sn19n",
+   "make": [
+    ["Take 20 counters and 4 plates.", {"k": "grp", "n": 4, "each": 0, "left": 20}],
+    ["Try Ali's 4. Put 4 on each plate. Are some left?", {"k": "grp", "n": 4, "each": 4, "left": 4}],
+    ["Try Mona's 5. Put 5 on each plate. Are some left?", {"k": "grp", "n": 4, "each": 5}]
+   ],
+   "see": [
+    ["Read what Ali and Mona say. Count the 20 counters.", {"k": "own"}],
+    ["Try Ali: make 4 groups of 4. Are some left over?", {"k": "own", "marks": [["path", "M9.5 9H68.5V69H9.5Z", "b"], ["path", "M71.5 9H130.5V69H71.5Z", "b"], ["path", "M133.5 9H192.5V69H133.5Z", "b"], ["path", "M195.5 9H254.5V69H195.5Z", "b"]]}],
+    ["Try Mona: make 4 groups of 5. Are some left over?", {"k": "own", "marks": [["path", "M9.5 9.5H161.5V37.5H9.5Z", "g"], ["path", "M9.5 40.5H161.5V68.5H9.5Z", "g"], ["path", "M164.5 9.5H316.5V37.5H164.5Z", "g"], ["path", "M164.5 40.5H316.5V68.5H164.5Z", "g"]]}],
+    ["So add the 5s. Then circle who is right.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Ali", "Mona"], {}], ["eq", "5 + 5 + 5 + 5 = [?]", 34]]}]]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 7 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 7 is 3 and 4.",
+   "10 and 4 more is 14.",
+   "So 7 + 7 = 14."
+  ],
+  "why": "7 + 7 is a double. We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 is 3 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "7 + 7 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 50 − 30 = ?",
+  "steps": [
+   "50 is 5 tens. 30 is 3 tens.",
+   "Think 5 − 3 = 2.",
+   "2 tens is 20.",
+   "So 50 − 30 = 20."
+  ],
+  "why": "5 − 3 = 2, so 5 tens − 3 tens = 2 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "30 is 3 tens.",
+   "5 − 3 = 2.",
+   "50 − 30 = 20."
+  ],
+  "answer": "50 − 30 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Share 8 into 2 equal parts. 4 in each part.",
+   "So half of 8 is 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4."
+ },
+ "warm-1": {
+  "goal": "We find: 6 tens and 2 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count on 2 ones from 60.",
+   "So 6 tens is 60. 2 more ones: 62."
+  ],
+  "why": "6 tens is 60. 2 more ones make 62.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "6 tens and 2 ones is 62."
+  ],
+  "answer": "6 tens and 2 ones is 62."
+ },
+ "warm-2": {
+  "goal": "We find: 1 ten and 6 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 6 ones from 10.",
+   "So 1 ten is 10. 6 more ones: 16."
+  ],
+  "why": "1 ten is 10. 6 more ones make 16.",
+  "say": [
+   "1 ten is 10.",
+   "Then count on the ones.",
+   "1 ten and 6 ones is 16."
+  ],
+  "answer": "1 ten and 6 ones is 16."
+ },
+ "pre-2": {
+  "goal": "We find: how many on each plate when we share 8 onto 4.",
+  "steps": [
+   "Deal 8 counters onto 4 plates, 1 at a time.",
+   "Count the counters on 1 plate.",
+   "So there are 2 on each plate."
+  ],
+  "why": "Dealing 1 at a time keeps every plate the same.",
+  "say": [
+   "Deal 1 at a time.",
+   "Count 1 plate.",
+   "2 on each plate."
+  ],
+  "answer": "2 on each plate."
+ }
+}

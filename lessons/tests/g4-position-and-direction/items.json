@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W20",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "G4_Lines_of_symmetry",
      "title": "Lines of symmetry",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "4.G.A.3"
      ],
@@ -83,7 +83,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-position-and-direction/standard-pre.pdf",
      "key": "g4-position-and-direction/standard-pre-key.pdf",
      "pages": 2,
@@ -120,7 +120,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "sshape"
        },
@@ -162,7 +162,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "sshape"
        },
@@ -200,7 +200,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "sshape"
        },
@@ -212,7 +212,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-position-and-direction/standard-post.pdf",
      "key": "g4-position-and-direction/standard-post-key.pdf",
      "pages": 1,
@@ -253,7 +253,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "sshape"
        },
@@ -291,7 +291,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 3",
         "helper": "symgrid"
        },
@@ -329,7 +329,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 4",
         "helper": "sshape"
        },
@@ -425,10 +425,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "a triangle: 3; 3",
+    "answer": "3; 3",
     "accept": [
-     "a triangle: 3; 3",
-     "a triangle: 3, 3"
+     "3; 3",
+     "3, 3"
     ],
     "paper_answer": "a triangle: 3 sides and 3 vertices",
     "answer_full": "a triangle: 3 sides and 3 vertices",
@@ -467,9 +467,14 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "hexagon, 6",
+    "answer": "hexagon; 6",
     "accept": [
-     "hexagon, 6"
+     "hexagon; 6",
+     "Hexagon; 6",
+     "hexagon; six",
+     "hexagon, 6",
+     "Hexagon, 6",
+     "hexagon, six"
     ],
     "paper_answer": "hexagon, 6",
     "answer_full": "hexagon, 6",

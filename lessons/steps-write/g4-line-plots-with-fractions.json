@@ -1,0 +1,647 @@
+{
+ "warm-3": {
+  "goal": "We find: 1/5 of 35.",
+  "steps": [
+   "Draw a bar for 35 in 5 equal parts.",
+   "1/5 is 1 part. Find 35 ÷ 5 = 7.",
+   "So 1/5 of 35 is 7."
+  ],
+  "why": "5 equal parts of 7 make 35.",
+  "say": [
+   "1/5 is 1 part.",
+   "35 ÷ 5 = 7.",
+   "1/5 of 35 is 7."
+  ],
+  "answer": "1/5 of 35 is 7."
+ },
+ "warm-1": {
+  "goal": "We find: 3/10 as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 3/10 = 0.3."
+  ],
+  "why": "3 tenths is 3 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "3/10 is 0.3."
+  ],
+  "answer": "3/10 = 0.3."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 402 − 156 = .",
+  "steps": [
+   "Write 402 over 156, ones under ones.",
+   "Ones: 2 is less than 6, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 3 hundreds, 9 tens, 12 ones. 12 − 6 = 6.",
+   "Tens: 9 − 5 = 4. Hundreds: 3 − 1 = 2.",
+   "So 402 − 156 = 246."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "402 − 156 = 246."
+  ],
+  "answer": "402 − 156 = 246."
+ },
+ "pre-0": {
+  "goal": "We find: 3/8 + 2/8.",
+  "steps": [
+   "Shade 3 eighths and then 2 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 2 = 5: 3/8 + 2/8 = 5/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "5/8"
+ },
+ "pre-2": {
+  "goal": "We find: 7/8 − 3/8.",
+  "steps": [
+   "Shade 7 eighths on a bar of 8 equal parts. Cross out 3 eighths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 8.",
+   "So 7 − 3 = 4: 7/8 − 3/8 = 4/8."
+  ],
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I subtract the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "4/8"
+ },
+ "pre-1": {
+  "goal": "We find: how many X marks are above 2/4.",
+  "steps": [
+   "Find 2/4 on the number line.",
+   "Touch each X above 2/4 and count.",
+   "So there are 3 X marks above 2/4."
+  ],
+  "why": "We count only the Xs in the stack above that number.",
+  "say": [
+   "Find 2/4 on the line.",
+   "Count the Xs above 2/4.",
+   "There are 3 X marks."
+  ],
+  "answer": "There are 3 X marks above 2/4."
+ },
+ "wedo-2": {
+  "goal": "We find: how many leaves are longer than 4/8 inch.",
+  "steps": [
+   "Each X is 1 leaf.",
+   "Longer than 4/8 inch means the numbers to the right of 4/8: 5/8, 6/8 and 7/8.",
+   "Count the Xs above each one.",
+   "So 1 + 2 + 1 = 4. 4 leaves are longer than 4/8 inch."
+  ],
+  "why": "Longer than 4/8 means every number to the right of 4/8, so we add those stacks.",
+  "say": [
+   "Longer than 4/8 is right of 4/8.",
+   "1 + 2 + 1 = 4.",
+   "4 leaves are longer."
+  ],
+  "answer": "4 leaves are longer than 4/8 inch."
+ },
+ "youdo-0": {
+  "goal": "We find: how many shells are 5/8 inch long.",
+  "steps": [
+   "Each X is 1 shell.",
+   "Find 5/8 on the number line.",
+   "Touch each X above 5/8 and count.",
+   "So there are 3 Xs above 5/8. 3 shells are 5/8 inch long."
+  ],
+  "why": "Each X is 1 shell, so the Xs above 5/8 show how many are 5/8 inch long.",
+  "say": [
+   "Each X is 1 shell.",
+   "Count the Xs above 5/8.",
+   "3 shells are 5/8 inch long."
+  ],
+  "answer": "3 shells are 5/8 inch long."
+ },
+ "ido-0": {
+  "goal": "We find: where to draw the X for each bug.",
+  "steps": [
+   "1/8 comes 1 time: 1 X.",
+   "3/8 comes 3 times: 3 X marks, one on top of the other.",
+   "5/8 comes 1 time: 1 X. 7/8 comes 1 time: 1 X.",
+   "So the plot has 1 X at 1/8, 3 at 3/8, 1 at 5/8 and 1 at 7/8."
+  ],
+  "why": "Each X is 1 bug. The same length goes in the same place, one X on top of the other.",
+  "say": [
+   "Read a length.",
+   "Find it on the scale.",
+   "Draw one X."
+  ],
+  "answer": "1/8: 1 X. 3/8: 3 X marks. 5/8: 1 X. 7/8: 1 X.",
+  "pic": {
+   "fp": "1img1iv",
+   "make": [
+    ["Put a paper line on the table, 0 to 1. Look at the marks: it is cut into 8 equal parts.", {"k": "own", "marks": [], "crop": [630, 40, 600, 249]}],
+    ["Read the first number, 1/8. Put 1 cube above 1/8. Cross the number off.", [{"k": "own", "marks": [["x", 203.2, 46, 52, 70]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["fill", 719, 132, 32, 32, "o"], ["path", "M719,132 h32 v32 h-32 Z", "o"]], "crop": [630, 40, 600, 249]}]],
+    ["Next is 3/8, then 3/8 again. Put the second cube on top of the first one.", [{"k": "own", "marks": [["x", 203.2, 46, 52, 70], ["x", 273.8, 46, 52, 70], ["x", 344.2, 46, 52, 70]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["fill", 719, 132, 32, 32, "o"], ["path", "M719,132 h32 v32 h-32 Z", "o"], ["fill", 849, 132, 32, 32, "o"], ["path", "M849,132 h32 v32 h-32 Z", "o"], ["fill", 849, 98, 32, 32, "o"], ["path", "M849,98 h32 v32 h-32 Z", "o"]], "crop": [630, 40, 600, 249]}]],
+    ["Do the same with the numbers that are left. Count the cubes: 1 cube for each bug.", [{"k": "own", "marks": [["x", 203.2, 46, 52, 70], ["x", 273.8, 46, 52, 70], ["x", 344.2, 46, 52, 70], ["ring", 199.2, 125, 60, 82]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["fill", 719, 132, 32, 32, "o"], ["path", "M719,132 h32 v32 h-32 Z", "o"], ["fill", 849, 132, 32, 32, "o"], ["path", "M849,132 h32 v32 h-32 Z", "o"], ["fill", 849, 98, 32, 32, "o"], ["path", "M849,98 h32 v32 h-32 Z", "o"], ["ring", 971, 178, 48, 76]], "crop": [630, 40, 600, 249]}]]
+   ],
+   "see": [
+    ["Look at the data. There are 6 numbers. Look at the scale on the line plot.", [{"k": "own", "marks": [], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [], "crop": [630, 40, 600, 249]}]],
+    ["Read the first number, 1/8. Find it on the scale. Draw an X above it.", [{"k": "own", "marks": [["ring", 199.2, 40, 60, 82]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["t", 735, 143, "X", "b", 34], ["ring", 711, 178, 48, 76]], "crop": [630, 40, 600, 249]}]],
+    ["Next is 3/8, then 3/8 again. Draw the second X on top of the first X.", [{"k": "own", "marks": [["x", 203.2, 46, 52, 70], ["x", 273.8, 46, 52, 70], ["ring", 340.2, 40, 60, 82]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["t", 735, 143, "X", "b", 34], ["t", 865, 143, "X", "b", 34], ["t", 865, 105, "X", "b", 34], ["ring", 841, 178, 48, 76]], "crop": [630, 40, 600, 249]}]],
+    ["So draw an X for each number that is left. Check: 6 numbers, 6 X marks.", [{"k": "own", "marks": [["x", 203.2, 46, 52, 70], ["x", 273.8, 46, 52, 70], ["x", 344.2, 46, 52, 70]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["t", 735, 143, "X", "b", 34], ["t", 865, 143, "X", "b", 34], ["t", 865, 105, "X", "b", 34]], "crop": [630, 40, 600, 249]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["x", 203.2, 46, 52, 70]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["t", 735, 143, "X", "b", 34], ["ring", 711, 178, 48, 76]], "crop": [630, 40, 600, 249]}],
+    [{"k": "own", "marks": [["x", 203.2, 46, 52, 70], ["x", 273.8, 46, 52, 70], ["x", 344.2, 46, 52, 70], ["x", 273.8, 131, 52, 70]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["t", 735, 143, "X", "b", 34], ["t", 865, 143, "X", "b", 34], ["t", 865, 105, "X", "b", 34], ["t", 865, 67, "X", "b", 34], ["ring", 841, 178, 48, 76]], "crop": [630, 40, 600, 249]}],
+    [{"k": "own", "marks": [["x", 203.2, 46, 52, 70], ["x", 273.8, 46, 52, 70], ["x", 344.2, 46, 52, 70], ["x", 203.2, 131, 52, 70], ["x", 273.8, 131, 52, 70], ["x", 344.2, 131, 52, 70]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["t", 735, 143, "X", "b", 34], ["t", 865, 143, "X", "b", 34], ["t", 865, 105, "X", "b", 34], ["t", 865, 67, "X", "b", 34], ["t", 995, 143, "X", "b", 34], ["t", 1125, 143, "X", "b", 34], ["ring", 971, 178, 48, 76], ["ring", 1101, 178, 48, 76]], "crop": [630, 40, 600, 249]}],
+    [{"k": "own", "marks": [["x", 203.2, 46, 52, 70], ["x", 273.8, 46, 52, 70], ["x", 344.2, 46, 52, 70], ["x", 203.2, 131, 52, 70], ["x", 273.8, 131, 52, 70], ["x", 344.2, 131, 52, 70]], "crop": [180, 8, 240, 210], "h": 150}, {"k": "own", "marks": [["t", 735, 143, "X", "b", 34], ["t", 865, 143, "X", "b", 34], ["t", 865, 105, "X", "b", 34], ["t", 865, 67, "X", "b", 34], ["t", 995, 143, "X", "b", 34], ["t", 1125, 143, "X", "b", 34]], "crop": [630, 40, 600, 249]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: where to draw the X for each bottle.",
+  "steps": [
+   "1/4 comes 1 time: 1 X.",
+   "2/4 comes 2 times: 2 X marks, one on top of the other.",
+   "3/4, 1 and 1 1/4 come 1 time each: 1 X each.",
+   "So the plot has 2 X marks at 2/4 and 1 X at 1/4, 3/4, 1 and 1 1/4."
+  ],
+  "why": "Each X is 1 bottle. The same amount goes in the same place, one X on top of the other.",
+  "say": [
+   "Read an amount.",
+   "Find it on the scale.",
+   "Draw one X."
+  ],
+  "answer": "1/4: 1 X. 2/4: 2 X marks. 3/4: 1 X. 1: 1 X. 1 1/4: 1 X.",
+  "pic": {
+   "fp": "1img1iv",
+   "make": [
+    ["Put a paper line on the table, 0 to 2. Look at the marks: each 1 is cut into 4 equal parts.", {"k": "own", "marks": [], "crop": [810, 0, 780, 251]}],
+    ["Read the first number, 1/4. Put 1 cube above 1/4. Cross the number off.", [{"k": "own", "marks": [["x", 313.5, 46, 52, 70]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["fill", 921.5, 94, 32, 32, "o"], ["path", "M921.5,94 h32 v32 h-32 Z", "o"]], "crop": [810, 0, 780, 251]}]],
+    ["Next is 2/4, then 2/4 again. Put the second cube on top of the first one.", [{"k": "own", "marks": [["x", 313.5, 46, 52, 70], ["x", 415, 46, 52, 70], ["x", 313.5, 131, 52, 70]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["fill", 921.5, 94, 32, 32, "o"], ["path", "M921.5,94 h32 v32 h-32 Z", "o"], ["fill", 1009.0, 94, 32, 32, "o"], ["path", "M1009.0,94 h32 v32 h-32 Z", "o"], ["fill", 1009.0, 60, 32, 32, "o"], ["path", "M1009.0,60 h32 v32 h-32 Z", "o"]], "crop": [810, 0, 780, 251]}]],
+    ["Do the same with the numbers that are left. Count the cubes: 1 cube for each bottle.", [{"k": "own", "marks": [["x", 313.5, 46, 52, 70], ["x", 415, 46, 52, 70], ["x", 313.5, 131, 52, 70], ["ring", 411, 125, 60, 82]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["fill", 921.5, 94, 32, 32, "o"], ["path", "M921.5,94 h32 v32 h-32 Z", "o"], ["fill", 1009.0, 94, 32, 32, "o"], ["path", "M1009.0,94 h32 v32 h-32 Z", "o"], ["fill", 1009.0, 60, 32, 32, "o"], ["path", "M1009.0,60 h32 v32 h-32 Z", "o"], ["ring", 1088.5, 140, 48, 76]], "crop": [810, 0, 780, 251]}]]
+   ],
+   "see": [
+    ["Look at the data. There are 6 numbers. Look at the scale on the line plot.", [{"k": "own", "marks": [], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [], "crop": [810, 0, 780, 251]}]],
+    ["Read the first number, 1/4. Find it on the scale. Draw an X above it.", [{"k": "own", "marks": [["ring", 309.5, 40, 60, 82]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["t", 937.5, 105, "X", "b", 34], ["ring", 913.5, 140, 48, 76]], "crop": [810, 0, 780, 251]}]],
+    ["Next is 2/4, then 2/4 again. Draw the second X on top of the first X.", [{"k": "own", "marks": [["x", 313.5, 46, 52, 70], ["x", 415, 46, 52, 70], ["ring", 309.5, 125, 60, 82]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["t", 937.5, 105, "X", "b", 34], ["t", 1025.0, 105, "X", "b", 34], ["t", 1025.0, 67, "X", "b", 34], ["ring", 1001.0, 140, 48, 76]], "crop": [810, 0, 780, 251]}]],
+    ["So draw an X for each number that is left. Check: 6 numbers, 6 X marks.", [{"k": "own", "marks": [["x", 313.5, 46, 52, 70], ["x", 415, 46, 52, 70], ["x", 313.5, 131, 52, 70]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["t", 937.5, 105, "X", "b", 34], ["t", 1025.0, 105, "X", "b", 34], ["t", 1025.0, 67, "X", "b", 34]], "crop": [810, 0, 780, 251]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["x", 313.5, 46, 52, 70]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["t", 937.5, 105, "X", "b", 34], ["ring", 913.5, 140, 48, 76]], "crop": [810, 0, 780, 251]}],
+    [{"k": "own", "marks": [["x", 313.5, 46, 52, 70], ["x", 415, 46, 52, 70], ["x", 313.5, 131, 52, 70]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["t", 937.5, 105, "X", "b", 34], ["t", 1025, 105, "X", "b", 34], ["t", 1025, 67, "X", "b", 34], ["ring", 1001, 140, 48, 76]], "crop": [810, 0, 780, 251]}],
+    [{"k": "own", "marks": [["x", 313.5, 46, 52, 70], ["x", 415, 46, 52, 70], ["x", 313.5, 131, 52, 70], ["x", 415, 131, 52, 70], ["x", 313.5, 216, 52, 70], ["x", 407, 216, 68, 70]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["t", 937.5, 105, "X", "b", 34], ["t", 1025, 105, "X", "b", 34], ["t", 1025, 67, "X", "b", 34], ["t", 1112.5, 105, "X", "b", 34], ["t", 1200, 105, "X", "b", 34], ["t", 1287.5, 105, "X", "b", 34], ["ring", 1088.5, 140, 48, 76], ["ring", 1176, 140, 48, 76], ["ring", 1247.5, 140, 76, 76]], "crop": [810, 0, 780, 251]}],
+    [{"k": "own", "marks": [["x", 313.5, 46, 52, 70], ["x", 415, 46, 52, 70], ["x", 313.5, 131, 52, 70], ["x", 415, 131, 52, 70], ["x", 313.5, 216, 52, 70], ["x", 407, 216, 68, 70]], "crop": [275, 8, 232, 293], "h": 150}, {"k": "own", "marks": [["t", 937.5, 105, "X", "b", 34], ["t", 1025, 105, "X", "b", 34], ["t", 1025, 67, "X", "b", 34], ["t", 1112.5, 105, "X", "b", 34], ["t", 1200, 105, "X", "b", 34], ["t", 1287.5, 105, "X", "b", 34]], "crop": [810, 0, 780, 251]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: where to draw the X for each seed.",
+  "steps": [
+   "2/8 comes 1 time: 1 X.",
+   "4/8 comes 3 times: 3 X marks, one on top of the other.",
+   "5/8 comes 1 time: 1 X. 7/8 comes 1 time: 1 X.",
+   "So the plot has 1 X at 2/8, 3 at 4/8, 1 at 5/8 and 1 at 7/8."
+  ],
+  "why": "Each X is 1 seed. The same length goes in the same place, one X on top of the other.",
+  "say": [
+   "Read a length.",
+   "Find it on the scale.",
+   "Draw one X."
+  ],
+  "answer": "2/8: 1 X. 4/8: 3 X marks. 5/8: 1 X. 7/8: 1 X.",
+  "pic": {
+   "fp": "1img1iv",
+   "make": [
+    ["Put a paper line on the table, 0 to 1. Look at the marks: it is cut into 8 equal parts.", {"k": "own", "marks": [], "crop": [630, 40, 600, 249]}],
+    ["Read the first number, 2/8. Put 1 cube above 2/8. Cross the number off.", [{"k": "own", "marks": [["x", 203.8, 46, 52, 70]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["fill", 784, 132, 32, 32, "o"], ["path", "M784,132 h32 v32 h-32 Z", "o"]], "crop": [630, 40, 600, 249]}]],
+    ["Next is 4/8, then 4/8 again. Put the second cube on top of the first one.", [{"k": "own", "marks": [["x", 203.8, 46, 52, 70], ["x", 274.2, 46, 52, 70], ["x", 344.8, 46, 52, 70]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["fill", 784, 132, 32, 32, "o"], ["path", "M784,132 h32 v32 h-32 Z", "o"], ["fill", 914, 132, 32, 32, "o"], ["path", "M914,132 h32 v32 h-32 Z", "o"], ["fill", 914, 98, 32, 32, "o"], ["path", "M914,98 h32 v32 h-32 Z", "o"]], "crop": [630, 40, 600, 249]}]],
+    ["Do the same with the numbers that are left. Count the cubes: 1 cube for each seed.", [{"k": "own", "marks": [["x", 203.8, 46, 52, 70], ["x", 274.2, 46, 52, 70], ["x", 344.8, 46, 52, 70], ["ring", 199.8, 125, 60, 82]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["fill", 784, 132, 32, 32, "o"], ["path", "M784,132 h32 v32 h-32 Z", "o"], ["fill", 914, 132, 32, 32, "o"], ["path", "M914,132 h32 v32 h-32 Z", "o"], ["fill", 914, 98, 32, 32, "o"], ["path", "M914,98 h32 v32 h-32 Z", "o"], ["ring", 971, 178, 48, 76]], "crop": [630, 40, 600, 249]}]]
+   ],
+   "see": [
+    ["Look at the data. There are 6 numbers. Look at the scale on the line plot.", [{"k": "own", "marks": [], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [], "crop": [630, 40, 600, 249]}]],
+    ["Read the first number, 2/8. Find it on the scale. Draw an X above it.", [{"k": "own", "marks": [["ring", 199.8, 40, 60, 82]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["t", 800, 143, "X", "b", 34], ["ring", 776, 178, 48, 76]], "crop": [630, 40, 600, 249]}]],
+    ["Next is 4/8, then 4/8 again. Draw the second X on top of the first X.", [{"k": "own", "marks": [["x", 203.8, 46, 52, 70], ["x", 274.2, 46, 52, 70], ["ring", 340.8, 40, 60, 82]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["t", 800, 143, "X", "b", 34], ["t", 930, 143, "X", "b", 34], ["t", 930, 105, "X", "b", 34], ["ring", 906, 178, 48, 76]], "crop": [630, 40, 600, 249]}]],
+    ["So draw an X for each number that is left. Check: 6 numbers, 6 X marks.", [{"k": "own", "marks": [["x", 203.8, 46, 52, 70], ["x", 274.2, 46, 52, 70], ["x", 344.8, 46, 52, 70]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["t", 800, 143, "X", "b", 34], ["t", 930, 143, "X", "b", 34], ["t", 930, 105, "X", "b", 34]], "crop": [630, 40, 600, 249]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["x", 203.8, 46, 52, 70]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["t", 800, 143, "X", "b", 34], ["ring", 776, 178, 48, 76]], "crop": [630, 40, 600, 249]}],
+    [{"k": "own", "marks": [["x", 203.8, 46, 52, 70], ["x", 274.2, 46, 52, 70], ["x", 344.8, 46, 52, 70], ["x", 344.8, 131, 52, 70]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["t", 800, 143, "X", "b", 34], ["t", 930, 143, "X", "b", 34], ["t", 930, 105, "X", "b", 34], ["t", 930, 67, "X", "b", 34], ["ring", 906, 178, 48, 76]], "crop": [630, 40, 600, 249]}],
+    [{"k": "own", "marks": [["x", 203.8, 46, 52, 70], ["x", 274.2, 46, 52, 70], ["x", 344.8, 46, 52, 70], ["x", 203.8, 131, 52, 70], ["x", 274.2, 131, 52, 70], ["x", 344.8, 131, 52, 70]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["t", 800, 143, "X", "b", 34], ["t", 930, 143, "X", "b", 34], ["t", 930, 105, "X", "b", 34], ["t", 930, 67, "X", "b", 34], ["t", 995, 143, "X", "b", 34], ["t", 1125, 143, "X", "b", 34], ["ring", 971, 178, 48, 76], ["ring", 1101, 178, 48, 76]], "crop": [630, 40, 600, 249]}],
+    [{"k": "own", "marks": [["x", 203.8, 46, 52, 70], ["x", 274.2, 46, 52, 70], ["x", 344.8, 46, 52, 70], ["x", 203.8, 131, 52, 70], ["x", 274.2, 131, 52, 70], ["x", 344.8, 131, 52, 70]], "crop": [176, 8, 248, 210], "h": 150}, {"k": "own", "marks": [["t", 800, 143, "X", "b", 34], ["t", 930, 143, "X", "b", 34], ["t", 930, 105, "X", "b", 34], ["t", 930, 67, "X", "b", 34], ["t", 995, 143, "X", "b", 34], ["t", 1125, 143, "X", "b", 34]], "crop": [630, 40, 600, 249]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: where to draw the X for each jug.",
+  "steps": [
+   "1/2 comes 1 time: 1 X.",
+   "1 comes 3 times: 3 X marks, one on top of the other.",
+   "1 1/2 comes 1 time: 1 X. 2 comes 1 time: 1 X.",
+   "So the plot has 1 X at 1/2, 3 at 1, 1 at 1 1/2 and 1 at 2."
+  ],
+  "why": "Each X is 1 jug. The same amount goes in the same place, one X on top of the other.",
+  "say": [
+   "Read an amount.",
+   "Find it on the scale.",
+   "Draw one X."
+  ],
+  "answer": "1/2: 1 X. 1: 3 X marks. 1 1/2: 1 X. 2: 1 X.",
+  "pic": {
+   "fp": "1img1iv",
+   "make": [
+    ["Put a paper line on the table, 0 to 2. Look at the marks: each 1 is cut into halves.", {"k": "own", "marks": [], "crop": [510, 40, 480, 249]}],
+    ["Read the first number, 1/2. Put 1 cube above 1/2. Cross the number off.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["fill", 634, 132, 32, 32, "o"], ["path", "M634,132 h32 v32 h-32 Z", "o"]], "crop": [510, 40, 480, 249]}]],
+    ["Next is 1, then 1 again. Put the second cube on top of the first one.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["fill", 634, 132, 32, 32, "o"], ["path", "M634,132 h32 v32 h-32 Z", "o"], ["fill", 734, 132, 32, 32, "o"], ["path", "M734,132 h32 v32 h-32 Z", "o"], ["fill", 734, 98, 32, 32, "o"], ["path", "M734,98 h32 v32 h-32 Z", "o"]], "crop": [510, 40, 480, 249]}]],
+    ["Do the same with the numbers that are left. Count the cubes: 1 cube for each jug.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70], ["ring", 86.30000000000001, 125, 90, 82]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["fill", 634, 132, 32, 32, "o"], ["path", "M634,132 h32 v32 h-32 Z", "o"], ["fill", 734, 132, 32, 32, "o"], ["path", "M734,132 h32 v32 h-32 Z", "o"], ["fill", 734, 98, 32, 32, "o"], ["path", "M734,98 h32 v32 h-32 Z", "o"], ["ring", 807, 178, 84, 76]], "crop": [510, 40, 480, 249]}]]
+   ],
+   "see": [
+    ["Look at the data. There are 6 numbers. Look at the scale on the line plot.", [{"k": "own", "marks": [], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [], "crop": [510, 40, 480, 249]}]],
+    ["Read the first number, 1/2. Find it on the scale. Draw an X above it.", [{"k": "own", "marks": [["ring", 108.30000000000001, 40, 60, 82]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["t", 650, 143, "X", "b", 34], ["ring", 626, 178, 48, 76]], "crop": [510, 40, 480, 249]}]],
+    ["Next is 1, then 1 again. Draw the second X on top of the first X.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["ring", 311.4, 40, 60, 82]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["t", 650, 143, "X", "b", 34], ["t", 750, 143, "X", "b", 34], ["t", 750, 105, "X", "b", 34], ["ring", 726, 178, 48, 76]], "crop": [510, 40, 480, 249]}]],
+    ["So draw an X for each number that is left. Check: 6 numbers, 6 X marks.", [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["t", 650, 143, "X", "b", 34], ["t", 750, 143, "X", "b", 34], ["t", 750, 105, "X", "b", 34]], "crop": [510, 40, 480, 249]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["t", 650, 143, "X", "b", 34], ["ring", 626, 178, 48, 76]], "crop": [510, 40, 480, 249]}],
+    [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70], ["x", 315.4, 131, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["t", 650, 143, "X", "b", 34], ["t", 750, 143, "X", "b", 34], ["t", 750, 105, "X", "b", 34], ["t", 750, 67, "X", "b", 34], ["ring", 726, 178, 48, 76]], "crop": [510, 40, 480, 249]}],
+    [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70], ["x", 104.30000000000001, 131, 68, 70], ["x", 213.9, 131, 52, 70], ["x", 315.4, 131, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["t", 650, 143, "X", "b", 34], ["t", 750, 143, "X", "b", 34], ["t", 750, 105, "X", "b", 34], ["t", 750, 67, "X", "b", 34], ["t", 850, 143, "X", "b", 34], ["t", 950, 143, "X", "b", 34], ["ring", 810, 178, 76, 76], ["ring", 926, 178, 48, 76]], "crop": [510, 40, 480, 249]}],
+    [{"k": "own", "marks": [["x", 112.30000000000001, 46, 52, 70], ["x", 213.9, 46, 52, 70], ["x", 315.4, 46, 52, 70], ["x", 104.30000000000001, 131, 68, 70], ["x", 213.9, 131, 52, 70], ["x", 315.4, 131, 52, 70]], "crop": [70, 8, 340, 210], "h": 150}, {"k": "own", "marks": [["t", 650, 143, "X", "b", 34], ["t", 750, 143, "X", "b", 34], ["t", 750, 105, "X", "b", 34], ["t", 750, 67, "X", "b", 34], ["t", 850, 143, "X", "b", 34], ["t", 950, 143, "X", "b", 34]], "crop": [510, 40, 480, 249]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the difference between the longest and the shortest leaf.",
+  "steps": [
+   "Longest leaf: 7/8 inch.",
+   "Shortest leaf: 2/8 inch.",
+   "Both are eighths. Subtract the top numbers: 7 − 2.",
+   "So 7/8 − 2/8 = 5/8. The difference is 5/8 inch."
+  ],
+  "why": "Difference means how much longer. Subtract the shortest from the longest.",
+  "say": [
+   "Longest is 7 eighths.",
+   "Shortest is 2 eighths.",
+   "Subtract."
+  ],
+  "answer": "7/8 − 2/8 = 5/8. The difference is 5/8 inch.",
+  "pic": {
+   "fp": "spmw68",
+   "make": [
+    ["Cut a paper strip for the longest leaf, 7/8 inch.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}]}],
+    ["Cut a strip for the shortest leaf, 2/8 inch. Put it under the long one, left ends together.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest", "parts": [[2, "2/8", "g"]]}]}],
+    ["Look at the gap. How long is the piece that fills it?", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest", "parts": [[2, "2/8", "g"], [5, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 leaf. X marks on the right are longer.", {"k": "own", "marks": [], "crop": [0, 0, 560, 213]}],
+    ["Find the longest: the X farthest right. Look down and read it: 7/8.", {"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 436, 102, 48, 76]], "crop": [0, 0, 560, 213]}],
+    ["Find the shortest: the X farthest left. Look down and read it: 2/8.", {"k": "own", "marks": [["ring", 139, 42, 42, 48], ["ring", 136, 102, 48, 76]], "crop": [0, 0, 560, 213]}],
+    ["Draw both lengths as bars. The gap is the difference.", [{"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 139, 42, 42, 48]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest", "parts": [[2, "2/8", "g"], [5, "?", "w", "d"]]}]}]],
+    ["So subtract the shortest from the longest. Write the top numbers in the boxes.", [{"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 139, 42, 42, 48]], "crop": [0, 0, 560, 213], "h": 170}, {"k": "own", "marks": [], "crop": [725, 0, 310, 114], "h": 90}]]
+   ]
+  },
+  "box": [null, null, null, "7", "2", "5"]
+ },
+ "wedo-1": {
+  "goal": "We find: the difference between the longest and the shortest ribbon.",
+  "steps": [
+   "Longest ribbon: 1 3/4 inches.",
+   "Shortest ribbon: 1/4 inch.",
+   "Keep the 1 whole. Subtract the fourths: 3 fourths take away 1 fourth.",
+   "So 1 3/4 − 1/4 = 1 2/4. The difference is 1 2/4 inches."
+  ],
+  "why": "Difference means how much longer. Subtract the shortest from the longest.",
+  "say": [
+   "Longest is 1 and 3 fourths.",
+   "Shortest is 1 fourth.",
+   "Subtract the fourths."
+  ],
+  "answer": "1 3/4 − 1/4 = 1 2/4. The difference is 1 2/4 inches.",
+  "pic": {
+   "fp": "humeos",
+   "make": [
+    ["Cut a paper strip for the longest ribbon, 1 3/4 inches.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "1 3/4", "o"]]}]}],
+    ["Cut a strip for the shortest ribbon, 1/4 inch. Put it under the long one, left ends together.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "1 3/4", "o"]]}, {"lab": "shortest", "parts": [[1, "1/4", "g"]]}]}],
+    ["Look at the gap. How long is the piece that fills it?", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "1 3/4", "o"]]}, {"lab": "shortest", "parts": [[1, "1/4", "g"], [6, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 ribbon. X marks on the right are longer.", {"k": "own", "marks": [], "crop": [0, 0, 760, 191]}],
+    ["Find the longest: the X farthest right. Look down and read it: 1 3/4.", {"k": "own", "marks": [["ring", 614, 42, 42, 48], ["ring", 602, 104, 66, 58]], "crop": [0, 0, 760, 191]}],
+    ["Find the shortest: the X farthest left. Look down and read it: 1/4.", {"k": "own", "marks": [["ring", 104, 42, 42, 48], ["ring", 101, 104, 48, 58]], "crop": [0, 0, 760, 191]}],
+    ["Draw both lengths as bars. The gap is the difference.", [{"k": "own", "marks": [["ring", 614, 42, 42, 48], ["ring", 104, 42, 42, 48]], "crop": [0, 0, 760, 191], "h": 150}, {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "1 3/4", "o"]]}, {"lab": "shortest", "parts": [[1, "1/4", "g"], [6, "?", "w", "d"]]}]}]],
+    ["So subtract the fourths. Keep the whole. Write the numbers in the boxes.", [{"k": "own", "marks": [["ring", 614, 42, 42, 48], ["ring", 104, 42, 42, 48]], "crop": [0, 0, 760, 191], "h": 170}, {"k": "own", "marks": [], "crop": [963, 0, 434, 114], "h": 90}]]
+   ]
+  },
+  "box": [null, null, null, null, null, "1", "3", "1", "1", "2"]
+ },
+ "youdo-2": {
+  "goal": "We find: the difference between the longest and the shortest length.",
+  "steps": [
+   "Longest: 7/8 inch.",
+   "Shortest: 3/8 inch.",
+   "Both are eighths. Subtract the top numbers: 7 − 3.",
+   "So 7/8 − 3/8 = 4/8. The difference is 4/8 inch."
+  ],
+  "why": "Difference means how much longer. Subtract the shortest from the longest.",
+  "say": [
+   "Longest is 7 eighths.",
+   "Shortest is 3 eighths.",
+   "Subtract."
+  ],
+  "answer": "7/8 − 3/8 = 4/8. The difference is 4/8 inch.",
+  "pic": {
+   "fp": "1pu8l8a",
+   "make": [
+    ["Cut a paper strip for the longest length, 7/8 inch.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}]}],
+    ["Cut a strip for the shortest length, 3/8 inch. Put it under the long one, left ends together.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest", "parts": [[3, "3/8", "g"]]}]}],
+    ["Look at the gap. How long is the piece that fills it?", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest", "parts": [[3, "3/8", "g"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 length. X marks on the right are longer.", {"k": "own", "marks": [], "crop": [0, 0, 560, 213]}],
+    ["Find the longest: the X farthest right. Look down and read it: 7/8.", {"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 436, 102, 48, 76]], "crop": [0, 0, 560, 213]}],
+    ["Find the shortest: the X farthest left. Look down and read it: 3/8.", {"k": "own", "marks": [["ring", 199, 42, 42, 48], ["ring", 196, 102, 48, 76]], "crop": [0, 0, 560, 213]}],
+    ["Draw both lengths as bars. The gap is the difference.", [{"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 199, 42, 42, 48]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest", "parts": [[3, "3/8", "g"], [4, "?", "w", "d"]]}]}]],
+    ["So subtract the shortest from the longest. Write the top numbers in the boxes.", [{"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 199, 42, 42, 48]], "crop": [0, 0, 560, 213], "h": 170}, {"k": "own", "marks": [], "crop": [725, 0, 310, 114], "h": 90}]]
+   ]
+  },
+  "box": [null, null, null, "7", "3", "4"]
+ },
+ "youdo-5": {
+  "goal": "We find: the difference between the longest and the shortest length.",
+  "steps": [
+   "Longest: 2 3/4 inches.",
+   "Shortest: 1 1/4 inches.",
+   "Subtract the wholes: 2 − 1. Subtract the fourths: 3 fourths take away 1 fourth.",
+   "So 2 3/4 − 1 1/4 = 1 2/4. The difference is 1 2/4 inches."
+  ],
+  "why": "Difference means how much longer. Subtract the wholes and subtract the fourths.",
+  "say": [
+   "Subtract the wholes.",
+   "Subtract the fourths.",
+   "Put them together."
+  ],
+  "answer": "2 3/4 − 1 1/4 = 1 2/4. The difference is 1 2/4 inches.",
+  "pic": {
+   "fp": "1pu8l8a",
+   "make": [
+    ["Cut a paper strip for the longest length, 2 3/4 inches.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[11, "2 3/4", "o"]]}]}],
+    ["Cut a strip for the shortest length, 1 1/4 inches. Put it under the long one, left ends together.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[11, "2 3/4", "o"]]}, {"lab": "shortest", "parts": [[5, "1 1/4", "g"]]}]}],
+    ["Look at the gap. How long is the piece that fills it?", {"k": "bar", "rows": [{"lab": "longest", "parts": [[11, "2 3/4", "o"]]}, {"lab": "shortest", "parts": [[5, "1 1/4", "g"], [6, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 length. X marks on the right are longer.", {"k": "own", "marks": [], "crop": [0, 0, 760, 153]}],
+    ["Find the longest: the X farthest right. Look down and read it: 2 3/4.", {"k": "own", "marks": [["ring", 614, 4, 42, 48], ["ring", 602, 66, 66, 58]], "crop": [0, 0, 760, 153]}],
+    ["Find the shortest: the X farthest left. Look down and read it: 1 1/4.", {"k": "own", "marks": [["ring", 104, 4, 42, 48], ["ring", 92, 66, 66, 58]], "crop": [0, 0, 760, 153]}],
+    ["Draw both lengths as bars. The gap is the difference.", [{"k": "own", "marks": [["ring", 614, 4, 42, 48], ["ring", 104, 4, 42, 48]], "crop": [0, 0, 760, 153], "h": 150}, {"k": "bar", "rows": [{"lab": "longest", "parts": [[11, "2 3/4", "o"]]}, {"lab": "shortest", "parts": [[5, "1 1/4", "g"], [6, "?", "w", "d"]]}]}]],
+    ["So subtract the wholes, then the fourths. Write the numbers in the boxes.", [{"k": "own", "marks": [["ring", 614, 4, 42, 48], ["ring", 104, 4, 42, 48]], "crop": [0, 0, 760, 153], "h": 150}, {"k": "own", "marks": [], "crop": [932, 0, 496, 114], "h": 90}]]
+   ]
+  },
+  "box": [null, null, null, null, null, null, "2", "3", "1", "1", "1", "2"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is the difference 5/8 inch, as Esraa says?",
+  "steps": [
+   "Longest: 7/8 inch. Shortest: 3/8 inch.",
+   "Test: 3/8 + 5/8 = 8/8. That is more than 7/8.",
+   "So the answer is No. 7/8 − 3/8 = 4/8. The difference is 4/8 inch."
+  ],
+  "why": "The shortest and the difference together must make the longest.",
+  "say": [
+   "Longest is 7 eighths.",
+   "Shortest is 3 eighths.",
+   "The difference is 4 eighths."
+  ],
+  "answer": "No. 7/8 − 3/8 = 4/8. The difference is 4/8 inch, not 5/8.",
+  "pic": {
+   "fp": "1r670qd",
+   "make": [
+    ["Cut a paper strip for the longest, 7/8 inch.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}]}],
+    ["Cut a strip for the shortest, 3/8 inch. Put it under the long one, left ends together.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest", "parts": [[3, "3/8", "g"]]}]}],
+    ["Esraa says the gap is 5/8. Put a 5/8 strip after the short one. Does it fit?", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest + 5/8", "parts": [[3, "3/8", "g"], [5, "5/8", "p"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 length, in inches.", {"k": "own", "marks": [], "crop": [0, 0, 560, 213]}],
+    ["Find the longest: the X farthest right. Look down and read it: 7/8.", {"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 436, 102, 48, 76]], "crop": [0, 0, 560, 213]}],
+    ["Find the shortest: the X farthest left. Look down and read it: 3/8.", {"k": "own", "marks": [["ring", 199, 42, 42, 48], ["ring", 196, 102, 48, 76]], "crop": [0, 0, 560, 213]}],
+    ["Test 5/8. Start at the shortest and add 5/8. Do you stop at the longest?", [{"k": "own", "marks": [["ring", 199, 42, 42, 48], ["ring", 439, 42, 42, 48]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest + 5/8", "parts": [[3, "3/8", "g"], [5, "5/8", "p"]]}]}]],
+    ["So decide: is the difference 5/8 inch? Circle Yes or No.", [{"k": "own", "marks": [["ring", 199, 42, 42, 48], ["ring", 439, 42, 42, 48]], "crop": [0, 0, 560, 213]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 436, 102, 48, 76]], "crop": [0, 0, 560, 213]},
+    [{"k": "own", "marks": [["ring", 199, 42, 42, 48], ["ring", 439, 42, 42, 48]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest + 5/8", "parts": [[3, "3/8", "g"], [5, "5/8", "p"]]}]}],
+    [{"k": "own", "marks": [["ring", 199, 42, 42, 48], ["ring", 439, 42, 42, 48]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "7/8", "o"]]}, {"lab": "shortest", "parts": [[3, "3/8", "g"], [4, "4/8", "b"]], "under": [[1, 1, "difference"]]}]}, {"k": "eq", "rows": ["7/8 − 3/8 = 4/8"]}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the longest length, and how much longer it is than 4/8 inch.",
+  "steps": [
+   "1. The X farthest right is at 7/8. The longest is 7/8 inch.",
+   "2. Subtract 4/8 from 7/8. Both are eighths: 7 − 4.",
+   "So the longest is 7/8 inch, and 7/8 − 4/8 = 3/8. It is 3/8 inch longer."
+  ],
+  "why": "How much longer means find the difference. Subtract the shorter length.",
+  "say": [
+   "Longest is 7 eighths.",
+   "Take away 4 eighths.",
+   "3 eighths are left."
+  ],
+  "answer": "1. The longest is 7/8 inch. 2. 7/8 − 4/8 = 3/8. It is 3/8 inch longer than 4/8 inch.",
+  "pic": {
+   "fp": "19n71bz",
+   "make": [
+    ["Find the X farthest right on the plot. Put a finger on it. Read the number under it.", {"k": "own", "marks": [["ring", 439, 42, 42, 48]], "crop": [0, 0, 560, 213]}],
+    ["Cut a strip for this longest length. Cut a 4/8 strip. Put it under, left ends together.", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "?", "o"]]}, {"lab": "4/8 inch", "parts": [[4, "4/8", "g"]]}]}],
+    ["Look at the gap. How many 1/8 pieces fill it?", {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "?", "o"]]}, {"lab": "4/8 inch", "parts": [[4, "4/8", "g"], [3, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. X marks on the right are longer.", {"k": "own", "marks": [], "crop": [0, 0, 560, 213]}],
+    ["Find the X farthest right. Look down and read its length. Write it for number 1.", {"k": "own", "marks": [["ring", 439, 42, 42, 48]], "crop": [0, 0, 560, 213]}],
+    ["Now find 4/8 on the scale. The longest is farther right than 4/8.", {"k": "own", "marks": [["ring", 256, 102, 48, 76], ["ring", 439, 42, 42, 48], ["arrow", 280, 0, 460, 0, "r"], ["line", 280, -10, 280, 50, "r"], ["line", 460, -10, 460, 34, "r"]], "crop": [0, -24, 560, 237]}],
+    ["Draw both lengths as bars. The gap is how much longer.", [{"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 256, 102, 48, 76]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "bar", "rows": [{"lab": "longest", "parts": [[7, "?", "o"]]}, {"lab": "4/8 inch", "parts": [[4, "4/8", "g"], [3, "?", "w", "d"]]}]}]],
+    ["So subtract 4/8 from the longest. Write the gap for number 2.", [{"k": "own", "marks": [["ring", 439, 42, 42, 48], ["ring", 256, 102, 48, 76]], "crop": [0, 0, 560, 213]}, {"k": "eq", "rows": ["? − 4/8 = ? inch"]}]]
+   ]
+  },
+  "fill": ["7/8", "3/8"]
+ },
+ "ido-2": {
+  "goal": "We find: the total length of the 3 bugs.",
+  "steps": [
+   "3 X marks are above 3/8. That is 3 bugs.",
+   "Add 3/8 three times: 3/8 + 3/8 + 3/8.",
+   "The parts stay eighths. Add the top numbers: 3 + 3 + 3.",
+   "8 eighths make 1 inch.",
+   "So the total is 9/8 = 1 1/8 inches."
+  ],
+  "why": "The parts are all eighths. We count how many eighths there are.",
+  "say": [
+   "3 bugs of 3 eighths.",
+   "That is 9 eighths.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "3/8 + 3/8 + 3/8 = 9/8 = 1 1/8 inches.",
+  "pic": {
+   "fp": "n56fym",
+   "make": [
+    ["The yellow strip is 1 inch. Each bug is 3/8 inch. Cut a 3/8 strip for each bug.", {"k": "bar", "rows": [{"lab": "1 inch", "parts": [[8, "8/8", "y"]]}, {"lab": "bug 1", "parts": [[3, "3/8", "o"]]}, {"lab": "bug 2", "parts": [[3, "3/8", "g"]]}, {"lab": "bug 3", "parts": [[3, "3/8", "p"]]}]}],
+    ["Put 2 bug strips end to end under the 1 inch strip. Count the eighths.", {"k": "bar", "rows": [{"lab": "1 inch", "parts": [[8, "8/8", "y"]]}, {"lab": "2 bugs", "parts": [[3, "3/8", "o"], [3, "3/8", "g"]]}]}],
+    ["Now put the third strip next to them. Are the 3 bugs longer than 1 inch?", {"k": "bar", "rows": [{"lab": "1 inch", "parts": [[8, "8/8", "y"]]}, {"lab": "2 bugs", "parts": [[3, "3/8", "o"], [3, "3/8", "g"]]}, {"lab": "bug 3", "parts": [[3, "3/8", "p"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 bug. Find 3/8 on the scale.", {"k": "own", "marks": [["ring", 196, 140, 48, 76]], "crop": [0, 0, 560, 251]}],
+    ["Count the X marks above 3/8. Each one is a bug that is 3/8 inch long.", {"k": "own", "marks": [["ring", 199, 4, 42, 124], ["ring", 196, 140, 48, 76]], "crop": [0, 0, 560, 251]}],
+    ["Jump 3/8 for the first bug. Jump 3/8 again for the second bug.", [{"k": "own", "marks": [["ring", 199, 4, 42, 124]], "crop": [0, 0, 560, 251], "h": 150}, {"k": "line", "lo": 0, "hi": 1.5, "step": 0.125, "fmt": "f8", "jumps": [[0.0, 0.375, "3/8"], [0.375, 0.75, "3/8"]], "lab": [0, 0.375, 0.75, 1]}]],
+    ["Start at 6/8. Jump 3/8 for the third bug. Do we go past 1 inch?", [{"k": "own", "marks": [["ring", 199, 4, 42, 124]], "crop": [0, 0, 560, 251], "h": 150}, {"k": "line", "lo": 0, "hi": 1.5, "step": 0.125, "fmt": "f8", "jumps": [[0.0, 0.375, "3/8"], [0.375, 0.75, "3/8"]], "lab": [0, 0.375, 0.75, 1], "pts": [[0.75, "start"]]}]],
+    ["So add the top numbers. The parts are still eighths. Write the total. 8/8 is 1 inch.", [{"k": "own", "marks": [["ring", 199, 4, 42, 124]], "crop": [0, 0, 560, 251], "h": 170}, {"k": "own", "marks": [], "crop": [679, 0, 382, 104], "h": 90}]]
+   ]
+  },
+  "box": [null, "9"]
+ },
+ "youdo-4": {
+  "goal": "We find: the total of the 4 erasers.",
+  "steps": [
+   "4 X marks are above 2/8. That is 4 erasers.",
+   "Add 2/8 four times: 2/8 + 2/8 + 2/8 + 2/8.",
+   "Add the top numbers: 2 + 2 + 2 + 2 = 8.",
+   "So the total is 8/8 = 1 inch."
+  ],
+  "why": "The parts are all eighths. 8 eighths make 1 whole.",
+  "say": [
+   "4 erasers of 2 eighths.",
+   "That is 8 eighths.",
+   "8 eighths make 1 inch."
+  ],
+  "answer": "2/8 + 2/8 + 2/8 + 2/8 = 8/8 = 1 inch.",
+  "pic": {
+   "fp": "1p140c",
+   "make": [
+    ["The yellow strip is 1 inch. Each eraser is 2/8 inch thick. Cut 4 strips of 2/8.", {"k": "bar", "rows": [{"lab": "1 inch", "parts": [[8, "8/8", "y"]]}, {"lab": "eraser 1", "parts": [[2, "2/8", "o"]]}, {"lab": "eraser 2", "parts": [[2, "2/8", "g"]]}, {"lab": "eraser 3", "parts": [[2, "2/8", "p"]]}, {"lab": "eraser 4", "parts": [[2, "2/8", "r"]]}]}],
+    ["Put 2 of the eraser strips under the 1 inch strip, end to end.", {"k": "bar", "rows": [{"lab": "1 inch", "parts": [[8, "8/8", "y"]]}, {"lab": "erasers", "parts": [[2, "2/8", "o"], [2, "2/8", "g"]]}]}],
+    ["Now put the other 2 strips next to them. How far do they go?", {"k": "bar", "rows": [{"lab": "1 inch", "parts": [[8, "8/8", "y"]]}, {"lab": "erasers", "parts": [[2, "2/8", "o"], [2, "2/8", "g"]]}, {"lab": "2 more", "parts": [[2, "2/8", "p"], [2, "2/8", "r"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is 1 eraser. Find 2/8 on the scale.", {"k": "own", "marks": [["ring", 126, 178, 48, 76]], "crop": [0, 0, 520, 289]}],
+    ["Count the X marks above 2/8. Each one is an eraser that is 2/8 inch thick.", {"k": "own", "marks": [["ring", 129, 4, 42, 162], ["ring", 126, 178, 48, 76]], "crop": [0, 0, 520, 289]}],
+    ["Jump 2/8 for the first eraser. Jump 2/8 again for the second eraser.", [{"k": "own", "marks": [["ring", 129, 4, 42, 162]], "crop": [0, 0, 520, 289], "h": 170}, {"k": "line", "lo": 0, "hi": 1.25, "step": 0.125, "fmt": "f8", "jumps": [[0.0, 0.25, "2/8"], [0.25, 0.5, "2/8"]], "lab": [0, 0.25, 0.5, 1]}]],
+    ["Start at 4/8. Jump for the other 2 erasers. Count the eighths. Where do you stop?", [{"k": "own", "marks": [["ring", 129, 4, 42, 162]], "crop": [0, 0, 520, 289], "h": 170}, {"k": "line", "lo": 0, "hi": 1.25, "step": 0.125, "fmt": "f8", "jumps": [[0.0, 0.25, "2/8"], [0.25, 0.5, "2/8"]], "lab": [0, 0.25, 0.5, 1], "pts": [[0.5, "start"]]}]],
+    ["So add the top numbers. Write the total in inches.", [{"k": "own", "marks": [["ring", 129, 4, 42, 162]], "crop": [0, 0, 520, 289], "h": 170}, {"k": "own", "marks": [], "crop": [580, 0, 447, 93], "h": 90}]]
+   ]
+  },
+  "box": [null, "8"]
+ },
+ "youdo-6": {
+  "goal": "We find: the total laps of all the students.",
+  "steps": [
+   "There are 6 X marks: 1/8, 3/8, 3/8, 4/8, 6/8 and 7/8.",
+   "Add the top numbers: 1 + 3 + 3 + 4 + 6 + 7 = 24.",
+   "The total is 24/8. 8 eighths make 1 lap.",
+   "So 24 ÷ 8 = 3. The total is 3 laps."
+  ],
+  "why": "Every X is 1 student. Add one fraction for every X.",
+  "say": [
+   "6 students, 6 fractions.",
+   "Add the eighths: 24.",
+   "8 eighths make 1 lap."
+  ],
+  "answer": "1/8 + 3/8 + 3/8 + 4/8 + 6/8 + 7/8 = 24/8 = 3 laps.",
+  "pic": {
+   "fp": "i1wdu7",
+   "make": [
+    ["Write a card for each X on the plot. 3/8 has 2 X marks. Write 2 cards for it.", [{"k": "own", "marks": [["ring", 199, 4, 42, 86]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "cards", "items": ["1/8", "3/8", "3/8", "4/8", "6/8", "7/8"], "w": 6}]],
+    ["Cut a strip for each card. Each card is 1 student.", {"k": "bar", "rows": [{"lab": "student 1", "parts": [[1, "1/8", "o"]]}, {"lab": "student 2", "parts": [[3, "3/8", "g"]]}, {"lab": "student 3", "parts": [[3, "3/8", "p"]]}, {"lab": "student 4", "parts": [[4, "4/8", "r"]]}, {"lab": "student 5", "parts": [[6, "6/8", "y"]]}, {"lab": "student 6", "parts": [[7, "7/8", "b"]]}]}],
+    ["Put 1/8, 3/8 and 3/8 under a 1 lap strip. How many eighths fill it? Go on with the other strips.", {"k": "bar", "rows": [{"lab": "1 lap", "parts": [[8, "8/8", "y"]]}, {"lab": "students", "parts": [[1, "1/8", "o"], [3, "3/8", "g"], [3, "3/8", "p"], [1, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is the laps of 1 student. Count the students.", {"k": "own", "marks": [], "crop": [0, 0, 560, 213]}],
+    ["Read the laps of every student. 3/8 has 2 X marks. Write it 2 times.", [{"k": "own", "marks": [["ring", 199, 4, 42, 86], ["ring", 196, 102, 48, 76]], "crop": [0, 0, 560, 213]}, {"k": "cards", "items": ["1/8", "3/8", "3/8", "4/8", "6/8", "7/8"], "w": 6}]],
+    ["Add the laps. Jump 1/8, then 3/8, then 3/8 for the first 3 students.", [{"k": "own", "marks": [["ring", 79, 42, 42, 48], ["ring", 199, 4, 42, 86]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "line", "lo": 0, "hi": 3, "step": 0.125, "fmt": "f8", "jumps": [[0.0, 0.125, "1/8"], [0.125, 0.5, "3/8"], [0.5, 0.875, "3/8"]], "lab": [0, 1, 2, 3]}]],
+    ["Now jump 4/8, 6/8 and 7/8 for the other 3 students. Where do you stop?", [{"k": "own", "marks": [["ring", 259, 42, 42, 48], ["ring", 379, 42, 42, 48], ["ring", 439, 42, 42, 48]], "crop": [0, 0, 560, 213], "h": 150}, {"k": "line", "lo": 0, "hi": 3, "step": 0.125, "fmt": "f8", "jumps": [[0.0, 0.125, "1/8"], [0.125, 0.5, "3/8"], [0.5, 0.875, "3/8"]], "lab": [0, 1, 2, 3], "pts": [[0.875, "start"]]}]],
+    ["So add the top numbers. 8/8 is 1 lap. Write how many laps in all.", [{"k": "own", "marks": [], "crop": [0, 0, 560, 213], "h": 150}, {"k": "eq", "rows": ["1/8 + 3/8 + 3/8 + 4/8 + 6/8 + 7/8 = ?/8", "?/8 = ? laps"], "size": 30}]]
+   ]
+  },
+  "fill": ["24", "24", "3"]
+ },
+ "youdo-7": {
+  "goal": "We find: the total laps of all the students.",
+  "steps": [
+   "There are 4 X marks: 2/8, 3/8, 3/8 and 6/8.",
+   "Add the top numbers: 2 + 3 + 3 + 6 = 14.",
+   "8 eighths make 1 lap. 14 eighths is 8 eighths and 6 eighths.",
+   "So the total is 14/8 = 1 6/8 laps."
+  ],
+  "why": "Every X is 1 student. Add one fraction for every X, for both X marks at 3/8 too.",
+  "say": [
+   "4 students, 4 fractions.",
+   "Add the eighths: 14.",
+   "8 eighths make 1 lap."
+  ],
+  "answer": "2/8 + 3/8 + 3/8 + 6/8 = 14/8 = 1 6/8 laps.",
+  "pic": {
+   "fp": "bbbuyk",
+   "make": [
+    ["Write a card for each X on the plot. 3/8 has 2 X marks. Write 2 cards for it.", [{"k": "own", "marks": [["ring", 154, 4, 42, 86]], "crop": [0, 0, 440, 213], "h": 150}, {"k": "cards", "items": ["2/8", "3/8", "3/8", "6/8"], "w": 6}]],
+    ["Cut a strip for each card. Each card is 1 student.", {"k": "bar", "rows": [{"lab": "student 1", "parts": [[2, "2/8", "o"]]}, {"lab": "student 2", "parts": [[3, "3/8", "g"]]}, {"lab": "student 3", "parts": [[3, "3/8", "p"]]}, {"lab": "student 4", "parts": [[6, "6/8", "r"]]}]}],
+    ["Put 2/8, 3/8 and 3/8 under a 1 lap strip. Do they fill it? Then add the last strip.", {"k": "bar", "rows": [{"lab": "1 lap", "parts": [[8, "8/8", "y"]]}, {"lab": "students", "parts": [[2, "2/8", "o"], [3, "3/8", "g"], [3, "3/8", "p"]]}, {"lab": "1 more", "parts": [[6, "6/8", "r"]]}]}]
+   ],
+   "see": [
+    ["Look at the line plot. Each X is the laps of 1 student. Count the students.", {"k": "own", "marks": [], "crop": [0, 0, 440, 213]}],
+    ["Read the laps of every student. 3/8 has 2 X marks. Write it 2 times.", [{"k": "own", "marks": [["ring", 154, 4, 42, 86], ["ring", 151, 102, 48, 76]], "crop": [0, 0, 440, 213]}, {"k": "cards", "items": ["2/8", "3/8", "3/8", "6/8"], "w": 6}]],
+    ["Add the laps. Jump 2/8, then 3/8, then 3/8 for the first 3 students.", [{"k": "own", "marks": [["ring", 109, 42, 42, 48], ["ring", 154, 4, 42, 86]], "crop": [0, 0, 440, 213], "h": 150}, {"k": "line", "lo": 0, "hi": 2, "step": 0.125, "fmt": "f8", "jumps": [[0.0, 0.25, "2/8"], [0.25, 0.625, "3/8"], [0.625, 1.0, "3/8"]], "lab": [0, 1, 2]}]],
+    ["Now jump 6/8 for the last student. Where do you stop?", [{"k": "own", "marks": [["ring", 289, 42, 42, 48]], "crop": [0, 0, 440, 213], "h": 150}, {"k": "line", "lo": 0, "hi": 2, "step": 0.125, "fmt": "f8", "jumps": [[0.0, 0.25, "2/8"], [0.25, 0.625, "3/8"], [0.625, 1.0, "3/8"]], "lab": [0, 1, 2], "pts": [[1, "start"]]}]],
+    ["So add the top numbers. 8/8 is 1 lap. Write the total laps.", [{"k": "own", "marks": [], "crop": [0, 0, 440, 213], "h": 170}, {"k": "own", "marks": [], "crop": [460, 0, 440, 88], "h": 90}]]
+   ]
+  },
+  "box": [null, null, null, null, null, "2", "3", "3", "6", "14"]
+ },
+ "exit-0": {
+  "goal": "We find: where each pin length goes on the line plot.",
+  "steps": [
+   "Read the table. There are 4 pin lengths.",
+   "The first pin is 1/8 inch. Draw 1 X above 1/8.",
+   "4/8 is in the table 2 times. Stack 2 Xs above 4/8.",
+   "So draw 1 X above 6/8 too. Now there are 4 Xs for 4 pins."
+  ],
+  "why": "Each X is 1 pin, so 4 pins need 4 Xs.",
+  "say": [
+   "One X for each pin.",
+   "Stack the Xs when a length comes again.",
+   "4 pins, 4 Xs."
+  ],
+  "answer": "1 X above 1/8, 2 Xs above 4/8 and 1 X above 6/8.",
+  "keep": [[{"k": "own", "crop": [165, 0, 230, 216], "h": 140, "marks": [["ring", 218, 40, 54, 82], ["ring", 288, 40, 54, 82], ["ring", 218, 125, 54, 82], ["ring", 288, 125, 54, 82]]}, {"k": "own", "crop": [590, 0, 560, 251], "h": 200}], [{"k": "own", "crop": [165, 0, 230, 216], "h": 140, "marks": [["ring", 218, 40, 54, 82]]}, {"k": "own", "crop": [590, 0, 560, 251], "h": 200, "marks": [["t", 690, 104, "X", "b", 40]]}], [{"k": "own", "crop": [165, 0, 230, 216], "h": 140, "marks": [["ring", 288, 40, 54, 82], ["ring", 218, 125, 54, 82]]}, {"k": "own", "crop": [590, 0, 560, 251], "h": 200, "marks": [["t", 690, 104, "X", "b", 40], ["t", 870, 104, "X", "b", 40], ["t", 870, 68, "X", "b", 40]]}], [{"k": "own", "crop": [165, 0, 230, 216], "h": 140, "marks": [["ring", 288, 125, 54, 82]]}, {"k": "own", "crop": [590, 0, 560, 251], "h": 200, "marks": [["t", 690, 104, "X", "b", 40], ["t", 870, 104, "X", "b", 40], ["t", 870, 68, "X", "b", 40], ["t", 990, 104, "X", "b", 40]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the difference between the longest and the shortest.",
+  "steps": [
+   "Look at the line plot. Each X is 1 thing.",
+   "Find the longest: the last X on the right. It is 6/8 inch.",
+   "Find the shortest: the first X on the left. It is 2/8 inch.",
+   "Subtract to find the difference: 6/8 − 2/8.",
+   "So 6/8 − 2/8 = 4/8. The difference is 4/8 inch."
+  ],
+  "why": "The parts are all eighths, so we subtract the numerators: 6 − 2 = 4.",
+  "say": [
+   "The longest is 6/8.",
+   "The shortest is 2/8.",
+   "6/8 − 2/8 = 4/8."
+  ],
+  "answer": "6/8 − 2/8 = 4/8 inch.",
+  "keep": [{"k": "own", "crop": [0, 0, 520, 213]}, {"k": "own", "crop": [0, 0, 520, 213], "marks": [["ring", 348, 46, 44, 44], ["ring", 344, 104, 52, 74]]}, {"k": "own", "crop": [0, 0, 520, 213], "marks": [["ring", 348, 46, 44, 44], ["ring", 344, 104, 52, 74], ["ring", 128, 46, 44, 44], ["ring", 124, 104, 52, 74]]}, [{"k": "own", "crop": [0, 0, 520, 213], "h": 170, "marks": [["ring", 348, 46, 44, 44], ["ring", 344, 104, 52, 74], ["ring", 128, 46, 44, 44], ["ring", 124, 104, 52, 74]]}, {"k": "eq", "rows": ["6/8 − 2/8 = ?"]}], [{"k": "own", "crop": [0, 0, 520, 213], "h": 170, "marks": [["ring", 348, 46, 44, 44], ["ring", 344, 104, 52, 74], ["ring", 128, 46, 44, 44], ["ring", 124, 104, 52, 74]]}, {"k": "eq", "rows": ["6/8 − 2/8 = 4/8"]}]]
+ }
+}

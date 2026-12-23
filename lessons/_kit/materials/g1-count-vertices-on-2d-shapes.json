@@ -9,6 +9,7 @@
   "plates",
   "word_cards",
   "paper_to_fold",
+  "geoboard",
   "stickers",
   "base10_rods",
   "base10_units",
@@ -50,7 +51,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Make the star with 10 straws.",
+   "example": "Make a triangle with 3 straws and a hexagon with 6.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -59,8 +60,8 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "... 7 more"
+    "We Do (slide 13)",
+    "... 10 more"
    ]
   },
   {
@@ -106,9 +107,26 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build each term with paper squares and triangles.",
+   "example": "Use a paper circle for E.",
    "sources": [
-    "You Do (slide 22)"
+    "We Do (slide 13)",
+    "You Do (slide 22)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "dot paper",
+   "used_in": "lesson",
+   "example": "Make the arrow on a geoboard with a band.",
+   "sources": [
+    "You Do (slide 23)"
    ]
   },
   {
@@ -183,7 +201,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put a counter on 76 on a hundred square.",
+   "example": "Put a counter on 76 on a hundred chart.",
    "sources": [
     "Warm-up 2"
    ]

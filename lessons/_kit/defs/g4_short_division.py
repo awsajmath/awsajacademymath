@@ -10,7 +10,7 @@ from defs.g4_recognise_equivalent_fractions import row
 from defs._g4_fractions import col
 from defs._w07_g4 import bus, dmsb, pvc
 
-TINY = lambda t: says_t("Tiny", t, w=330, fs=24)
+SAYS = lambda t: says_t("Eman", t, w=330, fs=24)
 
 L = dict(
     id="G4_Short_division", warm_h=30, check_h=46,
@@ -59,9 +59,9 @@ L = dict(
              notes="Say DMSB together for each column. ASK: 'What is left after 7 ÷ 6?' (1 hundred.) 'Where does it go?' (Small 1 before the 5.) 15 ÷ 6 = 2 r 3. 36 ÷ 6 = 6."),
         dict(prompt="296 ÷ 4", svg=bus("296", 4), a="2 ÷ 4 = 0 r 2, 29 ÷ 4 = 7 r 1, 16 ÷ 4 = 4. 296 ÷ 4 = 74",
              notes="ASK: 'How many 4s in 2 hundreds?' (0.) 'What do we write?' (0 in the hundreds, then bring the 2 hundreds to the tens: 29 tens.) 29 ÷ 4 = 7 r 1. 16 ÷ 4 = 4. Answer 74."),
-        dict(prompt="Tiny says 952 ÷ 4 = 210. Is Tiny right?", svg=row(bus("952", 4, "210", write=False), TINY("952 ÷ 4 = 210"), gap=30),
-             work=yes_no() + f'<p class="frame">952 ÷ 4 = {BOX}</p>', a="No. Tiny did not exchange the remainders. 9 ÷ 4 = 2 r 1, 15 ÷ 4 = 3 r 3, 32 ÷ 4 = 8. 952 ÷ 4 = 238",
-             notes="ASK: 'Check: 210 × 4 = 840. Is that 952?' SAY: '9 ÷ 4 = 2 with 1 hundred left. Tiny lost it.' Redo with exchanges: 238."),
+        dict(prompt="Eman says 952 ÷ 4 = 210. Is Eman right?", svg=row(bus("952", 4, "210", write=False), SAYS("952 ÷ 4 = 210"), gap=30),
+             work=yes_no() + f'<p class="frame">952 ÷ 4 = {BOX}</p>', a="No. Eman did not exchange the remainders. 9 ÷ 4 = 2 r 1, 15 ÷ 4 = 3 r 3, 32 ÷ 4 = 8. 952 ÷ 4 = 238",
+             notes="ASK: 'Check: 210 × 4 = 840. Is that 952?' SAY: '9 ÷ 4 = 2 with 1 hundred left. Eman lost it.' Redo with exchanges: 238."),
     ],
     youdo=[
         dict(stars=1, prompt="Find 648 ÷ 2, one place at a time.",
@@ -72,8 +72,8 @@ L = dict(
         dict(stars=2, prompt="927 ÷ 9", svg=bus("927", 9), a="9 ÷ 9 = 1, 2 ÷ 9 = 0 r 2, 27 ÷ 9 = 3. 927 ÷ 9 = 103"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=f'<p class="big">525 ÷ 5 {SBOX} 312 ÷ 3</p>', svg=row(bus("525", 5), bus("312", 3), gap=40),
              a="525 ÷ 5 = 105 and 312 ÷ 3 = 104, so 525 ÷ 5 &gt; 312 ÷ 3"),
-        dict(wide=True, stars=3, prompt="Tiny says 618 ÷ 3 = 26. Find the mistake.", svg=row(TINY("618 ÷ 3 = 26"), bus("618", 3), gap=30),
-             work=f'<p class="frame">The mistake is {BOX}</p><p class="frame">618 ÷ 3 = {BOX}</p>', a="Tiny missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 618 ÷ 3 = 206"),
+        dict(wide=True, stars=3, prompt="Eman says 618 ÷ 3 = 26. Find the mistake.", svg=row(SAYS("618 ÷ 3 = 26"), bus("618", 3), gap=30),
+             work=f'<p class="frame">The mistake is {BOX}</p><p class="frame">618 ÷ 3 = {BOX}</p>', a="Eman missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 618 ÷ 3 = 206"),
         dict(stars=3, prompt="Use each digit card once: 2, 4, 6, 8. Make a division with no remainder.",
              work=f'<p class="big">{SBOX}{SBOX}{SBOX} ÷ {SBOX} = {BOX}</p>' + lines(2),
              a="Many answers, for example 864 ÷ 2 = 432, 468 ÷ 2 = 234, 624 ÷ 8 = 78, 264 ÷ 8 = 33"),
@@ -103,7 +103,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>69 ÷ 3: counters, no exchange.</li><li>742 ÷ 2: exchange 1 hundred into tens.</li><li>624 ÷ 6: a 0 in the answer.</li></ol>
 <h4>Watch for</h4><ul><li><b>Lost remainder:</b> “What is left? Write it small in front of the next digit.”</li><li><b>Missing 0:</b> “No 6s in 2 tens: write 0.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says D and M, partner B says S and B. Swap each column.</p>
-<h4>Watch for</h4><ul><li><b>Tiny's 210:</b> “Check: 210 × 4 = 840.”</li><li><b>Writes 15 in the answer:</b> “One digit in each place.”</li><li><b>296 ÷ 4, stuck on 2 ÷ 4:</b> “No 4s in 2 hundreds: write 0, then bring the 2 to the tens.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Eman's 210:</b> “Check: 210 × 4 = 840.”</li><li><b>Writes 15 in the answer:</b> “One digit in each place.”</li><li><b>296 ÷ 4, stuck on 2 ÷ 4:</b> “No 4s in 2 hundreds: write 0, then bring the 2 to the tens.”</li></ul>
 <h4>If stuck</h4><p>Back to counters: ring groups of the divisor, exchange one counter for 10 of the next place.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, place value charts and multiplication charts on the tables (read the chart down the column).</p>
 <h4>Skip if overloaded</h4><p>Protect: short division with one exchange. Leave the ★★★ problems until two problems are correct.</p>""",
@@ -157,9 +157,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="0 in the hundreds: the first digit is smaller than the divisor.", say="“How many 4s in 2 hundreds?”", student="“There are no 4s in 2, so I write 0 and exchange 2 hundreds for 20 tens.”",
         ell="Frame: “There are ___ fours in ___.”", tier2="Counters: 2 hundreds cannot make 4. Swap them for 20 tens.",
         watch="Writing 0 and stopping, or 2 ÷ 4 = 2. Response: “Bring the 2 hundreds to the tens: 29 tens.”"),
-    _gd(point="Check with multiplication (Tiny).", say="“Multiply Tiny's answer by 4.”", student="“Tiny is wrong. 952 divided by 4 is 238.”",
-        ell="Frame: “Tiny forgot to ___.”", tier2="Counters for the first column.",
-        watch="Agreeing with Tiny. Response: “What is left after 9 ÷ 4?”"),
+    _gd(point="Check with multiplication (Eman).", say="“Multiply Eman's answer by 4.”", student="“Eman is wrong. 952 divided by 4 is 238.”",
+        ell="Frame: “Eman forgot to ___.”", tier2="Counters for the first column.",
+        watch="Agreeing with Eman. Response: “What is left after 9 ÷ 4?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Divide each place.",
@@ -186,9 +186,9 @@ for p, g in zip(L["youdo"], [
         steps=["525 ÷ 5 = 105.", "312 ÷ 3 = 104.", "Compare."],
         tell="“Work out both, then compare.”", ell="Frame: “___ is greater than ___.”",
         tier2="Forced choice: &gt; or &lt;.", watch="Comparing 525 and 312 only. Response: “Compare the answers.”"),
-    _gd(point="★★★ Find the missing 0.", student="“Tiny forgot the 0 in the tens.”",
+    _gd(point="★★★ Find the missing 0.", student="“Eman forgot the 0 in the tens.”",
         steps=["Check: 26 × 3 = 78.", "6 ÷ 3 = 2.", "1 ÷ 3 = 0 r 1.", "18 ÷ 3 = 6."],
-        tell="“Check Tiny with multiplication.”", ell="Frame: “The mistake is ___.”",
+        tell="“Check Eman with multiplication.”", ell="Frame: “The mistake is ___.”",
         tier2="Counters for 1 ten.", watch="Saying 26 is right. Response: “Is 26 × 3 = 618?”",
         reveals="Understands the placeholder 0."),
     _gd(point="★★★ Make a division.", student="“864 ÷ 2 = 432 has no remainder.”",
@@ -255,11 +255,11 @@ intros(L,
     ido=["In this problem we divide 69 by 3 with counters.", "In this problem we exchange a hundred for tens.",
          "In this problem we write a 0 in the answer."],
     wedo=["In this problem we ring groups of 3 in each column.", "In this problem we exchange twice.",
-          "In this problem we start with no groups in the hundreds.", "In this problem we check what Tiny says."],
+          "In this problem we start with no groups in the hundreds.", "In this problem we check what Eman says."],
     youdo=["In this problem we divide one place at a time.", "In this problem we divide 78 by 3 with counters.",
            "In this problem we divide with no exchange.", "In this problem we exchange twice.",
            "In this problem we write a 0 in the tens.", "In this problem we circle all the divisions that equal 104.",
-           "In this problem we find Tiny's mistake.", "In this problem we find how many stickers each person gets."],
+           "In this problem we find Eman's mistake.", "In this problem we find how many stickers each person gets."],
     exit=["In this problem we find how many marbles each person gets.", "In this problem we divide 552 by 6."])
 fit_boxes(L)
 
@@ -331,7 +331,7 @@ _SUP = {
         ([_dv(952, 4), {"k": "equalgroups", "groups": 4, "each": 210, "total": 840}],
          ["Make 952 with counters.", "Share into 4 groups, one place at a time.", "Exchange each part left over.", "Count one group: 238."],
          ["Draw 4 circles with 210 in each.", "Total: 840. That is not 952.", "Do the division again with exchanges: 238."],
-         "“Multiply to check. 210 × 4 = 840, not 952, so Tiny is wrong.”"),
+         "“Multiply to check. 210 × 4 = 840, not 952, so Eman is wrong.”"),
     ],
     "youdo": [
         ([_pv(648), _dv(648, 2)],
@@ -361,7 +361,7 @@ _SUP = {
         ([_pv(618), _dv(618, 3)],
          ["Make 618 with counters.", "6 hundreds into 3: 2 each.", "1 ten: no group of 3. Write 0, exchange: 18 ones.", "18 ones into 3: 6 each."],
          ["Draw 3 circles.", "Draw 2 hundreds and 6 ones in each.", "Check: 3 × 206 = 618, but 3 × 26 = 78."],
-         "“Tiny left out the 0. The 0 shows there are no tens.”"),
+         "“Eman left out the 0. The 0 shows there are no tens.”"),
         ([_sh(145, 5, 29), _dv(145, 5)],
          ["Draw Noor and 4 friends: 5 people.", "Share 145 counters (1 hundred, 4 tens, 5 ones) into 5 groups.", "Exchange as you go. Count one group: 29."],
          ["Draw a bar of 145 in 5 equal parts.", "Each part is 145 ÷ 5.", "Write 29 in each part."],
@@ -501,3 +501,9 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---- exit ticket 1 checks what the lesson teaches (23 Dec, Intervention audit) ----
+L["exit"][0] = dict(wide=True, prompt="236 ÷ 4", work='',
+                    svg=bus("236", 4),
+                    a="2 ÷ 4 = 0 r 2, 23 ÷ 4 = 5 r 3, 36 ÷ 4 = 9. 236 ÷ 4 = 59", guide='<div class="gtools" data-tools="[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 236, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 59}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;a&quot;: 236, &quot;b&quot;: 4, &quot;layout&quot;: &quot;short&quot;}]"></div><h4>Introduce</h4><p>In this problem we divide 236 by 4.</p><h4>Teaching point</h4><p>The first digit is smaller than the divisor: exchange 2 hundreds for 20 tens. 236 ÷ 4 = 59.</p><h4>ELL access</h4><p>Read the question aloud once. Point to “himself and his 3 friends”.</p><h4>Tier 2-3 access</h4><p>Allow a multiplication chart. No other help: this is the check.</p><h4>Watch for</h4><p>Writing 5 and 9 in the wrong places, or losing the 3 tens left. Note it.</p><h4>This shows</h4><p>Divides with exchanges: 23 ÷ 4 = 5 r 3, 36 ÷ 4 = 9.</p><details class="gsupport"><summary>Concrete/visual access</summary><div class="gtools" data-tools="[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 236, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 59}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;a&quot;: 236, &quot;b&quot;: 4, &quot;layout&quot;: &quot;short&quot;}]"></div><h5>Concrete (hands-on)</h5><ol><li>Make 236 with counters.</li><li>2 hundreds: no group of 4. Exchange for 20 tens: 23 tens.</li><li>23 tens: 5 in each group, 3 left. Exchange: 36 ones.</li><li>36 ones: 9 in each group.</li></ol><div class="gstool" data-role="concrete" data-best="[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 236, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 59}]"></div><h5>Visual</h5><ol><li>Draw a bar of 236 in 4 equal parts.</li><li>Write 59 in each part.</li><li>Check: 4 × 59 = 236.</li></ol><div class="gstool" data-role="visual" data-best="[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 236, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 59}]"></div><h5>Teacher words</h5><p>“No groups of 4 in 2 hundreds. We exchange the hundreds for tens and keep going.”</p></details><div class="gbest" data-src="best" data-best="[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 236, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 59}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;236&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;a&quot;: 236, &quot;b&quot;: 4, &quot;layout&quot;: &quot;short&quot;}]"></div>')
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("Ali's 236 marbles shared by himself and his 3 friends: 236 ÷ 4 = 59. Shows: finds the hidden divisor (4 people) and exchanges.", "236 ÷ 4 = 59. Shows: starts with 23 tens, because 2 is smaller than 4, and exchanges.")

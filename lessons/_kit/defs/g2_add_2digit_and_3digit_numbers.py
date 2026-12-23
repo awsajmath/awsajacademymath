@@ -2,7 +2,7 @@
 Sources: WRM Y3 Autumn Block 2 Step 17 teaching slides, worksheet, TA pre-teach and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: base 10 or place value counters on a chart with the 2-digit
 number in the tens and ones only; the column method lines the digits up by place value, carried digits small under
-the answer (defs/_w07_g2.py). Tiny's mistake shows a 2-digit number written in the wrong columns."""
+the answer (defs/_w07_g2.py). Dalal's mistake shows a 2-digit number written in the wrong columns."""
 import svg
 from lessons import BOX, SBOX, choices, lines
 from defs._yb18 import gd as _gd
@@ -34,10 +34,10 @@ L = dict(
         dict(prompt="Sara saves QR 105. Ali saves QR 87. How much do they save altogether?", svg=colm("105", "87", carry={1: "1"}),
              work=eqn("QR 105 + QR 87 = QR {B}"), a="Ones: 5 + 7 = 12, write 2, exchange 10 ones for 1 ten · Tens: 0 + 8 + 1 = 9 · Hundreds: 1 · QR 192",
              notes="SAY: 'The ? is the whole: add.' Line up: 8 under the 0 tens, 7 under the 5 ones. '5 + 7 = 12. 12 ones is 1 ten and 2 ones. Write 2, exchange: a small 1 under the tens.' '0 + 8 + 1 = 9.' 1 hundred. QR 192. ASK: 'Where did the small 1 come from?'"),
-        dict(prompt="Tiny says 341 + 52 = 861. Is Tiny right?", svg=colm("341", "52 ", ans="861"),
+        dict(prompt="Dalal says 341 + 52 = 861. Is Dalal right?", svg=colm("341", "52 ", ans="861"),
              work=frame(pick("Yes", "No")) + eqn("341 + 52 = {B}"),
-             a="No. Tiny put 52 in the hundreds and tens. The 2 is ones, the 5 is tens. 341 + 52 = 393",
-             notes="SAY: 'Look where Tiny wrote 52. The 5 is in the hundreds!' ASK: 'What is the value of the 5 in 52?' (50). 'It goes in the tens.' Rewrite: 1 + 2 = 3, 4 + 5 = 9, 3. 393. 'Line up from the ones.'"),
+             a="No. Dalal put 52 in the hundreds and tens. The 2 is ones, the 5 is tens. 341 + 52 = 393",
+             notes="SAY: 'Look where Dalal wrote 52. The 5 is in the hundreds!' ASK: 'What is the value of the 5 in 52?' (50). 'It goes in the tens.' Rewrite: 1 + 2 = 3, 4 + 5 = 9, 3. 393. 'Line up from the ones.'"),
     ],
     wedo=[
         dict(prompt="Use place value counters. Work out 328 + 36.", svg=side(pvc([(3, 2, 8), (0, 3, 6)]), colm("328", "36")),
@@ -89,7 +89,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line up</b> = ones under ones, tens under tens</li><li><b>value</b> = what a digit is worth</li><li><b>exchange</b> = swap 10 ones for 1 ten</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the value of each digit?”</li><li>“Which column does this digit go in? How do you know?”</li><li>“Do you need to make an exchange?”</li></ul>
 <h4>Routine</h4><p>Say the value of each digit, line up from the ones, add ones then tens then hundreds, exchange when there are 10 or more, read the answer back.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>252 + 23: no exchange; focus on lining up.</li><li>A money problem with one exchange (105 + 87).</li><li>Tiny's mistake: 52 written in the wrong columns.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>252 + 23: no exchange; focus on lining up.</li><li>A money problem with one exchange (105 + 87).</li><li>Dalal's mistake: 52 written in the wrong columns.</li></ol>
 <h4>Watch for</h4><ul><li><b>Lining up from the left (341 + 52 = 861):</b> “What is the value of the 5? Which column?”</li><li><b>Exchanged 1 forgotten:</b> “Add the small 1 too.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A says the value of each digit of the 2-digit number and lines it up, B adds and exchanges; swap.</p>
 <h4>Watch for</h4><ul><li><b>Missing 0 in 820 or 210:</b> “10 ones: write 0, exchange the ten.”</li><li><b>On the number line, jumping 5 not 50:</b> “The 5 in 57 is worth 50.”</li></ul>
@@ -132,9 +132,9 @@ for p, g in zip(L["ido"], [
         ell="Pre-teach “saves” and “altogether”. Frame: “They save QR ___ altogether.”",
         tier2="Base 10 for 105 and 87; ring 10 ones.",
         watch="QR 1812 (12 written in full). Response: “One digit in each column. Exchange the ten.”"),
-    _gd(point="Find the mistake: the digits were not lined up.", say="“Look where Tiny wrote 52.”",
-        student="“Tiny put the 5 in the hundreds, but it has a value of 50.”",
-        ell="Frame: “Tiny put ___ in the ___ column. It should be in the ___ column.”",
+    _gd(point="Find the mistake: the digits were not lined up.", say="“Look where Dalal wrote 52.”",
+        student="“Dalal put the 5 in the hundreds, but it has a value of 50.”",
+        ell="Frame: “Dalal put ___ in the ___ column. It should be in the ___ column.”",
         tier2="Build 52 with base 10; it has no hundreds flat.",
         watch="Agreeing with 861. Response: “Is 52 more than 100? Can it add 5 hundreds?”"),
 ]): p["guide"] = g
@@ -240,7 +240,7 @@ upgrade(L, {
                E("In this problem we add in columns.", col("+", 156, 263))],
     "ido": [E("In this problem we line up a 2-digit number under a 3-digit number.", col("+", 252, 23), pvx(252)),
             E("In this problem Sara and Ali save money.", col("+", 105, 87)),
-            E("In this problem we check Tiny's answer.", col("+", 341, 52))],
+            E("In this problem we check Dalal's answer.", col("+", 341, 52))],
     "wedo": [E("In this problem we add with counters.", pvx(328), col("+", 328, 36)), E("In this problem we count the exchanges.", col("+", 754, 66)),
              E("In this problem we add on a number line.", NLJ(230, 300, [[234, 284, "+50"], [284, 291, "+7"]])),
              E("In this problem a shop gets more dates.", col("+", 168, 42))],
@@ -253,7 +253,7 @@ upgrade(L, {
    "Use rods for 40 + 50; draw 5 groups of 4; build both numbers with counters; share 18 counters into 2 groups.")
 for _sec in ("ido", "wedo"):
     for _p in L[_sec]: _p.setdefault("multistep", False)
-L["wedo"].insert(0, L["ido"].pop(2))   # the Tiny check becomes the first We Do (2 modeled I Do keep the sheet in its cap)
+L["wedo"].insert(0, L["ido"].pop(2))   # the Dalal check becomes the first We Do (2 modeled I Do keep the sheet in its cap)
 
 # ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
 from lessons import _gd as _g0  # noqa: E402
@@ -293,7 +293,7 @@ _sup(L, {
                _add(156, 263, True)],
     "ido": [_add(252, 23, False), _add(105, 87, True)],
     "wedo": [_S(["Build 341 and 52 with base 10.", "Put 52 in the tens and ones. Is there a flat in 52? No.", "Add: 3 hundreds, 9 tens, 3 ones."],
-                ["Draw 52 as 5 sticks and 2 dots.", "Compare with Tiny's columns: 5 sticks are tens, not hundreds."],
+                ["Draw 52 as 5 sticks and 2 dots.", "Compare with Dalal's columns: 5 sticks are tens, not hundreds."],
                 "“52 has no hundreds. The 5 has a value of 50.”", pvx(341), col("+", 341, 52)),
              _add(328, 36, True), _add(754, 66, True),
              _S(["Make 234 with base 10.", "Add 5 rods one at a time: 244, 254, 264, 274, 284.", "Add 7 cubes: 291."],
@@ -444,7 +444,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='I exchange 10 ones for ___ ten.', correct_when='Says it (or points while the adult says it): Ones: 5 + 7 = 12, write 2, exchange 10 ones for 1 ten · Tens: 0 + 8 + 1 = 9 · Hundreds: 1 ...', tool={'k': 'base10', 'a': 105, 'b': 87, 'op': '+'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tiny put 52 in the hundreds and tens. The 2 is ones, the 5 is tens. 341 + 52 = 393', tool={'k': 'base10', 'a': 341, 'b': 52, 'op': '+'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dalal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Dalal put 52 in the hundreds and tens. The 2 is ones, the 5 is tens. 341 + 52 = 393', tool={'k': 'base10', 'a': 341, 'b': 52, 'op': '+'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 328 + 36 with your number cards.', choices=[363, 364, 365], answer=364, correct_when='Shows 364 (number cards, arrow cards or base ten): 8 + 6 = 14: exchange 10 ones for 1 ten · 2 + 3 + 1 = 6 · 3 · 364', tool={'k': 'pvchart', 'digits': 328}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 754 + 66 with your number cards.', choices=[810, 820, 830], answer=820, correct_when='Shows 820 (number cards, arrow cards or base ten): 4 + 6 = 10: write 0, exchange · 5 + 6 + 1 = 12: write 2, exchange · 7 + 1 = 8 · 820 (2 ...', tool={'k': 'base10', 'a': 754, 'b': 66, 'op': '+'}),
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[290, 291, 292], answer=291, correct_when='Points to or taps 291: 234 + 50 = 284 · 284 + 7 = 291', tool={'k': 'numberline', 'from': 230, 'to': 300, 'step': 10, 'labels': [230, 300], 'jumps': [[234, 284, '+50'], [284, 291, '+7']]}),

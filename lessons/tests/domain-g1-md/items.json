@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G1.MD",
  "name": "Measurement and Data",
  "grade": "G1",
@@ -25,13 +25,13 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
      "id": "K_Measure_length_using_objects",
      "title": "Measure length using objects",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "K.MD.A.1",
       "1.MD.A.2"
@@ -61,7 +61,7 @@
     {
      "id": "G1_Compare_lengths_and_heights",
      "title": "Compare lengths and heights",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "1.MD.A.1",
       "2.MD.A.4"
@@ -103,9 +103,21 @@
      ]
     },
     {
+     "id": "G1_Hours_in_a_day",
+     "title": "Hours in a day",
+     "week": "W17",
+     "codes": [
+      "1.MD.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "1.MD.B.3",
       "4.MD.A.1"
@@ -118,25 +130,13 @@
      ]
     },
     {
-     "id": "G1_Hours_in_a_day",
-     "title": "Hours in a day",
-     "week": "W16",
-     "codes": [
-      "1.MD.B.3"
-     ],
-     "tested": false,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
      "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -146,7 +146,7 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "1.MD.C.4"
      ],
@@ -159,7 +159,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -179,10 +179,11 @@
       "1.MD.C.4",
       "2.MD.D.10"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
-      "P"
+      "P",
+      "E"
      ]
     },
     {
@@ -196,13 +197,28 @@
      "tested": false,
      "pacings": [
       "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Bonds_to_10",
+     "title": "Bonds to 10",
+     "week": "W19",
+     "codes": [
+      "1.OA.C.6",
+      "K.OA.A.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
       "P"
      ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -233,6 +249,12 @@
       "where": "DOMAIN.G1.MD Domain pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain",
+      "rule": "coverage",
+      "msg": "1.OA.C.6: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -268,43 +290,49 @@
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain",
       "rule": "sampled",
-      "msg": "\"Compare lengths and heights\" (G1_Compare_lengths_and_heights, W15) has no problem that makes an assessment item"
+      "msg": "\"Compare lengths and heights\" (G1_Compare_lengths_and_heights, W16) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain",
       "rule": "sampled",
-      "msg": "\"Minutes in an hour\" (G1_Minutes_in_an_hour, W16) has no problem that makes an assessment item"
+      "msg": "\"Hours in a day\" (G1_Hours_in_a_day, W17) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain",
       "rule": "sampled",
-      "msg": "\"Hours in a day\" (G1_Hours_in_a_day, W16) has no problem that makes an assessment item"
+      "msg": "\"Minutes in an hour\" (G1_Minutes_in_an_hour, W17) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain",
       "rule": "sampled",
-      "msg": "\"Tables\" (G1_Tables, W17) has no item: the exam samples the lessons"
+      "msg": "\"Make tally charts\" (G1_Make_tally_charts, W17) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain",
       "rule": "sampled",
-      "msg": "\"Draw pictograms (1-1)\" (G1_Draw_pictograms_1_1, W18) has no item: the exam samples the lessons"
+      "msg": "\"Tables\" (G1_Tables, W18) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain",
       "rule": "sampled",
       "msg": "\"Interpret pictograms (1-1)\" (G1_Interpret_pictograms_1_1, W18) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Bonds to 10\" (G1_Bonds_to_10, W19) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g1-md/domain-pre.pdf",
      "key": "domain-g1-md/domain-pre-key.pdf",
      "pages": 3,
@@ -341,7 +369,7 @@
         "id": "K_Measure_length_using_objects",
         "title": "Measure length using objects",
         "url": "/lessons/k-measure-length-using-objects/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "meas",
         "slug": "k-measure-length-using-objects"
@@ -356,7 +384,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -409,7 +437,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -461,7 +489,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -513,7 +541,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -530,8 +558,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 7; 7:30",
+       "answer": "7; 7; 30",
        "accept": [
+        "7; 7; 30",
+        "7, 7, 30",
+        "7; 7:30",
+        "7, 7:30",
         "half past 7; 7:30",
         "half past 7, 7:30"
        ],
@@ -542,7 +574,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-5.png",
        "source_lesson": {
@@ -566,7 +598,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -616,66 +648,13 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
       {
        "id": "DOMAIN_G1_MD-domain-pre-7",
        "n": 7,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Count the tally marks.",
-       "form_prompt": "Count the tally marks.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-7.png",
-       "source_lesson": {
-        "id": "G1_Make_tally_charts",
-        "title": "Make tally charts",
-        "url": "/lessons/g1-make-tally-charts/",
-        "week": "W17",
-        "problem": "You Do 1",
-        "helper": "tally",
-        "slug": "g1-make-tally-charts"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "9": "8",
-        "18": "16"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W15-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_MD-domain-pre-8",
-       "n": 8,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -699,12 +678,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-8.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-7.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "blocks",
         "slug": "g1-block-diagrams"
@@ -721,15 +700,68 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 6, red 4 circles",
+       "answer_full": "blue 6, red 4 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "blank",
+        "slug": "g1-draw-pictograms-1-1"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "5": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W19"
         }
        ]
       }
      ],
-     "week": "W15"
+     "week": "W19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g1-md/domain-post.pdf",
      "key": "domain-g1-md/domain-post-key.pdf",
      "pages": 3,
@@ -767,7 +799,7 @@
         "id": "K_Measure_length_using_objects",
         "title": "Measure length using objects",
         "url": "/lessons/k-measure-length-using-objects/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "meas",
         "slug": "k-measure-length-using-objects"
@@ -782,7 +814,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -835,7 +867,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -890,7 +922,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -942,7 +974,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -959,8 +991,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
+        "9; 9; 30",
+        "9, 9, 30",
+        "9; 9:30",
+        "9, 9:30",
         "half past 9; 9:30",
         "half past 9, 9:30"
        ],
@@ -971,7 +1007,7 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-5.png",
        "source_lesson": {
@@ -995,7 +1031,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
@@ -1045,66 +1081,13 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
         }
        ]
       },
       {
        "id": "DOMAIN_G1_MD-domain-post-7",
        "n": 7,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Count the tally marks.",
-       "form_prompt": "Count the tally marks.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-7.png",
-       "source_lesson": {
-        "id": "G1_Make_tally_charts",
-        "title": "Make tally charts",
-        "url": "/lessons/g1-make-tally-charts/",
-        "week": "W17",
-        "problem": "You Do 1",
-        "helper": "tally",
-        "slug": "g1-make-tally-charts"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "9": "7",
-        "18": "14"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W15-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_MD-domain-post-8",
-       "n": 8,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1128,12 +1111,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-8.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-7.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "blocks",
         "slug": "g1-block-diagrams"
@@ -1150,12 +1133,65 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W15-W18"
+         "weeks": "W15-W19"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 4, red 2 circles",
+       "answer_full": "blue 4, red 2 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-8.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "blank",
+        "slug": "g1-draw-pictograms-1-1"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W19"
         }
        ]
       }
      ],
-     "week": "W18"
+     "week": "W19"
     }
    }
   }
@@ -1166,11 +1202,11 @@
  "blocks": [
   {
    "id": "4",
-   "weeks": "W15-W18"
+   "weeks": "W15-W19"
   }
  ],
  "pre_week": "W15",
- "post_week": "W18",
+ "post_week": "W19",
  "standards_taught": [
   "1.MD.A.1",
   "1.MD.A.2",

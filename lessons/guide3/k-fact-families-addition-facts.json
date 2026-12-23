@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's put the whole first: 8 = 5 + 3.", "ask": "What goes in the box?", "look_for": {"right": "8 = 5 + 3 (then say 8 = 3 + 5)", "mistake": "Says 8 = 5 + 3 is wrong: thinks the whole goes last."}},
   {"n": 10, "say": "Let's swap the parts: 4 + 5.", "ask": "What is 4 + 5?", "look_for": {"right": "4 + 5 = 9", "mistake": "Thinks the whole changes and counts again."}},
   {"n": 11, "say": "Let's read a bar model.", "ask": "What goes in the box?", "look_for": {"right": "10 = 6 + 4 (then say 10 = 4 + 6)", "mistake": "Writes 10 in the box: copies the whole again."}},
-  {"n": 12, "say": "Let's check Tiny: 4 = 9 + 5.", "ask": "Is Tiny right?", "look_for": {"right": "No. 9 is the whole. 9 = 5 + 4 (or 9 = 4 + 5)", "mistake": "Agrees because all the numbers are there."}},
+  {"n": 12, "say": "Let's check Bilal: 4 = 9 + 5.", "ask": "Is Bilal right?", "look_for": {"right": "No. 9 is the whole. 9 = 5 + 4 (or 9 = 4 + 5)", "mistake": "Agrees because all the numbers are there."}},
   {"n": 13, "say": "Let's write the facts when both parts are 5.", "ask": "What goes in the boxes?", "look_for": {"right": "5 + 5 = 10 and 10 = 5 + 5. Only 2 facts", "mistake": "Writes 4 facts for 5 + 5."}},
   {"n": 14, "say": "Turn to page 3 and start at the star.", "ask": "What is 2 + 4?", "look_for": {"right": "2 + 4 = 6", "mistake": "Writes a part in the box, not the whole 6."}},
   {"n": 15, "say": "Your 2 facts must be different.", "ask": "What is your answer?", "look_for": {"right": "2 + 1 = 3 and 1 + 2 = 3", "mistake": "Writing 3 + 2 = 1."}},

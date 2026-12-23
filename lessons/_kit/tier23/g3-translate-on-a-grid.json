@@ -15,7 +15,7 @@
   "c213f7c570": "Fewer: do the 2 right only and say the point. Then do the 3 down.",
   "d0937f26fa": "Fewer: move 1 vertex only, 4 right. Then the other 2.",
   "d6ae7ed58f": "Fewer: count across only and say 5 right. Then count up.",
-  "4c33ba5d25": "Prerequisite first: put the 2 shapes side by side. Ask, same size? Then say true or false.",
+  "2c19ed8975": "Prerequisite first: put the 2 shapes side by side. Ask, same size? Then say true or false.",
   "d774108a75": "Smaller: move (1, 3) 1 square right first. Then 3 squares right.",
   "7d682c4dd4": "Fewer: do the 5 right only and say the point. Then do the 2 up.",
   "86ebff8c51": "Choice of 2: try only 3 right, 3 up and 5 right, 4 up. Ask, which lands on (5, 4)?",

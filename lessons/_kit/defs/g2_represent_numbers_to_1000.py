@@ -76,7 +76,7 @@ L = dict(
              a="5 hundreds, 4 tens, 0 ones"),
         dict(stars=2, prompt="The number is 573. Some pieces are hidden. Find the hidden pieces.", svg=B10(3, 5, 1, s=8),
              work=eqs("{B} hundreds", "{B} tens", "{B} ones"), a="2 hundreds, 2 tens, 2 ones are hidden"),
-        dict(stars=3, wide=True, prompt="Tiny says: “Dana and Aisha make the same number.” Is Tiny right? Circle Yes or No.",
+        dict(stars=3, wide=True, prompt="Tamim says: “Dana and Aisha make the same number.” Is Tamim right? Circle Yes or No.",
              svg=svg.stack(labelled("Dana", B10(2, 2, 2, s=8)), labelled("Aisha", B10(1, 12, 2, s=8)), gap=14),
              work=yes_no() + eq("The number is {B}."), a="Yes. Aisha uses 10 tens for 1 hundred. Both make 222"),
         dict(stars=3, prompt="Complete the part-whole model.", svg=svg.part_whole(540, [500, None]), work="", a="40"),
@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is this one ten or one hundred?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Base 10 on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read base 10 in order, mixed-up pieces, one number with a 0. Leave Dana and Aisha until reading base 10 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 hundreds, 5 tens, 8 ones = 258. Shows: reads base 10 in order.</li><li>307: 3 flats, 7 cubes, 0 tens. Shows: draws a number with an empty place.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 hundreds, 5 tens, 8 ones = 258. Shows: reads base 10 in order.</li></ul>
 <h4>Show call</h4><p>Show 4 flats and 6 cubes. “What number is this? Why is there a 0?” (406.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ hundreds, ___ tens and ___ ones. The number is ___.” “There are no ___, so I write 0.”</p><h4>Support</h4><p>Base 10 and a Hundreds, Tens, Ones chart on the tables.</p>""",
@@ -438,7 +438,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[526, 527, 528], answer=527, correct_when='Shows 527 (number cards, arrow cards or base ten): 527', tool={'k': 'partwhole', 'whole': '?', 'parts': [500, 20, 7], 'answer': 527}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hundreds.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '___ tens.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '___ ones.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}], correct_when='Says 5 hundreds, 4 tens, 0 ones (or holds up the number cards): 5 hundreds, 4 tens, 0 ones', tool={'k': 'base10', 'a': 540, 'op': 'show'}),
         dict(mode='point', prompt='Point to the hidden pieces.', correct_when='Points to 2 hundreds, 2 tens, 2 ones are hidden', tool={'k': 'base10', 'a': 573, 'op': 'show'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. Aisha uses 10 tens for 1 hundred. Both make 222', tool={'k': 'base10', 'a': 222, 'op': 'show'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tamim right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. Aisha uses 10 tens for 1 hundred. Both make 222', tool={'k': 'base10', 'a': 222, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[30, 40, 50], answer=40, correct_when='Shows 40 (the number cards): 40', tool={'k': 'partwhole', 'whole': 540, 'parts': [500, '?'], 'answer': 40}),
     ],
     "exit": [

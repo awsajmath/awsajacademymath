@@ -1,0 +1,530 @@
+{
+ "warm-2": {
+  "goal": "We find: 3 fifths of 25.",
+  "steps": [
+   "Draw a bar for 25 in 5 equal parts.",
+   "Find 1 part: 25 ÷ 5 = 5.",
+   "3 fifths is 3 parts: 3 × 5 = 15.",
+   "So 3 fifths of 25 is 15."
+  ],
+  "why": "1 part is 5, and 3 fifths is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 25 ÷ 5 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "3 fifths of 25 is 15."
+  ],
+  "answer": "3 fifths of 25 is 15."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 6 = ?",
+  "steps": [
+   "Count in 6s, 12 times: 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72.",
+   "That is 12 jumps.",
+   "So 12 × 6 = 72."
+  ],
+  "why": "12 jumps of 6 land on 72.",
+  "say": [
+   "Count in 6s, 12 times.",
+   "12 × 6 = 72."
+  ],
+  "answer": "12 × 6 = 72."
+ },
+ "warm-1": {
+  "goal": "We find: 5,280 rounded to the nearest 100.",
+  "steps": [
+   "5,280 is between 5,200 and 5,300.",
+   "Mark halfway: 5,250.",
+   "5,280 is after halfway.",
+   "5,280 is nearer 5,300 than 5,200.",
+   "So 5,280 rounds to 5,300."
+  ],
+  "why": "5,280 is after halfway, 5,250, so it is nearer 5,300.",
+  "say": [
+   "5,280 is between 5,200 and 5,300.",
+   "It is after halfway.",
+   "5,280 rounds to 5,300."
+  ],
+  "answer": "5,280 rounds to 5,300."
+ },
+ "exit-0": {
+  "goal": "We find: the new vertices after reflecting in the x-axis.",
+  "steps": [
+   "(1, 1) and (3, 1) are 1 square above the x-axis. Count 1 below it.",
+   "(1, 4) is 4 squares above the x-axis. Count 4 below it.",
+   "Each new vertex stays in the same column.",
+   "So the new vertices are (1, −1), (3, −1), (1, −4)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "x stays.",
+   "(1, −1), (3, −1), (1, −4)."
+  ],
+  "answer": "(1, −1) (3, −1) (1, −4)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["arrow", 250, 162, 250, 246, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"]]}, {"k": "own", "marks": [["arrow", 250, 30, 250, 378, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"]]}, {"k": "own", "marks": [["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"], ["path", "M250,250 L338,250 L250,382 Z", "b"]]}, [{"k": "own", "marks": [["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"], ["path", "M250,250 L338,250 L250,382 Z", "b"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:(1, −1)}   {b:(3, −1)}   {b:(1, −4)}", 34]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the coordinates of B.",
+  "steps": [
+   "Count the squares from A (3, 2) straight across to the y-axis: 3.",
+   "Count 3 squares on the other side of the y-axis. Stay in the same row.",
+   "x changes sign. y stays 2.",
+   "So B is (−3, 2)."
+  ],
+  "why": "A reflection is a flip: the image is the same distance from the y-axis on the other side.",
+  "say": [
+   "Same distance, other side.",
+   "A is 3 right.",
+   "B is 3 left: (−3, 2)."
+  ],
+  "answer": "(−3, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the new vertices after reflecting in the y-axis.",
+  "steps": [
+   "(1, 1) is 1 square right of the y-axis. Count 1 left of it.",
+   "(4, 1) is 4 squares right of the y-axis. Count 4 left of it.",
+   "(3, 4) is 3 squares right of the y-axis. Count 3 left of it.",
+   "Each new vertex stays in the same row.",
+   "So the new vertices are (−1, 1), (−4, 1), (−3, 4)."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
+  "say": [
+   "In the y-axis, x changes sign.",
+   "y stays.",
+   "(−1, 1), (−4, 1), (−3, 4)."
+  ],
+  "answer": "(−1, 1) (−4, 1) (−3, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the vertices of the reflected rectangle.",
+  "steps": [
+   "(−4, 1) and (−1, 1) are 1 square above the x-axis. Count 1 below it.",
+   "(−1, 3) and (−4, 3) are 3 squares above the x-axis. Count 3 below it.",
+   "Each new vertex stays in the same column.",
+   "So join (−4, −1), (−1, −1), (−1, −3), (−4, −3) with a ruler."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "x stays.",
+   "Join the 4 new vertices."
+  ],
+  "answer": "(−4, −1) (−1, −1) (−1, −3) (−4, −3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the new coordinates of C.",
+  "steps": [
+   "Count the squares from C (−2, 4) straight down to the x-axis: 4.",
+   "Count 4 squares below the x-axis. Stay in the same column.",
+   "y changes sign. x stays −2.",
+   "So the image of C is (−2, −4)."
+  ],
+  "why": "A reflection is a flip: the image is the same distance from the x-axis on the other side.",
+  "say": [
+   "C is 4 up.",
+   "Its image is 4 down.",
+   "(−2, −4)."
+  ],
+  "answer": "(−2, −4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the vertices of the reflected shape.",
+  "steps": [
+   "(−3, 2) and (1, 2) are 2 squares above the x-axis. Count 2 below it.",
+   "(0, 4) and (−2, 4) are 4 squares above the x-axis. Count 4 below it.",
+   "Each new vertex stays in the same column.",
+   "So join (−3, −2), (1, −2), (0, −4), (−2, −4) with a ruler."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "x stays.",
+   "4 vertices, 4 new vertices."
+  ],
+  "answer": "(−3, −2) (1, −2) (0, −4) (−2, −4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the new coordinates of D.",
+  "steps": [
+   "Count the squares from D (4, 3) straight across to the y-axis: 4.",
+   "Count 4 squares on the other side of the y-axis. Stay in the same row.",
+   "x changes sign. y stays 3.",
+   "So the image of D is (−4, 3)."
+  ],
+  "why": "A reflection is a flip: the image is the same distance from the y-axis on the other side.",
+  "say": [
+   "In the y-axis, x changes sign.",
+   "y stays.",
+   "(4, 3) goes to (−4, 3)."
+  ],
+  "answer": "(−4, 3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the new coordinates of E.",
+  "steps": [
+   "Count the squares from E (2, 5) straight down to the x-axis: 5.",
+   "Count 5 squares below the x-axis. Stay in the same column.",
+   "y changes sign. x stays 2.",
+   "So the image of E is (2, −5)."
+  ],
+  "why": "A reflection is a flip: the image is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "x stays.",
+   "(2, 5) goes to (2, −5)."
+  ],
+  "answer": "(2, −5)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the vertices of the reflected triangle.",
+  "steps": [
+   "(1, 2) and (1, 5) are 1 square right of the y-axis. Count 1 left of it.",
+   "(4, 2) is 4 squares right of the y-axis. Count 4 left of it.",
+   "Each new vertex stays in the same row.",
+   "So join (−1, 2), (−4, 2), (−1, 5) with a ruler."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the y-axis on the other side.",
+  "say": [
+   "In the y-axis, x changes sign.",
+   "y stays.",
+   "One vertex at a time."
+  ],
+  "answer": "(−1, 2) (−4, 2) (−1, 5)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the vertices of the reflected shape.",
+  "steps": [
+   "(1, 1) and (2, 1) are 1 square above the x-axis. Count 1 below it.",
+   "(2, 3) and (4, 3) are 3 squares above the x-axis. Count 3 below it.",
+   "(4, 4) and (1, 4) are 4 squares above the x-axis. Count 4 below it.",
+   "Each new vertex stays in the same column.",
+   "So join the 6 new vertices in order with a ruler."
+  ],
+  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "say": [
+   "In the x-axis, y changes sign.",
+   "Count the vertices first: 6."
+  ],
+  "answer": "(1, −1) (2, −1) (2, −3) (4, −3) (4, −4) (1, −4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 6,005 − 2,348 = .",
+  "steps": [
+   "Write 6,005 over 2,348, ones under ones.",
+   "Ones: 5 is less than 8. No tens or hundreds, so exchange 1 thousand.",
+   "Then exchange 1 hundred and 1 ten: 5 thousands, 9 hundreds, 9 tens, 15 ones.",
+   "Ones: 15 − 8 = 7. Tens: 9 − 4 = 5.",
+   "Hundreds: 9 − 3 = 6. Thousands: 5 − 2 = 3.",
+   "So 6,005 − 2,348 = 3,657."
+  ],
+  "why": "Each exchange gives 10 of the next place down, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 thousand first.",
+   "6,005 − 2,348 = 3,657."
+  ],
+  "answer": "6,005 − 2,348 = 3,657."
+ },
+ "wedo-3": {
+  "goal": "We find: the square's vertices after a reflection in the y-axis.",
+  "steps": [
+   "Plot the square on a grid. The y-axis is the mirror line.",
+   "Start at (2, 1). Count the squares across to the y-axis.",
+   "Count the same number on the other side. Mark the new vertex.",
+   "Do the same for each vertex. Join the new vertices.",
+   "Read each new vertex: x first, then y.",
+   "So the new vertices are (−2, 1), (−5, 1), (−5, 4) and (−2, 4)."
+  ],
+  "why": "Each vertex and its reflection are the same distance from the y-axis, on opposite sides.",
+  "say": [
+   "I count to the y-axis.",
+   "I count the same past it.",
+   "I read x first, then y."
+  ],
+  "answer": "(−2, 1), (−5, 1), (−5, 4), (−2, 4)",
+  "keep": [1, 2, 3, 4, 5, [{"k": "grid", "x": [-6, 6], "y": [-1, 6], "mirror": "x=0", "polys": [{"p": [[2, 1], [5, 1], [5, 4], [2, 4]], "c": "b"}, {"p": [[-2, 1], [-5, 1], [-5, 4], [-2, 4]], "c": "g"}], "pts": [[-2, 1, "", "g"], [-5, 1, "", "g"], [-5, 4, "", "g"], [-2, 4, "", "g"]]}, {"k": "gk", "p": [["eq", "{g:(−2, 1)  (−5, 1)  (−5, 4)  (−2, 4)}", 30]]}]]
+ },
+ "youdo-7": {
+  "goal": "We find: the rectangle's last vertices after 2 reflections.",
+  "steps": [
+   "Plot the rectangle on a grid. First, the y-axis is the mirror line.",
+   "Count from each vertex across to the y-axis. Count the same number on the other side.",
+   "Join the new vertices: (−1, 2), (−4, 2), (−4, 5), (−1, 5).",
+   "Now the x-axis is the mirror line. Count from each new vertex to the x-axis. Count the same number on the other side.",
+   "Join the last vertices. Read each one: x first, then y.",
+   "So the last vertices are (−1, −2), (−4, −2), (−4, −5) and (−1, −5)."
+  ],
+  "why": "Each vertex and its reflection are the same distance from the mirror line, on opposite sides.",
+  "say": [
+   "First the y-axis.",
+   "Then the x-axis.",
+   "I read x first, then y."
+  ],
+  "answer": "After the y-axis: (−1, 2), (−4, 2), (−4, 5), (−1, 5). After the x-axis: (−1, −2), (−4, −2), (−4, −5), (−1, −5).",
+  "keep": [1, 4, [{"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "x=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}], "pts": [[-1, 2, "", "r"], [-4, 2, "", "r"], [-4, 5, "", "r"], [-1, 5, "", "r"]]}, {"k": "gk", "p": [["t", "(−1, 2), (−4, 2), (−4, 5), (−1, 5)", "r", 26]]}], {"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}], "pts": []}, {"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}, {"p": [[-1, -2], [-4, -2], [-4, -5], [-1, -5]], "c": "g"}], "pts": [[-1, -2, "", "g"], [-4, -2, "", "g"], [-4, -5, "", "g"], [-1, -5, "", "g"]]}, [{"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}, {"p": [[-1, -2], [-4, -2], [-4, -5], [-1, -5]], "c": "g"}], "pts": [[-1, -2, "", "g"], [-4, -2, "", "g"], [-4, -5, "", "g"], [-1, -5, "", "g"]]}, {"k": "gk", "p": [["t", "(−1, −2), (−4, −2), (−4, −5), (−1, −5)", "g", 26]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the point after the reflection.",
+  "steps": [
+   "The mirror is the y-axis. The point goes straight across.",
+   "x was 3 left: −3. Now it is 3 right: 3.",
+   "y is the height. It stays 2.",
+   "So the new point is (3, 2). Only x changes sign."
+  ],
+  "why": "Going across the y-axis changes left to right. The height stays the same.",
+  "say": [
+   "The mirror is the y-axis.",
+   "x changes sign.",
+   "y stays the same."
+  ],
+  "answer": "(3, 2). Only x changes sign.",
+  "pic": {
+   "fp": "1p2derm",
+   "make": [
+    ["Put a pencil on the y-axis. It is the mirror. Put a counter on (−3, 2).", {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, "(−3, 2)"]]}],
+    ["Count the squares from the counter to the mirror: 3.", {"+": 1, "arrows": [[-3, 2, 0, 2, "3"]], "pts": [[-3, 2, ""]]}],
+    ["Count 3 squares past the mirror. Put a new counter there. Read where it is.", {"+": 1, "arrows": [[-3, 2, 0, 2, "3"], [0, 2, 3, 2, "3"]], "pts": [[-3, 2, ""], [3, 2, "?"]]}]
+   ],
+   "see": [
+    ["Draw (−3, 2). The y-axis is the mirror. It goes up and down.", {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, "(−3, 2)"]]}],
+    ["Go straight across to the mirror. That is 3 squares.", {"+": 1, "arrows": [[-3, 2, 0, 2, "3"]], "pts": [[-3, 2, ""]]}],
+    ["Go 3 squares past the mirror. The new point is there.", {"+": 1, "arrows": [[-3, 2, 0, 2, "3"], [0, 2, 3, 2, "3"]], "pts": [[-3, 2, ""], [3, 2, "?"]]}],
+    ["Look at the height. Both points are 2 up. Look at the side. Left is now right.", {"+": 1, "arrows": [[0, 0, 0, 2, "2"], [-3, 2, 3, 2]], "pts": [[-3, 2, "(−3, 2)"], [3, 2, "?"]]}],
+    ["So write x and y of the new point. Tell which number changed its sign.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, ""]], "arrows": [[-3, 2, 0, 2, "3"]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, ""], [3, 2, "?"]], "arrows": [[-3, 2, 0, 2, "3"], [0, 2, 3, 2, "3"]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, "(−3, 2)"], [3, 2, "?"]], "arrows": [[0, 0, 0, 2, "2"], [-3, 2, 3, 2]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, "(−3, 2)"], [3, 2, "(3, 2)", "b"]], "arrows": [[0, 0, 0, 2, "2"], [-3, 2, 3, 2]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We decide: which number is further left.",
+  "steps": [
+   "−3 is 3 jumps to the left of 0.",
+   "2 is 2 jumps to the right of 0.",
+   "So −3 is further left. Circle −3."
+  ],
+  "why": "Negative numbers are left of 0. Positive numbers are right of 0.",
+  "say": [
+   "−3 is left of 0.",
+   "2 is right of 0."
+  ],
+  "answer": "−3 is further left.",
+  "pic": {
+   "fp": "1wrnws6",
+   "see": [
+    ["Draw a number line with 0 in the middle. Negative numbers are left of 0.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "ring": [0]}],
+    ["Mark both numbers. −3 is 3 jumps left of 0. 2 is 2 jumps right of 0.", {"+": 1, "jumps": [[0, -3, "3 left"], [0, 2, "2 right"]], "pts": [[-3, null], [2, null, "g"]]}],
+    ["So circle the number that is nearer the left end of the line.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "line", "lo": -5, "hi": 5, "step": 1, "ring": [0], "jumps": [[0, -3, "3 left"], [0, 2, "2 right"]], "pts": [[-3, null], [2, null, "g"]]},
+    {"k": "line", "lo": -5, "hi": 5, "step": 1, "ring": [0], "jumps": [[0, -3, "3 left"], [0, 2, "2 right"]], "pts": [[-3, null], [2, null, "g"]]},
+    {"k": "line", "lo": -5, "hi": 5, "step": 1, "ring": [-3], "jumps": [[0, -3, "3 left"], [0, 2, "2 right"]], "pts": [[-3, null], [2, null, "g"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 0 − 4.",
+  "steps": [
+   "Start at 0.",
+   "Go back 4 jumps of 1: −1, −2, −3 ...",
+   "So the 4th jump lands on −4. 0 − 4 = −4."
+  ],
+  "why": "When we go back from 0, we get to the negative numbers.",
+  "say": [
+   "Start at 0.",
+   "Go back 4 jumps.",
+   "We land on −4."
+  ],
+  "answer": "0 − 4 = −4.",
+  "pic": {
+   "fp": "3hmsp",
+   "see": [
+    ["Start at 0 on the number line.", {"k": "line", "lo": -6, "hi": 2, "step": 1, "lab": [-6, -5, -3, -2, -1, 0, 1, 2], "pts": [[0, null]]}],
+    ["Jump back 1 at a time: −1, −2, −3 ...", {"+": 1, "jumps": [[0, -1, "1"], [-1, -2, "2"], [-2, -3, "3"]]}],
+    ["So make the 4th jump. Write the number where you land.", {"+": 1, "jumps": [[0, -1, "1"], [-1, -2, "2"], [-2, -3, "3"], [-3, -4, "4"]], "ask": [-4]}]
+   ]
+  },
+  "fill": ["−4"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is Rania right?",
+  "steps": [
+   "The mirror is the y-axis. The point goes straight across.",
+   "x changes from 4 to −4.",
+   "y stays −1. The point does not go up.",
+   "Rania changed y too: −1 to 1. That is the mistake.",
+   "So the answer is No. The new point is (−4, −1)."
+  ],
+  "why": "Across the y-axis only x changes sign. The height stays the same.",
+  "say": [
+   "The mirror is the y-axis.",
+   "Only x changes sign.",
+   "y stays −1."
+  ],
+  "answer": "No. In the y-axis only x changes: (−4, −1).",
+  "pic": {
+   "fp": "jnoavy",
+   "make": [
+    ["Put a pencil on the y-axis. It is the mirror. Put a counter on (4, −1).", {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"]]}],
+    ["Count the squares straight across to the mirror: 4.", {"+": 1, "arrows": [[4, -1, 0, -1]]}],
+    ["Count 4 squares past the mirror. Put a new counter there. Did it go up or down?", {"+": 1, "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]], "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"]]}]
+   ],
+   "see": [
+    ["Draw (4, −1). The mirror is the y-axis.", {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"]]}],
+    ["Go straight across: 4 squares to the mirror and 4 past it.", {"+": 1, "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]], "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"]]}],
+    ["Now mark Rania's point, (−4, 1). Go 4 left and 1 up.", {"+": 1, "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"], [-4, 1, "Rania", "p"]]}],
+    ["So check: is Rania's point at the ? box? Circle Yes or No. Tell why.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"], [-4, 1, "Rania", "p"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"], [-4, 1, "Rania", "p"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "(−4, −1)", "b"], [-4, 1, "Rania", "p"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: where (−3, 5) goes.",
+  "steps": [
+   "The mirror is the x-axis. The point goes straight down.",
+   "x stays −3.",
+   "y was 5 up. Now it is 5 down: −5.",
+   "So the new point is b) (−3, −5)."
+  ],
+  "why": "Going across the x-axis changes up to down. Left and right stay the same.",
+  "say": [
+   "The mirror is the x-axis.",
+   "y changes sign.",
+   "x stays the same."
+  ],
+  "answer": "The new point is b) (−3, −5).",
+  "pic": {
+   "fp": "xz4egp",
+   "make": [
+    ["Put a pencil on the x-axis. It is the mirror. Put a counter on (−3, 5).", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "mirror": "y=0", "pts": [[-3, 5, "(−3, 5)"]]}],
+    ["Count the squares straight down to the mirror: 5.", {"+": 1, "arrows": [[-3, 5, -3, 0, "5"]]}],
+    ["Count 5 squares past the mirror. Put a new counter there. Read where it is.", {"+": 1, "arrows": [[-3, 5, -3, 0, "5"], [-3, 0, -3, -5, "5"]], "pts": [[-3, 5, "(−3, 5)"], [-3, -5, "?"]]}]
+   ],
+   "see": [
+    ["Draw (−3, 5). The x-axis is the mirror. It goes across.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "mirror": "y=0", "pts": [[-3, 5, "(−3, 5)"]]}],
+    ["Go straight down: 5 squares to the mirror and 5 past it.", {"+": 1, "arrows": [[-3, 5, -3, 0, "5"], [-3, 0, -3, -5, "5"]], "pts": [[-3, 5, "(−3, 5)"], [-3, -5, "?"]]}],
+    ["Look at x. Both points are 3 left of the y-axis. Only the height is new.", {"+": 1, "arrows": [[0, 5, -3, 5, "3"], [0, -5, -3, -5, "3"]], "pts": [[-3, 5, ""], [-3, -5, "?"]]}],
+    ["So read x, then y, at the ? box. Circle that point.", {"+": 1, "arrows": [[-3, 5, -3, -5]], "pts": [[-3, 5, "(−3, 5)"], [-3, -5, "?"]]}]
+   ]
+  },
+  "fill": ["(−3, −5)"]
+ },
+ "youdo-5": {
+  "goal": "We find: the points (2, 3) can move to.",
+  "steps": [
+   "In the y-axis x changes sign: (−2, 3). Yes.",
+   "In the x-axis y changes sign: (2, −3). Yes.",
+   "(−2, −3): both signs change. That needs 2 mirrors. No.",
+   "(3, 2): the numbers changed places. That is not this reflection. No.",
+   "So the points are (−2, 3) and (2, −3)."
+  ],
+  "why": "One reflection in an axis changes the sign of only one number.",
+  "say": [
+   "In the y-axis x changes sign.",
+   "In the x-axis y changes sign.",
+   "One mirror, one change."
+  ],
+  "answer": "(−2, 3) and (2, −3).",
+  "pic": {
+   "fp": "wxlq6l",
+   "make": [
+    ["Put a counter on (2, 3). Put a pencil on the y-axis. It is the mirror.", {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "x=0", "pts": [[2, 3, "(2, 3)"]]}],
+    ["Count 2 squares across to the mirror and 2 past it. Put a counter there.", {"+": 1, "arrows": [[2, 3, 0, 3, "2"], [0, 3, -2, 3, "2"]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"]]}],
+    ["Now put the pencil on the x-axis. Start at (2, 3) again.", {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "y=0", "pts": [[2, 3, "(2, 3)"]]}],
+    ["Count 3 squares down to the mirror and 3 past it. Put a counter there.", {"+": 1, "arrows": [[2, 3, 2, 0, "3"], [2, 0, 2, -3, "3"]], "pts": [[2, 3, "(2, 3)"], [2, -3, "?"]]}]
+   ],
+   "see": [
+    ["Draw (2, 3) on a grid.", {"k": "grid", "x": [-4, 4], "y": [-4, 4], "pts": [[2, 3, "(2, 3)"]]}],
+    ["Mirror 1 is the y-axis. Go straight across, the same number of squares.", {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "x=0", "arrows": [[2, 3, -2, 3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"]]}],
+    ["Mirror 2 is the x-axis. Go straight down, the same number of squares.", {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "y=0", "arrows": [[2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [2, -3, "?"]]}],
+    ["See both arrows on one grid. Only 1 number changes its sign each time.", {"k": "grid", "x": [-4, 4], "y": [-4, 4], "arrows": [[2, 3, -2, 3], [2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"], [2, -3, "?"]]}],
+    ["So circle every point that is at a ? box.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "x=0", "arrows": [[2, 3, -2, 3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"]]},
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "y=0", "arrows": [[2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [2, -3, "?"]]},
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "arrows": [[2, 3, -2, 3], [2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"], [2, -3, "?"]]},
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "arrows": [[2, 3, -2, 3], [2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"], [2, -3, "?"]]},
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "arrows": [[2, 3, -2, 3], [2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "(−2, 3)", "b"], [2, -3, "(2, −3)", "b"]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is each reflection right?",
+  "steps": [
+   "(5, 2) in the y-axis: x changes sign. It is (−5, 2). True.",
+   "(−1, −4) in the x-axis: y changes sign. It is (−1, 4). True.",
+   "(−6, 1) in the y-axis: x changes sign. It is (6, 1), not (−6, −1). False.",
+   "So the answers are True, True, False."
+  ],
+  "why": "In the y-axis only x changes sign. In the x-axis only y changes sign.",
+  "say": [
+   "Find the mirror first.",
+   "In the y-axis x changes sign.",
+   "In the x-axis y changes sign."
+  ],
+  "answer": "True. True. False (it is (6, 1)).",
+  "pic": {
+   "fp": "7zdkqw",
+   "make": [
+    ["Put a pencil on the y-axis and a counter on (5, 2). Count 5 to the mirror and 5 past it.", {"k": "grid", "x": [-6, 6], "y": [-5, 5], "mirror": "x=0", "arrows": [[5, 2, 0, 2, "5"], [0, 2, -5, 2, "5"]], "pts": [[5, 2, "(5, 2)"], [-5, 2, "?"]]}],
+    ["Move the pencil to the x-axis. Put a counter on (−1, −4). Count 4 up to the mirror and 4 past it.", {"k": "grid", "x": [-6, 6], "y": [-5, 5], "mirror": "y=0", "arrows": [[-1, -4, -1, 0, ""], [-1, 0, -1, 4, ""]], "pts": [[-1, -4, "(−1, −4)"], [-1, 4, "?"]]}],
+    ["Put the pencil on the y-axis. Put a counter on (−6, 1). Count 6 to the mirror and 6 past it.", {"k": "grid", "x": [-6, 6], "y": [-5, 5], "mirror": "x=0", "arrows": [[-6, 1, 0, 1, "6"], [0, 1, 6, 1, "6"]], "pts": [[-6, 1, "(−6, 1)"], [6, 1, "?"]]}]
+   ],
+   "see": [
+    ["Mirror: y-axis. Reflect (5, 2) straight across. Mark the card's point in green, (−5, 2).", {"k": "grid", "x": [-6, 6], "y": [-5, 5], "mirror": "x=0", "arrows": [[5, 2, -5, 2]], "pts": [[5, 2, "(5, 2)"], [-5, 2, "card (−5, 2)", "g"]]}],
+    ["Mirror: x-axis. Reflect (−1, −4) straight up. Mark the card's point in green, (−1, 4).", {"k": "grid", "x": [-6, 6], "y": [-5, 5], "mirror": "y=0", "arrows": [[-1, -4, -1, 4]], "pts": [[-1, -4, "(−1, −4)"], [-1, 4, "card (−1, 4)", "g"]]}],
+    ["Mirror: y-axis. Reflect (−6, 1) straight across. Mark the card's point in green, (−6, −1).", {"k": "grid", "x": [-6, 6], "y": [-5, 5], "mirror": "x=0", "arrows": [[-6, 1, 6, 1]], "pts": [[-6, 1, "(−6, 1)"], [-6, -1, "", "g"], [6, 1, "?"]], "polys": [{"p": [[-4.1, -1.75], [-4.1, -1.75], [-4.1, -1.75]], "c": "g", "t": "card (−6, −1)", "dash": 1}]}],
+    ["So circle True when the card has the correct point. Circle False when it does not.", {"k": "tab", "head": ["start", "mirror", "what changes", "the card says"], "rows": [["(5, 2)", "y-axis", "x changes sign", "(−5, 2)"], ["(−1, −4)", "x-axis", "y changes sign", "(−1, 4)"], ["(−6, 1)", "y-axis", "x changes sign", "(−6, −1)"]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the coordinates of B.",
+  "steps": [
+   "Go across first: 2 left. Left of 0 is negative.",
+   "Then go up: 1 up. Above 0 is positive.",
+   "Write across first, then up.",
+   "So B is at (−2, 1)."
+  ],
+  "why": "The first number is across. The second number is up or down.",
+  "say": [
+   "Across first, then up.",
+   "2 left is negative 2.",
+   "1 up is 1."
+  ],
+  "answer": "B is at (−2, 1).",
+  "pic": {
+   "fp": "s7z0qx",
+   "see": [
+    ["Look at point B. Start at 0. Which way do we go first: across or up?", {"k": "own", "marks": [["dot", 162, 162, "r"], ["ring", 54, 82, 62, 50]], "crop": [14, 4, 304, 304]}],
+    ["Go across first: 2 left. Numbers to the left of 0 are negative.", {"k": "own", "marks": [["arrow", 162, 162, 74, 162, "r"]], "crop": [14, 4, 304, 304]}],
+    ["Then go 1 up. Numbers above 0 are positive.", {"k": "own", "marks": [["arrow", 162, 162, 74, 162, "r"], ["arrow", 74, 162, 74, 122, "g"]], "crop": [14, 4, 304, 304]}],
+    ["So write the across number first, then the up number.", [{"k": "own", "marks": [["arrow", 162, 162, 74, 162, "r"], ["arrow", 74, 162, 74, 122, "g"]], "crop": [14, 4, 304, 304], "h": 260}, {"k": "eq", "rows": ["B is at ( ? , ? )"]}]]
+   ]
+  },
+  "fill": ["−2", "1"]
+ }
+}

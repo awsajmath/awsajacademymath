@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W14",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W13",
+     "week": "W16",
      "codes": [
       "4.NF.B.4"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
      "title": "Multiply a non-unit fraction by an integer",
-     "week": "W13",
+     "week": "W16",
      "codes": [
       "4.NF.B.4"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Multiply_a_mixed_number_by_an_integer",
      "title": "Multiply a mixed number by an integer",
-     "week": "W14",
+     "week": "W16",
      "codes": [
       "4.NF.B.4"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Calculate_a_fraction_of_a_quantity",
      "title": "Calculate a fraction of a quantity",
-     "week": "W14",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G4_Fraction_of_an_amount",
      "title": "Fraction of an amount",
-     "week": "W14",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -77,7 +77,7 @@
     {
      "id": "G4_Find_the_whole",
      "title": "Find the whole",
-     "week": "W14",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -86,7 +86,7 @@
     {
      "id": "G4_Use_fractions_as_operators",
      "title": "Use fractions as operators",
-     "week": "W14",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -161,7 +161,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-b/standard-pre.pdf",
      "key": "g4-fractions-b/standard-pre-key.pdf",
      "pages": 5,
@@ -176,13 +176,14 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Write the multiplication.",
-       "form_prompt": "Write the multiplication.",
+       "form_prompt": "Write the multiplication. 4 × 1/7 = ___ Type the fraction.",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "text",
        "choices": [],
        "answer": "4/7",
        "accept": [
-        "4/7"
+        "4/7",
+        "4 × 1/7 = 4/7"
        ],
        "paper_answer": "4/7",
        "answer_full": "4/7",
@@ -198,7 +199,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -236,7 +237,7 @@
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "frac_lots"
        },
@@ -252,13 +253,16 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Multiply 1 1/9 × 4. Partition first.",
-       "form_prompt": "Multiply 1 1/9 × 4. Partition first. 1 1/9 × 4 = (a) ___ (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Multiply 1 1/9 × 4. Partition first. 1 1/9 × 4 = ___ Type the mixed number, like 2 1/3.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "4 4/9",
        "accept": [
-        "4 4/9"
+        "4 4/9",
+        "4; 4/9",
+        "4, 4/9",
+        "4 + 4/9"
        ],
        "paper_answer": "4 4/9",
        "answer_full": "4 4/9",
@@ -274,7 +278,7 @@
         "id": "G4_Multiply_a_mixed_number_by_an_integer",
         "title": "Multiply a mixed number by an integer",
         "url": "/lessons/g4-multiply-a-mixed-number-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -315,7 +319,7 @@
         "id": "G4_Calculate_a_fraction_of_a_quantity",
         "title": "Calculate a fraction of a quantity",
         "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "share_bar"
        },
@@ -353,7 +357,7 @@
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "BM"
        },
@@ -391,7 +395,7 @@
         "id": "G4_Find_the_whole",
         "title": "Find the whole",
         "url": "/lessons/g4-find-the-whole/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "bar2"
        },
@@ -430,7 +434,7 @@
         "id": "G4_Use_fractions_as_operators",
         "title": "Use fractions as operators",
         "url": "/lessons/g4-use-fractions-as-operators/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "bar2"
        },
@@ -446,7 +450,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-b/standard-post.pdf",
      "key": "g4-fractions-b/standard-post-key.pdf",
      "pages": 3,
@@ -461,12 +465,16 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Write the answer as an improper fraction and as a mixed number.",
-       "form_prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form_prompt": "Write the answer as an improper fraction and as a mixed number. 5 × 1/3 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/3 = 1 2/3",
+       "answer": "5/3; 1 2/3",
        "accept": [
+        "5/3; 1 2/3",
+        "5/3, 1 2/3",
+        "5/3; 1; 2/3",
+        "5/3, 1, 2/3",
         "5/3 = 1 2/3"
        ],
        "paper_answer": "5/3 = 1 2/3",
@@ -483,7 +491,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -521,7 +529,7 @@
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -537,13 +545,20 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Multiply 1 1/6 × 4. Partition first.",
-       "form_prompt": "Multiply 1 1/6 × 4. Partition first. 1 1/6 × 4 = (a) ___ (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Multiply 1 1/6 × 4. Partition first. 1 1/6 × 4 = ___ Type the mixed number, like 2 1/3.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "4 4/6",
        "accept": [
-        "4 4/6"
+        "4 4/6",
+        "4 2/3",
+        "4; 4/6",
+        "4, 4/6",
+        "4; 2/3",
+        "4, 2/3",
+        "4 + 4/6",
+        "4 + 2/3"
        ],
        "paper_answer": "4 4/6",
        "answer_full": "4 4/6",
@@ -559,7 +574,7 @@
         "id": "G4_Multiply_a_mixed_number_by_an_integer",
         "title": "Multiply a mixed number by an integer",
         "url": "/lessons/g4-multiply-a-mixed-number-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -601,7 +616,7 @@
         "id": "G4_Calculate_a_fraction_of_a_quantity",
         "title": "Calculate a fraction of a quantity",
         "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "share_bar"
        },
@@ -639,7 +654,7 @@
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "BM"
        },
@@ -654,33 +669,39 @@
        ],
        "review": false,
        "ccss_label": "4.NF.B.4",
-       "prompt": "2/3 of a number is 30. Find the whole.",
-       "form_prompt": "2/3 of a number is 30. Find the whole. 1 part = (a) ___ The whole is (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "15; 45",
-       "accept": [
-        "15; 45",
-        "15, 45"
+       "prompt": "Circle the answer.",
+       "form_prompt": "Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 7/3",
+        "b) 7/21",
+        "c) 1/21",
+        "d) 8/3"
        ],
-       "paper_answer": "45",
-       "answer_full": "15. 45.",
+       "answer": "a) 7/3",
+       "accept": [
+        "a) 7/3",
+        "a",
+        "7/3"
+       ],
+       "paper_answer": "a) 7/3",
+       "answer_full": "a) 7/3 (= 2 1/3)",
        "points": 1,
-       "help": "Say: \"2/3 of a number is 30. Find the whole.\" Point to the picture. Read the answer line: \"1 part = blank The whole is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"2/3 of a number is 30. Find the whole.\" Point to the picture. Read the answer line: \"1 part = blank The whole is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 7/3\", \"b) 7/21\", \"c) 1/21\", \"d) 8/3\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 7/3\", \"b) 7/21\", \"c) 1/21\", \"d) 8/3\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 part = ___ The whole is ___",
+       "answer_line": "a) 7/3 b) 7/21 c) 1/21 d) 8/3",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-post-6.png",
        "source_lesson": {
-        "id": "G4_Find_the_whole",
-        "title": "Find the whole",
-        "url": "/lessons/g4-find-the-whole/",
-        "week": "W14",
-        "problem": "You Do 2",
-        "helper": "bar2"
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W16",
+        "problem": "You Do 5",
+        "helper": "E"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -717,7 +738,7 @@
         "id": "G4_Use_fractions_as_operators",
         "title": "Use fractions as operators",
         "url": "/lessons/g4-use-fractions-as-operators/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "bar2"
        },
@@ -735,12 +756,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W15",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W15",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -791,7 +812,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-b/priority-pre.pdf",
      "key": "g4-fractions-b/priority-pre-key.pdf",
      "pages": 3,
@@ -806,13 +827,14 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Write the multiplication.",
-       "form_prompt": "Write the multiplication.",
+       "form_prompt": "Write the multiplication. 4 × 1/7 = ___ Type the fraction.",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "text",
        "choices": [],
        "answer": "4/7",
        "accept": [
-        "4/7"
+        "4/7",
+        "4 × 1/7 = 4/7"
        ],
        "paper_answer": "4/7",
        "answer_full": "4/7",
@@ -828,7 +850,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -844,12 +866,16 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Write the answer as an improper fraction and as a mixed number.",
-       "form_prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form_prompt": "Write the answer as an improper fraction and as a mixed number. 5 × 1/3 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/3 = 1 2/3",
+       "answer": "5/3; 1 2/3",
        "accept": [
+        "5/3; 1 2/3",
+        "5/3, 1 2/3",
+        "5/3; 1; 2/3",
+        "5/3, 1, 2/3",
         "5/3 = 1 2/3"
        ],
        "paper_answer": "5/3 = 1 2/3",
@@ -866,7 +892,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -882,13 +908,18 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Write the answer as a mixed number.",
-       "form_prompt": "Write the answer as a mixed number.",
+       "form_prompt": "Write the answer as a mixed number. 3 × 3/4 = ___ Type the mixed number, like 2 1/3.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/4 = 2 1/4",
+       "answer": "2 1/4",
        "accept": [
-        "9/4 = 2 1/4"
+        "2 1/4",
+        "2; 1/4",
+        "2, 1/4",
+        "9/4 = 2 1/4",
+        "9/4; 2 1/4",
+        "9/4, 2 1/4"
        ],
        "paper_answer": "9/4 = 2 1/4",
        "answer_full": "9/4 = 2 1/4",
@@ -904,7 +935,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -916,7 +947,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 8"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-b/priority-post.pdf",
      "key": "g4-fractions-b/priority-post-key.pdf",
      "pages": 2,
@@ -931,13 +962,25 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Use the number line. Write the answer 2 ways.",
-       "form_prompt": "Use the number line. Write the answer 2 ways.",
+       "form_prompt": "Use the number line. Write the answer 2 ways. 6 × 1/4 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/4 = 1 2/4",
+       "answer": "6/4; 1 2/4",
        "accept": [
-        "6/4 = 1 2/4"
+        "6/4; 1 2/4",
+        "6/4, 1 2/4",
+        "6/4; 1; 2/4",
+        "6/4, 1, 2/4",
+        "6/4 = 1 2/4",
+        "6/4; 1 1/2",
+        "6/4, 1 1/2",
+        "6/4; 1; 1/2",
+        "6/4, 1, 1/2",
+        "6/4 = 1 1/2",
+        "3/2; 1 1/2",
+        "3/2, 1 1/2",
+        "3/2 = 1 1/2"
        ],
        "paper_answer": "6/4 = 1 2/4",
        "answer_full": "6/4 = 1 2/4",
@@ -953,7 +996,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "HOPS"
        },
@@ -998,7 +1041,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "You Do 5",
         "helper": "E"
        },
@@ -1036,7 +1079,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "Constant"
        },
@@ -1050,12 +1093,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W14",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W14",
+     "week": "W16",
      "codes": [
       "4.NF.B.4"
      ],
@@ -1106,7 +1149,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-b/essential-pre.pdf",
      "key": "g4-fractions-b/essential-pre-key.pdf",
      "pages": 3,
@@ -1121,13 +1164,14 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Write the multiplication.",
-       "form_prompt": "Write the multiplication.",
+       "form_prompt": "Write the multiplication. 4 × 1/7 = ___ Type the fraction.",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "text",
        "choices": [],
        "answer": "4/7",
        "accept": [
-        "4/7"
+        "4/7",
+        "4 × 1/7 = 4/7"
        ],
        "paper_answer": "4/7",
        "answer_full": "4/7",
@@ -1143,7 +1187,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -1159,12 +1203,16 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Write the answer as an improper fraction and as a mixed number.",
-       "form_prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form_prompt": "Write the answer as an improper fraction and as a mixed number. 5 × 1/3 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/3 = 1 2/3",
+       "answer": "5/3; 1 2/3",
        "accept": [
+        "5/3; 1 2/3",
+        "5/3, 1 2/3",
+        "5/3; 1; 2/3",
+        "5/3, 1, 2/3",
         "5/3 = 1 2/3"
        ],
        "paper_answer": "5/3 = 1 2/3",
@@ -1181,7 +1229,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -1197,13 +1245,18 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Write the answer as a mixed number.",
-       "form_prompt": "Write the answer as a mixed number.",
+       "form_prompt": "Write the answer as a mixed number. 3 × 3/4 = ___ Type the mixed number, like 2 1/3.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/4 = 2 1/4",
+       "answer": "2 1/4",
        "accept": [
-        "9/4 = 2 1/4"
+        "2 1/4",
+        "2; 1/4",
+        "2, 1/4",
+        "9/4 = 2 1/4",
+        "9/4; 2 1/4",
+        "9/4, 2 1/4"
        ],
        "paper_answer": "9/4 = 2 1/4",
        "answer_full": "9/4 = 2 1/4",
@@ -1219,7 +1272,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1231,7 +1284,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 8"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-b/essential-post.pdf",
      "key": "g4-fractions-b/essential-post-key.pdf",
      "pages": 2,
@@ -1246,13 +1299,25 @@
        "review": false,
        "ccss_label": "4.NF.B.4",
        "prompt": "Use the number line. Write the answer 2 ways.",
-       "form_prompt": "Use the number line. Write the answer 2 ways.",
+       "form_prompt": "Use the number line. Write the answer 2 ways. 6 × 1/4 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/4 = 1 2/4",
+       "answer": "6/4; 1 2/4",
        "accept": [
-        "6/4 = 1 2/4"
+        "6/4; 1 2/4",
+        "6/4, 1 2/4",
+        "6/4; 1; 2/4",
+        "6/4, 1, 2/4",
+        "6/4 = 1 2/4",
+        "6/4; 1 1/2",
+        "6/4, 1 1/2",
+        "6/4; 1; 1/2",
+        "6/4, 1, 1/2",
+        "6/4 = 1 1/2",
+        "3/2; 1 1/2",
+        "3/2, 1 1/2",
+        "3/2 = 1 1/2"
        ],
        "paper_answer": "6/4 = 1 2/4",
        "answer_full": "6/4 = 1 2/4",
@@ -1268,7 +1333,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "HOPS"
        },
@@ -1313,7 +1378,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 5",
         "helper": "E"
        },
@@ -1351,7 +1416,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "Constant"
        },
@@ -1467,13 +1532,13 @@
     "review": false,
     "ccss_label": "1.G.A.3",
     "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-    "form": "rephrased",
-    "kind": "text",
+    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "middle",
+    "answer": "1",
     "accept": [
-     "middle"
+     "1"
     ],
     "paper_answer": "A line down the middle, across the middle or corner to corner",
     "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -1553,20 +1618,19 @@
     ],
     "review": false,
     "ccss_label": "2.G.A.3",
-    "prompt": "All 3 parts are shaded. Complete.",
-    "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "prompt": "All the parts are shaded. Complete.",
+    "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "3",
     "accept": [
-     "1"
+     "3"
     ],
     "paper_answer": "3 thirds = 1 whole",
     "answer_full": "3 thirds = 1 whole",
     "points": 1,
-    "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "___ thirds = 1 whole",
     "scoring": "auto",
@@ -1641,13 +1705,14 @@
     "review": false,
     "ccss_label": "3.NF.A.2",
     "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-    "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
+    "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are (a) ___ equal intervals. Each interval is (b) ___ (type a fraction with a /). Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "4 equal intervals",
+    "answer": "4; 1/4",
     "accept": [
-     "4 equal intervals"
+     "4; 1/4",
+     "4, 1/4"
     ],
     "paper_answer": "4 equal intervals",
     "answer_full": "4 equal intervals. Each interval is 1/4.",

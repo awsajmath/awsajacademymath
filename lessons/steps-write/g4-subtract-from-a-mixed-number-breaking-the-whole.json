@@ -1,0 +1,526 @@
+{
+ "warm-2": {
+  "goal": "We find: how long from 3:40 to 4:15.",
+  "steps": [
+   "Jump to 4:00: 20 minutes.",
+   "Jump to 4:15: 15 minutes.",
+   "Add the jumps: 20 + 15 = 35 minutes.",
+   "So from 3:40 to 4:15 is 35 minutes."
+  ],
+  "why": "The jumps 20 minutes + 15 minutes make 35 minutes.",
+  "say": [
+   "Start at 3:40.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 3:40 to 4:15 is 35 minutes."
+ },
+ "warm-1": {
+  "goal": "We decide: which numbers are multiples of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "12 is in the count. Yes.",
+   "16 is between 12 and 18. No.",
+   "24 is in the count. Yes.",
+   "33 is between 30 and 36. No.",
+   "So circle 12 and 24."
+  ],
+  "why": "12 = 6 × 2 and 24 = 6 × 4. 16 and 33 are not in the 6s count.",
+  "say": [
+   "Count in 6s.",
+   "12 and 24 are in the count.",
+   "Circle 12 and 24."
+  ],
+  "answer": "12 and 24 are multiples of 6.",
+  "pic": {
+   "fp": "1re3rhz",
+   "see": [
+    ["Draw a number line. Jump in 6s from 0 to 36. Each landing number is a multiple of 6.", {"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": 6, "jumps": [[0, 6], [6, 12], [12, 18], [18, 24], [24, 30], [30, 36]]}],
+    ["Put a dot on 12, 16, 24 and 33. Does a jump of 6 land there?", {"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": [0, 6, 12, 16, 18, 24, 30, 33, 36], "jumps": [[0, 6], [6, 12], [12, 18], [18, 24], [24, 30], [30, 36]], "pts": [[12, null, "r"], [16, null, "r"], [24, null, "r"], [33, null, "r"]]}],
+    ["So circle the numbers where a jump lands.", [{"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": [0, 6, 12, 16, 18, 24, 30, 33, 36], "jumps": [[0, 6], [6, 12], [12, 18], [18, 24], [24, 30], [30, 36]], "pts": [[12, null, "r"], [16, null, "r"], [24, null, "r"], [33, null, "r"]]}, {"k": "cards", "items": ["12", "16", "24", "33"]}]]
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 6,482 rounded to the nearest 1,000.",
+  "steps": [
+   "6,482 is between 6,000 and 7,000.",
+   "Mark halfway: 6,500.",
+   "6,482 is before halfway.",
+   "6,482 is nearer 6,000 than 7,000.",
+   "So 6,482 rounds to 6,000."
+  ],
+  "why": "6,482 is before halfway, 6,500, so it is nearer 6,000.",
+  "say": [
+   "6,482 is between 6,000 and 7,000.",
+   "It is before halfway.",
+   "6,482 rounds to 6,000."
+  ],
+  "answer": "6,482 rounds to 6,000."
+ },
+ "exit-0": {
+  "goal": "We find: 3 1/5 − 4/5.",
+  "steps": [
+   "3 1/5 is 3 wholes and 1 fifth.",
+   "1 fifth is not enough to take away 4 fifths.",
+   "Exchange 1 whole for 5 fifths: 2 wholes and 6 fifths.",
+   "Cross out 4 fifths: 6 − 4 = 2 fifths left.",
+   "So 3 1/5 − 4/5 = 2 2/5."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough fifths?",
+   "Exchange 1 whole.",
+   "6 − 4 = 2 fifths."
+  ],
+  "answer": "2 2/5",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[24.0, "", "o"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[24.0, "", "o"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["1/5 < 4/5"]}], {"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[24.0, "", "o"], [24.0, "", "o"], [24.0, "", "o"], [24.0, "", "o"], [24.0, "", "o"]]}, {"parts": [[24.0, "", "o"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[24.0, "", "o"], [24.0, "", "o", "x"], [24.0, "", "o", "x"], [24.0, "", "o", "x"], [24.0, "", "o", "x"]]}, {"parts": [[24.0, "", "o"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["6/5 − 4/5 = 2/5"]}], [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[24.0, "", "o"], [24.0, "", "o", "x"], [24.0, "", "o", "x"], [24.0, "", "o", "x"], [24.0, "", "o", "x"]]}, {"parts": [[24.0, "", "o"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"], [24.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["3 1/5 − 4/5 = 2 2/5"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how much sugar is left.",
+  "steps": [
+   "3 1/4 is 3 wholes and 1 fourth.",
+   "Split each fourth into 2: 1/4 = 2/8.",
+   "2 eighths are not enough to take away 7 eighths.",
+   "Exchange 1 whole for 8 eighths: 2 wholes and 10 eighths.",
+   "Cross out 7 eighths: 10 − 7 = 3 eighths left.",
+   "So 3 1/4 − 7/8 = 2 3/8. 2 3/8 bags of sugar are left."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough eighths?",
+   "Exchange 1 whole.",
+   "10 − 7 = 3 eighths."
+  ],
+  "answer": "2 3/8 bags",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[30.0, "", "o"], [30.0, "", "w"], [30.0, "", "w"], [30.0, "", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[15.0, "", "o"], [15.0, "", "o"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[15.0, "", "o"], [15.0, "", "o"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["2/8 < 7/8"]}], {"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[15.0, "", "o"], [15.0, "", "o"], [15.0, "", "o"], [15.0, "", "o"], [15.0, "", "o"], [15.0, "", "o"], [15.0, "", "o"], [15.0, "", "o"]]}, {"parts": [[15.0, "", "o"], [15.0, "", "o"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[15.0, "", "o"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"]]}, {"parts": [[15.0, "", "o"], [15.0, "", "o"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["10/8 − 7/8 = 3/8"]}], [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[15.0, "", "o"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"], [15.0, "", "o", "x"]]}, {"parts": [[15.0, "", "o"], [15.0, "", "o"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"], [15.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["3 1/4 − 7/8 = 2 3/8"]}]]
+ },
+ "ido-1": {
+  "goal": "We find: 2 1/5 − 7/10.",
+  "steps": [
+   "2 1/5 is 2 wholes and 1 fifth.",
+   "Split each fifth into 2: 1/5 = 2/10.",
+   "2 tenths are not enough to take away 7 tenths.",
+   "Exchange 1 whole for 10 tenths: 1 whole and 12 tenths.",
+   "Cross out 7 tenths: 12 − 7 = 5 tenths left.",
+   "So 2 1/5 − 7/10 = 1 5/10."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough tenths?",
+   "Exchange 1 whole.",
+   "12 − 7 = 5 tenths."
+  ],
+  "answer": "1 5/10"
+ },
+ "ido-2": {
+  "goal": "We find: 3 1/6 − 5/6.",
+  "steps": [
+   "3 1/6 is 3 wholes and 1 sixth.",
+   "1 sixth is not enough to take away 5 sixths.",
+   "Exchange 1 whole for 6 sixths: 2 wholes and 7 sixths.",
+   "Cross out 5 sixths: 7 − 5 = 2 sixths left.",
+   "So 3 1/6 − 5/6 = 2 2/6."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough sixths?",
+   "Exchange 1 whole.",
+   "7 − 5 = 2 sixths."
+  ],
+  "answer": "2 2/6"
+ },
+ "wedo-0": {
+  "goal": "We find: 2 1/6 − 2/3.",
+  "steps": [
+   "2 1/6 is 2 wholes and 1 sixth.",
+   "Split each third into 2: 2/3 = 4/6.",
+   "1 sixth is not enough to take away 4 sixths.",
+   "Exchange 1 whole for 6 sixths: 1 whole and 7 sixths.",
+   "Cross out 4 sixths: 7 − 4 = 3 sixths left.",
+   "So 2 1/6 − 2/3 = 1 3/6."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough sixths?",
+   "Exchange 1 whole.",
+   "7 − 4 = 3 sixths."
+  ],
+  "answer": "1 3/6"
+ },
+ "wedo-2": {
+  "goal": "We find: 4 1/3 − 5/6.",
+  "steps": [
+   "4 1/3 is 4 wholes and 1 third.",
+   "Split each third into 2: 1/3 = 2/6.",
+   "2 sixths are not enough to take away 5 sixths.",
+   "Exchange 1 whole for 6 sixths: 3 wholes and 8 sixths.",
+   "Cross out 5 sixths: 8 − 5 = 3 sixths left.",
+   "So 4 1/3 − 5/6 = 3 3/6."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough sixths?",
+   "Exchange 1 whole.",
+   "8 − 5 = 3 sixths."
+  ],
+  "answer": "3 3/6"
+ },
+ "youdo-0": {
+  "goal": "We find: 2 1/3 − 2/3.",
+  "steps": [
+   "2 1/3 is 2 wholes and 1 third.",
+   "1 third is not enough to take away 2 thirds.",
+   "Exchange 1 whole for 3 thirds: 1 whole and 4 thirds.",
+   "Cross out 2 thirds: 4 − 2 = 2 thirds left.",
+   "So 2 1/3 − 2/3 = 1 2/3."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough thirds?",
+   "Exchange 1 whole.",
+   "4 − 2 = 2 thirds."
+  ],
+  "answer": "1 2/3"
+ },
+ "youdo-1": {
+  "goal": "We find: 3 1/4 − 3/4.",
+  "steps": [
+   "3 1/4 is 3 wholes and 1 fourth.",
+   "1 fourth is not enough to take away 3 fourths.",
+   "Exchange 1 whole for 4 fourths: 2 wholes and 5 fourths.",
+   "Cross out 3 fourths: 5 − 3 = 2 fourths left.",
+   "So 3 1/4 − 3/4 = 2 2/4."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough fourths?",
+   "Exchange 1 whole.",
+   "5 − 3 = 2 fourths."
+  ],
+  "answer": "2 2/4"
+ },
+ "youdo-3": {
+  "goal": "We find: 5 1/10 − 8/10.",
+  "steps": [
+   "5 1/10 is 5 wholes and 1 tenth.",
+   "1 tenth is not enough to take away 8 tenths.",
+   "Exchange 1 whole for 10 tenths: 4 wholes and 11 tenths.",
+   "Cross out 8 tenths: 11 − 8 = 3 tenths left.",
+   "So 5 1/10 − 8/10 = 4 3/10."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough tenths?",
+   "Exchange 1 whole.",
+   "11 − 8 = 3 tenths."
+  ],
+  "answer": "4 3/10"
+ },
+ "youdo-4": {
+  "goal": "We find: how much juice is left.",
+  "steps": [
+   "2 3/10 is 2 wholes and 3 tenths.",
+   "Split each fifth into 2: 4/5 = 8/10.",
+   "3 tenths are not enough to take away 8 tenths.",
+   "Exchange 1 whole for 10 tenths: 1 whole and 13 tenths.",
+   "Cross out 8 tenths: 13 − 8 = 5 tenths left.",
+   "So 2 3/10 − 4/5 = 1 5/10. 1 5/10 l of juice is left."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough tenths?",
+   "Exchange 1 whole.",
+   "13 − 8 = 5 tenths."
+  ],
+  "answer": "1 5/10 l",
+  "keep": [2, 3, 3, 4, 5, {"k": "frac", "items": [[10, 10, "1"], [5, 10, "5/10"]]}],
+  "makePics": [-1, {"k": "bar", "rows": [{"parts": [[10, null, "o"]], "lab": "1"}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]]}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""]]}]}, {"k": "bar", "rows": [{"parts": [[10, null, "o"]], "lab": "1"}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]]}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""]]}, {"parts": [[1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "w", ""], [1, null, "w", ""]], "lab": "4/5"}]}, {"k": "bar", "rows": [{"parts": [[10, null, "o"]], "lab": "1"}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", "x"], [1, null, "o", "x"], [1, null, "o", "x"], [1, null, "o", "x"], [1, null, "o", "x"]]}, {"parts": [[1, null, "o", "x"], [1, null, "o", "x"], [1, null, "o", "x"], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""]]}, {"parts": [[1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "w", ""], [1, null, "w", ""]], "lab": "4/5"}]}]
+ },
+ "youdo-5": {
+  "goal": "We find: 6 1/3 − 5/9.",
+  "steps": [
+   "6 1/3 is 6 wholes and 1 third.",
+   "Split each third into 3: 1/3 = 3/9.",
+   "3 ninths are not enough to take away 5 ninths.",
+   "Exchange 1 whole for 9 ninths: 5 wholes and 12 ninths.",
+   "Cross out 5 ninths: 12 − 5 = 7 ninths left.",
+   "So 6 1/3 − 5/9 = 5 7/9."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough ninths?",
+   "Exchange 1 whole.",
+   "12 − 5 = 7 ninths."
+  ],
+  "answer": "5 7/9"
+ },
+ "pre-2": {
+  "goal": "We find: 2/3 − 1/6.",
+  "steps": [
+   "Change to sixths: 2/3 = 4/6.",
+   "Subtract the numerators. The denominator stays 6.",
+   "So 4/6 − 1/6 = 3/6."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each third into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "3/6"
+ },
+ "ido-0": {
+  "goal": "We find: 2 1/4 − 5/12.",
+  "steps": [
+   "Split each fourth into 3: 1/4 = 3/12.",
+   "3 twelfths are not enough to take away 5 twelfths.",
+   "Exchange 1 whole for 12 twelfths: 1 whole and 15 twelfths.",
+   "Cross out 5 twelfths: 15 − 5 = 10 twelfths left.",
+   "So 2 1/4 − 5/12 = 1 10/12. It is not impossible."
+  ],
+  "why": "1 whole is the same as 12 twelfths, so exchanging it gives enough parts.",
+  "say": [
+   "1/4 = 3/12.",
+   "Exchange 1 whole.",
+   "15 − 5 = 10 twelfths."
+  ],
+  "answer": "2 1/4 − 5/12 = 1 10/12."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 2/5 − 3/5.",
+  "steps": [
+   "4 2/5 is 4 wholes and 2 fifths.",
+   "2 fifths are not enough to take away 3 fifths.",
+   "Exchange 1 whole for 5 fifths: 3 wholes and 7 fifths.",
+   "Cross out 3 fifths: 7 − 3 = 4 fifths left.",
+   "So 4 2/5 − 3/5 = 3 4/5. Circle 3 4/5."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough fifths?",
+   "Exchange 1 whole.",
+   "7 − 3 = 4 fifths."
+  ],
+  "answer": "4 2/5 − 3/5 = 3 4/5."
+ },
+ "pre-0": {
+  "goal": "We find: 1 whole as fifths.",
+  "steps": [
+   "Cut 1 whole into 5 equal parts. Each part is 1/5.",
+   "All the parts together make the whole.",
+   "So 1 = 5/5."
+  ],
+  "why": "When we take all the parts, we have 1 whole.",
+  "say": [
+   "1 whole is 5 equal parts.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "1 = 5/5.",
+  "pic": {
+   "fp": "3hmtn",
+   "see": [
+    ["We want to write 1 whole as fifths.", {"k": "own", "marks": [["ring", 4, 34, 40, 56]]}],
+    ["Draw 1 whole bar. Cut the same bar into 5 equal parts. How big is 1 part?", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "whole", "parts": [[5, "1", "o"]]}, {"lab": "fifths", "parts": [[1, "?", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["1 part is 1/5. Go on to the end of the whole bar.", [{"k": "own", "marks": [["ring", 96, 68, 60, 54]], "h": 140}, {"k": "bar", "rows": [{"lab": "whole", "parts": [[5, "1", "o"]]}, {"lab": "fifths", "parts": [[1, "1/5", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["So how many fifths make 1 whole? Write the top number.", [{"k": "own", "marks": [["ring", 92, 6, 70, 58]], "h": 140}, {"k": "bar", "rows": [{"lab": "whole", "parts": [[5, "1", "o"]]}, {"lab": "fifths", "parts": [[1, "1/5", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "? fifths"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 96, 68, 60, 54]], "h": 140}, {"k": "bar", "rows": [{"lab": "whole", "parts": [[5, "1", "o"]]}, {"lab": "fifths", "parts": [[1, "1/5", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    [{"k": "own", "marks": [["ring", 92, 6, 70, 58]], "h": 140}, {"k": "bar", "rows": [{"lab": "whole", "parts": [[5, "1", "o"]]}, {"lab": "fifths", "parts": [[1, "1/5", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "? fifths"]]}]}],
+    [{"k": "own", "marks": [["t", 127.2, 35, "5", "b", 44]], "h": 140}, {"k": "bar", "rows": [{"lab": "whole", "parts": [[5, "1", "o"]]}, {"lab": "fifths", "parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]], "under": [[0, 4, "5 fifths"]]}]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 4 wholes as thirds.",
+  "steps": [
+   "1 whole is 3 thirds.",
+   "There are 4 wholes, each with 3 thirds.",
+   "So 4 × 3 = 12. 4 = 12/3."
+  ],
+  "why": "Each whole has the same number of thirds, so we multiply.",
+  "say": [
+   "1 whole is 3 thirds.",
+   "4 wholes is 4 times 3."
+  ],
+  "answer": "4 = 12/3.",
+  "pic": {
+   "fp": "3hmwc",
+   "see": [
+    ["We want to write 4 wholes as thirds.", {"k": "own", "marks": [["ring", 4, 34, 40, 56]]}],
+    ["Draw 4 whole bars. Cut the first one into thirds. How many thirds is it?", [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"]], "under": [[0, 2, "?"]]}]}]],
+    ["1 whole is 3 thirds. Cut the next whole too. 3 + 3 = ?", [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [3, "1", "o"], [3, "1", "o"]], "under": [[0, 2, "3"], [3, 5, "3"]]}]}]],
+    ["2 wholes are 6 thirds. Go on for 3 wholes and 4 wholes.", [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [3, "1", "o"], [3, "1", "o"]], "under": [[0, 5, "6 thirds"]]}]}]],
+    ["So how many thirds are in all 4 wholes? Write the top number.", [{"k": "own", "marks": [["ring", 92, 6, 70, 58]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [3, "1", "o"], [3, "1", "o"]], "under": [[0, 7, "? thirds"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [3, "1", "o"], [3, "1", "o"]], "under": [[0, 2, "3"], [3, 5, "3"]]}]}],
+    [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 2, "3"], [3, 5, "3"], [6, 8, "3"], [9, 11, "3"]]}]}],
+    [{"k": "own", "marks": [["t", 127.2, 35, "12", "b", 42]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"]]}, {"lab": "", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 11, "12 thirds"]]}]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: which one breaks the whole, A or B?",
+  "steps": [
+   "A: 1/7 = 2/14. 2/14 is not enough to take 6/14.",
+   "B: 6/7 = 12/14. 12/14 is enough to take 1/14.",
+   "So A breaks the whole. Circle A."
+  ],
+  "why": "We break a whole when the first fraction is smaller than the fraction we take away.",
+  "say": [
+   "Make both fractions fourteenths.",
+   "Is there enough to take away?",
+   "A does not have enough."
+  ],
+  "answer": "A. 1/7 = 2/14, and 2/14 is less than 6/14.",
+  "pic": {
+   "fp": "ir8x2l",
+   "make": [
+    ["A: fold a strip into 7 equal parts. Color 1/7. How many fourteenths are as long as 1/7?", {"k": "bar", "rows": [{"lab": "1/7", "parts": [[2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "fourteenths", "parts": [[2, "?", "w", "d"]]}]}],
+    ["1/7 = 2/14. A takes away 6/14. Is there enough?", {"k": "bar", "rows": [{"lab": "1/7", "parts": [[2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "fourteenths", "parts": [[1, "", "g"], [1, "", "g"]]}, {"lab": "A takes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["B: color 6/7. Each 1/7 is 2 fourteenths. 6 × 2 = ?", {"k": "bar", "rows": [{"lab": "6/7", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"]]}, {"lab": "fourteenths", "parts": [[12, "?", "w", "d"]]}]}],
+    ["6/7 = 12/14. B takes away 1/14. Is there enough?", {"k": "bar", "rows": [{"lab": "6/7", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"]]}, {"lab": "fourteenths", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "B takes", "parts": [[1, "", "p"]]}]}]
+   ],
+   "see": [
+    ["Look at A and B. We break a whole when the fraction is not enough to take from.", {"k": "own", "marks": []}],
+    ["Look at A. Change 1/7 to fourteenths. 1/7 = ?/14", [{"k": "own", "marks": [["ring", 128, 8, 44, 96]], "h": 170}, {"k": "bar", "rows": [{"lab": "1/7", "parts": [[2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "fourteenths", "parts": [[2, "?", "w", "d"]]}]}]],
+    ["1/7 = 2/14. A takes away 6/14. Is 2/14 enough?", [{"k": "own", "marks": [["ring", 128, 8, 44, 96], ["ring", 224, 8, 68, 96]], "h": 170}, {"k": "bar", "rows": [{"lab": "A has", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "A takes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}]],
+    ["Look at B. Change 6/7 to fourteenths. 6/7 = ?/14", [{"k": "own", "marks": [["ring", 128, 136, 44, 96]], "h": 170}, {"k": "bar", "rows": [{"lab": "6/7", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"]]}, {"lab": "fourteenths", "parts": [[12, "?", "w", "d"]]}]}]],
+    ["6/7 = 12/14. B takes away 1/14. Is 12/14 enough?", [{"k": "own", "marks": [["ring", 128, 136, 44, 96], ["ring", 224, 136, 68, 96]], "h": 170}, {"k": "bar", "rows": [{"lab": "B has", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B takes", "parts": [[1, "", "p"]]}]}]],
+    ["So circle the one that needs more than it has. It must break a whole.", [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"lab": "A has", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "A takes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "B has", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B takes", "parts": [[1, "", "p"]]}]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Dana right?",
+  "steps": [
+   "1/5 is not enough to take 4/5. Dana took 1/5 from 4/5. This is the wrong way.",
+   "Break 1 whole. 3 1/5 = 2 6/5.",
+   "So 2 6/5 − 4/5 = 2 2/5. It is not 3 3/5. Circle No."
+  ],
+  "why": "When there are not enough parts, break 1 whole. Then take the parts away.",
+  "say": [
+   "1 fifth is not enough.",
+   "Break 1 whole into 5 fifths.",
+   "2 and 2 fifths is left."
+  ],
+  "answer": "No. Break a whole: 3 1/5 = 2 6/5, and 2 6/5 − 4/5 = 2 2/5.",
+  "pic": {
+   "fp": "mbw0is",
+   "make": [
+    ["Take 3 whole strips and 1 piece of 1/5. This is 3 1/5.", {"k": "bar", "rows": [{"lab": "3 1/5", "parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "g"]]}]}],
+    ["We take away 4/5. Are there enough small pieces?", {"k": "bar", "rows": [{"lab": "3 1/5", "parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "g"]]}, {"lab": "take", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["No. Exchange 1 whole strip for fifths. How many pieces of 1/5 do you have now?", {"k": "bar", "rows": [{"lab": "3 1/5", "parts": [[5, "1", "o"], [5, "1", "o"], [5, "? fifths", "w", "d"], [1, "", "g"]]}, {"lab": "take", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["Now you have 6 fifths. Take away 4 fifths. Is 3 3/5 left?", {"k": "bar", "rows": [{"lab": "3 1/5", "parts": [[5, "1", "o"], [5, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "take", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}]
+   ],
+   "see": [
+    ["Look at 3 1/5 and 4/5. The boxes show the way to work it out.", {"k": "own", "marks": []}],
+    ["Dana takes 1/5 from 4/5. This is the wrong way. We must take 4/5 away. Is 1/5 enough?", [{"k": "own", "marks": [["ring", 104, 4, 58, 98]], "h": 170}, {"k": "bar", "rows": [{"lab": "3 1/5", "parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "g"]]}, {"lab": "take", "parts": [[4, "4/5", "p"]]}]}]],
+    ["1/5 is not enough. Break 1 whole into fifths. 5 fifths + 1 fifth = ? fifths", [{"k": "own", "marks": [["ring", 104, 4, 58, 98]], "h": 170}, {"k": "bar", "rows": [{"lab": "3 1/5", "parts": [[5, "1", "o"], [5, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[2, 7, "? fifths"]]}]}]],
+    ["There are 6 fifths. 3 1/5 = 2 6/5. Write 6 in the 2 boxes.", [{"k": "own", "marks": [["t", 271.3, 28, "6", "r", 24], ["t", 69.4, 141, "6", "r", 24]], "h": 170}, {"k": "bar", "rows": [{"lab": "2 6/5", "parts": [[5, "1", "o"], [5, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[2, 7, "6/5"]]}]}]],
+    ["Take away 4 fifths. Look at what is left.", [{"k": "own", "marks": [["t", 271.3, 28, "6", "r", 24], ["t", 69.4, 141, "6", "r", 24]], "h": 170}, {"k": "bar", "rows": [{"lab": "2 6/5", "parts": [[5, "1", "o"], [5, "1", "o"], [2, "?", "g"], [4, "4/5", "g", "x"]]}]}]],
+    ["So is 3 3/5 left, as Dana says? Circle Yes or No. Write what is left.", [{"k": "bar", "rows": [{"lab": "left ?", "parts": [[5, "1", "o"], [5, "1", "o"], [2, "?", "g"], [4, "4/5", "g", "x"]]}, {"lab": "3 3/5", "parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 104, 4, 58, 98]], "h": 170}, {"k": "bar", "rows": [{"lab": "3 1/5", "parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "g"]]}, {"lab": "take", "parts": [[4, "4/5", "p"]]}]}],
+    [{"k": "own", "marks": [["t", 271.3, 28, "6", "r", 24], ["t", 69.4, 141, "6", "r", 24]], "h": 170}, {"k": "bar", "rows": [{"lab": "2 6/5", "parts": [[5, "1", "o"], [5, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[2, 7, "6/5"]]}]}],
+    [{"k": "bar", "rows": [{"lab": "2 6/5", "parts": [[5, "1", "o"], [5, "1", "o"], [2, "2/5", "g"], [4, "4/5", "g", "x"]], "under": [[0, 2, "2 2/5 left"]]}, {"lab": "3 3/5", "parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how much flour is left.",
+  "steps": [
+   "4 1/6 = 3 7/6. Break 1 whole, because 1/6 is not enough.",
+   "3 7/6 − 5/6 = 3 2/6.",
+   "Then Noor uses 1/3 kg. 1/3 = 2/6.",
+   "So 3 2/6 − 2/6 = 3. 3 kg of flour is left."
+  ],
+  "why": "Do one step at a time. Break a whole when there are not enough parts.",
+  "say": [
+   "Break 1 whole into 6 sixths.",
+   "Take away 5 sixths.",
+   "Then take away 2 sixths."
+  ],
+  "answer": "3 kg of flour is left.",
+  "pic": {
+   "fp": "1glh7m1",
+   "make": [
+    ["Use strips for the flour: 4 whole strips and 1 piece of 1/6.", {"k": "bar", "rows": [{"lab": "4 1/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"]]}]}],
+    ["Noor uses 5/6 kg. 1 piece is not enough. Exchange 1 whole for 6 sixths. How many sixths are there now?", {"k": "bar", "rows": [{"lab": "4 1/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "take", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["There are 7 sixths. Take away 5 sixths.", {"k": "bar", "rows": [{"lab": "4 1/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"]]}]}],
+    ["Noor uses 1/3 kg too. 1/3 is as long as 2/6. Take it away. Count what is left.", [{"k": "bar", "rows": [{"lab": "3 2/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/6", "parts": [[1, "1/6", "g"], [1, "1/6", "g"], [4, "", "w"]]}, {"lab": "1/3", "parts": [[2, "1/3", "p"], [4, "", "w"]]}]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 4 1/6, 5/6 and 1/3. The answer is in kg.", [{"k": "story", "nums": ["4 1/6 kg", "5/6 kg", "1/3 kg"]}, {"k": "own", "marks": [], "h": 120}]],
+    ["Draw 4 1/6 kg. Noor uses 5/6 kg. Is 1/6 enough to take 5/6?", {"k": "bar", "rows": [{"lab": "4 1/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"]]}, {"lab": "take", "parts": [[5, "5/6", "p"]]}]}],
+    ["1/6 is not enough. Break 1 whole into sixths. 6 + 1 = ?", {"k": "bar", "rows": [{"lab": "4 1/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[3, 9, "? sixths"]]}, {"lab": "take", "parts": [[5, "5/6", "p"]]}]}],
+    ["6 + 1 = 7. Take 5 sixths from 7 sixths. How many sixths are left?", {"k": "bar", "rows": [{"lab": "3 7/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [2, "?", "g"], [5, "5/6", "g", "x"]]}]}],
+    ["2 sixths are left. The flour is 3 2/6 kg. Next, Noor uses 1/3 kg. 1/3 = ?/6", [{"k": "bar", "rows": [{"lab": "3 2/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/6", "parts": [[1, "1/6", "g"], [1, "1/6", "g"], [4, "", "w"]]}, {"lab": "1/3", "parts": [[2, "1/3", "p"], [4, "", "w"]]}]}]],
+    ["1/3 = 2/6. Look at the 2 sixths of flour. Is it the same length?", [{"k": "bar", "rows": [{"lab": "3 2/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/6", "parts": [[1, "1/6", "g"], [1, "1/6", "g"], [4, "", "w"]]}, {"lab": "1/3", "parts": [[1, "1/6", "p"], [1, "1/6", "p"], [4, "", "w"]]}]}]],
+    ["So take away 2/6. Write how many kg of flour are left.", [{"k": "bar", "rows": [{"lab": "", "parts": [[18, "? kg", "o"], [2, "2/6", "g", "x"]]}]}, {"k": "own", "marks": [], "h": 120}]]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"lab": "4 1/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[3, 9, "7 sixths"]]}, {"lab": "take", "parts": [[5, "5/6", "p"]]}]},
+    {"k": "bar", "rows": [{"lab": "3 7/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [2, "2/6", "g"], [5, "5/6", "g", "x"]]}]},
+    [{"k": "bar", "rows": [{"lab": "3 2/6", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/6", "parts": [[1, "1/6", "g"], [1, "1/6", "g"], [4, "", "w"]]}, {"lab": "1/3", "parts": [[1, "1/6", "p"], [1, "1/6", "p"], [4, "", "w"]]}]}],
+    [{"k": "bar", "rows": [{"lab": "", "parts": [[6, "1 kg", "o"], [6, "1 kg", "o"], [6, "1 kg", "o"], [2, "2/6", "g", "x"]], "under": [[0, 2, "3 kg left"]]}]}, {"k": "own", "marks": [["t", 35.2, 48.5, "3", "b", 38]], "h": 130}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is 5 1/8 − 3/8 more than 5?",
+  "steps": [
+   "1/8 is not enough to take away 3/8.",
+   "Break 1 whole. 5 1/8 = 4 9/8.",
+   "So 4 9/8 − 3/8 = 4 6/8. This is less than 5. Circle False."
+  ],
+  "why": "3/8 is more than 1/8, so we must break a whole. Then we go below 5.",
+  "say": [
+   "1 eighth is not enough.",
+   "We break a whole.",
+   "The answer is less than 5."
+  ],
+  "answer": "False. 3/8 is more than 1/8, so we break a whole: 5 1/8 − 3/8 = 4 6/8, less than 5.",
+  "pic": {
+   "fp": "12zczq2",
+   "make": [
+    ["Take 5 whole strips and 1 piece of 1/8. This is 5 1/8.", {"k": "bar", "rows": [{"lab": "5 1/8", "parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [1, "", "g"]]}]}],
+    ["We take away 3/8. Are there enough small pieces?", {"k": "bar", "rows": [{"lab": "5 1/8", "parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [1, "", "g"]]}, {"lab": "take", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["No. Exchange 1 whole strip for 8 eighths. How many whole strips do you still have?", {"k": "bar", "rows": [{"lab": "5 1/8", "parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "take", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["4 whole strips and some eighths. Take away 3 eighths. Do you still have 5 wholes?", {"k": "bar", "rows": [{"lab": "4 9/8", "parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "take", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "5", "parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at 5 1/8 − 3/8. Is 1/8 enough to take away 3/8?", {"k": "own", "marks": [["ring", 54, 4, 42, 114], ["ring", 166, 4, 44, 114]]}],
+    ["Find 5 1/8 on a number line. It is a little more than 5.", [{"k": "own", "marks": [["ring", 54, 4, 42, 114]], "h": 110}, {"k": "line", "lo": 4, "hi": 6, "step": 0.125, "fmt": "f8", "lab": [4, 5, 6], "pts": [[5.125, "5 1/8", "r"]], "jumps": []}]],
+    ["Jump back 1/8. Where do you land?", [{"k": "own", "marks": [["ring", 166, 4, 44, 114]], "h": 110}, {"k": "line", "lo": 4, "hi": 6, "step": 0.125, "fmt": "f8", "lab": [4, 5, 6], "pts": [[5.125, "5 1/8", "r"]], "jumps": [[5.125, 5, "1/8"]]}]],
+    ["You land on 5. That is 1 jump. We must take 3/8. How many more jumps?", [{"k": "own", "marks": [["ring", 166, 4, 44, 114]], "h": 110}, {"k": "line", "lo": 4, "hi": 6, "step": 0.125, "fmt": "f8", "lab": [4, 5, 6], "pts": [[5.125, "5 1/8", "r"]], "jumps": [[5.125, 5, "1/8"]], "ring": [5]}]],
+    ["2 more jumps. Where do you go from 5: to the left or to the right?", [{"k": "own", "marks": [["ring", 166, 4, 44, 114]], "h": 110}, {"k": "line", "lo": 4, "hi": 6, "step": 0.125, "fmt": "f8", "lab": [4, 5, 6], "pts": [[5.125, "5 1/8", "r"]], "jumps": [[5.125, 5, "1/8"]], "ring": [5]}]],
+    ["So make the last 2 jumps. Is it more than 5? Circle True or False. Say why.", [{"k": "line", "lo": 4, "hi": 6, "step": 0.125, "fmt": "f8", "lab": [4, 5, 6], "pts": [[5.125, "5 1/8", "r"]], "jumps": [[5.125, 5, "1/8"]], "ring": [5]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 54, 4, 42, 114], ["ring", 166, 4, 44, 114]]},
+    [{"k": "own", "marks": [["ring", 54, 4, 42, 114]], "h": 110}, {"k": "bar", "rows": [{"lab": "5 1/8", "parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [1, "", "g"]]}, {"lab": "4 9/8", "parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[4, 12, "9/8"]]}]}],
+    [{"k": "line", "lo": 4, "hi": 6, "step": 0.125, "fmt": "f8", "lab": [4, 5, 6], "pts": [[5.125, "5 1/8", "r"], [4.75, "4 6/8", "b"]], "jumps": [[5.125, 5, "1/8"], [5, 4.75, "2/8"]], "ring": [5]}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
+ }
+}

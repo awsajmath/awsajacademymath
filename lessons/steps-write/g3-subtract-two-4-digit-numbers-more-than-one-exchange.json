@@ -1,0 +1,451 @@
+{
+ "warm-1": {
+  "goal": "We find: the value of the 4 in 347.",
+  "steps": [
+   "Find the 4 in 347.",
+   "The 4 is in the tens column.",
+   "So the 4 is worth 40."
+  ],
+  "why": "The 4 is in the tens column: 4 tens is 40.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 tens is 40."
+  ],
+  "answer": "The 4 is worth 40."
+ },
+ "pre-1": {
+  "goal": "We find: 1 hundred = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 1 hundred = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "1 hundred = 10 tens."
+  ],
+  "answer": "1 hundred = 10 tens."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 5, 5, 5 and 5 cm.",
+   "Add: 5 + 5 = 10. 10 + 5 = 15.",
+   "So 15 + 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 4 = ?",
+  "steps": [
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 4 = 32."
+ },
+ "youdo-6": {
+  "goal": "We find: how much juice is left in the jug.",
+  "steps": [
+   "Draw a bar model. The whole is 900 ml.",
+   "Put 2 equal parts of 258 ml in it.",
+   "2 × 258 = 516 ml. That is 258 + 258.",
+   "Take that away: 900 − 516.",
+   "So 384 ml is left in the jug."
+  ],
+  "why": "First we find the juice Mo pours, then we take it away from the whole.",
+  "say": [
+   "Two steps.",
+   "258 + 258 = 516.",
+   "900 − 516 = 384.",
+   "384 ml is left."
+  ],
+  "answer": "384 ml (258 + 258 = 516; 900 − 516 = 384).",
+  "keep": [{"k": "bar", "rows": [{"parts": [[900, "", "y", "d"]], "top": "900 ml"}]}, 0, {"k": "bar", "rows": [{"parts": [[258, "258 ml", "b"], [258, "258 ml", "b"]], "top": "516 ml"}]}, {"k": "bar", "rows": [{"parts": [[516, "516 ml", "b", "x"], [384, "?", "y", "d"]], "top": "900 ml"}]}, {"k": "bar", "rows": [{"parts": [[516, "516 ml", "b", "x"], [384, "384 ml", "y"]], "top": "900 ml"}]}],
+  "seePics": [-1, {"k": "eq", "rows": ["2 × 258 ml = ? ml", "900 ml − ? ml = ? ml"]}, {"k": "eq", "rows": ["900 ml − 516 ml = ? ml"]}]
+ },
+ "exit-0": {
+  "goal": "We find: 634 − 275 = .",
+  "steps": [
+   "Write 634 over 275, ones under ones.",
+   "Ones: 4 is less than 5. Exchange 1 ten for 10 ones.",
+   "Ones: 14 − 5 = 9.",
+   "Tens: 2 is less than 7. Exchange 1 hundred for 10 tens.",
+   "Tens: 12 − 7 = 5. Hundreds: 5 − 2 = 3.",
+   "So 634 − 275 = 359."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "634 − 275 = 359."
+  ],
+  "answer": "634 − 275 = 359.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 702 − 128 = .",
+  "steps": [
+   "Write 702 over 128, ones under ones.",
+   "Ones: 2 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 12 ones. Ones: 12 − 8 = 4.",
+   "Tens: 9 − 2 = 7. Hundreds: 6 − 1 = 5.",
+   "So 702 − 128 = 574."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "702 − 128 = 574."
+  ],
+  "answer": "702 − 128 = 574.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 435 − 268 = .",
+  "steps": [
+   "Write 435 over 268, ones under ones.",
+   "Ones: 5 is less than 8. Exchange 1 ten for 10 ones.",
+   "Ones: 15 − 8 = 7.",
+   "Tens: 2 is less than 6. Exchange 1 hundred for 10 tens.",
+   "Tens: 12 − 6 = 6. Hundreds: 3 − 2 = 1.",
+   "So 435 − 268 = 167."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "435 − 268 = 167."
+  ],
+  "answer": "435 − 268 = 167."
+ },
+ "ido-1": {
+  "goal": "We find: 402 − 119 = .",
+  "steps": [
+   "Write 402 over 119, ones under ones.",
+   "Ones: 2 is less than 9, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 3 hundreds, 9 tens, 12 ones. Ones: 12 − 9 = 3.",
+   "Tens: 9 − 1 = 8. Hundreds: 3 − 1 = 2.",
+   "So 402 − 119 = 283."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "402 − 119 = 283."
+  ],
+  "answer": "402 − 119 = 283."
+ },
+ "ido-2": {
+  "goal": "We find: 500 − 174 = .",
+  "steps": [
+   "Write 500 over 174, ones under ones.",
+   "Ones: 0 is less than 4, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 10 ones. Ones: 10 − 4 = 6.",
+   "Tens: 9 − 7 = 2. Hundreds: 4 − 1 = 3.",
+   "So 500 − 174 = 326."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "500 − 174 = 326."
+  ],
+  "answer": "500 − 174 = 326."
+ },
+ "wedo-0": {
+  "goal": "We find: 461 − 278 = .",
+  "steps": [
+   "Write 461 over 278, ones under ones.",
+   "Ones: 1 is less than 8. Exchange 1 ten for 10 ones.",
+   "Ones: 11 − 8 = 3.",
+   "Tens: 5 is less than 7. Exchange 1 hundred for 10 tens.",
+   "Tens: 15 − 7 = 8. Hundreds: 3 − 2 = 1.",
+   "So 461 − 278 = 183."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "461 − 278 = 183."
+  ],
+  "answer": "461 − 278 = 183."
+ },
+ "youdo-0": {
+  "goal": "We find: 725 − 436 = .",
+  "steps": [
+   "Write 725 over 436, ones under ones.",
+   "Ones: 5 is less than 6. Exchange 1 ten for 10 ones.",
+   "Ones: 15 − 6 = 9.",
+   "Tens: 1 is less than 3. Exchange 1 hundred for 10 tens.",
+   "Tens: 11 − 3 = 8. Hundreds: 6 − 4 = 2.",
+   "So 725 − 436 = 289."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "725 − 436 = 289."
+  ],
+  "answer": "725 − 436 = 289."
+ },
+ "youdo-1": {
+  "goal": "We find: 712 − 398 = .",
+  "steps": [
+   "Write 712 over 398, ones under ones.",
+   "Ones: 2 is less than 8. Exchange 1 ten for 10 ones.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 0 is less than 9. Exchange 1 hundred for 10 tens.",
+   "Tens: 10 − 9 = 1. Hundreds: 6 − 3 = 3.",
+   "So 712 − 398 = 314."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "712 − 398 = 314."
+  ],
+  "answer": "712 − 398 = 314."
+ },
+ "youdo-2": {
+  "goal": "We find: 654 − 178 = .",
+  "steps": [
+   "Write 654 over 178, ones under ones.",
+   "Ones: 4 is less than 8. Exchange 1 ten for 10 ones.",
+   "Ones: 14 − 8 = 6.",
+   "Tens: 4 is less than 7. Exchange 1 hundred for 10 tens.",
+   "Tens: 14 − 7 = 7. Hundreds: 5 − 1 = 4.",
+   "So 654 − 178 = 476."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "654 − 178 = 476."
+  ],
+  "answer": "654 − 178 = 476."
+ },
+ "youdo-3": {
+  "goal": "We find: 502 − 263 = .",
+  "steps": [
+   "Write 502 over 263, ones under ones.",
+   "Ones: 2 is less than 3, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 12 ones. Ones: 12 − 3 = 9.",
+   "Tens: 9 − 6 = 3. Hundreds: 4 − 2 = 2.",
+   "So 502 − 263 = 239."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "502 − 263 = 239."
+  ],
+  "answer": "502 − 263 = 239."
+ },
+ "youdo-4": {
+  "goal": "We find: 910 − 456 = .",
+  "steps": [
+   "Write 910 over 456, ones under ones.",
+   "Ones: 0 is less than 6. Exchange 1 ten for 10 ones.",
+   "Ones: 10 − 6 = 4.",
+   "Tens: 0 is less than 5. Exchange 1 hundred for 10 tens.",
+   "Tens: 10 − 5 = 5. Hundreds: 8 − 4 = 4.",
+   "So 910 − 456 = 454."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "910 − 456 = 454."
+  ],
+  "answer": "910 − 456 = 454."
+ },
+ "pre-0": {
+  "goal": "We find: 42 − 18.",
+  "steps": [
+   "Write 42 over 18, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
+   "Tens: 4 is now 3. 3 − 1 = 2.",
+   "So 42 − 18 = 24."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 3 − 1 = 2.",
+   "42 − 18 = 24."
+  ],
+  "answer": "42 − 18 = 24."
+ },
+ "warm-2": {
+  "goal": "We find: 58 + 36 = ?",
+  "steps": [
+   "Add the tens: 50 + 30 = 80.",
+   "Add the ones: 8 + 6 = 14.",
+   "Put them together: 80 + 14 = 94.",
+   "So 58 + 36 = 94."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "58 + 36 = 94."
+  ],
+  "answer": "58 + 36 = 94."
+ },
+ "pre-2": {
+  "goal": "We decide: which column do we start with?",
+  "steps": [
+   "The ones are the smallest place.",
+   "We start there to see if we need to exchange 1 ten.",
+   "So we start with the ones."
+  ],
+  "why": "If there are not enough ones, we exchange 1 ten first.",
+  "say": [
+   "Start with the ones.",
+   "Then tens. Then hundreds."
+  ],
+  "answer": "We start with the ones."
+ },
+ "wedo-1": {
+  "goal": "We find: which subtraction needs 2 exchanges?",
+  "steps": [
+   "a) 5 − 4, 3 − 2, 4 − 1. 0 exchanges.",
+   "b) Ones: 5 − 6. Exchange 1 ten. Tens: 2 − 3. Exchange 1 hundred. 2 exchanges.",
+   "c) Ones: 5 − 6. Exchange 1 ten. Tens: 2 − 1. 1 exchange.",
+   "So circle b) 435 − 136."
+  ],
+  "why": "In b) both the ones and the tens are not enough.",
+  "say": [
+   "a) needs 0 exchanges.",
+   "b) needs 2 exchanges.",
+   "c) needs 1 exchange."
+  ],
+  "answer": "b) 435 − 136 needs 2 exchanges."
+ },
+ "youdo-5": {
+  "goal": "We find: 803 − 447 = ?",
+  "steps": [
+   "Ones: 3 − 7. Not enough, and the tens are 0.",
+   "Exchange 1 hundred for 10 tens. Exchange 1 ten for 10 ones.",
+   "Ones: 13 − 7 = 6. Tens: 9 − 4 = 5.",
+   "Hundreds: 7 − 4 = 3.",
+   "So 803 − 447 = 356. Circle b)."
+  ],
+  "why": "356 + 447 = 803.",
+  "say": [
+   "13 − 7 = 6.",
+   "9 − 4 = 5.",
+   "7 − 4 = 3.",
+   "It is 356."
+  ],
+  "answer": "803 − 447 = 356, so we circle b)."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false, for each one. We check by adding.",
+  "steps": [
+   "347 + 456 = 803. True.",
+   "135 + 276 = 411, not 401. False.",
+   "401 − 276 = 125.",
+   "242 + 358 = 600. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The answer and the number we take away must make the first number.",
+  "say": [
+   "347 + 456 = 803. True.",
+   "135 + 276 = 411. False.",
+   "242 + 358 = 600. True."
+  ],
+  "answer": "True. False (401 − 276 = 125). True."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tamim right that 413 − 234 = 221?",
+  "steps": [
+   "Ones: 3 is not enough. Exchange 1 ten. 13 − 4 = 9.",
+   "Tens: 0 is not enough. Exchange 1 hundred. 10 − 3 = 7.",
+   "Hundreds: 3 − 2 = 1.",
+   "So 413 − 234 = 179. Tamim is not right. Circle No."
+  ],
+  "why": "Always take the bottom digit from the top digit. Exchange when there are not enough.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Not enough tens: exchange.",
+   "The answer is 179, not 221."
+  ],
+  "answer": "No. Tamim took the smaller digit from the bigger digit. 413 − 234 = 179.",
+  "pic": {
+   "fp": "s49p5e",
+   "make": [
+    ["Make 413 with counters: 4 hundreds, 1 ten, 3 ones. Can you take 4 ones away?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 3}], "hl": ["O"]}],
+    ["No. There are only 3 ones. Take 1 ten away. Put 10 ones in its place.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "O": 13}], "add": {"O": 10}}],
+    ["Now you have 13 ones. Take 4 ones away. 13 − 4 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "O": 13}], "gone": {"O": 4}}],
+    ["13 − 4 = 9. Now take 3 tens. The tens are empty. What do you exchange?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "O": 9}], "hl": ["H", "T"]}],
+    ["Exchange 1 hundred for 10 tens. Take 3 tens and 2 hundreds. What is left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 10, "O": 9}], "add": {"T": 10}}]
+   ],
+   "see": [
+    ["Look at Tamim's work. Tamim writes 413 − 234 = 221.", {"k": "own"}],
+    ["Look at the ones. We have 3 and take 4. Are there enough ones?", {"k": "own", "marks": [["path", "M150 3 h54 v200 h-54 Z", "r"]]}],
+    ["No. Tamim did 4 − 3 = 1. Exchange 1 ten for 10 ones. 13 − 4 = ?", [{"k": "own", "marks": [["path", "M150 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": "  ?", "ex": {"1": "0", "0": "13"}, "hi": [0]}]],
+    ["13 − 4 = 9. Now there are 0 tens. Exchange 1 hundred. 10 − 3 = ?", [{"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": " ?9", "ex": {"2": "3", "1": "10", "0": "13"}, "hi": [1]}]],
+    ["10 − 3 = 7. Write 7 tens.", [{"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": "?79", "ex": {"2": "3", "1": "10", "0": "13"}, "hi": [1]}]],
+    ["So subtract the hundreds. Write the answer. Is it 221? Circle Yes or No.", [{"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": "?79", "ex": {"2": "3", "1": "10", "0": "13"}, "hi": [2]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "wedo-3": {
+  "goal": "We find: the missing digit in the hundreds.",
+  "steps": [
+   "Ones: exchange 1 ten. 12 − 7 = 5.",
+   "Tens: 2 tens are left. 2 − 1 = 1.",
+   "Hundreds: ? − 4 = 4. Put the 4 and the 4 together.",
+   "So 4 + 4 = 8. The missing digit is 8. 832 − 417 = 415."
+  ],
+  "why": "The part we take away and the part that is left make the whole.",
+  "say": [
+   "The ones and tens match.",
+   "4 hundreds and 4 hundreds.",
+   "The missing digit is 8."
+  ],
+  "answer": "The missing digit is 8. 832 − 417 = 415.",
+  "pic": {
+   "fp": "pxfk7b",
+   "make": [
+    ["Make 417 with counters. This is the part we take away.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 7}]}],
+    ["Make 415 under it. This is the part that is left. The 2 parts make the top number.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 7}, {"H": 4, "T": 1, "O": 5}]}],
+    ["Put the ones together. 7 + 5 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 7}, {"H": 4, "T": 1, "O": 5}], "hl": ["O"]}],
+    ["7 + 5 = 12. Exchange 10 ones for 1 ten. 2 ones stay. The tens make 3.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1}, {"H": 4, "T": 2, "O": 2}], "hl": ["T", "O"]}],
+    ["That fits: the top number ends in 32. Now look at the hundreds. How many are there?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1}, {"H": 4, "T": 2, "O": 2}], "hl": ["H"]}]
+   ],
+   "see": [
+    ["Look at the subtraction. One digit in the hundreds is missing.", {"k": "own"}],
+    ["Check the ones. 2 is not enough. Exchange 1 ten for 10 ones. 12 − 7 = ?", {"k": "own", "marks": [["path", "M150 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]}],
+    ["12 − 7 = 5. This matches. Now 2 tens are left on top. 2 − 1 = ?", {"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]}],
+    ["2 − 1 = 1. This matches too. Now look only at the hundreds.", {"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]}],
+    ["So put the 2 parts together: 4 hundreds and 4 hundreds. Write the missing digit.", [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "bar", "rows": [{"top": "? hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M150 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]},
+    {"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]},
+    [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "bar", "rows": [{"top": "? hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}],
+    [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26], ["t", 69, 63, "8", "b", 36]], "h": 230}, {"k": "bar", "rows": [{"top": "8 hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}]
+   ]
+  }
+ }
+}

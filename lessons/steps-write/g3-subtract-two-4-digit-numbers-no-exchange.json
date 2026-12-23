@@ -1,0 +1,474 @@
+{
+ "pre-2": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5. Check: 5 + 3 = 8.",
+  "say": [
+   "8 take away 3.",
+   "Count what is left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 10, QR 5, 50 dh and 25 dh.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15.",
+   "Then count on the coins in dirhams: 50, 75 dh.",
+   "So the total is QR 15 and 75 dh."
+  ],
+  "why": "The notes make QR 15 and the coins make 75 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 15.",
+   "The coins make 75 dh.",
+   "It is QR 15 and 75 dh."
+  ],
+  "answer": "The total is QR 15 and 75 dh."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:45."
+  ],
+  "answer": "The time is 3:45 (quarter to 4)."
+ },
+ "ido-2": {
+  "goal": "We find: how many more steps Ali walks than Huda.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 8,850 and 4,810.",
+   "Draw a Compare bar: 2 bars that start together. Ali: 8,850. Huda: 4,810. The extra piece of the long bar is the ? box.",
+   "Find the difference: 8,850 − 4,810.",
+   "Write 8,850 − 4,810 in columns. Start with the ones.",
+   "So 8,850 − 4,810 = 4,040. Ali walks 4,040 more steps."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 4,810 + 4,040 = 8,850.",
+  "say": [
+   "I find the extra piece.",
+   "8,850 − 4,810 = 4,040.",
+   "Ali walks 4,040 more steps."
+  ],
+  "answer": "8,850 − 4,810 = 4,040 more steps.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Ali", "top": "8,850", "parts": [[4810, "", "b"], [4040, "4,040", "g"]]}, {"lab": "Huda", "parts": [[4810, "4,810", "r"]]}]}, {"k": "eq", "rows": ["8,850 − 4,810 = 4,040"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many more steps Ali walks than Huda.", "k", 26]}, {"k": "story", "nums": ["8,850", "4,810"], "q": "Find how many more steps Ali walks than Huda."}, {"k": "bar", "rows": [{"lab": "Ali", "top": "8,850", "parts": [[4810, "", "b"], [4040, "?", "o", "d"]]}, {"lab": "Huda", "parts": [[4810, "4,810", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "top": "8,850", "parts": [[4810, "", "b"], [4040, "?", "o", "d"]]}, {"lab": "Huda", "parts": [[4810, "4,810", "r"]]}]}, {"k": "eq", "rows": ["8,850 − 4,810 = ?"]}], {"k": "col", "op": "−", "rows": ["8,850", "4,810"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Ali", "top": "8,850", "parts": [[4810, "", "b"], [4040, "?", "o", "d"]]}, {"lab": "Huda", "parts": [[4810, "4,810", "r"]]}]}, {"k": "eq", "rows": ["8,850 − 4,810 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [8, 8, 5, 0], {}], ["pvc", [1000, 100, 10, 1], [4, 8, 1, 0], {}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 8, 1, 0], {"a": [4, 0, 4, 0]}]]}, [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 8, 1, 0], {"a": [4, 0, 4, 0]}]]}, {"k": "eq", "rows": ["4,810 + ? = 8,850"]}]]
+ },
+ "youdo-5": {
+  "goal": "We find: how many pencils are not blue.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 3,749 and 1,642.",
+   "Draw a Take away bar. The whole is 3,749. One part is 1,642. The other part is the ? box.",
+   "Take the part from the whole: 3,749 − 1,642.",
+   "Write 3,749 − 1,642 in columns. Start with the ones.",
+   "So 3,749 − 1,642 = 2,107. 2,107 pencils are not blue."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 1,642 + 2,107 = 3,749.",
+  "say": [
+   "A part is missing.",
+   "3,749 − 1,642 = 2,107.",
+   "2,107 pencils are not blue."
+  ],
+  "answer": "3,749 − 1,642 = 2,107 pencils.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "2,107", "g"]], "top": "3,749"}]}, {"k": "eq", "rows": ["3,749 − 1,642 = 2,107"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pencils are not blue.", "k", 26]}, {"k": "story", "nums": ["3,749", "1,642"], "q": "Find how many pencils are not blue."}, {"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, [{"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, {"k": "eq", "rows": ["3,749 − 1,642 = ?"]}], {"k": "col", "op": "−", "rows": ["3,749", "1,642"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, {"k": "eq", "rows": ["3,749 − 1,642 = ?"]}]]
+ },
+ "youdo-6": {
+  "goal": "We find: how many points Huda and Ali score altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 1,353 and 230.",
+   "Draw a Compare bar. Huda’s bar is 1,353. Ali’s bar is 230 shorter. Find Ali’s bar first. Both bars together are the ? box.",
+   "Step 1: Ali scores 230 fewer than Huda: 1,353 − 230 = 1,123.",
+   "Step 2: add Huda’s 1,353 and 1,123.",
+   "So 1,353 + 1,123 = 2,476. They score 2,476 points altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 1,353 − 230 = 1,123.",
+   "Step 2: 1,353 + 1,123 = 2,476.",
+   "They score 2,476 points altogether."
+  ],
+  "answer": "Ali: 1,353 − 230 = 1,123 points. Altogether: 1,353 + 1,123 = 2,476 points.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = 1,123"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 + 1,123 = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "2,476"}]]}, {"k": "eq", "rows": ["1,353 + 1,123 = 2,476"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many points Huda and Ali score altogether.", "k", 26]}, {"k": "story", "nums": ["1,353", "230"], "q": "Find how many points Huda and Ali score altogether."}, {"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "col", "op": "−", "rows": ["1,353", "230"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = ?", "1,353 + _ = ?"]}]]
+ },
+ "exit-0": {
+  "goal": "We find: 5,624 − 2,301 = .",
+  "steps": [
+   "Write 5,624 and 2,301 in a place value chart, ones under ones.",
+   "Ones: 4 − 1 = 3.",
+   "Tens: 2 − 0 = 2.",
+   "Hundreds: 6 − 3 = 3.",
+   "Thousands: 5 − 2 = 3.",
+   "So 5,624 − 2,301 = 3,323."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "5,624 − 2,301 = 3,323."
+  ],
+  "answer": "5,624 − 2,301 = 3,323.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 7,405 − 404 = .",
+  "steps": [
+   "Write 7,405 and 404 in a place value chart, ones under ones.",
+   "Ones: 5 − 4 = 1.",
+   "Tens: 0 − 0 = 0.",
+   "Hundreds: 4 − 4 = 0.",
+   "Thousands: 404 has none. 7 stays.",
+   "So 7,405 − 404 = 7,001."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "7,405 − 404 = 7,001."
+  ],
+  "answer": "7,405 − 404 = 7,001.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 7,438 − 7,206 = .",
+  "steps": [
+   "Write 7,438 and 7,206 in a place value chart, ones under ones.",
+   "Ones: 8 − 6 = 2.",
+   "Tens: 3 − 0 = 3.",
+   "Hundreds: 4 − 2 = 2.",
+   "Thousands: 7 − 7 = 0.",
+   "So 7,438 − 7,206 = 232."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "7,438 − 7,206 = 232."
+  ],
+  "answer": "7,438 − 7,206 = 232."
+ },
+ "ido-1": {
+  "goal": "We find: 5,647 − 2,406 = .",
+  "steps": [
+   "Write 5,647 and 2,406 in a place value chart, ones under ones.",
+   "Ones: 7 − 6 = 1.",
+   "Tens: 4 − 0 = 4.",
+   "Hundreds: 6 − 4 = 2.",
+   "Thousands: 5 − 2 = 3.",
+   "So 5,647 − 2,406 = 3,241."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "5,647 − 2,406 = 3,241."
+  ],
+  "answer": "5,647 − 2,406 = 3,241."
+ },
+ "pre-0": {
+  "goal": "We find: 753 − 242 = .",
+  "steps": [
+   "Write 753 and 242 in columns, ones under ones.",
+   "Ones: 3 − 2 = 1.",
+   "Tens: 5 − 4 = 1.",
+   "Hundreds: 7 − 2 = 5.",
+   "So 753 − 242 = 511."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "753 − 242 = 511."
+  ],
+  "answer": "753 − 242 = 511."
+ },
+ "wedo-0": {
+  "goal": "We find: 2,154 − 1,021 = .",
+  "steps": [
+   "Write 2,154 and 1,021 in a place value chart, ones under ones.",
+   "Ones: 4 − 1 = 3.",
+   "Tens: 5 − 2 = 3.",
+   "Hundreds: 1 − 0 = 1.",
+   "Thousands: 2 − 1 = 1.",
+   "So 2,154 − 1,021 = 1,133."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "2,154 − 1,021 = 1,133."
+  ],
+  "answer": "2,154 − 1,021 = 1,133."
+ },
+ "youdo-0": {
+  "goal": "We find: 9,316 − 7,205 = .",
+  "steps": [
+   "Write 9,316 and 7,205 in a place value chart, ones under ones.",
+   "Ones: 6 − 5 = 1.",
+   "Tens: 1 − 0 = 1.",
+   "Hundreds: 3 − 2 = 1.",
+   "Thousands: 9 − 7 = 2.",
+   "So 9,316 − 7,205 = 2,111."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "9,316 − 7,205 = 2,111."
+  ],
+  "answer": "9,316 − 7,205 = 2,111."
+ },
+ "youdo-1": {
+  "goal": "We find: 4,927 − 315 = .",
+  "steps": [
+   "Write 4,927 and 315 in a place value chart, ones under ones.",
+   "Ones: 7 − 5 = 2.",
+   "Tens: 2 − 1 = 1.",
+   "Hundreds: 9 − 3 = 6.",
+   "Thousands: 315 has none. 4 stays.",
+   "So 4,927 − 315 = 4,612."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "4,927 − 315 = 4,612."
+  ],
+  "answer": "4,927 − 315 = 4,612."
+ },
+ "youdo-2": {
+  "goal": "We find: 3,412 − 1,201 = .",
+  "steps": [
+   "Write 3,412 and 1,201 in a place value chart, ones under ones.",
+   "Ones: 2 − 1 = 1.",
+   "Tens: 1 − 0 = 1.",
+   "Hundreds: 4 − 2 = 2.",
+   "Thousands: 3 − 1 = 2.",
+   "So 3,412 − 1,201 = 2,211."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "3,412 − 1,201 = 2,211."
+  ],
+  "answer": "3,412 − 1,201 = 2,211."
+ },
+ "youdo-3": {
+  "goal": "We find: 8,061 − 3,060 = .",
+  "steps": [
+   "Write 8,061 and 3,060 in a place value chart, ones under ones.",
+   "Ones: 1 − 0 = 1.",
+   "Tens: 6 − 6 = 0.",
+   "Hundreds: 0 − 0 = 0.",
+   "Thousands: 8 − 3 = 5.",
+   "So 8,061 − 3,060 = 5,001."
+  ],
+  "why": "We take each place from the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "8,061 − 3,060 = 5,001."
+  ],
+  "answer": "8,061 − 3,060 = 5,001."
+ },
+ "warm-3": {
+  "goal": "We find: the sign between 3/8 and 5/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 5.",
+   "So 3/8 < 5/8. The open side faces 5/8."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same-size parts.",
+   "More parts is more.",
+   "3/8 < 5/8."
+  ],
+  "answer": "3/8 < 5/8"
+ },
+ "wedo-3": {
+  "goal": "We find: how many tickets are for away fans.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 3,658 and 3,443.",
+   "Draw a Take away bar. The whole is 3,658. One part is 3,443. The other part is the ? box.",
+   "Take the part from the whole: 3,658 − 3,443.",
+   "Write 3,658 − 3,443 in columns. Start with the ones.",
+   "So 3,658 − 3,443 = 215. 215 tickets are for away fans."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 3,443 + 215 = 3,658.",
+  "say": [
+   "A part is missing.",
+   "3,658 − 3,443 = 215.",
+   "215 tickets are for away fans."
+  ],
+  "answer": "215 tickets.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "215", "g"]], "top": "3,658"}]}, {"k": "eq", "rows": ["3,658 − 3,443 = 215"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many tickets are for away fans.", "k", 26]}, {"k": "story", "nums": ["3,658", "3,443"], "q": "Find how many tickets are for away fans."}, {"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, [{"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, {"k": "eq", "rows": ["3,658 − 3,443 = ?"]}], {"k": "col", "op": "−", "rows": ["3,658", "3,443"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, {"k": "eq", "rows": ["3,658 − 3,443 = ?"]}]]
+ },
+ "pre-1": {
+  "goal": "We find: the hundreds in 4,562.",
+  "steps": [
+   "Write 4,562 in a place value chart.",
+   "Read each column: 4 thousands, 5 hundreds, 6 tens, 2 ones.",
+   "So 4,562 has 5 hundreds."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the hundreds column.",
+   "4,562 has 5 hundreds."
+  ],
+  "answer": "4,562 has 5 hundreds."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 6,293 − 190 = 6,103 true?",
+  "steps": [
+   "Ones: 3 − 0 = 3. Tens: 9 − 9 = 0.",
+   "Hundreds: 2 − 1 = 1.",
+   "Thousands: 6.",
+   "6,293 − 190 = 6,103. It is the same.",
+   "So circle True."
+  ],
+  "why": "6,103 + 190 = 6,293.",
+  "say": [
+   "3 − 0 = 3.",
+   "9 − 9 = 0.",
+   "2 − 1 = 1.",
+   "It is 6,103."
+  ],
+  "answer": "True. 6,293 − 190 = 6,103."
+ },
+ "youdo-4": {
+  "goal": "We find: the subtractions that are equal to 2,000.",
+  "steps": [
+   "5,400 − 3,400 = 2,000. Yes.",
+   "6,500 − 4,000 = 2,500. No.",
+   "8,275 − 6,275 = 2,000. Yes.",
+   "9,000 − 7,500 = 1,500. No.",
+   "So circle 5,400 − 3,400 and 8,275 − 6,275."
+  ],
+  "why": "3,400 + 2,000 = 5,400 and 6,275 + 2,000 = 8,275.",
+  "say": [
+   "Work out each one.",
+   "Is it 2,000?",
+   "Circle the ones that are."
+  ],
+  "answer": "5,400 − 3,400 and 8,275 − 6,275 are equal to 2,000.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["top", "5,400"], ["take away", "3,400"], ["left", "2,000"]], "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["top", "6,500"], ["take away", "4,000"], ["left", "2,500"]], "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["top", "8,275"], ["take away", "6,275"], ["left", "2,000"]]}, {"k": "line", "lo": 7000, "hi": 10000, "step": 500, "lab": [7500, 9000], "pts": [[7500, "", "r"], [9000, "", "b"]], "ask": [], "jumps": [[7500, 9000, "1,500"]]}, {"k": "cards", "items": ["5,400 − 3,400", "6,500 − 4,000", "8,275 − 6,275", "9,000 − 7,500"], "now": [0, 2], "dim": [1, 3], "w": 2}]
+ },
+ "wedo-1": {
+  "goal": "We decide: is Khadija correct?",
+  "steps": [
+   "514 is 5 hundreds, 1 ten and 4 ones. The 4 goes under the 5 ones.",
+   "Ones: 5 − 4 = 1.",
+   "Tens: 1 − 1 = 0.",
+   "Hundreds: 8 − 5 = 3.",
+   "514 has no thousands. The 2 thousands stay.",
+   "So Khadija is not correct. Circle No. 2,815 − 514 = 2,301."
+  ],
+  "why": "Each digit goes in its own column: ones under ones, tens under tens.",
+  "say": [
+   "514 has no thousands.",
+   "The 4 goes under the ones.",
+   "Line up the ones first."
+  ],
+  "answer": "No, Khadija is not correct. The 4 goes under the ones. 2,815 − 514 = 2,301.",
+  "pic": {
+   "fp": "rii8av",
+   "make": [
+    ["Make 2,815 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 8, "T": 1, "O": 5}]}],
+    ["514 is 5 hundreds, 1 ten and 4 ones. Make it under 2,815.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 8, "T": 1, "O": 5}, {"H": 5, "T": 1, "O": 4}]}],
+    ["Look at the 4 that Khadija wrote. Is it in the same column as your 4 ones?", [{"k": "own", "marks": [["ring", 134, 84, 44, 44]], "h": 150}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 8, "T": 1, "O": 5}, {"H": 5, "T": 1, "O": 4}]}]]
+   ],
+   "see": [
+    ["Read Khadija's work. The top number is 2,815. The number to take away is 514.", {"k": "own"}],
+    ["Look at the 4 in 514. Which column did Khadija write it in?", {"k": "own", "marks": [["ring", 134, 84, 44, 44]]}],
+    ["Khadija wrote the 4 in the tens column.", {"k": "own", "marks": [["ring", 134, 84, 44, 44], ["ring", 134, 3, 44, 26]]}],
+    ["Now write 514 again. Where do the 5, the 1 and the 4 go?", [{"k": "own", "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", ""]}]],
+    ["5 hundreds, 1 ten, 4 ones. Each digit goes in its own column.", [{"k": "own", "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", "514"]}]],
+    ["So compare the 2 charts. Circle Yes or No. Then subtract, ones first.", [{"k": "own", "marks": [["t", 283, 45, "Yes", "k", 30], ["t", 283, 95, "No", "k", 30]], "h": 170, "crop": [0, 0, 330, 134]}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", "514", "????"]}]]
+   ],
+   "w": [
+    4,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  "fill": ["1", "0", "3", "2"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Aisha's answer right?",
+  "steps": [
+   "316 is 3 hundreds, 1 ten and 6 ones. The 6 goes under the 5 ones.",
+   "5 ones is not enough. Exchange 1 ten for 10 ones: 15 − 6 = 9.",
+   "Tens: 7 − 1 = 6.",
+   "Hundreds: 5 − 3 = 2.",
+   "316 has no thousands. The 7 thousands stay.",
+   "So I do not agree. Aisha did not line up the digits. 7,585 − 316 = 7,269."
+  ],
+  "why": "Each digit goes in its own column: ones under ones, tens under tens.",
+  "say": [
+   "316 has no thousands.",
+   "The 6 goes under the ones.",
+   "Aisha did not line up the digits."
+  ],
+  "answer": "No, I do not agree. Aisha did not line up the digits. 7,585 − 316 = 7,269.",
+  "pic": {
+   "fp": "kc7l3e",
+   "make": [
+    ["Make 7,585 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 8, "O": 5}]}],
+    ["316 is 3 hundreds, 1 ten and 6 ones. Make it under 7,585.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 8, "O": 5}, {"H": 3, "T": 1, "O": 6}]}],
+    ["Look at the 6 that Aisha wrote. Is it in the same column as your 6 ones?", [{"k": "own", "marks": [["ring", 134, 84, 44, 44]], "h": 170}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 8, "O": 5}, {"H": 3, "T": 1, "O": 6}]}]],
+    ["Now the ones. We take 6 ones from 5 ones. Are there enough ones?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 8, "O": 5}, {"H": 3, "T": 1, "O": 6}]}],
+    ["There are not enough. Exchange 1 ten for 10 ones. Now there are 15 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 5, "T": 7, "O": 15}, {"H": 3, "T": 1, "O": 6}], "add": {"O": 10}}]
+   ],
+   "see": [
+    ["Read Aisha's work. The number to take away is 316. Aisha's answer is 4,425.", {"k": "own"}],
+    ["Look at the 6 in 316. Which column did Aisha write it in?", {"k": "own", "marks": [["ring", 134, 84, 44, 44]]}],
+    ["Aisha wrote it in the tens column. Write 316 again. Where does each digit go?", [{"k": "own", "marks": [["ring", 134, 84, 44, 44], ["ring", 134, 3, 44, 26]], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["7,585", ""]}]],
+    ["3 hundreds, 1 ten, 6 ones. Each digit goes in its own column.", [{"k": "own", "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["7,585", "316"]}]],
+    ["Check with an easy number. 316 is about 300. 7,585 − 300 = ?", [{"k": "own", "marks": [["ring", 34, 134, 194, 44]], "h": 170}, {"k": "line", "lo": 4000, "hi": 8000, "step": 500, "lab": 1000, "pts": [[7585, "7,585", "b"]]}]],
+    ["7,585 − 300 = 7,285. Look where Aisha's 4,425 is on the line.", [{"k": "own", "marks": [["ring", 34, 134, 194, 44]], "h": 170}, {"k": "line", "lo": 4000, "hi": 8000, "step": 500, "lab": 1000, "pts": [[7285, "7,285", "g"], [4425, "4,425", "r"]]}]],
+    ["So write if you agree. Say why. Then subtract each column, ones first.", [{"k": "own", "marks": [["t", 345, 60, "I agree", "k", 24], ["t", 345, 120, "I do not agree", "k", 24]], "crop": [0, 0, 460, 181], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["7,585", "316", "????"]}]]
+   ]
+  },
+  "fill": ["9", "6", "2", "7"]
+ }
+}

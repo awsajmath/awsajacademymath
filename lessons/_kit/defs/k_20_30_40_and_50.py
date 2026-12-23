@@ -67,7 +67,7 @@ L = dict(
         dict(prompt="Mona gets 10 points for each bean bag in the hoop. Mona has 50 points. Draw her bean bags in the hoop. How many bean bags?",
              svg=_w(hoop_throw(0, 0, s=64)), work=fr("10, 20, 30, 40, 50.") + fr("{B} bean bags"), a="5 bean bags",
              notes="DO: Draw a bean bag in the hoop for each 10 as you count: '10, 20, 30, 40, 50.' ASK: 'How many bean bags?' (5)."),
-        dict(prompt="Tiny says: “19 is greater than 20, because 9 is greater than 0.” Is Tiny right?", svg=named([("19", 19), ("20", 20)], cell=22),
+        dict(prompt="Hamad says: “19 is greater than 20, because 9 is greater than 0.” Is Hamad right?", svg=named([("19", 19), ("20", 20)], cell=22),
              work=yes_no() + fr("20 is " + pick("greater", "less") + " than 19."), a="No. 20 is 2 full tens. 19 is 1 ten and 9 ones. 20 is greater.",
              notes="ASK: 'How many full tens in 20? In 19?' Build both on ten frames. SAY: '2 full tens is more than 1 ten and 9.'"),
     ],
@@ -82,7 +82,7 @@ L = dict(
         dict(stars=2, prompt="Ali has 2 tens. Noor has 1 more ten than Ali. What is Noor's number?", svg=rods(2, s=20, gap=8),
              work=fr("Noor: {B}"), a="3 tens. 30."),
         dict(stars=3, prompt="Each bag has 10 dates. How many dates are there?", svg=packs10(5, s=44), work=fr("{B} dates"), a="50 dates"),
-        dict(stars=3, prompt="Tiny says: “5 tens is equal to 5.” Is Tiny right?", svg=tfn(50, cell=19, per=5),
+        dict(stars=3, prompt="Rania says: “5 tens is equal to 5.” Is Rania right?", svg=tfn(50, cell=19, per=5),
              work=yes_no() + fr("5 tens = {B}"), a="No. 5 tens is equal to 50."),
     ],
     exit=[
@@ -110,8 +110,8 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A touches each ten and counts in tens. B writes the number. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Accepts 21 or 29 as 30:</b> “Are all the tens full? Any left over?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and tens rods on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: group into tens, count the tens, name 20, 30, 40 and 50. Leave the picture sort (★★) and the dates and Tiny problems (★★★) until counting tens is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 tens in 40: counts the tens and names the number.</li><li>1 more ten than 4 tens is 50.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: group into tens, count the tens, name 20, 30, 40 and 50. Leave the picture sort (★★) and the dates and find-the-mistake problems (★★★) until counting tens is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 tens in 40: counts the tens and names the number.</li></ul>
 <h4>Show call</h4><p>Show 2 bundles of 10 straws and 7 loose straws next to 3 bundles. “Which shows 30? How do you know?” (3 bundles: 3 full tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones in ___.” “There are ___ tens in ___.” “10 ones is equal to 1 ten.”</p><h4>Support</h4><p>Ten frames, counters and tens rods on the tables.</p>""",
@@ -144,7 +144,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Count in tens to solve a problem.", say="“Each bean bag is 10 points.”", student="“Mona has 5 bean bags in the hoop.”", ell="Act it out: throw a bean bag and say “10”.",
         tier2="Use real bean bags or cubes, one for each 10.", watch="Writing 50. Response: “50 is the points. How many bean bags?”"),
     _gd(point="Compare the tens first: 20 is greater than 19.", say="“How many full tens in each?”", student="“20 is greater than 19.”", ell="Frame: “20 has 2 tens. 19 has 1 ten.”",
-        tier2="Build both on ten frames.", watch="Agreeing with Tiny. Response: “Which has more full tens?”"),
+        tier2="Build both on ten frames.", watch="Agreeing with Hamad. Response: “Which has more full tens?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Count bundles of 10 straws.", ell="Say “ten” as you touch each bundle.", tier2="Use real bundles of straws.",
@@ -167,7 +167,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing 5. Response: “5 bags, but each has 10 dates.”", reveals="Uses tens in a real context. Skip if overloaded."),
     _gd(point="★★★ 5 tens is 50, not 5.", ell="Frame: “No. 5 tens is 50.”", tier2="Count the full frames in tens.",
         steps="1. Count the full frames: 5. 2. Count in tens: 10 ... 50. 3. Circle No. 4. Write 50.", tell="“Tens are worth 10 each.”",
-        watch="Agreeing with Tiny. Response: “How many counters in one full frame?”", reveals="Sees a ten as 10 ones. Skip if overloaded."),
+        watch="Agreeing with Rania. Response: “How many counters in one full frame?”", reveals="Sees a ten as 10 ones. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Count the tens and name the number.", reveals="4 tens in 40.", ell="Read the sentence aloud.",
@@ -203,7 +203,7 @@ upgrade(L, {
         dict(intro="In this problem we complete a tens table.", steps=["Count the rods in each row.", "Count in tens to find the number.", "Write the tens and the number."], tools=[BU(3)]),
         dict(intro="In this problem Mona gets 10 points for each bean bag.", steps=["Count in tens: 10, 20, 30, 40, 50.", "Draw 1 bean bag for each 10.", "Count the bean bags: 5."],
              tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}]),
-        dict(intro="In this problem we check Tiny's idea about 19 and 20.", steps=["20 has 2 full tens.", "19 has 1 ten and 9 ones.", "More tens is greater.", "Circle no and greater."], tools=[TF(19), TF(20)]),
+        dict(intro="In this problem we check Hamad's idea about 19 and 20.", steps=["20 has 2 full tens.", "19 has 1 ten and 9 ones.", "More tens is greater.", "Circle no and greater."], tools=[TF(19), TF(20)]),
     ],
     "youdo": [
         dict(intro="In this problem we count bundles of straws.", tools=[BU(3)]),
@@ -213,7 +213,7 @@ upgrade(L, {
         dict(intro="In this problem we find the pictures that show 40.", tools=[BU(4), TF(40)]),
         dict(intro="In this problem Noor has 1 more ten than Ali.", tools=[BU(3)]),
         dict(intro="In this problem each bag has 10 dates.", tools=[BU(5)]),
-        dict(intro="In this problem we check Tiny's idea about 5 tens.", tools=[TF(50)]),
+        dict(intro="In this problem we check Rania's idea about 5 tens.", tools=[TF(50)]),
     ],
     "exit": [
         dict(intro="In this problem we count 4 full ten frames.", steps=["Count the frames in tens: 10, 20, 30, 40.", "Write 4 and 40."]),
@@ -444,7 +444,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the pictures that show 30.', correct_when='Points to A and C. B is 21. D is 29.', tool={'k': 'tenframe', 'count': 30, 'frames': 3}),
         dict(mode='say', prompt='Say the answer.', frame='2 tens · 30 · 50 and ___ tens', correct_when='Says it (or points while the adult says it): 2 tens · 30 · 50 and 5 tens', tool={'k': 'bundles', 'tens': 3, 'ones': 0}),
         dict(mode='hold_up', card='fingers', prompt='Show how many bean with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 bean bags', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'jumps': [[0, 10, '+10'], [10, 20, '+10'], [20, 30, '+10'], [30, 40, '+10'], [40, 50, '+10']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 20 is 2 full tens. 19 is 1 ten and 9 ones. 20 is greater.', tool={'k': 'cube', 'towers': [19, 20, 9]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Hamad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 20 is 2 full tens. 19 is 1 ten and 9 ones. 20 is greater.', tool={'k': 'cube', 'towers': [19, 20, 9]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many straws.', choices=[29, 30, 31], answer=30, correct_when='Shows the 30 card: 30 straws', tool={'k': 'bundles', 'tens': 3, 'ones': 0}),
@@ -454,7 +454,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the answer.', frame='20, ___', correct_when='Says it (or points while the adult says it): 20, 40', tool={'k': 'hundred', 'end': 50, 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
         dict(mode='point', prompt='Point to the pictures that show 40.', correct_when='Points to A and C. B is 4. D is 39.', tool={'k': 'bundles', 'tens': 4, 'ones': 0}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many dates.', choices=[49, 50, 51], answer=50, correct_when='Shows the 50 card: 50 dates', tool={'k': 'bundles', 'tens': 5, 'ones': 0}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 5 tens is equal to 50.', tool={'k': 'tenframe', 'count': 50, 'frames': 5}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rania right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 5 tens is equal to 50.', tool={'k': 'tenframe', 'count': 50, 'frames': 5}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show how many tens with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): There are 4 tens in 40.', tool={'k': 'tenframe', 'count': 40, 'frames': 4}),

@@ -85,7 +85,7 @@
   {
    "n": 10,
    "say": "A cube has 6 faces.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Fatima right?",
    "look_for": {
     "right": "False. A cube has 6 faces. The net has only 5 squares.",
     "mistake": "Saying true without counting."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dhiyab right?",
    "look_for": {
     "right": "1: 6 · 2: B and C · 3: False. It has only 3 triangles. A square-based pyramid needs 4 triangles.",
     "mistake": "Saying true without counting the triangles."

@@ -1,0 +1,630 @@
+{
+ "warm-1": {
+  "goal": "We find: 9 × 3 = ?",
+  "steps": [
+   "Count in 3s, 9 times: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "That is 9 jumps.",
+   "So 9 × 3 = 27."
+  ],
+  "why": "9 jumps of 3 land on 27.",
+  "say": [
+   "Count in 3s, 9 times.",
+   "9 × 3 = 27."
+  ],
+  "answer": "9 × 3 = 27."
+ },
+ "exit-0": {
+  "goal": "We find: 11/6 − 5/6 as a whole number.",
+  "steps": [
+   "Draw 2 bars, each in 6 equal parts. Shade 11 sixths in orange.",
+   "Cross out 5 sixths of the shaded parts, from the end.",
+   "The parts are all sixths. Subtract the numerators. The denominator stays 6.",
+   "6 sixths make 1 whole. Ring the full bar.",
+   "So 11 − 5 = 6: 11/6 − 5/6 = 6/6 = 1."
+  ],
+  "why": "The parts are all sixths. We take some away, and the denominator stays 6. 6 sixths make 1 whole.",
+  "say": [
+   "Sixths stay sixths.",
+   "I subtract the numerators.",
+   "The denominator stays 6.",
+   "6 sixths make 1 whole."
+  ],
+  "answer": "11/6 − 5/6 = 6/6 = 1",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["11/6 − 5/6 = ?/6"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "top": "6/6 = 1 whole"}, {"parts": [[1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["11/6 − 5/6 = 6/6 = 1"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: what is left, in ninths.",
+  "steps": [
+   "Draw a bar in 9 equal parts. Shade 7 ninths in orange.",
+   "Cross out 5 ninths of the shaded parts, from the end.",
+   "The parts are all ninths. Subtract the numerators. The denominator stays 9.",
+   "So 7 − 5 = 2: 7/9 − 5/9 = 2/9."
+  ],
+  "why": "The parts are all ninths. We take some away, and the denominator stays 9.",
+  "say": [
+   "Ninths stay ninths.",
+   "I subtract the numerators.",
+   "The denominator stays 9."
+  ],
+  "answer": "7/9 − 5/9 = 2/9 (2 ninths)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["7/9 − 5/9 = ?/9"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["7/9 − 5/9 = 2/9"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: what is left, in eighths.",
+  "steps": [
+   "Draw a bar in 8 equal parts. Shade 7 eighths in orange.",
+   "Cross out 1 eighth of the shaded parts, from the end.",
+   "The parts are all eighths. Subtract the numerators. The denominator stays 8.",
+   "So 7 − 1 = 6: 7/8 − 1/8 = 6/8."
+  ],
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I subtract the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "7/8 − 1/8 = 6/8 (6 eighths)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: what is left, in fifths.",
+  "steps": [
+   "Draw a bar in 5 equal parts. Shade 4 fifths in orange.",
+   "Cross out 2 fifths of the shaded parts, from the end.",
+   "The parts are all fifths. Subtract the numerators. The denominator stays 5.",
+   "So 4 − 2 = 2: 4/5 − 2/5 = 2/5."
+  ],
+  "why": "The parts are all fifths. We take some away, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I subtract the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "4/5 − 2/5 = 2/5 (2 fifths)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: what is left, in fifths.",
+  "steps": [
+   "Draw a bar in 5 equal parts. Shade 4 fifths in orange.",
+   "Cross out 1 fifth of the shaded parts, from the end.",
+   "The parts are all fifths. Subtract the numerators. The denominator stays 5.",
+   "So 4 − 1 = 3: 4/5 − 1/5 = 3/5."
+  ],
+  "why": "The parts are all fifths. We take some away, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I subtract the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "4/5 − 1/5 = 3/5 (3 fifths)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: what is left, in ninths.",
+  "steps": [
+   "Draw a bar in 9 equal parts. Shade 7 ninths in orange.",
+   "Cross out 4 ninths of the shaded parts, from the end.",
+   "The parts are all ninths. Subtract the numerators. The denominator stays 9.",
+   "So 7 − 4 = 3: 7/9 − 4/9 = 3/9."
+  ],
+  "why": "The parts are all ninths. We take some away, and the denominator stays 9.",
+  "say": [
+   "Ninths stay ninths.",
+   "I subtract the numerators.",
+   "The denominator stays 9."
+  ],
+  "answer": "7/9 − 4/9 = 3/9 (3 ninths)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 612 − 347 = .",
+  "steps": [
+   "Write 612 over 347, ones under ones.",
+   "Ones: 2 − 7? Exchange 1 ten for 10 ones. 12 − 7 = 5.",
+   "Tens: 0 − 4? Exchange 1 hundred for 10 tens. 10 − 4 = 6.",
+   "Hundreds: 5 − 3 = 2.",
+   "So 612 − 347 = 265."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "612 − 347 = 265."
+  ],
+  "answer": "612 − 347 = 265."
+ },
+ "warm-0": {
+  "goal": "We find: QR 20 − QR 7 = ?",
+  "steps": [
+   "Count up from QR 7 to QR 20.",
+   "Jump from QR 7 to QR 10: QR 3.",
+   "Jump from QR 10 to QR 20: QR 10.",
+   "So QR 3 + QR 10 = QR 13. QR 13 is left."
+  ],
+  "why": "What is left is the gap from the money spent up to the money at the start.",
+  "say": [
+   "Count up to 10.",
+   "Then count up to 20.",
+   "QR 13 is left."
+  ],
+  "answer": "QR 13",
+  "keep": [{"k": "open", "stops": ["QR 7", "QR 20"], "jumps": []}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"], [0, 2, "QR 13", "b"]]}]
+ },
+ "warm-3": {
+  "goal": "We find: a factor pair of 20.",
+  "steps": [
+   "A factor pair multiplies to make 20.",
+   "4 × 5 = 20. Yes.",
+   "3 × 7 = 21. 2 × 9 = 18. No.",
+   "So circle 4 × 5."
+  ],
+  "why": "4 rows of 5 is exactly 20.",
+  "say": [
+   "4 × 5 = 20.",
+   "3 × 7 = 21.",
+   "2 × 9 = 18."
+  ],
+  "answer": "4 × 5 is a factor pair of 20."
+ },
+ "pre-0": {
+  "goal": "We find: 3/7 + 2/7.",
+  "steps": [
+   "The parts are sevenths. The denominator stays 7.",
+   "Add the numerators, 3 and 2.",
+   "So 3 + 2 = 5. The answer is 5/7."
+  ],
+  "why": "The parts are the same size, so we count them together.",
+  "say": [
+   "The parts are sevenths.",
+   "Add the numerators.",
+   "The denominator stays 7."
+  ],
+  "answer": "3/7 + 2/7 = 5/7.",
+  "pic": {
+   "fp": "yq037b",
+   "see": [
+    ["Read the 2 fractions: 3 sevenths and 2 sevenths. We add them.", {"k": "own"}],
+    ["Draw a bar with 7 equal parts. Color 3 parts.", [{"k": "own", "marks": [["ring", 6, 4, 46, 108]], "h": 190}, {"k": "bar", "rows": [{"n": [7, 1, "1/7"], "shade": 3}]}]],
+    ["Get 2 more sevenths. They are the same size.", [{"k": "own", "marks": [["ring", 115, 4, 46, 108]], "h": 190}, {"k": "bar", "rows": [{"n": [7, 1, "1/7"], "shade": 3}, {"parts": [[1, "1/7", "g"], [1, "1/7", "g"]]}]}]],
+    ["So put them in the bar. Write how many sevenths there are.", [{"k": "own", "h": 190}, {"k": "bar", "rows": [{"n": [7, 1, "1/7"], "shade": 3}, {"parts": [[1, "1/7", "g"], [1, "1/7", "g"]]}]}]]
+   ]
+  },
+  "box": ["5"]
+ },
+ "pre-1": {
+  "goal": "We find: how many parts are left.",
+  "steps": [
+   "There are 4 parts in all.",
+   "3 parts are crossed out. Take them away.",
+   "So 4 − 3 = 1. 1 part is left."
+  ],
+  "why": "Crossed out means taken away.",
+  "say": [
+   "4 parts in all.",
+   "3 are crossed out.",
+   "Subtract to find what is left."
+  ],
+  "answer": "1 part is left.",
+  "pic": {
+   "fp": "10785ff",
+   "see": [
+    ["Look at the bar. It has 4 equal parts.", {"k": "own"}],
+    ["Look at the crosses. How many parts are crossed out?", {"k": "own", "marks": [["ring", 72, 2, 197, 58]]}],
+    ["3 parts are crossed out. Take 3 away from 4.", [{"k": "own", "marks": [["ring", 72, 2, 197, 58]]}, {"k": "eq", "rows": ["4 − 3 = ?"]}]],
+    ["So write how many parts are left.", [{"k": "own"}, {"k": "eq", "rows": ["4 − 3 = ?"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the numerator of 3/5.",
+  "steps": [
+   "The bottom number tells how many equal parts are in the whole.",
+   "The numerator tells how many parts we have. It is the top number.",
+   "So the numerator is 3. Circle 3."
+  ],
+  "why": "The numerator counts parts. The denominator tells the size of the parts.",
+  "say": [
+   "The numerator is on top.",
+   "It tells how many parts."
+  ],
+  "answer": "The numerator is 3. We have 3 parts.",
+  "pic": {
+   "fp": "9shq5j",
+   "see": [
+    ["Look at the fraction. It has a top number and a bottom number.", {"k": "own"}],
+    ["The bottom number is 5. The bar has 5 equal parts.", [{"k": "own", "marks": [["ring", 12, 63, 33, 46]], "h": 190}, {"k": "bar", "rows": [{"n": [5, 1, "1/5"], "shade": 0}]}]],
+    ["Now 3 parts are colored. Which number in the fraction tells us this?", [{"k": "own", "h": 190}, {"k": "bar", "rows": [{"n": [5, 1, "1/5"], "shade": 3}]}]],
+    ["So circle the numerator. It tells how many parts we have.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the difference between 7/8 and 3/8.",
+  "steps": [
+   "The yellow bar is 7/8. The blue bar is 3/8.",
+   "The difference is the gap. Subtract: 7/8 − 3/8.",
+   "The parts are eighths. The denominator stays 8.",
+   "So 7 − 3 = 4. The difference is 4/8."
+  ],
+  "why": "The gap between the bars is the same as taking away.",
+  "say": [
+   "Find the gap.",
+   "Subtract the numerators.",
+   "The parts are still eighths."
+  ],
+  "answer": "The difference is 4/8. 7/8 − 3/8 = 4/8.",
+  "pic": {
+   "fp": "w1wjo7",
+   "make": [
+    ["Each piece is 1 eighth. Take 7 pieces. Put them in a row.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"]]}]}],
+    ["Put 3 pieces under them. Start at the same place.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"]]}, {"parts": [[1, "1/8", "b"], [1, "1/8", "b"], [1, "1/8", "b"]]}]}],
+    ["Match the pieces, top and bottom. Which top pieces have no partner?", {"k": "bar", "rows": [{"parts": [[1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"]], "under": [[3, 6, "?"]]}, {"parts": [[1, "1/8", "b"], [1, "1/8", "b"], [1, "1/8", "b"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. Each bar has 8 equal parts: eighths.", {"k": "own"}],
+    ["Look at the top bar. How many parts are yellow?", {"k": "own", "marks": [["fill", 393, 0, 70, 158, "w"], ["ring", 2, 3, 384, 47]], "crop": [0, 0, 456, 158]}],
+    ["7 parts are yellow: 7/8. Now look at the bottom bar. How many parts are blue?", {"k": "own", "marks": [["fill", 393, 0, 70, 158, "w"], ["t", 424, 31, "7/8", "k", 26], ["ring", 2, 98, 384, 58]], "crop": [0, 0, 456, 158]}],
+    ["3 parts are blue: 3/8. Find the gap: the yellow parts past the blue bar.", {"k": "own", "marks": [["fill", 393, 0, 70, 158, "w"], ["t", 424, 31, "7/8", "k", 26], ["t", 424, 127, "3/8", "k", 26], ["ring", 146.5, 3, 194.0, 47]], "crop": [0, 0, 456, 158]}],
+    ["So count the eighths in the gap. Write the top number.", {"k": "own"}]
+   ]
+  },
+  "box": ["4"]
+ },
+ "wedo-1": {
+  "goal": "We find: the difference between 9/10 and 3/10.",
+  "steps": [
+   "The yellow bar is 9/10. The blue bar is 3/10.",
+   "The difference is the gap. Subtract: 9/10 − 3/10.",
+   "The parts are tenths. The denominator stays 10.",
+   "So 9 − 3 = 6. The difference is 6/10."
+  ],
+  "why": "The gap between the bars is the same as taking away.",
+  "say": [
+   "Find the gap.",
+   "Subtract the numerators.",
+   "The parts are still tenths."
+  ],
+  "answer": "The difference is 6/10. 9/10 − 3/10 = 6/10.",
+  "pic": {
+   "fp": "w1wjo7",
+   "make": [
+    ["Each piece is 1 tenth. Take 9 pieces. Put them in a row.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]]}]}],
+    ["Put 3 pieces under them. Start at the same place.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]]}, {"parts": [[1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "b"]]}]}],
+    ["Match the pieces, top and bottom. Which top pieces have no partner?", {"k": "bar", "rows": [{"parts": [[1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]], "under": [[3, 8, "?"]]}, {"parts": [[1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "b"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. Each bar has 10 equal parts: tenths.", {"k": "own"}],
+    ["Look at the top bar. How many parts are yellow?", {"k": "own", "marks": [["fill", 393, 0, 70, 158, "w"], ["ring", 2, 3, 384, 47]], "crop": [0, 0, 456, 158]}],
+    ["9 parts are yellow: 9/10. Now look at the bottom bar. How many parts are blue?", {"k": "own", "marks": [["fill", 393, 0, 70, 158, "w"], ["t", 424, 31, "9/10", "k", 26], ["ring", 2, 98, 384, 58]], "crop": [0, 0, 456, 158]}],
+    ["3 parts are blue: 3/10. Find the gap: the yellow parts past the blue bar.", {"k": "own", "marks": [["fill", 393, 0, 70, 158, "w"], ["t", 424, 31, "9/10", "k", 26], ["t", 424, 127, "3/10", "k", 26], ["ring", 118, 3, 232, 47]], "crop": [0, 0, 456, 158]}],
+    ["So count the tenths in the gap. Write the top number and the bottom number.", {"k": "own"}]
+   ]
+  },
+  "box": ["6", "10"]
+ },
+ "youdo-4": {
+  "goal": "We find: the difference between 9/10 and 4/10.",
+  "steps": [
+   "The difference is the gap. Subtract: 9/10 − 4/10.",
+   "The parts are tenths. The denominator stays 10.",
+   "Subtract the numerators, 9 and 4.",
+   "So 9 − 4 = 5. The difference is 5/10. Circle a."
+  ],
+  "why": "The gap between the bars is the same as taking away. The parts stay tenths.",
+  "say": [
+   "Find the gap.",
+   "Subtract the numerators.",
+   "The parts are still tenths."
+  ],
+  "answer": "The answer is a) 5/10. 9/10 − 4/10 = 5/10.",
+  "pic": {
+   "fp": "1ikeix3",
+   "make": [
+    ["Each piece is 1 tenth. Take 9 pieces. Put them in a row.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]]}]}],
+    ["Put 4 pieces under them. Start at the same place.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]]}, {"parts": [[1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "b"]]}]}],
+    ["Match the pieces, top and bottom. Which top pieces have no partner?", {"k": "bar", "rows": [{"parts": [[1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]], "under": [[4, 8, "?"]]}, {"parts": [[1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "b"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. Each bar has 10 equal parts: tenths.", {"k": "own"}],
+    ["Look at the top bar. How many parts are yellow?", {"k": "own", "marks": [["fill", 393, 0, 70, 132, "w"], ["ring", 2, 3, 384, 38]], "crop": [0, 0, 456, 132]}],
+    ["9 parts are yellow: 9/10. Now look at the bottom bar. How many parts are blue?", {"k": "own", "marks": [["fill", 393, 0, 70, 132, "w"], ["t", 424, 26, "9/10", "k", 26], ["ring", 2, 82, 384, 48]], "crop": [0, 0, 456, 132]}],
+    ["4 parts are blue: 4/10. Find the gap: the yellow parts past the blue bar.", {"k": "own", "marks": [["fill", 393, 0, 70, 132, "w"], ["t", 424, 26, "9/10", "k", 26], ["t", 424, 106, "4/10", "k", 26], ["ring", 156, 3, 194, 38]], "crop": [0, 0, 456, 132]}],
+    ["The gap is in tenths. Look at the bottom numbers. Which choices are not tenths?", {"k": "own", "marks": [["ring", 116.30000000000001, 204, 58, 50], ["ring", 283.5, 204, 58, 50], ["ring", 475.5, 204, 58, 50], ["ring", 655.1, 204, 58, 50]]}],
+    ["b and d are not tenths. Look at a and c.", {"k": "own", "marks": [["x", 238, 158, 102, 88], ["x", 598, 158, 112, 88]]}],
+    ["So count the tenths in the gap. Circle the answer.", {"k": "own", "marks": [["x", 238, 158, 102, 88], ["x", 598, 158, 112, 88]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own"},
+    {"k": "own", "marks": [["fill", 393, 0, 70, 132, "w"], ["t", 424, 26, "9/10", "k", 26], ["t", 424, 106, "4/10", "k", 26], ["ring", 156, 3, 194, 38]], "crop": [0, 0, 456, 132]},
+    {"k": "own", "marks": [["fill", 240, 48, 26, 15, "w"], ["t", 253, 54, "5", "b", 22], ["fill", 715, 40, 48, 52, "w"], ["t", 739, 67, "5/10", "b", 42], ["x", 238, 158, 102, 88], ["x", 598, 158, 112, 88], ["path", "M59,152 H179 Q188,152 188,161 V245 Q188,254 179,254 H59 Q50,254 50,245 V161 Q50,152 59,152 Z", "b"]]}
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: 7/6 − 5/6.",
+  "steps": [
+   "The blue dot is at 7/6.",
+   "Count back 5 jumps. Each jump is 1/6.",
+   "The denominator stays 6. Subtract the numerators.",
+   "So 7 − 5 = 2. The answer is 2/6."
+  ],
+  "why": "Counting back is subtracting. Each jump is 1 sixth.",
+  "say": [
+   "Start at 7 sixths.",
+   "Jump back 5 sixths.",
+   "Read where you land."
+  ],
+  "answer": "7/6 − 5/6 = 2/6.",
+  "pic": {
+   "fp": "13mbbw4",
+   "make": [
+    ["Make a floor number line from 0 to 2. Each step is 1 sixth.", {"k": "line", "lo": 0, "hi": 2, "step": 0.16666666666666666, "lab": [0, 1, 2]}],
+    ["Stand on 7/6. Start at 1 and take 1 more step.", {"k": "line", "lo": 0, "hi": 2, "step": 0.16666666666666666, "lab": [0, 1, 2], "pts": [[1.1666666666666667, "7/6", "b"]]}],
+    ["Now step back 5 times. Each step is 1/6. Count: 1, 2, 3 ... Where do you stop?", {"k": "line", "lo": 0, "hi": 2, "step": 0.16666666666666666, "lab": [0, 1, 2], "pts": [[1.1666666666666667, "", "b"]], "jumps": [[1.1666666666666667, 1.0, "1"], [1.0, 0.8333333333333334, "2"], [0.8333333333333334, 0.6666666666666666, "3"]]}]
+   ],
+   "see": [
+    ["Look at the number line. Find the blue dot. We start there.", {"k": "own"}],
+    ["1 whole is 6/6. The blue dot is 1 mark after 1. What number is it?", {"k": "own", "marks": [["ring", 344.66666666666663, 56, 36, 44], ["t", 316, 172, "= 6/6", "k", 22]], "crop": [0, 0, 632, 191]}],
+    ["The blue dot is at 7/6.", {"k": "own", "marks": [["ring", 344.66666666666663, 56, 36, 44], ["t", 316, 172, "= 6/6", "k", 22], ["t", 362.66666666666663, 130, "7/6", "b", 24]], "crop": [0, 0, 632, 191]}],
+    ["Each jump back is 1/6. How many jumps are there?", {"k": "own", "marks": [["t", 362.66666666666663, 130, "7/6", "b", 24]], "crop": [0, 0, 632, 191]}],
+    ["There are 5 jumps back: 5/6.", {"k": "own", "marks": [["t", 362.66666666666663, 130, "7/6", "b", 24], ["t", 339.3333333333333, 24, "1", "k", 22], ["t", 292.66666666666663, 24, "2", "k", 22], ["t", 245.99999999999997, 24, "3", "k", 22], ["t", 199.33333333333331, 24, "4", "k", 22], ["t", 152.66666666666663, 24, "5", "k", 22]], "crop": [0, 0, 632, 191]}],
+    ["So start at 0. Count the sixths to the arrow. Write the top number.", [{"k": "own", "crop": [632, 28, 356, 125], "h": 110}, {"k": "own", "marks": [["t", 362.66666666666663, 130, "7/6", "b", 24], ["t", 129.33333333333331, 130, "?", "k", 26], ["t", 339.3333333333333, 24, "1", "k", 22], ["t", 292.66666666666663, 24, "2", "k", 22], ["t", 245.99999999999997, 24, "3", "k", 22], ["t", 199.33333333333331, 24, "4", "k", 22], ["t", 152.66666666666663, 24, "5", "k", 22]], "crop": [0, 0, 632, 191]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 344.66666666666663, 56, 36, 44], ["t", 316, 172, "= 6/6", "k", 22], ["t", 362.66666666666663, 130, "7/6", "b", 24]], "crop": [0, 0, 632, 191]},
+    {"k": "own", "marks": [["t", 362.66666666666663, 130, "7/6", "b", 24], ["t", 339.3333333333333, 24, "1", "k", 22], ["t", 292.66666666666663, 24, "2", "k", 22], ["t", 245.99999999999997, 24, "3", "k", 22], ["t", 199.33333333333331, 24, "4", "k", 22], ["t", 152.66666666666663, 24, "5", "k", 22]], "crop": [0, 0, 632, 191]},
+    [{"k": "own", "crop": [632, 28, 356, 125], "h": 110}, {"k": "own", "marks": [["t", 362.66666666666663, 130, "7/6", "b", 24], ["t", 339.3333333333333, 24, "1", "k", 22], ["t", 292.66666666666663, 24, "2", "k", 22], ["t", 245.99999999999997, 24, "3", "k", 22], ["t", 199.33333333333331, 24, "4", "k", 22], ["t", 152.66666666666663, 24, "5", "k", 22]], "crop": [0, 0, 632, 191]}],
+    [{"k": "own", "marks": [["t", 941.5, 71, "2", "b", 32]], "crop": [632, 28, 356, 125], "h": 110}, {"k": "own", "marks": [["t", 362.66666666666663, 130, "7/6", "b", 24], ["t", 339.3333333333333, 24, "1", "k", 22], ["t", 292.66666666666663, 24, "2", "k", 22], ["t", 245.99999999999997, 24, "3", "k", 22], ["t", 199.33333333333331, 24, "4", "k", 22], ["t", 152.66666666666663, 24, "5", "k", 22], ["t", 129.3, 130, "2/6", "b", 34]], "crop": [0, 0, 632, 191]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 13/8 − 6/8.",
+  "steps": [
+   "The blue dot is at 13/8.",
+   "Count back 6 jumps. Each jump is 1/8.",
+   "The denominator stays 8. Subtract the numerators.",
+   "So 13 − 6 = 7. The answer is 7/8."
+  ],
+  "why": "Counting back is subtracting. Each jump is 1 eighth.",
+  "say": [
+   "Start at 13 eighths.",
+   "Jump back 6 eighths.",
+   "Read where you land."
+  ],
+  "answer": "13/8 − 6/8 = 7/8.",
+  "pic": {
+   "fp": "c74hp3",
+   "make": [
+    ["Make a floor number line from 0 to 2. Each step is 1 eighth.", {"k": "line", "lo": 0, "hi": 2, "step": 0.125, "lab": [0, 1, 2]}],
+    ["Stand on 13/8. Start at 1 and take 5 more steps.", {"k": "line", "lo": 0, "hi": 2, "step": 0.125, "lab": [0, 1, 2], "pts": [[1.625, "13/8", "b"]]}],
+    ["Now step back 6 times. Each step is 1/8. Count: 1, 2, 3 ... Where do you stop?", {"k": "line", "lo": 0, "hi": 2, "step": 0.125, "lab": [0, 1, 2], "pts": [[1.625, "", "b"]], "jumps": [[1.625, 1.5, "1"], [1.5, 1.375, "2"], [1.375, 1.25, "3"]]}]
+   ],
+   "see": [
+    ["Look at the number line. The blue dot is at 13/8. We start there.", {"k": "own"}],
+    ["Each jump back is 1/8. How many jumps are there?", {"k": "own", "crop": [0, 0, 632, 201]}],
+    ["There are 6 jumps back: 6/8.", {"k": "own", "marks": [["t", 473.5, 24, "1", "k", 22], ["t", 438.5, 24, "2", "k", 22], ["t", 403.5, 24, "3", "k", 22], ["t", 368.5, 24, "4", "k", 22], ["t", 333.5, 24, "5", "k", 22], ["t", 298.5, 24, "6", "k", 22]], "crop": [0, 0, 632, 201]}],
+    ["Look at 1 whole. How many eighths make 1?", {"k": "own", "marks": [["ring", 298, 54, 36, 100], ["t", 473.5, 24, "1", "k", 22], ["t", 438.5, 24, "2", "k", 22], ["t", 403.5, 24, "3", "k", 22], ["t", 368.5, 24, "4", "k", 22], ["t", 333.5, 24, "5", "k", 22], ["t", 298.5, 24, "6", "k", 22]], "crop": [0, 0, 632, 201]}],
+    ["1 whole is 8/8. Does the arrow stop before 1 or after 1?", {"k": "own", "marks": [["t", 316, 178, "= 8/8", "k", 22], ["ring", 267, 56, 28, 44], ["t", 473.5, 24, "1", "k", 22], ["t", 438.5, 24, "2", "k", 22], ["t", 403.5, 24, "3", "k", 22], ["t", 368.5, 24, "4", "k", 22], ["t", 333.5, 24, "5", "k", 22], ["t", 298.5, 24, "6", "k", 22]], "crop": [0, 0, 632, 201]}],
+    ["So write where the arrow stops. Write the top number.", [{"k": "own", "crop": [632, 28, 384, 125], "h": 110}, {"k": "own", "marks": [["t", 316, 178, "= 8/8", "k", 22], ["t", 262, 126, "?", "k", 24], ["t", 473.5, 24, "1", "k", 22], ["t", 438.5, 24, "2", "k", 22], ["t", 403.5, 24, "3", "k", 22], ["t", 368.5, 24, "4", "k", 22], ["t", 333.5, 24, "5", "k", 22], ["t", 298.5, 24, "6", "k", 22]], "crop": [0, 0, 632, 201]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 473.5, 24, "1", "k", 22], ["t", 438.5, 24, "2", "k", 22], ["t", 403.5, 24, "3", "k", 22], ["t", 368.5, 24, "4", "k", 22], ["t", 333.5, 24, "5", "k", 22], ["t", 298.5, 24, "6", "k", 22]], "crop": [0, 0, 632, 201]},
+    [{"k": "own", "crop": [632, 28, 384, 125], "h": 110}, {"k": "own", "marks": [["t", 473.5, 24, "1", "k", 22], ["t", 438.5, 24, "2", "k", 22], ["t", 403.5, 24, "3", "k", 22], ["t", 368.5, 24, "4", "k", 22], ["t", 333.5, 24, "5", "k", 22], ["t", 298.5, 24, "6", "k", 22]], "crop": [0, 0, 632, 201]}],
+    [{"k": "own", "marks": [["t", 968.7, 76, "7", "b", 32]], "crop": [632, 28, 384, 125], "h": 110}, {"k": "own", "marks": [["t", 316, 178, "= 8/8", "k", 22], ["t", 473.5, 24, "1", "k", 22], ["t", 438.5, 24, "2", "k", 22], ["t", 403.5, 24, "3", "k", 22], ["t", 368.5, 24, "4", "k", 22], ["t", 333.5, 24, "5", "k", 22], ["t", 298.5, 24, "6", "k", 22], ["t", 270, 128, "7/8", "b", 30]], "crop": [0, 0, 632, 201]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "The whole is 5/9. One part is 1/9.",
+   "Whole − part = the other part. We do 5/9 − 1/9.",
+   "The parts are ninths. The denominator stays 9.",
+   "So 5 − 1 = 4. The other part is 4/9."
+  ],
+  "why": "The 2 parts make the whole. Take away one part to find the other.",
+  "say": [
+   "The whole is 5 ninths.",
+   "Take away 1 ninth.",
+   "This gives the other part."
+  ],
+  "answer": "The missing part is 4/9. 5/9 − 1/9 = 4/9.",
+  "pic": {
+   "fp": "12lozc0",
+   "make": [
+    ["Take 5 pieces. Each piece is 1/9. This is the whole.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"]], "top": "whole: 5/9"}]}],
+    ["Turn over 1 piece. This is the part we know: 1/9.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "g"]], "top": "whole: 5/9"}]}],
+    ["Look at the other pieces. They are the other part. How many ninths?", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "g"]], "top": "whole: 5/9", "under": [[0, 3, "?"], [4, 4, "1/9"]]}]}]
+   ],
+   "see": [
+    ["Look at the part-whole model. The whole is 5/9. One part is 1/9.", {"k": "own"}],
+    ["Draw a bar with 9 equal parts. Color 5 parts for the whole.", [{"k": "own", "marks": [["ring", 96, 3, 102, 101]], "crop": [0, 0, 294, 240], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Now take away the part we know, 1/9. Cross out 1 part.", [{"k": "own", "marks": [["ring", 30, 131, 102, 101]], "crop": [0, 0, 294, 240], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["The parts that are left are the other part. Whole − part = other part.", [{"k": "own", "marks": [["ring", 162, 131, 102, 101]], "crop": [0, 0, 294, 240], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "?"]]}]}]],
+    ["So write the same top number in the 2 boxes.", {"k": "own", "marks": [["ring", 188, 144, 50, 36], ["ring", 218, 261, 64, 43]]}]
+   ]
+  },
+  "box": ["4", "4"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Luay right?",
+  "steps": [
+   "Start with 7 tenths. Cross out 4 tenths.",
+   "Subtract only the numerators: 7 − 4 = 3.",
+   "Each part is still 1/10. The denominator stays 10, not 0.",
+   "So 7/10 − 4/10 = 3/10. Luay is not right. Circle No."
+  ],
+  "why": "The denominator tells the size of the parts. We do not subtract it.",
+  "say": [
+   "The parts are tenths.",
+   "They are still tenths.",
+   "We subtract only the numerators."
+  ],
+  "answer": "No, Luay is not right because the parts are still tenths. 7/10 − 4/10 = 3/10.",
+  "pic": {
+   "fp": "1eqrzmt",
+   "make": [
+    ["Take 7 pieces. Each piece is 1/10.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"]]}]}],
+    ["Take away 4 pieces.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"]]}]}],
+    ["Pick up 1 piece that is left. Is it still 1/10? Did it change size?", [{"k": "own", "marks": [["ring", 254, 56, 48, 80]], "crop": [0, 0, 326, 163], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"]]}]}]]
+   ],
+   "see": [
+    ["Read Luay's work. Look at Luay's answer: 3 over 0.", {"k": "own", "marks": [["ring", 254, 56, 48, 80]]}],
+    ["Draw a bar with 10 equal parts. Color 7 parts for 7/10.", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Cross out 4 parts for 4/10.", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Look at the parts that are left. What is the size of each part?", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 0, "?"]]}]}]],
+    ["Each part is still 1/10. Now look at the bottom number of Luay's answer.", [{"k": "own", "marks": [["ring", 258, 95, 40, 40]]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]]}]}]],
+    ["So circle Yes or No. Write why. Then write the right answer.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "box": ["3", "10"]
+ },
+ "youdo-3": {
+  "goal": "We decide: is Omar right?",
+  "steps": [
+   "The parts are ninths. They do not change size. The denominator stays 9.",
+   "Omar wrote no denominator. That means wholes, but 8/9 is less than 1 whole.",
+   "Subtract the numerators. Keep the ninths.",
+   "So 8 − 3 = 5, and 8/9 − 3/9 = 5/9. Omar is not right. Circle No."
+  ],
+  "why": "The denominator tells the size of the parts. We must write it.",
+  "say": [
+   "The parts are ninths.",
+   "They are still ninths.",
+   "5 ninths is not 5 wholes."
+  ],
+  "answer": "No, Omar is not right because the parts are still ninths. 8/9 − 3/9 = 5/9.",
+  "pic": {
+   "fp": "1vmmb6m",
+   "make": [
+    ["Take 8 pieces. Each piece is 1/9.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"]]}]}],
+    ["Take away 3 pieces.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o", "x"], [1, "1/9", "o", "x"], [1, "1/9", "o", "x"]]}]}],
+    ["Put the pieces that are left under 1 whole strip. Do they make 5 wholes?", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "y"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"]]}]}]
+   ],
+   "see": [
+    ["Read Omar's work. Omar's answer is 5.", {"k": "own", "marks": [["ring", 217, 77, 35, 42]]}],
+    ["Draw a bar with 9 equal parts. Color 8 parts for 8/9.", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"]]}]}]],
+    ["Cross out 3 parts for 3/9.", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}]],
+    ["Look at the parts that are left. What is the size of each part?", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]], "under": [[0, 0, "?"]]}]}]],
+    ["Each part is 1/9. All 9 parts make only 1 whole. Omar's 5 means 5 wholes.", [{"k": "own", "marks": [["ring", 217, 77, 35, 42]]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "1/9", "w"]], "top": "1 whole"}]}]],
+    ["So circle Yes or No. Write why. Then write the right answer.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "box": ["5", "9"]
+ },
+ "youdo-1": {
+  "goal": "We decide: is each row true or false?",
+  "steps": [
+   "Row 1: 6 − 2 = 4. The denominator stays 8. 4/8 is right: True.",
+   "Row 2: 9 − 4 = 5. The denominator stays 10. The row has 0: False.",
+   "Row 3: 11 − 5 = 6. The denominator stays 12. 6/12 is right: True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "We subtract the numerators. The denominator stays the same.",
+  "say": [
+   "Subtract the numerators.",
+   "Check the denominator.",
+   "It stays the same."
+  ],
+  "answer": "Row 1 is True. Row 2 is False: 9/10 − 4/10 = 5/10. Row 3 is True.",
+  "pic": {
+   "fp": "9696vf",
+   "make": [
+    ["Row 1: put out 6 pieces of 1/8. Take away 2. Are 4/8 left?", [{"k": "own", "marks": [["ring", -7, 4, 369, 102]], "h": 170, "crop": [-11, 0, 720, 330]}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o", "x"], [1, "1/8", "o", "x"]]}]}]],
+    ["Row 2: put out 9 pieces of 1/10. Take away 4. What size are the pieces that are left?", [{"k": "own", "marks": [["ring", -7, 114, 369, 102]], "h": 170, "crop": [-11, 0, 720, 330]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"]]}]}]],
+    ["Row 3: put out 11 pieces of 1/12. Take away 5. Are 6/12 left?", [{"k": "own", "marks": [["ring", -7, 224, 369, 102]], "h": 170, "crop": [-11, 0, 720, 330]}, {"k": "bar", "rows": [{"parts": [[1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o", "x"], [1, "1/12", "o", "x"], [1, "1/12", "o", "x"], [1, "1/12", "o", "x"], [1, "1/12", "o", "x"]]}]}]]
+   ],
+   "see": [
+    ["Read the 3 rows. Check one row at a time.", {"k": "own"}],
+    ["Row 1: color 6 of 8 parts. Cross out 2 parts. How many eighths are left?", [{"k": "own", "marks": [["ring", -7, 4, 369, 102]], "h": 170, "crop": [-11, 0, 720, 330]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "?"]]}]}]],
+    ["4/8 are left. Look at the answer in row 1. Is it the same?", [{"k": "own", "marks": [["ring", -7, 4, 369, 102]], "h": 170, "crop": [-11, 0, 720, 330]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "4/8"]]}]}]],
+    ["Row 2: color 9 of 10 parts. Cross out 4 parts. How many tenths are left?", [{"k": "own", "marks": [["ring", -7, 114, 369, 102]], "h": 170, "crop": [-11, 0, 720, 330]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]], "under": [[0, 4, "?"]]}]}]],
+    ["5/10 are left. Look at the bottom number in row 2. Is it the same?", [{"k": "own", "marks": [["ring", -7, 114, 369, 102]], "h": 170, "crop": [-11, 0, 720, 330]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]], "under": [[0, 4, "5/10"]]}]}]],
+    ["Row 3: color 11 of 12 parts. Cross out 5 parts. How many twelfths are left?", [{"k": "own", "marks": [["ring", -7, 224, 369, 102]], "h": 170, "crop": [-11, 0, 720, 330]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]], "under": [[0, 5, "?"]]}]}]],
+    ["So circle True when the row is right. Circle False when it is not.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the fraction of children with no glasses.",
+  "steps": [
+   "All the people are 12/12. Take away the adults.",
+   "12/12 − 7/12 = 5/12. The children are 5/12.",
+   "Now take away the children with glasses, 2/12.",
+   "So 5/12 − 2/12 = 3/12. The children with no glasses are 3/12."
+  ],
+  "why": "First find all the children. Then take away the children with glasses.",
+  "say": [
+   "Take away the adults.",
+   "Take away the children with glasses.",
+   "The parts are still twelfths."
+  ],
+  "answer": "The children with no glasses are 3/12 of the people.",
+  "pic": {
+   "fp": "1s81kmb",
+   "make": [
+    ["Take 12 counters for 12 people. 12/12 is all the people.", {"k": "gk", "p": [["cu", [[12, "y"]], {"per": 12}]]}],
+    ["7/12 are adults. Make 7 counters red. The others are children. How many children?", {"k": "gk", "p": [["cu", [[7, "r"], [5, "y"]], {"per": 12}]]}],
+    ["5 counters are children: 5/12. Make them blue.", {"k": "gk", "p": [["cu", [[7, "r"], [5, "b"]], {"per": 12}]]}],
+    ["2/12 are children with glasses. Put 2 green counters on 2 blue counters. Who has no glasses?", {"k": "gk", "p": [["cu", [[7, "r"], [5, "b"]], {"per": 12}], ["row", ["t", "glasses:"], ["cu", [[2, "g"]], {"per": 12}]]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 7/12 and 2/12. We look for children with no glasses.", {"k": "own"}],
+    ["Draw a bar for all the people. Color 7/12 for adults. 12/12 − 7/12 = ?", [{"k": "own", "marks": [["ring", -6, 3, 232, 98]], "h": 150, "crop": [-10, 0, 358, 204]}, {"k": "bar", "rows": [{"top": "all the people: 12/12", "parts": [[7, "adults 7/12", "o"], [5, "children ?", "w"]]}]}]],
+    ["12/12 − 7/12 = 5/12. The children are 5/12.", [{"k": "own", "marks": [["ring", -6, 3, 232, 98]], "h": 150, "crop": [-10, 0, 358, 204]}, {"k": "bar", "rows": [{"top": "all the people: 12/12", "parts": [[7, "adults 7/12", "o"], [5, "children 5/12", "g"]]}]}]],
+    ["2/12 are children with glasses. Mark them in the children's part.", [{"k": "own", "marks": [["ring", -6, 104, 345, 98]], "h": 150, "crop": [-10, 0, 358, 204]}, {"k": "bar", "rows": [{"top": "all the people: 12/12", "parts": [[7, "adults 7/12", "o"], [2, "2/12", "p"], [3, "?", "g"]], "under": [[1, 1, "glasses"], [2, 2, "no glasses"]]}]}]],
+    ["So take 2/12 from 5/12. Write the fraction of children with no glasses.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "all the people: 12/12", "parts": [[7, "adults 7/12", "o"], [2, "2/12", "p"], [3, "?", "g"]], "under": [[1, 2, "children 5/12"]]}]}]]
+   ]
+  },
+  "fill": ["3/12"]
+ },
+ "youdo-7": {
+  "goal": "We find: the missing numerators.",
+  "steps": [
+   "First one: the parts are elevenths. 10 − ? = 7.",
+   "Count on from 7 to 10 to find the numerator.",
+   "Second one: 2 wholes are 8/4. 15 − ? = 8.",
+   "Count on from 8 to 15 to find the numerator.",
+   "So the missing numerators are 3 and 7: 10/11 − 3/11 = 7/11 and 15/4 − 7/4 = 2."
+  ],
+  "why": "Change 2 wholes to fourths first. Then all the parts are the same size.",
+  "say": [
+   "10 take away what is 7?",
+   "2 wholes are 8 fourths.",
+   "15 take away what is 8?"
+  ],
+  "answer": "The missing numerators are 3 and 7. 10/11 − 3/11 = 7/11 and 15/4 − 7/4 = 2.",
+  "pic": {
+   "fp": "1lggske",
+   "make": [
+    ["Take 10 pieces. Each piece is 1/11.", {"k": "bar", "rows": [{"parts": [[1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"]]}]}],
+    ["We want 7 pieces left. How many pieces do you take away?", {"k": "bar", "rows": [{"parts": [[1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"]]}, {"parts": [[1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [3, "?", "w", "d"]]}]}],
+    ["Take 15 pieces of 1/4. Put them together to make wholes.", {"k": "frac", "items": [[15, 4]]}],
+    ["We want 2 wholes left. How many fourths make 2 wholes?", {"k": "frac", "items": [[4, 4], [4, 4]]}],
+    ["2 wholes are 8 fourths. Start with 15 fourths. How many do you take away?", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [7, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 number sentences. In each one, a top number is missing.", {"k": "own"}],
+    ["Look at the first one. The parts are elevenths. Think: 10 − ? = 7.", [{"k": "own", "marks": [["ring", 4, 2, 335, 104]], "h": 170}, {"k": "line", "lo": 0, "hi": 11, "step": 1, "jumps": [[10, 7, "− ?"]]}]],
+    ["Look at the second one. The answer is 2 wholes. How many fourths is that?", [{"k": "own", "marks": [["ring", 14, 128, 315, 104]], "h": 170}, {"k": "frac", "items": [[4, 4], [4, 4]]}]],
+    ["4 + 4 = 8. 2 wholes are 8/4.", [{"k": "own", "marks": [["ring", 14, 128, 315, 104]], "h": 170}, {"k": "frac", "items": [[4, 4, "4/4"], [4, 4, "4/4"]]}]],
+    ["The parts are fourths. Think: 15 − ? = 8.", [{"k": "own", "marks": [["ring", 14, 128, 315, 104]], "h": 170}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[15, 8, "− ?"]]}]],
+    ["So write the missing top number in each box.", {"k": "own"}]
+   ]
+  },
+  "box": ["3", "7"]
+ }
+}

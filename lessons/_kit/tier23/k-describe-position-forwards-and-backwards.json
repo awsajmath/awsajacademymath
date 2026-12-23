@@ -14,7 +14,7 @@
   "27ed2de879": "Prerequisite first: point to the front of the car. Ask, is it moving that way? Then name it.",
   "028a4a677d": "Smaller: move 1 square forwards first. Then 3.",
   "612cd3ea3d": "Smaller: move 1 square backwards first. Then 2.",
-  "f300658085": "Prerequisite first: point to the bus front and say forwards is that way. Then true or false.",
+  "394fecbe4e": "Prerequisite first: point to the bus front and say forwards is that way. Then true or false.",
   "3c2379d3d4": "Choice of 2: does it move the way the arrow points, yes or no? Yes means forwards.",
   "3a6b07393f": "Choice of 2: does it move the way the arrow points, yes or no? No means backwards.",
   "a690a327bf": "Give the first step: forwards is right, shown with a finger. Student counts 1, 2.",

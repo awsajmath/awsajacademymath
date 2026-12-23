@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="Count all. Write the sentence.", svg=pwc(None, 2, 3),
              work=add_sent(), a="The whole is 5. 2 + 3 = 5",
              notes="Count red, count yellow, count all. Write 5 in the whole. Write 2 + 3 = 5."),
-        dict(prompt="Tiny writes 1 = 6 + 7. Is Tiny right? Circle yes or no.", svg=crow(1, 6, split=True),
+        dict(prompt="Saad writes 1 = 6 + 7. Is Saad right? Circle yes or no.", svg=crow(1, 6, split=True),
              work=yes_no(), a="No. 7 = 1 + 6 (or 1 + 6 = 7)",
              notes="1 is a part, not the whole. The whole is 7. Say 7 = 1 + 6 and write it on the board."),
         dict(prompt="Complete the sentence.", svg=pw(8, [2, 6]),
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give + and = cards: the student only places the numbers. Use 2 + 1 first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a part-whole mat on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a part-whole model, say the stem, write part + part = whole. Leave the whole-first sentence and the true or false ★★★ until the basic sentence is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 4: 3 + 4 = 7 (or 4 + 3 = 7). Shows: records part + part = whole.</li><li>9 = ___ + 2: 7. Shows: knows 9 is the whole and reads = as “is equal to”.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 4: 3 + 4 = 7 (or 4 + 3 = 7). Shows: records part + part = whole.</li></ul>
 <h4>Show call</h4><p>Show 3 + 5 = 8 with counters: “True or false? How do you know?” (True: 3 and 5 are the parts, 8 is the whole.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ plus ___ is equal to ___.” “___ is equal to ___ plus ___.”</p><h4>Support</h4><p>Double-sided counters, a part-whole mat and + / = cards on the tables.</p>""",
@@ -168,12 +168,12 @@ for p, g in zip(L["wedo"], [
         tools=[{"k": "partwhole", "whole": "?", "parts": [2, 3], "answer": 5}, {"k": "counters", "n": 5}],
         point="Count each part, then all of them. The whole is all the counters together.", say="“How many red? How many yellow? How many in all?”", ell="Partners say the stem together, then one alone.",
         tier2="Put real counters on the printed circles.", watch="Writing 2 or 3 in the whole circle. Response: “The whole is all of them. Count red and yellow.”"),
-    _gd(intro="In this problem we check Tiny's sentence: 1 = 6 + 7.",
+    _gd(intro="In this problem we check Saad's sentence: 1 = 6 + 7.",
         steps=["Count the red: 1. Count the yellow: 6.", "Count them all: 7. The whole is 7.", "Circle no.", "Say the right sentence: 7 = 1 + 6."],
         tools=[{"k": "partwhole", "whole": 7, "parts": [1, 6]}, {"k": "counters", "n": 7}],
-        point="The whole is the biggest number: all of the counters. A part can never be the whole.", say="“Point to the whole. Is 1 the whole?”", student="“Tiny is wrong. 7 is the whole. 7 = 1 + 6.”",
+        point="The whole is the biggest number: all of the counters. A part can never be the whole.", say="“Point to the whole. Is 1 the whole?”", student="“Saad is wrong. 7 is the whole. 7 = 1 + 6.”",
         watch="Copying numbers left to right without matching parts to whole. Response: “Find the whole first. Where does it go?”", reveals="Places the whole correctly.",
-        ell="Thumbs up for right, thumbs down for wrong. Frame: “Tiny is wrong. The whole is ___.”", tier2="Forced choice: “Is the whole 1 or 7?” Then write 7 first."),
+        ell="Thumbs up for right, thumbs down for wrong. Frame: “Saad is wrong. The whole is ___.”", tier2="Forced choice: “Is the whole 1 or 7?” Then write 7 first."),
     _gd(intro="In this problem we complete 2 + 6 = ___.",
         steps=["Point to the parts: 2 and 6.", "Point to the whole: 8.", "Say: “2 plus 6 is equal to 8.”", "Write 8."],
         tools=[{"k": "partwhole", "whole": 8, "parts": [2, 6]}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}],
@@ -290,8 +290,8 @@ _SUP = {
                     visual=["Draw 4 dots, then = 4.", "Both sides show 4."], say="“4 counters is equal to 4.”", tools=[{"k": "counters", "n": 4}, {"k": "fingers", "n": 4}])],
     "ido": [_ns(2, 1), _ns(5, 4, whole_first=True)],
     "wedo": [_ns(2, 3),
-             dict(_ns(1, 6, whole_first=True), concrete=["Put 1 red and 6 yellow counters on a mat.", "Count them all: 7. 7 is the whole.", "1 is only a part: Tiny is wrong."],
-                  say="“The whole is 7. 7 is equal to 1 plus 6. Tiny is wrong.”"),
+             dict(_ns(1, 6, whole_first=True), concrete=["Put 1 red and 6 yellow counters on a mat.", "Count them all: 7. 7 is the whole.", "1 is only a part: Saad is wrong."],
+                  say="“The whole is 7. 7 is equal to 1 plus 6. Saad is wrong.”"),
              dict(concrete=["Give 4 two-color counters. Shake and drop them.", "Count red and yellow: write ___ + ___ = 4.", "Drop again for a new way."],
                   visual=["Color some circles red and the rest yellow.", "Write the sentence. Color a new way."], say="“There are 4 every time. 3 + 1 = 4. 2 + 2 = 4.”",
                   tools=[{"k": "counters", "n": 4}, {"k": "partwhole", "whole": 4, "parts": ["?", "?"]}])],
@@ -321,7 +321,7 @@ L["warm4_guides"] = [
         tools=[{"k": "hundred", "window": [11, 60], "shade": [20, 30, 40]}],
         support=dict(concrete=["Put out 4 ten rods: 40.", "Add 1 more rod: 50."], visual=["Point down the 10s column: 20, 30, 40, 50."],
                      say="“20, 30, 40, 50.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}])),
-    _gd(intro="In this box we count the tens.", steps=["Each rod is 10.", "Count the rods in 10s: 10, 20 ... 60.", "Write 60."], point="Each rod is 1 ten, so we count in 10s: 6 rods is 60.",
+    _gd(intro="In this box we count in tens.", steps=["Each rod is 10.", "Count the rods in 10s: 10, 20 ... 60.", "Write 60."], point="Each rod is 1 ten, so we count in 10s: 6 rods is 60.",
         ell="Frame: “6 tens is 60.”", tier2="Slide a finger along each rod: “10.”", watch="Writing 6. Response: “Each rod is 10. Count in 10s.”",
         tools=[{"k": "bundles", "tens": 6, "ones": 0}],
         support=dict(concrete=["Put out 6 ten rods.", "Touch each rod and say 10, 20, 30, 40, 50, 60."], visual=["Write 10 on each rod.", "Count in 10s: 60."],
@@ -391,7 +391,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): The whole is 5. 2 + 3 = 5', tool={'k': 'partwhole', 'whole': '?', 'parts': [2, 3], 'answer': 5}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 7 = 1 + 6 (or 1 + 6 = 7)', tool={'k': 'partwhole', 'whole': 7, 'parts': [1, 6]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 7 = 1 + 6 (or 1 + 6 = 7)', tool={'k': 'partwhole', 'whole': 7, 'parts': [1, 6]}),
         dict(mode='say', prompt='Tell me 2 ways to make 4.', frame='___ and ___ make 4.', correct_when='Says it (or points while the adult says it): Any 2, e.g. 3 + 1 = 4, 2 + 2 = 4, 4 + 0 = 4', tool={'k': 'partwhole', 'whole': 4, 'parts': ['?', '?'], 'answers': [3, 1]}),
     ],
     "youdo": [

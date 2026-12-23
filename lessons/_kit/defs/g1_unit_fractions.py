@@ -3,6 +3,7 @@ Sources: WRM Y2 Summer Block 1 (Fractions) Step 10 teaching slides, worksheet, a
 TA worksheet, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: shapes split into equal parts with
 1 part shaded, a tower of cubes, groups with 1 group circled, fraction cards and blank shapes to split, big and
 uncluttered for SPED / ELL Grade 1 students. Year build yb18 (24 Nov)."""
+import re
 import svg
 from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pick, wq, Wm, calc, nc, W, towers, labeled,
                         rect_parts, square_grid, circle_parts, tri4, tri_unequal, kite2, blank, frac_cards, cbar, plates, unit_slots, nl100, INK, SHADE, F)
@@ -54,6 +55,8 @@ def ring_plates(groups, kind="ball", per=1, s=36, ring=0):
     x = 4 + ring * (pw + 16)
     ell = (f'<ellipse cx="{x+pw/2}" cy="{4+ph/2}" rx="{pw/2+3}" ry="{ph/2+3}" fill="none" stroke="{INK}" '
            f'stroke-width="5" data-cell="0"/>')
+    # 4 units of room on every side, or the edge cuts the ring
+    pic = re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', lambda m: f'viewBox="-4 -4 {float(m[1]) + 8:g} {float(m[2]) + 8:g}"', pic, count=1)
     return pic.replace("</svg>", ell + "</svg>", 1)
 
 
@@ -131,7 +134,7 @@ L = dict(
              work=frs("{S} groups", "1/{S}"), a="3 equal groups. 1/3 is circled (the first group)."),
         dict(stars=3, prompt="Split the square into 4 equal parts. Shade 1 part. Write the fraction.", svg=blank("square", s=110),
              work=fr("1/{S}"), a="1/4 (4 equal parts, 1 shaded)"),
-        dict(stars=3, prompt="Tiny says: “2/3 is a unit fraction.” Is Tiny right? Circle yes or no.", svg=rect_parts([1, 1, 1], shaded=(0, 1), w=240, h=80),
+        dict(stars=3, prompt="Nouf says: “2/3 is a unit fraction.” Is Nouf right? Circle yes or no.", svg=rect_parts([1, 1, 1], shaded=(0, 1), w=240, h=80),
              work=yes_no(), a="No. 2 parts are shaded. A unit fraction has 1 on top."),
     ],
     exit=[
@@ -253,9 +256,9 @@ attach(L, {
           ["Draw 1 line down the middle.", "Draw 1 line across the middle.", "Shade 1 part.", "Write 1/4."],
           "Frame: “1/4 is shaded.”", "Fold a paper square in half, then in half again.", "Parts not equal. Response: “Fold it. Do they fit?”",
           tell="“Make 4 parts the same size.”", reveals="Makes a unit fraction. Skip if overloaded.", tools=[{"k": "shapes2d", "shape": "square"}, FB(4)]),
-        N("In this problem we check Tiny's idea.", "2/3 has 2 parts shaded, so it is not a unit fraction.",
-          ["Count the shaded parts: 2.", "Top number: 2.", "Not 1. Circle no."], "Frame: “Tiny is wrong. 2 parts are shaded.”",
-          "Cover the shaded parts and count.", "Agreeing with Tiny. Response: “What is the top number?”",
+        N("In this problem we check Nouf's idea.", "2/3 has 2 parts shaded, so it is not a unit fraction.",
+          ["Count the shaded parts: 2.", "Top number: 2.", "Not 1. Circle no."], "Frame: “Nouf is wrong. 2 parts are shaded.”",
+          "Cover the shaded parts and count.", "Agreeing with Nouf. Response: “What is the top number?”",
           tell="“A unit fraction has 1 on top.”", reveals="Rejects a non-unit fraction. Skip if overloaded.", tools=[FB(3, 2)]),
     ],
     "exit": [
@@ -505,7 +508,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the unit fractions.', correct_when='Points to a half, a quarter and a third', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
         dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 third', '2 thirds', '1 half'], answer='1 third', correct_when='Points to or taps 1 third: 3 equal groups. a third is circled (the first group).', tool={'k': 'fractionbar', 'den': 3, 'shaded': 1}),
         dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 quarter', '2 quarters', '3 quarters'], answer='1 quarter', correct_when='Points to or taps 1 quarter: a quarter (4 equal parts, 1 shaded)', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 2 parts are shaded. A unit fraction has 1 on top.', tool={'k': 'fractionbar', 'den': 3, 'shaded': 2}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Nouf right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 2 parts are shaded. A unit fraction has 1 on top.', tool={'k': 'fractionbar', 'den': 3, 'shaded': 2}),
     ],
     "exit": [
         dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 third', '2 thirds', '1 half'], answer='1 third', correct_when='Points to or taps 1 third: a third (3 equal parts, 1 shaded)', tool={'k': 'fractionbar', 'den': 3, 'shaded': 1}),

@@ -9,7 +9,7 @@ from lessons import BOX, SBOX, choices, _gd
 from defs._cc_b4 import (pvchart, chain, counters, rect_lab, frame, finish, sheet_guide, warm_guide, side)
 
 PV = lambda d, cols=("Th", "H", "T", "O"): {"k": "pvchart", "cols": list(cols), "digits": d}
-UP = lambda r0, r1, c0, c1: (r0, r1, c0, c1, "× 10")
+UP = lambda r0, r1, c0, c1, t="× 10": (r0, r1, c0, c1, t)      # t="× ?" when the problem asks how many times
 
 
 def pad_svg(s, px=44):
@@ -52,11 +52,11 @@ L = dict(
         stem="The ___ in ___ is 10 times the ___ in ___.",
     ),
     ido=[
-        dict(prompt="Compare the 5 in 500 and the 5 in 50.", svg=pvchart([500, 50], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
+        dict(prompt="Compare the 5 in 500 and the 5 in 50.", svg=pvchart([500, 50], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1, "× ?")]),
              work=frame(f'500 is {BOX} times 50.'), a="10 (500 = 10 × 50)"),
         dict(prompt="What is one tenth of 7,000?", svg=pvchart([7000, "?"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]),
              work=frame(f'7,000 ÷ 10 = {BOX}'), a="700"),
-        dict(prompt="What is 700 ÷ 70?", svg=pvchart([700, 70], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
+        dict(prompt="What is 700 ÷ 70?", svg=pvchart([700, 70], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1, "× ?")]),
              work=frame(f'700 ÷ 70 = {BOX}'), a="10 (700 is 10 times 70)"),
     ],
     wedo=[
@@ -66,7 +66,7 @@ L = dict(
              work=frame(f'10 × 600 = {BOX}'), a="6,000"),
         dict(prompt="What is one tenth of 2,000?", svg=pvchart([2000, "?"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]),
              work=frame(f'2,000 ÷ 10 = {BOX}'), a="200"),
-        dict(prompt="Tiny says the 3 in 3,000 is 100 times the 3 in 300. Circle Yes or No.",
+        dict(prompt="Rania says the 3 in 3,000 is 100 times the 3 in 300. Circle Yes or No.",
              svg=pvchart([3000, 300], hot={(0, 0), (1, 1)}), work=choices(["Yes", "No"]) + frame(f'3,000 is {BOX} times 300.'),
              a="No. 3,000 is 10 times 300."),
     ],
@@ -173,7 +173,7 @@ NOTES = {
              steps=["The 2 is in the thousands.", "Move one place right.", "Write 200."],
              ell="Frame: “One tenth of 2,000 is ___.”", tier2="Forced choice: “2,000, 200 or 20?”",
              watch="Writing 20. Response: “One place right is one tenth.”", tools=[PV(2000)]),
-        dict(intro="We check what Tiny says.", point="One place to the left is 10 times, so Tiny is not right.",
+        dict(intro="We check what Rania says.", point="One place to the left is 10 times, so Rania is not right.",
              steps=["Find the 3 in 300: hundreds.", "Find the 3 in 3,000: thousands.", "One place: 10 times.", "Circle No."],
              say="“Count the places it moved.”", student="“No. 3,000 is 10 times 300.”",
              ell="Frame: “I agree / I do not agree because ___.”", tier2="Point and count the place moved: one.",
@@ -446,7 +446,7 @@ from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E40
 _PVB = lambda d: [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": d}, {"k": "numberline", "from": 0, "to": d, "step": d // 10, "labels": "all"},
                   {"k": "arrowcards", "n": d, "split": True}]
 # decision 7: a partly worked We Do 1 (the I Do 1 type): the value of each 4 is written; students write how many times
-add_problem(L, "wedo", dict(prompt="Compare the 4 in 400 and the 4 in 40.", svg=pvchart([400, 40], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
+add_problem(L, "wedo", dict(prompt="Compare the 4 in 400 and the 4 in 40.", svg=pvchart([400, 40], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1, "× ?")]),
                             work=frame(f'4 tens = 40. 4 hundreds = 400. 400 is {BOX} times 40.'), a="10 (400 = 10 × 40)",
                             notes="Partly worked: the value of each 4 is written. Students write how many times."),
             dict(intro="In this problem we finish the last step.", point="The 4 in 40 is 4 tens. The 4 in 400 is 4 hundreds. One place to the left, so 400 is 10 times 40.",
@@ -462,7 +462,7 @@ add_problem(L, "wedo", dict(prompt="Compare the 4 in 400 and the 4 in 40.", svg=
 for _i, (_a, _b, _d, _r0, _c0) in enumerate([(600, 60, 6, 2, 1), (8000, 800, 8, 1, 0), (70, 7, 7, 3, 2)]):
     _ta, _tb = f"{_a:,}", f"{_b:,}"
     add_problem(L, "youdo", dict(stars=1, prompt=f"Compare the {_d} in {_ta} and the {_d} in {_tb}.",
-                                 svg=pvchart([_a, _b], hot={(0, _c0), (1, _r0)}, arrows=[UP(1, 0, _r0, _c0)]), work=frame(f'{_ta} is {BOX} times {_tb}.'), a=f"10 ({_ta} = 10 × {_tb})"),
+                                 svg=pvchart([_a, _b], hot={(0, _c0), (1, _r0)}, arrows=[UP(1, 0, _r0, _c0, "× ?")]), work=frame(f'{_ta} is {BOX} times {_tb}.'), a=f"10 ({_ta} = 10 × {_tb})"),
                 dict(intro=f"In this problem we compare the {_d} in {_ta} and the {_d} in {_tb}.", point=f"★ The {_d} moved one place to the left, so {_ta} is 10 times {_tb}.",
                      steps=[f"1. Find the {_d} in {_tb}.", f"2. Find the {_d} in {_ta}: one place to the left.", "3. Write 10."],
                      tell="“How many places did the digit move? One place is 10 times.”", ell="Frame: “___ is 10 times ___.”",
@@ -485,3 +485,8 @@ fill_teacher(L, {
     "exit": [("“Read it yourself. Find the 4 in 32,427 first.”", _D), ("“Read it yourself. One place to the right.”", _D)],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Compare the digit" problems
+
+# ---- exit ticket 1 checks what the lesson teaches (23 Dec, Intervention audit) ----
+L["exit"][0] = dict(wide=True, prompt="Compare the 9 in 900 and the 9 in 90. Then find one tenth of 500.", work='<p class="frame">900 is <span class="box"></span> times 90.</p><p class="frame">500 ÷ 10 = <span class="box"></span></p>',
+                    a="10 · 50", guide='<div class="gtools" data-tools="[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 900}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500}]"></div><h4>Introduce</h4><p>In this problem we compare 900 and 90, then find one tenth of 500.</p><h4>Teaching point</h4><p>One place to the left is 10 times. One place to the right is one tenth, ÷ 10.</p><h4>How to do it</h4><ol><li>900 and 90: the 9 is one place to the left in 900. 900 is 10 times 90.</li><li>One tenth of 500: move the 5 one place to the right.</li><li>5 hundreds become 5 tens: 50.</li></ol><h4>Teacher words</h4><p>“Read it yourself. Which way does the digit move?”</p><h4>ELL access</h4><p>Read “one tenth of” aloud.</p><h4>Tier 2-3 access</h4><p>Read aloud; give a place value chart.</p><h4>Watch for</h4><p>Writing 100 times, or 5 for one tenth of 500. Note it for tomorrow.</p><h4>If stuck</h4><p>Reteach the prerequisite: one tenth is ÷ 10. Exchange 1 hundred counter for 10 tens and share them into 10 groups.</p><h4>This shows</h4><p>10 and 50. Students who write 5 moved the digit 2 places.</p><details class="gsupport"><summary>Concrete/visual access</summary><div class="gtools" data-tools="[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 900}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500}]"></div><h5>Concrete (hands-on)</h5><ol><li>Build 90 with 9 ten counters. Make it 10 times: each ten becomes a hundred, 900.</li><li>Build 500 with 5 hundred counters. Exchange each hundred for 10 tens: 50 tens.</li><li>Share 50 tens into 10 equal groups: 5 tens each, 50.</li></ol><div class="gstool" data-role="concrete" data-best="[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500}]"></div><h5>Visual</h5><ol><li>Write 900 and 90 in a Th H T O chart. Draw an arrow 1 place left from 90 to 900.</li><li>Write 500. Draw an arrow 1 place right.</li><li>The arrow lands on the tens: 50.</li></ol><div class="gstool" data-role="visual" data-best="[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 900}]"></div><h5>Teacher words</h5><p>“10 times is one place to the left. One tenth is one place to the right.”</p></details><div class="gbest" data-src="best" data-best="[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 900}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 900, &quot;step&quot;: 90, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 90, &quot;90&quot;], [90, 180, &quot;90&quot;], [180, 270, &quot;90&quot;], [270, 360, &quot;90&quot;], [360, 450, &quot;90&quot;], [450, 540, &quot;90&quot;], [540, 630, &quot;90&quot;], [630, 720, &quot;90&quot;], [720, 810, &quot;90&quot;], [810, 900, &quot;90&quot;]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 500, &quot;groups&quot;: 10, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 50}]"></div>')
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("The 2 in 200 is 10 times the 2 in 20. Shows: one place left = × 10.", "900 is 10 times 90. Shows: one place left = × 10.</li><li>One tenth of 500 is 50. Shows: one place right = ÷ 10.")

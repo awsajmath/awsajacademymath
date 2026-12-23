@@ -1,5 +1,5 @@
 /* Tool kit wave 4 shared helpers: the data, rule and classroom tools (dice, position, tally, lineplot, ruletable,
-   functionmachine, factorpairs, sorter, barchart (+ bargraph, pictogram, picturegraph), turns, volume, timer).
+   functionmachine, factorpairs, sorter, barchart (+ bargraph, pictogram; picturegraph is tk/picturegraph.js now), turns, volume, timer).
    Loaded by tools.js after tk/tk.js, tk/w1a.js and tk/w2.js (it uses AwsajW1.gestures and AwsajW2.arrow / qbox / colAct)
    and before those tool files; adds tk/w4.css. Additive: the shell (tk.js) is not changed. */
 (function () {

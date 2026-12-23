@@ -1,0 +1,436 @@
+{
+ "warm-1": {
+  "goal": "We find: 3/4 of 12.",
+  "steps": [
+   "Draw a bar for 12 in 4 equal parts.",
+   "Find 1 part: 12 ÷ 4 = 3.",
+   "3/4 is 3 parts: 3 × 3 = 9.",
+   "So 3/4 of 12 = 9."
+  ],
+  "why": "1 part is 3, and 3/4 is 3 parts: 3 × 3 = 9.",
+  "say": [
+   "1 part: 12 ÷ 4 = 3.",
+   "3 parts: 3 × 3 = 9.",
+   "3/4 of 12 is 9."
+  ],
+  "answer": "3/4 of 12 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: 1 pound = ? ounces.",
+  "steps": [
+   "Look at the pound bar. Its parts are ounces.",
+   "Count the ounce parts in 2s.",
+   "So 1 pound = 16 ounces. Circle 16."
+  ],
+  "why": "16 ounces make 1 pound.",
+  "say": [
+   "How many ounces in 1 pound?",
+   "1 pound = 16 ounces."
+  ],
+  "answer": "1 pound = 16 ounces. Circle 16."
+ },
+ "pre-1": {
+  "goal": "We find: 1 gallon = ? quarts.",
+  "steps": [
+   "Look at the gallon bar. Its parts are quarts.",
+   "Count the quart parts.",
+   "So 1 gallon = 4 quarts. Circle 4."
+  ],
+  "why": "4 quarts make 1 gallon.",
+  "say": [
+   "How many quarts in 1 gallon?",
+   "1 gallon = 4 quarts."
+  ],
+  "answer": "1 gallon = 4 quarts. Circle 4."
+ },
+ "ido-0": {
+  "goal": "We find: 2 pounds = ? ounces.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "Each row adds 16 ounces. Do the same to both sides.",
+   "So 2 pounds = 2 × 16 = 32 ounces."
+  ],
+  "why": "Each pound is 16 ounces. Check: 32 ÷ 16 = 2.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Big to small: multiply.",
+   "2 pounds = 32 ounces."
+  ],
+  "answer": "2 pounds = 32 ounces."
+ },
+ "wedo-0": {
+  "goal": "We find: 3 pounds = ? ounces.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "Each row adds 16 ounces. Do the same to both sides.",
+   "So 3 pounds = 3 × 16 = 48 ounces."
+  ],
+  "why": "Each pound is 16 ounces. Check: 48 ÷ 16 = 3.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Big to small: multiply.",
+   "3 pounds = 48 ounces."
+  ],
+  "answer": "3 pounds = 48 ounces."
+ },
+ "wedo-2": {
+  "goal": "We find: 32 ounces = ? pounds.",
+  "steps": [
+   "16 ounces = 1 pound.",
+   "How many groups of 16 ounces are in 32 ounces?",
+   "Ounces to pounds is small to big, so divide.",
+   "So 32 ounces = 32 ÷ 16 = 2 pounds."
+  ],
+  "why": "2 groups of 16 ounces make 32 ounces. Check: 2 × 16 = 32.",
+  "say": [
+   "16 ounces = 1 pound.",
+   "Small to big: divide.",
+   "32 ounces = 2 pounds."
+  ],
+  "answer": "32 ounces = 2 pounds."
+ },
+ "wedo-3": {
+  "goal": "We find: 1 gallon = ? cups.",
+  "steps": [
+   "1 gallon is 4 quarts.",
+   "Each quart is 4 cups.",
+   "So 1 gallon = 16 cups."
+  ],
+  "why": "4 groups of 4 make 16.",
+  "say": [
+   "How many cups in 1 gallon?",
+   "1 gallon = 16 cups."
+  ],
+  "answer": "1 gallon = 16 cups."
+ },
+ "youdo-0": {
+  "goal": "We find: 4 pounds = ? ounces.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "Pounds to ounces is big to small, so multiply.",
+   "So 4 pounds = 4 × 16 = 64 ounces."
+  ],
+  "why": "Each pound is 16 ounces. Check: 64 ÷ 16 = 4.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Big to small: multiply.",
+   "4 pounds = 64 ounces."
+  ],
+  "answer": "4 pounds = 64 ounces."
+ },
+ "youdo-1": {
+  "goal": "We find: 6 pints = ? cups.",
+  "steps": [
+   "1 pint = 2 cups.",
+   "Pints to cups is big to small, so multiply.",
+   "So 6 pints = 6 × 2 = 12 cups."
+  ],
+  "why": "Each pint is 2 cups. Check: 12 ÷ 2 = 6.",
+  "say": [
+   "1 pint = 2 cups.",
+   "Big to small: multiply.",
+   "6 pints = 12 cups."
+  ],
+  "answer": "6 pints = 12 cups."
+ },
+ "youdo-6": {
+  "goal": "We find: 3 tons = ? pounds.",
+  "steps": [
+   "1 ton = 2,000 pounds.",
+   "Tons to pounds is big to small, so multiply.",
+   "So 3 tons = 3 × 2,000 = 6,000 pounds."
+  ],
+  "why": "Each ton is 2,000 pounds. Check: 6,000 ÷ 2,000 = 3.",
+  "say": [
+   "1 ton = 2,000 pounds.",
+   "Big to small: multiply.",
+   "3 tons = 6,000 pounds."
+  ],
+  "answer": "3 tons = 6,000 pounds."
+ },
+ "exit-0": {
+  "goal": "We find: 5 pounds = ? ounces.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "Pounds to ounces is big to small, so multiply.",
+   "So 5 pounds = 5 × 16 = 80 ounces."
+  ],
+  "why": "Each pound is 16 ounces. Check: 80 ÷ 16 = 5.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Big to small: multiply.",
+   "5 pounds = 80 ounces."
+  ],
+  "answer": "5 pounds = 80 ounces.",
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["bal", "1 pound", "16 ounces", 0]]}, [{"k": "bar", "rows": [{"lab": "", "n": [5, 16, "16", "b"], "top": "5 pounds", "under": [[0, 4, "? ounces"]]}]}, {"k": "gk", "p": [["eq", "5 × 16 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "n": [5, 16, "16", "b"], "top": "5 pounds", "under": [[0, 4, "80 ounces"]]}]}, {"k": "gk", "p": [["eq", "5 × 16 = {b:80} ounces", 38]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: 2 gallons = ? quarts.",
+  "steps": [
+   "1 gallon = 4 quarts.",
+   "Gallons to quarts is big to small, so multiply.",
+   "So 2 gallons = 2 × 4 = 8 quarts."
+  ],
+  "why": "Each gallon is 4 quarts. Check: 8 ÷ 4 = 2.",
+  "say": [
+   "1 gallon = 4 quarts.",
+   "Big to small: multiply.",
+   "2 gallons = 8 quarts."
+  ],
+  "answer": "2 gallons = 8 quarts."
+ },
+ "youdo-4": {
+  "goal": "We find: 48 ounces = ? pounds.",
+  "steps": [
+   "16 ounces = 1 pound.",
+   "How many groups of 16 ounces are in 48 ounces?",
+   "Ounces to pounds is small to big, so divide.",
+   "So 48 ounces = 48 ÷ 16 = 3 pounds."
+  ],
+  "why": "3 groups of 16 ounces make 48 ounces. Check: 3 × 16 = 48.",
+  "say": [
+   "16 ounces = 1 pound.",
+   "Small to big: divide.",
+   "48 ounces = 3 pounds."
+  ],
+  "answer": "48 ounces = 3 pounds."
+ },
+ "ido-1": {
+  "goal": "We find: 3 gallons = ? quarts.",
+  "steps": [
+   "1 gallon = 4 quarts.",
+   "Gallons to quarts is big to small, so multiply.",
+   "So 3 gallons = 3 × 4 = 12 quarts."
+  ],
+  "why": "Each gallon is 4 quarts. Check: 12 ÷ 4 = 3.",
+  "say": [
+   "1 gallon = 4 quarts.",
+   "Big to small: multiply.",
+   "3 gallons = 12 quarts."
+  ],
+  "answer": "3 gallons = 12 quarts."
+ },
+ "ido-2": {
+  "goal": "We find: 8 cups = ? pints.",
+  "steps": [
+   "2 cups = 1 pint.",
+   "How many groups of 2 cups are in 8 cups?",
+   "Cups to pints is small to big, so divide.",
+   "So 8 cups = 8 ÷ 2 = 4 pints."
+  ],
+  "why": "4 groups of 2 cups make 8 cups. Check: 4 × 2 = 8.",
+  "say": [
+   "2 cups = 1 pint.",
+   "Small to big: divide.",
+   "8 cups = 4 pints."
+  ],
+  "answer": "8 cups = 4 pints."
+ },
+ "wedo-1": {
+  "goal": "We find: 5 quarts = ? pints.",
+  "steps": [
+   "1 quart = 2 pints.",
+   "Quarts to pints is big to small, so multiply.",
+   "So 5 quarts = 5 × 2 = 10 pints."
+  ],
+  "why": "Each quart is 2 pints. Check: 10 ÷ 2 = 5.",
+  "say": [
+   "1 quart = 2 pints.",
+   "Big to small: multiply.",
+   "5 quarts = 10 pints."
+  ],
+  "answer": "5 quarts = 10 pints."
+ },
+ "youdo-3": {
+  "goal": "We find: 12 quarts = ? gallons.",
+  "steps": [
+   "4 quarts = 1 gallon.",
+   "How many groups of 4 quarts are in 12 quarts?",
+   "Quarts to gallons is small to big, so divide.",
+   "So 12 quarts = 12 ÷ 4 = 3 gallons."
+  ],
+  "why": "3 groups of 4 quarts make 12 quarts. Check: 3 × 4 = 12.",
+  "say": [
+   "4 quarts = 1 gallon.",
+   "Small to big: divide.",
+   "12 quarts = 3 gallons."
+  ],
+  "answer": "12 quarts = 3 gallons."
+ },
+ "exit-1": {
+  "goal": "We find: 8 pints = ? quarts.",
+  "steps": [
+   "2 pints = 1 quart.",
+   "How many groups of 2 pints are in 8 pints?",
+   "Pints to quarts is small to big, so divide.",
+   "So 8 pints = 8 ÷ 2 = 4 quarts."
+  ],
+  "why": "4 groups of 2 pints make 8 pints. Check: 4 × 2 = 8.",
+  "say": [
+   "2 pints = 1 quart.",
+   "Small to big: divide.",
+   "8 pints = 4 quarts."
+  ],
+  "answer": "8 pints = 4 quarts.",
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "n": [2, 1, "1 pint", "b"], "top": "1 quart"}]}, {"k": "bar", "rows": [{"lab": "", "n": [8, 1, "", "b"], "top": "8 pints"}]}, [{"k": "line", "lo": 0, "hi": 8, "step": 2, "jumps": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""]]}, {"k": "gk", "p": [["eq", "8 ÷ 2 = [?]", 38]]}], [{"k": "line", "lo": 0, "hi": 8, "step": 2, "jumps": [[0, 2, "1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"]]}, {"k": "gk", "p": [["eq", "8 ÷ 2 = {b:4} quarts", 38]]}]]
+ },
+ "youdo-5": {
+  "goal": "We decide: >, < or = for 3 pints and 5 cups.",
+  "steps": [
+   "Use the same unit: 1 pint = 2 cups.",
+   "3 pints = 3 × 2 = 6 cups.",
+   "Compare 6 cups and 5 cups.",
+   "So 3 pints > 5 cups. Circle >."
+  ],
+  "why": "6 is more than 5.",
+  "say": [
+   "Same unit first.",
+   "3 pints = 6 cups.",
+   "Circle >."
+  ],
+  "answer": "3 pints > 5 cups. Circle >.",
+  "pic": {
+   "fp": "148lhc3",
+   "make": [
+    ["Fill 3 pint jars. 1 pint is 2 cups.", {"k": "jug", "jugs": [{"max": 2, "step": 1, "lev": 2, "t": "1 pint"}, {"max": 2, "step": 1, "lev": 2, "t": "1 pint"}, {"max": 2, "step": 1, "lev": 2, "t": "1 pint"}]}],
+    ["Pour each pint into 2 cups. Put the cups in a row.", {"k": "grp", "n": 3, "each": 2, "names": "1 pint", "c": "o"}],
+    ["Put 5 more cups in a row under them. Match them 1 to 1. Which row is longer?", {"k": "arr", "r": 2, "c": 6, "on": 11, "top": "3 pints on top, 5 cups under", "c1": "o"}]
+   ],
+   "see": [
+    ["Use the same unit. 1 pint is 2 cups.", {"k": "bar", "rows": [{"lab": "3 pints", "n": [3, 2, "1 pint", "o"]}]}],
+    ["Cut each pint into 2 cups: 3 × 2 = 6 cups.", {"k": "bar", "rows": [{"lab": "3 pints", "n": [6, 1, "1 cup", "o"]}]}],
+    ["Draw 5 cups under it. Start at the same place.", {"k": "bar", "rows": [{"lab": "3 pints", "n": [6, 1, "1 cup", "o"]}, {"lab": "5 cups", "n": [5, 1, "1 cup", "g"]}]}],
+    ["So compare 6 cups and 5 cups. Circle the sign.", [{"k": "bar", "rows": [{"lab": "3 pints", "n": [6, 1, "1 cup", "o"]}, {"lab": "5 cups", "n": [5, 1, "1 cup", "g"]}]}, {"k": "eq", "rows": ["3 pints ? 5 cups"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 2 gallons in pints.",
+  "steps": [
+   "1 gallon = 4 quarts, so 2 gallons = 2 × 4 = 8 quarts.",
+   "1 quart = 2 pints. Big to small: multiply.",
+   "So 8 quarts = 8 × 2 = 16 pints."
+  ],
+  "why": "2 gallons is 8 quarts, and 8 quarts is 16 pints.",
+  "say": [
+   "Gallons to quarts: × 4.",
+   "Quarts to pints: × 2.",
+   "It is 16 pints."
+  ],
+  "answer": "2 gallons = 8 quarts = 16 pints.",
+  "pic": {
+   "fp": "1iepan5",
+   "make": [
+    ["Take 2 gallon jugs of juice. 1 gallon is 4 quarts.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 4, "t": "1 gallon = 4 quarts"}, {"max": 4, "step": 1, "lev": 4, "t": "1 gallon = 4 quarts"}]}],
+    ["Pour each gallon into 4 quart jars. That is 8 quarts.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "1 quart"}],
+    ["Pour each quart into 2 pint jars. Count the pints in 2s.", {"k": "grp", "n": 8, "each": 2, "names": "1 quart", "c": "g"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2 gallons and pints.", {"k": "story", "nums": ["2 gallons", "pints"], "q": "How many pints is that?"}],
+    ["Draw 2 gallons.", {"k": "bar", "rows": [{"lab": "gallons", "n": [2, 8, "1 gallon", "o"]}]}],
+    ["Cut each gallon into 4 quarts: 2 × 4 = 8 quarts.", {"k": "bar", "rows": [{"lab": "gallons", "n": [2, 8, "1 gallon", "o"]}, {"lab": "quarts", "n": [8, 2, "1", "g"]}]}],
+    ["Cut each quart into 2 pints. Each quart has 2 pints under it.", {"k": "bar", "rows": [{"lab": "gallons", "n": [2, 8, "1 gallon", "o"]}, {"lab": "quarts", "n": [8, 2, "1", "g"]}, {"lab": "pints", "n": [16, 1, "", "p"]}]}],
+    ["So write how many pints are in 8 quarts.", {"k": "bar", "rows": [{"lab": "gallons", "n": [2, 8, "1 gallon", "o"]}, {"lab": "quarts", "n": [8, 2, "1", "g"]}, {"lab": "pints", "n": [16, 1, "", "p"], "under": [[0, 15, "?"]]}]}]
+   ]
+  },
+  "fill": ["16"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 pounds 4 ounces in ounces.",
+  "steps": [
+   "Split it: 2 pounds and 4 ounces.",
+   "1 pound = 16 ounces, so 2 pounds = 32 ounces.",
+   "So 2 pounds 4 ounces = 32 + 4 = 36 ounces."
+  ],
+  "why": "2 pounds is 32 ounces, and 4 ounces more makes 36 ounces.",
+  "say": [
+   "Split it.",
+   "2 pounds = 32 ounces.",
+   "Join: 36 ounces."
+  ],
+  "answer": "2 pounds 4 ounces = 32 + 4 = 36 ounces.",
+  "pic": {
+   "fp": "75n979",
+   "make": [
+    ["Put 1 pound of rice on a scale. It goes once around: 16 ounces.", {"k": "dial", "max": 16, "step": 1, "lab": 4, "val": 16, "unit": "ounces"}],
+    ["Make the bag: 2 bags of 1 pound and 4 ounces more.", {"k": "cards", "items": ["1 pound", "1 pound", "4 oz"]}],
+    ["Write the ounces under each one. Add them.", [{"k": "cards", "items": [["1 pound", "16 oz"], ["1 pound", "16 oz"], ["4 oz", "4 oz"]]}, {"k": "eq", "rows": ["16 + 16 + 4 = ?"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2 pounds and 4 ounces.", {"k": "story", "nums": ["2 pounds", "4 ounces"], "q": "How many ounces is that?"}],
+    ["Draw 2 pounds and 4 ounces.", {"k": "bar", "rows": [{"parts": [[16, "1 pound", "o"], [16, "1 pound", "o"], [4, "4 oz", "g"]]}]}],
+    ["1 pound is 16 ounces. Write 16 in each pound: 2 × 16 = 32 ounces.", {"k": "bar", "rows": [{"parts": [[16, "16", "o"], [16, "16", "o"], [4, "4", "g"]], "under": [[0, 1, "32"]]}]}],
+    ["So add the 4 ounces. Write how many ounces in all.", {"k": "bar", "rows": [{"top": "?", "parts": [[16, "16", "o"], [16, "16", "o"], [4, "4", "g"]], "under": [[0, 1, "32"], [2, 2, "4"]]}]}]
+   ]
+  },
+  "fill": ["36"]
+ },
+ "warm-3": {
+  "goal": "We find: 48 ÷ 4 = ?",
+  "steps": [
+   "Count in 4s to 48: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48.",
+   "Count the jumps: 12.",
+   "So 48 ÷ 4 = 12."
+  ],
+  "why": "12 × 4 = 48.",
+  "say": [
+   "How many 4s in 48?",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 6 × 16.",
+  "steps": [
+   "6 × 16 is the same as 16 × 6.",
+   "Write 16 with 6 under the ones.",
+   "Ones: 6 × 6 = 36. Write 6, exchange 3 tens.",
+   "Tens: 1 × 6 = 6. Add 3: 9.",
+   "So 6 × 16 = 96."
+  ],
+  "why": "Each place is multiplied by 6, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "6 × 16 = 96."
+ },
+ "warm-0": {
+  "goal": "We find: 16 × 4.",
+  "steps": [
+   "Write 16 with 4 under the ones.",
+   "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
+   "Tens: 1 × 4 = 4. Add 2: 6.",
+   "So 16 × 4 = 64."
+  ],
+  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "16 × 4 = 64."
+ },
+ "warm-2": {
+  "goal": "We find: 2,450 + 1,375.",
+  "steps": [
+   "Write 2,450 and 1,375 in columns, ones under ones.",
+   "Ones: 0 + 5 = 5. Write 5.",
+   "Tens: 5 + 7 = 12. Write 2. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Thousands: 2 + 1 = 3. Write 3.",
+   "So 2,450 + 1,375 = 3,825."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "2,450 + 1,375 = 3,825."
+  ],
+  "answer": "2,450 + 1,375 = 3,825."
+ }
+}

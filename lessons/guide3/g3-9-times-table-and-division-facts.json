@@ -25,5 +25,5 @@
   {"n": 23, "say": "Count in 9s to fill the track.", "ask": "What is 27 + 9?", "look_for": {"right": "9; 36; 54", "mistake": "Writes 35: adds 8, not 9."}},
   {"n": 24, "say": "Find the missing number in each fact.", "ask": "What times 9 makes 81?", "look_for": {"right": "9; 9", "mistake": "Writes 8 for ___ × 9 = 81: 8 × 9 is 72."}},
   {"n": 25, "say": "Check each fact with the 9s count.", "ask": "What is 60 − 6?", "look_for": {"right": "True; False (54); True", "mistake": "Circles True for 9 × 6 = 56: does not check with 60 − 6 = 54."}},
-  {"n": 26, "say": "Tiny says 9 × 5 = 50.", "ask": "What is 50 − 5?", "look_for": {"right": "50; 50 − 5 = 45, not 50.", "mistake": "Agrees with Tiny: thinks 9 groups is the same as 10."}}
+  {"n": 26, "say": "Reem says 9 × 5 = 50.", "ask": "What is 50 − 5?", "look_for": {"right": "50; 50 − 5 = 45, not 50.", "mistake": "Agrees with Reem: thinks 9 groups is the same as 10."}}
  ]}

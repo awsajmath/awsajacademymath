@@ -58,7 +58,7 @@ def arrow5(fs=30):
     """1 line of symmetry: top 12, point sides 4 and 4 (marked equal), bottom 12, left 7. Labels: 12, 4, 7."""
     dx = math.sqrt(16 - 3.5 ** 2)
     return poly([(0, 0), (12, 0), (12 + dx, 3.5), (12, 7), (0, 7)], [12, 4, None, None, 7], scale=24, fs=fs,
-                ticks=[0, 1, 1, 0, 0])
+                ticks=[2, 1, 1, 2, 0])
 
 
 def lhex(hide_right=True, fs=30, scale=26):
@@ -157,7 +157,7 @@ L = dict(
         dict(stars=2, prompt="Sides with the same mark are equal. Find the perimeter.", svg=arrow5(), work=P(), a="12 + 4 + 4 + 12 + 7 = 39 cm"),
         dict(stars=2, prompt="A rectangle is 47 cm long and 28 cm wide. 1. Add in columns. 2. Double it.", svg=rect(47, 28, scale=6.4),
              work=col_sum(47, 28) + fr("{S} + {S} = {B} cm"), a="47 + 28 = 75; 75 + 75 = 150 cm"),
-        dict(stars=2, prompt="Tiny says: “This shape is regular. All its sides are equal.” True or false? Explain why.", svg=rhombus(side=5),
+        dict(stars=2, prompt="Laith says: “This shape is regular. All its sides are equal.” True or false? Explain why.", svg=rhombus(side=5),
              work=TF + fr("because") + lines(1), a="False. The sides are equal, but the angles are not equal."),
         dict(stars=3, prompt="The perimeter is 34 cm. Find the missing side.", svg=lhex2(), work=fr("Missing side = {B} cm"),
              a="34 − (8 + 5 + 6 + 3 + 9) = 34 − 31 = 3 cm", **MS),
@@ -269,10 +269,10 @@ _NOTES = {
           "Frame: “This side is ___ because it matches ___.”", "Color equal sides the same color.", "Adding only 12 + 4 + 7 = 23. Response: “Count the sides: 5.”",
           tell="“Same mark, same length. Add all 5 sides.”", tools=[RU]),
         N("In this problem we add in columns.", "A rectangle has 2 lengths and 2 widths: length + width is half the perimeter, so double it.",
-          ["Ones: 7 + 8 = 15. Write 5, carry 1.", "Tens: 4 + 2 + 1 = 7. 75.", "75 + 75 = 150 cm."],
+          ["Ones: 7 + 8 = 15. Write 5, exchange 10 ones for 1 ten.", "Tens: 4 + 2 + 1 = 7. 75.", "75 + 75 = 150 cm."],
           "Frame: “Half way around is ___. All the way is ___.”", "Use base 10 blocks for 47 + 28.", "Writing 615 (no carry). Response: “15 ones: 1 ten and 5 ones.”",
           tell="“Line up tens and ones. Then double.”", tools=[COL(47, 28), COL(75, 75)]),
-        N("In this problem we check what Tiny says.", "Regular needs equal sides AND equal angles. The rhombus angles are not equal.",
+        N("In this problem we check what Laith says.", "Regular needs equal sides AND equal angles. The rhombus angles are not equal.",
           ["Check the sides: equal.", "Check the angles: 2 thin, 2 wide.", "False.", "Write why."],
           "Frame: “It is false because the angles are not equal.”", "Compare the rhombus with a square card.", "Circling True. Response: “Look at the corners.”",
           tell="“Check sides AND angles. Then write why.”", tools=[S2("rhombus", "square", show=["angles"])]),

@@ -51,7 +51,7 @@ L = dict(
     prereq=[
         dict(q="Count in 5s." + fr("0, 5, 10, 15, {B}, {B}"), a="20, 25", slide="Count in 5s: 0, 5, 10, 15, ___, ___"),
         dict(q=f'Plot the point (3, 4).{vis(G(qgrid(0, 6, 0, 6, cell=34), 6))}', a="3 across, 4 up.", slide="Plot (3, 4): 3 across, 4 up."),
-        dict(q=f'Find the cookies at 10 am.{vis(P(htable([("Time", BT[:4]), ("Biscuits", BIS[:4])], fs=24, rh=46)))}{big("{B}")}', a="51",
+        dict(q=f'Find the cookies at 10 am.{vis(P(htable([("Time", BT[:4]), ("Cookies", BIS[:4])], fs=24, rh=46)))}{big("{B}")}', a="51",
              slide="How many cookies at 10 am?"),
     ],
     intro=dict(
@@ -67,7 +67,7 @@ L = dict(
                                                                  show=3, w=640, h=380, ylab_every=2)),
              work="", a="Points (1, 45), (2, 55), (3, 70), (4, 80), (5, 95), (6, 100), (7, 100), (8, 120), joined with a ruler."),
         dict(prompt="The data is 20, 45, 60 and 90. Circle the best scale for the vertical axis.", svg=None,
-             work=mc(["1s", "10s", "100s"]), a="b) 10s: 0 to 90 fits in 10 jumps."),
+             work=mc(["1s", "10s", "100s"]), a="b) 10s: 0 to 90 fits in 9 jumps."),
     ],
     wedo=[
         dict(wide=True, prompt="1. Graph the data. 2. Write a title on each axis.",
@@ -76,8 +76,8 @@ L = dict(
              work="", a="Points (1, 8), (2, 6), (3, 7), (4, 9), (5, 5) joined. Titles: day (across), distance in km (up)."),
         dict(prompt="The data is 15, 35, 50 and 75. Circle the best scale.", svg=None,
              work=mc(["1s", "10s", "100s", "1,000s"]), a="b) 10s"),
-        dict(prompt="Tiny plots 51 on the 50 line. Is Tiny right? Explain.",
-             svg=P(lgraph(["0", "1", "2", "3"], 60, 10, [([None, 51], LINE2, "")], "", "", w=420, h=330, fs=28, dashed=False)),
+        dict(prompt="Dalal plots 51 on the 50 line. Is Dalal right? Explain.",
+             svg=P(lgraph(["0", "1", "2", "3"], 60, 10, [([None, 50], LINE2, "")], "", "", w=420, h=330, fs=28, dashed=False)),
              work=f'<p class="frame">{pick("Yes", "No")}</p>' + lines(1), a="No. 51 is a little above the 50 line."),
         dict(prompt="Circle True or False for each one.", svg=None,
              work=tf_rows("Time goes on the vertical axis.", "A scale always goes up in 1s.", "Join the points with a ruler."),
@@ -137,13 +137,13 @@ L["guide"] = guide(
     ido_watch=["<b>Plots between lines wrongly:</b> “What is each line worth? 45 is halfway between 40 and 50.”",
                "<b>Puts the amount across:</b> “Time goes across. The amount goes up.”"],
     talk="Partner A reads a column: “Week 3, 70 kilograms.” Partner B traces across, then up, and marks it. Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Is 51 on the 50 line or just above it?”", "<b>No axis titles:</b> “What does this axis show? Write it.”",
+    wedo_watch=["<b>Agrees with Dalal:</b> “Is 51 on the 50 line or just above it?”", "<b>No axis titles:</b> “What does this axis show? Write it.”",
                 "<b>Picks 1s:</b> “How many jumps of 1 to get to 75? Too many.”"],
     stuck="Cover the table except 1 column. Plot that point only. Then the next.",
     indep="Check every student's first ★ graph within 2 minutes. A ruler for every student. Read each question aloud.",
     skip="Protect: plot pairs and join with a ruler; choose a scale. Leave the ★★★ problems until plotting is secure.",
     exits=["Data 4 to 12: chooses a 1s scale.", "Plots 4 pairs and joins them with a ruler."],
-    show="Show Tiny's 51 point. “Where does 51 go? How do you know?” (Just above the 50 line: 1 more than 50.)",
+    show="Show Dalal's 51 point. “Where does 51 go? How do you know?” (Just above the 50 line: 1 more than 50.)",
     stems="“The horizontal axis shows ___.” “The vertical axis shows ___.” “The scale goes up in ___s.” “Week ___, ___ kilograms.”",
     support="Rulers, the grid tool, a number line for counting the scale, a card to cover the table.",
 )
@@ -163,7 +163,7 @@ attach(L, {
           "Frame: “3 across, 4 up.”", "Use a finger on the grid.", "Going up first. Response: “Across first, then up.”",
           tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 4, "A"]], "plot": True}]),
         N("In this problem we read a table.", "Find 10 am in the top row, then read down: 51.", ["Find 10 am.", "Read the number under it."],
-          "Frame: “At 10 am there are 51 cookies.”", "Point and slide down.", "Reading 57. Response: “Slide down from 10 am.”", tools=[{"k": "datatable", "cols": BT[:4], "rows": ["Biscuits"], "data": [BIS[:4]], "highlight": [[0, 1]]}],
+          "Frame: “At 10 am there are 51 cookies.”", "Point and slide down.", "Reading 57. Response: “Slide down from 10 am.”", tools=[{"k": "datatable", "cols": BT[:4], "rows": ["Cookies"], "data": [BIS[:4]], "highlight": [[0, 1]]}],
           stuck="Gate: if plotting a point is not secure, plot single points first."),
     ],
     "ido": [
@@ -183,8 +183,8 @@ attach(L, {
         N("In this problem we choose a scale.", "75 is the biggest: 10s fit (0 to 80). 1s is too many jumps; 100s and 1,000s are too big.",
           ["Find the biggest: 75.", "Try 10s.", "Circle it."], "Frame: “The scale goes up in 10s.”", "Count in 10s.",
           "Choosing 100s. Response: “Where would 15 go?”", tools=[NL(0, 80, 10)]),
-        N("In this problem we check Tiny's point.", "Each line is worth 10, so 51 is just above the 50 line, not on it.", ["Find the 50 line.", "51 is 1 more.", "Tiny is not right."],
-          "Frame: “Tiny is not right because ___.”", "Point to 50 and 60.", "Agreeing with Tiny. Response: “Is 51 the same as 50?”", tools=[NL(50, 60, 1)]),
+        N("In this problem we check Dalal's point.", "Each line is worth 10, so 51 is just above the 50 line, not on it.", ["Find the 50 line.", "51 is 1 more.", "Dalal is not right."],
+          "Frame: “Dalal is not right because ___.”", "Point to 50 and 60.", "Agreeing with Dalal. Response: “Is 51 the same as 50?”", tools=[NL(50, 60, 1)]),
         N("In this problem we check 3 sentences.", "Time goes across; scales can go up in 2s, 5s, 10s; we join with a ruler.", ["Read 1 sentence.", "Look at a graph.", "Circle True or False."],
           "Teach True = right, False = not right.", "Point to a graph for each.", "Calling sentence 2 true. Response: “Look at the cookies graph: 10s.”", tools=[NL(0, 60, 10), RU]),
     ],
@@ -232,7 +232,7 @@ SUP = {
     "prereq": [
         sup(["Count 5 cubes at a time into a tower: 5, 10, 15, 20, 25."], ["Number line in 5s with jumps."], "“Each jump is 5.”", [NL(0, 30, 5)]),
         sup(["Floor grid: walk 3 squares across, then 4 up; put a counter there."], ["Draw an arrow 3 across, then 4 up."], "“Across first, then up.”", [{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 4, "A"]], "plot": True}]),
-        sup(["Lay a ruler under the table; slide a finger from 10 am down to the number."], ["Ring 10 am and the number below it."], "“The column tells us the pair.”", [{"k": "datatable", "cols": BT[:4], "rows": ["Biscuits"], "data": [BIS[:4]], "highlight": [[0, 1]]}]),
+        sup(["Lay a ruler under the table; slide a finger from 10 am down to the number."], ["Ring 10 am and the number below it."], "“The column tells us the pair.”", [{"k": "datatable", "cols": BT[:4], "rows": ["Cookies"], "data": [BIS[:4]], "highlight": [[0, 1]]}]),
     ],
     "ido": [
         sup([PLOT, "Cover all but 1 column of the table; find the week, go up to the mass, place a counter.", "45 sits halfway between the 40 and 50 lines."],

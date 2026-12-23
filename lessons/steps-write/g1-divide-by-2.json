@@ -1,0 +1,390 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 2 = ?",
+  "steps": [
+   "5 × 2 means 5 groups of 2.",
+   "Count in 2s, 5 times: 2, 4, 6, 8, 10.",
+   "That is 5 jumps.",
+   "So 5 × 2 = 10."
+  ],
+  "why": "5 jumps of 2 land on 10.",
+  "say": [
+   "5 groups of 2.",
+   "Count in 2s 5 times.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the missing numbers in 2, 4, 6, ?, 10, ?",
+  "steps": [
+   "Each number is 2 more.",
+   "6 + 2 = 8.",
+   "Check: 8 + 2 = 10. It fits.",
+   "10 + 2 = 12.",
+   "So the missing numbers are 8 and 12."
+  ],
+  "why": "8 is 2 more than 6. 12 is 2 more than 10.",
+  "say": [
+   "Each number is 2 more.",
+   "6 + 2 = 8.",
+   "10 + 2 = 12.",
+   "The missing numbers are 8 and 12."
+  ],
+  "answer": "The missing numbers are 8 and 12."
+ },
+ "warm-2": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "8 needs 2 to make 10.",
+   "7 is 2 and 5.",
+   "8 + 2 = 10.",
+   "10 + 5 = 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 needs 2 to make 10.",
+   "7 is 2 and 5.",
+   "8 + 2 = 10.",
+   "10 + 5 = 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 43 + 20 = ?",
+  "steps": [
+   "43 is 4 tens and 3 ones.",
+   "Add 2 tens: 4 tens + 2 tens = 6 tens.",
+   "The ones stay 3.",
+   "So 43 + 20 = 63."
+  ],
+  "why": "6 tens and 3 ones is 63.",
+  "say": [
+   "43 is 4 tens and 3 ones.",
+   "Add 2 tens: 6 tens.",
+   "The ones stay 3.",
+   "43 + 20 = 63."
+  ],
+  "answer": "43 + 20 = 63."
+ },
+ "pre-0": {
+  "goal": "We find: the missing number when we count in 2s.",
+  "steps": [
+   "Read 0, 2, 4.",
+   "Each number is 2 more.",
+   "Add 2 to 4. Check that 2 more is 8.",
+   "So 4 + 2 = 6. The missing number is 6."
+  ],
+  "why": "Counting in 2s adds 2 each time.",
+  "say": [
+   "Each number is 2 more.",
+   "4 and 2 more is 6."
+  ],
+  "answer": "The missing number is 6.",
+  "pic": {
+   "fp": "g8obsp",
+   "see": [
+    ["Point to each number. Read: 0, 2, 4.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M51.0 2Q88.0 -24 125.0 2", "r"], ["t", 88.0, -23, "+2", "r", 17], ["path", "M135.0 2Q172.0 -24 209.0 2", "r"], ["t", 172.0, -23, "+2", "r", 17]], "crop": [0, -42, 428, 108]}],
+    ["So jump 2 more. Write the missing number.", {"k": "own", "marks": [["path", "M51.0 2Q88.0 -24 125.0 2", "r"], ["t", 88.0, -23, "+2", "r", 17], ["path", "M135.0 2Q172.0 -24 209.0 2", "r"], ["t", 172.0, -23, "+2", "r", 17], ["path", "M219.0 2Q256.0 -24 293.0 2", "r"], ["t", 256.0, -23, "+2", "r", 17], ["t", 298.0, 34, "?", "o", 24]], "crop": [0, -42, 428, 108]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 2 = ?",
+  "steps": [
+   "6 × 2 means 6 groups of 2.",
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "6 groups of 2.",
+   "Count in 2s 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ },
+ "pre-2": {
+  "goal": "We decide: are these groups of 2?",
+  "steps": [
+   "Look at one ring. Count: 2.",
+   "Check every ring. Each ring has 2.",
+   "Count in 2s: 2, 4, 6, 8. That is all 8.",
+   "So yes, these are groups of 2."
+  ],
+  "why": "Every ring has 2, so they are equal groups of 2.",
+  "say": [
+   "Equal groups have the same number.",
+   "Each ring has 2.",
+   "Yes, these are groups of 2."
+  ],
+  "answer": "Yes, these are groups of 2.",
+  "pic": {
+   "fp": "1jnj9n",
+   "see": [
+    ["Look at the 8 counters. They are in rings.", {"k": "own"}],
+    ["Count the counters in each ring.", {"k": "own", "marks": [["t", 64, -14, "2", "b", 28], ["t", 194, -14, "?", "o", 26], ["t", 324, -14, "?", "o", 26], ["t", 454, -14, "?", "o", 26]], "crop": [-0.5, -34, 519, 108]}],
+    ["So does each ring have 2? Circle Yes or No.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many bags?",
+  "steps": [
+   "We know: 8 apples. 2 apples go in each bag.",
+   "2 in each bag, so we make groups of 2.",
+   "Ring 2 apples at a time. Each ring is a bag.",
+   "Count the rings: 1, 2, 3, 4.",
+   "So there are 4 groups of 2. 8 ÷ 2 = 4. There are 4 bags."
+  ],
+  "why": "4 × 2 = 8, so 8 apples fill 4 bags of 2.",
+  "say": [
+   "Divide by 2 asks:",
+   "how many groups of 2?",
+   "4 groups of 2.",
+   "8 ÷ 2 = 4 bags."
+  ],
+  "answer": "8 ÷ 2 = 4. There are 4 bags."
+ },
+ "ido-1": {
+  "goal": "We find: how many in each team?",
+  "steps": [
+   "We know: 6 children. 2 equal teams.",
+   "We share into 2 teams.",
+   "Deal 1 to each team, round and round.",
+   "Stop at 6. Count 1 team: 3.",
+   "So there are 3 in each team. 6 ÷ 2 = 3."
+  ],
+  "why": "3 × 2 = 6, so 6 shared into 2 is 3.",
+  "say": [
+   "Divide is sharing equally.",
+   "6 shared by 2 is 3 each.",
+   "6 ÷ 2 = 3."
+  ],
+  "answer": "There are 3 in each team. 6 ÷ 2 = 3."
+ },
+ "wedo-0": {
+  "goal": "We find: how many jumps of 2 to 12?",
+  "steps": [
+   "Start at 0.",
+   "Jump in 2s: 2, 4, 6, 8, 10, 12.",
+   "Count the jumps: 6.",
+   "So there are 6 jumps. 12 ÷ 2 = 6."
+  ],
+  "why": "6 jumps of 2 land on 12. 6 × 2 = 12.",
+  "say": [
+   "Each jump is 1 group of 2.",
+   "6 jumps of 2 make 12.",
+   "12 ÷ 2 = 6."
+  ],
+  "answer": "There are 6 jumps. 12 ÷ 2 = 6."
+ },
+ "wedo-1": {
+  "goal": "We find: how many groups of 2?",
+  "steps": [
+   "Circle 2 counters.",
+   "Circle 2 more. Keep going until all 14 are circled.",
+   "Count the circles: 7.",
+   "So there are 7 groups. 14 ÷ 2 = 7."
+  ],
+  "why": "7 × 2 = 14, so 14 makes 7 groups of 2.",
+  "say": [
+   "Divide by 2 asks:",
+   "how many groups of 2?",
+   "7 groups of 2.",
+   "14 ÷ 2 = 7."
+  ],
+  "answer": "There are 7 groups. 14 ÷ 2 = 7."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 × 5 = ? and 10 ÷ 2 = ?",
+  "steps": [
+   "Count the rows: 2.",
+   "Count 1 row: 5.",
+   "Count in 5s, 2 times: 5, 10.",
+   "10 in 2 rows is 5 in each row.",
+   "So 2 × 5 = 10 and 10 ÷ 2 = 5."
+  ],
+  "why": "2 rows of 5 make 10, so 10 in 2 rows is 5 each.",
+  "say": [
+   "2 rows of 5.",
+   "Count in 5s: 5, 10.",
+   "2 × 5 = 10.",
+   "So 10 ÷ 2 = 5."
+  ],
+  "answer": "2 × 5 = 10 and 10 ÷ 2 = 5."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups?",
+  "steps": [
+   "We know: 12 cherries. 2 in each group.",
+   "2 in each, so we make groups of 2.",
+   "Ring 2 cherries at a time.",
+   "Count the rings: 6.",
+   "So there are 6 groups. 12 ÷ 2 = 6."
+  ],
+  "why": "6 × 2 = 12, so 12 cherries make 6 groups of 2.",
+  "say": [
+   "Divide by 2 asks:",
+   "how many groups of 2?",
+   "6 groups of 2.",
+   "12 ÷ 2 = 6."
+  ],
+  "answer": "There are 6 groups. 12 ÷ 2 = 6."
+ },
+ "youdo-1": {
+  "goal": "We find: how many on each plate when we share 10 onto 2 plates.",
+  "steps": [
+   "Draw 2 plates.",
+   "Deal 1 dot to each plate, round and round.",
+   "Stop when you have drawn 10 dots.",
+   "Count 1 plate: 5.",
+   "So there are 5 on each plate. 10 ÷ 2 = 5."
+  ],
+  "why": "5 + 5 = 10, so each of the 2 plates gets 5.",
+  "say": [
+   "Divide is sharing equally.",
+   "10 shared by 2 is 5 each.",
+   "10 ÷ 2 = 5."
+  ],
+  "answer": "There are 5 on each plate. 10 ÷ 2 = 5."
+ },
+ "youdo-2": {
+  "goal": "We find: 6 ÷ 2 = ?",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 2s to 6: 2, 4, 6.",
+   "Count the jumps: 3.",
+   "So 6 ÷ 2 = 3."
+  ],
+  "why": "3 × 2 = 6.",
+  "say": [
+   "Count in 2s: 2, 4, 6.",
+   "That is 3 jumps.",
+   "6 ÷ 2 = 3."
+  ],
+  "answer": "6 ÷ 2 = 3."
+ },
+ "youdo-3": {
+  "goal": "We find: ? × 2 = 16 and 16 ÷ 2 = ?",
+  "steps": [
+   "Count 1 row: 8. There are 2 rows.",
+   "That makes 8 columns of 2.",
+   "Count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "16 in groups of 2 is 8 groups.",
+   "So 8 × 2 = 16 and 16 ÷ 2 = 8."
+  ],
+  "why": "8 columns of 2 make 16, so 16 ÷ 2 = 8.",
+  "say": [
+   "Divide undoes multiply.",
+   "8 × 2 = 16.",
+   "So 16 ÷ 2 = 8."
+  ],
+  "answer": "8 × 2 = 16 and 16 ÷ 2 = 8."
+ },
+ "youdo-4": {
+  "goal": "We find: 18 ÷ 2 = ?",
+  "steps": [
+   "Start at 0.",
+   "Draw jumps of 2: 2, 4, 6, 8, 10.",
+   "Keep jumping: 12, 14, 16, 18.",
+   "Count the jumps: 9.",
+   "So there are 9 jumps. 18 ÷ 2 = 9."
+  ],
+  "why": "9 jumps of 2 land on 18. 9 × 2 = 18.",
+  "say": [
+   "Each jump is 1 group of 2.",
+   "9 jumps of 2 make 18.",
+   "18 ÷ 2 = 9."
+  ],
+  "answer": "There are 9 jumps. 18 ÷ 2 = 9."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "Check 10 ÷ 2 = 5. 5 × 2 = 10. True.",
+   "Check 14 ÷ 2 = 6. 6 × 2 = 12, not 14. False.",
+   "Check 20 ÷ 2 = 10. 10 × 2 = 20. True.",
+   "So 10 ÷ 2 = 5 is true. 14 ÷ 2 = 6 is false. 20 ÷ 2 = 10 is true."
+  ],
+  "why": "5 × 2 = 10 and 10 × 2 = 20. But 14 ÷ 2 is 7, not 6.",
+  "say": [
+   "Check with a 2 times fact.",
+   "10 ÷ 2 = 5 is true.",
+   "14 ÷ 2 = 6 is false.",
+   "20 ÷ 2 = 10 is true."
+  ],
+  "answer": "10 ÷ 2 = 5 is true, 14 ÷ 2 = 6 is false, and 20 ÷ 2 = 10 is true."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Wafa right?",
+  "steps": [
+   "Wafa says 9 × 2 = 18, so 18 ÷ 2 = 9.",
+   "Check: 9 jumps of 2 land on 18.",
+   "18 in groups of 2 makes 9 groups.",
+   "So yes, Wafa is right. Circle Yes."
+  ],
+  "why": "9 groups of 2 make 18, so 18 in groups of 2 is 9 groups.",
+  "say": [
+   "Divide undoes multiply.",
+   "9 × 2 = 18.",
+   "So 18 ÷ 2 = 9.",
+   "Wafa is right."
+  ],
+  "answer": "Yes, Wafa is right."
+ },
+ "youdo-7": {
+  "goal": "We find: how many pairs?",
+  "steps": [
+   "We know: Joud has 10 grapes. Mo has 6 grapes.",
+   "Put them all together: 10 + 6 = 16.",
+   "A pair is 2. Ring 2 at a time. Count the rings.",
+   "So there are 8 pairs."
+  ],
+  "why": "10 + 6 = 16, and 8 × 2 = 16, so 16 grapes make 8 pairs.",
+  "say": [
+   "2 steps: add, then divide.",
+   "10 + 6 = 16.",
+   "16 ÷ 2 = 8 pairs."
+  ],
+  "answer": "There are 8 pairs.",
+  "keep": [0, {"k": "bar", "rows": [{"lab": "", "parts": [[10, "10", "r"], [6, "6", "b"]], "top": "16"}]}, 3, {"k": "gk", "p": [["grp", 8, 2, {"k": "ring", "lab": ["1", "2", "3", "4", "5", "6", "7", "8"], "c": ["r", "r", "r", "r", "r", "b", "b", "b"]}]]}]
+ },
+ "exit-0": {
+  "goal": "We find: 16 ÷ 2 = ?",
+  "steps": [
+   "Start at 0.",
+   "Count up in 2s: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "Count the jumps: 8.",
+   "So 16 ÷ 2 = 8."
+  ],
+  "why": "8 jumps of 2 land on 16. 8 × 2 = 16.",
+  "say": [
+   "Count in 2s to 16.",
+   "That is 8 jumps.",
+   "16 ÷ 2 = 8."
+  ],
+  "answer": "16 ÷ 2 = 8."
+ },
+ "exit-1": {
+  "goal": "We find: how many in each group, and if it is grouping or sharing.",
+  "steps": [
+   "Draw 2 circles for the 2 groups. Draw 10 dots.",
+   "Deal 1 dot into each group. Keep going until all 10 dots are dealt.",
+   "Count the dots in 1 group.",
+   "So there are 5 in each group. It is sharing."
+  ],
+  "why": "Dealing 1 at a time keeps every group the same.",
+  "say": [
+   "Deal 1 at a time.",
+   "5 in each group.",
+   "It is sharing."
+  ],
+  "answer": "There are 5 in each group. It is sharing."
+ }
+}

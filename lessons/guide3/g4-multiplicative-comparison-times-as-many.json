@@ -66,8 +66,8 @@
   },
   {
    "n": 8,
-   "say": "Ben's bar is 4 copies of Ali's bar.",
-   "ask": "How many times as many cards does Ben have?",
+   "say": "Bilal's bar is 4 copies of Ali's bar.",
+   "ask": "How many times as many cards does Bilal have?",
    "look_for": {
     "right": "12 = 4 × 3. 12 is 4 times as many as 3.",
     "mistake": "Says 9 more: subtracts."
@@ -202,18 +202,18 @@
   {
    "n": 23,
    "say": "Times as much money means copies of QR 8.",
-   "ask": "How much does Joe have?",
+   "ask": "How much does Jaber have?",
    "look_for": {
-    "right": "j = 4 × 8 = 32. Joe has QR 32.",
+    "right": "j = 4 × 8 = 32. Jaber has QR 32.",
     "mistake": "Writes QR 12: adds 4 + 8."
    }
   },
   {
    "n": 24,
-   "say": "Every cell is 7, and Leo's bar is 3 copies.",
-   "ask": "How many stickers does Leo have?",
+   "say": "Every cell is 7, and Luay's bar is 3 copies.",
+   "ask": "How many stickers does Luay have?",
    "look_for": {
-    "right": "Mia: shade 1 box (7). Leo: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
+    "right": "Maha: shade 1 box (7). Luay: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
     "mistake": "Writes 10: adds 7 + 3."
    }
   },

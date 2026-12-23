@@ -19,7 +19,13 @@ async function open(b, W, H) {
   p.on('pageerror', e => p.errs.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) p.errs.push(m.text()); });
   return { ctx, p };
 }
-async function home(p, url) { await p.goto(url || BASE + 'index.html'); await p.waitForSelector('#maTop', { timeout: 15000 }); await p.waitForSelector('#maClass', { timeout: 15000 }); await p.waitForTimeout(400); }
+// re-audit 20 Dec (R08 B): Home no longer shows the old Today card (before any group is saved it shows "Your class (no groups yet)").
+// The Today card's code (AwsajHome.Today) is still in home.js, so these checks mount it under Home to keep testing it.
+async function home(p, url) { await p.goto(url || BASE + 'index.html'); await p.waitForSelector('#maTop', { timeout: 15000 }); await p.waitForSelector('#maClass', { timeout: 15000 }); await p.waitForTimeout(400);
+  await p.evaluate(() => { const H = window.AwsajHome; if (document.getElementById('maToday') || !H || !H.Today || !H.load()) return;
+    const host = document.createElement('div'); host.id = 'hmLegacyToday'; host.className = 'hm-wrap'; document.getElementById('maClass').before(host);
+    const W = () => { const c = H.useClass(); return c ? React.createElement('div', { className: 'hm2' }, React.createElement(H.Today, { c, onGo: H.go })) : null; };
+    ReactDOM.createRoot(host).render(React.createElement(W)); }); await p.waitForTimeout(300); }
 const store = p => p.evaluate(() => { try { return JSON.parse(localStorage.getItem('awsaj_class') || 'null'); } catch (e) { return null; } });
 async function noErr(p, L) { ok(!p.errs.length, `${L}: console errors ${p.errs.join(' | ').slice(0, 300)}`); p.errs.length = 0; }
 async function sideways(p, L) { ok(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth <= 1), `${L}: no sideways scroll`); }
@@ -28,7 +34,7 @@ async function setup(b) {
   let { ctx, p } = await open(b);
   await home(p);
   // no setup yet: a short setup card first
-  ok(await p.evaluate(() => document.querySelector('#maClass').dataset.class === 'none' && /Set up my class|Sign up/.test(document.querySelector('#maClass').innerText)), 'no setup: the setup (sign-up, Tim 6 Dec) card shows');
+  ok(await p.evaluate(() => document.querySelector('#maClass').dataset.class === 'none' && /Set up my groups/.test(document.querySelector('#maClass').innerText)), 'no setup: the setup (sign-up, Tim 6 Dec) card shows');
   const card = await p.evaluate(() => document.querySelector('#maClass').getBoundingClientRect().height);
   ok(card < 200, `no setup: the setup card is short (${Math.round(card)} px)`);
   ok(await p.evaluate(() => { const t = document.querySelector('#maTiles [data-tile]'); return t && t.getBoundingClientRect().bottom <= innerHeight; }), 'no setup: the grade tiles still on the first screen');
@@ -60,10 +66,10 @@ async function setup(b) {
   await noErr(p, 'setup'); await sideways(p, 'setup');
   // the lesson list: the pacing tabs (Tim, 4 Dec: the old look), on the class's pacing; a tab changes My class too
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(600);
-  const tabs = await p.evaluate(() => { const e = document.querySelector('#maLessonList [role=tablist][data-pace]'); return e ? { pace: e.dataset.pace, n: e.querySelectorAll('[data-pace-btn]').length } : null; });
+  const tabs = await p.evaluate(() => { const e = document.querySelector('#maUnits [role=tablist][data-pace]'); return e ? { pace: e.dataset.pace, n: e.querySelectorAll('[data-pace-btn]').length } : null; });
   ok(tabs && tabs.pace === 'Priority' && tabs.n === 3, 'lesson list: the 3 pacing tabs, on the class pacing ' + JSON.stringify(tabs));
-  await p.click('#maLessonList [data-pace-btn=Essential]'); await p.waitForTimeout(300);
-  ok(await p.evaluate(() => document.querySelector('#maLessonList [data-pace]').dataset.pace === 'Essential'), 'a tab changes the pacing at once');
+  await p.click('#maUnits [data-pace-btn=Essential]'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => document.querySelector('#maUnits [data-pace]').dataset.pace === 'Essential'), 'a tab changes the pacing at once');
   c = await store(p); ok(c && c.pace === 'Essential', 'and saves it in My class');
   await noErr(p, 'lesson list');
   await ctx.close();
@@ -130,12 +136,13 @@ async function today(b) {
   ok(T.grade.teach && require('fs').existsSync(require('path').join(__dirname, '../../../../..', T.grade.teach.href.split('#')[0], 'index.html')), 'Teach opens a real lesson');
   ok(/Choose another lesson/.test(T.grade.text), '"Choose another lesson" is there');
   ok(T.iv && T.iv.week.length === 2 && /Intervention week 2 of/.test(T.iv.text) && /Grade 1 Intervention/.test(T.iv.text) && !/\brung\b/i.test(T.iv.text), 'Intervention: Intervention week 2 (started W11), 2 lessons ' + JSON.stringify(T.iv && T.iv.week.map(x => x.t)));
-  ok(T.iv && T.iv.teach && /^lessons\/g1-/.test(T.iv.teach.href), 'Intervention Teach opens a Grade 1 lesson ' + (T.iv.teach || {}).href);
+  const PG1 = require(require('path').join(__dirname, '../../../../intervention/pathways.json')).strands.flatMap(s => s.rungs.filter(r => r.grade === 'G1').flatMap(r => r.steps.filter(x => x.short).map(x => x.step)));     // a Grade 1 step can start with a Kindergarten lesson
+  ok(T.iv && T.iv.teach && PG1.includes((/^lessons\/([^/]+)\//.exec(T.iv.teach.href) || [])[1]), 'Intervention Teach opens a lesson of the Grade 1 step ' + (T.iv.teach || {}).href);
   ok(!/\btest\b|\u2014/i.test(T.grade.text + T.iv.text), 'Today wording: no "test", no em dashes');
   // a lesson picked from This week stays on the card
   await p.click('#maToday [data-today=grade] [data-week-lesson="0"]'); await p.waitForTimeout(150);
   ok(await p.evaluate(t => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent === t, exp.titles[0]), 'picking a This week lesson puts it on the Today card');
-  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(300);
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(300);
   ok(await p.evaluate(t => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent === t, exp.titles[0]), 'and stays there after a reload');
   // Choose another lesson: the class's grade, on its lessons
   await p.click('#maToday [data-today=grade] [data-act=choose]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(300);
@@ -189,7 +196,7 @@ async function assessments(b) {
     kinds: [...new Set([...document.querySelectorAll('#maCalendar [data-assess-row]')].map(e => e.dataset.assessRow.replace(/ ·.*/, '')))] }));
   ok(K.weeks.length >= 36 && K.weeks[0] === 'W01' && K.now && K.now.calWeek === 'W12', `calendar: ${K.weeks.length} weeks, this week marked`);
   ok(K.nowTop < 200, 'calendar opens at this week');
-  ok(['grade:Strand placement test', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Strand placement test', 'intervention:Step check', 'intervention:Weekly quiz']   /* 13 Dec, v4 names */.every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
+  ok(['grade:Strand assessment', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:Domain assessment', 'grade:Weekly quiz', 'intervention:Strand assessment', 'intervention:Step check', 'intervention:Weekly quiz']   /* 13 Dec, v4 names; 19 Dec: Strand assessment, Domain assessment */.every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(!(await p.$('#maCalendar')), 'Escape closes the calendar');
   await noErr(p, 'assessments'); await ctx.close();
@@ -213,7 +220,7 @@ async function printPack(b) {
   await p.click(G + '[data-pack-part=extra]'); await p.waitForTimeout(100);
   ok((await parts()).join() === 'warmup,sheet,exit,homework,extra', 'a part ticked right on the card');
   ok(await p.evaluate(() => [...document.querySelectorAll('#maToday [data-pack=intervention] [data-pack-part]')].filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.dataset.packPart).join() === 'warmup,sheet,exit,homework,extra'), 'the intervention card uses the same parts');
-  await p.reload(); await p.waitForSelector(G + '[data-pack-part]', { timeout: 20000 }); await p.waitForTimeout(300);
+  await home(p); await p.waitForSelector(G + '[data-pack-part]', { timeout: 20000 }); await p.waitForTimeout(300);
   ok((await parts()).join() === 'warmup,sheet,exit,homework,extra', 'the parts are remembered after a reload');
   await p.evaluate(SPY);
   const ready = () => p.waitForFunction(g => !document.querySelector(g + '[data-act=printpack]').disabled, G);
@@ -294,8 +301,11 @@ async function teachParts(b) {
   // lesson rows in a lesson list: Teach, Parts, Group
   // lesson rows in a lesson list: the old look, Sheet, Slides, Print, Group, plus HW (Tim, 4 Dec)
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-hw-lesson]'); await p.waitForTimeout(800);
-  const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb')).map(r => [...r.querySelectorAll('.ll-lb > *')].map(e => e.textContent.trim()).join('|')));
-  ok(L.length > 5 && L.every(x => /^Taught\|(Sheet\|)?Slides\|Print\|Group\|HW( · coming)?$/.test(x)), 'lesson rows: Taught | Sheet | Slides | Print | Group | HW (Taught: the class Progress store, progress_store.js) ' + L[0]);
+  const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb') && !r.querySelector('.ll-none')).map(r => [...r.querySelectorAll('.ll-lb > .awp-t, .ll-lb .ll-gb > *:not(.ll-sup)')].map(e => e.textContent.trim()).join('|')));
+  // 19 Dec (mockup 07 B): the shared row in three groups, TEACH · PRACTICE · HELP
+  const ROW = /^Taught\|(PDF\|)?Slides\|(Fluency\|)?Print\|HW( \u00B7 coming)?\|(Extra Practice( \u00B7 coming)?\|)?(Answer key\|)?Group\|More resources$/u;   // u flag: the "·" of "HW · coming" (W3 Fixes)
+  ok(ROW.test('Taught|PDF|Slides|Print|HW \u00B7 coming|Extra Practice \u00B7 coming|Group|More resources'), 'the lesson-row pattern reads "HW · coming"');
+  ok(L.length > 5 && L.every(x => ROW.test(x)), 'lesson rows: Taught | PDF | Slides | Fluency | Print | HW | Extra Practice | Answer key | Group | More resources (Taught: the class Progress store, progress_store.js) ' + L[0]);
   const hw = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-hw-lesson]'); return a ? a.getAttribute('href') : ''; });
   ok(/^lessons\/paper\/\?src=lessons%2Fpapers%2F.+homework-core\.json$/.test(hw) && real(hw), 'HW opens the homework paper in the player ' + hw);
   ok(await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-hw-lesson]')].every(e => e.tagName === 'A' || /coming/.test(e.textContent))), 'a lesson without homework: HW coming');
@@ -360,14 +370,14 @@ async function catchUp(b) {
   await Promise.all([p.waitForURL(/\/lessons\/[^/]+\/(index\.html)?#slides/, { timeout: 20000 }), p.click('#maToday [data-today=grade] [data-act=teach]')]);
   await p.waitForTimeout(800);
   ok(/\/lessons\//.test(p.url()), 'Teach opens the lesson ' + p.url().replace(/^.*\/lessons/, 'lessons'));
-  await p.goto(BASE + 'index.html'); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]', { timeout: 20000 });
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]', { timeout: 20000 });
   const exitAt = await p.evaluate(() => new Promise(r => { const t = JSON.parse(localStorage.getItem('awsaj_teaching')); Promise.all([fetch('lessons/index.json').then(x => x.json()), fetch(t.path + 'index.html').then(x => x.text())]).then(([ix, html]) => {
     const id = ix.lessons.find(l => l.path === t.path).id; const secs = [...html.matchAll(/data-sec="([^"]+)"/g)].map(m => m[1]); r({ id, exit: secs.indexOf('Exit') }); }); }));
   await p.evaluate(x => localStorage.setItem('lesson:' + x.id + ':pos', String(x.exit - 1)), exitAt);
-  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
   ok(!((await store(p)).taught || {}).grade && (await card()).title === L0, 'before the Exit part: not marked');
   await p.evaluate(x => localStorage.setItem('lesson:' + x.id + ':pos', String(x.exit)), exitAt);
-  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
   c = await store(p); C = await card();
   ok(c.taught.grade && C.title !== L0, 'Teach and reaching the Exit part marks it taught; Today moves on (' + C.title + ')');
   await noErr(p, 'exit mark'); await ctx.close();

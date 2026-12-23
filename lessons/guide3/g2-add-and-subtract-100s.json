@@ -15,13 +15,13 @@
   {"n": 13, "say": "To undo take away 200, we add 200.", "ask": "What number did Sara start with?", "look_for": {"right": "921 (721 + 200 = 921)", "mistake": "Writing 521: subtracting 200 again."}},
   {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "What is 351 + 300?", "look_for": {"right": "651 stickers", "mistake": "Writes 381: adds 3 tens, not 3 hundreds."}},
   {"n": 15, "say": "The whole is 872 and one part is 572.", "ask": "What is the missing part?", "look_for": {"right": "300", "mistake": "Writes 3: gives the hundreds digit, not the number 300."}},
-  {"n": 16, "say": "First find 731 − 300, then find what Tommy adds.", "ask": "How many did Tommy add to 231?", "look_for": {"right": "431 · 231 + 200 = 431 · Tommy added 200", "mistake": "Writes 431: gives Eva's number, not what Tommy added."}},
-  {"n": 17, "say": "Let's check your You Do answers.", "ask": "How many did Tommy add?", "look_for": {"right": "1: 651 stickers · 2: 300 · 3: 431 · 231 + 200 = 431 · Tommy added 200", "mistake": "Writing 500: finding 731 − 231."}},
+  {"n": 16, "say": "First find 731 − 300, then find what Tamim adds.", "ask": "How many did Tamim add to 231?", "look_for": {"right": "431 · 231 + 200 = 431 · Tamim added 200", "mistake": "Writes 431: gives Eman's number, not what Tamim added."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "How many did Tamim add?", "look_for": {"right": "1: 651 stickers · 2: 300 · 3: 431 · 231 + 200 = 431 · Tamim added 200", "mistake": "Writing 500: finding 731 − 231."}},
   {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 845 − 800?", "look_for": {"right": "762 · 45", "mistake": "Writes 045: keeps the 0 hundreds in front."}},
   {"n": 19, "say": "Cross out 4 hundred flats.", "ask": "What is 726 − 400?", "look_for": {"right": "326", "mistake": "Crossing out rods and getting 686."}},
   {"n": 20, "say": "4 hundreds plus 3 hundreds is 7 hundreds.", "ask": "What is 400 + 300?", "look_for": {"right": "700", "mistake": "Writing 7, not 700."}},
   {"n": 21, "say": "Look at the hundreds digit to find what changed.", "ask": "What is the missing number in 148 + ___ = 648?", "look_for": {"right": "500 · 200", "mistake": "Writes 5: gives the hundreds digit, not the number 500."}},
-  {"n": 22, "say": "7 hundreds take away 7 hundreds leaves 0 hundreds.", "ask": "Is Tiny correct?", "look_for": {"right": "No · 36 (0 hundreds: we do not write the 0 in front)", "mistake": "Agreeing that the answer is 036."}},
+  {"n": 22, "say": "7 hundreds take away 7 hundreds leaves 0 hundreds.", "ask": "Is Amal correct?", "look_for": {"right": "No · 36 (0 hundreds: we do not write the 0 in front)", "mistake": "Agreeing that the answer is 036."}},
   {"n": 23, "say": "Add 400 first, then take away 100.", "ask": "How many cakes are there now?", "look_for": {"right": "695 · 695 − 100 = 595 cakes", "mistake": "Writing 299: adding 4 ones, not 4 hundreds."}},
   {"n": 24, "say": "Use 9 − 5 = 4 to help you with the hundreds.", "ask": "What is 963 − 500?", "look_for": {"right": "463 · hundreds", "mistake": "Writing 913: changing the tens."}}
  ]}

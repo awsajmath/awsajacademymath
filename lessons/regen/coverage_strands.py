@@ -33,6 +33,8 @@ import charts_params  # noqa: E402  (the chart types' params, read from the less
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
 import timetable_params  # noqa: E402  (the timetable types: the lesson's own timetable or time line, its question and answer form)
 import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
+import addsub_params  # noqa: E402  (the Addition and Subtraction round 3 types: the lesson's operation, form, kind and its own instruction)
+import fractions_params  # noqa: E402  (the Fractions types: the lesson's lettered choices, its order and kind)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -54,6 +56,7 @@ def _text(v):
 def strand_rows(strand_id):
     """Same reader as coverage.rows() (copied, so that a non-text prompt field is skipped instead of failing)."""
     sys.path.insert(0, str(cpv.KIT))
+    import tiny_names as TN
     defs = {}
     for f in sorted((cpv.KIT / "defs").glob("*.py")):
         for m in re.finditer(r'id="([A-Za-z0-9_]+)"', f.read_text()):
@@ -77,12 +80,15 @@ def strand_rows(strand_id):
                 if not isinstance(p, dict):
                     continue
                 t = _text(p.get("prompt")) + " | " + _text(p.get("work") or p.get("q"))
-                svg = _text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
+                # a find-the-mistake problem's local name reads as "Tiny" (the rules and params know that one word)
+                t = TN.canon_problem(L, part, k, t)
+                svg = TN.canon_problem(L, part, k, _text(p.get("svg"))) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
                 pic = PicNums(pic_numbers(svg))
                 pic.svg = svg
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
                 ans = p.get("a")
+                ans = TN.canon_problem(L, part, k, ans) if isinstance(ans, str) else ans
                 out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(_text(ans) if not isinstance(ans, (int, float)) else str(ans)),
                                 pic=pic, pictext=PicText(pic_text(svg), svg)))
     return out, skipped
@@ -232,21 +238,23 @@ STORY_KINDS = [  # (kind, the story must say, the question)
     ("full", r"", r"How many full \w+"),
     ("share", r"\b(?:shares?|equally|equal)\b", r"(?:in|on|at) each \w+\?$|does each \w+ get\?$|How many each\?$"),
     ("group", r"\b(?:(?:in|on|at) each|holds|takes|seats)\b", r"^How many \w+(?: can \w+ fill| does \w+ fill| are there)?\?$"),
-    ("mul", r"\beach\b|\b(?:has|holds|seats) \d|\d \w+ in a \w+", r"in all\?$|altogether\?$|can go\?$|are in \d+ \w+\?$|do \d+ \w+ have\?$"),
+    ("mul", r"\beach\b|\b(?:has|holds|seats) \d|\d \w+ in a \w+", r"in all\?$|altogether\?$|can go\?$|are in \d+ \w+\?$|do \d+ \w+ have\?$|^How many \w+ are there\?$"),
 ]
 
 
 def story_kind(text, grade):
-    story = text.split(" | ")[0].strip()
+    story = re.split(r" \|(?: |$)", text)[0].strip()  # "... needed? |" (no answer frame) is a story too
     if grade not in ("G3", "G4", "G5") or STORY_NOT.search(story) or not story.endswith("?") or re.search(r"himself|herself", story):
         return None
-    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", story)]
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", re.sub(r"\b1 (?=\w+ (?:holds|seats|takes|has)\b)", "", story))]  # "1 box holds 18": each box
     if len(ns) != 2 or min(ns) < 2:
         return None
     big, small = max(ns), min(ns)
     q = re.split(r"(?<=[.!?])\s+", story)[-1]
     for kind, need, qrx in STORY_KINDS:
         if re.search(need, story) and re.search(qrx, q):
+            if kind == "mul" and q.endswith("are there?") and not re.search(r"has \d+ (\w+)\. How many \1 are there\?$", story):
+                return None  # "Each box has 8 pencils. How many pencils are there?" multiplies; "How many boxes are there?" does not
             if kind == "group" and big % small:
                 kind = "full" if re.search(r"fill\?$", q) else None  # How many bags can Ron fill? (615 candies, 4 in each)
             if kind == "share" and big % small or kind in ("needed", "full") and not big % small:
@@ -317,6 +325,51 @@ def pic_text(svg):
     return " ".join(x for x in (re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", lab))).strip() for lab in labels) if x)
 
 
+# an addition or subtraction calculation (its second number may be the next one's first: "18 + 2 = 20 + 5")
+CALC_RX = re.compile(r"(?<![\d,.])(\d[\d,]*) ([+−]) (?=(\d[\d,]*)(?![\d,]*[./]\d))")
+CALC_TYPES = {"addsub_tens", "addsub_column", "addsub_objects", "addsub_numberline", "check_addsub", "addsub_balance", "addsub_add",
+              "addsub_sub2", "addsub_double", "addsub_doubleis2"}
+
+
+def main_calc(text, claim=False):
+    """(a, op, b): the lesson problem's own calculation, the instruction's ("Find 18 + 7. | 18 + 2 = 20 + 5 =") or else the
+    biggest one under it ("70 + 20 = 700 + 200 ="); None when there is none"""
+    first, _, rest = text.partition(" | ") if " | " in text else (text.lstrip("| "), "", "")
+    if not claim:
+        first = re.sub(r"(?<![\d,])\d[\d,]* [+−] \d[\d,]* = \d[\d,]*", " ", first)  # a fact it gives, not the problem
+    for s in (first, rest or text):
+        cs_ = [(int(a.replace(",", "")), op, int(b.replace(",", ""))) for a, op, b in CALC_RX.findall(s)]
+        cs_ = [c for c in cs_ if c[1] == "+" or c[0] >= c[2]]
+        if cs_:
+            return max(cs_, key=lambda c: c[0] + c[2] if c[1] == "+" else c[0])
+    return None
+
+
+def calc_key(text, claim=False):
+    """"exchanges (0, 1, 2 or more) | band of the biggest number, the answer too" of that calculation (regen.js calcKey):
+    a lesson on "418 + 7 across a 10" regenerates with an exchange, and "212 + 147, no exchange" without one"""
+    c = main_calc(text, claim)
+    if not c:
+        return None
+    top = c[0] + c[2] if c[1] == "+" else c[0]
+    return f"{min(2, addsub_params._exch(c[0], c[2], c[1])) if top > 10 else 0}|{band(top)}"  # within 10 is never an exchange
+
+
+def pic_calc(pictext, answer):
+    """(a, op, b) of a column sum drawn as a picture, one digit in each box ("H T O 3 6 2 2 0 5 +", answer 567): the
+    split of its digits that gives the answer"""
+    m = re.fullmatch(r"(?:[A-Za-z]+ )*((?:\d[ ,]*)+)([+−])", (pictext or "").strip())
+    nums = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", answer or "")]
+    if not m or not nums:
+        return None
+    d, op = re.sub(r"\D", "", m.group(1)), m.group(2)
+    for i in range(len(d) - 1, 0, -1):
+        a, b = int(d[:i]), int(d[i:])
+        if (a + b if op == "+" else a - b) in nums and a >= 10:
+            return a, op, b
+    return None
+
+
 def size_key(text):
     """"band of the biggest number | most decimal places" of the lesson problem's numbers (regen.js sizeKey)"""
     tk = NUM_RX.findall(re.sub(r"\b1 whole\b", " ", text.replace("[PIC]", " ")))  # "1 whole" is the unit, not the size
@@ -352,7 +405,8 @@ def wording_params(t, text):
         if t == "addsub_tens":
             m = re.search(r"[\d,]+ ?[+−-] ?([\d,]+)", text)
             if m:
-                b = m.group(1).replace(",", "")
+                c = main_calc(text)
+                b = str(c[2]) if c else m.group(1).replace(",", "")
                 if len(b.strip("0")) == 1 and b.rstrip("0") == b.strip("0"):
                     P["unit"] = 10 ** (len(b) - len(b.rstrip("0")))
     elif t in ("fractions_addsub", "fractions_dec_addsub"):
@@ -466,8 +520,8 @@ def params_for(t, text, grade, answer="", pic=()):
     answer (coverage.key_number) and as regen.js sizeKey falls back to a generated problem's answer."""
     P = dict(grade=grade)
     if t in cpv.GRADES or t.startswith("yn_"):  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
-        P.update(cpv.wording_params(t, text))
-        P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
+        P.update(cpv.wording_params(t, text, answer or "") if t == "sequence" else cpv.wording_params(t, text))
+        P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) and t != "sequence" else answer or "")  # the answer only when the words have no number (a track: always, "Count in 4s." gives only the step)
         if t.startswith("yn_"):
             P["key"] = None  # sized by n (Regen.tierFor), as the CPV types are
         return P
@@ -497,11 +551,24 @@ def params_for(t, text, grade, answer="", pic=()):
     if t in ("cmp_length", "cmp_height", "cmp_capacity"):
         P.update(compare_params.wording(t, text, answer, pic, grade))  # the lesson's words, objects, K letters, Harder kind (tier)
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
+    if t.startswith("addsub_") or t == "check_addsub":
+        P.update(addsub_params.wording(t, text, answer, getattr(pic, "svg", "")))  # op, form, kind (tier field k) and the lesson's own instruction
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
         if k:
             P["kind"] = k
     P["key"] = size_key(_size_text(t, text)) or size_key(" ".join(pic or ()) + " " + (answer or ""))
+    ck = calc_key(text, t == "check_addsub") if t in CALC_TYPES else None
+    if t == "addsub_column" and not ck:
+        c = pic_calc(pic_text(getattr(pic, "svg", "")), answer)
+        if c:
+            P["key"], ck, P["op"] = f"{band(c[0])}|0", calc_key("%d %s %d" % c), c[1]
+    if ck:
+        P["key"] = (size_key(_size_text(t, text)) or P["key"]) + "|" + ck  # its exchanges and its answer's size too
+    if t.startswith("multdiv_") or t == "check_multdiv":
+        P.update(multdiv_params.own_tier(t, text, grade))  # the lesson's own two numbers (the size key sees only the bigger one)
+        if "tier" in P:
+            P["key"] = None
     if t == "fractions_dec_shaded" and answer:
         # the picture is the problem: its size is the answer's (a decimal, or a fraction when it asks for one), as
         # regen.js sizeKey reads a generated picture problem's answer; the words' "1 hundredth", "/100" are not its size
@@ -510,6 +577,14 @@ def params_for(t, text, grade, answer="", pic=()):
         frac = [x for x in re.findall(r"\d+/\d+", answer)]
         k = size_key(" ".join(frac)) if P.get("as") == "fraction" and frac else size_key(" ".join(dec)) if dec else None
         P["key"] = k or P["key"]
+    if t.startswith("fractions_"):
+        P.update(fractions_params.wording(t, text, answer, pic, P))  # lettered choices (form, nch, key), times_whole order / kind
+    if t == "fractions_dec_sequence" and re.search(r"\bin tenths\.", text):  # one tenth at a time, the easiest level (audit, 22 Dec)
+        P["tier"] = 0
+    if t == "fractions_dec_round":  # the place the lesson rounds to is a tier field (audit, 22 Dec: "6.47 to the nearest whole number" kept)
+        m = re.search(r"whole number|(\d) decimal places?|nearest (tenth|hundredth)", text)
+        if m:
+            P["to"] = int(m.group(1)) if m.group(1) else {"tenth": 1, "hundredth": 2}.get(m.group(2), 0)
     return P
 
 
@@ -540,6 +615,10 @@ _WHOLE_SENTENCE = re.compile(r"(?<![\d.,])\d[\d,]*(?: [+−×÷] (?:\d[\d,]*(?![
 
 
 def _size_text(t, text):
+    if t == "addsub_three":  # "5 + 9 + 1 = 15": sized by its numbers, not by a total the lesson shows
+        m = re.search(r"\d+ \+ \d+ \+ \d+", text)
+        if m:
+            return m.group(0)
     text = re.sub(r"\b(?:next|missing|first|last) \d (?:terms|numbers)\b", " ", text)  # "Find the next 2 terms": a count, not a size
     if t.startswith("fractions_dec_") and re.search(r"\d\.\d", text):
         cut = _WHOLE_SENTENCE.sub(" ", text)
@@ -566,13 +645,21 @@ def tiers_for(items):
     return res
 
 
+def wp_tags():
+    """lessonId|part|n -> the word-problem bank type of its hand tag (lessons/regen/banks/wp_tags.json)"""
+    tags = json.loads((HERE / "banks" / "wp_tags.json").read_text(encoding="utf-8"))["tags"]
+    return {k: v["type"] for k, v in tags.items()}
+
+
 def run(f, nsamples):
     strand, nyet, rules = load_rules(f)
     rs, skipped = strand_rows(strand)
     by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
     samples = defaultdict(list)
+    wp = wp_tags()
     for r in rs:
-        t = classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
+        # a word problem tagged by hand (banks/wp_tags.json) counts once, under its bank type, before the strand's rules
+        t = wp.get(f"{r['lesson']}|{r['part']}|{r['n']}") or classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
         key = t or "not yet"
         total_grade[r["grade"]] += 1
         by_type[key] += 1

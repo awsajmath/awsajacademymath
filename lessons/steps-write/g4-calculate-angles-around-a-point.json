@@ -1,0 +1,468 @@
+{
+ "warm-2": {
+  "goal": "We find: 0.7 = ? tenths.",
+  "steps": [
+   "The first place after the decimal point is tenths.",
+   "Read the digit in the tenths place.",
+   "So 0.7 = 7 tenths."
+  ],
+  "why": "The digit 7 is in the tenths place.",
+  "say": [
+   "The first place is tenths.",
+   "0.7 is 7 tenths."
+  ],
+  "answer": "0.7 = 7 tenths."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 9, 4, 9 and 4 cm.",
+   "Add: 9 + 4 = 13. 13 + 9 = 22.",
+   "So 22 + 4 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "exit-0": {
+  "goal": "We find: angle x around the point.",
+  "steps": [
+   "90°, 90° and x go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 90° + 90°.",
+   "Take the sum from 360°.",
+   "So 90° + 90° = 180°. x = 360° − 180° = 180°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "90° + 90° = 180°.",
+   "360° − 180° = 180°."
+  ],
+  "answer": "x = 180°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 280, "marks": [["path", "M178.47 12A166.47 166.47 0 1 1 178.37 12", "o"]]}, {"k": "eq", "rows": ["full turn = 360°"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["90° + 90° = ?"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["360° − (90° + 90°) = ?"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["90° + 90° = 180°", "360° − 180° = 180°"]}, {"k": "gk", "p": [["eq", "{b:x = 180°}", 40]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: angle x around the point.",
+  "steps": [
+   "95°, 115° and x go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 95° + 115° = 210°.",
+   "Take 210° from 360°.",
+   "So 360° − 210° = 150°. x = 150°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "95° + 115° = 210°.",
+   "360° − 210° = 150°."
+  ],
+  "answer": "x = 150°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 280, "marks": [["path", "M178.9 12A166.9 166.9 0 1 1 178.8 12", "o"]]}, {"k": "eq", "rows": ["full turn = 360°"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["95° + 115° = 210°"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["360° − 210° = ?"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["360° − 210° = 150°"]}, {"k": "gk", "p": [["eq", "{b:x = 150°}", 40]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: angle x around the point.",
+  "steps": [
+   "130° and x go all the way around a point.",
+   "A full turn is 360°.",
+   "Take 130° from 360°.",
+   "So 360° − 130° = 230°. x = 230°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "360° − 130° = 230°."
+  ],
+  "answer": "x = 230°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[230, "x", "y"], [130, "130°", "b"]]}, {"k": "eq", "rows": ["360° − 130° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[230, "230°", "y"], [130, "130°", "b"]]}, {"k": "eq", "rows": ["360° − 130° = 230°      x = 230°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[230, "x", "y"], [130, "130°", "b"]]}, {"k": "eq", "rows": ["360° − 130° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[230, "x", "y"], [130, "130°", "b"]]}, {"k": "eq", "rows": ["x = ?"], "size": 36}]]
+ },
+ "ido-1": {
+  "goal": "We find: angle a around the point.",
+  "steps": [
+   "157°, 137° and a go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 157° + 137° = 294°.",
+   "Take 294° from 360°.",
+   "So 360° − 294° = 66°. a = 66°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "157° + 137° = 294°.",
+   "360° − 294° = 66°."
+  ],
+  "answer": "a = 66°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[66, "a", "w"], [157, "157°", "b"], [137, "137°", "g"]]}, {"k": "eq", "rows": ["157° + 137° = 294°"], "size": 36}], [{"k": "angle", "from": 90, "parts": [[66, "a", "y"], [157, "157°", "b"], [137, "137°", "g"]]}, {"k": "eq", "rows": ["360° − 294° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[66, "66°", "y"], [157, "157°", "b"], [137, "137°", "g"]]}, {"k": "eq", "rows": ["360° − 294° = 66°      a = 66°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[66, "a", "w"], [157, "157°", "b"], [137, "137°", "g"]]}, {"k": "eq", "rows": ["157° + 137° = ?"], "size": 36}], [{"k": "angle", "from": 90, "parts": [[66, "a", "y"], [157, "157°", "b"], [137, "137°", "g"]]}, {"k": "eq", "rows": ["157° + 137° = 294°", "360° − 294° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[66, "a", "y"], [157, "157°", "b"], [137, "137°", "g"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
+ },
+ "ido-2": {
+  "goal": "We find: angle x around the point.",
+  "steps": [
+   "x, x and x go all the way around a point.",
+   "A full turn is 360°.",
+   "The 3 equal angles share 360°. Divide 360° by 3.",
+   "So 360° ÷ 3 = 120°. x = 120°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "360° ÷ 3 = 120°."
+  ],
+  "answer": "x = 120°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[120, "x", "y"], [120, "x", "y"], [120, "x", "y"]]}, {"k": "eq", "rows": ["360° ÷ 3 = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[120, "120°", "y"], [120, "120°", "y"], [120, "120°", "y"]]}, {"k": "eq", "rows": ["360° ÷ 3 = 120°      x = 120°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[120, "x", "y"], [120, "x", "y"], [120, "x", "y"]]}, {"k": "eq", "rows": ["360° ÷ 3 = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[120, "x", "y"], [120, "x", "y"], [120, "x", "y"]]}, {"k": "eq", "rows": ["x = ?"], "size": 36}]]
+ },
+ "pre-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "A straight line is 180°.",
+   "Take 70° from 180°.",
+   "So 180° − 70° = 110°. The missing angle is 110°."
+  ],
+  "why": "A straight line is 180°. Take away the angle you know.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 70° = 110°."
+  ],
+  "answer": "The missing angle is 110°."
+ },
+ "wedo-0": {
+  "goal": "We find: angle y around the point.",
+  "steps": [
+   "75° and y go all the way around a point.",
+   "A full turn is 360°.",
+   "Take 75° from 360°.",
+   "So 360° − 75° = 285°. y = 285°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "360° − 75° = 285°."
+  ],
+  "answer": "y = 285°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[285, "y", "y"], [75, "75°", "b"]]}, {"k": "eq", "rows": ["360° − 75° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[285, "285°", "y"], [75, "75°", "b"]]}, {"k": "eq", "rows": ["360° − 75° = 285°      y = 285°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[285, "y", "y"], [75, "75°", "b"]]}, {"k": "eq", "rows": ["360° − 75° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[285, "y", "y"], [75, "75°", "b"]]}, {"k": "eq", "rows": ["y = ?"], "size": 36}]]
+ },
+ "wedo-1": {
+  "goal": "We find: angle x around the point.",
+  "steps": [
+   "110°, 80°, 100° and x go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 110° + 80° + 100° = 290°.",
+   "Take 290° from 360°.",
+   "So 360° − 290° = 70°. x = 70°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "110° + 80° + 100° = 290°.",
+   "360° − 290° = 70°."
+  ],
+  "answer": "x = 70°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[70, "x", "w"], [110, "110°", "b"], [80, "80°", "g"], [100, "100°", "p"]]}, {"k": "eq", "rows": ["110° + 80° + 100° = 290°"], "size": 36}], [{"k": "angle", "from": 90, "parts": [[70, "x", "y"], [110, "110°", "b"], [80, "80°", "g"], [100, "100°", "p"]]}, {"k": "eq", "rows": ["360° − 290° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[70, "70°", "y"], [110, "110°", "b"], [80, "80°", "g"], [100, "100°", "p"]]}, {"k": "eq", "rows": ["360° − 290° = 70°      x = 70°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[70, "x", "w"], [110, "110°", "b"], [80, "80°", "g"], [100, "100°", "p"]]}, {"k": "eq", "rows": ["110° + 80° + 100° = ?"], "size": 36}], [{"k": "angle", "from": 90, "parts": [[70, "x", "y"], [110, "110°", "b"], [80, "80°", "g"], [100, "100°", "p"]]}, {"k": "eq", "rows": ["110° + 80° + 100° = 290°", "360° − 290° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[70, "x", "y"], [110, "110°", "b"], [80, "80°", "g"], [100, "100°", "p"]]}, {"k": "eq", "rows": ["x = ?"], "size": 36}]]
+ },
+ "wedo-2": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "75° and the missing angle make the whole angle.",
+   "The whole angle is 155°.",
+   "Take 75° from 155°.",
+   "So 155° − 75° = 80°. The missing angle is 80°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 155°.",
+  "say": [
+   "The whole angle is 155°.",
+   "155° − 75° = 80°."
+  ],
+  "answer": "The missing angle is 80°."
+ },
+ "youdo-0": {
+  "goal": "We find: angle a around the point.",
+  "steps": [
+   "60° and a go all the way around a point.",
+   "A full turn is 360°.",
+   "Take 60° from 360°.",
+   "So 360° − 60° = 300°. a = 300°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "360° − 60° = 300°."
+  ],
+  "answer": "a = 300°."
+ },
+ "youdo-1": {
+  "goal": "We find: angle b around the point.",
+  "steps": [
+   "170° and b go all the way around a point.",
+   "A full turn is 360°.",
+   "Take 170° from 360°.",
+   "So 360° − 170° = 190°. b = 190°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "360° − 170° = 190°."
+  ],
+  "answer": "b = 190°."
+ },
+ "youdo-3": {
+  "goal": "We find: angle w around the point.",
+  "steps": [
+   "70°, 145° and w go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 70° + 145° = 215°.",
+   "Take 215° from 360°.",
+   "So 360° − 215° = 145°. w = 145°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "70° + 145° = 215°.",
+   "360° − 215° = 145°."
+  ],
+  "answer": "w = 145°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[145, "w", "w"], [70, "70°", "b"], [145, "145°", "g"]]}, {"k": "eq", "rows": ["70° + 145° = 215°"], "size": 36}], [{"k": "angle", "from": 90, "parts": [[145, "w", "y"], [70, "70°", "b"], [145, "145°", "g"]]}, {"k": "eq", "rows": ["360° − 215° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[145, "145°", "y"], [70, "70°", "b"], [145, "145°", "g"]]}, {"k": "eq", "rows": ["360° − 215° = 145°      w = 145°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[145, "w", "w"], [70, "70°", "b"], [145, "145°", "g"]]}, {"k": "eq", "rows": ["70° + 145° = ?"], "size": 36}], [{"k": "angle", "from": 90, "parts": [[145, "w", "y"], [70, "70°", "b"], [145, "145°", "g"]]}, {"k": "eq", "rows": ["70° + 145° = 215°", "360° − 215° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[145, "w", "y"], [70, "70°", "b"], [145, "145°", "g"]]}, {"k": "eq", "rows": ["w = ?"], "size": 36}]]
+ },
+ "youdo-4": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "30° and the missing angle make the whole angle.",
+   "The whole angle is 70°.",
+   "Take 30° from 70°.",
+   "So 70° − 30° = 40°. The missing angle is 40°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 70°.",
+  "say": [
+   "The whole angle is 70°.",
+   "70° − 30° = 40°."
+  ],
+  "answer": "The missing angle is 40°."
+ },
+ "youdo-6": {
+  "goal": "We find: angle y around the point.",
+  "steps": [
+   "48°, 65°, 190° and y go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 48° + 65° + 190° = 303°.",
+   "Take 303° from 360°.",
+   "So 360° − 303° = 57°. y = 57°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "48° + 65° + 190° = 303°.",
+   "360° − 303° = 57°."
+  ],
+  "answer": "y = 57°.",
+  "keep": [0, [{"k": "angle", "from": 90, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 90, "parts": [[48, "48°", "b"], [57, "y", "w"], [65, "65°", "g"], [190, "190°", "p"]]}, {"k": "eq", "rows": ["48° + 65° + 190° = 303°"], "size": 36}], [{"k": "angle", "from": 90, "parts": [[48, "48°", "b"], [57, "y", "y"], [65, "65°", "g"], [190, "190°", "p"]]}, {"k": "eq", "rows": ["360° − 303° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[48, "48°", "b"], [57, "57°", "y"], [65, "65°", "g"], [190, "190°", "p"]]}, {"k": "eq", "rows": ["360° − 303° = 57°      y = 57°"], "size": 30}]],
+  "seePics": [-1, [{"k": "angle", "from": 90, "parts": [[48, "48°", "b"], [57, "y", "w"], [65, "65°", "g"], [190, "190°", "p"]]}, {"k": "eq", "rows": ["48° + 65° + 190° = ?"], "size": 36}], [{"k": "angle", "from": 90, "parts": [[48, "48°", "b"], [57, "y", "y"], [65, "65°", "g"], [190, "190°", "p"]]}, {"k": "eq", "rows": ["48° + 65° + 190° = 303°", "360° − 303° = ?"], "size": 34}], [{"k": "angle", "from": 90, "parts": [[48, "48°", "b"], [57, "y", "y"], [65, "65°", "g"], [190, "190°", "p"]]}, {"k": "eq", "rows": ["y = ?"], "size": 36}]]
+ },
+ "pre-0": {
+  "goal": "We find: how many degrees in a full turn.",
+  "steps": [
+   "A full turn goes all the way around: 4 right angles.",
+   "Each right angle is 90°.",
+   "Add: 90° + 90° + 90° + 90°.",
+   "So 90° + 90° + 90° + 90° = 360°. A full turn is 360°."
+  ],
+  "why": "4 right angles fill the whole way around.",
+  "say": [
+   "A full turn is 4 right angles.",
+   "90, 180, 270, 360.",
+   "A full turn is 360°."
+  ],
+  "answer": "A full turn is 360°."
+ },
+ "pre-2": {
+  "goal": "We find: 360 − 130 = .",
+  "steps": [
+   "Write 360 and 130 in columns, ones under ones.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 6 − 3 = 3.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 360 − 130 = 230."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "360 − 130 = 230."
+  ],
+  "answer": "360 − 130 = 230."
+ },
+ "warm-3": {
+  "goal": "We find: 502 − 148 = .",
+  "steps": [
+   "Write 502 over 148, ones under ones.",
+   "Ones: 2 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 12 ones. 12 − 8 = 4.",
+   "Tens: 9 − 4 = 5. Hundreds: 4 − 1 = 3.",
+   "So 502 − 148 = 354."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "502 − 148 = 354."
+  ],
+  "answer": "502 − 148 = 354."
+ },
+ "youdo-5": {
+  "goal": "We find: the sets of angles that go around a point.",
+  "steps": [
+   "Angles around a point make 360°.",
+   "90 + 90 + 180 = 360. Yes.",
+   "100 + 100 + 100 = 300. No.",
+   "200 + 160 = 360. Yes.",
+   "120 + 120 + 120 = 360. Yes.",
+   "So circle 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120°."
+  ],
+  "why": "A full turn is 360°. The angles must fill it with no gap.",
+  "say": [
+   "A full turn is 360°.",
+   "Add each set.",
+   "Look for 360."
+  ],
+  "answer": "The sets 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° go around a point.",
+  "pic": {
+   "fp": "11m8xra",
+   "make": [
+    ["Draw a dot. Go all the way round it once. That is a full turn: 360°.", {"k": "angle", "turn": 360, "parts": [[360, "360°"]]}],
+    ["Use a protractor. Cut paper angles for the first 2 sets. Put each set round a dot. Is there a gap?", {"k": "angle", "turn": 360, "angles": [{"parts": [[90, "90°"], [90, "90°"], [180, "180°"]], "t": "first set"}, {"parts": [[100, "100°"], [100, "100°"], [100, "100°"]], "t": "second set"}]}],
+    ["Cut and place the next 2 sets. Is there a gap?", {"k": "angle", "turn": 360, "angles": [{"parts": [[200, "200°"], [160, "160°"]], "t": "third set"}, {"parts": [[120, "120°"], [120, "120°"], [120, "120°"]], "t": "last set"}]}]
+   ],
+   "see": [
+    ["90°, 90°, 180°. Put the angles end to end. Does the bar end at 360°?", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "n"]]}, {"lab": "set", "parts": [[90, "90°", "o"], [90, "90°", "g"], [180, "180°", "p"]]}]}],
+    ["100°, 100°, 100°. Is there a gap at the end?", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "n"]]}, {"lab": "set", "parts": [[100, "100°", "o"], [100, "100°", "g"], [100, "100°", "p"]]}]}],
+    ["200°, 160°. Does the bar end at 360°?", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "n"]]}, {"lab": "set", "parts": [[200, "200°", "o"], [160, "160°", "g"]]}]}],
+    ["120°, 120°, 120°. Does the bar end at 360°?", {"k": "bar", "rows": [{"lab": "full turn", "parts": [[360, "360°", "n"]]}, {"lab": "set", "parts": [[120, "120°", "o"], [120, "120°", "g"], [120, "120°", "p"]]}]}],
+    ["So circle every set that makes exactly 360°.", {"k": "cards", "w": 2, "items": ["90°, 90°, 180°", "100°, 100°, 100°", "200°, 160°", "120°, 120°, 120°"]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is it true that x is 50°?",
+  "steps": [
+   "The angles go all the way round a point. The sum is 360°.",
+   "Jassim used 180: 180 − 130 = 50. That is for a straight line.",
+   "Take 130 away from 360.",
+   "So 360 − 130 = 230. x is 230°, not 50°. Circle False."
+  ],
+  "why": "Angles around a point make a full turn, 360°.",
+  "say": [
+   "A full turn is 360 degrees.",
+   "Take away 130 degrees.",
+   "x is 230 degrees."
+  ],
+  "answer": "False. Jassim used 180°. 360° − 130° = 230°, so x is 230°.",
+  "pic": {
+   "fp": "bsa26z",
+   "make": [
+    ["Cut out a paper circle. All the way round the center is a full turn, 360°.", {"k": "angle", "parts": [[360, "360°", "y"]], "turn": 360}],
+    ["Mark the 130° angle. The rest of the circle is x.", {"k": "angle", "parts": [[130, "130°", "o"], [230, "x", "w"]], "from": -40, "turn": 360}],
+    ["Jassim says 50°. Put a 50° paper angle in x. Does it fill x?", {"k": "angle", "parts": [[130, "130°", "o"], [180, "?", "w"], [50, "50°", "g"]], "from": -40, "turn": 360}]
+   ],
+   "see": [
+    ["Look at the picture. 130° and x go all the way round the point. This is a full turn.", {"k": "own", "marks": []}],
+    ["Draw a bar for the full turn, 360. The parts are 130 and x.", [{"k": "own", "h": 165, "marks": [["ring", 203, 111, 134, 52], ["ring", 62, 212, 48, 44]], "crop": [30, 50, 310, 240]}, {"k": "bar", "rows": [{"top": "360", "parts": [[130, "130", "o"], [230, "x", "w"]]}]}]],
+    ["Jassim's 50 comes from 180 − 130. But 180° is only a straight line, half a turn.", [{"k": "own", "h": 165, "marks": [["ring", 203, 111, 134, 52]], "crop": [30, 50, 310, 240]}, {"k": "bar", "rows": [{"lab": "Full turn", "top": "360", "parts": [[130, "130", "o"], [230, "x", "w"]]}, {"lab": "Jassim", "parts": [[130, "130", "o"], [50, "50", "g"]], "under": [[0, 1, "180"]]}]}]],
+    ["So decide: is x 50°? Circle True or False. Then work out 360 − 130.", [{"k": "own", "h": 165, "marks": [["ring", 62, 212, 48, 44]], "crop": [30, 50, 310, 240]}, {"k": "bar", "rows": [{"top": "360", "parts": [[130, "130", "o"], [230, "?", "w"]]}]}]]
+   ]
+  },
+  "fill": ["230"]
+ },
+ "youdo-2": {
+  "goal": "We find: angle c.",
+  "steps": [
+   "A full turn is 360°.",
+   "Add the known angles: 90 + 90 + 90 = 270.",
+   "Take 270 away from 360.",
+   "So c = 360 − 270 = 90°."
+  ],
+  "why": "Angles around a point make 360°.",
+  "say": [
+   "A full turn is 360 degrees.",
+   "3 angles make 270 degrees.",
+   "c is 90 degrees."
+  ],
+  "answer": "c = 90°.",
+  "pic": {
+   "fp": "ywrfw",
+   "make": [
+    ["Cut out a paper circle. All the way round the center is a full turn, 360°.", {"k": "angle", "parts": [[360, "360°", "y"]], "turn": 360}],
+    ["Put a 90° paper corner at the center. Put a second one next to it.", {"k": "angle", "parts": [[90, "90°", "y"], [90, "90°", "y"], [180, "", "w"]], "turn": 360, "from": -90}],
+    ["Put in a third corner. Look at the part that is left. This is angle c.", {"k": "angle", "parts": [[90, "90°", "y"], [90, "90°", "y"], [90, "90°", "y"], [89.9, "c", "w"]], "turn": 360, "from": 180}]
+   ],
+   "see": [
+    ["Look at the picture. 3 angles are 90°. Angle c is the last part of the full turn.", {"k": "own", "marks": [["fill", 124, 124, 51.5, 51.5, "w"], ["ring", 82, 92, 48, 48]]}],
+    ["Draw a bar for the full turn, 360. Put in 90, 90, 90 and c.", [{"k": "own", "h": 165, "marks": [["fill", 124, 124, 51.5, 51.5, "w"], ["ring", 82, 92, 48, 48]], "crop": [38, 62, 282, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[90, "90", "o"], [90, "90", "b"], [90, "90", "g"], [90, "c", "w"]]}]}]],
+    ["Add the 3 known angles: 90 + 90 + 90 = ?", [{"k": "own", "h": 165, "marks": [["fill", 124, 124, 51.5, 51.5, "w"], ["ring", 199, 83, 104, 50], ["ring", 199, 228, 104, 50], ["ring", 55, 228, 104, 50]], "crop": [38, 62, 282, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[90, "90", "o"], [90, "90", "b"], [90, "90", "g"], [90, "c", "w"]], "under": [[0, 2, "?"]]}]}]],
+    ["90 + 90 + 90 = 270. The 3 known angles make 270.", [{"k": "own", "h": 165, "marks": [["fill", 124, 124, 51.5, 51.5, "w"], ["ring", 199, 83, 104, 50], ["ring", 199, 228, 104, 50], ["ring", 55, 228, 104, 50]], "crop": [38, 62, 282, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[90, "90", "o"], [90, "90", "b"], [90, "90", "g"], [90, "c", "w"]], "under": [[0, 2, "270"]]}]}]],
+    ["So take 270 away from 360. Write angle c.", [{"k": "own", "h": 165, "marks": [["fill", 124, 124, 51.5, 51.5, "w"], ["ring", 82, 92, 48, 48]], "crop": [38, 62, 282, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[270, "270", "o"], [90, "?", "w"]]}]}]]
+   ]
+  },
+  "fill": ["90"]
+ },
+ "youdo-7": {
+  "goal": "We find: angle c.",
+  "steps": [
+   "All the angles make a full turn, 360°.",
+   "Take away the known angle: 360 − 220 = 140.",
+   "The 2 equal angles share 140.",
+   "So c = 140 ÷ 2 = 70°."
+  ],
+  "why": "Find the rest of the full turn. Then share it equally.",
+  "say": [
+   "The rest is 140 degrees.",
+   "2 equal angles share it.",
+   "Each angle c is 70 degrees."
+  ],
+  "answer": "360° − 220° = 140° and 140° ÷ 2 = 70°. c = 70°.",
+  "pic": {
+   "fp": "1ar6sh0",
+   "make": [
+    ["Cut out a paper circle. Mark 220°. The rest of the circle is white.", {"k": "angle", "parts": [[140, "rest", "w"], [220, "220°", "o"]], "turn": 360, "from": 90}],
+    ["Cut out the white part. Its angle is 360° − 220°.", {"k": "angle", "parts": [[140, "rest", "w"]], "from": 90}],
+    ["Fold the white part in half. The 2 angles are equal. Each one is c.", {"k": "angle", "parts": [[70, "c", "g"], [70, "c", "p"]], "from": 90}]
+   ],
+   "see": [
+    ["Look at the picture. 220°, c and c go all the way round the point.", {"k": "own", "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]]}],
+    ["Draw a bar for the full turn, 360. The parts are 220 and the rest.", [{"k": "own", "h": 165, "marks": [["ring", 205, 189, 138, 52]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [140, "rest", "w"]]}]}]],
+    ["The 2 angles c share the rest. They are equal. Cut the rest into 2 equal parts.", [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "c", "g"], [70, "c", "p"]], "under": [[1, 2, "rest"]]}]}]],
+    ["So take 220 away from 360 to find the rest. Then divide the rest by 2. Write c.", [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "c", "g"], [70, "c", "p"]], "under": [[1, 2, "?"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 165, "marks": [["ring", 205, 189, 138, 52]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [140, "rest", "w"]]}]}],
+    [{"k": "own", "h": 165, "marks": [["ring", 205, 189, 138, 52]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [140, "rest", "w"]]}]}],
+    [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "c", "g"], [70, "c", "p"]], "under": [[1, 2, "140"]]}]}],
+    [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "70°", "g"], [70, "70°", "p"]], "under": [[1, 2, "140"]]}]}, {"k": "gk", "p": [["eq", "c = 140 ÷ 2 = {b:70°}", 34]]}]
+   ]
+  }
+ }
+}

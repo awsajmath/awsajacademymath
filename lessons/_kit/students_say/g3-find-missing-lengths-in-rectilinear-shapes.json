@@ -1,10 +1,10 @@
 {
  "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
  "scripts": {
-  "227886dfff": "6 × 4 is / *double* 3 × 4. / 3 × 4 = 12. | 12 + 12 = [24]. / So 6 × 4 = [24].",
-  "c8fe4b4cd6": "The short hand / shows the *hour*. / The long hand shows minutes. | 45 and 2 more / is [47] minutes. / It is [3:47].",
+  "227886dfff": "6 × 4 is / *double* 3 × 4. / 3 × 4 = [12]. | [12] + [12] = [24]. / So 6 × 4 = [24].",
+  "c8fe4b4cd6": "The short hand / shows the *hour*. / The long hand shows minutes. | [45] and 2 more / is [47] minutes. / It is [3:47].",
   "244def64ce": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 12 − 7 = [5]. / So 532 − 127 = [405].",
-  "61014eecfd": "*Half* is 1 of / 2 equal parts. | 10 + 10 = 20. / Half of 20 is [10].",
+  "61014eecfd": "*Half* is 1 of / 2 equal parts. | [10] + [10] = 20. / Half of 20 is [10].",
   "c150d46830": "*Subtract* finds the missing part. / I count on from 6. | 11 − 6 = [5].",
   "fff74ed3ea": "The whole is 9. / One *part* is 3. | 9 − 3 = [6]. / The other part is [6].",
   "2be1c64eed": "*Opposite sides* / of a rectangle / are equal. | The bottom is [8] cm.",
@@ -25,7 +25,7 @@
   "1853610161": "The 2 vertical *parts* / make the whole side. | 4 + 3 = [7]. / The side is [7] cm.",
   "eaafc0ca67": "The left side is the *whole*. / The drop is a *part*. | 11 − 4 = [7]. / The side is [7] cm.",
   "d5cb44d12d": "The bottom is the *whole*. / The top is a *part*. / A part: I subtract. | 14 − 6 = [8]. / I circle [b].",
-  "da7232f988": "A *part* is not longer / than the whole. / So I subtract. | 13 − 9 = [4], not 22. / The side is [4] cm.",
+  "827227b087": "A *part* is not longer / than the whole. / So I subtract. | 13 − 9 = [4], not 22. / The side is [4] cm.",
   "9f960fa9c6": "*Subtract* finds the missing part. / I count on from 6. | 11 − 6 = [5]."
  }
 }

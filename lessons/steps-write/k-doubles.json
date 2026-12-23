@@ -1,0 +1,434 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 4 + 1 = ?",
+  "steps": [
+   "Count the red: 4.",
+   "Keep counting the yellow: 5.",
+   "So 4 + 1 = 5."
+  ],
+  "why": "4 red and 1 yellow make 5.",
+  "say": [
+   "4 red and 1 yellow.",
+   "I count them all.",
+   "4 + 1 = 5."
+  ],
+  "answer": "4 + 1 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 5 dots."
+  ],
+  "answer": "There are 5 dots."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is smaller, 9 or 6.",
+  "steps": [
+   "Line up 9 dots and 6 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "Which row runs out first? Look at its number.",
+   "So 6 is the smaller number. Circle 6."
+  ],
+  "why": "The row that runs out first has fewer dots, so 6 is less.",
+  "say": [
+   "Match each dot.",
+   "6 runs out first.",
+   "6 is smaller than 9."
+  ],
+  "answer": "6 is smaller than 9. Circle 6.",
+  "keep": [-1, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "6"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "6"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [812, -100], [796, -93], [789, -77], [789, -41], [796, -25], [812, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "6"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [812, -100], [796, -93], [789, -77], [789, -41], [796, -25], [812, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "6"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [812, -100], [796, -93], [789, -77], [789, -41], [796, -25], [812, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[106, -212], [122, -219], [129, -236], [129, -291], [122, -307], [106, -314], [23, -314], [6, -307], [-1, -291], [-1, -236], [6, -219], [23, -212]], "c": "y"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "6"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"]]}]
+ },
+ "exit-0": {
+  "goal": "We find: double 3, and 3 + 3.",
+  "steps": [
+   "Double 3 means 3 and 3 more.",
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "Count the top row: 1, 2, 3. Count on along the bottom row.",
+   "So double 3 is 6, and 3 + 3 = 6."
+  ],
+  "why": "Double means the same again: 3 and 3 more.",
+  "say": [
+   "3 on top, 3 below.",
+   "I count on from 3.",
+   "3 + 3 = 6."
+  ],
+  "answer": "Double 3 is 6. 3 + 3 = 6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 136, 44], ["ring", 2, 54, 136, 44]], "h": 270}, {"k": "grid", "x": [0, 5], "y": [0, 2], "step": 0.5, "noax": true, "polys": [{"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[0, 0], [0, 2]], "c": "k"}, {"p": [[1, 0], [1, 2]], "c": "k"}, {"p": [[2, 0], [2, 2]], "c": "k"}, {"p": [[3, 0], [3, 2]], "c": "k"}, {"p": [[4, 0], [4, 2]], "c": "k"}, {"p": [[5, 0], [5, 2]], "c": "k"}, {"p": [[0, 0], [5, 0]], "c": "k"}, {"p": [[0, 1], [5, 1]], "c": "k"}, {"p": [[0, 2], [5, 2]], "c": "k"}], "cir": [[0.5, 1.5, 0.34, "r"], [1.5, 1.5, 0.34, "r"], [2.5, 1.5, 0.34, "r"], [0.5, 0.5, 0.34, "b"], [1.5, 0.5, 0.34, "b"], [2.5, 0.5, 0.34, "b"]]}, [{"k": "own", "marks": [["t", 24, 24, "1", "k", 30], ["t", 70, 24, "2", "k", 30], ["t", 116, 24, "3", "k", 30], ["t", 24, 76, "4", "k", 30], ["t", 70, 76, "5", "k", 30], ["t", 116, 76, "?", "k", 30]], "h": 270}], [{"k": "own", "marks": [["t", 24, 24, "1", "k", 30], ["t", 70, 24, "2", "k", 30], ["t", 116, 24, "3", "k", 30], ["t", 24, 76, "4", "k", 30], ["t", 70, 76, "5", "k", 30], ["t", 116, 76, "6", "k", 30]], "h": 230}, {"k": "gk", "p": [["eq", "double 3 is {b:6}", 36], ["eq", "3 + 3 = {b:6}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the number that doubles to make 8.",
+  "steps": [
+   "Draw a box with 2 equal parts.",
+   "Draw the 8 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
+   "So double 4 is 8. The number is 4."
+  ],
+  "why": "Double means 2 equal parts, and 1 part of 8 is the number. Check: double 4 is 4 + 4 = 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "Double 4 is 8."
+  ],
+  "answer": "4. Double 4 is 8.",
+  "keep": [0, {"k": "gk", "p": [["grp", 2, 4, {"k": "box", "c": ["r", "b"]}]]}, 2, {"k": "gk", "p": [["grp", 2, 4, {"k": "box", "c": ["r", "b"], "lab": "4"}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the number that doubles to make 4.",
+  "steps": [
+   "Draw a box with 2 equal parts.",
+   "Draw the 4 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
+   "So double 2 is 4. The number is 2."
+  ],
+  "why": "Double means 2 equal parts, and 1 part of 4 is the number. Check: double 2 is 2 + 2 = 4.",
+  "say": [
+   "Share 4 into 2 parts.",
+   "2 in each part.",
+   "Double 2 is 4."
+  ],
+  "answer": "2. Double 2 is 4."
+ },
+ "youdo-4": {
+  "goal": "We find: the number that doubles to make 10.",
+  "steps": [
+   "Draw a box with 2 equal parts.",
+   "Draw the 10 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
+   "So double 5 is 10. The number is 5."
+  ],
+  "why": "Double means 2 equal parts, and 1 part of 10 is the number. Check: double 5 is 5 + 5 = 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "Double 5 is 10."
+  ],
+  "answer": "5. Double 5 is 10."
+ },
+ "ido-0": {
+  "goal": "We find: double 5, and 5 + 5.",
+  "steps": [
+   "Double 5 means 5 and 5 more.",
+   "Draw a ten frame. Draw 5 dots on top and 5 below.",
+   "Count the top row: 5. Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So double 5 is 10, and 5 + 5 = 10."
+  ],
+  "why": "Double means the same again: 5 and 5 more.",
+  "say": [
+   "5 on top, 5 below.",
+   "I count on from 5.",
+   "5 + 5 = 10."
+  ],
+  "answer": "Double 5 is 10. 5 + 5 = 10."
+ },
+ "ido-1": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 means 4 and 4 more.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
+   "So double 4 is 8."
+  ],
+  "why": "Double means the same again: 4 and 4 more.",
+  "say": [
+   "4 on top, 4 below.",
+   "I count on from 4.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ },
+ "wedo-0": {
+  "goal": "We find: double 2.",
+  "steps": [
+   "Double 2 means 2 and 2 more.",
+   "Draw a ten frame. Draw 2 dots on top and 2 below.",
+   "Count the top row: 2. Then count on along the bottom row.",
+   "So double 2 is 4."
+  ],
+  "why": "Double means the same again: 2 and 2 more.",
+  "say": [
+   "2 on top, 2 below.",
+   "I count on from 2.",
+   "Double 2 is 4."
+  ],
+  "answer": "Double 2 is 4.",
+  "keep": [{"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2} = [4]", 44]]}]
+ },
+ "wedo-3": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 means 3 and 3 more.",
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "Count the top row: 3. Then count on along the bottom row.",
+   "So double 3 is 6."
+  ],
+  "why": "Double means the same again: 3 and 3 more.",
+  "say": [
+   "3 on top, 3 below.",
+   "I count on from 3.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6.",
+  "keep": [{"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}]
+ },
+ "youdo-0": {
+  "goal": "We find: double 1.",
+  "steps": [
+   "Double 1 means 1 and 1 more.",
+   "Draw a ten frame. Draw 1 dot on top and 1 below.",
+   "Count the top row: 1. Count on along the bottom row: 2.",
+   "So double 1 is 2."
+  ],
+  "why": "Double means the same again: 1 and 1 more.",
+  "say": [
+   "1 on top, 1 below.",
+   "I count on from 1.",
+   "Double 1 is 2."
+  ],
+  "answer": "Double 1 is 2."
+ },
+ "youdo-3": {
+  "goal": "We find: double 0.",
+  "steps": [
+   "Double 0 means 0 and 0 more.",
+   "Draw a ten frame. Leave it empty: 0 dots on top and 0 below.",
+   "Look at the frame. There are no dots to count.",
+   "So double 0 is 0."
+  ],
+  "why": "Double means the same again. 0 and 0 more is still nothing.",
+  "say": [
+   "0 and 0 more.",
+   "The frame is empty.",
+   "Double 0 is 0."
+  ],
+  "answer": "Double 0 is 0.",
+  "keep": [{"k": "gk", "p": [["eq", "{r:0} + {b:0}", 60]]}, 1, 1, {"k": "gk", "p": [["tf", 0, 0], ["eq", "{r:0} + {b:0} = [0]", 44]]}]
+ },
+ "warm-0": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "Touch each cube once.",
+   "Count: 1, 2, 3, 4, 5 ...",
+   "The last number we say tells how many.",
+   "So there are 6 cubes. Write 6."
+  ],
+  "why": "Count each cube once. The last number tells how many.",
+  "say": [
+   "Touch and count.",
+   "There are 6 cubes."
+  ],
+  "answer": "There are 6 cubes.",
+  "pic": {
+   "fp": "j28zmn",
+   "see": [
+    ["Look at the cubes. Point to the first cube.", {"k": "own", "crop": [-2, -2, 252, 52], "marks": [["ring", 5, 5, 38, 38]]}],
+    ["Touch each cube once. Count.", {"k": "own", "crop": [-2, -2, 252, 82], "marks": [["t", 24, 60, "1", "b", 30], ["t", 64, 60, "2", "b", 30], ["t", 104, 60, "3", "b", 30], ["t", 144, 60, "4", "b", 30], ["t", 184, 60, "5", "b", 30], ["t", 224, 60, "?", "b", 30]]}],
+    ["So write the last number you say.", {"k": "own", "crop": [-2, -2, 252, 52]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the number after 79.",
+  "steps": [
+   "Say 77, 78, 79.",
+   "79 is 7 tens and 9 ones.",
+   "1 more one makes a new ten: 8 tens.",
+   "So the next number is 80."
+  ],
+  "why": "9 ones and 1 more one make a new ten.",
+  "say": [
+   "77, 78, 79 ...",
+   "1 more makes a new ten.",
+   "The next number is 80."
+  ],
+  "answer": "The number after 79 is 80.",
+  "pic": {
+   "fp": "wknfdl",
+   "see": [
+    ["Point to 77, 78, 79. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
+    ["Find 79 on the hundred square. A new ten comes next.", [{"k": "own", "h": 130, "marks": [["ring", 129, 5, 60, 56]]}, {"k": "gk", "p": [["hs", 61, 80, {"m": {"77": "y", "78": "y", "79": "y", "80": "?"}}]]}]],
+    ["So write the number after 79.", {"k": "own", "marks": [["path", "M190,4 h62 v58 h-62 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 4, 4, 186, 58]]},
+    [{"k": "own", "h": 130, "marks": [["ring", 129, 5, 60, 56]]}, {"k": "gk", "p": [["hs", 61, 80, {"m": {"77": "y", "78": "y", "79": "y", "80": "?"}}]]}],
+    [{"k": "own", "h": 130, "marks": [["ring", 129, 5, 60, 56]]}, {"k": "gk", "p": [["hs", 61, 80, {"m": {"77": "y", "78": "y", "79": "y", "80": "?"}}]]}],
+    [{"k": "own", "marks": [["path", "M190,4 h62 v58 h-62 Z", "b"], ["t", 221, 33, "80", "b", 48]], "h": 130}, {"k": "gk", "p": [["hs", 61, 80, {"m": {"77": "y", "78": "y", "79": "y", "80": "b"}}]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many fingers.",
+  "steps": [
+   "The first hand is full: 5.",
+   "The other hand has 2 fingers up.",
+   "Start at 5. Count on 2.",
+   "So there are 7 fingers. Write 7."
+  ],
+  "why": "A full hand is 5. We can start at 5 and count on.",
+  "say": [
+   "A full hand is 5.",
+   "Count on 2 more.",
+   "There are 7 fingers."
+  ],
+  "answer": "There are 7 fingers.",
+  "pic": {
+   "fp": "9jeyx3",
+   "see": [
+    ["Look at the first hand. All fingers are up. Say 5.", {"k": "own", "crop": [4, -22, 148, 112], "marks": [["path", "M8,6 h65 v84 h-65 Z", "b"], ["t", 38, -9, "5", "b", 40]]}],
+    ["Start at 5. Count on the fingers that are up.", {"k": "own", "crop": [4, -22, 148, 112], "marks": [["t", 38, -9, "5", "b", 40], ["t", 126, -2, "6", "g", 34], ["t", 140, -2, "?", "g", 34]]}],
+    ["So write how many fingers.", {"k": "own", "crop": [4, -22, 148, 112]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is it a double?",
+  "steps": [
+   "Count the left side: 3.",
+   "Count the right side: 4.",
+   "3 and 4 are not the same.",
+   "So it is not a double. Circle no."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "3 and 4.",
+   "They are not the same.",
+   "It is not a double."
+  ],
+  "answer": "No. 3 and 4 are not the same.",
+  "pic": {
+   "fp": "15hzjwc",
+   "make": [
+    ["Take 3 red counters for the left dots.", [{"k": "own", "h": 170, "marks": [["path", "M8,8 h132 v130 h-132 Z", "r"]]}, {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}]]}]],
+    ["Take 4 blue counters for the right dots.", [{"k": "own", "h": 170, "marks": [["path", "M144,8 h132 v130 h-132 Z", "b"]]}, {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[4, "b"]], {"per": 11}]]]}]],
+    ["Match them. Does every counter have a partner?", {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[4, "b"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["A double has 2 sides that are the same. Look at the 2 sides.", {"k": "own", "crop": [-4, -2, 292, 152]}],
+    ["Count the dots on the left.", {"k": "own", "crop": [-4, -2, 292, 152], "marks": [["t", 27, 27, "1", "w", 26], ["t", 73, 73, "2", "w", 26], ["t", 119, 119, "3", "w", 26]]}],
+    ["Count the dots on the right.", {"k": "own", "crop": [-4, -2, 292, 152], "marks": [["t", 27, 27, "1", "w", 26], ["t", 73, 73, "2", "w", 26], ["t", 119, 119, "3", "w", 26], ["t", 165, 27, "1", "w", 26], ["t", 257, 27, "2", "w", 26], ["t", 165, 119, "3", "w", 26], ["t", 257, 119, "4", "w", 26]]}],
+    ["Look at the 2 numbers. Are they the same?", [{"k": "own", "h": 230, "crop": [-4, -2, 292, 152]}, {"k": "cards", "items": ["3", "4"]}]],
+    ["So circle yes or no.", [{"k": "own", "h": 230, "crop": [-4, -2, 292, 152]}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is double 4 the same as 44?",
+  "steps": [
+   "Count the top row: 4.",
+   "Count the bottom row: 4.",
+   "Double 4 is 4 + 4. Start at 4. Count on 4.",
+   "So double 4 is 8, not 44. Circle False."
+  ],
+  "why": "Double means add the same number again. It does not mean write the digit two times.",
+  "say": [
+   "Double 4 is 4 and 4.",
+   "4 add 4 is 8.",
+   "Double 4 is 8."
+  ],
+  "answer": "False. Double 4 is 8.",
+  "pic": {
+   "fp": "6t16lh",
+   "make": [
+    ["Put 4 red counters on top.", {"k": "own", "crop": [-2, -2, 262, 112], "marks": [["fill", 9, 59, 40, 40, "w"], ["fill", 59, 59, 40, 40, "w"], ["fill", 109, 59, 40, 40, "w"], ["fill", 159, 59, 40, 40, "w"]]}],
+    ["Double it. Put 4 yellow counters below.", {"k": "own", "crop": [-2, -2, 262, 112]}],
+    ["Touch each counter once. Count them all.", {"k": "own", "crop": [-2, -2, 262, 112], "marks": [["t", 29, 29, "1", "w", 28], ["t", 79, 29, "2", "w", 28], ["t", 129, 29, "3", "w", 28], ["t", 179, 29, "4", "w", 28], ["t", 29, 79, "?", "b", 28]]}]
+   ],
+   "see": [
+    ["Read what Badr says. Look at the red and yellow rows.", {"k": "own", "crop": [-2, -2, 262, 112]}],
+    ["Double 4 means 4 and 4 more. Say 4 for the red row.", {"k": "own", "crop": [-2, -2, 262, 112], "marks": [["path", "M5,5 h198 v48 h-198 Z", "b"], ["t", 229, 29, "4", "b", 40]]}],
+    ["Count on the yellow row.", {"k": "own", "crop": [-2, -2, 262, 112], "marks": [["t", 229, 29, "4", "b", 40], ["t", 29, 79, "5", "k", 28], ["t", 79, 79, "6", "k", 28], ["t", 129, 79, "7", "k", 28], ["t", 179, 79, "?", "k", 28]]}],
+    ["This is 44. Is it the same as 4 and 4?", [{"k": "own", "h": 150, "crop": [-2, -2, 262, 112]}, {"k": "gk", "p": [["b10", 0, 4, 4, {"lab": "44"}]]}]],
+    ["So circle True or False.", [{"k": "own", "h": 200, "crop": [-2, -2, 262, 112]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the domino that is a double.",
+  "steps": [
+   "First domino: 2 and 3. Not the same.",
+   "Middle domino: 4 and 4. The same.",
+   "Last domino: 1 and 5. Not the same.",
+   "So the middle domino is the double. Circle 4 and 4."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "Count both sides.",
+   "4 and 4 are the same.",
+   "4 and 4 is a double."
+  ],
+  "answer": "The middle domino is the double: 4 and 4.",
+  "pic": {
+   "fp": "bxsf6s",
+   "make": [
+    ["Take counters for the first domino. Match them.", [{"k": "own", "h": 150, "marks": [["path", "M2,2 h208 v106 h-208 Z", "g"]]}, {"k": "gk", "p": [["col", ["cu", [[2, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]]]}]],
+    ["Do the same for the middle domino.", [{"k": "own", "h": 150, "marks": [["path", "M244,2 h208 v106 h-208 Z", "g"]]}, {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "b"]], {"per": 11}]]]}]],
+    ["Do the last domino. Does each counter have a partner?", [{"k": "own", "h": 150, "marks": [["path", "M486,2 h208 v106 h-208 Z", "g"]]}, {"k": "gk", "p": [["col", ["cu", [[1, "r"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]]]}]]
+   ],
+   "see": [
+    ["Look at the 3 dominoes. A double has 2 sides the same.", {"k": "own", "crop": [-2, -2, 700, 114]}],
+    ["Count each side of the first domino. Same or not?", {"k": "own", "crop": [-2, -4, 700, 170], "marks": [["path", "M2,2 h208 v106 h-208 Z", "g"], ["t", 55, 136, "2", "r", 34], ["t", 157, 136, "3", "b", 34]]}],
+    ["Count each side of the middle domino.", {"k": "own", "crop": [-2, -4, 700, 170], "marks": [["path", "M244,2 h208 v106 h-208 Z", "g"], ["t", 55, 136, "2", "r", 34], ["t", 157, 136, "3", "b", 34], ["t", 297, 136, "4", "r", 34], ["t", 399, 136, "?", "b", 34]]}],
+    ["Count each side of the last domino.", {"k": "own", "crop": [-2, -4, 700, 170], "marks": [["path", "M486,2 h208 v106 h-208 Z", "g"], ["t", 55, 136, "2", "r", 34], ["t", 157, 136, "3", "b", 34], ["t", 297, 136, "4", "r", 34], ["t", 399, 136, "?", "b", 34], ["t", 539, 136, "1", "r", 34], ["t", 641, 136, "5", "b", 34]]}],
+    ["So circle the domino with 2 sides the same.", {"k": "own", "crop": [-2, -2, 700, 114]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: did Mo double the cookies?",
+  "steps": [
+   "Mo has 1 cookie first.",
+   "Double 1 is 1 + 1 = 2.",
+   "Mo has 3 cookies now, not 2.",
+   "So Mo did not double it. Circle False."
+  ],
+  "why": "Double means add the same number again. Mo added 2, not 1.",
+  "say": [
+   "Double 1 is 2.",
+   "Mo has 3 cookies.",
+   "3 is not double 1."
+  ],
+  "answer": "False. Double 1 is 2, not 3.",
+  "pic": {
+   "fp": "19ynawy",
+   "make": [
+    ["Put 1 counter for Mo's first cookie.", {"k": "gk", "p": [["cu", [[1, "r"]], {"per": 11}]]}],
+    ["Double it. Put the same number again.", {"k": "gk", "p": [["cu", [[1, "r"], [1, "b"]], {"per": 11}]]}],
+    ["Put 3 counters below for Mo's cookies now. Match the rows.", {"k": "gk", "p": [["col", ["cu", [[1, "r"], [1, "b"]], {"per": 11}], ["cu", [[3, "y"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the cookies.", {"k": "own", "crop": [-2, -4, 322, 96], "marks": [["t", 31, 72, "first", "k", 26], ["t", 222, 72, "now", "k", 26]]}],
+    ["Mo has 1 cookie first. Point to it.", {"k": "own", "crop": [-2, -4, 322, 96], "marks": [["path", "M6,31 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0", "b"], ["t", 31, 72, "first", "k", 26], ["t", 222, 72, "now", "k", 26]]}],
+    ["Double means the same again. Draw 1 more cookie.", {"k": "own", "crop": [-2, -4, 322, 96], "marks": [["path", "M63,31 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0", "g"], ["t", 31, 72, "first", "k", 26], ["t", 222, 72, "now", "k", 26]]}],
+    ["Now count the cookies Mo has. Is it the same as double 1?", {"k": "own", "crop": [-2, -4, 322, 96], "marks": [["path", "M63,31 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0", "g"], ["t", 163, 31, "1", "w", 30], ["t", 223, 31, "2", "w", 30], ["t", 283, 31, "3", "w", 30], ["t", 31, 72, "first", "k", 26], ["t", 222, 72, "now", "k", 26]]}],
+    ["So circle True or False.", [{"k": "own", "crop": [-2, -4, 322, 96], "marks": [["t", 31, 72, "first", "k", 26], ["t", 222, 72, "now", "k", 26]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ }
+}

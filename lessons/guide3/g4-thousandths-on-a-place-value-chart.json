@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Check which place the 5 is in.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Ebtisam right?",
    "look_for": {
     "right": "No. 0.045",
-    "mistake": "Agrees with Tiny: puts the 5 in the fourth place."
+    "mistake": "Agrees with Ebtisam: puts the 5 in the fourth place."
    }
   },
   {

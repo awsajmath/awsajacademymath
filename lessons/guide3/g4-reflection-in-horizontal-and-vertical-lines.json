@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Think about how a point moves in a vertical line.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Faisal right?",
    "look_for": {
     "right": "True. (2, 6) becomes (8, 6).",
     "mistake": "Circles False: thinks the point moves up or down."

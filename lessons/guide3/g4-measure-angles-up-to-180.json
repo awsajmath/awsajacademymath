@@ -78,17 +78,17 @@
    "say": "The arm is on the left 0.",
    "ask": "What is the angle?",
    "look_for": {
-    "right": "125°",
+    "right": "The 0 on the left is on the arm. The angle is 125°.",
     "mistake": "Writes 55°: reads the wrong scale."
    }
   },
   {
    "n": 10,
    "say": "The angle is wide, so it is obtuse.",
-   "ask": "Is Annie right?",
+   "ask": "Is Amna right?",
    "look_for": {
-    "right": "No. It is obtuse (wide), so it is 150°. Annie read the other scale.",
-    "mistake": "Agrees with Annie: reads the other scale."
+    "right": "No. It is obtuse (wide), so it is 150°. Amna read the other scale.",
+    "mistake": "Agrees with Amna: reads the other scale."
    }
   },
   {
@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Acute angles are less than 90°.",
-   "ask": "What mistake did Max make?",
+   "ask": "What mistake did Majid make?",
    "look_for": {
-    "right": "a) The angle is 35° (acute). Max read the other scale.",
-    "mistake": "Picks c): thinks Max measured the wrong arm."
+    "right": "a) The angle is 35° (acute). Majid read the other scale.",
+    "mistake": "Picks c): thinks Majid measured the wrong arm."
    }
   },
   {

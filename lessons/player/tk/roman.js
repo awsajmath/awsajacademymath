@@ -65,16 +65,20 @@
       const why = subt.length ? `A small letter before a big one means take away: ${subt[0].s[0]} before ${subt[0].s[1]} is ${VAL[subt[0].s[1]]} − ${VAL[subt[0].s[0]]}.` : 'We add the letters: a big letter, then smaller ones.';
       const echo = `${G.map(g => `${fmt(g.v)} is ${B(spaced(g.s))}.`).join(' ')}${G.length > 1 ? ` ${fmt(n)} is ${B(spaced(R))}.` : ''}`;
       let steps;
+      // the letters of a step come in one at a time, then the number under them; the last step comes in together
+      const moves = pl => { const SM = window.AwsajSM; if (!SM) return pl; const L = pl.steps.length;
+        pl.steps.forEach((x, i) => { x.mo = (q, svg) => { const g = i > 0 && i < L - 1 ? i - 1 : -1; if (g < 0) return q.fade(svg.querySelectorAll('[data-ri], [data-gb], [data-gv]')); q.appear(svg.querySelectorAll(`[data-gb="${g}"]`)).appear(svg.querySelectorAll(`[data-rg="${g}"]`), { gap: 450 }).fade(svg.querySelectorAll(`[data-gv="${g}"]`)); return q; }; });
+        return Object.assign(SM.demo(ctx, { kind: 'roman', eq: pl.eq, steps: pl.steps }), { hint: pl.hint, hidden: pl.hidden }); };
       if (s0.mode === 'build') {
         steps = [{ say: G.length > 1 ? `Split ${fmt(n)} by place value: ${G.map(g => fmt(g.v)).join(' and ')}.` : `${fmt(n)} has one part.`, run: S => { S.row = []; S.lit = -1; } }];
         G.forEach((g, i) => steps.push({ say: say1(g), run: S => { S.row = G.slice(0, i + 1).map(x => x.s).join('').split(''); S.lit = i; } }));
         steps.push({ say: `Put them together: ${fmt(n)} is ${SP('a', R)}.` + TK.EQ.end(why, echo), run: S => { S.row = R.split(''); S.lit = -1; S.done = true; S.rev.v = true; } });
-        return { eq: d => `${TK.EQ.g(fmt(n))}<span class="eq-op">=</span>${TK.EQ.a(R, d)}`, steps, hint: 'Tap the tiles to build the number.', hidden: true };
+        return moves({ eq: d => `${TK.EQ.g(fmt(n))}<span class="eq-op">=</span>${TK.EQ.a(R, d)}`, steps, hint: 'Tap the tiles to build the number.', hidden: true });
       }
       steps = [{ say: `Split ${R} into groups, biggest first.`, run: S => { S.upto = -1; S.lit = -1; } }];
       G.forEach((g, i) => steps.push({ say: `${spaced(g.s)} is ${fmt(g.v)}.`, run: S => { S.upto = i; S.lit = i; } }));
       steps.push({ say: `${G.map(g => fmt(g.v)).join(' + ')} = ${SP('a', fmt(n))}.` + TK.EQ.end(why, echo), run: S => { S.upto = G.length - 1; S.lit = -1; S.done = true; S.rev.v = true; } });
-      return { eq: d => `${TK.EQ.g(R)}<span class="eq-op">=</span>${TK.EQ.a(fmt(n), d)}`, steps, hint: 'Tap the value to check.', hidden: true };
+      return moves({ eq: d => `${TK.EQ.g(R)}<span class="eq-op">=</span>${TK.EQ.a(fmt(n), d)}`, steps, hint: 'Tap the value to check.', hidden: true });
     },
     draw(ctx) {
       const s = ctx.s, G = rowGroups(s.row), letters = s.row.length, tw = Math.min(TW, (W - 40) / Math.max(1, letters) - 8);
@@ -86,14 +90,14 @@
       G.forEach((grp, gi) => {
         const gw = grp.s.length * (tw + 8) - 8, on = s.lit === gi, col = grp.bad ? null : gi % 2 ? [C_O, C_OB] : [C_Y, C_YB];
         const showV = !grp.bad && (s.mode === 'build' ? (s.lit >= gi || s.done || s.all) : (s.upto >= gi || s.all));
-        if (col && (gi <= s.lit || s.done || s.all || s.mode === 'read')) g += `<rect x="${x - 8}" y="34" width="${gw + 16}" height="${tw * 1.2 + 16}" rx="16" fill="${col[0]}" stroke="${col[1]}" stroke-width="${on ? 4 : 2.5}"/>`;
+        if (col && (gi <= s.lit || s.done || s.all || s.mode === 'read')) g += `<rect data-gb="${gi}" x="${x - 8}" y="34" width="${gw + 16}" height="${tw * 1.2 + 16}" rx="16" fill="${col[0]}" stroke="${col[1]}" stroke-width="${on ? 4 : 2.5}"/>`;
         grp.s.split('').forEach(c => {
           const fin = s.done || s.all;
-          g += `<g data-ri="${li}"><rect class="w2-hit" x="${x}" y="42" width="${tw}" height="${tw * 1.2}" rx="12" fill="#fff" stroke="${fin ? BLUE : INK}" stroke-width="${fin ? 4 : 3}"/>` +
+          g += `<g data-ri="${li}" data-rg="${gi}"><rect class="w2-hit" x="${x}" y="42" width="${tw}" height="${tw * 1.2}" rx="12" fill="#fff" stroke="${fin ? BLUE : INK}" stroke-width="${fin ? 4 : 3}"/>` +
             `<text x="${x + tw / 2}" y="${42 + tw * 0.86}" text-anchor="middle" font-size="${tw * 0.72}" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="${fin ? BLUE : INK}" pointer-events="none">${c}</text></g>`;
           x += tw + 8; li++;
         });
-        if (showV) g += `<text x="${x - 8 - gw / 2}" y="${42 + tw * 1.2 + 44}" text-anchor="middle" font-size="26" font-weight="800" fill="${INK}">${fmt(grp.v)}</text>`;
+        if (showV) g += `<text data-gv="${gi}" x="${x - 8 - gw / 2}" y="${42 + tw * 1.2 + 44}" text-anchor="middle" font-size="26" font-weight="800" fill="${INK}">${fmt(grp.v)}</text>`;
         x += 18 - 8 + 8;
       });
       const h = hint(s.row);
@@ -110,6 +114,8 @@
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Roman numerals: ${esc(s.row.join(''))}">${g}</svg>`;
       size(ctx, W, H);
     },
+    // taps on the picture reach def.tap through the shared touch frame
+    mount(ctx) { if (window.AwsajW1 && window.AwsajW1.gestures) window.AwsajW1.gestures(ctx, { noRing: () => true }); },
     parts: '[data-bank], [data-ri]',
     partLabel: (ctx, el) => el.dataset.bank ? `Add ${el.dataset.bank}` : 'Take this tile off',
     tap(ctx, el) {

@@ -1,0 +1,442 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 70, 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "50 + 10 + 10 + 5 = 75 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 70, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: the shape cut into fourths (quarters).",
+  "steps": [
+   "Number the parts of each shape.",
+   "Check the parts are all the same size.",
+   "Fourths means 4 equal parts. The second shape has 4.",
+   "So circle the second shape."
+  ],
+  "why": "The second shape has 4 equal parts, and fourths are 4 equal parts of one whole.",
+  "say": [
+   "Fourths means 4 equal parts.",
+   "Count the parts.",
+   "Circle the second shape."
+  ],
+  "answer": "The second shape is cut into fourths (quarters): 4 equal parts."
+ },
+ "warm-0": {
+  "goal": "We find: 2 × 6 = ?",
+  "steps": [
+   "Turn it: 2 × 6 = 6 × 2.",
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 2 × 6 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "2 × 6 = 12."
+ },
+ "ido-0": {
+  "goal": "We find: how many children are on the bus now.",
+  "steps": [
+   "Read the story two times. Circle 28, 15 and 9.",
+   "Step 1: draw a Put together bar. The parts are 28 and 15. The whole is the ? box.",
+   "Add the parts: 28 + 15 = 43.",
+   "Step 2: draw a Take away bar. The whole is 43. 9 go away. The part that is left is the ? box.",
+   "Take away 9 from 43.",
+   "So 43 − 9 = 34. 34 children are on the bus now."
+  ],
+  "why": "Step 1 makes a new whole, and Step 2 takes 9 from it.",
+  "say": [
+   "Step 1: 28 + 15 = 43.",
+   "Step 2: 43 − 9 = 34.",
+   "34 children are on the bus now."
+  ],
+  "answer": "Step 1: add, 28 + 15 = 43. Step 2: subtract, 43 − 9 = 34 children.",
+  "keep": [-1, 2, -1, -1, -1, {"k": "gk", "p": [["t", "Step 1"], ["bar", [["", [[28, "28", "r"], [15, "15", "b"]]]], {"top": "43"}], ["t", "Step 2"], ["bar", [["", [[9, "9", "e"], [34, "34", "g"]]]], {"top": "43"}], ["eq", "43 − 9 = {b:34}", 32]]}]
+ },
+ "youdo-0": {
+  "goal": "We find: how many children are left in the gym.",
+  "steps": [
+   "Read the story two times. Circle 21, 14 and 10.",
+   "Step 1: draw a Put together bar. The parts are 21 and 14. The whole is the ? box.",
+   "Add the parts: 21 + 14 = 35.",
+   "Step 2: draw a Take away bar. The whole is 35. 10 go away. The part that is left is the ? box.",
+   "Take away 10 from 35.",
+   "So 35 − 10 = 25. 25 children are left."
+  ],
+  "why": "The boys and girls make the whole, then we take away the 10 who leave.",
+  "say": [
+   "Step 1: 21 + 14 = 35.",
+   "Step 2: 35 − 10 = 25.",
+   "25 children are left."
+  ],
+  "answer": "21 + 14 = 35. 35 − 10 = 25 children are left.",
+  "keep": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"lab": "Step 1", "parts": [[21, "21", "b"], [14, "14", "g"]], "top": "35"}]}, {"k": "gk", "p": [["eq", "21 + 14 = 35", 30]]}, {"k": "bar", "rows": [{"lab": "Step 2", "parts": [[10, "10", "b"], [25, "25", "g"]], "top": "35"}]}, {"k": "gk", "p": [["eq", "35 − 10 = {b:25} children", 30]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: how many marbles Tariq and Khadija have altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 18 and 9.",
+   "Draw a Compare bar. Tariq’s bar is 18. Khadija’s bar is the same and 9 more. Both bars together are the ? box.",
+   "Step 1: Khadija has 9 more than Tariq: 18 + 9 = 27.",
+   "Step 2: add Tariq’s 18 and 27.",
+   "So 18 + 27 = 45. They have 45 marbles altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 18 + 9 = 27.",
+   "Step 2: 18 + 27 = 45.",
+   "They have 45 marbles altogether."
+  ],
+  "answer": "Both steps add (+, +). 18 + 9 = 27. 18 + 27 = 45 marbles altogether.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[27, "27", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + 9 = 27"]}], [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[27, "27", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + 27 = ?"]}], [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[27, "27", "b"]]]], {"right": "45"}]]}, {"k": "eq", "rows": ["18 + 27 = 45"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Tariq and Khadija have altogether.", "k", 26]}, {"k": "story", "nums": ["18", "9"], "q": "Find how many marbles Tariq and Khadija have altogether."}, {"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[18, "18", "r"], [9, "9", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["18", "9"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[18, "18", "r"], [9, "9", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + 9 = ?"]}], [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[27, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Tariq", [[18, "18", "r"]]], ["Khadija", [[18, "18", "r"], [9, "9", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["18 + 9 = ?", "18 + _ = ?"]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: how many apples are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 45, 18 and 12.",
+   "Draw a Take away bar. The whole is 45. 18 and 12 go away. The part that is left is the ? box.",
+   "Step 1: 18 go away. A part is missing: subtract. 45 − 18 = 27.",
+   "Step 2: 12 go away from 27. A part is missing again.",
+   "So 27 − 12 = 15. Subtract, then subtract. 15 apples are left."
+  ],
+  "why": "Both parts go away from the whole. Check: 15 + 12 + 18 = 45.",
+  "say": [
+   "Step 1: 45 − 18 = 27.",
+   "Step 2: 27 − 12 = 15.",
+   "15 apples are left."
+  ],
+  "answer": "Subtract, subtract. 27. 15.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[18, "18", "r", "x"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45", "under": [[1, 2, "27"]]}]}, {"k": "eq", "rows": ["45 − 18 = 27"]}], [{"k": "bar", "rows": [{"parts": [[18, "18", "r", "x"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45", "under": [[1, 2, "27"]]}]}, {"k": "eq", "rows": ["27 − 12 = ?"]}], [{"k": "bar", "rows": [{"parts": [[18, "18", "r", "x"], [12, "12", "b"], [15, "15", "g"]], "top": "45", "under": [[1, 2, "27"]]}]}, {"k": "eq", "rows": ["27 − 12 = 15"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many apples are left.", "k", 26]}, {"k": "story", "nums": ["45", "18", "12"], "q": "Find how many apples are left."}, {"k": "bar", "rows": [{"parts": [[18, "18", "r"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45"}]}, [{"k": "bar", "rows": [{"parts": [[18, "18", "r"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45"}]}, {"k": "eq", "rows": ["45 _ 18"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "bar", "rows": [{"parts": [[18, "18", "r", "x"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ _ 12"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["45", "18"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[18, "18", "r"], [12, "12", "b"], [15, "?", "o", "d"]], "top": "45"}]}, {"k": "eq", "rows": ["45 _ 18 = ?", "_ _ 12 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 0, 4, 5, {}]]}, {"k": "gk", "p": [["b10", 0, 3, 15, {"x": [0, 2, 10]}]]}, [{"k": "gk", "p": [["b10", 0, 3, 15, {"x": [0, 2, 10]}]]}, {"k": "eq", "rows": ["45 − 18 − 12 = ?"]}]]
+ },
+ "wedo-1": {
+  "goal": "We find: how many beads are left.",
+  "steps": [
+   "Read the story two times. Circle 32, 26 and 20.",
+   "Step 1: draw a Put together bar. The parts are 32 and 26. The whole is the ? box.",
+   "The whole is missing: add. 32 + 26 = 58.",
+   "Step 2: draw a Take away bar. The whole is 58. 20 go away. The part that is left is the ? box.",
+   "Look at bar 2. The whole is 58. A part is missing.",
+   "So 58 − 20 = 38. Add, then subtract. 38 beads are left."
+  ],
+  "why": "The red and blue beads make the whole. Then 20 go away. Check: 38 + 20 = 58.",
+  "say": [
+   "Step 1: 32 + 26 = 58.",
+   "Step 2: 58 − 20 = 38.",
+   "38 beads are left."
+  ],
+  "answer": "+, −. 58. 38.",
+  "keep": [1, 2, [{"k": "bar", "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "58"}]}, {"k": "eq", "rows": ["32 + 26 = 58"]}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "58"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "58"}]}, {"k": "eq", "rows": ["58 − 20 = ?"]}], [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "38", "y"]], "top": "58"}]}, {"k": "eq", "rows": ["58 − 20 = 38"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many beads are left.", "k", 26]}, {"k": "story", "nums": ["32", "26", "20"], "q": "Find how many beads are left."}, {"k": "bar", "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["32 _ 26"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["_ _ 20"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["32", "26"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "fit": true, "rows": [{"parts": [[32, "32", "r"], [26, "26", "b"]], "top": "?"}, {"parts": [[20, "20", "g"], [38, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["32 _ 26 = ?", "_ _ 20 = ?"]}]]
+ },
+ "wedo-2": {
+  "goal": "We find: how many cards Bilal and Saad have altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 24 and 13.",
+   "Draw a Compare bar. Bilal’s bar is 24. Saad’s bar is the same and 13 more. Both bars together are the ? box.",
+   "Step 1: Saad has 13 more than Bilal: 24 + 13 = 37.",
+   "Step 2: add Bilal’s 24 and 37.",
+   "So 24 + 37 = 61. They have 61 cards altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 24 + 13 = 37.",
+   "Step 2: 24 + 37 = 61.",
+   "They have 61 cards altogether."
+  ],
+  "answer": "Step 1: add, Saad has 37. Step 2: add, 24 + 37 = 61.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = 37"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 37 = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "37", "b"]]]], {"right": "61"}]]}, {"k": "eq", "rows": ["24 + 37 = 61"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cards Bilal and Saad have altogether.", "k", 26]}, {"k": "story", "nums": ["24", "13"], "q": "Find how many cards Bilal and Saad have altogether."}, {"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["24", "13"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[37, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Bilal", [[24, "24", "r"]]], ["Saad", [[24, "24", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["24 + 13 = ?", "24 + _ = ?"]}]]
+ },
+ "wedo-3": {
+  "goal": "We find: how many shells Joud has now.",
+  "steps": [
+   "Read the story two times. Circle 36, 17 and 20.",
+   "Step 1: draw a Put together bar. The parts are 36 and 17. The whole is the ? box.",
+   "The whole is missing: add. 36 + 17 = 53.",
+   "Step 2: draw a Take away bar. The whole is 53. 20 go away. The part that is left is the ? box.",
+   "Look at bar 2. The whole is 53. A part is missing.",
+   "So 53 − 20 = 33. Add, then subtract. Joud has 33 shells now."
+  ],
+  "why": "Joud finds more, then gives some away. Check: 33 + 20 = 53.",
+  "say": [
+   "Step 1: 36 + 17 = 53.",
+   "Step 2: 53 − 20 = 33.",
+   "Joud has 33 shells."
+  ],
+  "answer": "+, −. 36 + 17 = 53. 53 − 20 = 33.",
+  "keep": [1, 2, [{"k": "bar", "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "53"}]}, {"k": "eq", "rows": ["36 + 17 = 53"]}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "53"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "53"}]}, {"k": "eq", "rows": ["53 − 20 = ?"]}], [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "33", "y"]], "top": "53"}]}, {"k": "eq", "rows": ["53 − 20 = 33"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shells Joud has now.", "k", 26]}, {"k": "story", "nums": ["36", "17", "20"], "q": "Find how many shells Joud has now."}, {"k": "bar", "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["36 _ 17"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["_ _ 20"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["36", "17"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "fit": true, "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}, {"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["36 _ 17 = ?", "_ _ 20 = ?"]}]]
+ },
+ "youdo-4": {
+  "goal": "We find: how many seats are empty.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 90, 38 and 27.",
+   "Draw a Put together bar. The whole is 90. The parts you know are 38 and 27. The other part is the ? box.",
+   "Step 1: the full seats are one part. Add: 38 + 27 = 65.",
+   "Step 2: the whole is 90. One part is 65. A part is missing.",
+   "So 90 − 65 = 25. Add, then subtract. 25 seats are empty."
+  ],
+  "why": "The children and adults fill some seats. The empty seats are the part left. Check: 65 + 25 = 90.",
+  "say": [
+   "Step 1: 38 + 27 = 65.",
+   "Step 2: 90 − 65 = 25.",
+   "25 seats are empty."
+  ],
+  "answer": "+, −. 38 + 27 = 65. 90 − 65 = 25.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 + 27 = 65"]}], [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["90 − 65 = ?"]}], [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "25", "g"]], "top": "90"}]}, {"k": "eq", "rows": ["90 − 65 = 25"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many seats are empty.", "k", 26]}, {"k": "story", "nums": ["90", "38", "27"], "q": "Find how many seats are empty."}, {"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, [{"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 _ 27"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "bar", "rows": [{"parts": [[65, "Step 1", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["90 _ _"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["38", "27"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 _ 27 = ?", "90 _ _ = ?"]}]]
+ },
+ "exit-0": {
+  "goal": "We find: how many books are on the shelf now.",
+  "steps": [
+   "Read the story two times. Circle 46, 18 and 25.",
+   "Step 1: draw a Take away bar. The whole is 46. 18 go away. The part that is left is the ? box.",
+   "A part is missing: subtract. 46 − 18 = 28.",
+   "Step 2: draw a Put together bar. One part is 28. The other part is 25. The whole is the ? box.",
+   "Look at bar 2. The parts are 28 and 25. The whole is missing.",
+   "So 28 + 25 = 53. Subtract, then add. 53 books are on the shelf now."
+  ],
+  "why": "18 books go away, then 25 come back. Check: 53 − 25 = 28.",
+  "say": [
+   "Step 1: 46 − 18 = 28.",
+   "Step 2: 28 + 25 = 53.",
+   "53 books are on the shelf."
+  ],
+  "answer": "−, +. 46 − 18 = 28. 28 + 25 = 53 books.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["46 books", "18 taken", "25 put back"], "q": "How many books now?"}, {"k": "bar", "rows": [{"lab": "Step 1", "parts": [[18, "18", "r"], [28, "?", "b"]], "top": "46"}]}, [{"k": "bar", "rows": [{"lab": "Step 1", "parts": [[18, "18", "r"], [28, "?", "b"]], "top": "46"}]}, {"k": "eq", "rows": ["46 − 18 = ?"]}], {"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["28 + 25 = ?"]}], [{"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "53"}]}, {"k": "eq", "rows": ["46 − 18 = 28", "28 + 25 = 53"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how many beads Sara and Amy have altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 34 and 15.",
+   "Draw a Compare bar. Sara’s bar is 34. Amy’s bar is the same and 15 more. Both bars together are the ? box.",
+   "Step 1: Amy’s bar is missing. It is 34 and 15 more: add. 34 + 15 = 49.",
+   "Step 2: both bars together are the whole. The whole is missing.",
+   "So 34 + 49 = 83. Add, then add. They have 83 beads altogether."
+  ],
+  "why": "Amy’s bar is Sara’s bar and 15 more. Then both bars make the whole. Check: 83 − 49 = 34.",
+  "say": [
+   "Step 1: 34 + 15 = 49.",
+   "Step 2: 34 + 49 = 83.",
+   "They have 83 beads."
+  ],
+  "answer": "+, +. 34 + 15 = 49. 34 + 49 = 83.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 + 15 = 49"]}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 + 49 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "49", "b"]]]], {"right": "83"}]]}, {"k": "eq", "rows": ["34 + 49 = 83"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many beads Sara and Amy have altogether.", "k", 26]}, {"k": "story", "nums": ["34", "15"], "q": "Find how many beads Sara and Amy have altogether."}, {"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ 15"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[49, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ _"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["34", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Sara", [[34, "34", "r"]]], ["Amy", [[34, "34", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["34 _ 15 = ?", "34 _ _ = ?"]}]]
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 46.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "4 tens and 1 more is 5 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 46 is 56."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 46 + 10.",
+   "10 more than 46 is 56."
+  ],
+  "answer": "10 more than 46 is 56."
+ },
+ "pre-2": {
+  "goal": "We find: 70 − ? = 40",
+  "steps": [
+   "We take away the gap between 40 and 70.",
+   "40 is 4 tens. 70 is 7 tens.",
+   "4 + 3 = 7. We need 3 tens.",
+   "So 70 − 30 = 40."
+  ],
+  "why": "30 is the gap from 40 up to 70.",
+  "say": [
+   "The missing number is 30.",
+   "70 − 30 = 40."
+  ],
+  "answer": "70 − 30 = 40."
+ },
+ "pre-1": {
+  "goal": "We decide: add or subtract to find how many are left?",
+  "steps": [
+   "We know the whole. Some went away.",
+   "The ? is the part that is left.",
+   "Take the gone part from the whole.",
+   "So we subtract."
+  ],
+  "why": "The ? is a part, and we take away to find it.",
+  "say": [
+   "Some went away.",
+   "The ? is a part.",
+   "We subtract."
+  ],
+  "answer": "We subtract to find how many are left."
+ },
+ "youdo-1": {
+  "goal": "We decide: which operation is step 1 and which is step 2?",
+  "steps": [
+   "Step 1: 20 more hats come. Put together: 30 + 20 = 50.",
+   "Step 2: 15 hats are sold. Take away: 50 − 15 = 35.",
+   "So circle + then −."
+  ],
+  "why": "Hats come in, then hats go out.",
+  "say": [
+   "Hats come: add.",
+   "Hats go: subtract.",
+   "Add, then subtract."
+  ],
+  "answer": "The operations are + then −."
+ },
+ "pre-0": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The whole is the 2 parts together: 40 + 25.",
+   "40 + 20 = 60.",
+   "5 ones are still to add.",
+   "So 60 + 5 = 65. The whole is 65."
+  ],
+  "why": "The parts together make the whole.",
+  "say": [
+   "The parts are 40 and 25.",
+   "Put them together.",
+   "The whole is 65."
+  ],
+  "answer": "The whole is 65.",
+  "pic": {
+   "fp": "wstrcx",
+   "see": [
+    ["Look at the bar. The parts are 40 and 25. The whole is the ? on top.", {"k": "own", "marks": [["ring", 90, 8, 48, 32]]}],
+    ["Put the parts together. First the tens. 4 tens + 2 tens = ? tens", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 2, 5, {"lab": "25"}]]]}]],
+    ["4 tens + 2 tens = 6 tens. That is 60.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 5, {"lab": "5"}]]]}]],
+    ["So put the 5 ones with the 60. Write the whole.", [{"k": "own", "marks": [["ring", 90, 8, 48, 32]], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 5, {"lab": "5"}]], ["eq", "60 + 5 = [?]", 32]]}]]
+   ]
+  },
+  "fill": ["65", "65"]
+ },
+ "ido-1": {
+  "goal": "We find: how many dirhams are left.",
+  "steps": [
+   "Step 1: add the 2 prices.",
+   "15 + 20 = 35.",
+   "Step 2: subtract. Take the 35 spent away from 50.",
+   "So 50 − 35 = 15. Maha has 15 dirhams left."
+  ],
+  "why": "First we find all the money spent. Then we take it away from 50.",
+  "say": [
+   "First add: 15 + 20 = 35.",
+   "Then subtract: 50 − 35.",
+   "15 dirhams are left."
+  ],
+  "answer": "Step 1: 15 + 20 = 35. Step 2: 50 − 35 = 15. 15 dirhams are left.",
+  "pic": {
+   "fp": "4olcad",
+   "make": [
+    ["Put out 50 dh for Maha.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c5", "c5"], {"lab": "50 dh"}]]}],
+    ["Put 15 dh and 20 dh in the shop. How much does Maha spend?", {"k": "gk", "p": [["row", ["mon", ["c10", "c5"], {"lab": "pencil"}], ["mon", ["c10", "c10"], {"lab": "eraser"}]], ["t", "spent: ?", "n", 28]]}],
+    ["Maha spends 35 dh.", {"k": "gk", "p": [["row", ["mon", ["c10", "c5"], {"lab": "pencil"}], ["mon", ["c10", "c10"], {"lab": "eraser"}]], ["t", "spent: 35 dh", "n", 28]]}],
+    ["Take 35 dh away from the 50 dh. Count the coins that are left.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c5", "c5"], {"lab": "50 dh − 35 dh = ?"}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 50, 15 and 20. Look at the bar for Step 1.", {"k": "own", "crop": [0, 0, 330, 92]}],
+    ["Step 1: put the 2 prices together. 15 + 20 = ?", {"k": "own", "marks": [["ring", 182, 6, 48, 36]], "crop": [0, 0, 330, 92]}],
+    ["15 + 20 = 35. Maha spends 35 dirhams. Write 35 on top.", {"k": "own", "marks": [["fill", 88, 6, 236, 36, "w"], ["t", 206, 24, "35", "n", 28]], "crop": [0, 0, 330, 92]}],
+    ["Step 2: Maha has 50. 35 is spent. Do we add or take away to find what is left?", [{"k": "own", "marks": [["ring", 266, 146, 48, 36]], "h": 130, "crop": [0, 98, 330, 90]}, {"k": "gk", "p": [["opt", ["50 + 35", "50 − 35"]]]}]],
+    ["We take away 35. First take away 30. 50 − 30 = ?", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "?", "50"], "at": [0, 20, 50], "jumps": [[2, 1, "−30"]]}]],
+    ["50 − 30 = 20. We need to take away 5 more.", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "20", "50"], "at": [0, 20, 50], "jumps": [[2, 1, "−30"]]}]],
+    ["So take away 5 more. Write how many dirhams are left.", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "?", "20", "50"], "at": [0, 15, 20, 50], "jumps": [[3, 2, "−30"], [2, 1, "−5"]]}]]
+   ]
+  },
+  "fill": ["35", "15", "15"]
+ },
+ "youdo-3": {
+  "goal": "We decide: is Sara right that 51 people are on the train?",
+  "steps": [
+   "Step 1: 25 people get off. Subtract.",
+   "62 − 25 = 37.",
+   "Step 2: 14 people get on. Add 14 to 37.",
+   "So 37 + 14 = 51. It is True. Sara is right."
+  ],
+  "why": "People who get off make the number smaller. People who get on make it bigger.",
+  "say": [
+   "25 get off: subtract.",
+   "14 get on: add.",
+   "51 people. Sara is right."
+  ],
+  "answer": "True. 62 − 25 = 37, then 37 + 14 = 51.",
+  "pic": {
+   "fp": "1ebceug",
+   "make": [
+    ["Build 62: 6 rods and 2 cubes. These are the people on the train.", {"k": "gk", "p": [["b10", 0, 6, 2, {"lab": "62"}]]}],
+    ["25 get off. Take 2 rods away. 62 − 20 = ?", {"k": "gk", "p": [["b10", 0, 6, 2, {"x": [0, 2, 0], "lab": "62 − 20 = ?"}]]}],
+    ["42 are left. Exchange 1 rod for 10 cubes. Take away 5 cubes. How many now?", {"k": "gk", "p": [["b10", 0, 3, 2, {"a": [0, 0, 10], "lab": "42 − 5 = ?"}]]}],
+    ["37 people are on the train. Now 14 get on. Put out 1 rod and 4 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 7, {"lab": "37"}], ["b10", 0, 1, 4, {"lab": "14 get on"}]]]}],
+    ["Put them together. Count the people. Is it the same as Sara's number?", [{"k": "gk", "p": [["row", ["b10", 0, 3, 7, {"lab": "37"}], ["b10", 0, 1, 4, {"lab": "14 get on"}]]]}, {"k": "cards", "items": [["51", "Sara's number"], "True", "False"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 62, 25 and 14. We check Sara's number, 51.", [{"k": "story", "nums": ["62", "25", "14"], "q": "Are 51 people on the train now?"}, {"k": "own", "h": 100}]],
+    ["25 get off. Take away 20 first. 62 − 20 = ?", {"k": "open", "stops": ["30", "?", "62", "70"], "at": [30, 42, 62, 70], "jumps": [[2, 1, "−20"]]}],
+    ["62 − 20 = 42. Now take away 5 more. 42 − 5 = ?", {"k": "open", "stops": ["30", "?", "42", "62", "70"], "at": [30, 37, 42, 62, 70], "jumps": [[3, 2, "−20"], [2, 1, "−5"]]}],
+    ["42 − 5 = 37. Then 14 get on. Add 10 first. 37 + 10 = ?", {"k": "open", "stops": ["30", "37", "?", "70"], "at": [30, 37, 47, 70], "jumps": [[1, 2, "+10"]]}],
+    ["37 + 10 = 47. We need to add 4 more.", {"k": "open", "stops": ["30", "37", "47", "70"], "at": [30, 37, 47, 70], "jumps": [[1, 2, "+10"]]}],
+    ["So add 4 more. Compare your number with 51. Circle True or False.", [{"k": "open", "stops": ["30", "37", "47", "?", "70"], "at": [30, 37, 47, 51, 70], "jumps": [[1, 2, "+10"], [2, 3, "+4"]]}, {"k": "cards", "items": [["51", "Sara's number"], "True", "False"]}]]
+   ]
+  },
+  "fill": ["51"]
+ },
+ "youdo-5": {
+  "goal": "We find: how many birds were there at first.",
+  "steps": [
+   "Work back from 41. Undo each step.",
+   "20 flew away. Bring them back: 41 + 20 = 61.",
+   "16 came. Send them away: take 16 from 61.",
+   "So 61 − 16 = 45. 45 birds were there at first."
+  ],
+  "why": "I work back: I add the 20 that flew away, then I take away the 16 that came.",
+  "say": [
+   "I work back.",
+   "I add 20.",
+   "I take away 16.",
+   "45 birds at first."
+  ],
+  "answer": "41 + 20 = 61 and 61 − 16 = 45. There were 45 birds at first. I work back and undo each step.",
+  "pic": {
+   "fp": "1434ecv",
+   "make": [
+    ["Put out 41 cubes for the birds now: 4 rods and 1 cube.", {"k": "gk", "p": [["b10", 0, 4, 1, {"lab": "41 birds now"}]]}],
+    ["20 birds flew away. Bring them back: 2 rods. 41 + 20 = ?", {"k": "gk", "p": [["row", ["b10", 0, 4, 1, {"lab": "41"}], ["b10", 0, 2, 0, {"lab": "20 come back"}]]]}],
+    ["41 + 20 = 61. This is before the 20 flew away.", {"k": "gk", "p": [["b10", 0, 6, 1, {"lab": "61"}]]}],
+    ["16 birds came. Send them away. First take away 1 rod. 61 − 10 = ?", {"k": "gk", "p": [["b10", 0, 6, 1, {"x": [0, 1, 0], "lab": "61 − 10 = ?"}]]}],
+    ["61 − 10 = 51. Now exchange 1 rod and take away 6 cubes. How many birds?", {"k": "gk", "p": [["b10", 0, 4, 1, {"a": [0, 0, 10], "lab": "51 − 6 = ?"}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 16, 20 and 41. There are 2 steps to choose.", {"k": "own"}],
+    ["The story goes this way: some birds, 16 come, 20 fly away, 41 now.", [{"k": "own", "h": 130}, {"k": "mach", "in": "?", "ops": ["+ 16", "− 20"], "out": "41"}]],
+    ["We work back from 41. Undo each step. First bring 20 back, then send 16 away.", [{"k": "own", "h": 130}, {"k": "mach", "in": "?", "ops": ["+ 16", "− 20"], "out": "41", "back": ["+ 20", "− 16"]}]],
+    ["Step 1: bring 20 back. 41 + 20 = ?", [{"k": "own", "marks": [["path", "M2,4 H258 V64 H2 Z", "o"]], "h": 130}, {"k": "open", "stops": ["41", "?"], "at": [41, 61], "jumps": [[0, 1, "+20"]]}]],
+    ["41 + 20 = 61. Step 2: send 16 away. First 10. 61 − 10 = ?", [{"k": "own", "marks": [["path", "M2,68 H258 V128 H2 Z", "o"]], "h": 130}, {"k": "open", "stops": ["41", "?", "61"], "at": [41, 51, 61], "jumps": [[2, 1, "−10"]]}]],
+    ["61 − 10 = 51. We need to take away 6 more.", [{"k": "own", "marks": [["path", "M2,68 H258 V128 H2 Z", "o"]], "h": 130}, {"k": "open", "stops": ["41", "51", "61"], "at": [41, 51, 61], "jumps": [[2, 1, "−10"]]}]],
+    ["So take away 6 more. Write how many birds at first. Say how you know.", [{"k": "own", "marks": [["path", "M2,68 H258 V128 H2 Z", "o"]], "h": 130}, {"k": "open", "stops": ["41", "?", "51", "61"], "at": [41, 45, 51, 61], "jumps": [[3, 2, "−10"], [2, 1, "−6"]]}]]
+   ]
+  },
+  "fill": ["45"]
+ }
+}

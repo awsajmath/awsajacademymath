@@ -1,0 +1,673 @@
+# equivalent-fractions: problem list for L5 (Write it pass)
+
+117 problems in 27 lessons (by grade: G1 1, G2 22, G3 27, G4 38, G5 29). Template: lessons/player/cpa_types.js, equivalent-fractions. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g1-recognise-the-equivalence-of-a-half-and-two-quarters
+- **ido-0** (full): Compare the 2 bars. The bars are the same length. 1 half = fourths
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/4 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 2 equal parts. Shade 1 part. It shows 1 half.
+  - S: Split each part of the bottom bar into 2 equal parts: 4 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+
+## g2-equivalent-fractions-as-bar-models
+- **ido-1** (full): How many eighths are equivalent to 1/2 ?
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/8 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 2 equal parts. Shade 1 part. It shows 1 half.
+  - S: Split each part of the bottom bar into 4 equal parts: 8 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **ido-2** (full): Split each third into 3 equal parts.
+  - M: Make 1/3 with a 1/3 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/9 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 3 equal parts. Shade 1 part. It shows 1 third.
+  - S: Split each part of the bottom bar into 3 equal parts: 9 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **wedo-1** (line): Split each third into 2 equal parts.
+  - M: Make 2/3 with 1/3 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/6 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 3 equal parts. Shade 2 parts. It shows 2 thirds.
+  - S: Split each part of the bottom bar into 2 equal parts: 6 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-0** (line): ★ Shade the bottom bar to show the same amount.
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/4 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 2 equal parts. Shade 1 part. It shows 1 half.
+  - S: Split each part of the bottom bar into 2 equal parts: 4 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-1** (line): ★ Shade the bottom bar to show the same amount.
+  - M: Make 1/3 with a 1/3 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/6 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 3 equal parts. Shade 1 part. It shows 1 third.
+  - S: Split each part of the bottom bar into 2 equal parts: 6 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-3** (line): ★★ Shade the bottom bar. Complete.
+  - M: Make 2/3 with 1/3 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/9 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 3 equal parts. Shade 2 parts. It shows 2 thirds.
+  - S: Split each part of the bottom bar into 3 equal parts: 9 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **exit-0** (pill): Split each fourth (quarter) into 2 equal parts. Complete.
+  - M: Make 1/4 with a 1/4 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/8 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 4 equal parts. Shade 1 part. It shows 1 fourth.
+  - S: Split each part of the bottom bar into 2 equal parts: 8 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-2** (line): ★ Shade the bottom bar to show the same amount.
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/6 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 2 equal parts. Shade 1 part. It shows 1 half.
+  - S: Split each part of the bottom bar into 3 equal parts: 6 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-5** (line): ★★ Use the fraction wall. Complete.
+  - M: Make 2/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/10 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 5 equal parts. Shade 2 parts. It shows 2 fifths.
+  - S: Split each part of the bottom bar into 2 equal parts: 10 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-7** (line): ★★★ Complete the fractions equivalent to 1/2 .
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/4 pieces, 1/6 pieces and 1/8 pieces until each row is the same length. Count the pieces.
+  - S: Draw 4 bars the same length. Split the top bar into 2 equal parts. Shade 1 part. It shows 1 half.
+  - S: Split each part of the second bar into 2 equal parts: 4 parts. Split each part of the third bar into 3 equal parts: 6 parts. Split each part of the fourth bar into 4 equal parts: 8 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the other bars. Write the missing numerators.
+
+## g2-equivalent-fractions-on-a-number-line
+- **ido-0** (full): 1/2 is in line with which fourth (quarter)?
+  - M: Take 2 paper strips the same length. Fold one into 2 equal parts and the other into 4 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/2. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 2 equal parts on the top line and 4 equal parts on the bottom line. Mark 1/2.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **ido-1** (full): 1/3 and 2/3 : find the ninths in line.
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 9 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/3 and 2/3. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 3 equal parts on the top line and 9 equal parts on the bottom line. Mark 1/3 and 2/3.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerators.
+- **ido-2** (full): Find the tenths in line with 1/5 .
+  - M: Take 2 paper strips the same length. Fold one into 5 equal parts and the other into 10 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/5. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 5 equal parts on the top line and 10 equal parts on the bottom line. Mark 1/5.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **wedo-0** (full): Find the eighths in line with 1/4 .
+  - M: Take 2 paper strips the same length. Fold one into 4 equal parts and the other into 8 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/4. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 4 equal parts on the top line and 8 equal parts on the bottom line. Mark 1/4.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **wedo-1** (line): Find the tenths in line with 1/2 .
+  - M: Take 2 paper strips the same length. Fold one into 2 equal parts and the other into 10 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/2. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 2 equal parts on the top line and 10 equal parts on the bottom line. Mark 1/2.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **wedo-2** (line): Find the fifths in line with 4/10 .
+  - M: Take 2 paper strips the same length. Fold one into 5 equal parts and the other into 10 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 4/10. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 5 equal parts on the top line and 10 equal parts on the bottom line. Mark 4/10.
+  - S: Go straight up to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-0** (line): ★ Find the sixths in line with 1/2 .
+  - M: Take 2 paper strips the same length. Fold one into 2 equal parts and the other into 6 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/2. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 2 equal parts on the top line and 6 equal parts on the bottom line. Mark 1/2.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-3** (line): ★★ Find the tenths in line with 3/5 .
+  - M: Take 2 paper strips the same length. Fold one into 5 equal parts and the other into 10 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 3/5. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 5 equal parts on the top line and 10 equal parts on the bottom line. Mark 3/5.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-1** (line): ★ Find the sixths in line with 1/3 .
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 6 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/3. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 3 equal parts on the top line and 6 equal parts on the bottom line. Mark 1/3.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-2** (line): ★ Find the eighths in line with 3/4 .
+  - M: Take 2 paper strips the same length. Fold one into 4 equal parts and the other into 8 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 3/4. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 4 equal parts on the top line and 8 equal parts on the bottom line. Mark 3/4.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-4** (line): ★★ Find the thirds in line with 4/6 .
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 6 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 4/6. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 3 equal parts on the top line and 6 equal parts on the bottom line. Mark 4/6.
+  - S: Go straight up to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-5** (line): ★★ Find the twelfths in line with 5/6 .
+  - M: Take 2 paper strips the same length. Fold one into 6 equal parts and the other into 12 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 5/6. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 6 equal parts on the top line and 12 equal parts on the bottom line. Mark 5/6.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+
+## g3-equivalent-fraction-families
+- **ido-0** (full): Split each fifth into 2 equal parts.
+  - M: Make 3/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/10 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 5 equal parts. Shade 3 parts. It shows 3 fifths.
+  - S: Split each part of the bottom bar into 2 equal parts: 10 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **ido-1** (full): Now split each fifth into 3 equal parts.
+  - M: Make 3/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/15 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 5 equal parts. Shade 3 parts. It shows 3 fifths.
+  - S: Split each part of the bottom bar into 3 equal parts: 15 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **ido-2** (full): Split each fourth (quarter) into 3 equal parts.
+  - M: Make 1/4 with a 1/4 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/12 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 4 equal parts. Shade 1 part. It shows 1 fourth.
+  - S: Split each part of the bottom bar into 3 equal parts: 12 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **wedo-0** (full): Split each part. Complete the family.
+  - M: Make 2/4 with 1/4 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/8 pieces and 1/12 pieces until each row is the same length. Count the pieces.
+  - S: Draw 3 bars the same length. Split the top bar into 4 equal parts. Shade 2 parts. It shows 2 fourths.
+  - S: Split each part of the second bar into 2 equal parts: 8 parts. Split each part of the third bar into 3 equal parts: 12 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the other bars. Write the missing numerators.
+- **wedo-1** (line): Use the fraction wall. Read straight down.
+  - M: Make 2/3 with 1/3 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/6 pieces and 1/12 pieces until each row is the same length. Count the pieces.
+  - S: Draw 3 bars the same length. Split the top bar into 3 equal parts. Shade 2 parts. It shows 2 thirds.
+  - S: Split each part of the second bar into 2 equal parts: 6 parts. Split each part of the third bar into 4 equal parts: 12 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the other bars. Write the missing numerators.
+- **wedo-2** (line): Use the fraction wall. Read straight up.
+  - M: Make 4/12 with 1/12 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/6 pieces and 1/3 pieces until each row is the same length. Count the pieces.
+  - S: Draw 3 bars the same length. Split the top bar into 12 equal parts. Shade 4 parts. It shows 4 twelfths.
+  - S: The second bar has 6 equal parts. Each one is as long as 2 top parts. The third bar has 3 equal parts. Each one is as long as 4 top parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the other bars. Write the missing numerators.
+- **youdo-0** (line): ★ Shade the bottom bar to show the same amount.
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/6 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 2 equal parts. Shade 1 part. It shows 1 half.
+  - S: Split each part of the bottom bar into 3 equal parts: 6 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-3** (line): ★★ Use the fraction wall to complete the family.
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/4 pieces and 1/8 pieces until each row is the same length. Count the pieces.
+  - S: Draw 3 bars the same length. Split the top bar into 2 equal parts. Shade 1 part. It shows 1 half.
+  - S: Split each part of the second bar into 2 equal parts: 4 parts. Split each part of the third bar into 4 equal parts: 8 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the other bars. Write the missing numerators.
+- **exit-0** (pill): Split each third into 3 equal parts. Complete.
+  - M: Make 2/3 with 1/3 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/9 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 3 equal parts. Shade 2 parts. It shows 2 thirds.
+  - S: Split each part of the bottom bar into 3 equal parts: 9 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **exit-1** (pill): Write one fraction equal to 4/6 .
+  - M: Make 4/6 with 1/6 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, put smaller pieces of one size that make the same length.
+  - S: Draw a bar in 6 equal parts. Shade 4 parts.
+  - S: Split every part into the same number of equal parts. The shaded length stays the same. This is the same as multiplying the numerator and the denominator by the same number.
+  - S: So pick a number, like 2. Multiply the numerator and the denominator by it. Write the fraction.
+- **youdo-1** (line): ★ Shade the bottom bar to show the same amount.
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/8 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 2 equal parts. Shade 1 part. It shows 1 half.
+  - S: Split each part of the bottom bar into 4 equal parts: 8 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-2** (line): ★ Shade the bottom bar to show the same amount.
+  - M: Make 1/4 with a 1/4 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/8 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 4 equal parts. Shade 1 part. It shows 1 fourth.
+  - S: Split each part of the bottom bar into 2 equal parts: 8 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-4** (line): ★★ Use the fraction wall to complete the family.
+  - M: Make 1/5 with a 1/5 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/10 pieces and 1/15 pieces until each row is the same length. Count the pieces.
+  - S: Draw 3 bars the same length. Split the top bar into 5 equal parts. Shade 1 part. It shows 1 fifth.
+  - S: Split each part of the second bar into 2 equal parts: 10 parts. Split each part of the third bar into 3 equal parts: 15 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the other bars. Write the missing numerators.
+- **youdo-5** (line): ★★ Complete the family.
+  - M: Make 2/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/10 pieces and 1/15 pieces until each row is the same length. Count the pieces.
+  - S: Draw 3 bars the same length. Split the top bar into 5 equal parts. Shade 2 parts. It shows 2 fifths.
+  - S: Split each part of the second bar into 2 equal parts: 10 parts. Split each part of the third bar into 3 equal parts: 15 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the other bars. Write the missing numerators.
+
+## g3-equivalent-fractions-on-a-number-line
+- **ido-0** (full): Find the fractions at the same point. 2/3 = /12 4/12 = /3
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 12 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 2/3 and 4/12. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 3 equal parts on the top line and 12 equal parts on the bottom line. Mark 2/3 and 4/12.
+  - S: Go straight across to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerators.
+- **ido-1** (full): Use the double number line. 1 2/4 = 1 /8 2 3/4 = 2 /8
+  - M: Take 2 paper strips the same length. Fold one into 4 equal parts and the other into 8 equal parts for each whole.
+  - M: Lay the strips under each other. Find the fold that lines up with 1 2/4 and 2 3/4. Count the parts.
+  - S: Draw 2 number lines the same length, from 1 to 3. Split each whole into 4 equal parts on the top line and 8 equal parts on the bottom line. Mark 1 2/4 and 2 3/4.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from the whole number to each ? on its line. Write the missing numerators.
+- **wedo-0** (full): Complete the equivalent fractions. 1/5 = /10 3/5 = /10
+  - M: Take 2 paper strips the same length. Fold one into 5 equal parts and the other into 10 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/5 and 3/5. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 5 equal parts on the top line and 10 equal parts on the bottom line. Mark 1/5 and 3/5.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerators.
+- **wedo-1** (line): Complete the equivalent fractions. 1 3/9 = 1 /3 1 6/9 = 1 /3
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 9 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1 3/9 and 1 6/9. Count the parts.
+  - S: Draw 2 number lines the same length, from 1 to 2. Split each whole into 3 equal parts on the top line and 9 equal parts on the bottom line. Mark 1 3/9 and 1 6/9.
+  - S: Go straight up to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from the whole number to each ? on its line. Write the missing numerators.
+- **youdo-0** (line): ★ Complete the equivalent fractions. 1/3 = /6 2/3 = /6
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 6 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/3 and 2/3. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 3 equal parts on the top line and 6 equal parts on the bottom line. Mark 1/3 and 2/3.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerators.
+- **youdo-3** (line): ★★ Complete the equivalent fractions. 1 4/6 = 1 /3 1 2/6 = 1 /3
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 6 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1 4/6 and 1 2/6. Count the parts.
+  - S: Draw 2 number lines the same length, from 1 to 2. Split each whole into 3 equal parts on the top line and 6 equal parts on the bottom line. Mark 1 4/6 and 1 2/6.
+  - S: Go straight up to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from the whole number to each ? on its line. Write the missing numerators.
+- **youdo-6** (line): ★★★ Complete the equivalent improper fractions. 4/3 = /9 /3 = 15/9
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 9 equal parts for each whole.
+  - M: Lay the strips under each other. Find the fold that lines up with 4/3 and 15/9. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 2. Split each whole into 3 equal parts on the top line and 9 equal parts on the bottom line. Mark 4/3 and 15/9.
+  - S: Go straight across to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerators.
+- **exit-0** (pill): Find the fraction equal to 1/3 . Complete. 1/3 = /12
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 12 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/3. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 3 equal parts on the top line and 12 equal parts on the bottom line. Mark 1/3.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-1** (line): ★ Complete the equivalent fractions. 2/4 = /8 3/4 = /8
+  - M: Take 2 paper strips the same length. Fold one into 4 equal parts and the other into 8 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 2/4 and 3/4. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 4 equal parts on the top line and 8 equal parts on the bottom line. Mark 2/4 and 3/4.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerators.
+- **youdo-2** (line): ★ Complete the equivalent fractions. 4/5 = /10 /5 = 4/10
+  - M: Take 2 paper strips the same length. Fold one into 5 equal parts and the other into 10 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 4/5 and 4/10. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 5 equal parts on the top line and 10 equal parts on the bottom line. Mark 4/5 and 4/10.
+  - S: Go straight across to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerators.
+- **youdo-4** (line): ★★ Count the equal divisions. Complete. 1 1/2 = 1 /4 2 2/4 = 2 /2
+  - M: Take 2 paper strips the same length. Fold one into 2 equal parts and the other into 4 equal parts for each whole.
+  - M: Lay the strips under each other. Find the fold that lines up with 1 1/2 and 2 2/4. Count the parts.
+  - S: Draw 2 number lines the same length, from 1 to 3. Split each whole into 2 equal parts on the top line and 4 equal parts on the bottom line. Mark 1 1/2 and 2 2/4.
+  - S: Go straight across to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from the whole number to each ? on its line. Write the missing numerators.
+- **youdo-5** (line): ★★ Complete the equivalent fractions. 4 1/3 = 4 /6 5 4/6 = 5 /3
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 6 equal parts for each whole.
+  - M: Lay the strips under each other. Find the fold that lines up with 4 1/3 and 5 4/6. Count the parts.
+  - S: Draw 2 number lines the same length, from 4 to 6. Split each whole into 3 equal parts on the top line and 6 equal parts on the bottom line. Mark 4 1/3 and 5 4/6.
+  - S: Go straight across to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from the whole number to each ? on its line. Write the missing numerators.
+- **youdo-7** (line): ★★★ Split each fourth into 2 equal parts. Complete. 4 3/4 = 4 /8
+  - M: Take 2 paper strips the same length. Fold one into 4 equal parts and the other into 8 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 4 3/4. Count the parts.
+  - S: Draw 2 number lines the same length, from 4 to 5. Split each whole into 4 equal parts on the top line and 8 equal parts on the bottom line. Mark 4 3/4.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from the whole number to each ? on its line. Write the missing numerator.
+
+## g4-add-fractions-within-1
+- **pre-0** (quick): 1/3 = /6
+  - S: Look at the denominators. 3 × 2 = 6. Do the same to the numerator: multiply 1 by 2.
+
+## g4-add-to-a-mixed-number
+- **pre-2** (quick): 1/5 = /10
+  - S: Look at the denominators. 5 × 2 = 10. Do the same to the numerator: multiply 1 by 2.
+
+## g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle
+- **warm-1** (quick): FractionsComplete: 1/2 = /4
+  - S: Look at the denominators. 2 × 2 = 4. Do the same to the numerator: multiply 1 by 2.
+
+## g4-compare-and-order-fractions-greater-than-1
+- **pre-0** (quick): 7/5 = /10
+  - S: Look at the denominators. 5 × 2 = 10. Do the same to the numerator: multiply 7 by 2.
+
+## g4-compare-fractions-less-than-1
+- **pre-0** (quick): 2/5 = /20
+  - S: Look at the denominators. 5 × 4 = 20. Do the same to the numerator: multiply 2 by 4.
+
+## g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings
+- **warm-1** (quick): Fractions 3/4 = /8
+  - S: Look at the denominators. 4 × 2 = 8. Do the same to the numerator: multiply 3 by 2.
+
+## g4-find-fractions-equivalent-to-a-non-unit-fraction
+- **pre-1** (quick): 1/2 = /4
+  - S: Look at the denominators. 2 × 2 = 4. Do the same to the numerator: multiply 1 by 2.
+- **ido-0** (full): Split each fourth (quarter) into 2 equal parts. Find a fraction equivalent to 2/4 .
+  - M: Make 2/4 with 1/4 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/8 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 4 equal parts. Shade 2 parts. It shows 2 fourths.
+  - S: Split each part of the bottom bar into 2 equal parts: 8 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **ido-1** (full): Use the number line. Find a fraction equivalent to 2/3 .
+  - M: Take 2 paper strips the same length. Fold one into 3 equal parts and the other into 6 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 2/3. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 3 equal parts on the top line and 6 equal parts on the bottom line. Mark 2/3.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **ido-2** (full): Multiply the numerator and the denominator by 3.
+  - M: Make 3/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/15 pieces until the rows are the same length. Count the pieces.
+  - S: Multiply the numerator 3 by 3. Multiply the denominator 5 by 3 too.
+  - S: The fraction stays the same size: the parts get smaller, and there are more of them.
+  - S: So write the new numerator and denominator.
+- **wedo-0** (full): Use the bars. Find a fraction equivalent to 2/5 .
+  - M: Make 2/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/10 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 5 equal parts. Shade 2 parts. It shows 2 fifths.
+  - S: Split each part of the bottom bar into 2 equal parts: 10 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **wedo-2** (line): Divide the numerator and the denominator by 3.
+  - M: Fold a paper strip into 21 equal parts. Shade 18 parts.
+  - M: Put the parts in equal groups of 3. Count the groups, and the shaded groups.
+  - S: Divide the numerator 18 by 3. Divide the denominator 21 by 3 too.
+  - S: The fraction stays the same size: the parts get bigger, and there are fewer of them.
+  - S: So write the new numerator and denominator.
+- **wedo-3** (line): Complete the equivalent fractions.
+  - M: Make 3/7 with 1/7 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/14 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the numerators. 3 × 2 = 6. Do the same to the denominator: multiply 7 by 2.
+  - S: Next, 5/8 = ?/48. Look at the denominators. 8 × 6 = 48. Do the same to the numerator: multiply 5 by 6.
+  - S: So write the missing numbers.
+- **youdo-0** (line): ★ Use the bars. Complete 2/3 = ?/9.
+  - M: Make 2/3 with 1/3 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/9 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 3 equal parts. Shade 2 parts. It shows 2 thirds.
+  - S: Split each part of the bottom bar into 3 equal parts: 9 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-1** (line): ★ Use the bars. Complete 4/5 = ?/10.
+  - M: Make 4/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/10 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 5 equal parts. Shade 4 parts. It shows 4 fifths.
+  - S: Split each part of the bottom bar into 2 equal parts: 10 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-2** (line): ★ Use the number line. Complete 2/5 = ?/15.
+  - M: Take 2 paper strips the same length. Fold one into 5 equal parts and the other into 15 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 2/5. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 5 equal parts on the top line and 15 equal parts on the bottom line. Mark 2/5.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-3** (line): ★★ Write the missing numbers.
+  - M: Make 4/7 with 1/7 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/21 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the denominators. Find the number: 7 × ? = 21. Do the same to the numerator: multiply 4 by that number.
+  - S: The fraction stays the same size: the parts get smaller, and there are more of them.
+  - S: So write the number on both arrows and the missing numerator.
+- **youdo-4** (line): ★★ Complete the equivalent fractions.
+  - M: Make 4/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/15 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the numerators. 4 × 3 = 12. Do the same to the denominator: multiply 5 by 3.
+  - S: Next, 7/9 = 21/?. Look at the numerators. 7 × 3 = 21. Do the same to the denominator: multiply 9 by 3.
+  - S: So write the missing numbers.
+- **exit-0** (pill): Complete the equivalent fractions.
+  - M: Make 3/4 with 1/4 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/8 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the denominators. 4 × 2 = 8. Do the same to the numerator: multiply 3 by 2.
+  - S: Next, 4/9 = 20/?. Look at the numerators. 4 × 5 = 20. Do the same to the denominator: multiply 9 by 5.
+  - S: So write the missing numbers.
+- **youdo-5** (line): ★★ Write three fractions equivalent to 4/7 .
+  - M: Make 4/7 with 1/7 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, put smaller pieces of one size that make the same length. Try another size too.
+  - S: Draw a bar in 7 equal parts. Shade 4 parts.
+  - S: Split every part into the same number of equal parts. The shaded length stays the same. This is the same as multiplying the numerator and the denominator by the same number.
+  - S: So multiply by 2, then by 3, then by 4. Write the fractions.
+
+## g4-find-fractions-equivalent-to-a-unit-fraction
+- **ido-0** (full): Split each fourth into 2 equal parts. Find a fraction equivalent to 1/4 .
+  - M: Make 1/4 with a 1/4 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/8 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 4 equal parts. Shade 1 part. It shows 1 fourth.
+  - S: Split each part of the bottom bar into 2 equal parts: 8 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **ido-1** (full): Split each third into 2. Find a fraction equivalent to 1/3 .
+  - M: Make 1/3 with a 1/3 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/6 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 3 equal parts. Shade 1 part. It shows 1 third.
+  - S: Split each part of the bottom bar into 2 equal parts: 6 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **ido-2** (full): Multiply the numerator and the denominator by 3.
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/6 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the denominators. 2 × 3 = 6. Do the same to the numerator: multiply 1 by 3.
+  - S: The fraction stays the same size: the parts get smaller, and there are more of them.
+  - S: So write the missing numerator.
+- **wedo-0** (full): Use the bars. Find a fraction equivalent to 1/6 .
+  - M: Make 1/6 with a 1/6 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/12 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 6 equal parts. Shade 1 part. It shows 1 sixth.
+  - S: Split each part of the bottom bar into 2 equal parts: 12 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **wedo-2** (line): Multiply. Complete the equivalent fraction.
+  - M: Make 1/5 with a 1/5 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/20 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the denominators. Find the number: 5 × ? = 20. Do the same to the numerator: multiply 1 by that number.
+  - S: The fraction stays the same size: the parts get smaller, and there are more of them.
+  - S: So write the number on both arrows and the missing numerator.
+- **youdo-0** (line): ★ Use the bars. Complete.
+  - M: Make 1/4 with a 1/4 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/16 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 4 equal parts. Shade 1 part. It shows 1 fourth.
+  - S: Split each part of the bottom bar into 4 equal parts: 16 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-1** (line): ★ Use the bars. Complete.
+  - M: Make 1/5 with a 1/5 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/10 pieces until the rows are the same length. Count the pieces.
+  - S: Draw 2 bars the same length. Split the top bar into 5 equal parts. Shade 1 part. It shows 1 fifth.
+  - S: Split each part of the bottom bar into 2 equal parts: 10 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the bottom bar. Write the missing numerator.
+- **youdo-2** (line): ★ Use the number line. Complete.
+  - M: Take 2 paper strips the same length. Fold one into 2 equal parts and the other into 8 equal parts.
+  - M: Lay the strips under each other. Find the fold that lines up with 1/2. Count the parts.
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 2 equal parts on the top line and 8 equal parts on the bottom line. Mark 1/2.
+  - S: Go straight down to the other line. The fractions at the same point are equivalent.
+  - S: So count the parts from 0 to each ? on its line. Write the missing numerator.
+- **youdo-3** (line): ★★ Write the missing numbers.
+  - M: Fold a paper strip into 7 equal parts. Shade 1 part.
+  - M: Fold every part again in the same way. The shaded part stays the same size. Count the parts, and the shaded parts.
+  - S: Look at the denominators. Find the number: 7 × ? = 28. Do the same to the numerator: multiply 1 by that number.
+  - S: The fraction stays the same size: the parts get smaller, and there are more of them.
+  - S: So write the number on both arrows and the missing numerator.
+- **youdo-4** (line): ★★ Complete the equivalent fractions.
+  - M: Make 1/4 with a 1/4 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/24 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the numerators. 1 × 6 = 6. Do the same to the denominator: multiply 4 by 6.
+  - S: Next, 1/9 = ?/27. Look at the denominators. 9 × 3 = 27. Do the same to the numerator: multiply 1 by 3.
+  - S: So write the missing numbers.
+- **exit-0** (pill): Complete. Show the × arrows.
+  - M: Make 1/4 with a 1/4 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/12 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the denominators. Find the number: 4 × ? = 12. Do the same to the numerator: multiply 1 by that number.
+  - S: The fraction stays the same size: the parts get smaller, and there are more of them.
+  - S: So write the number on both arrows and the missing numerator.
+- **youdo-5** (line): ★★ Write three fractions equivalent to 1/3 .
+  - M: Make 1/3 with a 1/3 fraction strip piece, under a 1 whole strip.
+  - M: Under it, put smaller pieces of one size that make the same length. Try another size too.
+  - S: Draw a bar in 3 equal parts. Shade 1 part.
+  - S: Split every part into the same number of equal parts. The shaded length stays the same. This is the same as multiplying the numerator and the denominator by the same number.
+  - S: So multiply by 2, then by 3, then by 4. Write the fractions.
+
+## g4-order-fractions-less-than-1
+- **warm-1** (quick): Fractions 1/4 = /12
+  - S: Look at the denominators. 4 × 3 = 12. Do the same to the numerator: multiply 1 by 3.
+- **pre-1** (quick): 1/5 = /20
+  - S: Look at the denominators. 5 × 4 = 20. Do the same to the numerator: multiply 1 by 4.
+
+## g4-recognise-equivalent-fractions
+- **pre-0** (quick): 1/2 = /6
+  - S: Look at the denominators. 2 × 3 = 6. Do the same to the numerator: multiply 1 by 3.
+- **wedo-0** (full): Use the fraction wall. Complete the equivalent fractions.
+  - M: Make 2/3 with 1/3 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, lay 1/6 pieces and 1/12 pieces until each row is the same length. Count the pieces.
+  - S: Draw 3 bars the same length. Split the top bar into 3 equal parts. Shade 2 parts. It shows 2 thirds.
+  - S: Split each part of the second bar into 2 equal parts: 6 parts. Split each part of the third bar into 4 equal parts: 12 parts. The gold line shows the end of the shaded length.
+  - S: So count the parts up to the gold line on the other bars. Write the missing numerators.
+- **youdo-0** (line): ★ Complete the equivalent fractions.
+  - M: Make 1/2 with a 1/2 fraction strip piece, under a 1 whole strip.
+  - M: Under it, lay 1/4 pieces until the rows are the same length. Count the pieces.
+  - S: Look at the denominators. 2 × 2 = 4. Do the same to the numerator: multiply 1 by 2.
+  - S: Next, 1/2 = ?/8. Look at the denominators. 2 × 4 = 8. Do the same to the numerator: multiply 1 by 4.
+  - S: So write the missing numbers.
+
+## g4-subtract-from-a-mixed-number
+- **pre-2** (quick): 1/4 = /8
+  - S: Look at the denominators. 4 × 2 = 8. Do the same to the numerator: multiply 1 by 2.
+
+## g5-add-and-subtract-any-two-fractions
+- **warm-1** (quick): SimplifySimplify 8/12 .
+  - S: Find the biggest number that divides 8 and 12. Divide the numerator and the denominator by it.
+- **pre-1** (quick): 1/3 = /12
+  - S: Look at the denominators. 3 × 4 = 12. Do the same to the numerator: multiply 1 by 4.
+
+## g5-add-and-subtract-simple-fractions
+- **pre-1** (quick): 1/4 = /12
+  - S: Look at the denominators. 4 × 3 = 12. Do the same to the numerator: multiply 1 by 3.
+
+## g5-add-mixed-numbers
+- **pre-1** (quick): 2/3 = /12
+  - S: Look at the denominators. 3 × 4 = 12. Do the same to the numerator: multiply 2 by 4.
+
+## g5-add-or-multiply
+- **warm-1** (quick): FractionsSimplify 6 eighths.
+  - S: Find the biggest number that divides 6 and 8. Divide the numerator and the denominator by it.
+
+## g5-compare-and-order-denominator
+- **pre-0** (quick): 2/5 = /20
+  - S: Look at the denominators. 5 × 4 = 20. Do the same to the numerator: multiply 2 by 4.
+
+## g5-compare-and-order-numerator
+- **pre-1** (quick): 3/7 = /14
+  - S: Look at the denominators. 7 × 2 = 14. Do the same to the numerator: multiply 3 by 2.
+
+## g5-divide-any-fraction-by-an-integer
+- **pre-1** (quick): 2/5 = /10
+  - S: Look at the denominators. 5 × 2 = 10. Do the same to the numerator: multiply 2 by 2.
+
+## g5-equivalent-fractions-and-simplifying
+- **pre-0** (quick): 3/4 = /12
+  - S: Look at the denominators. 4 × 3 = 12. Do the same to the numerator: multiply 3 by 3.
+- **ido-0** (full): Simplify 6/9 .
+  - M: Make 6/9 with 1/9 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 6: 1, 2, 3, 6. 9: 1, 3, 9.
+  - S: On the bar, 6/9 is shaded. Each gold group is 3 parts.
+  - S: The biggest number in both lists is 3. Divide the numerator and the denominator by 3.
+  - S: So write the fraction in its simplest form.
+- **ido-1** (full): Simplify 12/16 .
+  - M: Make 12/16 with 1/16 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 12: 1, 2, 3, 4, 6, 12. 16: 1, 2, 4, 8, 16.
+  - S: On the bar, 12/16 is shaded. Each gold group is 4 parts.
+  - S: The biggest number in both lists is 4. Divide the numerator and the denominator by 4.
+  - S: So write the fraction in its simplest form.
+- **ido-2** (full): Use the bars. Simplify 5/10 .
+  - M: Make 5/10 with 1/10 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 5: 1, 5. 10: 1, 2, 5, 10.
+  - S: On the bar, 5/10 is shaded. Each gold group is 5 parts.
+  - S: The biggest number in both lists is 5. Divide the numerator and the denominator by 5.
+  - S: So write the fraction in its simplest form.
+- **wedo-0** (full): Simplify 4/8 .
+  - M: Make 4/8 with 1/8 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 4: 1, 2, 4. 8: 1, 2, 4, 8.
+  - S: On the bar, 4/8 is shaded. Each gold group is 4 parts.
+  - S: The biggest number in both lists is 4. Divide the numerator and the denominator by 4.
+  - S: So write the fraction in its simplest form.
+- **wedo-1** (line): Simplify 6/10 .
+  - M: Make 6/10 with 1/10 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 6: 1, 2, 3, 6. 10: 1, 2, 5, 10.
+  - S: On the bar, 6/10 is shaded. Each gold group is 2 parts.
+  - S: The biggest number in both lists is 2. Divide the numerator and the denominator by 2.
+  - S: So write the fraction in its simplest form.
+- **wedo-2** (line): Simplify 30/42 in one step.
+  - M: Write the factors of 30 and of 42 on cards.
+  - M: Find the cards that are in both sets.
+  - S: List the factors. 30: 1, 2, 3, 5, 6, 10, 15, 30. 42: 1, 2, 3, 6, 7, 14, 21, 42.
+  - S: The biggest number in both lists is 6. Divide the numerator and the denominator by 6.
+  - S: So write the fraction in its simplest form.
+- **youdo-0** (line): ★ Simplify 2/4 .
+  - M: Make 2/4 with 1/4 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 2: 1, 2. 4: 1, 2, 4.
+  - S: On the bar, 2/4 is shaded. Each gold group is 2 parts.
+  - S: The biggest number in both lists is 2. Divide the numerator and the denominator by 2.
+  - S: So write the fraction in its simplest form.
+- **youdo-1** (line): ★ Simplify 3/9 .
+  - M: Make 3/9 with 1/9 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 3: 1, 3. 9: 1, 3, 9.
+  - S: On the bar, 3/9 is shaded. Each gold group is 3 parts.
+  - S: The biggest number in both lists is 3. Divide the numerator and the denominator by 3.
+  - S: So write the fraction in its simplest form.
+- **youdo-3** (line): ★★ Simplify 10/15 .
+  - M: Make 10/15 with 1/15 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 10: 1, 2, 5, 10. 15: 1, 3, 5, 15.
+  - S: On the bar, 10/15 is shaded. Each gold group is 5 parts.
+  - S: The biggest number in both lists is 5. Divide the numerator and the denominator by 5.
+  - S: So write the fraction in its simplest form.
+- **exit-0** (pill): Simplify 9/12 .
+  - M: Make 9/12 with 1/12 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 9: 1, 3, 9. 12: 1, 2, 3, 4, 6, 12.
+  - S: On the bar, 9/12 is shaded. Each gold group is 3 parts.
+  - S: The biggest number in both lists is 3. Divide the numerator and the denominator by 3.
+  - S: So write the fraction in its simplest form.
+- **youdo-2** (line): ★ Simplify 4/10 .
+  - M: Make 4/10 with 1/10 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 4: 1, 2, 4. 10: 1, 2, 5, 10.
+  - S: On the bar, 4/10 is shaded. Each gold group is 2 parts.
+  - S: The biggest number in both lists is 2. Divide the numerator and the denominator by 2.
+  - S: So write the fraction in its simplest form.
+- **youdo-4** (line): ★★ Simplify 18/24 .
+  - M: Make 18/24 with 1/24 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 18: 1, 2, 3, 6, 9, 18. 24: 1, 2, 3, 4, 6, 8, 12, 24.
+  - S: On the bar, 18/24 is shaded. Each gold group is 6 parts.
+  - S: The biggest number in both lists is 6. Divide the numerator and the denominator by 6.
+  - S: So write the fraction in its simplest form.
+- **youdo-5** (line): ★★ Simplify 4 12/16 .
+  - M: The whole number 4 stays the same. Make 12/16 with 1/16 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: The whole number 4 stays the same. List the factors. 12: 1, 2, 3, 4, 6, 12. 16: 1, 2, 4, 8, 16.
+  - S: On the bar, 12/16 is shaded. Each gold group is 4 parts.
+  - S: The biggest number in both lists is 4. Divide the numerator and the denominator by 4.
+  - S: So write 4 and the simplest fraction.
+- **youdo-7** (line): ★★★ Write 2 fractions that simplify to 2/5 .
+  - M: Make 2/5 with 1/5 fraction strip pieces, under a 1 whole strip.
+  - M: Under them, put smaller pieces of one size that make the same length. Try another size too.
+  - S: Draw a bar in 5 equal parts. Shade 2 parts.
+  - S: Split every part into the same number of equal parts. The shaded length stays the same. This is the same as multiplying the numerator and the denominator by the same number.
+  - S: So multiply by 2, then by 3. Write the fractions.
+
+## g5-equivalent-fractions-on-a-number-line
+- **pre-1** (quick): 1/3 = /9
+  - S: Draw 2 number lines the same length, from 0 to 1. Split each whole into 3 equal parts on the top line and 9 equal parts on the bottom line. Mark 1/3.
+- **pre-2** (quick): Write 4/10 in its simplest form.
+  - S: Find the biggest number that divides 4 and 10. Divide the numerator and the denominator by it.
+- **exit-1** (pill): Write 6/10 in its simplest form.
+  - M: Make 6/10 with 1/10 fraction strip pieces, under a 1 whole strip.
+  - M: Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.
+  - S: List the factors. 6: 1, 2, 3, 6. 10: 1, 2, 5, 10.
+  - S: On the bar, 6/10 is shaded. Each gold group is 2 parts.
+  - S: The biggest number in both lists is 2. Divide the numerator and the denominator by 2.
+  - S: So write the fraction in its simplest form.
+
+## g5-multiply-fractions-by-fractions
+- **warm-3** (quick): FractionsWrite 6/8 in simplest form.
+  - S: Find the biggest number that divides 6 and 8. Divide the numerator and the denominator by it.
+- **pre-2** (quick): Write 6/40 in simplest form.
+  - S: Find the biggest number that divides 6 and 40. Divide the numerator and the denominator by it.
+
+## g5-multiply-fractions-by-integers
+- **warm-1** (quick): FractionsWrite 9 twelfths in simplest form.
+  - S: Find the biggest number that divides 9 and 12. Divide the numerator and the denominator by it.

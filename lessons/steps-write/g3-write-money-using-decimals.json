@@ -1,0 +1,469 @@
+{
+ "ido-0": {
+  "goal": "We find: the amount in riyals and dirhams, then as a decimal.",
+  "steps": [
+   "Count the notes: QR 3.",
+   "Count the coins, the biggest first: 25, 35, 45 dh.",
+   "Write QR 3 and 45 dh.",
+   "The dirhams go after the point: 3.45.",
+   "So QR 3 and 45 dh = QR 3.45."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 45 dh is 0.45 of a riyal.",
+  "say": [
+   "Notes: QR 3.",
+   "Coins: 45 dh.",
+   "QR 3.45."
+  ],
+  "answer": "QR 3 and 45 dh = QR 3.45.",
+  "note": "The coins are only in the picture; the guide counts 25, 35, 45 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: the amount as a decimal.",
+  "steps": [
+   "Count the notes: QR 10, QR 15.",
+   "Count the coins, the biggest first: they make 90 dh.",
+   "QR 15 and 90 dh. The dirhams go after the point.",
+   "So the amount is QR 15.90."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 90 dh is 0.90.",
+  "say": [
+   "Notes: QR 15.",
+   "Coins: 90 dh.",
+   "QR 15.90."
+  ],
+  "answer": "The amount is QR 15.90.",
+  "note": "The coins are only in the picture; the key gives QR 15.90."
+ },
+ "youdo-0": {
+  "goal": "We find: the amount as a decimal.",
+  "steps": [
+   "Count the notes: QR 5, QR 6.",
+   "Count the coins, the biggest first: they make 62 dh.",
+   "QR 6 and 62 dh. The dirhams go after the point.",
+   "So the amount is QR 6.62."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 62 dh is 0.62.",
+  "say": [
+   "Notes: QR 6.",
+   "Coins: 62 dh.",
+   "QR 6.62."
+  ],
+  "answer": "The amount is QR 6.62.",
+  "note": "The coins are only in the picture; the key gives QR 6.62."
+ },
+ "youdo-5": {
+  "goal": "We find: notes and coins that show QR 6.46.",
+  "steps": [
+   "QR 6.46 is QR 6 and 46 dh.",
+   "Notes for QR 6: QR 5 and QR 1.",
+   "Coins for 46 dh: 25, 10, 10, 1. Count on: 25, 35, 45, 46.",
+   "So draw QR 5, QR 1, 25 dh, 10 dh, 10 dh and 1 dh."
+  ],
+  "why": "QR 5 + QR 1 = QR 6, and 25 + 10 + 10 + 1 = 46 dh.",
+  "say": [
+   "QR 6 and 46 dh.",
+   "Notes: QR 5, QR 1.",
+   "Coins make 46 dh."
+  ],
+  "answer": "Draw QR 5, QR 1, 25 dh, 10 dh, 10 dh and 1 dh."
+ },
+ "pre-0": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, 100.",
+   "So 100 dirhams make QR 1."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is 1 riyal.",
+  "say": [
+   "2 coins of 50 dh.",
+   "50, 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "100 dirhams make QR 1."
+ },
+ "warm-1": {
+  "goal": "We find: 7 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 7 tenths = 0.7."
+  ],
+  "why": "7 tenths is 7 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "7 tenths is 0.7."
+  ],
+  "answer": "7 tenths = 0.7."
+ },
+ "pre-1": {
+  "goal": "We find: 45 hundredths as a decimal.",
+  "steps": [
+   "10 hundredths make 1 tenth. 45 hundredths is 4 tenths and 5 hundredths.",
+   "Write 4 in the tenths and 5 in the hundredths.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 45 hundredths = 0.45."
+  ],
+  "why": "10 hundredths make 1 tenth, so 45 hundredths is 4 tenths and 5 hundredths.",
+  "say": [
+   "10 hundredths make 1 tenth.",
+   "4 tenths and 5 hundredths.",
+   "It is 0.45."
+  ],
+  "answer": "45 hundredths = 0.45."
+ },
+ "pre-2": {
+  "goal": "We find: 3 tenths and 2 hundredths as a decimal.",
+  "steps": [
+   "3 tenths: write 3 in the tenths column.",
+   "2 hundredths: write 2 in the hundredths column.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 3 tenths and 2 hundredths = 0.32."
+  ],
+  "why": "Tenths come first after the point, then hundredths.",
+  "say": [
+   "Tenths first after the point.",
+   "Then hundredths.",
+   "It is 0.32."
+  ],
+  "answer": "3 tenths and 2 hundredths = 0.32."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 345 rounded to the nearest 10.",
+  "steps": [
+   "345 is between 340 and 350.",
+   "Mark halfway: 345.",
+   "345 is exactly halfway.",
+   "Halfway rounds up to 350.",
+   "So 345 rounds to 350."
+  ],
+  "why": "345 is exactly halfway between 340 and 350, and halfway rounds up.",
+  "say": [
+   "345 is between 340 and 350.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "345 rounds to 350."
+  ],
+  "answer": "345 rounds to 350."
+ },
+ "warm-2": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The minute hand goes all the way around the clock.",
+   "Count in 5s for the 12 numbers: 5, 10, 15 ... 55, 60.",
+   "So 1 hour is 60 minutes."
+  ],
+  "why": "12 groups of 5 minutes is 60 minutes.",
+  "say": [
+   "Count in 5s.",
+   "12 × 5 = 60.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "There are 60 minutes in 1 hour."
+ },
+ "wedo-1": {
+  "goal": "We find: QR 8 and 60 dh, and QR 8 and 6 dh, as decimals.",
+  "steps": [
+   "Riyals go before the point: 8.",
+   "60 dh is 6 tenths and 0 hundredths: .60.",
+   "6 dh is 0 tenths and 6 hundredths: .06.",
+   "So QR 8 and 60 dh = QR 8.60. QR 8 and 6 dh = QR 8.06."
+  ],
+  "why": "10 dh is 1 tenth of QR 1 and 1 dh is 1 hundredth.",
+  "say": [
+   "60 dh is 6 tenths.",
+   "6 dh is 6 hundredths.",
+   "QR 8.60 and QR 8.06."
+  ],
+  "answer": "QR 8 and 60 dh = QR 8.60. QR 8 and 6 dh = QR 8.06."
+ },
+ "wedo-3": {
+  "goal": "We decide: is QR 1 and 1 dh = QR 1.1?",
+  "steps": [
+   "100 dh make QR 1. 1 dh is 1 hundredth.",
+   "QR 1 and 1 dh: 1 one, 0 tenths, 1 hundredth.",
+   "QR 1.1 has 1 tenth. That is QR 1 and 10 dh.",
+   "So circle False. QR 1 and 1 dh = QR 1.01."
+  ],
+  "why": "1 dh is 1 hundredth, so the 1 goes in the second place.",
+  "say": [
+   "1 dh is 1 hundredth.",
+   "There are 0 tenths.",
+   "It is QR 1.01."
+  ],
+  "answer": "False. QR 1 and 1 dh = QR 1.01.",
+  "keep": [-1, [{"k": "money", "items": ["QR 1", "1 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh"]}], 2, 0, [{"k": "tab", "rows": [["QR 1 and 1 dh", "1.01"], ["QR 1 and 10 dh", "1.10"]]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: QR 4 and 38 dh, and QR 12 and 9 dh, as decimals.",
+  "steps": [
+   "Riyals go before the point. Dirhams take 2 places after it.",
+   "38 dh is 3 tenths and 8 hundredths: 4.38.",
+   "9 dh is 0 tenths and 9 hundredths: 12.09.",
+   "So we write QR 4.38 and QR 12.09."
+  ],
+  "why": "1 dh is 1 hundredth of QR 1, so 9 dh is .09.",
+  "say": [
+   "38 dh is .38.",
+   "9 dh is .09.",
+   "QR 4.38 and QR 12.09."
+  ],
+  "answer": "QR 4 and 38 dh = QR 4.38. QR 12 and 9 dh = QR 12.09."
+ },
+ "youdo-3": {
+  "goal": "We find: which one shows QR 7 and 40 dh?",
+  "steps": [
+   "QR 7 goes before the point.",
+   "40 dh is 4 tenths and 0 hundredths: .40.",
+   "a) QR 7.04 is QR 7 and 4 dh. No.",
+   "c) QR 74 and d) QR 0.74 do not have 7 ones. No.",
+   "So circle b) QR 7.40."
+  ],
+  "why": "40 dh is 4 tens of dirhams, so the 4 is in the tenths.",
+  "say": [
+   "7 before the point.",
+   "40 dh is .40.",
+   "It is QR 7.40."
+  ],
+  "answer": "b) QR 7.40 shows QR 7 and 40 dh.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["7.??"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["7.40"], "hl": ["t", "h"]}, 1, 2, {"k": "cards", "items": ["a) QR 7.04", "b) QR 7.40", "c) QR 74", "d) QR 0.74"], "now": [1], "dim": [0, 2, 3], "w": 2}]
+ },
+ "youdo-4": {
+  "goal": "We find: all the ways that show 25 dirhams.",
+  "steps": [
+   "a) QR 0.25 is 25 hundredths: 25 dh. Yes.",
+   "b) 1 hundredth of QR 1 is 1 dh. 25 hundredths is 25 dh. Yes.",
+   "c) QR 25 is 25 riyals. No.",
+   "d) QR 0.52 is 52 dh. No.",
+   "So circle a) and b)."
+  ],
+  "why": "1 dh is 1 hundredth of QR 1.",
+  "say": [
+   "1 dh is 1 hundredth.",
+   "QR 0.25 is 25 dh.",
+   "QR 0.52 is 52 dh."
+  ],
+  "answer": "a) and b) show 25 dirhams."
+ },
+ "youdo-6": {
+  "goal": "We find: Ahmed's money first, and after the 0.50 coin.",
+  "steps": [
+   "3 coins of 25 dh: 25 + 25 + 25 = 75 dh.",
+   "QR 5 and 75 dh = QR 5.75.",
+   "75 dh + 50 dh = 125 dh.",
+   "125 dh = QR 1 and 25 dh. QR 5 + QR 1 = QR 6.",
+   "So he has QR 5.75. Now he has QR 6.25."
+  ],
+  "why": "5.75 + 0.50 = 6.25.",
+  "say": [
+   "3 × 25 = 75.",
+   "75 + 50 = 125.",
+   "125 dh is QR 1.25.",
+   "Now it is QR 6.25."
+  ],
+  "answer": "He has QR 5.75. Now he has QR 6.25.",
+  "keep": [[{"k": "money", "items": ["25 dh", "25 dh", "25 dh"]}, {"k": "eq", "rows": ["25 + 25 + 25 = 75 dh"]}], [{"k": "money", "items": ["QR 5", "25 dh", "25 dh", "25 dh"]}, {"k": "eq", "rows": ["QR 5 and 75 dh = QR 5.75"]}], [{"k": "money", "items": ["25 dh", "25 dh", "25 dh", "50 dh"]}, {"k": "eq", "rows": ["75 dh + 50 dh = 125 dh"]}], {"k": "eq", "rows": ["125 dh = QR 1 and 25 dh", "QR 5 + QR 1 = QR 6"]}, [{"k": "tab", "rows": [["first", "QR 5.75"], ["now", "QR 6.25"]], "hc": [1]}]]
+ },
+ "youdo-7": {
+  "goal": "We decide: can we make QR 1.50 with 3 coins?",
+  "steps": [
+   "QR 1.50 is 150 dh.",
+   "Try 3 coins of 50 dh.",
+   "50 + 50 + 50 = 150 dh.",
+   "So circle True. 3 coins of 0.50 make QR 1.50."
+  ],
+  "why": "0.50 + 0.50 + 0.50 = 1.50.",
+  "say": [
+   "QR 1.50 is 150 dh.",
+   "50, 100, 150.",
+   "It is true."
+  ],
+  "answer": "True, because 0.50 + 0.50 + 0.50 = QR 1.50."
+ },
+ "ido-1": {
+  "goal": "We find: the shaded amount in dh, in hundredths and in QR.",
+  "steps": [
+   "Count the full columns: 4 × 10 = 40.",
+   "Add the other 5 squares to 40.",
+   "1 dh is 1 hundredth of QR 1.",
+   "So 40 + 5 = 45. 45 dh = 45 hundredths of QR 1 = QR 0.45."
+  ],
+  "why": "QR 1 is 100 dh. Each dirham is 1 hundredth of a riyal, so dirhams take 2 places after the point.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "45 dh is 45 hundredths.",
+   "It is QR 0.45."
+  ],
+  "answer": "45 dh = 45 hundredths of QR 1 = QR 0.45.",
+  "pic": {
+   "fp": "1vxq8wj",
+   "make": [
+    ["Take a QR 1 note and a hundred square. Both show QR 1. QR 1 = 100 dh.", [{"k": "money", "items": ["QR 1"]}, {"k": "sq100", "n": 0}]],
+    ["Each small square is 1 dh. Color 1 column. How many dh?", {"k": "sq100", "n": 10}],
+    ["1 column is 10 dh. Color 4 columns. How many dh?", {"k": "sq100", "n": 40}],
+    ["4 columns are 40 dh. Color 5 more squares. Say how many dh in all.", {"k": "sq100", "n": 40, "n2": 5}]
+   ],
+   "see": [
+    ["Look at the big square. It is QR 1. Each small square is 1 dh.", {"k": "own", "marks": [["path", "M4,4 h17 v17 h-17 Z", "r"]], "crop": [-6, -6, 190, 190]}],
+    ["Count the full blue columns. Each column is 10 dh. How many dh?", {"k": "own", "marks": [["path", "M4,4 h68 v170 h-68 Z", "r"]], "crop": [-6, -6, 190, 190]}],
+    ["4 full columns are 40 dh. Now count the other blue squares.", [{"k": "own", "marks": [["path", "M72,4 h17 v85 h-17 Z", "r"]], "crop": [-6, -6, 190, 190], "h": 200}, {"k": "eq", "rows": ["40 dh + ? dh"]}]],
+    ["There are 5 more: 5 dh. How many dh in all?", [{"k": "own", "marks": [["path", "M4,4 h68 v170 h-68 Z", "r"], ["path", "M72,4 h17 v85 h-17 Z", "r"]], "crop": [-6, -6, 190, 190], "h": 200}, {"k": "eq", "rows": ["40 dh + 5 dh = ? dh"]}]],
+    ["1 column is 1 tenth of QR 1. Which digit goes in the tenths place?", [{"k": "own", "marks": [["path", "M4,4 h68 v170 h-68 Z", "r"]], "crop": [-6, -6, 190, 190], "h": 200}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"], "hl": ["t"]}]],
+    ["4 columns: write 4 tenths. 1 small square is 1 hundredth. Which digit goes in the hundredths place?", [{"k": "own", "marks": [["path", "M72,4 h17 v85 h-17 Z", "r"]], "crop": [-6, -6, 190, 190], "h": 200}, {"k": "pv", "cols": "O . t h", "rows": ["0.4?"], "hl": ["h"]}]],
+    ["So write the dirhams, the hundredths and the decimal.", [{"k": "own", "crop": [-6, -6, 190, 190], "h": 200}, {"k": "eq", "rows": ["? dh = ? hundredths of QR 1", "QR ?"]}]]
+   ]
+  },
+  "fill": ["45", "45", "0.45"]
+ },
+ "ido-2": {
+  "goal": "We find: QR 2 and 5 dh as a decimal.",
+  "steps": [
+   "QR 2 is 2 ones. Write 2 before the point.",
+   "5 dh is less than 10 dh. Write 0 in the tenths place.",
+   "5 dh is 5 hundredths. Write 5 in the hundredths place.",
+   "So QR 2 and 5 dh = QR 2.05."
+  ],
+  "why": "Dirhams are hundredths of a riyal. The 0 holds the tenths place.",
+  "say": [
+   "2 riyals before the point.",
+   "0 tenths, 5 hundredths.",
+   "It is QR 2.05."
+  ],
+  "answer": "QR 2 and 5 dh = QR 2.05.",
+  "pic": {
+   "fp": "1i5igvf",
+   "make": [
+    ["Take 2 notes of QR 1 and 5 dh in 1 dh pieces.", {"k": "gk", "p": [["mon", ["n1", "n1"]], ["cu", [[5, "y"]], {"per": 11, "lab": "1 dh each"}]]}],
+    ["Make QR 2 on a place value chart. Put 2 counters in the ones.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2}]}],
+    ["QR 1 = 100 dh, so 1 dh is 1 hundredth of QR 1. Where do 5 dh go?", [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 2}]}, {"k": "cards", "items": ["1 dh = 1 hundredth"]}]],
+    ["Put 5 counters in the hundredths. Look at the tenths. Which digit shows an empty column?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 5}], "hl": ["t"]}]
+   ],
+   "see": [
+    ["Look at the money: 2 notes of QR 1 and a 5 dh coin.", {"k": "own", "marks": [["fill", 277, 29, 52, 32, "w"], ["t", 303, 45, "5 dh", "n", 22]], "crop": [-8, 0, 358, 92]}],
+    ["Count the riyals. Which digit goes before the point?", [{"k": "own", "marks": [["fill", 277, 29, 52, 32, "w"], ["t", 303, 45, "5 dh", "n", 22], ["path", "M2,8 h258 v74 h-258 Z", "r"]], "crop": [-8, 0, 358, 92], "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["?.??"], "hl": ["O"]}]],
+    ["QR 2 is 2 ones. Now look at the tenths. 1 tenth is 10 dh. Do we have 10 dh?", [{"k": "own", "marks": [["fill", 277, 29, 52, 32, "w"], ["t", 303, 45, "5 dh", "n", 22], ["path", "M265,6 h76 v78 h-76 Z", "r"]], "crop": [-8, 0, 358, 92], "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["2.??"], "hl": ["t"]}]],
+    ["5 dh is less than 10 dh. There are no tenths. Which digit holds this place?", [{"k": "own", "marks": [["fill", 277, 29, 52, 32, "w"], ["t", 303, 45, "5 dh", "n", 22], ["path", "M265,6 h76 v78 h-76 Z", "r"]], "crop": [-8, 0, 358, 92], "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["2.??"], "hl": ["t"]}]],
+    ["Write 0 tenths. 1 dh is 1 hundredth of QR 1. Which digit goes in the hundredths place?", [{"k": "own", "marks": [["fill", 277, 29, 52, 32, "w"], ["t", 303, 45, "5 dh", "n", 22], ["path", "M265,6 h76 v78 h-76 Z", "r"]], "crop": [-8, 0, 358, 92], "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["2.0?"], "hl": ["h"]}]],
+    ["So write the amount. Use 2 places after the point.", [{"k": "own", "marks": [["fill", 277, 29, 52, 32, "w"], ["t", 303, 45, "5 dh", "n", 22]], "crop": [-8, 0, 358, 92], "h": 120}, {"k": "eq", "rows": ["QR 2 and 5 dh = QR ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the amount at A.",
+  "steps": [
+   "The line has 10 equal jumps. 100 ÷ 10 = 10. Each jump is 10 dh.",
+   "A is 7 jumps from 0.",
+   "Multiply the jumps by 10 dh. Write dirhams with 2 places after the point.",
+   "So 7 × 10 = 70. A is 70 dh = QR 0.70."
+  ],
+  "why": "QR 1 is 100 dh, so each of the 10 jumps is 10 dh.",
+  "say": [
+   "Each jump is 10 dh.",
+   "7 jumps make 70 dh.",
+   "A is QR 0.70."
+  ],
+  "answer": "A = QR 0.70 (70 dh).",
+  "pic": {
+   "fp": "rxdlot",
+   "make": [
+    ["Make a floor line from QR 0 to QR 1. Make 10 equal jumps. QR 1 = 100 dh.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "jumps": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""], [70, 80, ""], [80, 90, ""], [90, 100, ""]]}],
+    ["Share 100 dh into 10 equal jumps. How many dh is 1 jump?", [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "jumps": [[0, 10, "?"]]}, {"k": "eq", "rows": ["100 ÷ 10 = ?"]}]],
+    ["1 jump is 10 dh. Put a 10 dh coin on the first jump.", [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "jumps": [[0, 10, "10 dh"]]}, {"k": "money", "items": ["10 dh"]}]],
+    ["Point A is at this mark. Jump from 0 to A. Count in tens: 10, 20, ...", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "jumps": [[0, 10, "10"], [10, 20, "10"]], "pts": [[70, "A", "r"]]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from QR 0 to QR 1. The arrow is A.", {"k": "own", "crop": [0, -6, 520, 166]}],
+    ["The line has 10 equal jumps. QR 1 is 100 dh. How many dh is 1 jump?", [{"k": "own", "marks": [["path", "M40,78 Q62,44 84,78", "r"], ["path", "M84,78 Q106,44 128,78", "r"], ["path", "M128,78 Q150,44 172,78", "r"], ["path", "M172,78 Q194,44 216,78", "r"], ["path", "M216,78 Q238,44 260,78", "r"], ["path", "M260,78 Q282,44 304,78", "r"], ["path", "M304,78 Q326,44 348,78", "r"], ["path", "M348,78 Q370,44 392,78", "r"], ["path", "M392,78 Q414,44 436,78", "r"], ["path", "M436,78 Q458,44 480,78", "r"]], "crop": [0, -6, 520, 166]}, {"k": "eq", "rows": ["100 ÷ 10 = ?"]}]],
+    ["1 jump is 10 dh.", [{"k": "own", "marks": [["path", "M40,78 Q62,44 84,78", "r"], ["t", 62, 40, "10 dh", "r", 20]], "crop": [0, -6, 520, 166]}, {"k": "eq", "rows": ["100 ÷ 10 = 10"]}]],
+    ["Count the jumps from 0 to A. How many jumps?", {"k": "own", "marks": [["path", "M40,78 Q62,44 84,78", "r"], ["path", "M84,78 Q106,44 128,78", "r"], ["path", "M128,78 Q150,44 172,78", "r"], ["path", "M172,78 Q194,44 216,78", "r"], ["path", "M216,78 Q238,44 260,78", "r"], ["path", "M260,78 Q282,44 304,78", "r"], ["path", "M304,78 Q326,44 348,78", "r"]], "crop": [0, -6, 520, 166]}],
+    ["There are 7 jumps of 10 dh. How many dh is this?", [{"k": "own", "marks": [["path", "M40,78 Q62,44 84,78", "r"], ["path", "M84,78 Q106,44 128,78", "r"], ["path", "M128,78 Q150,44 172,78", "r"], ["path", "M172,78 Q194,44 216,78", "r"], ["path", "M216,78 Q238,44 260,78", "r"], ["path", "M260,78 Q282,44 304,78", "r"], ["path", "M304,78 Q326,44 348,78", "r"], ["t", 62, 112, "1", "r", 20], ["t", 106, 112, "2", "r", 20], ["t", 150, 112, "3", "r", 20], ["t", 194, 112, "4", "r", 20], ["t", 238, 112, "5", "r", 20], ["t", 282, 112, "6", "r", 20], ["t", 326, 112, "7", "r", 20]], "crop": [0, -6, 520, 166]}, {"k": "eq", "rows": ["7 × 10 dh = ? dh"]}]],
+    ["1 dh is 1 hundredth of QR 1. Dirhams take 2 places after the point.", [{"k": "own", "marks": [["path", "M40,78 Q62,44 84,78", "r"], ["path", "M84,78 Q106,44 128,78", "r"], ["path", "M128,78 Q150,44 172,78", "r"], ["path", "M172,78 Q194,44 216,78", "r"], ["path", "M216,78 Q238,44 260,78", "r"], ["path", "M260,78 Q282,44 304,78", "r"], ["path", "M304,78 Q326,44 348,78", "r"]], "crop": [0, -6, 520, 166]}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"]}]],
+    ["So write the amount at A as a decimal.", [{"k": "own", "marks": [["path", "M40,78 Q62,44 84,78", "r"], ["path", "M84,78 Q106,44 128,78", "r"], ["path", "M128,78 Q150,44 172,78", "r"], ["path", "M172,78 Q194,44 216,78", "r"], ["path", "M216,78 Q238,44 260,78", "r"], ["path", "M260,78 Q282,44 304,78", "r"], ["path", "M304,78 Q326,44 348,78", "r"]], "crop": [0, -6, 520, 166]}, {"k": "eq", "rows": ["A = QR ?"]}]]
+   ]
+  },
+  "fill": ["0.70"]
+ },
+ "youdo-2": {
+  "goal": "We find: the shaded amount in QR.",
+  "steps": [
+   "Count the full columns: 7 × 10 = 70.",
+   "Add the other 6 squares to 70.",
+   "1 dh is 1 hundredth of QR 1.",
+   "So 70 + 6 = 76. 76 dh = 76 hundredths of QR 1 = QR 0.76."
+  ],
+  "why": "QR 1 is 100 dh. Each dirham is 1 hundredth of a riyal.",
+  "say": [
+   "7 columns make 70 dh.",
+   "6 more make 76 dh.",
+   "It is QR 0.76."
+  ],
+  "answer": "The shaded amount is QR 0.76.",
+  "pic": {
+   "fp": "k6g5ce",
+   "make": [
+    ["The hundred square is QR 1. Each small square is 1 dh. Color 1 column. How many dh?", {"k": "sq100", "n": 10}],
+    ["1 column is 10 dh. Color 7 columns. How many dh?", {"k": "sq100", "n": 70}],
+    ["7 columns are 70 dh. Color 6 more squares. Say how many dh in all.", {"k": "sq100", "n": 70, "n2": 6}]
+   ],
+   "see": [
+    ["Look at the big square. It is QR 1. Each small square is 1 dh.", {"k": "own", "marks": [["path", "M4,4 h15 v15 h-15 Z", "r"]], "crop": [-6, -6, 170, 170]}],
+    ["Count the full blue columns. Each column is 10 dh. How many dh?", {"k": "own", "marks": [["path", "M4,4 h105 v150 h-105 Z", "r"]], "crop": [-6, -6, 170, 170]}],
+    ["7 full columns are 70 dh. Now count the other blue squares.", [{"k": "own", "marks": [["path", "M109,4 h15 v90 h-15 Z", "r"]], "crop": [-6, -6, 170, 170], "h": 200}, {"k": "eq", "rows": ["70 dh + ? dh"]}]],
+    ["There are 6 more: 6 dh. How many dh in all?", [{"k": "own", "marks": [["path", "M4,4 h105 v150 h-105 Z", "r"], ["path", "M109,4 h15 v90 h-15 Z", "r"]], "crop": [-6, -6, 170, 170], "h": 200}, {"k": "eq", "rows": ["70 dh + 6 dh = ? dh"]}]],
+    ["1 column is 1 tenth of QR 1. Which digit goes in the tenths place?", [{"k": "own", "marks": [["path", "M4,4 h105 v150 h-105 Z", "r"]], "crop": [-6, -6, 170, 170], "h": 200}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"], "hl": ["t"]}]],
+    ["7 columns: write 7 tenths. 1 small square is 1 hundredth. Which digit goes in the hundredths place?", [{"k": "own", "marks": [["path", "M109,4 h15 v90 h-15 Z", "r"]], "crop": [-6, -6, 170, 170], "h": 200}, {"k": "pv", "cols": "O . t h", "rows": ["0.7?"], "hl": ["h"]}]],
+    ["So write the shaded amount in QR.", [{"k": "own", "crop": [-6, -6, 170, 170], "h": 200}, {"k": "eq", "rows": ["? dh = QR ?"]}]]
+   ]
+  },
+  "fill": ["76", "0.76"]
+ },
+ "exit-0": {
+  "goal": "We find: QR 6 and 30 dh as a decimal.",
+  "steps": [
+   "Show QR 6 and 30 dh.",
+   "QR 1 is 100 dh. So 30 dh is 30 hundredths of a riyal.",
+   "Write the riyals first: 6. Then the point, then 2 places for the dirhams.",
+   "So QR 6 and 30 dh = QR 6.30."
+  ],
+  "why": "The riyals go before the point. The dirhams go after it, in 2 places.",
+  "say": [
+   "6 riyals go before the point.",
+   "30 dirhams go after the point.",
+   "QR 6.30."
+  ],
+  "answer": "QR 6.30",
+  "keep": [[{"k": "money", "items": ["QR 5", "QR 1", "25 dh", "5 dh"]}, {"k": "eq", "rows": ["QR 6 and 30 dh"]}], [{"k": "money", "items": ["QR 5", "QR 1", "25 dh", "5 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh", "30 dh = 30/100 of QR 1"], "size": 30}], {"k": "pv", "cols": "O . t h", "rows": ["6.??"]}, [{"k": "pv", "cols": "O . t h", "rows": ["6.30"]}, {"k": "gk", "p": [["eq", "QR 6 and 30 dh = {b:QR 6.30}", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: QR 9 and 4 dh as a decimal.",
+  "steps": [
+   "Show QR 9 and 4 dh.",
+   "QR 1 is 100 dh. So 4 dh is 4 hundredths of a riyal.",
+   "Write 9, then the point. 4 dh is less than 10 dh: write 0 in the tenths place.",
+   "So write 4 in the hundredths place: QR 9.04."
+  ],
+  "why": "4 dirhams is 4 hundredths. The 0 keeps the tenths place.",
+  "say": [
+   "9 riyals go before the point.",
+   "0 tenths and 4 hundredths.",
+   "QR 9.04."
+  ],
+  "answer": "QR 9.04",
+  "keep": [[{"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "1 dh", "1 dh", "1 dh", "1 dh"]}, {"k": "eq", "rows": ["QR 9 and 4 dh"]}], [{"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "1 dh", "1 dh", "1 dh", "1 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh", "4 dh = 4/100 of QR 1"], "size": 30}], {"k": "pv", "cols": "O . t h", "rows": ["9.0?"]}, [{"k": "pv", "cols": "O . t h", "rows": ["9.04"]}, {"k": "gk", "p": [["eq", "QR 9 and 4 dh = {b:QR 9.04}", 38]]}]]
+ }
+}

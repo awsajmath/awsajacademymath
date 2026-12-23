@@ -1,0 +1,515 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Think 5 − 2 = 3.",
+   "3 tens is 30.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "5 − 2 = 3, so 5 tens − 2 tens = 3 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "20 is 2 tens.",
+   "5 − 2 = 3.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 25 dh, 10 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 36 dh.",
+   "So the total is 36 dh."
+  ],
+  "why": "25 + 10 + 1 = 36 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 36.",
+   "It is 36 dh."
+  ],
+  "answer": "The total is 36 dh."
+ },
+ "pre-0": {
+  "goal": "We find: the total of 10 dh, 10 dh and 10 dh.",
+  "steps": [
+   "Count the 10 dh coins in 10s: 10, 20, 30 dh.",
+   "So the total is 30 dh."
+  ],
+  "why": "10 + 10 + 10 = 30 dh.",
+  "say": [
+   "Count in 10s: 10, 20, 30.",
+   "It is 30 dh."
+  ],
+  "answer": "The total is 30 dh."
+ },
+ "pre-1": {
+  "goal": "We find: the greater number, 56 or 65.",
+  "steps": [
+   "Compare the tens: 5 and 6.",
+   "5 is less than 6.",
+   "So 65 is greater. Circle 65."
+  ],
+  "why": "The first different column decides: 6 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "65 is greater."
+  ],
+  "answer": "65 is the greater number."
+ },
+ "exit-1": {
+  "goal": "We decide: who has more, Sara or Ali?",
+  "steps": [
+   "Sara has 30 dirhams.",
+   "Ali has 3 riyals. 1 riyal is 100 dirhams.",
+   "QR 3 is 300 dh.",
+   "300 is more than 30.",
+   "So Ali has more. Circle Ali."
+  ],
+  "why": "A riyal is worth more than a dirham.",
+  "say": [
+   "1 riyal is 100 dirhams.",
+   "QR 3 is 300 dh.",
+   "Ali has more."
+  ],
+  "answer": "Ali has more.",
+  "keep": [-1, {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "Sara: 30 dh"}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1"]], ["b10", 1, 0, 0, {"lab": "QR 1 = 100 dh"}]]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "Ali: QR 3 = 300 dh"}]]}, 3, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30 dh"}], ["b10", 3, 0, 0, {"lab": "300 dh"}], {"gap": 60}], ["opt", [["Sara", "dim"], ["Ali", "now"]]]]}]
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for the two amounts.",
+  "steps": [
+   "Riyals first: QR 5 and QR 2.",
+   "5 is more than 2.",
+   "The dirhams are the same: 67 and 67.",
+   "So write >: QR 5 and 67 dh > QR 2 and 67 dh."
+  ],
+  "why": "More riyals and the same dirhams is more money.",
+  "say": [
+   "Look at the riyals first.",
+   "5 is more than 2.",
+   "Write the sign >."
+  ],
+  "answer": "QR 5 and 67 dh > QR 2 and 67 dh."
+ },
+ "pre-2": {
+  "goal": "We find: the riyal note.",
+  "steps": [
+   "QR means riyals. dh means dirhams.",
+   "The riyal money here is a paper note.",
+   "So circle QR 5."
+  ],
+  "why": "QR 5 is paper money. 5 dh is a coin.",
+  "say": [
+   "QR 5 is a note.",
+   "5 dh is a coin."
+  ],
+  "answer": "The riyal note is QR 5."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for the two amounts.",
+  "steps": [
+   "Riyals first: QR 10 and QR 10. They are the same.",
+   "Now the dirhams: 9 and 20.",
+   "9 is less than 20.",
+   "So write <: QR 10 and 9 dh < QR 10 and 20 dh."
+  ],
+  "why": "The riyals are the same, and the dirhams decide.",
+  "say": [
+   "The riyals are the same.",
+   "9 is less than 20.",
+   "Write the sign <."
+  ],
+  "answer": "QR 10 and 9 dh < QR 10 and 20 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["A", "10", "9"], ["B", "10", "20"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "{r:QR 10 and 9 dh}  <  {b:QR 10 and 20 dh}", 32]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for the two amounts.",
+  "steps": [
+   "Riyals first: QR 3 and QR 3. They are the same.",
+   "Now the dirhams: 20 and 27.",
+   "20 is less than 27.",
+   "So write <: QR 3 and 20 dh < QR 3 and 27 dh."
+  ],
+  "why": "The riyals are the same, and the dirhams decide.",
+  "say": [
+   "The riyals are the same.",
+   "20 is less than 27.",
+   "Write the sign <."
+  ],
+  "answer": "QR 3 and 20 dh < QR 3 and 27 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["row", ["opt", ["QR 3 and 20 dh"], {"z": 28}], ["eq", "{b:<}", 50], ["opt", ["QR 3 and 27 dh"], {"z": 28}], {"gap": 16}]]}]
+ },
+ "wedo-2": {
+  "goal": "We decide: who has more, Bilal or Amal?",
+  "steps": [
+   "Bilal has 23 dirhams. Amal has 23 riyals.",
+   "The numbers are the same, but the units are not.",
+   "1 riyal is 100 dirhams. It is worth more than 1 dirham.",
+   "So Amal has more. Circle Amal."
+  ],
+  "why": "A riyal is worth more than a dirham.",
+  "say": [
+   "Look at the units.",
+   "A riyal is worth more.",
+   "Amal has more."
+  ],
+  "answer": "Amal has more, because a riyal is worth more than a dirham."
+ },
+ "wedo-3": {
+  "goal": "We find: which amounts are more than 50 dh?",
+  "steps": [
+   "25 is less than 50. No.",
+   "60 is more than 50. Yes.",
+   "QR 1 is 100 dh. 100 is more than 50. Yes.",
+   "45 is less than 50. No.",
+   "So circle 60 dh and QR 1."
+  ],
+  "why": "QR 1 is 100 dh. Change it to dirhams first, then compare.",
+  "say": [
+   "60 is more than 50.",
+   "QR 1 is 100 dh.",
+   "Circle 60 dh and QR 1."
+  ],
+  "answer": "60 dh and QR 1 are more than 50 dh."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for 35 dh and 53 dh.",
+  "steps": [
+   "35 has 3 tens. 53 has 5 tens.",
+   "3 tens is less than 5 tens.",
+   "So write <: 35 dh < 53 dh."
+  ],
+  "why": "The unit is the same, and the tens decide.",
+  "say": [
+   "3 tens is less than 5.",
+   "35 is less than 53."
+  ],
+  "answer": "35 dh < 53 dh.",
+  "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 3, 5, {"lab": "35 dh"}], ["b10", 0, 5, 3, {"lab": "53 dh"}], {"gap": 60}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "5"], ["5", "3"]], {"hl": 0, "names": ["35 dh", "53 dh"]}], ["eq", "{r:35 dh} < {b:53 dh}"]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the greatest amount.",
+  "steps": [
+   "Riyals first: 2, 5, 2 and 5. 5 is the most.",
+   "b) and d) have QR 5.",
+   "Now dirhams: b) has 2 dh. d) has 20 dh.",
+   "20 is more than 2.",
+   "So circle d) QR 5 and 20 dh."
+  ],
+  "why": "Riyals are worth more, and we compare them first.",
+  "say": [
+   "Look at the riyals first.",
+   "Then look at the dirhams.",
+   "d) is the greatest."
+  ],
+  "answer": "d) QR 5 and 20 dh is the greatest amount."
+ },
+ "youdo-6": {
+  "goal": "We find: who has more, and how much more?",
+  "steps": [
+   "Count Ali's coins: 25, 50, 60. Ali has 60 dh.",
+   "Count Sara's coins: 50, 55. Sara has 55 dh.",
+   "60 is more than 55. Ali has more.",
+   "Count on from 55 to 60. How much more?",
+   "So Ali has 5 dh more than Sara."
+  ],
+  "why": "Count on from 55 to 60: that is 5 more.",
+  "say": [
+   "Ali has 60 dh.",
+   "Sara has 55 dh.",
+   "Ali has 5 dh more."
+  ],
+  "answer": "Ali has 60 dh and Sara has 55 dh. Ali has 5 dh more.",
+  "keep": [{"k": "gk", "p": [["mon", ["c25", "c25", "c10"]], ["nl", 0, 70, 5, {"j": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"]], "l": [0, 25, 50, 60]}]]}, {"k": "gk", "p": [["mon", ["c50", "c5"]], ["nl", 0, 70, 5, {"j": [[0, 50, "+50"], [50, 55, "+5"]], "l": [0, 50, 55]}]]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[60, "60 dh", "r"]]}, {"lab": "Sara", "parts": [[55, "55 dh", "b"], [5, "?", "e", "d"]]}]}, {"k": "gk", "p": [["nl", 50, 62, 1, {"j": [[55, 60, "?", 1]], "m": {"55": "b", "60": "r"}, "l": [50]}]]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[60, "60 dh", "r"]]}, {"lab": "Sara", "parts": [[55, "55 dh", "b"], [5, "5", "g"]]}]}]
+ },
+ "warm-2": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "Read the numbers: 40, 50, 60.",
+   "Each number is 1 ten more.",
+   "6 tens and 1 more ten is 7 tens.",
+   "So the next numbers are 70 and 80."
+  ],
+  "why": "We add 1 ten each time.",
+  "say": [
+   "40, 50, 60.",
+   "1 more ten each time.",
+   "70, 80."
+  ],
+  "answer": "The next numbers are 70 and 80.",
+  "pic": {
+   "fp": "1w0zozv",
+   "see": [
+    ["Read the numbers: 40, 50, 60.", {"k": "own"}],
+    ["Jump 10 each time. Make 2 more jumps.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+10", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+10", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+10", "r", 22], ["path", "M232 0Q260 -28 288 0", "r"], ["t", 260, -28, "+10", "r", 22], ["t", 228, 34, "?", "b", 30], ["t", 292, 34, "?", "b", 30]], "crop": [0, -44, 328, 114]}],
+    ["So write the 2 missing numbers.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+10", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+10", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+10", "r", 22], ["path", "M232 0Q260 -28 288 0", "r"], ["t", 260, -28, "+10", "r", 22], ["t", 228, 34, "?", "b", 30], ["t", 292, 34, "?", "b", 30]], "crop": [0, -44, 328, 114]}]
+   ]
+  },
+  "fill": ["70", "80"]
+ },
+ "ido-0": {
+  "goal": "We find: which amount is greater, A or B.",
+  "steps": [
+   "Count A: 10, 20, 25. A is 25 dh.",
+   "Count B: 25 and 25 more. B is 50 dh.",
+   "Compare 25 and 50.",
+   "So 50 is more than 25. Circle B."
+  ],
+  "why": "A has more coins, but B has more money.",
+  "say": [
+   "A is 25 dh.",
+   "B is 50 dh.",
+   "B is greater."
+  ],
+  "answer": "A is 25 dh. B is 50 dh. B is greater.",
+  "pic": {
+   "fp": "1lo8muu",
+   "make": [
+    ["Put the coins for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["c10", "c10", "c5"], {"lab": "A"}], ["mon", ["c25", "c25"], {"lab": "B"}]]}],
+    ["Make A with rods and cubes: 10, 10 and 5.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 60}], ["t", "A", "n", 26]]}],
+    ["Make B with rods and cubes: 25 and 25.", {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 2, 5, {"lab": "25"}], {"gap": 60}], ["t", "B", "n", 26]]}],
+    ["Put A and B side by side. Which has more?", {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "A"}], ["b10", 0, 4, 10, {"lab": "B"}], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Count set A. Say 10, 20, then count on 5.", {"k": "own", "marks": [["ring", -2, -2, 302, 152]], "crop": [-8, -8, 577, 162]}],
+    ["Count set B. Say 25, then count on 25.", {"k": "own", "marks": [["ring", 347, -5, 214, 155]], "crop": [-8, -8, 577, 162]}],
+    ["Draw a bar for each set. Which bar is longer?", [{"k": "own", "h": 140, "crop": [-8, -8, 577, 162]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "?"]]}, {"lab": "B", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "?"]]}]}]],
+    ["So write the 2 totals. Circle the greater one.", "="]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", -2, -2, 302, 152]], "crop": [-8, -8, 577, 162]},
+    {"k": "own", "marks": [["ring", 347, -5, 214, 155]], "crop": [-8, -8, 577, 162]},
+    [{"k": "own", "h": 140, "crop": [-8, -8, 577, 162]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "25 dh"]]}, {"lab": "B", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "50 dh"]]}]}],
+    [{"k": "own", "h": 140, "crop": [-8, -8, 577, 162], "marks": [["path", "M347 -5h214v155h-214Z", "b"]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "25 dh"]]}, {"lab": "B", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "50 dh"]]}]}, {"k": "gk", "p": [["eq", "{b:50} > 25", 34]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: which sign goes between QR 6 and QR 10?",
+  "steps": [
+   "Count A: 5 and 1 more. A is QR 6.",
+   "Read B: QR 10.",
+   "6 comes before 10 when we count.",
+   "So 6 is less than 10. Write QR 6 < QR 10."
+  ],
+  "why": "The wide side of the sign is next to the greater number.",
+  "say": [
+   "A is QR 6.",
+   "B is QR 10.",
+   "6 is less than 10."
+  ],
+  "answer": "QR 6 < QR 10",
+  "pic": {
+   "fp": "18g0y24",
+   "make": [
+    ["Put the notes for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["n5", "n1"], {"lab": "A"}], ["mon", ["n10"], {"lab": "B"}]]}],
+    ["Use 1 counter for each riyal: 6 for A, 10 for B.", {"k": "gk", "p": [["cu", [[5, "r"], [1, "b"], [4, "e"]], {"per": 10, "lab": "A: 6"}], ["cu", [[10, "r"]], {"per": 10, "lab": "B: 10"}]]}],
+    ["Put out 3 sign cards. Which card fits between 6 and 10?", {"k": "gk", "p": [["cmp", "6", "10"], ["opt", ["<", ">", "="], {}]]}]
+   ],
+   "see": [
+    ["Count A. Start at 5. Count on 1.", {"k": "own", "marks": [["ring", 0, -4, 332, 96]], "crop": [-8, -8, 566, 152]}],
+    ["Read B. It is QR 10.", {"k": "own", "marks": [["ring", 384, -4, 166, 96]], "crop": [-8, -8, 566, 152]}],
+    ["Draw 2 bars: 6 and 10. Which bar is longer?", [{"k": "own", "h": 140, "crop": [-8, -8, 566, 152]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[6, "QR 6"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]],
+    ["So write the sign: <, > or =.", [{"k": "own", "h": 140, "marks": [["t", 320, 121, "?", "r", 32]], "crop": [-8, -8, 566, 152]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[6, "QR 6"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]]
+   ]
+  },
+  "fill": ["<"]
+ },
+ "wedo-0": {
+  "goal": "We decide: which sign goes between A and B?",
+  "steps": [
+   "Count A: 25, 35, 40. A is 40 dh.",
+   "Count B: 10, 20, 30, 40. B is 40 dh.",
+   "Compare the 2 totals.",
+   "So 40 and 40 are the same. Write =."
+  ],
+  "why": "Different coins can make the same amount.",
+  "say": [
+   "A is 40 dh.",
+   "B is 40 dh.",
+   "They are equal."
+  ],
+  "answer": "A = B. 40 dh = 40 dh.",
+  "pic": {
+   "fp": "2058tu",
+   "make": [
+    ["Put the coins for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["c25", "c10", "c5"], {"lab": "A"}], ["mon", ["c10", "c10", "c10", "c10"], {"lab": "B"}]]}],
+    ["Make A with rods and cubes: 25, 10 and 5.", {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 60}], ["t", "A", "n", 26]]}],
+    ["Make B with 4 rods.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "B"}]]}],
+    ["10 loose cubes are the same as 1 rod. Compare A and B.", {"k": "gk", "p": [["row", ["b10", 0, 3, 10, {"lab": "A"}], ["b10", 0, 4, 0, {"lab": "B"}], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Count set A. Say 25, 35, then count on 5.", {"k": "own", "marks": [["path", "M0,80 h268 v142 h-268 Z", "o"]], "crop": [-10, -10, 608, 238]}],
+    ["Count set B in 10s.", {"k": "own", "marks": [["path", "M322,-3 h264 v225 h-264 Z", "o"]], "crop": [-10, -10, 608, 238]}],
+    ["Draw a bar for each set. Compare the ends.", [{"k": "own", "h": 170, "crop": [-10, -10, 608, 238]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[25, "25", "o"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "?"]]}, {"lab": "B", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]], "under": [[0, 3, "?"]]}]}]],
+    ["So write the sign: <, > or =.", [{"k": "own", "h": 170, "marks": [["t", 296, 196, "?", "r", 32]], "crop": [-10, -10, 608, 238]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[25, "25", "o"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "?"]]}, {"lab": "B", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]], "under": [[0, 3, "?"]]}]}]]
+   ]
+  },
+  "fill": ["=", "40", "40"]
+ },
+ "youdo-0": {
+  "goal": "We find: which amount is greater, A or B.",
+  "steps": [
+   "Count A: 10, 20. A is 20 dh.",
+   "Count B: 5, 10. B is 10 dh.",
+   "Compare 20 and 10.",
+   "So 20 is more than 10. Circle A."
+  ],
+  "why": "Both sets have 2 coins. The coins in A are worth more.",
+  "say": [
+   "A is 20 dh.",
+   "B is 10 dh.",
+   "A is greater."
+  ],
+  "answer": "A is greater. A is 20 dh and B is 10 dh.",
+  "pic": {
+   "fp": "1l4qpcd",
+   "make": [
+    ["Put the coins for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["c10", "c10"], {"lab": "A"}], ["mon", ["c5", "c5"], {"lab": "B"}]]}],
+    ["Put 1 counter for each dirham. Line them up.", {"k": "gk", "p": [["cu", [[10, "r"], [10, "b"]], {"per": 20, "lab": "A: 10 and 10"}], ["cu", [[5, "r"], [5, "b"], [10, "e"]], {"per": 20, "lab": "B: 5 and 5"}]]}],
+    ["Count each line. Which line has more?", {"k": "gk", "p": [["cu", [[10, "r"], [10, "b"]], {"per": 20, "lab": "A: ?"}], ["cu", [[5, "r"], [5, "b"], [10, "e"]], {"per": 20, "lab": "B: ?"}]]}]
+   ],
+   "see": [
+    ["Count set A in 10s.", {"k": "own", "marks": [["ring", -2, -5, 204, 155]], "crop": [-8, -8, 462, 160]}],
+    ["Count set B in 5s.", {"k": "own", "marks": [["ring", 250, -5, 196, 155]], "crop": [-8, -8, 462, 160]}],
+    ["Draw a bar for each set. Which bar is longer?", [{"k": "own", "h": 140, "crop": [-8, -8, 462, 160]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"]], "under": [[0, 1, "?"]]}, {"lab": "B", "parts": [[5, "5", "y"], [5, "5", "y"]], "under": [[0, 1, "?"]]}]}]],
+    ["So circle the set with the longer bar.", "="]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", -2, -5, 204, 155]], "crop": [-8, -8, 462, 160]},
+    {"k": "own", "marks": [["ring", 250, -5, 196, 155]], "crop": [-8, -8, 462, 160]},
+    [{"k": "own", "h": 140, "crop": [-8, -8, 462, 160]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"]], "under": [[0, 1, "20 dh"]]}, {"lab": "B", "parts": [[5, "5", "y"], [5, "5", "y"]], "under": [[0, 1, "10 dh"]]}]}],
+    [{"k": "own", "h": 140, "crop": [-8, -8, 462, 160], "marks": [["path", "M-2 -5h204v155h-204Z", "b"]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"]], "under": [[0, 1, "20 dh"]]}, {"lab": "B", "parts": [[5, "5", "y"], [5, "5", "y"]], "under": [[0, 1, "10 dh"]]}]}, {"k": "gk", "p": [["eq", "{b:20} > 10", 34]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: which amount is less, A or B.",
+  "steps": [
+   "Read A: QR 5.",
+   "Read B: QR 10.",
+   "5 comes before 10 when we count.",
+   "So 5 is less than 10. Circle A."
+  ],
+  "why": "Both sets have 1 note. The value of the notes is different.",
+  "say": [
+   "A is QR 5.",
+   "B is QR 10.",
+   "5 is less than 10."
+  ],
+  "answer": "A is less. QR 5 is less than QR 10.",
+  "pic": {
+   "fp": "1mj4yuh",
+   "make": [
+    ["Put the notes for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["n5"], {"lab": "A"}], ["mon", ["n10"], {"lab": "B"}]]}],
+    ["Put 1 counter for each riyal. Line them up.", {"k": "gk", "p": [["cu", [[5, "r"], [5, "e"]], {"per": 10, "lab": "A: 5"}], ["cu", [[10, "b"]], {"per": 10, "lab": "B: 10"}]]}],
+    ["Point to the empty places. Which line has less?", "="]
+   ],
+   "see": [
+    ["Read note A. It is QR 5.", {"k": "own", "marks": [["ring", 0, -4, 166, 96]], "crop": [-8, -8, 400, 158]}],
+    ["Read note B. It is QR 10.", {"k": "own", "marks": [["ring", 218, -4, 166, 96]], "crop": [-8, -8, 400, 158]}],
+    ["Draw 2 bars: 5 and 10. Which bar is shorter?", [{"k": "own", "h": 140, "crop": [-8, -8, 400, 158]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[5, "QR 5", "o"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]],
+    ["So circle the amount with the shorter bar.", "="]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which sign goes between A and B?",
+  "steps": [
+   "Count A: 25 and 25 more is 50. A is 50 dh.",
+   "Read B: 50 dh.",
+   "Compare the 2 totals.",
+   "So 50 and 50 are the same. Write =."
+  ],
+  "why": "1 coin can have the same value as 2 coins.",
+  "say": [
+   "A is 50 dh.",
+   "B is 50 dh.",
+   "They are equal."
+  ],
+  "answer": "A = B. 50 dh = 50 dh.",
+  "pic": {
+   "fp": "2058tu",
+   "make": [
+    ["Put the coins for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["c25", "c25"], {"lab": "A"}], ["mon", ["c50"], {"lab": "B"}]]}],
+    ["Make A with rods and cubes: 25 and 25.", {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 2, 5, {"lab": "25"}], {"gap": 60}], ["t", "A", "n", 26]]}],
+    ["Make B with 5 rods.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "B"}]]}],
+    ["10 loose cubes are the same as 1 rod. Compare A and B.", {"k": "gk", "p": [["row", ["b10", 0, 4, 10, {"lab": "A"}], ["b10", 0, 5, 0, {"lab": "B"}], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Count set A. Say 25, then count on 25.", {"k": "own", "marks": [["ring", -2, -2, 216, 160]], "crop": [-8, -8, 392, 168]}],
+    ["Read the coin in set B: 50 dh.", {"k": "own", "marks": [["ring", 262, -5, 118, 163]], "crop": [-8, -8, 392, 168]}],
+    ["Draw a bar for each set. Compare the ends.", [{"k": "own", "h": 145, "crop": [-8, -8, 392, 168]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "?"]]}, {"lab": "B", "parts": [[50, "50", "b"]]}]}]],
+    ["So write the sign: <, > or =.", [{"k": "own", "h": 145, "marks": [["t", 215, 136, "?", "r", 32]], "crop": [-8, -8, 392, 168]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "?"]]}, {"lab": "B", "parts": [[50, "50", "b"]]}]}]]
+   ]
+  },
+  "fill": ["=", "50"]
+ },
+ "youdo-7": {
+  "goal": "We decide: does A have more money because it has more coins?",
+  "steps": [
+   "Count A: 5, 10, 15, 20. A is 20 dh.",
+   "Count B: 25, 35. B is 35 dh.",
+   "Compare 20 and 35.",
+   "So 20 is less than 35. Circle No. B has more money."
+  ],
+  "why": "We compare the values. We do not compare how many coins.",
+  "say": [
+   "A is 20 dh.",
+   "B is 35 dh.",
+   "B has more money."
+  ],
+  "answer": "No. A is 20 dh and B is 35 dh, so B has more money.",
+  "pic": {
+   "fp": "dd2f6u",
+   "make": [
+    ["Put the coins for A and B in 2 trays.", {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5"], {"lab": "A"}], ["mon", ["c25", "c10"], {"lab": "B"}]]}],
+    ["Make A with cubes: 5, 5, 5 and 5.", {"k": "gk", "p": [["row", ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 50}], ["row", ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 50}], ["t", "A", "n", 26]]}],
+    ["Make B with rods and cubes: 25 and 10.", {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "25"}], ["b10", 0, 1, 0, {"lab": "10"}], {"gap": 60}], ["t", "B", "n", 26]]}],
+    ["Exchange the cubes in A for rods. Which has more?", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "A"}], ["b10", 0, 3, 5, {"lab": "B"}], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Badr counted the coins. A has 4. B has 2.", {"k": "own", "crop": [-8, -8, 482, 220], "marks": [["t", 40.4, 79, "1", "b", 17], ["t", 121.2, 79, "2", "b", 17], ["t", 202, 79, "3", "b", 17], ["t", 40.4, 161, "4", "b", 17], ["t", 342.4, 161, "1", "b", 17], ["t", 428, 161, "2", "b", 17]]}],
+    ["Now count the value of A in 5s.", {"k": "own", "marks": [["path", "M0,-3 h242 v208 h-242 Z", "o"]], "crop": [-8, -8, 482, 220]}],
+    ["Count the value of B. Say 25, then count on 10.", {"k": "own", "marks": [["path", "M294,69 h170 v136 h-170 Z", "o"]], "crop": [-8, -8, 482, 220]}],
+    ["Draw a bar for each set. Which bar is longer?", [{"k": "own", "h": 170, "crop": [-8, -8, 482, 220]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "under": [[0, 3, "?"]]}, {"lab": "B", "parts": [[25, "25", "o"], [10, "10", "g"]], "under": [[0, 1, "?"]]}]}]],
+    ["So circle Yes or No. Use the bars to tell why.", [{"k": "own", "h": 170, "crop": [-8, -8, 482, 220]}, {"k": "gk", "p": [["bar", [["A", [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]]], ["B", [[25, "25", "o"], [10, "10", "g"]]]], {}], ["opt", ["Yes", "No"], {}]]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 2 pairs of amounts.",
+  "steps": [
+   "Look at the first pair. Compare the riyals: 4 and 7.",
+   "Look at the second pair. The riyals are the same: 8 and 8.",
+   "The riyals are the same, so compare the dirhams: 30 and 3.",
+   "So QR 4 and 15 dh < QR 7 and 15 dh. QR 8 and 30 dh > QR 8 and 3 dh."
+  ],
+  "why": "Compare the riyals first. If they are the same, compare the dirhams.",
+  "say": [
+   "Compare the riyals.",
+   "If they are the same,",
+   "compare the dirhams."
+  ],
+  "answer": "QR 4 and 15 dh < QR 7 and 15 dh. QR 8 and 30 dh > QR 8 and 3 dh.",
+  "keep": [{"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 4 and 15 dh", "4", "15"], ["QR 7 and 15 dh", "7", "15"]], {"hl": [[1, 1], [2, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 8 and 30 dh", "8", "30"], ["QR 8 and 3 dh", "8", "3"]], {"hl": [[1, 1], [2, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 8 and 30 dh", "8", "30"], ["QR 8 and 3 dh", "8", "3"]], {"hl": [[1, 2], [2, 2]]}]]}, {"k": "gk", "p": [["eq", "QR 4 and 15 dh {b:<} QR 7 and 15 dh", 32], ["eq", "QR 8 and 30 dh {b:>} QR 8 and 3 dh", 32]]}]
+ }
+}

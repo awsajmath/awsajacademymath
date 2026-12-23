@@ -22,5 +22,5 @@
   {"n": 20, "say": "Let's find the bonds to 6.", "ask": "Which ones are bonds to 6?", "look_for": {"right": "0 + 6 and 5 + 1", "mistake": "Misses 0 + 6: thinks 0 cannot be a part."}},
   {"n": 21, "say": "Let's find the bonds to 9.", "ask": "Which ones are bonds to 9?", "look_for": {"right": "2 + 7, 7 + 2, 0 + 9, 9 + 0", "mistake": "Colors 8 + 2 (makes 10)."}},
   {"n": 22, "say": "The whole is 7 and one part is 7.", "ask": "What is the other part?", "look_for": {"right": "0. 7 + 0 = 7", "mistake": "Writes 14: adds 7 and 7."}},
-  {"n": 23, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. 5 + 1 = 6, not 5.", "mistake": "Says Yes because 5 is in the sentence."}}
+  {"n": 23, "say": "Let's check Joud.", "ask": "Is Joud right?", "look_for": {"right": "No. 5 + 1 = 6, not 5.", "mistake": "Says Yes because 5 is in the sentence."}}
  ]}

@@ -1,5 +1,5 @@
 """PK4 · Represent maps with models (WRM Reception Summer Block 5 Step 9).
-Sources: the teaching slides (Sam's farm map made into a farm model; describe the position of the horses, cow, ducks
+Sources: the teaching slides (Saad's farm map made into a farm model; describe the position of the horses, cow, ducks
 and sheep; Your turn: recreate a park or farm scene with small-world and construction toys), the step page (notes and
 guidance, key questions, sentence stems "I have made a ___." and "The ___ is positioned next to the ___.", adult-led
 learning: a map of the school area built with small construction, a street in box modeling, mazes) and its Guide D

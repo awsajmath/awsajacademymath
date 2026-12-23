@@ -1,0 +1,694 @@
+{
+ "warm-1": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "warm-2": {
+  "goal": "We find: 356 + 248 = .",
+  "steps": [
+   "Write 356 over 248, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 5 + 4 + the exchanged 1 = 10.",
+   "Exchange 10 tens for 1 hundred: 0 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 356 + 248 = 604."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "Tens: 10. Exchange 10.",
+   "356 + 248 = 604."
+  ],
+  "answer": "356 + 248 = 604."
+ },
+ "warm-0": {
+  "goal": "We find: QR 5 + QR 1 + QR 1 = ?",
+  "steps": [
+   "Start at QR 5, the biggest amount.",
+   "Count on QR 1: QR 6.",
+   "So QR 6 + QR 1 = QR 7."
+  ],
+  "why": "We start with the biggest note, then count on the rest.",
+  "say": [
+   "Start with QR 5.",
+   "Count on 1, then 1.",
+   "QR 7."
+  ],
+  "answer": "QR 7"
+ },
+ "warm-3": {
+  "goal": "We find: how many dates are left?",
+  "steps": [
+   "Find all the dates: 3 bags of 8.",
+   "3 × 8 = 24. There are 24 dates.",
+   "Ali eats 5. Take 5 away: 24 − 5.",
+   "So 19 dates are left."
+  ],
+  "why": "3 bags of 8 is 24 dates, and 24 − 5 = 19.",
+  "say": [
+   "3 × 8 = 24.",
+   "24 − 5 = 19.",
+   "19 dates are left."
+  ],
+  "answer": "19 dates are left.",
+  "keep": [1, {"k": "gk", "p": [["grp", 3, 8, {"lab": "bag"}], ["eq", "3 × 8 = [24]", 34]]}, {"k": "gk", "p": [["bar", [["", [[5, "5", "b"], [19, "?", "e"]]]], {"top": "24 dates"}], ["eq", "24 − 5 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[5, "5", "b"], [19, "19", "y"]]]], {"top": "24 dates"}], ["eq", "24 − 5 = [19]", 34]]}]
+ },
+ "pre-0": {
+  "goal": "We find: the whole number and the fraction in 3 2/5.",
+  "steps": [
+   "A mixed number has a whole number and a fraction.",
+   "Look for the full bars. They are the wholes.",
+   "Look at the last bar. It has 5 equal parts. 2 parts are colored.",
+   "So 3 2/5 is 3 and 2/5."
+  ],
+  "why": "3 2/5 means 3 wholes and 2 fifths more.",
+  "say": [
+   "The whole number is 3.",
+   "The fraction is 2 fifths.",
+   "3 and 2 fifths."
+  ],
+  "answer": "3 2/5 is 3 wholes and 2/5.",
+  "pic": {
+   "fp": "1oieuy3",
+   "see": [
+    ["Look at the top circle. 3 2/5 has a whole number and a fraction.", {"k": "own", "marks": [["ring", 80, 30, 36, 44], ["ring", 119, 18, 34, 68]]}],
+    ["Draw 3 2/5 with bars. Some bars are full. The last bar is not full.", [{"k": "own", "h": 150, "marks": [["ring", 80, 30, 36, 44], ["ring", 119, 18, 34, 68]]}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["So write the full bars in one circle. Write the part of a bar in the other circle.", {"k": "own"}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 80, 30, 36, 44], ["ring", 119, 18, 34, 68]]},
+    [{"k": "own", "h": 150, "marks": [["ring", 80, 30, 36, 44], ["ring", 119, 18, 34, 68]]}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 80, 30, 36, 44], ["ring", 119, 18, 34, 68]]}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    {"k": "own", "marks": [["t", 52.3, 177.9, "3", "b", 50], ["t", 182.9, 160, "2", "b", 38], ["t", 182.9, 196, "5", "b", 38]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 2/5 + 2/5.",
+  "steps": [
+   "Both fractions have the same size parts: fifths.",
+   "The parts do not change. The denominator is still 5.",
+   "Add the numerators: 2 + 2.",
+   "So 2/5 + 2/5 = 4/5."
+  ],
+  "why": "We count how many fifths. The size of each part stays the same.",
+  "say": [
+   "The parts are fifths.",
+   "2 + 2 = 4 fifths."
+  ],
+  "answer": "2/5 + 2/5 = 4/5.",
+  "pic": {
+   "fp": "1cp023d",
+   "see": [
+    ["Look at the sum: 2/5 + 2/5. All the parts are fifths.", {"k": "own", "marks": [["ring", 8, 66, 41, 44], ["ring", 117, 66, 41, 44]]}],
+    ["Draw a bar with 5 equal parts. Color 2/5. Then color 2/5 more. How many fifths?", [{"k": "own", "h": 130, "marks": [["ring", 5, 7, 47, 104], ["ring", 114, 7, 47, 104]], "crop": [-4, 0, 175, 120]}, {"k": "bar", "rows": [{"parts": [[2, "2/5", "o"], [2, "2/5", "g"], [1, "", "w"]], "under": [[0, 1, "? fifths"]]}]}]],
+    ["So add the top numbers. The 5 stays the same. Write the number in the box.", {"k": "own", "marks": [["ring", 74, 142, 73, 50]]}]
+   ]
+  },
+  "box": ["4"]
+ },
+ "pre-2": {
+  "goal": "We find: 7/5 as a mixed number.",
+  "steps": [
+   "5 fifths make 1 whole.",
+   "7/5 is 5/5 and some more fifths.",
+   "Take 5 fifths away from 7 fifths: 7 − 5 = 2.",
+   "So 7/5 = 1 2/5."
+  ],
+  "why": "7 fifths is more than 1 whole, because 5 fifths make 1 whole.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "2 fifths are left.",
+   "7 fifths is 1 and 2 fifths."
+  ],
+  "answer": "7/5 = 1 2/5.",
+  "pic": {
+   "fp": "63wt0s",
+   "see": [
+    ["Look at 7/5. It means 7 parts. Each part is 1/5.", {"k": "own"}],
+    ["Draw 7 fifths in a row. 5 fifths make 1 whole. How many are left?", [{"k": "own", "h": 130, "crop": [0, 0, 253, 122]}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "g"], [1, "1/5", "g"]], "under": [[0, 4, "5/5 = 1 whole"], [5, 6, "?"]]}]}]],
+    ["So write the number of wholes. Then write the fifths that are left.", {"k": "own", "marks": [["ring", 62, 157, 101, 70], ["ring", 168, 142, 71, 51]]}]
+   ]
+  },
+  "box": ["1", "2"]
+ },
+ "ido-0": {
+  "goal": "We find: 1 + 2/5.",
+  "steps": [
+   "The full bar is 1 whole.",
+   "2 of 5 parts are colored in the next bar. This is 2/5.",
+   "There are no more wholes. The whole number stays the same.",
+   "So 1 + 2/5 = 1 2/5."
+  ],
+  "why": "A whole number and a fraction together make a mixed number.",
+  "say": [
+   "1 whole.",
+   "2 fifths more.",
+   "1 and 2 fifths."
+  ],
+  "answer": "1 + 2/5 = 1 2/5.",
+  "pic": {
+   "fp": "e2b036",
+   "make": [
+    ["Put 1 whole strip on the table.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}]}],
+    ["Put fifth pieces under it. 5 fifths are the same as 1 whole.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}]}],
+    ["Take the 5 fifths away. Now take 2 fifth pieces.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"]]}]}],
+    ["Put them next to the whole strip. Say how much there is in all.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"], [1, "1/5", "g"], [1, "1/5", "g"]], "under": [[0, 2, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the blue bar. All 5 parts are colored. It is 1 whole.", {"k": "own", "marks": [["ring", 1, 1, 450, 62]]}],
+    ["Look at the yellow parts. 2 of the 5 parts are colored. This is 2/5.", {"k": "own", "marks": [["ring", 2, 65, 184, 62]]}],
+    ["Start at 1 on a number line. Jump 2 fifths.", [{"k": "own", "h": 130, "marks": [["ring", 2, 65, 184, 62]], "crop": [-4, -4, 460, 136]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.2, "lab": [0, 1, 2], "fmt": "f5", "jumps": [[1, 1.2, "1/5"], [1.2, 1.4, "1/5"]], "ask": [1.4]}]],
+    ["So write the whole number. Then write the fraction next to it.", {"k": "own"}]
+   ]
+  },
+  "box": ["1", "2", "5"]
+ },
+ "ido-1": {
+  "goal": "We find: 1 3/7 + 3/7.",
+  "steps": [
+   "Keep the 1 whole. We only add sevenths.",
+   "Both fractions have sevenths. The denominator is still 7.",
+   "Add the numerators: 3 + 3.",
+   "So 1 3/7 + 3/7 = 1 6/7."
+  ],
+  "why": "6 sevenths is less than 1 whole. The whole number stays 1.",
+  "say": [
+   "Keep the 1 whole.",
+   "3 + 3 = 6 sevenths.",
+   "1 and 6 sevenths."
+  ],
+  "answer": "1 3/7 + 3/7 = 1 6/7.",
+  "pic": {
+   "fp": "i9qirv",
+   "make": [
+    ["Make 1 3/7: 1 whole strip and 3 seventh pieces.", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "o"]]}, {"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take 3 more seventh pieces.", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "o"]]}, {"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"]]}]}],
+    ["Put them on the second strip. Is the strip full? How many sevenths are there?", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "o"]]}, {"parts": [[3, "3/7", "o"], [3, "3/7", "g"], [1, "", "w"]], "under": [[0, 1, "? sevenths"]]}]}]
+   ],
+   "see": [
+    ["Look at the blue parts. They show 1 whole and 3 sevenths.", {"k": "own", "marks": [["ring", 1, 1, 460, 62], ["ring", 2, 65, 196, 62]]}],
+    ["Look at the yellow parts. These are the 3 sevenths we add.", {"k": "own", "marks": [["ring", 191, 65, 196, 62]]}],
+    ["Draw it on a number line. Start at 1 3/7. Jump 3 sevenths.", [{"k": "own", "h": 130, "marks": [["ring", 191, 65, 196, 62]], "crop": [-4, -4, 470, 136]}, {"k": "line", "lo": 1, "hi": 2, "step": 0.14285714285714285, "lab": [1, 1.4285714285714286, 2], "fmt": "f7", "jumps": [[1.4285714285714286, 1.8571428571428572, "3/7"]], "ask": [1.8571428571428572]}]],
+    ["So keep the whole number. Add the sevenths: 3 + 3. Write the answer.", {"k": "own"}]
+   ]
+  },
+  "box": ["1", "6"]
+ },
+ "ido-2": {
+  "goal": "We find: 2 6/8 + 5/8.",
+  "steps": [
+   "2 6/8 needs 2 eighths to make 3.",
+   "Split 5/8 into 2/8 and 3/8.",
+   "2 6/8 + 2/8 = 3.",
+   "Now add the 3/8 that is left.",
+   "So 3 + 3/8 = 3 3/8. 2 6/8 + 5/8 = 3 3/8."
+  ],
+  "why": "We make the next whole first. Then it is easy to add the rest.",
+  "say": [
+   "2 eighths make 3.",
+   "3 eighths are left.",
+   "3 and 3 eighths."
+  ],
+  "answer": "2 6/8 + 5/8 = 3 3/8.",
+  "pic": {
+   "fp": "kplkub",
+   "make": [
+    ["Make 2 6/8: 2 whole strips and 6 eighth pieces.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["We must add 5/8. Take 5 eighth pieces. Split them into 2 pieces and 3 pieces.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "p"], [1, "1/8", "p"], [1, "1/8", "p"]], "under": [[0, 1, "2/8"], [2, 4, "3/8"]]}]}],
+    ["Put 2 eighths on the last strip. Now it is full. We have 3 wholes.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"]]}, {"parts": [[1, "1/8", "p"], [1, "1/8", "p"], [1, "1/8", "p"]]}]}],
+    ["Take a new strip. Put the last 3 eighths on it. Read the total.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"]]}, {"parts": [[8, "new strip", "w"]]}, {"parts": [[1, "1/8", "p"], [1, "1/8", "p"], [1, "1/8", "p"]]}]}]
+   ],
+   "see": [
+    ["Look at the number line. The dot is on 2 6/8. We must add 5/8.", {"k": "own", "marks": [["ring", 210, 212, 76, 84]], "crop": [0, 20, 620, 280]}],
+    ["Look at the first jumps. 2 eighths get us to 3.", {"k": "own", "marks": [["ring", 230, 30, 92, 176]], "crop": [0, 20, 620, 280]}],
+    ["We must jump 5 eighths in all. We did 2 eighths. 3 eighths are left.", [{"k": "own", "h": 150, "marks": [["ring", 312, 120, 116, 76]], "crop": [0, 20, 620, 280]}, {"k": "bar", "rows": [{"parts": [[2, "2/8", "o"], [3, "3/8", "g"]], "top": "5/8"}]}]],
+    ["So jump 3 eighths more from 3. Write the number where you land.", {"k": "own", "crop": [0, 20, 1138, 280]}]
+   ]
+  },
+  "box": ["3", "3"]
+ },
+ "wedo-0": {
+  "goal": "We find: 3 3/8 + 2/8.",
+  "steps": [
+   "Keep the 3 wholes. We only add eighths.",
+   "Both fractions have eighths. The denominator is still 8.",
+   "Add the numerators: 3 + 2.",
+   "So 3 3/8 + 2/8 = 3 5/8."
+  ],
+  "why": "5 eighths is less than 1 whole. The whole number stays 3.",
+  "say": [
+   "Keep the 3 wholes.",
+   "3 + 2 = 5 eighths.",
+   "3 and 5 eighths."
+  ],
+  "answer": "3 3/8 + 2/8 = 3 5/8.",
+  "pic": {
+   "fp": "bk6ebs",
+   "make": [
+    ["Make 3 3/8: 3 whole strips and 3 eighth pieces.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take 2 more eighth pieces.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/8", "g"], [1, "1/8", "g"]]}]}],
+    ["Put them on the last strip. How many eighths are on that strip?", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[3, "3/8", "o"], [2, "2/8", "g"], [3, "", "w"]], "under": [[0, 1, "? eighths"]]}]}]
+   ],
+   "see": [
+    ["Look at the 3 full bars. They are the 3 wholes.", {"k": "own", "marks": [["ring", 1, 2, 370, 132]], "crop": [-4, -4, 384, 188]}],
+    ["Look at the last bar. There are 3 blue eighths and 2 yellow eighths.", {"k": "own", "marks": [["ring", 3, 135, 137, 42], ["ring", 140, 135, 93, 42]], "crop": [-4, -4, 384, 188]}],
+    ["Draw it on a number line. Start at 3 3/8. Jump 2 eighths.", [{"k": "own", "h": 130, "marks": [["ring", 140, 135, 93, 42]], "crop": [-4, -4, 384, 188]}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 3.375, 4], "fmt": "f8", "jumps": [[3.375, 3.625, "2/8"]], "ask": [3.625]}]],
+    ["So keep the 3. Add the eighths: 3 + 2. Write the answer.", {"k": "own"}]
+   ]
+  },
+  "box": ["3", "5"]
+ },
+ "wedo-1": {
+  "goal": "We decide: which choice is 1 1/5 + 3/5?",
+  "steps": [
+   "Keep the 1 whole. Choice b has no whole. Choice d has 2 wholes.",
+   "The parts are fifths. Choice c has tenths.",
+   "Add the numerators: 1 + 3.",
+   "So 1 1/5 + 3/5 = 1 4/5. Circle a."
+  ],
+  "why": "We add how many fifths. The whole and the denominator stay the same.",
+  "say": [
+   "Keep the 1 whole.",
+   "1 + 3 = 4 fifths.",
+   "1 and 4 fifths."
+  ],
+  "answer": "1 1/5 + 3/5 = 1 4/5, so we circle a.",
+  "pic": {
+   "fp": "1ojcgr7",
+   "make": [
+    ["Make 1 1/5: 1 whole strip and 1 fifth piece.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take 3 more fifth pieces.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]]}]}],
+    ["Put them on the second strip. How many wholes? How many fifths?", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}, {"parts": [[1, "1/5", "o"], [3, "3/5", "g"], [1, "", "w"]], "under": [[0, 1, "? fifths"]]}]}]
+   ],
+   "see": [
+    ["Look at the sum: 1 1/5 + 3/5. Then read the 4 choices.", {"k": "own", "marks": [["ring", 6, 54, 210, 108]]}],
+    ["Draw 1 full bar for the whole. Draw 1/5 and 3/5 on the next bar.", [{"k": "own", "h": 120, "crop": [-4, 50, 330, 116]}, {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}, {"parts": [[1, "1/5", "o"], [3, "3/5", "g"], [1, "", "w"]], "under": [[0, 1, "?"]]}]}]],
+    ["Look at the whole numbers. We have 1 whole. Which choices have 1 whole?", {"k": "own", "crop": [366, -6, 414, 228], "marks": [["ring", 436, 30, 38, 50], ["ring", 436, 138, 38, 50], ["ring", 660, 138, 38, 50]]}],
+    ["Look at the denominators. Our parts are fifths. Which choices have fifths?", {"k": "own", "crop": [366, -6, 414, 228], "marks": [["ring", 480, 57, 40, 42], ["ring", 660, 57, 40, 42], ["ring", 484, 165, 56, 42], ["ring", 704, 165, 40, 42]]}],
+    ["So find the choice with the same wholes and the same fifths. Circle it.", {"k": "own"}]
+   ],
+   "write": [
+    {"k": "own", "crop": [366, -6, 414, 228], "marks": [["ring", 436, 30, 38, 50], ["ring", 436, 138, 38, 50], ["ring", 660, 138, 38, 50]]},
+    {"k": "own", "crop": [366, -6, 414, 228], "marks": [["ring", 480, 57, 40, 42], ["ring", 660, 57, 40, 42], ["ring", 484, 165, 56, 42], ["ring", 704, 165, 40, 42]]},
+    [{"k": "own", "h": 120, "crop": [-4, 50, 330, 116]}, {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}, {"parts": [[1, "1/5", "o"], [3, "3/5", "g"], [1, "", "w"]], "under": [[0, 1, "?"]]}]}],
+    [{"k": "own", "marks": [["path", "M388 4h124q14 0 14 14v68q0 14 -14 14h-124q-14 0 -14 -14v-68q0 -14 14 -14Z", "b"]], "crop": [366, -6, 414, 228], "h": 210}, {"k": "gk", "p": [["eq", "1 1/5 + 3/5 = {b:1 4/5}", 34]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 1 4/7 + 6/7.",
+  "steps": [
+   "1 4/7 needs 3 sevenths to make 2.",
+   "Split 6/7 into 3/7 and 3/7.",
+   "1 4/7 + 3/7 = 2.",
+   "Now add the 3/7 that is left.",
+   "So 2 + 3/7 = 2 3/7. 1 4/7 + 6/7 = 2 3/7."
+  ],
+  "why": "We make the next whole first. Then it is easy to add the rest.",
+  "say": [
+   "3 sevenths make 2.",
+   "3 sevenths are left.",
+   "2 and 3 sevenths."
+  ],
+  "answer": "6/7 = 3/7 + 3/7, and 1 4/7 + 6/7 = 2 3/7.",
+  "pic": {
+   "fp": "1n0pa52",
+   "make": [
+    ["Make 1 4/7: 1 whole strip and 4 seventh pieces.", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "o"]]}, {"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["We must add 6/7. Take 6 seventh pieces.", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "o"]]}, {"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"]]}]}],
+    ["Fill the second strip first. How many pieces do you need?", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "o"]]}, {"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [3, "?", "w"]]}, {"parts": [[1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"]]}]}],
+    ["Now that strip is full. Put the pieces that are left on a new strip. Read the total.", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "o"]]}, {"parts": [[4, "4/7", "o"], [3, "?", "g"]]}, {"parts": [[7, "new strip", "w"]]}, {"parts": [[3, "? left", "g"]]}]}]
+   ],
+   "see": [
+    ["Put your finger on the dot, 1 4/7. Count the small jumps to get to 2.", {"k": "own", "marks": [["ring", 180, 122, 144, 86]], "crop": [0, 20, 620, 280]}],
+    ["6/7 is split into 2 parts. The first part gets us to 2.", [{"k": "own", "h": 150, "marks": [["ring", 180, 36, 144, 172]], "crop": [0, 20, 620, 280]}, {"k": "bar", "rows": [{"parts": [[3, "?", "o"], [3, "?", "g"]], "top": "6/7", "under": [[0, 0, "to get to 2"], [1, 1, "left"]]}]}]],
+    ["Write the 2 parts over the jumps on the card.", {"k": "own", "marks": [["ring", 216, 40, 84, 86], ["ring", 336, 40, 84, 86]], "crop": [0, 20, 620, 280]}],
+    ["So jump the second part from 2. Write the number where you land.", {"k": "own", "crop": [0, 20, 1138, 280]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 180, 122, 144, 86]], "crop": [0, 20, 620, 280]},
+    [{"k": "own", "h": 150, "marks": [["ring", 180, 36, 144, 172]], "crop": [0, 20, 620, 280]}, {"k": "bar", "rows": [{"parts": [[3, "3/7", "o"], [3, "3/7", "g"]], "top": "6/7", "under": [[0, 0, "to get to 2"], [1, 1, "left"]]}]}],
+    [{"k": "own", "marks": [["t", 257.5, 63, "3", "b", 27], ["ring", 215.5, 40, 82, 86]], "crop": [0, 20, 620, 280]}, {"k": "gk", "p": [["eq", "1 4/7 + 3/7 = 2", 30]]}],
+    [{"k": "own", "marks": [["t", 257.5, 63, "3", "b", 27], ["t", 377.5, 63, "3", "b", 27], ["ring", 335.5, 40, 82, 86]], "crop": [0, 20, 620, 280]}, {"k": "gk", "p": [["eq", "2 + 3/7 = [?]", 30]]}],
+    [{"k": "own", "marks": [["t", 257.5, 63, "3", "b", 27], ["t", 377.5, 63, "3", "b", 27], ["dot", 436, 189, "b"], ["t", 450, 250, "2 3/7", "b", 38]], "crop": [0, 20, 620, 280]}, {"k": "gk", "p": [["eq", "1 4/7 + 6/7 = {b:2 3/7}", 36]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Wafa right?",
+  "steps": [
+   "The 1 in 1 4/9 is 1 whole. It is 9 ninths, not 1 ninth.",
+   "Wafa added the 1 to the numerators: 1 + 4 + 2 = 7.",
+   "Keep the 1 whole. Add only the ninths: 4 + 2.",
+   "So 1 4/9 + 2/9 = 1 6/9. Wafa is not right. Circle No."
+  ],
+  "why": "7/9 is less than 1 whole. We started with more than 1 whole.",
+  "say": [
+   "The 1 is 1 whole.",
+   "4 + 2 = 6 ninths.",
+   "1 and 6 ninths."
+  ],
+  "answer": "No. Wafa added the 1 whole to the numerator. The total is 1 6/9.",
+  "pic": {
+   "fp": "m0gkon",
+   "make": [
+    ["Make 1 4/9: 1 whole strip and 4 ninth pieces.", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "o"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take 2 more ninth pieces.", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "o"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/9", "g"], [1, "1/9", "g"]]}]}],
+    ["Make Wafa's answer, 7/9, on a new strip. Is it more or less than 1 whole?", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "o"]]}, {"parts": [[1, "1/9", "p"], [1, "1/9", "p"], [1, "1/9", "p"], [1, "1/9", "p"], [1, "1/9", "p"], [1, "1/9", "p"], [1, "1/9", "p"], [1, "", "w"], [1, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at Wafa's answer. Wafa wrote 7 as the numerator.", {"k": "own", "marks": [["ring", 255, 57, 38, 34]], "crop": [-4, -4, 330, 170]}],
+    ["Draw the sum. The 1 is a full bar: 9 ninths.", [{"k": "own", "h": 130, "marks": [["ring", 20, 52, 188, 82]], "crop": [-4, -4, 330, 170]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"]], "top": "1 whole"}, {"parts": [[4, "4/9", "o"], [2, "2/9", "g"], [3, "", "w"]]}]}]],
+    ["Now draw Wafa's 7/9. It is shorter than the 1 whole we started with.", [{"k": "own", "h": 130, "marks": [["ring", 253, 56, 42, 78]], "crop": [-4, -4, 330, 170]}, {"k": "bar", "rows": [{"parts": [[9, "1 whole", "o"]], "lab": "start"}, {"parts": [[7, "7/9", "p"], [2, "", "w"]], "lab": "Wafa"}]}]],
+    ["4 + 2 is not 7. What did Wafa add to get 7? Look at the 1.", [{"k": "own", "h": 130, "marks": [["ring", 24, 68, 32, 48], ["ring", 253, 56, 42, 34]], "crop": [-4, -4, 330, 170]}, {"k": "gk", "p": [["eq", "4 + 2 + [?] = 7"]]}]],
+    ["So circle Yes or No. Say what the 1 means. Then write the correct total.", [{"k": "own", "crop": [355, -4, 443, 130]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "box": ["1", "6"]
+ },
+ "youdo-0": {
+  "goal": "We find: 1 1/8 + 5/8.",
+  "steps": [
+   "Keep the 1 whole. We only add eighths.",
+   "Both fractions have eighths. The denominator is still 8.",
+   "Add the numerators: 1 + 5.",
+   "So 1 1/8 + 5/8 = 1 6/8."
+  ],
+  "why": "6 eighths is less than 1 whole. The whole number stays 1.",
+  "say": [
+   "Keep the 1 whole.",
+   "1 + 5 = 6 eighths.",
+   "1 and 6 eighths."
+  ],
+  "answer": "1 1/8 + 5/8 = 1 6/8.",
+  "pic": {
+   "fp": "1ylshms",
+   "make": [
+    ["Make 1 1/8: 1 whole strip and 1 eighth piece.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take 5 more eighth pieces.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"]]}]}],
+    ["Put them on the second strip. Is the strip full? How many eighths are there?", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [5, "5/8", "g"], [2, "", "w"]], "under": [[0, 1, "? eighths"]]}]}]
+   ],
+   "see": [
+    ["Look at the blue parts. They show 1 whole and 1 eighth.", {"k": "own", "marks": [["ring", 1, 1, 370, 54], ["ring", 2, 58, 53, 52]], "crop": [-4, -4, 384, 126]}],
+    ["Look at the yellow parts. These are the 5 eighths we add.", {"k": "own", "marks": [["ring", 49, 58, 229, 52]], "crop": [-4, -4, 384, 126]}],
+    ["Draw it on a number line. Start at 1 1/8. Jump 5 eighths.", [{"k": "own", "h": 130, "marks": [["ring", 49, 58, 229, 52]], "crop": [-4, -4, 384, 126]}, {"k": "line", "lo": 1, "hi": 2, "step": 0.125, "lab": [1, 1.125, 2], "fmt": "f8", "jumps": [[1.125, 1.75, "5/8"]], "ask": [1.75]}]],
+    ["So keep the whole number. Add the eighths: 1 + 5. Write the answer.", {"k": "own"}]
+   ]
+  },
+  "box": ["1", "6"]
+ },
+ "youdo-1": {
+  "goal": "We decide: is each number sentence true or false?",
+  "steps": [
+   "1 2/5 + 2/5: keep the 1. 2 + 2 = 4 fifths. It is 1 4/5: True.",
+   "3 + 1/6: the 3 is 3 wholes, not 3 sixths. It is 3 1/6: False.",
+   "2 1/3 + 1/3: keep the 2. 1 + 1 = 2 thirds. It is 2 2/3: True.",
+   "So circle True, False, True."
+  ],
+  "why": "The whole number stays whole. Add only the parts that are the same size.",
+  "say": [
+   "Keep the wholes.",
+   "Add the parts.",
+   "3 wholes are not 3 sixths."
+  ],
+  "answer": "True, False, True. 3 + 1/6 = 3 1/6, not 4/6.",
+  "pic": {
+   "fp": "9696vf",
+   "make": [
+    ["Build 1 2/5 + 2/5 with strips. How many wholes? How many fifths?", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "o"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "", "w"]]}]}],
+    ["Build 3 + 1/6 with strips. How many wholes? How many sixths?", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "o"]]}, {"parts": [[6, "1 whole", "o"]]}, {"parts": [[6, "1 whole", "o"]]}, {"parts": [[1, "1/6", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Build 2 1/3 + 1/3 with strips. How many wholes? How many thirds?", {"k": "bar", "rows": [{"parts": [[3, "1 whole", "o"]]}, {"parts": [[3, "1 whole", "o"]]}, {"parts": [[1, "1/3", "o"], [1, "1/3", "g"], [1, "", "w"]]}]}]
+   ],
+   "see": [
+    ["There are 3 number sentences. Look at the left side and the right side of each =.", {"k": "own"}],
+    ["First one: 1 2/5 + 2/5 and 1 4/5. Are the 2 bars the same length?", [{"k": "own", "h": 120, "crop": [0, 2, 384, 106]}, {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [2, "2/5", "o"], [2, "2/5", "g"]], "lab": "left"}, {"parts": [[5, "1", "o"], [4, "4/5", "p"]], "lab": "right"}]}]],
+    ["Second one: 3 + 1/6 and 4/6. Are the 2 bars the same length?", [{"k": "own", "h": 120, "crop": [0, 112, 384, 106]}, {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [1, "1/6", "g"]], "lab": "left"}, {"parts": [[4, "4/6", "p"]], "lab": "right"}]}]],
+    ["Third one: 2 1/3 + 1/3 and 2 2/3. Are the 2 bars the same length?", [{"k": "own", "h": 120, "crop": [0, 222, 384, 106]}, {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [1, "1/3", "o"], [1, "1/3", "g"]], "lab": "left"}, {"parts": [[3, "1", "o"], [3, "1", "o"], [2, "2/3", "p"]], "lab": "right"}]}]],
+    ["So circle True when the 2 sides are the same. Circle False when they are not.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 2 + 3/4.",
+  "steps": [
+   "There are 2 full bars. They are 2 wholes.",
+   "3 of 4 parts are colored in the last bar. This is 3/4.",
+   "There are no more wholes. The whole number stays the same.",
+   "So 2 + 3/4 = 2 3/4."
+  ],
+  "why": "A whole number and a fraction together make a mixed number.",
+  "say": [
+   "2 wholes.",
+   "3 fourths more.",
+   "2 and 3 fourths."
+  ],
+  "answer": "2 + 3/4 = 2 3/4.",
+  "pic": {
+   "fp": "e2b036",
+   "make": [
+    ["Put 2 whole strips on the table.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "o"]]}, {"parts": [[4, "1 whole", "o"]]}]}],
+    ["Put 3 fourth pieces on a new strip. Is this strip full?", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "o"]]}, {"parts": [[4, "1 whole", "o"]]}, {"parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"]]}]}],
+    ["Put them all in one line. Say how much there is in all.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "o"], [4, "1 whole", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"]], "under": [[0, 4, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 blue bars. All parts are colored. They are 2 wholes.", {"k": "own", "marks": [["ring", 25, 1, 370, 90]], "crop": [-4, -4, 427, 282]}],
+    ["Look at the yellow parts. 3 of the 4 parts are colored. This is 3/4.", {"k": "own", "marks": [["ring", 25, 93, 280, 44]], "crop": [-4, -4, 427, 282]}],
+    ["Start at 2 on a number line. Jump 3 fourths.", [{"k": "own", "h": 130, "marks": [["ring", 25, 93, 280, 44]], "crop": [16, -4, 390, 146]}, {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": [0, 1, 2, 3], "fmt": "f4", "jumps": [[2, 2.25, "1/4"], [2.25, 2.5, "1/4"], [2.5, 2.75, "1/4"]], "ask": [2.75]}]],
+    ["So write the whole number. Then write the fraction next to it.", {"k": "own"}]
+   ]
+  },
+  "box": ["2", "3", "4"]
+ },
+ "youdo-3": {
+  "goal": "We find: a better way to write 5 13/10.",
+  "steps": [
+   "10 tenths make 1 whole. 13/10 is more than 10/10.",
+   "Take 10 tenths out of 13 tenths: 13/10 = 1 3/10.",
+   "Add this to the 5 wholes.",
+   "So 5 + 1 3/10 = 6 3/10. The better answer is 6 3/10."
+  ],
+  "why": "In a mixed number, the fraction part must be less than 1 whole.",
+  "say": [
+   "10 tenths make 1 whole.",
+   "13 tenths is 1 and 3 tenths.",
+   "The answer is 6 and 3 tenths."
+  ],
+  "answer": "13/10 is more than 1 whole because 10/10 make 1 whole. 5 13/10 = 6 3/10.",
+  "pic": {
+   "fp": "1jgv3zx",
+   "make": [
+    ["Look at Ahmed's 5 13/10. Take 13 tenth pieces.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"]]}]}],
+    ["Fill a strip with 10 tenths. This makes 1 whole.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"]], "under": [[0, 9, "1 whole"]]}]}],
+    ["Get the 5 whole strips. Put the new whole and the 3 tenths with them. Count the wholes.", {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]], "lab": "Ahmed's 5"}, {"parts": [[1, "1", "g"], [0.3, "3/10", "g"]], "lab": "13 tenths"}]}]
+   ],
+   "see": [
+    ["Look at Ahmed's answer. The fraction part is 13/10.", {"k": "own", "marks": [["ring", 341, 58, 59, 80]], "crop": [-4, -4, 436, 170]}],
+    ["Draw 1 whole. Draw 13/10 under it. 13/10 is longer.", [{"k": "own", "h": 140, "marks": [["ring", 341, 58, 59, 80]], "crop": [-4, -4, 436, 170]}, {"k": "bar", "rows": [{"parts": [[10, "1 whole", "o"]]}, {"parts": [[10, "10/10", "o"], [3, "3/10", "g"]]}]}]],
+    ["10 tenths make 1 whole. 13/10 is 1 whole and 3 tenths more.", [{"k": "own", "h": 140, "marks": [["ring", 341, 58, 59, 80]], "crop": [-4, -4, 436, 170]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"]], "under": [[0, 9, "1 whole"], [10, 12, "3/10"]]}]}]],
+    ["Put this whole with the 5 wholes. How many wholes are there now?", [{"k": "own", "h": 140, "marks": [["ring", 304, 64, 28, 58], ["ring", 341, 58, 59, 80]], "crop": [-4, -4, 436, 170]}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "g"], [0.3, "", "g"]], "under": [[0, 4, "5"], [5, 6, "13/10"]]}]}]],
+    ["So finish the sentence. Then write a better answer: the wholes and the tenths.", [{"k": "own", "crop": [480, -4, 340, 170]}, {"k": "cards", "items": ["13/10 is more than 1 whole because ..."]}]]
+   ]
+  },
+  "box": ["6", "3"]
+ },
+ "youdo-6": {
+  "goal": "We find: how far Sara walks in 3 days.",
+  "steps": [
+   "Add the 3 days: 1 2/6 + 3/6 + 4/6.",
+   "Add the sixths: 2 + 3 + 4 = 9. We have 9/6.",
+   "6 sixths make 1 whole: 9/6 = 1 3/6.",
+   "Now add the 1 whole from Sunday.",
+   "So 1 + 1 3/6 = 2 3/6. Sara walks 2 3/6 km."
+  ],
+  "why": "9 sixths is more than 1 whole. We make a whole from 6 sixths.",
+  "say": [
+   "There are 9 sixths.",
+   "9 sixths is 1 and 3 sixths.",
+   "1 more makes 2 and 3 sixths."
+  ],
+  "answer": "Sara walks 2 3/6 km in all.",
+  "pic": {
+   "fp": "k3n9gd",
+   "make": [
+    ["Make each day with strips and sixth pieces.", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "o"], [1, "1/6", "o"], [1, "1/6", "o"]], "lab": "Sunday"}, {"parts": [[1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]], "lab": "Monday"}, {"parts": [[1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "lab": "Tuesday"}]}],
+    ["Put all the sixth pieces in one line. Count them.", {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "top": "?"}]}],
+    ["There are 9 sixths.", {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "top": "9/6"}]}],
+    ["Fill 1 strip with 6 sixths. This is 1 whole. Some sixths are left.", {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "under": [[0, 5, "1 whole"], [6, 8, "?"]]}]}],
+    ["Put the new whole with the whole strip from Sunday. What is the total?", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "o"]], "lab": "Sunday"}, {"parts": [[6, "new whole", "g"], [3, "?", "p"]], "lab": "sixths"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the 3 days: 1 2/6 km, 3/6 km and 4/6 km.", {"k": "own", "marks": [["ring", 134, 10, 76, 72], ["ring", 132, 97, 35, 70], ["ring", 147, 182, 37, 72]]}],
+    ["Draw the 3 days in one line. We must find the total length.", [{"k": "own", "h": 170, "marks": [["ring", 134, 10, 76, 72], ["ring", 132, 97, 35, 70], ["ring", 147, 182, 37, 72]], "crop": [0, 0, 263, 262]}, {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [2, "2/6", "o"], [3, "3/6", "g"], [4, "4/6", "p"]], "top": "? km", "under": [[0, 1, "Sunday"], [2, 2, "Monday"], [3, 3, "Tuesday"]]}]}]],
+    ["Add the sixths first: 2 + 3 + 4 = ?", [{"k": "own", "h": 170, "marks": [["ring", 168, 10, 38, 72], ["ring", 132, 97, 35, 70], ["ring", 147, 182, 37, 72]], "crop": [0, 0, 263, 262]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "top": "?"}]}]],
+    ["2 + 3 + 4 = 9. There are 9 sixths.", [{"k": "own", "h": 170, "marks": [["ring", 168, 10, 38, 72], ["ring", 132, 97, 35, 70], ["ring", 147, 182, 37, 72]], "crop": [0, 0, 263, 262]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "top": "9/6"}]}]],
+    ["6 sixths make 1 whole. How many sixths are left?", [{"k": "own", "h": 170, "marks": [["ring", 168, 10, 38, 72], ["ring", 132, 97, 35, 70], ["ring", 147, 182, 37, 72]], "crop": [0, 0, 263, 262]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "top": "9/6", "under": [[0, 5, "6/6 = 1 whole"], [6, 8, "?"]]}]}]],
+    ["So add the 1 whole from Sunday. Write the total in km.", [{"k": "own", "h": 170, "marks": [["ring", 137, 18, 27, 52]], "crop": [0, 0, 263, 262]}, {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [6, "1", "g"], [3, "?", "p"]], "under": [[0, 2, "? km"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 134, 10, 76, 72], ["ring", 132, 97, 35, 70], ["ring", 147, 182, 37, 72]]},
+    [{"k": "own", "h": 170, "marks": [["ring", 168, 10, 38, 72], ["ring", 132, 97, 35, 70], ["ring", 147, 182, 37, 72]], "crop": [0, 0, 263, 262]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "top": "9/6"}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 168, 10, 38, 72], ["ring", 132, 97, 35, 70], ["ring", 147, 182, 37, 72]], "crop": [0, 0, 263, 262]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"], [1, "1/6", "p"]], "top": "9/6", "under": [[0, 5, "6/6 = 1 whole"], [6, 8, "3/6"]]}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 137, 18, 27, 52]], "crop": [0, 0, 263, 262]}, {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [6, "1", "g"], [3, "3/6", "p"]], "under": [[0, 2, "? km"]]}]}],
+    [{"k": "own", "marks": [["t", 169.3, 302.6, "2 3/6", "b", 26]], "h": 120, "crop": [0, 266, 263, 76]}, {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [6, "1", "g"], [3, "3/6", "p"]], "under": [[0, 2, "2 3/6 km"]]}]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which choice is 4 3/6 + 5/6?",
+  "steps": [
+   "Add the sixths: 3 + 5 = 8. We have 8/6.",
+   "The parts are sixths, not twelfths. Choice a does not fit.",
+   "6 sixths make 1 whole: 8/6 = 1 2/6.",
+   "Now add this to the 4 wholes.",
+   "So 4 + 1 2/6 = 5 2/6. Circle b."
+  ],
+  "why": "8 sixths is more than 1 whole. The new whole goes with the 4.",
+  "say": [
+   "3 + 5 = 8 sixths.",
+   "8 sixths is 1 and 2 sixths.",
+   "4 and 1 more whole make 5."
+  ],
+  "answer": "4 3/6 + 5/6 = 5 2/6, so we circle b.",
+  "pic": {
+   "fp": "1ojcgr7",
+   "make": [
+    ["Make 4 3/6: 4 whole strips and 3 sixth pieces.", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "o"]]}, {"parts": [[6, "1 whole", "o"]]}, {"parts": [[6, "1 whole", "o"]]}, {"parts": [[6, "1 whole", "o"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take 5 more sixth pieces.", {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]]}]}],
+    ["Fill the strip first. It takes 3 of the 5 pieces. This is 1 more whole.", {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]]}, {"parts": [[6, "new strip", "w"]]}, {"parts": [[2, "? left", "g"]]}]}],
+    ["Now put all the strips and pieces in one line. Count the wholes and the sixths.", {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [6, "1", "g"], [2, "?", "g"]], "under": [[0, 3, "4 wholes"], [4, 4, "new"]]}]}]
+   ],
+   "see": [
+    ["Look at the sum: 4 3/6 + 5/6. Then read the 4 choices.", {"k": "own"}],
+    ["Draw 4 3/6. Then draw 5/6 more.", [{"k": "own", "h": 120, "crop": [30, -2, 343, 122]}, {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [3, "3/6", "o"], [5, "5/6", "g"]]}]}]],
+    ["Look at the sixths: 3 + 5 = ?", [{"k": "own", "h": 120, "marks": [["ring", 99, 4, 44, 112], ["ring", 208, 4, 44, 112]], "crop": [30, -2, 343, 122]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]], "top": "?"}]}]],
+    ["3 + 5 = 8. There are 8 sixths. 6 sixths make 1 whole.", [{"k": "own", "h": 120, "marks": [["ring", 99, 4, 44, 112], ["ring", 208, 4, 44, 112]], "crop": [30, -2, 343, 122]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]], "top": "8/6", "under": [[0, 5, "6/6 = 1 whole"], [6, 7, "?"]]}]}]],
+    ["Add this 1 whole to the 4 wholes. How many wholes now?", [{"k": "own", "h": 120, "marks": [["ring", 43, 30, 50, 58]], "crop": [30, -2, 343, 122]}, {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [6, "1", "g"]], "under": [[0, 3, "4"], [4, 4, "new"]]}]}]],
+    ["So find the choice with the same wholes and the same sixths. Circle it.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "h": 120, "marks": [["ring", 99, 4, 44, 112], ["ring", 208, 4, 44, 112]], "crop": [30, -2, 343, 122]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]], "top": "?"}]}],
+    [{"k": "own", "h": 120, "marks": [["ring", 99, 4, 44, 112], ["ring", 208, 4, 44, 112]], "crop": [30, -2, 343, 122]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]], "top": "?"}]}],
+    [{"k": "own", "h": 120, "marks": [["ring", 99, 4, 44, 112], ["ring", 208, 4, 44, 112]], "crop": [30, -2, 343, 122]}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"]], "top": "8/6", "under": [[0, 5, "6/6 = 1 whole"], [6, 7, "?"]]}]}],
+    [{"k": "own", "h": 120, "marks": [["ring", 43, 30, 50, 58]], "crop": [30, -2, 343, 122]}, {"k": "bar", "rows": [{"parts": [[6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [6, "1", "o"], [6, "1", "g"]], "under": [[0, 3, "4"], [4, 4, "new"]]}]}],
+    {"k": "own", "marks": [["fill", 314, 26, 50, 66, "w"], ["t", 352, 58.8, "5 2/6", "b", 46], ["ring", 225, 142, 154, 92]], "crop": [0, 0, 420, 352]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 2 4/8 + 3/8.",
+  "steps": [
+   "Shade 2 full bars. Keep the 2 wholes.",
+   "Shade 4 eighths. Then shade 3 more eighths.",
+   "Add the numerators: 4 + 3. The denominator is still 8.",
+   "So 2 4/8 + 3/8 = 2 7/8."
+  ],
+  "why": "7 eighths is less than 1 whole. The whole number stays 2.",
+  "say": [
+   "Keep the 2 wholes.",
+   "4 + 3 = 7 eighths.",
+   "2 and 7 eighths."
+  ],
+  "answer": "2 4/8 + 3/8 = 2 7/8.",
+  "pic": {
+   "fp": "v7aspy",
+   "make": [
+    ["Make 2 whole strips.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}]}],
+    ["Put 4 eighth pieces on a new strip. Now we have 2 4/8.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take 3 more eighth pieces.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"]]}]}],
+    ["Put them on the last strip. How many eighths are on that strip?", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "o"]]}, {"parts": [[8, "1 whole", "o"]]}, {"parts": [[4, "4/8", "o"], [3, "3/8", "g"], [1, "", "w"]], "under": [[0, 1, "? eighths"]]}]}]
+   ],
+   "see": [
+    ["Shade 2 full bars. This is the 2.", {"k": "own", "marks": [["fill", 10, 6, 55, 40, "o"], ["fill", 65, 6, 55, 40, "o"], ["fill", 120, 6, 55, 40, "o"], ["fill", 175, 6, 55, 40, "o"], ["fill", 230, 6, 55, 40, "o"], ["fill", 285, 6, 55, 40, "o"], ["fill", 340, 6, 55, 40, "o"], ["fill", 395, 6, 55, 40, "o"], ["fill", 10, 58, 55, 40, "o"], ["fill", 65, 58, 55, 40, "o"], ["fill", 120, 58, 55, 40, "o"], ["fill", 175, 58, 55, 40, "o"], ["fill", 230, 58, 55, 40, "o"], ["fill", 285, 58, 55, 40, "o"], ["fill", 340, 58, 55, 40, "o"], ["fill", 395, 58, 55, 40, "o"]]}],
+    ["Shade 4 parts of the last bar. Now we have 2 4/8.", {"k": "own", "marks": [["fill", 10, 6, 55, 40, "o"], ["fill", 65, 6, 55, 40, "o"], ["fill", 120, 6, 55, 40, "o"], ["fill", 175, 6, 55, 40, "o"], ["fill", 230, 6, 55, 40, "o"], ["fill", 285, 6, 55, 40, "o"], ["fill", 340, 6, 55, 40, "o"], ["fill", 395, 6, 55, 40, "o"], ["fill", 10, 58, 55, 40, "o"], ["fill", 65, 58, 55, 40, "o"], ["fill", 120, 58, 55, 40, "o"], ["fill", 175, 58, 55, 40, "o"], ["fill", 230, 58, 55, 40, "o"], ["fill", 285, 58, 55, 40, "o"], ["fill", 340, 58, 55, 40, "o"], ["fill", 395, 58, 55, 40, "o"], ["fill", 10, 110, 55, 40, "o"], ["fill", 65, 110, 55, 40, "o"], ["fill", 120, 110, 55, 40, "o"], ["fill", 175, 110, 55, 40, "o"]]}],
+    ["Now add 3/8. Shade the next 3 parts in a new color.", {"k": "own", "marks": [["fill", 10, 6, 55, 40, "o"], ["fill", 65, 6, 55, 40, "o"], ["fill", 120, 6, 55, 40, "o"], ["fill", 175, 6, 55, 40, "o"], ["fill", 230, 6, 55, 40, "o"], ["fill", 285, 6, 55, 40, "o"], ["fill", 340, 6, 55, 40, "o"], ["fill", 395, 6, 55, 40, "o"], ["fill", 10, 58, 55, 40, "o"], ["fill", 65, 58, 55, 40, "o"], ["fill", 120, 58, 55, 40, "o"], ["fill", 175, 58, 55, 40, "o"], ["fill", 230, 58, 55, 40, "o"], ["fill", 285, 58, 55, 40, "o"], ["fill", 340, 58, 55, 40, "o"], ["fill", 395, 58, 55, 40, "o"], ["fill", 10, 110, 55, 40, "o"], ["fill", 65, 110, 55, 40, "o"], ["fill", 120, 110, 55, 40, "o"], ["fill", 175, 110, 55, 40, "o"], ["fill", 230, 110, 55, 40, "g"], ["fill", 285, 110, 55, 40, "g"], ["fill", 340, 110, 55, 40, "g"]]}],
+    ["So write the full bars. Then count and write the shaded eighths in the last bar.", "="]
+   ]
+  },
+  "box": ["2", "7"]
+ },
+ "youdo-7": {
+  "goal": "We find: 1 7/9 + 5/9.",
+  "steps": [
+   "1 7/9 needs 2 ninths to make 2.",
+   "Split 5/9 into 2/9 and 3/9.",
+   "1 7/9 + 2/9 = 2.",
+   "Now add the 3/9 that is left.",
+   "So 2 + 3/9 = 2 3/9. 1 7/9 + 5/9 = 2 3/9."
+  ],
+  "why": "We make the next whole first. Then it is easy to add the rest.",
+  "say": [
+   "2 ninths make 2.",
+   "3 ninths are left.",
+   "2 and 3 ninths."
+  ],
+  "answer": "5/9 = 2/9 + 3/9, and 1 7/9 + 5/9 = 2 3/9.",
+  "pic": {
+   "fp": "8iin9b",
+   "make": [
+    ["Make 1 7/9: 1 whole strip and 7 ninth pieces.", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "o"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["We must add 5/9. Take 5 ninth pieces.", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "o"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"]]}]}],
+    ["Fill the second strip first. How many pieces do you need?", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "o"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [2, "?", "w"]]}, {"parts": [[1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"]]}]}],
+    ["Now that strip is full. Put the pieces that are left on a new strip. Read the total.", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "o"]]}, {"parts": [[7, "7/9", "o"], [2, "?", "g"]]}, {"parts": [[9, "new strip", "w"]]}, {"parts": [[3, "? left", "g"]]}]}]
+   ],
+   "see": [
+    ["Put your finger on the dot, 1 7/9. Count the small jumps to get to 2.", {"k": "own", "marks": [["ring", 239, 122, 86, 86]], "crop": [0, 20, 620, 280]}],
+    ["5/9 is split into 2 parts. The first part gets us to 2.", [{"k": "own", "h": 150, "marks": [["ring", 239, 36, 86, 172]], "crop": [0, 20, 620, 280]}, {"k": "bar", "rows": [{"parts": [[2, "?", "o"], [3, "?", "g"]], "top": "5/9", "under": [[0, 0, "to get to 2"], [1, 1, "left"]]}]}]],
+    ["Write the 2 parts over the jumps on the card.", {"k": "own", "marks": [["ring", 249, 40, 74, 86], ["ring", 327, 40, 74, 86]], "crop": [0, 20, 620, 280]}],
+    ["So jump the second part from 2. Write the number where you land.", {"k": "own", "crop": [0, 20, 1138, 280]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 239, 122, 86, 86]], "crop": [0, 20, 620, 280]},
+    [{"k": "own", "h": 150, "marks": [["ring", 239, 36, 86, 172]], "crop": [0, 20, 620, 280]}, {"k": "bar", "rows": [{"parts": [[2, "2/9", "o"], [3, "3/9", "g"]], "top": "5/9", "under": [[0, 0, "to get to 2"], [1, 1, "left"]]}]}],
+    [{"k": "own", "marks": [["t", 286.4, 63, "2", "b", 27], ["ring", 244.39999999999998, 40, 82, 86]], "crop": [0, 20, 620, 280]}, {"k": "gk", "p": [["eq", "1 7/9 + 2/9 = 2", 30]]}],
+    [{"k": "own", "marks": [["t", 286.4, 63, "2", "b", 27], ["t", 364.2, 63, "3", "b", 27], ["ring", 327.2, 40, 74, 86]], "crop": [0, 20, 620, 280]}, {"k": "gk", "p": [["eq", "2 + 3/9 = [?]", 30]]}],
+    [{"k": "own", "marks": [["t", 286.4, 63, "2", "b", 27], ["t", 364.2, 63, "3", "b", 27], ["dot", 409.3, 189, "b"], ["t", 423.3, 250, "2 3/9", "b", 38]], "crop": [0, 20, 620, 280]}, {"k": "gk", "p": [["eq", "1 7/9 + 5/9 = {b:2 3/9}", 36]]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 1 4/5 + 3/5. Make a whole first.",
+  "steps": [
+   "Draw 1 4/5 and 3/5. 1 4/5 needs 1 more fifth to make a whole.",
+   "Split 3/5 into 1/5 and 2/5.",
+   "Add the 1/5 first: 1 4/5 + 1/5 = 2.",
+   "Add the 2/5 that is left: 2 + 2/5.",
+   "So 1 4/5 + 3/5 = 2 2/5."
+  ],
+  "why": "1/5 fills the whole: 1 4/5 + 1/5 = 2. Then 2/5 is left.",
+  "say": [
+   "I make a whole first.",
+   "1 4/5 + 1/5 = 2.",
+   "2 + 2/5 = 2 2/5."
+  ],
+  "answer": "1 4/5 + 3/5 = 2 2/5.",
+  "keep": [{"k": "frac", "items": [[9, 5, "1 4/5", "o"], [3, 5, "3/5", "g"]]}, [{"k": "bar", "rows": [{"lab": "3/5", "parts": [[1, "1/5", "g"], [1, "1/5", "b"], [1, "1/5", "b"]], "under": [[0, 0, "1/5"], [1, 2, "2/5"]]}], "h": 210}, {"k": "eq", "rows": ["3/5 = 1/5 + 2/5"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"]]}], "h": 210}, {"k": "eq", "rows": ["1 4/5 + 1/5 = 2"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["2 + 2/5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["1 4/5 + 3/5 = 2 2/5"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 2 3/10 + 6/10. Keep the wholes.",
+  "steps": [
+   "Draw 2 3/10: 2 wholes and 3 tenths. Keep the 2 wholes.",
+   "Add the tenths: 3 + 6 = 9. The denominator stays 10.",
+   "So 2 3/10 + 6/10 = 2 9/10."
+  ],
+  "why": "The 6 tenths join the 3 tenths. The 2 wholes stay.",
+  "say": [
+   "Keep the 2 wholes.",
+   "3 tenths + 6 tenths = 9 tenths.",
+   "2 9/10."
+  ],
+  "answer": "2 3/10 + 6/10 = 2 9/10.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["3 + 6 = 9 tenths"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["2 3/10 + 6/10 = 2 9/10"]}]]
+ }
+}

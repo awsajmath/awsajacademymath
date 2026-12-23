@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W29",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W29",
+     "week": "W30",
      "codes": [
       "2.OA.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "2.OA.A.1"
      ],
@@ -98,7 +98,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-operations-and-algebra/standard-pre.pdf",
      "key": "g2-operations-and-algebra/standard-pre-key.pdf",
      "pages": 4,
@@ -135,7 +135,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -155,14 +155,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? The answer is ? = (d) ___ For (b), type + or −. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 53; 18; 35",
+       "answer": "53; −; 18; 35",
        "accept": [
-        "18; 53; 18; 35",
-        "18, 53, 18, 35"
+        "53; −; 18; 35",
+        "53; -; 18; 35",
+        "53; –; 18; 35",
+        "53; minus; 18; 35",
+        "53, −, 18, 35",
+        "53, -, 18, 35",
+        "53, –, 18, 35",
+        "53, minus, 18, 35"
        ],
        "paper_answer": "35",
        "answer_full": "Bar: 53 on top, 18 and ? below. 53 − 18 = ? · ? = 35",
@@ -178,7 +184,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -201,9 +207,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -219,7 +226,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -235,13 +242,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
-       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -257,7 +271,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "cmp"
        },
@@ -269,7 +283,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-operations-and-algebra/standard-post.pdf",
      "key": "g2-operations-and-algebra/standard-post-key.pdf",
      "pages": 2,
@@ -306,7 +320,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -325,14 +339,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? The answer is ? = (d) ___ For (b), type + or −. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 43; 18; 25",
+       "answer": "43; −; 18; 25",
        "accept": [
-        "18; 43; 18; 25",
-        "18, 43, 18, 25"
+        "43; −; 18; 25",
+        "43; -; 18; 25",
+        "43; –; 18; 25",
+        "43; minus; 18; 25",
+        "43, −, 18, 25",
+        "43, -, 18, 25",
+        "43, –, 18, 25",
+        "43, minus, 18, 25"
        ],
        "paper_answer": "25",
        "answer_full": "Bar: 43 on top, 18 and ? below. 43 − 18 = ? · ? = 25",
@@ -348,7 +368,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -368,13 +388,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "53",
+       "answer": "46; −; 18; 28; 28; +; 25; 53",
        "accept": [
-        "53"
+        "46; −; 18; 28; 28; +; 25; 53",
+        "46; −; 18; 28; 25; +; 28; 53",
+        "46; -; 18; 28; 28; +; 25; 53",
+        "46; -; 18; 28; 25; +; 28; 53",
+        "46, −, 18, 28, 28, +, 25, 53",
+        "46, −, 18, 28, 25, +, 28, 53",
+        "46, -, 18, 28, 28, +, 25, 53",
+        "46, -, 18, 28, 25, +, 28, 53"
        ],
        "paper_answer": "53",
        "answer_full": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
@@ -390,7 +417,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -406,13 +433,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
-       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "34; +; 15; 49; 34; +; 49; 83",
        "accept": [
-        "83"
+        "34; +; 15; 49; 34; +; 49; 83",
+        "34; +; 15; 49; 49; +; 34; 83",
+        "15; +; 34; 49; 34; +; 49; 83",
+        "15; +; 34; 49; 49; +; 34; 83",
+        "34, +, 15, 49, 34, +, 49, 83",
+        "34, +, 15, 49, 49, +, 34, 83",
+        "15, +, 34, 49, 34, +, 49, 83",
+        "15, +, 34, 49, 49, +, 34, 83"
        ],
        "paper_answer": "83",
        "answer_full": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
@@ -428,7 +462,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -442,12 +476,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W29",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W29",
+     "week": "W30",
      "codes": [
       "2.OA.A.1"
      ],
@@ -456,7 +490,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "2.OA.A.1"
      ],
@@ -513,7 +547,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-operations-and-algebra/priority-pre.pdf",
      "key": "g2-operations-and-algebra/priority-pre-key.pdf",
      "pages": 4,
@@ -550,7 +584,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -570,14 +604,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? The answer is ? = (d) ___ For (b), type + or −. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 53; 18; 35",
+       "answer": "53; −; 18; 35",
        "accept": [
-        "18; 53; 18; 35",
-        "18, 53, 18, 35"
+        "53; −; 18; 35",
+        "53; -; 18; 35",
+        "53; –; 18; 35",
+        "53; minus; 18; 35",
+        "53, −, 18, 35",
+        "53, -, 18, 35",
+        "53, –, 18, 35",
+        "53, minus, 18, 35"
        ],
        "paper_answer": "35",
        "answer_full": "Bar: 53 on top, 18 and ? below. 53 − 18 = ? · ? = 35",
@@ -593,7 +633,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -616,9 +656,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -634,7 +675,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -650,13 +691,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
-       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -672,7 +720,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "cmp"
        },
@@ -684,7 +732,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-operations-and-algebra/priority-post.pdf",
      "key": "g2-operations-and-algebra/priority-post-key.pdf",
      "pages": 2,
@@ -721,7 +769,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -740,14 +788,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? The answer is ? = (d) ___ For (b), type + or −. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 43; 18; 25",
+       "answer": "43; −; 18; 25",
        "accept": [
-        "18; 43; 18; 25",
-        "18, 43, 18, 25"
+        "43; −; 18; 25",
+        "43; -; 18; 25",
+        "43; –; 18; 25",
+        "43; minus; 18; 25",
+        "43, −, 18, 25",
+        "43, -, 18, 25",
+        "43, –, 18, 25",
+        "43, minus, 18, 25"
        ],
        "paper_answer": "25",
        "answer_full": "Bar: 43 on top, 18 and ? below. 43 − 18 = ? · ? = 25",
@@ -763,7 +817,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -783,13 +837,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "53",
+       "answer": "46; −; 18; 28; 28; +; 25; 53",
        "accept": [
-        "53"
+        "46; −; 18; 28; 28; +; 25; 53",
+        "46; −; 18; 28; 25; +; 28; 53",
+        "46; -; 18; 28; 28; +; 25; 53",
+        "46; -; 18; 28; 25; +; 28; 53",
+        "46, −, 18, 28, 28, +, 25, 53",
+        "46, −, 18, 28, 25, +, 28, 53",
+        "46, -, 18, 28, 28, +, 25, 53",
+        "46, -, 18, 28, 25, +, 28, 53"
        ],
        "paper_answer": "53",
        "answer_full": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
@@ -805,7 +866,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -821,13 +882,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
-       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "34; +; 15; 49; 34; +; 49; 83",
        "accept": [
-        "83"
+        "34; +; 15; 49; 34; +; 49; 83",
+        "34; +; 15; 49; 49; +; 34; 83",
+        "15; +; 34; 49; 34; +; 49; 83",
+        "15; +; 34; 49; 49; +; 34; 83",
+        "34, +, 15, 49, 34, +, 49, 83",
+        "34, +, 15, 49, 49, +, 34, 83",
+        "15, +, 34, 49, 34, +, 49, 83",
+        "15, +, 34, 49, 49, +, 34, 83"
        ],
        "paper_answer": "83",
        "answer_full": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
@@ -843,7 +911,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -857,12 +925,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W29",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "2.OA.A.1"
      ],
@@ -871,7 +939,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "2.OA.A.1"
      ],
@@ -928,7 +996,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-operations-and-algebra/essential-pre.pdf",
      "key": "g2-operations-and-algebra/essential-pre-key.pdf",
      "pages": 4,
@@ -965,7 +1033,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -985,14 +1053,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? The answer is ? = (d) ___ For (b), type + or −. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 53; 18; 35",
+       "answer": "53; −; 18; 35",
        "accept": [
-        "18; 53; 18; 35",
-        "18, 53, 18, 35"
+        "53; −; 18; 35",
+        "53; -; 18; 35",
+        "53; –; 18; 35",
+        "53; minus; 18; 35",
+        "53, −, 18, 35",
+        "53, -, 18, 35",
+        "53, –, 18, 35",
+        "53, minus, 18, 35"
        ],
        "paper_answer": "35",
        "answer_full": "Bar: 53 on top, 18 and ? below. 53 − 18 = ? · ? = 35",
@@ -1008,7 +1082,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1031,9 +1105,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -1049,7 +1124,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -1065,13 +1140,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
-       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -1087,7 +1169,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "cmp"
        },
@@ -1099,7 +1181,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-operations-and-algebra/essential-post.pdf",
      "key": "g2-operations-and-algebra/essential-post-key.pdf",
      "pages": 2,
@@ -1136,7 +1218,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -1155,14 +1237,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? The answer is ? = (d) ___ For (b), type + or −. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 43; 18; 25",
+       "answer": "43; −; 18; 25",
        "accept": [
-        "18; 43; 18; 25",
-        "18, 43, 18, 25"
+        "43; −; 18; 25",
+        "43; -; 18; 25",
+        "43; –; 18; 25",
+        "43; minus; 18; 25",
+        "43, −, 18, 25",
+        "43, -, 18, 25",
+        "43, –, 18, 25",
+        "43, minus, 18, 25"
        ],
        "paper_answer": "25",
        "answer_full": "Bar: 43 on top, 18 and ? below. 43 − 18 = ? · ? = 25",
@@ -1178,7 +1266,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1198,13 +1286,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "53",
+       "answer": "46; −; 18; 28; 28; +; 25; 53",
        "accept": [
-        "53"
+        "46; −; 18; 28; 28; +; 25; 53",
+        "46; −; 18; 28; 25; +; 28; 53",
+        "46; -; 18; 28; 28; +; 25; 53",
+        "46; -; 18; 28; 25; +; 28; 53",
+        "46, −, 18, 28, 28, +, 25, 53",
+        "46, −, 18, 28, 25, +, 28, 53",
+        "46, -, 18, 28, 28, +, 25, 53",
+        "46, -, 18, 28, 25, +, 28, 53"
        ],
        "paper_answer": "53",
        "answer_full": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
@@ -1220,7 +1315,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1236,13 +1331,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
-       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "34; +; 15; 49; 34; +; 49; 83",
        "accept": [
-        "83"
+        "34; +; 15; 49; 34; +; 49; 83",
+        "34; +; 15; 49; 49; +; 34; 83",
+        "15; +; 34; 49; 34; +; 49; 83",
+        "15; +; 34; 49; 49; +; 34; 83",
+        "34, +, 15, 49, 34, +, 49, 83",
+        "34, +, 15, 49, 49, +, 34, 83",
+        "15, +, 34, 49, 34, +, 49, 83",
+        "15, +, 34, 49, 49, +, 34, 83"
        ],
        "paper_answer": "83",
        "answer_full": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
@@ -1258,7 +1360,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1339,14 +1441,15 @@
     "review": false,
     "ccss_label": "K.OA.A.1 · K.OA.A.2",
     "prompt": "Start with 4. Add 3 more. Circle how many now.",
-    "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+    "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "7: “First there were 4",
+    "answer": "7",
     "accept": [
-     "7: “First there were 4",
-     "7: “first there were 4"
+     "7",
+     "seven",
+     "7 in all"
     ],
     "paper_answer": "7: “First there were 4",
     "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
@@ -1381,14 +1484,18 @@
     "review": false,
     "ccss_label": "K.OA.A.2",
     "prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total?",
-    "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+    "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers. Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "4; 2; 6. 6",
+    "answer": "4; 2; 6",
     "accept": [
-     "4; 2; 6. 6",
-     "4, 2, 6. 6"
+     "4; 2; 6",
+     "4, 2, 6",
+     "2; 4; 6",
+     "2, 4, 6",
+     "4 + 2 = 6",
+     "2 + 4 = 6"
     ],
     "paper_answer": "6 stickers",
     "answer_full": "4 + 2 = 6. 6 stickers",

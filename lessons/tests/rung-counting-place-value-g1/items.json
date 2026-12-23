@@ -83,91 +83,91 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Recognise_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Recognise_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Recognise_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 5 of G1_Recognise_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Compare_numbers as the lesson has it"
+      "msg": "no number to change: You Do 5 of G1_Compare_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step pre 9",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Count_on_to_120 as the lesson has it"
+      "msg": "no number to change: You Do 6 of G1_Count_on_to_120 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step pre 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Count_on_to_120 as the lesson has it"
+      "msg": "no number to change: You Do 7 of G1_Count_on_to_120 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Recognise_tens_and_ones as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Recognise_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Recognise_tens_and_ones as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Recognise_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Compare_numbers as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Compare_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step post 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Count_on_to_120 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Count_on_to_120 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step post 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Count_on_to_120 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Count_on_to_120 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Recognise_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Recognise_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Recognise_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Recognise_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Compare_numbers as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step postb 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G1_Count_on_to_120 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Count_on_to_120 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step postb 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G1_Count_on_to_120 as the lesson has it"
+      "msg": "no number to change: You Do 5 of G1_Count_on_to_120 as the lesson has it"
      }
     ]
    },
@@ -176,7 +176,7 @@
      "name": "Before",
      "paper": "rung-counting-place-value-g1/rung-pre.pdf",
      "key": "rung-counting-place-value-g1/rung-pre-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 10,
      "items": [
       {
@@ -278,12 +278,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "45",
+       "answer": "34",
        "accept": [
-        "45"
+        "34"
        ],
-       "paper_answer": "4 tens 5 ones",
-       "answer_full": "4 tens 5 ones · 45",
+       "paper_answer": "3 tens 4 ones",
+       "answer_full": "3 tens 4 ones · 34",
        "points": 1,
        "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
@@ -297,7 +297,7 @@
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "week": "W00",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "B10"
        },
        "how": "as in the lesson, no number to change",
@@ -313,22 +313,22 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Tiny says the number is 14. Is Tiny right? What is the number?",
-       "form_prompt": "Tiny says the number is 14. Is Tiny right? What is the number? Yes No The number is ___ .",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "83",
        "accept": [
-        "6"
+        "83"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 86 (8 tens and 6 ones)",
+       "paper_answer": "8 tens 3 ones",
+       "answer_full": "8 tens 3 ones · 83",
        "points": 1,
-       "help": "Say: \"Tiny says the number is 14. Is Tiny right? What is the number?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says the number is 14. Is Tiny right? What is the number?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No The number is ___ .",
+       "answer_line": "The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-4.png",
@@ -337,7 +337,7 @@
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "week": "W00",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 5",
         "helper": "B10"
        },
        "how": "as in the lesson, no number to change",
@@ -397,20 +397,23 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Tiny says the whole is 59. Is Tiny right? Circle.",
-       "form_prompt": "Tiny says the whole is 59. Is Tiny right? Circle. Yes No The whole is ___ .",
+       "prompt": "Dana says the whole is 59. Is Dana right? Circle.",
+       "form_prompt": "Dana says the whole is 59. Is Dana right? Type Yes or No: (a) ___ The whole is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "63",
+       "answer": "No; 63",
        "accept": [
-        "63"
+        "No; 63",
+        "no; 63",
+        "No, 63",
+        "no, 63"
        ],
        "paper_answer": "No",
        "answer_full": "No. 60 + 3 = 63",
        "points": 1,
-       "help": "Say: \"Tiny says the whole is 59. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says the whole is 59. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Dana says the whole is 59. Is Dana right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Dana says the whole is 59. Is Dana right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Yes No The whole is ___ .",
        "scoring": "auto",
@@ -486,32 +489,32 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.3",
-       "prompt": "Find 27 and 23 on the number line. Compare them.",
-       "form_prompt": "Find 27 and 23 on the number line. Compare them.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the words that make each one true.",
+       "form_prompt": "Circle the words that make each one true. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "27 is greater than 23",
+       "answer": "1",
        "accept": [
-        "27 is greater than 23"
+        "1"
        ],
-       "paper_answer": "27 is greater than 23",
-       "answer_full": "27 is greater than 23.",
+       "paper_answer": "less than",
+       "answer_full": "less than · greater than · greater than",
        "points": 1,
-       "help": "Say: \"Find 27 and 23 on the number line. Compare them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 27 and 23 on the number line. Compare them.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the words that make each one true.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the words that make each one true.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "27 is less than greater than equal to 23.",
+       "answer_line": "31 is less than greater than equal to 34. 16 is less than greater than equal to 6. 70 is less than greater than equal to 17.",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-8.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "nl"
+        "problem": "You Do 5",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -526,23 +529,23 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count on from 96.",
-       "form_prompt": "Count on from 96. Type the 4 answers in order, with a ; between them.",
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. (a) ___ tens and (b) ___ ones. The number is (c) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "98; 99; 100; 101",
+       "answer": "10; 6; 106",
        "accept": [
-        "98; 99; 100; 101",
-        "98, 99, 100, 101"
+        "10; 6; 106",
+        "10, 6, 106"
        ],
-       "paper_answer": "98, 99, 100, 101",
-       "answer_full": "98, 99, 100, 101",
+       "paper_answer": "106",
+       "answer_full": "10 tens and 6 ones. 106.",
        "points": 1,
-       "help": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"blank tens and blank ones. The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"blank tens and blank ones. The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ tens and ___ ones. The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-9.png",
@@ -551,8 +554,8 @@
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "trk"
+        "problem": "You Do 6",
+        "helper": "bundles"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -567,22 +570,22 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count the straws. Write the number.",
-       "form_prompt": "Count the straws. Write the number. The number is ___ .",
-       "form": "as on paper",
+       "prompt": "Fill in the 120 chart.",
+       "form_prompt": "Fill in the 120 chart. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "113",
+       "answer": "1",
        "accept": [
-        "113"
+        "1"
        ],
-       "paper_answer": "113",
-       "answer_full": "113",
+       "paper_answer": "98, 100",
+       "answer_full": "98, 100 · 107, 109 · 118, 120",
        "points": 1,
-       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Fill in the 120 chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Fill in the 120 chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-10.png",
@@ -591,8 +594,8 @@
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "bundles"
+        "problem": "You Do 7",
+        "helper": "hwin"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -702,20 +705,20 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Count the straws.",
-       "form_prompt": "Count the straws. The number is ___ .",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "60",
+       "answer": "45",
        "accept": [
-        "60"
+        "45"
        ],
-       "paper_answer": "6 tens 0 ones",
-       "answer_full": "6 tens 0 ones · 60",
+       "paper_answer": "4 tens 5 ones",
+       "answer_full": "4 tens 5 ones · 45",
        "points": 1,
-       "help": "Say: \"Count the straws.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the straws.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The number is ___ .",
        "scoring": "auto",
@@ -726,8 +729,8 @@
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "bundles"
+        "problem": "Exit ticket 1",
+        "helper": "B10"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -742,22 +745,25 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. The number is ___ .",
+       "prompt": "Dawood says the number is 14. Is Dawood right? What is the number?",
+       "form_prompt": "Dawood says the number is 14. Is Dawood right? Type Yes or No: (a) ___ What is the number? The number is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "72",
+       "answer": "No; 86",
        "accept": [
-        "72"
+        "No; 86",
+        "no; 86",
+        "No, 86",
+        "no, 86"
        ],
-       "paper_answer": "7 tens 2 ones",
-       "answer_full": "7 tens 2 ones · 72",
+       "paper_answer": "No",
+       "answer_full": "No. 86 (8 tens and 6 ones)",
        "points": 1,
-       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Dawood says the number is 14. Is Dawood right? What is the number?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Dawood says the number is 14. Is Dawood right? What is the number?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": "Yes No The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-4.png",
@@ -766,7 +772,7 @@
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 2",
         "helper": "B10"
        },
        "how": "as in the lesson, no number to change",
@@ -826,20 +832,23 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Tiny says the whole is 49. Is Tiny right? Circle.",
-       "form_prompt": "Tiny says the whole is 49. Is Tiny right? Circle. Yes No The whole is ___ .",
+       "prompt": "Dana says the whole is 49. Is Dana right? Circle.",
+       "form_prompt": "Dana says the whole is 49. Is Dana right? Type Yes or No: (a) ___ The whole is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "No; 83",
        "accept": [
-        "83"
+        "No; 83",
+        "no; 83",
+        "No, 83",
+        "no, 83"
        ],
        "paper_answer": "No",
        "answer_full": "No. 80 + 3 = 83",
        "points": 1,
-       "help": "Say: \"Tiny says the whole is 49. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says the whole is 49. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Dana says the whole is 49. Is Dana right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Dana says the whole is 49. Is Dana right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Yes No The whole is ___ .",
        "scoring": "auto",
@@ -915,37 +924,38 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.3",
-       "prompt": "Circle the greater amount: 9 tens or 9 ones.",
-       "form_prompt": "Circle the greater amount: 9 tens or 9 ones.",
+       "prompt": "Find 27 and 23 on the number line. Compare them.",
+       "form_prompt": "Find 27 and 23 on the number line. Compare them. 27 is ___ 23.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "9 ones",
-        "9 tens"
+        "less than",
+        "greater than",
+        "equal to"
        ],
-       "answer": "9 tens",
+       "answer": "greater than",
        "accept": [
-        "9 tens"
+        "greater than"
        ],
-       "paper_answer": "9 tens",
-       "answer_full": "9 tens. 90 > 9",
+       "paper_answer": "27 is greater than 23",
+       "answer_full": "27 is greater than 23.",
        "points": 1,
-       "help": "Say: \"Circle the greater amount: 9 tens or 9 ones.\" Read the choices: \"9 ones\", \"9 tens\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the greater amount: 9 tens or 9 ones.\" Read the choices: \"9 ones\", \"9 tens\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 27 and 23 on the number line. Compare them.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 27 and 23 on the number line. Compare them.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "9 ones 9 tens ___ > ___",
+       "answer_line": "27 is less than greater than equal to 23.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-8.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "nl"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
        "step": "g1-compare-numbers"
@@ -958,21 +968,21 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count on to 120.",
-       "form_prompt": "Count on to 120. Type the 4 answers in order, with a ; between them.",
+       "prompt": "Count on from 96.",
+       "form_prompt": "Count on from 96. Type the 4 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "117; 118; 119; 120",
+       "answer": "98; 99; 100; 101",
        "accept": [
-        "117; 118; 119; 120",
-        "117, 118, 119, 120"
+        "98; 99; 100; 101",
+        "98, 99, 100, 101"
        ],
-       "paper_answer": "117, 118, 119, 120",
-       "answer_full": "117, 118, 119, 120",
+       "paper_answer": "98, 99, 100, 101",
+       "answer_full": "98, 99, 100, 101",
        "points": 1,
-       "help": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -983,7 +993,7 @@
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
@@ -999,23 +1009,22 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count back.",
-       "form_prompt": "Count back. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "118; 117; 116",
+       "answer": "113",
        "accept": [
-        "118; 117; 116",
-        "118, 117, 116"
+        "113"
        ],
-       "paper_answer": "118, 117, 116",
-       "answer_full": "118, 117, 116",
+       "paper_answer": "113",
+       "answer_full": "113",
        "points": 1,
-       "help": "Say: \"Count back.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count back.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-10.png",
@@ -1024,8 +1033,8 @@
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "trk"
+        "problem": "Exit ticket 2",
+        "helper": "bundles"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1038,7 +1047,7 @@
      "name": "After · Form B",
      "paper": "rung-counting-place-value-g1/rung-postb.pdf",
      "key": "rung-counting-place-value-g1/rung-postb-key.pdf",
-     "pages": 5,
+     "pages": 4,
      "minutes": 10,
      "items": [
       {
@@ -1135,20 +1144,20 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. The number is ___ .",
+       "prompt": "Count the straws.",
+       "form_prompt": "Count the straws. The number is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "34",
+       "answer": "60",
        "accept": [
-        "34"
+        "60"
        ],
-       "paper_answer": "3 tens 4 ones",
-       "answer_full": "3 tens 4 ones · 34",
+       "paper_answer": "6 tens 0 ones",
+       "answer_full": "6 tens 0 ones · 60",
        "points": 1,
-       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the straws.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The number is ___ .",
        "scoring": "auto",
@@ -1159,8 +1168,8 @@
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "B10"
+        "problem": "You Do 4",
+        "helper": "bundles"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1180,12 +1189,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "83",
+       "answer": "72",
        "accept": [
-        "83"
+        "72"
        ],
-       "paper_answer": "8 tens 3 ones",
-       "answer_full": "8 tens 3 ones · 83",
+       "paper_answer": "7 tens 2 ones",
+       "answer_full": "7 tens 2 ones · 72",
        "points": 1,
        "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
@@ -1199,7 +1208,7 @@
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "week": "W00",
-        "problem": "You Do 5",
+        "problem": "You Do 1",
         "helper": "B10"
        },
        "how": "as in the lesson, no number to change",
@@ -1259,20 +1268,23 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Tiny says the whole is 69. Is Tiny right? Circle.",
-       "form_prompt": "Tiny says the whole is 69. Is Tiny right? Circle. Yes No The whole is ___ .",
+       "prompt": "Dana says the whole is 69. Is Dana right? Circle.",
+       "form_prompt": "Dana says the whole is 69. Is Dana right? Type Yes or No: (a) ___ The whole is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "No; 83",
        "accept": [
-        "83"
+        "No; 83",
+        "no; 83",
+        "No, 83",
+        "no, 83"
        ],
        "paper_answer": "No",
        "answer_full": "No. 80 + 3 = 83",
        "points": 1,
-       "help": "Say: \"Tiny says the whole is 69. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says the whole is 69. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Dana says the whole is 69. Is Dana right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Dana says the whole is 69. Is Dana right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Yes No The whole is ___ .",
        "scoring": "auto",
@@ -1348,22 +1360,25 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.3",
-       "prompt": "Circle the words that make each one true.",
-       "form_prompt": "Circle the words that make each one true. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Circle the greater amount: 9 tens or 9 ones.",
+       "form_prompt": "Circle the greater amount: 9 tens or 9 ones.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9 ones",
+        "9 tens"
        ],
-       "paper_answer": "less than",
-       "answer_full": "less than · greater than · greater than",
+       "answer": "9 tens",
+       "accept": [
+        "9 tens"
+       ],
+       "paper_answer": "9 tens",
+       "answer_full": "9 tens. 90 > 9",
        "points": 1,
-       "help": "Say: \"Circle the words that make each one true.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the words that make each one true.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the greater amount: 9 tens or 9 ones.\" Read the choices: \"9 ones\", \"9 tens\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the greater amount: 9 tens or 9 ones.\" Read the choices: \"9 ones\", \"9 tens\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "31 is less than greater than equal to 34. 16 is less than greater than equal to 6. 70 is less than greater than equal to 17.",
+       "answer_line": "9 ones 9 tens ___ > ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-8.png",
@@ -1372,10 +1387,10 @@
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
         "week": "W00",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 4,
        "step": "g1-compare-numbers"
@@ -1388,23 +1403,23 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count the straws. Write the number.",
-       "form_prompt": "Count the straws. Write the number. (a) ___ tens and (b) ___ ones. The number is (c) ___ . Type the answers in order, with a ; between them.",
+       "prompt": "Count on to 120.",
+       "form_prompt": "Count on to 120. Type the 4 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10; 6; 106",
+       "answer": "117; 118; 119; 120",
        "accept": [
-        "10; 6; 106",
-        "10, 6, 106"
+        "117; 118; 119; 120",
+        "117, 118, 119, 120"
        ],
-       "paper_answer": "106",
-       "answer_full": "10 tens and 6 ones. 106.",
+       "paper_answer": "117, 118, 119, 120",
+       "answer_full": "117, 118, 119, 120",
        "points": 1,
-       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"blank tens and blank ones. The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"blank tens and blank ones. The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones. The number is ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-9.png",
@@ -1413,8 +1428,8 @@
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "You Do 6",
-        "helper": "bundles"
+        "problem": "You Do 2",
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1429,20 +1444,21 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Fill in the 120 chart.",
-       "form_prompt": "Fill in the 120 chart. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count back.",
+       "form_prompt": "Count back. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "118; 117; 116",
        "accept": [
-        "1"
+        "118; 117; 116",
+        "118, 117, 116"
        ],
-       "paper_answer": "98, 100",
-       "answer_full": "98, 100 · 107, 109 · 118, 120",
+       "paper_answer": "118, 117, 116",
+       "answer_full": "118, 117, 116",
        "points": 1,
-       "help": "Say: \"Fill in the 120 chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Fill in the 120 chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count back.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count back.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1453,8 +1469,8 @@
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "You Do 7",
-        "helper": "hwin"
+        "problem": "You Do 5",
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},

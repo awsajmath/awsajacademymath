@@ -1,0 +1,461 @@
+{
+ "warm-0": {
+  "goal": "We find: 10 − 4 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5, 6.",
+   "So 10 − 4 = 6."
+  ],
+  "why": "10 take away 4 leaves 6. Check: 6 + 4 = 10.",
+  "say": [
+   "10 take away 4.",
+   "Count what is left.",
+   "10 − 4 = 6."
+  ],
+  "answer": "10 − 4 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: 2 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 6 ones from 20.",
+   "So 2 tens is 20. 6 more ones: 26."
+  ],
+  "why": "2 tens is 20. 6 more ones make 26.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 6 ones is 26."
+  ],
+  "answer": "2 tens and 6 ones is 26."
+ },
+ "exit-0": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Touch each shape and say its name.",
+   "The part that repeats is circle, triangle, square. Ring each part.",
+   "The last ring is full. Start the part again.",
+   "So the next shape is a circle. Draw a circle."
+  ],
+  "why": "Circle, triangle, square repeats in the same order. After the end of the part, it starts again.",
+  "say": [
+   "Circle, triangle, square repeats.",
+   "Start the part again.",
+   "Next is a circle."
+  ],
+  "answer": "a circle",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, [{"k": "own", "marks": [["fill", 450, 8, 66, 62, "w"], ["path", "M453.1,39 a27.9,27.9 0 1 0 55.8,0 a27.9,27.9 0 1 0 -55.8,0", "b"]], "crop": [0, 0, 518, 80]}, {"k": "gk", "p": [["t", "next: circle", "b", 30]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the 10th shape in the pattern.",
+  "steps": [
+   "Touch each solid and say its name.",
+   "The part that repeats is cone, cuboid, pyramid. Each part has 3 solids.",
+   "Keep saying the part past the row. Touch one box for each solid.",
+   "Count to 10 as you go.",
+   "So 1 cone, 2 cuboid, 3 pyramid, and on to 10 cone. The 10th shape is a cone. Circle cone."
+  ],
+  "why": "The part repeats every 3 solids. The 1st, 4th, 7th and 10th solids start a part.",
+  "say": [
+   "Cone, cuboid, pyramid repeats.",
+   "One box for each solid.",
+   "Count to 10."
+  ],
+  "answer": "cone",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["trk", ["7 ?", "8 ?", "9 ?", "10 ?"], {}]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["trk", ["?"], {}]]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["sol", "cone", "10"]]]}, {"k": "gk", "p": [["opt", [["cone", "now"], "cuboid", "pyramid"], {"per": 4}]]}]]
+ },
+ "ido-1": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Touch each solid and say its name.",
+   "The part that repeats is cone, cuboid, pyramid. Ring each part.",
+   "Look at the last ring. Say the part from its start. Keep going past the end of the row.",
+   "So the next shape is a cuboid. Circle cuboid."
+  ],
+  "why": "The same 3 solids repeat in the same order.",
+  "say": [
+   "Cone, cuboid, pyramid repeats.",
+   "Say the part from the start.",
+   "Next comes a cuboid."
+  ],
+  "answer": "cuboid",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 594, 8, 75, 75, "w"], ["path", "M661.6 65.5L661.6 41.4L647.1 51.6L647.1 75.7Z", "b"], ["path", "M598.4 66.0L647.1 75.7L647.1 51.6L598.4 41.9Z", "b"], ["path", "M612.9 31.7L661.6 41.4L647.1 51.6L598.4 41.9Z", "b"]]}, {"k": "gk", "p": [["opt", [["cone", "dim"], ["cuboid", "now"], ["pyramid", "dim"]]]]}]]
+ },
+ "wedo-1": {
+  "goal": "We find: the next 2 shapes in the pattern.",
+  "steps": [
+   "The shapes are all the same color. Touch each shape and say its name.",
+   "The part that repeats is rectangle, square, triangle. Ring each part.",
+   "Look at the last ring. Say the part from its start. Keep going past the end of the row.",
+   "So the next 2 shapes are a square, then a triangle. Draw them."
+  ],
+  "why": "The same 3 shapes repeat in the same order.",
+  "say": [
+   "Rectangle, square, triangle repeats.",
+   "Say the part from the start.",
+   "Next a square, then a triangle."
+  ],
+  "answer": "a square, then a triangle",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 552, 8, 146, 66, "w"], ["path", "M555.3,11.3 h59.4 v59.4 h-59.4 Z", "b"], ["path", "M663,19.3 L692.7,70.7 L633.3,70.7 Z", "b"]], "crop": [0, 0, 702, 84]}, {"k": "gk", "p": [["t", "next: square, then triangle", "b", 30]]}]]
+ },
+ "wedo-3": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Touch each circle and say its size.",
+   "The part that repeats is big, small, small. Ring each part.",
+   "The last ring is full. Start the part again.",
+   "So the next shape is a big circle. Circle it."
+  ],
+  "why": "The sizes repeat big, small, small. Then the part starts again.",
+  "say": [
+   "Big, small, small repeats.",
+   "Start the part again.",
+   "Next is a big circle."
+  ],
+  "answer": "big circle",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, 1, 2, [{"k": "own", "marks": [["fill", 508.0, 6.0, 76, 76, "w"], ["fill", 536.3, 11.6, 19.5, 3.0, "b"], ["fill", 529.5, 14.6, 32.9, 3.0, "b"], ["fill", 525.3, 17.6, 41.5, 3.0, "b"], ["fill", 522.1, 20.6, 47.8, 3.0, "b"], ["fill", 519.7, 23.6, 52.6, 3.0, "b"], ["fill", 517.8, 26.6, 56.5, 3.0, "b"], ["fill", 516.3, 29.6, 59.4, 3.0, "b"], ["fill", 515.1, 32.6, 61.7, 3.0, "b"], ["fill", 514.3, 35.6, 63.3, 3.0, "b"], ["fill", 513.8, 38.6, 64.3, 3.0, "b"], ["fill", 513.6, 41.6, 64.8, 3.0, "b"], ["fill", 513.7, 44.6, 64.7, 3.0, "b"], ["fill", 514.0, 47.6, 64.0, 3.0, "b"], ["fill", 514.6, 50.6, 62.7, 3.0, "b"], ["fill", 515.6, 53.6, 60.9, 3.0, "b"], ["fill", 516.8, 56.6, 58.3, 3.0, "b"], ["fill", 518.5, 59.6, 55.0, 3.0, "b"], ["fill", 520.6, 62.6, 50.8, 3.0, "b"], ["fill", 523.3, 65.6, 45.4, 3.0, "b"], ["fill", 526.8, 68.6, 38.4, 3.0, "b"], ["fill", 531.8, 71.6, 28.5, 3.0, "b"], ["fill", 536.3, 11.6, 19.5, 3.0, "b"], ["fill", 529.5, 14.6, 32.9, 3.0, "b"], ["fill", 525.3, 17.6, 41.5, 3.0, "b"], ["fill", 522.1, 20.6, 47.8, 3.0, "b"], ["fill", 519.7, 23.6, 52.6, 3.0, "b"], ["fill", 517.8, 26.6, 56.5, 3.0, "b"], ["fill", 516.3, 29.6, 59.4, 3.0, "b"], ["fill", 515.1, 32.6, 61.7, 3.0, "b"], ["fill", 514.3, 35.6, 63.3, 3.0, "b"], ["fill", 513.8, 38.6, 64.3, 3.0, "b"], ["fill", 513.6, 41.6, 64.8, 3.0, "b"], ["fill", 513.7, 44.6, 64.7, 3.0, "b"], ["fill", 514.0, 47.6, 64.0, 3.0, "b"], ["fill", 514.6, 50.6, 62.7, 3.0, "b"], ["fill", 515.6, 53.6, 60.9, 3.0, "b"], ["fill", 516.8, 56.6, 58.3, 3.0, "b"], ["fill", 518.5, 59.6, 55.0, 3.0, "b"], ["fill", 520.6, 62.6, 50.8, 3.0, "b"], ["fill", 523.3, 65.6, 45.4, 3.0, "b"], ["fill", 526.8, 68.6, 38.4, 3.0, "b"], ["fill", 531.8, 71.6, 28.5, 3.0, "b"], ["path", "M513.6 44A32.4 32.4 0 1 1 578.4 44A32.4 32.4 0 1 1 513.6 44z", "k"], ["ring", 3, 3, 234, 84], ["ring", 255, 3, 234, 84]]}, {"k": "gk", "p": [["opt", [["big circle", "now"], ["small circle", "dim"]]]]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Touch each solid and say its name.",
+   "The part that repeats is cube, sphere. Ring each part.",
+   "The last ring is full. Start the part again.",
+   "So the next shape is a cube. Circle cube."
+  ],
+  "why": "Cube and sphere take turns.",
+  "say": [
+   "Cube, sphere repeats.",
+   "Start the part again.",
+   "After a sphere comes a cube."
+  ],
+  "answer": "cube",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 301, 8, 65, 64, "w"], ["path", "M358.9 54.2L358.9 19.3L339.0 31.3L339.0 66.2Z", "b"], ["path", "M307.0 58.7L339.0 66.2L339.0 31.3L307.0 23.8Z", "b"], ["path", "M327.0 11.8L358.9 19.3L339.0 31.3L307.0 23.8Z", "b"]]}, {"k": "gk", "p": [["opt", [["cube", "now"], ["sphere", "dim"]]]]}]]
+ },
+ "youdo-4": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Look at which way each triangle points. Say up or down.",
+   "The part that repeats is up, down. Ring each part.",
+   "Look at the last ring. Say the part from its start. Keep going past the end of the row.",
+   "So the next triangle points down. Draw a triangle pointing down."
+  ],
+  "why": "The triangle turns up, then down, again and again.",
+  "say": [
+   "Up, down repeats.",
+   "Say the part from the start.",
+   "Next points down."
+  ],
+  "answer": "a triangle pointing down",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 356, 8, 60, 60, "w"], ["path", "M385,63.1 L358.9,17.9 L411.1,17.9 Z", "b"]], "crop": [0, 0, 420, 76]}, {"k": "gk", "p": [["t", "next: triangle pointing down", "b", 30]]}]]
+ },
+ "youdo-5": {
+  "goal": "We find: the color of the next square.",
+  "steps": [
+   "All the shapes are squares. Say each color.",
+   "The part that repeats is red, blue, yellow. Ring each part.",
+   "Look at the last ring. Say the part from its start. Keep going past the end of the row.",
+   "So the next square is blue. Circle blue."
+  ],
+  "why": "The same 3 colors repeat in the same order.",
+  "say": [
+   "Red, blue, yellow repeats.",
+   "Say the part from the start.",
+   "Next is blue."
+  ],
+  "answer": "blue",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, 1, 2, [{"k": "own", "marks": [["fill", 454, 8, 54, 54, "w"], ["fill", 456.6, 10.6, 46.8, 46.8, "b"], ["fill", 456.6, 10.6, 46.8, 46.8, "b"], ["path", "M456.6 10.6h46.8v46.8h-46.8z", "k"], ["ring", 3, 3, 186, 62], ["ring", 195, 3, 186, 62], ["ring", 387, 3, 122, 62]]}, {"k": "gk", "p": [["opt", [["red", "dim"], ["blue", "now"], ["yellow", "dim"]]]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the repeating part and the next shape.",
+  "steps": [
+   "Touch each shape and say its name.",
+   "Find where the pattern starts again. The part ends just before it.",
+   "Keep saying the part past the end of the row.",
+   "So the part that repeats is square, circle. Circle it. The next shape is a circle."
+  ],
+  "why": "The part repeats in the same order. After a square comes a circle.",
+  "say": [
+   "Find where it starts again.",
+   "Say the part again.",
+   "Next is a circle."
+  ],
+  "answer": "repeating part: square, circle · next: circle",
+  "keep": [-1, -1, -1, [{"k": "own", "marks": [["fill", 485.0, 7.0, 86, 86, "w"], ["fill", 517.5, 12.2, 21.1, 3.0, "y"], ["fill", 510.1, 15.2, 35.8, 3.0, "y"], ["fill", 505.4, 18.2, 45.2, 3.0, "y"], ["fill", 501.9, 21.2, 52.3, 3.0, "y"], ["fill", 499.0, 24.2, 57.9, 3.0, "y"], ["fill", 496.8, 27.2, 62.5, 3.0, "y"], ["fill", 494.9, 30.2, 66.1, 3.0, "y"], ["fill", 493.4, 33.2, 69.1, 3.0, "y"], ["fill", 492.3, 36.2, 71.5, 3.0, "y"], ["fill", 491.4, 39.2, 73.3, 3.0, "y"], ["fill", 490.7, 42.2, 74.5, 3.0, "y"], ["fill", 490.3, 45.2, 75.3, 3.0, "y"], ["fill", 490.2, 48.2, 75.6, 3.0, "y"], ["fill", 490.3, 51.2, 75.4, 3.0, "y"], ["fill", 490.6, 54.2, 74.7, 3.0, "y"], ["fill", 491.2, 57.2, 73.6, 3.0, "y"], ["fill", 492.1, 60.2, 71.9, 3.0, "y"], ["fill", 493.2, 63.2, 69.6, 3.0, "y"], ["fill", 494.6, 66.2, 66.8, 3.0, "y"], ["fill", 496.4, 69.2, 63.3, 3.0, "y"], ["fill", 498.6, 72.2, 58.9, 3.0, "y"], ["fill", 501.2, 75.2, 53.5, 3.0, "y"], ["fill", 504.6, 78.2, 46.8, 3.0, "y"], ["fill", 509.0, 81.2, 37.9, 3.0, "y"], ["fill", 515.6, 84.2, 24.8, 3.0, "y"], ["fill", 517.5, 12.2, 21.1, 3.0, "y"], ["fill", 510.1, 15.2, 35.8, 3.0, "y"], ["fill", 505.4, 18.2, 45.2, 3.0, "y"], ["fill", 501.9, 21.2, 52.3, 3.0, "y"], ["fill", 499.0, 24.2, 57.9, 3.0, "y"], ["fill", 496.8, 27.2, 62.5, 3.0, "y"], ["fill", 494.9, 30.2, 66.1, 3.0, "y"], ["fill", 493.4, 33.2, 69.1, 3.0, "y"], ["fill", 492.3, 36.2, 71.5, 3.0, "y"], ["fill", 491.4, 39.2, 73.3, 3.0, "y"], ["fill", 490.7, 42.2, 74.5, 3.0, "y"], ["fill", 490.3, 45.2, 75.3, 3.0, "y"], ["fill", 490.2, 48.2, 75.6, 3.0, "y"], ["fill", 490.3, 51.2, 75.4, 3.0, "y"], ["fill", 490.6, 54.2, 74.7, 3.0, "y"], ["fill", 491.2, 57.2, 73.6, 3.0, "y"], ["fill", 492.1, 60.2, 71.9, 3.0, "y"], ["fill", 493.2, 63.2, 69.6, 3.0, "y"], ["fill", 494.6, 66.2, 66.8, 3.0, "y"], ["fill", 496.4, 69.2, 63.3, 3.0, "y"], ["fill", 498.6, 72.2, 58.9, 3.0, "y"], ["fill", 501.2, 75.2, 53.5, 3.0, "y"], ["fill", 504.6, 78.2, 46.8, 3.0, "y"], ["fill", 509.0, 81.2, 37.9, 3.0, "y"], ["fill", 515.6, 84.2, 24.8, 3.0, "y"], ["path", "M490.2 50A37.8 37.8 0 1 1 565.8 50A37.8 37.8 0 1 1 490.2 50z", "k"], ["ring", 3, 4, 184, 92]]}]]
+ },
+ "youdo-2": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Touch each shape and say its name.",
+   "Find where the pattern starts again. The part ends just before it.",
+   "Check: the same part comes again after it.",
+   "So the part that repeats is triangle, triangle, square. Circle it."
+  ],
+  "why": "A pattern repeats the same part in the same order.",
+  "say": [
+   "Find where it starts again.",
+   "The part ends just before it.",
+   "Circle the part."
+  ],
+  "answer": "triangle, triangle, square"
+ },
+ "warm-1": {
+  "goal": "We find: 14, 16, ?",
+  "steps": [
+   "14 to 16 is 2 more.",
+   "Every number goes up 2.",
+   "16 and 2 more is 18.",
+   "So the missing number is 18."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "14, 16, 18."
+  ],
+  "answer": "The missing number is 18."
+ },
+ "warm-3": {
+  "goal": "We find: 32 + 40 = ?",
+  "steps": [
+   "Add the tens: 3 + 4 = 7 tens.",
+   "The ones stay the same: 2.",
+   "So 32 + 40 = 72."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "32 + 40 = 72."
+  ],
+  "answer": "32 + 40 = 72."
+ },
+ "pre-2": {
+  "goal": "We find: what comes after up, down, up, down.",
+  "steps": [
+   "The part that repeats is up, down.",
+   "The last word is down.",
+   "After down, the part starts again.",
+   "So the next word is up."
+  ],
+  "why": "The pattern up, down repeats again and again.",
+  "say": [
+   "Up, down, up, down.",
+   "After down comes up."
+  ],
+  "answer": "Up comes next."
+ },
+ "youdo-0": {
+  "goal": "We find: the next shape.",
+  "steps": [
+   "Say it: circle, rectangle, circle, rectangle, circle.",
+   "The part that repeats is circle, rectangle.",
+   "The last shape is a circle.",
+   "So the next shape is a rectangle."
+  ],
+  "why": "A rectangle comes after every circle.",
+  "say": [
+   "Circle, rectangle.",
+   "The last one is a circle.",
+   "A rectangle comes next."
+  ],
+  "answer": "The next shape is a rectangle."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing shape.",
+  "steps": [
+   "The cylinder comes 2 times. The pattern starts again there.",
+   "After the second cylinder comes a sphere.",
+   "A sphere must come after the first cylinder too.",
+   "So the missing shape is a sphere."
+  ],
+  "why": "The part that repeats is cylinder, sphere, cone.",
+  "say": [
+   "Cylinder, sphere, cone.",
+   "The part repeats.",
+   "A sphere is missing."
+  ],
+  "answer": "The missing shape is a sphere."
+ },
+ "youdo-6": {
+  "goal": "We find: the 10th shape.",
+  "steps": [
+   "The part that repeats is hexagon, circle.",
+   "Circles are at 2 and 4.",
+   "Count on in 2s: 2, 4, 6, 8, 10.",
+   "So the 10th shape is a circle."
+  ],
+  "why": "Every second shape is a circle, and 10 is in the count by 2s.",
+  "say": [
+   "Circles: 2, 4, 6, 8, 10.",
+   "The 10th is a circle."
+  ],
+  "answer": "The 10th shape is a circle."
+ },
+ "pre-0": {
+  "goal": "We decide: which shape is 2D?",
+  "steps": [
+   "A 2D shape is flat. A 3D shape is solid.",
+   "B is a pyramid. It is solid.",
+   "So A is flat. It is a triangle. Circle A."
+  ],
+  "why": "2D means flat. 3D means solid.",
+  "say": [
+   "2D is flat.",
+   "A is flat.",
+   "Circle A."
+  ],
+  "answer": "A. The triangle is flat.",
+  "pic": {
+   "fp": "7loawl",
+   "see": [
+    ["Look at A and B. One is flat. One is solid.", {"k": "own"}],
+    ["A 2D shape is flat, like a drawing. A 3D shape is solid, like a box.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "2D: flat", "z": 90, "c": "b"}], ["sol", "cube", "3D: solid"], {"gap": 60}]]}]],
+    ["Look at A. Is it flat like the square, or solid like the cube?", [{"k": "own", "marks": [["path", "M4 40H78V108H4Z", "r"]], "h": 150}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "2D: flat", "z": 90, "c": "b"}], ["sol", "cube", "3D: solid"], {"gap": 60}]]}]],
+    ["Look at B. Is it flat like the square, or solid like the cube?", [{"k": "own", "marks": [["path", "M86 32H160V108H86Z", "r"]], "h": 150}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "2D: flat", "z": 90, "c": "b"}], ["sol", "cube", "3D: solid"], {"gap": 60}]]}]],
+    ["So circle the 2D shape: A or B.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: which solid is the cone?",
+  "steps": [
+   "A cone has 1 circle and 1 point.",
+   "A has circles, but no point. It is a cylinder.",
+   "C has a point, but no circle. It is a pyramid.",
+   "So B has 1 circle and 1 point. Circle B."
+  ],
+  "why": "A cone has a circle at the bottom and a point at the top.",
+  "say": [
+   "1 circle and 1 point.",
+   "That is a cone.",
+   "Circle B."
+  ],
+  "answer": "B. It has 1 circle and 1 point.",
+  "pic": {
+   "fp": "17og1zv",
+   "see": [
+    ["Look at A, B and C. A cone has 1 circle and 1 point.", {"k": "own"}],
+    ["Look at A. Can you find a circle? Can you find a point?", {"k": "own", "marks": [["t", 38, 114, "circle: ?", "r", 19], ["t", 38, 136, "point: ?", "r", 19]], "crop": [-24, 0, 276, 150]}],
+    ["A has a circle. It has no point. Now look at C.", {"k": "own", "marks": [["t", 38, 114, "circle: yes", "b", 19], ["t", 38, 136, "point: no", "b", 19], ["t", 190, 114, "circle: ?", "r", 19], ["t", 190, 136, "point: ?", "r", 19]], "crop": [-24, 0, 276, 150]}],
+    ["C has a point. It has no circle.", {"k": "own", "marks": [["t", 38, 114, "circle: yes", "b", 19], ["t", 38, 136, "point: no", "b", 19], ["t", 190, 114, "circle: no", "b", 19], ["t", 190, 136, "point: yes", "b", 19]], "crop": [-24, 0, 276, 150]}],
+    ["So find the solid with 1 circle and 1 point. Circle A, B or C.", [{"k": "own", "marks": [["t", 38, 114, "circle: yes", "b", 19], ["t", 38, 136, "point: no", "b", 19], ["t", 190, 114, "circle: no", "b", 19], ["t", 190, 136, "point: yes", "b", 19]], "crop": [-24, 0, 276, 150]}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 38, 114, "circle: yes", "b", 19], ["t", 38, 136, "point: no", "b", 19]], "crop": [-24, 0, 276, 150]},
+    {"k": "own", "marks": [["t", 38, 114, "circle: yes", "b", 19], ["t", 38, 136, "point: no", "b", 19], ["t", 190, 114, "circle: no", "b", 19], ["t", 190, 136, "point: yes", "b", 19]], "crop": [-24, 0, 276, 150]},
+    [{"k": "own", "h": 170}, {"k": "tab", "first": true, "head": ["", "A", "B", "C"], "rows": [["circle", "yes", "yes", "no"], ["point", "no", "yes", "yes"]], "hc": [2]}, {"k": "cards", "items": ["A", "B", "C"], "now": [1]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the name of the 4th shape.",
+  "steps": [
+   "Start at shape 1. Count in order.",
+   "1st, 2nd, 3rd: these are a cube, a sphere, a cylinder.",
+   "Move 1 more. This is the 4th shape.",
+   "So the 4th shape is a cube. Circle cube."
+  ],
+  "why": "1st, 2nd, 3rd, 4th tell the place in a row.",
+  "say": [
+   "1st, 2nd, 3rd, 4th.",
+   "The 4th shape is a cube."
+  ],
+  "answer": "The 4th shape is a cube.",
+  "pic": {
+   "fp": "twqkc5",
+   "make": [
+    ["Take a cube, a sphere and a cylinder. Say the names.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "sphere", "sphere"], ["sol", "cylinder", "cylinder"]]]}],
+    ["Put solids in a row like the picture.", {"k": "own"}],
+    ["Touch the 1st solid. Then touch the 2nd and the 3rd.", {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24], ["path", "M175 4H255V124H175Z", "r"]], "crop": [0, -34, 516, 160]}],
+    ["Touch the 4th solid. Find the same solid here. Say its name.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "sphere", "sphere"], ["sol", "cylinder", "cylinder"]]]}]]
+   ],
+   "see": [
+    ["Look at the row of shapes. We want the 4th shape.", {"k": "own"}],
+    ["Put a finger on shape 1. It is the 1st shape.", {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["path", "M3 4H83V124H3Z", "r"]], "crop": [0, -34, 516, 160]}],
+    ["Move to shape 2. What do we say?", {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "?", "r", 24], ["path", "M89 4H169V124H89Z", "r"]], "crop": [0, -34, 516, 160]}],
+    ["It is the 2nd shape. Shape 3 is the 3rd.", {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24], ["path", "M175 4H255V124H175Z", "r"]], "crop": [0, -34, 516, 160]}],
+    ["So move to the 4th shape. Circle its name.", [{"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24]], "crop": [0, -34, 516, 160]}, {"k": "cards", "items": ["cube", "sphere", "cylinder"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["path", "M3 4H83V124H3Z", "r"]], "crop": [0, -34, 516, 160]},
+    {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24], ["path", "M175 4H255V124H175Z", "r"]], "crop": [0, -34, 516, 160]},
+    {"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24], ["t", 301, -16, "4th", "b", 24], ["path", "M261 4H341V124H261Z", "r"]], "crop": [0, -34, 516, 160]},
+    [{"k": "own", "marks": [["t", 43, -16, "1st", "b", 24], ["t", 129, -16, "2nd", "b", 24], ["t", 215, -16, "3rd", "b", 24], ["t", 301, -16, "4th", "b", 24], ["path", "M261 4H341V124H261Z", "r"]], "crop": [0, -34, 516, 160]}, {"k": "cards", "items": ["cube", "sphere", "cylinder"]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the mistake in the pattern.",
+  "steps": [
+   "The rule is cube, cone, sphere. Then it repeats.",
+   "A, B, C: cube, cone, sphere. They match.",
+   "D is a cube and F is a sphere. They match.",
+   "So E is the mistake. It is a pyramid, not a cone. Circle E."
+  ],
+  "why": "A pattern repeats the same part again and again.",
+  "say": [
+   "Cube, cone, sphere.",
+   "E must be a cone.",
+   "E is a pyramid."
+  ],
+  "answer": "E. It is a pyramid, not a cone.",
+  "pic": {
+   "fp": "9zhj6n",
+   "make": [
+    ["Take a cube, a cone and a sphere. Say the names.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"]]]}],
+    ["Put them in a row. Say the rule. Then say it again.", {"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"], ["sol", "cube", "cube"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"]]]}],
+    ["Look at a cone and a pyramid. The cone has a circle. The pyramid has flat sides.", {"k": "gk", "p": [["row", ["sol", "cone", "cone"], ["sol", "pyramid", "pyramid"]]]}],
+    ["Look at Laith's solids. Say the rule and touch each one. Do they all match?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the solids A to F. Say the rule: cube, cone, sphere.", {"k": "own"}],
+    ["Write the rule under A, B and C.", {"k": "own", "marks": [["t", 42, 130, "cube", "b", 22], ["t", 126, 130, "cone", "b", 22], ["t", 210, 130, "sphere", "b", 22]], "crop": [0, 0, 504, 156]}],
+    ["The rule starts again at D. What do we write under D, E and F?", {"k": "own", "marks": [["t", 42, 130, "cube", "b", 22], ["t", 126, 130, "cone", "b", 22], ["t", 210, 130, "sphere", "b", 22], ["t", 294, 130, "?", "r", 22], ["t", 378, 130, "?", "r", 22], ["t", 462, 130, "?", "r", 22]], "crop": [0, 0, 504, 156]}],
+    ["Cube, cone, sphere again.", {"k": "own", "marks": [["t", 42, 130, "cube", "b", 22], ["t", 126, 130, "cone", "b", 22], ["t", 210, 130, "sphere", "b", 22], ["t", 294, 130, "cube", "b", 22], ["t", 378, 130, "cone", "b", 22], ["t", 462, 130, "sphere", "b", 22]], "crop": [0, 0, 504, 156]}],
+    ["So look at each solid and its word. Circle the letter that does not match.", {"k": "own", "marks": [["t", 42, 130, "cube", "b", 22], ["t", 126, 130, "cone", "b", 22], ["t", 210, 130, "sphere", "b", 22], ["t", 294, 130, "cube", "b", 22], ["t", 378, 130, "cone", "b", 22], ["t", 462, 130, "sphere", "b", 22]], "crop": [0, 0, 504, 156]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which row goes cylinder, pyramid, pyramid?",
+  "steps": [
+   "A starts with a pyramid. No.",
+   "C goes cylinder, pyramid, cylinder. No.",
+   "So B goes cylinder, pyramid, pyramid. Circle B."
+  ],
+  "why": "The solids must be in the same order as the words.",
+  "say": [
+   "Say each row.",
+   "Cylinder, pyramid, pyramid.",
+   "It is row B."
+  ],
+  "answer": "B.",
+  "pic": {
+   "fp": "jte7o7",
+   "make": [
+    ["Take 1 cylinder.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"]]]}],
+    ["Put 2 pyramids next to it. Say: cylinder, pyramid, pyramid.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}],
+    ["Make it again next to the first part.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"], ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}],
+    ["Which row looks the same as yours?", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at rows A, B and C. Say the first solid in each row.", {"k": "own"}],
+    ["This is the rule: cylinder, pyramid, pyramid.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
+    ["Look at row A. Which solid comes first? Does it fit the rule?", [{"k": "own", "marks": [["path", "M52 14H116V76H52Z", "r"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
+    ["Row A starts with a pyramid. The rule starts with a cylinder.", [{"k": "own", "marks": [["fill", 4, 4, 444, 82, "n"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
+    ["Look at rows B and C. Point to the first 3 solids. Say the names.", [{"k": "own", "marks": [["fill", 4, 4, 444, 82, "n"], ["path", "M52 108H244V170H52Z", "r"], ["path", "M52 202H244V264H52Z", "r"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
+    ["So circle the row that goes cylinder, pyramid, pyramid.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ]
+  }
+ }
+}

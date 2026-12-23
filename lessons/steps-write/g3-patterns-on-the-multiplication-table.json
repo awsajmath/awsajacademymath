@@ -1,0 +1,567 @@
+{
+ "youdo-0": {
+  "goal": "We find: the missing numbers in the 2 column.",
+  "steps": [
+   "Look down the 2 column: 2, 4.",
+   "Each row down adds 2.",
+   "4 + 2 = 6.",
+   "6 + 2 = 8.",
+   "So the missing numbers are 6 and 8."
+  ],
+  "why": "3 × 2 = 6 and 4 × 2 = 8.",
+  "say": [
+   "Each step down adds 2.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The missing numbers are 6 and 8."
+ },
+ "warm-2": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 4. That is the denominator.",
+   "Count the shaded parts: 1. That is the numerator.",
+   "So 1/4 is shaded."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so it is 1/4.",
+  "say": [
+   "Denominator: all the equal parts.",
+   "Numerator: the shaded parts.",
+   "It is 1 fourth."
+  ],
+  "answer": "1/4 is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: 3 × 5 = ?",
+  "steps": [
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
+ "exit-1": {
+  "goal": "We decide: is 5 × 8 even or odd?",
+  "steps": [
+   "Look at the factors: 5 and 8.",
+   "8 is even. 5 groups of 8 make equal pairs.",
+   "Check: 5 × 8 = 40. 40 ends in 0.",
+   "So 5 × 8 is even. Circle even."
+  ],
+  "why": "An even factor makes the product even: 40 is even.",
+  "say": [
+   "8 is even.",
+   "5 × 8 = 40.",
+   "It is even."
+  ],
+  "answer": "Even. 5 × 8 = 40.",
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "story", "nums": ["5", "8"], "q": "Is 5 × 8 even or odd?"}, [{"k": "arr", "r": 2, "c": 20, "cuts": [4, 8, 12, 16]}, {"k": "gk", "p": [["eq", "5 groups of 8, all in pairs", 28]]}], [{"k": "arr", "r": 2, "c": 20, "cuts": [4, 8, 12, 16]}, {"k": "gk", "p": [["eq", "5 × 8 = 40", 32], ["eq", "40 ends in 0", 32]]}], [{"k": "arr", "r": 2, "c": 20, "cuts": [4, 8, 12, 16]}, {"k": "gk", "p": [["eq", "5 × 8 = 40", 32]]}, {"k": "gk", "p": [["opt", [["even", "now"], "odd"], {"per": 4}]]}]]
+ },
+ "ido-1": {
+  "goal": "We find: 4 × 3. We compare the 2 column and the 4 column.",
+  "steps": [
+   "Find 2 × 3 = 6.",
+   "Go across to the 4 column: 4 × 3. Count in 3s, 4 times: 3, 6, 9, 12.",
+   "4 × 3 = 12. 12 is double 6.",
+   "So 4 × 3 = 12. Each number in the 4 column is double the 2 column."
+  ],
+  "why": "4 is 2 twos, so 4 groups of 3 is double 2 groups of 3.",
+  "say": [
+   "2 × 3 = 6.",
+   "4 × 3 = 12.",
+   "12 is double 6."
+  ],
+  "answer": "4 × 3 = 12. The 4 column is double the 2 column."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 6 × 7 even or odd?",
+  "steps": [
+   "Is 6 even or odd? 6 is even.",
+   "One even factor makes the product even.",
+   "Check: 6 × 7 = 42. 42 is even.",
+   "So 6 is even, so the product is even. Circle even."
+  ],
+  "why": "6 groups of 7 make equal pairs: 42 is even.",
+  "say": [
+   "6 is even.",
+   "6 × 7 = 42.",
+   "It is even."
+  ],
+  "answer": "Even. 6 is even, so 6 × 7 = 42 is even."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Khawla right that the 10 column is double the 5 column?",
+  "steps": [
+   "Find 5 × 4 = 20.",
+   "Find 10 × 4: count in 4s, 10 times to 40. 10 × 4 = 40.",
+   "40 is double 20.",
+   "So circle Yes. 10 × 4 = 40 is double 5 × 4 = 20."
+  ],
+  "why": "10 is 2 fives, so 10 groups is double 5 groups.",
+  "say": [
+   "5 × 4 = 20.",
+   "10 × 4 = 40, double.",
+   "I circle Yes."
+  ],
+  "answer": "Yes. 5 × 4 = 20 and 10 × 4 = 40: double."
+ },
+ "youdo-2": {
+  "goal": "We decide: even or odd for 3 facts.",
+  "steps": [
+   "3 × 7: both factors are odd. The product is odd.",
+   "4 × 7: 4 is even. The product is even.",
+   "2 × 9: 2 is even. The product is even.",
+   "So 3 × 7 is odd, 4 × 7 is even and 2 × 9 is even."
+  ],
+  "why": "3 × 7 = 21, 4 × 7 = 28 and 2 × 9 = 18.",
+  "say": [
+   "3 × 7 is odd.",
+   "4 × 7 is even.",
+   "2 × 9 is even."
+  ],
+  "answer": "Odd, even, even."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 7 × 9 even or odd?",
+  "steps": [
+   "7 is odd.",
+   "9 is odd.",
+   "Odd × odd is odd. Check: 7 × 9 = 63.",
+   "So 7 is odd, 9 is odd, and the product is odd."
+  ],
+  "why": "7 groups of 9: each group leaves 1 over, and 7 leftovers do not pair up.",
+  "say": [
+   "7 is odd. 9 is odd.",
+   "7 × 9 = 63.",
+   "The product is odd."
+  ],
+  "answer": "Odd, odd, so the product is odd (63)."
+ },
+ "pre-1": {
+  "goal": "We decide: is 14 odd or even.",
+  "steps": [
+   "Put 14 dots in pairs: 2 in each column.",
+   "Count the pairs: 7 pairs.",
+   "No dot is left over.",
+   "So 14 is even."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "I make pairs.",
+   "Is one left over?",
+   "14 is even."
+  ],
+  "answer": "14 is even.",
+  "keep": [0, {"k": "gk", "p": [["cu", [[7, "r"], [7, "b"]], {"per": 7}], ["t", "7 pairs", "k", 28]]}, {"k": "gk", "p": [["cu", [[7, "r"], [7, "b"]], {"per": 7}], ["t", "0 left over", "k", 28]]}, {"k": "gk", "p": [["cu", [[7, "r"], [7, "b"]], {"per": 7}], ["t", "14 is even", "b", 30]]}]
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 0 = ?",
+  "steps": [
+   "7 groups of 0.",
+   "Every group is empty.",
+   "So 7 × 0 = 0."
+  ],
+  "why": "Empty groups have nothing in all.",
+  "say": [
+   "7 groups of 0.",
+   "7 × 0 = 0."
+  ],
+  "answer": "7 × 0 = 0."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 37 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 6 + 7 = 13.",
+   "Put them together: 70 + 13 = 83.",
+   "So 46 + 37 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "46 + 37 = 83."
+  ],
+  "answer": "46 + 37 = 83."
+ },
+ "pre-0": {
+  "goal": "We find: 4 more than 12.",
+  "steps": [
+   "Start at 12.",
+   "Count on 4 jumps of 1.",
+   "So 12 + 4 = 16."
+  ],
+  "why": "4 more than 12 is 4 jumps on.",
+  "say": [
+   "Start at 12.",
+   "13, 14, 15, 16.",
+   "12 + 4 = 16."
+  ],
+  "answer": "4 more than 12 is 16.",
+  "keep": [{"k": "gk", "p": [["nl", 10, 20, 1, {"l": [10, 20], "m": {"12": "r"}}]]}, 0, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": [10, 20], "j": [[12, 13, "+1", 0], [13, 14, "+1", 0], [14, 15, "+1", 0], [15, 16, "+1", 0]], "m": {"12": "r", "16": "b"}}], ["eq", "12 + 4 = {b:16}"]]}]
+ },
+ "warm-1": {
+  "goal": "We find: how many dots are in 3 groups of 6.",
+  "steps": [
+   "There are 3 groups. Each group has 6 dots.",
+   "6 + 6 = 12.",
+   "So 12 + 6 = 18. 3 × 6 = 18. There are 18 dots."
+  ],
+  "why": "The groups are equal, so we can count in 6s or multiply.",
+  "say": [
+   "3 groups of 6.",
+   "6, 12, 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "3 × 6 = 18. There are 18 dots.",
+  "pic": {
+   "fp": "24usom",
+   "see": [
+    ["Look at the 3 groups. Count the dots in the first group. How many?", {"k": "own", "marks": [["ring", 1, 1, 72, 72]], "crop": [-4, -4, 242, 82]}],
+    ["There are 6 dots in each group. Add 2 groups. 6 + 6 = ?", [{"k": "own", "marks": [["ring", 1, 1, 152, 72]], "h": 140, "crop": [-4, -4, 242, 82]}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "ask": [12], "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"]], "lab": [0, 6]}]],
+    ["6 + 6 = 12. There is 1 more group of 6.", [{"k": "own", "marks": [["ring", 161, 1, 72, 72]], "h": 140, "crop": [-4, -4, 242, 82]}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"]], "lab": [0, 6, 12]}]],
+    ["So add the last 6 to 12. Write how many dots.", [{"k": "own", "h": 140, "crop": [-4, -4, 242, 82]}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "ask": [18], "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"], [12, 18, "+ 6"]], "lab": [0, 6, 12]}]]
+   ]
+  },
+  "fill": ["18"]
+ },
+ "ido-0": {
+  "goal": "We find: the pattern in the 5 column.",
+  "steps": [
+   "Read down the 5 column: 5, 10, 15, 20.",
+   "5 + 5 = 10. The next jumps are the same size.",
+   "Look at the last digits: 5, 0, 5, 0.",
+   "So the numbers go up by 5. They end in 5 or 0."
+  ],
+  "why": "Each row down is 1 more group of 5.",
+  "say": [
+   "5, 10, 15, 20.",
+   "The numbers go up by 5.",
+   "They end in 5 or 0."
+  ],
+  "answer": "The numbers go up by 5. They end in 5 or 0.",
+  "pic": {
+   "fp": "16ulwjx",
+   "make": [
+    ["Put down 1 group of 5 cubes. Put down 1 more group of 5. How many cubes now?", {"k": "grp", "n": 2, "each": 5, "as": "cube", "names": ["5", "?"]}],
+    ["5 + 5 = 10. Put down 2 more groups of 5. Count on for each group.", {"k": "grp", "n": 4, "each": 5, "as": "cube", "names": ["5", "10", "?", "?"]}],
+    ["The totals are 5, 10, 15, 20. How many cubes did you add each time?", {"k": "grp", "n": 4, "each": 5, "as": "cube", "names": ["5", "10", "15", "20"]}]
+   ],
+   "see": [
+    ["Find the yellow 5 column. Put your finger on 5. Read down: 5, 10, 15, 20.", {"k": "own", "marks": [["path", "M224.0,48.0 L268.0,48.0 L268.0,224.0 L224.0,224.0 Z", "r"]]}],
+    ["Go from 5 to 10. How much more is it?", [{"k": "own", "marks": [["path", "M224.0,48.0 L268.0,48.0 L268.0,136.0 L224.0,136.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[5, 10, "?"]], "lab": 5}]],
+    ["Go from 10 to 15, then from 15 to 20. Is every jump the same size?", [{"k": "own", "marks": [["path", "M224.0,92.0 L268.0,92.0 L268.0,224.0 L224.0,224.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[5, 10, "?"], [10, 15, "?"], [15, 20, "?"]], "lab": 5}]],
+    ["Now look at the last digit of each number. It is underlined. Which digits do you see?", {"k": "own", "marks": [["line", 238, 85, 254, 85, "r"], ["line", 246, 129, 261, 129, "r"], ["line", 246, 173, 261, 173, "r"], ["line", 246, 217, 261, 217, "r"]]}],
+    ["So write the size of the jump. Then write the 2 last digits.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["They go up by ?.", "They end in ? or ?."]}]]
+   ]
+  },
+  "fill": ["5", "5", "0"]
+ },
+ "ido-2": {
+  "goal": "We find: the pattern for odd × odd and even × odd.",
+  "steps": [
+   "Look at 3 × 5 = 15. Both factors are odd, and 15 is orange.",
+   "Look at 2 × 5 = 10. One factor is even, and 10 is not orange.",
+   "Every orange number has 2 odd factors.",
+   "So odd × odd = odd. even × odd = even."
+  ],
+  "why": "Even numbers make pairs. An odd number of odd groups always leaves 1 with no partner.",
+  "say": [
+   "Orange numbers are odd.",
+   "Odd times odd is odd.",
+   "Even times odd is even."
+  ],
+  "answer": "odd × odd = odd. even × odd = even.",
+  "pic": {
+   "fp": "1ys06y",
+   "make": [
+    ["Make 3 rows of 5 counters. 3 and 5 are odd numbers.", {"k": "arr", "r": 3, "c": 5}],
+    ["Take the counters. Start to make pairs. Will 1 counter have no partner?", {"k": "gk", "p": [["grp", 3, 2], ["cu", [[9, "r"]], {"per": 11}]]}],
+    ["There are 7 pairs and 1 counter with no partner. Is 15 odd or even?", {"k": "gk", "p": [["grp", 7, 2], ["cu", [[1, "r"]]]]}],
+    ["Now make 2 rows of 5. 2 is even. Make pairs. Does every counter have a partner?", {"k": "arr", "r": 2, "c": 5}]
+   ],
+   "see": [
+    ["Look at the chart. The orange numbers are the odd products.", {"k": "own"}],
+    ["Look at 15. Find its row number and its column number. Are they odd or even?", {"k": "own", "marks": [["ring", 226, 138, 40, 40], ["ring", 6, 138, 40, 40], ["ring", 226, 6, 40, 40]]}],
+    ["15 is in row 3 and column 5. Both numbers are odd. Now check 21.", {"k": "own", "marks": [["ring", 314, 138, 40, 40], ["ring", 6, 138, 40, 40], ["ring", 314, 6, 40, 40]]}],
+    ["Now look along row 2. 2 is even. Is any number in this row orange?", {"k": "own", "marks": [["path", "M4.0,92.0 L400.0,92.0 L400.0,136.0 L4.0,136.0 Z", "r"]]}],
+    ["Row 2 has no orange number. Look along row 4. Is it the same?", {"k": "own", "marks": [["path", "M4.0,180.0 L400.0,180.0 L400.0,224.0 L4.0,224.0 Z", "r"]]}],
+    ["So write odd or even in each box.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["odd × odd = ?", "even × odd = ?"]}]]
+   ]
+  },
+  "fill": ["odd", "even"]
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers in the 3 column.",
+  "steps": [
+   "The last number we know is 15.",
+   "15 + 3 = 18.",
+   "18 + 3 = 21.",
+   "So 21 + 3 = 24. The missing numbers are 18, 21 and 24."
+  ],
+  "why": "Each row down is 1 more group of 3.",
+  "say": [
+   "Add 3 each time.",
+   "18, 21, 24."
+  ],
+  "answer": "The missing numbers are 18, 21 and 24.",
+  "pic": {
+   "fp": "th9yqp",
+   "make": [
+    ["Put down 5 cups of 3 counters. That is 15.", {"k": "grp", "n": 5, "each": 3, "names": ["", "", "", "", "15"]}],
+    ["Add 1 more cup of 3. How many counters now?", {"k": "grp", "n": 6, "as": "txt", "each": 1, "t": "3", "names": ["", "", "", "", "15", "?"]}],
+    ["Add 1 more cup. Then add 1 more. Write each new total.", {"k": "grp", "n": 8, "as": "txt", "each": 1, "t": "3", "names": ["", "", "", "", "15", "?", "?", "?"]}]
+   ],
+   "see": [
+    ["Find the 3 column. It starts at 15. 3 boxes are empty.", {"k": "own", "marks": [["ring", 138, 94, 40, 40], ["ring", 138, 138, 40, 40], ["ring", 138, 182, 40, 40]]}],
+    ["Row 5 is 5 groups of 3. Row 6 is 1 more group of 3. How much do we add?", {"k": "own", "marks": [["path", "M4.0,48.0 L48.0,48.0 L48.0,92.0 L4.0,92.0 Z", "r"], ["path", "M4.0,92.0 L48.0,92.0 L48.0,136.0 L4.0,136.0 Z", "r"], ["path", "M136.0,48.0 L180.0,48.0 L180.0,136.0 L136.0,136.0 Z", "r"]]}],
+    ["We add 3 for each row down. Jump 3 from 15. Where do you land?", [{"k": "own", "marks": [["ring", 138, 94, 40, 40]], "h": 170}, {"k": "line", "lo": 12, "hi": 27, "step": 3, "ask": [18, 21, 24], "jumps": [[15, 18, "+ 3"]]}]],
+    ["Jump 3 more. Then jump 3 more again.", [{"k": "own", "marks": [["ring", 138, 138, 40, 40], ["ring", 138, 182, 40, 40]], "h": 170}, {"k": "line", "lo": 12, "hi": 27, "step": 3, "ask": [18, 21, 24], "jumps": [[15, 18, "+ 3"], [18, 21, "+ 3"], [21, 24, "+ 3"]]}]],
+    ["So add 3 to the number above each empty box. Write the 3 numbers.", {"k": "own", "marks": [["ring", 138, 94, 40, 40], ["ring", 138, 138, 40, 40], ["ring", 138, 182, 40, 40]]}]
+   ]
+  },
+  "box": ["18", "21", "24"]
+ },
+ "wedo-2": {
+  "goal": "We find: how many times 12 is on the chart.",
+  "steps": [
+   "In the 3 column: 4 × 3 = 12.",
+   "In the 4 column: 3 × 4 = 12.",
+   "In the 6 column: 2 × 6 = 12.",
+   "So I found 3 twelves: 4 × 3, 3 × 4 and 2 × 6."
+  ],
+  "why": "Turned-around facts have the same product: 3 × 4 = 4 × 3.",
+  "say": [
+   "4 × 3 = 12.",
+   "3 × 4 = 12.",
+   "2 × 6 = 12.",
+   "I found 3 twelves."
+  ],
+  "answer": "There are 3 twelves: 4 × 3, 3 × 4 and 2 × 6.",
+  "note": "We say the row first: row 2, column 6 is 2 × 6. 6 × 2 is the same product.",
+  "pic": {
+   "fp": "qlxafi",
+   "make": [
+    ["Make 3 rows of 4 counters. How many counters?", {"k": "arr", "r": 3, "c": 4}],
+    ["3 × 4 = 12. Turn the counters: 4 rows of 3. How many now?", {"k": "arr", "r": 4, "c": 3}],
+    ["Make 2 rows of 6 counters. How many counters?", {"k": "arr", "r": 2, "c": 6}]
+   ],
+   "see": [
+    ["Look at the chart. The top numbers name the columns. The side numbers name the rows.", {"k": "own", "marks": [["path", "M4.0,4.0 L526.0,4.0 L526.0,62.0 L4.0,62.0 Z", "r"], ["path", "M4.0,4.0 L62.0,4.0 L62.0,294.0 L4.0,294.0 Z", "r"]]}],
+    ["Run your finger down the 3 column. Do you see a 12?", {"k": "own", "marks": [["path", "M178.0,62.0 L236.0,62.0 L236.0,294.0 L178.0,294.0 Z", "r"]]}],
+    ["Here is a 12. It is in row 4 and column 3: 4 × 3. Circle it.", {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 8, 240, 50, 50], ["ring", 182, 8, 50, 50]]}],
+    ["Run your finger down the 4 column. Do you see a 12?", {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["path", "M236.0,62.0 L294.0,62.0 L294.0,294.0 L236.0,294.0 Z", "r"]]}],
+    ["Look down every other column too. Stop at each 12.", {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["path", "M294.0,62.0 L526.0,62.0 L526.0,294.0 L294.0,294.0 Z", "r"], ["path", "M62.0,62.0 L178.0,62.0 L178.0,294.0 L62.0,294.0 Z", "r"]]}],
+    ["So circle every 12. Count your circles. Write how many.", [{"k": "own", "marks": [["ring", 182, 240, 50, 50]]}, {"k": "eq", "rows": ["I found ? twelves."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 8, 240, 50, 50], ["ring", 182, 8, 50, 50]]},
+    {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 240, 182, 50, 50], ["ring", 8, 182, 50, 50], ["ring", 240, 8, 50, 50]]},
+    {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 240, 182, 50, 50], ["ring", 356, 124, 50, 50], ["ring", 8, 124, 50, 50], ["ring", 356, 8, 50, 50]]},
+    [{"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 240, 182, 50, 50], ["ring", 356, 124, 50, 50]]}, {"k": "gk", "p": [["eq", "I found {b:3} twelves.", 36]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the last digit of every product in the 10 column.",
+  "steps": [
+   "The 10 column is 10, 20, 30, 40.",
+   "Look at the last digits. They are all the same.",
+   "So every product ends in 0."
+  ],
+  "why": "A number of tens has no ones left over. The ones digit is always the same.",
+  "say": [
+   "10, 20, 30, 40.",
+   "There are no extra ones.",
+   "Every product ends in 0."
+  ],
+  "answer": "Every product in the 10 column ends in 0.",
+  "pic": {
+   "fp": "id0uwj",
+   "make": [
+    ["Put down 1 rod of 10. Put down 1 more rod. 10 + 10 = ?", {"k": "gk", "p": [["b10", 0, 2, 0], ["eq", "10 + 10 = [?]"]]}],
+    ["10 + 10 = 20. Put down 2 more rods. Count in tens.", {"k": "gk", "p": [["b10", 0, 4, 0]]}],
+    ["There are 4 rods: 40. Are there any extra ones?", [{"k": "gk", "p": [["b10", 0, 4, 0]]}, {"k": "pv", "cols": "T O", "rows": ["4?"], "hl": ["O"]}]]
+   ],
+   "see": [
+    ["Find the yellow 10 column. Read down the numbers.", {"k": "own", "marks": [["path", "M444.0,48.0 L488.0,48.0 L488.0,224.0 L444.0,224.0 Z", "r"]]}],
+    ["Look at 10. Its last digit is the digit at the right. What is it?", {"k": "own", "marks": [["line", 466, 85, 481, 85, "r"]]}],
+    ["Now look at the last digits of 20, 30 and 40. Are they the same?", {"k": "own", "marks": [["line", 466, 85, 481, 85, "r"], ["line", 466, 129, 481, 129, "r"], ["line", 466, 173, 481, 173, "r"], ["line", 466, 217, 481, 217, "r"]]}],
+    ["So write the last digit of every product.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["Every product ends in ?."]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3
+   ]
+  },
+  "fill": ["0"]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers in the 9 column.",
+  "steps": [
+   "36 + 9 = 45.",
+   "45 + 9 = 54.",
+   "54 + 9 = 63.",
+   "The ones digits are 6, 5, 4, 3.",
+   "So the missing numbers are 45, 54 and 63. The ones go down by 1."
+  ],
+  "why": "Adding 9 is adding 1 ten and taking away 1 one.",
+  "say": [
+   "Add 10, take away 1.",
+   "45, 54, 63.",
+   "The ones go down by 1."
+  ],
+  "answer": "The missing numbers are 45, 54 and 63. The ones go down by 1.",
+  "pic": {
+   "fp": "1xo3vpy",
+   "make": [
+    ["Put down 4 cups of 9. That is 36. Add 1 more cup. How do we find the new total?", {"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "9", "names": ["", "", "", "36", "?"]}],
+    ["Make 36 with counters. 9 is 1 less than 10.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 6}]}],
+    ["Put 1 more ten. That adds 10, not 9. It is 1 too many. What must you take away?", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 6}], "add": {"T": 1}}],
+    ["Take away 1 one. Write the new total. Then add 2 more cups of 9 the same way.", {"k": "grp", "n": 7, "as": "txt", "each": 1, "t": "9", "names": ["", "", "", "36", "?", "?", "?"]}]
+   ],
+   "see": [
+    ["Find the 9 column. It starts at 36. 3 boxes are empty.", {"k": "own", "marks": [["ring", 264, 136, 56, 56], ["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]]}],
+    ["Each row down adds 9. First add 10. 36 + 10 = ?", [{"k": "own", "marks": [["ring", 264, 136, 56, 56]], "h": 170}, {"k": "open", "stops": ["36", "?"], "jumps": [[0, 1, "+ 10"]]}]],
+    ["36 + 10 = 46. That is 1 too many. Take 1 back.", [{"k": "own", "marks": [["ring", 264, 136, 56, 56]], "h": 170}, {"k": "open", "stops": ["36", "?", "46"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 8, 10]}]],
+    ["Do the same for the next 2 boxes. Add 9 each time.", [{"k": "own", "marks": [["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]], "h": 170}, {"k": "line", "lo": 27, "hi": 72, "step": 9, "ask": [45, 54, 63], "jumps": [[36, 45, "+ 9"], [45, 54, "+ 9"], [54, 63, "+ 9"]]}]],
+    ["So write the 3 numbers. Look at the ones digits. Write up or down.", [{"k": "own", "marks": [["ring", 264, 136, 56, 56], ["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]]}, {"k": "cards", "items": ["up", "down"]}]]
+   ]
+  },
+  "box": ["45", "54", "63"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is the 6 column double the 3 column?",
+  "steps": [
+   "Choose row 4.",
+   "3 × 4 = 12.",
+   "6 × 4 = 24.",
+   "So 12 + 12 = 24, and 24 is double 12. Amira is right: circle Yes."
+  ],
+  "why": "6 is 2 threes. A group of 6 is double a group of 3.",
+  "say": [
+   "3 × 4 = 12.",
+   "6 × 4 = 24.",
+   "24 is double 12."
+  ],
+  "answer": "Yes. For example, 3 × 4 = 12 and 6 × 4 = 24. 24 is double 12.",
+  "note": "Any row works as the example: 3 × 1 = 3 and 6 × 1 = 6, 3 × 2 = 6 and 6 × 2 = 12, 3 × 3 = 9 and 6 × 3 = 18, 3 × 4 = 12 and 6 × 4 = 24.",
+  "pic": {
+   "fp": "1dmzxpm",
+   "make": [
+    ["Make 4 rows of 3 cubes. How many cubes?", {"k": "arr", "r": 4, "c": 3, "as": "cube"}],
+    ["3 × 4 = 12. Put 3 more cubes in each row. How many in 1 row now?", {"k": "arr", "r": 4, "c": 6, "as": "cube", "cuts": [3]}],
+    ["There are 6 in each row: 6 × 4. How many cubes now? Is it double 12?", {"k": "arr", "r": 4, "c": 6, "as": "cube", "cuts": [3], "top": "6", "side": "4"}]
+   ],
+   "see": [
+    ["Read Amira's words. Find the blue 3 column and the green 6 column.", {"k": "own"}],
+    ["Look at row 1: 3 and 6. What is double 3?", {"k": "own", "marks": [["ring", 138, 50, 40, 40], ["ring", 270, 50, 40, 40]]}],
+    ["3 + 3 = 6. Now look at row 2: 6 and 12. What is double 6?", {"k": "own", "marks": [["ring", 138, 94, 40, 40], ["ring", 270, 94, 40, 40]]}],
+    ["6 + 6 = 12. Now check rows 3 and 4. Double the blue number.", {"k": "own", "marks": [["ring", 138, 138, 40, 40], ["ring", 270, 138, 40, 40], ["ring", 138, 182, 40, 40], ["ring", 270, 182, 40, 40]]}],
+    ["So circle Yes or No. Choose 1 row. Write its 2 facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "3 × [?] = [?]", 30], ["eq", "6 × [?] = [?]", 30]]}]]
+   ]
+  },
+  "fill": ["4", "12", "4", "24"]
+ },
+ "youdo-4": {
+  "goal": "We find: how many times 24 is on the chart.",
+  "steps": [
+   "In the 4 column: 6 × 4 = 24.",
+   "In the 6 column: 4 × 6 = 24.",
+   "In the 8 column: 3 × 8 = 24.",
+   "So I found 3 twenty-fours: 6 × 4, 4 × 6 and 3 × 8."
+  ],
+  "why": "Turned-around facts have the same product: 6 × 4 = 4 × 6.",
+  "say": [
+   "6 × 4 = 24.",
+   "4 × 6 = 24.",
+   "3 × 8 = 24.",
+   "I found 3 twenty-fours."
+  ],
+  "answer": "There are 3 twenty-fours: 6 × 4, 4 × 6 and 3 × 8.",
+  "note": "We say the row first: row 3, column 8 is 3 × 8. 8 × 3 is the same product.",
+  "pic": {
+   "fp": "13t0i5b",
+   "make": [
+    ["Make 4 rows of 6 counters. How many counters?", {"k": "arr", "r": 4, "c": 6}],
+    ["4 × 6 = 24. Turn the counters: 6 rows of 4. How many now?", {"k": "arr", "r": 6, "c": 4}],
+    ["Make 3 rows of 8 counters. How many counters?", {"k": "arr", "r": 3, "c": 8}]
+   ],
+   "see": [
+    ["Look at the chart. The columns are 1 to 8. The rows are 3 to 6.", {"k": "own", "marks": [["path", "M4.0,4.0 L526.0,4.0 L526.0,62.0 L4.0,62.0 Z", "r"], ["path", "M4.0,4.0 L62.0,4.0 L62.0,294.0 L4.0,294.0 Z", "r"]]}],
+    ["Run your finger down the 4 column. Do you see a 24?", {"k": "own", "marks": [["path", "M236.0,62.0 L294.0,62.0 L294.0,294.0 L236.0,294.0 Z", "r"]]}],
+    ["Here is a 24. It is in row 6 and column 4: 6 × 4. Circle it.", {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 8, 240, 50, 50], ["ring", 240, 8, 50, 50]]}],
+    ["Turn 6 × 4 around: 4 × 6. Look down the 6 column. Do you see a 24?", {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["path", "M352.0,62.0 L410.0,62.0 L410.0,294.0 L352.0,294.0 Z", "r"]]}],
+    ["Look down every other column too. Stop at each 24.", {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["path", "M62.0,62.0 L236.0,62.0 L236.0,294.0 L62.0,294.0 Z", "r"], ["path", "M294.0,62.0 L352.0,62.0 L352.0,294.0 L294.0,294.0 Z", "r"], ["path", "M410.0,62.0 L526.0,62.0 L526.0,294.0 L410.0,294.0 Z", "r"]]}],
+    ["So circle every 24. Count your circles. Write how many.", [{"k": "own", "marks": [["ring", 240, 240, 50, 50]]}, {"k": "eq", "rows": ["I found ? twenty-fours."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 8, 240, 50, 50], ["ring", 240, 8, 50, 50]]},
+    {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 356, 124, 50, 50], ["ring", 8, 124, 50, 50], ["ring", 356, 8, 50, 50]]},
+    {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 356, 124, 50, 50], ["ring", 472, 66, 50, 50], ["ring", 8, 66, 50, 50], ["ring", 472, 8, 50, 50]]},
+    [{"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 356, 124, 50, 50], ["ring", 472, 66, 50, 50]]}, {"k": "gk", "p": [["eq", "I found {b:3} twenty-fours.", 36]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the last digit of an even product in the 5 column.",
+  "steps": [
+   "The 5 column is 5, 10, 15, 20.",
+   "The even products are 10 and 20.",
+   "Look at the last digits of 10 and 20. They are the same.",
+   "So an even product in the 5 column ends in 0."
+  ],
+  "why": "An even number of fives makes tens with no ones left over.",
+  "say": [
+   "10 and 20 are even.",
+   "2 fives make 1 ten.",
+   "Even products end in 0."
+  ],
+  "answer": "It ends in 0.",
+  "pic": {
+   "fp": "14v3o00",
+   "make": [
+    ["Put down 2 groups of 5 cubes. 5 + 5 = ?", {"k": "grp", "n": 2, "each": 5, "as": "cube"}],
+    ["5 + 5 = 10. 2 groups of 5 make 1 ten. Exchange them for a rod.", {"k": "gk", "p": [["b10", 0, 1, 0]]}],
+    ["Put down 4 groups of 5. How many rods can you exchange for? Are any ones left?", {"k": "grp", "n": 4, "each": 5, "as": "cube"}]
+   ],
+   "see": [
+    ["Find the yellow 5 column. Read down: 5, 10, 15, 20.", {"k": "own", "marks": [["path", "M224.0,48.0 L268.0,48.0 L268.0,224.0 L224.0,224.0 Z", "r"]]}],
+    ["Which of these numbers are even? An even number makes pairs with none left over.", [{"k": "own", "marks": [["path", "M224.0,48.0 L268.0,48.0 L268.0,224.0 L224.0,224.0 Z", "r"]], "h": 170}, {"k": "cards", "items": ["5", "10", "15", "20"]}]],
+    ["10 and 20 are even. Find them in the column.", {"k": "own", "marks": [["ring", 226, 94, 40, 40], ["ring", 226, 182, 40, 40]]}],
+    ["Look at the last digit of 10 and of 20. Are they the same?", {"k": "own", "marks": [["line", 246, 129, 261, 129, "r"], ["line", 246, 217, 261, 217, "r"]]}],
+    ["So write the digit that an even product ends in.", [{"k": "own", "marks": [["ring", 226, 94, 40, 40], ["ring", 226, 182, 40, 40]], "h": 170}, {"k": "eq", "rows": ["It ends in ?."]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "fill": ["0"]
+ },
+ "exit-0": {
+  "goal": "We find: the 2 missing numbers in the 4 column.",
+  "steps": [
+   "Look down the 4 column: 8, then 12. Each row adds 4.",
+   "12 + 4 = 16.",
+   "16 + 4 = 20.",
+   "So the missing numbers are 16 and 20."
+  ],
+  "why": "Each row is 1 more group of 4.",
+  "say": [
+   "Each row adds 4.",
+   "12 + 4 = 16.",
+   "16 + 4 = 20."
+  ],
+  "answer": "The missing numbers are 16 and 20.",
+  "keep": [{"k": "own", "marks": [["ring", 136, 48, 44, 44], ["ring", 136, 92, 44, 44]]}, {"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "16", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 88], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}]
+ }
+}

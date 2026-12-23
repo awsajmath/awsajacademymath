@@ -88,18 +88,18 @@ L = dict(
         dict(stars=2, prompt="Complete the chain. Then work out 586 ÷ 1,000.",
              svg=chain(["586", None, None, None], ["÷ 10", "÷ 10", "÷ 10"], fs=34, bh=90, gap=80, minw=96),
              work=S("586 ÷ 1,000 = □"), a="58.6, 5.86, 0.586. 586 ÷ 1,000 = 0.586 (÷ 10 ÷ 10 ÷ 10 = ÷ 1,000)."),
-        dict(stars=3, prompt="Dexter says: “5,400 ÷ 100 = 54.00.” Is Dexter correct? Explain.",
-             svg=svg.speech("Dexter", "5,400 ÷ 100 = 54.00", 230),
+        dict(stars=3, prompt="Dhiyab says: “5,400 ÷ 100 = 54.00.” Is Dhiyab correct? Explain.",
+             svg=svg.speech("Dhiyab", "5,400 ÷ 100 = 54.00", 230),
              work=yes_no() + lines(2), a="Yes. The 5 and the 4 move 2 places to the right: 54. 54.00 has the same value as 54."),
-        dict(stars=3, prompt="Tiny says: “3,006 ÷ 100 = 3.6.” Is Tiny correct? Explain.",
-             svg=svg.speech("Tiny", "3,006 ÷ 100 = 3.6", 230),
+        dict(stars=3, prompt="Dhiyab says: “3,006 ÷ 100 = 3.6.” Is Dhiyab correct? Explain.",
+             svg=svg.speech("Dhiyab", "3,006 ÷ 100 = 3.6", 230),
              work=yes_no() + f'<p class="frame">3,006 ÷ 100 = {SBOX}</p>' + lines(1),
              a="No. Every digit moves 2 places right, the 0s too: 3 thousands → 3 tens, 6 ones → 6 hundredths. 30.06."),
     ],
     exit=[
         dict(wide=True, prompt="Work out 506 ÷ 100 and 2.4 ÷ 100.",
              work=S("506 ÷ 100 = □", "2.4 ÷ 100 = □"), a="5.06 and 0.024"),
-        dict(wide=True, prompt="Jo says: “63 ÷ 100 = 63.00.” Is Jo correct? Explain.",
+        dict(wide=True, prompt="Joud says: “63 ÷ 100 = 63.00.” Is Joud correct? Explain.",
              work=yes_no() + lines(2), a="No. 63 ÷ 100 = 0.63. Both digits move 2 places to the right; 63.00 is still 63."),
     ],
 )
@@ -125,7 +125,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: ÷ 10, ÷ 100, ÷ 1,000 on the chart with the stem. Leave the missing numbers, the chain and ★★★ until single divisions are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>506 ÷ 100 = 5.06 and 2.4 ÷ 100 = 0.024. Shows: a whole number and a decimal, 2 places right.</li><li>63 ÷ 100 is 0.63, not 63.00. Shows: explains the “take off a zero” error.</li></ul>
-<h4>Show call</h4><p>Sam writes 702 ÷ 100 = 7.2. “Prove it on the chart.” (7.02: the 0 moves too.)</p>""",
+<h4>Show call</h4><p>Saad writes 702 ÷ 100 = 7.2. “Prove it on the chart.” (7.02: the 0 moves too.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“When I divide by ___, the digits move ___ places to the right.” “___ is one-tenth the size of ___.”</p><h4>Support</h4><p>Place value chart (thousands to thousandths), counters, Gattegno chart.</p>""",
 }
@@ -209,24 +209,24 @@ for p, g in zip(L["youdo"], [
         tell="“Each arrow moves the digits 1 more place right.”",
         ell="Frame: “÷ 10 ÷ 10 ÷ 10 is the same as ÷ ___.”", tier2="One chart; move the counters 3 times.",
         watch="Writing .586 with no 0. “Hold the ones with 0.”"),
-    _gd(point="★★★ Dexter is correct: 54.00 = 54.",
+    _gd(point="★★★ Dhiyab is correct: 54.00 = 54.",
         steps="1. 5,400 ÷ 100: 2 places right. 2. 54. 3. 54.00 has 0 tenths and 0 hundredths: same value.",
         tell="“Is 54.00 a different number from 54?”",
-        ell="Frame: “Dexter is correct because ___.”", tier2="Put 54 and 54.00 on one chart.",
+        ell="Frame: “Dhiyab is correct because ___.”", tier2="Put 54 and 54.00 on one chart.",
         watch="Saying no because of the zeros. “0 tenths and 0 hundredths add nothing.”", reveals="Values versus written form. Skip if overloaded."),
-    _gd(point="★★★ Tiny moved one digit only: 30.06.",
+    _gd(point="★★★ Dhiyab moved one digit only: 30.06.",
         steps="1. 3,006: 3 thousands, 0, 0, 6 ones. 2. All move 2 places right. 3. 3 tens, 0 ones, 0 tenths, 6 hundredths. 4. 30.06.",
         tell="“Move every digit, the zeros too.”",
-        ell="Frame: “Tiny is not correct because ___.”", tier2="Put 3,006 on a chart and move each digit.",
-        watch="Agreeing with Tiny. “Estimate: 3,000 ÷ 100 = 30.”", reveals="Moves the whole number, not one digit. Skip if overloaded."),
+        ell="Frame: “Dhiyab is not correct because ___.”", tier2="Put 3,006 on a chart and move each digit.",
+        watch="Agreeing with Dhiyab. “Estimate: 3,000 ÷ 100 = 30.”", reveals="Moves the whole number, not one digit. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="506 ÷ 100 = 5.06; 2.4 ÷ 100 = 0.024.", reveals="Divides a whole number and a decimal by 100.",
         ell="Read it aloud. Point to each calculation.", tier2="Place value chart allowed. No other help.",
         watch="5.6 or 0.24. Note it: re-teach with counters on the chart."),
     _gd(point="63 ÷ 100 = 0.63, not 63.00.", reveals="Explains why “take off a zero” fails.",
-        ell="Read it aloud. Frame: “Jo is not correct because ___.”", tier2="Allow a place value chart.",
-        watch="Agreeing with Jo. Note it: re-teach that digits move right."),
+        ell="Read it aloud. Frame: “Joud is not correct because ___.”", tier2="Allow a place value chart.",
+        watch="Agreeing with Joud. Note it: re-teach that digits move right."),
 ]): p["guide"] = g
 
 
@@ -281,8 +281,8 @@ add_intros(L,
     youdo=["In this problem we follow the arrows for 64 ÷ 10.", "In this problem we choose the answer to 48 ÷ 100.",
            "In this problem we draw the arrows for 35 ÷ 100.", "In this problem we divide 3 numbers.",
            "In this problem we find the missing numbers.", "In this problem we divide by 10 three times.",
-           "In this problem we check if each equation is true.", "In this problem we check Tiny's answer and explain."],
-    exit=["In this problem we divide 506 and 2.4 by 100.", "In this problem we check Jo's answer and explain."])
+           "In this problem we check if each equation is true.", "In this problem we check Dhiyab's answer and explain."],
+    exit=["In this problem we divide 506 and 2.4 by 100.", "In this problem we check Joud's answer and explain."])
 C = ["Th", "H", "T", "O", "t", "h", "th"]
 add_tools(L, "prereq", [[PV("3.2", C[1:5])], [PV("5.06", ["O", "t", "h"])], [PV("4200", C[:4])]])
 add_tools(L, "ido", [[PV("3", ["O", "t"])], [PV("210", C[1:5])], [PV("210", C[1:6])]])

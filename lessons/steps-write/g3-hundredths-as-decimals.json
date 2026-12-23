@@ -1,0 +1,410 @@
+{
+ "pre-0": {
+  "goal": "We find: how many hundredths are in 1 tenth.",
+  "steps": [
+   "1 tenth is 1 column of the hundred square.",
+   "Count the small squares in the column.",
+   "So there are 10 hundredths in 1 tenth."
+  ],
+  "why": "1 column has 10 small squares, and each square is 1 hundredth.",
+  "say": [
+   "1 column is 1 tenth.",
+   "1 tenth is 10 hundredths."
+  ],
+  "answer": "There are 10 hundredths in 1 tenth."
+ },
+ "pre-1": {
+  "goal": "We find: 3 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 3 tenths = 0.3."
+  ],
+  "why": "3 tenths is 3 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "3 tenths is 0.3."
+  ],
+  "answer": "3 tenths = 0.3."
+ },
+ "ido-0": {
+  "goal": "We find: 3 hundredths and 3 tenths as decimals.",
+  "steps": [
+   "Place value chart: ones, tenths, hundredths.",
+   "3 hundredths: 0 ones, 0 tenths, 3 hundredths.",
+   "3 tenths: 0 ones, 3 tenths.",
+   "So 3 hundredths = 0.03 and 3 tenths = 0.3."
+  ],
+  "why": "Same digit, different place: 3 hundredths is 10 times smaller than 3 tenths.",
+  "say": [
+   "Same digit 3.",
+   "Different place.",
+   "0.03 and 0.3."
+  ],
+  "answer": "3 hundredths = 0.03 and 3 tenths = 0.3."
+ },
+ "ido-1": {
+  "goal": "We find: 10 hundredths and 1 tenth as decimals.",
+  "steps": [
+   "10 small squares fill 1 column.",
+   "1 column is 1 tenth: the first place after the point.",
+   "So 10 hundredths = 1 tenth = 0.1."
+  ],
+  "why": "10 hundredths fill 1 column, which is 1 tenth.",
+  "say": [
+   "10 hundredths make 1 tenth.",
+   "1 tenth is 0.1."
+  ],
+  "answer": "10 hundredths = 1 tenth = 0.1."
+ },
+ "ido-2": {
+  "goal": "We find: 1 tenth and 3 hundredths as a decimal.",
+  "steps": [
+   "Place value chart: ones, tenths, hundredths.",
+   "Put 0 in the ones, 1 in the tenths, 3 in the hundredths.",
+   "So 1 tenth and 3 hundredths = 0.13."
+  ],
+  "why": "Each digit shows one part: 1 tenth and 3 hundredths.",
+  "say": [
+   "1 tenth and 3 hundredths.",
+   "That is 13 hundredths.",
+   "It is 0.13."
+  ],
+  "answer": "1 tenth and 3 hundredths = 0.13."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Saad right that there are 6 hundreds?",
+  "steps": [
+   "Hundreds are big numbers, like 600.",
+   "The picture shows 6 counters. Each counter says 0.01.",
+   "0.01 is 1 hundredth, a tiny part of 1.",
+   "So circle No. It is 6 hundredths: 0.06."
+  ],
+  "why": "Hundredths are tiny parts of 1 whole; hundreds are big numbers.",
+  "say": [
+   "Hundredths, not hundreds.",
+   "6 hundredths is 0.06."
+  ],
+  "answer": "No. There are 6 hundredths: 0.06.",
+  "note": "The counters are only in the picture; the count is taken from the guide and key.",
+  "pic": {
+   "fp": "8eoj7m",
+   "make": [
+    ["Take a hundred square. It is 1 whole. Color 1 small square. This is 1 hundredth: 0.01.", {"k": "sq100", "n": [1], "names": ["1 hundredth"]}],
+    ["Color 6 small squares. Each small square is 0.01.", {"k": "sq100", "n": [6], "names": ["6 small squares"]}],
+    ["Now take 6 hundreds blocks. This is 600. Is it the same as 6 small squares?", {"k": "gk", "p": [["b10", 6, 0, 0, {"lab": "6 hundreds"}], ["b10", 0, 0, 6, {"lab": "6 small squares"}]]}]
+   ],
+   "see": [
+    ["Look at the counters. Each counter has the same number on it.", {"k": "own"}],
+    ["Read 1 counter: 0.01. This is 1 hundredth, a small part of 1.", {"k": "own", "marks": [["ring", 0, 0, 56, 56]], "crop": [-8, -8, 296, 130]}],
+    ["Now count the counters. How many are there?", {"k": "own", "marks": [["path", "M-2 -2H282V58H58V114H-2Z", "r"]], "crop": [-8, -8, 296, 130]}],
+    ["There are 6 counters. Is it 6 hundreds or 6 hundredths?", [{"k": "own", "h": 140}, {"k": "cards", "items": [["100", "1 hundred"], ["0.01", "1 hundredth"]]}]],
+    ["Saad says 6 hundreds. H is hundreds. h is hundredths. They are far apart.", {"k": "pv", "cols": "H T O . t h", "rows": [["Saad", "600"]], "hl": ["H", "h"]}],
+    ["So read a counter again. Is Saad correct? Circle Yes or No. Write the number.", [{"k": "own", "marks": [["ring", 0, 0, 56, 56]], "h": 150, "crop": [-8, -8, 296, 130]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the shaded part as a fraction and a decimal.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20, 30.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So 36/100 = 0.36."
+  ],
+  "why": "A fraction and a decimal name the same amount.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "36/100 is 0.36."
+  ],
+  "answer": "36/100 = 0.36.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We decide: which decimal do the counters show?",
+  "steps": [
+   "Count the counters in each column. Tenths: 1. Hundredths: 4.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "0.41: 4 tenths and 1 hundredth. No.",
+   "0.14: 1 tenth and 4 hundredths. Yes.",
+   "0.5: 5 tenths. No.",
+   "So circle 0.14."
+  ],
+  "why": "The tenths digit comes first after the point: 1 tenth and 4 hundredths is 0.14.",
+  "say": [
+   "Count each column.",
+   "Tenths come first after the point.",
+   "It is 0.14."
+  ],
+  "answer": "The counters show 0.14.",
+  "note": "The counters are only in the picture; read from the card (1 tenth, 4 hundredths) and checked against the key. The card's choice list runs together in the lesson text (\"0.410.140.5\")."
+ },
+ "wedo-3": {
+  "goal": "We find: 0.48 as tenths and hundredths.",
+  "steps": [
+   "0.48 has 0 ones.",
+   "The 4 is in the tenths place: 0.4.",
+   "Read the digit in the hundredths place.",
+   "So 0.4 and 8 hundredths make 0.48."
+  ],
+  "why": "A decimal is its tenths plus its hundredths.",
+  "say": [
+   "4 tenths.",
+   "8 hundredths.",
+   "Together 0.48."
+  ],
+  "answer": "0.48 is 4 tenths and 8 hundredths.",
+  "pic": {
+   "fp": "tbul9a",
+   "make": [
+    ["Take a hundred square. Color 1 column. A column is 1 tenth: 0.1.", {"k": "sq100", "n": [10], "names": ["1 tenth"]}],
+    ["Color 4 full columns. This is 4 tenths: 0.4.", {"k": "sq100", "n": [40], "names": ["0.4"]}],
+    ["Now color small squares, 1 at a time: 41, 42, 43. Go on to 48. How many more squares?", {"k": "sq100", "n": [40], "names": ["0.4 and ? hundredths"], "n2": 3}]
+   ],
+   "see": [
+    ["Look at the hundred square. It shows 0.48. There are 2 colors.", {"k": "own", "crop": [-4, -4, 320, 216]}],
+    ["Look at the blue part. How many full columns are there?", {"k": "own", "marks": [["path", "M4 4H84V204H4Z", "r"], ["t", 262, 80, "? tenths", "r", 22]], "crop": [-4, -4, 320, 216]}],
+    ["There are 4 full columns. This is 4 tenths: 0.4.", {"k": "own", "marks": [["path", "M4 4H84V204H4Z", "r"], ["t", 262, 80, "0.4", "r", 22]], "crop": [-4, -4, 320, 216]}],
+    ["Now look at the orange squares. Each small square is 1 hundredth. Count them.", {"k": "own", "marks": [["path", "M84 4H104V164H84Z", "r"], ["t", 262, 80, "0.4", "r", 22], ["t", 262, 130, "? hundredths", "r", 20]], "crop": [-4, -4, 320, 216]}],
+    ["So write how many hundredths go with 0.4.", {"k": "own", "marks": [["t", 262, 80, "0.4 and", "r", 22], ["t", 262, 130, "? hundredths", "r", 20]], "crop": [-4, -4, 320, 216]}]
+   ]
+  },
+  "fill": ["8"]
+ },
+ "youdo-0": {
+  "goal": "We find: the shaded part as a decimal.",
+  "steps": [
+   "Count the full columns in 10s: 10, 20.",
+   "Count on the small squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So the shaded part is 0.24."
+  ],
+  "why": "2 columns are 2 tenths and 4 squares are 4 hundredths.",
+  "say": [
+   "Columns are tenths.",
+   "Squares are hundredths.",
+   "It is 0.24."
+  ],
+  "answer": "The shaded part is 0.24.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: 9 hundredths as a decimal.",
+  "steps": [
+   "9 hundredths has no tenths.",
+   "Write 0 in the ones place and 0 in the tenths place.",
+   "So 9 hundredths = 0.09."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "9 hundredths is 0.09."
+  ],
+  "answer": "9 hundredths = 0.09."
+ },
+ "youdo-3": {
+  "goal": "We find: 0.35 on the hundred square.",
+  "steps": [
+   "0.35 is 3 tenths and 5 hundredths.",
+   "Tenths are full columns. Shade 3 columns.",
+   "Hundredths are small squares. Shade 5 more squares.",
+   "So shade 3 columns and 5 squares: 35 squares."
+  ],
+  "why": "3 columns are 30 squares, and 5 more make 35 hundredths.",
+  "say": [
+   "Tenths as columns.",
+   "Hundredths as squares.",
+   "35 squares is 0.35."
+  ],
+  "answer": "Shade 3 full columns and 5 more squares (35 squares)."
+ },
+ "youdo-6": {
+  "goal": "We decide: who is correct, Dana, Jassim or both?",
+  "steps": [
+   "Count the shaded columns: 6 tenths.",
+   "6 tenths is 0.6. Dana: yes.",
+   "Each column is 10 hundredths: 6 tenths = 60 hundredths. Jassim: yes.",
+   "So circle Both."
+  ],
+  "why": "6 tenths = 60 hundredths = 0.6.",
+  "say": [
+   "0.6 is 6 tenths.",
+   "6 tenths is 60 hundredths.",
+   "Both are right."
+  ],
+  "answer": "Both are correct: 6 tenths = 60 hundredths = 0.6.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: 82 hundredths as a decimal.",
+  "steps": [
+   "82 hundredths is 8 tenths and 2 hundredths.",
+   "Place value chart: 0 ones, 8 tenths, 2 hundredths.",
+   "So 82 hundredths = 0.82."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "82 hundredths is 0.82."
+  ],
+  "answer": "82 hundredths = 0.82.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 82, "names": ["82 hundredths"]}, [{"k": "sq100", "n": 82}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.82"]], "same": true}], [{"k": "pv", "cols": "O . t h", "rows": [["", "0.82"]], "same": true}, {"k": "gk", "p": [["eq", "82 hundredths = {b:0.82}", 40]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 0.36 as tenths and hundredths.",
+  "steps": [
+   "Write 0.36 in a place value chart.",
+   "One part is 0.06: the 6 in the hundredths.",
+   "The 3 is in the tenths: write 0, the point, then the digit.",
+   "So 0.36 = 0.3 + 0.06."
+  ],
+  "why": "Each digit is worth that many of its column: 0.36 = 0.3 + 0.06.",
+  "say": [
+   "Find the part you know.",
+   "Find the digit left.",
+   "0.36 = 0.3 + 0.06."
+  ],
+  "answer": "0.36 = 0.3 + 0.06.",
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0.36"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.36", "0.06"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.36", "0.06", "0.?"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.36", "0.06", "0.3"]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the decimal the counters show.",
+  "steps": [
+   "Read each counter: 0.1 is 1 tenth, 0.01 is 1 hundredth.",
+   "Count the 0.1 counters.",
+   "Count the 0.01 counters.",
+   "So the counters show 0.25."
+  ],
+  "why": "2 counters in the tenths and 5 in the hundredths make 0.25.",
+  "say": [
+   "Tenths, then hundredths.",
+   "It is 0.25."
+  ],
+  "answer": "The counters show 0.25.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-4": {
+  "goal": "We decide: is Reem right that 3 hundreds is 0.03?",
+  "steps": [
+   "3 hundreds is a big number: 300.",
+   "0.03 is 3 hundredths, a tiny part of 1.",
+   "300 and 0.03 are not the same.",
+   "So circle No. 3 hundreds = 300. 3 hundredths = 0.03."
+  ],
+  "why": "Hundreds and hundredths are different places.",
+  "say": [
+   "Hundreds are big.",
+   "Hundredths are tiny.",
+   "0.03 is 3 hundredths."
+  ],
+  "answer": "No. 3 hundreds = 300, and 3 hundredths is 0.03.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "300"]], "hl": ["H"]}, 1, {"k": "line", "lo": 0, "hi": 400, "step": 100, "lab": [100, 200, 300, 400], "pts": [[0, "0.03", "g"], [300, "300", "r"]]}, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["eq", "3 hundreds = {r:300}"], ["eq", "3 hundredths = {b:0.03}"]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: 0.4 = ? hundredths.",
+  "steps": [
+   "0.4 is 4 tenths.",
+   "1 tenth = 10 hundredths.",
+   "So 0.4 = 40 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.4 is 40 hundredths."
+  ],
+  "answer": "0.4 = 40 hundredths."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 ways to shade 0.12.",
+  "steps": [
+   "0.12 is 12 hundredths: 12 small squares.",
+   "Way 1: shade 1 full column and 2 more squares.",
+   "Way 2: shade 12 small squares in other places.",
+   "So both ways shade 12 squares: 0.12."
+  ],
+  "why": "The amount stays 12 hundredths. The shape can change.",
+  "say": [
+   "0.12 is 12 squares.",
+   "Any 12 squares work."
+  ],
+  "answer": "Any 12 squares show 0.12, for example 1 column and 2 squares.",
+  "note": "Answers vary: any 12 shaded squares."
+ },
+ "pre-2": {
+  "goal": "We find: how many tenths make 1 whole.",
+  "steps": [
+   "The bar is 1 whole. Each equal part is 1 tenth.",
+   "Count the equal parts of the bar.",
+   "So 10 tenths make 1 whole."
+  ],
+  "why": "1 whole cut into 10 equal parts gives 10 tenths.",
+  "say": [
+   "Each part is 1 tenth.",
+   "10 tenths make 1 whole."
+  ],
+  "answer": "10 tenths make 1 whole."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 7 in 572.",
+  "steps": [
+   "Find the 7 in 572.",
+   "The 7 is in the tens column.",
+   "So the 7 is worth 70."
+  ],
+  "why": "The 7 is in the tens column: 7 tens is 70.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "7 tens is 70."
+  ],
+  "answer": "The 7 is worth 70."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:15."
+  ],
+  "answer": "The time is 9:15."
+ },
+ "warm-2": {
+  "goal": "We find: 5 eighths − 2 eighths.",
+  "steps": [
+   "Shade 5 eighths on a bar of 8 equal parts. Cross out 2 eighths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 8.",
+   "So 5 − 2 = 3: 5 eighths − 2 eighths = 3 eighths."
+  ],
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I subtract the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "3 eighths"
+ }
+}

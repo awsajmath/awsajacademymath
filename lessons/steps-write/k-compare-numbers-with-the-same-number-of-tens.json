@@ -1,0 +1,432 @@
+{
+ "warm-1": {
+  "goal": "We find: 1 more than 46.",
+  "steps": [
+   "Find 46.",
+   "Step 1 to the right.",
+   "So 1 more than 46 is 47."
+  ],
+  "why": "47 comes just after 46.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 46 is 47."
+  ],
+  "answer": "1 more than 46 is 47."
+ },
+ "warm-3": {
+  "goal": "We find: 5 + 4 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8, 9.",
+   "So 5 + 4 = 9."
+  ],
+  "why": "5 and 4 more make 9.",
+  "say": [
+   "5 and 4 more.",
+   "I count them all.",
+   "5 + 4 = 9."
+  ],
+  "answer": "5 + 4 = 9."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 8 stars."
+  ],
+  "answer": "There are 8 stars."
+ },
+ "pre-0": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count on the cubes from 60.",
+   "So 6 tens is 60. 8 more ones: 68."
+  ],
+  "why": "6 tens is 60. 8 more ones make 68.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "6 tens and 8 ones is 68."
+  ],
+  "answer": "6 tens and 8 ones is 68.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: the greater number, 52 or 55.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 2 and 5.",
+   "2 is less than 5.",
+   "So 55 is greater than 52. Write 55, then 52."
+  ],
+  "why": "The first different column decides: 5 ones is more than 2 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "55 is greater than 52."
+  ],
+  "answer": "55 is greater than 52.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 68 and 66.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 8 and 6.",
+   "8 is greater than 6.",
+   "So write >: 68 > 66."
+  ],
+  "why": "The first different column decides: 8 ones is more than 6 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "68 is greater than 66."
+  ],
+  "answer": "68 > 66."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for 55 and 55.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Every column is the same.",
+   "So write =: 55 = 55."
+  ],
+  "why": "Every column has the same digit, so the numbers are equal.",
+  "say": [
+   "Start at the left.",
+   "Every column is the same.",
+   "55 equals 55."
+  ],
+  "answer": "55 = 55."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 43 and 47.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 3 and 7.",
+   "3 is less than 7.",
+   "So write <: 43 < 47."
+  ],
+  "why": "The first different column decides: 7 ones is more than 3 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "47 is greater than 43."
+  ],
+  "answer": "43 < 47."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "26 and 29: same tens. Ones: 6 and 9. 26 is less.",
+   "93 and 92: same tens. Ones: 3 and 2. 93 is greater.",
+   "So 26 < 29 and 93 > 92."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "26 < 29 and 93 > 92."
+ },
+ "wedo-3": {
+  "goal": "We find: the smallest number, 74, 79 or 77.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same. Compare the ones: 4, 9 and 7.",
+   "So 74 is the smallest. Circle 74."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "74 is the smallest."
+  ],
+  "answer": "74 is the smallest number."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 32 and 35.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 2 and 5.",
+   "2 is less than 5.",
+   "So write <: 32 < 35."
+  ],
+  "why": "The first different column decides: 5 ones is more than 2 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "35 is greater than 32."
+  ],
+  "answer": "32 < 35."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 46 and 43.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 6 and 3.",
+   "6 is greater than 3.",
+   "So write >: 46 > 43."
+  ],
+  "why": "The first different column decides: 6 ones is more than 3 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "46 is greater than 43."
+  ],
+  "answer": "46 > 43."
+ },
+ "youdo-2": {
+  "goal": "We find: the greater number, 27 or 24.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 7 and 4.",
+   "7 is greater than 4.",
+   "So 27 is greater. Circle 27."
+  ],
+  "why": "The first different column decides: 7 ones is more than 4 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "27 is greater."
+  ],
+  "answer": "27 is the greater number."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "54 and 58: same tens. Ones: 4 and 8. 54 is less.",
+   "71 and 71: every column is the same. They are equal.",
+   "So 54 < 58 and 71 = 71."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "54 < 58 and 71 = 71."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "85 and 87: same tens. Ones: 5 and 7. 85 is less.",
+   "99 and 91: same tens. Ones: 9 and 1. 99 is greater.",
+   "So 85 < 87 and 99 > 91."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "85 < 87 and 99 > 91.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [-1, -1, -1, -1]
+ },
+ "youdo-6": {
+  "goal": "We find: the numbers that make 63 < ? true.",
+  "steps": [
+   "Line up each number under 63. Start at the left.",
+   "65: same tens, ones 5 and 3. It is greater.",
+   "61: same tens, ones 1 and 3. It is less.",
+   "68: same tens, ones 8 and 3. It is greater.",
+   "62: same tens, ones 2 and 3. It is less.",
+   "So circle 65 and 68."
+  ],
+  "why": "Compare each number with 63, from the left. The first different column decides.",
+  "say": [
+   "Line up under 63.",
+   "Start at the left.",
+   "Circle each one greater than 63."
+  ],
+  "answer": "65 and 68."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Amna right? Same tens, compare the ones.",
+  "steps": [
+   "34 and 36 both have 3 tens.",
+   "The tens are the same, so they do not decide.",
+   "Ones: 4 and 6. 4 ones is less than 6 ones.",
+   "So circle True. Same tens: the ones decide."
+  ],
+  "why": "With the same tens, only the ones are different, so they decide: 34 < 36.",
+  "say": [
+   "The tens are the same.",
+   "I compare the ones.",
+   "It is True."
+  ],
+  "answer": "True. 34 and 36 both have 3 tens, and 4 ones < 6 ones.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "ptibzp",
+   "make": [
+    ["Build 34: 3 rods and 4 cubes.", {"k": "own", "crop": [0, 0, 180.5, 246]}],
+    ["Build 36: 3 rods and 6 cubes.", {"k": "own"}],
+    ["The rods are the same. Cover them.", {"k": "own", "marks": [["fill", 15, 16, 78, 158, "w"], ["path", "M16,17 h76 v156 h-76 Z", "k"], ["t", 54, 95, "30", "k", 46], ["fill", 224, 16, 78, 158, "w"], ["path", "M225,17 h76 v156 h-76 Z", "k"], ["t", 263, 95, "30", "k", 46]]}],
+    ["Look at the cubes. Which number has more?", {"k": "own", "marks": [["fill", 15, 16, 78, 158, "w"], ["path", "M16,17 h76 v156 h-76 Z", "k"], ["t", 54, 95, "30", "k", 46], ["fill", 224, 16, 78, 158, "w"], ["path", "M225,17 h76 v156 h-76 Z", "k"], ["t", 263, 95, "30", "k", 46], ["path", "M103,17 h25 v156 h-25 Z", "b"], ["path", "M312,17 h46 v156 h-46 Z", "b"]]}]
+   ],
+   "see": [
+    ["Count the tens. 3 tens and 3 tens.", {"k": "own", "crop": [-4, -34, 390, 282], "marks": [["path", "M16,17 h76 v156 h-76 Z", "b"], ["path", "M225,17 h76 v156 h-76 Z", "b"], ["t", 54, -14, "3", "b", 35], ["t", 263, -14, "3", "b", 35]]}],
+    ["Count the ones. 4 ones and 6 ones.", {"k": "own", "crop": [-4, -34, 390, 282], "marks": [["path", "M103,17 h25 v156 h-25 Z", "b"], ["path", "M312,17 h46 v156 h-46 Z", "b"], ["t", 115, -14, "4", "b", 35], ["t", 335, -14, "6", "b", 35]]}],
+    ["Match the ones. Are they the same?", [{"k": "own", "h": 170, "marks": [["path", "M103,17 h25 v156 h-25 Z", "b"], ["path", "M312,17 h46 v156 h-46 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "34"], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "36"], ["cu", [[6, "r"]], {"per": 11}]]]]}]],
+    ["Which part tells you the greater number?", [{"k": "own", "crop": [0, 0, 379, 246]}, {"k": "gk", "p": [["opt", ["tens", "ones"]]]}]],
+    ["So check Amna's words. Circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "“The tens are the same. I compare the ones.”", "k", 24], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for 72 and 7 tens 5 ones.",
+  "steps": [
+   "7 tens 5 ones is 75.",
+   "Tens: 7 and 7. The same.",
+   "Ones: 2 and 5. 2 ones is less than 5 ones.",
+   "So 72 < 7 tens 5 ones."
+  ],
+  "why": "7 tens 5 ones is 75, and 2 ones is less than 5 ones, so 72 < 75.",
+  "say": [
+   "7 tens 5 ones is 75.",
+   "2 ones is less.",
+   "72 < 75."
+  ],
+  "answer": "72 < 75 (7 tens 5 ones)."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Majid right that 38 > 39?",
+  "steps": [
+   "38 and 39 both have 3 tens.",
+   "Ones: 8 and 9. 8 ones is less than 9 ones.",
+   "So circle False. 38 < 39."
+  ],
+  "why": "Same tens, so the ones decide: 8 ones is less than 9 ones.",
+  "say": [
+   "The tens are the same.",
+   "8 ones is less.",
+   "It is False."
+  ],
+  "answer": "False. 8 ones is less than 9 ones, so 38 < 39.",
+  "pic": {
+   "fp": "1fif592",
+   "make": [
+    ["Build 38: 3 rods and 8 cubes.", {"k": "own", "crop": [0, 0, 189.5, 246]}],
+    ["Build 39: 3 rods and 9 cubes.", {"k": "own"}],
+    ["The rods are the same. Cover them.", {"k": "own", "marks": [["fill", 14, 16, 78, 158, "w"], ["path", "M15,17 h76 v156 h-76 Z", "k"], ["t", 53, 95, "30", "k", 46], ["fill", 243, 16, 78, 158, "w"], ["path", "M244,17 h76 v156 h-76 Z", "k"], ["t", 282, 95, "30", "k", 46]]}],
+    ["Look at the cubes. Which number has more?", {"k": "own", "marks": [["fill", 14, 16, 78, 158, "w"], ["path", "M15,17 h76 v156 h-76 Z", "k"], ["t", 53, 95, "30", "k", 46], ["fill", 243, 16, 78, 158, "w"], ["path", "M244,17 h76 v156 h-76 Z", "k"], ["t", 282, 95, "30", "k", 46], ["path", "M102,17 h46 v156 h-46 Z", "b"], ["path", "M331,17 h46 v156 h-46 Z", "b"]]}]
+   ],
+   "see": [
+    ["Read what Majid says: 38 is greater than 39.", [{"k": "own"}, {"k": "gk", "p": [["eq", "38 > 39 ?", 44]]}]],
+    ["Count the tens. 3 tens and 3 tens.", {"k": "own", "crop": [-4, -34, 408, 282], "marks": [["path", "M15,17 h76 v156 h-76 Z", "b"], ["path", "M244,17 h76 v156 h-76 Z", "b"], ["t", 53, -14, "3", "b", 35], ["t", 282, -14, "3", "b", 35]]}],
+    ["Count the ones. 8 ones and 9 ones.", {"k": "own", "crop": [-4, -34, 408, 282], "marks": [["path", "M102,17 h46 v156 h-46 Z", "b"], ["path", "M331,17 h46 v156 h-46 Z", "b"], ["t", 125, -14, "8", "b", 35], ["t", 354, -14, "9", "b", 35]]}],
+    ["Match the ones. Which has 1 left?", [{"k": "own", "h": 170, "marks": [["path", "M102,17 h46 v156 h-46 Z", "b"], ["path", "M331,17 h46 v156 h-46 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "38"], ["cu", [[8, "r"]], {"per": 11}]], ["row", ["t", "39"], ["cu", [[9, "r"]], {"per": 11}]]]]}]],
+    ["So check the sign. Circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "38 > 39", 44], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a number between 54 and 58.",
+  "steps": [
+   "Keep 5 tens.",
+   "The ones must be more than 4 and less than 8.",
+   "So write 55, 56 or 57."
+  ],
+  "why": "55, 56 and 57 have 5 tens and 5, 6 or 7 ones.",
+  "say": [
+   "Keep 5 tens.",
+   "Ones between 4 and 8.",
+   "55, 56 or 57."
+  ],
+  "answer": "Any of 55, 56 or 57: for example 54 < 56 < 58.",
+  "keep": [-1, -1, [{"k": "gk", "p": [["trk", ["54", "55", "56", "57", "58"], {"now": [1, 2, 3]}]]}, {"k": "eq", "rows": ["54 < 55 < 58"]}]],
+  "seePics": [-1, {"k": "gk", "p": [["trk", ["54", "?", "?", "?", "58"], {"j": "+1"}]]}, {"k": "gk", "p": [["trk", ["54", "?", "?", "?", "58"], {"x": [0, 4]}]]}, -1]
+ },
+ "exit-1": {
+  "goal": "We find: <, > or = for 64 and 4 ones and 6 tens.",
+  "steps": [
+   "4 ones and 6 tens is 64.",
+   "Tens: 6 and 6. Ones: 4 and 4.",
+   "So 64 = 4 ones and 6 tens."
+  ],
+  "why": "Same tens and same ones, so the numbers are equal.",
+  "say": [
+   "4 ones and 6 tens is 64.",
+   "Same tens, same ones.",
+   "64 = 64."
+  ],
+  "answer": "64 = 64 (4 ones and 6 tens is 64)."
+ },
+ "pre-1": {
+  "goal": "We decide: which number is greater, 3 or 6.",
+  "steps": [
+   "Line up 3 dots and 6 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 6 dots have no partner.",
+   "Which row has dots left over? Look at its number.",
+   "So 6 is the greater number. Circle 6."
+  ],
+  "why": "The row with dots left over has more, so 6 is greater.",
+  "say": [
+   "Match each dot.",
+   "6 has dots left over.",
+   "6 is greater than 3."
+  ],
+  "answer": "6 is greater than 3. Circle 6.",
+  "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "3"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "6"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [695, -248, 29, "b"], [835, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "3"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "6"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [695, -248, 29, "b"], [835, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[863, -209], [878, -216], [885, -231], [885, -265], [878, -281], [863, -287], [567, -287], [551, -281], [545, -265], [545, -231], [551, -216], [567, -209]], "c": "y"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "3"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "6"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [695, -248, 29, "b"], [835, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[863, -209], [878, -216], [885, -231], [885, -265], [878, -281], [863, -287], [567, -287], [551, -281], [545, -265], [545, -231], [551, -216], [567, -209]], "c": "y"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "3"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "6"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [695, -248, 29, "b"], [835, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[863, -209], [878, -216], [885, -231], [885, -265], [878, -281], [863, -287], [567, -287], [551, -281], [545, -265], [545, -231], [551, -216], [567, -209]], "c": "y"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "3"}, {"p": [[204, -200], [220, -207], [226, -222], [226, -274], [220, -290], [204, -296], [126, -296], [111, -290], [104, -274], [104, -222], [111, -207], [126, -200]], "c": "y"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "6"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [695, -248, 29, "b"], [835, -248, 29, "b"]]}]
+ },
+ "pre-2": {
+  "goal": "We decide: which is more, 2 or 7?",
+  "steps": [
+   "Count up: 2, 3, 4, 5, 6, 7.",
+   "7 comes after 2.",
+   "So 2 < 7."
+  ],
+  "why": "2 is less than 7.",
+  "say": [
+   "Which number is more?",
+   "2 is less than 7."
+  ],
+  "answer": "2 < 7."
+ },
+ "warm-2": {
+  "goal": "We find: which number the rods and cubes show.",
+  "steps": [
+   "Count the rods: 10, 20, 30. That is 3 tens.",
+   "There are 4 cubes. That is 4 ones.",
+   "Start at 30. Count on 4.",
+   "So 30 and 4 is 34. Circle a) 34."
+  ],
+  "why": "A rod is 10. A cube is 1.",
+  "say": [
+   "3 tens is 30.",
+   "4 ones is 4.",
+   "30 and 4 is 34."
+  ],
+  "answer": "a) 34. 3 tens and 4 ones is 34.",
+  "pic": {
+   "fp": "e9ywem",
+   "see": [
+    ["Count the rods in tens: 10, 20, 30.", {"k": "own", "crop": [-40, 0, 232, 200], "marks": [["t", 28, 190, "10", "b", 27], ["t", 54, 190, "20", "b", 27], ["t", 80, 190, "30", "b", 27]]}],
+    ["Count on the cubes: 31, 32, 33 ...", {"k": "own", "crop": [-40, 0, 232, 200], "marks": [["t", 28, 190, "10", "b", 27], ["t", 54, 190, "20", "b", 27], ["t", 80, 190, "30", "b", 27], ["t", 170, 172, "31", "b", 27], ["t", 170, 152, "32", "b", 27], ["t", 170, 132, "33", "b", 27], ["t", 170, 112, "?", "b", 27]]}],
+    ["So circle the number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["a) 34", "b) 43", "c) 7"]]]}]]
+   ]
+  }
+ }
+}

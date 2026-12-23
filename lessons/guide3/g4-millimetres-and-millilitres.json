@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Think about how many mm make 1 m.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Ahmed right?",
    "look_for": {
     "right": "False. 1 m = 1,000 mm.",
-    "mistake": "Agrees with Tiny: mixes up mm and cm."
+    "mistake": "Agrees with Ahmed: mixes up mm and cm."
    }
   },
   {
@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Divide 4,500 by 1,000 and compare the answer with 45.",
-   "ask": "Why is Tiny wrong?",
+   "ask": "Why is Dalal wrong?",
    "look_for": {
     "right": "4.5 m. 4,500 ÷ 1,000 = 4.5, not 45.",
-    "mistake": "Agrees with Tiny: divides by 100."
+    "mistake": "Agrees with Dalal: divides by 100."
    }
   }
  ]

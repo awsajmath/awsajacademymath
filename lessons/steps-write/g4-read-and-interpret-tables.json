@@ -1,0 +1,529 @@
+{
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 604 − 275 = .",
+  "steps": [
+   "Write 604 over 275, ones under ones.",
+   "Ones: 4 is less than 5, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 5 hundreds, 9 tens, 14 ones. 14 − 5 = 9.",
+   "Tens: 9 − 7 = 2. Hundreds: 5 − 2 = 3.",
+   "So 604 − 275 = 329."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "604 − 275 = 329."
+  ],
+  "answer": "604 − 275 = 329."
+ },
+ "pre-2": {
+  "goal": "We find: 45 + 27 = .",
+  "steps": [
+   "Write 45 over 27, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "So 45 + 27 = 72."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "5 + 7 = 12 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 2 + 1 = 7.",
+   "45 + 27 = 72."
+  ],
+  "answer": "45 + 27 = 72."
+ },
+ "pre-1": {
+  "goal": "We find: 32 − 14.",
+  "steps": [
+   "Write 32 over 14, ones under ones.",
+   "Ones: 2 is less than 4. Exchange 1 ten: 12 − 4 = 8.",
+   "Tens: 3 is now 2. 2 − 1 = 1.",
+   "So 32 − 14 = 18."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 4 = 8.",
+   "32 − 14 = 18."
+  ],
+  "answer": "32 − 14 = 18."
+ },
+ "exit-0": {
+  "goal": "We find: how many more children chose blue than red.",
+  "steps": [
+   "Find blue and red in the table.",
+   "Blue is 17 and red is 3.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 17 − 3.",
+   "So 17 − 3 = 14. 14 more children chose blue than red."
+  ],
+  "why": "We match the 3 with 3. The part left over is the extra part.",
+  "say": [
+   "I line up the 2 bars.",
+   "I find the extra part.",
+   "17 − 3 = 14.",
+   "14 more chose blue."
+  ],
+  "answer": "17 − 3 = 14. 14 more children chose blue than red.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 10, 64, 158, 48], ["ring", 10, 120, 158, 48]]}, {"k": "own", "marks": [["ring", 178, 64, 168, 48], ["ring", 178, 120, 168, 48]]}, {"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "?", "n", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "?", "n", "d"]]}]}, {"k": "eq", "rows": ["17 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "14 more", "n", "d"]]}]}, {"k": "eq", "rows": ["17 − 3 = 14"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many people swim on Thursday.",
+  "steps": [
+   "Find Thu in the Day column.",
+   "Go across to the Swimmers column.",
+   "Read the number in that box.",
+   "So 37 people swim on Thursday."
+  ],
+  "why": "The row and the column meet at one box, which holds the number we need.",
+  "say": [
+   "Find the row and the column.",
+   "Read where they meet.",
+   "37 people on Thursday."
+  ],
+  "answer": "37 people swim on Thursday.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 7.0, 257.0, 104.0, 44.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 7.0, 257.0, 104.0, 44.0], ["ring", 117.0, 7.0, 169.6, 44.0], ["arrow", 88.0, 295.0, 136.0, 295.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 117.0, 257.0, 169.6, 44.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 308.0, 167.6, 42.0, "w"], ["t", 201.8, 329.0, "? ", "r", 26], ["ring", 117.0, 257.0, 169.6, 44.0]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 7.0, 257.0, 104.0, 44.0], ["ring", 117.0, 7.0, 169.6, 44.0], ["arrow", 88.0, 295.0, 136.0, 295.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 117.0, 257.0, 169.6, 44.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 117.0, 257.0, 169.6, 44.0]]}]
+ },
+ "ido-1": {
+  "goal": "We find: how many people swim on Friday.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 103.",
+   "Fri and Sat make 103 people in all. Fri is the part we do not know.",
+   "Draw a bar for all 103. Mark Sat: 41. The part left is Fri.",
+   "Take the part away from the total: 103 − 41.",
+   "So 103 − 41 = 62. 62 people swim on Friday."
+  ],
+  "why": "The total take away the part we know gives the missing part.",
+  "say": [
+   "Total take away the part.",
+   "103 − 41 = 62.",
+   "62 people on Friday."
+  ],
+  "answer": "103 − 41 = 62. 62 people swim on Friday.",
+  "keep": [-1, {"k": "story", "nums": ["103"], "q": "103 people swim on the weekend (Fri and Sat). Find how many swim on Friday."}, [{"k": "own", "h": 250, "marks": [["ring", 6.0, 306.0, 281.6, 96.0]]}, {"k": "eq", "rows": ["Fri + Sat = 103"]}], {"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}], [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: 62", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = 62"]}]],
+  "seePics": [-1, {"k": "story", "nums": ["103"], "q": "103 people swim on the weekend (Fri and Sat). Find how many swim on Friday."}, [{"k": "own", "h": 250, "marks": [["ring", 6.0, 306.0, 281.6, 96.0]]}, {"k": "eq", "rows": ["Fri + Sat = 103"]}], {"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}], [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}]]
+ },
+ "pre-0": {
+  "goal": "We find: how many children chose banana.",
+  "steps": [
+   "Find banana in the Fruit column.",
+   "Go across to the Children column. Read the number in that box.",
+   "So 12 children chose banana."
+  ],
+  "why": "Each row is one fruit, so banana's number is in the banana row.",
+  "say": [
+   "Find the row first.",
+   "Then read across.",
+   "12 children chose banana."
+  ],
+  "answer": "12 children chose banana."
+ },
+ "wedo-1": {
+  "goal": "We find: how many Grade 2 children are in the table.",
+  "steps": [
+   "Find the Grade 2 column: 5, 32, 18 and 3.",
+   "Put all the parts together. Add 5 + 3 = 8.",
+   "Add 32 + 18 = 50.",
+   "Add the two totals: 50 + 8.",
+   "So 50 + 8 = 58. There are 58 Grade 2 children in the table."
+  ],
+  "why": "The total is all the parts put together, so we add every number in the column.",
+  "say": [
+   "Add every number.",
+   "5 + 3 = 8.",
+   "32 + 18 = 50.",
+   "50 + 8 = 58 children."
+  ],
+  "answer": "5 + 32 + 18 + 3 = 58. There are 58 Grade 2 children."
+ },
+ "wedo-3": {
+  "goal": "We find: how many lunches were sold on Thursday.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 145.",
+   "Draw a bar for all 145 lunches. Mark the days we know. The part left is Thu.",
+   "Add the days we know: 23 + 18 + 26 + 27 = 94.",
+   "Take that away from the total: 145 − 94.",
+   "So 145 − 94 = 51. 51 lunches were sold on Thursday."
+  ],
+  "why": "The total take away the parts we know gives the missing part.",
+  "say": [
+   "I add the days I know.",
+   "Sun to Wed is 94.",
+   "145 − 94 = 51.",
+   "51 lunches on Thursday."
+  ],
+  "answer": "23 + 18 + 26 + 27 = 94. 145 − 94 = 51. 51 lunches on Thursday.",
+  "keep": [-1, {"k": "story", "nums": ["145"], "q": "The canteen sold 145 lunches from Sunday to Thursday. Find the lunches on Thursday."}, {"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["23 + 18 + 26 + 27 = 94"]}], [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["145 − 94 = ?"]}], [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: 51", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["145 − 94 = 51"]}]],
+  "seePics": [-1, {"k": "story", "nums": ["145"], "q": "The canteen sold 145 lunches from Sunday to Thursday. Find the lunches on Thursday."}, [{"k": "own", "h": 250, "marks": [["path", "M6.0 58.0L272.0 58.0L272.0 314.0L6.0 314.0z", "o"]]}, {"k": "eq", "rows": ["Sun to Thu = 145"]}], {"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "?"]]}]}, {"k": "eq", "rows": ["23 + 18 + 26 + 27 = ?"]}], [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["145 − 94 = ?"]}], [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["145 − 94 = ?"]}]]
+ },
+ "youdo-0": {
+  "goal": "We find: how many books on Tuesday.",
+  "steps": [
+   "Find Tuesday in the Day column.",
+   "Go across to the Books column. Read the number in that box.",
+   "So there are 17 books on Tuesday."
+  ],
+  "why": "The row and the column meet at one box, which holds the number we need.",
+  "say": [
+   "Find the row first.",
+   "Then read across.",
+   "17 books on Tuesday."
+  ],
+  "answer": "There are 17 books on Tuesday.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 7.0, 163.0, 224.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 7.0, 163.0, 224.0, 46.0], ["ring", 237.0, 7.0, 124.0, 46.0], ["arrow", 208.0, 203.0, 256.0, 203.0], ["ring", 237.0, 163.0, 124.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["ring", 237.0, 163.0, 124.0, 46.0]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 7.0, 163.0, 224.0, 46.0], ["ring", 237.0, 7.0, 124.0, 46.0], ["arrow", 208.0, 203.0, 256.0, 203.0]]}, {"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 237.0, 163.0, 124.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 237.0, 163.0, 124.0, 46.0]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: how many more books on Thursday than on Sunday.",
+  "steps": [
+   "Find Thursday and Sunday in the table.",
+   "Thursday is 30 and Sunday is 14.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 30 − 14.",
+   "So 30 − 14 = 16. There are 16 more books on Thursday than on Sunday."
+  ],
+  "why": "We match the 14 with 14. The part left over is the extra part.",
+  "say": [
+   "I line up the 2 bars.",
+   "I find the extra part.",
+   "30 − 14 = 16.",
+   "16 more books on Thursday."
+  ],
+  "answer": "30 − 14 = 16. There are 16 more books on Thursday.",
+  "keep": [{"k": "own", "h": 320, "marks": [["ring", 7.0, 267.0, 224.0, 46.0], ["ring", 7.0, 59.0, 224.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["ring", 7.0, 267.0, 224.0, 46.0], ["ring", 7.0, 59.0, 224.0, 46.0], ["ring", 237.0, 267.0, 124.0, 46.0], ["ring", 237.0, 59.0, 124.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["30 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "16", "w", "d"]]}]}, {"k": "eq", "rows": ["30 − 14 = 16"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["ring", 7.0, 267.0, 224.0, 46.0], ["ring", 7.0, 59.0, 224.0, 46.0], ["ring", 237.0, 267.0, 124.0, 46.0], ["ring", 237.0, 59.0, 124.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["30 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["30 − 14 = ?"]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: how many children are in class 4B.",
+  "steps": [
+   "Find the 4B row: 14 boys and 11 girls.",
+   "The boys and the girls together make the class.",
+   "Add: 14 + 11.",
+   "So 14 + 11 = 25. Class 4B has 25 children."
+  ],
+  "why": "The total is all the parts put together, so we add across the row.",
+  "say": [
+   "Find the row.",
+   "Add across.",
+   "14 + 11 = 25.",
+   "4B has 25 children."
+  ],
+  "answer": "14 + 11 = 25. Class 4B has 25 children."
+ },
+ "youdo-5": {
+  "goal": "We find: how many children saw more than 3 birds.",
+  "steps": [
+   "More than 3 birds means the \"4\" and \"5 or more\" rows.",
+   "More than 3 does not include 3.",
+   "Those rows have 2 and 3 children.",
+   "The whole is the 2 rows put together: 2 + 3.",
+   "So 2 + 3 = 5. More than 3 birds: 5 children."
+  ],
+  "why": "More than 3 starts at 4, so we add the rows from 4 up.",
+  "say": [
+   "More than 3 starts at 4.",
+   "2 + 3 = 5.",
+   "5 children saw more than 3."
+  ],
+  "answer": "2 + 3 = 5. 5 children saw more than 3 birds."
+ },
+ "warm-2": {
+  "goal": "We decide: is 120° acute, right or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "120° is more than 90°.",
+   "So 120° is obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90°.",
+   "120 is more than 90.",
+   "120° is obtuse."
+  ],
+  "answer": "120° is obtuse."
+ },
+ "ido-2": {
+  "goal": "We find: how many more Grade 4 children than Grade 2 children chose Running.",
+  "steps": [
+   "There are 2 tables. Find Running in the Grade 4 table: 11.",
+   "Find Running in the Grade 2 table: 3.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 11 − 3.",
+   "So 11 − 3 = 8. Grade 4 has 8 more children for Running."
+  ],
+  "why": "We match the 3 with 3. The part left over is the extra part.",
+  "say": [
+   "I read Running in both tables.",
+   "I find the extra part.",
+   "11 − 3 = 8.",
+   "8 more Grade 4 children."
+  ],
+  "answer": "11 − 3 = 8. 8 more Grade 4 children chose Running.",
+  "keep": [{"k": "own", "h": 320, "marks": [["ring", 450.0, 267.0, 208.0, 48.0], ["ring", 664.0, 267.0, 169.6, 48.0]]}, {"k": "own", "h": 320, "marks": [["ring", 450.0, 267.0, 208.0, 48.0], ["ring", 7.0, 267.0, 208.0, 48.0], ["ring", 664.0, 267.0, 169.6, 48.0], ["ring", 221.0, 267.0, 169.6, 48.0]]}, {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["11 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "8", "w", "d"]]}]}, {"k": "eq", "rows": ["11 − 3 = 8"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["ring", 450.0, 267.0, 208.0, 48.0], ["ring", 664.0, 267.0, 169.6, 48.0]]}, {"k": "own", "h": 320, "marks": [["ring", 450.0, 267.0, 208.0, 48.0], ["ring", 7.0, 267.0, 208.0, 48.0], ["ring", 664.0, 267.0, 169.6, 48.0], ["ring", 221.0, 267.0, 169.6, 48.0]]}, {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["11 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["11 − 3 = ?"]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: the most popular sport in both grades.",
+  "steps": [
+   "Football: 5 + 15 = 20.",
+   "Basketball: 18 + 23 = 41.",
+   "Running: 3 + 11 = 14.",
+   "So Swimming is 32 + 14 = 46. This is the greatest total. Circle Swimming."
+  ],
+  "why": "Most popular means the most children. We need both grades, so we add.",
+  "say": [
+   "Add both grades.",
+   "Find the greatest total.",
+   "Swimming has 46 children."
+  ],
+  "answer": "Swimming is the most popular: 32 + 14 = 46.",
+  "pic": {
+   "fp": "5ftja",
+   "make": [
+    ["Use cubes: red for Grade 2, blue for Grade 4. Make a row for Football and a row for Running.", {"k": "bar", "rows": [{"lab": "Football", "parts": [[5, "5", "r"], [15, "15", "b"]]}, {"lab": "Running", "parts": [[3, "3", "r"], [11, "11", "b"]]}]}],
+    ["Make a row for Basketball: 18 red and 23 blue. How long is it?", {"k": "bar", "rows": [{"lab": "Football", "parts": [[5, "5", "r"], [15, "15", "b"]]}, {"lab": "Running", "parts": [[3, "3", "r"], [11, "11", "b"]]}, {"lab": "Basketball", "parts": [[18, "18", "r"], [23, "23", "b"]], "top": "?"}]}],
+    ["18 + 23 = 41. Basketball has 41 cubes.", {"k": "bar", "rows": [{"lab": "Football", "parts": [[5, "5", "r"], [15, "15", "b"]]}, {"lab": "Running", "parts": [[3, "3", "r"], [11, "11", "b"]]}, {"lab": "Basketball", "parts": [[18, "18", "r"], [23, "23", "b"]], "top": "41"}]}],
+    ["Take 32 red and 14 blue cubes for Swimming. Push them together. Is it longer than Basketball?", {"k": "bar", "rows": [{"lab": "Basketball", "parts": [[18, "18", "r"], [23, "23", "b"]], "top": "41"}, {"lab": "Swimming", "parts": [[32, "32", "r"]]}, {"lab": "", "parts": [[14, "14", "b"]]}]}]
+   ],
+   "see": [
+    ["Read the table. Each row is a sport. The 2 numbers are for Grade 2 and Grade 4.", {"k": "own", "marks": [["ring", 234.0, 8.0, 156.8, 48.0], ["ring", 398.8, 8.0, 156.8, 48.0]], "crop": [0, 0, 740, 288]}],
+    ["Draw a Total column. Football: 5 + 15 = ? Running: 3 + 11 = ?", {"k": "own", "marks": [["path", "M559.6,4 L732,4 L732,284 L559.6,284", "n"], ["t", 646, 33, "Total", "n", 30], ["path", "M559.6,60 L732,60", "n"], ["path", "M559.6,116 L732,116", "n"], ["path", "M559.6,172 L732,172", "n"], ["path", "M559.6,228 L732,228", "n"], ["t", 646, 88, "?", "r", 30], ["t", 646, 256, "?", "r", 30], ["path", "M4.0,60.0 L559.6,60.0 L559.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,228.0 L559.6,228.0 L559.6,284.0 L4.0,284.0 Z", "r"]], "crop": [0, 0, 740, 288]}],
+    ["5 + 15 = 20 and 3 + 11 = 14.", {"k": "own", "marks": [["path", "M559.6,4 L732,4 L732,284 L559.6,284", "n"], ["t", 646, 33, "Total", "n", 30], ["path", "M559.6,60 L732,60", "n"], ["path", "M559.6,116 L732,116", "n"], ["path", "M559.6,172 L732,172", "n"], ["path", "M559.6,228 L732,228", "n"], ["t", 646, 88, "20", "r", 30], ["t", 646, 256, "14", "r", 30], ["path", "M4.0,60.0 L559.6,60.0 L559.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,228.0 L559.6,228.0 L559.6,284.0 L4.0,284.0 Z", "r"]], "crop": [0, 0, 740, 288]}],
+    ["Basketball: 18 + 23 = ?", {"k": "own", "marks": [["path", "M559.6,4 L732,4 L732,284 L559.6,284", "n"], ["t", 646, 33, "Total", "n", 30], ["path", "M559.6,60 L732,60", "n"], ["path", "M559.6,116 L732,116", "n"], ["path", "M559.6,172 L732,172", "n"], ["path", "M559.6,228 L732,228", "n"], ["t", 646, 88, "20", "r", 30], ["t", 646, 200, "?", "r", 30], ["t", 646, 256, "14", "r", 30], ["path", "M4.0,172.0 L559.6,172.0 L559.6,228.0 L4.0,228.0 Z", "r"]], "crop": [0, 0, 740, 288]}],
+    ["18 + 23 = 41.", {"k": "own", "marks": [["path", "M559.6,4 L732,4 L732,284 L559.6,284", "n"], ["t", 646, 33, "Total", "n", 30], ["path", "M559.6,60 L732,60", "n"], ["path", "M559.6,116 L732,116", "n"], ["path", "M559.6,172 L732,172", "n"], ["path", "M559.6,228 L732,228", "n"], ["t", 646, 88, "20", "r", 30], ["t", 646, 200, "41", "r", 30], ["t", 646, 256, "14", "r", 30], ["path", "M4.0,172.0 L559.6,172.0 L559.6,228.0 L4.0,228.0 Z", "r"]], "crop": [0, 0, 740, 288]}],
+    ["So add the Swimming row. Circle the sport with the greatest total.", {"k": "own", "marks": [["path", "M559.6,4 L732,4 L732,284 L559.6,284", "n"], ["t", 646, 33, "Total", "n", 30], ["path", "M559.6,60 L732,60", "n"], ["path", "M559.6,116 L732,116", "n"], ["path", "M559.6,172 L732,172", "n"], ["path", "M559.6,228 L732,228", "n"], ["t", 646, 88, "20", "r", 30], ["t", 646, 144, "?", "r", 30], ["t", 646, 200, "41", "r", 30], ["t", 646, 256, "14", "r", 30], ["path", "M4.0,116.0 L559.6,116.0 L559.6,172.0 L4.0,172.0 Z", "r"]], "crop": [0, 0, 740, 288]}]
+   ]
+  },
+  "fill": ["46"]
+ },
+ "wedo-2": {
+  "goal": "We decide: did Omar win the race?",
+  "steps": [
+   "The numbers are seconds. Fewer seconds means faster.",
+   "Omar runs for 12 seconds. This is the longest time.",
+   "Look for the smallest time.",
+   "So the answer is False. The winner is Rami with 8 seconds, the smallest time."
+  ],
+  "why": "In a race the winner takes the least time.",
+  "say": [
+   "The numbers are seconds.",
+   "The smallest time wins.",
+   "Rami wins with 8 seconds."
+  ],
+  "answer": "False. The winner is Rami: 8 seconds is the smallest time.",
+  "pic": {
+   "fp": "a3y41v",
+   "make": [
+    ["Use 1 cube for each second. Omar runs for 12 seconds: 12 cubes.", {"k": "bar", "rows": [{"lab": "Omar", "n": [12, 1, "", "r"]}]}],
+    ["Amir runs for 9 seconds: 9 cubes. Who stops first, Omar or Amir?", {"k": "bar", "rows": [{"lab": "Omar", "n": [12, 1, "", "r"]}, {"lab": "Amir", "n": [9, 1, "", "y"]}]}],
+    ["Dana runs for 11 seconds: 11 cubes.", {"k": "bar", "rows": [{"lab": "Omar", "n": [12, 1, "", "r"]}, {"lab": "Amir", "n": [9, 1, "", "y"]}, {"lab": "Dana", "n": [11, 1, "", "y"]}]}],
+    ["Rami runs for 8 seconds. Make that row. Who has the shortest row?", [{"k": "bar", "rows": [{"lab": "Omar", "n": [12, 1, "", "r"]}, {"lab": "Amir", "n": [9, 1, "", "y"]}, {"lab": "Dana", "n": [11, 1, "", "y"]}]}, {"k": "cards", "items": [["Rami", "8 seconds"]]}]]
+   ],
+   "see": [
+    ["Read the heading: Time (seconds). The numbers tell how long each child runs.", {"k": "own", "marks": [["ring", 158.0, 8.0, 299.6, 46.0]]}],
+    ["Omar runs the 50 m for 12 seconds. Show it on a time line.", [{"k": "own", "marks": [["path", "M4.0,220.0 L461.6,220.0 L461.6,274.0 L4.0,274.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[12, "Omar", "r"]], "u": ""}]],
+    ["Put on Amir, 9 seconds, and Dana, 11 seconds. Do they stop before Omar or after?", [{"k": "own", "marks": [["path", "M4.0,58.0 L461.6,58.0 L461.6,166.0 L4.0,166.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [11, "Dana", "b"], [12, "Omar", "r"]], "u": ""}]],
+    ["All children start at 0. The winner stops first. Now find Rami's time on the line.", [{"k": "own", "marks": [["path", "M4.0,166.0 L461.6,166.0 L461.6,220.0 L4.0,220.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [11, "Dana", "b"], [12, "Omar", "r"]], "u": ""}]],
+    ["So find who stops first. Circle True or False. Write the winner.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["True", "False", "The winner is ..."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 158.0, 8.0, 299.6, 46.0]]},
+    [{"k": "own", "marks": [["path", "M4.0,220.0 L461.6,220.0 L461.6,274.0 L4.0,274.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[12, "Omar", "r"]], "u": ""}],
+    [{"k": "own", "marks": [["path", "M4.0,166.0 L461.6,166.0 L461.6,220.0 L4.0,220.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [11, "Dana", "b"], [12, "Omar", "r"]], "u": ""}],
+    [{"k": "own", "marks": [["path", "M4,166H461.6V220H4Z", "b"]], "h": 170}, {"k": "cards", "items": ["True", "False"], "w": 2}, {"k": "cards", "items": ["The winner is Rami"]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the winner of the 50 m run.",
+  "steps": [
+   "The numbers are seconds. Fewer seconds means faster.",
+   "Compare the times: 9, 11, 8 and 12.",
+   "So 8 seconds is the smallest time. The winner is Rami."
+  ],
+  "why": "In a race the winner takes the least time.",
+  "say": [
+   "The numbers are seconds.",
+   "The smallest time wins.",
+   "Rami wins."
+  ],
+  "answer": "Rami is the winner: 8 seconds is the smallest time.",
+  "pic": {
+   "fp": "2bxwms",
+   "make": [
+    ["Use 1 cube for each second. Omar runs for 12 seconds: 12 cubes.", {"k": "bar", "rows": [{"lab": "Omar", "n": [12, 1, "", "r"]}]}],
+    ["Amir runs for 9 seconds: 9 cubes. Who stops first, Omar or Amir?", {"k": "bar", "rows": [{"lab": "Omar", "n": [12, 1, "", "r"]}, {"lab": "Amir", "n": [9, 1, "", "y"]}]}],
+    ["Now make rows for Dana, 11, and Rami, 8. Look for the shortest row.", [{"k": "bar", "rows": [{"lab": "Omar", "n": [12, 1, "", "r"]}, {"lab": "Amir", "n": [9, 1, "", "y"]}]}, {"k": "cards", "items": [["Dana", "11 seconds"], ["Rami", "8 seconds"]]}]]
+   ],
+   "see": [
+    ["Read the heading: Time (seconds). The numbers tell how long each child runs.", {"k": "own", "marks": [["ring", 158.0, 8.0, 299.6, 46.0]]}],
+    ["Put Omar, 12 seconds, and Amir, 9 seconds, on a time line. Who stops first?", [{"k": "own", "marks": [["path", "M4.0,58.0 L461.6,58.0 L461.6,112.0 L4.0,112.0 Z", "r"], ["path", "M4.0,220.0 L461.6,220.0 L461.6,274.0 L4.0,274.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [12, "Omar", "r"]], "u": ""}]],
+    ["Fewer seconds means faster. Put on Dana, 11 seconds.", [{"k": "own", "marks": [["path", "M4.0,112.0 L461.6,112.0 L461.6,166.0 L4.0,166.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [11, "Dana", "b"], [12, "Omar", "r"]], "u": ""}]],
+    ["Now find Rami's time on the line. Does Rami stop before Amir or after?", [{"k": "own", "marks": [["path", "M4.0,166.0 L461.6,166.0 L461.6,220.0 L4.0,220.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [11, "Dana", "b"], [12, "Omar", "r"]], "u": ""}]],
+    ["So circle the child who stops first.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["Amir", "Dana", "Rami", "Omar"], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: Ali's change from QR 20.",
+  "steps": [
+   "2 sandwiches and 1 juice: 6 + 6 + 3 = 15.",
+   "Take the cost away from QR 20.",
+   "So 20 − 15 = 5. The change is QR 5."
+  ],
+  "why": "The cost and the change together make QR 20.",
+  "say": [
+   "The food costs 15 riyals.",
+   "Take 15 from 20.",
+   "The change is 5 riyals."
+  ],
+  "answer": "Ali's change is QR 5.",
+  "pic": {
+   "fp": "1osuaj0",
+   "make": [
+    ["Put out 20 counters. Each counter is QR 1. This is Ali's QR 20.", {"k": "gk", "p": [["cu", [[20, "y"]], {"per": 10}]]}],
+    ["Pay for 1 sandwich. Take away 6.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"]], "h": 165}, {"k": "gk", "p": [["cu", [[14, "y"], [6, "o"]], {"per": 10, "x": 6}]]}]],
+    ["Pay for the second sandwich. Take away 6 more.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"]], "h": 165}, {"k": "gk", "p": [["cu", [[8, "y"], [12, "o"]], {"per": 10, "x": 12}]]}]],
+    ["Your turn: pay for the juice, QR 3. Then count what is left.", [{"k": "own", "marks": [["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "gk", "p": [["cu", [[8, "y"], [12, "o"]], {"per": 10, "x": 12}]]}]]
+   ],
+   "see": [
+    ["Read the story two times. Point to the price of a sandwich and a juice.", {"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]]}],
+    ["Draw a bar for QR 20. Show 2 sandwiches, 1 juice and the change.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]]}]}]],
+    ["Add the food: 6 + 6 + 3 = ?", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]], "under": [[0, 2, "?"]]}]}]],
+    ["6 + 6 + 3 = 15. The food costs QR 15.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]], "under": [[0, 2, "QR 15"]]}]}]],
+    ["So take the food away from QR 20. Write the change.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]], "under": [[0, 2, "QR 15"]]}]}]]
+   ]
+  },
+  "fill": ["QR 5"]
+ },
+ "youdo-1": {
+  "goal": "We find: the day with the most books.",
+  "steps": [
+   "Compare the tens first. 14 and 17 have 1 ten.",
+   "21 and 25 have 2 tens. Look for 3 tens.",
+   "So 30 is the greatest. Circle d) Thursday."
+  ],
+  "why": "Most means the greatest number. More tens means a greater number.",
+  "say": [
+   "Read every number.",
+   "30 is the greatest.",
+   "Thursday has the most books."
+  ],
+  "answer": "d) Thursday has the most books: 30.",
+  "pic": {
+   "fp": "sftk1c",
+   "make": [
+    ["Make a cube row for each day in the choices. Sunday: 14 cubes.", {"k": "bar", "rows": [{"lab": "Sunday", "n": [14, 1, "", "y"]}]}],
+    ["Monday: 21 cubes. Start at the same edge.", {"k": "bar", "rows": [{"lab": "Sunday", "n": [14, 1, "", "y"]}, {"lab": "Monday", "n": [21, 1, "", "o"]}]}],
+    ["Wednesday: 25 cubes. Is it longer than Monday?", {"k": "bar", "rows": [{"lab": "Sunday", "n": [14, 1, "", "y"]}, {"lab": "Monday", "n": [21, 1, "", "o"]}, {"lab": "Wednesday", "n": [25, 1, "", "g"]}]}],
+    ["Now read Thursday in the table. Make its row. Which row is the longest?", [{"k": "own", "marks": [["path", "M4.0,264.0 L364.0,264.0 L364.0,316.0 L4.0,316.0 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "Sunday", "n": [14, 1, "", "y"]}, {"lab": "Monday", "n": [21, 1, "", "o"]}, {"lab": "Wednesday", "n": [25, 1, "", "g"]}]}]]
+   ],
+   "see": [
+    ["Look at the table. Read the number of books for each day.", {"k": "own", "marks": [["ring", 238.0, 8.0, 122.0, 44.0]]}],
+    ["Draw a bar for Sunday, 14, and Monday, 21.", [{"k": "own", "marks": [["path", "M4.0,56.0 L364.0,56.0 L364.0,108.0 L4.0,108.0 Z", "r"], ["path", "M4.0,108.0 L364.0,108.0 L364.0,160.0 L4.0,160.0 Z", "r"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [14, 21, null, null, null], "max": 35, "step": 5, "xl": "day", "yl": "books"}]],
+    ["Draw a bar for Tuesday, 17, and Wednesday, 25.", [{"k": "own", "marks": [["path", "M4.0,160.0 L364.0,160.0 L364.0,212.0 L4.0,212.0 Z", "r"], ["path", "M4.0,212.0 L364.0,212.0 L364.0,264.0 L4.0,264.0 Z", "r"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [14, 21, 17, 25, null], "max": 35, "step": 5, "xl": "day", "yl": "books"}]],
+    ["Now find the number for Thursday. Will its bar be taller than Wednesday?", [{"k": "own", "marks": [["path", "M4.0,264.0 L364.0,264.0 L364.0,316.0 L4.0,316.0 Z", "r"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [14, 21, 17, 25, null], "max": 35, "step": 5, "xl": "day", "yl": "books"}]],
+    ["So circle the day with the greatest number.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["a) Sunday", "b) Monday", "c) Wednesday", "d) Thursday"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which classes have more girls than boys?",
+  "steps": [
+   "4A: 13 girls > 12 boys. Yes.",
+   "4B: 11 girls < 14 boys. No.",
+   "4C: 15 girls > 10 boys. Yes.",
+   "So circle 4A and 4C."
+  ],
+  "why": "We compare the 2 numbers in the same row.",
+  "say": [
+   "Read one row at a time.",
+   "Is girls more than boys?",
+   "Circle 4A and 4C."
+  ],
+  "answer": "4A and 4C have more girls than boys.",
+  "pic": {
+   "fp": "vx0zn2",
+   "make": [
+    ["4A: put 12 cubes for boys and 13 cubes for girls. Which row is longer?", [{"k": "own", "marks": [["path", "M4.0,60.0 L384.0,60.0 L384.0,116.0 L4.0,116.0 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "Boys", "n": [12, 1, "", "g"]}, {"lab": "Girls", "n": [13, 1, "", "o"]}]}]],
+    ["4B: put 14 cubes for boys and 11 cubes for girls. Which row is longer?", [{"k": "own", "marks": [["path", "M4.0,116.0 L384.0,116.0 L384.0,172.0 L4.0,172.0 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "Boys", "n": [14, 1, "", "g"]}, {"lab": "Girls", "n": [11, 1, "", "o"]}]}]],
+    ["4C: put 10 cubes for boys and 15 cubes for girls. Which row is longer?", [{"k": "own", "marks": [["path", "M4.0,172.0 L384.0,172.0 L384.0,228.0 L4.0,228.0 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "Boys", "n": [10, 1, "", "g"]}, {"lab": "Girls", "n": [15, 1, "", "o"]}]}]]
+   ],
+   "see": [
+    ["Look at the table. Each row is a class. We want girls more than boys.", {"k": "own", "marks": [["ring", 138.0, 8.0, 112.0, 48.0], ["ring", 258.0, 8.0, 122.0, 48.0]]}],
+    ["4A: put 12 boys and 13 girls on a number line. More is to the right.", [{"k": "own", "marks": [["path", "M4.0,60.0 L384.0,60.0 L384.0,116.0 L4.0,116.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 9, "hi": 16, "step": 1, "pts": [[12, "boys", "g"], [13, "girls", "o"]]}]],
+    ["4B: 14 boys and 11 girls. Which one is more to the right?", [{"k": "own", "marks": [["path", "M4.0,116.0 L384.0,116.0 L384.0,172.0 L4.0,172.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 9, "hi": 16, "step": 1, "pts": [[14, "boys", "g"], [11, "girls", "o"]]}]],
+    ["4C: 10 boys and 15 girls. Which one is more to the right?", [{"k": "own", "marks": [["path", "M4.0,172.0 L384.0,172.0 L384.0,228.0 L4.0,228.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 9, "hi": 16, "step": 1, "pts": [[10, "boys", "g"], [15, "girls", "o"]]}]],
+    ["So circle every class with more girls than boys.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["4A", "4B", "4C"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: why is Tamim wrong?",
+  "steps": [
+   "Tamim says exactly 5 birds. Exactly 5 means only 5.",
+   "The table says “5 or more”. It can be 5, 6, 7 or another bigger number.",
+   "So “5 or more” means 5 birds or more birds. We do not know the exact number."
+  ],
+  "why": "“Or more” means the number can be bigger.",
+  "say": [
+   "5 or more can be 5.",
+   "It can be 6 or 7 too.",
+   "We do not know the exact number."
+  ],
+  "answer": "“5 or more” means 5 birds or more birds. We do not know the exact number.",
+  "pic": {
+   "fp": "1tg2g4a",
+   "make": [
+    ["The last row says “5 or more”. Put out 5 counters for 5 birds. Does it fit?", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"per": 11}]]]}]],
+    ["Put out 6 counters under it. Is 6 birds “5 or more”?", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"per": 11}], ["cu", [[6, "b"]], {"per": 11}]]]}]],
+    ["Put out 7 counters. Is 7 birds “5 or more”? Can we tell how many birds they saw?", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"per": 11}], ["cu", [[6, "b"]], {"per": 11}], ["cu", [[7, "b"]], {"per": 11}]]]}]]
+   ],
+   "see": [
+    ["Look at the last row. 3 children saw “5 or more” birds.", {"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]]}],
+    ["Find 5 on the number line. 5 birds fits “5 or more”.", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "pts": [[5, "", "b"]]}]],
+    ["Now look at 4, 6 and 7. Which of them fit “5 or more”?", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "pts": [[5, "", "b"], [4, "?", "r"], [6, "?", "r"], [7, "?", "r"]]}]],
+    ["4 does not fit. 6 and 7 fit. 8 and 9 fit too. The table does not say which one.", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "pts": [[5, "", "b"], [6, "", "b"], [7, "", "b"], [8, "", "b"], [9, "", "b"]]}]],
+    ["So finish the sentence with 1 word. Say why Tamim is wrong.", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["“5 or more” means 5 birds or ? birds."], "size": 28}]]
+   ]
+  },
+  "fill": ["more"]
+ }
+}

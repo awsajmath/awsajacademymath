@@ -48,7 +48,7 @@ L = dict(
         dict(prompt="Write 4 facts for the array.", svg=arr(2, 6, r=26, gap=14), work=F4(2, 6),
              a="12; 12; 6; 2"),
         dict(prompt="Use 6 ÷ 3 = 2.", wide=True, work=frs("6 tens ÷ 3 = {B} tens", "60 ÷ 3 = {B}"), a="2; 20"),
-        dict(prompt="Tiny says: “240 ÷ 80 = 30.” Circle True or False.", work=TF + frs("24 ÷ 8 = {B}", "So 240 ÷ 80 = {B}"), a="False. 24 ÷ 8 = 3, so 240 ÷ 80 = 3."),
+        dict(prompt="Amal says: “240 ÷ 80 = 30.” Circle True or False.", work=TF + frs("24 ÷ 8 = {B}", "So 240 ÷ 80 = {B}"), a="False. 24 ÷ 8 = 3, so 240 ÷ 80 = 3."),
     ],
     youdo=[
         dict(stars=1, prompt="Write 4 facts for the array.", svg=arr(5, 4, r=30, gap=14), work=F4(5, 4),
@@ -89,7 +89,7 @@ L["guide"] = guide(
     ido_watch=["<b>Writes 12 ÷ 3 = 12:</b> “Share 12 into 3 rows. How many in each row?”", "<b>Writes 12 for 3 × 40:</b> “12 what? 12 tens.”"],
     talk="Partner A says the fact: “3 × 4 = 12.” Partner B says the tens fact: “3 × 40 = 120.” Swap.",
     wedo_watch=["<b>Circles 30 × 60 = 180:</b> “Both numbers are 10 times bigger. Is it 10 times or 100 times?”",
-                "<b>Agrees with Tiny:</b> “24 tens ÷ 8 tens. How many 8 tens in 24 tens?”"],
+                "<b>Agrees with Amal:</b> “24 tens ÷ 8 tens. How many 8 tens in 24 tens?”"],
     stuck="Go back to the array with ones counters. Then put tens counters on top of each one.",
     indep="Check every student's first ★ problem within 2 minutes. Arrays and tens counters on the tables.",
     skip="Protect: the 4 array facts and the tens facts (★). Leave the Explain problem until the tens facts are secure.",
@@ -130,7 +130,7 @@ attach(L, {
           "Partners say the 4 facts in turn.", "Real counters.", "Mixing up 12 ÷ 2 and 12 ÷ 6. Response: “How many groups? How many in each?”", tools=[ARR_T(2, 6)]),
         N("In this problem we use 6 ÷ 3 = 2.", "6 tens ÷ 3 = 2 tens = 20.", ["Say the fact.", "Say it in tens.", "2 tens = 20."], "Frame: “6 tens ÷ 3 = ___ tens.”",
           "6 tens rods into 3 groups.", "Writing 2. Response: “2 tens is 20.”", tools=[EQG_T(3, 20)]),
-        N("In this problem we check Tiny.", "24 tens ÷ 8 tens = 3, the same as 24 ÷ 8 = 3. Both numbers are tens, so the answer is 3, not 30.",
+        N("In this problem we check Amal.", "24 tens ÷ 8 tens = 3, the same as 24 ÷ 8 = 3. Both numbers are tens, so the answer is 3, not 30.",
           ["24 ÷ 8 = 3.", "240 is 24 tens. 80 is 8 tens.", "How many 8 tens in 24 tens? 3.", "Circle False."],
           "Frame: “I disagree because ___.”", "Count in 80s: 80, 160, 240.", "Circling True. Response: “3 × 80 = 240. Check it.”", tools=[MC_T(8)]),
     ],
@@ -294,3 +294,8 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 240 ÷ 80 = 3.', tool={'k': 'numberline', 'from': 0, 'to': 240, 'step': 80, 'labels': 'all'}),
     ],
 })
+
+# ---- exit ticket 1 checks what the lesson teaches (23 Dec, Intervention audit) ----
+L["exit"][1] = dict(wide=True, prompt="Circle True or False.", work='<p class="frame">120 ÷ 4 = 3&nbsp;&nbsp; <span class="pick">True</span> <span class="pick">False</span></p>',
+                    a="False. 120 ÷ 4 = 30.", guide='<div class="gtools" data-tools="[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 30, &quot;total&quot;: 120}]"></div><h4>Introduce</h4><p>In this problem we check a fact.</p><h4>Teaching point</h4><p>12 tens ÷ 4 = 3 tens = 30. False.</p><h4>How to do it</h4><ol><li>Use 12 ÷ 4 = 3.</li><li>120 is 12 tens, so the answer is 3 tens.</li></ol><h4>ELL access</h4><p>Read the question aloud.</p><h4>Tier 2-3 access</h4><p>Read aloud.</p><h4>Watch for</h4><p>Circling True. Note it.</p><h4>This shows</h4><p>12 ÷ 4 = 3, so 120 ÷ 4 = 30: 10 times bigger.</p><details class="gsupport"><summary>Concrete/visual access</summary><div class="gtools" data-tools="[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 30, &quot;total&quot;: 120}]"></div><h5>Concrete (hands-on)</h5><ol><li>Make 120 with 12 ten rods.</li><li>Share the rods into 4 equal groups.</li><li>Count 1 group in 10s: 30.</li></ol><h5>Visual</h5><ol><li>Draw 12 sticks for 12 tens.</li><li>Circle them in 4 equal groups.</li><li>Count 1 group in 10s: 30.</li></ol><h5>Teacher words</h5><p>“Same fact, but each rod is worth 10. 3 tens is 30, not 3.”</p></details><div class="gnopencil" data-np="{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. 120 \\u00f7 4 = 30.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 30, &quot;total&quot;: 120}, &quot;pics&quot;: {&quot;true&quot;: &quot;<svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;><path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/></svg>&quot;, &quot;false&quot;: &quot;<svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;><path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/></svg>&quot;}, &quot;key&quot;: &quot;exit-1&quot;}"></div>')
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("False: 240 ÷ 80 = 3. Shows: only 1 number is 10 times bigger.", "False: 120 ÷ 4 = 30. Shows: uses 12 ÷ 4 = 3 for the tens fact.")

@@ -85,10 +85,10 @@ L = dict(
         dict(stars=2, prompt="These are prime numbers in order. Complete them.", svg=col(numcards(["7", "11", "13", "?", "19"], fs=34), numcards(["37", "31", "29", "?", "19"], fs=34), gap=16),
              a="17 and 23"),
         dict(stars=2, prompt="Circle all the prime numbers.", svg=grid100(80, start=51, cell=48, fs=21, write=True), a="53, 59, 61, 67, 71, 73, 79"),
-        dict(stars=3, prompt="Teddy's number is prime. It is between 10 and 39. It is 1 more than a multiple of 6. It is 3 less than a multiple of 10. What is it?",
-             work=S("Teddy's number is □"), a="37 (36 + 1, 40 − 3)"),
-        dict(stars=3, prompt="Kim's number is prime. It is 1 more than a multiple of 11 and 1 less than a factor of 48. What is it?",
-             work=S("Kim's number is □"), a="23 (22 + 1, and 24 is a factor of 48)"),
+        dict(stars=3, prompt="Talal's number is prime. It is between 10 and 39. It is 1 more than a multiple of 6. It is 3 less than a multiple of 10. What is it?",
+             work=S("Talal's number is □"), a="37 (36 + 1, 40 − 3)"),
+        dict(stars=3, prompt="Khadija's number is prime. It is 1 more than a multiple of 11 and 1 less than a factor of 48. What is it?",
+             work=S("Khadija's number is □"), a="23 (22 + 1, and 24 is a factor of 48)"),
     ],
     exit=[
         dict(wide=True, prompt="Write the factors of 15. Is 15 prime?", work=S("Factors: □ □ □ □") + yes_no(), a="No. 1, 3, 5, 15: four factors, so composite."),
@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Counters and a multiplication chart to find pairs.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a multiplication chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: list factors, count them, decide. Leave the ★★★ riddles until factor listing is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15: 1, 3, 5, 15: composite. Shows: counts factors to classify.</li><li>2. Shows: knows the only even prime.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15: 1, 3, 5, 15: composite. Shows: counts factors to classify.</li></ul>
 <h4>Show call</h4><p>“Is 1 a prime number?” (No: only one factor.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The only factors of ___ are 1 and ___, so ___ is a prime number.” “___ has more than two factors, so it is composite.”</p><h4>Support</h4><p>Counters, a hundred square and a multiplication chart.</p>""",
@@ -246,7 +246,7 @@ up(L,
    youdo=["In this problem we check if 7 is prime.", "In this problem we check if 14 is prime.",
           "In this problem we decide true or false.", "In this problem we explain if 25 is prime.",
           "In this problem we complete prime numbers in order.", "In this problem we circle the prime numbers.",
-          "In this problem we find Teddy's number.", "In this problem we find Kim's number."],
+          "In this problem we find Talal's number.", "In this problem we find Khadija's number."],
    exit=["In this problem we check if 15 is prime.", "In this problem we find the only even prime number."])
 L["youdo"][6]["work"] = True    # multi-step puzzles: grid paper beside them
 L["youdo"][7]["work"] = True

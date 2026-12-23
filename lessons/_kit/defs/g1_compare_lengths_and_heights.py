@@ -29,7 +29,7 @@ L = dict(
     ccss="1.MD.A.1, 2.MD.A.4",
     wrm="WRM Year 2 · Spring Block 3 · Step 3",
     prereq=[
-        dict(q=wq("How long is the crayon?", ruler_cm("crayon", 5, n=7), "{B} cm"), a="5 cm", slide="Where does the crayon start? Where does it end?"),
+        dict(q=wq("How long is the crayon?", ruler_cm("crayon", 5, n=7), "{B} cm"), a="5 cm", slide="How long is the crayon? ___ cm"),
         dict(q=wq("Write &lt;, &gt; or =.", None, "9 {B} 6"), a=">", slide="9 ___ 6"),
         dict(q=wq("Circle the taller one.", heights([("bottle", 30, None), ("plant", 45, None)], H=150, w=70)) + choices(["A", "B"]), a="B",
              slide="Which is taller?"),
@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="Circle the word.", svg=strips([("A", 12, RED), ("B", 9, BLU)], u=26), work=WORD("A", "B"), a="longer"),
         dict(prompt="Order the lengths. Start with the shortest.", svg=strips([("A", 9, RED), ("B", 4, BLU), ("C", 12, GRN)], u=26),
              work=fr("{B} {B} {B}"), a="B, A, C"),
-        dict(prompt="Tiny says: “The tree is 2 m. The pencil is 15 cm. The pencil is longer because 15 > 2.” Circle True or False.",
+        dict(prompt="Eman says: “The tree is 2 m. The pencil is 15 cm. The pencil is longer because 15 > 2.” Circle True or False.",
              svg=None, work=TF, a="False. 2 m is longer than 15 cm."),
     ],
     youdo=[
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=2, prompt="Circle all the lengths longer than 10 cm.", svg=None, work=choices(["8 cm", "12 cm", "10 cm", "21 cm"]), a="12 cm and 21 cm"),
         dict(stars=3, wide=True, prompt="Order the heights. Start with the tallest.", svg=heights([("tree", 50, "50 m"), ("building", 70, "70 m"), ("door", 20, "20 m")], H=170, w=80),
              work=fr("{B} {B} {B}"), a="B, A, C"),
-        dict(stars=3, wide=True, prompt="Tiny says: “8 m is shorter than 10 cm because 8 < 10.” Explain why Tiny is wrong.", svg=None,
+        dict(stars=3, wide=True, prompt="Jaber says: “8 m is shorter than 10 cm because 8 < 10.” Explain why Jaber is wrong.", svg=None,
              work=frs("A meter is {B} than a centimeter.", "So 8 m is {B} than 10 cm."), a="longer; longer"),
     ],
     exit=[
@@ -99,12 +99,12 @@ L["guide"] = guide(
     ido_watch=["<b>Says 19 cm is taller (9 > 1):</b> “Compare the tens first.”",
                "<b>Says 3 m = 3 cm:</b> “Is a meter the same as a centimeter?”"],
     talk="Partner A measures. Partner B checks it starts at 0. Both say “The ___ is longer than the ___.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Look at the units. A meter is longer than a ruler.”", "<b>Orders tallest first:</b> “Start with the shortest.”"],
+    wedo_watch=["<b>Agrees with Eman:</b> “Look at the units. A meter is longer than a ruler.”", "<b>Orders tallest first:</b> “Start with the shortest.”"],
     stuck="Lay real strips side by side from one line. Then measure each and say the numbers.",
     indep="Check every student's first ★ problem within 2 minutes. Rulers and strips at a station. Read each question aloud.",
     skip="Protect: same unit, then compare the numbers. Leave ordering 3 and Explain why until < > = is secure.",
     exits=["11 cm > 7 cm: measures and compares.", "C, A, B: orders 3 lengths."],
-    show="Show 8 m and 10 cm. “Tiny says 8 m is shorter. Who is right? Why?”",
+    show="Show 8 m and 10 cm. “Jaber says 8 m is shorter. Who is right? Why?”",
     stems="“The ___ is longer / shorter / taller than the ___.” “___ cm is less than ___ cm.” “A meter is longer than a centimeter.”",
     support="Centimeter rulers, a meter stick, paper strips, cubes, real classroom objects.",
 )
@@ -142,8 +142,8 @@ attach(L, {
           "Frame: “A is longer than B.”", "Use paper strips.", "Circling shorter. Response: “Which number is greater?”", tools=[CMP(12, 9)]),
         N("In this problem we order 3 lengths.", "4 < 9 < 12: B, A, C.", ["Find the shortest: B.", "Then A.", "Then C."],
           "Frame: “B is the shortest.”", "Order 3 real strips.", "Starting with the longest. Response: “Start with the shortest.”", tools=[CMP(4, 9)]),
-        N("In this problem we check Tiny.", "2 m is much longer than 15 cm: check the units.", ["Look at the units.", "m is longer.", "Circle False."],
-          "Frame: “False. The tree is longer.”", "Meter stick and a pencil.", "Agreeing with Tiny. Response: “Check the units first.”", tools=[CMP(200, 15)]),
+        N("In this problem we check Eman.", "2 m is much longer than 15 cm: check the units.", ["Look at the units.", "m is longer.", "Circle False."],
+          "Frame: “False. The tree is longer.”", "Meter stick and a pencil.", "Agreeing with Eman. Response: “Check the units first.”", tools=[CMP(200, 15)]),
     ],
     "youdo": [
         N("In this problem we compare strips.", "6 < 11, so A is shorter.", ["Read A and B.", "Circle shorter."], "Frame: “A is shorter than B.”",
@@ -162,8 +162,8 @@ attach(L, {
         N("In this problem we order 3 heights.", "70 > 50 > 20: B, A, C.", ["Tallest: B.", "Then A.", "Then C."], "Frame: “The building is the tallest.”",
           "Write each height on a card.", "Starting with the shortest. Response: “Start with the tallest.”",
           tell="“Read the start word: tallest.”", reveals="Orders by height. Skip if overloaded.", tools=[CMP(70, 50)]),
-        N("In this problem Tiny is wrong.", "A meter is much longer than a centimeter, so 8 m is longer than 10 cm.", ["Check the units.", "Write longer.", "Write longer."],
-          "Frame: “A meter is longer than a centimeter.”", "Meter stick and a 1 cm cube.", "Agreeing with Tiny. Response: “Check the units.”",
+        N("In this problem Jaber is wrong.", "A meter is much longer than a centimeter, so 8 m is longer than 10 cm.", ["Check the units.", "Write longer.", "Write longer."],
+          "Frame: “A meter is longer than a centimeter.”", "Meter stick and a 1 cm cube.", "Agreeing with Jaber. Response: “Check the units.”",
           tell="“Look at the units.”", reveals="Explains units. Skip if overloaded.", tools=[CMP(800, 10)]),
     ],
     "exit": [

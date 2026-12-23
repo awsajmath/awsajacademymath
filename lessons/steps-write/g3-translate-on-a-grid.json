@@ -1,0 +1,446 @@
+{
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 5, 3, 5 and 3 cm.",
+   "Add: 5 + 3 = 8. 8 + 5 = 13.",
+   "So 13 + 3 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "exit-0": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (2, 5): 2 across, 5 up. The move starts here.",
+   "Right changes the x-coordinate: 2 + 4 = 6.",
+   "Down changes the y-coordinate: 5 − 2 = 3.",
+   "So the new coordinates are (6, 3)."
+  ],
+  "why": "Right and left change only the first number; up and down change only the second.",
+  "say": [
+   "Right changes the first number.",
+   "Down changes the second number.",
+   "The new point is (6, 3)."
+  ],
+  "answer": "(6, 3)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 113, 62, 28, 28]]}, [{"k": "own", "h": 270, "marks": [["arrow", 127, 76, 271, 76, "o"], ["t", 220.6, 62, "4 right", "o", 24]]}, {"k": "eq", "rows": ["x: 2 + 4 = 6"]}], [{"k": "own", "h": 270, "marks": [["arrow", 127, 76, 271, 76, "o"], ["t", 220.6, 62, "4 right", "o", 24], ["arrow", 271, 76, 271, 148, "o"], ["t", 237, 112, "2 down", "o", 24]]}, {"k": "eq", "rows": ["y: 5 − 2 = 3"]}], {"k": "own", "marks": [["arrow", 127, 76, 271, 76, "o"], ["t", 220.6, 62, "4 right", "o", 24], ["arrow", 271, 76, 271, 148, "o"], ["t", 237, 112, "2 down", "o", 24], ["dot", 271, 148, "b"], ["t", 279, 168, "(6, 3)", "b", 28]]}]
+ },
+ "exit-1": {
+  "goal": "We find: how many squares right and up from A to B.",
+  "steps": [
+   "Mark A at (1, 1) and B at (4, 3).",
+   "Right or left: count across from 1 to 4. That is 3.",
+   "Up or down: count up from 1 to 3. That is 2.",
+   "So the move is 3 squares right, then 2 squares up."
+  ],
+  "why": "The change in the first number is the move across; the change in the second is the move up.",
+  "say": [
+   "Compare the first numbers.",
+   "Then compare the second numbers.",
+   "3 right and 2 up."
+  ],
+  "answer": "3 squares right, 2 squares up",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "grid", "x": [0, 6], "y": [0, 5], "pts": [[1, 1, "A", "b"], [4, 3, "B", "r"]], "arrows": []}, {"k": "grid", "x": [0, 6], "y": [0, 5], "pts": [[1, 1, "A", "b"], [4, 3, "B", "r"]], "arrows": [[1, 1, 4, 1, "3 right"]]}, {"k": "grid", "x": [0, 6], "y": [0, 5], "pts": [[1, 1, "A", "b"], [4, 3, "B", "r"]], "arrows": [[1, 1, 4, 1, "3 right"], [4, 1, 4, 3, "2 up"]]}, [{"k": "grid", "x": [0, 6], "y": [0, 5], "pts": [[1, 1, "A", "b"], [4, 3, "B", "r"]], "arrows": [[1, 1, 4, 1, "3 right"], [4, 1, 4, 3, "2 up"]], "h": 260}, {"k": "eq", "rows": ["3 squares right, 2 squares up"], "size": 32}]]
+ },
+ "ido-0": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (2, 4): 2 across, 4 up. The move starts here.",
+   "Right changes the x-coordinate: 2 + 4 = 6.",
+   "There is no move up or down. The y-coordinate stays 4.",
+   "So the new coordinates are (6, 4)."
+  ],
+  "why": "A move right changes only the first number, so the second number stays the same.",
+  "say": [
+   "I move right.",
+   "The first number changes.",
+   "The new point is (6, 4)."
+  ],
+  "answer": "(6, 4)"
+ },
+ "ido-1": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (2, 4): 2 across, 4 up. The move starts here.",
+   "There is no move right or left. The x-coordinate stays 2.",
+   "Down changes the y-coordinate: 4 − 3 = 1.",
+   "So the new coordinates are (2, 1)."
+  ],
+  "why": "A move down changes only the second number, and down makes it smaller.",
+  "say": [
+   "I move down.",
+   "The second number changes.",
+   "The new point is (2, 1)."
+  ],
+  "answer": "(2, 1)"
+ },
+ "ido-2": {
+  "goal": "We find: the new vertices of the rectangle.",
+  "steps": [
+   "Each vertex moves 2 right and 3 up.",
+   "2 right: add 2 to each x-coordinate. 1 + 2. 4 + 2.",
+   "3 up: add 3 to each y-coordinate. 1 + 3. 3 + 3.",
+   "So the new vertices are (3, 4), (6, 4), (6, 6), (3, 6)."
+  ],
+  "why": "Every vertex moves the same way, so the rectangle keeps its size and shape.",
+  "say": [
+   "Every vertex moves.",
+   "2 right and 3 up.",
+   "Same shape, same size."
+  ],
+  "answer": "New vertices (3, 4), (6, 4), (6, 6), (3, 6)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the coordinates of A.",
+  "steps": [
+   "Start at 0. Go across the x-axis to 4, right under A.",
+   "Then go up to A. Count the squares: 3.",
+   "So A is (4, 3): across first, then up."
+  ],
+  "why": "Across first, then up: the first number is always the x-coordinate.",
+  "say": [
+   "Across first, then up.",
+   "Across 4, up 3.",
+   "A is at (4, 3)."
+  ],
+  "answer": "(4, 3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many squares from A to B.",
+  "steps": [
+   "Start at A. Do not count A.",
+   "Count the squares right until you reach B: 1, 2, 3, 4, 5.",
+   "So B is 5 squares from A."
+  ],
+  "why": "Each jump is one square, so counting the jumps gives the distance.",
+  "say": [
+   "Count each jump.",
+   "Start after A.",
+   "5 squares."
+  ],
+  "answer": "5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: where B moves and its new coordinates.",
+  "steps": [
+   "Find B: across 2, up 4. B is (2, 4).",
+   "Right changes the x-coordinate: 2 + 2 = 4.",
+   "Down changes the y-coordinate: 4 − 3 = 1.",
+   "So mark the new point at (4, 1)."
+  ],
+  "why": "Right and left change only the first number; up and down change only the second.",
+  "say": [
+   "Right changes the first number.",
+   "Down changes the second number.",
+   "B moves to (4, 1)."
+  ],
+  "answer": "(4, 1)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the new vertices of the triangle.",
+  "steps": [
+   "Each vertex moves 4 right.",
+   "4 right: add 4 to each x-coordinate. 1 + 4. 3 + 4.",
+   "There is no move up or down. Each y-coordinate stays the same.",
+   "So the new vertices are (5, 1), (7, 1), (5, 4)."
+  ],
+  "why": "Every vertex moves the same way, so the triangle keeps its size and shape.",
+  "say": [
+   "Every vertex moves 4 right.",
+   "Same shape, same size."
+  ],
+  "answer": "New vertices (5, 1), (7, 1), (5, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many squares right and up from A to B.",
+  "steps": [
+   "Start at A. Count the squares right until you are under B: 5.",
+   "Then count the squares up to B: 3.",
+   "So from A to B: 5 squares right, 3 squares up."
+  ],
+  "why": "Every move on the grid is a move across and a move up or down.",
+  "say": [
+   "Count right first.",
+   "Then count up.",
+   "5 right, 3 up."
+  ],
+  "answer": "5 squares right; 3 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (1, 3): 1 across, 3 up. The move starts here.",
+   "Right changes the x-coordinate: 1 + 3 = 4.",
+   "There is no move up or down. The y-coordinate stays 3.",
+   "So the new coordinates are (4, 3)."
+  ],
+  "why": "A move right changes only the first number, so the second number stays the same.",
+  "say": [
+   "I move right.",
+   "The first number changes.",
+   "The new point is (4, 3)."
+  ],
+  "answer": "(4, 3)"
+ },
+ "youdo-1": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (3, 1): 3 across, 1 up. The move starts here.",
+   "There is no move right or left. The x-coordinate stays 3.",
+   "Up changes the y-coordinate: 1 + 2 = 3.",
+   "So the new coordinates are (3, 3)."
+  ],
+  "why": "A move up changes only the second number, so the first number stays the same.",
+  "say": [
+   "I move up.",
+   "The second number changes.",
+   "The new point is (3, 3)."
+  ],
+  "answer": "(3, 3)"
+ },
+ "youdo-3": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (1, 2): 1 across, 2 up. The move starts here.",
+   "Right changes the x-coordinate: 1 + 5 = 6.",
+   "Up changes the y-coordinate: 2 + 2 = 4.",
+   "So the new coordinates are (6, 4)."
+  ],
+  "why": "Right and left change only the first number; up and down change only the second.",
+  "say": [
+   "Right changes the first number.",
+   "Up changes the second number.",
+   "The new point is (6, 4)."
+  ],
+  "answer": "(6, 4)"
+ },
+ "youdo-4": {
+  "goal": "We find: the new vertices of the square.",
+  "steps": [
+   "Each vertex moves 3 right and 1 down.",
+   "3 right: add 3 to each x-coordinate. 1 + 3. 3 + 3.",
+   "1 down: take away 1 from each y-coordinate. 3 − 1. 5 − 1.",
+   "So the new vertices are (4, 2), (6, 2), (6, 4), (4, 4)."
+  ],
+  "why": "Every vertex moves the same way, so the square keeps its size and shape.",
+  "say": [
+   "Every vertex moves.",
+   "3 right and 1 down.",
+   "Same shape, same size."
+  ],
+  "answer": "New vertices (4, 2), (6, 2), (6, 4), (4, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how many squares left and down from A to B.",
+  "steps": [
+   "Start at A. Count the squares left until you are above B: 4.",
+   "Then count the squares down to B: 4.",
+   "So from A to B: 4 squares left, 4 squares down."
+  ],
+  "why": "Every move on the grid is a move across and a move up or down.",
+  "say": [
+   "Start at A.",
+   "Count left, then down.",
+   "4 left, 4 down."
+  ],
+  "answer": "4 squares left; 4 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: the 4 new vertices of the rectangle.",
+  "steps": [
+   "Each vertex moves 3 right and 2 up.",
+   "3 right: add 3 to each x-coordinate. 1 + 3. 3 + 3.",
+   "2 up: add 2 to each y-coordinate. 2 + 2. 4 + 2.",
+   "So the new vertices are (4, 4), (6, 4), (6, 6), (4, 6)."
+  ],
+  "why": "Every vertex moves the same way, so the rectangle keeps its size and shape.",
+  "say": [
+   "Add 3 to each first number.",
+   "Add 2 to each second number.",
+   "Every vertex moves."
+  ],
+  "answer": "(4, 4), (6, 4), (6, 6), (4, 6)",
+  "keep": [{"k": "grid", "x": [0, 7], "y": [0, 7], "polys": [{"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "b"}], "arrows": [[1, 2, 4, 2, "3 right"], [4, 2, 4, 4, "2 up"]]}, [{"k": "grid", "x": [0, 7], "y": [0, 7], "polys": [{"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "b"}, {"p": [[4, 2], [6, 2], [6, 4], [4, 4]], "c": "y", "dash": true}], "arrows": [[1, 2, 4, 2, ""], [3, 4, 6, 4, ""]]}, {"k": "eq", "rows": ["1 + 3 = ?", "3 + 3 = ?"]}], [{"k": "grid", "x": [0, 7], "y": [0, 7], "polys": [{"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "b"}, {"p": [[4, 4], [6, 4], [6, 6], [4, 6]], "c": "g"}], "arrows": [[4, 2, 4, 4, ""], [6, 4, 6, 6, ""]]}, {"k": "eq", "rows": ["2 + 2 = ?", "4 + 2 = ?"]}], {"k": "grid", "x": [0, 7], "y": [0, 7], "polys": [{"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "b"}, {"p": [[4, 4], [6, 4], [6, 6], [4, 6]], "c": "g"}], "pts": [[4, 4, "(4, 4)", "g"], [6, 4, "(6, 4)", "g"], [6, 6, "(6, 6)", "g"], [4, 6, "(4, 6)", "g"]]}],
+  "seePics": [-1, {"k": "grid", "x": [0, 7], "y": [0, 7], "polys": [{"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "b"}, {"p": [[4, 2], [6, 2], [6, 4], [4, 4]], "c": "y", "dash": true}], "arrows": [[1, 2, 4, 2, "3 right"]]}, {"k": "grid", "x": [0, 7], "y": [0, 7], "polys": [{"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "b"}, {"p": [[4, 2], [6, 2], [6, 4], [4, 4]], "c": "y", "dash": true}, {"p": [[4, 4], [6, 4], [6, 6], [4, 6]], "c": "g"}], "arrows": [[6, 2, 6, 4, "2 up"]]}, {"k": "grid", "x": [0, 7], "y": [0, 7], "polys": [{"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "b"}, {"p": [[4, 4], [6, 4], [6, 6], [4, 6]], "c": "g"}], "pts": [[4, 4, "(?, ?)", "g"], [6, 6, "(?, ?)", "g"]]}]
+ },
+ "warm-3": {
+  "goal": "We find: 35 dh + 50 dh = ?",
+  "steps": [
+   "Add the tens: 30 dh + 50 dh = 80 dh.",
+   "Add the ones: 5 dh.",
+   "So 80 dh + 5 dh = 85 dh."
+  ],
+  "why": "We add the tens, then the ones.",
+  "say": [
+   "Tens first.",
+   "Then 5 more.",
+   "85 dh."
+  ],
+  "answer": "85 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[30, "30 dh", "r"], [50, "50 dh", "b"], [5, "", "g"]], "under": [[0, 1, "?"]]}]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "o"], [5, "", "g"]], "top": "?", "under": [[1, 1, "5 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "o"], [5, "", "g"]], "top": "85 dh", "under": [[1, 1, "5 dh"]]}]}]
+ },
+ "pre-2": {
+  "goal": "We find: the word that means slide.",
+  "steps": [
+   "Rotate means turn. Reflect means flip.",
+   "Translate means slide.",
+   "So we write translate."
+  ],
+  "why": "When we translate a shape, it moves but does not turn or flip.",
+  "say": [
+   "Rotate means turn.",
+   "Reflect means flip.",
+   "Translate means slide."
+  ],
+  "answer": "Translate means slide."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Amal right?",
+  "steps": [
+   "The blue square is 2 squares wide. The yellow shape is 3 squares wide.",
+   "The left vertices move 3 squares, from 1 to 4.",
+   "The right vertices move 4 squares, from 3 to 7.",
+   "A translation keeps the size. Every vertex must move 3 squares.",
+   "So this is not a translation. Circle False."
+  ],
+  "why": "In a translation every vertex moves the same way, and the shape stays the same size.",
+  "say": [
+   "The yellow shape is wider.",
+   "The right side moved too far.",
+   "It is not a translation."
+  ],
+  "answer": "False. The yellow shape is wider, not the same size. Every vertex must move 3 squares.",
+  "pic": {
+   "fp": "51zvn8",
+   "make": [
+    ["Cut out a paper square. It covers the blue square.", {"k": "own", "marks": [["path", "M97.4 81.2 h76 v76 h-76 Z", "g"]]}],
+    ["Slide it 3 squares right. Which number does its left side stop on?", {"k": "own", "marks": [["path", "M97.4 81.2 h76 v76 h-76 Z", "g"], ["arrow", 97.4, 176.2, 207.6, 176.2, "r"], ["t", 211.4, 195.2, "?", "r", 24]]}],
+    ["Its left side stops at 4. Look at your paper square on the yellow shape.", {"k": "own", "marks": [["path", "M211.4 81.2 h76 v76 h-76 Z", "g"]]}],
+    ["Does your paper square cover all of the yellow shape?", {"k": "own", "marks": [["path", "M211.4 81.2 h76 v76 h-76 Z", "g"], ["t", 306.4, 119.19999999999999, "?", "r", 24]]}]
+   ],
+   "see": [
+    ["Look at the 2 shapes. Blue is the start. Yellow is after the move.", {"k": "own"}],
+    ["Count the squares along the top. How wide is each shape?", {"k": "own", "marks": [["line", 97.4, 71.69999999999999, 173.4, 71.69999999999999, "r"], ["t", 135.4, 52.69999999999999, "?", "r", 24], ["line", 211.4, 71.69999999999999, 325.4, 71.69999999999999, "r"], ["t", 268.4, 52.69999999999999, "?", "r", 24]]}],
+    ["Blue is 2 squares wide. Yellow is 3 squares wide.", {"k": "own", "marks": [["line", 97.4, 71.69999999999999, 173.4, 71.69999999999999, "r"], ["t", 135.4, 52.69999999999999, "2", "r", 26], ["line", 211.4, 71.69999999999999, 325.4, 71.69999999999999, "r"], ["t", 268.4, 52.69999999999999, "3", "r", 26]]}],
+    ["Now look at the bottom left vertex. How many squares does it move?", {"k": "own", "marks": [["dot", 97.4, 157.2, "r"], ["arrow", 97.4, 157.2, 205.70000000000002, 157.2, "r"], ["dot", 211.4, 157.2, "r"], ["t", 154.4, 180.0, "?", "r", 24]]}],
+    ["It moves 3 squares. Look at the top right vertex. How many squares does it move?", {"k": "own", "marks": [["dot", 173.4, 81.19999999999999, "r"], ["arrow", 173.4, 81.19999999999999, 319.7, 81.19999999999999, "r"], ["dot", 325.4, 81.19999999999999, "r"], ["t", 249.4, 54.599999999999994, "?", "r", 24]]}],
+    ["So did every vertex move the same? Circle True or False. Say why.", [{"k": "own", "marks": [["dot", 97.4, 157.2, "r"], ["arrow", 97.4, 157.2, 205.70000000000002, 157.2, "r"], ["dot", 211.4, 157.2, "r"], ["t", 154.4, 180.0, "3", "r", 26], ["dot", 173.4, 81.19999999999999, "r"], ["arrow", 173.4, 81.19999999999999, 319.7, 81.19999999999999, "r"], ["dot", 325.4, 81.19999999999999, "r"], ["t", 249.4, 54.599999999999994, "?", "r", 24]], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "youdo-6": {
+  "goal": "We find: all the moves that take (2, 1) to (5, 4).",
+  "steps": [
+   "Across: from 2 to 5 is 3 right.",
+   "Up: from 1 to 4 is 3 up.",
+   "The order can change. The point still ends at B.",
+   "5 right, 4 up goes too far. 3 left, 3 down goes the other way.",
+   "So circle 3 right, 3 up and 3 up, 3 right."
+  ],
+  "why": "We can go across first or up first. We end at the same point.",
+  "say": [
+   "2 to 5 is 3 right.",
+   "1 to 4 is 3 up.",
+   "The order can change."
+  ],
+  "answer": "3 right, 3 up and 3 up, 3 right.",
+  "pic": {
+   "fp": "1jciwrg",
+   "make": [
+    ["Put a counter on A. Take the first card: 3 right, 3 up.", [{"k": "own", "marks": [["dot", 127, 184, "g"]], "h": 230}, {"k": "cards", "items": ["3 right, 3 up", "3 up, 3 right", "5 right, 4 up", "3 left, 3 down"], "now": [0], "w": 2}]],
+    ["Move the counter 3 squares right. Which point is it on?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["dot", 235, 184, "g"], ["t", 261, 170, "?", "r", 26]]}],
+    ["It is on (5, 1). Now move it 3 squares up. Does it stop on B?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["dot", 235, 184, "g"], ["t", 235, 203.8, "(5, 1)", "g", 26], ["t", 261, 130.0, "?", "r", 26]]}],
+    ["Put the counter back on A. Try the next card.", [{"k": "own", "marks": [["dot", 127, 184, "g"]], "h": 230}, {"k": "cards", "items": ["3 right, 3 up", "3 up, 3 right", "5 right, 4 up", "3 left, 3 down"], "now": [1], "w": 2}]]
+   ],
+   "see": [
+    ["Look at the grid. A is (2, 1). B is (5, 4). We move from A to B.", {"k": "own"}],
+    ["Go across until you are under B. How many squares right?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["t", 181.0, 202.0, "?", "r", 24]]}],
+    ["It is 3 squares right. How many squares up to B?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["t", 181.0, 202.0, "3 right", "g", 26], ["arrow", 235, 184, 235, 90.4, "p"], ["t", 261, 133.60000000000002, "?", "r", 26]]}],
+    ["It is 3 squares up. Start at A again. Go up first. What comes next?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["t", 181.0, 202.0, "3 right", "g", 26], ["arrow", 235, 184, 235, 90.4, "p"], ["t", 273, 133.60000000000002, "3 up", "p", 26], ["arrow", 127, 169.6, 127, 79.6, "p"], ["t", 127, 56.20000000000002, "3 up", "p", 26], ["t", 181.0, 76, "?", "r", 26]]}],
+    ["So test each card on the grid. Circle every card that ends at B.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["3 right, 3 up", "3 up, 3 right", "5 right, 4 up", "3 left, 3 down"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the new coordinates of (5, 1) after a move of 2 left.",
+  "steps": [
+   "The point is at 5 across and 1 up.",
+   "Moving left changes the across number. The up number stays 1.",
+   "Count back 2 from 5 to find the across number.",
+   "So 5 − 2 = 3. The new point is (3, 1). Circle b."
+  ],
+  "why": "Left and right change the first number only.",
+  "say": [
+   "Left changes the first number.",
+   "5 take away 2 is 3.",
+   "The up number stays 1."
+  ],
+  "answer": "b) (3, 1)",
+  "pic": {
+   "fp": "190v8ff",
+   "make": [
+    ["Put a counter on D, at (5, 1).", {"k": "own", "marks": [["dot", 261.6, 164.8, "g"]]}],
+    ["Slide it 1 square left. Which point is it on now?", {"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"], ["dot", 221.6, 164.8, "r"], ["t", 217.6, 110.80000000000001, "?", "r", 26]]}],
+    ["It is on (4, 1). Slide it 1 more square left. Read the new point.", {"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"], ["dot", 221.6, 164.8, "r"], ["t", 207.6, 112.80000000000001, "(4, 1)", "r", 26]]}]
+   ],
+   "see": [
+    ["Look at D. It is at (5, 1): 5 across and 1 up.", {"k": "own"}],
+    ["We move left. Which number changes: the across number or the up number?", [{"k": "own", "marks": [["arrow", 261.6, 164.8, 225.6, 164.8, "r"]], "h": 200}, {"k": "tab", "head": ["", "across", "up"], "rows": [["D", "5", "1"], ["new point", "?", "?"]], "first": true}]],
+    ["Only the across number changes. The up number stays 1.", [{"k": "own", "marks": [["arrow", 261.6, 164.8, 225.6, 164.8, "r"]], "h": 200}, {"k": "tab", "head": ["", "across", "up"], "rows": [["D", "5", "1"], ["new point", "?", "1"]], "first": true, "hc": [1]}]],
+    ["So count 2 squares left from 5. Circle the new point.", [{"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"]], "h": 200}, {"k": "cards", "items": ["a) (7, 1)", "b) (3, 1)", "c) (5, 3)", "d) (3, 3)"], "w": 4}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "marks": [["arrow", 261.6, 164.8, 225.6, 164.8, "r"]], "h": 200}, {"k": "tab", "head": ["", "across", "up"], "rows": [["D", "5", "1"], ["new point", "?", "1"]], "first": true, "hc": [1]}],
+    [{"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"]], "h": 200}, {"k": "cards", "items": ["a) (7, 1)", "b) (3, 1)", "c) (5, 3)", "d) (3, 3)"], "w": 4}],
+    [{"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"], ["path", "M221.6 156.8 Q201.6 120.8 181.6 156.8", "r"], ["dot", 181.6, 164.8, "b"], ["t", 172, 102, "(3, 1)", "b", 36]], "h": 270}, {"k": "cards", "items": ["a) (7, 1)", "b) (3, 1)", "c) (5, 3)", "d) (3, 3)"], "w": 4, "now": [1]}]
+   ]
+  }
+ }
+}

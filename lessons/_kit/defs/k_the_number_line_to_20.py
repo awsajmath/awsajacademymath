@@ -1,7 +1,7 @@
 """Kindergarten · The number line to 20.
 Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 8 teaching slides, worksheet, TA pre-teach, TA worksheet,
 answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: marked number lines in
-1s with write-in boxes under the missing marks (start given, end given, middle given), Rami's number and Tiny's
+1s with write-in boxes under the missing marks (start given, end given, middle given), Rami's number and Faisal's
 start/end mistake. Reading and labeling a marked line only: no estimating, no adding on the line (later steps)."""
 from lessons import SBOX, choices, _gd
 from defs._g2_numberline import nl
@@ -82,7 +82,7 @@ L = dict(
         dict(prompt="Complete the number line.", svg=ones(5, 12, (6, 10, 11, 12)),
              a="6 · 10, 11, 12",
              notes="ASK: 'What is the first number? 5. Then 1 more: 6.' Count on from 9: 10, 11, 12. 'The last number is 12.'"),
-        dict(prompt="Tiny says the start is 10. Is Tiny right? Circle.", svg=labels_only(nl(9, 19, 10, labels=[12, 13], W=W, fs=28)),
+        dict(prompt="Faisal says the start is 10. Is Faisal right? Circle.", svg=labels_only(nl(9, 19, 10, labels=[12, 13], W=W, fs=28)),
              work=choices(["Yes", "No"]), a="No. Count back from 12: 11, 10, 9. The start is 9. The end is 19.",
              notes="ASK: 'Which numbers can you see? 12 and 13.' Count back mark by mark: 11, 10, 9. 'The start is 9, not 10.' "
                    "Count on from 13 to the end: 19. SAY: 'Read the marks. Do not guess the start.'"),
@@ -129,9 +129,9 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A points to a mark. B says the number and how they know. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Thinks a teens line starts at 10:</b> “What numbers can you see? Count back from those.”</li><li><b>Rami: only one answer:</b> “Any number after 13 works: 14 to 20.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big 0 to 20 line on the wall and small lines on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: read the numbers you can see, then count on in 1s on a 10 to 20 line. Leave the end-given and middle-given lines and Tiny's start and end (★★★) until counting on is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read the numbers you can see, then count on in 1s on a 10 to 20 line. Leave the end-given and middle-given lines and Faisal's start and end (★★★) until counting on is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8, 9, 10, 11, 12, 13: counts on in 1s and writes on the mark.</li><li>18, 19 before 20: counts back from the end.</li></ul>
-<h4>Show call</h4><p>Show a line with only 12 and 13 on it. “Tiny says the start is 10 and the end is 20. What mistake has Tiny made?” (Count the marks: the start is 9 and the end is 19.)</p>""",
+<h4>Show call</h4><p>Show a line with only 12 and 13 on it. “Faisal says the start is 10 and the end is 20. What mistake has Faisal made?” (Count the marks: the start is 9 and the end is 19.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More problems are on the Extra Practice sheet.</p>
 <h4>Sentence stems</h4><p>“The first number is ___. The last number is ___.” “It counts on / back in 1s.”</p><h4>Support</h4><p>A big 0 to 20 number line, a bead string and number cards 11 to 20 on the tables.</p>""",
 }
@@ -176,7 +176,7 @@ for p, g in zip(L["wedo"], [
         say="“What comes after 5?”", student="“The last number is 12.”", ell="Choral count along the line.",
         tier2="Use a number track 5 to 12 beside the line.", watch="Writing 20 after 9. Response: “1 more than 9 is 10.”"),
     _gd(point="Read the marks; do not guess the start. Count back from 12.", steps=["Read 12 and 13.", "Count back: 11, 10, 9.", "The start is 9.", "Circle No."],
-        say="“Count back to the start. What do you land on?”", student="“Tiny is not right. The start is 9.”", ell="Frame: “The start is ___.”",
+        say="“Count back to the start. What do you land on?”", student="“Faisal is not right. The start is 9.”", ell="Frame: “The start is ___.”",
         tier2="Put a finger on 12 and hop back one mark at a time.", watch="Circling Yes (teens start at 10). Response: “Count the marks before 12.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -217,7 +217,7 @@ add_intros(L,
     prereq=["In this problem we count on from 14.", "In this problem we find 1 less than 13.", "In this problem we write seventeen."],
     ido=["In this problem we count on from 10 to 20.", "In this problem we count back from 14.", "In this problem we count on and count back."],
     wedo=["In this problem we find 2 hidden numbers.", "In this problem we find Rami's number.", "In this problem we count on from 5.",
-          "In this problem we check Tiny's start."],
+          "In this problem we check Faisal's start."],
     youdo=["In this problem we count on from 0 to 10.", "In this problem we count on from 10 to 20.", "In this problem we count on to 20.",
            "In this problem we count back from 17.", "In this problem we count on and count back.", "In this problem we read the arrow.",
            "In this problem we find the start and the end.", "In this problem we count back from 20."],
@@ -271,7 +271,7 @@ _cards = {
                ["Put a finger on 13.", "Color the line to the right of 13.", "Circle the card that is in the colored part: 16."], "“After 13 means to the right: 14 to 20.”",
                [NL(10, 20, marks=[13]), {"k": "numbertrack", "from": 10, "to": 20, "marker": 13}]),
              LINE(5, 12, (6, 10, 11, 12)),
-             S(["Lay cards 12 and 13 on a floor line.", "Step back from 12: 11, 10, 9. That is the start.", "Tiny said 10: No."],
+             S(["Lay cards 12 and 13 on a floor line.", "Step back from 12: 11, 10, 9. That is the start.", "Faisal said 10: No."],
                ["Write 11, 10, 9 on the marks before 12.", "The first mark is 9, not 10."], "“Count the marks. Do not guess the start.”",
                [NL(9, 19, [9, 10, 11]), {"k": "numbertrack", "from": 9, "to": 19, "hide": [9, 10, 11]}])],
     "youdo": [LINE(0, 10, (3, 6, 9)), LINE(10, 20, (12, 15, 18)), LINE(10, 20, (17, 18, 19, 20)), LINE(13, 18, (13, 14, 15, 16), "back"),
@@ -382,7 +382,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='13, ___', correct_when='Says it (or points while the adult says it): 13, 17', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [{'at': 13, 'show': '?', 'answer': 13}, {'at': 17, 'show': '?', 'answer': 17}]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[15, 16, 17], answer=16, correct_when='Shows the 16 card: 16 (any number from 14 to 20 is after 13)', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [13, {'at': 16, 'show': '?', 'answer': '14 to 20'}]}),
         dict(mode='say', prompt='Say the numbers.', frame='6 · 10, 11, ___', correct_when='Says it (or points while the adult says it): 6 · 10, 11, 12', tool={'k': 'numberline', 'from': 5, 'to': 12, 'step': 1, 'labels': 'all', 'marks': [{'at': 6, 'show': '?', 'answer': 6}, {'at': 10, 'show': '?', 'answer': 10}, {'at': 11, 'show': '?', 'answer': 11}, {'at': 12, 'show': '?', 'answer': 12}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Count back from 12: 11, 10, 9. The start is 9. The end is 19.', tool={'k': 'numberline', 'from': 9, 'to': 19, 'step': 1, 'labels': 'all', 'marks': [12, 13, {'at': 9, 'show': '?', 'answer': 9}, {'at': 10, 'show': '?', 'answer': 10}, {'at': 11, 'show': '?', 'answer': 11}, {'at': 19, 'show': '?', 'answer': 19}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Faisal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Count back from 12: 11, 10, 9. The start is 9. The end is 19.', tool={'k': 'numberline', 'from': 9, 'to': 19, 'step': 1, 'labels': 'all', 'marks': [12, 13, {'at': 9, 'show': '?', 'answer': 9}, {'at': 10, 'show': '?', 'answer': 10}, {'at': 11, 'show': '?', 'answer': 11}, {'at': 19, 'show': '?', 'answer': 19}]}),
     ],
     "youdo": [
         dict(mode='say', prompt='Say the numbers.', frame='3, 6, ___', correct_when='Says it (or points while the adult says it): 3, 6, 9', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [{'at': 3, 'show': '?', 'answer': 3}, {'at': 6, 'show': '?', 'answer': 6}, {'at': 9, 'show': '?', 'answer': 9}]}),

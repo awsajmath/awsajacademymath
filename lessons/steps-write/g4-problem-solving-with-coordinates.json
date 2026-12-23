@@ -1,0 +1,700 @@
+{
+ "pre-2": {
+  "goal": "We find: 12 − 4 = ?",
+  "steps": [
+   "Start at 12.",
+   "Jump back 2 to 10. 4 is 2 and 2.",
+   "10 − 2 = 8.",
+   "So 12 − 4 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 4 = 12.",
+  "say": [
+   "Jump back 2 to 10.",
+   "2 more back is 8.",
+   "12 − 4 = 8."
+  ],
+  "answer": "12 − 4 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 5 cm.",
+   "4 sides of 5 cm: 4 × 5.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 5 is 4 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 4 jumps.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-1": {
+  "goal": "We find: 4,862 rounded to the nearest hundred.",
+  "steps": [
+   "4,862 is between 4,800 and 4,900.",
+   "Mark halfway: 4,850.",
+   "4,862 is after halfway.",
+   "4,862 is nearer 4,900 than 4,800.",
+   "So 4,862 rounds to 4,900."
+  ],
+  "why": "4,862 is after halfway, 4,850, so it is nearer 4,900.",
+  "say": [
+   "4,862 is between 4,800 and 4,900.",
+   "It is after halfway.",
+   "4,862 rounds to 4,900."
+  ],
+  "answer": "4,862 rounds to 4,900."
+ },
+ "warm-3": {
+  "goal": "We find: 567 + 285.",
+  "steps": [
+   "Write 567 and 285 in columns, ones under ones.",
+   "Ones: 7 + 5 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 8 + the exchanged 1 = 15. Write 5. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8. Write 8.",
+   "So 567 + 285 = 852."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "567 + 285 = 852."
+  ],
+  "answer": "567 + 285 = 852."
+ },
+ "pre-0": {
+  "goal": "We find: the y-coordinate of (6, 8).",
+  "steps": [
+   "A point is (x, y).",
+   "The first number is x. It says how far across.",
+   "So the second number is y. The y-coordinate is 8."
+  ],
+  "why": "x is first and says how far across. y is second and says how far up.",
+  "say": [
+   "x is first: across.",
+   "y is second: up."
+  ],
+  "answer": "The y-coordinate of (6, 8) is 8.",
+  "pic": {
+   "fp": "1wfcp13",
+   "see": [
+    ["We want y. Look at the point (6, 8). It has 2 numbers.", [{"k": "eq", "rows": ["(6, 8)"], "size": 56}, {"k": "own", "h": 110}]],
+    ["Start at 0. The first number says how far across. Go 6 across: this is x.", [{"k": "eq", "rows": ["([6], 8)"], "size": 44}, {"k": "grid", "x": [0, 10], "y": [0, 10], "arrows": [[0, 0, 6, 0, "x"]]}]],
+    ["The second number says how far up. This is y.", [{"k": "eq", "rows": ["(6, [8])"], "size": 44}, {"k": "grid", "x": [0, 10], "y": [0, 10], "arrows": [[0, 0, 6, 0, "x"], [6, 0, 6, 8, "y"]]}]],
+    ["So write the number that says how far up.", [{"k": "eq", "rows": ["(6, 8)"], "size": 44}, {"k": "own", "h": 110}]]
+   ]
+  },
+  "box": ["8"]
+ },
+ "pre-1": {
+  "goal": "We find: the coordinate that is the same for (2, 5) and (2, 9).",
+  "steps": [
+   "Look at the first numbers: 2 and 2. They are the same.",
+   "Look at the second numbers: 5 and 9. They are not the same.",
+   "So the first number is the same. They have the same x-coordinate."
+  ],
+  "why": "Points with the same x are on one vertical line.",
+  "say": [
+   "Both points are 2 across.",
+   "5 and 9 are not the same."
+  ],
+  "answer": "(2, 5) and (2, 9) have the same x-coordinate.",
+  "pic": {
+   "fp": "1o0v6k0",
+   "see": [
+    ["Look at the 2 points, (2, 5) and (2, 9). Something is the same.", [{"k": "cards", "items": ["(2, 5)", "(2, 9)"]}, {"k": "own", "h": 100}]],
+    ["Put the 2 points on a grid. Start at 0, go across, then up.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[2, 5, "(2, 5)"], [2, 9, "(2, 9)", "g"]]}],
+    ["How far across is each point? How far up is each point?", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[2, 5, "(2, 5)"], [2, 9, "(2, 9)", "g"]], "arrows": [[0, 5, 2, 5, "?"], [0, 9, 2, 9, "?"]]}],
+    ["They are both 2 across. One is 5 up and the other is 9 up.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[2, 5, "(2, 5)"], [2, 9, "(2, 9)", "g"]], "arrows": [[0, 5, 2, 5, "2"], [0, 9, 2, 9, "2"]]}],
+    ["So think: is \"across\" x or y? Write the letter that is the same.", [{"k": "eq", "rows": ["(across, up)", "([2], 5)", "([2], 9)"], "size": 32}, {"k": "own", "h": 100}]]
+   ]
+  },
+  "box": ["x"]
+ },
+ "ido-0": {
+  "goal": "We find: the coordinates of D.",
+  "steps": [
+   "D is level with (2, 5). y stays the same.",
+   "D is below (6, 8). x stays the same.",
+   "So x = 6 and y = 5. D is (6, 5)."
+  ],
+  "why": "Points on a vertical side have the same x. Points on a horizontal side have the same y.",
+  "say": [
+   "Level: the same y.",
+   "Below: the same x.",
+   "x first, then y."
+  ],
+  "answer": "D is (6, 5).",
+  "pic": {
+   "fp": "ep7zz2",
+   "make": [
+    ["Put counters on (2, 8), (6, 8) and (2, 5).", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[2, 8, "(2, 8)"], [6, 8, "(6, 8)"], [2, 5, "(2, 5)"]]}],
+    ["Slide a finger across from (2, 5) and down from (6, 8). Where do they meet?", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[2, 8], [6, 8, "(6, 8)"], [2, 5, "(2, 5)"], [6, 5, "?"]], "arrows": [[2, 5, 5.5, 5], [6, 8, 6, 5.6]]}],
+    ["Put a counter there: this is D. Go down to read x. Go left to read y.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[2, 8], [6, 8], [2, 5], [6, 5, "D", "b"]], "arrows": [[6, 5, 6, 0], [6, 5, 0, 5]]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Find D: it is the bottom right vertex.", {"k": "own", "marks": [["ring", 213.2, 170.6, 26, 26]]}],
+    ["D is level with (2, 5). Trace the bottom side. What stays the same: x or y?", {"k": "own", "marks": [["line", 106.2, 183.6, 226.2, 183.6, "r"]]}],
+    ["y stays the same on a horizontal side. y = 5.", {"k": "own", "marks": [["line", 106.2, 183.6, 226.2, 183.6, "r"], ["t", 166, 158, "y = 5", "r", 21]]}],
+    ["D is below (6, 8). Trace the right side. What stays the same now?", {"k": "own", "marks": [["line", 106.2, 183.6, 226.2, 183.6, "r"], ["t", 166, 158, "y = 5", "r", 21], ["line", 226.2, 93.6, 226.2, 183.6, "g"], ["t", 262, 138, "?", "r", 25]]}],
+    ["So write D. Write x first, then y.", {"k": "own", "marks": [["line", 106.2, 183.6, 226.2, 183.6, "r"], ["line", 226.2, 93.6, 226.2, 183.6, "g"]]}]
+   ]
+  },
+  "box": ["6", "5"]
+ },
+ "ido-1": {
+  "goal": "We find: the coordinates of A and B.",
+  "steps": [
+   "A is level with (4, 6): the same y. It is below (12, 10): the same x.",
+   "B is above (4, 6): the same x. It is level with (12, 10): the same y.",
+   "So A is (12, 6) and B is (4, 10)."
+  ],
+  "why": "Points on a vertical side have the same x. Points on a horizontal side have the same y.",
+  "say": [
+   "Vertical side: the same x.",
+   "Horizontal side: the same y.",
+   "x first, then y."
+  ],
+  "answer": "A is (12, 6) and B is (4, 10).",
+  "pic": {
+   "fp": "kuxkyz",
+   "make": [
+    ["Put counters on (4, 6) and (12, 10). They are opposite vertices of the rectangle.", {"k": "grid", "x": [0, 13], "y": [0, 11], "pts": [[4, 6, "(4, 6)"], [12, 10, "(12, 10)"]]}],
+    ["A: slide a finger across from (4, 6) and down from (12, 10). Where do they meet?", {"k": "grid", "x": [0, 13], "y": [0, 11], "pts": [[4, 6, "(4, 6)"], [12, 10, "(12, 10)"], [12, 6, "?"]], "arrows": [[4, 6, 11.45, 6.0], [12, 10, 12.0, 6.55]]}],
+    ["Put a counter there. Go down to read x. Go left to read y.", {"k": "grid", "x": [0, 13], "y": [0, 11], "pts": [[4, 6, "(4, 6)"], [12, 10, "(12, 10)"], [12, 6, "A", "b"]], "arrows": [[12, 6, 12, 0], [12, 6, 0, 6]]}],
+    ["B: slide a finger up from (4, 6) and across from (12, 10). Read x and y again.", {"k": "grid", "x": [0, 13], "y": [0, 11], "pts": [[4, 6, "(4, 6)"], [12, 10, "(12, 10)"], [12, 6, "A", "b"], [4, 10, "?"]], "arrows": [[4, 6, 4.0, 9.45], [12, 10, 4.55, 10.0]]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Find A and find B.", {"k": "own", "marks": [["ring", 317.5, 146.3, 26, 26], ["ring", 166.5, 75.2, 26, 26]]}],
+    ["A is level with (4, 6). Trace that side. What stays the same: x or y?", {"k": "own", "marks": [["line", 179.5, 159.3, 330.5, 159.3, "r"]], "crop": [-8, -2, 448, 304]}],
+    ["y stays the same on a horizontal side. y = 6 for A.", {"k": "own", "marks": [["line", 179.5, 159.3, 330.5, 159.3, "r"], ["t", 255, 180, "y = 6", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["A is below (12, 10). Trace that side. What stays the same now?", {"k": "own", "marks": [["line", 179.5, 159.3, 330.5, 159.3, "r"], ["t", 255, 180, "y = 6", "r", 25], ["line", 330.5, 88.2, 330.5, 159.3, "g"], ["t", 362, 124, "?", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["Now B. It is above (4, 6) and level with (12, 10). Trace the 2 sides.", {"k": "own", "marks": [["line", 179.5, 159.3, 179.5, 88.2, "g"], ["line", 330.5, 88.2, 179.5, 88.2, "r"]], "crop": [-8, -2, 448, 304]}],
+    ["So write A and B. Write x first, then y.", {"k": "own", "marks": [["line", 179.5, 159.3, 330.5, 159.3, "r"], ["line", 330.5, 88.2, 330.5, 159.3, "g"], ["line", 179.5, 159.3, 179.5, 88.2, "g"], ["line", 330.5, 88.2, 179.5, 88.2, "r"]]}]
+   ]
+  },
+  "box": ["12", "6", "4", "10"]
+ },
+ "wedo-0": {
+  "goal": "We find: the coordinates of A and B.",
+  "steps": [
+   "A is level with (4, 10): the same y. It is above (12, 2): the same x.",
+   "B is below (4, 10): the same x. It is level with (12, 2): the same y.",
+   "So A is (12, 10) and B is (4, 2)."
+  ],
+  "why": "Points on a vertical side have the same x. Points on a horizontal side have the same y.",
+  "say": [
+   "Vertical side: the same x.",
+   "Horizontal side: the same y.",
+   "x first, then y."
+  ],
+  "answer": "A is (12, 10) and B is (4, 2).",
+  "pic": {
+   "fp": "qg6k75",
+   "make": [
+    ["Put counters on (4, 10) and (12, 2). They are opposite vertices of the square.", {"k": "grid", "x": [0, 13], "y": [0, 11], "pts": [[4, 10, "(4, 10)"], [12, 2, "(12, 2)"]]}],
+    ["A: slide a finger across from (4, 10) and up from (12, 2). Where do they meet?", {"k": "grid", "x": [0, 13], "y": [0, 11], "pts": [[4, 10, "(4, 10)"], [12, 2, "(12, 2)"], [12, 10, "?"]], "arrows": [[4, 10, 11.45, 10.0], [12, 2, 12.0, 9.45]]}],
+    ["Put a counter there. Go down to read x. Go left to read y.", {"k": "grid", "x": [0, 13], "y": [0, 11], "pts": [[4, 10, "(4, 10)"], [12, 2, "(12, 2)"], [12, 10, "A", "b"]], "arrows": [[12, 10, 12, 0], [12, 10, 0, 10]]}],
+    ["B: slide a finger down from (4, 10) and across from (12, 2). Read x and y again.", {"k": "grid", "x": [0, 13], "y": [0, 11], "pts": [[4, 10, "(4, 10)"], [12, 2, "(12, 2)"], [12, 10, "A", "b"], [4, 2, "?"]], "arrows": [[4, 10, 4.0, 2.55], [12, 2, 4.55, 2.0]]}]
+   ],
+   "see": [
+    ["Look at the square. Find A and find B.", {"k": "own", "marks": [["ring", 317.5, 75.2, 26, 26], ["ring", 166.5, 217.4, 26, 26]]}],
+    ["A is level with (4, 10). Trace that side. What stays the same: x or y?", {"k": "own", "marks": [["line", 179.5, 88.2, 330.5, 88.2, "r"]], "crop": [-8, -2, 448, 304]}],
+    ["y stays the same on a horizontal side. y = 10 for A.", {"k": "own", "marks": [["line", 179.5, 88.2, 330.5, 88.2, "r"], ["t", 255, 66, "y = 10", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["A is above (12, 2). Trace that side. What stays the same now?", {"k": "own", "marks": [["line", 179.5, 88.2, 330.5, 88.2, "r"], ["t", 255, 66, "y = 10", "r", 25], ["line", 330.5, 230.4, 330.5, 88.2, "g"], ["t", 362, 160, "?", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["Now B. It is below (4, 10) and level with (12, 2). Trace the 2 sides.", {"k": "own", "marks": [["line", 179.5, 88.2, 179.5, 230.4, "g"], ["line", 330.5, 230.4, 179.5, 230.4, "r"]], "crop": [-8, -2, 448, 304]}],
+    ["So write A and B. Write x first, then y.", {"k": "own", "marks": [["line", 179.5, 88.2, 330.5, 88.2, "r"], ["line", 330.5, 230.4, 330.5, 88.2, "g"], ["line", 179.5, 88.2, 179.5, 230.4, "g"], ["line", 330.5, 230.4, 179.5, 230.4, "r"]]}]
+   ]
+  },
+  "box": ["12", "10", "4", "2"]
+ },
+ "youdo-2": {
+  "goal": "We find: the coordinates of P and Q.",
+  "steps": [
+   "P is level with (5, 3): the same y. It is below (12, 5): the same x.",
+   "Q is above (5, 3): the same x. It is level with (12, 5): the same y.",
+   "So P is (12, 3) and Q is (5, 5)."
+  ],
+  "why": "Points on a vertical side have the same x. Points on a horizontal side have the same y.",
+  "say": [
+   "Vertical side: the same x.",
+   "Horizontal side: the same y.",
+   "x first, then y."
+  ],
+  "answer": "P is (12, 3) and Q is (5, 5).",
+  "pic": {
+   "fp": "1l45ps0",
+   "make": [
+    ["Put counters on (5, 3) and (12, 5). They are opposite vertices of the rectangle.", {"k": "grid", "x": [0, 13], "y": [0, 7], "pts": [[5, 3, "(5, 3)"], [12, 5, "(12, 5)"]]}],
+    ["P: slide a finger across from (5, 3) and down from (12, 5). Where do they meet?", {"k": "grid", "x": [0, 13], "y": [0, 7], "pts": [[5, 3, "(5, 3)"], [12, 5, "(12, 5)"], [12, 3, "?"]], "arrows": [[5, 3, 11.45, 3.0], [12, 5, 12.0, 3.55]]}],
+    ["Put a counter there. Go down to read x. Go left to read y.", {"k": "grid", "x": [0, 13], "y": [0, 7], "pts": [[5, 3, "(5, 3)"], [12, 5, "(12, 5)"], [12, 3, "P", "b"]], "arrows": [[12, 3, 12, 0], [12, 3, 0, 3]]}],
+    ["Q: slide a finger up from (5, 3) and across from (12, 5). Read x and y again.", {"k": "grid", "x": [0, 13], "y": [0, 7], "pts": [[5, 3, "(5, 3)"], [12, 5, "(12, 5)"], [12, 3, "P", "b"], [5, 5, "?"]], "arrows": [[5, 3, 5.0, 4.45], [12, 5, 5.55, 5.0]]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Find P and find Q.", {"k": "own", "marks": [["ring", 317.5, 153.7, 26, 26], ["ring", 185.4, 87.5, 26, 26]]}],
+    ["P is level with (5, 3). Trace that side. What stays the same: x or y?", {"k": "own", "marks": [["line", 198.4, 166.7, 330.5, 166.7, "r"]], "crop": [-8, -2, 448, 304]}],
+    ["y stays the same on a horizontal side. y = 3 for P.", {"k": "own", "marks": [["line", 198.4, 166.7, 330.5, 166.7, "r"], ["t", 264, 188, "y = 3", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["P is below (12, 5). Trace that side. What stays the same now?", {"k": "own", "marks": [["line", 198.4, 166.7, 330.5, 166.7, "r"], ["t", 264, 188, "y = 3", "r", 25], ["line", 330.5, 100.5, 330.5, 166.7, "g"], ["t", 362, 134, "?", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["Now Q. It is above (5, 3) and level with (12, 5). Trace the 2 sides.", {"k": "own", "marks": [["line", 198.4, 166.7, 198.4, 100.5, "g"], ["line", 330.5, 100.5, 198.4, 100.5, "r"]], "crop": [-8, -2, 448, 304]}],
+    ["So write P and Q. Write x first, then y.", {"k": "own", "marks": [["line", 198.4, 166.7, 330.5, 166.7, "r"], ["line", 330.5, 100.5, 330.5, 166.7, "g"], ["line", 198.4, 166.7, 198.4, 100.5, "g"], ["line", 330.5, 100.5, 198.4, 100.5, "r"]]}]
+   ]
+  },
+  "box": ["12", "3", "5", "5"]
+ },
+ "youdo-1": {
+  "goal": "We find: the other 2 vertices of the square.",
+  "steps": [
+   "Top right: level with (2, 7), the same y. Above (6, 3), the same x.",
+   "Bottom left: below (2, 7), the same x. Level with (6, 3), the same y.",
+   "So the vertices are (6, 7) and (2, 3)."
+  ],
+  "why": "Points on a vertical side have the same x. Points on a horizontal side have the same y.",
+  "say": [
+   "Vertical side: the same x.",
+   "Horizontal side: the same y.",
+   "x first, then y."
+  ],
+  "answer": "The other 2 vertices are (6, 7) and (2, 3).",
+  "pic": {
+   "fp": "514ddr",
+   "make": [
+    ["Put counters on (2, 7) and (6, 3). They are opposite vertices of the square.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[2, 7, "(2, 7)"], [6, 3, "(6, 3)"]]}],
+    ["Slide a finger across from (2, 7) and up from (6, 3). Where do they meet?", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[2, 7, "(2, 7)"], [6, 3, "(6, 3)"], [6, 7, "?"]], "arrows": [[2, 7, 5.5, 7], [6, 3, 6, 6.5]]}],
+    ["Put a counter there. Go down to read x. Go left to read y.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[2, 7, "(2, 7)"], [6, 3, "(6, 3)"], [6, 7, "", "b"]], "arrows": [[6, 7, 6, 0], [6, 7, 0, 7]]}],
+    ["Now slide down from (2, 7) and across from (6, 3). Read x and y again.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[2, 7, "(2, 7)"], [6, 3, "(6, 3)"], [6, 7, "", "b"], [2, 3, "?"]], "arrows": [[2, 7, 2, 3.5], [6, 3, 2.5, 3]]}]
+   ],
+   "see": [
+    ["Look at the square. 2 vertices have no coordinates. Find them.", {"k": "own", "marks": [["ring", 258.0, 63.0, 26, 26], ["ring", 114.0, 207.0, 26, 26]]}],
+    ["Top right: it is level with (2, 7). Trace the top side. What stays the same: x or y?", {"k": "own", "marks": [["line", 127, 76, 271, 76, "r"]]}],
+    ["y stays the same on a horizontal side. y = 7.", {"k": "own", "marks": [["line", 127, 76, 271, 76, "r"], ["t", 199, 102, "y = 7", "r", 21]]}],
+    ["It is above (6, 3). Trace the right side. What stays the same now?", {"k": "own", "marks": [["line", 127, 76, 271, 76, "r"], ["t", 199, 102, "y = 7", "r", 21], ["line", 271, 220, 271, 76, "g"], ["t", 300, 150, "?", "r", 25]]}],
+    ["Bottom left: it is below (2, 7) and level with (6, 3). Trace the 2 sides.", {"k": "own", "marks": [["line", 127, 76, 127, 220, "g"], ["line", 271, 220, 127, 220, "r"]]}],
+    ["So write the 2 vertices. Write x first, then y.", {"k": "own", "marks": [["line", 127, 76, 271, 76, "r"], ["line", 271, 220, 271, 76, "g"], ["line", 127, 76, 127, 220, "g"], ["line", 271, 220, 127, 220, "r"]]}]
+   ]
+  },
+  "box": ["6", "7", "2", "3"]
+ },
+ "ido-2": {
+  "goal": "We find: the length and the width of the rectangle.",
+  "steps": [
+   "Length goes across: x changes from 3 to 10.",
+   "Width goes up: y changes from 5 to 8.",
+   "So length = 10 − 3 = 7 and width = 8 − 5 = 3."
+  ],
+  "why": "Subtract the x numbers for a horizontal side. Subtract the y numbers for a vertical side.",
+  "say": [
+   "Length: x changes.",
+   "Width: y changes.",
+   "I subtract."
+  ],
+  "answer": "The length is 7 and the width is 3.",
+  "pic": {
+   "fp": "1p409js",
+   "make": [
+    ["Put counters on the 4 vertices of the rectangle.", {"k": "grid", "x": [0, 11], "y": [0, 9], "pts": [[3, 8, "(3, 8)"], [10, 8, "(10, 8)"], [3, 5, "(3, 5)"], [10, 5, "(10, 5)"]], "polys": [{"p": [[3, 5], [10, 5], [10, 8], [3, 8]], "c": "g"}]}],
+    ["Length: walk along the bottom from 3 to 10. Count each square you pass.", {"k": "grid", "x": [0, 11], "y": [0, 9], "pts": [[3, 8, "(3, 8)"], [10, 8, "(10, 8)"], [3, 5], [10, 5, "(10, 5)"]], "arrows": [[3, 5, 4, 5, "1"], [4, 5, 5, 5, "2"]], "polys": [{"p": [[3, 5], [10, 5], [10, 8], [3, 8]], "c": "g"}]}],
+    ["Width: walk up the side from 5 to 8. Count each square you pass.", {"k": "grid", "x": [0, 11], "y": [0, 9], "pts": [[3, 8, "(3, 8)"], [10, 8, "(10, 8)"], [3, 5, "(3, 5)"], [10, 5]], "arrows": [[10, 5, 10, 6, "1"]], "polys": [{"p": [[3, 5], [10, 5], [10, 8], [3, 8]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Find the length and the width.", {"k": "own"}],
+    ["Length: trace from (3, 5) to (10, 5). Which number changes: x or y?", {"k": "own", "marks": [["line", 171.1, 156.9, 327.7, 156.9, "r"]], "crop": [-8, -2, 448, 304]}],
+    ["x changes, from 3 to 10. How long is the jump? Subtract.", [{"k": "own", "marks": [["line", 171.1, 156.9, 327.7, 156.9, "r"]], "crop": [60, 40, 370, 160], "h": 165}, {"k": "open", "stops": ["3", "10"], "jumps": [[0, 1, "?"]]}]],
+    ["Width: trace from (10, 5) to (10, 8). Which number changes: x or y?", {"k": "own", "marks": [["line", 327.7, 156.9, 327.7, 91.5, "g"]], "crop": [-8, -2, 448, 304]}],
+    ["y changes, from 5 to 8. How long is the jump? Subtract.", [{"k": "own", "marks": [["line", 327.7, 156.9, 327.7, 91.5, "g"]], "crop": [60, 40, 370, 160], "h": 165}, {"k": "open", "stops": ["5", "8"], "jumps": [[0, 1, "?"]]}]],
+    ["So write the length and the width.", [{"k": "own", "marks": [["line", 171.1, 156.9, 327.7, 156.9, "r"], ["line", 327.7, 156.9, 327.7, 91.5, "g"]], "crop": [60, 40, 370, 160], "h": 165}, {"k": "eq", "rows": ["length = 10 − 3 = ?", "width = 8 − 5 = ?"], "size": 30}]]
+   ]
+  },
+  "fill": ["7", "3"]
+ },
+ "wedo-1": {
+  "goal": "We find: the card that could be B.",
+  "steps": [
+   "B is below (2, 8). x stays the same on a vertical side.",
+   "B must have x = 2.",
+   "The x numbers on 3 cards are 8, 0 and 1. They do not fit.",
+   "So write the card with x = 2. B is (2, 1)."
+  ],
+  "why": "All points on a vertical line have the same x.",
+  "say": [
+   "B is below (2, 8).",
+   "The x stays the same.",
+   "I look at the first number."
+  ],
+  "answer": "B could be (2, 1).",
+  "pic": {
+   "fp": "1yjmy2k",
+   "make": [
+    ["Put a counter on (2, 8).", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"]]}],
+    ["B is below (2, 8). Lay a paper arrow straight down from (2, 8). What stays the same: x or y?", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"]], "arrows": [[2, 8, 2, 0]]}],
+    ["Test the card (8, 6). Go 8 across and 6 up. Is it on the arrow?", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"], [8, 6, "(8, 6)", "g"]], "arrows": [[2, 8, 2, 0]]}],
+    ["Test each card that is left. Which point is on the arrow?", [{"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"], [8, 6, "(8, 6)", "g"]], "arrows": [[2, 8, 2, 0]]}, {"k": "cards", "items": ["(8, 6)", "(0, 9)", "(1, 7)", "(2, 1)"], "dim": [0]}]]
+   ],
+   "see": [
+    ["Look at the rectangle. Find B. Then look at the 4 cards.", {"k": "own", "marks": [["ring", 276.2, 164.0, 26, 26]]}],
+    ["B is below (2, 8). Trace that side. What stays the same: x or y?", {"k": "own", "marks": [["line", 289.2, 95.4, 289.2, 177, "r"]], "crop": [0, -2, 680, 342]}],
+    ["x stays the same on a vertical side. x = 2 for B.", {"k": "own", "marks": [["line", 289.2, 95.4, 289.2, 177, "r"], ["t", 237.2, 136.2, "x = 2", "r", 25]], "crop": [0, -2, 680, 342]}],
+    ["Look at the card (8, 6). The first number is x. Is it 2?", [{"k": "own", "marks": [["line", 289.2, 95.4, 289.2, 177, "r"], ["t", 237.2, 136.2, "x = 2", "r", 25]], "crop": [90, -2, 480, 262], "h": 190}, {"k": "cards", "items": ["(8, 6)", "(0, 9)", "(1, 7)", "(2, 1)"], "now": [0]}]],
+    ["So test the first number on each card. Write the card that fits.", [{"k": "own", "marks": [["line", 289.2, 95.4, 289.2, 177, "r"], ["t", 237.2, 136.2, "x = 2", "r", 25]], "crop": [90, -2, 480, 262], "h": 190}, {"k": "cards", "items": ["(8, 6)", "(0, 9)", "(1, 7)", "(2, 1)"], "dim": [0]}]]
+   ]
+  },
+  "box": ["2", "1"]
+ },
+ "youdo-7": {
+  "goal": "We find: the card that could be C.",
+  "steps": [
+   "C is level with (2, 8). y stays the same on a horizontal side.",
+   "C must have y = 8.",
+   "The y numbers on 3 cards are 2, 7 and 10. They do not fit.",
+   "So write the card with y = 8. C is (8, 8)."
+  ],
+  "why": "All points on a horizontal line have the same y.",
+  "say": [
+   "C is level with (2, 8).",
+   "The y stays the same.",
+   "I look at the second number."
+  ],
+  "answer": "C is (8, 8). C is level with (2, 8), so its y-coordinate is 8.",
+  "pic": {
+   "fp": "31g80v",
+   "make": [
+    ["Put a counter on (2, 8).", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"]]}],
+    ["C is level with (2, 8). Lay a paper arrow straight across from (2, 8). What stays the same: x or y?", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"]], "arrows": [[2, 8, 10.6, 8]]}],
+    ["Test the card (7, 2). Go 7 across and 2 up. Is it on the arrow?", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"], [7, 2, "(7, 2)", "g"]], "arrows": [[2, 8, 10.6, 8]]}],
+    ["Test each card that is left. Which point is on the arrow?", [{"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"], [7, 2, "(7, 2)", "g"]], "arrows": [[2, 8, 10.6, 8]]}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "dim": [0]}]]
+   ],
+   "see": [
+    ["Look at the rectangle. Find C. Then look at the 4 cards.", {"k": "own", "marks": [["ring", 394.5, 82.4, 26, 26]]}],
+    ["C is level with (2, 8). Trace that side. What stays the same: x or y?", {"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"]], "crop": [0, -2, 680, 342]}],
+    ["y stays the same on a horizontal side. y = 8 for C.", {"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [0, -2, 680, 342]}],
+    ["Look at the card (7, 2). The second number is y. Is it 8?", [{"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [90, -2, 480, 262], "h": 190}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "now": [0]}]],
+    ["So test the second number on each card. Write the card that fits.", [{"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [90, -2, 480, 262], "h": 190}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "dim": [0]}]]
+   ]
+  },
+  "box": ["8", "8"]
+ },
+ "wedo-2": {
+  "goal": "We find: the coordinates of M.",
+  "steps": [
+   "M is below (2, 4). x stays the same.",
+   "M is level with (6, 1). y stays the same.",
+   "So x = 2 and y = 1. M is (2, 1)."
+  ],
+  "why": "Points on a vertical side have the same x. Points on a horizontal side have the same y.",
+  "say": [
+   "Vertical side: the same x.",
+   "Horizontal side: the same y.",
+   "x first, then y."
+  ],
+  "answer": "M is (2, 1).",
+  "pic": {
+   "fp": "1b4lm5",
+   "make": [
+    ["Put counters on (2, 4) and (6, 1).", {"k": "grid", "x": [0, 7], "y": [0, 5], "pts": [[2, 4, "(2, 4)"], [6, 1, "(6, 1)"]]}],
+    ["Slide a finger down from (2, 4) and across from (6, 1). Where do they meet?", {"k": "grid", "x": [0, 7], "y": [0, 5], "pts": [[2, 4, "(2, 4)"], [6, 1, "(6, 1)"], [2, 1, "?"]], "arrows": [[2, 4, 2, 1.4], [6, 1, 2.4, 1]]}],
+    ["Put a counter there: this is M. Go down to read x. Go left to read y.", {"k": "grid", "x": [0, 7], "y": [0, 5], "pts": [[2, 4, "(2, 4)"], [6, 1, "(6, 1)"], [2, 1, "M", "b"]], "arrows": [[2, 1, 2, 0], [2, 1, 0, 1]]}]
+   ],
+   "see": [
+    ["Look at the triangle. M is at the square corner.", {"k": "own", "marks": [["ring", 162.1, 213.0, 26, 26]]}],
+    ["M is below (2, 4). Trace the vertical side. What stays the same: x or y?", {"k": "own", "marks": [["line", 175.1, 106, 175.1, 226, "r"]], "crop": [-8, -2, 448, 304]}],
+    ["x stays the same on a vertical side. x = 2.", {"k": "own", "marks": [["line", 175.1, 106, 175.1, 226, "r"], ["t", 130, 166, "x = 2", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["M is level with (6, 1). Trace the bottom side. What stays the same now?", {"k": "own", "marks": [["line", 175.1, 106, 175.1, 226, "r"], ["t", 130, 166, "x = 2", "r", 25], ["line", 175.1, 226, 317.2, 226, "g"], ["t", 246, 246, "?", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["So write M. Write x first, then y.", {"k": "own", "marks": [["line", 175.1, 106, 175.1, 226, "r"], ["line", 175.1, 226, 317.2, 226, "g"]]}]
+   ]
+  },
+  "box": ["2", "1"]
+ },
+ "wedo-3": {
+  "goal": "We decide: who is right, Sara or Omar?",
+  "steps": [
+   "Find points where x + y = 6: (0, 6), (1, 5), (2, 4) and (6, 0).",
+   "When x goes up by 1, y goes down by 1.",
+   "The points are not level. The line is not horizontal.",
+   "So the points make a diagonal line. Omar is right."
+  ],
+  "why": "The total stays 6. When x is 1 more, y is 1 less, and the line slopes.",
+  "say": [
+   "1 and 5 make 6.",
+   "2 and 4 make 6.",
+   "The points go down."
+  ],
+  "answer": "Omar is right. The line is diagonal.",
+  "pic": {
+   "fp": "1q2wqr6",
+   "make": [
+    ["Take 6 counters. x + y = 6. Put 1 in the x pile and the rest in the y pile. Count the y pile.", {"k": "gk", "p": [["row", ["cu", [[1, "r"]], {"per": 11, "lab": "x = 1"}], ["cu", [[5, "b"]], {"per": 11, "lab": "y = ?"}], {"gap": 50}]]}],
+    ["x = 1 and y = 5. Mark the point (1, 5).", [{"k": "gk", "p": [["row", ["cu", [[1, "r"]], {"per": 11, "lab": "x = 1"}], ["cu", [[5, "b"]], {"per": 11, "lab": "y = 5"}], {"gap": 50}]]}, {"k": "grid", "x": [0, 7], "y": [0, 7], "pts": [[1, 5, "(1, 5)"]]}]],
+    ["Move 1 counter to the x pile. Now x = 2. Count the y pile. What is y?", {"k": "gk", "p": [["row", ["cu", [[2, "r"]], {"per": 11, "lab": "x = 2"}], ["cu", [[4, "b"]], {"per": 11, "lab": "y = ?"}], {"gap": 50}]]}],
+    ["x = 2 and y = 4. Mark the point (2, 4).", [{"k": "gk", "p": [["row", ["cu", [[2, "r"]], {"per": 11, "lab": "x = 2"}], ["cu", [[4, "b"]], {"per": 11, "lab": "y = 4"}], {"gap": 50}]]}, {"k": "grid", "x": [0, 7], "y": [0, 7], "pts": [[1, 5], [2, 4, "(2, 4)"]]}]],
+    ["Make one more pair: x = 3. Mark this point too. Look at the points. Are they level?", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "lab": "x = 3"}], ["cu", [[3, "b"]], {"per": 11, "lab": "y = ?"}], {"gap": 50}]]}, {"k": "grid", "x": [0, 7], "y": [0, 7], "pts": [[1, 5], [2, 4]]}]]
+   ],
+   "see": [
+    ["Look at the 2 points. (0, 6): 0 + 6 = 6. (6, 0): 6 + 0 = 6.", {"k": "own"}],
+    ["Find another point. x is 1. 1 + ? = 6", [{"k": "own", "crop": [-4, -22, 380, 384], "h": 230}, {"k": "eq", "rows": ["1 + ? = 6"]}]],
+    ["1 + 5 = 6. Plot the point (1, 5).", [{"k": "own", "marks": [["dot", 101.6, 96.4, "r"]], "crop": [-4, -22, 380, 384], "h": 230}, {"k": "eq", "rows": ["1 + 5 = 6"]}]],
+    ["Now x is 2. 2 + ? = 6", [{"k": "own", "marks": [["dot", 101.6, 96.4, "r"]], "crop": [-4, -22, 380, 384], "h": 230}, {"k": "eq", "rows": ["2 + ? = 6"]}]],
+    ["2 + 4 = 6. Plot the point (2, 4).", [{"k": "own", "marks": [["dot", 101.6, 96.4, "r"], ["dot", 141.6, 136.4, "r"]], "crop": [-4, -22, 380, 384], "h": 230}, {"k": "eq", "rows": ["2 + 4 = 6"]}]],
+    ["Look at the points from left to right. Do they stay level, or do they go down?", {"k": "own", "marks": [["dot", 101.6, 96.4, "r"], ["dot", 141.6, 136.4, "r"]], "crop": [-4, -22, 380, 384]}],
+    ["So think: a horizontal line is level. Who is right? Write the name.", {"k": "own", "marks": [["dot", 101.6, 96.4, "r"], ["dot", 141.6, 136.4, "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 61.6, 56.39999999999998, "r"], ["dot", 101.6, 96.39999999999998, "r"], ["dot", 141.6, 136.39999999999998, "r"], ["dot", 301.6, 296.4, "r"]]},
+    [{"k": "own", "marks": [["dot", 61.6, 56.39999999999998, "r"], ["dot", 101.6, 96.39999999999998, "r"], ["dot", 141.6, 136.39999999999998, "r"], ["dot", 301.6, 296.4, "r"], ["arrow", 61.6, 56.39999999999998, 101.6, 56.39999999999998, "o"], ["arrow", 101.6, 56.39999999999998, 101.6, 88.39999999999998, "o"]], "crop": [-4, -22, 380, 384], "h": 230}, {"k": "tab", "head": ["x", "0", "1", "2"], "rows": [["y", "6", "5", "4"]], "first": true, "top": [[1, 2, "+ 1"], [2, 3, "+ 1"]]}],
+    {"k": "own", "marks": [["dot", 61.6, 56.39999999999998, "r"], ["dot", 101.6, 96.39999999999998, "r"], ["dot", 141.6, 136.39999999999998, "r"], ["dot", 301.6, 296.4, "r"]]},
+    {"k": "own", "marks": [["line", 61.6, 56.39999999999998, 301.6, 296.4, "b"], ["dot", 61.6, 56.39999999999998, "b"], ["dot", 101.6, 96.39999999999998, "b"], ["dot", 141.6, 136.39999999999998, "b"], ["dot", 181.6, 176.39999999999998, "b"], ["dot", 221.6, 216.39999999999998, "b"], ["dot", 261.6, 256.4, "b"], ["dot", 301.6, 296.4, "b"], ["t", 492, 318, "Omar", "b", 29]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the other 3 vertices of the rectangle.",
+  "steps": [
+   "The 2 vertical sides are at x = 2 and x = 9.",
+   "The 2 horizontal sides are at y = 2 and y = 4.",
+   "So the other vertices are (2, 4), (2, 2) and (9, 2)."
+  ],
+  "why": "Points on a vertical side have the same x. Points on a horizontal side have the same y.",
+  "say": [
+   "Vertical side: the same x.",
+   "Horizontal side: the same y.",
+   "x first, then y."
+  ],
+  "answer": "The other 3 vertices are (2, 4), (2, 2) and (9, 2).",
+  "pic": {
+   "fp": "156lxn3",
+   "make": [
+    ["Put a counter on each vertex of the rectangle. One vertex is (9, 4).", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[9, 4, "(9, 4)"], [2, 4], [2, 2], [9, 2]], "polys": [{"p": [[2, 2], [9, 2], [9, 4], [2, 4]], "c": "g"}]}],
+    ["Read the top left vertex. Start at 0. Go across, then up.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[9, 4, "(9, 4)"], [2, 4, "", "b"], [2, 2], [9, 2]], "arrows": [[0, 0, 2, 0], [2, 0, 2, 4]], "polys": [{"p": [[2, 2], [9, 2], [9, 4], [2, 4]], "c": "g"}]}],
+    ["Read the 2 bottom vertices the same way.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[9, 4, "(9, 4)"], [2, 4], [2, 2, "", "b"], [9, 2, "", "b"]], "arrows": [[0, 0, 9, 0], [9, 0, 9, 2]], "polys": [{"p": [[2, 2], [9, 2], [9, 4], [2, 4]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. 3 vertices have no coordinates. Find them.", {"k": "own", "marks": [["ring", 93.2, 200.6, 26, 26], ["ring", 303.2, 260.6, 26, 26], ["ring", 93.2, 260.6, 26, 26]]}],
+    ["Top left: it is level with (9, 4). Trace the top side. What stays the same: x or y?", {"k": "own", "marks": [["line", 106.2, 213.6, 316.2, 213.6, "r"]]}],
+    ["y stays the same on a horizontal side. y = 4.", {"k": "own", "marks": [["line", 106.2, 213.6, 316.2, 213.6, "r"], ["t", 210, 188, "y = 4", "r", 25]]}],
+    ["Go down from the top left vertex to the x-axis. Read x there.", {"k": "own", "marks": [["line", 106.2, 213.6, 316.2, 213.6, "r"], ["t", 210, 188, "y = 4", "r", 25], ["arrow", 106.2, 213.6, 106.2, 333.6, "r"]]}],
+    ["Bottom left: it is below the top left vertex. x is the same. Go left to read y.", {"k": "own", "marks": [["line", 106.2, 213.6, 106.2, 273.6, "g"], ["arrow", 106.2, 273.6, 46.2, 273.6, "r"]]}],
+    ["Bottom right: it is below (9, 4) and level with the bottom left vertex. Trace the 2 sides.", {"k": "own", "marks": [["line", 316.2, 213.6, 316.2, 273.6, "g"], ["line", 106.2, 273.6, 316.2, 273.6, "r"]]}],
+    ["So write the 3 vertices. Write x first, then y.", {"k": "own", "marks": [["ring", 93.2, 200.6, 26, 26], ["ring", 303.2, 260.6, 26, 26], ["ring", 93.2, 260.6, 26, 26]]}]
+   ]
+  },
+  "box": ["2", "4", "2", "2", "9", "2", null, null, null]
+ },
+ "youdo-3": {
+  "goal": "We find: the coordinates of A, B and C.",
+  "steps": [
+   "A is above (2, 2): the same x. It is level with (7, 14): the same y.",
+   "B is level with (2, 2): the same y. It is below (12, 5): the same x.",
+   "C is below (7, 14): the same x. It is level with (12, 5): the same y.",
+   "So A is (2, 14), B is (12, 2) and C is (7, 5)."
+  ],
+  "why": "Points on a vertical side have the same x. Points on a horizontal side have the same y.",
+  "say": [
+   "Vertical side: the same x.",
+   "Horizontal side: the same y.",
+   "x first, then y."
+  ],
+  "answer": "A is (2, 14), B is (12, 2) and C is (7, 5).",
+  "pic": {
+   "fp": "1f86bnq",
+   "make": [
+    ["Put counters on (2, 2), (7, 14) and (12, 5).", {"k": "grid", "x": [0, 14], "y": [0, 15], "pts": [[2, 2, "(2, 2)"], [7, 14, "(7, 14)"], [12, 5, "(12, 5)"]]}],
+    ["A: slide a finger up from (2, 2) and across from (7, 14). Where do they meet?", {"k": "grid", "x": [0, 14], "y": [0, 15], "pts": [[2, 2, "(2, 2)"], [7, 14, "(7, 14)"], [12, 5, "(12, 5)"], [2, 14, "?"]], "arrows": [[2, 2, 2, 13], [7, 14, 3, 14]]}],
+    ["B: slide a finger across from (2, 2) and down from (12, 5).", {"k": "grid", "x": [0, 14], "y": [0, 15], "pts": [[2, 2, "(2, 2)"], [7, 14, "(7, 14)"], [12, 5, "(12, 5)"], [12, 2, "?"]], "arrows": [[2, 2, 11, 2], [12, 5, 12, 3]]}],
+    ["C: slide a finger down from (7, 14) and across from (12, 5). Read each x and y.", {"k": "grid", "x": [0, 14], "y": [0, 15], "pts": [[2, 2, "(2, 2)"], [7, 14, "(7, 14)"], [12, 5, "(12, 5)"], [7, 5, "?"]], "arrows": [[7, 14, 7, 6], [12, 5, 8, 5]]}]
+   ],
+   "see": [
+    ["Look at the shape. Find A, B and C.", {"k": "own", "marks": [["ring", 128.8, 78.7, 26, 26], ["ring", 317.5, 253.8, 26, 26], ["ring", 223.1, 210.0, 26, 26]]}],
+    ["A is above (2, 2). Trace that side. What stays the same: x or y?", {"k": "own", "marks": [["line", 141.8, 266.8, 141.8, 91.7, "r"]], "crop": [-8, -2, 448, 334]}],
+    ["x stays the same on a vertical side. x = 2 for A.", {"k": "own", "marks": [["line", 141.8, 266.8, 141.8, 91.7, "r"], ["t", 96, 180, "x = 2", "r", 25]], "crop": [-8, -2, 448, 334]}],
+    ["A is level with (7, 14). Trace that side. What stays the same now?", {"k": "own", "marks": [["line", 141.8, 266.8, 141.8, 91.7, "r"], ["t", 96, 180, "x = 2", "r", 25], ["line", 236.1, 91.7, 141.8, 91.7, "g"], ["t", 189, 66, "?", "r", 25]], "crop": [-8, -2, 448, 334]}],
+    ["B is level with (2, 2) and below (12, 5). Trace the 2 sides.", {"k": "own", "marks": [["line", 141.8, 266.8, 330.5, 266.8, "r"], ["line", 330.5, 223, 330.5, 266.8, "g"]], "crop": [-8, -2, 448, 334]}],
+    ["C is below (7, 14) and level with (12, 5). Trace the 2 sides.", {"k": "own", "marks": [["line", 236.1, 91.7, 236.1, 223, "g"], ["line", 330.5, 223, 236.1, 223, "r"]], "crop": [-8, -2, 448, 334]}],
+    ["So write A, B and C. Write x first, then y.", {"k": "own", "marks": [["ring", 128.8, 78.7, 26, 26], ["ring", 317.5, 253.8, 26, 26], ["ring", 223.1, 210.0, 26, 26]]}]
+   ]
+  },
+  "box": ["2", "14", "12", "2", "7", "5"]
+ },
+ "youdo-4": {
+  "goal": "We find: the coordinates of M.",
+  "steps": [
+   "The vertical side goes from 4 to 16. 16 − 4 = 12.",
+   "The 2 sides are equal. The bottom side is 12 long too.",
+   "M is level with (18, 4). y stays the same.",
+   "So 18 − 12 = 6. M is (6, 4)."
+  ],
+  "why": "Equal sides have the same length. M is 12 to the left of (18, 4).",
+  "say": [
+   "The vertical side is 12.",
+   "The bottom side is 12.",
+   "M is 12 to the left."
+  ],
+  "answer": "M is (6, 4).",
+  "pic": {
+   "fp": "1gqlfqh",
+   "make": [
+    ["Put counters on (18, 4) and (18, 16).", {"k": "grid", "x": [0, 20], "y": [0, 17], "pts": [[18, 16, "(18, 16)"], [18, 4, "(18, 4)"]]}],
+    ["Cut a paper arrow as long as the vertical side. It goes from 4 up to 16. How long is it?", {"k": "grid", "x": [0, 20], "y": [0, 17], "pts": [[18, 16, "(18, 16)"], [18, 4, "(18, 4)"]], "arrows": [[18, 4, 18, 16, "?"]]}],
+    ["It is 12 squares long. The bottom side is just as long. Turn the arrow and start at (18, 4).", {"k": "grid", "x": [0, 20], "y": [0, 17], "pts": [[18, 16, "(18, 16)"], [18, 4, "(18, 4)"]], "arrows": [[18, 4, 18, 16, "12"], [18, 4, 14, 4]]}],
+    ["Lay the arrow to the left of (18, 4). M is where it ends. Read x and y there.", {"k": "grid", "x": [0, 20], "y": [0, 17], "pts": [[18, 16, "(18, 16)"], [18, 4, "(18, 4)"], [6, 4, "?"]], "arrows": [[18, 4, 18, 16, "12"], [18, 4, 6.6, 4, "12"]]}]
+   ],
+   "see": [
+    ["Look at the triangle. The vertical side and the bottom side are equal.", {"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["line", 181.1, 220.3, 335.3, 220.3, "g"]]}],
+    ["Find the vertical side. y goes from 4 to 16. 16 − 4 = ?", {"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["t", 372, 152, "?", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["16 − 4 = 12. The vertical side is 12 long.", {"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["t", 372, 152, "12", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["The 2 sides are equal. How long is the bottom side?", {"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["t", 372, 152, "12", "r", 25], ["line", 181.1, 220.3, 335.3, 220.3, "g"], ["t", 258, 242, "?", "r", 25]], "crop": [-8, -2, 448, 304]}],
+    ["The bottom side is 12 long too. M is 12 to the left of 18.", [{"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["line", 181.1, 220.3, 335.3, 220.3, "g"], ["t", 372, 152, "12", "r", 25], ["t", 258, 244, "12", "r", 25]], "crop": [90, 40, 350, 240], "h": 200}, {"k": "open", "stops": ["?", "18"], "jumps": [[1, 0, "12"]]}]],
+    ["So subtract 12 from 18 to find x. M is level with (18, 4): y stays the same. Write M.", [{"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["line", 181.1, 220.3, 335.3, 220.3, "g"], ["t", 372, 152, "12", "r", 25], ["t", 258, 244, "12", "r", 25]], "h": 200}, {"k": "eq", "rows": ["18 − 12 = ?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["t", 372, 152, "12", "r", 25]], "crop": [-8, -2, 448, 304]},
+    {"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["t", 372, 152, "12", "r", 25], ["line", 181.1, 220.3, 335.3, 220.3, "g"], ["t", 258, 242, "12", "r", 25]], "crop": [-8, -2, 448, 304]},
+    [{"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["line", 181.1, 220.3, 335.3, 220.3, "g"], ["t", 372, 152, "12", "r", 25], ["t", 258, 244, "12", "r", 25]], "h": 200}, {"k": "eq", "rows": ["18 − 12 = ?"]}],
+    [{"k": "own", "marks": [["line", 335.3, 220.3, 335.3, 83.1, "r"], ["line", 181.1, 220.3, 335.3, 220.3, "g"], ["t", 372, 152, "12", "r", 25], ["t", 258, 244, "12", "r", 25], ["t", 596, 150, "6", "b", 46], ["t", 744, 150, "4", "b", 46]], "h": 200}, {"k": "gk", "p": [["eq", "18 − 12 = {b:6}", 34]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the other 3 vertices of a rectangle with a perimeter of 20.",
+  "steps": [
+   "Length + width is half of the perimeter. 20 ÷ 2 = 10.",
+   "Choose 2 numbers that make 10, for example 6 and 4.",
+   "From (1, 1) go 6 across for the length. Go 4 up for the width.",
+   "So 1 + 6 = 7 and 1 + 4 = 5. The vertices are (7, 1), (7, 5) and (1, 5)."
+  ],
+  "why": "The perimeter is 2 lengths and 2 widths, so 1 length and 1 width make half.",
+  "say": [
+   "Length and width make 10.",
+   "I choose 6 and 4.",
+   "I add to 1 and 1."
+  ],
+  "answer": "For example, a 6 by 4 rectangle: (7, 1), (7, 5) and (1, 5).",
+  "note": "Many answers are right. Any length and width that make 10 work, for example 7 by 3: (8, 1), (8, 4), (1, 4).",
+  "pic": {
+   "fp": "11ha8ld",
+   "make": [
+    ["Take 20 cm of string. This is the perimeter. Fold it in half. How long is each half?", {"k": "bar", "rows": [{"top": "20 cm", "n": [2, 10, "?", "o"]}]}],
+    ["Each half is 10 cm. One half goes along 1 length and 1 width.", {"k": "bar", "rows": [{"top": "20 cm", "n": [2, 10, "10 cm", "o"]}]}],
+    ["Choose 2 numbers that make 10. We choose 6 and 4. Mark them on each half.", {"k": "bar", "rows": [{"top": "20 cm", "parts": [[6, "6", "o"], [4, "4", "g"], [6, "6", "o"], [4, "4", "g"]]}]}],
+    ["Put one corner on (1, 1). Go 6 across, then 4 up. Finish the rectangle. Read the corners.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[1, 1, "(1, 1)"]], "arrows": [[1, 1, 7, 1, "6"], [7, 1, 7, 5, "4"]]}]
+   ],
+   "see": [
+    ["Look at the point (1, 1). It is one vertex. Its rectangle has a perimeter of 20.", {"k": "own", "marks": [["ring", 58.2, 285.6, 36, 36]]}],
+    ["2 lengths and 2 widths make 20. Then length + width is half of 20. 20 ÷ 2 = ?", [{"k": "own", "marks": [["ring", 58.2, 285.6, 36, 36]], "h": 165}, {"k": "bar", "rows": [{"top": "20", "parts": [[6, "?", "o"], [4, "?", "g"], [6, "?", "o"], [4, "?", "g"]], "under": [[0, 1, "length + width"]]}]}]],
+    ["20 ÷ 2 = 10. Choose 2 numbers that make 10. We choose 6 and 4.", [{"k": "own", "marks": [["ring", 58.2, 285.6, 36, 36]], "h": 165}, {"k": "bar", "rows": [{"top": "20", "parts": [[6, "6", "o"], [4, "4", "g"], [6, "6", "o"], [4, "4", "g"]], "under": [[0, 1, "length + width = 10"]]}]}]],
+    ["Start at (1, 1). Go 6 to the right. What is this vertex?", {"k": "own", "marks": [["arrow", 76.2, 303.6, 240.2, 303.6, "r"], ["t", 166, 284, "6", "r", 25], ["t", 256.2, 303.6, "?", "r", 25]]}],
+    ["From there, go 4 up. What is this vertex?", {"k": "own", "marks": [["arrow", 76.2, 303.6, 240.2, 303.6, "r"], ["t", 166, 284, "6", "r", 25], ["t", 256.2, 303.6, "?", "r", 25], ["arrow", 256.2, 287.6, 256.2, 199.6, "g"], ["t", 280, 244, "4", "g", 25], ["t", 256.2, 183.6, "?", "r", 25]]}],
+    ["So find the last vertex too. It is above (1, 1). Write the 3 vertices.", {"k": "own", "marks": [["arrow", 76.2, 303.6, 240.2, 303.6, "r"], ["t", 166, 284, "6", "r", 25], ["t", 256.2, 303.6, "?", "r", 25], ["arrow", 256.2, 287.6, 256.2, 199.6, "g"], ["t", 280, 244, "4", "g", 25], ["t", 256.2, 183.6, "?", "r", 25], ["t", 76.2, 183.6, "?", "r", 25]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 58.2, 285.6, 36, 36]], "h": 165}, {"k": "bar", "rows": [{"top": "20", "parts": [[6, "?", "o"], [4, "?", "g"], [6, "?", "o"], [4, "?", "g"]], "under": [[0, 1, "length + width = 10"]]}]}],
+    [{"k": "own", "marks": [["ring", 58.2, 285.6, 36, 36]], "h": 165}, {"k": "bar", "rows": [{"top": "20", "parts": [[6, "6", "o"], [4, "4", "g"], [6, "6", "o"], [4, "4", "g"]], "under": [[0, 1, "length + width = 10"]]}]}],
+    {"k": "own", "marks": [["arrow", 76.2, 303.6, 240.2, 303.6, "r"], ["t", 166, 284, "6", "r", 25], ["t", 256.2, 303.6, "?", "r", 25], ["arrow", 256.2, 287.6, 256.2, 199.6, "g"], ["t", 280, 244, "4", "g", 25], ["t", 256.2, 183.6, "?", "r", 25]]},
+    {"k": "own", "marks": [["arrow", 76.2, 303.6, 240.2, 303.6, "r"], ["t", 166, 284, "6", "r", 25], ["arrow", 256.2, 287.6, 256.2, 199.6, "g"], ["t", 280, 244, "4", "g", 25], ["line", 256.2, 183.6, 76.2, 183.6, "o"], ["line", 76.2, 183.6, 76.2, 303.6, "o"], ["dot", 256.2, 303.6, "b"], ["dot", 256.2, 183.6, "b"], ["dot", 76.2, 183.6, "b"], ["t", 312, 283.6, "(7, 1)", "b", 24], ["t", 296, 156, "(7, 5)", "b", 24], ["t", 120, 156, "(1, 5)", "b", 24], ["t", 508.6, 81.8, "7", "b", 46], ["t", 656.6, 81.8, "1", "b", 46], ["t", 508.6, 187.8, "7", "b", 46], ["t", 656.6, 187.8, "5", "b", 46], ["t", 508.6, 293.8, "1", "b", 46], ["t", 656.6, 293.8, "5", "b", 46]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the coordinates of X and Y.",
+  "steps": [
+   "The width goes from 1 to 3. 3 − 1 = 2.",
+   "Area = length × width. 18 ÷ 2 = 9. The length is 9.",
+   "X is level with (3, 3) and Y is level with (3, 1). y stays the same.",
+   "So 3 + 9 = 12. X is (12, 3) and Y is (12, 1)."
+  ],
+  "why": "Area divided by the width gives the length. Add the length to x.",
+  "say": [
+   "The width is 2.",
+   "The length is 9.",
+   "I add 9 to 3."
+  ],
+  "answer": "X is (12, 3) and Y is (12, 1).",
+  "pic": {
+   "fp": "1evscd8",
+   "make": [
+    ["Put counters on (3, 1) and (3, 3). How high is this side?", {"k": "grid", "x": [0, 14], "y": [0, 5], "pts": [[3, 3, "(3, 3)"], [3, 1, "(3, 1)"]], "arrows": [[3, 1, 3, 3, "?"]]}],
+    ["It is 2 high. Take 18 square tiles. Make 2 equal rows. How many tiles are in each row?", {"k": "arr", "r": 1, "c": 18, "as": "sq"}],
+    ["18 ÷ 2 = 9. Each row has 9 tiles.", {"k": "arr", "r": 2, "c": 9, "as": "sq", "top": "9", "side": "2"}],
+    ["Lay the 2 rows from x = 3 to the right. Here are the first tiles. Read the 2 vertices where the rows end.", {"k": "grid", "x": [0, 14], "y": [0, 5], "pts": [[3, 3, "(3, 3)"], [3, 1, "(3, 1)"]], "polys": [{"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}, {"p": [[4, 1], [5, 1], [5, 2], [4, 2]], "c": "b"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "b"}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Its area is 18 square units. Find X and Y.", {"k": "own", "marks": [["ring", 317.5, 71.9, 26, 26], ["ring", 317.5, 139.3, 26, 26]]}],
+    ["Trace the left side. y goes from 1 to 3. 3 − 1 = ?", {"k": "own", "marks": [["line", 160.6, 84.9, 160.6, 152.3, "r"], ["t", 126, 118, "?", "r", 25]], "crop": [-8, -2, 448, 224]}],
+    ["3 − 1 = 2. The width is 2.", {"k": "own", "marks": [["line", 160.6, 84.9, 160.6, 152.3, "r"], ["t", 126, 118, "2", "r", 25]], "crop": [-8, -2, 448, 224]}],
+    ["The area is 18. 18 ÷ 2 = ?", [{"k": "own", "marks": [["line", 160.6, 84.9, 160.6, 152.3, "r"], ["t", 126, 118, "2", "r", 25]], "crop": [60, 45, 370, 155], "h": 165}, {"k": "area", "w": [9], "h": [2], "wl": ["?"], "hl": ["2"], "cells": [["18"]]}]],
+    ["18 ÷ 2 = 9. The length is 9.", [{"k": "own", "marks": [["line", 160.6, 84.9, 160.6, 152.3, "r"], ["t", 126, 118, "2", "r", 25], ["line", 160.6, 84.9, 330.5, 84.9, "g"], ["t", 246, 66, "9", "g", 25]], "crop": [60, 45, 370, 155], "h": 165}, {"k": "area", "w": [9], "h": [2], "wl": ["9"], "hl": ["2"], "cells": [["18"]]}]],
+    ["X and Y are 9 to the right of x = 3. Where does the jump end?", [{"k": "own", "marks": [["line", 160.6, 84.9, 330.5, 84.9, "g"], ["line", 160.6, 152.3, 330.5, 152.3, "g"], ["t", 246, 66, "9", "g", 25]], "crop": [60, 45, 370, 155], "h": 165}, {"k": "open", "stops": ["3", "?"], "jumps": [[0, 1, "9"]]}]],
+    ["So write X and Y. X is level with (3, 3). Y is level with (3, 1).", {"k": "own", "marks": [["line", 160.6, 84.9, 330.5, 84.9, "g"], ["line", 160.6, 152.3, 330.5, 152.3, "g"], ["t", 246, 66, "9", "g", 25]]}]
+   ]
+  },
+  "box": ["12", "3", "12", "1"]
+ },
+ "exit-1": {
+  "goal": "We find: the top right vertex of the square.",
+  "steps": [
+   "Start at (2, 2). Each side is 4.",
+   "Go 4 to the right. x is 2 + 4.",
+   "Go 4 up. y is 2 + 4.",
+   "So 2 + 4 = 6. The top right vertex is (6, 6)."
+  ],
+  "why": "Go right: add to x. Go up: add to y.",
+  "say": [
+   "Go right: add 4 to x.",
+   "Go up: add 4 to y."
+  ],
+  "answer": "The top right vertex is (6, 6).",
+  "pic": {
+   "fp": "13ktsuj",
+   "make": [
+    ["Put a counter on (2, 2). This is the bottom left vertex.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[2, 2, "(2, 2)"]]}],
+    ["Each side is 4. Lay a paper arrow 4 squares long to the right.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[2, 2, "(2, 2)"]], "arrows": [[2, 2, 6, 2, "4"]]}],
+    ["Lay another arrow 4 squares up. Move the counter to the top. Where is it?", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[2, 2, "(2, 2)"], [6, 6, "?"]], "arrows": [[2, 2, 6, 2, "4"], [6, 2, 6, 5.5, "4"]]}]
+   ],
+   "see": [
+    ["Look at the point (2, 2). It is the bottom left vertex of the square.", {"k": "own", "marks": [["ring", 102.8, 224.4, 36, 36]]}],
+    ["Each side is 4. Go 4 to the right. Which number changes: x or y?", {"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25]]}],
+    ["x changes. x is 2 + 4. Now go 4 up. Which number changes?", {"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25], ["arrow", 256.8, 242.4, 256.8, 123.4, "g"], ["t", 282, 174, "4", "g", 25], ["t", 256.8, 106.4, "?", "r", 25]]}],
+    ["y changes. y is 2 + 4.", [{"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25], ["arrow", 256.8, 242.4, 256.8, 123.4, "g"], ["t", 282, 174, "4", "g", 25], ["t", 256.8, 106.4, "?", "r", 25]], "h": 230}, {"k": "eq", "rows": [["x = 2 + 4", "go right"], ["y = 2 + 4", "go up"]], "size": 30}]],
+    ["So add. Write x first, then y.", [{"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25], ["arrow", 256.8, 242.4, 256.8, 123.4, "g"], ["t", 282, 174, "4", "g", 25], ["t", 256.8, 106.4, "?", "r", 25]], "h": 230}, {"k": "eq", "rows": ["x = 2 + 4 = ?", "y = 2 + 4 = ?"], "size": 30}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25]]},
+    {"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25], ["arrow", 256.8, 242.4, 256.8, 123.4, "g"], ["t", 282, 174, "4", "g", 25], ["t", 256.8, 106.4, "?", "r", 25]]},
+    [{"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25], ["arrow", 256.8, 242.4, 256.8, 123.4, "g"], ["t", 282, 174, "4", "g", 25], ["t", 256.8, 106.4, "?", "r", 25]], "h": 230}, {"k": "eq", "rows": [["x = 2 + 4", "go right"], ["y = 2 + 4", "go up"]], "size": 30}],
+    [{"k": "own", "marks": [["arrow", 120.8, 242.4, 253.8, 242.4, "r"], ["t", 189, 268, "4", "r", 25], ["arrow", 256.8, 242.4, 256.8, 123.4, "g"], ["t", 282, 174, "4", "g", 25], ["dot", 256.8, 106.4, "b"], ["t", 322, 76, "(6, 6)", "b", 28], ["t", 491.4, 179.2, "6", "b", 46], ["t", 639.4, 179.2, "6", "b", 46]], "h": 230}, {"k": "gk", "p": [["eq", "x = 2 + 4 = {b:6}", 30], ["eq", "y = 2 + 4 = {b:6}", 30]]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the 4th vertex of the rectangle.",
+  "steps": [
+   "(1, 2) and (6, 2) are the bottom side. They have the same y.",
+   "(6, 5) is above (6, 2). They have the same x.",
+   "The 4th vertex is above (1, 2): the same x. It is as high as (6, 5): the same y.",
+   "So x is 1 and y is 5. The 4th vertex is (1, 5)."
+  ],
+  "why": "Sides of this rectangle go straight across and straight up, so x or y stays the same.",
+  "say": [
+   "Same side across: same y.",
+   "Same side up: same x.",
+   "The 4th vertex is (1, 5)."
+  ],
+  "answer": "(1, 5)",
+  "keep": [{"k": "own", "crop": [-4, -7.3, 372, 365], "marks": [["dot", 86.8, 242.39999999999998, "r"], ["dot", 256.8, 242.39999999999998, "r"], ["line", 86.8, 242.39999999999998, 256.8, 242.39999999999998, "r"]]}, {"k": "own", "crop": [-4, -7.3, 372, 365], "marks": [["dot", 256.8, 242.39999999999998, "r"], ["dot", 256.8, 140.39999999999998, "r"], ["line", 256.8, 242.39999999999998, 256.8, 140.39999999999998, "r"]]}, {"k": "own", "crop": [-4, -7.3, 372, 365], "marks": [["line", 86.8, 242.39999999999998, 86.8, 140.39999999999998, "g"], ["line", 256.8, 140.39999999999998, 86.8, 140.39999999999998, "g"], ["dot", 86.8, 242.39999999999998, "r"], ["dot", 256.8, 140.39999999999998, "r"], ["t", 104.8, 120.39999999999998, "?", "g", 32]]}, {"k": "own", "crop": [-4, -7.3, 372, 365], "marks": [["dot", 86.8, 140.39999999999998, "b"], ["t", 98.8, 122.39999999999998, "(1, 5)", "b", 27]]}]
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "pre-0": {
+  "goal": "We find: 6 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 6 tens in 10s. Touch each one.",
+   "So 6 tens is 60."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50, 60: 6 tens is 60.",
+  "say": [
+   "Count in 10s.",
+   "Count 6 tens.",
+   "6 tens is 60."
+  ],
+  "answer": "6 tens is 60."
+ },
+ "warm-2": {
+  "goal": "We find: 10 tens = ?",
+  "steps": [
+   "Count in 10s, 1 ten at a time.",
+   "Stop at the 10th ten.",
+   "So 10 tens = 100."
+  ],
+  "why": "10 tens fill the next column: 10 tens is 1 hundred.",
+  "say": [
+   "Count in 10s.",
+   "10 tens = 100."
+  ],
+  "answer": "10 tens = 100."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: 30 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 30: 5, 10, 15, 20, 25, 30.",
+   "Count the jumps: 6.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "why": "6 × 5 = 30.",
+  "say": [
+   "How many 5s in 30?",
+   "5, 10, 15, 20, 25, 30.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 15 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 15: 5, 10, 15.",
+   "Count the jumps: 3.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "why": "3 × 5 = 15.",
+  "say": [
+   "How many 5s in 15?",
+   "5, 10, 15.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 ÷ 5 = 3."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × 2 = ?",
+  "steps": [
+   "There are 3 groups. 2 ones in each.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "So 3 × 2 = 6."
+  ],
+  "why": "3 groups of 2 ones are 6 ones.",
+  "say": [
+   "2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
+ },
+ "warm-3": {
+  "goal": "We find: 56 + 30 = ?",
+  "steps": [
+   "Add the tens: 5 + 3 = 8 tens.",
+   "The ones stay the same: 6.",
+   "So 56 + 30 = 86."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "56 + 30 = 86."
+  ],
+  "answer": "56 + 30 = 86."
+ },
+ "youdo-1": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "5 × 2: count in 2s, 5 times: 2, 4, 6, 8, 10.",
+   "5 × 20: 5 × 2 = 10. That is 10 tens.",
+   "So 5 × 2 = 10 and 5 × 20 = 100."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "5 × 2 = 10.",
+   "5 × 20 = 100."
+  ],
+  "answer": "5 × 2 = 10, 5 × 20 = 100."
+ },
+ "youdo-2": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "8 ÷ 2: count in 2s: 2, 4, 6, 8. That is 4 counts.",
+   "80 ÷ 2: 8 ÷ 2 = 4. That is 4 tens.",
+   "So 8 ÷ 2 = 4 and 80 ÷ 2 = 40."
+  ],
+  "why": "The fact is the same, but we share tens.",
+  "say": [
+   "8 ÷ 2 = 4.",
+   "80 ÷ 2 = 40."
+  ],
+  "answer": "8 ÷ 2 = 4, 80 ÷ 2 = 40."
+ },
+ "youdo-3": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "6 × 3: count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
+   "6 × 30: 6 × 3 = 18. That is 18 tens.",
+   "So 6 × 3 = 18 and 6 × 30 = 180."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "6 × 3 = 18.",
+   "6 × 30 = 180."
+  ],
+  "answer": "6 × 3 = 18, 6 × 30 = 180."
+ },
+ "ido-2": {
+  "goal": "We find: 14 tens ÷ 2 = ? and 140 ÷ 2 = ?",
+  "steps": [
+   "We know 14 ÷ 2 = 7.",
+   "14 tens ÷ 2 = 7 tens.",
+   "140 is 14 tens, and 7 tens is 70.",
+   "So 14 tens ÷ 2 = 7 tens and 140 ÷ 2 = 70."
+  ],
+  "why": "We share tens in the same way as ones.",
+  "say": [
+   "14 ÷ 2 = 7.",
+   "14 tens ÷ 2 = 7 tens.",
+   "140 ÷ 2 = 70."
+  ],
+  "answer": "14 tens ÷ 2 = 7 tens. 140 ÷ 2 = 70."
+ },
+ "wedo-1": {
+  "goal": "We find: 5 × 70, 350 ÷ 5 and 350 ÷ 7.",
+  "steps": [
+   "5 × 7 tens = 35 tens. 5 × 70 = 350.",
+   "35 tens ÷ 5 = 7 tens. 350 ÷ 5 = 70.",
+   "35 tens ÷ 7 = 5 tens. 350 ÷ 7 = 50.",
+   "So the answers are 350, 70 and 50."
+  ],
+  "why": "All 3 facts come from 5 × 7 = 35, with tens.",
+  "say": [
+   "35 tens is 350.",
+   "7 tens is 70.",
+   "5 tens is 50."
+  ],
+  "answer": "5 × 70 = 350, 350 ÷ 5 = 70 and 350 ÷ 7 = 50."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 3 × 20 = 6?",
+  "steps": [
+   "3 × 2 = 6 is right.",
+   "20 is 2 tens. 3 × 2 tens = 6 tens.",
+   "6 tens is 60, not 6.",
+   "So circle No. 3 × 20 = 60."
+  ],
+  "why": "The 6 is 6 tens, not 6 ones.",
+  "say": [
+   "3 × 2 tens = 6 tens.",
+   "6 tens is 60.",
+   "Saad is not right."
+  ],
+  "answer": "No. 3 × 2 tens = 6 tens = 60."
+ },
+ "youdo-4": {
+  "goal": "We find: 4 × 80 = ?",
+  "steps": [
+   "We know 4 × 8 = 32.",
+   "80 is 8 tens: 4 × 8 tens = 32 tens.",
+   "32 tens is 320.",
+   "So circle c) 320."
+  ],
+  "why": "The 32 is 32 tens, not 32 ones.",
+  "say": [
+   "4 × 8 = 32.",
+   "4 × 8 tens = 32 tens.",
+   "32 tens is 320."
+  ],
+  "answer": "4 × 80 = 320. Circle c)."
+ },
+ "youdo-5": {
+  "goal": "We find: 3 × ? = 210 and 240 ÷ 6 = ?",
+  "steps": [
+   "210 is 21 tens. 3 × 7 = 21.",
+   "3 × 7 tens = 21 tens. 7 tens is 70.",
+   "240 is 24 tens. 24 ÷ 6 = 4.",
+   "24 tens ÷ 6 = 4 tens. 4 tens is 40.",
+   "So 3 × 70 = 210 and 240 ÷ 6 = 40."
+  ],
+  "why": "Think in tens, then change the tens to a number.",
+  "say": [
+   "3 × 7 tens = 21 tens.",
+   "24 tens ÷ 6 = 4 tens."
+  ],
+  "answer": "The missing numbers are 70 and 40."
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "4 × 9 tens = 36 tens = 360. True.",
+   "12 tens ÷ 4 = 3 tens = 30, not 3. False.",
+   "6 × 3 tens = 18 tens. 3 × 6 tens = 18 tens. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Say each number in tens, then check.",
+  "say": [
+   "36 tens is 360.",
+   "120 ÷ 4 = 30, not 3.",
+   "18 tens = 18 tens."
+  ],
+  "answer": "True. False: 120 ÷ 4 = 30. True."
+ },
+ "youdo-7": {
+  "goal": "We find: 200 − 4 × 30 = ?",
+  "steps": [
+   "1 box costs 30 riyals. Find the cost of 4 boxes.",
+   "30 is 3 tens. 4 × 3 tens = 12 tens. That is 120 riyals.",
+   "Find the change. Take the cost from 200: 200 − 120.",
+   "So Mr. Ali gets 80 riyals change."
+  ],
+  "why": "First find the cost. Then take it away from 200.",
+  "say": [
+   "4 × 30 = 120.",
+   "200 − 120 = 80.",
+   "80 riyals change."
+  ],
+  "answer": "Mr. Ali gets 80 riyals change.",
+  "keep": [2, {"k": "gk", "p": [["bar", [["", [[30, "30", "r"], [30, "30", "r"], [30, "30", "r"], [30, "30", "r"]]]], {"top": "120 riyals"}], ["eq", "4 × 3 tens = 12 tens", 34]]}, {"k": "gk", "p": [["bar", [["", [[120, "cost 120", "r"], [80, "?", "e"]]]], {"top": "200"}], ["eq", "200 − 120 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[120, "cost 120", "r"], [80, "80", "y"]]]], {"top": "200"}], ["eq", "200 − 120 = [80]", 34]]}]
+ },
+ "ido-1": {
+  "goal": "We find: 3 × 2 tens and 3 × 20.",
+  "steps": [
+   "There are 3 plates. Each plate has 2 tens.",
+   "3 × 2 = 6. This gives 3 × 2 tens = 6 tens.",
+   "2 tens is 20. 3 × 20 is the same rods.",
+   "So 6 tens is 60. 3 × 20 = 60."
+  ],
+  "why": "We multiply the tens in the same way as ones. The unit is tens.",
+  "say": [
+   "3 groups of 2 tens.",
+   "6 tens.",
+   "3 × 20 = 60."
+  ],
+  "answer": "3 × 2 tens = 6 tens. 3 × 20 = 60.",
+  "pic": {
+   "fp": "6u9i38",
+   "make": [
+    ["Take 3 plates. Put 2 cubes on each plate. This is 3 × 2.", {"k": "grp", "n": 3, "each": 2, "as": "cube"}],
+    ["Change each cube for a ten rod. Now each group has 2 tens.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "2 tens"}], ["b10", 0, 2, 0, {"lab": "2 tens"}], ["b10", 0, 2, 0, {"lab": "2 tens"}]]]}],
+    ["Count the rods in 2s: 2, ... How many tens?", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "2 tens"}], ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the plates. Count the plates. Count the rods on 1 plate.", {"k": "own", "marks": [["t", 92, 206, "?", "r", 28], ["t", 286, 206, "?", "r", 28], ["t", 480, 206, "?", "r", 28]], "crop": [0, 0, 572, 232], "h": 250}],
+    ["There are 3 plates. Each plate has 2 tens. 2 tens is 20.", {"k": "own", "marks": [["t", 92, 206, "20", "n", 28], ["t", 286, 206, "20", "n", 28], ["t", 480, 206, "20", "n", 28]], "crop": [0, 0, 572, 232], "h": 250}],
+    ["Count the tens in 2s, 1 plate each time. Start: 2, ...", {"k": "own", "marks": [["t", 92, 206, "2", "n", 28], ["t", 286, 206, "?", "r", 28], ["t", 480, 206, "?", "r", 28]], "crop": [0, 0, 572, 232], "h": 250}],
+    ["2, 4. There is 1 more plate.", {"k": "own", "marks": [["t", 92, 206, "2", "n", 28], ["t", 286, 206, "4", "n", 28], ["t", 480, 206, "?", "r", 28]], "crop": [0, 0, 572, 232], "h": 250}],
+    ["Each ten is 10 ones. Now count in 20s: 20, ...", {"k": "own", "marks": [["t", 92, 206, "20", "n", 28], ["t", 286, 206, "?", "r", 28], ["t", 480, 206, "?", "r", 28]], "crop": [0, 0, 572, 232], "h": 250}],
+    ["So write how many tens. Then write the same number in ones.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["3 × 2 tens = ? tens", "3 × 20 = ?"]}]]
+   ]
+  },
+  "fill": ["6", "60"]
+ },
+ "wedo-0": {
+  "goal": "We find: 4 × 3 and 4 × 30.",
+  "steps": [
+   "There are 4 plates. Each plate has 3 tens.",
+   "4 × 3 = 12.",
+   "4 × 30 is 4 × 3 tens. This is 12 tens.",
+   "So 12 tens is 120. 4 × 30 = 120."
+  ],
+  "why": "4 × 3 helps us find 4 × 30. We count tens and not ones.",
+  "say": [
+   "4 × 3 = 12.",
+   "12 tens is 120.",
+   "4 × 30 = 120."
+  ],
+  "answer": "4 × 3 = 12. 4 × 30 = 120.",
+  "pic": {
+   "fp": "ndmy8",
+   "make": [
+    ["Take 4 plates. Put 3 cubes on each plate. This is 4 × 3.", {"k": "grp", "n": 4, "each": 3, "as": "cube"}],
+    ["Change each cube for a ten rod. Now each group has 3 tens.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3 tens"}], ["b10", 0, 3, 0, {"lab": "3 tens"}], ["b10", 0, 3, 0, {"lab": "3 tens"}], ["b10", 0, 3, 0, {"lab": "3 tens"}]]]}],
+    ["Count the rods in 3s: 3, ... How many tens?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3 tens"}], ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the plates. Count the plates. Count the rods on 1 plate.", {"k": "own", "marks": [["t", -32, 83, "?", "r", 28], ["t", 374, 83, "?", "r", 28], ["t", -32, 259, "?", "r", 28], ["t", 374, 259, "?", "r", 28]], "crop": [-70, 0, 482, 342], "h": 250}],
+    ["There are 4 plates. Each plate has 3 tens. 3 tens is 30.", {"k": "own", "marks": [["t", -32, 83, "30", "n", 28], ["t", 374, 83, "30", "n", 28], ["t", -32, 259, "30", "n", 28], ["t", 374, 259, "30", "n", 28]], "crop": [-70, 0, 482, 342], "h": 250}],
+    ["Count the tens in 3s, 1 plate each time. Start: 3, ...", {"k": "own", "marks": [["t", -32, 83, "3", "n", 28], ["t", 374, 83, "?", "r", 28], ["t", -32, 259, "?", "r", 28], ["t", 374, 259, "?", "r", 28]], "crop": [-70, 0, 482, 342], "h": 250}],
+    ["3, 6, 9. There is 1 more plate.", {"k": "own", "marks": [["t", -32, 83, "3", "n", 28], ["t", 374, 83, "6", "n", 28], ["t", -32, 259, "9", "n", 28], ["t", 374, 259, "?", "r", 28]], "crop": [-70, 0, 482, 342], "h": 250}],
+    ["Each ten is 10 ones. Now count in 30s: 30, ...", {"k": "own", "marks": [["t", -32, 83, "30", "n", 28], ["t", 374, 83, "?", "r", 28], ["t", -32, 259, "?", "r", 28], ["t", 374, 259, "?", "r", 28]], "crop": [-70, 0, 482, 342], "h": 250}],
+    ["So write 4 × 3. Then write that many tens as a number.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["4 × 3 = ?", "4 × 30 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 2 × 4 and 2 × 40.",
+  "steps": [
+   "There are 2 plates. Each plate has 4 tens.",
+   "2 × 4 = 8.",
+   "2 × 40 is 2 × 4 tens. This is 8 tens.",
+   "So 8 tens is 80. 2 × 40 = 80."
+  ],
+  "why": "2 × 4 helps us find 2 × 40. We count tens and not ones.",
+  "say": [
+   "2 × 4 = 8.",
+   "8 tens is 80.",
+   "2 × 40 = 80."
+  ],
+  "answer": "2 × 4 = 8. 2 × 40 = 80.",
+  "pic": {
+   "fp": "lziwe",
+   "make": [
+    ["Take 2 plates. Put 4 cubes on each plate. This is 2 × 4.", {"k": "grp", "n": 2, "each": 4, "as": "cube"}],
+    ["Change each cube for a ten rod. Now each group has 4 tens.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["b10", 0, 4, 0, {"lab": "4 tens"}]]]}],
+    ["Count the rods in 4s: 4, ... How many tens?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["b10", 0, 4, 0, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the plates. Count the plates. Count the rods on 1 plate.", {"k": "own", "marks": [["t", 83, 184, "?", "r", 28], ["t", 259, 184, "?", "r", 28]], "crop": [0, 0, 342, 206], "h": 250}],
+    ["There are 2 plates. Each plate has 4 tens. 4 tens is 40.", {"k": "own", "marks": [["t", 83, 184, "40", "n", 28], ["t", 259, 184, "40", "n", 28]], "crop": [0, 0, 342, 206], "h": 250}],
+    ["The first plate has 4 tens. There is 1 more plate: 4 + 4 = ?", [{"k": "own", "marks": [["t", 83, 184, "4", "n", 28], ["t", 259, 184, "?", "r", 28]], "crop": [0, 0, 342, 206], "h": 230}, {"k": "eq", "rows": ["4 + 4 = ? tens"]}]],
+    ["Each ten is 10 ones. Now count in 40s: 40, ...", {"k": "own", "marks": [["t", 83, 184, "40", "n", 28], ["t", 259, 184, "?", "r", 28]], "crop": [0, 0, 342, 206], "h": 250}],
+    ["So write 2 × 4. Then write that many tens as a number.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["2 × 4 = ?", "2 × 40 = ?"]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 4 × 2 and 4 × 20.",
+  "steps": [
+   "4 × 2 = 8. That is 4 groups of 2 ones.",
+   "20 is 2 tens. 4 groups of 2 tens is 8 tens.",
+   "So 8 tens = 80. 4 × 2 = 8 and 4 × 20 = 80."
+  ],
+  "why": "20 is 10 times 2, so the answer is 10 times 8.",
+  "say": [
+   "4 × 2 = 8.",
+   "4 × 2 tens = 8 tens.",
+   "8 tens is 80."
+  ],
+  "answer": "4 × 2 = 8. 4 × 20 = 80.",
+  "keep": [[{"k": "grp", "n": 4, "each": 2, "as": "dot"}, {"k": "gk", "p": [["eq", "4 × 2 = {b:8}", 34]]}], [{"k": "gk", "p": [["grp", 4, 2, {"t": "2 tens", "lab": "20"}]]}, {"k": "eq", "rows": ["4 × 2 tens = 8 tens"]}], [{"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80"}]]}, {"k": "gk", "p": [["eq", "4 × 2 = {b:8}", 32]]}, {"k": "gk", "p": [["eq", "4 × 20 = {b:80}", 32]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 120 ÷ 3.",
+  "steps": [
+   "We know 12 ÷ 3 = 4. 12 ones make 3 groups of 4.",
+   "120 is 12 tens.",
+   "Share the 12 tens into 3 equal groups. Each group has 4 tens.",
+   "So 4 tens = 40. 120 ÷ 3 = 40."
+  ],
+  "why": "120 is 10 times 12, so the answer is 10 times 4.",
+  "say": [
+   "120 is 12 tens.",
+   "12 tens ÷ 3 = 4 tens.",
+   "120 ÷ 3 = 40."
+  ],
+  "answer": "120 ÷ 3 = 40, because 12 tens ÷ 3 = 4 tens.",
+  "keep": [[{"k": "grp", "n": 3, "each": 4, "as": "dot"}, {"k": "eq", "rows": ["12 ÷ 3 = 4"]}], [{"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "12 tens = 120"}]]}], [{"k": "gk", "p": [["grp", 3, 4, {"t": "4 tens"}]]}, {"k": "eq", "rows": ["12 tens ÷ 3 = 4 tens"]}], [{"k": "gk", "p": [["grp", 3, 4, {"t": "4 tens", "lab": "40"}]]}, {"k": "gk", "p": [["eq", "120 ÷ 3 = {b:40}", 34]]}]]
+ }
+}

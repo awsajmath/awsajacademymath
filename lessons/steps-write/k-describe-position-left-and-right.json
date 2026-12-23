@@ -1,0 +1,415 @@
+{
+ "warm-0": {
+  "goal": "We find: 2 + 2 = ?",
+  "steps": [
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "say": [
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
+ },
+ "warm-3": {
+  "goal": "We find: 8 − 2 = ?",
+  "steps": [
+   "Count the counters: 8.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6.",
+   "So 8 − 2 = 6."
+  ],
+  "why": "8 take away 2 leaves 6.",
+  "say": [
+   "8 take away 2.",
+   "Count the counters left.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 2 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 5 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 5 ones from 10.",
+   "So 10 and 5 more is 15."
+  ],
+  "why": "1 ten is 10. 5 more ones make 15.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 5 more is 15."
+  ],
+  "answer": "10 and 5 more is 15."
+ },
+ "warm-1": {
+  "goal": "We find: how many corners a triangle has.",
+  "steps": [
+   "A corner is where 2 sides meet.",
+   "Draw a dot on each corner.",
+   "Count the dots: 1, 2, 3.",
+   "So a triangle has 3 corners."
+  ],
+  "why": "A triangle has 3 sides, and they meet at 3 corners.",
+  "say": [
+   "A corner is where sides meet.",
+   "A triangle has 3 corners."
+  ],
+  "answer": "A triangle has 3 corners."
+ },
+ "exit-0": {
+  "goal": "We decide: is the circle to the left or right of the square.",
+  "steps": [
+   "Put your finger on the square. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the circle. It is on the left hand side.",
+   "So the circle is to the left of the square. Circle left."
+  ],
+  "why": "The circle is on the side of your left hand.",
+  "say": [
+   "I look at the page.",
+   "The circle is to the left.",
+   "Circle left."
+  ],
+  "answer": "left",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 71, 7, 58, 58]]}, {"k": "own", "marks": [["ring", 1, 76, 78, 28], ["ring", 171, 76, 92, 28]]}, {"k": "own", "marks": [["ring", 7, 7, 58, 58], ["arrow", 82, 36, 58, 36, "r"]]}, [{"k": "own", "marks": [["ring", 7, 7, 58, 58], ["ring", 1, 76, 78, 28]], "h": 230}, {"k": "gk", "p": [["opt", [["left", "now"], "right"], {"per": 2}]]}]]
+ },
+ "ido-0": {
+  "goal": "We decide: is the triangle to the left or right of the circle.",
+  "steps": [
+   "Put your finger on the circle. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the triangle. It is on the left hand side.",
+   "So the triangle is to the left of the circle. Circle left."
+  ],
+  "why": "The triangle is on the side of your left hand.",
+  "say": [
+   "I look at the page.",
+   "The triangle is to the left.",
+   "Circle left."
+  ],
+  "answer": "left",
+  "keep": [{"k": "own", "marks": [["ring", 198, 6, 60, 60]], "crop": [0, -66, 328.0, 172.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 220, -14, 78, -14, "b"], ["t", 148, -42, "left", "b", 28], ["arrow", 236, -14, 320, -14, "r"], ["t", 282, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 70, 6, 60, 60], ["arrow", 220, -14, 78, -14, "b"], ["t", 148, -42, "left", "b", 28], ["arrow", 236, -14, 320, -14, "r"], ["t", 282, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 70, 6, 60, 60], ["arrow", 220, -14, 78, -14, "b"], ["t", 148, -42, "left", "b", 28], ["arrow", 236, -14, 320, -14, "r"], ["t", 282, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, {"k": "gk", "p": [["opt", [["left", "now"], "right"], {"per": 2}]]}]],
+  "seePics": [{"k": "own", "marks": [["ring", 198, 6, 60, 60]], "crop": [0, -66, 328.0, 172.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 70, 6, 60, 60], ["arrow", 220, -14, 78, -14, "b"], ["t", 148, -42, "left", "b", 28], ["arrow", 236, -14, 320, -14, "r"], ["t", 282, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 70, 6, 60, 60], ["arrow", 220, -14, 78, -14, "b"], ["t", 148, -42, "left", "b", 28], ["arrow", 236, -14, 320, -14, "r"], ["t", 282, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, {"k": "gk", "p": [["opt", ["left", "right"], {"per": 2}]]}]],
+  "makePics": [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 220, -14, 78, -14, "b"], ["t", 148, -42, "left", "b", 28], ["arrow", 236, -14, 320, -14, "r"], ["t", 282, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 70, 6, 60, 60]], "crop": [0, -66, 328.0, 172.0]}, [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 70, 6, 60, 60]], "crop": [0, -66, 328.0, 172.0]}, {"k": "gk", "p": [["opt", ["left", "right"], {"per": 2}]]}]]
+ },
+ "wedo-0": {
+  "goal": "We decide: is the heart to the left or right of the square.",
+  "steps": [
+   "Put your finger on the square. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the heart. It is on the right hand side.",
+   "So the heart is to the right of the square. Circle right."
+  ],
+  "why": "The heart is on the side of your right hand.",
+  "say": [
+   "I look at the page.",
+   "The heart is to the right.",
+   "Circle right."
+  ],
+  "answer": "right",
+  "keep": [{"k": "own", "marks": [["ring", 6, 6, 60, 60]], "crop": [0, -66, 328.0, 172.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["arrow", 28, -14, 8, -14, "b"], ["t", 40, -42, "left", "b", 28], ["arrow", 44, -14, 186, -14, "r"], ["t", 116, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 198, 6, 60, 60], ["arrow", 28, -14, 8, -14, "b"], ["t", 40, -42, "left", "b", 28], ["arrow", 44, -14, 186, -14, "r"], ["t", 116, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 198, 6, 60, 60], ["arrow", 28, -14, 8, -14, "b"], ["t", 40, -42, "left", "b", 28], ["arrow", 44, -14, 186, -14, "r"], ["t", 116, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, {"k": "gk", "p": [["opt", ["left", ["right", "now"]], {"per": 2}]]}]],
+  "seePics": [{"k": "own", "marks": [["ring", 6, 6, 60, 60]], "crop": [0, -66, 328.0, 172.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 198, 6, 60, 60], ["arrow", 28, -14, 8, -14, "b"], ["t", 40, -42, "left", "b", 28], ["arrow", 44, -14, 186, -14, "r"], ["t", 116, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 198, 6, 60, 60], ["arrow", 28, -14, 8, -14, "b"], ["t", 40, -42, "left", "b", 28], ["arrow", 44, -14, 186, -14, "r"], ["t", 116, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, {"k": "gk", "p": [["opt", ["left", "right"], {"per": 2}]]}]],
+  "makePics": [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["arrow", 28, -14, 8, -14, "b"], ["t", 40, -42, "left", "b", 28], ["arrow", 44, -14, 186, -14, "r"], ["t", 116, -42, "right", "r", 28]], "crop": [0, -66, 328.0, 172.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 198, 6, 60, 60]], "crop": [0, -66, 328.0, 172.0]}, [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 198, 6, 60, 60]], "crop": [0, -66, 328.0, 172.0]}, {"k": "gk", "p": [["opt", ["left", "right"], {"per": 2}]]}]]
+ },
+ "youdo-0": {
+  "goal": "We decide: is the star to the left or right of the circle.",
+  "steps": [
+   "Put your finger on the circle. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the star. It is on the left hand side.",
+   "So the star is to the left of the circle. Circle left."
+  ],
+  "why": "The star is on the side of your left hand.",
+  "say": [
+   "I look at the page.",
+   "The star is to the left.",
+   "Circle left."
+  ],
+  "answer": "left"
+ },
+ "youdo-1": {
+  "goal": "We decide: is the square to the left or right of the heart.",
+  "steps": [
+   "Put your finger on the heart. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the square. It is on the right hand side.",
+   "So the square is to the right of the heart. Circle right."
+  ],
+  "why": "The square is on the side of your right hand.",
+  "say": [
+   "I look at the page.",
+   "The square is to the right.",
+   "Circle right."
+  ],
+  "answer": "right"
+ },
+ "ido-1": {
+  "goal": "We find: where the star stops after 3 squares right.",
+  "steps": [
+   "Put your finger on the star.",
+   "Do not count the square you start on.",
+   "Move 3 squares right, 1 at a time: 1, 2, 3.",
+   "So draw the star in the 5th square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2, 3.",
+   "It ends in the 5th square."
+  ],
+  "answer": "A star in the 5th square."
+ },
+ "exit-1": {
+  "goal": "We find: where the triangle stops after 2 squares right.",
+  "steps": [
+   "Put your finger on the triangle.",
+   "Do not count the square you start on.",
+   "Move 2 squares right, 1 at a time: 1, 2.",
+   "So draw the triangle in the 4th square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2.",
+   "It ends in the 4th square."
+  ],
+  "answer": "A triangle in the 4th square."
+ },
+ "wedo-2": {
+  "goal": "We find: where the square stops after 2 squares left.",
+  "steps": [
+   "Put your finger on the square.",
+   "Do not count the square you start on.",
+   "Move 2 squares left, 1 at a time: 1, 2.",
+   "So draw the square in the 3rd square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2.",
+   "It ends in the 3rd square."
+  ],
+  "answer": "A square in the 3rd square."
+ },
+ "youdo-3": {
+  "goal": "We find: where the circle stops after 4 squares right.",
+  "steps": [
+   "Put your finger on the circle.",
+   "Do not count the square you start on.",
+   "Move 4 squares right, 1 at a time: 1, 2, 3, 4.",
+   "So draw the circle in the 5th square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2, 3, 4.",
+   "It ends in the 5th square."
+  ],
+  "answer": "A circle in the 5th square."
+ },
+ "youdo-4": {
+  "goal": "We find: where the triangle stops after 3 squares left.",
+  "steps": [
+   "Put your finger on the triangle.",
+   "Do not count the square you start on.",
+   "Move 3 squares left, 1 at a time: 1, 2, 3.",
+   "So draw the triangle in the 3rd square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2, 3.",
+   "It ends in the 3rd square."
+  ],
+  "answer": "A triangle in the 3rd square."
+ },
+ "wedo-1": {
+  "goal": "We find: where to draw the circle to the left of the triangle.",
+  "steps": [
+   "Put your finger on the triangle.",
+   "Left is the side of your left hand.",
+   "Find the next square on that side of the triangle.",
+   "So draw the circle in the square to the left of the triangle."
+  ],
+  "why": "Left is the side of your left hand, so the circle goes there.",
+  "say": [
+   "Left is this side.",
+   "Find the next square.",
+   "Draw the circle there."
+  ],
+  "answer": "A circle in a square to the left of the triangle."
+ },
+ "youdo-2": {
+  "goal": "We find: where to draw the square to the right of the star.",
+  "steps": [
+   "Put your finger on the star.",
+   "Right is the side of your right hand.",
+   "Find the next square on that side of the star.",
+   "So draw the square in the square to the right of the star."
+  ],
+  "why": "Right is the side of your right hand, so the square goes there.",
+  "say": [
+   "Right is that side.",
+   "Find the next square.",
+   "Draw the square there."
+  ],
+  "answer": "A square in a square to the right of the star."
+ },
+ "youdo-5": {
+  "goal": "We find: how many squares the heart moves to the right.",
+  "steps": [
+   "Put your finger on the heart. Then find the dot.",
+   "Do not count the square you start on.",
+   "Move to the dot, 1 square at a time: 1, 2, 3.",
+   "So the heart moves 3 squares to the right."
+  ],
+  "why": "We count only the squares we move into, and there are 3.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2, 3.",
+   "It moves 3 squares right."
+  ],
+  "answer": "3 squares",
+  "keep": [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["ring", 262, 6, 60, 60]], "crop": [0, -66, 392.0, 172.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["x", 78, -58, 44, 44]], "crop": [0, -66, 392.0, 172.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "1", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "2", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"], ["t", 260.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 172.0]}, [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "1", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "2", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"], ["t", 260.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 172.0]}, {"k": "eq", "rows": ["3 squares"]}]],
+  "seePics": [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["ring", 262, 6, 60, 60]], "crop": [0, -66, 392.0, 172.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 172.0]}, [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 172.0]}, {"k": "eq", "rows": ["? squares"]}]],
+  "makePics": [{"k": "own", "marks": [["dot", 100, 36, "r"]], "crop": [0, -66, 392.0, 172.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 172.0]}]
+ },
+ "youdo-6": {
+  "goal": "We find: where the star stops after 2 moves.",
+  "steps": [
+   "Put your finger on the star. Do not count the start square.",
+   "Move 3 squares right: 1, 2, 3.",
+   "Then move 1 square left: 1.",
+   "So the star stops in the 3rd square, 2 squares right of the start."
+  ],
+  "why": "3 squares right, then 1 back left, leaves it 2 squares from the start.",
+  "say": [
+   "3 to the right.",
+   "Then 1 to the left.",
+   "2 squares from the start."
+  ],
+  "answer": "A star in the 3rd square (2 squares to the right of the start).",
+  "keep": [{"k": "own", "marks": [["ring", 6, 6, 60, 60]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28], ["t", 164, 36, "★", "y", 50]], "crop": [0, -66, 392.0, 226.0]}],
+  "seePics": [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28], ["t", 164, 36, "?", "r", 44]], "crop": [0, -66, 392.0, 226.0]}],
+  "makePics": [{"k": "own", "marks": [["dot", 36, 36, "r"]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28]], "crop": [0, -66, 392.0, 226.0]}]
+ },
+ "youdo-7": {
+  "goal": "We find: all the shapes to the right of the heart.",
+  "steps": [
+   "Put your finger on the heart. Look at the picture in front of you.",
+   "Right is the side of your right hand.",
+   "Look at every shape on that side: the star and the triangle.",
+   "So circle the star and the triangle."
+  ],
+  "why": "Both shapes are on the right side of the heart.",
+  "say": [
+   "I look to the right side.",
+   "The star and the triangle.",
+   "Circle them both."
+  ],
+  "answer": "the star and the triangle"
+ },
+ "pre-0": {
+  "goal": "We find: the square.",
+  "steps": [
+   "The triangle has 3 sides.",
+   "The circle is round. It has no straight sides.",
+   "So the blue shape has 4 equal sides. Circle the square."
+  ],
+  "why": "A square has 4 sides, all the same length.",
+  "say": [
+   "A square has 4 equal sides.",
+   "This is the square."
+  ],
+  "answer": "The blue shape is the square.",
+  "pic": {
+   "fp": "17ijsr7",
+   "see": [
+    ["Look at the 3 shapes. A square has 4 equal sides.", {"k": "own", "crop": [-4, -22, 278, 116]}],
+    ["Count the sides of the triangle. Then look at the circle. Is it round?", {"k": "own", "crop": [-4, -22, 278, 116], "marks": [["t", 14, 34, "1", "b", 30], ["t", 68, 34, "2", "b", 30], ["t", 41, 84, "3", "b", 30], ["path", "M197.5,41 a31.5,31.5 0 1,0 63.0,0 a31.5,31.5 0 1,0 -63.0,0", "r"]]}],
+    ["So circle the shape with 4 equal sides.", {"k": "own", "crop": [-4, -22, 278, 116]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many squares are on the track.",
+  "steps": [
+   "Touch each square once.",
+   "Count: 1, 2, 3, 4 ...",
+   "The last number we say tells how many.",
+   "So there are 5 squares. Write 5."
+  ],
+  "why": "Count each square once. The last number tells how many.",
+  "say": [
+   "Touch and count.",
+   "There are 5 squares."
+  ],
+  "answer": "There are 5 squares.",
+  "pic": {
+   "fp": "unubto",
+   "see": [
+    ["Look at the track. Point to the first square.", {"k": "own", "marks": [["path", "M4,4 h54 v54 h-54 Z", "g"]]}],
+    ["Touch each square once. Count.", {"k": "own", "marks": [["t", 31.0, 31.0, "1", "b", 30], ["t", 85.0, 31.0, "2", "b", 30], ["t", 139.0, 31.0, "3", "b", 30], ["t", 193.0, 31.0, "4", "b", 30], ["t", 247.0, 31.0, "?", "b", 30]]}],
+    ["So write the last number you say.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many cars.",
+  "steps": [
+   "Touch each car once.",
+   "Count: 1, 2, 3 ...",
+   "The last number we say tells how many.",
+   "So there are 4 cars. Write 4."
+  ],
+  "why": "Count each car once. The last number tells how many.",
+  "say": [
+   "Touch and count.",
+   "There are 4 cars."
+  ],
+  "answer": "There are 4 cars.",
+  "pic": {
+   "fp": "13kt4p7",
+   "see": [
+    ["Look at the cars. Point to the first car.", {"k": "own", "crop": [0, -4, 350, 60], "marks": [["ring", 6, 3, 74, 50]]}],
+    ["Touch each car once. Count.", {"k": "own", "crop": [0, -4, 350, 98], "marks": [["t", 43, 72, "1", "b", 30], ["t", 129, 72, "2", "b", 30], ["t", 215, 72, "3", "b", 30], ["t", 301, 72, "?", "b", 30]]}],
+    ["So write the last number you say.", {"k": "own", "crop": [0, -4, 350, 60]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is the triangle to the right of the circle?",
+  "steps": [
+   "Find the circle.",
+   "Go from the circle to the triangle. We go right.",
+   "So the triangle is to the right of the circle. Circle True."
+  ],
+  "why": "To go from the circle to the triangle, we move right.",
+  "say": [
+   "Start at the circle.",
+   "Go right to the triangle.",
+   "It is true."
+  ],
+  "answer": "True. The triangle is to the right of the circle.",
+  "pic": {
+   "fp": "1v88896",
+   "make": [
+    ["Put the circle on the paper track.", {"k": "own", "marks": [["fill", 134, 14, 58, 46, "w"]]}],
+    ["Put the triangle on the track.", {"k": "own"}],
+    ["Put your finger on the circle. Move it to the triangle.", {"k": "own", "marks": [["dot", 36, 36, "k"], ["arrow", 42, 36, 88, 36, "b"]]}]
+   ],
+   "see": [
+    ["Read the sentence. Look at the circle and the triangle.", {"k": "own"}],
+    ["Start at the circle.", {"k": "own", "marks": [["path", "M4,4 h64 v64 h-64 Z", "b"]]}],
+    ["Draw an arrow to the triangle.", {"k": "own", "marks": [["arrow", 62, 36, 140, 36, "b"]]}],
+    ["Look at the words. Which word does the arrow point to?", {"k": "own", "crop": [-6, 0, 276, 108], "marks": [["arrow", 62, 36, 140, 36, "b"], ["path", "M-3,75 h84 v30 h-84 Z", "g"], ["path", "M170,75 h97 v30 h-97 Z", "g"]]}],
+    ["So circle True or False.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "warm-1": {
+  "goal": "We find: 8 + 8 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 8 is 2 and 6.",
+   "10 and 6 more is 16.",
+   "So 8 + 8 = 16."
+  ],
+  "why": "8 + 8 is a double. We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 is 2 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "8 + 8 = 16."
+ },
+ "warm-0": {
+  "goal": "We find: 1 m = ? cm and 2 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "2 m: 2 × 100 = 200.",
+   "So 1 m = 100 cm and 2 m = 200 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m. Each m is 100 cm, so 2 groups of 100 make 200.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm and 2 m = 200 cm."
+ },
+ "pre-0": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "pre-1": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "warm-3": {
+  "goal": "We decide: which is longer: 90 cm or 1 m?",
+  "steps": [
+   "1 m = 100 cm.",
+   "100 has more digits than 90, so 100 is greater.",
+   "So circle 1 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 m is 100 cm.",
+   "100 is greater than 90."
+  ],
+  "answer": "1 m is longer than 90 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the total length in cm, then in m and cm.",
+  "steps": [
+   "Draw a bar model. The parts are 54 cm and 72 cm.",
+   "Ones: 4 + 2 = 6.",
+   "Tens: 5 + 7 = 12. 12 tens is 120.",
+   "54 cm + 72 cm = 126 cm.",
+   "100 cm make 1 m. 126 cm is 100 cm and 26 cm.",
+   "So the total is 126 cm = 1 m and 26 cm."
+  ],
+  "why": "100 cm make 1 m, so the 100 cm in 126 cm become 1 m.",
+  "say": [
+   "I add, then split.",
+   "100 cm is 1 m.",
+   "54 + 72 = 126.",
+   "1 m and 26 cm."
+  ],
+  "answer": "54 cm + 72 cm = 126 cm. 126 cm = 1 m and 26 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[54, "54 cm", "r"], [72, "72 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["54", "72"], "ans": "__6", "hi": [0], "heads": true}, {"k": "col", "op": "+", "rows": ["54", "72"], "ans": "126", "hi": [1], "heads": true}, [{"k": "bar", "rows": [{"parts": [[54, "54 cm", "r"], [72, "72 cm", "b"]], "top": "126 cm"}]}, {"k": "eq", "rows": ["54 cm + 72 cm = 126 cm"]}], [{"k": "bar", "rows": [{"parts": [[54, "54 cm", "r"], [72, "72 cm", "b"]]}, {"parts": [[100, "100 cm", "g"], [26, "26 cm", "y"]], "top": "126 cm"}]}, {"k": "eq", "rows": ["100 cm = 1 m"]}], [{"k": "bar", "rows": [{"parts": [[100, "1 m", "g"], [26, "26 cm", "y"]], "top": "126 cm"}]}, {"k": "eq", "rows": ["126 cm = 1 m and 26 cm"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 50 mm + 8 cm in cm.",
+  "steps": [
+   "The units are different. Change 50 mm to cm first.",
+   "10 mm make 1 cm, so 50 mm = 5 cm.",
+   "Draw a bar model. The parts are 5 cm and 8 cm.",
+   "5 + 8 = 13.",
+   "So 50 mm + 8 cm = 13 cm."
+  ],
+  "why": "We can only add lengths in the same unit, so we change mm to cm first.",
+  "say": [
+   "Convert first.",
+   "50 mm = 5 cm.",
+   "5 + 8 = 13.",
+   "The total is 13 cm."
+  ],
+  "answer": "50 mm = 5 cm. 5 cm + 8 cm = 13 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "story", "nums": ["50 mm", "8 cm"], "q": "mm and cm are different units"}, {"k": "eq", "rows": ["50 mm = ? cm"]}], [{"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 5, "50 mm = 5 cm"]}], {"k": "bar", "rows": [{"parts": [[5, "5 cm", "r"], [8, "8 cm", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[5, "5 cm", "r"], [8, "8 cm", "b"]], "top": "13 cm"}]}, {"k": "eq", "rows": ["5 + 8 = 13"]}], [{"k": "bar", "rows": [{"parts": [[5, "50 mm = 5 cm", "r"], [8, "8 cm", "b"]], "top": "13 cm"}]}, {"k": "eq", "rows": ["50 mm + 8 cm = 13 cm"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the total height of the 2 boxes.",
+  "steps": [
+   "Draw a bar model. The parts are 53 cm and 18 cm.",
+   "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten.",
+   "Write 1 in the ones.",
+   "Tens: 5 + 1 + 1 = 7. That is 70.",
+   "So 53 cm + 18 cm = 71 cm."
+  ],
+  "why": "Both heights are in cm, so we can add them.",
+  "say": [
+   "Same unit, so add.",
+   "3 + 8 = 11: exchange.",
+   "53 + 18 = 71.",
+   "The total is 71 cm."
+  ],
+  "answer": "53 cm + 18 cm = 71 cm. The total height is 71 cm."
+ },
+ "ido-1": {
+  "goal": "We find: 20 mm + 10 cm in cm.",
+  "steps": [
+   "The units are different. Change 20 mm to cm first.",
+   "10 mm make 1 cm, so 20 mm = 2 cm.",
+   "Draw a bar model. The parts are 2 cm and 10 cm.",
+   "2 + 10 = 12.",
+   "So 20 mm + 10 cm = 12 cm."
+  ],
+  "why": "We can only add lengths in the same unit, so we change mm to cm first.",
+  "say": [
+   "Convert first.",
+   "20 mm = 2 cm.",
+   "2 + 10 = 12.",
+   "The total is 12 cm."
+  ],
+  "answer": "20 mm = 2 cm. 2 cm + 10 cm = 12 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the total length in cm, then in m and cm.",
+  "steps": [
+   "Draw a bar model. The parts are 45 cm and 63 cm.",
+   "Ones: 5 + 3 = 8.",
+   "Tens: 4 + 6 = 10. 10 tens is 100.",
+   "45 cm + 63 cm = 108 cm.",
+   "100 cm make 1 m. 108 cm is 100 cm and 8 cm.",
+   "So the total is 108 cm = 1 m and 8 cm."
+  ],
+  "why": "100 cm make 1 m, so the 100 cm in 108 cm become 1 m.",
+  "say": [
+   "I add, then split.",
+   "100 cm is 1 m.",
+   "45 + 63 = 108.",
+   "1 m and 8 cm."
+  ],
+  "answer": "45 cm + 63 cm = 108 cm. 108 cm = 1 m and 8 cm.",
+  "keep": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[45, "45 cm", "g"], [63, "63 cm", "b"]], "top": "108 cm"}, {"parts": [[100, "100 cm = 1 m", "o"], [8, "8", "y"]]}]}, {"k": "gk", "p": [["eq", "108 cm = {b:1} m and {b:8} cm", 34]]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: 36 cm + 47 cm.",
+  "steps": [
+   "Draw a bar model. The parts are 36 cm and 47 cm.",
+   "Write 36 and 47 in columns, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten.",
+   "Write 3 in the ones.",
+   "Tens: 3 + 4 + 1 = 8. That is 80.",
+   "So 36 cm + 47 cm = 83 cm."
+  ],
+  "why": "Ones go under ones, so we add the same places together.",
+  "say": [
+   "Ones under ones.",
+   "6 + 7 = 13: exchange.",
+   "36 + 47 = 83.",
+   "The total is 83 cm."
+  ],
+  "answer": "36 cm + 47 cm = 83 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: the total length of 3 pieces.",
+  "steps": [
+   "Draw a bar model. The parts are 23 cm, 17 cm and 12 cm.",
+   "The ones 3 and 7 make 10. Add 23 and 17 first.",
+   "23 + 17 = 40.",
+   "Add: 40 + 12.",
+   "So 23 cm + 17 cm + 12 cm = 52 cm."
+  ],
+  "why": "Adding numbers that make 10 first gives an easy tens number.",
+  "say": [
+   "3 and 7 make 10.",
+   "23 + 17 = 40.",
+   "40 + 12 = 52.",
+   "The total is 52 cm."
+  ],
+  "answer": "23 + 17 = 40. 40 + 12 = 52. The total length is 52 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]]}]}, {"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]], "top": "?", "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["23 + 17 = ?"]}, {"k": "bar", "rows": [{"parts": [[40, "40 cm", "o"], [12, "12 cm", "g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]], "top": "52 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[23, "23 cm", "r"], [17, "17 cm", "b"], [12, "12 cm", "g"]], "top": "?", "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["23 cm + 17 cm + 12 cm = ? cm"]}]
+ },
+ "youdo-0": {
+  "goal": "We find: 34 cm + 25 cm.",
+  "steps": [
+   "Draw a bar model. The parts are 34 cm and 25 cm.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 cm + 25 cm = 59 cm."
+  ],
+  "why": "Both lengths are in cm, so we can add them.",
+  "say": [
+   "Same unit, so add.",
+   "Ones, then tens.",
+   "The total is 59 cm."
+  ],
+  "answer": "34 cm + 25 cm = 59 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[34, "34 cm", "r"], [25, "25 cm", "b"]]}]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[34, "34 cm", "r"], [25, "25 cm", "b"]], "top": "59 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[34, "34 cm", "r"], [25, "25 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "??", "heads": true}, {"k": "eq", "rows": ["34 cm + 25 cm = ? cm"]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the total length of the 2 ribbons.",
+  "steps": [
+   "Draw a bar model. The parts are 26 cm and 14 cm.",
+   "Ones: 6 + 4 = 10. Exchange 10 ones for 1 ten.",
+   "Write 0 in the ones.",
+   "Tens: 2 + 1 + 1 = 4. That is 40.",
+   "So 26 cm + 14 cm = 40 cm."
+  ],
+  "why": "The whole is both ribbons, so we add the parts.",
+  "say": [
+   "The whole is both ribbons.",
+   "6 and 4 make 10.",
+   "26 + 14 = 40.",
+   "The total is 40 cm."
+  ],
+  "answer": "26 cm + 14 cm = 40 cm. The total length is 40 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: the total length in m and cm.",
+  "steps": [
+   "Draw a bar model. The parts are 85 cm and 47 cm.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten.",
+   "Tens: 8 + 4 + 1 = 13. 13 tens is 130.",
+   "85 cm + 47 cm = 132 cm.",
+   "100 cm make 1 m. 132 cm is 100 cm and 32 cm.",
+   "So the total is 132 cm = 1 m and 32 cm."
+  ],
+  "why": "100 cm make 1 m, so the 100 cm in 132 cm become 1 m.",
+  "say": [
+   "I add, then split.",
+   "85 + 47 = 132.",
+   "100 cm is 1 m.",
+   "1 m and 32 cm."
+  ],
+  "answer": "85 cm + 47 cm = 132 cm. 132 cm = 1 m and 32 cm.",
+  "seePics": [{"k": "bar", "rows": [{"parts": [[85, "85 cm", "r"], [47, "47 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["85", "47"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["85 cm + 47 cm = ? cm", "= ? m and ? cm"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["b10", 0, 8, 5, {"lab": "85"}], ["b10", 0, 4, 7, {"lab": "47"}]]]}, {"k": "gk", "p": [["b10", 0, 8, 5, {"a": [0, 4, 7]}]]}, {"k": "gk", "p": [["b10", 0, 8, 5, {"a": [0, 4, 7], "lab": "?"}]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: 40 mm in cm, then 40 mm + 5 cm.",
+  "steps": [
+   "The units are different. Change 40 mm to cm first.",
+   "10 mm make 1 cm, so 40 mm = 4 cm.",
+   "Draw a bar model. The parts are 4 cm and 5 cm.",
+   "Add: 4 + 5.",
+   "So 40 mm = 4 cm, and 40 mm + 5 cm = 9 cm."
+  ],
+  "why": "We can only add lengths in the same unit, so we change mm to cm first.",
+  "say": [
+   "Convert first.",
+   "40 mm = 4 cm.",
+   "4 + 5 = 9.",
+   "The total is 9 cm."
+  ],
+  "answer": "40 mm = 4 cm. 4 cm + 5 cm = 9 cm.",
+  "keep": [{"k": "cards", "items": ["40 mm", "5 cm"]}, {"k": "bar", "rows": [{"parts": [[1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"]], "lab": "mm", "top": "40 mm"}, {"parts": [[1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"]], "lab": "cm", "under": [[0, 3, "4 cm"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[4, "4 cm", "r"], [5, "5 cm", "b"]]}]}, {"k": "eq", "rows": ["4 + 5 = ?"]}, {"k": "bar", "rows": [{"parts": [[4, "4 cm", "r"], [5, "5 cm", "b"]], "top": "9 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"]], "lab": "mm", "top": "40 mm"}, {"parts": [[1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"]], "lab": "cm", "under": [[0, 3, "?"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[4, "4 cm", "r"], [5, "5 cm", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["4 + 5 = ?"]}, {"k": "eq", "rows": ["4 cm + 5 cm = ? cm"]}]
+ },
+ "pre-2": {
+  "goal": "We find: 53 + 18 = .",
+  "steps": [
+   "Write 53 over 18, ones under ones.",
+   "Ones: 3 + 8 = 11. Exchange 10 ones for 1 ten. 1 one left.",
+   "Tens: 5 + 1 + the exchanged 1 = 7.",
+   "So 53 + 18 = 71."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "3 + 8 = 11.",
+   "Exchange 10 ones for 1 ten.",
+   "53 + 18 = 71."
+  ],
+  "answer": "53 + 18 = 71."
+ },
+ "warm-2": {
+  "goal": "We find: 47 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 7.",
+   "So 47 + 30 = 77."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "47 + 30 = 77."
+  ],
+  "answer": "47 + 30 = 77."
+ },
+ "wedo-2": {
+  "goal": "We decide: True or False for each row.",
+  "steps": [
+   "Row 1: 20 mm = 2 cm. 2 cm + 10 cm = 12 cm, not 30 cm. False.",
+   "Row 2: 80 cm + 20 cm = 100 cm = 1 m.",
+   "1 m + 1 m = 2 m. True.",
+   "So circle False, then True."
+  ],
+  "why": "We change to the same unit first.",
+  "say": [
+   "20 mm is 2 cm.",
+   "2 cm + 10 cm = 12 cm.",
+   "100 cm is 1 m."
+  ],
+  "answer": "False (it is 12 cm). Then True."
+ },
+ "youdo-5": {
+  "goal": "We find: 60 cm + 50 cm.",
+  "steps": [
+   "60 + 50 = 110. That is 110 cm.",
+   "100 cm is 1 m. How many more centimeters are there?",
+   "Read the units in the choices: m or cm.",
+   "So circle a) 1 m 10 cm."
+  ],
+  "why": "110 cm is 100 cm and 10 cm.",
+  "say": [
+   "60 + 50 = 110 cm.",
+   "100 cm is 1 m.",
+   "1 m 10 cm."
+  ],
+  "answer": "The total is 1 m 10 cm. Circle a).",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[60, "60 cm", "r"], [50, "50 cm", "b"]]]], {"top": "110 cm"}]]}, 1, 2, {"k": "gk", "p": [["bar", [["strips", [[60, "60 cm", "r"], [50, "50 cm", "b"]]], ["1 meter", [[100, "1 m = 100 cm", "y"], [10, "10", "g"]]]]], ["opt", [["a) 1 m 10 cm", "now"], "b) 110 m", "c) 1 m 1 cm", "d) 11 cm"]]]}]
+ },
+ "youdo-6": {
+  "goal": "We decide: is Sara right that 30 mm + 6 cm = 36 cm?",
+  "steps": [
+   "10 mm = 1 cm, and 30 mm = 3 cm.",
+   "Add the centimeters: 3 cm + 6 cm = 9 cm.",
+   "36 cm is much too long.",
+   "So No. 30 mm + 6 cm = 9 cm."
+  ],
+  "why": "Sara added mm and cm. We need the same unit first.",
+  "say": [
+   "30 mm is 3 cm.",
+   "3 cm + 6 cm = 9 cm.",
+   "Sara is not right."
+  ],
+  "answer": "No. 30 mm = 3 cm, and 3 cm + 6 cm = 9 cm."
+ },
+ "youdo-7": {
+  "goal": "We find: the total length of the pattern.",
+  "steps": [
+   "Red: 9 + 9 + 9 = 27 cm.",
+   "Blue: 12 + 12 = 24 cm.",
+   "Both: 27 + 24. 27 + 20 = 47, then 4 more is 51.",
+   "So the total length is 51 cm."
+  ],
+  "why": "The pattern is the red part and the blue part.",
+  "say": [
+   "Red: 27 cm.",
+   "Blue: 24 cm.",
+   "27 + 24 = 51 cm."
+  ],
+  "answer": "The total length is 51 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: the total length in cm.",
+  "steps": [
+   "Ones: 8 + 5 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 3 + 1 = 8.",
+   "So 48 + 35 = 83. The total length is 83 cm."
+  ],
+  "why": "10 ones make 1 new ten. We add the new ten with the tens.",
+  "say": [
+   "8 and 5 make 13.",
+   "Exchange 10 ones for 1 ten.",
+   "The total is 83 cm."
+  ],
+  "answer": "48 cm + 35 cm = 83 cm.",
+  "pic": {
+   "fp": "704imc",
+   "make": [
+    ["Build 48 with counters. Build 35 under it.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 8}, {"T": 3, "O": 5}]}],
+    ["Push the ones together. How many now?", [{"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 13}, {"T": 3}]}, {"k": "eq", "rows": ["8 + 5 = ?"]}]],
+    ["There are 13 ones.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 13}, {"T": 3}]}, {"k": "eq", "rows": ["8 + 5 = 13"]}]],
+    ["Take 10 ones away. Exchange them for 1 ten.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 13}, {"T": 3}], "gone": {"O": 10}}, {"k": "eq", "rows": ["10 ones = 1 ten"]}]],
+    ["Put the new ten in the tens column. Count the tens and the ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 3}, {"T": 3}], "add": {"T": 1}}]
+   ],
+   "see": [
+    ["Look at the 2 lengths: 48 cm and 35 cm. We want the total length.", {"k": "own", "marks": [["t", 228, 66, "cm", "n", 22], ["t", 228, 122, "cm", "n", 22]], "crop": [0, 0, 256, 239]}],
+    ["Draw a bar with the 2 lengths. The top is the total.", [{"k": "own", "h": 160, "crop": [0, 0, 236, 149]}, {"k": "bar", "rows": [{"top": "? cm", "parts": [[48, "48 cm", "o"], [35, "35 cm", "g"]]}]}]],
+    ["Start with the ones: 8 + 5 = ?", [{"k": "own", "marks": [["path", "M164,38 H214 V145 H164 Z", "r"]]}, {"k": "eq", "rows": ["8 + 5 = ?"]}]],
+    ["8 + 5 = 13. That is 10 ones and 3 ones.", [{"k": "own", "marks": [["path", "M164,38 H214 V145 H164 Z", "r"]]}, {"k": "eq", "rows": ["8 + 5 = 13"]}]],
+    ["Write 3 ones. Exchange 10 ones for 1 ten. Write a small 1 in the tens.", {"k": "own", "marks": [["t", 189, 175, "3", "b", 30], ["t", 135, 215, "1", "r", 20]]}],
+    ["So add the tens: 4, 3 and the small 1. Write the total in cm.", {"k": "own", "marks": [["t", 189, 175, "3", "b", 30], ["t", 135, 215, "1", "r", 20], ["t", 135, 175, "?", "r", 28]]}]
+   ]
+  },
+  "fill": ["8"]
+ }
+}

@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Count back and say every number.",
-   "ask": "Is Jack right?",
+   "ask": "Is Jassim right?",
    "look_for": {
-    "right": "False. Jack skipped 0: 3, 2, 1, 0, −1, −2.",
-    "mistake": "Agrees with Jack: does not see that he skipped 0."
+    "right": "False. Jassim skipped 0: 3, 2, 1, 0, −1, −2.",
+    "mistake": "Agrees with Jassim: does not see that he skipped 0."
    }
   },
   {

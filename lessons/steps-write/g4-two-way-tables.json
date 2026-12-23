@@ -1,0 +1,511 @@
+{
+ "pre-2": {
+  "goal": "We find: 14 + 5 = ?",
+  "steps": [
+   "14 is 10 and 4.",
+   "Think 4 + 5 = 9.",
+   "10 and 9 make 19.",
+   "So 14 + 5 = 19."
+  ],
+  "why": "The 10 stays. 4 + 5 = 9.",
+  "say": [
+   "14 is 10 and 4.",
+   "4 + 5 = 9.",
+   "14 + 5 = 19."
+  ],
+  "answer": "14 + 5 = 19."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
+ },
+ "warm-3": {
+  "goal": "We find: 450 + 375 = .",
+  "steps": [
+   "Write 450 over 375, ones under ones.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred. 2 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 450 + 375 = 825."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 0 + 5 = 5.",
+   "5 + 7 = 12.",
+   "4 + 3 + 1 = 8.",
+   "450 + 375 = 825."
+  ],
+  "answer": "450 + 375 = 825."
+ },
+ "pre-1": {
+  "goal": "We find: 100 − 66 = .",
+  "steps": [
+   "Write 100 over 66, ones under ones.",
+   "Ones: 0 − 6? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 9 tens, 10 ones. Ones: 10 − 6 = 4.",
+   "Tens: 9 − 6 = 3.",
+   "So 100 − 66 = 34."
+  ],
+  "why": "Exchanging keeps the number the same: 100 is also 9 tens and 10 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "100 − 66 = 34."
+  ],
+  "answer": "100 − 66 = 34."
+ },
+ "exit-0": {
+  "goal": "We find: how many boys go by bus.",
+  "steps": [
+   "Find the Boys row.",
+   "Find the Bus column.",
+   "Look where the row and the column meet. Read the number in that box.",
+   "So 18 boys go by bus."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Boys and Bus: 18."
+  ],
+  "answer": "18 boys go by bus.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 68, 410, 64]]}, {"k": "own", "marks": [["ring", 4, 68, 410, 64], ["ring", 114, 4, 100, 256]]}, {"k": "own", "marks": [["ring", 4, 68, 410, 64], ["ring", 114, 4, 100, 256], ["ring", 120, 74, 88, 52]]}, {"k": "own", "marks": [["fill", 120, 74, 88, 52, "w"], ["t", 164, 100, "18", "b", 44], ["ring", 114, 68, 100, 64]]}]
+ },
+ "exit-1": {
+  "goal": "We find: a and b.",
+  "steps": [
+   "There are 2 boxes to find: a and b. Do one at a time.",
+   "a: look at the Girls row. Take the part away from the total: 22 − 9 = 13.",
+   "b: look at the Swimming column. Add its 2 numbers: 7 + 13 = 20.",
+   "Check with the Total row: 22 + 20 = 42.",
+   "So a = 13 and b = 20."
+  ],
+  "why": "a is a part, so we take the other part away from the total. b is a total, so we add its 2 parts.",
+  "say": [
+   "a is a part.",
+   "a = 22 − 9 = 13.",
+   "b is a total.",
+   "b = 7 + 13 = 20."
+  ],
+  "answer": "a = 22 − 9 = 13; b = 7 + 13 = 20.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["ring", 264, 132, 160, 64], ["ring", 264, 196, 160, 64]]}, [{"k": "own", "h": 230, "marks": [["ring", 114, 132, 410, 64]]}, {"k": "eq", "rows": ["22 − 9 = 13"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["ring", 264, 68, 160, 192]]}, {"k": "eq", "rows": ["7 + 13 = 20"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["fill", 268, 200, 152, 56, "w"], ["t", 344, 228, "20", "b", 40], ["ring", 114, 196, 410, 64]]}, {"k": "eq", "rows": ["22 + 20 = 42"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["fill", 268, 200, 152, 56, "w"], ["t", 344, 228, "20", "b", 40]]}, {"k": "eq", "rows": ["a = 13", "b = 20"]}]]
+ },
+ "ido-0": {
+  "goal": "We find: how many girls go to Art club.",
+  "steps": [
+   "Find the Art row.",
+   "Find the Girls column.",
+   "Look where the row and the column meet. Read the number in that box.",
+   "So 11 girls go to Art club."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Art and Girls: 11."
+  ],
+  "answer": "11 girls go to Art club.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 283.0, 136.0, 102.0, 56.0, "w"], ["t", 334.0, 164.0, "?", "r", 26], ["path", "M6.0 135.0L497.0 135.0L497.0 193.0L6.0 193.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 283.0, 136.0, 102.0, 56.0, "w"], ["t", 334.0, 164.0, "?", "r", 26], ["path", "M6.0 135.0L497.0 135.0L497.0 193.0L6.0 193.0z", "o"], ["path", "M282.0 6.0L386.0 6.0L386.0 258.0L282.0 258.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 283.0, 136.0, 102.0, 56.0, "w"], ["t", 334.0, 164.0, "?", "r", 26], ["path", "M284.0 137.0L384.0 137.0L384.0 191.0L284.0 191.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M284.0 137.0L384.0 137.0L384.0 191.0L284.0 191.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 283.0, 136.0, 102.0, 56.0, "w"], ["t", 334.0, 164.0, "?", "r", 26], ["path", "M6.0 135.0L497.0 135.0L497.0 193.0L6.0 193.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 283.0, 136.0, 102.0, 56.0, "w"], ["t", 334.0, 164.0, "?", "r", 26], ["path", "M6.0 135.0L497.0 135.0L497.0 193.0L6.0 193.0z", "o"], ["path", "M282.0 6.0L386.0 6.0L386.0 258.0L282.0 258.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 283.0, 136.0, 102.0, 56.0, "w"], ["t", 334.0, 164.0, "?", "r", 26], ["path", "M284.0 137.0L384.0 137.0L384.0 191.0L284.0 191.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 283.0, 136.0, 102.0, 56.0, "w"], ["t", 334.0, 164.0, "?", "r", 26], ["path", "M284.0 137.0L384.0 137.0L384.0 191.0L284.0 191.0z", "o"]]}]
+ },
+ "ido-1": {
+  "goal": "We find: the missing number a.",
+  "steps": [
+   "Look at the Football row.",
+   "20 is the total. 14 is the part we know.",
+   "Take the part away from the total: 20 − 14.",
+   "So 20 − 14 = 6. a = 6."
+  ],
+  "why": "The total is the whole, so whole take away a part gives the missing part.",
+  "say": [
+   "The total is the whole.",
+   "Whole take away part.",
+   "20 − 14 = 6."
+  ],
+  "answer": "20 − 14 = 6. a = 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the missing total b.",
+  "steps": [
+   "Look at the Boys column.",
+   "The parts are 14 and 5.",
+   "Add the parts to find the total: 14 + 5.",
+   "So 14 + 5 = 19. b = 19."
+  ],
+  "why": "A total is the whole, so we add the parts in the column. Check: 19 + 17 = 36.",
+  "say": [
+   "b is the Boys total.",
+   "I add the Boys column.",
+   "14 + 5 = 19."
+  ],
+  "answer": "14 + 5 = 19. b = 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many blue pencils there are.",
+  "steps": [
+   "Find the Pencils row.",
+   "Find the Blue column.",
+   "Look where they meet. Read the number in that box.",
+   "So there are 9 blue pencils."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "I find the Pencils row.",
+   "I find the Blue column.",
+   "There are 9 blue pencils."
+  ],
+  "answer": "Blue pencils: 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many girls go by car.",
+  "steps": [
+   "Find the Girls row.",
+   "Find the Car column.",
+   "Look where the row and the column meet. Read the number in that box.",
+   "So 12 girls go by car."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Girls and Car: 12."
+  ],
+  "answer": "12 girls go by car.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 218.0, 136.0, 92.0, 56.0, "w"], ["t", 264.0, 164.0, "?", "r", 26], ["path", "M6.0 135.0L412.0 135.0L412.0 193.0L6.0 193.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 218.0, 136.0, 92.0, 56.0, "w"], ["t", 264.0, 164.0, "?", "r", 26], ["path", "M6.0 135.0L412.0 135.0L412.0 193.0L6.0 193.0z", "o"], ["path", "M217.0 6.0L311.0 6.0L311.0 258.0L217.0 258.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 218.0, 136.0, 92.0, 56.0, "w"], ["t", 264.0, 164.0, "?", "r", 26], ["path", "M219.0 137.0L309.0 137.0L309.0 191.0L219.0 191.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M219.0 137.0L309.0 137.0L309.0 191.0L219.0 191.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 218.0, 136.0, 92.0, 56.0, "w"], ["t", 264.0, 164.0, "?", "r", 26], ["path", "M6.0 135.0L412.0 135.0L412.0 193.0L6.0 193.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 218.0, 136.0, 92.0, 56.0, "w"], ["t", 264.0, 164.0, "?", "r", 26], ["path", "M6.0 135.0L412.0 135.0L412.0 193.0L6.0 193.0z", "o"], ["path", "M217.0 6.0L311.0 6.0L311.0 258.0L217.0 258.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 218.0, 136.0, 92.0, 56.0, "w"], ["t", 264.0, 164.0, "?", "r", 26], ["path", "M219.0 137.0L309.0 137.0L309.0 191.0L219.0 191.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 218.0, 136.0, 92.0, 56.0, "w"], ["t", 264.0, 164.0, "?", "r", 26], ["path", "M219.0 137.0L309.0 137.0L309.0 191.0L219.0 191.0z", "o"]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: a and b.",
+  "steps": [
+   "There are 2 boxes to find. Do one at a time.",
+   "a: look at the Class 4B row. Take the part away from the total: 25 − 12 = 13.",
+   "b: look at the Rice column. Add its 2 numbers: 15 + 13 = 28.",
+   "Check with the Total row: 28 + 21 = 49.",
+   "So a = 13 and b = 28."
+  ],
+  "why": "a is a part, so we take the other part away from the total. b is a total, so we add its 2 parts.",
+  "say": [
+   "a is a part.",
+   "a = 25 − 12 = 13.",
+   "b is a total.",
+   "b = 15 + 13 = 28."
+  ],
+  "answer": "a = 25 − 12 = 13; b = 15 + 13 = 28.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the 3 missing numbers in the table.",
+  "steps": [
+   "There are 3 boxes to find. Do one at a time.",
+   "Boys, Walk: look at the Boys row. 24 − 16 = 8.",
+   "Girls, Bus: look at the Girls row. 26 − 11 = 15.",
+   "Total, Walk: look at the Total row. 50 − 31 = 19.",
+   "Check the Walk column: 8 + 11 = 19.",
+   "So boys walk is 8, girls by bus is 15 and the walk total is 19."
+  ],
+  "why": "Each missing box is in a row with a total. The total take away the part we know gives it.",
+  "say": [
+   "Total take away the part.",
+   "Boys walk: 8.",
+   "Girls by bus: 15.",
+   "Walk total: 19."
+  ],
+  "answer": "Boys walk: 24 − 16 = 8. Girls by bus: 26 − 11 = 15. Walk total: 50 − 31 = 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children in Grade 4 like bananas.",
+  "steps": [
+   "Find the Grade 4 row.",
+   "Find the Banana column.",
+   "Look where the row and the column meet. Read the number in that box.",
+   "So 29 children in Grade 4 like bananas."
+  ],
+  "why": "Each box belongs to one row and one column, so we read where they meet.",
+  "say": [
+   "Find the row.",
+   "Find the column.",
+   "Read where they meet.",
+   "Grade 4 and Banana: 29."
+  ],
+  "answer": "29 children in Grade 4 like bananas.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M6.0 135.0L482.0 135.0L482.0 193.0L6.0 193.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M6.0 135.0L482.0 135.0L482.0 193.0L6.0 193.0z", "o"], ["path", "M242.0 6.0L381.0 6.0L381.0 258.0L242.0 258.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M244.0 137.0L379.0 137.0L379.0 191.0L244.0 191.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M244.0 137.0L379.0 137.0L379.0 191.0L244.0 191.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M6.0 135.0L482.0 135.0L482.0 193.0L6.0 193.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M6.0 135.0L482.0 135.0L482.0 193.0L6.0 193.0z", "o"], ["path", "M242.0 6.0L381.0 6.0L381.0 258.0L242.0 258.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M244.0 137.0L379.0 137.0L379.0 191.0L244.0 191.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M244.0 137.0L379.0 137.0L379.0 191.0L244.0 191.0z", "o"]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: how many children like apples altogether.",
+  "steps": [
+   "Find the Apple column.",
+   "Go down to the Total row. The Total box is all of the column: 22 + 16.",
+   "Read the number in the Total box.",
+   "So 38 children like apples altogether."
+  ],
+  "why": "The Total box at the end of a column is all of that column added.",
+  "say": [
+   "I find the Apple column.",
+   "I go down to Total.",
+   "38 children like apples."
+  ],
+  "answer": "38 children like apples altogether.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 138.0, 200.0, 97.0, 56.0, "w"], ["t", 186.5, 228.0, "?", "r", 26], ["path", "M137.0 6.0L236.0 6.0L236.0 258.0L137.0 258.0z", "b"]]}, [{"k": "own", "h": 320, "marks": [["fill", 138.0, 200.0, 97.0, 56.0, "w"], ["t", 186.5, 228.0, "?", "r", 26], ["path", "M137.0 6.0L236.0 6.0L236.0 258.0L137.0 258.0z", "b"], ["arrow", 225.0, 68.0, 225.0, 212.0], ["path", "M7.0 199.0L131.0 199.0L131.0 257.0L7.0 257.0z", "o"]]}, {"k": "eq", "rows": ["22 + 16 = ?"]}], {"k": "own", "h": 320, "marks": [["fill", 138.0, 200.0, 97.0, 56.0, "w"], ["t", 186.5, 228.0, "?", "r", 26], ["path", "M137.0 199.0L236.0 199.0L236.0 257.0L137.0 257.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M137.0 199.0L236.0 199.0L236.0 257.0L137.0 257.0z", "o"]]}],
+  "seePics": [[{"k": "own", "h": 320, "marks": [["fill", 138.0, 200.0, 97.0, 56.0, "w"], ["t", 186.5, 228.0, "?", "r", 26], ["path", "M137.0 6.0L236.0 6.0L236.0 258.0L137.0 258.0z", "b"], ["arrow", 225.0, 68.0, 225.0, 212.0]]}, {"k": "eq", "rows": ["22 + 16 = ?"]}], {"k": "own", "h": 320, "marks": [["fill", 138.0, 200.0, 97.0, 56.0, "w"], ["t", 186.5, 228.0, "?", "r", 26], ["path", "M137.0 199.0L236.0 199.0L236.0 257.0L137.0 257.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 138.0, 200.0, 97.0, 56.0, "w"], ["t", 186.5, 228.0, "?", "r", 26], ["path", "M137.0 199.0L236.0 199.0L236.0 257.0L137.0 257.0z", "o"]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number a.",
+  "steps": [
+   "Look at the Boys row.",
+   "30 is the total. 21 is the part we know.",
+   "Take the part away from the total: 30 − 21.",
+   "So 30 − 21 = 9. a = 9."
+  ],
+  "why": "The total is the whole, so whole take away a part gives the missing part.",
+  "say": [
+   "The total is the whole.",
+   "Whole take away part.",
+   "30 − 21 = 9."
+  ],
+  "answer": "30 − 21 = 9. a = 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing number b.",
+  "steps": [
+   "Look at the Girls row.",
+   "30 is the total. 6 is the part we know.",
+   "Take the part away from the total: 30 − 6.",
+   "So 30 − 6 = 24. b = 24."
+  ],
+  "why": "The total is the whole, so whole take away a part gives the missing part.",
+  "say": [
+   "The total is the whole.",
+   "Whole take away part.",
+   "30 − 6 = 24."
+  ],
+  "answer": "30 − 6 = 24. b = 24.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: a and b.",
+  "steps": [
+   "There are 2 boxes to find. Do one at a time.",
+   "a: look at the Class 4B row. Take the part away from the total: 26 − 10 = 16.",
+   "b: look at the Cat column. Add its 2 numbers: 11 + 16 = 27.",
+   "Check with the Total row: 27 + 18 = 45.",
+   "So a = 16 and b = 27."
+  ],
+  "why": "a is a part, so we take the other part away from the total. b is a total, so we add its 2 parts.",
+  "say": [
+   "a is a part.",
+   "a = 26 − 10 = 16.",
+   "b is a total.",
+   "b = 11 + 16 = 27."
+  ],
+  "answer": "a = 26 − 10 = 16; b = 11 + 16 = 27.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the time 25 minutes after 9:15.",
+  "steps": [
+   "Split 25 minutes: 10 + 10 + 5.",
+   "10 minutes after 9:15 is 9:25. 10 more is 9:35.",
+   "So 5 more minutes is 9:40."
+  ],
+  "why": "Count on in small jumps. The hour stays 9 because we do not pass 60 minutes.",
+  "say": [
+   "Start at 9:15.",
+   "Jump 10, 10 and 5 minutes."
+  ],
+  "answer": "9:15 + 25 minutes is 9:40.",
+  "pic": {
+   "fp": "gcmlyu",
+   "see": [
+    ["Start at 9:15. The minute hand is on the 3.", {"k": "clock", "times": ["9:15"]}],
+    ["25 minutes is 10 + 10 + 5. Jump 10 to 9:25. Jump 10 to 9:35.", {"k": "open", "stops": ["9:15", "9:25", "9:35", "?"], "at": [0, 10, 20, 25], "jumps": [[0, 1, "10 min"], [1, 2, "10 min"]]}],
+    ["So jump the last 5 minutes. Write the time.", {"k": "open", "stops": ["9:15", "9:25", "9:35", "?"], "at": [0, 10, 20, 25], "jumps": [[0, 1, "10 min"], [1, 2, "10 min"], [2, 3, "5 min"]]}]
+   ]
+  },
+  "fill": ["9:40"]
+ },
+ "warm-2": {
+  "goal": "We find: 180° − 95°.",
+  "steps": [
+   "Count on from 95: 95 + 5 = 100.",
+   "Then 100 + 80 = 180.",
+   "So 5 + 80 = 85. 180° − 95° = 85°."
+  ],
+  "why": "Count on to find the difference between 95 and 180.",
+  "say": [
+   "Count on from 95.",
+   "Stop at 100 first."
+  ],
+  "answer": "180° − 95° = 85°.",
+  "pic": {
+   "fp": "1t4235o",
+   "see": [
+    ["180° is a straight line. One part is 95°. The other part is missing.", {"k": "angle", "parts": [[95, "95°", "o"], [85, "?", "g"]], "turn": 180}],
+    ["Count on from 95 to 180. Jump 5 to 100. Then jump 80 to 180.", {"k": "open", "stops": ["95", "100", "180"], "at": [0, 12, 85], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 80"]]}],
+    ["So add the 2 jumps. Write the missing angle.", [{"k": "open", "stops": ["95", "100", "180"], "at": [0, 12, 85], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 80"]]}, {"k": "eq", "rows": ["5 + 80 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: do 36 + 36 = 72 children go to clubs?",
+  "steps": [
+   "Row totals: 20 + 16 = 36.",
+   "Column totals: 19 + 17 = 36.",
+   "Both count the same children.",
+   "So circle False. The grand total is 36. We count it once."
+  ],
+  "why": "The rows and the columns count the same children in 2 ways.",
+  "say": [
+   "Rows give 36.",
+   "Columns give 36.",
+   "They are the same children."
+  ],
+  "answer": "False. The grand total is 36. We count it once.",
+  "pic": {
+   "fp": "1cy9dwl",
+   "make": [
+    ["Take blue counters for boys and red counters for girls. Put them in 2 rows, as in the table.", {"k": "gk", "p": [["t", "Football", "n", 22], ["col", ["cu", [[14, "b"], [6, "r"]], {"per": 25}], ["cu", [[5, "b"], [11, "r"]], {"per": 25}]], ["t", "Art", "n", 22]]}],
+    ["Count by rows: Football 20 and Art 16. 20 + 16 = ?", {"k": "gk", "p": [["t", "Football", "n", 22], ["col", ["cu", [[14, "b"], [6, "r"]], {"per": 25}], ["cu", [[5, "b"], [11, "r"]], {"per": 25}]], ["t", "Art", "n", 22], ["eq", "20 + 16 = [?]", 34]]}],
+    ["20 + 16 = 36. Now count the same counters by color: 19 blue and 17 red. 19 + 17 = ?", {"k": "gk", "p": [["t", "Football", "n", 22], ["col", ["cu", [[14, "b"], [6, "r"]], {"per": 25}], ["cu", [[5, "b"], [11, "r"]], {"per": 25}]], ["t", "Art", "n", 22], ["eq", "19 + 17 = [?]", 34]]}],
+    ["19 + 17 = 36. Did we put any new counters on the table?", {"k": "gk", "p": [["t", "Football", "n", 22], ["col", ["cu", [[14, "b"], [6, "r"]], {"per": 25}], ["cu", [[5, "b"], [11, "r"]], {"per": 25}]], ["t", "Art", "n", 22], ["eq", "19 + 17 = 36", 34]]}]
+   ],
+   "see": [
+    ["Look at the table. Find the row totals, the column totals and the last corner.", {"k": "own", "marks": [["path", "M391,70 h106 v124 h-106 Z", "r"], ["path", "M171,198 h216 v60 h-216 Z", "r"]]}],
+    ["Add the row totals. 20 + 16 = ?", [{"k": "own", "marks": [["path", "M391,70 h106 v124 h-106 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["20 + 16 = ?"], "size": 34}]],
+    ["20 + 16 = 36. This counts all the children in Football and Art.", [{"k": "own", "marks": [["path", "M391,70 h106 v124 h-106 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["20 + 16 = 36"], "size": 34}]],
+    ["Now add the column totals. 19 + 17 = ?", [{"k": "own", "marks": [["path", "M171,198 h216 v60 h-216 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["19 + 17 = ?"], "size": 34}]],
+    ["19 + 17 = 36. This counts the boys and the girls. Are they new children?", [{"k": "own", "marks": [["path", "M171,198 h216 v60 h-216 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["19 + 17 = 36"], "size": 34}]],
+    ["So decide: can Asma add 36 + 36? Circle True or False.", [{"k": "own", "marks": [["path", "M391,198 h106 v60 h-106 Z", "r"]], "h": 250}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many more Grade 4 children like bananas than apples.",
+  "steps": [
+   "Read the row for Grade 4.",
+   "Bananas: 29. Apples: 16.",
+   "Find the gap between the 2 numbers.",
+   "So 29 − 16 = 13. Circle b) 13."
+  ],
+  "why": "How many more is the difference between 2 numbers.",
+  "say": [
+   "Look at the Grade 4 row.",
+   "Compare 29 and 16.",
+   "13 more like bananas."
+  ],
+  "answer": "b) 13 more Grade 4 children like bananas than apples.",
+  "pic": {
+   "fp": "cn893k",
+   "make": [
+    ["Take 29 yellow counters for bananas and 16 red counters for apples.", {"k": "gk", "p": [["t", "bananas", "n", 22], ["cu", [[29, "y"]], {"per": 10}], ["t", "apples", "n", 22], ["cu", [[16, "r"]], {"per": 10}]]}],
+    ["Make 2 rows. Put 1 red counter under each yellow counter. Go on until the red ones are used.", {"k": "gk", "p": [["t", "bananas", "n", 22], ["cu", [[8, "y"]], {"per": 11}], ["cu", [[8, "r"]], {"per": 11}], ["t", "apples", "n", 22]]}],
+    ["16 yellow counters have a red partner. Count the yellow counters with no partner.", {"k": "bar", "rows": [{"lab": "bananas", "parts": [[16, "16", "y"], [13, "?", "y"]]}, {"lab": "apples", "parts": [[16, "16", "r"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Find the row for Grade 4.", {"k": "own", "marks": [["path", "M6,134 h476 v60 h-476 Z", "r"]]}],
+    ["Read the 2 numbers: 16 like apples and 29 like bananas.", {"k": "own", "marks": [["path", "M146,134 h106 v60 h-106 Z", "r"], ["path", "M256,134 h126 v60 h-126 Z", "r"]]}],
+    ["Draw 2 bars. How many more is the gap between them.", [{"k": "own", "marks": [["path", "M146,134 h106 v60 h-106 Z", "r"], ["path", "M256,134 h126 v60 h-126 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "bananas", "parts": [[29, "29", "y"]]}, {"lab": "apples", "parts": [[16, "16", "r"], [13, "?", "w", "d"]]}]}]],
+    ["Count on from 16. 16 + ? = 20", [{"k": "own", "marks": [["path", "M146,134 h106 v60 h-106 Z", "r"], ["path", "M256,134 h126 v60 h-126 Z", "r"]], "h": 170}, {"k": "line", "lo": 14, "hi": 30, "step": 1, "lab": [16, 20, 29], "jumps": [[16, 20, "?"]]}]],
+    ["16 + 4 = 20. Now jump from 20 to 29. 20 + ? = 29", [{"k": "own", "marks": [["path", "M146,134 h106 v60 h-106 Z", "r"], ["path", "M256,134 h126 v60 h-126 Z", "r"]], "h": 170}, {"k": "line", "lo": 14, "hi": 30, "step": 1, "lab": [16, 20, 29], "jumps": [[16, 20, "+ 4"], [20, 29, "?"]]}]],
+    ["20 + 9 = 29. Look at the 2 jumps together.", [{"k": "own", "marks": [["path", "M146,134 h106 v60 h-106 Z", "r"], ["path", "M256,134 h126 v60 h-126 Z", "r"]], "h": 170}, {"k": "line", "lo": 14, "hi": 30, "step": 1, "lab": [16, 20, 29], "jumps": [[16, 20, "+ 4"], [20, 29, "+ 9"]]}]],
+    ["So add the 2 jumps. Circle the answer.", [{"k": "line", "lo": 14, "hi": 30, "step": 1, "lab": [16, 20, 29], "jumps": [[16, 20, "+ 4"], [20, 29, "+ 9"], [16, 29, "?", "b"]]}, {"k": "cards", "items": ["a) 7", "b) 13", "c) 29"]}]]
+   ]
+  },
+  "fill": ["13"]
+ },
+ "youdo-6": {
+  "goal": "We find: the 5 missing numbers in the table.",
+  "steps": [
+   "Girls total: 40 − 20 = 20.",
+   "Girls chess: 20 − 8 = 12.",
+   "Boys chess: 19 − 12 = 7.",
+   "Boys puzzles: 20 − 7 = 13.",
+   "So puzzles total: 13 + 8 = 21. All the boxes are full."
+  ],
+  "why": "Each row and each column adds to its total. Fill a line that has only 1 empty box.",
+  "say": [
+   "Find a line with 1 gap.",
+   "Fill it.",
+   "Look for the next gap."
+  ],
+  "answer": "Girls total 20, girls chess 12, boys chess 7, boys puzzles 13, puzzles total 21.",
+  "pic": {
+   "fp": "zm816g",
+   "make": [
+    ["Cut a paper strip for the 40 children. Color 20 for the boys. How many are girls?", {"k": "bar", "rows": [{"top": "40", "parts": [[20, "20 boys", "y"], [20, "?", "w", "d"]]}]}],
+    ["20 are girls. Cut a strip for the girls. Color 8 for puzzles. How many play chess?", {"k": "bar", "rows": [{"top": "20 girls", "parts": [[8, "8 puzzles", "y"], [12, "?", "w", "d"]]}]}],
+    ["12 girls play chess. Now cut a strip for the 19 chess players. How many are boys?", {"k": "bar", "rows": [{"top": "19 play chess", "parts": [[12, "12 girls", "y"], [7, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Find 40, 19, 20 and 8. The empty boxes are yellow.", {"k": "own", "marks": [["ring", 350, 81, 63, 39], ["ring", 246, 145, 56, 39], ["ring", 130, 209, 63, 39], ["ring", 350, 209, 63, 39]]}],
+    ["Look for a line with only 1 empty box. The Total column has one: 20 + ? = 40", {"k": "own", "marks": [["path", "M336,70 h91 v188 h-91 Z", "r"], ["t", 381.5, 164, "?", "r", 30]]}],
+    ["20 + 20 = 40. Write 20. Now the Girls row has 1 empty box: ? + 8 = 20", {"k": "own", "marks": [["path", "M6,134 h421 v60 h-421 Z", "r"], ["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "?", "r", 30]]}],
+    ["12 + 8 = 20. Write 12. Look for the next line with 1 empty box.", {"k": "own", "marks": [["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "12", "b", 30]]}],
+    ["The Chess column has 1 empty box: ? + 12 = 19", {"k": "own", "marks": [["path", "M111,70 h101 v188 h-101 Z", "r"], ["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "12", "b", 30], ["t", 161.5, 100, "?", "r", 30]]}],
+    ["So finish the Chess column. Then finish the Boys row and the Puzzles column the same way.", {"k": "own", "marks": [["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "12", "b", 30], ["t", 161.5, 100, "?", "r", 30], ["t", 274, 100, "?", "r", 30], ["t", 274, 228, "?", "r", 30]]}]
+   ]
+  },
+  "fill": ["7", "13", "21"]
+ },
+ "youdo-7": {
+  "goal": "We find: the grand total, and what Mo did wrong.",
+  "steps": [
+   "Row totals: 20 + 16 = 36.",
+   "Column totals: 19 + 17 = 36.",
+   "Mo added both: 36 + 36 = 72.",
+   "The rows and the columns count the same children.",
+   "So the grand total is 36. Mo added the totals 2 times."
+  ],
+  "why": "The rows and the columns count the same children. We count them only once.",
+  "say": [
+   "The rows count every child.",
+   "The columns count them again.",
+   "Mo counted 2 times."
+  ],
+  "answer": "The grand total is 36. Mo added the totals 2 times.",
+  "pic": {
+   "fp": "14zhl50",
+   "make": [
+    ["Take blue counters for boys and red counters for girls. Put them in 2 rows, as in the table.", {"k": "gk", "p": [["t", "Football", "n", 22], ["col", ["cu", [[14, "b"], [6, "r"]], {"per": 25}], ["cu", [[5, "b"], [11, "r"]], {"per": 25}]], ["t", "Art", "n", 22]]}],
+    ["Count by rows. Football has 20 and Art has 16. 20 + 16 = ?", {"k": "gk", "p": [["t", "Football", "n", 22], ["col", ["cu", [[14, "b"], [6, "r"]], {"per": 25}], ["cu", [[5, "b"], [11, "r"]], {"per": 25}]], ["t", "Art", "n", 22], ["eq", "20 + 16 = [?]", 34]]}],
+    ["20 + 16 = 36. Now count the same counters by color. 19 + 17 = ?", {"k": "gk", "p": [["t", "Football", "n", 22], ["col", ["cu", [[14, "b"], [6, "r"]], {"per": 25}], ["cu", [[5, "b"], [11, "r"]], {"per": 25}]], ["t", "Art", "n", 22], ["eq", "19 + 17 = [?]", 34]]}],
+    ["19 + 17 = 36. Look at one counter. How many times did you count it?", {"k": "gk", "p": [["t", "Football", "n", 22], ["col", ["cu", [[14, "b"], [6, "r"]], {"per": 25}], ["cu", [[5, "b"], [11, "r"]], {"per": 25}]], ["t", "Art", "n", 22], ["eq", "19 + 17 = 36", 34]]}]
+   ],
+   "see": [
+    ["Look at the table. Mo says it shows 72 children. Is there a 72 in the table?", {"k": "own", "marks": []}],
+    ["Mo added the row totals. 20 + 16 = ?", [{"k": "own", "marks": [["path", "M391,70 h106 v124 h-106 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["20 + 16 = ?"], "size": 34}]],
+    ["20 + 16 = 36. This counts every child in the table.", [{"k": "own", "marks": [["path", "M391,70 h106 v124 h-106 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["20 + 16 = 36"], "size": 34}]],
+    ["Then Mo added the column totals too. 19 + 17 = ?", [{"k": "own", "marks": [["path", "M171,198 h216 v60 h-216 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["19 + 17 = ?"], "size": 34}]],
+    ["19 + 17 = 36. This counts every child in the table again.", [{"k": "own", "marks": [["path", "M171,198 h216 v60 h-216 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["19 + 17 = 36"], "size": 34}]],
+    ["Mo added both: 36 + 36 = 72. The boys and girls are the same children as in the rows.", [{"k": "own", "marks": [["path", "M391,70 h106 v124 h-106 Z", "r"], ["path", "M171,198 h216 v60 h-216 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["36 + 36 = 72"], "size": 34}]],
+    ["So write the grand total from the last corner. Write how many times Mo added the totals.", {"k": "own", "marks": [["path", "M391,198 h106 v60 h-106 Z", "r"]]}]
+   ]
+  }
+ }
+}

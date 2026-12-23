@@ -1,0 +1,561 @@
+{
+ "wedo-4": {
+  "goal": "We find: the missing number from 11 to 19.",
+  "steps": [
+   "From 11 to 19, each number comes once.",
+   "Read the cards: 11, 12, 13 ... 17.",
+   "The next card is 19.",
+   "Count on from 17. One number is not there.",
+   "So the missing number is 18."
+  ],
+  "why": "18 comes between 17 and 19.",
+  "say": [
+   "Each number comes once.",
+   "17, 18, 19.",
+   "18 is missing."
+  ],
+  "answer": "The missing number is 18.",
+  "pic": {
+   "fp": "1qh38yg",
+   "make": [
+    ["Put the number cards in order.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "17", "19"], "w": 9}],
+    ["Touch each card. Say the number. Stop at 17.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "17", "19"], "w": 9, "now": [6]}],
+    ["Touch the last card. Does 19 come just after 17?", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "17", "19"], "w": 9, "now": [7]}],
+    ["Move 19 along. One card is missing here.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "17", "?", "19"], "w": 9}]
+   ],
+   "see": [
+    ["Look at Jassim's cards. Point and say each number.", {"k": "own"}],
+    ["Count from 11. Stop at 17.", {"k": "own", "marks": [["ring", 435, 3, 64, 62]]}],
+    ["Look at the next card. It is 19.", {"k": "own", "marks": [["ring", 507, 3, 64, 62]]}],
+    ["Count on from 17. What comes next?", [{"k": "own", "h": 90, "marks": [["ring", 435, 3, 64, 62]]}, {"k": "gk", "p": [["trk", ["16", "17", "?"], {"now": 2}]]}]],
+    ["So write the missing number.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["trk", ["16", "17", "?", "19"], {"now": 2}]]}]]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many sides a triangle has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3.",
+   "Stop when you get back to the start.",
+   "So a triangle has 3 sides. Write 3."
+  ],
+  "why": "We counted each straight side once and got 3, so a triangle has 3 sides.",
+  "say": [
+   "I count",
+   "each side once.",
+   "A triangle has",
+   "3 sides."
+  ],
+  "answer": "A triangle has 3 sides."
+ },
+ "warm-3": {
+  "goal": "We find: 6 − 1 = ?",
+  "steps": [
+   "Count the counters: 6.",
+   "Take away 1.",
+   "Count the counters left: 1, 2, 3, 4, 5.",
+   "So 6 − 1 = 5."
+  ],
+  "why": "6 take away 1 leaves 5.",
+  "say": [
+   "6 take away 1.",
+   "Count the counters left.",
+   "6 − 1 = 5."
+  ],
+  "answer": "6 − 1 = 5."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 8 apples."
+  ],
+  "answer": "There are 8 apples."
+ },
+ "warm-2": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The book side is down.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier."
+ },
+ "pre-0": {
+  "goal": "We find: 1 full ten and 6 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 6 ones from 10.",
+   "So 10 and 6 more is 16."
+  ],
+  "why": "1 ten is 10. 6 more ones make 16.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 6 more is 16."
+  ],
+  "answer": "10 and 6 more is 16."
+ },
+ "ido-0": {
+  "goal": "We find: 17 = 1 ten and ? ones.",
+  "steps": [
+   "Point to the full frame: 1 ten.",
+   "Count the counters in the next frame.",
+   "So 17 is 1 ten and 7 ones."
+  ],
+  "why": "17 is 10 and 7 more. The 1 tells the ten. The 7 tells the ones.",
+  "say": [
+   "The full frame is 1 ten.",
+   "Count the ones.",
+   "17 is 1 ten, 7 ones."
+  ],
+  "answer": "17 is 1 ten and 7 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "1 ten and 8 ones. Write the ten first, then the ones.",
+   "So the number is 18."
+  ],
+  "why": "A full ten frame is 10. 10 and 8 more make 18.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 8 ones: 18."
+  ],
+  "answer": "18",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: 19 = 1 ten and ? ones.",
+  "steps": [
+   "The red frame is full: 1 ten.",
+   "Count the yellow counters: they are the ones.",
+   "19 is 10 and the ones.",
+   "So 19 is 1 ten and 9 ones."
+  ],
+  "why": "10 and 9 more is 19.",
+  "say": [
+   "The red frame is 1 ten.",
+   "Count the yellow counters.",
+   "19 is 1 ten, 9 ones."
+  ],
+  "answer": "19 is 1 ten and 9 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the number sentence for the 2 ten frames.",
+  "steps": [
+   "The full frame is 10.",
+   "Count the dots in the next frame: 7 ones.",
+   "Count on from 10: 11, 12, 13, 14, 15, 16, 17.",
+   "So 10 + 7 = 17."
+  ],
+  "why": "1 full ten frame and 7 ones make 17.",
+  "say": [
+   "The full frame is 10.",
+   "7 more ones.",
+   "10 + 7 = 17."
+  ],
+  "answer": "10 + 7 = 17",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many beads.",
+  "steps": [
+   "The 10 red beads are 1 ten: say 10.",
+   "Count on the white beads: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "1 ten and 8 ones. Write the ten first, then the ones.",
+   "So there are 18 beads."
+  ],
+  "why": "10 red beads and 8 more make 18.",
+  "say": [
+   "10 red beads: 1 ten.",
+   "Count on the white beads.",
+   "There are 18 beads."
+  ],
+  "answer": "18",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: which number is on the ten frames?",
+  "steps": [
+   "The full frame is 10.",
+   "Count the ones in the next frame.",
+   "1 ten and 9 ones.",
+   "So circle c) 19."
+  ],
+  "why": "10 and 9 more is 19.",
+  "say": [
+   "The full frame is 10.",
+   "Count the ones.",
+   "Circle 19."
+  ],
+  "answer": "Circle c) 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "mzri0u",
+   "make": [
+    ["Fill a ten frame with 10 red counters.", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Copy the yellow counters. Use blue. Say 11, 12 ...", [{"k": "own", "crop": [-84, -4, 424, 230], "h": 170, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"]]}, {"k": "gk", "p": [["tf", 10, 2]]}]],
+    ["Stop when yours matches the card. What number?", [{"k": "own", "crop": [-84, -4, 424, 230], "h": 170}, {"k": "gk", "p": [["tf", 10, 2], ["opt", ["a) 17", "b) 18", "c) 19"]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 ten frames.", {"k": "own", "crop": [-84, -4, 424, 230], "h": 300}],
+    ["Look at the red frame. How many counters?", {"k": "own", "crop": [-84, -4, 424, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"], ["t", 280, 50, "?", "b", 30]]}],
+    ["The red frame is full. It is 10.", {"k": "own", "crop": [-84, -4, 424, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"], ["t", 280, 50, "10", "b", 30]]}],
+    ["Count on with the yellow ones: 11, 12 ...", {"k": "own", "crop": [-84, -4, 424, 230], "h": 300, "marks": [["t", 280, 50, "10", "b", 30], ["t", 27, 149, "11", "k", 22], ["t", 73, 149, "12", "k", 22], ["t", 280, 172, "?", "b", 30]]}],
+    ["So count to the last one. Circle the number.", [{"k": "own", "crop": [-84, -4, 424, 230], "h": 210, "marks": [["t", 280, 50, "10", "b", 30], ["t", 27, 149, "11", "k", 22], ["t", 73, 149, "12", "k", 22], ["t", 280, 172, "?", "b", 30]]}, {"k": "gk", "p": [["opt", ["a) 17", "b) 18", "c) 19"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-84, -4, 424, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"], ["t", 280, 50, "10", "b", 30]]},
+    {"k": "own", "crop": [-84, -4, 424, 230], "h": 300, "marks": [["t", 280, 50, "10", "b", 30], ["t", 27, 149, "11", "k", 22], ["t", 73, 149, "12", "k", 22], ["t", 280, 172, "?", "b", 30]]},
+    [{"k": "own", "crop": [-84, -4, 424, 230], "h": 230, "marks": [["t", 280, 50, "10", "b", 30], ["t", 27, 149, "11", "k", 22], ["t", 73, 149, "12", "k", 22], ["t", 280, 172, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 1, 9]]}],
+    [{"k": "own", "marks": [["t", 280, 50, "10", "b", 30], ["t", 280, 172, "19", "b", 30], ["t", 27, 149, "11", "k", 22], ["t", 73, 149, "12", "k", 22], ["t", 119, 149, "13", "k", 22], ["t", 165, 149, "14", "k", 22], ["t", 211, 149, "15", "k", 22], ["t", 27, 195, "16", "k", 22], ["t", 73, 195, "17", "k", 22], ["t", 119, 195, "18", "k", 22], ["t", 165, 195, "19", "k", 22]], "crop": [-84, -4, 424, 230], "h": 260}, {"k": "gk", "p": [["opt", ["a) 17", "b) 18", "c) 19"]]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 18 = 1 ten and ? ones.",
+  "steps": [
+   "Point to the full frame: 1 ten.",
+   "Count the counters in the next frame.",
+   "So 18 is 1 ten and 8 ones."
+  ],
+  "why": "18 is 10 and 8 more. The 1 tells the ten. The 8 tells the ones.",
+  "say": [
+   "The full frame is 1 ten.",
+   "Count the ones.",
+   "18 is 1 ten, 8 ones."
+  ],
+  "answer": "18 is 1 ten and 8 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 19 = 1 ten and ? ones.",
+  "steps": [
+   "Point to the full frame: 1 ten.",
+   "Count the counters in the next frame.",
+   "So 19 is 1 ten and 9 ones."
+  ],
+  "why": "19 is 10 and 9 more. The 1 tells the ten. The 9 tells the ones.",
+  "say": [
+   "The full frame is 1 ten.",
+   "Count the ones.",
+   "19 is 1 ten, 9 ones."
+  ],
+  "answer": "19 is 1 ten and 9 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 17 = 1 ten and ? ones.",
+  "steps": [
+   "Point to the full frame: 1 ten.",
+   "Count the counters in the next frame.",
+   "So 17 is 1 ten and 7 ones."
+  ],
+  "why": "17 is 10 and 7 more. The 1 tells the ten. The 7 tells the ones.",
+  "say": [
+   "The full frame is 1 ten.",
+   "Count the ones.",
+   "17 is 1 ten, 7 ones."
+  ],
+  "answer": "17 is 1 ten and 7 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 19 = ? ten and ? ones.",
+  "steps": [
+   "Point to the full frame: it is the ten.",
+   "Count the counters in the next frame: they are the ones.",
+   "The first digit of 19 tells the ten. The last tells the ones.",
+   "So 19 is 1 ten and 9 ones."
+  ],
+  "why": "10 and 9 more is 19.",
+  "say": [
+   "The full frame is 1 ten.",
+   "Count the ones.",
+   "19 is 1 ten, 9 ones."
+  ],
+  "answer": "19 is 1 ten and 9 ones.",
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 0, 0, 238, 100]]}, {"k": "own", "marks": [["t", 27, 149, "1", "k", 22], ["t", 73, 149, "2", "k", 22], ["t", 119, 149, "3", "k", 22], ["t", 165, 149, "4", "k", 22], ["t", 211, 149, "5", "k", 22], ["t", 27, 195, "6", "k", 22], ["t", 73, 195, "7", "k", 22], ["t", 119, 195, "8", "k", 22], ["t", 165, 195, "?", "k", 22]]}, [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"]]], ["eq", "19 = {b:1} ten and {b:9} ones", 32]]}]]
+ },
+ "youdo-3": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14, 15, 16, 17.",
+   "1 ten and 7 ones. Write the ten first, then the ones.",
+   "So the number is 17."
+  ],
+  "why": "A full ten frame is 10. 10 and 7 more make 17.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 7 ones: 17."
+  ],
+  "answer": "17",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many empty spaces?",
+  "steps": [
+   "The red frame is full.",
+   "Look at the yellow frame. It has 9 counters.",
+   "Point to each space with no counter.",
+   "So there is 1 empty space."
+  ],
+  "why": "9 and 1 make 10. 1 more counter would fill the frame.",
+  "say": [
+   "A frame has 10 spaces.",
+   "9 counters.",
+   "1 empty space."
+  ],
+  "answer": "There is 1 empty space.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1jt26tn",
+   "make": [
+    ["Copy the red frame. Fill all 10 spaces.", [{"k": "own", "crop": [-84, -4, 424, 230], "h": 130, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"]]}, {"k": "gk", "p": [["tf", 10, 0]]}]],
+    ["Copy the yellow frame. Use blue counters.", [{"k": "own", "crop": [-84, -4, 424, 230], "h": 130, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"]]}, {"k": "gk", "p": [["tf", 10, 9]]}]],
+    ["Find a space with no counter. How many?", {"k": "gk", "p": [["tf", 10, 9], ["eq", "Empty spaces: [?]", 36]]}]
+   ],
+   "see": [
+    ["Look at the 2 ten frames.", {"k": "own", "crop": [-84, -4, 424, 230], "h": 300}],
+    ["Look at the red frame. Is any space empty?", {"k": "own", "crop": [-84, -4, 424, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"]]}],
+    ["No. The red frame is full.", {"k": "own", "crop": [-84, -4, 424, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"], ["t", 286, 50, "full", "b", 24]]}],
+    ["Look at the yellow frame. Is any space empty?", {"k": "own", "crop": [-84, -4, 424, 230], "h": 300, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"], ["t", 286, 50, "full", "b", 24], ["t", 286, 172, "?", "b", 30]]}],
+    ["So count the empty spaces. Write the number.", [{"k": "own", "crop": [-84, -4, 424, 230], "h": 220, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"]]}, {"k": "gk", "p": [["eq", "Empty spaces: [?]", 36]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  "fill": ["1"]
+ },
+ "youdo-5": {
+  "goal": "We find: the number sentence for the 2 ten frames.",
+  "steps": [
+   "The full frame is 10.",
+   "Count the dots in the next frame: 9 ones.",
+   "Count on from 10: 11, 12, 13, 14, 15, 16, 17, 18, 19.",
+   "So 10 + 9 = 19."
+  ],
+  "why": "1 full ten frame and 9 ones make 19.",
+  "say": [
+   "The full frame is 10.",
+   "9 more ones.",
+   "10 + 9 = 19."
+  ],
+  "answer": "10 + 9 = 19",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: which number do the rod and cubes show?",
+  "steps": [
+   "The rod is 10: 1 ten.",
+   "Count the cubes: they are the ones.",
+   "Write 1 for the ten, then the ones digit.",
+   "So circle b) 17."
+  ],
+  "why": "71 is 7 tens. 107 has 3 digits. 1 ten and 7 ones is 17.",
+  "say": [
+   "The rod is 1 ten.",
+   "Count the cubes.",
+   "Circle 17."
+  ],
+  "answer": "Circle b) 17.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1q5k86q",
+   "make": [
+    ["Take 1 ten rod.", {"k": "gk", "p": [["b10", 0, 1, 0]]}],
+    ["Put out cubes like the card. Count: 1, 2 ...", [{"k": "own", "crop": [-150, -6, 450, 324], "h": 190, "marks": [["path", "M72,152 h78 v158 h-78 Z", "b"]]}, {"k": "gk", "p": [["b10", 0, 1, 2]]}]],
+    ["Put out all the cubes. Which number is it?", [{"k": "own", "crop": [-150, -6, 450, 324], "h": 190}, {"k": "gk", "p": [["b10", 0, 1, 2], ["opt", ["a) 71", "b) 17", "c) 107"]]]}]]
+   ],
+   "see": [
+    ["Look at the rod and the cubes.", {"k": "own", "crop": [-150, -6, 450, 324], "h": 330}],
+    ["Look at the rod. How many tens?", {"k": "own", "crop": [-150, -6, 450, 324], "h": 330, "marks": [["path", "M2,2 h38 v308 h-38 Z", "b"], ["t", -60, 160, "? ten", "b", 24]]}],
+    ["The rod is 10. That is 1 ten.", {"k": "own", "crop": [-150, -6, 450, 324], "h": 330, "marks": [["path", "M2,2 h38 v308 h-38 Z", "b"], ["t", -60, 160, "1 ten", "b", 24]]}],
+    ["Count the cubes: 1, 2 ...", {"k": "own", "crop": [-150, -6, 450, 324], "h": 330, "marks": [["path", "M72,152 h78 v158 h-78 Z", "b"], ["t", -60, 160, "1 ten", "b", 24], ["t", 91, 171, "1", "w", 22], ["t", 91, 211, "2", "w", 22], ["t", 222, 231, "? ones", "b", 24]]}],
+    ["There are 7 cubes. That is 7 ones.", {"k": "own", "crop": [-150, -6, 450, 324], "h": 330, "marks": [["path", "M72,152 h78 v158 h-78 Z", "b"], ["t", -60, 160, "1 ten", "b", 24], ["t", 222, 231, "7 ones", "b", 24]]}],
+    ["So write the ten first. Then the ones. Circle the number.", [{"k": "own", "crop": [-150, -6, 450, 324], "h": 230, "marks": [["t", -60, 160, "1 ten", "b", 24], ["t", 222, 231, "7 ones", "b", 24]]}, {"k": "gk", "p": [["opt", ["a) 71", "b) 17", "c) 107"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how to draw 18 on ten frames.",
+  "steps": [
+   "The first frame is full: say 10.",
+   "Count on to 18: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "Draw 1 dot in the next frame for each number after 10.",
+   "So there are 10 counters in the first frame. Draw 8 in the second frame."
+  ],
+  "why": "10 and 8 more is 18.",
+  "say": [
+   "The full frame is 10.",
+   "Count on to 18.",
+   "10 and 8 more is 18."
+  ],
+  "answer": "Draw 10 counters in the first frame and 8 in the second frame."
+ },
+ "youdo-8": {
+  "goal": "We decide: does this show 108?",
+  "steps": [
+   "Count the full frame: 1 ten.",
+   "Count the ones in the next frame: 8.",
+   "Write 1 for the ten, then 8 for the ones.",
+   "So circle False. It shows 18."
+  ],
+  "why": "Khawla wrote 10 and then 8. The 1 already means the ten.",
+  "say": [
+   "1 ten and 8 ones.",
+   "Write 1, then 8.",
+   "It shows 18."
+  ],
+  "answer": "False. It shows 18.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "iqc1f7",
+   "make": [
+    ["Fill a ten frame with 10 red counters. This is 1 ten.", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Copy the yellow counters. Use blue counters.", [{"k": "own", "crop": [-84, -4, 424, 230], "h": 130, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"]]}, {"k": "gk", "p": [["tf", 10, 8]]}]],
+    ["Now build 108 with blocks.", {"k": "gk", "p": [["tf", 10, 8], ["b10", 1, 0, 8, {"lab": "108"}]]}],
+    ["Do they show the same number?", {"k": "gk", "p": [["tf", 10, 8], ["b10", 1, 0, 8, {"lab": "108"}], ["opt", ["Yes", "No"]]]}]
+   ],
+   "see": [
+    ["Khawla says this is 108. Look at the 2 ten frames.", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300}],
+    ["Look at the red frame. How many tens?", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"], ["t", 312, 50, "? ten", "b", 22]]}],
+    ["The red frame is full. It is 1 ten.", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"], ["t", 312, 50, "1 ten", "b", 22]]}],
+    ["Count the yellow counters: 1, 2 ...", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"], ["t", 312, 50, "1 ten", "b", 22], ["t", 312, 172, "? ones", "b", 22]]}],
+    ["There are 8 yellow counters. That is 8 ones.", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"], ["t", 312, 50, "1 ten", "b", 22], ["t", 312, 172, "8 ones", "b", 22]]}],
+    ["This is 108. It has 1 hundred. Is that the same?", [{"k": "own", "crop": [-140, -4, 520, 230], "h": 150, "marks": [["t", 312, 50, "1 ten", "b", 22], ["t", 312, 172, "8 ones", "b", 22]]}, {"k": "gk", "p": [["b10", 1, 0, 8, {"lab": "108"}]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "crop": [-140, -4, 520, 230], "h": 150, "marks": [["t", 312, 50, "1 ten", "b", 22], ["t", 312, 172, "8 ones", "b", 22]]}, {"k": "gk", "p": [["eq", "“This shows 108.”", 36], ["opt", ["True", "False"]], ["eq", "It shows [?]", 36]]}]]
+   ]
+  },
+  "fill": ["18"]
+ },
+ "youdo-9": {
+  "goal": "We find: the whole in the part-whole model.",
+  "steps": [
+   "Read the parts: 10 and 9.",
+   "10 is 1 ten. 9 is 9 ones.",
+   "Write 1 for the ten, then 9 for the ones.",
+   "So the whole is 19."
+  ],
+  "why": "10 and 9 make 19.",
+  "say": [
+   "The parts are 10 and 9.",
+   "1 ten and 9 ones.",
+   "The whole is 19."
+  ],
+  "answer": "The whole is 19.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Put out 10 red counters and 9 blue counters.", {"k": "gk", "p": [["cu", [[10, "r"]], {"lab": "10", "per": 11}], ["cu", [[9, "b"]], {"lab": "9", "per": 11}]]}],
+    ["Put the 10 on a ten frame. Count on: 11, 12 ...", {"k": "gk", "p": [["tf", 10, 2], ["cu", [[7, "b"]], {"lab": "7 more", "per": 11}]]}],
+    ["Put on all the blue counters. What is the whole?", {"k": "gk", "p": [["tf", 10, 2], ["cu", [[7, "b"]], {"lab": "7 more", "per": 11}], ["eq", "10 + 9 = [?]", 38]]}]
+   ],
+   "see": [
+    ["Look at 10 and 9. They are the parts.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", -28, 120, "part", "b", 22], ["t", 260, 120, "part", "b", 22]]}],
+    ["Point to the top circle. This is the whole.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 116, 50, "?", "b", 36], ["t", 196, 40, "whole", "b", 22], ["t", -28, 120, "part", "b", 22], ["t", 260, 120, "part", "b", 22]]}],
+    ["Start at 10. Jump on 9. Count: 1, 2 ...", [{"k": "own", "crop": [-60, -4, 352, 226], "h": 170, "marks": [["t", 116, 50, "?", "b", 36]]}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "jumps": [[10, 11, "1"], [11, 12, "2"]]}]],
+    ["So make all 9 jumps. Write where you land.", [{"k": "own", "crop": [-60, -4, 352, 226], "h": 170, "marks": [["t", 116, 50, "?", "b", 36]]}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "jumps": [[10, 11, "1"], [11, 12, "2"]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", -28, 120, "part", "b", 22], ["t", 260, 120, "part", "b", 22]]},
+    [{"k": "own", "crop": [-60, -4, 352, 226], "h": 210, "marks": [["t", 116, 50, "?", "b", 36]]}, {"k": "gk", "p": [["b10", 0, 1, 9]]}],
+    [{"k": "own", "crop": [-60, -4, 352, 226], "h": 210, "marks": [["t", 116, 50, "?", "b", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}],
+    [{"k": "own", "crop": [-60, -4, 352, 226], "h": 210, "marks": [["t", 116, 50, "19", "b", 40]]}, {"k": "gk", "p": [["b10", 0, 1, 9], ["eq", "10 + 9 = {b:19}", 38]]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "1 ten and 8 ones. Write the ten first, then the ones.",
+   "So the number is 18."
+  ],
+  "why": "A full ten frame is 10. 10 and 8 more make 18.",
+  "say": [
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 8 ones: 18."
+  ],
+  "answer": "18",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We decide: is the ten frame full.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "Count: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So yes, the ten frame is full."
+  ],
+  "why": "Every space has a counter, so it is 1 full ten.",
+  "say": [
+   "No empty spaces",
+   "means full.",
+   "I circle yes."
+  ],
+  "answer": "Yes, the ten frame is full.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the number after 12.",
+  "steps": [
+   "Say 10, 11, 12.",
+   "Each number is 1 more.",
+   "Find 1 more than 12.",
+   "So 12 + 1 = 13. Write 13."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "10, 11, 12 ...",
+   "The next number is 1 more.",
+   "After 12 comes 13."
+  ],
+  "answer": "The next number is 13.",
+  "pic": {
+   "fp": "yvb5r9",
+   "see": [
+    ["Point to each number. Say it: 10, 11, 12.", {"k": "own", "crop": [-6, -50, 276, 124]}],
+    ["Now jump 1 more from 12.", {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "?", "b", 34]]}],
+    ["Look at 12. It is 1 ten and 2 ones.", [{"k": "own", "crop": [-6, -50, 276, 124], "h": 130, "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 2]]}]],
+    ["So put 1 more one. Write the next number.", [{"k": "own", "crop": [-6, -50, 276, 124], "h": 130, "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 2], ["eq", "12 + 1 = [?]", 38]]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-6, -50, 276, 124]},
+    {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "?", "b", 34]]},
+    [{"k": "own", "crop": [-6, -50, 276, 124], "h": 130, "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 2]]}],
+    [{"k": "own", "crop": [-6, -50, 276, 124], "h": 130, "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "13", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 2, {"a": [0, 0, 1]}], ["eq", "12 + 1 = {b:13}", 38]]}]
+   ]
+  }
+ }
+}

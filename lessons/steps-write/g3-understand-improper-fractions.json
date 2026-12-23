@@ -1,0 +1,706 @@
+{
+ "exit-0": {
+  "goal": "We find: how many fourths are in 3 wholes.",
+  "steps": [
+   "Each whole is 4 fourths.",
+   "Split each of the 3 bars into 4 equal parts.",
+   "Count 4 for each whole bar.",
+   "So 4, 8, 12. There are 12 fourths in 3 wholes."
+  ],
+  "why": "Each whole has 4 fourths. We count 4 for each whole.",
+  "say": [
+   "4 fourths in 1 whole.",
+   "Count 4 for each whole.",
+   "12 fourths in 3 wholes."
+  ],
+  "answer": "12 fourths (12/4).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[4, 4, "1 whole", "b"]]}, {"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "4"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "4"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "12"}]}, {"k": "eq", "rows": ["3 wholes = 12/4"]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: how many thirds are in 4 wholes.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "Split each of the 4 bars into 3 equal parts.",
+   "Count 3 for each whole bar.",
+   "So 3, 6, 9, 12. There are 12 thirds in 4 wholes."
+  ],
+  "why": "Each whole has 3 thirds. We count 3 for each whole.",
+  "say": [
+   "3 thirds in 1 whole.",
+   "Count 3 for each whole.",
+   "12 thirds in 4 wholes."
+  ],
+  "answer": "12 thirds (12/3)."
+ },
+ "warm-2": {
+  "goal": "We decide: which fraction is greater, 2/6 or 5/6.",
+  "steps": [
+   "Draw 2 bars the same length, each in 6 equal parts.",
+   "Shade 2 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 2 and 5.",
+   "So 5/6 is greater. Circle 5/6."
+  ],
+  "why": "Both are sixths, so the parts are the same size, and more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same-size parts.",
+   "More parts is more.",
+   "5/6 is greater than 2/6."
+  ],
+  "answer": "5/6 is the greater fraction.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 57 + 26 = ?",
+  "steps": [
+   "Add the tens: 50 + 20 = 70.",
+   "Add the ones: 7 + 6 = 13.",
+   "Put them together: 70 + 13 = 83.",
+   "So 57 + 26 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "57 + 26 = 83."
+  ],
+  "answer": "57 + 26 = 83."
+ },
+ "warm-1": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "2 coins of 50 dh make QR 1.",
+   "So 50 + 50 = 100. QR 1 = 100 dirhams."
+  ],
+  "why": "Riyals and dirhams are both money. 100 dirhams make 1 riyal.",
+  "say": [
+   "2 coins of 50 dirhams.",
+   "QR 1 is 100 dirhams."
+  ],
+  "answer": "QR 1 = 100 dirhams.",
+  "pic": {
+   "fp": "2492ns",
+   "see": [
+    ["Look at the note. It is QR 1. We change it into dirhams.", {"k": "own"}],
+    ["2 coins of 50 dh make QR 1. 50 + 50 = ?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["mon", ["c50", "c50"]]]}]],
+    ["So write how many dirhams make QR 1.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["QR 1 = ? dirhams"]}]]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: a multiplication for the circles.",
+  "steps": [
+   "Count the rows: 3.",
+   "Count the circles in 1 row: 4.",
+   "So 3 rows of 4 is 3 × 4 = 12."
+  ],
+  "why": "Equal rows make a multiplication: rows × how many in each row.",
+  "say": [
+   "3 rows.",
+   "4 circles in each row.",
+   "3 times 4 is 12."
+  ],
+  "answer": "3 × 4 = 12 (or 4 × 3 = 12).",
+  "note": "4 × 3 = 12 is right too: read the array by its columns.",
+  "pic": {
+   "fp": "1653uwt",
+   "see": [
+    ["Look at the circles. They are in equal rows. Count the rows.", {"k": "own", "marks": [["ring", 3, 4, 144, 34], ["ring", 3, 40, 144, 34], ["ring", 3, 76, 144, 34]], "crop": [-46, -4, 200, 122]}],
+    ["There are 3 rows. The first number is 3.", {"k": "own", "marks": [["ring", 3, 4, 144, 34], ["ring", 3, 40, 144, 34], ["ring", 3, 76, 144, 34], ["t", -22, 57, "3 rows", "b", 34]], "crop": [-46, -4, 200, 122]}],
+    ["So count the circles in 1 row. Write the multiplication.", [{"k": "own", "marks": [["ring", 3, 4, 144, 34], ["t", -22, 57, "3 rows", "b", 34]], "crop": [-46, -4, 200, 122]}, {"k": "eq", "rows": ["3 × ? = 12"]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many thirds are in 1 whole.",
+  "steps": [
+   "The whole is cut into equal parts.",
+   "Each part is 1 third.",
+   "Count every part: 1 third, 2 thirds, 3 thirds.",
+   "So there are 3 thirds in 1 whole."
+  ],
+  "why": "Thirds means the whole has 3 equal parts.",
+  "say": [
+   "Count the equal parts.",
+   "3 thirds make 1 whole."
+  ],
+  "answer": "There are 3 thirds in 1 whole.",
+  "pic": {
+   "fp": "1xit2nw",
+   "see": [
+    ["Look at the bar. It is 1 whole. All the parts are equal.", {"k": "own", "crop": [60, 4, 200, 78]}],
+    ["Touch the first part. It is 1 third.", {"k": "own", "marks": [["t", 100, 43.5, "1/3", "n", 34]], "crop": [60, 4, 200, 78]}],
+    ["So touch and count every third. Write how many thirds are in 1 whole.", {"k": "own", "marks": [["t", 100, 43.5, "1/3", "n", 34], ["t", 160, 43.5, "?", "n", 34], ["t", 220, 43.5, "?", "n", 34]], "crop": [60, 4, 200, 78]}]
+   ]
+  },
+  "fill": ["1/3", "1/3"]
+ },
+ "pre-1": {
+  "goal": "We find: how many wholes 4/4 makes.",
+  "steps": [
+   "The bottom 4 means 4 equal parts in 1 whole.",
+   "The top 4 means we have 4 parts.",
+   "The 4 parts fill the bar.",
+   "So 4/4 = 1 whole."
+  ],
+  "why": "When we have all the parts, we have 1 whole.",
+  "say": [
+   "4 parts in the whole.",
+   "We have all 4 parts.",
+   "4 fourths make 1 whole."
+  ],
+  "answer": "4/4 = 1 whole.",
+  "pic": {
+   "fp": "hx9jy2",
+   "see": [
+    ["Read the fraction. It is 4 fourths.", {"k": "own", "marks": [["ring", 12, 13, 56, 110]]}],
+    ["The bottom 4 means 4 equal parts in 1 whole. Draw a bar with 4 parts.", [{"k": "own", "marks": [["ring", 20, 77, 40, 44]], "h": 160}, {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["The top 4 means we have 4 of these parts.", [{"k": "own", "marks": [["ring", 20, 14, 40, 44]], "h": 160}, {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}]],
+    ["So put the 4 parts on the bar. Write how many wholes they fill.", [{"k": "own", "marks": [["ring", 127, 27, 79, 79]], "h": 160}, {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}]]
+   ]
+  },
+  "box": ["1"]
+ },
+ "pre-2": {
+  "goal": "We find: the next 2 fractions.",
+  "steps": [
+   "Each step is 1 more fourth.",
+   "The bottom number stays 4.",
+   "The top number counts on: 1, 2, 3, 4.",
+   "So the next fractions are 3/4 and 4/4."
+  ],
+  "why": "We count parts of the same size, so only the top number changes.",
+  "say": [
+   "1 fourth, 2 fourths,",
+   "3 fourths, 4 fourths."
+  ],
+  "answer": "The next fractions are 3/4 and 4/4.",
+  "pic": {
+   "fp": "h7qo68",
+   "see": [
+    ["Read the fractions: 1 fourth, 2 fourths.", {"k": "own", "marks": [["ring", 6, 5, 58, 102], ["ring", 112, 5, 58, 102]]}],
+    ["Each jump on the number line is 1 more fourth.", [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5], "ask": [0.75, 1], "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, "1/4"]]}]],
+    ["The parts are always fourths. The bottom number stays 4.", [{"k": "own", "marks": [["ring", 33, 177, 40, 44], ["ring", 143, 177, 40, 44]], "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5], "ask": [0.75, 1], "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, "1/4"]]}]],
+    ["So jump 1 more fourth, then 1 more. Write the 2 top numbers.", [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5], "ask": [0.75, 1], "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"], [0.75, 1, "1/4"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5], "ask": [0.75, 1], "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, "1/4"]]}],
+    [{"k": "own", "marks": [["ring", 33, 177, 40, 44], ["ring", 143, 177, 40, 44]], "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5], "ask": [0.75, 1], "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, "1/4"]]}],
+    [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5], "ask": [0.75, 1], "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"], [0.75, 1, "1/4"]]}],
+    [{"k": "own", "h": 200, "marks": [["t", 53, 150.5, "3", "b", 34], ["t", 163, 150.5, "4", "b", 34]]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5], "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"], [0.75, 1, "1/4"]], "pts": [[0.75, "3/4", "b"], [1, "4/4", "b"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many wholes 12/4 makes.",
+  "steps": [
+   "1 whole has 4 fourths.",
+   "8/4 fills 2 whole bars.",
+   "12/4 is 12 fourths. Make groups of 4.",
+   "So 12 ÷ 4 = 3. 12/4 = 3 wholes."
+  ],
+  "why": "4 fourths make 1 whole, so each group of 4 fourths is 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "3 groups of 4 fourths.",
+   "12 fourths is 3 wholes."
+  ],
+  "answer": "12/4 = 3 wholes.",
+  "pic": {
+   "fp": "3vc5zc",
+   "make": [
+    ["Take 12 fourth pieces and a whole strip.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}],
+    ["How many fourth pieces fill 1 whole strip?", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "? fourths"]]}]}],
+    ["4 pieces fill 1 whole strip. 8 pieces are left.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}],
+    ["Fill more strips with the 8 pieces. Count all the full strips.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the bars. Every part is 1 fourth.", {"k": "own", "crop": [0, 0, 560, 373]}],
+    ["Look at row 1. 4 fourths fill 1 whole bar.", {"k": "own", "marks": [["ring", 64, 14, 128, 59], ["t", 270, 43.5, "1 whole", "b", 28]], "crop": [0, 0, 560, 373]}],
+    ["Look at row 2. How many whole bars do 8 fourths fill?", {"k": "own", "marks": [["ring", 64, 101, 258, 59], ["t", 270, 43.5, "1 whole", "b", 28], ["t", 410, 130.5, "?", "b", 28]], "crop": [0, 0, 560, 373]}],
+    ["8 fourths fill 2 whole bars.", {"k": "own", "marks": [["ring", 64, 101, 258, 59], ["t", 270, 43.5, "1 whole", "b", 28], ["t", 410, 130.5, "2 wholes", "b", 28]], "crop": [0, 0, 560, 373]}],
+    ["So look at row 3. Write how many whole bars 12 fourths fill.", {"k": "own", "marks": [["ring", 64, 188, 388, 59], ["t", 270, 43.5, "1 whole", "b", 28], ["t", 410, 130.5, "2 wholes", "b", 28], ["t", 505, 217.5, "?", "b", 28]], "crop": [0, 0, 560, 373]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 64, 14, 128, 59], ["t", 270, 43.5, "1 whole", "b", 28]], "crop": [0, 0, 590, 373]},
+    {"k": "own", "marks": [["ring", 64, 101, 258, 59], ["t", 270, 43.5, "1 whole", "b", 28], ["t", 410, 130.5, "2 wholes", "b", 28]], "crop": [0, 0, 590, 373]},
+    {"k": "own", "marks": [["ring", 64, 188, 388, 59], ["t", 270, 43.5, "1 whole", "b", 28], ["t", 410, 130.5, "2 wholes", "b", 28], ["t", 505, 217.5, "?", "b", 28]], "crop": [0, 0, 590, 373]},
+    {"k": "own", "marks": [["ring", 64, 188, 388, 59], ["t", 270, 43.5, "1 whole", "b", 28], ["t", 410, 130.5, "2 wholes", "b", 28], ["t", 522, 217.5, "3 wholes", "b", 28], ["t", 210.3, 320, "3", "b", 38]], "crop": [0, 0, 590, 373]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: what is the same and what is different.",
+  "steps": [
+   "Blue: 3 parts in 1 whole. 9/3 is 9 thirds.",
+   "Orange: 5 parts in 1 whole. 15/5 is 15 fifths.",
+   "Green: 10 parts in 1 whole. 30/10 is 30 tenths.",
+   "So all 3 fractions are 3 wholes. The parts are different sizes: thirds, fifths and tenths."
+  ],
+  "why": "The amount is the same. The wholes are cut into different numbers of parts.",
+  "say": [
+   "All are 3 wholes.",
+   "The parts are different:",
+   "thirds, fifths and tenths."
+  ],
+  "answer": "9/3, 15/5 and 30/10 are all 3 wholes. The parts are different sizes: thirds, fifths and tenths.",
+  "pic": {
+   "fp": "1lkm24a",
+   "make": [
+    ["Fill 3 whole strips with third pieces.", {"k": "frac", "items": [[9, 3, "9/3"]]}],
+    ["Fill 3 more strips with fifth pieces.", {"k": "frac", "items": [[9, 3, "9/3"], [15, 5, "15/5"]]}],
+    ["Fill 3 more strips with tenth pieces.", {"k": "frac", "items": [[9, 3, "9/3"], [15, 5, "15/5"], [30, 10, "30/10"]]}],
+    ["Look at the 3 rows. Say 1 thing that is the same and 1 thing that is different.", "="]
+   ],
+   "see": [
+    ["Look at the 3 rows. Each row has 3 whole bars.", {"k": "own", "crop": [0, -10, 484, 271]}],
+    ["Look at 1 whole in the blue row. How many equal parts?", {"k": "own", "marks": [["ring", 64, 19, 138, 49], ["t", 133, 8, "? parts", "b", 26]], "crop": [0, -10, 484, 271]}],
+    ["There are 3 equal parts. These are thirds.", {"k": "own", "marks": [["ring", 64, 19, 138, 49], ["t", 133, 7, "3 parts", "b", 26]], "crop": [0, -10, 484, 271]}],
+    ["Look at 1 whole in the orange row and the green row. How many equal parts?", {"k": "own", "marks": [["ring", 64, 106, 138, 49], ["ring", 64, 193, 138, 49], ["t", 133, 7, "3 parts", "b", 26], ["t", 133, 94, "? parts", "b", 26], ["t", 133, 181, "? parts", "b", 26]], "crop": [0, -10, 484, 271]}],
+    ["Orange has 5 parts in 1 whole. Green has 10 parts in 1 whole.", {"k": "own", "marks": [["ring", 64, 106, 138, 49], ["ring", 64, 193, 138, 49], ["t", 133, 7, "3 parts", "b", 26], ["t", 133, 94, "5 parts", "b", 26], ["t", 133, 181, "10 parts", "b", 26]], "crop": [0, -10, 484, 271]}],
+    ["So look down the 3 rows. Write what is the same and what is different.", {"k": "own", "marks": [["t", 133, 7, "3 parts", "b", 26], ["t", 133, 94, "5 parts", "b", 26], ["t", 133, 181, "10 parts", "b", 26]], "crop": [0, -10, 484, 271]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the other name for 5/4.",
+  "steps": [
+   "Count in fourths from 0.",
+   "4/4 is the same point as 1 whole.",
+   "Count 1 more fourth to get to 5/4.",
+   "So 5/4 is 1 whole and 1 fourth: 5/4 = 1 1/4."
+  ],
+  "why": "The 2 lines match, so 1 point can have 2 names.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "1 more fourth.",
+   "5 fourths is 1 and 1 fourth."
+  ],
+  "answer": "5/4 = 1 1/4.",
+  "pic": {
+   "fp": "1qf8kzh",
+   "make": [
+    ["Make a floor number line from 0 to 2. Each step is 1 fourth.", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 2]}],
+    ["Walk 4 steps from 0. Where are you?", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 2], "jumps": [[0.0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"]]}],
+    ["You are at 1 whole. Walk 1 more fourth. This is 5 fourths.", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 2], "jumps": [[0.0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"], [1, 1.25, "1/4"]], "pts": [[1.25, "5/4", "o"]]}],
+    ["How far past 1 are you? Say the whole number and the fraction.", "="]
+   ],
+   "see": [
+    ["Look at the 2 lines. The top line shows wholes. The bottom line shows fourths.", {"k": "own", "marks": [["fill", 350, -6, 76, 74, "w"], ["t", 390, 40, "?", "b", 28]]}],
+    ["Find 4/4 on the bottom line. Look up. 4/4 is the same as 1 whole.", {"k": "own", "marks": [["fill", 350, -6, 76, 74, "w"], ["t", 390, 40, "?", "b", 28], ["ring", 300, 232, 40, 64], ["ring", 303, 36, 34, 32]]}],
+    ["Go 1 more fourth on the bottom line. This is 5/4.", {"k": "own", "marks": [["fill", 350, -6, 76, 74, "w"], ["t", 390, 40, "?", "b", 28], ["arrow", 320, 186, 386, 186, "r"], ["t", 350, 152, "+ 1/4", "r", 28], ["ring", 370, 232, 40, 64]]}],
+    ["Look up at the top line. How far is this point past 1?", {"k": "own", "marks": [["fill", 350, -6, 76, 74, "w"], ["t", 390, 40, "?", "b", 28], ["arrow", 320, 112, 386, 112, "r"], ["t", 353, 142, "?", "r", 28], ["ring", 303, 36, 34, 32], ["ring", 370, 232, 40, 64]]}],
+    ["It is 1 fourth past 1.", {"k": "own", "marks": [["fill", 350, -6, 76, 74, "w"], ["t", 390, 40, "?", "b", 28], ["arrow", 320, 112, 386, 112, "r"], ["t", 353, 146, "1/4", "r", 28], ["ring", 303, 36, 34, 32], ["ring", 370, 232, 40, 64]]}],
+    ["So write the other name for 5/4: a whole number and a fraction.", {"k": "own", "marks": [["fill", 350, -6, 76, 74, "w"], ["t", 390, 40, "?", "b", 28], ["ring", 370, 232, 40, 64]]}]
+   ]
+  },
+  "fill": ["1 1/4", "1 1/4"]
+ },
+ "wedo-1": {
+  "goal": "We find: the improper fraction for each picture.",
+  "steps": [
+   "Blue: 1 whole has 2 equal parts. The denominator is 2.",
+   "Orange: 1 whole has 4 equal parts. The denominator is 4.",
+   "Count every colored part. Write this number on top.",
+   "So the fractions are 5/2 and 9/4."
+  ],
+  "why": "The denominator is the parts in 1 whole. The numerator counts all the colored parts.",
+  "say": [
+   "Count the parts in 1 whole.",
+   "Count all the colored parts.",
+   "5 halves and 9 fourths."
+  ],
+  "answer": "The improper fractions are 5/2 and 9/4.",
+  "pic": {
+   "fp": "oyr948",
+   "make": [
+    ["Make the top picture with half pieces.", [{"k": "own", "h": 150, "crop": [0, 0, 426, 84]}, {"k": "frac", "items": [[5, 2, "", "o"]]}]],
+    ["Make the bottom picture with fourth pieces.", [{"k": "own", "h": 150, "crop": [0, 87, 426, 84]}, {"k": "frac", "items": [[5, 2, "", "o"], [9, 4, "", "g"]]}]],
+    ["Look at 1 whole strip in each row. How many pieces fill it?", {"k": "frac", "items": [[5, 2, "", "o"], [9, 4, "", "g"]]}],
+    ["2 halves fill 1 whole. 4 fourths fill 1 whole.", {"k": "frac", "items": [[5, 2, "halves", "o"], [9, 4, "fourths", "g"]]}],
+    ["Now count all the pieces in each row.", {"k": "frac", "items": [[5, 2, "? halves", "o"], [9, 4, "? fourths", "g"]]}]
+   ],
+   "see": [
+    ["Look at 1 whole blue bar. How many equal parts?", {"k": "own", "marks": [["ring", 66, 15, 118, 57]]}],
+    ["There are 2 equal parts in 1 whole. The bottom number is 2.", {"k": "own", "marks": [["ring", 66, 15, 118, 57], ["t", 32, 64, "2", "b", 36]]}],
+    ["Look at 1 whole orange bar. How many equal parts?", {"k": "own", "marks": [["ring", 66, 102, 118, 57], ["t", 32, 64, "2", "b", 36]]}],
+    ["There are 4 equal parts in 1 whole. The bottom number is 4.", {"k": "own", "marks": [["ring", 66, 102, 118, 57], ["t", 32, 64, "2", "b", 36], ["t", 32, 151, "4", "b", 36]]}],
+    ["Start to count the colored parts. Count in all the bars. Do not count white parts.", {"k": "own", "marks": [["t", 32, 64, "2", "b", 36], ["t", 32, 151, "4", "b", 36], ["t", 97.5, 43.5, "1", "n", 26], ["t", 152.5, 43.5, "2", "n", 26], ["t", 217.5, 43.5, "3", "n", 26], ["t", 83.75, 130.5, "1", "n", 26], ["t", 111.25, 130.5, "2", "n", 26], ["t", 138.75, 130.5, "3", "n", 26]]}],
+    ["So count to the last colored part in each row. Write the 2 top numbers.", {"k": "own", "marks": [["t", 32, 64, "2", "b", 36], ["t", 32, 151, "4", "b", 36], ["t", 97.5, 43.5, "1", "n", 26], ["t", 152.5, 43.5, "2", "n", 26], ["t", 217.5, 43.5, "3", "n", 26], ["t", 83.75, 130.5, "1", "n", 26], ["t", 111.25, 130.5, "2", "n", 26], ["t", 138.75, 130.5, "3", "n", 26], ["ring", 11, 4, 42, 37], ["ring", 11, 91, 42, 37]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 66, 15, 118, 57], ["t", 32, 64, "2", "b", 36]]},
+    {"k": "own", "marks": [["ring", 66, 102, 118, 57], ["t", 32, 64, "2", "b", 36], ["t", 32, 151, "4", "b", 36]]},
+    {"k": "own", "marks": [["t", 32, 64, "2", "b", 36], ["t", 32, 151, "4", "b", 36], ["t", 97.5, 43.5, "1", "n", 26], ["t", 152.5, 43.5, "2", "n", 26], ["t", 217.5, 43.5, "3", "n", 26], ["t", 83.75, 130.5, "1", "n", 26], ["t", 111.25, 130.5, "2", "n", 26], ["t", 138.75, 130.5, "3", "n", 26]]},
+    {"k": "own", "marks": [["t", 32, 64.2, "2", "b", 34], ["t", 32, 151.2, "4", "b", 34], ["t", 32, 22.7, "5", "b", 30], ["t", 32, 109.7, "9", "b", 30], ["t", 97.5, 43.5, "1", "n", 26], ["t", 152.5, 43.5, "2", "n", 26], ["t", 217.5, 43.5, "3", "n", 26], ["t", 272.5, 43.5, "4", "n", 26], ["t", 337.5, 43.5, "5", "n", 26], ["t", 83.75, 130.5, "1", "n", 26], ["t", 111.25, 130.5, "2", "n", 26], ["t", 138.75, 130.5, "3", "n", 26], ["t", 166.25, 130.5, "4", "n", 26], ["t", 203.75, 130.5, "5", "n", 26], ["t", 231.25, 130.5, "6", "n", 26], ["t", 258.75, 130.5, "7", "n", 26], ["t", 286.25, 130.5, "8", "n", 26], ["t", 323.75, 130.5, "9", "n", 26]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the improper fraction for each picture.",
+  "steps": [
+   "Blue: 1 whole has 3 equal parts. The denominator is 3.",
+   "Orange: 1 whole has 5 equal parts. The denominator is 5.",
+   "Count every colored part. Write this number on top.",
+   "So the fractions are 8/3 and 12/5."
+  ],
+  "why": "The denominator is the parts in 1 whole. The numerator counts all the colored parts.",
+  "say": [
+   "Count the parts in 1 whole.",
+   "Count all the colored parts.",
+   "8 thirds and 12 fifths."
+  ],
+  "answer": "The improper fractions are 8/3 and 12/5.",
+  "pic": {
+   "fp": "oyr948",
+   "make": [
+    ["Make the top picture with third pieces.", [{"k": "own", "h": 150, "crop": [0, 0, 426, 84]}, {"k": "frac", "items": [[8, 3, "", "o"]]}]],
+    ["Make the bottom picture with fifth pieces.", [{"k": "own", "h": 150, "crop": [0, 87, 426, 84]}, {"k": "frac", "items": [[8, 3, "", "o"], [12, 5, "", "g"]]}]],
+    ["Look at 1 whole strip in each row. How many pieces fill it?", {"k": "frac", "items": [[8, 3, "", "o"], [12, 5, "", "g"]]}],
+    ["3 thirds fill 1 whole. 5 fifths fill 1 whole.", {"k": "frac", "items": [[8, 3, "thirds", "o"], [12, 5, "fifths", "g"]]}],
+    ["Now count all the pieces in each row.", {"k": "frac", "items": [[8, 3, "? thirds", "o"], [12, 5, "? fifths", "g"]]}]
+   ],
+   "see": [
+    ["Look at 1 whole blue bar. How many equal parts?", {"k": "own", "marks": [["ring", 66, 15, 118, 57]]}],
+    ["There are 3 equal parts in 1 whole. The bottom number is 3.", {"k": "own", "marks": [["ring", 66, 15, 118, 57], ["t", 32, 64, "3", "b", 36]]}],
+    ["Look at 1 whole orange bar. How many equal parts?", {"k": "own", "marks": [["ring", 66, 102, 118, 57], ["t", 32, 64, "3", "b", 36]]}],
+    ["There are 5 equal parts in 1 whole. The bottom number is 5.", {"k": "own", "marks": [["ring", 66, 102, 118, 57], ["t", 32, 64, "3", "b", 36], ["t", 32, 151, "5", "b", 36]]}],
+    ["Start to count the colored parts. Count in all the bars. Do not count white parts.", {"k": "own", "marks": [["t", 32, 64, "3", "b", 36], ["t", 32, 151, "5", "b", 36], ["t", 88.33333333333333, 43.5, "1", "n", 26], ["t", 125.0, 43.5, "2", "n", 26], ["t", 161.66666666666669, 43.5, "3", "n", 26], ["t", 81.0, 130.5, "1", "n", 26], ["t", 103.0, 130.5, "2", "n", 26], ["t", 125.0, 130.5, "3", "n", 26]]}],
+    ["So count to the last colored part in each row. Write the 2 top numbers.", {"k": "own", "marks": [["t", 32, 64, "3", "b", 36], ["t", 32, 151, "5", "b", 36], ["t", 88.33333333333333, 43.5, "1", "n", 26], ["t", 125.0, 43.5, "2", "n", 26], ["t", 161.66666666666669, 43.5, "3", "n", 26], ["t", 81.0, 130.5, "1", "n", 26], ["t", 103.0, 130.5, "2", "n", 26], ["t", 125.0, 130.5, "3", "n", 26], ["ring", 11, 4, 42, 37], ["ring", 11, 91, 42, 37]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 66, 15, 118, 57], ["t", 32, 64, "3", "b", 36]]},
+    {"k": "own", "marks": [["ring", 66, 102, 118, 57], ["t", 32, 64, "3", "b", 36], ["t", 32, 151, "5", "b", 36]]},
+    {"k": "own", "marks": [["t", 32, 64, "3", "b", 36], ["t", 32, 151, "5", "b", 36], ["t", 88.33333333333333, 43.5, "1", "n", 26], ["t", 125.0, 43.5, "2", "n", 26], ["t", 161.66666666666669, 43.5, "3", "n", 26], ["t", 81.0, 130.5, "1", "n", 26], ["t", 103.0, 130.5, "2", "n", 26], ["t", 125.0, 130.5, "3", "n", 26]]},
+    {"k": "own", "marks": [["t", 32, 64.2, "3", "b", 34], ["t", 32, 151.2, "5", "b", 34], ["t", 32, 22.7, "8", "b", 30], ["t", 32, 109.7, "12", "b", 30], ["t", 88.33333333333333, 43.5, "1", "n", 26], ["t", 125.0, 43.5, "2", "n", 26], ["t", 161.66666666666666, 43.5, "3", "n", 26], ["t", 208.33333333333334, 43.5, "4", "n", 26], ["t", 245.0, 43.5, "5", "n", 26], ["t", 281.66666666666663, 43.5, "6", "n", 26], ["t", 328.3333333333333, 43.5, "7", "n", 26], ["t", 365.0, 43.5, "8", "n", 26], ["t", 81.0, 130.5, "1", "n", 24], ["t", 103.0, 130.5, "2", "n", 24], ["t", 125.0, 130.5, "3", "n", 24], ["t", 147.0, 130.5, "4", "n", 24], ["t", 169.0, 130.5, "5", "n", 24], ["t", 201.0, 130.5, "6", "n", 24], ["t", 223.0, 130.5, "7", "n", 24], ["t", 245.0, 130.5, "8", "n", 24], ["t", 267.0, 130.5, "9", "n", 24], ["t", 289.0, 130.5, "10", "n", 20], ["t", 321.0, 130.5, "11", "n", 20], ["t", 343.0, 130.5, "12", "n", 20]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 7/6 the same as 2?",
+  "steps": [
+   "6/6 is 1 whole.",
+   "7/6 is 1 more sixth than 6/6.",
+   "2 wholes is 12/6, because 6 + 6 = 12.",
+   "So 7/6 is 1 and 1/6, not 2. Circle Disagree."
+  ],
+  "why": "1 more sixth is only 1 more part. It is not 1 more whole.",
+  "say": [
+   "6 sixths make 1 whole.",
+   "7 sixths is 1 and 1 sixth.",
+   "2 wholes is 12 sixths."
+  ],
+  "answer": "Disagree. 7/6 is 1 and 1/6, not 2.",
+  "pic": {
+   "fp": "13c9sb",
+   "make": [
+    ["Put 6 sixth pieces on a whole strip. Is the strip full?", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "w"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"]]}]}],
+    ["Yes. 6/6 is 1 whole. Take 1 more sixth. This is 7/6.", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "w"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"]]}, {"parts": [[1, "1/6", "g"]]}]}],
+    ["Put it on a new strip. Are there 2 full strips now?", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "w"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"]]}, {"parts": [[1, "1/6", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the number line. It goes up in sixths.", {"k": "own", "crop": [0, -84, 720, 194]}],
+    ["Find 1 on the line. 6/6 is the same as 1 whole.", {"k": "own", "marks": [["ring", 338, 50, 44, 36], ["t", 340, -46, "6/6 = 1 whole", "b", 26]], "crop": [0, -84, 720, 194]}],
+    ["Jump 1 more sixth. This is 7/6.", {"k": "own", "marks": [["ring", 338, 50, 44, 36], ["t", 340, -46, "6/6 = 1 whole", "b", 26], ["path", "M360 2 Q387 -22 415 2", "r"], ["ring", 396, 47, 38, 59]], "crop": [0, -84, 720, 194]}],
+    ["Now look at the end of the line. How many sixths make 2 wholes?", {"k": "own", "marks": [["ring", 338, 50, 44, 36], ["t", 340, -46, "6/6 = 1 whole", "b", 26], ["path", "M360 2 Q387 -22 415 2", "r"], ["ring", 396, 47, 38, 59], ["ring", 664, 47, 54, 59], ["t", 610, -46, "? = 2 wholes", "b", 26]], "crop": [0, -84, 720, 194]}],
+    ["12 sixths make 2 wholes.", {"k": "own", "marks": [["ring", 338, 50, 44, 36], ["t", 340, -46, "6/6 = 1 whole", "b", 26], ["path", "M360 2 Q387 -22 415 2", "r"], ["ring", 396, 47, 38, 59], ["ring", 664, 47, 54, 59], ["t", 605, -46, "12/6 = 2 wholes", "b", 26]], "crop": [0, -84, 720, 194]}],
+    ["So is 7/6 the same as 2? Circle Agree or Disagree. Then finish the sentence.", [{"k": "own", "marks": [["ring", 338, 50, 44, 36], ["t", 340, -46, "6/6 = 1 whole", "b", 26], ["path", "M360 2 Q387 -22 415 2", "r"], ["ring", 396, 47, 38, 59], ["t", 605, -46, "12/6 = 2 wholes", "b", 26]], "crop": [0, -84, 720, 194]}, {"k": "cards", "items": ["Agree", "Disagree", "7/6 = 1 and ?"]}]]
+   ]
+  },
+  "fill": ["1/6"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Jaber right about 2 improper fractions?",
+  "steps": [
+   "8/13: 8 is less than 13. Not improper.",
+   "7/4: 7 is bigger than 4. Improper.",
+   "1/7: 1 is less than 7. Not improper.",
+   "26/9: 26 is bigger than 9. Improper.",
+   "5/5: the numbers are the same. It is 1 whole. Improper.",
+   "So there are 3 improper fractions. Circle No: Jaber is not right."
+  ],
+  "why": "An improper fraction is 1 whole or more. 5/5 is 1 whole, so it counts too.",
+  "say": [
+   "Same or bigger on top: improper.",
+   "7 fourths, 26 ninths, 5 fifths.",
+   "There are 3."
+  ],
+  "answer": "No. There are 3 improper fractions: 7/4, 26/9 and 5/5.",
+  "pic": {
+   "fp": "p7bvrv",
+   "make": [
+    ["Put 5 fifth pieces under a whole strip. Do they fill it?", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "w"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}]}],
+    ["Put 7 fourth pieces under a whole strip. Do they fill it?", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}],
+    ["Put 1 seventh piece under a whole strip. Does it fill it?", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "w"]]}, {"parts": [[1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Now try 8/13 and 26/9. Which pieces fill 1 whole or more?", {"k": "bar", "rows": [{"parts": [[117, "1 whole", "w"]]}, {"parts": [[72, "8/13", "o"]]}, {"parts": [[338, "26/9", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the cards. Improper means the top number is the same as the bottom number, or bigger.", {"k": "own", "crop": [-6, -6, 483, 120]}],
+    ["Look at 8/13. Do 8 parts fill 1 whole of 13 parts?", [{"k": "own", "marks": [["ring", 1, 1, 86.8, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[8, 13]]}]],
+    ["Look at 7/4. Do 7 parts fill 1 whole of 4 parts?", [{"k": "own", "marks": [["ring", 99.8, 1, 82.5, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[7, 4]]}]],
+    ["Look at 1/7. Does 1 part fill 1 whole of 7 parts?", [{"k": "own", "marks": [["ring", 194.3, 1, 82.5, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[1, 7]]}]],
+    ["Look at 26/9. Do 26 parts fill 1 whole of 9 parts?", [{"k": "own", "marks": [["ring", 288.8, 1, 86.8, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[26, 9]]}]],
+    ["Look at 5/5. Do 5 parts fill 1 whole of 5 parts?", [{"k": "own", "marks": [["ring", 387.6, 1, 82.5, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[5, 5]]}]],
+    ["So count the improper fractions. Circle Yes or No. Then write the number.", [{"k": "own", "crop": [-6, -6, 483, 120]}, {"k": "cards", "items": ["Yes", "No", "? improper fractions"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-0": {
+  "goal": "We find: how many wholes 4/4 and 8/4 make.",
+  "steps": [
+   "1 whole bar has 4 fourths.",
+   "4/4 fills the first bar, with no parts left.",
+   "8/4 is 2 groups of 4 fourths.",
+   "So 4/4 = 1 whole and 8/4 = 2 wholes."
+  ],
+  "why": "Each group of 4 fourths fills 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "8 fourths make 2 wholes."
+  ],
+  "answer": "4/4 = 1 whole. 8/4 = 2 wholes.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Take a whole strip. How many fourth pieces fill it?", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "? fourths"]]}]}],
+    ["4 fourth pieces fill the strip.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "under": [[0, 3, "4 fourths"]]}]}],
+    ["Now take 8 fourth pieces. Fill as many strips as you can. Count the full strips.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the bars. Every part is 1 fourth.", {"k": "own"}],
+    ["Look at 1 full bar. How many fourths are in it?", {"k": "own", "marks": [["ring", 136, 19, 118, 66], ["t", 64, 52, "? fourths", "b", 25]]}],
+    ["There are 4 fourths in 1 full bar.", {"k": "own", "marks": [["ring", 136, 19, 118, 66], ["t", 64, 52, "4 fourths", "b", 25]]}],
+    ["Look at 8/4. Ring the first 4 fourths. Are there more fourths?", {"k": "own", "marks": [["t", 64, 52, "4 fourths", "b", 25], ["ring", 66, 137, 118, 66]]}],
+    ["So count the full bars for 4/4 and for 8/4. Write the 2 numbers.", {"k": "own", "marks": [["ring", 381, 20, 61, 61], ["ring", 431, 138, 61, 61]]}]
+   ]
+  },
+  "box": ["1", "2"]
+ },
+ "youdo-3": {
+  "goal": "We find: how to shade 5/3 and 8/5.",
+  "steps": [
+   "5/3: 3 thirds fill 1 whole bar.",
+   "5 − 3 = 2. Shade 2 thirds in the next bar.",
+   "8/5: 5 fifths fill 1 whole bar.",
+   "8 − 5 = 3. Shade 3 fifths in the next bar.",
+   "So 5/3 is 1 whole and 2 thirds. 8/5 is 1 whole and 3 fifths."
+  ],
+  "why": "The denominator says how many parts fill 1 whole. The other parts go in the next bar.",
+  "say": [
+   "Fill 1 whole bar first.",
+   "Then shade the other parts.",
+   "5 thirds. 8 fifths."
+  ],
+  "answer": "5/3: shade 1 whole bar and 2 thirds. 8/5: shade 1 whole bar and 3 fifths.",
+  "pic": {
+   "fp": "dpptda",
+   "make": [
+    ["Take 5 third pieces. How many pieces fill 1 whole strip?", {"k": "bar", "rows": [{"parts": [[3, "1 whole", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}]}],
+    ["3 pieces fill 1 strip. Put the other pieces on the next strip.", {"k": "bar", "rows": [{"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "? thirds"]]}, {"parts": [[1, "1/3", "o"], [1, "1/3", "o"]]}]}],
+    ["Take 8 fifth pieces. How many pieces fill 1 whole strip?", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]]}]}],
+    ["5 pieces fill 1 strip. Put the other pieces on the next strip.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "? fifths"]]}, {"parts": [[1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at 5/3. How many thirds are in 1 bar?", {"k": "own", "marks": [["ring", 11, 45, 36, 35], ["ring", 59, 14, 149, 59]]}],
+    ["There are 3 thirds in 1 bar. Shade the first bar and count.", {"k": "own", "marks": [["fill", 64.5, 19.5, 44.666666666666664, 48, "o"], ["fill", 111.16666666666666, 19.5, 44.666666666666664, 48, "o"], ["fill", 157.83333333333331, 19.5, 44.666666666666664, 48, "o"], ["t", 86.83333333333333, 43.5, "1", "n", 26], ["t", 133.5, 43.5, "2", "n", 26], ["t", 180.16666666666669, 43.5, "3", "n", 26]]}],
+    ["Look at 8/5. How many fifths are in 1 bar?", {"k": "own", "marks": [["fill", 64.5, 19.5, 44.666666666666664, 48, "o"], ["fill", 111.16666666666666, 19.5, 44.666666666666664, 48, "o"], ["fill", 157.83333333333331, 19.5, 44.666666666666664, 48, "o"], ["t", 86.83333333333333, 43.5, "1", "n", 26], ["t", 133.5, 43.5, "2", "n", 26], ["t", 180.16666666666669, 43.5, "3", "n", 26], ["ring", 11, 132, 36, 35], ["ring", 59, 101, 149, 59]]}],
+    ["There are 5 fifths in 1 bar. Shade the first bar and count.", {"k": "own", "marks": [["fill", 64.5, 19.5, 44.666666666666664, 48, "o"], ["fill", 111.16666666666666, 19.5, 44.666666666666664, 48, "o"], ["fill", 157.83333333333331, 19.5, 44.666666666666664, 48, "o"], ["t", 86.83333333333333, 43.5, "1", "n", 26], ["t", 133.5, 43.5, "2", "n", 26], ["t", 180.16666666666669, 43.5, "3", "n", 26], ["fill", 64.5, 106.5, 26.0, 48, "o"], ["fill", 92.5, 106.5, 26.0, 48, "o"], ["fill", 120.5, 106.5, 26.0, 48, "o"], ["fill", 148.5, 106.5, 26.0, 48, "o"], ["fill", 176.5, 106.5, 26.0, 48, "o"], ["t", 77.5, 130.5, "1", "n", 26], ["t", 105.5, 130.5, "2", "n", 26], ["t", 133.5, 130.5, "3", "n", 26], ["t", 161.5, 130.5, "4", "n", 26], ["t", 189.5, 130.5, "5", "n", 26]]}],
+    ["So count on in the next bars. Shade until you have 5 thirds and 8 fifths.", {"k": "own", "marks": [["fill", 64.5, 19.5, 44.666666666666664, 48, "o"], ["fill", 111.16666666666666, 19.5, 44.666666666666664, 48, "o"], ["fill", 157.83333333333331, 19.5, 44.666666666666664, 48, "o"], ["t", 86.83333333333333, 43.5, "1", "n", 26], ["t", 133.5, 43.5, "2", "n", 26], ["t", 180.16666666666669, 43.5, "3", "n", 26], ["fill", 64.5, 106.5, 26.0, 48, "o"], ["fill", 92.5, 106.5, 26.0, 48, "o"], ["fill", 120.5, 106.5, 26.0, 48, "o"], ["fill", 148.5, 106.5, 26.0, 48, "o"], ["fill", 176.5, 106.5, 26.0, 48, "o"], ["t", 77.5, 130.5, "1", "n", 26], ["t", 105.5, 130.5, "2", "n", 26], ["t", 133.5, 130.5, "3", "n", 26], ["t", 161.5, 130.5, "4", "n", 26], ["t", 189.5, 130.5, "5", "n", 26], ["t", 289, 43.5, "?", "b", 26], ["t", 289, 130.5, "?", "b", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 11, 45, 36, 35], ["ring", 59, 14, 149, 59]]},
+    {"k": "own", "marks": [["fill", 64.5, 19.5, 44.666666666666664, 48, "o"], ["fill", 111.16666666666666, 19.5, 44.666666666666664, 48, "o"], ["fill", 157.83333333333331, 19.5, 44.666666666666664, 48, "o"], ["t", 86.83333333333333, 43.5, "1", "n", 26], ["t", 133.5, 43.5, "2", "n", 26], ["t", 180.16666666666669, 43.5, "3", "n", 26]]},
+    {"k": "own", "marks": [["fill", 64.5, 19.5, 44.666666666666664, 48, "o"], ["fill", 111.16666666666666, 19.5, 44.666666666666664, 48, "o"], ["fill", 157.83333333333331, 19.5, 44.666666666666664, 48, "o"], ["t", 86.83333333333333, 43.5, "1", "n", 26], ["t", 133.5, 43.5, "2", "n", 26], ["t", 180.16666666666669, 43.5, "3", "n", 26], ["ring", 11, 132, 36, 35], ["ring", 59, 101, 149, 59]]},
+    {"k": "own", "marks": [["fill", 64.5, 19.5, 44.666666666666664, 48, "o"], ["fill", 111.16666666666666, 19.5, 44.666666666666664, 48, "o"], ["fill", 157.83333333333331, 19.5, 44.666666666666664, 48, "o"], ["t", 86.83333333333333, 43.5, "1", "n", 26], ["t", 133.5, 43.5, "2", "n", 26], ["t", 180.16666666666669, 43.5, "3", "n", 26], ["fill", 64.5, 106.5, 26.0, 48, "o"], ["fill", 92.5, 106.5, 26.0, 48, "o"], ["fill", 120.5, 106.5, 26.0, 48, "o"], ["fill", 148.5, 106.5, 26.0, 48, "o"], ["fill", 176.5, 106.5, 26.0, 48, "o"], ["t", 77.5, 130.5, "1", "n", 26], ["t", 105.5, 130.5, "2", "n", 26], ["t", 133.5, 130.5, "3", "n", 26], ["t", 161.5, 130.5, "4", "n", 26], ["t", 189.5, 130.5, "5", "n", 26]]},
+    {"k": "own", "marks": [["fill", 64.5, 19.5, 44.666666666666664, 48, "o"], ["fill", 111.16666666666666, 19.5, 44.666666666666664, 48, "o"], ["fill", 157.83333333333331, 19.5, 44.666666666666664, 48, "o"], ["t", 86.83333333333333, 43.5, "1", "n", 26], ["t", 133.5, 43.5, "2", "n", 26], ["t", 180.16666666666669, 43.5, "3", "n", 26], ["fill", 64.5, 106.5, 26.0, 48, "o"], ["fill", 92.5, 106.5, 26.0, 48, "o"], ["fill", 120.5, 106.5, 26.0, 48, "o"], ["fill", 148.5, 106.5, 26.0, 48, "o"], ["fill", 176.5, 106.5, 26.0, 48, "o"], ["t", 77.5, 130.5, "1", "n", 26], ["t", 105.5, 130.5, "2", "n", 26], ["t", 133.5, 130.5, "3", "n", 26], ["t", 161.5, 130.5, "4", "n", 26], ["t", 189.5, 130.5, "5", "n", 26], ["fill", 214.5, 19.5, 44.67, 48, "b"], ["t", 236.8, 43.5, "4", "n", 26], ["fill", 261.17, 19.5, 44.67, 48, "b"], ["t", 283.47, 43.5, "5", "n", 26], ["fill", 214.5, 106.5, 26, 48, "b"], ["t", 227.5, 130.5, "6", "n", 26], ["fill", 242.5, 106.5, 26, 48, "b"], ["t", 255.5, 130.5, "7", "n", 26], ["fill", 270.5, 106.5, 26, 48, "b"], ["t", 283.5, 130.5, "8", "n", 26]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: who is right, Dhiyab or Khadija?",
+  "steps": [
+   "Count the full bars: 3. The last bar has 2 thirds.",
+   "This is 3 2/3. It matches Dhiyab.",
+   "Count every blue third: 3 + 3 + 3 + 2 = 11.",
+   "This is 11/3. It matches Khadija.",
+   "So circle Both: 11/3 = 3 2/3."
+  ],
+  "why": "One amount can have 2 names: a mixed number and an improper fraction.",
+  "say": [
+   "3 wholes and 2 thirds.",
+   "11 thirds.",
+   "They are the same amount."
+  ],
+  "answer": "Both are right: 11/3 = 3 2/3.",
+  "pic": {
+   "fp": "uxjtff",
+   "make": [
+    ["Take 11 third pieces.", {"k": "bar", "rows": [{"parts": [[3, "1 whole", "w"]]}, {"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}]}],
+    ["3 pieces fill 1 whole strip. Fill more strips. How many are full?", {"k": "bar", "rows": [{"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}, {"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}]}],
+    ["3 strips are full. 2 thirds are on the next strip.", {"k": "frac", "items": [[11, 3, "3 and 2/3"]]}],
+    ["Did we add pieces or take pieces away? Is it still 11 thirds?", "="]
+   ],
+   "see": [
+    ["Look at the bars. Each bar has 3 equal parts. The parts are thirds.", {"k": "own", "crop": [56, -28, 418, 132]}],
+    ["Check Dhiyab. How many bars are full? How many thirds are in the last bar?", {"k": "own", "marks": [["ring", 66, 14, 98, 59], ["ring", 166, 14, 98, 59], ["ring", 266, 14, 98, 59], ["t", 215, -8, "? full bars", "b", 28], ["t", 415, -8, "? thirds", "b", 28], ["ring", 366, 14, 98, 59]], "crop": [56, -28, 418, 132]}],
+    ["3 bars are full. 2 thirds are in the last bar.", {"k": "own", "marks": [["ring", 66, 14, 98, 59], ["ring", 166, 14, 98, 59], ["ring", 266, 14, 98, 59], ["t", 215, -8, "3 full bars", "b", 28], ["t", 415, -8, "2 thirds", "b", 28], ["ring", 366, 14, 98, 59]], "crop": [56, -28, 418, 132]}],
+    ["Check Khadija. Count every blue third in all the bars.", {"k": "own", "marks": [["t", 85.0, 43.5, "1", "n", 26], ["t", 115.0, 43.5, "2", "n", 26], ["t", 145.0, 43.5, "3", "n", 26], ["t", 415, 85, "? thirds", "b", 28], ["t", 215, -8, "3 full bars", "b", 28], ["t", 415, -8, "2 thirds", "b", 28]], "crop": [56, -28, 418, 132]}],
+    ["There are 11 blue thirds.", {"k": "own", "marks": [["t", 85.0, 43.5, "1", "n", 26], ["t", 115.0, 43.5, "2", "n", 26], ["t", 145.0, 43.5, "3", "n", 26], ["t", 185.0, 43.5, "4", "n", 26], ["t", 215.0, 43.5, "5", "n", 26], ["t", 245.0, 43.5, "6", "n", 26], ["t", 285.0, 43.5, "7", "n", 26], ["t", 315.0, 43.5, "8", "n", 26], ["t", 345.0, 43.5, "9", "n", 26], ["t", 385.0, 43.5, "10", "n", 26], ["t", 415.0, 43.5, "11", "n", 26], ["t", 415, 85, "11 thirds", "b", 28], ["t", 215, -8, "3 full bars", "b", 28], ["t", 415, -8, "2 thirds", "b", 28]], "crop": [56, -28, 418, 132]}],
+    ["So look at what each child says. Circle who is right.", [{"k": "own", "marks": [["t", 85.0, 43.5, "1", "n", 26], ["t", 115.0, 43.5, "2", "n", 26], ["t", 145.0, 43.5, "3", "n", 26], ["t", 185.0, 43.5, "4", "n", 26], ["t", 215.0, 43.5, "5", "n", 26], ["t", 245.0, 43.5, "6", "n", 26], ["t", 285.0, 43.5, "7", "n", 26], ["t", 315.0, 43.5, "8", "n", 26], ["t", 345.0, 43.5, "9", "n", 26], ["t", 385.0, 43.5, "10", "n", 26], ["t", 415.0, 43.5, "11", "n", 26], ["t", 415, 85, "11 thirds", "b", 28], ["t", 215, -8, "3 full bars", "b", 28], ["t", 415, -8, "2 thirds", "b", 28]], "crop": [56, -28, 418, 132], "h": 170}, {"k": "cards", "items": [["Dhiyab", "3 2/3"], ["Khadija", "11/3"], "Both"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many wholes each fraction makes.",
+  "steps": [
+   "12/2: 2 halves make 1 whole. 12 ÷ 2 = 6.",
+   "12/4: 4 fourths make 1 whole. 12 ÷ 4 = 3.",
+   "12/6: 6 sixths make 1 whole. 12 ÷ 6 = 2.",
+   "So the wholes are 6, 3 and 2."
+  ],
+  "why": "The bottom number is the parts in 1 whole. Each group of that size is 1 whole.",
+  "say": [
+   "Make groups of the bottom number.",
+   "Each group is 1 whole.",
+   "6 wholes, 3 wholes, 2 wholes."
+  ],
+  "answer": "12/2 = 6 wholes, 12/4 = 3 wholes and 12/6 = 2 wholes.",
+  "pic": {
+   "fp": "3vc5zc",
+   "make": [
+    ["Take 12 counters. For 12/2, each counter is 1 half.", {"k": "gk", "p": [["cu", [[12, "b"]], {"per": 12}]]}],
+    ["12/2: 2 halves make 1 whole. Make groups of 2. Count the groups.", {"k": "gk", "p": [["cu", [[2, "r"], [10, "b"]], {"per": 12}]]}],
+    ["12/4: 4 fourths make 1 whole. Make groups of 4. Count the groups.", {"k": "gk", "p": [["cu", [[4, "r"], [8, "b"]], {"per": 12}]]}],
+    ["12/6: 6 sixths make 1 whole. Make groups of 6. Count the groups.", {"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 12}]]}]
+   ],
+   "see": [
+    ["Look at the 3 fractions. The bottom number tells how many parts make 1 whole.", {"k": "own"}],
+    ["12/2: 2 halves make 1 whole. How many groups of 2 are in 12?", [{"k": "own", "marks": [["ring", 4, 2, 64, 98]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "w"], [1, "1/2", "w"], [1, "1/2", "w"], [1, "1/2", "w"], [1, "1/2", "w"], [1, "1/2", "w"], [1, "1/2", "w"], [1, "1/2", "w"], [1, "1/2", "w"], [1, "1/2", "w"]], "under": [[0, 1, "1 whole"]]}]}]],
+    ["12/4: 4 fourths make 1 whole. How many groups of 4 are in 12?", [{"k": "own", "marks": [["ring", 347, 2, 64, 98]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"], [1, "1/4", "w"]], "under": [[0, 3, "1 whole"]]}]}]],
+    ["12/6: 6 sixths make 1 whole. How many groups of 6 are in 12?", [{"k": "own", "marks": [["ring", 175.5, 116, 64, 98]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"], [1, "1/6", "w"]], "under": [[0, 5, "1 whole"]]}]}]],
+    ["So write how many wholes each fraction makes.", {"k": "own", "marks": [["ring", 109, 20, 61, 61], ["ring", 452, 20, 61, 61], ["ring", 280.5, 134, 61, 61]]}]
+   ]
+  },
+  "box": ["6", "3", "2"]
+ },
+ "youdo-5": {
+  "goal": "We find: how many wholes each fraction makes.",
+  "steps": [
+   "15/3: 3 thirds make 1 whole. 15 ÷ 3 = 5.",
+   "15/5: 5 fifths make 1 whole. 15 ÷ 5 = 3.",
+   "20/10: 10 tenths make 1 whole. 20 ÷ 10 = 2.",
+   "So the wholes are 5, 3 and 2."
+  ],
+  "why": "The bottom number is the parts in 1 whole. Each group of that size is 1 whole.",
+  "say": [
+   "Make groups of the bottom number.",
+   "Each group is 1 whole.",
+   "5 wholes, 3 wholes, 2 wholes."
+  ],
+  "answer": "15/3 = 5 wholes, 15/5 = 3 wholes and 20/10 = 2 wholes.",
+  "pic": {
+   "fp": "3vc5zc",
+   "make": [
+    ["Take 15 counters. For 15/3, each counter is 1 third.", {"k": "gk", "p": [["cu", [[15, "b"]], {"per": 15}]]}],
+    ["15/3: 3 thirds make 1 whole. Make groups of 3. Count the groups.", {"k": "gk", "p": [["cu", [[3, "r"], [12, "b"]], {"per": 15}]]}],
+    ["15/5: 5 fifths make 1 whole. Make groups of 5. Count the groups.", {"k": "gk", "p": [["cu", [[5, "r"], [10, "b"]], {"per": 15}]]}],
+    ["Take 20 counters. For 20/10, each counter is 1 tenth.", {"k": "gk", "p": [["cu", [[20, "b"]], {"per": 10}]]}],
+    ["20/10: 10 tenths make 1 whole. Make groups of 10. Count the groups.", {"k": "gk", "p": [["cu", [[10, "r"], [10, "b"]], {"per": 10}]]}]
+   ],
+   "see": [
+    ["Look at the 3 fractions. The bottom number tells how many parts make 1 whole.", {"k": "own"}],
+    ["15/3: 3 thirds make 1 whole. How many groups of 3 are in 15?", [{"k": "own", "marks": [["ring", 4, 2, 64, 98]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"], [1, "1/3", "w"]], "under": [[0, 2, "1 whole"]]}]}]],
+    ["15/5: 5 fifths make 1 whole. How many groups of 5 are in 15?", [{"k": "own", "marks": [["ring", 347, 2, 64, 98]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"], [1, "1/5", "w"]], "under": [[0, 4, "1 whole"]]}]}]],
+    ["20/10: 10 tenths make 1 whole. How many groups of 10 are in 20?", [{"k": "own", "marks": [["ring", 175.5, 116, 64, 98]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]], "under": [[0, 9, "1 whole"]]}]}]],
+    ["So write how many wholes each fraction makes.", {"k": "own", "marks": [["ring", 109, 20, 61, 61], ["ring", 452, 20, 61, 61], ["ring", 280.5, 134, 61, 61]]}]
+   ]
+  },
+  "box": ["5", "3", "2"]
+ },
+ "youdo-4": {
+  "goal": "We find: the missing fractions on the number line.",
+  "steps": [
+   "Each jump is 1 third. The denominator stays 3.",
+   "1 is 3 thirds: 3/3. The next jump is 4/3.",
+   "After 5/3 comes 6/3. This is 2 wholes.",
+   "Count on: 7/3, 8/3, 9/3. This is 3 wholes.",
+   "So the missing fractions are 3/3, 4/3, 6/3 and 9/3."
+  ],
+  "why": "We count in thirds, so only the top number goes up by 1.",
+  "say": [
+   "Count in thirds.",
+   "3 thirds make 1 whole.",
+   "6 thirds make 2 wholes."
+  ],
+  "answer": "The missing fractions are 3/3, 4/3, 6/3 and 9/3.",
+  "pic": {
+   "fp": "ibvpjj",
+   "make": [
+    ["Make a floor number line from 0 to 3. Each step is 1 third.", {"k": "line", "lo": 0, "hi": 3, "step": 0.3333333333333333, "lab": [0, 1, 2, 3]}],
+    ["Walk 2 steps. Say: 1 third, 2 thirds.", {"k": "line", "lo": 0, "hi": 3, "step": 0.3333333333333333, "lab": [0, 1, 2, 3], "jumps": [[0.0, 0.3333333333333333, "1/3"], [0.3333333333333333, 0.6666666666666666, "1/3"]], "pts": [[0.3333333333333333, "1/3", "o"], [0.6666666666666666, "2/3", "o"]]}],
+    ["Walk on. Say the thirds at every step. Only the top number counts on.", {"k": "line", "lo": 0, "hi": 3, "step": 0.3333333333333333, "lab": [0, 1, 2, 3], "jumps": [[0.0, 0.3333333333333333, "1/3"], [0.3333333333333333, 0.6666666666666666, "1/3"], [0.6666666666666666, 1.0, "1/3"], [1.0, 1.3333333333333333, "1/3"], [1.3333333333333333, 1.6666666666666667, "1/3"]], "pts": [[0.3333333333333333, "1/3", "o"], [0.6666666666666666, "2/3", "o"], [1, "?"], [1.3333333333333333, "?"], [1.6666666666666667, "5/3", "o"]]}],
+    ["Walk to 3. How many thirds are at 2? How many thirds are at 3?", {"k": "line", "lo": 0, "hi": 3, "step": 0.3333333333333333, "lab": [0, 1, 2, 3], "jumps": [[0.0, 0.3333333333333333, "1/3"], [0.3333333333333333, 0.6666666666666666, "1/3"], [0.6666666666666666, 1.0, "1/3"], [1.0, 1.3333333333333333, "1/3"], [1.3333333333333333, 1.6666666666666667, "1/3"], [1.6666666666666667, 2.0, "1/3"], [2.0, 2.3333333333333335, "1/3"], [2.3333333333333335, 2.6666666666666665, "1/3"], [2.6666666666666665, 3.0, "1/3"]], "pts": [[2, "?"], [3, "?"]]}]
+   ],
+   "see": [
+    ["Look at the number line. The labels count in thirds.", {"k": "own", "marks": [["ring", 78, 132, 38, 76], ["ring", 144, 132, 38, 76]], "crop": [0, 30, 660, 180]}],
+    ["Each jump is 1 more third. The bottom number stays 3.", {"k": "own", "marks": [["path", "M30 104 Q63 76 97 104", "r"], ["path", "M97 104 Q130 76 163 104", "r"], ["ring", 82, 177, 30, 32], ["ring", 148, 177, 30, 32]], "crop": [0, 30, 660, 180]}],
+    ["Jump on from 2/3. Say the thirds. What goes in the first 2 boxes?", {"k": "own", "marks": [["path", "M30 104 Q63 76 97 104", "r"], ["path", "M97 104 Q130 76 163 104", "r"], ["path", "M163 104 Q197 76 230 104", "r"], ["path", "M230 104 Q263 76 297 104", "r"], ["t", 230, 161, "?", "b", 28], ["t", 296.7, 161, "?", "b", 28]], "crop": [0, 30, 660, 180]}],
+    ["Check: the next jump must land on 5/3.", {"k": "own", "marks": [["path", "M30 104 Q63 76 97 104", "r"], ["path", "M97 104 Q130 76 163 104", "r"], ["path", "M163 104 Q197 76 230 104", "r"], ["path", "M230 104 Q263 76 297 104", "r"], ["path", "M297 104 Q330 76 363 104", "r"], ["t", 230, 161, "?", "b", 28], ["t", 296.7, 161, "?", "b", 28], ["ring", 344, 132, 38, 76]], "crop": [0, 30, 660, 180]}],
+    ["So keep jumping to 3. Write the fractions in the 4 boxes.", {"k": "own", "marks": [["path", "M30 104 Q63 76 97 104", "r"], ["path", "M97 104 Q130 76 163 104", "r"], ["path", "M163 104 Q197 76 230 104", "r"], ["path", "M230 104 Q263 76 297 104", "r"], ["path", "M297 104 Q330 76 363 104", "r"], ["path", "M363 104 Q397 76 430 104", "r"], ["path", "M430 104 Q463 76 497 104", "r"], ["path", "M497 104 Q530 76 563 104", "r"], ["path", "M563 104 Q597 76 630 104", "r"], ["t", 230.0, 161, "?", "b", 28], ["t", 296.6666666666667, 161, "?", "b", 28], ["t", 430.0, 161, "?", "b", 28], ["t", 630.0, 161, "?", "b", 28]], "crop": [0, 30, 660, 180]}]
+   ]
+  },
+  "fill": ["3/3", "4/3", "6/3", "9/3"]
+ },
+ "youdo-7": {
+  "goal": "We find: 2 fractions between 1 and 3.",
+  "steps": [
+   "1 = 6/6 and 3 = 18/6. The top number must be between 6 and 18.",
+   "5/6: 5 is less than 6. No.",
+   "13/6: 13 is between 6 and 18. Yes.",
+   "20/6: 20 is more than 18. No.",
+   "17/6: 17 is between 6 and 18. Yes.",
+   "So circle 13/6 and 17/6."
+  ],
+  "why": "All the fractions are sixths, so we can compare the top numbers.",
+  "say": [
+   "1 is 6 sixths.",
+   "3 is 18 sixths.",
+   "13 and 17 are between."
+  ],
+  "answer": "13/6 and 17/6 are between 1 and 3.",
+  "pic": {
+   "fp": "p3gpg",
+   "make": [
+    ["Put sixth pieces on a whole strip. How many fill it?", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "w"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 5, "? sixths"]]}]}],
+    ["6 sixths fill 1 whole. How many sixths fill 3 wholes?", {"k": "frac", "items": [[18, 6, "? sixths"]]}],
+    ["6 + 6 + 6 = 18. 18 sixths fill 3 wholes.", {"k": "frac", "items": [[18, 6, "18/6"]]}],
+    ["Make each card with sixth pieces. Which cards are more than 1 whole and less than 3?", {"k": "frac", "items": [[5, 6, "5/6"], [13, 6, "13/6"], [20, 6, "20/6"], [17, 6, "17/6"]]}]
+   ],
+   "see": [
+    ["Look at the box. The fraction must be more than 1 and less than 3.", {"k": "own", "marks": [["ring", 168, 19, 74, 74]]}],
+    ["Draw a number line in sixths. How many sixths are at 1? How many are at 3?", [{"k": "own", "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[1, "?"], [3, "?"]]}]],
+    ["6 sixths are at 1. 18 sixths are at 3. We look between them.", [{"k": "own", "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[1, "6/6", "p"], [3, "18/6", "p"]], "shade": [[1, 3, "g"]]}]],
+    ["Find 5/6 and 13/6 on the line. Are they in the green part?", [{"k": "own", "marks": [["ring", 2, 128, 88, 114], ["ring", 104, 128, 92, 114]], "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[0.8333333333333334, "5/6", "o"], [2.1666666666666665, "13/6", "o"]], "shade": [[1, 3, "g"]]}]],
+    ["Find 20/6 and 17/6 on the line. Are they in the green part?", [{"k": "own", "marks": [["ring", 210, 128, 92, 114], ["ring", 316, 128, 92, 114]], "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[0.8333333333333334, "5/6", "o"], [2.1666666666666665, "13/6", "o"], [3.3333333333333335, "20/6", "o"], [2.8333333333333335, "17/6", "o"]], "shade": [[1, 3, "g"]]}]],
+    ["So circle the 2 cards that are between 1 and 3.", [{"k": "own", "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[0.8333333333333334, "5/6", "o"], [2.1666666666666665, "13/6", "o"], [3.3333333333333335, "20/6", "o"], [2.8333333333333335, "17/6", "o"]], "shade": [[1, 3, "g"]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the improper fractions.",
+  "steps": [
+   "Read each fraction. Look at the numerator and the denominator.",
+   "3 is less than 5, and 2 is less than 9. These are less than 1 whole.",
+   "5 is the same as 5, and 7 is more than 4. These are 1 whole or more.",
+   "So circle 5/5 and 7/4."
+  ],
+  "why": "In an improper fraction the numerator is the same as or greater than the denominator.",
+  "say": [
+   "3/5 and 2/9 are less than 1.",
+   "5/5 is 1 whole.",
+   "7/4 is more than 1 whole."
+  ],
+  "answer": "5/5 and 7/4",
+  "keep": [{"k": "own"}, {"k": "frac", "items": [[3, 5, "3/5", "o"], [2, 9, "2/9", "o"]]}, {"k": "frac", "items": [[5, 5, "5/5", "g"], [7, 4, "7/4", "g"]]}, {"k": "own", "marks": [["ring", 98, 1, 85, 110], ["ring", 195, 1, 85, 110]]}]
+ }
+}

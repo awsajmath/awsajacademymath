@@ -50,7 +50,7 @@ L = dict(
              work=fr("100% ÷ 4 = {B}%"), a="25% in each part (100 ÷ 4 = 25)."),
     ],
     wedo=[
-        dict(prompt="Tiny says: “6 parts are shaded. That is 6%.” Is Tiny right?", svg=pbar(6, lab=None, top="100%"),
+        dict(prompt="Dana says: “6 parts are shaded. That is 6%.” Is Dana right?", svg=pbar(6, lab=None, top="100%"),
              work=yes_no() + fr("Each part is {B}%. The bar shows {B}%."), a="No. Each part is 10%: 60%."),
         dict(prompt="Find the percent that is shaded. Then find the percent that is <b>not</b> shaded.", wide=True,
              work=vis(hsq(38, cell=30)) + fr("Shaded: {B}%") + big("100% − 38% = {B}%"), a="38%. 62%."),
@@ -118,11 +118,11 @@ L["guide"] = guide(
            "“What percent is NOT shaded? How do you know?”"],
     routine="Read it → shade or point on the hundred square → say “___ out of 100” → write the %.",
     route=["Fix the meaning: percent = out of 100.", "Count shaded parts on a hundred square → say the %.", "Find the not-shaded % with a bond to 100.",
-           "Tiny's bar: 6 of 10 parts is 60%, not 6%.", "Split a 100% bar into 2, 4, 5, 10 parts.", "Make a % several ways (add, subtract, multiply)."],
+           "Dana's bar: 6 of 10 parts is 60%, not 6%.", "Split a 100% bar into 2, 4, 5, 10 parts.", "Make a % several ways (add, subtract, multiply)."],
     ido_watch=["<b>Counts only full columns:</b> “Order does not matter. Count all the shaded squares.”",
                "<b>Says each part is 1%:</b> “1 part of how many? Only 1 of 100 is 1%.”"],
     talk="A points to the shaded part and says “___ out of 100”. B says the percent and the percent not shaded. Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Is the whole 10 or 100? Each part is 10%.”", "<b>Counts the white squares one by one:</b> “100 − 38 = ?”",
+    wedo_watch=["<b>Agrees with Dana:</b> “Is the whole 10 or 100? Each part is 10%.”", "<b>Counts the white squares one by one:</b> “100 − 38 = ?”",
                 "<b>Picks 3%:</b> “5 parts make 100%. Each part is 20%.”"],
     stuck="Use a friendly percent first (10%, 50%) on the bar, then return to the problem.",
     indep="Check every student's first ★ problem within 2 minutes. Hundred squares and 10-part bars on every desk.",
@@ -163,9 +163,9 @@ attach(L, {
           say="“The whole is 100%. How much is each part?”", tools=[FB(4, 0), {"k": "barmodel", "mode": "share", "total": 100, "groups": 4, "each": "?", "answer": 25, "unit": "%"}]),
     ],
     "wedo": [
-        N("In this problem we check Tiny.", "Each part of a 10-part bar is 10%, so 6 parts are 60%. 6% is only 6 small squares.",
-          ["Find each part: 100 ÷ 10 = 10%.", "Count in tens: 10, 20 ... 60.", "Tiny is not right."], "Frame: “Tiny is not right because each part is 10%.”",
-          "Lay the bar on a hundred square: each part covers a column.", "Agreeing with Tiny. Response: “Is the whole 10 or 100?”", tools=[FB(10, 6)]),
+        N("In this problem we check Dana.", "Each part of a 10-part bar is 10%, so 6 parts are 60%. 6% is only 6 small squares.",
+          ["Find each part: 100 ÷ 10 = 10%.", "Count in tens: 10, 20 ... 60.", "Dana is not right."], "Frame: “Dana is not right because each part is 10%.”",
+          "Lay the bar on a hundred square: each part covers a column.", "Agreeing with Dana. Response: “Is the whole 10 or 100?”", tools=[FB(10, 6)]),
         N("In this problem we find the part not shaded.", "The whole is 100%. 38% is shaded, so 100% − 38% = 62% is not shaded.",
           ["Count the shaded: 38%.", "Take it from 100%: 62%.", "Check: 38 + 62 = 100."], "Frame: “100% − 38% = 62% not shaded.”",
           "Count on from 38 to 100 on a number line.", "Counting the white squares one by one. Response: “Use 100 − 38.”", tools=[DG(38)]),
@@ -259,7 +259,7 @@ _cards("prereq", [
     _sup(["Lay a tenths strip with 6 shaded over a hundred square.", "Each tenth covers 10 small squares: 60."], ["Hundred square: 6 columns shaded."], "“1 tenth is 10 hundredths.”", [FB(10, 6), DG(60)]),
 ])
 _cards("ido", [HS(49, "The squares are not in order: count them in 10s with a pencil tick."), BP(4, 1, "We find 1 part: 100 ÷ 4 = 25%.")])
-_cards("wedo", [BP(10, 6, "Tiny counted parts, not percent: each part is 10%, so 60%."), HS(38), BP(5, 3),
+_cards("wedo", [BP(10, 6, "Dana counted parts, not percent: each part is 10%, so 60%."), HS(38), BP(5, 3),
                 _sup(["Use a 100% strip cut into 4 parts of 25%.", "75% = 3 parts: 50% + 25% and 3 × 25% work.", "100% − 20% = 80%, not 75%."],
                      ["Bar of 100% in quarters; shade 3."], "“Check each one on the bar.”", [FB(4, 3), DG(75)])])
 _cards("youdo", [HS(81), BP(10, 9),

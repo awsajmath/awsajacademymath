@@ -1,0 +1,430 @@
+{
+ "pre-0": {
+  "goal": "We find: 1 more than 6. Is it 5 or 7?",
+  "steps": [
+   "Show 6 on a ten frame.",
+   "Add 1 more. Count on 1.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "7 comes just after 6. 5 is 1 less.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "ido-0": {
+  "goal": "We find: how many apples Khadija has.",
+  "steps": [
+   "Count Mo's apples: 4.",
+   "Khadija has 1 more. 1 more means add 1.",
+   "Count on 1 from 4.",
+   "So 4 + 1 = 5. Khadija has 5 apples."
+  ],
+  "why": "1 more than 4 is 5.",
+  "say": [
+   "1 more means add 1.",
+   "4 + 1 = 5.",
+   "Khadija has 5 apples."
+  ],
+  "answer": "Khadija has 5 apples."
+ },
+ "ido-1": {
+  "goal": "We find: 4 + 2 on the number line.",
+  "steps": [
+   "Circle 4.",
+   "Jump forward 1: 5.",
+   "Jump forward 1 again.",
+   "So 4 + 2 = 6."
+  ],
+  "why": "2 jumps forward from 4 land on 6.",
+  "say": [
+   "Add 2 is 2 jumps forward.",
+   "5, 6.",
+   "4 + 2 = 6."
+  ],
+  "answer": "4 + 2 = 6."
+ },
+ "ido-2": {
+  "goal": "We find: 6 − 2 on the number line.",
+  "steps": [
+   "Circle 6.",
+   "Jump back 1: 5.",
+   "Jump back 1 again.",
+   "So 6 − 2 = 4."
+  ],
+  "why": "2 jumps back from 6 land on 4.",
+  "say": [
+   "Subtract 2 is 2 jumps back.",
+   "5, 4.",
+   "6 − 2 = 4."
+  ],
+  "answer": "6 − 2 = 4."
+ },
+ "wedo-0": {
+  "goal": "We find: how many candies Mo has.",
+  "steps": [
+   "Rashid has 7 candies.",
+   "Mo has 2 fewer. Fewer means subtract.",
+   "Start at 7. Jump back 2: 6, 5.",
+   "So 7 − 2 = 5. Mo has 5 candies."
+  ],
+  "why": "2 jumps back from 7 land on 5.",
+  "say": [
+   "Fewer means take away.",
+   "7 − 2 = 5.",
+   "Mo has 5 candies."
+  ],
+  "answer": "Mo has 5 candies."
+ },
+ "wedo-1": {
+  "goal": "We find: 9 − 1 and 6 + 2.",
+  "steps": [
+   "Start at 9. Jump back 1.",
+   "Start at 6. Jump forward 2: 7, 8.",
+   "Both land on the same number.",
+   "So 9 − 1 = 8 and 6 + 2 = 8."
+  ],
+  "why": "Both jumps land on 8.",
+  "say": [
+   "9 − 1 = 8.",
+   "6 + 2 = 8.",
+   "Both land on 8."
+  ],
+  "answer": "9 − 1 = 8 and 6 + 2 = 8. Both are 8."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 5 − 2 = 4 true?",
+  "steps": [
+   "Circle 5.",
+   "Jump back 2: 4, 3.",
+   "We land on 3, not 4.",
+   "So circle False. 5 − 2 = 3."
+  ],
+  "why": "Khadija counted the 5 as a jump. 2 jumps back from 5 land on 3.",
+  "say": [
+   "Do not count the start.",
+   "5 − 2 = 3.",
+   "Khadija is not right."
+  ],
+  "answer": "False. 5 − 2 = 3."
+ },
+ "youdo-0": {
+  "goal": "We find: 3 + 1 on the number line.",
+  "steps": [
+   "Circle 3.",
+   "Jump forward 1.",
+   "So 3 + 1 = 4."
+  ],
+  "why": "1 jump forward from 3 lands on 4.",
+  "say": [
+   "Add 1 is 1 jump forward.",
+   "3 + 1 = 4."
+  ],
+  "answer": "3 + 1 = 4."
+ },
+ "youdo-1": {
+  "goal": "We find: 7 − 1 on the number line.",
+  "steps": [
+   "Circle 7.",
+   "Jump back 1.",
+   "So 7 − 1 = 6."
+  ],
+  "why": "1 jump back from 7 lands on 6.",
+  "say": [
+   "Subtract 1 is 1 jump back.",
+   "7 − 1 = 6."
+  ],
+  "answer": "7 − 1 = 6."
+ },
+ "youdo-2": {
+  "goal": "We find: how many apples Joud has.",
+  "steps": [
+   "Count Saad's apples: 5.",
+   "Joud has 2 more. More means add 2.",
+   "Count on 2: 6, 7.",
+   "So 5 + 2 = 7. Joud has 7 apples."
+  ],
+  "why": "2 more than 5 is 7.",
+  "say": [
+   "More means add.",
+   "5 + 2 = 7.",
+   "Joud has 7 apples."
+  ],
+  "answer": "Joud has 7 apples."
+ },
+ "youdo-3": {
+  "goal": "We find: 8 − 2 with jumps back.",
+  "steps": [
+   "Circle 8.",
+   "Draw 1 jump back to 7.",
+   "Draw 1 more jump back.",
+   "So 8 − 2 = 6."
+  ],
+  "why": "2 jumps back from 8 land on 6.",
+  "say": [
+   "2 jumps back.",
+   "7, 6.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 2 = 6."
+ },
+ "exit-0": {
+  "goal": "We find: 2 + 1, 4 − 2, 3 − 1 and 3 + 2.",
+  "steps": [
+   "2 + 1: jump forward 1 from 2. Where do you land?",
+   "4 − 2: jump back 2 from 4. Where do you land?",
+   "3 − 1: jump back 1 from 3. Where do you land?",
+   "3 + 2: jump forward 2 from 3. Where do you land?",
+   "So the answers are 3, 2, 2 and 5."
+  ],
+  "why": "+ jumps forward and − jumps back from the first number.",
+  "say": [
+   "+ means jump forward.",
+   "− means jump back.",
+   "Look at the sign first."
+  ],
+  "answer": "2 + 1 = 3, 4 − 2 = 2, 3 − 1 = 2, 3 + 2 = 5.",
+  "pic": {
+   "fp": "11o3v45",
+   "first": true,
+   "make": [
+    ["2 + 1: put 2 red counters. Put 1 more. Count them all.", {"k": "gk", "p": [["tf", 2, 1], ["eq", "2 + 1 = [?]", 44]]}],
+    ["4 − 2: put 4 counters. Take 2 away. Count what is left.", {"k": "gk", "p": [["tf", 4, 0, {"x": 2}], ["eq", "4 − 2 = [?]", 44]]}],
+    ["3 − 1: put 3 counters. Take 1 away. Count what is left.", {"k": "gk", "p": [["tf", 3, 0, {"x": 1}], ["eq", "3 − 1 = [?]", 44]]}],
+    ["3 + 2: put 3 red counters. Put 2 more. Count them all.", {"k": "gk", "p": [["tf", 3, 2], ["eq", "3 + 2 = [?]", 44]]}]
+   ],
+   "see": [
+    ["2 + 1: start at 2. Jump forward 1. Where do you land?", {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"2": "r", "3": "?"}, "j": [[2, 3, "+1", 1]]}], ["eq", "2 + 1 = [?]", 44]]}],
+    ["4 − 2: start at 4. Jump back 2. Where do you land?", {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"4": "r", "2": "?"}, "j": [[4, 3, "−1", 1], [3, 2, "−1", 1]]}], ["eq", "4 − 2 = [?]", 44]]}],
+    ["3 − 1: start at 3. Jump back 1. Where do you land?", {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"3": "r", "2": "?"}, "j": [[3, 2, "−1", 1]]}], ["eq", "3 − 1 = [?]", 44]]}],
+    ["3 + 2: start at 3. Jump forward 2. Where do you land?", {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"3": "r", "5": "?"}, "j": [[3, 4, "+1", 1], [4, 5, "+1", 1]]}], ["eq", "3 + 2 = [?]", 44]]}],
+    ["So write the number where you land each time.", {"k": "gk", "p": [["eq", "2 + 1 = [?]", 38], ["eq", "4 − 2 = [?]", 38], ["eq", "3 − 1 = [?]", 38], ["eq", "3 + 2 = [?]", 38]]}]
+   ],
+   "write": [
+    {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"2": "r", "3": "?"}, "j": [[2, 3, "+1", 1]]}], ["eq", "2 + 1 = [?]", 44]]},
+    {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"4": "r", "2": "?"}, "j": [[4, 3, "−1", 1], [3, 2, "−1", 1]]}], ["eq", "4 − 2 = [?]", 44]]},
+    {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"3": "r", "2": "?"}, "j": [[3, 2, "−1", 1]]}], ["eq", "3 − 1 = [?]", 44]]},
+    {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"3": "r", "5": "?"}, "j": [[3, 4, "+1", 1], [4, 5, "+1", 1]]}], ["eq", "3 + 2 = [?]", 44]]},
+    {"k": "gk", "p": [["eq", "2 + 1 = [?]", 38], ["eq", "4 − 2 = [?]", 38], ["eq", "3 − 1 = [?]", 38], ["eq", "3 + 2 = [?]", 38]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 2 + 2 with jumps forward.",
+  "steps": [
+   "Circle 2.",
+   "Draw 1 jump forward to 3.",
+   "Draw 1 more jump forward.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 jumps forward from 2 land on 4.",
+  "say": [
+   "2 jumps forward.",
+   "3, 4.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
+ },
+ "youdo-5": {
+  "goal": "We find: 1 + 2, 5 − 1, 0 + 2 and 3 − 2.",
+  "steps": [
+   "1 + 2: jump forward 2 from 1: 2, 3.",
+   "5 − 1: jump back 1 from 5: 4.",
+   "0 + 2: jump forward 2 from 0: 1, 2.",
+   "3 − 2: jump back 2 from 3: 2, 1.",
+   "So the answers are 3, 4, 2 and 1."
+  ],
+  "why": "+ jumps forward and − jumps back from the first number.",
+  "say": [
+   "+ means jump forward.",
+   "− means jump back."
+  ],
+  "answer": "1 + 2 = 3, 5 − 1 = 4, 0 + 2 = 2, 3 − 2 = 1."
+ },
+ "youdo-6": {
+  "goal": "We find: Jaber's number.",
+  "steps": [
+   "1 less than Jaber's number is 6.",
+   "Then Jaber's number is 1 more than 6.",
+   "Jump forward 1 from 6.",
+   "So Jaber's number is 7. 7 − 1 = 6."
+  ],
+  "why": "1 less than 7 is 6.",
+  "say": [
+   "6 is 1 less.",
+   "I jump forward 1.",
+   "Jaber's number is 7."
+  ],
+  "answer": "Jaber's number is 7.",
+  "pic": {
+   "fp": "1akobn4",
+   "make": [
+    ["Put 6 counters on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
+    ["6 is 1 less. Put 1 more for Jaber's number.", {"k": "gk", "p": [["tf", 6, 1]]}],
+    ["Check: take 1 away. Is it 6?", {"k": "gk", "p": [["tf", 6, 1, {"x": 1}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the number line.", {"k": "own", "crop": [0, 40, 384, 92]}],
+    ["Point to 6. It is 1 less than Jaber's number.", {"k": "own", "crop": [0, 40, 384, 92]}],
+    ["Jump forward 1.", {"k": "own", "crop": [0, 0, 384, 132], "marks": [["fill", 249, 84, 23, 36, "w"], ["t", 266, 104, "?", "b", 20], ["path", "M230 54 Q243.0 14 256 54 M245 49 L256 54 L255 42", "r"], ["t", 243.0, 20, "1 more", "r", 18]]}],
+    ["Check: jump back 1. You land on 6.", {"k": "own", "crop": [0, 0, 384, 132], "marks": [["fill", 249, 84, 23, 36, "w"], ["t", 266, 104, "?", "b", 20], ["path", "M256 54 Q243.0 14 230 54 M241 49 L230 54 L231 42", "r"], ["t", 243.0, 20, "1 less", "r", 18]]}],
+    ["So write Jaber's number in the box.", {"k": "gk", "p": [["eq", "[?] − 1 = 6", 48]]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how many candies Bilal has.",
+  "steps": [
+   "Joud has 9 candies.",
+   "Bilal has 2 fewer. Fewer means subtract.",
+   "Circle 9. Jump back 2: 8, 7.",
+   "So 9 − 2 = 7. Bilal has 7 candies."
+  ],
+  "why": "2 jumps back from 9 land on 7.",
+  "say": [
+   "Fewer means take away.",
+   "9 − 2 = 7.",
+   "Bilal has 7 candies."
+  ],
+  "answer": "Bilal has 7 candies."
+ },
+ "youdo-7": {
+  "goal": "We find: how many carrots are left.",
+  "steps": [
+   "Nasser has 8 carrots.",
+   "Nasser eats 1: 8 − 1 = 7.",
+   "Then Nasser eats 1 more: 7 − 1 = 6.",
+   "So 6 carrots are left."
+  ],
+  "why": "8 take away 1 is 7, and 7 take away 1 is 6.",
+  "say": [
+   "Eat 1, then 1 more.",
+   "8, 7, 6.",
+   "6 carrots are left."
+  ],
+  "answer": "Nasser has 6 carrots left."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "warm-3": {
+  "goal": "We find: the whole is 6, one part is 4. What is the other part?",
+  "steps": [
+   "The whole is 6.",
+   "One part is 4.",
+   "Count on from 4 to 6: 5, 6. That is 2.",
+   "So the other part is 2."
+  ],
+  "why": "4 and 2 make 6.",
+  "say": [
+   "The whole is 6.",
+   "One part is 4.",
+   "The other part is 2."
+  ],
+  "answer": "The other part is 2."
+ },
+ "warm-2": {
+  "goal": "We find: the biggest number, 6, 9 or 3.",
+  "steps": [
+   "Draw a row of dots for 6, 9 and 3.",
+   "Start each row at the left.",
+   "Which row is the longest?",
+   "So 9 is the biggest. Circle 9."
+  ],
+  "why": "The longest row has the most dots, so its number is the biggest.",
+  "say": [
+   "Line up the rows.",
+   "The row of 9 is longest.",
+   "9 is the biggest."
+  ],
+  "answer": "9 is the biggest. Circle 9.",
+  "keep": [-1, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -151], [117, -151], [117, -226], [11, -226]], "c": "b", "t": "9"}, {"p": [[11, -281], [117, -281], [117, -356], [11, -356]], "c": "g", "t": "3"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -189, 30, "b"], [299, -189, 30, "b"], [399, -189, 30, "b"], [499, -189, 30, "b"], [599, -189, 30, "b"], [739, -189, 30, "b"], [839, -189, 30, "b"], [939, -189, 30, "b"], [1039, -189, 30, "b"], [199, -318, 30, "g"], [299, -318, 30, "g"], [399, -318, 30, "g"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[145, -4], [145, -373]], "c": "y"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -151], [117, -151], [117, -226], [11, -226]], "c": "b", "t": "9"}, {"p": [[11, -281], [117, -281], [117, -356], [11, -356]], "c": "g", "t": "3"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -189, 30, "b"], [299, -189, 30, "b"], [399, -189, 30, "b"], [499, -189, 30, "b"], [599, -189, 30, "b"], [739, -189, 30, "b"], [839, -189, 30, "b"], [939, -189, 30, "b"], [1039, -189, 30, "b"], [199, -318, 30, "g"], [299, -318, 30, "g"], [399, -318, 30, "g"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[765, -18], [782, -25], [789, -41], [789, -77], [782, -93], [765, -100], [712, -100], [696, -93], [689, -77], [689, -41], [696, -25], [712, -18]], "c": "y"}, {"p": [[1065, -147], [1082, -154], [1089, -171], [1089, -206], [1082, -223], [1065, -230], [1012, -230], [996, -223], [989, -206], [989, -171], [996, -154], [1012, -147]], "c": "y"}, {"p": [[425, -277], [442, -284], [449, -301], [449, -336], [442, -353], [425, -359], [372, -359], [356, -353], [349, -336], [349, -301], [356, -284], [372, -277]], "c": "y"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -151], [117, -151], [117, -226], [11, -226]], "c": "b", "t": "9"}, {"p": [[11, -281], [117, -281], [117, -356], [11, -356]], "c": "g", "t": "3"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -189, 30, "b"], [299, -189, 30, "b"], [399, -189, 30, "b"], [499, -189, 30, "b"], [599, -189, 30, "b"], [739, -189, 30, "b"], [839, -189, 30, "b"], [939, -189, 30, "b"], [1039, -189, 30, "b"], [199, -318, 30, "g"], [299, -318, 30, "g"], [399, -318, 30, "g"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -147], [1082, -154], [1089, -171], [1089, -206], [1082, -223], [1065, -230], [172, -230], [156, -223], [149, -206], [149, -171], [156, -154], [172, -147]], "c": "y"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[106, -138], [122, -144], [129, -161], [129, -216], [122, -233], [106, -240], [23, -240], [6, -233], [-1, -216], [-1, -161], [6, -144], [23, -138]], "c": "y"}, {"p": [[11, -151], [117, -151], [117, -226], [11, -226]], "c": "b", "t": "9"}, {"p": [[11, -281], [117, -281], [117, -356], [11, -356]], "c": "g", "t": "3"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -189, 30, "b"], [299, -189, 30, "b"], [399, -189, 30, "b"], [499, -189, 30, "b"], [599, -189, 30, "b"], [739, -189, 30, "b"], [839, -189, 30, "b"], [939, -189, 30, "b"], [1039, -189, 30, "b"], [199, -318, 30, "g"], [299, -318, 30, "g"], [399, -318, 30, "g"]]}]
+ },
+ "warm-1": {
+  "goal": "We find: the number after 39.",
+  "steps": [
+   "Say 37, 38, 39.",
+   "39 is 3 tens and 9 ones.",
+   "1 more one makes a new ten. Now there are 4 tens.",
+   "So the next number is 40."
+  ],
+  "why": "10 ones make 1 new ten.",
+  "say": [
+   "37, 38, 39 ...",
+   "1 more makes a new ten.",
+   "The next number is 40."
+  ],
+  "answer": "The next number is 40.",
+  "pic": {
+   "fp": "1304evc",
+   "see": [
+    ["Point to 37, 38, 39. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
+    ["39 is 3 tens and 9 ones. Add 1 more.", {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1], "lab": "?"}]]}],
+    ["So say the number after 39. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
+   ]
+  },
+  "box": ["40"]
+ },
+ "pre-1": {
+  "goal": "We find: the next number when we count backwards.",
+  "steps": [
+   "Say 8, 7, 6.",
+   "Each number is 1 less.",
+   "The next number is 1 less than 6.",
+   "So the next number is 5."
+  ],
+  "why": "Counting backwards means 1 less each time.",
+  "say": [
+   "8, 7, 6 ...",
+   "1 less than 6.",
+   "The next number is 5."
+  ],
+  "answer": "The next number is 5.",
+  "pic": {
+   "fp": "j0e166",
+   "see": [
+    ["Point to 8, 7, 6. Say them.", {"k": "own", "marks": [["ring", 4, 4, 186, 58]]}],
+    ["Start at 8. Jump back 1 each time.", {"k": "own", "crop": [0, -50, 256, 116], "marks": [["fill", 196.0, 8.0, 50, 50, "w"], ["t", 221, 33, "?", "b", 26], ["path", "M39 0 Q66.0 -40 93 0 M82 -5 L93 0 L92 -12", "r"], ["t", 66.0, -34, "1 less", "r", 16], ["path", "M101 0 Q128.0 -40 155 0 M144 -5 L155 0 L154 -12", "r"], ["t", 128.0, -34, "1 less", "r", 16], ["path", "M163 0 Q190.0 -40 217 0 M206 -5 L217 0 L216 -12", "r"], ["t", 190.0, -34, "1 less", "r", 16]]}],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
+   ]
+  },
+  "box": ["5"]
+ },
+ "pre-2": {
+  "goal": "We find: the row with fewer counters.",
+  "steps": [
+   "Match each red counter with a blue counter.",
+   "2 red counters have no partner.",
+   "The red row has more counters.",
+   "So circle the blue row. It has fewer: 3."
+  ],
+  "why": "Fewer means not as many.",
+  "say": [
+   "Match 1 to 1.",
+   "The red row has 5.",
+   "The blue row has fewer: 3."
+  ],
+  "answer": "The bottom row has fewer counters. It has 3.",
+  "pic": {
+   "fp": "hnjhgk",
+   "see": [
+    ["Match 1 red counter with 1 blue counter.", {"k": "own", "marks": [["line", 22, 40, 22, 52, "g"], ["line", 62, 40, 62, 52, "g"], ["line", 102, 40, 102, 52, "g"]]}],
+    ["Look at the red counters with no partner.", {"k": "own", "marks": [["line", 22, 40, 22, 52, "g"], ["line", 62, 40, 62, 52, "g"], ["line", 102, 40, 102, 52, "g"], ["ring", 123, 3, 78, 38]]}],
+    ["So circle the row with fewer counters.", {"k": "own"}]
+   ]
+  }
+ }
+}

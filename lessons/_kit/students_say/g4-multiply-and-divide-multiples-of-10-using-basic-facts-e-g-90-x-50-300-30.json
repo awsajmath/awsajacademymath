@@ -2,7 +2,7 @@
  "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
  "scripts": {
   "b87d644dec": "*Divide undoes* multiply. | 8 × [7] = 56. / So 56 ÷ 8 = [7].",
-  "6af1db6d6c": "I compare from / the *greatest place*. / Hundreds: 0 is less than 9. | 45,099 is [less] than 45,909. / 45,099 [<] 45,909.",
+  "6af1db6d6c": "I compare from / the *greatest place*. / Hundreds: 0 is [less] than 9. | 45,099 is [less] than 45,909. / 45,099 [<] 45,909.",
   "ca9db932c1": "No tens, so I *exchange* / 1 hundred for 10 tens, / then 1 ten for 10 ones. | Ones [6], tens [2], / hundreds [3]. / 604 − 278 = [326].",
   "9cd2ef45ea": "The parts are *eighths*. / The denominator stays 8. | 3 eighths + 4 eighths / = [7] eighths.",
   "58459ea933": "6 × 7 is / *6 groups* of 7. | 6 × 7 = [42].",
@@ -16,7 +16,7 @@
   "a7d22c968a": "I say the *fact*, / then the *place*. | 4 × 6 = [24]. / 4 × 6 tens = [24] tens. / 4 × 60 = [240].",
   "4d1ed07105": "7 tens × 8 tens. / *Tens × tens* = hundreds. | 7 × 8 = [56]. / [56] hundreds / = [5,600].",
   "44ee4a9e73": "2,400 is *24 hundreds*. | 24 ÷ 6 = [4]. / 24 hundreds ÷ 6 = [4] hundreds. / 2,400 ÷ 6 = [400].",
-  "0e0bb29040": "*Tens × tens* = hundreds. | 5 × 4 = [20]. / 20 hundreds = [2,000]. / Tiny is [not right].",
+  "67553aa0a7": "*Tens × tens* = hundreds. | 5 × 4 = [20]. / 20 hundreds = [2,000]. / Ebtisam is [not right].",
   "24ec57d045": "Each counter is *1 ten*. | 3 × 2 tens = [6] tens. / 3 × 20 = [60].",
   "b44d289b91": "I say the *fact*, / then the *place*. | 6 × 4 = [24]. / 6 tens × 4 = [24] tens. / 60 × 4 = [240].",
   "6196c7c74d": "I say the *fact*, / then the *place*. | 4 × 7 = [28]. / 4 × 7 tens = [28] tens. / 4 × 70 = [280].",

@@ -16,7 +16,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
 const wait = ms => new Promise(r => setTimeout(r, ms));
 // open a problem's Steps, go to the last step: its problem line, goal, steps, last step's stacked fractions, the Guide panel
 async function run(b, slug, q) {
-  const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage();
+  const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */, p = await ctx.newPage();
   await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple`);
   await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 25000 });
   await wait(600);

@@ -15,6 +15,7 @@ make(skill, grade, rng, support) -> fact dict:
 import random
 
 from . import cpv_words as W
+from . import steps as STEPS
 
 SKILLS = {
     'PK': [('more1', '1 more, 1 less'), ('bond5', 'parts of 5'), ('subit', 'how many (subitize)'), ('double', 'doubles to 6')],
@@ -135,7 +136,7 @@ def make(skill, grade, rng, support=False):
         v = n + d if more else n - d
         show = rng.choice([f'{fmt(d)} {"more" if more else "less"} than {fmt(n)}', f'{fmt(n)} {"+" if more else "−"} {fmt(d)} = □'])
         f = dict(show=show, answer=v, chk=f'{n} {"+" if more else "-"} {d}',
-                 steps=[S(f'{fmt(d)} {"more" if more else "less"}: change the {W.PLACE[d]} digit.', f'{"+" if more else "−"}{fmt(d)}'),
+                 steps=[S(STEPS.more_less(d, n, v, more), f'{"+" if more else "−"}{fmt(d)}'),
                         S(f'{fmt(n)} → {fmt(v)}.', fmt(v))],
                  pic=('b10', n // 10, n % 10) if support and n < 100 else None)
     elif skill == 'tens':

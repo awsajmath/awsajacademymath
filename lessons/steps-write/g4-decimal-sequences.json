@@ -1,0 +1,475 @@
+{
+ "warm-1": {
+  "goal": "We decide: which number is a multiple of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "42 is in the count. Yes.",
+   "26 is between 24 and 30. No.",
+   "32 is between 30 and 36. No.",
+   "50 is between 48 and 54. No.",
+   "So circle 42."
+  ],
+  "why": "42 = 6 × 7. 26, 32 and 50 are not in the 6s count.",
+  "say": [
+   "Count in 6s.",
+   "42 is in the count.",
+   "Circle 42."
+  ],
+  "answer": "42 is a multiple of 6.",
+  "pic": {
+   "fp": "1u4vwa4",
+   "see": [
+    ["Count in 6s. Shade 6, 12, 18, 24, 30.", {"k": "sq100", "nums": true, "shade": [6, 12, 18, 24, 30]}],
+    ["Keep counting in 6s. Go past 50.", {"+": 1, "shade": [6, 12, 18, 24, 30, 36, 42, 48, 54]}],
+    ["So find 26, 32, 42 and 50. Circle the one that is shaded.", {"+": 1, "ring": [26, 32, 42, 50]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 0.7 as hundredths.",
+  "steps": [
+   "Shade 0.7 on a hundred square: 7 columns.",
+   "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+   "So 0.7 = 70 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths, so 0.7 is 70 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s.",
+   "It is 70 hundredths."
+  ],
+  "answer": "0.7 = 70 hundredths.",
+  "note": "The key reads \"70100\" (70/100 run together); the answer is 70 hundredths, as the card's teaching point says."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-3": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: the sign between 3/8 and 5/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 5.",
+   "So 3/8 < 5/8. The open side faces 5/8."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same-size parts.",
+   "More parts is more.",
+   "3/8 < 5/8."
+  ],
+  "answer": "3/8 < 5/8"
+ },
+ "pre-1": {
+  "goal": "We find: 8.9 + 0.4.",
+  "steps": [
+   "Start at 8.9 on a number line.",
+   "Jump to 9. That is 0.1.",
+   "0.4 is 0.1 and 0.3. Jump the rest: 0.3 more from 9.",
+   "So 8.9 + 0.4 = 9.3."
+  ],
+  "why": "9 is an easy number to jump to. The rest of the jump is what is left of 0.4.",
+  "say": [
+   "Jump to 9 first.",
+   "Then jump the rest.",
+   "8.9 + 0.4 = 9.3."
+  ],
+  "answer": "8.9 + 0.4 = 9.3.",
+  "keep": [{"k": "line", "lo": 8.7, "hi": 9.5, "step": 0.1, "lab": [8.9], "pts": [[8.9, null, "r"]]}, {"k": "line", "lo": 8.7, "hi": 9.5, "step": 0.1, "lab": [8.9, 9], "pts": [[8.9, null, "r"]], "jumps": [[8.9, 9, "+ 0.1"]]}, {"k": "line", "lo": 8.7, "hi": 9.5, "step": 0.1, "lab": [8.9, 9], "pts": [[8.9, null, "r"]], "jumps": [[8.9, 9, "+ 0.1"], [9, 9.3, "+ 0.3"]], "ask": [9.3]}, {"k": "line", "lo": 8.7, "hi": 9.5, "step": 0.1, "lab": [8.9, 9, 9.3], "pts": [[8.9, null, "r"]], "jumps": [[8.9, 9, "+ 0.1"], [9, 9.3, "+ 0.3"]], "ring": [9.3]}]
+ },
+ "exit-0": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "Look at 2.36 and 2.39. The numbers go up.",
+   "Find the jump from 2.36 to 2.39. Count the hundredths.",
+   "Check the other jumps: 2.39 to 2.42. A rule makes the same jump every time.",
+   "Make the same jump from 2.42.",
+   "So the jump is 0.03. The rule is add 0.03. 2.42 + 0.03 = 2.45."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 0.03."
+  ],
+  "answer": "The rule is add 0.03. The next term is 2.45.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "ask": [2.45]}, {"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "jumps": [[2.36, 2.39, "+ 0.03"]], "ask": [2.45]}, [{"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "jumps": [[2.36, 2.39, "+ 0.03"], [2.39, 2.42, "+ 0.03"]], "ask": [2.45]}, {"k": "gk", "p": [["eq", "Same jump: + 0.03", 34]]}], [{"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "jumps": [[2.36, 2.39, "+ 0.03"], [2.39, 2.42, "+ 0.03"], [2.42, 2.45, "+ 0.03"]], "ask": [2.45]}, {"k": "gk", "p": [["eq", "2.42 + 0.03 = [?]", 34]]}], [{"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "jumps": [[2.36, 2.39, "+ 0.03"], [2.39, 2.42, "+ 0.03"], [2.42, 2.45, "+ 0.03"]], "ring": [2.45]}, {"k": "gk", "p": [["eq", "rule: add 0.03", 34], ["eq", "next: {b:2.45}", 34]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "Look at 19.0 and 18.4. The numbers go down.",
+   "Find the jump from 19.0 to 18.4. Count the tenths.",
+   "Check the other jumps: 18.4 to 17.8. A rule makes the same jump every time.",
+   "Make the same jump from 17.8.",
+   "So the jump is 0.6. The rule is subtract 0.6. 17.8 − 0.6 = 17.2."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 0.6."
+  ],
+  "answer": "The rule is subtract 0.6. The next term is 17.2.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "ask": [17.2]}, {"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "jumps": [[19.0, 18.4, "− 0.6"]], "ask": [17.2]}, [{"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "jumps": [[19.0, 18.4, "− 0.6"], [18.4, 17.8, "− 0.6"]], "ask": [17.2]}, {"k": "gk", "p": [["eq", "Same jump: − 0.6", 34]]}], [{"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "jumps": [[19.0, 18.4, "− 0.6"], [18.4, 17.8, "− 0.6"], [17.8, 17.2, "− 0.6"]], "ask": [17.2]}, {"k": "gk", "p": [["eq", "17.8 − 0.6 = [?]", 34]]}], [{"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "jumps": [[19.0, 18.4, "− 0.6"], [18.4, 17.8, "− 0.6"], [17.8, 17.2, "− 0.6"]], "ring": [17.2]}, {"k": "gk", "p": [["eq", "rule: subtract 0.6", 34], ["eq", "next: {b:17.2}", 34]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "Look at 2.7 and 2.9. The numbers go up.",
+   "Find the jump from 2.7 to 2.9. Count the tenths.",
+   "Check the other jumps: 2.9 to 3.1. A rule makes the same jump every time.",
+   "Make the same jump from 3.1.",
+   "So the jump is 0.2. The rule is add 0.2. 3.1 + 0.2 = 3.3."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 0.2."
+  ],
+  "answer": "The rule is add 0.2. The next term is 3.3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "Look at 13.74 and 13.72. The numbers go down.",
+   "Find the jump from 13.74 to 13.72. Count the hundredths.",
+   "Check the other jumps: 13.72 to 13.70. A rule makes the same jump every time.",
+   "Make the same jump from 13.70. 13.70 has 70 hundredths.",
+   "So the jump is 0.02. The rule is subtract 0.02. 13.70 − 0.02 = 13.68."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 0.02."
+  ],
+  "answer": "The rule is subtract 0.02. The next term is 13.68.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "Look at 2.4 and 2.1. The numbers go down.",
+   "Find the jump from 2.4 to 2.1. Count the tenths.",
+   "Check the other jumps: 2.1 to 1.8. A rule makes the same jump every time.",
+   "Make the same jump from 1.8.",
+   "So the jump is 0.3. The rule is subtract 0.3. 1.8 − 0.3 = 1.5."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 0.3."
+  ],
+  "answer": "The rule is subtract 0.3. The next term is 1.5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "Look at 10.20 and 10.32. The numbers go up.",
+   "Find the jump from 10.20 to 10.32. Count the hundredths.",
+   "Check the other jumps: 10.32 to 10.44. A rule makes the same jump every time.",
+   "Make the same jump from 10.44.",
+   "So the jump is 0.12. The rule is add 0.12. 10.44 + 0.12 = 10.56."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 0.12."
+  ],
+  "answer": "The rule is add 0.12. The next term is 10.56.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the next number after 3, 7, 11.",
+  "steps": [
+   "The rule is add 4. Each number is 4 more than the number before.",
+   "Add 4 to 11.",
+   "So 11 + 4 = 15."
+  ],
+  "why": "The rule says add 4 each time.",
+  "say": [
+   "The rule is add 4.",
+   "Add 4 each time.",
+   "The next number is 15."
+  ],
+  "answer": "The next term is 15."
+ },
+ "wedo-0": {
+  "goal": "We find: the next 2 terms.",
+  "steps": [
+   "Look at 1.0 and 1.2. The numbers go up.",
+   "Find the jump from 1.0 to 1.2. Count the tenths.",
+   "Check the other jumps: 1.2 to 1.4, 1.4 to 1.6. A rule makes the same jump every time.",
+   "Make the same jump from 1.6. Then again.",
+   "So 1.6 + 0.2 = 1.8. 1.8 + 0.2 = 2.0."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The next terms are 1.8 and 2.0."
+  ],
+  "answer": "The next 2 terms are 1.8 and 2.0.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the next 2 terms.",
+  "steps": [
+   "Look at 0.1 and 0.3. The numbers go up.",
+   "Find the jump from 0.1 to 0.3. Count the tenths.",
+   "Check the other jumps: 0.3 to 0.5, 0.5 to 0.7. A rule makes the same jump every time.",
+   "Make the same jump from 0.7. Then again.",
+   "So 0.7 + 0.2 = 0.9. 0.9 + 0.2 = 1.1."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The next terms are 0.9 and 1.1."
+  ],
+  "answer": "The next 2 terms are 0.9 and 1.1.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the next term.",
+  "steps": [
+   "Look at 5.5 and 5.4. The numbers go down.",
+   "Find the jump from 5.5 to 5.4. Count the tenths.",
+   "Check the other jumps: 5.4 to 5.3. A rule makes the same jump every time.",
+   "Make the same jump from 5.3.",
+   "So 5.3 − 0.1 = 5.2."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The next term is 5.2."
+  ],
+  "answer": "The next term is 5.2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the next term.",
+  "steps": [
+   "Look at 4.5 and 4.7. The numbers go up.",
+   "Find the jump from 4.5 to 4.7. Count the tenths.",
+   "Check the other jumps: 4.7 to 4.9. A rule makes the same jump every time.",
+   "Make the same jump from 4.9.",
+   "So 4.9 + 0.2 = 5.1."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The next term is 5.1."
+  ],
+  "answer": "The next term is 5.1.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the rule.",
+  "steps": [
+   "Look at 3.25 and 3.30. The numbers go up.",
+   "Find the jump from 3.25 to 3.30. Count the hundredths.",
+   "Check the other jumps: 3.30 to 3.35, 3.35 to 3.40. A rule makes the same jump every time.",
+   "So the jump is 0.05. The rule is add 0.05."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 0.05."
+  ],
+  "answer": "The rule is add 0.05.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the rule and the next 2 terms.",
+  "steps": [
+   "Look at 7.9 and 7.6. The numbers go down.",
+   "Find the jump from 7.9 to 7.6. Count the tenths.",
+   "Check the other jumps: 7.6 to 7.3. A rule makes the same jump every time.",
+   "Make the same jump from 7.3. Then again.",
+   "So the jump is 0.3. The rule is subtract 0.3. 7.3 − 0.3 = 7.0. 7.0 − 0.3 = 6.7."
+  ],
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
+  "say": [
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 0.3."
+  ],
+  "answer": "The rule is subtract 0.3. The next 2 terms are 7.0 and 6.7.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the rule and the missing terms.",
+  "steps": [
+   "1.4 and 2.0 have 1 empty box between them. That is 2 equal jumps.",
+   "From 1.4 to 2.0 is 6 tenths. Share 6 tenths into 2 equal jumps.",
+   "Check with 2.6: the jumps must be the same all the way.",
+   "For a missing number, make the same jump from the number before it.",
+   "So 1 jump is 0.3. The rule is add 0.3. 1.4 + 0.3 = 1.7. 2.0 + 0.3 = 2.3."
+  ],
+  "why": "The jumps are equal. 2 jumps fill the gap from 1.4 to 2.0.",
+  "say": [
+   "2 equal jumps fill the gap.",
+   "Find 1 jump.",
+   "The rule is add 0.3."
+  ],
+  "answer": "The rule is add 0.3. The missing terms are 1.7 and 2.3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the next term after 16.8.",
+  "steps": [
+   "The rule is add 0.4. Each number is 0.4 more than the number before.",
+   "Check: 16.0 + 0.4 = 16.4.",
+   "Make the same jump from 16.8: add 4 tenths to 8 tenths.",
+   "That makes 12 tenths. Exchange 10 tenths for 1 one.",
+   "So 16.8 + 0.4 = 17.2."
+  ],
+  "why": "The rule says add 0.4 each time. 10 tenths make 1 one.",
+  "say": [
+   "Add 4 tenths.",
+   "Exchange 10 tenths for 1 one.",
+   "The next term is 17.2."
+  ],
+  "answer": "16.8 + 0.4 = 17.2 (12 tenths = 1 one and 2 tenths)."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Rashid right that the next term is 4.10?",
+  "steps": [
+   "The rule is add 0.1. We need 4.9 + 0.1.",
+   "9 tenths + 1 tenth = 10 tenths. 10 tenths = 1 one.",
+   "4.10 is the same as 4.1. It is less than 4.9.",
+   "So the answer is No. 4.9 + 0.1 = 5.0. The next term is 5.0."
+  ],
+  "why": "The tenths place holds only 0 to 9. 10 tenths make 1 one.",
+  "say": [
+   "Now there are 10 tenths.",
+   "10 tenths make 1 one.",
+   "The next term is 5.0."
+  ],
+  "answer": "No. The next term is 5.0, not 4.10.",
+  "pic": {
+   "fp": "15ldcm3",
+   "make": [
+    ["Show 4.9 with counters: 4 ones and 9 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 9}]}],
+    ["Add 1 tenth. Count the tenths now: 10 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 10}], "add": {"t": 1}}],
+    ["Exchange the 10 tenths for 1 one. Put it with the 4 ones. How many ones now?", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 10}], "gone": {"t": 10}}, {"k": "gk", "p": [["row", ["t", "put in 1 one:", "n", 24], ["pvc", [1], [1]]]]}]]
+   ],
+   "see": [
+    ["The rule is + 0.1. Look at 4.9 and the next number.", {"k": "own", "marks": [["path", "M300,66 H560 V151 H300 Z", "g"]]}],
+    ["Jump 0.1 on the number line. Start at 4.7. Jump from 4.9 too.", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 4.5, "hi": 5.2, "step": 0.1, "fmt": "d1", "lab": [4.5, 4.7, 4.8, 4.9], "jumps": [[4.7, 4.8, ""], [4.8, 4.9, ""], [4.9, 5.0, "+ 0.1"]], "ask": [5.0]}]],
+    ["Now find Rashid's number. 4.10 is the same as 4.1.", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 4, "hi": 5.2, "step": 0.1, "fmt": "d1", "lab": [4, 4.5, 4.9], "pts": [[4.1, "4.10", "r"], [4.9, "4.9", "g"]]}]],
+    ["So decide: does 4.10 come after 4.9? Circle Yes or No.", [{"k": "line", "lo": 4, "hi": 5.2, "step": 0.1, "fmt": "d1", "lab": [4, 4.5, 4.9], "pts": [[4.1, "4.10", "r"], [4.9, "4.9", "g"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M300,66 H560 V151 H300 Z", "g"]]},
+    [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 4.5, "hi": 5.2, "step": 0.1, "fmt": "d1", "lab": [4.5, 4.7, 4.8, 4.9], "jumps": [[4.7, 4.8, ""], [4.8, 4.9, ""], [4.9, 5.0, "+ 0.1"]], "ask": [5.0]}],
+    [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 4, "hi": 5.2, "step": 0.1, "fmt": "d1", "lab": [4, 4.5, 4.9], "pts": [[4.1, "4.10", "r"], [4.9, "4.9", "g"]]}],
+    [{"k": "line", "lo": 4, "hi": 5.2, "step": 0.1, "fmt": "d1", "lab": [4, 4.5, 4.9, 5.0], "pts": [[4.1, "4.10", "r"], [4.9, null, "g"], [5.0, null, "b"]], "jumps": [[4.9, 5.0, "+ 0.1"]]}, {"k": "eq", "rows": ["4.9 + 0.1 = 5.0"], "size": 30}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how much money Sara has in week 3 and week 4.",
+  "steps": [
+   "Each week adds QR 1.50.",
+   "Week 1 is QR 1.50. Week 2 is QR 3.00.",
+   "Add QR 1.50 for week 3. Add QR 1.50 again for week 4.",
+   "So 3.00 + 1.50 = 4.50 and 4.50 + 1.50 = 6.00. Week 3 is QR 4.50. Week 4 is QR 6.00."
+  ],
+  "why": "The rule is add 1.50. Each term is 1.50 more.",
+  "say": [
+   "Add 1 riyal and 50 dirhams.",
+   "Week 3 is 4 riyals 50 dirhams.",
+   "Week 4 is 6 riyals."
+  ],
+  "answer": "Sara has QR 4.50 in week 3 and QR 6.00 in week 4.",
+  "pic": {
+   "fp": "1dhlzn",
+   "make": [
+    ["Week 1: put down QR 1 and 50 dirhams. This is QR 1.50.", {"k": "gk", "p": [["row", ["t", "week 1", "n", 24], ["mon", ["n1", "c50"]]]]}],
+    ["Week 2: put down QR 1 and 50 dirhams again. How much money now?", {"k": "gk", "p": [["row", ["t", "week 1", "n", 24], ["mon", ["n1", "c50"]]], ["row", ["t", "week 2", "n", 24], ["mon", ["n1", "c50"]]], ["t", "QR ? in all", "b", 26]]}],
+    ["50 dirhams + 50 dirhams = QR 1. Now there is QR 3.00.", {"k": "gk", "p": [["row", ["t", "week 1", "n", 24], ["mon", ["n1", "c50"]]], ["row", ["t", "week 2", "n", 24], ["mon", ["n1", "c50"]]], ["t", "QR 3.00 in all", "b", 26]]}],
+    ["Week 3: add QR 1 and 50 dirhams. Count. Do the same for week 4.", {"k": "gk", "p": [["row", ["t", "week 1", "n", 24], ["mon", ["n1", "c50"]]], ["row", ["t", "week 2", "n", 24], ["mon", ["n1", "c50"]]], ["row", ["t", "week 3", "n", 24], ["mon", ["n1", "c50"]]]]}]
+   ],
+   "see": [
+    ["Read the story two times. Point to week 3 and week 4. We need these amounts.", {"k": "own", "marks": [["ring", 274, 68, 104, 82], ["ring", 410, 68, 104, 82], ["t", 54, 170, "week 1", "n", 22], ["t", 190, 170, "week 2", "n", 22], ["t", 326, 170, "week 3", "n", 22], ["t", 462, 170, "week 4", "n", 22]], "crop": [0, 0, 516, 186]}],
+    ["Each week adds 1.50. From week 1 to week 2: 1.50 + 1.50 = 3.00.", {"k": "own", "marks": [["path", "M2,66 H242 V151 H2 Z", "g"], ["t", 54, 170, "week 1", "n", 22], ["t", 190, 170, "week 2", "n", 22], ["t", 326, 170, "week 3", "n", 22], ["t", 462, 170, "week 4", "n", 22]], "crop": [0, 0, 516, 186]}],
+    ["Show the money on a number line. Each week is a jump of 1.50.", [{"k": "own", "marks": [["t", 54, 170, "week 1", "n", 22], ["t", 190, 170, "week 2", "n", 22], ["t", 326, 170, "week 3", "n", 22], ["t", 462, 170, "week 4", "n", 22]], "crop": [0, 0, 516, 186], "h": 150}, {"k": "line", "lo": 0, "hi": 6, "step": 0.5, "fmt": "d2", "lab": [0, 1.5, 3], "jumps": [[0, 1.5, "week 1"], [1.5, 3, "week 2"], [3, 4.5, "week 3"], [4.5, 6, "week 4"]], "ask": [4.5, 6]}]],
+    ["So add 1.50 to 3.00 for week 3. Then add 1.50 again for week 4.", {"k": "own", "marks": [["ring", 274, 68, 104, 82], ["ring", 410, 68, 104, 82], ["t", 54, 170, "week 1", "n", 22], ["t", 190, 170, "week 2", "n", 22], ["t", 326, 170, "week 3", "n", 22], ["t", 462, 170, "week 4", "n", 22]], "crop": [0, 0, 516, 186]}]
+   ]
+  },
+  "box": ["4.50", "6.00"]
+ },
+ "youdo-7": {
+  "goal": "We find: the 5th term.",
+  "steps": [
+   "The rule is add 0.9. The 3rd term is 2.7.",
+   "4th term: 2.7 + 0.9 = 3.6.",
+   "Add 0.9 one more time.",
+   "So 3.6 + 0.9 = 4.5. The 5th term is 4.5."
+  ],
+  "why": "Use the same rule each time. When we pass 10 tenths, we make 1 one.",
+  "say": [
+   "Add 0.9 each time.",
+   "The 4th term is 3.6.",
+   "The 5th term is 4.5."
+  ],
+  "answer": "The 4th term is 3.6. The 5th term is 4.5.",
+  "pic": {
+   "fp": "1uk2zvb",
+   "make": [
+    ["The 3rd term is 2.7. Show it with counters: 2 ones and 7 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 2, "t": 7}]}],
+    ["Add 9 tenths. How many tenths now?", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 2, "t": 16}], "add": {"t": 9}}, {"k": "eq", "rows": ["7 tenths + 9 tenths = ? tenths"]}]],
+    ["Now there are 16 tenths.", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 2, "t": 16}], "add": {"t": 9}}, {"k": "eq", "rows": ["7 tenths + 9 tenths = 16 tenths"]}]],
+    ["Exchange 10 tenths for 1 one. What number is it now?", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 3, "t": 6}], "add": {"O": 1}}, {"k": "eq", "rows": ["2.7 + 0.9 = ?"]}]],
+    ["It is 3.6. This is the 4th term.", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 3, "t": 6}], "add": {"O": 1}}, {"k": "eq", "rows": ["2.7 + 0.9 = 3.6"]}]],
+    ["Add 9 tenths again for the 5th term. Exchange 10 tenths for 1 one. Read the number.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 3, "t": 15}], "add": {"t": 9}}]
+   ],
+   "see": [
+    ["Number the boxes: 1st, 2nd, 3rd, 4th, 5th. We need the 5th term.", {"k": "own", "marks": [["ring", 530, 68, 100, 82], ["t", 52, 170, "1st", "n", 24], ["t", 184, 170, "2nd", "n", 24], ["t", 316, 170, "3rd", "n", 24], ["t", 448, 170, "4th", "n", 24], ["t", 580, 170, "5th", "n", 24]], "crop": [0, 0, 632, 190]}],
+    ["2.7 + 0.9 = ? Jump 0.3 to 3. Then jump 0.6 more.", [{"k": "own", "marks": [["t", 52, 170, "1st", "n", 24], ["t", 184, 170, "2nd", "n", 24], ["t", 316, 170, "3rd", "n", 24], ["t", 448, 170, "4th", "n", 24], ["t", 580, 170, "5th", "n", 24], ["ring", 406, 72, 84, 74]], "h": 140, "crop": [0, 0, 632, 190]}, {"k": "line", "lo": 2.5, "hi": 4.8, "step": 0.1, "fmt": "d1", "lab": [2.7, 3], "jumps": [[2.7, 3, "+ 0.3"], [3, 3.6, "+ 0.6"]], "ask": [3.6]}]],
+    ["2.7 + 0.9 = 3.6. Write 3.6 in the 4th box.", [{"k": "own", "marks": [["t", 52, 170, "1st", "n", 24], ["t", 184, 170, "2nd", "n", 24], ["t", 316, 170, "3rd", "n", 24], ["t", 448, 170, "4th", "n", 24], ["t", 580, 170, "5th", "n", 24], ["t", 448, 109, "3.6", "r", 32], ["ring", 406, 72, 84, 74]], "h": 140, "crop": [0, 0, 632, 190]}, {"k": "line", "lo": 2.5, "hi": 4.8, "step": 0.1, "fmt": "d1", "lab": [2.7, 3, 3.6], "jumps": [[2.7, 3, "+ 0.3"], [3, 3.6, "+ 0.6"]]}]],
+    ["Add 0.9 again. Jump 0.4 to 4. Then jump 0.5 more.", [{"k": "own", "marks": [["t", 52, 170, "1st", "n", 24], ["t", 184, 170, "2nd", "n", 24], ["t", 316, 170, "3rd", "n", 24], ["t", 448, 170, "4th", "n", 24], ["t", 580, 170, "5th", "n", 24], ["t", 448, 109, "3.6", "r", 32], ["ring", 538, 72, 84, 74]], "h": 140, "crop": [0, 0, 632, 190]}, {"k": "line", "lo": 2.5, "hi": 4.8, "step": 0.1, "fmt": "d1", "lab": [2.7, 3, 3.6, 4], "jumps": [[2.7, 3, "+ 0.3"], [3, 3.6, "+ 0.6"], [3.6, 4, "+ 0.4"], [4, 4.5, "+ 0.5"]], "ask": [4.5]}]],
+    ["So add 0.9 to 3.6. Write the 5th term.", {"k": "own", "marks": [["t", 448, 109, "3.6", "r", 32], ["t", 580, 109, "?", "r", 32], ["t", 52, 170, "1st", "n", 24], ["t", 184, 170, "2nd", "n", 24], ["t", 316, 170, "3rd", "n", 24], ["t", 448, 170, "4th", "n", 24], ["t", 580, 170, "5th", "n", 24]], "crop": [0, 0, 632, 190]}]
+   ]
+  },
+  "fill": ["4.5"]
+ }
+}

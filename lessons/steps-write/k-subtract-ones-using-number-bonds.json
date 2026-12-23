@@ -1,0 +1,437 @@
+{
+ "warm-3": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is the 2nd shape. Circle it."
+  ],
+  "why": "The 2nd shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "the 2nd shape."
+  ],
+  "answer": "The circle is the 2nd shape."
+ },
+ "pre-0": {
+  "goal": "We find: 6 − 2 = ?",
+  "steps": [
+   "Count the counters: 6.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 6 − 2 = 4."
+  ],
+  "why": "6 take away 2 leaves 4.",
+  "say": [
+   "6 take away 2.",
+   "Count the counters left.",
+   "6 − 2 = 4."
+  ],
+  "answer": "6 − 2 = 4."
+ },
+ "pre-1": {
+  "goal": "We find: 9 − 1 = ?",
+  "steps": [
+   "Count the counters: 9.",
+   "Take away 1.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "So 9 − 1 = 8."
+  ],
+  "why": "9 take away 1 leaves 8.",
+  "say": [
+   "9 take away 1.",
+   "Count the counters left.",
+   "9 − 1 = 8."
+  ],
+  "answer": "9 − 1 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 5 − 3 = ?",
+  "steps": [
+   "Count the counters: 5.",
+   "Take away 3.",
+   "Count the counters left: 1, 2.",
+   "So 5 − 3 = 2."
+  ],
+  "why": "5 take away 3 leaves 2.",
+  "say": [
+   "5 take away 3.",
+   "Count the counters left.",
+   "5 − 3 = 2."
+  ],
+  "answer": "5 − 3 = 2."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ },
+ "exit-0": {
+  "goal": "We find: 6 − 3 and 16 − 3.",
+  "steps": [
+   "6 − 3: draw 6 dots. Cross out 3.",
+   "Count the dots that are not crossed out.",
+   "16 is 1 ten and 6 ones. The ten stays.",
+   "16 − 3: put the ten with the ones left.",
+   "So 6 − 3 = 3 and 16 − 3 = 13."
+  ],
+  "why": "Both take 3 from the same 6 ones. 16 has a ten that stays.",
+  "say": [
+   "16 is 1 ten, 6 ones.",
+   "6 − 3 = 3.",
+   "The ten stays.",
+   "16 − 3 = 13."
+  ],
+  "answer": "6 − 3 = 3. 16 − 3 = 13.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 6, 0, {"x": 3}]]}, {"k": "gk", "p": [["tf", 6, 0, {"x": 3}], ["eq", "6 − 3 = [?]", 38]]}, {"k": "gk", "p": [["tf", 10, 0], ["tf", 0, 6], ["eq", "16 = 10 + 6", 38]]}, {"k": "gk", "p": [["tf", 10, 0], ["tf", 0, 6, {"x": 3}], ["eq", "16 − 3 = [?]", 38]]}, {"k": "gk", "p": [["tf", 10, 0], ["tf", 0, 6, {"x": 3}], ["eq", "6 − 3 = {b:3}", 34], ["eq", "16 − 3 = {b:13}", 34]]}]
+ },
+ "exit-1": {
+  "goal": "We find: 18 − 2. We use 8 − 2 = 6.",
+  "steps": [
+   "You know 8 − 2 = 6.",
+   "18 is 1 ten and 8 ones.",
+   "The ones in 18 − 2 are 8 − 2 too.",
+   "The ten stays the same.",
+   "Put the ten with the ones left.",
+   "So 18 − 2 = 16."
+  ],
+  "why": "The ones are the fact we know. The ten does not change.",
+  "say": [
+   "I use the fact.",
+   "The ten stays.",
+   "18 − 2 = 16."
+  ],
+  "answer": "18 − 2 = 16."
+ },
+ "wedo-1": {
+  "goal": "We find: 19 − 4. We use 9 − 4 = 5.",
+  "steps": [
+   "You know 9 − 4 = 5.",
+   "19 is 1 ten and 9 ones.",
+   "The ones in 19 − 4 are 9 − 4 too.",
+   "The ten stays the same.",
+   "Put the ten with the ones left.",
+   "So 19 − 4 = 15."
+  ],
+  "why": "The ones are the fact we know. The ten does not change.",
+  "say": [
+   "I use the fact.",
+   "The ten stays.",
+   "19 − 4 = 15."
+  ],
+  "answer": "19 − 4 = 15."
+ },
+ "ido-0": {
+  "goal": "We find: 8 − 3.",
+  "steps": [
+   "Draw 8 dots.",
+   "Cross out 3 dots.",
+   "Count the dots that are not crossed out.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
+  "say": [
+   "Start with 8.",
+   "Cross out 3.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ },
+ "youdo-0": {
+  "goal": "We find: 7 − 4.",
+  "steps": [
+   "Draw 7 dots.",
+   "Cross out 4 dots.",
+   "Count the dots that are not crossed out.",
+   "So 7 − 4 = 3."
+  ],
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
+  "say": [
+   "Start with 7.",
+   "Cross out 4.",
+   "7 − 4 = 3."
+  ],
+  "answer": "7 − 4 = 3."
+ },
+ "ido-1": {
+  "goal": "We find: 18 − 3.",
+  "steps": [
+   "18 is 1 ten and 8 ones.",
+   "Look at the ones: 8 − 3. Take away 3 ones.",
+   "The ten stays the same.",
+   "Count the ones left. Put them with the ten.",
+   "So 18 − 3 = 15."
+  ],
+  "why": "We take away only ones. The ten does not change.",
+  "say": [
+   "18 is 1 ten, 8 ones.",
+   "Take away 3 ones.",
+   "The ten stays.",
+   "18 − 3 = 15."
+  ],
+  "answer": "18 − 3 = 15."
+ },
+ "youdo-1": {
+  "goal": "We find: 17 − 4.",
+  "steps": [
+   "17 is 1 ten and 7 ones.",
+   "Look at the ones: 7 − 4. Take away 4 ones.",
+   "The ten stays the same.",
+   "Count the ones left. Put them with the ten.",
+   "So 17 − 4 = 13."
+  ],
+  "why": "We take away only ones. The ten does not change.",
+  "say": [
+   "17 is 1 ten, 7 ones.",
+   "Take away 4 ones.",
+   "The ten stays.",
+   "17 − 4 = 13."
+  ],
+  "answer": "17 − 4 = 13."
+ },
+ "youdo-2": {
+  "goal": "We find: 15 − 2.",
+  "steps": [
+   "15 is 1 ten and 5 ones.",
+   "Look at the ones: 5 − 2. Take away 2 ones.",
+   "The ten stays the same.",
+   "Count the ones left. Put them with the ten.",
+   "So 15 − 2 = 13."
+  ],
+  "why": "We take away only ones. The ten does not change.",
+  "say": [
+   "15 is 1 ten, 5 ones.",
+   "Take away 2 ones.",
+   "The ten stays.",
+   "15 − 2 = 13."
+  ],
+  "answer": "15 − 2 = 13."
+ },
+ "wedo-0": {
+  "goal": "We find: 7 − 2 and 17 − 2.",
+  "steps": [
+   "7 − 2: draw 7 dots. Cross out 2.",
+   "Count the dots that are not crossed out.",
+   "17 is 1 ten and 7 ones. The ten stays.",
+   "17 − 2: put the ten with the ones left.",
+   "So 7 − 2 = 5 and 17 − 2 = 15."
+  ],
+  "why": "Both take 2 from the same 7 ones. 17 has a ten that stays.",
+  "say": [
+   "17 is 1 ten, 7 ones.",
+   "7 − 2 = 5.",
+   "The ten stays.",
+   "17 − 2 = 15."
+  ],
+  "answer": "7 − 2 = 5. 17 − 2 = 15."
+ },
+ "wedo-3": {
+  "goal": "We find: 6 − 4 and 16 − 4.",
+  "steps": [
+   "6 − 4: draw 6 dots. Cross out 4.",
+   "Count the dots that are not crossed out.",
+   "16 is 1 ten and 6 ones. The ten stays.",
+   "16 − 4: put the ten with the ones left.",
+   "So 6 − 4 = 2 and 16 − 4 = 12."
+  ],
+  "why": "Both take 4 from the same 6 ones. 16 has a ten that stays.",
+  "say": [
+   "16 is 1 ten, 6 ones.",
+   "6 − 4 = 2.",
+   "The ten stays.",
+   "16 − 4 = 12."
+  ],
+  "answer": "6 − 4 = 2. 16 − 4 = 12."
+ },
+ "youdo-3": {
+  "goal": "We find: 8 − 1 and 18 − 1.",
+  "steps": [
+   "8 − 1: draw 8 dots. Cross out 1.",
+   "Count the dots that are not crossed out.",
+   "18 is 1 ten and 8 ones. The ten stays.",
+   "18 − 1: put the ten with the ones left.",
+   "So 8 − 1 = 7 and 18 − 1 = 17."
+  ],
+  "why": "Both take 1 from the same 8 ones. 18 has a ten that stays.",
+  "say": [
+   "18 is 1 ten, 8 ones.",
+   "8 − 1 = 7.",
+   "The ten stays.",
+   "18 − 1 = 17."
+  ],
+  "answer": "8 − 1 = 7. 18 − 1 = 17."
+ },
+ "youdo-4": {
+  "goal": "We find: 9 − 5 and 19 − 5.",
+  "steps": [
+   "9 − 5: draw 9 dots. Cross out 5.",
+   "Count the dots that are not crossed out.",
+   "19 is 1 ten and 9 ones. The ten stays.",
+   "19 − 5: put the ten with the ones left.",
+   "So 9 − 5 = 4 and 19 − 5 = 14."
+  ],
+  "why": "Both take 5 from the same 9 ones. 19 has a ten that stays.",
+  "say": [
+   "19 is 1 ten, 9 ones.",
+   "9 − 5 = 4.",
+   "The ten stays.",
+   "19 − 5 = 14."
+  ],
+  "answer": "9 − 5 = 4. 19 − 5 = 14."
+ },
+ "youdo-6": {
+  "goal": "We find: 7 − 3 and 17 − 3.",
+  "steps": [
+   "7 − 3: draw 7 dots. Cross out 3.",
+   "Count the dots that are not crossed out.",
+   "17 is 1 ten and 7 ones. The ten stays.",
+   "17 − 3: put the ten with the ones left.",
+   "So 7 − 3 = 4 and 17 − 3 = 14."
+  ],
+  "why": "Both take 3 from the same 7 ones. 17 has a ten that stays.",
+  "say": [
+   "17 is 1 ten, 7 ones.",
+   "7 − 3 = 4.",
+   "The ten stays.",
+   "17 − 3 = 14."
+  ],
+  "answer": "7 − 3 = 4. 17 − 3 = 14."
+ },
+ "youdo-5": {
+  "goal": "We find: 18 − 7 = ?",
+  "steps": [
+   "18 is 1 ten and 8 ones.",
+   "Take 7 from the ones: 8 − 7 = 1.",
+   "The ten stays: 10 and 1.",
+   "So 18 − 7 = 11. Circle b)."
+  ],
+  "why": "We take ones from the ones. The ten does not change.",
+  "say": [
+   "8 − 7 = 1.",
+   "The ten stays.",
+   "18 − 7 = 11."
+  ],
+  "answer": "b) 18 − 7 = 11."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 13 − 3 = 10 true or false?",
+  "steps": [
+   "13 is 1 ten and 3 ones.",
+   "Take 3 from the ones: 3 − 3 = 0.",
+   "The ten stays: 10.",
+   "So 13 − 3 = 10. Circle True."
+  ],
+  "why": "All the ones go away. Only the ten is left.",
+  "say": [
+   "3 − 3 = 0.",
+   "The ten stays.",
+   "13 − 3 = 10. True."
+  ],
+  "answer": "True. 13 − 3 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: what makes 10 with 4.",
+  "steps": [
+   "A ten frame has 10 boxes.",
+   "4 boxes have a counter.",
+   "Count the empty boxes.",
+   "So 4 + 6 = 10. Write 6."
+  ],
+  "why": "The counters and the empty boxes make 10 together.",
+  "say": [
+   "4 boxes are full.",
+   "6 boxes are empty.",
+   "4 and 6 make 10."
+  ],
+  "answer": "4 and 6 make 10.",
+  "pic": {
+   "fp": "1is6cvl",
+   "see": [
+    ["Look at the ten frame. Count the red counters.", {"k": "own", "crop": [-4, -4, 216, 96], "marks": [["path", "M4,4 h160 v40 h-160 Z", "b"]]}],
+    ["There are 4 red counters.", [{"k": "own", "crop": [-4, -4, 216, 96], "h": 170, "marks": [["path", "M4,4 h160 v40 h-160 Z", "b"]]}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}]],
+    ["Count the empty boxes: 1, 2 ...", [{"k": "own", "crop": [-4, -4, 216, 96], "h": 170, "marks": [["t", 184, 24, "1", "b", 26], ["t", 24, 64, "2", "b", 26], ["t", 64, 64, "?", "b", 26], ["t", 104, 64, "?", "b", 26], ["t", 144, 64, "?", "b", 26], ["t", 184, 64, "?", "b", 26]]}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}]],
+    ["So write how many empty boxes.", [{"k": "own", "crop": [-4, -4, 216, 96], "h": 170}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [], "crop": [-4, -4, 216, 96]},
+    [{"k": "own", "crop": [-4, -4, 216, 96], "h": 170, "marks": [["path", "M4,4 h160 v40 h-160 Z", "b"]]}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}],
+    [{"k": "own", "crop": [-4, -4, 216, 96], "h": 170, "marks": [["t", 184, 24, "1", "b", 26], ["t", 24, 64, "2", "b", 26], ["t", 64, 64, "?", "b", 26], ["t", 104, 64, "?", "b", 26], ["t", 144, 64, "?", "b", 26], ["t", 184, 64, "?", "b", 26]]}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}],
+    [{"k": "own", "marks": [["path", "M183,24 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M182,24 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M181,24 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M180,24 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M179,24 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M178,24 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M177,24 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M176,24 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M175,24 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M174,24 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M173,24 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["path", "M172,24 a12,12 0 1 0 24,0 a12,12 0 1 0 -24,0", "b"], ["path", "M171,24 a13,13 0 1 0 26,0 a13,13 0 1 0 -26,0", "b"], ["path", "M170,24 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0", "b"], ["t", 184, 24, "1", "w", 22], ["path", "M23,64 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M22,64 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M21,64 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M20,64 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M19,64 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M18,64 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M17,64 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M16,64 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M15,64 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M14,64 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M13,64 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["path", "M12,64 a12,12 0 1 0 24,0 a12,12 0 1 0 -24,0", "b"], ["path", "M11,64 a13,13 0 1 0 26,0 a13,13 0 1 0 -26,0", "b"], ["path", "M10,64 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0", "b"], ["t", 24, 64, "2", "w", 22], ["path", "M63,64 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M62,64 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M61,64 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M60,64 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M59,64 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M58,64 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M57,64 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M56,64 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M55,64 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M54,64 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M53,64 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["path", "M52,64 a12,12 0 1 0 24,0 a12,12 0 1 0 -24,0", "b"], ["path", "M51,64 a13,13 0 1 0 26,0 a13,13 0 1 0 -26,0", "b"], ["path", "M50,64 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0", "b"], ["t", 64, 64, "3", "w", 22], ["path", "M103,64 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M102,64 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M101,64 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M100,64 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M99,64 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M98,64 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M97,64 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M96,64 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M95,64 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M94,64 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M93,64 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["path", "M92,64 a12,12 0 1 0 24,0 a12,12 0 1 0 -24,0", "b"], ["path", "M91,64 a13,13 0 1 0 26,0 a13,13 0 1 0 -26,0", "b"], ["path", "M90,64 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0", "b"], ["t", 104, 64, "4", "w", 22], ["path", "M143,64 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M142,64 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M141,64 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M140,64 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M139,64 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M138,64 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M137,64 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M136,64 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M135,64 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M134,64 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M133,64 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["path", "M132,64 a12,12 0 1 0 24,0 a12,12 0 1 0 -24,0", "b"], ["path", "M131,64 a13,13 0 1 0 26,0 a13,13 0 1 0 -26,0", "b"], ["path", "M130,64 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0", "b"], ["t", 144, 64, "5", "w", 22], ["path", "M183,64 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M182,64 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M181,64 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M180,64 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M179,64 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M178,64 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M177,64 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M176,64 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M175,64 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M174,64 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M173,64 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["path", "M172,64 a12,12 0 1 0 24,0 a12,12 0 1 0 -24,0", "b"], ["path", "M171,64 a13,13 0 1 0 26,0 a13,13 0 1 0 -26,0", "b"], ["path", "M170,64 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0", "b"], ["t", 184, 64, "6", "w", 22]], "crop": [-4, -4, 216, 96], "h": 190}, {"k": "gk", "p": [["eq", "{r:4} + {b:6} = 10", 44]]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 1 less than 16.",
+  "steps": [
+   "Find 16.",
+   "1 less is the number just before.",
+   "Go back 1 from 16.",
+   "So 1 less than 16 is 15. Write 15."
+  ],
+  "why": "When we count back, each number is 1 less.",
+  "say": [
+   "Start at 16.",
+   "Go back 1.",
+   "1 less than 16 is 15."
+  ],
+  "answer": "1 less than 16 is 15.",
+  "pic": {
+   "fp": "1ki8hpt",
+   "see": [
+    ["Point to 16. Say it.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M74,4 h70 v62 h-70 Z", "b"]]}],
+    ["1 less is 1 jump back.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}],
+    ["Look at 16: 1 ten and 6 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["b10", 0, 1, 6]]}]],
+    ["Take 1 one away. How many now?", [{"k": "own", "h": 110, "marks": [["t", 39, 35, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"x": [0, 0, 1]}]]}]],
+    ["So write the number just before 16.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["15"]
+ },
+ "wedo-2": {
+  "goal": "We decide: Khawla says 19 − 8 = 1. True or False?",
+  "steps": [
+   "Look at the ones: 9 − 8 = 1.",
+   "We did not take the ten away.",
+   "1 ten and 1 one are left.",
+   "So 19 − 8 = 11, not 1. Circle False."
+  ],
+  "why": "We take 8 from the ones. The ten stays.",
+  "say": [
+   "9 − 8 = 1.",
+   "The ten stays.",
+   "19 − 8 = 11."
+  ],
+  "answer": "It is False. 9 − 8 = 1, and the ten stays. 19 − 8 = 11.",
+  "pic": {
+   "fp": "153czih",
+   "make": [
+    ["Fill 1 ten frame. Put 9 counters in the next one.", {"k": "gk", "p": [["tf", 19, 0]]}],
+    ["Take 8 away from the 9 ones. How many ones are left?", {"k": "gk", "p": [["tf", 19, 0, {"x": 8}]]}],
+    ["1 one is left. Is the full ten still there?", {"k": "gk", "p": [["tf", 19, 0, {"x": 8}], ["t", "9 − 8 = 1", "k", 32]]}],
+    ["The ten is still there. Put the ten and the 1 together.", {"k": "gk", "p": [["tf", 19, 0, {"x": 8}], ["eq", "10 + 1 = [?]", 44]]}]
+   ],
+   "see": [
+    ["Khawla says 19 − 8 = 1. Look: 8 counters are crossed out.", {"k": "own", "crop": [-6, -6, 300, 210]}],
+    ["Look at the ones. 9 − 8 = ?", {"k": "own", "crop": [-6, -6, 300, 210], "marks": [["path", "M1,103 h226 v94 h-226 Z", "b"], ["t", 260, 150, "?", "b", 36]]}],
+    ["9 − 8 = 1. There is 1 one left.", {"k": "own", "crop": [-6, -6, 300, 210], "marks": [["path", "M1,103 h226 v94 h-226 Z", "b"], ["t", 260, 150, "1", "b", 36]]}],
+    ["Look at the top frame. Did we take any away?", {"k": "own", "crop": [-6, -6, 300, 210], "marks": [["path", "M1,1 h226 v94 h-226 Z", "b"], ["t", 260, 150, "1", "b", 36], ["t", 260, 48, "?", "b", 36]]}],
+    ["No. The ten stays: 10.", {"k": "own", "crop": [-6, -6, 300, 210], "marks": [["path", "M1,1 h226 v94 h-226 Z", "b"], ["t", 260, 150, "1", "b", 36], ["t", 260, 48, "10", "b", 36]]}],
+    ["So put 10 and 1 together. Circle True or False.", [{"k": "own", "crop": [-6, -6, 300, 210], "h": 170, "marks": [["t", 260, 150, "1", "b", 36], ["t", 260, 48, "10", "b", 36]]}, {"k": "gk", "p": [["eq", "19 − 8 = 1", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ }
+}

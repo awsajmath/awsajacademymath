@@ -106,7 +106,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-multiplication-and-division/standard-pre.pdf",
      "key": "k-multiplication-and-division/standard-pre-key.pdf",
      "pages": 3,
@@ -271,7 +271,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-multiplication-and-division/standard-post.pdf",
      "key": "k-multiplication-and-division/standard-post-key.pdf",
      "pages": 2,
@@ -494,7 +494,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-multiplication-and-division/priority-pre.pdf",
      "key": "k-multiplication-and-division/priority-pre-key.pdf",
      "pages": 3,
@@ -621,7 +621,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-multiplication-and-division/priority-post.pdf",
      "key": "k-multiplication-and-division/priority-post-key.pdf",
      "pages": 2,
@@ -713,13 +713,16 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough?",
-       "form_prompt": "Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough? Yes No Tom has ___ balloons.",
+       "form_prompt": "Tom has 5 bags of balloons. Each bag has 10 balloons. Tom needs 40 balloons. Does Tom have enough? Type Yes or No: (a) ___ Tom has (b) ___ balloons. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "50",
+       "answer": "Yes; 50",
        "accept": [
-        "50"
+        "Yes; 50",
+        "Yes, 50",
+        "yes; 50",
+        "yes, 50"
        ],
        "paper_answer": "Yes",
        "answer_full": "Yes. 10, 20, 30, 40, 50. Tom has 50.",
@@ -806,7 +809,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-multiplication-and-division/essential-pre.pdf",
      "key": "k-multiplication-and-division/essential-pre-key.pdf",
      "pages": 3,
@@ -933,7 +936,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-multiplication-and-division/essential-post.pdf",
      "key": "k-multiplication-and-division/essential-post-key.pdf",
      "pages": 2,
@@ -1025,13 +1028,16 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough?",
-       "form_prompt": "Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough? Yes No Tom has ___ balloons.",
+       "form_prompt": "Tom has 5 bags of balloons. Each bag has 10 balloons. Tom needs 40 balloons. Does Tom have enough? Type Yes or No: (a) ___ Tom has (b) ___ balloons. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "50",
+       "answer": "Yes; 50",
        "accept": [
-        "50"
+        "Yes; 50",
+        "Yes, 50",
+        "yes; 50",
+        "yes, 50"
        ],
        "paper_answer": "Yes",
        "answer_full": "Yes. 10, 20, 30, 40, 50. Tom has 50.",

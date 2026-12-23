@@ -1,0 +1,506 @@
+# volume: problem list for L5 (Write it pass)
+
+76 problems in 15 lessons (by grade: G4 23, G5 53). Template: lessons/player/cpa_types.js, volume. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules (design check fixes, 21 Dec 2026)
+- From /tmp/review-volume/REPORT.md, all 4 L6 faults.
+- Make it is doable: past 60 cubes, "Build 1 layer only with ...: a long and b wide." / "Stand a tower of c cubes at one corner to show the c layers."; missing height past 60: "Count in 12s, 1 layer at a time, up to 60. Count the layers."
+- Pictures on every step: count "Add the layers" picture with the count per layer; two solids A and B with the named part highlighted.
+- Hidden cubes: full cuboid "Count 1 layer. Count the layers."; otherwise "Count the cubes you see. Count the hidden cubes too."
+- Stories (box, classroom, rows, estimates): "Read the story two times." / "Circle ...".
+- Choices: "Find your answer in the list. Circle it." / "So circle the volume."
+- Missing height (The volume is V cm³ ... Find the height.): moved here from times-table-array (a guard in times-table-array), layer picture.
+
+## Claims (21 Dec): 72 to 76 (G4 23, G5 49 to 53)
+- New: g5-volume-of-a-cuboid ido-0 (3 lengths), g5-problem-solving-across-strands wedo-2 (choices); moved from times-table-array: g5-volume-of-a-cuboid ido-2, youdo-5.
+
+## Left out
+- g5-classify-two-dimensional-figures-in-a-hierarchy warm-1: two-color cubes; the count picture would lose the colors.
+- Possible claims not added (cube numbers, comparing two solids, composite youdo-6, g1/g2 3D shapes).
+
+## Card faults (lesson data, for Tim)
+- None found.
+
+## Questions for Tim
+- None.
+
+## g4-compare-volume
+- **pre-1** (quick): How many cubes in the tower?
+  - S: Touch each cube once as you count it.
+- **ido-2** (full): Find the volume. Count 1 layer. Then count the layers. 1 layer = cubes Volume = cm³
+  - M: Build 1 layer with centimeter cubes: 2 rows of 3 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 3 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **youdo-0** (line): ★ Each cube is 1 cm³. Find the volume. cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cm³.
+- **youdo-3** (line): ★★ Find the volume. Count 1 layer. Then count the layers. 1 layer = cubes Volume = cm³
+  - M: Build 1 layer with centimeter cubes: 2 rows of 4 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 4 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **exit-1** (pill): 4 cubes in each layer. 3 layers. Find the volume. cm³
+  - M: Make 1 layer with 4 centimeter cubes.
+  - M: Stack 3 layers like it.
+  - S: 1 layer is 4 cubes.
+  - S: There are 3 layers. Multiply: 4 × 3.
+  - S: So write the volume in cm³.
+- **youdo-4** (line): ★★ Each cube is 1 cubic inch. Find the volume. Volume = cubic inches
+  - M: Build 1 layer with cubes: 3 rows of 4 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 3 rows of 4 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cubic inches.
+
+## g4-cubic-centimetres
+- **pre-0** (quick): Count the cubes.
+  - S: Touch each cube once as you count it.
+- **ido-0** (full): Count the cubes. Write the volume. cubes
+  - M: Build the solid with cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the number of cubes.
+- **ido-2** (full): Each cube is 1 cm³. Some cubes are hidden. Find the volume. cm³
+  - M: Build 1 layer with centimeter cubes: 2 rows of 2 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 2 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **wedo-0** (full): Each cube is 1 cm³. Find the volume. cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cm³.
+- **youdo-0** (line): ★ Count the cubes. Write the volume. cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Touch each cube once as you count it.
+  - S: So write the volume in cm³.
+- **youdo-1** (line): ★ Each cube is 1 cm³. Find the volume. cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cm³.
+- **youdo-3** (line): ★★ Each cube is 1 cm³. Find the volume. cm³
+  - M: Build 1 layer with centimeter cubes: 2 rows of 3 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 3 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **youdo-4** (line): ★★ 1 cube is hidden. Find the volume. cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side. Now the hidden cubes show.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cm³.
+- **exit-0** (pill): Each cube is 1 cm³. Find the volume. cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cm³.
+
+## g4-estimate-volume
+- **pre-0** (quick): How many cubes?
+  - S: Touch each cube once as you count it.
+- **ido-0** (full): Find the volume. Each cube is 1 cm³. cm³
+  - M: Build 1 layer with centimeter cubes: 3 rows of 4 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 3 rows of 4 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **ido-1** (full): 1 layer of this prism is about 8 cubes. It is about 7 layers tall. Estimate its volume. about cm³
+  - M: Make 1 layer with about 8 centimeter cubes.
+  - M: Stack about 7 layers like it.
+  - S: 1 layer is about 8 cubes.
+  - S: There are about 7 layers. Multiply: 8 × 7.
+  - S: So write the estimate in cm³.
+- **wedo-0** (full): A box is about 14 cubes in 1 layer. It is about 8 layers tall. Estimate its volume. about cm³
+  - M: Make 1 layer only with about 14 centimeter cubes.
+  - M: Stand a tower of 8 cubes at one corner to show about 8 layers.
+  - S: Read the story two times.
+  - S: Circle 14 and 8.
+  - S: 1 layer is about 14 cubes.
+  - S: There are about 8 layers. Multiply: 14 × 8.
+  - S: So write the estimate in cm³.
+- **youdo-0** (line): ★ Find the volume. Each cube is 1 cm³. cm³
+  - M: Build 1 layer with centimeter cubes: 2 rows of 5 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 5 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **youdo-1** (line): ★ 1 layer is about 6 cubes. There are about 5 layers. Estimate the volume. about cm³
+  - M: Make 1 layer with about 6 centimeter cubes.
+  - M: Stack about 5 layers like it.
+  - S: 1 layer is about 6 cubes.
+  - S: There are about 5 layers. Multiply: 6 × 5.
+  - S: So write the estimate in cm³.
+- **youdo-3** (line): ★★ A tissue box is about 12 cubes in 1 layer. It is about 9 layers tall. Estimate its volume. about cm³
+  - M: Make 1 layer only with about 12 centimeter cubes.
+  - M: Stand a tower of 9 cubes at one corner to show about 9 layers.
+  - S: Read the story two times.
+  - S: Circle 12 and 9.
+  - S: 1 layer is about 12 cubes.
+  - S: There are about 9 layers. Multiply: 12 × 9.
+  - S: So write the estimate in cm³.
+- **exit-0** (pill): 1 layer has 6 cubes. There are about 4 layers. Estimate the volume. about cm³
+  - M: Make 1 layer with 6 centimeter cubes.
+  - M: Stack about 4 layers like it.
+  - S: 1 layer is 6 cubes.
+  - S: There are about 4 layers. Multiply: 6 × 4.
+  - S: So write the estimate in cm³.
+
+## g5-angles-in-a-triangle-missing-angles
+- **warm-2** (quick): Volume of a cuboid5 cm by 2 cm by 3 cm. Find the volume.
+  - S: Multiply 5 × 2 for 1 layer. Then multiply by 3 layers.
+
+## g5-angles-in-quadrilaterals
+- **warm-2** (quick): VolumeFind the volume: 5 cm × 3 cm × 2 cm.
+  - S: Multiply 5 × 3 for 1 layer. Then multiply by 2 layers.
+
+## g5-divide-by-a-decimal
+- **warm-3** (quick): MeasurementA cuboid is 4 cm long, 3 cm wide and 2 cm tall. Find the volume.
+  - S: Multiply 4 × 3 for 1 layer. Then multiply by 2 layers.
+
+## g5-dual-bar-charts
+- **warm-1** (quick): VolumeVolume of 4 cm × 3 cm × 2 cm?
+  - S: Multiply 4 × 3 for 1 layer. Then multiply by 2 layers.
+- **warm-2** (quick): VolumeCuboid: 6 cm by 4 cm by 2 cm. Volume?
+  - S: Multiply 6 × 4 for 1 layer. Then multiply by 2 layers.
+
+## g5-end-of-year-investigation-projects
+- **warm-2** (quick): VolumeFind the volume of a 3 by 2 by 2 cuboid.
+  - S: Multiply 3 × 2 for 1 layer. Then multiply by 2 layers.
+- **exit-0** (pill): A box is 3 cm long, 2 cm wide and 5 cm tall. Find the volume. cm³
+  - M: Build 1 layer with centimeter cubes: 3 long and 2 wide.
+  - M: Stack layers just like it, until the solid is 5 layers tall.
+  - S: Read the story two times.
+  - S: Circle 3, 2 and 5.
+  - S: 1 layer is 3 by 2: 3 × 2 cubes.
+  - S: There are 5 layers. Multiply the cubes in 1 layer by 5.
+  - S: So write the volume in cm³.
+
+## g5-fraction-line-plots
+- **warm-1** (quick): VolumeCount the cubes.
+  - S: 1 layer has 2 rows of 4 cubes. Count the layers. Multiply.
+
+## g5-measure-and-classify-angles
+- **warm-1** (quick): VolumeFind the volume: 4 cm × 3 cm × 2 cm.
+  - S: Multiply 4 × 3 for 1 layer. Then multiply by 2 layers.
+
+## g5-problem-solving-across-strands
+- **warm-1** (quick): VolumeA 2 by 2 by 2 cube. Volume?
+  - S: Multiply 2 × 2 for 1 layer. Then multiply by 2 layers.
+- **wedo-2** (line): A box is 5 cm long, 4 cm wide and 3 cm tall. Circle its volume. a) 12 cm³b) 60 cm³c) 47 cm³d) 20 cm³
+  - M: Build 1 layer with centimeter cubes: 5 long and 4 wide.
+  - M: Stack layers just like it, until the solid is 3 layers tall.
+  - S: Read the story two times.
+  - S: Circle 5, 4 and 3.
+  - S: 1 layer is 5 by 4: 5 × 4 cubes.
+  - S: There are 3 layers. Multiply the cubes in 1 layer by 3.
+  - S: Find your answer in the list. Circle it.
+  - S: So circle the volume.
+
+## g5-vertically-opposite-angles
+- **warm-2** (quick): Volume of a cuboid6 cm by 2 cm by 3 cm. Find the volume.
+  - S: Multiply 6 × 2 for 1 layer. Then multiply by 3 layers.
+
+## g5-volume-counting-cubes
+- **pre-0** (quick): Count the cubes.
+  - S: Take the solid apart into layers. Put them side by side.
+- **ido-0** (full): Each cube is 1 cm³. Count 1 layer. Count the layers. Find the volume. × = cm³
+  - M: Build 1 layer with centimeter cubes: 2 rows of 3 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 3 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **ido-1** (full): Each cube is 1 cm³. Some cubes are hidden. Find the volume. + + = cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side. Now the hidden cubes show.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cm³.
+- **ido-2** (full): Each cube is 1 cubic inch. Find the volume. × = cubic inches
+  - M: Build 1 layer with cubes: 3 rows of 4 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 3 rows of 4 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cubic inches.
+- **wedo-0** (full): Each cube is 1 cm³. Find the volume. × = cm³
+  - M: Build 1 layer with centimeter cubes: 2 rows of 5 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 5 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **wedo-1** (line): Find the volume. Some cubes are hidden. cubic units
+  - M: Build the solid with cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side. Now the hidden cubes show.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cubic units.
+- **youdo-0** (line): ★ Each cube is 1 cm³. Find the volume. cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Touch each cube once as you count it.
+  - S: So write the volume in cm³.
+- **youdo-1** (line): ★ Each cube is 1 cm³. Find the volume. × = cm³
+  - M: Build 1 layer with centimeter cubes: 2 rows of 2 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 2 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **youdo-3** (line): ★★ Each cube is 1 cubic inch. Find the volume. cubic in.
+  - M: Build 1 layer with cubes: 2 rows of 5 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 2 rows of 5 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cubic inches.
+- **youdo-4** (line): ★★ Find the volume. Some cubes are hidden. cubic units
+  - M: Build the solid with cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side. Now the hidden cubes show.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cubic units.
+- **youdo-6** (line): ★★★ A box holds 3 layers of cubes. Each layer has 4 rows of 5 cubes. Find how many cubes fill the box.
+  - M: Build 1 layer with cubes: 5 long and 4 wide.
+  - M: Stack layers just like it, until the solid is 3 layers tall.
+  - S: Read the story two times.
+  - S: Circle 3, 4 and 5.
+  - S: 1 layer has 4 rows of 5 cubes.
+  - S: There are 3 layers. Multiply the cubes in 1 layer by 3.
+  - S: So write the number of cubes.
+- **exit-0** (pill): A cuboid has 9 cubes in each layer. It has 2 layers. Find the volume. cm³
+  - M: Make 1 layer with 9 centimeter cubes.
+  - M: Stack 2 layers like it.
+  - S: 1 layer is 9 cubes.
+  - S: There are 2 layers. Multiply: 9 × 2.
+  - S: So write the volume in cm³.
+- **exit-1** (pill): Each cube is 1 cm³. 1 cube is hidden. Find the volume. cm³
+  - M: Build the solid with centimeter cubes. Copy the picture cube by cube.
+  - M: Take the cubes off 1 at a time. Count them as you go.
+  - S: Take the solid apart into layers. Put them side by side. Now the hidden cubes show.
+  - S: Count the cubes in each layer. Start with the bottom layer.
+  - S: Add the layers.
+  - S: So write the volume in cm³.
+
+## g5-volume-of-a-cuboid
+- **pre-0** (quick): Each cube is 1 cm³. Find the volume.
+  - S: 1 layer has 2 rows of 3 cubes. Count the layers. Multiply.
+- **ido-0** (full): Each cube is 1 cm³. Find the volume. Multiply the 3 lengths. × × = cm³
+  - M: Build 1 layer with centimeter cubes: 3 rows of 4 cubes.
+  - M: Build more layers just like it. Stack them.
+  - S: Look at the top layer: 3 rows of 4 cubes.
+  - S: Count the layers. Every layer is the same, even the hidden ones.
+  - S: Multiply the cubes in 1 layer by the number of layers.
+  - S: So write the volume in cm³.
+- **ido-1** (full): Find the volume. × × = cm³
+  - M: Build 1 layer only with centimeter cubes: 6 long and 4 wide.
+  - M: Stand a tower of 8 cubes at one corner to show the 8 layers.
+  - S: The bottom layer is 6 cm by 4 cm: 6 × 4 cubes.
+  - S: The solid is 8 cm tall. That makes 8 layers. Multiply the cubes in 1 layer by 8.
+  - S: So write the volume in cm³.
+- **ido-2** (full): The volume is 60 m³. The base is 5 m by 3 m. Find the height. 5 × 3 × = 60
+  - M: Build 1 layer with cubes: 5 by 3. Each cube stands for 1 m³.
+  - M: Keep adding layers just like it until you use 60 cubes. Count the layers.
+  - S: The base is 5 m by 3 m. 1 layer is 5 × 3 cubes.
+  - S: How many layers make 60? Divide 60 by the cubes in 1 layer.
+  - S: So write the height in m.
+- **wedo-0** (full): Find the volume. × × = cm³
+  - M: Build 1 layer with centimeter cubes: 5 long and 3 wide.
+  - M: Stack layers just like it, until the solid is 4 layers tall.
+  - S: The bottom layer is 5 cm by 3 cm: 5 × 3 cubes.
+  - S: The solid is 4 cm tall. That makes 4 layers. Multiply the cubes in 1 layer by 4.
+  - S: So write the volume in cm³.
+- **youdo-0** (line): ★ Find the volume. × × = cm³
+  - M: Build 1 layer with centimeter cubes: 3 long and 2 wide.
+  - M: Stack layers just like it, until the solid is 5 layers tall.
+  - S: The bottom layer is 3 cm by 2 cm: 3 × 2 cubes.
+  - S: The solid is 5 cm tall. That makes 5 layers. Multiply the cubes in 1 layer by 5.
+  - S: So write the volume in cm³.
+- **youdo-1** (line): ★ Find the volume. × × = cm³
+  - M: Build 1 layer only with centimeter cubes: 10 long and 4 wide.
+  - M: Stand a tower of 2 cubes at one corner to show the 2 layers.
+  - S: The bottom layer is 10 cm by 4 cm: 10 × 4 cubes.
+  - S: The solid is 2 cm tall. That makes 2 layers. Multiply the cubes in 1 layer by 2.
+  - S: So write the volume in cm³.
+- **youdo-2** (line): ★ A box is 6 cm long, 5 cm wide and 2 cm tall. Find the volume. × × = cm³
+  - M: Build 1 layer with centimeter cubes: 6 long and 5 wide.
+  - M: Stack layers just like it, until the solid is 2 layers tall.
+  - S: Read the story two times.
+  - S: Circle 6, 5 and 2.
+  - S: 1 layer is 6 by 5: 6 × 5 cubes.
+  - S: There are 2 layers. Multiply the cubes in 1 layer by 2.
+  - S: So write the volume in cm³.
+- **youdo-3** (line): ★★ Find the volume. × × = m³
+  - M: Build 1 layer only with cubes: 7 long and 5 wide. Each cube stands for 1 m³.
+  - M: Stand a tower of 3 cubes at one corner to show the 3 layers.
+  - S: The bottom layer is 7 m by 5 m: 7 × 5 cubes.
+  - S: The solid is 3 m tall. That makes 3 layers. Multiply the cubes in 1 layer by 3.
+  - S: So write the volume in m³.
+- **exit-0** (pill): Find the volume. × × = cm³
+  - M: Build 1 layer only with centimeter cubes: 5 long and 4 wide.
+  - M: Stand a tower of 6 cubes at one corner to show the 6 layers.
+  - S: The bottom layer is 5 cm by 4 cm: 5 × 4 cubes.
+  - S: The solid is 6 cm tall. That makes 6 layers. Multiply the cubes in 1 layer by 6.
+  - S: So write the volume in cm³.
+- **exit-1** (pill): A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume. m³
+  - M: Build 1 layer only with cubes: 9 long and 8 wide. Each cube stands for 1 m³.
+  - M: Stand a tower of 7 cubes at one corner to show the 7 layers.
+  - S: Read the story two times.
+  - S: Circle 7, 8 and 9.
+  - S: 1 layer is 9 by 8: 9 × 8 cubes.
+  - S: There are 7 layers. Multiply the cubes in 1 layer by 7.
+  - S: So write the volume in m³.
+- **youdo-5** (line): ★★ The volume is 72 cm³. The length is 6 cm. The width is 3 cm. Find the height. 6 × 3 × = 72
+  - M: Build 1 layer with cubes: 6 by 3.
+  - M: Count in 18s, 1 layer at a time, up to 72. Count the layers.
+  - S: The base is 6 cm by 3 cm. 1 layer is 6 × 3 cubes.
+  - S: How many layers make 72? Divide 72 by the cubes in 1 layer.
+  - S: So write the height in cm.
+
+## g5-volume-of-composite-solids
+- **pre-0** (quick): Count the cubes. How many?
+  - S: 1 layer has 2 rows of 3 cubes. Count the layers. Multiply.
+- **pre-1** (quick): Find the volume. 4 cm, 3 cm, 2 cm.
+  - S: Multiply 4 × 3 for 1 layer. Then multiply by 2 layers.
+- **ido-0** (full): Count the cubes in A. Count the cubes in B. Find the total.
+  - M: Build the solid with blue cubes for A and yellow cubes for B.
+  - M: Pull B away from A. Count the cubes in each part.
+  - S: Count the blue cubes in A, layer by layer. Count the hidden cubes too.
+  - S: Count the yellow cubes in B.
+  - S: Add the cubes in A and the cubes in B.
+  - S: So write the total number of cubes.
+- **ido-1** (full): Find the volume of the solid.
+  - M: Build prism A with blue cubes: 3 by 4, 5 layers.
+  - M: Build prism B with yellow cubes: 4 by 4, 2 layers. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 3 × 4 × 5.
+  - S: Find the volume of B: 4 × 4 × 2.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.
+- **wedo-0** (full): Count the cubes in A. Count the cubes in B. Find the total.
+  - M: Build the solid with blue cubes for A and yellow cubes for B.
+  - M: Pull B away from A. Count the cubes in each part.
+  - S: Count the blue cubes in A, layer by layer. Count the hidden cubes too.
+  - S: Count the yellow cubes in B.
+  - S: Add the cubes in A and the cubes in B.
+  - S: So write the total number of cubes.
+- **wedo-1** (line): Find the volume of the solid.
+  - M: Build prism A with blue cubes: 2 by 3, 4 layers.
+  - M: Build prism B with yellow cubes: 5 by 3, 2 layers. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 2 × 3 × 4.
+  - S: Find the volume of B: 5 × 3 × 2.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.
+- **wedo-2** (line): Find the volume of the solid.
+  - M: Build prism A with blue cubes: 5 by 3, 2 layers.
+  - M: Build prism B with yellow cubes: 2 by 3, 2 layers. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 5 × 3 × 2.
+  - S: Find the volume of B: 2 × 3 × 2.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.
+- **wedo-3** (line): The school stage is 2 blocks. Find the total volume.
+  - M: Build prism A with blue cubes: 6 by 3, 1 layer.
+  - M: Build prism B with yellow cubes: 3 by 3, 1 layer. Put A and B together.
+  - S: Read the story two times.
+  - S: Circle 2 blocks.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 6 × 3 × 1.
+  - S: Find the volume of B: 3 × 3 × 1.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in m³.
+- **youdo-0** (line): ★ Count the cubes in A and B. Find the total.
+  - M: Build the solid with blue cubes for A and yellow cubes for B.
+  - M: Pull B away from A. Count the cubes in each part.
+  - S: Count the blue cubes in A, layer by layer. Count the hidden cubes too.
+  - S: Count the yellow cubes in B.
+  - S: Add the cubes in A and the cubes in B.
+  - S: So write the total number of cubes.
+- **youdo-1** (line): ★ Find the volume of the solid.
+  - M: Build prism A with blue cubes: 2 by 2, 3 layers.
+  - M: Build prism B with yellow cubes: 3 by 2, 1 layer. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 2 × 2 × 3.
+  - S: Find the volume of B: 3 × 2 × 1.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.
+- **youdo-2** (line): ★ Find the volume of the solid.
+  - M: Build prism A with blue cubes: 4 by 2, 1 layer.
+  - M: Build prism B with yellow cubes: 2 by 2, 2 layers. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 4 × 2 × 1.
+  - S: Find the volume of B: 2 × 2 × 2.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.
+- **youdo-3** (line): ★★ Split the solid into 2 prisms. Find the volume.
+  - M: Build prism A with blue cubes: 3 by 5, 4 layers.
+  - M: Build prism B with yellow cubes: 4 by 5, 2 layers. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 3 × 5 × 4.
+  - S: Find the volume of B: 4 × 5 × 2.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.
+- **youdo-4** (line): ★★ Split the solid into 2 prisms. Find the volume.
+  - M: Build prism A with blue cubes: 5 by 4, 2 layers.
+  - M: Build prism B with yellow cubes: 5 by 2, 3 layers. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 5 × 4 × 2.
+  - S: Find the volume of B: 5 × 2 × 3.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in m³.
+- **exit-0** (pill): Find the volume of the solid.
+  - M: Build prism A with blue cubes: 3 by 2, 4 layers.
+  - M: Build prism B with yellow cubes: 2 by 2, 2 layers. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 3 × 2 × 4.
+  - S: Find the volume of B: 2 × 2 × 2.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.
+- **exit-1** (pill): Split the solid into 2 prisms. Find the volume.
+  - M: Build prism A with blue cubes: 5 by 3, 2 layers.
+  - M: Build prism B with yellow cubes: 3 by 3, 2 layers. Put A and B together.
+  - S: Split the solid into 2 prisms, A and B.
+  - S: Find the volume of A: 5 × 3 × 2.
+  - S: Find the volume of B: 3 × 3 × 2.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.
+- **youdo-5** (line): ★★ Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume. A = cm³ B = cm³ Total = cm³
+  - M: Build prism A with blue cubes: 4 by 3, 2 layers.
+  - M: Build prism B with yellow cubes: 5 by 2, 2 layers. Put A and B together.
+  - S: Draw prism A and prism B side by side.
+  - S: Find the volume of A: 4 × 3 × 2.
+  - S: Find the volume of B: 5 × 2 × 2.
+  - S: Add the volume of A and the volume of B.
+  - S: So write the total volume in cm³.

@@ -4,16 +4,38 @@
  "grade": "K",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "plates",
   "shapes_2d",
   "tiles",
   "objects",
-  "counters",
   "ten_frames",
   "paper_to_fold"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 8 counters in 2 rows of 4.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 3",
+    "Check 5",
+    "Check 6",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "2 · ★"
+   ]
+  },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
@@ -26,8 +48,11 @@
    "used_in": "lesson",
    "example": "Build a tower of 4 cubes.",
    "sources": [
+    "We Do (slide 10)",
     "You Do (slide 16)",
     "3 · ★★",
+    "You Do (slide 20)",
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -41,7 +66,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Hold a cup lower than the book.",
+   "example": "Put a cup on the shelf below.",
    "sources": [
     "We Do (slide 11)",
     "You Do (slide 15)",
@@ -74,15 +99,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a circle tile and a square tile in a row.",
+   "example": "Put a circle tile and a square tile in a row like the slide.",
    "sources": [
     "Check 7",
     "We Do (slide 13)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 1",
     "You Do (slide 19)",
     "You Do (slide 21)",
     "You Do (slide 22)",
-    "You Do (slide 24)",
-    "You Do (slide 25)"
+    "... 2 more"
    ]
   },
   {
@@ -95,29 +122,9 @@
    "type": "real",
    "print_instead": "card counters",
    "used_in": "lesson",
-   "example": "Hold 2 balloons or toys at 2 heights.",
+   "example": "Cubes, a cup and a toy to move, a shelf or a box, shape tiles.",
    "sources": [
-    "Check 5",
-    "Check 6",
-    "We Do (slide 12)",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 6 red counters on a ten frame.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
-    "Warm-up 3"
    ]
   },
   {

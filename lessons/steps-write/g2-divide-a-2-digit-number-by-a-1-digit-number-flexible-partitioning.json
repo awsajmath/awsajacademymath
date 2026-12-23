@@ -1,0 +1,404 @@
+{
+ "warm-1": {
+  "goal": "We find: half of 18.",
+  "steps": [
+   "Draw a bar for 18 in 2 equal parts.",
+   "Share 18 into 2 equal parts. 9 in each part.",
+   "So half of 18 = 9."
+  ],
+  "why": "2 equal parts of 9 make 18.",
+  "say": [
+   "Share 18 into 2 parts.",
+   "9 in each part.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 = 9."
+ },
+ "pre-0": {
+  "goal": "We decide: which of 12, 18, 20, 30 are multiples of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12, 15, 18.",
+   "Keep going: 21, 24, 27, 30.",
+   "12, 18 and 30 are in the count. Yes.",
+   "20 is between 18 and 21. No.",
+   "So circle 12, 18 and 30."
+  ],
+  "why": "12 = 3 × 4, 18 = 3 × 6 and 30 = 3 × 10. 20 is not in the 3s count.",
+  "say": [
+   "Count in 3s.",
+   "Check each number.",
+   "Circle 12, 18 and 30."
+  ],
+  "answer": "12, 18 and 30 are multiples of 3."
+ },
+ "pre-2": {
+  "goal": "We find: 63 ÷ 3 = ?",
+  "steps": [
+   "6 tens into 3 rows: 2 tens each. 3 ones: 1 in each row.",
+   "So 63 ÷ 3 = 21."
+  ],
+  "why": "We share the tens, then the ones.",
+  "say": [
+   "Share the biggest place first.",
+   "Read one row.",
+   "63 ÷ 3 = 21."
+  ],
+  "answer": "63 ÷ 3 = 21."
+ },
+ "ido-0": {
+  "goal": "We find: 42 ÷ 3 = ?",
+  "steps": [
+   "30 is 3 tens. Share them into 3 groups.",
+   "12 ÷ 3: count in 3s to 12: 3, 6, 9, 12.",
+   "So 30 ÷ 3 = 10 and 12 ÷ 3 = 4. 42 ÷ 3 = 10 + 4 = 14."
+  ],
+  "why": "We split 42 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "42 ÷ 3 = 14."
+  ],
+  "answer": "42 ÷ 3 = 14."
+ },
+ "ido-1": {
+  "goal": "We find: 51 ÷ 3 = ?",
+  "steps": [
+   "30 is 3 tens. Share them into 3 groups.",
+   "21 ÷ 3: count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
+   "So 30 ÷ 3 = 10 and 21 ÷ 3 = 7. 51 ÷ 3 = 10 + 7 = 17."
+  ],
+  "why": "We split 51 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "51 ÷ 3 = 17."
+  ],
+  "answer": "51 ÷ 3 = 17."
+ },
+ "ido-2": {
+  "goal": "We find: 96 ÷ 4 = ?",
+  "steps": [
+   "80 is 8 tens. Count in 4s to 8: 4, 8.",
+   "16 ÷ 4: count in 4s to 16: 4, 8, 12, 16.",
+   "So 80 ÷ 4 = 20 and 16 ÷ 4 = 4. 96 ÷ 4 = 20 + 4 = 24."
+  ],
+  "why": "We split 96 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "96 ÷ 4 = 24."
+  ],
+  "answer": "96 ÷ 4 = 24."
+ },
+ "wedo-0": {
+  "goal": "We find: 48 ÷ 3 = ?",
+  "steps": [
+   "30 is 3 tens. Share them into 3 groups.",
+   "18 ÷ 3: count in 3s to 18: 3, 6, 9, 12, 15, 18.",
+   "So 30 ÷ 3 = 10 and 18 ÷ 3 = 6. 48 ÷ 3 = 10 + 6 = 16."
+  ],
+  "why": "We split 48 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "48 ÷ 3 = 16."
+  ],
+  "answer": "48 ÷ 3 = 16."
+ },
+ "wedo-1": {
+  "goal": "We find: 72 ÷ 4 = ?",
+  "steps": [
+   "72 has 7 tens. Count in 4s up to 7: 4. One part is 40.",
+   "The last part is 72 − 40 = 32.",
+   "40 is 4 tens. Share them into 4 groups.",
+   "32 ÷ 4: count in 4s to 32: 4, 8, 12 ... 32.",
+   "So 40 ÷ 4 = 10 and 32 ÷ 4 = 8. 72 ÷ 4 = 10 + 8 = 18."
+  ],
+  "why": "We split 72 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "72 ÷ 4 = 18."
+  ],
+  "answer": "72 ÷ 4 = 18."
+ },
+ "youdo-0": {
+  "goal": "We find: 45 ÷ 3 = ?",
+  "steps": [
+   "30 is 3 tens. Share them into 3 groups.",
+   "15 ÷ 3: count in 3s to 15: 3, 6, 9, 12, 15.",
+   "So 30 ÷ 3 = 10 and 15 ÷ 3 = 5. 45 ÷ 3 = 10 + 5 = 15."
+  ],
+  "why": "We split 45 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "45 ÷ 3 = 15."
+  ],
+  "answer": "45 ÷ 3 = 15."
+ },
+ "youdo-1": {
+  "goal": "We find: 56 ÷ 4 = ?",
+  "steps": [
+   "40 is 4 tens. Share them into 4 groups.",
+   "16 ÷ 4: count in 4s to 16: 4, 8, 12, 16.",
+   "So 40 ÷ 4 = 10 and 16 ÷ 4 = 4. 56 ÷ 4 = 10 + 4 = 14."
+  ],
+  "why": "We split 56 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "56 ÷ 4 = 14."
+  ],
+  "answer": "56 ÷ 4 = 14."
+ },
+ "youdo-6": {
+  "goal": "We find: how many beads each girl gets.",
+  "steps": [
+   "Huda and 3 friends is 4 people.",
+   "92 has 9 tens. Count in 4s up to 9: 4, 8. One part is 80.",
+   "The last part is 92 − 80 = 12.",
+   "80 is 8 tens. Count in 4s to 8: 4, 8.",
+   "12 ÷ 4: count in 4s to 12: 4, 8, 12.",
+   "So 80 ÷ 4 = 20 and 12 ÷ 4 = 3. 92 ÷ 4 = 20 + 3 = 23. Each girl gets 23 beads."
+  ],
+  "why": "We split 92 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "Each girl gets 23 beads."
+  ],
+  "answer": "92 ÷ 4 = 23. Each girl gets 23 beads."
+ },
+ "exit-0": {
+  "goal": "We find: 81 ÷ 3 = ?",
+  "steps": [
+   "81 has 8 tens. Count in 3s up to 8: 3, 6. One part is 60.",
+   "The last part is 81 − 60 = 21.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "21 ÷ 3: count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
+   "So 60 ÷ 3 = 20 and 21 ÷ 3 = 7. 81 ÷ 3 = 20 + 7 = 27."
+  ],
+  "why": "We split 81 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "81 ÷ 3 = 27."
+  ],
+  "answer": "81 ÷ 3 = 27.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "?", "b", 30]]}, [{"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "21", "b", 30]]}, {"k": "eq", "rows": ["81 − 60 = 21"]}], [{"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "21", "b", 30], ["t", 83, 196, "?", "b", 30]]}, {"k": "gk", "p": [["trk", ["3 tens", "6 tens"], {"per": 8}]]}], [{"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "21", "b", 30], ["t", 83, 196, "20", "b", 30], ["t", 203, 196, "?", "b", 30]]}, {"k": "gk", "p": [["trk", ["3", "6", "9", "12", "15", "18", "21"], {"per": 8}]]}], {"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "21", "b", 30], ["t", 83, 196, "20", "b", 30], ["t", 203, 196, "7", "b", 30], ["t", 33, 261, "20", "b", 30], ["t", 125, 261, "7", "b", 30], ["t", 235, 261, "27", "b", 30]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: 38 ÷ 2 = ?",
+  "steps": [
+   "38 has 3 tens. Count in 2s up to 3: 2. One part is 20.",
+   "The last part is 38 − 20 = 18.",
+   "20 is 2 tens. Share them into 2 groups.",
+   "18 ÷ 2: count in 2s to 18: 2, 4, 6 ... 18.",
+   "So 20 ÷ 2 = 10 and 18 ÷ 2 = 9. 38 ÷ 2 = 10 + 9 = 19."
+  ],
+  "why": "We split 38 into parts that 2 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 2.",
+   "Add the answers.",
+   "38 ÷ 2 = 19."
+  ],
+  "answer": "38 ÷ 2 = 19."
+ },
+ "youdo-4": {
+  "goal": "We find: 57 ÷ 3 = ?",
+  "steps": [
+   "57 has 5 tens. Count in 3s up to 5: 3. One part is 30.",
+   "The last part is 57 − 30 = 27.",
+   "30 is 3 tens. Share them into 3 groups.",
+   "27 ÷ 3: count in 3s to 27: 3, 6, 9 ... 27.",
+   "So 30 ÷ 3 = 10 and 27 ÷ 3 = 9. 57 ÷ 3 = 10 + 9 = 19."
+  ],
+  "why": "We split 57 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "57 ÷ 3 = 19."
+  ],
+  "answer": "57 ÷ 3 = 19."
+ },
+ "youdo-5": {
+  "goal": "We find: how many crayons are in each box.",
+  "steps": [
+   "75 has 7 tens. Count in 5s up to 7: 5. One part is 50.",
+   "The last part is 75 − 50 = 25.",
+   "50 is 5 tens. Share them into 5 groups.",
+   "25 ÷ 5: count in 5s to 25: 5, 10, 15, 20, 25.",
+   "So 50 ÷ 5 = 10 and 25 ÷ 5 = 5. 75 ÷ 5 = 10 + 5 = 15. There are 15 crayons in each box."
+  ],
+  "why": "We split 75 into parts that 5 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 5.",
+   "Add the answers.",
+   "There are 15 crayons in each box."
+  ],
+  "answer": "75 ÷ 5 = 15. There are 15 crayons in each box."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "pre-1": {
+  "goal": "We find: 12 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 12: 3, 6, 9, 12.",
+   "Count the jumps: 4.",
+   "So 12 ÷ 3 = 4."
+  ],
+  "why": "4 × 3 = 12.",
+  "say": [
+   "How many 3s in 12?",
+   "3, 6, 9, 12.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "12 ÷ 3 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
+ },
+ "warm-3": {
+  "goal": "We find: 86 − ? = 60",
+  "steps": [
+   "We take away the gap between 60 and 86.",
+   "Start at 60. Count up to 86.",
+   "60 and 26 more make 86.",
+   "So 86 − 26 = 60."
+  ],
+  "why": "26 is the gap from 60 up to 86.",
+  "say": [
+   "The missing number is 26.",
+   "86 − 26 = 60."
+  ],
+  "answer": "86 − 26 = 60."
+ },
+ "exit-1": {
+  "goal": "We find: why 60 and 27 are good parts for 87 ÷ 3.",
+  "steps": [
+   "60 is 6 tens. 6 tens ÷ 3 = 2 tens: 20.",
+   "27 ÷ 3 = 9.",
+   "Both parts share into 3 with none left. They are multiples of 3.",
+   "b) is not true: 27 is odd. c) is not a reason.",
+   "So circle a). Then 87 ÷ 3 = 20 + 9 = 29."
+  ],
+  "why": "Multiples of 3 share into 3 equal groups with none left.",
+  "say": [
+   "60 is a multiple of 3.",
+   "27 is a multiple of 3.",
+   "Both parts divide by 3."
+  ],
+  "answer": "a) 60 and 27 are multiples of 3."
+ },
+ "wedo-2": {
+  "goal": "We find: the parts that help with 54 ÷ 3.",
+  "steps": [
+   "Both parts must be multiples of 3.",
+   "a) 50 and 4: we do not say them in 3s. No.",
+   "b) 30 and 24: we say both. Yes.",
+   "c) 40 and 14: we do not say them in 3s. No.",
+   "So circle b). 54 ÷ 3 = 10 + 8 = 18."
+  ],
+  "why": "30 ÷ 3 = 10 and 24 ÷ 3 = 8, with none left.",
+  "say": [
+   "Count in 3s.",
+   "30 and 24 are multiples of 3.",
+   "10 + 8 = 18."
+  ],
+  "answer": "b) 30 and 24. Both are multiples of 3."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 78 ÷ 3 = 25 true?",
+  "steps": [
+   "70 and 8 are not multiples of 3.",
+   "Use 60 and 18. Both are multiples of 3.",
+   "60 ÷ 3 = 20 and 18 ÷ 3 = 6.",
+   "Add the 2 answers: 20 + 6.",
+   "So circle False. 78 ÷ 3 = 26."
+  ],
+  "why": "3 × 26 = 78, but 3 × 25 = 75.",
+  "say": [
+   "Split 78: 60 and 18.",
+   "20 + 6 = 26.",
+   "78 ÷ 3 is 26."
+  ],
+  "answer": "False. 78 ÷ 3 = 26, not 25.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "{r:60} ÷ 3 = 20", 34], ["eq", "{b:18} ÷ 3 = 6", 34]]}, {"k": "gk", "p": [["eq", "20 + 6 = [?]", 34]]}, {"k": "gk", "p": [["eq", "78 ÷ 3 = [26]", 34], ["opt", ["True", ["False", "now"]]]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: all the good parts of 64 for ÷ 4.",
+  "steps": [
+   "Both parts must be multiples of 4.",
+   "a) 54 and 10: we do not say them in 4s. No.",
+   "b) 40 and 24: we say both. Yes.",
+   "c) 32 and 32: we say 32. Yes.",
+   "d) 50 and 14: we do not say them in 4s. No.",
+   "So circle b) and c). 64 ÷ 4 = 16."
+  ],
+  "why": "40 ÷ 4 + 24 ÷ 4 = 10 + 6 = 16, and 32 ÷ 4 + 32 ÷ 4 = 8 + 8 = 16.",
+  "say": [
+   "Count in 4s.",
+   "40 and 24: yes.",
+   "32 and 32: yes."
+  ],
+  "answer": "b) 40 and 24, and c) 32 and 32."
+ },
+ "youdo-7": {
+  "goal": "We find: a better way to split 75 for ÷ 3.",
+  "steps": [
+   "70 and 5 are not multiples of 3.",
+   "Split 75 into 60 and 15. Both are multiples of 3.",
+   "60 ÷ 3 = 20 and 15 ÷ 3 = 5.",
+   "20 + 5 = 25.",
+   "So 75 = 60 + 15 and 75 ÷ 3 = 25."
+  ],
+  "why": "60 and 15 share into 3 with none left. 3 × 25 = 75.",
+  "say": [
+   "Split 75: 60 and 15.",
+   "20 + 5 = 25.",
+   "75 ÷ 3 is 25."
+  ],
+  "answer": "75 = 60 + 15, and 75 ÷ 3 = 25."
+ }
+}

@@ -150,7 +150,7 @@ L = dict(
              work=tf_rows("4 ones and 5 tenths = 4.5", "10 tenths = 0.10", "3.6 = 6 ones and 3 tenths"), a="True. False (10 tenths = 1). False (3.6 = 3 ones and 6 tenths)."),
         dict(stars=2, wide=True, prompt="There are 13 tenths. Exchange 10 tenths for 1 one. Complete.", svg=chart(0, 13, r=15, per=5),
              work=fr(f"There are {BOX} one and {BOX} tenths.") + fr(f"The number is {BOX}."), a="1 one and 3 tenths. The number is 1.3."),
-        dict(stars=3, wide=True, prompt="Jo says, “5.3 and 3.5 are the same. They have the same digits.” Is Jo right? Explain.",
+        dict(stars=3, wide=True, prompt="Joud says, “5.3 and 3.5 are the same. They have the same digits.” Is Joud right? Explain.",
              svg=WR(row(chart(5, 3, cw=150, r=16), chart(3, 5, cw=150, r=16), gap=50)), work=yes_no() + lines(1),
              a="No. 5.3 is 5 ones and 3 tenths. 3.5 is 3 ones and 5 tenths."),
         dict(stars=3, prompt="Which show 2.4? Circle all that apply.",
@@ -159,8 +159,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Complete the sentences.", svg=chart(3, 5, cw=150, r=16), work=SENT, a="3 ones and 5 tenths. The number is 3.5."),
-        dict(wide=True, prompt="Whitney says, “The number after 0.9 is 0.10.” Is Whitney right? Explain.",
-             svg=says("Whitney", "After 0.9 comes 0.10."), work=yes_no() + fr(f"The number after 0.9 is {BOX}."),
+        dict(wide=True, prompt="Wafa says, “The number after 0.9 is 0.10.” Is Wafa right? Explain.",
+             svg=says("Wafa", "After 0.9 comes 0.10."), work=yes_no() + fr(f"The number after 0.9 is {BOX}."),
              a="No. 10 tenths = 1 one. The number after 0.9 is 1."),
     ],
 )
@@ -182,8 +182,8 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A points to each column and says how many. B says the whole stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>“10 tenths is 0.10”:</b> “10 tenths fill the tenths. Exchange them for 1 one.” Slide 10 blue counters off, put 1 red counter down.</li><li><b>2.1 and 1.2 the same:</b> “Same counters, but which column?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Charts and counters on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: read and write ones and tenths on the chart. Leave ★★★ (Jo and circle all) until one chart is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 ones and 5 tenths = 3.5: reads counters as a decimal.</li><li>Whitney's 0.10: exchanges 10 tenths for 1 one.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: read and write ones and tenths on the chart. Leave ★★★ (Joud and circle all) until one chart is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 ones and 5 tenths = 3.5: reads counters as a decimal.</li><li>Wafa's 0.10: exchanges 10 tenths for 1 one.</li></ul>
 <h4>Show call</h4><p>Show a chart with 4 red “1” and 1 blue “0.1” counters. “How many ones? How many tenths? What is the number?” (4.1)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones and ___ tenths. The number is ___.” “10 tenths can be exchanged for 1 one.”</p><h4>Support</h4><p>Ones | Tenths chart, red 1 counters and blue 0.1 counters, a 10-part bar.</p>""",
@@ -260,9 +260,9 @@ for p, g in zip(L["youdo"], [
         tell="“A column can hold only 9. Exchange 10 tenths.”", ell="Frame: “10 tenths can be exchanged for 1 one.”",
         tier2="Real counters: slide 10 blue off, put 1 red down.", watch="Writing 0.13 or 13. Response: “Exchange 10 tenths first. How many ones now?”"),
     _gd(point="★★★ Same digits, different places: 5.3 is 5 ones and 3 tenths, 3.5 is 3 ones and 5 tenths.",
-        steps="1. Read chart 1 with the stem. 2. Read chart 2. 3. Compare the ones. 4. Write: Jo is not right because ___.",
-        tell="“Look at the columns, not only the digits.”", ell="Frame: “Jo is not right because ___ ones is not ___ ones.”", tier2="Build both on 2 mats.",
-        watch="Agreeing with Jo. Response: “Which has more ones?”", reveals="Knows the place gives the value."),
+        steps="1. Read chart 1 with the stem. 2. Read chart 2. 3. Compare the ones. 4. Write: Joud is not right because ___.",
+        tell="“Look at the columns, not only the digits.”", ell="Frame: “Joud is not right because ___ ones is not ___ ones.”", tier2="Build both on 2 mats.",
+        watch="Agreeing with Joud. Response: “Which has more ones?”", reveals="Knows the place gives the value."),
     _gd(point="★★★ 2.4 has many names: 2 ones and 4 tenths, 24 tenths, 4 tenths and 2 ones.", steps="1. Read one card. 2. Build it on the chart. 3. Is it 2.4? Circle it. 4. Check every card.",
         tell="“More than 1 can be right. Check all 4.”", ell="Read each card aloud.", tier2="24 tenths: count 24 blue counters, exchange 20 for 2 ones.",
         watch="Missing 24 tenths. Response: “Exchange 20 tenths: how many ones?”", reveals="Uses exchange to see equal values."),
@@ -281,8 +281,8 @@ add_intros(L,
           "In this problem we write 7 tenths as a number."],
     youdo=["In this problem we read ones and tenths.", "In this problem we read digits on the chart.", "In this problem we draw counters for 3.2.",
            "In this problem we choose the number.", "In this problem we check if each equation is true.", "In this problem we exchange 10 tenths.",
-           "In this problem we check Jo's idea and explain.", "In this problem we find every way to show 2.4."],
-    exit=["In this problem we read ones and tenths.", "In this problem we check Whitney's idea."])
+           "In this problem we check Joud's idea and explain.", "In this problem we find every way to show 2.4."],
+    exit=["In this problem we read ones and tenths.", "In this problem we check Wafa's idea."])
 add_tools(L, "prereq", [[DG(7), OT("0.7")], [TO("10")], [TO("42")]])
 add_tools(L, "ido", [[TO("42"), OT("4.2")], [OT("2.6"), CTR(8)], [OT("3.4")]])
 add_tools(L, "wedo", [[OT("3.7")], [NL(0, 2, [0.6, 0.7, 0.8, 0.9]), OT("0.9")], [OT("1.2"), OT("2.1")], [OT("0.7"), DG(7)]])
@@ -304,7 +304,7 @@ L["wedo"][3] = dict(prompt="The chart shows digits. Complete.", svg=chart(3, 4, 
                               watch="Writing 34. Response: “The 4 is in the tenths. Write the decimal point.”"))
 L["guide"]["I Do"] = L["guide"]["I Do"].replace("<li>Digits in the chart: 3 ones and 4 tenths is 3.4.</li>", "")
 L["exit"][0].update(wide=False, prompt="Write the number.", svg=chart(3, 5, cw=210, r=17), work=fr(f"The number is {BOX}."), a="3.5")
-L["exit"][1].update(wide=False, prompt="Whitney says, “After 0.9 comes 0.10.” Is Whitney right? Write the next number.", work=yes_no() + fr(f"0.9, {BOX}"))
+L["exit"][1].update(wide=False, prompt="Wafa says, “After 0.9 comes 0.10.” Is Wafa right? Write the next number.", work=yes_no() + fr(f"0.9, {BOX}"))
 L["exit"][1].pop("svg", None)
 
 # ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)

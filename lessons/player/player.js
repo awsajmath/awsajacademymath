@@ -241,6 +241,35 @@
     }
     return JSON.parse(new TextDecoder('utf-8').decode(bytes));
   }
+  // a lesson page's data on the live site (publish.py --stage + compress_lessons.py; the repo's pages stay plain):
+  // window.LESSON = __awz("<base64>") gives the first object, Object.assign(window.LESSON, __awz(1)) the second.
+  // Packed: the JSON's byte length (4 bytes), then raw deflate of a list of pieces: text, or [start, length] of earlier text.
+  var rest = null;
+  function unpack(b64) {
+    var s = atob(b64), b = new Uint8Array(s.length), i;
+    for (i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
+    var n = (b[0] | (b[1] << 8) | (b[2] << 16) | (b[3] << 24)) >>> 0, t = '';
+    JSON.parse(new TextDecoder('utf-8').decode(tinf_uncompress(b.subarray(4), new Uint8Array(n)))).forEach(function (p) {
+      t += typeof p === 'string' ? p : t.substr(p[0], p[1]); });
+    return JSON.parse(t);
+  }
+  window.__awz = function (z) {
+    if (z === 1) { var r = rest; rest = null; return r; }
+    var two = unpack(z); rest = two[1]; return two[0];
+  };
+  // the lesson data in another lesson page's text (packed or plain), or null: use this, not a pattern of your own
+  window.awsajLessonOf = function (html) {
+    html = String(html || '');
+    try {
+      var z = /<script>window\.LESSON = __awz\("([^"]*)"\);<\/script>/.exec(html);
+      if (z) { var two = unpack(z[1]); return Object.assign(two[0], two[1]); }
+    } catch (e) { return null; }
+    var o = null;
+    var a = /<script>window\.LESSON = (\{.*\});<\/script>/.exec(html), b = /<script>Object\.assign\(window\.LESSON, (\{.*\})\);<\/script>/.exec(html);
+    try { if (a) o = JSON.parse(a[1]); } catch (e) { }
+    try { if (b) o = Object.assign(o || {}, JSON.parse(b[1])); } catch (e) { }
+    return o;
+  };
   function load(url) {
     if (data[url]) return Promise.resolve(data[url]);
     if (!pending[url]) pending[url] = real.call(window, url).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
@@ -321,6 +350,8 @@
   const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
   const HERE = (document.currentScript && document.currentScript.src) || '';
   const PLAYER_DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
+  // the Google Site frame fix (framefix.js, Tim 17 Dec): loaded first thing, so no scroll in the lesson moves the Google Site page
+  if (PLAYER_DIR && !window.AwsajFrameFix) { const ff = document.createElement('script'); ff.src = PLAYER_DIR + 'framefix.js'; (document.head || document.documentElement).appendChild(ff); }
   const NOTES = L.notes || [];
   const LESSON_TOOLS = L.tools || ['hundred'];
   const $ = id => document.getElementById(id);
@@ -340,6 +371,7 @@
   if (APLUS && PLAYER_DIR) {
     document.documentElement.classList.add('aplus', 'aplus-boot');
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'aplus.css'; document.head.appendChild(l);
+    if (!window.AwsajLooks) { const lk = document.createElement('script'); lk.src = PLAYER_DIR + 'looks.js'; document.head.appendChild(lk); }   // Light / Dark / Soft lavender (looks.js, wave 3)
   }
 
   /* ---------- icons: Lucide (vendor/lucide.js, loaded by tools.js; ISC), the one set for every button (lessons/_kit/handoff/ICONS.md) ---------- */
@@ -398,6 +430,28 @@
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
+  // two or more sums side by side in one line ("45 + 16 = [ ]    45 − 16 = [ ]"): each sum is kept whole, so a full line
+  // breaks between the sums, never inside one (final audit, 23 Dec: "45 − 16" ended a line and "= [ ]" began the next)
+  (function keepSums() {
+    const GAP = /[ \u2002\u2003]*(?:\u00a0[ \u00a0\u2002\u2003]+| [ \u00a0\u2002\u2003]+)/;
+    slides.forEach(s => s.querySelectorAll('.frame').forEach(f => {
+      if (!GAP.test(f.textContent)) return;
+      const runs = [[]];
+      [...f.childNodes].forEach(n => {
+        if (n.nodeType === 1 && (n.tagName === 'BR' || n.tagName === 'DIV' || n.tagName === 'P')) { runs.push([]); return; }
+        while (n.nodeType === 3) {
+          const m = n.data.includes('\n') ? null : GAP.exec(n.data); if (!m) break;
+          const gap = m.index ? n.splitText(m.index) : n, rest = gap.data.length > m[0].length ? gap.splitText(m[0].length) : null;
+          if (gap !== n) runs[runs.length - 1].push(n);
+          runs.push([]); if (!rest) return; n = rest;
+        }
+        runs[runs.length - 1].push(n);
+      });
+      const sum = r => { const x = r.map(n => n.textContent).join(''); return /[=<>]/.test(x) && x.length < 60 && !r.some(n => n.nodeType === 1 && n.querySelector('svg, img')); };
+      if (runs.filter(r => r.length).length < 2) return;
+      runs.filter(r => r.length > 1 && sum(r)).forEach(r => { const w = document.createElement('span'); w.className = 'eqkeep'; r[0].before(w); w.append(...r); });
+    }));
+  })();
   // You Do rows with a drawing: the rendered .q is a flex column (words over the drawing), so each text run and fraction
   // of the words was its own stacked line ("Find / 1/2 / + / 1/4"). Keep the words before the drawing in one line box.
   function yqWrap(root) {
@@ -554,7 +608,7 @@
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = countText();
     const a = slides[cur].querySelector('.answer');
-    if (a) a.hidden = true;
+    if (a) { a.hidden = true; const n = a.textContent.length; a.classList.toggle('long', n > 44 && n <= 130); a.classList.toggle('xlong', n > 130); }
     try { if (window.AwsajMagic && window.AwsajMagic.ans) window.AwsajMagic.ans.reset(); } catch (e) { }
     syncAns();
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
@@ -612,7 +666,7 @@
       if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || p.closest(FILL_SKIP) || p.closest('svg')) continue;
       const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
     }
-    root.querySelectorAll('img, svg, canvas, .sbox, .jbox, td, th').forEach(e => {
+    root.querySelectorAll('img, svg, canvas, aw-more, .sbox, .jbox, td, th').forEach(e => {
       if (e.closest(FILL_SKIP) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg'))) return; add(e.getBoundingClientRect()); });
     return x1 < x0 ? null : { x: (x0 - t.left) / k, y: (y0 - t.top) / k, w: (x1 - x0) / k, h: (y1 - y0) / k };
   }
@@ -821,17 +875,25 @@
     const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
     set();
     inn.querySelectorAll('.ylist .yw').forEach(e => { const r = slideRect(e); if (r.w > A.w) { e.style.whiteSpace = 'normal'; e.dataset.fillws = '1'; } });
+    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
+    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
+    const cap = () => rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
+      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
+        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
+    let capped = false; inn.classList.remove('filltight');
     for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
       const all = inkBox(inn);
       const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(over);
-      if (!tall) break; k *= 0.93; set();
+      if (!tall) break;
+      // before the words get too small to read from the back of the room: wider answers, and a fair share of the height for
+      // the rows with a drawing (their own height counts as 0), then again from full size (final audit, 23 Dec: one
+      // drawing shrank the whole answers list to a third of its size)
+      if (!capped && k < 0.66) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
+      if (capped === true && k < 0.5) { capped = 2; k = 0.75; set(); cap(); continue; }   // still too tall: the drawings give way
+      k *= 0.93; set();
     }
-    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
-    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
-    rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
-      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
-        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
+    cap();
   }
 
   // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
@@ -988,7 +1050,8 @@
       set(lo); const sz = fits() ? size() : 0;
       if (sz && (!best || sz > best.sz + 0.02)) best = { sz, z, cw, lo };
     }
-    if (best && best.sz > s0 + 0.01) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
+    // key words smaller than the floor only for a much bigger picture, not for a few pixels (final audit, 23 Dec: Order decimals)
+    if (best && best.sz > s0 + (best.z < 0.75 ? 0.15 : 0.01)) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
     inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = '';
     // the rule's layout was bigger: put it back
     inn.classList.remove('fillearn'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep;
@@ -1314,6 +1377,9 @@
     }
     c.save(); c.globalAlpha = Math.min(INK_A, s.a == null ? 1 : s.a); c.imageSmoothingEnabled = true; c.drawImage(cv, 0, 0, lw, lh); c.restore();
   }
+  // the Both view (coach.js) shows the student sheet beside the slide: a point on its side belongs to the sheet
+  const bothOn = () => document.documentElement.classList.contains('ly-both');
+  function overSheet(x, y) { const e = bothOn() && document.elementFromPoint(x, y); return !!(e && e.closest('#sheet .spage')); }
   // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
   // fill it (or clear or recolour the fill already there). Returns true when the tap was inside one.
   function inkFillAt(clientX, clientY, col, a) {
@@ -1321,7 +1387,7 @@
     let cv, get, set, draw, save;
     // another view's own ink that gives its canvas (board.js: the Board): fills there, inside its closed shapes
     if (inkOv) { const o = inkOv; cv = o.cv; get = () => o.get() || []; set = l => o.set(l); draw = () => o.redraw(); save = () => o.save(); }
-    else if (mode === 'sheet') {
+    else if (mode === 'sheet' || overSheet(clientX, clientY)) {
       const i = sheetPages.findIndex(pg => { if (!pg || !pg.cv) return false; const r = pg.cv.getBoundingClientRect(); return r.width && clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom; });
       if (i < 0) return false;
       cv = sheetPages[i].cv; get = () => sheetInk[i] || []; set = l => { sheetInk[i] = l; }; draw = () => redrawSheetPage(i); save = () => store('sheet', sheetInk);
@@ -1585,6 +1651,10 @@
     const k = cur, slide = !inkOv && !rgInk() && mode !== 'sheet' && pop < 0, wasP = slide ? (pieces[k] || []).slice() : [];
     const put = (l, pc) => { sf.set(l); if (slide) { pieces[k] = pc; renderPieces(); store('pieces', pieces); } sf.redraw(); sf.save(); };
     put([], []);
+    if (slide && bothOn()) {                 // Both: the sheet page beside the slide is cleared too
+      const i = visiblePage(), wasS = (sheetInk[i] || []).slice(), putS = l => { sheetInk[i] = l; redrawSheetPage(i); store('sheet', sheetInk); };
+      if (wasS.length) { putS([]); hpush(() => putS(wasS.slice()), () => putS([])); }
+    }
     if (was.length || wasP.length) hpush(() => put(was.slice(), wasP.slice()), () => put([], []));
   };
   $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : stepSlide(-1);
@@ -1645,6 +1715,8 @@
   // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
   const ownTab = () => { const w = window.open(location.href, '_blank', 'noopener'); if (!w) toast('Open the lesson in its own tab, then press F.'); };
   window.AwsajFullscreen = () => {
+    // inside PD mode (pd-mode.html) the PD mode page goes full screen, so its bar stays (fullscreen-link.js pdHost)
+    try { const t = window.top; if (t !== window && t.AwsajPD && typeof t.AwsajPD.fullscreen === 'function') return t.AwsajPD.fullscreen(); } catch (e) { }
     if (document.fullscreenElement) return document.exitFullscreen();
     const el = document.documentElement;
     if (!document.fullscreenEnabled || !el.requestFullscreen) return ownTab();
@@ -2180,10 +2252,10 @@
     }, 60, 40, c);
   }
   const TOOLS = {
-    hundred: ['🔢 100 square', cfg => {
+    hundred: ['🔢 1 to 100 chart', cfg => {
       if (window.AwsajTK && window.AwsajTK.wants('hundred')) return window.AwsajTK.open('hundred', cfg);   // the kit 100 square (tk/hundred.js)
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
-      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '100 square';
+      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '1 to 100 chart';
       openPanel('p-hundred', name + ': pick a color, then click or drag over squares', b => {
         const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
         let pick = COLS[0], down = false, mode = null;
@@ -2604,10 +2676,10 @@
   }
   /* Teacher wording layout (README "Teacher wording layout"): every note shows the student-facing line first
      ("In this lesson we will ...", "In this problem we ..."), then shaded blocks with colored headings, one per kind,
-     in the same order in every lesson: Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
+     in the same order in every lesson: The Essential Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
   const GKIND = [
     ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
-    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'The Essential Point'],
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
@@ -2699,23 +2771,55 @@
     estimateline: c => { const f = +c.from, t = +c.to; if (!(t > f)) return null;
       const m = c.n === '?' || c.n == null ? (c.at != null ? { at: c.at, show: '?' } : null) : { at: c.n, label: String(c.n) };
       return Object.assign({ k: 'numberline', from: f, to: t, step: (t - f) / (c.ticks === 'none' ? 2 : 10), labels: 'ends' }, m ? { marks: [m] } : {}); },
-    thermometer: c => Object.assign({ k: 'numberline', from: c.min, to: c.max, step: c.step, marks: [{ at: c.value, show: '?' }] }, c.value2 != null ? { jumps: [[c.value, c.value + c.value2]] } : {}),
+    // thermometer: the Thermometer tool now (tk/thermometer.js, tools audit 18 Dec), no longer the number line
     ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
       if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
-    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || !(Math.min(...S) > 0)) return null;
-      const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
-    venn: c => { const R = c.rules || []; if (R.length !== 1 || !Array.isArray(c.items)) return null; return { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] }; },
-    timeline: c => c.start && c.end ? { k: 'clock', time: c.start, to: c.end } : null,
-    fractionofset: c => +c.total > 0 && +c.total <= 100 && +c.den >= 2 ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : null,
+    // a rectangle with sides up to 10: the geoboard; any other perimeter set-up, or walk: true: Walk the edge (tk/walkedge.js, Tim 18 Dec)
+    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length < 3 || !S.every(x => x > 0)) return null;
+      if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null || c.walk) return Object.assign({}, c, { k: 'walkedge' });
+      const a = S[0], b = S[1], u = typeof c.units === 'string' ? c.units : typeof c.unit === 'string' ? c.unit : null;
+      return Object.assign({ k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }, u ? { unit: u } : {}); },
+    // one rule: the Sorter (rule / not rule); 2 or 3 rules or a 2 × 2 grid: Sort circles (tk/sortcircles.js, Tim 17 Dec)
+    venn: c => { const R = c.rules || []; if (!Array.isArray(c.items) || !R.length) return null;
+      return R.length === 1 ? { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] } : R.length <= 3 ? { k: 'sortcircles', rules: R, items: c.items, type: c.type } : null; },
+    // timeline: the Time line tool now (tk/timeline.js, tools audit 18 Dec), no longer the Clock
+    // a total up to 100: the counters share mat; bigger totals and "find the whole": Fraction of an amount (tk/fracamount.js, Tim 18 Dec)
+    fractionofset: c => !(+c.den >= 2) ? null : +c.total > 0 && +c.total <= 100 && c.unknown !== 'whole' ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : Object.assign({}, c, { k: 'fracamount' }),
     nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
-    numrods: c => Array.isArray(c.rods) && !c.trains ? { k: 'cube', towers: c.rods } : null,
-    symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,
+    // rods alone: cube towers; rods with a train to match: Number rods (tk/rodtrain.js, Tim 18 Dec)
+    numrods: c => !Array.isArray(c.rods) ? null : Array.isArray(c.trains) && c.trains.length ? Object.assign({}, c, { k: 'rodtrain' }) : { k: 'cube', towers: c.rods },
+    // symmetry: the Symmetry tool now (tk/symmetry.js, tools audit 18 Dec), no longer 2D shapes with its overlay
   };
   const toolSwap = c => { if (!c || TOOLS[c.k] || !SWAP[c.k]) return c; let o = null; try { o = SWAP[c.k](c); } catch (e) { o = null; }
     if (!o || !TOOLS[o.k]) return c; if (c.label) o.label = c.label; o.swapped = c.k; return o; };
-  const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
+  /* The problem's picture is a circle cut into parts (a pie): the fraction tools open as circles too (Tim's feedback #7,
+     18 Dec: "the fraction bar tool for this problem does not have circles"). The picture is found from the problem's own
+     box on the slide or sheet: the nearest box around its [data-q] marker that holds a picture and no other problem.
+     A pie = an svg path with an arc (" A ") and a circle. Only for the Guide of the problem on screen (not Whole guide). */
+  function picIsPie(key) {
+    if (!key) return false;
+    return [...document.querySelectorAll(`[data-q="${CSS.escape(key)}"]`)].some(m => {
+      for (let n = m.parentElement; n && n !== document.body; n = n.parentElement) {
+        if ([...n.querySelectorAll('[data-q]')].some(o => o.dataset.q !== key)) return false;   // another problem shares this box
+        const sv = n.querySelector('svg path[d*=" A "]'); if (sv) return !!sv.closest('svg').querySelector('circle');
+        if (n.tagName === 'SECTION') return false;
+      }
+      return false; });
+  }
+  const pieSwap = c => {
+    if (c.k === 'fractionbar' && !c.models && !(c.bars > 1) && TOOLS.fractioncircles) return Object.assign({ k: 'fractioncircles', den: c.den, shaded: c.shaded != null ? c.shaded : 0 }, c.label ? { label: c.label } : {}, { swapped: 'fractionbar' });
+    if (c.k === 'partition' && (!c.shape || c.shape === 'rectangle')) return Object.assign({}, c, { shape: 'circle' });
+    return c; };
+  const bestParse = el => { let list = [], meta = {}, rd = null; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
     list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
+    if (!guideWhole && el.closest('#guideBody, #guide') && list.some(c => c.k === 'fractionbar' || c.k === 'partition')) {
+      const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(pieSwap); }
+    // a rounding or an estimating problem: the Rounding tool first (Tim 22 Dec), when it can work through this very problem
+    // (tk/rounding.js reads the numbers on screen and its answer is the lesson's). It reads the screen, so nothing is saved
+    // in the lessons; a number line stays in the row, the last of more than three tools goes
+    if (!guideWhole && !el.closest('.gsupport') && !el.classList.contains('gstool') && TOOLS.rounding && !list.some(c => c.k === 'rounding') && window.AwsajRounding && (rd = window.AwsajRounding.setup(el))) {
+      list = [rd].concat(list); if (list.length > 3) { let i = list.length - 1; if (list[i].k === 'numberline' && list.filter(c => c.k === 'numberline').length === 1) i--; list.splice(i, 1); } list = list.slice(0, 3); meta = Object.assign({ rounding: { name: 'Rounding' } }, meta); }
     // a swapped chip that repeats a tool already in the row adds nothing
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
     return { list, meta, src: el.dataset.src || 'best' }; };
@@ -3015,17 +3119,39 @@
     if (pl) { const t = pieceTool(pl); return { tool: t, title: toolName(t.k) }; }
     return null;
   }
+  /* Two groups on every form (Tim, 22 Dec, mockup feedback-check/contextual, option B): "Something wrong?" with the
+     problems most likely for THIS surface, then "What works, or an idea" (the same four everywhere). */
   const FB_TAGS = {
-    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem', 'Love it'],
+    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem'],
     // tool: keep the same as TOOL_FB_TAGS in tk/tk.js (the kit tools' own form when there is no player)
     tool: ["Doesn't do what I wanted", 'Looks wrong (picture or drawing)', "A button doesn't work", 'Too clunky / too many steps',
-      'Too small or too big', 'Wrong numbers', 'Need a feature', 'Love it'],
-    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it', 'Love it'],
-    general: ['Bug', 'Idea', 'Hard to find', 'Slow', 'Love it', 'Other'] };
+      'Too small or too big', 'Wrong numbers', 'Need a feature'],
+    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it'],
+    general: ['Bug', 'Hard to find', 'Slow', 'Other'] };
+  const FB_GOOD = ['Love it', 'Students got it', 'Idea to improve', 'Add more like this'];
+  // a panel's own "Something wrong?" chips, by the start of its part name (panelfb.js, guide3.js, numfluency.js, stepsfb)
+  const FB_PART_TAGS = [
+    [/^Steps\b/, ['Picture is missing', 'Picture is wrong', 'A step is wrong', 'Words are confusing', 'Too many steps', 'Class echo is wrong or stuck', 'Answer is wrong']],
+    [/^End of lesson/, ['Exit ticket is wrong', 'Homework link is wrong', 'Next lesson is wrong', 'Missing a step']],
+    [/^Guide/, ['Say / Ask line is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
+    [/^Support/, ['Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Resources/, ['Link is broken', 'Wrong file for this lesson', 'A resource is missing', 'Hard to find what I need']],
+    [/^(Print|Contents)/, ['Wrong size', 'Pages cut off', 'Wrong pages', 'Missing a print option', 'Slow']],
+    [/^Board/, ['Pen lags', "Can't rub out", 'Pages lost', 'Too small or too big']],
+    [/timer/i, ['Time is wrong', 'Sound problem', 'Hard to set up', 'Groups are wrong']],
+    [/^Settings/, ["Setting doesn't stay", "Can't find a setting", 'Confusing words', 'Need a setting']],
+    [/^Short lesson/, ['Too short or too long', 'Wrong problems picked', 'Homework problem', 'Print problem']],
+    [/^No writing/, ["Doesn't help my students", 'Hard to use', 'Buttons too small', 'Missing an option']],
+    [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
+  function fbBad(s) {
+    if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
+    return FB_TAGS[s] || FB_TAGS.general;
+  }
+  const fbAll = s => fbBad(s).concat(FB_GOOD);
   // the words over the tags and in the empty note, per scope
   const FB_ASK = { tool: 'What is it about? Pick any that fit.', problem: 'What kind? Pick any that fit.', slide: 'What kind? Pick any that fit.', general: 'What kind? Pick any that fit.' };
-  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: 'What should change? Be as specific as you can.',
-    slide: 'What should change? Be as specific as you can.', general: 'What should change? Be as specific as you can.' };
+  const FB_NOTE = "What's wrong, what you like, or an idea to make it better.";
+  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: FB_NOTE, slide: FB_NOTE, general: FB_NOTE };
   let fb = null;                              // the open dialog: { where, prob, tool, scope, planned, title }
   function fbScope(s, pre) {
     if (!fb) return; fb.scope = s;
@@ -3038,7 +3164,7 @@
       tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
       txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
     } else if (s === 'slide') lab = w.label;
-    else if (fb.part) { lab = fb.part; txt = 'Ideas, bugs, or anything about this part of the lesson player.'; }
+    else if (fb.part) { lab = fb.part; txt = /^Steps\b/.test(fb.part) && P && P.text ? P.text : 'Problems, likes or ideas about this part of the lesson player.'; }
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
     $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
@@ -3046,7 +3172,9 @@
     $('fbAsk').textContent = FB_ASK[s] || ''; $('fbText').placeholder = FB_HINT[s] || FB_HINT.general;
     $('fbm').dataset.scope = s;
     const keep = pre || [];
-    $('fbTags').innerHTML = FB_TAGS[s].map(t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`).join('');
+    const chip = t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`;
+    $('fbTags').innerHTML = `<div class="fbg fbg-bad">Something wrong?</div>` + fbBad(s).map(chip).join('') +
+      `<div class="fbg fbg-good">What works, or an idea</div>` + FB_GOOD.map(chip).join('');
   }
   // opt: { type: 'problem' | 'tool' | 'slide' | 'general', problem: { key, label, text }, tool: { k, cfg, q, state }, title, planned }
   function openFb(opt) {
@@ -3072,14 +3200,14 @@
     $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
   }
   $('fbScope').addEventListener('click', e => { const b = e.target.closest('button'); if (b && !b.hidden) fbScope(b.dataset.s,
-    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => FB_TAGS[b.dataset.s].includes(t))); });
-  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) b.classList.toggle('on'); });
+    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => fbAll(b.dataset.s).includes(t))); });
+  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) b.classList.toggle('on'); });
   $('fbBtn').onclick = () => openFb();
   $('fbCancel').onclick = () => $('fbm').classList.remove('open');
   // one note, ready to send (the tracker's columns: TRACKER_FEEDBACK.md)
   function fbItem(note, tags) {
     const a = trkAuth(), s = fb.scope, w = fb.where, U = uaShort(), T = a.teacher || null;
-    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : null;
+    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : s === 'general' && /^Steps\b/.test(fb.part) ? fb.prob || null : null;   // Steps: the note names its problem too
     const Tl = s === 'tool' ? fb.tool : null;
     const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
       Tl ? 'Tool: ' + Tl.k + (fb.planned ? ' (planned)' : '') + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') + (Tl.state ? ' · now ' + JSON.stringify(Tl.state) : '') : '',
@@ -3152,6 +3280,19 @@
   // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
   // an axis), grow the drawing's view box to take it in, so nothing is cut off (the picture shrinks a little instead).
   // Things clipped on purpose (clip-path, mask) are left alone. Runs on pictures that are on screen.
+  /* <aw-more>: a problem's other pictures (an answer line drawn as a picture: "Each interval is [ ]", an empty table), after
+     its first one in the same .pvis or .evis (render_html.py more_pics, 23 Dec: the slide showed only the first picture).
+     The picture waits in a <template> and shows in the element's own tree, so everything that reads the problem's picture
+     (Steps, tools, Same/Easier/Harder) still finds the first one only. The magic pen looks inside (magic.js slotsOf). */
+  if (window.customElements && !customElements.get('aw-more')) customElements.define('aw-more', class extends HTMLElement {
+    connectedCallback() {
+      if (this.shadowRoot) return;
+      const t = this.querySelector('template'); if (!t) { setTimeout(() => { if (this.isConnected) this.connectedCallback(); }, 0); return; }
+      const s = this.attachShadow({ mode: 'open' }), st = document.createElement('style');
+      st.textContent = ':host{display:block;margin-top:24px;text-align:center}:host(.side){display:inline-block;vertical-align:middle;margin:0 0 0 48px}svg{vertical-align:middle}';
+      s.append(st, document.importNode(t.content, true));
+    }
+  });
   function unclipSvgs(root) {
     root.querySelectorAll('svg').forEach(sv => {
       if (sv.dataset.unclip || sv.parentElement.closest('svg') || !sv.getBoundingClientRect().width) return;
@@ -3183,7 +3324,11 @@
       const cs = getComputedStyle(sv), mw = parseFloat(cs.maxWidth), mh = parseFloat(cs.maxHeight);
       const w = +sv.getAttribute('width'), h = +sv.getAttribute('height');
       if (!w || !h || !(mw > 0) || !(mh > 0) || sv.parentElement.closest('svg')) return;
-      const k = Math.min(mw / w, mh / h); sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
+      const more = [...sv.parentElement.children].filter(e => e.tagName === 'AW-MORE'), ms = more.map(e => e.shadowRoot && e.shadowRoot.querySelector('svg')).filter(Boolean);
+      const mW = ms.map(m => +m.getAttribute('width') || 0), mH = ms.map(m => +m.getAttribute('height') || 0), beside = more.length && more[0].classList.contains('side'), sum = a => a.reduce((x, y) => x + y, 0);
+      const k = Math.min(mw / (beside ? w + sum(mW) + 48 * ms.length : Math.max(w, ...mW)), mh / (beside ? Math.max(h, ...mH) : h + sum(mH) + 24 * ms.length));
+      ms.forEach((m, i) => { m.style.width = (mW[i] * k) + 'px'; m.style.height = (mH[i] * k) + 'px'; });
+      sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
     });
   }
 
@@ -3243,6 +3388,7 @@
   // A+ (aplus.js) drives the same functions from its own bar, deck and camera
   Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
+    loadSheet: () => loadSheet().then(() => { try { fitHtmlPages(); updateSheetCount(); } catch (e) { } }),
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
@@ -3284,6 +3430,9 @@
   // Steps on each problem: step by step on the problem, in place or in a pop-up (probsteps.js, PROBSTEPS.md)
   if (PLAYER_DIR && !window.AwsajSteps) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'probsteps.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probsteps.js'; document.body.appendChild(sc); }
+  // Make it, See it, Write it: chip row on teacher-led slides, exit-ticket pill, Make it / See it lines (cpa.js, L6, Tim 13 Dec)
+  if (PLAYER_DIR && !window.AwsajCPA) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'cpa.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'cpa.js'; document.body.appendChild(sc); }
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }

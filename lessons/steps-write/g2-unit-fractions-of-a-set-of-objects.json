@@ -1,0 +1,439 @@
+{
+ "ido-0": {
+  "goal": "We find: 1 fourth of the 12 cars.",
+  "steps": [
+   "Eman has 12 cars. The bottom number, 4, tells 4 equal parts.",
+   "Draw a bar for 12 in 4 equal parts.",
+   "1 fourth is 1 part. Find 12 ÷ 4 = 3.",
+   "So 12 ÷ 4 = 3. 1 fourth of 12 is 3."
+  ],
+  "why": "4 equal parts of 3 make 12.",
+  "say": [
+   "1 fourth is 1 part.",
+   "12 ÷ 4 = 3.",
+   "1 fourth of 12 is 3."
+  ],
+  "answer": "12 ÷ 4 = 3. 1 fourth of 12 is 3."
+ },
+ "ido-1": {
+  "goal": "We find: 1 third of 12.",
+  "steps": [
+   "Draw a bar for 12 in 3 equal parts.",
+   "1 third is 1 part. Find 12 ÷ 3 = 4.",
+   "So 12 ÷ 3 = 4. 1/3 of 12 = 4."
+  ],
+  "why": "3 equal parts of 4 make 12.",
+  "say": [
+   "1 third is 1 part.",
+   "12 ÷ 3 = 4.",
+   "1 third of 12 is 4."
+  ],
+  "answer": "12 ÷ 3 = 4. 1/3 of 12 = 4."
+ },
+ "ido-2": {
+  "goal": "We find: 1 half of 84.",
+  "steps": [
+   "Draw a bar for 84 in 2 equal parts.",
+   "Share the tens: 8 tens into 2 is 4 tens each.",
+   "Share the ones: 4 ones into 2 is 2 each.",
+   "4 tens and 2 ones is 42.",
+   "So 1/2 of 84 = 42."
+  ],
+  "why": "42 + 42 = 84, so each half is 42.",
+  "say": [
+   "Share the tens: 4 tens each.",
+   "Share the ones: 2 each.",
+   "Half of 84 is 42."
+  ],
+  "answer": "1/2 of 84 = 42."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 fifth of 15.",
+  "steps": [
+   "Draw a bar for 15 in 5 equal parts.",
+   "1 fifth is 1 part. Find 15 ÷ 5 = 3.",
+   "So 1/5 of 15 = 3."
+  ],
+  "why": "5 equal parts of 3 make 15.",
+  "say": [
+   "1 fifth is 1 part.",
+   "15 ÷ 5 = 3.",
+   "1 fifth of 15 is 3."
+  ],
+  "answer": "1/5 of 15 = 3."
+ },
+ "wedo-1": {
+  "goal": "We find: a fourth of 8 in the table.",
+  "steps": [
+   "Half: divide by 2. Fourth: divide by 4.",
+   "Draw a bar for 8 with 4 equal parts.",
+   "So 8 ÷ 4 = 2. Write 4 and 2 in the table."
+  ],
+  "why": "A fourth means 1 of 4 equal parts.",
+  "say": [
+   "Fourth means 4 equal parts.",
+   "8 ÷ 4 = 2.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8: divide by 4. The answer is 2.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Look at the row that is done: half of 6. Share 6 counters onto 2 plates. Each plate has 3.", {"k": "grp", "n": 2, "each": 3}],
+    ["Now a fourth of 8. Take 8 counters. How many plates do we need for fourths?", [{"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}, {"k": "eq", "rows": ["fourths: ? plates"]}]],
+    ["Fourths are 4 equal parts. Put out 4 plates. Put 1 counter on each plate.", {"k": "grp", "n": 4, "each": 1, "left": 4}],
+    ["Share the 4 counters that are left over. How many are on each plate now?", [{"k": "grp", "n": 4, "each": 1, "left": 4}, {"k": "eq", "rows": ["each plate: ?"]}]]
+   ],
+   "see": [
+    ["Look at the table. Read the row that is done. Half: divide by 2. 6 ÷ 2 = 3.", {"k": "own", "marks": [["path", "M4,76 H600 V144 H4 Z", "r"]]}],
+    ["Now read the last row: fourth of 8. How many equal parts are fourths?", [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"]], "h": 200}, {"k": "eq", "rows": ["fourths: ? equal parts"]}]],
+    ["Fourths are 4 equal parts. Draw a bar for 8. Cut it into 4 equal parts.", [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"]], "h": 200}, {"k": "bar", "rows": [{"n": [4, 2, "?"], "top": "8"}]}]],
+    ["So share 8 into the 4 parts. Write what you divide by and the answer.", [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"]], "h": 200}, {"k": "bar", "rows": [{"n": [4, 2, "?"], "top": "8"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4,76 H600 V144 H4 Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"]], "h": 200}, {"k": "bar", "rows": [{"n": [4, 2, "?"], "top": "8"}]}],
+    [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"], ["t", 347, 182, "4", "b", 26], ["t", 522, 182, "2", "b", 26]], "h": 200}, {"k": "bar", "rows": [{"n": [4, 2, "2"], "top": "8"}]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: does Dhiyab find 1 half by dividing by 2?",
+  "steps": [
+   "1 half means 2 equal parts.",
+   "Try 6: share 6 onto 2 plates. 3 on each plate.",
+   "6 ÷ 2 = 3. It is the same.",
+   "So circle Yes. Half means 2 equal parts, so divide by 2."
+  ],
+  "why": "Sharing into 2 equal parts is the same as dividing by 2.",
+  "say": [
+   "Half means 2 equal parts.",
+   "Divide by 2.",
+   "Dhiyab is right."
+  ],
+  "answer": "Yes. Half means 2 equal parts, so divide by 2.",
+  "pic": {
+   "fp": "4zo73c",
+   "make": [
+    ["Take 6 counters. To find 1 half, put out 2 plates. Give each plate 1 counter.", {"k": "grp", "n": 2, "each": 1, "left": 4}],
+    ["Share all the counters. Count the counters on 1 plate.", [{"k": "grp", "n": 2, "each": 3}, {"k": "eq", "rows": ["1 half of 6 = ?"]}]],
+    ["There are 3 on 1 plate. 1 half of 6 is 3. How many plates did you share onto?", [{"k": "grp", "n": 2, "each": 3}, {"k": "eq", "rows": ["1 half of 6 = 3"]}]]
+   ],
+   "see": [
+    ["Look at the 2 plates. Each plate has the same number of counters.", {"k": "own"}],
+    ["Count all the counters. Then count the counters on 1 plate.", [{"k": "own", "marks": [["t", 58, 132, "?", "r", 20], ["t", 180, 132, "?", "r", 20]], "crop": [0, 0, 238, 148], "h": 240}, {"k": "eq", "rows": ["in all: ?"]}]],
+    ["There are 6 in all and 3 on each plate.", [{"k": "own", "marks": [["t", 58, 132, "3", "r", 20], ["t", 180, 132, "3", "r", 20]], "crop": [0, 0, 238, 148], "h": 240}, {"k": "eq", "rows": ["in all: 6"]}]],
+    ["1 plate is 1 of 2 equal parts. It is 1 half of 6.", [{"k": "own", "marks": [["ring", 4, 4, 108, 108], ["t", 58, 132, "1 half", "r", 20], ["t", 180, 132, "1 half", "r", 20]], "crop": [0, 0, 238, 148], "h": 190}, {"k": "bar", "rows": [{"n": [2, 3, "3"], "top": "6", "shade": 1, "under": [[0, 0, "1 half"]]}]}]],
+    ["What number do we divide 6 by to get 3?", [{"k": "own", "marks": [["t", 58, 132, "3", "r", 20], ["t", 180, 132, "3", "r", 20]], "crop": [0, 0, 238, 148], "h": 190}, {"k": "eq", "rows": ["6 ÷ ? = 3"]}]],
+    ["So does this match what Dhiyab says? Circle Yes or No.", [{"k": "own", "crop": [-100, 0, 438, 148], "h": 190, "marks": [["t", 119, 132, "Dhiyab: “To find 1 half, I divide by 2.”", "n", 20]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which is greater, 1/3 of 15 or 1/5 of 15.",
+  "steps": [
+   "1/3 of 15: 15 ÷ 3 = 5.",
+   "1/5 of 15: 15 ÷ 5 = 3.",
+   "5 is more than 3.",
+   "So circle 1/3 of 15."
+  ],
+  "why": "Fewer parts make bigger parts: thirds are bigger than fifths.",
+  "say": [
+   "1/3 of 15 is 5.",
+   "1/5 of 15 is 3.",
+   "1/3 of 15 is greater."
+  ],
+  "answer": "1/3 of 15 is greater.",
+  "pic": {
+   "fp": "1xbpi0w",
+   "make": [
+    ["Take 15 counters. Share them onto 3 plates for thirds. How many are on each plate?", [{"k": "grp", "n": 3, "each": 5}, {"k": "eq", "rows": ["1/3 of 15 = ?"]}]],
+    ["There are 5 on each plate. 1/3 of 15 is 5.", [{"k": "grp", "n": 3, "each": 5}, {"k": "eq", "rows": ["1/3 of 15 = 5"]}]],
+    ["Now share 15 counters onto 5 plates for fifths. How many are on each plate?", [{"k": "grp", "n": 5, "each": 3}, {"k": "eq", "rows": ["1/5 of 15 = ?"]}]],
+    ["There are 3 on each plate. 1/5 of 15 is 3.", [{"k": "grp", "n": 5, "each": 3}, {"k": "eq", "rows": ["1/5 of 15 = 3"]}]],
+    ["Put 1 plate of each in rows. Which row is longer?", {"k": "gk", "p": [["col", ["cu", [[5, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. Each bar has 15 counters.", {"k": "own"}],
+    ["The top bar has 3 equal parts. 1 part is 1/3. Count the counters in it.", [{"k": "own", "marks": [["path", "M4,4 H154 V82 H4 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["1/3 of 15 = ?"]}]],
+    ["There are 5 counters. 1/3 of 15 is 5.", [{"k": "own", "marks": [["path", "M4,4 H154 V82 H4 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["1/3 of 15 = 5"]}]],
+    ["The bottom bar has 5 equal parts. 1 part is 1/5. Count the counters in it.", [{"k": "own", "marks": [["path", "M4,116 H94 V180 H4 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["1/3 of 15 = 5", "1/5 of 15 = ?"]}]],
+    ["There are 3 counters. 1/5 of 15 is 3.", [{"k": "own", "marks": [["path", "M4,116 H94 V180 H4 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["1/3 of 15 = 5", "1/5 of 15 = 3"]}]],
+    ["So compare the 2 parts. Circle the greater one.", [{"k": "own", "marks": [["path", "M4,4 H154 V82 H4 Z", "r"], ["path", "M4,116 H94 V180 H4 Z", "r"]], "h": 250}, {"k": "cards", "items": [["1/3 of 15", "5"], ["1/5 of 15", "3"]]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 1 third of 9.",
+  "steps": [
+   "Draw a bar for 9 in 3 equal parts.",
+   "1 third is 1 part. Find 9 ÷ 3 = 3.",
+   "So 1/3 of 9 = 3."
+  ],
+  "why": "3 equal parts of 3 make 9.",
+  "say": [
+   "1 third is 1 part.",
+   "9 ÷ 3 = 3.",
+   "1 third of 9 is 3."
+  ],
+  "answer": "1/3 of 9 = 3."
+ },
+ "youdo-3": {
+  "goal": "We find: 1 fifth of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "1 fifth is 1 part. Find 30 ÷ 5 = 6.",
+   "So 30 ÷ 5 = 6. 1/5 of 30 = 6."
+  ],
+  "why": "5 equal parts of 6 make 30.",
+  "say": [
+   "1 fifth is 1 part.",
+   "30 ÷ 5 = 6.",
+   "1 fifth of 30 is 6."
+  ],
+  "answer": "30 ÷ 5 = 6. 1/5 of 30 = 6."
+ },
+ "youdo-6": {
+  "goal": "We decide: which is greater, 1 third of 24 or 1 fourth of 24.",
+  "steps": [
+   "1 third: 24 ÷ 3 = 8.",
+   "1 fourth: 24 ÷ 4 = 6.",
+   "8 is more than 6.",
+   "So 1 third of 24 is greater. Fewer parts make bigger parts."
+  ],
+  "why": "Sharing into 3 parts gives more in each part than sharing into 4.",
+  "say": [
+   "1 third of 24 is 8.",
+   "1 fourth of 24 is 6.",
+   "Fewer parts, bigger parts."
+  ],
+  "answer": "1 third of 24 (8) is greater than 1 fourth of 24 (6)."
+ },
+ "exit-0": {
+  "goal": "We find: 1 fifth of 20.",
+  "steps": [
+   "Draw a bar for 20 in 5 equal parts.",
+   "1 fifth is 1 part. Find 20 ÷ 5 = 4.",
+   "So 1/5 of 20 = 4."
+  ],
+  "why": "5 equal parts of 4 make 20.",
+  "say": [
+   "1 fifth is 1 part.",
+   "20 ÷ 5 = 4.",
+   "1 fifth of 20 is 4."
+  ],
+  "answer": "1/5 of 20 = 4.",
+  "note": "Exit answer key is empty; 4 is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"n": [5, 4, "?", "o"], "shade": 0, "top": "20"}]}, [{"k": "bar", "rows": [{"n": [5, 4, "4", "o"], "shade": 1, "top": "20"}], "h": 210}, {"k": "eq", "rows": ["20 ÷ 5 = 4"]}], [{"k": "bar", "rows": [{"n": [5, 4, "4", "o"], "shade": 1, "top": "20", "under": [[0, 0, "1/5"]]}], "h": 210}, {"k": "eq", "rows": ["1/5 of 20 = 4"]}]]
+ },
+ "youdo-1": {
+  "goal": "We find: 1 half of 16.",
+  "steps": [
+   "Draw a bar for 16 in 2 equal parts.",
+   "1 half is 1 part. Find 16 ÷ 2 = 8.",
+   "So 1/2 of 16 = 8."
+  ],
+  "why": "2 equal parts of 8 make 16.",
+  "say": [
+   "1 half is 1 part.",
+   "16 ÷ 2 = 8.",
+   "1 half of 16 is 8."
+  ],
+  "answer": "1/2 of 16 = 8."
+ },
+ "youdo-2": {
+  "goal": "We find: 1 fourth of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "1 fourth is 1 part. Find 20 ÷ 4 = 5.",
+   "So 1/4 of 20 = 5. Write 5 in each part."
+  ],
+  "why": "4 equal parts of 5 make 20.",
+  "say": [
+   "1 fourth is 1 part.",
+   "20 ÷ 4 = 5.",
+   "1 fourth of 20 is 5."
+  ],
+  "answer": "1/4 of 20 = 5."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 third of 36.",
+  "steps": [
+   "Draw a bar for 36 in 3 equal parts.",
+   "Share the tens: 3 tens into 3 is 1 ten each.",
+   "Share the ones: 6 ones into 3 is 2 each.",
+   "1 ten and 2 ones is 12.",
+   "So 1/3 of 36 = 12."
+  ],
+  "why": "12 + 12 + 12 = 36, so each third is 12.",
+  "say": [
+   "Share the tens: 1 ten each.",
+   "Share the ones: 2 each.",
+   "1 third of 36 is 12."
+  ],
+  "answer": "1/3 of 36 = 12."
+ },
+ "youdo-5": {
+  "goal": "We find: the whole when 1/2 is 30.",
+  "steps": [
+   "Draw a bar in 2 equal parts. 1 part is 30.",
+   "Each part is 30. Write 30 in every part.",
+   "Add the 2 parts: 30 + 30 = 60.",
+   "So 1/2 of 60 = 30."
+  ],
+  "why": "Check: 60 ÷ 2 = 30.",
+  "say": [
+   "1 part is 30.",
+   "2 parts make the whole.",
+   "The whole is 60."
+  ],
+  "answer": "1/2 of 60 = 30."
+ },
+ "youdo-7": {
+  "goal": "We find: how many counters Reem and Amir have in total.",
+  "steps": [
+   "Reem has 1 third of 24. 24 ÷ 3 = 8.",
+   "Amir has 1 fourth of 24. 24 ÷ 4 = 6.",
+   "Put the 2 parts together: 8 + 6.",
+   "So they have 14 counters in total."
+  ],
+  "why": "Reem has 8 and Amir has 6, and 8 + 6 = 14.",
+  "say": [
+   "Reem has 8.",
+   "Amir has 6.",
+   "14 counters in total."
+  ],
+  "answer": "They have 14 counters in total.",
+  "keep": [{"k": "gk", "p": [["bar", [["Reem", [[8, "8", "r"], [8, "8", "e"], [8, "8", "e"]]]], {"top": "24"}], ["eq", "24 ÷ 3 = [8]", 34]]}, {"k": "gk", "p": [["bar", [["Amir", [[6, "6", "b"], [6, "6", "e"], [6, "6", "e"], [6, "6", "e"]]]], {"top": "24"}], ["eq", "24 ÷ 4 = [6]", 34]]}, {"k": "gk", "p": [["bar", [["", [[8, "Reem 8", "r"], [6, "Amir 6", "b"]]]], {"top": "?"}], ["eq", "8 + 6 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[8, "Reem 8", "r"], [6, "Amir 6", "b"]]]], {"top": "14"}], ["eq", "8 + 6 = [14]", 34]]}]
+ },
+ "exit-1": {
+  "goal": "We find: the whole when 1/3 is 6.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 6.",
+   "Each part is 6. Write 6 in every part.",
+   "Add the 3 parts: 6 + 6 + 6 = 18.",
+   "So 1/3 of 18 = 6."
+  ],
+  "why": "Check: 18 ÷ 3 = 6.",
+  "say": [
+   "1 part is 6.",
+   "3 parts make the whole.",
+   "The whole is 18."
+  ],
+  "answer": "1/3 of 18 = 6."
+ },
+ "warm-0": {
+  "goal": "We find: 15 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 15: 5, 10, 15.",
+   "Count the jumps: 3.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "why": "3 × 5 = 15.",
+  "say": [
+   "How many 5s in 15?",
+   "5, 10, 15.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 ÷ 5 = 3."
+ },
+ "warm-2": {
+  "goal": "We find: 6 × 2 = ?",
+  "steps": [
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ },
+ "pre-0": {
+  "goal": "We find: 12 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 12: 4, 8, 12.",
+   "Count the jumps: 3.",
+   "So 12 ÷ 4 = 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "How many 4s in 12?",
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "pre-1": {
+  "goal": "We find: how many on each plate when we share 12 onto 3.",
+  "steps": [
+   "Deal 12 counters onto 3 plates, 1 at a time.",
+   "Count the counters on 1 plate.",
+   "So there are 4 on each plate."
+  ],
+  "why": "Dealing 1 at a time keeps every plate the same.",
+  "say": [
+   "Deal 1 at a time.",
+   "Count 1 plate.",
+   "4 on each plate."
+  ],
+  "answer": "4 on each plate."
+ },
+ "warm-3": {
+  "goal": "We find: 45 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 30 = 75."
+  ],
+  "answer": "45 + 30 = 75."
+ },
+ "pre-2": {
+  "goal": "We find: how many equal parts are in the whole.",
+  "steps": [
+   "1 fourth is 1 of the equal parts.",
+   "Fourths means the whole has 4 equal parts.",
+   "So the whole is in 4 equal parts."
+  ],
+  "why": "The bottom number in 1/4 tells how many equal parts.",
+  "say": [
+   "1 fourth is 1 part.",
+   "The whole has 4 equal parts."
+  ],
+  "answer": "The whole is in 4 equal parts."
+ },
+ "warm-1": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count the shaded parts: 1. This is the top number.",
+   "Count all the equal parts. This is the bottom number.",
+   "So 1 of 3 equal parts is 1/3. Write 3 in the box."
+  ],
+  "why": "The bottom number says how many equal parts make the whole.",
+  "say": [
+   "3 equal parts are thirds.",
+   "1 part is shaded.",
+   "It is 1 third."
+  ],
+  "answer": "1/3 is shaded. This is 1 third.",
+  "pic": {
+   "fp": "m1h8rh",
+   "see": [
+    ["Look at the bar. Count the shaded parts.", {"k": "own"}],
+    ["1 part is shaded. Write 1 as the top number.", [{"k": "own", "marks": [["ring", 6, 6, 76, 66]]}, {"k": "eq", "rows": ["1/?"]}]],
+    ["The bottom number counts all the equal parts. Touch each part and count.", [{"k": "own", "marks": [["t", 44, 39, "1", "n", 28], ["t", 124, 39, "?", "r", 28], ["t", 204, 39, "?", "r", 28]]}, {"k": "eq", "rows": ["1/?"]}]],
+    ["So count all the equal parts. Write that number at the bottom of the fraction.", [{"k": "own"}, {"k": "eq", "rows": ["1/? is shaded"]}]]
+   ]
+  },
+  "fill": ["3"]
+ }
+}

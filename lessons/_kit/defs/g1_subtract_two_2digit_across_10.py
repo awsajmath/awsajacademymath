@@ -41,7 +41,7 @@ L = dict(
     ido=[
         dict(prompt="Work out 34 − 5. There are only 4 ones.", svg=svg.stack(to_chart([(3, 4)], s=14, cs=22), to_chart([(2, 14)], cross=[(0, 5)], ghost={0: 1}, s=14, cs=22), gap=16),
              work=eq("34 = 2 tens and {S} ones") + eq("34 − 5 = {B}"), a="34 = 2 tens and 14 ones · 34 − 5 = 29",
-             notes="SAY: 'Ron wants to take away 5 ones. There are only 4 ones. Not enough!' DO: Take 1 rod, swap it for 10 cubes. 'Now there are 2 tens and 14 ones. It is still 34.' Cross out 5 ones: '14 − 5 = 9 ones. 2 tens and 9 ones is 29.'"),
+             notes="SAY: 'Rashid wants to take away 5 ones. There are only 4 ones. Not enough!' DO: Take 1 rod, swap it for 10 cubes. 'Now there are 2 tens and 14 ones. It is still 34.' Cross out 5 ones: '14 − 5 = 9 ones. 2 tens and 9 ones is 29.'"),
         dict(prompt="Use base 10. Work out 43 − 16.", svg=to_chart([(3, 13)], cross=[(1, 6)], ghost={0: 1}, s=14, cs=22),
              work=eq("13 − 6 = {B} ones") + eq("43 − 16 = {B}"), a="7 ones · 43 − 16 = 27",
              notes="THINK ALOUD: 'Can I take 6 ones from 3 ones? No. Exchange 1 ten for 10 ones: 3 tens and 13 ones.' Cross out 6 ones: 7 left. 'Now 3 tens − 1 ten = 2 tens. 27.' ASK: 'How many tens did we start with? Why are there only 3 now?'"),
@@ -56,7 +56,7 @@ L = dict(
         dict(prompt="Work out 80 − 46. There are no ones!", svg=to_chart([(8, 0)], s=14, cs=22, write=True), work=eq("80 − 46 = {B}"),
              a="Exchange: 7 tens 10 ones · 10 − 6 = 4 · 7 − 4 = 3 tens · 34",
              notes="SAY: '0 ones. Not enough to take away 6. Exchange 1 ten: 7 tens and 10 ones.' 10 − 6 = 4 ones, 7 − 4 = 3 tens: 34. ASK: 'Could you count back on a number line instead?' (80, 40, 34)."),
-        dict(prompt="Tommy has 56 counters. 29 are blue. The rest are orange. How many are orange?", svg=bar(56, [29, None], [29, 27]), work=eq("56 − 29 = {B}"),
+        dict(prompt="Tamim has 56 counters. 29 are blue. The rest are orange. How many are orange?", svg=bar(56, [29, None], [29, 27]), work=eq("56 − 29 = {B}"),
              a="56 − 29 = 27 orange",
              notes="ASK: 'Is the whole missing or a part?' (a part, so subtract). 'Do we need an exchange?' (6 − 9: yes). 16 − 9 = 7, 4 − 2 = 2 tens: 27."),
     ],
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=1, prompt="Work it out.", work=calc("33 − 17"), calc=True, a="16"),
         dict(stars=2, prompt="Work out the missing part.", svg=bar(64, [18, None], [18, 46]), work=eq("64 − 18 = {B}"), a="46"),
         dict(stars=2, prompt="Work out the missing part.", svg=svg.part_whole(53, [46, None], r=38, gap=40), work=eq("53 − 46 = {B}"), a="7"),
-        dict(stars=2, work_grid=True, prompt="Mo has 33 bricks. Kim has 19 bricks. 1. Find how many altogether. 2. Find how many more Mo has.",
+        dict(stars=2, work_grid=True, prompt="Mo has 33 bricks. Khadija has 19 bricks. 1. Find how many altogether. 2. Find how many more Mo has.",
              work=eq("33 + 19 = {B}") + eq("33 − 19 = {B}"), a="52 altogether · Mo has 14 more"),
         dict(stars=3, prompt="Find the difference between 94 and 37.", svg=bar(94, [37, None], [37, 57]), work=eq("94 − 37 = {B}"), a="57"),
         dict(stars=3, prompt="74 − 28 = 46. Write 3 more facts. Do not work them out!", work=eq("{B} + {B} = {B}") + eq("{B} + {B} = {B}") + eq("{B} − {B} = {B}"),
@@ -77,8 +77,8 @@ L = dict(
     exit=[
         dict(prompt="Use base 10. Work out 43 − 25. Do you need to exchange?", svg=to_chart([(4, 3)], s=14, cs=22, write=True),
              work=yes_no() + eq("43 − 25 = {B}"), a="Yes (3 − 5) · 43 − 25 = 18"),
-        dict(wide=True, prompt="Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made?",
-             work=eq("65 − 29 = {B}"), a="Tiny did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36"),
+        dict(wide=True, prompt="Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made?",
+             work=eq("65 − 29 = {B}"), a="Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36"),
     ],
 )
 
@@ -97,13 +97,13 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Look at the ones. Are there enough to take away?”</li><li>“Not enough: exchange 1 ten for 10 ones.”</li><li>“How many tens are left now?”</li></ul>
 <h4>Routine</h4><p>Check the ones, exchange, take away the ones, take away the tens, say it. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Build the whole.</li><li>Look at the ones: enough or not?</li><li>Not enough: swap 1 rod for 10 cubes.</li><li>Take away the ones, then the tens.</li><li>Read the answer and write the number sentence.</li></ol>
-<h4>Watch for</h4><ul><li><b>5 − 3 instead of 3 − 5 (Tiny):</b> “Can we do 3 ones − 5 ones? No. Exchange first.”</li><li><b>Keeps 4 tens after the exchange:</b> “Now there is one ten fewer.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>5 − 3 instead of 3 − 5 (Joud):</b> “Can we do 3 ones − 5 ones? No. Exchange first.”</li><li><b>Keeps 4 tens after the exchange:</b> “Now there is one ten fewer.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A decides “enough or not?”, partner B makes the exchange; swap.</p>
 <h4>Watch for</h4><ul><li><b>Forgets to exchange:</b> “Check the ones first.”</li><li><b>Miscounts the new ones:</b> count all the ones on the chart before taking away.</li></ul>
 <h4>If stuck</h4><p>Go back to taking ones only (34 − 5), then a 2-digit number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a Tens / Ones chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: spot the exchange, exchange, take away. Leave the ★★★ difference and fact family problems until the exchange is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 − 25: yes, exchange; 18. Shows: recognizes and does the exchange.</li><li>Tiny's 65 − 29 = 44: did 9 − 5, not 5 − 9; the answer is 36. Shows: spots the flipped-ones error.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 − 25: yes, exchange; 18. Shows: recognizes and does the exchange.</li><li>Joud's 65 − 29 = 44: did 9 − 5, not 5 − 9; the answer is 36. Shows: spots the flipped-ones error.</li></ul>
 <h4>Show call</h4><p>Show 41 − 6 in base 10: “Are there enough ones? What do we do? One ten becomes…?” (10 ones: 3 tens and 11 ones, 35)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are not enough ones, so I exchange 1 ten for 10 ones.”</p><h4>Support</h4><p>Base 10 and a Tens / Ones chart on the tables.</p>""",
@@ -132,7 +132,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: exchange, not enoug
                        student="“There are not enough ones, so I exchange 1 ten for 10 ones.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: physically unbundle one rod into ten cubes in the chart, then subtract.")
 for p, g in zip(L["ido"], [
-    _gd(point="Not enough ones: exchange 1 ten for 10 ones. The number stays the same.", say="“Can Ron take 5 ones from 4 ones?”", student="“34 is 2 tens and 14 ones. 14 − 5 = 9. 29.”",
+    _gd(point="Not enough ones: exchange 1 ten for 10 ones. The number stays the same.", say="“Can Rashid take 5 ones from 4 ones?”", student="“34 is 2 tens and 14 ones. 14 − 5 = 9. 29.”",
         ell="Act out “not enough”: try to take 5 cubes from 4. Students say “not enough” together.",
         tier2="Swap a real rod for 10 cubes.",
         watch="Thinking the number changed after the exchange. Response: “Count it: 2 tens and 14 ones. Still 34.”"),
@@ -220,10 +220,10 @@ for p, g in zip(L["exit"], [
         watch="Writing 22 (did 5 − 3). Response: “3 ones on top. Can 3 take away 5?”",
         reveals="Yes; 43 − 25 = 18."),
     _gd(point="Spot the flipped-ones error.",
-        ell="Read Tiny's words aloud. Frame: “Tiny's mistake is ___.”",
+        ell="Read Joud's words aloud. Frame: “Joud's mistake is ___.”",
         tier2="Allow base 10 to build 65; students may say the mistake to an adult.",
-        watch="Agreeing with Tiny. Response: “The ones are 5 − 9. Can we do that?”",
-        reveals="9 − 5 instead of 5 − 9; 65 − 29 = 36. Students who agree with Tiny need the exchange routine again."),
+        watch="Agreeing with Joud. Response: “The ones are 5 − 9. Can we do that?”",
+        reveals="9 − 5 instead of 5 − 9; 65 − 29 = 36. Students who agree with Joud need the exchange routine again."),
 ]): p["guide"] = g
 
 
@@ -265,13 +265,13 @@ upall(L, {
         dict(intro="In this problem we work out 33 − 17.", tools=[PV(33)]),
         dict(intro="In this problem we find a missing part.", tools=[BAR(64, 18)]),
         dict(intro="In this problem we find a missing part.", tools=[{"k": "partwhole", "whole": 53, "parts": [46, "?"]}]),
-        dict(intro="In this problem we add, then subtract.", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 33}, {"label": "Kim", "value": 19}], "diff": "?"}]),
+        dict(intro="In this problem we add, then subtract.", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 33}, {"label": "Khadija", "value": 19}], "diff": "?"}]),
         dict(intro="In this problem we find a difference.", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "94", "value": 94}, {"label": "37", "value": 37}], "diff": "?"}]),
         dict(intro="In this problem we write a fact family.", tools=[{"k": "factfamily"}]),
     ],
     "exit": [
         dict(intro="In this problem we work out 43 − 25.", steps=["3 − 5? Exchange: yes.", "13 − 5 = 8. 3 − 2 = 1 ten.", "Write 18."]),
-        dict(intro="In this problem we find Tiny's mistake.", steps=["5 − 9? Not enough.", "Exchange: 15 − 9 = 6.", "5 − 2 = 3 tens: 36."]),
+        dict(intro="In this problem we find Joud's mistake.", steps=["5 − 9? Not enough.", "Exchange: 15 − 9 = 6.", "5 − 2 = 3 tens: 36."]),
     ],
 })
 
@@ -308,8 +308,8 @@ add_support(L, {
         SUB2(64, 18, say="“The whole is 64. Take the part 18: 46.”", extra=[BARPW(64, [18, "?"])]),
         S(["Build 53.", "Count on from 46 to 50: 4. Then 50 to 53: 3.", "4 + 3 = 7."], ["Draw a number line from 46 to 53.", "Jump 4 to 50, then 3 to 53."],
           "“The parts are close: count on from 46.”", [NL(45, 55, [46, 50, "+4"], [50, 53, "+3"], labels="all"), {"k": "partwhole", "whole": 53, "parts": [46, "?"]}]),
-        S(["Build Mo's 33 and Kim's 19 with rods and cubes.", "Push them together: 52.", "Line them up: Mo has 14 more."], ["Draw 2 bars: 33 and 19.", "Whole: 52. Gap: 14."],
-          "“Put together: add. Compare: find the gap, subtract.”", [BARCMP("Mo", 33, "Kim", 19), COL("+", 33, 19), COL("-", 33, 19)]),
+        S(["Build Mo's 33 and Khadija's 19 with rods and cubes.", "Push them together: 52.", "Line them up: Mo has 14 more."], ["Draw 2 bars: 33 and 19.", "Whole: 52. Gap: 14."],
+          "“Put together: add. Compare: find the gap, subtract.”", [BARCMP("Mo", 33, "Khadija", 19), COL("+", 33, 19), COL("-", 33, 19)]),
         SUB2(94, 37, say="“Difference: take 37 from 94. Exchange 1 ten: 14 − 7 = 7.”", extra=[BARCMP("94", 94, "37", 37)]),
         S(["Use 3 number cards: 74, 28, 46.", "Put 28 and 46 together: 74.", "Swap them round. Take away each part."], ["Draw a bar of 74: 28 and 46.", "Read it 4 ways."],
           "“3 numbers, 4 facts.”", [BARPW(74, [28, 46]), {"k": "factfamily", "whole": 74, "parts": [28, 46]}]),
@@ -371,12 +371,12 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 (the number cards): 16', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 33}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 64 − 18 with your number cards.', choices=[45, 46, 47], answer=46, correct_when='Shows 46 (the number cards): 46', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 64, 'parts': [18, '?']}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 53 − 46 on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'partwhole', 'whole': 53, 'parts': [46, '?']}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '33 + 19 = ___.', 'choices': [51, 52, 53], 'answer': 52, 'card': 'number'}, {'prompt': '33 − 19 = ___.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}], correct_when='Says 52 and 14 (or holds up the cards): 52 altogether · Mo has 14 more', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Mo', 'value': 33}, {'label': 'Kim', 'value': 19}], 'diff': '?'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '33 + 19 = ___.', 'choices': [51, 52, 53], 'answer': 52, 'card': 'number'}, {'prompt': '33 − 19 = ___.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}], correct_when='Says 52 and 14 (or holds up the cards): 52 altogether · Mo has 14 more', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Mo', 'value': 33}, {'label': 'Khadija', 'value': 19}], 'diff': '?'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 94 − 37 with your number cards.', choices=[56, 57, 58], answer=57, correct_when='Shows 57 (the number cards): 57', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '94', 'value': 94}, {'label': '37', 'value': 37}], 'diff': '?'}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ + ___ = ___, ___ + ___ = ___, ___ − ___ = ___', correct_when='Says 28 + 46 = 74 · 46 + 28 = 74 · 74 − 46 = 28 (or holds up the cards): 28 + 46 = 74 · 46 + 28 = 74 · 74 − ...', tool={'k': 'factfamily'}),
     ],
     "exit": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: do you need to exchange?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes (3 − 5) · 43 − 25 = 18', tool={'k': 'bundles', 'tens': 4, 'ones': 3}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 65 − 29 with your number cards.', choices=[35, 36, 37], answer=36, correct_when='Shows 36 after the steps: Tiny did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36', tool={'k': 'bundles', 'tens': 6, 'ones': 5}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 65 − 29 with your number cards.', choices=[35, 36, 37], answer=36, correct_when='Shows 36 after the steps: Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36', tool={'k': 'bundles', 'tens': 6, 'ones': 5}),
     ],
 })

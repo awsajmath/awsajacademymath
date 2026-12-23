@@ -1,0 +1,498 @@
+{
+ "ido-0": {
+  "goal": "We find: the numbers after 5.",
+  "steps": [
+   "5 red counters are counted. Say 5.",
+   "Touch the first yellow counter. It is 1 more than 5.",
+   "Touch the next yellow counter. It is 1 more again.",
+   "So we say 5, 6, 7. We write 6 and 7."
+  ],
+  "why": "Each new counter is 1 more: 5, 6, 7.",
+  "say": [
+   "5 are counted.",
+   "I count on.",
+   "5, then 6, 7."
+  ],
+  "answer": "We write 6 and 7.",
+  "pic": {
+   "fp": "1kb0b7v",
+   "make": [
+    ["Put 5 red counters on a ten frame. Say 5.", {"k": "gk", "p": [["tf", 5, 0]]}],
+    ["Add 1 counter. Say the number after 5.", {"k": "gk", "p": [["tf", 5, 1]]}],
+    ["Add 1 more counter. Say the next number.", {"k": "gk", "p": [["tf", 5, 2], ["eq", "5, [?], [?]", 38]]}]
+   ],
+   "see": [
+    ["Look at the red counters. The top row is full. Say 5.", {"k": "own", "marks": [["path", "M4,4 h290 v58 h-290 Z", "b"]]}],
+    ["Point to the first yellow counter. Say 1 more than 5.", {"k": "own", "marks": [["t", 265, 33, "5", "k", 24], ["t", 33, 91, "?", "b", 24], ["ring", 6, 64, 54, 54]]}],
+    ["Point to the next yellow counter. Say 1 more.", {"k": "own", "marks": [["t", 265, 33, "5", "k", 24], ["t", 33, 91, "?", "b", 24], ["t", 91, 91, "?", "b", 24], ["ring", 64, 64, 54, 54]]}],
+    ["So write the 2 numbers you said.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "5, [?], [?]", 38]]}]]
+   ]
+  },
+  "fill": ["6", "7"]
+ },
+ "ido-1": {
+  "goal": "We find: the numbers from 5 to 10.",
+  "steps": [
+   "Put your finger on 5.",
+   "Jump 1 box. Say 6.",
+   "Keep jumping: 7, 8, 9, 10.",
+   "Stop at 10.",
+   "So we write 6, 7, 8, 9, 10."
+  ],
+  "why": "Each jump is 1 more, from 5 up to 10.",
+  "say": [
+   "I start at 5.",
+   "I count on.",
+   "5, 6, 7, 8, 9, 10."
+  ],
+  "answer": "We write 6, 7, 8, 9, 10."
+ },
+ "ido-2": {
+  "goal": "We find: where we end. Start at 3. Count on 4.",
+  "steps": [
+   "Put your finger on 3.",
+   "Jump 4 times. Count the jumps.",
+   "4, 5, 6, 7.",
+   "So I end at 7."
+  ],
+  "why": "The first jump lands on 4. 4 jumps from 3 land on 7.",
+  "say": [
+   "Count on 4.",
+   "Each jump is 1 more.",
+   "3, then 4, 5, 6, 7.",
+   "I end at 7."
+  ],
+  "answer": "I end at 7."
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers after 4, 5.",
+  "steps": [
+   "4 red counters. Say 4.",
+   "The first yellow counter is 5.",
+   "Touch the next 2 yellow counters. Say 1 more each time.",
+   "So we say 4, 5, 6, 7. We write 6 and 7."
+  ],
+  "why": "Each new counter is 1 more: 5, 6, 7.",
+  "say": [
+   "I start at 4.",
+   "5 is the number after.",
+   "4, 5, then 6, 7."
+  ],
+  "answer": "We write 6 and 7.",
+  "pic": {
+   "fp": "1ewwo6k",
+   "make": [
+    ["Put 4 red counters on a ten frame. Say 4.", {"k": "gk", "p": [["tf", 4, 0]]}],
+    ["Add 1 counter. Say 5.", {"k": "gk", "p": [["tf", 4, 1]]}],
+    ["Add 1 more, then 1 more. Say a number each time.", {"k": "gk", "p": [["tf", 4, 3], ["eq", "4, 5, [?], [?]", 38]]}]
+   ],
+   "see": [
+    ["Look at the 4 red counters. Say 4.", {"k": "own", "marks": [["path", "M4,4 h232 v58 h-232 Z", "b"]]}],
+    ["Point to the first yellow counter. Say 5.", {"k": "own", "marks": [["t", 207, 33, "4", "k", 24], ["t", 265, 33, "5", "k", 24]]}],
+    ["Point to the next yellow counter. Say 1 more than 5.", {"k": "own", "marks": [["t", 207, 33, "4", "k", 24], ["t", 265, 33, "5", "k", 24], ["t", 33, 91, "?", "b", 24], ["ring", 6, 64, 54, 54]]}],
+    ["Point to the last yellow counter. Say 1 more.", {"k": "own", "marks": [["t", 207, 33, "4", "k", 24], ["t", 265, 33, "5", "k", 24], ["t", 33, 91, "?", "b", 24], ["t", 91, 91, "?", "b", 24], ["ring", 64, 64, 54, 54]]}],
+    ["So write the 2 numbers you said.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "4, 5, [?], [?]", 38]]}]]
+   ]
+  },
+  "fill": ["6", "7"]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 3, 4, 5.",
+   "Count on 1 each box.",
+   "After 5 comes 6. Then 7, 8.",
+   "So the missing numbers are 6, 7, 8."
+  ],
+  "why": "Each box is 1 more: 5, 6, 7, 8.",
+  "say": [
+   "I count on from 5.",
+   "3, 4, 5, 6, 7, 8."
+  ],
+  "answer": "The missing numbers are 6, 7, 8."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 2, 3.",
+   "Each step is 1 more. Say 3 numbers after 3.",
+   "Read 7. It is on the track.",
+   "Say 2 numbers after 7.",
+   "So we write 4, 5, 6 and then 8, 9."
+  ],
+  "why": "We say every number: 2, 3, 4, 5, 6, 7, 8, 9.",
+  "say": [
+   "I say every number.",
+   "2, 3, 4, 5, 6.",
+   "7, 8, 9."
+  ],
+  "answer": "The missing numbers are 4, 5, 6, 8, 9.",
+  "pic": {
+   "fp": "10szyas",
+   "make": [
+    ["Lay number cards 2 to 9 in order. Turn 5 cards over.", {"k": "cards", "items": ["2", "3", "?", "?", "?", "7", "?", "?"], "w": 8}],
+    ["Touch each card. Read the first 2: 2, 3.", {"k": "cards", "items": ["2", "3", "?", "?", "?", "7", "?", "?"], "w": 8, "now": [0, 1]}],
+    ["Say 1 more each time. Say the 3 cards after 3.", {"k": "cards", "items": ["2", "3", "?", "?", "?", "7", "?", "?"], "w": 8, "now": [2, 3, 4]}],
+    ["Read 7. Say the last 2 cards. Turn all the cards to check.", {"k": "cards", "items": ["2", "3", "?", "?", "?", "7", "?", "?"], "w": 8, "now": [6, 7]}]
+   ],
+   "see": [
+    ["Read the numbers you see: 2, 3, 7.", {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}],
+    ["Each step is 1 more. Start at 3. Say the 3 missing numbers.", {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "?", "b", 28], ["t", 249, 37, "?", "b", 28], ["t", 319, 37, "?", "b", 28]]}],
+    ["Start at 7. Say the 2 missing numbers.", {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "?", "b", 28], ["t", 529, 37, "?", "b", 28]]}],
+    ["So write the missing numbers in the boxes. Read the track to check.", {"k": "own"}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]},
+    {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "?", "b", 28], ["t", 249, 37, "?", "b", 28], ["t", 319, 37, "?", "b", 28]]},
+    {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]},
+    {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "?", "b", 28], ["t", 529, 37, "?", "b", 28]]},
+    {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "4", "b", 44], ["t", 249, 37, "5", "b", 44], ["t", 319, 37, "6", "b", 44], ["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "8", "b", 44], ["t", 529, 37, "9", "b", 44]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: where we end. Start at 6. Count on 3.",
+  "steps": [
+   "Put your finger on 6.",
+   "Jump 3 times. Count the jumps.",
+   "7, 8, 9.",
+   "So I end at 9."
+  ],
+  "why": "The first jump lands on 7. 3 jumps from 6 land on 9.",
+  "say": [
+   "I start at 6.",
+   "I count on 3.",
+   "7, 8, 9.",
+   "I end at 9."
+  ],
+  "answer": "I end at 9."
+ },
+ "wedo-4": {
+  "goal": "We decide: is Khalid right? True or False.",
+  "steps": [
+   "Count on from 3: 3, 4, 5.",
+   "After 4 comes 5.",
+   "Khalid says 6 after 4. Khalid skips 5.",
+   "So it is False. Circle False."
+  ],
+  "why": "5 comes after 4, and Khalid did not say 5.",
+  "say": [
+   "After 4 comes 5.",
+   "Khalid skips 5.",
+   "It is False."
+  ],
+  "answer": "False. Khalid skips 5."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 6.",
+   "Jump 1 box each time. Say each number.",
+   "7, 8, 9, 10.",
+   "So the missing numbers are 7, 8, 9, 10."
+  ],
+  "why": "Each number is 1 more than the one before: 6, 7, 8, 9, 10.",
+  "say": [
+   "I start at 6.",
+   "I count on.",
+   "6, 7, 8, 9, 10."
+  ],
+  "answer": "The missing numbers are 7, 8, 9, 10."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 2.",
+   "Jump 1 box each time. Say each number.",
+   "Say 3, 4, 5. Then 1 more.",
+   "So the missing numbers are 3, 4, 5, 6."
+  ],
+  "why": "Each number is 1 more than the one before: 2, 3, 4, 5, 6.",
+  "say": [
+   "I start at 2.",
+   "I count on.",
+   "2, 3, 4, 5, 6."
+  ],
+  "answer": "The missing numbers are 3, 4, 5, 6.",
+  "keep": [{"k": "gk", "p": [["trk", ["2", "?", "", "", ""], {"now": 0}]]}, {"k": "gk", "p": [["trk", ["2", "?", "", "", ""], {"j": "+1"}]]}, {"k": "gk", "p": [["trk", ["2", "3", "4", "5", "?"], {"j": "+1"}]]}, {"k": "gk", "p": [["trk", ["2", "3", "4", "5", "6"], {}]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 7.",
+   "Jump 1 box each time. Say each number.",
+   "8, 9, 10.",
+   "So the missing numbers are 8, 9, 10."
+  ],
+  "why": "Each number is 1 more than the one before: 7, 8, 9, 10.",
+  "say": [
+   "I start at 7.",
+   "I count on.",
+   "7, 8, 9, 10."
+  ],
+  "answer": "The missing numbers are 8, 9, 10."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 3.",
+   "Jump 1 box each time. Say each number.",
+   "4, 5, 6, 7.",
+   "So the missing numbers are 4, 5, 6, 7."
+  ],
+  "why": "Each number is 1 more than the one before: 3, 4, 5, 6, 7.",
+  "say": [
+   "I start at 3.",
+   "I count on.",
+   "3, 4, 5, 6, 7."
+  ],
+  "answer": "The missing numbers are 4, 5, 6, 7."
+ },
+ "youdo-3": {
+  "goal": "We find: the number after 4.",
+  "steps": [
+   "Say 4. Do not count from 1.",
+   "Add 1 counter. Say the next number: 5.",
+   "So the number after 4 is 5."
+  ],
+  "why": "4 and 1 more is 5.",
+  "say": [
+   "1 more is the number after.",
+   "4 and 1 more is 5."
+  ],
+  "answer": "The number after 4 is 5."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Start at 4.",
+   "Jump 1 box each time. Say each number.",
+   "5, 6, 7, 8, 9, 10.",
+   "So the missing numbers are 5, 6, 7, 8, 9, 10."
+  ],
+  "why": "Each number is 1 more than the one before: 4, 5, 6, 7, 8, 9, 10.",
+  "say": [
+   "I start at 4.",
+   "I count on.",
+   "4, 5, 6, 7, 8, 9, 10."
+  ],
+  "answer": "The missing numbers are 5, 6, 7, 8, 9, 10."
+ },
+ "youdo-5": {
+  "goal": "We find: where we end. Start at 2. Count on 5.",
+  "steps": [
+   "Put your finger on 2.",
+   "Jump 5 times. Count the jumps.",
+   "3, 4, 5, 6, 7.",
+   "So I end at 7."
+  ],
+  "why": "The first jump lands on 3. 5 jumps from 2 land on 7.",
+  "say": [
+   "Count on 5.",
+   "Each jump is 1 more.",
+   "2, then 3, 4, 5, 6, 7.",
+   "I end at 7."
+  ],
+  "answer": "I end at 7."
+ },
+ "youdo-6": {
+  "goal": "We find: what comes after 8?",
+  "steps": [
+   "Read 5, 6, 7, 8.",
+   "Say the next number: 9.",
+   "7 comes before 8. 10 comes after 9.",
+   "So 9 comes after 8. Circle 9."
+  ],
+  "why": "9 is the next number after 8.",
+  "say": [
+   "Numbers go in order.",
+   "After 8 comes 9."
+  ],
+  "answer": "9 comes after 8."
+ },
+ "youdo-7": {
+  "goal": "We find: the numbers after three.",
+  "steps": [
+   "three is the same as 3.",
+   "Start at 3. Count on.",
+   "4, 5, 6.",
+   "So we write 4, 5, 6."
+  ],
+  "why": "three means 3, and 4, 5, 6 come next.",
+  "say": [
+   "three is the same as 3.",
+   "3, 4, 5, 6."
+  ],
+  "answer": "We write 4, 5, 6."
+ },
+ "youdo-8": {
+  "goal": "We find: where we end. Start at 7. Count on 3.",
+  "steps": [
+   "Say 7.",
+   "Put up 3 fingers, 1 at a time.",
+   "Say a number for each finger: 8, 9, 10.",
+   "So I end at 10."
+  ],
+  "why": "The first jump lands on 8. 3 jumps from 7 land on 10.",
+  "say": [
+   "Count on 3 from 7.",
+   "7, then 8, 9, 10.",
+   "I end at 10."
+  ],
+  "answer": "I end at 10."
+ },
+ "exit-1": {
+  "goal": "We find: where we end. Start at 4. Count on 3.",
+  "steps": [
+   "Put your finger on 4.",
+   "Jump 3 times. Count the jumps.",
+   "5, 6, 7.",
+   "So I end at 7."
+  ],
+  "why": "The first jump lands on 5. 3 jumps from 4 land on 7.",
+  "say": [
+   "Count on 3 from 4.",
+   "4, then 5, 6, 7.",
+   "I end at 7."
+  ],
+  "answer": "I end at 7."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The shape on the right is round. It has no corners.",
+   "So the circle is on the right. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is on the right."
+  ],
+  "answer": "The circle is on the right."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 5 counters."
+  ],
+  "answer": "There are 5 counters."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3.",
+   "So there are 3 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 3.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 3 counters."
+  ],
+  "answer": "There are 3 counters."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is smaller, 9 or 4.",
+  "steps": [
+   "Line up 9 dots and 4 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 9 dots have no partner.",
+   "Which row runs out first? Look at its number.",
+   "So 4 is the smaller number. Circle 4."
+  ],
+  "why": "The row that runs out first has fewer dots, so 4 is less.",
+  "say": [
+   "Match each dot.",
+   "4 runs out first.",
+   "4 is smaller than 9."
+  ],
+  "answer": "4 is smaller than 9. Circle 4.",
+  "keep": [-1, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[106, -212], [122, -219], [129, -236], [129, -291], [122, -307], [106, -314], [23, -314], [6, -307], [-1, -291], [-1, -236], [6, -219], [23, -212]], "c": "y"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}]
+ },
+ "warm-3": {
+  "goal": "We find: the word for 5.",
+  "steps": [
+   "A number word is a number in letters.",
+   "Read each word: two, five, four.",
+   "Count 5 dots. Say the word.",
+   "So circle the word five."
+  ],
+  "why": "The number 5 and the word five mean the same.",
+  "say": [
+   "Read each word.",
+   "1, 2, 3, 4, 5.",
+   "This word says five."
+  ],
+  "answer": "The word for 5 is five.",
+  "pic": {
+   "fp": "1uocf2",
+   "see": [
+    ["Point to each word. Read it aloud.", {"k": "own"}],
+    ["Count 5 dots. Say the number word.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11, "lab": "5"}]]}]],
+    ["So circle the word you said.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the number after 3.",
+  "steps": [
+   "Say 1, 2, 3.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 3.",
+   "So the next number is 4. Write 4."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "1, 2, 3 ...",
+   "1 more than 3.",
+   "The next number is 4."
+  ],
+  "answer": "The next number is 4.",
+  "pic": {
+   "fp": "375x4r",
+   "see": [
+    ["Point to 1, 2, 3. Say them.", {"k": "own", "marks": [["ring", 4, 4, 208, 66]]}],
+    ["Each step is 1 more. Take 1 more step.", {"k": "own", "crop": [0, -42, 288, 118], "marks": [["path", "M42,0 Q74.0,-26 105,-2 M97,-2.5 L105,-1.5 L103.5,-10", "g"], ["t", 74.0, -26, "1 more", "g", 20], ["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 20], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 20], ["t", 249, 34, "?", "b", 30]]}],
+    ["So say the next number. Write it in the empty box.", {"k": "own", "marks": [["ring", 217, 6, 64, 62]]}]
+   ]
+  },
+  "box": ["4"]
+ },
+ "pre-2": {
+  "goal": "We find: the number 7.",
+  "steps": [
+   "Say each number: 1, 7, 4.",
+   "Count 7 dots: 1, 2, 3, 4, 5, 6, 7.",
+   "Look for the number we said last.",
+   "So circle 7. It is the number in the middle."
+  ],
+  "why": "The number 7 tells how many: seven.",
+  "say": [
+   "Say each number.",
+   "This number says seven.",
+   "I circle 7."
+  ],
+  "answer": "The number 7 is in the middle.",
+  "pic": {
+   "fp": "171d8fl",
+   "see": [
+    ["Point to each number. Say it.", {"k": "own"}],
+    ["Count the 7 dots. Say 7.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}]],
+    ["So circle the number that says how many dots.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}]]
+   ]
+  }
+ }
+}

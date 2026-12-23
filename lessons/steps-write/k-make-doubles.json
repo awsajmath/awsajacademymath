@@ -1,0 +1,472 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 2 + 2 = ?",
+  "steps": [
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "say": [
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 14 or 19.",
+  "steps": [
+   "Line up 14 dots and 19 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 19 dots have no partner.",
+   "So 19 is greater. Circle 19."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "5 dots have no partner.",
+   "19 is greater."
+  ],
+  "answer": "19 is greater. Circle 19."
+ },
+ "exit-0": {
+  "goal": "We find: double 2.",
+  "steps": [
+   "Count the group in the picture: 2. Draw 2 more, the same again.",
+   "Draw a ten frame. Draw 2 dots on top and 2 below.",
+   "Count the top row: 1, 2. Count on along the bottom row.",
+   "So double 2 is 4."
+  ],
+  "why": "Double 2 is 2 and the same 2 again.",
+  "say": [
+   "Double is the same again.",
+   "2 and 2 more.",
+   "Double 2 is 4."
+  ],
+  "answer": "Double 2 is 4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 16, 110, 52], ["fill", 372, 14, 94, 56, "w"], ["dot", 397, 43, "b"], ["dot", 441, 43, "b"]]}, {"k": "grid", "x": [0, 5], "y": [0, 2], "step": 0.5, "noax": true, "polys": [{"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[0, 0], [0, 2]], "c": "k"}, {"p": [[1, 0], [1, 2]], "c": "k"}, {"p": [[2, 0], [2, 2]], "c": "k"}, {"p": [[3, 0], [3, 2]], "c": "k"}, {"p": [[4, 0], [4, 2]], "c": "k"}, {"p": [[5, 0], [5, 2]], "c": "k"}, {"p": [[0, 0], [5, 0]], "c": "k"}, {"p": [[0, 1], [5, 1]], "c": "k"}, {"p": [[0, 2], [5, 2]], "c": "k"}], "cir": [[0.5, 1.5, 0.34, "r"], [1.5, 1.5, 0.34, "r"], [0.5, 0.5, 0.34, "b"], [1.5, 0.5, 0.34, "b"]]}, [{"k": "grid", "x": [0, 5], "y": [0, 2], "step": 0.5, "noax": true, "polys": [{"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[0, 0], [0, 2]], "c": "k"}, {"p": [[1, 0], [1, 2]], "c": "k"}, {"p": [[2, 0], [2, 2]], "c": "k"}, {"p": [[3, 0], [3, 2]], "c": "k"}, {"p": [[4, 0], [4, 2]], "c": "k"}, {"p": [[5, 0], [5, 2]], "c": "k"}, {"p": [[0, 0], [5, 0]], "c": "k"}, {"p": [[0, 1], [5, 1]], "c": "k"}, {"p": [[0, 2], [5, 2]], "c": "k"}], "cir": [[0.5, 1.5, 0.34, "r"], [1.5, 1.5, 0.34, "r"], [0.5, 0.5, 0.34, "b"], [1.5, 0.5, 0.34, "b"]]}, {"k": "gk", "p": [["eq", "1, 2, 3, [?]", 38]]}], [{"k": "grid", "x": [0, 5], "y": [0, 2], "step": 0.5, "noax": true, "polys": [{"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[0, 0], [0, 2]], "c": "k"}, {"p": [[1, 0], [1, 2]], "c": "k"}, {"p": [[2, 0], [2, 2]], "c": "k"}, {"p": [[3, 0], [3, 2]], "c": "k"}, {"p": [[4, 0], [4, 2]], "c": "k"}, {"p": [[5, 0], [5, 2]], "c": "k"}, {"p": [[0, 0], [5, 0]], "c": "k"}, {"p": [[0, 1], [5, 1]], "c": "k"}, {"p": [[0, 2], [5, 2]], "c": "k"}], "cir": [[0.5, 1.5, 0.34, "r"], [1.5, 1.5, 0.34, "r"], [0.5, 0.5, 0.34, "b"], [1.5, 0.5, 0.34, "b"]]}, {"k": "gk", "p": [["eq", "double 2 is {b:4}", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 5 + 5 and double 5.",
+  "steps": [
+   "Count the group in the picture: 5. Draw 5 more, the same again.",
+   "Draw a ten frame. Draw 5 dots on top and 5 below.",
+   "Count the top row: 5. Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10. Double 5 is 10."
+  ],
+  "why": "Double 5 is 5 and the same 5 again.",
+  "say": [
+   "Double is the same again.",
+   "5 and 5 more.",
+   "Double 5 is 10."
+  ],
+  "answer": "5 + 5 = 10. Double 5 is 10."
+ },
+ "ido-0": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 means 3 and 3 more.",
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "Count the top row: 3. Then count on along the bottom row.",
+   "So double 3 is 6."
+  ],
+  "why": "Double 3 is 3 and the same 3 again.",
+  "say": [
+   "Double is the same again.",
+   "3 and 3 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6.",
+  "keep": [{"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}]
+ },
+ "wedo-0": {
+  "goal": "We find: 4 + 4 and double 4.",
+  "steps": [
+   "Count the group in the picture: 4. Draw 4 more, the same again.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
+   "So 4 + 4 = 8. Double 4 is 8."
+  ],
+  "why": "Double 4 is 4 and the same 4 again.",
+  "say": [
+   "Double is the same again.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "4 + 4 = 8. Double 4 is 8."
+ },
+ "youdo-0": {
+  "goal": "We find: double 2.",
+  "steps": [
+   "Count the group in the picture: 2. Draw 2 more, the same again.",
+   "Draw a ten frame. Draw 2 dots on top and 2 below.",
+   "Count the top row: 2. Then count on along the bottom row.",
+   "So double 2 is 4."
+  ],
+  "why": "Double 2 is 2 and the same 2 again.",
+  "say": [
+   "Double is the same again.",
+   "2 and 2 more.",
+   "Double 2 is 4."
+  ],
+  "answer": "Double 2 is 4.",
+  "keep": [{"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2} = [4]", 44]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 means 4 and 4 more.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
+   "So double 4 is 8."
+  ],
+  "why": "Double 4 is 4 and the same 4 again.",
+  "say": [
+   "Double is the same again.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ },
+ "youdo-2": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Count the group in the picture: 3. Draw 3 more, the same again.",
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "Count the top row: 3. Count on along the bottom row: 4, 5, 6.",
+   "So double 3 is 6."
+  ],
+  "why": "Double 3 is 3 and the same 3 again.",
+  "say": [
+   "Double is the same again.",
+   "3 and 3 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6."
+ },
+ "youdo-4": {
+  "goal": "We find: double 7.",
+  "steps": [
+   "Count the group in the picture: 7. Draw 7 more, the same again.",
+   "Draw 2 ten frames, one under the other. Draw 7 dots in each.",
+   "Count the top frame: 7. Count on in the bottom frame: 8, 9, 10, 11, 12, 13, 14.",
+   "So double 7 is 14."
+  ],
+  "why": "Double 7 is 7 and the same 7 again.",
+  "say": [
+   "Double is the same again.",
+   "7 and 7 more.",
+   "Double 7 is 14."
+  ],
+  "answer": "Double 7 is 14."
+ },
+ "youdo-5": {
+  "goal": "We find: the same number twice that makes 8.",
+  "steps": [
+   "Draw a box with 2 equal parts.",
+   "Draw the 8 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
+   "So write 4 in both boxes: 4 + 4 = 8."
+  ],
+  "why": "Double means 2 equal parts, and 1 part of 8 is the number. Check: double 4 is 4 + 4 = 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "Double 4 is 8."
+  ],
+  "answer": "4 + 4 = 8.",
+  "keep": [0, {"k": "gk", "p": [["grp", 2, 4, {"k": "box", "c": ["r", "b"]}]]}, 2, {"k": "gk", "p": [["grp", 2, 4, {"k": "box", "c": ["r", "b"], "lab": "4"}], ["eq", "[4] + [4] = 8", 44]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: double 10.",
+  "steps": [
+   "Draw 1 stick for 10. Draw the same again.",
+   "Count in tens: 10, and 1 more ten.",
+   "So double 10 is 20."
+  ],
+  "why": "Double means the same again: 1 ten and 1 ten more is 2 tens.",
+  "say": [
+   "10 and 10 more.",
+   "I count in tens.",
+   "Double 10 is 20."
+  ],
+  "answer": "Double 10 is 20.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 1, 0]}], ["eq", "{r:10} + {b:10} = [?]", 44]]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 1, 0]}], ["eq", "{r:10} + {b:10} = [20]", 44]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: how many cookies there were first.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10.",
+   "Draw a box with 2 equal parts.",
+   "Draw the 10 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
+   "So there were 5 cookies first. Double 5 is 10."
+  ],
+  "why": "Double means 2 equal parts, and 1 part of 10 is the number. Check: double 5 is 5 + 5 = 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "Double 5 is 10."
+  ],
+  "answer": "5. Double 5 is 10."
+ },
+ "warm-0": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "Start at one end.",
+   "Touch each cube one time. Say one number each time.",
+   "The last number tells how many.",
+   "So 1, 2, 3, 4, 5, 6, 7. There are 7 cubes."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "The last number is 7.",
+   "There are 7 cubes."
+  ],
+  "answer": "There are 7 cubes.",
+  "pic": {
+   "fp": "j28zmn",
+   "see": [
+    ["Touch the first cube. Say 1.", {"k": "own", "marks": [["t", 21.0, 21.0, "1", "k", 30]]}],
+    ["Touch each cube one time. Count on.", {"k": "own", "marks": [["t", 21.0, 21.0, "1", "k", 30], ["t", 55.0, 21.0, "2", "k", 30], ["t", 89.0, 21.0, "3", "k", 30], ["t", 123.0, 21.0, "4", "k", 30]]}],
+    ["So count to the end. Write the last number.", {"k": "own", "marks": [["t", 21.0, 21.0, "1", "k", 30], ["t", 55.0, 21.0, "2", "k", 30], ["t", 89.0, 21.0, "3", "k", 30], ["t", 123.0, 21.0, "4", "k", 30], ["t", 225.0, 21.0, "?", "k", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 21.0, 21.0, "1", "k", 30]]},
+    {"k": "own", "marks": [["t", 21.0, 21.0, "1", "k", 30], ["t", 55.0, 21.0, "2", "k", 30], ["t", 89.0, 21.0, "3", "k", 30], ["t", 123.0, 21.0, "4", "k", 30]]},
+    {"k": "own", "marks": [["t", 21.0, 21.0, "1", "k", 30], ["t", 55.0, 21.0, "2", "k", 30], ["t", 89.0, 21.0, "3", "k", 30], ["t", 123.0, 21.0, "4", "k", 30], ["t", 225.0, 21.0, "?", "k", 30]]},
+    [{"k": "own", "marks": [["t", 21, 21, "1", "k", 30], ["t", 55, 21, "2", "k", 30], ["t", 89, 21, "3", "k", 30], ["t", 123, 21, "4", "k", 30], ["t", 157, 21, "5", "k", 30], ["t", 191, 21, "6", "k", 30], ["t", 225, 21, "7", "k", 30]]}, {"k": "gk", "p": [["eq", "{b:7} cubes", 40]]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the number after 49.",
+  "steps": [
+   "Read 47, 48, 49.",
+   "49 is 4 tens and 9 ones.",
+   "Add 1 more: 10 ones make a new ten.",
+   "So 4 tens and 1 new ten make 5 tens. Write 50."
+  ],
+  "why": "After 9 ones comes a new ten.",
+  "say": [
+   "49, then a new ten.",
+   "5 tens is 50."
+  ],
+  "answer": "50 comes after 49.",
+  "pic": {
+   "fp": "1aau7e",
+   "see": [
+    ["Point and read: 47, 48, 49.", {"k": "own"}],
+    ["49 is 4 tens and 9 ones.", [{"k": "own", "marks": [["ring", 129, 5, 60, 56]], "h": 120}, {"k": "gk", "p": [["b10", 0, 4, 9]]}]],
+    ["So add 1 more. The ones make a new ten. Write the number.", [{"k": "own", "marks": [["t", 221, 33, "?", "b", 34]], "h": 120}, {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1]}]]}]]
+   ]
+  },
+  "fill": ["50"]
+ },
+ "pre-0": {
+  "goal": "We decide: are the 2 groups equal?",
+  "steps": [
+   "Count plate 1: 3 apples.",
+   "Count plate 2: 2 apples.",
+   "3 and 2 are not the same number.",
+   "So the answer is No. The groups are not equal."
+  ],
+  "why": "Equal groups have the same number.",
+  "say": [
+   "Equal means the same number.",
+   "3 and 2 are not the same.",
+   "The groups are not equal."
+  ],
+  "answer": "No. The groups are not equal.",
+  "pic": {
+   "fp": "16xy2sa",
+   "see": [
+    ["Look at each plate. Count the apples.", {"k": "own"}],
+    ["Match 1 with 1. Is an apple left over?", [{"k": "own", "h": 160}, {"k": "own", "marks": [["fill", -50, -50, 740, 224, "w"], ["line", 150, 30, 150, 92, "k"], ["line", 206, 30, 206, 92, "k"], ["t", 62, 30, "plate 1", "k", 24], ["dot", 150, 30, "r"], ["path", "M132.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "r"], ["path", "M137.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "r"], ["path", "M142.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "r"], ["dot", 206, 30, "r"], ["path", "M188.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "r"], ["path", "M193.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "r"], ["path", "M198.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "r"], ["dot", 262, 30, "r"], ["path", "M244.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "r"], ["path", "M249.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "r"], ["path", "M254.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "r"], ["t", 62, 92, "plate 2", "k", 24], ["dot", 150, 92, "r"], ["path", "M132.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "r"], ["path", "M137.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "r"], ["path", "M142.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "r"], ["dot", 206, 92, "r"], ["path", "M188.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "r"], ["path", "M193.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "r"], ["path", "M198.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "r"]], "crop": [0, 0, 640, 124]}]],
+    ["So are the groups equal? Say Yes or No.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many fingers.",
+  "steps": [
+   "The first hand has 4 fingers.",
+   "The next hand has 3 fingers.",
+   "Start at 4. Count on 3.",
+   "So 5, 6, 7. There are 7 fingers."
+  ],
+  "why": "Keep 4 in your head. Count on the other fingers.",
+  "say": [
+   "4, then 5, 6, 7.",
+   "There are 7 fingers."
+  ],
+  "answer": "There are 7 fingers.",
+  "pic": {
+   "fp": "9jeyx3",
+   "see": [
+    ["Look at the first hand. Count the fingers.", {"k": "own", "marks": [["t", 31, 92, "4", "r", 36]], "crop": [-4, -2, 136, 106]}],
+    ["Start at 4. Count on with the next hand.", {"k": "own", "marks": [["t", 31, 92, "4", "r", 36], ["t", 96, 92, "5, 6, ...", "b", 36]], "crop": [-4, -2, 136, 106]}],
+    ["So say the last number. Write it.", {"k": "own", "marks": [["t", 31, 92, "4", "r", 36], ["t", 96, 92, "5, 6, ?", "b", 36]], "crop": [-4, -2, 136, 106]}]
+   ]
+  },
+  "fill": ["7"]
+ },
+ "wedo-1": {
+  "goal": "We find: the addition for each double.",
+  "steps": [
+   "Double 3 is 3 and 3. Find 3 + 3.",
+   "Double 5 is 5 and 5. Find 5 + 5.",
+   "Double 2 is 2 and 2. Find 2 + 2.",
+   "So draw 3 lines: Double 3 to 3 + 3, Double 5 to 5 + 5, Double 2 to 2 + 2."
+  ],
+  "why": "A double is a number added to itself.",
+  "say": [
+   "The same number, 2 times.",
+   "Double 3 is 3 and 3.",
+   "Double 5 is 5 and 5.",
+   "Double 2 is 2 and 2."
+  ],
+  "answer": "Double 3 is 3 + 3. Double 5 is 5 + 5. Double 2 is 2 + 2.",
+  "pic": {
+   "fp": "ws6g8z",
+   "make": [
+    ["Make 2 towers of 3. This is Double 3.", {"k": "own", "marks": [["fill", -50, -50, 740, 278, "w"], ["fill", 190, 94, 44, 44, "g"], ["fill", 190, 94, 44, 44, "g"], ["path", "M190,94 h44 v44 h-44 Z", "k"], ["fill", 190, 50, 44, 44, "g"], ["fill", 190, 50, 44, 44, "g"], ["path", "M190,50 h44 v44 h-44 Z", "k"], ["fill", 190, 6, 44, 44, "g"], ["fill", 190, 6, 44, 44, "g"], ["path", "M190,6 h44 v44 h-44 Z", "k"], ["t", 212.0, 162, "3", "k", 30], ["fill", 406, 94, 44, 44, "y"], ["fill", 406, 94, 44, 44, "y"], ["path", "M406,94 h44 v44 h-44 Z", "k"], ["fill", 406, 50, 44, 44, "y"], ["fill", 406, 50, 44, 44, "y"], ["path", "M406,50 h44 v44 h-44 Z", "k"], ["fill", 406, 6, 44, 44, "y"], ["fill", 406, 6, 44, 44, "y"], ["path", "M406,6 h44 v44 h-44 Z", "k"], ["t", 428.0, 162, "3", "k", 30]], "crop": [0, 0, 640, 178]}],
+    ["Make 2 towers of 5. This is Double 5.", {"k": "own", "marks": [["fill", -50, -50, 740, 366, "w"], ["fill", 190, 182, 44, 44, "g"], ["fill", 190, 182, 44, 44, "g"], ["path", "M190,182 h44 v44 h-44 Z", "k"], ["fill", 190, 138, 44, 44, "g"], ["fill", 190, 138, 44, 44, "g"], ["path", "M190,138 h44 v44 h-44 Z", "k"], ["fill", 190, 94, 44, 44, "g"], ["fill", 190, 94, 44, 44, "g"], ["path", "M190,94 h44 v44 h-44 Z", "k"], ["fill", 190, 50, 44, 44, "g"], ["fill", 190, 50, 44, 44, "g"], ["path", "M190,50 h44 v44 h-44 Z", "k"], ["fill", 190, 6, 44, 44, "g"], ["fill", 190, 6, 44, 44, "g"], ["path", "M190,6 h44 v44 h-44 Z", "k"], ["t", 212.0, 250, "5", "k", 30], ["fill", 406, 182, 44, 44, "y"], ["fill", 406, 182, 44, 44, "y"], ["path", "M406,182 h44 v44 h-44 Z", "k"], ["fill", 406, 138, 44, 44, "y"], ["fill", 406, 138, 44, 44, "y"], ["path", "M406,138 h44 v44 h-44 Z", "k"], ["fill", 406, 94, 44, 44, "y"], ["fill", 406, 94, 44, 44, "y"], ["path", "M406,94 h44 v44 h-44 Z", "k"], ["fill", 406, 50, 44, 44, "y"], ["fill", 406, 50, 44, 44, "y"], ["path", "M406,50 h44 v44 h-44 Z", "k"], ["fill", 406, 6, 44, 44, "y"], ["fill", 406, 6, 44, 44, "y"], ["path", "M406,6 h44 v44 h-44 Z", "k"], ["t", 428.0, 250, "5", "k", 30]], "crop": [0, 0, 640, 266]}],
+    ["Make 2 towers of 2. This is Double 2.", {"k": "own", "marks": [["fill", -50, -50, 740, 234, "w"], ["fill", 190, 50, 44, 44, "g"], ["fill", 190, 50, 44, 44, "g"], ["path", "M190,50 h44 v44 h-44 Z", "k"], ["fill", 190, 6, 44, 44, "g"], ["fill", 190, 6, 44, 44, "g"], ["path", "M190,6 h44 v44 h-44 Z", "k"], ["t", 212.0, 118, "2", "k", 30], ["fill", 406, 50, 44, 44, "y"], ["fill", 406, 50, 44, 44, "y"], ["path", "M406,50 h44 v44 h-44 Z", "k"], ["fill", 406, 6, 44, 44, "y"], ["fill", 406, 6, 44, 44, "y"], ["path", "M406,6 h44 v44 h-44 Z", "k"], ["t", 428.0, 118, "2", "k", 30]], "crop": [0, 0, 640, 134]}]
+   ],
+   "see": [
+    ["Look at the cards. A double is the same number 2 times.", {"k": "own"}],
+    ["Read Double 3. Look for 3 and 3.", [{"k": "own", "marks": [["ring", 3, 3, 196, 64]], "h": 210, "crop": [-2, -4, 566, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["fill", 292, 6, 40, 40, "g"], ["fill", 292, 6, 40, 40, "g"], ["path", "M292,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "3", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["fill", 292, 56, 40, 40, "y"], ["fill", 292, 56, 40, 40, "y"], ["path", "M292,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "3", "k", 30]], "crop": [0, 0, 640, 108]}]],
+    ["Read Double 5. Look for 5 and 5.", [{"k": "own", "marks": [["ring", 3, 77, 196, 64]], "h": 210, "crop": [-2, -4, 566, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["fill", 292, 6, 40, 40, "g"], ["fill", 292, 6, 40, 40, "g"], ["path", "M292,6 h40 v40 h-40 Z", "k"], ["fill", 338, 6, 40, 40, "g"], ["fill", 338, 6, 40, 40, "g"], ["path", "M338,6 h40 v40 h-40 Z", "k"], ["fill", 384, 6, 40, 40, "g"], ["fill", 384, 6, 40, 40, "g"], ["path", "M384,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "5", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["fill", 292, 56, 40, 40, "y"], ["fill", 292, 56, 40, 40, "y"], ["path", "M292,56 h40 v40 h-40 Z", "k"], ["fill", 338, 56, 40, 40, "y"], ["fill", 338, 56, 40, 40, "y"], ["path", "M338,56 h40 v40 h-40 Z", "k"], ["fill", 384, 56, 40, 40, "y"], ["fill", 384, 56, 40, 40, "y"], ["path", "M384,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "5", "k", 30]], "crop": [0, 0, 640, 108]}]],
+    ["Read Double 2. Look for 2 and 2.", [{"k": "own", "marks": [["ring", 3, 151, 196, 64]], "h": 210, "crop": [-2, -4, 566, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "2", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "2", "k", 30]], "crop": [0, 0, 640, 108]}]],
+    ["So draw a line from each double to its match.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 3, 3, 196, 64]], "h": 210, "crop": [-2, -4, 566, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["fill", 292, 6, 40, 40, "g"], ["fill", 292, 6, 40, 40, "g"], ["path", "M292,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "3", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["fill", 292, 56, 40, 40, "y"], ["fill", 292, 56, 40, 40, "y"], ["path", "M292,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "3", "k", 30]], "crop": [0, 0, 640, 146]}],
+    [{"k": "own", "marks": [["ring", 3, 77, 196, 64]], "h": 210, "crop": [-2, -4, 566, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["fill", 292, 6, 40, 40, "g"], ["fill", 292, 6, 40, 40, "g"], ["path", "M292,6 h40 v40 h-40 Z", "k"], ["fill", 338, 6, 40, 40, "g"], ["fill", 338, 6, 40, 40, "g"], ["path", "M338,6 h40 v40 h-40 Z", "k"], ["fill", 384, 6, 40, 40, "g"], ["fill", 384, 6, 40, 40, "g"], ["path", "M384,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "5", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["fill", 292, 56, 40, 40, "y"], ["fill", 292, 56, 40, 40, "y"], ["path", "M292,56 h40 v40 h-40 Z", "k"], ["fill", 338, 56, 40, 40, "y"], ["fill", 338, 56, 40, 40, "y"], ["path", "M338,56 h40 v40 h-40 Z", "k"], ["fill", 384, 56, 40, 40, "y"], ["fill", 384, 56, 40, 40, "y"], ["path", "M384,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "5", "k", 30]], "crop": [0, 0, 640, 146]}],
+    [{"k": "own", "marks": [["ring", 3, 151, 196, 64]], "h": 210, "crop": [-2, -4, 566, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "2", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "2", "k", 30]], "crop": [0, 0, 640, 146]}],
+    {"k": "own", "marks": [["line", 208, 35, 354, 183, "b"], ["line", 208, 109, 354, 35, "r"], ["line", 208, 183, 354, 109, "g"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the addition for each double.",
+  "steps": [
+   "Double 1 is 1 and 1. Find 1 + 1.",
+   "Double 4 is 4 and 4. Find 4 + 4.",
+   "Double 6 is 6 and 6. Find 6 + 6.",
+   "So draw 3 lines: Double 1 to 1 + 1, Double 4 to 4 + 4, Double 6 to 6 + 6."
+  ],
+  "why": "A double is a number added to itself.",
+  "say": [
+   "The same number, 2 times.",
+   "Double 1 is 1 and 1.",
+   "Double 4 is 4 and 4.",
+   "Double 6 is 6 and 6."
+  ],
+  "answer": "Double 1 is 1 + 1. Double 4 is 4 + 4. Double 6 is 6 + 6.",
+  "pic": {
+   "fp": "ws6g8z",
+   "make": [
+    ["Make 2 towers of 1. This is Double 1.", {"k": "own", "marks": [["fill", -50, -50, 740, 190, "w"], ["fill", 190, 6, 44, 44, "g"], ["fill", 190, 6, 44, 44, "g"], ["path", "M190,6 h44 v44 h-44 Z", "k"], ["t", 212.0, 74, "1", "k", 30], ["fill", 406, 6, 44, 44, "y"], ["fill", 406, 6, 44, 44, "y"], ["path", "M406,6 h44 v44 h-44 Z", "k"], ["t", 428.0, 74, "1", "k", 30]], "crop": [0, 0, 640, 90]}],
+    ["Make 2 towers of 4. This is Double 4.", {"k": "own", "marks": [["fill", -50, -50, 740, 322, "w"], ["fill", 190, 138, 44, 44, "g"], ["fill", 190, 138, 44, 44, "g"], ["path", "M190,138 h44 v44 h-44 Z", "k"], ["fill", 190, 94, 44, 44, "g"], ["fill", 190, 94, 44, 44, "g"], ["path", "M190,94 h44 v44 h-44 Z", "k"], ["fill", 190, 50, 44, 44, "g"], ["fill", 190, 50, 44, 44, "g"], ["path", "M190,50 h44 v44 h-44 Z", "k"], ["fill", 190, 6, 44, 44, "g"], ["fill", 190, 6, 44, 44, "g"], ["path", "M190,6 h44 v44 h-44 Z", "k"], ["t", 212.0, 206, "4", "k", 30], ["fill", 406, 138, 44, 44, "y"], ["fill", 406, 138, 44, 44, "y"], ["path", "M406,138 h44 v44 h-44 Z", "k"], ["fill", 406, 94, 44, 44, "y"], ["fill", 406, 94, 44, 44, "y"], ["path", "M406,94 h44 v44 h-44 Z", "k"], ["fill", 406, 50, 44, 44, "y"], ["fill", 406, 50, 44, 44, "y"], ["path", "M406,50 h44 v44 h-44 Z", "k"], ["fill", 406, 6, 44, 44, "y"], ["fill", 406, 6, 44, 44, "y"], ["path", "M406,6 h44 v44 h-44 Z", "k"], ["t", 428.0, 206, "4", "k", 30]], "crop": [0, 0, 640, 222]}],
+    ["Make 2 towers of 6. This is Double 6.", {"k": "own", "marks": [["fill", -50, -50, 740, 410, "w"], ["fill", 190, 226, 44, 44, "g"], ["fill", 190, 226, 44, 44, "g"], ["path", "M190,226 h44 v44 h-44 Z", "k"], ["fill", 190, 182, 44, 44, "g"], ["fill", 190, 182, 44, 44, "g"], ["path", "M190,182 h44 v44 h-44 Z", "k"], ["fill", 190, 138, 44, 44, "g"], ["fill", 190, 138, 44, 44, "g"], ["path", "M190,138 h44 v44 h-44 Z", "k"], ["fill", 190, 94, 44, 44, "g"], ["fill", 190, 94, 44, 44, "g"], ["path", "M190,94 h44 v44 h-44 Z", "k"], ["fill", 190, 50, 44, 44, "g"], ["fill", 190, 50, 44, 44, "g"], ["path", "M190,50 h44 v44 h-44 Z", "k"], ["fill", 190, 6, 44, 44, "g"], ["fill", 190, 6, 44, 44, "g"], ["path", "M190,6 h44 v44 h-44 Z", "k"], ["t", 212.0, 294, "6", "k", 30], ["fill", 406, 226, 44, 44, "y"], ["fill", 406, 226, 44, 44, "y"], ["path", "M406,226 h44 v44 h-44 Z", "k"], ["fill", 406, 182, 44, 44, "y"], ["fill", 406, 182, 44, 44, "y"], ["path", "M406,182 h44 v44 h-44 Z", "k"], ["fill", 406, 138, 44, 44, "y"], ["fill", 406, 138, 44, 44, "y"], ["path", "M406,138 h44 v44 h-44 Z", "k"], ["fill", 406, 94, 44, 44, "y"], ["fill", 406, 94, 44, 44, "y"], ["path", "M406,94 h44 v44 h-44 Z", "k"], ["fill", 406, 50, 44, 44, "y"], ["fill", 406, 50, 44, 44, "y"], ["path", "M406,50 h44 v44 h-44 Z", "k"], ["fill", 406, 6, 44, 44, "y"], ["fill", 406, 6, 44, 44, "y"], ["path", "M406,6 h44 v44 h-44 Z", "k"], ["t", 428.0, 294, "6", "k", 30]], "crop": [0, 0, 640, 310]}]
+   ],
+   "see": [
+    ["Look at the cards. A double is the same number 2 times.", {"k": "own"}],
+    ["Read Double 1. Look for 1 and 1.", [{"k": "own", "marks": [["ring", 3, 3, 134, 64]], "h": 210, "crop": [-2, -4, 342, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "1", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "1", "k", 30]], "crop": [0, 0, 640, 108]}]],
+    ["Read Double 4. Look for 4 and 4.", [{"k": "own", "marks": [["ring", 3, 77, 134, 64]], "h": 210, "crop": [-2, -4, 342, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["fill", 292, 6, 40, 40, "g"], ["fill", 292, 6, 40, 40, "g"], ["path", "M292,6 h40 v40 h-40 Z", "k"], ["fill", 338, 6, 40, 40, "g"], ["fill", 338, 6, 40, 40, "g"], ["path", "M338,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "4", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["fill", 292, 56, 40, 40, "y"], ["fill", 292, 56, 40, 40, "y"], ["path", "M292,56 h40 v40 h-40 Z", "k"], ["fill", 338, 56, 40, 40, "y"], ["fill", 338, 56, 40, 40, "y"], ["path", "M338,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "4", "k", 30]], "crop": [0, 0, 640, 108]}]],
+    ["Read Double 6. Look for 6 and 6.", [{"k": "own", "marks": [["ring", 3, 151, 134, 64]], "h": 210, "crop": [-2, -4, 342, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["fill", 292, 6, 40, 40, "g"], ["fill", 292, 6, 40, 40, "g"], ["path", "M292,6 h40 v40 h-40 Z", "k"], ["fill", 338, 6, 40, 40, "g"], ["fill", 338, 6, 40, 40, "g"], ["path", "M338,6 h40 v40 h-40 Z", "k"], ["fill", 384, 6, 40, 40, "g"], ["fill", 384, 6, 40, 40, "g"], ["path", "M384,6 h40 v40 h-40 Z", "k"], ["fill", 430, 6, 40, 40, "g"], ["fill", 430, 6, 40, 40, "g"], ["path", "M430,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "6", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["fill", 292, 56, 40, 40, "y"], ["fill", 292, 56, 40, 40, "y"], ["path", "M292,56 h40 v40 h-40 Z", "k"], ["fill", 338, 56, 40, 40, "y"], ["fill", 338, 56, 40, 40, "y"], ["path", "M338,56 h40 v40 h-40 Z", "k"], ["fill", 384, 56, 40, 40, "y"], ["fill", 384, 56, 40, 40, "y"], ["path", "M384,56 h40 v40 h-40 Z", "k"], ["fill", 430, 56, 40, 40, "y"], ["fill", 430, 56, 40, 40, "y"], ["path", "M430,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "6", "k", 30]], "crop": [0, 0, 640, 108]}]],
+    ["So draw a line from each double to its match.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 3, 3, 134, 64]], "h": 210, "crop": [-2, -4, 342, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "1", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "1", "k", 30]], "crop": [0, 0, 640, 146]}],
+    [{"k": "own", "marks": [["ring", 3, 77, 134, 64]], "h": 210, "crop": [-2, -4, 342, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["fill", 292, 6, 40, 40, "g"], ["fill", 292, 6, 40, 40, "g"], ["path", "M292,6 h40 v40 h-40 Z", "k"], ["fill", 338, 6, 40, 40, "g"], ["fill", 338, 6, 40, 40, "g"], ["path", "M338,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "4", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["fill", 292, 56, 40, 40, "y"], ["fill", 292, 56, 40, 40, "y"], ["path", "M292,56 h40 v40 h-40 Z", "k"], ["fill", 338, 56, 40, 40, "y"], ["fill", 338, 56, 40, 40, "y"], ["path", "M338,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "4", "k", 30]], "crop": [0, 0, 640, 146]}],
+    [{"k": "own", "marks": [["ring", 3, 151, 134, 64]], "h": 210, "crop": [-2, -4, 342, 226]}, {"k": "own", "marks": [["fill", -50, -50, 740, 208, "w"], ["fill", 200, 6, 40, 40, "g"], ["fill", 200, 6, 40, 40, "g"], ["path", "M200,6 h40 v40 h-40 Z", "k"], ["fill", 246, 6, 40, 40, "g"], ["fill", 246, 6, 40, 40, "g"], ["path", "M246,6 h40 v40 h-40 Z", "k"], ["fill", 292, 6, 40, 40, "g"], ["fill", 292, 6, 40, 40, "g"], ["path", "M292,6 h40 v40 h-40 Z", "k"], ["fill", 338, 6, 40, 40, "g"], ["fill", 338, 6, 40, 40, "g"], ["path", "M338,6 h40 v40 h-40 Z", "k"], ["fill", 384, 6, 40, 40, "g"], ["fill", 384, 6, 40, 40, "g"], ["path", "M384,6 h40 v40 h-40 Z", "k"], ["fill", 430, 6, 40, 40, "g"], ["fill", 430, 6, 40, 40, "g"], ["path", "M430,6 h40 v40 h-40 Z", "k"], ["t", 150, 26, "6", "k", 30], ["fill", 200, 56, 40, 40, "y"], ["fill", 200, 56, 40, 40, "y"], ["path", "M200,56 h40 v40 h-40 Z", "k"], ["fill", 246, 56, 40, 40, "y"], ["fill", 246, 56, 40, 40, "y"], ["path", "M246,56 h40 v40 h-40 Z", "k"], ["fill", 292, 56, 40, 40, "y"], ["fill", 292, 56, 40, 40, "y"], ["path", "M292,56 h40 v40 h-40 Z", "k"], ["fill", 338, 56, 40, 40, "y"], ["fill", 338, 56, 40, 40, "y"], ["path", "M338,56 h40 v40 h-40 Z", "k"], ["fill", 384, 56, 40, 40, "y"], ["fill", 384, 56, 40, 40, "y"], ["path", "M384,56 h40 v40 h-40 Z", "k"], ["fill", 430, 56, 40, 40, "y"], ["fill", 430, 56, 40, 40, "y"], ["path", "M430,56 h40 v40 h-40 Z", "k"], ["t", 150, 76, "6", "k", 30]], "crop": [0, 0, 640, 146]}],
+    {"k": "own", "marks": [["line", 146, 35, 192, 109, "b"], ["line", 146, 109, 192, 183, "r"], ["line", 146, 183, 192, 35, "g"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is it a double?",
+  "steps": [
+   "Count plate 1: 4 cookies.",
+   "Count plate 2: 3 cookies.",
+   "A double is the same number 2 times.",
+   "So it is not a double. Circle No. 4 and 3 are not the same."
+  ],
+  "why": "A double needs the same number on each plate.",
+  "say": [
+   "A double is the same number.",
+   "4 and 3 are not the same.",
+   "It is not a double."
+  ],
+  "answer": "No. 4 and 3 are not the same.",
+  "pic": {
+   "fp": "hp44o4",
+   "make": [
+    ["Put 4 counters in a row for plate 1.", {"k": "own", "marks": [["fill", -50, -50, 740, 162, "w"], ["t", 62, 30, "plate 1", "k", 24], ["dot", 150, 30, "o"], ["path", "M132.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M137.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M142.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 206, 30, "o"], ["path", "M188.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M193.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M198.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 262, 30, "o"], ["path", "M244.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M249.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M254.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 318, 30, "o"], ["path", "M300.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M305.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M310.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"]], "crop": [0, 0, 640, 62]}],
+    ["Put 3 counters under them for plate 2.", {"k": "own", "marks": [["fill", -50, -50, 740, 224, "w"], ["t", 62, 30, "plate 1", "k", 24], ["dot", 150, 30, "o"], ["path", "M132.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M137.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M142.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 206, 30, "o"], ["path", "M188.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M193.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M198.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 262, 30, "o"], ["path", "M244.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M249.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M254.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 318, 30, "o"], ["path", "M300.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M305.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M310.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["t", 62, 92, "plate 2", "k", 24], ["dot", 150, 92, "o"], ["path", "M132.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M137.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M142.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 206, 92, "o"], ["path", "M188.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M193.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M198.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 262, 92, "o"], ["path", "M244.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M249.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M254.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"]], "crop": [0, 0, 640, 124]}],
+    ["Match 1 with 1. Is a counter left over?", {"k": "own", "marks": [["fill", -50, -50, 740, 224, "w"], ["line", 150, 30, 150, 92, "k"], ["line", 206, 30, 206, 92, "k"], ["line", 262, 30, 262, 92, "k"], ["t", 62, 30, "plate 1", "k", 24], ["dot", 150, 30, "o"], ["path", "M132.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M137.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M142.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 206, 30, "o"], ["path", "M188.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M193.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M198.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 262, 30, "o"], ["path", "M244.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M249.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M254.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 318, 30, "o"], ["path", "M300.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M305.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M310.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["t", 62, 92, "plate 2", "k", 24], ["dot", 150, 92, "o"], ["path", "M132.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M137.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M142.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 206, 92, "o"], ["path", "M188.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M193.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M198.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 262, 92, "o"], ["path", "M244.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M249.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M254.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"]], "crop": [0, 0, 640, 124]}]
+   ],
+   "see": [
+    ["Look at the 2 plates. Count the cookies.", {"k": "own", "marks": [["t", 64, 146, "4", "k", 34], ["t", 198, 146, "3", "k", 34]], "crop": [0, 0, 262, 164]}],
+    ["A double is the same number 2 times.", [{"k": "own", "marks": [["t", 64, 146, "4", "k", 34], ["t", 198, 146, "3", "k", 34]], "h": 200, "crop": [0, 0, 262, 164]}, {"k": "cards", "items": [["2 and 2", "a double"], ["5 and 5", "a double"]]}]],
+    ["Put the cookies in rows. Match 1 with 1.", [{"k": "own", "h": 170}, {"k": "own", "marks": [["fill", -50, -50, 740, 224, "w"], ["line", 150, 30, 150, 92, "k"], ["line", 206, 30, 206, 92, "k"], ["line", 262, 30, 262, 92, "k"], ["t", 62, 30, "plate 1", "k", 24], ["dot", 150, 30, "o"], ["path", "M132.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M137.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M142.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 206, 30, "o"], ["path", "M188.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M193.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M198.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 262, 30, "o"], ["path", "M244.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M249.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M254.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 318, 30, "o"], ["path", "M300.00,30 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M305.00,30 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M310.00,30 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["t", 62, 92, "plate 2", "k", 24], ["dot", 150, 92, "o"], ["path", "M132.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M137.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M142.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 206, 92, "o"], ["path", "M188.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M193.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M198.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"], ["dot", 262, 92, "o"], ["path", "M244.00,92 a18.00,18.00 0 1,0 36.00,0 a18.00,18.00 0 1,0 -36.00,0", "o"], ["path", "M249.00,92 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0", "o"], ["path", "M254.00,92 a8.00,8.00 0 1,0 16.00,0 a8.00,8.00 0 1,0 -16.00,0", "o"]], "crop": [0, 0, 640, 124]}]],
+    ["So circle Yes or No. Write the 2 numbers.", [{"k": "own", "marks": [["t", 64, 146, "?", "k", 34], ["t", 198, 146, "?", "k", 34]], "h": 200, "crop": [0, 0, 262, 164]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["4", "3"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is double 3 the same as 4?",
+  "steps": [
+   "Double 3 is 3 and 3 more.",
+   "Start at 3. Count on 3.",
+   "Tamim added only 1 more.",
+   "So 3 + 3 = 6, not 4. Circle False. Double 3 is 6."
+  ],
+  "why": "Double means the same number again, not 1 more.",
+  "say": [
+   "Double 3 is 3 and 3.",
+   "4 is only 1 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "False. Double 3 is 6.",
+  "pic": {
+   "fp": "1lesap5",
+   "make": [
+    ["Put 3 cubes in a row.", {"k": "own", "marks": [["fill", -50, -50, 740, 162, "w"], ["fill", 128, 8, 44, 44, "y"], ["fill", 128, 8, 44, 44, "y"], ["path", "M128,8 h44 v44 h-44 Z", "k"], ["fill", 184, 8, 44, 44, "y"], ["fill", 184, 8, 44, 44, "y"], ["path", "M184,8 h44 v44 h-44 Z", "k"], ["fill", 240, 8, 44, 44, "y"], ["fill", 240, 8, 44, 44, "y"], ["path", "M240,8 h44 v44 h-44 Z", "k"]], "crop": [0, 0, 640, 62]}],
+    ["Put 3 more. This is Double 3.", {"k": "own", "marks": [["fill", -50, -50, 740, 162, "w"], ["fill", 128, 8, 44, 44, "y"], ["fill", 128, 8, 44, 44, "y"], ["path", "M128,8 h44 v44 h-44 Z", "k"], ["fill", 184, 8, 44, 44, "y"], ["fill", 184, 8, 44, 44, "y"], ["path", "M184,8 h44 v44 h-44 Z", "k"], ["fill", 240, 8, 44, 44, "y"], ["fill", 240, 8, 44, 44, "y"], ["path", "M240,8 h44 v44 h-44 Z", "k"], ["fill", 320, 8, 44, 44, "b"], ["fill", 320, 8, 44, 44, "b"], ["path", "M320,8 h44 v44 h-44 Z", "k"], ["fill", 376, 8, 44, 44, "b"], ["fill", 376, 8, 44, 44, "b"], ["path", "M376,8 h44 v44 h-44 Z", "k"], ["fill", 432, 8, 44, 44, "b"], ["fill", 432, 8, 44, 44, "b"], ["path", "M432,8 h44 v44 h-44 Z", "k"]], "crop": [0, 0, 640, 62]}],
+    ["Make 4 for Tamim: 3 and 1 more. Is it the same?", {"k": "own", "marks": [["fill", -50, -50, 740, 218, "w"], ["fill", 200, 6, 44, 44, "y"], ["fill", 200, 6, 44, 44, "y"], ["path", "M200,6 h44 v44 h-44 Z", "k"], ["fill", 252, 6, 44, 44, "y"], ["fill", 252, 6, 44, 44, "y"], ["path", "M252,6 h44 v44 h-44 Z", "k"], ["fill", 304, 6, 44, 44, "y"], ["fill", 304, 6, 44, 44, "y"], ["path", "M304,6 h44 v44 h-44 Z", "k"], ["fill", 200, 68, 44, 44, "y"], ["fill", 200, 68, 44, 44, "y"], ["path", "M200,68 h44 v44 h-44 Z", "k"], ["fill", 252, 68, 44, 44, "y"], ["fill", 252, 68, 44, 44, "y"], ["path", "M252,68 h44 v44 h-44 Z", "k"], ["fill", 304, 68, 44, 44, "y"], ["fill", 304, 68, 44, 44, "y"], ["path", "M304,68 h44 v44 h-44 Z", "k"], ["fill", 376, 68, 44, 44, "b"], ["fill", 376, 68, 44, 44, "b"], ["path", "M376,68 h44 v44 h-44 Z", "k"], ["fill", 428, 68, 44, 44, "b"], ["fill", 428, 68, 44, 44, "b"], ["path", "M428,68 h44 v44 h-44 Z", "k"], ["fill", 480, 68, 44, 44, "b"], ["fill", 480, 68, 44, 44, "b"], ["path", "M480,68 h44 v44 h-44 Z", "k"], ["fill", 376, 6, 44, 44, "b"], ["fill", 376, 6, 44, 44, "b"], ["path", "M376,6 h44 v44 h-44 Z", "k"], ["t", 100, 28, "Tamim", "k", 26], ["t", 100, 90, "Double 3", "k", 26]], "crop": [0, 0, 640, 118]}]
+   ],
+   "see": [
+    ["Look at the 2 boxes. Count each box.", {"k": "own", "marks": [["t", 34, 40, "1", "k", 32], ["t", 92, 40, "2", "k", 32], ["t", 150, 40, "3", "k", 32], ["t", 226, 40, "1", "k", 32], ["t", 284, 40, "2", "k", 32], ["t", 342, 40, "3", "k", 32]]}],
+    ["Double 3 is 3 and 3. Count the first box.", {"k": "own", "marks": [["t", 34, 40, "1", "k", 32], ["t", 92, 40, "2", "k", 32], ["t", 150, 40, "3", "k", 32]]}],
+    ["Count on 1 more. Tamim stops at 4. Look: are stars left?", {"k": "own", "marks": [["t", 34, 40, "1", "k", 32], ["t", 92, 40, "2", "k", 32], ["t", 150, 40, "3", "k", 32], ["t", 226, 40, "4", "k", 32], ["ring", 202, 15, 48, 48]]}],
+    ["So count on to the end. Circle True or False. Write double 3.", [{"k": "own", "marks": [["t", 34, 40, "1", "k", 32], ["t", 92, 40, "2", "k", 32], ["t", 150, 40, "3", "k", 32], ["t", 226, 40, "4", "k", 32], ["t", 284, 40, "5", "k", 32], ["t", 342, 40, "?", "k", 32]], "h": 190}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["6"]
+ }
+}

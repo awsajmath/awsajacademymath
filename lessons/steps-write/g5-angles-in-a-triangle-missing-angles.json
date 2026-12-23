@@ -1,0 +1,666 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "exit-0": {
+  "goal": "We find: angle d on the straight line and the reason.",
+  "steps": [
+   "137° and d are on a straight line.",
+   "A straight line is 180°.",
+   "Take 137° from 180°.",
+   "So 180° − 137° = 43°. d = 43° because angles on a straight line add to 180°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 137° = 43°."
+  ],
+  "answer": "d = 43° because angles on a straight line add to 180°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["fill", 26, 160, 340, 14, "y"]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[180, "180°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[137, "137°", "b"], [43, "d", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 137° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 48, 105, "43°", "b", 32]]}, {"k": "bar", "rows": [{"parts": [[137, "137°", "b"], [43, "43°", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 137° = 43°"]}]]
+ },
+ "pre-0": {
+  "goal": "We find: angle d.",
+  "steps": [
+   "A straight line is 180°.",
+   "Take 137° from 180°.",
+   "So 180° − 137° = 43°. d = 43°."
+  ],
+  "why": "A straight line is 180°. Take away the angle you know.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 137° = 43°."
+  ],
+  "answer": "d = 43°."
+ },
+ "youdo-2": {
+  "goal": "We find: angle c in the triangle.",
+  "steps": [
+   "40°, 85° and c are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 40° + 85° = 125°.",
+   "Take 125° from 180°.",
+   "So 180° − 125° = 55°. c = 55°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles in a triangle make 180°.",
+   "40° + 85° = 125°.",
+   "180° − 125° = 55°."
+  ],
+  "answer": "c = 55°.",
+  "keep": [0, [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.9316, 0.7817]], "ang": ["40°", "85°", "c"], "ticks": [0, 0, 0]}]}, {"k": "eq", "rows": ["40° + 85° + c = 180°"], "size": 36}], [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.9316, 0.7817]], "ang": ["40°", "85°", "c"], "ticks": [0, 0, 0]}]}, {"k": "eq", "rows": ["40° + 85° = 125°"], "size": 36}], [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.9316, 0.7817]], "ang": ["40°", "85°", "c"], "ticks": [0, 0, 0]}]}, {"k": "eq", "rows": ["180° − 125° = ?"], "size": 36}], [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.9316, 0.7817]], "ang": ["40°", "85°", "55°"], "ticks": [0, 0, 0]}]}, {"k": "eq", "rows": ["180° − 125° = 55°      c = 55°"], "size": 30}]],
+  "seePics": [-1, [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.9316, 0.7817]], "ang": ["40°", "85°", "c"], "ticks": [0, 0, 0]}]}, {"k": "eq", "rows": ["40° + 85° = ?"], "size": 36}], [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.9316, 0.7817]], "ang": ["40°", "85°", "c"], "ticks": [0, 0, 0]}]}, {"k": "eq", "rows": ["40° + 85° = 125°", "180° − 125° = ?"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.9316, 0.7817]], "ang": ["40°", "85°", "c"], "ticks": [0, 0, 0]}]}, {"k": "eq", "rows": ["c = ?"], "size": 36}]]
+ },
+ "warm-2": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "1 layer: 5 × 2 = 10 cubes.",
+   "There are 3 layers. Multiply by 3: 10 × 3.",
+   "So 10 × 3 = 30. The volume is 30 cubic cm."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "1 layer, times the layers.",
+   "5 × 2 = 10.",
+   "10 × 3 = 30 cubic cm."
+  ],
+  "answer": "The volume is 30 cubic cm."
+ },
+ "warm-1": {
+  "goal": "We find: the mean of 2, 4, 6 and 8.",
+  "steps": [
+   "Add all the numbers: 2 + 4 + 6 + 8 = 20.",
+   "There are 4 numbers.",
+   "Share the total equally into 4 parts: 20 ÷ 4.",
+   "So 20 ÷ 4 = 5. The mean is 5."
+  ],
+  "why": "The mean shares the total equally between all the numbers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 20.",
+   "20 ÷ 4 = 5.",
+   "The mean is 5."
+  ],
+  "answer": "The mean is 5."
+ },
+ "warm-3": {
+  "goal": "We find: 9 tenths − 3 tenths.",
+  "steps": [
+   "Shade 9 tenths on a bar of 10 equal parts. Cross out 3 tenths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 10.",
+   "So 9 − 3 = 6: 9 tenths − 3 tenths = 6 tenths."
+  ],
+  "why": "The parts are all tenths. We take some away, and the denominator stays 10.",
+  "say": [
+   "Tenths stay tenths.",
+   "I subtract the numerators.",
+   "The denominator stays 10."
+  ],
+  "answer": "6 tenths"
+ },
+ "pre-2": {
+  "goal": "We find: angle x.",
+  "steps": [
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 50° + 70° = 120°.",
+   "Take 120° from 180°.",
+   "So 180° − 120° = 60°. x = 60°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°. Take away the angles you know.",
+  "say": [
+   "Angles in a triangle make 180°.",
+   "180° − 120° = 60°."
+  ],
+  "answer": "x = 60°."
+ },
+ "pre-1": {
+  "goal": "We find: a, the angle opposite 71°.",
+  "steps": [
+   "The 2 lines cross. a faces 71°.",
+   "Vertically opposite angles are equal.",
+   "So a = 71°."
+  ],
+  "why": "Both angles make 180° with the same angle between them, and that makes them equal.",
+  "say": [
+   "a faces 71 degrees.",
+   "Opposite angles are equal."
+  ],
+  "answer": "a = 71°.",
+  "pic": {
+   "fp": "chj0si",
+   "see": [
+    ["Look where the 2 lines cross. a is opposite 71°: the 2 angles face each other.", {"k": "own", "marks": [["path", "M156,148.9 L196.0,148.9 A40,40 0 0 0 169.0,111.1 Z", "o"], ["path", "M156,148.9 L116.0,148.9 A40,40 0 0 0 143.0,186.7 Z", "g"]]}],
+    ["The purple angle makes a straight line with 71°. It makes a straight line with a too.", [{"k": "own", "marks": [["path", "M156,148.9 L165.8,120.5 A30,30 0 0 0 126.0,148.9 Z", "p"], ["path", "M156,148.9 L196.0,148.9 A40,40 0 0 0 169.0,111.1 Z", "o"], ["path", "M156,148.9 L116.0,148.9 A40,40 0 0 0 143.0,186.7 Z", "g"]]}, {"k": "bar", "rows": [{"parts": [[71, "71°", "o"], [109, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[71, "a = ?", "g"], [109, "same", "p"]], "top": "180° (line 2)"}]}]],
+    ["So opposite angles are equal. Write the size of a.", {"k": "own", "marks": [["path", "M156,148.9 L196.0,148.9 A40,40 0 0 0 169.0,111.1 Z", "o"], ["path", "M156,148.9 L116.0,148.9 A40,40 0 0 0 143.0,186.7 Z", "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M156,148.9 L196.0,148.9 A40,40 0 0 0 169.0,111.1 Z", "o"], ["path", "M156,148.9 L116.0,148.9 A40,40 0 0 0 143.0,186.7 Z", "g"]]},
+    [{"k": "own", "marks": [["path", "M156,148.9 L165.8,120.5 A30,30 0 0 0 126.0,148.9 Z", "p"], ["path", "M156,148.9 L196.0,148.9 A40,40 0 0 0 169.0,111.1 Z", "o"], ["path", "M156,148.9 L116.0,148.9 A40,40 0 0 0 143.0,186.7 Z", "g"]]}, {"k": "bar", "rows": [{"parts": [[71, "71°", "o"], [109, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[71, "a = ?", "g"], [109, "same", "p"]], "top": "180° (line 2)"}]}],
+    {"k": "own", "marks": [["path", "M156,148.9 L196.0,148.9 A40,40 0 0 0 169.0,111.1 Z", "o"], ["path", "M156,148.9 L116.0,148.9 A40,40 0 0 0 143.0,186.7 Z", "g"], ["t", 78, 242, "71°", "b", 48]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: b first, then c.",
+  "steps": [
+   "b is on a straight line with 130°. The 2 angles make 180°.",
+   "Take 130 away from 180 to find b. Write b in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 60 and b away from 180 to find c.",
+   "So b = 180 − 130 = 50° and c = 180 − 60 − 50 = 70°."
+  ],
+  "why": "A straight line is 180°. The 3 angles of a triangle make 180° too.",
+  "say": [
+   "b is on the straight line.",
+   "180 minus 130 is 50.",
+   "180 minus 110 is 70."
+  ],
+  "answer": "b = 50° (straight line) and c = 70° (triangle).",
+  "pic": {
+   "fp": "q95rkt",
+   "make": [
+    ["Put a protractor on the straight line. Turn from 0° to 130°.", {"k": "angle", "parts": [[130, "130°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. This last part is b. Count on from 130.", {"k": "angle", "parts": [[130, "130°", "o"], [50, "b", "g"]], "turn": 180, "prot": true}],
+    ["Cut out a paper triangle like this. Its corners are 60°, b and c.", {"k": "own", "marks": [["path", "M26,421.4 L78.0,421.4 A52,52 0 0 0 52.0,376.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"], ["path", "M254.3,26 L228.3,71.0 A52,52 0 0 0 287.7,65.8 Z", "p"]]}],
+    ["Tear off the corners. Put 60° and b on a straight edge. Corner c fills the gap.", {"k": "angle", "parts": [[60, "60°", "o"], [50, "b", "g"], [70, "c = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at b. It sits on a straight line next to 130°.", {"k": "own", "marks": [["path", "M586,421.4 L646.0,421.4 A60,60 0 0 0 547.4,375.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"]]}],
+    ["Draw a bar for the straight line: 180°. One part is 130°. The other part is b.", [{"k": "own", "marks": [["path", "M586,421.4 L646.0,421.4 A60,60 0 0 0 547.4,375.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[130, "130°", "o"], [50, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["Now look inside the triangle. The angles are 60°, b and c.", {"k": "own", "marks": [["path", "M26,421.4 L78.0,421.4 A52,52 0 0 0 52.0,376.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"], ["path", "M254.3,26 L228.3,71.0 A52,52 0 0 0 287.7,65.8 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180° too. The parts are 60°, b and c.", [{"k": "own", "marks": [["path", "M26,421.4 L78.0,421.4 A52,52 0 0 0 52.0,376.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"], ["path", "M254.3,26 L228.3,71.0 A52,52 0 0 0 287.7,65.8 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [50, "b", "g"], [70, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So find b first. Then take both known angles away from 180 to find c.", [{"k": "own", "marks": [["path", "M586,421.4 L646.0,421.4 A60,60 0 0 0 547.4,375.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"], ["path", "M26,421.4 L78.0,421.4 A52,52 0 0 0 52.0,376.4 Z", "o"], ["path", "M254.3,26 L228.3,71.0 A52,52 0 0 0 287.7,65.8 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[130, "130°", "o"], [50, "b = ?", "g"]], "top": "180° (straight line)"}, {"parts": [[60, "60°", "o"], [50, "b", "g"], [70, "c = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ]
+  },
+  "fill": ["50°", "70°"]
+ },
+ "ido-2": {
+  "goal": "We find: b first, then c.",
+  "steps": [
+   "b is on a straight line with 140°. The 2 angles make 180°.",
+   "Take 140 away from 180 to find b. Write b in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 90 and b away from 180 to find c.",
+   "So b = 180 − 140 = 40° and c = 180 − 90 − 40 = 50°."
+  ],
+  "why": "A straight line is 180°. The 3 angles of a triangle make 180° too.",
+  "say": [
+   "b is on the straight line.",
+   "180 minus 140 is 40.",
+   "180 minus 130 is 50."
+  ],
+  "answer": "b = 40° (straight line) and c = 50° (triangle).",
+  "pic": {
+   "fp": "q95rkt",
+   "make": [
+    ["Put a protractor on the straight line. Turn from 0° to 140°.", {"k": "angle", "parts": [[140, "140°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. This last part is b. Count on from 140.", {"k": "angle", "parts": [[140, "140°", "o"], [40, "b", "g"]], "turn": 180, "prot": true}],
+    ["Cut out a paper triangle like this. Its corners are 90°, b and c.", {"k": "own", "marks": [["path", "M26,328.1 L78.0,328.1 A52,52 0 0 0 26.0,276.1 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 65.8,59.4 Z", "p"]]}],
+    ["Tear off the corners. Put 90° and b on a straight edge. Corner c fills the gap.", {"k": "angle", "parts": [[90, "90°", "o"], [40, "b", "g"], [50, "c = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at b. It sits on a straight line next to 140°.", {"k": "own", "marks": [["path", "M386,328.1 L446.0,328.1 A60,60 0 0 0 340.0,289.5 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"]]}],
+    ["Draw a bar for the straight line: 180°. One part is 140°. The other part is b.", [{"k": "own", "marks": [["path", "M386,328.1 L446.0,328.1 A60,60 0 0 0 340.0,289.5 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[140, "140°", "o"], [40, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["Now look inside the triangle. The angles are 90° (the square corner), b and c.", {"k": "own", "marks": [["path", "M26,328.1 L78.0,328.1 A52,52 0 0 0 26.0,276.1 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 65.8,59.4 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180° too. The parts are 90°, b and c.", [{"k": "own", "marks": [["path", "M26,328.1 L78.0,328.1 A52,52 0 0 0 26.0,276.1 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 65.8,59.4 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [40, "b", "g"], [50, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So find b first. Then take both known angles away from 180 to find c.", [{"k": "own", "marks": [["path", "M386,328.1 L446.0,328.1 A60,60 0 0 0 340.0,289.5 Z", "o"], ["path", "M386,328.1 L346.2,294.7 A52,52 0 0 0 334.0,328.1 Z", "g"], ["path", "M26,328.1 L78.0,328.1 A52,52 0 0 0 26.0,276.1 Z", "o"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 65.8,59.4 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[140, "140°", "o"], [40, "b = ?", "g"]], "top": "180° (straight line)"}, {"parts": [[90, "90°", "o"], [40, "b", "g"], [50, "c = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ]
+  },
+  "fill": ["40°", "50°"]
+ },
+ "wedo-1": {
+  "goal": "We find: b first, then c.",
+  "steps": [
+   "b is on a straight line with 135°. The 2 angles make 180°.",
+   "Take 135 away from 180 to find b. Write b in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 65 and b away from 180 to find c.",
+   "So b = 180 − 135 = 45° and c = 180 − 65 − 45 = 70°."
+  ],
+  "why": "A straight line is 180°. The 3 angles of a triangle make 180° too.",
+  "say": [
+   "b is on the straight line.",
+   "180 minus 135 is 45.",
+   "180 minus 110 is 70."
+  ],
+  "answer": "b = 45° (straight line) and c = 70° (triangle).",
+  "pic": {
+   "fp": "q95rkt",
+   "make": [
+    ["Put a protractor on the straight line. Turn from 0° to 135°.", {"k": "angle", "parts": [[135, "135°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. This last part is b. Count on from 135.", {"k": "angle", "parts": [[135, "135°", "o"], [45, "b", "g"]], "turn": 180, "prot": true}],
+    ["Cut out a paper triangle like this. Its corners are 65°, b and c.", {"k": "own", "marks": [["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"]]}],
+    ["Tear off the corners. Put 65° and b on a straight edge. Corner c fills the gap.", {"k": "angle", "parts": [[65, "65°", "o"], [45, "b", "g"], [70, "c = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at b. It sits on a straight line next to 135°.", {"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"]]}],
+    ["Draw a bar for the straight line: 180°. One part is 135°. The other part is b.", [{"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[135, "135°", "o"], [45, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["Now look inside the triangle. The angles are 65°, b and c.", {"k": "own", "marks": [["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180° too. The parts are 65°, b and c.", [{"k": "own", "marks": [["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[65, "65°", "o"], [45, "b", "g"], [70, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So find b first. Then take both known angles away from 180 to find c.", [{"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[135, "135°", "o"], [45, "b = ?", "g"]], "top": "180° (straight line)"}, {"parts": [[65, "65°", "o"], [45, "b", "g"], [70, "c = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ]
+  },
+  "fill": ["45°", "70°"]
+ },
+ "youdo-3": {
+  "goal": "We find: b first, then c.",
+  "steps": [
+   "b is on a straight line with 110°. The 2 angles make 180°.",
+   "Take 110 away from 180 to find b. Write b in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 50 and b away from 180 to find c.",
+   "So b = 180 − 110 = 70° and c = 180 − 50 − 70 = 60°."
+  ],
+  "why": "A straight line is 180°. The 3 angles of a triangle make 180° too.",
+  "say": [
+   "b is on the straight line.",
+   "180 minus 110 is 70.",
+   "180 minus 120 is 60."
+  ],
+  "answer": "b = 70° (straight line) and c = 60° (triangle).",
+  "pic": {
+   "fp": "q95rkt",
+   "make": [
+    ["Put a protractor on the straight line. Turn from 0° to 110°.", {"k": "angle", "parts": [[110, "110°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. This last part is b. Count on from 110.", {"k": "angle", "parts": [[110, "110°", "o"], [70, "b", "g"]], "turn": 180, "prot": true}],
+    ["Cut out a paper triangle like this. Its corners are 50°, b and c.", {"k": "own", "marks": [["path", "M26,491.5 L78.0,491.5 A52,52 0 0 0 59.4,451.7 Z", "o"], ["path", "M586,491.5 L568.2,442.6 A52,52 0 0 0 534.0,491.5 Z", "g"], ["path", "M416.6,26 L383.2,65.8 A52,52 0 0 0 434.4,74.9 Z", "p"]]}],
+    ["Tear off the corners. Put 50° and b on a straight edge. Corner c fills the gap.", {"k": "angle", "parts": [[50, "50°", "o"], [70, "b", "g"], [60, "c = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at b. It sits on a straight line next to 110°.", {"k": "own", "marks": [["path", "M586,491.5 L646.0,491.5 A60,60 0 0 0 565.5,435.1 Z", "o"], ["path", "M586,491.5 L568.2,442.6 A52,52 0 0 0 534.0,491.5 Z", "g"]]}],
+    ["Draw a bar for the straight line: 180°. One part is 110°. The other part is b.", [{"k": "own", "marks": [["path", "M586,491.5 L646.0,491.5 A60,60 0 0 0 565.5,435.1 Z", "o"], ["path", "M586,491.5 L568.2,442.6 A52,52 0 0 0 534.0,491.5 Z", "g"]], "h": 191}, {"k": "bar", "rows": [{"parts": [[110, "110°", "o"], [70, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["Now look inside the triangle. The angles are 50°, b and c.", {"k": "own", "marks": [["path", "M26,491.5 L78.0,491.5 A52,52 0 0 0 59.4,451.7 Z", "o"], ["path", "M586,491.5 L568.2,442.6 A52,52 0 0 0 534.0,491.5 Z", "g"], ["path", "M416.6,26 L383.2,65.8 A52,52 0 0 0 434.4,74.9 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180° too. The parts are 50°, b and c.", [{"k": "own", "marks": [["path", "M26,491.5 L78.0,491.5 A52,52 0 0 0 59.4,451.7 Z", "o"], ["path", "M586,491.5 L568.2,442.6 A52,52 0 0 0 534.0,491.5 Z", "g"], ["path", "M416.6,26 L383.2,65.8 A52,52 0 0 0 434.4,74.9 Z", "p"]], "h": 191}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [70, "b", "g"], [60, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So find b first. Then take both known angles away from 180 to find c.", [{"k": "own", "marks": [["path", "M586,491.5 L646.0,491.5 A60,60 0 0 0 565.5,435.1 Z", "o"], ["path", "M586,491.5 L568.2,442.6 A52,52 0 0 0 534.0,491.5 Z", "g"], ["path", "M26,491.5 L78.0,491.5 A52,52 0 0 0 59.4,451.7 Z", "o"], ["path", "M416.6,26 L383.2,65.8 A52,52 0 0 0 434.4,74.9 Z", "p"]], "h": 191}, {"k": "bar", "rows": [{"parts": [[110, "110°", "o"], [70, "b = ?", "g"]], "top": "180° (straight line)"}, {"parts": [[50, "50°", "o"], [70, "b", "g"], [60, "c = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ]
+  },
+  "fill": ["70°", "60°"]
+ },
+ "youdo-6": {
+  "goal": "We find: b first, then c.",
+  "steps": [
+   "b is on a straight line with 115°. The 2 angles make 180°.",
+   "Take 115 away from 180 to find b. Write b in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 90 and b away from 180 to find c.",
+   "So b = 180 − 115 = 65° and c = 180 − 90 − 65 = 25°."
+  ],
+  "why": "A straight line is 180°. The 3 angles of a triangle make 180° too.",
+  "say": [
+   "b is on the straight line.",
+   "180 minus 115 is 65.",
+   "180 minus 155 is 25."
+  ],
+  "answer": "b = 65° (straight line) and c = 25° (triangle).",
+  "pic": {
+   "fp": "q95rkt",
+   "make": [
+    ["Put a protractor on the straight line. Turn from 0° to 115°.", {"k": "angle", "parts": [[115, "115°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. This last part is b. Count on from 115.", {"k": "angle", "parts": [[115, "115°", "o"], [65, "b", "g"]], "turn": 180, "prot": true}],
+    ["Cut out a paper triangle like this. Its corners are 90°, b and c.", {"k": "own", "marks": [["path", "M26,497.8 L78.0,497.8 A52,52 0 0 0 26.0,445.8 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 48.0,73.1 Z", "p"]]}],
+    ["Tear off the corners. Put 90° and b on a straight edge. Corner c fills the gap.", {"k": "angle", "parts": [[90, "90°", "o"], [65, "b", "g"], [25, "c = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at b. It sits on a straight line next to 115°.", {"k": "own", "marks": [["path", "M246,497.8 L306.0,497.8 A60,60 0 0 0 220.6,443.4 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"]]}],
+    ["Draw a bar for the straight line: 180°. One part is 115°. The other part is b.", [{"k": "own", "marks": [["path", "M246,497.8 L306.0,497.8 A60,60 0 0 0 220.6,443.4 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"]], "h": 194}, {"k": "bar", "rows": [{"parts": [[115, "115°", "o"], [65, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["Now look inside the triangle. The angles are 90° (the square corner), b and c.", {"k": "own", "marks": [["path", "M26,497.8 L78.0,497.8 A52,52 0 0 0 26.0,445.8 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 48.0,73.1 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180° too. The parts are 90°, b and c.", [{"k": "own", "marks": [["path", "M26,497.8 L78.0,497.8 A52,52 0 0 0 26.0,445.8 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 48.0,73.1 Z", "p"]], "h": 194}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [65, "b", "g"], [25, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So find b first. Then take both known angles away from 180 to find c.", [{"k": "own", "marks": [["path", "M246,497.8 L306.0,497.8 A60,60 0 0 0 220.6,443.4 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"], ["path", "M26,497.8 L78.0,497.8 A52,52 0 0 0 26.0,445.8 Z", "o"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 48.0,73.1 Z", "p"]], "h": 194}, {"k": "bar", "rows": [{"parts": [[115, "115°", "o"], [65, "b = ?", "g"]], "top": "180° (straight line)"}, {"parts": [[90, "90°", "o"], [65, "b", "g"], [25, "c = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ]
+  },
+  "fill": ["65°", "25°"]
+ },
+ "ido-1": {
+  "goal": "We find: a first, then b.",
+  "steps": [
+   "a faces 50°. Vertically opposite angles are equal.",
+   "Write the size of a in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 90 and a away from 180 to find b.",
+   "So a = 50° and b = 180 − 90 − 50 = 40°."
+  ],
+  "why": "Opposite angles are equal. The 3 angles of a triangle make 180°.",
+  "say": [
+   "a faces 50 degrees.",
+   "Opposite angles are equal.",
+   "180 minus 140 is 40."
+  ],
+  "answer": "a = 50° (vertically opposite) and b = 40° (triangle).",
+  "pic": {
+   "fp": "bp69me",
+   "make": [
+    ["Cross 2 straws. Open them until one angle is 50°.", {"k": "angle", "parts": [[50, "50°", "o"], [130, "", "w"], [50, "", "w"], [130, "", "w"]], "turn": 360, "from": 90}],
+    ["Trace the 50° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[50, "50°", "o"], [130, "", "w"], [50, "a", "g"], [130, "", "w"]], "turn": 360, "from": 90}],
+    ["Cut out a paper triangle like this. Its corners are 90°, a and b.", {"k": "own", "marks": [["path", "M197,527.4 L249.0,527.4 A52,52 0 0 0 197.0,475.4 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"], ["path", "M577,527.4 L537.2,494.0 A52,52 0 0 0 525.0,527.4 Z", "p"]]}],
+    ["Tear off the corners. Put 90° and a on a straight edge. Corner b fills the gap.", {"k": "angle", "parts": [[90, "90°", "o"], [50, "a", "g"], [40, "b = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look where the 2 lines cross. a is opposite 50°.", {"k": "own", "marks": [["path", "M197,208.5 L197.0,152.5 A56,56 0 0 0 154.1,172.5 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"]]}],
+    ["The purple angle makes a straight line with 50°. It makes a straight line with a too. Compare a with 50°.", [{"k": "own", "marks": [["path", "M197,208.5 L164.8,181.5 A42,42 0 0 0 197.0,250.5 Z", "p"], ["path", "M197,208.5 L197.0,152.5 A56,56 0 0 0 154.1,172.5 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"]], "crop": [0, 0, 603.0, 358]}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [130, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[50, "a = ?", "g"], [130, "same", "p"]], "top": "180° (line 2)"}]}]],
+    ["Now look inside the triangle. The angles are 90° (the square corner), a and b.", {"k": "own", "marks": [["path", "M197,527.4 L249.0,527.4 A52,52 0 0 0 197.0,475.4 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"], ["path", "M577,527.4 L537.2,494.0 A52,52 0 0 0 525.0,527.4 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180°. The parts are 90°, a and b.", [{"k": "own", "marks": [["path", "M197,527.4 L249.0,527.4 A52,52 0 0 0 197.0,475.4 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"], ["path", "M577,527.4 L537.2,494.0 A52,52 0 0 0 525.0,527.4 Z", "p"]], "h": 205}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [50, "a", "g"], [40, "b = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So write a first. Then take 90° and a away from 180 to find b.", [{"k": "own", "marks": [["path", "M197,208.5 L197.0,152.5 A56,56 0 0 0 154.1,172.5 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"], ["path", "M197,527.4 L249.0,527.4 A52,52 0 0 0 197.0,475.4 Z", "o"], ["path", "M577,527.4 L537.2,494.0 A52,52 0 0 0 525.0,527.4 Z", "p"]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [50, "a", "g"], [40, "b = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M197,208.5 L197.0,152.5 A56,56 0 0 0 154.1,172.5 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M197,527.4 L249.0,527.4 A52,52 0 0 0 197.0,475.4 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"], ["path", "M577,527.4 L537.2,494.0 A52,52 0 0 0 525.0,527.4 Z", "p"], ["t", 264, 374, "50°", "b", 32]]},
+    [{"k": "own", "marks": [["path", "M197,208.5 L197.0,152.5 A56,56 0 0 0 154.1,172.5 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"], ["path", "M197,527.4 L249.0,527.4 A52,52 0 0 0 197.0,475.4 Z", "o"], ["path", "M577,527.4 L537.2,494.0 A52,52 0 0 0 525.0,527.4 Z", "p"], ["t", 264, 374, "50°", "b", 32]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [50, "a = 50°", "g"], [40, "b = ?", "p"]], "top": "180° (triangle)"}]}],
+    [{"k": "own", "marks": [["path", "M197,208.5 L197.0,152.5 A56,56 0 0 0 154.1,172.5 Z", "o"], ["path", "M197,208.5 L197.0,260.5 A52,52 0 0 0 236.8,241.9 Z", "g"], ["path", "M197,527.4 L249.0,527.4 A52,52 0 0 0 197.0,475.4 Z", "o"], ["path", "M577,527.4 L537.2,494.0 A52,52 0 0 0 525.0,527.4 Z", "p"], ["t", 264, 374, "50°", "b", 32], ["t", 370, 481, "40°", "b", 32]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [50, "a = 50°", "g"], [40, "b = 40°", "p"]], "top": "180° (triangle)"}]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: a first, then b.",
+  "steps": [
+   "a faces 70°. Vertically opposite angles are equal.",
+   "Write the size of a in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 60 and a away from 180 to find b.",
+   "So a = 70° and b = 180 − 60 − 70 = 50°."
+  ],
+  "why": "Opposite angles are equal. The 3 angles of a triangle make 180°.",
+  "say": [
+   "a faces 70 degrees.",
+   "Opposite angles are equal.",
+   "180 minus 130 is 50."
+  ],
+  "answer": "a = 70° (vertically opposite) and b = 50° (triangle).",
+  "pic": {
+   "fp": "bp69me",
+   "make": [
+    ["Cross 2 straws. Open them until one angle is 70°.", {"k": "angle", "parts": [[70, "70°", "o"], [110, "", "w"], [70, "", "w"], [110, "", "w"]], "turn": 360, "from": 60}],
+    ["Trace the 70° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[70, "70°", "o"], [110, "", "w"], [70, "a", "g"], [110, "", "w"]], "turn": 360, "from": 60}],
+    ["Cut out a paper triangle like this. Its corners are 60°, a and b.", {"k": "own", "marks": [["path", "M26,599.3 L78.0,599.3 A52,52 0 0 0 52.0,554.3 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"], ["path", "M586,599.3 L552.6,559.5 A52,52 0 0 0 534.0,599.3 Z", "p"]]}],
+    ["Tear off the corners. Put 60° and a on a straight edge. Corner b fills the gap.", {"k": "angle", "parts": [[60, "60°", "o"], [70, "a", "g"], [50, "b = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look where the 2 lines cross. a is opposite 70°.", {"k": "own", "marks": [["path", "M254.3,203.9 L282.3,155.4 A56,56 0 0 0 218.3,161.0 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"]]}],
+    ["The purple angle makes a straight line with 70°. It makes a straight line with a too. Compare a with 70°.", [{"k": "own", "marks": [["path", "M254.3,203.9 L227.3,171.7 A42,42 0 0 0 233.3,240.3 Z", "p"], ["path", "M254.3,203.9 L282.3,155.4 A56,56 0 0 0 218.3,161.0 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"]], "crop": [0, 0, 612.0, 354]}, {"k": "bar", "rows": [{"parts": [[70, "70°", "o"], [110, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[70, "a = ?", "g"], [110, "same", "p"]], "top": "180° (line 2)"}]}]],
+    ["Now look inside the triangle. The angles are 60°, a and b.", {"k": "own", "marks": [["path", "M26,599.3 L78.0,599.3 A52,52 0 0 0 52.0,554.3 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"], ["path", "M586,599.3 L552.6,559.5 A52,52 0 0 0 534.0,599.3 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180°. The parts are 60°, a and b.", [{"k": "own", "marks": [["path", "M26,599.3 L78.0,599.3 A52,52 0 0 0 52.0,554.3 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"], ["path", "M586,599.3 L552.6,559.5 A52,52 0 0 0 534.0,599.3 Z", "p"]], "h": 231}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [70, "a", "g"], [50, "b = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So write a first. Then take 60° and a away from 180 to find b.", [{"k": "own", "marks": [["path", "M254.3,203.9 L282.3,155.4 A56,56 0 0 0 218.3,161.0 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"], ["path", "M26,599.3 L78.0,599.3 A52,52 0 0 0 52.0,554.3 Z", "o"], ["path", "M586,599.3 L552.6,559.5 A52,52 0 0 0 534.0,599.3 Z", "p"]]}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [70, "a", "g"], [50, "b = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M254.3,203.9 L282.3,155.4 A56,56 0 0 0 218.3,161.0 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M26,599.3 L78.0,599.3 A52,52 0 0 0 52.0,554.3 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"], ["path", "M586,599.3 L552.6,559.5 A52,52 0 0 0 534.0,599.3 Z", "p"], ["t", 258, 366, "70°", "b", 30]]},
+    [{"k": "own", "marks": [["path", "M254.3,203.9 L282.3,155.4 A56,56 0 0 0 218.3,161.0 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"], ["path", "M26,599.3 L78.0,599.3 A52,52 0 0 0 52.0,554.3 Z", "o"], ["path", "M586,599.3 L552.6,559.5 A52,52 0 0 0 534.0,599.3 Z", "p"], ["t", 258, 366, "70°", "b", 30]]}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [70, "a = 70°", "g"], [50, "b = ?", "p"]], "top": "180° (triangle)"}]}],
+    [{"k": "own", "marks": [["path", "M254.3,203.9 L282.3,155.4 A56,56 0 0 0 218.3,161.0 Z", "o"], ["path", "M254.3,203.9 L228.3,248.9 A52,52 0 0 0 287.7,243.7 Z", "g"], ["path", "M26,599.3 L78.0,599.3 A52,52 0 0 0 52.0,554.3 Z", "o"], ["path", "M586,599.3 L552.6,559.5 A52,52 0 0 0 534.0,599.3 Z", "p"], ["t", 258, 366, "70°", "b", 30], ["t", 405, 552, "50°", "b", 30]]}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [70, "a = 70°", "g"], [50, "b = 50°", "p"]], "top": "180° (triangle)"}]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: which fact finds b first?",
+  "steps": [
+   "Triangle: we know only 70°. b and c are both unknown, and this does not work yet.",
+   "Opposite angles: no angle faces b.",
+   "Straight line: b is next to 125°. Only b is unknown.",
+   "So b = 180 − 125 = 55°. Circle a) angles on a straight line add to 180°."
+  ],
+  "why": "Start with a fact that has only 1 unknown angle.",
+  "say": [
+   "b is next to 125 degrees.",
+   "They make a straight line.",
+   "180 minus 125 is 55."
+  ],
+  "answer": "a) Angles on a straight line add to 180°. b = 55°.",
+  "pic": {
+   "fp": "16atow7",
+   "make": [
+    ["Tear off the corners of a paper triangle. We know only 70°. Can we find b from this?", {"k": "angle", "parts": [[70, "70°", "o"], [55, "b = ?", "g"], [55, "c = ?", "p"]], "turn": 180}],
+    ["Put a protractor on the straight line. Turn from 0° to 125°.", {"k": "angle", "parts": [[125, "125°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. The last part is b. Can we find b from this?", {"k": "angle", "parts": [[125, "125°", "o"], [55, "b = ?", "g"]], "turn": 180, "prot": true}]
+   ],
+   "see": [
+    ["Find b in the picture. We know 70° and 125°.", {"k": "own", "marks": [["path", "M26,552.2 L78.0,552.2 A52,52 0 0 0 43.8,503.3 Z", "o"], ["path", "M586,552.2 L556.2,509.6 A52,52 0 0 0 534.0,552.2 Z", "g"], ["path", "M586,552.2 L646.0,552.2 A60,60 0 0 0 551.6,503.1 Z", "o"]]}],
+    ["Test fact c): angles in a triangle add to 180°. Count the parts we do not know.", [{"k": "own", "marks": [["path", "M26,552.2 L78.0,552.2 A52,52 0 0 0 43.8,503.3 Z", "o"], ["path", "M586,552.2 L556.2,509.6 A52,52 0 0 0 534.0,552.2 Z", "g"], ["path", "M217.5,26 L199.7,74.8 A52,52 0 0 0 247.4,68.6 Z", "p"]], "h": 214}, {"k": "bar", "rows": [{"parts": [[70, "70°", "o"], [55, "b = ?", "g"], [55, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["Test fact b), opposite angles. Look at the corner of b. Do 2 lines cross and make an angle that faces b?", [{"k": "own", "marks": [["path", "M586,552.2 L556.2,509.6 A52,52 0 0 0 534.0,552.2 Z", "g"], ["path", "M586,552.2 L646.0,552.2 A60,60 0 0 0 551.6,503.1 Z", "o"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [1]}]],
+    ["Test fact a): angles on a straight line add to 180°. Count the parts we do not know.", [{"k": "own", "marks": [["path", "M586,552.2 L556.2,509.6 A52,52 0 0 0 534.0,552.2 Z", "g"], ["path", "M586,552.2 L646.0,552.2 A60,60 0 0 0 551.6,503.1 Z", "o"]], "h": 214}, {"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [55, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["So circle the fact that finds b in 1 step.", [{"k": "own", "marks": [["path", "M26,552.2 L78.0,552.2 A52,52 0 0 0 43.8,503.3 Z", "o"], ["path", "M586,552.2 L556.2,509.6 A52,52 0 0 0 534.0,552.2 Z", "g"], ["path", "M586,552.2 L646.0,552.2 A60,60 0 0 0 551.6,503.1 Z", "o"]], "h": 214}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": []}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Amal's reason right?",
+  "steps": [
+   "In the triangle we know only 60°. b and c are both unknown.",
+   "b is on a straight line with 130°.",
+   "180 − 130 = 50. The number 50° is right.",
+   "So Amal's number is right but the reason is wrong. Circle False. Write: a straight line."
+  ],
+  "why": "We need a fact with only 1 unknown angle. Here that is the straight line.",
+  "say": [
+   "b is next to 130 degrees.",
+   "They make a straight line.",
+   "The reason is the line."
+  ],
+  "answer": "False. b = 50° because angles on a straight line add to 180°.",
+  "pic": {
+   "fp": "74vt2d",
+   "make": [
+    ["Test Amal's reason. Tear off the corners of a paper triangle. We know only 60°. Can we find b?", {"k": "angle", "parts": [[60, "60°", "o"], [50, "b = ?", "g"], [70, "c = ?", "p"]], "turn": 180}],
+    ["Now put a protractor on the straight line. Turn from 0° to 130°.", {"k": "angle", "parts": [[130, "130°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. The last part is b. Can we find b from this?", {"k": "angle", "parts": [[130, "130°", "o"], [50, "b = ?", "g"]], "turn": 180, "prot": true}]
+   ],
+   "see": [
+    ["Look at b. Amal says b = 50° because of the triangle.", {"k": "own", "marks": [["path", "M26,421.4 L78.0,421.4 A52,52 0 0 0 52.0,376.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"], ["path", "M254.3,26 L228.3,71.0 A52,52 0 0 0 287.7,65.8 Z", "p"]]}],
+    ["Draw a bar for the triangle. How many angles do we not know?", [{"k": "own", "marks": [["path", "M26,421.4 L78.0,421.4 A52,52 0 0 0 52.0,376.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"], ["path", "M254.3,26 L228.3,71.0 A52,52 0 0 0 287.7,65.8 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [50, "b = ?", "g"], [70, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["Look at b again. It is next to 130° on a straight line.", {"k": "own", "marks": [["path", "M586,421.4 L646.0,421.4 A60,60 0 0 0 547.4,375.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"]]}],
+    ["Draw a bar for the straight line. How many angles do we not know?", [{"k": "own", "marks": [["path", "M586,421.4 L646.0,421.4 A60,60 0 0 0 547.4,375.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[130, "130°", "o"], [50, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["So which fact gives b = 50°? Circle True or False for Amal's reason. Write the right words.", [{"k": "own", "marks": [["path", "M586,421.4 L646.0,421.4 A60,60 0 0 0 547.4,375.4 Z", "o"], ["path", "M586,421.4 L552.6,381.6 A52,52 0 0 0 534.0,421.4 Z", "g"]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: b.",
+  "steps": [
+   "b is on a straight line with 120°.",
+   "Angles on a straight line make 180°.",
+   "So b = 180 − 120 = 60. b is 60°."
+  ],
+  "why": "A straight line is a half turn: 180°.",
+  "say": [
+   "b is next to 120 degrees.",
+   "A straight line is 180 degrees.",
+   "180 minus 120 is 60."
+  ],
+  "answer": "b = 60°.",
+  "pic": {
+   "fp": "1ybt090",
+   "make": [
+    ["Put a protractor on the straight line. Turn from 0° to 120°.", {"k": "angle", "parts": [[120, "120°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. This last part is b.", {"k": "angle", "parts": [[120, "120°", "o"], [60, "b = ?", "g"]], "turn": 180, "prot": true}],
+    ["Count on in tens from 120° to 180°. How big is b?", {"k": "line", "lo": 0, "hi": 180, "step": 10, "lab": [0, 60, 120, 180], "u": "°", "jumps": [[120, 180, "b = ?"]]}]
+   ],
+   "see": [
+    ["Look at b. It sits on a straight line next to 120°.", {"k": "own", "marks": [["path", "M586,620.9 L646.0,620.9 A60,60 0 0 0 556.0,568.9 Z", "o"], ["path", "M586,620.9 L560.0,575.9 A52,52 0 0 0 534.0,620.9 Z", "g"]]}],
+    ["Draw a bar for the straight line: 180°.", [{"k": "own", "marks": [["path", "M586,620.9 L646.0,620.9 A60,60 0 0 0 556.0,568.9 Z", "o"], ["path", "M586,620.9 L560.0,575.9 A52,52 0 0 0 534.0,620.9 Z", "g"]], "h": 239}, {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}]}]],
+    ["Mark 120° on the bar. The other part is b. We do not need the 70°.", [{"k": "own", "marks": [["path", "M586,620.9 L646.0,620.9 A60,60 0 0 0 556.0,568.9 Z", "o"], ["path", "M586,620.9 L560.0,575.9 A52,52 0 0 0 534.0,620.9 Z", "g"]], "h": 239}, {"k": "bar", "rows": [{"parts": [[120, "120°", "o"], [60, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["So take 120 away from 180. Write b.", [{"k": "own", "marks": [["path", "M586,620.9 L646.0,620.9 A60,60 0 0 0 556.0,568.9 Z", "o"], ["path", "M586,620.9 L560.0,575.9 A52,52 0 0 0 534.0,620.9 Z", "g"]]}, {"k": "bar", "rows": [{"parts": [[120, "120°", "o"], [60, "b = ?", "g"]], "top": "180° (straight line)"}]}]]
+   ]
+  },
+  "fill": ["60°"]
+ },
+ "youdo-1": {
+  "goal": "We find: a.",
+  "steps": [
+   "2 straight lines cross. a faces 75°.",
+   "Vertically opposite angles are equal.",
+   "So a = 75°."
+  ],
+  "why": "Both angles make 180° with the same angle beside them.",
+  "say": [
+   "a faces 75 degrees.",
+   "Opposite angles are equal."
+  ],
+  "answer": "a = 75° (vertically opposite).",
+  "pic": {
+   "fp": "1ybt082",
+   "make": [
+    ["Cross 2 straws. Open them until one angle is 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "", "w"], [105, "", "w"]], "turn": 360, "from": 55}],
+    ["Find a. It is the angle across the crossing from 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}],
+    ["Trace the 75° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a = ?", "g"], [105, "", "w"]], "turn": 360, "from": 55}]
+   ],
+   "see": [
+    ["Trace the 2 lines with your finger. They cross at the top of the triangle.", {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}],
+    ["Find a. It faces 75° across the crossing.", {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}],
+    ["The purple angle makes a straight line with 75°. It makes a straight line with a too. Compare a with 75°.", [{"k": "own", "marks": [["path", "M280.7,194.4 L253.7,162.2 A42,42 0 0 0 256.6,228.8 Z", "p"], ["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]], "crop": [0, 0, 612.0, 344]}, {"k": "bar", "rows": [{"parts": [[75, "75°", "o"], [105, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[75, "a = ?", "g"], [105, "same", "p"]], "top": "180° (line 2)"}]}]],
+    ["So compare a with 75°. Write a.", {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]},
+    [{"k": "own", "marks": [["path", "M280.7,194.4 L253.7,162.2 A42,42 0 0 0 256.6,228.8 Z", "p"], ["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]], "crop": [0, 0, 612.0, 344]}, {"k": "bar", "rows": [{"parts": [[75, "75°", "o"], [105, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[75, "a = ?", "g"], [105, "same", "p"]], "top": "180° (line 2)"}]}],
+    {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"], ["t", 281, 358, "75°", "b", 32]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: a first, then b.",
+  "steps": [
+   "a faces 65°. Vertically opposite angles are equal.",
+   "Write the size of a in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 90 and a away from 180 to find b.",
+   "So a = 65° and b = 180 − 90 − 65 = 25°."
+  ],
+  "why": "Opposite angles are equal. The 3 angles of a triangle make 180°.",
+  "say": [
+   "a faces 65 degrees.",
+   "Opposite angles are equal.",
+   "180 minus 155 is 25."
+  ],
+  "answer": "a = 65° (vertically opposite) and b = 25° (triangle).",
+  "pic": {
+   "fp": "bp69me",
+   "make": [
+    ["Cross 2 straws. Open them until one angle is 65°.", {"k": "angle", "parts": [[65, "65°", "o"], [115, "", "w"], [65, "", "w"], [115, "", "w"]], "turn": 360, "from": 90}],
+    ["Trace the 65° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[65, "65°", "o"], [115, "", "w"], [65, "a", "g"], [115, "", "w"]], "turn": 360, "from": 90}],
+    ["Cut out a paper triangle like this. Its corners are 90°, a and b.", {"k": "own", "marks": [["path", "M206,359.9 L258.0,359.9 A52,52 0 0 0 206.0,307.9 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"], ["path", "M606,359.9 L558.9,337.9 A52,52 0 0 0 554.0,359.9 Z", "p"]]}],
+    ["Tear off the corners. Put 90° and a on a straight edge. Corner b fills the gap.", {"k": "angle", "parts": [[90, "90°", "o"], [65, "a", "g"], [25, "b = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look where the 2 lines cross. a is opposite 65°.", {"k": "own", "marks": [["path", "M206,173.4 L206.0,117.4 A56,56 0 0 0 155.2,149.7 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"]]}],
+    ["The purple angle makes a straight line with 65°. It makes a straight line with a too. Compare a with 65°.", [{"k": "own", "marks": [["path", "M206,173.4 L167.9,155.6 A42,42 0 0 0 206.0,215.4 Z", "p"], ["path", "M206,173.4 L206.0,117.4 A56,56 0 0 0 155.2,149.7 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"]]}, {"k": "bar", "rows": [{"parts": [[65, "65°", "o"], [115, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[65, "a = ?", "g"], [115, "same", "p"]], "top": "180° (line 2)"}]}]],
+    ["Now look inside the triangle. The angles are 90° (the square corner), a and b.", {"k": "own", "marks": [["path", "M206,359.9 L258.0,359.9 A52,52 0 0 0 206.0,307.9 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"], ["path", "M606,359.9 L558.9,337.9 A52,52 0 0 0 554.0,359.9 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180°. The parts are 90°, a and b.", [{"k": "own", "marks": [["path", "M206,359.9 L258.0,359.9 A52,52 0 0 0 206.0,307.9 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"], ["path", "M606,359.9 L558.9,337.9 A52,52 0 0 0 554.0,359.9 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [65, "a", "g"], [25, "b = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So write a first. Then take 90° and a away from 180 to find b.", [{"k": "own", "marks": [["path", "M206,173.4 L206.0,117.4 A56,56 0 0 0 155.2,149.7 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"], ["path", "M206,359.9 L258.0,359.9 A52,52 0 0 0 206.0,307.9 Z", "o"], ["path", "M606,359.9 L558.9,337.9 A52,52 0 0 0 554.0,359.9 Z", "p"]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [65, "a", "g"], [25, "b = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M206,173.4 L206.0,117.4 A56,56 0 0 0 155.2,149.7 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M206,359.9 L258.0,359.9 A52,52 0 0 0 206.0,307.9 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"], ["path", "M606,359.9 L558.9,337.9 A52,52 0 0 0 554.0,359.9 Z", "p"], ["t", 318, 270, "65°", "b", 30]]},
+    [{"k": "own", "marks": [["path", "M206,173.4 L206.0,117.4 A56,56 0 0 0 155.2,149.7 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"], ["path", "M206,359.9 L258.0,359.9 A52,52 0 0 0 206.0,307.9 Z", "o"], ["path", "M606,359.9 L558.9,337.9 A52,52 0 0 0 554.0,359.9 Z", "p"], ["t", 318, 270, "65°", "b", 30]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [65, "a = 65°", "g"], [25, "b = ?", "p"]], "top": "180° (triangle)"}]}],
+    [{"k": "own", "marks": [["path", "M206,173.4 L206.0,117.4 A56,56 0 0 0 155.2,149.7 Z", "o"], ["path", "M206,173.4 L206.0,225.4 A52,52 0 0 0 253.1,195.4 Z", "g"], ["path", "M206,359.9 L258.0,359.9 A52,52 0 0 0 206.0,307.9 Z", "o"], ["path", "M606,359.9 L558.9,337.9 A52,52 0 0 0 554.0,359.9 Z", "p"], ["t", 318, 270, "65°", "b", 30], ["t", 438, 324, "25°", "b", 30]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [65, "a = 65°", "g"], [25, "25°", "p"]], "top": "180° (triangle)", "under": [[2, 2, "b = 25°"]]}]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: a first, then b.",
+  "steps": [
+   "a faces 40°. Vertically opposite angles are equal.",
+   "Write the size of a in the triangle.",
+   "The 3 angles of the triangle make 180°. Take 90 and a away from 180 to find b.",
+   "So a = 40° and b = 180 − 90 − 40 = 50°."
+  ],
+  "why": "Opposite angles are equal. The 3 angles of a triangle make 180°.",
+  "say": [
+   "a faces 40 degrees.",
+   "Opposite angles are equal.",
+   "180 minus 130 is 50."
+  ],
+  "answer": "a = 40° (vertically opposite) and b = 50° (triangle).",
+  "pic": {
+   "fp": "bp69me",
+   "make": [
+    ["Cross 2 straws. Open them until one angle is 40°.", {"k": "angle", "parts": [[40, "40°", "o"], [140, "", "w"], [40, "", "w"], [140, "", "w"]], "turn": 360, "from": 90}],
+    ["Trace the 40° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[40, "40°", "o"], [140, "", "w"], [40, "a", "g"], [140, "", "w"]], "turn": 360, "from": 90}],
+    ["Cut out a paper triangle like this. Its corners are 90°, a and b.", {"k": "own", "marks": [["path", "M197,703.3 L249.0,703.3 A52,52 0 0 0 197.0,651.3 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"], ["path", "M577,703.3 L543.6,663.5 A52,52 0 0 0 525.0,703.3 Z", "p"]]}],
+    ["Tear off the corners. Put 90° and a on a straight edge. Corner b fills the gap.", {"k": "angle", "parts": [[90, "90°", "o"], [40, "a", "g"], [50, "b = ?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look where the 2 lines cross. a is opposite 40°.", {"k": "own", "marks": [["path", "M197,250.4 L197.0,194.4 A56,56 0 0 0 161.0,207.5 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"]]}],
+    ["The purple angle makes a straight line with 40°. It makes a straight line with a too. Compare a with 40°.", [{"k": "own", "marks": [["path", "M197,250.4 L170.0,218.2 A42,42 0 0 0 197.0,292.4 Z", "p"], ["path", "M197,250.4 L197.0,194.4 A56,56 0 0 0 161.0,207.5 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"]], "crop": [0, 0, 603.0, 450]}, {"k": "bar", "rows": [{"parts": [[40, "40°", "o"], [140, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[40, "a = ?", "g"], [140, "same", "p"]], "top": "180° (line 2)"}]}]],
+    ["Now look inside the triangle. The angles are 90° (the square corner), a and b.", {"k": "own", "marks": [["path", "M197,703.3 L249.0,703.3 A52,52 0 0 0 197.0,651.3 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"], ["path", "M577,703.3 L543.6,663.5 A52,52 0 0 0 525.0,703.3 Z", "p"]]}],
+    ["Draw a bar for the triangle: 180°. The parts are 90°, a and b.", [{"k": "own", "marks": [["path", "M197,703.3 L249.0,703.3 A52,52 0 0 0 197.0,651.3 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"], ["path", "M577,703.3 L543.6,663.5 A52,52 0 0 0 525.0,703.3 Z", "p"]], "h": 270}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [40, "a", "g"], [50, "b = ?", "p"]], "top": "180° (triangle)"}]}]],
+    ["So write a first. Then take 90° and a away from 180 to find b.", [{"k": "own", "marks": [["path", "M197,250.4 L197.0,194.4 A56,56 0 0 0 161.0,207.5 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"], ["path", "M197,703.3 L249.0,703.3 A52,52 0 0 0 197.0,651.3 Z", "o"], ["path", "M577,703.3 L543.6,663.5 A52,52 0 0 0 525.0,703.3 Z", "p"]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [40, "a", "g"], [50, "b = ?", "p"]], "top": "180° (triangle)"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M197,250.4 L197.0,194.4 A56,56 0 0 0 161.0,207.5 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M197,703.3 L249.0,703.3 A52,52 0 0 0 197.0,651.3 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"], ["path", "M577,703.3 L543.6,663.5 A52,52 0 0 0 525.0,703.3 Z", "p"], ["t", 256, 446, "40°", "b", 28]]},
+    [{"k": "own", "marks": [["path", "M197,250.4 L197.0,194.4 A56,56 0 0 0 161.0,207.5 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"], ["path", "M197,703.3 L249.0,703.3 A52,52 0 0 0 197.0,651.3 Z", "o"], ["path", "M577,703.3 L543.6,663.5 A52,52 0 0 0 525.0,703.3 Z", "p"], ["t", 256, 446, "40°", "b", 28]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [40, "a = 40°", "g"], [50, "b = ?", "p"]], "top": "180° (triangle)"}]}],
+    [{"k": "own", "marks": [["path", "M197,250.4 L197.0,194.4 A56,56 0 0 0 161.0,207.5 Z", "o"], ["path", "M197,250.4 L197.0,302.4 A52,52 0 0 0 230.4,290.2 Z", "g"], ["path", "M197,703.3 L249.0,703.3 A52,52 0 0 0 197.0,651.3 Z", "o"], ["path", "M577,703.3 L543.6,663.5 A52,52 0 0 0 525.0,703.3 Z", "p"], ["t", 256, 446, "40°", "b", 28], ["t", 395, 656, "50°", "b", 28]]}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [40, "a = 40°", "g"], [50, "b = 50°", "p"]], "top": "180° (triangle)"}]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which reason goes with a = 75°?",
+  "steps": [
+   "Straight line: a is not next to 75°. This does not fit.",
+   "Triangle: we do not know the 2 bottom angles. This does not fit.",
+   "2 lines cross. a faces 75° across the crossing.",
+   "So a and 75° are opposite. Circle b) vertically opposite angles are equal."
+  ],
+  "why": "Opposite angles face each other where 2 straight lines cross.",
+  "say": [
+   "a faces 75 degrees.",
+   "The lines cross.",
+   "Opposite angles are equal."
+  ],
+  "answer": "b) Vertically opposite angles are equal.",
+  "pic": {
+   "fp": "zas6mt",
+   "make": [
+    ["Cross 2 straws. Open them until one angle is 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "", "w"], [105, "", "w"]], "turn": 360, "from": 55}],
+    ["Find a. Is it next to 75°, or across from 75°?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}],
+    ["Trace the 75° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}]
+   ],
+   "see": [
+    ["Find a and 75°. Trace the 2 lines that cross.", {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}],
+    ["Test a). Two angles on a straight line sit side by side. Do 75° and a sit side by side?", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [0]}]],
+    ["Test b). Opposite angles face each other across a crossing. Do 75° and a face each other?", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [1]}]],
+    ["Test c). For the triangle we need the 2 bottom angles. Do we know them?", [{"k": "own", "marks": [["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"], ["t", 82, 528, "?", "r", 40], ["t", 530, 528, "?", "r", 40]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [2]}]],
+    ["So circle the reason that fits 75° and a.", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": []}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is c = 50°? Then we find c.",
+  "steps": [
+   "b is on a straight line with 135°: b = 180 − 135 = 45°.",
+   "Test Rashid: 65 + 45 + 50 = 160. A triangle needs 180.",
+   "Take 65 and 45 away from 180 to find the real c.",
+   "So c = 180 − 65 − 45 = 70°, not 50°. Circle False."
+  ],
+  "why": "The 3 angles of a triangle must make 180°.",
+  "say": [
+   "180 minus 135 is 45.",
+   "65 plus 45 is 110.",
+   "180 minus 110 is 70."
+  ],
+  "answer": "False. b = 45° and c = 180 − 65 − 45 = 70°.",
+  "pic": {
+   "fp": "abnn4q",
+   "make": [
+    ["Put a protractor on the straight line. Turn from 0° to 135°.", {"k": "angle", "parts": [[135, "135°", "o"]], "turn": 180, "prot": true}],
+    ["Keep turning to the end of the line, 180°. This last part is b. Count on from 135.", {"k": "angle", "parts": [[135, "135°", "o"], [45, "b", "g"]], "turn": 180, "prot": true}],
+    ["Cut out a paper triangle like this. Its corners are 65°, b and c.", {"k": "own", "marks": [["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"]]}],
+    ["Tear off the corners. Put 65° and b on a straight edge. Then try Rashid's 50°. Does it fill the gap?", {"k": "angle", "parts": [[65, "65°", "o"], [45, "b", "g"], [50, "50°", "r"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at b. It sits on a straight line next to 135°.", {"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"]]}],
+    ["Draw a bar for the straight line: 180°. Find b.", [{"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[135, "135°", "o"], [45, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
+    ["Now look inside the triangle. The angles are 65°, b and c.", {"k": "own", "marks": [["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"]]}],
+    ["Test Rashid. Put 65°, b and 50° in a bar. Do they make 180°?", [{"k": "own", "marks": [["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[65, "65°", "o"], [45, "b", "g"], [50, "50°", "r"]], "lab": "Rashid"}, {"parts": [[180, "180°", "w"]], "lab": "Triangle"}]}]],
+    ["So circle True or False. Then find the real c.", [{"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["t", 395, 364, "45°", "b", 24]], "h": 170}, {"k": "bar", "rows": [{"parts": [[135, "135°", "o"], [45, "b = 45°", "g"]], "top": "180° (straight line)"}]}],
+    [{"k": "own", "marks": [["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"], ["t", 395, 364, "45°", "b", 24]], "h": 170}, {"k": "bar", "rows": [{"parts": [[65, "65°", "o"], [45, "45°", "g"], [50, "50°", "r"]], "lab": "Rashid"}, {"parts": [[180, "180°", "w"]], "lab": "Triangle"}]}],
+    [{"k": "own", "marks": [["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"], ["t", 395, 364, "45°", "b", 24]], "h": 170}, {"k": "bar", "rows": [{"parts": [[65, "65°", "o"], [45, "45°", "g"], [70, "c = ?", "p"]], "top": "180° (triangle)"}]}],
+    [{"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"], ["t", 395, 364, "45°", "b", 24], ["t", 226, 190, "70°", "b", 24]], "h": 170}, {"k": "bar", "rows": [{"parts": [[65, "65°", "o"], [45, "b = 45°", "g"], [70, "c = 70°", "p"]], "top": "180° (triangle)"}]}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
+ }
+}

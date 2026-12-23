@@ -5,12 +5,12 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "cubes",
   "ruler",
   "geoboard",
   "tiles",
   "base10_rods",
   "base10_units",
+  "cubes",
   "ten_frames",
   "clock",
   "shapes_2d"
@@ -36,23 +36,7 @@
     "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 16)",
-    "... 5 more"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Lay 6 cubes in a row for a long side, 2 cubes for a short side.",
-   "sources": [
-    "Warm-up 3",
-    "You Do (slide 20)"
+    "... 4 more"
    ]
   },
   {
@@ -65,7 +49,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a ruler along each side of Tiny's shape.",
+   "example": "Lay a ruler along each side of Nouf's shape.",
    "sources": [
     "We Do (slide 11)",
     "Support line (Student sheet note)"
@@ -91,7 +75,7 @@
     "You Do (slide 15)",
     "You Do (slide 16)",
     "1 · ★",
-    "... 8 more"
+    "... 9 more"
    ]
   },
   {
@@ -104,7 +88,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Hold a square tile. Turn it.",
+   "example": "Hold a square tile.",
    "sources": [
     "Check 5",
     "Check 7",
@@ -141,6 +125,21 @@
    "example": "Build 41, 14 and 40 with ten rods and cubes.",
    "sources": [
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 3 cube towers: Ali 9, Omar 7, Sara 5.",
+   "sources": [
+    "Warm-up 3"
    ]
   },
   {

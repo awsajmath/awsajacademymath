@@ -14,7 +14,7 @@ CLUBS_B = ttable(HB, [["Football", 14, 6, 20], ["Art", 5, 11, 16], ["Total", "b"
 LUNCH = ttable(["", "Rice", "Pasta", "Total"], [["Class 4A", 15, 9, 24], ["Class 4B", "a", 12, 25], ["Total", "b", 21, 49]], cw=[150, 100, 110, 100])
 TRIP = ttable(["", "Bus", "Car", "Total"], [["Boys", 18, 7, 25], ["Girls", 13, 12, 25], ["Total", 31, 19, 50]], cw=[110, 100, 100, 100])
 TRIP_GAP = ttable(["", "Bus", "Car", "Total"], [["Boys", 18, None, 25], ["Girls", None, 12, 25], ["Total", 31, None, 50]], cw=[110, 100, 100, 100])
-FRUIT = ttable(["", "Apple", "Banana", "Total"], [["Grade 3", 22, 18, 40], ["Grade 4", 16, 29, 45], ["Total", 38, 47, 85]], cw=[140, 110, 130, 100])
+FRUIT = ttable(["", "Apple", "Banana", "Total"], [["Grade 3", 22, 18, 40], ["Grade 4", 16, 29, 45], ["Total", 38, 47, 85]], cw=[130, 105, 145, 100])
 SWIM = ttable(["", "Can swim", "Cannot swim", "Total"], [["Boys", 21, "a", 30], ["Girls", "b", 6, 30], ["Total", 45, 15, 60]], cw=[110, 150, 180, 100])
 GAMES = ttable(["", "Chess", "Puzzles", "Total"], [["Boys", None, None, 20], ["Girls", None, 8, None], ["Total", 19, None, 40]], cw=[105, 105, 120, 95])
 SPORT = ttable(["", "Running", "Swimming", "Total"], [["Boys", 13, 7, 20], ["Girls", 9, "a", 22], ["Total", 22, "b", 42]], cw=[110, 150, 160, 100])
@@ -60,7 +60,7 @@ L = dict(
         dict(prompt="How many girls go by car?", svg=TRIP, work=fr("{B} girls"), a="12"),
         dict(prompt="Find a and b.", svg=LUNCH, work=frs("a = 25 − 12 = {B}", "b = 15 + {B} = {B}"), a="13; 13, 28",
              notes="Class 4B row: a = 25 − 12 = 13. Rice column: 15 + 13 = 28. Check: 28 + 21 = 49."),
-        dict(prompt="Tiny says: “36 + 36 = 72 children go to clubs.” Circle True or False.", svg=CLUBS, work=TF,
+        dict(prompt="Asma says: “36 + 36 = 72 children go to clubs.” Circle True or False.", svg=CLUBS, work=TF,
              a="False. The grand total is 36. We count it once."),
         dict(prompt="Complete the table.", svg=WALK, work="", a="Boys walk 8; girls by bus 15; walk total 19"),
     ],
@@ -103,7 +103,7 @@ L["guide"] = guide(
     ido_watch=["<b>Reads the Boys column for girls:</b> “Put one finger on Girls. Slide down to Art.”",
                "<b>Adds 20 + 14 for a:</b> “20 is the total. Is a bigger or smaller than the total?”"],
     talk="Partner A says the row and column; partner B reads the cell and says the full stem.",
-    wedo_watch=["<b>Agrees with Tiny (72):</b> “The rows and the columns count the same children.”",
+    wedo_watch=["<b>Agrees with Asma (72):</b> “The rows and the columns count the same children.”",
                 "<b>Fills a blank before its row has 2 numbers:</b> “Find a row or column with only 1 gap first.”"],
     stuck="Give a card to slide along the row; color the row and the column; use a bar model: total on top, parts below.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Rulers out to follow rows.",
@@ -146,7 +146,7 @@ attach(L, {
         N("In this problem we find a part, then a total.", "First a = 25 − 12 = 13 from the row; then the Rice total b = 15 + 13 = 28.", ["a: row total − 12.", "b: 15 + a.", "Check: 28 + 21 = 49."],
           "Frame: “a = 13, so b = 15 + 13 = 28.”", "Find b only after a.", "Writing b = 15. Response: “b is a total: add the column.”",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 25, "parts": ["?", 12]}]),
-        N("In this problem we check Tiny.", "The row totals and the column totals count the same 36 children, so we do not add them twice.", ["Grand total: 36.", "Rows give 36. Columns give 36.", "Circle False."],
+        N("In this problem we check Asma.", "The row totals and the column totals count the same 36 children, so we do not add them twice.", ["Grand total: 36.", "Rows give 36. Columns give 36.", "Circle False."],
           "Frame: “False. The grand total is 36.”", "Count children in rows, then in columns: same children.", "Circling True. Response: “Are there new children in the columns?”", tools=[{"k": "grid", "cols": 4, "rows": 4}]),
         N("In this problem we complete a table.", "Start with a line that has only 1 gap: boys walk = 24 − 16 = 8; girls by bus = 31 − 16 = 15; walk total = 8 + 11 = 19.", ["Boys row: 24 − 16 = 8.", "Bus column: 31 − 16 = 15.", "Walk column: 8 + 11 = 19."],
           "Frame: “This row has 1 gap, so ___ − ___ = ___.”", "Tick each line when it adds up.", "Starting with a line with 2 gaps. Response: “Find a line with 1 gap.”",

@@ -112,9 +112,9 @@
   {
    "n": 13,
    "say": "Estimate first: 1,400 × 4 is 5,600.",
-   "ask": "Is Dani right?",
+   "ask": "Is Dalal right?",
    "look_for": {
-    "right": "False. Dani did not exchange. 1,432 × 4 = 5,728 (estimate 1,400 × 4 = 5,600).",
+    "right": "False. Dalal did not exchange. 1,432 × 4 = 5,728 (estimate 1,400 × 4 = 5,600).",
     "mistake": "Says True: does not estimate."
    }
   },
@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Think about what 0 groups of a number means.",
-   "ask": "Is Ron right?",
+   "ask": "Is Rashid right?",
    "look_for": {
     "right": "False. 0 groups of 7,423 is 0.",
-    "mistake": "Agrees with Ron: mixes up × 0 and × 1."
+    "mistake": "Agrees with Rashid: mixes up × 0 and × 1."
    }
   }
  ]

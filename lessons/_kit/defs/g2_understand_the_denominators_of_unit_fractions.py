@@ -38,7 +38,7 @@ PT = lambda shape=None: {"k": "shapes2d", "shape": shape} if shape else {"k": "s
 
 
 def says(name, words, fs=26):
-    """a speech bubble with large words: "Tiny: ..." (one line)."""
+    """a speech bubble with large words: "Wafa: ..." (one line)."""
     w = round(len(name + words) * fs * 0.52 + 40)
     h = fs * 2 + 8
     b = (f'<rect x="3" y="3" width="{w}" height="{h}" rx="14" fill="white" stroke="#222" stroke-width="2.4"/>'
@@ -99,8 +99,8 @@ L = dict(
              svg=NC(row(lab(NC(rect_parts([1, 1, 1, 1], w=150, h=110)), "A"), lab(NC(rect_parts([1, 2, 1, 3], w=150, h=110)), "B"),
                         lab(CIR(4, k=0, r=58), "C"), lab(NC(sqdiag(s=112)), "D"), gap=34)),
              work=all_of(["A", "B", "C", "D"]), a="A, C and D (B has 4 parts, but they are not equal)"),
-        dict(prompt="Tiny says the denominator is 3. Do you agree? Circle.",
-             svg=col(NC(rect_parts([2, 1, 1], shaded=(2,), w=330, h=100)), says("Tiny", "The denominator is 3."), gap=14),
+        dict(prompt="Wafa says the denominator is 3. Do you agree? Circle.",
+             svg=col(NC(rect_parts([2, 1, 1], shaded=(2,), w=330, h=100)), says("Wafa", "The denominator is 3."), gap=14),
              work=choices(["Yes", "No"]) + fr(f'The parts are not {BOX}.'), a="No. The parts are not equal, so it is not 1 third."),
     ],
     youdo=[
@@ -116,8 +116,8 @@ L = dict(
              work=mc(["1", "5", "6", "7"]), a="c) 6"),
         dict(stars=2, prompt="Is the square split into halves, thirds or fourths? Circle.", svg=NC(rect_parts([1, 1], w=120, h=120, vertical=False)),
              work=HTF, a="halves (2 equal parts)"),
-        dict(stars=3, prompt="Tiny says 1 third is shaded. Do you agree? Explain why.",
-             svg=col(NC(tri4(shaded=(2,), s=150)), says("Tiny", "1 third is shaded."), gap=12),
+        dict(stars=3, prompt="Wafa says 1 third is shaded. Do you agree? Explain why.",
+             svg=col(NC(tri4(shaded=(2,), s=150)), says("Wafa", "1 third is shaded."), gap=12),
              work=choices(["Yes", "No"]) + SPLIT, a="No. The whole is split into 4 equal parts, so 1 fourth is shaded."),
         dict(stars=3, prompt="Split each rectangle into 4 equal parts. Use different ways. Shade 1 part.",
              svg=NC(col(rect_parts([1], w=220, h=120), rect_parts([1], w=220, h=120), gap=24)),
@@ -150,8 +150,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts unequal parts:</b> “Are the parts equal? If not, it is not a unit fraction.”</li><li><b>Square cut corner to corner looks odd:</b> “Same size? Then they are equal parts.”</li></ul>
 <h4>If stuck</h4><p>Fold a paper strip into 2, then 3, then 4 equal parts.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and paper shapes on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: equal parts, count them, denominator, write 1 over the denominator. Leave Tiny's triangle and the draw-your-own (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a circle split into 4 equal parts. Shows: makes fourths (assessment item).</li><li>Hexagon in 6 equal parts: denominator 6, 1 sixth. Shows: reads the denominator.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: equal parts, count them, denominator, write 1 over the denominator. Leave Wafa's triangle and the draw-your-own (★★★) until this is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a circle split into 4 equal parts. Shows: makes fourths (assessment item).</li></ul>
 <h4>Show call</h4><p>A shape with 4 parts that are not equal. “Is it split into fourths?” (No: the parts are not equal.)</p>""",
     "Sheet": sheet_guide("“The whole is split into ___ equal parts.” “The denominator is ___.” “The parts must be equal.”",
                          "Fraction strips, paper circles and squares to fold, colored pencils."),
@@ -214,11 +214,11 @@ finish(L, {
              steps=["Look at each shape.", "Count the parts.", "Check they are the same size.", "Circle A, C and D."],
              ell="Frame: “___ has 4 equal parts.” / “___ is not equal.”", tier2="Forced choice for each shape: “equal or not equal?”",
              watch="Circling B (it has 4 parts). Response: “Are the 4 parts the same size?”", tools=[FB(4, 0)]),
-        dict(intro="In this problem we check Tiny's answer.",
-             point="Tiny counted 3 parts, but the parts are not equal, so the denominator cannot be 3. A fraction needs equal parts.",
+        dict(intro="In this problem we check Wafa's answer.",
+             point="Wafa counted 3 parts, but the parts are not equal, so the denominator cannot be 3. A fraction needs equal parts.",
              steps=["Look at the parts.", "Are they the same size? No.", "Circle No.", "Write: the parts are not equal."],
              ell="Frame: “No, because the parts are not ___.”", tier2="Lay a paper strip over the parts to compare sizes.",
-             watch="Agreeing with Tiny (3 parts). Response: “Is the big part the same size as the small parts?”"),
+             watch="Agreeing with Wafa (3 parts). Response: “Is the big part the same size as the small parts?”"),
     ],
     "youdo": [
         dict(intro="In this problem we find 1 half of a bar.", point="2 equal parts, 1 shaded: 1 half. The denominator is 2.",
@@ -249,12 +249,12 @@ finish(L, {
              steps=["1. Check the parts are equal.", "2. Count the parts: 2.", "3. Circle halves."],
              tell="“2 equal parts are called halves.”", ell="Hold up 2 fingers: “halves”.",
              tier2="Fold a paper square in half.", watch="Circling thirds. Response: “Count the parts: 1, 2.”", tools=[FB(2, 0)]),
-        dict(intro="In this problem we check Tiny's answer and explain.",
-             point="The triangle is split into 4 equal triangles, so 1 part is 1 fourth, not 1 third. Tiny forgot to count all the parts.",
+        dict(intro="In this problem we check Wafa's answer and explain.",
+             point="The triangle is split into 4 equal triangles, so 1 part is 1 fourth, not 1 third. Wafa forgot to count all the parts.",
              steps=["1. Count all the small triangles: 4.", "2. Check they are equal.", "3. Circle No.", "4. Write 4 in the box."],
              tell="“Count every small triangle, the middle one too.”", ell="Frame: “No, because the whole is split into ___ equal parts.”",
              tier2="Pattern blocks: 4 green triangles make the big triangle.",
-             watch="Agreeing with Tiny (missing the middle triangle). Response: “Count again. Touch the middle one.”",
+             watch="Agreeing with Wafa (missing the middle triangle). Response: “Count again. Touch the middle one.”",
              reveals="Counts all the equal parts and explains why.", tools=[{"k": "patternblocks", "outline": "triangle", "big": True}, FB(4)]),
         dict(intro="In this problem we split rectangles into 4 equal parts in 2 ways.",
              point="Fourths can look different (4 strips or a 2 by 2 grid) but each part is the same size, so each is 1 fourth.",

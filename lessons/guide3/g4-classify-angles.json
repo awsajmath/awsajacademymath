@@ -97,7 +97,7 @@
    "ask": "Are angles x and y acute or obtuse?",
    "look_for": {
     "right": "False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",
-    "mistake": "Agrees with Tiny: thinks shorter lines make a smaller angle."
+    "mistake": "Agrees with Bilal: thinks shorter lines make a smaller angle."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Look inside the shape at each corner.",
-   "ask": "What is the name of each angle?",
+   "say": "Acute means less than a right angle.",
+   "ask": "Is this angle less than a right angle?",
    "look_for": {
-    "right": "A right, B obtuse, C acute, D right",
-    "mistake": "Names the angle outside the shape."
+    "right": "A and C",
+    "mistake": "Circles the angle with the longest lines."
    }
   },
   {
@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "Start at 90° and think about bigger or smaller.",
-   "ask": "Is Rosie's angle acute or obtuse?",
+   "ask": "Is Reem's angle acute or obtuse?",
    "look_for": {
     "right": "Obtuse. 90° + 3° = 93°, which is greater than 90°.",
     "mistake": "Says acute: takes 3 from 90."

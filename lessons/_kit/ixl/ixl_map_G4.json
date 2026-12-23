@@ -2272,7 +2272,8 @@
   },
   "366": {
    "l": [
-    "g4-points-lines-line-segments-and-rays"
+    "g4-points-lines-line-segments-and-rays",
+    "g4-sort-shapes-by-lines-and-angles"
    ],
    "fit": "loose"
   },
@@ -2360,7 +2361,8 @@
   "380": {
    "l": [
     "g4-lengths-and-angles-in-shapes",
-    "g4-classify-angles"
+    "g4-classify-angles",
+    "g4-sort-shapes-by-lines-and-angles"
    ],
    "fit": "close"
   },
@@ -2378,13 +2380,15 @@
   },
   "383": {
    "l": [
-    "g4-lengths-and-angles-in-shapes"
+    "g4-lengths-and-angles-in-shapes",
+    "g4-sort-shapes-by-lines-and-angles"
    ],
    "fit": "close"
   },
   "384": {
    "l": [
-    "g4-lengths-and-angles-in-shapes"
+    "g4-lengths-and-angles-in-shapes",
+    "g4-sort-shapes-by-lines-and-angles"
    ],
    "fit": "close"
   },
@@ -2396,7 +2400,8 @@
   },
   "386": {
    "l": [
-    "g4-lengths-and-angles-in-shapes"
+    "g4-lengths-and-angles-in-shapes",
+    "g4-sort-shapes-by-lines-and-angles"
    ],
    "fit": "close"
   },
@@ -2414,7 +2419,8 @@
   },
   "389": {
    "l": [
-    "g4-lengths-and-angles-in-shapes"
+    "g4-lengths-and-angles-in-shapes",
+    "g4-sort-shapes-by-lines-and-angles"
    ],
    "fit": "close"
   },
@@ -3005,6 +3011,12 @@
   "g4-use-known-facts-to-add-and-subtract-decimals-within-1": [
    292,
    302
+  ],
+  "g4-sort-shapes-by-lines-and-angles": [
+   383,
+   384,
+   380,
+   386
   ]
  }
 }
