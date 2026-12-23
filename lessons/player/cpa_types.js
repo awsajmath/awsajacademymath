@@ -2339,6 +2339,22 @@
     s += ends;   // the end ticks over the counter, so a counter near an end never hides it
     return svg(W, drop ? 256 : o.at ? 240 : 200, s);
   }
+  // one short number line, y the line: the number in a box over it, halfway dashed, and (go) a green arrow along the line to the nearer end
+  function rnShort(x, y, go) {
+    const A = 70, B = 570, X = v => A + (v - x.lo) / (x.hi - x.lo) * (B - A), up = x.half || x.n > x.mid, xn = X(x.n), e = up ? B : A, z = up ? x.hiS : x.loS; let s = `<line x1="${A - 24}" x2="${B + 24}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="3.5"/>`;
+    for (let i = 0; i <= 10; i++) { const q = A + i * 50; s += `<line x1="${q}" x2="${q}" y1="${y - (i % 10 ? 8 : 18)}" y2="${y + (i % 10 ? 8 : 18)}" stroke="${INK}" stroke-width="${i % 10 ? 2 : 3.5}"/>`; }
+    s += `<line x1="320" x2="320" y1="${y - 24}" y2="${y + 24}" stroke="${SEE}" stroke-width="3" stroke-dasharray="6 4"/>` + txt(320, y + 40, x.midS, { size: 20, fill: SEE }) + txt(A, y + 40, x.loS, { size: 25 }) + txt(B, y + 40, x.hiS, { size: 25 });
+    if (go) s += `<path d="M${xn} ${y}H${e + (up ? -12 : 12)}" stroke="#2E7D32" stroke-width="7"/><path d="M${e} ${y}l${up ? -16 : 16} -11v22z" fill="#2E7D32"/><rect x="${e - z.length * 8 - 8}" y="${y + 21}" width="${z.length * 16 + 16}" height="37" rx="7" fill="none" stroke="${BLUE}" stroke-width="3"/>`;
+    const w = x.shown.length * 14 + 18; return s + `<circle cx="${xn}" cy="${y}" r="11" fill="#E07B00" stroke="#fff" stroke-width="2.5"/><rect x="${xn - w / 2}" y="${y - 58}" width="${w}" height="36" rx="6" fill="#FFF1E0" stroke="#E07B00" stroke-width="2.4"/>` + txt(xn, y - 39, x.shown, { size: 24, fill: '#B35500' });
+  }
+  // an estimate, Write it: both numbers on their own number lines, each jumps to its rounded number on its own step, then the rounded sum (and the exact one)
+  function rnEstW(a, b, sg) {
+    const L = [a, b], r = y => y.half || y.n > y.mid ? y.hi : y.lo, R = L.map(r), sum = (x, y) => sg === '+' ? x + y : x - y, E = sum(R[0], R[1]), X = sum(a.n, b.n), sh = `${fmt(R[0])} ${sg === '+' ? '+' : '−'} ${fmt(R[1])}`, xs = `${a.shown} ${sg === '+' ? '+' : '−'} ${b.shown}`;
+    return (said, now, o) => { const all = o.all.map(z => z.replace(/\u00a0/g, ' ').replace(/−/g, '-')), T = all.slice(0, o.k + 1), last = o.last, sq = sh.replace('−', '-'), xq = xs.replace('−', '-'), hit = y => last || T.some(z => new RegExp(`(?:^|round )${esc0(y.shown)}\\b[^]*(?:rounds to|: \\d)`, 'i').test(z) && !z.startsWith(`${y.shown} +`) && !z.startsWith(`${y.shown} -`));
+      const got = L.map(hit), ex = T.some(z => z.includes(`${xq} = `)), es = T.some(z => z.includes(`${sq} = `)), hasX = all.some(z => z.includes(`${xq} = `));
+      const h = 262, rows = [got[0] && got[1] ? [`Estimate: ${sh} = ${es || last ? fmt(E) : '?'}`, last] : [`Estimate: ${got[0] ? fmt(R[0]) : '?'} ${sg === '+' ? '+' : '−'} ${got[1] ? fmt(R[1]) : '?'} = ?`, false]].concat(hasX ? [[`Exact: ${xs} = ${ex || last ? fmt(X) : '?'}`, last]] : []);
+      return svg(640, h + rows.length * 42 + 12, L.map((y, i) => rnShort(y, 66 + i * 132, got[i])).join('') + rows.map(([z, bl], i) => txt(320, h + 24 + i * 42, z, { size: 28, fill: bl ? BLUE : INK })).join('')); };
+  }
   T.push({ id: 'rounding', match(t, ctx) {
     ctx = ctx || {};
     const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
@@ -2360,8 +2376,8 @@
         { text: `On a number line from ${b.loSW} to ${b.hiSW}, halfway is ${b.midSW}. ${q(b)}`, pic: () => rnLine(b, { mid: true, at: true }) },
         { text: chk ? `${op} the two rounded numbers. That is the estimate. Is your answer near it?` : `${op} the two rounded numbers. That is the estimate.`, pic: () => rnStack([a, b].map(y => rnLine(y, { mid: true, at: true }))),
         write: said => rnStack([a, b].map(y => rnLine(y, { mid: true, at: true, jump: new RegExp(`${esc0(y.shown)} is between[^]*rounds to`).test(said) }))) }];   // both lines; in Write it each number jumps to its rounded number on its own step
-      if (ctx.mode === 'quick') return { type: 'rounding', make: [], see: see.slice(0, 1) };
-      return { type: 'rounding', make, see };
+      if (ctx.mode === 'quick') return cuMark({ type: 'rounding', make: [], see: see.slice(0, 1) }, rnEstW(a, b, em[OP] === '+' ? '+' : '-'));
+      return cuMark({ type: 'rounding', make, see }, rnEstW(a, b, em[OP] === '+' ? '+' : '-'));
     }
     const its = tasks.map(q => rnItem(q.raw, q.e, q.unit)); if (!its.length || its.some(x => !x)) return null;
     const x = its[0];
@@ -6446,7 +6462,7 @@
       if (K.k === 'decomp' && !counts) {
         const first = has(/first digit|tens digit/i), lst = has(/last digit|ones digit/i), nT = K.ask === 'ones', nO = K.ask === 'tens', dr = has(/draw a rod/i) || !/draw a rod/i.test(A);
         return toCol({ kind: 'rod', top: fmt(N0), hotB: /rods make/i.test(now), arT: first && !(nT && !has(/first digit/i)), arO: lst, hotT: /first digit|tens digit/i.test(now) && !last, hotO: /last digit|ones digit/i.test(now) && !last, body: { t: first && dr ? T : 0, o: lst && dr || last ? O : 0 },
-          vt: nT ? '' : last || tS && k ? fmt(T) : first ? '?' : '', vo: nO ? (last && has(/are? \d ones/i) ? fmt(O) : '') : last || oS && k ? fmt(O) : lst ? '?' : '', at: last, ao: last && !nO }); }
+          vt: nT ? '' : last || tS && k ? fmt(T) : first ? '?' : '', vo: nO ? (last && has(/\b(?:are?|is) \d ones/i) ? fmt(O) : '') : last || oS && k ? fmt(O) : lst ? '?' : '', at: last, ao: last && !nO }); }
       // counted: the numbers the words say go beside the pieces, one after another
       const kind = fr || /\bframe/i.test(A) ? 'frame' : 'rod'; let c = 0, tt = null, tl = null, ol = null, tour = [], more = false;
       S.forEach((z, i) => { const c0 = c, me = i === k; let mine = [], q = null; if (i === all.length - 1) return;
@@ -9136,10 +9152,17 @@
   }
   /* ---- pictures */
   // the shape drawn big: o.show 'all' | 'given' (labels), o.done ticks the first k sides, o.start, o.moves (grid: number the first side's unit steps)
+  // a paper strip of v mm lying on a cm ruler: the cm spaces under it counted, ? on the last one
+  function peRuler(v) {
+    const n = v / 10, k = Math.max(5, Math.ceil(n) + 1), u = Math.min(100, 540 / k), X = 30, Y = 120; let s = `<rect x="${X - 12}" y="${Y}" width="${k * u + 24}" height="86" rx="6" fill="#fbe7a1" stroke="${INK}" stroke-width="2.5"/><rect x="${X}" y="${Y - 50}" width="${n * u}" height="48" fill="#BFE0F5" stroke="${INK}" stroke-width="2.5"/>` + txt(X + n * u / 2, Y - 25, `${v} mm`, { size: 26 });
+    for (let j = 0; j <= k * 10; j++) { const x = X + j * u / 10, h = j % 10 ? j % 5 ? 12 : 18 : 28; s += `<line x1="${x}" x2="${x}" y1="${Y}" y2="${Y + h}" stroke="${INK}" stroke-width="${j % 10 ? 1.2 : 2.4}"/>`; if (j % 10 === 0) s += txt(x, Y + 44, j / 10, { size: 20 }); }
+    for (let j = 0; j < Math.floor(n); j++) s += fdpG(j, X + j * u, Y - 50, u, 78) + fdpAt(j, txt(X + (j + .5) * u, Y - 68, j + 1 === n ? '?' : j + 1, { size: 24, fill: '#6E4300' }));
+    return svg(X * 2 + k * u, Y + 100, s + txt(X + k * u - 4, Y + 70, 'cm', { size: 18, anchor: 'end' }));
+  }
   function peShape(g, o) {
     o = o || {}; const V = g.V, S = g.sides, n = V.length, W = 600;
     const xs = V.map(p => p[0]), ys = V.map(p => p[1]), bx = Math.min(...xs), by = Math.min(...ys), bw = Math.max(...xs) - bx || 1, bh = Math.max(...ys) - by || 1;
-    const H = o.h || (g.ruler ? 400 : (g.rect || g.V.length < 6) && bh < 1.3 * bw ? 340 : 440), M = g.ruler ? 100 : 84, MY = o.my || M;
+    const H = o.h || (g.ruler ? 400 : (g.rect || g.V.length < 6) && bh < 1.3 * bw ? 340 : 440), M0 = g.ruler ? 100 : 84, M = o.labs ? Math.max(M0, Math.max(...o.labs.map(l => String(l).length)) * 15.6 + 26) : M0, MY = o.my || M0;
     const at = i => o.tour ? o.tour.indexOf(i) : -1, inAt = (i, z) => at(i) >= 0 ? fdpAt(at(i), z) : z;   // o.tour: the sides this step counts, in order; o.val: found sides, written in their box
     const sc = Math.min((W - 2 * M) / bw, (H - 2 * MY) / bh), ox = (W - bw * sc) / 2, oy = (H - bh * sc) / 2, P = V.map(p => [ox + (p[0] - bx) * sc, oy + (p[1] - by) * sc]);
     let s = '';
@@ -9551,7 +9574,7 @@
           else tx = realLen ? `Cut a paper strip for each side. Make each strip as long as its side.` : `Cut a paper strip for each side.${perCm}`;
           if (ac.length) tx = tx.replace(/^Cut/, 'Now cut');
           make.push({ text: tx, pic: () => peShape(g, { show: 'all', labs: mmLabs }) });
-          if (conv) make.push({ text: `Lay one ${conv.v} mm strip on a ruler. How many cm long is it?` });
+          if (conv) make.push({ text: `Lay one ${conv.v} mm strip on a ruler. How many cm long is it?`, pic: () => peRuler(conv.v) });
           make.push({ text: `Lay the strips end to end in one line, in order round the shape. The line is the perimeter. Add the lengths${conv ? ' in cm' : ''}.`, pic: () => peStrips(S.map(s => ({ v: s.v != null ? s.v : s.val, lab: s.v != null && s.how !== 'across' ? mmLab(s) : s.nm, ask: s.how === 'across' || !!s.sym })), { total: TQ, tour: true }) });
         }
         const ls = labelStep(); if (ls && !(S.every(s => s.how === 'lab' || s.how === 'across'))) see.push(ls);
@@ -16507,9 +16530,10 @@
   function adePairW(E) {
     const W = E.map(e => csWrite(e.v[0], e.v[1], '+')), sum = e => `${e.s} = ${fmt(e.v[0] + e.v[1])}`, still = z => z.replace(/ data-tour="\d+"/g, '').replace(/ data-at="\d+"/g, '');
     return (said, now, z) => { const all = z.all.map(x => x.replace(/\u00a0/g, ' ')), L = all.length - 1, own = []; let c = 0; all.forEach((x, k) => { const i = E.findIndex(e => x.includes(e.s)); if (k && k < L && i >= 0) c = i; own[k] = k === 0 || k === L ? -1 : c; });
-      const P = E.map((e, i) => { const ks = all.map((x, k) => k).filter(k => own[k] === i), S = [`Write ${e.s.split(' + ').join(' over ')}, ones under ones.`].concat(ks.map(k => all[k]), `So ${sum(e)}.`), at = z.k === 0 ? 0 : z.k === L ? S.length - 1 : own[z.k] === i ? 1 + ks.indexOf(z.k) : ks.length && ks[0] < z.k ? S.length - 1 : 0, g = W[i](S.slice(0, at + 1).join(' '), S[at], { k: at, all: S, last: at === S.length - 1 }) || adeChart(e.v, ndig(e.v[0] + e.v[1]), {}); return own[z.k] === i ? g : still(g); });
-      const V = P.map(g => { const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(g); return m ? [+m[1], +m[2]] : [400, 300]; }), H = Math.max(...V.map(v => v[1])); let x = 0;
-      return svg(V[0][0] + V[1][0] + 30, H, P.map((g, i) => { const r = `<g transform="translate(${x} 0)">${g.replace(/^\s*<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '')}</g>`; x += V[i][0] + 30; return r; }).join('')); };
+      const P = E.map((e, i) => { const ks = all.map((x, k) => k).filter(k => own[k] === i), gen = [0, 1, 2].filter(k => 10 ** k <= Math.max(...e.v)).map(k => { const D = e.v.map(v => Math.floor(v / 10 ** k) % 10), c = e.v.reduce((q, v) => q + v % 10 ** k, 0) >= 10 ** k ? 1 : 0, t = D[0] + D[1] + c; return `${['Ones', 'Tens', 'Hundreds'][k]}: ${D[0]} + ${D[1]}${c ? ' + 1' : ''} = ${t}.${t > 9 && k < 2 ? ` Exchange 10 ${['ones', 'tens'][k]} for 1 ${['ten', 'hundred'][k]}.` : ''}`; }), S = [`Write ${e.s.split(' + ').join(' over ')}, ones under ones.`].concat(ks.length ? ks.map(k => all[k]) : gen, `So ${sum(e)}.`), at = z.k === 0 ? 0 : z.k === L ? S.length - 1 : own[z.k] === i ? 1 + ks.indexOf(z.k) : ks.length && ks[0] < z.k ? S.length - 1 : 0, g = W[i](S.slice(0, at + 1).join(' '), S[at], { k: at, all: S, last: at === S.length - 1 }) || adeChart(e.v, ndig(e.v[0] + e.v[1]), {}); return own[z.k] === i ? g : still(g); });
+      const V = P.map(g => { const m = /viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"/.exec(g), v = m ? m.slice(1).map(Number) : [0, 0, 400, 300], X = []; for (const r of g.matchAll(/<rect[^>]*? x="([-\d.]+)"[^>]*? width="([\d.]+)"/g)) X.push(+r[1], +r[1] + +r[2]); for (const r of g.matchAll(/<text[^>]*? x="([-\d.]+)"/g)) X.push(+r[1] - 20, +r[1] + 20);
+        const a = X.length ? Math.max(v[0], Math.min(...X) - 12) : v[0], b = X.length ? Math.min(v[0] + v[2], Math.max(...X) + 12) : v[0] + v[2]; return [a, v[1], b - a, v[3]]; }), sc = V.map(v => 330 / v[3]); let x = 0;   // each picture cut to its columns, both the same height
+      const body = P.map((g, i) => { const r = `<g transform="translate(${x - V[i][0] * sc[i]} ${-V[i][1] * sc[i]}) scale(${sc[i]})">${g.replace(/^\s*<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '')}</g>`; x += V[i][2] * sc[i] + 40; return r; }).join(''); return svg(x - 40, 330, body); };
   }
   T.push({ id: 'add-2-digit-exchange', match(t, ctx) {
     ctx = ctx || {};
