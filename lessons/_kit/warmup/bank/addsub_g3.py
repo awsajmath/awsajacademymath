@@ -41,10 +41,10 @@ SKILLS = {
 TITLES = {
     'Add and subtract 1s, 10s, 100s and 1,000s': 'g3pv',
     'Add up to two 4-digit numbers - no exchange': 'g3addnox',
-    'Add two 4-digit numbers - one exchange': 'g3add1x',
-    'Add two 4-digit numbers - more than one exchange': 'g3addxx',
+    'Add two 3-digit numbers - one exchange': 'g3add1x',
+    'Add two 3-digit numbers - more than one exchange': 'g3addxx',
     'Subtract two 4-digit numbers - no exchange': 'g3subnox',
-    'Subtract two 4-digit numbers - one exchange': 'g3sub1x',
+    'Subtract two 3-digit numbers - one exchange': 'g3sub1x',
     'Subtract two 3-digit numbers - more than one exchange': 'g3subxx',
     'Subtract two 4-digit numbers - more than one exchange': 'g3subxx',
     'Efficient subtraction': 'g3eff',
