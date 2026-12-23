@@ -40,7 +40,8 @@
   const wOf = (t, sz) => String(t).length * sz * 0.6;
   const box = (x, y, w, h, f, s, d) => `<rect x="${f2(x - w / 2)}" y="${f2(y - h / 2)}" width="${f2(w)}" height="${h}" rx="10" fill="${f}" stroke="${s}" stroke-width="3"${d ? ' stroke-dasharray="8 6"' : ''}/>`;
   const qbox = (x, y) => M('q', box(x, y, 60, 42, C.q[0], C.q[1], 1) + tx(x, y + 1, '?', { sz: 30, c: C.q[1] }));
-  const abox = (x, y, t) => M('ans', box(x, y, wOf(t, 27) + 26, 44, PAPER, BL) + nt(x, y + 1, t, 27, BL));
+  // a stacked fraction is taller than a number: its box grows up, never onto the brace
+  const abox = (x, y, t) => { const f = /\d\/\d/.test(t); return M('ans', box(x, f ? y - 5 : y, wOf(t, 27) + 26, f ? 54 : 44, PAPER, BL) + nt(x, f ? y - 5.5 : y + 1, t, 27, BL)); };
   // the whole above the bar: a brace and its value, "?" or the answer
   const over = (x1, x2, y, v, st) => brace(x1, x2, y - 9, -1) + (st === 'q' ? qbox((x1 + x2) / 2, y - 42) : st === 'a' ? abox((x1 + x2) / 2, y - 43, v) : tx((x1 + x2) / 2, y - 40, v, { sz: 25 }));
   // under a short piece the number is smaller, and never leaves the picture (W)
