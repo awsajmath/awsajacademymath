@@ -200,7 +200,8 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   function wordAsk(say) {
     const C = window.AwsajCount; if (!C) return null; const up1 = w => w[0].toUpperCase() + w.slice(1).toLowerCase(), PR = { heavy: 'light', light: 'heavy', heavier: 'lighter', lighter: 'heavier', 'more cubes': 'fewer cubes', down: 'up', up: 'down' }, h = C.ends(say);
     const t = h.replace(/<span class="dm-a">([^<]*)<\/span>\.?\s*$/, (m, w) => /^(true|false)$/i.test(w) ? `True or false? [[True|False:${up1(w)}]]` : /^(yes|no)$/i.test(w) ? `Yes or no? [[Yes|No:${up1(w)}]]` : m).replace(/<span class="dm-a">([^<]*)<\/span>/g, (m, w) => PR[w] ? `[[${[w, PR[w]].sort().join('|')}:${w}]]` : m);
-    return t !== h ? { ask: C.slotsOf(t) } : null;
+    const z = t.replace(/<span class="dm-a">([ABC])<\/span>/g, (m, v) => `[[${v === 'C' ? 'A|B|C' : 'A|B'}:${v}]]`), q = C.slotsOf(z);
+    return t !== h && !/dm-a/.test(q) ? { ask: q } : null;
   }
   window.AwsajWordAsk = wordAsk;
   /* Try it on the balance: the problem's own 2 things go on it, or cubes go on 1 at a time until it is level. The other
@@ -685,6 +686,8 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   DRAW.lb = Z => { let q = `<path d="M130 236H470" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><path d="M190 240L170 306H430L410 240Z" fill="#e4e9ef" stroke="${INK}" stroke-width="5"/>${T(`${Z.win || Z.k * 16} ounces`, 300, 274, 34, Z.win ? BL : INK)}`; for (let i = 0; i < Z.k; i++) q += M('l' + i, `<path d="M${232 - 72 + i * 96} ${100}h80l14 128h-108z" fill="${PC.y[0]}" stroke="${YL}" stroke-width="5" stroke-linejoin="round"/>${T('1 pound', 200 + i * 96, 152, 20)}`) + M('z' + i, T('16 oz', 200 + i * 96, 192, 27, OR)); if (Z.win) q += M('cap', box(150, 14, 300, 56, 'a', `${Z.k} × 16 = ${Z.win}`, 34, 1)); return [q, 314]; };
   const dSand = DRAW.sand; DRAW.sand = Z => dSand({ ...Z, s: Z.S });
 
+  // Try it in a thin panel: Back and Check stay on their own row under the keys (the sorter's css puts them on the keys' row)
+  if (!document.getElementById('tk-css-scaletry')) { const e = document.createElement('style'); e.id = 'tk-css-scaletry'; e.textContent = '.wyt.narrow.dmstack.wy-thin[data-tool="scale"] .wy-dm:has(.tr-card) .dm-nav { grid-column: 1 / -1; grid-row: 3; justify-self: stretch; }'; document.head.appendChild(e); }
   /* Try it on these balances: the student puts the 2 things on, or adds cubes 1 at a time until it is level */
   function tryTask(p, pl) {
     const C = window.AwsajCount; if (!C) return; const Z = p.steps.map(x => x.Z), n = Z.length, cl = x => JSON.parse(JSON.stringify(x)), none = k => !k || k.c === 0; let used = 0;
@@ -693,12 +696,16 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
       if (none(A.L) && none(A.R) && q(B.L) && q(B.R)) put(i, { ask: 'Put 1 thing on each side. Tap them.', start: S => { S.dm = { task: 1, Z: { s: 'bal', d: 0 } }; S.cm = { t: 'two', L: cl(B.L), R: cl(B.R), end: B.d }; }, check: S => !!(S.dm.Z.L && S.dm.Z.R) || 'Put 1 thing on each side.' });
       else if (q(A.L) && q(B.L) && none(A.R) && B.R && B.R.c > 0 && B.R.c <= 10 && !B.R.off && /^(?:Add|Put)\b/.test(p.steps[i].say)) { const k = B.R.c, lv = !B.d;
         put(i, { ask: lv ? 'Add cubes to the other side. Stop when it is level. Tap +.' : `Put ${k} cube${k === 1 ? '' : 's'} on the other side. Tap +.`, start: S => { S.dm = { task: 1, Z: Object.assign(cl(A), { R: { c: 0 }, d: -1 }) }; S.cm = { t: 'cube', n: k, lv, end: B.d }; }, check: S => { const c = S.dm.Z.R.c; return c === k || (!c ? 'Tap + to put 1 cube on.' : lv ? c < k ? 'It is not level yet.' : 'Too many cubes. Take 1 off.' : `You put ${c}.`); } }); } }
+    // take cubes off the side that is down until it is level
+    for (let i = 1; i < n - 1 && !used; i++) { const A = Z[i - 1], B = Z[i]; if (A.s !== 'bal' || B.s !== 'bal' || !A.R || !B.R || !B.R.off || A.R.off || B.d || !A.d || !(A.L && A.L.c)) continue; const k = B.R.off;
+      put(i, { ask: `${p.steps[i].say.replace(/ Count:.*$/, '')} Tap a cube.`, start: S => { S.dm = { task: 1, Z: Object.assign(cl(A), { R: Object.assign(cl(B.R), { off: 0 }) }) }; S.cm = { t: 'off', n: k, d: A.d }; }, check: S => { const c = S.dm.Z.R.off; return c === k || (!c ? 'Tap a cube to take it off.' : c < k ? 'It is not level yet.' : 'Too many are off. Put 1 back.'); } }); }
     pl.steps.forEach((x, i) => { const w = x.try === undefined ? window.AwsajWordAsk(p.steps[i].say) : null; if (w) x.try = w; });
   }
   function drawTask(ctx) {
-    const C = window.AwsajCount, s = ctx.s, m = s.cm, Z = s.dm.Z; const set = () => { const c = Z.R ? Z.R.c : 0; Z.d = m.t === 'cube' ? (m.lv ? Math.sign(c - m.n) : c === m.n ? m.end : -1) : Z.L && Z.R ? m.end : Z.L ? -1 : Z.R ? 1 : 0; };
+    const C = window.AwsajCount, s = ctx.s, m = s.cm, Z = s.dm.Z; const set = () => { const c = Z.R ? Z.R.c : 0; Z.d = m.t === 'off' ? m.d * Math.sign(m.n - Z.R.off) : m.t === 'cube' ? (m.lv ? Math.sign(c - m.n) : c === m.n ? m.end : -1) : Z.L && Z.R ? m.end : Z.L ? -1 : Z.R ? 1 : 0; };
     let [q, H] = DRAW.bal(Z);
-    if (m.t === 'cube') { q += C.hit('+', 386, H + 6, 184, 84, { t: '+', l: 'Put 1 cube on', fs: 70 }) + (Z.R.c ? C.hit('-', 30, H + 6, 184, 84, { t: '−', back: 1, l: 'Take 1 cube off', fs: 70 }) : ''); H += 98; C.taps(ctx, a => { if (a === '+') { if (Z.R.c >= Math.min(12, m.n + 3)) return false; Z.R.c++; } else Z.R.c--; set(); }); }
+    if (m.t === 'off') { const y = 62 + 178 * Math.sin(Z.d * 0.17) + 162; if (Z.R.off < Z.R.c) q += C.hit('o', 478 - 102, y - 112, 204, 112, { r: 14, l: 'Take 1 cube off' }); if (Z.R.off) { q += C.hit('-', 30, H + 6, 184, 84, { t: '+', back: 1, l: 'Put 1 cube back', fs: 70 }); H += 98; } C.taps(ctx, a => { Z.R.off += a === 'o' ? 1 : -1; set(); }); }
+    else if (m.t === 'cube') { q += C.hit('+', 386, H + 6, 184, 84, { t: '+', l: 'Put 1 cube on', fs: 70 }) + (Z.R.c ? C.hit('-', 30, H + 6, 184, 84, { t: '−', back: 1, l: 'Take 1 cube off', fs: 70 }) : ''); H += 98; C.taps(ctx, a => { if (a === '+') { if (Z.R.c >= Math.min(12, m.n + 3)) return false; Z.R.c++; } else Z.R.c--; set(); }); }
     else { ['L', 'R'].forEach((k, i) => { const x = i ? 478 : 122; if (Z[k]) { q += C.hit(k, x - 110, 100, 220, 190, { back: 1, bare: 1, l: 'Take this off' }); return; } q += pic(m[k], x, H + 104, 100) + T(cap(nm(m[k])), x, H + 122, fit(cap(nm(m[k])), 190, 24)) + C.hit(k, x - 110, H + 2, 220, 138, { l: 'Put this on the scale' }); }); H += 146; C.taps(ctx, a => { Z[a] = Z[a] ? undefined : m[a]; set(); }); }
     ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="A balance scale">${q}</svg>`; size(ctx, 600, Math.round(H));
   }

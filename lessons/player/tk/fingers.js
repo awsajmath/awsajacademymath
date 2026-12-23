@@ -86,8 +86,10 @@
   }
   function overOf(ctx, C) {
     const s = ctx.s, m = s.cm; let g = '';
+    // a tap on the hand counts its next finger, so a small fingertip is easy to touch
+    if (m.t === 'num') [0, 1].forEach(h => { const k = m.ids.find(z => Math.floor(z / 5) === h && !(s.bd[z] || [])[0]); if (k != null) g += C.hit('f' + k, HX[h] + 2, 2, HW - 4, HH - 4, { bare: 1, r: 12, l: 'Count the next finger' }); });
     if (m.t === 'num') [0, 1].forEach(h => (TIP[cntH(s, h)] || []).forEach(([tx, ty], i) => { const k = h * 5 + i; if (!m.ids.includes(k) || (s.bd[k] || [])[0]) return; g += C.hit('f' + k, HX[h] + (h ? HW - tx : tx) - 12, ty - 11, 24, 30, { r: 12, l: 'Count this finger' }).replace('stroke-width="5" stroke-dasharray="13 9"', 'stroke-width="1.8" stroke-dasharray="4.5 3"'); }));
-    else m.on.forEach(h => { g += C.hit('h' + h, HX[h] + 2, 2, HW - 4, HH - 4, { r: 12, l: m.t === 'up' ? 'Put 1 finger up' : 'Put 1 finger down' }).replace('stroke-width="5" stroke-dasharray="13 9"', 'stroke-width="1.8" stroke-dasharray="5 3.5"').replace('.1)', '.04)'); });
+    else m.on.forEach(h => { const c = cntH(s, h), full = m.t === 'up' ? c >= 5 : c <= 0; g += C.hit('h' + h, HX[h] + 2, 2, HW - 4, HH - 4, { r: 12, back: full, bare: full, l: m.t === 'up' ? 'Put 1 finger up' : 'Put 1 finger down' }).replace('stroke-width="5" stroke-dasharray="13 9"', 'stroke-width="1.8" stroke-dasharray="5 3.5"').replace('.1)', '.04)'); });
     C.taps(ctx, a => { const k = +a.slice(1); if (a[0] === 'f') { s.bd[k] = [m.L[m.ids.filter(z => (s.bd[z] || [])[0]).length], m.c]; return; } const c = cntH(s, k), z = m.h0[k]; setH(s, k, m.t === 'up' ? (c >= 5 ? z : c + 1) : (c <= 0 ? z : c - 1)); if (m.t === 'up') Object.keys(s.bd).forEach(q => { if (!s.up[q]) delete s.bd[q]; }); });
     return g;
   }

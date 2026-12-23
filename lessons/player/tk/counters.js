@@ -758,6 +758,7 @@
       // the tool's own question about this step's picture
       if (x.q) return { move: true, ask: x.q, hint: 'Count them again.', start: (S, ctx) => { ctx._cm = null; const D = JSON.parse(JSON.stringify(B)); D.it.forEach(t => { delete t.n; }); S.cn = D; S.cm = { t: 'still' }; ctx._cn0 = ctx._cn1 = null; }, check: () => true };
       if (x.ask) return { ask: x.ask };
+      if (i === sc.length - 1 && /class="dm-a">(?:not )?equal</.test(x.say)) return { ask: slotsOf(ends(x.say).replace(/<span class="dm-a">((?:not )?equal)<\/span>/g, '[[equal|not equal:$1]]')) };
       const L = J.kind === 'seq' ? null : listAsk(x.say); if (L) return L;
       // the first step's number is on the picture already: the things with no color and no count
       if (!i) return () => { const q = new Set(((given && given()) || '').match(/\d+(?:\.\d+)?/g) || []), nw = []; const h = ends(x.say).replace(/<span class="dm-([ogp])">(\d+)<\/span>/g, (m, c, v) => { if (q.has(v)) return m; nw.push(v); return `[[${v}]]`; }); if (!nw.length) return null; const D = JSON.parse(JSON.stringify(B)); D.it.forEach(t => { delete t.n; delete t.x; }); D.box = D.lab = null; return { move: true, ask: h, start: (S, ctx) => { ctx._cm = null; S.cn = D; S.cm = { t: 'still' }; ctx._cn0 = ctx._cn1 = null; }, check: () => true }; };
