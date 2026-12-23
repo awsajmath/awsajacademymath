@@ -258,10 +258,10 @@
    ],
    "see": [
     ["Look at the 5 groups. Some are joined. Some are apart.", {"k": "own"}],
-    ["Count the first group.", {"k": "own", "marks": [["path", "M1.8999999999999986 1.5H79.9V80.5H1.8999999999999986Z", "y"]], "crop": [0, -2, 441, 120]}],
-    ["It has 2. Now count the next group.", {"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["path", "M91.69999999999999 1.5H169.7V80.5H91.69999999999999Z", "y"]], "crop": [0, -2, 441, 120]}],
-    ["It has 2 too. Now count the other groups.", {"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["t", 130.7, 98, "2", "n", 34], ["path", "M181.5 1.5H259.5V80.5H181.5Z", "y"], ["path", "M271.3 1.5H349.3V80.5H271.3Z", "y"], ["path", "M361.1 1.5H439.1V80.5H361.1Z", "y"]], "crop": [0, -2, 441, 120]}],
-    ["So circle Equal or Unequal. Write how many in each group.", [{"k": "own", "marks": [["t", 40.9, 98, "2", "n", 34], ["t", 130.7, 98, "2", "n", 34], ["t", 220.5, 98, "?", "n", 34], ["t", 310.3, 98, "?", "n", 34], ["t", 400.1, 98, "?", "n", 34]], "crop": [0, -2, 441, 120]}, {"k": "gk", "p": [["opt", ["Equal", "Unequal"], {}], ["eq", "[?] in each group", 32]]}]]
+    ["Count the first group.", {"k": "own", "marks": [["path", "M2.2 1.8H94.6V95.3H2.2Z", "y"]], "crop": [0.0, -2.4, 522.0, 142.0]}],
+    ["It has 2. Now count the next group.", {"k": "own", "marks": [["t", 48.4, 116.0, "2", "n", 40], ["path", "M108.5 1.8H200.9V95.3H108.5Z", "y"]], "crop": [0.0, -2.4, 522.0, 142.0]}],
+    ["It has 2 too. Now count the other groups.", {"k": "own", "marks": [["t", 48.4, 116.0, "2", "n", 40], ["t", 154.7, 116.0, "2", "n", 40], ["path", "M214.8 1.8H307.2V95.3H214.8Z", "y"], ["path", "M321.1 1.8H413.5V95.3H321.1Z", "y"], ["path", "M427.4 1.8H519.8V95.3H427.4Z", "y"]], "crop": [0.0, -2.4, 522.0, 142.0]}],
+    ["So circle Equal or Unequal. Write how many in each group.", [{"k": "own", "marks": [["t", 48.4, 116.0, "2", "n", 40], ["t", 154.7, 116.0, "2", "n", 40], ["t", 261.0, 116.0, "?", "n", 40], ["t", 367.3, 116.0, "?", "n", 40], ["t", 473.6, 116.0, "?", "n", 40]], "crop": [0.0, -2.4, 522.0, 142.0]}, {"k": "gk", "p": [["opt", ["Equal", "Unequal"], {}], ["eq", "[?] in each group", 32]]}]]
    ]
   }
  },
@@ -541,9 +541,9 @@
    ],
    "see": [
     ["Look at the 2 groups. One is joined. One is spread out.", {"k": "own"}],
-    ["Count the joined group.", {"k": "own", "marks": [["path", "M-1 1H91.5V90H-1Z", "y"]], "crop": [-3, -2, 192, 122]}],
-    ["It has 3. Now count the other group.", {"k": "own", "marks": [["t", 45.5, 107, "3", "n", 34], ["path", "M100 1H188V90H100Z", "y"]], "crop": [-3, -2, 192, 122]}],
-    ["So circle Equal or Unequal. Write how many in each group.", [{"k": "own", "marks": [["t", 45.5, 107, "3", "n", 34], ["t", 144.5, 107, "?", "n", 34]], "crop": [-3, -2, 192, 122], "h": 220}, {"k": "gk", "p": [["opt", ["Equal", "Unequal"], {}], ["eq", "[?] in each group", 32]]}]]
+    ["Count the joined group.", {"k": "own", "marks": [["path", "M-1.3 1.3H119.4V117.5H-1.3Z", "y"]], "crop": [-3.9, -2.6, 250.6, 159.2]}],
+    ["It has 3. Now count the other group.", {"k": "own", "marks": [["t", 59.4, 139.7, "3", "n", 44], ["path", "M130.5 1.3H245.4V117.5H130.5Z", "y"]], "crop": [-3.9, -2.6, 250.6, 159.2]}],
+    ["So circle Equal or Unequal. Write how many in each group.", [{"k": "own", "marks": [["t", 59.4, 139.7, "3", "n", 44], ["t", 188.6, 139.7, "?", "n", 44]], "crop": [-3.9, -2.6, 250.6, 159.2], "h": 220}, {"k": "gk", "p": [["opt", ["Equal", "Unequal"], {}], ["eq", "[?] in each group", 32]]}]]
    ]
   }
  }

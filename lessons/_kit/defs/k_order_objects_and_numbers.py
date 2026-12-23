@@ -15,7 +15,7 @@ from defs._yb13 import sized
 NT = {"k": "numbertrack", "from": 0, "to": 10}
 COLS = ["red", "blue", "green", "yellow"]
 CU = lambda *ns: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True,          # cube towers of these heights (QA qw1: was "cube", which has no towers setup)
-                  "items": [{"name": f"{n} cubes", "len": n, "color": COLS[i]} for i, n in enumerate(ns)]}
+                  "items": [{"name": f"{n} cube{'' if n == 1 else 's'}", "len": n, "color": COLS[i]} for i, n in enumerate(ns)]}
 ORD = big("{B}, {B}, {B}")
 CARDS = lambda *ns: cards([str(n) for n in ns], w=100, h=90, fs=54, gap=28)
 
@@ -260,7 +260,7 @@ L["warm4_guides"] = [
 # as pictures or number cards third. Group problems: the picture groups first, then their towers.
 from lessons import set_best, set_support_tools  # noqa: E402
 COL = ["red", "blue", "green", "yellow"]
-UH = lambda *ns: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": f"{n} cubes", "len": n, "color": COL[i]} for i, n in enumerate(ns)]}
+UH = lambda *ns: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": f"{n} cube{'' if n == 1 else 's'}", "len": n, "color": COL[i]} for i, n in enumerate(ns)]}
 NL = lambda *ns: {"k": "numberline", "from": 0, "to": 10, "marks": list(ns)}
 GR = lambda *g: {"k": "objects", "items": [{"kind": k, "n": n, "color": c} for k, n, c in g]}
 set_best(L, {
@@ -335,13 +335,13 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the smallest group.', at=2, correct_when='Points to B (1)', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 4, 'color': 'yellow'}, {'kind': 'star', 'n': 1, 'color': 'red'}, {'kind': 'ball', 'n': 6, 'color': 'blue'}]}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 3, 6, 9', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '6 cubes', 'len': 6, 'color': 'red'}, {'name': '3 cubes', 'len': 3, 'color': 'blue'}, {'name': '9 cubes', 'len': 9, 'color': 'green'}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Luay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 9 is the greatest, not the smallest. Smallest to greatest is 1, 4, 9.', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '9 cubes', 'len': 9, 'color': 'red'}, {'name': '4 cubes', 'len': 4, 'color': 'blue'}, {'name': '1 cubes', 'len': 1, 'color': 'green'}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Luay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 9 is the greatest, not the smallest. Smallest to greatest is 1, 4, 9.', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '9 cubes', 'len': 9, 'color': 'red'}, {'name': '4 cubes', 'len': 4, 'color': 'blue'}, {'name': '1 cube', 'len': 1, 'color': 'green'}]}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 2, 4, 7', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '2 cubes', 'len': 2, 'color': 'red'}, {'name': '7 cubes', 'len': 7, 'color': 'blue'}, {'name': '4 cubes', 'len': 4, 'color': 'green'}]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '8 cubes', 'len': 8, 'color': 'red'}, {'name': '3 cubes', 'len': 3, 'color': 'blue'}, {'name': '5 cubes', 'len': 5, 'color': 'green'}]}),
         dict(mode='point', prompt='Point to the greatest group.', at=3, correct_when='Points to C (6)', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 3, 'color': 'yellow'}, {'kind': 'apple', 'n': 2, 'color': 'red'}, {'kind': 'star', 'n': 6, 'color': 'blue'}]}),
-        dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 1, 4, 9', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '1 cubes', 'len': 1, 'color': 'red'}, {'name': '9 cubes', 'len': 9, 'color': 'blue'}, {'name': '4 cubes', 'len': 4, 'color': 'green'}]}),
+        dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 1, 4, 9', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '1 cube', 'len': 1, 'color': 'red'}, {'name': '9 cubes', 'len': 9, 'color': 'blue'}, {'name': '4 cubes', 'len': 4, 'color': 'green'}]}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 6, 5, 0', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '0 cubes', 'len': 0, 'color': 'red'}, {'name': '6 cubes', 'len': 6, 'color': 'blue'}, {'name': '5 cubes', 'len': 5, 'color': 'green'}]}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 5 and 7', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '2 cubes', 'len': 2, 'color': 'red'}, {'name': '5 cubes', 'len': 5, 'color': 'blue'}, {'name': '7 cubes', 'len': 7, 'color': 'green'}, {'name': '8 cubes', 'len': 8, 'color': 'yellow'}]}),
         dict(mode='build', prompt='Use cubes to show a cube train between 3 and 6 cubes long.', correct_when='Builds it: 4 or 5 cubes', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '3 cubes', 'len': 3, 'color': 'red'}, {'name': '4 cubes', 'len': 4, 'color': 'blue'}, {'name': '6 cubes', 'len': 6, 'color': 'green'}]}),
