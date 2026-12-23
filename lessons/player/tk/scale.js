@@ -72,12 +72,14 @@
   function opts(w, all, names) {
     w = w.trim(); if (!w || /[|:\]\[]/.test(w)) return null; const near = (L, i) => [L[(i + L.length - 1) % L.length], L[i], L[(i + 1) % L.length]], lw = w.toLowerCase();
     const P = POOL.find(p => p.some(x => x.toLowerCase() === lw)); if (P) { const cap = w[0] !== w[0].toLowerCase(); let L = P.map(x => cap ? x[0].toUpperCase() + x.slice(1) : x), i = L.findIndex(x => x.toLowerCase() === lw); if (L.length > 4) L = L.filter((x, j) => j === i || j % 2 === 0); return `${bar(L)}:${L.find(x => x.toLowerCase() === lw)}`; }
-    for (const L of [DAYS, MON]) { const i = L.indexOf(w); if (i >= 0) { const said = L.filter(x => all.includes(x)); if (said.length > 1 && said.length < 5) return `${bar(said)}:${w}`; }
+    for (const L of [DAYS, MON]) { const i = L.indexOf(w); if (i >= 0) { const said = L.filter(x => all.includes(x)); if (said.length < 5 && (said.length > 2 || said.length === 2 && !/\b(?:after|before|back|next|on \d)\b/i.test(all))) return `${bar(said)}:${w}`; }
       if (i >= 0) return `${bar(near(L, i))}:${w}`; }
+    for (const L of [DAYS, MON]) { const m = w.match(/^(\w+) and (\w+)$/), a = m ? L.indexOf(m[1]) : -1, b = m ? L.indexOf(m[2]) : -1; if (a >= 0 && b >= 0) { const N = L.length, two = (i, j) => `${L[i % N]} and ${L[j % N]}`; return `${bar([...new Set([w, two(a + 1, b + 1), two(a + N - 1, b + N - 1)])].sort())}:${w}`; } }
     const letters = [...new Set(((all + ' ' + ((TK.probInfo && TK.probInfo().text) || '')).match(/\b[A-F]\b(?!')/g) || []))].sort(); 
     if (/^[A-F]$/.test(w)) { const L = letters.length > 1 ? letters : 'ABC'.split(''); return L.includes(w) && L.length < 6 ? `${bar(L)}:${w}` : null; }
     let m = w.match(/^([A-F])( and |, )([A-F])$/); if (m) { const L = letters.length > 2 ? letters : 'ABC'.split(''), Z = []; L.forEach((a, i) => L.slice(i + 1).forEach(b => Z.push(a + m[2] + b))); const me = [m[1], m[3]].sort().join(m[2]); if (m[2] === ', ' && L.length === 2) return `${bar(['A, B', 'B, A'])}:${w}`; if (!Z.includes(w) || me !== w) return null; const rest = Z.filter(x => x !== w).slice(0, 2); return `${bar(rest.concat(w).sort())}:${w}`; }
     const T = w.split(/, /); if (T.length > 2 && T.length < 6 && T.every(x => x.length < 14)) { const r = T.slice().reverse(), q = T.slice(1).concat(T[0]); return `${bar([...new Set([w, r.join(', '), q.join(', ')])].sort())}:${w}`; }
+    if (names && names.length > 2) { const m = w.match(/^([a-z]+) and ([a-z]+)$/), a = m ? names.indexOf(m[1]) : -1, b = m ? names.indexOf(m[2]) : -1; if (a >= 0 && b >= 0) { const o = names.filter(x => x !== m[1] && x !== m[2]); return `${bar([w, `${m[1]} and ${o[0]}`, `${m[2]} and ${o[o.length - 1]}`].sort())}:${w}`; } }
     if (names && names.length > 1) { const n = names.find(x => x.toLowerCase() === lw.replace(/^the /, '')); if (n) { const cap = /^The /.test(w) ? 'The ' : /^the /.test(w) ? 'the ' : '', L = names.slice(0, 5); if (!L.includes(n)) return null; return `${bar(L.map(x => cap + x))}:${cap + n}`; } }
     return null;
   }
@@ -101,6 +103,7 @@
     if (/\[\[[^\]]*\|/.test(h)) [...new Set(S)].forEach(n => { const q = `[[${n}]]`; if (new RegExp('(^|\\D)' + n + '(\\D|$)').test((TK.probInfo && TK.probInfo().text) || '') && new RegExp('(^|[^\\d.,[])' + n + '(?![\\d\\]]|[.,:]\\d)').test(h)) h = h.split(q).join(n); });
     // True or False at the end gets its question
     if (!/\b(?:is|are) \[\[True\|False:\w+\]\]\.?$/.test(h)) h = h.replace(/\.? *(\[\[True\|False:\w+\]\])\.?$/, '. Now look at the problem. True or false? $1').replace(/^\. (?:Now look at the problem\. )?/, ''); void last;
+    h = h.replace(/([^?.])\. (\[\[Yes\|No:(?:Yes|No)\]\])\.?$/, (z, a, b) => /Not [^.]*$/.test(h.slice(0, h.lastIndexOf('. [[')))? z : `${a}. Now look at the problem. Yes or no? ${b}`);
     // "Not 8 cm. No." is a question; so is the sign between two numbers that are known
     h = h.replace(/Not ([^.]+(?:\.\d+)?[^.]*)\. (\[\[Yes\|No:No\]\])/, 'Is it $1? $2').replace(/So ([−-]?)\[\[([−-]?[\d,.]+)\]\] (<|>|&lt;|&gt;) ([−-]?)\[\[([−-]?[\d,.]+)\]\]/g, (z, a, b, s, c2, d) => `So ${a}${b} [[<|=|>:${s.replace('&lt;', '<').replace('&gt;', '>')}]] ${c2}${d}`);
     return (h.match(/\[\[/g) || []).length ? { ask: h } : null;
@@ -119,7 +122,7 @@
     const w = A.map(x => x.match(re)).find(Boolean) || h.replace(/<[^>]+>/g, '').match(new RegExp('(?:is|are|has|have|holds?|can hold) (?:the )?' + re.source)); if (!w) return ''; const v = w[0].replace(/^(?:is|are|has|have|holds?|can hold) /, ''), has = /water|votes|marbles|most|least|more|less|fewer/.test(v), hold = /hold/.test(h);
     if (/^(the )?same/.test(v)) return `Which ${n} are the same? Tap them.`; return `Which ${n > 1 ? 'ones' : 'one'} ${hold && has ? (n > 1 ? 'hold' : 'holds') : has ? (n > 1 ? 'have' : 'has') : n > 1 ? 'are' : 'is'} ${/^(longest|shortest|tallest|greatest|smallest|heaviest|lightest)$/.test(v) ? 'the ' : ''}${v}? Tap ${n > 1 ? 'them' : 'it'}.${tf ? ` Now look at the problem. True or false? [[True|False:${tf}]]` : yn ? ` Now look at the problem. Yes or no? [[Yes|No:${yn}]]` : ''}`;
   }
-  window.AwsajTry = { which, on, pick, step, bank, draw, words, opts, spec };
+  window.AwsajTry = { which, on,  pick, step, bank, draw, words, opts, spec };
 })();
 /* Kit tool: scale (Weighing scale; key balance = the same tool as a balance). Set-up keys as before:
    { k: 'scale', mode: 'dial', value (or "?" with answer), max, step, minor (marks between numbers), unit, hide,
@@ -317,6 +320,10 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { p = planOf(s, SM.info(Pb)); } catch (e) { p = null; }
     const pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
     if (pl) tryOf(p).forEach((t, i) => { if (t) { pl.steps[i].try = t; if (t.hand) { const an = pl.steps[i].anim; pl.steps[i].anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); } } });
+    const Y = window.AwsajTry; if (pl && Y) {
+      // turn the needle to the mass that is given: 1 small space a tap
+      if (p.kind === 'draw') { const i = p.steps.length - 1, B = p.steps[i].D, A = p.steps[i - 1].D; if (B && B.t === 'dial' && B.arc && B.v > 0 && !pl.steps[i].try) { const [lo] = B.arc[0], u = (B.sp || (A.near ? (A.near[1] - A.near[0]) / (B.mi || 1) : 0)), n = Math.round((B.v - lo) / u), rd = x => Math.round(x * 1e6) / 1e6; if (u > 0 && n > 0 && n <= 12 && Math.abs(lo + n * u - B.v) < 1e-6) pl.steps[i].try = Y.step({ ask: `We want ${B.ans}. The needle is at ${rd(lo).toLocaleString('en-US')}. Tap + to turn it 1 small space.`, want: n, from: 0, max: Math.min(n + 2, Math.round((B.max - lo) / u)), low: 'Turn it more.', high: 'That is too far. Tap −.', none: 'Tap + to turn the needle.', plusL: 'Turn the needle on', minusL: 'Turn the needle back', D: v => ({ ...B, v: rd(lo + v * u), was: null, arc: null, ans: null }) }); } }
+      Y.on(null, pl, p, pl.steps.map(x => x.try)); }
     return pl;
   }
   // one word as the answer: a choice of 2; True or False after the last sentence gets its question
@@ -498,6 +505,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
       return { g, H: 540 };
     },
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && window.AwsajCount && window.AwsajCount.moving(ctx)) return drawTry(ctx);
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, d = s.bal ? this.drawBal(ctx) : this.drawDial(ctx);
