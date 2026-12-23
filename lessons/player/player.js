@@ -2656,10 +2656,13 @@
     if (!sheetW) noteSheetAnchor();
     sheetW = box.clientWidth;
   }
-  let sheetAnchor = null, anchorHold = 0, followHold = 0;
+  let sheetAnchor = null, anchorHold = 0, followHold = 0, goHold = 0;   // goHold: until this scroll ends (or the teacher moves the sheet by hand), see nav.sheetGoing
   // scroll the picked problem into view; while that smooth scroll runs (it can pause on a busy computer) the sheet does
   // not re-pick the problem under the middle of the view
-  function scrollToFocus(f) { followHold = performance.now() + 2500; f.scrollIntoView({ block: 'center', behavior: 'smooth' }); }      // where the picked problem's frame sits in the sheet view (px from its top), kept as it scrolls
+  function scrollToFocus(f) { followHold = goHold = performance.now() + 2500; f.scrollIntoView({ block: 'center', behavior: 'smooth' }); }      // where the picked problem's frame sits in the sheet view (px from its top), kept as it scrolls
+  ['wheel', 'touchmove', 'pointerdown'].forEach(n => $('sheet').addEventListener(n, () => { goHold = 0; }, { passive: true }));
+  // a scroll cut short by the next one ends too: only the one that has arrived counts
+  $('sheet').addEventListener('scrollend', () => { if (sheetQ && visiblePage() === sheetQ.p) goHold = 0; });
   function noteSheetAnchor() { const f = document.querySelector('.sfocus'), box = $('sheet'); sheetAnchor = f && box && box.clientWidth ? f.getBoundingClientRect().top - box.getBoundingClientRect().top : null; }
   window.addEventListener('resize', fitHtmlPages);
   window.addEventListener('beforeprint', () => document.querySelectorAll('.hframe').forEach(f => f.style.transform = 'none'));
@@ -3527,7 +3530,8 @@
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, steps, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.skip = fn => { skipSlide = typeof fn === 'function' ? fn : null; $('count').textContent = countText(); };
-  window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
+  window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ,
+    sheetGoing: () => mode === 'sheet' && sheetQ && performance.now() < goHold ? sheetQ.p : -1,   /* the page the sheet is still scrolling to, or -1 */ toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
