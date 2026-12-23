@@ -466,6 +466,26 @@
         { say: `Count the ${U(f.d, 2)}: ${n} × ${f.c} = ${S}. So ${a} = ${An(rs)}.` + end(`${n} groups of ${cntW(f.c, f.d)} is ${cntW(S, f.d)}. The size of the parts does not change.`, `${Bo(n)} groups of ${Bo(cntW(f.c, f.d))} is ${Bo(cntW(S, f.d))}.`), D: { rows: [row(f.d, W, L, { pt: few ? nums(S) : null, val: rs })] } }],
         eq: x => (o.first === 'n' ? EQg(String(n)) + EQo('*') + EQg(f.t) : EQg(f.t) + EQo('*') + EQg(String(n))) + EQo('=') + EQa(rs, x), tr: [{ d: f.d, W, n: f.c, name: '1 group' }] };
     }
+    /* a fraction times a fraction: 3/4 × 2/3 is 3/4 of 2/3. Every part of the second one is cut, and some of each piece is taken */
+    function pTimes(f, g, o) {
+      const D = f.d * g.d, W = Math.max(1, Math.ceil(g.c / g.d)), S = f.c * g.c; if (f.d < 2 || g.d < 2 || f.c < 1 || g.c < 1 || f.c >= f.d || W > 3 || W * D > 72) return null;
+      const take = [].concat(...Array.from({ length: g.c }, () => [['g', f.c], ['o', f.d - f.c]])), k = gcd(S, D), lo = k > 1 ? mx(S / k, D / k) : '', big = S > D ? mx(S, D) : '', rt = [T(S, D)].concat(lo || big || []).join(' = '), imp = g.mix ? ` It is ${O(T(g.c, g.d))}.` : '';
+      return { kind: 'times-fraction', ans: S / D, st: [
+        { say: `${f.t} × ${g.t} means ${Gr(f.t)} of ${O(g.t)}. Show ${O(g.t)}.${imp}`, D: { rows: [row(g.d, W, [['o', g.c]], { val: g.mix ? T(g.c, g.d) : g.t })] } },
+        { say: `Cut every part into ${Bo(f.d)}. Now 1 whole has ${g.d} × ${f.d} = ${Bo(D)} equal parts.`, D: { rows: [row(D, W, [['o', g.c * f.d]], { cut: f.d })] } },
+        { say: `Take ${Gr(f.c)} of every ${f.d} parts: ${f.c} × ${g.c} = ${Gr(S)} parts.`, D: { rows: [row(D, W, take)] } },
+        { say: `${S} of the ${U(D, 2)}. So ${f.t} × ${g.t} = ${An(rt)}.` + end(`Multiply the top numbers: ${f.c} × ${g.c}. Multiply the bottom numbers: ${f.d} × ${g.d}.`, `${Bo(cntW(f.c, f.d))} of ${Bo(cntW(g.c, g.d))} is ${Bo(cntW(S, D))}.`), D: { rows: [row(D, W, take, { val: rt })] } }],
+        eq: x => EQg(f.t) + EQo('*') + EQg(g.t) + EQo('=') + EQa(rt, x), tr: [{ d: g.d, W, n: g.c, name: g.t }] };
+    }
+    /* sharing wholes: 3 ÷ 4 = 3/4. Every whole is cut into 4, and one person gets 1 part of each */
+    function pShare(a, b) {
+      if (a < 1 || a >= b || b > 12 || a > 6) return null; const one = [].concat(...Array.from({ length: a }, () => [['o', 1], ['w', b - 1]])), r = T(a, b);
+      return { kind: 'share-wholes', ans: a / b, st: [
+        { say: `${a} ÷ ${b} means: share ${O(wh(a))} between ${Bo(b)}. Show ${wh(a)}.`, D: { rows: [row(1, a, [['o', a]])] } },
+        { say: `Cut ${a === 1 ? 'the whole' : 'each whole'} into ${Bo(b)} equal parts: ${U(b, 2)}.`, D: { rows: [row(b, a, [['o', a * b]], { cut: b })] } },
+        { say: `One share gets 1 part ${a === 1 ? 'of it' : 'from each whole'}: ${cntW(a, b)}. So ${a} ÷ ${b} = ${An(r)}.` + end(`The top number is what we share. The bottom number is how many shares.`, `${Bo(a)} shared by ${Bo(b)} is ${Bo(cntW(a, b))}.`), D: { rows: [row(b, a, one, { val: r })] } }],
+        eq: x => EQg(String(a)) + EQo('/') + EQg(String(b)) + EQo('=') + EQa(r, x), tr: [{ d: 1, W: a, n: a, name: String(a) }] };
+    }
     /* repeated groups backwards: n/d is ? groups of u/d */
     function pGroups(c, d, u) {
       if (c % u || c > 12 || d > 24) return null; const n = c / u, W = Math.max(1, Math.ceil(c / d)); if (W > 4) return null; const L = Array.from({ length: n }, (_, i) => [i % 2 ? 'g' : 'o', u]);
@@ -739,8 +759,8 @@
       if (op.length === 2 && op.every(x => x === '-') && L.every(x => x.d === L[0].d || x.d === 1)) { const b = L[1].d === L[2].d ? item(T(L[1].c + L[2].c, L[1].d), L[1].d, L[1].c + L[2].c) : null; return b ? pSub(L[0], b, opt) : null; }
       if (dec && op.length === 1 && op[0] === '÷') return pDecDiv(L[0], L[1]);
       if (op.length !== 1 || dec) return null; const [a, b] = L;
-      if (op[0] === '×') { if (a.int && !b.int) return pMul(b, a.c, Object.assign({ first: 'n' }, opt)); if (b.int && !a.int) return pMul(a, b.c, Object.assign({ first: 'f' }, opt)); return null; }
-      if (op[0] === '÷') { if (a.int && b.int && [10, 100].includes(b.c)) return pDec(a.c, b.c, 'x', 'd', { at: `${a.c} ÷ ${b.c}` }); if (a.int && !b.int) return pDivW(a.c, b); if (b.int && !a.int) return pDivF(a, b.c); return null; }
+      if (op[0] === '×') { if (a.int && !b.int) return pMul(b, a.c, Object.assign({ first: 'n' }, opt)); if (b.int && !a.int) return pMul(a, b.c, Object.assign({ first: 'f' }, opt)); return !a.int && !b.int && !a.mix ? pTimes(a, b, opt) : null; }
+      if (op[0] === '÷') { if (a.int && b.int && [10, 100].includes(b.c)) return pDec(a.c, b.c, 'x', 'd', { at: `${a.c} ÷ ${b.c}` }); if (a.int && b.int) return pShare(a.c, b.c); if (a.int && !b.int) return pDivW(a.c, b); if (b.int && !a.int) return pDivF(a, b.c); return null; }
       if (op[0] === 'of' && !a.int && b.int) return pOf(a.c, a.d, b.c, '');
       return null;
     }
