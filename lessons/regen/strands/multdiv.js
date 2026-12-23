@@ -1399,7 +1399,7 @@
         { text: 'Work it out.', change: expr + ' = ' + p, say: 'There are ' + p + ' ' + things + '.' }];
       return {
         prompt: lead + ' How many ' + things + '?', frame: frame, picture: '', ans: ans, join: v.blank ? ', ' : undefined, leak: v.blank ? 'joined' : '',
-        steps: steps, mistake: (function (sm) { return sm === p ? '' : sm + ' = added the choices, not multiplied.'; })(f.reduce(function (a, b) { return a + b; }, 0)),
+        steps: steps, mistake: (function (sm) { return sm === p ? f[0] + ' = counted only one kind of choice.' : sm + ' = added the choices, not multiplied.'; })(f.reduce(function (a, b) { return a + b; }, 0)),
         meta: { f: f, kind: v.kind, max: Math.max.apply(null, f), answerText: v.blank ? expr + ' = ' + p : undefined }
       };
     }
@@ -3255,6 +3255,8 @@
         if (kind === 'sub') {
           var p = c === 0 ? 2 : 3, ra2 = ri(r, 4, 9), rs = ri(r, 1, ra2 - 2), x = esNear(r, ra2, p), y = esNear(r, rs, p);
           if (x % Math.pow(10, p) === 0 || y % Math.pow(10, p) === 0 || String(x).length !== p + 1 || String(y).length !== p + 1) continue;
+          // the choices are 1 step apart: the rounded one must also be the closest to the exact answer (673 − 426 = 247 is closer to 200 than to 300)
+          if (Math.abs((x - y) - (ra2 - rs) * Math.pow(10, p)) > 0.4 * Math.pow(10, p)) continue;
           // where the best estimate sits among the 3 choices in a row (the sum is the 4th); with rs 1 the sum would be a 4th step up
           var at2 = ri(r, 0, ra2 - rs >= 3 ? 2 : 1);
           if (at2 === 0 && rs === 1) at2 = 1;

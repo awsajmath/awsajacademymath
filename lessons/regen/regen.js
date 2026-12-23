@@ -454,7 +454,7 @@
   function tidyWords(core) {
     function fix(s) {
       return s.replace(/(^|[^\d.,\/])1 (one|tenth|hundredth|thousandth|jump|small mark)s\b(?! (?:place|digit|column|box))/g, '$1' + '1 $2')
-        .replace(/\bThere are 1(?=\.(?!\d)| now\b)/g, 'There is 1').replace(/\b([ap]\.m)\.\.(?!\.)/g, '$1.');
+        .replace(/\bThere are 1(?=\.(?!\d)| now\b)/g, 'There is 1').replace(/\bThere are 1 ([a-z]+)s\b/g, 'There is 1 $1').replace(/\b([ap]\.m)\.\.(?!\.)/g, '$1.');
     }
     var o = Object.assign({}, core);
     if (core.steps) o.steps = mapStrings(core.steps, fix);

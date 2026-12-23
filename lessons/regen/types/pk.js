@@ -503,7 +503,7 @@
       } else if (circle) {
         var its = [target - 1, target, target + 1].filter(function (x) { return x >= 1; });
         if (its.length < 3) its.push(target + 2);
-        var why = its.map(function (x) { return x === target ? '' : ask === 'count' ? (x < target ? 'missed one' : 'counted one twice') : x === a ? 'the part given, not the missing part' : x < target ? 'counted on too few' : 'counted on too many'; });
+        var why = its.map(function (x) { return x === target ? '' : ask === 'count' ? (x < target ? (target - x > 1 ? 'missed some' : 'missed one') : x - target > 1 ? 'counted too many' : 'counted one twice') : x === a ? 'the part given, not the missing part' : x < target ? 'counted on too few' : 'counted on too many'; });
         if (ask === 'missing' && its.indexOf(w) < 0 && w !== target) { its[its.length - 1] = w; why[why.length - 1] = 'the whole, not the part'; }
         var srt = its.map(function (x, i) { return [x, why[i]]; }).sort(function (p, q) { return p[0] - q[0]; });
         core.choices = { style: 'circle', items: srt.map(function (x) { return String(x[0]); }), right: srt.findIndex(function (x) { return x[0] === target; }), why: srt.map(function (x) { return x[1]; }) };
