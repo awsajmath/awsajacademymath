@@ -1194,6 +1194,12 @@
     const me = document.currentScript && document.currentScript.src;
     if (me) document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, 'vendor/lucide.js') + '"><\/script>');
   }
+  // the lesson's homework as its last part (homework.js; Tim, 23 Dec): its slides are added before player.js reads the slides
+  if (!window.AwsajHomework && document.readyState === 'loading') {
+    const me = document.currentScript && document.currentScript.src;
+    if (me && window.LESSON && /\/lessons\/(?:pk|k|g[1-5])-[^/]+\/(?:index\.html)?$/.test(location.pathname) && document.querySelector('#stage section[data-sec="Title"]'))
+      ['../paper/clock.js', 'homework.js', '../paper/paper.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+  }
   // more tools (tools2.js: fingers, dice, dot cards, ruler, pattern blocks, ...): loaded right here, before player.js reads the tool list
   if (!window.AwsajTools2 && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src;

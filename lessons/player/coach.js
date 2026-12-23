@@ -286,10 +286,12 @@
   // the parts row: its pieces get tighter until they fit (Paper words, then the dots' gaps, then the Homework count)
   function fitRow() {
     const pb = $('#coachRow #partbar'); if (!pb) return;
-    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5');
+    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6');
     const over = () => { const t = pb.querySelector('.pb-track'); return t && t.scrollWidth > t.clientWidth + 1 || pb.scrollWidth > pb.clientWidth + 1; };
-    ['ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5'].forEach(c => { if (over()) pb.classList.add(c); });
+    ['ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6'].forEach(c => { if (over()) pb.classList.add(c); });
   }
+
+  window.AwsajFitParts = fitRow;      // partbar.js: after it draws the parts again (the "slide 9 of 14" chip moves to another part)
 
   /* ---------------------------------------------------------------- the view: Slides · PDF · Both */
   const sheetView = () => document.body.classList.contains('sheetmode') || (A.view && A.view() === 'sheet');

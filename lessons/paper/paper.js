@@ -948,7 +948,7 @@
     const T = o.teacher || {}, S = o.supports || {};
     let h = `<div class="gq"><div class="gqh">${esc(label)}</div>`;
     h += `<h4>Introduce</h4><p>${esc(T.introduce || 'In this question: ' + o.prompt)}</p>`;
-    h += `<h4>Teacher words</h4><p${isKey ? ` class="pp-gsay" data-id="${esc(o.id)}"` : ''}>${esc(T.say || o.read_aloud || 'Say: "' + o.prompt + '"')}</p>`;
+    h += `<h4>Teacher words</h4><p${isKey ? ` class="pp-gsay" data-id="${esc(o.id)}"` : ''}>${esc((o.fact && o.read_aloud) || T.say || o.read_aloud || 'Say: "' + o.prompt + '"')}</p>`;
     h += `<h4>ELL access</h4><p>${esc(T.ell || 'Point to the picture as you read. Students may point, say or write the answer.')}</p>`;
     h += `<h4>Tier 2-3 access</h4><p>${esc(T.tier2 || 'Read it again, slowly. Cover the other questions on the paper so only this one shows.')}</p>`;
     const ll = lessonLink(o);
@@ -966,7 +966,7 @@
     // No writing access: point or say, always adult-checked (no key on the board, so nothing gives an answer away)
     const nw = o.nowrite || {}, mode = nw.mode === 'say' || (!nw.mode && o.answer_line && !o.choices.length) ? 'say' : 'point';
     const np = { mode, prompt: nw.prompt || (mode === 'say' ? 'Say your answer.' : o.choices.length ? 'Point to your answer.' : 'Point to the picture, or say your answer.'),
-      correct_when: isKey ? 'The student points to, says or writes: ' + String(o.paper_answer || o.answer || '') : 'The student points to or says an answer. Write down what they show; mark it with the key later.' };
+      correct_when: isKey || o.known ? 'The student points to, says or writes: ' + String(o.known || o.paper_answer || o.answer || '') : 'The student points to or says an answer. Write down what they show; mark it with the key later.' };
     if (mode === 'say' && o.answer_line) np.frame = o.answer_line;
     h += `<div class="gnopencil" data-np="${esc(JSON.stringify(np))}"></div>`;
     return h + '</div>';
@@ -991,8 +991,8 @@
   /* a warm-up is gone over as the class does it (Tim, 5 Dec, night, "Warm-ups: answer after each problem"): Show answer
      (the player's Answer button) on each question's slide shows that question's answer right there, also in the student
      view; nothing else of the key (no steps, no mistakes). Other papers: the key view only. */
-  function wuAnswer(A, it) {
-    if (!/warm/i.test(A.kind || '')) return '';
+  function wuAnswer(A, it, always) {
+    if (!always && !/warm/i.test(A.kind || '')) return '';
     const ch = Array.isArray(it.choices) ? it.choices : [], i = typeof it.answer === 'number' ? it.answer : -1;
     let a = ch[i] != null ? (it.kind === 'circle' && isSvg(ch[i]) ? plain(it.paper_answer || '') : plain(ch[i])) : plain(it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer == null ? '' : it.answer);
     if (!a) return '';
@@ -1006,10 +1006,11 @@
     const st = Array.isArray(it.steps_detail) && it.steps_detail.length ? it.steps_detail : Array.isArray(it.steps) && it.steps.length ? it.steps : null;
     const ch = Array.isArray(it.choices) ? it.choices : [], ai = typeof it.answer === 'number' ? it.answer : -1;
     const ans = ch[ai] != null && !isSvg(ch[ai]) ? plain(ch[ai]) : plain(it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer == null ? '' : it.answer);
-    return Object.assign(g, { pid: it.id || '', pans: ans, pkind: it.kind || '' }, st ? { psteps: st } : {});
+    return Object.assign(g, { pid: it.id || '', pans: ans, pkind: it.kind || '' }, ch.length ? { pix: ai } : {}, st ? { psteps: st } : {});
   }
   const paperFile = src => { const m = /(?:^|\/)lessons\/papers\/([^/]+)\/([^/]+)\.json$/.exec(src || ''); return m ? m[1] + '/' + m[2] : ''; };
-  function build(d, F, isKey, srcPath, cells, nav, flu) {
+  // embed (lessons/player/homework.js): only the questions, as slides of the lesson itself: {pfx: their keys' prefix, name}
+  function build(d, F, isKey, srcPath, cells, nav, flu, embed) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
     curGrade = String(A.grade || d.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '')).toUpperCase();
@@ -1017,7 +1018,7 @@
     const multi = new Set(items.map(o => o.sec)).size > 1;
     // an optional extra page (section "extra": true; Tim, 6 Dec): its questions come last, counted on their own
     const xtra = F.items.map(it => !!it._extra), nMain = xtra.filter(x => !x).length, nX = items.length - nMain;
-    const label = (o, i) => (xtra[i] ? 'Extra page · ' : '') + (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
+    const label = (o, i) => embed ? embed.name + ' ' + o.n : (xtra[i] ? 'Extra page · ' : '') + (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
     const stage = [], notes = [], GS = [], GI = [], GP = {};
     const grade = A.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '');
     // title slide
@@ -1033,16 +1034,19 @@
       // the paper's own number (a strand paper numbers on across its grade sections)
       const pc = cells && cells[i];
       if (pc) { if (pc.num) o.n = pc.num; if (pc.parts.length) o.parts = pc.parts; }
-      const k = 'q-' + (i + 1), lab = label(o, i), c = o.col || col;
+      const k = (embed ? embed.pfx : 'q') + '-' + (i + 1), lab = label(o, i), c = o.col || col;
       // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
       const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
-      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(xtra[i] ? `${A.title} · extra page (optional) · ${i - nMain + 1} of ${nX}` : `${A.title} · ${i + 1} of ${nMain}`)}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
-        `<div class="pp-body">${vis}${isKey ? keyBlock(o) : wuAnswer(A, F.items[i])}</div></section>`);
+      stage.push(`<section data-sec="${embed ? embed.name : 'Question'}" data-q="${k}" data-id="${esc(o.id)}"${embed ? ` data-part="${esc(o.sec || '')}"` : ''} class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(embed ? embed.name + (o.sec ? ' · ' + o.sec : '') : lab)}</span><small>${esc(xtra[i] ? `${A.title} · extra page (optional) · ${i - nMain + 1} of ${nX}` : `${A.title} · ${i + 1} of ${nMain}`)}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
+        `<div class="pp-body">${vis}${isKey ? keyBlock(o) : wuAnswer(A, F.items[i], !!embed)}</div></section>`);
+      if (embed) o.known = paperProb(F.items[i], {}).pans;     // the lesson's guide names the answer to look for
+      if (embed && F.items[i].fluency) o.fact = true;       // a quick fact's note names its skill ("Add 2; subtract 2"): the teacher reads the question
       const g = guideFor(o, T, isKey, lab);
       GS.push(g); GI.push(''); GP[k] = isKey || /warm|home|exit/i.test(A.kind || '') ? paperProb(F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
       notes.push(esc(o.read_aloud || words0(o)));
     });
+    if (embed) return { stage: stage.slice(1), notes: notes.slice(1), guides: GS.slice(1), problems: GP, guide: launch, print: printUrl(srcPath, F, false), printKey: printUrl(srcPath, F, true) };
     const L = {
       id: 'paper:' + srcPath + ':' + (F.id || '') + (isKey ? ':key' : ''), grade, gradeName: gname(grade), title: A.title + (isKey ? ' (key)' : ''),
       wrm: A.sub, ccss: '', enrichment: false, tools: ['counters', 'numberline', 'hundred'], notes,
@@ -1597,15 +1601,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     window.AwsajPaper.step = (k, S) => go(S || document.querySelector('#stage section.on'), k);
   }
 
-  /* ---------------------------------------------------------------- go */
-  // the words check (lessons/_kit/tests/check_prompt_text.js, under Node with a small DOM): it gets the functions that
-  // build a question's words and nothing else runs. No page sets window.__paperCheck.
-  if (typeof window.__paperCheck === 'function') { window.__paperCheck({ forms, pickItem, card, plain }); return; }
-  // second run, at the end of the written page: the player is loaded
-  if (document.currentScript && document.currentScript.dataset.after) {
-    const L = window.LESSON || {};
-    window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
-    if (L.paper && L.paper.key) keyView();
+  // once the player is loaded: the questions' Answer buttons and the size of the charts' labels
+  function afterPlayer() {
     // Answer in the question's corner button (lessons/player/probmenu.js): a question with its own answer on the slide
     // (the key view; a warm-up's answer, also in the student view) shows or hides it, as the player's Answer button does
     let tm = 0;
@@ -1623,6 +1620,20 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       S.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, px)); };
     new MutationObserver(() => requestAnimationFrame(sizeOn)).observe(document.getElementById('stage') || document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
     setTimeout(sizeOn, 300);
+  }
+
+  /* ---------------------------------------------------------------- go */
+  // the words check (lessons/_kit/tests/check_prompt_text.js, under Node with a small DOM): it gets the functions that
+  // build a question's words and nothing else runs. No page sets window.__paperCheck.
+  if (typeof window.__paperCheck === 'function') { window.__paperCheck({ forms, pickItem, card, plain }); return; }
+  // a lesson page (lessons/player/homework.js): the homework's questions become slides of the lesson; nothing else runs
+  if (typeof window.__paperEmbed === 'function') { window.__paperEmbed({ forms, build, applyFluency, ladderUrl, fOffset, afterPlayer, site }); return; }
+  // second run, at the end of the written page: the player is loaded
+  if (document.currentScript && document.currentScript.dataset.after) {
+    const L = window.LESSON || {};
+    window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
+    if (L.paper && L.paper.key) keyView();
+    afterPlayer();
     return;
   }
   if (Q.get('print')) {
