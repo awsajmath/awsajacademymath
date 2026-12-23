@@ -10,6 +10,7 @@ papers are not made again from scratch (that would change every question), so th
              piece of a word, or holds only the first number of a list (checkcard.settle, one_box, several)
   pictures   a bar or number line torn by the fraction answer box (slots.fix_slot), labels that run into each other or
              are cut off, an answer box in the wrong column of a place value chart
+  one page   a bar chart drawn lower where the paper ran one line on to a second page (ONE_PAGE)
   steps      "change the tens digit" when 2 digits change; "to the arrow" on a jug, which has no arrow; fractions made
              simpler than the ones on the page; the faces and edges you can see on a triangular prism; and the like
 After it: python3 lessons/_kit/publish.py --write (the papers are in the lesson bundles).
@@ -27,6 +28,7 @@ sys.path.insert(0, HERE)
 from warmup import checkcard as K      # noqa: E402
 from warmup import slots as SLOTS      # noqa: E402
 from warmup import steps as STEPS      # noqa: E402
+from warmup.bank.stats_draw import bar_chart   # noqa: E402
 
 NUM = K.NUM
 FONT = 'font-family="Andika, sans-serif"'
@@ -204,6 +206,16 @@ def mixed(it):
     if 'tier2' in T: T['tier2'] = 'Use fraction bars: whole bars for the wholes.'
 
 
+# paper -> prompt of the card: the same chart, drawn low, with the height it prints at in mm
+ONE_PAGE = {'g5-square-and-cube-numbers/warmup-support.json': {
+    'How many more chose bike than bus?': (bar_chart(['Bike', 'Bus', 'Car'], [4, 1, 8], 1, 8, H=230), 42)}}
+
+
+def one_page(f, it):
+    pic = ONE_PAGE.get('/'.join(f.replace(os.sep, '/').split('/')[-2:]), {}).get(it.get('prompt'))
+    if pic and it.get('answer') == '3': it['svg'], it['pic_mm'] = pic
+
+
 def fix(it):
     boxes(it); picture(it); steps(it)
 
@@ -217,7 +229,7 @@ def main(check=False):
         for s in d['sections']:
             for it in s['items']:
                 a = json.dumps(it, ensure_ascii=False)
-                fix(it)
+                fix(it); one_page(f, it)
                 if json.dumps(it, ensure_ascii=False) != a:
                     left += 1
                     if check or '-v' in sys.argv: print(os.path.relpath(f, ROOT), it['id'])
