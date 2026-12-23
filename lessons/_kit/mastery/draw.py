@@ -12,7 +12,7 @@ def T(s):
     s = re.sub(r'(<span class="ms-[boyrg]">[^<>]{1,14}</span>[.,:?](?: ✓)?)', r'<span style="white-space:nowrap">\1</span>', s)   # its full stop stays on the line
     f = r'<span class="sfrac"><span class="fn">\2</span><span class="fd">\3</span></span>'
     s = re.sub(r'(?<![\d/,.])(\d+ )(\d+)/(\d+)(?![\d/])', r'<span style="white-space:nowrap">\1' + f + '</span>', s)      # a mixed number stays on one line
-    return re.sub(r'(?<![\d/])()(\d+)/(\d+)(?![\d/])', f, s)
+    return re.sub(r'(?<![\d/])()(\d+|\?)/(\d+)(?![\d/])', f, s)
 
 
 def keep(s):
@@ -53,7 +53,7 @@ def mxw(w, n, d, z=26): return z * .72 * len(str(w)) if not n else (z * .66 * le
 def eq(y, items, z=24, mid=110, W=214):
     """a line of numbers and signs in the middle of the picture. A number = (w, n, d[, color[, ha, hb, hw]]); a sign = '+'"""
     while True:
-        ws = [z * .8 if isinstance(i, str) else mxw(*i[:3], z) + 3 for i in items]
+        ws = [z * (.8 if len(i) < 2 else 1.6) if isinstance(i, str) else mxw(*i[:3], z) + 3 for i in items]
         if sum(ws) <= W or z < 12: break
         z -= 1
     x, o = mid - sum(ws) / 2, ''
@@ -142,7 +142,7 @@ def cols(rows, op='×', names='HTO', x=48, y=6, s=34, lit=(), fz=25, under=None,
 
 def chart(name, example, cards, bad, say):
     """the anchor chart: 3 steps, each with its words and its picture, then Watch out and Say it"""
-    short = len(re.sub(r'<[^>]+>', '', T(example))) + len(name) < 62
+    short = len(re.sub(r'<[^>]+>', '', T(example))) + len(name) < 54
     return (f'<div class="ms-chart{" in" if short else ""}"><div class="ms-ah"><small>ANCHOR CHART</small>{name}</div>'
             f'<div class="ms-ex"><span class="ms-exl">Example</span> {T(example)}</div><div class="ms-dg">'
             + ''.join(f'<div><h4><i>{i + 1}</i>{t}</h4><p>{T(p)}</p>{v}</div>' for i, (t, p, v) in enumerate(cards))
