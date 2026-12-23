@@ -9260,7 +9260,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         s += i < st ? (o.last ? '' : top(x, null)) : top(x, on ? c.q : null, ti);
         if (n >= 4 && c.k % 3 === 0 && c.k && i < n - 1) s += txt(x + 24, y + 12, ',', { size: 36, w: 800, fill: INK }); });
       if (r) { const x = x0 + n * cw + 38, dn = b === D.cols.length, nr = dn && !o.last && a < b; s += txt(x, y - 76, 'r', { size: 34, w: 700 }); if (nr || (dn && !o.last && /left over/.test(now))) { s += fdpG(T, x + 18, y - 104, 50, 54); T++; } s += top(x + 43, dn ? r : null, nr ? T - 1 : null); }
-      return svg(W, 236, s); };
+      const L1 = all[all.length - 1] || '', ex = r && /Add 1 more/i.test(all.join(' ')) && new RegExp(`(?:^|\\s)${fmt(D.q + 1)} ([a-z]+)`).exec(L1);   // the story needs one more: 43 + 1 = 44 tables
+      if (ex) { const on = o.last || /Add 1 more/i.test(now); s += on ? txt(W / 2, 262, o.last ? `${fmt(D.q)} + 1 = <tspan fill="${BLUE}">${fmt(D.q + 1)} ${ex[1]}</tspan>` : `${fmt(D.q)} + 1 = ?`, { size: 32, w: 800 }) : ''; }
+      return svg(W, ex ? 286 : 236, s); };
 
     /* rows: each place shared into d rows, what is left exchanged for the next place */
     const rows = (said, now, o) => {
@@ -9313,7 +9315,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return (said, now, o0) => {
       const o = Object.assign({ all: [], k: 0, last: false }, o0), a = o.all.join(' ');
       const f = /÷ \d (?:means|is) half|use a fact you know|is 10 hundreds/i.test(a) ? half : /\babove\b|under the (?:division )?bar|start with|small before/i.test(a) ? bus : /area model|on the side and/i.test(a) ? area : SMALL && /\b(?:rings?|jumps?|dots)\b/i.test(a) ? small : /\binto \d+ rows/i.test(a) ? rows : parts && parts.length > 1 && /part is|share (?:them|\d+ of)|count in/i.test(a) ? pw : new RegExp(`\\d ÷ ${d} = \\d\\.`).test(a) ? bus : null;
-      return f ? f(o.all.slice(0, o.k + 1).join(' '), now, o) : '';
+      const p = f ? f(o.all.slice(0, o.k + 1).join(' '), now, o) : ''; if (!p || f === bus || !r || !/Add 1 more/i.test(a)) return p;
+      const ex = new RegExp(`(?:^|\\s)${fmt(D.q + 1)} ([a-z]+)`).exec(o.all[o.all.length - 1] || ''), on = o.last || /Add 1 more/i.test(now); if (!ex) return p;   // rings or jumps of a story that needs one more: the same answer line
+      return stack(p, 600, 46, on ? txt(300, 24, o.last ? `${fmt(D.q)} + 1 = <tspan fill="${BLUE}">${fmt(D.q + 1)} ${ex[1]}</tspan>` : `${fmt(D.q)} + 1 = ?`, { size: 30, w: 800 }) : ' ');
     };
   }
   // every step gets a picture (the one before it when it has none of its own) and Write it follows its words
