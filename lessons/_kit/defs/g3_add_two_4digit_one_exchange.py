@@ -4,7 +4,7 @@ numbers (Grade 4, 4.NBT.B.4); every problem now adds two 3-digit numbers within 
 an H T O chart and column method (defs/_g3_3dig.py). Title "4-digit" -> "3-digit" (slug kept).
 Sources: WRM Y4 Autumn Block 2 (Addition and subtraction) Step 3 teaching slides and its Guide D teaching guide
 (Curriculum Hub; site Grade 3 resources, block 2 step 3). Pictures are redrawn (defs/_yb24.py): a
-Hundreds / Tens / Ones chart with labeled place value counters (a dashed ring round the 10 that are exchanged) and the
+Hundreds / Tens / Ones chart with labeled place value counters (a dashed ring around the 10 that are exchanged) and the
 column method on an H T O grid with the small exchanged 1 under the next column. One exchange in any column."""
 from lessons import _gd, coins_svg, SBOX
 from defs._yb24 import colm, pvc, vstack, choices, fr, pick, finish, calc, Wm, wq, PVT, COLT

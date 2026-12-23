@@ -134,7 +134,7 @@ attach(L, {
     "prereq": [
         N("In this problem we remember the minutes in an hour.", "The long hand goes all the way around in 1 hour: 60 minutes.",
           ["Count around the clock in 5s.", "12 jumps of 5.", "60 minutes."], "Frame: “1 hour = 60 minutes.”",
-          "Count the 5s on a clock with a finger.", "Writing 100. Response: “Count the 5s round the clock.”", tools=[tool(1, 0)]),
+          "Count the 5s on a clock with a finger.", "Writing 100. Response: “Count the 5s around the clock.”", tools=[tool(1, 0)]),
         N("In this problem we read the clock.", "The short hand is just past 10. The long hand on 4 means 20 minutes.",
           ["Hour: just past 10.", "Minutes: count 5s to the 4: 20.", "10:20."], "Frame: “It is ___.”",
           "Point to each hand. Count the 5s.", "Writing 4:10 (hands swapped). Response: “The short hand shows the hour.”", tools=[tool(10, 20)]),
@@ -253,7 +253,7 @@ _add_support(L, {
     "prereq": [
         _S(["Turn the long hand of a clock once around.", "Count the 5s: 5, 10 ... 60."], ["Draw a clock face.", "Write 5, 10 ... 60 round the outside."], "“1 hour is 60 minutes.”",
            [tool(1, 0), {"k": "convert", "pair": "h-min", "rows": [1]}]),
-        _S(["Set a geared clock to 10:20.", "Point to the short hand: just past 10.", "Count 5s to the long hand: 20."], ["Draw the 5s round a clock face.", "Ring 20 at the 4."], "“Short hand: hour. Long hand: minutes.”", [tool(10, 20)]),
+        _S(["Set a geared clock to 10:20.", "Point to the short hand: just past 10.", "Count 5s to the long hand: 20."], ["Draw the 5s around a clock face.", "Ring 20 at the 4."], "“Short hand: hour. Long hand: minutes.”", [tool(10, 20)]),
         _S(["Start a timer.", "Watch it go to 60 seconds: 1 minute."], ["Draw a number line 0 to 60 in 10s.", "Mark 60: 1 minute."], "“1 minute is 60 seconds.”", [{"k": "timer"}, {"k": "convert", "pair": "min-s", "rows": [1]}]),
     ],
     "ido": [DUR("3:06", "3:45", ["3:10", "3:40"], "“Jump to 3:10. Then 30 to 3:40. Then 5.”"),
@@ -267,7 +267,7 @@ _add_support(L, {
              DUR("3:20", "3:50", [], "“30 minutes is half way around.”")],
     "youdo": [_S(["Lay out 7 day cards: a week.", "Each card is 24 hours."], ["Draw a bar of 1 day and a bar of 7 days.", "The week bar is longer."], "“A week is 7 days of 24 hours.”",
                  [{"k": "convert", "pair": "wk-d", "rows": [1]}, {"k": "convert", "pair": "d-h", "rows": [1]}]),
-              _S(["Set a geared clock: long hand on 8 (40 minutes).", "The short hand moves past 10 toward 11."], ["Draw the 5s round the face.", "Count to 40: the 8."], "“Long hand for minutes.”", [tool(10, 40)]),
+              _S(["Set a geared clock: long hand on 8 (40 minutes).", "The short hand moves past 10 toward 11."], ["Draw the 5s around the face.", "Count to 40: the 8."], "“Long hand for minutes.”", [tool(10, 40)]),
               DUR("2:15", "2:45", ["2:30"], "“15 to 2:30. Then 15 more.”"),
               DUR("7:30", "8:15", ["8:00"], "“Three-quarters of an hour is 45 minutes.”"),
               _S(["Start a timer: 60, 120, 180 seconds for 3 minutes.", "150 seconds stops before 180."], ["Draw a number line 0 to 180 in 30s.", "Mark 150 and 180."], "“Change to seconds first.”",

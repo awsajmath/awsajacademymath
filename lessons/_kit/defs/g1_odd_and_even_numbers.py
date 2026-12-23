@@ -56,7 +56,7 @@ L = dict(
              notes="ASK: “Look at the shaded numbers. What do their ones digits have?” (0, 2, 4, 6, 8.) SAY: “38 ends in 8. It is even. Only the ones digit tells us.”"),
     ],
     wedo=[
-        dict(prompt="Draw loops round pairs. Is 9 odd or even?", svg=loose(9, per_row=5), work=OE, a="odd",
+        dict(prompt="Draw loops around pairs. Is 9 odd or even?", svg=loose(9, per_row=5), work=OE, a="odd",
              notes="Partners loop 2 at a time. ASK: “Is 1 left over?” (Yes.) “So 9 is ___.” (odd.)"),
         dict(prompt="Make groups of 2. Is 16 odd or even?", svg=pairs(16), work=OE, a="even",
              notes="Count in 2s together. ASK: “Any left over?” Students say the stem."),
@@ -68,7 +68,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Is 8 odd or even?", svg=pairs(8), work=OE, a="even"),
         dict(stars=1, prompt="Is 11 odd or even?", svg=pairs(11), work=OE, a="odd"),
-        dict(stars=1, prompt="Draw loops round pairs. Is 10 odd or even?", svg=loose(10, per_row=5), work=OE, a="even"),
+        dict(stars=1, prompt="Draw loops around pairs. Is 10 odd or even?", svg=loose(10, per_row=5), work=OE, a="even"),
         dict(stars=2, prompt="Circle the even numbers.", work=choices([12, 15, 26, 31, 40]), a="12, 26 and 40"),
         dict(stars=2, prompt="Is 45 odd or even?", work=big("45") + fr(f'The ones digit is {BOX}') + OE, a="5 · odd"),
         dict(stars=2, prompt="Write the next 2 even numbers.", work=big("14, 16, {B}, {B}"), a="18, 20"),
@@ -76,7 +76,7 @@ L = dict(
         dict(stars=3, prompt="Add 2 odd numbers. Is the total odd or even?", work=big("3 + 5 = {B}") + OE, a="8 · even"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Draw loops round pairs. 2. Is 18 odd or even?", svg=loose(18, per_row=9), work=OE, a="even (9 groups of 2, none left over)"),
+        dict(wide=True, prompt="1. Draw loops around pairs. 2. Is 18 odd or even?", svg=loose(18, per_row=9), work=OE, a="even (9 groups of 2, none left over)"),
         dict(wide=True, prompt="A number ends in 5. Is it odd or even?", work=OE, a="odd"),
     ],
 )

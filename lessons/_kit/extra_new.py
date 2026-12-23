@@ -92,7 +92,12 @@ def size_as(new, old):
         st = (f'max-height:none !important;max-width:none !important;width:{float(vb.group(1)) * k:.3f}px;height:{float(vb.group(2)) * k:.3f}px;'
               'min-height:0 !important;margin-left:auto !important;margin-right:auto !important;')
         return re.sub(r'\sstyle="', f' style="{st}', g, count=1) if re.search(r'\sstyle="', g) else g.replace('<svg', f'<svg style="{st}"', 1)
-    return re.sub(r'<svg\b[^>]*>', lambda m: one(m) if 'data-in' not in m.group(0) else m.group(0), new)
+    # only the outer picture gets a size: a set size on a picture inside it prints that part cut or tiny
+    d = [0]
+    def tag(m):
+        if m.group(0) == '</svg>': d[0] -= 1; return m.group(0)
+        d[0] += 1; return one(m) if d[0] == 1 and 'data-in' not in m.group(0) else m.group(0)
+    return re.sub(r'<svg\b[^>]*>|</svg>', tag, new)
 
 
 def cell_at(t, q):

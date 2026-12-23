@@ -120,7 +120,7 @@ PHRASES = pick("greater than", "less than", "equal to")
 
 # ---------- jars, cards, tiles, towers ----------
 def jars(vals, labels=("A", "B", "C"), w=96, h=120):
-    """jars of sweets with a number (or ?) on each label and a letter under it."""
+    """jars of candies with a number (or ?) on each label and a letter under it."""
     body = ""
     for i, (v, lab) in enumerate(zip(vals, labels)):
         x = 6 + i * (w + 34)

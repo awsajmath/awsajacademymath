@@ -263,7 +263,7 @@ def _poly(kind):
         for ax in range(3):
             for sgn in (-1, 1):
                 f = [v for v in range(8) if (V[v][ax] > 0) == (sgn > 0)]
-                # order the 4 corners round the face
+                # order the 4 corners around the face
                 c = [sum(V[v][i] for v in f) / 4 for i in range(3)]
                 o = [i for i in range(3) if i != ax]
                 f.sort(key=lambda v: math.atan2(V[v][o[1]] - c[o[1]], V[v][o[0]] - c[o[0]]))

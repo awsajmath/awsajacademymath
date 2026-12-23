@@ -1,9 +1,9 @@
 """Grade 1 · Minutes in an hour (support block).
 Sources: WRM Y2 Summer Block 2 (Time) Step 6 teaching slides, worksheet, answers and its Guide D teaching guide
-(Curriculum Hub). Count in 5s round the clock: 12 numbers, 5 minutes each, 60 minutes in an hour. Half an hour is 30
+(Curriculum Hub). Count in 5s around the clock: 12 numbers, 5 minutes each, 60 minutes in an hour. Half an hour is 30
 minutes, a quarter of an hour 15, three quarters 45. 1 hour and some more minutes as a bar model (60 + 20 = 80
 minutes) and back (85 minutes = 1 hour and 25 minutes); compare durations in minutes. Durations stay under 100
-minutes. Fractions of an hour are written in words. Pictures are our own: a clock with the minutes in 5s round the
+minutes. Fractions of an hour are written in words. Pictures are our own: a clock with the minutes in 5s around the
 outside, bar models. Test formats: multiple choice, true or false, "Explain why". Year build yb46 (24 Nov)."""
 from defs._yb46 import (N, attach, finish_warm, guide, gd, wq, Wm, calc, fr, frs, big, choices, TF, mc, clock, min_bar)
 from defs._k_w09 import trk
@@ -39,7 +39,7 @@ L = dict(
         stem="There are ___ minutes in an hour. There are ___ minutes in half an hour.",
     ),
     ido=[
-        dict(prompt="Count in 5s round the clock.", svg=clock(None, r=110, fives=True, five_blanks=(15, 30, 45, 60)), work=MIN,
+        dict(prompt="Count in 5s around the clock.", svg=clock(None, r=110, fives=True, five_blanks=(15, 30, 45, 60)), work=MIN,
              a="15, 30, 45, 60; 60 minutes",
              notes="Each number is 5 minutes. Count 5, 10, 15 ... 60. There are 60 minutes in 1 hour."),
         dict(prompt="How many minutes in half an hour?", svg=clock(12, 30, r=110, fives=True), work=MIN, a="30",
@@ -81,7 +81,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1ssJtG-lntVij4QfbLOR3XWZMDaSEl
 L["guide"] = guide(
     one="The minute hand goes around once in an hour, 5 minutes for each of the 12 numbers, so there are 60 minutes in an hour: “There are ___ minutes in an hour / half an hour / a quarter of an hour.”",
     dnm="change both times to minutes before you compare: 1 hour and 5 minutes is 65 minutes, so 70 minutes is longer.",
-    model="A clock with the minutes in 5s round the outside (5 to 60), then a bar model: 60 minutes and the extra minutes.",
+    model="A clock with the minutes in 5s around the outside (5 to 60), then a bar model: 60 minutes and the extra minutes.",
     avoid="Durations over 100 minutes; reading times to the minute (later).",
     strands=["doubles (fluency)", "time (last week)", "counting in 5s (last month)", "subtract tens (last term)"],
     checks=["Read half past.", "Count in 5s.", "1 hour is longer than 1 minute."],
@@ -89,15 +89,15 @@ L["guide"] = guide(
     vocab=[("minute", "a short unit of time"), ("hour", "60 minutes"), ("minute hand", "the long hand on a clock")],
     words=["“How many minutes does each number stand for?”", "“How far round does the minute hand go in half an hour?”",
            "“Change both to minutes. Which is longer?”"],
-    routine="Count in 5s round the clock. Say the minutes. For more than 1 hour: 60 and the extra.",
-    route=["Count in 5s round the clock: 60.", "60 minutes in 1 hour.", "Half an hour: count to the 6, 30.",
+    routine="Count in 5s around the clock. Say the minutes. For more than 1 hour: 60 and the extra.",
+    route=["Count in 5s around the clock: 60.", "60 minutes in 1 hour.", "Half an hour: count to the 6, 30.",
            "A quarter of an hour: count to the 3, 15. Three quarters: to the 9, 45.", "1 hour and more: 60 + 20 = 80 on a bar model.",
            "Back again: 85 = 60 + 25, so 1 hour and 25 minutes."],
     ido_watch=["<b>Says 12 minutes in an hour:</b> “Each number is 5 minutes. Count in 5s.”",
                "<b>Says half an hour is 50 minutes:</b> “Half of 60 is 30. Count to the 6.”"],
     talk="Partner A points to a number on the clock. Partner B counts in 5s to it and says the minutes. Swap.",
     wedo_watch=["<b>Says three quarters is 34:</b> “Count in 5s to the 9.”", "<b>Agrees with Talal:</b> “Count around the clock. Where do we stop?”"],
-    stuck="Count around a real clock with a finger, 5 at each number. Write the 5s round the outside first.",
+    stuck="Count around a real clock with a finger, 5 at each number. Write the 5s around the outside first.",
     indep="Check every student's first ★ problem within 2 minutes. Clocks and number lines at a station. Read each question aloud.",
     skip="Protect: 60, 30, 15. Leave the missing part and the Amir and Amal problem until the bar model is secure.",
     exits=["60 and 15: knows the facts.", "75: adds 60 and the extra minutes."],
@@ -107,7 +107,7 @@ L["guide"] = guide(
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: minute, hour, minute hand.",
                       point="The minute hand goes all the way around in 1 hour; each of the 12 numbers is 5 minutes, so 12 fives make 60.",
-                      ell="Move the minute hand round a real clock as the class counts in 5s. Point: “minute hand”. Students echo.",
+                      ell="Move the minute hand around a real clock as the class counts in 5s. Point: “minute hand”. Students echo.",
                       student="“There are 60 minutes in an hour.” Rehearse: choral, partner, on your own.",
                       tier2="Students put 12 sticks of 5 cubes round a paper clock and count them in 5s.",
                       watch="Students who count the numbers 1 to 12 as minutes. Response: “Each number is 5 minutes.”")
@@ -116,7 +116,7 @@ attach(L, {
     "prereq": [
         N("In this problem we read half past.", "The minute hand on 6 means half past; the hour hand is past 6.", ["Minute hand on 6: half past.", "Hour hand past 6.", "Write 6."],
           "Frame: “It is half past 6.”", "Use a teaching clock.", "Writing 7. Response: “Which number did the hour hand pass?”", tools=[CL("6:30")]),
-        N("In this problem we count in 5s.", "5s are the minutes round the clock.", ["Say 5, 10, 15.", "Write 20."], "Choral count with claps.",
+        N("In this problem we count in 5s.", "5s are the minutes around the clock.", ["Say 5, 10, 15.", "Write 20."], "Choral count with claps.",
           "Use a number line in 5s.", "Writing 16. Response: “Jump 5.”", tools=[NL(0, 30)]),
         N("In this problem we compare times.", "An hour is much longer than a minute.", ["Think: a minute is short.", "Circle 1 hour."],
           "Frame: “1 hour is longer.”", "Use a sand timer for 1 minute.", "Circling 1 minute. Response: “Which takes longer?”"),
@@ -138,7 +138,7 @@ attach(L, {
           "Frame: “Three quarters of an hour is 45 minutes.”", "Count on the clock.", "Writing 34. Response: “Count in 5s to the 9.”", tools=[CL("12:45")]),
         N("In this problem we add 1 hour and 30 minutes.", "60 + 30 = 90.", ["1 hour = 60.", "Add 30.", "Write 90."], "Frame: “60 and 30 is 90.”",
           "Use ten rods.", "Writing 130. Response: “1 hour is 60.”", tools=[{"k": "bar", "parts": [60, 30]}]),
-        N("In this problem we check Talal.", "Count around in 5s: 60, not 100.", ["Count in 5s round the clock.", "Circle False.", "Write 60."],
+        N("In this problem we check Talal.", "Count around in 5s: 60, not 100.", ["Count in 5s around the clock.", "Circle False.", "Write 60."],
           "Frame: “False. There are 60 minutes.”", "Count on a real clock.", "Agreeing with Talal. Response: “Count around the clock.”", tools=[CL("12:00")]),
     ],
     "youdo": [
@@ -202,7 +202,7 @@ add_support(L, {
           "“1 hour is 60 minutes. It is longer.”", [_TIMER, CMP(1, 60)]),
     ],
     "ido": [
-        S(["Move the minute hand round a toy clock.", "Count in 5s at each number: 5, 10 ... 60."], ["Draw a clock. Write 5, 10, 15 ... round the edge.", "All the way around: 60."],
+        S(["Move the minute hand around a toy clock.", "Count in 5s at each number: 5, 10 ... 60."], ["Draw a clock. Write 5, 10, 15 ... round the edge.", "All the way around: 60."],
           "“All the way around is 60 minutes.”", [_CK("12:00"), _N5(0, 60, [0, 15, "15"], [15, 30, "15"], [30, 45, "15"], [45, 60, "15"])]),
         _part(30, "half way around", "“Half of 60 is 30. Half an hour is 30 minutes.”"),
         _hm(20),
@@ -211,7 +211,7 @@ add_support(L, {
         _part(15, "a quarter of the way around", "“A quarter of an hour is 15 minutes.”"),
         _part(45, "three quarters of the way around", "“3 quarters: 15 + 15 + 15 = 45 minutes.”"),
         _hm(30),
-        S(["Move the minute hand round a toy clock.", "Count in 5s: it stops at 60, not 100."], ["Draw a clock with 5, 10 ... 60.", "There is no 100."],
+        S(["Move the minute hand around a toy clock.", "Count in 5s: it stops at 60, not 100."], ["Draw a clock with 5, 10 ... 60.", "There is no 100."],
           "“1 hour is 60 minutes, not 100.”", [_CK("12:00"), CMP(60, 100)]),
     ],
     "youdo": [

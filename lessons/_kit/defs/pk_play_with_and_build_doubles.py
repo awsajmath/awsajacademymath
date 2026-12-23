@@ -306,7 +306,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we make groups of 2.", steps=["Circle 2 seeds.", "Circle 2 more.", "Keep going.", "Count the groups: 3."],
           point="Each group has 2. We count the groups, not the seeds.", ell="Frame: “There are 3 groups of 2.”", tier2="Put real seeds or counters in pairs on plates.",
           watch="Saying 6 (the seeds). Response: “Count the circles, not the seeds.”", tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": 6}],
-          support=_S(["Put 6 counters on the table.", "Push them into pairs: 2 on each plate.", "Count the plates: 3."], ["Draw a ring round 2 dots.", "Ring the next 2. Count the rings: 3."],
+          support=_S(["Put 6 counters on the table.", "Push them into pairs: 2 on each plate.", "Count the plates: 3."], ["Draw a ring around 2 dots.", "Ring the next 2. Count the rings: 3."],
                      "“2 in each group. 3 groups.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 2}])),
 ]
 

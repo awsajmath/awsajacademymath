@@ -21,10 +21,10 @@
   {
    "id": "G1_Odd_and_even_numbers-exit-1",
    "n": 1,
-   "prompt": "1. Draw loops round pairs. 2. Is 18 odd or even?",
+   "prompt": "1. Draw loops around pairs. 2. Is 18 odd or even?",
    "kind": "text",
    "answer_line": "odd even",
-   "read_aloud": "Say: \"1. Draw loops round pairs. 2. Is 18 odd or even?\" Point to the picture.",
+   "read_aloud": "Say: \"1. Draw loops around pairs. 2. Is 18 odd or even?\" Point to the picture.",
    "ccss": "2.OA.C.3",
    "source_lesson": {
     "title": "Odd and even numbers",

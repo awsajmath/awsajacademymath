@@ -17,7 +17,7 @@
   "2fdea4895b": "*Left* is multiply. / 1 place is 10. | The digits moved / [1] place to the [left]. / 8.1 × [10] = 81.",
   "2d32bd841d": "5 ones become *5 hundreds*. / That is 2 places left. | 5.6 × [100] = 560.",
   "809c4393ac": "The start is missing, / so I use the *inverse*: / ÷ 100 undoes × 100. | 380 ÷ 100 = [3.8]. / I circle [b].",
-  "320462c22d": "I *count the places*. | Rows 1 and 3 are [true]. / 9 ÷ 100 is [0.09], / so row 2 is [false].",
+  "cba95ab998": "I *count the places*. | Rows 1 and 3 are [true]. / 9 ÷ 100 is [0.09], / so row 2 is [false].",
   "5dd516ffb3": "7 ones become *7 hundreds*. / That is 2 places left. | 7.7 × [100] = 770.",
   "34751b7cf9": "The start is missing, / so I use the *inverse*: / × 10 undoes ÷ 10. | 0.95 × 10 = [9.5].",
   "83278123de": "7 tens become *7 ones*. / That is 1 place right. | 72 ÷ [10] = 7.2.",

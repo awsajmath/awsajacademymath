@@ -141,7 +141,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Let students point first. Help: touch and count each star once; trace each shape with a finger; count on from 5 with fingers; count in 10s with ten rods.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 1s: 14, 15, then 16.", say="“14, 15, what comes next?”", ell="Choral count with a finger on each number.",
-        tier2="Count along a number track to 20.", watch="Circling 61. Response: “Sixteen is 1 ten and 6 ones: 16.”"),
+        tier2="Count along a number track to 20.", watch="Writing 61. Response: “Sixteen is 1 ten and 6 ones: 16.”"),
     _gd(point="1 less is the number before.", say="“What is 1 less than 13?”", ell="Frame: “1 less than 13 is 12.” Point back for less.",
         tier2="Count back on a number track: 13, then 12.", watch="Writing 14 (1 more). Response: “Less goes back. Count back 1.”",
         stuck="Gate: if counting back is shaky, run the instructional assistant pre-teach and chant 20 back to 10 first."),

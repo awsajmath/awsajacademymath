@@ -230,13 +230,13 @@
     const n = s.n, nm = own || s.name, a = /^[aeiou]/.test(nm) ? 'an' : 'a';
     if (s.kind === 'prism') {
       if (what === 'edges') return `Each edge is where 2 faces meet; ${a} ${nm} has ${n} + ${n} + ${n} = ${N} edges (${n} on each ${s.base} end and ${n} joining them).`;
-      if (what === 'faces') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has 2 ${s.base} ends and ${n} faces round the sides: 2 + ${n} = ${N} faces.`;
+      if (what === 'faces') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has 2 ${s.base} ends and ${n} faces around the sides: 2 + ${n} = ${N} faces.`;
       if (what === 'vertices') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has ${n} vertices on each ${s.base} end: ${n} + ${n} = ${N} vertices.`;
     }
     if (s.kind === 'pyramid') {
       if (what === 'edges') return `Each edge is where 2 faces meet; ${a} ${nm} has ${n} edges around the ${s.base} base and ${n} up to the top: ${n} + ${n} = ${N} edges.`;
       if (what === 'faces') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has 1 ${s.base} base and ${n} triangles: 1 + ${n} = ${N} faces.`;
-      if (what === 'vertices') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has ${n} vertices round the base and 1 at the top: ${n} + 1 = ${N} vertices.`;
+      if (what === 'vertices') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has ${n} vertices around the base and 1 at the top: ${n} + 1 = ${N} vertices.`;
     }
     if (s.kind === 'round') {
       if (!N && s.name === 'sphere') return what === 'edges' ? 'A sphere is one curved surface: no 2 faces meet anywhere, so it has 0 edges.' : what === 'vertices' ? 'A sphere has no edges, so there is no point where edges meet: 0 vertices.' : 'A sphere has no flat faces: it is all one curved surface.';

@@ -467,7 +467,7 @@
   ],
   "why": "One full turn of the minute hand is 1 hour.",
   "say": [
-   "Go round one time.",
+   "Go around one time.",
    "12 jumps of 5 is 60."
   ],
   "answer": "There are 60 minutes in 1 hour.",
@@ -475,7 +475,7 @@
    "fp": "rucr34",
    "see": [
     ["Start at 3:00. The minute hand moves from 12 to 1. That is 5 minutes.", {"k": "clock", "times": ["3:05"], "shade": [0, 5]}],
-    ["Count in 5s round the clock: 5, 10, 15, 20, 25, 30. At the 6 it is only half way.", {"k": "clock", "times": ["3:30"], "shade": [0, 30]}],
+    ["Count in 5s around the clock: 5, 10, 15, 20, 25, 30. At the 6 it is only half way.", {"k": "clock", "times": ["3:30"], "shade": [0, 30]}],
     ["So keep counting in 5s, all the way back to 12. Write how many minutes.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55], "jumps": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""], [40, 45, ""], [45, 50, ""], [50, 55, ""], [55, 60, ""]], "ask": [60]}]
    ],
    "w": [

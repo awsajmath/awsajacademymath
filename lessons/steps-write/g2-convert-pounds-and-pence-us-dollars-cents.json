@@ -132,14 +132,14 @@
  "ido-1": {
   "goal": "We find: QR 1 and 65 dh in dirhams.",
   "steps": [
-   "QR 1 is 100 dh, so QR 1 is 100 dh.",
+   "Start with the riyal: QR 1 is 100 dh.",
    "Add the dirhams: 100 + 65 = 165.",
    "So QR 1 and 65 dh = 165 dh."
   ],
   "why": "Each riyal is 100 dirhams: 1 × 100 = 100, and 65 more is 165.",
   "say": [
    "QR 1 is 100 dh.",
-   "QR 1 is 100 dh.",
+   "There are 65 dh more.",
    "Add 65: 165 dh."
   ],
   "answer": "QR 1 and 65 dh = 165 dh."

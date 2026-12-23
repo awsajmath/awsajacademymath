@@ -135,7 +135,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Accepting color or size as the math goal. Naming a shape by look.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), count tens (last month), subtract (last week), length (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: pentagon.</li><li>Count sides: 4.</li><li>Count vertices: 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student can not name common 2D shapes or say what a vertex is, they can not state or check a rule. Run the WR instructional assistant pre-teach first with real tiles.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot name common 2D shapes or say what a vertex is, they cannot state or check a rule. Run the WR instructional assistant pre-teach first with real tiles.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups</li><li><b>group</b> = shapes that are the same in one way</li><li><b>rule</b> (property) = what is the same in a group</li></ul>
 <h4>Teacher words</h4><ul><li>“How could we sort these shapes into groups?”</li><li>“What is the same about every shape in this group?”</li><li>“How many sides? Which group does it belong in?”</li><li>“How have these shapes been sorted?”</li></ul>
 <h4>Routine</h4><p>See it, touch (count the sides), place it, say the rule.</p>""",
@@ -252,7 +252,7 @@ IRR = lambda n: {"name": n, "regular": False}
 
 def S_sort(rule_a, rule_b, shapes):
     """support card: sort real shape tiles into 2 hoops by counting sides."""
-    return S([f"Put 2 hoops (or string circles) on the table: {rule_a} and {rule_b}.", "Pick up a tile. Run a finger round it and count the sides.",
+    return S([f"Put 2 hoops (or string circles) on the table: {rule_a} and {rule_b}.", "Pick up a tile. Run a finger around it and count the sides.",
               "Put it in the hoop that fits. Say “It has ___ sides.”", "Check each hoop: every shape fits its rule."],
              ["Write the number of sides next to each shape.", f"Write the letters in 2 lists: {rule_a}, {rule_b}."],
              "“We count the sides to sort, so the color and size do not matter.”", [SH(*shapes)])

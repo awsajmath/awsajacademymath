@@ -137,7 +137,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Horizontal or diagonal lines of symmetry (not this step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: add facts, 10 less, subtract tens, count in 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Vertical versus horizontal.</li><li>Matching halves.</li><li>Name a shape: rectangle.</li></ul>
-<div class="dnm"><b>Gate:</b> if children can not tell a vertical line from a horizontal one, the rest fails. Do the building, horizon and lift warm-up (WR slides) until “vertical = up and down” is secure.</div>""",
+<div class="dnm"><b>Gate:</b> if children cannot tell a vertical line from a horizontal one, the rest fails. Do the building, horizon and lift warm-up (WR slides) until “vertical = up and down” is secure.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>symmetrical</b> = the same on both sides</li><li><b>vertical</b> = straight up and down</li><li><b>line of symmetry</b> = the fold line where the halves match</li></ul>
 <h4>Teacher words</h4><ul><li>“Is the line vertical, straight up and down?”</li><li>“Fold on the line. Do both halves match?”</li><li>“Is the shape the same on both sides?”</li><li>“Is the line exactly in the middle?”</li></ul>
 <h4>Routine</h4><p>See it, fold it, say it, draw it.</p>""",

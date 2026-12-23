@@ -12,7 +12,7 @@
    Show me (tools audit 18 Dec, Tim: "Build it as shown", 11-bundles-rebuild-before-after.png): def.demo reads the problem
    (count, make, add / take away with or without an exchange, 10 more / 10 less, compare) and plays it on its own picture
    (s.dm): the two numbers in two rows, a ring and a tie, an untie, crossed-out take-aways, the answer blue at the end with a
-   Why line and a Class echo. Try it: a dashed ring round 10 ones (tap: tie 10 ones), hints under the columns, and a tied
+   Why line and a Class echo. Try it: a dashed ring around 10 ones (tap: tie 10 ones), hints under the columns, and a tied
    ten (or untied ones) glides from where it came from. */
 (function () {
   'use strict';

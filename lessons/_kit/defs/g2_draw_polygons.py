@@ -227,7 +227,7 @@ close_gaps(L, {
          ell="Frame: “4 tens and 3 tens is ___ tens.”", tier2="Use rods.", watch="Writing 7. Response: “7 tens. Write 70.”", tools=[BUN(70)],
          support=S(["Put out 4 rods and 3 rods. Count in 10s: 70."], ["Draw 4 sticks and 3 sticks."], "“7 tens is 70.”", [BUN(70)])),
     dict(intro="In this box we read the time.", steps=["The short hand is between 2 and 3: 2.", "The long hand is on 9: count in 5s, 45.", "Write 2:45."],
-         point="The short hand is the hour. The long hand shows the minutes in 5s.", ell="Frame: “It is ___.”", tier2="Count in 5s round a clock.",
+         point="The short hand is the hour. The long hand shows the minutes in 5s.", ell="Frame: “It is ___.”", tier2="Count in 5s around a clock.",
          watch="Writing 3:45. Response: “The short hand has not reached 3.”", tools=[CLK("2:45")],
          support=S(["Set a clock to 2:00. Move the long hand to 9, counting in 5s."], ["Draw the clock. Write 5, 10, 15 ... by the numbers."], "“Long hand on 9: 45 minutes.”", [CLK("2:45")])),
     dict(intro="In this box we find 63 − 28.", steps=["Ones: 3 − 8 cannot. Exchange 1 ten.", "13 − 8 = 5.", "Tens: 5 − 2 = 3. 35."], point="Exchange 1 ten for 10 ones when there are not enough ones.",

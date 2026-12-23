@@ -1,6 +1,6 @@
 """Grade 1 · Equal and unequal parts.
 Sources: WRM Y2 Summer Block 1 (Fractions) Step 2 teaching slides, worksheet, answers, true or false, TA pre-teach,
-TA worksheet, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: plates of sweets, shapes split
+TA worksheet, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: plates of candies, shapes split
 into equal and unequal parts (squares, rectangles, circles, a triangle, a pentagon) and blank shapes to split, big and
 uncluttered for SPED / ELL Grade 1 students. No fraction words yet (next steps). Year build yb18 (24 Nov)."""
 from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pick, choices, wq, Wm, calc, nc, W,
@@ -132,7 +132,7 @@ attach(L, {
           tools=[{"k": "equalgroups", "groups": 3, "each": 3, "item": "sweets"}]),
         N("In this problem we count how many on each plate.", "Equal groups have the same number in each group.",
           ["Count the first plate: 4.", "Count the second plate: 4.", "Write 4."], "Frame: “There are 4 on each plate.”",
-          "Touch each sweet once.", "Writing 8 (all of them). Response: “How many on ONE plate?”",
+          "Touch each candy once.", "Writing 8 (all of them). Response: “How many on ONE plate?”",
           tools=[{"k": "equalgroups", "groups": 2, "each": 4, "item": "sweets"}]),
         N("In this problem we find 2 towers that are equal.", "Equal means the same: the same number of cubes.",
           ["Count each tower: 3, 5, 3.", "Find 2 the same: 3 and 3.", "Circle them."], "Hands level for “equal”.",

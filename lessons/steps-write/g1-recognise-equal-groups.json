@@ -48,7 +48,7 @@
   "goal": "We find: the groups, how many in each, and how many altogether.",
   "steps": [
    "Count the plates: 3. There are 3 equal groups.",
-   "Count 1 plate4 in each group.",
+   "Count 1 plate. There are 4 in each group.",
    "Count in 4s: 4, 8. Then 4 more.",
    "So 3 equal groups of 4. 12 altogether."
   ],
@@ -83,7 +83,7 @@
   "goal": "We find: the groups, how many in each, and how many altogether.",
   "steps": [
    "Count the plates: 3. There are 3 equal groups.",
-   "Count 1 plate5 in each group.",
+   "Count 1 plate. There are 5 in each group.",
    "Count in 5s: 5, 10. Then 5 more.",
    "So 3 equal groups of 5. 15 altogether."
   ],

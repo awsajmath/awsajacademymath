@@ -2,7 +2,7 @@
 Summer Block 1 Steps 1 to 6 (numbers beyond 10, counting beyond 20) and Summer Block 2 Steps 1 to 4 (add more,
 how many did I add, take away, how many did I take away).
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-olds (SPED / ELL): pattern strips,
-scarves, floor tiles, a woven band, a plate with beads round the rim, egg boxes with pom-poms, cube towers (a ten
+scarves, floor tiles, a woven band, a plate with beads around the rim, egg boxes with pom-poms, cube towers (a ten
 in yellow and the extra ones in blue), staircases with a missing tower, number tracks with gaps, children counting
 in a circle, sea creatures in rows of 5, a hundred square part, two-color ten frames and first / then / now strips."""
 import math
@@ -155,7 +155,7 @@ def sadu(seq, n=8, s=64, blanks=0, write=False):
 
 
 def ringplate(seq, n=10, blanks=0, R=120, bs=40, write=False):
-    """a paper plate with n beads round the rim: colors in seq repeat; the last `blanks` beads are empty rings."""
+    """a paper plate with n beads around the rim: colors in seq repeat; the last `blanks` beads are empty rings."""
     S = 2 * R + bs + 16
     c = S / 2
     b = (f'<circle cx="{c}" cy="{c}" r="{R+bs/2+2}" fill="white" stroke="{INK}" stroke-width="2.6"/>'

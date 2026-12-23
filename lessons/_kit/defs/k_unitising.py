@@ -1,4 +1,4 @@
-"""Kindergarten · Unitising.
+"""Kindergarten · Unitizing.
 Sources: WRM Y1 Summer Block 5 (Money) Step 1 teaching slides and its Guide D teaching guide (Curriculum Hub).
 Kindergarten support-block lesson. One counter can be worth more than 1: big round counters show their value as dots
 (1, 2, 5 or 10), and the total of a set is found by counting in that value. Qatari money only (Tim, 24 Nov): WRM's
@@ -31,7 +31,7 @@ L = dict(
     id="K_Unitising", warm_h=30, check_h=48,
     tools=["dotcards", "coins", "counters", "hundred"],
     grade="Kindergarten",
-    title="Unitising",
+    title="Unitizing",
     ican="I can say the value of a counter or a coin. I can count in its value to find the total.",
     ccss="K.CC.A.1, 2.MD.C.8 (readiness)",
     wrm="WRM Year 1 · Summer Block 5 · Step 1",
@@ -87,7 +87,7 @@ L["student_intro"] = "In this lesson we will find the value of a counter. One co
 finish_warm(L, WARM4, "Touch each apple once; trace each shape and count its sides; show 3 fingers and 2 more; say the numbers along a number track.")
 
 # ---------- Guide D (Y1 Sum B5 Step 1), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 5 · Step 1 · Unitising (dirham coins)"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 5 · Step 1 · Unitizing (dirham coins)"
 L["guide_url"] = "https://drive.google.com/file/d/1kEzBC-yw5gM4UWII1hKpwQuv9q060rYX/view"
 L["guide"] = guide(
     one="One counter can be worth more than 1: its dots show its value, so we find the total by counting in that value: “The value is ___.”",
@@ -178,7 +178,7 @@ attach(L, {
         N("In this problem 4 coins are worth 10 dirhams each.", "Each coin is worth 10, so count in 10s: 40 dirhams.",
           ["Each coin: 10 dirhams.", "Count 10, 20, 30, 40.", "Write 40."], "Frame: “The total is 40 dirhams.”",
           "Use play 10 dh coins.", "Writing 4. Response: “What is each coin worth?”", tell="“Count in 10s.”",
-          reveals="Unitises with coins. Skip if overloaded.", tools=[CO(10, 10, 10, 10)]),
+          reveals="Unitizes with coins. Skip if overloaded.", tools=[CO(10, 10, 10, 10)]),
         N("In this problem we find a total of 10.", "A: 5, 10. B: 2, 4, 6. Only A makes 10.",
           ["Count A in 5s: 5, 10.", "Count B in 2s: 2, 4, 6.", "Circle A."], "Frame: “A has a total value of 10.”",
           "Put cubes on each counter.", "Circling B (more counters). Response: “Count in the value.”", tell="“Count each set in its value.”",
@@ -272,7 +272,7 @@ L["warm4_guides"] = [
 L["enrichment"] = "Beyond the Kindergarten CCSS: Coin values and counting in their value are money, Grade 2 (2.MD.C.8)."
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# Unitising: one counter (or coin) can stand for 2, 5 or 10. The value of one counter: its dot card (the counter's
+# Unitizing: one counter (or coin) can stand for 2, 5 or 10. The value of one counter: its dot card (the counter's
 # number seen at once) first, then the counter's value as a coin or ones (counters) second. A total: the counters as
 # equal groups of that value first, the skip count as jumps on a number line second, the coins of that value third.
 from lessons import set_best, set_support_tools  # noqa: E402

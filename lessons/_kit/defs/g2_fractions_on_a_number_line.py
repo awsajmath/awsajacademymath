@@ -248,7 +248,7 @@ close_gaps(L, {
          ell="Frame: “64 + 29 = ___.”", tier2="Build with base 10.", watch="Writing 83. Response: “Add the exchanged ten.”", tools=[COL("+", 64, 29)],
          support=S(["Build 64 and 29. Swap 10 cubes for a rod: 93."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(93), COL("+", 64, 29)])),
     dict(intro="In this box we read the time.", steps=["The short hand is between 7 and 8: 7.", "The long hand is on 9: 45 minutes.", "Write 7:45."], point="Count the minutes in 5s to the long hand.",
-         ell="Frame: “It is ___.”", tier2="Count in 5s round a clock.", watch="Writing 8:45. Response: “The short hand has not reached 8.”", tools=[CLK("7:45")],
+         ell="Frame: “It is ___.”", tier2="Count in 5s around a clock.", watch="Writing 8:45. Response: “The short hand has not reached 8.”", tools=[CLK("7:45")],
          support=S(["Set a clock to 7:00. Move the long hand to 9, counting in 5s."], ["Draw the clock. Write 5, 10, 15 ... by the numbers."], "“Long hand on 9: 45 minutes.”", [CLK("7:45")])),
     dict(intro="In this box we count the money.", steps=["25, 50.", "60.", "65."], point="Count the biggest coins first, then count on.",
          ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 4. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 25, 10, 5]}],

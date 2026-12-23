@@ -439,7 +439,7 @@
    "Perimeter: add the 6 sides, 7 + 3 + 4 + 3 + 3 + 6.",
    "So the area is 21 + 9 = 30 square cm. The perimeter is 26 cm."
   ],
-  "why": "Area is the space inside. Perimeter is the length round the outside. The split line is inside, and we do not count it.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
    "Split the shape into 2 rectangles.",
    "Add the 2 areas.",
@@ -473,7 +473,7 @@
    "Perimeter: add the 6 sides, 4 + 3 + 4 + 3 + 8 + 6.",
    "So the area is 24 + 12 = 36 square cm. The perimeter is 28 cm."
   ],
-  "why": "Area is the space inside. Perimeter is the length round the outside. The split line is inside, and we do not count it.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
    "Split the shape into 2 rectangles.",
    "Add the 2 areas.",
@@ -507,7 +507,7 @@
    "Perimeter: add the 6 sides, 9 + 3 + 4 + 3 + 5 + 6.",
    "So the area is 27 + 15 = 42 square m. The perimeter is 30 m."
   ],
-  "why": "Area is the space inside. Perimeter is the length round the outside. The split line is inside, and we do not count it.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
    "Split the shape into 2 rectangles.",
    "Add the 2 areas.",
@@ -541,7 +541,7 @@
    "Perimeter: add the 6 sides, 5 + 3 + 3 + 3 + 8 + 6.",
    "So the area is 30 + 9 = 39 square cm. The perimeter is 28 cm."
   ],
-  "why": "Area is the space inside. Perimeter is the length round the outside. The split line is inside, and we do not count it.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
    "Split the shape into 2 rectangles.",
    "Add the 2 areas.",

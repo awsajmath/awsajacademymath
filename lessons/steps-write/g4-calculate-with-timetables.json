@@ -331,7 +331,7 @@
    "make": [
     ["Set a clock to 09:54.", {"k": "gk", "p": [["row", ["clk", 9, 54, {"r": 80, "lab": "09:54"}]]]}],
     ["Turn to the next hour, 10:00. Count the minutes: 6 min.", {"k": "gk", "p": [["row", ["clk", 9, 54, {"r": 80, "lab": "09:54"}], ["clk", 10, 0, {"r": 80, "a": [54, 60], "lab": "10:00"}]]]}],
-    ["Turn the minute hand all the way round to 11:00. This is 1 hour.", {"k": "gk", "p": [["row", ["clk", 10, 0, {"r": 80, "lab": "10:00"}], ["clk", 11, 0, {"r": 80, "a": [0, 60], "lab": "11:00"}]]]}],
+    ["Turn the minute hand all the way around to 11:00. This is 1 hour.", {"k": "gk", "p": [["row", ["clk", 10, 0, {"r": 80, "lab": "10:00"}], ["clk", 11, 0, {"r": 80, "a": [0, 60], "lab": "11:00"}]]]}],
     ["Turn to 11:12. Count the minutes: 12 min. Put the 3 parts together.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"r": 80, "lab": "11:00"}], ["clk", 11, 12, {"r": 80, "a": [0, 12], "lab": "11:12"}]]]}]
    ],
    "see": [
@@ -429,8 +429,8 @@
    ],
    "see": [
     ["Look at the table. The School row has 08:10 for Bus B. The bus starts here.", {"k": "own", "marks": [["ring", 7, 67, 180, 48], ["path", "M324,7 H450 V59 H324 Z", "r"], ["ring", 331, 69, 112, 44]], "crop": [-8, -2, 605, 308]}],
-    ["Find Bus B at the top. Draw a red box round its column.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"]], "crop": [-8, -2, 605, 308]}],
-    ["Find Park at the side. Draw a green box round its row.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"], ["path", "M7,182 H582 V232 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}],
+    ["Find Bus B at the top. Draw a red box around its column.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"]], "crop": [-8, -2, 605, 308]}],
+    ["Find Park at the side. Draw a green box around its row.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"], ["path", "M7,182 H582 V232 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}],
     ["So write the time in the box where the row and the column meet.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"], ["path", "M7,182 H582 V232 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}]
    ]
   }
@@ -522,8 +522,8 @@
    ],
    "see": [
     ["Look at the table. The rows are places. The columns are trains.", {"k": "own", "marks": [["path", "M8,66 H182 V290 H8 Z", "g"], ["path", "M193,8 H581 V58 H193 Z", "r"]], "crop": [-8, -2, 605, 308]}],
-    ["Find Train 2 at the top. Draw a red box round its column.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"]], "crop": [-8, -2, 605, 308]}],
-    ["Find Museum at the side. Draw a green box round its row.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"], ["path", "M7,182 H582 V232 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}],
+    ["Find Train 2 at the top. Draw a red box around its column.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"]], "crop": [-8, -2, 605, 308]}],
+    ["Find Museum at the side. Draw a green box around its row.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"], ["path", "M7,182 H582 V232 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}],
     ["So write the time in the box where the row and the column meet.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"], ["path", "M7,182 H582 V232 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}]
    ]
   }

@@ -67,7 +67,7 @@
   "goal": "We find: how many candies in each bag. 15 candies shared equally into 3 bags.",
   "steps": [
    "There are 15 candies and 3 bags.",
-   "Share: put 1 in each bag, round and round.",
+   "Share: put 1 in each bag, around and around.",
    "Stop when none are left. Count the candies in 1 bag.",
    "So 15 ÷ 3 = 5. There are 5 candies in each bag."
   ],

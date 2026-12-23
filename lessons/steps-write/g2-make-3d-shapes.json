@@ -265,7 +265,7 @@
     ["Lift the top layer off. Now you see all the cubes. Count both layers.", [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "bottom layer"}]]
    ],
    "see": [
-    ["Look at the shape. It has 2 layers. You can not see every cube.", {"k": "own"}],
+    ["Look at the shape. It has 2 layers. You cannot see every cube.", {"k": "own"}],
     ["Count the top layer: 1, 2, 3, 4. The top layer has 4 cubes.", {"k": "own", "marks": [["path", "M14,56 L64,14 L164,14 L164,64 L114,106 L14,106 Z", "r"], ["t", 76.5, 24.5, "1", "n", 22], ["t", 126.5, 24.5, "2", "n", 22], ["t", 51.5, 45.5, "3", "n", 22], ["t", 101.5, 45.5, "4", "n", 22]]}],
     ["Look at the bottom layer. It is the same as the top. 1 cube is hidden at the back.", {"k": "own", "marks": [["path", "M14,106 L114,106 L164,64 L164,114 L114,156 L14,156 Z", "g"]]}],
     ["So add the two layers. Write how many cubes.", [{"k": "own", "marks": [["path", "M14,56 L64,14 L164,14 L164,64 L114,106 L14,106 Z", "r"], ["path", "M14,106 L114,106 L164,64 L164,114 L114,156 L14,156 Z", "g"]], "h": 210}, {"k": "eq", "rows": ["4 + 4 = ?"]}]]
@@ -395,7 +395,7 @@
    "The cone has 1 point and a round bottom.",
    "The cone has a curved surface.",
    "A cube has only flat faces.",
-   "So we can not make a cone from cubes. Circle False."
+   "So we cannot make a cone from cubes. Circle False."
   ],
   "why": "Flat faces do not make a curved surface.",
   "say": [

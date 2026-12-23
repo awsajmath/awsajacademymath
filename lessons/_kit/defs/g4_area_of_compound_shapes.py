@@ -262,7 +262,7 @@ _add_support(L, {
         _split([("A", 2, 5), ("B", 3, 2)], 16, "cm", GRID(5, 5), "“Split, multiply, add. Count the squares to check.”"),
         _cut(10, 7, 4, 3, "m"),
         _sup(["Make the L shape with tiles: 46 tiles.", "Make an 8 by 8 square: 64 tiles.", "The square has 18 more: the missing corner."],
-             ["Draw the 8 by 8 square round the shape.", "Shade the empty corner: 6 × 3 = 18. 64 − 18 = 46."],
+             ["Draw the 8 by 8 square around the shape.", "Shade the empty corner: 6 × 3 = 18. 64 − 18 = 46."],
              "“8 × 8 counts the empty corner too.”", [GRID(8, 8), AR(8, 2), AR(5, 6)]),
         _sup(["Draw the shape on cm grid paper.", "Bottom 9, top 5: the step is 4.", "Cut A (5 by 7) and B (4 by 4): 35 + 16 = 51."],
              ["Bar model: bottom 9 = top 5 + ?. ? = 4.", "A: 35. B: 16. 51 cm²."],

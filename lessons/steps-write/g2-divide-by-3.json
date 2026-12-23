@@ -128,7 +128,7 @@
   "goal": "We find: 6 children make 3 equal teams. How many in each team?",
   "steps": [
    "6 children. 3 equal teams.",
-   "Deal 1 child to each team, round and round.",
+   "Deal 1 child to each team, around and around.",
    "Stop when all 6 are dealt.",
    "Count 1 team: 2.",
    "So there are 2 children in each team. 6 ÷ 3 = 2."
@@ -227,7 +227,7 @@
   "goal": "We find: share 15 pencils into 3 pots. How many in each pot?",
   "steps": [
    "15 pencils. 3 pots.",
-   "Draw 1 pencil in each pot, round and round.",
+   "Draw 1 pencil in each pot, around and around.",
    "Stop when you have drawn 15.",
    "Count 1 pot: 5.",
    "So there are 5 pencils in each pot. 15 ÷ 3 = 5."
@@ -362,7 +362,7 @@
   "goal": "We find: Ebtisam shares 21 balloons into 3 bags. How many in each bag?",
   "steps": [
    "21 balloons. 3 bags.",
-   "Deal 1 balloon to each bag, round and round.",
+   "Deal 1 balloon to each bag, around and around.",
    "Stop when all 21 are dealt.",
    "Count 1 bag: 7.",
    "So there are 7 balloons in each bag. 21 ÷ 3 = 7."

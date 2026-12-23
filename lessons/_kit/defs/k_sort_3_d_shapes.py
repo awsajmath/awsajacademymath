@@ -86,7 +86,7 @@ L = dict(
              a="Blue: A, C, E (flat). Red: B, D, F (solid)."),
         dict(stars=3, prompt="What is the rule? Circle 1 answer.", svg=hoops3([[("cube", "red"), ("cuboid", "green"), ("pyramid", "blue")], [("sphere", "red"), ("cone", "yellow")]], ["", ""], w=240, h=230, size=70, write=False),
              work=mc(["by color", "flat or curved", "by size"]), a="b) flat faces or curved surface"),
-        dict(stars=3, prompt="Draw a ring round all the spheres.", svg=OBJ(["ball", "dice", "ball", "can"], gap=24), a="A and C (the balls)"),
+        dict(stars=3, prompt="Draw a ring around all the spheres.", svg=OBJ(["ball", "dice", "ball", "can"], gap=24), a="A and C (the balls)"),
     ],
     exit=[
         dict(wide=True, prompt="Circle the odd one out.", svg=row3([("cone", "red"), ("cone", "red"), ("cube", "red")], size=90), a="C, the cube"),
@@ -368,7 +368,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the object that is a cone.', at=2, correct_when='Points to B (the party hat)', tool={'k': 'shapes3d', 'shapes': ['cone', 'square pyramid', 'cuboid'], 'show': ['faces']}),
         dict(mode='sort', prompt='Move each one to its group.', groups={'blue': ['A', 'C', 'E'], 'red': ['B', 'D', 'F']}, correct_when='Sorts them: Blue: A, C, E (flat). Red: B, D, F (solid).', tool={'k': 'sorter', 'items': ['circle', 'cube', 'triangle', 'cylinder', 'square', 'cone'], 'groups': ['flat', 'solid']}),
         dict(mode='say', prompt='Tell me: what is the rule?', frame='flat faces or curved ___.', correct_when='Says it (or points while the adult says it): b) flat faces or curved surface', tool={'k': 'sorter', 'items': ['cube', 'cuboid', 'pyramid', 'sphere', 'cone'], 'groups': ['only flat faces', 'curved surface']}),
-        dict(mode='build', prompt='Use the sorting hoops to show a ring round all the spheres.', correct_when='Builds it: A and C (the balls)', tool={'k': 'sorter', 'items': ['A ball', 'B dice', 'C ball', 'D can'], 'groups': ['spheres', 'not spheres']}),
+        dict(mode='build', prompt='Use the sorting hoops to show a ring around all the spheres.', correct_when='Builds it: A and C (the balls)', tool={'k': 'sorter', 'items': ['A ball', 'B dice', 'C ball', 'D can'], 'groups': ['spheres', 'not spheres']}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the cube', tool={'k': 'sorter', 'items': ['cone', 'cone', 'cube'], 'groups': ['cones', 'not a cone']}),

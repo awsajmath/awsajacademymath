@@ -23,7 +23,7 @@
    "Add: 12 + 12 = 24.",
    "So there are 24 hours in 1 day."
   ],
-  "why": "The hour hand goes round 2 times: 12 a.m. hours and 12 p.m. hours.",
+  "why": "The hour hand goes around 2 times: 12 a.m. hours and 12 p.m. hours.",
   "say": [
    "12 a.m. hours.",
    "12 p.m. hours.",
@@ -104,7 +104,7 @@
    "The day has 12 more hours: 12 + 12 = 24.",
    "So circle False. 1 day is 24 hours."
   ],
-  "why": "The hour hand goes round 2 times in a day: 12 + 12 = 24.",
+  "why": "The hour hand goes around 2 times in a day: 12 + 12 = 24.",
   "say": [
    "1 day is 24 hours.",
    "12 hours is half a day.",
@@ -147,13 +147,13 @@
  "youdo-0": {
   "goal": "We find: the hours in 1 day.",
   "steps": [
-   "The hour hand goes round 2 times in 1 day.",
-   "Each time round is 12 hours. Add 12 + 12.",
+   "The hour hand goes around 2 times in 1 day.",
+   "Each time around is 12 hours. Add 12 + 12.",
    "So 1 day = 24 hours."
   ],
   "why": "The hour hand goes around once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
   "say": [
-   "The hour hand goes round 2 times.",
+   "The hour hand goes around 2 times.",
    "12 + 12 = 24.",
    "1 day is 24 hours."
   ],
@@ -197,7 +197,7 @@
  "exit-0": {
   "goal": "We find: the hours in 1 day and the days in 1 week.",
   "steps": [
-   "The hour hand goes round 2 times a day: 12 + 12 = 24.",
+   "The hour hand goes around 2 times a day: 12 + 12 = 24.",
    "Say the days, Sunday to Saturday, and count: 7.",
    "So 1 day = 24 hours. 1 week = 7 days."
   ],
@@ -236,7 +236,7 @@
    "d) 60 is the minutes in an hour. No.",
    "So circle c) 24."
   ],
-  "why": "The hour hand goes round 2 times a day: 12 + 12 = 24.",
+  "why": "The hour hand goes around 2 times a day: 12 + 12 = 24.",
   "say": [
    "1 day is 2 turns.",
    "12 + 12 = 24.",

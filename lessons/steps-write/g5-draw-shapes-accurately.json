@@ -566,7 +566,7 @@
     ["Now make 3 equal rows with the 12 tiles. Count the edge. Is it 14?", {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 4, "top": "?", "side": "3"}]
    ],
    "see": [
-    ["Look at the squared paper. Area is the squares inside. Perimeter is the length round the edge.", {"k": "own", "marks": [["fill", 114, 114, 108, 72, "y"], ["path", "M114 114h108v72h-108z", "r"], ["t", 168.0, 150, "area", "n", 24], ["t", 168.0, 204.0, "perimeter", "r", 24]]}],
+    ["Look at the squared paper. Area is the squares inside. Perimeter is the length around the edge.", {"k": "own", "marks": [["fill", 114, 114, 108, 72, "y"], ["path", "M114 114h108v72h-108z", "r"], ["t", 168.0, 150, "area", "n", 24], ["t", 168.0, 204.0, "perimeter", "r", 24]]}],
     ["Try 12 by 1. The area is 12. Add the 4 sides: 12 + 1 + 12 + 1 = ?", [{"k": "own", "marks": [["path", "M6 114h432v36h-432z", "r"], ["t", 222, 179.60000000000002, "12", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "?"]]}]],
     ["The perimeter is 26. We need 14. It is too long.", [{"k": "own", "marks": [["path", "M6 114h432v36h-432z", "r"], ["t", 222, 179.60000000000002, "12", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"]]}]],
     ["Try 6 by 2. The area is 12. Add the 4 sides: 6 + 2 + 6 + 2 = ?", [{"k": "own", "marks": [["path", "M114 114h216v72h-216z", "r"], ["t", 222, 215.60000000000002, "6", "r", 26], ["t", 90.0, 150, "2", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "?"]]}]],

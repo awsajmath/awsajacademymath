@@ -142,7 +142,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "(35 − 27) ÷ 2 = 4 · (3 + 2) × 4 = 20",
-    "mistake": "Brackets round 27 ÷ 2 (not a whole number)."
+    "mistake": "Brackets around 27 ÷ 2 (not a whole number)."
    }
   },
   {

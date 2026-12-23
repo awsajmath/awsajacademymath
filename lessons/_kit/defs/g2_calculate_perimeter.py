@@ -210,7 +210,7 @@ def reg(n, s, name, u="cm"):
 
 def shape6(sides):
     return S(["Make the shape with 6 straws cut to the lengths.", f"Lay them in a line and measure: {sum(sides)} cm."],
-             ["Put a dot at one corner. Go round and tick each side as you add it.", "Stop when you are back at the dot."],
+             ["Put a dot at one corner. Go around and tick each side as you add it.", "Stop when you are back at the dot."],
              "“Start at a corner. Add every side once.”", [BAR_PW("?", sides, "cm"), GRID(8, 6)])
 
 

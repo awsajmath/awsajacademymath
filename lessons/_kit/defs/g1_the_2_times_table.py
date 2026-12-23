@@ -141,7 +141,7 @@ guides(L, "wedo", [
         tools=[NL(8)], point="The 2 times-table numbers are even.", say="“What do you notice about the numbers?”",
         student="“They end in 0, 2, 4, 6 or 8.”", ell="Frame: “They are all ___.”", tier2="Jump with a finger.", watch="Writing 11. Response: “Jump 2, not 1.”"),
     _gd(intro="In this problem we read an array.", steps=["Each column has 2.", "Count the columns: 5.", "Count in 2s to 10.", "Write 5 × 2 = 10."],
-        tools=[{"k": "array", "rows": 2, "cols": 5, "showTotal": True}], point="Each column has 2, so each column is a group of 2: 4 columns is 4 × 2.", say="“Touch each column.”",
+        tools=[{"k": "array", "rows": 2, "cols": 5, "showTotal": True}], point="Each column has 2, so each column is a group of 2: 5 columns is 5 × 2.", say="“Touch each column.”",
         student="“5 × 2 = 10.”", ell="Gesture: down for column.", tier2="Cover all but one column.", watch="Writing 7. Response: “Count in 2s, not add.”"),
     _gd(intro="In this problem we find how many 2s make 18.", steps=["Count in 2s to 18.", "Put up a finger for each 2.", "Count the fingers: 9."],
         tools=[NL(9), {"k": "multchart", "col": 2}], point="Count in 2s to 18 and count the steps: 9 groups of 2 make 18.", say="“How many 2s make 18?”",

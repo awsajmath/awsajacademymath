@@ -70,7 +70,7 @@
    "Turn 2 quarters: 1, 2. Where does the arrow point now?",
    "So circle C. The arrow points down."
   ],
-  "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
+  "why": "A half turn goes halfway around, so the arrow faces the opposite way.",
   "say": [
    "A half turn is 2 quarters.",
    "Up turns to down.",
@@ -120,7 +120,7 @@
    "Turn the pencil 1 quarter, then 2 quarters.",
    "So draw the arrow pointing down."
   ],
-  "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
+  "why": "A half turn goes halfway around, so the arrow faces the opposite way.",
   "say": [
    "A half turn is 2 quarters.",
    "Up turns to down.",
@@ -168,10 +168,10 @@
    "2 quarter turns make a half turn.",
    "So circle half. It is a half turn."
   ],
-  "why": "Up to down is halfway round, and halfway round is a half turn.",
+  "why": "Up to down is halfway around, and halfway around is a half turn.",
   "say": [
    "Up to down.",
-   "It is halfway round.",
+   "It is halfway around.",
    "It is a half turn."
   ],
   "answer": "Half: it is a half turn.",
@@ -220,7 +220,7 @@
    "A half turn is 2 quarter turns. Turn 2 quarters: 1, 2.",
    "So draw the pencil pointing down."
   ],
-  "why": "A half turn goes halfway round, so the pencil faces the opposite way, either way around.",
+  "why": "A half turn goes halfway around, so the pencil faces the opposite way, either way around.",
   "say": [
    "A half turn is 2 quarters.",
    "Up turns to down.",

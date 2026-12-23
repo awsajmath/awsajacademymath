@@ -278,7 +278,7 @@ _add26(L, {
            "“Trace the outside. Round all the way is a circle.”", _S2("circle", "triangle")),
         _S(["Trace a triangle block on paper first.", "Say “side, corner” as you go."], ["Start at a corner dot.", "Follow the dots to the next corner, 3 times."],
            "“3 straight sides meet at 3 corners.”", _S2("triangle", show=["sides", "vertices"])),
-        _S(["Hold a real orange. Trace round it.", "Put a triangle block beside a toy tent."], ["Trace the orange: round.", "Trace the tent: 3 corners. Draw the lines."],
+        _S(["Hold a real orange. Trace around it.", "Put a triangle block beside a toy tent."], ["Trace the orange: round.", "Trace the tent: 3 corners. Draw the lines."],
            "“The orange is round: a circle. The tent has 3 corners: a triangle.”", _S2("circle", "triangle")),
         _S(["Turn a triangle block upside down: still a triangle.", "Run a finger along each side of each shape: straight or curved?"], ["Trace each shape.", "Circle the one with a curved side."],
            "“A triangle has 3 straight sides, any way up.”", _S2("triangle", {"name": "triangle", "rotate": 180}, show=["sides"])),

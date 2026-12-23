@@ -58,12 +58,12 @@
   "why": "12 numbers of 5 minutes make 60 minutes.",
   "say": [
    "Each number is 5 minutes.",
-   "Count in 5s round the clock.",
+   "Count in 5s around the clock.",
    "1 hour is 60 minutes."
   ],
   "answer": "15, 30, 45, 60. 1 hour is 60 minutes.",
   "pic": {
-   "fp": "1cbuk7z",
+   "fp": "z6lb32",
    "make": [
     ["Take a toy clock. Put the minute hand on 12.", {"k": "gk", "p": [["clk", 12, 0, {"r": 110}]]}],
     ["Move it to 1. Count the small marks: 1, 2, 3...", {"k": "gk", "p": [["clk", 12, 5, {"a": [0, 5], "r": 110}]]}],
@@ -75,7 +75,7 @@
     ["Go from 12 to 1. How many small jumps?", {"k": "own", "marks": [["path", "M152 152L152 42A110 110 0 0 1 207 56.7Z", "r"], ["fill", 203, 29, 28, 20, "w"], ["t", 217, 39, "?", "r", 20]]}],
     ["5 small jumps: 5 minutes. Each number is 5 more.", {"k": "own", "marks": [["path", "M152 152L152 42A110 110 0 0 1 207 56.7Z", "r"], ["ring", 203, 27, 28, 24]]}],
     ["Count in 5s: 5, 10... What comes next?", {"k": "own", "marks": [["ring", 203, 27, 28, 24], ["ring", 248, 75, 33, 24], ["t", 282, 152, "?", "r", 20]]}],
-    ["Keep counting in 5s, all the way round to 12.", {"k": "own", "marks": [["t", 282, 152, "?", "r", 20], ["t", 152, 282, "?", "r", 20], ["t", 22, 152, "?", "r", 20], ["t", 152, 22, "?", "r", 20]]}],
+    ["Keep counting in 5s, all the way around to 12.", {"k": "own", "marks": [["t", 282, 152, "?", "r", 20], ["t", 152, 282, "?", "r", 20], ["t", 22, 152, "?", "r", 20], ["t", 152, 22, "?", "r", 20]]}],
     ["So write the numbers. The last one is the minutes in 1 hour.", {"k": "own", "marks": [["t", 282, 152, "?", "r", 20], ["t", 152, 282, "?", "r", 20], ["t", 22, 152, "?", "r", 20], ["t", 152, 22, "?", "r", 20], ["ring", 130, 5, 44, 34]]}]
    ]
   },
@@ -84,14 +84,14 @@
  "ido-1": {
   "goal": "We find: the minutes in half an hour.",
   "steps": [
-   "Draw a clock. Shade half of it: 12 round to the 6.",
+   "Draw a clock. Shade half of it: 12 around to the 6.",
    "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
    "So there are 30 minutes in half an hour."
   ],
   "why": "The long hand moves 30 minutes from the 12 to the 6.",
   "say": [
    "Half an hour.",
-   "12 round to the 6.",
+   "12 around to the 6.",
    "It is 30 minutes."
   ],
   "answer": "There are 30 minutes in half an hour."
@@ -115,14 +115,14 @@
  "wedo-0": {
   "goal": "We find: the minutes in a quarter of an hour.",
   "steps": [
-   "Draw a clock. Shade a quarter of it: 12 round to the 3.",
+   "Draw a clock. Shade a quarter of it: 12 around to the 3.",
    "Count the 5s in the shaded part: 5, 10, 15.",
    "So there are 15 minutes in a quarter of an hour."
   ],
   "why": "The long hand moves 15 minutes from the 12 to the 3.",
   "say": [
    "A quarter of an hour.",
-   "12 round to the 3.",
+   "12 around to the 3.",
    "It is 15 minutes."
   ],
   "answer": "There are 15 minutes in a quarter of an hour."
@@ -130,14 +130,14 @@
  "wedo-1": {
   "goal": "We find: the minutes in three quarters of an hour.",
   "steps": [
-   "Draw a clock. Shade three quarters of it: 12 round to the 9.",
+   "Draw a clock. Shade three quarters of it: 12 around to the 9.",
    "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
    "So there are 45 minutes in three quarters of an hour."
   ],
   "why": "The long hand moves 45 minutes from the 12 to the 9.",
   "say": [
    "Three quarters of an hour.",
-   "12 round to the 9.",
+   "12 around to the 9.",
    "It is 45 minutes."
   ],
   "answer": "There are 45 minutes in three quarters of an hour."
@@ -162,13 +162,13 @@
   "goal": "We decide: are there 100 minutes in an hour?",
   "steps": [
    "The long hand goes around once in 1 hour.",
-   "Count in 5s round the clock: 5, 10 ... 60.",
+   "Count in 5s around the clock: 5, 10 ... 60.",
    "60 is not 100.",
    "So circle False. There are 60 minutes."
   ],
   "why": "Round the clock in 5s ends at 60, not 100.",
   "say": [
-   "Count in 5s round the clock.",
+   "Count in 5s around the clock.",
    "1 hour is 60 minutes.",
    "It is false."
   ],
@@ -178,7 +178,7 @@
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So there are 60 minutes in 1 hour."
   ],
   "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
@@ -192,14 +192,14 @@
  "youdo-1": {
   "goal": "We find: the minutes in half an hour.",
   "steps": [
-   "Draw a clock. Shade half of it: 12 round to the 6.",
+   "Draw a clock. Shade half of it: 12 around to the 6.",
    "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
    "So there are 30 minutes in half an hour."
   ],
   "why": "The long hand moves 30 minutes from the 12 to the 6.",
   "say": [
    "Half an hour.",
-   "12 round to the 6.",
+   "12 around to the 6.",
    "It is 30 minutes."
   ],
   "answer": "There are 30 minutes in half an hour."
@@ -207,7 +207,7 @@
  "youdo-2": {
   "goal": "We decide: which time is a quarter of an hour.",
   "steps": [
-   "Shade a quarter of a clock: 12 round to the 3.",
+   "Shade a quarter of a clock: 12 around to the 3.",
    "Count the 5s: 5, 10, 15.",
    "a) 4 minutes: no. c) 25 minutes: no.",
    "So circle b) 15 minutes."
@@ -215,7 +215,7 @@
   "why": "A quarter of the way around, 12 to the 3, is 3 jumps of 5: 15 minutes.",
   "say": [
    "A quarter of an hour.",
-   "12 round to the 3.",
+   "12 around to the 3.",
    "It is 15 minutes."
   ],
   "answer": "A quarter of an hour is b) 15 minutes."
@@ -340,7 +340,7 @@
  "exit-0": {
   "goal": "We find: the minutes in 1 hour and in a quarter of an hour.",
   "steps": [
-   "1 hour: count in 5s round the clock to the 12: 60.",
+   "1 hour: count in 5s around the clock to the 12: 60.",
    "A quarter of an hour: count in 5s to the 3: 5, 10, 15.",
    "So 1 hour is 60 minutes. A quarter of an hour is 15 minutes."
   ],

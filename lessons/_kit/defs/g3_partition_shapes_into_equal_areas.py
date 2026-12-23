@@ -284,7 +284,7 @@ _SUP = {
         _SQ([1, 2, 2, 3], False, GT(2, 4)),
     ],
     "wedo": [
-        S(["Take 18 square tiles in a 3 by 6 rectangle.", "Share them into 3 groups: 6 in each.", "Draw lines round each group of 6. Shade 1 group."],
+        S(["Take 18 square tiles in a 3 by 6 rectangle.", "Share them into 3 groups: 6 in each.", "Draw lines around each group of 6. Shade 1 group."],
           ["Draw 2 lines down the rectangle, 2 columns apart.", "Count 6 squares in each part."], "“3 equal parts: each part has 6 squares. 1 part is 1 third.”",
           "Share 18 cubes into 3 cups first.", GT(3, 6)),
         S(["Cover a hexagon pattern block with 6 green triangles.", "Take 1 triangle away: that is 1 sixth."], ["Count the triangles: 6.", "Check they match."],
@@ -299,7 +299,7 @@ _SUP = {
         S(["Use paper copies of the 4 shapes.", "Fold each along its lines: do the parts match?"], ["Trace 1 part and lay it on the other parts."],
           "“Equal parts are the same size.”", "Check one shape at a time.", FC(2)),
         _SQ([4, 4, 4], True, GT(3, 4)),
-        S(["Take 16 square tiles in a 2 by 8 rectangle.", "Share them into 4 groups of 4.", "Draw lines round each group. Shade 1 group."],
+        S(["Take 16 square tiles in a 2 by 8 rectangle.", "Share them into 4 groups of 4.", "Draw lines around each group. Shade 1 group."],
           ["Draw lines every 2 columns.", "Count 4 squares in each part."], "“4 equal parts: 4 squares in each. 1 part is 1 fourth.”", "Share 16 cubes into 4 cups first.", GT(2, 8)),
         _SQ([2, 2, 4], False, GT(2, 4)),
         S(["Cut 2 paper squares the same size.", "Fold one along both diagonals, the other into 4 strips.", "Cut out 1 triangle and 1 strip. Cut and rearrange to compare."],

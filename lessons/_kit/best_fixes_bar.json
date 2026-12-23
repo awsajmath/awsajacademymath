@@ -187,7 +187,7 @@
     "unit": "hours"
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g2-multiples-of-5-and-10": [
@@ -203,7 +203,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g2-multiplication-equal-groups": [
@@ -218,7 +218,7 @@
     "answer": 0
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g2-number-line-to-1000": [
@@ -468,7 +468,7 @@
     "unit": "minutes"
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g2-the-8-times-table": [
@@ -506,7 +506,7 @@
     "answer": 96
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g2-two-way-tables": [
@@ -729,7 +729,7 @@
     "answer": 44
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g3-6-times-table-and-division-facts": [
@@ -818,7 +818,7 @@
     "answer": 8
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g3-divide-a-2-digit-number-by-10": [
@@ -834,7 +834,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "71 = 70 + 1. 7 + 0.1 =",
@@ -848,7 +848,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g3-divide-a-number-by-1-and-itself": [
@@ -862,7 +862,7 @@
     "each": 18
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g3-estimate-answers": [
@@ -879,7 +879,7 @@
     "answer": 600
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g3-estimate-on-a-number-line-to-10000": [
@@ -997,7 +997,7 @@
     "answer": 2
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "The scale goes up in 2s; the music bar stops halfway between 2 and 4,",
@@ -1018,7 +1018,7 @@
     "answer": 2
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "1 circle = 2: 4 circles are 2, 4, 6,",
@@ -1039,7 +1039,7 @@
     "answer": 2
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "The scale goes up in 5s; the walk bar ends on",
@@ -1060,7 +1060,7 @@
     "answer": 10
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "★★ Key 2: 3 circles are 6 and half a circle is 1:",
@@ -1081,7 +1081,7 @@
     "answer": 2
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "★★ Scale in 2s; Team B stops between 8 and 10:",
@@ -1102,7 +1102,7 @@
     "answer": 3
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g3-multiply-by-1-and-0": [
@@ -1116,7 +1116,7 @@
     "each": 0
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "37 × b = 0, so b is 0. 25 × b = 25, so b is",
@@ -1129,7 +1129,7 @@
     "answer": 0
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "15 groups of 0 = 0, so",
@@ -1141,7 +1141,7 @@
     "each": 0
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "★★ 250 × 1 = 250 and 250 × 0 = 0. 250 is",
@@ -1153,7 +1153,7 @@
     "each": 0
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g3-number-line-to-10000": [
@@ -1410,7 +1410,7 @@
     "answer": 12
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g4-add-and-subtract-decimals-across-1": [
@@ -1539,7 +1539,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "478 + 218 and 479 + 217 each add 1 more. 477 + 217 is 1 less; 478 +",
@@ -1553,7 +1553,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "127 is in all 3. 563 is the greatest first number, so b) is",
@@ -1567,7 +1567,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "Taking away less (1,257) or starting greater (5,619 or 6,618) gives",
@@ -1581,7 +1581,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "2,168 is the same. 437 is more taken away than 435, so less is left.",
@@ -1595,7 +1595,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g4-compare-fractions-less-than-1": [
@@ -1817,7 +1817,7 @@
     "unit": "cubes"
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "A pencil case is about 20 cm by 8 cm by 4 cm: about 500 to 600",
@@ -1830,7 +1830,7 @@
     "unit": "cubes"
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g4-multi-step-addition-and-subtraction-problems": [
@@ -1907,7 +1907,7 @@
     "total": 7
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g4-number-line-to-1000000": [
@@ -2005,7 +2005,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "The comma splits 213 thousand from 640, so we read 2 small numbers",
@@ -2019,7 +2019,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g4-solve-problems-with-multiplication-and-division": [
@@ -2087,7 +2087,7 @@
     "total": 8
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "6 more and 3 times the",
@@ -2167,7 +2167,7 @@
     "diff": "?"
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "180 − 60 = 120 for x and y: 3 equal parts of 40. x = 40°, y =",
@@ -2321,7 +2321,7 @@
     "answer": 16
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "4 quarts fill 1",
@@ -2335,7 +2335,7 @@
     "answer": 4
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-divide-a-fraction-by-an-integer": [
@@ -2350,7 +2350,7 @@
     "answer": "2/10"
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-divide-any-fraction-by-an-integer": [
@@ -2364,7 +2364,7 @@
     "each": "?"
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-draw-pie-charts": [
@@ -2403,7 +2403,7 @@
     "each": 4
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-find-pairs-of-values": [
@@ -2420,7 +2420,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "x = 3: y = 7; x = 7: y =",
@@ -2461,7 +2461,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-form-equations": [
@@ -2478,7 +2478,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "3a = 15 and 20 = b − 4 have an = sign. a + 7 and 4c are",
@@ -2493,7 +2493,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "3a = 15 and 20 = b − 4 have an = sign. a + 7 and 4c are",
@@ -2507,7 +2507,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "2n + 3 and 3 + 2n are equal: we can add in any order.",
@@ -2574,7 +2574,7 @@
     "answer": 9
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-imperial-measures": [
@@ -3138,7 +3138,7 @@
     "answer": 20
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "Football 20% is 40. Dancing",
@@ -3223,7 +3223,7 @@
     "answer": 21
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-proportion-problems": [
@@ -3289,7 +3289,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-ratio-problems": [
@@ -3310,7 +3310,7 @@
     ]
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-reason-from-known-facts": [
@@ -3508,7 +3508,7 @@
     "label": "Step 1: packs of 6"
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-solve-problems-with-division": [
@@ -3522,7 +3522,7 @@
     "each": 8
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   },
   {
    "has": "500 ÷ 200 = 2.5 (true); 1,200 ÷ 300 = 4 (true); 4,800 ÷ 60 = 80",
@@ -3534,7 +3534,7 @@
     "each": 18
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-solve-problems-with-multiplication": [
@@ -3623,7 +3623,7 @@
     "answer": 9
    },
    "new": null,
-   "why": "a bar can not help here"
+   "why": "a bar cannot help here"
   }
  ],
  "g5-vertically-opposite-angles": [

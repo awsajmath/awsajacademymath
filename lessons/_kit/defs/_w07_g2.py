@@ -73,7 +73,7 @@ _LAY = {"c": dict(per=(5, 5, 5), px=(30, 30, 30), py=(30, 30, 30), iw=(26, 26, 2
 def pvc(rows, kind="c", sign="+", ring=(), cross=None, ghost=None, write=False, heads=True, labels=None):
     """Hundreds / Tens / Ones chart. rows = [(h, t, o), ...] (None = an empty row to draw in).
     kind 'c' = place value counters, 'b' = base 10. sign = the sign drawn left of the 2nd row ('' for none).
-    ring = [(row, col), ...]: a dashed ring round the first 10 pieces of that cell (an exchange).
+    ring = [(row, col), ...]: a dashed ring around the first 10 pieces of that cell (an exchange).
     cross = {row: (h, t, o)}: cross out the last n pieces of each cell (taken away).
     ghost = {row: (h, t, o)}: n extra dashed, crossed-out pieces at the end of the cell (exchanged away).
     labels = text written left of each row instead of the sign (e.g. ['', '+'])."""

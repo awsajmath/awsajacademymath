@@ -70,7 +70,7 @@ L = dict(
     wedo=[
         dict(prompt="Talal says a cube has 3 faces. Agree?", svg=mh(solid("cube", 150, "blue", nums=True), 28),
              work=yes_no() + faces("cube"), a="No. Talal only counted the faces in the picture. A cube has 6 faces.",
-             notes="ASK: 'Do you agree with Talal?' Hand out real cubes. Put a sticky dot on each face as you count: 6. SAY: 'A picture can not show the faces at the back. Count on a real cube.'"),
+             notes="ASK: 'Do you agree with Talal?' Hand out real cubes. Put a sticky dot on each face as you count: 6. SAY: 'A picture cannot show the faces at the back. Count on a real cube.'"),
         dict(prompt="Which 2D shapes are the faces?", svg=solid("prism", 160, "purple"),
              work=frame(f'{BOX} triangles and {BOX} rectangles'), a="2 triangles and 3 rectangles: 5 faces in all.",
              notes="Hold a triangular prism. ASK: 'What shape is this face?' (A triangle.) Turn it: 'And this one?' Print the faces in paint or press them in play dough. Count: 2 triangles and 3 rectangles."),
@@ -158,7 +158,7 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we check if Talal is right about a cube.", point="A picture shows only 3 faces; a cube has 6.", say="“Do you agree with Talal? Count on a real cube.”", student="“Talal is wrong. A cube has 6 faces.”",
-        ell="Teach “hidden” = at the back, we can not see it.", tier2="Put a sticky dot on each face of a real cube.",
+        ell="Teach “hidden” = at the back, we cannot see it.", tier2="Put a sticky dot on each face of a real cube.",
         watch="Agreeing with Talal. Response: hand them a cube and count all 6.", reveals="Whether students count hidden faces."),
     _gd(intro="In this problem we name the 2D shapes on a prism.", point="Name the 2D shape of each face: 2 triangles and 3 rectangles.", say="“Which 2D shape makes this face?”", student="“The faces are triangles and rectangles.”",
         ell="Word bank: triangle, rectangle, square, circle.", tier2="Press each face into play dough and look at the print.",
@@ -174,7 +174,7 @@ _count = "1. Hold the real solid. 2. Touch a face, put a dot on it. 3. Turn it a
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count the faces of a cube.", point="A cube has 6 faces.", steps=_count, tell="“The picture hides 3 faces. Count them too.”",
         ell="Frame on the board: “A cube has ___ faces.”", tier2="Real cube and 6 sticky dots.",
-        watch="Writing 3. Response: “What about the back, the bottom and the side you can not see?”"),
+        watch="Writing 3. Response: “What about the back, the bottom and the side you cannot see?”"),
     _gd(intro="In this problem we count the faces of a rectangular prism.", point="An upright rectangular prism still has 6 faces.", steps=_count, tell="“Standing up or lying down, count every face.”",
         ell="Students say the stem aloud before writing.", tier2="Use a real box.",
         watch="Writing 4 (only the long faces). Response: “Count the top and the bottom too.”"),
@@ -238,7 +238,7 @@ DOT = ["Hold the real {0}.", "Put a sticky dot on each face.", "Turn it and keep
 dots = lambda name, n: [x.format(name, n) for x in DOT]
 add_support(L, {
     "prereq": [
-        S(["Hold a cube and a box.", "Put one face of each on paper and draw round it.", "Cube: every face is the same square."], ["Draw the faces of each shape.", "Circle the shape with all squares."],
+        S(["Hold a cube and a box.", "Put one face of each on paper and draw around it.", "Cube: every face is the same square."], ["Draw the faces of each shape.", "Circle the shape with all squares."],
           "“All the faces of a cube are the same square.”", [S3("cube", "cuboid", show=("faces2d",))]),
         S(["Make a triangle and a hexagon with straws.", "Count the straws: 3 and 6.", "6 sides is a hexagon."], ["Draw each shape.", "Number the sides."],
           "“A hexagon has 6 sides.”", [{"k": "shapes2d", "shapes": ["triangle", "hexagon"], "show": ["sides"]}]),
@@ -252,7 +252,7 @@ add_support(L, {
           "“1 square at the bottom and 4 triangles: 5 faces.”", [S3("square pyramid", show=("faces", "net"))]),
     ],
     "wedo": [
-        S(dots("cube", 6), ["Draw the cube net (a cross of 6 squares).", "Color the 3 faces we can see.", "Count the faces we can not see: 3 more."],
+        S(dots("cube", 6), ["Draw the cube net (a cross of 6 squares).", "Color the 3 faces we can see.", "Count the faces we cannot see: 3 more."],
           "“The picture hides 3 faces. 3 + 3 = 6.”", [S3("cube", show=("faces", "net"))]),
         S(["Press each face of a prism into play dough.", "Look at the prints: 2 triangles, 3 rectangles.", "Count all the prints: 5."], ["Draw the faces as 2D shapes.", "Tally the triangles and rectangles."],
           "“The faces are 2 triangles and 3 rectangles.”", [S3("triangular prism", show=("faces", "faces2d"))]),

@@ -48,7 +48,7 @@
     },
     {
      "id": "K_Subtraction_take_away_How_many_left",
-     "title": "Subtraction - take away (How many left )",
+     "title": "Subtraction - take away (How many left)",
      "week": "W00",
      "codes": [
       "K.OA.A.2"
@@ -329,7 +329,7 @@
        "image": "/lessons/tests/rung-operations-algebra-k/img/RUNG_operations-algebra_K-rung-pre-5.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 1",
@@ -374,7 +374,7 @@
        "image": "/lessons/tests/rung-operations-algebra-k/img/RUNG_operations-algebra_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 4",
@@ -607,7 +607,7 @@
        "image": "/lessons/tests/rung-operations-algebra-k/img/RUNG_operations-algebra_K-rung-post-5.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 1",
@@ -650,7 +650,7 @@
        "image": "/lessons/tests/rung-operations-algebra-k/img/RUNG_operations-algebra_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 2",
@@ -877,7 +877,7 @@
        "image": "/lessons/tests/rung-operations-algebra-k/img/RUNG_operations-algebra_K-rung-postb-5.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 1",
@@ -920,7 +920,7 @@
        "image": "/lessons/tests/rung-operations-algebra-k/img/RUNG_operations-algebra_K-rung-postb-6.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 3",
@@ -970,7 +970,7 @@
   {
    "skill": 3,
    "step": "k-subtraction-take-away-how-many-left",
-   "title": "Subtraction - take away (How many left )",
+   "title": "Subtraction - take away (How many left)",
    "ccss": "K.OA.A.2",
    "role": "key skill",
    "lessons": [

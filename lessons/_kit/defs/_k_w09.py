@@ -230,7 +230,7 @@ TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</
 
 
 def bundles(n, loose=0, s=1.0, per=5):
-    """n bundles of 10 straws (a red band round each), then `loose` single straws."""
+    """n bundles of 10 straws (a red band around each), then `loose` single straws."""
     bw, bh, gap = 46 * s, 96 * s, 14 * s
     body = ""
     for b in range(n):

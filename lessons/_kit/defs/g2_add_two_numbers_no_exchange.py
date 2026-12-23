@@ -44,7 +44,7 @@ _LAY2 = {"c": [(5, True, 30, 30, 26, 26, 112)] * 3,
 def chart(rows, kind="c", sign="+", ring=(), cross=None, ghost=None, write=False, minh=64, signs=None):
     """a compact Hundreds / Tens / Ones chart (taller than wide, so it sits big beside the column method).
     Counters and cubes stand in columns of 5 (10 = two full columns), rods in a row of 10, flats 2 a row.
-    ring = [(row, col)]: a dashed ring round the first 10 pieces (an exchange). cross = {row: (h, t, o)}: the last n
+    ring = [(row, col)]: a dashed ring around the first 10 pieces (an exchange). cross = {row: (h, t, o)}: the last n
     pieces crossed out (taken away). ghost = {row: (h, t, o)}: n dashed, crossed-out pieces after them (exchanged away).
     write = True: a tall empty-looking row so students can draw the exchange."""
     from defs._w07_g2 import _piece, _xline, BLUE

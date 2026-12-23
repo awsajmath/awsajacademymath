@@ -89,7 +89,7 @@ L["guide_url"] = "https://drive.google.com/file/d/13j13HL7kXHrQ0PJ6RGqbUCTgGWujb
 L["guide"] = guide(
     one="At half past the minute hand points to 6 and the hour hand is halfway between two numbers; we read the number it has passed: “The hour hand is halfway between ___ and ___. The time is half past ___.”",
     dnm="read the EARLIER number (between 1 and 2: half past 1, not 2). At half past the hour hand is not on a number.",
-    model="A geared clock (turn the long hand halfway round: the short hand moves halfway); a 1 to 12 number line with an arrow halfway.",
+    model="A geared clock (turn the long hand halfway around: the short hand moves halfway); a 1 to 12 number line with an arrow halfway.",
     avoid="Minutes past, digital times, “quarter”. Leaving the hour hand on a number.",
     strands=["counting (fluency)", "position (last week)", "compare (last month)", "addition (last month)"],
     checks=["4 o’clock.", "The long hand is the minute hand.", "Halfway between 5 and 6."],
@@ -258,7 +258,7 @@ L["warm4_guides"] = [
 L["enrichment"] = "Beyond the Kindergarten CCSS: Telling time to the half hour is Grade 1 (1.MD.B.3)."
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# Half past: the geared clock at that time (the long hand half way round to 6, the short hand halfway between the
+# Half past: the geared clock at that time (the long hand half way around to 6, the short hand halfway between the
 # hours) first; the hours as a 1 to 12 number line with the halfway point marked (the short hand has passed 3 but not
 # reached 4) second; a circle cut in half with one half shaded (the long hand has gone half way around) third.
 # Which is first: a time line from the o'clock to the half past (planned timeline).

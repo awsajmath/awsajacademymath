@@ -37,7 +37,7 @@ L = dict(
     intro=dict(
         vocab=[("quarter past", "the minute hand points to 3"), ("quarter to", "the minute hand points to 9"), ("past / to", "the right side / the left side")],
         svg=svg.side_by_side(clk(4, 15, r=80, shade=(0, 15), arc="past"), clk(4, 45, r=80, shade=(45, 60), arc="to"), gap=20),
-        rule="The minute hand moves a quarter of the way round to 3: quarter past 4. It points to 9: a quarter more to go to 5, so quarter to 5.",
+        rule="The minute hand moves a quarter of the way around to 3: quarter past 4. It points to 9: a quarter more to go to 5, so quarter to 5.",
         stem="The time shown is quarter past ___. The time shown is quarter to ___.",
     ),
     ido=[
@@ -121,7 +121,7 @@ attach(L, {
           stuck="Gate: if half past is not secure, reteach the last step first."),
         N("In this problem we check a quarter.", "4 equal parts, 1 shaded: a quarter.", ["Count the parts: 4.", "1 is shaded.", "Circle yes."],
           "Frame: “1 of 4 equal parts is a quarter.”", "Fold a paper circle into 4.", "Circling no. Response: “Are the 4 parts equal?”"),
-        N("In this problem we find 3 on the clock.", "3 is on the right side, a quarter of the way around.", ["Find 12 at the top.", "Go round to the right side.", "Write 3."],
+        N("In this problem we find 3 on the clock.", "3 is on the right side, a quarter of the way around.", ["Find 12 at the top.", "Go around to the right side.", "Write 3."],
           "Frame: “3 is on the right side.”", "Count around from 12.", "Writing 9. Response: “9 is on the left side.”"),
     ],
     "ido": [
@@ -129,7 +129,7 @@ attach(L, {
           ["Minute hand: 3, quarter past.", "Hour hand: just past 4.", "Write 4."], "Point to the shaded quarter. Frame: “The time shown is quarter past 4.”",
           "Turn a geared clock from 4 o’clock a quarter turn.", "Saying 3 o’clock. Response: “The long hand shows the minutes.”",
           say="“The minute hand has moved a quarter of the way around.”", student="“The time shown is quarter past 4.”", tools=[CLK(4, 15)]),
-        N("In this problem we read quarter to 5.", "On 9 the minute hand has one quarter left to go round to 12, so it is a quarter TO the next hour. The hour hand is nearly at 5.",
+        N("In this problem we read quarter to 5.", "On 9 the minute hand has one quarter left to go around to 12, so it is a quarter TO the next hour. The hour hand is nearly at 5.",
           ["Minute hand: 9, quarter to.", "Hour hand: nearly at 5.", "Write 5."], "Frame: “The time shown is quarter to 5.”",
           "Turn the geared clock on to 9. Shade the last quarter.", "Writing 4. Response: “Which number is the hour hand nearly at?”", tools=[CLK(4, 45)]),
     ],
@@ -203,7 +203,7 @@ def S_qp(h):
 
 def S_qt(h):
     n = h % 12 + 1
-    return S([f"Set a geared clock to {h} o’clock.", "Turn the long hand round to 9: 3 quarters gone.", "1 quarter is left to 12.",
+    return S([f"Set a geared clock to {h} o’clock.", "Turn the long hand around to 9: 3 quarters gone.", "1 quarter is left to 12.",
               f"The short hand is nearly at {n}. Say “quarter to {n}”."],
              ["Draw a clock face. Shade from 9 to 12: the quarter left.", "Draw the long hand on 9.", f"Draw the short hand nearly at {n}."],
              f"“1 quarter more and it is {n} o’clock, so it is a quarter to {n}.”", [CLK(h, 45), {"k": "fractioncircles"}])

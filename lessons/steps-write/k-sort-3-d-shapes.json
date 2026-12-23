@@ -37,7 +37,7 @@
    "1 is less than 5.",
    "So 51 is greater. Circle 51."
   ],
-  "why": "The first different column decides: 5 tens is more than 1 tens.",
+  "why": "The first different column decides: 5 tens is more than 1 ten.",
   "say": [
    "Start at the left.",
    "First different column: the tens.",
@@ -660,7 +660,7 @@
   ],
   "answer": "The spheres are A and C, the balls.",
   "pic": {
-   "fp": "10byfww",
+   "fp": "1ckkdoe",
    "make": [
     ["Hold the ball. Turn it. Any flat faces?", {"k": "own", "crop": [-10, -6, 142, 134]}],
     ["No. A ball is round all over.", {"k": "own", "crop": [-10, -6, 142, 134], "marks": [["path", "M6,61 Q61,110.5 116,61", "g"], ["path", "M61,6 Q95,61 61,116", "g"]]}],

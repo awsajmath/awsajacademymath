@@ -66,7 +66,7 @@ def _halo(x, y, t, fs, fill=ORANGE, anchor="middle"):
 
 
 def hop(x1, x2, yb, ry, color=ORANGE, sw=3):
-    """One hop: half an ellipse above the line yb from x1 to x2, height ry. The arrowhead's tip is exactly the arc's
+    """One jump: half an ellipse above the line yb from x1 to x2, height ry. The arrowhead's tip is exactly the arc's
     end point; the head lies along the chord from the point on the arc one head length back, and the stroke stops
     inside the head, so the head sits on the end of the curve. Returns (svg, tip, start)."""
     import math
