@@ -1098,9 +1098,9 @@ function MaXpBtn({ path }) {
   return React.createElement("a", { className: "ll-b", href: String(path).replace(/\/?$/, "/") + "#extra", target: "_blank", rel: "noreferrer", "data-xp-lesson": path, title: "Extra Practice: opens the lesson at its Extra Practice slides (for early finishers or another day)" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Extra Practice");
 }
 // Mastery Practice (Tim, 23 Dec): opens the lesson at its Mastery Practice part (lessons/<slug>/#mastery, lessons/player/nav.js).
-// home/mastery_index.json lists the lessons that have it (lessons/_kit/build_mastery_index.py, publish.py --write); "coming" for the rest
+// lessons/mastery/list.json lists the lessons that have it (lessons/_kit/mastery/build.py); "coming" for the rest
 let MA_MS = null;
-function maMs() { if (!MA_MS) MA_MS = fetch("home/mastery_index.json").then(r => (r.ok ? r.json() : {})).then(d => new Set(d.mastery || [])).catch(() => new Set()); return MA_MS; }
+function maMs() { if (!MA_MS) MA_MS = fetch("lessons/mastery/list.json").then(r => (r.ok ? r.json() : [])).then(d => new Set(d)).catch(() => new Set()); return MA_MS; }
 function MaMsBtn({ path }) {
   const h = React.createElement, sl = String(path).replace(/\/$/, "").split("/").pop(), [on, setOn] = React.useState(false);
   React.useEffect(() => { let ok = true; maMs().then(x => { if (ok) setOn(x.has(sl)); }); return () => { ok = false; }; }, [sl]);

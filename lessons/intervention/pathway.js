@@ -199,7 +199,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const hwOf = root => getJson(root + 'home/hw_index.json').then(d => (d && d.hw) || {});
   const supOf = root => getJson(root + 'home/support_chains.json').then(d => d || {});
   // lessons with no Number Fluency level: no Fluency chip on their row (lessons/_kit/build_number_fluency.py writes the list)
-  const msOf = root => getJson(root + 'home/mastery_index.json').then(d => { const o = {}; ((d && d.mastery) || []).forEach(k => { o[k] = 1; }); return o; });   // lessons with Mastery Practice
+  const msOf = root => getJson(root + 'lessons/mastery/list.json').then(d => { const o = {}; (d || []).forEach(k => { o[k] = 1; }); return o; });   // lessons with Mastery Practice
   const nfOf = root => getJson(root + 'home/nf_index.json').then(d => { const o = {}; ((d && d.none) || []).forEach(k => { o[k] = 1; }); return o; });
   const NF_ZAP = 'M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z';
   // Extra Practice (S03 A, Tim 23 Dec): home/xp_index.json is made from the lesson folders (lessons/_kit/build_xp_index.py);
@@ -380,7 +380,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         XP = (xp ? XPA : ((ctx.xp || {}).$ready && setTimeout(() => xpLate(p, XPA), 0),
           `<span class="ll-b ll-off" data-xp-lesson="${esc(l.path)}" data-xp-dir="${esc(p)}" aria-disabled="true" title="Extra Practice: coming">${ic('sheet', 18)}Extra Practice${SOON}</span>`)),
         // Mastery Practice where Answer key was (Tim, 23 Dec): the lesson at its Mastery Practice part; the answer keys are on the
-        // Key button in the lesson's PDF view (lessons/player/simplebar.js). home/mastery_index.json lists the lessons that have it
+        // Key button in the lesson's PDF view (lessons/player/simplebar.js). lessons/mastery/list.json lists the lessons that have it
         MS = ((ctx.ms || {})[k] ? lb(p + '#mastery' + pw, 'sheet', 'Mastery Practice', 'Mastery Practice: charts, practice front and back, and an exit ticket', '', ` data-mastery-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-mastery-lesson="${esc(l.path)}" aria-disabled="true" title="Mastery Practice: coming">${ic('sheet', 18)}Mastery<small class="ll-soon keep"> · coming</small></span>`),
         MR = `<button type="button" class="ll-mr" data-mr-btn="${esc(k)}" data-mr-grade="${esc(grade)}" aria-expanded="false" title="More resources: White Rose files, Twinkl, IXL and MW4K sheets">${CLIP_SVG}More resources</button>`;
