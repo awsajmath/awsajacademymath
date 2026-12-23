@@ -213,7 +213,7 @@ function paginate(){
 """
 
 
-HEADRE = re.compile(r'(<span class="num">.*?</span>(?:<span class="stars">.*?</span>)?<span class="prompt">.*?</span>)', re.S)
+HEADRE = re.compile(r'(<span class="num">.*?</span>(?:<span class="stars">.*?</span>)?)(<span class="prompt">)', re.S)
 
 
 # a number with 2+ digits, or money and decimals such as $2.50 or 0.75
@@ -900,8 +900,19 @@ def lettered_choices(html):
 
 
 def _head(html):
-    """Keep the number badge, stars and question on one line (cells are flex columns)."""
-    return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
+    """Keep the number badge, stars and question on one line (cells are flex columns). The question ends at its own
+    </span>: a fraction or mixed number in it has spans inside, and the words after it belong to the same line."""
+    m = HEADRE.search(html)
+    if not m: return html
+    depth = 0
+    for t in re.finditer(r'<(/?)span\b[^>]*>', html[m.start(2):]):
+        depth += -1 if t.group(1) else 1
+        if not depth:
+            end, close = m.start(2) + t.end(), m.start(2) + t.start()
+            p = re.search(r'<(?:p|div|svg)\b', html[m.start(2):close])      # an answer line written in the question goes under it
+            cut = m.start(2) + p.start() if p else close
+            return f'{html[:m.start()]}<div class="qh">{html[m.start():cut]}</span></div>{html[cut:close]}{html[end:]}'
+    return html
 
 
 BOXRE_ALL = re.compile(r'<span class="box[^"]*"[^>]*></span>')
@@ -1683,7 +1694,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                         for bx in re.findall(r'<span class="box[^"]*"[^>]*>', x))
                     cands = [m.start() for m in re.finditer(r' [=+\u2212×÷] ', u) if '<' not in u[m.start():m.start() + 3]]
                     cands = [c for c in cands if u[:c].count('<span') == u[:c].count('</span>')] or [u.rindex(' = ') if ' = ' in u else u.rindex('= ')]
-                    k = min(cands, key=lambda c: max(_w(u[:c]), _w(u[c:])))
+                    # an equals sign first, when both lines then fit: "52 ÷ 10³ = 52 ÷ [ ]" | "= [ ]", never "= 52" | "÷ [ ] = [ ]"
+                    eqs = [c for c in cands if u[c:c + 3] == ' = ' and 1.12 * max(_w(u[:c]), _w(u[c:])) * FD <= avail * .9]
+                    k = min(eqs or cands, key=lambda c: max(_w(u[:c]), _w(u[c:])))
                     left, right = u[:k].strip(), u[k:].strip()
                     if 1.12 * _w(left) * FD > avail * .9:   # even the sum (with its boxes) is too wide: break it at its signs
                         lw = re.sub(r'([+\u2212×÷])\s+', '\\1&nbsp;', left)
