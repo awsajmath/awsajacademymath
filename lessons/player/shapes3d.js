@@ -256,10 +256,12 @@
 
   /* a solid's parts in the groups we count them in (Tim, 23 Dec: the same groups as See it and the sum we say: 4 + 4 + 4):
      [{t: what to count, L: the parts, the hidden ones last}], or null (round and 2D shapes: one by one) */
-  function groupsOf(s, what, list) {
+  function groupsOf(s, what, list, faces) {
     if (s.dim !== 3 || !(s.kind === 'prism' || s.kind === 'pyramid') || !['edges', 'faces', 'vertices'].includes(what)) return null;
     const n = s.n, idx = x => what === 'edges' ? [x.a, x.b] : what === 'faces' ? x.v : [x.i];
-    const at = x => { const v = idx(x); return v.every(i => i < n) ? 0 : v.every(i => i >= n) ? 1 : 2; }, G = [0, 1, 2].map(k => list.filter(x => at(x) === k)), W = { edges: 'edges', faces: 'faces', vertices: 'vertices' }[what];
+    // a box lies on one of its sides, so its two ends are not its top and bottom: go by the faces with these names
+    const named = l => (faces || []).find(f => f.label === l && f.v), T = named('top'), Bm = named('bottom'), byName = s.kind === 'prism' && !s.lying && T && Bm;
+    const at = x => { const v = idx(x); return byName ? (v.every(i => Bm.v.includes(i)) ? 0 : v.every(i => T.v.includes(i)) ? 1 : 2) : v.every(i => i < n) ? 0 : v.every(i => i >= n) ? 1 : 2; }, G = [0, 1, 2].map(k => list.filter(x => at(x) === k)), W = { edges: 'edges', faces: 'faces', vertices: 'vertices' }[what];
     let out;
     if (s.kind === 'pyramid') out = what === 'faces' ? [['Count the face on the bottom', G[0]], ['Count the faces that go up to the top', G[2]]] : what === 'edges' ? [['Count the edges around the bottom', G[0]], ['Count the edges that go up to the top', G[2]]] : [['Count the vertices around the bottom', G[0]], ['Count the vertex at the top', G[1]]];
     else if (s.lying) { const front = list.some(x => x.v) ? 0 : (G[0].filter(x => x.hidden).length <= G[1].filter(x => x.hidden).length ? 0 : 1), a = G[front], b = G[1 - front];
@@ -301,7 +303,7 @@
       if (s.kind === 'round' && W === 'faces' && K !== list.length) { const flat = list.filter(x => !x.curved); if (flat.length === K) list = flat; }
       if (list.length !== K) return null;
       const wt = s.dim === 2 && Wd === 'vertices' ? 'A vertex is a corner, where 2 sides meet.' : WHAT[Wd];
-      const grp = groupsOf(s, W, list); if (grp) list = grp.flatMap(g => g.L);
+      const grp = groupsOf(s, W, list, pr.faces); if (grp) list = grp.flatMap(g => g.L);
       const one = SING[Wd], a = /^[aeiou]/.test(nm) ? 'an' : 'a', anyHidden = list.some(x => x.hidden), sg = j;
       segs.push({ nm, W, K, list, pr, why: whyFor(s, Wd, K, pr[W] || list, nm) });
       const intro = pairs.length > 1 && j > 0 && pairs[j - 1][0] === key ? `Now the ${Wd}. ${wt}` : `${wt} We count each ${one} of the ${nm} once.`;
