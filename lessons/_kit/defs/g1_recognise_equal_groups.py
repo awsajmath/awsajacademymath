@@ -234,7 +234,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says spread-out groups are unequal:</b> count them: 2 each, equal.</li><li><b>Swaps groups and in each (Jassim):</b> “How many plates? Now how many on ONE plate?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: recognize, complete and describe equal groups. Leave the ★★★ “same total” and “explain why” problems until counting each group is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 3 equal groups of 2: 3, 2, 6. Shows: makes and describes equal groups.</li><li>Joined and spread groups of 3: equal. Shows: beats the look distractor.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 3 equal groups of 2: 3, 2, 6. Shows: makes and describes equal groups.</li></ul>
 <h4>Show call</h4><p>Jassim: “I see 5 equal groups of 2” beside 2 plates of 5. “Is Jassim correct? How do you know?” (No: 2 equal groups of 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ equal groups. There are ___ in each group. There are ___ altogether.”</p><h4>Support</h4><p>Counters, cubes, paper plates or hoops.</p>""",

@@ -154,7 +154,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use smaller numbers (5 − 2) with cubes first, then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: story, cross out, count left, write whole − taken away = left. Leave the two-step story and Tariq's mistake (★★★, Extra Practice) until one take away is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 counters, cross out 2: 8 − 2 = 6. Shows: crosses out, counts what is left, writes the whole first.</li><li>Rashid: 3 − 7 = 4 is false, 7 − 3 = 4. Shows: knows the whole goes first. (The WRM True or false answer slide prints 7 − 4 = 3; 7 − 3 = 4 matches “eats 3”.)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 counters, cross out 2: 8 − 2 = 6. Shows: crosses out, counts what is left, writes the whole first.</li></ul>
 <h4>Show call</h4><p>Show 7 counters and cross out 5: “Tell me the First, Then, Now story. What is the subtraction?” (7 − 5 = 2)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More We Do and You Do are on the Extra Practice sheet.</p>
 <h4>Sentence stems</h4><p>“First there were ___. Then ___ were taken away. Now there are ___.” “___ − ___ = ___.”</p><h4>Support</h4><p>Ten frames, counters and cubes on the tables. Students cross out on the printed pictures.</p>""",

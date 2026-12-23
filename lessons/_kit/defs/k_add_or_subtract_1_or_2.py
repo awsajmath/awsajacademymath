@@ -158,7 +158,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Adds for “fewer”:</b> “Fewer: is the answer bigger or smaller?”</li><li><b>Counts the start (Khadija):</b> “Jump first, then say the number.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a number line and a ten frame on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: more is add and jump forward; fewer is subtract and jump back. Leave the ★★★ problems until the jumps are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + 1 = 3, 4 − 2 = 2, 3 − 3 = 0, 3 + 2 = 5: quick facts with no pictures (the assessment format).</li><li>Bilal has 2 fewer than 9: 9 − 2 = 7. Shows: fewer means subtract.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + 1 = 3, 4 − 2 = 2, 3 − 3 = 0, 3 + 2 = 5: quick facts with no pictures (the assessment format).</li></ul>
 <h4>Show call</h4><p>Show a 0 to 10 line. “Prove 8 − 1 lands on the same number as 5 + 2.” Both land on 7.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“2 more than ___ is ___.” “2 fewer than ___ is ___.” “I start on ___. I jump ___. I land on ___.”</p><h4>Support</h4><p>A floor number line, a number track, a ten frame and counters.</p>""",

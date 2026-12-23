@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Calls a rectangle a square:</b> “Are all 4 sides the same?”</li><li><b>Counts a stick twice:</b> “Start at the red stick. Go around once.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep sticks and play dough on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the sticks, finish a shape, draw over dashed lines. Leave Joud and the “not a square” drawing until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 sticks, square. Shows: links sticks to sides and names the shape.</li><li>Draws a rectangle. Shows: draws 4 straight sides that meet.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 sticks, square. Shows: links sticks to sides and names the shape.</li></ul>
 <h4>Show call</h4><p>Show a drawn triangle with a gap at one corner. “Is it a triangle? How do you know?” (Not yet: the sides must meet.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I used ___ sticks and ___ balls. I made a ___.”</p><h4>Support</h4><p>Real sticks or straws and play dough; dot paper; a shape card to copy.</p>""",

@@ -129,31 +129,31 @@
   }
  },
  "wedo-2": {
-  "goal": "We decide: does x + 3 mean 3 lots of x?",
+  "goal": "We decide: does x + 3 mean 3 groups of x?",
   "steps": [
    "x + 3 is one x and 3 more.",
-   "3 lots of x is 3 groups of x: x + x + x.",
+   "3 groups of x is x + x + x.",
    "Test x = 5: 5 + 3 = 8, but 5 + 5 + 5 = 15. They are not the same.",
-   "So circle False. 3 lots of x is 3x."
+   "So circle False. 3 groups of x is 3x."
   ],
   "why": "+ 3 puts 3 more on. × 3 makes 3 equal groups.",
   "say": [
    "x + 3 means 3 more.",
    "3x means 3 groups of x."
   ],
-  "answer": "False. x + 3 is x add 3. 3 lots of x is 3x.",
+  "answer": "False. x + 3 is x add 3. 3 groups of x is 3x.",
   "pic": {
-   "fp": "1vdlehw",
+   "fp": "u7oeij",
    "make": [
     ["Build x + 3. Put 1 cup for x and 3 counters.", [{"k": "cards", "items": ["x"]}, {"k": "arr", "r": 1, "c": 3}]],
-    ["Build 3 lots of x. Put 3 cups.", {"k": "cards", "items": ["x", "x", "x"]}],
-    ["Put 2 counters in each cup. x + 3 is the first line. 3 lots of x is the second. Count.", [{"k": "arr", "r": 1, "c": 5, "cuts": [2], "top": "x + 3"}, {"k": "arr", "r": 1, "c": 6, "cuts": [2, 4], "top": "3 lots of x"}]]
+    ["Build 3 groups of x. Put 3 cups.", {"k": "cards", "items": ["x", "x", "x"]}],
+    ["Put 2 counters in each cup. x + 3 is the first line. 3 groups of x is the second. Count.", [{"k": "arr", "r": 1, "c": 5, "cuts": [2], "top": "x + 3"}, {"k": "arr", "r": 1, "c": 6, "cuts": [2, 4], "top": "3 groups of x"}]]
    ],
    "see": [
-    ["Draw x + 3. It is one part of x and a part of 3.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[15, "", "w", "d"]], "lab": "3 lots of x"}]}],
-    ["Draw 3 lots of x under it. That is 3 groups of x. Compare the bars.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"]], "lab": "3 lots of x"}]}],
-    ["Test a number. Put 5 in for x. Add up each bar.", {"k": "bar", "rows": [{"parts": [[5, "5", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"]], "lab": "3 lots of x"}]}],
-    ["So circle True or False. Then write 3 lots of x the short way.", [{"k": "cards", "items": ["True", "False"]}, {"k": "eq", "rows": ["x + x + x = ?"]}]]
+    ["Draw x + 3. It is one part of x and a part of 3.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[15, "", "w", "d"]], "lab": "3 groups of x"}]}],
+    ["Draw 3 groups of x under it. Compare the bars.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"]], "lab": "3 groups of x"}]}],
+    ["Test a number. Put 5 in for x. Add up each bar.", {"k": "bar", "rows": [{"parts": [[5, "5", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"]], "lab": "3 groups of x"}]}],
+    ["So circle True or False. Then write 3 groups of x the short way.", [{"k": "cards", "items": ["True", "False"]}, {"k": "eq", "rows": ["x + x + x = ?"]}]]
    ]
   }
  },

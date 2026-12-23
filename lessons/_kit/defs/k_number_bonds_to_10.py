@@ -272,7 +272,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use 5 and 5 first, then come back to the other bonds.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and two-color counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill the frame, name the 2 parts, say the stem. Leave the story problem and the ★★★ questions (Extra Practice) until one bond is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The whole is 10, one part is 3: 3 + 7 = 10. Shows: finds the missing part to 10.</li><li>8 and 2 are a bond to 10: True, the frame is full. Shows: recognizes a bond.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The whole is 10, one part is 3: 3 + 7 = 10. Shows: finds the missing part to 10.</li></ul>
 <h4>Show call</h4><p>Show a ten frame with 2 red and 8 yellow: “What bond to 10 can you see? What else do we know?” (2 + 8 = 10 and 8 + 2 = 10)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More We Do and You Do are on the Extra Practice sheet.</p>
 <h4>Sentence stem</h4><p>“___ and ___ are a number bond to 10.” “___ + ___ = 10.”</p><h4>Support</h4><p>Ten frames, two-color counters and cubes on the tables. Students can put counters on the printed ten frames.</p>""",

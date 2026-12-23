@@ -91,7 +91,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use a number track and a finger. Move the finger one box for each number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number tracks and counters on every table. For the frogs: cross off each frog as you count it.</p>
 <h4>Skip if overloaded</h4><p>Protect: count objects to 20 and count on. Leave counting back from 16 (★★★) until counting on is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Track 16 to 20: says the numbers in order.</li><li>15 on ten frames: counts on from 10.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Track 16 to 20: says the numbers in order.</li></ul>
 <h4>Show call</h4><p>Show a student's 61. “Say the number. Which digit do we write first?” (The 1: the ten.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___.” “The number after ___ is ___.” “The number before ___ is ___.”</p><h4>Support</h4><p>Two ten frames, counters, a 0 to 20 number track, number cards.</p>""",

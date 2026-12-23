@@ -149,7 +149,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use 2 groups of 2 first, then return to the question.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: recognize, make and describe equal groups. Leave the ★★★ zero and Faisal problems until the stem is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Make 4 equal groups of 3: 12 altogether. Shows: makes equal groups and finds the total.</li><li>Equal or not equal, and why. Shows: recognizes and justifies.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Make 4 equal groups of 3: 12 altogether. Shows: makes equal groups and finds the total.</li></ul>
 <h4>Show call</h4><p>Show one equal and one unequal set. “Which is equal? How do you know?”</p>""",
     "Sheet": sheet_guide("“There are ___ equal groups of ___.” “There are ___ altogether.” “They are equal because each group has the same number.”",
                          "Counters, cubes, paper plates and plain dirham coins on the tables."),

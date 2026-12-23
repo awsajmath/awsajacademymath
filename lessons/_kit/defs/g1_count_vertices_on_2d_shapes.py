@@ -164,7 +164,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Star counted as 5 (Dawood):</b> “Mark every point where two sides meet.” Circle all 10.</li><li><b>Sides and vertices with different counts:</b> count both on the same shape: they match.</li><li><b>“2 vertices” is possible:</b> try to draw it, the sides will not close. The fewest is 3.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape cards and pencils for marking on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: define vertex, mark, count on standard shapes. Leave the ★★★ pattern and “what could it be” until counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A wonky pentagon has 5 vertices, a wonky hexagon has 6. Shows: counts vertices on named shapes, whatever they look like.</li><li>Arrow shape: 7 vertices. Shows: marking method, no missed vertices.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A wonky pentagon has 5 vertices, a wonky hexagon has 6. Shows: counts vertices on named shapes, whatever they look like.</li></ul>
 <h4>Show call</h4><p>Show a cross shape (like a plus sign). “How many vertices? How do you know you counted them all?” (12.) Expect: “I marked every one.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“A ___ has ___ vertices.” “I marked each vertex, so I counted them all.”</p><h4>Support</h4><p>Shape cards, dot stickers to put on vertices, a pencil to circle each vertex.</p>""",

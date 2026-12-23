@@ -3,7 +3,7 @@ Sources: WRM Year 4 Summer Block 2 (Money) Step 1 teaching slides, worksheet, an
 its Guide D teaching guide (Curriculum Hub). Money is Qatari, not UK or US (Tim, 24 Nov): plain QR notes and plain
 coins labeled with the riyal decimal (0.50, 0.25, 0.10, 0.05, 0.01). QR 1 = 100 dirhams, so 1 dirham is one hundredth
 of a riyal (4.NF.C.6: 45 dh = 45 hundredths of QR 1 = QR 0.45) and dirhams always fill the 2 places after the decimal
-point. This W37 lesson revisits the step (the site also lists it in W22 as "Pounds, tens, ones and pence") with new
+point. This W37 lesson revisits the step (the site also lists it in W22 as "Riyals, tens, ones and dirhams") with new
 numbers, the hundredths-as-a-fraction link, a 0 to QR 1 number line and short money word problems (4.MD.A.2).
 Pictures: money in rows, a money place value chart (QR 10 · QR 1 · 0.10 · 0.01), a hundred square (QR 1), a number
 line. Test formats practised: 4-option multiple choice, circle all that apply, True / False with "Explain why",

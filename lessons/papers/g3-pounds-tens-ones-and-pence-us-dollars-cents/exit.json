@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Pounds, tens, ones and pence (US: dollars & cents)",
+  "subtitle": "Riyals, tens, ones and dirhams",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"There are 3 notes of QR 1 and 2 coins of 10 dh. Write the amount.\"",
    "ccss": "2.MD.C.8",
    "source_lesson": {
-    "title": "Pounds, tens, ones and pence (US: dollars & cents)",
+    "title": "Riyals, tens, ones and dirhams",
     "url": "lessons/g3-pounds-tens-ones-and-pence-us-dollars-cents/",
     "problem": "Exit 1"
    },
@@ -49,7 +49,7 @@
    "read_aloud": "Say: \"There are 4 notes of QR 1 and one 5 dh coin. Write the amount.\"",
    "ccss": "2.MD.C.8",
    "source_lesson": {
-    "title": "Pounds, tens, ones and pence (US: dollars & cents)",
+    "title": "Riyals, tens, ones and dirhams",
     "url": "lessons/g3-pounds-tens-ones-and-pence-us-dollars-cents/",
     "problem": "Exit 2"
    },

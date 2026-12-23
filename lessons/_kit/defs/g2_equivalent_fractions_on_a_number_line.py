@@ -163,7 +163,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Lay two equal paper strips on the lines and fold them.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal-length lines, read straight down, state the pair. Leave the ★★★ problems until 1/2 = 2/4 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/2 = 2/4 = 3/6 = 4/8. Shows: reads a family from lined-up lines.</li><li>Same length so 0 and 1 line up. Shows: understands the model.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/2 = 2/4 = 3/6 = 4/8. Shows: reads a family from lined-up lines.</li></ul>
 <h4>Show call</h4><p>Show two lines of different lengths (thirds over fifths). “2/3 is in line with 3/5. Are they equivalent?” (No: the lines are not the same length.)</p>""",
     "Sheet": sheet_guide("“The number lines start at 0 and end at 1.” “I know ___ is equivalent to ___ because they are in line.”",
                          "A ruler to read straight down, paper strips of one length, fraction strips."),

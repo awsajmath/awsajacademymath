@@ -151,7 +151,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Fold a paper strip into 2, then 3, then 4 equal parts.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and paper shapes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal parts, count them, denominator, write 1 over the denominator. Leave Wafa's triangle and the draw-your-own (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a circle split into 4 equal parts. Shows: makes fourths (assessment item).</li><li>Hexagon in 6 equal parts: denominator 6, 1 sixth. Shows: reads the denominator.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a circle split into 4 equal parts. Shows: makes fourths (assessment item).</li></ul>
 <h4>Show call</h4><p>A shape with 4 parts that are not equal. “Is it split into fourths?” (No: the parts are not equal.)</p>""",
     "Sheet": sheet_guide("“The whole is split into ___ equal parts.” “The denominator is ___.” “The parts must be equal.”",
                          "Fraction strips, paper circles and squares to fold, colored pencils."),

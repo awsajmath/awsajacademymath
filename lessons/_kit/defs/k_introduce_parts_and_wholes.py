@@ -170,7 +170,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Stand 2 students in one hoop and 3 in another, then join them. Say the stem together.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, cubes and 2 hoops (or 2 paper plates) on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: name the whole, split into 2 parts, say the stem. Leave the ★★★ problems (Jaber, zero) until the first split is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Birds: 2 in the sky, 4 in the tree, the whole is 6. Shows: reads parts and whole, says the stem.</li><li>7 apples, 0 pears: yes, 0 can be a part. Shows: reasons about zero as a part.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Birds: 2 in the sky, 4 in the tree, the whole is 6. Shows: reads parts and whole, says the stem.</li></ul>
 <h4>Show call</h4><p>Split 9 counters into 2 groups (4 and 5): “Which are the parts? What is the whole? Now swap them. Same whole?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.”</p><h4>Support</h4><p>Counters, cubes and 2 paper hoops on the tables. Students can put real counters on the hoops before they write.</p>""",

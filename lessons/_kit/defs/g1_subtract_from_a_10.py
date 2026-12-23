@@ -123,7 +123,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give the bond as a forced choice: “Is 6's partner 3 or 4?” Then finish 50 − 6.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and a 0 to 100 number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: bond for the ones, one ten fewer, for 10 − and 20 −. Leave the ★★★ mistake and the pens story until the bond strategy is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 − 6: if 10 − 6 = 4, then 50 − 6 = 44. Shows: bond for the ones, tens down by 1.</li><li>Badr: 30 − 9 = 39 is wrong; it is 21. Shows: reasons about the tens.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 − 6: if 10 − 6 = 4, then 50 − 6 = 44. Shows: bond for the ones, tens down by 1.</li></ul>
 <h4>Show call</h4><p>Show Badr's 90 − 3 = 93: “What mistake has Badr made? Fix it.” (87: one ten fewer)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If 10 − ___ = ___, then ___ − ___ = ___.”</p><h4>Support</h4><p>Ten frames, counters and a number line on the tables.</p>""",
