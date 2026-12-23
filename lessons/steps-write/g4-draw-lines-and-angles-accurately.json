@@ -255,7 +255,9 @@
    "I mark 50 on the protractor.",
    "The new line is 4 cm."
   ],
-  "answer": "A 6 cm line, a 50° angle at its right end, and a 4 cm arm."
+  "answer": "A 6 cm line, a 50° angle at its right end, and a 4 cm arm.",
+  "keep": [0, 3, 5, 7, {"k": "angle", "angles": [{"parts": [[50, "50°"]], "t": "50°: acute"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, [{"k": "angle", "parts": [[50, "50°"]], "from": 130}, {"k": "eq", "rows": ["line: 6 cm", "new line: 4 cm"]}]],
+  "seePics": [-1, -1, -1, -1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[50, "50°"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, -1]
  },
  "exit-0": {
   "goal": "We find: how to draw a 75° angle at the red dot.",
@@ -294,7 +296,9 @@
    "The angle does not change.",
    "Each angle is 55°."
   ],
-  "answer": "3 acute angles of 55°, each in a different position (turn the protractor with each line)."
+  "answer": "3 acute angles of 55°, each in a different position (turn the protractor with each line).",
+  "keep": [1, 3, 5, 7, {"k": "angle", "angles": [{"parts": [[55, "55°"]], "t": "55°: acute"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "angles": [{"parts": [[55, "55°"]], "t": "", "from": 0}, {"parts": [[55, "55°"]], "t": "", "from": 62}, {"parts": [[55, "55°"]], "t": "", "from": 125}]}],
+  "seePics": [-1, -1, -1, -1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[55, "55°"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "angles": [{"parts": [[55, "?"]], "t": "", "from": 0}, {"parts": [[55, "?"]], "t": "", "from": 62}, {"parts": [[55, "?"]], "t": "", "from": 125}]}]
  },
  "pre-2": {
   "goal": "We find: how long the blue line is.",

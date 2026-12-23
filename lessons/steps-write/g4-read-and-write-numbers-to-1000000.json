@@ -157,7 +157,9 @@
    "82,163."
   ],
   "answer": "82,163",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["82163"]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["82163"]}, {"k": "eq", "rows": ["_ _ , _ _ _"]}], [{"k": "pv", "cols": "TTh Th H T O", "rows": ["82163"]}, {"k": "eq", "rows": ["82,163"]}]],
+  "seePics": [-1, {"k": "pv", "cols": "TTh Th H T O", "rows": ["8216?"]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["8216?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "wedo-3": {
   "goal": "We find: seventeen thousand in standard form.",
@@ -266,7 +268,9 @@
    "253,471."
   ],
   "answer": "253,471",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["253471"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["253471"]}, {"k": "eq", "rows": ["_ _ _ , _ _ _"]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["253471"]}, {"k": "eq", "rows": ["253,471"]}]],
+  "seePics": [-1, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["25347?"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["25347?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: 362,519 in parts by place.",
@@ -439,7 +443,8 @@
    "Then count up to 20.",
    "QR 13."
   ],
-  "answer": "QR 13"
+  "answer": "QR 13",
+  "keep": [{"k": "open", "stops": ["QR 7", "QR 20"], "jumps": []}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"], [0, 2, "QR 13", "b"]]}]
  },
  "pre-0": {
   "goal": "We find: 384 in words.",

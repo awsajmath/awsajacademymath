@@ -4,7 +4,7 @@
   "steps": [
    "Jump to 8:00: 15 minutes.",
    "Jump to 8:30: 30 minutes.",
-   "Add the jumps: 15 + 30 = 45 minutes.",
+   "Add the jumps: 15 + 30.",
    "So from 7:45 to 8:30 is 45 minutes."
   ],
   "why": "The jumps 15 minutes + 30 minutes make 45 minutes.",
@@ -13,7 +13,8 @@
    "Jump to the o’clock first.",
    "It is 45 minutes."
   ],
-  "answer": "From 7:45 to 8:30 is 45 minutes."
+  "answer": "From 7:45 to 8:30 is 45 minutes.",
+  "keep": [{"k": "open", "stops": ["7:45", "8:00", "8:30"], "jumps": [[0, 1, "15 min"]], "at": [0, 33, 100]}, {"k": "open", "stops": ["7:45", "8:00", "8:30"], "jumps": [[0, 1, "15 min"], [1, 2, "30 min"]], "at": [0, 33, 100]}, {"k": "open", "stops": ["7:45", "8:00", "8:30"], "jumps": [[0, 1, "15 min"], [1, 2, "30 min"], [0, 2, "?", "b"]], "at": [0, 33, 100]}, {"k": "open", "stops": ["7:45", "8:00", "8:30"], "jumps": [[0, 1, "15 min"], [1, 2, "30 min"], [0, 2, "45 min", "b"]], "at": [0, 33, 100]}]
  },
  "ido-0": {
   "goal": "We find: 0.3 × 10 and 0.5 × 100.",
@@ -110,7 +111,10 @@
    "1,000: 3 places.",
    "44, 440, 4,400."
   ],
-  "answer": "4.4 × 10 = 44. 4.4 × 100 = 440. 4.4 × 1,000 = 4,400."
+  "answer": "4.4 × 10 = 44. 4.4 × 100 = 440. 4.4 × 1,000 = 4,400.",
+  "keep": [{"k": "pv", "cols": "Th H T O . t", "rows": ["4.4"]}, {"k": "pv", "cols": "Th H T O . t", "rows": ["4.4", ["× 10", "44"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O . t", "rows": ["4.4", ["× 100", "440"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O . t", "rows": ["4.4", ["× 1,000", "4,400"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O . t", "rows": ["4.4", ["× 10", "44"], ["× 100", "440"], ["× 1,000", "4,400"]]}],
+  "seePics": [-1, -1, -1, {"k": "pv", "cols": "Th H T O . t", "rows": ["4.4", ["× 10", "4?"]]}, {"k": "pv", "cols": "Th H T O . t", "rows": ["4.4", ["× 100", "??_"], ["× 1,000", "??__"]]}, {"k": "pv", "cols": "Th H T O . t", "rows": ["4.4", ["× 100", "44?"], ["× 1,000", "44??"]]}],
+  "makePics": [-1, -1, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"O": 4, "t": 4}, {"T": 1, "O": 1}], "gone": {"O": 1, "t": 1}}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"O": 4, "t": 4}, {"T": 4, "O": 4}], "gone": {"O": 4, "t": 4}}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"T": 4, "O": 4}], "rows": ["??"]}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"H": 4, "T": 4}, {"Th": 4, "H": 4}]}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"H": 4, "T": 4}], "rows": ["44?"]}]
  },
  "youdo-0": {
   "goal": "We find: 5.7 × 10.",

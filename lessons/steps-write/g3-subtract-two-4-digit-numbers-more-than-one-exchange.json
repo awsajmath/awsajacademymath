@@ -63,7 +63,7 @@
    "Draw a bar model. The whole is 900 ml.",
    "Put 2 equal parts of 258 ml in it.",
    "2 × 258 = 516 ml. That is 258 + 258.",
-   "Take that away: 900 − 516 = 384 ml.",
+   "Take that away: 900 − 516.",
    "So 384 ml is left in the jug."
   ],
   "why": "First we find the juice Mo pours, then we take it away from the whole.",
@@ -73,7 +73,9 @@
    "900 − 516 = 384.",
    "384 ml is left."
   ],
-  "answer": "384 ml (258 + 258 = 516; 900 − 516 = 384)."
+  "answer": "384 ml (258 + 258 = 516; 900 − 516 = 384).",
+  "keep": [{"k": "bar", "rows": [{"parts": [[900, "", "y", "d"]], "top": "900 ml"}]}, 0, {"k": "bar", "rows": [{"parts": [[258, "258 ml", "b"], [258, "258 ml", "b"]], "top": "516 ml"}]}, {"k": "bar", "rows": [{"parts": [[516, "516 ml", "b", "x"], [384, "?", "y", "d"]], "top": "900 ml"}]}, {"k": "bar", "rows": [{"parts": [[516, "516 ml", "b", "x"], [384, "384 ml", "y"]], "top": "900 ml"}]}],
+  "seePics": [-1, {"k": "eq", "rows": ["2 × 258 ml = ? ml", "900 ml − ? ml = ? ml"]}, {"k": "eq", "rows": ["900 ml − 516 ml = ? ml"]}]
  },
  "exit-0": {
   "goal": "We find: 634 − 275 = .",

@@ -28924,7 +28924,7 @@
   const ghFp = t => { let h = 5381; for (const c of String(t).toLowerCase().replace(/[^a-z0-9]/g, '')) h = (h * 33 + c.charCodeAt(0)) % 4294967291; return h.toString(36); };
   // the lesson's entries: the same file the Write it steps come from (probsteps.js), read once
   let ghData = window.AWSAJ_STEPS_WRITE || null;
-  (function () { if (ghData || !/^(K|G[1-5])$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
+  (function () { if (ghData || !/^(PK\d?|K|G[1-5])$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
     ghReady = fetch(sc.src.slice(0, sc.src.lastIndexOf('/') + 1) + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { ghData = d; }); })();
   var ghReady;
   window.AwsajGaps = { pic: ghPic, near: ghNear, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; }, data: el => ghData && el && ghData[el.awsajQ] || null, first: el => { const p = ghData && el && ghData[el.awsajQ] && ghData[el.awsajQ].pic; return !!(p && p.first); } };
@@ -29048,7 +29048,7 @@
       if ((m = /^Put weights for (\d+ g) on a scale/.exec(w))) return svg(240, 180, wt(70, m[1]) + `<path d="M30 134H210V146H30ZM60 146H180L196 172H44Z" fill="#CFE0F5" stroke="${INK}" stroke-width="2.4"/>`);
       if ((m = [...w.matchAll(/(\d+) (kg|L|m)(?: (\d+) (?:g|mL|cm))?(?= |\b)/g)]).length && /^Make .* with (?:1 kg bags|1 L bottles|meter sticks)/.test(w)) { const u = m[0][2], q = m.filter(z => z[2] === u && z.index < w.indexOf(' with ')).map(z => [+z[1], z[3]]); const x = / and (\d+) cm with/.exec(w); if (x) q.push([Math.floor(x[1] / 100), x[1] % 100]); return big(q, u); }
       // the same things with a tag
-      if (p && (m = /^(?:Take away|Take off weights for|Pour out) (.+?)(?:\. Then (?:take away|pour out) (.+?))?(?:[.:]|$)/.exec(w))) return tagPic(p, `${/^Pour/.test(w) ? 'pour out' : 'take away'} ${m[1]}${m[2] ? `, then ${m[2]}` : ''}`);
+      if (p && (m = /^(?:Take away|Take off weights for|Pour out) (.+?)(?:\. Then (?:take away|pour out) (.+?))?(?:[.:](?!\d)|$)/.exec(w))) return tagPic(p, `${/^Pour/.test(w) ? 'pour out' : 'take away'} ${m[1]}${m[2] ? `, then ${m[2]}` : ''}`);
       if (p && (m = /^Start at (.+?)\. Add more until you reach (.+?)\./.exec(w))) return tagPic(p, `from ${m[1]} to ${m[2]}`, BLUE);
       // paper folding, hundred squares, number strips
       if (/^Take a hundred square for each side/.test(w)) { const g = x => `<rect x="${x}" y="10" width="200" height="200" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + [1, 2, 3, 4, 5, 6, 7, 8, 9].map(k => `<path d="M${x + k * 20} 10V210M${x} ${10 + k * 20}H${x + 200}" stroke="${MUTE}" stroke-width="1.4"/>`).join(''); return svg(490, 222, g(10) + txt(245, 112, '=', { size: 40 }) + g(280)); }

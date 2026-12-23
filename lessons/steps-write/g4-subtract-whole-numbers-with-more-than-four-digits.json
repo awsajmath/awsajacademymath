@@ -4,7 +4,7 @@
   "steps": [
    "1 hour is 60 minutes.",
    "Draw 2 bars of 60.",
-   "Add: 60 + 60 = 120.",
+   "Add: 60 + 60.",
    "So 2 hours = 120 minutes."
   ],
   "why": "Each hour is 60 minutes, so 2 hours is 2 groups of 60.",
@@ -13,7 +13,8 @@
    "60 + 60 = 120.",
    "It is 120 minutes."
   ],
-  "answer": "2 hours = 120 minutes."
+  "answer": "2 hours = 120 minutes.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 hour", "b"]]}, {"parts": [[1, "60 minutes", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 minutes"}]}]
  },
  "pre-1": {
   "goal": "We find: 1 thousand = ? hundreds.",

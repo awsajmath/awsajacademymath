@@ -282,7 +282,7 @@
    "Draw a bar model. The whole is 1,000 mL.",
    "The parts are 300 mL, 200 mL and what is left.",
    "Take away 300 mL first: 1,000 − 300 = 700 mL.",
-   "Then take away 200 mL: 700 − 200 = 500 mL.",
+   "Then take away 200 mL: 700 − 200.",
    "So 500 mL is left."
   ],
   "why": "He pours water out 2 times, so we take away 2 times.",
@@ -292,7 +292,9 @@
    "700 − 200 = 500.",
    "500 mL is left."
   ],
-  "answer": "1,000 − 300 = 700; 700 − 200 = 500. 500 mL is left."
+  "answer": "1,000 − 300 = 700; 700 − 200 = 500. 500 mL is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1000, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b"], [200, "200 mL", "g"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [700, "700 mL", "y"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "500 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 mL − 300 mL − 200 mL = ? mL"]}]
  },
  "warm-3": {
   "goal": "We find: 45 + 26 = .",

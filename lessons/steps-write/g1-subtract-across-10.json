@@ -362,17 +362,18 @@
    "Circle 15 and 7.",
    "Draw a Take away bar. The whole is 15. One part is 7. The ? box is the part that went away.",
    "Take the part from the whole: 15 − 7.",
-   "So 15 − 7 = 8. 8 birds fly away."
+   "So 15 − 7 = 8. 8 birds fly away: 15 − 8 = 7."
   ],
   "why": "A part is missing. We take the part we know from the whole. Check: 7 + 8 = 15.",
   "say": [
    "A part is missing.",
-   "15 − 7 = 8.",
-   "8 birds fly away."
+   "8 birds fly away.",
+   "15 − 8 = 7."
   ],
   "answer": "8 birds fly away. 15 − 8 = 7.",
-  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[8, "8", "g"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − 7 = 8"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many birds fly away.", "k", 26]}, {"k": "story", "nums": ["15", "7"], "q": "Find how many birds fly away."}, {"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, [{"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − 7 = ?"]}]]
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[8, "8", "g"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − 8 = 7"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds fly away.", "k", 26]}, {"k": "story", "nums": ["15", "7"], "q": "Find how many birds fly away."}, {"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, [{"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[8, "?", "o", "d"], [7, "7", "r"]], "top": "15"}]}, {"k": "eq", "rows": ["15 − ? = 7"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["cu", [[8, "e"]], {"lab": "?", "per": 5}], ["cu", [[7, "b"]], {"lab": "7 at the end", "per": 5}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["cu", [[8, "r"]], {"lab": "? fly away", "per": 5}], ["cu", [[7, "b"]], {"lab": "7 at the end", "per": 5}], {"gap": 60}]]}]
  },
  "youdo-6": {
   "goal": "We decide: is Amir right? True or false.",

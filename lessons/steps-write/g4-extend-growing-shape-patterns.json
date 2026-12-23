@@ -113,7 +113,8 @@
    "Add 2 to step 3."
   ],
   "answer": "Step 4 has 9 squares (it adds 2: one on top, one on the right).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [], "crop": [0, 0, 504, 162]}, 1, {"k": "own", "marks": [["ring", 138.8, 48, 28, 28], ["ring", 182.8, 92, 28, 28], ["ring", 253.7, 26, 28, 28], ["ring", 319.7, 92, 28, 28]], "crop": [0, 0, 504, 162]}, {"k": "own", "marks": [["fill", 385.7, 30, 20, 20, "b"], ["fill", 385.7, 52, 20, 20, "b"], ["fill", 385.7, 74, 20, 20, "b"], ["fill", 385.7, 96, 20, 20, "b"], ["fill", 407.7, 96, 20, 20, "b"], ["fill", 429.7, 96, 20, 20, "b"], ["fill", 451.7, 96, 20, 20, "b"], ["fill", 385.7, 8, 20, 20, "o"], ["fill", 473.7, 96, 20, 20, "o"]], "crop": [0, 0, 504, 162]}, {"k": "open", "stops": ["3", "5", "7", "?"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 2"], [2, 3, "+ 2"]]}, [{"k": "open", "stops": ["3", "5", "7", "9"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 2"], [2, 3, "+ 2"]]}, {"k": "eq", "rows": ["7 + 2 = 9"]}]]
  },
  "ido-1": {
   "goal": "We find: where the new squares go, and steps 4 and 5.",
@@ -130,7 +131,8 @@
    "Add 2 again for step 5."
   ],
   "answer": "Each step adds a column of 2. Step 4: 8, step 5: 10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, 1, 2, [{"k": "open", "stops": ["2", "4", "6", "8", "10"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 2"], [2, 3, "+ 2"], [3, 4, "+ 2"]]}, {"k": "eq", "rows": ["6 + 2 = 8", "8 + 2 = 10"]}]]
  },
  "ido-2": {
   "goal": "We find: how many squares are in step 4.",
@@ -147,7 +149,8 @@
    "Add 4 to step 3."
   ],
   "answer": "Step 4 has 17 squares (it adds 4 each step, one on each arm).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, 1, 2, [{"k": "open", "stops": ["5", "9", "13", "17"], "jumps": [[0, 1, "+ 4"], [1, 2, "+ 4"], [2, 3, "+ 4"]]}, {"k": "eq", "rows": ["13 + 4 = 17"]}]]
  },
  "pre-2": {
   "goal": "We find: the next shape in the pattern.",
@@ -179,7 +182,8 @@
    "Draw 2 more squares."
   ],
   "answer": "Step 4 has 7 squares (it adds 2).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, 1, {"k": "own", "marks": [["fill", 423.8, 8, 28, 28, "b"], ["fill", 453.8, 8, 28, 28, "b"], ["fill", 483.8, 8, 28, 28, "b"], ["fill", 513.8, 8, 28, 28, "b"], ["fill", 543.8, 8, 28, 28, "b"], ["fill", 573.8, 8, 28, 28, "o"], ["fill", 603.8, 8, 28, 28, "o"]]}, [{"k": "own", "marks": [["fill", 423.8, 8, 28, 28, "b"], ["fill", 453.8, 8, 28, 28, "b"], ["fill", 483.8, 8, 28, 28, "b"], ["fill", 513.8, 8, 28, 28, "b"], ["fill", 543.8, 8, 28, 28, "b"], ["fill", 573.8, 8, 28, 28, "o"], ["fill", 603.8, 8, 28, 28, "o"]]}, {"k": "eq", "rows": ["5 + 2 = 7"]}]]
  },
  "youdo-5": {
   "goal": "We find: how many squares are in step 4.",
@@ -196,7 +200,8 @@
    "Add 3 to step 3."
   ],
   "answer": "Step 4 has 13 squares (it adds 3).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, 1, 2, [{"k": "open", "stops": ["4", "7", "10", "13"], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 3"], [2, 3, "+ 3"]]}, {"k": "eq", "rows": ["10 + 3 = 13"]}]]
  },
  "youdo-7": {
   "goal": "We find: how many squares are in step 5.",
@@ -213,7 +218,8 @@
    "It adds 2, 3, 4, then 5.",
    "Add 5 to step 4."
   ],
-  "answer": "Step 5 has 15 squares (it adds 2, 3, 4, then 5)."
+  "answer": "Step 5 has 15 squares (it adds 2, 3, 4, then 5).",
+  "keep": [{"k": "own", "marks": []}, 1, 2, [{"k": "open", "stops": ["1", "3", "6", "10", "?"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 3"], [2, 3, "+ 4"], [3, 4, "+ 5"]]}, {"k": "eq", "rows": ["10 + 5 = ?"]}], [{"k": "open", "stops": ["1", "3", "6", "10", "15"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 3"], [2, 3, "+ 4"], [3, 4, "+ 5"]]}, {"k": "eq", "rows": ["10 + 5 = 15"]}]]
  },
  "youdo-4": {
   "goal": "We decide: how many squares are in step 4.",

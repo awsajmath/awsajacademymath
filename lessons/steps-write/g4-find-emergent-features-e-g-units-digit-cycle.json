@@ -75,7 +75,8 @@
    "The ones digit is 6.",
    "36 is even."
   ],
-  "answer": "36 is even."
+  "answer": "36 is even.",
+  "keep": [0, {"k": "gk", "p": [["tf", 10, 0], ["t", "1 ten = 5 pairs", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["t", "0 left over", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["t", "36 is even", "b", 30]]}]
  },
  "pre-2": {
   "goal": "We find: the next number after 1, 4, 7.",

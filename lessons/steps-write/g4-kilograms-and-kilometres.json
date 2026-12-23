@@ -312,7 +312,9 @@
    "Take away 750 g.",
    "1,250 g are left."
   ],
-  "answer": "2 kg = 2,000 g, and 1,250 g are left."
+  "answer": "2 kg = 2,000 g, and 1,250 g are left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 kg", "b"], [1, "1 kg", "b"]]}, {"parts": [[1, "1,000 g", "g"], [1, "1,000 g", "g"]], "under": [[0, 1, "2,000 g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[750, "750 g", "b", "x"], [1250, "?", "y", "d"]], "top": "2,000 g"}]}, {"k": "bar", "rows": [{"parts": [[750, "750 g", "b", "x"], [1250, "1,250 g", "y"]], "top": "2,000 g"}]}],
+  "seePics": [-1, -1, {"k": "col", "op": "−", "rows": ["2000", "750"], "ans": "????", "heads": true, "ex": {"1": "10", "2": "9", "3": "1"}}, {"k": "eq", "rows": ["2,000 g − 750 g = ? g"]}]
  },
  "youdo-4": {
   "goal": "We decide: the best estimate for a bag of rice.",

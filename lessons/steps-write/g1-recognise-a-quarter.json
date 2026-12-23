@@ -339,7 +339,8 @@
    "the same size."
   ],
   "answer": "The whole is 4 of the squares: a big square (2 by 2) or a long rectangle (4 in a row).",
-  "keep": [0, {"k": "gk", "p": [["trk", ["1", "?", "?", "?"], {"now": 0}], ["t", "4 equal parts"]]}, 2, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"]]}], ["t", "2 by 2"]], ["col", ["grid", 4, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"]]}], ["t", "4 in a row"]]]]}]
+  "keep": [0, {"k": "gk", "p": [["trk", ["1", "?", "?", "?"], {"now": 0}], ["t", "4 equal parts"]]}, 2, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"]]}], ["t", "2 by 2"]], ["col", ["grid", 4, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"]]}], ["t", "4 in a row"]]]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["row", ["grid", 3, 1, {"f": [[0, 0, "b"], [1, 0, "g"], [2, 0, "g"]]}], ["t", "3 of 4 equal parts", "k", 26], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["grid", 3, 1, {"f": [[0, 0, "b"], [1, 0, "g"], [2, 0, "g"]]}], ["t", "and then ?", "y", 26], {"gap": 40}]]}]
  },
  "youdo-7": {
   "goal": "We decide: is Laith right that this shows 1 fourth because it has 4 parts?",

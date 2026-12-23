@@ -191,7 +191,7 @@
   "steps": [
    "Draw a bar model. The parts are 5 kg and 3 kg.",
    "The whole is the total.",
-   "Both are in kg, so we add: 5 + 3 = 8.",
+   "Both are in kg, so we add: 5 + 3.",
    "So 5 kg + 3 kg = 8 kg."
   ],
   "why": "Both masses are in kg, so we can add them.",
@@ -200,7 +200,9 @@
    "5 + 3 = 8.",
    "The total is 8 kg."
   ],
-  "answer": "5 + 3 = 8. The total mass is 8 kg."
+  "answer": "5 + 3 = 8. The total mass is 8 kg.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[5, "5 kg", "r"], [3, "3 kg", "b"]]}]}, 0, {"k": "bar", "rows": [{"parts": [[1, "1 kg", "r"], [1, "1 kg", "r"], [1, "1 kg", "r"], [1, "1 kg", "r"], [1, "1 kg", "r"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[5, "5 kg", "r"], [3, "3 kg", "b"]], "top": "8 kg"}]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "1 kg", "r"], [1, "1 kg", "r"], [1, "1 kg", "r"], [1, "1 kg", "r"], [1, "1 kg", "r"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["5 kg + 3 kg = ? kg"]}]
  },
  "youdo-5": {
   "goal": "We find: how much juice is left.",
@@ -218,7 +220,9 @@
    "900 − 350 = 550.",
    "550 mL is left."
   ],
-  "answer": "900 mL − 350 mL = 550 mL. 550 mL is left."
+  "answer": "900 mL − 350 mL = 550 mL. 550 mL is left.",
+  "seePics": [-1, {"k": "col", "op": "−", "rows": ["900", "350"], "ans": "???", "heads": true, "ex": {"1": "10", "2": "8"}}, {"k": "eq", "rows": ["900 mL − 350 mL = ? mL"]}],
+  "makePics": [{"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 900, "t": "900 mL"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 550, "t": "jug"}, {"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 350, "t": "350 mL poured out"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 550, "t": "?"}]}]
  },
  "youdo-6": {
   "goal": "We find: how much flour is left.",

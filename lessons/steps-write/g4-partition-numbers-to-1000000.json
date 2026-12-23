@@ -205,7 +205,8 @@
    "Read the digits in order.",
    "82,163."
   ],
-  "answer": "80,000 + 2,000 + 100 + 60 + 3 = 82,163."
+  "answer": "80,000 + 2,000 + 100 + 60 + 3 = 82,163.",
+  "seePics": [-1, {"k": "pv", "cols": "TTh Th H T O", "rows": ["8216?"]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["8216?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "wedo-4": {
   "goal": "We decide: is 45,627 = 40 + 50,000 + 600 + 2 + 7,000?",

@@ -171,7 +171,9 @@
    "I mark 70 on the protractor.",
    "I join the dot to it."
   ],
-  "answer": "A 7 cm line with a 70° angle at one end (mark 70 from the 0 on the line, then join)."
+  "answer": "A 7 cm line with a 70° angle at one end (mark 70 from the 0 on the line, then join).",
+  "keep": [0, 3, 5, 7, {"k": "angle", "angles": [{"parts": [[70, "70°"]], "t": "70°: acute"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "own", "marks": [["fill", 0, 0, 560, 300, "w"], ["line", 120, 240, 470, 240, "k"], ["line", 120, 240, 178.1, 80.3, "k"], ["path", "M160.0,240.0 A40,40 0 0 0 133.7,202.4", "o"], ["dot", 120, 240, "r"], ["t", 192, 212, "70°", "b", 30], ["t", 295.0, 264, "7 cm", "k", 28]], "crop": [80, 60.3, 430, 229.7]}],
+  "seePics": [-1, -1, -1, -1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[70, "70°"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, -1]
  },
  "youdo-6": {
   "goal": "We find: the top angle of the isosceles triangle.",
