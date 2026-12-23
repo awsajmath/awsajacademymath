@@ -1390,7 +1390,7 @@
         const used = new Set(best.concat(sup).map(c => c.k));
         // All tools lists each tool once (tool audit C11, B9, B10): second names of one tool, the place value pieces and the old
         // whole-slide grid / dot paper / rod / flat stay out of the list; lessons' Best tools and support cards still open them
-        toolsPop.innerHTML = `<h6>★ Best for ${own.length ? 'this sheet' : esc(curLabel())}</h6>${best.length ? best.slice(0, 3).map((c, i) => toolBtn(c, i + 1, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`)).join('') : '<p class="ap-none">No best tools for this problem yet.</p>'}` +
+        toolsPop.innerHTML = `<h6>★ Best for ${own.length ? esc(A.sheetWhat) : esc(curLabel())}</h6>${best.length ? best.slice(0, 3).map((c, i) => toolBtn(c, i + 1, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`)).join('') : '<p class="ap-none">No best tools for this problem yet.</p>'}` +
           (sup.length ? `<h6>Support card</h6>${sup.map(btn).join('')}` : '') +
           (mine.filter(k => !used.has(k)).length ? `<h6>This lesson</h6>${mine.filter(k => !used.has(k)).map(k => btn({ k })).join('')}` : '') +
           `<h6>All tools</h6>${allKeys().filter(k => !used.has(k) && !mine.includes(k)).map(k => btn({ k })).join('')}`;
@@ -1417,11 +1417,11 @@
       const row = (attr, i, nm) => `<button class="th-b" type="button" ${attr}><i>${i + 1}</i><span>${esc(nm)}</span></button>`;
       const rows = gb.length ? gb.map((b, at) => ({ b, at })).filter(x => !isOpen(x.b.dataset.k, name(x.b))).map((x, i) => row(`data-gb="${x.at}"`, i, name(x.b))) : bl.length ? bl.filter(c => !isOpen(c.k, nameOf(c.k))).map((c, i) => row(`data-th='${esc(JSON.stringify(c))}'`, i, c.label || nameOf(c.k)))
         : topUsed().filter(k => !isOpen(k, nameOf(k))).map((k, i) => row(`data-th='${esc(JSON.stringify({ k }))}'`, i, nameOf(k)));
-      const html = `<h3>${n ? 'Open another tool' : 'No tool is open'}</h3><p>${sb.length ? '★ Best tools for this sheet' : best ? `Best tools for this problem${curLabel() ? ' · ' + esc(curLabel()) : ''}` : 'Most used tools'}</p>${rows.join('')}` +
+      const html = `<h3>${n ? 'Open another tool' : 'No tool is open'}</h3><p>${sb.length ? '★ Best tools for ' + esc(A.sheetWhat) : best ? `Best tools for this problem${curLabel() ? ' · ' + esc(curLabel()) : ''}` : 'Most used tools'}</p>${rows.join('')}` +
         (best ? `<button class="th-b th-all" type="button" data-thall>${ic('tools')}<span>All tools</span></button>` : `<p class="th-h">All tools</p><div class="th-menu">${allKeys().map(k => `<button class="th-m" type="button" data-th='${esc(JSON.stringify({ k }))}'>${ic(toolIc(k, nameOf(k)))}<span>${esc(nameOf(k))}</span></button>`).join('')}</div>`);
       if (html === homeKey) return; homeKey = html; doc.innerHTML = html;
     }
-    A.setSheetBest = list => { A.sheetBest = list; homeKey = ''; renderToolsHome(); };   // an MW4K sheet's own tools (lessons/sheet/sheet.js)
+    A.toolName = nameOf; A.setSheetBest = (list, what) => { A.sheetBest = list; A.sheetWhat = what || 'this sheet'; homeKey = ''; renderToolsHome(); };   // an MW4K sheet's own tools (lessons/sheet/sheet.js)
     let homeT = 0;
     if ($('#guideBody')) new MutationObserver(() => { if (S.active !== 'tools') return; clearTimeout(homeT); homeT = setTimeout(renderToolsHome, 60); }).observe($('#guideBody'), { childList: true, subtree: true });
     deckBody.addEventListener('click', e => {

@@ -116,10 +116,16 @@
       const d = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 }[e.key]; if (!d) return;
       e.preventDefault(); e.stopImmediatePropagation(); go(at() + d);
     }, true);
+    // steps for each problem (steps.js, home/mw4k_steps.json: a sample of sheets); a problem's tools then open with its numbers
+    let best = [], stepsOn = false;
+    const st = document.createElement('script'); st.src = HERE + 'steps.js'; document.head.append(st);
+    st.onload = async () => { while (!(A().activate && pages().length && document.getElementById('guide'))) await new Promise(r => setTimeout(r, 100));
+      stepsOn = opened = true; stepsOn = await window.AwsajSheetSteps(id, new URL('../../home/mw4k_steps.json', HERE), { page: at, best: () => best });
+      if (!stepsOn) { A().activate('tools'); if (best.length && A().setSheetBest) A().setSheetBest(best); } };
     // the sheet's best tools, first in the Tools tab (home/mw4k_tools.json, made by lessons/_kit/build_mw4k_tools.js)
     fetch(new URL('../../home/mw4k_tools.json', HERE)).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
       const list = d && (d.s[id] || []).map(i => d.t[i]); if (!list || !list.length) return;
-      let k = 0; const set = () => { if (A().setSheetBest) A().setSheetBest(list); else if (++k < 100) setTimeout(set, 100); }; set();
+      best = list; let k = 0; const set = () => { if (stepsOn) return; if (A().setSheetBest) A().setSheetBest(list); else if (++k < 100) setTimeout(set, 100); }; set();
     });
     // the answer key opens in its own tab, so the class does not see it here
     fetch(new URL('../../home/mw4k_keys.json', HERE)).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(k => { if (k[id]) bar.insertAdjacentHTML('beforeend', `<a class="b" style="order:2" href="https://drive.google.com/file/d/${esc(k[id])}/view" target="_blank" rel="noopener noreferrer">Answer key</a>`); });

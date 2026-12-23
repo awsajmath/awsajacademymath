@@ -7,3 +7,6 @@
 - **No key, or Drive refuses:** the start screen asks the teacher to download the sheet and pick the file.
 - **Answer keys:** `home/mw4k_keys.json`, built by `node lessons/_kit/build_mw4k_keys.js`. A key opens in a new tab.
 - **Print:** clean, or with the writing on it. Each page is drawn again from the PDF at print size.
+- **Best tools:** `home/mw4k_tools.json`, built by `node lessons/_kit/build_mw4k_tools.js` (up to 3 tool set-ups for each sheet, by topic).
+- **Steps (a sample of 7 sheets):** `steps.js` and `home/mw4k_steps.json`. The data holds each problem's numbers and its place on the page, never the sheet's own words or pictures. `KINDS` in `steps.js` turns the numbers into steps, a picture and the 3 tools with those numbers. A new sheet of a known kind needs data only. Check with `node lessons/_kit/mw4k_steps_test.js`.
+- **Fraction bars** show up to 4 wholes here: the tool stops at 64 parts, so a bigger number would open wrong.
