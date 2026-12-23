@@ -128,6 +128,13 @@
       if (!ek[key]) { ek[key] = { a: Math.min(a, b), b: Math.max(a, b), faces: [] }; edges.push(ek[key]); } ek[key].faces.push(fi); }));
     const E = edges.map(e => { const hidden = e.faces.every(fi => !faces[fi].front), A = S[e.a], B = S[e.b];
       return { d: `M${f1(A[0])},${f1(A[1])} L${f1(B[0])},${f1(B[1])}`, hidden, label: g.grp(e.a, e.b), at: away(mean([A, B]), mid, 34), a: e.a, b: e.b }; });
+    // an edge's number goes beside its middle. If another number is there, or an edge runs through it, it moves along its
+    // own edge (or to the other side) to the clearest place
+    const far = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]), toLine = (p, A, B) => { const u = [B[0] - A[0], B[1] - A[1]], t = Math.max(0, Math.min(1, ((p[0] - A[0]) * u[0] + (p[1] - A[1]) * u[1]) / (u[0] * u[0] + u[1] * u[1] || 1))); return far(p, [A[0] + u[0] * t, A[1] + u[1] * t]); };
+    const set = []; E.forEach((e, i) => { const A = S[e.a], B = S[e.b], l = far(A, B) || 1, nx = (A[1] - B[1]) / l, ny = (B[0] - A[0]) / l; let best = null;
+      const cost = p => set.reduce((t, q) => t + Math.max(0, 48 - far(p, q)) * 4, 0) + E.reduce((t, o) => t + Math.max(0, 26 - toLine(p, S[o.a], S[o.b])), 0);
+      const c0 = cost(e.at); if (c0 > 0) [.5, .4, .6, .3, .7, .22, .78].forEach(t => [30, -30].forEach(d => { const p = [A[0] + (B[0] - A[0]) * t + nx * d, A[1] + (B[1] - A[1]) * t + ny * d], c = cost(p) + Math.abs(t - .5) * 10; if (p[0] > 14 && p[0] < W0 - 14 && p[1] > 18 && p[1] < H0 - 18 && (!best || c < best.c - 1e-6)) best = { p, c }; }));
+      if (best && best.c < c0) e.at = best.p; set.push(e.at); });
     const F = faces.map(f => { const pts = f.v.map(i => S[i]); return { d: pathOf(pts), area: true, hidden: !f.front, label: f.name, at: mean(pts), v: f.v }; });
     const V = S.map((p, i) => ({ d: `M${f1(p[0])},${f1(p[1])} m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0`, dot: true, hidden: faces.every(f => !f.v.includes(i) || !f.front), label: '', at: away(p, mid, 36), p, i }));
     // count order: the ring we can see first, then the next; hidden ones last (Tim: dashed, counted last)
