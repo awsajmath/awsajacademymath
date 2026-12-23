@@ -13,13 +13,13 @@ def b10_rows(tens, ones, times, s=12):
     return b10_groups(tens, ones, times, s=s)
 
 
-def line_for(n, m, write=False, wrong_tens=None):
+def line_for(n, m, write=False, wrong_tens=None, last=None):
     """number line for n × m: one jump of 10 × m for each ten, then one jump for the ones.
     write=True: the end points are boxes to fill. wrong_tens: draw that many ten-jumps instead (a mistake to find)."""
     t, o = divmod(n, 10)
     k = t if wrong_tens is None else wrong_tens
     jumps = [(10 * m, f"10 × {m}")] * k + ([(o * m, f"{o} × {m}")] if o else [])
-    return jumpline(0, jumps, W=560, fs=28, write=write)
+    return jumpline(0, jumps, W=560, fs=28, write=write, last=last)
 
 
 PW = lambda n, m: f"{n} × {m} = {BOX} + {BOX} = {BOX}"
@@ -56,7 +56,7 @@ L = dict(
              work=eqs("24 × 3 = [] + [] = []"), a="24 × 3 = 60 + 12 = 72 (6 tens and 12 ones)",
              notes="SAY: '24 × 3 is 3 groups of 24.' Show 24 three times. 'Count the tens: 2, 4, 6 tens. That is 60.' "
                    "'Count the ones: 4, 8, 12 ones.' 'Add the parts: 60 + 12 = 72.'"),
-        dict(wide=True, prompt="Find 42 × 3 on the number line.", svg=line_for(42, 3),
+        dict(wide=True, prompt="Find 42 × 3 on the number line.", svg=line_for(42, 3, last="?"),
              work=fr(f"42 × 3 = {BOX}"), a="126 (30 + 30 + 30 + 30 + 6)",
              notes="SAY: '42 is 4 tens and 2 ones.' One jump of 10 × 3 = 30 for each ten: 30, 60, 90, 120. 'Then the ones: 2 × 3 = 6.' 120 + 6 = 126."),
     ],
@@ -64,7 +64,7 @@ L = dict(
         dict(prompt="Find 23 × 4 with base 10.", svg=b10_rows(2, 3, 4),
              work=eqs("23 × 4 = [] + [] = []"), a="80 and 12. 23 × 4 = 80 + 12 = 92.",
              notes="Partners: A counts the tens (2, 4, 6, 8 tens = 80), B counts the ones (3, 6, 9, 12). Both say: '80 + 12 = 92.'"),
-        dict(wide=True, prompt="Class 4 works out 34 × 6 on a number line. Complete.", svg=line_for(34, 6),
+        dict(wide=True, prompt="Class 4 works out 34 × 6 on a number line. Complete.", svg=line_for(34, 6, last="?"),
              work=fr(f"34 × 6 = {BOX}"), a="204 (60 + 60 + 60 + 24)",
              notes="ASK: 'Why are there 3 jumps of 10 × 6?' (34 has 3 tens.) 'What is the last jump?' (4 × 6 = 24.) 180 + 24 = 204."),
         dict(wide=True, prompt="Amna works out 34 × 7. Is Amna correct?", svg=line_for(34, 7, wrong_tens=2),
