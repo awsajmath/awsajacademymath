@@ -93,13 +93,13 @@ const cam = p => p.evaluate(() => { const c = document.querySelector('#sheet .ap
       const sp = await spaceOf(p, look.k); if (sp) { await p.mouse.move(sp.x, sp.y); await p.waitForTimeout(250); }
       const bg2 = await p.evaluate(k => getComputedStyle(document.querySelectorAll('#partbar .pb-part')[k]).backgroundColor, look.k);
       ok(sp && bg2 !== look.bg, `${tag}: a part lights up under the mouse (${look.bg} -> ${bg2})`);
-      const db = await (await p.$(`#partbar .pb-part:nth-child(${look.k + 2}) .pb-dot`)).boundingBox(); await p.mouse.move(db.x + db.width / 2, db.y + db.height / 2); await p.waitForTimeout(250);
+      const db = await p.locator('#partbar .pb-part').nth(look.k).locator('.pb-dot').first().boundingBox(); await p.mouse.move(db.x + db.width / 2, db.y + db.height / 2); await p.waitForTimeout(250);
       const dt2 = await p.evaluate(k => getComputedStyle(document.querySelectorAll('#partbar .pb-part')[k].querySelector('.pb-dot')).transform, look.k);
       ok(dt2 !== look.dt, `${tag}: a dot lights up under the mouse`);
       // slides: the last part's empty space, then the first part's name, then a dot in the middle
       for (const [k, how] of [[parts.length - 1, 'space'], [0, 'name'], [Math.floor(parts.length / 2), 'space']]) {
         if (how === 'space') { const q = await spaceOf(p, k); if (!q) { ok(false, `${tag}: part ${k} has empty space to click`); continue; } await p.mouse.click(q.x, q.y); }
-        else await p.click(`#partbar .pb-part:nth-child(${k + 2}) .pb-name`);
+        else await p.locator('#partbar .pb-part').nth(k).locator('.pb-name').click();
         await p.waitForTimeout(500);
         const c = await p.evaluate(() => window.AwsajPlayer.nav.cur());
         ok(c === parts[k][0], `${tag} slides: a click on part ${k}'s ${how} goes to its first slide (${c}, want ${parts[k][0]})`);
