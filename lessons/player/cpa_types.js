@@ -1032,7 +1032,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // the right angle square of corner i
   const s2Sq = (s, i, col, k, fill) => { const n = s.pts.length, a = s.pts[i], u = (b, z) => { const L = s2D(a, z); return [(z[0] - a[0]) / L * k, (z[1] - a[1]) / L * k]; }, p = u(a, s.pts[(i + 1) % n]), v0 = u(a, s.pts[(i + n - 1) % n]), v = fill ? (() => { const c = p[0] * v0[1] - p[1] * v0[0] > 0 ? 1 : -1; return [-p[1] * c, p[0] * c]; })() : v0, f = z => z.map(s2R).join(' ');
     return `<path d="M${f(fill ? a : [a[0] + p[0], a[1] + p[1]])}L${f([a[0] + p[0] + (fill ? 0 : v[0]), a[1] + p[1] + (fill ? 0 : v[1])])}L${f([a[0] + (fill ? p[0] : 0) + v[0], a[1] + (fill ? p[1] : 0) + v[1]])}${fill ? `L${f([a[0] + v[0], a[1] + v[1]])}Z` : ''}" fill="${fill || 'none'}" stroke="${col}" stroke-width="${fill ? 2 : 4}"${fill ? ' fill-opacity=".75"' : ''}/>`; };
-  const s2Tick = (s, i, n, col) => { const q = s.sides[i], L = s2D(q.a, q.b), u = [(q.b[0] - q.a[0]) / L, (q.b[1] - q.a[1]) / L]; let z = ''; for (let t = 0; t < n; t++) { const d = (t - (n - 1) / 2) * 9, x = q.m[0] + u[0] * d, y = q.m[1] + u[1] * d; z += s2Ln([x - u[1] * 12, y + u[0] * 12], [x + u[1] * 12, y - u[0] * 12], col, 4.5); } return z; };
+  const s2Tick = (s, i, n, col) => { const q = s.sides[i], lq = s.lq && s.lq.bb, o9 = lq && q.m[0] > lq.x - 5 && q.m[0] < lq.x + lq.w + 5 && (q.m[1] >= lq.y + lq.h * .5 ? q.m[1] - 14 < lq.y + lq.h : q.m[1] + 14 > lq.y) ? 1 : 0, dn = q.m[1] > s.c[1] ? -1 : 1,  L = s2D(q.a, q.b), u = [(q.b[0] - q.a[0]) / L, (q.b[1] - q.a[1]) / L]; let z = ''; for (let t = 0; t < n; t++) { const d = (t - (n - 1) / 2) * 9, x = q.m[0] + u[0] * d, y = q.m[1] + u[1] * d; z += o9 ? s2Ln([x, y - dn * 2], [x, y + dn * 15], col, 4.5) : s2Ln([x - u[1] * 12, y + u[0] * 12], [x + u[1] * 12, y - u[0] * 12], col, 4.5); } return z; };   // a letter beside the side: the mark goes inside the shape, clear of the letter
   const s2Arrow = (s, i, n) => { const q = s.sides[i], a0 = Math.atan2(q.b[1] - q.a[1], q.b[0] - q.a[0]) * 180 / Math.PI, r = ((a0 % 180) + 180) % 180, an = r > 100 ? r - 180 : r, u = [Math.cos(an * Math.PI / 180), Math.sin(an * Math.PI / 180)], L = s2D(q.a, q.b), at = L * .22; let z = ''; for (let t = 0; t < n; t++) { const x = q.m[0] + u[0] * (at + (t - (n - 1) / 2) * 11), y = q.m[1] + u[1] * (at + (t - (n - 1) / 2) * 11), p = (dx, dy) => `${s2R(x + dx * u[0] - dy * u[1])} ${s2R(y + dx * u[1] + dy * u[0])}`; z += `<path d="M${p(-9, -10)}L${p(3, 0)}L${p(-9, 10)}" fill="none" stroke="${SEE}" stroke-width="4"/>`; } return z; };
   const S2_CLS = 'triangle|square|rectangle|rhombus|parallelogram|trapezoid|kite|quadrilateral|pentagon|hexagon|heptagon|octagon|nonagon|decagon|circle';
   const s2Is = (s, w) => s.name ? s.name === w || (w === 'triangle' && s.n === 3) : w === 'circle' ? s.circ && !s.oval : w === 'triangle' ? s.n === 3 && s.closed && !s.cv : w === 'quadrilateral' ? s.n === 4 && s.closed && !s.cv : w === 'house' ? s.n === 5 && s.right.length === 2 : w === 'arrow' ? s.n === 4 && s.cls === 'kite' && s2Reflex(s) : s.cls === w;
@@ -1113,7 +1113,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
               pr.forEach((p, z) => p.forEach(i => { if (cu) T(pt(side(s, i, 0), 24), s.hasA || q.pa ? '' : s2Arrow(s, i, z + 1)); })); q.paNow = cu && !q.pa; q.pa = true; })); if (letters || !one) verdict(W, cu); list(x); if (done || !W.length) return; }
         // sides of the same length
         if (S.mk && letters && !/^Isosceles means/.test(x) && /\bmarks\b/i.test(x) && ((W.length ? W : [{ sh: S.shapes }]).forEach(w => w.sh.forEach(s => { const q = st.get(s), v = s.mk ? s.mk.size : 0; if (q.num == null) { q.num = v; if (cu) { T(s2All(s), pill(s, v)); q.numNow = true; } } else if (cu) T(s2All(s)); })), verdict(W, cu), true)) return;
-        if (/equal|same length|the same\b|\bmarks?\b.*\d|\bticks?\b|2 long|sides match/i.test(x) && /side|same|tick|mark|long/i.test(x) && !/\bmark and count|^Check each shape|^Isosceles means/i.test(x) && !/^(?:Regular|Both rules|Count the marks:? \d)/i.test(x) && !/angles are not|gap|the same way/i.test(x)) {
+        if (/equal|same length|the same\b|\bmarks?\b.*\d|\bticks?\b|2 long|sides match/i.test(x) && /side|same|tick|mark|long/i.test(x) && !/\bmark and count|^Check each shape|^Isosceles means/i.test(x) && !/^(?:Regular|Both rules|Count the marks:? \d)/i.test(x) && !/angles are not|gap|the same way|number of (?:sides|vertices|corners)|^tick each side once/i.test(x)) {
           const D = W.length ? W : [{ sh: [cur], s: x }]; let any = false; D.forEach(w => w.sh.forEach(s => { if (s.circ || !s.eq.some(Boolean) && !w.all) return; if (S.mk && !s.hasT) return; any = true; const q = st.get(s); if (s.hasT) { if (cu) s.sides.forEach((e, i) => { if (s.eq[i]) T(pt(e.m, 20)); }); return; } if (/are they all the same\?/i.test(x)) return;
               if (cu) s.sides.forEach((e, i) => { if (s.eq[i]) T(pt(e.m, 20), q.eq ? '' : s2Tick(s, i, s.eq[i], SEE)); }); q.eqNow = cu && !q.eq; q.eq = true; })); if (letters || !one) verdict(W, cu); list(x);
           if (any && !/are they all the same\?|count/i.test(x)) { D.forEach(w => { if (letters && !S.mk && /\bsides\b/i.test(w.s)) w.sh.forEach(s => { st.get(s).num = s.n; }); }); return; } }
@@ -1209,10 +1209,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
           if (/paper|fits?\b|right angle/i.test(x) && p.X) { if (p.rt && /fits|a right angle/i.test(x)) q.r = true; else if (cu) once += sq(p, GOLD, '#FFE08A', 40); if (cu) T({ x: p.X[0] - 24, y: p.X[1] - 24, w: 48, h: 48 }, 6); }
           if (/^Look\b.*short line|is \d+ long/i.test(x) && !/gap/i.test(x) && cu) T(p.all, 6); if (P.length > 1 && seg.length && /(?:same gap|parallel)\b/i.test(x) && !/not/i.test(x.replace(/length does not matter/i, '')) || /fits\./.test(x) && P.length > 1 && !/not/.test(x)) q.ring = GOLD; });
         if (cu && /length does not matter/i.test(x)) P.forEach(p => { T(s2Box(p.a), 12); T(s2Box(p.b), 12); }); });
+      const wd = P.length < 2 ? [] : P.map(p => { const z = new RegExp(`\\b${p.lab}(?: is|:) (not )?(parallel|perpendicular)`, 'i').exec(L); return z ? (z[1] || '') + z[2].toLowerCase() : ''; });   // a word asked for each pair: written under it, no ring
+      if (wd.length && wd.every(Boolean)) st.forEach(q => { q.ring = null; });
       let h = S.base.join(''); P.forEach((p, i) => { const q = st[i]; p.e.forEach((e, z) => { if (!q.g[z]) return; const [a, b] = e, l = s2D(a, b) || 1, d = [(b[0] - a[0]) / l, (b[1] - a[1]) / l], A = [a[0] + d[0] * 7, a[1] + d[1] * 7], B = [b[0] - d[0] * 7, b[1] - d[1] * 7], hd = (p0, s) => `M${s2R(p0[0] + s * d[0] * 9 - d[1] * 6)} ${s2R(p0[1] + s * d[1] * 9 + d[0] * 6)}L${s2R(p0[0])} ${s2R(p0[1])}L${s2R(p0[0] + s * d[0] * 9 + d[1] * 6)} ${s2R(p0[1] + s * d[1] * 9 - d[0] * 6)}`; h += s2Ln(A, B, SEE, 4) + `<path d="${hd(A, 1)}" fill="none" stroke="${SEE}" stroke-width="4"/><path d="${hd(B, -1)}" fill="none" stroke="${SEE}" stroke-width="4"/>`; });
         if (q.ext && p.X && !p.meet) [p.a, p.b].forEach(z => { if (s2D(p.X, z[0]) + s2D(p.X, z[1]) < s2D(...z) + 3) return; const n = s2D(p.X, z[0]) < s2D(p.X, z[1]) ? z[0] : z[1], l = s2D(n, p.X), k = (l + 14) / l; h += s2Ln(n, [n[0] + (p.X[0] - n[0]) * k, n[1] + (p.X[1] - n[1]) * k], GOLD, 5); });
         if (q.r) h += sq(p, RED, '', 24); else if (q.x) h += `<ellipse cx="${s2R(p.X[0])}" cy="${s2R(p.X[1])}" rx="8" ry="8" fill="${GOLD}" stroke="${INK}" stroke-width="1.5"/>`; if (q.ring) h += s2Ring(p.all, q.ring, 12); });
-      h += once + tour.join(''); let H = S.H + far; const c = /lines are ((?:not )?(?:parallel|perpendicular))/.exec(L), cap = c ? c[1] : P.length === 1 ? s2Ans(L, '') : ''; if (cap) { h += txt(300, H + 24, o.last ? cap : '?', { size: 30, w: 800, fill: o.last ? BLUE : '#5F6B7A' }); H += 48; }
+      h += once + tour.join(''); let H = S.H + far; if (wd.length > 1 && wd.every(Boolean)) { P.forEach((p, i) => { h += txt(s2R(p.all.x + p.all.w / 2), H + 16, o.last ? wd[i] : '?', { size: 27, w: 800, fill: o.last ? BLUE : '#5F6B7A' }); }); H += 40; }
+      const c = /lines are ((?:not )?(?:parallel|perpendicular))/.exec(L), cap = c ? c[1] : P.length === 1 ? s2Ans(L, '') : ''; if (cap) { h += txt(300, H + 24, o.last ? cap : '?', { size: 30, w: 800, fill: o.last ? BLUE : '#5F6B7A' }); H += 48; }
       return svg(600, s2R(H), h); };
   }
   /* ---- shapes to draw: what each written step adds, on the card's own grid or dots ([column, row] from the top left). own: a dot grid when the card has none.
@@ -5707,7 +5710,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const at = [], row = (ps, y, mark) => { let x = x0; const T = sumW(ps); return ps.map((p, i) => { const w = BW * (p.w || 1) / T; if (mark) at.push([x, w]);
       const l = p.lab == null ? '' : String(p.lab), r = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${p.fill || (mark ? '#FFF3D6' : '#E8F0FB')}" stroke="${INK}" stroke-width="2.2"/>` + (l ? txt(x + w / 2, y + h / 2 + 1, l, { size: Math.max(11, Math.min(20, (w - 5) / (.6 * Math.max(2, l.length)))), fill: p.ans ? BLUE : l === '?' ? '#6E4300' : INK }) : ''); x += w; return mark ? `<g data-n="part">${r}</g>` : r; }).join(''); };
     s += row(tops, yT); if (o.mid) s += txt(x0 - 12, yT + h * 1.5, o.mid.u, { size: 17, anchor: 'end', fill: '#6E4300' }) + row(o.mid.ps, yT + h); s += row(bots, yB, true); let y = yB + h;
-    if (o.under) { o.under.forEach((v, i) => { if (v == null || !at[i] || (bots.length > 9 && String(o.under[bots.length - 1]).length > 5 && (bots.length - 1 - i) % 2)) return; const [x, w] = at[i], l = String(v); s += `<g data-at="${i}">${txt(x + w, y + 20, l, { size: Math.max(12, Math.min(17, bots.length > 8 && l.length > 4 ? 13 : 17)), fill: '#6E4300', })}</g>`; }); y += 32; }
+    if (o.under) { o.under.forEach((v, i) => { if (v == null || !at[i] || (bots.length > 9 && String(o.under[bots.length - 1]).length > 5 && (bots.length - 1 - i) % 2)) return; const [x, w] = at[i], l = String(v), n9 = bots.length - 1, lW = i === n9 && n9 > 7 && l.length === 5; s += `<g data-at="${i}">${lW ? txt(618, y + 20, l, { size: 17, fill: '#6E4300', anchor: 'end' }) : txt(x + w - (i === n9 - 1 && n9 > 7 && String(o.under[n9]).length === 5 || o.end5 && i === n9 - 1 ? 7 : 0), y + 20, l, { size: Math.max(12, Math.min(17, bots.length > 8 && l.length > 4 ? 13 : 17)), fill: '#6E4300', })}</g>`; }); y += 32; }
     const brace = (b, yy, up) => { const a = at[b.from || 0], z = at[b.to == null ? at.length - 1 : b.to], x1 = a[0], x2 = z[0] + z[1], d = up ? -1 : 1; return `<path d="M${x1 + 2} ${yy}V${yy + 12 * d}H${x2 - 2}V${yy}" fill="none" stroke="${INK}" stroke-width="2.2"/>` + txt((x1 + x2) / 2, yy + 28 * d, b.lab, { size: 21, fill: b.ans ? BLUE : /^\?/.test(b.lab) ? '#6E4300' : INK, w: 800 }); };
     if (o.over) s += brace(o.over, yT - 6, true);
     if (o.sum) { s += brace(o.sum, y + 6); y += 48; }
@@ -5754,7 +5757,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         if (via && cuId(via[1]) === big && cuId(via[3]) !== small && F % +via[2] === 0) { const m = +via[2], uM = cuU(cuId(via[3]), 2), ps = Array.from({ length: m }, () => ({ lab: 1, fill: '#EAF5EA' }));
           if (!done && !/\beach\b/i.test(now)) return cuUnits(uT, uM, [{ lab: 1 }], ps, {});
           return cuUnits(uT, uB, [{ lab: 1 }], Array.from({ length: m }, () => ({ lab: fmt(F / m) })), { mid: { u: uM, ps }, under: done ? Array.from({ length: m }, (_, i) => cuFmt((i + 1) * F / m)) : null, sum: { lab: done ? cuLab(F, small) : `? ${uB}`, ans: done } }); }
-        return cuUnits(uT, uB, [{ lab: 1 }], Array.from({ length: parts }, () => ({ lab: fmt(pv) })), { under: done || cnt ? Array.from({ length: parts }, (_, i) => two && i % 2 === 0 ? null : i < parts - 1 ? cuFmt((i + 1) * pv) : done ? cuFmt(F) : '?') : null, sum: { lab: done ? cuLab(F, small) : `? ${uB}`, ans: done } });
+        return cuUnits(uT, uB, [{ lab: 1 }], Array.from({ length: parts }, () => ({ lab: fmt(pv) })), { under: done || cnt ? Array.from({ length: parts }, (_, i) => two && i % 2 === 0 ? null : i < parts - 1 ? cuFmt((i + 1) * pv) : done ? cuFmt(F) : '?') : null, end5: F === 1000, sum: { lab: done ? cuLab(F, small) : `? ${uB}`, ans: done } });
       }
       if (k.kind === 's2b') {
         const q = k.q; if (!Number.isInteger(q) || q > 12) return '';
@@ -9750,7 +9753,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function peShape(g, o) {
     o = o || {}; const V = g.V, S = g.sides, n = V.length, W = 600;
     const xs = V.map(p => p[0]), ys = V.map(p => p[1]), bx = Math.min(...xs), by = Math.min(...ys), bw = Math.max(...xs) - bx || 1, bh = Math.max(...ys) - by || 1;
-    const H = o.h || (g.ruler ? 400 : (g.rect || g.V.length < 6) && bh < 1.3 * bw ? 340 : 440), M0 = g.ruler ? 100 : 84, M = o.labs ? Math.max(M0, Math.max(...o.labs.map(l => String(l).length)) * 15.6 + 26) : M0, MY = o.my || M0;
+    const H = o.h || (g.ruler ? 400 : (g.rect || g.V.length < 6) && bh < 1.3 * bw ? 340 : 440), M0 = g.ruler ? 126 : 84, M = o.labs ? Math.max(M0, Math.max(...o.labs.map(l => String(l).length)) * 15.6 + 26) : M0, MY = o.my || M0;
     const at = i => o.tour ? o.tour.indexOf(i) : -1, inAt = (i, z) => at(i) >= 0 ? fdpAt(at(i), z) : z;   // o.tour: the sides this step counts, in order; o.val: found sides, written in their box
     const sc = Math.min((W - 2 * M) / bw, (H - 2 * MY) / bh), ox = (W - bw * sc) / 2, oy = (H - bh * sc) / 2, P = V.map(p => [ox + (p[0] - bx) * sc, oy + (p[1] - by) * sc]);
     let s = '';
@@ -9785,7 +9788,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         const tt = ((p0[0] - mx) * ny - (p0[1] - my) * nx) / den, d = ((p0[0] - mx) * ey - (p0[1] - my) * ex) / den; if (d > 1 && tt >= 0 && tt <= 1) best = Math.min(best, d); }); return best; };
     const putLab = (i, others) => { const a = P[i], b = P[(i + 1) % n], sd = S[i], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, nx = dy / L, ny = -dx / L;
       const lt = o.labs ? o.labs[i] : `${peF(sd.v)}${g.ulab ? ' ' + g.ulab : ''}`;
-      const boxL = sd.sym || sd.how === 'across' || (o.box && o.box.includes(i)), hw = boxL ? (o.bw || 56) / 2 : 7.8 * String(lt).length + 4, hh = boxL ? (o.bw < 50 ? 18 : 22) : 15;
+      const boxL = sd.sym || sd.how === 'across' || (o.box && o.box.includes(i)), hw = boxL ? Math.max(o.bw || 56, o.vw || 0) / 2 : 7.8 * String(lt).length + 4, hh = boxL ? (o.bw < 50 ? 18 : 22) : 15;
       const ext = Math.abs(nx) * hw + Math.abs(ny) * hh, narrow = gapOut(i, nx, ny) < 4 * ext + 64 && gapOut(i, -nx, -ny) >= 2 * ext + 40, px = o.write && boxL ? 5 : 14, py = o.write && boxL ? 3 : 8;
       const base = (Math.abs(nx) * hw + Math.abs(ny) * hh) + 12; let best = null, bs = 1e9;
       const sides = narrow ? [-1, 1] : [1]; // a narrow gap (the inner sides of a U): the label goes inside the arm first
@@ -9800,6 +9803,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     S.forEach((_, i) => putLab(i, S.map((_, j) => j).filter(j => j < i)));
     for (let r = 0; r < 3; r++) S.forEach((_, i) => { if (cost[i] >= 100) putLab(i, S.map((_, j) => j).filter(j => j !== i)); });
     for (let r = 0; r < 2; r++) S.forEach((_, i) => putLab(i, S.map((_, j) => j).filter(j => j !== i)));
+    // an inner corner with two short sides: when one label was pushed far from its side, the flat side's label goes close under (over) it and the upright side's label beside the far end of its side
+    S.forEach((_, i) => { const j = (i + 1) % n, h = Math.abs(P[j][1] - P[i][1]) < 1 ? i : j, v = h === i ? j : i, e = k => [P[k], P[(k + 1) % n]], [h0, h1] = e(h), [v0, v1] = e(v); if (Math.abs(h0[1] - h1[1]) > 1 || Math.abs(v0[0] - v1[0]) > 1) return;
+      const far = k => segD(place[k][0], place[k][1], ...e(k)) > (k === h ? dims[k][1] : dims[k][0]) + 28; if (!far(h) && !far(v)) return;
+      const c = P[j], hx = h0 === c || (h0[0] === c[0]) ? h1[0] : h0[0], vy = Math.abs(v0[1] - c[1]) < 1 ? v1[1] : v0[1], sx = Math.sign(hx - c[0]), sy = Math.sign(vy - c[1]); if (inPoly(c[0] + sx * 8, c[1] + sy * 8)) return;   // not an inner corner
+      const ph = [(c[0] + hx) / 2, c[1] + sy * (dims[h][1] + 5)], pv = [c[0] + sx * (dims[v][0] + 7), Math.max(Math.abs(vy - c[1]) - 6, 2 * dims[h][1] + 5 + dims[v][1]) * sy + c[1]];
+      if (Math.abs(ph[1] - pv[1]) < dims[h][1] + dims[v][1] - 6 || [[ph, h], [pv, v]].some(([q, k]) => place.some((r, z) => z !== h && z !== v && Math.abs(r[0] - q[0]) < dims[z][0] + dims[k][0] + 4 && Math.abs(r[1] - q[1]) < dims[z][1] + dims[k][1] + 2) || P.some((p0, z) => !clear(q[0], q[1], dims[k][0], dims[k][1], p0, P[(z + 1) % n], 0)))) return;
+      place[h] = ph; place[v] = pv; });
     P.forEach((a, i) => { const b = P[(i + 1) % n], sd = S[i], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, nx = dy / L, ny = -dx / L, mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
       if (at(i) >= 0) s += fdpG(at(i), Math.min(a[0], b[0]) - 3, Math.min(a[1], b[1]) - 3, Math.abs(dx) + 6, Math.abs(dy) + 6);
       if (o.doneSet ? o.doneSet.includes(i) : i < done) s += inAt(i, `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${GOLD}" stroke-width="8" stroke-linecap="round"/>` + `<path d="M${mx - 9} ${my - 2}l6 7l12 -13" transform="translate(${-nx * 18} ${-ny * 18})" fill="none" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`);
@@ -9811,7 +9821,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const show = o.show === 'all' || (o.show === 'given' && (sd.how === 'lab' || sd.sym)) || (o.show === 'grid' && sd.how === 'grid' && i < (o.upto || 0));
       const [lx, ly] = place[i];
       if (g.plain && g.plain.includes(i) && !(o.box && o.box.includes(i))) return;
-      if (sd.sym || sd.how === 'across' || (o.box && o.box.includes(i))) { const fv = o.val && o.val[i]; if (fv) { const w = Math.max((o.bw || 56) - 4, String(fv.t).length * 14 + 14), bh = o.bw < 50 ? 34 : 40, z = `<rect x="${lx - w / 2}" y="${ly - bh / 2}" width="${w}" height="${bh}" rx="7" fill="#fff" stroke="${GOLD}" stroke-width="3"/>` + txt(lx, ly + 1, fv.t, { size: 23, fill: fv.ans ? BLUE : INK, w: 800 }); s += o.at || fv.at ? inAt(i, z) : z; return; }
+      if (sd.sym || sd.how === 'across' || (o.box && o.box.includes(i))) { const fv = o.val && o.val[i]; if (fv) { const w = Math.max((o.bw || 56) - 4, String(fv.t).length * (/ [a-z]+$/.test(fv.t) ? 12 : 14) + 14), bh = o.bw < 50 ? 34 : 40, z = `<rect x="${lx - w / 2}" y="${ly - bh / 2}" width="${w}" height="${bh}" rx="7" fill="#fff" stroke="${GOLD}" stroke-width="3"/>` + txt(lx, ly + 1, fv.t, { size: 23, fill: fv.ans ? BLUE : INK, w: 800 }); s += o.at || fv.at ? inAt(i, z) : z; return; }
         const lab = sd.sym || sd.nm || '?'; s += `<rect x="${lx - (o.bw || 56) / 2 + 2}" y="${ly - (o.bw < 50 ? 17 : 20)}" width="${(o.bw || 56) - 4}" height="${o.bw < 50 ? 34 : 40}" rx="7" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3"/>` + txt(lx, ly + 1, lab, { size: 26, fill: GOLD, w: 800 }); return; }
       if (!show || sd.v == null) return;
       const col = o.write || sd.how === 'lab' || sd.how === 'grid' || sd.how === 'ruler' ? INK : BLUE, tl = txt(lx, ly, o.labs ? o.labs[i] : `${peF(sd.v)}${g.ulab ? ' ' + g.ulab : ''}`, { size: 26, fill: col });
@@ -9861,15 +9871,17 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         if (last && ok) s += `<rect x="6" y="${y - 8}" width="${X + 94 - 6}" height="60" rx="12" fill="none" stroke="${BLUE}" stroke-width="4"/>`; });
       void seen; return svg(600, 12 + L.length * RH, s); };
     /* the shape and a bar or a line of strips under it */
-    const isRect = g.rect, reg4 = isRect && kind === 'missReg', HS = g.ruler ? 340 : reg4 ? 290 : isRect ? 240 : (g.V || []).length > 7 && !g.grid ? 390 : 320, MY = g.ruler ? 96 : reg4 ? 72 : isRect ? 50 : 56, HL = P != null ? 118 : 84;
-    const shape = z => fdpIn(peShape(g, Object.assign({ show: 'all', write: true, h: HS, my: MY, bw: P != null ? 74 : 44 }, z)));
+    const isRect = g.rect, reg4 = isRect && kind === 'missReg', HS = g.ruler ? 340 : reg4 ? 290 : isRect ? 240 : (g.V || []).length > 7 && !g.grid ? 390 : 320, MY = g.ruler ? 96 : reg4 ? 72 : isRect ? 50 : 56, HL = P != null ? 118 : 88;
+    const VW = (kind === 'sum' || kind === 'findSide') && U ? Math.max(0, ...S.filter(s => (s.how === 'across' || s.sym) && valOf(s) != null).map(s => lu(valOf(s)).length * 12 + 18)) : 0;   // room for a found side with its unit
+    const shape = z => fdpIn(peShape(g, Object.assign({ show: 'all', write: true, h: HS, my: MY, bw: P != null ? 74 : 44, vw: VW }, z)));
     const X0 = 24, WW = 552;
     // parts [{v, lab, on, tour}], marks [{at, t, ans, tour}] (what is said under a joint)
     const line = (parts, marks, y) => { const tot = parts.reduce((a, p) => a + p.v, 0), w = WW / tot; let x = X0, s = '', px = -99, low = false;
       parts.forEach(p => { const pw = p.v * w, sz = pw > 60 ? 21 : 16; s += `<rect x="${x}" y="${y}" width="${pw}" height="38" fill="${p.fill || (p.on ? HI : LO)}" stroke="${INK}" stroke-width="2"/>`; if (p.lab !== '' && pw > String(p.lab).length * sz * .55) s += txt(x + pw / 2, y + 20, p.lab, { size: sz, fill: p.ans ? BLUE : p.ask ? Q : INK }); if (p.tour != null) s += fdpG(p.tour, x, y, pw, 38); x += pw; });
-      const z9 = marks[marks.length - 1], wide = z9 && z9.end ? 576 - String(z9.t).length * 14 : 999; marks = marks.filter(m => m === z9 || X0 + m.at * w + String(m.t).length * 6 + 14 < wide || (z9.t[0] === '?' && m.tour != null && m === marks[marks.length - 2]));   // no total under the last one
-      if (z9 && z9.end && z9.t[0] === '?' && marks.length > 1 && X0 + marks[marks.length - 2].at * w + String(marks[marks.length - 2].t).length * 6 >= wide) marks = marks.slice(0, -1);
-      marks.forEach(m => { const mxx = X0 + m.at * w; low = mxx - px < 34 && !low; px = mxx; const e = m.end, c = cap(e ? Math.min(mxx, 576 - String(m.t).length * 7) : mxx, y + (low ? 74 : 55), m.t, m.ans, e ? 24 : 19); s += m.tour != null ? fdpAt(m.tour, c) : c; }); return s; };
+      // the end total goes in a second row when it would meet the running total before it: every total the words name stays in the picture
+      const z9 = marks[marks.length - 1], hw = t => String(t).length * 6 + 5, joints = parts.slice(0, -1).reduce((a, p) => a.concat((a[a.length - 1] || 0) + p.v), []), rowsOf = L => { let q = -99, lw = false; return L.map(at => { const X = X0 + at * w; lw = X - q < 34 && !lw; q = X; return lw; }); };
+      const jm = marks.every(m => m.end || joints.some(j => near(j, m.at))), J = jm ? joints : marks.filter(m => !m.end).map(m => m.at), JR = rowsOf(J), left = z9 && z9.end ? 576 - String(z9.t).length * 14 : 999, hit = r => J.some((at, j) => JR[j] === r && X0 + at * w + hw(peF(at)) + 8 > left), eLow = hit(false) && !hit(true);
+      marks.forEach(m => { const mxx = X0 + m.at * w, e = m.end; if (!e) { low = mxx - px < 34 && !low; px = mxx; } const c = cap(e ? Math.min(mxx, 576 - String(m.t).length * 7) : mxx, y + ((e ? eLow : low) ? 74 : 55), m.t, m.ans, e ? 24 : 19); s += m.tour != null ? fdpAt(m.tour, c) : c; }); return s; };
     const out = (z, ln) => svg(600, HS + HL, shape(z) + `<g transform="translate(0 ${HS})">${ln}</g>`);
     const FD = /^(?:The |Both )?.*\b(?:sides? make the|sides of the U are equal|Take away to find)\b/i;
     if (kind === 'sum' || kind === 'findSide') {
@@ -9883,7 +9895,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         // how many sides are added after the first j steps
         const prog = j => { let d = 0; all.slice(0, j).forEach((t, i) => { if (i === all.length - 1) return; const c = /(?:jumps|each side): ([\d,. ]+)\.?$/.exec(t.trim()); if (/^\s*Count in \d/.test(t) && c) { d = c[1].split(/,\s*/).filter(z => /\d/.test(z)).length; return; } if (/make the|double it|^\s*(?:Ones)/i.test(t)) return; EQ(t).forEach(e => { const q = pre.findIndex((x, i2) => i2 > d && near(x, e[2])); if (q > 0) d = q; }); }); return Math.min(d, n); };
         const known = j => ac.filter(i => { const nm = S[i].nm; return all.slice(0, j).some(t => new RegExp(`(?:^|[\\s.])${nm === '?' ? '\\?' : nm} = [\\d. =−+]*?\\b${peF(valOf(S[i]))}\\b(?! −)`).test(t)) || (j >= all.length && last); });
-        const val = (j, cur) => { const z = {}, K = known(j), K0 = known(j - 1); K.forEach(i => { z[i] = { t: peF(valOf(S[i])), ans: last && kind === 'findSide', at: cur && !K0.includes(i) }; }); return z; };
+        const val = (j, cur) => { const z = {}, K = known(j), K0 = known(j - 1); K.forEach(i => { z[i] = { t: lu(valOf(S[i])), ans: last && kind === 'findSide', at: cur && !K0.includes(i) }; }); return z; };
         const fnd = FD.test(now) && !last || (kind === 'findSide'), vv = val(k + 1, true);
         if (fnd) { const nm = (/(?:^|[\s.])([a-z?]) =/.exec(now) || /\+ ([a-z?]) =/.exec(now) || /find ([a-z?])/.exec(now) || [])[1], si = ac.find(i => S[i].nm === nm), s0 = si == null ? null : S[si]; if (s0) { const f = s0.uarm ? [S.indexOf(s0.uarm.o)] : s0.eq.other.concat(s0.eq.mine).map(x => S.indexOf(x)), oth = s0.uarm ? [s0.uarm.o] : s0.eq.other, mine = s0.uarm ? [] : s0.eq.mine, fin = !!vv[si] , tv = lu(valOf(s0));
           // the known sides over the long one: the gap is the missing side
@@ -10597,7 +10609,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (S.extra) q.extra = S.extra; if (S.pth) q.pth = true;
       o += arwShape(c, ox, oy, s, q);
       if (S.under && S.under[k]) { const u = S.under[k], t = txt(cx + w / 2, oy + b.j1 * s + (lb9 ? 52 : 26), u.t, { size: 23, fill: u.ans ? BLUE : ARW_N, w: 800 }); o += u.b != null ? fdpAt(u.b, t) : t; }
-      if (S.ring && S.ring.includes(k)) o += `<rect x="${cx - (ll9 ? 44 : 14)}" y="${cy - pT + 3}" width="${w + (ll9 ? 62 : 28)}" height="${(b.j1 - b.j0) * s + pT + pB - 6}" rx="16" fill="none" stroke="${BLUE}" stroke-width="5"/>`; });
+      if (S.ring && S.ring.includes(k)) o += `<rect x="${cx - (ll9 ? 44 : 14)}" y="${cy - pT + 3}" width="${w + (ll9 ? 44 : 14) + ((q.rows || []).some(r => r.end != null) ? 48 : ll9 ? 18 : 14)}" height="${(b.j1 - b.j0) * s + pT + pB - 6}" rx="16" fill="none" stroke="${BLUE}" stroke-width="5"/>`; });
     let y = H2; if (S.line) { o += arwLine(S.line.n, S.line.b, y + 62, S.line); y += 104; } else if (S.hasLine) y += 104;
     if (S.around) { o += arwAround(S.around.v, C.LU, y + 6, S.around); y += 80; }
     (S.eq || []).forEach(T => { if (T) o += aswLine(T, y + 26, { size: 30, max: 620 }); y += 52; });
@@ -10650,7 +10662,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         Q.cellN = arwCells(c0, K === 0 ? nx : null); if (K >= 1 || last) { Q.halfB = c0.halves.map(() => K === 1 && !last ? nx() : null); Q.halfN = true; }
         S.eq = [K >= 1 ? arwT(`2 half squares = 1 whole square`) : null, last ? arwT(`${W} + ${hv} = ${AT(W + hv)}`, true) : K >= 1 ? arwT(`${W} + ${hv} = ?`) : null]; return arwPic(C, S); }
       if (k9 === 'more') { const rs = arwRows(c0).map(r => r.is.length), n = c0.cells.size, N = C.N, Q = S.q[0]; S.H = 370; S.low = 52; Q.rows = arwQ(c0, { tour: K === 0 ? nx : null, end: rs });
-        S.eq = [last ? arwT(`${N} − ${n} = ${N - n} more`, true) : K ? arwT(`${N} − ${n} = ?`) : null]; if (last) { S.extra = {}; arwGrow(c0, N - n, C.gridBox).forEach((k, i) => { S.extra[k] = { v: i + 1, b: nx() }; }); } return arwPic(C, S); }
+        S.eq = [last ? arwT(`${N} − ${n} = ${N - n} more`, true) : K ? arwT(`${N} − ${n} = ?`) : null]; if (last) { S.extra = {}; arwGrow(c0, N - n, C.gridBox).forEach((k, i) => { S.extra[k] = { v: i + 1, b: nx() }; }); const ad = {}; Object.keys(S.extra).forEach(k => { const j = k.split(',')[1]; ad[j] = (ad[j] || 0) + 1; }); Q.rows.forEach(r => { const j = r.cells[0][1]; if (ad[j] && r.end != null) r.end += ad[j]; }); } return arwPic(C, S); }   // the count beside a row grows with the squares shaded in it
       if (k9 === 'split' || k9 === 'cut') { const cut = k9 === 'cut', P = cut ? [{ i0: c0.box0.i0, j0: c0.box0.j0, w: c0.box0.w, h: c0.box0.h, name: 'whole' }, c0.cut] : c0.regions, Q = S.q[0]; S.H = 322; S.low = 104;
         const at = cut ? [all.findIndex(x => /^The whole rectangle: /.test(x)), 0] : P.map(r => all.findIndex(x => x.startsWith(r.name + ' is '))); if (cut) at[1] = all.findIndex((x, i) => i > at[0] && /\d+ × \d+ = \d+/.test(x));
         const mi = all.findIndex(x => /missing (?:length|side)/.test(x) && /=/.test(x)), F = P.map((r, i) => at[i] >= 0 && K >= at[i] ? (fx(all[at[i]])[0] || '') : ''), V = P.map(r => r.w * r.h);
@@ -13520,9 +13532,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       b += `<line x1="${L}" y1="${py(ay)}" x2="${px(x1) + 18}" y2="${py(ay)}" stroke="${BLUE}" stroke-width="3.2"/><path d="M${px(x1) + 26} ${py(ay)}l-11 -6v12z" fill="${BLUE}"/>` + txt(px(x1) + 34, py(ay) - 14, 'x', { size: 20, fill: BLUE });
       b += `<line x1="${px(ax)}" y1="${py(y0)}" x2="${px(ax)}" y2="${T - 14}" stroke="${RED}" stroke-width="3.2"/><path d="M${px(ax)} ${T - 22}l-6 11h12z" fill="${RED}"/>` + txt(px(ax) + 16, T - 16, 'y', { size: 20, fill: RED });
       const fs = s < 33 ? 14 : 17, hl = t => t.replace('<text ', '<text stroke="#fff" stroke-width="4" paint-order="stroke" ');
+      const nd = (a, v) => (o.nudge || {})[a + v] || [0, 0];   // an axis number that a cross or an arrow would cover stands a little to the side
       const c0 = (o.counters || []).some(p => p[0] === 0 && p[1] === 0);   // a counter on 0: the 0 moves down and left, clear of it
-      for (let x = x0; x <= x1; x++) if (!(quad && x === 0)) labs += hl(txt(px(x) - (x === 0 ? (c0 ? 20 : 8) : 0), py(ay) + (x === 0 && c0 ? 24 : 18), coF(x), { size: fs, fill: x === 0 ? INK : BLUE }));
-      for (let y = y0; y <= y1; y++) if (y !== 0) labs += hl(txt(px(ax) - 8, py(y) + 1, coF(y), { size: fs, fill: RED, anchor: 'end' }));
+      for (let x = x0; x <= x1; x++) if (!(quad && x === 0)) labs += hl(txt(px(x) - (x === 0 ? (c0 ? 20 : 8) : 0) + nd('x', x)[0], py(ay) + (x === 0 && c0 ? 24 : 18) + nd('x', x)[1], coF(x), { size: fs, fill: x === 0 ? INK : BLUE }));
+      for (let y = y0; y <= y1; y++) if (y !== 0) labs += hl(txt(px(ax) - 8 + nd('y', y)[0], py(y) + 1 + nd('y', y)[1], coF(y), { size: fs, fill: RED, anchor: 'end' }));
       if (quad) labs += hl(txt(px(0) - (c0 ? 20 : 8), py(0) + (c0 ? 22 : s < 33 ? 13 : 16), '0', { size: fs - 2 })); }
     if (o.mirror) b += o.mirror.dir === 'v' ? `<line x1="${px(o.mirror.at)}" y1="${T - 6}" x2="${px(o.mirror.at)}" y2="${py(y0) + 6}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`
       : `<line x1="${L - 6}" y1="${py(o.mirror.at)}" x2="${px(x1) + 6}" y2="${py(o.mirror.at)}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`;
@@ -13600,6 +13613,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // ---- draw
     const cols = x1 - x0, rowsN = y1 - y0, s = Math.max(20, Math.min(56, Math.floor(Math.min(470 / cols, 400 / rowsN)))), L = G.lab ? 46 : 24, TT = 34, PW = st.rows.length || C.eqs ? (C.wide || 206) : 0, W0 = L + cols * s + 44, H = TT + rowsN * s + (G.lab ? 44 : 20), W = W0 + PW;
     const px = x => L + (x - x0) * s, py = y => TT + (y1 - y) * s, f1 = v => (+v).toFixed(1), at = (i, q) => i == null || i < 0 ? q : fdpAt(i, q), ax = x0 <= 0 && x1 >= 0 ? 0 : x0, ay = y0 <= 0 && y1 >= 0 ? 0 : y0, reg = {};
+    const nudge = {}, nz = (a, v) => nudge[a + v] || [0, 0]; if (G.lab) {
+      (C.kind === 'plot' || C.kind === 'read' ? C.P || [] : [C.start, C.B]).forEach(p => { if (!p) return; const cr = C.kind === 'plot'; if (p.x === ax && p.y) nudge['y' + p.y] = [cr ? -9 : -5, 0]; if (p.y === ay && p.x) nudge['x' + p.x] = [0, cr ? 6 : 3]; });
+      const a = C.start, e = !a ? null : C.B ? [C.B.x, C.B.y] : C.d && !C.shape ? [a.x + C.d[0], a.y + C.d[1]] : null, over = (p, q, z) => Math.min(p, q) < z && Math.max(p, q) > z - 1;
+      if (e && /^(?:describe|move|mark)$/.test(C.kind)) { const xv = C.upFirst ? a.x : e[0], yr = C.upFirst ? e[1] : a.y; if (xv && over(a.y, e[1], ay)) nudge['x' + xv] = [-16, 0]; if (yr && over(a.x, e[0], ax)) nudge['y' + yr] = [0, 13]; } }
     const dl = .55, gap = T.length ? Math.min(T.length > 7 ? 600 : 850, 12000 / T.length) / 1000 : 0;
     const go = (g, dx, dy, up, d) => { const a = Math.abs(dx) / (Math.abs(dx) + Math.abs(dy) || 1), w = (x, y, st, du, q) => `<g class="coGo" style="--x:${x * s}px;--y:${-y * s}px;--s:${st.toFixed(2)}s;--d:${Math.max(.01, du).toFixed(2)}s">${q}</g>`; return w(dx, 0, dl + (up ? d * (1 - a) : 0), d * a, w(0, dy, dl + (up ? 0 : d * a), d * (1 - a), g)); };
     let u = CO_MK + CO_CSS, o = '';
@@ -13618,7 +13635,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const cz = s < 33 ? 17 : 20, ob = C.pts.map(p => [px(p.x), py(p.y), 8, 8]), mv = C.kind === 'move' ? 4 : 0, cat = (c, q) => [px(c.c[0]) + (c.h ? 0 : (17 + mv) * q), py(c.c[1]) - (c.h ? (16 + mv) * q : 0)], sd = {};
     C.pts.forEach(p => { if (p.n) ob.push([px(p.x) + (p.x < 0 ? -17 : 17), py(p.y) + (p.y < 0 ? 19 : -18), 9, 12]); }); st.cross.forEach(p => { if (p.n) ob.push([px(p.x) + (p.x < 0 ? -20 : 20), py(p.y) - 16, 10, 13]); });
     C.shapes.forEach(z => { if (z.n) ob.push([px(z.v.reduce((t, p) => t + p[0], 0) / z.v.length), py(z.v.reduce((t, p) => t + p[1], 0) / z.v.length), 9, 10]); });
-    if (G.lab) { for (let x = x0; x <= x1; x++) if (x) ob.push([px(x), py(ay) + 18, Math.max(9, s / 2 - 5), 7]); for (let y = y0; y <= y1; y++) if (y) ob.push([px(ax) - 16, py(y), 8, s / 2]); }
+    if (G.lab) { for (let x = x0; x <= x1; x++) if (x) ob.push([px(x) + nz('x', x)[0], py(ay) + 18, Math.max(9, s / 2 - 5), 7]); for (let y = y0; y <= y1; y++) if (y) ob.push([px(ax) - 16, py(y) + nz('y', y)[1], 8, nz('y', y)[1] ? 7 : s / 2]); }
     const ck = c => c.a.join() + c.h; st.counts.forEach(c => { if (sd[ck(c)]) return; const g = st.counts.filter(z => ck(z) === ck(c));
       const bad = q => g.reduce((t, z) => { const [X, Y] = cat(z, q); return t + ob.filter(o => Math.abs(o[0] - X) < o[2] + 6 && Math.abs(o[1] - Y) < o[3] + cz * .4).length + (X > px(x1) + 30 || X < 8 || Y < 10 ? 2 : 0); }, 0); sd[ck(c)] = bad(1) <= bad(-1) ? 1 : -1; g.forEach(z => ob.push([...cat(z, sd[ck(c)]), 6, 9])); });
     if (st.vd && C.shape) C.shape.A.v.forEach((p, i) => { top += at(st.vd[i], `<ellipse cx="${px(p[0])}" cy="${py(p[1])}" rx="7" ry="7" fill="${INK}"/>`); });
@@ -13643,7 +13660,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       else if (t === 'C') { const [X, Y] = cat(b[1], sd[ck(b[1])]); z = [X - 12, Y - 13, 24, 26]; } else if (t === 'R') z = reg['R' + b[1] + (b[2] || '')]; else if (t === 'E') z = reg['E' + b[1]];
       else if (t === 'B') z = [Math.min(px(b[1]), px(b[3])) - 14, Math.min(py(b[2]), py(b[4])) - 14, Math.abs(px(b[3]) - px(b[1])) + 28, Math.abs(py(b[4]) - py(b[2])) + 28];
       if (z) top += fdpG(i, ...z.map(v => +f1(v))); }));
-    return coDraw(G, { s, L, T: TT, W, H, pts: C.pts, shapes: C.shapes, mirror: C.mir, under: u, over: o, top });
+    return coDraw(G, { s, L, T: TT, W, H, pts: C.pts, shapes: C.shapes, mirror: C.mir, under: u, over: o, top, nudge });
   }
   // two number lines for a move with big numbers: x, then y (no grid holds them)
   function coBig(C, run, k) {
@@ -13895,7 +13912,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const v = [...r[2].matchAll(new RegExp(CO_PT, 'g'))].map(z => [coNum(z[1]), coNum(z[2])]); if (v.length < 3 || CO_SH[r[1]] && v.length !== CO_SH[r[1]]) return null;
       m = mv(r[3], r[4], r[5], r[6]); if (!m) return null;
       shape = { A: { v, n: '' }, word: r[1] }; given = true; tail = /Write/.test(r[7]) ? 'write' : 'draw';
-      G = coOwn(v); kind = 'shape-co';
+      const dv = [0, 1].map(j => m.reduce((q, z) => q + D[z[1]][j] * z[0], 0)); G = coOwn(v.concat(v.map(p => [p[0] + dv[0], p[1] + dv[1]]))) || coOwn(v); kind = 'shape-co';   // the grid holds the new shape too
     } else if ((r = /^(?:Reflect (?:point )?([A-Z]) in the (dashed line|y-axis|x-axis|vertical line|horizontal line)\.(?: Mark it ([A-Z])\.)? Write the (?:coordinates of (?:the image|[A-Z])|new coordinates)\.|(?:The (triangle|rectangle|square|shape) touches the line\. )?Reflect (?:the (triangle|rectangle|square|shape)|it) in the (dashed line|y-axis|x-axis|vertical line|horizontal line)\.( Draw it\.| Write the new vertices\.)?)$/.exec(w2))) {
       if (!gr || gr.odd) return null;
       const where = r[2] || r[6];
@@ -14679,13 +14696,14 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // blue with o.ans) · o.vals [[mark, text]]: the count, written on the marks · o.box: this label is the reading · o.find: look at the pointer ·
   // o.tour: 'hop' | 'vals' · o.f: another place for the pointer · o.zoom [a, b]
   function rsScene(S, F, o) {
-    o = o || {}; const n = S.n, L = S.labs, f = o.f != null ? o.f : S.f, ring = new Set(o.ring || []), big = k => L[k] != null, W0 = t => String(t).replace(/<[^>]*>/g, '').length;
-    const lab = k => { const l = L[k]; return l && !l.virt ? `${l.v < 0 ? '−' : ''}${fmt(Math.abs(l.v))}${l.u ? ' ' + l.u : ''}` : l && l.virt ? '0' : ''; }, labU = k => { const l = L[k]; return lab(k) + (l && !l.u && !l.virt && S.unit ? ' ' + S.unit : ''); };
+    o = o || {}; const n = S.n, f = o.f != null ? o.f : S.f, ring = new Set(o.ring || []), big = k => L[k] != null, W0 = t => String(t).replace(/<[^>]*>/g, '').length;
+    const L = F.end && o.zoom ? Object.assign({}, S.labs, { [F.end.k]: F.end.l }) : S.labs, lab = k => { const l = L[k]; return l && !l.virt ? `${l.v < 0 ? '−' : ''}${fmt(Math.abs(l.v))}${l.u ? ' ' + l.u : ''}` : l && l.virt ? '0' : ''; }, labU = k => { const l = L[k]; return lab(k) + (l && !l.u && !l.virt && S.unit ? ' ' + S.unit : ''); };
     const zoom = F.zoom, R4 = v => +(+v).toFixed(1), pill = (x, y, w, h, col) => `<rect x="${R4(x)}" y="${R4(y)}" width="${R4(w)}" height="${R4(h)}" rx="8" fill="${col === 'ans' ? '#fff' : '#FFE08A'}" stroke="${col === 'ans' ? BLUE : GOLD}" stroke-width="3"/>`;
     const arc = (d, wide) => `<path d="${d}" fill="none" stroke="${GOLD}" stroke-width="3.5"${wide ? ' marker-end="url(#cpaAh)"' : ''}/>`, gold = `stroke="${GOLD}" stroke-width="3.5" fill="none"`;
     const at = (i, x, y, w, h, s) => o.tour ? fdpG(i, R4(x), R4(y), R4(w), R4(h)) + fdpAt(i, s) : s, red = S.acol || RED;
     const hops = o.hop ? Array.from({ length: Math.round(Math.abs(o.hop.b - o.hop.a)) }, (_, i) => { const k = o.hop.back ? o.hop.b - i : o.hop.a + i; return { p: k, q: o.hop.back ? k - 1 : k + 1, lab: (o.hop.lab || [])[i] }; }) : [];
     const flagBox = (x, y, anchor) => { const t = String(o.flag), w = Math.max(44, W0(t) * 14.5 + 20), x0 = anchor === 'start' ? x : anchor === 'end' ? x - w : x - w / 2; return { x: x0, y: y - 20, w, h: 40, s: `<rect x="${R4(x0)}" y="${R4(y - 20)}" width="${R4(w)}" height="40" rx="8" fill="#fff" stroke="${o.ans ? BLUE : INK}" stroke-width="3"/>` + txt(R4(x0 + w / 2), R4(y + 1), t, { size: 25, fill: o.ans ? BLUE : INK }) + (o.tour === 'flag' ? fdpG(0, R4(x0 + 3), R4(y - 17), R4(w - 6), 34) : '') }; };
+    const flX = x => { const hw = Math.max(44, W0(o.flag) * 14.5 + 20) / 2 + 3; return Math.max(Math.min(F.x0 + 24, hw), Math.min(F.w - hw, x)); };
     // marks on a level line: X(k), the line at y; up: how far above it the arcs start
     const flat = (X, y, up, lo, hi, ptr) => { let s = ''; const sp = X(lo + 1) - X(lo), top = y - up, Lk = Object.keys(L).map(Number).filter(k => k >= lo && k <= hi);
       if (o.sum) { const [a, b, t] = o.sum, by = y + 88; s += `<path d="M${R4(X(a))} ${by - 9}V${by}H${R4(X(b))}V${by - 9}" ${gold}/>` + txt(R4((X(a) + X(b)) / 2), by + 20, t, { size: 23 }); }
@@ -14698,9 +14716,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (fx != null && ptr === 'arrow') s += `<path d="M${R4(fx)} ${top - 74}V${top - 24}" stroke="${red}" stroke-width="4.5" fill="none"/><path d="M${R4(fx)} ${top - 6}l-10 -19h20z" fill="${red}"/>`;
       else if (fx != null && o.flag != null) s += `<path d="M${R4(fx)} ${top - 74}V${top - 8}" stroke="${red}" stroke-width="2.5" stroke-dasharray="5 5" fill="none"/>`;
       void arcsOn;
-      const V = (o.vals || []).slice(); V.forEach(([k, t], i) => { const lastV = i === V.length - 1 && o.flag != null, own = big(k), fs = Math.min(22, (sp * (Number.isInteger(k) ? 1 : 1.2) - 4) / W0(t) / .6), w = W0(t) * fs * .62 + 8; let z = own ? '' : txt(R4(X(k)), y + 33, t, { size: R4(fs), fill: lastV && o.ans ? BLUE : INK }); let bx = own ? [X(k) - W0(labU(k)) * 7, y + 46, W0(labU(k)) * 14, 34] : [X(k) - w / 2, y + 18, w, 28];
-        if (lastV) { const fb = flagBox(Math.max(F.x0 + 24, Math.min(F.w - 40, X(k))), top - 94); z += fb.s; } s += o.tour === 'vals' ? at(i, bx[0], bx[1], bx[2], bx[3], z) : z; });
-      if (o.flag != null && !V.length && fx != null) s += flagBox(Math.max(F.x0 + 24, Math.min(F.w - 40, fx)), top - 94).s;
+      const V = (o.vals || []).slice(), vw = Math.max(0, ...V.map(v => W0(v[1]))) * 12.4 + 6, tight = V.length > 1 && V.every(v => Number.isInteger(v[0])) && vw > sp && vw <= 2 * sp;   // numbers too wide for one row: every second one goes a row lower
+      V.forEach(([k, t], i) => { const lastV = i === V.length - 1 && o.flag != null, own = big(k), fs0 = Math.min(22, (sp * (Number.isInteger(k) ? 1 : 1.2) - 4) / W0(t) / .6), two = tight && !own, fs = two ? 20 : fs0, dn = two && i % 2 ? 23 : 0, w = W0(t) * fs * .62 + 8; let z = own ? '' : txt(R4(X(k)), y + 33 + dn, t, { size: R4(fs), fill: lastV && o.ans ? BLUE : INK }); let bx = own ? [X(k) - W0(labU(k)) * 7, y + 46, W0(labU(k)) * 14, 34] : [X(k) - w / 2, y + 18 + dn, w, 28];
+        if (lastV) { const fb = flagBox(flX(X(k)), top - 94); z += fb.s; } s += o.tour === 'vals' ? at(i, bx[0], bx[1], bx[2], bx[3], z) : z; });
+      if (o.flag != null && !V.length && fx != null) s += flagBox(flX(fx), top - 94).s;
       return s; };
     const labelsFlat = (X, y, lo, hi, u) => { let s = ''; for (let k = lo; k <= hi; k++) s += `<line x1="${R4(X(k))}" x2="${R4(X(k))}" y1="${y - (F.th ? 0 : big(k) ? 15 : 10)}" y2="${y + (big(k) ? 48 : 13)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
       for (let k = lo; k <= hi; k++) if (big(k)) { const t = u ? labU(k) : lab(k), w = W0(t) * 14 + 14; if (ring.has(k) || o.box === k) s += pill(X(k) - w / 2, y + 48, w, 34, o.box === k ? 'ans' : ''); s += txt(R4(X(k)), y + 66, t, { size: 23, fill: o.box === k ? BLUE : INK }); } return s; };
@@ -14711,30 +14730,38 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       s += `<rect x="${cx - 95}" y="6" width="190" height="16" rx="8" fill="#c9d3de" stroke="${INK}" stroke-width="2.5"/><rect x="${cx - 12}" y="22" width="24" height="54" fill="#c9d3de" stroke="${INK}" stroke-width="2"/>`;
       s += `<circle cx="${cx}" cy="${cy}" r="${R + 14}" fill="#dfe6ee" stroke="${INK}" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
       if (o.zoom) { const [a, b] = o.zoom, [x1, y1] = P(a, R - 5), [x2, y2] = P(b, R - 5); s += `<path d="M${R4(x1)} ${R4(y1)}A${R - 5} ${R - 5} 0 ${(b - a) * S.d > 180 ? 1 : 0} 1 ${R4(x2)} ${R4(y2)}" fill="none" stroke="#FFD75E" stroke-width="13"/>`; }
-      for (let k = 0; k <= n; k++) { const [x1, y1] = P(k, R), [x2, y2] = P(k, big(k) ? R - 20 : R - 11); s += `<line x1="${R4(x1)}" y1="${R4(y1)}" x2="${R4(x2)}" y2="${R4(y2)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 1.6}"/>`;
-        if (big(k)) { const t = lab(k), l3 = W0(t) >= 3, [tx, ty] = P(k, l3 ? R - 46 : R - 38); if (ring.has(k) || o.box === k) s += pill(tx - (W0(t) * 6.6 + 7), ty - 16, W0(t) * 13.2 + 14, 32, o.box === k ? 'ans' : ''); s += txt(R4(tx), R4(ty), t, { size: W0(t) > 4 ? 16 : l3 ? 19 : 22, fill: o.box === k ? BLUE : INK }); } }
-      if (S.unit) s += txt(cx, cy + 50, S.unit, { size: 24, fill: '#555' });
+      // the pointer lies under the numbers: the number it points at is never crossed out
       if (!o.hide && f != null) { const [px, py] = P(f, R - 16); s += `<line x1="${cx}" y1="${cy}" x2="${R4(px)}" y2="${R4(py)}" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>`; if (o.find) { const [ax, ay] = P(f, R - 6); s += fdpG(0, R4(ax - 17), R4(ay - 17), 34, 34); } }
+      for (let k = 0; k <= n; k++) { const [x1, y1] = P(k, R), [x2, y2] = P(k, big(k) ? R - 20 : R - 11); s += `<line x1="${R4(x1)}" y1="${R4(y1)}" x2="${R4(x2)}" y2="${R4(y2)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 1.6}"/>`;
+        if (big(k)) { const t = lab(k), l3 = W0(t) >= 3, [tx, ty] = P(k, l3 ? R - 46 : R - 38); if (ring.has(k) || o.box === k) s += pill(tx - (W0(t) * 6.6 + 7), ty - 16, W0(t) * 13.2 + 14, 32, o.box === k ? 'ans' : ''); const tz = txt(R4(tx), R4(ty), t, { size: W0(t) > 4 ? 16 : l3 ? 19 : 22, fill: o.box === k ? BLUE : INK }); s += f === k && !o.hide && !ring.has(k) && o.box !== k ? halo(tz) : tz; } }
+      if (S.unit) s += txt(cx, cy + 50, S.unit, { size: 24, fill: '#555' });
       s += `<circle cx="${cx}" cy="${cy}" r="8" fill="${INK}"/>`;
       if (!zoom) return svg(F.w, cy + R + 66, s + cap(cx, cy + R + 44));
       const yb = 208, z0 = 368;
-      if (o.zoom) { const [a, b] = o.zoom, X = k => z0 + 34 + (k - a) * (F.w - z0 - 74) / (b - a); s += `<rect x="${z0}" y="${yb - 14}" width="${F.w - z0 - 8}" height="28" rx="8" fill="#FFF1C2" stroke="none"/><line x1="${X(a)}" x2="${X(b)}" y1="${yb}" y2="${yb}" stroke="${INK}" stroke-width="3.4"/>` + labelsFlat(X, yb, a, b, true) + flat(X, yb, 16, a, b, o.ptr ? 'arrow' : ''); }
+      if (o.zoom) { const [a, b] = o.zoom, mr = Math.max(50, W0(labU(b)) * 7 + 12), X = k => z0 + 48 + (k - a) * (F.w - z0 - 48 - mr) / (b - a); s += `<rect x="${z0}" y="${yb - 14}" width="${F.w - z0 - 8}" height="28" rx="8" fill="#FFF1C2" stroke="none"/><line x1="${X(a)}" x2="${X(b)}" y1="${yb}" y2="${yb}" stroke="${INK}" stroke-width="3.4"/>` + labelsFlat(X, yb, a, b, true) + flat(X, yb, 16, a, b, o.ptr ? 'arrow' : ''); }
       return svg(F.w, cy + R + 30, s + cap((z0 + F.w) / 2, yb + 148));
     }
+    if (S.orient === 'v' && F.zoom) {   // a jug with many small marks: the part between 2 labels drawn bigger beside it (the gold band shows which part)
+      const H = n * F.sp, yB = 34 + H, W = 130, lw = F.x0, Y = k => yB - k * F.sp, main = fdpIn(rsScene(S, Object.assign({}, F, { zoom: false, W }), { f: o.f, ring: o.ring, box: o.box, find: o.find, hide: o.hide })); let z = main;
+      if (o.zoom) { const [a, b] = o.zoom, m = b - a, sh = k => k - a, sp = Math.min(90, (H - 6) / m), y0 = 34 + (H + m * sp) / 2, x1 = F.x0 + W + lw + 56, labs = {}; for (const k in L) if (+k >= a && +k <= b) labs[k - a] = L[k];
+        const S2 = Object.assign({}, S, { n: m, labs, f: f == null ? null : f - a, zero: S.zero && !a, unit: '' }), sh1 = h => h && Object.assign({}, h, h.a != null ? { a: sh(h.a), b: sh(h.b) } : { k: sh(h.k) });
+        const o2 = Object.assign({}, o, { zoom: null, one: null, f: null, find: false, ring: (o.ring || []).filter(k => k >= a && k <= b).map(sh), hop: sh1(o.hop), half: sh1(o.half), sum: o.sum ? [sh(o.sum[0]), sh(o.sum[1]), o.sum[2]] : null, vals: o.vals ? o.vals.map(([k, t]) => [sh(k), t]) : null, box: o.box != null ? sh(o.box) : null });
+        z += `<rect x="${F.x0 + W - 13}" y="${R4(Y(b))}" width="13" height="${R4(Y(a) - Y(b))}" fill="#FFD75E" stroke="${GOLD}" stroke-width="2"/><path d="M${F.x0 + W} ${R4(Y(b))}L${x1 - lw + 4} ${R4(y0 - m * sp)}M${F.x0 + W} ${R4(Y(a))}L${x1 - lw + 4} ${R4(y0)}" stroke="${GOLD}" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>` + fdpIn(rsScene(S2, Object.assign({}, F, { zoom: false, sp, x0: x1, W: 170, y0, part: a > 0 }), o2)); }
+      return svg(F.w, yB + 66, z + cap(F.w / 2, yB + 46)); }
     if (S.orient === 'v') {
-      const th = S.thermo, sp = F.sp, x0 = F.x0, W = th ? 0 : 200, y0 = 34 + n * sp, Y = k => y0 - k * sp, dir = th ? -1 : 1, ax = th ? x0 - 24 : x0 + 44, out = th ? x0 + 118 : x0 + W + 16;
+      const th = S.thermo, sp = F.sp, x0 = F.x0, W = th ? 0 : F.W || 200, y0 = F.y0 || 34 + n * sp, Y = k => y0 - k * sp, dir = th ? -1 : 1, ax = th ? x0 - 24 : x0 + 44, out = th ? x0 + 118 : x0 + W + 16;
       if (th) { const yB = y0 + 44; s += `<rect x="${x0 - 17}" y="${Y(n) - 24}" width="34" height="${yB - Y(n) + 4}" rx="17" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="${x0}" cy="${yB}" r="28" fill="${RED}" stroke="${INK}" stroke-width="3"/>`;
         if (!o.hide && f != null) s += `<rect x="${x0 - 8}" y="${R4(Y(f))}" width="16" height="${R4(yB - Y(f))}" fill="${RED}"/>`;
         for (let k = 0; k <= n; k++) s += `<line x1="${x0 + 17}" x2="${x0 + 17 + (big(k) ? 28 : 16)}" y1="${R4(Y(k))}" y2="${R4(Y(k))}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
         if (S.unit) s += txt(x0 + 66, 12, S.unit, { size: 22, fill: '#555' }); }
-      else { if (f != null && !o.hide) s += `<rect x="${x0}" y="${R4(Y(f))}" width="${W}" height="${R4(f * sp)}" fill="#9fd0f2"/><line x1="${x0}" x2="${x0 + W}" y1="${R4(Y(f))}" y2="${R4(Y(f))}" stroke="#2f7fc0" stroke-width="3"/>`;
-        s += `<path d="M${x0 - 8} ${Y(n) - 22}L${x0} ${Y(n) - 8}L${x0} ${y0}L${x0 + W} ${y0}L${x0 + W} ${Y(n) - 14}" fill="none" stroke="${INK}" stroke-width="4"/>`;
+      else { if (f != null && !o.hide) s += `<rect x="${x0}" y="${R4(Y(f))}" width="${W}" height="${R4(f * sp + (F.part ? 14 : 0))}" fill="#9fd0f2"/><line x1="${x0}" x2="${x0 + W}" y1="${R4(Y(f))}" y2="${R4(Y(f))}" stroke="#2f7fc0" stroke-width="3"/>`;
+        s += F.y0 ? `<path d="M${x0} ${Y(n) - 14}V${y0 + (F.part ? 14 : 0)}${F.part ? 'M' : 'L'}${x0 + W} ${y0 + (F.part ? 14 : 0)}V${Y(n) - 14}" fill="none" stroke="${INK}" stroke-width="4"/>` : `<path d="M${x0 - 8} ${Y(n) - 22}L${x0} ${Y(n) - 8}L${x0} ${y0}L${x0 + W} ${y0}L${x0 + W} ${Y(n) - 14}" fill="none" stroke="${INK}" stroke-width="4"/>`;
         for (let k = S.zero ? 1 : 0; k <= n; k++) s += `<line x1="${x0}" x2="${x0 + (big(k) ? 40 : 22)}" y1="${R4(Y(k))}" y2="${R4(Y(k))}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
         if (S.unit && !Object.values(L).some(l => l.u)) s += txt(x0 + W - 12, y0 - 20, S.unit, { size: 24, fill: '#555', anchor: 'end' }); }
       for (const k in L) { const t = lab(k), w = W0(t) * 14.5 + 14, X1 = th ? x0 + 50 : x0 - 12; if (ring.has(+k) || o.box === +k) s += pill(th ? X1 - 7 : X1 - w + 7, Y(k) - 17, w, 34, o.box === +k ? 'ans' : ''); s += txt(X1, R4(Y(k) + 1), t, { size: 24, anchor: th ? 'start' : 'end', fill: o.box === +k ? BLUE : INK }); }
       if (o.find && f != null) s += th ? fdpG(0, x0 - 15, R4(Y(f) - 15), 30, 30) : fdpG(0, x0 + 4, R4(Y(f) - 9), W - 8, 18);
       if (o.sum) { const [a, b, t] = o.sum, bx = out + (F.wide ? 130 : 0); s += `<path d="M${bx - 9} ${R4(Y(a))}H${bx}V${R4(Y(b))}H${bx - 9}" ${gold}/>` + txt(bx + 12, R4((Y(a) + Y(b)) / 2 + 1), t, { size: 23, anchor: 'start' }); }
-      const nx = th ? -46 : 46, fz = Math.min(21, sp * .72);
+      const nx = th ? -46 : 46, fz = Math.min(F.y0 ? 27 : 21, sp * .72);
       hops.forEach((h, i) => { const xs = ax + (o.hop.go ? 6 * dir : 0), up = h.q > h.p, ya = Y(h.p) + (up ? -3 : 3), yb = Y(h.q) + (up ? 4 : -4);
         s += arc(`M${xs} ${R4(ya)}Q${xs + dir * 30} ${R4((ya + yb) / 2)} ${xs} ${R4(yb)}`, sp >= 26); if (h.lab != null) { const t = halo(txt(xs + nx - dir * 14, R4((ya + yb) / 2 + 1), h.lab, { size: R4(fz), fill: GOLD, anchor: th ? 'end' : 'start' })), w = Math.max(26, W0(h.lab) * fz * .62) + 26; s += o.tour === 'hop' ? at(i, th ? xs - w - 12 : xs - 2, Math.min(ya, yb) + 1, w + 14, Math.abs(ya - yb) - 2, t) : t; } });
       if (o.half) { const h = o.half; [[h.k, h.k + h.w, h.lab], [h.k + h.w, h.k + 2 * h.w, h.lab2]].forEach(([a, b, t], i) => { if (i && !h.two) return; const xs = ax + 6 * dir, ya = Y(a) - 2, yb = Y(b) + 3; s += `<path d="M${xs} ${R4(ya)}Q${xs + dir * 26} ${R4((ya + yb) / 2)} ${xs} ${R4(yb)}" ${gold}${h.w * sp < 26 ? '' : ' marker-end="url(#cpaAh)"'}/>`; if (t && !(i && h.w * sp < 26)) s += halo(txt(xs + dir * 22, R4((ya + yb) / 2 + 1), t, { size: R4(Math.max(17, Math.min(21, h.w * sp * .8))), fill: GOLD, anchor: th ? 'end' : 'start' })); }); }
@@ -14763,9 +14790,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const zA = [ka, kb], zB = askInt || onLab ? zA : k0 >= ka && S.f <= kb && !back ? zA : back ? [Math.min(ka, Math.floor(S.f)), k0] : [k0, nx != null ? nx : Math.min(n, Math.ceil(S.f) + 1)];
     const G = { th: S.thermo && S.orient === 'h', plain: onLab && !blankInt, zoom: false, x0: 0, w: 600, sp: 0, wide: formA };
     if (S.orient === 'dial') { G.zoom = !G.plain; if (G.zoom) { G.w = 830; G.x0 = 368; } }
-    else if (S.orient === 'v') { G.sp = S.thermo ? Math.max(22, Math.min(40, 340 / n)) : Math.max(24, Math.min(formA || hs ? 90 : 60, 400 / n)); const lw = Math.max(...Object.values(L).map(l => (fmt(Math.abs(l.v)) + (l.u ? ' ' + l.u : '') + (l.v < 0 ? '-' : '')).length)) * 15; G.x0 = S.thermo ? 170 : Math.max(70, lw + 26); G.w = S.thermo ? G.x0 + 300 : G.x0 + 200 + (G.plain ? 40 : 170) + (formA ? 130 : 0); }
+    else if (S.orient === 'v') { G.sp = S.thermo ? Math.max(22, Math.min(40, 340 / n)) : Math.max(24, Math.min(formA || hs ? 90 : 60, 400 / n)); const lw = Math.max(...Object.values(L).map(l => (fmt(Math.abs(l.v)) + (l.u ? ' ' + l.u : '') + (l.v < 0 ? '-' : '')).length)) * 15; G.x0 = S.thermo ? 170 : Math.max(70, lw + 26); G.w = S.thermo ? G.x0 + 300 : G.x0 + 200 + (G.plain ? 40 : 170) + (formA ? 130 : 0);
+      if (!S.thermo && n > 15 && !G.plain) { const lk = Object.keys(L).map(Number).sort((a, b) => a - b), lg = Math.min(...lk.slice(1).map((k, i) => k - lk[i])); G.zoom = true; G.sp = Math.min(24, Math.max(300 / n, 36 / lg)); G.w = G.x0 * 2 + 130 + 56 + 170 + (askInt ? 100 : 190) + (formA ? 130 : 0); } }
     else { G.x0 = S.thermo ? 92 : 44; G.sp = Math.max(S.thermo ? 22 : 20, Math.min(110, 530 / n)); G.w = G.x0 + n * G.sp + (S.thermo ? 84 : 56);
       const wide = Math.max(1, ...(!askInt && !onLab && !formA ? Array.from({ length: Math.ceil(cnt) }, (_, i) => F((past ? 0 : q.val(k0)) + (back ? -1 : 1) * (i + 1) * st).length) : [F(st).length])); G.zoom = !G.plain && G.sp < Math.max(30, wide * 11 + 4); if (G.zoom) G.w = Math.max(G.w, 600); }
+    // a dial goes all the way round: past the last label the bigger line ends at the full turn (400 g, 450 g, 500 g)
+    if (S.orient === 'dial' && zB[0] === k0 && nx == null && !askInt && !onLab && !back && k0 + gap === n + 1 && Math.abs((n + 1) * S.d - 360) < 3) { const l = L[k0], d = l.v - (L[k0 - gap] || { v: NaN }).v; if (d > 0) { zB[1] = n + 1; G.end = { k: n + 1, l: Object.assign({}, l, { v: l.v + d }) }; } }
     const Z = z => G.zoom ? { zoom: z } : {}, pic = o => rsScene(S, G, o), rng = m => Array.from({ length: m }, (_, i) => i + 1), one = v => `1 ${blankInt || askInt ? iw : 'step'} = ${v}`, half = F(formA ? cnt * st : st / 2);
     const steps = (o, z) => pic(Object.assign({ hop: { a: ka, b: kb, lab: rng(gap) }, ring: [ka, kb], hide: askInt }, Z(z || zA), o)), known = !blankInt && !askInt;
     const go = (o, m) => pic(Object.assign({ hop: { a: back ? k0 - m : k0, b: back ? k0 : k0 + m, lab: rng(m), go: true, back }, ring: [k0], ptr: true, one: known ? one(uu(F(st))) : one('?') }, Z(zB), o));
@@ -14934,7 +14964,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (onLab && !blankInt) see = [...cntSteps, { text: soTxt }];
     else if (formA) see = [...cntSteps, { text: soTxt }];
     else see = [...first(), { text: valTxt }, ...cntSteps, { text: soTxt }];
-    const past = !!blanks && V.k > 1 && !onLab, rv = V.v[k0] + (back ? -1 : 1) * cnt * st, reading = onLab ? lab(S.f) : past ? `${F(Math.floor(rv / 1000))}\u00a0${/kg/.test(blanks) ? 'kg' : 'L'} ${uu(F(rv % 1000))}` : uu(F(rv));
+    const ansU = !blanks && V.k > 1 && !onLab && V.v[k0] >= 1000 && !/\b(?:g|mL|kg|L|grams|milliliters)\b/.test(w) ? (V.unit === 'g' ? 'kg' : 'L') : '';   // no unit is asked for and the scale says kg: read it as 1 kg 400 g
+    const past = (!!blanks || !!ansU) && V.k > 1 && !onLab, rv = V.v[k0] + (back ? -1 : 1) * cnt * st, reading = onLab ? lab(S.f) : past ? `${F(Math.floor(rv / 1000))}\u00a0${/kg/.test(blanks || ansU) ? 'kg' : 'L'} ${uu(F(rv % 1000))}` : uu(F(rv));
     const d = draw({ nx: nx0, cnt, back, formA, onLab, blankInt, past, what, reading });
     if (quick) {
       const qc = onLab || formA ? cntSteps.map(x => x.text).join(' ') : `${blankInt ? `${stepTxt} Find what 1 step is worth.` : `Each step is ${uu(F(st))}.`} ${cntSteps.map(x => x.text).join(' ')}`;
@@ -17840,7 +17871,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // full (360° round it), split, path [{from, q, r}], start, end, ring, eq, cap, line
   const iaBM = `<defs><marker id="iaBh" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f6fd1"/></marker><marker id="iaGh" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="${GOLD}"/></marker></defs>`;
   function iaRing(D, z) {
-    const cx = 320, R = 112, cy = D.face === 'plain' ? 146 : 164, P = (a, r) => [+(cx + r * Math.sin(iaR3(a))).toFixed(1), +(cy - r * Math.cos(iaR3(a))).toFixed(1)], tl = [], cw = D.cw || 1; let s = iaBM + `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="#9aa3ad" stroke-width="3"/>`;
+    const cx = 320, R = 112, cy = D.face === 'plain' ? 146 : 164, P = (a, r) => [+(cx + r * Math.sin(iaR3(a))).toFixed(1), +(cy - r * Math.cos(iaR3(a))).toFixed(1)], tl = [], cw = D.cw || 1, fo = D.face === 'clock' ? 40 : 16; let s = iaBM + `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="#9aa3ad" stroke-width="3"/>`;
     const trk = (a, b, r) => { const n = Math.max(4, Math.round(Math.abs(b - a) / 5)); return 'M' + Array.from({ length: n + 1 }, (_, i) => P(a + (b - a) * i / n, r).join(' ')).join('L'); };
     const COLS = ['#D6E6FA', '#FCE3C5', '#D5EFDA', '#EBDCF7'], INKS = [BLUE, '#B35C00', '#2E7D32', '#6A1B9A'], qa = k => { const a = (z.s0 != null ? z.s0 : D.s0) * 90 + cw * k * 90; return [a, a + cw * 90]; };
     for (let k = 0; k < z.n; k++) { const [a, b] = qa(k); s += `<path d="M${cx} ${cy}L${trk(a, b, R).slice(1)}Z" fill="${COLS[k % 4]}" stroke="${INKS[k % 4]}" stroke-width="2"/>`; }
@@ -17851,7 +17882,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const t = z.lab === '90' ? '90°' : z.lab === 'num' ? (h ? '?' : String(k + 1)) : z.lab === '?' ? '?' : ''; if (t) { const p = P(m, R * .64), q = txt(p[0], p[1], t, { size: 25, w: 800, fill: z.fin && (z.ansLab || z.hold && k === z.n - 1) ? BLUE : col }); s += z.labT ? fdpAt(tl.length + k, q) : q; } }
     if (z.nT) for (let k = 0; k < z.n; k++) { const [a, b] = qa(k); tl.push(iaBox([[cx, cy], P(a, R), P(b, R), P((a + b) / 2, R)], -4)); }
     if (z.qT) for (let k = 0; k < 4; k++) tl.push(iaBox([[cx, cy], P(k * 90, R), P(k * 90 + 90, R)], -4));
-    if (z.full) s += `<path d="${trk(0, 350, R + 16)}" fill="none" stroke="#2f6fd1" stroke-width="4.5" marker-end="url(#iaBh)"/>` + txt(P(48, R + 56)[0], P(48, R + 44)[1], '360°', { size: 25, fill: '#2f6fd1' });
+    if (z.full) s += `<path d="${trk(0, 350, R + fo)}" fill="none" stroke="#2f6fd1" stroke-width="4.5" marker-end="url(#iaBh)"/>` + txt(P(48, R + 40 + fo)[0], P(48, R + 28 + fo)[1], '360°', { size: 25, fill: '#2f6fd1' });
     if (D.face === 'letters') IA_LET.forEach((l, i) => { const p = P(i * 90, R + 24), on = (z.ring || []).includes(i), bl = z.fin && (D.ends || []).includes(i); if (on || bl) s += `<circle cx="${p[0]}" cy="${p[1]}" r="20" fill="${bl ? '#E3EEFB' : '#FFF6DA'}" stroke="${bl ? BLUE : GOLD}" stroke-width="3.5"/>`; s += txt(p[0], p[1] + 1, l, { size: 27, w: 800, fill: bl ? BLUE : INK }); });
     if (D.face === 'clock') for (let n = 1; n <= 12; n++) { const p = P(n * 30, R + 20); s += txt(p[0], p[1], n, { size: 22, w: n % 3 ? 500 : 800 }); }
     (z.path || []).forEach((p, i) => { const r = R - 14 - i * 16, a = p.from * 90, b = a + p.q * 90 - Math.sign(p.q) * 5; s += `<path d="${trk(a, b, r)}" fill="none" stroke="${i ? GOLD : '#2f6fd1'}" stroke-width="5.5" marker-end="url(#${i ? 'iaGh' : 'iaBh'})"/>`; if (z.pT) tl.push(iaBox(Array.from({ length: 9 }, (_, j) => P(a + (b - a) * j / 8, r)), 10)); });
@@ -17863,10 +17894,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     s += `<circle cx="${cx}" cy="${cy}" r="6" fill="${INK}"/>`;
     (z.aT || []).forEach(i => tl.push(iaBox([[cx, cy], P(i * 90, R * .74)], 18))); (z.lT || []).forEach(i => tl.push(iaBox([P(i * 90, R + 24)], 19)));
     if (z.clk) { const x = 556, y = 74, r = 50, c = a => [(x + r * Math.sin(iaR3(a))).toFixed(1), (y - r * Math.cos(iaR3(a))).toFixed(1)]; s += `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${INK}" stroke-width="3"/>` + [12, 3, 6, 9].map(n => txt((x + 37 * Math.sin(iaR3(n * 30))).toFixed(1), (y - 37 * Math.cos(iaR3(n * 30))).toFixed(1), n, { size: 15 })).join('') + `<path d="M${Array.from({ length: 15 }, (_, i) => { const a = iaR3(20 + i * 10); return `${(x + 62 * Math.sin(a)).toFixed(1)} ${(y - 62 * Math.cos(a)).toFixed(1)}`; }).join('L')}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#iaGh)"/>` + txt(x, y + 82, 'clockwise', { size: 18, fill: IA_ASK }); void c; if (z.clkT) tl.push([x - 56, y - 56, 126, 152]); }
-    let y = cy + R + (D.face === 'plain' ? 42 : 50); if (z.eq) s += iaEq(320, y + 4, z.eq[0], z.eq[1], z.fin); if (z.eq2) s += iaEq(320, y + 40, z.eq2[0], z.eq2[1], z.fin);
+    let y = cy + R + (D.face === 'plain' ? 42 : 61);   // clear of the ringed letter and of the clock numbers if (z.eq) s += iaEq(320, y + 4, z.eq[0], z.eq[1], z.fin); if (z.eq2) s += iaEq(320, y + 40, z.eq2[0], z.eq2[1], z.fin);
     if (z.cap && z.fin) z.cap.forEach((c, i) => { s += txt(320, y + 4 + (z.eq ? 38 : 0) + i * 34, c, { size: 26, w: 800, fill: BLUE }); });
     tl.forEach((b, i) => { s += fdpG(i, ...b.map(v => +(+v).toFixed(1))); });
-    return svg(640, Math.round(y + 26 + ((D.rows || 1) - 1) * 36), s);
+    return svg(640, Math.round(y + (D.face === 'plain' ? 26 : 20) + ((D.rows || 1) - 1) * 36), s);
   }
   const IA_TN = ['', 'quarter turn', 'half turn', 'three-quarter turn', 'full turn'];
   // what one step adds to the circle
@@ -20855,7 +20886,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // the hops, one a square
     let p = q.th && q.th.at.slice(); (s.legs || []).forEach((L, i) => { const v = D[L[1]]; for (let j = 1; j <= L[0]; j++) { const a = cc(p), n = [p[0] + v[0], p[1] + v[1]], b = cc(n), h = G.c * k / 2, dn = wide && i > 0;
       if (v[0]) { const y = dn ? Y(G.y + G.c) + 6 : wide ? gy - 4 : a[1] - h * .5, z = dn ? 1 : -1, pk = wide ? 46 : 36; g += `<path d="M${pdF(a[0] + v[0] * 5)} ${pdF(y)}Q${pdF((a[0] + b[0]) / 2)} ${pdF(y + z * pk)} ${pdF(b[0] - v[0] * 5)} ${pdF(y)}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + (wide ? '' : `<rect x="${pdF((a[0] + b[0]) / 2 - 10)}" y="${pdF(y - 48)}" width="20" height="24" rx="5" fill="#fff"/>`) + txt(pdF((a[0] + b[0]) / 2), pdF(y + z * (wide ? 42 : 36)), j, { size: 27, w: 800, fill: PD_BR }); }
-      else { const x = a[0] + h * .5; g += `<path d="M${pdF(x)} ${pdF(a[1] + v[1] * 5)}Q${pdF(x + 36)} ${pdF((a[1] + b[1]) / 2)} ${pdF(x)} ${pdF(b[1] - v[1] * 5)}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#cpaAh)"/>` + `<rect x="${pdF(x + 24)}" y="${pdF((a[1] + b[1]) / 2 - 12)}" width="20" height="24" rx="5" fill="#fff"/>` + txt(pdF(x + 34), pdF((a[1] + b[1]) / 2 + 1), j, { size: 25, w: 800, fill: PD_BR }); }
+      else { const sd = i && s.legs[i - 1][1] === 'left' ? -1 : 1, x = a[0] + sd * h * .5; g += `<path d="M${pdF(x)} ${pdF(a[1] + v[1] * 5)}Q${pdF(x + sd * 36)} ${pdF((a[1] + b[1]) / 2)} ${pdF(x)} ${pdF(b[1] - v[1] * 5)}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#cpaAh)"/>` + `<rect x="${pdF(x + sd * 34 - 10)}" y="${pdF((a[1] + b[1]) / 2 - 12)}" width="20" height="24" rx="5" fill="#fff"/>` + txt(pdF(x + sd * 34), pdF((a[1] + b[1]) / 2 + 1), j, { size: 25, w: 800, fill: PD_BR }); }
       p = n; } });
     // the place for the drawing
     (s.space || []).forEach(z => { const d = { above: 'up', below: 'down', under: 'down' }[z.d] || z.d, v = D[d], b = G ? B(cel([q.Y.at[0] + v[0], q.Y.at[1] + v[1]]), -5) : (() => { const o = B(q.Y.b, 0), w = o[2] - o[0], h = Math.min(o[3] - o[1], 90), cx = (o[0] + o[2]) / 2, y = v[1] > 0 ? o[3] + 14 : o[1] - 14 - h; return [cx - h / 2 - 8, y, cx + h / 2 + 8, y + h]; })();
@@ -20897,7 +20928,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (q.draw) q.line = () => null;
       else if (/Complete the moves/.test(t) && (f = /So write (\d) squares? (\w+), then (\d) squares? (\w+)/.exec(Z) || /squares (\w+) squares (\w+)()()/.exec(t))) { const [d1, d2] = f[3] ? [f[2], f[4]] : [f[1], f[2]]; q.stack = true; q.line = s => [[[s.word && f[1]], `squares ${d1}`], [[s.word && f[3]], `squares ${d2}`]]; }
       else { const nz = (/(\d) squares?/.exec(Z) || (/(\d)/.exec(Z)) || [])[1], dz = (/\b(left|right|up|down)\b/.exec(Z.replace(/^So write \d and /, '')) || [])[1], wz = (/(forward|backward)/.exec(Z) || [])[1], askD = /Circle the direction/.test(t), gv = (/moves (\d) square/.exec(t) || [])[1], hd = (/squares (?:does it move to the )?(left|right|down|up)\b/.exec(t) || [])[1], fwd = /move forwards\?|moves forwards to/.test(t);
-        q.line = s => nn && fw ? [[s.word && wz + 's'], [s.word && nz], 'squares'] : fw ? (L => q.stack ? L.map(z => [z]) : L)(['It moves' + (gv ? ` ${gv} square` : ''), [s.word && wz + 's']]) : askD && nn ? [[s.word && nz], 'squares', [s.word && dz]] : askD ? [q.to ? 'It moves' : '', [s.word && dz]].filter(Boolean) : [[s.word && nz], 'squares' + (hd ? ' ' + (/^(left|right)$/.test(hd) ? hd : hd) : fwd ? ' forward' : '')]; }
+        q.line = s => nn && fw && !(gv && !/How many/.test(t)) ? [[s.word && wz + 's'], [s.word && nz], 'squares'] : fw ? (L => q.stack ? L.map(z => [z]) : L)(['It moves' + (gv ? ` ${gv} square${pdS(+gv)}` : ''), [s.word && wz + 's']]) : askD && nn ? [[s.word && nz], 'squares', [s.word && dz]] : askD ? [q.to ? 'It moves' : '', [s.word && dz]].filter(Boolean) : [[s.word && nz], 'squares' + (hd ? ' ' + (/^(left|right)$/.test(hd) ? hd : hd) : fwd ? ' forward' : '')]; }
       if (fw && !nn && C.vb[2] < C.vb[3]) q.stack = true; if (!C.grid || q.th.at == null) return null; return q; }
     return null;
   }
@@ -20932,7 +20963,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   }
   // ---- turns: the circle in 4 quarters, a gold curve and a number for each quarter turn
   function pdTurn(q, s) {
-    const solo = q.mode === 'solo' || q.mode === 'own', cx = solo ? 250 : q.mode === 'pick' ? 200 : 420, cy = 172, R = solo ? 124 : 108, U = 'NESW', rd = a => a * Math.PI / 180, P = (a, r) => [cx + r * Math.sin(rd(a)), cy - r * Math.cos(rd(a))], pt = p => `${pdF(p[0])} ${pdF(p[1])}`, col = solo ? 610 : q.mode === 'pick' ? 590 : 672;
+    const solo = q.mode === 'solo' || q.mode === 'own', two = q.two && q.mode === 'card', cx = solo ? 250 : q.mode === 'pick' ? 200 : two ? 400 : 420, cy = 172, R = solo ? 124 : 108, U = 'NESW', rd = a => a * Math.PI / 180, P = (a, r) => [cx + r * Math.sin(rd(a)), cy - r * Math.cos(rd(a))], pt = p => `${pdF(p[0])} ${pdF(p[1])}`, col = solo ? 610 : q.mode === 'pick' ? 590 : 672;
     let g = pdDefs;
     if (q.mode === 'own') { const [vx, vy, vw, vh] = q.card.vb, k = 300 / Math.max(vw, vh); g += `<g transform="translate(${pdF(250 - vw * k / 2 - vx * k)} ${pdF(172 - vh * k / 2 - vy * k)}) scale(${k.toFixed(3)})">${q.card.inner}</g>` + (s.tour || []).map((z, i) => fdpG(i, z === 'w' ? 485 : 110, z === 'w' ? 236 : 30, z === 'w' ? 250 : 280, z === 'w' ? 64 : 284)).join(''); }
     if (q.mode === 'card') { const [vx, vy, vw, vh] = q.card.vb, nl = q.st === 3 || q.en === 3 && !q.after, k = Math.min((nl ? 222 : 270) / vw, 230 / vh, 1.25), ox = (nl ? 116 : 140) - vw * k / 2, oy = 160 - vh * k / 2; g += `<g transform="translate(${pdF(ox - vx * k)} ${pdF(oy - vy * k)}) scale(${k.toFixed(3)})">${q.card.inner}${s.word && q.put ? q.put : ''}</g>`; }
@@ -20954,8 +20985,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     (s.tour || []).forEach((z, i) => { if (z === 's' || z === 'e') { const d = z === 's' ? q.st : q.en, p = P(d * 90, q.let_ ? R + 24 : q.clock ? R - 20 : R * .55), w = q.let_ || q.clock ? 20 : 34; g += fdpG(i, pdF(p[0] - w), pdF(p[1] - w), 2 * w, 2 * w); } else if (z >= 0) { const m = P(z * 90 + 45, R * .56), w = R * .4; g += fdpG(i, pdF(m[0] - w), pdF(m[1] - w), pdF(2 * w), pdF(2 * w)); } else if (z === 'w' && !q.mk) g += fdpG(i, col - 110, solo ? 236 : 206, 220, 96); });
     }
     // the way clock hands go, and the other way
-    const mini = (x, w) => { const y = 74, r = 40, u = (a, z) => [x + z * Math.sin(rd(a)), y - z * Math.cos(rd(a))], f = w > 0 ? 1 : 0; return `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${INK}" stroke-width="3"/>` + [[12, 0], [3, 90], [6, 180], [9, 270]].map(([n, a]) => txt(pdF(u(a, r - 12)[0]), pdF(u(a, r - 12)[1] + 1), n, { size: 15 })).join('') + `<path d="M${x} ${y}V${y - 20}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/><path d="M${pt(u(w * 12, r + 12))}A${r + 12} ${r + 12} 0 0 ${f} ${pt(u(w * 105, r + 12))}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + txt(x, y + 70, w > 0 ? 'clockwise' : 'counterclockwise', { size: 21, fill: PD_BR }); };
-    const W = s.way || []; if (W.length > 1) g += mini(col - 110, 1) + mini(col + 85, -1); else if (W.length) g += mini(col, W[0]);
+    const W = s.way || [], mini = (x, w) => { const y = 74, r = 40, u = (a, z) => [x + z * Math.sin(rd(a)), y - z * Math.cos(rd(a))], f = w > 0 ? 1 : 0; return `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${INK}" stroke-width="3"/>` + [[12, 0], [3, 90], [6, 180], [9, 270]].map(([n, a]) => txt(pdF(u(a, r - 12)[0]), pdF(u(a, r - 12)[1] + 1), n, { size: 15 })).join('') + `<path d="M${x} ${y}V${y - 20}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/><path d="M${pt(u(w * 12, r + 12))}A${r + 12} ${r + 12} 0 0 ${f} ${pt(u(w * 105, r + 12))}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + txt(x, y + 70, w > 0 ? 'clockwise' : 'counterclockwise', { size: two ? 18 : 21, fill: PD_BR }); };
+    if (W.length > 1) g += two ? mini(562, 1) + mini(710, -1) : mini(col - 110, 1) + mini(col + 85, -1);   // both words inside the picture, clear of the circle else if (W.length) g += mini(col, W[0]);
     if (s.def && q.mode !== 'pick') g += txt(col, solo ? 192 : q.ans.length > 1 ? 322 : 296, s.def, { size: solo ? (s.def.length > 26 ? 21 : 24) : 20, fill: PD_BR });
     if (q.mode !== 'pick' && !q.mk) { const a = q.ans, y = solo ? 238 : 214; g += `<rect x="${col - 125}" y="${y}" width="250" height="${a.length > 1 ? 88 : 60}" rx="12" fill="#fff" stroke="${s.word ? BLUE : GOLD}" stroke-width="${s.word ? 4 : 3}"/>` + (s.word ? a.map((z, i) => txt(col, y + (a.length > 1 ? 26 : 31) + i * 37, z, { size: Math.min(29, Math.floor(225 / (z.length * .52))), w: 800, fill: BLUE })).join('') : txt(col, y + (a.length > 1 ? 45 : 31), '?', { size: 32, w: 800, fill: PD_BR })); }
     return svg(800, 340, g);
@@ -20988,6 +21019,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const v = [...d.children].filter(x => x.tagName.toLowerCase() === 'svg'), p = v[0] && v[0].querySelector('polygon'); if (v.length < 2 || !p) return ''; return `<g transform="translate(${v[1].getAttribute('x')} ${v[1].getAttribute('y')}) rotate(${a} 58 58)">${p.outerHTML}</g>`;
   }
   function pdTurnS(q, S, see) {
+    q.two = q.two || /\bClockwise (?:is|,)|way clock hands go/i.test(S.join(' ')) && /Counterclockwise is|other way/i.test(S.join(' '));
     const out = [], nL = S.length - 1; let st = { way: [], tags: true, n: 0 };
     S.forEach((x, k) => { const n = Object.assign({}, st, { tour: null, way: st.way.slice() }), last = k === nL && !see, w = v => { if (!n.way.includes(v)) n.way.push(v); };
       if (last) { n.word = 1; if (!n.n && !q.D) n.n = q.q; if (q.after) n.pencil = null; out.push(st = n); return; }
@@ -21007,7 +21039,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // ---- a row of shapes that turn: a curve from one shape to the next with the name of the turn
   function pdRow(q, s) {
     const [vx, vy, vw, vh] = q.card.vb, k = Math.min(770 / vw, 1.62), ox = 400 - vw * k / 2, oy = q.ans ? 66 : 84, X = i => ox + (q.c[i].x - vx) * k, h = q.w * k / 2, top = oy + (q.y0 - vy) * k, bot = top + q.w * k; let g = pdDefs + `<g transform="translate(${pdF(ox - vx * k)} ${pdF(oy - vy * k)}) scale(${k.toFixed(3)})">${q.card.inner}${(s.put || []).map(i => q.put[i] || '').join('')}</g>`;
-    (s.dir || []).forEach((d, i) => { if (d) g += txt(pdF(X(i)), pdF(bot + 20), d, { size: 26, fill: PD_BR }); });
+    (s.dir || []).forEach((d, i) => { if (d) g += txt(pdF(X(i)), pdF(bot + 20), d, { size: 26, fill: s.word && q.empty.includes(i) ? BLUE : PD_BR }); });
     (s.arc || []).forEach(([a, b, w]) => { const x0 = X(a) + 10, x1 = X(b) - 10, y = top - 4, far = b - a > 1; if (far && a % 2) { const v = bot + 36; g += `<path d="M${pdF(x0)} ${pdF(v)}Q${pdF((x0 + x1) / 2)} ${pdF(v + 60)} ${pdF(x1)} ${pdF(v)}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + txt(pdF((x0 + x1) / 2), pdF(v + 50), w, { size: 22, fill: PD_BR }); return; } g += `<path d="M${pdF(x0)} ${pdF(y)}Q${pdF((x0 + x1) / 2)} ${pdF(y - (far ? 74 : 44))} ${pdF(x1)} ${pdF(y)}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + txt(pdF((x0 + x1) / 2), pdF(y - (far ? 54 : 40)), w, { size: k * 118 < 150 ? 20 : 24, fill: PD_BR }); });
     (s.tour || []).forEach((i, j) => { g += fdpG(j, pdF(X(i) - h), pdF(top), pdF(2 * h), pdF(2 * h)); }); (s.gold || []).forEach(i => { g += pdRing([X(i) - h, top, X(i) + h, bot], GOLD); });
     if (s.word) q.empty.forEach(i => { g += pdRing([X(i) - h, top, X(i) + h, bot], BLUE, 6); });
@@ -21022,7 +21054,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function pdRowS(q, S, see) {
     const out = [], nL = S.length - 1, N = q.c.length - q.empty.length; let st = { arc: [], dir: [], put: [], gold: [] };
     S.forEach((x, k) => { const n = Object.assign({}, st, { tour: null, arc: st.arc.slice(), dir: st.dir.slice(), put: st.put.slice(), gold: [] }), last = k === nL && !see, arc = (a, w) => { const b = a + q.step; if (a < 0 || b >= q.c.length) return; const i = n.arc.findIndex(z => z[0] === a); if (i < 0) n.arc.push([a, b, w || q.nm]); }; let m;
-      if (last) { n.word = 1; n.put = q.empty.slice(); q.empty.forEach(i => arc(i - q.step)); out.push(st = n); return; }
+      if (last) { n.word = 1; n.put = q.empty.slice(); q.empty.forEach(i => arc(i - q.step));
+        if (q.step === 1 && n.arc.length && /each time/.test(x)) for (let i = 0; i < N - 1; i++) arc(i);   // the same turn each time: every turn has its curve
+        q.empty.forEach(i => { const u = PD_UD.indexOf(n.dir[i - q.step]); if (u >= 0) n.dir[i] = PD_UD[(u + q.sg * q.n + 8) % 4]; }); out.push(st = n); return; }
       if (see) { n.tour = k ? (/shape 2 to shape 3/.test(x) ? [1, 2] : /matches shape 2/.test(x) ? [0, 1] : [N - 1]) : /Lay it on shape 1/.test(x) ? [0] : [0, 1]; out.push(st = n); return; }
       const nums = [...x.matchAll(/(?:Arrow|arrow|Triangle|triangle|Flag|House|house|flag|shape) (\d)/g)].map(z => z[1] - 1), D = [...x.matchAll(/\b(up|down|left|right)\b/gi)].map(z => z[1].toLowerCase());
       if (/^(Turn|Next|The last)|1 more quarter/.test(x)) { const e = /1 more/.test(x) && q.step < 2 ? 1 : /^Next arrow/.test(x) ? 1 : 0; arc(q.empty[e] - q.step); }
