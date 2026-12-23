@@ -296,6 +296,20 @@
       let m = Q.K.match(/The arrow is .*about (\d+)/); if (m) return mk(+m[1], 'arrow', `The arrow does not show ${(Q.W.match(/shows (\d+)/) || [])[1]}.`); m = Q.W.match(/puts ([\d,]+) here\. Is \w+ right/); if (m) return mk(num(m[1]), 'put'); m = Q.W.match(/what could \w+ number be|’s number is about/i); if (m) { const K = nums(Q.K.replace(/\(.*$/, '')); return K.length ? mk(K[Math.floor((K.length - 1) / 2)], 'arrow', K.length > 1 ? `Other numbers close to it are right too.` : '') : null; } return null; },
     // the key's own worked sums, when nothing else fits: "9 + 1 + 5 = 15", "120 ÷ 3 = 40", "48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28"
     Q => { if (/missing digit|do not work it out|rounds to|pattern|circle all|for each one/i.test(Q.W) || /^\d+ \(.*\) and \d+ \(/.test(Q.K)) return null; const L = uniq(all(Q.K, '(?<![\\d/.,])(?<![+−×÷=]\\s?)(' + X + ')\\s*=\\s*(?:QR )?(' + N + ')(?![\\d/%]|\\s*[+−×÷r])').filter(m => same(val(m[1]), num(m[2])) && !/^0 \+/.test(m[1])).map(m => m[1])), z = Q.K.match(re('·\\s*(' + N + ')\\s*$')); if (z && !L.some(x => same(val(x), num(z[1])))) return null; if (/True|Yes/.test(Q.W) && opts0(Q.W) && L.every(x => /[+−]/.test(x) && Math.max(...nums(x)) < 10)) return null; return L.length && L.length < 5 ? L.map(x => sum(x)) : null; },
+    // the last few, one kind each
+    Q => { const W = Q.W, K = nums(Q.K); let m = W.match(/This number line ends at (\d+)/); if (m && Q.k === 'numberline' && K.length) { const z = K[K.length - 1], L = Q.c.labels, a = Array.isArray(L) && L[L.length - 1]; if (a && z !== +m[1]) return [sum(`${a} + ${z - a}`, `The line ends at ${b(z)}, not ${m[1]}. ${b('False.')}`)]; }
+      m = W.match(/needs (\d+) (\w+)\. \w+ has (\d+) boxes\. Each box has 10 /); if (m) return [sum(`${m[1]} − ${m[3]}0`, `${m[3]} boxes is ${m[3]}0. ${b(m[1] - m[3] * 10)} more ${m[2]}.`)];
+      m = W.match(re('closer to (' + N + ')\\? (' + N + ' \\+ ' + N + ') = a\\) (' + N + ') b\\) (' + N + ')')); if (m) return [sum(m[2], `Circle ${b(same(val(m[2]), num(m[3])) ? m[3] : m[4])}. It is closer to ${m[1]}.`)];
+      m = W.match(/set out correctly for ([\d.]+ − [\d.]+)\?/); if (m && /^[AB]:/.test(Q.K)) return [sum(m[1], `The points line up. ${b(Q.K[0])} is set out correctly.`)];
+      m = W.match(/area of (\d+) (?:cm|m)². It is (\d+) (cm|m) long\. Find its perimeter/); if (m) { const w = m[1] / m[2]; return [sum(`${m[1]} ÷ ${m[2]}`, `It is ${w} ${m[3]} wide. Perimeter: ${m[2]} + ${w} + ${m[2]} + ${w} = ${b(2 * m[2] + 2 * w)} ${m[3]}.`, { whole: 1 })]; }
+      m = /Cross out 1 /.test(W) && Q.K.match(/crossed out; (\d+) \w+ left/); if (m) return [sum(`${+m[1] + 1} − 1`, `Cross out 1. ${b(m[1])} left.`)];
+      m = W.match(/(\d+) counters only make equal groups/); if (m) return [sum(`${m[1]} ÷ 5`, `${m[1]} also makes equal groups of 5. ${b('No.')}`)];
+      m = W.match(/Write 3 different additions/) && all(Q.K, '(\\d+ \\+ \\d+)').slice(0, 3); if (m && m.length === 3) return m.map((x, i) => sum(x[1], `${['One way.', 'Another way.', 'One more way.'][i]}`));
+      m = W.match(/Find 2 arrays/) && all(Q.K, '(\\d+ × \\d+)').map(x => x[1]); if (m && m.length > 2) return [sum(m[0], 'One array.'), sum(m[2], 'Another array.')];
+      const cmp = (a, L, sg) => { const D = L.filter(v => v !== a).map(v => { const g = a < v ? '<' : a > v ? '>' : '='; return { x: `${a} ${v}`, t: `${a} ${v}`, n: [a, v], v: [], sg: g, a: `${a} ${g} ${v}`, lead: 'Write <, > or =.', fin: g === sg ? `${b('Yes.')} Circle ${v}.` : `${b('No.')} Not ${v}.` }; }); if (D.length && L.includes(a)) D[D.length - 1].fin += ` ${a} and ${a} are the same. Not ${a}.`; return D; };;
+      m = W.match(/make it true\. (\d) < ([\d ]+)$/); if (m) return cmp(+m[1], nums(m[2]), '<');
+      m = W.match(/^(?:\W*)(\d+) is greater than my number\. Circle the numbers it could be\. ([\d ]+)$/); if (m) return cmp(+m[1], nums(m[2]), '>');
+      return null; },
   ];
   window.AwsajProbParts = { rules: Q => { const out = []; RULES.forEach(r => { let L = null; try { L = few(r(Q)); } catch (e) { L = null; } if (L) out.push(L); }); return out; } };
 }());

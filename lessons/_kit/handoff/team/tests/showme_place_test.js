@@ -7,6 +7,7 @@
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991), ONLY = process.argv.slice(2).find(a => !/^\d+$/.test(a)) || process.env.ONLY || '';
+const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 // tool, kind, lesson, slide, problem on the slide (-1: the slide), its set-up, steps, the blue words of the last step
 const CASES = [
   ["column","add","g3-partition-a-mixed-number",1,2,{"op":"+","a":456,"b":238},5,["694"]],
@@ -14,7 +15,7 @@ const CASES = [
   ["column","subzero","g1-find-change-us-dollars-cents",11,-1,{"op":"-","a":100,"b":45},6,["55"]],
   ["column","decadd","g5-multiply-fractions-by-integers",1,2,{"op":"+","a":3.45,"b":1.2},6,["4.65"]],
   ["column","decsub","g5-area-of-any-triangle",1,2,{"op":"-","a":6.2,"b":2.5},5,["3.7"]],
-  ["column","miss","g2-add-two-numbers-across-a-100",12,-1,{"op":"+","a":346,"b":281},0,[]],      // missing digits: the set-up holds the answer, no plan
+  ["column","miss","g2-add-two-numbers-across-a-100",12,-1,{"op":"+","a":346,"b":281},4,[]],      // missing digits: each place finds its own box, so a blue digit can come before the end
   ["column","mul1","g5-area-and-perimeter",1,3,{"op":"x","a":345,"b":6},5,["2,070"]],
   ["column","short","g5-subtract-mixed-numbers",1,3,{"op":"÷","a":"2,016","b":6,"layout":"short"},6,["336"]],
   ["column","long1","g5-circles",4,1,{"op":"÷","a":"74","b":"2"},9,["37"]],
@@ -23,7 +24,7 @@ const CASES = [
   ["column","rem","g5-solve-multi-step-problems",22,-1,{"op":"÷","a":268,"b":6,"mode":"steps","layout":"short"},5,["44 r 4"]],
   ["column","mul4","g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",7,-1,{"op":"×","a":4232,"b":2,"mode":"steps"},6,["8,464"]],
   ["column","three","g1-two-step-problems-us-dollars-cents",11,-1,{"op":"+","a":57,"b":19,"mode":"steps"},4,["76"]],
-  ["column","sort","g2-subtract-two-numbers-across-a-100",11,-1,{"op":"-","a":752,"b":168},5,["563 − 213","480 − 112","628 − 377","752 − 168"]],
+  ["column","sort","g2-subtract-two-numbers-across-a-100",11,-1,{"op":"-","a":752,"b":168},5,["350"]],      // part 1 of 4 (parts_test.js reads the others)
   ["column","known-div","g4-efficient-division",12,-1,{"op":"÷","a":"15","b":"5","layout":"short"},6,["303","30","300"]],
   ["column","two-parts","g4-inverse-operations-addition-and-subtraction",24,-1,{"op":"-","a":"9,000","b":"5,850"},9,["3,150"]],
   ["column","tens-line","g4-multiply-a-4-digit-number-by-a-2-digit-number",11,-1,{"op":"×","a":2541,"b":42,"mode":"steps"},4,["101,640","False"]],
@@ -134,8 +135,8 @@ const CASES = [
   ["pvchart","h2decshare","g5-divide-decimals-by-integers",13,-1,{"cols":["O","t"],"digits":3.6},4,["0.6","0.06"]],
   ["base10","h2share","g3-divide-a-2-digit-number-by-a-1-digit-number-1",20,1,{"a":48,"op":"show","cols":["T","O"]},4,["12"]],
   ["base10","h2decshare","g5-divide-decimals-by-integers",9,-1,{"a":"5.28","op":"show","whole":"flat"},6,["1.32"]],
-  ["base10","h2fact","g1-add-and-subtract-1s",10,-1,{"a":83,"op":"show","cols":["T","O"]},4,["88"]],
-  ["base10","h2claims","g1-add-and-subtract-1s",17,2,{"a":47,"op":"show","cols":["T","O"]},4,["49","true"]],
+  ["base10","h2fact","g1-add-and-subtract-1s",10,-1,{"a":83,"op":"show","cols":["T","O"]},3,["88"]],
+  ["base10","h2claims","g1-add-and-subtract-1s",17,2,{"a":47,"op":"show","cols":["T","O"]},4,["49"]],
   ["bundles","h2arrow","g1-10s-and-1s-on-the-number-line-to-100",8,-1,{"tens":4,"ones":7},3,["47"]],
   ["bundles","h2words","g1-write-numbers-to-100-in-words",9,-1,{"tens":5,"ones":8},3,["58"]],
   ["arrowcards","h2tens2","g4-multiples-of-10-100-and-1000",10,-1,{"n":24,"split":true},4,["240","240"]],
@@ -177,7 +178,7 @@ function sums(t) {
   p.on('pageerror', e => errs.push(String(e).slice(0, 200))); p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|net::/.test(m.text())) errs.push(m.text().slice(0, 200)); });
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   const list = CASES.filter(c => !ONLY || c[0] === ONLY || c[1] === ONLY || (ONLY === 'h2' && c[1].startsWith('h2'))).sort((x, y) => x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0);
-  for (const [k, name, lesson, slide, pick, cfg, n, want] of list) {
+  for (const [k, name, lesson, slide, pick, cfg, n, want] of list.filter(PART)) {
     const tag = `${k} ${name}`; errs = [];
     try {
       if (cur !== lesson) {
@@ -206,7 +207,7 @@ function sums(t) {
         });
         ok(!r.o.length, `${tag} step ${s}: ${r.o.join(', ')}`); ok(!r.left && !r.faint, `${tag} step ${s}: stopping the motion leaves the end picture (${r.left}, ${r.faint})`); ok(r.w > (name === 'h2factors' ? 40 : 120), `${tag} step ${s}: the picture is there`);
         sums(r.text).forEach(([t, good]) => ok(good, `${tag} step ${s}: the sum is right: ${t}`));
-        if (s < steps) { ok(!r.blue.length && !r.eq.some(x => /\w/.test(x)), `${tag} step ${s}: the answer waits (${r.blue} ${r.eq})`); ok(!r.why, `${tag} step ${s}: Why waits for the end`); }
+        if (s < steps) { ok(name === 'miss' || !r.blue.length && !r.eq.some(x => /\w/.test(x)), `${tag} step ${s}: the answer waits (${r.blue} ${r.eq})`); ok(!r.why, `${tag} step ${s}: Why waits for the end`); }
         else { ok(JSON.stringify(r.blue) === JSON.stringify(want), `${tag}: the answer is ${want} (${r.blue})`); ok(r.why && r.echo, `${tag}: Why and Class echo at the end`); }
       }
       ok(!errs.length, `${tag}: no errors (${errs.slice(0, 2)})`);

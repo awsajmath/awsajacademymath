@@ -7,6 +7,7 @@
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), A = process.argv.slice(2);
+const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 const PORT = +(A.find(a => /^\d+$/.test(a)) || 8991), ONLY = A.find(a => /^[a-z0-9]+$/.test(a) && !/^\d+$/.test(a)) || '', SHOTS = A.find(a => a.startsWith('/')) || '';
 // tool, lesson, problem key, moves it has (add, x: exchange or tie, brk: break or untie, take, slide, shade, cards, pick, tap, move, tint)
 const CASES = [
@@ -26,7 +27,7 @@ const CASES = [
 let ok = 0, bad = 0; const moves = {};
 const T = (c, m) => { if (c) ok++; else { bad++; console.log('   FAIL ' + m); } };
 (async () => {
-  const b = await chromium.launch(), L = CASES.filter(c => !ONLY || c[0] === ONLY); let i = 0;
+  const b = await chromium.launch(), L = CASES.filter(c => !ONLY || c[0] === ONLY).filter(PART); let i = 0;
   for (const [tool, les, key] of L) {
     const [w, h] = i++ % 3 === 2 ? [820, 1180] : [1366, 768], nm = `${tool} ${les} ${key} ${w}`, errs = [];
     const p = await b.newPage({ viewport: { width: w, height: h } });

@@ -5,6 +5,7 @@
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const arg = process.argv.slice(2), PORT = +(arg.find(a => /^\d+$/.test(a)) || 8991), ONLY = arg.find(a => !/^\d+$/.test(a));
+const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 // [lesson, problem, tool, moves at least]
 const CASES = [
   ['g2-add-fractions', 'ido-0', 'fractionbar', 1], ['g2-non-unit-fractions-of-a-set-of-objects', 'ido-0', 'fractionbar', 1], ['g4-add-to-a-mixed-number', 'ido-0', 'fractionbar', 1], ['g1-count-in-fractions-up-to-a-whole', 'wedo-0', 'fractionbar', 1],
@@ -45,7 +46,7 @@ let bad = 0, moves = {};
 const LIVE = `const c = AwsajTK.live().filter(x => x.root.isConnected).pop();`;
 (async () => {
   const b = await chromium.launch();
-  for (const [L, Q, K, min] of CASES) {
+  for (const [L, Q, K, min] of CASES.filter(PART)) {
     if (ONLY && K !== ONLY) continue;
     const errs = [], fail = m => errs.push(m), p = await b.newPage({ viewport: { width: 1366, height: 768 } });
     p.on('pageerror', e => fail('page error: ' + e.message));
