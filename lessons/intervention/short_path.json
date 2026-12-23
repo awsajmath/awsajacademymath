@@ -1686,6 +1686,10 @@
     "why": "change cm and m to cubes"
    },
    {
+    "slug": "g1-compare-lengths-with-a-string",
+    "why": "1.MD.A.1 asks to compare 2 things with a third one"
+   },
+   {
     "slug": "k-tell-the-time-to-the-hour",
     "why": "o'clock alone; 1.MD.B.3"
    },
@@ -2238,6 +2242,10 @@
    {
     "slug": "g4-regular-and-irregular-polygons",
     "why": ""
+   },
+   {
+    "slug": "g4-sort-shapes-by-lines-and-angles",
+    "why": "4.G.A.2 asks to sort by parallel sides and right angles"
    },
    {
     "slug": "g3-lines-of-symmetry",

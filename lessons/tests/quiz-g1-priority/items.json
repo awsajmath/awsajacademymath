@@ -4299,7 +4299,7 @@
      "html": "quiz-g1-priority/w16.html",
      "key_html": "quiz-g1-priority/w16-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -4315,6 +4315,11 @@
        "title": "Order lengths and heights"
       },
       {
+       "slug": "g1-compare-lengths-with-a-string",
+       "id": "G1_Compare_lengths_with_a_string",
+       "title": "Compare lengths with a string"
+      },
+      {
        "slug": "g1-o-clock-and-half-past",
        "id": "G1_Oclock_and_half_past",
        "title": "O'clock and half past"
@@ -4324,12 +4329,6 @@
       "fail": 0,
       "warn": 7,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W16",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W16 1",
@@ -4365,10 +4364,16 @@
         "where": "quiz-g1-priority W16 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W16 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4479,6 +4484,54 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form_prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "stick",
+       "accept": [
+        "stick"
+       ],
+       "paper_answer": "stick",
+       "answer_full": "stick",
+       "points": 1,
+       "help": "Which is shorter, the broom or the stick? Use the string.",
+       "read_aloud": "Which is shorter, the broom or the stick? Use the string.",
+       "model_boxes": false,
+       "answer_line": "broom stick",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w16.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "slug": "g1-compare-lengths-with-a-string",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w16-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "1.MD.B.3"
        ],
        "prompt": "Draw the hands. Show 9:30.",
@@ -4502,7 +4555,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w16.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
@@ -4522,8 +4575,8 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w16-4",
-       "n": 4,
+       "id": "quiz-g1-priority-w16-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 14,
@@ -4554,7 +4607,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w16.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Measure_length_using_objects",
@@ -4574,8 +4627,8 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w16-5",
-       "n": 5,
+       "id": "quiz-g1-priority-w16-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 12,
@@ -4585,32 +4638,33 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Is one half shaded? Explain.",
-       "form_prompt": "Is one half shaded? Explain.",
+       "prompt": "How much is shaded? Circle it.",
+       "form_prompt": "How much is shaded? Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "Yes",
-        "No"
+        "one half",
+        "one whole",
+        "one quarter",
+        "three quarters"
        ],
-       "answer": "No",
+       "answer": "one half",
        "accept": [
-        "No",
-        "no"
+        "one half"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. The parts are not equal (unequal).",
+       "paper_answer": "one half",
+       "answer_full": "one half",
        "points": 1,
-       "help": "Is one half shaded? Explain. Is it Yes or No?",
-       "read_aloud": "Is one half shaded? Explain. Is it Yes or No?",
+       "help": "How much is shaded? Circle it. Is it one half, one whole, one quarter or two quarters?",
+       "read_aloud": "How much is shaded? Circle it. Is it one half, one whole, one quarter or two quarters?",
        "model_boxes": false,
-       "answer_line": "Yes No The parts are ___ .",
+       "answer_line": "one half one whole one quarter two quarters",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w16.html",
-        "cell": "youdo-4"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G1_Recognise_a_half",
@@ -4618,11 +4672,11 @@
         "url": "/lessons/g1-recognise-a-half/",
         "slug": "g1-recognise-a-half",
         "week": "W12",
-        "problem": "Exit ticket 2",
-        "helper": "rect_parts"
+        "problem": "You Do 4",
+        "helper": "circle_parts"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

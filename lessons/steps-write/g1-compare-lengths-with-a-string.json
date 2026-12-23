@@ -1,0 +1,3834 @@
+{
+ "warm-1": {
+  "goal": "We decide: which is longer, the ribbon or the pencil?",
+  "steps": [
+   "They start at the same place.",
+   "Look at the other ends. The ribbon goes farther.",
+   "So circle ribbon. It is longer."
+  ],
+  "why": "From the same start, the one that goes farther is longer.",
+  "say": [
+   "They start at the same place.",
+   "Longer goes farther.",
+   "The ribbon is longer."
+  ],
+  "answer": "The ribbon is longer than the pencil.",
+  "pic": {
+   "fp": "aa2w6p",
+   "first": true,
+   "see": [
+    [
+     "Look at the ribbon and the pencil.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        142.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the other ends. Which one goes farther? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We decide: which is longer, the crayon or the stick?",
+  "steps": [
+   "They start at the same place.",
+   "Look at the other ends. The stick goes farther.",
+   "So circle stick. It is longer."
+  ],
+  "why": "From the same start, the one that goes farther is longer.",
+  "say": [
+   "They start at the same place.",
+   "Longer goes farther.",
+   "The stick is longer."
+  ],
+  "answer": "The stick is longer than the crayon.",
+  "pic": {
+   "fp": "15bzzr0",
+   "first": true,
+   "see": [
+    [
+     "Look at the crayon and the stick.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        142.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the other ends. Which one goes farther? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        387.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        491.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: do they start at the same place?",
+  "steps": [
+   "Find the start of the pencil.",
+   "The pen starts later.",
+   "So circle no. They do not start at the same place."
+  ],
+  "why": "We must line up the ends before we compare.",
+  "say": [
+   "Look at the start.",
+   "The pen starts later.",
+   "They do not start together."
+  ],
+  "answer": "No. They do not start at the same place.",
+  "pic": {
+   "fp": "sgvvwu",
+   "first": true,
+   "see": [
+    [
+     "Look at the pencil and the pen.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put your finger on the start of the pencil. Go straight down.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        142.0,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the start of the pen. Is it on the line? Circle yes or no.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        142.0,
+        "g"
+       ],
+       [
+        "dot",
+        231.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is the string as long as the box?",
+  "steps": [
+   "They start at the same place.",
+   "They stop at the same place.",
+   "So circle yes. The string is as long as the box."
+  ],
+  "why": "Same start and same stop means the same length.",
+  "say": [
+   "Same start.",
+   "Same stop.",
+   "The string is as long as the box."
+  ],
+  "answer": "Yes. The string is as long as the box.",
+  "pic": {
+   "fp": "qm9jd",
+   "first": true,
+   "see": [
+    [
+     "Look at the box and the string.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        142.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the other ends. Do they stop at the same place? Circle yes or no.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        439.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We decide: which is longer, the shelf or the desk?",
+  "steps": [
+   "The shelf is as long as the string.",
+   "The desk is longer than the string.",
+   "So circle desk. The desk is longer than the shelf."
+  ],
+  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
+  "say": [
+   "The shelf is as long as the string.",
+   "The desk is longer than the string.",
+   "The desk is longer than the shelf."
+  ],
+  "answer": "The desk is longer than the shelf.",
+  "pic": {
+   "fp": "1gr692s",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the shelf. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the shelf longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        439.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the desk. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the desk longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the shelf, the desk and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the shelf and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        439.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The shelf is as long as the string. Now look at the desk and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The desk is longer than the string. So which one is longer, the shelf or the desk? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        439.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: which is shorter, the bench or the mat?",
+  "steps": [
+   "The bench is as long as the string.",
+   "The mat is shorter than the string.",
+   "So circle mat. The mat is shorter than the bench."
+  ],
+  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
+  "say": [
+   "The bench is as long as the string.",
+   "The mat is shorter than the string.",
+   "The mat is shorter than the bench."
+  ],
+  "answer": "The mat is shorter than the bench.",
+  "pic": {
+   "fp": "b23wof",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the bench. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the bench longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the mat. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the mat longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bench, the mat and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the bench and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The bench is as long as the string. Now look at the mat and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The mat is shorter than the string. So which one is shorter, the bench or the mat? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We decide: which is longer, the window or the picture?",
+  "steps": [
+   "The window is longer than the string.",
+   "The picture is shorter than the string.",
+   "So circle window. The window is longer than the picture."
+  ],
+  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
+  "say": [
+   "The window is longer than the string.",
+   "The picture is shorter than the string.",
+   "The window is longer than the picture."
+  ],
+  "answer": "The window is longer than the picture.",
+  "pic": {
+   "fp": "11izi0t",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the window. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        574.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        144.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        144.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the window longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        574.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        560.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        456.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the picture. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        574.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        144.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        144.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the picture longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        574.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        352.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        456.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the window, the picture and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        144.0,
+        2,
+        144.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the window and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        560.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        456.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The window is longer than the string. Now look at the picture and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        352.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        456.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The picture is shorter than the string. So which one is longer, the window or the picture? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        560.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        352.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: which is longer, the ribbon or the crayon?",
+  "steps": [
+   "The ribbon is longer than the string.",
+   "The crayon is shorter than the string.",
+   "So circle ribbon. The ribbon is longer than the crayon."
+  ],
+  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
+  "say": [
+   "The ribbon is longer than the string.",
+   "The crayon is shorter than the string.",
+   "The ribbon is longer than the crayon."
+  ],
+  "answer": "The ribbon is longer than the crayon.",
+  "pic": {
+   "fp": "dkvji",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the ribbon. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the ribbon longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the crayon. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the crayon longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        335.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the ribbon, the crayon and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the ribbon and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The ribbon is longer than the string. Now look at the crayon and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        335.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The crayon is shorter than the string. So which one is longer, the ribbon or the crayon? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        335.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: which is shorter, the scarf or the belt?",
+  "steps": [
+   "The scarf is as long as the string.",
+   "The belt is shorter than the string.",
+   "So circle belt. The belt is shorter than the scarf."
+  ],
+  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
+  "say": [
+   "The scarf is as long as the string.",
+   "The belt is shorter than the string.",
+   "The belt is shorter than the scarf."
+  ],
+  "answer": "The belt is shorter than the scarf.",
+  "pic": {
+   "fp": "q7961r",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the scarf. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the scarf longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the belt. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the belt longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        439.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the scarf, the belt and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the scarf and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The scarf is as long as the string. Now look at the belt and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        439.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The belt is shorter than the string. So which one is shorter, the scarf or the belt? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        439.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: which is longer, the leaf or the stick?",
+  "steps": [
+   "The leaf is shorter than the string.",
+   "The stick is longer than the string.",
+   "So circle stick. The stick is longer than the leaf."
+  ],
+  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
+  "say": [
+   "The leaf is shorter than the string.",
+   "The stick is longer than the string.",
+   "The stick is longer than the leaf."
+  ],
+  "answer": "The stick is longer than the leaf.",
+  "pic": {
+   "fp": "1378oxa",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the leaf. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the leaf longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        283.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the stick. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the stick longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the leaf, the stick and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the leaf and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        283.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The leaf is shorter than the string. Now look at the stick and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The stick is longer than the string. So which one is longer, the leaf or the stick? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        283.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: which is shorter, the broom or the stick?",
+  "steps": [
+   "The broom is longer than the string.",
+   "The stick is shorter than the string.",
+   "So circle stick. The stick is shorter than the broom."
+  ],
+  "why": "The string goes from one thing to the other, so we can compare 2 things that do not move.",
+  "say": [
+   "The broom is longer than the string.",
+   "The stick is shorter than the string.",
+   "The stick is shorter than the broom."
+  ],
+  "answer": "The stick is shorter than the broom.",
+  "pic": {
+   "fp": "6jwanv",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the broom. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the broom longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the stick. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the stick longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        283.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the broom, the stick and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the broom and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The broom is longer than the string. Now look at the stick and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        283.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The stick is shorter than the string. So which one is shorter, the broom or the stick? Circle it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        283.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We decide: is the pencil longer or shorter than the book?",
+  "steps": [
+   "The book is as long as the string.",
+   "The pencil is longer than the string.",
+   "So circle longer. The pencil is longer than the book."
+  ],
+  "why": "The string is as long as the book, so we can use the string in place of the book.",
+  "say": [
+   "The book is as long as the string.",
+   "The pencil is longer.",
+   "The pencil is longer than the book."
+  ],
+  "answer": "The pencil is longer than the book.",
+  "pic": {
+   "fp": "qa07c7",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the book. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        72,
+        505.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the book longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        72,
+        505.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the pencil. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        505.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the pencil longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        505.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        491.0,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the book, the pencil and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the book and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The book is as long as the string. Now look at the pencil and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        491.0,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The pencil is longer than the string. So is the pencil longer or shorter than the book? Circle the word.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        491.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: which path is longer, A or B?",
+  "steps": [
+   "Lay a string on path A. Follow every bend.",
+   "Pull the string straight. It does not get longer or shorter.",
+   "The string is longer than path B.",
+   "So circle A. Path A is longer than path B."
+  ],
+  "why": "A string can bend. When we pull it straight, it shows how long the path is.",
+  "say": [
+   "A string can bend.",
+   "Pull it straight.",
+   "Path A is longer."
+  ],
+  "answer": "Path A is longer than path B.",
+  "pic": {
+   "fp": "2813e9",
+   "first": true,
+   "make": [
+    [
+     "Make a path with bends. Lay a real string on it. Start at one end.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       430,
+       218
+      ],
+      "marks": [
+       [
+        "dot",
+        34,
+        118,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold the string where the path stops. Pull the string straight.",
+     {
+      "k": "own",
+      "crop": [
+       440,
+       10,
+       630.0,
+       100
+      ],
+      "marks": [
+       [
+        "dot",
+        470,
+        78,
+        "g"
+       ],
+       [
+        "dot",
+        950,
+        78,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the string next to path B. Start at the same place. Which goes farther?",
+     {
+      "k": "own",
+      "crop": [
+       440,
+       10,
+       630.0,
+       170
+      ],
+      "marks": [
+       [
+        "line",
+        470,
+        52,
+        470,
+        172,
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at path A. It bends. Path B is straight.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "The orange string goes on path A. It follows every bend.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       430,
+       218
+      ],
+      "marks": [
+       [
+        "dot",
+        34,
+        118,
+        "g"
+       ],
+       [
+        "dot",
+        390,
+        74,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the same string is pulled straight. It starts at the same place as path B.",
+     {
+      "k": "own",
+      "crop": [
+       440,
+       10,
+       630.0,
+       170
+      ],
+      "marks": [
+       [
+        "line",
+        470,
+        52,
+        470,
+        172,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the other ends. Which goes farther, the string or path B? Circle the longer path.",
+     {
+      "k": "own",
+      "crop": [
+       440,
+       10,
+       630.0,
+       170
+      ],
+      "marks": [
+       [
+        "dot",
+        950,
+        78,
+        "r"
+       ],
+       [
+        "dot",
+        854,
+        134,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    3
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which path is longer, A or B?",
+  "steps": [
+   "Lay a string on path A. Follow every bend.",
+   "Pull the string straight. It does not get longer or shorter.",
+   "The string is shorter than path B.",
+   "So circle B. Path B is longer than path A."
+  ],
+  "why": "A string can bend. When we pull it straight, it shows how long the path is.",
+  "say": [
+   "A string can bend.",
+   "Pull it straight.",
+   "Path B is longer."
+  ],
+  "answer": "Path B is longer than path A.",
+  "pic": {
+   "fp": "2813e9",
+   "first": true,
+   "make": [
+    [
+     "Make a path with bends. Lay a real string on it. Start at one end.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       430,
+       218
+      ],
+      "marks": [
+       [
+        "dot",
+        34,
+        118,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold the string where the path stops. Pull the string straight.",
+     {
+      "k": "own",
+      "crop": [
+       440,
+       10,
+       634.0,
+       100
+      ],
+      "marks": [
+       [
+        "dot",
+        470,
+        78,
+        "g"
+       ],
+       [
+        "dot",
+        866,
+        78,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the string next to path B. Start at the same place. Which goes farther?",
+     {
+      "k": "own",
+      "crop": [
+       440,
+       10,
+       634.0,
+       170
+      ],
+      "marks": [
+       [
+        "line",
+        470,
+        52,
+        470,
+        172,
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at path A. It bends. Path B is straight.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "The orange string goes on path A. It follows every bend.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       430,
+       218
+      ],
+      "marks": [
+       [
+        "dot",
+        34,
+        118,
+        "g"
+       ],
+       [
+        "dot",
+        390,
+        74,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the same string is pulled straight. It starts at the same place as path B.",
+     {
+      "k": "own",
+      "crop": [
+       440,
+       10,
+       634.0,
+       170
+      ],
+      "marks": [
+       [
+        "line",
+        470,
+        52,
+        470,
+        172,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the other ends. Which goes farther, the string or path B? Circle the longer path.",
+     {
+      "k": "own",
+      "crop": [
+       440,
+       10,
+       634.0,
+       170
+      ],
+      "marks": [
+       [
+        "dot",
+        866,
+        78,
+        "r"
+       ],
+       [
+        "dot",
+        954,
+        134,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    3
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the order, shortest first.",
+  "steps": [
+   "B, the shelf, is shorter than the string.",
+   "A, the rug, is longer than the string.",
+   "The string, C, is in the middle.",
+   "So the order is B, C, A."
+  ],
+  "why": "The string is between them, so it goes in the middle.",
+  "say": [
+   "The shelf is shorter than the string.",
+   "The rug is longer than the string.",
+   "The order is B, C, A."
+  ],
+  "answer": "The order is B, C, A.",
+  "pic": {
+   "fp": "1vtywma",
+   "first": true,
+   "make": [
+    [
+     "Cut 3 paper strips: as long as A, B and C.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Line them up at the same start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        177.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        177.0,
+        108,
+        "g"
+       ],
+       [
+        "dot",
+        177.0,
+        182,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other ends. Which one stops first? Put it first.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        593.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        385.0,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        489.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at A, B and C. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        177.0,
+        2,
+        177.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other ends. Which one is shorter than the string?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        593.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        385.0,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        489.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now look for the one that is longer than the string. Where does it go in the order?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        489.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        593.0,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the shortest first, then the middle one, then the longest.",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    2,
+    4
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the order, longest first.",
+  "steps": [
+   "C, the rope, is longer than the string.",
+   "A, the belt, is shorter than the string.",
+   "The string, B, is in the middle.",
+   "So the order is C, B, A."
+  ],
+  "why": "The string is between them, so it goes in the middle.",
+  "say": [
+   "The rope is longer than the string.",
+   "The belt is shorter than the string.",
+   "The order is C, B, A."
+  ],
+  "answer": "The order is C, B, A.",
+  "pic": {
+   "fp": "1pj6r8n",
+   "first": true,
+   "make": [
+    [
+     "Cut 3 paper strips: as long as A, B and C.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Line them up at the same start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        177.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        177.0,
+        108,
+        "g"
+       ],
+       [
+        "dot",
+        177.0,
+        182,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other ends. Which one goes farthest? Put it first.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        385.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        489.0,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        593.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at A, B and C. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        177.0,
+        2,
+        177.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other ends. Which one is longer than the string?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        385.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        489.0,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        593.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now look for the one that is shorter than the string. Where does it go in the order?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        489.0,
+        108,
+        "r"
+       ],
+       [
+        "dot",
+        385.0,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the longest first, then the middle one, then the shortest.",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    2,
+    4
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is it true? The door is longer than the board.",
+  "steps": [
+   "The door is as long as the string.",
+   "The board is longer than the string.",
+   "So circle False. The door is shorter than the board."
+  ],
+  "why": "The string goes from one thing to the other, so we can check.",
+  "say": [
+   "The door is as long as the string.",
+   "The board is longer than the string.",
+   "The board is longer than the door."
+  ],
+  "answer": "False. The board is longer than the door.",
+  "pic": {
+   "fp": "u91c26",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the door. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the door longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        387.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the board. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the board longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the door, the board and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the door and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        387.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The door is as long as the string. Now look at the board and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        387.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The board is longer than the string. So is the door longer than the board? Circle True or False.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        387.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: is it true? The lamp is longer than the bed.",
+  "steps": [
+   "The lamp is shorter than the string.",
+   "The bed is as long as the string.",
+   "So circle False. The lamp is shorter than the bed."
+  ],
+  "why": "The string goes from one thing to the other, so we can check.",
+  "say": [
+   "The lamp is shorter than the string.",
+   "The bed is as long as the string.",
+   "The bed is longer than the lamp."
+  ],
+  "answer": "False. The bed is longer than the lamp.",
+  "pic": {
+   "fp": "m9z68w",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the lamp. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the lamp longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the bed. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        127.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        127.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the bed longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        557.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the picture. They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        127.0,
+        2,
+        127.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the lamp and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The lamp is shorter than the string. Now look at the bed and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The bed is as long as the string. So is the lamp longer than the bed? Circle True or False.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        387.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        543.0,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: which is longer, the door or the rug?",
+  "steps": [
+   "The door is as long as the string.",
+   "The rug is longer than the string.",
+   "So circle rug. The rug is longer than the door."
+  ],
+  "why": "The string is as long as the door, so longer than the string means longer than the door.",
+  "say": [
+   "Door and string: the same.",
+   "The rug is longer.",
+   "The rug is longer than the door."
+  ],
+  "answer": "The rug is longer than the door.",
+  "pic": {
+   "fp": "b6thkm",
+   "first": true,
+   "make": [
+    [
+     "Take 2 paper strips of the same length. 1 is the door and 1 is the string.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "door",
+        "parts": [
+         [
+          5,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "string",
+        "parts": [
+         [
+          5,
+          "",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take a strip that is longer than the string. This is the rug.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "string",
+        "parts": [
+         [
+          5,
+          "",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "rug",
+        "parts": [
+         [
+          7,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the door and the rug side by side. Start at the same place. Which one goes farther?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "door",
+        "parts": [
+         [
+          5,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "rug",
+        "parts": [
+         [
+          7,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it 2 times. We draw a line for each thing. First draw the string.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "string",
+        "parts": [
+         [
+          5,
+          "",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The string is as long as the door. Draw the door. Start at the same place and stop at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "door",
+        "parts": [
+         [
+          5,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "string",
+        "parts": [
+         [
+          5,
+          "",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The rug is longer than the string. Draw the rug. Go farther than the string.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "door",
+        "parts": [
+         [
+          5,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "string",
+        "parts": [
+         [
+          5,
+          "",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "rug",
+        "parts": [
+         [
+          7,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So look at the door and the rug. Which one goes farther? Circle it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "door",
+        "parts": [
+         [
+          5,
+          "",
+          "n"
+         ]
+        ]
+       },
+       {
+        "lab": "rug",
+        "parts": [
+         [
+          7,
+          "",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: are the 2 ribbons the same length?",
+  "steps": [
+   "The red ribbon is as long as the string.",
+   "The blue ribbon is as long as the string.",
+   "So circle yes. The 2 ribbons are the same length."
+  ],
+  "why": "Both are as long as the same string, so they are the same length.",
+  "say": [
+   "Red ribbon and string: the same.",
+   "Blue ribbon and string: the same.",
+   "The ribbons are the same length."
+  ],
+  "answer": "Yes. The 2 ribbons are the same length.",
+  "pic": {
+   "fp": "1ejoupg",
+   "first": true,
+   "make": [
+    [
+     "Take a real string. Lay it along the red ribbon. Start at one end.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        501.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        211.0,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        211.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Pull the string straight. Is the red ribbon longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        146,
+        501.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        487.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        487.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the same string to the blue ribbon. Start at one end again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        501.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        211.0,
+        182,
+        "g"
+       ],
+       [
+        "dot",
+        211.0,
+        108,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Is the blue ribbon longer than the string, shorter, or the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        0,
+        0,
+        501.0,
+        72,
+        "w"
+       ],
+       [
+        "dot",
+        487.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        487.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the red ribbon, the blue ribbon and the string. The string is orange.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "They all start at the same place. Put your finger on the start.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        211.0,
+        2,
+        211.0,
+        216.0,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the other end of the red ribbon and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        487.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        487.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The red ribbon is as long as the string. Now look at the blue ribbon and the string. Which goes farther? Or are they the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        487.0,
+        182,
+        "r"
+       ],
+       [
+        "dot",
+        487.0,
+        108,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "The blue ribbon is as long as the string. So are the 2 ribbons the same length? Circle yes or no.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        487.0,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        487.0,
+        182,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: what is wrong with how Hamad uses the string?",
+  "steps": [
+   "Hamad starts the string in the middle of the table.",
+   "Start at the end of the table.",
+   "The string stops before the table stops.",
+   "So circle end and longer. The table is longer than the string."
+  ],
+  "why": "We must start at the same end. Then we can compare.",
+  "say": [
+   "Start at the end.",
+   "Not in the middle.",
+   "The table is longer than the string."
+  ],
+  "answer": "Start at the end. The table is longer than the string.",
+  "pic": {
+   "fp": "fdcl2b",
+   "first": true,
+   "make": [
+    [
+     "Take a string. Put it in the middle of a table, like Hamad.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Does it start at the end of the table?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        126.8,
+        94,
+        "g"
+       ],
+       [
+        "dot",
+        282.8,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide the string to the end of the table. Which one goes farther?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        116.8,
+        14,
+        440.2,
+        42,
+        "w"
+       ],
+       [
+        "line",
+        126.8,
+        34,
+        386.8,
+        34,
+        "o"
+       ],
+       [
+        "dot",
+        126.8,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        386.8,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        542.8,
+        94,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the string and the table.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Hamad says they are the same. Look at the start of the table and the start of the string. Are they in the same place?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        126.8,
+        2,
+        126.8,
+        142,
+        "g"
+       ],
+       [
+        "dot",
+        282.8,
+        34,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Move the string. Now it starts with the table.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        116.8,
+        14,
+        440.2,
+        42,
+        "w"
+       ],
+       [
+        "line",
+        126.8,
+        34,
+        386.8,
+        34,
+        "o"
+       ],
+       [
+        "dot",
+        126.8,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        386.8,
+        34,
+        "r"
+       ],
+       [
+        "line",
+        126.8,
+        2,
+        126.8,
+        142,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the other ends. Which one goes farther, the table or the string? Circle 2 words.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        116.8,
+        14,
+        440.2,
+        42,
+        "w"
+       ],
+       [
+        "line",
+        126.8,
+        34,
+        386.8,
+        34,
+        "o"
+       ],
+       [
+        "dot",
+        126.8,
+        34,
+        "g"
+       ],
+       [
+        "dot",
+        386.8,
+        34,
+        "r"
+       ],
+       [
+        "dot",
+        542.8,
+        94,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    3
+   ]
+  }
+ }
+}
