@@ -118,7 +118,7 @@ const solve = {
     return { answer: [String(each)], score };
   },
   multdiv_pkgroup(p, H) {
-    const n = objs(p.picture), nums = (p.prompt.replace(/(^|\s)\d\. /g, ' ').match(/\d+/g) || []).map(Number), k = nums.find((x) => x !== n);   // not the step numbers "1. ... 2. ..."
+    const n = objs(p.picture), nums = (p.prompt.replace(/(^|\. )\d\. /g, "$1").match(/\d+/g) || []).map(Number), k = nums.find((x) => x !== n);   // not the step numbers "1. ... 2. ..."
     H.ok(k >= 2 && k < n, 'multdiv_pkgroup: the group size is in the words');
     const left = /left over|left\?|what is left|Any left/i.test(p.prompt), ans = left ? n % k : Math.floor(n / k);
     H.ok(left ? n % k > 0 : n % k === 0, 'multdiv_pkgroup: no left over when counting groups');

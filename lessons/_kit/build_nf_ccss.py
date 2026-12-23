@@ -864,6 +864,7 @@ def g_nb_dcr(g):
             n = Fr(rng.randint(1001, 99999), 1000) if to == 100 else Fr(rng.randint(101, 9999), 100)
             if (n * to).denominator == 1 or (n, to) in seen: continue
             seen.add((n, to)); q = n * to; r = Fr(int(q) + (1 if q - int(q) >= Fr(1, 2) else 0), to)
+            if to > 1 and (r * to) % 10 == 0: continue   # 6.98 to the nearest tenth is 7.0: 7 and 7.0 would both look right
             out.append(nf(f'Round {nb_dec(n)} to the nearest {name}', nb_dec(r), [(f'Look at the digit after the {name if to > 1 else "ones"} place: 5 or more rounds up.', nb_dec(n)), (f'{nb_dec(n)} rounds to {nb_dec(r)}.', nb_dec(r))], 'mental'))
     return out
 
