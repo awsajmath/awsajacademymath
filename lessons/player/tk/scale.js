@@ -34,21 +34,21 @@
   }
   function draw(ctx, drawDm) {
     const c = C(), s = ctx.s, t = c && s.cm && c.moving(ctx) && spec(ctx); if (!t) return false; const m = s.cm;
-    s.dm = t.pic(m); ctx._dmp = null; drawDm(ctx, s.dm); const svg = ctx.v.box.querySelector('svg'); if (!svg) return true; const V = svg.viewBox.baseVal; let g = '';
+    s.dm = t.pic(m); ctx._dmp = null; drawDm(ctx, s.dm); const svg = ctx.v.box.querySelector('svg'); if (!svg) return true; svg.querySelectorAll('[data-tryg]').forEach(e => e.remove()); const V = svg.viewBox.baseVal; let g = '';
     if (m.t === 'pick') {
       if (t.halo) g += t.halo(m);
       places(svg, t, m).forEach(r => { const on = m.on.includes(String(r.a)); if (r.path) { g += `<g data-mv="${on ? 'back' : 'go'}" data-a="${r.a}" tabindex="0" role="button" aria-label="${r.l || 'Touch'}" style="cursor:pointer"><path d="${r.path}" fill="transparent"/><rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="none" pointer-events="none"/></g>`; return; } g += c.hit(r.a, r.x, r.y, r.w, r.h, { r: r.r == null ? Math.min(16, r.w / 2) : r.r, back: on, l: r.l || 'Touch this' }).replace(/<rect /, on ? '<rect data-on="1" ' : '<rect '); });
       g = g.replace(/fill="rgba\(24,87,184,.1\)"/g, 'fill="rgba(24,87,184,.03)"');
       if (m.seq) places(svg, t, m).forEach(r => { const n = m.on.indexOf(String(r.a)) + 1; if (n) g += `<g pointer-events="none"><circle cx="${r.x + r.w - 30}" cy="${r.y + r.h / 2}" r="25" fill="#1857b8"/><text x="${r.x + r.w - 30}" y="${r.y + r.h / 2 + 2}" font-size="32" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="middle">${n}</text></g>`; });
       if (g) g = g.replace(/(<rect data-on="1"[^>]*?) fill="[^"]*" stroke="[^"]*" stroke-width="5" stroke-dasharray="[^"]*"/g, '$1 fill="rgba(24,87,184,.08)" stroke="#1857b8" stroke-width="8"');
-      svg.insertAdjacentHTML('beforeend', g);
+      svg.insertAdjacentHTML('beforeend', `<g data-tryg="1">${g}</g>`);
       c.taps(ctx, a => { a = String(a); if (m.on.includes(a)) m.on = m.on.filter(x => x !== a); else m.on = m.one ? [a] : m.on.concat(a); });
     } else if (m.t === 'bank') {
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, w = V.width, h = V.height, k = Math.max(0.12, Math.min((rm.w > 0 ? rm.w : 420) / w, ((rm.h > 0 ? rm.h : 300) - 78) / h)), n = m.vals.length + 1, gap = 8 / k, bw = Math.min((w - gap * (n + 1)) / n, 110 / k), bh = 64 / k, y = V.y + h + 6 / k, x0 = V.x + (w - n * bw - (n - 1) * gap) / 2;
       if (m.on.length) g += c.hit('-', x0, y, bw, bh, { t: '−', fs: 46 / k, r: 12 / k, back: 1, l: 'Take one back' });
       if (m.on.length < m.max) m.vals.forEach((v, i) => { const x = x0 + (i + 1) * (bw + gap); g += c.hit(String(v), x, y, bw, bh, { r: 12 / k, l: t.name ? t.name(v) : String(v) }) + `<g pointer-events="none">${t.face(ctx, v, x + bw / 2, y + bh / 2, bw - 12 / k, bh - 12 / k)}</g>`; });
       g = g.replace(/stroke-width="5" stroke-dasharray="13 9"/g, `stroke-width="${(3 / k).toFixed(1)}" stroke-dasharray="${(8 / k).toFixed(1)} ${(6 / k).toFixed(1)}"`);
-      svg.setAttribute('viewBox', `${V.x} ${V.y} ${w} ${h + bh + 12 / k}`); svg.insertAdjacentHTML('beforeend', g); size(ctx, w, h + bh + 12 / k);
+      svg.setAttribute('viewBox', `${V.x} ${V.y} ${w} ${h + bh + 12 / k}`); svg.insertAdjacentHTML('beforeend', `<g data-tryg="1">${g}</g>`); size(ctx, w, h + bh + 12 / k);
       c.taps(ctx, a => { if (a === '-') m.on.pop(); else m.on.push(+a); });
     } else {
       // the buttons stand beside the picture, or under it: where the picture stays bigger. At least 60 px high
@@ -56,7 +56,7 @@
       const bw = side ? 66 / k : Math.min(150 / k, w * 0.45), bh = side ? 84 / k : 62 / k, W1 = side ? w + 2 * (bw + 8 / k) : w, H1 = side ? h : h + bh + 12 / k, X = side ? V.x - bw - 8 / k : V.x, y = side ? V.y + (h - bh) / 2 : V.y + h + 6 / k, fs = (long ? 24 : 50) / k, xl = side ? X + 3 / k : V.x + w * 0.03, xr = side ? X + W1 - bw - 3 / k : V.x + w * 0.97 - bw;
       g = (m.v < m.max ? c.hit('+', xr, y, bw, bh, { t: esc(t.plus || '+'), fs, r: 14 / k, l: t.plusL || 'Put 1 more' }) : '') + (m.v > m.min ? c.hit('-', xl, y, bw, bh, { t: esc(t.minus || '−'), fs, r: 14 / k, back: 1, l: t.minusL || 'Take 1 away' }) : '');
       g = g.replace(/stroke-width="5" stroke-dasharray="13 9"/g, `stroke-width="${(3 / k).toFixed(1)}" stroke-dasharray="${(8 / k).toFixed(1)} ${(6 / k).toFixed(1)}"`);
-      svg.setAttribute('viewBox', `${X} ${V.y} ${W1} ${H1}`); svg.insertAdjacentHTML('beforeend', g); size(ctx, W1, H1);
+      svg.setAttribute('viewBox', `${X} ${V.y} ${W1} ${H1}`); svg.insertAdjacentHTML('beforeend', `<g data-tryg="1">${g}</g>`); size(ctx, W1, H1);
       c.taps(ctx, a => { if (a === '+') m.v++; else m.v--; });
     }
     ctx._dmp = null; return true;
@@ -80,6 +80,7 @@
     for (const L of [DAYS, MON]) { const m = w.match(/^(\w+) and (\w+)$/), a = m ? L.indexOf(m[1]) : -1, b = m ? L.indexOf(m[2]) : -1; if (a >= 0 && b >= 0) { const N = L.length, two = (i, j) => `${L[i % N]} and ${L[j % N]}`; return `${bar([...new Set([w, two(a + 1, b + 1), two(a + N - 1, b + N - 1)])].sort())}:${w}`; } }
     const letters = [...new Set(((all + ' ' + (ptx())).match(/\b[A-F]\b(?!')/g) || []))].sort(); 
     if (/^[A-F]$/.test(w)) { const L = letters.length > 1 ? letters : 'ABC'.split(''); return L.includes(w) && L.length < 6 ? `${bar(L)}:${w}` : null; }
+    if (/^[a-d]$/.test(w)) return `${w === 'd' ? 'a|b|c|d' : 'a|b|c'}:${w}`;
     let m = w.match(/^([A-F])( and |, )([A-F])$/); if (m) { const L = letters.length > 2 ? letters : 'ABC'.split(''), Z = []; L.forEach((a, i) => L.slice(i + 1).forEach(b => Z.push(a + m[2] + b))); const me = [m[1], m[3]].sort().join(m[2]); if (m[2] === ', ' && L.length === 2) return `${bar(['A, B', 'B, A'])}:${w}`; if (!Z.includes(w) || me !== w) return null; const rest = Z.filter(x => x !== w).slice(0, 2); return `${bar(rest.concat(w).sort())}:${w}`; }
     const T = w.split(/, /); if (T.length > 2 && T.length < 6 && T.every(x => x.length < 14)) { const r = T.slice().reverse(), q = T.slice(1).concat(T[0]); return `${bar([...new Set([w, r.join(', '), q.join(', ')])].sort())}:${w}`; }
     if (names && names.length > 2) { const m = w.match(/^([a-z]+) and ([a-z]+)$/), a = m ? names.indexOf(m[1]) : -1, b = m ? names.indexOf(m[2]) : -1; if (a >= 0 && b >= 0) { const o = names.filter(x => x !== m[1] && x !== m[2]); return `${bar([w, `${m[1]} and ${o[0]}`, `${m[2]} and ${o[o.length - 1]}`].sort())}:${w}`; } }
